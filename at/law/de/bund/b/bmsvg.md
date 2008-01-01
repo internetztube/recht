@@ -13,14 +13,19 @@ language_status: "official"
 # Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033017","since":"2002-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40094086","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **1. Teil**
+**Mitarbeitervorsorge**
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. (1) Die Bestimmungen des 1. Teiles und des 3. Teiles gelten für Arbeitsverhältnisse, die auf einem privatrechtlichen Vertrag beruhen.
-(2) Ausgenommen sind Arbeitsverhältnisse
+§ 1. (1) Die Bestimmungen des 1., 2. und 3. Teiles gelten für Arbeitsverhältnisse, die auf einem privatrechtlichen Vertrag beruhen.
+(1a) Die Bestimmungen des 1. und 2. Teiles und § 48 Abs. 1 gelten für freie Dienstverhältnisse im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, für freie Dienstverhältnisse von geringfügig beschäftigten Personen (§ 5 Abs. 2 ASVG) sowie für freie Dienstverhältnisse von Vorstandsmitgliedern im Sinne des § 4 Abs. 1 Z 6 ASVG, die auf einem privatrechtlichen Vertrag beruhen mit der Maßgabe, dass
+- 1. an die Stelle der Begriffe „Arbeitgeber“, „Arbeitnehmer“ und „Arbeitsverhältnis“ die Begriffe „Dienstgeber“, „freier Dienstnehmer“ und „freies Dienstverhältnis“ in der richtigen grammatikalischen Form treten,
+- 2. die §§ 6 Abs. 4, 7 Abs. 6 und 6a, 9 Abs. 2 4. bis 6. Satz, Abs. 3 und 4, 10 Abs. 2 und 3, 14 Abs. 2 Z 4 letzter Satz nicht anzuwenden sind,
+- 3. für freie Dienstnehmer, welchen das Entgelt für längere Zeiträume als einen Monat gebührt, das monatliche Entgelt im Hinblick auf die Berechnung der fiktiven Bemessungsgrundlage nach § 7 Abs. 3 oder 4 nach § 44 Abs. 8 ASVG zu berechnen ist.
+(2) Ausgenommen sind Arbeitsverhältnisse und freie Dienstverhältnisse
 - 1. zu Ländern, Gemeinden und Gemeindeverbänden;
 - 2. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
 - 3. zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, die den Inhalt der Arbeitsverhältnisse zwingend regeln;
@@ -33,20 +38,20 @@ language_status: "official"
 § 2. Für Arbeitsverhältnisse, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, unterliegen, gelten die Bestimmungen des 1. Teiles sowie §§ 46, 48 und 49 dieses Bundesgesetzes nach Maßgabe der Bestimmungen des BUAG.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40033019","since":"2002-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40094087","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes sind:
 - 1. Altabfertigungsanwartschaft:
 fiktive Abfertigung nach dem Angestelltengesetz, BGBl. Nr. 292/1921, dem Arbeiter-Abfertigungsgesetz, BGBl. Nr. 107/1979, und dem Gutsangestelltengesetz, BGBl. Nr. 538/1923, dem § 32 Abs. 5 und 6 ORF-Gesetz, BGBl. I Nr. 83/2001, fiktive Abfertigungen der Angestellten der Österreichischen Bundesbahnen, auf deren Dienstverhältnisse die allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB) zur Anwendung kommen, sowie fiktives außerordentliches Entgelt nach dem Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, zum Zeitpunkt des Übertritts nach § 47;
 - 2. Anwartschaftsberechtigter:
-der Arbeitnehmer, für den Beiträge nach §§ 6 oder 7 an die Mitarbeitervorsorgekasse (MV-Kasse) zu leisten sind oder waren oder für den Übertragungsbeträge nach § 47 gezahlt wurden;
+der Arbeitnehmer, für den Beiträge nach §§ 6 oder 7 an die Betriebliche Vorsorgekasse (BV-Kasse) zu leisten sind oder waren oder für den Übertragungsbeträge nach § 47 gezahlt wurden;
 - 3. Abfertigungsanwartschaft:
-die in einer MV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich zusammen aus
-  - - den in diese MV-Kasse eingezahlten Abfertigungsbeiträgen abzüglich der einbehaltenen Verwaltungskosten und/oder einer allenfalls in diese MV-Kasse übertragenen Altabfertigungsanwartschaft abzüglich der jeweils einbehaltenen Verwaltungskosten zuzüglich
-  - - allfälliger der MV-Kasse zugeflossener Verzugszinsen für Abfertigungsbeiträge und/oder für eine Altabfertigungsanwartschaft zuzüglich
-  - - der allenfalls aus einer anderen MV-Kasse in diese MV-Kasse übertragenen Abfertigungsanwartschaft zuzüglich
-  - - der zugewiesenen Veranlagungsergebnisse.
+die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich zusammen aus
+  - – den in diese BV-Kasse eingezahlten Abfertigungsbeiträgen abzüglich der einbehaltenen Verwaltungskosten und/oder einer allenfalls in diese BV-Kasse übertragenen Altabfertigungsanwartschaft abzüglich der jeweils einbehaltenen Verwaltungskosten zuzüglich
+  - – allfälliger der BV-Kasse zugeflossener Verzugszinsen für Abfertigungsbeiträge und/oder für eine Altabfertigungsanwartschaft zuzüglich
+  - – der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Abfertigungsanwartschaft zuzüglich
+  - – der zugewiesenen Veranlagungsergebnisse.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40033020","since":"2002-07-01"} -->
@@ -61,29 +66,37 @@ die in einer MV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40064748","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40094088","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **2. Abschnitt**
 **Beitragsrecht**
 **Beginn und Höhe der Beitragszahlung**
-§ 6. (1) Der Arbeitgeber hat für den Arbeitnehmer ab dem Beginn des Arbeitsverhältnisses einen laufenden Beitrag in Höhe von 1,53 vH des monatlichen Entgelts sowie allfälliger Sonderzahlungen an den für den Arbeitnehmer zuständigen Träger der Krankenversicherung nach Maßgabe des § 58 Abs. 1 bis 6 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zur Weiterleitung an die MV-Kasse zu überweisen, sofern das Arbeitsverhältnis länger als einen Monat dauert. Der erste Monat ist jedenfalls beitragsfrei. Wird innerhalb eines Zeitraumes von zwölf Monaten ab dem Ende eines Arbeitsverhältnisses mit dem selben Arbeitgeber erneut ein Arbeitsverhältnis geschlossen, setzt die Beitragspflicht mit dem ersten Tag dieses Arbeitsverhältnisses ein.
+§ 6. (1) Der Arbeitgeber hat für den Arbeitnehmer ab dem Beginn des Arbeitsverhältnisses einen laufenden Beitrag in Höhe von 1,53 vH des monatlichen Entgelts sowie allfälliger Sonderzahlungen an den für den Arbeitnehmer zuständigen Träger der Krankenversicherung nach Maßgabe des § 58 Abs. 1 bis 6 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zur Weiterleitung an die BV-Kasse zu überweisen, sofern das Arbeitsverhältnis länger als einen Monat dauert. Der erste Monat ist jedenfalls beitragsfrei. Wird innerhalb eines Zeitraumes von zwölf Monaten ab dem Ende eines Arbeitsverhältnisses mit dem selben Arbeitgeber erneut ein Arbeitsverhältnis geschlossen, setzt die Beitragspflicht mit dem ersten Tag dieses Arbeitsverhältnisses ein.
+(1a) Der Arbeitnehmer hat für die Dauer einer mit einem Rechtsträger nach § 8 Abs. 1 des Zivildienstgesetzes 1986 (ZDG), BGBl. Nr. 679/1986, abgeschlossenen Vereinbarung nach § 7a ZDG gegen diesen als Arbeitgeber, allenfalls nach § 7 Abs. 5 und 6 gegen den Familienlastenausgleichsfonds (FLAF) Anspruch auf eine Beitragsleistung nach diesem Bundesgesetz an die vom Rechtsträger ausgewählte BV-Kasse.
 (2) Für die Eintreibung nicht rechtzeitig entrichteter Beiträge und allfälliger Verzugszinsen sind die §§ 59, 62, 64 und 409 bis 417a ASVG anzuwenden. Weiters sind die §§ 65 bis 69 ASVG anzuwenden. Der zuständige Träger der Krankenversicherung hat die Einhaltung der Melde- und Beitragspflichten durch den Arbeitgeber im Zuge der Sozialversicherungsprüfung gemäß § 41a ASVG zu prüfen.
-(2a) Der Arbeitgeber hat abweichend von Abs. 1 die Wahlmöglichkeit, die Abfertigungsbeiträge aus geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ASVG entweder monatlich oder jährlich (Beitragszeitraum Kalendermonat oder -jahr) zu überweisen. Bei einer jährlichen Zahlungsweise sind zusätzlich 2,5 vH vom zu leistenden Beitrag gleichzeitig mit diesem Beitrag an den zuständigen Träger der Krankenversicherung zur Weiterleitung an die MV-Kasse zu überweisen. Die MV-Kasse hat den zusätzlichen Beitrag dem Veranlagungsergebnis der jeweiligen Veranlagungsgemeinschaft des Anwartschaftsberechtigten zuzuweisen. Die Fälligkeit der Beiträge ergibt sich aus § 58 ASVG. Abweichend davon sind bei einer jährlichen Zahlungsweise die Abfertigungsbeiträge bei einer Beendigung des Arbeitsverhältnisses zwei Wochen nach dem Ende des Arbeitsverhältnisses fällig. Eine Änderung der Zahlungsweise ist nur zum Ende des Kalenderjahres zulässig. Der Arbeitgeber hat eine Änderung der Zahlungsweise dem zuständigen Träger der Krankenversicherung vor dem Beitragszeitraum, für den die Änderung der Zahlungsweise vorgenommen wird, zu melden.
-(3) Sind nach einer Sozialversicherungsprüfung gemäß § 41a ASVG vom Arbeitgeber noch Beiträge zu leisten, sind diese Beiträge samt Verzugszinsen an die MV-Kasse weiterzuleiten, wobei § 63 ASVG mit der Maßgabe anzuwenden ist, dass an Stelle der Wortfolge “Träger der Unfall- und Pensionsversicherung” der Begriff “MV-Kasse” tritt.
+(2a) Der Arbeitgeber hat abweichend von Abs. 1 die Wahlmöglichkeit, die Abfertigungsbeiträge aus geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ASVG entweder monatlich oder jährlich (Beitragszeitraum Kalendermonat oder -jahr) zu überweisen. Bei einer jährlichen Zahlungsweise sind zusätzlich 2,5 vH vom zu leistenden Beitrag gleichzeitig mit diesem Beitrag an den zuständigen Träger der Krankenversicherung zur Weiterleitung an die BV-Kasse zu überweisen. Die BV-Kasse hat den zusätzlichen Beitrag dem Veranlagungsergebnis der jeweiligen Veranlagungsgemeinschaft des Anwartschaftsberechtigten zuzuweisen. Die Fälligkeit der Beiträge ergibt sich aus § 58 ASVG. Abweichend davon sind bei einer jährlichen Zahlungsweise die Abfertigungsbeiträge bei einer Beendigung des Arbeitsverhältnisses zwei Wochen nach dem Ende des Arbeitsverhältnisses fällig. Eine Änderung der Zahlungsweise ist nur zum Ende des Kalenderjahres zulässig. Der Arbeitgeber hat eine Änderung der Zahlungsweise dem zuständigen Träger der Krankenversicherung vor dem Beitragszeitraum, für den die Änderung der Zahlungsweise vorgenommen wird, zu melden.
+(3) Sind nach einer Sozialversicherungsprüfung gemäß § 41a ASVG vom Arbeitgeber noch Beiträge zu leisten, sind diese Beiträge samt Verzugszinsen an die BV-Kasse weiterzuleiten, wobei § 63 ASVG mit der Maßgabe anzuwenden ist, dass an Stelle der Wortfolge „Träger der Unfall- und Pensionsversicherung“ der Begriff „BV-Kasse“ tritt. Sind vom Arbeitgeber (Bund) noch Beiträge nach dem BMSVG für bereits vergangene Beitragszeiträume samt Verzugszinsen aus einem bereits beendeten Arbeitsverhältnis aufgrund eines rechtskräftigen Gerichtsurteils oder eines gerichtlichen Vergleiches (§ 204 der Zivilprozessordnung, RGBl. Nr. 113/1895) zu leisten, sind diese Beiträge samt Verzugszinsen als Abfertigung direkt an den Arbeitnehmer auszuzahlen.
 (4) Für die Dauer der Inanspruchnahme der Altersteilzeit nach § 27 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, des Solidaritätsprämienmodells nach § 13 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie die Dauer einer Kurzarbeit nach § 27 Abs. 1 lit. b des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/1969, ist als Bemessungsgrundlage für den Beitrag des Arbeitgebers das monatliche Entgelt auf Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit heranzuziehen.
 (5) Welche Leistungen als Entgelt im Sinne der Abs. 1 bis 4 anzusehen sind, bestimmt sich nach § 49 ASVG unter Außerachtlassung der Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG und der Höchstbeitragsgrundlage nach § 108 Abs. 3 ASVG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40033023","since":"2002-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40094089","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-**Beitragsleistung für entgeltfreie Zeiträume**
-§ 7. (1) Der Arbeitnehmer hat jeweils für die Dauer des Präsenz- oder Ausbildungsdienstes nach den §§ 19 und 37, 38 und 65 des Wehrgesetzes 2001 - WG 2001, BGBl. I Nr. 146, bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I Nr. 103/2001. Dies gilt nicht für einen Wehrdienst als Zeitsoldat gemäß § 19 Abs. 1 Z 5 WG 2001 für den zwölf Monate übersteigenden Teil. In den Fällen des § 19 Abs. 1 Z 6 und 8 WG 2001 hat der Arbeitnehmer für einen zwölf Monate übersteigenden Teil Anspruch auf eine Beitragsleistung durch den Bund in der selben Höhe.
-(2) Der Arbeitnehmer hat jeweils für die Dauer des Zivildienstes nach § 6a sowie für die Dauer des Auslandsdienstes nach § 12b des Zivildienstgesetzes (ZDG), BGBl. Nr. 679/1986, bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG.
-(3) Für die Dauer eines Anspruchs auf Wochen- oder Krankengeld nach dem ASVG hat der Arbeitnehmer bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH einer fiktiven Bemessungsgrundlage. Diese richtet sich im Falle des Wochengeldes nach dem für den Kalendermonat vor dem Eintritt des Versicherungsfalles gebührenden Entgelt, im Falle des Krankengeldes nach der Hälfte dieses Entgelts.
-(4) Für Zeiten des Kinderbetreuungsgeldbezuges hat der Arbeitnehmer oder der ehemalige Arbeitnehmer, soweit dieser bei Beginn des Kinderbetreuungsgeldbezuges abgesehen vom Geschlecht die Anspruchsvoraussetzungen für Wochengeld gemäß § 162 ASVG (fiktiv) erfüllt hat, Anspruch auf eine Beitragsleistung zu Lasten des Familienlastenausgleichsfonds (FLAF) in Höhe von 1,53 vH des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG.
-(5) Für die Dauer einer Bildungskarenz, einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung seiner Normalarbeitszeit nach den §§ 11, 14a oder 14b AVRAG hat der Arbeitnehmer Anspruch auf eine Beitragsleistung zu Lasten des FLAF in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG.
-(6) Der jeweils zuständige Träger der Krankenversicherung hat die Beiträge nach Abs. 4 und 5 ohne gesonderten Antrag des Arbeitnehmers oder des ehemaligen Arbeitnehmers an die MV-Kasse, bei einem ehemaligen Arbeitnehmer an die MV-Kasse seines letzten Arbeitgebers zu leisten. Bei einer Rückforderung von Kinderbetreuungsgeld nach dem KBGG sind für denselben Zeitraum auch die nach Abs. 4 geleisteten Beiträge vom Arbeitnehmer oder vom ehemaligen Arbeitnehmer zurückzufordern und an den FLAF zu überweisen.
-(7) Hinsichtlich der Fälligkeit der Beitragsleistungen nach Abs. 1 bis 5 ist § 6 Abs. 1 bis 3 anzuwenden.
+**Beitragsleistung in besonderen Fällen**
+§ 7. (1) Der Arbeitnehmer hat für die Dauer des jeweiligen Präsenz- oder Ausbildungsdienstes nach den §§ 19, 37 bis 39 des Wehrgesetzes 2001 – WG 2001, BGBl. I Nr. 146, bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I
+Nr. 103/2001. Dies gilt nicht für den zwölf Monate übersteigenden Teil eines Wehrdienstes als Zeitsoldat gemäß § 19 Abs. 1 Z 5 WG 2001, eines Auslandseinsatzpräsenzdienstes gemäß § 19 Abs. 1 Z 9 WG 2001 oder eines Ausbildungsdienstes. In den Fällen des § 19 Abs. 1 Z 6, 8 und 9 WG 2001 hat der Arbeitnehmer für einen zwölf Monate übersteigenden Teil Anspruch auf eine Beitragsleistung durch den Bund in derselben Höhe; die Beiträge sind vom Bund im Wege der Versicherungsanstalt öffentlicher Bediensteter in die BV-Kasse seines bisherigen Arbeitgebers zu leisten.
+(2) Der Arbeitnehmer hat für die Dauer des jeweiligen Zivildienstes nach § 6a sowie für die Dauer des Auslandsdienstes nach § 12b ZDG bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage nach Abs. 1 erster Satz.
+(3) Für die Dauer eines Anspruchs auf Krankengeld nach dem ASVG hat der Arbeitnehmer bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH einer fiktiven Bemessungsgrundlage. Diese richtet sich nach der Hälfte des für den Kalendermonat vor Eintritt des Versicherungsfalles gebührenden Entgelts. Sonderzahlungen sind bei der Festlegung der fiktiven Bemessungsgrundlage außer Acht zu lassen.
+(4) Für die Dauer eines Anspruchs auf Wochengeld nach dem ASVG hat die Arbeitnehmerin bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH einer fiktiven Bemessungsgrundlage in Höhe eines Monatsentgeltes, berechnet nach dem in den letzten drei Kalendermonaten vor dem Versicherungsfall der Mutterschaft (§ 120 Abs. 1 Z 3 ASVG) gebührenden Entgelt, einschließlich anteiliger Sonderzahlungen, es sei denn, diese sind für die Dauer des Wochengeldbezuges fortzuzahlen. Bei einem neuerlichen Eintritt eines Beschäftigungsverbotes nach § 3 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221,
+- 1. unmittelbar im Anschluss an eine vorherige Karenz nach dem MSchG im selben Arbeitsverhältnis oder
+- 2. nach einer Beschäftigung im selben Arbeitsverhältnis zwischen einer Karenz und dem neuerlichen Beschäftigungsverbot nach dem MSchG, die kürzer als drei Kalendermonate dauert,
+- 3. nach einer Beschäftigung in einem Arbeitsverhältnis, das nach der Beendigung des karenzierten Arbeitsverhältnisses und vor dem neuerlichen Beschäftigungsverbot begründet worden ist, die kürzer als drei Kalendermonate dauert,
+ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsverbot, das dieser Karenz unmittelbar vorangegangen ist, gebührende Monatsentgelt (berechnet nach dem ersten Satz), im Fall der Z 3 das für den letzten Kalendermonat vor dem Eintritt des neuerlichen Beschäftigungsverbotes gebührende volle Monatsentgelt heranzuziehen.
+(5) Für Zeiten des Kinderbetreuungsgeldbezuges hat der Arbeitnehmer oder der ehemalige Arbeitnehmer, wenn der Zeitraum zwischen dem Beginn des Kinderbetreuungsgeldbezuges und dem Ende des letzten diesem Bundesgesetz (oder gleichartigen österreichischen bundesgesetzlichen Rechtsvorschriften) unterliegenden Arbeitsverhältnis nicht mehr als drei Jahre beträgt, Anspruch auf eine Beitragsleistung zu Lasten des FLAF in Höhe von 1,53 vH des jeweils nach § 3 Abs. 1 KBGG, nach § 5a Abs. 1 KBGG oder nach § 5b Abs. 1 KBGG bezogenen Kinderbetreuungsgeldes.
+(6) Für die Dauer einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung seiner Normalarbeitszeit nach den §§ 14a oder 14b AVRAG hat der Arbeitnehmer Anspruch auf eine Beitragsleistung zu Lasten des FLAF in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG.
+(6a) Für die Dauer einer Bildungskarenz nach § 11 AVRAG hat der Arbeitnehmer Anspruch auf eine Beitragsleistung zu Lasten der Mittel aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes – AMPFG, BGBl. Nr. 315/1994) in Höhe von 1,53 vH der Bemessungsgrundlage in Höhe des vom Arbeitnehmer bezogenen Weiterbildungsgeldes gemäß § 26 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977. Das Arbeitsmarktservice (AMS) hat dem zuständigen Träger der Krankenversicherung die für die Beitragsleistung nach dem 1. Satz notwendigen Daten in automationsunterstützter Form zur Verfügung zu stellen.
+(7) Der jeweils zuständige Träger der Krankenversicherung hat die Beiträge nach Abs. 5, 6 und 6a ohne gesonderten Antrag des Arbeitnehmers oder des ehemaligen Arbeitnehmers an die BV-Kasse, bei einem ehemaligen Arbeitnehmer an die BV-Kasse seines letzten Arbeitgebers zu leisten. Bei einer Rückforderung von Kinderbetreuungsgeld nach dem KBGG sind für denselben Zeitraum auch die nach Abs. 5 geleisteten Beiträge vom Arbeitnehmer oder vom ehemaligen Arbeitnehmer zurückzufordern und an den FLAF zu überweisen.
+(8) Für die Einhebung der Beiträge nach Abs. 1 bis 6a ist § 6 Abs. 1 bis 3 anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40033024","since":"2002-07-01"} -->
@@ -92,109 +105,110 @@ die in einer MV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 8. Die Abtretung oder Verpfändung von Abfertigungsanwartschaften im Sinne des § 3 Z 3 ist rechtsunwirksam, soweit der Anwartschaftsberechtigte darüber nicht als Abfertigungsanspruch verfügen kann. Für die Pfändung gilt die Exekutionsordnung (EO), RGBl. Nr. 79/1896.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40064749","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40094090","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **3. Abschnitt**
-**Auswahl und Wechsel der MV-Kasse**
-**Auswahl der MV-Kasse**
-§ 9. (1) Die Auswahl der MV-Kasse hat durch eine Betriebsvereinbarung nach § 97 Abs. 1 Z 1b ArbVG oder gleichartigen österreichischen Rechtsvorschriften rechtzeitig zu erfolgen.
-(2) Für Arbeitnehmer, die von keinem Betriebsrat vertreten sind, hat die Auswahl der MV-Kasse durch den Arbeitgeber rechtzeitig zu erfolgen. Über die beabsichtigte Auswahl der MV-Kasse sind alle Arbeitnehmer binnen einer Woche schriftlich zu informieren. Wenn mindestens ein Drittel der Arbeitnehmer binnen zwei Wochen gegen die beabsichtigte Auswahl schriftlich Einwände erhebt, muss der Arbeitgeber eine andere MV-Kasse vorschlagen. Auf Verlangen dieser Arbeitnehmer ist eine kollektivvertragsfähige freiwillige Interessenvertretung der Arbeitnehmer zu den weiteren Beratungen über diesen Vorschlag bei zu ziehen. Wird trotz Einbeziehung einer kollektivvertragsfähigen freiwilligen Interessenvertretung der Arbeitnehmer binnen zwei Wochen kein Einvernehmen über die Auswahl der MV-Kasse erzielt, hat über Antrag eines der beiden Streitteile die Schlichtungsstelle gemäß § 144 ArbVG oder gleichartigen österreichischen Rechtsvorschriften über die Auswahl der MV-Kasse zu entscheiden. Streitteile im Sinne des § 144 ArbVG oder gleichartiger österreichischer Rechtsvorschriften in einem solchen Verfahren sind der Arbeitgeber einerseits und die kollektivvertragsfähige freiwillige Interessenvertretung der Arbeitnehmer andererseits.
+**Auswahl und Wechsel der BV-Kasse**
+**Auswahl der BV-Kasse**
+§ 9. (1) Die Auswahl der BV-Kasse hat durch eine Betriebsvereinbarung nach § 97 Abs. 1 Z 1b ArbVG oder gleichartigen österreichischen Rechtsvorschriften rechtzeitig zu erfolgen, es sei denn, der Arbeitgeber war bereits zu einer Auswahl einer BV-Kasse nach § 53 Abs. 1 verpflichtet oder hat bereits eine BV-Kasse nach § 65 Abs. 1 ausgewählt und einen Beitrittsvertrag abgeschlossen.
+(2) Für Arbeitnehmer, die von keinem Betriebsrat vertreten sind, hat die Auswahl der BV-Kasse durch den Arbeitgeber rechtzeitig zu erfolgen, es sei denn, der Arbeitgeber war bereits zu einer Auswahl einer BV-Kasse nach § 53 Abs. 1 verpflichtet oder hat bereits eine BV-Kasse nach § 65 Abs. 1 ausgewählt und einen Beitrittsvertrag abgeschlossen. Über die beabsichtigte Auswahl der BV-Kasse sind alle Arbeitnehmer binnen einer Woche schriftlich zu informieren. Wenn mindestens ein Drittel der Arbeitnehmer binnen zwei Wochen gegen die beabsichtigte Auswahl schriftlich Einwände erhebt, muss der Arbeitgeber eine andere BV-Kasse vorschlagen. Auf Verlangen dieser Arbeitnehmer ist eine kollektivvertragsfähige freiwillige Interessenvertretung der Arbeitnehmer zu den weiteren Beratungen über diesen Vorschlag bei zu ziehen. Wird trotz Einbeziehung einer kollektivvertragsfähigen freiwilligen Interessenvertretung der Arbeitnehmer binnen zwei Wochen kein Einvernehmen über die Auswahl der BV-Kasse erzielt, hat über Antrag eines der beiden Streitteile die Schlichtungsstelle gemäß § 144 ArbVG oder gleichartigen österreichischen Rechtsvorschriften über die Auswahl der BV-Kasse zu entscheiden. Streitteile im Sinne des § 144 ArbVG oder gleichartiger österreichischer Rechtsvorschriften in einem solchen Verfahren sind der Arbeitgeber einerseits und die kollektivvertragsfähige freiwillige Interessenvertretung der Arbeitnehmer andererseits.
 (3) Der Arbeitgeber hat die Einleitung eines Verfahrens bei der Schlichtungsstelle innerhalb der Frist nach § 10 Abs. 1 dem zuständigen Träger der Krankenversicherung unverzüglich zu melden.
-(4) Die Schlichtungsstelle hat die MV-Kasse und den zuständigen Träger der Krankenversicherung über die Entscheidung schriftlich zu informieren.
-(5) Sind bei Beendigung des Arbeitsverhältnisses noch Beiträge nach den §§ 6 und 7 samt Verzugszinsen nach einer Sozialversicherungsprüfung gemäß § 41a ASVG zu leisten, sind diese Beiträge samt Verzugszinsen vom jeweiligen Träger der Krankenversicherung an die MV-Kasse des bisherigen Arbeitgebers weiterzuleiten.
-(6) Beiträge, die mangels Auswahl einer MV-Kasse noch nicht weitergeleitet werden können, sind bis zur Weiterleitung an die MV-Kasse entsprechend § 446 ASVG zu veranlagen.
+(4) Die Schlichtungsstelle hat die BV-Kasse und den zuständigen Träger der Krankenversicherung über die Entscheidung schriftlich zu informieren.
+(5) Sind bei Beendigung des Arbeitsverhältnisses noch Beiträge nach den §§ 6 und 7 samt Verzugszinsen nach einer Sozialversicherungsprüfung gemäß § 41a ASVG zu leisten, sind diese Beiträge samt Verzugszinsen vom jeweiligen Träger der Krankenversicherung an die BV-Kasse des bisherigen Arbeitgebers weiterzuleiten.
+(6) Beiträge, die mangels Auswahl einer BV-Kasse noch nicht weitergeleitet werden können, sind bis zur Weiterleitung an die BV-Kasse entsprechend § 446 ASVG zu veranlagen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40064750","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40094091","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-§ 10. (1) Hat der Arbeitgeber nicht spätestens nach sechs Monaten ab dem Beginn des Arbeitsverhältnisses des Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hat, mit einer MV-Kasse einen Beitrittsvertrag nach § 11 abgeschlossen, ist das Zuweisungsverfahren nach § 27a einzuleiten.
-(2) Wird binnen der Frist nach Abs. 1 ein Antrag nach § 97 Abs. 2 ArbVG, § 9 Abs. 2 oder gleichartigen österreichischen Rechtsvorschriften über die Auswahl der MV-Kasse bei der Schlichtungsstelle nach § 144 ArbVG oder gleichartigen österreichischen Rechtsvorschriften eingebracht, wird der Ablauf dieser Frist für die Dauer des Verfahrens bei der Schlichtungsstelle gehemmt. Die Hemmung beginnt mit dem Tag der Antragstellung.
-(3) Schließt der Arbeitgeber nicht binnen 14 Tagen nach Zugang des Beschlusses der Schlichtungsstelle oder, sofern die verbliebene Frist nach Abs. 1 länger ist, nicht innerhalb dieser Frist einen Beitrittsvertrag mit der ausgewählten MV-Kasse ab, findet § 27a Abs. 6 und 7 Anwendung.
+§ 10. (1) Hat der Arbeitgeber nicht spätestens nach sechs Monaten ab dem Beginn des Arbeitsverhältnisses des Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hat, mit einer BV-Kasse einen Beitrittsvertrag nach § 11 abgeschlossen, ist das Zuweisungsverfahren nach § 27a einzuleiten.
+(2) Wird binnen der Frist nach Abs. 1 ein Antrag nach § 97 Abs. 2 ArbVG, § 9 Abs. 2 oder gleichartigen österreichischen Rechtsvorschriften über die Auswahl der BV-Kasse bei der Schlichtungsstelle nach § 144 ArbVG oder gleichartigen österreichischen Rechtsvorschriften eingebracht, wird der Ablauf dieser Frist für die Dauer des Verfahrens bei der Schlichtungsstelle gehemmt. Die Hemmung beginnt mit dem Tag der Antragstellung.
+(3) Schließt der Arbeitgeber nicht binnen 14 Tagen nach Zugang des Beschlusses der Schlichtungsstelle oder, sofern die verbliebene Frist nach Abs. 1 länger ist, nicht innerhalb dieser Frist einen Beitrittsvertrag mit der ausgewählten BV-Kasse ab, findet § 27a Abs. 6 und 7 Anwendung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40033027","since":"2002-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40094092","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Beitrittsvertrag und Kontrahierungszwang**
-§ 11. (1) Der Beitrittsvertrag ist zwischen der MV-Kasse und dem beitretenden Arbeitgeber abzuschließen.
+§ 11. (1) Der Beitrittsvertrag ist zwischen der BV-Kasse und dem beitretenden Arbeitgeber abzuschließen.
 (2) Der Beitrittsvertrag hat insbesondere zu enthalten:
-- 1. die ausgewählte MV-Kasse;
+- 1. die ausgewählte BV-Kasse;
 - 2. Grundsätze der Veranlagungspolitik;
 - 3. die näheren Voraussetzungen für die Kündigung des Beitrittsvertrages;
 - 4. die Höhe der Verwaltungskosten gemäß § 29 Abs. 2 Z 5;
-- 5. die Meldepflichten des Arbeitgebers gegenüber der MV-Kasse;
+- 5. die Meldepflichten des Arbeitgebers gegenüber der BV-Kasse;
 - 6. eine allfällige Zinsgarantie gemäß § 24 Abs. 2;
 - 7. alle Dienstgeberkontonummern des beitretenden Arbeitgebers;
-- 8. Art und Berechnungsweise der Barauslagen, die die MV-Kasse gemäß § 26 Abs. 3 Z 1 verrechnen darf.
-(3) Lehnt die MV-Kasse ein gesetzesgemäßes Anbot eines Arbeitgebers zum Abschluss eines Beitrittvertrages ab, hat sie trotzdem, sofern der Arbeitgeber schriftlich auf einem Vertragsabschluss besteht, das Anbot anzunehmen (Kontrahierungszwang), und zwar zu den gleichen Bedingungen wie für ihre sonst üblicherweise abgeschlossenen Beitrittsverträge mit anderen Arbeitgebern, insbesondere zu den gleichen Verwaltungskosten gemäß § 29 Abs. 2 Z 5.
-(4) Ist die MV-Kasse in einem Fall der Inanspruchnahme des Kontrahierungszwangs durch einen Arbeitgeber gemäß Abs. 3 der Ansicht, dass die Verwaltungskosten gemäß § 29 Abs. 2 Z 5 und/oder sonstige Vertragsbedingungen aus kaufmännischen Gründen bei diesem Arbeitgeber nicht angemessen sind, kann sie innerhalb eines halben Jahres nach erfolgtem Vertragsabschluss die Angemessenheit der Verwaltungskosten oder die sonstigen Vertragsbedingungen im Einzelfall beim örtlich zuständigen Gerichtshof in Arbeits- und Sozialrechtssachen überprüfen lassen. Der Gerichtshof hat im Einzelfall die Verwaltungskosten auf einen von der MV-Kasse nachzuweisenden angemessenen Prozentsatz und/oder angemessene Vertragsbedingungen festzusetzen. Die Differenz zwischen den vom Gerichtshof festgesetzten höheren Verwaltungskosten zu den Verwaltungskosten der MV-Kasse gemäß § 29 Abs. 2 Z 5 ist vom Arbeitgeber zu tragen.
+- 8. Art und Berechnungsweise der Barauslagen, die die BV-Kasse gemäß § 26 Abs. 3 Z 1 verrechnen darf.
+(3) Lehnt die BV-Kasse ein gesetzesgemäßes Anbot eines Arbeitgebers zum Abschluss eines Beitrittvertrages ab, hat sie trotzdem, sofern der Arbeitgeber schriftlich auf einem Vertragsabschluss besteht, das Anbot anzunehmen (Kontrahierungszwang), und zwar zu den gleichen Bedingungen wie für ihre sonst üblicherweise abgeschlossenen Beitrittsverträge mit anderen Arbeitgebern, insbesondere zu den gleichen Verwaltungskosten gemäß § 29 Abs. 2 Z 5.
+(4) Ist die BV-Kasse in einem Fall der Inanspruchnahme des Kontrahierungszwangs durch einen Arbeitgeber gemäß Abs. 3 der Ansicht, dass die Verwaltungskosten gemäß § 29 Abs. 2 Z 5 und/oder sonstige Vertragsbedingungen aus kaufmännischen Gründen bei diesem Arbeitgeber nicht angemessen sind, kann sie innerhalb eines halben Jahres nach erfolgtem Vertragsabschluss die Angemessenheit der Verwaltungskosten oder die sonstigen Vertragsbedingungen im Einzelfall beim örtlich zuständigen Gerichtshof in Arbeits- und Sozialrechtssachen überprüfen lassen. Der Gerichtshof hat im Einzelfall die Verwaltungskosten auf einen von der BV-Kasse nachzuweisenden angemessenen Prozentsatz und/oder angemessene Vertragsbedingungen festzusetzen. Die Differenz zwischen den vom Gerichtshof festgesetzten höheren Verwaltungskosten zu den Verwaltungskosten der BV-Kasse gemäß § 29 Abs. 2 Z 5 ist vom Arbeitgeber zu tragen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40064751","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40094093","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-**Beendigung des Beitrittsvertrages und Wechsel der MV-Kasse**
-§ 12. (1) Eine Kündigung des Beitrittsvertrages durch den Arbeitgeber oder durch die MV-Kasse
-oder einvernehmliche Beendigung des Beitrittsvertrages ist nur rechtswirksam, wenn die Übertragung der Abfertigungsanwartschaften auf eine andere MV-Kasse sichergestellt ist. Die Kündigung oder einvernehmliche Beendigung des Beitrittsvertrages kann rechtswirksam nur für alle von diesem Beitrittsvertrag erfassten Anwartschaftsberechtigten gemeinsam erfolgen.
-(2) Die Kündigung oder einvernehmliche Beendigung des Beitrittsvertrages darf nur mit Wirksamkeit zum Bilanzstichtag der MV-Kasse ausgesprochen werden. Die Frist für die Kündigung des Beitrittsvertrages beträgt sechs Monate. Die einvernehmliche Beendigung des Beitrittsvertrages wird frühestens zu dem Bilanzstichtag der MV-Kasse wirksam, der zumindest drei Monate nach der Vereinbarung der einvernehmlichen Beendigung des Beitrittsvertrages liegt.
-(3) Die Übertragung der Abfertigungsanwartschaften auf die neue MV-Kasse hat binnen fünf Werktagen nach Ende des zweiten Monats nach dem Bilanzstichtag der MV-Kasse zu erfolgen, wobei zu diesem Monatsende eine Ergebniszuweisung unter Berücksichtigung einer allfälligen Garantieleistung gemäß § 24 vorzunehmen ist. Nach Übertragung hervorkommende, noch zu diesen Abfertigungsanwartschaften gehörige Beträge sind als Nachtragsüberweisung unverzüglich auf die neue MV-Kasse zu übertragen. Ab dem Bilanzstichtag sind die Abfertigungsbeiträge unabhängig davon, ob sie noch vor dem Bilanzstichtag gelegene Monate betreffen, an die neue MV-Kasse zu überweisen.
-(4) § 9 Abs. 1 und 2 ist auf einen Wechsel der MV-Kasse (Abs. 1), der auf Verlangen des Arbeitgebers, des Betriebsrates oder in Betrieben ohne Betriebsrat eines Drittels der Arbeitnehmer erfolgt, anzuwenden.
+**Beendigung des Beitrittsvertrages und Wechsel der BV-Kasse**
+§ 12. (1) Eine Kündigung des Beitrittsvertrages durch den Arbeitgeber oder durch die BV-Kasse oder einvernehmliche Beendigung des Beitrittsvertrages ist nur rechtswirksam, wenn die Übertragung der Abfertigungsanwartschaften auf eine andere BV-Kasse sichergestellt ist. Die Kündigung oder einvernehmliche Beendigung des Beitrittsvertrages kann rechtswirksam nur für alle von diesem Beitrittsvertrag erfassten Anwartschaftsberechtigten gemeinsam erfolgen.
+(2) Die Kündigung oder einvernehmliche Beendigung des Beitrittsvertrages darf nur mit Wirksamkeit zum Bilanzstichtag der BV-Kasse ausgesprochen werden. Die Frist für die Kündigung des Beitrittsvertrages beträgt sechs Monate. Die einvernehmliche Beendigung des Beitrittsvertrages wird frühestens zu dem Bilanzstichtag der BV-Kasse wirksam, der zumindest drei Monate nach der Vereinbarung der einvernehmlichen Beendigung des Beitrittsvertrages liegt.
+(3) Die Übertragung der Abfertigungsanwartschaften auf die neue BV-Kasse hat binnen fünf Werktagen nach Ende des zweiten Monats nach dem Bilanzstichtag der BV-Kasse zu erfolgen, wobei zu diesem Monatsende eine Ergebniszuweisung unter Berücksichtigung einer allfälligen Garantieleistung gemäß § 24 vorzunehmen ist. Nach Übertragung hervorkommende, noch zu diesen Abfertigungsanwartschaften gehörige Beträge sind als Nachtragsüberweisung unverzüglich auf die neue BV-Kasse zu übertragen. Ab dem Bilanzstichtag sind die Abfertigungsbeiträge unabhängig davon, ob sie noch vor dem Bilanzstichtag gelegene Monate betreffen, an die neue BV-Kasse zu überweisen.
+(4) § 9 Abs. 1 und 2 ist auf einen Wechsel der BV-Kasse (Abs. 1), der auf Verlangen des Arbeitgebers, des Betriebsrates oder in Betrieben ohne Betriebsrat eines Drittels der Arbeitnehmer erfolgt, anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40033029","since":"2002-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40094094","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Mitwirkungsverpflichtung**
-§ 13. Die Arbeitgeber sowie die Anwartschaftsberechtigten sind verpflichtet, den MV-Kassen über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft sowie für die Prüfung von Auszahlungsansprüchen maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
+§ 13. Die Arbeitgeber sowie die Anwartschaftsberechtigten sind verpflichtet, den BV-Kassen über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft sowie für die Prüfung von Auszahlungsansprüchen maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40058984","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40094095","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **4. Abschnitt**
 **Leistungsrecht**
 **Anspruch auf Abfertigung**
-§ 14. (1) Der Anwartschaftsberechtigte hat bei Beendigung des Arbeitsverhältnisses gegen die MV-Kasse Anspruch auf eine Abfertigung.
-(2) Der Anspruch auf Auszahlung der Abfertigung besteht nicht bei Beendigung des Arbeitsverhältnisses infolge
-- 1. Kündigung durch den Anwartschaftsberechtigten, ausgenommen bei Kündigung während einer Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989,
-- 2. verschuldeter Entlassung,
-- 3. unberechtigten vorzeitigen Austritts oder
-- 4. sofern noch keine drei Einzahlungsjahre seit der ersten Beitragszahlung gemäß § 6 oder § 7 nach der erstmaligen Aufnahme der Erwerbstätigkeit im Rahmen eines Arbeitsverhältnisses oder der letztmaligen Auszahlung einer Abfertigung vergangen sind. Beitragszeiten nach § 6 oder § 7 sind zusammenzurechnen, unabhängig davon, ob sie bei einem oder mehreren Arbeitgebern zurückgelegt worden sind. Beitragszeiten nach § 6 oder § 7 aus zum Zeitpunkt der Geltendmachung des Anspruchs weiterhin aufrechten Arbeitsverhältnissen sind nicht einzurechnen.
-(3) Die Auszahlung dieser Abfertigung (Abs. 2) kann vom Anwartschaftsberechtigten erst bei Anspruch auf Auszahlung einer Abfertigung bei Beendigung eines oder mehrerer darauffolgender Arbeitsverhältnisse verlangt werden.
-(4) Die Auszahlung der Abfertigung kann jedenfalls verlangt werden
-- 1. bei Beendigung des Arbeitsverhältnisses nach Vollendung des Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder nach Vollendung des 62. Lebensjahres (Korridorpension nach § 4 Abs. 2 Allgemeines Pensionsgesetz - APG, BGBl. I Nr. 142/2004), wenn dieses Anfallsalter zum Zeitpunkt der Beendigung des Arbeitsverhältnisses niedriger ist als das Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder
-- 1a. bei Beendigung des Arbeitsverhältnisses und Inanspruchnahme einer Alterspension nach § 4 Abs. 3 APG oder
-- 2. wenn der Arbeitnehmer seit mindestens fünf Jahren in keinem Arbeitsverhältnis mehr steht, auf Grund dessen Beiträge nach diesem Bundesgesetz zu leisten sind.
-(5) Bei Tod des Anwartschaftsberechtigten gebührt die Abfertigung den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind keine solchen Erben vorhanden, fällt die Abfertigung in die Verlassenschaft gemäß § 531 des Allgemeinen Bürgerlichen Gesetzbuches, JGS. Nr. 946/1811.
-(6) Der Anwartschaftsberechtigte hat die von ihm beabsichtigte Verfügung über die Abfertigung der MV-Kasse schriftlich bekannt zu geben. Darin kann der Anwartschaftsberechtigte die MV-Kasse weiters beauftragen, auch die Auszahlung von Abfertigungen oder Verfügungen im Sinne des § 17 Abs. 1 über Abfertigungen aus anderen MV-Kassen zu veranlassen.
+§ 14. (1) Der Anwartschaftsberechtigte hat bei Beendigung des Arbeitsverhältnisses gegen die BV-Kasse Anspruch auf eine Abfertigung.
+(2) Der Anspruch auf eine Verfügung nach § 17 Abs. 1 über die Abfertigung besteht nicht bei Beendigung des Arbeitsverhältnisses
+- 1. durch Kündigung durch den Anwartschaftsberechtigten, ausgenommen bei Kündigung während einer Teilzeitbeschäftigung nach dem MSchG oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989,
+- 2. durch verschuldete Entlassung,
+- 3. durch unberechtigten vorzeitigen Austritt, oder
+- 4. sofern noch keine drei Einzahlungsjahre (36 Beitragsmonate) seit der ersten Beitragszahlung gemäß § 6 oder § 7 nach der erstmaligen Aufnahme der Erwerbstätigkeit im Rahmen eines Arbeitsverhältnisses oder der letztmaligen Verfügung (ausgenommen Verfügungen nach § 17 Abs. 1 Z 2 oder Z 3 oder Abs. 2a) über eine Abfertigung vergangen sind. Beitragszeiten nach § 6 oder § 7 sind zusammenzurechnen, unabhängig davon, ob sie bei einem oder mehreren Arbeitgebern zurückgelegt worden sind. Beitragszeiten nach § 6 oder § 7 aus zum Zeitpunkt der Geltendmachung des Anspruchs weiterhin aufrechten Arbeitsverhältnissen sind nicht einzurechnen. Für Abfertigungsbeiträge auf Grund einer Kündigungsentschädigung, einer Ersatzleistung nach dem Urlaubsgesetz, BGBl. Nr. 390/1976, oder auf Grund eines nach § 9 Abs. 1 AngG oder § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974 fortgezahlten Entgelts sind als Beitragszeiten auch Zeiten nach der Beendigung des Arbeitsverhältnisses in dem sich aus § 11 Abs. 1 oder Abs. 2 ASVG ergebenden Ausmaß anzurechnen.
+(3) Die Verfügung über diese Abfertigung (Abs. 2) kann vom Anwartschaftsberechtigten erst bei Anspruch auf Verfügung über eine Abfertigung bei Beendigung eines oder mehrerer darauf folgender Arbeitsverhältnisse verlangt werden.
+(4) Die Verfügung über die Abfertigung kann, sofern der Arbeitnehmer in keinem Arbeitsverhältnis steht, jedenfalls verlangt werden
+- 1. ab der Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes (Zeitpunkt der Zustellung des rechtskräftigen Bescheides), oder
+- 2. nach Vollendung des Anfallsalters für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder nach Vollendung des 62. Lebensjahres (Korridorpension nach § 4 Abs. 2 des Allgemeinen Pensionsgesetzes - APG, BGBl. I Nr. 142/2004), wenn dieses Anfallsalter zum Zeitpunkt der Beendigung des Arbeitsverhältnisses niedriger ist als das Anfallsalter für die vorzeitige Alterspension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes oder
+- 3. wenn für den Arbeitnehmer seit mindestens fünf Jahren keine Beiträge nach diesem Bundesgesetz oder gleichartigen österreichischen Rechtsvorschriften zu leisten sind.
+(4a) Besteht bei Beendigung eines Arbeitsverhältnisses, das nach Inanspruchnahme einer Eigenpension aus einer gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes begründet wurde, Anspruch auf eine Abfertigung, kann nur noch eine Verfügung nach § 17 Abs. 1 Z 1 oder 4 über die Abfertigung verlangt werden, ohne dass die in Abs. 2 festgelegten Voraussetzungen für die Verfügung über die Abfertigung vorliegen müssen. Gleiches gilt bei Beendigung eines geringfügigen Beschäftigungsverhältnisses gemäß § 5 Abs. 2 ASVG nach der Inanspruchnahme einer Eigenpension aus einer gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes, das vor diesem Zeitpunkt begründet wurde.
+(5) Bei Beendigung des Arbeitsverhältnisses durch den Tod des Anwartschaftsberechtigten gebührt die Abfertigung unabhängig vom Vorliegen der Voraussetzungen nach Abs. 2 dem Ehegatten sowie den Kindern (Wahl-, Pflege- und Stiefkinder) des Anwartschaftsberechtigten zu gleichen Teilen, sofern für diese Kinder zum Zeitpunkt des Todes des Anwartschaftsberechtigten Familienbeihilfe gemäß § 2 des Familienlastenausgleichsgesetzes (FLAG), BGBl. Nr. 376/1967 bezogen wird. Die anspruchsberechtigten Personen können nur die Auszahlung der Abfertigung verlangen. Diese haben den Auszahlungsanspruch innerhalb von drei Monaten ab dem Zeitpunkt des Todes des Anwartschaftsberechtigten gegenüber der BV-Kasse schriftlich geltend zu machen. Die Abfertigung ist binnen fünf Werktagen nach dem nächstfolgenden Monatsletzten nach Ablauf dieser Frist an die von der BV-Kasse festgestellten anspruchsberechtigten Personen mit schuldbefreiender Wirkung für die BV-Kasse auszuzahlen. Anspruchsberechtigte Personen, die ihren Anspruch innerhalb der Frist von drei Monaten gegenüber der BV-Kasse nicht geltend gemacht haben, können diesen Anspruch gegenüber dem Ehegatten oder den Kindern im Sinne des 1. Satzes, an die eine Abfertigung im Sinne des 3. Satzes bereits ausgezahlt wurde, anteilig geltend machen. Melden sich keine anspruchsberechtigten Personen binnen der dreimonatigen Frist, fällt die Abfertigung in die Verlassenschaft gemäß § 531 des Allgemeinen Bürgerlichen Gesetzbuches, JGS. Nr. 946/1811.
+(6) Der Anwartschaftsberechtigte hat die von ihm beabsichtigte Verfügung über die Abfertigung der BV-Kasse schriftlich bekannt zu geben. Darin kann der Anwartschaftsberechtigte die BV-Kasse weiters beauftragen, auch die Verfügungen im Sinne des § 17 Abs. 1 über Abfertigungen aus anderen BV-Kassen zu veranlassen.
+(7) Die BV-Kasse ist verpflichtet, begründete Einwendungen eines Arbeitnehmers im Zusammenhang mit der Beitragsleistung oder dem Abfertigungsanspruch und Urgenzen hinsichtlich von Kontonachrichten zu prüfen und, sofern die Ursache dafür nicht im eigenen Bereich liegt, unverzüglich dem jeweils zuständigen Träger der Krankenversicherung zur Klärung zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40033031","since":"2002-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40094096","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Höhe der Abfertigung**
-§ 15. Die Höhe der Abfertigung ergibt sich aus der Abfertigungsanwartschaft zum Ende jenes Monats, zu dem ein Anspruch gemäß § 16 fällig geworden ist, einschließlich einer allfälligen Garantieleistung gemäß § 24 bei Verfügung gemäß § 17 Abs. 1 Z 1, 3 und 4 oder Abs. 3.
+§ 15. Die Höhe der Abfertigung ergibt sich aus der Abfertigungsanwartschaft zum Ende jenes Monats, zu dem ein Anspruch gemäß § 16 fällig geworden ist, einschließlich einer allfälligen Garantieleistung gemäß § 24 bei Verfügung gemäß § 17 Abs. 1 Z 1, 3 und 4, Abs. 2a oder Abs. 3.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40033032","since":"2002-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40094097","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Fälligkeit der Abfertigung**
-§ 16. (1) Die Abfertigung ist binnen fünf Werktagen nach Ende des zweiten Monats nach Geltendmachung des Anspruchs gemäß § 14 Abs. 6 zur Zahlung fällig, wobei die Zweimonatsfrist frühestens mit Beendigung des Arbeitsverhältnisses zu laufen beginnt. Nach Zahlung hervorkommende, noch zu dieser Abfertigungsanwartschaft gehörige Beträge sind als Nachtragszahlung unverzüglich zur Zahlung fällig.
-(2) Der Anwartschaftsberechtigte kann die MV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 um ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die MV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
+§ 16. (1) Die Abfertigung ist am Ende des zweitfolgenden Kalendermonates nach der Geltendmachung des Anspruchs gemäß § 14 Abs. 6 fällig und binnen fünf Werktagen entsprechend der Verfügung des Arbeitnehmers nach § 17 Abs. 1 Z 1, 3 oder 4 zu leisten, wobei die Frist für die Fälligkeit frühestens mit dem Ende des Tages der Beendigung des Arbeitsverhältnisses oder der sich aus § 14 Abs. 4 oder § 17 Abs. 2a erster Satz ergebenden Zeitpunkte zu laufen beginnt. Nach Verfügungen gemäß § 17 Abs. 1 Z 1, 3 und 4 oder Auszahlungen nach § 17 Abs. 3 hervorkommende, noch zu dieser Abfertigungsanwartschaft gehörige Beträge sind als Nachtragszahlung unverzüglich fällig.
+(2) Der Anwartschaftsberechtigte kann die BV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 oder Abs. 2a ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die BV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40062848","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40094098","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Verfügungsmöglichkeiten des Anwartschaftsberechtigten über die Abfertigung**
-§ 17. (1) Nach Beendigung des Arbeitsverhältnisses kann der Anwartschaftsberechtigte, ausgenommen in den in § 14 Abs. 2 genannten Fällen
-- 1. die Auszahlung der Abfertigung als Kapitalbetrag verlangen;
-- 2. den gesamten Abfertigungsbetrag bis zum Vorliegen der Voraussetzungen des Abs. 3 weiterhin in der MV-Kasse veranlagen;
-- 3. die Übertragung des gesamten Abfertigungsbetrages in die MV-Kasse des neuen Arbeitgebers verlangen;
-- 4. die Überweisung der Abfertigung
-  - a) an ein Versicherungsunternehmen, bei dem der Arbeitnehmer bereits Versicherter im Rahmen einer betrieblichen Kollektivversicherung (§ 18f Versicherungsaufsichtgesetz, BGBl. Nr. 569/1978) ist oder an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 - EStG 1988, BGBl. Nr. 400), wobei abweichend von § 108b Abs. 1 Z 2 EStG 1988 vorgesehen werden kann, dass die Zusatzpension frühestens mit Vollendung des 40. Lebensjahres auszuzahlen ist oder
-  - b) an ein Kreditinstitut seiner Wahl zum ausschließlichen Zwecke des Erwerbs von Anteilen an einem Pensionsinvestmentfonds durch Abschluss eines unwiderruflichen Auszahlungsplans gemäß § 23g Abs. 2 Z 2 des Investmentfondsgesetzes - InvFG 1993, BGBl. Nr. 532, oder
-  - c) an eine Pensionskasse, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 des Pensionskassengesetzes - PKG, BGBl. Nr. 282/1990, ist, als Beitrag gemäß § 15 Abs. 3 Z 10 PKG
+§ 17. (1) Nach Beendigung des Arbeitsverhältnisses kann der Anwartschaftsberechtigte, ausgenommen in den in § 14 Abs. 2 genannten Fällen,
+- 1. die Auszahlung der gesamten Abfertigung als Kapitalbetrag verlangen;
+- 2. die Weiterveranlagung der gesamten Abfertigung bis zum Vorliegen der Voraussetzungen des Abs. 3 weiterhin in der BV-Kasse verlangen;
+- 3. die Übertragung der gesamten Abfertigung in die BV-Kasse des neuen Arbeitgebers oder in eine für die Selbständigenvorsorge ausgewählte BV-Kasse verlangen;
+- 4. die Überweisung der gesamten Abfertigung
+  - a) an ein Versicherungsunternehmen, bei dem der Arbeitnehmer bereits Versicherter im Rahmen einer betrieblichen Kollektivversicherung (§ 18f des Versicherungsaufsichtgesetzes, BGBl. Nr. 569/1978) ist oder an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400) oder
+  - b) an eine Pensionskasse oder an eine Einrichtung im Sinne des § 5 Z 4 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 PKG ist, als Beitrag gemäß § 15 Abs. 3 Z 10 PKG,
 verlangen.
-(2) Gibt der Anwartschaftsberechtigte die Erklärung über die Verwendung des Abfertigungsbetrages nicht binnen sechs Monaten nach Beendigung des Arbeitsverhältnisses ab, ist der Abfertigungsbetrag weiter zu veranlagen.
-(3) Gibt der Anwartschaftsberechtigte binnen zwei Monaten nach Beendigung des Arbeitsverhältnisses infolge Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung keine Erklärung über die Verwendung des Abfertigungsbetrages ab, so ist die Abfertigung als Kapitalbetrag auszuzahlen.
+(2) Gibt der Anwartschaftsberechtigte die Erklärung über die Verwendung des Abfertigungsbetrages nicht binnen sechs Monaten nach Beendigung des Arbeitsverhältnisses oder nach den sich aus § 14 Abs. 4 Z 2 oder 3 ergebenden Zeitpunkten ab, ist der Abfertigungsbetrag weiter zu veranlagen. Im Falle eines innerhalb der Verfügungsfrist eingeleiteten arbeitsgerichtlichen Verfahrens über abfertigungsrelevante Umstände (etwa Entgeltansprüche oder die Art der Beendigung des Arbeitsverhältnisses) kann der Arbeitnehmer entweder innerhalb der Frist nach dem ersten Satz oder innerhalb von sechs Monaten nach dem Eintritt der Rechtskraft des Gerichtsurteils verfügen.
+(2a) Der Anwartschaftsberechtigte kann, auch wenn die Voraussetzungen des § 14 Abs. 2 für eine Verfügung über die Abfertigung nicht vorliegen, sowie nach einer Verfügung im Sinne des Abs. 1 Z 2 (abweichend von Abs. 2) eine Verfügung über die gesamte Abfertigung in der jeweiligen BV-Kasse im Sinne des Abs. 1 Z 3 verlangen, wenn die Abfertigungsanwartschaft seit der Beendigung des Arbeitsverhältnisses mindestens drei Jahre beitragsfrei gestellt ist. Die Verfügung kann frühestens nach dem Ablauf der Dreijahresfrist vorgenommen werden.
+(3) Die BV-Kasse hat nach dem Ablauf von drei Monaten ab dem Zeitpunkt der Verständigung nach § 27 Abs. 4 über die Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes durch den Anwartschaftsberechtigten die Abfertigung als Kapitalbetrag zum Ende des Folgemonats (Fälligkeit der Abfertigung) auszuzahlen, sofern der Anwartschaftsberechtigte nicht vorher über die Abfertigung verfügt hat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40094102","since":"2007-12-29","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40094099","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **2. Teil**
 **1. Abschnitt**
@@ -205,7 +219,7 @@ verlangen.
 (3) Die gesetzliche Interessenvertretung der MV-Kassen hat für jede MV-Kasse eine MVK-Leitzahl zu vergeben und diese sowie die Firma der MV-Kasse und allfällige Änderungen dieser Daten dem Hauptverband der Sozialversicherungsträger bekannt zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40094103","since":"2007-12-29","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40094100","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Rechtsform und Geschäftsbeschränkungen**
 § 19. (1) Das Betriebliche Vorsorgekassengeschäft darf nur von Aktiengesellschaften oder von Gesellschaften mit beschränkter Haftung betrieben werden.
@@ -213,137 +227,145 @@ verlangen.
 (3) MV-Kassen dürfen keine Beteiligungen an anderen Unternehmen halten, sofern diese Unternehmen nicht operative oder sonstige mit dem Betrieblichen Vorsorgekassengeschäft verbundene Aufgaben wahrnehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40064752","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
+<!-- {"label":"§ 20","id":"NOR40094101","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Eigenmittel**
-§ 20. (1) Eine MV-Kasse muss jederzeit über anrechenbare Eigenmittel gemäß § 23 BWG in Höhe von 0,25 vH der Gesamtsumme der Abfertigungsanwartschaften verfügen.
-(2) Zusätzlich zu Abs. 1 sind von den Verwaltungskosten (§ 26 Abs. 1 und 2) mindestens 5 vH einer besonderen Rücklage zuzuführen, bis 1 vH der Gesamtsumme der Abfertigungsanwartschaften erreicht sind. Diese Rücklage darf nur zur Erfüllung der Kapitalgarantie (§ 24 Abs. 1) herangezogen werden.
-(3) Gewährt die MV-Kasse eine zusätzliche Zinsgarantie (§ 24 Abs. 2), so muss die MV-Kasse eine zusätzliche Rücklage in Höhe der mit dem Garantiefaktor multiplizierten Gesamtsumme der Abfertigungsanwartschaften bilden. Der Garantiefaktor wird mit der Hälfte des Garantiezinssatzes festgesetzt.
-(4) Sichert die MV-Kasse die Erfüllung der Kapitalgarantie (§ 24 Abs. 1) und/oder der Zinsgarantie (§ 24 Abs. 2) vollständig durch ein Kreditinstitut gemäß § 1 Abs. 1 oder § 9 Abs. 1 BWG ab, entfällt die Pflicht zur Bildung von Rücklagen gemäß Abs. 2 und/oder Abs. 3. Die Kosten dieser Absicherung dürfen nicht dem einer Veranlagungsgemeinschaft zugeordneten Vermögen angelastet werden. Bei befristeten Absicherungen hat die Absicherung auch sicherzustellen, dass die MV-Kasse zeitgleich mit dem Auslaufen der Absicherung über Rücklagen gemäß Abs. 2 und/oder Abs. 3 verfügt, die nicht geringer sein dürfen, als diese Rücklagen zu diesem Zeitpunkt bei einer gesetzeskonformen Dotierung ohne Inanspruchnahme der Absicherungsmöglichkeit dieses Absatzes wären. Die Vollständigkeit der Absicherung ist vom Bankprüfer der MV-Kasse zu prüfen und im bankaufsichtlichen Prüfungsbericht zu erläutern.
+§ 20. (1) Eine BV-Kasse muss jederzeit über anrechenbare Eigenmittel gemäß § 23 BWG in Höhe von 0,25 vH der Gesamtsumme der Abfertigungsanwartschaften verfügen.
+(2) Zusätzlich zu Abs. 1 sind von den Verwaltungskosten (§ 26 Abs. 1 und 2 sowie die von den Beiträgen nach § 70 2. und 3. Satz einzubehaltenden Verwaltungskosten) mindestens 5 vH einer besonderen Rücklage zuzuführen, bis 1 vH der Gesamtsumme der Abfertigungsanwartschaften erreicht sind. Diese Rücklage darf nur zur Erfüllung der Kapitalgarantie (§ 24 Abs. 1) herangezogen werden.
+(3) Gewährt die BV-Kasse eine zusätzliche Zinsgarantie (§ 24 Abs. 2), so muss die BV-Kasse eine zusätzliche Rücklage in Höhe der mit dem Garantiefaktor multiplizierten Gesamtsumme der Abfertigungsanwartschaften bilden. Der Garantiefaktor wird mit der Hälfte des Garantiezinssatzes festgesetzt.
+(4) Sichert die BV-Kasse die Erfüllung der Kapitalgarantie (§ 24 Abs. 1) und/oder der Zinsgarantie (§ 24 Abs. 2) vollständig durch ein Kreditinstitut gemäß § 1 Abs. 1 oder § 9 Abs. 1 BWG ab, entfällt die Pflicht zur Bildung von Rücklagen gemäß Abs. 2 und/oder Abs. 3. Die Kosten dieser Absicherung dürfen nicht dem einer Veranlagungsgemeinschaft zugeordneten Vermögen angelastet werden. Bei befristeten Absicherungen hat die Absicherung auch sicherzustellen, dass die BV-Kasse zeitgleich mit dem Auslaufen der Absicherung über Rücklagen gemäß Abs. 2 und/oder Abs. 3 verfügt, die nicht geringer sein dürfen, als diese Rücklagen zu diesem Zeitpunkt bei einer gesetzeskonformen Dotierung ohne Inanspruchnahme der Absicherungsmöglichkeit dieses Absatzes wären. Die Vollständigkeit der Absicherung ist vom Bankprüfer der BV-Kasse zu prüfen und im bankaufsichtlichen Prüfungsbericht zu erläutern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40033037","since":"2002-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40094104","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Aufsichtsrat**
-§ 21. (1) Der Aufsichtsrat einer MV-Kasse besteht aus vier von der General-/Hauptversammlung gewählten Vertretern des Nennkapitals und aus zwei von einer kollektivvertragsfähigen freiwilligen Interessenvertretung der Arbeitnehmer nominierten Arbeitnehmervertreter.
-(2) § 110 ArbVG gilt mit der Maßgabe, dass der Betriebsrat (Betriebsausschuss, Zentralbetriebsrat) der MV-Kasse berechtigt ist, zusätzlich zu den in Abs. 1 festgelegten Aufsichtsratssitzen einen Vertreter in den Aufsichtsrat zu entsenden.
+§ 21. (1) Der Aufsichtsrat einer BV-Kasse besteht aus vier von der General-/Hauptversammlung gewählten Vertretern des Nennkapitals und aus zwei von einer kollektivvertragsfähigen freiwilligen Interessenvertretung der Arbeitnehmer nominierten Arbeitnehmervertreter.
+(2) § 110 ArbVG gilt mit der Maßgabe, dass der Betriebsrat (Betriebsausschuss, Zentralbetriebsrat) der BV-Kasse berechtigt ist, zusätzlich zu den in Abs. 1 festgelegten Aufsichtsratssitzen einen Vertreter in den Aufsichtsrat zu entsenden.
 (3) Neben den in § 95 Abs. 5 AktG geregelten Geschäften bedürfen folgende weitere Geschäfte der Zustimmung des Aufsichtsrates:
 - 1. die Veranlagungsbestimmungen,
 - 2. die Gewährung einer Zinsgarantie (§ 24 Abs. 2),
 - 3. der Abschluss eines Dienstleistungsvertrages (§ 27 Abs. 1). Die Satzung/Der Gesellschaftsvertrag kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichtsrates vorbehalten.
-(4) Die Arbeitnehmervertreter im Aufsichtsrat der MV-Kassen üben ihre Funktion ehrenamtlich aus. Es darf ihnen daher nur Ersatz ihrer Barauslagen gewährt werden. Den von der General-/Hauptversammlung gewählten Aufsichtsratsmitgliedern in MV-Kassen darf neben dem Ersatz der Barauslagen ein angemessenes Entgelt für ihre Tätigkeit gewährt werden. Die Höhe dieses Entgeltes ist in der General-/Hauptversammlung festzulegen.
+(4) Die Arbeitnehmervertreter im Aufsichtsrat der BV-Kassen üben ihre Funktion ehrenamtlich aus. Es darf ihnen daher nur Ersatz ihrer Barauslagen gewährt werden. Den von der General-/Hauptversammlung gewählten Aufsichtsratsmitgliedern in BV-Kassen darf neben dem Ersatz der Barauslagen ein angemessenes Entgelt für ihre Tätigkeit gewährt werden. Die Höhe dieses Entgeltes ist in der General-/Hauptversammlung festzulegen.
 (5) Der Aufsichtsrat hat sich regelmäßig hinsichtlich der die Veranlagungsgemeinschaften betreffenden Geschäfte zu informieren und sich gemeinsam mit dem Vorstand über die Veranlagungspolitik zu beraten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40033038","since":"2002-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40094105","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Schutz von Bezeichnungen**
-§ 22. (1) Die Bezeichnungen “Mitarbeitervorsorgekasse”, “MV-Kasse” oder Wortverbindungen, die diese Bezeichnungen enthalten, dürfen im Firmenwortlaut, im Geschäftsverkehr und in der Werbung nur von MV-Kassen oder von an diesen mittelbar oder unmittelbar beteiligten Unternehmen zum Zweck der Vermittlung von Mitarbeitervorsorgekassengeschäften verwendet werden.
-(2) Die Werbung, die in irreführender Weise den Anschein erweckt, dass eine MV-Kasse betrieben wird, ist verboten.
+§ 22. (1) Die Bezeichnungen „Betriebliche Vorsorgekasse“, „BV-Kasse“ oder Wortverbindungen, die diese Bezeichnungen enthalten, dürfen im Firmenwortlaut, im Geschäftsverkehr und in der Werbung nur von BV-Kassen oder von an diesen mittelbar oder unmittelbar beteiligten Unternehmen zum Zweck der Vermittlung von Betriebliche Vorsorgekassengeschäften verwendet werden.
+(2) Die Werbung, die in irreführender Weise den Anschein erweckt, dass eine BV-Kasse betrieben wird, ist verboten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40033039","since":"2002-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40094106","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Erwerbsverbote**
-§ 23. Geschäftsleiter oder Mitglieder des Aufsichtsrates einer MV-Kasse dürfen weder Vermögenswerte aus dem einer Veranlagungsgemeinschaft zugeordneten Vermögen erwerben, noch der MV-Kasse Vermögenswerte, die dem Vermögen einer Veranlagungsgemeinschaft zugeordnet werden sollen, verkaufen. Gleiches gilt für die Depotbank sowie deren Geschäftsleiter oder Mitglieder des Aufsichtsrates.
+§ 23. Geschäftsleiter oder Mitglieder des Aufsichtsrates einer BV-Kasse dürfen weder Vermögenswerte aus dem einer Veranlagungsgemeinschaft zugeordneten Vermögen erwerben, noch der BV-Kasse Vermögenswerte, die dem Vermögen einer Veranlagungsgemeinschaft zugeordnet werden sollen, verkaufen. Gleiches gilt für die Depotbank sowie deren Geschäftsleiter oder Mitglieder des Aufsichtsrates.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40033040","since":"2002-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40094107","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **2. Abschnitt**
 **Organisatorische Rahmenbedingungen**
 **Garantie**
-§ 24. (1) In den Fällen des § 12 Abs. 3 und § 17 Abs. 1 Z 1, 3 und 4 sowie Abs. 3 beträgt der Mindestanspruch des Anwartschaftsberechtigten gegenüber der MV-Kasse
-- 1. die Summe der dieser MV-Kasse zugeflossenen Abfertigungsbeiträge zuzüglich
+§ 24. (1) In den Fällen des § 14 Abs. 5 und § 17 Abs. 1 Z 1, 3 und 4, Abs. 2a sowie Abs. 3 beträgt der Mindestanspruch des Anwartschaftsberechtigten gegenüber der BV-Kasse
+- 1. die Summe der dieser BV-Kasse zugeflossenen Abfertigungsbeiträge zuzüglich
 - 2. einer allenfalls übertragenen Altabfertigungsanwartschaft sowie
-- 3. der allenfalls aus einer anderen MV-Kasse übertragenen Abfertigungsanwartschaft.
-(2) Die MV-Kasse kann eine über das Mindestausmaß gemäß Abs. 1 hinausgehende Zinsgarantie gewähren. Dieser Garantiezinssatz muss für alle Anwartschaftsberechtigten gleich sein und darf nur für ein folgendes Geschäftsjahr geändert werden.
+- 3. der allenfalls aus einer anderen BV-Kasse übertragenen Abfertigungsanwartschaft.
+Bei Übertragung einer Abfertigungsanwartschaft gemäß § 12 Abs. 3 erhöht sich der Mindestanspruch gegenüber der neuen BV-Kasse im Ausmaß der der übertragenden BV-Kasse zugeflossenen Abfertigungsbeiträge.
+(2) Die BV-Kasse kann eine über das Mindestausmaß gemäß Abs. 1 hinausgehende Zinsgarantie gewähren. Dieser Garantiezinssatz muss für alle Anwartschaftsberechtigten gleich sein und darf nur für ein folgendes Geschäftsjahr geändert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40036159","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40094108","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Konten**
-§ 25. Die MV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Abfertigungsanspruches. Die Anwartschaftsberechtigten sind jährlich zum Bilanzstichtag sowie nach Beendigung eines Arbeitsverhältnisses, für das Beiträge geleistet wurden, schriftlich über
+§ 25. (1) Die BV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Abfertigungsanspruches.
+(2) Der Anwartschaftsberechtigte ist jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres binnen drei Monaten, nachdem die Lohnzetteldaten der BV-Kasse zur Verfügung gestellt wurden (§ 27 Abs. 5), schriftlich über
 - 1. die zum letzten Bilanzstichtag erworbene Abfertigungsanwartschaft,
 - 2. die für das Geschäftsjahr vom Arbeitgeber geleisteten Beiträge,
 - 3. die vom Anwartschaftsberechtigten zu tragenden Barauslagen und Verwaltungskosten,
 - 4. die zugewiesenen Veranlagungsergebnisse sowie
-- 5. die insgesamt erworbene Abfertigungsanwartschaft zum Bilanzstichtag bzw. zum Stichtag der Erstellung des Kontoauszuges
-zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer des Anwartschaftsberechtigten die für die Erfüllung der in Z 1 bis 5 angeführten Verpflichtungen erforderlichen Daten. Weiters hat die Information die Grundzüge der Veranlagungspolitik sowie die zum Abschlussstichtag gehaltenen Veranlagungen zu enthalten. Nach Maßgabe der vorhandenen technischen Möglichkeiten kann im gegenseitigen Einvernehmen dem Anwartschaftsberechtigten auf diese Information auch eine gesicherte elektronische Zugriffsmöglichkeit bei der MV-Kasse ermöglicht werden.
+- 5. die insgesamt erworbene Abfertigungsanwartschaft
+zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer des Anwartschaftsberechtigten die für die Erfüllung der in Z 1 bis 5 angeführten Verpflichtungen erforderlichen Daten. Weiters hat die Information die Grundzüge der Veranlagungspolitik sowie die zum Abschlussstichtag gehaltenen Veranlagungen zu enthalten.
+(3) Der Anwartschaftsberechtigte ist nach Beendigung eines Arbeitsverhältnisses, die eine Verfügung nach § 17 Abs. 1 begründet, binnen eines Monats nach der Verständigung über die Beendigungsart des Arbeitsverhältnisses durch den Hauptverband der österreichischen Sozialversicherungsträger von der BV-Kasse schriftlich über die Verfügungsmöglichkeiten gemäß den §§ 14 Abs. 6 und 17 Abs. 1 zu informieren. Die Information hat auch einen Hinweis darauf zu enthalten, dass die Höhe der Abfertigung erst nach Vorliegen sämtlicher Lohnzettel bei der BV-Kasse und nach der Gewinnzuweisung ermittelt werden kann. Bei Verfügungen gemäß § 17 Abs. 1 Z 1, 3 und 4 oder Auszahlungen gemäß § 17 Abs. 3 ist dem Anwartschaftsberechtigten zeitgleich mit der Auszahlung der Abfertigung eine schriftliche Information mit den Angaben gemäß Abs. 2 Z 1 bis 5 zu übermitteln.
+(4) Nach Maßgabe der vorhandenen technischen Möglichkeiten kann nach Zustimmung des Anwartschaftsberechtigten anstelle der schriftlichen Information gemäß Abs. 2 und Abs. 3 letzter Satz auch eine gesicherte elektronische Zugriffsmöglichkeit auf diese Information bei der BV-Kasse ermöglicht werden. Die Information gemäß Abs. 3 erster und zweiter Satz kann nach Zustimmung des Anwartschaftsberechtigten und Bekanntgabe einer elektronischen Zustelladresse anstelle der schriftlichen Information auch elektronisch zugestellt werden.
+(5) Die BV-Kasse haftet für die Richtigkeit der Kontonachrichten auf der Grundlage der von den Sozialversicherungsträgern im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu Verfügung gestellten Lohnzetteldaten.
+(6) Werden für eine Abfertigungsanwartschaft nach Beendigung des Arbeitsverhältnisses für einen ununterbrochenen Zeitraum von mindestens zwölf Monaten ab dem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, keine Beiträge geleistet, ist dem Anwartschaftsberechtigten abweichend von Abs. 2 jeweils nach jedem dritten Bilanzstichtag, gerechnet ab jenem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, eine Kontonachricht zu übermitteln. Verändert sich die Abfertigungsanwartschaft seit jenem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, um mehr als 30 €, ist dem Anwartschaftsberechtigten zu diesem Bilanzstichtag eine Kontonachricht zu übermitteln. Im Falle der gesicherten elektronischen Zugriffsmöglichkeit durch den Anwartschaftsberechtigten (Abs. 4) ist jährlich ein Kontoauszug zu erstellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40033042","since":"2002-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40094109","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Verwaltungskosten**
-§ 26. (1) Die MV-Kassen sind berechtigt, von den hereingenommenen Abfertigungsbeiträgen Verwaltungskosten abzuziehen. Diese Verwaltungskosten müssen prozentmäßig für sämtliche Beitragszahler einer MV-Kasse gleich sein und in einer Bandbreite zwischen 1 vH und 3,5 vH der Abfertigungsbeiträge festgesetzt werden.
-(2) Wird eine Altabfertigungsanwartschaft auf eine MV-Kasse übertragen (§ 47 oder gleichartige österreichische Rechtsvorschriften), so ist die MV-Kasse berechtigt, einen einmaligen Kostenbeitrag in Höhe von höchstens 1,5 vH des Übertragungswertes einzubehalten, wobei der Prozentsatz von der MV-Kasse einheitlich festgesetzt werden muss und der Kostenbeitrag den Betrag von 500 Euro je Altabfertigungsanwartschaft nicht übersteigen darf.
-(3) Für die Veranlagung des Abfertigungsvermögens sind MV-Kassen berechtigt,
+§ 26. (1) Die BV-Kassen sind berechtigt, von den hereingenommenen Abfertigungsbeiträgen Verwaltungskosten abzuziehen. Diese Verwaltungskosten müssen prozentmäßig für sämtliche Beitragszahler einer BV-Kasse gleich sein und in einer Bandbreite zwischen 1 vH und 3,5 vH der Abfertigungsbeiträge festgesetzt werden.
+(2) Wird eine Altabfertigungsanwartschaft auf eine BV-Kasse übertragen (§ 47 oder gleichartige österreichische Rechtsvorschriften), so ist die BV-Kasse berechtigt, einen einmaligen Kostenbeitrag in Höhe von höchstens 1,5 vH des Übertragungswertes einzubehalten, wobei der Prozentsatz von der BV-Kasse einheitlich festgesetzt werden muss und der Kostenbeitrag den Betrag von 500 Euro je Altabfertigungsanwartschaft nicht übersteigen darf.
+(3) Für die Veranlagung des Abfertigungsvermögens sind BV-Kassen berechtigt,
 - 1. Barauslagen, wie Depotgebühren, Bankspesen usw., weiter zu verrechnen, sofern diese im Beitrittsvertrag (§ 11 Abs. 2 Z 8 oder vergleichbare österreichische Rechtsvorschriften) genannt sind, sowie
 - 2. von den Veranlagungserträgen eine Vergütung für die Vermögensverwaltung einzubehalten, die 1 vH pro Geschäftsjahr und ab 1. Jänner 2005 0,8 vH pro Geschäftsjahr des veranlagten Abfertigungsvermögens nicht übersteigen darf. Wenn die Veranlagungserträge eines Geschäftsjahres für die Vergütung nicht ausreichen, ist der Unterschiedsbetrag auf neue Rechnung vorzutragen; eine Belastung des Abfertigungsvermögens ist nicht zulässig.
-(4) Die Übertragung der Abfertigungsanwartschaft von einer MV-Kasse auf eine andere MV-Kasse sowie die Auszahlung der Abfertigungsanwartschaft hat durch die übertragende und übernehmende oder auszahlende MV-Kasse verwaltungskostenfrei zu erfolgen. Im Zuge der Überweisung oder Auszahlung anfallende Barauslagen wie Bankspesen, Kosten einer Postanweisung oder Ähnliches dürfen jedoch verrechnet und einbehalten werden.
-(5) Der jeweils zuständige Träger der Krankenversicherung kann für die Einhebung und Weiterleitung der Beiträge eine Vergütung von höchstens 0,3 vH der eingehobenen Beiträge von der jeweiligen MV-Kasse einheben. Die MV-Kasse kann diese Vergütung als Barauslagen gemäß Abs. 3 Z 1 verrechnen.
+(4) Die Übertragung der Abfertigungsanwartschaft von einer BV-Kasse auf eine andere BV-Kasse sowie die Auszahlung der Abfertigungsanwartschaft hat durch die übertragende und übernehmende oder auszahlende BV-Kasse verwaltungskostenfrei zu erfolgen. Im Zuge der Überweisung oder Auszahlung anfallende Barauslagen wie Bankspesen, Kosten einer Postanweisung oder Ähnliches dürfen jedoch verrechnet und einbehalten werden.
+(5) Der jeweils zuständige Träger der Krankenversicherung kann für die Einhebung und Weiterleitung der Beiträge eine Vergütung von höchstens 0,3 vH der eingehobenen Beiträge von der jeweiligen BV-Kasse einheben. Die BV-Kasse kann diese Vergütung als Barauslagen gemäß Abs. 3 Z 1 verrechnen.
+(6) Die Sozialversicherungsträger sowie der Hauptverband der österreichischen Sozialversicherungsträger sind berechtigt, Investitionskosten sowie die laufenden Kosten für anfallende Investitionen für die Erstellung und Adaptierung der Software für die Verwaltung der Daten für die einzelnen BV-Kassen den BV-Kassen in Rechnung zu stellen, sofern vor der Erstellung oder Adaptierung im Einvernehmen mit den BV-Kassen die Notwendigkeit gemäß BMSVG, die Zweckmäßigkeit sowie die Kosten festgestellt und festgelegt wurden. Die BV-Kassen sind verpflichtet, diese festgestellten Kosten im Verhältnis ihrer Marktanteile ab Rechnungslegung binnen einem Monat zu ersetzen. Die einzelnen BV-Kassen können für diese Investitionskosten im Innenverhältnis im Wege der von ihnen gebildeten Plattform oder sonstiger gemeinsamer Einrichtungen die Modalitäten der Aufteilung nach den jeweiligen Marktanteilen festlegen, getrennt für Berechtigte nach dem 1. und 4. Teil sowie nach den Berechtigtengruppen gemäß § 62 Abs. 1 Z 1 bis 6 gesondert festlegen. Die Sozialversicherungsträger haben die notwendigen Daten der Plattform der Betrieblichen Vorsorgekassen zur Verfügung zu stellen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40048237","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40094110","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Kooperation**
-§ 27. (1) Die MV-Kasse ist verpflichtet, mit zumindest einem Versicherungsunternehmen, das zum Betrieb der Lebensversicherung berechtigt ist, und/oder zumindest einer Kapitalanlagegesellschaft, die zumindest einen Pensionsinvestmentfonds verwaltet, einen Dienstleistungsvertrag abzuschließen. Zweck dieses Dienstleistungsvertrages ist es, die Anwartschaftsberechtigten im Wege der MV-Kasse über die Möglichkeit der Überweisung der Abfertigung an ein Versicherungsunternehmen und/oder ein Kreditinstitut zum ausschließlichen Zwecke des Erwerbs von Anteilen an einem Pensionsinvestmentfonds gemäß § 17 Abs. 1 Z 4 oder gleichartigen österreichischen Rechtsvorschriften zu informieren. Weiters sind die MV-Kassen verpflichtet, auf die Möglichkeit der Überweisung der Abfertigung auf eine Pensionskasse in den Fällen einer bestehenden Anwartschaft im Rahmen eines Pensionskassenvertrages hinzuweisen.
-(2) Wenn ein Leistungsfall gemäß § 17 Abs. 1 Z 4 zu erwarten ist, ist die MV-Kasse berechtigt, dem Versicherungsunternehmen und/oder der Kapitalanlagegesellschaft gemäß Abs. 1 jene Daten in indirekt personenbezogener Form zur Verfügung zu stellen, die für eine ausreichend konkrete Information erforderlich sind. Die vom Versicherungsunternehmen und/oder der Kapitalanlagegesellschaft gemäß Abs. 1 erstellte Information ist von der MV-Kasse an den Anwartschaftsberechtigten rechtzeitig vor Auszahlung der Abfertigung zu übermitteln, wobei auch das informationserstellende Unternehmen zu bezeichnen ist.
+§ 27. (1) Die BV-Kasse ist verpflichtet, mit zumindest einem Versicherungsunternehmen, das zum Betrieb der Lebensversicherung berechtigt ist, einen Dienstleistungsvertrag abzuschließen. Zweck dieses Dienstleistungsvertrages ist es, die Anwartschaftsberechtigten im Wege der BV-Kasse über die Möglichkeit der Überweisung der Abfertigung an ein Versicherungsunternehmen gemäß § 17 Abs. 1 Z 4 oder gleichartigen österreichischen Rechtsvorschriften zu informieren. Weiters sind die BV-Kassen verpflichtet, auf die Möglichkeit der Überweisung der Abfertigung auf eine Pensionskasse in den Fällen einer bestehenden Anwartschaft im Rahmen eines Pensionskassenvertrages hinzuweisen.
+(2) Wenn ein Leistungsfall gemäß § 17 Abs. 1 Z 4 zu erwarten ist, ist die BV-Kasse berechtigt, dem Versicherungsunternehmen gemäß Abs. 1 jene Daten in indirekt personenbezogener Form zur Verfügung zu stellen, die für eine ausreichend konkrete Information erforderlich sind. Die vom Versicherungsunternehmen gemäß Abs. 1 erstellte Information ist von der BV-Kasse an den Anwartschaftsberechtigten rechtzeitig vor Auszahlung der Abfertigung zu übermitteln, wobei auch das die Information erstellende Unternehmen zu bezeichnen ist.
 (3) Der Anwartschaftsberechtigte ist hinsichtlich der Verwendung der Information gemäß Abs. 2 völlig frei.
-(4) Die Sozialversicherungsträger sind verpflichtet, die Fälle der Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung durch Anwartschaftsberechtigte sowie die Todesmeldungen, Stammdaten der Anwartschaftsberechtigten (Sozialversicherungsnummer, Name, Anschrift, Geburtsdatum, Geschlecht), Stammdaten des Arbeitgebers (DGNR, Firma, Anschrift), Beginn, Ende und Beendigungsgrund jedes Arbeitsverhältnisses eines Anwartschaftsberechtigten, MVK-Leitzahl pro Arbeitgeber (DGNR) in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen zur Verfügung zu stellen. Die Identität eines Anwartschaftsberechtigten kann abweichend von § 40 Abs. 1 BWG und mit Ausnahme jener Fälle, in denen der Anwartschaftsberechtigte in eine direkte Geschäftsbeziehung mit der MV-Kasse tritt, mittels der im Wege des Hauptverbandes der Sozialversicherungsträger der MV-Kasse gemeldeten Stammdaten des Anwartschaftsberechtigten festgestellt werden.
-(5) Die Sozialversicherungsträger sind verpflichtet, die jährlichen Beitragsgrundlagennachweise in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen zur Verfügung zu stellen. Bei unterjähriger Beendigung eines Arbeitsverhältnisses ist ein gesonderter Beitragsgrundlagennachweis von den Sozialversicherungsträgern in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen unverzüglich zur Verfügung zu stellen.
-(6) MV-Kassen dürfen die in Abs. 4 und 5 genannten Daten auch aus eigenem ausschließlich für Zwecke der Verwaltung der Anwartschaften sowie der Klärung und Abwicklung von Auszahlungstatbeständen von den Sozialversicherungsträgern im Wege des Hauptverbandes der Sozialversicherungsträger ermitteln. Für diese Zwecke darf von den Sozialversicherungsträgern ein Online-Zugriff eingeräumt werden.
-(7) Die MV-Kassen sind verpflichtet, dem Hauptverband auf automationsunterstütztem Wege unverzüglich den beitretenden Arbeitgeber und seine dazugehörenden Dienstgeberkontonummern sowie die Übertragung oder Auszahlung der Abfertigung für einen Arbeitnehmer zu melden.
-(8) Die jeweils zuständigen Träger der Krankenversicherung sind verpflichtet, die Beiträge nach den §§ 6 und 7 jeweils am Zehnten des zweitfolgenden Kalendermonats nach deren Fälligkeit (§ 6 Abs. 1 und 2) an die MV-Kasse unabhängig davon, ob der Arbeitgeber die Beiträge ordnungsgemäß geleistet hat, zur Gänze entsprechend den vorhandenen Beitragsnachweisungen (Abs. 5) abzuführen.
+(4) Die Sozialversicherungsträger sind verpflichtet, die Fälle der Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung durch Anwartschaftsberechtigte sowie die Todesmeldungen, Stammdaten der Anwartschaftsberechtigten (Sozialversicherungsnummer, Name, Anschrift, Geburtsdatum, Geschlecht), Stammdaten des Arbeitgebers (DGNR, Firma, Anschrift), Beginn, Ende und Beendigungsgrund jedes Arbeitsverhältnisses eines Anwartschaftsberechtigten, MVK-Leitzahl pro Arbeitgeber (DGNR) in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen BV-Kassen zur Verfügung zu stellen. Die Identität eines Anwartschaftsberechtigten kann abweichend von § 40 Abs. 1 BWG und mit Ausnahme jener Fälle, in denen der Anwartschaftsberechtigte in eine direkte Geschäftsbeziehung mit der BV-Kasse tritt, mittels der im Wege des Hauptverbandes der Sozialversicherungsträger der BV-Kasse gemeldeten Stammdaten des Anwartschaftsberechtigten festgestellt werden.
+(5) Die Sozialversicherungsträger sind verpflichtet, die jährlichen Lohnzetteldaten in automationsunterstützter Form im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen BV-Kassen zur Verfügung zu stellen. Bei unterjähriger Beendigung eines Arbeitsverhältnisses sind gesonderte Lohnzetteldaten von den Sozialversicherungsträgern in automationsunterstützter Form im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen BV-Kassen unverzüglich zur Verfügung zu stellen.
+(6) BV-Kassen dürfen die in Abs. 4 und 5 genannten Daten auch aus eigenem ausschließlich für Zwecke der Verwaltung der Anwartschaften sowie der Klärung und Abwicklung von Auszahlungstatbeständen von den Sozialversicherungsträgern im Wege des Hauptverbandes der Sozialversicherungsträger ermitteln. Für diese Zwecke darf von den Sozialversicherungsträgern ein Online-Zugriff eingeräumt werden.
+(6a) Die Sozialversicherungsträger sind verpflichtet, die BV-Kasse des Präsenzdienstleistenden, für den der Bund Beiträge nach § 7 Abs. 1 leistet, im Wege des Hauptverbandes der Sozialversicherungsträger dem Bundesministerium für Landesverteidigung in automationsunterstützter Form samt den Angaben, die zur Übermittlung der Beiträge an die BV-Kasse des bisherigen Arbeitgebers notwendig sind, mitzuteilen.
+(7) Die BV-Kassen sind verpflichtet, dem Hauptverband auf automationsunterstütztem Wege unverzüglich den beitretenden Arbeitgeber und seine dazugehörenden Dienstgeberkontonummern sowie die Übertragung oder Auszahlung der Abfertigung für einen Arbeitnehmer zu melden.
+(8) Die jeweils zuständigen Träger der Krankenversicherung sind verpflichtet, die Beiträge nach den §§ 6 und 7 jeweils am Zehnten des zweitfolgenden Kalendermonats nach deren Fälligkeit (§ 6 Abs. 1 und 2) an die BV-Kasse unabhängig davon, ob der Arbeitgeber die Beiträge ordnungsgemäß geleistet hat, zur Gänze entsprechend den vorhandenen Beitragsnachweisungen (Abs. 5) abzuführen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40064753","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 27a","id":"NOR40094111","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-**Zuweisungsverfahren bei Nichtauswahl der MV-Kasse durch den Arbeitgeber**
-§ 27a. (1) Das Zuweisungsverfahren ist hinsichtlich jener Arbeitgeber unverzüglich einzuleiten, die binnen der Frist nach § 10 Abs. 1 oder gleichartigen österreichischen Rechtsvorschriften noch keinen Beitrittsvertrag mit einer MV-Kasse abgeschlossen haben oder für die noch kein Verfahren nach § 97 Abs. 2 ArbVG, § 9 Abs. 2 oder gleichartigen österreichischen Rechtsvorschriften bei der Schlichtungsstelle eingeleitet worden ist. Der zuständige Träger der Krankenversicherung hat den Arbeitgeber schriftlich oder auf elektronischem Weg nach Maßgabe der vorhandenen technischen Möglichkeiten zur Auswahl einer MV-Kasse binnen drei Monaten nach der Zusendung des Schreibens beim Arbeitgeber unter gleichzeitigem Hinweis aufzufordern, dass im Fall der Nichtauswahl einer MV-Kasse binnen dieser Frist der Arbeitgeber einer MV-Kasse zugewiesen wird.
-(2) Wird binnen drei Monaten nach Zusendung des Schreibens nach Abs. 1 durch den Arbeitgeber ein Beitrittsvertrag mit der MV-Kasse abgeschlossen, endet das Zuweisungsverfahren. Wird binnen dieser Frist bei der Schlichtungsstelle ein Antrag über die Auswahl der MV-Kasse eingebracht, wird der Ablauf dieser Frist gehemmt. Der Arbeitgeber hat die Einleitung eines Verfahrens bei der Schlichtungsstelle dem Hauptverband der Sozialversicherungsträger unverzüglich zu melden.
-(3) Hat der Arbeitgeber binnen der Frist nach Abs. 1 noch keinen Beitrittsvertrag mit einer MV-Kasse abgeschlossen, hat der Hauptverband der Sozialversicherungsträger eine Zuweisung des Arbeitgebers zu einer MV-Kasse nach dem Zuweisungsmodus nach Abs. 4 und 5 vorzunehmen.
-(4) Am Zuweisungsverfahren haben alle konzessionierten MV-Kassen (§ 18 Abs. 1) teilzunehmen, es sei denn, seitens der Wirtschaftskammer Österreich werden dem Hauptverband der Sozialversicherungsträger jährlich bis spätestens 30. November (Meldezeitpunkt) für das darauf folgende Jahr die am Zuweisungsverfahren teilnehmenden MV-Kassen bekannt gegeben, wobei die Anzahl der für die Teilnahme am Zuweisungsverfahren bekannt gegebenen MV-Kassen mindestens mehr als die Hälfte der konzessionierten MV-Kassen betragen muss. Die MV-Kassen können ihre Teilnahme am Zuweisungsverfahren schriftlich bei der Wirtschaftskammer Österreich jährlich bis spätestens 15. November beantragen, wobei die fristgerecht beantragte Teilnahme von der Wirtschaftskammer Österreich nicht abgelehnt werden darf. Der Antrag auf Teilnahme gilt unwiderruflich für das darauf folgende Jahr. Der Wegfall der Konzession einer MV-Kasse ist hinsichtlich des Erfordernisses der Anzahl der teilnehmenden MV-Kassen nach dem zweiten Satz unbeachtlich.
-(5) Die Zuweisung der einzelnen Arbeitgeber hat nach dem folgenden Zuweisungsmodus entsprechend den zum Bilanzstichtag des vorangegangenen Geschäftsjahres bestehenden Marktanteilen der am Zuweisungsverfahren teilnehmenden MV-Kassen zu erfolgen, die nach der vom Hauptverband der Sozialversicherungsträger festgestellten Anzahl der einer MV-Kasse zugeordneten Dienstgeberkontonummern zu bemessen sind: Der Hauptverband der Sozialversicherungsträger hat eine Reihung aller zuzuweisenden Arbeitgeber nach dem Tag des jeweiligen Beginns des Arbeitsverhältnisses jenes Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hat, zu erstellen. Innerhalb der Gruppe der Arbeitgeber mit demselben Datum des Beginns des Arbeitsverhältnisses ist zusätzlich eine Reihung nach den Dienstgeberkontonummern der Arbeitgeber vorzunehmen. Die Zuweisung dieser Arbeitgeber zu den am Zuweisungsverfahren teilnehmenden MV-Kassen hat laufend nach der Reihung der Arbeitgeber auf die alphabetisch gereihten MV-Kassen prozentuell nach deren Marktanteilen in fiktiven Schritten zu jeweils 100 Arbeitgebern zu erfolgen. Der Hauptverband der Sozialversicherungsträger hat die MV-Kasse über die Zuweisung des Arbeitgebers zu informieren.
-(6) Dem Arbeitgeber ist im Fall der Zuweisung das Anbot der MV-Kasse zu einem Beitrittsvertrag nach § 11 oder gleichartigen österreichischen Rechtsvorschriften zu übermitteln. Der Beitrittsvertrag kommt mit dem Zugang des Anbots der MV-Kasse beim Arbeitgeber zu Stande. Das Anbot der MV-Kasse hat zu den gleichen Bedingungen wie für ihre sonst üblicherweise abgeschlossenen Beitrittsverträge mit anderen Arbeitgebern, insbesondere zu den gleichen Verwaltungskosten gemäß § 29 Abs. 2 Z 5, zu erfolgen.
-(7) Die Identität des Arbeitgebers, der gemäß Abs. 5 einer MV-Kasse zugewiesen wird, ist abweichend von § 40 Abs. 1 BWG mittels der im Wege des Hauptverbandes der Sozialversicherungsträger der MV-Kasse gemeldeten Stammdaten des Arbeitgebers (§ 27 Abs. 4) festzustellen.
+**Zuweisungsverfahren bei Nichtauswahl der BV-Kasse durch den Arbeitgeber**
+§ 27a. (1) Das Zuweisungsverfahren ist hinsichtlich jener Arbeitgeber unverzüglich einzuleiten, die binnen der Frist nach § 10 Abs. 1 oder gleichartigen österreichischen Rechtsvorschriften noch keinen Beitrittsvertrag mit einer BV-Kasse abgeschlossen haben oder für die noch kein Verfahren nach § 97 Abs. 2 ArbVG, § 9 Abs. 2 oder gleichartigen österreichischen Rechtsvorschriften bei der Schlichtungsstelle eingeleitet worden ist. Der zuständige Träger der Krankenversicherung hat den Arbeitgeber schriftlich oder auf elektronischem Weg nach Maßgabe der vorhandenen technischen Möglichkeiten zur Auswahl einer BV-Kasse binnen drei Monaten nach der Zusendung des Schreibens beim Arbeitgeber unter gleichzeitigem Hinweis aufzufordern, dass im Fall der Nichtauswahl einer BV-Kasse binnen dieser Frist der Arbeitgeber einer BV-Kasse zugewiesen wird.
+(2) Wird binnen drei Monaten nach Zusendung des Schreibens nach Abs. 1 durch den Arbeitgeber ein Beitrittsvertrag mit der BV-Kasse abgeschlossen, endet das Zuweisungsverfahren. Wird binnen dieser Frist bei der Schlichtungsstelle ein Antrag über die Auswahl der BV-Kasse eingebracht, wird der Ablauf dieser Frist gehemmt. Der Arbeitgeber hat die Einleitung eines Verfahrens bei der Schlichtungsstelle dem Hauptverband der Sozialversicherungsträger unverzüglich zu melden.
+(3) Hat der Arbeitgeber binnen der Frist nach Abs. 1 noch keinen Beitrittsvertrag mit einer BV-Kasse abgeschlossen, hat der Hauptverband der Sozialversicherungsträger eine Zuweisung des Arbeitgebers zu einer BV-Kasse nach dem Zuweisungsmodus nach Abs. 4 und 5 vorzunehmen.
+(4) Am Zuweisungsverfahren haben alle konzessionierten BV-Kassen (§ 18 Abs. 1) teilzunehmen, es sei denn, seitens der Wirtschaftskammer Österreich werden dem Hauptverband der Sozialversicherungsträger jährlich bis spätestens 30. November (Meldezeitpunkt) für das darauf folgende Jahr die am Zuweisungsverfahren teilnehmenden BV-Kassen bekannt gegeben, wobei die Anzahl der für die Teilnahme am Zuweisungsverfahren bekannt gegebenen BV-Kassen mindestens mehr als die Hälfte der konzessionierten BV-Kassen betragen muss. Die BV-Kassen können ihre Teilnahme am Zuweisungsverfahren schriftlich bei der Wirtschaftskammer Österreich jährlich bis spätestens 15. November beantragen, wobei die fristgerecht beantragte Teilnahme von der Wirtschaftskammer Österreich nicht abgelehnt werden darf. Der Antrag auf Teilnahme gilt unwiderruflich für das darauf folgende Jahr. Der Wegfall der Konzession einer BV-Kasse ist hinsichtlich des Erfordernisses der Anzahl der teilnehmenden BV-Kassen nach dem zweiten Satz unbeachtlich.
+(5) Die Zuweisung der einzelnen Arbeitgeber hat nach dem folgenden Zuweisungsmodus entsprechend den zum Bilanzstichtag des vorangegangenen Geschäftsjahres bestehenden Marktanteilen der am Zuweisungsverfahren teilnehmenden BV-Kassen zu erfolgen, die nach der vom Hauptverband der Sozialversicherungsträger festgestellten Anzahl der einer BV-Kasse zugeordneten Dienstgeberkontonummern zu bemessen sind: Der Hauptverband der Sozialversicherungsträger hat eine Reihung aller zuzuweisenden Arbeitgeber nach dem Tag des jeweiligen Beginns des Arbeitsverhältnisses jenes Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hat, zu erstellen. Innerhalb der Gruppe der Arbeitgeber mit demselben Datum des Beginns des Arbeitsverhältnisses ist zusätzlich eine Reihung nach den Dienstgeberkontonummern der Arbeitgeber vorzunehmen. Die Zuweisung dieser Arbeitgeber zu den am Zuweisungsverfahren teilnehmenden BV-Kassen hat laufend nach der Reihung der Arbeitgeber auf die alphabetisch gereihten BV-Kassen prozentuell nach deren Marktanteilen in fiktiven Schritten zu jeweils 100 Arbeitgebern zu erfolgen. Der Hauptverband der Sozialversicherungsträger hat die BV-Kasse über die Zuweisung des Arbeitgebers zu informieren.
+(6) Dem Arbeitgeber ist im Fall der Zuweisung das Anbot der BV-Kasse zu einem Beitrittsvertrag nach § 11 oder gleichartigen österreichischen Rechtsvorschriften zu übermitteln. Der Beitrittsvertrag kommt mit dem Zugang des Anbots der BV-Kasse beim Arbeitgeber zu Stande. Das Anbot der BV-Kasse hat zu den gleichen Bedingungen wie für ihre sonst üblicherweise abgeschlossenen Beitrittsverträge mit anderen Arbeitgebern, insbesondere zu den gleichen Verwaltungskosten gemäß § 29 Abs. 2 Z 5, zu erfolgen.
+(7) Die Identität des Arbeitgebers, der gemäß Abs. 5 einer BV-Kasse zugewiesen wird, ist abweichend von § 40 Abs. 1 BWG mittels der im Wege des Hauptverbandes der Sozialversicherungsträger der BV-Kasse gemeldeten Stammdaten des Arbeitgebers (§ 27 Abs. 4) festzustellen.
 (8) Für den Beitrittsvertrag nach Abs. 6 gelten § 12 Abs. 2 oder gleichartige österreichische Rechtsvorschriften mit der Maßgabe, dass die Frist für die Kündigung des Beitrittsvertrags drei Monate beträgt. Dies gilt nur für die Kündigung des Beitrittsvertrags zum nächsten oder übernächsten Bilanzstichtag nach dem zu Stande kommen des Beitrittsvertrags.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40033044","since":"2002-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40094112","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **3. Abschnitt**
 **Veranlagung**
 **Veranlagungsgemeinschaft**
-§ 28. (1) Die MV-Kasse hat für die Veranlagung der Abfertigungsbeiträge eine Veranlagungsgemeinschaft einzurichten.
+§ 28. (1) Die BV-Kasse hat für die Veranlagung der Abfertigungsbeiträge eine Veranlagungsgemeinschaft einzurichten.
 (2) Die Finanzmarktaufsichtsbehörde (FMA) kann frühestens drei Jahre nach In-Kraft-Treten dieses Bundesgesetzes und nach Anhörung der Oesterreichischen Nationalbank eine Verordnung erlassen, mit der
-- 1. die Bildung mehrerer Veranlagungsgemeinschaften durch jede MV-Kasse ermöglicht wird, wobei die zulässige Anzahl innerhalb einer Bandbreite von zwei bis vier Veranlagungsgemeinschaften festzusetzen ist, und
+- 1. die Bildung mehrerer Veranlagungsgemeinschaften durch jede BV-Kasse ermöglicht wird, wobei die zulässige Anzahl innerhalb einer Bandbreite von zwei bis vier Veranlagungsgemeinschaften festzusetzen ist, und
 - 2. Vorschriften hinsichtlich
   - a) der Mindestgröße der Veranlagungsgemeinschaften,
   - b) der Auswahl einer Veranlagungsgemeinschaft sowie
-  - c) des Wechsels zwischen den Veranlagungsgemeinschaften innerhalb einer MV-Kasse
+  - c) des Wechsels zwischen den Veranlagungsgemeinschaften innerhalb einer BV-Kasse
 erlassen werden.
 Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesministers für Finanzen.
 (3) Für jede Veranlagungsgemeinschaft sind Veranlagungsbestimmungen (§ 29) zu erstellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40048238","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40094113","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Veranlagungsbestimmungen**
-§ 29. (1) Die MV-Kasse hat Veranlagungsbestimmungen aufzustellen, die das Rechtsverhältnis der Anwartschaftsberechtigten zur MV-Kasse sowie zur Depotbank regeln. Nach Zustimmung des Aufsichtsrates der MV-Kasse sind sie der Depotbank zur Zustimmung vorzulegen. Die Veranlagungsbestimmungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Veranlagungsbestimmungen den berechtigten Interessen der Anwartschaftsberechtigten nicht widersprechen.
+§ 29. (1) Die BV-Kasse hat Veranlagungsbestimmungen aufzustellen, die das Rechtsverhältnis der Anwartschaftsberechtigten zur BV-Kasse sowie zur Depotbank regeln. Nach Zustimmung des Aufsichtsrates der BV-Kasse sind sie der Depotbank zur Zustimmung vorzulegen. Die Veranlagungsbestimmungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Veranlagungsbestimmungen den berechtigten Interessen der Anwartschaftsberechtigten nicht widersprechen.
 (2) Die Veranlagungsbestimmungen haben außer den sonst in diesem Bundesgesetz vorgeschriebenen Angaben Bestimmungen darüber zu enthalten:
 - 1. nach welchen Grundsätzen die Wertpapiere ausgewählt werden, die für das der Veranlagungsgemeinschaft zugeordnete Vermögen erworben werden;
 - 2. welcher Anteil des der Veranlagungsgemeinschaft zugeordneten Vermögens höchstens in Bankguthaben gehalten werden darf;
 - 3. ob und bejahendenfalls in welcher Höhe ein Mindestanteil des der Veranlagungsgemeinschaft zugeordneten Vermögens in Bankguthaben zu halten ist;
 - 4. welche Vergütung die Depotbank bei Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens erhält;
-- 5. die Höhe der Verwaltungskosten (§ 26).
-(3) Legt die MV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
+- 5. die Höhe der Verwaltungskosten (§§ 26 und 70).
+(3) Legt die BV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40080983","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40094114","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Veranlagungsvorschriften**
-§ 30. (1) Die MV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
+§ 30. (1) Die BV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
 (2) Die Veranlagung des einer Veranlagungsgemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
 - 1. Guthaben bei Kreditinstituten und Kassenbestände,
 - 2. Darlehen und Kredite, die bei Anwendung der Bestimmung des § 27 Abs. 3 Z 1 BWG einer Nullgewichtung unterliegen würden,
@@ -353,7 +375,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
   - a) dem II. Abschnitt des InvFG 1993 oder
   - b) dem III. Abschnitt des InvFG 1993
 zum Vertrieb berechtigt sind;
-- 6. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
+- 6. Immobilienfonds gemäß § 1 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
 (3) Die Veranlagungen des Abs. 2 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
 - 1. Vermögensgegenstände gemäß Abs. 2 Z 1 dürfen nur bis zu einer Höhe von 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens bei der gleichen Kreditinstitutsgruppe (§ 30 BWG) gehalten werden;
 - 2. Wertpapiere gemäß Abs. 2 Z 3 und 4, ausgenommen Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder einer sonstigen Regionalregierung eines anderen EWR-Mitgliedstaates,
@@ -396,37 +418,37 @@ zum Vertrieb berechtigt sind;
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungsgemeinschaften zugeordneten Vermögenswerte zum Abschlussstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlussstichtag und dem Tag der Aufstellung des Jahresabschlusses bekannt geworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40033048","since":"2002-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40094115","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Depotbank**
-§ 32. (1) Die MV-Kasse hat mit der Verwahrung der zu der Veranlagungsgemeinschaft gehörigen Wertpapiere und mit der Führung der zur Veranlagungsgemeinschaft gehörigen Konten eine Depotbank zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes (§ 1 Abs. 1 Z 5 BWG) berechtigt ist oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes bestellt werden. Die Bestellung und der Wechsel der Depotbank bedarf der Bewilligung der FMA. Sie darf nur erteilt werden, wenn anzunehmen ist, dass das Kreditinstitut die Erfüllung der Aufgaben einer Depotbank gewährleistet. Die Bestellung und der Wechsel der Depotbank ist zu veröffentlichen, die Veröffentlichung hat den Bewilligungsbescheid anzuführen.
-(2) Der Depotbank ist bei allen für ein Beitragsvermögen abgeschlossenen Geschäften unverzüglich der Gegenwert für die von ihr geführten Depots und Konten der Veranlagungsgemeinschaft zur Verfügung zu stellen. Die Depotbank zahlt die Ansprüche an die Begünstigten aus. Die der MV-Kasse nach den Veranlagungsbestimmungen für die Verwaltung zustehende Vergütung und der Ersatz für die mit der Verwaltung zusammenhängenden Aufwendungen sind von der Depotbank zu Lasten der für die Veranlagungsgemeinschaft geführten Konten zu bezahlen. Die Depotbank darf die ihr für die Verwahrung der Wertpapiere des Beitragsvermögens und für die Kontenführung zustehende Vergütung dem Beitragsvermögen anlasten. Bei diesen Maßnahmen kann die Depotbank nur auf Grund eines Auftrages der MV-Kasse handeln.
+§ 32. (1) Die BV-Kasse hat mit der Verwahrung der zu der Veranlagungsgemeinschaft gehörigen Wertpapiere und mit der Führung der zur Veranlagungsgemeinschaft gehörigen Konten eine Depotbank zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes (§ 1 Abs. 1 Z 5 BWG) berechtigt ist oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes bestellt werden. Die Bestellung und der Wechsel der Depotbank bedarf der Bewilligung der FMA. Sie darf nur erteilt werden, wenn anzunehmen ist, dass das Kreditinstitut die Erfüllung der Aufgaben einer Depotbank gewährleistet. Die Bestellung und der Wechsel der Depotbank ist zu veröffentlichen, die Veröffentlichung hat den Bewilligungsbescheid anzuführen.
+(2) Der Depotbank ist bei allen für ein Beitragsvermögen abgeschlossenen Geschäften unverzüglich der Gegenwert für die von ihr geführten Depots und Konten der Veranlagungsgemeinschaft zur Verfügung zu stellen. Die Depotbank zahlt die Ansprüche an die Begünstigten aus. Die der BV-Kasse nach den Veranlagungsbestimmungen für die Verwaltung zustehende Vergütung und der Ersatz für die mit der Verwaltung zusammenhängenden Aufwendungen sind von der Depotbank zu Lasten der für die Veranlagungsgemeinschaft geführten Konten zu bezahlen. Die Depotbank darf die ihr für die Verwahrung der Wertpapiere des Beitragsvermögens und für die Kontenführung zustehende Vergütung dem Beitragsvermögen anlasten. Bei diesen Maßnahmen kann die Depotbank nur auf Grund eines Auftrages der BV-Kasse handeln.
 (3) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 EO durch Klage Widerspruch zu erheben, wenn auf einen zu einer Veranlagungsgemeinschaft gehörigen Vermögenswert Exekution geführt wird, sofern es sich nicht um eine gemäß § 34 begründete Forderung gegen die Veranlagungsgemeinschaft handelt.
-(4) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben die Bestimmungen dieses Bundesgesetzes und die Veranlagungsbestimmungen und die Interessen der Begünstigten zu beachten. Die Depotbank haftet gegenüber der MV-Kasse und den Begünstigten für jede Schädigung, die durch ihre schuldhafte Pflichtverletzung verursacht worden ist.
+(4) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben die Bestimmungen dieses Bundesgesetzes und die Veranlagungsbestimmungen und die Interessen der Begünstigten zu beachten. Die Depotbank haftet gegenüber der BV-Kasse und den Begünstigten für jede Schädigung, die durch ihre schuldhafte Pflichtverletzung verursacht worden ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40048239","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
+<!-- {"label":"§ 33","id":"NOR40094116","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Ergebniszuweisung**
-§ 33. (1) Die Zuweisung der Veranlagungsergebnisse auf die Konten der Anwartschaftsberechtigten hat jährlich zum letzten Bilanzstichtag zu erfolgen. Bei unterjähriger Beendigung des Arbeitsverhältnisses des Anwartschaftsberechtigten, für das Beiträge an die MV-Kasse geleistet wurden, hat eine gesonderte Zuweisung der Veranlagungsergebnisse zum Ende jenes Monats zu erfolgen, zu dem ein Anspruch gemäß § 16 oder gleichartiger österreichischer Rechtsvorschriften fällig geworden ist.
-(2) Die Veranlagungsergebnisse sind auf die Anwartschaftsberechtigten in jenem Ausmaß zuzuteilen, das sich aus dem Verhältnis der Abfertigungsanwartschaft zum Jahresanfang zuzüglich der Abfertigungsbeiträge bis zum Stichtag der Ergebniszuweisung jedes Anwartschaftsberechtigten zur Gesamtsumme der so ermittelten Abfertigungsanwartschaften aller Anwartschaftsberechtigten ergibt. Die MV-Kasse kann Bedingungen für eine genauere Zuweisung der Erträgnisse in den Veranlagungsbestimmungen (§ 29 Abs. 3) festlegen. Dabei ist insbesondere auf den Zeitpunkt des Zahlungseinganges sowie auf die Höhe der Abfertigungsbeiträge, der übertragenen Abfertigungsanwartschaften und der übertragenen Altabfertigungsanwartschaften abzustellen.
+§ 33. (1) Die Zuweisung der Veranlagungsergebnisse auf die Konten der Anwartschaftsberechtigten hat jährlich zum letzten Bilanzstichtag zu erfolgen. Bei Verfügungen nach § 17 Abs. 1 Z 1, 3 und 4, Abs. 2a oder bei Auszahlungen nach § 17 Abs. 3 hat eine gesonderte Zuweisung der Veranlagungsergebnisse zum Ende jenes Monats zu erfolgen, zu dem ein Anspruch nach den §§ 14 Abs. 5, 16 oder 17 Abs. 3 oder gleichartiger österreichischer Rechtsvorschriften fällig geworden ist.
+(2) Die Veranlagungsergebnisse sind auf die Anwartschaftsberechtigten in jenem Ausmaß zuzuteilen, das sich aus dem Verhältnis der Abfertigungsanwartschaft zum Jahresanfang zuzüglich der Abfertigungsbeiträge bis zum Stichtag der Ergebniszuweisung jedes Anwartschaftsberechtigten zur Gesamtsumme der so ermittelten Abfertigungsanwartschaften aller Anwartschaftsberechtigten ergibt. Die BV-Kasse kann Bedingungen für eine genauere Zuweisung der Erträgnisse in den Veranlagungsbestimmungen (§ 29 Abs. 3) festlegen. Dabei ist insbesondere auf den Zeitpunkt des Zahlungseinganges sowie auf die Höhe der Abfertigungsbeiträge, der übertragenen Abfertigungsanwartschaften und der übertragenen Altabfertigungsanwartschaften abzustellen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40033050","since":"2002-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR40094117","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **4. Abschnitt**
 **Schutzbestimmungen**
 **Haftungsverhältnisse**
-§ 34. (1) Zur Sicherstellung oder zur Hereinbringung von Verbindlichkeiten, die von der MV-Kasse für das der von ihr verwalteten Veranlagungsgemeinschaft zugeordnete Vermögen wirksam begründet wurden, kann nur auf dieses Exekution geführt werden.
-(2) Zur Sicherstellung oder Hereinbringung von Verbindlichkeiten, die von der MV-Kasse nicht für das der von ihr verwalteten Veranlagungsgemeinschaft zugeordnete Vermögen begründet wurden, kann auf dieses nicht Exekution geführt werden.
+§ 34. (1) Zur Sicherstellung oder zur Hereinbringung von Verbindlichkeiten, die von der BV-Kasse für das der von ihr verwalteten Veranlagungsgemeinschaft zugeordnete Vermögen wirksam begründet wurden, kann nur auf dieses Exekution geführt werden.
+(2) Zur Sicherstellung oder Hereinbringung von Verbindlichkeiten, die von der BV-Kasse nicht für das der von ihr verwalteten Veranlagungsgemeinschaft zugeordnete Vermögen begründet wurden, kann auf dieses nicht Exekution geführt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40033051","since":"2002-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40094118","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Verfügungsbeschränkungen**
 § 35. (1) Die in der Veranlagungsgemeinschaft zusammengefassten Vermögenswerte können rechtswirksam weder verpfändet oder sonst belastet noch zur Sicherung übereignet oder abgetreten werden.
 (2) Kurssicherungsgeschäfte sind nur zulässig, wenn sie als Nebengeschäfte im Zusammenhang mit Veranlagungen gemäß § 30 zu deren Absicherung dienen.
-(3) Forderungen gegen die MV-Kasse und Forderungen, die zu der Veranlagungsgemeinschaft gehören, können rechtswirksam nicht gegeneinander aufgerechnet werden.
+(3) Forderungen gegen die BV-Kasse und Forderungen, die zu der Veranlagungsgemeinschaft gehören, können rechtswirksam nicht gegeneinander aufgerechnet werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40033052","since":"2002-07-01"} -->
@@ -436,10 +458,10 @@ zum Vertrieb berechtigt sind;
 (2) Durch die Konkurseröffnung enden die Vertragsverhältnisse aus den Beitrittsverträgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40033053","since":"2002-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40094119","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Kurator**
-§ 37. (1) Das Konkursgericht hat bei Konkurseröffnung einen Kurator zur Geltendmachung der Ansprüche aus den Beitrittsverträgen gegen die MV-Kasse zu bestellen. Ansprüche aus den Beitrittsverträgen gegen die MV-Kasse können nur vom Kurator geltend gemacht werden. Der Kurator ist verpflichtet, die Begünstigten auf ihr Verlangen vor Anmeldung des Anspruches zu hören. Die aus den Büchern der MV-Kasse feststellbaren Ansprüche gelten als angemeldet.
+§ 37. (1) Das Konkursgericht hat bei Konkurseröffnung einen Kurator zur Geltendmachung der Ansprüche aus den Beitrittsverträgen gegen die BV-Kasse zu bestellen. Ansprüche aus den Beitrittsverträgen gegen die BV-Kasse können nur vom Kurator geltend gemacht werden. Der Kurator ist verpflichtet, die Begünstigten auf ihr Verlangen vor Anmeldung des Anspruches zu hören. Die aus den Büchern der BV-Kasse feststellbaren Ansprüche gelten als angemeldet.
 (2) Der Masseverwalter hat dem Kurator auf Verlangen der Anwartschaftsberechtigten Einsicht in die Bücher und Aufzeichnungen des Unternehmens zu gewähren.
 (3) Der Kurator hat gegen die Konkursmasse Anspruch auf Ersatz seiner Barauslagen und auf eine angemessene Vergütung seiner Mühewaltung. § 125 KO gilt sinngemäß.
 
@@ -452,43 +474,42 @@ zum Vertrieb berechtigt sind;
 (3) Soweit die den Anwartschaftsberechtigten aus dem Beitrittsvertrag zustehenden Ansprüche gemäß Abs. 2 nicht zur Gänze befriedigt wurden, gehen sie den übrigen Konkursforderungen vor.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40033055","since":"2002-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR40094120","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **5. Abschnitt**
 **Aufsichtsrechtliche Vorschriften**
 **Meldungen**
-§ 39. (1) Ergänzend zu den in § 74 BWG vorgesehenen Meldungen haben die MV-Kassen binnen vier Wochen nach Ablauf eines jeden Kalendervierteljahres der FMA und der Oesterreichischen Nationalbank Quartalsausweise, mit denen die Einhaltung der §§ 20 und 30 nachgewiesen wird, entsprechend der in der Verordnung gemäß Abs. 3 vorgesehenen Gliederung zu übermitteln.
+§ 39. (1) Ergänzend zu den in § 74 BWG vorgesehenen Meldungen haben die BV-Kassen binnen vier Wochen nach Ablauf eines jeden Kalendervierteljahres der FMA und der Oesterreichischen Nationalbank Quartalsausweise, mit denen die Einhaltung der §§ 20 und 30 nachgewiesen wird, entsprechend der in der Verordnung gemäß Abs. 3 vorgesehenen Gliederung zu übermitteln.
 (2) Die Oesterreichische Nationalbank hat auf Grund der Quartalsausweise zur Einhaltung der Bestimmungen des § 20 der FMA gutachtliche Äußerungen zu erstatten.
 (3) Die FMA hat die Gliederung der Quartalsausweise durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionsfähigen MV-Kassenwesen Bedacht zu nehmen. Sie ist ermächtigt, durch Verordnung auf die Übermittlung nach Abs. 1 an sie zu verzichten. Verordnungen der FMA nach diesem Absatz erfordern die Zustimmung des Bundesministers für Finanzen.
 (4) Die Meldungen nach Abs. 1 sind in standardisierter Form mittels elektronischer Übermittlung oder elektronischer Datenträger zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen entsprechen.
 (5) Vor Erlassung von Verordnungen gemäß Abs. 3 ist die Oesterreichische Nationalbank anzuhören.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40033056","since":"2002-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR40094121","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Jahresabschluss und Rechenschaftsbericht**
-§ 40. (1) Das Geschäftsjahr der MV-Kasse und der Veranlagungsgemeinschaften ist das Kalenderjahr.
-(2) Neben der Bilanz und der Gewinn- und Verlustrechnung der MV-Kasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen der Veranlagungsgemeinschaft in zusammengefasster Form enthalten sind, ist für jede Veranlagungsgemeinschaft ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Bankprüfer der MV-Kasse zu prüfen.
-(3) Die Bilanz sowie die Gewinn- und Verlustrechnung der MV-Kasse sind entsprechend der Gliederung der in der Anlage 1 enthaltenen Formblätter aufzustellen. Der Rechenschaftsbericht jeder Veranlagungsgemeinschaft ist entsprechend der Gliederung der in der Anlage 2 enthaltenen Formblätter aufzustellen. Die FMA kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften dies erfordern.
+§ 40. (1) Das Geschäftsjahr der BV-Kasse und der Veranlagungsgemeinschaften ist das Kalenderjahr.
+(2) Neben der Bilanz und der Gewinn- und Verlustrechnung der BV-Kasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen der Veranlagungsgemeinschaft in zusammengefasster Form enthalten sind, ist für jede Veranlagungsgemeinschaft ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Bankprüfer der BV-Kasse zu prüfen.
+(3) Die Bilanz sowie die Gewinn- und Verlustrechnung der BV-Kasse sind entsprechend der Gliederung der in der Anlage 1 enthaltenen Formblätter aufzustellen. Der Rechenschaftsbericht jeder Veranlagungsgemeinschaft ist entsprechend der Gliederung der in der Anlage 2 enthaltenen Formblätter aufzustellen. Die FMA kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften dies erfordern.
 (4) Der Bankprüfer hat diejenigen Teile des Prüfungsberichtes über den Jahresabschluss, die sich auf die Posten Aktiva, Pos. D. und Passiva, Pos. F. der Anlage 1, Formblatt A, sowie auf Pos. A. der Anlage 1, Formblatt B, beziehen, gesondert bei den jeweiligen Veranlagungsgemeinschaften zu erläutern. Eine gesonderte Erläuterung der die Veranlagungsgemeinschaften betreffenden Posten hat im Prüfungsbericht über die Bilanz und die Gewinn- und Verlustrechnung zu unterbleiben.
 (5) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungsgemeinschaft keine Einwendungen zu erheben, so hat der Bankprüfer dies durch folgenden Vermerk zu bestätigen: “Die Buchführung und der Abschluss entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungsgemeinschaft.”
 (6) Die geprüften Rechenschaftsberichte der Veranlagungsgemeinschaften und der Prüfungsbericht über die Rechenschaftsberichte der Veranlagungsgemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen.
-(7) Die Rechenschaftsberichte der Veranlagungsgemeinschaften sind den Mitgliedern des Aufsichtsrates der MV-Kasse sowie für die jeweilige Veranlagungsgemeinschaft auf Verlangen den beitragsleistenden Arbeitgebern und den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung des Rechenschaftsberichtes.
+(7) Die Rechenschaftsberichte der Veranlagungsgemeinschaften sind den Mitgliedern des Aufsichtsrates der BV-Kasse sowie für die jeweilige Veranlagungsgemeinschaft auf Verlangen den beitragsleistenden Arbeitgebern und den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung des Rechenschaftsberichtes.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40033057","since":"2002-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40094123","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-**Übertragung des einer Veranlagungsgemeinschaft zugeordneten**
-**Vermögens**
-§ 41. (1) Die FMA hat das einer Veranlagungsgemeinschaft zugeordnete Vermögen mittels Bescheid auf eine andere MV-Kasse nach Einholung von deren Zustimmung zu übertragen, wenn
-- 1. die Konzession der die Veranlagungsgemeinschaft verwaltenden MV-Kasse zurückgenommen wird oder erlischt;
-- 2. der Antrag auf Eröffnung des Konkurses der die Veranlagungsgemeinschaft verwaltenden MV-Kasse gestellt wird;
-- 3. von der MV-Kasse die Konzession zurückgelegt wird oder
-- 4. ein Antrag auf Auflösung der MV-Kasse bewilligt wird.
-(2) Die Zurücklegung der Konzession ist nur dann rechtswirksam möglich, wenn die MV-Kasse hinsichtlich der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens eine andere MV-Kasse namhaft gemacht hat und deren Zustimmung der FMA nachgewiesen wurde.
-(3) Die Auflösung der MV-Kasse und die Übertragung des der Veranlagungsgemeinschaft zugeordneten Vermögens sind im Amtsblatt zur Wiener Zeitung zu verlautbaren.
-(4) Die Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens auf eine andere MV-Kasse bewirkt deren Eintritt in alle von der früheren MV-Kasse für die Veranlagungsgemeinschaft abgeschlossenen Verträge im Wege der Gesamtrechtsnachfolge.
-(5) Die FMA hat bis zur Durchführung der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere MV-Kasse nach Einholung deren Zustimmung anzuordnen.
+**Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens**
+§ 41. (1) Die FMA hat das einer Veranlagungsgemeinschaft zugeordnete Vermögen mittels Bescheid auf eine andere BV-Kasse nach Einholung von deren Zustimmung zu übertragen, wenn
+- 1. die Konzession der die Veranlagungsgemeinschaft verwaltenden BV-Kasse zurückgenommen wird oder erlischt;
+- 2. der Antrag auf Eröffnung des Konkurses der die Veranlagungsgemeinschaft verwaltenden BV-Kasse gestellt wird;
+- 3. von der BV-Kasse die Konzession zurückgelegt wird oder
+- 4. ein Antrag auf Auflösung der BV-Kasse bewilligt wird.
+(2) Die Zurücklegung der Konzession ist nur dann rechtswirksam möglich, wenn die BV-Kasse hinsichtlich der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens eine andere BV-Kasse namhaft gemacht hat und deren Zustimmung der FMA nachgewiesen wurde.
+(3) Die Auflösung der BV-Kasse und die Übertragung des der Veranlagungsgemeinschaft zugeordneten Vermögens sind im Amtsblatt zur Wiener Zeitung zu verlautbaren.
+(4) Die Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens auf eine andere BV-Kasse bewirkt deren Eintritt in alle von der früheren BV-Kasse für die Veranlagungsgemeinschaft abgeschlossenen Verträge im Wege der Gesamtrechtsnachfolge.
+(5) Die FMA hat bis zur Durchführung der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere BV-Kasse nach Einholung deren Zustimmung anzuordnen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40064754","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
@@ -497,22 +518,22 @@ zum Vertrieb berechtigt sind;
 § 42. Der Bundesminister für Finanzen hat einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Der Staatskommissär und dessen Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40033059","since":"2002-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40094125","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Verfahrens- und Strafbestimmungen**
-§ 43. (1) Die FMA hat den MV-Kassen, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 BWG oder bei Überschuldung der MV-Kasse, für folgende Beträge Zinsen vorzuschreiben:
+§ 43. (1) Die FMA hat den BV-Kassen, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 BWG oder bei Überschuldung der BV-Kasse, für folgende Beträge Zinsen vorzuschreiben:
 - 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß § 20, gerechnet pro Jahr, für 30 Tage;
 - 2. 5 vH der Überschreitung einer Veranlagungsgrenze gemäß § 30, gerechnet pro Jahr, für 30 Tage.
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen und dürfen nicht dem der Veranlagungsgemeinschaft zugeordneten Vermögen angelastet werden.
-(3) Die MV-Kassen haben der FMA
+(3) Die BV-Kassen haben der FMA
 - 1. Unterschreitungen der erforderlichen Eigenmittel gemäß § 20 sowie
 - 2. Überschreitungen einer Veranlagungsgrenze gemäß § 30
 unverzüglich bekannt zu geben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40076247","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 44","id":"NOR40094126","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer MV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 45
@@ -525,12 +546,12 @@ Begehung mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
 (3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40080984","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 46","id":"NOR40094128","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **3. Teil**
-**In-Kraft-Treten, Übergangsrecht**
-**In-Kraft-Treten**
-§ 46. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft und ist auf Arbeitsverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt. Durch Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Finanzen kann bei Vorliegen der organisatorischen Voraussetzungen bei den MV-Kassen und den Sozialversicherungsträgern die Einbeziehung von Arbeitsverhältnissen in den Anwendungsbereich dieses Bundesgesetzes auch hinsichtlich Abs. 2 bis 4 sowie der §§ 47 und 48 vorverlegt werden.
+**Übergangsrecht**
+**Zeitlicher Geltungsbereich**
+§ 46. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft und ist auf Arbeitsverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt. Durch Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Finanzen kann bei Vorliegen der organisatorischen Voraussetzungen bei den BV-Kassen und den Sozialversicherungsträgern die Einbeziehung von Arbeitsverhältnissen in den Anwendungsbereich dieses Bundesgesetzes auch hinsichtlich Abs. 2 bis 4 sowie der §§ 47 und 48 vorverlegt werden.
 (2) Abweichend von Abs. 1 ist dieses Bundesgesetz auf journalistische oder programmgestaltende Arbeitnehmer im Sinne des § 32 Abs. 4 des ORF-Gesetzes, BGBl. I Nr. 83/2001, die bereits vor dem 1. Jänner 2003 erstmalig ein befristetes Arbeitsverhältnis im Sinne des § 32 Abs. 5 ORF-Gesetz mit dem ORF begonnen haben, nicht anzuwenden.
 (3) Die Abfertigungsregelungen nach dem Angestelltengesetz, dem Arbeiter-Abfertigungsgesetz, dem Gutsangestelltengesetz, dem Hausgehilfen- und Hausangestelltengesetz, den allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB) sowie kollektivvertragliche Abfertigungsbestimmungen gelten weiter, wenn nach dem 31. Dezember 2002
 - 1. auf Grund von Wiedereinstellungszusagen oder Wiedereinstellungsvereinbarungen unterbrochene Arbeitsverhältnisse unter Anrechnung von Vordienstzeiten bei dem selben Arbeitgeber fortgesetzt werden oder
@@ -538,25 +559,19 @@ Begehung mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
 - 3. unterbrochene Arbeitsverhältnisse unter Anrechnung von Vordienstzeiten bei dem selben Arbeitgeber fortgesetzt werden und durch eine am 1. Juli 2002 anwendbare Bestimmung in einem Kollektivvertrag die Anrechnung von Vordienstzeiten für die Abfertigung festgesetzt wird,
 es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (4) Wird das Dienstverhältnis eines Dienstnehmers nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, nach dem 31. Dezember 2002 mit dem Ende der Gesetzgebungsperiode beendet und schließt dieser Dienstnehmer in den unmittelbar folgenden Gesetzgebungsperioden neuerlich ein solches Dienstverhältnis zum selben Mitglied des Nationalrates ab, gelten die Abfertigungsregelungen nach dem Angestelltengesetz weiter, es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
-(5) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
-(6) § 14 Abs. 4 Z 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
-(7) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
-(8) Die §§ 6 Abs. 2 und 2a, 9 samt Überschrift, 10, 12 Abs. 4, 27a samt Überschrift, 42 erster Satz und 49 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2005 treten mit 1. Juli 2005 in Kraft. Eine Änderung der Zahlungsweise nach § 6 Abs. 2a kann erst für Beitragszeiträume nach dem 31. Dezember 2005 wirksam werden. Die §§ 10 und 27a sind auch auf Beitragszeiträume nach den §§ 6 und 7 anzuwenden, die vor dem In-Kraft-Treten dieses Bundesgesetzes begonnen haben. An jene Arbeitgeber, für die der Beginn des Arbeitsverhältnisses des Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hatte, vor dem 1. Jänner 2005 liegt, sind die Aufforderungsschreiben nach § 27a Abs. 1 bis spätestens 31. August 2005 zu versenden. Die Zuweisungen dieser Arbeitgeber zu einer MV-Kasse haben nach Verstreichen der Frist von drei Monaten nach § 27a Abs. 1, spätestens aber beginnend mit 1. Dezember 2005 zu erfolgen. Für das Jahr 2005 ist eine Meldung der Wirtschaftskammer Österreich im Sinne des § 27a Abs. 4 bis spätestens 31. Juli 2005, ein Antrag der MV-Kasse im Sinne des § 27a Abs. 4 bis spätestens 15. Juli 2005, zu übermitteln.
-(9) § 20 Abs. 4 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 tritt mit 1. Juli 2005 in Kraft.
-(10) § 30 Abs. 3 Z 8 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40033063","since":"2002-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40094129","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Übergangsbestimmungen**
 § 47. (1) Für zum 31. Dezember 2002 bestehende Arbeitsverhältnisse kann ab 1. Jänner 2003 in einer schriftlichen Vereinbarung zwischen Arbeitgeber und Arbeitnehmer ab einem zu vereinbarenden Stichtag für die weitere Dauer des Arbeitsverhältnisses die Geltung dieses Bundesgesetzes anstelle der Abfertigungsregelungen nach dem Angestelltengesetz, dem Arbeiter-Abfertigungsgesetz, dem Gutsangestelltengesetz, dem ORF-Gesetz, den allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB) und dem Hausgehilfen- und Hausangestelltengesetz festgelegt werden.
 (2) Falls in der Vereinbarung nach Abs. 1 keine Übertragung der Altabfertigungsanwartschaft nach Abs. 3 festgelegt wird, finden auf die Altabfertigungsanwartschaft bis zum Stichtag weiterhin die Abfertigungsbestimmungen nach dem Angestelltengesetz, dem Arbeiter-Abfertigungsgesetz und dem Gutsangestelltengesetz, dem ORF-Gesetz, den allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB), die Bestimmungen über das außerordentliche Entgelt nach dem Hausgehilfen- und Hausangestelltengesetz sowie nach Kollektivverträgen mit der Maßgabe Anwendung, dass sich das Ausmaß der Abfertigung aus der Anzahl der zum Zeitpunkt des Stichtags fiktiv erworbenen Monatsentgelte ergibt. Der Berechnung der Abfertigung ist das für den letzten Monat des Arbeitsverhältnisses gebührende Entgelt zu Grunde zu legen.
-(3) Die Übertragung von Altabfertigungsanwartschaften auf Grund von zum 31. Dezember 2002 bestehenden Arbeitsverhältnissen auf eine MV-Kasse im Sinne dieses Bundesgesetzes ist unter folgenden Voraussetzungen zulässig:
+(3) Die Übertragung von Altabfertigungsanwartschaften auf Grund von zum 31. Dezember 2002 bestehenden Arbeitsverhältnissen auf eine BV-Kasse im Sinne dieses Bundesgesetzes ist unter folgenden Voraussetzungen zulässig:
 - 1. Die Übertragung von Altabfertigungsanwartschaften bedarf einer schriftlichen Einzelvereinbarung zwischen Arbeitgeber und Arbeitnehmer, die von den Abfertigungsbestimmungen nach dem Angestelltengesetz, dem Arbeiter-Abfertigungsgesetz, dem Gutsangestelltengesetz, dem ORF-Gesetz, den allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB), dem Hausgehilfen- und Hausangestelltengesetz sowie nach Kollektivverträgen abweichen kann.
-- 2. Die Überweisung des vereinbarten Übertragungsbetrages an die MV-Kasse hat ab dem Zeitpunkt der Übertragung binnen längstens fünf Jahren zu erfolgen.
-- 3. Die Überweisung des vereinbarten Übertragungsbetrages hat jährlich mindestens mit je einem Fünftel zuzüglich der Rechnungszinsen von 6 vH des jährlichen Übertragungsbetrages zu erfolgen, vorzeitige Überweisungen sind zulässig.
-- 4. Im Falle der Beendigung des Arbeitsverhältnisses, ausgenommen die in § 14 Abs. 2 genannten Fälle, hat der Arbeitgeber den aushaftenden Teil des vereinbarten Übertragungsbetrages vorzeitig an die MV-Kasse zu überweisen.
-(4) Auf in die MV-Kasse übertragene Altabfertigungsanwartschaften finden die Bestimmungen des 1. Teiles, 4. Abschnitt (Leistungsrecht), Anwendung.
+- 2. Die Überweisung des vereinbarten Übertragungsbetrages an die BV-Kasse hat ab dem Zeitpunkt der Übertragung binnen längstens fünf Jahren zu erfolgen.
+- 3. Die Überweisung des vereinbarten Übertragungsbetrages hat jährlich mindestens mit je einem Fünftel zuzüglich der Rechnungszinsen von 6 vH per anno des noch aushaftenden Übertragungsbetrages zu erfolgen, vorzeitige Überweisungen sind zulässig.
+- 4. Im Falle der Beendigung des Arbeitsverhältnisses, ausgenommen die in § 14 Abs. 2 genannten Fälle, hat der Arbeitgeber den aushaftenden Teil des vereinbarten Übertragungsbetrages vorzeitig an die BV-Kasse zu überweisen.
+(4) Auf in die BV-Kasse übertragene Altabfertigungsanwartschaften finden die Bestimmungen des 1. Teiles, 4. Abschnitt (Leistungsrecht), Anwendung.
 (5) Übertragungen nach Abs. 3 sind nur bis zum 31. Dezember 2012 zulässig.
 (6) Soweit die in Abs. 1 genannten gesetzlichen Abfertigungsregelungen für den Anspruch auf Abfertigung das Erfordernis einer mindestens zehnjährigen ununterbrochenen Dienstzeit vorsehen, sind auch Dienstzeiten im selben Arbeitsverhältnis nach dem Übertritt nach Abs. 1 auf dieses Erfordernis anzurechnen.
 (7) Im Falle eines Übertritts nach Abs. 1 und 3 sind bei der Berechnung der Einzahlungsjahre nach § 14 Abs. 2 Z 4 die bisher in diesem Arbeitsverhältnis zurückgelegten Dienstzeiten zu berücksichtigen.
@@ -569,18 +584,299 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (2) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Normen der kollektiven Rechtsgestaltung oder Einzelvereinbarungen, die Abfertigungsansprüche über dem gesetzlich festgelegten Ausmaß vorsehen, werden durch die Regelungen dieses Bundesgesetzes nicht berührt. Solche Regelungen treten für Arbeitsverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002, unbeschadet § 46, liegt, oder für Arbeitsverhältnisse, bei denen eine Vereinbarung gemäß § 47 Abs. 1 geschlossen wird, ab dem Zeitpunkt der Wirksamkeit dieser Vereinbarung insoweit außer Kraft, als sie nicht einen die Höhe des gesetzlichen Abfertigungsanspruches unter Anwendung der bis zu diesem Zeitpunkt geltenden gesetzlichen Abfertigungsbestimmungen übersteigenden Anspruch bezogen auf die Anzahl der zustehenden Monatsentgelte vorsehen. Wird bei einer Vereinbarung gemäß § 47 Abs. 1 und 2 dieser übersteigende Anspruch in ausdrücklicher Form berücksichtigt, treten insoweit die vorangeführten Regelungen außer Kraft. Bei Beendigung von Arbeitsverhältnissen, in denen eine Übertrittsvereinbarung gemäß § 47 Abs. 1 abgeschlossen wurde, gebührt ein solcher Mehranspruch nur in jenem Anteil, der über das zum Übertrittszeitpunkt (Stichtag) zu berücksichtigende Ausmaß (§ 47 Abs. 3) hinausgeht.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40064758","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 49","id":"NOR40094130","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
+**4. Teil**
+**Selbständigenvorsorge für Personen, die der Pflichtversicherung in der Krankenversicherung nach dem GSVG unterliegen**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 49. (Verfassungsbestimmung) (1) Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im 4. Teil dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes vorsieht. Die in diesen Bestimmungen geregelten Angelegenheiten können unmittelbar von Bundesbehörden vollzogen werden.
+(2) Für die Vorsorge von Personen, die der Pflichtversicherung in der Krankenversicherung nach § 2 GSVG (mit Ausnahme der in der Pflichtversicherung in der Krankenversicherung nach den §§ 3 Abs. 1 Z 2, 14a oder 14b GSVG erfassten Personen) unterliegen, gelten die Bestimmungen des 2. Teiles (mit Ausnahme der §§ 18 Abs. 3, 25, 27 Abs. 1 bis 3 und 8) und des 4. Teiles, aufgrund dessen diese Personen zur Beitragsleistung im Rahmen der Selbständigenvorsorge verpflichtet sind.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40094131","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+§ 50. (1) Auf die Selbständigenvorsorge sind die Bestimmungen des 1. (ausgenommen die §§ 4, 5 und 11 Abs. 3 und 4), 3. und 5. Teiles nicht anzuwenden.
+(2) Die Bestimmungen des 2. Teiles sind mit der Maßgabe anzuwenden, dass an die Stelle der Begriffe „Arbeitnehmer“, „Abfertigungsbeiträge“, „Abfertigungsanwartschaft“ und „Abfertigung“ die Begriffe „Selbständiger“, „Selbstständigenvorsorgebeiträge“, „Anwartschaft auf eine Selbständigenvorsorge“ und „Kapitalbetrag“ in der richtigen grammatikalischen Form treten.
+(3) § 27 Abs. 4 und 5 ist mit der Maßgabe anzuwenden, dass die Sozialversicherungsanstalt der gewerblichen Wirtschaft die für Anwartschaftsberechtigte im Sinne des § 51 Z 1 nach diesen Bestimmungen relevanten Daten, wie sie nach § 27 Abs. 4 und 5 für Anwartschaftsberechtigte nach § 3 Z 2 vorgesehen sind, den jeweils betroffenen BV-Kassen in automationsunterstützter Form im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger gegen Ersatz der Kosten zur Verfügung zu stellen hat, wobei an die Stelle des jährlichen Beitragsgrundlagennachweises der monatliche Beitragsgrundlagennachweis tritt.
+(4) § 27a ist mit der Maßgabe anzuwenden, dass jene Bestimmungen, die auf die Schlichtungsstelle verweisen, nicht gelten.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40094132","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Begriffsbestimmungen**
+§ 51. Im Sinne des 4. Teiles ist
+- 1. ein Anwartschaftsberechtigter:
+jene Person im Sinne des § 49 Abs. 2, die Beiträge nach § 52 an die BV-Kasse zu leisten hat;
+- 2. eine Anwartschaft auf eine Selbständigenvorsorge:
+die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich aus den in diese BV-Kasse eingezahlten Beiträgen abzüglich der einbehaltenen Verwaltungskosten, der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Anwartschaft und den zugewiesenen Veranlagungsergebnissen zusammen.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40094133","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**2. Abschnitt**
+**Beitragsrecht**
+**Beitragsleistung**
+§ 52. (1) Der Anwartschaftsberechtigte hat für die Dauer der Pflichtversicherung in der Krankenversicherung nach dem GSVG (§§ 6 und 7 GSVG) einen monatlichen Beitrag in der Höhe von 1,53 vH der Beitragsgrundlage (Abs. 3) zu leisten.
+(2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat die Beiträge (Abs. 1) im übertragenen Wirkungsbereich nach § 35 GSVG vorzuschreiben und an die vom Anwartschaftsberechtigten ausgewählte BV-Kasse (oder BV-Kasse nach § 27a) zu überweisen. Die eingelangten Beiträge nach Abs. 1 sind von der Sozialversicherungsanstalt der gewerblichen Wirtschaft jeweils bis zum Zehnten des zweitfolgenden Kalendermonates nach deren Zahlung, mit der die gesamte Beitragsschuld nach § 35 GSVG für die jeweiligen Monate der Pflichtversicherung beglichen worden ist, an die BV-Kasse abzuführen. Bereits an die BV-Kasse weitergeleitete Beiträge sind bei einem rückwirkenden Wegfall der Pflichtversicherung im Sinne des § 49 Abs. 2 nicht zurückzuerstatten. Hinsichtlich der Meldepflichten des Anwartschaftsberechtigten sind die §§ 18 bis 23 GSVG anzuwenden. Für die Einziehung und Eintreibung dieser Beiträge, gelten die diesbezüglichen Regelungen nach dem GSVG. Die Feststellung der Beitragsverpflichtung dem Grunde und der Höhe nach ist Verwaltungssache nach den §§ 409 bis 417a ASVG in Verbindung mit § 194 GSVG. Weiters hat der Anwartschaftsberechtigte der Sozialversicherungsanstalt der gewerblichen Wirtschaft, falls für die bei ihm beschäftigten Arbeitnehmer bereits eine BV-Kasse ausgewählt wurde (§ 53 Abs. 1), alle ihm zugeordneten Dienstgeberkontonummern zu melden.
+(3) Als Beitragsgrundlage im Sinne des Abs. 1 ist die in der gesetzlichen Pflichtversicherung in der Krankenversicherung dieser Personen nach den §§ 25, 26 und 35b GSVG geltende Beitragsgrundlage heranzuziehen, wobei für die nach dem GSVG Pflichtversicherten im Falle der Anwendung einer vorläufigen Beitragsgrundlage gemäß § 25a GSVG diese Beitragsgrundlage ohne Nachbemessung maßgeblich ist.
+(4) Die Abtretung oder Verpfändung von Anwartschaften im Sinne des § 51 Z 2 ist rechtsunwirksam, soweit der Anwartschaftsberechtigte darüber nicht verfügen kann. Für die Pfändung gilt die EO.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40094134","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Beitrittsvertrag**
+§ 53. (1) Hat der Anwartschaftsberechtigte für die bei ihm beschäftigten Arbeitnehmer oder freien Dienstnehmer bereits eine BV-Kasse ausgewählt und einen Beitrittsvertrag abgeschlossen oder wurde ihm bereits eine BV-Kasse nach § 27a zugewiesen, hat er die Beiträge im Sinne des § 52 Abs. 1 im Wege der Sozialversicherungsanstalt der gewerblichen Wirtschaft an diese BV-Kasse zu leisten. Hat für den Anwartschaftsberechtigten noch keine Verpflichtung zur Auswahl einer BV-Kasse nach § 9 bestanden, hat der Anwartschaftsberechtigte mit einer von ihm ausgewählten BV-Kasse einen Beitrittsvertrag abzuschließen. Kommt er der Verpflichtung zur Auswahl der BV-Kasse (2. Satz) nicht spätestens nach sechs Monaten ab dem Beginn seiner Pflichtversicherung (§ 49 Abs. 2) nach, ist das Zuweisungsverfahren nach § 27a einzuleiten.
+(2) Hat eine Schlichtungsstelle gemäß § 9 Abs. 2 über die Auswahl der BV-Kasse entschieden, hat der Anwartschaftsberechtigte eine BV-Kasse nach Abs. 1 2. Satz auszuwählen.
+(3) Der Beitrittsvertrag hat insbesondere zu enthalten:
+- 1. die ausgewählte BV-Kasse;
+- 2. Grundsätze der Veranlagungspolitik;
+- 3. die näheren Voraussetzungen für die Kündigung des Beitrittsvertrages;
+- 4. die Höhe der Verwaltungskosten gemäß § 29 Abs. 2 Z 5;
+- 5. die Meldepflichten des Selbständigen gegenüber der BV-Kasse;
+- 6. eine allfällige Zinsgarantie gemäß § 24 Abs. 2;
+- 7. alle Dienstgeberkontonummern des beitretenden Selbständigen;
+- 8. Art und Berechnungsweise der Barauslagen, die die BV-Kasse gemäß § 26 Abs. 3 Z 1 verrechnen darf.
+(4) Für die Kündigung des Beitrittsvertrages durch den Anwartschaftsberechtigten oder die BV-Kasse oder die einvernehmliche Beendigung des Beitrittsvertrages gilt § 12 Abs. 1 bis 3.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40094135","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Mitwirkungsverpflichtung**
+§ 54. Der Anwartschaftsberechtigte ist verpflichtet, der BV-Kasse über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40094136","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**3. Abschnitt**
+**Leistungsrecht**
+**Anspruch auf eine Leistung aus der Selbständigenvorsorge**
+§ 55. (1) Der Anwartschaftsberechtigte hat nach mindestens zwei Jahren
+- 1. des Ruhens seiner Gewerbeausübung im Sinne des § 93 der Gewerbeordnung 1994, BGBl. Nr. 194, oder nach dem Erlöschen der die Pflichtversicherung in der Krankenversicherung nach dem GSVG begründenden Berechtigung oder
+- 2. nach der Beendigung der betrieblichen Tätigkeit im Falle eines nach § 2 Abs. 1 Z 4 GSVG Pflichtversicherten und
+bei Vorliegen von drei Einzahlungsjahren (36 Beitragsmonate) seit der ersten Beitragszahlung gemäß § 52 Abs. 1 oder der letztmaligen Verfügung (ausgenommen Verfügungen nach § 58 Abs. 1 Z 2 oder 3 oder Abs. 3) bei einer oder mehreren BV-Kassen Anspruch auf einen Kapitalbetrag aus der Anwartschaft auf eine Selbständigenvorsorge.
+(2) Die Verfügung über die Selbständigenvorsorge kann, sofern der Anwartschaftsberechtigte die Voraussetzung nach der Z 1 oder Z 2 des Abs. 1 erfüllt, jedenfalls verlangt werden
+- 1. ab der Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung (Zeitpunkt der Zustellung des rechtskräftigen Bescheides) oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes, oder
+- 2. wenn der Anwartschaftsberechtigte seit mindestens fünf Jahren keine Beiträge nach diesem Bundesgesetz oder gleichartigen österreichischen Rechtsvorschriften zu leisten hat.
+(3) Bei Tod des Anwartschaftsberechtigten gebührt der Kapitalbetrag unabhängig vom Vorliegen der Voraussetzungen nach Abs. 1 dem Ehegatten sowie den Kindern (Wahl-, Pflege- und Stiefkinder) des Anwartschaftsberechtigten zu gleichen Teilen, sofern für diese Kinder zum Zeitpunkt des Todes des Anwartschaftsberechtigten Familienbeihilfe gemäß § 2 FLAG bezogen wird. Die anspruchsberechtigten Personen können nur die Auszahlung des Kapitalbetrages verlangen. Diese haben den Auszahlungsanspruch innerhalb von drei Monaten ab dem Zeitpunkt des Todes des Anwartschaftsberechtigten gegenüber der BV-Kasse schriftlich geltend zu machen. Der Kapitalbetrag ist binnen fünf Werktagen nach dem nächstfolgenden Monatsletzten nach Ablauf dieser Frist an die von der BV-Kasse festgestellten anspruchsberechtigten Personen mit schuldbefreiender Wirkung für die BV-Kasse auszuzahlen. Anspruchsberechtigte Personen, die ihren Anspruch innerhalb der Frist von drei Monaten gegenüber der BV-Kasse nicht geltend gemacht haben, können diesen Anspruch gegenüber dem Ehegatten oder den Kindern im Sinne des 1. Satzes, an die ein Kapitalbetrag im Sinne des 3. Satzes bereits ausgezahlt wurde, anteilig geltend machen. Melden sich keine anspruchsberechtigten Personen binnen der dreimonatigen Frist, fällt der Kapitalbetrag in die Verlassenschaft gemäß § 531 des Allgemeinen Bürgerlichen Gesetzbuches, JGS. Nr. 946/1811.
+(4) Der Anwartschaftsberechtigte hat die von ihm beabsichtigte Verfügung über den Kapitalbetrag der BV-Kasse schriftlich bekannt zu geben. Darin kann der Anwartschaftsberechtigte die BV-Kasse weiters beauftragen, auch die Verfügungen im Sinne des § 58 Abs. 1 über Kapitalbeträge aus anderen BV-Kassen zu veranlassen.
+(5) Die BV-Kasse ist verpflichtet, begründete Einwendungen eines Anwartschaftsberechtigten im Zusammenhang mit der Beitragsleistung oder dem Anspruch auf den Kapitalbetrag und Urgenzen hinsichtlich von Kontonachrichten zu prüfen und, sofern die Ursache dafür nicht im eigenen Bereich liegt, unverzüglich dem jeweils zuständigen Träger der Sozialversicherung zur Klärung zu übermitteln.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40094137","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Höhe des Kapitalbetrages**
+§ 56. Die Höhe des Kapitalbetrages ergibt sich aus der Anwartschaft zum Ende jenes Monats, zu dem ein Anspruch gemäß § 57 fällig geworden ist, einschließlich einer allfälligen Garantieleistung bei einer Verfügung gemäß § 58 Abs. 1 Z 1, 3 und 4 oder Abs. 4.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40094138","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Fälligkeit des Kapitalbetrages**
+§ 57. (1) Der Kapitalbetrag ist am Ende des zweitfolgenden Kalendermonates nach der Geltendmachung des Anspruchs gemäß § 55 Abs. 4 fällig und binnen fünf Werktagen entsprechend der Verfügung des Anwartschaftsberechtigten nach § 58 zu leisten, wobei die Frist für die Fälligkeit frühestens mit dem Ablauf des Zeitraums nach § 55 Abs. 1 Z 1 oder 2 oder Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung zu laufen beginnt.
+(2) Der Anwartschaftsberechtigte kann die BV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 58 um ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die BV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist der Kapitalbetrag im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40094139","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Verfügungsmöglichkeiten des Anwartschaftsberechtigten über den Kapitalbetrag**
+§ 58. (1) Der Anwartschaftsberechtigte kann bei Vorliegen der Anspruchsvoraussetzungen nach § 55 zu den in § 55 Abs. 1 und 2 genannten Zeitpunkten
+- 1. die Auszahlung des gesamten Kapitalbetrages verlangen,
+- 2. die Weiterveranlagung des gesamten Kapitalbetrages bis zum Vorliegen der Voraussetzungen des Abs. 4 in der BV-Kasse verlangen,
+- 3. die Übertragung des gesamten Kapitalbetrages in eine neue BV-Kasse nach der Wiederaufnahme der Gewerbeausübung oder der betrieblichen Tätigkeit oder eine BV-Kasse seines neuen Arbeitgebers verlangen,
+- 4. die Überweisung des gesamten Kapitalbetrages
+  - a) an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400) oder
+  - b) an eine Pensionskasse, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, ist,
+verlangen.
+(2) Gibt der Anwartschaftsberechtigte die Erklärung über die Verwendung der Selbständigenvorsorge nicht binnen sechs Monaten nach den sich aus § 55 Abs. 1 und Abs. 2 Z 2 ergebenden Zeitpunkten ab, ist die Selbständigenvorsorge weiter zu veranlagen.
+(3) Der Anwartschaftsberechtigte kann, auch wenn die Voraussetzungen des § 55 Abs. 2 für eine Verfügung über den Kapitalbetrag nicht vorliegen, sowie nach einer Verfügung im Sinne des Abs. 1 Z 2 (abweichend von Abs. 2) eine Verfügung über die gesamte Selbständigenvorsorge in der jeweiligen BV-Kasse im Sinne des Abs. 1 Z 3 verlangen, wenn die Selbständigenanwartschaft seit dem Ruhen der Gewerbeausübung oder Beendigung der betrieblichen Tätigkeit mindestens drei Jahre beitragsfrei gestellt ist. Die Verfügung kann frühestens nach dem Ablauf der Dreijahresfrist vorgenommen werden.
+(4) Die BV-Kasse hat nach dem Ablauf von drei Monaten ab dem Zeitpunkt der Verständigung nach § 27 Abs. 4 über die Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes durch den Anwartschaftsberechtigten den Kapitalbetrag zum Ende des Folgemonats (Fälligkeit der Abfertigung) auszuzahlen, sofern der Anwartschaftsberechtigte nicht vorher über den Kapitalbetrag verfügt hat.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40094140","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**4. Abschnitt**
+**Verwaltung der Beiträge in der BV-Kasse**
+**BV-Kassen**
+§ 59. Die BV-Kassen sind auch berechtigt, Beiträge im Sinne des 4. Teiles hereinzunehmen und zu veranlagen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40094141","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Konten**
+§ 60. (1) Die BV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Kapitalbetrages aus der Selbständigenvorsorge.
+(2) Der Anwartschaftsberechtigte ist jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres binnen drei Monaten, nachdem die Daten der BV-Kasse vom Hauptverband der österreichischen Sozialversicherungsträger zur Verfügung gestellt wurden, schriftlich über
+- 1. die zum letzten Bilanzstichtag erworbene Anwartschaft aus der Selbständigenvorsorge,
+- 2. die für das Geschäftsjahr vom Anwartschaftsberechtigten geleisteten Beiträge,
+- 3. die vom Anwartschaftsberechtigten zu tragenden Barauslagen und Verwaltungskosten,
+- 4. die zugewiesenen Veranlagungsergebnisse sowie
+- 5. die insgesamt erworbene Anwartschaft aus der Selbständigenvorsorge
+zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer des Anwartschaftsberechtigten die für die Erfüllung der in Z 1 bis 5 angeführten Verpflichtungen erforderlichen Daten. Weiters hat die Information die Grundzüge der Veranlagungspolitik sowie die zum Abschlussstichtag gehaltenen Veranlagungen zu enthalten.
+(3) Der Anwartschaftsberechtigte ist zwei Jahre nach der Ruhendstellung der Gewerbeausübung, nach dem Erlöschen der die Pflichtversicherung in der Krankenversicherung nach dem GSVG begründenden Berechtigung oder der Beendigung der betrieblichen Tätigkeit, die eine Verfügung nach § 58 Abs. 1 begründet, binnen eines Monats nach der Verständigung über die Ruhendstellung oder Beendigung durch den Hauptverband der österreichischen Sozialversicherungsträger von der BV-Kasse schriftlich über die Verfügungsmöglichkeiten gemäß den §§ 55 Abs. 4 und 58 Abs. 1 zu informieren. Bei Verfügungen gemäß § 58 Abs. 1 oder Auszahlungen gemäß § 58 Abs. 4 ist dem Anwartschaftsberechtigten zeitgleich mit der Auszahlung des Kapitalbetrages eine schriftliche Information mit den Angaben gemäß Abs. 2 Z 1 bis 5 zu übermitteln.
+(4) Nach Maßgabe der vorhandenen technischen Möglichkeiten kann nach Zustimmung des Anwartschaftsberechtigten anstelle der schriftlichen Information gemäß Abs. 2 und Abs. 3 letzter Satz auch eine gesicherte elektronische Zugriffsmöglichkeit auf diese Information bei der BV-Kasse ermöglicht werden. Die Information gemäß Abs. 3 erster und zweiter Satz kann nach Zustimmung des Anwartschaftsberechtigten und Bekanntgabe einer elektronischen Zustelladresse anstelle der schriftlichen Information auch elektronisch zugestellt werden.
+(5) Die BV-Kasse haftet für die Richtigkeit der Kontonachrichten auf der Grundlage der von den Sozialversicherungsträgern im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu Verfügung gestellten Daten.
+(6) Werden für eine Anwartschaft nach der Ruhendstellung der Gewerbeausübung, nach dem Erlöschen der die Pflichtversicherung in der Krankenversicherung nach dem GSVG begründenden Berechtigung oder der Beendigung der betrieblichen Tätigkeit für einen ununterbrochenen Zeitraum von mindestens zwölf Monaten ab dem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, keine Beiträge geleistet, ist dem Anwartschaftsberechtigten abweichend von Abs. 2 jeweils nach jedem dritten Bilanzstichtag, gerechnet ab jenem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, eine Kontonachricht zu übermitteln. Verändert sich die Anwartschaft seit jenem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, um mehr als 30 €, ist dem Anwartschaftsberechtigten zu diesem Bilanzstichtag eine Kontonachricht zu übermitteln. Im Falle der gesicherten elektronischen Zugriffsmöglichkeit durch den Anwartschaftsberechtigten (Abs. 4) ist jährlich ein Kontoauszug zu erstellen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40094142","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Veranlagungsgemeinschaft**
+§ 61. Die BV-Kasse hat die Veranlagung der Beiträge nach dem 4. Teil im Rahmen der nach § 28 bereits eingerichteten Veranlagungsgemeinschaft vorzunehmen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR40094143","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**5. Teil**
+**Selbständigenvorsorge für freiberuflich Selbständige und Land- und Forstwirte**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 62. (1) (Verfassungsbestimmung) Die Bestimmungen des 5. Teiles gelten für die Selbständigenvorsorge,
+- 1. von Personen, die in der Pensionsversicherung nach § 2 GSVG pflichtversichert sind, aufgrund einer Ausnahme gemäß § 5 GSVG oder einer Pflichtversicherung in der Krankenversicherung nach dem ASVG aber nicht der Pflichtversicherung in der Krankenversicherung nach § 2 GSVG unterliegen, oder
+- 2. von Personen, die der Pflichtversicherung in der Pensionsversicherung nach § 2 Abs. 1 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, oder
+- 3. von Personen, die der Pflichtversicherung in der Pensionsversicherung nach § 2 des Freiberuflich Selbständigen-Sozialversicherungsgesetzes (FSVG), BGBl. Nr. 624/1978, oder
+- 4. von Notaren, die der Pflichtversicherung in der Pensionsversicherung nach § 1 des Notarversicherungsgesetzes (NVG), BGBl. Nr. 66/1972, unterliegen, oder
+- 5. von Personen, die in die Liste der Rechtsanwälte (§ 5 der Rechtsanwaltsordnung RAO, RGBl. Nr. 96/1868) oder in die Liste der niedergelassenen europäischen Rechtsanwälte (§ 9 des EIRAG, BGBl. I Nr. 27/2000) eingetragen sind, oder
+- 6. von Ziviltechnikern (§ 1 des Ziviltechnikergesetzes 1993 ZTG, BGBl. Nr. 156/1994).
+Der Selbständige kann sich im Rahmen der Selbständigenvorsorge nach diesem Teil durch Abschluss eines Beitrittsvertrages zur Beitragsleistung an eine BV-Kasse verpflichten.
+(2) Auf die Selbständigenvorsorge sind die Bestimmungen des 2. Teiles mit Ausnahme folgender Regelungen anzuwenden: §§ 18 Abs. 3, 25, 27 Abs. 1 bis 3 und 8, 27a. § 27 Abs. 4 bis 6 und 7 ist mit der sich aus § 50 Abs. 3 ergebenden Maßgabe anzuwenden, wenn die Beitragseinhebung durch einen Sozialversicherungsträger erfolgt.
+(3) Auf die Selbständigenvorsorge sind die Bestimmungen des 1. (ausgenommen die §§ 4 und 5), 3. und 4. Teiles, falls nicht anderes bestimmt ist, nicht anzuwenden.
+(4) Die Bestimmungen des 2. Teiles sind mit der Maßgabe anzuwenden, dass an die Stelle der Begriffe „Arbeitnehmer“, „Abfertigungsbeiträge“, „Abfertigungsanwartschaft“ und „Abfertigung“ die Begriffe „Selbständiger“, „Selbstständigenvorsorgebeiträge“, „Anwartschaft auf eine Selbständigenvorsorge“ und „Kapitalbetrag“ in der richtigen grammatikalischen Form treten.
+(5) (Verfassungsbestimmung) Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im 5. Teil dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes vorsieht. Die in diesen Bestimmungen geregelten Angelegenheiten können unmittelbar von Bundesbehörden vollzogen werden.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR40094144","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Begriffsbestimmungen**
+§ 63. Im Sinne des 5. Teiles ist
+- 1. ein Anwartschaftsberechtigter:
+jene Person nach § 62 Abs. 1, die Beiträge nach § 64 an die BV-Kasse leistet;
+- 2. eine Anwartschaft auf eine Selbständigenvorsorge:
+die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich aus den in diese BV-Kasse eingezahlten Beiträgen abzüglich der einbehaltenen Verwaltungskosten, der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Anwartschaft und den zugewiesenen Veranlagungsergebnissen zusammen.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40094145","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**2. Abschnitt**
+**Beitragsrecht**
+**Beitragsleistung**
+§ 64. (1) Der Selbständige (§ 62) kann sich bis zum 31. Dezember 2008 durch Abschluss eines Beitrittsvertrages (§ 65) zu einer monatlichen Beitragsleistung für die Dauer der Pflichtversicherung (§ 62 Abs. 1 Z 1, 2 oder 3) oder der Berufsausübung (§ 62 Abs. 1 Z 4, 5 oder 6) in Höhe von 1,53 vH der Beitragsgrundlage nach Abs. 3 an eine von ihm ausgewählte BV-Kasse verpflichten. Ein Selbständiger, dessen Pflichtversicherung oder Berufsausübung nach dem 31. Dezember 2007 beginnt, kann sich innerhalb eines Jahres nach dem erstmaligen Beginn der Pflichtversicherung oder der Berufsausübung zur Beitragsleistung im Sinne des 1. Satzes verpflichten.
+(2) Ein Einstellen, Aussetzen oder Einschränken der Beitragsleistung für die Dauer der Pflichtversicherung oder der Berufsausübung bis zur Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung oder einer Wohlfahrtseinrichtung einer Kammer der freien Berufe ist nicht zulässig.
+(3) Beitragsgrundlage im Sinne des Abs. 1 ist:
+- 1. für Selbständige im Sinne des § 62 Abs. 1 Z 1 und 3 die nach den §§ 25, 25a, 26 und 35a GSVG maßgebliche Beitragsgrundlage ohne Nachbemessung;
+- 2. für Selbständige im Sinne des § 62 Abs. 1 Z 2 die nach den §§ 23, 23a und 33a BSVG zum Zeitpunkt der Vorschreibung in der Pensionsversicherung maßgebliche Beitragsgrundlage ohne Nachbemessung;
+- 3. für Selbständige im Sinne des § 62 Abs. 1 Z 4 und Z 5 der sich aus § 48 GSVG ergebende Betrag;
+- 4. für Selbständige im Sinne des § 62 Abs. 1 Z 6 im Falle des Abs. 8 1. Satz die für die Pflichtversicherung in der gesetzliche Pensionsversicherung (FSVG oder GSVG) maßgebliche Beitragsgrundlage ohne Nachbemessung, im Falle des Abs. 8
+  - 2. Satz die für die Pensionsversicherung gemäß § 29a
+Ziviltechnikerkammergesetz (ZTKG), BGBl. Nr. 157/1994 maßgebliche Beitragsgrundlage, die dem jeweils ersten rechtskräftigen Bescheid über Beiträge zur Pensionsversicherung für das jeweilige Beitragsjahr zugrunde gelegt wurde, ohne Nachbemessung.
+(4) Für die Beitragseinhebung, Übermittlung der relevanten Daten und Weiterleitung der Beiträge hinsichtlich der in § 62 Abs. 1 Z 1 und 3 genannten Selbständigen gilt § 52 Abs. 2.
+(5) Die Sozialversicherungsanstalt der Bauern hat die Beiträge (Abs. 1) im übertragenen Wirkungsbereich nach § 33 BSVG vorzuschreiben und an die vom Anwartschaftsberechtigten ausgewählte BV-Kasse zu überweisen. Für die Einziehung dieser Beiträge gelten die Regelungen über die Einziehung der Beiträge nach dem BSVG. Hinsichtlich der Meldepflichten des Anwartschaftsberechtigten sind die §§ 16 bis 21 BSVG anzuwenden. Die eingelangten Beiträge nach Abs. 1 sind von der Sozialversicherungsanstalt der Bauern jeweils bis zum 10. des zweitfolgenden Kalendermonates nach vollständiger Bezahlung eines Beitragsmonates an die BV-Kasse abzuführen. Die Feststellung der Leistungsverpflichtung dem Grunde und der Höhe nach ist Verwaltungssache nach den §§ 409 bis 417a ASVG in Verbindung mit § 182 BSVG.
+(6) Die Versicherungsanstalt des österreichischen Notariates hat die Beiträge (Abs. 1) im übertragenen Wirkungsbereich vorzuschreiben und an die vom Anwartschaftsberechtigten ausgewählte BV-Kasse zu überweisen. Für diese Beiträge gelten die nach dem NVG anzuwendenden Vorschriften über die Fälligkeit, Einzahlung und Eintreibung der Pflichtbeiträge sowie über die Melde- und Auskunftspflichten mit der Maßgabe, dass an die Stelle der Beiträge zur Krankenversicherung bzw. Pensionsversicherung die Beiträge an die BV-Kassen treten.
+(7) Die Einhebung der Beiträge (Abs. 1) von Rechtsanwälten (§ 62 Abs. 1 Z 5) erfolgt durch die jeweils ausgewählte BV-Kasse, wobei die Überweisung der Beiträge einmal jährlich erfolgen kann.
+(8) Abweichend von Abs. 1 beginnt die Frist für die Ausübung der Option für Selbständige im Sinne des § 62 Abs. 1 Z 6 frühestens ab dem für die Einbeziehung dieser Selbständigen in die Pflichtversicherung nach dem FSVG oder GSVG relevanten Stichtag zu laufen, wobei Abs. 4 anzuwenden ist. Erfolgt die Einbeziehung dieser Selbständigen in die Pflichtversicherung nach dem FSVG oder GSVG nicht bis zum 1. Jänner 2010 kann zwischen der Bundeskammer für Architekten und Ingenieurkonsulenten mit einer BV-Kasse eine Vereinbarung über die Beitragseinhebung und Weiterleitung der Beiträge und Übermittlung der für die Verwaltung und Veranlagung der Anwartschaften aus der Selbständigenvorsorge notwendigen Daten des Anwartschaftsberechtigten durch die jeweilige Kammer an die BV-Kasse abgeschlossen werden. Die Übermittlung der Daten des Anwartschaftsberechtigten bedarf seiner Zustimmung. In diesem Fall beginnt die Frist für die Ausübung der Option ab dem von der Bundeskammer für Architekten und Ingenieurkonsulenten festgelegten Stichtag zu laufen.
+(9) Die Abtretung oder Verpfändung von Anwartschaften im Sinne des § 63 Z 2 ist rechtsunwirksam, soweit der Anwartschaftsberechtigte darüber nicht verfügen kann. Für die Pfändung gilt die EO.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR40094146","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Beitrittsvertrag**
+§ 65. (1) Der Anwartschaftsberechtigte hat mit einer von ihm ausgewählten BV-Kasse einen Beitrittsvertrag abzuschließen.
+(2) Der Beitrittsvertrag hat insbesondere zu enthalten:
+- 1. die ausgewählte BV-Kasse;
+- 2. Grundsätze der Veranlagungspolitik;
+- 3. die näheren Voraussetzungen für die Kündigung des Beitrittsvertrages;
+- 4. die Höhe der Verwaltungskosten gemäß § 29 Abs. 2 Z 5;
+- 5. die Meldepflichten des Selbständigen gegenüber der BV-Kasse;
+- 6. eine allfällige Zinsgarantie gemäß § 24 Abs. 2;
+- 7. Art und Berechnungsweise der Barauslagen, die die BV-Kasse gemäß § 26 Abs. 3 Z 1 oder § 70 verrechnen darf.
+(3) Für die Kündigung des Beitrittsvertrages durch den Anwartschaftsberechtigten oder die BV-Kasse oder die einvernehmliche Beendigung des Beitrittsvertrages gilt § 12 Abs. 1 bis 3.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR40094147","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Mitwirkungsverpflichtung**
+§ 66. Der Anwartschaftsberechtigte ist verpflichtet, der BV-Kasse über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR40094148","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**3. Abschnitt**
+**Leistungsrecht**
+**Anspruch auf eine Leistung aus der Selbständigenvorsorge**
+§ 67. (1) Der Anwartschaftsberechtigte hat nach mindestens zwei Jahren
+- 1. nach dem Ende seiner Pflichtversicherung (§ 62 Abs. 1 Z 1 oder 3) infolge Einstellung der betrieblichen Tätigkeit oder dem Wegfall der berufsrechtlichen Berechtigung oder
+- 2. nach dem Ende seiner Pflichtversicherung (§ 62 Abs. 1 Z 2) infolge Einstellung der für die Pensionsversicherung nach § 2 BSVG wesentlichen betrieblichen Tätigkeit oder
+- 3. nach der Beendigung der Berufsausübung (§ 62 Abs. 1 Z 4, 5 oder 6) nach den jeweiligen berufsrechtlichen Regelungen
+bei Vorliegen von drei Einzahlungsjahren (36 Beitragsmonate) seit der ersten Beitragszahlung gemäß § 64 Abs. 1 oder der letztmaligen Verfügung (ausgenommen Verfügungen im Sinne des § 58 Abs. 1 Z 2 oder 3 oder Abs. 3) bei einer oder mehreren BV-Kassen, Anspruch auf einen Kapitalbetrag aus der Anwartschaft auf eine Selbständigenvorsorge.
+(2) Das Leistungsrecht hinsichtlich der Selbständigenvorsorge nach diesem Teil ergibt sich aus den §§ 55 Abs. 2 bis 4, 56, 57 und 58.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR40094149","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**4. Abschnitt**
+**Verwaltung der Beiträge in der BV-Kasse**
+**BV-Kassen**
+§ 68. Die BV-Kassen sind auch berechtigt, Beiträge im Sinne des 5. Teiles hereinzunehmen und zu veranlagen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40094150","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Konten**
+§ 69. (1) Die BV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Kapitalbetrages aus der Selbständigenvorsorge.
+(2) Der Anwartschaftsberechtigte ist jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres binnen drei Monaten, nachdem die Daten der BV-Kasse vom Hauptverband der österreichischen Sozialversicherungsträger oder einer Kammer der freien Berufe, wenn eine Zustimmung des Anwartschaftsberechtigten eingeholt wurde, oder durch den Anwartschaftsberechtigten, zur Verfügung gestellt wurden, schriftlich über
+- 1. die zum letzten Bilanzstichtag erworbene Anwartschaft aus der Selbständigenvorsorge,
+- 2. die für das Geschäftsjahr vom Anwartschaftsberechtigten geleisteten Beiträge,
+- 3. die vom Anwartschaftsberechtigten zu tragenden Barauslagen und Verwaltungskosten,
+- 4. die zugewiesenen Veranlagungsergebnisse sowie
+- 5. die insgesamt erworbene Anwartschaft aus der Selbständigenvorsorge
+zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer des Anwartschaftsberechtigten die für die Erfüllung der in Z 1 bis 5 angeführten Verpflichtungen erforderlichen Daten. Weiters hat die Information die Grundzüge der Veranlagungspolitik sowie die zum Abschlussstichtag gehaltenen Veranlagungen zu enthalten.
+(3) Der Anwartschaftsberechtigte ist zwei Jahre nach der Ruhendstellung der Gewerbeausübung, dem Ende seiner Pflichtversicherung infolge Einstellung der für die Pensionsversicherung nach § 2 BSVG wesentlichen betrieblichen Tätigkeit oder der Beendigung der Berufsausübung, die eine Verfügung nach § 67 begründet, binnen eines Monats nach der Verständigung über die Ruhendstellung oder Beendigung der Pflichtversicherung oder Berufsausübung durch den Hauptverband der österreichischen Sozialversicherungsträger von der BV-Kasse schriftlich über die Verfügungsmöglichkeiten gemäß § 67 zu informieren. Bei Verfügungen gemäß § 67 oder Auszahlungen gemäß § 67 ist dem Anwartschaftsberechtigten zeitgleich mit der Auszahlung des Kapitalbetrages eine schriftliche Information mit den Angaben gemäß Abs. 2 Z 1 bis 5 zu übermitteln.
+(4) Nach Maßgabe der vorhandenen technischen Möglichkeiten kann nach Zustimmung des Anwartschaftsberechtigten anstelle der schriftlichen Information gemäß Abs. 2 und Abs. 3 letzter Satz auch eine gesicherte elektronische Zugriffsmöglichkeit auf diese Information bei der BV-Kasse ermöglicht werden. Die Information gemäß Abs. 3 erster und zweiter Satz kann nach Zustimmung des Anwartschaftsberechtigten und Bekanntgabe einer elektronischen Zustelladresse anstelle der schriftlichen Information auch elektronisch zugestellt werden.
+(5) Die BV-Kasse haftet für die Richtigkeit der Kontonachrichten auf der Grundlage der von der Sozialversicherungsträgern im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger, einer Kammer der freien Berufe oder dem Anwartschaftsberechtigten zu Verfügung gestellten Daten.
+(6) Werden für eine Anwartschaft nach der Ruhendstellung der Gewerbeausübung oder der Beendigung der betrieblichen Tätigkeit für einen ununterbrochenen Zeitraum von mindestens zwölf Monaten ab dem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, keine Beiträge geleistet, ist dem Anwartschaftsberechtigten abweichend von Abs. 2 jeweils nach jedem dritten Bilanzstichtag, gerechnet ab jenem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, eine Kontonachricht zu übermitteln. Verändert sich die Anwartschaft seit jenem Bilanzstichtag, zu dem die letzte Kontonachricht erstellt wurde, um mehr als 30 €, ist dem Anwartschaftsberechtigten zu diesem Bilanzstichtag eine Kontonachricht zu übermitteln. Im Falle der gesicherten elektronischen Zugriffsmöglichkeit durch den Anwartschaftsberechtigten (Abs. 4) ist jährlich ein Kontoauszug zu erstellen.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR40094151","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Verwaltungskosten**
+§ 70. Werden die Beiträge durch einen Sozialversicherungsträger eingehoben (§ 64 Abs. 4 bis 6 und Abs. 8 1. Satz), ist § 26 anzuwenden, wobei der in § 26 Abs. 5 geregelte Kostenersatz dem jeweiligen Sozialversicherungsträger (§ 64) zusteht. Abweichend vom
+1. Satz sind die Verwaltungskosten hinsichtlich der Beitragseinhebung, Veranlagung und Verwaltung der Beiträge von Rechtsanwälten sowie im Falle des § 64 Abs. 8 2. Satz für Ziviltechniker in einem Rahmenvertrag zwischen dem Österreichischen Rechtsanwaltskammertag und der jeweiligen BV-Kasse sowie zwischen der Bundeskammer der Architekten und Ingenieurkonsulenten und der jeweiligen BV-Kasse festzulegen, wobei die Verwaltungskosten für alle Rechtsanwälte oder Ziviltechniker, die vom Rahmenvertrag erfasst werden, prozentmäßig gleich sein müssen.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR40094152","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Veranlagungsgemeinschaft**
+§ 71. Die BV-Kasse hat die Veranlagung der Beiträge nach dem 5. Teil im Rahmen der nach § 28 bereits eingerichteten Veranlagungsgemeinschaft vorzunehmen.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40094153","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**6. Teil**
+**Schlussbestimmungen**
 **Vollziehung**
-§ 49. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich
+§ 72. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich
 - 1. des 1. sowie des 3. Teiles (Übergangsrecht) der Bundesminister für Wirtschaft und Arbeit,
 - 2. des § 11 Abs. 3 und 4 sowie des 2. Teiles der Bundesminister für Finanzen,
-- 3. des § 6 Abs. 2, 2a und 3 und § 27a der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Rahmen ihres Wirkungsbereiches,
-- 4. der §§ 7 Abs. 4 und 5 und 27 Abs. 8 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
+- 3. des § 6 Abs. 2, 2a und 3 und § 27a der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Soziales und Konsumentenschutz im Rahmen ihres Wirkungsbereiches,
+- 4. der §§ 7 Abs. 3 bis 8 und 27 Abs. 8 die Bundesministerin für Gesundheit, Frauen und Jugend im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
 - 5. des § 8 der Bundesminister für Justiz,
-- 6. des § 27 Abs. 4 bis 6 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen,
-- 7. des § 27 Abs. 7 der Bundesminister für soziale Sicherheit und Generationen
-betraut.
+- 6. des § 27 Abs. 4 bis 6 der Bundesminister für Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen,
+- 7. des § 27 Abs. 7 der Bundesminister für Soziales und Konsumentenschutz,
+- 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR40094154","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+
+**Inkrafttreten**
+§ 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
+(2) § 14 Abs. 4 Z 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
+(3) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
+(4) Die §§ 6 Abs. 2 und 2a, 9 samt Überschrift, 10, 12 Abs. 4, 27a samt Überschrift, 42 erster Satz und 49 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2005 treten mit 1. Juli 2005 in Kraft. Eine Änderung der Zahlungsweise nach § 6 Abs. 2a kann erst für Beitragszeiträume nach dem 31. Dezember 2005 wirksam werden. Die §§ 10 und 27a sind auch auf Beitragszeiträume nach den §§ 6 und 7 anzuwenden, die vor dem In-Kraft-Treten dieses Bundesgesetzes begonnen haben. An jene Arbeitgeber, für die der Beginn des Arbeitsverhältnisses des Arbeitnehmers, für den der Arbeitgeber erstmalig Beiträge nach den §§ 6 oder 7 zu leisten hatte, vor dem 1. Jänner 2005 liegt, sind die Aufforderungsschreiben nach § 27a Abs. 1 bis spätestens 31. August 2005 zu versenden. Die Zuweisungen dieser Arbeitgeber zu einer BV-Kasse haben nach Verstreichen der Frist von drei Monaten nach § 27a Abs. 1, spätestens aber beginnend mit 1. Dezember 2005 zu erfolgen. Für das Jahr 2005 ist eine Meldung der Wirtschaftskammer Österreich im Sinne des § 27a Abs. 4 bis spätestens 31. Juli 2005, ein Antrag der BV-Kasse im Sinne des § 27a Abs. 4 bis spätestens 15. Juli 2005, zu übermitteln.
+(5) § 20 Abs. 4 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 tritt mit 1. Juli 2005 in Kraft.
+(6) § 30 Abs. 3 Z 8 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
+(7) Der Titel dieses Bundesgesetzes, die Umbenennung der Mitarbeitervorsorgekasse (MV-Kasse) in Betriebliche Vorsorgekasse (BV-Kasse), das Inhaltsverzeichnis, die §§ 1 samt Überschrift, 6 Abs. 1a und 3, 7 samt Überschrift, § 9 Abs. 1 und Abs. 2 1. Satz, 14 samt Überschrift, 15, 16 samt Überschrift, 17 samt Überschrift, die Überschrift zum 2. Teil, 20 Abs. 2, 22 Abs. 1, 24 Abs. 1, 25 samt Überschrift, 26 Abs. 6, 27 Abs. 1, 2, 5 und 6a, 29 Abs. 2 Z 5, 30 Abs. 2 Z 6, 33 Abs. 1, die Überschrift zum 3. Teil, 46, 47 Abs. 3 Z 3, sowie die Anlage 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 treten mit 1. Jänner 2008 in Kraft. § 7 Abs. 1 gilt nur für Auslandseinsatzpräsenzdienste gemäß § 19 Abs. 1 Z 9 WG 2001, die nach dem 31. Dezember 2007 angetreten werden. § 7 Abs. 6a gilt auch für zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Bildungskarenzen. § 47 Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 findet nur auf nach dem 31. Dezember 2007 abgeschlossene Vereinbarungen gemäß § 47 Abs. 3 Anwendung. Für zum 31. Dezember 2007 bestehende freie Dienstverhältnisse von Personen im Sinne des § 1 Abs. 1a findet § 6 Abs. 1 2. Satz keine Anwendung. § 1 Abs. 1a findet auf zum 31. Dezember 2007 bestehende freie Dienstverhältnisse mit vertraglich festgelegten Abfertigungsansprüchen sowie auf unmittelbar nachfolgende mit demselben Dienstgeber oder einem Dienstgeber im Konzern (§ 46 Abs. 3 Z 2) abgeschlossene freie Dienstverhältnisse mit solchen Abfertigungsansprüchen keine Anwendung. Die Anlage 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2007 beginnen.
+(8) Der 4., 5. und 6. Teil dieses Bundesgesetzes (ausgenommen die §§ 49 und 62 Abs. 1 und 5) in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 treten mit 1. Jänner 2008 in Kraft. Der 4. und 5. Teil gelten für Beitragszeiträume ab dem Inkrafttreten dieses Bundesgesetzes. Abweichend von § 52 Abs. 2 sind die Beiträge für die Monate Jänner bis einschließlich September 2008 gemeinsam mit den Beiträgen zur Pflichtversicherung in der Krankenversicherung nach dem GSVG gemäß § 35 GSVG vorzuschreiben. Abweichend von § 64 Abs. 4 bis 6 sind für Selbständige im Sinne des § 62 Abs. 1 Z 1 bis 4 die Beiträge für die Monate Jänner bis einschließlich September 2008 zusammen mit den Beiträgen für das 4. Quartal 2008 vorzuschreiben. Die auf Grund dieser Vorschreibungen eingelangten Beiträge für die Monate Jänner bis einschließlich Dezember 2008 samt Zinsen sind bis längstens 10. Februar 2009 an die BV-Kassen zu überweisen. Vorzeitige Überweisungen der eingezahlten Beiträge an die BV-Kassen durch die Sozialversicherungsträger sind zulässig. Abweichend von den §§ 50 Abs. 3 und 62 Abs. 2 haben die jeweiligen Sozialversicherungsträger die in diesen Bestimmungen und im § 27 Abs. 4 und 5 genannten Daten der bei ihr pensions- oder krankenversicherten Personen bis längstens 30. November 2008 den jeweils betroffenen BV-Kassen in automationsunterstützter Form im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger gegen Ersatz der Kosten zur Verfügung zu stellen. Diese Beiträge sind bis zur Weiterleitung an die BV-Kasse entsprechend § 218 GSVG, § 206 BSVG oder § 78 NVG zu veranlagen.
+(9) (Verfassungsbestimmung) Die §§ 49 und 62 Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 treten mit 1. Jänner 2008 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40080985","since":"2006-08-12"} -->
@@ -598,224 +894,222 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäisc
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40061644","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40094155","since":"2008-01-01"} -->
 
-Anlage 1
-zu § 40
-Formblatt A - Bilanz der Mitarbeitervorsorgekasse
+**Anlage 1**
+**zu § 40**
+Formblatt A Bilanz der Betriebliche Vorsorgekasse
 AKTIVA
-A. Anlagevermögen 1)
-I. Immaterielle Vermögensgegenstände
-II. Sachanlagen
-III. Finanzanlagen
-B. Umlaufvermögen 1)
-I. Vorräte
-II. Forderungen
-III. Wertpapiere und Anteile
-IV. Kassenbestand, Schecks, Guthaben bei Banken
-C. Rechnungsabgrenzungsposten
-D. Aktiva der Veranlagungsgemeinschaft
-I. Bargeld und Guthaben auf Euro lautend
-II. Bargeld und Guthaben auf ausländische Währungen lautend
-III. Darlehen und Kredite auf Euro lautend
-IV. Ausleihungen auf ausländische Währungen lautend
-V. Forderungswertpapiere auf Euro lautend
-VI. Forderungswertpapiere auf ausländische Währungen lautend
-VII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
-VIII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
-IX. Anteilscheine von Immobilienfonds auf Euro lautend
-X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
-XI. Forderungen
-XII. Aktive Rechnungsabgrenzungsposten
-XIII. Sonstige Aktiva
+- A. Anlagevermögen 1)
+  - I. Immaterielle Vermögensgegenstände
+  - II. Sachanlagen
+  - III. Finanzanlagen
+- B. Umlaufvermögen 1)
+  - I. Vorräte
+  - II. Forderungen
+  - III. Wertpapiere und Anteile
+  - IV. Kassenbestand, Schecks, Guthaben bei Banken
+- C. Rechnungsabgrenzungsposten
+- D. Aktiva der Veranlagungsgemeinschaft
+  - I. Bargeld und Guthaben auf Euro lautend
+  - II. Bargeld und Guthaben auf ausländische Währungen lautend
+  - III. Darlehen und Kredite auf Euro lautend
+  - IV. Ausleihungen auf ausländische Währungen lautend
+  - V. Forderungswertpapiere auf Euro lautend
+  - VI. Forderungswertpapiere auf ausländische Währungen lautend
+  - VII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
+  - VIII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
+  - IX. Anteilscheine von Immobilienfonds auf Euro lautend
+  - X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+  - XI. Forderungen
+  - XII. Aktive Rechnungsabgrenzungsposten
+  - XIII. Sonstige Aktiva
 PASSIVA
-A. Eigenkapital
-I. Grundkapital
-II. Kapitalrücklagen 1)
-III. Gewinnrücklagen 1)
-IV. Rücklage für die Erfüllung der Kapitalgarantie
-V. Rücklage für die Erfüllung der Zinsgarantie
-VI. Bilanzgewinn/Bilanzverlust
-B. Unversteuerte Rücklagen 1)
-C. Rückstellungen
-D. Verbindlichkeiten 1)
-E. Rechnungsabgrenzungsposten
-F. Passiva der Veranlagungsgemeinschaften
-I. Abfertigungsanwartschaft
-II. Verbindlichkeiten
-III. Passive Rechnungsabgrenzungsposten
-IV. Sonstige Passiva
-Formblatt B - Gewinn- und Verlustrechnung der
-Mitarbeitervorsorgekasse
-A. Ergebnis der Veranlagungsgemeinschaft
-I. Veranlagungserträge
-II. Garantie
-III. Beiträge
-IV. Kosten
-V. Auszahlungen von Abfertigungsleistungen
-VI. Ergebnis der Veranlagungsgemeinschaft
-VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
-B. Erträge und Aufwendungen der MV-Kasse
-1. Verwaltungskosten
-2. Betriebsaufwendungen
-a) Personalaufwand
-- Löhne
-- Gehälter
-- Aufwendungen für Abfertigungen und Leistungen an
-betriebliche Mitarbeitervorsorgekassen
-- Aufwendungen für Altersversorgung
-- Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben
-sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge
-- Sonstige Sozialaufwendungen
-b) Abschreibungen auf das Anlagevermögen
-c) Sonstige Betriebs-, Verwaltungs- und
-Vertriebsaufwendungen
-3. Finanzerträge
-a) Erträge aus Beteiligungen
-b) Zinsenerträge und sonstige laufende Erträge aus der
-Veranlagung der Eigenmittel und der nicht zu
-Veranlagungsgemeinschaften zugeordneten Fremdmittel
-c) Erträge aus dem Abgang von und der Zuschreibung zu
-Finanzanlagen, die nicht den Veranlagungsgemeinschaften
-zugeordnet sind
-4. Finanzaufwendungen
-a) Aufwendungen aus Beteiligungen
-b) Abschreibungen auf sonstige Finanzanlagen, die nicht den
-Veranlagungsgemeinschaften zugeordnet sind
-c) Zinsen und ähnliche Aufwendungen
-5. Sonstige Erträge und Aufwendungen
-a) Erträge
-b) Aufwendungen
-6. Ergebnis der gewöhnlichen Geschäftstätigkeit
-7. Außerordentliches Ergebnis
-a) außerordentliche Erträge
-b) außerordentliche Aufwendungen
-8. Steuern vom Einkommen und vom Ertrag
-9. Jahresüberschuss/Jahresfehlbetrag
-10. Veränderung von Rücklagen
-a) Zuweisungen
-- zu unversteuerten Rücklagen
-- zu Gewinnrücklagen
-- zur Kapitalgarantierücklage
-- zur Zinsgarantierücklage
-b) Auflösungen
-- unversteuerter Rücklagen
-- von Kapitalrücklagen
-- von Gewinnrücklagen
-- der Kapitalgarantierücklage
-- der Zinsgarantierücklage
-11. Gewinn-/Verlustvortrag
-12. Bilanzgewinn/-verlust
-____________________________________________________________________
-- 1) Die mit Fußnote "1)" gekennzeichneten, mit Buchstaben oder
-römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+- A. Eigenkapital
+  - I. Grundkapital
+  - II. Kapitalrücklagen 1)
+  - III. Gewinnrücklagen 1)
+  - IV. Rücklage für die Erfüllung der Kapitalgarantie
+  - V. Rücklage für die Erfüllung der Zinsgarantie
+  - VI. Bilanzgewinn/Bilanzverlust
+- B. Unversteuerte Rücklagen 1)
+- C. Rückstellungen
+- D. Verbindlichkeiten 1)
+- E. Rechnungsabgrenzungsposten
+- F. Passiva der Veranlagungsgemeinschaften
+  - I. Abfertigungsanwartschaft
+  - II. Verbindlichkeiten
+  - III. Passive Rechnungsabgrenzungsposten
+  - IV. Sonstige Passiva
+Formblatt B Gewinn- und Verlustrechnung der Betriebliche Vorsorgekasse
+- A. Ergebnis der Veranlagungsgemeinschaft
+  - I. Veranlagungserträge
+  - II. Garantie
+  - III. Beiträge
+  - IV. Kosten
+  - V. Auszahlungen von Abfertigungsleistungen
+  - VI. Ergebnis der Veranlagungsgemeinschaft
+  - VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
+- B. Erträge und Aufwendungen der BV-Kasse
+  - 1. Verwaltungskosten
+  - 2. Betriebsaufwendungen
+    - a) Personalaufwand
+    - - Löhne
+    - - Gehälter
+    - - Aufwendungen für Abfertigungen und Leistungen an betriebliche Betriebliche Vorsorgekassen
+    - - Aufwendungen für Altersversorgung
+    - - Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge
+    - - Sonstige Sozialaufwendungen
+    - b) Abschreibungen auf das Anlagevermögen
+    - c) Sonstige Betriebs-, Verwaltungs- und Vertriebsaufwendungen
+  - 3. Finanzerträge
+    - a) Erträge aus Beteiligungen
+    - b) Zinsenerträge und sonstige laufende Erträge aus der Veranlagung der Eigenmittel und der nicht zu Veranlagungsgemeinschaften zugeordneten Fremdmittel
+    - c) Erträge aus dem Abgang von und der Zuschreibung zu Finanzanlagen, die nicht den Veranlagungsgemeinschaften zugeordnet sind
+  - 4. Finanzaufwendungen
+    - a) Aufwendungen aus Beteiligungen
+    - b) Abschreibungen auf sonstige Finanzanlagen, die nicht den Veranlagungsgemeinschaften zugeordnet sind
+    - c) Zinsen und ähnliche Aufwendungen
+  - 5. Sonstige Erträge und Aufwendungen
+    - a) Erträge
+    - b) Aufwendungen
+  - 6. Ergebnis der gewöhnlichen Geschäftstätigkeit
+  - 7. Außerordentliches Ergebnis
+    - a) außerordentliche Erträge
+    - b) außerordentliche Aufwendungen
+  - 8. Steuern vom Einkommen und vom Ertrag
+  - 9. Jahresüberschuss/Jahresfehlbetrag
+  - 10. Veränderung von Rücklagen
+    - a) Zuweisungen
+    - - zu unversteuerten Rücklagen
+    - - zu Gewinnrücklagen
+    - - zur Kapitalgarantierücklage
+    - - zur Zinsgarantierücklage
+    - b) Auflösungen
+    - - unversteuerter Rücklagen
+    - - von Kapitalrücklagen
+    - - von Gewinnrücklagen
+    - - der Kapitalgarantierücklage
+    - - der Zinsgarantierücklage
+  - 11. Gewinn-/Verlustvortrag
+  - 12. Bilanzgewinn/-verlust
+____________________
+1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40043508","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40094156","since":"2008-01-01"} -->
 
-Anlage 2
-zu § 40
-Formblatt A - Vermögensaufstellung der Veranlagungsgemeinschaft
+**Anlage 2**
+**zu § 40**
+Formblatt A Vermögensaufstellung der Veranlagungsgemeinschaft
 AKTIVA
-I. Bargeld und Guthaben auf Euro lautend
-- 1. Bargeld
-- 2. Guthaben bei Kreditinstituten
-II. Bargeld und Guthaben auf ausländische Währungen lautend
-- 1. Bargeld
-- 2. Guthaben bei Kreditinstituten
-III. Darlehen und Kredite auf Euro lautend
-- 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
-- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
-- 3. Hypothekardarlehen
-IV. Ausleihungen auf ausländische Währungen lautend
-- 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
-- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
-- 3. Hypothekardarlehen
-V. Forderungswertpapiere auf Euro lautend
-- 1. börsenotierte Forderungswertpapiere
-- 2. nicht börsenotierte Forderungswertpapiere
-- 3. Anteilscheine von Kapitalanlagefonds
-VI. Forderungswertpapiere auf ausländische Währungen lautend
-- 1. börsenotierte Forderungswertpapiere
-- 2. nicht börsenotierte Forderungswertpapiere
-- 3. Anteilscheine von Kapitalanlagefonds
-VII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
-- 1. börsenotierte Wertpapiere
-- 2. nicht börsenotierte Wertpapiere
-- 3. Anteilscheine von Kapitalanlagefonds
-VIII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
-- 1. börsenotierte Wertpapiere
-- 2. nicht börsenotierte Wertpapiere
-- 3. Anteilscheine von Kapitalanlagefonds
-IX. Anteilscheine von Immobilienfonds auf Euro lautend
-X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
-XI. Forderungen
-- 1. für ausstehende Beiträge
-  - a) laufende Beiträge
-  - b) Beiträge aus einer Übertragung gemäß § 47
-- 2. für Zinsen
-  - a) abgegrenzte Zinsen
-  - b) Zinsforderungen aus einer Übertragung gemäß § 47
-- 3. gegenüber einer anderen Veranlagungsgemeinschaft
-- 4. gegenüber der MV-Kasse AG
-- 5. Sonstige
-XII. Aktive Rechnungsabgrenzungsposten
-XIII. Sonstige Aktiva
+- I. Bargeld und Guthaben auf Euro lautend
+  - 1. Bargeld
+  - 2. Guthaben bei Kreditinstituten
+- II. Bargeld und Guthaben auf ausländische Währungen lautend
+  - 1. Bargeld
+  - 2. Guthaben bei Kreditinstituten
+- III. Darlehen und Kredite auf Euro lautend
+  - 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
+  - 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
+  - 3. Hypothekardarlehen
+- IV. Ausleihungen auf ausländische Währungen lautend
+  - 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
+  - 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
+  - 3. Hypothekardarlehen
+- V. Forderungswertpapiere auf Euro lautend
+  - 1. börsenotierte Forderungswertpapiere
+  - 2. nicht börsenotierte Forderungswertpapiere
+  - 3. Anteilscheine von Kapitalanlagefonds
+- VI. Forderungswertpapiere auf ausländische Währungen lautend
+  - 1. börsenotierte Forderungswertpapiere
+  - 2. nicht börsenotierte Forderungswertpapiere
+  - 3. Anteilscheine von Kapitalanlagefonds
+- VII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
+  - 1. börsenotierte Wertpapiere
+  - 2. nicht börsenotierte Wertpapiere
+  - 3. Anteilscheine von Kapitalanlagefonds
+- VIII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
+  - 1. börsenotierte Wertpapiere
+  - 2. nicht börsenotierte Wertpapiere
+  - 3. Anteilscheine von Kapitalanlagefonds
+- IX. Anteilscheine von Immobilienfonds auf Euro lautend
+- X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+- XI. Forderungen
+  - 1. für ausstehende Beiträge
+    - a) laufende Beiträge
+    - b) Beiträge aus einer Übertragung gemäß § 47
+  - 2. für Zinsen
+    - a) abgegrenzte Zinsen
+    - b) Zinsforderungen aus einer Übertragung gemäß § 47
+  - 3. gegenüber einer anderen Veranlagungsgemeinschaft
+  - 4. gegenüber der BV-Kasse AG
+  - 5. Sonstige
+- XII. Aktive Rechnungsabgrenzungsposten
+- XIII. Sonstige Aktiva
 PASSIVA
-I. Abfertigungsanwartschaft
-- 1. mit laufenden Beiträgen
-- 2. beitragfreigestellt
-II. Verbindlichkeiten
-- 1. aus dem Ankauf von Vermögenswerten
-- 2. gegenüber Anwartschaftsberechtigten
-- 3. gegenüber Arbeitgebern
-- 4. gegenüber Kreditinstituten
-- 5. gegenüber einer anderen Veranlagungsgemeinschaft
-- 6. gegenüber der MV-Kasse AG
-- 7. Sonstige
-III. Passive Rechnungsabgrenzungsposten
-IV. Sonstige Passiva
-Formblatt B - Gewinn- und Verlustrechnung der Veranlagungsgemeinschaft
-I. Veranlagungserträge
-- - Zinsenerträge aus Guthaben und Ausleihungen
-- - Zinsenerträge aus der Übertragung einer Altabfertigungsanwartschaft
-- - Erträge aus Forderungswertpapieren
-- - Erträge aus unbesicherten Forderungswertpapieren
-- - Erträge aus Beteiligungspapieren
-- - Erträge aus Kapitalanlagefonds
-- - sonstige laufende Veranlagungserträge
-- - Zinsenaufwendungen
-II. Garantie
-- - Erfüllung einer Kapitalgarantie
-- - Erfüllung einer Zinsgarantie
-III. Beiträge
-- - laufende Abfertigungsbeiträge
-- - Übertragung einer Abfertigungsanwartschaft aus einer anderen MV-Kasse
-- - Übertragung einer Altabfertigungsanwartschaft
-IV. Kosten
-- - laufende Verwaltungskosten
-- - Kostenbeitrag für die Übertragung einer Altabfertigungsanwartschaft
-- - Verwaltungskosten der Veranlagung
-V. Auszahlungen von Abfertigungsleistungen
-- - Auszahlung als Kapitalbetrag
-- - Übertragung in eine andere MV-Kasse
-- - Überweisung an ein Versicherungsunternehmen
-- - Überweisung an ein Kreditinstitut zum Erwerb von Anteilen an Pensionsinvestmentfonds
-- - Überweisung an eine Pensionskasse
-VI. Ergebnis der Veranlagungsgemeinschaft
-VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
-- - Einstellung in die Abfertigungsanwartschaft
-- - Entnahme aus der Abfertigungsanwartschaft
-Formblatt C - Anhang zur Vermögensaufstellung und Ertragsrechnung einer Veranlagungsgemeinschaft
-I. Eckdaten der Veranlagungsgemeinschaft
-II. Erläuterungen zur Vermögensaufstellung der Veranlagungsgemeinschaft nach Formblatt A
-III. Erläuterungen zur Ertragsrechnung der Veranlagungsgemeinschaft nach Formblatt B
-IV. Erläuterungen zur Bewertung
-- 1. Allgemeines
-- 2. Berücksichtigung erkennbarer Risken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 31 Abs. 2)
-V. Erläuterungen zur Führung der Konten
-VI. Erläuterungen zur Internen Kontrolle
-VII. Anzahl der
-- - Anwartschaftsberechtigten mit Beitragsleistung
-- - beitragsfrei gestellten Anwartschaftsberechtigten
-VIII. Bestätigung des Bankprüfers
+- I. Abfertigungsanwartschaft (§ 3 Z 3)
+  - 1. mit laufenden Beiträgen
+  - 2. beitragfreigestellt
+- II. Anwartschaft auf eine Selbstständigenvorsorge (§ 51 Z 2)
+  - 1. mit laufenden Beiträgen
+  - 2. beitragfreigestellt
+- III. Anwartschaft auf eine Selbstständigenvorsorge (§ 63 Z 2)
+  - 1. mit laufenden Beiträgen
+  - 2. beitragfreigestellt
+- IV. Verbindlichkeiten
+  - 1. aus dem Ankauf von Vermögenswerten
+  - 2. gegenüber Anwartschaftsberechtigten
+  - 3. gegenüber Arbeitgebern
+  - 4. gegenüber Kreditinstituten
+  - 5. gegenüber einer anderen Veranlagungsgemeinschaft
+  - 6. gegenüber der BV-Kasse AG
+  - 7. sonstige
+- V. Passive Rechnungsabgrenzungsposten
+- VI. Sonstige Passiva
+Formblatt B Gewinn- und Verlustrechnung der Veranlagungsgemeinschaft
+- I. Veranlagungserträge
+  - - Zinsenerträge aus Guthaben und Ausleihungen
+  - - Zinsenerträge aus der Übertragung einer Altabfertigungsanwartschaft
+  - - Erträge aus Forderungswertpapieren
+  - - Erträge aus unbesicherten Forderungswertpapieren
+  - - Erträge aus Beteiligungspapieren
+  - - Erträge aus Kapitalanlagefonds
+  - - sonstige laufende Veranlagungserträge
+  - - Zinsenaufwendungen
+- II. Garantie
+  - - Erfüllung einer Kapitalgarantie
+  - - Erfüllung einer Zinsgarantie
+- III. Beiträge
+  - - laufende Abfertigungsbeiträge gemäß §§ 6 und 7
+  - - laufende Beiträge gemäß § 52
+  - - laufende Beiträge gemäß § 64
+  - - Übertragung einer Abfertigungsanwartschaft aus einer anderen BV-Kasse
+  - - Übertragung einer Altabfertigungsanwartschaft
+- IV. Kosten
+  - - laufende Verwaltungskosten
+  - - Kostenbeitrag für die Übertragung einer Altabfertigungsanwartschaft
+  - - Verwaltungskosten der Veranlagung
+- V. Auszahlungen von Abfertigungsleistungen
+  - - Auszahlung als Kapitalbetrag
+  - - Übertragung in eine andere BV-Kasse
+  - - Überweisung an ein Versicherungsunternehmen
+  - - Überweisung an ein Kreditinstitut zum Erwerb von Anteilen an Pensionsinvestmentfonds
+  - - Überweisung an eine Pensionskasse
+- VI. Ergebnis der Veranlagungsgemeinschaft
+- VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
+  - - Einstellung in die Abfertigungsanwartschaft
+  - - Entnahme aus der Abfertigungsanwartschaft
+Formblatt C Anhang zur Vermögensaufstellung und Ertragsrechnung einer Veranlagungsgemeinschaft
+- I. Eckdaten der Veranlagungsgemeinschaft
+- II. Erläuterungen zur Vermögensaufstellung der Veranlagungsgemeinschaft nach Formblatt A
+- III. Erläuterungen zur Ertragsrechnung der Veranlagungsgemeinschaft nach Formblatt B
+- IV. Erläuterungen zur Bewertung
+  - 1. Allgemeines
+  - 2. Berücksichtigung erkennbarer Risken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 31 Abs. 2)
+- V. Erläuterungen zur Führung der Konten
+- VI. Erläuterungen zur Internen Kontrolle
+- VII. Anzahl der
+  - - Anwartschaftsberechtigten mit Beitragsleistung
+  - - beitragsfrei gestellten Anwartschaftsberechtigten
+- VIII. Bestätigung des Bankprüfers
