@@ -47,15 +47,15 @@ Die Dauer des dem Redakteur zu gewährenden jährlichen Urlaubes muß mindestens
 Die Kündigungsfrist muß mindestens drei Monate betragen und erhöht sich nach fünfjähriger ununterbrochener Dauer des Arbeitsverhältnisses mit jedem Jahre um einen Monat bis zum Höchstausmaß von einem Jahr.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40033216","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40094082","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
-Veräußerung der Zeitungsunternehmung
-§ 8.
+**Veräußerung der Zeitungsunternehmung**
+**§ 8.**
 (1) Wird eine Zeitungsunternehmung veräußert, so kann der Erwerber innerhalb eines Monates nach der Veräußerung dem Redakteur gegenüber erklären, daß er in dessen Vertrag mit dem Veräußerer nicht eintritt.
 (2) Wird eine solche Erklärung innerhalb der Frist abgegeben, so kann der Redakteur außer dem für die Kündigungsfrist entfallenden Entgelt eine Entschädigung verlangen, die bei weniger als fünfjähriger Dauer des Vertragsverhältnisses ein volles Jahresentgelt, bei fünf- bis zehnjähriger Dauer das Einundeinhalbfache des Jahresentgeltes beträgt und sich mit je fünf weiteren Jahren der Vertragsdauer um ein halbes Jahresentgelt erhöht, wobei ein angefangenes Jahrfünft als voll gerechnet wird.
 (3) Tritt der Erwerber in den Vertrag ein oder hat er innerhalb der Frist den Eintritt nicht ausdrücklich abgelehnt, so kann er den Vertrag innerhalb eines Jahres nach der Veräußerung nicht kündigen.
 (4) Das Recht des Redakteurs, den Vertrag unter Einhaltung der gesetzlichen oder vereinbarten Kündigungsfrist zu kündigen, ferner das Recht beider Teile, die vorzeitige Auflösung des Vertrages aus wichtigen Gründen zu verlangen, sowie die in den §§ 5 bis 7 festgesetzten Rechte und Pflichten bleiben unberührt.
-(5) Besteht nach § 14 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/ 2002, Anspruch auf Auszahlung einer Abfertigung aus dem nach Abs. 1 beendeten Vertrag, ist diese auf die nach Abs. 2 gebührende Entschädigung anzurechnen.
+(5) Besteht nach § 14 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/ 2002, Anspruch auf Verfügung über eine Abfertigung aus dem nach Abs. 1 beendeten Vertrag, ist diese auf die nach Abs. 2 gebührende Entschädigung anzurechnen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12092361","since":"1920-02-29"} -->
