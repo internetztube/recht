@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40069457","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40094332","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -36,8 +36,9 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 9. für Aufwendungen des Bundesministers für Wirtschaft und Arbeit gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
 - 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
-- 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005, und
-- 13. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
+- 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005,
+- 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld und
+- 14. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Kurzarbeitsbeihilfen nach dem AMFG und Beihilfen nach dem AMSG können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand bedeckt werden.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
