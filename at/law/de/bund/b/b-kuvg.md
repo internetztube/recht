@@ -321,7 +321,7 @@ Ab 1.1.2009 beträgt die Höchstbeitragsgrundlage 4 020,00 € (V, BGBl. II Nr. 
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40085980","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40094914","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,7% der Beitragsgrundlage (§ 19) zu leisten.
@@ -373,7 +373,7 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a sowie der Pauschalbeitrag nach § 20d sind unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40066232","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40094917","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,95% der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -773,7 +773,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12117802","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 55","id":"NOR40094919","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Anspruchsberechtigung während der Versicherung und nach dem Ausscheiden aus der Versicherung**
 § 55. (1) Versicherte und deren Angehörige (§ 56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
@@ -841,7 +841,7 @@ Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r
 § 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den die/der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40027223","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 58","id":"NOR40094920","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Erkrankung im Ausland**
 § 58. (1) Hält sich ein Versicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm nach diesem Bundesgesetz zustehenden Sachleistungen vom Dienstgeber. Dies gilt – unbeschadet einer Pflichtversicherung nach § 1 Abs. 1 Z 20 – auch für Angehörige (§ 56), wenn und solange sie sich aus einem der in § 56 Abs. 1 Z. 1 und 2 angeführten Gründe im Ausland aufhalten.
@@ -865,10 +865,11 @@ Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r
 § 60. Stehen Vertragsärzte/Vertragsärztinnen, Vertragszahnärzte/Vertragszahnärztinnen (Vertragsdentisten/Vertragsdentistinnen) oder Vertrags-Gruppenpraxen infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines/einer Wahlarztes/Wahlärztin, Wahlzahnarztes/Wahlzahnärztin (Wahldentisten/Wahldentistin) oder einer Wahl-Gruppenpraxis zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
 
 ## § 60a
-<!-- {"label":"§ 60a","id":"NOR12095533","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 60a","id":"NOR40062247","since":"2008-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Kostenzuschüsse bei Fehlen vertraglicher Regelungen**
-§ 60a. Stehen andere Vertragspartner infolge Fehlens von Verträgen nicht zur Verfügung, so gilt § 60 mit der Maßgabe, daß in jenen Fällen, in denen noch keine Verträge für den Bereich einer Berufsgruppe bestehen, die Versicherungsanstalt den Versicherten die in der Satzung festgesetzten Kostenzuschüsse zu leisten hat. Die Versicherungsanstalt hat das Ausmaß dieser Zuschüsse unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit festzusetzen.
+§ 60a. (1) Stehen andere Vertragspartner infolge Fehlens von Verträgen nicht zur Verfügung, so gilt § 60 mit der Maßgabe, daß in jenen Fällen, in denen noch keine Verträge für den Bereich einer Berufsgruppe bestehen, die Versicherungsanstalt den Versicherten die in der Satzung festgesetzten Kostenzuschüsse zu leisten hat. Die Versicherungsanstalt hat das Ausmaß dieser Zuschüsse unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit festzusetzen.
+(2) Für eine als Krankenbehandlung erbrachte ambulante Tumorbehandlung durch eine punktförmige Bestrahlung des Tumors mit Protonen und/oder Kohlenstoffionen ist ein Zuschuss festzusetzen. Die Höhe des Zuschusses hat sich am Ausmaß der durchschnittlichen Kostentragung von ausländischen gesetzlichen Versicherungsträgern mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für diese Behandlung zu orientieren, wenn diese Behandlung im betreffenden Staat ebenfalls ambulant erfolgt.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12095534","since":"1974-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
@@ -923,7 +924,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesgesundheitsfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40062238","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 64","id":"NOR40094921","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
@@ -958,7 +959,7 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40085983","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 65a","id":"NOR40094714","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1025,13 +1026,13 @@ gemäß BGBl. II Nr. 532/2006 für 2007: 4,70 €)
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 83 entsprechend.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12095548","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 70","id":"NOR40094922","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Erweiterte Heilbehandlung**
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40085984","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 70a","id":"NOR40094716","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1134,7 +1135,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40066236","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 84","id":"NOR40094923","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
@@ -1931,7 +1932,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40043424","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 151","id":"NOR40094924","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Rechnungsabschluß und Nachweisungen**
 § 151. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
@@ -2509,7 +2510,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) Die §§ 63 Abs. 3 und 69 Abs. 4 treten mit Ablauf des 31. Dezember 2005 außer Kraft.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40062240","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 211","id":"NOR40094925","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 156/2004**
 § 211. (1) § 65 Abs. 2a, 4 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
@@ -2521,7 +2522,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 2004 eingetreten ist und nach §§ 41 Abs. 2 oder 41a Pensionsgesetz 1965 oder inhaltlich entsprechenden Rechtsvorschriften keine Anpassung und dadurch auch keine Erhöhung der Beitragsgrundlage erfolgt ist.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40062269","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 212","id":"NOR40094926","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 212. (1) Die §§ 63 Abs. 4, 68 Abs. 1, 96 Abs. 4 und 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 (Anm.: richtig: BGBl. I Nr. 179/2004) treten mit 1. Jänner 2005 in Kraft.
