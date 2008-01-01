@@ -35,7 +35,7 @@ language_status: "official"
 § 2a. Es ist verboten, Arzneimittel im Sinne des § 5a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, zu Zwecken des Dopings zu verschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40034568","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40095901","since":"2008-01-01","amended_by":"BGBl. I Nr. 8/2008"} -->
 
 § 3. (1) Ein Rezept im Sinne des Bundesgesetzes hat zu enthalten:
 - a) Den Namen und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten;
@@ -45,7 +45,7 @@ language_status: "official"
 - e) die Gebrauchsanweisung - bei Arzneispezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
 - f) bei Verschreibungen für ein Kind dessen Geburtsjahr;
 - g) das Ausstellungsdatum und
-- h) die Unterschrift oder sichere elektronische Signatur des Verschreibenden.
+- h) die Unterschrift oder qualifizierte elektronische Signatur des Verschreibenden.
 (2) Fehlen die im Abs. 1 lit. d, e und g angeführten Angaben, so darf der Apotheker nach eingeholter Weisung des Arztes die fehlenden Angaben nachtragen.
 (3) Fehlt die im Abs. 1 lit. f angeführte Angabe, so hat der Apotheker dies nach Feststellung zu ergänzen.
 
