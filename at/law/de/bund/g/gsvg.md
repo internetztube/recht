@@ -341,7 +341,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters(Todes)versorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters(Todes)versorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR40061364","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 14f","id":"NOR40094873","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
@@ -444,7 +444,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40085886","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40094756","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -523,12 +523,12 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 (7) Bezieht eine nach diesem Bundesgesetz pflichtversicherte Person auch eine Pension nach dem ASVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B-KUVG genannten Leistungen, so sind bei der Ermittlung der Beitragsgrundlage in der Krankenversicherung nach § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 lit. b nicht anzuwenden. Die Abs. 4 und 6 sind so anzuwenden, dass als Beitragsgrundlage nach dem ASVG die Pension nach § 73 ASVG und nach diesem Bundesgesetz die Pension nach § 29 heranzuziehen ist.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40088270","since":"2006-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 26a","id":"NOR40094836","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 § 26a. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 350 €, Beitragsgrundlage für die nach § 3 Abs. 3 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des Betrages von 1 350 € tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40061366","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40094875","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
@@ -609,7 +609,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im Präsenz- oder Ausbildungsdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40061368","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40094877","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,85% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -1205,7 +1205,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht. Die Satzung kann die Gewährung der freiwilligen Leistungen von der Zurücklegung einer Versicherungszeit beim Versicherungsträger, die mit höchstens zwölf Monaten festgesetzt werden darf, abhängig machen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40022473","since":"2001-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 82","id":"NOR40094879","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Anspruchsberechtigung**
 § 82. (1) Die Anspruchsberechtigung der Pflicht- und Weiterversicherten (§ 2, § 3 Abs. 1 und 2 und § 8) für sich sowie für ihre mitversicherten Familienangehörigen (§ 10) und für ihre Angehörigen (§ 83) auf Pflichtleistungen der Krankenversicherung entsteht, soweit auf Grund des § 58 nichts anderes bestimmt wird, mit dem Beginn der Versicherung.
@@ -1263,7 +1263,7 @@ Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r
 § 84. Ist der Pensionist (§ 3 Abs. 1 Z 1), ein mitversicherter Familienangehöriger (§ 10) oder ein Angehöriger des Pensionisten (§ 83) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12117781","since":"2000-01-01","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 85","id":"NOR40061372","since":"2008-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Art der Leistungserbringung**
 § 85. (1) Die Leistungen der Krankenversicherung nach diesem Bundesgesetz sind Geldleistungen oder Sachleistungen.
@@ -1276,6 +1276,7 @@ Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r
 - 2. ihre Pension nach diesem Bundesgesetz oder die Summe aus Pension und dem in Z 1 bezeichneten Betrag den in der Satzung festzusetzenden Betrag erreicht oder übersteigt.
 Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten. Durch die Feststellung der Beitragsgrundlage gemäß § 25 bleibt der Anspruch auf Sach- bzw. Geldleistungen unberührt.
 (4) Soweit vertragliche Regelungen für alle oder einzelne Gruppen von Versicherten oder für bestimmte Leistungen nicht bestehen, sind an Stelle von Sachleistungen Geldleistungen durch Kostenersätze nach Maßgabe der Bestimmungen des Abs. 2 lit. c zu gewähren. Versicherten, die vor Eintritt des vertragslosen Zustandes Anspruch auf Sachleistungen hatten, sind Kostenersätze nach Maßgabe der Bestimmungen des Abs. 2 lit. b zu gewähren. Der Versicherungsträger kann diese Kostenersätze durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
+(4a) Für eine als Krankenbehandlung erbrachte ambulante Tumorbehandlung durch eine punktförmige Bestrahlung des Tumors mit Protonen und/oder Kohlenstoffionen ist ein Kostenersatz festzusetzen. Die Höhe des Kostenersatzes hat sich am Ausmaß der durchschnittlichen Kostentragung von ausländischen gesetzlichen Versicherungsträgern mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für diese Behandlung zu orientieren, wenn diese Behandlung im betreffenden Staat ebenfalls ambulant erfolgt.
 (5) Ein Anspruch auf Sachleistungen im Sinne des Abs. 3 erster Satz steht jedenfalls den Versicherten zu,
 - 1. deren Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz ausschließlich auf der Ausübung einer diese Pflichtversicherung begründenden selbständigen Erwerbstätigkeit beruht und für die eine vorläufige Beitragsgrundlage gemäß § 25a Abs. 1 Z 1 festgestellt wird;
 - 2. die auf Grund der Bestimmung des § 27 Abs. 4 erster Satz monatlich einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten haben;
@@ -1383,7 +1384,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40071534","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 92","id":"NOR40094886","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Heilmittel**
 § 92. (1) Heilmittel werden gegen ärztliche Verordnung ohne zeitliche Begrenzung als Pflichtleistung unbeschadet der Bestimmungen des Abs. 3 gewährt.
@@ -1516,7 +1517,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40085889","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 100","id":"NOR40094762","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -2355,7 +2356,7 @@ für 2007: 172,19 €
 für 2008: 176,15 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40085894","since":"2007-01-01","amended_by":"BGBl. I Nr. 169/2006"} -->
+<!-- {"label":"§ 150","id":"NOR40095333","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2465,7 +2466,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40085896","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 160","id":"NOR40094770","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2546,7 +2547,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40085898","since":"2007-01-01","amended_by":"BGBl. II Nr. 532/2006"} -->
+<!-- {"label":"§ 169","id":"NOR40094773","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 169. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -4567,7 +4568,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. mit 1. Jänner 2008 § 85 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40061371","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 308","id":"NOR40094888","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 156/2004**
 § 308. (1) § 93 Abs. 2a, 4 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 tritt mit 1. Jänner 2005 in Kraft.
@@ -4575,7 +4576,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) § 92 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR40061384","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 309","id":"NOR40094913","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 179/2004**
 § 309. (1) Die §§ 86 Abs. 1, 91 Abs. 2, 97 samt Überschrift, 160 Abs. 3, 182a und 190 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
