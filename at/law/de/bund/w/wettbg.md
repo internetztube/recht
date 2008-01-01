@@ -13,14 +13,14 @@ language_status: "official"
 # Wettbewerbsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40065980","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40093908","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Einrichtung der Bundeswettbewerbsbehörde**
 § 1. (1) Beim Bundesministerium für Wirtschaft und Arbeit wird eine Bundeswettbewerbsbehörde mit dem Ziel eingerichtet,
 - a) funktionierenden Wettbewerb sicherzustellen und Wettbewerbsverzerrungen oder -beschränkungen im Sinne des KartG 2005, BGBl. I Nr. 62/2005, oder der Europäischen Wettbewerbsregeln (§ 4 Abs. 1) in Einzelfällen entgegenzutreten sowie
 - b) eine die Vereinbarkeit mit dem Gemeinschaftsrecht und den Zusammenhang mit Entscheidungen der Regulatoren (§ 4 Abs. 2) wahrende Anwendung des KartG 2005, BGBl. I Nr. 62/2005, zu gewährleisten.
 (2) Die Bundeswettbewerbsbehörde wird vom Generaldirektor für Wettbewerb geleitet. Dieser wird im Verhinderungsfall vom Leiter der Geschäftsstelle vertreten. Der Generaldirektor für Wettbewerb hat eine Geschäftsordnung zu erlassen, in der insbesondere nähere Bestimmungen über die Aufgaben des Leiters der Geschäftsstelle zu treffen sind.
-(3) (Verfassungsbestimmung) Der Generaldirektor für Wettbewerb und im Verhinderungsfall der Stellvertreter sind bei der Besorgung der in § 2 genannten Aufgaben weisungsfrei und unabhängig.
+(3) Der Generaldirektor für Wettbewerb und im Verhinderungsfall der Stellvertreter sind bei der Besorgung der in § 2 genannten Aufgaben weisungsfrei und unabhängig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40079935","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
@@ -100,12 +100,12 @@ language_status: "official"
 (5) Soweit das BDG 1979 dem Vorgesetzten oder Dienststellenleiter Aufgaben zuweist, sind diese vom Generaldirektor wahrzunehmen. Im Übrigen ist der Bundesminister für Wirtschaft und Arbeit Dienstbehörde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40029444","since":"2002-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40093909","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Geschäftsstelle**
 § 9. (1) Die administrative Unterstützung des Generaldirektors und seines Stellvertreters obliegt der Geschäftsstelle, für die der Generaldirektor eine Geschäftseinteilung zu erlassen hat.
 (2) Die Geschäftsstelle besteht aus einem Leiter der Geschäftsstelle und der erforderlichen Anzahl von sonstigen Bediensteten. Dem Leiter obliegt die Leitung des inneren Dienstes. Die der Wettbewerbsabteilung des Bundesministeriums für Wirtschaft und Arbeit zugewiesenen Bediensteten gehören mit In-Kraft-Treten dieses Bundesgesetzes der Geschäftsstelle der Bundeswettbewerbsbehörde an.
-(3) (Verfassungsbestimmung) Die Bediensteten sind bei der Besorgung ihrer Aufgaben nur an die Anordnungen des Generaldirektors und im Verhinderungsfall des Stellvertreters gebunden.
+(3) Die Bediensteten sind bei der Besorgung ihrer Aufgaben nur an die Anordnungen des Generaldirektors und im Verhinderungsfall des Stellvertreters gebunden.
 (4) Der Leiter der Wettbewerbsabteilung im Bundesministerium für Wirtschaft und Arbeit ist mit In-Kraft-Treten dieses Bundesgesetzes Leiter der Geschäftsstelle. Dem Leiter der Geschäftsstelle gebührt das Gehalt der Verwendungsgruppe A 1. Hinzu tritt die jeweilige Zulage der Funktionsgruppe 6.
 
 ## § 10
@@ -246,10 +246,10 @@ War der Sachverhalt der Bundeswettbewerbsbehörde bereits bekannt, so kann sie b
 (2) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40029459","since":"2002-04-17"} -->
+<!-- {"label":"Art. 5","id":"NOR40096452","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **Artikel V**
 **In-Kraft-Treten und Übergangsbestimmungen**
-(1) (Verfassungsbestimmung) Artikel I dieses Bundesgesetzes tritt mit dem 1. Juli 2002 in Kraft. Gleichzeitig tritt das Bundesgesetz vom 18. Februar 1993, BGBl. Nr. 125/1993, über die Durchführung der Wettbewerbsregeln in der Europäischen Union (EU-Wettbewerbsgesetz/EU-WBG) außer Kraft. Die organisationsrechtlichen Vorschriften des Art. I §§ 6 bis 8 treten mit dem der Kundmachung folgenden Tag in Kraft. Die Art. II und III treten ebenfalls mit 1. Juli 2002 in Kraft.
+(Anm.: Abs. 1 durch Art. 2 § 2 Abs. 1 Z 25 und Abs. 2 Z 79, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden und Verwaltungsakte im Einzelfall, insbesondere Ernennungen, können von diesem Tag an vorgenommen werden; sie werden jedoch frühestens mit 1. Juli 2002 wirksam.
 (Anm.: Abs. 3 bis 7 betreffen andere Rechtsvorschriften)
