@@ -1466,11 +1466,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (9) Für am 31.Dezember 2005 bei einer Sicherheitsdirektion anhängige Verfahren nach dem Fremdengesetz1997, für die mit 1.Jänner 2006 gemäß §9 die Zuständigkeit eines unabhängigen Verwaltungssenates begründet wird, beginnt die Frist gemäß §73 AVG am 1.Jänner 2006 neu zu laufen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40071690","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 126","id":"NOR40094215","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
-(2) (Verfassungsbestimmung) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005 tritt mit 1. Jänner 2006 in Kraft.
+(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 84, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) Verordnungen oder Regierungsübereinkommen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen oder abgeschlossen werden; sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft treten.
 (4) § 2 Abs. 4 Z 2, 2a und 11 und die §§ 9 Abs. 2, 24 Abs. 2 und 3, 31, 46 Abs. 1, 56 Abs. 3, 62 Abs. 1, 65 Abs. 2 und 3, 74 Abs. 2 Z 2, 101, 102 Abs. 1 Z 12, die Überschrift zu § 112 sowie § 115 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2005 treten mit 1. Jänner 2006 in Kraft.
 
