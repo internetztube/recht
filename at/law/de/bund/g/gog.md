@@ -155,20 +155,20 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Das Amt eines fachmännischen Laienrichters anzunehmen, ist niemand verpflichtet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12012977","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 21","id":"NOR40095096","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§. 21.
+**§. 21.**
 (1) Die fachmännischen Laienrichter werden vor Antritt ihres Amtes vom Präsidenten des Gerichtshofes, für den sie ernannt wurden, beeidet. Bei Wiederernennung genügt die Verweisung auf den bereits geleisteten Eid.
-(2) Nach der Eidesleistung kommen den fachmännischen Laienrichtern für die Dauer ihres Amtes in Ansehung der Ausübung desselben die Rechte und Pflichten eines selbstständigen Richters zu. Sie können weder zeitweise ihres Amtes enthoben noch an eine andere Stelle versetzt werden; zur Amtsentsetzung ist zu schreiten, wenn der fachmännische Laienrichter die Eigenberechtigung verliert, ohne genügende Entschuldigung die Pflichten seines Amtes dauernd vernachlässigt, oder innerhalb seiner Amtsperiode durch ein inländisches Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die Sittlichkeit verurteilt wird. Die Amtsentsetzung kann, außer den Fällen strafrechtlicher Verurtheilung und des Verlustes der Eigenberechtigung, nur nach vorausgegangener mündlicher Verhandlung durch Erkenntnis des Oberlandesgerichtes verhängt werden (Gesetz vom 21. Mai 1868, R. G. Bl. Nr. 46).
+(2) Nach der Eidesleistung kommen den fachmännischen Laienrichtern für die Dauer ihres Amtes in Ansehung der Ausübung desselben die Rechte und Pflichten eines selbstständigen Richters zu. Sie können weder zeitweise ihres Amtes enthoben noch an eine andere Stelle versetzt werden; zur Amtsentsetzung ist zu schreiten, wenn der fachmännische Laienrichter die Eigenberechtigung verliert, ohne genügende Entschuldigung die Pflichten seines Amtes dauernd vernachlässigt, oder innerhalb seiner Amtsperiode durch ein inländisches Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung verurteilt wird. Die Amtsentsetzung kann, außer den Fällen strafrechtlicher Verurtheilung und des Verlustes der Eigenberechtigung, nur nach vorausgegangener mündlicher Verhandlung durch Erkenntnis des Oberlandesgerichtes verhängt werden (Gesetz vom 21. Mai 1868, R. G. Bl. Nr. 46).
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12012978","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 22","id":"NOR40095097","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Anzeige von Ausschließungs- und Befangenheitsgründen
-§. 22.
+**Anzeige von Ausschließungs- und Befangenheitsgründen**
+**§. 22.**
 (1) Ein Richter oder richterlicher Hilfsbeamter, dem ein Verhältnis bekannt wird, das ihn im gegebenen Falle nach dem Gesetze von der Ausübung richterlicher Geschäfte ausschließt, hat dieses dem Vorsteher des Gerichtes (vorgesetzten Beamten der Staatsanwaltschaft) unverzüglich anzuzeigen. Erscheint der Vorsteher eines Gerichtes ausgeschlossen, so hat er davon seinem Stellvertreter, falls es aber an einem Stellvertreter fehlt oder durch das Ausscheiden des Vorstehers das Gericht beschlußunfähig würde, dem Vorsteher des übergeordneten Gerichtes Mittheilung zu machen.
 (2) In gleicher Weise haben Richter und diejenigen richterlichen Hilfsbeamten, welchen die Besorgung der Geschäfte eines beauftragten oder ersuchten Richters in bürgerlichen Rechtssachen übertragen ist, von den Gründen Mittheilung zu machen, welche ihre Ablehnung wegen Besorgnis der Befangenheit zu rechtfertigen geeignet sind.
-(3) Infolge einer solchen Mittheilung ist eine gerichtliche Entscheidung über das Vorhandensein des Ausschließungs- oder Befangenheitsgrundes (§. 74 der Strafprocessordnung; §§. 23 bis 25 der Jurisdictionsnorm) zu erwirken.
+(3) Infolge einer solchen Mittheilung ist eine gerichtliche Entscheidung über das Vorhandensein des Ausschließungs- oder Befangenheitsgrundes (§§ 44 und 45 StPO; §§. 23 bis 25 der Jurisdictionsnorm) zu erwirken.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12014770","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -437,14 +437,14 @@ Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocess
 (4) Die Kanzleigehilfen haben die genaue Erfüllung der ihnen ertheilten Dienstaufträge und die Verschwiegenheit in Sachen des gerichtlichen Dienstes eidlich zu geloben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12012991","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 52","id":"NOR40095098","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§. 52.
+**§. 52.**
 (1) Dem Bedürfnis nach vorübergehender Personalvermehrung, das sich durch die Behinderung eines Kanzleibeamten, stärkeren Geschäftsandrang oder aus anderen Gründen ergibt, kann der Präsident des Oberlandesgerichtes durch einstweilige Zuweisungen aus dem Kanzleipersonale seines Sprengels abhelfen.
 (2) Für unaufschiebbare Geschäfte kann die Vertretung eines behinderten Beamten der Gerichtskanzlei durch eine jede vom Richter berufene Person erfolgen. Dieselbe ist, wenn sie nicht schon einen Diensteid abgelegt hat, vorher an Eidesstatt zu verpflichten.
 (3) Zur Besorgung der im Abs. 2 genannten Geschäfte darf nicht aufgenommen werden, wer durch ein inländisches Gericht
 - 1. wegen einer oder mehrerer mit Vorsatz begangenen strafbaren Handlungen zu einer mehr als einjährigen Freiheitsstrafe oder
-- 2. wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die Sittlichkeit verurteilt worden ist.
+- 2. wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung verurteilt worden ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12000128","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -614,10 +614,10 @@ Ausfertigung gerichtlicher Erledigungen.
 (5) In den Ausfertigungen der gerichtlichen Beschlüsse in bürgerlichen Rechtssachen der bedingten Zahlungsbefehle und der Zahlungsaufträge im Mandats- und Wechselverfahren kann die Bezeichnung der Rechtssache, der Parteien, des Streitgegenstandes, der Art und Zeit der Leistung und des Vollzuges durch Bezugnahme auf gleichzeitig mitgeteilte Protokolle, Schriftsätze und Rubriken ersetzt werden. Die Rechtsbelehrung kann, insofern sie nicht nach gesetzlicher Vorschrift einen Bestandteil der Entscheidung zu bilden hat, bei allen gerichtlichen Entscheidungen der Ausfertigung auf abgesondertem Blatte angeschlossen werden. Wenn dem Antrag einer Partei durch Versäumnis- oder Anerkenntnisurteil ohne Änderung stattgegeben wird, ist ihr keine Rechtsbelehrung zuzustellen.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR12160101","since":"1999-08-01","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 79a","id":"NOR40095099","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 79a. (1) Wenn dies erforderlich scheint, hat das Gericht - gegebenenfalls unter Verwendung technischer Hilfsmittel - dafür zu sorgen, daß eine blinde oder hochgradig sehbehinderte Partei, die nicht vertreten ist, vom wesentlichen Inhalt der zugestellten Schriftstücke und der bei Gericht befindlichen Akten Kenntnis erlangen kann; die Kosten trägt der Bund.
-(2) Kann mit den Maßnahmen nach Abs. 1 das Auslangen nicht gefunden werden, ist in Verfahren in bürgerlichen Rechtssachen einer solchen Partei unabhängig von ihren Einkommens- und Vermögensverhältnissen auf Antrag Verfahrenshilfe (§ 64 Abs. 1 Z 3 und 4 ZPO) zu gewähren; für die Beigebung eines Verteidigers in Strafsachen ist § 41 Abs. 2 StPO mit der Maßgabe anzuwenden, daß auf die Einkommens- und Vermögensverhältnisse des Beschuldigten nicht Bedacht zu nehmen ist.
+§ 79a. (1) Wenn dies erforderlich scheint, hat das Gericht gegebenenfalls unter Verwendung technischer Hilfsmittel dafür zu sorgen, daß eine blinde oder hochgradig sehbehinderte Partei, die nicht vertreten ist, vom wesentlichen Inhalt der zugestellten Schriftstücke und der bei Gericht befindlichen Akten Kenntnis erlangen kann; die Kosten trägt der Bund.
+(2) Kann mit den Maßnahmen nach Abs. 1 das Auslangen nicht gefunden werden, ist in Verfahren in bürgerlichen Rechtssachen einer solchen Partei unabhängig von ihren Einkommens- und Vermögensverhältnissen auf Antrag Verfahrenshilfe (§ 64 Abs. 1 Z 3 und 4 ZPO) zu gewähren; für die Beigebung eines Verteidigers in Strafsachen ist § 61 Abs. 2 StPO mit der Maßgabe anzuwenden, daß auf die Einkommens- und Vermögensverhältnisse des Beschuldigten nicht Bedacht zu nehmen ist.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40058159","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
@@ -662,6 +662,12 @@ Ausfertigung gerichtlicher Erledigungen.
 (4) Der Betroffene kann sich bei der Erhebung der Beschwerde nur von einem Rechtsanwalt vertreten lassen. Die Beschwerde ist binnen einem Jahr ab dem Tag, an dem der Betroffene von der Entscheidung oder dem Vorgang Kenntnis erlangt hat, bei dem im Instanzenzug übergeordneten Gericht einzubringen. Nach Ablauf von drei Jahren nach der Entscheidung oder dem Vorgang kann die Feststellung nicht mehr begehrt werden.
 (5) Das Gericht hat auszusprechen, ob die behauptete Rechtsverletzung stattgefunden hat, und gegebenenfalls dem zuständigen Gericht die erforderlichen Aufträge zu erteilen. Gegen die Entscheidung ist ein Rechtsmittel an den Obersten Gerichtshof zulässig, sofern sie nicht ohnedies von diesem gefällt wurde und die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt. Das Rechtsmittel muss von einem Rechtsanwalt unterschrieben sein. In einem stattgebenden Erkenntnis ist dem Bund der Ersatz der Beschwerdekosten an den Beschwerdeführer aufzuerlegen.
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR40095100","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+
+**Qualifikation von Sachverständigen, Dolmetscherinnen und Dolmetschern**
+§ 86. Die vom Gericht beigezogenen Sachverständigen, Dolmetscherinnen oder Dolmetscher haben zu Beginn ihrer Tätigkeit im Verfahren ihre Ausbildung und Qualifikation kurz darzulegen; bei allgemein beeideten und gerichtlich zertifizierten Sachverständigen, Dolmetscherinnen oder Dolmetschern genügt der Hinweis auf die aufrechte Zertifizierung (§ 1 SDG).
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12013012","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -702,16 +708,16 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40079156","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 89c","id":"NOR40095101","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-§ 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
-(2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
+§89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des §886 ABGB; §4 Abs.2 SigG ist insoweit nicht anzuwenden.
+(2) Soweit dies in der Verordnung nach §89b Abs.2 angeordnet ist,
 - 1. sind die Eingaben mit einer geeigneten elektronischen Signatur zu unterschreiben;
 - 2. kann auch ein anderes sicheres Verfahren, das die Authentizität und die Integrität des übermittelten elektronischen Dokuments sicherstellt, angewandt werden;
 - 3. sind Beilagen zu elektronischen Eingaben in Form von elektronischen Urkunden (Urschriften oder elektronischen Abschriften von Papierurkunden) anzuschließen.
-(3) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen. In der Ausfertigung ist zwingend der Name des Entscheidungsorgans anzuführen. Die Ausfertigungen gerichtlicher Erledigungen sind mit der elektronischen Signatur der Justiz zu versehen, soweit dies in der Verordnung nach § 89b Abs. 2 vorgesehen ist. Die elektronische Signatur der Justiz ist eine Signatur, die zumindest den Erfordernissen des § 2 Z 3 lit. a, b und d SigG entspricht. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der elektronischen Signatur der Justiz und die Rückführbarkeit von Ausdrucken § 19 Abs. 3 und § 20 E-GovG. Im Übrigen sind die Bestimmungen des SigG anzuwenden.
-(4) Der Bundesminister für Justiz hat die notwendigen Zertifizierungsdienste für die elektronische Signatur der Justiz sowie die sicheren elektronischen Signaturen der zur Überbeglaubigung berechtigten Organe sicherzustellen. Jede Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
-(5) Eingaben, welche elektronisch eingebracht werden dürfen, sind von Rechtsanwälten und Notaren nach Maßgabe der technischen Möglichkeiten im elektronischen Rechtsverkehr einzubringen.
+(3) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen. In der Ausfertigung ist zwingend der Name des Entscheidungsorgans anzuführen. Die Ausfertigungen gerichtlicher Erledigungen sind mit der elektronischen Signatur der Justiz zu versehen, soweit dies in der Verordnung nach §89b Abs.2 vorgesehen ist. Die elektronische Signatur der Justiz ist eine fortgeschrittene elektronische Signatur. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der elektronischen Signatur der Justiz und die Rückführbarkeit von Ausdrucken §19 Abs.3 und §20 E-GovG. Im Übrigen sind die Bestimmungen des SigG anzuwenden.
+(4) Der Bundesminister für Justiz hat die notwendigen Zertifizierungsdienste für die elektronische Signatur der Justiz sowie die qualifizierten elektronischen Signaturen der zur Überbeglaubigung berechtigten Organe sicherzustellen. Jede Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
+(5) Eingaben und im Original vorzulegende Beilagen im Grundbuchs- oder Firmenbuchverfahren, welche elektronisch eingebracht werden dürfen, sind von Rechtsanwälten und Notaren nach Maßgabe der technischen Möglichkeiten im elektronischen Rechtsverkehr einzubringen.
 
 ## § 89d
 <!-- {"label":"§ 89d","id":"NOR12016061","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
@@ -748,10 +754,10 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 89i
-<!-- {"label":"§ 89i","id":"NOR40058167","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 89i","id":"NOR40095102","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
 § 89i. (1) Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
-(2) Den Parteien kann auch elektronische Einsicht in sämtliche gemäß § 219 Abs. 1 ZPO oder den §§ 45 Abs. 2, 46 Abs. 2 und 47 Abs. 2 Z 1 StPO zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen ermöglicht werden.
+(2) Den Parteien kann auch elektronische Einsicht in sämtliche gemäß § 219 Abs. 1 ZPO oder den §§ 51, 57 Abs. 2 und 68 Abs. 1 und 2 StPO zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen ermöglicht werden.
 
 ## § 89j
 <!-- {"label":"§ 89j","id":"NOR40058168","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
@@ -826,12 +832,12 @@ bei der Beweisaufnahme
 (8) Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung des Beglaubigungsarchivs der Justiz haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Die Haftung ist auch für Fehler ausgeschlossen, die auf den Inhalt und die Beschaffenheit der Urkunde selbst zurückgehen. Im Übrigen ist das Amtshaftungsgesetz, BGBl. Nr.20/1949, anzuwenden.
 
 ## § 91c
-<!-- {"label":"§ 91c","id":"NOR40079158","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 91c","id":"NOR40095103","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
 
-Urkundenarchive von Körperschaften öffentlichen Rechts
+**Urkundenarchive von Körperschaften öffentlichen Rechts**
 § 91c. (1) Die Körperschaften öffentlichen Rechts werden ermächtigt, im eigenen Wirkungsbereich Archive zur Speicherung von Urkunden (Urkundenarchive) einzurichten, die für den elektronischen Urkundenverkehr mit den Gerichten bestimmt sind. Urkunden- und Protokolldaten sind in die Urkundenarchive nur auf Grund gesetzlicher Anordnung oder Ermächtigung einzustellen. Die Urkundenarchive haben den Anforderungen der Verordnung nach § 91b Abs. 5 Z 2 bis 5 zu entsprechen.
 (2) Die zur Speicherung von Urkunden ermächtigten Organe müssen aus einem vom jeweiligen Rechtsträger zu führenden elektronischen Verzeichnis ersichtlich sein. In diesem Verzeichnis der Signaturberechtigungen sind auch jene Personen anzuführen, denen die Archivsignatur zugeordnet ist. Soweit nicht gesetzlich anderes bestimmt ist, darf die Speicherung einer Urkunde nur mit Zustimmung ihres Ausstellers erfolgen. Die Gebührenpflicht bleibt davon jedoch unberührt. § 91b Abs. 4, 7 und 8 gilt sinngemäß in Ansehung des das jeweilige Urkundenarchiv führenden Rechtsträgers und das von diesem geführte Urkundenarchiv. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der Archivsignatur und die Rückführbarkeit von Ausdrucken öffentlicher elektronischer Urkunden § 19 Abs. 3 und § 20 E-GovG.
-(3) Der Zugang zu den gespeicherten Daten erfolgt nur nach Maßgabe der gesetzlich vorgesehenen Berechtigungen zur Einsichtnahme unter Verwendung entsprechender technischer Sicherheiten gegen Entrichtung der gesetzlich vorgesehenen Gebühr. Der Zugang berechtigt zur elektronischen Einsichtnahme, zur Herstellung von Papierausdrucken sowie zum Abruf einer - mit einer zumindest den Erfordernissen des § 2 Z 3 lit. a, b und d SigG entsprechenden Signatur (Archivsignatur) versehenen - verkehrsfähigen Version der elektronischen Urkunde.
+(3) Der Zugang zu den gespeicherten Daten erfolgt nur nach Maßgabe der gesetzlich vorgesehenen Berechtigungen zur Einsichtnahme unter Verwendung entsprechender technischer Sicherheiten gegen Entrichtung der gesetzlich vorgesehenen Gebühr. Der Zugang berechtigt zur elektronischen Einsichtnahme, zur Herstellung von Papierausdrucken sowie zum Abruf einer mit einer zumindest den Erfordernissen einer fortgeschrittenen elektronischen Signatur (Archivsignatur) versehenen verkehrsfähigen Version der elektronischen Urkunde.
 (4) Die Rechtsträger haben in einer Verordnung die näheren Vorschriften über die Führung der Urkundenarchive (Richtlinien) zu erlassen, die insbesondere die Gestaltung und die Form der Eintragungen und deren Protokollierung, die Gestaltung und die Form der Abfragen und der zu erteilenden Auskünfte, ferner die Modalitäten des elektronischen Zugangs und der Einsichtnahme einschließlich der Erteilung und zeitlichen Ausgestaltung der Einsichtsberechtigungen der Parteien und der von diesen ermächtigten Personen sowie Zeiträume und Verfahren, nach denen eine neue elektronische Signatur angebracht werden sollte (Nachsignieren), und die Höhe und die Art der Entrichtung der dafür notwendigen Gebühren regeln.
 
 ## § 91d
