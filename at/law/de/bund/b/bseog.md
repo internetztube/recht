@@ -120,6 +120,14 @@ language_status: "official"
 - 3. die Höhe der ermäßigten Entgelte für die Inanspruchnahme der Leistungen der Gesellschaft entsprechend der besonderen Förderungswürdigkeit des Benützers.
 (2) Der Normaltarif gemäß Abs. 1 Z 2 ist nach betriebswirtschaftlichen Grundsätzen kostendeckend zu bestimmen. Der Normaltarif ist entsprechend den geänderten Verhältnissen jeweils mit Beginn eines Kalenderjahres festzulegen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40087621","since":"2008-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+
+**Zuschuß, Leistungsmodell**
+§ 10. (1) Der Bund hat für den jeweiligen Nutzer, dem gemäß § 9 ermäßigte Entgelte verrechnet wurden, der Gesellschaft die Differenz zum Normaltarif zu zahlen (Zuschuß). Die Höhe der Zuschüsse ist im Kalenderjahr mit 2,885 Millionen Euro begrenzt.
+(2) Bis zum Ende des jeweiligen Quartals hat der Bund der Gesellschaft eine Akontierung auf die im folgenden Quartal voraussichtlich anfallenden Zuschüsse zu leisten. Bis spätestens 31. März des folgenden Kalenderjahres hat die Gesellschaft dem Bundeskanzler die Abrechnung der im vorangegangenen Kalenderjahr akontierten Zuschüsse vorzulegen. Rückzahlungen der Gesellschaft oder Nachzahlungen des Bundes haben innerhalb von sechs Wochen ab ordnungsgemäßer Abrechnung der Akontierung zu erfolgen.
+(3) Auf Beamte gemäß § 11 Abs. 2, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 im Bundessportzentrum Südstadt ausschließlich im Rahmen des Leistungsmodells oder im „Nordischen Zentrum Eisenerz“ beschäftigt waren, ist auf die Dauer dieser Verwendung § 11 Abs. 5 nicht anzuwenden. Für Vertragsbedienstete gemäß § 12 Abs. 1, die derartig verwendet werden, hat der Bund auf die Dauer dieser Verwendung der Gesellschaft die Lohnkosten zu ersetzen. Außerdem hat der Bund der Gesellschaft die übrigen im Zusammenhang mit dem Leistungsmodell ihr nachweislich erwachsenen Kosten zu vergüten.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12127985","since":"1998-08-21"} -->
 
@@ -212,14 +220,6 @@ language_status: "official"
 - 6. hinsichtlich der §§ 15 und 19 der jeweils zuständige Bundesminister;
 - 7. hinsichtlich des § 3 Abs. 3 die Bundesregierung;
 - 8. im übrigen der Bundeskanzler.
-
-## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12127984","since":"1998-08-21"} -->
-
-**Zuschuß, Leistungsmodell**
-§ 10. (1) Der Bund hat für den jeweiligen Nutzer, dem gemäß § 9 ermäßigte Entgelte verrechnet wurden, der Gesellschaft die Differenz zum Normaltarif zu zahlen (Zuschuß). Die Höhe der Zuschüsse ist im Kalenderjahr mit 37,5 Millionen Schilling begrenzt.
-(2) Bis zum Ende des jeweiligen Quartals hat der Bund der Gesellschaft eine Akontierung auf die im folgenden Quartal voraussichtlich anfallenden Zuschüsse zu leisten. Bis spätestens 31. März des folgenden Kalenderjahres hat die Gesellschaft dem Bundeskanzler die Abrechnung der im vorangegangenen Kalenderjahr akontierten Zuschüsse vorzulegen. Rückzahlungen der Gesellschaft oder Nachzahlungen des Bundes haben innerhalb von sechs Wochen ab ordnungsgemäßer Abrechnung der Akontierung zu erfolgen.
-(3) Auf Beamte gemäß § 11 Abs. 2, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 im Bundessportzentrum Südstadt ausschließlich im Rahmen des Leistungsmodells oder im „Nordischen Zentrum Eisenerz“ beschäftigt waren, ist auf die Dauer dieser Verwendung § 11 Abs. 5 nicht anzuwenden. Für Vertragsbedienstete gemäß § 12 Abs. 1, die derartig verwendet werden, hat der Bund auf die Dauer dieser Verwendung der Gesellschaft die Lohnkosten zu ersetzen. Außerdem hat der Bund der Gesellschaft die übrigen im Zusammenhang mit dem Leistungsmodell ihr nachweislich erwachsenen Kosten zu vergüten.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12127996","since":"1998-08-21"} -->
