@@ -729,7 +729,7 @@ zu verstehen.
 Gebühren
 Amtliche Kontrollen
 § 61. (1) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung der Landeshauptmänner mit Verordnung im Einvernehmen mit dem Bundesminister für Finanzen die Höhe von Verwaltungsabgaben festzulegen, die Unternehmer auf Grund
-- 1. (Anm.: Tritt mit Kundmachung einer auf Grund dieser Bestimmung erlassenen Verordnung, frühestens jedoch mit 1.1.2007 in Kraft.)
+- 1. der Wahrnehmung von Verstößen gegen lebensmittelrechtliche Vorschriften für zusätzlich erforderliche amtliche Kontrollen oder
 - 2. der Tätigkeit der Aufsichtsorgane gemäß § 48 im Rahmen der amtlichen Kontrolle bei der Einfuhr oder
 - 3. der Tätigkeit der Aufsichtsorgane gemäß § 31 im Rahmen der amtlichen Kontrolle bei Betrieben, bei denen auf Grund der Art und Menge der be- oder verarbeiteten Waren ein erhöhtes Risiko besteht,
 zu entrichten haben.
