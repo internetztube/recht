@@ -549,13 +549,13 @@ Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge sei
 (3) Die näheren Bestimmungen über das Verfahren für das Volksbegehren werden durch Bundesgesetz getroffen.
 
 ## Art. 42
-<!-- {"label":"Art. 42","id":"NOR40045765","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 42","id":"NOR40094600","since":"2008-01-05","amended_by":"BGBl. I Nr. 1/2008"} -->
 
 Artikel 42. (1) Jeder Gesetzesbeschluss des Nationalrates ist unverzüglich von dessen Präsidenten dem Bundesrat zu übermitteln.
 (2) Ein Gesetzesbeschluss kann, soweit nicht verfassungsgesetzlich anderes bestimmt ist, nur dann beurkundet und kundgemacht werden, wenn der Bundesrat gegen diesen Beschluss keinen mit Gründen versehenen Einspruch erhoben hat.
 (3) Dieser Einspruch muss dem Nationalrat binnen acht Wochen nach Einlangen des Gesetzesbeschlusses beim Bundesrat von dessen Vorsitzenden schriftlich übermittelt werden; er ist dem Bundeskanzler zur Kenntnis zu bringen.
 (4) Wiederholt der Nationalrat seinen ursprünglichen Beschluss bei Anwesenheit von mindestens der Hälfte der Mitglieder, so ist dieser zu beurkunden und kundzumachen. Beschließt der Bundesrat, keinen Einspruch zu erheben, oder wird innerhalb der im Abs. 3 festgesetzten Frist kein mit Begründung versehener Einspruch erhoben, so ist der Gesetzesbeschluss zu beurkunden und kundzumachen.
-(5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51 Abs. 5 oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
+(5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesgesetz, mit dem nähere Bestimmungen über die Erstellung des Bundesfinanzrahmengesetzes, des Bundesfinanzgesetzes und über die sonstige Haushaltsführung des Bundes getroffen werden, ein Bundesfinanzrahmengesetz, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51a Abs. 4 oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## Art. 43
 <!-- {"label":"Art. 43","id":"NOR40045766","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1767,7 +1767,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40088004","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
+<!-- {"label":"Art. 151","id":"NOR40094653","since":"2008-01-05","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
