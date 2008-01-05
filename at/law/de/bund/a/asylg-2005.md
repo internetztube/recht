@@ -918,13 +918,16 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 § 72. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 39 Abs. 5 und 57 Abs. 9 die Bundesregierung, hinsichtlich des § 70, soweit es sich um Gebühren handelt, der Bundesminister für Finanzen, hinsichtlich des § 68 der jeweils sachlich zuständige Bundesminister, hinsichtlich der §§ 35 Abs. 1 und 57 Abs. 7 der Bundesminister für auswärtige Angelegenheiten, hinsichtlich des § 57 Abs. 5, soweit die Zivilgerichte betroffen sind, und des Abs. 6 der Bundesminister für Justiz, im übrigen der Bundesminister für Inneres, und zwar hinsichtlich des § 35 Abs. 3 2. Halbsatz im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und hinsichtlich der §§ 60 Abs. 6 letzter Satz und 66 Abs. 4 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40093917","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 73","id":"NOR40095607","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Das Bundesgesetz über die Gewährung von Asyl (Asylgesetz 1997 - AsylG), BGBl. I Nr. 76/1997 tritt mit Ausnahme des § 42 Abs. 1 mit Ablauf des 31. Dezember 2005 außer Kraft.
 (3) (Anm.: Durch Art. 2 § 2 Abs. 1 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
+(5) § 2 Abs. 1 Z 24, § 4 Abs. 5, § 5 Abs. 1 letzter Satz und 3, § 7 Abs. 2, § 14 Abs. 1 und 4, § 15, § 17 Abs. 6 bis 8, § 18 Abs. 1, § 19 Abs. 5 und 6, § 20 Abs. 2 bis 4, § 22, § 23 Abs. 3, § 24 Abs. 1 und Abs. 3, § 25 Abs. 2, § 26 Abs. 3 Z 2, § 27, § 28 Abs. 3, § 29 Abs. 3 und 4, § 32 Abs. 3, § 33, § 34 Abs. 3 und 5, die Überschrift zum 5. Abschnitt des 4. Hauptstücks, § 36 samt Überschrift, § 37 samt Überschrift, § 38 samt Überschrift, § 39, die Überschrift zum
+- 6. Abschnitt des 4. Hauptstücks, § 40 samt Überschrift, § 41 samt Überschrift, § 42 samt Überschrift, § 47 Abs. 1, § 54, § 55 Abs. 6, § 56 Abs. 1 und 2, § 57 Abs. 6 und 8, die Überschrift zum
+- 1. Abschnitt des 8. Hauptstücks, § 58 Abs. 1, § 60 Abs. 3 und 5, § 61 samt Überschrift, § 62 samt Überschrift, § 72 samt Überschrift und § 75 Abs. 1 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
