@@ -389,7 +389,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 30 bis 32 der Bundeskanzler, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40096442","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 40","id":"NOR40096057","since":"2008-01-05","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 **Inkrafttreten**
 § 40. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
@@ -404,3 +404,11 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 
 **Sprachliche Gleichbehandlung**
 § 41. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40096059","since":"2008-01-05"} -->
+
+**Artikel 5**
+**Notifikationshinweis gemäß Artikel 12 der Richtlinie 83/189/EWG**
+**(Anm.: aus BGBl. I Nr. 5/2008, zu den §§ 2 5, 7, 9, 10, 12 14, 16 37a und 41, BGBl. Nr. 200/1982)**
+Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 83/189/EWG des Rates über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EWG der Europäischen Kommission notifiziert (Notifikationsnummer 2007/549/A).

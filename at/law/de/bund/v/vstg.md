@@ -757,6 +757,8 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (10) § 9 Abs. 4, § 12 Abs. 2, § 13, § 37 Abs. 2 und 6, § 37a Abs. 1, Abs. 2 Z 2, Abs. 3 und Abs. 5, § 47 Abs. 1 und 2, § 48 Abs. 1 Z 2, § 49a Abs. 1, § 50 Abs. 1 und 6, § 51 Abs. 1, § 51c, § 51e Abs. 3 Z 3, § 54a Abs. 3 und § 64 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft. Zugleich tritt § 54c außer Kraft.
 (11) § 21 Abs. 1a und 1b, § 24, § 51c und § 51e Abs. 3 Z 3 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag, in Kraft.
 (12) Die §§ 4 Abs. 2, 47, 49a Abs. 1 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 treten mit 1. August 2002 in Kraft. Zugleich tritt § 52b letzter Satz außer Kraft.
+(13) § 2 Abs. 3, § 9 Abs. 1 und 7, § 15 Z 2, § 26 Abs. 2, § 29a, § 51g Abs. 3 Z 1, § 52a Abs. 2, § 53 Abs. 1, § 53c Abs. 6 und § 54 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2008 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Das VStG-Übergangsrecht 1991, Anlage 2 zur Kundmachung BGBl. Nr. 52/1991, tritt mit diesem Zeitpunkt außer Kraft.
+(14) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2008 tritt mit 1. Jänner 2008 in Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->
@@ -768,3 +770,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 <!-- {"label":"§ 68","id":"NOR12063175","since":"1991-02-01"} -->
 
 § 68. (Entfällt; Art. III Abs. 2 der Kundmachung)
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40096295","since":"2008-01-05"} -->
+
+**Artikel 5**
+**Notifikationshinweis gemäß Artikel 12 der Richtlinie 83/189/EWG**
+**(Anm.: aus BGBl. I Nr. 5/2008, zu § 10, BGBl. Nr. 52/1991)**
+Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 83/189/EWG des Rates über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EWG der Europäischen Kommission notifiziert (Notifikationsnummer 2007/549/A).
