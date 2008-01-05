@@ -604,7 +604,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (BGBl. Nr.703/1974, Art.I Z8)
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40093605","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 64a","id":"NOR40095984","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -612,6 +612,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (Anm.: Abs. 3 durch Art. 2 § 2 Abs. 2 Z 20, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verfahren auf Grund eines vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 37/2006 erlassenen Zusicherungsbescheides nach § 20 Abs. 1 sind nach den Bestimmungen dieses Bundesgesetzes in der vor der durch das Bundesgesetz BGBl. I Nr. 37/2006 geänderten Fassung zu Ende zu führen.
 (5) Für Staatsbürgerschaftswerber, die vor dem 1. Jänner 2006 die Integrationsvereinbarung nach § 50a FrG 1997 eingegangen sind und diese entsprechend § 50c Abs. 1 FrG 1997, in der am 31. Dezember 2005 geltenden Fassung erfüllt haben, gilt der Nachweis nach § 10a Abs. 1 Z 1 als erbracht.
+(6) § 11a Abs. 4 Z 1, § 16 Abs. 1 Z 2 lit. c, § 16 Abs. 2 und § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12066963","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
