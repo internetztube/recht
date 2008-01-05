@@ -967,7 +967,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (7) Die erkennungsdienstliche Behandlung im Sinne des §2 Abs.5 umfasst erst dann Papillarlinienabdrücke der Finger, wenn dies auf Grund eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union für den Anwendungsbereich dieses Bundesgesetzes vorgesehen ist.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40094216","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 82","id":"NOR40095944","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **In-Kraft-Treten**
 §82. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2006 in Kraft.
@@ -976,6 +976,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (4) (Verfassungsbestimmung) Die Niederlassungsverordnung für das Jahr 2006 kann - nach Durchführung des in §13 normierten Verfahrens - bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie darf jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 (5) Die §§2 Abs.1 Z11, 11 Abs.5, 19 Abs.4, 24 Abs.2 und 4, 37 Abs.5 und 60 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.157/2005 treten mit 1.Jänner 2006 in Kraft.
 (6) §40 Abs.1a in der Fassung des Bundesgesetzes BGBl.I Nr.31/2006 tritt mit 1.Jänner 2006 in Kraft.
+(7) Die §§36 Abs.2 und 45 Abs.5 in der Fassung des Bundesgesetzes BGBl.I Nr.4/2008 treten mit 1.Juli 2008 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40068014","since":"2006-01-01"} -->
