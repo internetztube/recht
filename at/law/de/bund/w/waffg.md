@@ -649,7 +649,7 @@ Der Versuch ist strafbar.
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten und für auswärtige Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40059339","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 62","id":"NOR40095990","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -659,6 +659,7 @@ Der Versuch ist strafbar.
 (5) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (6) Die §§ 41, 47 Abs. 5, 50 Abs. 1a und 3 und 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 treten mit 1. Oktober 2002 in Kraft.
 (7) § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
+(8) § 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 tritt mit 1. Juli 2008 in Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->

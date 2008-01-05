@@ -807,7 +807,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40093924","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 94","id":"NOR40095774","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -836,6 +836,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 (19) Soweit das Bundesgesetz, mit dem das Verfassungsgerichtshofgesetz geändert wird, BGBl. Nr. 329/1990, noch in Geltung steht, tritt es mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 89/2004 außer Kraft. Durch dieses Bundesgesetz geänderte gesetzliche Bestimmungen bleiben unberührt; durch dieses aufgehobene gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (20) § 5b Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt am 1. Jänner 2005 in Kraft.
 (21) Die §§ 5f und 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 treten mit 1. Juli 2005 in Kraft.
+(22) § 1 Abs. 2 bis 4, § 2 Abs. 1 letzter Satz, § 7 Abs. 2 lit. b, § 8 Abs. 2, § 13a Abs. 2, § 17a Z 1 und 4, § 19 Abs. 3 Z 1, § 19a samt Überschrift, § 28 Abs. 1 erster Satz und Abs. 2, § 33, § 34, § 36c Abs. 1, § 42 Abs. 1, § 43 Abs. 1, § 46 Abs. 1, § 47 Abs. 1, § 50 Abs. 1, § 56 Abs. 3, § 68 Abs. 1 letzter Satz, § 72 Abs. 3, § 74 Abs. 3 und Abs. 5 erster Satz, § 75 Abs. 1, § 80 Abs. 2 und 3, die Überschrift zu Abschnitt K, § 82 Abs. 1a, Abs. 2 Z 2 und Abs. 3, § 83 Abs. 1, § 84, § 85 Abs. 2 bis 4, § 86a, § 88a, die Überschrift zu Abschnitt L, § 93 Z 1 und § 94a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft; gleichzeitig tritt § 11 außer Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40045967","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->

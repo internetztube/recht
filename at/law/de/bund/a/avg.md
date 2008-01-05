@@ -274,11 +274,10 @@ language_status: "official"
 § 35. Gegen Personen, die offenbar mutwillig die Tätigkeit der Behörde in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Behörde eine Mutwillensstrafe bis 726 Euro verhängen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40029413","since":"2002-11-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40095825","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Widmung und Vollzug der Ordnungs- und Mutwillensstrafen; Rechtsmittel**
-§ 36. (1) Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
-(2) Gegen den Bescheid, mit dem eine Ordnungs- oder Mutwillensstrafe verhängt wird, ist Berufung an den unabhängigen Verwaltungssenat zulässig. Dies gilt nicht in Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde. Der unabhängige Verwaltungssenat hat durch Einzelmitglied zu entscheiden.
+§ 36. Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
 
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR40095826","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -886,7 +885,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40050267","since":"2004-02-28","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 82","id":"NOR40095850","since":"2008-01-05","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.

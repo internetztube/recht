@@ -667,7 +667,7 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 §§ 24 Abs. 4, 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40054254","since":"2004-07-31","amended_by":"BGBl. I Nr. 89/2004"} -->
+<!-- {"label":"§ 73","id":"NOR40095716","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Inkrafttreten**
 § 73. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -681,6 +681,7 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 - 2. das Bundesgesetz, mit dem das Verwaltungsgerichtshofgesetz 1985 geändert wird, BGBl. Nr. 564/1985;
 - 3. das Bundesgesetz, mit dem das Verwaltungsgerichtshofgesetz und das Richterdienstgesetz geändert werden, BGBl. Nr. 330/1990.
 Durch die aufgehobenen Bundesgesetze geänderte gesetzliche Bestimmungen bleiben unberührt; durch diese aufgehobene gesetzliche Bestimmungen treten nicht wieder in Kraft.
+(8) § 1 Abs. 2 bis 4, § 11 Abs. 2, § 21 Abs. 1, § 22 zweiter Satz, § 23 Abs. 1 zweiter Satz, Abs. 4 und Abs. 5, § 24 Abs. 2 erster Satz, Abs. 2a und Abs. 3 Z 2 und 5, § 25 Abs. 1, § 27, § 28 Abs. 1 Z 2, Abs. 3 und 5, § 31 Abs. 1 Z 1, § 33 Abs. 2, § 34 Abs. 2 und 4, § 36 Abs. 2 zweiter Satz, Abs. 5, Abs. 6 und Abs. 7 letzter Satz, § 38 Abs. 2, § 38a Abs. 3 Z 1 lit. c, § 42 Abs. 4 erster Satz, § 43 Abs. 3, § 47 Abs. 2 Z 1 und Abs. 5, § 48 Abs. 1, Abs. 2 Z 1 und Abs. 3, § 49 Abs. 1, 2, 4 und 5, § 50, § 52 Abs. 2 dritter Satz, § 53 Abs. 2, § 54 Abs. 2 und 3, die §§ 55 bis 57, § 59 Abs. 2 Z 4 und Abs. 3 dritter Satz, § 61 Abs. 2, § 62 Abs. 2, die Überschrift zum 2. Unterabschnitt des II. Abschnittes, § 64, § 65 Abs. 1 und 3, § 70 samt Überschrift, der dritte Unterabschnitt des II. Abschnittes, der bisherige § 71 (§ 79 samt Überschrift neu) und die Paragraphenbezeichnungen der bisherigen §§ 72 bis 74 (§§ 80 bis 82 neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft; gleichzeitig treten § 31 Abs. 1 Z 2, § 36 Abs. 4 und § 60 außer Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40023705","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
