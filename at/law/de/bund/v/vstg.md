@@ -21,11 +21,11 @@ language_status: "official"
 (2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, daß das zur Zeit der Fällung des Bescheides in erster Instanz geltende Recht für den Täter günstiger wäre.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12063084","since":"1991-02-01"} -->
+<!-- {"label":"§ 2","id":"NOR40095481","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 § 2. (1) Sofern die Verwaltungsvorschriften nicht anderes bestimmen, sind nur die im Inland begangenen Verwaltungsübertretungen strafbar.
 (2) Eine Übertretung ist im Inland begangen, wenn der Täter im Inland gehandelt hat oder hätte handeln sollen oder wenn der zum Tatbestand gehörende Erfolg im Inland eingetreten ist.
-(3) Niemand darf wegen einer Verwaltungsübertretung an einen fremden Staat ausgeliefert und keine von einer ausländischen Behörde wegen einer Verwaltungsübertretung verhängte Strafe im Inland vollstreckt werden.
+(3) Niemand darf wegen einer Verwaltungsübertretung an einen anderen Staat ausgeliefert werden, und eine von einer ausländischen Behörde wegen einer Verwaltungsübertretung verhängte Strafe darf im Inland nicht vollstreckt werden, es sei denn, dass in Staatsverträgen ausdrücklich anderes bestimmt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12063085","since":"1991-02-01"} -->
@@ -66,16 +66,16 @@ language_status: "official"
 (2) Wegen Versuches wird nicht bestraft, wer aus freien Stücken die Ausführung aufgibt oder verhindert oder den Erfolg abwendet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40024020","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40095483","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Besondere Fälle der Verantwortlichkeit**
-§ 9. (1) Für die Einhaltung der Verwaltungsvorschriften durch juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften ist, sofern die Verwaltungsvorschriften nicht anderes bestimmen und soweit nicht verantwortliche Beauftragte (Abs. 2) bestellt sind, strafrechtlich verantwortlich, wer zur Vertretung nach außen berufen ist.
+§ 9. (1) Für die Einhaltung der Verwaltungsvorschriften durch juristische Personen oder eingetragene Personengesellschaften ist, sofern die Verwaltungsvorschriften nicht anderes bestimmen und soweit nicht verantwortliche Beauftragte (Abs. 2) bestellt sind, strafrechtlich verantwortlich, wer zur Vertretung nach außen berufen ist.
 (2) Die zur Vertretung nach außen Berufenen sind berechtigt und, soweit es sich zur Sicherstellung der strafrechtlichen Verantwortlichkeit als erforderlich erweist, auf Verlangen der Behörde verpflichtet, aus ihrem Kreis eine oder mehrere Personen als verantwortliche Beauftragte zu bestellen, denen für das ganze Unternehmen oder für bestimmte räumlich oder sachlich abgegrenzte Bereiche des Unternehmens die Verantwortung für die Einhaltung der Verwaltungsvorschriften obliegt. Für bestimmte räumlich oder sachlich abgegrenzte Bereiche des Unternehmens können aber auch andere Personen zu verantwortlichen Beauftragten bestellt werden.
 (3) Eine natürliche Person, die Inhaber eines räumlich oder sachlich gegliederten Unternehmens ist, kann für bestimmte räumlich oder sachlich abgegrenzte Bereiche ihres Unternehmens einen verantwortlichen Beauftragten bestellen.
 (4) Verantwortlicher Beauftragter kann nur eine Person mit Hauptwohnsitz im Inland sein, die strafrechtlich verfolgt werden kann, ihrer Bestellung nachweislich zugestimmt hat und der für den ihrer Verantwortung unterliegenden klar abzugrenzenden Bereich eine entsprechende Anordnungsbefugnis zugewiesen ist. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWR-Vertragsstaaten, falls Zustellungen im Verwaltungsstrafverfahren durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des verantwortlichen Beauftragten oder auf andere Weise sichergestellt sind.
 (5) Verletzt der verantwortliche Beauftragte auf Grund einer besonderen Weisung des Auftraggebers eine Verwaltungsvorschrift, so ist er dann nicht verantwortlich, wenn er glaubhaft zu machen vermag, daß ihm die Einhaltung dieser Verwaltungsvorschrift unzumutbar war.
-(6) Die zur Vertretung nach außen berufenen Personen im Sinne des Abs. 1 sowie Personen im Sinne des Abs. 3 bleiben trotz Bestellung eines verantwortlichen Beauftragten - unbeschadet der Fälle des § 7 - strafrechtlich verantwortlich, wenn sie die Tat vorsätzlich nicht verhindert haben.
-(7) Juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften sowie die in Abs. 3 genannten natürlichen Personen haften für die über die zur Vertretung nach außen Berufenen oder über einen verantwortlichen Beauftragten verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
+(6) Die zur Vertretung nach außen berufenen Personen im Sinne des Abs. 1 sowie Personen im Sinne des Abs. 3 bleiben trotz Bestellung eines verantwortlichen Beauftragten – unbeschadet der Fälle des § 7 – strafrechtlich verantwortlich, wenn sie die Tat vorsätzlich nicht verhindert haben.
+(7) Juristische Personen und eingetragene Personengesellschaften sowie die in Abs. 3 genannten natürlichen Personen haften für die über die zur Vertretung nach außen Berufenen oder über einen verantwortlichen Beauftragten verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40095487","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -109,12 +109,12 @@ language_status: "official"
 (2) Mit dem Tod des Bestraften erlischt die Vollstreckbarkeit der Geldstrafe.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40007763","since":"2000-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40095488","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Widmung von Geldstrafen**
 § 15. Geldstrafen sowie der Erlös verfallener Sachen fließen, sofern die Verwaltungsvorschriften nicht anderes bestimmen,
 - 1. dem Land für Zwecke der Sozialhilfe, bestehen aber Sozialhilfeverbände, dem Sozialhilfeverband, in dessen Gebiet die Strafe verhängt wurde, zu;
-- 2. dem Bund zu, sofern ein Bundesgesetz im Wirkungsbereich einer Bundespolizeibehörde vollzogen wurde.
+- 2. dem Bund zu, sofern ein Bundesgesetz im Wirkungsbereich einer Bundespolizeidirektion vollzogen wurde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12063098","since":"1991-02-01"} -->
@@ -196,11 +196,11 @@ erlitten hat.
 (2) Die der Entlastung des Beschuldigten dienlichen Umstände sind in gleicher Weise zu berücksichtigen wie die belastenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12063109","since":"1991-02-01"} -->
+<!-- {"label":"§ 26","id":"NOR40095490","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Zuständigkeit**
 § 26. (1) Den Bezirksverwaltungsbehörden steht in erster Instanz die Untersuchung und Bestrafung aller Übertretungen zu, deren Ahndung nicht anderen Verwaltungsbehörden oder den Gerichten zugewiesen ist.
-(2) Den Bundespolizeibehörden kommt die Strafbefugnis in erster Instanz im Rahmen ihres Wirkungsbereiches zu.
+(2) Den Bundespolizeidirektionen kommt die Strafbefugnis in erster Instanz im Rahmen ihres Wirkungsbereiches zu.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12063110","since":"1991-02-01"} -->
@@ -226,9 +226,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Das Strafverfahren gegen alle diese Personen ist womöglich gleichzeitig durchzuführen. Die Behörde kann jedoch aus Zweckmäßigkeitsgründen, insbesondere zur Beschleunigung des Verfahrens, von der gemeinsamen Durchführung absehen und das Verfahren gegen einzelne Mitbeschuldigte abgesondert zum Abschluß bringen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12066837","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 29a","id":"NOR40095491","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
-§ 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Bundespolizeibehörde übertragen werden.
+§ 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Bundespolizeidirektion übertragen werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12063114","since":"1991-02-01"} -->
@@ -524,7 +524,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (3) Zu Beginn der Verhandlung ist der Gegenstand der Verhandlung zu bezeichnen und der bisherige Gang des Verfahrens zusammenzufassen. Sodann ist den Parteien Gelegenheit zu geben, sich zu äußern.
 
 ## § 51g
-<!-- {"label":"§ 51g","id":"NOR12063145","since":"1991-02-01"} -->
+<!-- {"label":"§ 51g","id":"NOR40095493","since":"2008-01-05"} -->
 
 **Beweisaufnahme**
 § 51g. (1) Der unabhängige Verwaltungssenat hat die zur Entscheidung der Sache erforderlichen Beweise aufzunehmen.
@@ -558,11 +558,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 52. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens ist nur innerhalb der in § 31 Abs. 2 bezeichneten Fristen zulässig.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR12066850","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 52a","id":"NOR40095496","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Abänderung und Aufhebung von Amts wegen**
 § 52a. (1) Von Amts wegen können der Berufung nicht oder nicht mehr unterliegende Bescheide, durch die das Gesetz zum Nachteil des Bestraften offenkundig verletzt worden ist, sowohl von der Behörde als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden. § 68 Abs. 7 AVG gilt sinngemäß.
-(2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz, BGBl. Nr. 270/1969, zu entschädigen.
+(2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz 2005 (StEG 2005), BGBl. I Nr. 125/2004, zu entschädigen.
 
 ## § 52b
 <!-- {"label":"§ 52b","id":"NOR40034173","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
@@ -571,11 +571,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 52b. § 73 AVG ist nur in Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12063150","since":"1991-02-01"} -->
+<!-- {"label":"§ 53","id":"NOR40095498","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **III. Teil: Strafvollstreckung**
 **Vollzug von Freiheitsstrafen**
-§ 53. (1) Die Freiheitsstrafe ist im Haftraum der Behörde zu vollziehen, die in erster Instanz entschieden hat oder der der Strafvollzug gemäß § 29a übertragen worden ist. Können diese Behörden die Strafe nicht vollziehen oder verlangt es der Bestrafte, so ist die dem ständigen Aufenthalt des Bestraften nächstgelegene Bezirksverwaltungsbehörde oder Bundespolizeibehörde um den Strafvollzug zu ersuchen, wenn sie über einen Haftraum verfügt. Kann auch diese Behörde die Strafe nicht vollziehen, so ist der Leiter des gerichtlichen Gefangenenhauses, in dessen Sprengel der Bestrafte seinen ständigen Aufenthalt hat, um den Strafvollzug zu ersuchen. Dieser hat dem Ersuchen zu entsprechen, soweit dies ohne Beeinträchtigung anderer gesetzlicher Aufgaben möglich ist.
+§ 53. (1) Die Freiheitsstrafe ist im Haftraum der Behörde zu vollziehen, die in erster Instanz entschieden hat oder der der Strafvollzug gemäß § 29a übertragen worden ist. Können diese Behörden die Strafe nicht vollziehen oder verlangt es der Bestrafte, so ist die dem ständigen Aufenthalt des Bestraften nächstgelegene Bezirksverwaltungsbehörde oder Bundespolizeidirektion um den Strafvollzug zu ersuchen, wenn sie über einen Haftraum verfügt. Kann auch diese Behörde die Strafe nicht vollziehen, so ist der Leiter des gerichtlichen Gefangenenhauses, in dessen Sprengel der Bestrafte seinen ständigen Aufenthalt hat, um den Strafvollzug zu ersuchen. Dieser hat dem Ersuchen zu entsprechen, soweit dies ohne Beeinträchtigung anderer gesetzlicher Aufgaben möglich ist.
 (2) Im unmittelbaren Anschluß an eine gerichtliche Freiheitsstrafe, oder wenn andernfalls die Untersuchungshaft zu verhängen wäre, darf die von der Verwaltungsbehörde verhängte Freiheitsstrafe auch sonst in einem gerichtlichen Gefangenenhaus vollzogen werden; mit Zustimmung des Bestraften ist der Anschlußvollzug auch in einer Strafvollzugsanstalt zulässig.
 
 ## § 53a
@@ -592,7 +592,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Kommt der Bestrafte der Aufforderung zum Strafantritt nicht nach, so ist er zwangsweise vorzuführen. Dies ist ohne vorherige Aufforderung sofort zu veranlassen, wenn die begründete Sorge besteht, daß er sich durch Flucht dem Vollzug der Freiheitsstrafe entziehen werde. Solange eine solche Sorge nicht besteht, ist mit dem Vollzug bis zur Erledigung einer vor dem Verfassungsgerichtshof oder dem Verwaltungsgerichtshof in der Sache anhängigen Beschwerde zuzuwarten. § 36 Abs. 1 zweiter Satz und § 36 Abs. 3 sind anzuwenden.
 
 ## § 53c
-<!-- {"label":"§ 53c","id":"NOR12063153","since":"1991-02-01"} -->
+<!-- {"label":"§ 53c","id":"NOR40095499","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Durchführung des Strafvollzuges**
 § 53c. (1) Häftlinge dürfen ihre eigene Kleidung tragen und sich, ohne dazu verpflichtet zu sein, angemessen beschäftigen. Sie dürfen sich selbst verköstigen, wenn dies nach den verfügbaren Einrichtungen weder die Aufsicht und Ordnung beeinträchtigt noch unverhältnismäßigen Verwaltungsmehraufwand verursacht. Sie sind tunlichst von Häftlingen, die nach anderen Bestimmungen als nach diesem Bundesgesetz angehalten werden, männliche Häftlinge jedenfalls von weiblichen Häftlingen getrennt zu halten.
@@ -600,7 +600,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (3) Ihr Briefverkehr darf nicht beschränkt, sondern nur durch Stichproben überwacht werden. Schriftstücke, die offenbar der Vorbereitung oder Weiterführung strafbarer Handlungen oder deren Verschleierung dienen, sind zurückzuhalten. Geld- oder Paketsendungen sind frei. Pakete sind in Gegenwart des Häftlings zu öffnen. Sachen, die die Sicherheit und Ordnung gefährden können, sind ihm jedoch erst bei der Entlassung auszufolgen, sofern sie nicht wegen ihrer Beschaffenheit vernichtet werden müssen.
 (4) Häftlinge dürfen innerhalb der Amtsstunden Besuche empfangen, soweit dies unter Berücksichtigung der erforderlichen Überwachung ohne Gefährdung der Sicherheit und Ordnung sowie ohne Beeinträchtigung des Dienstbetriebes möglich ist.
 (5) Der Brief- und Besuchsverkehr von Häftlingen mit inländischen Behörden und Rechtsbeiständen sowie mit Organen, die durch für Österreich verbindliche internationale Übereinkommen zum Schutz der Menschenrechte eingerichtet sind, darf weder beschränkt noch inhaltlich überwacht werden. Das gleiche gilt für den Verkehr ausländischer Häftlinge mit diplomatischen und konsularischen Vertretern ihres Heimatstaates.
-(6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Bundespolizeibehörden eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
+(6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Bundespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
 
 ## § 53d
 <!-- {"label":"§ 53d","id":"NOR40014494","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
@@ -618,12 +618,12 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Auf den Strafvollzug an Jugendlichen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten sind die Bestimmungen des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599, über den Jugendstrafvollzug sinngemäß anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12066852","since":"1998-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 54","id":"NOR40095501","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Unzulässigkeit des Vollzuges von Freiheitsstrafen**
-§ 54. (1) An geisteskranken oder körperlich schwer kranken Personen und an Jugendlichen unter 16 Jahren darf eine Freiheitsstrafe nicht vollzogen werden.
+§ 54. (1) An psychisch kranken oder körperlich schwer kranken Personen und an Jugendlichen unter 16 Jahren darf eine Freiheitsstrafe nicht vollzogen werden.
 (2) Der Vollzug der Freiheitsstrafe an einer Bestraften, die schwanger ist oder entbunden hat, ist bis zum Ablauf der achten Woche nach der Entbindung und darüber hinaus so lange auszusetzen, als sich das Kind in ihrer Pflege befindet, höchstens aber bis zum Ablauf eines Jahres nach der Entbindung. Die Freiheitsstrafe kann jedoch vollzogen werden, wenn es die Bestrafte verlangt.
-(3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 1990, BGBl. Nr. 305) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen des Bundesministers für Inneres ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
+(3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 2001, BGBl. I Nr. 146) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen des Bundesministers für Inneres ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40024055","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
@@ -742,7 +742,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40034174","since":"2002-08-10","amended_by":"BGBl. I Nr. 117/2002"} -->
+<!-- {"label":"§ 66b","id":"NOR40095504","since":"2008-01-05","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.

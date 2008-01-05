@@ -13,7 +13,7 @@ language_status: "official"
 # Verwaltungsvollstreckungsgesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12063177","since":"1991-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40095508","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Allgemeine Grundsätze**
 § 1. (1) Vorbehaltlich des § 3 Abs. 3 obliegt den Bezirksverwaltungsbehörden
@@ -22,7 +22,7 @@ language_status: "official"
   - a) die Vollstreckung der von anderen Behörden des Bundes oder der Länder erlassenen Bescheide;
   - b) die Vollstreckung der von Gemeindebehörden - ausgenommen die Behörden der Städte mit eigenem Statut - erlassenen Bescheide auf Ersuchen dieser Behörden;
 - 3. die Einbringung von Geldleistungen, für die durch besondere Vorschriften die Einbringung im Verwaltungsweg (politische Exekution) gewährt ist.
-(2) Abs. 1 Z 1 und 2 gilt auch für die Bundespolizeibehörden innerhalb ihres Wirkungsbereiches.
+(2) Abs. 1 Z 1 und 2 gilt auch für die Bundespolizeidirektionen innerhalb ihres Wirkungsbereiches.
 (3) Die öffentlichen Abgaben und Beiträge und die ihnen gesetzlich gleichgehaltenen Geldleistungen werden, soweit durch besondere Vorschriften nicht anderes bestimmt ist, nach den für die Einhebung, Einbringung und Sicherung der öffentlichen Abgaben geltenden Vorschriften von den hiezu berufenen Organen eingebracht.
 
 ## § 2
@@ -48,13 +48,13 @@ language_status: "official"
 (2) Die Vollstreckungsbehörde kann in einem solchen Fall dem Verpflichteten die Vorauszahlung der Kosten gegen nachträgliche Verrechnung auftragen. Der Auftrag zur Vorauszahlung ist vollstreckbar.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40024062","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40095510","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
-b) Zwangsstrafen
+**b) Zwangsstrafen**
 § 5. (1) Die Verpflichtung zu einer Duldung oder Unterlassung oder zu einer Handlung, die sich wegen ihrer eigentümlichen Beschaffenheit nicht durch einen Dritten bewerkstelligen läßt, wird dadurch vollstreckt, daß der Verpflichtete von der Vollstreckungsbehörde durch Geldstrafen oder durch Haft zur Erfüllung seiner Pflicht angehalten wird.
 (2) Die Vollstreckung hat mit der Androhung des für den Fall des Zuwiderhandelns oder der Säumnis zur Anwendung kommenden Nachteiles zu beginnen. Das angedrohte Zwangsmittel ist beim ersten Zuwiderhandeln oder nach fruchtlosem Ablauf der für die Vornahme der Handlung gesetzten Frist sofort zu vollziehen. Gleichzeitig ist für den Fall der Wiederholung oder des weiteren Verzuges ein stets schärferes Zwangsmittel anzudrohen. Ein angedrohtes Zwangsmittel ist nicht mehr zu vollziehen, sobald der Verpflichtung entsprochen ist.
 (3) Die Zwangsmittel dürfen in jedem einzelnen Fall an Geld den Betrag von 726 Euro, an Haft die Dauer von vier Wochen nicht übersteigen.
-(4) Die Vollstreckung durch Geldstrafen als Zwangsmittel ist auch gegen juristische Personen, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften mit Ausnahme der Körperschaften des öffentlichen Rechts zulässig.
+(4) Die Vollstreckung durch Geldstrafen als Zwangsmittel ist auch gegen juristische Personen mit Ausnahme der Körperschaften des öffentlichen Rechts und eingetragene Personengesellschaften zulässig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12063182","since":"1991-02-01"} -->
@@ -84,24 +84,28 @@ b) Zwangsstrafen
 (3) Unter den gesetzlichen Voraussetzungen kann die Vollstreckungsbehörde nötigenfalls auch die Mitwirkung des Bundesheeres in Anspruch nehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12063186","since":"1991-02-01"} -->
+<!-- {"label":"§ 10","id":"NOR40095512","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Verfahren**
-§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. und der IV. Teil und hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61 des AVG sinngemäß anzuwenden.
+§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. Teil, hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61, § 61a und der IV. Teil mit Ausnahme der §§ 67a bis 67h des AVG sinngemäß anzuwenden.
 (2) Die Berufung gegen eine nach diesem Bundesgesetz erlassene Vollstreckungsverfügung kann nur ergriffen werden, wenn
 - 1. die Vollstreckung unzulässig ist oder
 - 2. die Vollstreckungsverfügung mit dem zu vollstreckenden Bescheid nicht übereinstimmt oder
 - 3. die angeordneten oder angewendeten Zwangsmittel im Gesetz nicht zugelassen sind oder mit § 2 im Widerspruch stehen.
-(3) Die Berufung hat keine aufschiebende Wirkung. Sie geht an den Landeshauptmann, sofern es sich aber um eine Angelegenheit im selbständigen Wirkungsbereich des Landes handelt, an die Landesregierung. Die demnach zuständige Behörde entscheidet endgültig.
+(3) Die Berufung hat keine aufschiebende Wirkung. Sie geht
+- 1. in einer Angelegenheit der Sicherheitsverwaltung an die Sicherheitsdirektion,
+- 2. in einer sonstigen Angelegenheit der Bundesverwaltung an den Landeshauptmann und
+- 3. in einer Angelegenheit der Landesverwaltung an die Landesregierung.
+Die demnach zuständige Behörde entscheidet endgültig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12063187","since":"1991-02-01"} -->
+<!-- {"label":"§ 11","id":"NOR40095513","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 **Kosten**
 § 11. (1) Die Kosten der Vollstreckung fallen dem Verpflichteten zur Last und sind gemäß § 3 einzutreiben.
 (2) Im Fall der Uneinbringlichkeit sind sie von der Partei zu tragen, auf deren Antrag und in deren Interesse die Vollstreckungshandlungen vorgenommen wurden. Hierüber ist von der Vollstreckungsbehörde nach dem AVG zu entscheiden. Die Berufung geht an die nach § 10 Abs. 3 zuständige Behörde, die endgültig entscheidet.
 (3) Wenn die Vollstreckungsbehörde im Fall einer Ersatzvornahme Leistungen erbringt, für die der Verpflichtete, würden sie durch einen von der Behörde beauftragten Dritten erbracht, Barauslagen zu ersetzen hätte, so zählt zu den Kosten auch ein angemessener Beitrag zum Personal- und Sachaufwand der Vollstreckungsbehörde. Dieser darf 10% der bei der Vollstreckung im übrigen anfallenden Barauslagen nicht übersteigen.
-(4) Soweit der Verpflichtete die Kosten der Vollstreckung für Maßnahmen nach § 4 nicht vor der Durchführung der Ersatzvornahme entrichtet hat (§ 4 Abs. 2) und die Durchführung der Ersatzvornahme unaufschiebbar ist, zählen zu den Kosten der Vollstreckung auch angemessene Finanzierungskosten, die ab dem Zeitpunkt entstanden sind, in dem die Behörde in Vorlage getreten ist. Diese Kosten sind jedenfalls angemessen, wenn sie jährlich den jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) um nicht mehr als 2% übersteigen. Maßgebend ist der Zeitpunkt der Erlassung der Vollstreckungsverfügung durch die Behörde erster Instanz.
+(4) Soweit der Verpflichtete die Kosten der Vollstreckung für Maßnahmen nach § 4 nicht vor der Durchführung der Ersatzvornahme entrichtet hat (§ 4 Abs. 2) und die Durchführung der Ersatzvornahme unaufschiebbar ist, zählen zu den Kosten der Vollstreckung auch angemessene Finanzierungskosten, die ab dem Zeitpunkt entstanden sind, in dem die Behörde in Vorlage getreten ist. Diese Kosten sind jedenfalls angemessen, wenn sie jährlich den jeweils geltenden Basiszinssatz um nicht mehr als 2% übersteigen. Maßgebend ist der Zeitpunkt der Erlassung der Vollstreckungsverfügung durch die Behörde erster Instanz.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12063188","since":"1991-02-01"} -->
@@ -110,13 +114,20 @@ b) Zwangsstrafen
 § 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40024063","since":"2001-11-28","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40095515","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
 
 § 13. (1) § 7 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
 (2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
 (3) § 3 Abs. 3 und § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) § 1 Abs. 2, § 5 Abs. 4, § 10 Abs. 1 und Abs. 3 zweiter Satz, § 11 Abs. 4 und § 15 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2008 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12066864","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 § 14. Mit der Vollziehung ist der Bundeskanzler betraut.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40095516","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 15. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
