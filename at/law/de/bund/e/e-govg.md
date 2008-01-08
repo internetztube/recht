@@ -228,10 +228,11 @@ in diesem Fall darf die Erzeugung des bPK nur durch die Stammzahlenregisterbehö
 § 23. Soweit in diesem Artikel auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40050254","since":"2004-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR40095895","since":"2008-01-08","amended_by":"BGBl. I Nr. 7/2008"} -->
 
 **In-Kraft-Treten**
-§ 24. Dieses Bundesgesetz tritt mit Ausnahme seines 4. Abschnitts mit 1. März 2004 in Kraft. Der 4. Abschnitt tritt mit 1. Jänner 2005 in Kraft.
+§ 24. (1) Dieses Bundesgesetz tritt mit Ausnahme seines 4. Abschnitts mit 1. März 2004 in Kraft. Der 4. Abschnitt tritt mit 1. Jänner 2005 in Kraft.
+(2) Das Inhaltsverzeichnis, § 1 Abs. 3, § 2 Z 8 und 10, § 3 Abs. 1, § 5, § 6 Abs. 2 bis 6, § 7 Abs. 2, § 8, die Paragrafenüberschrift vor § 9, § 9 Abs. 1 und 2, die Paragrafenüberschrift vor § 10, § 10 Abs. 1 bis 3, die Paragrafenüberschrift vor § 11, § 11, § 12 Abs. 1 Z 4 und Abs. 2, die Paragrafenüberschrift vor § 13, § 13 Abs. 1 bis 3, die Paragrafenüberschrift vor § 14, § 14 Abs. 1 und 2, die Paragrafenüberschrift vor § 15, § 15 Abs. 1 und 2, § 19 Abs. 1 bis 3, § 20, die Paragrafenüberschrift vor § 22, § 22 Abs. 1 Z 1 bis 4 und § 25 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2008 treten mit 1. Jänner 2008 in Kraft; gleichzeitig tritt § 2 Z 3 außer Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40095896","since":"2008-01-01"} -->
@@ -264,3 +265,11 @@ in diesem Fall darf die Erzeugung des bPK nur durch die Stammzahlenregisterbehö
 - 4. hinsichtlich des § 15 Abs. 2 letzter Satz und des § 17 der Bundesminister für Inneres,
 - 5. hinsichtlich des § 16 der Bundesminister für Finanzen,
 - 6. im übrigen, soweit sie nicht der Bundesregierung oder den Landesregierungen obliegt, jeder Bundesminister im Rahmen seines Wirkungsbereiches.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40095897","since":"2008-01-08"} -->
+
+**Artikel 2**
+**Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
+**(Anm.: aus BGBl. I Nr. 7/2008, zu den §§ 1 3, 5 15, 19, 20, 22 und 25, BGBl. I Nr. 10/2004)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18, unter der Notifikationsnummer 2007/450/A notifiziert.
