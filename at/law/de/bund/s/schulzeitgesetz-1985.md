@@ -87,14 +87,14 @@ language_status: "official"
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40074671","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40096110","since":"2008-01-10","amended_by":"BGBl. I Nr. 29/2008"} -->
 
-ABSCHNITT II
+**ABSCHNITT II**
 (Grundsatzbestimmungen)
 Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) gelten folgende Grundsätze:
-Unterabschnitt A
-Grundsätze für Volks-, Haupt-, Sonderschulen und Polytechnische
-Schulen
+**Unterabschnitt A**
+**Grundsätze für Volks-, Haupt-, Sonderschulen und Polytechnische**
+**Schulen**
 § 8. (1) Das Schuljahr hat zwischen dem 16. August und dem 30. September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht aus zwei Semestern.
 (2) Die Hauptferien dauern mindestens sieben, und, sofern nicht Abs. 6 anzuwenden ist, höchstens neun zusammenhängende Wochen am Ende des Schuljahres. Wird die Dauer der Hauptferien mit weniger als neun Wochen bestimmt, so sind die auf neun Wochen fehlenden Tage in einem anderen Teil des Schuljahres zusammenhängend als schulfreie Zeit vorzusehen (Sonderferien).
 (3) Schulfrei sind außer den Hauptferien die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird.
@@ -102,7 +102,7 @@ Schulen
 (5) Außerdem können in jedem Unterrichtsjahr bis zu vier Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden.
 (6) Das Ausmaß einer Verringerung der schulfreien Tage unter das sich aus den Abs. 4 und 5 ergebende Höchstausmaß kann der Höchstdauer der Hauptferien oder der Dauer von Sonderferien (Abs. 2) zugeschlagen werden.
 (7) Für die Ausführung der Abs. 1 bis 6 gelten folgende allgemeine Grundsätze:
-- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginnes und des Endes der Ferien, die Übereinstimmung mit Abschnitt I anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
+- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginns und des Endes der Ferien sowie der gemäß § 2 Abs. 5 dritter Satz für Bundesschulen durch Verordnung der Schulbehörden erster Instanz schulfrei erklärten Tage, die Übereinstimmung mit Abschnitt I bzw. mit den Schulfreierklärungen gemäß § 2 Abs. 5 dritter Satz anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
 - 2. Wenn örtliche Gegebenheiten es zwingend erfordern, kann die Landesgesetzgebung auch für einzelne Teile eines Bundeslandes unterschiedliche Regelungen treffen.
 (8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4, 5, 9 und 10 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
 (9) Der Samstag kann auf Grund besonderer regionaler Erfordernisse zum Schultag erklärt werden. Dabei sind zumindest die Erziehungsberechtigten und Lehrer zu hören.
@@ -183,7 +183,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40079569","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 16a","id":"NOR40096113","since":"2008-01-10","amended_by":"BGBl. I Nr. 29/2008"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -204,6 +204,9 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 2. § 2 Abs. 5 sowie § 3 Abs. 1 treten mit 1. September 2006 in Kraft,
 - 3. (Grundsatzbestimmung) § 8 Abs. 3 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
 (6) § 1 samt Überschrift sowie § 5 Abs. 1 und 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Oktober 2007 in Kraft.
+(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2008 treten wie folgt in Kraft:
+- 1. § 2 Abs. 5 und 6, § 5 Abs. 4 sowie § 16b Abs. 1a treten mit 1. Jänner 2008 in Kraft;
+- 2. (Grundsatzbestimmung) § 8 Abs. 7 Z 1 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40096114","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
