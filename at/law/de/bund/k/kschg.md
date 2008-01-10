@@ -34,11 +34,11 @@ language_status: "official"
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40045311","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40096149","since":"2008-01-10","amended_by":"BGBl. I Nr. 21/2008"} -->
 
-Abschnitt II
-Allgemeine Regeln
-Rücktrittsrecht
+**Abschnitt II**
+**Allgemeine Regeln**
+**Rücktrittsrecht**
 § 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrags oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers, die zur Identifizierung des Vertrags notwendigen Angaben sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrags zu laufen. Diese Belehrung ist dem Verbraucher anläßlich der Entgegennahme seiner Vertragserklärung auszufolgen. Das Rücktrittsrecht erlischt bei Versicherungsverträgen spätestens einen Monat nach Zustandekommen des Vertrags.
 (2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
@@ -46,7 +46,7 @@ Rücktrittsrecht
 - 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
 - 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 15 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 45 Euro nicht übersteigt.
 (4) Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform. Es genügt, wenn der Verbraucher ein Schriftstück, das seine Vertragserklärung oder die des Unternehmers enthält, dem Unternehmer oder dessen Beauftragten, der an den Vertragshandlungen (Anm.: richtig: Vertragsverhandlungen) mitgewirkt hat, mit einem Vermerk zurückstellt, der erkennen läßt, daß der Verbraucher das Zustandekommen oder die Aufrechterhaltung des Vertrages ablehnt. Es genügt, wenn die Erklärung innerhalb des im Abs. 1 genannten Zeitraumes abgesendet wird.
-(5) Der Verbraucher kann ferner von seinem Vertragsantrag oder vom Vertrag zurücktreten, wenn der Unternehmer gegen die gewerberechtlichen Regelungen über das Sammeln und die Entgegennahme von Dienstleistungen über das Aufsuchen von Privatpersonen oder über die Entgegennahme von Bestellungen auf Waren (§§ 54, 57 und 59 GewO 1994) verstoßen hat. Die Bestimmungen des Abs. 1 und 4 sind auch auf dieses Rücktrittsrecht anzuwenden. Es steht dem Verbraucher auch in den Fällen des Abs. 3 zu.
+(5) Der Verbraucher kann ferner von seinem Vertragsantrag oder vom Vertrag zurücktreten, wenn der Unternehmer gegen die gewerberechtlichen Regelungen über das Sammeln und die Entgegennahme von Dienstleistungen über das Aufsuchen von Privatpersonen sowie Werbeveranstaltungen oder über die Entgegennahme von Bestellungen auf Waren (§§ 54, 57 und 59 GewO 1994) verstoßen hat. Die Bestimmungen des Abs. 1 und 4 sind auch auf dieses Rücktrittsrecht anzuwenden. Es steht dem Verbraucher auch in den Fällen des Abs. 3 zu.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12039267","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
@@ -742,7 +742,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40090165","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 41a","id":"NOR40096151","since":"2008-01-10","amended_by":"BGBl. I Nr. 21/2008"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -767,6 +767,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (18) Die §§ 5b, 13a und 31a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2004 treten mit 1. Oktober 2004 in Kraft. Auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, sind diese Bestimmungen in ihrer bisher geltenden Fassung anzuwenden.
 (19) § 27d Abs. 1 Z 6 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 tritt mit 1. Juli 2007 in Kraft. Die in § 27d Abs. 1 Z 6 vorgesehene Offenlegung der vom Träger der Sozial- oder Behindertenhilfe gedeckten Leistungen und § 27d Abs. 6 sind auf Verträge, die vor diesem Zeitpunkt geschlossen worden sind, nicht anzuwenden.
 (20) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 tritt mit 1. November 2007 in Kraft.
+(21) § 3 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2008 tritt am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
