@@ -293,7 +293,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40079573","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40096097","since":"2008-01-10","amended_by":"BGBl. I Nr. 28/2008"} -->
 
 Information der Erziehungsberechtigten und der Lehrberechtigten
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten - ausgenommen an Berufsschulen - durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -1353,7 +1353,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40079574","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 82","id":"NOR40096099","since":"2008-01-10","amended_by":"BGBl. I Nr. 27/2008"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1411,6 +1411,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 1. § 19 Abs. 2a tritt mit 1. September 2006 in Kraft,
 - 2. § 1 Abs. 1 tritt mit 1. Oktober 2007 in Kraft,
 - 3. § 12 Abs. 1 vorletzter Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(5m) § 3 Abs. 3 sowie § 23 Abs. 1a und 1c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2008 treten mit 1. Jänner 2008 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
