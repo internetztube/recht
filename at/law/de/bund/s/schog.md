@@ -119,7 +119,7 @@ Schulversuche
 (7) Die Anzahl der Klassen an öffentlichen Schulen, an denen Schul-, bzw. Modellversuche gemäß § 7a durchgeführt werden, darf 10 vH der Anzahl der Klassen an öffentlichen Schulen im Bundesgebiet, soweit es sich aber um Pflichtschulklassen handelt, 10 vH der Anzahl der Klassen an öffentlichen Pflichtschulen im jeweiligen Bundesland nicht übersteigen. Gleiches gilt sinngemäß für Privatschulen mit Öffentlichkeitsrecht.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40096652","since":"2008-01-01","amended_by":"BGBl. I Nr. 26/2008"} -->
+<!-- {"label":"§ 7a","id":"NOR40096094","since":"2008-01-10","amended_by":"BGBl. I Nr. 26/2008"} -->
 
 Einführung von neuen Modellversuchen zur Weiterentwicklung der
 Sekundarstufe I
@@ -1161,7 +1161,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40094027","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 131","id":"NOR40096095","since":"2008-01-10","amended_by":"BGBl. I Nr. 26/2008"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1253,6 +1253,7 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 4. § 129 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft,
 - 5. § 3 Abs. 2 Z 3 und Abs. 5, § 8a Abs. 3a, die Überschrift des Teil C Abschnitt I des II. Hauptstückes, Teil C Abschnitt II des II. Hauptstückes (§§ 110 bis 128) sowie § 131e treten mit Ablauf des 30. September 2007 außer Kraft,
 - 6. (Grundsatzbestimmung) § 4 Abs. 4, § 8a Abs. 3, § 8b Abs. 3, § 8d Abs. 3 sowie § 130 Abs. 3 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Oktober 2007 in Kraft bzw. mit Ablauf des 30. September 2007 außer Kraft zu setzen.
+(20) (Grundsatzbestimmung hinsichtlich des zweiten Satzes) § 7 Abs. 6 und 7 sowie § 7a samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2008 treten, mit Ausnahme des § 7a Abs. 7, mit 1. Jänner 2008 in Kraft. Die Grundsatzbestimmung des § 7a Abs. 7 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Juli 2008 in Kraft zu setzen. Verordnungen auf Grund § 7a Abs. 1 können bereits von dem der Kundmachung im Bundesgesetzblatt folgenden Tag an erlassen werden; sie sind mit 1. September 2008 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
