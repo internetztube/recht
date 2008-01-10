@@ -69,10 +69,10 @@ language_status: "official"
 § 7. Bei den Kontrollen sind insbesondere die im Anhang 2 angeführten Daten zu erheben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059961","since":"2005-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40094449","since":"2008-01-10","amended_by":"BGBl. II Nr. 5/2008"} -->
 
-Berichtspflichten und Verwendung von Kontrollergebnissen
-§ 8. (1) Die Behörde hat der Landesregierung über das Ergebnis der jährlich durchgeführten Kontrollen schriftlich zu berichten. Die Landesregierung hat die nach Tierarten und Haltungssystemen zusammengefassten Ergebnisse bis spätestens 31. März des Folgejahres der Bundesministerin für Gesundheit und Frauen vorzulegen.
+**Berichtspflichten und Verwendung von Kontrollergebnissen**
+§ 8. (1) Die Behörde hat der Landesregierung über das Ergebnis der jährlich durchgeführten Kontrollen schriftlich zu berichten. Die Landesregierung hat die nach Tierarten und Haltungssystemen zusammengefassten Ergebnisse bis spätestens 31. März des Folgejahres der Bundesministerin für Gesundheit, Familie und Jugend vorzulegen.
 (2) Die Ergebnisse der im Rahmen des Tierschutzgesetzes durchgeführten Kontrollen können von den Behörden für die Erfüllung anderer bundesgesetzlicher Aufgaben herangezogen werden.
 
 ## § 9
@@ -82,11 +82,11 @@ Berichtspflichten und Verwendung von Kontrollergebnissen
 § 9. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40059963","since":"2005-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40094450","since":"2008-01-10","amended_by":"BGBl. II Nr. 5/2008"} -->
 
-In-Kraft-Treten und Übergangsbestimmung
-§ 10. (1) Diese Verordnung tritt mit 1. Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
-(2) Die Kontrollorgane gemäß § 6 müssen spätestens mit 1. Jänner 2008 die Anforderungen des § 6 erfüllen.
+**In-Kraft-Treten und Übergangsbestimmung**
+§10. (1) Diese Verordnung tritt mit 1.Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+(2) §6 Abs.1 und 2 in der Fassung des BGBl.II Nr.5/2008 tritt mit 1.Jänner 2008 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40059964","since":"2005-01-01"} -->
