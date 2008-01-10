@@ -129,7 +129,7 @@ Sekundarstufe I
 (4) Die Modellversuche sind vom jeweiligen Landesschulrat nach bundeseinheitlichen Kriterien (insbesondere Analyse der Ausgangssituation, Definition von Vergleichsgruppen, Festlegung der Ziele, Anwendung der Bildungsstandards, Evaluation des Ressourceneinsatzes) zu betreuen, zu kontrollieren und begleitend zu evaluieren, wofür das Bundesinstitut für Bildungsforschung, Innovation und Entwicklung des österreichischen Schulwesens gemäß BIFIE-Gesetz 2008, BGBl. I Nr. 25/2008, beigezogen werden kann. Im nationalen Bildungsbericht wird darüber zumindest alle 2 Jahre dem Nationalrat Bericht erstattet.
 (5) Der erfolgreiche Abschluss der 8. Schulstufe ist je nach Erreichen des Bildungsziels der Hauptschule oder der Allgemein bildenden höheren Schule mit den Berechtigungen des erfolgreichen Abschlusses der Hauptschule oder der Allgemein bildenden höheren Schule verbunden. Die Bestimmungen der §§ 40 Abs. 3, 55 Abs. 1 und 68 Abs. 1 finden Anwendung. Entsprechendes gilt für die 5. bis 7. Schulstufe, wenn der Schüler in die 6., 7. oder 8. Schulstufe einer Schule wechselt, die kein Modellversuch im Sinne des § 7a ist.
 (6) Die Grundsätze der dienstrechtlichen bzw. arbeitszeitrechtlichen Stellung der Lehrer und der sonstigen den Schulen zur Dienstleistung zugewiesenen Personen bleiben unberührt.
-(7) (Anm.: Tritt mit 10.1.2008 in Kraft.)
+(7) (Grundsatzbestimmung) Die Ausführungsgesetze der Länder haben jene Regelungen vorzusehen, die zur Durchführung von Schulmodellen im Sinne dieser Bestimmung erforderlich sind.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40079526","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
