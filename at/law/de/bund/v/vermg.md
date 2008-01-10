@@ -566,7 +566,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40050147","since":"2004-02-28","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 57","id":"NOR40095976","since":"2008-01-10","amended_by":"BGBl. I Nr. 13/2008"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -595,8 +595,9 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 20. die Ersten Durchführungsbestimmungen zur Verordnung über die Veröffentlichung kartographischer Darstellungen vom 6. Februar 1940, DRGBl. I S. 295;
 - 21. die Zweiten Durchführungsbestimmungen zur Verordnung über die Veröffentlichung kartographischer Darstellungen vom 19. August 1942, DRGBl. I S. 527;
 - 22. die Verordnung zur Änderung der Verordnung über die Veröffentlichung kartographischer Darstellungen vom 20. Februar 1944, DRGBl. I S. 57;
-23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.(4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
-(5) § 8, § 9 Abs. 1, 4 und 6, die §§ 9a und 10, § 13 Abs. 4 und 5, § 14 Abs. 1, § 44 Abs. 3, § 46, § 47 Abs. 1 erster Satz, 47a Abs. 2 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, treten am 1. März 2004 in Kraft. Zugleich tritt der Anhang in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 47a Abs. 1 und 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, tritt am 1. Jänner 2005 in Kraft. § 47a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004 tritt am 31. Dezember 2007 außer Kraft. Der Bundesminister für Wirtschaft und Arbeit ist ermächtigt, von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2004 folgenden Tag an alle erforderlichen Maßnahmen zu treffen, damit der Zugang zum Adressregister gemäß § 47a gegeben ist. Dies umfasst auch die Erlassung der Verordnung gemäß § 47a Abs. 2.
+- 23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.
+(4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(5) § 8, § 9 Abs. 1, 4 und 6, die §§ 9a und 10, § 13 Abs. 4 und 5, § 14 Abs. 1, § 44 Abs. 3, § 46, § 47 Abs. 1 erster Satz, 47a Abs. 2 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, treten am 1. März 2004 in Kraft. Zugleich tritt der Anhang in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 47a Abs. 1 und 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, tritt am 1. Jänner 2005 in Kraft. Der Bundesminister für Wirtschaft und Arbeit ist ermächtigt, von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2004 folgenden Tag an alle erforderlichen Maßnahmen zu treffen, damit der Zugang zum Adressregister gemäß § 47a gegeben ist. Dies umfasst auch die Erlassung der Verordnung gemäß § 47a Abs. 2.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
