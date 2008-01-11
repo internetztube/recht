@@ -34,13 +34,13 @@ sofern in diesen Fällen nicht Gefahr in Verzug vorliegt.
 (3) Dem Rat obliegt es, Empfehlungen für Maßnahmen in Angelegenheiten der Außen-, Sicherheits- und Verteidigungspolitik zu erteilen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40024409","since":"2001-11-17"} -->
+<!-- {"label":"§ 3","id":"NOR40096133","since":"2008-01-11","amended_by":"BGBl. I Nr. 30/2008"} -->
 
 **Mitglieder des Rates**
 § 3. (1) Dem Rat gehören an:
 - 1. der Bundeskanzler als Vorsitzender,
 - 2. der Vizekanzler,
-- 3. der Bundesminister für auswärtige Angelegenheiten,
+- 3. die Bundesministerin für europäische und internationale Angelegenheiten,
 - 4. der Bundesminister für Landesverteidigung,
 - 5. der Bundesminister für Inneres,
 - 6. der Bundesminister für Justiz und
@@ -49,19 +49,19 @@ sofern in diesen Fällen nicht Gefahr in Verzug vorliegt.
 - 1. ein Beamter der Präsidentschaftskanzlei,
 - 2. ein Vertreter des Vorsitzenden der Landeshauptmännerkonferenz,
 - 3. der Generalsekretär für auswärtige Angelegenheiten,
-- 4. der Generaltruppeninspektor,
+- 4. der Chef des Generalstabs,
 - 5. der Generaldirektor für die öffentliche Sicherheit und
-- 6. je ein weiterer vom Bundeskanzler, vom Vizekanzler, vom Bundesminister für auswärtige Angelegenheiten und vom Bundesminister für Landesverteidigung zu bestimmender, hiefür fachlich geeigneter Ressortangehöriger.
-(3) Jede im Hauptausschuss des Nationalrates vertretene politische Partei hat jedenfalls einen Vertreter in den Rat zu entsenden. Darüber hinaus sind sieben weitere Vertreter der im Nationalrat vertretenen Parteien in den Rat zu entsenden, die nach den Grundsätzen des § 30 des Geschäftsordnungsgesetzes 1975, BGBl. Nr. 410, in der jeweils geltenden Fassung über die Zusammensetzung des Hauptausschusses des Nationalrates auf die Parteien aufzuteilen sind. Diese Mitglieder des Rates haben dem Nationalrat anzugehören. Hat eine politische Partei mehr als einen Vertreter zu entsenden, so kann ein Vertreter dem Bundesrat angehören, sofern diese Partei im Bundesrat vertreten ist.
+- 6. je ein weiterer vom Bundeskanzler, vom Vizekanzler, vom Bundesministerin für europäische und internationale Angelegenheiten und vom Bundesminister für Landesverteidigung zu bestimmender, hiefür fachlich geeigneter Ressortangehöriger.
+(3) Jede im Hauptausschuss des Nationalrates vertretene politische Partei hat jedenfalls zwei Vertreter in den Rat zu entsenden. Darüber hinaus sind acht weitere Vertreter der im Nationalrat vertretenen Parteien in den Rat zu entsenden, die nach den Grundsätzen des § 30 des Geschäftsordnungsgesetzes 1975, BGBl. Nr. 410, in der jeweils geltenden Fassung, über die Zusammensetzung des Hauptausschusses des Nationalrates auf die Parteien aufzuteilen sind. Wenn nach der dabei anzuwendenden Berechnung zwei oder mehrere Parteien den gleichen Anspruch auf Vertreter haben, entscheidet die höhere Zahl von Wählerstimmen bei der letzten Nationalratswahl. Diese Mitglieder des Rates haben dem Nationalrat anzugehören. Je ein Vertreter pro Partei kann dem Bundesrat angehören, sofern diese Partei im Bundesrat vertreten ist.
 (4) Für jedes von den politischen Parteien entsendete Mitglied ist ein Ersatzmitglied namhaft zu machen. Das Ersatzmitglied hat an die Stelle des Mitgliedes zu treten, wenn dieses an der Teilnahme an einer Sitzung verhindert ist.
 (5) Die Vertreter der im Nationalrat vertretenen Parteien gehören dem Rat so lange an, bis von den im Nationalrat vertretenen Parteien andere Vertreter namhaft gemacht worden sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40024410","since":"2001-11-17"} -->
+<!-- {"label":"§ 4","id":"NOR40096134","since":"2008-01-11","amended_by":"BGBl. I Nr. 30/2008"} -->
 
 **Sitzungen**
-§ 4. (1) Der Rat ist vom Bundeskanzler so einzuberufen, dass zwischen den einzelnen Sitzungen ein Zeitraum von längstens sechs Monaten liegt.
-(2) Begehrt ein stimmberechtigtes Mitglied des Rates dessen Einberufung, so hat der Bundeskanzler eine Sitzung anzuberaumen, die innerhalb von 14 Tagen stattzufinden hat.
+§ 4. (1) Der Rat ist vom Bundeskanzler einzuberufen.
+(2) Begehren zwei stimmberechtigte Mitglieder des Rates dessen Einberufung, so hat der Bundeskanzler eine Sitzung anzuberaumen, die innerhalb von 14 Tagen stattzufinden hat.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40024411","since":"2001-11-17"} -->
