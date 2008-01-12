@@ -1210,7 +1210,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40091651","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"Art. 6","id":"NOR40096499","since":"2008-01-12","amended_by":"BGBl. I Nr. 37/2008"} -->
 
 ARTIKEL VI
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -1269,6 +1269,7 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
   - m) § 907 Abs. 4 Z 3 UGB und
   - n) § 5 des Bundesgesetzes betreffend die Haftungsübernahme zur Zukunftssicherung der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse AG, BGBl. I Nr. 61/2006.
 - 29. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt mit 15. Dezember 2007 in Kraft.
+- 30. § 2 und Tarifpost 14 in der Fassung der Exekutionsordnungs-Novelle 2008, BGBl. I Nr. 37/2008, treten mit 1. März 2008 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
