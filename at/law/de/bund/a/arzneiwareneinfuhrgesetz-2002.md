@@ -13,7 +13,7 @@ language_status: "official"
 # Arzneiwareneinfuhrgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027423","since":"2002-04-20"} -->
+<!-- {"label":"§ 1","id":"NOR40096229","since":"2008-01-12"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diesem Bundesgesetz unterliegen im Sinne der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif (ABl. Nr. L 256 vom 7. September 1987, S 1)
@@ -22,15 +22,16 @@ language_status: "official"
 - 3. Waren der Unterposition 3006 60,
 - 4. Netzflüssigkeiten für harte Kontaktlinsen und Pflegeprodukte für weiche Kontaktlinsen aus der Unterposition 3307 90,
 - 5. Placenten aus der Unternummer 3001 90,
-- 6. Waren der Unterpositionen 3002 10 und 3002 9010 und
-- 7. Produkte natürlicher Heilvorkommen der Unterpositionen 2201 10, ex 2201 90, ex 2501 00, ex 2530 90, ex 3003 90 und 3004 90.
+- 6. Waren der Unterpositionen 3002 10 und 3002 9010,
+- 7. Produkte natürlicher Heilvorkommen der Unterpositionen 2201 10, ex 2201 90, ex 2501 00, ex 2530 90, ex 3003 90 und 3004 90, und
+- 8. immunologische Tierarzneimittel der Unterposition 3002 30.
 (2) Abs. 1 gilt nicht für Waren, die als Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, einzustufen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40077209","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40096230","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
 
 **Einfuhrbewilligung und Meldung**
-§ 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 und Abs. 7 bis 11 eine Meldung an das Bundesamt für Sicherheit im Gesundheitswesen erfolgt ist.
+§ 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 und 8 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 bis 11 eine Meldung an das Bundesamt für Sicherheit im Gesundheitswesen erfolgt ist.
 (2) Als Einfuhr ist der Import aus einem Staat außerhalb der Europäischen Union in das Bundesgebiet in Form der Überführung in den zollrechtlichen freien Verkehr, zur aktiven Veredelung, zum Umwandlungsverfahren oder zur vorübergehenden Verwendung im Sinne des Art. 4 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. Nr. L 302 vom 19. Oktober 1992) sowie das Verbringen aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet mit Ausnahme der nachweislichen Durchfuhr zu verstehen. Das Gleiche gilt, wenn über die Waren entgegen den Zollvorschriften verfügt wird.
 (3) Eine Einfuhrbewilligung ist nur zu erteilen für
 - 1. Arzneiwaren, die zur Wiederausfuhr aus dem Bundesgebiet bestimmt sind,
@@ -45,6 +46,11 @@ language_status: "official"
 - 2. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes zum Zwecke der Wiederausfuhr in der für den Zielstaat bestimmten Aufmachung nach Österreich verbracht werden, oder
 - 3. für die klinische oder nichtklinische Prüfung bestimmt sind und in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz hergestellt worden sind und aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz nach Österreich verbracht werden,
 ist in den Fällen des Abs. 3 eine Einfuhrbewilligung nicht erforderlich. Über die getätigte Einfuhr hat binnen sechs Monaten eine Meldung an das Bundesamt für Sicherheit im Gesundheitswesen zu erfolgen. Die Meldung hat die Bezeichnung und Menge der einzuführenden Arzneispezialität, Angaben zur näheren Zweckbestimmung der jeweiligen Einfuhr sowie die für den Anwender bestimmte Gebrauchsanweisung zu enthalten. Im Fall der Z 2 sind der Zielstaat, im Falle der Z 3 die Prüfzentren, für die die jeweiligen Arzneispezialitäten bestimmt sind, zu benennen.
+(6a) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 8, die
+- 1. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes nach Österreich verbracht werden, und
+- 2. die zur Abwehr oder Verhinderung der Weiterverbreitung von Tierseuchen oder -krankheiten benötigt werden, weil in Östereich keine immunologische Tierarzneispezialität gegen die betreffende Tierseuche oder -krankheit für die jeweilige Tierart zugelassen und verfügbar ist,
+bedarf einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen. Die Meldung hat mindestens sechs Wochen vor dem Verbringen in das Bundesgebiet zu erfolgen, wobei der Meldung ein veterinärfachliches Gutachten eines Tierarztes über das Vorliegen der Voraussetzungen gemäß Z 2 beizufügen ist. Das Verbringen ist vom Bundesamt für Sicherheit im Gesundheitswesen zu untersagen, wenn die Voraussetzungen nicht erfüllt sind oder hinsichtlich immunologischer Tierarzneimittel, die im § 12 Tierseuchengesetz geregelt sind, keine Bewilligung der Anwendung vorliegt oder keine Verordnung über die befristete Anwendung erlassen wurde. Erfolgt innerhalb von sechs Wochen nach Einlangen der Meldung im Bundesamt für Sicherheit im Gesundheitswesen keine Untersagung des Inverkehrbringens durch Bescheid, so gilt das Verbringen in das Bundesgebiet als bewilligt.
+(6b) Die Meldung gemäß Abs. 6a hat die Bezeichnung und Menge der einzuführenden immunologischen Tierarzneispezialität, deren Chargennummer, Angaben zur näheren Zweckbestimmung der jeweiligen Einfuhr sowie die für den Anwender bestimmte Gebrauchsanweisung zu enthalten.
 (7) Die Einfuhr von Tierarzneispezialitäten durch hausapothekenführende Tierärzte für den Eigenverbrauch (einschließlich der Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 des Tierärztegesetzes bzw. des § 7 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002), bedarf
 - 1. bei Tierarzneispezialitäten im Sinne des Abs. 3 Z 3 lit. b aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum,
 - 2. bei Tierarzneispezialitäten, die in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind und im Bundesgebiet zugelassenen Tierarzneispezialitäten entsprechen, abweichend von den in § 20a Arzneimittelgesetz angeführten Bestimmungen
@@ -59,10 +65,10 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 (12) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 7 ist - wenn diese im Inland unter Anführung medizinischer Indikationen in Verkehr gebracht werden sollen - nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt worden ist. Die Einfuhrbewilligung ist zu erteilen, wenn gegen die Gewinnung, die Lagerung, den Transport, die Indikationen, die Zusammensetzung und die therapeutischen Anwendungsformen aus gesundheitlicher Sicht keine Bedenken bestehen. Die Einfuhrbewilligung ist auf einen Zeitraum von fünf Jahren zu befristen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40051416","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40096231","since":"2008-01-12"} -->
 
 **Berechtigung zur Antragstellung und Meldung**
-§ 3. (1) Zur Antragstellung auf Erteilung einer Einfuhrbewilligung und zur Meldung im Sinne des § 2 Abs. 1 bis 6 sind nur öffentliche Apotheken, Anstaltsapotheken sowie andere in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) zum Vertrieb von Arzneiwaren befugte pharmazeutische Unternehmen berechtigt. Zur Meldung im Sinne des § 2 Abs. 7 bis 11 sind nur hausapothekenführende Tierärzte berechtigt.
+§ 3. (1) Zur Antragstellung auf Erteilung einer Einfuhrbewilligung und zur Meldung im Sinne des § 2 Abs. 1 bis 6b sind nur öffentliche Apotheken, Anstaltsapotheken sowie andere in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) zum Vertrieb von Arzneiwaren befugte pharmazeutische Unternehmen berechtigt. Zur Meldung im Sinne des § 2 Abs. 7 bis 11 sind nur hausapothekenführende Tierärzte berechtigt.
 (2) Anträge auf Erteilung einer Einfuhrbewilligung - ausgenommen § 2 Abs. 12 - sind unter Verwendung der amtlichen Formblätter einzubringen. Der Antrag und die angeschlossenen Unterlagen müssen alle für die Entscheidung erforderlichen Angaben enthalten.
 
 ## § 4
@@ -111,11 +117,11 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 - 3. die Einfuhr von Produkten im Sinne des § 1 Z 7 für den Eigenbedarf der einführenden Person.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40068983","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40096232","since":"2008-01-12"} -->
 
 **Nachweispflichten**
-§ 6. (1) Bei einem Transport von Arzneiwaren im Rahmen der Einfuhr gemäß § 2 ist eine Kopie der Einfuhrbewilligung oder der Nachweis der erfolgten Meldung gemäß § 2 Abs. 7 mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
-(2) Über Einfuhren gemäß § 2 Abs. 3 und 6 hat der pharmazeutische Unternehmer Aufzeichnungen zu führen, die eine genaue Dokumentation der Einfuhr und des Bestellvorganges sowie folgende Angaben aufweisen müssen:
+§ 6. (1) Bei einem Transport von Arzneiwaren im Rahmen der Einfuhr gemäß § 2 ist eine Kopie der Einfuhrbewilligung oder der Nachweis der erfolgten Meldung gemäß § 2 Abs. 6a und 7 mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
+(2) Über Einfuhren gemäß § 2 Abs. 3, 6 und 6a hat der pharmazeutische Unternehmer Aufzeichnungen zu führen, die eine genaue Dokumentation der Einfuhr und des Bestellvorganges sowie folgende Angaben aufweisen müssen:
 - 1. Bezeichnung der Arzneiware, Zulassungsinhaber und Chargenbezeichnung,
 - 2. Anzahl der eingeführten Packungen unter Angabe der Packungsgrößen,
 - 3. Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, aus dem die Arzneiware eingeführt wurde sowie dort ansässige Lieferfirma,
