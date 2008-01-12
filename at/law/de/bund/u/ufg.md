@@ -42,7 +42,7 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40094269","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40094287","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -75,7 +75,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (4) Der Bundesminister für Umwelt, Jugend und Familie kann für Förderungen nach diesem Bundesgesetz zusätzlich auch Mittel aus den EU-Strukturfonds heranziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40043855","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40094288","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Kommissionen**
 § 7. Zur Beratung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bei der Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten, der Erstellung der Richtlinien (§ 13) und der Förderungs- und Ankaufsprogramme werden folgende Kommissionen eingerichtet:
@@ -138,7 +138,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (11) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40043857","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40094289","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Förderungsverfahren**
 § 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
@@ -151,7 +151,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40058508","since":"2003-08-21","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40094290","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Richtlinien**
 § 13. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien für die Durchführung der Förderungen zu erlassen.
@@ -183,7 +183,7 @@ herzustellen.
 (6) Die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40043859","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40094291","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 § 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen. Ein nach § 33e Wasserrechtsgesetz 1959 (WRG), BGBl. Nr. 215/1959 in der jeweils geltenden Fassung, erstellter Gewässerschutzbericht ist dabei zu berücksichtigen.
 (2) Berichte und Analysen der mit der Durchführung betrauten Abwicklungsstelle sind ebenfalls dem Bundeskanzler und dem Bundesminister für Finanzen umgehend zur Kenntnis zu bringen.
@@ -198,7 +198,7 @@ herzustellen.
 (2) Die Darlehens- und Kreditverträge, für die Annuitäten- oder Zinsenzuschüsse gewährt werden, sind von den Rechtsgeschäftsgebühren befreit. Wird die Förderung aufgekündigt, so werden Darlehens- und Kreditverträge mit der Aufkündigung nach dem Gebührengesetz 1957, BGBl. Nr. 267 in der jeweils geltenden Fassung, gebührenpflichtig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40087629","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40094293","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **2. Abschnitt**
 **SIEDLUNGSWASSERWIRTSCHAFT**
@@ -226,7 +226,7 @@ herzustellen.
 (2) Weiters können Maßnahmen zur betrieblichen Abwasserentsorgung und sonstige innerbetriebliche abwasserbezogene Maßnahmen gefördert werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12141265","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40094297","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 18. Die Förderung setzt voraus, daß
@@ -234,16 +234,16 @@ herzustellen.
 - 2. das Ansuchen mit Ausnahme solcher nach § 17 Abs. 2 im Wege des Amtes der Landesregierung bei der Abwicklungsstelle eingebracht wird und das Land die Maßnahme begutachtet hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12141266","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 19","id":"NOR40094299","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2004"} -->
 
 **Förderungswerber**
 § 19. Ein Ansuchen auf Förderung kann gestellt werden von
-- 1. Gemeinden, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben sowie Länder, die über ein nichtselbständiges Landesunternehmen Wasserversorgungsanlagen errichten oder betreiben;
+- 1. Gemeinden, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben oder Maßnahmen gemäß § 17a setzen sowie Länder, die über ein nichtselbständiges Landesunternehmen Wasserversorgungsanlagen errichten oder betreiben;
 - 2. Genossenschaften und Verbände, die Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben, sofern seitens der betroffenen Gemeinden eine schriftliche Zustimmung zum Ansuchen vorliegt;
 - 3. Gemeinden gemeinsam mit einem Dritten (zB Genossenschaften nach dem Wasserrechtsgesetz, Verbände und Unternehmen), wenn dieser zum Teil oder zur Gänze im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichtet oder betreibt und die Kosten dafür einer oder mehreren Gemeinden in Rechnung stellt;
 - 4. Unternehmen, Betriebe von Gebietskörperschaften und Landesgesellschaften, die im eigenen Namen und auf eigene Rechnung Wasserversorgungs-, Abwasserentsorgungs- oder Schlammbehandlungsanlagen errichten oder betreiben und Liefer- bzw. Leistungsverträge mit Trinkwasserabnehmern oder Abwasserproduzenten abgeschlossen haben;
 - 5. physische oder juristische Personen, die im eigenen Namen und auf eigene Rechnung Einzelwasserversorgungs- oder Einzelabwasserentsorgungsanlagen für den eigenen Bedarf errichten. Ist der Förderungswerber Nutzungsberechtigter, ist die Voraussetzung für die Förderung, daß die Zustimmung des Liegenschaftseigentümers vorliegt;
-- 6. physische oder juristische Personen für Anlagen gemäß § 17 Abs. 2.
+- 6. physische oder juristische Personen für Anlagen gemäß § 17 Abs. 2 oder Maßnahmen gemäß § 17a.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40013640","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -255,19 +255,19 @@ herzustellen.
 (4) Bei Einzelanlagen kann die Höhe der Förderung mit höchstens 35 vH der förderbaren Kosten oder im Rahmen einer Pauschalierung festgelegt werden, wobei jeweils Voraussetzung ist, daß das Land eine Förderung in mindestens gleicher Höhe leistet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40028830","since":"2002-01-01","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40094300","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Forschung**
 § 21. Bei Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 1,454 Millionen € zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12136491","since":"1993-04-01"} -->
+<!-- {"label":"§ 22","id":"NOR40094301","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Kommission**
 § 22. Die gemäß § 7 Z 1 (Siedlungswasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden vom Bundesminister für Umwelt, Jugend und Familie nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40094302","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 22a","id":"NOR40094305","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Gemeinsamer Arbeitskreis des Bundes und der Länder**
 § 22a. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
@@ -570,7 +570,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 (2) Die Berichte gemäß Abs. 1 sind der Öffentlichkeit via Internet zugänglich zu machen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40087633","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 49","id":"NOR40094307","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **6. Abschnitt**
 **SCHLUSSBESTIMMUNGEN**
@@ -590,7 +590,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 § 50. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40087635","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 51","id":"NOR40094309","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 § 51. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
 (2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes vom Bundesminister für Umwelt, Jugend und Familie vertreten. Dabei hat sich der Bundesminister für Umwelt, Jugend und Familie zur Abwicklung der Geschäfte der gemäß § 11 betrauten Abwicklungsstelle als Geschäftsführung zu bedienen.
