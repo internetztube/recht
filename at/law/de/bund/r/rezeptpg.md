@@ -13,9 +13,18 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080364","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40096239","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
 
 § 1. (1) Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme oder einen Viehschneider abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
+(1a) Bei Tierarzneimitteln, die für zur Gewinnung von Lebensmitteln genutzte Tiere bestimmt sind, kann von der Pflicht der tierärztlichen Verschreibung und damit von der Aufnahme in die Verordnung nach Abs. 1 abgesehen werden, wenn
+- 1. sich die Verabreichung des Tierarzneimittels auf Formulierungen beschränkt, für deren Anwendung keine besonderen Kenntnisse oder Fertigkeiten erforderlich sind,
+- 2. das Tierarzneimittel auch bei unsachgemäßer Verabreichung kein mittelbares oder unmittelbares Risiko für das oder die behandelte/n Tier/e, für die das Mittel verabreichende Person oder für die Umwelt darstellt,
+- 3. die Fachinformation keine Warnhinweise in Bezug auf potenzielle schwerwiegende Nebenwirkungen enthält, die sich aus einer sachgemäßen Verwendung ergeben können,
+- 4. in der Vergangenheit weder über das Tierarzneimittel selbst noch über ein anderes Mittel mit demselben Wirkstoff häufig schwerwiegende Nebenwirkungen gemeldet wurden,
+- 5. die Fachinformation nicht auf Gegenanzeigen in Bezug auf andere Tierarzneimittel verweist, die üblicherweise verschreibungsfrei sind,
+- 6. das Tierarzneimittel keiner besonderen Lagerungsbedingungen bedarf,
+- 7. für die Sicherheit der Verbraucher auch bei unsachgemäßer Verwendung des Tierarzneimittels kein Risiko durch Rückstände in Lebensmitteln besteht, die von behandelten Tieren stammen, und
+- 8. auch kein Risiko für die Gesundheit von Mensch oder Tier durch die Ausbildung einer Allergie oder Resistenz gegenüber antimikrobiellen Mitteln oder Anthelminthika besteht, auch wenn die Tierarzneimittel, die diese Stoffe enthalten, unsachgemäß verwendet werden.
 (2) An Hebammen dürfen solche Arzneimittel abgegeben werden, zu deren Bezug sie auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, berechtigt sind.
 (2a) An Viehschneider dürfen solche Arzneimittel abgegeben werden, die zur tierschutzgerechten Ausübung ihrer gewerberechtlichen Befugnisse notwendig sind.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel der Verschreibungspflicht unterliegen.
@@ -24,10 +33,10 @@ language_status: "official"
 (5) Arzneimittel, die der Verschreibungspflicht unterliegen, dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeure oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40082322","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40096240","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
 
 § 2. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat ferner bei der Zulassung einer Arzneispezialität eine Abgabebeschränkung im Sinne einer Verschreibungspflicht festzusetzen, wenn dies nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität notwendig ist. Eine solche Festsetzung tritt sechs Monate, nachdem in der Verordnung gemäß § 1 Abs. 1 eine Einstufung getroffen worden ist, aus der sich die Rezeptfreiheit dieser Arzneispezialität ergibt, außer Kraft, es sei denn, das Bundesamt für Sicherheit im Gesundheitswesen setzt wegen des besonderen Gefährdungspotentials einer Anwendung ohne ärztliche, zahnärztliche oder tierärztliche Überwachung mit Bescheid neuerlich eine Abgabebeschränkung fest.
-(2) Das Bundesamt für Sicherheit im Gesundheitswesen hat ungeachtet der Bestimmung des § 1 Abs. 1 bei der Zulassung einer Arzneispezialität festzustellen, dass diese nicht einer Abgabebeschränkung im Sinne einer Verschreibungspflicht unterliegt, wenn nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen hat ungeachtet der Bestimmung des § 1 Abs. 1 und 1a bei der Zulassung einer Arzneispezialität festzustellen, dass diese nicht einer Abgabebeschränkung im Sinne einer Verschreibungspflicht unterliegt, wenn nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40027756","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -75,10 +84,10 @@ language_status: "official"
 (5) Der Bundesminister für Gesundheit und Umweltschutz hat einen Beamten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40034570","since":"2002-09-01","amended_by":"BGBl. I Nr. 139/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40096241","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
 
 § 6. (1) Wer
-- 1. ein verschreibungspflichtiges Arzneimittel in einer Apotheke entgegen § 1 Abs. 1 und 2 abgibt oder
+- 1. ein verschreibungspflichtiges Arzneimittel in einer Apotheke entgegen § 1 Abs. 1, 2 oder 2a abgibt oder
 - 2. ein Arzneimittel entgegen § 1 Abs. 5 zur Abgabe bereithält, anbietet oder abgibt oder
 - 3. zum Zwecke eines unbefugten Arzneimittelbezuges ein Rezept fälscht oder verfälscht, oder
 - 4. mit einem gefälschten oder verfälschten Rezept in einer Apotheke ein Arzneimittel bezieht oder dies versucht,
@@ -108,6 +117,15 @@ mitzuwirken.
 <!-- {"label":"§ 7a","id":"NOR40027759","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
 § 7a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40096242","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
+
+**Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
+§ 7b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel (ABl. L 311 vom 28.11.2001, S. 67), zuletzt geändert durch die Richtlinie 2004/24/EG (ABl. L 136 vom 30.4.2004, S. 85) und die Richtlinie 2004/27/EG (ABl. L 136 vom 30.4.2004, S. 34);
+- 2. Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Tierarzneimittel (ABl. L 311 vom 28.11.2001, S. 1), zuletzt geändert durch die Richtlinie 2004/28/EG (ABl. L 136 vom 30.4.2004, S. 58);
+- 3. Richtlinie 2006/130/EG der Kommission vom 11. Dezember 2006 zur Durchführung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates in Bezug auf die Festlegung von Kriterien für die Ausnahme bestimmter Tierarzneimittel, die für zur Nahrungsmittelerzeugung genutzte Tiere bestimmt sind (ABl. L 349 vom 12.12.2006, S. 15 ).
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40095902","since":"2008-01-08","amended_by":"BGBl. I Nr. 8/2008"} -->
