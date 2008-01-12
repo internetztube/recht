@@ -12,6 +12,17 @@ language_status: "official"
 
 # Umweltförderungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40094268","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+
+**1. Abschnitt**
+**ZIELE**
+§ 1. Ziele dieses Bundesgesetzes sind:
+- 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich betrieblicher Abwässer und Gewährleistung einer ausreichenden Wasserversorgung sowie durch Verbesserung des ökologischen Zustandes der Gewässer (Wasserwirtschaft);
+- 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
+- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß § 23 Abs. 2 und § 35 ff dienen.
+- 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12136471","since":"1993-04-01"} -->
 
@@ -47,11 +58,12 @@ language_status: "official"
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
+- 1a. für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
 - 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
 (1a) Die Mittel für die Abwicklung der Förderungen und Ankäufe werden aufgebracht:
-- 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) ab dem Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 52 Abs. 5a);
+- 1. für Zwecke der Wasserwirtschaft (§§ 16 ff) ab dem Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
 - 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
@@ -66,9 +78,11 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2013 neuerlich zugesagt oder vergeben werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
-(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro und im Jahr 2008 zusätzlich 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
+(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, ab dem Jahr 2008 werden zusätzlich je 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
+(2e) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 2007 bis 2015 für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) Förderungen zusagen, deren Ausmaß insgesamt dem Barwert von höchstens 140 Millionen Euro entspricht.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
+- 1a. Aufträge nach § 17a Z 6 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2e;
 - 2. Aufträge nach § 24 Z 4 und 5 sowie § 27a;
 - 3. Aufträge nach § 30 Z 3 und 4 sowie § 33a;
 - 4. Aufträge nach § 37 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2d.
@@ -79,7 +93,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 
 **Kommissionen**
 § 7. Zur Beratung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bei der Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten, der Erstellung der Richtlinien (§ 13) und der Förderungs- und Ankaufsprogramme werden folgende Kommissionen eingerichtet:
-- 1. Kommission in Angelegenheiten der Siedlungswasserwirtschaft;
+- 1. Kommission in Angelegenheiten der Wasserwirtschaft;
 - 2. Kommission in Angelegenheiten der Umweltförderung im Inland und Umweltförderung im Ausland;
 - 3. Kommission in Angelegenheiten der Altlastensanierung;
 - 4. Kommission in Angelegenheiten des österreichischen JI/CDM-Programms.
@@ -148,7 +162,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (5) Nach stattgebender Entscheidung des Bundesministers für Umwelt, Jugend und Familie hat die Abwicklungsstelle einen Förderungsvertrag mit dem Förderungswerber abzuschließen.
 (6) Bei Ablehnung ist der Förderungswerber von der Abwicklungsstelle unter Angabe der für die Entscheidung maßgeblichen Gründe zu verständigen.
 (7) Im Förderungsvertrag gemäß Abs. 5 sind Bedingungen, Auflagen und Vorbehalte aufzunehmen, die insbesondere der Einhaltung der Ziele dieses Bundesgesetzes dienen.
-(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
+(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 17a Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40094290","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
@@ -177,7 +191,7 @@ Die technischen Richtlinien sind jedenfalls für Angelegenheiten der Siedlungswa
 (5) Bei der Erlassung der Richtlinien ist das Einvernehmen
 - 1. mit dem Bundesminister für Finanzen hinsichtlich der Richtlinien nach Abs. 2 und 4 und
 - 2. mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich
-  - a) der Richtlinien nach Abs. 2 betreffend die Siedlungswasserwirtschaft, die Umweltförderung im Inland und die Umweltförderung im Ausland sowie
+  - a) der Richtlinien nach Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, die Umweltförderung im Inland und die Umweltförderung im Ausland sowie
   - b) der Richtlinien nach Abs. 3
 herzustellen.
 (6) Die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
@@ -185,7 +199,7 @@ herzustellen.
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40094291","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
-§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen. Ein nach § 33e Wasserrechtsgesetz 1959 (WRG), BGBl. Nr. 215/1959 in der jeweils geltenden Fassung, erstellter Gewässerschutzbericht ist dabei zu berücksichtigen.
+§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen.
 (2) Berichte und Analysen der mit der Durchführung betrauten Abwicklungsstelle sind ebenfalls dem Bundeskanzler und dem Bundesminister für Finanzen umgehend zur Kenntnis zu bringen.
 (3) Der Bundesminister für Umwelt, Jugend und Familie bzw. die Abwicklungsstelle haben dem Bundeskanzler und dem Bundesminister für Finanzen über dessen Ersuchen Auskünfte in bezug auf Förderungsprogramme, Einzelförderungen und daraus erwachsende finanzielle Verpflichtungen zu erteilen.
 (4) Der Bundesminister für Umwelt, Jugend und Familie hat über die Vollziehung dieses Bundesgesetzes sowie über die dem Bund daraus erwachsenden Belastungen dem Nationalrat bis spätestens 1. Juni des Folgejahres zu berichten.
@@ -201,13 +215,18 @@ herzustellen.
 <!-- {"label":"§ 16","id":"NOR40094293","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **2. Abschnitt**
-**SIEDLUNGSWASSERWIRTSCHAFT**
+**Wasserwirtschaft**
 **Ziele**
 § 16. Ziele der Förderung von Maßnahmen zur Wasservorsorge, Wasserversorgung und Abwasserentsorgung sind
 - 1. der Schutz des ober- und unterirdischen Wassers vor Verunreinigungen, die Versorgung der Bevölkerung mit hygienisch einwandfreiem Trinkwasser sowie die Bereitstellung von Nutz- und Feuerlöschwasser;
 - 2. die Sicherstellung eines sparsamen Verbrauches von Wasser;
 - 3. die Verringerung der Umweltbelastungen für Gewässer, Luft und Böden sowie die Erhaltung des natürlichen Wasserhaushaltes;
 - 4. die Berücksichtigung der künftigen Bedarfsentwicklung neben dem bestehenden Ver- und Entsorgungsbedarf.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40094294","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+
+§ 16a. Ziel der Förderung von Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer ist die Reduktion der hydromorphologischen Belastungen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40094295","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
@@ -225,13 +244,24 @@ herzustellen.
 - 6. Grundsatzkonzepte, Untersuchungen, Studien, generelle Planungen sowie Gutachten, die im Zusammenhang mit Maßnahmen gemäß Z 1 bis 5 notwendig sind.
 (2) Weiters können Maßnahmen zur betrieblichen Abwasserentsorgung und sonstige innerbetriebliche abwasserbezogene Maßnahmen gefördert werden.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40094296","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+
+§ 17a. Im Rahmen der Verbesserung des ökologischen Zustandes der Gewässer können gefördert werden
+- 1. Maßnahmen zur Verbesserung der Durchgängigkeit;
+- 2. Maßnahmen zur Minderung der Auswirkungen von Ausleitungen;
+- 3. Maßnahmen zur Minderung der Auswirkungen von Rückstau;
+- 4. Maßnahmen zur Minderung der Auswirkungen des Schwalls;
+- 5. Maßnahmen zur Restrukturierung morphologisch veränderter Fließgewässerstrecken, sofern diese nicht mit Maßnahmen des Hochwasserschutzes kombiniert sind;
+- 6. Grundsatzkonzepte, Untersuchungen, Studien, generelle Planungen sowie Gutachten, die in Zusammenhang mit Maßnahmen gemäß Z 1 bis 5 notwendig sind.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40094297","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 18. Die Förderung setzt voraus, daß
 - 1. die Maßnahme erst nach Einbringung des Ansuchens in Angriff genommen wurde. Dies gilt nicht für Vorleistungen, für Sofortmaßnahmen gemäß § 122 Abs. 1 und § 138 Abs. 3 WRG, im Falle eines Notstandes sowie für Teile einer Anlage, die nach dem Zeitpunkt der Einbringung des Ansuchens hergestellt wurden und
-- 2. das Ansuchen mit Ausnahme solcher nach § 17 Abs. 2 im Wege des Amtes der Landesregierung bei der Abwicklungsstelle eingebracht wird und das Land die Maßnahme begutachtet hat.
+- 2. das Ansuchen mit Ausnahme solcher nach § 17 Abs. 2 oder § 17a im Wege des Amtes der Landesregierung bei der Abwicklungsstelle eingebracht wird und das Land die Maßnahme begutachtet hat.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40094299","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2004"} -->
@@ -258,19 +288,19 @@ herzustellen.
 <!-- {"label":"§ 21","id":"NOR40094300","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Forschung**
-§ 21. Bei Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 1,454 Millionen € zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
+§ 21. Bei Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft oder der Verbesserung des ökologischen Zustandes der Gewässer dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 1,454 Millionen Euro zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40094301","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Kommission**
-§ 22. Die gemäß § 7 Z 1 (Siedlungswasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden vom Bundesminister für Umwelt, Jugend und Familie nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
+§ 22. Die gemäß § 7 Z 1 (Wasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden vom Bundesminister für Umwelt, Jugend und Familie nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40094305","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
 
 **Gemeinsamer Arbeitskreis des Bundes und der Länder**
-§ 22a. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
+§ 22a. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft und der Verbesserung des ökologischen Zustandes der Gewässer einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
 (2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Umwelt, Jugend und Familie und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, des Bundesministeriums für wirtschaftliche Angelegenheiten, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
 (3) Den Vorsitz dieses Arbeitskreises hat ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie zu führen.
 (4) Bei der Besorgung seiner Aufgaben hat sich der Arbeitskreis der Verbindungsstelle der Bundesländer zu bedienen.
@@ -578,7 +608,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 § 49. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen
   - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2 und 4 und § 43;
-  - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Siedlungswasserwirtschaft, Umweltförderung im Inland und Umweltförderung im Ausland und § 43;
+  - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, Umweltförderung im Inland und Umweltförderung im Ausland und § 43;
   - c) mit dem Bundesminister für auswärtige Angelegenheiten hinsichtlich der Richtlinien nach § 43;
 - 2. der Bundesminister für Finanzen hinsichtlich § 15;
 - 3. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Übrigen.
@@ -594,13 +624,13 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 
 § 51. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
 (2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes vom Bundesminister für Umwelt, Jugend und Familie vertreten. Dabei hat sich der Bundesminister für Umwelt, Jugend und Familie zur Abwicklung der Geschäfte der gemäß § 11 betrauten Abwicklungsstelle als Geschäftsführung zu bedienen.
-(3) Die Aufgaben der Wasserwirtschaftsfondskommission (§ 21 WBFG) werden von der Kommission in Angelegenheiten der Siedlungswasserwirtschaft (§ 7 Z 1) wahrgenommen.
+(3) Die Aufgaben der Wasserwirtschaftsfondskommission (§ 21 WBFG) werden von der Kommission in Angelegenheiten der Wasserwirtschaft (§ 7 Z 1) wahrgenommen.
 (4) Der Fonds kann
 - a) Nachförderungen auf Grund bestehender Zusagen wegen Kostenerhöhungen oder bei Kläranlagen auch wegen Katalogsänderungen durchführen;
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
-(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 507,839 Millionen Euro zu bedecken.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 507,839 Millionen Euro und um die Förderungen zur Verbesserung des ökologischen Zustandes der Gewässer (§ 6 Abs. 2e) mit einem Barwert von 140 Millionen Euro zu bedecken.
 (5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben.
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
