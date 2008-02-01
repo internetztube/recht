@@ -762,7 +762,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (2) Wenn Abs. 1 nicht zur Anwendung kommt, darf die akademische Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die bei Abschluss jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Credits umfassen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40075836","since":"2007-10-01"} -->
+<!-- {"label":"§ 65","id":"NOR40119336","since":"2008-02-01","amended_by":"BGBl. I Nr. 47/2010"} -->
 
 **Verleihung des akademischen Grades bzw. der akademischen Bezeichnung nach Abschluss von Studiengängen und Hochschullehrgängen**
 § 65. (1) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Lehramtsstudien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und nach Ablieferung der positiv beurteilten wissenschaftlich-berufsfeldbezogenen Bachelorarbeit den akademischen Grad „Bachelor of Education (BEd)“ von Amts wegen zu verleihen.
@@ -774,6 +774,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 - 3. das abgeschlossene Studium,
 - 4. den verliehenen akademischen Grad.
 (5) Wird ein ordentliches Studium auf Grund eines Doppeldiplom-Programms abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Credits jeweils mindestens 30 ECTS-Credits, bei einem Studienumfang von mindestens 120 ECTS-Credits jeweils mindestens 60 ECTS-Credits unter der Verantwortung einer ausländischen Partnerinstitution erbracht wurden, ist es zulässig, die Verleihung des akademischen Grades durch eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen vorzunehmen.
+(6) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40075837","since":"2007-10-01"} -->
