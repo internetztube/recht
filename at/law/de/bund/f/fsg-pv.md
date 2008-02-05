@@ -116,7 +116,7 @@ den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenom
 - 6. Gefahrenlehre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40075601","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40095612","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
@@ -139,7 +139,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 - 1. auch praktisch nachzuprüfen, ob das von ihm zu lenkende Kraftfahrzeug den kraftfahrrechtlichen Vorschriften entspricht; bei Bewerbern um eine Lenkberechtigung für die Klassen B+E, C+E, D+E und F sowie die Unterklasse C1+E muss sich die Überprüfung auch auf den mit dem Fahrzeug zu ziehenden Anhänger erstrecken. Diese Überprüfung hat sich insbesondere auf die Lenkvorrichtung, die Kupplung, die Bremsanlagen, die Scheinwerfer, Leuchten und Rückstrahler, die Reifen und die dem Betrieb des Fahrzeuges dienenden Kontrolleinrichtungen zu erstrecken;
 - 2. die für das Lenken des Fahrzeuges richtige Sitzstellung einzunehmen, den Motor in Gang zu setzen und die Lenkvorrichtung, die Bremsanlagen und die übrigen in Betracht kommenden Vorrichtungen richtig und sicher zu betätigen;
 - 3. eine gegebene Fahrtrichtung einzuhalten, auftauchenden Hindernissen auszuweichen, das Fahrzeug richtig einzuordnen, richtig zu überholen, mit der Betriebsbremsanlage des Fahrzeuges schnell anzuhalten, auf Steigungen und Gefällen anzufahren, rückwärts zu fahren und zu wenden sowie in Parklücken einzufahren und
-- 4. sich den Verkehrsvorschriften entsprechend zu verhalten.
+- 4. sich den Verkehrsvorschriften entsprechend zu verhalten sowie umweltbewusst zu fahren.
 (8) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und –strecke in das Prüfungsprotokoll gemäß der Anlage 1 (Anm.: Anlage nicht darstellbar) einzutragen sowie die Wertung „bestanden“ oder „nicht bestanden“. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
 (9) Die praktische Fahrprüfung darf vorzeitig abgebrochen werden:
 - 1. wenn der Kandidat durch seine Verhaltensweise (Verletzung von grundlegenden Verkehrsregeln) andere Verkehrsteilnehmer auf schwere Weise gefährdet hat oder eine solche Situation nur durch das Eingreifen des neben dem Kandidaten Sitzenden verhindert werden konnte;
@@ -154,7 +154,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse oder Unterklasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen oder – unterklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40050726","since":"2006-10-01","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40095614","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal aufweist.
@@ -162,14 +162,14 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 1. Klasse A:
 1.1. Vorstufe A: Krafträder ohne Beiwagen mit
 - a) einem Hubraum von mehr als 120 ccm,
-- b) einer Motorleistung zwischen 14 und 25 kW,
+- b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
 - c) einer Bauartgeschwindigkeit von mindestens 100 km/h und
-- d) einem mechanisch schaltbaren Getriebe ohne automatische Kupplung;
+- d) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
 1.2. direkter Zugang: Krafträder ohne Beiwagen mit
 - a) einer Motorleistung von mindestens 35 kW,
-- b) einem mit dem Fuß schaltbaren Getriebe und
+- b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
 - c) einem Hubraum von mindestens 485 ccm;
-1.3. bei Motorrädern mit Beiwagen muss der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die Kupplung und die auf das Hinterrad wirkende Bremse betätigen kann;
+1.3. bei Motorrädern mit Beiwagen muss der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die auf das Hinterrad wirkende Bremse betätigen kann;
 2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h und mindestens einer Zugangstüre in der Sitzreihe, in der der Fahrprüfer Platz nimmt;
 2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
 - a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
@@ -219,7 +219,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (4) Bei Fahrprüfungen für die Klasse A gemäß Abs. 2 Z 1 muss eine Funkverbindung verwendet werden, mit der der Fahrprüfer während der Prüfungsfahrt dem Kandidaten die jeweils zu fahrende Strecke mitteilt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40010448","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40095615","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **2. Abschnitt**
 **Fahrprüfer**
@@ -229,15 +229,15 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (3) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klassen C und D, die
 - 1. bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klassen bestellt sind oder
 - 2. eine Lenkberechtigung für die Klassen C, C+E, D oder D+E durchgehend über einen Zeitraum von mehr als 15 Jahren besessen haben und praktische Fahrprüfungen für die Fahrzeugklassen C, C+E, D oder D+E über mehr als einen Bestellungszeitraum abgenommen haben.
-(4) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klasse A, die bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klasse bestellt sind.
+(4) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40075602","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40095616","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Voraussetzungen für die Bestellung zum Fahrprüfer**
 § 9. (1) Zum Fahrprüfer darf nur bestellt werden,
 - 1. wer das 27. Lebensjahr vollendet hat,
-- 2. ein in Österreich gültiges Reifeprüfungszeugnis oder ein gleichwertiges Reifeprüfungszeugnis aus dem EWR besitzt,
+- 2. ein in Österreich gültiges Reifeprüfungszeugnis, ein gleichwertiges Reifeprüfungszeugnis aus dem EWR oder eine Studienberechtigungsprüfung besitzt,
 - 3. seit mindestens fünf Jahren die Lenkberechtigung für die Klasse B besitzt,
 - 3a. entweder
   - a) seit mindestens drei Jahren die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will oder
@@ -297,14 +297,14 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C, C+E, D, D+E oder die Unterklassen C1 oder C1+E an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse (n) C, C+E, D, D+E oder die Unterklassen C1 oder C1+E.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40075606","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40095617","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
 | 1. | für theoretische Fahrprüfung je Antritt | 7,20 Euro |
 | 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse | 32,70 Euro |
 | 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E je Klasse oder Unterklasse | 50,80 Euro |
-(2) Sagt der Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht vor dem Kalendertag, an dem die praktische Fahrprüfung stattfinden soll bei der Fahrschule, bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 7 genannten Gründen erfolgt ist.
+(2) Sagt ein Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht bis zwölf Uhr des der anberaumten praktischen Fahrprüfung vorangegangenen Tages, bei der Fahrschule, bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 10 genannten Gründen erfolgt ist.
 (3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
 - 1. Für die Gutachtertätigkeit:
   - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 Z 2 und 3 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 5 813 Euro nicht überschreiten darf;
@@ -324,7 +324,7 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (3) Prüfungsfahrzeuge für die Klassen C, D, B+E, C+E, D+E sowie die Unterklassen C1 und C1+E, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40075608","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40095619","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -334,10 +334,11 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (5) § 15 Abs. 1 und Abs. 3 in der Fassung BGBl. II Nr. 15/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
 (6) Die in § 6 Abs. 3 dritter Satz in der Fassung BGBl. II Nr. 115/2004 genannten Übungen im Langsamfahrbereich für die Klasse A sind ab 1. Oktober 2008 durchzuführen.
 (7) § 7 Abs. 2 Z 2 in der Fassung BGBl. II Nr. 115/2004 tritt mit 1. Oktober 2006 in Kraft. § 7 Abs. 4 in der Fassung BGBl. II Nr. 115/2004 tritt am 1. Oktober 2005 in Kraft.
-(6) (Anm.: richtig: (8)) Es treten in Kraft:
+(8) Es treten in Kraft:
 - 1. § 1 Abs. 3 und § 2 Abs. 2 jeweils in der Fassung BGBl. II Nr. 65/2006 mit 1. April 2006;
 - 2. § 6 Abs. 8, Abs. 11, 12 und 14, § 15 Abs. 5 und Anlage 2 und 3 jeweils in der Fassung BGBl. II Nr. 65/2006 mit 1. März 2006;
 - 3. § 3 Abs. 5, § 6 Abs.1a, § 6 Abs. 13, § 11 Abs. 2, § 14 Abs. 1, § 15 Abs. 2 jeweils in der Fassung BGBl. II Nr. 65/2006 mit 1. Oktober 2006.
+(9) § 1 Abs. 2 und 3, § 2 Abs. 2 und § 3 Abs. 1, 2 und 5 treten am 31. März 2008 in Kraft. § 6 Abs. 1 bis 3 und 9 sowie Anlage 1 treten am 1. Oktober 2008 in Kraft. § 15 Abs. 1 tritt hinsichtlich der Klasse D am 10. September 2008, hinsichtlich der Klasse C und der Unterklasse C1 am 10. September 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40075609","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
