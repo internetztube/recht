@@ -1,0 +1,148 @@
+---
+title: "Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Februar 2008"
+short: "Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Februar 2008"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 45/2008"
+source_id: "20005658"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Februar 2008
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40095413","since":"2008-02-05"} -->
+
+Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Februar 2008 jeweils wie folgt festgesetzt:
+Abidjan 25
+Abu Dhabi -
+Abuja 4
+Addis Abeba -
+Agram 2
+Albacete 3
+Algier -
+Ammam -
+Ankara 10
+Astana 1
+Athen 7
+Bagdad 40
+Bangkok -
+Barcelona 4
+Beirut -
+Belgrad -
+Berlin 8
+Bern 14
+Bogota -
+Bonn 5
+Brasilia -
+Brüssel 6
+Budapest 4
+Buenos Aires -
+Bukarest -
+Calgary -
+Canberra -
+Caracas -
+Casablanca -
+Chicago -
+Chisinau -
+Dakar 19
+Damaskus -
+Den Haag 9
+Dublin 15
+Duino -
+Ferney-Voltaire 5
+Frankfurt 7
+Genf 16
+Givors 5
+Guangzhou -
+Guatemala -
+Hamburg 7
+Hanoi -
+Harare 15
+Havanna -
+Helsinki 7
+Hongkong -
+Islamabad -
+Istanbul 18
+Jakarta -
+Jeddah -
+Johannesburg -
+Kairo -
+Kapstadt -
+Kiew -
+Kopenhagen 29
+Krakau 4
+Kuala Lumpur -
+Kuwait -
+Lagos 2
+Laibach -
+Lemberg -
+Leon 3
+Lima -
+Lissabon 3
+London 18
+Los Angeles -
+Luxemburg 2
+Lyon 5
+Madrid 3
+Mailand 14
+Manila -
+Maskat -
+Mediasch -
+Mesöbereny -
+Mexiko -
+Montreal -
+Moskau 38
+München 7
+Nairobi 6
+Ndjamena 37
+New Delhi -
+New York -
+Nikosia -
+Odessa -
+Oslo 28
+Ottawa -
+Padua -
+Paris 12
+Peking 4
+Pessac 5
+Podgorica -
+Prag 16
+Pressburg 11
+Pretoria -
+Prishtina -
+Rabat -
+Riga 8
+Rio de Janeira 7
+Riyadh -
+Rom 11
+Sankt Petersburg 18
+Santiago de Chile -
+Sao Paulo 5
+Sarajewo -
+Seoul 18
+Shanghai 2
+Shkodra -
+Singapur 7
+Skopje -
+Sofia -
+Stockholm 5
+Strassburg 3
+Sydney 5
+Taipei -
+Tallinn 1
+Teheran -
+Tel Aviv 4
+Tirana -
+Tokio 19
+Toronto -
+Tripolis -
+Tunis -
+Valletta -
+Warschau 4
+Washington -
+Wilna -
+Yverdon-les-Bains 16
+Zürich
