@@ -59,8 +59,8 @@ Frauen, welchen der Berufstitel vor In-Kraft-Treten der Entschließung des Bunde
 Die Verleihung des Berufstitels kann widerrufen werden, wenn später Tatsachen bekannt werden, die einer Verleihung entgegengestanden wären oder der bzw. die Beliehene nachträglich ein Verhalten setzt, das einer Verleihung entgegenstünde.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40032403","since":"2002-06-29"} -->
+<!-- {"label":"Art. 6","id":"NOR40095741","since":"2008-02-08","amended_by":"BGBl. II Nr. 49/2008"} -->
 
-Artikel VI
+**Artikel VI**
 (1) Mit dem In-Kraft-Treten dieser Entschließung tritt die Entschließung des Bundespräsidenten, BGBl. Nr. 493/1990, betreffend die Schaffung von Berufstiteln, außer Kraft.
-(2) Personen, denen vor dem In-Kraft-Treten dieser Entschließung der Berufstitel "ao. Hochschulprofessor/ao. Hochschulprofessorin" oder "ao. Universitätsprofessor/ao. Universitätsprofessorin" verliehen wurde, können nunmehr ab der Vollendung ihres 50. Lebensjahres den Berufstitel "Universitätsprofessor/Universitätsprofessorin" führen.
+(2) Personen, denen vor dem Inkrafttreten dieser Entschließung der Berufstitel „ao. Hochschulprofessor / ao. Hochschulprofessorin“ oder „ao. Universitätsprofessor / ao. Universitätsprofessorin“ verliehen wurde, können nunmehr ab der Vollendung ihres 45. Lebensjahres den Berufstitel „Universitätsprofessor / Universitätsprofessorin“ führen.
