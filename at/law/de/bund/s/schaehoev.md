@@ -50,15 +50,6 @@ language_status: "official"
 (2) Bei getrockneten und verarbeiteten Lebensmittteln, für die in den Anlagen 1A und 2 nicht ausdrücklich Höchstgehalte festgelegt wurden, gilt der in den Anlagen 1A und 2 festgesetzte Rückstandshöchstwert unter Berücksichtigung der auf Grund des Trocknungsprozesses bzw. der auf Grund des Verarbeitungsprozesses eingetretenen Rückstandskonzentration oder -verdünnung.
 (3) Bei Lebensmitteln aus inländischer Produktion ist § 12 Abs. 10 des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 83/2004, zu beachten.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40058712","since":"2004-11-19"} -->
-
-§ 7. (1) Bei landwirtschaftlichen Erzeugnissen, die für die Herstellung von Säuglingsanfangs- und Folgenahrung gemäß § 1 der Verordnung über Säuglingsanfangsnahrung und Folgenahrung, BGBl. Nr. 531/1995, in der jeweils geltenden Fassung, bestimmt sind, dürfen die in Anhang I der Richtlinie 2003/14/EG zur Änderung der Richtlinie 91/321/EG über Säuglingsanfangsnahrung und Folgenahrung angeführten Schädlingsbekämpfungsmittel nicht verwendet werden. Zu Kontrollzwecken gelten jedoch für verbrauchsfertig angebotene oder nach den Anweisungen des Herstellers zubereitete Erzeugnisse
-- a) die in Tabelle 1 des genannten Anhanges aufgeführten Schädlingsbekämpfungsmittel als nicht verwendet, wenn ihre Rückstände nicht mehr als 0,003 mg/kg betragen. Dieser Wert ist als Bestimmungsgrenze des Analyseverfahrens anzusehen;
-- b) die in Tabelle 2 des genannten Anhanges aufgeführten Schädlingsbekämpfungsmittel als nicht verwendet, wenn ihre Rückstände nicht mehr als 0,003 mg/kg betragen.
-(2) Rückstände anderer Schädlingsbekämpfungsmittel dürfen in Säuglingsanfangs- und Folgenahrung im verbrauchsfertig angebotenen oder nach den Anweisungen des Herstellers zubereiteten Erzeugnis nicht die Menge von 0,01 mg/kg überschreiten.
-(3) Abweichend von Abs. 2 gelten für die in Anhang II der Richtlinie 2003/14/EG aufgeführten Schädlingsbekämpfungsmittel die dort genannten Rückstandshöchstgehalte.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40058713","since":"2004-11-19"} -->
 
