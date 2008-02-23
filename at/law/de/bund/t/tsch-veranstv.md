@@ -31,11 +31,11 @@ language_status: "official"
 (4) Die Betreuung der Tiere hat durch eine im Verhältnis zum Tierbestand ausreichend große Anzahl von geeigneten Betreuungspersonen zu erfolgen aus deren Werdegang oder Tätigkeit glaubhaft ist, dass sie die übliche erforderliche Versorgung der gehaltenen Tierarten sicherstellen und vornehmen können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40087079","since":"2007-04-03","amended_by":"BGBl. II Nr. 80/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40096858","since":"2008-02-23","amended_by":"BGBl. II Nr. 70/2008"} -->
 
-Allgemeine Mindestanforderungen
+**Allgemeine Mindestanforderungen**
 § 2. (1) Für die Haltung von Tieren im Rahmen von Tierausstellungen, Tierschauen, Tiermärkten und Tierbörsen gelten, sofern im Folgenden nichts anderes bestimmt wird, die Mindestanforderungen der 1. Tierhaltungsverordnung, BGBl. II Nr. 485/2004, und der 2. Tierhaltungsverordnung, BGBl. II Nr. 486/2004.
-(2) (Anm.: aufgehoben durch VfGH, BGBl. II Nr. 80/2007)
+(2) Wildfänge mit Ausnahme von Fischen dürfen weder ausgestellt noch zum Kauf oder Tausch angeboten werden, soweit dadurch nicht geltenden bereits vor dem 1. Jänner 2005 erlassenen landesgesetzlichen Regelungen widersprochen wird.
 (3) Es dürfen nur offensichtlich gesunde, unverletzte, gut genährte und in ihrem Verhalten nicht gestörte Tiere in die Veranstaltungsörtlichkeit eingebracht, zur Prämierung zugelassen, zur Schau gestellt oder zum Tausch oder Verkauf angeboten werden.
 (4) Es dürfen nur solche Tiere in die Veranstaltungsörtlichkeit eingebracht werden, die keiner veterinärbehördlichen Verkehrsbeschränkung unterliegen. Vor Einbringung der Tiere in die Veranstaltungsörtlichkeit hat der Aussteller dem Veranstalter gegenüber schriftlich zu bestätigen, dass die eingebrachten Tiere aus Beständen stammen, die nicht wegen einer anzeigepflichtigen Tierseuche gesperrt sind.
 (5) Hochträchtige Säugetiere, die voraussichtlich während oder kurz nach der Veranstaltung gebären werden oder die in einem Zeitraum von sieben Tagen vor der Veranstaltung geboren haben, dürfen nicht an Veranstaltungen teilnehmen. Jungtiere, die noch gesäugt werden, dürfen nur mit ihrem Muttertier ausgestellt werden. Ohne ihr Muttertier dürfen Jungtiere erst dann ausgestellt werden, wenn sie schon zur selbstständigen Futter- und Wasseraufnahme fähig sind.
@@ -158,13 +158,13 @@ Allgemeine Mindestanforderungen
 (2) Werden ausschließlich Papageienvögel ausgestellt, so darf die Raumtemperatur auf maximal 5°C absinken, sofern nur solche Tiere ausgestellt werden, die ganzjährig in Volieren mit Schutzräumen gehalten werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40059980","since":"2005-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40096859","since":"2008-02-23","amended_by":"BGBl. II Nr. 70/2008"} -->
 
-3. Abschnitt
-Besondere Bestimmungen für Hunde- und Katzenausstellungen
-Voraussetzungen für die Einbringung
-§ 14. (1) Vor Einbringung der Tiere in die Veranstaltungsstätte hat der Einbringer dem Verantwortlichen gegenüber schriftlich zu bestätigen, dass die eingebrachten Tiere nicht wegen des Verdachtes der Wutkrankheit einer Verkehrsbeschränkung unterliegen. Diese Bestätigungen sind während der gesamten Veranstaltungsdauer aufzubewahren und auf Verlangen dem Kontrollorgan der Behörde vorzuweisen. Auf besonderes Verlangen der Behörde ist zusätzlich der amtliche Nachweis der seuchenfreien Herkunft beizubringen.
-(2) Der Verantwortliche hat sicherzustellen, dass nur solche Tiere in die Veranstaltungsstätte eingebracht werden, die gegen die Wutkrankheit schutzgeimpft sind; diese Schutzimpfung darf nicht weniger als 30 Tage vor dem Einbringen erfolgt sein, und sie darf nicht länger als ein Jahr zurückliegen. Auch eine Wiederholungsimpfung muss längstens ein Jahr nach der vorherigen Schutzimpfung durchgeführt worden sein.
+**3. Abschnitt**
+**Besondere Bestimmungen für Hunde- und Katzenausstellungen**
+**Voraussetzungen für die Einbringung**
+§ 14. (1) Vor Einbringung der Tiere in die Veranstaltungsstätte hat der Einbringer dem Verantwortlichen gegenüber schriftlich zu bestätigen, dass die eingebrachten Tiere nicht wegen des Verdachtes der Wutkrankheit einer Verkehrsbeschränkung unterliegen. Bei allen Tieren hat, wenn keine sonstigen veterinärrechtlichen Bescheinigungen vorgeschrieben sind, der Einbringer dem Veranstalter durch Eigenbescheinigung zu bestätigen, dass die betreffenden Tiere zum Zeitpunkt des Versandes keinerlei sichtbare Krankheitszeichen aufweisen und keinen einschränkenden tierseuchenrechtlichen Maßnahmen unterliegen. Die Bestätigungen sind während der gesamten Veranstaltungsdauer aufzubewahren und auf Verlangen dem Kontrollorgan der Behörde vorzuweisen. Auf besonderes Verlangen der Behörde ist zusätzlich der amtliche Nachweis der seuchenfreien Herkunft beizubringen.
+(2) Der Verantwortliche hat sicherzustellen, dass nur solche Tiere in die Veranstaltungsstätte eingebracht werden, die gegen die Wutkrankheit schutzgeimpft sind. Diese Schutzimpfung darf nicht weniger als 30 Tage vor dem Einbringen erfolgt sein, und muss entsprechend den Herstellerangaben des Impfstoffes gültig sein.
 (3) Die Schutzimpfung gegen die Wutkrankheit muss den veterinärrechtlichen Vorschriften entsprechen. Die Bestätigungen sind der Behörde auf Verlangen vorzuweisen.
 
 ## § 15
@@ -343,12 +343,11 @@ Voliere: 2 x 2 x 2 m od. 8 m³
 Voliere: 2,5 x 2 x 2 m od. 10 m³
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40059991","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40096860","since":"2008-02-23","amended_by":"BGBl. II Nr. 70/2008"} -->
 
-Anlage 5
-zu § 18 Abs. 2
-Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien
-(Reptilienbörsen)
+**Anlage 5**
+**zu § 18 Abs. 2**
+**Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien (Reptilienbörsen)**
 1. Anforderungen an Unterkünfte:
 1.1. Für den An- und Abtransport sowie für die zeitweilige Unterbringung von nicht ausgestellten Reptilien und Amphibien sind thermostabile Behältnisse (zB Kühldosen, Styroporboxen oder Ähnliches) zu verwenden; erforderlichenfalls sind sie durch Wärmeakkus oder -flaschen zu temperieren.
 1.2. Als Ausstellungsunterkünfte für Reptilien dürfen außer Terrarien und Aquarien nur Klarsichtboxen, die über eine ausreichende Belüftung verfügen, Verwendung finden.
@@ -362,7 +361,7 @@ Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien
 2.2. Verboten sind
 2.2.1. das Beklopfen sowie das Schütteln der Käfige und Behälter,
 2.2.2. die Mitnahme von Hunden in die Ausstellungsräume
-2.2.3. das Betreten der Ausstellungsräume mit Kinderwagen.
+(Anm.: 2.2.3. aufgehoben durch BGBl. II Nr. 70/2008)
 2.3. Die Entnahme von Tieren aus den Unterkünften darf ausschließlich durch den Anbieter erfolgen.
 3. Überwachung
 3.1. Die angebotenen Tiere sind ständig durch den Anbieter zu beaufsichtigen. Im Bedarfsfall hat er eine andere Person mit der Überwachung zu beauftragen.
