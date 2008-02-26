@@ -80,15 +80,16 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 (8) Die Ausbildung zur Diplom-Sozialbetreuerin oder zum Diplom-Sozialbetreuer umfasst 1 800 Unterrichtseinheiten theoretische Ausbildung und 1 800 Stunden praktische Ausbildung. Sie ist in mindestens drei Ausbildungsjahren in einer Bildungseinrichtung oder durch Absolvierung einzelner Module in anderen Ausbildungseinrichtungen zu absolvieren. Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, und der Aufgaben nach den Abs. 1 bis 6 durch Verordnung nähere Bestimmungen über die Ausbildung, die Ausbildungseinrichtung, das Lehrpersonal und die Abschlussprüfung zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008040","since":"2007-07-01"} -->
+<!-- {"label":"§ 4","id":"LBG40008321","since":"2008-02-26","amended_by":"LGBl. Nr. 21/2008"} -->
 
 **§ 4**
 **Fach-Sozialbetreuerinnen oder Fach-Sozialbetreuer**
-(1) Die Aufgaben von Fach-Sozialbetreuerinnen oder Fach-Sozialbetreuern bestehen in der Mitgestaltung der Lebenswelt von Menschen, die aufgrund von Alter, Behinderung oder einer anderen schwierigen Lebenssituation in ihrer Lebensgestaltung beeinträchtigt sind. Im eigenverantwortlichen Bereich geschieht dies durch Begleitung, Unterstützung und Hilfe aufgrund bestehenden Wissens über ein Leben mit Beeinträchtigungen. Sie erfassen die spezifische Lebenssituation dieser Menschen, führen gezielte Maßnahmen entsprechend den individuellen Bedürfnissen durch, unterstützen die Gestaltung eines für diese Menschen lebenswerten Umfelds und leisten dadurch einen Beitrag zur Erhaltung oder Erhöhung der Lebensqualität.
+(1) Die Aufgaben von Fach-Sozialbetreuerinnen oder Fach-Sozialbetreuern bestehen in der Mitgestaltung der Lebenswelt von Menschen, die aufgrund von Alter, Behinderung oder einer anderen schwierigen Lebenssituation in ihrer Lebensgestaltung beeinträchtigt sind. Der Aufgabenbereich besteht aus einem eigenverantwortlichen Bereich und einem Bereich, der die Tätigkeit der Pflegehelferin oder des Pflegehelfers nach dem Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Gesetzes BGBl. I Nr. 90/2006 - sowie im Falle des Schwerpunkts Behindertenbegleitung (BB) - die Unterstützung bei der Basisversorgung umfasst. Im eigenverantwortlichen Bereich geschieht dies durch Begleitung, Unterstützung und Hilfe aufgrund bestehenden Wissens über ein Leben mit Beeinträchtigungen. Sie erfassen die spezifische Lebenssituation dieser Menschen, führen gezielte Maßnahmen entsprechend den individuellen Bedürfnissen durch, unterstützen die Gestaltung eines für diese Menschen lebenswerten Umfelds und leisten dadurch einen Beitrag zur Erhaltung oder Erhöhung der Lebensqualität.
 (2) Der eigenverantwortliche Aufgabenbereich von Fach-Sozialbetreuerinnen oder Fach-Sozialbetreuern mit dem Schwerpunkt Altenarbeit (A) besteht in einer auf wissenschaftlichen Erkenntnissen basierenden möglichst umfassenden Begleitung, Unterstützung und Betreuung älterer Menschen einzeln oder in Gruppen, abgestimmt auf ihren Bedarf und umfasst insbesondere:
 - 1. präventive, unterstützende, aktivierende, reaktivierende, beratende, organisatorische und administrative Maßnahmen zur täglichen Lebensbewältigung;
 - 2. Eingehen auf körperliche, seelische, soziale und geistige Bedürfnisse und Ressourcen;
-- 3. Hilfen zur Wiederherstellung, Erhaltung und Förderung von Fähigkeiten und Fertigkeiten für ein möglichst selbständiges und eigenverantwortliches Leben im Alter;
+- 3. Hilfen zur Wiederherstellung, Erhaltung und Förderung von Fähigkeiten und Fertigkeiten für ein möglichst
+selbständiges und eigenverantwortliches Leben im Alter;
 - 4. individuelle Begleitung bei der Sinnfindung und Neuorientierung in der Lebensphase Alter;
 - 5. Unterstützung bei der psychosozialen Bewältigung von Krisensituationen;
 - 6. Entlastung, Begleitung und Anleitung von Angehörigen, Laienhelferinnen oder Laienhelfern;
@@ -109,7 +110,7 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 (5) Die Ausbildung zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer umfasst 1 200 Unterrichtseinheiten theoretische Ausbildung und 1 200 Stunden praktische Ausbildung. Sie ist in mindestens zwei Ausbildungsjahren in einer Bildungseinrichtung oder durch Absolvierung einzelner Module in anderen Ausbildungseinrichtungen zu absolvieren. Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, und der Aufgaben nach den Abs. 1 bis 3 durch Verordnung nähere Bestimmungen über die Ausbildung, die Ausbildungseinrichtung, das Lehrpersonal und die Prüfungen zu erlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008041","since":"2007-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG40008322","since":"2008-02-26","amended_by":"LGBl. Nr. 21/2008"} -->
 
 **§ 5**
 **Heimhelferinnen oder Heimhelfer**
@@ -127,7 +128,7 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 - 10. Dokumentation;
 - 11. Unterstützung bei der Basisversorgung einschließlich der Unterstützung bei der Einnahme und Anwendung von Arzneimitteln.
 (2) Die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ darf nur von Personen geführt werden, die
-- 1. eine Ausbildung nach Abs. 4 oder eine gleichwertige Ausbildung nach § 6 absolviert haben oder deren Ausbildungsnachweis nach § 7 anerkannt wurde;
+- 1. eine Ausbildung nach Abs. 3 oder eine gleichwertige Ausbildung nach § 6 absolviert haben oder deren Ausbildungsnachweis nach § 7 anerkannt wurde;
 - 2. das 18. Lebensjahr vollendet haben;
 - 3. die für die Erfüllung der Aufgaben erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nach § 9 Abs. 2 und 3 besitzen;
 - 4. die allenfalls erforderliche Fortbildung nach § 8 absolviert haben und
@@ -208,9 +209,9 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaft u
 (2) Personen, die eine Ausbildung oder Teile von Ausbildungen zur Heimhelferin oder zum Heimhelfer unabhängig von der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen haben und bereits seit zwei Jahren bei Trägern ambulanter Dienste beschäftigt sind, sind berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ bis zum 30. Juni 2009 zu führen. Ab dem 1. Juli 2009 sind sie nur dann berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ zu führen, wenn sie bis zum 30. Juni 2009 eine Ausbildung über die fehlenden theoretischen Ausbildungsteile sowie eine damit in Zusammenhang stehende zusätzliche praktische Ausbildung gemäß § 5 Abs. 3 erfolgreich absolviert haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40008049","since":"2007-07-01"} -->
+<!-- {"label":"§ 13","id":"LBG40008323","since":"2008-02-26","amended_by":"LGBl. Nr. 21/2008"} -->
 
 **§ 13**
 **Inkrafttreten**
-(1) Dieses Gesetz, LGBl. Nr. 74/2007, tritt mit 1. Juli 2007 in Kraft.
+(1) Dieses Gesetz, LGBl. Nr. 74/2007, tritt mit 1. Juli 2007 in Kraft. § 10 tritt frühestens mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Verordnungen aufgrund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Gesetz in Kraft treten.
