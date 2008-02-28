@@ -13,49 +13,56 @@ language_status: "official"
 # Trockenmilchverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40049461","since":"2004-01-23"} -->
+<!-- {"label":"§ 1","id":"NOR40096871","since":"2008-02-28","amended_by":"BGBl. II Nr. 76/2008"} -->
 
-Geltungsbereich
+**Geltungsbereich**
 § 1. Diese Verordnung gilt für folgende Erzeugnisse:
 - 1. Eingedickte Milch
-Flüssige gezuckerte oder ungezuckerte Erzeugnisse, die unmittelbar durch teilweisen Wasserentzug aus Milch, aus ganz oder teilweise entrahmter Milch oder einer Mischung dieser Erzeugnisse, auch unter Zusatz von Rahm, Trockenmilch oder diesen beiden Erzeugnissen hergestellt werden, wobei der Zusatz von Trockenmilch 25% der gesamten Milchtrockenmasse in den Enderzeugnissen nicht überschreiten darf.
+Flüssige gezuckerte oder ungezuckerte Erzeugnisse, die durch teilweisen Wasserentzug aus Milch, aus ganz oder teilweise entrahmter Milch oder einer Mischung dieser Erzeugnisse, auch unter Zusatz von Rahm, Trockenmilch oder diesen beiden Erzeugnissen hergestellt werden, wobei der Zusatz von Trockenmilch 25 Gewichtsprozent der gesamten Milchtrockenmasse in den Enderzeugnissen nicht überschreiten darf.
 Darunter fallen:
   - a) Arten ungezuckerter Kondensmilch
-    - - Kondensmilch mit hohem Fettgehalt
-Eingedickte Milch mit einem Gehalt an Fett von mindestens 15% und an gesamter Milchtrockenmasse von mindestens 26,5%.
-    - - Kondensmilch oder kondensierte Vollmilch
-Eingedickte Milch mit einem Gehalt an Fett von mindestens 7,5% und an gesamter Milchtrockenmasse von mindestens 25%.
-    - - Teilentrahmte Kondensmilch
-Eingedickte Milch mit einem Gehalt an Fett von mindestens 1% und weniger als 7,5% und an gesamter Milchtrockenmasse von mindestens 20%.
-    - - Kondensmagermilch oder kondensierte Magermilch Eingedickte Milch mit einem Gehalt an Fett von höchstens 1% und an gesamter Milchtrockenmasse von mindestens 20%.
+    - – Kondensmilch mit hohem Fettgehalt
+Eingedickte Milch mit einem Gehalt an Fett von mindestens 15 Gewichtsprozent und an gesamter Milchtrockenmasse von mindestens 26,5 Gewichtsprozent.
+    - – Kondensmilch oder kondensierte Vollmilch
+Eingedickte Milch mit einem Gehalt an Fett von mindestens 7,5 Gewichtsprozent und an gesamter Milchtrockenmasse von mindestens 25 Gewichtsprozent.
+    - – Teilentrahmte Kondensmilch
+Eingedickte Milch mit einem Gehalt an Fett von mindestens 1 Gewichtsprozent und weniger als 7,5 Gewichtsprozent und an gesamter Milchtrockenmasse von mindestens 20 Gewichtsprozent.
+    - – Kondensmagermilch oder kondensierte Magermilch Eingedickte Milch mit einem Gehalt an Fett von höchstens 1 Gewichtsprozent und an gesamter Milchtrockenmasse von mindestens 20 Gewichtsprozent.
   - b) Arten gezuckerter Kondensmilch
-    - - Gezuckerte Kondensmilch oder gezuckerte kondensierte Vollmilch
-Eingedickte Milch mit Zusatz von Saccharose (Halbweißzucker, Weißzucker oder raffinierter Weißzucker) und einem Gehalt an Fett von mindestens 8% und an gesamter Milchtrockenmasse von mindestens 28%.
-    - - Gezuckerte teilentrahmte Kondensmilch oder gezuckerte teilentrahmte kondensierte Milch
-Eingedickte Milch mit Zusatz von Saccharose (Halbweißzucker, Weißzucker oder raffinierter Weißzucker) und einem Gehalt an Fett von mindestens 1% und weniger als 8% und an gesamter Milchtrockenmasse von mindestens 24%.
-    - - Gezuckerte Kondensmagermilch oder gezuckerte kondensierte Magermilch
-Eingedickte Milch mit Zusatz von Saccharose (Halbweißzucker, Weißzucker oder raffinierter Weißzucker) und einem Gehalt an Fett von nicht mehr als 1% und an gesamter Milchtrockenmasse von nicht weniger als 24%.
-- 2. Trockenmilch
-Unmittelbar durch Wasserentzug aus Milch, aus entrahmter oder teilentrahmter Milch, aus Rahm oder einer Mischung dieser Erzeugnisse hergestellte Erzeugnisse in Pulverform mit einem Wassergehalt von nicht mehr als 5% im Enderzeugnis.
+    - – Gezuckerte Kondensmilch oder gezuckerte kondensierte Vollmilch
+Eingedickte Milch mit Zusatz von Saccharose (Halbweißzucker, Weißzucker oder raffinierter Weißzucker) und einem Gehalt an Fett von mindestens 8 Gewichtsprozent und an gesamter Milchtrockenmasse von mindestens 28 Gewichtsprozent.
+    - – Gezuckerte teilentrahmte Kondensmilch oder gezuckerte teilentrahmte kondensierte Milch
+Eingedickte Milch mit Zusatz von Saccharose (Halbweißzucker, Weißzucker oder raffinierter Weißzucker) und einem Gehalt an Fett von mindestens 1 Gewichtsprozent und weniger als 8 Gewichtsprozent und an gesamter Milchtrockenmasse von mindestens 24 Gewichtsprozent.
+    - – Gezuckerte Kondensmagermilch oder gezuckerte kondensierte Magermilch
+Eingedickte Milch mit Zusatz von Saccharose (Halbweißzucker, Weißzucker oder raffinierter Weißzucker) und einem Gehalt an Fett von nicht mehr als 1 Gewichtsprozent und an gesamter Milchtrockenmasse von nicht weniger als 24 Gewichtsprozent.
+    - 2. Trockenmilch
+Durch Wasserentzug aus Milch, aus entrahmter oder teilentrahmter Milch, aus Rahm oder einer Mischung dieser Erzeugnisse hergestellte Erzeugnisse in Pulverform mit einem Wassergehalt von nicht mehr als 5 Gewichtsprozent im Enderzeugnis.
 Darunter fallen:
-  - a) Milchpulver mit hohem Fettgehalt
-Trockenmilch mit einem Gehalt an Fett von mindestens 42%.
-  - b) Milchpulver oder Vollmilchpulver
-Trockenmilch mit einem Gehalt an Fett von mindestens 26% und weniger als 42%.
-  - c) Teilentrahmtes Milchpulver
-Trockenmilch mit einem Gehalt an Fett von mehr als 1,5% und weniger als 26%.
-  - d) Magermilchpulver
-Trockenmilch mit einem Gehalt an Fett von höchstens 1,5%.
+      - a) Milchpulver mit hohem Fettgehalt
+Trockenmilch mit einem Gehalt an Fett von mindestens 42 Gewichtsprozent.
+      - b) Milchpulver oder Vollmilchpulver
+Trockenmilch mit einem Gehalt an Fett von mindestens 26 Gewichtsprozent und weniger als 42 Gewichtsprozent.
+      - c) Teilentrahmtes Milchpulver
+Trockenmilch mit einem Gehalt an Fett von mehr als 1,5 Gewichtsprozent und weniger als 26 Gewichtsprozent.
+      - d) Magermilchpulver
+Trockenmilch mit einem Gehalt an Fett von höchstens 1,5 Gewichtsprozent.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40049462","since":"2004-01-23"} -->
+<!-- {"label":"§ 2","id":"NOR40096872","since":"2008-02-28","amended_by":"BGBl. II Nr. 76/2008"} -->
 
-Behandlung bei der Herstellung
+**Behandlung bei der Herstellung**
 § 2. (1) Bei der Herstellung von Erzeugnissen gemäß § 1 Z 1 lit. b darf Laktose in einer Menge von bis zu 0,03% des Enderzeugnisses zugesetzt werden.
-(2) Unbeschadet der Bestimmungen der Milchhygieneverordnung, BGBl. Nr. 897/1993, in der jeweils geltenden Fassung, hat die Haltbarmachung zu erfolgen durch:
-- 1. Wärmebehandlung (Sterilisation, UHT usw.) für Erzeugnisse gemäß § 1 Z 1 lit. a
-- 2. Zusatz von Saccharose für Erzeugnisse gemäß § 1 Z 1 lit. b
-- 3. Trocknung für Erzeugnisse gemäß § 1 Z 2
+(2) Unbeschadet der Bestimmungen der Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004, hat die Haltbarmachung zu erfolgen durch:
+- 1. Wärmebehandlung (Sterilisation, UHT usw.) für Erzeugnisse gemäß § 1 Z 1 lit. a.
+- 2. Zusatz von Saccharose für Erzeugnisse gemäß § 1 Z 1 lit. b.
+- 3. Trocknung für Erzeugnisse gemäß § 1 Z 2.
+(3) Unbeschadet der Anforderungen hinsichtlich der Zusammensetzung gemäß § 1 kann der Eiweißgehalt der Milch durch Zugabe oder Entzug von Milchbestandteilen auf einen Mindestgehalt von 34 Gewichtsprozent (bezogen auf die fettfreie Trockenmasse) eingestellt werden, wenn dabei das Verhältnis von Molkeneiweiß zu Kasein der standardisierten Milch unverändert bleibt. Folgende Rohstoffe sind zur Eiweißstandardisierung zugelassen:
+- 1. Milchretentat
+Milchretentat ist das Erzeugnis, das durch Konzentrieren von Milcheiweiß mit Hilfe der Ultrafiltration von Milch, teilentrahmter Milch oder Magermilch gewonnen wird.
+- 2. Milchpermeat
+Milchpermeat ist das Erzeugnis, das durch Entzug von Milcheiweiß und Milchfett aus Milch, teilentrahmter Milch oder Magermilch mit Hilfe der Ultrafiltration entsteht.
+- 3. Laktose
+Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke gewonnen wird, mit einem wasserfreien Laktosegehalt von mindestens 99,0 Massenprozent der Trockenmasse. Sie kann wasserfrei sein oder ein Molekül Kristallwasser enthalten oder eine Mischung aus beidem sein.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40049463","since":"2004-01-23"} -->
@@ -90,6 +97,6 @@ Behandlung bei der Herstellung
 (3) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 17. Juli 2004 entsprechend den Bestimmungen der Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40049467","since":"2004-01-23"} -->
+<!-- {"label":"§ 7","id":"NOR40096873","since":"2008-02-28","amended_by":"BGBl. II Nr. 76/2008"} -->
 
-§ 7. Durch diese Verordnung wird die Richtlinie 2001/114/EG des Rates vom 20. Dezember 2001 über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 15 vom 17. Jänner 2002, in österreichisches Recht umgesetzt.
+§ 7. Durch diese Verordnung wird die Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 15 vom 17. Jänner 2002, in der Fassung der Richtlinie 2007/61/EG zur Änderung der Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 258 vom 4. Oktober 2007, in österreichisches Recht umgesetzt.
