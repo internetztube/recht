@@ -607,13 +607,6 @@ Zugang zu Multiplex-Plattformen
 (3) Hinweise des Rundfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind, sowie Beiträge im Dienst der Öffentlichkeit und kostenlose Spendenaufrufe zu wohltätigen Zwecken gelten nicht als Werbung im Sinne der vorstehenden Absätze.
 (4) Teleshopping-Fenster, die in einem Programm gesendet werden, das nicht ausschließlich für Teleshopping bestimmt ist, müssen eine Dauer von mindestens 15 Minuten ohne Unterbrechung haben. Es sind höchstens acht solcher Fenster täglich zulässig. Ihre Gesamtsendedauer darf drei Stunden pro Tag nicht überschreiten. Die Fenster müssen optisch und akustisch klar als Teleshopping-Fenster gekennzeichnet sein.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40019519","since":"2001-08-01"} -->
-
-**Teleshopping- und Eigenwerbeprogramme**
-§45. (1) In Programmen, die ausschließlich Teleshopping ausstrahlen, ist Werbung im Rahmen der täglichen Beschränkungen gemäß §44 Abs.1 zulässig.
-(2) In Eigenwerbeprogrammen, die ausschließlich Eigenwerbung ausstrahlen, sind andere Formen der Werbung im Rahmen der Beschränkungen gemäß §44 Abs.1 und 2 zulässig.
-
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40059210","since":"2005-01-01","amended_by":"BGBl. I Nr. 169/2004"} -->
 
