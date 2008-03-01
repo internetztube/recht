@@ -718,7 +718,7 @@ Studienabschluss-Stipendien
 (6) Für Studienabschluss-Stipendien ist im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur jährlich ein Betrag von 2% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40013592","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 52c","id":"NOR40096563","since":"2008-03-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 Studienzuschuss
 § 52c. (1) Der Studienzuschuss ist eine Förderung zur Tragung des allgemeinen Studienbeitrages oder einer vergleichbaren Studiengebühr an Bildungseinrichtungen gemäß § 3 Abs. 1 oder gleichgestellten Bildungseinrichtungen.
@@ -727,7 +727,7 @@ Studienzuschuss
 (4) Der Höchstbetrag des Studienzuschusses für Studierende, die keinen Anspruch auf Studienbeihilfe haben, richtet sich nach Abs. 2. Er vermindert sich jedoch um jenen Betrag, der gemäß § 30 Abs. 2 Z 1 bis 5 die jährlich jeweils mögliche Höchststudienbeihilfe übersteigt. Der sich so ergebende Betrag ist auf ganze Euro zu runden. Wenn der so errechnete jährliche Studienzuschuss 150 Euro unterschreitet, besteht kein Anspruch auf einen Studienzuschuss.
 (5) Der Studienzuschuss ist gemeinsam mit der Studienbeihilfe zu beantragen.
 (6) Der Studienzuschuss ist jährlich zweimal jeweils zur Hälfte im Wintersemester und im Sommersemester auszuzahlen.
-(7) Für das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 50 und 51 anzuwenden. § 49 ist nicht anzuwenden.
+(7) Für das Ruhen, das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 49, 50 und 51 anzuwenden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40088700","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
@@ -1021,7 +1021,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40094044","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 78","id":"NOR40096575","since":"2008-03-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1050,3 +1050,4 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (24) § 48 Abs. 1, § 51 Abs. 1 Z 5, § 54 Abs. 2, § 56 Abs. 3, § 75 Abs. 22 und § 78 Abs. 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2005, treten am 1. September 2005 in Kraft.
 (25) § 50 Abs. 6 sowie § 75 Abs. 24 und 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 treten mit Beginn des Studienjahres 2005/06 in Kraft. § 4 Abs. 1 und 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 tritt mit 1. Jänner 2006 in Kraft.
 (26) § 3 Abs. 1 und 5, § 23, § 26 Abs. 1 und 2, § 27 Abs. 1, § 28, § 30 Abs. 5, § 39 Abs. 3, § 46 Abs. 1, § 53 Abs. 2, § 56a, § 61 Abs. 1, § 62 Abs. 1 und 2, § 75 Abs. 26 bis 29 sowie § 76 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2007 treten mit 1. September 2007 in Kraft.
+(27) § 6 Z 4, § 15 Abs. 3 und Abs. 6, § 17 Abs. 4, § 18 Abs. 6 und 7, § 19 Abs. 3 Z 2 und 3 und Abs. 6, § 20 Abs. 1, § 28, § 29, § 30 Abs. 6, § 31 Abs. 1 und Abs. 4, § 32 Abs. 2 und Abs. 4 Z 2, § 37 Abs. 2, § 39 Abs. 4 und Abs. 8, § 41 Abs. 5, § 48 Abs. 3, § 49 Abs. 3, § 50 Abs. 2, § 52b Abs. 3 Z 2, § 52c Abs. 2 und 4, § 52d, § 56 Abs. 4, § 56d, § 57, § 58, § 61 Abs. 4, § 63, § 64, § 68 Abs. 1 sowie § 75 Abs. 30 und 31 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 10, § 20 Abs. 3 bis Abs. 7, § 21, § 22 und § 22a treten mit Ablauf des 31. August 2008 außer Kraft.
