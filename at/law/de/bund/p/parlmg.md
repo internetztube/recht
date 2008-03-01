@@ -41,7 +41,7 @@ language_status: "official"
 (5) Seitens des parlamentarischen Mitarbeiters bestehen gegenüber dem Bund keine wie immer gearteten Rechtsansprüche aus seinem Vertrag mit dem Mitglied des Nationalrates. Durch die ausbezahlte Vergütung wird die Republik Österreich auch nicht Dienstgeber.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40063572","since":"2005-01-01","amended_by":"BGBl. I Nr. 22/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40096577","since":"2008-03-01","amended_by":"BGBl. I Nr. 48/2008"} -->
 
 **Vergütungsfähige Aufwendungen**
 § 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 100 vH des monatlichen Gehalts eines Bundesbeamten der allgemeinen Verwaltung, Dienstklasse VI, Gehaltsstufe 5, zuzüglich der anteiligen Sonderzahlungen und allfälliger Einmalzahlungen im öffentlichen Dienst.
@@ -55,6 +55,7 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (3b) Der Vergütungsanspruch erhöht sich für den Monat Juli 2003 um eine einmalige Abfindung im Ausmaß von 100 Euro.
 (4) Für Aufwandersatz (insbesondere Reisekosten) wird ein Vergütungsanspruch nicht gewährt.
 (5) Auf Ansprüche nach diesem Bundesgesetz kann nicht rechtswirksam zugunsten anderer Personen verzichtet werden.
+(6) Wird vom parlamentarischen Mitarbeiter für sein Kind ein Kindergartenplatz im Betriebskindergarten des Bundes in Anspruch genommen, kann auf Antrag ein Betrag bis zur Höhe jenes Beitrages, den der Bund für Bundesbedienstete aufwendet, vergütet werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12013828","since":"1992-06-15"} -->
@@ -142,11 +143,11 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit und Soziales betraut. Hinsichtlich der Vollziehung der dem Bundespensionsamt zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40063573","since":"2005-04-28","amended_by":"BGBl. I Nr. 22/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40096578","since":"2008-03-01","amended_by":"BGBl. I Nr. 48/2008"} -->
 
 Inkrafttreten
 § 15. (1) Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft.
 § 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit
 1. April 1997 in Kraft. § 3 Abs. 3a in der Fassung des BGBl. I Nr. 64/1997 und der Entfall des § 9a treten mit 1. August 1997 in Kraft.
-§ 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft. § 3 Abs. 3b tritt mit 1. Juli 2003 in Kraft.
+§ 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft. § 3 Abs. 3b tritt mit 1. Juli 2003 in Kraft. § 3 Abs. 6 in der Fassung BGBl. I Nr. 48/2008 tritt mit 1. März 2008 in Kraft.
 (2) § 3 Abs. 1 in der Fassung BGBl. I Nr. 22/2005 tritt mit 1. Jänner 2005 in Kraft. Der sich aus der Neufassung des § 3 Abs. 1 ergebende Differenzbetrag gegenüber dem bisherigen Vergütungsanspruch kann von Mitgliedern des Nationalrates, deren jährlicher Vergütungsanspruch in der Zeit vom 1. Jänner 2005 bis 1. Mai 2005 endet, bis zum 1. Juli 2005 geltend gemacht werden.
