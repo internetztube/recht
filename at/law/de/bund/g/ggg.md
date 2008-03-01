@@ -23,9 +23,9 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40087520","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40096497","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
 
-Entstehung der Gebührenpflicht
+**Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
 - 1. hinsichtlich der Pauschalgebühren
   - a) für das zivilgerichtliche Verfahren erster Instanz mit der Überreichung der Klage oder des in der Anmerkung 1 zur Tarifpost 1 angeführten Antrages, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei prätorischen Vergleichen (§ 433 ZPO) mit der Beurkundung durch den Richter;
@@ -40,21 +40,17 @@ Entstehung der Gebührenpflicht
   - g) für die Verlassenschaftsabhandlung mit dem Zeitpunkt der Abgabe des Einantwortungsbeschlusses an die Geschäftsstelle zur Ausfertigung;
   - h) für die in der Tarifpost 12 lit. a bis c und f angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
   - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung;
-- 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei
-Protokollaranträgen mit dem Beginn der Niederschrift;
-- 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche im
-außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner;
-- 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen
-Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) oder der Schenkungssteuer (§ 23a Erbschafts- und Schenkungssteuergesetz 1955) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der Schenkungssteuer maßgebenden Zeitpunkt begründet;
-- 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von
-Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
+- 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift;
+- 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche im außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner;
+- 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) oder der Schenkungssteuer (§ 23a Erbschafts- und Schenkungssteuergesetz 1955) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b
+Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der Schenkungssteuer maßgebenden Zeitpunkt begründet;
+- 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
 - 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
 - 7. hinsichtlich der in Tarifpost 14 Z 3, 4, 8, 9 und 10 angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-- 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
+- 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste oder Zwangsverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
 - 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
 - 8. bei Abschriften (Duplikaten, Abschriften und Ausdrucken aus dem Grundbuch und dem Firmenbuch und den jeweiligen Hilfsverzeichnissen und Akten sowie aus den Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen mit deren Bestellung (Veranlassung);
-- 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren
-Beginn.
+- 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren Beginn.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12033539","since":"1985-01-01"} -->
@@ -372,7 +368,7 @@ VIII. Abschriftgebühr im Strafverfahren
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40091650","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40096498","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1107,6 +1103,7 @@ I 6. (Anm.: aufgehoben durch BGBl. I Nr. 59/2005)
 7. für Veröffentlichungen in der
 Insolvenzverwalterliste (§ 15 des
 Insolvenzrechtseinführungsgesetzes)
+oder Zwangsverwalterliste (§ 107a EO)
 a) für die Eintragung während des ersten
 Kalenderjahres ............................ 165 Euro
 b) für jede Verlängerung der Eintragung um ein
