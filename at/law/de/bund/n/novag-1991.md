@@ -85,6 +85,20 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 (5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen den Gesamtverbrauch gemäß MVEG-Zyklus festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung” kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40096512","since":"2008-03-01","amended_by":"BGBl. I Nr. 46/2008"} -->
+
+§ 6a. (1) Die gemäß § 6 Abs. 2 bis 6 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
+- 1. Für Fahrzeuge, deren Ausstoß an CO tief 2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
+  - 2. a) Für Fahrzeuge, deren CO tief 2-Ausstoß größer als 180 g/km ist, erhöht sich die Steuerschuld im Zeitraum vom 1. Juli 2008 bis zum 31. Dezember 2009 für den die Grenze von 180 g/km übersteigenden CO tief 2-Ausstoß um 25 Euro je g/km.
+  - b) Für Fahrzeuge, deren CO tief 2-Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld ab dem 1. Jänner 2010 für den die Grenze von 160 g/km übersteigenden CO tief 2-Ausstoß um 25 Euro je g/km.
+- 3. Für Fahrzeuge mit Benzinantrieb, die die Schadstoffgrenze von 60 mg/km NOx bzw. für Fahrzeuge mit Dieselantrieb, die die Schadstoffgrenze von 80 mg/km NOx einhalten und bei denen die partikelförmigen Luftverunreinigungen nicht mehr als 0,005 g/km betragen, vermindert sich die Steuerschuld um höchstens 200 Euro.
+- 4. Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb; Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. August 2012 um höchstens 500 Euro.
+(2) Die Summe der Steuerverminderungen gemäß Abs. 1 darf den Betrag von 500 Euro nicht übersteigen. Die Berechnung kann zu keiner Gutschrift an Steuer führen.
+(3) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO tief 2-Emissionswert vorliegt, erhöht sich die Steuer für die die Grenze von 100 Kilowatt übersteigende Leistung um 20 Euro je Kilowatt.
+(4) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden und bei denen die partikelförmigen Luftverunreinigungen mehr als 0,005 g/km betragen, erhöht sich die nach § 6 berechnete Steuer um 300 Euro.
+(5) Für die Befreiungen gemäß § 3 Z 3 sind Abs. 1 bis 4 nicht anzuwenden.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40087542","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
@@ -175,7 +189,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40087546","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40096513","since":"2008-03-01","amended_by":"BGBl. I Nr. 46/2008"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -187,6 +201,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (7) § 13 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. Jänner 2007 in Kraft.
 (8) § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2006 ist auf Vorgänge nach dem 31. Dezember 2006 anzuwenden.
 (9) Die §§ 1, 3, 4, 7 und 13 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, sind auf Vorgänge nach dem 30. Juni 2007 anzuwenden.
+(10) § 6a in der Fassung des BGBl. I Nr. 46/2008 ist auf Vorgänge nach dem 30. Juni 2008 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
