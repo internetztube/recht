@@ -896,6 +896,12 @@ zu erstatten oder zu vergüten.
 § 64i. (1) § 3 Abs. 1 Z 1 bis 4, Z 6 und 7, Abs. 2, § 4 Abs. 1 Z 1, § 7 Abs. 1, § 7a Abs. 3, § 8 Abs. 1, § 24 Abs. 1 und § 26 Abs. 3 Z 1 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Juli 2007 in Kraft.
 (2) § 3 Abs. 1 Z 1 bis 4, Z 6 und 7, Abs. 2, § 4 Abs. 1 Z 1, § 7 Abs. 1, § 7a Abs. 3 und § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Juli 2007 entstanden ist.
 
+## § 64j
+<!-- {"label":"§ 64j","id":"NOR40096517","since":"2008-03-01","amended_by":"BGBl. I Nr. 46/2008"} -->
+
+§ 64j. (1) § 3 Abs. 1 Z 5 und § 3 Abs. 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2008 treten mit 1. Juli 2008 in Kraft.
+(2) § 3 Abs. 1 Z 5 und § 3 Abs. 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Juli 2008 entstanden ist.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
 
