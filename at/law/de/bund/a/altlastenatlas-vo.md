@@ -564,10 +564,11 @@ Datum der Prioritätenklassifizierung: 15.9.2007
 ____________________________________________________________________
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40090573","since":"2007-09-15","amended_by":"BGBl. II Nr. 207/2007"} -->
+<!-- {"label":"Anl. 3","id":"NOR40096864","since":"2008-03-01","amended_by":"BGBl. II Nr. 73/2008"} -->
 
 Anhang 3
 Niederösterreich
+____________________________________________________________________
 ____________________________________________________________________
 ALTLAST N1: Fischer-Deponie
 ____________________________________________________________________
@@ -581,9 +582,9 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 1.2.1990
 ____________________________________________________________________
-Prioritätenklasse: 1
+Prioritätenklasse: saniert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.5.1990
+Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST N2: Stiftsdeponie
@@ -1635,10 +1636,28 @@ ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 15.9.2007
 ____________________________________________________________________
 ____________________________________________________________________
+____________________________________________________________________
+ALTLAST N62: Deponie MA 48 - Eisenbahndreieck
+____________________________________________________________________
+Bezirk: Wien-Umgebung
+Gemeinde: Gerasdorf bei Wien
+Katastralgemeinde: Gerasdorf (01708)
+Grundstücksnummern: 742/2, 743/1, 748/2, 769/1,
+775/2, 776/1, 782/2, 783/1,
+783/3, 810/2
+____________________________________________________________________
+Art der Altlast: Altablagerung
+____________________________________________________________________
+Datum der Altlastausweisung: 1.3.2008
+____________________________________________________________________
+Prioritätenklasse: -
+____________________________________________________________________
+Datum der Prioritätenklassifizierung: -
+____________________________________________________________________
 *1) Mit der Verordnung BGBl. II Nr. 207/2007 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 448/18, 448/20, 448/23 wurden bei der ALTLAST N37 (Datum der Altlastausweisung: 13.3.2000; Prioritätenklasse: 3; Datum der Prioritätenklassifizierung: 21.6.2000) gestrichen und bei der ALTLAST N39 ergänzt.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40090574","since":"2007-09-15","amended_by":"BGBl. II Nr. 207/2007"} -->
+<!-- {"label":"Anl. 4","id":"NOR40096865","since":"2008-03-01","amended_by":"BGBl. II Nr. 73/2008"} -->
 
 Anhang 4
 Oberösterreich
@@ -2000,7 +2019,7 @@ ____________________________________________________________________
 Bezirk: Kirchdorf an der Krems
 Gemeinde: Ried im Traunkreis
 Katastralgemeinde: Voitsdorf (51025)
-Grundstücksnummern: .129, 517/4, 517/6
+Grundstücksnummern *): .129, 517/4
 ____________________________________________________________________
 Art der Altlast: Altstandort
 ____________________________________________________________________
@@ -2010,6 +2029,9 @@ Prioritätenklasse: 2
 ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 4.5.2001
 ____________________________________________________________________
+*) Mit der Verordnung BGBl. II Nr. 73/2008 wurden die
+Grundstücksnummern aktualisiert. Die Grundstücksnummer 517/6 wurde
+gestrichen.
 ____________________________________________________________________
 ALTLAST O23: Putzerei Pointner
 ____________________________________________________________________
@@ -2204,9 +2226,9 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 23.4.1997
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 21.6.2000
+Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O35: Sofortdienst Zimmermann
@@ -2270,9 +2292,9 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 13.4.1998
 ____________________________________________________________________
-Prioritätenklasse: 2
+Prioritätenklasse: saniert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.8.1998
+Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O39: Glashütte Ingrid
@@ -2593,9 +2615,9 @@ Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 15.8.2002
 ____________________________________________________________________
-Prioritätenklasse: -
+Prioritätenklasse: 3
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
+Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST O57: Tontaubenschießplatz Kuchlmühle
@@ -2876,6 +2898,22 @@ ____________________________________________________________________
 Prioritätenklasse: 1
 ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 1.11.2006
+____________________________________________________________________
+____________________________________________________________________
+ALTLAST O74: Klärschlammteiche Regionalkläranlage Asten
+____________________________________________________________________
+Bezirk: Linz-Land
+Gemeinde: Asten
+Katastralgemeinde: Raffelstetten (45110)
+Grundstücksnummern: 867/1
+____________________________________________________________________
+Art der Altlast: Altablagerung
+____________________________________________________________________
+Datum der Altlastausweisung: 1.3.2008
+____________________________________________________________________
+Prioritätenklasse: 3
+____________________________________________________________________
+Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 
 ## Anl. 5
@@ -3503,7 +3541,7 @@ Datum der Prioritätenklassifizierung: 15.9.2007
 ____________________________________________________________________
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40082363","since":"2006-11-01","amended_by":"BGBl. II Nr. 372/2006"} -->
+<!-- {"label":"Anl. 7","id":"NOR40096866","since":"2008-03-01","amended_by":"BGBl. II Nr. 73/2008"} -->
 
 Anhang 7
 Tirol
@@ -3748,9 +3786,9 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 3.9.1997
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.11.1997
+Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST T14: Deponie Ochsentanne
