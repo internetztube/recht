@@ -13,16 +13,16 @@ language_status: "official"
 # Feuerzeugverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40082340","since":"2007-03-11"} -->
+<!-- {"label":"§ 1","id":"NOR40088895","since":"2008-03-11","amended_by":"BGBl. II Nr. 174/2007"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 1. Im Sinne dieser Verordnung gelten folgende Begriffsbestimmungen:
 - 1. „Feuerzeug“: ein handelsübliches Einweg- oder nachfüllbares Feuerzeug mit integraler Brennstoffversorgung, wie es vorwiegend zum Anzünden von Tabakwaren, aber auch von Gegenständen wie Papier, Dochten, Kerzen und Laternen verwendet wird.
 - 2. „Feuerzeug mit Unterhaltungseffekt“: Feuerzeug entsprechend der Definition in Punkt 3.2 der ÖNORM EN 13869:2002 (siehe Anlage 1).
 - 3. „Kindergesichertes Feuerzeug“: ein Feuerzeug, das unter üblichen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen, etwa aufgrund
-– des erforderlichen Kraftaufwands oder
-– seiner konstruktiven Beschaffenheit oder
-– des Schutzes des vorhandenen Zündmechanismus oder – aufgrund der Komplexität oder Ablauffolge der
+  - – des erforderlichen Kraftaufwands oder
+  - – seiner konstruktiven Beschaffenheit oder
+  - – des Schutzes des vorhandenen Zündmechanismus oder – aufgrund der Komplexität oder Ablauffolge der
 erforderlichen Handhabungsvorgänge
 nicht von Kindern unter 51 Monaten betätigt werden kann.
 Bei Feuerzeugen,
@@ -32,16 +32,17 @@ ist davon auszugehen, dass sie kindergesichert sind (Konformitätsvermutung).
 - 4. „Höherwertiges Feuerzeug“: ein nachfüllbares Feuerzeug, für das der Hersteller den zuständigen Behörden auf Anfrage belegen kann, dass es für eine Gesamtlebensdauer von mindestens fünf Jahren konzipiert, hergestellt und verkauft wird und insbesondere folgende Bedingungen erfüllt:
   - a) Das Feuerzeug muss während seiner gesamten Lebensdauer sicher nachfüllbar und reparaturfähig sein; letzteres gilt insbesondere für den Zündmechanismus;
   - b) Teile, die keine Verschleißteile sind, aber im Dauergebrauch unter Umständen verschleißen oder ausfallen, müssen auch nach Ablauf der Gewährleistungsfrist von einer zugelassenen oder spezialisierten Kundendiensteinrichtung mit Sitz in der Europäischen Union ersetzt oder repariert werden können.
+  - c) Für das Feuerzeug gilt eine Herstellergarantie von mindestens zwei Jahren im Sinne des § 9b des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979 in der jeweils geltenden Fassung.
 - 5. „Feuerzeug-Modell“: Feuerzeuge desselben Herstellers, die weder von der Formgebung her noch aufgrund anderer Merkmale so von einander abweichen, dass sich dies auf die Kindersicherheit auswirken könnte.
 - 6. „Kindersicherungsprüfung“: eine systematische Prüfung der kindergesicherten Beschaffenheit eines bestimmten Feuerzeug-Modells, insbesondere Prüfungen nach ÖNORM EN 13869:2002 mit Ausnahme der Ziffern 3.1, 3.4 und 5.2.3, oder nach den einschlägigen Bestimmungen von Drittländern, in denen dieser Verordnung gleichwertige Kindersicherheitsanforderungen gelten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40082342","since":"2007-03-11"} -->
+<!-- {"label":"§ 2","id":"NOR40088896","since":"2008-03-11","amended_by":"BGBl. II Nr. 174/2007"} -->
 
-Beschränkungen des In-Verkehr-Bringens, Nachweispflichten
-§ 2. (1) Das erstmalige In-Verkehr-Bringen von Feuerzeugen, die nicht kindergesichert sind, ist verboten.
+**Beschränkungen des In-Verkehr-Bringens, Nachweispflichten**
+§ 2. (1) Das In-Verkehr-Bringen von Feuerzeugen, die nicht kindergesichert sind, ist verboten.
 (2) Das In-Verkehr-Bringen von Feuerzeugen, für die die Nachweispflichten gemäß § 3 nicht erfüllt werden, ist verboten.
-(3) Das erstmalige In-Verkehr-Bringen jeglicher Feuerzeuge mit Unterhaltungseffekt – auch wenn sie kindergesichert sind – ist verboten.
+(3) Das In-Verkehr-Bringen jeglicher Feuerzeuge mit Unterhaltungseffekt – auch wenn sie kindergesichert sind – ist verboten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40082343","since":"2007-03-11"} -->
@@ -73,9 +74,9 @@ Beschränkungen des In-Verkehr-Bringens, Nachweispflichten
 (2) § 1 Z 4 lit. c, § 2 und § 7 treten in der Fassung der Verordnung BGBl. II Nr. 174/2007 mit 11. März 2008 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40082349","since":"2007-03-11"} -->
+<!-- {"label":"§ 7","id":"NOR40088898","since":"2008-03-11","amended_by":"BGBl. II Nr. 174/2007"} -->
 
-§ 7. Durch diese Verordnung wird die Entscheidung der Kommission vom 11. Mai 2006 zur Verpflichtung der Mitgliedstaaten, Maßnahmen zu treffen, damit nur kindergesicherte Feuerzeuge in Verkehr gebracht werden und das Inverkehrbringen von „Feuerzeugen mit Unterhaltungseffekten“ untersagt wird, Abl. Nr. L 198 vom 20. Juli 2006, umgesetzt.
+§ 7. Durch diese Verordnung wird die Entscheidung der Kommission vom 11. Mai 2006 zur Verpflichtung der Mitgliedstaaten, Maßnahmen zu treffen, damit nur kindergesicherte Feuerzeuge in Verkehr gebracht werden und das In-Verkehr-Bringen von „Feuerzeugen mit Unterhaltungseffekten“ untersagt wird (2006/502/EG), ABl. L 198 vom 20. Juli 2006, geändert durch die Entscheidung der Kommission vom 12. April 2007 (2007/231/EG), ABl. L 099 vom 14. April 2007, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40082352","since":"2007-03-11"} -->
