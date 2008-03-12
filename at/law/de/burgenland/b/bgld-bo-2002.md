@@ -31,26 +31,28 @@ language_status: "official"
 Die im Fahrdienst tätigen Personen haben bei jeder Fahrt einen Abdruck dieser Verordnung mitzuführen und auf Verlangen der Fahrgäste einen Abdruck dieser Verordnung vorzulegen. Diesen Abdruck der Verordnung hat der Gewerbeinhaber dem Lenker zur Verfügung zu stellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40003143","since":"2002-09-01"} -->
+<!-- {"label":"§ 3","id":"LBG40008338","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **§ 3**
 (1) Dem Lenker eines Fahrzeuges ist untersagt, im Fahrdienst während der Fahrt zu rauchen.
-(2) Im Fahrdienst von Schülertransporten ist in den hiefür verwendeten Fahrzeugen das Rauchen nicht gestattet.
+(2) Bei Schülertransporten ist in den hiefür verwendeten Fahrzeugen das Rauchen nicht gestattet.
+(3) An den für Transporte von Schülerinnen oder Schülern verwendeten Personenkraftwagen muss vorne und hinten am Fahrzeug je eine gelbrote, quadratische Tafel aus rückstrahlendem Material von 400 mm Seitenlänge mit einer 30 mm breiten schwarzen Umrandung angebracht sein, die in der Mitte die im Verkehrszeichen nach § 50 Z 12 StVO 1960, BGBl. Nr. 159, zuletzt geändert durch das Gesetz BGBl. I Nr. 152/2006, ersichtliche Darstellung mit einer Höhe von 200 mm zeigt. Bei anderen als Transporten von Schülerinnen oder Schülern sind die Tafeln abzudecken oder zu entfernen. Bei Leerfahrten im Rahmen von Transporten von Schülerinnen oder Schülern müssen die Tafeln nicht abgedeckt oder entfernt werden.
+(4) Der Lenker eines Transports von Schülerinnen oder Schülern hat die Alarmblinkanlage einzuschalten, wenn das Fahrzeug stillsteht und Schülerinnen oder Schüler ein- oder aussteigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40003144","since":"2002-09-01"} -->
+<!-- {"label":"§ 4","id":"LBG40008339","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **§ 4**
-Personen, die im Fahrzeug rauchen, obwohl das Fahrzeug auf den Außentüren als „Nichtraucher-Taxi” deutlich gekennzeichnet ist, können von der Beförderung ausgeschlossen werden.
+(1) Personen, die im Fahrzeug rauchen, obwohl das Fahrzeug auf den Außentüren als „Nichtraucher-Taxi” deutlich gekennzeichnet ist, können von der Beförderung ausgeschlossen werden.
+(2) Tiere, die den Fahrbetrieb stören, das Fahrzeug verschmutzen oder nicht ordnungsgemäß verwahrt sind, können von der Beförderung ausgeschlossen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40003145","since":"2002-09-01"} -->
+<!-- {"label":"§ 5","id":"LBG40008340","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **II. Besondere Bestimmungen für Taxigewerbe**
-**1. Abschnitt**
-**Fahrzeuge**
+**1. Abschnitt Fahrzeuge**
 **§ 5**
-Im Taxigewerbe dürfen nur Fahrzeuge in Verwendung genommen werden, wenn von der zuständigen Fachgruppe für die Beförderungsgewerbe mit PKW bestätigt wird, dass sie auch den in den §§ 6 bis 12 angeführten Voraussetzungen entsprechen.
+Im Taxigewerbe dürfen nur Fahrzeuge in Verwendung genommen werden, wenn von der zuständigen Fachgruppe für die Beförderungsgewerbe mit PKW bestätigt wird, dass sie auch den in den §§ 6 und 7 angeführten Voraussetzungen entsprechen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40003146","since":"2002-09-01"} -->
@@ -59,10 +61,10 @@ Im Taxigewerbe dürfen nur Fahrzeuge in Verwendung genommen werden, wenn von der
 Kraftfahrzeuge müssen mindestens vier Türen haben und dem Fahrgast ein bequemes Ein- und Aussteigen ermöglichen. Eine Schiebetür darf an Stelle zweier Türen angebracht werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40003147","since":"2002-09-01"} -->
+<!-- {"label":"§ 7","id":"LBG40008341","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **§ 7**
-Taxifahrzeuge müssen mit einer vom Lenkerplatz aus einschaltbaren Anlage für deutlich wahrnehmbare optische und akustische Notzeichen ausgestattet sein.
+Die Kraftfahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 115 mm aufweisen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40003148","since":"2002-09-01"} -->
@@ -76,10 +78,10 @@ Taxifahrzeuge müssen mit einer vom Lenkerplatz aus einschaltbaren Anlage für d
 - b) bei Fahrten außerhalb der Standortgemeinde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40003149","since":"2002-09-01"} -->
+<!-- {"label":"§ 9","id":"LBG40008342","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **§ 9**
-(1) Die Verwendung von Ersatzfahrzeugen ist nur vorübergehend und nur unter Einhaltung der in den §§ 6 bis 12 angeführten Voraussetzungen hinsichtlich Größe, Ausstattung, Zustand und Kennzeichnung der Fahrzeuge erlaubt.
+(1) Die Verwendung von Ersatzfahrzeugen ist nur vorübergehend und nur unter Einhaltung der in den §§ 6 und 7 angeführten Voraussetzungen hinsichtlich Größe, Ausstattung, Zustand und Kennzeichnung der Fahrzeuge erlaubt.
 (2) Die Kennzeichentafeln des auf den Gewerbetreibenden zugelassenen Taxifahrzeuges, an dessen Stelle ein Ersatzfahrzeug verwendet wird, sind im Ersatzfahrzeug mitzuführen und auf Verlangen den Organen der öffentlichen Straßenaufsicht vorzuweisen.
 
 ## § 10
@@ -140,12 +142,11 @@ Andere Personen, ausgenommen bei platzweiser Vergabe der Sitzplätze, oder Tiere
 (6) Abs. 1 bis 3 gelten auch für freiwillig verwendete Fahrpreisanzeiger.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40003158","since":"2002-09-01"} -->
+<!-- {"label":"§ 18","id":"LBG40008343","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
-**3. Abschnitt**
-**Standplätze**
+**3. Abschnitt Standplätze**
 **§ 18**
-(1) In Orten, in denen Standplätze für das Taxigewerbe vorgesehen sind (§ 96 Abs. 4 StVO 1960, BGBl. Nr. 159/1960 zuletzt geändert durch das Gesetz BGBl. I Nr. 80/2002), dürfen Taxifahrzeuge nur auf diesen Plätzen auffahren. Diese Standplätze dürfen außerdem nur mit Taxifahrzeugen, die auf Grund einer Konzession für einen Standort in dieser Gemeinde betrieben werden, bezogen werden.
+(1) In Orten, in denen Standplätze für das Taxigewerbe vorgesehen sind (§ 96 Abs. 4 StVO 1960, BGBl. Nr. 159/1960 in der jeweils geltenden Fassung), dürfen Taxifahrzeuge nur auf diesen Plätzen auffahren. Diese Standplätze dürfen außerdem nur mit Taxifahrzeugen, die auf Grund einer Konzession für einen Standort in dieser Gemeinde betrieben werden, bezogen werden.
 (2) Anlässlich der Abhaltung von Großveranstaltungen dürfen Taxifahrzeuge unbeschadet der Vorschriften der Straßenverkehrsordnung auch außerhalb von Standplätzen auffahren und sich aufstellen.
 
 ## § 19
@@ -171,38 +172,41 @@ Andere Personen, ausgenommen bei platzweiser Vergabe der Sitzplätze, oder Tiere
 (2) Fahrten dürfen durch Ankündigung von Abfahrtzeiten, Fahrtzeiten und dgl. nur dann angeboten werden, wenn das Taxifahrzeug gleichzeitig bereitgehalten wird. Die Aufstellung von Fahrpreistafeln ist zulässig. Ankündigungen, die im Widerspruch mit den Bestimmungen der §§ 13 Abs. 1 (Beförderungspflicht) und 19 (Fahrbereitschaft) stehen, sind unzulässig.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40003162","since":"2002-09-01"} -->
+<!-- {"label":"§ 22","id":"LBG40008344","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **III. Besondere Bestimmungen für Mietwagengewerbe mit PKW**
-§ 22. (1) Für das mit Personenkraftwagen betriebene Mietwagengewerbe gelten die Vorschriften der §§ 5, 6, 11, 12 und 16 sinngemäß.
+**§ 22**
+(1) Für das mit Personenkraftwagen betriebene Mietwagengewerbe gelten die Vorschriften der §§ 5, 6, 7, 11 und 12 sinngemäß.
 (2) Die Kennzeichnung als Mietwagenfahrzeug darf nur in einer nicht mit der Kennzeichnung als Taxifahrzeug verwechselbaren Weise erfolgen; insbesondere ist die Verwendung von Dachschildern und -leuchten, Freizeichen und Fahrpreisanzeigern nicht gestattet.
 (3) Die Aufnahme der Fahrgäste darf nur am Standort (in der Betriebsstätte) des Gewerbetreibenden oder an dem Ort erfolgen, der auf Grund einer in der Wohnung oder Betriebsstätte des Gewerbetreibenden eingegangenen Bestellung für die Fahrgastaufnahme vorgegeben ist. Dies gilt auch für Fahrzeuge, die mit Funk oder Telefon ausgestattet sind. Mietwagen müssen nach Beendigung des Auftrages wieder zu einer Betriebsstätte des Gewerbeinhabers zurückkehren. Bei Leerfahrten dürfen Fahrgäste nicht aufgenommen werden, es sei denn, es handelt sich um eine in der Betriebsstätte oder in der Wohnung des Gewerbeinhabers eingelangte Bestellung auf Abholung von Fahrgästen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40003163","since":"2002-09-01"} -->
+<!-- {"label":"§ 23","id":"LBG40008345","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **IV. Besondere Bestimmungen für das Gästewagengewerbe mit PKW**
 **§ 23**
 (1) An Fahrzeugen, die im Rahmen eines Gästewagengewerbes eingesetzt werden, muss hinten am Fahrzeug eine grüne quadratische Tafel, Klebefolie oder Aufschrift von 150 mm Seitenlänge mit einer 10 mm breiten schwarzen Umrandung angebracht sein, die in der Mitte mit einer Höhe von 75 mm in schwarzer Schrift den Buchstaben „G” zeigt.
-(2) Das Anbringen von Tafeln, Zeichen oder bildlichen Darstellungen an Kraftfahrzeugen, die mit der Tafel nach Abs. 1 leicht verwechselt werden können, ist unzulässig.
+(2) Die Kennzeichnung als Gästewagenfahrzeug darf nur in einer nicht mit der Kennzeichnung als Taxifahrzeug verwechselbaren Weise erfolgen; insbesondere ist die Verwendung von Dachschildern und - leuchten, Freizeichen und Fahrpreisanzeigern nicht gestattet.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40003164","since":"2002-09-01"} -->
+<!-- {"label":"§ 24","id":"LBG40008346","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **V. Strafbestimmungen**
 **§ 24**
-Übertretungen von Bestimmungen dieser Verordnung sind als Verwaltungsübertretungen nach § 15 Abs. 1 Z 6 des Gelegenheitsverkehrs-Gesetzes zu bestrafen.
+Übertretungen von Bestimmungen dieser Verordnung sind als Verwaltungsübertretungen nach § 15 Abs. 1 Z 5 des Gelegenheitsverkehrs-Gesetzes zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40003165","since":"2002-09-01"} -->
+<!-- {"label":"§ 25","id":"LBG40008347","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **VI. Schlussbestimmungen**
 **§ 25**
-Diese Verordnung tritt mit 1. September 2002 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Burgenländische Betriebsordnung für den nichtlinienmäßigen Personenverkehr 1994, LGBl. Nr. 28/1994, außer Kraft.
+(1) Diese Verordnung tritt mit 1. September 2002 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Burgenländische Betriebsordnung für den nichtlinienmäßigen Personenverkehr 1994, LGBl. Nr. 28/1994, außer Kraft.
+(2) § 7 in der Fassung der Novelle LGBl. Nr. 25/2008 gilt nicht für vor dem 1. Juli 2008 zum Verkehr zugelassene Kraftfahrzeuge.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40003166","since":"2002-09-01"} -->
+<!-- {"label":"§ 26","id":"LBG40008348","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
 
 **§ 26**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
-Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlamentes und des Rates über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG, Abl. Nr. L 204 vom 21. Juli 1998, S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlamentes und des Rates vom 20. Juli 1998 zur Änderung der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften Abl. Nr. L 217 vom 5. August 1998, S. 18, kodifiziert, unterzogen (Notifikationsnummer 2001/481/A).
+(1) Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlamentes und des Rates über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG, Abl. Nr. L 204 vom 21. Juli 1998, S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlamentes und des Rates vom 20. Juli 1998 zur Änderung der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften Abl. Nr. L 217 vom 5. August 1998, S. 18, kodifiziert, unterzogen (Notifikationsnummer 2001/481/A).
+(2) § 3 Abs. 2, 3 und 4, § 4 Abs. 2, §§ 5, 7, 9, 18 Abs. 1, § 22 Abs. 1, § 23 Abs. 2, §§ 24 und 25 Abs. 2 in der Fassung der Novelle LGBl. Nr. 25/2008 wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, notifiziert (Notifikationsnummer 2007/561/A).
