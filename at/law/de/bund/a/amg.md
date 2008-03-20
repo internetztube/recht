@@ -1525,6 +1525,11 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 § 57a. (1) Der Zulassungsinhaber oder der Inhaber einer Registrierung einer Arzneispezialität und die Arzneimittel-Großhändler und Arzneimittel-Vollgroßhändler, die diese tatsächlich in Verkehr gebrachte Arzneispezialität vertreiben, haben im Rahmen ihrer jeweiligen Verantwortung eine angemessene und kontinuierliche Bereitstellung der Arzneispezialität für die Abgabe durch Apotheken oder für sonst zur Abgabe gemäß § 59 Berechtigte sicherzustellen, damit der Bedarf der Patienten im Inland gedeckt ist.
 (2) Der Bundesminister für Gesundheit und Frauen kann durch Verordnung nähere Bestimmungen hinsichtlich des Umfangs der in Abs. 1 genannten Verpflichtungen und der Maßnahmen bei deren Nichterfüllung erlassen, sofern dies erforderlich ist, um die Sicherstellung der Versorgung der Patienten im Inland zu gewährleisten.
 
+## § 57b
+<!-- {"label":"§ 57b","id":"NOR40096653","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
+
+§ 57b. Dieser Abschnitt gilt nicht für die Abgabe von menschlichen Zellen und Gewebe zur Verwendung beim Menschen, soweit sie unter das Gewebesicherheitsgesetz, BGBl. I Nr. 49/2008, fallen.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40071264","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
 
@@ -1585,7 +1590,7 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (3) Bei der Abgabe nach Abs. 1 Z 3 und 4 ist dem Verbraucher oder Anwender ein Begleitpapier zu übergeben, das den Text der Kennzeichnung (§§ 17 und 17a) und der Gebrauchsinformation (§§ 16 und 16a) enthalten muss.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40071267","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 62","id":"NOR40096654","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
 **VII. ABSCHNITT**
 **Betriebsvorschriften**
@@ -1593,8 +1598,9 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 § 62. (1) Soweit es geboten ist, um die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel und die Versorgung mit Arzneimitteln zu gewährleisten, hat der Bundesminister für Gesundheit und Frauen durch Verordnung Betriebsordnungen für Betriebe, die Arzneimittel herstellen, kontrollieren oder in Verkehr bringen, zu erlassen.
 (2) Nicht als Betriebe gemäß Abs. 1 gelten
 - 1. Apotheken, in denen Arzneimittel ausschließlich zur unmittelbaren Abgabe an den Verbraucher hergestellt werden,
-- 2. nuklearmedizinische Institute von Krankenanstalten, die radioaktive Arzneimittel ausschließlich zum Zweck der unmittelbaren Anwendung an Patienten dieser Krankenanstalt herstellen, und
-- 3. Sanitätseinrichtungen des Bundesheeres, in denen für die ärztliche Versorgung der Angehörigen des Bundesheeres Arzneimittel hergestellt werden.
+- 2. nuklearmedizinische Institute von Krankenanstalten, die radioaktive Arzneimittel ausschließlich zum Zweck der unmittelbaren Anwendung an Patienten dieser Krankenanstalt herstellen,
+- 3. Sanitätseinrichtungen des Bundesheeres, in denen für die ärztliche Versorgung der Angehörigen des Bundesheeres Arzneimittel hergestellt werden und
+- 4. Gewebebanken, soweit deren Tätigkeit gemäß § 1 Gewebesicherheitsgesetz ausschließlich in den Anwendungsbereich des Gewebesicherheitsgesetzes fällt.
 (3) Die Verordnung gemäß Abs. 1 hat insbesondere nähere Bestimmungen zu enthalten über
 - 1. Herstellen und Inverkehrbringen von Arzneimitteln,
 - 1a. Personalausstattung und -qualifikation,
@@ -1838,6 +1844,11 @@ aufgrund des gemeldeten Sachverhaltes zu enthalten und muss dem zum Zeitpunkt de
 (3) Der Leiter eines Blutdepots im Sinne des § 8f KAKuG sowie den jeweils dazu ergangenen Ausführungsbestimmungen oder, wo ein solches nicht besteht, der ärztliche Leiter ist verpflichtet, ernste Zwischenfälle, die bei der Lagerung oder Verteilung von Blut und Blutbestandteilen auftreten und die Qualität und Sicherheit beeinflussen können, sowie ernste unerwünschte Reaktionen, die bei oder nach der Transfusion auftreten und auf die Qualität und Sicherheit von Blut oder Blutbestandteilen zurückgeführt werden können, dem Bundesministerium für Gesundheit und Frauen oder einer vom Bundesministerium für Gesundheit und Frauen beauftragten Stelle unverzüglich zu melden.
 (4) Der Bundesminister für Gesundheit und Frauen kann, soweit dies im Hinblick auf die Einheitlichkeit und den Informationsgehalt der Meldungen erforderlich ist, mittels Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Meldungen gemäß Abs. 1 und 3 erlassen.
 (5) Betrifft eine Meldung gemäß Abs. 1 eine bestimmte Blutspendeeinrichtung, so hat der Bundesminister für Gesundheit und Frauen oder die von ihm beauftragte Stelle die betreffende Blutspendeeinrichtung darüber zu informieren.
+
+## § 75e
+<!-- {"label":"§ 75e","id":"NOR40096655","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
+
+§ 75e. Ausgenommen von den Meldeverpflichtungen der §§ 75a bis § 75c sind jene Fälle, in denen ein schwerwiegender unerwünschter Zwischenfall bzw. eine schwerwiegende unerwünschte Reaktion gemäß §§ 17 oder 32 Gewebesicherheitsgesetz gemeldet werden muss.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40068843","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
@@ -2197,7 +2208,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (3) Eine Verordnung gemäß Abs.1 oder Abs.2 gilt höchstens für sechs Monate.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40095737","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 95","id":"NOR40096657","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2217,6 +2228,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 - 1. die Verordnung betreffend anmeldepflichtige homöopathische Arzneispezialitäten, BGBl. Nr. 1011/1994,
 - 2. die Verordnung betreffend die Erleichterungen bei der Zulassung bestimmter Arzneispezialitäten, BGBl. Nr. 541/1989, zuletzt geändert durch BGBl. Nr. 727/1992.
 (8e) Die §§ 76b und 96 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+(8e) § 57b, § 62 Abs. 2 und § 75e in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2008 treten mit Inkrafttreten des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008 in Kraft. § 94c Abs. 7a und Abs. 8 erster Satz tritt mit 2. Jänner 2006 in Kraft.
 (9) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (10) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
 
