@@ -47,10 +47,10 @@ language_status: "official"
 (2) Eine medizinisch unterstützte Fortpflanzung darf nur in einer hiefür zugelassenen Krankenanstalt durchgeführt werden; die Methode nach § 1 Abs. 2 Z 1 darf jedoch auch in einer Ordinationsstätte eines Facharztes für Frauenheilkunde und Geburtshilfe angewendet werden, sofern dabei der Samen des Ehegatten oder Lebensgefährten verwendet wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12036052","since":"1992-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40096658","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
 § 5. (1) Der ärztliche Leiter einer Krankenanstalt und der Facharzt haben die Absicht, in der Krankenanstalt bzw. Ordinationsstätte Methoden nach § 1 Abs. 2 Z 1 mit dem Samen des Ehegatten oder Lebensgefährten anzuwenden, dem Landeshauptmann zu melden. Über die Meldung ist auf Antrag eine Bestätigung zu erteilen.
-(2) Der ärztliche Leiter einer Krankenanstalt, in der die Durchführung anderer medizinisch unterstützter Fortpflanzungen beabsichtigt ist, hat beim Landeshauptmann die Zulassung hiefür zu beantragen. Die Zulassung ist zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand der medizinischen Wissenschaft und Erfahrung entsprechende Durchführung der medizinisch unterstützten Fortpflanzungen gewährleistet ist. Weiters muß die Möglichkeit zu einer ausreichenden psychologischen Beratung und einer psychotherapeutischen Betreuung gegeben sein.
+(2) Der ärztliche Leiter einer Krankenanstalt, in der die Durchführung anderer medizinisch unterstützter Fortpflanzungen beabsichtigt ist, hat beim Landeshauptmann die Zulassung hiefür zu beantragen. Die Zulassung ist zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung und des Vorliegens der rechtlichen Befugnisse eine dem Stand der medizinischen Wissenschaft und Erfahrung entsprechende Durchführung der medizinisch unterstützten Fortpflanzungen gewährleistet ist. Weiters muß die Möglichkeit zu einer ausreichenden psychologischen Beratung und einer psychotherapeutischen Betreuung gegeben sein.
 (3) Der Landeshauptmann hat die Zulassung zu widerrufen, wenn deren Voraussetzungen nicht mehr gegeben sind. Er hat ferner die Zulassung zu widerrufen bzw. die Anwendung der Methode nach § 1 Abs. 2 Z 1 mit dem Samen des Ehegatten oder Lebensgefährten zu untersagen, wenn die Bestimmungen dieses Bundesgesetzes schwerwiegend oder trotz Ermahnung wiederholt verletzt worden sind.
 
 ## § 6
