@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202118","since":"2006-08-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40202174","since":"2008-03-20","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -123,7 +123,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40081031","since":"2006-08-08","amended_by":"BGBl. I Nr. 139/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40096662","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
 Aufgaben der Agentur
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -142,7 +142,8 @@ Aufgaben der Agentur
 - 12. Untersuchung und Begutachtung von Waren nach dem Qualitätsklassengesetz;
 - 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln, wissenschaftliche Beratung von potentiellen Antragstellern;
 - 14. Untersuchung und Bewertung von Medizinprodukten;
-- 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten.
+- 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
+- 16. Untersuchung und Begutachtung von menschlichen Zellen und Geweben nach dem Gewebesicherheitsgesetz.
 (3) Die Forschungs- und Informationstätigkeit der Agentur umfasst insbesondere folgende Aufgaben:
 - 1. die Beratung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, insbesondere Risikobewertung und Erstattung von Vorschlägen für das Risikomanagement im Sinne des 1. Hauptstückes;
 - 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung und ihrer gesundheitlichen Auswirkungen oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
@@ -159,7 +160,7 @@ Aufgaben der Agentur
 - 2. Vertretung der fachlichen Stellungnahmen im Rahmen der österreichischen Position in den Einrichtungen der Europäischen Union und in anderen internationalen Organisationen;
 - 3. fachliche Stellungnahmen zu innerstaatlichen Gesetzes- und Verordnungsentwürfen;
 - 4. Vertretung der fachlichen Stellungnahmen auf innerstaatlicher Ebene.
-(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§ 6 und 6a und gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs. 2 Z 13 dürfen Leistungen für Dritte nicht erbracht werden.
+(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§ 6 und 6a und gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs. 2 Z 13 dürfen – sofern es sich nicht um die wissenschaftliche Beratung von potentiellen Antragstellern handelt - Leistungen für Dritte nicht erbracht werden.
 (8) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in Abs. 1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Gesundheit und Frauen der Agentur durch Verordnung weitere Aufgaben übertragen.
 
 ## § 8a
@@ -332,7 +333,7 @@ Ausscheiden aus dem Dienstverhältnis
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40095652","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40096663","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
 Schlussbestimmungen
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -360,6 +361,7 @@ Schlussbestimmungen
 (21) § 6a Abs. 4 letzter Satz, § 6a Abs. 5 letzter Satz, § 6a Abs. 6, § 8 Abs. 2 Z 13 bis 15 und § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2005 treten mit 2. Jänner 2006 in Kraft.
 (22) § 6a Abs. 1, 4 und 8, § 8 Abs. 2 Z 4, 6 und 7, § 8 Abs. 3 Z 2, § 8a, § 12, § 13 Abs. 3a und § 20 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2006 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (23) Die Bestimmung des § 18 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
+(23) § 6a Abs. 1 Z 6, § 6a Abs. 4 und 6 und § 8 Abs. 2 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2008 treten mit Inkrafttreten des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40087604","since":"2007-05-24","amended_by":"BGBl. I Nr. 25/2007"} -->
