@@ -288,25 +288,25 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40080195","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40096664","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
-Führung von Krankengeschichten und sonstigen Vormerkungen
-§ 10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
-- 1. über die Aufnahme und die Entlassung der Pfleglinge Vormerke zu führen, sowie im Fall der Ablehnung der Aufnahme und bei der Aufnahme nach § 22 Abs. 1 letzter Satz die jeweils dafür maßgebenden Gründe zu dokumentieren;
+**Führung von Krankengeschichten und sonstigen Vormerkungen**
+§10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
+- 1. über die Aufnahme und die Entlassung der Pfleglinge Vormerke zu führen, sowie im Fall der Ablehnung der Aufnahme und bei der Aufnahme nach §22 Abs.1 letzter Satz die jeweils dafür maßgebenden Gründe zu dokumentieren;
 - 2. Krankengeschichten anzulegen, in denen
   - a) die Vorgeschichte der Erkrankung (Anamnese), der Zustand des Pfleglings zur Zeit der Aufnahme (status praesens), der Krankheitsverlauf (decursus morbi), die angeordneten Maßnahmen sowie die erbrachten ärztlichen Leistungen einschließlich Medikation (insbesondere hinsichtlich Name, Dosis und Darreichungsform) und Aufklärung des Pfleglings und
   - b) sonstige angeordnete sowie erbrachte wesentliche Leistungen, insbesondere der pflegerischen, einer allfälligen psychologischen bzw. psychotherapeutischen Betreuung sowie Leistungen der medizinisch-technischen Dienste, darzustellen sind;
 - 3. die Krankengeschichten mindestens 30 Jahre, allenfalls in Mikrofilmen in doppelter Ausfertigung oder auf anderen gleichwertigen Informationsträgern, deren Lesbarkeit für den Aufbewahrungszeitraum gesichert sein muss, aufzubewahren; für Röntgenbilder und andere Bestandteile von Krankengeschichten, deren Beweiskraft nicht 30 Jahre hindurch gegeben ist, sowie bei ambulanter Behandlung kann durch die Landesgesetzgebung eine kürzere Aufbewahrungsfrist, mindestens jedoch zehn Jahre vorgesehen werden;
-- 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiterbehandelnden Ärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
+- 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art.15a B-VG über die Organisation und Finanzierung des Gesundheitswesens bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiterbehandelnden Ärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
 - 5. den mit dem öffentlichen Gesundheitsdienst betrauten Behörden alle Mitteilungen zu erstatten, die zur Einhaltung zwischenstaatlicher Verpflichtungen und zur Überwachung der Einhaltung bestehender Vorschriften erforderlich sind.
-- 6. über Entnahmen nach § 62a Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z 3 zu verwahren;
-- 7. bei der Führung der Krankengeschichte Patientenverfügungen (§ 2 Abs. 1 Patientenverfügungsgesetz, BGBl. I Nr. 55/2006) des Pfleglings zu dokumentieren;
-- 8. im Rahmen der Krankengeschichte allfällige Widersprüche gemäß § 44 und § 62a Abs. 1 zu dokumentieren.
-(2) Die Abgabe wissenschaftlich begründeter Gutachten wird durch die Bestimmungen des Abs 1 nicht berührt.
+- 6. über Entnahmen nach §62a und §4 Abs.5 Gewebesicherheitsgesetz, BGBl.I Nr.49/2008, Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z3 zu verwahren;
+- 7. bei der Führung der Krankengeschichte Patientenverfügungen (§2 Abs.1 Patientenverfügungsgesetz, BGBl.I Nr.55/2006) des Pfleglings zu dokumentieren;
+- 8. im Rahmen der Krankengeschichte allfällige Widersprüche gemäß §44 und §62a Abs.1 zu dokumentieren.
+(2) Die Abgabe wissenschaftlich begründeter Gutachten wird durch die Bestimmungen des Abs.1 nicht berührt.
 (3) Die Führung der Krankengeschichte obliegt hinsichtlich der Aufzeichnungen
-- 1. gemäß Abs. 1 Z 2 lit. a dem für die ärztliche Behandlung verantwortlichen Arzt und
-- 2. gemäß Abs. 1 Z 2 lit. b der jeweils für die erbrachten sonstigen Leistungen verantwortlichen Person.
-(4) Aufzeichnungen, die Geheimnisse betreffen, die Angehörigen des klinisch psychologischen, gesundheitspsychologischen und psychotherapeutischen Berufes und ihren Hilfspersonen in Ausübung ihres Berufes anvertraut oder bekannt geworden sind, dürfen im Rahmen der Krankengeschichte oder der sonstigen Vormerke im Sinne des Abs. 1 Z 1 nicht geführt werden.
+- 1. gemäß Abs.1 Z2 lit.a dem für die ärztliche Behandlung verantwortlichen Arzt und
+- 2. gemäß Abs.1 Z2 lit.b der jeweils für die erbrachten sonstigen Leistungen verantwortlichen Person.
+(4) Aufzeichnungen, die Geheimnisse betreffen, die Angehörigen des klinisch psychologischen, gesundheitspsychologischen und psychotherapeutischen Berufes und ihren Hilfspersonen in Ausübung ihres Berufes anvertraut oder bekannt geworden sind, dürfen im Rahmen der Krankengeschichte oder der sonstigen Vormerke im Sinne des Abs.1 Z1 nicht geführt werden.
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Weitergaben von personenbezogenen Daten durch Rechtsträger, denen die Speicherung, Verarbeitung und Aufbewahrung übertragen wurde, sind nur an Ärzte oder Krankenanstalten zulässig, in deren Behandlung der Betroffene steht.
 
 ## § 10a
@@ -1057,15 +1057,15 @@ für jedes der so bestellten Mitglieder der Bundesgesundheitskommission kann ein
 (2) Der Versuch ist strafbar.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40093978","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 62a","id":"NOR40096665","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
-Hauptstück F
-Entnahme von Organen oder Organteilen Verstorbener
-zum Zwecke der Transplantation
+**Hauptstück F**
+**Entnahme von Organen oder Organteilen Verstorbener zum Zwecke der Transplantation**
 § 62a. (1) Es ist zulässig, Verstorbenen einzelne Organe oder Organteile zu entnehmen, um durch deren Transplantation das Leben eines anderen Menschen zu retten oder dessen Gesundheit wiederherzustellen. Die Entnahme ist unzulässig, wenn den Ärzten eine Erklärung vorliegt, mit der der Verstorbene oder, vor dessen Tod, sein gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat. Eine Erklärung liegt auch vor, wenn sie in dem bei der Gesundheit Österreich GesmbH, Geschäftsbereich ÖBIG, geführten Widerspruchsregister eingetragen ist. Die Entnahme darf nicht zu einer die Pietät verletzenden Verunstaltung der Leiche führen.
 (2) Die Entnahme darf erst durchgeführt werden, wenn ein zur selbständigen Berufsausübung berechtigter Arzt den eingetretenen Tod festgestellt hat. Dieser Arzt darf weder die Entnahme noch die Transplantation durchführen. Er darf an diesen Eingriffen auch sonst nicht beteiligt oder durch sie betroffen sein.
 (3) Die Entnahme darf nur in Krankenanstalten vorgenommen werden, die die Voraussetzungen des § 16 Abs. 1 lit. a und c bis g erfüllen.
 (4) Organe oder Organteile Verstorbener dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
+(5) Die Entnahme von Organen und Organteilen Verstorbener zum Zwecke der Transplantation hat Vorrang vor der Entnahme von Zellen und Gewebe zur Anwendung beim Menschen. Der Bedarf an Organen und Organteilen Verstorbener zum Zwecke der Transplantation darf nicht durch eine Entnahme von Zellen und Gewebe zur Anwendung beim Menschen beeinträchtigt werden.
 
 ## § 62b
 <!-- {"label":"§ 62b","id":"NOR40010412","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
@@ -1073,9 +1073,10 @@ zum Zwecke der Transplantation
 § 62b. Angaben über die Person von Spender bzw. Empfänger sind vom Auskunftsrecht gemäß § 26 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, ausgenommen.
 
 ## § 62c
-<!-- {"label":"§ 62c","id":"NOR40010413","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 62c","id":"NOR40096666","since":"2008-03-20"} -->
 
-§ 62c. Wer dem § 62a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 2180 Euro zu bestrafen.
+§ 62c. (1) Wer dem § 62a zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36.340 Euro zu bestrafen.
+(2) Der Versuch ist strafbar.
 
 ## § 62d
 <!-- {"label":"§ 62d","id":"NOR40093980","since":"2008-01-01"} -->
@@ -1130,17 +1131,18 @@ zum Zwecke der Transplantation
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40080203","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 65","id":"NOR40096667","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
 
-§ 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
-(2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
+§65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
+(2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art.15 Abs.6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
 (3) In den zur Ausführung dieses Bundesgesetzes zu erlassenden Landesgesetzen ist festzustellen, daß die sonstigen auf dem Gebiete des Krankenanstaltenwesens in Geltung stehenden Landesgesetze aufgehoben werden.
-(4) Die Landesgesetzgebung hat Ausführungsbestimmungen zu § 2 Abs. 2 lit. d innerhalb eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
-(4a) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 8f binnen sechs Monaten zu erlassen. Dabei ist sicherzustellen, dass bestehende Blutdepots die Anforderungen bis spätestens 8. November 2005 erfüllen.
-(4b) § 3 Abs. 2 lit. a und Abs. 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 tritt mit 1. Jänner 2006 in Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 3 Abs. 2 lit. a und Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 binnen sechs Monaten zu erlassen.
-(4c) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2a Abs. 3, § 3b, § 6 Abs. 1 lit. e, § 8 Abs. 4 und 4a, § 10 Abs. 1 Z 7, § 11a Abs. 3, § 19 Abs. 1 und § 38a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2006 innerhalb von sechs Monaten zu erlassen.
-(5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel 15 Abs. 8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
-(6) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
+(4) Die Landesgesetzgebung hat Ausführungsbestimmungen zu §2 Abs.2 lit.d innerhalb eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
+(4a) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu §8f binnen sechs Monaten zu erlassen. Dabei ist sicherzustellen, dass bestehende Blutdepots die Anforderungen bis spätestens 8.November 2005 erfüllen.
+(4b) §3 Abs.2 lit.a und Abs.5 bis 7 in der Fassung des Bundesgesetzes BGBl.I Nr.155/2005 tritt mit 1.Jänner 2006 in Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen zu §3 Abs.2 lit.a und Abs.6 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.155/2005 binnen sechs Monaten zu erlassen.
+(4c) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu §2a Abs.3, §3b, §6 Abs.1 lit.e, §8 Abs.4 und 4a, §10 Abs.1 Z7, §11a Abs.3, §19 Abs.1 und §38a Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.122/2006 innerhalb von sechs Monaten zu erlassen.
+(4d) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu §10 Abs.1 Z6 in der Fassung des Bundesgesetzes BGBl.I Nr.49/2008 innerhalb von sechs Monaten zu erlassen.
+(5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel15 Abs.8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
+(6) Die Wahrnehmung der Rechte des Bundes gemäß Art.15 Abs.8 B-VG hinsichtlich §27a in der Fassung des Bundesgesetzes BGBl.I Nr.156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12130433","since":"1957-01-08"} -->
