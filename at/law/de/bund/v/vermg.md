@@ -185,12 +185,10 @@ Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bund
 (3) Die Vereinigung ist vom Grundbuchsgericht auf Grund der Beurkundung vorzunehmen, wenn die im Abs. 1 Z. 2 angeführte Voraussetzung vorliegt. Bei Beurteilung dieser Frage haben Dienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39), außer Betracht zu bleiben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40050136","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40086700","since":"2008-04-01","amended_by":"BGBl. I Nr. 8/2007"} -->
 
-§ 13. (1) Ergibt sich, daß die Neuanlegung des Grenzkatasters oder eine in diesem enthaltene Einverleibung oder Anmerkung mit ihrer Grundlage nicht im Einklang steht oder fehlerhaft ist, so ist von Amts wegen oder auf Antrag des Eigentümers die Berichtigung mit Bescheid zu verfügen.
-(2) Die Einleitung eines Verfahrens nach Abs. 1 ist im Grenzkataster anzumerken. Die Anmerkung hat zur Folge, daß für die betroffenen Grundstücke die Angaben des Grenzkatasters nicht als verbindlicher Nachweis nach § 8 Z. 1 anzusehen sind und der Schutz des guten Glaubens nach § 49 ausgeschlossen ist.
-(3) Nach Eintritt der Rechtskraft des Bescheides nach Abs. 1 ist die Berichtigung vorzunehmen und die Anmerkung zu löschen.
-(4) Ändert sich das Festpunktfeld durch Anpassung an einen übergeordneten Bezugsrahmen oder ergibt sich im Zuge der Arbeiten gemäß § 1 Z 1 eine Änderung in den Unterlagen für die Festpunkte, so ist dies keine Berichtigung im Sinne des Abs. 1. Die Koordinaten der Grenzpunkte sowie die Geocodierungen der Adressen werden in diesem Fall von Amts wegen mit Verordnung des Bundesamts für Eich- und Vermessungswesen geändert.
+§ 13. (Anm.: Abs. 1 bis 3 aufgehoben durch VfGH, BGBl. I Nr. 8/2007)
+(4) Ändert sich das Festpunktfeld durch Anpassung an einen übergeordneten Bezugsrahmen oder ergibt sich im Zuge der Arbeiten gemäß § 1 Z. 1 eine Änderung in den Unterlagen für die Festpunkte, so ist dies keine Berichtigung im Sinne des Abs. 1. Die Koordinaten der Grenzpunkte sowie die Geocodierungen der Adressen werden in diesem Fall von Amts wegen mit Verordnung des Bundesamts für Eich- und Vermessungswesen geändert.
 (5) Die Verordnung nach Abs. 4 ist im „Amtsblatt für das Vermessungswesen” kundzumachen.
 Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
