@@ -47,10 +47,21 @@ language_status: "official"
 (2) Der Richtwert ist bis spätestens 28. Februar 1994 für jedes Bundesland festzusetzen und wird mit 1. März 1994 wirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40079577","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40096853","since":"2008-04-01","amended_by":"BGBl. I Nr. 50/2008"} -->
 
 **Wertsicherung der Richtwerte**
-§ 5. Die Richtwerte vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index im Jahresabstand gegenüber dem Zeitpunkt des In-Kraft-Tretens dieser Bestimmung ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertveränderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
+§ 5. (1) Für den Zeitraum vom 1. April 2008 bis zum 31. März 2009 gelten folgende Richtwerte:
+- 1. für das Bundesland Burgenland 4,31 Euro
+- 2. für das Bundesland Kärnten 5,53 Euro
+- 3. für das Bundesland Niederösterreich 4,85 Euro
+- 4. für das Bundesland Oberösterreich 5,12 Euro
+- 5. für das Bundesland Salzburg 6,53 Euro
+- 6. für das Bundesland Steiermark 6,52 Euro
+- 7. für das Bundesland Tirol 5,77 Euro
+- 8. für das Bundesland Vorarlberg 7,26 Euro
+- 9. für das Bundesland Wien 4,73 Euro.
+Eine gesonderte Kundmachung dieser Richtwerte durch die Bundesministerin für Justiz findet nicht statt.
+(2) Ab dem 1. April 2009 vermindern oder erhöhen sich die in Abs. 1 angeführten Richtwerte jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Jahresdurchschnittswerts des Verbraucherpreisindex 2000 des jeweiligen Vorjahrs gegenüber dem Indexwert 114,6 (Durchschnittswert des Jahres 2007) ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten jeweils ab dem 1. April des betreffenden Jahres. Die Bundesministerin für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertänderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40079578","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -59,6 +70,14 @@ language_status: "official"
 Inkrafttreten, Vollzugsklausel
 (1) Der I. Abschnitt tritt mit 1. Dezember 1993 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 2 § 2
+<!-- {"label":"Art. 2 § 2","id":"NOR40096855","since":"2008-04-01"} -->
+
+**Artikel 2**
+**Inkrafttreten, Übergangsbestimmung, Vollziehung**
+**(Anm.: aus BGBl. I Nr. 50/2008, zu § 5, BGBl. Nr. 800/1993)**
+§ 2. § 5 des Richtwertgesetzes in der Fassung dieses Bundesgesetzes gilt für die Höhe der Richtwerte ab dem 1. April 2008; für die Richtwerthöhe vor diesem Zeitpunkt gilt diese Bestimmung in ihrer früheren Fassung.
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40048045","since":"2005-01-01"} -->
