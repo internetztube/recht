@@ -225,11 +225,11 @@ Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung 
 (3) Die Nachsaison beginnt am 16. Oktober und endet am 31. Dezember.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40001710","since":"2002-01-01","amended_by":"LGBl. Nr. 72/2001"} -->
+<!-- {"label":"§ 24","id":"LBG40008332","since":"2008-04-01","amended_by":"LGBl. Nr. 23/2008"} -->
 
 **§ 24**
 **Kurtaxe**
-(1) An Kurtaxe ist für jeden Tag 1,09 Euro zu entrichten.
+(1) An Kurtaxe ist für jeden Tag 1,60 Euro zu entrichten.
 (2) Bei Vorliegen der Voraussetzungen gemäß §§ 23 und 24 lit. a bis c des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 ist eine Befreiung bzw. eine Ermäßigung der Kurtaxe im festgelegten Ausmaß vorzunehmen.
 (3) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigen Aufenthalt der Ankunfts- und Abreisetag zusammen als ein Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu drei Monaten berechnet werden.
 
@@ -286,9 +286,10 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12005479","since":"1995-11-01"} -->
+<!-- {"label":"§ 30","id":"LBG40008333","since":"2008-04-01","amended_by":"LGBl. Nr. 23/2008"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
 (1) Diese Verordnung tritt mit 1. November 1995 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 31. März 1965, mit der eine Kurordnung für den Kurort Sauerbrunn erlassen wurde, LGBl. Nr. 19, in der Fassung der Verordnungen LGBl. Nr. 16/1975, 69/1986 und 33/1988 außer Kraft.
+(3) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 23/2008 tritt mit dem auf die Kundmachung folgenden Ersten des nächsten Monats in Kraft.
