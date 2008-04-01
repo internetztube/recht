@@ -25,16 +25,15 @@ Palmkätzchen (Salix), die Enden blütentragender Zweige traditionell genutzter 
 Schneeglöckchen (Galanthus nivalis).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40001608","since":"2001-09-27"} -->
+<!-- {"label":"§ 2","id":"LBG40008334","since":"2008-04-01","amended_by":"LGBl. Nr. 24/2008"} -->
 
-§ 2
-Besonderer Schutz von Nestern und Standorten
-(1) Jede Beeinträchtigung von Nist-, Fortpflanzungs-, Rast- und Winterquartieren folgender Tiere ist verboten:
+**§ 2**
+**Besonderer Schutz von Nestern und Standorten**
+(1) Die nachfolgend aufgelisteten Tierarten sind durch die Verbote des Abs. 2 zusätzlich zu den Bestimmungen des § 16 Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, geschützt:
 Bienenfresser (Merops apiaster)
 Blauracke (Coracias garrulus)
 Dohle (Corvus monedula)
 Eisvogel (Alcedo atthis)
-Europäischer Biber (Castor fiber)
 Fledermäuse (Chiroptera), alle Arten
 Flussseeschwalbe (Sterna hirundo)
 Uferschwalbe (Riparia riparia)
@@ -42,9 +41,9 @@ Weißrückenspecht (Dendrocopos leucotos)
 Weißstorch (Ciconia ciconia)
 Wiedehopf (Upupa epops)
 Ziesel (Spermophilus citellus).
-(2) Insbesondere ist es verboten,
-- 1. Felsen, Steilwände oder Gehölze, die als Quartiere für die unter § 2 Abs. 1 angeführten Tiere dienen, zu entfernen oder während der Fortpflanzungszeit zu erklettern;
-- 2. die Brutplätze der in Abs. 1 genannten Vogelarten in der Zeit zwischen 1. Feber und 31. August ohne Einvernehmen mit der Naturschutzbehörde in einer Entfernung von weniger als 50 m zu beobachten, zu fotografieren oder zu filmen;
+(2) Zum besonderen Schutz der in Abs. 1 angeführten Arten ist es insbesondere verboten:
+- 1. Felsen, Steilwände oder Gehölze, die als Quartiere für die unter § 2 Abs. 1 angeführten Tiere dienen, zu entfernen oder während der Fortpflanzungszeit zu erklettern,
+- 2. die Brutplätze der in Abs. 1 genannten Vogelarten in der Zeit zwischen 1. Feber und 31. August ohne Einvernehmen mit der Naturschutzbehörde in einer Entfernung von weniger als 50 m zu beobachten, zu fotografieren oder zu filmen,
 - 3. Höhlen, Stollen, nicht genutzte Erdkeller oder sonstige Winterquartiere von Fledermäusen in der Zeit vom 1. Oktober bis 31. März unbefugt aufzusuchen sowie
 - 4. Gebiete, in denen sich Kolonien des Ziesels befinden, durch Tätigkeiten, die geeignet sind, Tiere zu beunruhigen, zu vertreiben oder zu töten oder durch die Errichtung zerschneidend wirkender Strukturen zu beeinträchtigen.
 
@@ -72,8 +71,24 @@ Die Anwendung von Schädlingsbekämpfungs-, Fang- oder Sammelmethoden, die geeig
 (2) Unbeschadet der Bestimmung des § 18 Abs. 1 NG 1990 sind im Bereich von Wohn- oder Betriebsgebäuden dem Erfolg angepasste Maßnahmen zur Abwehr von Tieren erlaubt, soferne deren Anwesenheit für die Benützer unzumutbar ist. Unzumutbar ist die Anwesenheit von Tieren insbesondere, wenn diese geeignet ist, die Wohn- oder Nutzungsqualität zu beeinträchtigen oder Schäden an Sachwerten zu erwarten sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40001612","since":"2001-09-27"} -->
+<!-- {"label":"§ 6","id":"LBG40008335","since":"2008-04-01","amended_by":"LGBl. Nr. 24/2008"} -->
 
-§ 6
-Die land- und forstwirtschaftliche Nutzung
-Die land- und forstwirtschaftliche Nutzung ist nach Maßgabe des § 19 NG 1990 erlaubt. Die rechtmäßige Ausübung der Jagd und Fischerei wird durch die Bestimmungen dieser Verordnung nicht berührt.
+**§ 6**
+**Die land- und forstwirtschaftliche Nutzung**
+Die land- und forstwirtschaftliche Nutzung ist nach Maßgabe des § 19 NG 1990 erlaubt.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40008336","since":"2008-04-01","amended_by":"LGBl. Nr. 24/2008"} -->
+
+**§ 7**
+**Umsetzungshinweise**
+Durch diese Verordnung werden folgende Richtlinien der europäischen Gemeinschaften umgesetzt:
+- 1. Richtlinie 79/409/EWG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 103 vom 25. 04. 1979 S. 1, zuletzt geändert durch die Richtlinie 2006/105/EG zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im Bereich der Umwelt anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 368 und
+- 2. Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22. 07. 1992 S. 7, zuletzt geändert durch die Richtlinie 2006/105/EG zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im Bereich der Umwelt anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 368.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG40008337","since":"2008-04-01","amended_by":"LGBl. Nr. 24/2008"} -->
+
+**§ 8**
+**In-Kraft-Treten**
+Die Neufassung des § 2 Abs. 1 und 2, die Änderung des § 6 sowie die Anfügung der §§ 7 und 8 durch die Novelle LGBl. Nr. 24/2008 treten mit dem der Verlautbarung folgenden Monatsersten in Kraft.
