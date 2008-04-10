@@ -188,7 +188,7 @@ vereinbarter vorzeitiger Übernahme des Gebäudes oder der Wohnung.
 begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt – eine Verwaltungsübertretung und ist im Fall der Z 1 mit einer Geldstrafe bis zu 14 000 Euro, in den Fällen der Z 2 und 3 mit einer solchen bis zu 28 000 Euro zu bestrafen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40021387","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40097201","since":"2008-04-10","amended_by":"BGBl. I Nr. 56/2008"} -->
 
 **Inkrafttreten, Verweisungen und Vollziehungsklausel**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft. Es ist auf nach seinem Inkrafttreten geschlossene Bauträgerverträge über Bauvorhaben anzuwenden, bei denen der Baubeginn nach dem 30. November 1996 der Baubehörde angezeigt worden ist.
@@ -196,3 +196,4 @@ begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Hand
 (3) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 17 der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 (4) Die §§ 1, 14, 17 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (5) § 1 in der in Abs. 4 genannten Fassung ist auf Bauträgerverträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 17 in der in Abs. 4 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
+(6) Die §§ 1, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14 und 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2008 treten mit 1. Juli 2008 in Kraft. Sie sind auf Bauträgerverträge anzuwenden, die nach dem 30. Juni 2008 abgeschlossen werden.
