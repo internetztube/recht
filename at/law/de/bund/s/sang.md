@@ -32,6 +32,17 @@ language_status: "official"
 § 2. (1) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40097366","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Umsetzung von Gemeinschaftsrecht**
+§ 2a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+in österreichisches Recht umgesetzt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40027444","since":"2002-07-01"} -->
 
@@ -93,11 +104,11 @@ alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 einschließlich diagnostischer und therapeutischer Verrichtungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40027450","since":"2002-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40097367","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Rettungssanitäter**
 § 9. (1) Der Tätigkeitsbereich des Rettungssanitäters umfasst:
-- 1. die selbständige und eigenverantwortliche Versorgung und Betreuung kranker, verletzter und sonstiger hilfsbedürftiger Personen, die medizinisch indizierter Betreuung bedürfen, vor und während des Transports, einschließlich der fachgerechten Aufrechterhaltung und Beendigung liegender Infusionen nach ärztlicher Anordnung,
+- 1. die selbständige und eigenverantwortliche Versorgung und Betreuung kranker, verletzter und sonstiger hilfsbedürftiger Personen, die medizinisch indizierter Betreuung bedürfen, vor und während des Transports, einschließlich der fachgerechten Aufrechterhaltung und Beendigung liegender Infusionen nach ärztlicher Anordnung sowie der Blutentnahme aus der Kapillare zur Notfalldiagnostik,
 - 2. die Übernahme sowie die Übergabe des Patienten oder der betreuten Person im Zusammenhang mit einem Transport,
 - 3. Hilfestellung bei auftretenden Akutsituationen einschließlich der Verabreichung von Sauerstoff,
 - 4. eine qualifizierte Durchführung von lebensrettenden Sofortmaßnahmen sowie
@@ -363,6 +374,23 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 - 2. eine Rezertifizierung (§ 51 Abs. 1) erfolgreich bestanden wurde und
 - 3. die arbeitsplatzbezogene gesundheitliche Eignung wieder gegeben ist.
 (3) Die Berechtigung zur Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters erlischt, wenn das Gesamtausmaß der nachzuholenden Fortbildungsstunden gemäß Abs. 1 Z 1 die Dauer von 100 Stunden übersteigt.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40097371","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Nationale Großereignisse**
+§ 26a. (1) Nationale Großereignisse im Sinne dieses Bundesgesetzes sind bundesländerübergreifende Großveranstaltungen mit einer Vielzahl an in- und ausländischen Teilnehmern und Zuschauern.
+(2) Wenn die Versorgung eines nationalen Großereignisses mit österreichweit zur Verfügung stehenden Kapazitäten an zur Berufs- bzw. Tätigkeitsausübung berechtigten Sanitätern nicht ausreichend gewährleistet ist, kann der Bundesminister für Gesundheit, Familie und Jugend Personen, die
+- 1. eine Ausbildung in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erfolgreich absolviert haben, die nicht wesentliche Unterschiede zur österreichischen Ausbildung aufweist, und
+- 2. in diesem Staat zur Ausübung von Tätigkeiten als Sanitäter berechtigt sind,
+für die Dauer dieses Großereignisses zeitlich begrenzt durch Verordnung berechtigen, Tätigkeiten als Rettungssanitäter oder Notfallsanitäter gemäß § 14 Abs. 1 Z 1 ehrenamtlich in einer Einrichtung gemäß § 23 auszuüben, sofern die Voraussetzungen gemäß § 16 Abs. 1 Z 1 bis 3 erfüllt sind.
+(3) Personen gemäß Abs. 2 sind bei Ausübung von Tätigkeiten als Sanitäter an die österreichische Rechtsordnung gebunden. Sie sind berechtigt, Name und Zeichen der entsendenden Einrichtung zu führen.
+(4) Die Einrichtung gemäß § 23 hat eine Liste der Personen gemäß Abs. 2 unter Anschluss von Kopien des Nachweises der Tätigkeitsberechtigung zu führen. Dem Bundesminister für Gesundheit, Familie und Jugend und dem Landeshauptmann ist auf Verlangen Einsicht in die Liste zu gewähren. Die Liste ist durch die Einrichtung gemäß § 23 nach Ablauf der zeitlich begrenzten Berechtigung gemäß Abs. 2 mindestens zehn Jahre aufzubewahren.
+(5) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung zu bestimmen:
+- 1. das nationale Großereignis,
+- 2. die Voraussetzungen für Personen gemäß Abs. 2,
+- 3. die Dauer der Berechtigung und
+- 4. die Einrichtung gemäß § 23, in der Personen gemäß Abs. 2 tätig werden dürfen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40078487","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
@@ -798,13 +826,14 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 § 63. Von Einrichtungen gemäß § 23 Abs. 1 an Sanitäter im Sinne dieses Bundesgesetzes ausgestellte Ausweise gelten als Berufs- bzw. Tätigkeitsausweis im Sinne des § 24 bis zum Ablauf des 31. Dezember 2010.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40027505","since":"2002-07-01"} -->
+<!-- {"label":"§ 64","id":"NOR40097372","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **5. Hauptstück**
 **In-Kraft-Treten und Vollziehung**
 **In-Kraft-Treten**
 § 64. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft.
+(3) Mit 20. Oktober 2007 treten §§ 18, 19 und 20 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40027506","since":"2002-07-01"} -->
