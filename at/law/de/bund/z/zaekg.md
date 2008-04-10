@@ -369,24 +369,32 @@ der Österreichischen Zahnärztekammer an.
 (4) Nähere Bestimmungen über die Beschlussfassung im Bundesvorstand sind in der Satzung festzulegen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40071859","since":"2006-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40097452","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Präsident/Präsidentin
+**Präsident/Präsidentin**
 § 27. (1) Der/Die Präsident/Präsidentin vertritt die Österreichische Zahnärztekammer nach außen. Ihm/Ihr obliegt die Vorbereitung und Durchführung der Beschlüsse der Organe der Österreichischen Zahnärztekammer.
 (2) Der/Die Präsident/Präsidentin leitet die Geschäfte und fertigt die Geschäftsstücke.
 (3) Der/Die Präsident/Präsidentin wird im Falle seiner/ihrer Verhinderung von den Vizepräsidenten/Vizepräsidentinnen in der Reihenfolge ihrer Wahl vertreten. Im Fall der Verhinderung des/der Präsidenten/Präsidentin und aller Vizepräsidenten/Vizepräsidentinnen geht die Vertretung des/der Präsidenten/Präsidentin auf den/die an Lebensjahren ältesten/älteste Präsidenten/Präsidentin einer Landeszahnärztekammer über.
-(4) Entzieht der Bundesausschuss dem/der Präsidenten/Präsidentin das Vertrauen, so haben die Vizepräsidenten/Vizepräsidentinnen in der Reihenfolge ihrer Wahl die Geschäfte weiterzuführen. Der/Die geschäftsführende Vizepräsident/Vizepräsidentin ist verpflichtet, entsprechend dem Beschluss des Bundesausschusses die Neuwahl des/der Präsidenten/Präsidentin sofort durchzuführen oder binnen vier Wochen den Bundesausschuss zur Neuwahl des/der Präsidenten/Präsidentin einzuberufen. Wird auch allen Vizepräsidenten/Vizepräsidentinnen das Vertrauen entzogen, so tritt an die Stelle der Vizepräsidenten/Vizepräsidentinnen der/die an Lebensjahren älteste Präsident/Präsidentin einer Landeszahnärztekammer. Die näheren Bestimmungen über den Vertrauensentzug und über die Nachbesetzungen durch Neuwahl sind in der Satzung zu regeln.
+(4) Wenn
+- 1. der Bundesausschuss dem/der Präsidenten/Präsidentin das Vertrauen entzogen hat,
+- 2. der/die Präsident/Präsidentin dauernd verhindert ist oder
+- 3. der/die Präsident/Präsidentin nicht mehr Mitglied des Bundesausschusses ist,
+so haben die Vizepräsidenten/Vizepräsidentinnen in der Reihenfolge ihrer Wahl die Geschäfte weiterzuführen. Der/Die geschäftsführende Vizepräsident/Vizepräsidentin ist verpflichtet, entsprechend dem Beschluss des Bundesausschusses die Neuwahl des/der Präsidenten/Präsidentin sofort durchzuführen oder binnen vier Wochen den Bundesausschuss zur Neuwahl des/der Präsidenten/Präsidentin einzuberufen. Wird auch allen Vizepräsidenten/Vizepräsidentinnen das Vertrauen entzogen, so tritt an die Stelle der Vizepräsidenten/Vizepräsidentinnen der/die an Lebensjahren älteste Präsident/Präsidentin einer Landeszahnärztekammer. Die näheren Bestimmungen über den Vertrauensentzug und über die Nachbesetzungen durch Neuwahl sind in der Satzung zu regeln.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40071860","since":"2006-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40097453","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Finanzreferent/Finanzreferentin
+**Finanzreferent/Finanzreferentin**
 § 28. (1) Der/Die Finanzreferent/Finanzreferentin hat die wirtschaftlichen Belange der Österreichischen Zahnärztekammer unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Erfüllung der gesetzlichen Aufgaben wahrzunehmen.
 (2) Zu seinen/ihren Aufgaben zählen insbesondere
 - 1. die Erstellung des Jahresvoranschlags und des Rechnungsabschlusses sowie
 - 2. die Erstattung von Vorschlägen für die Festsetzung der Höhe der Kammerbeiträge und sonstiger Gebühren.
 (3) Jede Ausfertigung von Geschäftsstücken der Österreichischen Zahnärztekammer, die eine finanzielle Angelegenheit betreffen, ist vom/von der Finanzreferenten/Finanzreferentin unter Beisetzung der Funktionsbezeichnung „Finanzreferent“/„Finanzreferentin“ mitzuzeichnen.
-(4) Bei dauernder Verhinderung des/der Finanzreferenten/Finanzreferentin oder für den Fall der Entziehung des Vertrauens durch den Bundesausschuss hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/eine neuen/neue Finanzreferenten/Finanzreferentin für die verbleibende Funktionsperiode zu wählen. Bis zur Neuwahl sind dessen Aufgaben durch den/die Präsidenten/Präsidentin wahrzunehmen. Die näheren Bestimmungen über den Vertrauensentzug und über die Nachbesetzung durch Neuwahl sind in der Satzung zu regeln.
+(4) Wenn
+- 1. der Bundesausschuss dem/der Finanzreferenten/Finanzreferentin das Vertrauen entzogen hat,
+- 2. der/die Finanzreferent/Finanzreferentin dauernd verhindert ist oder
+- 3. der/die Finanzreferent/Finanzreferentin nicht mehr Mitglied des Bundesausschusses ist,
+so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/eine neuen/neue Finanzreferenten/Finanzreferentin für die verbleibende Funktionsperiode zu wählen. Bis zur Neuwahl sind dessen Aufgaben durch den/die Präsidenten/Präsidentin wahrzunehmen. Die näheren Bestimmungen über den Vertrauensentzug und über die Nachbesetzung durch Neuwahl sind in der Satzung zu regeln.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40071861","since":"2006-01-01"} -->
@@ -519,25 +527,25 @@ Finanzreferent/Finanzreferentin
 - 8. allenfalls erforderliche Nachwahlen und Nachbesetzungen, durch Verordnung festzulegen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40078168","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 39","id":"NOR40097454","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Landesausschuss
+**Landesausschuss**
 § 39. (1) Der Landesausschuss besteht aus den in dem betreffenden Bundesland gemäß § 37 gewählten Delegierten.
 (2) Die Sitzungen des Landesausschusses werden vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer einberufen und geleitet.
 (3) Der Landesausschuss ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist.
 (4) Für Beschlüsse des Landesausschusses ist die einfache Mehrheit der abgegebenen gültigen Stimmen erforderlich, soweit nicht andere Bestimmungen nach diesem Bundesgesetz oder die Satzung andere Stimmenmehrheiten erfordern. Bei Stimmengleichheit entscheidet die Stimme des/der Präsidenten/Präsidentin der Landeszahnärztekammer.
 (5) Der Zweidrittelmehrheit der abgegebenen gültigen Stimmen bedarf
-- 1. der Beschluss, mit dem dem/der Präsidenten/Präsidentin, dem/der Vizepräsidenten/Vizepräsidentin oder dem/der Finanzreferenten/Finanzreferentin das Vertrauen entzogen wird, sowie
+- 1. der Beschluss, mit dem dem/der Präsidenten/Präsidentin, dem/der Vizepräsidenten/Vizepräsidentin, dem/der Landesfinanzreferenten/Landesfinanzreferentin oder den Referenten/Referentinnen gemäß § 46 Abs. 1 Z 1 das Vertrauen entzogen wird, sowie
 - 2. der Beschluss über die Auflösung von Verträgen zur Regelung der Beziehungen der Angehörigen des zahnärztlichen Berufs zu den Trägern der Sozialversicherung (Verbänden), der Fürsorge und der Krankenfürsorge für das jeweilige Bundesland.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40071872","since":"2006-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40097455","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Aufgaben des Landesausschusses
+**Aufgaben des Landesausschusses**
 § 40. (1) Dem Landesausschuss obliegt
 - 1. die Durchführung aller der Landeszahnärztekammer übertragenen Aufgaben gemäß § 35, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind,
 - 2. die Wahl der Rechnungsprüfer/Rechnungsprüferinnen der Landeszahnärztekammer,
-- 3. die Entscheidung über die Entziehung des Vertrauens des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin oder des/der Landesfinanzreferenten/Landesfinanzreferentin der Landeszahnärztekammer,
+- 3. die Entscheidung über die Entziehung des Vertrauens des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin, des/der Landesfinanzreferenten/Landesfinanzreferentin oder der Referenten/Referentinnen gemäß § 46 Abs. 1 Z 1 der Landeszahnärztekammer,
 - 4. die Verwaltung des Vermögens der Landeszahnärztekammer,
 - 5. der Beschluss über die Zahl und die Funktion der Delegierten im jeweiligen Bundesland,
 - 6. der Beschluss des Jahresvoranschlags und des Rechnungsabschlusses der Landeszahnärztekammer,
@@ -571,25 +579,25 @@ der Landeszahnärztekammer gewählt wurden.
 (3) Nähere Bestimmungen über die Beschlussfassung im Landesvorstand sind in der Satzung festzulegen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40071875","since":"2006-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40097456","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Präsident/Präsidentin
+**Präsident/Präsidentin**
 § 43. (1) Der/Die Präsident/Präsidentin vertritt die Landeszahnärztekammer nach außen. Ihm/Ihr obliegt die Vorbereitung und Durchführung der Beschlüsse der Organe der Landeszahnärztekammer.
 (2) Der/Die Präsident/Präsidentin leitet die Geschäfte und fertigt die Geschäftsstücke der Landeszahnärztekammer.
 (3) Der/Die Präsident/Präsidentin wird im Falle seiner/ihrer Verhinderung vom/von der Vizepräsidenten/Vizepräsidentin vertreten. Im Fall der Verhinderung des/der Präsidenten/Präsidentin und des/der Vizepräsidenten/Vizepräsidentin geht die Vertretung des/der Präsidenten/Präsidentin auf das an Lebensjahren älteste Mitglied des Landesausschusses über.
-(4) Entzieht der Landesausschuss dem/der Präsidenten/Präsidentin oder dem/der Vizepräsidenten/Vizepräsidentin das Vertrauen, so ist unverzüglich die Neuwahl des/der Präsidenten/Präsidentin bzw. Vizepräsidenten/Vizepräsidentin anzuordnen. Bis zur Neuwahl ist Abs. 3 anzuwenden.
+(4) Entzieht der Landesausschuss dem/der Präsidenten/Präsidentin oder dem/der Vizepräsidenten/Vizepräsidentin das Vertrauen, so ist unverzüglich die Nachwahl des/der Präsidenten/Präsidentin bzw. Vizepräsidenten/Vizepräsidentin durchzuführen. Bis zur Nachwahl ist Abs. 3 anzuwenden.
 (5) Abs. 4 ist auch dann anzuwenden, wenn der/die Präsident/Präsidentin bzw. Vizepräsident/Vizepräsidentin sein/ihr Amt aus anderen Gründen während seiner Funktionsperiode zurücklegt oder verstirbt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40071876","since":"2006-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40097457","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Landesfinanzreferent/Landesfinanzreferentin
+**Landesfinanzreferent/Landesfinanzreferentin**
 § 44. (1) Der/Die Landesfinanzreferent/Landesfinanzreferentin hat die wirtschaftlichen Belange der Landeszahnärztekammer unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Erfüllung der gesetzlichen Aufgaben wahrzunehmen.
 (2) Zu seinen/ihren Aufgaben zählen insbesondere
 - 1. die Erstellung des Jahresvoranschlags und des Rechnungsabschlusses sowie
 - 2. die Erstattung von Vorschlägen für die Festsetzung der Höhe der Landeskammerbeiträge und sonstiger Gebühren.
-(2) Jede Ausfertigung von Geschäftsstücken der Landeszahnärztekammer, die eine finanzielle Angelegenheit betreffen, ist vom/von der Landesfinanzreferenten/Landesfinanzreferentin unter Beisetzung der Funktionsbezeichnung „Landesfinanzreferent“/„Landesfinanzreferentin“ mitzuzeichnen.
-(3) Bei dauernder Verhinderung des/der Landesfinanzreferenten/Landesfinanzreferentin oder für den Fall der Entziehung des Vertrauens durch den Landesausschuss ist unverzüglich die Neuwahl des/der Landesfinanzreferenten/Landesfinanzreferentin anzuordnen. In dringenden Fällen übt zwischenzeitlich der/die Präsident/Präsidentin das Amt des/der Landesfinanzreferenten/Landesfinanzreferentin aus.
+(3) Jede Ausfertigung von Geschäftsstücken der Landeszahnärztekammer, die eine finanzielle Angelegenheit betreffen, ist vom/von der Landesfinanzreferenten/Landesfinanzreferentin unter Beisetzung der Funktionsbezeichnung „Landesfinanzreferent“/„Landesfinanzreferentin“ mitzuzeichnen.
+(4) Bei dauernder Verhinderung des/der Landesfinanzreferenten/Landesfinanzreferentin oder für den Fall der Entziehung des Vertrauens durch den Landesausschuss ist unverzüglich die Nachwahl des/der Landesfinanzreferenten/Landesfinanzreferentin durchzuführen. In dringenden Fällen übt zwischenzeitlich der/die Präsident/Präsidentin das Amt des/der Landesfinanzreferenten/Landesfinanzreferentin aus.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40071877","since":"2006-01-01"} -->
@@ -679,13 +687,13 @@ durch Verordnung zu regeln.
 (2) Die Verordnung gemäß Abs. 1 ist für eine Geltungsdauer von jeweils fünf Jahren zu erlassen und regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die Erfordernisse der zahnärztlichen Berufsausübung anzupassen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40071885","since":"2006-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40097458","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-2. Abschnitt
-Schlichtungsverfahren
-Patientenschlichtungsverfahren
+**2. Abschnitt**
+**Schlichtungsverfahren**
+**Patientenschlichtungsverfahren**
 § 53. (1) Zur außergerichtlichen Schlichtung von Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern sind Patientenschlichtungsstellen für das jeweilige Bundesland sowie eine Bundespatientenschlichtungsstelle als Berufungsbehörde einzurichten.
-(2) Bei Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern im Zusammenhang mit einer zahnärztlichen Behandlung ist vor Einleitung eines gerichtlichen Verfahrens jede der Parteien berechtigt, sich an die auf Grund des Berufssitzes des betroffenen Kammermitglieds zuständige Patientenschlichtungsstelle zum Zweck einer außergerichtlichen Schlichtung zu wenden.
+(2) Bei Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern im Zusammenhang mit einer zahnärztlichen Behandlung ist vor Einleitung eines gerichtlichen Verfahrens jede der Parteien berechtigt, sich an die auf Grund des Berufssitzes des betroffenen Kammermitglieds zum Zeitpunkt des Antrags zuständige Patientenschlichtungsstelle zum Zweck einer außergerichtlichen Schlichtung zu wenden.
 (3) Nähere Bestimmungen über die Einrichtung von Patientenschlichtungsstellen sowie die Durchführung der Schlichtungsverfahren sind von der Österreichischen Zahnärztekammer in einer Patientenschlichtungsordnung festzulegen.
 
 ## § 54
@@ -723,7 +731,7 @@ unterliegen den disziplinarrechtlichen Vorschriften hinsichtlich der im Inland b
 (8) Ein Disziplinarvergehen ist vom Disziplinarrat nicht zu verfolgen, wenn die Schuld des Kammermitglieds gering ist und sein Verhalten keine oder nur unbedeutende Folgen nach sich gezogen hat.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40095662","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 56","id":"NOR40097459","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Verfolgungsverjährung**
 § 56. (1) Durch Verjährung wird die Verfolgung eines Kammermitglieds ausgeschlossen, wenn
@@ -731,16 +739,16 @@ unterliegen den disziplinarrechtlichen Vorschriften hinsichtlich der im Inland b
 - 2. innerhalb von fünf Jahren nach der Beendigung eines disziplinären Verhaltens kein Einleitungsbeschluss gefasst oder ein rechtskräftig beendetes Disziplinarverfahren nicht zu seinem Nachteil wiederaufgenommen worden ist.
 (2) Der Lauf der im Abs. 1 genannten Fristen wird gehemmt, wenn
 - 1. wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO oder ein Verwaltungsstrafverfahren oder ein Verfahren vor einem anderen Träger der Disziplinargewalt oder vor dem Verfassungs- oder Verwaltungsgerichtshof anhängig ist, für die Dauer dieses Verfahrens,
-- 2. die Berechtigung des Kammermitglieds zur zahnärztlichen Berufsausübung während des Laufs der Verjährungsfrist entzogen wird, bis zu seiner allfälligen Wiedereintragung in die Zahnärzteliste.
+- 2. die Berechtigung des Kammermitglieds zur zahnärztlichen Berufsausübung während des Laufs der Verjährungsfrist entzogen wird oder das Kammermitglied die Berufsausübung beendet, bis zu seiner allfälligen Wiedereintragung in die Zahnärzteliste.
 (3) Bildet ein Disziplinarvergehen zugleich eine gerichtlich strafbare Handlung und ist die strafrechtliche Verjährungsfrist länger als die im Abs. 1 Z 2 angeführte Frist, so tritt an deren Stelle die strafrechtliche Verjährungsfrist.
 (4) Begeht ein Kammermitglied innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40071889","since":"2006-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40097460","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-2. Abschnitt
-Disziplinarmaßnahmen
-Einstweilige Maßnahme
+**2. Abschnitt**
+**Disziplinarmaßnahmen**
+**Einstweilige Maßnahme**
 § 57. (1) Der Disziplinarrat kann dem/der Disziplinarbeschuldigten die Ausübung des zahnärztlichen Berufs bis zum rechtskräftigen Abschluss des Disziplinarverfahrens untersagen, wenn
 - 1. dies im Hinblick auf die Art und das Gewicht des ihm/ihr zur Last gelegten Disziplinarvergehens wegen drohender schwerer Nachteile, insbesondere für die Patienten/Patientinnen oder das Ansehen des Zahnärztestandes, erforderlich ist und
 - 2. ihm/ihr nicht bereits gemäß § 46 ZÄG die Ausübung des zahnärztlichen Berufes vorläufig untersagt worden ist.
@@ -749,7 +757,7 @@ Einstweilige Maßnahme
 (4) Der Beschluss über die einstweilige Maßnahme ist dem/der Disziplinarbeschuldigten, dem/der Disziplinaranwalt/Disziplinaranwältin, der Österreichischen Zahnärztekammer sowie der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer zuzustellen.
 (5) Beschwerden gegen einstweilige Maßnahmen haben keine aufschiebende Wirkung.
 (6) Eine über den/die
-Disziplinarbeschuldigten/Disziplinarbeschuldigte verhängte einstweilige Maßnahme bleibt im Fall des § 97 Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vollzogen werden darf. Abs. 3 erster Satz ist jedoch anzuwenden.
+Disziplinarbeschuldigten/Disziplinarbeschuldigte verhängte einstweilige Maßnahme bleibt im Fall des § 98 Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vollzogen werden darf. Abs. 3 erster Satz ist jedoch anzuwenden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40071890","since":"2006-01-01"} -->
@@ -1275,9 +1283,9 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 Im Fall der Z 3 hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen einen/eine Regierungskommissär/Regierungskommissärin zu ernennen, der/die die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der/Die Regierungskommissär/Regierungskommissärin ist aus dem Kreis der rechtskundigen Bediensteten der Aufsichtsbehörde zu bestellen. Ihm/Ihr ist ein Beirat, bestehend aus zwei Kammermitgliedern, zur Seite zu stellen. Die aus der Bestellung eines/einer Regierungskommissärs/Regierungskommissärin erwachsenden Kosten sind von der Österreichischen Zahnärztekammer zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40078171","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 109","id":"NOR40097461","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Rechtsakte im eigenen Wirkungsbereich
+**Rechtsakte im eigenen Wirkungsbereich**
 § 109. (1) Die Österreichische Zahnärztekammer hat
 - 1. die Satzung,
 - 2. die Beitragsordnung,
@@ -1292,7 +1300,7 @@ Rechtsakte im eigenen Wirkungsbereich
 - 11. die Weiterbildungsrichtlinien und
 - 12. die Schilderordnung
 nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
-(2) Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen hat die Akte gemäß Abs. 1 innerhalb von vier Monaten nach Vorlage zu untersagen, wenn sie den Bestimmungen dieses Bundesgesetzes oder des Zahnärztegesetzes widersprechen.
+(2) Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen hat die Akte gemäß Abs. 1 innerhalb von vier Monaten nach Vorlage zu untersagen, wenn sie den Bestimmungen dieses Bundesgesetzes oder des Zahnärztegesetzes oder sonstigen gesetzlichen Vorschriften widersprechen.
 (3) Der/Die Präsident/Präsidentin kann einen in Aussicht genommenen Beschluss eines Rechtsaktes gemäß Abs. 1 vor der Beschlussfassung der Aufsichtsbehörde zur Prüfung vorlegen. Die Aufsichtsbehörde kann den in Aussicht genommenen Beschluss zur Verbesserung zurückstellen, insbesondere wenn dieser gesetzlichen Vorschriften widerspricht.
 (4) Die Akte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer kundzumachen. Eine Untersagung gemäß Abs. 2 ist ebenfalls im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer kundzumachen und hebt den untersagten Akt rückwirkend auf.
 (5) Die Akte gemäß Abs. 1 Z 1 und 3 bis 12 werden, sofern nicht ein anderes In-Kraft-Tretens-Datum festgelegt ist, mit dem Datum der Kundmachung, die Beitragsordnung wird mit 1. Jänner des Kalenderjahres, für welches die Beitragsordnung erlassen bzw. der Beitrag festgesetzt wurde, wirksam.
@@ -1487,20 +1495,23 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40095692","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 126","id":"NOR40097462","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-2. Abschnitt
-Schlussbestimmungen
-In-Kraft-Treten
+**2. Abschnitt**
+**Schlussbestimmungen**
+**In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2012 tritt § 20 Abs. 1 Z 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 außer Kraft.
 (3) Mit 1. Jänner 2008 treten § 9, § 56 Abs. 2 Z 1, § 69 Abs. 3 und 5, § 70 Abs. 2 Z 1 und Abs. 3, § 73 Abs. 3, § 74 Abs. 2 und 3, § 79 Abs. 1, § 82 Abs. 5, § 84, § 87 Abs. 2 und § 89 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 in Kraft.
+(4) Mit 20. Oktober 2007 treten
+- 1. das Inhaltsverzeichnis, § 7 Abs. 4 und 5 und § 20 Abs. 1 Z 8 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
+- 2. § 21 samt Überschrift außer Kraft.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40071959","since":"2006-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Vollziehung
-§ 127. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen, hinsichtlich § 62 Abs. 3 letzter Satz, § 66 Abs. 2 und § 119 Abs. 4 Z 1 im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz, betraut.
+**Vollziehung**
+§ 127. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen, hinsichtlich § 62 Abs. 3 letzter Satz, § 66 Abs. 2 und § 119 Abs. 8 Z 1 im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz, betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095694","since":"2007-12-29"} -->
