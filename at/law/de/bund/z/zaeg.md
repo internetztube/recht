@@ -41,11 +41,11 @@ in österreichisches Recht umgesetzt.
 (3) Nachbarschaftshilfe und Hilfeleistungen in der Familie und sowie die der Gewerbeordnung1994 unterliegenden Tätigkeiten der Zahntechniker/Zahntechnikerinnen werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40070377","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40097411","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-2. Abschnitt
-Der zahnärztliche Beruf
-Berufsbild und Tätigkeitsbereich
+**2. Abschnitt**
+**Der zahnärztliche Beruf**
+**Berufsbild und Tätigkeitsbereich**
 § 4. (1) Angehörige des zahnärztlichen Berufs sind zur Ausübung der Zahnmedizin berufen.
 (2) Der zahnärztliche Beruf umfasst jede auf zahnmedizinischwissenschaftlichen Erkenntnissen begründete Tätigkeit einschließlich komplementär- und alternativmedizinischer Heilverfahren, die unmittelbar am Menschen oder mittelbar für den Menschen ausgeführt wird.
 (3) Der Angehörigen des zahnärztlichen Berufs vorbehaltene Tätigkeitsbereich umfasst insbesondere
@@ -53,6 +53,7 @@ Berufsbild und Tätigkeitsbereich
 - 2. die Beurteilung von den in Z 1 angeführten Zuständen bei Verwendung zahnmedizinisch-diagnostischer Hilfsmittel,
 - 3. die Behandlung von den in Z 1 angeführten Zuständen,
 - 4. die Vornahme operativer Eingriffe im Zusammenhang mit den in Z 1 angeführten Zuständen,
+- 4a. die Vornahme von kosmetischen und ästhetischen Eingriffen an den Zähnen, sofern diese eine zahnärztliche Untersuchung und Diagnose erfordern,
 - 5. die Verordnung von Heilmitteln, Heilbehelfen und zahnmedizinisch-diagnostischen Hilfsmitteln im Zusammenhang mit den in Z 1 angeführten Zuständen,
 - 6. die Vorbeugung von Erkrankungen der Zähne, des Mundes und der Kiefer einschließlich der dazugehörigen Gewebe und
 - 7. die Ausstellung von zahnärztlichen Bestätigungen und die Erstellung von zahnärztlichen Gutachten.
@@ -142,19 +143,20 @@ sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgen
 (3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40070384","since":"2006-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40097414","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-4. Abschnitt
-Zahnärzteliste
-Führung der Zahnärzteliste
+**4. Abschnitt**
+**Zahnärzteliste**
+**Führung der Zahnärzteliste**
 § 11. (1) Die Österreichische Zahnärztekammer hat in Zusammenarbeit mit den Landeszahnärztekammern die Anmeldungen für die Ausübung des zahnärztlichen Berufs entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Angehörigen des zahnärztlichen Berufs (Zahnärzteliste) zu führen.
 (2) Die Zahnärzteliste hat folgende Daten zu enthalten:
 - 1. Eintragungsnummer;
 - 2. Vor- und Zunamen, gegebenenfalls Geburtsname;
+- 2a. akademischer Grad;
 - 3. Geburtsdatum und Geburtsort;
 - 4. Staatsangehörigkeit;
 - 5. Nachweis der abgeschlossenen zahnmedizinischen Hochschulausbildung;
-- 6. Hauptwohnsitz bzw. gewöhnlicher Aufenthalt;
+- 6. Hauptwohnsitz;
 - 7. Zustelladresse;
 - 8. Berufssitze, Dienstorte oder bei Wohnsitzzahnärzten Wohnsitz einschließlich der beabsichtigten Tätigkeit;
 - 9. Ordinationstelefonnummer und E-Mail-Adresse;
@@ -166,8 +168,9 @@ Führung der Zahnärzteliste
 - 15. Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten;
 - 16. Einstellung, Unterbrechung, Entziehung, Untersagung, Einschränkung und Wiederaufnahme der Berufsausübung;
 - 17. Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen;
-- 18. Beginn und Ende einer zahnärztlichen Nebentätigkeit.
-(3) Die unter Abs. 2 Z 1 und 2 sowie 8 bis 18 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
+- 18. Beginn und Ende einer zahnärztlichen Nebentätigkeit;
+- 19. Anerkennung einer Ordinationsstätte als zahnärztliche Lehrpraxis oder einer Gruppenpraxis als zahnärztliche Lehrgruppenpraxis.
+(3) Die unter Abs. 2 Z 1 bis 2a sowie 8 bis 19 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
 (4) Angehörige des zahnärztlichen Berufs können darüber hinaus
 - 1. zahnmedizinische Tätigkeitsbereiche,
 - 2. sonstige die Berufsausübung betreffende besondere Kenntnisse und Fertigkeiten sowie
@@ -207,12 +210,12 @@ Versagung der Eintragung
 (2) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den Landeshauptmann offen, in dessen Bereich die Anmeldung in die Zahnärzteliste gemäß § 12 Abs. 1 eingebracht wurde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40070387","since":"2006-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40097418","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Änderungsmeldungen
+**Änderungsmeldungen**
 § 14. (1) Angehörige des zahnärztlichen Berufs haben der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer folgende schriftliche Meldungen zu erstatten:
 - 1. jede Namensänderung und Änderung der Staatsangehörigkeit;
-- 2. jeden Wechsel des Hauptwohnsitzes bzw. des gewöhnlichen Aufenthalts sowie der Zustelladresse;
+- 2. jeden Wechsel des Hauptwohnsitzes sowie der Zustelladresse;
 - 3. jede Änderung der Ordinationstelefonnummer und E-Mail-Adresse;
 - 4. jede Eröffnung, Verlegung und Auflassung eines Berufssitzes;
 - 5. jede Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen;
@@ -325,14 +328,14 @@ alle Auskünfte über die von ihnen gesetzten zahnärztlichen Maßnahmen zu erte
 berechtigt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40070395","since":"2006-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40097417","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Qualitätssicherung
+**Qualitätssicherung**
 § 22. (1) Angehörige des zahnärztlichen Berufs haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die Ergebnisse der Österreichischen Zahnärztekammer zu übermitteln.
 (2) Wenn
 - 1. die Evaluierung gemäß Abs. 1 aus Gründen, die der/die Berufsangehörige zu vertreten hat, unterbleibt,
 - 2. die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit ergibt oder
-- 3. eine erste Evaluierung bis zum Ablauf des 31. Dezember 2009 unterbleibt,
+- 3. eine erste Evaluierung bis zum Ablauf des 31. Dezember 2009 unterbleibt, sofern der/die Berufsangehörige mindestens sechs Monate den zahnärztlichen Beruf ausgeübt hat,
 stellt dies als schwerwiegende Berufspflichtverletzung einen Kündigungsgrund gemäß § 343 Abs. 4 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, dar.
 (3) Die Österreichische Zahnärztekammer hat nähere Vorschriften über den Inhalt und die Durchführung der Evaluierung gemäß Abs. 1 sowie über die Ermittlung, Übermittlung und Kontrolle der Evaluierungsergebnisse durch Verordnung festzulegen.
 
@@ -396,10 +399,10 @@ bestehen.
 (2) Der/Die Dienstgeber/Dienstgeberin eines/einer Angehörigen des zahnärztlichen Berufs hat der Österreichischen Zahnärztekammer den Dienstort sowie den Beginn und die Beendigung des Dienstverhältnisses innerhalb einer Woche im Wege der örtlich zuständigen Landeszahnärztekammer zu melden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40070402","since":"2006-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40097420","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Wohnsitzzahnarzt/Wohnsitzzahnärztin
-§ 29. (1) Angehörige des zahnärztlichen Berufs, die ausschließlich solche wiederkehrenden zahnärztlichen Tätigkeiten auszuüben beabsichtigen, die weder eine Ordinationsstätte erfordern noch in einem Dienstverhältnis ausgeübt werden, haben dies vor Aufnahme der Tätigkeit der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer unter Angabe des Wohnsitzes, sollte ein solcher im Bundesgebiet nicht gegeben sein, des Orts dieser Tätigkeiten, zu melden.
+**Wohnsitzzahnarzt/Wohnsitzzahnärztin**
+§ 29. (1) Angehörige des zahnärztlichen Berufs, die ausschließlich solche wiederkehrenden zahnärztlichen Tätigkeiten auszuüben beabsichtigen, die weder eine Ordinationsstätte erfordern noch in einem Dienstverhältnis ausgeübt werden, haben dies vor Aufnahme der Tätigkeit der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer unter Angabe des Wohnsitzes in Österreich zu melden.
 (2) Die Österreichische Zahnärztekammer hat Personen gemäß Abs. 1 als Wohnsitzzahnärzte/Wohnsitzzahnärztinnen in die Zahnärzteliste einzutragen.
 
 ## § 30
@@ -554,25 +557,25 @@ Berufseinstellung
 - 2. die betroffene Person und den örtlich zuständigen Landeshauptmann hievon zu verständigen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40070417","since":"2006-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40097422","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Berufsunterbrechung
+**Berufsunterbrechung**
 § 44. (1) Angehörige des zahnärztlichen Berufs, die ihren Beruf über einen Zeitraum von mehr als sechs Monaten nicht in Österreich ausüben wollen oder können (Berufsunterbrechung), haben dies der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer mitzuteilen.
 (2) Im Falle einer Berufsunterbrechung gemäß Abs. 1 hat die Österreichische Zahnärztekammer dies in der Zahnärzteliste zu vermerken.
 (3) Vorbehaltlich Abs. 4 gilt eine Berufsunterbrechung von mehr als drei Jahren als Berufseinstellung (§ 43).
 (4) Eine mehr als dreijährige Berufsunterbrechung ist auf Grund
 - 1. von Beschäftigungsverboten gemäß Mutterschutzgesetz 1979, BGBl. Nr. 221,
-- 2. von Karenzzeiten gemäß Mutterschutzgesetz 1979, Kinderbetreuungsgesetz, BGBl. I Nr. 103/2001, oder Väter-Karenzgesetz, BGBl. Nr. 651/1989,
+- 2. von Karenzzeiten gemäß Mutterschutzgesetz 1979, Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, oder Väter-Karenzgesetz, BGBl. Nr. 651/1989,
 - 3. eines Präsenz- oder Ausbildungsdienstes gemäß Wehrgesetz 2001, BGBl. I Nr. 246, oder
 - 4. eines Zivildienstes gemäß Zivildienstgesetz 1986, BGBl. Nr. 679,
 zulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40070418","since":"2006-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40097423","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 Entziehung der Berufsberechtigung
 § 45. (1) Die Österreichische Zahnärztekammer hat die Berechtigung zur Ausübung des zahnärztlichen Berufs zu entziehen, wenn
-- 1. die Voraussetzungen zur Berufsausübung gemäß § 6 Abs. 1 Z 1 bis 5 weggefallen sind oder
+- 1. mindestens eine der Voraussetzungen zur Berufsausübung gemäß § 6 Abs. 1 Z 1 bis 5 weggefallen ist oder
 - 2. hervorkommt, dass eine für die Eintragung in die Zahnärzteliste erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
 - 1. die Streichung aus der Zahnärzteliste durchzuführen,
@@ -627,13 +630,14 @@ untersagt ist, so ist er/sie für den im Disziplinarerkenntnis oder in der einst
 (3) Gegen Bescheide gemäß Abs. 1 ist kein Rechtsmittel zulässig.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40070422","since":"2006-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40097424","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Einziehung des Zahnärzteausweises
-§ 49. (1) Personen, denen
-- 1. die Berechtigung zur Ausübung des zahnärztlichen Berufs gemäß § 45 entzogen oder
-- 2. die Berufsausübung gemäß §§ 46 f untersagt
-wurde, sind verpflichtet, den Zahnärzteausweis sowie eine gemäß § 31 Abs. 4 ausgestellte Bescheinigung der Österreichischen Zahnärztekammer unverzüglich abzuliefern.
+**Einziehung des Zahnärzteausweises**
+§ 49. (1) Personen,
+- 1. die die Berufseinstellung gemäß § 43 mitgeteilt haben,
+- 2. denen die Berechtigung zur Ausübung des zahnärztlichen Berufs gemäß § 45 entzogen wurde oder
+- 3. denen die Berufsausübung gemäß §§ 46 f untersagt wurde,
+sind verpflichtet, den Zahnärzteausweis sowie eine gemäß § 31 Abs. 4 ausgestellte Bescheinigung der Österreichischen Zahnärztekammer unverzüglich abzuliefern.
 (2) Sofern der Verpflichtung gemäß Abs. 1 nicht nachgekommen wird, hat die nach dem letzten Berufssitz, Dienstort oder Wohnsitz zuständige Bezirksverwaltungsbehörde auf Antrag der Österreichischen Zahnärztekammer den Zahnärzteausweis sowie die Bescheinigung gemäß § 31 Abs. 4 zwangsweise einzuziehen und der Österreichischen Zahnärztekammer zu übersenden.
 
 ## § 50
@@ -709,10 +713,10 @@ nach Anhörung der Medizinischen Universitäten zu erteilen.
 (5) Durch die Ausbildung in zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien oder sonstigen zahnärztlichen Ausbildungsstätten wird kein Dienstverhältnis begründet.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40078163","since":"2006-06-22","amended_by":"BGBl. I Nr. 80/2006"} -->
+<!-- {"label":"§ 51","id":"NOR40097425","since":"2008-04-10"} -->
 
-8. Abschnitt
-Strafbestimmungen
+**8. Abschnitt**
+**Strafbestimmungen**
 § 51. (1) Wer
 - 1. den zahnärztlichen Beruf oder Dentistenberuf bzw.
 - 2. eine in den §§ 4 oder 58 umschriebene Tätigkeit
@@ -722,7 +726,7 @@ ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vors
 - 2. der/die Täter/Täterin bereits zweimal wegen unbefugter zahnärztlicher Tätigkeit bestraft worden ist,
 ist der/die Täter/Täterin mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (3) Wer
-- 1. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2 und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 3, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2 und § 62 enthaltenen Anordnungen oder Verboten oder
+- 1. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2, 2a und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 3, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2 und § 62 enthaltenen Anordnungen oder Verboten oder
 - 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
 (4) Auch der Versuch gemäß Abs. 1 bis 3 ist strafbar.
@@ -793,13 +797,12 @@ nach den Bestimmungen des Ärztegesetzes 1998 bleiben auch nach In-Kraft-Treten 
 (2) Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde sind auch nach In-Kraft-Treten dieses Bundesgesetzes berechtigt, die Befugnis zur Ausübung von Tätigkeiten gemäß Abs. 1 nach den Bestimmungen des Ärztegesetzes 1998 zu erwerben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40070430","since":"2006-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40097427","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-2. Abschnitt
-Dentisten/Dentistinnen
-Anwendung des 1. Hauptstücks
-§ 57. Für Dentisten/Dentistinnen sind die Bestimmungen des
-1. sowie 4. bis 8. Abschnitts des 1. Hauptstücks mit Ausnahme der §§ 15 sowie 30 bis 33 anzuwenden, soweit sich aus den Bestimmungen dieses Abschnitts nicht anderes ergibt.
+**2. Abschnitt**
+**Dentisten/Dentistinnen**
+**Anwendung des 1. Hauptstücks**
+§ 57. Für Dentisten/Dentistinnen sind die Bestimmungen des 1., 4. bis 7. und 8. Abschnitts des 1. Hauptstücks mit Ausnahme der §§ 5 Abs. 4, 15 und 30 bis 33 anzuwenden, soweit sich aus den Bestimmungen dieses Abschnitts nicht anderes ergibt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40070431","since":"2006-01-01"} -->
@@ -906,18 +909,21 @@ ist verboten.
 (2) Mit Ablauf des 31. Dezember 2005 anhängige Verfahren gemäß §§ 22, 27, 29, 30, 37, 56, 58a, 59, 62 und 63 ÄrzteG 1998, in der Fassung der 6. Ärztegesetz-Novelle, die Angehörige des zahnärztlichen Berufs betreffen, sind mit 1. Jänner 2006 nach den entsprechenden Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40095655","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 72","id":"NOR40097428","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-4. Abschnitt
-Schlussbestimmungen
-In-Kraft-Treten
+**4. Abschnitt**
+**Schlussbestimmungen**
+**In-Kraft-Treten**
 § 72. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2012 treten
-- 1. im Inhaltsverzeichnis der 7a. Abschnitt des 1. Hauptstücks,
-- 2. im 1. Hauptstück der 7a. Abschnitt sowie
-- 3. in § 51 Abs. 3 Z 1 die Paragraphen- und Satzzeichenfolge „§ 50a Abs. 1 (Anm.: richtig: § 50a Abs. 2), § 50e Abs. 1 bis 4,“
-in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 außer Kraft.
+- 1. der 7a. Abschnitt des 1. Hauptstücks, in § 51 Abs. 3 Z 1 der Ausdruck „§ 50a Abs. 2, § 50e Abs. 1bis 4,“ und im Inhaltsverzeichnis der 7a. Abschnitt des 1. Hauptstücks in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 sowie
+- 2. § 11 Abs. 2 Z 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008
+außer Kraft.
 (3) Mit 1. Jänner 2008 tritt § 46 Abs. 3 Z 2 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 in Kraft.
+(4) Mit 1. Jänner 2007 tritt § 26 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft.
+(5) Mit 20. Oktober 2007 treten
+- 1. das Inhaltsverzeichnis und §§ 2, 9, 12 Abs. 8, 31 und 55 Abs. 1 und 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
+- 2. § 7 Abs. 1 Z 3 und § 10 samt Überschrift außer Kraft.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40070446","since":"2006-01-01"} -->
