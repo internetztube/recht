@@ -32,11 +32,11 @@ Tätigkeiten auf.
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40097138","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
 
-2. Abschnitt
-Künstler-Sozialversicherungsfonds
-Errichtung
+**2. Abschnitt**
+**Künstler-Sozialversicherungsfonds**
+**Errichtung**
 § 3. (1) Zur Entlastung von selbstständigen Künstlerinnen/Künstlern bei der Beitragsleistung zur gesetzlichen Sozialversicherung wird ein Fonds eingerichtet.
-(2) Der Fonds führt die Bezeichnung "Künstler-Sozialversicherungsfonds", besitzt eigene Rechtspersönlichkeit und hat seinen Sitz in Wien. Das Geschäftsjahr des Fonds ist das Kalenderjahr.
+(2) Der Fonds führt die Bezeichnung “Künstler-Sozialversicherungsfonds”, besitzt eigene Rechtspersönlichkeit und hat seinen Sitz in Wien. Das Geschäftsjahr des Fonds ist das Kalenderjahr. Auf die Bediensteten des Fonds findet das Angestelltengesetz Anwendung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40097139","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
@@ -222,9 +222,9 @@ werden wie folgt bestellt:
 - 3. Vorliegen der Pflichtversicherung in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG auf Grund der Tätigkeit gemäß Z 2;
 - 4. die gesamten Einkünfte der Künstlerin/des Künstlers überschreiten im Kalenderjahr nicht das Sechzigfache des für dieses Kalenderjahr geltenden Betrages gemäß § 5 Abs. 2 Z 2
 ASVG.
-(2) (Anm.: Tritt mit 10.4.2008 in Kraft)
+(2) Der Antrag auf Beitragszuschuss kann beim Fonds oder bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt werden.
 (3) Bei der Antragstellung sind die vom Fonds aufgelegten Formblätter zu verwenden. Im Antrag sind die voraussichtlichen Gesamteinkünfte und die Einkünfte aus der selbständigen künstlerischen Tätigkeit in den Kalenderjahren, für die ein Zuschuss beantragt wird, sowie die künstlerische Tätigkeit und die damit verbundenen voraussichtlichen Einnahmen darzustellen. Bei der erstmaligen Antragstellung ist außerdem die künstlerische Befähigung darzustellen und zu belegen. Der Fonds ist jederzeit berechtigt, von der Antragstellerin/vom Antragsteller die Vorlage von Unterlagen, die zur Feststellung des Bestehens eines Anspruches erforderlich sind, zu verlangen.
-(4) (Anm.: Tritt mit 10.4.2008 in Kraft)
+(4) Der Fonds ist verpflichtet, bei Bekanntwerden von Anhaltspunkten für den Wegfall der Zuschussberechtigung und regelmäßig stichprobenweise nach dem Zufallsprinzip, das Vorliegen der Zuschussvoraussetzungen bei den Zuschussberechtigten zu überprüfen.
 (5) In die Mindesteinkünfte gemäß Abs. 1 Z 2 sind einzurechnen:
 - 1. die Einkünfte aus unselbständiger künstlerischer Tätigkeit im Sinne des Abs. 1 Z 2, sofern aufgrund dieser Tätigkeit keine Beitragszeiten in der gesetzlichen Pensionsversicherung erworben werden oder diese Einkünfte nicht der gesetzlichen Pensionsversicherung unterliegen;
 - 2. Stipendien und Preise gemäß § 3 Abs. 3 des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, sofern sie als Einkommensersatz für die Künstlerin/den Künstler dienen.
@@ -235,9 +235,13 @@ ASVG.
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40097164","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
 
-Höhe des Beitragszuschusses
+**Höhe des Beitragszuschusses**
 § 18. (1) Der Beitragszuschuss beträgt 1 026 Euro jährlich.
-(2) Der Bundeskanzler hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
+(Anm.:
+Ab 1.1.2009 beträgt der Beitragszuschuss 1.230,-- jährlich, vgl. BGBl. II Nr. 488/2008.
+Ab 1.1.2010 beträgt der Beitragszuschuss 1.350,-- jährlich, vgl. BGBl. II Nr. 473/2009.
+Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 448/2011.)
+(2) Die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
 (3) Besteht ein Anspruch auf Beitragszuschuss nicht während eines vollen Kalenderjahres, so gebührt der Betrag gemäß Abs. 1 und 2 nur in aliquoter Höhe.
 (4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der die Künstlerin/der Künstler auf Grund ihrer/seiner Tätigkeit gemäß § 2 Abs. 1 wie folgt Beiträge zur Pflichtversicherung zu leisten hat:
 - 1. zur Pensionsversicherung,
