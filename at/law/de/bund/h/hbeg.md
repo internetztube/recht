@@ -13,17 +13,16 @@ language_status: "official"
 # Hausbetreuungsgesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40088229","since":"2007-07-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40097466","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Artikel 1
-Hausbetreuungsgesetz - HBeG
-1. Abschnitt
-Allgemeine Bestimmungen
-Geltungsbereich
+**Artikel 1**
+**Hausbetreuungsgesetz HBeG**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für die Betreuung von Personen in deren Privathaushalten, wobei die Betreuung im Rahmen einer selbständigen oder unselbständigen Erwerbstätigkeit erfolgen kann.
 (2) Die Bestimmungen des zweiten Abschnittes dieses Bundesgesetzes gelten nur für Arbeitsverhältnisse
-- 1. zwischen einer Betreuungskraft, die das 18. Lebensjahr
-vollendet hat, und
+- 1. zwischen einer Betreuungskraft, die das 18. Lebensjahr vollendet hat, und
   - a) der zu betreuenden Person oder einem/einer ihrer Angehörigen, oder
   - b) einem/einer gemeinnützigen Anbieter/in sozialer und gesundheitlicher Dienste präventiver, betreuender oder rehabilitativer Art und
 - 2. wenn die zu betreuende Person
@@ -33,8 +32,10 @@ vollendet hat, und
 - 4. wenn die vereinbarte Arbeitszeit mindestens 48 Stunden pro Woche beträgt, und
 - 5. wenn die Betreuungskraft für die Dauer der Arbeitsperiode in die Hausgemeinschaft der zu betreuenden Person aufgenommen wird.
 (3) Betreuung im Sinne dieses Bundesgesetzes umfasst
-- 1. Tätigkeiten für die zu betreuende Person, die in der Hilfestellung insbesondere bei der Haushaltsführung und der Lebensführung bestehen, soweit diese Tätigkeiten nicht dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, unterliegen, sowie
+- 1. Tätigkeiten für die zu betreuende Person, die in der Hilfestellung insbesondere bei der Haushaltsführung und der Lebensführung bestehen, sowie
 - 2. sonstige auf Grund der Betreuungsbedürftigkeit notwendige Anwesenheiten.
+(4) Zu den Tätigkeiten nach Abs. 3 Z 1 zählen auch die in § 3b Abs. 2 Z 1 bis 5 des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, genannten Tätigkeiten, solange keine Umstände vorliegen, die aus medizinischer Sicht für die Durchführung dieser Tätigkeiten durch Laien eine Anordnung durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erforderlich machen.
+(5) Weiters gelten Tätigkeiten nach §§ 14 Abs. 2 Z 4 und 15 Abs. 7 Z 1 bis 5 GuKG und Tätigkeiten, die der Betreuungskraft nach § 50b Ärztegesetz 1998, BGBl. I Nr. 169, übertragen wurden, dann als Betreuung im Sinne dieses Bundesgesetzes, wenn sie von der Betreuungskraft an der betreuten Person nicht überwiegend erbracht werden.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40088230","since":"2007-07-01"} -->
@@ -56,13 +57,13 @@ vollendet hat, und
 (6) Das Arbeitsverhältnis endet mit dem Tod der zu betreuenden Person auch dann, wenn ein/e Angehörige/r der zu betreuenden Person Arbeitgeber/in ist.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40088232","since":"2007-07-01"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40097467","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Arbeitsverhältnisse zu Trägerorganisationen
+**Arbeitsverhältnisse zu Trägerorganisationen**
 § 4. (1) Für Betreuungskräfte nach § 1 Abs. 2, die in einem Arbeitsverhältnis zu einem/r gemeinnützigen Anbieter/in sozialer und gesundheitlicher Dienste präventiver, betreuender oder rehabilitativer Art stehen, gilt an Stelle des Arbeitszeitgesetzes (AZG), BGBl. Nr. 461/1969, und des Arbeitsruhegesetzes, BGBl. Nr. 144/1983, § 3 Abs. 2 bis 4 dieses Bundesgesetzes.
 (2) Abweichend von Abs. 1
 - 1. sind § 19c, § 19d und § 26 AZG anzuwenden,
-- 2. sind Übertretungen des § 3 Abs. 2 bis 4 nach § 28 Abs. 1 AZG zu bestrafen.
+- 2. sind Übertretungen des § 3 Abs. 2 bis 4 nach § 28 Abs. 2 AZG zu bestrafen.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40088233","since":"2007-07-01"} -->
