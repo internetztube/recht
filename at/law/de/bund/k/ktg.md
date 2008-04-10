@@ -32,6 +32,17 @@ nicht berührt.
 
 § 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „diplomierter Kardiotechniker“ ist „diplomierte Kardiotechnikerin“.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40097306","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Umsetzung von Gemeinschaftsrecht**
+§ 2a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+in österreichisches Recht umgesetzt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12142411","since":"1999-01-01"} -->
 
@@ -215,16 +226,16 @@ einzuziehen und der Betreffende aus der Kardiotechnikerliste zu streichen.
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch den Bundesminister für Arbeit, Gesundheit und Soziales wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen und der Betreffende in die Kardiotechnikerliste einzutragen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12142425","since":"1999-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40097310","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Kardiotechnikerbeirat**
 § 17. (1) Zur Beratung des Bundesministers für Arbeit, Gesundheit und Soziales in sämtlichen Angelegenheiten dieses Bundesgesetzes ist ein Kardiotechnikerbeirat beim Bundesminister für Arbeit, Gesundheit und Soziales einzurichten.
 (2) Mitglieder des Kardiotechnikerbeirates mit Sitz- und Stimmrecht sind:
 - 1. der Bundesminister für Arbeit, Gesundheit und Soziales, der den Vorsitz führt und sich durch einen Bediensteten des Bundesministeriums für Arbeit, Gesundheit und Soziales vertreten lassen kann,
 - 2. drei diplomierte Kardiotechniker,
-- 3. ein Facharzt für Chirurgie mit einer ergänzenden speziellen Ausbildung auf dem Teilgebiet der Herzchirurgie,
+- 3. ein Facharzt für Thoraxchirurgie,
 - 4. ein Facharzt für Anästhesiologie und Intensivmedizin und
-- 5. ein Facharzt für Innere Medizin mit einer ergänzenden speziellen Ausbildung auf dem Teilgebiet der Kardiologie.
+- 5. ein Facharzt für Innere Medizin mit einer Additivfachausbildung auf dem Teilgebiet der Kardiologie.
 (3) Die Mitglieder nach Abs. 2 Z 2 bis 5 sind vom Bundesminister für Arbeit, Gesundheit und Soziales für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
 (4) Der Kardiotechnikerbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung bedarf für ihre Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit, Gesundheit und Soziales.
 
@@ -438,11 +449,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 haben binnen sechs Monaten ab Inkrafttreten dieses Bundesgesetzes eine kommissionelle Diplomprüfung gemäß § 29 Abs. 5 vor dem Kardiotechnikerbeirat abzulegen. Die Berufsberechtigung wird erst durch Eintragung in die Kardiotechnikerliste erlangt. Bei Vorliegen rechtfertigender Gründe kann die Frist zur Ablegung der kommissionellen Diplomprüfung durch den Bundesminister für Arbeit, Gesundheit und Soziales erstreckt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12142444","since":"1999-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40097311","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft.
+(3) Mit 20. Oktober 2007 treten §§ 11, 12 und 13 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12142445","since":"1999-01-01"} -->
