@@ -252,7 +252,7 @@ Das Bundesamt für Sicherheit im Gesundheitswesen hat diesen Bescheid aufzuheben
 (2) Der Bundesminister für Gesundheit und Frauen kann durch Verordnung nähere Bestimmungen über das dabei anzuwendende Verfahren, insbesondere hinsichtlich der Auswahl des Zulassungsinhabers, erlassen. Dabei ist insbesondere darauf Bedacht zu nehmen, dass der Zulassungsinhaber über die notwendigen organisatorischen und fachlichen Voraussetzungen zur Erfüllung der ihn nach einer allfälligen Zulassung nach diesem Bundesgesetz treffenden Verpflichtungen verfügt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40071206","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40097078","since":"2008-04-10","amended_by":"BGBl. I Nr. 52/2008"} -->
 
 § 8. (1) Arzneispezialitäten bedürfen keiner Zulassung, wenn
 - 1. diese zur Durchführung der nichtklinischen oder klinischen Prüfungen oder klinischen Versuche bestimmt sind, oder
@@ -261,7 +261,8 @@ Das Bundesamt für Sicherheit im Gesundheitswesen hat diesen Bescheid aufzuheben
   - a) für den Fall eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 2001, BGBl. I Nr. 146, oder
   - b) in Vorbereitung einer Entsendung nach dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, oder im Rahmen einer solchen Entsendung
 benötigt wird und der Erfolg dieser Behandlung mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft nicht erzielt werden kann, oder
-- 4. die Arzneispezialität zur Vorbeugung vor oder im Zusammenhang mit einer von einer Katastrophe, terroristischen Bedrohung oder kriegerischen Auseinandersetzung ausgehenden Gefahrensituation angewendet werden soll und der Erfolg mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft nicht erzielt werden kann.
+- 4. die Arzneispezialität zur Vorbeugung vor oder im Zusammenhang mit einer von einer Katastrophe, terroristischen Bedrohung oder kriegerischen Auseinandersetzung ausgehenden Gefahrensituation angewendet werden soll und der Erfolg mit einer zugelassenen und verfügbaren Arzneispezialität nach dem Stand der Wissenschaft nicht erzielt werden kann, oder
+- 5. die Arzneispezialität für die Anwendung durch Ärzte oder Sanitäter, die im Zusammenhang mit einem nationalen Großereignis gemäß § 26a Sanitätergesetz, BGBl. I Nr. 30/2002, aus dem Ausland kommend vorübergehend in Österreich tätig werden, bestimmt ist.
 (2) Wird ein Antrag auf Kostenübernahme einer in Österreich nicht zugelassenen Arzneispezialität bei einem österreichischen Sozialversicherungsträger gestellt, so hat der inländische Hersteller oder der Antragsteller auf Erteilung einer Einfuhrbewilligung nach Arzneiwareneinfuhrgesetz 2002 oder der zur Meldung nach Arzneiwareneinfuhrgesetz 2002 Berechtigte dem österreichischen Sozialversicherungsträger auf Aufforderung unverzüglich und unentgeltlich jene Informationen zur Verfügung zu stellen, die zumindest den Angaben in der Fachinformation entsprechen.
 
 ## § 9
