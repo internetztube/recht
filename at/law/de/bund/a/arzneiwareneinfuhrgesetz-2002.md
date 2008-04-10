@@ -80,13 +80,13 @@ lediglich einer Meldung an das Bundesamt für Sicherheit im Gesundheitswesen.
 (3) Wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, kann der Bundesminister für soziale Sicherheit und Generationen die Landeshauptmänner auch im Hinblick auf § 2 Abs. 1 bis 5 ermächtigen, Einfuhrbewilligungen an Antragsteller zu erteilen, die ihren Sitz in dem betreffenden Bundesland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40071761","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40097079","since":"2008-04-10"} -->
 
 **Ausnahmen**
 § 5. (1) Einfuhrbewilligungen oder Meldungen gemäß § 2 Abs. 1 bis 11 sind nicht erforderlich für
 - 1. Arzneispezialitäten, bei denen nachgewiesen wird, dass sie gemäß § 7 des Arzneimittelgesetzes oder gemäß der Verordnung (EG) Nr. 726/2004 zugelassen oder gemäß § 27 des Arzneimittelgesetzes registriert sind oder gemäß § 10c des Arzneimittelgesetzes für den Vertrieb im Parallelimport genehmigt sind,
 - 2. Arzneispezialitäten, die gemäß § 8 Abs. 1 Z 2 des Arzneimittelgesetzes keiner Zulassung bedürfen,
-- 3. Arzneispezialitäten, die gemäß § 8 Abs. 1 Z 3 und Z 4 des Arzneimittelgesetzes keiner Zulassung bedürfen,
+- 3. Arzneispezialitäten, die gemäß § 8 Abs. 1 Z 3 bis 5 des Arzneimittelgesetzes keiner Zulassung bedürfen,
 - 4. Tierarzneimittel, die im Sinne des § 4a Abs. 5 des Tierärztegesetzes, BGBl. Nr. 16/1975, von Tierärzten, die in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zur Ausübung des tierärztlichen Berufes befugt sind, in das Bundesgebiet verbracht werden,
 - 5. Arzneiwaren, bei denen nachgewiesen wird, dass sie in Durchführung von Hilfsmaßnahmen in Katastrophenfällen eingeführt werden,
 - 6. Arzneispezialitäten, die in einer dem üblichen persönlichen Bedarf des Reisenden oder dem Bedarf eines mitreisenden Tieres entsprechenden Menge bei der Einreise mitgeführt werden,
