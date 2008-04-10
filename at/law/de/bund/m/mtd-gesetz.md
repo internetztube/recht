@@ -39,7 +39,7 @@ language_status: "official"
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078424","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40097347","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -57,16 +57,18 @@ Berufsberechtigung
 (4) Einem Diplom gemäß Abs. 1 Z 3 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für den entsprechenden gehobenen medizinisch-technischen Dienst gleichgehalten, sofern dieser
 - 1. unter der Leitung eines (einer) Angehörigen des entsprechenden gehobenen medizinisch-technischen Dienstes steht und
 - 2. der Verordnung gemäß Abs. 5 entspricht.
+(4a) Die Urkunde gemäß Abs. 4 hat die entsprechende Berufsbezeichnung (§ 10) zu enthalten.
 (5) Der (Die) Bundesminister (Bundesministerin) für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 4 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen.
 (6) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
-- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu übermitteln und
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Änderung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
+- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu übermitteln und
 - 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in den gehobenen medizinisch-technischen Diensten im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu erstatten.
+Bei Änderung von Fachhochschul-Bachelorstudiengängen, die die Anforderungen der Verordnung gemäß Abs. 5 nur geringfügig betreffen, kann der Fachhochschulrat von der Beiziehung von Sachverständigen absehen, sofern der (die) Bundesminister(in) für Gesundheit, Familie und Jugend diesem zustimmt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12135885","since":"1992-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40097349","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-§ 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1973, BGBl. Nr. 50/1974, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
+§ 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1994, BGBl. Nr. 194, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
 
 ## § 5
@@ -699,14 +701,14 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 2. Lehrgänge gemäß § 40a leg. cit. den gemäß § 32 Abs. 1 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer Ausbildung gewährleisten, die die jeweiligen Berufserfordernisse ausreichend berücksichtigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40021264","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40097357","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-4. Abschnitt
-Strafbestimmungen
+**4. Abschnitt**
+**Strafbestimmungen**
 § 33. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit in den gehobenen medizinisch-technischen Diensten im Bereich der Humanmedizin ausübt, ohne hiezu berechtigt zu sein oder jemanden der hiezu nicht berechtigt ist zu einer derartigen Tätigkeit heranzieht;
 - 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 10 Abs. 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
-- 3. den Bestimmungen des § 7b, § 8 Abs. 4, § 10 Abs. 4, § 11, § 11a, § 11b oder § 11c zuwiderhandelt.
+- 3. den Bestimmungen des § 7b, § 8 Abs. 4, § 8a Abs. 2 oder 3, § 10 Abs. 4, § 11, § 11a, § 11b oder § 11c zuwiderhandelt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12135915","since":"1992-09-01"} -->
@@ -723,12 +725,44 @@ Strafbestimmungen
 § 34a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2004 anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12135916","since":"1992-09-01"} -->
+<!-- {"label":"§ 35","id":"NOR40097359","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-§ 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
+§ 35. Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich § 3 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 der (die) Bundesminister(in) für Wissenschaft und Forschung,
+- 2. im Übrigen der (die) Bundesminister(in) für Gesundheit, Familie und Jugend, hinsichtlich § 3 Abs. 4 bis 6 sowie §§ 6c bis 6e bei Durchführung der Eignungsprüfung an oder des Anpassungslehrgangs an oder in Verbindung mit einem Fachhochschul-Bachelorstudiengang im Einvernehmen mit dem (der) Bundesminister(in) für Wissenschaft und Forschung
+betraut.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40097360","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Umsetzung von Gemeinschaftsrecht**
+§35a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr.L363 vom 20.12.2006S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr.L114 vom 30.04.2002S. 6, BGBl.III Nr.133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr.L89 vom 28.03.2006S. 30, BGBl.III Nr.162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr.L16 vom 23.01.2004S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr.1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr.L158 vom 30.04.2004S. 77, in der berichtigten Fassung, ABl. Nr.L229 vom 29.06.2004S. 35;
+in österreichisches Recht umgesetzt.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40097361","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Verweisungen**
+§ 35b. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Durch dieses Bundesgesetz werden das 1. Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
+- 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
+- 4. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
+- 5. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 6. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
+- 7. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 8. Psychologengesetz, BGBl. Nr. 360/1990,
+- 9. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 10. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
+- 11. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
+nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40066119","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 36","id":"NOR40097362","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 Inkrafttreten
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -742,3 +776,8 @@ Inkrafttreten
 - 1. § 3 Abs. 3 Z 3 und § 6b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2004 und
 - 2. § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2005
 in Kraft.
+(9) Mit 20. Oktober 2007 treten § 6b und § 8 Abs. 7 sowie §§ 6c bis 6e, 8a und 8b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 572008 in Kraft.
+(10) Mit 1. Juli 2008 treten
+- 1. § 3 Abs. 3 Z 2 und 2a und § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
+- 2. §§ 6 und 6a samt Überschriften und im Inhaltsverzeichnis die Zeilen „§ 6 ... Nostrifikation“ und „§ 6a ...
+Ergänzungsausbildung und -prüfung“ außer Kraft.
