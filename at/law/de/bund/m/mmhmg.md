@@ -28,6 +28,17 @@ geregelt.
 (5) Auf die Ausübung der Berufe des medizinischen Masseurs und des Heilmasseurs findet die Gewerbeordnung 1994 GewO 1994, BGBl. Nr. 194, keine Anwendung.
 (6) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „medizinischer Masseur“ lautet „medizinische Masseurin“. Die weibliche Form von „Heilmasseur“ lautet „Heilmasseurin“.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40097322","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Umsetzung von Gemeinschaftsrecht**
+§ 1a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+in österreichisches Recht umgesetzt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40037412","since":"2003-04-01"} -->
 
@@ -1077,7 +1088,7 @@ beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wen
 (3) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40037488","since":"2003-04-01"} -->
+<!-- {"label":"§ 78","id":"NOR40097335","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen, gewerberechtliche Bestimmungen sowie Übergangs- und Schlussbestimmungen**
@@ -1087,7 +1098,7 @@ beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wen
 § 78. (1) Wer
 - 1. berufsmäßig eine unter dieses Bundesgesetz fallende Tätigkeit ausübt, ohne hiezu berechtigt zu sein, oder jemanden, der hiezu nicht berechtigt ist, zu einer derartigen Tätigkeit heranzieht oder
 - 2. eine Tätigkeit unter einer unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung ausübt, ohne hiezu berechtigt zu sein, oder
-- 3. einer oder mehreren in § 1 Abs. 2, § 2, § 3, § 4, § 6 Abs. 3, § 31 Abs. 4, § 32, § 33, § 34, § 35 Abs. 1, § 44, § 46 Abs. 4, 5 oder 6 oder § 61 Abs. 4
+- 3. einer oder mehreren in § 1 Abs. 2, § 2, § 3, § 4, § 6 Abs. 3, § 31 Abs. 4, § 32, § 33, § 34, § 35 Abs. 1, § 44, § 46 Abs. 4, 5 oder 6 oder, § 46a Abs. 2 oder 3 § 61 Abs. 4
 enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 
@@ -1113,17 +1124,17 @@ erworben haben, erbringen nach Ablegung der Unternehmerprüfung gemäß § 23 Ge
 (2) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „Heilbademeister und Heilmasseur“ gemäß dem MTF-SHD-G besitzen, sind zur Ausübung der Spezialqualifikation der Hydro- und Balneotherapie und zur Führung der Zusatzbezeichnung „medizinischer Bademeister“/“medizinische Bademeisterin“ in Klammer berechtigt.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40037491","since":"2003-04-01"} -->
+<!-- {"label":"§ 81","id":"NOR40097336","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-**Spezialqualifikation - Elektrotherapie**
-§ 81. (1) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als “Heilbademeister und Heilmasseur” gemäß dem MTF-SHD-G besitzen, sind berechtigt, bis zum Ablauf des dritten dem In-Kraft-Treten folgenden Jahres zu einer kommissionellen Prüfung im Bereich der Spezialqualifikation Elektrotherapie anzutreten.
+**Spezialqualifikation Elektrotherapie**
+§ 81. (1) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „Heilbademeister und Heilmasseur“ gemäß dem MTF-SHD-G besitzen, sind berechtigt, bis zum Ablauf des dritten dem In-Kraft-Treten folgenden Jahres zu einer kommissionellen Prüfung im Bereich der Spezialqualifikation Elektrotherapie anzutreten.
 (2) Die Prüfung ist durch die Österreichische Ärztekammer in Zusammenarbeit mit den Ärztekammern in den Bundesländern zu organisieren und vor einer Prüfungskommission abzulegen, welcher folgende Personen angehören:
 - 1. ein von der Österreichischen Ärztekammer namhaft gemachter Facharzt für physikalische Medizin,
 - 2. ein fachkundiger Berufsvertreter, namhaft gemacht von der gesetzlichen Interessenvertretung der Dienstnehmer, und
 - 3. ein fachkundiger Berufsvertreter, namhaft gemacht von der gesetzlichen Interessenvertretung der Dienstgeber.
-(3) Personen, die die Prüfung gemäß Abs. 1 mit Erfolg abgelegt haben, ist ein Zeugnis, in dem jedenfalls die gesetzliche Grundlage für die Antrittsberechtigung, der Prüfungserfolg sowie die Zusatzbezeichnung “Elektrotherapie” in Klammer anzuführen sind, auszustellen.
-(3) Die kommissionelle Prüfung gemäß Abs. 1 darf zweimal wiederholt werden. Wird die zweite Wiederholungsprüfung nicht erfolgreich absolviert, ist die Absolvierung der Spezialqualifikationsausbildung in Elektrotherapie zulässig. In diesem Fall ist eine Anrechnung ausgeschlossen.
-(4) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als “Heilbademeister und Heilmasseur” gemäß dem MTF-SHD-G besitzen, dürfen bis zum Ablauf des dritten dem In-Kraft-Treten folgenden Jahres die Spezialqualifikation Elektrotherapie berufsmäßig bereits vor Absolvierung der Prüfung gemäß Abs. 1 ausüben. Nach diesem Zeitpunkt erlischt die Berufsberechtigung.
+(3) Personen, die die Prüfung gemäß Abs. 1 mit Erfolg abgelegt haben, ist ein Zeugnis, in dem jedenfalls die gesetzliche Grundlage für die Antrittsberechtigung, der Prüfungserfolg sowie die Zusatzbezeichnung „Elektrotherapie“ in Klammer anzuführen sind, auszustellen.
+(4) Die kommissionelle Prüfung gemäß Abs. 1 darf zweimal wiederholt werden. Wird die zweite Wiederholungsprüfung nicht erfolgreich absolviert, ist die Absolvierung der Spezialqualifikationsausbildung in Elektrotherapie zulässig. In diesem Fall ist eine Anrechnung ausgeschlossen.
+(5) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „Heilbademeister und Heilmasseur“ gemäß dem MTF-SHD-G besitzen, dürfen bis zum Ablauf des dritten dem In-Kraft-Treten folgenden Jahres die Spezialqualifikation Elektrotherapie berufsmäßig bereits vor Absolvierung der Prüfung gemäß Abs. 1 ausüben. Nach diesem Zeitpunkt erlischt die Berufsberechtigung.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40037492","since":"2003-04-01"} -->
@@ -1210,10 +1221,11 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40056559","since":"2004-10-07","amended_by":"BGBl. I Nr. 119/2004"} -->
+<!-- {"label":"§ 89","id":"NOR40097337","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
 (2) §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3 treten mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, frühestens jedoch mit In-Kraft-Treten dieses Bundesgesetzes in Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft.
 (4) § 82a in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2003 tritt mit 1. April 2003 in Kraft.
+(5) Mit 20. Oktober 2007 treten §§ 10, 11 und 12 Abs. 6, 39 bis 41, 42 Abs. 6, 46 Abs. 4, 46a samt Überschrift, 63, 64 und 65 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft.
