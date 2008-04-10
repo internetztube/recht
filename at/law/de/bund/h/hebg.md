@@ -24,9 +24,9 @@ language_status: "official"
 (3) Die Führung einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 und 2 oder die Führung anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12137375","since":"1994-04-29"} -->
+<!-- {"label":"§ 2","id":"NOR40097174","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Tätigkeitsbereich
+**Tätigkeitsbereich**
 § 2. (1) Der Hebammenberuf umfaßt die Betreuung, Beratung und Pflege der Schwangeren, Gebärenden und Wöchnerin, die Beistandsleistung bei der Geburt sowie die Mitwirkung bei der Mutterschafts- und Säuglingsfürsorge.
 (2) Bei der Ausübung des Hebammenberufes sind eigenverantwortlich insbesondere folgende Tätigkeiten durchzuführen:
 - 1. Information über grundlegende Methoden der Familienplanung;
@@ -41,7 +41,18 @@ Tätigkeitsbereich
 - 10. Pflege der Wöchnerin, Überwachung des Zustandes der Mutter nach der Geburt und Erteilung zweckdienlicher Ratschläge für die bestmögliche Pflege des Neugeborenen;
 - 11. Durchführung der von der Ärztin/vom Arzt verordneten Maßnahmen;
 - 12. Abfassen der erforderlichen schriftlichen Aufzeichnungen.
-(3) Das Ärztegesetz 1984, BGBl. Nr. 373, das Krankenpflegegesetz, BGBl. Nr. 102/1961, das MTD-Gesetz, BGBl. Nr. 460/1992, das Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in ihrer jeweils geltenden Fassung, werden durch dieses Bundesgesetz nicht berührt.
+(3) Durch dieses Bundesgesetz werden das 1. Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
+- 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
+- 4. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 5. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
+- 6. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 7. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 8. Psychologengesetz, BGBl. Nr. 360/1990,
+- 9. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 10. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
+- 11. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
+nicht berührt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12137376","since":"1994-04-29"} -->
@@ -155,9 +166,9 @@ Berufsberechtigung
 - 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40076144","since":"2006-03-31","amended_by":"BGBl. I Nr. 43/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40097175","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Qualifikationsnachweis - Inland
+**Qualifikationsnachweis - Inland**
 § 11. (1) Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
 - 1. einer Hebammenakademie nach den Bestimmungen dieses Bundesgesetzes oder
 - 2. einer Bundeshebammenlehranstalt nach dem Hebammengesetz 1963, BGBl. Nr. 3/1964, oder
@@ -165,11 +176,16 @@ Qualifikationsnachweis - Inland
 (2) Einem Diplom im Sinne des Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für die Ausbildung zur Hebamme gleichgehalten, sofern dieser
 - 1. unter der Leitung einer Hebamme steht und
 - 2. der Verordnung gemäß Abs. 3 entspricht.
+(2a) Die Urkunde gemäß Abs. 2 hat
+- 1. die Berufsbezeichnung „Hebamme“ und
+- 2. den Hinweis „Diplom gemäß Anhang V Nr. 5.5.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen“
+zu enthalten.
 (3) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 2 unter Zugrundelegung der europarechtlichen Regelungen nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildung durch Verordnung festzulegen.
 (4) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
-- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu übermitteln und
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Änderung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
+- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu übermitteln und
 - 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu erstatten.
+Bei Änderungen von Fachhochschul-Bachelorstudiengängen, die die Anforderungen der Verordnung gemäß Abs. 2 nur geringfügig betreffen, kann der Fachhochschulrat von der Befassung der Sachverständigen absehen, sofern die Bundesministerin/der Bundesminister für Gesundheit, Familie und Jugend diesem zustimmt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40097177","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -283,10 +299,10 @@ Ergänzungsausbildung und -prüfung
 erfolgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40029548","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40097181","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Freiberufliche Berufsausübung
-§ 19. (1) Für die freiberufliche Berufsausübung gemäß § 18 Z 1 ist ein Berufssitz in Österreich erforderlich.
+**Freiberufliche Berufsausübung**
+§ 19. (1) Für die freiberufliche Berufsausübung gemäß § 18 Z 1 ist ein Berufssitz in Österreich erforderlich. Für die vorübergehende freiberufliche Berufsausübung gemäß § 21 ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 (2) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
 (3) Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird.
 (4) Jede Begründung und Änderung eines Berufssitzes ist dem Österreichischen Hebammengremium anzuzeigen.
@@ -550,25 +566,29 @@ eingerichtet werden.
 (3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40029550","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40097185","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Wirkungskreis
+**Wirkungskreis**
 § 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
 (2) Das Österreichische Hebammengremium hat insbesondere folgende Aufgaben:
 - 1. Führen eines Verzeichnisses aller zur Berufsausübung in Österreich berechtigten Hebammen (Hebammenregister);
 - 2. Ausstellen von Hebammenausweisen gemäß § 16;
-- 3. Ausstellen der Bescheinigungen gemäß § 21 Abs. 4; Zulassung zur Berufsausübung gemäß § 12;
+- 3. Zulassung zur Berufsausübung gemäß § 12, Entgegennahme von Meldungen und Ausstellung von Bescheinigungen gemäß § 21;
 - 4. Erstellen von Richtlinien für die Veranstaltung von Fortbildungskursen gemäß § 37 sowie Sorgetragung für deren Durchführung;
 - 5. Erstellen von Dokumentationsrichtlinien für freiberuflich tätige Hebammen;
 - 6. Zurverfügungstellen von Informationen über sanitätsrechtliche Vorschriften an Hebammen aus dem Europäischen Wirtschaftsraum, die ihren Beruf in Österreich ausüben;
 - 7. Erstatten von Berichten, Gutachten und Vorschlägen in allen Fragen des Hebammenwesens über Aufforderung der Behörden, Erstatten von Stellungnahmen über Entwürfe von Gesetzen, Verordnungen und anderen Vorschriften, die den Hebammenstand berühren;
 - 8. Abschluß von Verträgen zur Regelung der Beziehungen der Hebammen zu den Trägern der Sozialversicherung;
 - 9. Dokumentation über die Fortbildung der Hebammen.
+(2a) Das Österreichische Hebammengremium hat
+- 1. die Aufgaben gemäß Abs. 2 Z 1 bis 3 im übertragenen Wirkungsbereich und
+- 2. die Aufgaben gemäß Abs. 2 Z 4 bis 9 im eigenen Wirkungsbereich
+wahrzunehmen.
 (3) Das Österreichische Hebammengremium hat alljährlich bis spätestens 30. Juni eines jeden Jahres dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz Berichte sowie Vorschläge zur Behebung wahrgenommener Mängel zu erstatten.
 (4) Das Österreichische Hebammengremium ist im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Hebammen ermächtigt. Eine Weitergabe dieser Daten ist untersagt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40097188","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40097189","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 Verhältnis zu Behörden und zur Sozialversicherung
 § 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu dem gleichen Verhalten verpflichtet.
@@ -709,6 +729,12 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann gesetzwidrige Beschlüsse der Organe des Österreichischen Hebammengremiums aufheben.
 (4) Die Organe des Österreichischen Hebammengremiums gemäß § 45 Z 2 und 3 sind vom Bundesminister für soziale Sicherheit und Generationen abzuberufen, wenn sie ihre Befugnisse überschreiten, ihre Aufgaben vernachlässigen oder beschlussunfähig werden. Bei Abberufung des Gremialvorstandes hat der Bundesminister für soziale Sicherheit und Generationen einen Regierungskommissär zu ernennen und mit der provisorischen Geschäftsführung bis zur Durchführung der Wahlen zu betrauen. Bei Abberufung des Präsidiums ist § 49 Abs. 6 anzuwenden.
 
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40097191","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Weisungsrecht**
+§ 53a. Das Österreichische Hebammengremium ist im übertragenen Wirkungsbereich an die Weisungen der Bundesministerin/des Bundesministers für Gesundheit, Familie und Jugend gebunden.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12143759","since":"2002-01-01","amended_by":"BGBl. I Nr. 116/1999"} -->
 
@@ -717,13 +743,13 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 § 54. (Anm.: tritt mit Ablauf des 31. Dezember 2001 außer Kraft)
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40031687","since":"2003-01-01","amended_by":"BGBl. I Nr. 92/2002"} -->
+<!-- {"label":"§ 54a","id":"NOR40097193","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 § 54a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
 - 2. jemanden, der eine Tätigkeit als Hebamme ausübt, ohne nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht, oder
 - 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
-- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2 und 4, § 20, § 21 Abs. 1, § 42 Abs. 2 oder § 51
+- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2 und 4, § 20, § 21 Abs. 2 und 3, § 42 Abs. 2 oder § 51
 enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
@@ -785,6 +811,12 @@ Umsetzung von Gemeinschaftsrecht
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr.1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr.L158 vom 30.04.2004S. 77, in der berichtigten Fassung, ABl. Nr.L229 vom 29.06.2004S. 35;
 in österreichisches Recht umgesetzt.
 
+## § 61c
+<!-- {"label":"§ 61c","id":"NOR40097198","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+
+**Verweisungen**
+§ 61c. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40031688","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
 
@@ -797,16 +829,23 @@ in österreichisches Recht umgesetzt.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40066134","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 62a","id":"NOR40097200","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
 - 2. § 1 Abs. 2 und § 21 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2005
 in Kraft.
 (2) Mit 1. Mai 2004 tritt § 12 Abs. 5b, 5c, 5d, 5e und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2005 in Kraft.
+(3) Mit 20. Oktober 2007 treten §§ 12, 21, 41 Abs. 6 und 7 und 61b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft.
+(4) Mit 1. Juli 2008 treten
+- 1. §§ 13 und 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
+- 2. §§ 14, 14a und 15 samt Überschriften außer Kraft.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12137437","since":"1994-04-29"} -->
+<!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Vollziehung
-§ 63. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
+**Vollziehung**
+§ 63. Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 die Bundesministerin/der Bundesminister für Wissenschaft und Forschung,
+- 2. im Übrigen die Bundesministerin/der Bundesminister für Gesundheit, Familie und Jugend, hinsichtlich § 11 Abs. 2 bis 4 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Wissenschaft und Forschung
+betraut.
