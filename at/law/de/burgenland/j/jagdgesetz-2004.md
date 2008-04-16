@@ -194,13 +194,13 @@ Schongebiete sind zusammenhängende Teile der Eigen- oder Genossenschaftsjagdgeb
 (3) Wenn der Jagdausschuss die Zerlegung eines Genossenschaftsjagdgebietes in mehrere selbständige Genossenschaftsjagdgebiete vor dem 1. Februar des vorletzten Jagdjahres der laufenden Jagdperiode beschließt, hat die Bezirksverwaltungsbehörde diese Zerlegung dann zu verfügen, wenn sie im Interesse der Jagdwirtschaft sowie der Land- und Forstwirtschaft gelegen und durch die Gestaltung des Geländes gerechtfertigt ist, doch darf die Fläche keines dieser selbständigen Genossenschaftsjagdgebiete weniger als 500 ha betragen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40004743","since":"2005-02-01"} -->
+<!-- {"label":"§ 17","id":"LBG40008479","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 17**
 **Vorpachtrecht**
 (1) Anlässlich der Feststellung der Jagdgebiete hat die Bezirksverwaltungsbehörde auch die auf Grund der folgenden Bestimmungen wirksam werdenden Vorpachtrechte festzustellen.
 (2) Die oder der Eigenjagdberechtigte hat das Recht, die Jagd auf einem Jagdeinschluss vor allen anderen zu pachten.
-(3) Ein Jagdeinschluss ist gegeben, wenn ein das Ausmaß von 115 ha Jagdfläche nicht erreichender Teil eines Genossenschaftsjagdgebietes entweder von einem oder mehreren Eigenjagdgebieten dem ganzen Umfange nach so umschlossen wird, dass die umschließenden Teile eine für die zweckmäßige Ausübung der Jagd geeigneten Gestaltung und insbesondere Breite haben, oder wenn ein solcher Teil von einem oder mehreren Jagdgebieten dieser Gestaltung teilweise eingeschlossen wird um im Übrigen an ein oder mehrere Genossenschaftsjagdgebiete oder an ein fremdes Staatsgebiet angrenzt.
+(3) Ein Jagdeinschluss ist gegeben, wenn ein das Ausmaß von 115 ha Jagdfläche nicht erreichender Teil eines Genossenschaftsjagdgebietes entweder von einem oder mehreren Eigenjagdgebieten dem ganzen Umfange nach so umschlossen wird, dass die umschließenden Teile eine für die zweckmäßige Ausübung der Jagd geeignete Gestaltung und insbesondere Breite haben, oder wenn ein solcher Teil von einem oder mehreren Jagdgebieten dieser Gestaltung teilweise eingeschlossen wird und im Übrigen an ein oder mehrere Genossenschaftsjagdgebiete oder an ein fremdes Staatsgebiet angrenzt.
 (4) Wird von der oder dem Eigenjagdberechtigten ein Vorpachtrecht begehrt, so kann der Jagdausschuss beantragen, dass bei Feststellung des Vorpachtrechtes (Abs. 1) möglichst gleich große und möglichst gleichwertige Grundflächen des Eigenjagdgebietes für die Dauer der folgenden Jagdperiode dem Genossenschaftsjagdgebiet angeschlossen werden (Flächentausch).
 (5) Der Jagdausschuss hat den Antrag auf Flächentausch innerhalb von drei Wochen nach Bekanntgabe der Geltendmachung des Vorpachtrechtes zu stellen. Die oder der Eigenjagdberechtigte kann innerhalb von weiteren drei Wochen nach Bekanntgabe des Antrages auf Flächentausch auf sein Vorpachtrecht verzichten.
 (6) Bleibt beim Flächentausch ein Flächenunterschied bestehen, so gilt Abs. 10 sinngemäß.
@@ -249,13 +249,13 @@ Die nach Maßgabe der Bestimmungen der §§ 16 und 19 Abs. 2 bis 5 getroffenen V
 (5) Der oder dem Jagdausübungsberechtigten steht die Befugnis zu, sich das Wild, das sich auf den in den Abs. 1 und 2 bezeichneten Grundflächen gefangen hat oder dort gefallen oder verendet ist, sowie etwa dort aufgefundene Abwurfstangen und Eier des Federwildes anzueignen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40004748","since":"2005-02-01"} -->
+<!-- {"label":"§ 22","id":"LBG40008480","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **III. Hauptstück**
 **Verwaltung der Genossenschaftsjagd**
 **§ 22**
 **Jagdgenossenschaft**
-Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach den Bestimmungen des § 14 Abs. 4 Z 2 festgestellten Genossenschaftsjagdgebiet gehören, bilden eine Jagdgenossenschaft. Diese ist nach Maßgabe der folgenden Bestimmungen zur Ausübung der Jagd auf dem Genossenschaftsjagdgebiet (Genossenschaftsjagd) befugt.
+Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach den Bestimmungen des § 14 Abs. 4 Z 2 festgestellten Genossenschaftsjagdgebiet gehören, bilden eine Jagdgenossenschaft. Diese ist eine Körperschaft öffentlichen Rechts und nach Maßgabe der folgenden Bestimmungen zur Ausübung der Jagd auf dem Genossenschaftsjagdgebiet (Genossenschaftsjagd) befugt.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40004749","since":"2005-02-01"} -->
@@ -339,7 +339,7 @@ Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach d
 Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und das Wahlverfahren, insbesondere über die Bildung der Wahlkommissionen, die Anlage der Wahlliste, das Einspruchsverfahren gegen die Wahlliste, die Ausschreibung der Wahl, die Wahlvorschläge, das Abstimmungsverfahren, das Ermittlungsverfahren und die Anfechtung der Wahl werden durch die von der Landesregierung im Verordnungswege zu erlassende Wahlordnung für den Jagdausschuss getroffen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40004757","since":"2005-02-01"} -->
+<!-- {"label":"§ 31","id":"LBG40008481","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 31**
 **Geschäftsführung des Jagdausschusses**
@@ -352,8 +352,8 @@ Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und 
 (7) Die Mitglieder des Jagdausschusses haben an den Sitzungen teilzunehmen. Ist ein gewähltes Mitglied an der Teilnahme verhindert, so hat es dies der Obfrau oder dem Obmann mitzuteilen und kann eine Ersatzperson seiner wahlwerbenden Gruppe unter Hinweis auf die Tagesordnung mit der Vertretung betrauen.
 (8) Ein Mitglied des Jagdausschusses ist von der Beratung und Beschlussfassung ausgeschlossen, wenn es durch die Beschlussfassung von einer Verpflichtung befreit oder wenn ihm ein Vorteil zugewendet werden soll oder wenn die Beschlussfassung die Vornahme eines Rechtsgeschäftes oder die Einleitung oder Erledigung eines Rechtsstreites zwischen ihm und der Jagdgenossenschaft betrifft. Das gleiche gilt, wenn sich die Beschlussfassung des Jagdausschusses hinsichtlich dieser Angelegenheiten auf die Ehegattin oder den Ehegatten eines Jagdausschussmitgliedes oder auf Verwandte oder Verschwägerte bis einschließlich des zweiten Grades bezieht.
 (9) Den Mitgliedern der Jagdgenossenschaft ist die Teilnahme an den Sitzungen des Jagdausschusses gestattet. Bei der Verpachtung der Genossenschaftsjagd ist über Verlangen eines Mitgliedes des Jagdausschusses geheim abzustimmen.
-(10) Die Beschlüsse des Jagdausschusses, ausgenommen die Beschlüsse nach Abs. 3 und §§ 42 Abs. 2 und 52 Abs. 6, werden mit Stimmenmehrheit gefasst. Bei Stimmengleichheit gibt die Stimme der Obfrau oder des Obmannes den Ausschlag. Über die Beratung und Abstimmung des Jagdausschusses ist eine Niederschrift aufzunehmen, die auch den Ort und das Datum der Sitzung sowie die Namen der Sitzungsteilnehmerinnen und - teilnehmer und die Verhandlungsgegenstände zu enthalten hat. Sie ist vom Vorsitz, der Schriftführerin oder dem Schriftführer und zwei weiteren Jagdausschussmitgliedern, die an der Sitzung teilgenommen haben und die möglichst verschiedenen wahlwerbenden Gruppen anzugehören haben, zu unterfertigen und durch sechs Jahre nach Ablauf der Jagdperiode aufzubewahren. Die Beschlüsse sind unverzüglich an der Amtstafel der Gemeinde zwei Wochen hindurch kundzumachen.
-(11) Die Bezirksverwaltungsbehörde hat Beschlüsse des Jagdausschusses, die gegen Gesetze verstoßen, aufzuheben. Gegen Bescheide der Bezirkshauptmannschaften ist eine Berufung zulässig. Die Aufhebung eines Beschlusses des Jagdausschusses ist nicht mehr zulässig, wenn seit der Beschlussfassung mehr als drei Jahre verstrichen sind. Die Bezirksverwaltungsbehörde kann ferner Maßnahmen, zu deren Durchführung die Obfrau oder der Obmann oder der Jagdausschuss berufen sind, auf Kosten der Jagdgenossenschaft selbst durchführen, wenn diese Maßnahmen trotz Aufforderung binnen einer angemessenen Frist vom Jagdausschuss nicht durchgeführt wurden und der Jagdgenossenschaft ansonsten Nachteile erwachsen würden. Hiebei kann von der Bezirksverwaltungsbehörde auch eine geeignete Verwalterin oder Verwalter bestellt werden.
+(10) Die Beschlüsse des Jagdausschusses, ausgenommen die Beschlüsse nach Abs. 3 und §§ 42 Abs. 2 und 52 Abs. 6, werden mit Stimmenmehrheit gefasst. Bei Stimmengleichheit gibt die Stimme der Obfrau oder des Obmannes den Ausschlag. Über die Beratung und Abstimmung des Jagdausschusses ist eine Niederschrift aufzunehmen, die auch den Ort und das Datum der Sitzung sowie die Namen der Sitzungsteilnehmerinnen und -teilnehmer und die Verhandlungsgegenstände zu enthalten hat. Sie ist vom Vorsitz, der Schriftführerin oder dem Schriftführer und zwei weiteren Jagdausschussmitgliedern, die an der Sitzung teilgenommen haben und die möglichst verschiedenen wahlwerbenden Gruppen anzugehören haben, zu unterfertigen und durch sechs Jahre nach Ablauf der Jagdperiode aufzubewahren. Die Beschlüsse sind unverzüglich an der Amtstafel der Gemeinde zwei Wochen hindurch kundzumachen.
+(11) Die Bezirksverwaltungsbehörde hat Beschlüsse des Jagdausschusses, die gegen Gesetze verstoßen, aufzuheben. Gegen Bescheide der Bezirkshauptmannschaften ist eine Berufung zulässig. Die Aufhebung eines Beschlusses des Jagdausschusses ist nicht mehr zulässig, wenn seit der Beschlussfassung mehr als drei Jahre verstrichen sind. Die Bezirksverwaltungsbehörde kann ferner Maßnahmen, zu deren Durchführung die Obfrau oder der Obmann oder der Jagdausschuss berufen sind, auf Kosten der Jagdgenossenschaft selbst durchführen, wenn diese Maßnahmen trotz Aufforderung binnen einer angemessenen Frist vom Jagdausschuss nicht durchgeführt wurden und der Jagdgenossenschaft ansonsten Nachteile erwachsen würden. Hiebei kann von der Bezirksverwaltungsbehörde auch eine geeignete Verwalterin oder ein geeigneter Verwalter bestellt werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG40004758","since":"2005-02-01"} -->
@@ -411,12 +411,12 @@ Zur Pachtung einer Genossenschaftsjagd sind nur zugelassen:
 (4) Liegt der Hauptwohnsitz der Pächterin oder des Pächters nicht im Verwaltungsbezirk oder in einem angrenzenden Verwaltungsbezirk, so ist von der Pächterin oder dem Pächter eine im Verwaltungsbezirk oder einem angrenzenden Verwaltungsbezirk wohnhafte Person als Vertretung zu bestellen und diese der Obfrau oder dem Obmann des Jagdausschusses und der Bezirksverwaltungsbehörde binnen vier Wochen nach Beginn des Pachtverhältnisses anzuzeigen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40004762","since":"2005-02-01"} -->
+<!-- {"label":"§ 36","id":"LBG40008482","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 36**
 **Jagdgesellschaft, juristische Person; Jagdleitung**
 (1) Wenn zwei oder mehrere physische Personen beabsichtigen, ein bestimmtes Jagdgebiet gemeinsam zu pachten, so haben sie schriftlich einen Gesellschaftsvertrag abzuschließen (Jagdgesellschaft). Die §§ 35 Abs. 2 und 63 Abs. 4 gelten für die Jagdgesellschafterinnen und Jagdgesellschafter sinngemäß.
-(2) Die Mitglieder der Jagdgesellschaft haben die Jagd unter einheitlicher Leitung auszuüben und zu diesem Zweck aus ihrer Mitte eine Jagdleiterin oder Jagdleiter zu bestellen, die oder der die Eignung zur Pachtung einer Genossenschaftsjagd gemäß § 35 Abs. 1 besitzt. Die übrigen Mitglieder müssen die Voraussetzungen des § 35 Abs. 1 Z 1 erbringen.
+(2) Die Mitglieder der Jagdgesellschaft haben die Jagd unter einheitlicher Leitung auszuüben und zu diesem Zweck aus ihrer Mitte eine Jagdleiterin oder einen Jagdleiter zu bestellen, die oder der die Eignung zur Pachtung einer Genossenschaftsjagd gemäß § 35 Abs. 1 besitzt. Die übrigen Mitglieder müssen die Voraussetzungen des § 35 Abs. 1 Z 1 erbringen.
 (3) Der Gesellschaftsvertrag hat sämtliche Mitglieder der Jagdgesellschaft mit Namen, Geburtsdaten, Beruf und Wohnsitz, die bestellte Jagdleiterin oder den bestellten Jagdleiter sowie das Jagdgebiet zu enthalten. Im Gesellschaftsvertrag muss die Verpflichtung vorgesehen werden, Mitglieder aus der Jagdgesellschaft auszuschließen, denen die Jagdkarte rechtskräftig verweigert oder entzogen worden ist oder die nicht im Besitz einer gültigen Jagdkarte sind.
 (4) Zum Abschluss des Pachtvertrages namens der Mitglieder der Jagdgesellschaft kann jedes Mitglied bevollmächtigt werden. Dieses Mitglied hat sich der Obfrau oder dem Obmann des Jagdausschusses gegenüber vor Beginn der öffentlichen Versteigerung, bei einer Verpachtung im Wege des freien Übereinkommens vor Eingehen in die Vertragsverhandlungen durch Vorlage einer schriftlichen Vollmacht sowie des Gesellschaftsvertrages auszuweisen.
 (5) Auf jede Jagdgesellschafterin oder jeden Jagdgesellschafter müssen mindestens 115 ha Jagdfläche entfallen.
@@ -430,7 +430,7 @@ Zur Pachtung einer Genossenschaftsjagd sind nur zugelassen:
 (9) Der Ausschluss eines Gesellschaftsmitgliedes bedarf der Zustimmung des Jagdausschusses und ist der Bezirksverwaltungsbehörde anzuzeigen. Wenn die Jagdleiterin oder der Jagdleiter ausscheidet und kein anderes den Voraussetzungen des § 35 Abs. 1 entsprechendes Mitglied zur Jagdleiterin oder zum Jagdleiter bestellt wird, oder wenn die verbleibenden Mitglieder infolge des Ausscheidens eines oder mehrerer Mitglieder aus der Jagdgesellschaft den Voraussetzungen des § 35 Abs. 2 nicht mehr entsprechen, hat die Bezirksverwaltungsbehörde das Pachtverhältnis aufzulösen. Mit Zustimmung des Jagdausschusses kann das Pachtverhältnis mit einem verbleibenden Mitglied der Jagdgesellschaft bis zur Aufnahme eines oder mehrerer neuer Mitglieder drei Monate hindurch fortgesetzt werden.
 (10) Die Mitglieder der Jagdgesellschaft haften rücksichtlich aller, während der Zeit ihrer Mitgliedschaft aus der Jagdpachtung gegenüber der Jagdgenossenschaft hervorgehenden Verbindlichkeiten, insbesondere auch für den Jagd- und Wildschaden, zur ungeteilten Hand. In gleicher Weise haften die Mitglieder der Jagdgesellschaft auch für Geldstrafen, die der Jagdleiterin oder dem Jagdleiter wegen Nichterfüllung einer die Jagdgesellschaft als Jagdpächterin oder Jagdpächter treffenden Handlungs- oder Unterlassungspflicht auferlegt werden.
 (11) Die Mitglieder der Jagdgesellschaft haben, sofern die Jagdleiterin oder der Jagdleiter nicht in dem Verwaltungsbezirk, in dem das Jagdgebiet gelegen ist, oder in einem angrenzenden Verwaltungsbezirk den Hauptwohnsitz hat, eine in diesem Verwaltungsbezirk oder angrenzenden Verwaltungsbezirk wohnhafte zur gemeinsamen Vertretung befugte Person zu bestellen und diese der Obfrau oder dem Obmann des Jagdausschusses und der Bezirksverwaltungsbehörde bekannt zu geben.
-(12) Juristische Personen sind zur Pachtung eines Genossenschaftsjagdgebietes zuzulassen, wenn sie eine Person mit der Jagdleitung betrauen, die die Voraussetzungen nach § 35 Abs. 1 und 2 erfüllt und die in allen Belangen der ordentlichen Jagdbetriebsführung vertretungsbefugt ist.
+(12) Juristische Personen sind zur Pachtung eines Genossenschaftsjagdgebietes zuzulassen, wenn sie eine Person mit der Jagdleitung betrauen, die die Voraussetzungen nach § 35 Abs. 1 und 2 erfüllt und die in allen Belangen der ordentlichen Jagdbetriebsführung vertretungsbefugt ist. Abs. 11 ist sinngemäß anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40004763","since":"2005-02-01"} -->
@@ -479,12 +479,11 @@ sind verboten und rechtsunwirksam.
 (11) Die Landesregierung hat durch Verordnung Muster für die Versteigerungsbedingungen, für die Kundmachung der Versteigerung, für die Versteigerungsniederschrift und die näheren Bestimmungen des Verfahrens festzusetzen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40004767","since":"2005-02-01"} -->
+<!-- {"label":"§ 41","id":"LBG40008483","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 41**
 **Anzeige der erfolgten Versteigerung**
-(1) Die im Wege der öffentlichen Versteigerung vorgenommene Verpachtung ist von der Obfrau oder dem Obmann des Jagsausschusses innerhalb von vier Wochen nach dem Tag der Zuschlagerteilung der Bezirksverwaltungsbehörde anzuzeigen.
-Der Anzeige sind anzuschließen:
+(1) Die im Wege der öffentlichen Versteigerung vorgenommene Verpachtung ist von der Obfrau oder dem Obmann des Jagdausschusses innerhalb von vier Wochen nach dem Tag der Zuschlagerteilung der Bezirksverwaltungsbehörde anzuzeigen. Der Anzeige sind anzuschließen:
 die Versteigerungsbedingungen,
 die Nachweise der Kundmachungen gemäß § 39 und
 die Versteigerungsniederschrift.
@@ -535,14 +534,14 @@ Wenn die Neuverpachtung einer Genossenschaftsjagd im Laufe einer Jagdperiode fü
 (2) Die öffentliche Versteigerung des Genossenschaftsjagdgebietes ist jedoch spätestens innerhalb dreier Monate nach Beginn der Jagdperiode neuerlich vorzunehmen und, wenn sie auch jetzt erfolglos geblieben ist, in der Folgezeit dann zu wiederholen, wenn sich begründete Aussichten für eine erfolgreiche Versteigerung ergeben.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40004772","since":"2005-02-01"} -->
+<!-- {"label":"§ 46","id":"LBG40008484","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 46**
 **Bestellung der Genossenschaftsjagdverwalterin oder des Genossenschaftsjagdverwalters**
 (1) Die Genossenschaftsjagdverwalterin oder der Genossenschaftsjagdverwalter ist durch den Jagdausschuss zu bestellen; die Bestellung ist der Bezirksverwaltungsbehörde unverzüglich anzuzeigen. Entspricht die Genossenschaftsjagdverwalterin oder der Genossenschaftsjagdverwalter nicht den Anforderungen gemäß Abs. 3, ist die Bestellung zu untersagen.
 (2) Unterlässt der Jagdausschuss die Bestellung innerhalb einer von der Bezirksverwaltungsbehörde festzusetzenden angemessenen Frist, so hat die Bezirksverwaltungsbehörde die Genossenschaftsjagdverwalterin oder den Genossenschaftsjagdverwalter zu bestellen.
-(3) Als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter können nur solche Personen bestellt werden, welche von der Erlangung einer Jagdkarte nicht ausgeschlossen sind (§ 67), nach ihrer bisherigen Betätigung die Gewähr für eine den Interessen der Jagdwirtschaft entsprechende Jagdausübung bieten und die Voraussetzungen für die Bestätigung als Jagdaufseherin oder Jagdaufseher (§ 75) erfüllen. Erfüllt die oder der in Aussicht genommene Jagdverwalterin oder Jagdverwalter die Voraussetzungen für die Bestellung als Jagdschutzorgan nicht, kann sie oder er dennoch als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter bestellt werden, wenn gleichzeitig eine geeignete Person als Jagdschutzorgan bestellt wird.
-(4) Wenn die Genossenschaftsjagdverwalterin oder der Genossenschaftsjagdverwalter in der Folge den gesetzlichen Anforderungen oder den ihm obliegenden Verpflichtungen nicht entspricht, hat die Bezirksverwaltungsbehörde über Antrag des Jagdausschusses oder von Amts wegen die Bestellung einer anderen Person als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter zu veranlassen, insofern sich nicht die Möglichkeit einer Versteigerung des Genossenschaftsjagdgebietes ergibt (§ 45 Abs. 2).
+(3) Als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter können nur solche Personen bestellt werden, welche von der Erlangung einer Jagdkarte nicht ausgeschlossen sind (§ 67), nach ihrer bisherigen Betätigung die Gewähr für eine den Interessen der Jagdwirtschaft entsprechende Jagdausübung bieten und die Voraussetzungen für die Bestätigung als Jagdaufseherin oder Jagdaufseher (§ 75) erfüllen. Werden diese Voraussetzungen für die Bestätigung als Jagdschutzorgan nicht erfüllt, kann sie oder er dennoch als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter bestellt werden, wenn gleichzeitig eine geeignete Person als Jagdschutzorgan bestellt wird.
+(4) Wenn die Genossenschaftsjagdverwalterin oder der Genossenschaftsjagdverwalter in der Folge den gesetzlichen Anforderungen oder den ihr oder ihm obliegenden Verpflichtungen nicht entspricht, hat die Bezirksverwaltungsbehörde über Antrag des Jagdausschusses oder von Amts wegen die Bestellung einer anderen Person als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter zu veranlassen, insofern sich nicht die Möglichkeit einer Versteigerung des Genossenschaftsjagdgebietes ergibt (§ 45 Abs. 2).
 
 ## § 47
 <!-- {"label":"§ 47","id":"LBG40004773","since":"2005-02-01"} -->
@@ -625,12 +624,12 @@ Die Bestimmungen des § 47 Abs. 3 bis 6 sind in allen Fällen anzuwenden, in den
 (2) Die Unterverpachtung ist außerdem an die Voraussetzung geknüpft, dass sie in dem zwischen der Jagdgenossenschaft und der Hauptpächterin oder dem Hauptpächter abgeschlossenen und bestätigten Jagdpachtvertrag vorgesehen wurde.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40004781","since":"2005-02-01"} -->
+<!-- {"label":"§ 55","id":"LBG40008485","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 55**
 **Ausfertigung des Pachtvertrages**
-(1) Nach Rechtswirksamkeit der Verpachtung ist zu deren Beurkundung unter Verwendung des von der Landesregierung im Verordnungswege festzusetzenden Vertragsmuster ein schriftlicher Pachtvertrag zu errichten. Dieser Pachtvertrag hat das Gebiet, auf das sich die Pachtung bezieht, unter Angabe des Ausmaßes zu bezeichnen, die Grundstücke, die das Schongebiet (§ 15) bilden, die Vertragsparteien, und, falls die Pächterin eine Jagdgesellschaft ist, sämtliche Gesellschafterinnen und Gesellschafter und die Jagdleiterin oder den Jagdleiter mit Namen und Hauptwohnsitz anzuführen und die Pachtdauer, den jährlichen Pachtbetrag sowie allfällige weitere Vereinbarungen der Vertragsparteien anzugeben. Dem Vordruck des Pachtvertrages ist eine Anlage beizugeben, in der alle für die Jagdausübung maßgebenden wesentlichen Bestimmungen dieses Gesetzes enthalten sind.
-(2) In den Pachtvertrag ist jedenfalls die Bestimmung aufzunehmen, dass die Jagdpächterin oder der Jagdpächter verpflichtet ist, bei Ablauf des Pachtverhältnisses das Jagdgebiet mit einem den örtlichen Verhältnissen entsprechenden Wildbestand der Jagdgenossenschaft zu übergehen.
+(1) Nach Rechtswirksamkeit der Verpachtung ist zu deren Beurkundung unter Verwendung des von der Landesregierung im Verordnungswege festzusetzenden Vertragsmusters ein schriftlicher Pachtvertrag zu errichten. Dieser Pachtvertrag hat das Gebiet, auf das sich die Pachtung bezieht, unter Angabe des Ausmaßes zu bezeichnen, die Grundstücke, die das Schongebiet (§ 15) bilden, die Vertragsparteien, und, falls die Pächterin eine Jagdgesellschaft ist, sämtliche Gesellschafterinnen und Gesellschafter und die Jagdleiterin oder den Jagdleiter mit Namen und Hauptwohnsitz anzuführen und die Pachtdauer, den jährlichen Pachtbetrag sowie allfällige weitere Vereinbarungen der Vertragsparteien anzugeben. Dem Vordruck des Pachtvertrages ist eine Anlage beizugeben, in der alle für die Jagdausübung maßgebenden wesentlichen Bestimmungen dieses Gesetzes enthalten sind.
+(2) In den Pachtvertrag ist jedenfalls die Bestimmung aufzunehmen, dass die Jagdpächterin oder der Jagdpächter verpflichtet ist, bei Ablauf des Pachtverhältnisses das Jagdgebiet mit einem den örtlichen Verhältnissen entsprechenden Wildbestand der Jagdgenossenschaft zu übergeben.
 (3) Der Pachtvertrag ist der Obfrau oder dem Obmann und einem Mitglied des Jagdausschusses, das womöglich einer anderen Wahlpartei anzugehören hat, sowie von der Pächterin oder dem Pächter, bei Jagdgesellschaften von allen Gesellschafterinnen und Gesellschaftern, zu unterfertigen und sodann der Bezirksverwaltungsbehörde vorzulegen.
 (4) Die Bezirksverwaltungsbehörde hat den Pachtvertrag zu überprüfen und, wenn er keine gesetzwidrigen Vereinbarungen enthält, diesen Umstand auf der Vertragsausfertigung zu bestätigen.
 
@@ -653,7 +652,7 @@ Die Bestimmungen des § 47 Abs. 3 bis 6 sind in allen Fällen anzuwenden, in den
 (4) Besitzen die Erbinnen und Erben (Legatarinnen und Legatare) nicht die Fähigkeit zur Pacht, so darf das gepachtete Jagdrecht nur durch Bestellung einer oder eines von ihnen namhaft gemachten Jagdverwalterin oder Jagdverwalters ausgeübt werden. Die Bestellung hat durch die Bezirksverwaltungsbehörde zu erfolgen. Die Bestimmungen des § 46 Abs. 2 sind anzuwenden. Wenn die Jagdverwalterin oder der Jagdverwalter in der Folge den gesetzlichen Anforderungen nicht mehr entspricht, haben die Erbinnen und Erben eine andere Person mit der Jagdverwaltung zu betrauen und namhaft zu machen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40004784","since":"2005-02-01"} -->
+<!-- {"label":"§ 58","id":"LBG40008486","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 58**
 **Auflösung des Pachtvertrages**
@@ -662,7 +661,7 @@ Die Verpachtung einer Genossenschaftsjagd ist von der Bezirksverwaltungsbehörde
 - 2. als Einzelpächterin oder Einzelpächter die Fähigkeit zur Erlangung einer Jagdkarte verloren hat (§ 67);
 - 3. die Fähigkeit zur Jagdpachtung verloren hat (§§ 35 und 36);
 - 4. die Kaution oder deren Ergänzung (§ 49) oder den Pachtbetrag trotz wiederholter Aufforderung durch die Bezirksverwaltungsbehörde nicht oder nicht zur Gänze erlegt hat (§ 50);
-- 5. den Vorschriften über die Jagdaufsicht (§ 72) ungeachtet wiederholter Aufforderung durch die Bezirksverwaltungsbehörde nicht entsprochen hat;
+- 5. den Vorschriften über die Jagdaufsicht (§ 73) ungeachtet wiederholter Aufforderung durch die Bezirksverwaltungsbehörde nicht entsprochen hat;
 - 6. trotz wiederholter behördlicher Abmahnung Jagdgäste einladet, die sich auf dem Jagdgebiet Übertretungen dieses Gesetzes zuschulden kommen lassen;
 - 7. trotz schriftlicher Mahnung durch die geschädigte Person mit der Bezahlung des von der Schiedskommission rechtskräftig festgestellten Wildschadens länger als drei Monate nach Fälligkeit in Verzug ist;
 - 8. den Abschuss von Niederwild und die Überlassung von Ansitzen und Ständen entgegen § 101 Abs. 1 Z 17 gegen Entgelt vergibt;
@@ -679,13 +678,13 @@ Die Auflösung gemäß Z 1 kann nur über Antrag der Verpächterin oder des Verp
 (3) Wird der Pachtvertrag aus einem Verschulden der Pächterin oder des Pächters aufgelöst, so haftet sie oder er in den Fällen des Abs. 1 für die bis zur Neuverpachtung auflaufenden Kosten sowie für den etwaigen Ausfall am Pachtbetrag. Die frühere Pächterin oder der frühere Pächter haftet für den Ausfall am Pachtbetrag dann nicht, wenn die Verpachtung auf die restliche Dauer der Jagdperiode im Wege des freien Übereinkommens erfolgt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG40004786","since":"2005-02-01"} -->
+<!-- {"label":"§ 60","id":"LBG40008487","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **V. Hauptstück**
 **Ausübung und Verwertung der Eigenjagd**
 **§ 60**
 **Verpachtung der Eigenjagd**
-(1) Die Verpachtung eines Eigenjagdgebietes oder eines Teiles eines solchen ist von der zur Eigenjagd berechtigten Person unter Bezeichnung des Pachtgebietes und Angabe des Namens und der Anschrift der Pächterin oder des Pächters bzw. der Mitglieder der pachtenden Jagdgesellschaft und des Pachtbetrages binnen acht Tagen nach Abschluss des Pachtvertrages der Bezirksverwaltungsbehörde anzuzeigen und der Pachtvertrag vorzulegen. Die Pächterin oder der Pächter (die Jagdleiterin oder der Jagdleiter der Jagdgesellschaft) hat die Unter- oder Weiterverpachtung (§ 42) eines Eigenjagdgebietes binnen einer Woche nach Abschluss des Vertrages der Bezirksverwaltungsbehörde anzuzeigen. Hiebei ist die Zustimmung der oder des Eigenjagdberechtigten nachzuweisen.
+(1) Die Verpachtung eines Eigenjagdgebietes oder eines Teiles eines solchen ist von der zur Eigenjagd berechtigten Person unter Bezeichnung des Pachtgebietes und Angabe des Namens und der Anschrift der Pächterin oder des Pächters bzw. der Mitglieder der pachtenden Jagdgesellschaft und des Pachtbetrages binnen acht Tagen nach Abschluss des Pachtvertrages der Bezirksverwaltungsbehörde anzuzeigen und der Pachtvertrag vorzulegen. Die Pächterin oder der Pächter (die Jagdleiterin oder der Jagdleiter der Jagdgesellschaft) hat die Unter- oder Weiterverpachtung (§ 54) eines Eigenjagdgebietes binnen einer Woche nach Abschluss des Vertrages der Bezirksverwaltungsbehörde anzuzeigen. Hiebei ist die Zustimmung der oder des Eigenjagdberechtigten nachzuweisen.
 (2) Die im Sinne der §§ 34, 35 und 36 von der Pachtung eines Genossenschaftsjagdgebietes ausgeschlossenen Personen sind auch zur Pachtung von Eigenjagden nicht zuzulassen.
 (3) Die Verpachtung hat auf die Dauer einer Jagdperiode oder für den Rest einer Jagdperiode zu erfolgen. Ausnahmen hievon kann die Bezirksverwaltungsbehörde über begründeten Antrag der oder des Eigenjagdberechtigten bewilligen, wenn eine längere Dauer der Verpachtung des Eigenjagdgebietes im Interesse der Jagd oder der Landeskultur liegt.
 (4) Die Verpachtung von Teilen eines Eigenjagdgebietes ist nur unter der Voraussetzung zulässig, dass sowohl der verpachtete als auch der in die Verpachtung nicht einbezogene Gebietsteil mindestens 300 ha umfasst und diese Teile auch sonst den Erfordernissen eines Eigenjagdgebietes entsprechen.
@@ -693,11 +692,11 @@ Die Auflösung gemäß Z 1 kann nur über Antrag der Verpächterin oder des Verp
 (6) Die oder der Eigenjagdberechtigte hat die Auflösung des Pachtverhältnisses der Bezirksverwaltungsbehörde binnen zweier Wochen anzuzeigen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40004787","since":"2005-02-01"} -->
+<!-- {"label":"§ 61","id":"LBG40008488","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 61**
 **Ausübung der unverpachteten Eigenjagd**
-Ist die Eigentümerin oder der Eigentümer eines unverpachteten Eigenjagdgebietes von der Erlangung einer Jagdkarte ausgeschlossen (§ 67), eine juristische Person, oder steht das Eigenjagdrecht einer Mehrheit von Personen zu, so ist eine Jagdverwalterin oder ein Jagdverwalter, die oder der den Erfordernissen des § 46 Abs. 2 entspricht, zu bestellen und der Bezirksverwaltungsbehörde namhaft zu machen. Kommt die oder der Eigenjagdberechtigte dieser Verpflichtung binnen einer kalendermäßig festzusetzenden Frist nicht nach, so hat die Bezirksverwaltungsbehörde ihm den Auftrag zu erteilen, das Eigenjagdgebiet innerhalb einer zu bestimmenden weiteren Frist zu verpachten (§ 60) und, wenn sie oder er diesem Auftrag nicht entspricht, eine Jagdaufseherin oder einen Jagdaufseher für Rechnung der oder des Eigenjagdberechtigten zur Verwaltung des Eigenjagdgebietes zu bestellen.
+Ist die Eigentümerin oder der Eigentümer eines unverpachteten Eigenjagdgebietes von der Erlangung einer Jagdkarte ausgeschlossen (§ 67), eine juristische Person, oder steht das Eigenjagdrecht einer Mehrheit von Personen zu, so ist eine Jagdverwalterin oder ein Jagdverwalter, die oder der den Erfordernissen des § 46 Abs. 3 entspricht, zu bestellen und der Bezirksverwaltungsbehörde namhaft zu machen. Kommt die oder der Eigenjagdberechtigte dieser Verpflichtung binnen einer kalendermäßig festzusetzenden Frist nicht nach, so hat die Bezirksverwaltungsbehörde ihm den Auftrag zu erteilen, das Eigenjagdgebiet innerhalb einer zu bestimmenden weiteren Frist zu verpachten (§ 60) und, wenn sie oder er diesem Auftrag nicht entspricht, eine Jagdaufseherin oder einen Jagdaufseher für Rechnung der oder des Eigenjagdberechtigten zur Verwaltung des Eigenjagdgebietes zu bestellen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"LBG40004788","since":"2005-02-01"} -->
@@ -825,14 +824,14 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 (6) Für die Ausstellung der Jagderlaubnisscheine sind einheitliche, fortlaufend nummerierte Vordrucke zu verwenden (§ 72).
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40004796","since":"2005-02-01"} -->
+<!-- {"label":"§ 70","id":"LBG40008489","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **2. Abschnitt**
 **Beizjagd**
 **§ 70**
 **Voraussetzungen für die Beizjagd**
 (1) Die Jagd mit Greifvögeln (Beizjagd) darf nur ausgeübt werden, wenn eine solche Berechtigung in der Jagdkarte vermerkt ist.
-(2) Voraussetzungen für das Anbringen des Vermerkes gemäß Abs. 1 ist die Eignung zu dieser Jagd. Diese ist bei der erstmaligen Bewerbung um den Vermerk durch Ablegen einer Prüfung vor einer beim Amt der Burgenländischen Landesregierung einzurichtenden Prüfungskommission nachzuweisen. Diese Prüfungskommission besteht aus einer oder einem rechtskundigen Bediensteten des Amtes der Landesregierung als Vorsitz, aus je einer oder einem Sachverständigen auf dem Gebiete der Beizjagd und des Naturschutzes sowie einer beisitzenden Vertreterin oder einem beisitzenden Vertreter des Landesjagdverbandes. Die Bestellung der Mitglieder und Ersatzmitglieder erfolgt durch die Landesregierung auf die Dauer von fünf Jahren. Den Mitgliedern der Prüfungskommission gebührt je Prüfling eine Aufwandsentschädigung, die aus den Prüfungsgebühren zu ersetzen ist. Die Prüfungsgebühr ist durch Verordnung der Landesregierung festzusetzen.
+(2) Voraussetzung für das Anbringen des Vermerkes gemäß Abs. 1 ist die Eignung zu dieser Jagd. Diese ist bei der erstmaligen Bewerbung um den Vermerk durch Ablegen einer Prüfung vor einer beim Amt der Burgenländischen Landesregierung einzurichtenden Prüfungskommission nachzuweisen. Diese Prüfungskommission besteht aus einer oder einem rechtskundigen Bediensteten des Amtes der Landesregierung als Vorsitz, aus je einer oder einem Sachverständigen auf dem Gebiete der Beizjagd und des Naturschutzes sowie einer beisitzenden Vertreterin oder einem beisitzenden Vertreter des Landesjagdverbandes. Die Bestellung der Mitglieder und Ersatzmitglieder erfolgt durch die Landesregierung auf die Dauer von fünf Jahren. Den Mitgliedern der Prüfungskommission gebührt je Prüfling eine Aufwandsentschädigung, die aus den Prüfungsgebühren zu ersetzen ist. Die Prüfungsgebühr ist durch Verordnung der Landesregierung festzusetzen.
 (3) Die Landesregierung hat durch Verordnung die näheren Bestimmungen über die Prüfung zu regeln, und zwar
 - 1. den Prüfungsstoff, der die geschichtliche Entwicklung der Beizjagd, die Greifvogelkunde und den Greifvogelschutz sowie die Kenntnis über Halten, Pflege und Abtragen von Beizvögeln zu umfassen hat;
 - 2. die Ausschreibung der Prüfungstermine, die Durchführung der Prüfung, die Qualifikation und das auszustellende Prüfungszeugnis und
@@ -956,7 +955,7 @@ Das weitere fachkundige Mitglied der Prüfungskommission und dessen Ersatzmitgli
 (7) Die Wiederholung der Prüfung ist frühestens nach drei Monaten und nur zweimal zulässig.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40004805","since":"2005-02-01"} -->
+<!-- {"label":"§ 79","id":"LBG40008490","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 79**
 **Prüfung zur Revierjägerin oder zum Revierjäger**
@@ -968,8 +967,8 @@ Das weitere fachkundige Mitglied der Prüfungskommission und dessen Ersatzmitgli
 - 4. den Nachweis erbringen, dass sie in lebensrettenden Sofortmaßnahmen bei jagdlichen Unfällen unterwiesen worden sind. Durch Verordnung der Landesregierung sind dem jeweiligen Stand der medizinischen Wissenschaft entsprechend die näheren Bestimmungen über diesen Nachweis und die Art dieser Unterweisung festzusetzen.
 (3) Die Prüfung ist schriftlich und mündlich am Sitz der Landesregierung vor einer Prüfungskommission abzulegen. Die Prüfungskommission besteht aus einer oder einem von der Landesregierung zu bestellenden rechtskundigen Bediensteten dieser Behörde oder deren oder dessen Stellvertretung, die oder der den Vorsitz führt und aus zwei weiteren fachkundigen Mitgliedern oder deren Ersatzmitgliedern. Die zwei weiteren fachkundigen Mitglieder der Prüfungskommission und deren Ersatzmitglieder werden von der Landesregierung nach Anhörung des Landesjagdverbandes auf die Dauer von fünf Jahren berufen. Den Mitgliedern der Prüfungskommission gebührt je Prüfling eine Aufwandsentschädigung, die aus den Prüfungsgebühren zu ersetzen ist.
 (4) Die Landesregierung hat durch Verordnung die näheren Vorschriften über
-- 1. den Prüfungsstoff, der die jagdgeschichtliche Entwicklung, das jagdliche Brauchtum einschließlich der Weidmannsprache, die Wildkunde über die in Österreich heimischen Wildarten, den Jagdbetrieb (Wildhege), die Wildökologie und Lebensraumgestaltung, die Maßnahmen gegen die häufigsten Wildseuchen, die Jagdkunde, die Waffenkunde, alle die Jagd regelnden Vorschriften und die grundlegenden Bestimmungen des Natur-, Tier- und Umweltschutzrechtes, des Forst- und Waffenrechtes;
-- 2. die Dauer der schriftlichen und mündlichen Prüfung;
+- 1. den Prüfungsstoff, der die jagdgeschichtliche Entwicklung, das jagdliche Brauchtum einschließlich der Weidmannsprache, die Wildkunde über die in Österreich heimischen Wildarten, den Jagdbetrieb (Wildhege), die Wildökologie und Lebensraumgestaltung, die Maßnahmen gegen die häufigsten Wildseuchen, die Jagdkunde, die Waffenkunde, alle die Jagd regelnden Vorschriften und die grundlegenden Bestimmungen des Natur-, Tier- und Umweltschutzrechts, des Forst- und Waffenrechts,
+- 2. die Dauer der schriftlichen und mündlichen Prüfung,
 - 3. die Ausschreibung der Prüfungstermine, die Durchführung der Prüfung, die Qualifikation und das auszustellende Prüfungszeugnis und
 - 4. die Höhe der Prüfungsgebühr und der Aufwandsentschädigung für die Prüferinnen und Prüfer
 zu regeln.
@@ -977,7 +976,7 @@ zu regeln.
 (6) Die Revierjagdprüfung darf nur einmal nach Ablauf von sechs Monaten wiederholt werden. Bei zweimaligem Nichtbestehen kann die Bewerberin oder der Bewerber nur nach Nachweisung einer neuerlichen zweijährigen Verwendung in einem Jagdbetrieb unter Leitung einer Revierjägerin oder eines Revierjägers oder einer neuerlichen fünfjährigen Verwendung als Jagdhüterin oder Jagdhüter zur Prüfung zugelassen werden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40004806","since":"2005-02-01"} -->
+<!-- {"label":"§ 80","id":"LBG40008491","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 80**
 **Stellung und Befugnisse der Jagdaufseherinnen und Jagdaufseher**
@@ -988,7 +987,7 @@ zu regeln.
 - 3. die oder der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht.
 Die Jagdaufseherinnen und Jagdaufseher können unter den Voraussetzungen des § 37a des Verwaltungsstrafgesetzes 1991 von einer Festnahme absehen.
 (3) Wenn sich Personen, die nach Abs. 2 festgenommen werden können, der Festnahme durch die Flucht entziehen, sind die Jagdaufseherinnen und Jagdaufseher berechtigt, diese Personen auch über ihr Aufsichtsgebiet hinaus zu verfolgen und außerhalb dessen im Geltungsbereiche dieses Gesetzes festzunehmen.
-(4) Die Jagdaufseherinnen und Jagdaufseher sind ferner berechtigt, die Kleidung und Behältnisse (Rucksäcke, Fahrzeuge u. dgl.) von Personen, die bei einem Eingriff in fremdes Jagdrecht betreten wurden oder die eines solchen Eingriffes dringend verdächtig erscheinen, zu durchsuchen. Bei den Durchsuchungen ist § 142 Abs. 1 StPO sinngemäß anzuwenden.
+(4) Die Jagdaufseherinnen und Jagdaufseher sind ferner berechtigt, die Kleidung und Behältnisse (Rucksäcke, Fahrzeuge u. dgl.) von Personen, die bei einem Eingriff in fremdes Jagdrecht betreten wurden oder die eines solchen Eingriffes dringend verdächtig erscheinen, zu durchsuchen. Bei den Durchsuchungen ist § 121 Abs. 3 StPO 1975, BGBl. Nr. 631, zuletzt geändert durch das Gesetz BGBl. I Nr. 109/2007, sinngemäß anzuwenden.
 (5) Den gemäß Abs. 2 und 4 betretenen Personen können die von der strafbaren Handlung herrührenden sowie zur Verübung derselben bestimmten Sachen abgenommen (beschlagnahmt) werden.
 (6) Die durch die Jagdaufseherinnen und Jagdaufseher festgenommenen Personen sowie die beschlagnahmten Sachen sind sofort der Behörde zu übergeben. Wenn der Grund zur Festnahme schon vor Übergabe an die Behörde entfällt, ist die festgenommene Person freizulassen. Ebenso sind abgenommene Sachen zurückzugeben, wenn der Grund zur Abnahme der Sachen vor deren Übergabe an die Behörde entfällt. Bei Festnahme und Vorführung ist mit möglichster Schonung der Person und der Ehre der oder des Festgenommenen vorzugehen.
 
@@ -1099,17 +1098,29 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (12) Die Bezirksverwaltungsbehörde hat auf Antrag oder von Amts wegen den von ihr genehmigten oder verfügten Abschuss einzuschränken oder zu erweitern, wenn dies infolge eines nachträglich festgestellten geringeren oder größeren Wildstandes zur Sicherung einer im Abs. 5 entsprechenden Abschussregelung erforderlich ist. Für das Verfahren gelten die Bestimmungen des Abs. 4 sinngemäß.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40004814","since":"2005-02-01"} -->
+<!-- {"label":"§ 88","id":"LBG40008492","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
 **§ 88**
 **Sonderbestimmungen zum Schutz von Weinbaukulturen**
-(1) Zum Schutz von Weinbaukulturen (Abs. 2) ist in der Zeit vom 15. Juli bis 30. November die Bekämpfung von Staren zulässig.
-(2) Die Notwendigkeit dieser Maßnahme ist mit Verordnung der Landesregierung festzustellen, wenn ein massenhaftes Auftreten von Staren im Bereich von Weinbaufluren (Weinbaugesetz 2001, LGBl. Nr. 61/2002) zu erwarten ist.
-(3) Die Gemeinden können zum Schutz von Weinbaukulturen gemäß Abs. 2
+(1) Zur Abwehr erheblicher Schäden in Weinbaukulturen hat die Landesregierung, sofern die Maßnahmen nach § 6 Bgld. Pflanzenschutzgesetz 2003, LGBl. Nr. 47/2004, in der geltenden Fassung, und den dazu ergangenen Verordnungen nicht die erwünschten Ergebnisse erzielen, abweichend von § 16 Abs. 1 lit. b Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, in der geltenden Fassung, nach Einholung eines Fachgutachtens aus dem Fachgebiet Naturschutz den selektiven Abschuss von Staren zu Vergrämungszwecken in gefährdeten Gemeinden mit Verordnung, deren Geltungsdauer auf zwei Jahre zu beschränken ist, zuzulassen.
+(2) Die Verordnung hat zu enthalten:
+- 1. die gefährdeten Gemeinden,
+- 2. das Verbot des Abschusses während der Brut- und Aufzuchtzeit und
+- 3. die Einschränkung des Abschusses
+  - a) auf einen Zeitraum frühestens ab dem 15. Juli, längstens bis 31. Oktober und der weiteren zeitlichen Einschränkung von der Morgendämmerung bis zur Abenddämmerung,
+  - b) nur auf den unmittelbaren Bereich der Weinbaufluren (Weinbaugesetz 2001, LGBl. Nr. 61/2002, in der jeweils geltenden Fassung) in diesen Gemeinden,
+  - c) nur mit Jagdwaffen, wobei insbesondere Sprengstoffe und halbautomatische oder automatische Waffen, deren Magazin mehr als zwei Patronen aufnehmen kann, nicht verwendet werden dürfen und
+  - d) selektiv nur auf so viele Stare, als dies zum wirksamen Fernhalten eines Stareschwarmes von den Weinbaukulturen erforderlich ist.
+(3) Die in einer Verordnung gemäß Abs. 2 festgelegten Gemeinden können mit der Vornahme der Maßnahmen
 - 1. die Jagdausübungsberechtigten (§ 2 Abs. 2 Z 1 und Abs. 3);
 - 2. die Jagdschutzorgane (§ 74);
-- 3. mit Zustimmung der Jagdausübungsberechtigten die Feldschutzorgane (§ 7 Feldschutzgesetz, LGBl. Nr. 15/1989 in der geltenden Fassung) mit der Vornahme der Maßnahme beauftragen.
-(4) Die Bekämpfung ist nur im unmittelbaren Bereich von Weinbaufluren gestattet.
+- 3. mit Zustimmung der Jagdausübungsberechtigten die Feldschutzorgane (§ 7 Feldschutzgesetz, LGBl. Nr. 15/1989, in der geltenden Fassung), wenn sie über die erforderliche waffenrechtliche Erlaubnis verfügen,
+beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzeichnungen über die getätigten Abschüsse zu enthalten.
+(4) Die Beauftragung darf nur unter folgenden Voraussetzungen erfolgen:
+- 1. der Reifegrad der Weintrauben hat einen für den Star nutzbaren Status erreicht und
+- 2. andere Maßnahmen, die nach § 6 Bgld. Pflanzenschutzgesetz 2003 und den dazu ergangenen Verordnungen angeordnet wurden, zeitigen keine ausreichende Wirkung, um erhebliche Schäden an den Weinbaukulturen abzuwenden.
+(5) Die gemäß Abs. 3 beauftragten Personen haben der Gemeinde jeweils bis 15. November des laufenden Jahres die Abschusszahlen zu melden.
+(6) Die Gemeinde hat eine Zusammenfassung der in ihrem Bereich von den beauftragten Personen erstatteten Meldungen in eine Liste, die das Meldedatum, den Meldezeitraum, die Anzahl der gemeldeten Abschüsse und die Namen der Meldeverpflichteten enthält, einzutragen und diese Zusammenfassung der Landesregierung bis 31. Dezember des laufenden Jahres zu übermitteln.
 
 ## § 89
 <!-- {"label":"§ 89","id":"LBG40004815","since":"2005-02-01"} -->
@@ -1300,14 +1311,15 @@ Angrenzende Jagdgebiete, die ähnliche Lebensräume aufweisen und möglichst dur
 Für jeden Hegering sind nach Maßgabe der Bestimmungen des § 135 eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zwei Vertrauenspersonen zu bestellen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40004832","since":"2005-02-01"} -->
+<!-- {"label":"§ 106","id":"LBG40008493","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-4. Abschnitt
-Vorschriften für jagdfremde Personen
-Unbefugtes Durchstreifen von Jagdgebieten
-§ 106. (1) Es ist der Allgemeinheit verboten, ein Jagdgebiet abseits von öffentlichen Straßen und Wegen oder solchen Wegen, die allgemein als Verbindung zwischen Ortschaften, Gehöften und einzelstehenden Baulichkeiten benützt werden, ohne Bewilligung der oder des Jagdausübungsberechtigten mit einem Gewehr, mit Fallen oder anderen Geräten, die zum Fangen und Töten von Wild gewöhnlich verwendet werden, zu durchstreifen, es läge denn die Berechtigung oder Verpflichtung hiezu in einer amtlichen Stellung oder amtlichen Ermächtigung.
+**4. Abschnitt**
+**Vorschriften für jagdfremde Personen**
+**§ 106**
+**Unbefugtes Durchstreifen von Jagdgebieten**
+(1) Es ist der Allgemeinheit verboten, ein Jagdgebiet abseits von öffentlichen Straßen und Wegen oder solchen Wegen, die allgemein als Verbindung zwischen Ortschaften, Gehöften und einzelstehenden Baulichkeiten benützt werden, ohne Bewilligung der oder des Jagdausübungsberechtigten mit einem Gewehr, mit Fallen oder anderen Geräten, die zum Fangen und Töten von Wild gewöhnlich verwendet werden, zu durchstreifen, es läge denn die Berechtigung oder Verpflichtung hiezu in einer amtlichen Stellung oder amtlichen Ermächtigung.
 (2) Wird eine Person wider dieses Verbot betreten, so hat sie die im Abs. 1 bezeichneten, von den Jagdaufseherinnen und Jagdaufsehern oder von den Organen des öffentlichen Sicherheitsdienstes abgeforderten Gegenstände ohne Weigerung abzugeben. Die abgenommenen Gegenstände sind unverzüglich an die Bezirksverwaltungsbehörde abzuliefern.
-(3) Für die Dauer von Treib-, Drück- und Lappjagden dürfen jagdfremde Personen das bejagte Gebiet abseits von Wegen gemäß Abs. 1 nicht betreten. Personen, die in bejagten Gebieten angetroffen werden, haben diese über Aufforderung unverzüglich zu verlassen. Der Aufenthalt in diesen Gebieten zur Verrichtung land- und forstwirtschaftlicher Arbeit ist gestattet.
+(3) Für die Dauer von Treib-, Drück- und Lappjagden dürfen jagdfremde Personen das bejagte Gebiet abseits von Wegen gemäß Abs. 1 nicht betreten. Personen, die in bejagten Gebieten angetroffen werden, haben diese über Aufforderung unverzüglich zu verlassen. Der Aufenthalt in diesen Gebieten zur Verrichtung land- und forstwirtschaftlicher Arbeit ist gestattet. Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, die Beobachtung dieser Bestimmungen zu überwachen und wahrgenommene Übertretungen der Bezirksverwaltungsbehörde zur Kenntnis zu bringen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"LBG40009905","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
@@ -1323,21 +1335,22 @@ Unbefugtes Durchstreifen von Jagdgebieten
 (7) Inwieweit den Fischereiberechtigten das Recht zum Fangen oder Töten von fischereischädlichem Wild zusteht, regeln die Vorschriften über die Fischerei (Fischereigesetz LGBl. Nr. 1/1949, in der Fassung des Gesetzes LGBl. Nr. 94/2002).
 
 ## § 108
-<!-- {"label":"§ 108","id":"LBG40004834","since":"2005-02-01"} -->
+<!-- {"label":"§ 108","id":"LBG40008494","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-X. Hauptstück
-Jagd- und Wildschäden
-1. Abschnitt
-Schadensverhütung
-Maßnahmen zum Schutz der Kulturen
-§ 108. (1) Wenn sich in einem Jagdgebiet die Verminderung einer Wildart im Interesse der durch sie geschädigten Land- und Forstwirtschaft als notwendig herausstellt, hat die Bezirksverwaltungsbehörde diese nötigenfalls ziffernmäßig festzusetzende und innerhalb einer angemessenen Frist durchzuführende Verminderung von Amts wegen oder über Antrag der oder des Jagdausübungsberechtigten, des Jagdausschusses, der Leiterin oder des Leiters des Forstaufsichtsdienstes beim Amt der Burgenländischen Landesregierung oder der Burgenländischen Landwirtschaftskammer anzuordnen. Diese Verminderung ist im Bedarfsfall selbst während der Schonzeit durchzuführen.
-(2) Wenn die oder der Jagdausübungsberechtigte den behördlichen Anordnungen nicht oder nicht in entsprechender Weise nachkommt, hat die Bezirksverwaltungsbehörde auf seine Kosten sachverständige und vertrauenswürdige Personen mit der Ausführung der Anordnung zu betrauen. Diese Personen dürfen sich das erlegte Wild oder Teile desselben, insbesondere auch die Trophäen, nicht aneignen.
+**X. Hauptstück**
+**Jagd- und Wildschäden**
+**1. Abschnitt**
+**Schadensverhütung**
+**§ 108**
+**Maßnahmen zum Schutz der Kulturen**
+(1) Wenn sich in einem Jagdgebiet die Verminderung einer Wildart im Interesse der durch sie geschädigten Land- und Forstwirtschaft als notwendig herausstellt, hat die Bezirksverwaltungsbehörde diese nötigenfalls ziffernmäßig festzusetzende und innerhalb einer angemessenen Frist durchzuführende Verminderung von Amts wegen oder über Antrag der oder des Jagdausübungsberechtigten, des Jagdausschusses, der Leiterin oder des Leiters des Forstaufsichtsdienstes beim Amt der Burgenländischen Landesregierung oder der Burgenländischen Landwirtschaftskammer anzuordnen. Diese Verminderung ist im Bedarfsfall selbst während der Schonzeit durchzuführen.
+(2) Werden die behördlichen Anordnungen (Abs. 1) nicht oder nicht in entsprechender Weise befolgt, hat die Bezirksverwaltungsbehörde auf Kosten der oder des Jagdausübungsberechtigten sachverständige oder vertrauenswürdige Personen mit der Ausführung der Anordnung zu betrauen. Diese Personen dürfen sich das erlegte Wild oder Teile desselben, insbesondere auch die Trophäen, nicht aneignen.
 (3) Liegt eine Gefährdung des Waldes durch Wild vor (Abs. 4), so hat die Bezirksverwaltungsbehörde der oder dem Jagdausübungsberechtigten die erforderlichen Maßnahmen (Abs. 5) vorzuschreiben. Dabei ist der Grundsatz der Verhältnismäßigkeit der anzuwendenden Mittel zu wahren und darauf Bedacht zu nehmen, dass die widmungsgemäße Bewirtschaftung und Benützung der Grundstücke nicht unmöglich gemacht wird.
 (4) Eine Gefährdung des Waldes liegt vor, wenn die Einwirkungen des Wildes durch Verbiss, Verfegen oder Schälen
 - 1. in den Beständen ausgedehnte Blößen verursachen oder die gesunde Bestandesentwicklung unmöglich machen oder wesentlich verschlechtern;
 - 2. die Aufforstung oder Naturverjüngung auf aufforstungsbedürftigen Flächen innerhalb der aus den forstrechtlichen Bestimmungen sich ergebenden Fristen oder die Aufforstung bei Neubewaldungen innerhalb einer nach den standortlichen Gegebenheiten angemessenen Frist gefährden;
 - 3. Naturverjüngungen in Naturverjüngungsbeständen nicht aufkommen lassen.
-(5) Neben den Maßnahmen nach Abs. 1, 2 und 6 kommen als Schutzmaßnahmen gegen die Gefährdung des Waldes in Betracht;
+(5) Neben den Maßnahmen nach Abs. 1, 2 und 6 kommen als Schutzmaßnahmen gegen die Gefährdung des Waldes in Betracht:
 - 1. das Austreiben des zu Schaden gehenden Wildes aus dem Schadensgebiet;
 - 2. der Abschuss von weiblichem Rot-, Reh- und Muffelwild, von Rotwildkälbern, Rehkitzen und Lämmern;
 - 3. Maßnahmen zur Verbesserung der Ernährung des Wildes.
@@ -1441,14 +1454,15 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (5) Schließen die geschädigte Person und die oder der Jagsausübungsberechtigte aufgrund der Schätzung des Schlichtungsorganes einen Vergleich über die Schadenshöhe und die Kostentragung (§ 120), so ist der Vergleich vom Schlichtungsorgan niederschriftlich festzuhalten. Der Vergleichsbetrag ist binnen vierzehn Tagen zu bezahlen. Der von den Parteien unterfertigte Vergleich stellt einen Exekutionstitel gemäß § 1 Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2003, dar.
 
 ## § 119
-<!-- {"label":"§ 119","id":"LBG40004845","since":"2005-02-01"} -->
+<!-- {"label":"§ 119","id":"LBG40008495","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-Bezirksschiedskommission
-§ 119. (1) Wird zwischen der geschädigten Person und der oder dem Jagdausübungsberechtigten kein Vergleich geschlossen (§ 118 Abs. 5) so hat das Schlichtungsorgan in einer Niederschrift die für das Scheitern des Vergleiches maßgebenden Gründe festzuhalten. Die Niederschrift ist vom Schlichtungsorgan mit seinem Befund und seiner Schadensschätzung der örtlich zuständigen Bezirksschiedskommission zu übermitteln, die sodann über den Anspruch auf Ersatz der Jagd- und Wildschäden zu entscheiden hat.
+**§ 119**
+**Bezirksschiedskommission**
+(1) Wird zwischen der geschädigten Person und der oder dem Jagdausübungsberechtigten kein Vergleich geschlossen (§ 118 Abs. 5) so hat das Schlichtungsorgan in einer Niederschrift die für das Scheitern des Vergleiches maßgebenden Gründe festzuhalten. Die Niederschrift ist vom Schlichtungsorgan mit seinem Befund und seiner Schadensschätzung der örtlich zuständigen Bezirksschiedskommission zu übermitteln, die sodann über den Anspruch auf Ersatz der Jagd- und Wildschäden zu entscheiden hat.
 (2) Die Landesregierung hat für den Wirkungsbereich jeder Bezirksverwaltungsbehörde für die Dauer der Jagdperiode eine Bezirksschiedskommission zu bilden. Sie ist am Sitze der Bezirksverwaltungsbehörde einzurichten und nach der Bezirksverwaltungsbehörde zu benennen, für deren Wirkungsbereich sie gebildet wird. Die Bezirksschiedskommission besteht aus einer oder einem von der Landesregierung zu bestellenden rechtskundigen Bediensteten als Vorsitzende oder Vorsitzenden und zwei weiteren Mitgliedern, die von der Landesregierung nach Anhörung der Landwirtschaftskammer und des Landesjagdverbandes bestellt werden. Auf die gleiche Weise ist für den Vorsitz eine Stellvertretung und für jedes Mitglied ein Ersatzmitglied zu bestellen, das bei Verhinderung des Mitgliedes an seine Stelle tritt. Die Bestellung der Mitglieder (Ersatzmitglieder) kann zurückgenommen werden, wenn sie ihre Obliegenheiten nicht in einer den Bestimmungen dieses Gesetzes entsprechenden Weise versehen.
 (3) Die Bezirksschiedskommission ist vom Vorsitz acht Tage vorher zur Sitzung einzuberufen. Sie ist bei Anwesenheit der oder des Vorsitzenden oder der Stellvertretung und der zwei weiteren Mitglieder (Ersatzmitglieder) beschlussfähig. Die Bezirksschiedskommission entscheidet mit Stimmenmehrheit, bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
 (4) Gegen die Entscheidung der Bezirksschiedskommission ist kein Rechtsmittel zulässig.
-(5) Jede Partei, die sich durch die Entscheidung der Bezirksschiedskommission beschwert erachtet, kann innerhalb von vier Wochen nach Zustellung der Entscheidung der Kommission die Sache bei Gericht anhängig machen. Durch die Anrufung des Gerichtes tritt die Entscheidung außer Kraft. Sie tritt jedoch wieder in Kraft, wenn der Antrag auf Entscheidung des Gerichtes zurückgezogen wird.
+(5) Jede Partei, die sich durch die Entscheidung der Bezirksschiedskommission beschwert erachtet, kann innerhalb von vier Wochen nach Zustellung der Entscheidung der Kommission die Festsetzung des Schadenersatzes bei dem nach der örtlichen Lage des behaupteten Schadensereignisses zuständigen Bezirksgericht beantragen, welches hierüber im Verfahren außer Streitsachen zu entscheiden hat. Mit dem Zeitpunkt der Anrufung des Gerichts tritt die Entscheidung außer Kraft. Sie tritt jedoch wieder in Kraft, wenn der Antrag auf Entscheidung des Gerichts zurückgezogen wird.
 
 ## § 120
 <!-- {"label":"§ 120","id":"LBG40004846","since":"2005-02-01"} -->
@@ -1542,10 +1556,11 @@ Die Organe des Landesjagdverbandes sind
 - 7. in den Jagdbezirken die Bezirksversammlung (Bezirksjagdtag), die Delegierten, die Bezirksjägermeisterin oder der Bezirksjägermeister und die Hegeringleiterin oder der Hegeringleiter.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40004853","since":"2005-02-01"} -->
+<!-- {"label":"§ 127","id":"LBG40008496","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-Vollversammlung (Landesjagdtag)
-§ 127. (1) Die Vollversammlung (der Landesjagdtag) besteht aus den Delegierten (§ 133). An der Vollversammlung nehmen mit beratender Stimme die Mitglieder des Vorstandes und des Ausschusses, die Referentinnen und Referenten (§ 128 Abs. 3 Z 10), der Vorsitz des Finanzkontrollausschusses und der Vorsitz des Ehrenrates teil.
+**§ 127**
+**Vollversammlung (Landesjagdtag)**
+(1) Die Vollversammlung (der Landesjagdtag) besteht aus den Delegierten (§ 133). An der Vollversammlung nehmen mit beratender Stimme die Mitglieder des Vorstandes und des Ausschusses, die Referentinnen und Referenten (§ 128 Abs. 3 Z 10), der Vorsitz des Finanzkontrollausschusses und der Vorsitz des Ehrenrates teil.
 (2) Die Vollversammlung hat aus der Mitte der Verbandsmitglieder auf die Dauer von fünf Jahren zu wählen
 - 1. den Vorsitz (Landesjägermeisterin oder Landesjägermeister) und die Stellvertretung,
 - 2. zwei weitere Vorstandsmitglieder sowie für jedes Vorstandsmitglied ein Ersatzmitglied,
@@ -1559,7 +1574,7 @@ Vollversammlung (Landesjagdtag)
 - 3. die Beschlussfassung über Anträge, die von Verbandsmitgliedern gemäß der Geschäftsordnung rechtzeitig eingebracht werden;
 - 4. die Überwachung der Geschäftsführung der Verbandsorgane;
 - 5. die Beschlussfassung über die Entlastung der Verbandsorgane auf Grund des Tätigkeitsberichtes;
-- 6. die Genehmigung des jährlichen , „Jagdlichen Berichtes“;
+- 6. die Genehmigung des jährlichen „Jagdlichen Berichtes“;
 - 7. die Verleihung der Ehrenmitgliedschaft an Personen, die sich in hervorragender Weise um die Jagd im Burgenland verdient gemacht haben;
 - 8. die Beschlussfassung über die Verleihung der Funktion einer Ehrenlandesjägermeisterin oder eines Ehrenlandesjägermeisters oder einer Ehrenbezirksjägermeisterin oder eines Ehrenbezirksjägermeisters auf Grund eines Antrages des Verbandsausschusses.
 (4) Die Vollversammlung ist vom Verbandsvorsitz oder im Falle der Verhinderung von der Stellvertretung einzuberufen. Die Einberufung hat schriftlich unter Bekanntgabe der Tagesordnung mindestens zwei Wochen vorher zu erfolgen.
@@ -1667,10 +1682,11 @@ Vollversammlung (Landesjagdtag)
 (4) Die Bezirksjägermeisterin oder der Bezirksjägermeister wird im Falle der Verhinderung durch die Stellvertreterin oder den Stellvertreter vertreten.
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40004861","since":"2005-02-01"} -->
+<!-- {"label":"§ 135","id":"LBG40008497","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-Hegeringleitung
-§ 135. (1) Für jeden Hegering sind nach Anhörung der Revierinhaberinnen und Revierinhabern des Hegeringes und des Bezirksjagdbeirates durch den Vorstand des Burgenländischen Landesjagdverbandes eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zu deren oder dessen Unterstützung zwei Vertrauenspersonen gegen jederzeitigen Widerruf höchstens für die Dauer der Jagdperiode zu bestellen. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur solche Inhaberinnen und Inhaber von Jagdkarten bestellt werden, die die Voraussetzungen für ein Jagdschutzorgan erbringen und die mit den jagdlichen Verhältnissen in ihrem Hegering vertraut sind. Die Bestellung der Hegeringleiterinnen und Hegeringleiter ist der zuständigen Bezirksverwaltungsbehörde mitzuteilen.
+**§ 135**
+**Hegeringleitung**
+(1) Für jeden Hegering sind nach Anhörung der Revierinhaberinnen und Revierinhaber des Hegeringes und des Bezirksjagdbeirates durch den Vorstand des Burgenländischen Landesjagdverbandes eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zu deren oder dessen Unterstützung zwei Vertrauenspersonen gegen jederzeitigen Widerruf höchstens für die Dauer der Jagdperiode zu bestellen. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur solche Inhaberinnen und Inhaber von Jagdkarten bestellt werden, die die Voraussetzungen für ein Jagdschutzorgan erbringen und die mit den jagdlichen Verhältnissen in ihrem Hegering vertraut sind. Die Bestellung der Hegeringleiterinnen und Hegeringleiter ist der zuständigen Bezirksverwaltungsbehörde mitzuteilen.
 (2) Die Hegeringleiterin oder der Hegeringleiter hat die zu ihrem oder seinen Hegering gehörenden Jagdausübungsberechtigten im Hinblick auf die im § 4 genannten Pflichten zu beraten und aufzuklären, die Wildstandsverhältnisse und die Einhaltung der Abschusspläne zu beobachten, bei der Aufstellung der Abschusspläne (§ 87 Abs. 3) mitzuwirken und die Einhaltung der Bestimmungen über die Wildfütterung zu überwachen.
 (3) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens dreimal pro Kalenderjahr, alle Jagdausübungsberechtigten und Jagdaufsichtsorgane ihres oder seines Hegeringes zu einer Hegeringsitzung unter seinem Vorsitz schriftlich einzuladen. Werden Beschlüsse über die weidgerechte Ausübung der Jagd und die Jagdbewirtschaftung gefasst, so sind sie für die Jagdausübungsberechtigten nur bindend, wenn ihnen drei Viertel der Jagdausübungsberechtigten zugestimmt haben und die Flächen dieser Jagdausübungsberechtigten mindestens drei Viertel der Fläche des Hegeringes umfassen. Die Nichteinhaltung solcher Beschlüsse ist vom Ehrenrat zu ahnden.
 (4) Die Bezirksverwaltungsbehörde ist berechtigt, zur Hegeringsitzung Vertreterinnen oder Vertreter zu entsenden. Ebenso können die Mitglieder des Bezirksjagdbeirates der Hegeringsitzung mit beratender Stimme beiwohnen. Die Hegeringleiterin oder der Hegeringleiter hat zu diesem Zweck der Bezirksverwaltungsbehörde und den Mitgliedern des Jagdbeirates die Abhaltung der Hegeringsitzung gleichzeitig mit deren Einberufung mitzuteilen. Die Vertreterinnen und Vertreter der Bezirksverwaltungsbehörde und die Bezirksjägermeisterin oder der Bezirksjägermeister müssen bei der Hegeringsitzung jederzeit gehört werden.
@@ -2120,10 +2136,11 @@ Die Ausübung des Eigenjagdrechtes (§ 62) und die Pachtung von Jagdeinschlüsse
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben den Jagdschutzorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß den §§ 73 ff im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 184
-<!-- {"label":"§ 184","id":"LBG40004909","since":"2005-02-01"} -->
+<!-- {"label":"§ 184","id":"LBG40008498","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-Strafbestimmungen
-§ 184. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 360 Euro bis 3.600 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
+**§ 184**
+**Strafbestimmungen**
+(1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 360 Euro bis 3.600 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
 - 1. Wildgehege ohne Bewilligung anlegt oder führt (§ 11 Abs. 1) oder sie bei Widerruf nicht oder nicht in vorgeschriebener Frist auflässt (§ 12 Abs. 1);
 - 2. bei Entfernung eines Wildgeheges nicht verhindert, dass dort gehaltene landfremde oder in benachbarten Jagdgebieten nicht vorkommende Wildarten in die freie Wildbahn gelangen (§ 12 Abs. 3);
 - 3. Schongebiete entgegen dem Verbot des § 15 bejagt;
@@ -2135,7 +2152,7 @@ Strafbestimmungen
 - 9. gegen die Bestimmungen über das Fangen und Vergiften von Wild (§ 99) verstößt;
 - 10. gegen ein Verbot sachlicher Art gemäß § 101 Abs. 1 Z 1 bis 4, 6 bis 11 und 16 verstößt.
 (2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 36 Euro bis 1.800 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von 24 Stunden bis zu vier Wochen zu bestrafen, wer
-- 1. Haarwild in Gehegen hält, ohne hiefür eine Bewilligung nach § 3 Abs. 3 erwirkt zu haben, oder darin Wildarten hält, die nicht nach einer Verordnung gemäß § 3 Abs. 5 als zur Fleischgewinnung geeignet erklärt wurden;
+- 1. Haarwild in Gehegen hält, ohne hiefür eine Bewilligung nach § 3 Abs. 3 erwirkt zu haben, oder darin Wildarten hält, die nicht nach einer Verordnung gemäß § 3 Abs. 6 als zur Fleischgewinnung geeignet erklärt wurden;
 - 2. Zuchtgehege ohne Bewilligung sperrt (§ 11 Abs. 7);
 - 3. als Halterin oder Halter eines Wildgeheges gegen § 11 Abs. 10 verstößt;
 - 4. die Jagd auf Flächen ausübt, auf denen die Jagd ruht (§ 21);
@@ -2155,7 +2172,7 @@ Strafbestimmungen
 - 18. den bewilligten oder verfügten Abschussplan ohne triftigen Grund in Zahl und Gliederung nicht einhält (§ 90 Abs. 1);
 - 19. als Jagdpächterin oder Jagdpächter das Jagdgebiet bei Ablauf des Pachtverhältnisses nicht mit einem den örtlichen Verhältnissen entsprechenden Wildbestand übergibt (§ 93 Abs. 2);
 - 20. gegen die Bestimmungen über die Wildfütterung verstößt (§ 94);
-- 21. in anderer Weise als gemäß Abs. 1 Z 12 gegen die Bestimmungen über die Wildfolge (§ 97) verstößt;
+- 21. in anderer Weise als gemäß Abs. 1 Z 8 gegen die Bestimmungen über die Wildfolge (§ 97) verstößt;
 - 22. das Auftreten einer Wildkrankheit nicht meldet (§ 100);
 - 23. gegen ein Verbot sachlicher Art gemäß § 101 Abs. 1 Z 5 und 12 bis 15 verstößt oder die örtlichen Beschränkungen bei der Ausübung der Jagd (§ 103) nicht beachtet;
 - 24. ein Jagdgebiet unbefugt mit einem Gewehr, mit Fallen oder anderen Geräten, die zum Fangen oder Töten von Wild gewöhnlich verwendet werden, durchstreift (§ 106 Abs. 1 und 2) oder sich weigert, die Waffen und Geräte den Jagdaufseherinnen und Jagdaufsehern oder den Organen des öffentlichen Sicherheitsdienstes abzugeben;
@@ -2210,15 +2227,16 @@ Strafbestimmungen
 Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werden, stehen bei unverpachteten Eigenjagden der oder dem Eigenjagdberechtigten, im Falle der Verpachtung der Eigenjagd aber der Pächterin oder dem Pächter zu. Bei Genossenschaftsjagden stehen derartige Schadenersatzansprüche der Pächterin oder dem Pächter, wenn aber die Genossenschaftsjagd durch eine Genossenschaftsjagdverwalterin oder einen Genossenschaftsjagdverwalter ausgeübt wird, der Jagdgenossenschaft zu. Solche Ersatzansprüche können nur im ordentlichen Rechtsweg geltend gemacht werden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"LBG40004913","since":"2005-02-01"} -->
+<!-- {"label":"§ 188","id":"LBG40008499","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-XV. Hauptstück
-Jagdabgabe
-Abgabenschuldnerin; Abgabenschuldner
-§ 188. (1) Die Ausübung des Jagdrechtes unterliegt der Jagdabgabe.
+**XV. Hauptstück**
+**Jagdabgabe**
+**§ 188**
+**Abgabenschuldnerin; Abgabenschuldner**
+(1) Die Ausübung des Jagdrechtes unterliegt der Jagdabgabe.
 (2) Die Jagdabgabe ist bei verpachteten Jagden (einschließlich Jagdeinschlüssen) von der Jagdpächterin oder dem Jagdpächter - im Falle der Unterverpachtung gemäß § 54 von der Pächterin oder dem Pächter -, bei nicht verpachteten Eigenjagdgebieten von der oder dem Eigenjagdberechtigten zu entrichten.
-(3) Die Jagdabgabe ist jährlich zu entrichten. Sie beträgt 2 v. H. des Jagdwertes (§ 189) des laufenden Jagdjahres.
-(4) Die Jagdabgabe ist vom Burgenländischen Landesjagdverband (§ 130 Abs. 3) jährlich zum Fälligkeitstermin 1. April vorzuschreiben.
+(3) Die Jagdabgabe ist jährlich zu entrichten. Sie beträgt 2 v.H. des Jagdwertes (§ 189) des laufenden Jagdjahres.
+(4) Die Jagdabgabe ist vom Burgenländischen Landesjagdverband jährlich zum Fälligkeitstermin vorzuschreiben (§ 130 Abs. 3).
 (5) Auf das Verfahren zur Vorschreibung, Einhebung und Einbringung der Jagdabgabe sind die Bestimmungen der Landesabgabenordnung, LGBl. Nr. 2/1963 in der jeweils geltenden Fassung, sinngemäß anzuwenden.
 
 ## § 189
@@ -2265,14 +2283,16 @@ Burgenländische Jagdverordnung
 (2) (Verfassungsbestimmung) Mit Inkrafttreten dieses Gesetzes tritt das Bgld. Jagdgesetz 1988, LGBl. Nr. 11/1989, zuletzt geändert mit Landesgesetz LGBl. Nr. 94/2002, außer Kraft.
 
 ## § 193
-<!-- {"label":"§ 193","id":"LBG40004918","since":"2005-02-01"} -->
+<!-- {"label":"§ 193","id":"LBG40008500","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
 
-XVII. Hauptstück
-Übergangs- und Schlussbestimmungen
-Funktionsperioden; Bescheide; Verfahren
-§ 193. (1) Die Funktionsperioden der Jagdausschüsse und der Organe des Landesjagdverbandes werden durch dieses Gesetz nicht berührt.
+**XVII. Hauptstück**
+**Übergangs- und Schlussbestimmungen**
+**§ 193**
+**Funktionsperioden; Bescheide; Verfahren**
+(1) Die Funktionsperioden der Jagdausschüsse und der Organe des Landesjagdverbandes werden durch dieses Gesetz nicht berührt.
 (2) Bescheide nach dem Jagdgesetz 1988 und Prüfungen nach dem Jagdgesetz 1988, nach dem Jagdgesetz, LGBl. Nr. 30/1970, oder nach dem Jagdgesetz, LGBl. Nr. 2/1951, werden durch dieses Gesetz nicht berührt.
 (3) Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bei den Schiedskommissionen anhängigen Verfahren sind nach den Bestimmungen des Jagdgesetzes 1988 fortzuführen.
 (4) Dieses Gesetz ist auf die im Zeitpunkt seines Inkrafttretens anhängige Verfahren, ausgenommen Verfahren gemäß Abs. 1 anzuwenden.
 (5) Personen, die im Zeitpunkt des Inkrafttretens dieses Gesetzes ein Gehege führen, das in der Größe nicht den Vorschriften des § 3 Abs. 2 und 3 bzw. des § 11 entspricht, dürfen dieses weiter führen; die übrigen die Gehege betreffenden Bestimmungen sind anzuwenden.
 (6) Vor dem Inkrafttreten dieses Gesetzes auf Grund des Bgld. Jagdgesetzes 1988 ausgegebene und noch nicht gebrauchte Jagdgastkarten können abweichend von § 65 Abs. 3 mit der nach § 65 Abs. 3 Bgld. Jagdgesetz 1988 vorgesehen gewesenen Geltungsdauer (eintägig oder für einen Zeitraum von 14 Tagen) bis 31. Jänner 2007 weiter verwendet werden.
+(7) § 119 Abs. 5 in der Fassung der Novelle 37/2008 ist auf die im Zeitpunkt seines Inkrafttretens anhängigen Verfahren anzuwenden.
