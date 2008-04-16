@@ -1116,7 +1116,7 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG12003997","since":"1991-03-01"} -->
+<!-- {"label":"§ 80","id":"LBG40008475","since":"2008-04-16","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 80**
 **Inkrafttreten**
@@ -1125,6 +1125,7 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 - a) Das Gesetz vom 27. Juni 1961 über den Schutz und die Pflege der Natur (Naturschutzgesetz), LGBl. Nr. 23/1961 in der Fassung der Novellen LGBl. Nr. 3/1970 und LGBl. Nr. 9/1974;
 - b) das Naturhöhlengesetz, BGBl. Nr. 169/1928, soweit es als Landesgesetz in Geltung steht.
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem der Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
+(4) Die Neufassung des § 16 Abs. 1 bis 4, die Änderung des § 3 lit. b, c und d, des § 11 Abs. 3 lit. b, des § 15a Abs. 3, des § 22e Abs. 5, des § 31 Abs. 4, des § 50 Abs. 5, der §§ 52 und 55 Abs. 1, § 56 Abs. 2, des § 60 Abs. 1, des § 78 Abs. 1 lit. a und b, des § 78 Abs. 3 und des § 82 Z 1 und 2 sowie die Anfügung des § 82 Z 3 durch die Novelle LGBl. Nr. 35/2008 treten mit dem der Verlautbarung folgenden Monatsersten in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"LBG40004593","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
