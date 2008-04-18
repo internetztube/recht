@@ -1983,7 +1983,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 127b
-<!-- {"label":"§ 127b","id":"NOR40071094","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 127b","id":"NOR40110421","since":"2008-04-18","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 127b. (1) Überschreitet in einem Kalenderjahr bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung begründenden selbständigen Erwerbstätigkeiten nach diesem Bundesgesetz die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG.
@@ -1992,7 +1992,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 - 2. die auf den Überschreitungsbetrag entfallenden Beiträge nach § 27 Abs. 2 Z 1 dieses Bundesgesetzes oder nach § 8 FSVG in voller Höhe,
 jeweils aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 47). Ist jedoch das APG anzuwenden, so ist in gleicher Weise nur der Überschreitungsbetrag nach § 12 Abs. 1 zweiter Satz APG zu erstatten, wenn die Pflichtversicherung auf Grund einer Erwerbstätigkeit das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist die für die Erstattung maßgebliche Jahreshöchstbeitragsgrundlage abweichend von § 12 Abs. 1 zweiter Satz APG aus der Summe der monatlichen Höchstbeitragsgrundlagen zu bilden.
 (3) Die auf den Überschreitungsbetrag entfallenden Beiträge sind auf Antrag auch vor Anfall der Leistung nach Abs. 2 zu erstatten. Für die Erstattung der Beiträge gilt Abs. 2 entsprechend.
-(4) Die Abs. 1 bis 3 sind auf die Fälle eines Anrechnungsbetrages gemäß § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, mit der Maßgabe anzuwenden, daß der Antrag gemäß Abs. 2 binnen sechs Monaten nach dem Ende des Anspruches auf Bezüge oder auf Bezugsfortzahlung nach dem Bundesbezügegesetz für den gesamten Zeitraum der Funktionsausübung gemäß § 12 des Bundesbezügegesetzes gestellt werden kann.
+(4) Die Abs. 1 bis 3 sind auf die Fälle eines Anrechnungsbetrages gemäß § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, mit der Maßgabe anzuwenden, daß der Antrag gemäß Abs. 2 nach dem Ende des Anspruches auf Bezüge oder auf Bezugsfortzahlung nach dem Bundesbezügegesetz für den gesamten Zeitraum der Funktionsausübung gemäß § 12 des Bundesbezügegesetzes gestellt werden kann.
 
 ## § 127c
 <!-- {"label":"§ 127c","id":"NOR40021942","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
