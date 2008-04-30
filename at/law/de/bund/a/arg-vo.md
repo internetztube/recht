@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40054469","since":"2004-07-24","amended_by":"BGBl. II Nr. 307/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40097825","since":"2008-04-30","amended_by":"BGBl. II Nr. 136/2008"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -350,10 +350,10 @@ Einweichen, Überwachung des Weichprozesses, Ausweichen, Überwachung des Keim- 
 - 19. Zustelldienst von alkoholfreien Getränken
 Zulieferung alkoholfreier Getränke in Ausflugsgebiete und zu Bädern vom 15. Mai bis 31. August und zu behördlich genehmigten Veranstaltungen.
 - 20. Zustelldienst von Speiseeis
-Zulieferung von Speiseeis in Ausflugsgebiete und zu Bädern vom 1. Mai bis 30. September, während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes, BGBl. Nr. 193/1964, sowie zu behördlich genehmigten Veranstaltungen.
+Zulieferung von Speiseeis in Ausflugsgebiete und zu Bädern vom 1. Mai bis 30. September, während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes 1985, BGBl. Nr. 77, sowie zu behördlich genehmigten Veranstaltungen.
 - 21. Zustelldienst von Tiefkühlkost
   - a) Zulieferung von Tiefkühlkost zu behördlich genehmigten Veranstaltungen;
-  - b) Zulieferung von Tiefkühlkost zur Versorgung der Fremdenverkehrsbetriebe am Samstagnachmittag vom 1. Mai bis 30. September und während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes, BGBl. Nr. 193/1964.
+  - b) Zulieferung von Tiefkühlkost zur Versorgung der Fremdenverkehrsbetriebe am Samstagnachmittag vom 1. Mai bis 30. September und während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes 1985, BGBl. Nr. 77.
 - 22. Äthylalkoholerzeugung
   - a) Auf Basis von Melasse und Liefergrünsirup
     - aa) Übernahme der Melasse und des Liefergrünsirups während der Kampagne;
@@ -372,7 +372,7 @@ Einstoßen der Essigmaische in die Essigbildner, Überwachung des Gärprozesses 
   - c) Überwachung des Gärprozesses.
 - 26. Gewinnung von Quellwässern
 Transport der Flaschen zur Quelle (Brunnen), Füllen und Verschließen, Transport zum Lager. 15. Mai bis 31. August.
-- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 60 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
+- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 40 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
 - 28. Bandtabak
 Bedienung der Stoffaufbereitungsanlagen, der Bandtabakformer und der Trocknungs- und Zerkleinerungsanlagen, soweit alle diese Tätigkeiten im kontinuierlichen Stofffluß erforderlich sind.
 - 29. Industrielle Gewinnung von Pflanzenrohölen.
@@ -651,7 +651,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen
 - 9. Öffentliche Schaustellungen, Belustigungen, Darbietungen, sportliche Veranstaltungen, Vergnügungsunternehmungen pratermäßiger Art Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Gäste unbedingt erforderlich sind.
 - 10. Spielbanken, Buchmacher
 Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden oder Gäste unbedingt erforderlich sind.
-- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 125/2003, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
+- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
 - 12. Kongresse, kongreßähnliche Veranstaltungen, Konferenzen, Seminare und Tagungen
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Teilnehmer unbedingt erforderlich sind.
 XIV. Kunst, Kultur, Wissenschaft, Bildung
@@ -690,6 +690,7 @@ Unaufschiebbare Arbeiten, die zur Erfüllung der sanitätspolizeilichen Vorschri
 - 9. Schädlingsbekämpfung (Desinfektion)
 Die Schädlingsbekämpfung (Desinfektion), soweit sich diese Arbeiten während des regelmäßigen Arbeitsablaufes des Auftraggeberbetriebes oder einer öffentlichen Stelle nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen und infolge ihres Umfanges nicht bis spätestens Samstag 15 Uhr abgeschlossen werden können.
 - 10. Ärzte für Allgemeinmedizin, Zahnärzte und Dentisten Alle Tätigkeiten in der Ordination bzw. Betriebsstätte, die zur Aufrechterhaltung von im Rahmen der gesetzlichen Interessenvertretungen für dringende Fälle organisierten Wochenend- und Feiertagsbereitschaftsdiensten unbedingt erforderlich sind, durch Arbeitnehmer gemäß § 22 Abs. 2 und 3 des Ärztegesetzes 1984, BGBl. Nr. 373, bzw. §§ 8 und 9 des Dentistengesetzes, BGBl. Nr. 90/1949.
+- 11. Aufbereitung von Medizinprodukten für den Operationsbereich Anlieferung in die Betriebsräumlichkeiten, Warenannahme, manuelle und maschinelle Reinigung, Freigabe, Kontrolle und Pflege sowie Reparaturaustausch, Packen, Chargenzusammenstellung, Sterilisieren, Freigeben, Kommissionieren und Ausliefern zu den Kunden (Instrumentenkreislauf).
 XVI. Dienstleistungen
 - 1. Pastorale Dienste in Einrichtungen der gesetzlich anerkannten Religionsgesellschaften
 Tätigkeiten im Zusammenhang mit pastoralen Diensten im jeweils erforderlichen Ausmaß.
@@ -765,7 +766,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabsti
 Bankgeschäfte im Sinne des § 1 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/1993, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
 - 20. Kreditkartenunternehmen
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
-- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
+- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes 2006, BGBl. I Nr. 9 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
 - 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß § 130 Abs. 2 Z II Z 6 Kraftfahrgesetz 1967 im Kraftfahrbeirat vertreten sind
 Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feiertagen, an denen auf Grund der bisherigen Erfahrungen ein erhöhtes Verkaufsaufkommen zu erwarten ist, insbesondere zu Ostern, Pfingsten und Weihnachten.
 - 23. Betrieb eines Call Centers
