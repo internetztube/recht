@@ -37,15 +37,15 @@ Es werden insbesondere geschützt:
 - b) als Träger von Privatrechten den Schutz und die Pflege der Natur und die hiefür notwendige Forschung im Rahmen ihrer Möglichkeit zu fördern sowie das Bewußtsein in der Bevölkerung entsprechend den Zielen dieses Gesetzes zu entwickeln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40004542","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 3","id":"LBG40008464","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 3**
 **Ausnahmen vom Geltungsbereich**
 Diesem Gesetz unterliegen nicht
 - a) Maßnahmen zur Abwehr einer unmittelbar drohenden Gefahr für das Leben oder die Gesundheit von Menschen oder zur Abwehr von Katastrophen sowie zur unmittelbaren Beseitigung von Katastrophenfolgen;
-- b) Maßnahmen im Rahmen von Einsätzen der Organe des öffentlichen Sicherheitsdienstes und von Rettungsorganisationen einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze sowie Such- und Rettungsmaßnahmen im Sinne des § 135 Luftfahrtgesetz, BGBl. Nr. 253/1957 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/1999 sowie der Kundmachung BGBl. I Nr. 194/1999;
-- c) Maßnahmen im Zuge eines Einsatzes des Bundesheeres in den Fällen des § 2 Abs. 1 lit. a bis d des Wehrgesetzes 1990, BGBl. Nr. 305, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 121/1998, einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze.
-- d) Notstandspolizeiliche Maßnahmen gemäß der §§ 31 Abs. 3 sowie 138 Wasserrechtsgesetz 1959, BGBl. Nr. 215, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 112/2003, sowie - unbeschadet des § 22e - verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet (BGBl. Nr. 225/1959).
+- b) Maßnahmen im Rahmen von Einsätzen der Organe des öffentlichen Sicherheitsdienstes und von Rettungsorganisationen einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze sowie Such- und Rettungsmaßnahmen im Sinne des § 135 Luftfahrtgesetz, BGBl. Nr. 253/1957 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 149/2006;
+- c) Maßnahmen im Zuge eines Einsatzes des Bundesheeres in den Fällen des § 2 Abs. 1 lit. a bis d des Wehrgesetzes 2001 - WG 2001, BGBl I Nr. 146/2001, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 116/2006, einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze.
+- d) Notstandspolizeiliche Maßnahmen gemäß der §§ 31 Abs. 3 sowie 138 Wasserrechtsgesetz 1959, BGBl. Nr. 215, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 123/2006, sowie - unbeschadet des § 22e - verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet (BGBl. Nr. 225/1959).
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12006141","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
@@ -141,7 +141,7 @@ so kann der Bewilligungswerberin oder dem Bewilligungswerber im Falle des lit. a
 (3) Der Geldbetrag ist von der für die Erteilung der Bewilligung zuständigen Behörde vorzuschreiben oder in einer Vereinbarung zwischen dem Land Burgenland und der Bewilligungswerberin oder dem Bewilligungswerber festzulegen und in beiden Fällen von dieser Behörde einzuheben. Er bildet eine Einnahme des Landes und ist im Falle des Abs. 1 lit. a für die Erreichung der Ziele dieses Gesetzes, im Falle des Abs. 1 lit. b für Projekte der betroffenen Gemeinde zur Verbesserung der ökologischen Infrastruktur oder im Zusammenhang mit naturnahen Erholungsformen, der Bildung oder der Umwelterziehung zu verwenden. § 48 Abs. 6 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40004547","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 11","id":"LBG40008465","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **III. Abschnitt**
 **Verbote zum Schutz des Erholungsraumes**
@@ -161,7 +161,7 @@ so kann der Bewilligungswerberin oder dem Bewilligungswerber im Falle des lit. a
 (3) Unter Werbung sind alle Ankündigungen mit dem Ziel, das Interesse von Personen auf Waren, Veranstaltungen, Leistungen oder Einrichtungen des privaten oder öffentlichen Lebens zu lenken, zu verstehen.
 Ausgenommen von diesem Verbot sind:
 - a) amtliche Bekanntmachungen, Bezeichnungen, Hinweise,
-- b) Ankündigungen über Veranstaltungen von besonderem kulturellem Wert, die im Landesinteresse stehen, bis längstens zwei Wochen nach Beendigung der Veranstaltung; Ankündigungen auf der Rückseite von Verkehrszeichen oder anderen Einrichtungen zur Verhinderung von Falschfahrten im Zuge von Autobahnabfahrten im Sinne des § 82 Abs. 3 lit. f Straßenverkehrsordnung 1960, BGBl. Nr. 159, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003,
+- b) Ankündigungen über Veranstaltungen von besonderem kulturellem Wert, die im Landesinteresse stehen, bis längstens zwei Wochen nach Beendigung der Veranstaltung; Ankündigungen auf der Rückseite von Verkehrszeichen oder anderen Einrichtungen zur Verhinderung von Falschfahrten im Zuge von Autobahnabfahrten im Sinne des § 82 Abs. 3 lit. f Straßenverkehrsordnung 1960, BGBl. Nr. 159, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2006,
 - c) politische Werbung sowie Dankadressen jeweils im Zeitraum von zehn Wochen vor bis zwei Wochen nach dem Wahltag oder dem Tag der Volksabstimmung;
 - d) die Aufstellung von Tafeln im Höchstausmaß von 1 m2 auf Flächen der landwirtschaftlichen Urproduktion (landwirtschaftlicher Vertragsanbau, Versuchsflächen in der landwirtschaftlichen Produktion) im Rahmen eines landwirtschaftlichen Betriebes für die Dauer von maximal 4 Monaten vor bis unmittelbar nach der Ernte.
 
@@ -213,7 +213,7 @@ verboten ist.
 (2) Die Rote Liste gliedert sich in die Gefährdungskategorien 0 (ausgestorben, ausgerottet oder verschollen, sporadisches Wiederauftreten möglich), 1 (vom Aussterben bedroht), 2 (stark gefährdet), 3 (gefährdet) und 4 (potentiell gefährdet).
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"LBG40004548","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 15a","id":"LBG40008466","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 15a**
 **Besonderer Pflanzenartenschutz**
@@ -223,28 +223,28 @@ verboten ist.
 - b) einen Zeitraum, für welchen die Pflanzenarten unter Schutz gestellt werden;
 - c) die Arten, deren oberirdische Teile entfernt werden dürfen oder
 - d) Maßnahmen, die zum Schutz des Lebensraumes der geschützten Pflanzen zu treffen sind, festlegen.
-(3) Maßnahmen im Sinne des Abs. 2 lit. d können von der Landesregierung im Einzelfall durch Mandatsbescheid im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. I Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 117/2002, verfügt werden, wenn es zum Schutze von Pflanzenarten im Sinne des Abs. 1 erforderlich ist.
+(3) Maßnahmen im Sinne des Abs. 2 lit. d können von der Landesregierung im Einzelfall durch Mandatsbescheid im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), verfügt werden, wenn es zum Schutze von Pflanzenarten im Sinne des Abs. 1 erforderlich ist.
 (4) Geschützte Pflanzen dürfen weder ausgegraben, von ihrem Standort entfernt, beschädigt oder vernichtet, noch in frischem oder getrocknetem Zustand erworben, verwahrt, weitergegeben, befördert oder feilgeboten werden. Auch darf nicht die Bereitschaft zum Verkauf oder Erwerb solcher Pflanzen öffentlich angekündigt werden. Der Schutz bezieht sich auf sämtliche unter- und oberirdischen Pflanzenteile.
 (5) Wer Pflanzen der geschützten Arten (Entwicklungsformen oder Teile) besitzt oder innehat, hat deren Herkunft der Behörde auf Verlangen nachzuweisen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40004549","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 16","id":"LBG40008467","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 16**
 **Besonderer Tierartenschutz**
 (1) Sofern sie nicht als Wild gelten oder dem Fischereirecht unterliegen, sind
-- a) die wildlebenden Tiere der Roten Liste (§ 15) sowie des Anhanges I der Richtlinie 79/409/EWG, der Anhänge II, IV und V der Richtlinie 92/43/EWG, der Anhänge II und III der Berner Konvention und die in den Anhängen I und II der Bonner Konvention aufgezählten Arten;
-- b) unbeschadet lit. a alle sonstigen wildlebenden Vogelarten, mit Ausnahme des Stares (Sturnus vulgaris)nach Maßgabe des § 88 a des Burgenländischen Jagdgesetzes, LGBl. Nr. 11/1989
+- 1. die wildlebenden Tiere der Roten Liste (§ 15) sowie des Anhangs I der Richtlinie 79/409/EWG, der Anhänge II, IV und V der Richtlinie 92/43/EWG, der Anhänge II und III des Übereinkommens über die Erhaltung der europäischen Pflanzen und Tiere und ihrer natürlichen Lebensräume („Berner Übereinkommen“), BGBl. Nr. 372/1983, zuletzt geändert durch das Gesetz BGBl. III Nr. 82/1999, und die in den Anhängen I und II des Übereinkommens zur Erhaltung der wandernden wild lebenden Tierarten („Bonner Übereinkommen“), BGBl. III Nr. 149/2005, aufgezählten Arten und
+- 2. unbeschadet Z 1 alle sonstigen wildlebenden Vogelarten
 geschützt.
-Die Rote Liste sowie die Anhänge der in lit. a genannten Richtlinien und Konventionen sind beim Amt der Burgenländischen Landesregierung und bei allen Bezirksverwaltungsbehörden während der Amtsstunden zur allgemeinen Einsicht aufzulegen.
-(2) Die Landesregierung kann in einer Verordnung für geschützte oder gefährdete Tiere
-- a) Ausnahmen vom Geltungsbereich;
-- b) jene Maßnahmen und Fangmethoden, die zum Zwecke des Schutzes des Bestandes von Tieren verboten sind;
-- c) Maßnahmen, die zum Schutze des Nachwuchses von geschützten Tieren zu setzen sind, festlegen; sie hat ferner
-- d) jene Tierarten anzuführen, zu deren Schutz das Entfernen, Beeinträchtigen oder Zerstören von Nestern und ihren Standorten, von Balzplätzen, Fortpflanzungs-, Rast- und Winterquartieren (Horst- und Höhlenbäume, Brutfelsen und - wände, Schilfkolonien, Erdbauten und dgl.) verboten ist und
-- e) jene Tierarten anzuführen, für die der Schutz auf die unmittelbare Umgebung (100 m) ausgedehnt wird.
-(3) Maßnahmen im Sinne des Abs. 2 lit. c, d und e können von der Landesregierung im Einzelfall durch Mandatsbescheid im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. I Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 117/2002, verfügt werden, wenn es zum Schutze von Tierarten im Sinne des Abs. 1 erforderlich ist.
-(4) Geschützte Tiere dürfen in allen ihren Entwicklungsformen weder verfolgt, beunruhigt, gefangen, befördert, gehalten, verletzt, getötet, verwahrt, entnommen, noch geschädigt werden. Das Feilbieten sowie der Erwerb und die Weitergabe solcher Tiere oder von Teilen solcher Tiere ist ohne Rücksicht auf Zustand, Alter oder Entwicklungsform verboten. Auch darf nicht die Bereitschaft zum Verkauf oder Erwerb solcher Tiere öffentlich angekündigt werden.
+Eine konsolidierte Liste jener Arten gemäß Z 1, die in den Roten Listen sowie den Anhängen der dort genannten Richtlinien und Übereinkommen angeführt sind, mit ihren (soweit vorhanden) deutschsprachigen Namen ist beim Amt der Burgenländischen Landesregierung und bei allen Bezirksverwaltungsbehörden während der Amtsstunden zur allgemeinen Einsicht aufzulegen.
+(2) Geschützte Tiere dürfen in allen ihren Entwicklungsformen weder verfolgt, beunruhigt, gefangen, befördert, gehalten, verletzt, getötet, verwahrt, entnommen, noch geschädigt werden. Die absichtliche Zerstörung oder Beschädigung von Nestern und Eiern, die Entfernung von Nestern sowie das Sammeln der Eier in der Natur und der Besitz dieser Eier, auch in leerem Zustand, der Vogelarten des Abs. 1 ist verboten. Für jene Tierarten des Abs. 1, die in Anhang IV der Richtlinie 92/43/EWG angeführt sind, sind weiters jede absichtliche Zerstörung oder Entnahme von Eiern aus der Natur sowie jede Beschädigung oder Vernichtung der Fortpflanzungs- oder Ruhestätten verboten. Das Feilbieten sowie der Erwerb und die Weitergabe geschützter Tiere oder von Teilen solcher Tiere ist ohne Rücksicht auf Zustand, Alter oder Entwicklungsform verboten. Auch darf nicht die Bereitschaft zum Verkauf oder Erwerb solcher Tiere öffentlich angekündigt werden.
+(3) Die Landesregierung kann in einer Verordnung für geschützte Tiere unter Bedachtnahme auf die in Abs. 1 Z 1 angeführten Richtlinien Folgendes festlegen:
+- a) Ausnahmen vom Geltungsbereich,
+- b) jene Maßnahmen und Fangmethoden, die zum Zwecke des Schutzes des Bestands von Tieren verboten sind,
+- c) Maßnahmen, die zum Schutze des Nachwuchses von geschützten Tieren zu setzen sind,
+- d) jene Tierarten, zu deren Schutz in Ergänzung zu den Bestimmungen des Abs. 2 das Entfernen, Beeinträchtigen oder Zerstören von Nestern und ihren Standorten, von Balzplätzen, Fortpflanzungs-, Rast- und Winterquartieren verboten ist und
+- e) jene Tierarten, für die der Schutz auf die unmittelbare Umgebung (50 m) ausgedehnt wird.
+(4) Maßnahmen im Sinne des Abs. 3 lit. c, d und e können von der Landesregierung im Einzelfall durch Mandatsbescheid im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), verfügt werden, wenn es zum Schutze von Tierarten im Sinne des Abs. 1 erforderlich ist.
 (5) Wer Tiere der geschützten Arten (auch in Teilen oder Entwicklungsformen) besitzt oder innehat, hat deren Herkunft der Behörde auf Verlangen nachzuweisen. Tot oder pflegebedürftig aufgefundene geschützte Tiere sind Eigentum des Landes und sind unverzüglich der Behörde oder einer von dieser namhaft gemachten wissenschaftlichen Institution zu übergeben.
 (6) Die Bestimmungen des Abs. 5 finden auf tote Tiere der geschützten Art keine Anwendung, wenn diese vor dem 1. März 1991 erworben worden sind. Der Nachweis ist von der Besitzerin oder vom Besitzer zu erbringen.
 
@@ -438,16 +438,15 @@ Die Bewertung der Störungen und Verschlechterungen der natürlichen Lebensräum
 (7) Auf Maßnahmen, die mit dem Schutz, der Pflege und der Entwicklung des Europaschutzgebietes im Sinne des Entwicklungs- und Pflegeplanes des § 22 c Abs. 3 unmittelbar in Verbindung stehen oder hierfür erforderlich sind, finden Einschränkungen der Verordnungen gemäß § 22 b keine Anwendung.
 
 ## § 22e
-<!-- {"label":"§ 22e","id":"LBG40004555","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 22e","id":"LBG40008468","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 22e**
 **Naturverträglichkeitsprüfung (NVP)**
 (1) Für sämtliche Pläne oder Projekte innerhalb und außerhalb eines Europaschutzgebietes, die nicht unmittelbar mit der Verwaltung eines Europaschutzgebietes in Verbindung stehen oder hiefür nicht notwendig sind, und die ein solches Gebiet einzeln oder in Zusammenhang mit anderen Plänen oder Projekten im Sinne des § 22c Abs. 2 beeinträchtigen könnten (zB Pläne der Infrastruktur, Flächenwidmungspläne und dgl.), haben natürliche und juristische Personen, die solche Pläne oder Projekte erstellen, in Auftrag geben oder sonst verwirklichen wollen - unbeschadet des Abs. 5 - bei der Landesregierung einen Bewilligungsantrag einzubringen.
 (2) Die Landesregierung hat in einem Vorverfahren zu prüfen, ob es sich bei dem Plan oder Projekt um ein Vorhaben des Abs. 1 handelt. Die Betreiberin oder der Betreiber hat der Landesregierung sämtliche Unterlagen zur Verfügung zu stellen, die zur Beurteilung des Sachverhaltes und der Frage, ob es sich um ein Vorhaben gemäß Abs. 1 handelt, notwendig sind. Auf Antrag der Projektwerberin oder des Projektwerbers oder der Burgenländischen Landesumweltanwaltschaft hat die Landesregierung mit Bescheid festzustellen, ob es sich bei dem Plan oder dem Projekt um einen solchen bzw. ein solches gemäß Abs. 1 handelt.
 (3) Die Landesregierung kann im Verfahren nach Abs. 1 die Betreiberin oder den Betreiber eines Planes oder Projektes auffordern, eine Naturverträglichkeitserklärung vorzulegen. Das Verfahren ist entsprechend dem Leitfaden (Anlage), der einen wesentlichen Bestandteil dieses Gesetzes bildet, durchzuführen.
-(4) Die Landesregierung hat Pläne oder Projekte gemäß Abs. 1 unter Anwendung des § 22d Abs. 1 bis 4 zu prüfen und nach Maßgabe dieser Bestimmung eine Entscheidung zu treffen. In Verfahren gemäß § 3 lit. d zweiter Fall (verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im
-Grenzgebiet) ist ohne unnötigen Aufschub zu entscheiden.
-(5) Sind Flächenwidmungspläne Prüfungsgegenstand, hat die Landesregierung die Prüfung und Entscheidung im Sinne der Abs. 3 bis 5 im Rahmen des Verfahrens gemäß § 18 Abs. 6 und 7 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, zuletzt geändert durch das Gesetz LGBl. Nr. 79/2002, durchzuführen.
+(4) Die Landesregierung hat Pläne oder Projekte gemäß Abs. 1 unter Anwendung des § 22d Abs. 1 bis 4 zu prüfen und nach Maßgabe dieser Bestimmung eine Entscheidung zu treffen. In Verfahren gemäß § 3 lit. d zweiter Fall (verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet) ist ohne unnötigen Aufschub zu entscheiden.
+(5) Sind Flächenwidmungspläne Prüfungsgegenstand, hat die Landesregierung die Prüfung und Entscheidung im Sinne der Abs. 3 bis 5 im Rahmen des Verfahrens gemäß § 18 Abs. 6 und 7 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 durchzuführen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40004556","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
@@ -544,14 +543,14 @@ Die Erklärung eines Naturgebildes oder Kleinbiotopes zum Naturdenkmal sowie der
 Die Behörde hat zur Verzeichnung der in ihrem Bezirk gelegenen Naturdenkmale ein Naturdenkmalbuch zu führen, welches zur allgemeinen Einsicht aufzulegen ist. In diesem Buch sind die Erklärungen zu Naturdenkmalen unter möglichst genauer Beschreibung derselben sowie Widerrufe und Änderungen von Naturdenkmalen einzutragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40004561","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 31","id":"LBG40008469","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 31**
 **Schutzbestimmungen**
 (1) Niemand darf am Naturdenkmal Eingriffe oder Veränderungen vornehmen, welche den Bestand oder das Erscheinungsbild, dessen Eigenart, dessen charakteristisches Gepräge oder dessen wissenschaftlichen oder kulturellen Wert beeinträchtigen können.
 (2) Das Verbot nach Abs. 1 bezieht sich auch auf Maßnahmen, die außerhalb des von der Unterschutzstellung betroffenen Bereiches gesetzt werden, soweit von diesen substantielle Veränderungen im Sinne des Abs. 1 am Naturdenkmal bewirkt werden.
 (3) Die Behörde kann den zur Verfügung über das Naturgebilde oder kleinräumige Gebiet Berechtigten sichernde Vorkehrungen zum Zwecke der unversehrten Erhaltung eines Naturgebildes oder kleinräumigen Gebietes, über dessen Erklärung zum Naturdenkmal das Verfahren eingeleitet ist, vorschreiben.
-(4) Der zur Verfügung über das Naturgebilde oder kleinräumige Gebiet Berechtigten haben für die Erhaltung des Naturdenkmales zu sorgen. Sind hiefür erhebliche Aufwendungen erforderlich, muß vor der Erklärung zum Naturdenkmal die Deckung der Kosten durch das Land sichergestellt sein. In der Erklärung zum Naturdenkmal muß in jedem Falle festgelegt werden, wer für die Kosten der Erhaltung des Naturdenkmales aufzukommen hat.
+(4) Die zur Verfügung über das Naturgebilde oder kleinräumige Gebiet Berechtigten haben für die Erhaltung des Naturdenkmales zu sorgen. Sind hiefür erhebliche Aufwendungen erforderlich, muß vor der Erklärung zum Naturdenkmal die Deckung der Kosten durch das Land sichergestellt sein. In der Erklärung zum Naturdenkmal muß in jedem Falle festgelegt werden, wer für die Kosten der Erhaltung des Naturdenkmales aufzukommen hat.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12003962","since":"1991-03-01"} -->
@@ -760,7 +759,7 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (2) Bar erlegte Sicherheitsleistungen sind zur Deckung der Kosten einer allfälligen Ersatzvornahme im Verwaltungsvollstreckungsverfahren zu verwenden. Fällt der Zweck der Sicherstellung weg, ist die Sicherheitsleistung samt aufgelaufener Zinserträge zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40004571","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 50","id":"LBG40008470","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **XII. Abschnitt**
 **Verfahren**
@@ -770,7 +769,7 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (2) In einem Antrag sind Art, Lage, Umfang und Verwendung des Vorhabens anzugeben. Das Eigentum am betroffenen Grundstück ist glaubhaft zu machen. Ist die Antragstellerin oder der Antragsteller nicht Grundeigentümerin oder Grundeigentümer, ist die Zustimmung der Grundeigentümerin oder des Grundeigentümers zur beantragten Maßnahme schriftlich nachzuweisen, es sei denn, dass auf Grund anderer gesetzlicher Regelungen für die beantragte Maßnahme eine Enteignung oder eine Einräumung von Zwangsrechten möglich ist.
 (3) Dem Antrag sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, insbesondere Pläne, Beschreibungen, Skizzen und dgl. in dreifacher Ausfertigung anzuschließen.
 (4) Die Behörde kann die Vorlage von Unterlagen verlangen, die zur Beurteilung der voraussichtlichen Auswirkungen eines Vorhabens auf die Natur (§ 1) sowie zur Bewertung des öffentlichen Interesses an der beantragten Maßnahme (§§ 6 Abs. 5, 8 Abs. 1 lit. b, 18 Abs. 3 lit. c) erforderlich sind. Aufgabe der Beurteilung der Auswirkungen auf die Natur ist es insbesondere, auf fachlicher Grundlage die Auswirkungen auf Tiere und Pflanzen, auf Biotope und Ökosysteme sowie auf die Landschaft zu identifizieren, zu beschreiben und zu bewerten.
-(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 117/2002, vorzugehen.
+(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), vorzugehen.
 (6) Wenn über einen Antrag eine mündliche Verhandlung durchgeführt wird, ist diese nach Möglichkeit mit nach anderen Gesetzen erforderlichen mündlichen Verhandlungen zu verbinden.
 
 ## § 51
@@ -784,11 +783,11 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, daß die jeweils wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 oder die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, durch die im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgeblichen Interessen vorschreiben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40004573","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 52","id":"LBG40008471","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 52**
 **Parteien**
-In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 117/2002). Die Gemeinde kann zum Schutz der angeführten öffentlichen Interessen gegen Bescheide der Landesregierung Beschwerde beim Verfassungs- und Verwaltungsgerichtshof erheben. Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
+In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG)). Die Gemeinde kann zum Schutz der angeführten öffentlichen Interessen gegen Bescheide der Landesregierung Beschwerde beim Verfassungs- und Verwaltungsgerichtshof erheben. Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG40004574","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
@@ -811,26 +810,25 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Berufung kommt keine aufschiebende Wirkung zu.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40004576","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 55","id":"LBG40008472","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 55**
 **Gefahr im Verzug und Wiederherstellung**
-(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 117/2002, Unterlassung von schädigenden Eingriffen gegenüber der Grundeigentümerin oder dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit
-des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
+(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), Unterlassung von schädigenden Eingriffen gegenüber der Grundeigentümerin oder dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
 (2) Wurden Maßnahmen, die nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung verboten oder bewilligungspflichtig sind, entgegen dem Verbot, ohne Bewilligung wesentlich abweichend von der Bewilligung oder entgegen einer Verfügung nach Abs. 1 ausgeführt oder ist eine Bewilligung nach § 53 Abs. 1 lit. c erloschen, ist die Wiederherstellung des rechtmäßigen Zustandes von der Behörde binnen angemessener festzusetzender Frist aufzutragen. Ist die Wiederherstellung des rechtmäßigen Zustandes nicht möglich oder zweckmäßig oder würde dies den Zielsetzungen dieses Gesetzes widersprechen, können entsprechende Maßnahmen zur Herbeiführung eines den Interessen des Schutzes und der Pflege der Natur und Landschaft möglichst weitgehend Rechnung tragenden Zustandes vorgeschrieben werden.
 (3) Die Wiederherstellung oder sonstige nach Abs. 2 zu setzende Maßnahmen obliegen in den Fällen, in denen Maßnahmen abweichend von einer Bewilligung ausgeführt werden, der Antragstellerin oder dem Antragsteller sowie deren oder dessen Rechtsnachfolgerin oder Rechtsnachfolger; im Übrigen jener Person, welche die Maßnahmen veranlasst oder gesetzt hat. Die Grundeigentümerin oder der Grundeigentümer und sonstige Berechtigte haben die Durchführung der Maßnahmen zu dulden.
 (4) In Widerspruch zu § 11 errichtete, aufgestellte oder angebrachte Gegenstände, sind von der Gemeinde sofort zu entfernen. Die Gemeinde hat die Eigentümerin oder den Eigentümer des entfernten Gegenstandes oder die sonst darüber Verfügungsberechtigten unverzüglich mit Bescheid aufzufordern, diesen zu übernehmen, soferne es sich nicht um Plakate und ähnliche Gegenstände mit geringem Sachwert handelt.
 (5) Die Kosten der Entfernung und Aufbewahrung eines Gegenstandes im Sinne des Abs. 4 sind von der Eigentümerin oder dem Eigentümer oder den Verfügungsberechtigten der Gemeinde zu ersetzen. Eine Nichtübernahme eines entfernten Gegenstandes durch die Eigentümerin oder den Eigentümer oder die Verfügungsberechtigten binnen drei Monaten nach Aufforderung bewirkt dessen Verfall zugunsten der Gemeinde. Für Schäden, die bei der Entfernung an diesen Gegenständen unvermeidbar eintreten, besteht kein Anspruch auf Entschädigung.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40004577","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 56","id":"LBG40008473","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **XIII. Abschnitt**
 **Organisation**
 **§ 56**
 **Behörden**
 (1) Soweit im vorliegenden Gesetz oder in den auf Grund dieses Gesetzes erlassenen Verordnungen nicht anderes bestimmt ist, ist die Bezirksverwaltungsbehörde in erster Instanz für die Besorgung der Angelegenheiten dieses Gesetzes zuständig. Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
-(2) In Gebieten, die im Sinne des § 81 Abs. 16 von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission gemeldet oder die von der Landesregierung als Europaschutzgebiete (§ 22b) ausgewiesen worden sind, ist die Zuständigkeit der Landesregierung gegeben. Die Zuständigkeit der Landesregierung erstreckt sich auch auf die Restbereiche jener Schutzgebiete, die nur zum Teil zum europäischen ökologischen Netz „Natura 2000“ gehören.
+(2) In Feuchtgebieten gemäß § 7 und in Gebieten, die im Sinne des § 81 Abs. 16 von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission gemeldet oder die von der Landesregierung als Europaschutzgebiete (§ 22b) ausgewiesen worden sind, ist die Zuständigkeit der Landesregierung gegeben. Die Zuständigkeit der Landesregierung erstreckt sich auch auf die Restbereiche jener Schutzgebiete, die nur zum Teil zum europäischen ökologischen Netz „Natura 2000“ gehören.
 (3) Bedarf ein Projekt nach diesem Gesetz sowohl einer Bewilligung durch die Bezirksverwaltungsbehörde als auch der Landesregierung, ist die Landesregierung zur Entscheidung nach diesem Gesetz über das gesamte Projekt zuständig.
 
 ## § 57
@@ -870,11 +868,11 @@ Im Verfahren nach § 22e Abs. 5 ist dem Naturschutzbeirat Gelegenheit zur Stellu
 Zur Wahrung der Naturschutzinteressen in den Gemeinden kann vom Gemeinderat eine Naturschutzbeauftragte bzw. ein Naturschutzbeauftragter bestellt werden. Die Naturschutzbeauftragte bzw. der Naturschutzbeauftragte muss ihrer oder seiner Bestellung zustimmen. Aufgabe der Naturschutzbeauftragten oder des Naturschutzbeauftragten ist es insbesondere, im Bereich der Gemeinde die Interessen des Naturschutzes zu vertreten, die Kontakte zu den Organen des Naturschutzes zu pflegen sowie die Gemeindebürgerinnen und Gemeindebürger in Angelegenheiten des Naturschutzes zu beraten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40004581","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 61","id":"LBG40008477","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 61**
 **Naturschutzorgane**
-(1) Zur Mitwirkung an der Vollziehung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sind Naturschutzorgane zu bestellen. Diese gelten als öffentliche Wachen (§ 74 Z 4 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 134/2002), wenn sie in Ausübung ihres Dienstes handeln und das vorgeschriebene Dienstabzeichen tragen.
+(1) Zur Mitwirkung an der Vollziehung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sind Naturschutzorgane zu bestellen. Diese gelten als öffentliche Wachen (§ 74 Z 4 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 112/2007), wenn sie in Ausübung ihres Dienstes handeln und das vorgeschriebene Dienstabzeichen tragen.
 (2) Die Landesregierung hat Sorge zu tragen, daß zur Erfüllung der Aufgaben nach Abs. 1 eine entsprechende Anzahl von Naturschutzorganen, im Bereich einer jeden Bezirkshauptmannschaft zumindest ein Naturschutzorgan, hauptamtlich zur Verfügung steht.
 
 ## § 62
@@ -1086,17 +1084,17 @@ Voraussetzungen erfüllt sind, bzw. zu kontrollieren, ob sie erfüllt sind, und 
 Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und die Bestellung zur Naturschutzbeauftragten oder zum Naturschutzbeauftragten (§ 60) sowie die Aufgaben nach den §§ 55 Abs. 4 und 81 Abs. 11 sind von den Gemeinden im eigenen Wirkungsbereich zu besorgen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40004592","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 78","id":"LBG40008474","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 78**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 3.600 Euro, im Falle wiederholter und schwerwiegender Übertretungen mit einer Geldstrafe bis zu 7.300 Euro, zu bestrafen, wer
-- a) den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden der §§ 5, 7 Abs. 2, 9, 11, 12 Abs. 1, 13 Abs. 1 und 2, 14 Abs. 1 und 2, 15 a Abs. 1 , 4 und 5, 16 Abs. 1, 4, 5 und 6, 17 Abs. 1 und 2, 20 Abs. 1 und 5, 22 d Abs. 4, 25 Abs. 5, 26 Abs. 3, 28 Abs. 1, 31 Abs. 1, 2 und 4, 32 Abs. 3, 36, 40 Abs. 1 und 3, 41, 42 Abs. 1, 43, 46 Abs. 1, 47 Abs. 3, 4 und 5, 51 Abs. 4, 54 Abs. 1, 55 Abs. 1, 71 Abs. 1 und 3, 74 oder
-- b) den auf Grund der §§ 14 Abs. 3, 15 a Abs. 2 und 3, 16 Abs. 2 und 3, 16 a Abs. 3, 21, 21 a, 22a Abs. 4 lit. a, 22 b Abs. 1, 22 c Abs. 1, 23 Abs. 1 und 2, 24 Abs. 1, 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden oder
-- c) den auf Grund der §§ 15 a Abs. 4 und 16 Abs. 7 erlassenen Bescheiden zuwiderhandelt oder wer
+- a) den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden der §§ 5, 7 Abs. 2, 9, 11, 12 Abs. 1, 13 Abs. 1 und 2, 14 Abs. 1 und 2, 15a Abs. 1 , 4 und 5, 16 Abs. 1, 2, 5 und 6, 17 Abs. 1 und 2, 20 Abs. 1 und 5, 22d Abs. 4, 25 Abs. 5, 26 Abs. 3, 28 Abs. 1, 31 Abs. 1, 2 und 4, 32 Abs. 3, 36, 40 Abs. 1 und 3, 41, 42 Abs. 1, 43, 46 Abs. 1, 47 Abs. 3, 4 und 5, 51 Abs. 4, 54 Abs. 1, 55 Abs. 1, 71 Abs. 1 und 3, 74 oder
+- b) den auf Grund der §§ 14 Abs. 3, 15a Abs. 2 und 3, 16 Abs. 3 und 4, 16a Abs. 3, 21, 21a, 22a Abs. 4 lit. a, 22b Abs. 1, 22c Abs. 1, 23 Abs. 1 und 2, 24 Abs. 1, 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden oder
+- c) den auf Grund der §§ 15a Abs. 4 und 16 Abs. 7 erlassenen Bescheiden zuwiderhandelt oder wer
 - d) den auf Grund der gemäß § 81 Abs. 2 und 8 als Landesgesetz weiter geltenden Verordnungen und den auf Grund dieser Verordnungen erlassenen Bescheiden zuwider handelt.
 (2) Der Versuch ist strafbar.
-(3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich eine zur Auskunft Verpflichtete oder ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 134/2002, der Gefahr einer Verfolgung auszusetzen.
+(3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich eine zur Auskunft Verpflichtete oder ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 112/2007, der Gefahr einer Verfolgung auszusetzen.
 (4) Bildet die unzulässige Herstellung einer Anlage oder die unzulässige Durchführung bzw. Unterlassung einer sonstigen Maßnahme den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst mit der Beseitigung der Anlage oder der Behebung bzw. der Durchführung der Maßnahme oder mit der Rechtskraft der nachträglich erteilten Bewilligung.
 (5) Mit einem Straferkenntnis kann auf den Verfall der zur Begehung der Übertretung bestimmten Werkzeuge, Geräte oder Waffen sowie der entgegen den Vorschriften dieses Gesetzes gewonnenen Gegenstände und Tiere erkannt werden. Als verfallen erklärte lebende Tiere sind sogleich in geeigneter Weise in Freiheit zu setzen oder, wenn sie hiedurch dem Zugrundegehen preisgegeben wären, Tiergärten, Tierschutzvereinen oder tierfreundlichen Personen zu übergeben. Ist dies unmöglich, sind sie schmerzlos zu töten.
 (6) In einem Straferkenntnis kann neben einer Geldstrafe auch der Entzug von Bewilligungen nach diesem Gesetz ausgesprochen werden, wenn diese die Begehung der Verwaltungsübertretung erleichtert haben oder künftiger Mißbrauch der Bewilligung zu erwarten ist.
@@ -1151,12 +1149,13 @@ Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde un
 (16) Die §§ 22 c Abs. 2, 22 d und 22 e finden bereits vor Erklärung zum Europaschutzgebiet (§ 22b) ab dem Zeitpunkt der Mitteilung des Vorschlages durch die Ständige Vertretung Österreichs bei der Europäischen Kommission an die Kommission auf sämtliche Gebiete Anwendung, die von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission als SCI (Sites of Community Importance) oder als SPA (Special Protection Areas) vorgeschlagen worden sind (Art. 4 Abs. 1 der Richtlinie 92/43/EWG). Wird ein vorgeschlagenes Gebiet von der Europäischen Kommission in die Liste der Gebiete von gemeinschaftlicher Bedeutung (Art. 4 Abs. 2 der Richtlinie 92/43/EWG) nicht aufgenommen, finden die Bestimmungen dieses Absatzes ab dem Zeitpunkt der Veröffentlichung der Liste keine Anwendung.
 
 ## § 82
-<!-- {"label":"§ 82","id":"LBG40004594","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 82","id":"LBG40008476","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
 
 **§ 82**
 Mit diesem Gesetz werden
-- 1. die Richtlinie 79/409/EWG des Rates vom 2. April 1979 über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 103 vom 25. April 1979, S. 1, zuletzt geändert durch die Richtlinie 97/49/EG, ABl. 1997 Nr. L 223, S. 9 und
-- 2. die Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22. Juli 1992, S. 7, zuletzt geändert durch die Richtlinie 97/62/EG, ABl. 1997 Nr. L 305, S. 42
+- 1. die Richtlinie 79/409/EWG des Rates vom 2. April 1979 über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 103 vom 25. April 1979, S. 1, zuletzt geändert durch die Richtlinie 97/49/EG, ABl. 1997 Nr. L 223, S. 9;
+- 2. die Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22. Juli 1992, S. 7, zuletzt geändert durch die Richtlinie 97/62/EG, ABl. 1997 Nr. L 305, S. 42 und
+- 3. die Richtlinie 2006/105/EG zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im Bereich Umwelt anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. 363 vom 20. 12. 2006 S. 368
 umgesetzt.
 
 ## Art. 2
