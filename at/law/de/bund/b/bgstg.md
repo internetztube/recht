@@ -44,12 +44,12 @@ language_status: "official"
 (4) Das Diskriminierungsverbot des Abs. 1 ist im Falle der Belästigung gemäß § 5 Abs. 3 auf Verwandte in gerader Linie, Geschwister sowie Ehe- und Lebenspartner von Menschen mit Behinderungen anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40066742","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40097811","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Diskriminierung**
 § 5. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund einer Behinderung in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
 (2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren sowie Merkmale gestalteter Lebensbereiche Menschen mit Behinderungen gegenüber anderen Personen in besonderer Weise benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sowie Merkmale gestalteter Lebensbereiche sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
-(3) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
+(3) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung für die betroffene Person unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt, und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
 (4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung aus dem Grund einer Behinderung sowie bei Anweisung einer Person zur Belästigung vor.
 
 ## § 6
@@ -83,32 +83,32 @@ language_status: "official"
 (3) Die Richtlinien über die Vergabe von Förderungen des Bundes haben vorzusehen, dass bei der Vergabe von Förderungen an natürliche oder juristische Personen die Beachtung dieses Bundesgesetzes sowie des Diskriminierungsverbots gemäß § 7b BEinstG durch die Förderungswerberin oder den Förderungswerber zu berücksichtigen ist, und sichergestellt ist, dass das geförderte Vorhaben den Grundsätzen dieses Bundesgesetzes nicht widerspricht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40066746","since":"2006-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40097812","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Rechtsfolgen bei Verletzung des Diskriminierungsverbots**
 § 9. (1) Bei Verletzung des Diskriminierungsverbots gemäß § 4 Abs. 1 hat die betroffene Person jedenfalls Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(2) Bei einer Belästigung gemäß § 5 Abs. 3 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 400 Euro.
+(2) Bei einer Belästigung gemäß § 5 Abs. 3 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 720 €.
 (3) Ist die Belästigung in Vollziehung der Gesetze erfolgt, besteht der Anspruch auch gegen den zuständigen Rechtsträger.
 (4) Bei der Bemessung der Höhe des immateriellen Schadenersatzes ist insbesondere auf die Dauer der Diskriminierung, die Schwere des Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
 (5) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots darf die betroffene Person nicht benachteiligt werden. Auch eine andere Person, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer betroffenen Person unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht benachteiligt werden. Abs. 1 und 2 sowie §§ 12 und 14 ff gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40066747","since":"2006-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40097813","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **2. Abschnitt**
 **Verfahren**
 **Geltendmachung von Ansprüchen**
 § 10. (1) Ansprüche aus Diskriminierungen in Vollziehung der Gesetze können nach dem Amtshaftungsgesetz (AHG), BGBl. Nr. 20/1949, geltend gemacht werden. Das Schlichtungsverfahren gemäß §§ 14 ff ersetzt dabei das Aufforderungsverfahren gemäß § 8 AHG.
 (2) Sonstige Ansprüche nach diesem Bundesgesetz können bei den ordentlichen Gerichten nur geltend gemacht werden, wenn in der Sache vorher beim Bundessozialamt ein Schlichtungsverfahren gemäß §§ 14 ff durchgeführt wurde. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten ab Einleitung des Schlichtungsverfahrens eine gütliche Einigung erzielt worden ist. Die klagende Partei hat der Klage eine Bestätigung des Bundessozialamts darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
-(3) Die Klage gemäß Abs. 2 kann auch bei dem Gericht eingebracht werden, in dessen Sprengel sich der Wohnsitz oder der gewöhnlichen Aufenthalt der betroffenen Person befindet. Für die gerichtliche Geltendmachung eines Anspruchs aus einer Belästigung gilt eine Verjährungsfrist von sechs Monaten, für alle anderen Ansprüche eine Frist von drei Jahren.
+(3) Die Klage gemäß Abs. 2 kann auch bei dem Gericht eingebracht werden, in dessen Sprengel sich der Wohnsitz oder der gewöhnliche Aufenthalt der betroffenen Person befindet. Für die gerichtliche Geltendmachung eines Anspruchs aus einer Belästigung gilt eine Verjährungsfrist von einem Jahr, für alle anderen Ansprüche eine Frist von drei Jahren.
 (4) Die Einleitung des Schlichtungsverfahrens (§ 14 Abs. 2) bewirkt die Hemmung der Fristen zur gerichtlichen Geltendmachung. Die Zustellung der Bestätigung des Bundessozialamts an die eine Diskriminierung behauptende Person, dass keine gütliche Einigung erzielt werden konnte (§ 14 Abs. 3), beendet die Hemmung. Die Bestätigung ist auf Antrag oder, wenn nach Ablauf der Frist gemäß Abs. 2 eine Einigung nicht mehr zu erwarten ist, amtswegig auszustellen.
 (5) Nach Zustellung der Bestätigung steht der betroffenen Person zumindest noch eine Frist von drei Monaten zur gerichtlichen Geltendmachung offen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40066748","since":"2006-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40097814","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Zuständigkeit bei Mehrfachdiskriminierung**
-§ 11. Macht eine betroffene Person sowohl eine Verletzung des Diskriminierungsverbots nach diesem Bundesgesetz als auch eine Verletzung des Gebots der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit in sonstigen Bereichen nach dem Gleichbehandlungsgesetz, BGBl. I Nr. 66/2004, bzw. dem Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, geltend, so sind alle Diskriminierungstatbestände im Schlichtungsverfahren abzuhandeln und können nur gemäß § 10 dieses Bundesgesetzes geltend gemacht werden.
+§ 11. Macht eine betroffene Person sowohl eine Verletzung des Diskriminierungsverbots nach diesem Bundesgesetz als auch eine Verletzung des Verbots von Diskriminierungen wegen der ethnischen Zugehörigkeit oder eine Verletzung des Verbots von Diskriminierungen wegen des Geschlechts nach dem Gleichbehandlungsgesetz, BGBl. I Nr. 66/2004, bzw. nach dem Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, geltend, so sind alle Diskriminierungstatbestände im Schlichtungsverfahren abzuhandeln und können nur gemäß § 10 dieses Bundesgesetzes geltend gemacht werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40066749","since":"2006-01-01"} -->
@@ -181,10 +181,10 @@ language_status: "official"
 (10) Betreiber von Verkehrseinrichtungen, Verkehrsanlagen oder öffentlichen Verkehrsmitteln sind verpflichtet, bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau von Barrieren für die von ihnen genutzten Einrichtungen, Anlagen und öffentlichen Verkehrsmittel zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Verkehr).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40066757","since":"2006-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40097816","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut
-- 1. hinsichtlich des § 8, des § 10 Abs. 1 und des § 19 Abs. 7 die Bundesregierung,
+- 1. hinsichtlich des § 8 und des § 10 Abs. 1 die Bundesregierung,
 - 2. hinsichtlich des § 17 die Bundeskanzlerin bzw. der Bundeskanzler,
 - 3. im Übrigen die Bundesministerin bzw. der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
