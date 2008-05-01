@@ -31,7 +31,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 17/1999)
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40066766","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40097800","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Begünstigte Behinderte**
 § 2. (1) Begünstigte Behinderte im Sinne dieses Bundesgesetzes sind österreichische Staatsbürger mit einem Grad der Behinderung von mindestens 50 vH. Österreichischen Staatsbürgern sind Flüchtlinge mit einem Grad der Behinderung von mindestens 50 vH, denen Asyl gewährt worden ist, gleichgestellt, solange sie zum dauernden Aufenthalt im Bundesgebiet berechtigt sind. Österreichischen Staatsbürgern sind weiters Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum mit einem Grad der Behinderung von mindestens 50 vH gleichgestellt.
@@ -39,7 +39,7 @@ language_status: "official"
 - a) sich in Schul- oder Berufsausbildung befinden oder
 - b) das 65. Lebensjahr überschritten haben und nicht in Beschäftigung stehen oder
 - c) nach bundes- oder landesgesetzlichen Vorschriften Geldleistungen wegen dauernder Erwerbsunfähigkeit (dauernder Berufsunfähigkeit) bzw. Ruhegenüsse oder Pensionen aus dem Versicherungsfall des Alters beziehen und nicht in Beschäftigung stehen oder
-- d) infolge des Ausmaßes ihrer Gebrechen zur Ausübung einer Erwerbstätigkeit auch auf einem geschützten Arbeitsplatz oder in einem Integrativen Betrieb (§ 11) nicht geeignet sind.
+- d) infolge von Art und Ausmaß ihrer Beeinträchtigungen zur Ausübung einer Erwerbstätigkeit auch auf einem geschützten Arbeitsplatz oder in einem Integrativen Betrieb (§ 11) nicht in der Lage sind.
 (3) Die Ausschlußbestimmungen des Abs. 2 lit. a gelten nicht für behinderte Personen, die als Lehrlinge in Beschäftigung stehen, eine Ausbildung zum Krankenpflegefachdienst absolvieren, an einer Hebammenlehranstalt ausgebildet werden oder zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, eine abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigt werden und die Voraussetzungen des Abs. 1 erfüllen.
 (4) Auf Behinderte, auf die Abs. 1 nicht anzuwenden ist, findet dieses Bundesgesetz mit Ausnahme des § 10a Abs. 3a und der §§ 7a bis 7r und 24a bis 24f nur nach Maßgabe der mit ihren Heimatstaaten getroffenen Vereinbarungen Anwendung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 111/1979)
@@ -166,19 +166,19 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (9) Spezifische Maßnahmen zur Förderung der Gleichstellung im Berufsleben, mit denen Benachteiligungen wegen einer Behinderung verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 7d
-<!-- {"label":"Art. 2 § 7d","id":"NOR40066773","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7d","id":"NOR40097801","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Belästigung**
-§ 7d. (1) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt, und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
+§ 7d. (1) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung für die betroffene Person unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt, und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
 (2) Eine Diskriminierung liegt auch dann vor, wenn ein Dienstgeber es schuldhaft unterlässt, im Falle einer Belästigung durch Dritte eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen.
 (3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Belästigung vor.
 
 ## Art. 2 § 7e
-<!-- {"label":"Art. 2 § 7e","id":"NOR40066774","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7e","id":"NOR40097802","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Rechtsfolgen der Diskriminierung bei der Begründung des Dienstverhältnisses und beim beruflichen Aufstieg**
 § 7e. (1) Ist ein Dienstverhältnis wegen Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 1 nicht begründet worden, so ist der Dienstgeber gegenüber dem Stellenwerber zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
-- 1. mindestens ein Monatsentgelt, wenn der Stellenwerber bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
+- 1. mindestens zwei Monatsentgelte, wenn der Stellenwerber bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
 - 2. bis 500 Euro, wenn der Dienstgeber nachweisen kann, dass der einem Stellenwerber durch die Diskriminierung entstandene Schaden allein darin besteht, dass die Berücksichtigung seiner Bewerbung verweigert wurde.
 (2) Ist ein Dienstnehmer wegen Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 5 nicht beruflich aufgestiegen, so ist der Dienstgeber gegenüber dem Dienstnehmer zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
 - 1. wenn der Dienstnehmer bei diskriminierungsfreier Auswahl beruflich aufgestiegen wäre, die Differenz für mindestens drei Monate zwischen dem Entgelt, das der Dienstnehmer bei erfolgreichem beruflichen Aufstieg erhalten hätte, und dem tatsächlichen Entgelt, oder
@@ -191,10 +191,10 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 2. für bis zu drei Monate, wenn der Dienstgeber nachweisen kann, dass der dem Bediensteten durch die Diskriminierung entstandene Schaden allein darin besteht, dass die Berücksichtigung seiner Bewerbung verweigert wurde.
 
 ## Art. 2 § 7f
-<!-- {"label":"Art. 2 § 7f","id":"NOR40066775","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7f","id":"NOR40097803","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Rechtsfolgen der Diskriminierung im Zusammenhang mit der Beendigung eines Dienstverhältnisses**
-§ 7f. (1) Ist das Dienstverhältnis vom Dienstgeber wegen einer Behinderung des Dienstnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz gekündigt oder vorzeitig beendigt worden (§ 7b Abs. 1 Z 7), so kann die Kündigung oder Entlassung unter der Voraussetzung des § 7k bei Gericht angefochten werden.
+§ 7f. (1) Ist das Dienstverhältnis vom Dienstgeber wegen einer Behinderung des Dienstnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz gekündigt oder vorzeitig beendigt worden oder ist das Probedienstverhältnis wegen eines solchen Grundes aufgelöst worden (§ 7b Abs. 1 Z 7), so kann die Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses unter der Voraussetzung des § 7k bei Gericht angefochten werden. Ist ein befristetes, auf die Umwandlung in ein unbefristetes Dienstverhältnis angelegtes Dienstverhältnis wegen einer Behinderung des Dienstnehmers oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz durch Zeitablauf beendet worden, so kann unter der Voraussetzung des § 7k auf Feststellung des unbefristeten Bestehens des Dienstverhältnisses geklagt werden. Lässt der Dienstnehmer die Beendigung gegen sich gelten, so hat er Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (2) Ist das Dienstverhältnis eines Beamten wegen einer Behinderung oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz gekündigt oder vorzeitig beendigt worden, oder ist der Beamte wegen einer Behinderung amtswegig in den Ruhestand versetzt worden, so ist die Kündigung, Entlassung oder Ruhestandsversetzung auf Grund eines Antrages des betroffenen Dienstnehmers für rechtsunwirksam zu erklären.
 (3) Abs. 1 und 2 sind nicht anzuwenden auf Kündigungen, für die § 8 gilt.
 
@@ -208,37 +208,37 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (4) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 6 hat der behinderte Dienstnehmer Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein anderer Dienstnehmer oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## Art. 2 § 7h
-<!-- {"label":"Art. 2 § 7h","id":"NOR40066777","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7h","id":"NOR40097804","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Rechtsfolgen der Diskriminierung in der sonstigen Arbeitswelt**
-§ 7h. (1) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 8 hat die betroffene Person Anspruch auf Einbeziehung in die entsprechenden Berufsberatungs-, Weiterbildungs- und Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+§ 7h. (1) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 8 hat die betroffene Person Anspruch auf Einbeziehung in die entsprechenden Berufsberatungs-, Berufsausbildungs-, Weiterbildungs- und Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (2) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 9 hat die betroffene Person Anspruch auf Mitgliedschaft und Mitwirkung in der betreffenden Organisation sowie auf Inanspruchnahme der Leistungen der betreffenden Organisation oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (3) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 10 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## Art. 2 § 7i
-<!-- {"label":"Art. 2 § 7i","id":"NOR40066778","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7i","id":"NOR40097805","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Rechtsfolgen einer Belästigung oder bei Benachteiligung infolge einer Beschwerde**
-§ 7i. (1) Bei einer Belästigung (§ 7d) hat die betroffene Person gegenüber dem Belästiger, im Falle einer schuldhaften Unterlassung des Dienstgebers (§ 7d Abs. 2) auch gegenüber diesem, Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 400 Euro, ist die belästigte Person ein Bundesbediensteter auf 720 Euro Schadenersatz.
-(2) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots des § 7b Abs. 1 darf der betroffene Dienstnehmer durch den Dienstgeber nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein anderer Dienstnehmer, der als Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines anderen Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht entlassen, gekündigt oder anders benachteiligt werden. §§ 7f und 7p gelten sinngemäß.
+§ 7i. (1) Bei einer Belästigung (§ 7d) hat die betroffene Person gegenüber dem Belästiger, im Falle einer schuldhaften Unterlassung des Dienstgebers (§ 7d Abs. 2) auch gegenüber diesem, Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 € Schadenersatz.
+(2) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots des § 7b Abs. 1 darf der betroffene Dienstnehmer durch den Dienstgeber nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein anderer Dienstnehmer, der als Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines anderen Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht entlassen, gekündigt oder anders benachteiligt werden. §§ 7e bis 7g, 7i Abs. 1, 7j bis 7m, 7o und 7p gelten sinngemäß.
 
 ## Art. 2 § 7j
-<!-- {"label":"Art. 2 § 7j","id":"NOR40066779","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7j","id":"NOR40097806","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Höhe des Schadenersatzes**
-§ 7j. Bei der Bemessung der Höhe des immateriellen Schadenersatzes (§§ 7e bis 7i) ist insbesondere auf die Dauer der Diskriminierung, die Schwere des Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
+§ 7j. Bei der Bemessung der Höhe des immateriellen Schadenersatzes (§§ 7e bis 7i) ist insbesondere auf die Dauer der Diskriminierung, die Schwere eines allfälligen Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
 
 ## Art. 2 § 7k
-<!-- {"label":"Art. 2 § 7k","id":"NOR40066780","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7k","id":"NOR40097807","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Geltendmachung von Ansprüchen bei Gericht**
 § 7k. (1) Ansprüche gemäß §§ 7e bis 7i können bei den ordentlichen Gerichten nur geltend gemacht werden, wenn in der Sache vorher beim Bundesamt für Soziales und Behindertenwesen (Bundessozialamt) ein Schlichtungsverfahren gemäß §§ 14 ff Bundes-Behindertengleichstellungsgesetz (BGStG), BGBl. I Nr. 82/2005, durchgeführt wurde. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten, im Fall einer Kündigung oder Entlassung innerhalb von einem Monat ab Einleitung des Schlichtungsverfahrens eine gütliche Einigung erzielt worden ist. Der Kläger hat der Klage eine Bestätigung des Bundessozialamts darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
 (2) Für die gerichtliche Geltendmachung der Ansprüche gelten folgende Fristen:
 - 1. in Fällen nach § 7e sechs Monate ab Zugang der Ablehnung der Bewerbung oder Beförderung;
-- 2. im Fall einer Kündigung oder Entlassung gemäß § 7f oder § 7i Abs. 2 14 Tage ab Zugang;
-- 3. im Falle einer Belästigung gemäß § 7i Abs. 1 sechs Monate;
-- 4. in Fällen nach § 7g gilt die dreijährige Verjährungsfrist gemäß 1486 des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), in Fällen nach § 7h die dreijährige Verjährungsfrist gemäß § 1489
-ABGB.
+- 2. in Fällen von Anfechtungen oder Feststellungsklagen gemäß § 7f Abs. 1 oder § 7i Abs. 2 14 Tage ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses bzw. ab Beendigung des befristeten Dienstverhältnisses durch Zeitablauf;
+- 3. im Falle der Geltendmachung von Ansprüchen gem. § 7f Abs. 1 letzter Satz sechs Monate ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses bzw. ab Beendigung des befristeten Dienstverhältnisses durch Zeitablauf;
+- 4. im Falle einer Belästigung gemäß § 7i Abs. 1 ein Jahr;
+- 5. in Fällen nach § 7g gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), in Fällen nach § 7h die dreijährige Verjährungsfrist gemäß § 1489 ABGB.
 (3) Klagen betreffend Ansprüche nach § 7h können jedenfalls auch bei dem Gericht eingebracht werden, in dessen Sprengel sich der Wohnsitz oder der gewöhnlichen Aufenthalt der betroffenen Person befindet.
 (4) Die Einleitung des Schlichtungsverfahrens (§ 14 Abs. 2 BGStG) bewirkt die Hemmung der Fristen zur gerichtlichen Geltendmachung. Die Zustellung der Bestätigung des Bundessozialamts an die eine Diskriminierung behauptende Person, dass keine gütliche Einigung erzielt werden konnte (§ 14 Abs. 3 BGStG), beendet die Hemmung. Die Bestätigung ist auf Antrag oder, wenn nach Ablauf der Frist gemäß Abs. 1 eine Einigung nicht mehr zu erwarten ist, amtswegig auszustellen.
 (5) Nach Zustellung der Bestätigung steht der betroffenen Person im Fall einer Kündigung oder Entlassung zur Erhebung der Klage jedenfalls noch eine Frist von 14 Tagen, in allen anderen Fällen zumindest noch eine Frist von drei Monaten offen.
@@ -259,12 +259,12 @@ ABGB.
 (7) Kommt es im Schlichtungsverfahren zu keiner gütlichen Einigung, kann das Bundessozialamt nach Durchführung der entsprechenden Ermittlungen auf Ersuchen der betroffenen Person eine Stellungnahme über das Vorliegen einer Diskriminierung abgeben.
 
 ## Art. 2 § 7m
-<!-- {"label":"Art. 2 § 7m","id":"NOR40066782","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7m","id":"NOR40097808","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Geltendmachung von Ansprüchen von Beamten bei Belästigung**
 § 7m. (1) Unter der Voraussetzung der Durchführung des Schlichtungsverfahrens gemäß §§ 14 ff BGStG können Ansprüche von Beamten aus einer Belästigung (§ 7i Abs. 1) gegen den Belästiger bei Gericht gemäß § 7k, gegen den Dienstgeber bei der Dienstbehörde gemäß § 7l geltend gemacht werden.
-(2) Ansprüche aus einer Belästigung gegen den Belästiger sind binnen sechs Monaten gerichtlich geltend zu machen.
-(3) Ansprüchen aus einer Belästigung gegen den Dienstgeber sind binnen sechs Monaten bei der Dienstbehörde geltend zu machen.
+(2) Ansprüche aus einer Belästigung gegen den Belästiger sind binnen eines Jahres gerichtlich geltend zu machen.
+(3) Ansprüche aus einer Belästigung gegen den Dienstgeber sind binnen eines Jahres bei der Dienstbehörde geltend zu machen.
 
 ## Art. 2 § 7n
 <!-- {"label":"Art. 2 § 7n","id":"NOR40066783","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
@@ -514,14 +514,14 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 (8) Entscheidungen der Berufungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist zulässig.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40035643","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40097809","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Feststellung der Begünstigung**
 § 14. (1) Als Nachweis für die Zugehörigkeit zum Kreis der begünstigten Behinderten gilt der letzte rechtskräftige Bescheid über die Einschätzung des Grades der Minderung der Erwerbsfähigkeit mit mindestens 50 vH
 - a) eines Bundesamtes für Soziales und Behindertenwesen (der Schiedskommission) bzw. des Bundesamtes für Soziales und Behindertenwesen oder der Bundesberufungskommission im Sinne des Bundesberufungskommissionsgesetzes, BGBl. I Nr. 150/2002;
 - b) eines Trägers der gesetzlichen Unfallversicherung bzw. das Urteil eines nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985, zuständigen Gerichtes;
 - c) eines Landeshauptmannes (des Bundesministers für Arbeit, Gesundheit und Soziales) in Verbindung mit der Amtsbescheinigung gemäß § 4 des Opferfürsorgegesetzes;
-- d) in Vollziehung der landesgesetzlichen Unfallfürsorge (§ 3 Z 2 Beamten-, Kranken- und Unfallversicherungsgesetz, BGBl. Nr. 200/1967).
+- d) in Vollziehung der landesgesetzlichen Unfallfürsorge (§ 3 Z 2 Beamten-Kranken- und Unfallversicherungsgesetz, BGBl. Nr. 200/1967).
 Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt zugleich als Feststellung des Grades der Behinderung. Die Zugehörigkeit zum Personenkreis der begünstigten Behinderten (§ 2) auf Grund der in lit. a bis d genannten Nachweise erlischt mit Ablauf des dritten Monates, der dem Eintritt der Rechtskraft des jeweiligen Bescheides bzw. Urteiles folgt, sofern nicht der begünstigte Behinderte innerhalb dieser Frist gegenüber dem Bundesamt für Soziales und Behindertenwesen erklärt, weiterhin dem Personenkreis der nach diesem Bundesgesetz begünstigten Behinderten angehören zu wollen.
 (2) Liegt ein Nachweis im Sinne des Abs. 1 nicht vor, hat auf Antrag des Behinderten das Bundesamt für Soziales und Behindertenwesen unter Mitwirkung von ärztlichen Sachverständigen den Grad der Behinderung einzuschätzen und bei Zutreffen der im § 2 Abs. 1 angeführten sonstigen Voraussetzungen die Zugehörigkeit zum Kreis der nach diesem Bundesgesetz begünstigten Behinderten (§ 2) sowie den Grad der Behinderung (Abs. 3) festzustellen. Hinsichtlich der ärztlichen Sachverständigen ist § 90 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, anzuwenden. Die Begünstigungen nach diesem Bundesgesetz werden mit dem Zutreffen der Voraussetzungen, frühestens mit dem Tag des Einlangens des Antrages beim Bundesamt für Soziales und Behindertenwesen wirksam. Sie werden jedoch mit dem Ersten des Monates wirksam, in dem der Antrag eingelangt ist, wenn dieser unverzüglich nach dem Eintritt der Behinderung (Abs. 3) gestellt wird. Die Begünstigungen erlöschen mit Ablauf des Monates, der auf die Zustellung des Bescheides folgt, mit dem der Wegfall der Voraussetzungen für die Zugehörigkeit zum Kreis der begünstigten Behinderten rechtskräftig ausgesprochen wird.
 (3) Der Bundesminister für Arbeit, Gesundheit und Soziales ist ermächtigt, nach Anhörung des Bundesbehindertenbeirates gemäß § 8 BBG durch Verordnung nähere Bestimmungen über die Feststellung des Grades der Behinderung festzulegen. Diese Bestimmungen haben die Auswirkungen der Funktionsbeeinträchtigungen auf das allgemeine Erwerbsleben zu berücksichtigen und auf den Stand der medizinischen Wissenschaft Bedacht zu nehmen.
