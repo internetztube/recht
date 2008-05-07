@@ -13,25 +13,25 @@ language_status: "official"
 # Kurzparkzonen-Überwachungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40069347","since":"2005-09-22","amended_by":"BGBl. II Nr. 303/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40097866","since":"2008-05-07","amended_by":"BGBl. II Nr. 145/2008"} -->
 
 **Kurzparknachweise**
 § 1. Hilfsmittel zur Überwachung der Kurzparkdauer sind folgende Kurzparknachweise:
 - 1. Parkscheibe,
 - 2. Parkschein,
-- 3. Automatenparkschein,
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 145/2008),
 - 4. Parkometer,
 - 5. Parkzeitgeräte oder
 - 6. elektronische Kurzparknachweise.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40069348","since":"2005-09-22","amended_by":"BGBl. II Nr. 303/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40097867","since":"2008-05-07","amended_by":"BGBl. II Nr. 145/2008"} -->
 
 **Pflichten des Lenkers**
 § 2. (1) Wird ein mehrspuriges Fahrzeug in einer Kurzparkzone abgestellt, so hat der Lenker
 - 1. das Fahrzeug für die Dauer des Abstellens mit dem für die jeweilige Kurzparkzone entsprechenden Kurzparknachweis zu kennzeichnen und
 - 2. dafür zu sorgen, daß das Fahrzeug spätestens mit Ablauf der höchsten zulässigen Parkzeit entfernt wird.
-(2) Parkscheibe, Parkschein, Automatenparkschein oder Parkzeitgeräte sind bei Fahrzeugen mit einer Windschutzscheibe hinter dieser und durch diese von außen gut lesbar, bei anderen Fahrzeugen an einer sonst geeigneten Stelle gut wahrnehmbar und lesbar anzubringen; es dürfen an den genannten Stellen nur jene Kurzparknachweise sichtbar sein, die sich auf den jeweiligen Parkvorgang beziehen.
+(2) Parkscheibe, Parkschein oder Parkzeitgeräte sind bei Fahrzeugen mit einer Windschutzscheibe hinter dieser und durch diese von außen gut lesbar, bei anderen Fahrzeugen an einer sonst geeigneten Stelle gut wahrnehmbar und lesbar anzubringen; es dürfen an den genannten Stellen nur jene Kurzparknachweise sichtbar sein, die sich auf den jeweiligen Parkvorgang beziehen.
 (3) Eine Verwaltungsübertretung begeht, wer entgegen Abs. 1 Z 2 durch Änderungen am oder des Kurzparknachweises die höchste zulässige Parkdauer zu überschreiten versucht.
 (4) Wer ein mehrspuriges Fahrzeug in einer gebührenpflichtigen Kurzparkzone abstellt, hat als Kurzparknachweis eine Parkscheibe oder einen Parkschein zu verwenden, sofern für den betreffenden Haltevorgang keine Gebührenpflicht besteht.
 
@@ -43,13 +43,12 @@ language_status: "official"
 (2) In Gemeinden, in denen Parkzeitgeräte gemäß § 8 oder elektronische Kurzparknachweise gemäß § 9 vorgesehen sind, muss zusätzlich ein anderer Kurzparknachweis zugelassen sein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40069350","since":"2005-09-22","amended_by":"BGBl. II Nr. 303/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40097868","since":"2008-05-07","amended_by":"BGBl. II Nr. 145/2008"} -->
 
-**Verwendung der Kurzparknachweise in gebührenpflichtigen**
-**Kurzparkzonen**
+**Verwendung der Kurzparknachweise in gebührenpflichtigen Kurzparkzonen**
 § 3. Wer ein mehrspuriges Fahrzeug in einer gebührenpflichtigen Kurzparkzone abstellt, hat als Kurzparknachweis zu verwenden:
 - 1. Parkschein,
-- 2. Automatenparkschein,
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 145/2008),
 - 3. Parkometer,
 - 4. Parkzeitgeräte,
 - 5. Parkscheibe oder Parkschein in den Fällen des § 2 Abs. 4 oder
@@ -64,21 +63,13 @@ language_status: "official"
 (3) Parkscheiben, die der Parkscheiben-Verordnung BGBl. Nr. 249/1961 entsprechend ausgeführt sind, dürfen mit der Maßgabe weiterverwendet werden, daß die schwarze Spitze des Doppelzeigers gemäß Abs. 2 eingestellt wird; die rote Spitze des Doppelzeigers bleibt dabei ohne rechtliche Bedeutung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12154704","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40097869","since":"2008-05-07","amended_by":"BGBl. II Nr. 145/2008"} -->
 
 **Parkscheine**
-§ 5. (1) Parkscheine dürfen als Kurzparknachweis verwendet werden, wenn sie dem aus der Anlage 2 (Anm.: Anlage nicht darstellbar) ersichtlichen Muster entsprechen und von einer Gebietskörperschaft herausgegeben werden.
-(2) Auf dem Parkschein muß die herausgebende Gebietskörperschaft sowie die Parkdauer, für die er gilt, ersichtlich sein. Es dürfen auch solche Parkscheine als Kurzparknachweise verwendet werden, die Zusätze wie durchlaufende Numerierung und dgl. oder verschiedene Farben entsprechend der jeweils gültigen Parkdauer aufweisen.
-(3) Bei Parkscheinen ist der Zeitpunkt des Abstellens des Fahrzeuges durch deutliches Ankreuzen der betreffenden Kalenderdaten und der Uhrzeit sowie durch Eintragen des Kalenderjahres auf dem Parkschein zu markieren; hierbei kann auf die dem Zeitpunkt des Abstellens folgende volle Viertelstunde aufgerundet werden. Bis zum Ausmaß der insgesamt erlaubten Parkdauer dürfen auch mehrere Parkscheine mit geringerer Geltungsdauer angebracht werden, wobei auf jedem Parkschein der Zeitpunkt des Abstellens des Fahrzeuges zu markieren ist.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12154705","since":"1995-01-01"} -->
-
-**Automatenparkscheine**
-§ 6. Auf Parkscheinen, die von Parkschein-Ausgabe-Automaten ausgegeben werden, muß mindestens ersichtlich sein:
-- 1. Datum,
-- 2. Uhrzeit des Beginns oder des Endes der Parkzeit und
-- 3. die Höhe der dafür entrichteten Gebühr.
+§ 5. (1) Parkscheine können als Vordruck oder als Automatenparkscheine ausgegeben werden.
+(2) Auf dem Parkschein muss die herausgebende Gebietskörperschaft sowie die Parkdauer, für die er gilt, ersichtlich sein. Es dürfen auch solche Parkscheine als Kurzparknachweise verwendet werden, die Zusätze wie durchlaufende Nummerierung, Höhe der entrichteten Gebühr und dergleichen oder verschiedene Farben entsprechend der jeweils gültigen Parkdauer aufweisen.
+(3) Bei Parkscheinen ist der Zeitpunkt des Abstellens des Fahrzeuges durch deutliches Ankreuzen oder Eintragen der betreffenden Kalenderdaten und der Uhrzeit sowie durch Eintragen des Kalenderjahres auf dem Parkschein zu markieren. Die Eintragung von Datum, Uhrzeit des Beginns oder des Endes der Parkzeit kann bei Automatenparkscheinen durch den Automaten erfolgen.
+(4) Die Aufrundung auf die dem Zeitpunkt des Abstellens folgende volle Viertelstunde ist zulässig. Bis zum Ausmaß der insgesamt erlaubten Parkdauer dürfen auch mehrere Parkscheine mit geringerer Geltungsdauer angebracht werden, wobei auf jedem Parkschein der Zeitpunkt des Abstellens des Fahrzeuges zu markieren ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12154706","since":"1995-01-01"} -->
@@ -113,11 +104,3 @@ language_status: "official"
 
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR12154710/image001.png
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12154711","since":"1995-01-01"} -->
-
-**Anlage 2**
-------------
-(Anm.: Anlage (Skizze) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
