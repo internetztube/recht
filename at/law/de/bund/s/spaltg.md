@@ -216,11 +216,20 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (2) Die Strafbarkeit gemäß Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40078512","since":"2006-06-10","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40098033","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 5. Teil:
 **In-Kraft-Treten**
-§ 19. § 8 Abs. 3, § 9 Abs. 1 und 2 und § 11 in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Spaltungen anzuwenden, bei denen der Spaltungsbeschluss (§ 8) nach diesem Zeitpunkt gefasst wurde. Auf Spaltungen, bei denen der Spaltungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Spaltungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
+§ 19. (1) § 8 Abs. 3, § 9 Abs. 1 und 2 und § 11 in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Spaltungen anzuwenden, bei denen der Spaltungsbeschluss (§ 8) nach diesem Zeitpunkt gefasst wurde. Auf Spaltungen, bei denen der Spaltungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Spaltungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
+(2) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 tritt mit 1. Juni 2008 in Kraft und ist auf die Bestellung von Prüfern nach dem 31. Mai 2008 anzuwenden.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098053","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu § 5, BGBl. Nr. 304/1996)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12038588","since":"1996-07-01"} -->
