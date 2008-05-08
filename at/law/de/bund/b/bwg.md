@@ -681,10 +681,9 @@ Verwendet ein Kreditinstitut ein von der FMA bereits bewilligtes internes Modell
 (5) Die FMA hat die Anwendung der Modelle nach Abs. 1 und 2 zu überwachen und deren Bewilligung zu widerrufen, falls eigene Ermittlungen oder Ergebnisse der Prüfungen der Oesterreichischen Nationalbank im Auftrag der FMA eine ordnungsgemäße Risikoerfassung und Berechnung des Effektes der kreditrisikomindernden Technik nicht mehr gewährleistet erscheinen lassen. Im Falle des Abs. 3 Z 2 hat die FMA unter Berücksichtung des vorgelegten Planes zu entscheiden, ob aufsichtsrechtliche Maßnahmen erforderlich sind, um die ordnungsgemäße Risikoerfassung und Berechnung des Effektes der kreditrisikomindernden Technik zu gewährleisten.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40094658","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 21d","id":"NOR40098276","since":"2008-05-08"} -->
 
-Bewilligungsverfahren für den fortgeschrittenen Messansatz für das
-operationelle Risiko
+**Bewilligungsverfahren für den fortgeschrittenen Messansatz für das operationelle Risiko**
 § 21d. (1) Die Berechnung des Mindesteigenmittelerfordernisses für das operationelle Risiko nach dem fortgeschrittenen Ansatz gemäß § 22l durch ein Kreditinstitut oder ein übergeordnetes Kreditinstitut für die Kreditinstitutsgruppe bedarf der Bewilligung der FMA. Die Bewilligung ist zu erteilen, wenn
 - 1. die qualitativen Anforderungen gemäß Abs. 2 und
 - 2. die quantitativen Anforderungen gemäß Abs. 6 erfüllt sind sowie
@@ -710,7 +709,9 @@ operationelle Risiko
 - 5. die Erfassung und Behandlung interner und externer Daten,
 - 6. den Einsatz von Szenario-Analysen,
 - 7. die Berücksichtigung des Geschäftsumfeldes und interner Kontrollfaktoren.
-(7) Mit Bewilligung der FMA können übergeordnete Kreditinstitute und nachgeordnete Institute einer Kreditinstitutsgruppe den fortgeschrittenen Messansatz einheitlich anwenden. Die Zulassungsanforderungen des Abs. 1 können von den Instituten der Kreditinstitutsgruppe gemeinsam erfüllt werden.
+(7) Mit Bewilligung der FMA können übergeordnete Kreditinstitute und nachgeordnete Institute einer Kreditinstitutsgruppe den fortgeschrittenen Messansatz einheitlich anwenden. Die Zulassungsanforderungen des Abs. 1 können von den Instituten der Kreditinstitutsgruppe gemeinsam erfüllt werden. Der Antragsteller hat dem Antrag auf Bewilligung einer einheitlichen Anwendung des fortgeschrittenen Messansatzes folgende Unterlagen und Angaben anzuschließen:
+- 1. eine Beschreibung der Allokationsmethodik, nach der sich die für das operationelle Risiko vorgehaltenen Eigenmittel auf die verschiedenen Einheiten der Kreditinstitutsgruppe verteilen;
+- 2. die Angabe, ob und wie Diversifizierungseffekte im Risikomesssystem berücksichtigt werden.
 
 ## § 21e
 <!-- {"label":"§ 21e","id":"NOR40081090","since":"2007-01-01"} -->
@@ -3663,7 +3664,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40095331","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 107","id":"NOR40098279","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3728,6 +3729,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (56) § 38 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 tritt am 1. Jänner 2008 in Kraft.
 (57) (Verfassungsbestimmung) § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 tritt mit 1. Jänner 2008 in Kraft.
 (58) § 39 Abs. 3, § 40 Abs. 9 und § 41 Abs. 8 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
+(59) Die §§ 61 Abs. 2 und 63b in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten am 1. Juni 2008 in Kraft. § 63b ist auf nach dem 31. Mai 2008 geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3775,6 +3777,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäisc
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 43, 44, 59a, 65, 103 und Anlage 6, BGBl. Nr. 532/1993)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098280","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 21d, 61 und 63b, BGBl. Nr. 532/1993)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40081167","since":"2007-01-01"} -->
