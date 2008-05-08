@@ -604,15 +604,24 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40070332","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40098274","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
 (2) § 37, § 40 Abs. 2, § 41 Abs. 1 bis 3, § 42, § 45, § 46 Abs. 1 und 3, § 51 Abs. 3, 3a und 4, § 52 Abs. 1, § 63 Abs. 2 und § 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft.
 (3) § 3, § 7 Abs. 2, § 25 Abs. 2, § 64 Abs. 1 Z 4 und § 65 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
+(4) Die §§ 7, 37, 40 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 7 Abs. 2 ist anzuwenden, wenn die Bestellung zum Prüfer nach dem 31. Mai 2008 erfolgt. Die §§ 37 und 40 sind auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden. § 51 Abs. 3a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 51 Abs. 3a in der bisher geltenden Fassung anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
 
 **Vollziehung**
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098275","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 7, 37, 40 und 51, BGBl. I Nr. 67/2004)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
