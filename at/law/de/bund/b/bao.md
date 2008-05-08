@@ -1821,10 +1821,10 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (2) Die Abgabenbehörde kann den Rückzahlungsbetrag auf jenen Teil des Guthabens beschränken, der die der Höhe nach festgesetzten Abgabenschuldigkeiten übersteigt, die der Abgabepflichtige nicht später als drei Monate nach der Stellung des Rückzahlungsantrages zu entrichten haben wird.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40047428","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 240","id":"NOR40097795","since":"2008-05-08","amended_by":"BGBl. I Nr. 65/2008"} -->
 
 §240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
-(2) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
+(2) Bei Wegzug des Schuldners der Kapitalertragsteuer oder Verlegung der kuponauszahlenden Stelle (§95 Abs.3 Z2 erster und zweiter Teilstrich des Einkommensteuergesetzes1988) in einen Staat der Europäischen Union oder einen Staat des Europäischen Wirtschaftsraumes, mit dem eine umfassende Amts- und Vollstreckungshilfe besteht, ist die Kapitalertragsteuer, die anlässlich des Wegzugs oder der Verlegung anfällt, von dem für die Erhebung der Einkommen- oder Körperschaftsteuer des Schuldners der Kapitalertragsteuer zuständigen Finanzamt auf Antrag zu erstatten.
 (3) Auf Antrag des Abgabepflichtigen (Abs.1) hat die Rückzahlung des zu Unrecht einbehaltenen Betrages insoweit zu erfolgen, als nicht
 - a) eine Rückzahlung oder ein Ausgleich gemäß Abs.1 erfolgt ist,
 - b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
