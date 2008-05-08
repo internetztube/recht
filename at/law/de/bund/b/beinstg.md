@@ -736,7 +736,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40094030","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40097810","since":"2008-05-08","amended_by":"BGBl. I Nr. 67/2008"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -752,6 +752,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (8) § 10a Abs. 1 lit. j in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2002 tritt mit 1. Oktober 2002 in Kraft.
 (9) § 10a Abs. 1 lit. j, § 13f Abs. 2 und § 17a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (10) § 2 samt Überschrift, § 3, § 4 Abs. 1, § 6 samt Überschrift, §§ 7a bis 7r, § 8 Abs. 4a, § 19, § 22 Abs. 4, §§ 24 bis 24f, § 25a und § 26 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft. Die Ausführungsgesetze der Bundesländer zu den in §§ 24a bis 24f geregelten Grundsätzen sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
+(11) § 2 Abs. 2 lit. d, § 7d Abs. 1, § 7e Abs. 1 Z 1, § 7f Abs. 1, § 7h Abs. 1 § 7i, § 7j, § 7k Abs. 2 Z 2 bis 5, § 7m Abs. 2 und 3 sowie § 14 Abs. 1 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2008 treten mit 1. Mai 2008 in Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40066805","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
