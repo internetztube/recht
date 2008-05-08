@@ -5512,7 +5512,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40091679","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 906","id":"NOR40098025","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5532,11 +5532,12 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (15) § 243a und § 267 Abs. 3a treten mit 20. Mai 2006 in Kraft und sind auf Jahresabschlüsse (Konzernabschlüsse) für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2005 beginnen.
 (16) § 32 und § 189 Abs. 1 Z 2 und Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 1. Jänner 2007 in Kraft. §§ 277, 281 und 283 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 1. Juli 2006 in Kraft; § 277 Abs. 6 erster bis dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 gilt erstmals für Einreichungen für Geschäftsjahre, die am 31. Dezember 2007 enden.
 (17) §§ 221, 243a, 245, 246, 267 und 906 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten am 15. Dezember 2007 in Kraft.
+(18) Die §§ 38, 221, 222, 237, 242, 243a, 243b, 245a, 246, 266, 267, 268, 269, 269a, 270, 271, 271a, 271b, 271c, 273, 274, 275, 277 und 451 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 38 Abs. 5a ist auf Unternehmensübergänge aufgrund eines nach dem 31. Mai 2008 vereinbarten oder beendeten Pacht-, Leih-, Fruchtnießungsvertrags und Vertrags über das Recht des Gebrauchs anzuwenden. Auf davor aufgrund des Abschlusses oder der Beendigung eines Pacht-, Leih-, Fruchtnießungsvertrags und Vertrags über das Recht des Gebrauchs erfolgte Unternehmensübergänge sind die bisher geltenden Bestimmungen weiter anzuwenden. §§ 221 Abs. 1 und 2 sowie 246 Abs. 1 sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2007 beginnen. Für den Eintritt der Rechtsfolgen der §§ 221 Abs. 1 und 2, sowie 246 Abs. 1 sind die geänderten Größenmerkmale auch für Beobachtungszeiträume nach §§ 221 Abs. 4 und 246 Abs. 2 anzuwenden, die vor diesem Zeitpunkt liegen. Die §§ 222, 237, 242, 243a, 243b, 245a, 266, 267 und 277 sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen. Die §§ 268, 269, 269a, 270, 271, 271a, 271b, 273, 274 und 275 sind auf die Bestellung zur Prüfung und auf die Prüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2008 beginnen; § 271 Abs. 2 Z 3 ist abweichend davon auf Abschlussprüfer, die sich nach § 4 Abs. 2 A-QSG in einem Abstand von jeweils sechs Jahren einer externen Qualitätsprüfung unterziehen müssen, erstmals für die Bestellung zum Abschlussprüfer von Unternehmen im Sinn des § 4 Abs. 1 Z 1 A-QSG für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2011 beginnen. Die §§ 271c und 451 sind auf nach dem 31. Mai 2008 geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## § 907
-<!-- {"label":"§ 907","id":"NOR40078393","since":"2006-06-27","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-**Übergangsbestimmungen**
+**Übergangsbestimmungen zum Handelsrechts-Änderungsgesetz**
 § 907. (1) Kaufleute im Sinne des Ersten Abschnitts des Ersten Buches des HGB gelten mit In-Kraft-Treten des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, als Unternehmer im Sinne von § 1 in der Fassung dieses Gesetzes.
 (2) Vor dem 1. Jänner 2007 entstandene offene Handelsgesellschaften, offene Erwerbsgesellschaften und Kommanditerwerbsgesellschaften gelten unbeschadet der Abs. 8 bis 14 mit 1. Jänner 2007 als offene Gesellschaften bzw. Kommanditgesellschaften. Sofern ihr Gegenstand auf eine unternehmerische Tätigkeit gerichtet ist, gelten sie ab diesem Zeitpunkt als Unternehmer im Sinne von § 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005.
 (3) Vordrucke von Geschäftspapieren und Bestellscheinen sowie Webseiten haben bei Kapitalgesellschaften spätestens ab 1. Jänner 2007, bei anderen Unternehmern spätestens ab 1. Jänner 2010 den Bestimmungen des § 14 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, zu entsprechen. Bis dahin finden ansonsten die bisher geltenden Bestimmungen Anwendung.
@@ -5690,6 +5691,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 - 1. Stammkapital und Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
 - 2. Die §§ 6, 10, 39, 45, 54, 58 und 89 GmbHG sowie die §§ 242, 244, 245, 270 und 271 HGB in der Fassung dieses Bundesgesetzes sind mit der Maßgabe anzuwenden, daß die dort angeführten Beträge mit dem vom Rat der Europäischen Union gemäß Artikel 109 l Abs. 4 Satz 1 des EGVertrages unwiderruflich festgelegten Umrechnungskurs in Schilling umzurechnen sind.
 - 3. Eine Änderung des Gesellschaftsvertrags ist nach dem 31. Dezember 2001 nur dann in das Firmenbuch einzutragen, wenn die im Gesellschaftsvertrag enthaltenen, auf Schilling lautenden Beträge durch auf Euro lautende Beträge ersetzt wurden oder gleichzeitig ersetzt werden, wobei die Rückrechnung der Schilling-Beträge auf Euro-Beträge auf jenen Euro-Betrag, von dem nach Z 2 ausgegangen worden ist, erfolgt.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098027","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 38, 221, 222, 237, 242, 243a, 243b, 245a, 246, 266 271c, 273 275, 277 und 451 dRGBl. S 219/1897)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12160318","since":"1996-07-01"} -->

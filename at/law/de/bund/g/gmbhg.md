@@ -1083,7 +1083,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 §125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§30d, 30j Abs.2 und 3, 91 Abs.1 erster Satz und 93 Abs.3 dieses Bundesgesetzes sowie der §§222 Abs.1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600Euro anzuhalten. §283 Abs.2 bis 4 UGB ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40091659","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 127","id":"NOR40098233","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 127.
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1093,6 +1093,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (5) § 5, § 6a Abs. 4, § 16 Abs. 2, § 18 Abs. 3, § 23, § 30a Abs. 2 und 3, § 30e Abs. 1, § 30j Abs. 5 Z 1 und 10, § 90 Abs. 1, § 107 Abs. 4, 5 und 7, § 122 Abs. 1 Z 4 und § 125 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 61 Abs. 3 tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 (6) §§ 9, 10, 30f, 53, 56, 89, 122 und 125 in der Fassung des Bundesgesetzes, BGBl. I Nr. 103/2006, treten mit 1. Juli 2006 in Kraft.
 (7) §§ 29 und 81 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten mit 15. Dezember 2007 in Kraft.
+(8) Die §§ 6a, 30g und 30j in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 6a Abs. 4 ist anzuwenden, wenn die Bestellung zum Prüfer nach dem 31. Mai 2008 erfolgt. § 30g Abs. 4a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 30g Abs. 4a in der bisher geltenden Fassung anzuwenden. § 30j Abs. 5 Z 11 ist auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
@@ -1277,6 +1278,14 @@ Soweit in anderen Bundesgesetzen oder in Verordnungen auf Bestimmungen verwiesen
 (2) (Anm.: betrifft Handelsgesetzbuch, RGBl. S 219/1897)
 (3) (Anm.: Außerkrafttretensbestimmung)
 (4) (Anm.: Vollziehungsklausel)
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098234","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 6a, 30g und 30j, RGBl. Nr. 58/1906)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12160339","since":"1997-09-13"} -->

@@ -2316,7 +2316,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40091670","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 262","id":"NOR40098228","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2335,6 +2335,7 @@ ERSTER ABSCHNITT
 (11) § 4, § 25 Abs. 5, § 42, § 45 Abs. 1, § 51 Abs. 2 und 3, § 65 Abs. 2 und 5, § 66 Abs. 1 und 2, § 66a, § 75 Abs. 2, § 79 Abs. 1, § 86 Abs. 2 Z 2 und 3 und Abs. 3, § 90 Abs. 1, § 95 Abs. 5 Z 1 und 12, § 112 Abs. 3, § 114 Abs. 6, § 119 Abs. 2, § 120, § 121 Abs. 3, § 122 Abs. 1, § 127 Abs. 1, § 130 Abs. 2, § 186, § 191, § 192 Abs. 3 Z 2, § 199 Abs. 1, § 202 Abs. 1 Z 4, § 211 Abs. 2, 3 und 4, § 220 Abs. 3, § 220b Abs. 2 und 3, § 225e Abs. 2, § 225f Abs. 3, § 225g Abs. 7, § 227 Abs. 3, § 229, § 233 Abs. 3, § 234 Abs. 4, § 254 Abs. 4, 5 und 7, § 255 Abs. 1 Z 4, § 258 Abs. 1, § 259 Abs. 1 und 2 sowie § 260 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 3 tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 (12) §§ 29, 210, 258 und 240 in der Fassung des Bundesgesetzes, BGBl. I Nr. 103/2006, treten mit 1. Juli 2006 in Kraft.
 (13) §§ 65, 102, 197, 225g, 225m, 234, 234a, 234b, 244, 253 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten mit 15. Dezember 2007 in Kraft. §§ 234a und 234b in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 sind auf Verschmelzungen anzuwenden, bei denen der Verschmelzungsbeschluss in der übertragenden Gesellschaft nach dem 15. Dezember 2007 gefasst wurde. Für Änderungen des Gesellschaftsvertrags, mit denen das Recht auf angemessene Barabfindung ausgeschlossen oder eingeschränkt wird (§ 234b Abs. 4, § 253), gelten bis 31. Dezember 2008 die Beschlusserfordernisse für die Verschmelzung beziehungsweise die Umwandlung. §§ 244, 253 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 sind auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 15. Dezember 2007 gefasst wurde.
+(14) Die §§ 25, 92, 95, 96, 119, 125, 127, 211, 220b, 221a und 225f in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 92 Abs. 4a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 92 Abs. 4a in der bisher geltenden Fassung anzuwenden. § 95 Abs. 5 Z 13 ist auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden. Die §§ 96 Abs. 1 und 2, 127 Abs. 1 und 2, 211 Abs. 1, 221a Abs. 2 Z 2 gelten für Geschäftsjahre, die nach dem 31. Dezember 2008 beginnen. Die §§ 25 Abs. 5, 220b Abs. 3 und 225f Abs. 3 sind anzuwenden, wenn die Bestellung nach dem 31. Mai 2008 erfolgt.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12027510","since":"1966-01-01"} -->
@@ -2494,6 +2495,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 (Anm.: Abs. 2 betrifft Handelsgesetzbuch, RGBl. S 219/1897)
 (Anm.: Abs. 3 Außerkrafttretensbestimmung)
 (Anm.: Abs. 4 Vollziehungsklausel)
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098229","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 25, 92, 95, 96, 119, 125, 127, 211, 220b, 221a und 225f, BGBl. Nr. 98/1965)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12160335","since":"1997-09-13"} -->

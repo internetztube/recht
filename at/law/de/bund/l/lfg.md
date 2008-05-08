@@ -1725,7 +1725,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40081282","since":"2006-08-12","amended_by":"BGBl. I Nr. 149/2006"} -->
+<!-- {"label":"§ 173","id":"NOR40098029","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1757,6 +1757,7 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (25) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2006 dürfen bereits vor dem im Abs. 23 bezeichneten Datum erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (26) § 12 Abs. 1, § 18 samt Überschrift, § 19 Abs. 2, § 20 Abs. 2, § 90 samt Überschrift, § 106 Abs. 1, § 110, § 115a samt Überschrift, § 129 Abs. 1, § 132 Abs. 2, § 139a samt Überschrift, die Überschrift zum X. Teil, die Abschnittsbezeichnungen des X. Teils samt Überschriften, die §§ 146 bis 168 samt Überschriften und § 169 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2006, treten mit 1. Juli 2006 in Kraft. Die §§ 146 bis 168 sind auf Schäden anzuwenden, die nach diesem Zeitpunkt verursacht worden sind. Auf Schäden, die vorher verursacht worden sind, sind die §§ 146 bis 168 in ihrer bisherigen Fassung weiter anzuwenden.
 (27) Die §§ 62 Abs. 4 und 145b samt Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2006, treten mit 1. September 2006 in Kraft.
+(28) § 147 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 tritt mit 1. Juni 2008 in Kraft und ist auf danach geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
@@ -1788,3 +1789,11 @@ umgesetzt.
 (2) Mit der Vollziehung der zivilrechtlichen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 (3) Mit der Vollziehung des § 145 ist, soweit es sich um den Einsatz von Zivilluftfahrzeugen des Bundes handelt, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie betraut. Mit der Vollziehung des § 145 Abs. 2 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
 (4) Mit der Vollziehung des § 140d sind der Bundesminister für Verkehr, Innovation und Technologie, der Bundesminister für Inneres und der Bundesminister für Finanzen betraut.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098030","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu § 147, BGBl. Nr. 253/1957)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
