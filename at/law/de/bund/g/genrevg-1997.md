@@ -136,31 +136,34 @@ language_status: "official"
 (4) Zur Beschlußfähigkeit des Ausschusses ist die Anwesenheit aller Mitglieder erforderlich. Die Mitglieder können sich von ihren Stellvertretern vertreten lassen.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12039192","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40098241","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Inhalt und Ablauf der Prüfung**
 § 16. (1) Die Fachprüfung zum Genossenschaftsrevisor umfaßt alle im folgenden genannten Sachgebiete, besteht aus einem schriftlichen und mündlichen Teil und dient der Feststellung, ob der Prüfungskandidat eine theoretische Ausbildung auf dem Niveau eines Universitätsabschlusses erhalten hat. Die Prüfung hat überdies die Fähigkeit des Prüfungskandidaten zur praktischen Anwendung der erforderlichen theoretischen Kenntnisse bei der Revision und der Abschlußprüfung zu gewährleisten.
-(2) Die schriftliche Prüfung besteht aus zwei Klausurarbeiten in der Dauer von je sechs Stunden. Ein Thema hat sich auf fachliche Fragen im Zusammenhang mit der Pflichtprüfung von Jahresabschlüssen und Konzernabschlüssen von Genossenschaften zu beziehen.
-(3) Die Prüfung der theoretischen Kenntnisse muß unter besonderer Beachtung des Genossenschafts- und Revisionsrechts folgende Sachgebiete umfassen:
-- 1. wirtschaftliches Prüfungswesen,
-Analyse des Jahresabschlusses,
-allgemeines Rechnungswesen,
-konsolidierter Abschluß,
-betriebliches Rechnungswesen und Kostenrechnung,
-interne Kontrollsysteme,
-Vorschriften über die Aufstellung des Jahresabschlusses und des konsolidierten Abschlusses sowie Bewertung und Erfolgsermittlung,
-- 2. soweit die Rechnungsprüfung und die Revision davon berührt werden:
-Gesellschaftsrecht,
-Insolvenzrecht,
-Steuerrecht,
-Bürgerliches Recht und Handelsrecht,
-Arbeitsrecht und Sozialversicherungsrecht,
-Informationssysteme und Informatik,
-Betriebswirtschaft,
-Volkswirtschaft und Finanzwissenschaft,
-Mathematik und Statistik,
-wesentliche Grundlagen der betrieblichen Finanzverwaltung.
-(4) Über die bestandene Prüfung ist dem Prüfungskandidaten ein Zeugnis auszustellen, das von allen Ausschußmitgliedern zu unterfertigen ist.
+(2) Die Prüfung der theoretischen Kenntnisse muss unter besonderer Beachtung des Genossenschafts- und Revisionsrechts folgende Sachgebiete umfassen:
+- 1. Theorie und Grundsätze des allgemeinen Rechnungswesens,
+  - – Vorschriften und Grundsätze für die Aufstellung des Jahresabschlusses und des konsolidierten Abschlusses sowie Bewertung und Erfolgsermittlung,
+  - – betriebliches Rechnungswesen und Kostenrechnung,
+  - – internationale Rechnungslegungsstandards,
+  - – wirtschaftliches Prüfungswesen,
+  - – Analyse des Jahresabschlusses,
+  - – internationale Prüfungsgrundsätze,
+  - – Gebarungsprüfung,
+  - – Risikomanagement und interne Kontrolle,
+  - – gesetzliche und standesrechtliche Vorschriften für Abschlussprüfung und Abschlussprüfer, Berufsgrundsätze und Unabhängigkeit und,
+- 2. soweit die Rechnungsprüfung und die Revision davon berührt werden,
+  - – Gesellschaftsrecht und Corporate Governance,
+  - – Insolvenzrecht,
+  - – Steuerrecht,
+  - – Bürgerliches Recht und Unternehmensrecht,
+  - – Arbeitsrecht und Sozialversicherungsrecht,
+  - – Informationssysteme und Informatik,
+  - – Betriebswirtschaft,
+  - – Volkswirtschaft und Finanzwissenschaft,
+  - – Mathematik und Statistik und
+  - – wesentliche Grundzüge der betrieblichen Finanzverwaltung.
+(3) Die schriftliche Prüfung besteht aus drei Klausurarbeiten, von denen sich eine schwerpunktmäßig mit der Rechnungslegung und Pflichtprüfung von Jahresabschlüssen und Konzernabschlüssen von Genossenschaften und/oder Kapitalgesellschaften zu befassen hat, eine mit Betriebswirtschaftslehre und eine mit Rechtslehre einschließlich Steuerrecht. Die Prüfungsfragen für jede Klausurarbeit sind so zu stellen, dass diese vom Prüfungskandidaten in sechs Stunden ausgearbeitet werden können. Die jeweilige Klausurarbeit ist nach sieben Stunden zu beenden.
+(4) Über die bestandene Prüfung ist dem Prüfungskandidaten ein Zeugnis auszustellen, das von allen Kommissionsmitgliedern zu unterfertigen ist.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR40065524","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -170,10 +173,10 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 (2) Diese Verordnung hat insbesondere Bestimmungen über die Pflicht der Mitglieder der Prüfungsausschüsse zur Gewährleistung eines unparteiischen und sachgerechten Prüfungsverfahrens, über die Durchführung und die Dauer der schriftlichen und mündlichen Prüfung, über die den Prüfungsverlauf darlegende Niederschrift sowie über die Höhe der Entschädigung für die Mitglieder der Prüfungsausschüsse und der von den Prüfungskandidaten dem Revisionsverband zu entrichtenden Prüfungsgebühren zu enthalten.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40065525","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40098245","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Widerruf der Zulassung**
-§ 18. (1) Die Vereinigung österreichischer Revisionsverbände (§ 23 Abs. 2 und 3) hat die Zulassung zum Revisor auf Antrag des Revisors oder, wenn Umstände eintreten, derentwegen die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; die Revisionsverbände haben die Vereinigung österreichischer Revisionsverbände von derartigen Umständen unverzüglich in Kenntnis zu setzen.
+§ 18. (1) Die Vereinigung österreichischer Revisionsverbände hat die Zulassung zum Revisor auf Antrag des Revisors oder, wenn Umstände eintreten, derentwegen die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; die Revisionsverbände haben die Vereinigung österreichischer Revisionsverbände von derartigen Umständen unverzüglich in Kenntnis zu setzen.
 (2) Eingetragene Revisoren, die keinem Revisionsverband angehören, haben der Vereinigung österreichischer Revisionsverbände in jedem dritten Kalenderjahr nach ihrem Ausscheiden aus einem Revisionsverband unaufgefordert zu bescheinigen, dass sie in den letzten drei Jahren einer facheinschlägigen Tätigkeit in einem Umfang nachgegangen sind, der das Fortbestehen ihrer fachlichen Befähigung sichert. Unterbleibt diese Bescheinigung, so erlischt die Zulassung zum Revisor und die Person ist aus der Liste der zugelassenen Revisoren zu streichen. Bei einem Antrag auf Wiedereintragung ist zu bescheinigen, dass die ordnungsgemäße Erfüllung der Aufgaben eines Revisors durch den Antragsteller nach wie vor gewährleistet ist.
 
 ## Art. 1 § 19
@@ -295,13 +298,18 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40065527","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40098249","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
 (2) § 10 Abs. 1 und 2 in der Fassung des BGBl. I Nr. 108/2002 ist auf die Revision von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2001 beginnen.
 (3) § 10 Abs. 2, § 13, § 17 Abs. 1, § 18 und § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft. Auf vor diesem Tag gestellte Anträge auf Zulassung als Revisor oder auf Anerkennung der Berechtigung von Revisionsverbänden, für die ihnen angehörigen Genossenschaften Revisoren zu bestellen, ist § 13 bzw. § 23 in der am 31. Dezember 2005 geltenden Fassung weiter anzuwenden. § 10 Abs. 2 in der Fassung des BGBl. I Nr. 59/2005 ist auf die Revision von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2005 beginnen.
 (4) Der Bundesminister für Jusitz hat der Vereinigung österreichischer Revisionsverbände (§ 23 Abs. 2) alle zur Weiterführung der Revisorenliste (§ 13 Abs. 2 und 3) notwendigen Informationen zur Verfügung zu stellen.
+(5) Die §§ 3, 13, 13a, 13b, 14, 15, 17, 17a, 17b, 18a, 19 und 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 3 Abs. 2 und 3 ist auf die Bestellung von Revisoren und auf die Prüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2008 beginnen.
+(6) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 in Geltung stehende Verordnung des Bundesministers für Justiz über die Prüfungsordnung von Genossenschaftsrevisoren (GenRevPO), BGBl. II Nr. 122/1998, gilt nach Inkrafttreten dieses Bundesgesetzes als bundesgesetzliche Regelung. Sie tritt mit der Neuerlassung durch die Vereinigung österreichischer Revisionsverbände, spätestens jedoch mit Ablauf des 31. Dezember 2008, außer Kraft.
+(7) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 anhängigen Verfahren auf Zulassung als Revisor sind nach der bis zum 31. Mai 2008 geltenden Rechtslage zu Ende zu führen.
+(8) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 eingetragene Revisoren bleiben weiterhin zugelassen. Die Zulassung ist nur bei Wegfall einer allgemeinen Voraussetzung gemäß § 13 zu widerrufen.
+(9) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 bestehenden Prüfungsausschüsse, die nach der bis zum 31. Mai 2008 geltenden Rechtslage bestellt worden sind, bleiben für die vorgesehene Funktionsdauer bestehen.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -394,3 +402,11 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des Artikels I §§ 1 bis 12 sowie 21 und §§ 24 bis 30 und der Artikel II und III der Bundesminister für Justiz, hinsichtlich des Artikels I §§ 13 bis 18 der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Artikels I §§ 19, 20, 22 und 23 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der Artikel IV sowie V § 11 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098250","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 3, 13 19 und 23, BGBl. I Nr. 127/1997)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
