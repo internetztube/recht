@@ -13,16 +13,15 @@ language_status: "official"
 # Genossenschaftsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40070224","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40098041","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-I. Hauptstück.
-Allgemeine Bestimmungen.
-Erster Abschnitt.
-Von der Errichtung der Genossenschaften und dem Rechtsverhältnisse
-ihrer Mitglieder.
-§ 1. (1) Dieses Gesetz gilt für Vereine von nicht geschlossener Mitgliederzahl, die im wesentlichen der Förderung des Erwerbes oder der Wirtschaft ihrer Mitglieder dienen (Genossenschaften), wie für Kredit-, Einkauf-, Verkaufs-, Konsum-, Verwertungs-, Nutzungs,- Bau-, Wohnungs- und Siedlungsgenossenschaften.
+**I. Hauptstück.**
+**Allgemeine Bestimmungen.**
+**Erster Abschnitt.**
+**Von der Errichtung der Genossenschaften und dem Rechtsverhältnisse ihrer Mitglieder.**
+§ 1. (1) Dieses Gesetz gilt für Personenvereinigungen mit Rechtspersönlichkeit von nicht geschlossener Mitgliederzahl, die im wesentlichen der Förderung des Erwerbes oder der Wirtschaft ihrer Mitglieder dienen (Genossenschaften), wie für Kredit-, Einkauf-, Verkaufs-, Konsum-, Verwertungs-, Nutzungs,- Bau-, Wohnungs- und Siedlungsgenossenschaften.
 (2) Mittel zur Förderung kann auch die Beteiligung der Genossenschaft an juristischen Personen des Unternehmens-, des Genossenschafts- und des Vereinsrechts sowie an unternehmerisch tätigen eingetragenen Personengesellschaften sein, wenn diese Beteiligung der Erfüllung des satzungsmäßigen Zweckes der Genossenschaft und nicht überwiegend der Erzielung von Erträgnissen der Einlage dient.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
+(3) Genossenschaften können auch die in Art. 1 Abs. 3 der Verordnung 2003/1435/EG über das Statut der Europäischen Genossenschaft (SCE), ABl. Nr. L 207 S. 1, genannten Zwecke verfolgen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40014545","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
@@ -137,12 +136,11 @@ Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächs
 (2) Die Einsicht dieses Registers, sowie des Genossenschaftsvertrages und seiner allfälligen Abänderungen muß Jedermann gestattet werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12019875","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 15","id":"NOR40098044","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 Zweiter Abschnitt.
 Von dem Vorstande, dem Aufsichtsrathe und der Generalversammlung.
-§. 15.
-(1) Jede Genossenschaft muß einen aus der Zahl der Genossenschafter zu wählenden Vorstand haben. Sie wird durch denselben gerichtlich und außergerichtlich vertreten.
+§ 15. (1) Jede Genossenschaft muss einen von der Generalversammlung aus der Zahl der Genossenschafter oder deren vertretungsbefugter Organmitglieder zu wählenden Vorstand haben. Der Genossenschaftsvertrag kann statt dessen die Bestellung durch den Aufsichtsrat vorsehen.
 (2) Der Vorstand kann aus einem oder mehreren Mitgliedern bestehen, diese können besoldet oder unbesoldet sein. Ihre Bestellung ist zu jeder Zeit widerruflich, unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen.
 
 ## § 16
@@ -597,6 +595,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 § 94d. (1) §§ 5a, 24, 27, 32, 78 und 89 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten am 18. August 2006 in Kraft, § 36 Z 4, §§ 37 bis 39 und 88 treten am 18. August 2006 außer Kraft.
 (2) Vor dem 18. August 2006 erlassene Satzungsbestimmungen, die die Beschlussfähigkeit der Generalversammlung ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder nach Abwarten einer Stunde vorsehen, gelten nicht als Ausschluss der Beschlussfähigkeit der Generalversammlung nach Abwarten von nur einer halben Stunde.
 
+## § 94e
+<!-- {"label":"§ 94e","id":"NOR40098052","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+§ 94e. Die §§ 15 Abs. 2 und 3, 22, 24, 24c, 24d und 24e in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Oktober 2008 in Kraft. § 15 Abs. 1 ist auch auf Vorstandsbestellungen anzuwenden, die vor seinem Inkrafttreten erfolgt sind. § 22 Abs. 6 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2007 begonnen haben. § 24c Abs. 6 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 24c Abs. 6 in der bisher geltenden Fassung anzuwenden.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -623,6 +626,14 @@ Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in 
 
 **(Anm.: aus BGBl. Nr. 81/1974, zu den §§ 55, 78 und 79, RGBl. Nr. 70/1873)**
 § 3. Der Art. I Z 9 bis 11 gilt nicht für Genossenschaften, die vor dem Inkrafttreten dieses Bundesgesetzes aufgelöst worden, und für Genossenschafter, die vor diesem Zeitpunkt ausgeschieden sind. Auf sie sind die diesbezüglichen bisherigen Bestimmungen anzuwenden.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40098054","since":"2008-05-08"} -->
+
+**Artikel XI**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 1, 15, 22, 24 und 24c bis 24e, RGBl. Nr. 70/1873)**
+§ 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160142","since":"1991-01-01"} -->
