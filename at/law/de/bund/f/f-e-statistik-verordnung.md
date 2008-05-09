@@ -13,9 +13,9 @@ language_status: "official"
 # F&E-Statistik-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40044699","since":"2003-08-30"} -->
+<!-- {"label":"§ 1","id":"NOR40098303","since":"2008-05-09","amended_by":"BGBl. II Nr. 150/2008"} -->
 
-Anordnung zur Erstellung der Statistiken
+**Anordnung zur Erstellung der Statistiken**
 § 1. (1) Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat gemäß dieser Verordnung statistische Erhebungen durchzuführen und folgende Statistiken zu erstellen:
 - 1. jedes zweite Kalenderjahr die Statistik betreffend Forschung und experimentelle Entwicklung (FE) und
 - 2. jährlich bis Ende April die FE-Jahresrechnungen, die jedenfalls zu enthalten haben:
@@ -25,9 +25,9 @@ Anordnung zur Erstellung der Statistiken
   - d) forschungswirksame Ausgaben der einzelnen Bundesländer und
   - e) Schätzung der in FE an den Universitäten tätigen Bundesbediensteten und sonstigen Bediensteten und der vom Bund finanzierten FE-Ausgaben der Universitäten.
 (2) Die Statistik gemäß Abs. 1 Z 1 ist zu gliedern:
-- 1. in Bezug auf die Durchführung von Forschung und Entwicklung in "Hochschulsektor", "Sektor Staat", "Privater gemeinnütziger Sektor" und "Unternehmenssektor";
-- 2. in Bezug auf die Herkunft der finanziellen Mittel für Forschung und Entwicklung in "Öffentlicher Sektor", "Unternehmenssektor", "Privater gemeinnütziger Sektor" und "Ausland".
-(3) Die Statistik gemäß Abs. 1 Z 1 über das Jahr 2002 ist bis Ende 2004 zu veröffentlichen; in weiterer Folge innerhalb von 18 Monaten nach Ablauf des Jahres, über das die Erhebung erfolgt ist.
+- 1. in Bezug auf die Durchführung von Forschung und Entwicklung in „Hochschulsektor““, „Sektor Staat“, „Privater gemeinnütziger Sektor“ und „Unternehmenssektor“;
+- 2. in Bezug auf die Herkunft der finanziellen Mittel für Forschung und Entwicklung in „Öffentlicher Sektor“, „Unternehmenssektor“, „Privater gemeinnütziger Sektor“ und „Ausland“.
+(3) Die Statistik gemäß Abs. 1 Z 1 über das Jahr 2002 ist bis Ende 2004 zu veröffentlichen; in weiterer Folge innerhalb von 18 Monaten nach Ablauf des Jahres, über das die Erhebung erfolgt ist. Zumindest in einer Gliederung nach Durchführungssektoren gemäß § 1 Abs. 2 Z 1 sowie nach Finanzierungssektoren gemäß § 1 Abs. 2 Z 2 hat die Veröffentlichung der Statistikergebnisse unentgeltlich im Internet zu erfolgen. Ergebnisdaten des Unternehmenssektors gemäß § 2 Z 3 und Z 4 sind im Falle der Veröffentlichung nach der ÖNACE unter Wahrung der statistischen Geheimhaltung auf der Ebene der Abteilungen zu veröffentlichen
 (4) Die Jahresrechnungen sind gemäß Abs. 1 Z 2 unter Zugrundelegung der bei der letzten Erhebung der Merkmale gemäß Anlage I und II ermittelten Daten und den gemäß § 3 Z 2 erhobenen Budgetdaten zu erstellen.
 
 ## § 2
@@ -161,6 +161,12 @@ Verweisungen
 - 3. Bundesgesetz über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
 - 4. Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
 - 5. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Stammfassung.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40098307","since":"2008-05-09","amended_by":"BGBl. II Nr. 150/2008"} -->
+
+**Inkrafttreten**
+§ 15. § 3 Z 1 und Z 4.5 der Anlage I in der Fassung der Verordnung BGBl. II Nr. 150/2008 treten am 1. Jänner 2008 in Kraft; § 2 Z 3 und § 14 Z 3 bis 6 in der Fassung der Verordnung BGBl. II Nr. 150/2008 treten am 1. Jänner 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40098308","since":"2008-01-01","amended_by":"BGBl. II Nr. 150/2008"} -->
