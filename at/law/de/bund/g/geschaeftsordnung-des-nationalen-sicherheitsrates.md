@@ -13,19 +13,19 @@ language_status: "official"
 # Geschäftsordnung des Nationalen Sicherheitsrates
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40028447","since":"2002-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40098405","since":"2008-05-14","amended_by":"BGBl. II Nr. 153/2008"} -->
 
-Geschäftsordnung des Nationalen Sicherheitsrates
-Einberufung
+**Geschäftsordnung des Nationalen Sicherheitsrates**
+**Einberufung**
 § 1. (1) Der Nationale Sicherheitsrat (im Folgenden kurz Rat) ist vom Bundeskanzler einzuberufen.
-(2) Jedes stimmberechtigte Mitglied des Rates kann schriftlich und unter Angabe des gewünschten Beratungsgegenstandes die Einberufung des Rates verlangen.
+(2) Zwei stimmberechtigte Mitglieder des Rates können schriftlich und unter Angabe des gewünschten Beratungsgegenstandes die Einberufung des Rates verlangen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40028448","since":"2002-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40098406","since":"2008-05-14","amended_by":"BGBl. II Nr. 153/2008"} -->
 
-Einladung
+**Einladung**
 § 2. (1) Die Einladung zu den Sitzungen hat schriftlich oder - soweit möglich - auf elektronischem Weg und in der Regel eine Woche vor der Sitzung zu erfolgen. Der Einladung sind die Tagesordnung sowie allfällige Unterlagen anzuschließen.
-(2) Verlangt ein stimmberechtigtes Mitglied des Rates dessen Einberufung, hat die Sitzung binnen 14 Tagen nach Einlangen des diesbezüglichen Ersuchens im Bundeskanzleramt stattzufinden. Die Einladung hat schriftlich oder - soweit möglich - auf elektronischem Weg und in der Regel eine Woche vor der Sitzung zu erfolgen.
+(2) Verlangen zwei stimmberechtigte Mitglieder des Rates dessen Einberufung, hat die Sitzung binnen 14 Tagen nach Einlangen des diesbezüglichen Ersuchens im Bundeskanzleramt stattzufinden. Die Einladung hat schriftlich oder – soweit möglich – auf elektronischem Weg und in der Regel eine Woche vor der Sitzung zu erfolgen.
 (3) In dringenden Fällen kann die Einladung zu einer Sitzung ohne Einhaltung der einwöchigen Frist und auch auf telefonischem Weg oder in sonst geeigneter Weise sowie ohne Bekanntgabe der Tagesordnung und der schriftlich eingebrachten Anträge oder Unterlagen erfolgen.
 
 ## § 3
@@ -60,11 +60,11 @@ Einladung
 (2) Der Bundeskanzler hat die stimmberechtigten Mitglieder des Rates gemäß § 3 Abs. 1 Z 7 des Bundesgesetzes BGBl. I Nr. 122/2001 sowie deren Ersatzmitglieder und die Mitglieder mit beratender Stimme gemäß § 3 Abs. 2 leg. cit. vor ihrem Antritt auf Wahrung der Vertraulichkeit zu vereidigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40028453","since":"2002-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40098407","since":"2008-05-14","amended_by":"BGBl. II Nr. 153/2008"} -->
 
-Beratung und Beschlussfassung
+**Beratung und Beschlussfassung**
 § 7. (1) Zur Beratung und Beschlussfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Mitglieder erforderlich.
-(2) Die Beratungen zu jedem Tagesordnungspunkt werden durch die Wortmeldung jenes Mitgliedes des Rates eröffnet, auf dessen Vorschlag der Beratungsgegenstand auf die Tagesordnung gesetzt wurde.
+(2) Die Beratungen zu jedem Tagesordnungspunkt werden durch die Wortmeldung eines jener Mitglieder des Rates eröffnet, auf deren Vorschlag der Beratungsgegenstand auf die Tagesordnung gesetzt wurde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40028454","since":"2002-03-01"} -->
