@@ -12,6 +12,85 @@ language_status: "official"
 
 # Batterienverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40098373","since":"2008-05-16"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Ziele**
+§ 1. Ziele dieser Verordnung sind
+- 1. die Verbesserung der Umweltverträglichkeit von Batterien während ihres gesamten Lebenszyklus,
+- 2. die Vermeidung von Abfällen von Batterien und – sofern diese Abfälle nicht vermeidbar sind – die stoffliche Verwertung und andere Formen der Verwertung solcher Abfälle, um die zu beseitigende Abfallmenge im Sinne einer nachhaltigen Stoffstrombewirtschaftung und einer Verbesserung der Umweltsituation zu verringern; dies soll durch Einbeziehung aller in den Lebenskreislauf von Batterien Beteiligten, zB der Hersteller, der Vertreiber, der Verbraucher und der Abfallbehandler, erfolgen,
+- 3. die weitgehend getrennte Sammlung von Altbatterien und die Vermeidung der endgültigen Beseitigung als unsortierte Siedlungsabfälle, wobei als Mindestziel für Gerätealtbatterien bis 26. September 2012 zumindest 25% und bis 26. September 2016 zumindest 45% der jeweils im Jahr in Verkehr gesetzten Masse an Batterien (Sammelquote) erreicht werden soll,
+- 4. die Sicherstellung eines hohen Niveaus der stofflichen Verwertung von Altbatterien und
+- 5. die Beschränkung der Verwendung von gefährlichen Stoffen in Batterien, um einen Beitrag zum Schutz der Gesundheit der Menschen, zur Abwehr von Gefahren für die natürlichen Lebensbedingungen von Tieren oder Pflanzen oder für den Boden und zur umweltgerechten Verwertung und Beseitigung von Altbatterien zu leisten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40098374","since":"2008-05-16"} -->
+
+**Geltungsbereich**
+§ 2. (1) Diese Verordnung gilt für alle Typen von Batterien, unabhängig von Form, Volumen, Gewicht, stofflicher Zusammensetzung oder Verwendung. Sie gilt unbeschadet der Altfahrzeugeverordnung, BGBl. II Nr. 407/2002, und der Elektroaltgeräteverordnung (EAG-VO), BGBl. II Nr. 121/2005, in den jeweils geltenden Fassungen.
+(2) Von dieser Verordnung ausgenommen sind Batterien, die
+- 1. in Ausrüstungsgegenständen, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, oder
+- 2. in Ausrüstungsgegenständen für einen Einsatz im Weltraum
+verwendet werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40098375","since":"2008-05-16"} -->
+
+**Begriffsbestimmungen**
+§ 3. Im Sinne dieser Verordnung ist oder sind
+- 1. „Batterie“ eine aus einer oder mehreren (nicht wiederaufladbaren) Primärzellen oder aus einer oder mehreren (wiederaufladbaren) Sekundärzellen bestehende Quelle elektrischer Energie, die durch unmittelbare Umwandlung chemischer Energie gewonnen wird;
+- 2. „Batteriesatz“ eine Gruppe von Batterien, die so miteinander verbunden und/oder in einem Außengehäuse zusammengebaut sind, dass sie eine vollständige, vom Letztverbraucher nicht zu trennende oder zu öffnende Einheit bilden;
+- 3. „Gerätebatterien“ Batterien, Knopfzellen, Batteriesätze oder Akkumulatoren,
+  - a) die gekapselt sind und
+  - b) die in der Hand gehalten werden können und
+  - c) bei denen es sich weder um Industriebatterien noch um Fahrzeugbatterien handelt, es sei denn die Industriebatterien finden in Elektro- und Elektronikgeräten für private Haushalte Verwendung;
+- 4. „Knopfzellen“ kleine, runde Gerätebatterien, deren Durchmesser größer ist als ihre Höhe und die für besondere Verwendungszwecke wie Hörgeräte, Armbanduhren, kleine tragbare Geräte oder zur Reservestromversorgung bestimmt sind;
+- 5. „Fahrzeugbatterien“ Batterien oder Akkumulatoren für den Anlasser, die Beleuchtung oder die Zündung von Fahrzeugen; als Fahrzeugbatterien oder akkumulatoren gelten Industriebatterien oder -akkumulatoren, die nach Typ oder Bauart als Fahrzeugbatterien oder akkumulatoren Verwendung finden;
+- 6. „Industriebatterien“ Batterien oder Akkumulatoren, die für industrielle oder gewerbliche Zwecke oder für Elektrofahrzeuge jeder Art bestimmt sind;
+- 7. „Altbatterien“ Batterien oder Akkumulatoren, die gemäß § 2 AWG 2002 als Abfall gelten;
+- 8. „Eigenimporteure“ Letztverbraucher, die Geräte- oder Fahrzeugbatterien für den Betrieb ihres Unternehmens aus dem Ausland erwerben und bei denen diese im Unternehmen als Abfall anfallen;
+- 9. „Beseitigung“ die anwendbaren Verfahren nach Anhang 2 Punkt 2 des AWG 2002;
+- 10. „Behandlung“ alle Tätigkeiten, die an Altbatterien nach Übergabe an eine Anlage zur Sortierung, zur Vorbereitung der stofflichen Verwertung oder zur Vorbereitung der Beseitigung durchgeführt werden;
+- 11. „Geräte“ Elektro- und Elektronikgeräte im Sinne der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 37 vom 13.02.2003 S. 24, die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können;
+- 12. „Letztvertreiber“ jeder, der Batterien erwerbsmäßig einem Letztverbraucher anbietet;
+- 13. „Letztverbraucher“ jeder, der Batterien zum Gebrauch erwirbt;
+- 14. „In-Verkehr-Setzen“ die erwerbsmäßige Übergabe von Batterien an eine andere Rechtsperson;
+- 15. „Sammelstellen“
+  - a) von Gemeinden oder Gemeindeverbänden gemäß § 28a AWG 2002 eingerichtete Stellen oder
+  - b) von Herstellern von Gerätebatterien gemäß § 13a Abs. 1 AWG 2002 eingerichtete Stellen,
+bei denen Gerätealtbatterien abgegeben werden können;
+- 16. „schnurloses Elektrowerkzeug“ ein handgehaltenes, mit einer Batterie oder einem Akkumulator betriebenes Gerät für Instandhaltungs-, Bau- oder Gartenarbeiten;
+- 17. „Sammelquote“ der Prozentsatz, den das Gewicht der Gerätealtbatterien, die in einem Mitgliedstaat in einem Kalenderjahr gemäß den §§ 5, 6, 7, 10 und 17 EAG-VO oder gemäß den §§ 9 ff gesammelt werden, im Verhältnis zu dem Gewicht der Gerätebatterien ausmacht, die die Hersteller im Jahresdurchschnitt des betreffenden Kalenderjahres und der vorangegangenen zwei Kalenderjahre in dem jeweiligen Mitgliedstaat entweder direkt an Letztverbraucher verkaufen oder Dritten liefern, damit sie an Letztverbraucher verkauft werden;
+- 18. „Massenanteil“ die in Verkehr gesetzte oder zum Eigengebrauch importierte und von einem Sammel- und Verwertungssystem gemeldete Masse an Gerätebatterien im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Gerätebatterien;
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40098394","since":"2008-05-16"} -->
+
+**6. Abschnitt**
+**Registrierung und Meldeverpflichtungen**
+**Registrierung der Verpflichteten**
+§ 22. (1) Hersteller haben folgende Daten elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherzustellen, dass diese Daten bis spätestens 1. September 2008 zur Verfügung stehen:
+- 1. Namen, Anschriften (zB Sitz) des Herstellers und die für die Zustellung maßgebliche Geschäftsanschrift,
+- 2. gegebenenfalls Firmenbuchnummern, Vereinsregisternummern, Ergänzungsregisternummern oder bei natürlichen Personen die bereichsspezifische Personenkennzeichen,
+- 3. Branchenzuordnungen (vierstellig) gemäß der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1,
+- 4. Kontaktadressen, einschließlich vorhandener E-Mail-Adressen, und Kontaktpersonen,
+- 5. die in Verkehr gesetzten Batterien unter Angabe der Sammel- und Behandlungskategorie,
+- 6. für Gerätebatterien die Sammelstellen gemäß § 3 Z 15 lit. b durch Angabe der GLN,
+- 7. das jeweilige Sammel- und Verwertungssystem, sofern eine Teilnahme erfolgt oder erfolgen muss.
+Hersteller, welche Batterien erstmals nach dem 2. August 2008 in Verkehr setzen, haben die Daten gemäß Z 1 bis 7 innerhalb von einem Monat nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 7 sind innerhalb von einem Monat an das Register zu übermitteln.
+(2) Sammel- und Verwertungssysteme haben auf Verlangen ihrer Teilnehmer die Registrierungsdaten gemäß Abs. 1 Z 1 bis 5 und 7 an das Register weiterzuleiten.
+(3) Betreiber von Sammelstellen gemäß § 3 Z 15 haben bis spätestens 1. August 2008 zusätzlich zur Registrierung gemäß AWG 2002 die Art der Sammelstelle (§ 3 Z 15 lit. a oder lit. b) an das Register zu übermitteln. Betreiber von Sammelstellen, die erstmals nach dem 2. Juli 2008 in Betrieb genommen werden, haben zusätzlich zur Registrierung gemäß AWG 2002 die Art der Sammelstelle (§ 3 Z 15 lit. a oder lit. b) innerhalb von einem Monat nach Aufnahme dieser Tätigkeit an das Register zu übermitteln. Änderungen sind innerhalb von einem Monat an das Register zu übermitteln.
+(4) Eigenimporteure haben folgende Daten elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherzustellen, dass diese Daten spätestens am 1. September 2008 zur Verfügung stehen:
+- 1. Namen, Anschriften (zB Sitz) des Eigenimporteurs und die für die Zustellung maßgebliche Geschäftsanschrift,
+- 2. Firmenbuchnummern, Vereinsregisternummern, Ergänzungsregisternummern oder bei natürlichen Personen die bereichsspezifische Personenkennzeichen,
+- 3. Branchenzuordnungen (vierstellig) gemäß der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1,
+- 4. Kontaktadressen, einschließlich vorhandener E-Mail-Adressen, und Kontaktpersonen,
+- 5. die erworbenen Geräte- und Fahrzeugbatterien unter Angabe der Sammel- und Behandlungskategorie,
+- 6. das jeweilige Sammel- und Verwertungssystem, sofern eine Teilnahme gemäß § 26 Z 2 erfolgt.
+Eigenimporteure, welche Geräte- und Fahrzeugbatterien erstmals nach dem 2. August 2008 erwerben, haben die Daten gemäß Z 1 bis 6 innerhalb von einem Monat nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 6 sind innerhalb von einem Monat an das Register zu übermitteln.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40098395","since":"2005-09-26"} -->
 
@@ -22,3 +101,128 @@ language_status: "official"
 - 3. der Behandler von Batterien, wobei Behandler, die gemäß § 16 des Umweltmanagementgesetzes (UMG), BGBl. I Nr. 96/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2004, registriert sind, in der Liste besonders zu kennzeichnen sind, und
 - 4. der Eigenimporteure gemäß § 26
 auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu veröffentlichen und zu aktualisieren.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40098396","since":"2008-05-16"} -->
+
+**Meldungen der in Verkehr gesetzten Batterien**
+§ 24. (1) Hersteller von Gerätebatterien haben die jeweils im Kalenderquartal in Österreich in Verkehr gesetzten Massen an Batterien bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden. Die Meldung hat die Massen an Gerätebatterien und die Angabe des Kalenderquartals zu umfassen. Sofern in einem Kalenderquartal keine Gerätebatterien in Verkehr gesetzt werden, ist eine Leermeldung abzugeben. Die erste Meldung hat für das dritte Quartal 2008 zu erfolgen.
+(2) Sammel- und Verwertungssysteme haben für jedes Kalenderquartal jeweils eine Gesamtsumme der von ihren Teilnehmern in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Gerätebatterien bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers zu melden, womit die Meldepflicht der an diesem Sammel- und Verwertungssystem teilnehmenden Hersteller gemäß Abs. 1 erfüllt ist.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40098397","since":"2008-05-16"} -->
+
+**Meldungen über die Sammlung und Behandlung**
+§ 25. (1) Hersteller von Geräte- oder Fahrzeugbatterien haben bis zum 10. April jedes Kalenderjahres für das vorangegangene Kalenderjahr der Koordinierungsstelle die Massen von Altbatterien getrennt nach Sammel- und Behandlungskategorien im Wege des Registers zu melden, die
+- 1. gesammelt oder erfasst wurden,
+- 2. stofflich verwertet wurden,
+- 3. insgesamt verwertet wurden,
+- 4. in einen anderen Mitgliedstaat der Europäischen Union ausgeführt wurden oder
+- 5. aus der Europäischen Union ausgeführt wurden.
+(2) Jeder Abfallsammler (insbesondere Gemeinden und Gemeindeverbände), der Altbatterien von einem Letztverbraucher – ausgenommen von einem Eigenimporteur – übernimmt und diese nicht dem Hersteller zurückgibt, hat für diese Altbatterien die Meldung gemäß Abs. 1 an die Koordinierungsstelle im Wege des Registers zu erstatten.
+(3) Jeder Abfallbehandler, der Altbatterien behandelt, hat die Daten gemäß Abs. 1 Z 2 und 3 je Ziffer dem jeweiligen Meldeverpflichteten gemäß Abs. 1 und 2 im Wege des Registers zur Verfügung zu stellen.
+(4) Für das Jahr 2008 haben sich die Meldungen gemäß Abs. 1 und 2 auf die vom 26. September 2008 bis 31. Dezember 2008 gesammelten Altbatterien zu beziehen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40098399","since":"2008-05-16"} -->
+
+**Umsetzung von Gemeinschaftsrecht**
+§ 27. Mit dieser Verordnung wird die Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. Nr. L 266 vom 26.09.2006 S. 1, umgesetzt.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40098400","since":"2008-05-16"} -->
+
+**Inkrafttreten und Außerkrafttreten**
+§ 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 4 bis 21, 23 und 26 treten mit 26. September 2008 in Kraft.
+(3) Die Verordnung über die Rücknahme und Schadstoffbegrenzung von Batterien und Akkumulatoren, BGBl. Nr. 514/1990, in der Fassung der Verordnung BGBl. II Nr. 495/1999, und § 1 Z 7, § 26 sowie Anhang G Punkt 1 der Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, in der Fassung der Verordnung BGBl. II Nr. 62/2007, treten mit Ablauf des 25. September 2008 außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40098401","since":"2008-05-16"} -->
+
+**Anhang 1**
+**Mindesteffizienzen**
+Mit den Recyclingverfahren müssen die folgenden Mindesteffizienzen für die stoffliche Verwertung erreicht werden:
+- a) stoffliche Verwertung von 65% des durchschnittlichen Gewichts von Blei-Säure-Batterien bei einem Höchstmaß an Recycling des Bleigehalts, das ohne übermäßige Kosten technisch erreichbar ist;
+- b) stoffliche Verwertung von 75% des durchschnittlichen Gewichts von Nickel-Cadmium-Batterien bei einem Höchstmaß an Recycling des Cadmiumgehalts, das ohne übermäßige Kosten technisch erreichbar ist;
+- c) stoffliche Verwertung von 50% des durchschnittlichen Gewichts sonstiger Altbatterien.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40098402","since":"2008-05-16"} -->
+
+**Anhang 2**
+**Kennzeichnung von Batterien, Akkumulatoren und Batteriesätzen für die getrennte Sammlung**
+Das Symbol für die „getrennte Sammlung“ besteht für alle Batterien aus einer durchgestrichenen Abfalltonne auf Rädern, wie nachstehend abgebildet:
+/Dokumente/Bundesnormen/NOR40098402/image001.jpg
+Das Symbol muss mindestens 3% der größten Seitenfläche der Batterie, des Akkumulators oder des Batteriesatzes, höchstens jedoch eine Fläche von 5 × 5 cm, einnehmen. Bei zylindrischen Formaten muss das Symbol mindestens 1,5% der Oberfläche der Batterie oder des Akkumulators, höchstens jedoch eine Fläche von 5 × 5 cm, einnehmen.
+Das chemische Zeichen mit der Angabe des enthaltenen Schwermetalls ist unterhalb des Symbols aufzudrucken; das chemische Zeichen muss eine Fläche von mindestens einem Viertel der Größe des Symbols einnehmen.
+Die Symbole und Zeichen müssen so aufgedruckt werden, dass sie gut sichtbar, lesbar und dauerhaft sind.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40098403","since":"2008-05-16"} -->
+
+**Anhang 3**
+**Einteilung der Altbatterien und Mengenschwellen**
+| Sammel- und Behandlungskategorie | Mengenschwelle in kg für die Meldung eines Abholbedarfs oder für die Abholung gemäß § 14 |
+| Gerätealtbatterien | 300 kg |
+| Fahrzeugaltbatterien | 600 kg |
+| Industriealtbatterien | – |
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40098404","since":"2008-05-16"} -->
+
+**Anhang 4**
+**Regeln für die Koordinierungsstelle gemäß § 20**
+**1. Massenanteil an Gerätebatterien**
+Für die Berechnung des Massenanteils sind die seit Beginn des Kalenderjahres als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Gerätebatterien heranzuziehen. Für das Jahr 2008 sind die ab dem dritten Kalenderquartal als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Batterien heranzuziehen.
+Der Massenanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalenderquartal zu ermitteln und ist jeweils bis spätestens zwei Wochen nach Ablauf der Meldefrist gemäß § 24 festzusetzen und wird für die Berechnung des Verpflichtungsanteils des nächstfolgenden Kalenderquartals wirksam.
+Für den Fall, dass ein Sammel- und Verwertungssystem seinen Betrieb mit Ende eines Kalenderquartals einstellt, sind die in Verkehr gesetzten Massen dieses Systems der der Beendigung vorangehenden Quartale nicht mehr in die Berechnung der Massenanteile der verbleibenden Systeme der der Einstellung folgenden Quartale einzurechnen.
+Die festgesetzten Massenanteile der Sammel- und Verwertungssysteme sind jeweils zu veröffentlichen.
+Der Massenanteil eines Systems errechnet sich wie folgt:
+Der Massenanteil eines Systems (MAS) ist die vom System (von dessen Teilnehmenden) gemeldete Masse an Batterien (MS) geteilt durch die Gesamtmasse aller von allen Systemen gemeldeten Massen an Batterien (Mgesamt) in Prozent:
+MAS in % = 100 x MS/Mgesamt
+Der Massenanteil ändert sich infolge der Meldungen der in Verkehr gesetzten oder zum Eigengebrauch importierten Batterien (je Quartal).
+**2. Berücksichtigung von gesammelten Gerätealtbatterien gemäß § 18 (eigene Sammelleistung)**
+Die im Rahmen der eigenen Sammelleistung gesammelten Massen werden erst berücksichtigt, wenn eine Meldung entsprechend den Vorgaben des § 18 Abs. 3 erfolgt ist.
+Die Koordinierungsstelle prüft die eingelangten Meldungen gemäß § 18 Abs. 3 unverzüglich auf Plausibilität und berechnet entsprechend den gemeldeten Massen den Verpflichtungsanteil des Sammel- und Verwertungssystems neu.
+**3. Auswahlkriterien für die Weiterleitung eines Abholbedarfs**
+Auswahlkriterium für die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem ist der Verpflichtungsanteil, der sich aus dem Massenanteil und dem Abholanteil errechnet:
+3.1. Abholanteil
+Die Ermittlung des Abholanteils hat fortlaufend auf Basis der bisher im Kalenderjahr von Sammel- und Verwertungssystemen gesammelten Gerätealtbatterien zu erfolgen.
+Für den Fall, dass ein Sammel- und Verwertungssystem seinen Betrieb mit Ende eines Kalenderquartals einstellt, sind die gesammelten Massen dieses Systems der der Beendigung vorangehenden Quartale nicht mehr in die Berechnung der Abholanteile der verbleibenden Systeme der der Einstellung folgenden Quartale einzurechnen.
+Der Abholanteil eines Systems errechnet sich wie folgt:
+Der Abholanteil (AAS) eines Systems ist die vom System gesammelte (abgeholte) Masse an Gerätealtbatterien (AS) geteilt durch die Gesamtmasse aller von Systemen gesammelten (abgeholten) Massen an Gerätealtbatterien (Agesamt) in Prozent:
+AAS in % = 100 x AS/Agesamt
+Der Abholanteil ändert sich infolge
+- a) einer Weiterleitung des Abholbedarfs aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß Punkt 4.a),
+- b) einer Weiterleitung der Abholbedarfs gemäß Punkt 4.b),
+- c) der Berücksichtigung einer eigenen Sammelleistung gemäß Punkt 2.,
+- d) allfälliger Korrekturen nach Verwiegung und Meldung der tatsächlich abgeholten Masse,
+- e) von Anrechnungen und Gegenrechnungen aufgrund eines Jahresausgleiches gemäß Punkt 5.
+Der Abholanteil wird für die Berechnung des Verpflichtungsanteils herangezogen.
+3.2. Verpflichtungsanteil
+Der Verpflichtungsanteil ist für die Koordinierungsstelle die Grundlage für die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem.
+Der Verpflichtungsanteil ist der Zahlenwert in Prozent, der die Höhe der Verpflichtung eines Sammel- und Verwertungssystems zur Abholung von bereitgestellten Gerätealtbatterien in den Sammelstellen gemäß § 3 Z 15 darstellt. Der Verpflichtungsanteil entspricht am 1. Oktober 2008 und in der Folge zu Beginn jedes Kalenderjahres dem jeweiligen Massenanteil.
+Nach jeder Änderung des Abholanteils ist der Verpflichtungsanteil neu zu berechnen und dem jeweiligen System elektronisch bekannt zu geben und auf der Internetseite der Koordinierungsstelle zu veröffentlichen.
+Der Verpflichtungsanteil eines Systems errechnet sich wie folgt:
+Die Ermittlung des laufenden Verpflichtungsanteils eines Systems (VAS) hat auf Basis des Massenanteils (MAS) gemäß Punkt 1. geteilt durch den laufend ermittelten Abholanteil (AAS) gemäß Punkt 3.1. zu erfolgen.
+VAS in % = 100 x MAS/AAS
+Nach Überschreiten eines Kalenderquartals sind bei der Berechnung des Verpflichtungsanteils die jeweils neu ermittelten Massenanteile der Sammel- und Verwertungssysteme heranzuziehen.
+**4. Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem**
+Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme für Gerätealtbatterien, gereiht nach der Höhe der sich ergebenden Verpflichtungsanteile zu führen und laufend zu aktualisieren. Diese Liste ist den Sammel- und Verwertungssystemen bekannt zu geben.
+Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat im Wege des Registers wie folgt zu erfolgen:
+- a) Die Weiterleitung aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß § 20 Abs. 2 Z 1 lit. a hat an das Sammel- und Verwertungssystem zu erfolgen, das sich zur freiwilligen Übernahme bereit erklärt hat; sofern sich mehrere Systeme zu einer freiwilligen Übernahme bereit erklärt haben, hat die Koordinierungsstelle von diesen Systemen jenes auszuwählen, das den höchsten Verpflichtungsanteil zum Ende der Frist für die Erklärung der freiwilligen Übernahme des Abholbedarfs hat.
+- b) Sofern sich kein System für eine freiwillige Übernahme des Abholbedarfs bereit erklärt hat, hat die Weiterleitung des Abholbedarfs an das Sammel- und Verwertungssystem zu erfolgen, das den höchsten zahlenmäßigen Verpflichtungsanteil zum Zeitpunkt des Einlangens des Abholbedarfs einer Sammelstelle nach § 3 Z 15 aufweist. Für den Fall, dass die Verpflichtungsanteile von zwei oder mehreren Systemen ident sind, ist das System heranzuziehen, das den höheren Massenanteil aufweist.
+Der Zeitpunkt des Einlangens eines Abholbedarfs und das Ende der Frist für die Erklärung der freiwilligen Übernahme sind minutengenau festzustellen. Der Verpflichtungsanteil des zur Abholung verpflichteten Sammel- und Verwertungssystems ist vor der Bearbeitung eines neuen Abholbedarfs neu zu berechnen, wodurch sich eine Neureihung der Verpflichtungsanteile ergibt.
+Eine Änderung des Verpflichtungsanteils nach Weiterleitung einer Abholung beeinflusst bereits erfolgte Weiterleitungen nicht.
+**5. Jahresausgleich**
+Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme für Gerätealtbatterien zu vermeiden. Der Jahresausgleich ist bis zum Ende des zweiten Quartals des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
+- 5.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Gerätealtbatterien in den Sammelstellen gemäß § 3 Z 15 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
+- 5.2. Addition der Sammelleistungen des Sammel- und Verwertungssystems im Kalenderjahr (SLS). Ab 1. Jänner 2010, erstmals für die Jahresausgleichsrechnung des Jahres 2010 erfolgt die Berücksichtigung von Sammelleistungen nur bis zu 10% Übererfüllung der Masse, die das Sammel- und Verwertungssystem im jeweiligen Kalenderjahr aufgrund seines Verpflichtungsanteils sammeln musste.
+- 5.3. Berechnung des Massenanteils eines Systems für das gesamte Kalenderjahr auf Basis der vom System (von dessen Teilnehmenden) als im Kalenderjahr in Verkehr gesetzten oder zum Eigengebrauch importierten und gemäß § 19 Abs. 1 Z 1 gemeldeten Masse an Gerätebatterien geteilt durch die Gesamtmasse aller von allen Systemen als im Kalenderjahr in Verkehr gesetzten oder zum Eigengebrauch importierten und gemeldeten Massen an Gerätebatterien (MAS_Jahr).
+- 5.4. Ein Sammel- und Verwertungssystem hat seine Abholverpflichtungen für ein Kalenderjahr erfüllt, wenn folgende Bedingung erfüllt ist:
+SLS = SLgesamt x MAS_Jahr
+- 5.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz zu Beginn des dritten Quartals des folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich für dieses folgende Kalenderjahr als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
+- 5.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab Beginn des dritten Quartals des folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+**6. Beendigung eines Systems**
+Für den Fall der Beendigung eines Sammel- und Verwertungssystems auf Basis eines rechtskräftigen Bescheides hat die Koordinierungsstelle für auf die der Beendigung folgenden Kalenderquartale eine Neuberechnung der Massenanteile auf Basis der gemeldeten Massen gemäß Punkt 1. der verbliebenen Sammel- und Verwertungssysteme durchzuführen und zu veröffentlichen. Vorangegangene Berechnungen der Massenanteile für die auf die Beendigung folgenden Kalenderquartale werden damit ungültig.
