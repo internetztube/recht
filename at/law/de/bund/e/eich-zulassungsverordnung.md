@@ -249,6 +249,11 @@ Das Bundesamt für Eich- und Vermessungswesen hat die Ordnungszahlen festzulegen
 - 3. Eichstempel für die EWG-Ersteichung von Längenmaßen, der an Stelle des Zeichens nach Z 1 und 2 verwendet werden kann:
 (Anm.: Eichstempel nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40098598","since":"2008-05-28","amended_by":"BGBl. II Nr. 172/2008"} -->
+
+§ 23a. Die Ausführungsform des in den §§ 22 und 23 genannten Buchstabens und Kennzeichens „A“ ist durch den Anhang zur Richtlinie 2007/13/EG zur Änderung von Anhang II der Richtlinie 71/316/EWG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend gemeinsame Vorschriften über Messgeräte sowie über Mess- und Prüfverfahren, ABl. Nr. L 73 vom 13. 3.2007 S. 10, gegeben.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12153314","since":"1994-01-01"} -->
 
