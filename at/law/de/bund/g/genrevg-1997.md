@@ -32,11 +32,12 @@ language_status: "official"
 (5) Der Antrag, einen von einem Revisionsverband bestellten Revisor gemäß den Abs. 3 oder 4 zu entheben, kann erst gestellt werden, wenn die Genossenschaft beziehungsweise der Revisor den Revisionsverband um die Bestellung eines anderen Revisors ersucht hat und der Revisionsverband dieses Ersuchen abgelehnt oder nicht binnen drei Wochen hierüber entschieden hat. Im Fall des Abs. 3 ist dieses Ersuchen binnen zwei Wochen ab der Bekanntgabe des Revisors zu stellen. Der Antrag bei Gericht ist binnen zwei Wochen ab Kenntnis der Entscheidung des Revisionsverbands oder ab dem Ablauf der für diese Entscheidung offenen Frist zu stellen. Im Verfahren ist dem Revisionsverband Gelegenheit zu geben, einen anderen Revisor zu bestellen oder dem Gericht für den Fall, daß dem Antrag auf Enthebung stattgegeben wird, andere Revisoren namhaft zu machen. Soweit gegen die namhaft gemachten Revisoren keine Bedenken im Sinn des Abs. 3 bestehen, ist der Revisor aus deren Kreis zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12039179","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40098235","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Auswahl des Revisors**
 § 3. (1) Als Revisor darf nur ein eingetragener Revisor, ein Beeideter Wirtschaftsprüfer und Steuerberater, eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft, ein Beeideter Buchprüfer und Steuerberater oder eine Buchprüfungs- und Steuerberatungsgesellschaft bestellt werden.
-(2) Gesetzliche Vertreter, Mitglieder des Aufsichtsrats, Arbeitnehmer oder Mitglieder der zu prüfenden Genossenschaft sowie sonstige Personen, bei denen ein zureichender Grund vorliegt, ihre Unbefangenheit in Zweifel zu ziehen, dürfen nicht als Revisoren bestellt werden. Ein Revisor hat derartige Umstände dem Vorstand des Revisionsverbands, der ihn bestellt hat, oder dem Gericht, das ihn bestellt hat, unverzüglich bekanntzugeben.
+(2) Gesetzliche Vertreter, Mitglieder des Aufsichtsrats, Arbeitnehmer oder Mitglieder der zu prüfenden Genossenschaft sowie sonstige Personen, bei denen die Besorgnis der Befangenheit besteht oder ein Ausschlussgrund vorliegt, dürfen nicht als Revisoren bestellt werden. Ein Revisor hat derartige Umstände dem Vorstand des Revisionsverbands, der ihn bestellt hat, oder dem Gericht, das ihn bestellt hat, unverzüglich bekanntzugeben.
+(3) Die bloße Mitgliedschaft in einem Revisionsverband bewirkt keine Befangenheit oder Ausgeschlossenheit des von diesem Revisionsverband bestellten Revisors bei der Durchführung einer Revision, einer Abschlussprüfung oder einer Bankprüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitglieds oder Mitarbeiters eines Revisionsverbands kann nicht den Schluss begründen, dass auch eine andere Person, die bei diesem Revisionsverband oder einem anderen unter derselben Bezeichnung agierenden Revisionsverband angestellt oder von diesem Revisionsverband bestellt worden ist, befangen oder ausgeschlossen wäre, es sei denn, dass der Mitarbeiter oder das Organmitglied auf das Ergebnis der Prüfung Einfluss nehmen kann.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12039180","since":"1998-01-01"} -->
@@ -111,29 +112,58 @@ language_status: "official"
 (2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 3 500 Euro zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR40065523","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR40098236","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Zweiter Abschnitt**
 **Zulassung als Revisor**
-**Zulassung als Revisor, Voraussetzungen und Zuständigkeit**
-§ 13. (1) Die Vereinigung österreichischer Revisionsverbände hat eine Person als Revisor zuzulassen, wenn sie den Nachweis der Hochschulreife erbringt sowie über ausreichende praktische Erfahrung und fachliche Befähigung verfügt. Die fachliche Befähigung ist durch eine Fachprüfung nachzuweisen. Die praktische Erfahrung ist mit einer zumindest dreijährigen Tätigkeit bei einem Revisionsverband oder bei einem Wirtschaftsprüfer und Steuerberater oder einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft oder bei einem Buchprüfer und Steuerberater oder einer Buchprüfungs- und Steuerberatungsgesellschaft als gegeben anzusehen, wenn sich die Tätigkeit insbesondere auf die Prüfung von Jahresabschlüssen und der Gebarung von Genossenschaften oder Kapitalgesellschaften erstreckt.
-(2) Die Vereinigung österreichischer Revisionsverbände hat unter Aufsicht des Bundesministers für Wirtschaft und Arbeit eine öffentlich zugängliche Liste der zugelassenen Revisoren zu führen.
-(3) Die Vereinigung österreichischer Revisionsverbände hat eine Person, die die Fachprüfung zum Genossenschaftsrevisor erfolgreich abgelegt hat, auf deren Antrag in die Liste aufzunehmen. In die Liste sind der Name und das Geburtsdatum des Revisors, die Anschrift seines Arbeitsplatzes, das Datum der Zulassung und, wenn er bei einem Revisionsverband angestellt ist, Name und Anschrift dieses Revisionsverbands einzutragen. Änderungen dieser Daten sind der Vereinigung österreichischer Revisionsverbände zur amtswegigen Richtigstellung der Liste unverzüglich bekanntzugeben.
+**Voraussetzungen**
+§ 13. (1) Allgemeine Voraussetzungen für die Zulassung als Revisor sind
+- 1. die volle Handlungsfähigkeit,
+- 2. die Hochschulreife,
+- 3. die besondere Vertrauenswürdigkeit und
+- 4. geordnete wirtschaftliche Verhältnisse.
+(2) Weitere Voraussetzung für die Zulassung als Revisor ist die erfolgreich abgelegte Fachprüfung und eine zumindest dreijährige Tätigkeit bei einem Revisionsverband oder bei einem Wirtschaftsprüfer und Steuerberater oder einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft oder bei einem Buchprüfer und Steuerberater oder einer Buchprüfungs- und Steuerberatungsgesellschaft, wenn sich die Tätigkeit insbesondere auf die Prüfung von Jahresabschlüssen und der Gebarung von Genossenschaften oder Kapitalgesellschaften erstreckt.
+(3) Für Personen, welche die Fachprüfung für Steuerberater erfolgreich abgelegt haben, verkürzt sich die Mindestdauer der Tätigkeit gemäß Abs. 2 auf zwei Jahre.
+(4) Auf die Dauer der Tätigkeit gemäß Abs. 2 sind anzurechnen:
+- 1. andere zulässige praktische Tätigkeiten, welche die für den Beruf des Revisors erforderlichen qualifizierten Kenntnisse vermitteln, im Höchstausmaß von einem Jahr,
+- 2. Tätigkeiten als Revisionsassistent in der Prüfungsstelle des Sparkassen-Prüfungsverbandes im Höchstausmaß von einem Jahr,
+- 3. die Tätigkeit als zeichnungsberechtigter Prüfer der Prüfungsstelle des Sparkassen-Prüfungsverbandes im Höchstausmaß von einem Jahr und
+- 4. eine mit den in Z 1 angeführten Tätigkeiten vergleichbare Tätigkeit im Ausland im Höchstausmaß von einem Jahr.
+
+## Art. 1 § 13a
+<!-- {"label":"Art. 1 § 13a","id":"NOR40098237","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Besondere Vertrauenswürdigkeit**
+§ 13a. Die besondere Vertrauenswürdigkeit liegt dann nicht vor, wenn der Revisionsanwärter rechtskräftig verurteilt oder bestraft worden ist
+  - 1. a) von einem Gericht wegen einer mit Vorsatz begangenen strafbaren Handlung zu einer mehr als einjährigen Freiheitsstrafe oder
+  - b) von einem Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder
+  - c) von einem Gericht wegen eines Finanzvergehens oder
+  - d) von einer Finanzstrafbehörde wegen eines vorsätzlichen Finanzvergehens mit Ausnahme einer Finanzordnungswidrigkeit und
+- 2. diese Verurteilung oder Bestrafung noch nicht getilgt ist oder solange die Beschränkung der Auskunft gemäß § 6 Abs. 2 oder Abs. 3 des Tilgungsgesetzes 1972, BGBl. Nr. 68, noch nicht eingetreten ist.
+
+## Art. 1 § 13b
+<!-- {"label":"Art. 1 § 13b","id":"NOR40098238","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Geordnete wirtschaftliche Verhältnisse**
+§ 13b. Geordnete wirtschaftliche Verhältnisse liegen dann nicht vor, wenn
+- 1. über das Vermögen des Revisionsanwärters der Konkurs innerhalb der letzten zehn Jahre rechtskräftig eröffnet worden ist, sofern nicht der Konkurs nach einem Zwangsausgleich aufgehoben worden ist, oder
+- 2. über das Vermögen des Revisionsanwärters innerhalb der letzten zehn Jahre zweimal rechtskräftig ein Ausgleichsverfahren eröffnet worden ist und mittlerweile nicht sämtliche diesem Verfahren zugrunde liegenden Verbindlichkeiten nachgelassen oder beglichen worden sind oder
+- 3. gegen den Revisionsanwärter innerhalb der letzten zehn Jahre ein Antrag auf Konkurseröffnung gestellt, der Antrag aber mangels eines voraussichtlich hinreichenden Vermögens abgewiesen und die Zahlungsunfähigkeit nicht beseitigt worden ist.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR12039190","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40098239","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Zulassung zur Fachprüfung**
-§ 14. Die anerkannten Revisionsverbände haben eine Person, die die Hochschulreife und eine ausreichende praktische Erfahrung (§ 13 Abs. 1) nachweist, auf deren Antrag zur Fachprüfung zum Genossenschaftsrevisor zuzulassen.
+§ 14. Die Vereinigung österreichischer Revisionsverbände hat einen Revisionsanwärter, der die Voraussetzungen nach § 13 Abs. 1 erfüllt und eine ausreichende praktische Erfahrung (§ 13 Abs. 2) nachweist, auf dessen Antrag zur Fachprüfung zum Genossenschaftsrevisor zuzulassen und davon sowie vom Prüfungstermin den Revisionsanwärter und gegebenenfalls den Revisionsverband, bei dem dieser angestellt ist, schriftlich zu informieren.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR12039191","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR40098240","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-**Prüfungsausschüsse**
-§ 15. (1) Für die Abhaltung der Prüfung haben die anerkannten Revisionsverbände Prüfungsausschüsse zu bestellen. Gehören anerkannte Revisionsverbände ihrerseits einem anerkannten Revisionsverband an, so ist der zur Bestellung von Revisoren für diese Revisionsverbände befugte Revisionsverband an deren Stelle zur Bestellung von Prüfungsausschüssen verpflichtet.
-(2) Die Funktionsdauer dieser Ausschüsse beträgt fünf Jahre. Als Ausschußmitglieder können Revisoren, Wirtschaftsprüfer und Hochschullehrer derjenigen Fächer bestellt werden, die als Sachgebiete in § 16 aufgezählt sind. Für ihre Prüfungstätigkeit erhalten die Mitglieder Entschädigungen.
-(3) Die Prüfungsausschüsse bestehen aus einem Vorsitzenden und zwei Prüfungskommissären. Für jedes Ausschußmitglied ist mindestens ein Stellvertreter mit denselben fachlichen Voraussetzungen und auf dieselbe Art und Weise wie die ordentlichen Mitglieder zu bestellen.
-(4) Zur Beschlußfähigkeit des Ausschusses ist die Anwesenheit aller Mitglieder erforderlich. Die Mitglieder können sich von ihren Stellvertretern vertreten lassen.
+**Prüfungskommission**
+§ 15. (1) Für die Abhaltung der Prüfung hat die Vereinigung Österreichischer Revisionsverbände eine Prüfungskommission zu bestellen.
+(2) Die Funktionsdauer dieser Kommission beträgt fünf Jahre. Als Kommissionsmitglieder können Revisoren, Wirtschaftsprüfer und Hochschullehrer derjenigen Fächer bestellt werden, die als Sachgebiete in § 16 aufgezählt sind. Für ihre Prüfungstätigkeit erhalten die Mitglieder eine Entschädigung.
+(3) Die Prüfungskommission besteht aus einem Vorsitzenden und mindestens zwei Prüfungskommissären. Für jedes Kommissionsmitglied ist mindestens ein Stellvertreter mit denselben fachlichen Voraussetzungen und auf dieselbe Art und Weise wie die ordentlichen Mitglieder zu bestellen.
+(4) Zur Beschlussfähigkeit der Kommission ist die Anwesenheit aller Mitglieder erforderlich. Die Mitglieder können sich von ihren Stellvertretern vertreten lassen.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40098241","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -166,11 +196,27 @@ language_status: "official"
 (4) Über die bestandene Prüfung ist dem Prüfungskandidaten ein Zeugnis auszustellen, das von allen Kommissionsmitgliedern zu unterfertigen ist.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR40065524","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40098242","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Prüfungsverordnung**
-§ 17. (1) Der Bundesminister für Wirtschaft und Arbeit hat die Einzelheiten des Prüfungsverfahrens nach Anhörung der in § 15 genannten Verbände mit Verordnung zu regeln.
-(2) Diese Verordnung hat insbesondere Bestimmungen über die Pflicht der Mitglieder der Prüfungsausschüsse zur Gewährleistung eines unparteiischen und sachgerechten Prüfungsverfahrens, über die Durchführung und die Dauer der schriftlichen und mündlichen Prüfung, über die den Prüfungsverlauf darlegende Niederschrift sowie über die Höhe der Entschädigung für die Mitglieder der Prüfungsausschüsse und der von den Prüfungskandidaten dem Revisionsverband zu entrichtenden Prüfungsgebühren zu enthalten.
+§ 17. (1) Die Vereinigung Österreichischer Revisionsverbände hat die Einzelheiten des Prüfungsverfahrens mit Verordnung zu regeln.
+(2) Diese Verordnung hat insbesondere Bestimmungen über die Pflicht der Mitglieder der Prüfungskommissionen zur Gewährleistung eines unparteiischen und sachgerechten Prüfungsverfahrens, über die Durchführung und die Dauer der schriftlichen und mündlichen Prüfung, über die den Prüfungsverlauf darlegende Niederschrift sowie über die Höhe der Entschädigung für die Mitglieder der Prüfungskommissionen und der von den Prüfungskandidaten der Vereinigung Österreichischer Revisionsverbände zu entrichtenden Prüfungsgebühren zu enthalten. Die Verordnung kann auch vorsehen, dass die Prüfungskandidaten für die Zulassung zur Prüfung die Teilnahme an theoretischen Ausbildungsveranstaltungen zur Gebarungsprüfung (einschließlich Prüfung des genossenschaftlichen Förderungsauftrags und unter besonderer Berücksichtigung des Genossenschaftsrechts und des Genossenschaftsrevisionsrechts) im Ausmaß von höchstens 40 Lehreinheiten zu jeweils 50 Minuten nachweisen müssen, sofern solche Ausbildungsveranstaltungen im Bedarfsfall, mindestens aber alle zwei Jahre, angeboten werden.
+(3) Die Prüfungsverordnung ist nach Zustimmung des Bundesministers für Wirtschaft und Arbeit in einer bei der Vereinigung Österreichischer Revisionsverbände und bei sämtlichen Revisionsverbänden während der Bürozeiten zur Einsicht aufliegenden Druckschrift und im Internet auf der Website der Vereinigung österreichischer Revisionsverbände kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
+
+## Art. 1 § 17a
+<!-- {"label":"Art. 1 § 17a","id":"NOR40098243","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Zulassung als Revisor**
+§ 17a. (1) Die Vereinigung österreichischer Revisionsverbände hat einen Revisionsanwärter, der die Fachprüfung zum Genossenschaftsrevisor erfolgreich abgelegt hat und die Voraussetzungen gemäß § 13 Abs. 1 erfüllt, auf dessen Antrag als Revisor zuzulassen und in die Liste gemäß Abs. 2 einzutragen.
+(2) Die Vereinigung österreichischer Revisionsverbände hat unter Aufsicht des Bundesministers für Wirtschaft und Arbeit eine öffentlich zugängliche Liste der zugelassenen Revisoren zu führen.
+(3) In die Liste sind der Name und das Geburtsdatum des Revisors, die Anschrift seines Arbeitsplatzes, das Datum der Zulassung und, wenn er bei einem Revisionsverband angestellt ist, Name und Anschrift dieses Revisionsverbands einzutragen. Änderungen dieser Daten sind der Vereinigung österreichischer Revisionsverbände zur amtswegigen Richtigstellung der Liste unverzüglich bekannt zu geben.
+
+## Art. 1 § 17b
+<!-- {"label":"Art. 1 § 17b","id":"NOR40098244","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Berufsgrundsätze**
+§ 17b. (1) Die Vereinigung Österreichischer Revisionsverbände hat mit Verordnung Berufsgrundsätze aufzustellen, die zumindest die Funktion der Revisoren für das öffentliche Interesse, ihre Integrität und Unparteilichkeit, ihre Weiterbildungsverpflichtung sowie ihre Fachkompetenz und Sorgfalt zum Gegenstand haben.
+(2) Diese Verordnung ist nach Zustimmung des Bundesministers für Wirtschaft und Arbeit in einer bei der Vereinigung Österreichischer Revisionsverbände und bei sämtlichen Revisionsverbänden während der Bürozeiten zur Einsicht aufliegenden Druckschrift und im Internet auf der Website der Vereinigung österreichischer Revisionsverbände kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR40098245","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -179,8 +225,35 @@ language_status: "official"
 § 18. (1) Die Vereinigung österreichischer Revisionsverbände hat die Zulassung zum Revisor auf Antrag des Revisors oder, wenn Umstände eintreten, derentwegen die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; die Revisionsverbände haben die Vereinigung österreichischer Revisionsverbände von derartigen Umständen unverzüglich in Kenntnis zu setzen.
 (2) Eingetragene Revisoren, die keinem Revisionsverband angehören, haben der Vereinigung österreichischer Revisionsverbände in jedem dritten Kalenderjahr nach ihrem Ausscheiden aus einem Revisionsverband unaufgefordert zu bescheinigen, dass sie in den letzten drei Jahren einer facheinschlägigen Tätigkeit in einem Umfang nachgegangen sind, der das Fortbestehen ihrer fachlichen Befähigung sichert. Unterbleibt diese Bescheinigung, so erlischt die Zulassung zum Revisor und die Person ist aus der Liste der zugelassenen Revisoren zu streichen. Bei einem Antrag auf Wiedereintragung ist zu bescheinigen, dass die ordnungsgemäße Erfüllung der Aufgaben eines Revisors durch den Antragsteller nach wie vor gewährleistet ist.
 
+## Art. 1 § 18a
+<!-- {"label":"Art. 1 § 18a","id":"NOR40098246","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Niederlassung**
+§ 18a. (1) Staatsangehörige eines anderen Mitgliedstaates der EU oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft sind nach Maßgabe des Abs. 2 berechtigt, sich auf dem Gebiet der Republik Österreich zur Ausübung des Berufes Revisor niederzulassen.
+(2) Voraussetzungen für die Niederlassung gemäß Abs. 1 sind:
+- 1. die Staatsangehörigkeit eines anderen Mitgliedstaates der EU oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft,
+- 2. die aufrechte Berechtigung, in ihrem Herkunftsmitgliedstaat den Beruf Revisor befugt auszuüben,
+- 3. das Vorliegen der allgemeinen Voraussetzungen gemäß § 13 Abs. 1,
+- 4. das Vorliegen einer gleichwertigen Berufsqualifikation und
+- 5. die Zulassung durch die Vereinigung Österreichischer Revisionsverbände.
+(3) Dem Antrag auf Zulassung sind anzuschließen:
+- 1. ein Identitätsnachweis,
+- 2. der Nachweis der Staatsangehörigkeit,
+- 3. der Berufsqualifikationsnachweis, der zur Aufnahme des Berufes Revisor im Herkunftsmitgliedsstaat berechtigt, und
+- 4. Bescheinigungen der zuständigen Behörden des Herkunftsmitgliedstaates über das Vorliegen der besonderen Vertrauenswürdigkeit und der geordneten wirtschaftlichen Verhältnisse sowie das Nichtvorliegen von schwerwiegendem standeswidrigem Verhalten. Diese Bescheinigungen dürfen bei ihrer Vorlage nicht älter als drei Monate sein.
+(4) Die Zulassung hat zu erfolgen, wenn die allgemeinen Voraussetzungen für die Zulassung vorliegen und die geltend gemachte Berufsqualifikation dem des angestrebten Berufes Revisor gleichwertig ist. Die fachliche Befähigung ist durch die Vorlage entsprechender Nachweise zu bescheinigen. Diesen Ausbildungsnachweisen ist jeder Ausbildungsnachweis oder jede Gesamtheit von Berufsqualifikationsnachweisen, die von einer zuständigen Behörde in einem Mitgliedstaat ausgestellt wurden, gleichgestellt, sofern sie eine in der Gemeinschaft erworbene Ausbildung abschließen und von diesem Mitgliedstaat als gleichwertig anerkannt werden und in Bezug auf die Aufnahme oder Ausübung des Berufes Revisor dieselben Rechte verleihen oder auf die Ausübung dieses Berufes vorbereiten.
+(5) Eine mangelnde Gleichwertigkeit der geltend gemachten Berufsqualifikation ist durch die Absolvierung einer Eignungsprüfung auszugleichen. Unter einer Eignungsprüfung sind Prüfungen im Sinn der Art. 14 und 44 der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen vom 17. Mai 2006, ABl. Nr. L 157 S. 87, zu verstehen.
+(6) Die Gegenstände der Eignungsprüfung für Revisoren sind:
+- – Berufsgrundsätze und Unabhängigkeit und,
+- – soweit die Rechnungsprüfung und die Revision davon berührt werden, Gesellschaftsrecht,
+- – Insolvenzrecht,
+- – Steuerrecht,
+- – Bürgerliches Recht und Unternehmensrecht sowie
+- – Arbeitsrecht und Sozialversicherungsrecht.
+(7) Die Eignungsprüfung ist mündlich abzulegen. Für das Prüfungsverfahren gelten die Bestimmungen der §§ 15 bis 17 über mündliche Prüfungen.
+
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR40053040","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40098247","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Dritter Abschnitt**
 **Revisionsverbände**
@@ -194,11 +267,15 @@ language_status: "official"
 - 3. sicherzustellen, daß die durch den Verband bestellten Revisoren in Fragen der Revision unabhängig und weisungsfrei sind.
 (3) Der Revisionsverband kann neben der Revision die gemeinsame Wahrnehmung der Interessen seiner Mitglieder sowie deren Beratung und Betreuung bezwecken; er ist dabei auch zur Übernahme der geschäftsmäßigen Vertretung seiner Mitglieder vor Abgabenbehörden befugt. Andere Zwecke darf er nicht verfolgen.
 (4) Die für die Anerkennung zuständige Behörde kann die Anerkennung von der Erfüllung von Auflagen abhängig machen.
-(5) Das Dienstverhältnis eines Revisors, der Angestellter eines anerkannten Revisionsverbands im Sinn des Angestelltengesetzes, BGBl. Nr. 292/1921, ist, kann vom Verband nur aus wichtigem Grund gekündigt werden. Unbeschadet des Rechts zur vorzeitigen Entlassung gemäß § 27 Angestelltengesetz sind als wichtige Gründe, die den Verband zur Auflösung des Dienstverhältnisses berechtigen, insbesondere anzusehen:
-- 1. mangelnde Aktivität zur beruflichen Weiterbildung;
-- 2. grobe und nachhaltige Vernachlässigung der dienstrechtlichen Pflichten als Revisor;
-- 3. der Eintritt einer Änderung des Arbeitsumfangs oder der Organisation der Revisionstätigkeit;
-- 4. die Erreichung des Anspruchs auf eine gesetzliche Alterspension.
+(5) Das Dienstverhältnis eines Revisors, der Angestellter eines anerkannten Revisionsverbands im Sinn des Angestelltengesetzes, BGBl. Nr. 292/1921 in der jeweils gültigen Fassung ist, kann vom Verband nur aus wichtigem Grund gekündigt werden. Unbeschadet des Rechts zur vorzeitigen Entlassung gemäß § 27 Angestelltengesetz sind als wichtige Gründe, die den Verband zur Auflösung des Dienstverhältnisses berechtigen, insbesondere anzusehen:
+- 1. mangelnde Aktivität zur beruflichen Weiterbildung,
+- 2. grobe und nachhaltige Vernachlässigung der dienstrechtlichen Pflichten als Revisor,
+- 3. Nichteinhaltung von Berufsgrundsätzen,
+- 4. Wegfall der Zulassungsvoraussetzungen,
+- 5. nachhaltige Nichteinhaltung von Qualitätssicherungsmaßnahmen nach § 2 Abs. 2 A-QSG,
+- 6. Verwirklichung von in seiner Person begründeten Umständen, durch die der Revisor von der Vornahme von Revisionen, Abschlussprüfungen und/oder Bankprüfungen nicht nur im Verhältnis zu einem einzelnen Mitglied des Revisionsverbands, sondern zu sämtlichen Mitgliedern oder einer ganzen Gruppe von Mitgliedern gesetzlich ausgeschlossen ist.
+- 7. der Eintritt einer Änderung des Arbeitsumfangs oder der Organisation der Revisionstätigkeit und
+- 8. der Anspruch auf eine gesetzliche Alterspension.
 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12039196","since":"1998-01-01"} -->
@@ -225,11 +302,11 @@ language_status: "official"
 - 4. wenn der Verband Auflagen der für die Anerkennung zuständigen Behörde nicht erfüllt.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40065526","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40098248","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Zuständige Behörden**
 § 23. (1) Für die Anerkennung der Berechtigung von Revisionsverbänden, für die ihnen angehörigen Genossenschaften Revisoren zu bestellen, ist der Bundesminister für Wirtschaft und Arbeit zuständig. Bezweckt der Revisionsverband nach seinem Statut die Bestellung von Revisoren für Kredit- oder Finanzinstitute, so ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
-(2) Soweit der Vereinigung österreichischer Revisionsverbände in diesem Gesetz behördliche Aufgaben übertragen werden (§§ 13 und 18), unterliegt sie der Aufsicht und Weisungsbefugnis des Bundesministers für Wirtschaft und Arbeit. Gegen Bescheide dieser Vereinigung in dem ihr übertragenen Wirkungsbereich ist die Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
+(2) Soweit der Vereinigung österreichischer Revisionsverbände in diesem Gesetz behördliche Aufgaben übertragen werden (§§ 14, 15, 17, 17a, 17b, 18 und 18a), unterliegt sie der Aufsicht und Weisungsbefugnis des Bundesministers für Wirtschaft und Arbeit. Gegen Bescheide dieser Vereinigung in dem ihr übertragenen Wirkungsbereich ist die Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
 (3) Anerkannte Revisionsverbände haben Anspruch auf Aufnahme in den Verein „Vereinigung österreichischer Revisionsverbände“.
 (4) Die Tätigkeit der jeweils zuständigen Behörde betreffend die Zulassung zum Revisor und deren Widerruf sowie die Anerkennung als Revisionsverband und deren Entzug erfolgt nur im öffentlichen Interesse.
 
