@@ -184,7 +184,7 @@ Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichte
 (3) Im Gründungsbericht ist ferner anzugeben, ob und in welchem Umfang bei der Gründung für Rechnung eines Mitglieds des Vorstands oder des Aufsichtsrats Aktien übernommen sind und ob und in welcher Weise ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40070136","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40098123","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 25. Gründungsprüfung.
 Allgemeines
@@ -193,8 +193,8 @@ Allgemeines
 - 1. ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat oder
 - 2. eine Gründung mit Sacheinlagen oder Sachübernahmen (§ 20) vorliegt.
 (3) Die Gründungsprüfer bestellt das Gericht.
-(4) Als Gründungsprüfer dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater, Beeidete Buchprüfer und Steuerberater, Wirtschaftsprüfungs- und Steuerberatungsgesellschaften oder Buchprüfungs- und Steuerberatungsgesellschaften bestellt werden.
-(5) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen nicht als Gründungsprüfer bestellt werden; gleiches gilt für Personen und Prüfungsgesellschaften, auf deren Geschäftsführung die Gründer oder Personen, für deren Rechnung die Gründer Aktien übernommen haben, oder die Gesellschaft maßgebenden Einfluß haben. Im übrigen gilt § 271 Abs. 2 UGB sinngemäß.
+(4) Als Gründungsprüfer dürfen nur Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften bestellt werden.
+(5) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen nicht als Gründungsprüfer bestellt werden; gleiches gilt für Personen und Prüfungsgesellschaften, auf deren Geschäftsführung die Gründer oder Personen, für deren Rechnung die Gründer Aktien übernommen haben, oder die Gesellschaft maßgebenden Einfluß haben. Im übrigen gelten die §§ 271 und 271a UGB sinngemäß.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12038672","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -774,14 +774,22 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40065356","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 92","id":"NOR40098125","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 92. Innere Ordnung des Aufsichtsrats
 (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
 (4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.
-(4a) In Gesellschaften, deren Aufsichtsrat aus mehr als fünf Mitgliedern besteht oder deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 sind, ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts ein Prüfungsausschuss zu bestellen. Der Prüfungsausschuss hat auch einen allfälligen Konzernabschluss zu prüfen sowie einen Vorschlag für die Auswahl des Abschlussprüfers zu erstatten und darüber dem Aufsichtsrat zu berichten. In börsenotierten Gesellschaften muss dem Prüfungsausschuss eine Person angehören, die über besondere Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied oder leitender Angestellter oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat.
+(4a) In Gesellschaften mit den Merkmalen des § 271a Abs. 1 UGB ist ein Prüfungsausschuss zu bestellen. Unmittelbar oder mittelbar in hundertprozentigem Anteilsbesitz stehende Unternehmen müssen keinen Prüfungsausschuss bestellen, sofern das Mutterunternehmen einen solchen bestellt hat. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten. Der Abschlussprüfer ist den Sitzungen des Prüfungsausschusses, die sich mit der Vorbereitung der Feststellung des Jahresabschlusses (Konzernabschlusses) und dessen Prüfung beschäftigen, zuzuziehen und hat über die Abschlussprüfung zu berichten. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied, leitender Angestellter (§ 80) oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig und unbefangen ist.
+**Zu den Aufgaben des Prüfungsausschusses gehören:**
+- 1. die Überwachung des Rechnungslegungsprozesses;
+- 2. die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft;
+- 3. die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung;
+- 4. die Prüfung und Überwachung der Unabhängigkeit des Abschlussprüfers (Konzernabschlussprüfers), insbesondere im Hinblick auf die für die geprüfte Gesellschaft erbrachten zusätzlichen Leistungen;
+- 5. die Prüfung des Jahresabschlusses und die Vorbereitung seiner Feststellung, die Prüfung des Vorschlags für die Gewinnverteilung, des Lageberichts und gegebenenfalls des Corporate Governance-Berichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
+- 6. gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat des Mutterunternehmens;
+- 7. die Vorbereitung des Vorschlags des Aufsichtsrats für die Auswahl des Abschlussprüfers (Konzernabschlussprüfers).
 (5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 7 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Aufsichtsratsmitglieder ist zulässig, wenn die Satzung oder der Aufsichtsrat dies vorsieht.
 
 ## § 93
@@ -803,7 +811,7 @@ Ausschüsse
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40070147","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 95","id":"NOR40098126","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 95. Aufgaben und Rechte des Aufsichtsrats
 (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
@@ -812,7 +820,7 @@ Ausschüsse
 (4) Der Aufsichtsrat hat eine Hauptversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
 (5) Maßnahmen der Geschäftsführung können dem Aufsichtsrat nicht übertragen werden. Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
 - 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben;
-- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften, soweit dies nicht zum gewöhnlichen Geschäftsbetrieb gehört;
 - 3. die Errichtung und die Schließung von Zweigniederlassungen;
 - 4. Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
 - 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
@@ -822,17 +830,18 @@ Ausschüsse
 - 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte im Sinne des § 80 Abs. 1;
 - 10. die Einräumung von Optionen auf Aktien der Gesellschaft an Arbeitnehmer und leitende Angestellte der Gesellschaft oder eines mit ihr verbundenen Unternehmens sowie an Mitglieder des Vorstands und des Aufsichtsrats von verbundenen Unternehmen;
 - 11. die Erteilung der Prokura;
-- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat.
+- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+- 13. die Übernahme einer leitenden Stellung (§ 80) in der Gesellschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer, durch den Konzernabschlussprüfer, durch den Abschlussprüfer eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist.
 Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen. Die Satzung oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (6) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so hat der Vorstand, sollen sie Vorstandsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Aufsichtsrat spätestens zwei Wochen vor Zustandekommen des Aufsichtsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 zu veröffentlichen.
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40065359","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 96","id":"NOR40098128","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 96. Bericht an die Hauptversammlung
-(1) Der Aufsichtsrat hat den Jahresabschluß, den Vorschlag für die Gewinnverteilung und den Lagebericht zu prüfen und der Hauptversammlung darüber zu berichten.
-(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+(1) Der Aufsichtsrat hat den Jahresabschluß, den Vorschlag für die Gewinnverteilung und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht zu prüfen und der Hauptversammlung darüber zu berichten.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
 (3) Abs. 1 und 2 gelten sinngemäß auch für die Prüfung des Konzernabschlusses und des Konzernlageberichts.
 
 ## § 97
@@ -1029,11 +1038,11 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (4) Vor der Bestellung sind der Vorstand und der Aufsichtsrat zu hören. Die Bestellung kann im Fall des Abs. 2 auf Verlangen von einer angemessenen Sicherheitsleistung abhängig gemacht werden, wenn glaubhaft gemacht wird, daß der Gesellschafter auf Grund des § 121 Abs. 4 Satz 2 oder von anderen Vorschriften des bürgerlichen Rechts gegen die Antragsteller oder einzelne von ihnen ein Ersatzanspruch zusteht oder erwachsen kann.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40070150","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 119","id":"NOR40098130","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 119. Auswahl der Prüfer
-(1) Das Gericht darf als Prüfer nur Beeidete Wirtschaftsprüfer und Steuerberater, Beeidete Buchprüfer und Steuerberater, Wirtschaftsprüfungs- und Steuerberatungsgesellschaften oder Buchprüfungs- und Steuerberatungsgesellschaften bestellen.
-(2) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen als Prüfer weder gewählt noch bestellt werden; gleiches gilt für Mitglieder des Vorstands oder des Aufsichtsrats sowie Angestellte einer anderen Gesellschaft, die von der zu prüfenden Gesellschaft abhängig ist oder sie beherrscht, sowie für Personen, auf deren Geschäftsführung eine dieser Gesellschaften maßgebenden Einfluß hat. Im übrigen gilt § 271 Abs. 2 UGB sinngemäß.
+(1) Das Gericht darf als Prüfer nur Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften bestellen.
+(2) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen als Prüfer weder gewählt noch bestellt werden; gleiches gilt für Mitglieder des Vorstands oder des Aufsichtsrats sowie Angestellte einer anderen Gesellschaft, die von der zu prüfenden Gesellschaft abhängig ist oder sie beherrscht, sowie für Personen, auf deren Geschäftsführung eine dieser Gesellschaften maßgebenden Einfluß hat. Im übrigen gelten die §§ 271 und 271a UGB sinngemäß.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40070151","since":"2006-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -1076,12 +1085,13 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit nach § 122 Abs. 1 verlangt hat, nur verzichten oder sich darüber vergleichen, wenn von den die Minderheit bildenden Aktionären so viele zustimmen, daß die Aktien der übrigen nicht mehr den zehnten Teil und im Fall des § 122 Abs. 1 Satz 3 den zwanzigsten Teil des Grundkapitals erreichen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40065360","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 125","id":"NOR40098139","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **FÜNFTER TEIL**
 **Rechnungslegung**
 **ERSTER ABSCHNITT**
-**Jahresabschluß. Gewinnverteilung. Lagebericht**
+**Jahresabschluss, Gewinnverteilung, Lagebericht, Corporate**
+**Governance-Bericht**
 **Feststellung des Jahresabschlusses**
 § 125. (1) Der Aufsichtsrat hat innerhalb von zwei Monaten nach Vorlegung den Jahresabschluss und einen allfälligen Konzernabschluss zu prüfen und sich gegenüber dem Vorstand darüber zu erklären.
 (2) Billigt der Aufsichtsrat den Jahresabschluß, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
@@ -1102,11 +1112,11 @@ Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorst
 (4) (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 371/1982.)
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40070154","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 127","id":"NOR40098140","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-**Aufstellen des Lageberichts**
-§ 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 UGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen.
-(2) Der Vorstand hat den Lagebericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 3) vorzulegen. § 125 Abs. 5 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+Aufstellen des Lageberichts und des Corporate Governance-Berichts
+§ 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht sowie gegebenenfalls einen Corporate Governance-Bericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 UGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen.
+(2) Der Vorstand hat den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 3) vorzulegen. § 125 Abs. 5 über die Auflegung des Jahresabschlusses gilt sinngemäß.
 (3) Abs. 1 und 2 gelten für den Konzernlagebericht sinngemäß.
 
 ## § 130
@@ -1692,10 +1702,10 @@ Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläub
 (5) Prokuristen können nicht bestellt werden. Bestehende Prokuren erlöschen und gelten als Handlungsvollmachten. Das Erlöschen der Prokuren ist zum Firmenbuch anzumelden.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40070161","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 211","id":"NOR40098143","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-§ 211. Eröffnungsbilanz, Jahresabschluß und Lagebericht
-(1) Die Abwickler haben für den Beginn der Abwicklung eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Jahres einen Jahresabschluß und einen Lagebericht aufzustellen; das bisherige Geschäftsjahr der Gesellschaft kann beibehalten werden.
+§ 211. Eröffnungsbilanz, Jahresabschluss, Lagebericht und Corporate Governance-Bericht
+(1) Die Abwickler haben für den Beginn der Abwicklung eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Jahres einen Jahresabschluß und einen Lagebericht sowie gegebenenfalls einen Corporate Governance-Bericht aufzustellen; das bisherige Geschäftsjahr der Gesellschaft kann beibehalten werden.
 (2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 125 Abs. 1, 3 bis 6 und § 127 dieses Bundesgesetzes und die §§ 222, 236, 237, 277 und 281 UGB.
 (3) Die §§ 201 bis 211 über die Wertansätze in der Jahresbilanz sowie die §§ 224 bis 230 über die Gliederung und die §§ 269 bis 276 über die Prüfung des Jahresabschlusses des UGB gelten nicht. Das Gericht hat jedoch auf Antrag von Aktionären, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals oder den anteiligen Betrag von 350 000 Euro erreichen, aus wichtigem Grund eine Prüfung des Jahresabschlusses anzuordnen; in diesem Fall gelten die §§ 269 bis 276 UGB sinngemäß.
 (4) Die Vorschriften des Unternehmensgesetzbuches über die Bücher sind anzuwenden.
@@ -1799,12 +1809,12 @@ Auf andere Gründe kann die Klage nicht gestützt werden.
 § 220a. Die Vorstände jeder der an der Verschmelzung beteiligten Gesellschaften haben einen ausführlichen schriftlichen Bericht zu erstatten, in dem die voraussichtlichen Folgen der Verschmelzung, der Verschmelzungsvertrag oder dessen Entwurf und insbesondere das Umtauschverhältnis der Aktien, gegebenenfalls die Höhe der baren Zuzahlungen sowie die Maßnahmen gemäß § 226 Abs. 3 rechtlich und wirtschaftlich erläutert und begründet werden. Auf besondere Schwierigkeiten bei der Bewertung der Unternehmen ist hinzuweisen. § 112 Abs. 3 erster Satz ist sinngemäß anzuwenden.
 
 ## § 220b
-<!-- {"label":"§ 220b","id":"NOR40070164","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 220b","id":"NOR40098148","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Prüfung der Verschmelzung**
 § 220b. (1) Der Verschmelzungsvertrag oder dessen Entwurf ist für jede der an der Verschmelzung beteiligten Gesellschaften durch einen Verschmelzungsprüfer zu prüfen.
 (2) Der Verschmelzungsprüfer wird für jede der beteiligten Gesellschaften vom Aufsichtsrat bestellt. Die Prüfung durch einen gemeinsamen Prüfer für alle beteiligten Gesellschaften ist zulässig, wenn dieser Prüfer auf gemeinsamen Antrag der Aufsichtsräte durch das Gericht, in dessen Sprengel die übernehmende Gesellschaft ihren Sitz hat, bestellt wird. In diesem Fall gilt § 270 Abs. 5 UGB sinngemäß.
-(3) Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Verschmelzungsprüfers gelten die §§ 271, 272 und 275 UGB sinngemäß. Das Auskunftsrecht besteht gegenüber allen an der Verschmelzung beteiligten Gesellschaften. Die Haftung besteht gegenüber den an der Verschmelzung beteiligten Gesellschaften und deren Aktionären.
+(3) Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Verschmelzungsprüfers gelten die §§ 268 Abs. 4, 271, 271a, 272 und 275 UGB sinngemäß. Das Auskunftsrecht besteht gegenüber allen an der Verschmelzung beteiligten Gesellschaften. Die Haftung besteht gegenüber den an der Verschmelzung beteiligten Gesellschaften und deren Aktionären.
 (4) Der Verschmelzungsprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Der Prüfungsbericht kann auch gemeinsam für die beteiligten Gesellschaften erstattet werden. Er ist mit einer Erklärung darüber abzuschließen, ob das vorgeschlagene Umtauschverhältnis der Aktien und gegebenenfalls die Höhe der baren Zuzahlungen angemessen ist. Dabei ist insbesondere anzugeben,
 - 1. nach welchen Methoden das vorgeschlagene Umtauschverhältnis ermittelt worden ist;
 - 2. aus welchen Gründen die Anwendung dieser Methoden angemessen ist;
@@ -1828,13 +1838,13 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (4) Der Verschmelzungsvertrag (dessen Entwurf) ist in die Niederschrift über den Beschluß aufzunehmen oder dieser als Anlage beizufügen.
 
 ## § 221a
-<!-- {"label":"§ 221a","id":"NOR12038727","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 221a","id":"NOR40098226","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Vorbereitung und Durchführung der Hauptversammlung**
 § 221a. (1) Die Vorstände der beteiligten Gesellschaften haben mindestens einen Monat vor dem Tag der Hauptversammlung, die über die Zustimmung zur Verschmelzung beschließen soll, den Verschmelzungsvertrag oder dessen Entwurf nach Prüfung durch den jeweiligen Aufsichtsrat bei den Gerichten, in deren Sprengel die beteiligten Gesellschaften ihren Sitz haben, einzureichen und einen Hinweis auf diese Einreichung in den jeweiligen Bekanntmachungsblättern der beteiligten Gesellschaften zu veröffentlichen. In dieser Veröffentlichung sind die Aktionäre auf ihre Rechte gemäß Abs. 2 und 4 hinzuweisen.
 (2) Bei jeder der beteiligten Gesellschaften sind mindestens während eines Monats vor dem Tag der Hauptversammlung, die über die Zustimmung zur Verschmelzung beschließen soll, am Sitz der Gesellschaft zur Einsicht der Aktionäre aufzulegen:
 - 1. der Verschmelzungsvertrag oder dessen Entwurf (§ 220 Abs. 1 und 2);
-- 2. die Jahresabschlüsse und die Lageberichte der an der Verschmelzung beteiligten Gesellschaften für die letzten drei Geschäftsjahre, weiters die Schlußbilanz (§ 220 Abs. 3), wenn der Verschmelzungsstichtag vom Stichtag des letzten Jahresabschlusses abweicht und die Schlußbilanz bereits in geprüfter Form vorliegt;
+- 2. die Jahresabschlüsse und die Lageberichte sowie gegebenenfalls die Corporate Governance-Berichte der an der Verschmelzung beteiligten Gesellschaften für die letzten drei Geschäftsjahre, weiters die Schlußbilanz (§ 220 Abs. 3), wenn der Verschmelzungsstichtag vom Stichtag des letzten Jahresabschlusses abweicht und die Schlußbilanz bereits in geprüfter Form vorliegt;
 - 3. falls sich der letzte Jahresabschluß auf ein Geschäftsjahr bezieht, das mehr als sechs Monate vor dem Abschluß des Verschmelzungsvertrages oder der Aufstellung des Entwurfs abgelaufen ist, eine Bilanz auf einen Stichtag, der nicht vor dem ersten Tag des dritten Monats liegt, welcher dem Monat des Abschlusses oder der Aufstellung vorausgeht (Zwischenbilanz);
 - 4. die Verschmelzungsberichte (§ 220a);
 - 5. die Prüfungsberichte (§ 220b);
@@ -1935,12 +1945,12 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (4) Gegen eine Entscheidung über einen Antrag gemäß § 225c Abs. 2 steht nur der übernehmenden Gesellschaft, jedem Antragsteller und jedem gemeinsamen Vertreter (§ 225f) der Rekurs zu. Das Rechtsmittel der Vorstellung ist ausgeschlossen. Die Rekursfrist beträgt vier Wochen. Erhobene Rekurse sind den anderen Parteien zuzustellen; sie können binnen vier Wochen nach der Zustellung des Rekurses eine Rekursbeantwortung einbringen.
 
 ## § 225f
-<!-- {"label":"§ 225f","id":"NOR40070169","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 225f","id":"NOR40098227","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Gemeinsamer Vertreter**
 § 225f. (1) Zur Wahrung der Rechte der Aktionäre jeder an der Verschmelzung beteiligten Gesellschaft, die keinen Antrag gestellt und auf ihre Ansprüche nicht verzichtet haben, ist von Amts wegen je ein gemeinsamer Vertreter zu bestellen.
 (2) Ein gemeinsamer Vertreter hat die Stellung eines gesetzlichen Vertreters; bei Wahrnehmung der Interessen der Aktionäre hat er nach eigenem pflichtgemäßen Ermessen vorzugehen; dies gilt insbesondere auch für seine Entscheidung, ob er einem Vergleich zustimmt, das Verfahren nach Rücknahme sämtlicher Anträge antragstellender Aktionäre weiterführt (Abs. 6) oder ein Rechtsmittel einbringt. Für Fehler bei diesen Entscheidungen haftet der gemeinsame Vertreter nur bei Vorsatz oder grober Fahrlässigkeit.
-(3) Als gemeinsame Vertreter dürfen nur Rechtsanwälte, Notare sowie Wirtschaftsprüfer und Steuerberater bestellt werden. § 270 Abs. 6 erster Satz sowie § 271 Abs. 2 und 3 UGB sind sinngemäß anzuwenden.
+(3) Als gemeinsame Vertreter dürfen nur Rechtsanwälte, Notare sowie Wirtschaftsprüfer bestellt werden. § 270 Abs. 6 erster Satz sowie §§ 271 und 271a UGB sind sinngemäß anzuwenden.
 (4) Die Bestellung eines gemeinsamen Vertreters für die Aktionäre einer beteiligten Gesellschaft hat zu unterbleiben, wenn alle antragsberechtigten Aktionäre dieser Gesellschaft (§ 225c Abs. 3 Z 1), die keinen Antrag gestellt haben, auf die Bestellung eines gemeinsamen Vertreters schriftlich oder durch Erklärung zur Niederschrift in der Hauptversammlung verzichtet haben.
 (5) Der gemeinsame Vertreter hat bei Beendigung seiner Tätigkeit Anspruch auf Ersatz der notwendigen Barauslagen sowie auf Belohnung für seine Mühewaltung. Diese Beträge hat das Gericht unter Bedachtnahme auf die jeweils in Betracht kommende Honorarordnung zu bestimmen; sie sind Teil der Verfahrenskosten (§ 225l Abs. 1). Das Gericht kann der übernehmenden Gesellschaft auf Verlangen des gemeinsamen Vertreters die Zahlung von Vorschüssen auftragen.
 (6) Der gemeinsame Vertreter hat das Verfahren nach Rücknahme sämtlicher Anträge von Aktionären weiterzuführen, soweit nach seiner pflichtgemäßen Beurteilung ein Erfolg seines Antrags zu erwarten ist.

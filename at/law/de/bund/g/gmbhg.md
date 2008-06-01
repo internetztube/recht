@@ -70,13 +70,13 @@ language_status: "official"
 (4) Soll einem Gesellschafter die Vergütung für Vermögensgegenstände, die von der Gesellschaft übernommen werden, auf die Stammeinlage angerechnet oder sollen einem Gesellschafter besondere Begünstigungen eingeräumt werden, so sind die Person des Gesellschafters, der Gegenstand der Übernahme, der Geldwert, wofür die Vermögensgegenstände übernommen werden, und die besonders eingeräumten Begünstigungen im Gesellschaftsvertrage im einzelnen genau und vollständig festzusetzen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40070210","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 6a","id":"NOR40098230","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-§ 6a.
+**§ 6a.**
 (1) Mindestens die Hälfte des Stammkapitals muß durch bar zu leistende Stammeinlagen voll aufgebracht werden, sofern diese nicht gemäß Abs. 2 bis 4 niedriger sind.
 (2) Wird eine Gesellschaft zum ausschließlichen Zwecke der Fortführung eines seit mindestens fünf Jahren bestehenden Unternehmens errichtet und sollen ihr nur der letzte Inhaber (Mitinhaber) des Unternehmens, dessen Ehegatte und Kinder (Stief-, Wahl- und Schwiegerkinder) als Gesellschafter angehören, so findet die Bestimmung des Absatzes 1 nur für denjenigen Teil des Stammkapitals Anwendung, der in anderer Weise als durch die Anrechnung des Unternehmens auf die Stammeinlagen der bezeichneten Gesellschafter aufgebracht wird. Wird die Gesellschaft zu dem angeführten Zwecke erst nach dem Tode des Inhabers (Mitinhabers) errichtet, so stehen den bezeichneten nahen Angehörigen sonstige zum Nachlaß des bisherigen Inhabers (Mitinhabers) berufene Personen gleich.
 (3) Die Bestimmungen des Absatzes 2 finden unter den dort angegebenen Voraussetzungen sinngemäß Anwendung, wenn eine Gesellschaft zum ausschließlichen Zwecke der Fortführung zweier oder mehrerer Unternehmen errichtet wird.
-(4) Soweit nach dem Gesellschaftsvertrag Stammeinlagen nicht bar zu leisten sind und den aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen entsprochen wird, ist Abs. 1 nicht anzuwenden; in diesem Fall sind die §§ 20, 24 bis 27, 29 Abs. 2 und 4, §§ 39 bis 44 sowie § 25 Abs. 4 des Aktiengesetzes 1965 unter Bedachtnahme auf § 271 Abs. 2 bis 4 UGB sinngemäß anzuwenden.
+(4) Soweit nach dem Gesellschaftsvertrag Stammeinlagen nicht bar zu leisten sind und den aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen entsprochen wird, ist Abs. 1 nicht anzuwenden; in diesem Fall sind die §§ 20, 24 bis 27, 29 Abs. 2 und 4, §§ 39 bis 44 sowie § 25 Abs. 4 und 5 Aktiengesetz 1965 sinngemäß anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12022993","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -345,13 +345,21 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (2) § 26 Abs. 2 gilt sinngemäß.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR40065366","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 30g","id":"NOR40098231","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 30g. (1) Aus der Mitte des Aufsichtsrats sind ein Vorsitzender und mindestens ein Stellvertreter zu bestellen. Die Geschäftsführer haben zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
 (4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 Abs. 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und den Geschäftsführern betreffen.
-(4a) In Gesellschaften, deren Aufsichtsrat aus mehr als fünf Mitgliedern besteht, ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts ein Prüfungsausschuss zu bestellen. Der Prüfungsausschuss hat auch einen allfälligen Konzernabschluss zu prüfen sowie einen Vorschlag für die Auswahl des Abschlussprüfers zu erstatten und darüber dem Aufsichtsrat zu berichten. Vorsitzender des Prüfungsausschusses darf nicht sein, wer in den letzten drei Jahren Geschäftsführer oder leitender Angestellter oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat.
+(4a) In aufsichtsratspflichtigen (§ 29) Gesellschaften mit den Merkmalen des § 271a Abs. 1 UGB ist ein Prüfungsausschuss zu bestellen. Unmittelbar oder mittelbar in hundertprozentigem Anteilsbesitz stehende Unternehmen müssen keinen Prüfungsausschuss bestellen, sofern das Mutterunternehmen einen solchen bestellt hat. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten. Der Abschlussprüfer ist den Sitzungen des Prüfungsausschusses, die sich mit der Prüfung des Jahresabschlusses (Konzernabschlusses) beschäftigen, zuzuziehen und hat über die Abschlussprüfung zu berichten. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Geschäftsführer, leitender Angestellter (§ 80 Aktiengesetz 1965) oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig und unbefangen ist.
+Zu den Aufgaben des Prüfungsausschusses gehören:
+- 1. die Überwachung des Rechnungslegungsprozesses;
+- 2. die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft;
+- 3. die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung;
+- 4. die Prüfung und Überwachung der Unabhängigkeit des Abschlussprüfers (Konzernabschlussprüfers), insbesondere im Hinblick auf die für die geprüfte Gesellschaft erbrachten zusätzlichen Leistungen;
+- 5. die Prüfung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
+- 6. gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat des Mutterunternehmens;
+- 7. die Vorbereitung des Vorschlags des Aufsichtsrats für die Auswahl des Abschlussprüfers (Konzernabschlussprüfers).
 (5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen. Der Gesellschaftsvertrag kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Aufsichtsratsmitglieder ist zulässig, wenn der Gesellschaftsvertrag oder der Aufsichtsrat dies vorsieht.
 
 ## § 30h
@@ -369,7 +377,7 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR40070216","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 30j","id":"NOR40098232","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 30j. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
 (2) Der Aufsichtsrat kann von den Geschäftsführern jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnen die Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
@@ -377,7 +385,7 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (4) Der Aufsichtsrat hat eine Generalversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
 (5) Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtrats vorgenommen werden:
 - 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben,
-- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften, soweit dies nicht zum gewöhnlichen Geschäftsbetrieb gehört;
 - 3. die Errichtung und die Schließung von Zweigniederlassungen;
 - 4. Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
 - 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
@@ -385,7 +393,8 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 - 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
 - 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
 - 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes 1965;
-- 10. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat.
+- 10. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+- 11. die Übernahme einer leitenden Stellung (§ 80 Aktiengesetz 1965) in der Gesellschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer, durch den Konzernabschlussprüfer, durch den Abschlussprüfer eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist.
 Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften hat er Betragsgrenzen festzusetzen. Der Gesellschaftsvertrag oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Der Gesellschaftsvertrag kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 

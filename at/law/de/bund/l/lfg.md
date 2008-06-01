@@ -1493,10 +1493,10 @@ geregelt wird.
 (2) Soweit die Bestimmungen dieses Teils auf die Sonderziehungsrechte des Internationalen Währungsfonds (SZR) Bezug nehmen, ist für die Umrechnung der jeweilige Betrag nach dem Wert des Euro gegenüber dem Sonderziehungsrecht im Zeitpunkt der Zahlung maßgeblich. Im Fall der gerichtlichen Geltendmachung des Anspruchs ist für die Umrechung der Zeitpunkt der Urteilsfällung maßgeblich.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40078305","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
+<!-- {"label":"§ 147","id":"NOR40098028","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-Haftung für Postsendungen
-§ 147. Die Haftung für Sendungen, die bei der Post aufgegeben worden sind und in einem Luftfahrzeug befördert werden, richtet sich ausschließlich nach den postrechtlichen Vorschriften.
+**Haftung für Postsendungen**
+§ 147. Auf die Beförderung von Briefen und briefähnlichen Sendungen sind nicht die Bestimmungen dieses Bundesgesetzes, sondern jene des allgemeinen Zivil- und Unternehmensrechts anzuwenden.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR40078306","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
