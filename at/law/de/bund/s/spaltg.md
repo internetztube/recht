@@ -67,12 +67,12 @@ dabei kann auf Urkunden, wie Bilanzen, insbesondere gemäß Z 12, und Inventare,
 (2) Der Bericht des Vorstands ist nicht erforderlich, wenn alle Anteilsinhaber schriftlich oder in der Niederschrift zur Hauptversammlung (Generalversammlung) darauf verzichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40070278","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40098032","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Prüfung der Spaltung**
 § 5. (1) Der Spaltungsplan ist durch einen Spaltungsprüfer zu prüfen.
 (2) Der Spaltungsprüfer wird vom Aufsichtsrat, wenn kein Aufsichtsrat bestellt ist, vom Vorstand der übertragenden Gesellschaft bestellt.
-(3) Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Spaltungsprüfers gelten die §§ 271, 272 und 275 UGB sinngemäß. Die Haftung besteht gegenüber den an der Spaltung beteiligten Gesellschaften und deren Anteilsinhabern.
+(3) Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Spaltungsprüfers gelten die §§ 268 Abs. 4, 271, 271a, 272 und 275 UGB sinngemäß. Die Haftung besteht gegenüber den an der Spaltung beteiligten Gesellschaften und deren Anteilsinhabern.
 (4) Der Spaltungsprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Bei einer nicht verhältniswahrenden Spaltung ist der Bericht mit einer Erklärung darüber abzuschließen, ob das vorgeschlagene Umtauschverhältnis der Anteile und gegebenenfalls die Höhe der baren Zuzahlungen und deren Aufteilung auf die Anteilsinhaber sowie das Barabfindungsangebot angemessen sind. Dabei ist insbesondere anzugeben:
 - 1. nach welchen Methoden das vorgeschlagene Umtauschverhältnis der Anteile, deren Aufteilung auf die Anteilsinhaber sowie das Barabfindungsangebot ermittelt worden sind;
 - 2. aus welchen Gründen die Anwendung dieser Methoden angemessen ist;
