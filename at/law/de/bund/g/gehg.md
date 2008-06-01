@@ -2714,10 +2714,10 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 §83b. Der Bundeskanzler hat für Beamte des Exekutivdienstes eine Gruppenrechtsschutzversicherung abzuschließen. Gegenstand dieser Versicherung sind die Kosten einer zweckentsprechenden Rechtsverteidigung, die einem Beamten, gegen den wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung Anzeige erstattet wurde, daraus erwachsen. Abweichend von §1 ist diese Versicherung auch für im Exekutivdienst verwendete Vertragsbedienstete abzuschließen.
 
 ## § 83c
-<!-- {"label":"§ 83c","id":"NOR40047594","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 83c","id":"NOR40103679","since":"2008-06-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Ausgleichsmaßnahme für entgangenes Schmerzensgeld
-§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des dreifachen Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
+**Ausgleichsmaßnahme für entgangenes Schmerzensgeld**
+§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des vierfachen Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12109250","since":"1995-01-01"} -->
