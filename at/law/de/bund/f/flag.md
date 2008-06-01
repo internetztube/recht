@@ -151,14 +151,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 9b. Der Mehrkindzuschlag ist für jedes Kalenderjahr gesondert bei dem für die Erhebung der Abgaben vom Einkommen zuständigen Finanzamt zu beantragen; er wird höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt. Die Auszahlung erfolgt im Wege der Veranlagung. Unterbleibt eine Veranlagung, ist in bezug auf die Auszahlung des Mehrkindzuschlages § 40 des Einkommensteuergesetzes 1988 sinngemäß anzuwenden. In diesem Fall kann zugunsten des im gemeinsamen Haushalt lebenden Elternteils oder Lebensgefährten, der veranlagt wird, auf den Anspruch auf den Mehrkindzuschlag verzichtet werden.
 
 ## § 9c
-<!-- {"label":"§ 9c","id":"NOR12114294","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 9c","id":"NOR40093953","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
-§ 9c. Auf den Mehrkindzuschlag sind die Bestimmungen der Abschnitte I und III des Bundesgesetzes betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9d nichts anderes bestimmt ist.
-
-## § 9d
-<!-- {"label":"§ 9d","id":"NOR12114295","since":"1999-01-01"} -->
-
-§ 9d. Für Zeiträume, für die eine in § 46 des Familienlastenausgleichsgesetzes 1967 genannte Gebietskörperschaft oder gemeinnützige Krankenanstalt verpflichtet ist, die Familienbeihilfe auszuzahlen, ist der Aufwand für den Mehrkindzuschlag dem Ausgleichsfonds für Familienbeihilfen zu ersetzen. In diesen Fällen ist ein Bescheid zu erlassen.
+§ 9c. Auf den Mehrkindzuschlag sind die Bestimmungen betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9b nichts anderes bestimmt ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12111643","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -168,6 +163,19 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt. In bezug auf geltend gemachte Ansprüche ist § 209 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anzuwenden.
 (4) Für einen Monat gebührt Familienbeihilfe nur einmal.
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40093954","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+
+§ 11. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, für jeweils zwei Monate innerhalb des ersten Monats durch das Wohnsitzfinanzamt automationsunterstützt ausgezahlt.
+(2) Die Auszahlung erfolgt durch Überweisung auf ein Girokonto bei einer inländischen oder ausländischen Kreditunternehmung. Bei berücksichtigungswürdigen Umständen erfolgt die Auszahlung mit Baranweisung.
+(3) Die Gebühren für die Auszahlung der Familienbeihilfe im Inland sind aus allgemeinen Haushaltsmitteln zu tragen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40093955","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+
+§ 12. (1) Das Wohnsitzfinanzamt hat bei Entstehen oder Wegfall eines Anspruches auf Familienbeihilfe eine Mitteilung auszustellen. Eine Mitteilung über den Bezug der Familienbeihilfe ist auch über begründetes Ersuchen der die Familienbeihilfe beziehenden Person auszustellen.
+(2) Wird die Auszahlung der Familienbeihilfe eingestellt, ist die Person, die bislang die Familienbeihilfe bezogen hat, zu verständigen.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40035448","since":"2002-09-13","amended_by":"BGBl. I Nr. 152/2002"} -->
@@ -179,24 +187,16 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 
 § 13. Über Anträge auf Gewährung der Familienbeihilfe hat das nach dem Wohnsitz oder dem gewöhnlichen Aufenthalt der antragstellenden Person zuständige Finanzamt zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12095387","since":"1968-01-01"} -->
-
-§ 22. (1) Den Dienstgebern und den auszahlenden Stellen sind die von ihnen ausgezahlten Familienbeihilfen aus Mitteln des Ausgleichsfonds für Familienbeihilfen (§ 39) zu ersetzen, sofern sie die ausgezahlten Familienbeihilfen nicht gemäß § 46 aus eigenen Mitteln zu tragen haben. Die Ersatzansprüche sind von den Dienstgebern und den auszahlenden Stellen ohne abgabenbehördliche Festsetzung selbst zu berechnen und bei dem nach § 43 zuständigen Finanzamt geltend zu machen. Die Ersatzansprüche sind so zu behandeln, als ob sie Abgaben wären.
-(2) Der Ersatzanspruch nach Abs. 1 verjährt in fünf Jahren, gerechnet vom Ende des Kalenderjahres, in dem die Familienbeihilfe ausgezahlt wurde.
-(3) Wer gemäß Abs. 1 Ersatz erhalten hat, ohne im entsprechenden Ausmaß Familienbeihilfe ausgezahlt zu haben, hat die zu Unrecht erhaltenen Beträge zurückzuzahlen. Wer Familienbeihilfe ohne Vorliegen einer Familienbeihilfenkarte oder über das nach den Eintragungen auf der Familienbeihilfenkarte gebührende Ausmaß oder ohne Vorliegen einer Auszahlungsverpflichtung ausgezahlt und ersetzt erhalten hat, hat die entsprechenden Beträge zurückzuzahlen.
-(4) Sofern in den vorstehenden Absätzen nicht anderes bestimmt ist, finden auf die Ersatzansprüche der Dienstgeber und auszahlenden Stellen sowie auf die Rückforderungsansprüche (Abs. 3) die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sinngemäß Anwendung.
-
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12111646","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 25. Personen, denen Familienbeihilfe gewährt oder an Stelle der anspruchsberechtigten Person ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, bei dem nach § 13 zuständigen Finanzamt zu erfolgen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40013667","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 26","id":"NOR40093956","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
-§ 26. (1) Wer Familienbeihilfe zu Unrecht bezogen hat, hat die entsprechenden Beträge zurückzuzahlen, soweit der unrechtmäßige Bezug nicht ausschließlich durch eine unrichtige Auszahlung durch eine in § 46 des Familienlastenausgleichsgesetzes 1967 genannte Gebietskörperschaft oder gemeinnützige Krankenanstalt verursacht worden ist. Zurückzuzahlende Beträge können auf fällige oder fällig werdende Familienbeihilfen angerechnet werden.
-(2) Durch die Bestimmung des Abs. 1 wird das Recht der in § 46 des Familienlastenausgleichsgesetzes 1967 genannte Gebietskörperschaften oder gemeinnützigen Krankenanstalten auf Rückforderung irrtümlich geleisteter Beihilfenzahlungen nicht ausgeschlossen.
+§ 26. (1) Wer Familienbeihilfe zu Unrecht bezogen hat, hat die entsprechenden Beträge zurückzuzahlen.
+(2) Zurückzuzahlende Beträge nach Abs. 1 können auf fällige oder fällig werdende Familienbeihilfen angerechnet werden.
 (3) Für die Rückzahlung eines zu Unrecht bezogenen Betrages an Familienbeihilfe haftet auch derjenige Elternteil des Kindes, der mit dem Rückzahlungspflichtigen in der Zeit, in der die Familienbeihilfe für das Kind zu Unrecht bezogen worden ist, im gemeinsamen Haushalt gelebt hat.
 (4) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung des unrechtmäßigen Bezuges abzusehen, wenn die Rückforderung unbillig wäre.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
@@ -213,14 +213,12 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 28. Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sowie die Entscheidungen in diesen Verfahren sind von den Stempelgebühren sowie von den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40019305","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40093957","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 § 29. (1) Eine Verwaltungsübertretung begeht und wird mit einer Geldstrafe bis zu 360 € oder mit Arrest bis zu zwei Wochen bestraft:
 - a) wer vorsätzlich oder grob fahrlässig die gemäß § 25 vorgesehene Meldung nicht rechtzeitig erstattet und dadurch einen unrechtmäßigen Bezug von Familienbeihilfe bewirkt,
 - b) wer Familienbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht,
-- c) wer vorsätzlich oder grob fahrlässig Familienbeihilfe entgegen den Vorschriften dieses Bundesgesetzes auszahlt und hiefür Ersatzansprüche (§ 22) geltend macht,
-- d) wer als Dienstgeber zur Auszahlung der Familienbeihilfe verpflichtet ist und dieser Verpflichtung vorsätzlich oder grob fahrlässig nicht nachkommt,
-- e) wer vorsätzlich oder grob fahrlässig Ersatzansprüche (§ 22) geltend macht, ohne Familienbeihilfe im entsprechenden Ausmaß ausgezahlt zu haben,
+(Anm.: lit. c bis e aufgehoben durch BGBl. I Nr. 103/2007)
 sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei besonders erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
@@ -294,11 +292,11 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (6) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäften das gemäß § 17a Abs. 4 Abgabenverwaltungsorganisationsgesetz – AVOG, BGBl. Nr. 18/1975, zuständige Finanzamt beauftragen.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR40013671","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 30g","id":"NOR40093958","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 § 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte oder amtlich genehmigte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres das 26. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden.
-(2) Die amtlich aufgelegten Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B, (§ 39) vom Bundesministerium für Jugend und Familie aufzulegen und den Schulen zur Verfügung zu stellen.
-(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+(2) Die amtlich aufgelegten Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen vom Bundesministerium für Jugend und Familie aufzulegen und den Schulen zur Verfügung zu stellen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 30h
 <!-- {"label":"§ 30h","id":"NOR40055641","since":"2004-05-01","amended_by":"BGBl. I Nr. 110/2004"} -->
@@ -327,11 +325,11 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 (3) Für Teilnehmer an Lehrgängen und Lehrlingsstiftungen nach dem Jugendausbildungs-Sicherungsgesetz, BGBl. I Nr. 91/1998 (JASG), gilt für die Geltungsdauer des JASG deren Weg zwischen der Wohnung im Inland und dem Ort der Ausbildung als Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte. Für die Erlangung einer Lehrlingsfreifahrt oder einer Fahrtenbeihilfe für Lehrlinge gelten die Teilnehmer nach dem JASG als in einem gesetzlich anerkannten Lehrverhältnis stehend.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR40013672","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 30k","id":"NOR40093959","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 § 30k. (1) Zur Erlangung der Freifahrt des Lehrlings zwischen der Wohnung und der betrieblichen Ausbildungsstätte ist der hiefür aufgelegte amtliche Vordruck zu verwenden. Darin ist das Lehrverhältnis, der Besuch der Ausbildungsstätte und die Zeitdauer vom Arbeitgeber zu bestätigen. Diese Bestätigung darf nur in der für die Erlangung der notwendigen Fahrausweise erforderlichen Anzahl ausgestellt werden. Die Inanspruchnahme der Lehrlingsfreifahrt ist nur für den Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte und darüber hinaus nur für jene Zeiträume zulässig, in denen für den Lehrling ein Anspruch auf Familienbeihilfe besteht, längstens jedoch bis zum Ablauf des Monats, in dem der Lehrling das 26. Lebensjahr vollendet hat.
-(2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B (§ 39), vom Bundesministerium für Umwelt, Jugend und Familie aufzulegen und den Arbeitgebern nach Bedarf zur Verfügung zu stellen.
-(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+(2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen vom Bundesministerium für Umwelt, Jugend und Familie aufzulegen und den Arbeitgebern nach Bedarf zur Verfügung zu stellen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (4) Die in dem im Abs. 1 zu Erlangung der Freifahrt oder der Fahrtenbeihilfe vorgesehenen Vordruck notwendigen Bestätigungen hat für die in § 30j Abs. 3 genannten Teilnehmer der nach dem JASG zuständige Ausbildungsberechtigte zu leisten.
 
 ## § 30l
@@ -448,9 +446,9 @@ wenn diese von der Schule zur Durchführung des Unterrichts erforderlich bestimm
 § 31f. Die zur Durchführung der Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sind von den Stempelgebühren befreit.
 
 ## § 31g
-<!-- {"label":"§ 31g","id":"NOR40013678","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 31g","id":"NOR40093960","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
-§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege, für Vordrucke, Richtlinien, und Erlagscheine zur Abgabe der Schulbücher, für eine automationsunterstützte Schulbuchdatei und für Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege, für Vordrucke, Richtlinien, und Erlagscheine zur Abgabe der Schulbücher, für eine automationsunterstützte Schulbuchdatei und für Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 31h
 <!-- {"label":"§ 31h","id":"NOR40019312","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
@@ -593,24 +591,20 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40036153","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 39","id":"NOR40093961","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
-§ 39. (1) Der Aufwand für die nach diesem Bundesgesetz vorgesehenen Beihilfen und sonstigen Maßnahmen ist, soweit nicht § 46 etwas anderes bestimmt, von dem Ausgleichsfonds für Familienbeihilfen zu tragen, der vom Bundesminister für Familie, Jugend und Konsumentenschutz verwaltet wird. Dieser Fonds besitzt keine Rechtspersönlichkeit; er besteht aus der Sektion A und aus der Sektion B.
-(2) Der Ausgleichsfonds für Familienbeihilfen, Sektion A, hat den Aufwand an Familienbeihilfen zu tragen, der gemäß § 22 den Dienstgebern und auszahlenden Stellen zu ersetzen ist. Der Ausgleichsfonds für Familienbeihilfen, Sektion B, hat den übrigen Aufwand für Beihilfen und Maßnahmen nach diesem Bundesgesetz zu tragen.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 103/2001)
-(4) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion A, werden durch Beiträge der Dienstgeber (Dienstgeberbeitrag) aufgebracht.
-(5) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion B, werden wie folgt aufgebracht:
-- a) Vom Aufkommen an Einkommensteuer sind jährlich 690 392 000 € vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 43 149 500 € in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 43 149 500 € zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
-- b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
-- c) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
-- d) durch Beiträge der Länder (Länderbeitrag);
-- e) durch den Überschuß der Gebarung des Ausgleichsfonds für Familienbeihilfen, Sektion A.
-- f) durch Ersatz des jährlichen Aufwandes für die Heimfahrtbeihilfe für Lehrlinge aus allgemeinen Budgetmitteln.
-(6) Die im Abs. 4 und im Abs. 5 lit. c angeführten Beiträge sind ausschließliche Bundesabgaben im Sinne des § 6 Z. 1 des Finanz-Verfassungsgesetzes 1948.
-(7) Die Mittel des Ausgleichsfonds für Familienbeihilfen sind zweckgebunden für den Aufwand an den nach diesem Bundesgesetz vorgesehenen Leistungen.
-(8) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschußgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen, Sektion B, zu.
+§ 39. (1) Der Aufwand für die nach diesem Bundesgesetz vorgesehenen Beihilfen und sonstigen Maßnahmen ist vom Ausgleichsfonds für Familienbeihilfen zu tragen, der von der Bundesministerin für Gesundheit, Familie und Jugend verwaltet wird. Dieser Fonds besitzt keine Rechtspersönlichkeit.
+(2) Die Mittel des Ausgleichsfonds für Familienbeihilfen werden wie folgt aufgebracht:
+  - a) Durch Beiträge der Dienstgeber (Dienstgeberbeitrag);
+  - b) vom Aufkommen an Einkommensteuer sind jährlich 690 392 000 € vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 43 149 500 € in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 43 149 500 € zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
+  - c) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
+  - d) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
+  - e) durch Ersatz des jährlichen Aufwandes für die Heimfahrtbeihilfe für Lehrlinge aus allgemeinen Budgetmitteln.
+(3) Die im Abs. 2 lit. a und lit. d angeführten Beiträge sind ausschließliche Bundesabgaben im Sinne des § 6 Abs. 1 Z 1 des Finanz-Verfassungsgesetzes 1948.
+(4) Die Mittel des Ausgleichsfonds für Familienbeihilfen sind zweckgebunden für den Aufwand an den nach diesem Bundesgesetz vorgesehenen Leistungen.
+(5) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschussgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen zu.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40022123","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -761,14 +755,6 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 (7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
 
-## § 42
-<!-- {"label":"§ 42","id":"NOR12095441","since":"1978-01-01"} -->
-
-§ 42. (1) Von der Leistung des Dienstgeberbeitrages sind befreit:
-- a) der Bund, die Länder und die Gemeinden mit Ausnahme der von diesen Gebietskörperschaften verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds; die Gemeinden jedoch nur dann, wenn ihre Einwohnerzahl 2 000 übersteigt;
-- b) die gemeinnützigen Krankenanstalten (§ 16 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957).
-(2) Die nach Abs. 1 maßgebende Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
-
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12095442","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
 
@@ -788,20 +774,6 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - b) von Grundstücken im Sinne des § 1 Abs. 2 Z. 2 des Grundsteuergesetzes 1955, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land- und forstwirtschaftlich genutzt werden,
 im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundlage hinsichtlich der in lit. a angeführten Betriebe ist der für Zwecke der Grundsteuer ermittelte Meßbetrag. Hinsichtlich der in lit. b angeführten Grundstücke bildet die Beitragsgrundlage ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes bewertet worden wäre.
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt zuständig, das für Zwecke der Grundsteuer den Meßbetrag festzusetzen hat; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR40019323","since":"2002-01-01"} -->
-
-§ 45. (1) Der Beitrag der Länder (Länderbeitrag) beträgt 1,74 € je Kalenderjahr und Landeseinwohner, soweit dieser das 18. Lebensjahr vollendet hat. Der Bundesminister für Finanzen hat den Länderbeitrag mit je einem Zwölftel von den monatlichen Vorschüssen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben einzubehalten und an den Ausgleichsfonds für Familienbeihilfen, Sektion B, abzuführen.
-(2) Die Zahl der im Abs. 1 genannten Einwohner bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
-(3) Das Bundesministerium für Familie, Jugend und Konsumentenschutz hat den Beitrag der Länder durch Verordnung festzustellen. Die Wirksamkeit einer solchen Verordnung ist im Falle einer Volkszählung mit Beginn des Kalenderjahres festzusetzen, in dem die Ergebnisse der Volkszählung vom Statistischen Zentralamt veröffentlicht werden; im Falle der Änderung von Landesgrenzen mit Beginn des der Änderung folgenden Kalenderjahres.
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR12113204","since":"1997-01-01"} -->
-
-§ 46. (1) Der Bund, mit Ausnahme der von ihm verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, hat den Aufwand an Familienbeihilfen sowie den Aufwand für den Mutter-Kind-Paß-Bonus für seine Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen. Der Bund hat ferner den Aufwand an Familienbeihilfen aus eigenen Mitteln zu tragen für die Empfänger von Bezügen aus der Kriegsopferversorgung, aus der Heeresversorgung und aus der Opferfürsorge.
-(2) Die Länder und die Gemeinden, mit Ausnahme der von ihnen verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, haben den Aufwand an Familienbeihilfen sowie den Aufwand für den Mutter-Kind-Paß-Bonus für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen; die Gemeinden jedoch nur, wenn ihre Einwohnerzahl 2 000 übersteigt. Die Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
-(3) Die gemeinnützigen Krankenanstalten (§ 16 Krankenanstaltengesetz, BGBl. Nr. 1/1957) haben den Aufwand an Familienbeihilfen sowie den Aufwand für den Mutter-Kind-Paß-Bonus für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR12095447","since":"1993-04-17","amended_by":"BGBl. Nr. 246/1993"} -->
@@ -1116,45 +1088,6 @@ Es treten in Kraft:
 - 1. Art. I Z 1 bis 6, 9 und 12 dieses Bundesgesetzes mit 1. Jänner 1994.
 - 2. Art. 1 Z 7 und 8 dieses Bundesgesetzes mit 1.September 1994.
 - 3. Art. I Z 10 dieses Bundesgesetzes ist mit der Maßgabe anzuwenden, daß Dienstgeberbeiträge für Fälligkeitstage vor dem 15. September 1994 insoweit als zum maßgeblichen Fälligkeitstag entrichtet gelten.
-
-## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12161610","since":"1996-05-01"} -->
-
-**(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
-§ 2. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, für jeweils zwei Monate innerhalb des ersten Monats durch das Wohnsitzfinanzamt automationsunterstützt ausgezahlt.
-(2) Die Auszahlung erfolgt durch Überweisung auf ein Scheckkonto bei der Österreichischen Postsparkasse oder auf ein Girokonto bei einer anderen inländischen Kreditunternehmung. Bei berücksichtigungswürdigen Umständen erfolgt die Auszahlung bar im Wege der Postzustellung.
-(3) Die Gebühren für die Auszahlung der Familienbeihilfe im Inland sind aus allgemeinen Haushaltsmitteln zu tragen.
-
-## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR12161576","since":"1993-04-17"} -->
-
-**(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
-§ 3. (1) Das Wohnsitzfinanzamt hat bei Entstehen oder Wegfall eines Anspruches auf Familienbeihilfe eine Mitteilung auszustellen, sofern die Auszahlung der Familienbeihilfe nicht auf Grund einer Bescheinigung durch die in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaften oder gemeinnützigen Krankenanstalten erfolgt. Eine Mitteilung über den Bezug der Familienbeihilfe ist über begründetes Ersuchen der die Familienbeihilfe beziehenden Person auszustellen.
-(2) Wird die Auszahlung der Familienbeihilfe eingestellt, ist die Person, die bislang die Familienbeihilfe bezogen hat, zu verständigen.
-
-## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR12161577","since":"1993-04-17"} -->
-
-**(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
-§ 4. (1) Die in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaften und gemeinnützigen Krankenanstalten sind verpflichtet, die Familienbeihilfe, nach Maßgabe der Bescheinigung über die Auszahlungsverpflichtung, gemeinsam mit den Bezügen auszuzahlen.
-(2) Das Wohnsitzfinanzamt entscheidet über die Auszahlungsverpflichtung nach Abs. 1. Besteht über die Auszahlungsverpflichtung kein Einvernehmen, ist hierüber ein Bescheid zu erlassen. Während des Verfahrens zur Feststellung der Auszahlungsverpflichtung wird die Familienbeihilfe durch das Wohnsitzfinanzamt ausgezahlt.
-(3) In bezug auf die Verpflichtung zur Auszahlung der Familienbeihilfe für einen Kalendermonat sind die Verhältnisse zu Beginn dieses Kalendermonats maßgeblich.
-(4) Für Familienbeihilfen, die vom Wohnsitzfinanzamt oder von einer in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaft oder gemeinnützigen Krankenanstalt ohne Auszahlungsverpflichtung geleistet wurden, besteht Anspruch auf Ersatz gegenüber der in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaft beziehungsweise gemeinnützigen Krankenanstalt oder dem Ausgleichsfonds für Familienbeihilfen. Das Recht auf Ersatz verjährt in fünf Jahren, gerechnet vom Ende des Kalenderjahres, in dem die Familienbeihilfe ausgezahlt wurde.
-
-## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12161578","since":"1993-04-17"} -->
-
-**(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
-§ 5. (1) Zur Erfüllung der Auszahlungsverpflichtung der in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaften und gemeinnützigen Krankenanstalten hat das Wohnsitzfinanzamt eine Bescheinigung auszustellen, die die Grundlage für die Auszahlung der Familienbeihilfe bildet. Die Bescheinigung ist nach Maßgabe des Einzelfalles befristet auszustellen.
-(2) Die Bescheinigung ist der anspruchsberechtigten Person auszufolgen, die sie der zur Auszahlung verpflichteten Gebietskörperschaft oder gemeinnützigen Krankenanstalt zu übergeben hat.
-(3) Die Bescheinigung hat insbesondere zu enthalten:
-- a) die Bezeichnung der ausstellenden Behörde,
-- b) den Vornamen und Familiennamen, die Versicherungsnummer und die Wohnanschrift der anspruchsberechtigten Person,
-- c) den Vornamen und Familiennamen, die Versicherungsnummer der Kinder, für die Familienbeihilfe gewährt wird,
-- d) den Zeitpunkt, ab dem die Familienbeihilfe auszuzahlen ist,
-- e) das Datum der Ausstellung.
-(4) Die Bescheinigung gilt bis zur Ergänzung, Berichtigung oder Widerruf durch das Wohnsitzfinanzamt.
-(5) Der Bescheinigung kommt die Wirkung eines rechtskraftfähigen Bescheides nicht zu.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161554","since":"1991-12-31"} -->
