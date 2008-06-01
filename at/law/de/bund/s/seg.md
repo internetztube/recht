@@ -61,11 +61,11 @@ beizufügen.
 § 6. Der Verlegungsplan hat neben den in Art. 8 Abs. 2 der Verordnung bezeichneten Angaben die Bedingungen der Barabfindung zu enthalten, die einem der Verlegung widersprechenden Aktionär von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40070322","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40098269","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Prüfung der Angemessenheit der Barabfindung**
 § 7. (1) Die Angemessenheit der Bedingungen der Barabfindung, die einem der Verlegung widersprechenden Aktionär von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird, ist zu prüfen.
-(2) Der Prüfer wird vom Aufsichtsrat bestellt. Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Prüfers gelten die §§ 271, 272 und 275 UGB sinngemäß. Die Haftung besteht gegenüber der Gesellschaft und ihren Aktionären.
+(2) Der Prüfer wird vom Aufsichtsrat bestellt. Für die Auswahl, das Auskunftsrecht und die Verantwortlichkeit des Prüfers gelten die §§ 268 Abs. 4, 271, 271a, 272 und 275 UGB sinngemäß. Die Haftung besteht gegenüber der Gesellschaft und ihren Aktionären.
 (3) Der Prüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Der Bericht ist mit einer Erklärung darüber abzuschließen, ob die Bedingungen des Barabfindungsangebots angemessen sind. Dabei ist insbesondere anzugeben:
 - 1. nach welchen Methoden das vorgeschlagene Barabfindungsangebot ermittelt worden ist;
 - 2. aus welchen Gründen die Anwendung dieser Methoden angemessen ist;
@@ -358,10 +358,10 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 36. Jedes Mitglied des Aufsichtsrats kann vom Vorstand jegliche Information nach Art. 41 Abs. 3 erster Satz der Verordnung, jedoch nur an den Aufsichtsrat, verlangen. Lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne die Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40065371","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 37","id":"NOR40098270","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Festlegung zustimmungspflichtiger Geschäfte durch den Aufsichtsrat**
-§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis Z 12 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
+§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis Z 13 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40053078","since":"2004-10-08"} -->
@@ -384,11 +384,11 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (5) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 AktG fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so haben die geschäftsführenden Direktoren spätestens zwei Wochen vor Zustandekommen des Verwaltungsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 AktG zu veröffentlichen. Sollen solche Optionen den geschäftsführenden Direktoren der Gesellschaft oder eines verbundenen Unternehmens, dem Verwaltungsrat oder Vorstand eines verbundenen Unternehmens eingeräumt werden, so trifft diese Verpflichtung den Verwaltungsrat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40065372","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 40","id":"NOR40098272","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Geschäftsführung**
 § 40. (1) Die Mitglieder des Verwaltungsrats sind gemeinschaftlich zur Geschäftsführung befugt, soweit diese nicht den geschäftsführenden Direktoren übertragen ist.
-(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis Z 12 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
+(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis Z 13 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40065373","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -472,13 +472,21 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (2) Der Vorsitzende und sein erster Stellvertreter dürfen nicht zugleich geschäftsführende Direktoren (§ 56) sein. Wenn die Satzung nichts anderes bestimmt, gibt bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40065377","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40098273","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 **Innere Ordnung des Verwaltungsrats**
 § 51. (1) Über die Verhandlungen und Beschlüsse des Verwaltungsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (2) Beschlussfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Verwaltungsrats und seiner Ausschüsse.
 (3) Der Verwaltungsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Ein Ausschuss zur Führung der laufenden Geschäfte darf nicht eingerichtet werden.
-(3a) In Gesellschaften, deren Verwaltungsrat aus mehr als fünf Mitgliedern besteht oder deren Aktien börsenotiert im Sinn des § 65 Abs. 1 Z 8 AktG sind, ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts ein Prüfungsausschuss zu bestellen, dem kein geschäftsführender Direktor angehören darf. Der Prüfungsausschuss hat auch einen allfälligen Konzernabschluss zu prüfen sowie einen Vorschlag für die Auswahl des Abschlussprüfers zu erstatten und darüber dem Verwaltungsrat zu berichten. In börsenotierten Gesellschaften muss dem Prüfungsausschuss eine Person angehören, die über besondere Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren geschäftsführender Direktor oder leitender Angestellter oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat.
+(3a) In Gesellschaften mit den Merkmalen des § 271a Abs. 1 UGB ist ein Prüfungsausschuss zu bestellen, dem kein geschäftsführender Direktor angehören darf. Unmittelbar oder mittelbar in hundertprozentigem Anteilsbesitz stehende Unternehmen müssen keinen Prüfungsausschuss bestellen, sofern das Mutterunternehmen einen solchen bestellt hat. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten. Der Abschlussprüfer ist den Sitzungen des Prüfungsausschusses, die sich mit der Vorbereitung der Feststellung des Jahresabschlusses (Konzernabschlusses) und dessen Prüfung beschäftigen, zuzuziehen und hat über die Abschlussprüfung zu berichten. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren geschäftsführender Direktor, leitender Angestellter (§ 80 AktG) oder Abschlussprüfer der Gesellschaft war oder den Bestätigungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig und unbefangen ist.
+**Zu den Aufgaben des Prüfungsausschusses gehören:**
+- 1. die Überwachung des Rechnungslegungsprozesses;
+- 2. die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft;
+- 3. die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung;
+- 4. die Prüfung und Überwachung der Unabhängigkeit des Abschlussprüfers (Konzernabschlussprüfers), insbesondere im Hinblick auf die für die geprüfte Gesellschaft erbrachten zusätzlichen Leistungen;
+- 5. die Prüfung des Jahresabschlusses und die Vorbereitung seiner Feststellung, die Prüfung des Vorschlags für die Gewinnverteilung und des Lageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Verwaltungsrat;
+- 6. gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Verwaltungsrat des Mutterunternehmens;
+- 7. die Vorbereitung des Vorschlags des Verwaltungsrats für die Auswahl des Abschlussprüfers (Konzernabschlussprüfers).
 (4) Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Verwaltungsratsmitglieder ist zulässig, wenn die Satzung oder der Verwaltungsrat dies vorsieht.
 (5) Die Verwaltungsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, dass ein Verwaltungsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
