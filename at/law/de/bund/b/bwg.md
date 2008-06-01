@@ -2371,10 +2371,10 @@ Ergibt sich bei der Behörde (Abs. 1) lediglich ein Verdacht einer strafbaren Ha
 (3) Die Auskunfts-, Vorlage- und Einschaurechte (§ 272 HGB) des Bankprüfers erstrecken sich auf alle Unterlagen und Datenträger auch dann, wenn diese von einem Dritten geführt oder bei diesem verwahrt werden oder wenn sie im Ausland geführt oder verwahrt werden. Werden zu prüfende Unterlagen, insbesondere die Buchhaltung, im Ausland geführt oder verwahrt, so hat das Kreditinstitut unbeschadet der vorstehenden Einschaurechte des Bankprüfers für die jederzeitige Verfügbarkeit der Unterlagen des laufenden Geschäftsjahres und mindestens dreier vorhergehender Geschäftsjahre im Inland zu sorgen. Das Kreditinstitut hat dem Bankprüfer die Prüfungspläne und Prüfungsberichte der internen Revision zur Verfügung zu stellen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40081140","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 61","id":"NOR40098277","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 § 61. (1) Bankprüfer sind die zum Abschlußprüfer bestellten beeideten Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften und die Prüfungsorgane (Revisoren, Prüfungsstelle des Sparkassen-Prüfungsverbandes) gesetzlich zuständiger Prüfungseinrichtungen. Die genossenschaftlichen Prüfungsverbände und die Prüfungsstelle des Sparkassen-Prüfungsverbandes haben in Verbindung mit der Sicherungseinrichtung gemäß § 93 Aufgaben im Rahmen eines Früherkennungssystems bei den ihnen angeschlossenen Kreditinstituten wahrzunehmen. Für Kreditinstitute, die dem Fachverband der Banken und Bankiers oder dem Fachverband der Landes-Hypothekenbanken angehören, sind die Aufgaben des Früherkennungssystems von den Sicherungseinrichtungen dieser Fachverbände wahrzunehmen; die Bankprüfer dieser Kreditinstitute haben mit der betroffenen Sicherungseinrichtung für Zwecke des Früherkennungssystems zusammenzuarbeiten. Die Oesterreichische Nationalbank wird ermächtigt, Datenmeldungen der Kreditinstitute, die die vorgenannten Sicherungseinrichtungen für Zwecke des Früherkennungssystems benötigen, an die betroffenen Sicherungseinrichtungen weiterzuleiten.
-(2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe gemäß § 62 dieses Bundesgesetzes oder gemäß §§ 271 und 271a HGB vorliegen, nicht bestellt werden; bei Wirtschaftsprüfern und Wirtschaftsprüfungsgesellschaften dürfen auch Ausschlussgründe nach anderen bundesgesetzlichen Bestimmungen nicht vorliegen; bei Kreditgenossenschaften und Aktiengesellschaften gemäß § 92 Abs. 7 ist § 271 Abs. 1 HGB nicht anzuwenden. Auf die Prüfungsstelle des Sparkassen-Prüfungsverbandes ist § 271a HGB mit der Maßgabe anzuwenden, dass die dort genannten Ausschließungsgründe für jene Mitarbeiter gelten, die eine leitende Funktion im Prüfungsteam ausüben.
+(2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe gemäß § 62 dieses Bundesgesetzes oder gemäß §§ 271 und 271a HGB vorliegen, nicht bestellt werden; bei Wirtschaftsprüfern und Wirtschaftsprüfungsgesellschaften dürfen auch Ausschlussgründe nach anderen bundesgesetzlichen Bestimmungen nicht vorliegen; bei Kreditgenossenschaften und Aktiengesellschaften gemäß § 92 Abs. 7 ist § 268 Abs. 4 UGB nicht anzuwenden. Auf die Prüfungsstelle des Sparkassen-Prüfungsverbandes ist § 271a HGB mit der Maßgabe anzuwenden, dass die dort genannten Ausschließungsgründe für jene Mitarbeiter gelten, die eine leitende Funktion im Prüfungsteam ausüben.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40081141","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
@@ -2473,6 +2473,13 @@ erkennen lassen, oder hat er begründete Zweifel an der Richtigkeit von Unterlag
 - 6. gegebenenfalls die Prüfung des Konzernabschlusses und -lageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an das Aufsichtsorgan des Mutterunternehmens;
 - 7. die Vorbereitung des Vorschlags des Aufsichtsorgans für die Auswahl des Bankprüfers.
 Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zuständige Prüfungseinrichtungen sind.
+
+## § 63b
+<!-- {"label":"§ 63b","id":"NOR40098278","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Befristetes Tätigkeitsverbot**
+§ 63b. (1) In Unternehmen gemäß § 60 Abs. 1 dürfen der Bankprüfer, der Abschlussprüfer eines bedeutenden verbundenen Unternehmens und der den jeweiligen Bestätigungsvermerk unterzeichnende Wirtschaftsprüfer innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks weder eine Organfunktion noch eine leitende Stellung (§ 80 Aktiengesetz) einnehmen.
+(2) Wenn eine der in Abs. 1 genannten Personen eine Organfunktion einnimmt, gilt sie als nicht bestellt. Ihr gebührt für dennoch erbrachte Leistungen kein Entgelt; das gilt auch für die Einnahme einer leitenden Stellung.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40081144","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
