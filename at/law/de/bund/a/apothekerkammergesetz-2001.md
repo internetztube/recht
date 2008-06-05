@@ -23,11 +23,11 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40023321","since":"2001-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40098494","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
 **Wirkungskreis**
-§ 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Standesehre zu wahren und die Berufspflichten zu überwachen.
-(2) Im Rahmen der im eigenen Wirkungsbereich zu behandelnden Aufgaben der Berufsvertretung gemäß Abs. 1 ist die Apothekerkammer insbesondere berufen,
+§2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Standesehre zu wahren und die Berufspflichten zu überwachen.
+(2) Im Rahmen der im eigenen Wirkungsbereich zu behandelnden Aufgaben der Berufsvertretung gemäß Abs.1 ist die Apothekerkammer insbesondere berufen,
 - 1. Stellungnahmen zu Gesetzes- und Verordnungsentwürfen abzugeben,
 - 2. den Behörden Berichte, Gutachten und Vorschläge betreffend das Gesundheitswesen, insbesondere die Arzneimittelversorgung und den Arzneimittelverkehr, die Ausbildung und Fortbildung der Apotheker, die Errichtung von Apotheken sowie die sonstigen das Apothekenwesen und die Pharmazie betreffenden Maßnahmen zu erstatten, sowie rechtliche Maßnahmen anzuregen,
 - 3. die fachliche Weiterbildung ihrer Mitglieder durchzuführen und Veranstaltungen zur Fortbildung abzuhalten,
@@ -46,16 +46,16 @@ language_status: "official"
 - 16. Verletzungen der Berufspflichten und Beeinträchtigungen des Ansehens der Apothekerschaft durch Mitglieder disziplinär zu verfolgen,
 - 17. Verträge zur Regelung der Beziehungen der Apotheker zu den Trägern der Sozialversicherung abzuschließen,
 - 18. auf die Regelung von Arbeitsbedingungen ihrer Mitglieder hinzuwirken und Kollektivverträge abzuschließen,
-- 19. gemeinsame wirtschaftliche Einrichtungen, Wohlfahrts- und Unterstützungseinrichtungen für die Mitglieder und ihre Hinterbliebenen zu errichten, zu betreiben oder zu fördern; die Apothekerkammer in der Verwaltungsgemeinschaft mit der Pharmazeutischen Gehaltskasse für Österreich kann auch Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehöriger für den Fall der Krankheit schaffen, die die Voraussetzungen des § 5 GSVG, BGBl. Nr. 560/1978, erfüllen. Diese Einrichtungen können auch in einer von der Apothekerkammer abgeschlossenen vertraglichen Gruppenversicherung bestehen,
+- 19. gemeinsame wirtschaftliche Einrichtungen, Wohlfahrts- und Unterstützungseinrichtungen für die Mitglieder und ihre Hinterbliebenen zu errichten, zu betreiben oder zu fördern; die Apothekerkammer in der Verwaltungsgemeinschaft mit der Pharmazeutischen Gehaltskasse für Österreich kann auch Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehöriger für den Fall der Krankheit schaffen, die die Voraussetzungen des §5 GSVG, BGBl. Nr.560/1978, erfüllen. Diese Einrichtungen können auch in einer von der Apothekerkammer abgeschlossenen vertraglichen Gruppenversicherung bestehen,
 - 20. Öffentlichkeitsarbeit zu betreiben und
 - 21. die Mitglieder zu informieren und zu beraten.
 (3) Im übertragenen Wirkungsbereich obliegt der Apothekerkammer insbesondere
 - 1. die praktische Ausbildung der Apotheker, insbesondere das Prüfungsverfahren und die Abhaltung der Prüfung für den Apothekerberuf,
 - 2. die Ausstellung von Apothekerausweisen nach Ablegung der Prüfung für den Apothekerberuf,
 - 3. die Ausstellung von Bestätigungen über erteilte Apothekenbetriebsberechtigungen,
-- 4. die Ausstellung von Bescheinigungen gemäß Artikel 9 der Richtlinie 85/433/EWG und
+- 4. die Ausstellung von Bescheinigungen gemäß Artikel50 Absatz 1 der Richtlinie 2005/36/EG und
 - 5. die Besorgung sonstiger Angelegenheiten, die der Apothekerkammer durch Gesetz übertragen werden.
-(4) Massensendungen im Wege elektronischer Post an Kammermitglieder, die zur Erfüllung der der Apothekerkammer übertragenen Aufgaben erfolgen, bedürfen keiner Zustimmung des Empfängers gemäß § 101 Telekommunikationsgesetz, BGBl. Nr. 100/1997.
+(4) Massensendungen im Wege elektronischer Post an Kammermitglieder, die zur Erfüllung der der Apothekerkammer übertragenen Aufgaben erfolgen, bedürfen keiner Zustimmung des Empfängers gemäß §101 Telekommunikationsgesetz, BGBl. Nr.100/1997.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40023322","since":"2001-09-01"} -->
@@ -65,10 +65,13 @@ language_status: "official"
 (2) Die Apothekerkammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, soweit dadurch Interessen berührt werden, deren Vertretung der Apothekerkammer zukommt, zu unterrichten und ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Richtlinien, Verordnungen oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40023323","since":"2001-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40098495","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-Verhältnis zu den Behörden
-§ 4. Die Behörden, andere Kammern und sonstige zur Berufsvertretung berufene Körperschaften öffentlichen Rechts sowie Träger der Sozialversicherung haben innerhalb ihres Wirkungskreises der Apothekerkammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Zu gleichem Verhalten ist die Apothekerkammer gegenüber den vorgenannten Behörden, Körperschaften und sonstigen Einrichtungen verpflichtet.
+**Verhältnis zu nationalen und internationalen Behörden**
+§ 4. (1) Die Behörden, andere Kammern und sonstige zur Berufsvertretung berufene Körperschaften öffentlichen Rechts sowie Träger der Sozialversicherung haben innerhalb ihres Wirkungskreises der Apothekerkammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Zu gleichem Verhalten ist die Apothekerkammer gegenüber den vorgenannten Behörden, Körperschaften und sonstigen Einrichtungen verpflichtet.
+(2) Die Österreichische Apothekerkammer hat innerhalb ihres Wirkungsbereiches den zuständigen Behörden der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erforderlichen Auskünfte im Rahmen der grenzüberschreitenden Verwaltungszusammenarbeit nach Möglichkeit unter Nutzung des internetgestützten Behördenkooperationssystems IMI (Internal Market Information System) der Europäischen Kommission zu erteilen und einzuholen, insbesondere
+- 1. über die Mitglieder der Österreichischen Apothekerkammer betreffende disziplinarrechtliche, strafrechtliche oder verwaltungsstrafrechtliche Maßnahmen oder sonstige schwerwiegende Sachverhalte, die sich auf die Ausübung des Apothekerberufes auswirken könnten, sowie
+- 2. hinsichtlich in Österreich niedergelassener Angehöriger des Apothekerberufes, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Apotheker erbringen wollen, über die Rechtmäßigkeit der Niederlassung und die gute Führung des Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40023324","since":"2001-09-01"} -->
@@ -373,14 +376,11 @@ zu enthalten.
 (3) Die Wahl hat innerhalb der letzten sechs Monate vor Ablauf der fünfjährigen Funktionsperiode des Kammervorstandes und der Delegiertenversammlung stattzufinden. Sie ist vom Kammervorstand durch Beschluss anzuordnen und in geeigneter Weise kundzumachen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40023349","since":"2001-09-01"} -->
+<!-- {"label":"§ 30","id":"NOR40098496","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-Wahlrecht
-§ 30. (1) Wahlberechtigt sind alle im Wahlkreis ihren Beruf ausübenden Mitglieder der Kammer, die
-- 1. das Wahlrecht zum Nationalrat besitzen oder
-- 2. Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, sofern sie nicht in ihrem Herkunftsstaat vom Wahlrecht zu der gesetzgebenden Körperschaft ausgeschlossen sind,
-sofern ihnen das Wahlrecht zur Apothekerkammer nicht durch Disziplinarerkenntnis entzogen ist. Juristische Personen üben ihr Wahlrecht durch einen Vertreter aus, der vom zuständigen Organ der juristischen Person hiezu bevollmächtigt wurde. Eine juristische Person hat nur eine Stimme. Mitglieder der Abteilung der angestellten Apotheker können nicht Vertreter juristischer Personen sein.
-(2) Wählbar sind alle wahlberechtigten Kammermitglieder, die zur Ausübung des Apothekerberufes befugt sind, sofern ihnen die Wählbarkeit nicht durch Disziplinarerkenntnis entzogen wurde. Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind außerdem nur wählbar, wenn sie mindestens fünf Jahre Mitglied der Apothekerkammer waren.
+**Wahlrecht**
+§ 30. (1) Wahlberechtigt sind ohne Unterschied der Staatsangehörigkeit alle im Wahlkreis ihren Beruf ausübenden Mitglieder der Apothekerkammer, sofern ihnen das Wahlrecht zur Apothekerkammer nicht durch Disziplinarerkenntnis entzogen ist. Juristische Personen üben ihr Wahlrecht durch einen Vertreter aus, der vom zuständigen Organ der juristischen Person hiezu bevollmächtigt wurde. Eine juristische Person hat nur eine Stimme. Mitglieder der Abteilung angestellter Apotheker können nicht Vertreter juristischer Personen sein.
+(2) Wählbar sind ohne Unterschied der Staatsangehörigkeit alle Mitglieder der Apothekerkammer, die zur Ausübung des Apothekerberufes allgemein berechtigt sind, sofern ihnen die Wählbarkeit nicht durch Disziplinarerkenntnis entzogen wurde und sie von der Wählbarkeit nicht ausgeschlossen sind.
 (3) Die dem Kreis der selbständigen Apotheker angehörigen Mitglieder des Kammervorstandes und der Delegiertenversammlung sind nur von den selbständigen Apothekern, die dem Kreis der angestellten Apotheker angehörigen Mitglieder nur von den angestellten Apothekern zu wählen.
 
 ## § 31
@@ -848,18 +848,18 @@ Die gemäß Z1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgr
 § 78. Der Kontrollausschuss hat die Gebarung der Apothekerkammer zu prüfen. Der Kontrollausschuss kann einzelne Mitglieder zur Prüfung und Vorbereitung von Prüfungsberichten ermächtigen. Über während der Prüfungstätigkeit wahrgenommene Mängel sind der Präsident und das Kammeramt unverzüglich zu informieren. Der Kontrollausschuss fasst seine Beschlüsse mit einfacher Mehrheit. Näheres ist durch die Geschäftsordnung zu regeln.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40023398","since":"2001-09-01"} -->
+<!-- {"label":"§ 79","id":"NOR40098497","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-7. Abschnitt
-Aufsichtsrecht
-§ 79. (1) Die Apothekerkammer untersteht der Aufsicht des Bundesministers für soziale Sicherheit und Generationen.
-(2) Die Geschäftsordnung, die Funktionsgebührenrichtlinie, die Dienstordnung, die Umlagenordnung, die Datenschutzverordnung, die Berufsordnung und Weiterbildungsordnung, der Jahresvoranschlag und der Rechnungsabschluss sind dem Bundesminister für soziale Sicherheit und Generationen unverzüglich zur Kenntnis zu bringen.
+**7. Abschnitt**
+**Aufsichtsrecht**
+§79. (1) Die Apothekerkammer untersteht der Aufsicht des Bundesministers für soziale Sicherheit und Generationen.
+(2) Beschlüsse betreffend die Geschäftsordnung, die Funktionsgebührenrichtlinie, die Apothekerausweisrichtlinie, die Dienstordnung, die Umlagenordnung, die Datenschutzverordnung, die Berufsordnung und die Weiterbildungsordnung sowie der Jahresvoranschlag und der Rechnungsabschluss sind dem Bundesminister für Gesundheit, Familie und Jugend unverzüglich zur Kenntnis zu bringen.
 (3) Der Genehmigung des Bundesministers für soziale Sicherheit und Generationen bedarf die Bestellung
-- 1. der weiteren Beisitzer aus dem Stand der Apotheker beim Disziplinarberufungssenat und ihrer Stellvertreter (§ 58);
-- 2. des Disziplinaranwaltes und seines Stellvertreters beim Disziplinarrat (§ 42).
+- 1. der weiteren Beisitzer aus dem Stand der Apotheker beim Disziplinarberufungssenat und ihrer Stellvertreter (§58);
+- 2. des Disziplinaranwaltes und seines Stellvertreters beim Disziplinarrat (§42).
 Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat in Handhabung des Aufsichtsrechtes Verordnungen, Bescheide oder Beschlüsse der Organe der Apothekerkammer - ausgenommen Beschlüsse des Disziplinarrates -, die gegen bestehende Vorschriften verstoßen, aufzuheben.
-(5) Die Organe der Apothekerkammer gemäß § 9 Abs. 1 Z 1 bis 8 sind von der Aufsichtsbehörde ihres Amtes zu entheben, wenn sie ihre Befugnisse überschreiten, ihre Aufgaben vernachlässigen oder wenn sie beschlussunfähig werden. In diesem Fall hat der Bundesminister für soziale Sicherheit und Generationen einen Regierungskommissär zu ernennen, dem ein zweigliedriger Beirat, bestehend aus je einem Mitglied jeder der beiden Abteilungen, zur Seite zu stellen ist. Der Regierungskommissär hat umgehend Neuwahlen anzuordnen.
+(5) Die Organe der Apothekerkammer gemäß §9 Abs.1 Z1 bis 8 sind von der Aufsichtsbehörde ihres Amtes zu entheben, wenn sie ihre Befugnisse überschreiten, ihre Aufgaben vernachlässigen oder wenn sie beschlussunfähig werden. In diesem Fall hat der Bundesminister für soziale Sicherheit und Generationen einen Regierungskommissär zu ernennen, dem ein zweigliedriger Beirat, bestehend aus je einem Mitglied jeder der beiden Abteilungen, zur Seite zu stellen ist. Der Regierungskommissär hat umgehend Neuwahlen anzuordnen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40023399","since":"2001-09-01"} -->
