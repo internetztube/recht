@@ -13,13 +13,13 @@ language_status: "official"
 # Epidemiegesetz 1950
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40079906","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40098498","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
 
 I. HAUPTSTÜCK.
 Ermittlung der Krankheit.
 **Anzeigepflichtige Krankheiten.**
 § 1. (1) Der Anzeigepflicht unterliegen:
-- 1. Verdachts-, Erkrankungs- und Todesfälle an Cholera, Gelbfieber, virusbedingtem hämorrhagischem Fieber, infektiöser Hepatitis (Hepatitis A, B, C, D, E, G), Infektion mit dem Influenzavirus A/H5N1 oder einem anderen Vogelgrippevirus, Kinderlähmung, bakteriellen und viralen Lebensmittelvergiftungen, Lepra, Leptospiren-Erkrankungen, Masern, Milzbrand, Psittakose, Paratyphus, Pest, Pocken, Rickettsiose durch R. prowazekii, Rotz, übertragbare Ruhr (Amöbenruhr), SARS (Schweres Akutes respiratorisches Syndrom), Tularämie, Typhus (Abdominaltyphus), Puerpalfieber und Wutkrankheit (Lyssa) und Bissverletzungen durch wutkranke oder -verdächtige Tiere,
+- 1. Verdachts-, Erkrankungs- und Todesfälle an Cholera, Gelbfieber, virusbedingtem hämorrhagischem Fieber, infektiöser Hepatitis (Hepatitis A, B, C, D, E, G), Hundbandwurm (Echinococcus granulosus) und Fuchsbandwurm (Echinococcus multilocularis), Infektion mit dem Influenzavirus A/H5N1 oder einem anderen Vogelgrippevirus, Kinderlähmung, bakteriellen und viralen Lebensmittelvergiftungen, Lepra, Leptospiren-Erkrankungen, Masern, Milzbrand, Psittakose, Paratyphus, Pest, Pocken, Rickettsiose durch R. prowazekii, Rotz, übertragbare Ruhr (Amöbenruhr), SARS (Schweres Akutes respiratorisches Syndrom), Tularämie, Typhus (Abdominaltyphus), Puerpalfieber und Wutkrankheit (Lyssa) und Bissverletzungen durch wutkranke oder - verdächtige Tiere,
 - 2. Erkrankungs- und Todesfälle an Bang`scher Krankheit, Diphtherie, virusbedingten Meningoencephalitiden, invasiven bakteriellen Erkrankungen (Meningitiden und Sepsis), Keuchhusten, Legionärskrankheit, Malaria, Röteln, Scharlach, Rückfallfieber, Trachom, Trichinose und Tuberkulose, hervorgerufen durch Mycobakterium bovis,
 - 3. Todesfälle an subakuten spongiformen Encephalopathien.
 (2) Der Bundesminister für Gesundheit und Frauen kann, wenn dies aus epidemiologischen Gründen gerechtfertigt oder auf Grund internationaler Verpflichtungen erforderlich ist, durch Verordnung weitere übertragbare Krankheiten der Meldepflicht unterwerfen oder bestehende Meldepflichten erweitern.
@@ -51,11 +51,37 @@ Ermittlung der Krankheit.
 - 10. der Totenbeschauer.
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40098509","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
+
+**Register der anzeigepflichtigen Krankheiten**
+§ 4. (1) Der Bundesminister für Gesundheit, Familie und Jugend hat ein elektronisches Register in Form eines Informationsverbundsystems (§ 4 Z 13 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999) betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, einzurichten und zu betreiben. Der Bundesminister für Gesundheit, Familie und Jugend ist Auftraggeber und Betreiber des Registers, weitere Auftraggeber sind die Bezirksverwaltungsbehörden, die Daten dem Register überlassen. Den Bundesminister für Gesundheit, Familie und Jugend trifft für alle Auftraggeber die Meldepflicht gemäß §§ 17f Datenschutzgesetz 2000.
+(2) Das Anzeigenregister dient der Erfüllung der Aufgaben der Bezirksverwaltungsbehörden zur Durchführung von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten (§ 5 Epidemiegesetz 1950 und § 6 Tuberkulosegesetz) sowie zur Verhütung der Weiterverbreitung und Bekämpfung anzeigepflichtiger Krankheiten (§§ 6 bis 26 Epidemiegesetz 1950 und §§ 7 bis 14, 21 und 33 Tuberkulosegesetz) und der Erfüllung der Aufgaben der der Landeshauptmänner im Rahmen ihrer Koordinierungsfunktion gemäß § 43 Abs. 6 und 7.
+(3) Die Bezirksverwaltungsbehörden sind verpflichtet, die Daten aus Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2, die Daten, die im Rahmen von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten. Die Bezirksverwaltungsbehörden sind weiters verpflichtet, die Daten aus Anzeigen nach §§ 5 und 11 Tuberkulosegesetz, die Daten, die im Rahmen von Erhebungen über das Auftreten von Tuberkulose gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten.
+(4) Im Register werden folgende Datenarten verarbeitet:
+- 1. Daten zur Identifikation von Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsjahr, Sozialversicherungsnummer und bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004)),
+- 2. gegebenenfalls Sterbedaten (Datum, Todesursache, Autopsiestatus),
+- 3. die für die anzeigepflichtige Krankheit relevanten klinischen Daten (Vorgeschichte und Krankheitsverlauf) und Labordaten,
+- 4. Daten zum Umfeld des Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheiders, soweit sie in Bezug zur anzeigepflichtigen Erkrankung stehen, und
+- 5. Daten zu den getroffenen Vorkehrungsmaßnahmen.
+(5) Bei der Datenverarbeitung gemäß Abs. 2 bis 4 ist die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH zulässig. Der direkte Personenbezug ist unverzüglich zu löschen, sobald er für die Zwecke der Erhebungen über das Auftreten und der Verhütung und Bekämpfung einer anzeigepflichtigen Krankheit nicht mehr erforderlich ist.
+(6) Jede Verwendung der im Register verarbeiteten Daten darf nur in Vollziehung dieses Bundesgesetzes, in Vollziehung des Tuberkulosegesetzes oder in Vollziehung des Zoonosengesetzes, BGBl. I Nr. 128/2005, erfolgen.
+(7) Die Bezirksverwaltungsbehörde darf im Rahmen ihrer Zuständigkeit für Zwecke der Erhebungen über das Auftreten und der Verhütung und Bekämpfung einer anzeigepflichtigen Krankheit nach diesem Bundesgesetz und nach dem Tuberkulosegesetz alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, in direkt personenbezogener Form verwenden. Der Landeshauptmann darf im Rahmen seiner Koordinierungsfunktion gemäß § 43 Abs. 6 und 7 alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, in direkt personenbezogener Form verwenden. Sofern vom Bundesminister für Gesundheit, Familie und Jugend gemäß § 3 Abs. 7 des Zoonosengesetzes ein Experte zur Abklärung bundesländerübergreifender Zoonosenausbrüche bestellt wurde, darf dieser alle Daten von Personen im Register, die im Zusammenhang mit einem Zoonosenausbruch stehen können, in direkt personenbezogener Form verwenden, soweit dies zur Abklärung eines Ausbruchs erforderlich ist.
+(8) Für Zwecke der epidemiologischen Überwachung und Statistik dürfen die Bezirksverwaltungsbehörde, der Landeshauptmann, der Bundesminister für Gesundheit, Familie und Jugend, die Österreichische Agentur für Gesundheit und Ernährungssicherheit und Referenzzentralen für übertragbare Krankheiten die Daten im Register in indirekt personenbezogener Form verwenden.
+(9) Der Bundesminister für Gesundheit, Familie und Jugend hat sicherzustellen, dass jeder Zugriff auf das Register nur unter Nachweis der eindeutigen Identität (§ 2 Z 2 E-GovG) und der Authentizität (§ 2 Z 5 E-GovG) möglich ist. Er muss sicherstellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung, Veränderung oder Abfrage der Daten des Registers durch unberechtigte Benutzer oder Systeme zu verhindern, und dass alle durchgeführten Verwendungsvorgänge, wie insbesondere Eintragungen, Änderungen, Abfragen und Übermittlungen, im notwendigen Ausmaß protokolliert werden.
+(10) Die Vertraulichkeit der Datenübermittlung ist durch dem Stand der Technik entsprechende verschlüsselte Übermittlungsverfahren zu gewährleisten.
+(11) Der indirekte Personenbezug ist zu löschen, sobald er zur Erfüllung der Aufgaben der Bezirksverwaltungsbehörden im Zusammenhang mit der Erhebung über das Auftreten und im Zusammenhang mit der Verhütung und Bekämpfung einer anzeigepflichtigen Krankheit nach diesem Bundesgesetz und nach dem Tuberkulosegesetz nicht mehr erforderlich ist.
+(12) Der Bezirkshauptmann, der Landeshauptmann und der Bundesminister für Gesundheit, Familie und Jugend sind verpflichtet, die Zugriffsberechtigung für die einzelnen Benutzer individuell zuzuweisen und zu dokumentieren. Die Zugriffsberechtigten sind über die Bestimmungen gemäß § 15 Datenschutzgesetz 2000 zu belehren. Zugriffsberechtigte sind von der weiteren Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder sie die Daten nicht entsprechend ihrer Zweckbestimmung verwenden.
+(13) Die Bezirksverwaltungsbehörden und der Landeshauptmann haben durch organisatorische und technische Vorkehrungen sicherzustellen, dass der Zutritt zu Räumen, in denen sich eine Zugriffsmöglichkeit auf das Register befindet, grundsätzlich nur Bediensteten der Behörde möglich ist. Ist es erforderlich, dass in Räumen mit einer Zugriffsmöglichkeit auf das Register Parteienverkehr stattfindet, ist jedenfalls sicherzustellen, dass eine Einsichtnahme in die Daten des Registers durch Außenstehende nicht möglich ist.
+(14) Wird die kommunikationstechnische Einrichtung, die den Zugang zum Register ermöglicht, aus dem Behördenbereich entfernt, ist sicherzustellen, dass eine unberechtigte Einsichtnahme und Verwendung ausgeschlossen ist.
+(15) Der Bundesminister für Gesundheit, Familie und Jugend kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Labors ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a elektronisch durch Eingabe der Meldung in das Register nachzukommen haben.
+(16) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit als nationale Referenzzentrale und Referenzlabor für Tuberkulose hat ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a (Laborbefunde) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Weiters sind die Ergebnisse der Resistenzprüfung und Typisierung elektronisch in das Register einzugeben.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12129989","since":"1947-08-22"} -->
+<!-- {"label":"§ 5","id":"NOR40098516","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
 
 **Erhebungen über das Auftreten einer Krankheit.**
-§ 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. d.)
+§ 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit und der Infektionsquelle erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen.
 (2) Unter welchen Voraussetzungen und von welchen Organen bei diesen Erhebungen die Öffnung von Leichen und die Untersuchung von Leichenteilen vorgenommen werden kann, wird durch Verordnung bestimmt.
 
 ## § 6
@@ -240,10 +266,10 @@ Ermittlung der Krankheit.
 § 28. Für die Ausführung von Untersuchungen und Arbeiten mit Krankheitserregern sowie für deren Aufbewahrung und den Verkehr mit denselben können besondere Anordnungen durch Verordnung erlassen werden.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40079915","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+<!-- {"label":"§ 28a","id":"NOR40098520","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
 
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
-§ 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 6, 7, 15, 17, 22 und 24 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen.
+§ 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 5, 6, 7, 15, 17, 22 und 24 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen.
 (2) Sofern nach der fachlichen Beurteilung der nach diesem Bundesgesetz zuständigen Behörden im Rahmen der nach Abs. 1 vorgesehenen Unterstützung für die Organe des öffentlichen Sicherheitsdienstes nach der Art der übertragbaren Krankheit und deren Übertragungsmöglichkeiten eine Gefährdung verbunden ist, der nur durch besondere Schutzmaßnahmen begegnet werden kann, so sind die nach diesem Bundesgesetz zuständigen Behörden verpflichtet, adäquate Schutzmaßnahmen zu treffen.
 
 ## § 29
@@ -382,16 +408,18 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 42. Die Geldstrafen sowie der Erlös für die in Verfall erklärten Gegenstände fließen jenen Gemeinden zu, in deren Gebiet die strafbare Handlung begangen oder der in Verfall erklärte Gegenstand betreten wurde, und sind für Zwecke der öffentlichen Sanitätspflege zu verwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40029466","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 43","id":"NOR40098522","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
 
-V. HAUPTSTÜCK.
-Allgemeine Bestimmungen.
+**V. HAUPTSTÜCK.**
+**Allgemeine Bestimmungen.**
 **Behördliche Kompetenzen.**
 § 43. (1) Die Bestimmungen des Gesetzes vom 30. April 1870, RGBl. Nr. 68, betreffend die Organisation des öffentlichen Sanitätsdienstes, bleiben durch die Vorschriften des gegenwärtigen Gesetzes unberührt.
 (2) Demnach obliegen in erster Linie die Einleitung und Durchführung der im § 5 Abs. 1 bezeichneten Erhebungen und der in den §§ 7 bis 14 und 18 bezeichneten Vorkehrungen zur Verhütung ansteckender Krankheiten und ihrer Weiterverbreitung sowie auch die örtliche Mitwirkung bei allen anderen im Sinne dieses Gesetzes zu treffenden Vorkehrungen den Gemeinden im übertragenen Wirkungskreise.
 (3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen.
 (4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den Gemeinden oder im Sinne des Abs. 3 von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der Bezirksverwaltungsbehörde.
 (5) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(6) Dem Landeshauptmann obliegt im Rahmen seines örtlichen Wirkungsbereichs die Koordinierung und Kontrolle der Maßnahmen der Bezirksverwaltungsbehörden gemäß Abs. 4. Besteht der Verdacht oder die Kenntnis über einen bundesländerübergreifenden Ausbruch einer Erkrankung gemäß § 1 Abs. 1 und 2, so haben die Landeshauptmänner der betroffenen Bundesländer zusammenzuarbeiten und ihre Tätigkeiten zu koordinieren.
+(7) Das Bundesministerium für Gesundheit, Familie und Jugend ist im Fall von Krankheitsausbrüchen vom Landeshauptmann unverzüglich zu verständigen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12130029","since":"1947-08-22"} -->
@@ -431,6 +459,11 @@ Allgemeine Bestimmungen.
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 - nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 - am 22. August 1947 wieder in Kraft getreten.
 (2) Die Änderungen im § 36 Abs. 2 und § 43 Abs. 4 sowie § 43 Abs. 5 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
 (3) Zum in Abs. 2 bestimmten In-Kraft-Tretens-Zeitpunkt anhängige Verfahren sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
+
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
+
+§ 50a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40079916","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
