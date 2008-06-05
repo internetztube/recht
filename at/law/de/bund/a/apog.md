@@ -31,42 +31,91 @@ Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) s
 (2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens oder in der Schweiz, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078394","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40098469","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-§ 3.
-Persönliche Eignung
+**§ 3.**
+**Persönliche Eignung**
 (1) Zur Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist erforderlich:
 - 1. die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft einer anderen Vertragspartei des EWR-Abkommens oder die Staatsbürgerschaft der Schweizerischen Eidgenossenschaft, sofern Abs. 4 nicht anderes bestimmt,
-- 2. die Vertretungsberechtigung, die durch das österreichische staatliche Apothekerdiplom im Sinne des § 3a oder ein anderes Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der im Anhang VII des EWR-Abkommens enthaltenen Richtlinie 85/433/EWG des Rates, geändert durch die Richtlinien 85/584/EWG, 90/658/EWG und 2001/19/EG, nachgewiesen wird,
-- 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 bezeichneten Art und Dauer,
+- 2. die allgemeine Berufsberechtigung als Apotheker gemäß § 3b oder eine gemäß § 3c anerkannte Berufsausbildung,
+- 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 zurückgelegten fachlichen Tätigkeit der in Abs. 2 bezeichneten Art und Dauer,
 - 4. die volle Geschäftsfähigkeit,
 - 5. die Verläßlichkeit mit Beziehung auf den Betrieb einer Apotheke,
 - 6. die gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
-- 7. ausgezeichnete Kenntnisse der deutschen Sprache.
+- 7. die für die Leitung einer Apotheke erforderlichen Kenntnisse der deutschen Sprache.
 (2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens oder in der Schweiz.
 (3) Der Berechnung der Dauer der fachlichen Tätigkeit im Sinne des Abs. 1 Z 3 ist eine im Volldienst tatsächlich zurückgelegte Dienstverwendung zu Grunde zu legen. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen.
 (4) Dem Antragsteller, der kein österreichisches Apothekerdiplom gemäß § 3a Abs. 2 erworben hat, ist die Berechtigung nur zu erteilen, wenn sie für eine Apotheke beantragt wird, die seit mindestens drei Jahren betrieben wird.
-(5) Als Nachweis gemäß Abs. 1 Z 2 gilt für Personen im Sinne des § 3a Abs. 3 auch der Nachweis der Ausbildung im Sinne des § 3a Abs. 3.
+(5) Als Nachweis gemäß Abs. 1 Z 2 gilt für Personen gemäß § 62b Abs. 1 das Zeugnis über die Ablegung der Prüfung für den Apothekerberuf.
 (6) Von der Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer länger als drei Jahre in keiner öffentlichen Apotheke oder Anstaltsapotheke tätig war und nicht seit wenigstens sechs Monaten eine solche Tätigkeit wieder ausübt.
 (7) Von der Erlangung der Berechtigung zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist ausgeschlossen, wer im Besitz einer konzessionierten Apotheke ist oder war, wenn nach Zurücklegung der Konzession nicht fünf Jahre vergangen sind. Dies gilt nicht, wenn ein Konzessionsinhaber, weil der Bedarf an seiner öffentlichen Apotheke nach behördlicher Feststellung nicht mehr gegeben ist, um die Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke oder um Bewilligung zur Verlegung der öffentlichen Apotheke an einen neuen Standort gemäß § 14 Abs. 2 ansucht.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40049838","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 3a","id":"NOR40098470","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-**Vertretungsberechtigung**
-§ 3a. (1) Magister der Pharmazie, welche eine Tätigkeit als vertretungsberechtigte Apotheker im Sinne der §§ 3 und 5 Abs. 1 in einer öffentlichen Apotheke oder Anstaltsapotheke antreten wollen, haben in einer öffentlichen Apotheke oder Anstaltsapotheke eine einjährige fachliche Ausbildung zu absolvieren und den Erfolg dieser Ausbildung durch die Prüfung für den Apothekerberuf zu erweisen.
-(2) Nach erfolgreichem Abschluss der Ausbildung gemäß Abs. 1 ist von der Österreichischen Apothekerkammer im Wege der Landesgeschäftsstelle, bei der die Prüfung für den Apothekerberuf abgelegt wurde, das staatliche Apothekerdiplom zu verleihen.
-(3) Personen, die an einer Universität der Republik Österreich den akademischen Grad eines Magisters der Pharmazie oder einen gleichwertigen im Ausland erworbenen und in Österreich nostrifizierten akademischen Grad erworben haben und die Prüfung für den Apothekerberuf im Sinne des § 3 a Abs. 1 vor Inkrafttreten des EWR-Abkommens für Österreich abgelegt haben, ist das staatliche Apothekerdiplom nur dann zu verleihen, wenn sie glaubhaft machen, daß sie beabsichtigen, den Apothekerberuf außerhalb Österreichs in einer Vertragspartei des EWR-Abkommens auszuüben.
+**Staatliches Apothekerdiplom**
+§ 3a. (1) Personen, die an einer österreichischen Universität den akademischen Grad eines Magisters der Pharmazie erworben haben oder deren ausländischer Studienabschluss von einer österreichischen Universität als dem inländischen Studienabschluss entsprechend nostrifiziert wurde und die die allgemeine Berechtigung zur Berufsausübung erlangen wollen, haben in einer öffentlichen Apotheke oder Anstaltsapotheke eine einjährige fachliche Ausbildung zu absolvieren und die Prüfung für den Apothekerberuf vor der Prüfungskommission der Österreichischen Apothekerkammer erfolgreich abzulegen.
+(2) Nach Abschluss der Ausbildung gemäß Abs. 1 hat die Österreichische Apothekerkammer im Wege der Landesgeschäftsstelle, bei der die Prüfung für den Apothekerberuf abgelegt wurde, das Staatliche Apothekerdiplom zu verleihen.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40049839","since":"2003-01-01","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 3b","id":"NOR40098471","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-§ 3b. Über Anträge auf Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise, die andere Vertragsparteien des EWR-Abkommens oder die Schweizerische Eidgenossenschaft zur Ausübung des Apothekerberufes ausstellen, entscheidet die Österreichische Apothekerkammer. Der Bescheid ist spätestens drei Monate ab dem Zeitpunkt, zu dem der Antragsteller den Antrag und die Unterlagen vollständig vorgelegt hat, zu erlassen.
+**Allgemeine Berufsberechtigung**
+§ 3b. (1) Für die Ausübung des Berufes des Apothekers in Österreich ist eine allgemeine Berufsberechtigung erforderlich. Die allgemeine Berufsberechtigung ist gegeben, wenn
+- 1. das Staatliche Apothekerdiplom gemäß § 3a oder ein Ausbildungsnachweis nach § 3c,
+- 2. die Zuverlässigkeit und
+- 3. die für die Ausübung des Apothekerberufes erforderlichen Kenntnisse der deutschen Sprache
+vorliegen.
+(2) Nicht zuverlässig im Sinne des Abs. 1 Z 2 ist, wer insbesondere
+- 1. wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist, und nach der Eigenart der begangenen strafbaren Handlung oder nach der Persönlichkeit des Verurteilten hinsichtlich der möglichen Begehung einer gleichen oder ähnlichen strafbaren Handlung für die Ausübung des Apothekerberufes ungeeignet erscheint, oder
+- 2. auf Grund eines behördlichen oder berufsgerichtlichen Verbotes den Apothekerberuf nicht ausüben darf.
+(3) Das Vorliegen der Voraussetzungen des Abs. 1 ist der Österreichischen Apothekerkammer vor Aufnahme der Berufstätigkeit unter Vorlage der erforderlichen Unterlagen nachzuweisen.
+(4) Liegen die Voraussetzungen für die Erteilung der allgemeinen Berufsberechtigung gemäß Abs. 1 vor, hat die Österreichische Apothekerkammer mit Bescheid ohne Aufschub innerhalb einer Frist von drei Monaten ab dem Zeitpunkt, zu dem der Antrag samt den erforderlichen Unterlagen vollständig eingereicht worden ist, die allgemeine Berufsberechtigung zur Berufsausübung zu erteilen. Liegen diese Voraussetzungen nicht vor, ist die allgemeine Berufsberechtigung zur Berufsausübung innerhalb einer Frist von drei Monaten zu untersagen.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"NOR40049842","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 3c","id":"NOR40098472","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-§ 3c. (1) Die Berufsbezeichnung “Apothekerin” oder “Apotheker” darf nur von Apothekern (§ 3a) geführt werden.
+**Anerkennung von Ausbildungsnachweisen**
+§ 3c. (1) Über Anträge auf Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (Ausbildungsnachweise), die andere Vertragsparteien des EWR-Abkommens oder die Schweizerische Eidgenossenschaft zur Ausübung des Apothekerberufes ausstellen, hat die Österreichische Apothekerkammer nach Maßgabe der nachstehenden Bestimmungen zu entscheiden.
+(2) Die Österreichische Apothekerkammer hat die in Anhang V Nummer
+5.6.2. der Richtlinie 2005/36/EG angeführten Ausbildungsnachweise, die die Mindestanforderungen für die Ausbildung nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, wenn die Ausbildungsnachweise von den zuständigen Stellen der Mitgliedstaaten ausgestellt und erforderlichenfalls mit den Bescheinigungen versehen sind, die in Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG angeführt sind.
+(3) Die Österreichische Apothekerkammer hat Ausbildungsnachweise, die die Mindestanforderungen für die Ausbildung nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, wenn die Ausbildungsnachweise zwar nicht den im Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG verwendeten Bezeichnungen entsprechen, ihnen jedoch eine von den zuständigen Behörden oder Stellen ausgestellte Bescheinigung beigefügt ist, nach der, oder sonst feststeht, dass diese Ausbildungsnachweise den Abschluss einer Ausbildung nach Art. 44 der Richtlinie 2005/36/EG bestätigen und daher den im Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG angeführten Ausbildungsnachweisen gleichgestellt sind.
+(4) Die Österreichische Apothekerkammer hat Ausbildungsnachweise, die nicht alle Anforderungen nach Art. 44 der Richtlinie 2005/36/EG erfüllen, anzuerkennen, sofern
+- 1. diese Nachweise den Abschluss einer Ausbildung belegen, die vor den im Anhang V Nummer 5.6.2. der Richtlinie 2005/36/EG aufgeführten Stichtagen begonnen wurde, oder die Nachweise im jeweiligen Mitgliedstaat die gleiche Rechtsgültigkeit haben, wie die von ihm verliehenen Ausbildungsnachweise und
+- 2. diesen eine Bescheinigung beigefügt ist, die besagt, dass der Inhaber während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang ununterbrochen tatsächlich und rechtmäßig im Volldienst als Apotheker tätig gewesen ist. Im Teildienst zurückgelegte Zeiten sind dabei mit ihrem verhältnismäßigen Anteil zu berücksichtigen.
+(5) Erfüllt der Antragsteller die Anforderungen der Berufspraxis nach Abs. 4 Z 2 nicht voll, kann die Österreichische Apothekerkammer den Ausbildungsnachweis eines Antragstellers auf Grund dessen bisheriger Tätigkeit anerkennen. Sie hat dabei insbesondere die Dauer und die Art der vorgenommenen Tätigkeit in einer Apotheke sowie allfällige Unterbrechungen dieser Tätigkeit zu berücksichtigen und sicherzustellen, dass die nachgewiesene Tätigkeit in Art und Umfang der Tätigkeit im Volldienst nach Abs. 3 weitestgehend entspricht.
+(6) Von einem Drittstaat den Staatsangehörigen von Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise werden Ausbildungsnachweisen im Sinne des Abs. 1 gleichgestellt, sofern der Inhaber des Ausbildungsnachweises drei Jahre Berufserfahrung im Volldienst als Apotheker in dem Mitgliedstaat nachweisen kann, der die Drittstaatsausbildung erstmals anerkannt hat und dieser Mitgliedstaat ein dem Volldienst entsprechendes Ausmaß dieser Berufserfahrung bescheinigt.
+(7) Bei Anträgen gemäß Abs. 5 kann vorgeschrieben werden, als Ausgleichsmaßnahme entweder eine einjährige praktische Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke gemäß § 3a oder die Ablegung der Prüfung für den Apothekerberuf gemäß § 3a zu wählen. Die Dauer und die Art der vorgenommenen Tätigkeit des Antragstellers sind bei der Vorschreibung einer Ausgleichsmaßnahme ebenso zu berücksichtigen wie der Umfang eigenverantwortlich vorgenommener Apothekertätigkeiten und der Zeitraum des Zurückliegens der letzten Tätigkeit als Apotheker. Die Vorschreibung einer Ausgleichsmaßnahme hat zu entfallen, wenn der Anerkennungswerber die erforderlichen Mindestqualifikationen oder erfolgten Ausgleichmaßnahmen aufgrund einer angenommenen gemeinsamen Plattform entsprechend Art. 15 in Verbindung mit Art. 58 der Richtlinie 2005/36/EG nachweisen kann.
+(8) Die Österreichische Apothekerkammer hat das Einlangen eines Antrages gemäß Abs. 1 innerhalb eines Monats zu bestätigen und dabei erforderlichenfalls Verbesserungsaufträge zu erteilen.
+(9) Die Österreichische Apothekerkammer hat über die Anerkennung von Ausbildungsnachweisen gemäß Abs. 2 bis 6 innerhalb von drei Monaten ab dem Zeitpunkt der Vorlage des Antrages und sämtlicher Unterlagen zu entscheiden.
+(10) Soweit die Voraussetzungen für die Anerkennung von Ausbildungsnachweisen nach Abs. 2 bis 9 vorliegen und der Antragsteller im Antrag auf Anerkennung seiner Ausbildungsnachweise auch die Erteilung der allgemeinen Berufsberechtigung beantragt, ist ihm diese bei Vorliegen der weiteren Voraussetzungen nach § 3b gleichzeitig mit der Anerkennung zu erteilen.
+(11) Drittstaatsangehörige, die
+- 1. über einen Aufenthaltstitel „Daueraufenthalt – EG“ gemäß § 45, „Daueraufenthalt – Familienangehöriger“ gemäß § 48 oder „Daueraufenthalt – EG“ eines anderen Mitgliedsstaates gemäß § 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. Inhaber einer Daueraufenthaltskarte gemäß § 54 NAG sind,
+sind Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(12) Die Österreichische Apothekerkammer hat auf deren Ersuchen der zuständigen Behörde eines anfragenden Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft im Zuge eines Diplomanerkennungsverfahrens die für eine Diplomanerkennung erforderlichen Daten des Anerkennungswerbers (Ausbildungs- und Eignungsnachweise) zu übermitteln.
+
+## § 3d
+<!-- {"label":"§ 3d","id":"NOR40098473","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+
+**Aberkennung und Erlöschen der allgemeinen Berufsberechtigung**
+§ 3d. (1) Die allgemeine Berufsberechtigung eines Apothekers ist von der Österreichischen Apothekerkammer mit Bescheid abzuerkennen, wenn sich herausstellt, dass das Vorliegen der Zuverlässigkeit oder einer wesentlichen Voraussetzung zur Anerkennung eines Ausbildungsnachweises bei Beurteilung der allgemeinen Berufsberechtigung zu Unrecht als erfüllt beurteilt worden ist.
+(2) Die allgemeine Berufsberechtigung eines Apothekers erlischt, wenn in einem Disziplinarerkenntnis ein Verbot der Berufsausübung gemäß § 41 Abs. 1 Z 6 Apothekerkammergesetz 2001 ausgesprochen wird.
+(3) Im Falle der Aberkennung der allgemeinen Berufsberechtigung gemäß Abs. 1 kann ein Antrag auf neuerliche Erteilung frühestens nach Ablauf von sechs Monaten nach Rechtskraft des Bescheides gemäß Abs. 1 gestellt werden.
+(4) Im Falle des Erlöschens der allgemeinen Berufsberechtigung nach Abs. 2 kann ein Antrag auf neuerliche Erteilung frühestens drei Monate vor Ablauf der Frist gestellt werden, für die dem Antragsteller die Berufsausübung untersagt worden ist.
+
+## § 3e
+<!-- {"label":"§ 3e","id":"NOR40098474","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+
+**Apothekerausweis**
+§ 3e. (1) Apotheker, die die allgemeine Berufsberechtigung erlangt haben und die in einer österreichischen Apotheke tätig sind, haben bei der Österreichischen Apothekerkammer die Ausstellung eines Berufsausweises (Apothekerausweis) zu beantragen.
+(2) Näheres über die Form und die Funktionalitäten des Apothekerausweises, insbesondere über die Ermöglichung einer qualifizierten elektronischen Signatur, die Ausstellung und die Ausgabe des Apothekerausweises, die Obliegenheiten der Apothekerausweisinhaber und der ausstellenden Behörde sowie die kostendeckende Gebührengestaltung bestimmen Richtlinien, die von der Delegiertenversammlung der Österreichischen Apothekerkammer zu erlassen sind.
+
+## § 3f
+<!-- {"label":"§ 3f","id":"NOR40098475","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+
+**Berufsbezeichnung**
+§ 3f. (1) Die Berufsbezeichnung „Apothekerin“ oder „Apotheker“ darf nur von Apothekern (§§ 3a und 3b) geführt werden.
 (2) Jede Bezeichnung oder Titelführung, die geeignet ist, die Berechtigung zur Ausübung des Apothekerberufes, die Zugehörigkeit zu dieser Berufsgruppe oder das Vorliegen einer Apotheke im Sinne dieses Bundesgesetzes vorzutäuschen, ist verboten.
 
 ## § 4
@@ -77,12 +126,10 @@ Persönliche Eignung
 (2) Der Pächter oder Leiter (§§ 17a und 17b) einer öffentlichen Apotheke muß denselben Bedingungen entsprechen, welche für die Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke vorgesehen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12128912","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 5","id":"NOR40098476","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
-**Ausbildung, Prüfung und Verwendung von pharmazeutischen Fachkräften und Apothekenhilfskräften**
-§ 5. (1) Der Bundesminister für Gesundheit und Umweltschutz hat die Ausbildung, die Prüfung für den Apothekerberuf (§ 3a) und die Verwendung von pharmazeutischen Fachkräften in Apotheken nach Anhören der Österreichischen Apothekerkammer durch Verordnung zu regeln. Hiebei ist insbesondere festzulegen, daß zur Anfertigung von Arzneimitteln nach ärztlicher Verordnung, zur Prüfung von Arzneimitteln sowie zur Abgabe von Apotheken vorbehaltenen Arzneimitteln an Verbraucher im Kleinverkauf (§ 59 des Arzneimittelgesetzes, BGBl. Nr. 185/1983) nur pharmazeutische Fachkräfte verwendet werden dürfen und welche sonstige Tätigkeiten ihnen ausschließlich vorbehalten sind.
-(2) Außer den pharmazeutischen Fachkräften dürfen in öffentlichen Apotheken auch Apothekenhilfskräfte verwendet werden. Der Bundesminister für Gesundheit und Umweltschutz hat Art und Umfang der Verwendung solcher Apothekenhilfskräfte sowie deren Ausbildung und Prüfung nach Anhören der Österreichischen Apothekerkammer durch Verordnung festzulegen. Hiebei sind insbesondere die für die Verwendung dieser Hilfskräfte erforderlichen Fähigkeiten festzulegen und die Art ihres Nachweises zu regeln.
-(3) Apothekenhilfskräfte, welche den Nachweis ihrer fachlichen Befähigung im Sinne des Abs. 2 erbracht haben, sind berechtigt, die Berufsbezeichnung “Geprüfte Apothekenhelferin” bzw. “Geprüfter Apothekenhelfer” zu führen.
+**Ausbildung, Prüfung und Tätigkeitsbereiche der Apotheker**
+§ 5. Der Bundesminister für Gesundheit, Familie und Jugend hat die Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf (§ 3a Abs. 1), die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sowie nähere Bestimmungen über die für den Erhalt der Berechtigung zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) nach Anhören der Österreichischen Apothekerkammer durch Verordnung zu regeln. Den Apothekern als pharmazeutischen Fachkräften vorbehaltene Tätigkeiten in Apotheken sind insbesondere die Entwicklung, Herstellung und Prüfung von Arzneimitteln, die Abgabe von den Apotheken vorbehaltenen Arzneimitteln, die Beratungs- und Informationstätigkeit über Arzneimittel sowie die Überprüfung von Arzneimittelvorräten in Krankenanstalten.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12128913","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -104,14 +151,14 @@ Hiezu gehört insbesondere die Erlassung von Vorschriften darüber, welche Artik
 Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe für den Bedarf der öffentlichen Armenversorgung, für den Bedarf von Kranken- und Humanitätsanstalten und Krankenkassen sowie für Personen, deren Armut durch ein behördliches Zeugnis bestätigt ist, Bedacht zu nehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076131","since":"2008-01-01","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40098477","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
 **Betriebszeiten und Bereitschaftsdienst**
 § 8. (1) Die Zeiten, während derer die öffentlichen Apotheken für den Kundenverkehr an Werktagen offen zu halten haben (Betriebszeiten), sind von der Bezirksverwaltungsbehörde unter Bedachtnahme auf die örtlichen Verhältnisse so festzusetzen, daß die wöchentliche Betriebszeit 48 Stunden nicht überschreitet und eine tägliche Mittagssperre von ungefähr zwei Stunden eingehalten wird. Befinden sich in einem Ort mehrere öffentliche Apotheken, so sind für sie gleiche Betriebszeiten festzulegen.
 (2) Für die Sperrzeiten ist von der Bezirksverwaltungsbehörde in Orten mit mehreren öffentlichen Apotheken ein Bereitschaftsdienst festzusetzen, wobei die Zahl und Auswahl der Apotheken, die gleichzeitig Bereitschaftsdienst zu versehen haben, dem Bedarf der Bevölkerung anzupassen ist. Die Bereitschaftsdienst haltenden Apotheken haben außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten ständig dienstbereit zu sein; ein Offenhalten während dieser Zeiten kann von der Bezirksverwaltungsbehörde bewilligt werden, wenn hiefür ein Bedarf gegeben ist.
-(3) In Orten mit nur einer öffentlichen Apotheke muß der Apothekenleiter oder ein anderer vertretungsberechtigter Apotheker auch außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten zur Abgabe von Arzneimitteln in dringenden Fällen rasch erreichbar sein.
+(3) In Orten mit nur einer öffentlichen Apotheke muß der Apothekenleiter oder ein anderer allgemein berufsberechtigter Apotheker auch außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten zur Abgabe von Arzneimitteln in dringenden Fällen rasch erreichbar sein.
 (4) An Sonntagen und gesetzlichen Feiertagen sowie an jenen Tagen, die im betreffenden Bundesland wie Feiertage behandelt werden, haben in Orten mit mehreren öffentlichen Apotheken jene Apotheken bis 12 Uhr für den Kundenverkehr offenzuhalten, die in der folgenden Nacht Bereitschaftsdienst versehen. Die Bezirksverwaltungsbehörde kann anstelle des Offenhaltens einen Bereitschaftsdienst bewilligen, wenn dies die Bedarfslage gestattet. Nach 12 Uhr müssen diese Apotheken für dringende Fälle dienstbereit sein, doch kann die Bezirksverwaltungsbehörde auch ein Offenhalten bis längstens 18 Uhr bewilligen, wenn hiefür ein Bedarf gegeben ist. In Orten mit nur einer öffentlichen Apotheke kann die Bezirksverwaltungsbehörde unter Bedachtnahme auf die nach Abs. 1 zulässige wöchentliche Betriebszeit das Offenhalten der Apotheke an Sonntagen und gesetzlichen Feiertagen sowie an jenen Tagen, die im betreffenden Bundesland wie Feiertage behandelt werden bis längstens 12 Uhr bewilligen, wenn dies die örtlichen Verkehrsgepflogenheiten erfordern.
-(5) Die Bezirksverwaltungsbehörde kann hinsichtlich des Bereitschaftsdienstes öffentlicher Apotheken über die Bestimmungen der Abs. 2 bis 4 hinausgehend einen Dienstturnus von Orten mit nur einer öffentlichen Apotheke untereinander oder mit Orten mit mehreren öffentlichen Apotheken zusammen festsetzen, wenn dies für die Arzneimittelversorgung der Bevölkerung zumutbar ist. In solchen Fällen muß der Apothekenleiter oder ein anderer vertretungsberechtigter Apotheker während des Bereitschaftsdienstes zur Abgabe von Arzneimitteln anwesend sein.
+(5) Die Bezirksverwaltungsbehörde kann hinsichtlich des Bereitschaftsdienstes öffentlicher Apotheken über die Bestimmungen der Abs. 2 bis 4 hinausgehend einen Dienstturnus von Orten mit nur einer öffentlichen Apotheke untereinander oder mit Orten mit mehreren öffentlichen Apotheken zusammen festsetzen, wenn dies für die Arzneimittelversorgung der Bevölkerung zumutbar ist. In solchen Fällen muß der Apothekenleiter oder ein anderer allgemein berufsberechtigter Apotheker während des Bereitschaftsdienstes zur Abgabe von Arzneimitteln anwesend sein.
 (5a) Wenn es für die Arzneimittelversorgung der Bevölkerung zumutbar ist, kann die Behörde auf Antrag Apotheken gemäß Abs. 2 und Abs. 5 für Zeiten des Wechseldienstes mit einer anderen Apotheke die Dienstleistung in Form der Ruferreichbarkeit (Abs. 3 erster Halbsatz) bewilligen.
 (6) Während der Dauer eines gesteigerten Bedarfes an Arzneimitteln hat die Bezirksverwaltungsbehörde abweichende Regelungen über die Sperrzeit, den Bereitschaftsdienst und die Sonn- und Feiertagsruhe in öffentlichen Apotheken zu treffen.
 (7) Vor Erlassung von Verordnungen nach den Abs. 1 bis 5 ist die Landesgeschäftsstelle der Österreichischen Apothekerkammer und die zuständige Arbeiterkammer zu hören. Auf Grund des Abs. 6 erlassene Verordnungen sind ohne Verzug dem Landeshauptmann, der Österreichischen Apothekerkammer und der zuständigen Arbeiterkammer mitzuteilen.
@@ -315,13 +362,13 @@ Der Partei obliegt es, die zur Anerkennung der Realeigenschaft einer Apotheke er
 § 23. Der § 22 Abs. 4 und 5 gilt auch für Apotheken, deren Betriebsrecht auf § 61 beruht.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12128936","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 24","id":"NOR40098478","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
 **Vierter Titel**
 **Filialapotheken**
 § 24. (1) Dem Inhaber einer öffentlichen Apotheke ist die Bewilligung zum Betrieb einer Filialapotheke für eine Ortschaft, in der sich keine öffentliche Apotheke oder ärztliche Hausapotheke befindet, zu erteilen, wenn diese Ortschaft nicht mehr als vier Straßenkilometer von der Betriebsstätte der öffentlichen Apotheke entfernt ist und der Bedarf nach einer Verabreichungsstelle von Arzneimitteln besteht.
 (2) Die Filialapotheke darf nur im Zusammenhang mit der öffentlichen Apotheke, für die sie bewilligt wurde, betrieben werden.
-(3) Der Betrieb einer Filialapotheke unterliegt der Aufsicht des verantwortlichen Leiters der öffentlichen Apotheke, für welche die Filialapotheke bewilligt wurde. Die Arzneimittelabgabe darf nur durch diesen verantwortlichen Leiter oder sonstige vertretungsberechtigte pharmazeutische Fachkräfte (§ 5 Abs. 1) erfolgen.
+(3) Der Betrieb einer Filialapotheke unterliegt der Aufsicht des verantwortlichen Leiters der öffentlichen Apotheke, für welche die Filialapotheke bewilligt wurde. Die Arzneimittelabgabe darf nur durch diesen verantwortlichen Leiter oder sonstige allgemein berufsberechtigte pharmazeutische Fachkräfte (§ 5 Abs. 1) erfolgen.
 (4) Die Betriebszeiten einer Filialapotheke sind unter Berücksichtigung des Bedarfes nach Anhören der Österreichischen Apothekerkammer von der Bezirksverwaltungsbehörde so festzusetzen, daß zumindest ein zeitweises Offenhalten an Werktagen gegeben ist. Eine Dienstbereitschaft außerhalb der jeweils festgesetzten Offenhaltezeiten entfällt.
 (5) Filialapotheken haben als räumliche Erfordernisse mindestens eine Offizin, einen Waschraum und eine entsprechende sanitäre Einrichtung aufzuweisen. Nähere Vorschriften über die Anlage und Einrichtung dieser Räumlichkeiten hat der Bundesminister für Gesundheit und Umweltschutz durch Verordnung zu erlassen.
 (6) Dem Inhaber einer öffentlichen Apotheke darf nur der Betrieb einer Filialapotheke bewilligt werden.
@@ -470,12 +517,20 @@ Die Handhabung der Vorschriften dieses Gesetzes obliegt, insoweit das Gesetz nic
 Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne nähere Bezeichnung erwähnt wird, ist darunter die Bezirksverwaltungsbehörde zu verstehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40049854","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40098479","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
 § 45.
 Berufung
-Auf Berufungen gegen Entscheidungen und Verfügungen der Bezirksverwaltungsbehörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den Bezirksverwaltungsbehörden geltenden allgemeinen Vorschriften Anwendung.
-(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden. Gegen Bescheide des Landeshauptmannes und Bescheide der Österreichischen Apothekerkammer kann Berufung an den Bundesminister für soziale Sicherheit und Generationen erhoben werden.
+(1) Auf Berufungen gegen Entscheidungen und Verfügungen der Bezirksverwaltungsbehörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den Bezirksverwaltungsbehörden geltenden allgemeinen Vorschriften Anwendung.
+(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(3) Gegen Bescheide der Österreichischen Apothekerkammer gemäß §§ 3b, 3c und 3d kann Berufung beim unabhängigen Verwaltungssenat des Landes erhoben werden, in dessen Bereich der Antragsteller seinen Hauptwohnsitz hat. Sofern der Antragsteller über keinen inländischen Hauptwohnsitz verfügt, kann Berufung beim Unabhängigen Verwaltungssenat des Landes erhoben werden, in dessen Bereich der zuletzt in Österreich innegehabte Hauptwohnsitz oder gewöhnliche Aufenthalt gelegen ist. Sofern ein solcher nicht bestanden hat, kann Berufung beim Unabhängigen Verwaltungssenat des Landes erhoben werden, in dessen Bereich der Beruf des Apothekers ausgeübt werden soll.
+(4) Gegen Bescheide des Landeshauptmannes und gegen sonstige Bescheide der Österreichischen Apothekerkammer kann Berufung an den Bundesminister für Gesundheit, Familie und Jugend erhoben werden.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40098480","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+
+**Befreiung von Gebühren**
+§ 45a. Die auf Grund dieses Bundesgesetzes ergehenden Bescheide, Schriftsätze und veranlassten Amtshandlungen sind von den Gebühren und den Verwaltungsabgaben des Bundes befreit, soweit sie in die Zuständigkeit der Österreichischen Apothekerkammer fallen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40029568","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
@@ -541,10 +596,10 @@ Entscheidung über den Konzessionsantrag
 § 53. Für das Verfahren bei Anträgen auf Bewilligung zum Betrieb einer Filiale einer öffentlichen Apotheke sowie zur Haltung einer ärztlichen Hausapotheke im Sinne des § 29 und zum Betrieb einer Anstaltsapotheke sind die §§ 47 bis 51 sinngemäß anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40029575","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 54","id":"NOR40098481","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
 **Zuständigkeit der Behörden bei Verlegung**
-§ 54. Zuständig für die Genehmigung der Verlegung einer öffentlichen Apotheke gemäß § 14 Abs. 2, einer Filialapotheke oder einer Anstaltsapotheke ist die Bezirksverwaltungsbehörde. Vor der Entscheidung sind die Österreichische Apothekerkammer und die örtlich zuständige Ärztekammer zu hören.
+§ 54. Über Anträge auf Genehmigung der Verlegung einer öffentlichen Apotheke gemäß § 14 Abs. 2 an einen anderen Standort entscheidet die Bezirksverwaltungsbehörde. Vor der Entscheidung sind die Österreichische Apothekerkammer und die örtlich zuständige Ärztekammer zu hören.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40029576","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
@@ -610,13 +665,20 @@ Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apot
 § 62. Wurde eine Konzession für eine öffentliche Apotheke nach dem 1. April 1998 und vor dem Inkrafttreten dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 erteilt, so ist die Bewilligung zur Haltung einer ärztlichen Hausapotheke, die im Umkreis von vier Straßenkilometern um diese öffentliche Apotheke besteht, mit Ablauf von zwei Jahren nach dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 zurückzunehmen. Erfolgt die Inbetriebnahme der öffentlichen Apotheke aber nach diesem Zeitpunkt, so ist die Bewilligung zur Haltung der ärztlichen Hausapotheke mit Inbetriebnahme dieser öffentlichen Apotheke zurückzunehmen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40076142","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 62a","id":"NOR40098482","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
 
 § 62a. (1) Wurde eine Konzession für eine öffentliche Apotheke nach dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 für eine Betriebsstätte erteilt, in deren Gemeinde zum Zeitpunkt der Antragstellung gemäß § 9 zwei Vertragsstellen nach § 342 Abs. 1, die von Ärzten für Allgemeinmedizin besetzt sind, vorhanden waren, so ist abweichend von § 29 Abs. 3 und 4 die Bewilligung zur Haltung einer ärztlichen Hausapotheke dann zurückzunehmen, wenn der Inhaber der Bewilligung zur Haltung der ärztlichen Hausapotheke das 65. Lebensjahr vollendet hat, sofern die Bewilligung zur Haltung der ärztlichen Hausapotheke zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bereits rechtskräftig erteilt war. Die Frist für die Zurücknahme und die Einstellung des Betriebes der ärztlichen Hausapotheke darf dabei insgesamt jedoch zehn Jahre ab Rechtskraft der Konzession nicht übersteigen.
 (2) Wurde eine Konzession für eine öffentliche Apotheke vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 oder gemäß Abs. 3 oder 4 rechtskräftig erteilt, so gilt hinsichtlich der Rücknahme der Bewilligung zur Haltung einer ärztlichen Hausapotheke die Rechtslage vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 weiter.
 (3) Auf im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 anhängige Verfahren ist bis zum Ablauf des 31. Oktober 2006 die Rechtslage vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 weiterhin anzuwenden.
 (4) Auf im Zeitpunkt der Kundmachung BGBl. I Nr. 1/2006 anhängige Konzessionsverfahren, die bis zum Ablauf des 31. Oktober 2006 nicht rechtskräftig abgeschlossen sind, ist § 10 Abs. 2 Z 1 in der Form anzuwenden, dass ein Bedarf dann nicht besteht, wenn sich in der Gemeinde der in Aussicht genommenen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke eine ärztliche Hausapotheke befindet und in der Gemeinde oder im Umkreis von vier Straßenkilometern um die in Aussicht genommene Betriebsstätte zum Zeitpunkt der Antragstellung weniger als zwei Vertragsstellen nach § 342 Abs. 1, die von Ärzten für Allgemeinmedizin besetzt sind, bestehen.
 (5) § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 tritt mit 1. Jänner 2008 in Kraft.
+(6) Auf im Zeitpunkt des Inkrafttretens der Apothekengesetznovelle BGBl. I Nr. 75/2008 anhängige Verfahren ist die Rechtslage vor dem Inkrafttreten dieses Bundesgesetzes weiterhin anzuwenden.
+
+## § 62b
+<!-- {"label":"§ 62b","id":"NOR40098483","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+
+§ 62b. (1) Für Apotheker, die an einer österreichischen Universität den akademischen Grad eines Magisters der Pharmazie erworben haben oder deren ausländischer Studienabschluss von einer österreichischen Universität als dem inländischen Studienabschluss entsprechend nostrifiziert wurde, und die die Prüfung für den Apothekerberuf vor dem 1. Jänner 1994 abgelegt haben, ist die allgemeine Berufsberechtigung gegeben, sofern kein Tatbestand vorliegt, der nach § 3d zu einer Aberkennung oder dem Erlöschen der allgemeinen Berufsberechtigung führt.
+(2) Apotheker, die zum Zeitpunkt des Inkrafttretens des § 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2008 rechtmäßig als vertretungsberechtigter oder leitungsberechtigter Apotheker tätig sind, sind ohne zusätzliche Erteilung der allgemeinen Berufsberechtigung weiterhin berechtigt, als Apotheker tätig zu sein.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12128979","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -631,6 +693,19 @@ Die für den Bedarf der bewaffneten Macht hinsichtlich des Arzneiwesens erlassen
 
 § 67. (1) Soweit personenbezogene Bezeichnungen in diesem Bundesgesetz nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (2) Verweise in diesem Bundesgesetz auf andere Bundesgesetze beziehen sich auf deren jeweils geltende Fassung.
+
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR40098484","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+
+**Umsetzung von Gemeinschaftsrecht**
+§ 67a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. September 2005
+S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. Dezember 2006,
+S. 141;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/6 vom 30. April 2002, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89/30 vom 28. März 2006, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23. Jänner 2004, S. 44;
+- 4. die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30. April 2004, S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29. Juni 2004, S. 35;
+in österreichisches Recht umgesetzt.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12128981","since":"1907-01-10"} -->
