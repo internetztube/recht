@@ -53,7 +53,7 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40094287","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40098462","since":"2008-06-05","amended_by":"BGBl. I Nr. 74/2008"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -78,7 +78,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2013 neuerlich zugesagt oder vergeben werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
-(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, ab dem Jahr 2008 werden zusätzlich je 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
+(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, im Jahr 2008 20 Millionen Euro und ab dem Jahr 2009 jeweils zusätzlich 53 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
 (2e) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 2007 bis 2015 für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) Förderungen zusagen, deren Ausmaß insgesamt dem Barwert von höchstens 140 Millionen Euro entspricht.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
@@ -470,13 +470,12 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 (2) Die Kommission berät den Bundesminister für Umwelt, Jugend und Familie auch in Angelegenheiten der Erstellung der Prioritätenklassifizierung sowie der Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40087632","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 35","id":"NOR40098463","since":"2008-06-05","amended_by":"BGBl. I Nr. 74/2008"} -->
 
 **5. Abschnitt**
 **Österreichisches JI/CDM-Programm**
 **Ziel**
-§ 35. Ziel dieses Programms ist es, mit der Anwendung der im Protokoll von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen vorgesehenen flexiblen Mechanismen, insbesondere der projektbezogenen Mechanismen „Gemeinsame Umsetzung –
-Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung – Clean Development Mechanism“ (JI- und CDMProgramm) im Rahmen der nationalen Ziele des Klimaschutzes und im Einklang mit den Zielen der Nachhaltigkeit einen Beitrag in Höhe von insgesamt 45 Millionen Emissionsreduktionseinheiten zur Erreichung des österreichischen Reduktionsziels von 13 % der Emissionen von Treibhausgasen gemäß Anhang II der Entscheidung über die Genehmigung des Protokolls von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen im Namen der Europäischen Gemeinschaft sowie die gemeinsame Erfüllung der daraus erwachsenden Verpflichtungen (2002/358/EG), ABl. Nr. L 130 vom 15.05.2001 S 1, zu leisten. Hievon ausgenommen sind solche Transaktionen gemäß Art. 17 des Protokolls von Kyoto, welche nicht projektunterstützt sind. Soweit Projekte in Entwicklungsländern durchgeführt werden, sind die Ziele und Prinzipien der österreichischen Entwicklungspolitik gemäß § 1 des Bundesgesetzes über die Entwicklungszusammenarbeit, BGBl. I Nr. 49/2002, zu berücksichtigen.
+§ 35. Ziel dieses Programms ist es, mit der Anwendung der im Protokoll von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen vorgesehenen flexiblen Mechanismen, insbesondere der projektbezogenen Mechanismen „Gemeinsame Umsetzung – Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung – Clean Development Mechanism“ (JI- und CDMProgramm) im Rahmen der nationalen Ziele des Klimaschutzes und im Einklang mit den Zielen der Nachhaltigkeit einen Beitrag in Höhe von insgesamt 45 Millionen Emissionsreduktionseinheiten zur Erreichung des österreichischen Reduktionsziels von 13 % der Emissionen von Treibhausgasen gemäß Anhang II der Entscheidung über die Genehmigung des Protokolls von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen im Namen der Europäischen Gemeinschaft sowie die gemeinsame Erfüllung der daraus erwachsenden Verpflichtungen (2002/358/EG), ABl. Nr. L 130 vom 15.05.2001 S 1, zu leisten. Hievon ausgenommen sind solche Transaktionen gemäß Art. 17 des Protokolls von Kyoto, welche nicht projektunterstützt sind. Soweit Projekte in Entwicklungsländern durchgeführt werden, sind die Ziele und Prinzipien der österreichischen Entwicklungspolitik gemäß § 1 des Bundesgesetzes über die Entwicklungszusammenarbeit, BGBl. I Nr. 49/2002 in der jeweils geltenden Fassung, zu berücksichtigen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40043867","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -537,7 +536,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 (3) Soweit der Anbieter für das Projekt gleichzeitig ein Ansuchen auf eine staatliche Garantie bei der Austria Wirtschaftsservice GmbH oder im Wege der Oesterreichischen Kontrollbank AG stellt, können die Unterlagen auch bei diesen Stellen eingereicht werden. In diesen Fällen übermittelt die Einreichstelle die Anbote gemäß diesem Programm an die Abwicklungsstelle. Diese bezieht die Prüfergebnisse der Einreichstellen hinsichtlich jener Aspekte des Anbots, die im Rahmen der Bearbeitung des Garantieansuchens von der Einreichstelle geprüft werden, in die Bewertung des Anbots ein.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40058515","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 43","id":"NOR40098464","since":"2008-06-05","amended_by":"BGBl. I Nr. 74/2008"} -->
 
 **Richtlinien**
 § 43. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat Richtlinien zu erlassen über die Anerkennung von Projekten als JI oder CDM-Projekte und über den Ankauf von Emissionsreduktionseinheiten aus Projekten gemäß § 37 Abs. 1. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über
@@ -545,11 +544,11 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 - 2. Bedingungen für den Ankauf von Emissionsreduktionseinheiten aus Projekten;
 - 3. Unterstützungsmaßnahmen für die Projektvorbereitung;
 - 4. Verfahren
-  - a) Anbote (Art, Inhalt und Ausstattung der Unterlagen)
+  - a) Anbote (Art. Inhalt und Ausstattung der Unterlagen)
   - b) Berichtslegung (Kontrollrechte)
   - c) Konsequenzen bei Verletzung der Vertragsvereinbarungen;
 - 5. Gerichtsstand.
-(2) Bei der Erlassung der Richtlinien ist das Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Wirtschaft und Arbeit herzustellen.
+(2) Bei der Erlassung der Richtlinien ist das Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Wirtschaft und Arbeit herzustellen.
 (3) § 13 Abs. 6 ist sinngemäß anzuwenden.
 
 ## § 44
@@ -558,14 +557,14 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 § 44. Die Abwicklungsstelle hat in ihre Tätigkeit, insbesondere bei der Projektidentifikation und Projektauswahl, die relevanten Finanzierungs- und Garantieinstitutionen, die für die Abwicklung staatlicher Entwicklungszusammenarbeit zuständigen Stellen sowie andere Institutionen, die über Expertise im Bereich der projektbezogenen Mechanismen des Kyoto-Protokolls verfügen, einzubeziehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40043876","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 45","id":"NOR40098905","since":"2008-06-05","amended_by":"BGBl. I Nr. 74/2008"} -->
 
 **Kommission**
 § 45. Die gemäß § 7 Z 4 (österreichisches JI/CDM-Programm) eingerichtete Kommission besteht aus
 - 1. zwei Vertretern des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 - 2. je einem Vertreter
   - a) des Bundeskanzleramtes;
-  - b) des Bundesministeriums für auswärtige Angelegenheiten;
+  - b) des Bundesministeriums für europäische und internationale Angelegenheiten;
   - c) des Bundesministeriums für Wirtschaft und Arbeit;
   - d) des Bundesministeriums für Finanzen;
   - e) des Bundesministeriums für Verkehr, Innovation und Technologie;
@@ -600,7 +599,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 (2) Die Berichte gemäß Abs. 1 sind der Öffentlichkeit via Internet zugänglich zu machen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40094307","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+<!-- {"label":"§ 49","id":"NOR40098468","since":"2008-06-05","amended_by":"BGBl. I Nr. 74/2008"} -->
 
 **6. Abschnitt**
 **SCHLUSSBESTIMMUNGEN**
@@ -609,7 +608,7 @@ Joint Implementation“ und „Mechanismus für umweltverträgliche Entwicklung 
 - 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen
   - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2 und 4 und § 43;
   - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, Umweltförderung im Inland und Umweltförderung im Ausland und § 43;
-  - c) mit dem Bundesminister für auswärtige Angelegenheiten hinsichtlich der Richtlinien nach § 43;
+  - c) mit dem Bundesminister für europäische und internationale Angelegenheiten hinsichtlich der Richtlinien nach § 43;
 - 2. der Bundesminister für Finanzen hinsichtlich § 15;
 - 3. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Übrigen.
 
