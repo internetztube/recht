@@ -24,7 +24,7 @@ Geltungsbereich
 (4) Der 2., 6. und 7. Teil - ausgenommen die §§ 6 Abs. 2 bis 6, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3 und 135 - gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40064574","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40098849","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Begriffsbestimmungen
 § 2. Im Sinne dieses Bundesgesetzes gelten als
@@ -59,9 +59,17 @@ Begriffsbestimmungen
 - 29. "Gelegenheitsverkehr": eine dem öffentlichen Verkehr dienende, nicht fahrplanmäßige Beförderung von Fahrgästen;
 - 30. "Remork": das Schleppen, Schieben oder gekuppelte Mitführen von Fahrzeugen oder Schwimmkörpern, soweit diese nicht in der Verfügungsberechtigung des Remorkierenden stehen, mit Motorfahrzeugen;
 - 31. "Fährverkehr": eine dem öffentlichen Verkehr dienende, fahrplanmäßige Beförderung von Fahrgästen oder Gütern zwischen bestimmten Anlegestellen einander gegenüberliegender Ufer eines Gewässers;
-- 32. "Binnenschifffahrts-Informationsdienste (River Information Services – RIS)": Harmonisierte Informationsdienste zur Unterstützung des Verkehrs und des Transportmanagements in der Binnenschifffahrt, einschließlich der Verbindung zu anderen Verkehrsträgern; dazu gehören insbesondere Fahrwasserinformation sowie taktische bzw. strategische Verkehrsinformation (z.B. Nachrichten für die Binnenschifffahrt, elektronische Binnenschifffahrtskarte Inland ECDIS);
+- 32. (Anm.: aufgehoben durch BGBl. I Nr. 78/2008)
 - 33. "Waterbike (Personal Watercraft – Wassermotorrad)":
-Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantrieb ausgestattet ist und der dazu bestimmt ist, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien.
+Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantrieb ausgestattet ist und der dazu bestimmt ist, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien;
+- 34. „Binnenschifffahrtsinformationsdienste (River Information Services – RIS)“: die harmonisierten Informationsdienste zur Unterstützung des Verkehrs- und Transportmanagements in der Binnenschifffahrt einschließlich – sofern technisch durchführbar – der Schnittstellen mit anderen Verkehrsträgern; RIS betreffen nicht die internen kommerziellen Tätigkeiten zwischen beteiligten Unternehmen, sind jedoch offen für die Verknüpfung mit geschäftlichen Aktivitäten; RIS umfassen Dienste wie Fahrwasser- und Verkehrsinformationen, Verkehrsmanagement, Unterstützung der Unfallbekämpfung, Informationen für das Transportmanagement, Statistik und Zolldienste sowie Wasserstraßenabgaben und Hafengebühren;
+- 35. „Fahrwasserinformation“: geographische, hydrologische und administrative Angaben über die Wasserstraße (das Fahrwasser). Die Fahrwasserinformation ist eine unidirektionale Information: Land-Schiff oder Land-Büro (des Nutzers);
+- 36. „Taktische Verkehrsinformation“: die Information, die die unmittelbaren Navigationsentscheidungen in der tatsächlichen Verkehrssituation und der näheren geographischen Umgebung beeinflusst;
+- 37. „Strategische Verkehrsinformation“: die Information, die die mittel- und langfristigen Entscheidungen der RIS-Benutzer beeinflusst;
+- 38. „RIS-Anwendung“: die Bereitstellung von Binnenschifffahrtsinformationsdiensten über spezialisierte Systeme;
+- 39. „RIS-Zentrum“: der Ort, an dem die RIS-Dienste durch das Betriebspersonal verwaltet werden;
+- 40. „RIS-Benutzer“: alle Nutzergruppen wie Schiffsführer, RIS-Betriebspersonal, Betreiber von Schleusen, Wasserstraßenverwaltungen, Hafen- und Terminalbetreiber, Personal in den Unfallbekämpfungszentren der Rettungsdienste, Flottenmanager, Verlader und Frachtmakler;
+- 41. „Interoperabilität“: die Harmonisierung der Dienste, Dateninhalte, Datenaustauschformate und Frequenzen, die RIS-Benutzern europaweit Zugang zu den gleichen Diensten und Informationen gewährt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12158362","since":"1997-07-01"} -->
@@ -160,7 +168,7 @@ Schifferausweise
 § 11. Fahrzeuge müssen mit einer Kennzeichnung versehen sein, die ihre Identifizierung und die Feststellung ihres Tiefganges, der zulässigen Belastung sowie des Verfügungsberechtigten ermöglicht; Art, Form und Anbringung sind durch Verordnung festzulegen. Für Kleinfahrzeuge sind Erleichterungen zuzulassen, soweit dadurch der Zweck der Kennzeichnung nicht wesentlich beeinträchtigt wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40064576","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40098850","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Transport gefährlicher Güter
 § 12. (1) Der Transport gefährlicher Güter ist unter Bedachtnahme auf die Sicherheit der Schiffahrt und von Personen, die Reinhaltung der Gewässer und der Luft sowie auf von internationalen Organisationen geschaffenen Richtlinien durch Verordnung zu regeln. Durch diese Verordnung können insbesondere Bestimmungen erlassen werden über
@@ -175,12 +183,12 @@ Transport gefährlicher Güter
 - 9. die besonderen Pflichten der am Transport gefährlicher Güter Beteiligten, insbesondere des Verfügungsberechtigten, des Absenders, des Schiffsführers, der weiteren Besatzungsmitglieder und sonstiger Personen an Bord;
 - 10. die Verpflichtung zur Meldung sicherheitsrelevanter Daten an die Behörde, insbesondere hinsichtlich der Identifizierung des Fahrzeuges sowie der beförderten gefährlichen Güter, der Personen an Bord sowie der Fahrtstrecke.
 (2) Zur Überwachung der Einhaltung der Bestimmungen des Abs. 1 ist die Behörde berechtigt, Proben der beförderten gefährlichen Güter zu entnehmen; die am Transport Beteiligten haben den Organen der Behörde die Probenentnahme zu ermöglichen.
-(3) Sofern es im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist, kann die Behörde zur Überwachung der Einhaltung der Bestimmungen des Abs. 1 hiefür geeignete Einrichtungen der Bundesprüfanstalt für Kraftfahrzeuge heranziehen; in diesem Fall gelten Organe der Bundesprüfanstalt für Kraftfahrzeuge als Organe der Behörde gemäß Abs. 2.
+(3) Sofern es im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist, kann die Behörde zur Überwachung der Einhaltung der Bestimmungen des Abs. 1 hiefür geeignete Einrichtungen der Bundesanstalt für Verkehr heranziehen; in diesem Fall gelten Organe der Bundesanstalt für Verkehr als Organe der Behörde gemäß Abs. 2.
 (4) In der Verordnung gemäß Abs. 1 kann die Begleitung eines Transportes gefährlicher Güter durch Organe gemäß § 38 Abs. 2, erforderlichenfalls mit deren Fahrzeugen, vorgeschrieben werden; für diese Transportbegleitung sind Überwachungsgebühren (§§ 5a und 5b des Sicherheitspolizeigesetzes - SPG, BGBl. Nr. 566/1991) zu entrichten.
 (5) Die gemäß Abs. 1 Z 10 gemeldeten sicherheitsrelevanten Daten von Fahrzeugen im grenzüberschreitenden Verkehr können an die zuständigen Behörden von der Beförderung betroffener Staaten weitergeleitet werden, sofern ein gegenseitiger Datenaustausch vereinbart wurde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40064577","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40098851","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Ausnahmebestimmungen
 § 13. (1) In den auf Grund dieses Teiles zu erlassenden Verordnungen über die Beförderung von Fahrgästen, die Ordnung an Bord von Fahrzeugen (§ 5), die Urkunden (§ 9), die Kennzeichnung der Fahrzeuge (§ 11) und den Transport gefährlicher Güter (§ 12) können ausländische Fahrzeuge, die österreichische Gewässer befahren, von der Einhaltung einzelner Bestimmungen befreit werden, sofern durch die Anwendung der entsprechenden Vorschriften des Heimatstaates der Fahrzeuge etwa die gleiche Sicherheit für die Schiffahrt und für Personen sowie die Ordnung der Schiffahrt gewährleistet sind.
@@ -189,7 +197,7 @@ Ausnahmebestimmungen
 (4) Soweit es zur Durchführung von Wasserbauarbeiten erforderlich ist, sind durch Verordnung die Fahrzeuge der Wasserbauverwaltung von einzelnen Bestimmungen der auf Grund dieses Teiles zu erlassenden Verordnungen sowie von der Verpflichtung zu befreien, für die von ihr durchzuführenden Sondertransporte um eine Erlaubnis einzukommen, wenn dadurch die Sicherheit der Schiffahrt und von Personen sowie die Wassergüte nicht beeinträchtigt werden.
 (5) Organe der Schifffahrtsaufsicht, Organe des öffentlichen Sicherheitsdienstes und Zollorgane sind bei Gefahr im Verzug in Wahrnehmung ihrer gesetzlichen Aufgaben an die Bestimmungen dieses Teiles und die auf Grund dieses Teiles erlassenen Verordnungen nicht gebunden; sie haben jedoch auf die Sicherheit der Schiffahrt und von Personen zu achten und jede Beeinträchtigung der Wassergüte zu vermeiden.
 (6) Für Angehörige bzw. Fahrzeuge des Bundesheeres und der Heeresverwaltung gelten folgende Ausnahmebestimmungen, sofern die Sicherheit der Schiffahrt und von Personen, die Ordnung der Schiffahrt sowie die Wassergüte nicht beeinträchtigt werden:
-- 1. Dieser Teil und die auf Grund dieses Teiles erlassenen Verordnungen gelten für Angehörige des Bundesheeres und der Heeresverwaltung bei einem Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001, BGBl. I Nr. 146, nur so weit, als dadurch der Einsatz nicht behindert wird;
+- 1. Dieser Teil und die auf Grund dieses Teiles erlassenen Verordnungen gelten für Angehörige des Bundesheeres und der Heeresverwaltung bei einem Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001, BGBl. I Nr. 146, nur so weit, als dadurch der Einsatz nicht behindert wird;
 - 2. Z 1 gilt auch für einsatzähnliche Übungen des Bundesheeres, sofern die Flüssigkeit des Verkehrs der gewerbsmäßigen Schiffahrt nicht beeinträchtigt wird;
 - 3. die §§ 5, 11, 12 und 19 sowie die auf Grund derer erlassenen Verordnungen gelten nicht für Angehörige und Fahrzeuge des Bundesheeres und der Heeresverwaltung;
 - 4. die Vorschriften über die Tag- und Nachtbezeichnung gelten darüber hinaus nicht für Fahrzeuge, die für den militärischen Einsatz besonders gebaut und ausgerüstet sind.
@@ -297,20 +305,27 @@ Verordnungen, die nicht durch Schiffahrtszeichen kundgemacht werden
 (5) Eine Kundmachung durch „Nachrichten für die Binnenschifffahrt“ im Wege eines Binnenschifffahrts-Informationsdienstes gilt als Fahrbefehl.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40064589","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40098852","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Binnenschifffahrts-Informationsdienste
-§ 24. (1) Auf Wasserstraßen hat die Behörde unter den Voraussetzungen des § 16 Abs. 1 Z 1 oder 2 Informationen, Hinweise und Empfehlungen hinsichtlich des Verhaltens der Fahrzeuge im Verkehr und beim Stillliegen, über die Beschaffenheit bzw. die Lage des Fahrwassers, der Landungsplätze oder Häfen sowie über Gefahren und sonstige verkehrswichtige Umstände zu geben.
-(2) Informationen, Hinweise und Empfehlungen sind durch Schifffahrtszeichen zu geben. Lässt sich deren Inhalt durch Schifffahrtszeichen nicht ausdrücken, sind sie als „Nachrichten für die Binnenschifffahrt“ im Wege von Binnenschifffahrts-Informationsdiensten zu geben. Darüber hinaus sind sie durch Anschlag an den Amtstafeln der Schifffahrtsaufsichten zu verlautbaren; der Anschlag muss für die Geltungsdauer des Inhaltes, jedoch nicht länger als zwei Wochen, an der Amtstafel belassen werden. Der Zeitpunkt der erfolgten Anbringung und der Entfernung ist auf dem Anschlag zu vermerken.
-(3) Auf anderen Gewässern als Wasserstraßen hat die Behörde Informationen, Hinweise und Empfehlungen nur durch Schifffahrtszeichen und nur dann zu geben, wenn es aus Gründen der Sicherheit der Schifffahrt oder von Personen dringend geboten ist.
-(4) Die Schiffsführer haben Informationen, Hinweise und Empfehlungen gemäß Abs. 1 im Rahmen der allgemeinen Sorgfaltspflicht (§ 7) zu berücksichtigen.
-(5) Durch Verordnung sind unter Berücksichtigung der von Internationalen Organisationen ergangenen, den Stand der Wissenschaft und Technik auf diesem Gebiet wiedergebenden Richtlinien Bestimmungen über Binnenschifffahrts-Informationsdienste zu erlassen, insbesondere über
-- 1. Art, Form und Inhalt von Informationsdiensten;
-- 2. diesbezügliche Daten- und Kommunikationsstandards;
-- 3. technische Systeme zur Weitergabe von Informationen, Hinweisen und Empfehlungen;
-- 4. Systeme zur Abgabe von sicherheitsrelevanten Meldungen, insbesondere im Zusammenhang mit dem Transport gefährlicher Güter;
-- 5. Ausrüstung von Fahrzeugen zur Inanspruchnahme der Informationsdienste;
-- 6. Ausrüstung von Fahrzeugen zur Abgabe automatisierter Identitäts- und Positionsmeldungen, soweit dies im Interesse der Sicherheit der Schifffahrt oder von Personen oder im Interesse der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt gelegen ist.
+§ 24. (1) Auf Wasserstraßen hat die Behörde unter den Voraussetzungen des § 16 Abs. 1 Z 1 oder 2 Fahrwasserinformationen bereitzustellen. Diese umfassen Informationen, Hinweise und Empfehlungen hinsichtlich des Verhaltens der Fahrzeuge im Verkehr und beim Stillliegen, über die Beschaffenheit bzw. die Lage des Fahrwassers, der Landungsplätze oder Häfen, über Gefahren und sonstige verkehrswichtige Umstände einschließlich der Wasserstands- und Eisberichte.
+(2) Fahrwasserinformationen sind so weit wie möglich durch Schifffahrtszeichen zu geben.
+(3) Auf Wasserstraßen sind Fahrwasserinformationen zusätzlich durch navigationstaugliche elektronische Schifffahrtskarten gemäß den Verordnungen der Kommission über die technischen Spezifikationen für Inland ECDIS (Inland Electronic Chart Display and Information System) gemäß Artikel 5 der Richtlinie 2005/44/EG des Europäischen Parlaments und des Rates über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft (ABl. Nr. L 255 vom 30. September 2005, S. 152) bereitzustellen. Informationen in elektronischen Schifffahrtskarten heben durch Schifffahrtszeichen kundgemachte Verordnungen und Fahrwasserinformationen nicht auf.
+(4) Lässt sich der Inhalt der Fahrwasserinformationen durch Schifffahrtszeichen nicht ausdrücken, sind sie unter Berücksichtigung der Verordnungen der Kommission über die technischen Spezifikationen für Nachrichten für die Binnenschifffahrt gemäß Artikel 5 der Richtlinie 2005/44/EG als „Nachrichten für die Binnenschifffahrt“ im Wege von Binnenschifffahrts-Informationsdiensten zu geben. Darüber hinaus sind sie durch Anschlag an den Amtstafeln der Schifffahrtsaufsichten zu verlautbaren; der Anschlag muss für die Geltungsdauer des Inhaltes, jedoch nicht länger als zwei Wochen, an der Amtstafel belassen werden. Der Zeitpunkt der erfolgten Anbringung und der Entfernung ist auf dem Anschlag zu vermerken.
+(5) Auf anderen Gewässern als Wasserstraßen hat die Behörde Fahrwasserinformationen nur durch Schifffahrtszeichen und nur dann zu geben, wenn es aus Gründen der Sicherheit der Schifffahrt oder von Personen dringend geboten ist.
+(6) Die Schiffsführer haben Fahrwasserinformationen im Rahmen der allgemeinen Sorgfaltspflicht (§ 7) zu berücksichtigen.
+(7) Durch Verordnung kann auf Wasserstraßen die Übermittlung von nach nationalen oder internationalen Vorschriften vorgeschriebenen schiffs- und reisebezogenen Meldungen an die zuständigen Behörden in elektronischer Form unter Berücksichtigung der Verordnungen der Kommission über die technischen Spezifikationen für elektronische Meldungen in der Binnenschifffahrt gemäß Artikel 5 der Richtlinie 2005/44/EG vorgeschrieben werden.
+(8) Elektronische Meldungen gemäß Abs. 7 können auch ohne gesetzliche Verpflichtung insbesondere zur Erstellung von taktischen und strategischen Verkehrsinformationen abgegeben werden.
+(9) Elektronische Meldungen gemäß Abs. 7 und 8 können zur Erfüllung der in den nationalen und internationalen Vorschriften festgelegten Ziele zur Verbesserung der Sicherheit der Schifffahrt, zur Erstellung von taktischen und strategischen Verkehrsinformationen sowie zur Rekonstruktion von Unfällen in RIS-Anwendungen bis zum Abschluss der Reise gespeichert werden.
+(10) Durch Verordnung kann auf Wasserstraßen die Ausrüstung von Fahrzeugen, ausgenommen Kleinfahrzeuge, zur Abgabe automatisierter schiffsbezogener Identitäts- und Positionsmeldungen unter Berücksichtigung der Verordnungen der Kommission über die technischen Spezifikationen für Schiffsverfolgungs- und -aufspürungssysteme gemäß Artikel 5 der Richtlinie 2005/44/EG und die Abgabe dieser Meldungen zur Erstellung taktischer und strategischer Verkehrsinformationen vorgeschrieben werden, soweit dies im Interesse der Sicherheit der Schifffahrt oder von Personen oder im Interesse der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt gelegen ist.
+(11) Schiffsbezogene Identitäts- und Positionsmeldungen gemäß Abs. 10 können auch ohne gesetzliche Verpflichtung insbesondere zur Erstellung von taktischen und strategischen Verkehrsinformationen abgegeben werden.
+(12) Der Schiffsführer hat für die Eingabe der schiffs- und reisebezogenen Daten bei der Übermittlung von schiffsbezogenen Identitäts- und Positionsmeldungen gemäß Abs. 10 und 11 zu sorgen.
+(13) Die gemäß Abs. 10 und 11 übermittelten schiffsbezogenen Identitäts- und Positionsmeldungen können zur Erfüllung der in nationalen und internationalen Vorschriften festgelegten Ziele zur Verbesserung der Sicherheit der Schifffahrt, zur Erstellung von taktischen und strategischen Verkehrsinformationen sowie zur Rekonstruktion von Unfällen in RIS-Anwendungen bis zu 15 Monate gespeichert werden.
+(14) Daten gemäß Abs. 7, 8, 10 und 11, die im Zusammenhang mit einer Havarie gemäß § 31 stehen, können auf Anweisung der Schifffahrtsaufsicht, auf Ersuchen der Unfalluntersuchungsstelle, oder bei Unfällen mit Personenschaden auf Ersuchen der Sicherheits- oder Justizbehörden sowie auf Antrag eines an der Havarie Beteiligten bis zum rechtskräftigen Abschluss von Verwaltungs- oder Gerichtsverfahren gespeichert werden, um als Beweismittel verwendet werden zu können.
+(15) Durch Verordnung sind unter Berücksichtigung der Verordnungen der Kommission gemäß Artikel 5 der Richtlinie 2005/44/EG Bestimmungen für die Zuweisung der einheitlichen Europäischen Schiffsnummer im Rahmen von Binnenschifffahrtinformationsdiensten zu erlassen.
+(16) Die Daten zur Identifizierung von Fahrzeugen mit einer einheitlichen Europäischen Schiffsnummer sind in RIS-Anwendungen bis zur nachweislichen Verschrottung des Fahrzeugs zu speichern.
+(17) Die Daten gemäß Abs. 7 bis 16 sind den zuständigen Behörden anderer Staaten zur Verfügung zu stellen, sofern ein gegenseitiger Datenaustausch gesetzlich vereinbart wurde. Diese Daten dürfen anderen Behörden ausschließlich im Rahmen ihrer gesetzlichen Zuständigkeiten und privaten RIS-Benutzern ausschließlich mit Zustimmung des Betroffenen zur Verfügung gestellt werden. Davon ausgenommen ist die Weitergabe von Informationen an Rettungskräfte zu Zwecken der Hilfeleistung.
+(18) Der Bundesanstalt Statistik Österreich ist zur Erstellung von Binnenschifffahrtsstatistiken Zugang zu den Daten gemäß Abs. 7 bis 16 zu gewähren.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12158384","since":"1997-07-01"} -->
@@ -506,7 +521,7 @@ Betraute Personen
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schiffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40064629","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 42","id":"NOR40098853","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 8. Hauptstück
 Schlußbestimmungen
@@ -529,6 +544,9 @@ Strafbestimmungen
 - 14. als Schiffsführer die bevorrechtigten Fahrzeugen zuerkannte Berechtigung nicht beachtet (§ 20 Abs. 1);
 - 15. als Schiffsführer die ihm aufgetragenen Maßnahmen gegenüber schutzbedürftigen Fahrzeugen nicht trifft (§ 21 Abs. 2);
 - 16. Schiffahrtszeichen beschädigt, unbefugt anbringt, entfernt oder verdeckt, ihre Lage oder Bedeutung verändert oder an ihnen Beschriftungen, bildliche Darstellungen oder ähnliches anbringt (§ 27 Abs. 1);
+- 16a. als Verfügungsberechtigter die Ausrüstungspflichten der nach § 24 erlassenen Verordnungen nicht erfüllt;
+- 16b. als Schiffsführer die Meldepflichten der nach § 24 erlassenen Verordnungen nicht erfüllt;
+- 16c. als Schiffsführer wiederholt die Verpflichtung gemäß § 24 Abs. 12 nicht erfüllt;
 - 17. auf in der Nähe von Wasserstraßen befindlichen Grundstücken bewegliche oder unbewegliche Sachen so errichtet, anbringt, aufstellt oder lagert, daß die Sicherheit der Schiffahrt oder von Personen, die Ordnung der Schiffahrt oder die Durchführung von Wasserbauten beeinträchtigt werden (§ 28 Abs. 1);
 - 18. der Verpflichtung des § 28 Abs. 2, eine bewegliche oder unbewegliche Sache zu verlagern oder ihre Beschaffenheit zu verändern oder sie zu beseitigen, nicht nachkommt;
 - 19. als Verfügungsberechtigter eines Ufergrundstückes dieses den im § 30 Abs. 3 genannten Organen nicht zugänglich macht;
@@ -710,16 +728,17 @@ Anlagen für Zwecke der Bundes- oder Landesverwaltung
 (4) Die Bestimmungen der §§ 48 bis 55 - mit Ausnahme des § 55 Abs. 4 - gelten nicht für die in Abs. 1 genannten Schiffahrtsanlagen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12158414","since":"1997-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR40098854","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 3. Hauptstück
 Errichtung und Betrieb von Schiffahrtsanlagen
 Beschränkungen für die Errichtung bestimmter Schiffahrtsanlagen
 § 57. (1) Auf Wasserstraßen dürfen nur frei fahrende Fähren neu errichtet werden; abweichend davon dürfen auf dem Wiener Donaukanal auch Hochseilfähren neu errichtet werden.
-(2) Außerhalb von Häfen dürfen Umschlagsanlagen für flüssige gefährliche Güter, die nicht mit Wasser mischbar sind oder deren Flammpunkt unter 55 Grad C liegt, nicht neu errichtet oder wesentlich geändert und dürfen frühere derartige Anlagen nicht wiederverwendet werden.
+(2) Umschlagsanlagen für flüssige gefährliche Güter als Massengut, die nicht mit Wasser mischbar sind, dürfen außerhalb von Häfen nur dann neu errichtet oder wesentlich geändert werden und frühere derartige Anlagen dürfen nur dann wieder verwendet werden, wenn die Ausbreitung dieser Güter nach einem Austritt während des Umschlags durch technische Einrichtungen verhindert wird.
+(3) Umschlagsanlagen für flüssige gefährliche Güter als Massengut, deren Flammpunkt unter 60°C liegt, dürfen außerhalb von Häfen nur dann neu errichtet oder wesentlich geändert werden und frühere derartige Anlagen dürfen nur dann wieder verwendet werden, wenn der Antragsteller nachweist, dass bei einem Austritt dieser Güter während des Umschlags keine zündfähigen Gaswolken entstehen können, die durch vorbeifahrende Fahrzeuge zur Explosion gebracht werden könnten. Durch Verordnung sind unter Berücksichtigung des Stands der Technik und der internationalen Vorschriften für die Beförderung gefährlicher Güter nähere Bestimmungen hinsichtlich der für den Nachweis zu berücksichtigenden Schadensfälle und sonstiger Rahmenbedingungen zu erlassen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40064644","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 58","id":"NOR40098855","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Ausgestaltung, Betrieb, Benützung und Erhaltung von
 Schiffahrtsanlagen
@@ -728,7 +747,7 @@ Schiffahrtsanlagen
 (3) Die Hafenverwaltung hat geeignete und ausreichend große Aufnahmeeinrichtungen für Öle, Ölrückstände und ölhältiges Wasser zu errichten und zu betreiben.
 (4) Gefährliche Güter dürfen nur an hiefür bewilligten Schiffahrtsanlagen umgeschlagen werden. Dies gilt nicht für Leichterungen von Fahrzeug zu Fahrzeug in Notfällen sowie für die Versorgung von Fahrzeugen mit Treib- oder Betriebsstoffen.
 (5) Die Reinigung von Tankschiffen darf nur in Häfen vorgenommen werden, die über geeignete Einrichtungen zur Aufnahme und Reinigung des anfallenden Tankwaschwassers sowie zur Aufnahme von Ladungsresten verfügen.
-(6) Bewilligungsinhaber von Umschlagsanlagen für flüssige gefährliche Güter, die nicht mit Wasser mischbar sind, haben auf ihre Kosten durch geeignete Einrichtungen und Maßnahmen dafür zu sorgen, daß die Ausbreitung derartiger Flüssigkeiten, die im Zusammenhang mit dem Umschlag in das Gewässer gelangt sind, verhindert und diese Flüssigkeiten rasch entfernt werden. In Häfen sind sie davon befreit, wenn und solange die Hafenverwaltung diese Einrichtungen errichtet und betreibt und die genannten Maßnahmen durchführt.
+(6) Bewilligungsinhaber von Umschlagsanlagen für flüssige gefährliche Güter, die unverpackt und nicht mit Wasser mischbar sind, haben auf ihre Kosten so weit technisch möglich durch geeignete Einrichtungen und Maßnahmen dafür zu sorgen, dass die Ausbreitung derartiger Flüssigkeiten, die im Zusammenhang mit dem Umschlag in das Gewässer gelangt sind, verhindert und diese Flüssigkeiten rasch entfernt werden. In Häfen sind sie davon befreit, wenn und solange die Hafenverwaltung diese Einrichtungen errichtet und betreibt und die genannten Maßnahmen durchführt.
 (7) Wenn leck gewordene Tankschiffe in einen Hafen einlaufen oder Tankschiffe während des Stilliegens im Hafen leck werden, hat die Hafenverwaltung durch geeignete Einrichtungen und Maßnahmen dafür zu sorgen, daß die Ausbreitung dabei in das Gewässer gelangter flüssiger gefährlicher Güter, die nicht mit Wasser mischbar sind, verhindert wird und diese rasch entfernt werden. Die Kosten für den Einsatz dieser Einrichtungen sowie für die Durchführung der erforderlichen Maßnahmen hat der Verfügungsberechtigte des lecken Tankschiffes zu tragen.
 (8) Bei Schiffahrtsanlagen, die der gewerbsmäßigen Schiffahrt oder anderen gewerblichen Zwecken dienen, hat die Behörde im Bewilligungsbescheid die Bezeichnung der Anlage oder von Teilen der Anlage durch weiße Tafeln mit der schwarzen Aufschrift „Betreten durch Unbefugte behördlich verboten” zu verfügen, wenn dies im Interesse der Sicherheit der Schiffahrt oder von Personen erforderlich ist. Bei Anlagen gemäß § 56 sind solche Verbotstafeln von der betreffenden Stelle des Bundes oder Landes ohne behördliche Verfügung anzubringen. Es ist verboten, mit derartigen Verbotstafeln bezeichnete Anlagen oder Anlagenteile zu betreten, sich an ihnen oder den Festmacheeinrichtungen anzuhängen oder diese zu erklettern; dieses Verbot erstreckt sich nicht auf die Benützung von Schiffahrtsanlagen durch befugte Personen entsprechend dem bewilligten Verwendungszweck.
 (9) Organe gemäß §§ 38 Abs. 2 und 40 sind ermächtigt, im Einzelfall bei öffentlichen Schiffahrtsanlagen Ausnahmen vom Betretungsverbot des Abs. 8 zu gestatten, insbesondere zum Besuch der Schiffsbesatzungen durch Angehörige oder zur Besichtigung von Schleusen oder Häfen unter der Aufsicht sachkundiger Personen, wenn dadurch weder der Betrieb der Anlage behindert noch die Sicherheit von Personen beeinträchtigt wird.
@@ -978,7 +997,7 @@ Arten der Konzession
 (2) Die Konzessionen gemäß Abs. 1 können einzeln oder nebeneinander erteilt werden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12158434","since":"1997-07-01"} -->
+<!-- {"label":"§ 78","id":"NOR40098856","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Voraussetzungen für die Erteilung einer Konzession
 § 78. (1) Die Konzession darf nur erteilt werden
@@ -987,7 +1006,7 @@ Voraussetzungen für die Erteilung einer Konzession
   - b) in bezug auf die Ausübung der Schiffahrt verläßlich ist und
   - c) als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat;
 - 2. einer Personengesellschaft, wenn die Mehrheit ihrer persönlich haftenden und zur Vertretung berechtigten Gesellschafter die Voraussetzungen gemäß Z 1 lit. a und b erfüllen und die Gesellschaft ihren Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat; stehen Anteilsrechte an der Personengesellschaft einer juristischen Person oder einer Personengesellschaft zu, so hat diese nach den Vorschriften einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staat) errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
-- 3. einer juristischen Person, wenn die Stimmrecht gewährenden Anteilsrechte zu mehr als 50 vom Hundert EWR-Staatsangehörigen, dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband zustehen, die Mehrheit der Mitglieder jedes ihrer leitenden Organe (wie Geschäftsführer, Vorstand, Aufsichtsrat) einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a und b erfüllen und die juristische Person ihren Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat; stehen Anteilsrechte an der juristischen Person einer Personengesellschaft oder einer juristischen Person zu, so hat diese nach den Vorschriften eines EWR-Staates errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
+- 3. einer juristischen Person, wenn die Stimmrecht gewährenden Anteilsrechte zu mehr als 50 vom Hundert EWR-Staatsangehörigen, dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband zustehen, die Mehrheit der Mitglieder jedes ihrer leitenden Organe (wie Geschäftsführer, Vorstand) einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a und b erfüllen und die juristische Person ihren Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat; stehen Anteilsrechte an der juristischen Person einer Personengesellschaft oder einer juristischen Person zu, so hat diese nach den Vorschriften eines EWR-Staates errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
 - 4. dem Bund, den Ländern, den Gemeinden und den Gemeindeverbänden.
 (2) Die Konzession darf darüber hinaus nur erteilt werden,
 - 1. wenn der Konzessionswerber fachlich geeignet ist; erfüllt dieser als natürliche Person diese Voraussetzung nicht oder ist er keine natürliche Person, so hat er der Behörde eine Person zu benennen, die das Unternehmen tatsächlich und ständig leitet (Betriebsleiter). Der Betriebsleiter hat die Voraussetzungen der Verläßlichkeit (Abs. 1 Z 1 lit. b) und der fachlichen Eignung zu erfüllen und ist von der Behörde zu genehmigen,
@@ -1059,10 +1078,10 @@ wurden
 (5) Die in den Abs. 1, 3 und 4 genannten Nachweise dürfen bei Antragstellung nicht älter als drei Monate sein.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40064655","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 83","id":"NOR40098857","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
 Bedingungen, Auflagen und Einschränkungen
-§ 83. (1) In der Konzession kann die Anzahl und Art der zu verwendenden Fahrzeuge oder Schwimmkörper sowie die zulässige Zahl der Fahrgäste bzw. die größte Tragfähigkeit jedes Fahrzeuges oder Schwimmkörpers unter Bedachtnahme auf die Interessen der Verkehrspolitik, insbesondere der Schiffahrt, sowie unter Berücksichtigung der Erfordernisse des § 16 Abs. 1 Z 3 bis 6 und 11 festgesetzt werden. Jede Erweiterung hinsichtlich der Anzahl und Art der zu verwendenden Fahrzeuge oder Schwimmkörper sowie der zulässigen Anzahl der Fahrgäste oder der Tragfähigkeit bedarf einer neuen Konzession.
+§ 83. (1) In der Konzession kann die Anzahl und Art der zu verwendenden Fahrzeuge oder Schwimmkörper sowie die zulässige Zahl der Fahrgäste bzw. die größte Tragfähigkeit jedes Fahrzeuges oder Schwimmkörpers unter Bedachtnahme auf die Interessen der Verkehrspolitik, insbesondere der Schiffahrt, sowie unter Berücksichtigung der Erfordernisse des § 16 Abs. 1 Z 3 bis 6 und 11 festgesetzt werden.
 (2) Die Konzession kann aus den in Abs. 1 angeführten Gründen auch zeitlich, örtlich oder auf einen bestimmten Personenkreis eingeschränkt werden; eine Konzession für Personenbeförderung im Linienverkehr sowie eine Konzession für Fährverkehr kann ferner, wenn es die Herstellung einer Verbindung zu anderen Verkehrsträgern oder das Verkehrsbedürfnis der Uferbewohner erfordern und es dem Konzessionswerber wirtschaftlich zumutbar ist, unter der Auflage erteilt werden, den Betrieb ganzjährig oder während eines bestimmten Zeitraumes des Jahres zu führen.
 (3) Die in der Konzession angeführte Art von Schifffahrt darf nur mit Fahrzeugen oder Schwimmkörpern ausgeübt werden, die in der Verfügungsberechtigung des Konzessionsinhabers stehen, die – sofern sie gemäß § 3 Abs. 3 der Schiffsregisterordnung, dRGBl. I S 1591/1940 in der jeweils geltenden Fassung, eingetragen werden können – in einem österreichischen Schiffsregister eingetragen sind und die – sofern es sich um Motorfahrzeuge oder Fahrzeuge für den Transport gefährlicher Güter handelt – über eine dem Gewässer entsprechende gültige Zulassung eines EWR-Staates verfügen.
 (4) Die Konzession gemäß § 77 Abs. 1 Z 1, 2, 5, 6 oder 7 darf nur ausgeübt werden, wenn der Konzessionsinhaber über die erforderlichen Schiffahrtsanlagen oder Mitbenützungsrechte an Schiffahrtsanlagen bei den vorgesehenen Anlegestellen verfügt.
@@ -1496,11 +1515,10 @@ Behörden und ihre Zuständigkeit
 (4) Durch Verordnung können für Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeuges und von Personen eine besondere Qualifikation erfordern, insbesondere für die Verwendung von Radar als Navigationsmittel, für die Führung von Fahrgastschiffen, für die Bedienung und Wartung von Schiffsmaschinen sowie für den Transport gefährlicher Güter entsprechende Befähigungsausweise vorgeschrieben werden. Sofern die Erlangung solcher Befähigungsausweise nicht in anderen Vorschriften geregelt ist, sind in dieser Verordnung insbesondere die Voraussetzungen für die Erteilung sowie Art, Form, Inhalt, Berechtigungsumfang und Ausstellung der genannten Befähigungsnachweise sowie im Fall von Befähigungsausweisen für den Transport gefährlicher Güter die dafür erforderliche Schulung unter Bedachtnahme auf von internationalen Organisationen geschaffene Richtlinien zu regeln.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40064678","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 120","id":"NOR40098858","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
-Befähigungsausweise des Bundesheeres
-§ 120. Der Bundesminister für Verkehr, Innovation und Technologie hat Inhabern eines Befähigungsausweises zur selbständigen Führung von Fahrzeugen des Bundesheeres über Antrag ein Schiffsführerpatent –
-10 m (§ 123 Abs. 1 Z 5) oder ein Schiffsführerpatent – 10 m – Seen und Flüsse (§ 123 Abs. 1 Z 6) auszustellen, wenn der Befähigungsausweis unter Voraussetzungen erlangt wurde, die zumindest den in diesem Teil hiefür normierten Anforderungen entsprechen.
+**Befähigungsausweise des Bundesheeres**
+§ 120. Der Bundesminister für Verkehr, Innovation und Technologie hat Inhabern eines Befähigungsausweises zur selbstständigen Führung von Fahrzeugen des Bundesheeres über Antrag ein Schiffsführerpatent – 10 m (§ 123 Abs. 1 Z 5) oder ein Schiffsführerpatent – 10 m – Seen und Flüsse (§ 123 Abs. 1 Z 6) auszustellen, wenn der Befähigungsausweis zur Führung von Fahrzeugen im selben Umfang berechtigt.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40064679","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
@@ -1518,27 +1536,28 @@ Befähigungsausweise des Bundesheeres
 (2) Durch Verordnung sind Art, Form und Inhalt des Internationalen Zertifikates gemäß Abs. 1 und 2 festzulegen; dabei sind die von internationalen Organisationen geschaffenen Richtlinien für die Ausstellung internationaler Befähigungsausweise zu berücksichtigen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40064681","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 123","id":"NOR40098859","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
-Arten der Befähigungsausweise
-§ 123. (1) Folgende Arten von Befähigungsausweisen können ausgestellt werden:
+**Arten der Befähigungsausweise**
+§123. (1) Folgende Arten von Befähigungsausweisen können ausgestellt werden:
 - 1. Kapitänspatent – Schifferpatent für die Binnenschifffahrt B:
 Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe auf Wasserstraßen und sonstigen Binnengewässern;
 - 2. Kapitänspatent – Seen und Flüsse: Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe auf Binnengewässern, ausgenommen Wasserstraßen;
-- 3. Schiffsführerpatent – 20 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen auf Wasserstraßen und sonstigen Binnengewässern;
+- 3. Schiffsführerpatent – 20 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen auf Wasserstraßen und sonstigen Binnengewässern sowie von Fahrgastschiffen, deren Länge, gemessen am Schiffskörper, weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
 - 4. Schiffsführerpatent – 20 m – Seen und Flüsse: Berechtigung zur selbständigen Führung von Kleinfahrzeugen sowie Fahrgastschiffen, deren Länge, gemessen am Schiffskörper, weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
 - 5. Schiffsführerpatent – 10 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen mit einer Länge bis zu 10 m auf Wasserstraßen und sonstigen Binnengewässern;
 - 6. Schiffsführerpatent – 10 m – Seen und Flüsse: Berechtigung zur selbständigen Führung von Kleinfahrzeugen mit einer Länge bis zu 10 m auf Binnengewässern, ausgenommen Wasserstraßen;
 - 7. Schiffsführerpatent – Raft: Berechtigung zur selbständigen Führung von Rafts auf Binnengewässern, ausgenommen Wasserstraßen.
 (2) Für die Führung von Verbänden ist ein Befähigungsausweis erforderlich, dessen Berechtigungsumfang hinsichtlich der Fahrzeuglänge der Länge des Verbandes entspricht.
-(3) Für die Führung von Ruderfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen, ausgenommen Rafts, und von Flößen, die der gewerbsmäßigen Schifffahrt oder Schulungszwecken dienen, ist entsprechend dem Gewässer ein Befähigungsausweis gemäß Abs. 1 Z 3 oder 4 erforderlich.
-(4) Für die Führung von Waterbikes ist entsprechend dem Gewässer ein Befähigungsausweis gemäß Abs. 1 Z 5 oder 6 erforderlich.
+(3) Für die Führung von Ruderfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen, ausgenommen Rafts, und von Flößen, die der gewerbsmäßigen Schifffahrt oder Schulungszwecken dienen, ist entsprechend dem Gewässer ein Befähigungsausweis gemäß Abs.1 Z3 oder 4 erforderlich.
+(4) Für die Führung von Waterbikes ist entsprechend dem Gewässer ein Befähigungsausweis gemäß Abs.1 Z5 oder 6 erforderlich.
 (5) Form und Inhalt der Befähigungsausweise sind durch Verordnung festzulegen.
+(6) Über Antrag ist nach bestandener Prüfung ein vorläufiger Befähigungsausweis einschließlich der jeweils zutreffenden Befristungen, Beschränkungen und Auflagen auszuhändigen. Der vorläufige Befähigungsausweis gilt in Verbindung mit einem gültigen, amtlichen Lichtbildausweis innerhalb Österreichs ab Aushändigung bis zur Zustellung des Befähigungsausweises, längstens für die Dauer von acht Wochen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40064682","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 124","id":"NOR40098860","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
-Auflagen, Bedingungen und Einschränkungen
+**Auflagen, Bedingungen und Einschränkungen**
 § 124. (1) Der Berechtigungsumfang von Befähigungsausweisen kann über Antrag des Bewerbers eingeschränkt werden, und zwar
 - 1. von Kapitänspatenten
   - a) auf bestimmte Fahrzeugarten,
@@ -1549,7 +1568,8 @@ Auflagen, Bedingungen und Einschränkungen
 - 2. von Schiffsführerpatenten, ausgenommen das Schiffsführerpatent – Raft,
   - a) auf bestimmte Fahrzeugarten,
   - b) auf eine bestimmte Antriebsleistung,
-  - c) auf einzelne Gewässer oder Gewässerteile;
+  - c) auf einzelne Gewässer oder Gewässerteile,
+  - d) bei gemäß § 128 Abs. 4 Z 4 erbrachter Fahrpraxis auf hinsichtlich Länge, Antriebsart und -leistung sowie Steuerungsart baugleiche Fahrzeuge;
 - 3. von Schiffsführerpatenten – Raft auf einzelne Gewässer oder Gewässerteile.
 (2) Bewerbern, deren körperliche Eignung eingeschränkt ist, kann der Befähigungsausweis nur unter Auflagen, Bedingungen oder Befristungen und nur dann erteilt werden, wenn dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können; Auflagen und Bedingungen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beeinträchtigung der körperlichen Eignung ein, können nachträglich Auflagen oder Bedingungen verfügt werden, soweit dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können.
 (3) Die Gültigkeit von Kapitänspatenten ist mit dem Tag zu befristen, der drei Monate nach dem Tag liegt, an dem der Ausweisinhaber das 65. Lebensjahr vollendet, sofern nicht gemäß Abs. 2 eine zeitlich vor diesem Datum gelegene Befristung ausgesprochen wird.
@@ -1586,9 +1606,9 @@ Auflagen, Bedingungen und Einschränkungen
 (3) Bei Bewerbern um das Schiffsführerpatent – 10 m, das Schiffsführerpatent – 10 m – Seen und Flüsse oder das Schiffsführerpatent – Raft gilt der Nachweis der Verlässlichkeit als erbracht, wenn sie ein zu Recht bestehendes, von einem EWR-Staat ausgestelltes Befähigungszeugnis zur selbständigen Führung von Triebwagen, Kraft- oder Luftfahrzeugen besitzen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40064686","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 128","id":"NOR40098861","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
-Fahrpraxis
+**Fahrpraxis**
 § 128. (1) Die für eine Zulassung zur Prüfung erforderliche Fahrpraxis beträgt
 - 1. 24 Monate für das Kapitänspatent – Schifferpatent für die Binnenschifffahrt B sowie – vorbehaltlich einer Einschränkung gemäß § 124 Abs. 1 Z 1 lit. e auf bestimmte Gewässerteile – jeweils acht Fahrten zu Berg und zu Tal auf den Streckenabschnitten von Wallsee bis Persenbeug, von Melk bis Altenwörth und von Wien-Freudenau bis zur österreichisch-slowakischen Staatsgrenze;
 - 2. zwölf Monate für das Kapitänspatent – Seen und Flüsse;
@@ -1600,7 +1620,8 @@ Fahrpraxis
 (4) Die Fahrpraxis ist auf einem Fahrzeug zu erbringen, das in seiner Art dem Berechtigungsumfang des beantragten Befähigungsausweises entspricht und folgende Mindestlänge aufweist:
 - 1. 20 m für Kapitänspatente;
 - 2. 15 m für ein gemäß Abs. 2 eingeschränktes Kapitänspatent – Seen und Flüsse;
-- 3. 10 m für das Schiffsführerpatent – 20 m und das Schiffsführerpatent – 20 m – Seen und Flüsse sowie für ein gemäß Abs. 2 eingeschränktes Kapitänspatent – Schifferpatent für die Binnenschifffahrt B.
+- 3. mehr als 10 m für das Schiffsführerpatent – 20 m und das Schiffsführerpatent – 20 m – Seen und Flüsse sowie für ein gemäß Abs. 2 eingeschränktes Kapitänspatent – Schifferpatent für die Binnenschifffahrt B.
+- 4. Abweichend von Z 3 gilt keine Mindestlänge, wenn die Fahrpraxis auf einem Fahrgastschiff mit weniger als 10 m erbracht wird und das Schiffsführerpatent – 20 m – Seen und Flüsse gemäß § 124 Abs. 1 Z 2 lit. d entsprechend eingeschränkt wird.
 (5) Die Fahrpraxis ist als Besatzungsmitglied zu erbringen, das regelmäßig unter Aufsicht und Anleitung des Schiffsführers als Rudergänger oder Steuermann am Führen eines Fahrzeuges teilgenommen hat (Mitglied einer Decksmannschaft).
 (6) Der Nachweis über die Fahrpraxis ist durch Vorlage eines Schifferdienstbuches zu führen; durch Verordnung sind unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien über die Mindesterfordernisse für die Ausstellung von Befähigungsausweisen nähere Bestimmungen, insbesondere über Art, Form, Inhalt und Ausstellung des Schifferdienstbuches, zu erlassen.
 (7) Die Behörde kann einem Bewerber um ein Schiffsführerpatent – 10 m – Seen und Flüsse vom Erfordernis des Lebensalters (§ 125 Abs. 2 Z 1) Nachsicht erteilen, wenn der Bewerber eine ausreichende Fahrpraxis nachweist.
@@ -1644,10 +1665,10 @@ Fahrpraxis
 (2) Begeht der Inhaber eines Befähigungsnachweises eine grobe Verletzung schifffahrtsrechtlicher Vorschriften, die auf mangelnde fachliche Befähigung schließen lässt, kann die Behörde eine Nachprüfung verfügen. Die Nachprüfung erstreckt sich auf jene Fachgebiete bzw. Prüfungsteile, die von der Behörde unter Bedachtnahme auf die aufgetretenen Mängel festgesetzt werden.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40064690","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 132","id":"NOR40098862","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
-Prüfungskommission
-§ 132. (1) Die Prüfungskommission für die Kapitänspatente, das Schiffsführerpatent – 20 m und das Schiffsführerpatent – Raft besteht aus einem rechtskundigen Prüfer, einem technischen Prüfer und einem nautischen Prüfer, welcher auch die praktische Prüfung abnimmt.
+**Prüfungskommission**
+§ 132. (1) Die Prüfungskommission für die Kapitänspatente, das Schiffsführerpatent – 20 m und das Schiffsführerpatent – Raft besteht aus einem rechtskundigen Prüfer, einem technischen Prüfer und einem nautischen Prüfer, welcher auch die praktische Prüfung abnimmt. Steht für die Prüfungskommission für das Schiffsführerpatent – Raft ein nautischer Prüfer nicht zur Verfügung, kann der technische Prüfer bei Abs. 6 entsprechender Eignung zusätzlich als nautischer Prüfer, welcher auch die praktische Prüfung abnimmt, bestellt werden.
 (2) Die Prüfungskommission für das Schiffsführerpatent – 20 m – Seen und Flüsse, das Schiffsführerpatent – 10 m und das Schiffsführerpatent – 10 m – Seen und Flüsse besteht aus einem rechtskundigen Prüfer und einem technischen Prüfer, von denen einer auch die praktische Prüfung abnimmt.
 (3) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes Prüfungskommissäre als rechtskundige und technische Prüfer zu bestellen; reicht die Anzahl der technischen Prüfer des höheren technischen Dienstes nicht aus, so dürfen als technische Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden.
@@ -1666,9 +1687,9 @@ Prüfungskommission
 (2) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungsausweises und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40064692","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 134","id":"NOR40098863","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
 
-Entziehung des Befähigungsausweises
+**Entziehung des Befähigungsausweises**
 § 134. (1) Der Befähigungsausweis ist zu entziehen, wenn der Inhaber
 - 1. eines der im § 125 Abs. 2 angeführten Erfordernisse nicht mehr erfüllt;
 - 2. den Nachweis gemäß § 124 Abs. 4 nicht erbringt;
@@ -1677,6 +1698,13 @@ Entziehung des Befähigungsausweises
 - 5. sich einer gemäß § 131 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat.
 (2) Der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des in erster Instanz ergangenen Entziehungsbescheides zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
 (3) Inhabern ausländischer Befähigungsausweise ist unter den Voraussetzungen des Abs. 1 Z 4 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; die Aberkennung ist im Befähigungsausweis einzutragen, sofern dies ohne Zerstörung oder Beschädigung des Ausweises möglich ist.
+(4) Hat der Inhaber des Befähigungsausweises
+- 1. ein Fahrzeug, einen Schwimmkörper oder einen Verband der gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,25 mg/l geführt oder
+- 2. ein Fahrzeug, einen Schwimmkörper oder einen Verband der nicht gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,8 g/l (0,8 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,4 mg/l geführt,
+ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, im ersten Wiederholungsfall für die Dauer von einem Jahr, im zweiten Wiederholungsfall unbefristet nicht mehr erfüllt.
+(5) Für Inhaber ausländischer Befähigungsausweise sind unter den Voraussetzungen und für die Dauer gemäß Abs. 4 die Bestimmungen des Abs. 3 sinngemäß anzuwenden.
+(6) Wurde dem Inhaber des Befähigungsausweises ein ihm nach Eisenbahn-, Luftfahrt- oder Kraftfahrrecht ausgestellter Befähigungsausweis wegen Führens eines Fahrzeugs im Sinne dieser Bestimmungen in einem durch Alkohol beeinträchtigten Zustand rechtskräftig entzogen, ist das Erfordernis gemäß § 125 Abs. 2 Z 3 als für die Dauer dieser Entziehung nicht mehr erfüllt anzunehmen.
+(7) Der gemäß Abs. 1 Z 1 entzogene Befähigungsausweis ist unverzüglich wieder auszuhändigen, sobald alle Erfordernisse gemäß § 125 Abs. 2 erfüllt sind.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40064693","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
