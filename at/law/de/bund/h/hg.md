@@ -111,12 +111,15 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (4) Im Übrigen sind auf das Anerkennungsverfahren die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40075778","since":"2007-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40098900","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
 
 **Rechtswirkungen der Anerkennung**
 § 7. (1) Anerkannte Bildungseinrichtungen sind zur Führung der Bezeichnung „Private Pädagogische Hochschule“ berechtigt. Anerkannte Studienangebote sind als „Private Studiengänge“, „Private Hochschullehrgänge“ bzw. „Private Lehrgänge“ zu bezeichnen.
 (2) Der Rechtsträger einer privaten Pädagogischen Hochschule, eines privaten Studienganges oder eines privaten Hochschullehrganges ist berechtigt, akademische Grade gleichlautend mit den in diesem Bundesgesetz geregelten akademischen Graden zu verleihen. Der Rechtsträger eines privaten Lehrganges ist berechtigt, akademische Bezeichnungen gleichlautend mit den in diesem Bundesgesetz geregelten akademischen Bezeichnungen zu verleihen.
 (3) Private Pädagogische Hochschulen sowie private Studienangebote (Studiengänge, Hochschullehrgänge oder Lehrgänge) unterliegen der Aufsicht des zuständigen Regierungsmitglieds.
+(4) Konfessionellen privaten Pädagogischen Hochschulen sind die zur Erfüllung der Aufgaben nach diesem Bundesgesetz erforderlichen Subventionen zum Personalaufwand des Lehrpersonals (einschließlich der Aus-, Fort- und Weiterbildung der Religionslehrer) wie sie dem Aufwand öffentlicher Pädagogischer Hochschulen vergleichbarer Art und Größe entsprechen, zu gewähren.
+(5) Die Subventionierung kann dabei durch die Zuweisung von Planstellen sowie durch die Bereitstellung von Mitteln für Leistungen Dritter, wie sie öffentlichen Pädagogischen Hochschulen für personalkapazitätswirksame Leistungen zur Verfügung stehen, erfolgen.
+(6) Im Bereich der Fort- und Weiterbildung sind die zur Erfüllung dieser Aufgaben erforderlichen Subventionen zum Personalaufwand des Lehrpersonals unter sinngemäßer Anwendung der §§ 30 und 31 nach Maßgabe einer jährlich im Einvernehmen mit dem zuständigen Regierungsmitglied festzulegenden Planung zu gewähren. Dies gilt nicht für die religionspädagogische Fort- und Weiterbildung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40075779","since":"2007-10-01"} -->
@@ -635,13 +638,13 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (7) Pädagogische Hochschulen stellen auf Antrag Personen, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zu. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Personen auf Zulassung zum Studium zur Weiterleitung an die zuständige Pädagogische Hochschule ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der ausländischen Antragstellerin bzw. dem ausländischen Antragsteller Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40075822","since":"2007-10-01"} -->
+<!-- {"label":"§ 51","id":"NOR40098903","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
 
 **Zulassungsvoraussetzungen**
 § 51. (1) Voraussetzung zur Zulassung zu einem ordentlichen Bachelorstudium für ein Lehramt ist die allgemeine Universitätsreife sowie die Eignung zum Studium. Die allgemeine Universitätsreife ist für ordentliche Studierende für Lehrämter im Bereich der Berufsbildung bis zum Erlangen von 120 ECTS-Credits nachzuweisen. Zusätzliche Voraussetzungen für die Zulassung zu Studiengängen für Lehrämter im Bereich der Berufsbildung sind durch Verordnung der Studienkommission festzulegen.
 (2) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
 - 1. österreichisches Reifezeugnis einschließlich eines Zeugnisses über die Berufsreifeprüfung und nach schulrechtlichen Vorschriften nostrifizierte Reifeprüfungszeugnisse,
-- 2. Studienberechtigungsprüfung gemäß Studienberechtigungsgesetz, BGBl. Nr. 292/1985,
+- 2. Studienberechtigungsprüfung gemäß Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008,
 - 3. ausländisches Zeugnis, das einem österreichischen Zeugnis gemäß Z 1 auf Grund einer völkerrechtlichen Vereinbarung gleichwertig ist,
 - 4. Urkunde über den Abschluss eines mindestens dreijährigen Studiums, für das die allgemeine Universitätsreife Zugangsvoraussetzung war,
 - 5. Erwerb des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß § 1 des Universitätsstudiengesetzes.
@@ -895,7 +898,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40075851","since":"2007-10-01"} -->
+<!-- {"label":"§ 80","id":"NOR40098904","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -906,6 +909,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 - 5. § 30, § 31 und § 42 treten mit 1. April 2007 in Kraft,
 - 6. im Übrigen tritt dieses Bundesgesetz mit 1. Oktober 2007 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung im Bundesgesetzblatt folgenden Tag an erlassen werden; sie dürfen frühestens mit 1. Oktober 2007 in Kraft gesetzt werden.
+(3) § 7 Abs. 4, 5 und 6 sowie § 51 Abs. 2 Z 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2008 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
