@@ -57,10 +57,10 @@ language_status: "official"
 - 3. die zuständige Behörde des betreffenden Mitgliedstaates bestätigt, dass der Schüler in diesem Staat wohnhaft und zur Wiedereinreise berechtigt ist, und versichert, dass das Dokument beglaubigt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073029","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40098971","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
 
-Äußere Form der Visa
-§ 3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung, Amtsblatt der Europäischen Gemeinschaften Nr. L 164/1995, erteilt.
+**Äußere Form der Visa**
+§3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr.1683/95 über eine einheitliche Visagestaltung, ABl. Nr.L164 vom 14.07.1995S. 1, zuletzt geändert durch die Verordnung (EG) Nr.1791/2006, ABl. Nr.L363 vom 20.12.2006S. 1, erteilt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40073030","since":"2006-01-01"} -->
@@ -86,15 +86,15 @@ language_status: "official"
 - 3. eines Aufenthaltstitels eines EWR-Mitgliedstaates sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40073031","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40098972","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
 
-Ausnahmen von der Sichtvermerkspflicht im öffentlichen Interesse
-§ 5. (1) Von der Sichtvermerkspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst- oder sonstigen amtlichen Passes im Sinne des Art. 4 Abs. 1 lit. a der Verordnung 539/01/EG, ABl. Nr. L 081 vom 21.03.2001 S. 1, sind, für die Dauer einer Reise ausgenommen,
+**Ausnahmen von der Sichtvermerkspflicht im öffentlichen Interesse**
+§ 5. (1) Von der Sichtvermerkspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001, zuletzt geändert durch die Verordnung (EG) Nr. 1932/2006, ABl. Nr. L 405 vom 30.12.2006 S. 23, für die Dauer einer Reise ausgenommen,
 - 1. zu der sie vom Bundespräsidenten, einem Präsidenten des Nationalrates, dem Präsidenten des Bundesrates, der Bundesregierung, einem Mitglied der Bundesregierung oder einem Landeshauptmann eingeladen wurden oder
 - 2. während der sie eine nach Z 1 eingeladene Person begleiten.
 (2) Von der Sichtvermerkspflicht sind Drittstaatsangehörige für die Dauer der Durchreise ausgenommen, die
 - 1. als Flug- und Begleitpersonal eines Hilfs- oder Rettungsflugs mitwirken sowie sonstige Helfer bei Katastrophen- und Unglücksfällen oder
-- 2. als Schiffspersonal auf Schiffen eines Unternehmens mit Sitz im Ausland durchreisen, wenn sie im Besitz eines Donauschifferausweises sind und in die Besatzungsliste eingetragen sind und das Schiff oder den Hafen (§ 2 Z 20 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2005) nicht verlassen.
+- 2. als Schiffspersonal auf Schiffen, wenn sie im Besitz eines Donauschifferausweises und in die Besatzungsliste eingetragen sind und das Schiff oder den Hafen (§ 2 Z 20 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 idF BGBl. I Nr. 123/2005) nicht verlassen.
 (3) Teilnehmer an Schulreisen mit Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union benötigen für einen Kurzaufenthalt im oder für die Durchreise durch das Hoheitsgebiet keinen Sichtvermerk, wenn
 - 1. die Voraussetzungen nach § 2 vorliegen oder
 - 2. die Voraussetzungen nach § 2 Z 1 und 2 vorliegen und der Betreffende ein Reisedokument vorweisen kann.
@@ -106,17 +106,16 @@ Ausnahmen von der Sichtvermerkspflicht im öffentlichen Interesse
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40073032","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40098973","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
 
-Form und Inhalt von Fremdenpässen
-§ 6. Fremdenpässe werden gemäß der Verordnung des Bundesministers für Inneres betreffend Form und Inhalt der Reisepässe und Passersätze, BGBl. Nr. 861/1995 in der Fassung der Verordnung BGBl. II Nr. 6/2002, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
+**Form und Inhalt von Fremdenpässen**
+§ 6. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40073033","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40098974","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
 
-Äußere Form des Rückkehrausweises für Staatsbürger eines
-Mitgliedstaates der Europäischen Union
-§ 7. Rückkehrausweise werden entsprechend den Regelungen des Beschlusses der im Rat vereinigten Vertreter der Regierungen der Mitgliedstaaten vom 25. Juni 1996 zur Ausarbeitung eines Rückkehrausweises (96/409/GASP), ABl. Nr. L 168 vom 6.7.1996 S. 4, ausgestellt.
+**Äußere Form des Rückkehrausweises für Staatsbürger eines Mitgliedstaates der Europäischen Union**
+§ 7. Rückkehrausweise werden entsprechend den Regelungen des Beschlusses 96/409/GASP zur Ausarbeitung eines Rückkehrausweises, ABl. Nr. L 168 vom 06.07.1996 S. 4, zuletzt geändert durch den Beschluss 2006/881/GASP, ABl. Nr. L 363 vom 20.12.2006 S. 422, ausgestellt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40073034","since":"2006-01-01"} -->
@@ -151,18 +150,13 @@ Mitgliedstaates der Europäischen Union
 § 11. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40073038","since":"2006-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40098975","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
 
-Verweise
-§ 12. Soweit in dieser Verordnung auf Bundesgesetze oder Rechtsakte der Europäischen Gemeinschaften verwiesen wird, ist die zum Zeitpunkt der Erlassung der Verordnung geltende Fassung maßgeblich.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40073039","since":"2006-01-01"} -->
-
-Schlussbestimmung
-§ 13. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
-(2) Mit Ablauf des 31. Dezember 2005 treten
-- 1. die Verordnung des Bundesministers für Inneres zur Durchführung des Fremdengesetzes, BGBl. II Nr. 418/1997, zuletzt geändert durch die Verordnung BGBl. II Nr. 364/2002;
-- 2. die Verordnung des Bundesministers für Inneres über die Ausnahme von der Sichtvermerkspflicht, BGBl. Nr. 827a/1995, und
-- 3. die Verordnung des Bundesministers für Inneres über eine Ausnahme von der Sichtvermerkspflicht, BGBl. Nr. 409/1995,
+**Schlussbestimmung**
+§12. (1) Diese Verordnung tritt mit 1.Jänner 2006 in Kraft.
+(2) Mit Ablauf des 31.Dezember 2005 treten
+- 1. die Verordnung des Bundesministers für Inneres zur Durchführung des Fremdengesetzes, BGBl.II Nr.418/1997, zuletzt geändert durch die Verordnung BGBl.II Nr.364/2002;
+- 2. die Verordnung des Bundesministers für Inneres über die Ausnahme von der Sichtvermerkspflicht, BGBl. Nr.827a/1995, und
+- 3. die Verordnung des Bundesministers für Inneres über eine Ausnahme von der Sichtvermerkspflicht, BGBl. Nr.409/1995,
 außer Kraft.
+(3) Die §§3, 5, 6, 7 und 12 sowie die Promulgationsklausel in der Fassung der Verordnung des Bundesministers für Inneres BGBl.II Nr.188/2008, treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt der bisherige §12 samt Überschrift außer Kraft.
