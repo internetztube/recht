@@ -191,3 +191,9 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 10","id":"NOR40056975","since":"2004-10-29","amended_by":"BGBl. II Nr. 406/2004"} -->
 
 § 10. § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 406/2004 tritt mit 25. Oktober 2004 in Kraft.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40099182","since":"2008-06-19","amended_by":"BGBl. II Nr. 204/2004"} -->
+
+§ 11. (1) § 3 Z 6 lit. e und r in der Fassung der Verordnung BGBl. II Nr. 204/2008 tritt mit 1. Juli 2008 in Kraft.
+(2) § 4 Abs. 2 Z 5 in der Fassung der Verordnung BGBl. II Nr. 204/2008 tritt mit 10. November 2008 in Kraft.
