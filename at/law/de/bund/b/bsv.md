@@ -52,16 +52,16 @@ zu erfolgen.
 (6) Dem Spender sind vor der Befragung die in Anhang A genannten Informationen zu erteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40065550","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40099379","since":"2008-06-21","amended_by":"BGBl. II Nr. 217/2008"} -->
 
-Eignungsuntersuchung
-§ 4. (1) Im Rahmen einer Eignungsuntersuchung des Spenders sind insbesondere die in den Abs. 2 bis 4 angeführten Untersuchungen vorzunehmen und deren Ergebnisse zu dokumentieren.
-(2) Die Gewinnung von Vollblut ist nur nach einer Beurteilung des Allgemein- und Ernährungszustandes des Spenders zulässig und sofern mindestens die unter Z 1 und Z 2 genannten Untersuchungen mit folgenden Ergebnissen durchgeführt wurden:
+**Eignungsuntersuchung**
+§4. (1) Im Rahmen einer Eignungsuntersuchung des Spenders sind insbesondere die in den Abs.2 bis 4 angeführten Untersuchungen vorzunehmen und deren Ergebnisse zu dokumentieren.
+(2) Die Gewinnung von Vollblut ist nur nach einer Beurteilung des Allgemein- und Ernährungszustandes des Spenders zulässig und sofern mindestens die unter Z1 und Z2 genannten Untersuchungen mit folgenden Ergebnissen durchgeführt wurden:
 - 1. vor der Spende:
   - a) Körpergewicht: mind. 50 kg,
   - b) Pulsfrequenz: 50 bis 100/min., rhythmisch,
   - c) Blutdruck: systolisch zwischen 13,3 und 24 kPa (100 und 180 mm Hg), diastolisch zwischen 6,67 und 13,3 kPa (50 und 100 mm Hg),
-  - d) Körperkerntemperatur: für Männer: maximal 37,5 Grad C, für Frauen: maximal 38 Grad C,
+  - d) Körperkerntemperatur: für Männer: maximal 37,5 ºC, für Frauen: maximal 38 ºC,
 - 2. vor oder im Rahmen der Spende:
 Bestimmung von Hämoglobin oder Hämatokrit:
 Hämoglobin: für Männer mind. 13,5 g/100 ml,
@@ -70,23 +70,23 @@ oder
 Hämatokrit: für Männer mind. 40%,
 für Frauen mind. 38%.
 Anstelle einer Bestimmung des Körpergewichts sind die Angaben des Spenders ausreichend, wenn diese nach einer Gesamtbeurteilung zutreffend erscheinen.
-(3) Die Gewinnung von Plasma ist nur zulässig, wenn zusätzlich zu den gemäß Abs. 2 Z 1 erhobenen Befunden vor der Spende folgende Untersuchungen mit folgendem Ergebnis durchgeführt wurden:
+(3) Die Gewinnung von Plasma ist nur zulässig, wenn zusätzlich zu den gemäß Abs.2 Z1 erhobenen Befunden vor der Spende folgende Untersuchungen mit folgendem Ergebnis durchgeführt wurden:
 - 1. Bestimmung von Hämoglobin oder Hämatokrit: Hämoglobin:
 mindestens 12 g/100 ml, oder Hämatokrit: mindestens 38%,
 - 2. Gesamtprotein im Serum oder Plasma: o 6,0 g/dl bezogen auf Serum,
 - 3. IgG (Immunglobulin der Klasse G): kein pathologischer Befund,
 - 4. Leukozyten, Erythrozyten, MCV (Mittleres corpuskoläres Volumen): kein pathologischer Befund.
-(4) Bei der Gewinnung von korpuskulären Blutbestandteilen mittels Auftrennung unmittelbar am Spender ist zusätzlich zu den gemäß Abs. 2 Z 1 und Abs. 3 Z 1, 5, 6 und 7 erhobenen Befunden vor der Spende eine Bestimmung von BUN oder Kreatinin im Serum durchzuführen, die keinen pathologischen Befund ergeben darf.
+(4) (Anm.: aufgehoben durch BGBl.II Nr.217/2008)
 (5) Eine Abnahme von Vollblut für Blutuntersuchungen, die über die in standardisierten Verfahren vorgesehene Vollblutmenge hinausgeht, ist zu dokumentieren.
 (6) Diese Eignungsuntersuchung ist durch einen zur selbständigen Berufsausübung in Österreich berechtigten und hiezu qualifizierten Arzt durchzuführen. Die Vornahme einzelner Tätigkeiten durch Turnusärzte oder Angehörige nichtärztlicher Gesundheitsberufe richtet sich nach den dafür bestehenden Vorschriften. Die Beurteilung der erhobenen Befunde und die Entscheidung zur Zulassung zur Spende obliegt einem hiezu qualifizierten Arzt.
-(7) In Ausnahmefällen können nach ärztlicher Beurteilung Spender, die den in den Abs. 2 bis 4, § 5 Abs. 1 Z 1 und 2 oder § 6 Abs. 1 genannten Kriterien nicht entsprechen, zur Spende herangezogen werden, soweit eine gesundheitliche Gefährdung des Spenders ausgeschlossen ist. Dies ist mit einer entsprechenden Begründung zu dokumentieren.
+(7) In Ausnahmefällen können nach ärztlicher Beurteilung Spender, die den in den Abs.2 bis 4, §5 Abs.1 Z1 und 2 oder §6 Abs.1 genannten Kriterien nicht entsprechen, zur Spende herangezogen werden, soweit eine gesundheitliche Gefährdung des Spenders ausgeschlossen ist. Dies ist mit einer entsprechenden Begründung zu dokumentieren.
 (8) Zusätzliche Untersuchungen müssen durchgeführt werden, wenn dies nach ärztlicher Beurteilung zur Feststellung der gesundheitlichen Eignung des Spenders erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40065551","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40099380","since":"2008-06-21","amended_by":"BGBl. II Nr. 217/2008"} -->
 
-Dauernde Ausschlussgründe von der Gewinnung (Ausschluss)
-§ 5. (1) Folgende Personen sind mit Maßgabe des Abs. 2 von der Gewinnung von Blut oder Blutbestandteilen dauernd auszuschließen:
+**Dauernde Ausschlussgründe von der Gewinnung (Ausschluss)**
+§ 5. (1) Folgende Personen sind nach Maßgabe der Abs. 2 bis 4 von der Gewinnung von Blut oder Blutbestandteilen dauernd auszuschließen:
 - 1. Personen, die das 65. Lebensjahr vollendet haben,
 - 2. Personen, die das 60. Lebensjahr vollendet haben und erstmalig Blut oder Blutbestandteile spenden wollen,
 - 3. Personen, bei denen einer der angeführten Risikofaktoren oder eine der angeführten Infektionen oder Krankheiten anamnestisch festgestellt wird:
@@ -111,6 +111,8 @@ Dauernde Ausschlussgründe von der Gewinnung (Ausschluss)
   - s) dauerndes Risikoverhalten für eine Infektion mit sexuell übertragbaren Krankheiten, insbesondere mit HIV und HBV,
   - t) Geburt oder Aufwachsen in Malaria-Endemiegebieten oder Aufenthalt in Malaria-Endemiegebieten, wenn während oder nach dem Aufenthalt Fieberschübe aufgetreten oder sonstige Hinweise auf Malaria erhebbar sind.
 (2) Auf Spender, die Plasma zur Herstellung von Plasmaderivaten spenden, sind die Spenderausschlussgründe des Abs. 1 Z 3 lit. f, k, l und t nicht anzuwenden.
+(3) Personen, die das 65. Lebensjahr vollendet haben, dürfen weiterhin zur Spende herangezogen werden, wenn im Rahmen der Spende die gesundheitliche Eignung zur Gewinnung auf Grund ärztlicher Beurteilung festgestellt worden ist.
+(4) Auf Spender mit hereditärer Hämochromatose ist nach Maßgabe einer ärztlichen Entscheidung der Spenderausschlussgrund des § 5 Abs. 1 Z 3 lit. b nicht anzuwenden.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40065552","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
@@ -127,10 +129,9 @@ litten oder leiden;
 (2) Unter besonderen Umständen können einzelne Spenden von Spendern nach ärztlicher Entscheidung zugelassen werden, die die in Abs. 1 genannten Ausschlussgründe erfüllen. Solche Spenden sind sorgfältig zu dokumentieren und unterliegen ebenso dem Qualitätsmanagement und den entsprechenden Transportrichtlinien.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40065553","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40099381","since":"2008-06-21","amended_by":"BGBl. II Nr. 217/2008"} -->
 
-Zeitlich begrenzte Ausschlussgründe von der Gewinnung
-(Rückstellung)
+**Zeitlich begrenzte Ausschlussgründe von der Gewinnung (Rückstellung)**
 § 6. (1) Von der Gewinnung sind Personen, die das 18. Lebensjahr nicht vollendet haben, ausgeschlossen.
 (2) Weiters sind nach ärztlicher Beurteilung folgende Personen nach Maßgabe der Abs. 3 bis 5 für die im folgenden angegebene Dauer auszuschließen:
 - 1. Personen, die an akuten Nierenerkrankungen (zB akuter Glomerulonephritis oder Pyelonephritis) leiden oder gelitten haben: für die Dauer von fünf Jahren ab vollständiger Heilung,
@@ -141,8 +142,9 @@ Zeitlich begrenzte Ausschlussgründe von der Gewinnung
 - 6. Personen, die einem infektionsgefährdenden Kontakt mit Blut oder mit Blut verunreinigten Instrumenten ausgesetzt waren:
 für die Dauer von zwölf Monaten ab diesem Ereignis,
 - 7. Personen, die sich einer Untersuchung oder Behandlung unterzogen haben, bei der ein intravasaler Zentralkatheter (ausgenommen Einmalkatheter) verwendet wurde: für die Dauer von zwölf Monaten ab diesem Ereignis,
-- 8. Personen, die in den letzten zwölf Monaten eine Bluttransfusion erhalten haben oder im Rahmen eines chirurgischen Eingriffs oder einer schweren Verletzung große Blutverluste erlitten haben: für die Dauer von zwölf Monaten ab diesem Ereignis,
-- 9. Personen, die ein allogenes Gewebe- oder Zelltransplantat erhalten haben: für die Dauer von zwölf Monaten ab diesem Ereignis,
+- 8. Personen, die in den letzten zwölf Monaten eine Bluttransfusion erhalten haben oder im Rahmen eines chirurgischen Eingriffs oder einer schweren Verletzung große Blutverluste erlitten haben:
+für die Dauer von sechs Monaten ab diesem Ereignis,
+- 9. Personen, die ein allogenes Gewebe- oder Zelltransplantat erhalten haben: für die Dauer von sechs Monaten ab diesem Ereignis,
 - 10. Personen, die sich außerhalb medizinischer Einrichtungen Ohren, Nase oder andere Körperstellen durchstechen ließen (zB Piercing): für die Dauer von zwölf Monaten nach diesem Ereignis,
 - 11. Personen, die sich einer Tätowierung unterzogen haben: für die Dauer von zwölf Monaten ab diesem Ereignis,
 - 12. Personen, die infektionsgefährdenden Kontakt mit einer an Hepatitis B oder C erkrankten Person hatten: für die Dauer von zwölf Monaten ab diesem Ereignis,
