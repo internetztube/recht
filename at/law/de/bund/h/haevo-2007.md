@@ -101,3 +101,9 @@ Form der Meldungen
 
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
 § 8. Durch diese Verordnung wird die Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. L 256 vom 1.10.2005 S.32, umgesetzt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40099347","since":"2008-06-25","amended_by":"BGBl. II Nr. 219/2008"} -->
+
+**Inkrafttreten**
+§ 9. § 2 Abs. 3 Z 17 und 18, § 3 Abs. 2 bis 5, § 3 Abs. 4 Z 2 und 3, § 4 samt Überschrift, § 5 Abs. 2 bis 5, § 6 und § 7 Abs. 1 in der Fassung der Verordnung, BGBl. II Nr. 219/2008, treten mit 1. Juli 2008 in Kraft.
