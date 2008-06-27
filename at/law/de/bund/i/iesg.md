@@ -167,7 +167,7 @@ Vorschußzahlung
 § 4. In berücksichtigungswürdigen Fällen hat die Geschäftsstelle dem Anspruchsberechtigten einen Vorschuß auf das Insolvenz-Ausfallgeld zu gewähren, wenn der Anspruch auf Insolvenz-Ausfallgeld glaubhaft gemacht worden ist. Bei der Festsetzung der Höhe des Vorschusses ist auf die Höhe des zu erwartenden Insolvenz-Ausfallgeldes Bedacht zu nehmen. Bei der Gewährung des Vorschusses ist der Anspruch auf Zinsen außer Betrach zu lassen. Der Vorschuß ist auf das Insolvenz-Ausfallgeld anzurechnen. Wird ein Vorschuß gewährt, so ist dem Anspruchsberechtigten darüber eine Mitteilung auszustellen. § 7 Abs. 4 findet sinngemäß Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40067797","since":"2005-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40099576","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 § 5. (1) Für das Verfahren nach diesem Bundesgesetz ist jene Geschäftsstelle zuständig, in deren Sprengel sich das Gericht befindet, das den Konkurs eröffnet oder den Beschluss nach § 1 Abs. 1 Z 1 bis 6 gefasst hat:
 - 1. Geschäftsstelle Eisenstadt für die Sprengel der Landesgerichte Eisenstadt und Wiener Neustadt,
@@ -179,7 +179,7 @@ Vorschußzahlung
 - 7. Geschäftsstelle Salzburg für den Sprengel des Landesgerichtes Salzburg,
 - 8. Geschäftsstelle St. Pölten für die Sprengel der Landesgerichte Korneuburg, Krems und St. Pölten,
 - 9. Geschäftsstelle Wien für die Sprengel des Handelsgerichtes Wien und des Landesgerichtes für Zivilrechtssachen Wien.
-(2) Änderungen der örtlichen Zuständigkeit der Geschäftsstellen hat der Bundesminister für Wirtschaft und Arbeit durch Verordnung festzulegen, wobei auf die effiziente Vollziehung und die betriebswirtschaftlichen Erfordernisse der Insolvenz-Ausfallgeld-Fonds-Service GmbH Bedacht zu nehmen ist.
+(2) Änderungen der örtlichen Zuständigkeit der Geschäftsstellen hat der Bundesminister für Wirtschaft und Arbeit durch Verordnung festzulegen, wobei auf die effiziente Vollziehung und die betriebswirtschaftlichen Erfordernisse der IEF-Service GmbH Bedacht zu nehmen ist.
 (3) Hat ein ausländisches Gericht eine Entscheidung im Sinne des § 1 Abs. 1 getroffen, die im Inland anerkannt wird, oder wurde ein Sekundärinsolvenzverfahren nach Art. 3 Abs. 3 der EU-Insolvenzverordnung eröffnet, so ist die Geschäftsstelle Wien zuständig. Ist jedoch im Inland ein Partikularverfahren nach Art. 3 Abs. 2 und 4 der EU-Insolvenzverordnung anhängig, so bleibt die nach Abs. 1 oder Abs. 2 zuständige Geschäftsstelle auch nach Eröffnung des Hauptinsolvenzverfahrens im Ausland weiterhin zuständig.
 (4) Der Antrag auf Insolvenz-Ausfallgeld kann bei jeder Geschäftsstelle eingebracht werden. Sofern es sich nicht um eine Geschäftsstelle nach Abs. 1 bis 3 handelt, ist der Antrag der zur Entscheidung zuständigen Geschäftsstelle unverzüglich zu übersenden. Wird der Antrag beim Konkursgericht bzw. Ausgleichsgericht (§ 104 Abs. 1 KO bzw. § 76 Abs. 1 AO) eingebracht, so ist der Antrag als an die zuständige Geschäftsstelle gerichtet anzusehen.
 (5) Der Insolvenz-Ausfallgeld-Fonds, die Insolvenz-Ausfallgeld-Fonds-Service GmbH und die gemäß Abs. 1 bis 3 zuständigen Geschäftsstellen sind ermächtigt, im Zuge des Verfahrens nach diesem Bundesgesetz anfallende Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zum Zweck des automationsunterstützten Datenverkehrs zu ermitteln und zu verarbeiten. Daten im vorstehenden Sinn sind Name und Anschrift des Anspruchsberechtigten, im Falle einer Rechtsvertretung die des Rechtsvertreters, Name bzw. Firmenbezeichnung des Arbeitgebers samt Anschrift einschließlich der Angabe der Wirtschaftsklasse, die Bezeichnung des Gerichtes und der Insolvenz nach § 1 Abs. 1 samt Aktenzeichen, die Ansprüche (Höhe des Bruttoanspruches, der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung und der gesetzlichen Abzüge) einschließlich ihrer zeitlichen Lagerung und arbeitsrechtlichen Qualifikation, für die Insolvenz-Ausfallgeld beantragt wird, der als Insolvenz-Ausfallgeld zugesprochene Betrag einschließlich dessen insolvenzrechtlichen Ranges und allfällige bereits zuerkannte Vorschüsse hierauf sowie bei Berücksichtigung von Pfändungen nach § 7 Abs. 6 bzw. § 8 Abs. 1 und von Vorschussrückzahlungen nach § 16 Abs. 2 und 4 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, die Anschrift bzw. Bezeichnung des betreibenden Gläubigers bzw. die Bezeichnung der regionalen Geschäftsstelle des Arbeitsmarktservice und die errechneten Beträge sowie bei Pfändungen auch Bezeichnung und Aktenzeichen des Gerichtes.
@@ -454,6 +454,15 @@ V 56-63/05-9, BGBl. II Nr. 380/2005, aufgehobenen Verordnungen nicht mehr anzuwe
 § 20. (1) § 1b, die Überschrift vor § 13d und § 13d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
 (2) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 anzuwenden, die nach dem 31. Dezember 2007 gefasst werden.
 (3) Der Zuschlag gemäß § 12 Abs. 1 Z 4 ist für freie Dienstnehmer ab dem Beitragsjahr 2008 zu entrichten.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40099649","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur Novelle**
+**BGBl. I Nr. 82/2008**
+§ 21. (1) § 6 Abs. 2 und § 13e in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft.
+(2) § 12, § 13 Abs. 2 und Abs. 8 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft und sind erstmalig im Zusammenhang mit der Festsetzung des Zuschlages gemäß § 12 Abs. 1 Z 4 ab 2009 anzuwenden.
+(3) Die Ersetzung der Bezeichnungen in § 1 Abs. 1, 3, 4a, 5 und 6, § 1a Abs. 1, Abs. 2 und Abs. 3 Z 2, in der Überschrift vor § 1b, im § 1b Abs. 1 bis 4, in der Überschrift vor § 3, § 3 Abs. 1 bis 3, § 3a Abs. 1 bis 5, § 3b, § 3c, § 3d Abs. 1 Z 1 und 2 und Abs. 2, § 4, § 5 Abs. 4 und 5, § 6 Abs. 1 und 7, § 7 Abs. 2, 6, 6a, 7 und 8, § 8 Abs. 1 und 2, § 9 Abs. 1, § 10, § 11, § 12 Abs. 1 Einleitungssatz, Z 1 und Z 4, Abs. 2 und Abs. 4, in der Überschrift vor § 13, im § 13 Abs. 1, Abs. 4, Abs. 4a und Abs. 8 Z 5, § 13a Abs. 2, § 13c Abs. 1, § 14 Abs. 1, 3, 4 und 5, § 14a, § 16 Abs. 3 und § 19 Abs. 4 (Anm.: von Novelle nicht betroffen) sowie die Anfügung des § 14 Abs. 6 durch das Bundesgesetz BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
