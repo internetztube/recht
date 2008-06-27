@@ -190,6 +190,10 @@ Inkrafttreten
 (30) § 6 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Jänner 2007 in Kraft.
 (31) § 1 Abs. 2 Z 12 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
 (32) § 2 Abs. 1, 5 und 7, § 4 und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2009 in Kraft.
+(33) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 28. Juni 2008 in Kraft.
+(34) § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft und gilt ab der Beitragsperiode Juli 2008.
+(35) § 2 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
+(36) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2008 tritt mit 1. Juli 2008 in Kraft und gilt ab der Beitragsperiode Juli 2008.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40017953","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
