@@ -4474,6 +4474,12 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (8) Die in § 99 vorgesehene Bekanntmachung in der Ediktsdatei sowie § 108 Abs. 4 und § 123 Abs. 2 in der Fassung der EO-Novelle 2008 treten mit 1. Juli 2008 in Kraft.
 (9) Erfordert eine große Zahl von Versteigerungen im Internet die Heranziehung eines oder mehrerer ständiger Versteigerer, so hat der Präsident des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
 
+## § 411
+<!-- {"label":"§ 411","id":"NOR40099727","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 82/2008**
+§ 411. § 290a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 
