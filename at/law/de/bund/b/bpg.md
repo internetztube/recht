@@ -370,7 +370,7 @@ vorsehen, bleiben unberührt.
 (9) Artikel V Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40062802","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"Art. 6","id":"NOR40099723","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
@@ -381,6 +381,7 @@ vorsehen, bleiben unberührt.
 - 5. § 3 Abs. 4 vorletzter und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
 - 6. § 3 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2002 tritt mit 1. Jänner 2002 in Kraft.
 - 7. Die §§ 2 Z 1, 3 Abs. 1 Z 1, 5 Abs. 2 Z 2 und Abs. 5, Abschnitt 2a, 7 Abs. 3 Z 1, 13 Abs. 1 Z 2, 17 Abs. 2 und 18 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
+- 8. § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
