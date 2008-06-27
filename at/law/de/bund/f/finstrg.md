@@ -292,7 +292,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40088712","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40099533","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 Verjährung der Strafbarkeit.
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -303,7 +303,7 @@ Verjährung der Strafbarkeit.
 - b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei der Staatsanwaltschaft, bei Gericht oder bei einer Finanzstrafbehörde geführt wird;
 - c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist;
 - d) die Probezeit nach § 203 Abs. 1 StPO sowie die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO).
-(5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre und gegebenenfalls die in Abs. 4 lit. c genannte Zeit verstrichen sind.
+(5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre und gegebenenfalls die in Abs. 4 lit. c genannte Zeit verstrichen sind. Bei Finanzvergehen nach § 49a FinStrG erlischt die Strafbarkeit jedenfalls, wenn ab dem Ende der Anzeigefrist gemäß § 121a Abs. 4 BAO dieser Zeitraum verstrichen ist.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten dem Sinne nach auch für die Nebenbeteiligten (§ 76) und für das selbständige Verfahren (§§ 148 und 243).
 
 ## Art. 1 § 32
@@ -801,16 +801,15 @@ Aufdeckung und Verfolgung der Finanzvergehen.
 (5) Der Vernehmung ist ein Dolmetscher beizuziehen, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist.
 
 ## Art. 1 § 85
-<!-- {"label":"Art. 1 § 85","id":"NOR40088722","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 85","id":"NOR40099540","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-B. Festnahme, Vorführung, vorläufige Verwahrung und
-Untersuchungshaft.
+**B. Festnahme, Vorführung, vorläufige Verwahrung und Untersuchungshaft.**
 § 85. (1) Die Finanzstrafbehörde erster Instanz kann zum Zweck der Vorführung und vorläufigen Verwahrung die Festnahme des eines vorsätzlichen Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, Verdächtigen anordnen:
 - a) wenn der Verdächtige auf frischer Tat betreten oder unmittelbar nach Begehung eines Finanzvergehens mit Gegenständen betreten wird, die vom Finanzvergehen herrühren oder sonst auf seine Beteiligung an dem Finanzvergehen hinweisen;
 - b) wenn er flüchtig ist oder sich verborgen hält oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde wegen der Größe der ihm mutmaßlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten;
 - c) wenn er andere an der Tat Beteiligte, Hehler, Zeugen oder Sachverständige zu beeinflussen, die Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versucht hat oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde dies versuchen; oder
 - d) wenn auf Grund bestimmter Tatsachen anzunehmen ist, er werde das ihm angelastete versuchte Finanzvergehen ausführen oder in unmittelbarer Folge ein weiteres gleichartiges Finanzvergehen begehen.
-(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die Organe der Finanzstrafbehörden und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Person befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
+(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die Organe der Finanzstrafbehörden, der Zollämter und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Personen befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
 (3) Ausnahmsweise kann die Festnahme durch die im Abs. 2 genannten Organe auch ohne schriftliche Anordnung vorgenommen werden
 - a) in den Fällen des Abs. 1 lit. a sowie
 - b) in den Fällen des Abs. 1 lit. b bis d, wenn die Einholung der schriftlichen Anordnung wegen Gefahr im Verzug nicht tunlich ist.
@@ -939,16 +938,16 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 97. Die den Organen der Zollämter zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
 
 ## Art. 1 § 98
-<!-- {"label":"Art. 1 § 98","id":"NOR12043128","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 98","id":"NOR40099543","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-V. Hauptstück.
-Beweise und deren Durchführung.
-A. Beweismittel.
-1. Allgemeines.
+**V. Hauptstück.**
+**Beweise und deren Durchführung.**
+**A. Beweismittel.**
+**1. Allgemeines.**
 § 98. (1) Als Beweismittel im Finanzstrafverfahren kommt unbeschadet des Abs. 4 alles in Betracht, was zur Feststellung des maßgebenden Sachverhalts geeignet und nach der Lage des einzelnen Falles zweckdienlich ist.
 (2) Tatsachen, die bei der Behörde offenkundig sind und solche, für deren Vorhandensein das Gesetz eine Vermutung aufstellt, bedürfen keines Beweises.
 (3) Die Finanzstrafbehörde hat unter sorgfältiger Berücksichtigung der Ergebnisse des Verfahrens nach freier Überzeugung zu beurteilen, ob eine Tatsache erwiesen ist oder nicht; bleiben Zweifel bestehen, so darf die Tatsache nicht zum Nachteil des Beschuldigten oder der Nebenbeteiligten als erwiesen angenommen werden.
-(4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 2 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
+(4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 4 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
 
 ## Art. 1 § 99
 <!-- {"label":"Art. 1 § 99","id":"NOR40072325","since":"2006-01-01","amended_by":"BGBl. I Nr. 161/2005"} -->
@@ -2221,7 +2220,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40093925","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40099544","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2235,7 +2234,8 @@ ARTIKEL III.
 (1i) Die §§ 58 Abs. 1 lit. a, b und 65 Abs. 1 lit. b sowie 146 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. März 2007 in Kraft. § 58 Abs. 1 lit. g in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit Ablauf des 28. Februar 2007 außer Kraft.
 (1j) Die §§ 5 Abs. 3, 6, 24 Abs. 1, 31 Abs. 3 und 4, 32 Abs. 3, 53 Abs. 1 und 4, 54, 57, 77 Abs. 1, 78 Abs. 3, 82 Abs. 2, 83 Abs. 2, 84, 85 Abs. 2, 87 Abs. 7, 89 Abs. 4, 114 Abs. 3, 124 Abs. 2, 195 Abs. 1, 196, 196a, 199 Abs. 2, 200, 201, 202, 202a, 205, 206 Abs. 1, 207 Abs. 1, 207a, 209, 212, 220, 221 Abs. 1 und 2, 233 und 251 Abs. 1 sowie die Überschriften vor den §§ 25, 196a, 199, 200, 200a, 201, 202, 202a, 205, 206, 208, 209, 210 und 220 und die Überschrift des Dritten Unterabschnittes jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2007 treten mit 1. Jänner 2008 in Kraft. Die §§ 6 Abs. 2, 25 Abs. 3, 54 Abs. 3, 197, 198, 203, 204 und 214 Abs. 3 sowie die Überschriften vor den §§ 197 und 203 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (1k) § 232 sowie die Überschriften vor den §§ 220, 231 und 246 treten mit 1. Jänner 2008 in Kraft.
-(1k) § 176 Abs. 4 lit. a in der Fassung BGBl. I Nr. 99/2007 tritt mit 1. Jänner 2008 in Kraft.
+(1l) § 176 Abs. 4 lit. a in der Fassung BGBl. I Nr. 99/2007 tritt mit 1. Jänner 2008 in Kraft.
+(1m) Die §§ 31 Abs. 2, § 49a und § 58 Abs. 1 lit. c jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2008 treten mit 1. August 2008 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
