@@ -887,6 +887,31 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 
 §121. Die Anzeigen gemäß §120 sind binnen einem Monat, gerechnet vom Eintritt des anmeldungspflichtigen Ereignisses, zu erstatten.
 
+## § 121a
+<!-- {"label":"§ 121a","id":"NOR40099519","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+
+§121a. (1) Schenkungen unter Lebenden (§3 Erbschafts- und Schenkungssteuergesetz1955) sowie Zweckzuwendungen unter Lebenden (§4 Z2 Erbschafts- und Schenkungssteuergesetz1955) sind nach Maßgabe der folgenden Bestimmungen dem Finanzamt (Abs.7) anzuzeigen,
+- 1. wenn
+- a) Bargeld, Kapitalforderungen, Anteile an Kapitalgesellschaften und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, Beteiligungen als stiller Gesellschafter, oder
+- b) Betriebe (Teilbetriebe), die der Erzielung von Einkünften gemäß §2 Abs.3 Z1 bis 3 EStG1988 dienen, oder
+- c) bewegliches körperliches Vermögen und immaterielle Vermögensgegenstände
+  - erworben wurden und
+- 2. der Erwerber, Geschenkgeber, Zuwendende bei freigebiger Zuwendung, Beschwerte bei Zweckzuwendung im Zeitpunkt des Erwerbes einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sitz oder die Geschäftsleitung im Inland hatte.
+(2) Von der Anzeigepflicht befreit sind:
+- a) Erwerbe im Sinn des Abs.1 Z1 zwischen Angehörigen (§25), wenn der gemeine Wert (§10 Bewertungsgesetz1955) 50000Euro nicht übersteigt. Innerhalb von einem Jahr von derselben Person anfallende Erwerbe sind nur dann von der Anzeigepflicht ausgenommen, wenn die Summe der gemeinen Werte dieser Erwerbe den Betrag von 50000Euro nicht übersteigt.
+- b) Erwerbe im Sinn des Abs.1 Z1 zwischen anderen Personen, wenn der gemeine Wert (§10 Bewertungsgesetz1955) 15000Euro nicht übersteigt. Innerhalb von fünf Jahren von derselben Person anfallende Erwerbe sind nur dann von der Anzeigepflicht ausgenommen, wenn die Summe der gemeinen Werte dieser Erwerbe den Betrag von 15000Euro nicht übersteigt.
+- c) Erwerbe im Sinn des §15 Abs.1 Z1 lit.c, Z2 sinngemäß, 6, 12, 14, 14a, 15, 20 und 21 Erbschafts- und Schenkungssteuergesetz1955.
+- d) unter das Stiftungseingangssteuergesetz fallende Zuwendungen.
+- e) übliche Gelegenheitsgeschenke, soweit der gemeine Wert 1000Euro nicht übersteigt, und Hausrat einschließlich Wäsche und Kleidungsstücke.
+Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit.a oder b überschritten, so sind in der Anzeige alle von der Zusammenrechnung erfassten Erwerbe anzuführen.
+(3) Zur Anzeige verpflichtet sind zur ungeteilten Hand der Erwerber, Geschenkgeber, Zuwendende bei freigebiger Zuwendung, Beschwerte bei Zweckzuwendung sowie Rechtsanwälte und Notare, die beim Erwerb oder bei der Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben oder die zur Erstattung der Anzeige beauftragt sind.
+(4) Die Anzeige hat binnen dreier Monate ab Erwerb zu erfolgen. Wird die Anzeigepflicht durch Zusammenrechnung mehrerer Erwerbe ausgelöst, ist der Erwerb für die Anzeigefrist maßgeblich, mit dem die Betragsgrenze der lit.a oder b erstmals überschritten wird.
+(5) Anzeigen sind auf elektronischem Weg zu übermitteln, es sei denn, dass die elektronische Übermittlung nicht zumutbar ist.
+(6) Der Bundesminister für Finanzen kann durch Verordnung Form und Inhalt der Anzeige sowie deren elektronische Übermittlung näher regeln.
+(7) Die Anzeige ist an ein Finanzamt mit allgemeinem Aufgabenkreis gemäß §3 Abs.1 Abgabenverwaltungsorganisationsgesetz zu übermitteln.
+(8) Wird im Zuge von Abgabeverfahren eine Schenkung behauptet, die entgegen Abs.1 bis 7 nicht angezeigt wurde, so trägt der Abgabepflichtige die Beweislast für das Vorliegen der Schenkung.
+(9) Verweise auf das Erbschafts- und Schenkungssteuergesetz1955 beziehen sich auf die Fassung dieses Bundesgesetzes vor dem Bundesgesetz BGBl.I Nr.85/2008.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12054060","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
 
@@ -1146,9 +1171,9 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12057837","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 160","id":"NOR40099520","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-§160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß §12 Grunderwerbsteuergesetz1987 oder §23a Abs.6 Erbschafts- und Schenkungssteuergesetz1955 vorliegt.
+§160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer, Stiftungseingangssteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß §12 Grunderwerbsteuergesetz1987, §3 Abs.5 Stiftungseingangssteuergesetz oder §23a Abs.6 Erbschafts- und Schenkungssteuergesetz1955 vorliegt.
 (2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß §10a Abs.6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
 (3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs.1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
@@ -2469,7 +2494,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40094026","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 323","id":"NOR40099521","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2498,6 +2523,7 @@ Die §§212 Abs.2 und 212a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.180
 (19) §§131 Abs.1, 2, 3 und 163 jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.99/2006 treten mit 1.Jänner 2007 in Kraft.
 (20) Die Verordnung auf Grund §131 in der Fassung des Bundesgesetzes BGBl.I Nr.99/2006 kann bereits ab dem auf die Kundmachung des Betrugsbekämpfungsgesetzes2006, BGBl.I Nr.99/2006 folgenden Tag erlassen werden; sie darf jedoch frühestens mit 1.Jänner 2007 in Kraft treten.
 (21) §124 und §125 Abs.1 und 5 jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.100/2006 sind erstmalig für Wirtschaftsjahre anzuwenden, die nach dem 31.Dezember 2006 beginnen.
+(22) §121a und §160 Abs.1, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.85/2008, sind für Erwerbe nach dem 31.Juli 2008 anzuwenden. Bei der Zusammenrechnung nach §121a Abs.2 sind Erwerbe vor dem 1.August 2008 nicht zu berücksichtigen.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
