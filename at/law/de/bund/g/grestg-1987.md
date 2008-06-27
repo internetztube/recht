@@ -43,7 +43,7 @@ language_status: "official"
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40019037","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40099511","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -54,17 +54,21 @@ language_status: "official"
 I. Abschnitt, und im Wege eines Flurbereinigungsverfahrens im Sinne des II. Hauptstückes des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103, in der jeweils geltenden Fassung,
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
 - 6. der Erwerb eines Grundstückes durch einen fremden Staat für Zwecke seiner ausländischen Vertretungsbehörden, soweit Gegenseitigkeit gewährleistet ist.
+- 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte mit höchstens 150 m2 Wohnnutzfläche zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,
+- 8. der Übergang von Grundstücken auf Grund eines Vorganges, der unter das Stiftungseingangssteuergesetz fällt,
+- 9. Zuwendungen öffentlich rechtlicher Körperschaften, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist.
 (2) Wird ein Grundstück, das mehreren Miteigentümern gehört, von diesen der Fläche nach geteilt, so wird die Steuer nicht erhoben, soweit der Wert des Teilgrundstückes, das der einzelne Erwerber erhält, dem Bruchteil entspricht, mit dem er am gesamten zu verteilenden Grundstück beteiligt ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12049300","since":"1987-07-17"} -->
+<!-- {"label":"§ 4","id":"NOR40099512","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-Art der Berechnung
-§ 4. (1) Die Steuer ist vom Wert der Gegenleistung zu berechnen.
+**Art der Berechnung**
+§4. (1) Die Steuer ist vom Wert der Gegenleistung zu berechnen.
 (2) Die Steuer ist vom Wert des Grundstückes zu berechnen,
-- 1. soweit eine Gegenleistung nicht vorhanden oder nicht zu ermitteln ist,
+- 1. wenn eine Gegenleistung nicht vorhanden oder nicht zu ermitteln ist oder die Gegenleistung geringer ist als der Wert des Grundstückes,
 - 2. wenn ein land- und forstwirtschaftliches Grundstück an den Ehegatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers zur weiteren Bewirtschaftung gegen Sicherung des Lebensunterhaltes des Übergebers überlassen wird,
 - 3. wenn alle Anteile einer Gesellschaft vereinigt werden oder alle Anteile einer Gesellschaft übergehen. Das gleiche gilt bei den entsprechenden schuldrechtlichen Geschäften.
+- 4. beim Erwerb durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Abhandlungsverfahrens vereinbart wird.
 (3) Bei einem Tauschvertrag, der für jeden Vertragsteil den Anspruch auf Übereignung eines Grundstückes begründet, ist die Steuer sowohl vom Werte der Leistung des einen als auch vom Werte der Leistung des anderen Vertragsteiles zu berechnen.
 
 ## § 5
@@ -102,34 +106,20 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert das Dreifache des auf das Grundstück entfallenden Teilbetrages des Einheitswertes anzusetzen; im Falle des § 4 Abs. 2 Z 2 ist der entsprechende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
 (3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen zu ermitteln, in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt. Wird ein besonderer Einheitswert festgestellt, ist - abgesehen vom Fall des § 4 Abs. 2 Z 2 - das Dreifache des besonderen Einheitswertes (Teilbetrages des besonderen Einheitswertes) anzusetzen.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12049303","since":"1987-07-17"} -->
-
-Steuersatz
-§ 7. Die Steuer beträgt beim Erwerb von Grundstücken:
-1. durch den Ehegatten, einen Elternteil, ein Kind, ein
-Enkelkind, ein Stiefkind, ein Wahlkind oder ein
-Schwiegerkind des Übergebers ....................... 2 vH,
-2. durch einen Ehegatten von dem anderen Ehegatten bei
-Aufteilung ehelichen Gebrauchsvermögens und
-ehelicher Ersparnisse anläßlich der Scheidung,
-Aufhebung oder Nichtigerklärung der Ehe ............ 2 vH,
-3. durch andere Personen .............................. 3,5 vH.
-
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12049304","since":"1987-07-17"} -->
+<!-- {"label":"§ 8","id":"NOR40099514","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-Steuerschuld
+**Steuerschuld**
 § 8. (1) Die Steuerschuld entsteht, sobald ein nach diesem Bundesgesetz steuerpflichtiger Erwerbsvorgang verwirklicht ist.
 (2) Ist die Wirksamkeit des Erwerbsvorganges vom Eintritt einer Bedingung oder von der Genehmigung einer Behörde abhängig, so entsteht die Steuerschuld mit dem Eintritt der Bedingung oder mit der Genehmigung.
+(3) Für Erwerbe aufgrund einer Schenkung auf den Todesfall entsteht die Steuerschuld mit dem Tod des Geschenkgebers.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12049305","since":"1987-07-17"} -->
+<!-- {"label":"§ 9","id":"NOR40099515","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-Steuerschuldner
+**Steuerschuldner**
 § 9. Steuerschuldner sind
-- 1. beim Erwerb kraft Gesetzes
-der bisherige Eigentümer und der Erwerber,
+- 1. beim Erwerb kraft Gesetzes der bisherige Eigentümer und Erwerber, bei Erwerben von Todes wegen und bei Schenkungen auf den Todesfall der Erwerber,
 - 2. beim Enteignungsverfahren und beim Zuschlag im Zwangsversteigerungsverfahren
 der Erwerber,
   - 3. a) bei der Vereinigung aller Anteile einer Gesellschaft derjenige, in dessen Hand die Anteile vereinigt werden,
@@ -149,12 +139,12 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40025107","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40099516","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-Befugnis zur Selbstberechnung
-§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ausgenommen gemäß § 3 Abs. 1 Z 2 steuerbefreite Erwerbe von Todes wegen sowie die gemäß § 3 Abs. 1 Z 3 steuerbefreiten Erwerbsvorgänge, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen. Für Grundstücksschenkungen unter einer Auflage sowie für Grundstücksschenkungen, die teils entgeltlich und teils unentgeltlich sind, ist eine Selbstberechnung nur dann zulässig, wenn auch die Schenkungssteuer vom Parteienvertreter selbst berechnet wird (§ 23a des Erbschafts- und Schenkungssteuergesetzes 1955).
-(2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
+**Befugnis zur Selbstberechnung**
+§11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§10) erfolgt. Die Anwendung des §17 ist von der Selbstberechnung ausgenommen.
+(2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs.1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
+(3) (Anm.: aufgehoben durch BGBl.I Nr.28/1999)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12057383","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -189,13 +179,14 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 § 16. Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer oder eine unrichtige Entrichtung der selbstberechneten Eintragungsgebühr nach dem Gerichtsgebührengesetz (Fehlbetrag nach § 4 Abs. 5a des Gerichtsgebührengesetzes) heraus, so hat das Finanzamt ohne unnötigen Aufschub dem Grundbuchsgericht die richtige Bemessungsgrundlage oder den zu entrichtenden Betrag an selbstberechneter Eintragungsgebühr mitzuteilen. Dies gilt sinngemäß, wenn eine Selbstberechnungserklärung ausgestellt worden ist, aber eine Selbstberechnung der Eintragungsgebühr unterblieben ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12054036","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"§ 17","id":"NOR40099517","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 Nichtfestsetzung oder Abänderung der Steuer
 § 17. (1) Die Steuer wird auf Antrag nicht festgesetzt,
 - 1. wenn der Erwerbsvorgang innerhalb von drei Jahren seit der Entstehung der Steuerschuld durch Vereinbarung, durch Ausübung eines vorbehaltenen Rücktrittsrechtes oder eines Wiederkaufsrechtes rückgängig gemacht wird,
 - 2. wenn der Erwerbsvorgang auf Grund eines Rechtsanspruches rückgängig gemacht wird, weil die Vertragsbestimmungen nicht erfüllt werden,
-- 3. wenn das Rechtsgeschäft, das den Anspruch auf Übereignung begründen sollte, ungültig ist und das wirtschaftliche Ergebnis des ungültigen Rechtsgeschäftes beseitigt wird.
+- 3. wenn das Rechtsgeschäft, das den Anspruch auf Übereignung begründen sollte, ungültig ist und das wirtschaftliche Ergebnis des ungültigen Rechtsgeschäftes beseitigt wird,
+- 4. wenn das geschenkte Grundstück aufgrund eines Rechtsanspruches herausgegeben werden musste oder ein von Todes wegen erworbenes Grundstück herausgegeben werden musste und dieses beim Empfänger einen Erwerb von Todes wegen darstellt.
 (2) Ist zur Durchführung einer Rückgängigmachung zwischen dem seinerzeitigen Veräußerer und dem seinerzeitigen Erwerber ein Rechtsvorgang erforderlich, der selbst einen Erwerbsvorgang nach § 1 darstellt, so gelten die Bestimmungen des Abs. 1 Z 1 und 2 sinngemäß.
 (3) Wird die Gegenleistung für das Grundstück herabgesetzt, so wird die Steuer auf Antrag der Herabsetzung entsprechend festgesetzt,
 - 1. wenn die Herabsetzung innerhalb von drei Jahren seit der Entstehung der Steuerschuld stattfindet,
@@ -204,7 +195,7 @@ Nichtfestsetzung oder Abänderung der Steuer
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40025112","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40099518","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 Übergangsbestimmungen und Aufhebung
 bisheriger Rechtsvorschriften
@@ -215,6 +206,11 @@ bisheriger Rechtsvorschriften
 (2c) § 6 Abs. 1, Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2000 verwirklicht werden.
 (2d) § 3 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2001 verwirklicht werden.
 (2e) Die §§ 10 Abs. 2, 11 Abs. 1 und 2, 13 Abs. 1 und 2, 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001, sind auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht. Erwerbsvorgänge, für die die Steuerschuld im Jänner 2002 entsteht und für die von der Möglichkeit der Selbstberechnung Gebrauch gemacht wird, sind spätestens in die am 15. April 2002 vorzulegende Anmeldung aufzunehmen; wird von der Möglichkeit der Selbstberechnung nicht Gebrauch gemacht, so ist die Abgabenerklärung für diese Erwerbsvorgänge spätestens am 15. April 2002 elektronisch zu übermitteln. Die §§ 10 Abs. 2, 11 Abs. 1 und 2, 13 Abs. 1 und 2, 14, 15 Abs. 1 und 2, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 144/2001, sind auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2002 entsteht.
+(2f) § 3 Abs. 1 Z 2, Z 7, 8, 9, § 4 Abs. 2 Z 4, § 7, § 8 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2008, sind erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Juli 2008 entsteht oder entstehen würde.
+§ 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 tritt mit Ablauf des 31. Juli 2008 außer Kraft und ist letztmalig auf Erwerbe von Todes und Schenkungen unter Lebenden anzuwenden, für die die Steuerschuld nach dem Erbschafts- und Schenkungssteuergesetz 1955 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 85/2008 entsteht oder entstehen würde.
+§ 4 Abs. 2 Z 4 ist auf Erwerbe anzuwenden, bei denen der Todestag des Erblassers nach dem 31. Juli 2008 liegt.
+Bei Schenkungen, bei denen der Anspruch auf Übereignung vor dem 1. August 2008 begründet wird, die Übergabe aber nach dem 31. Juli 2008 erfolgt, entsteht die Steuerschuld im Zeitpunkt der Übergabe. Bei Rechtsgeschäften unter Lebenden, die teils entgeltlich und teils unentgeltlich sind und bei denen der Anspruch auf Übereignung vor dem 1. August 2008 begründet wird, die Übergabe aber nach dem 31. Juli 2008 erfolgt, entsteht die Steuerschuld für den unentgeltlichen Teil im Zeitpunkt der Übergabe.
+Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unentgeltlich sind und bei denen die Steuerschuld für den entgeltlichen Teil vor dem 1. August 2008 entstanden ist, entsteht die Steuerschuld für den unentgeltlichen Teil im Zeitpunkt des Todes des Geschenkgebers.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
