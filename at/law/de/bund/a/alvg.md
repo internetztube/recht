@@ -483,7 +483,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40094786","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40100362","since":"2008-06-27","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 Kranken- und Pensionsversicherung für Arbeitslose
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
@@ -647,7 +647,7 @@ Fortbezug der Notstandshilfe
 Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40094789","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40100364","since":"2008-06-27","amended_by":"BGBl. I Nr. 101/2007"} -->
 
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
@@ -834,10 +834,10 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Die Exekutionsordnung regelt, inwieweit Ansprüche auf Leistungen nach diesem Bundesgesetz pfändbar sind.
 
 ## Art. 6 § 69
-<!-- {"label":"Art. 6 § 69","id":"NOR40044067","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 6 § 69","id":"NOR40099689","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Rechtshilfe und Auskunftspflicht**
-§ 69. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Urlaubskasse der Arbeiter in der Bauwirtschaft, die gesetzlichen Interessenvertretungen sowie die Berufsvereinigungen der Dienstgeber und der Dienstnehmer sind verpflichtet, die Landesgeschäftsstellen und die regionalen Geschäftsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 3 Z 15 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beträge, mit denen sie versichert waren, an die regionalen Geschäftsstellen, Landesgeschäftsstellen sowie an das Bundesministerium für Arbeit und Soziales zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden. § 321 des Allgemeinen Sozialversicherungsgesetzes gilt auch zwischen den regionalen Geschäftsstellen bzw. Landesgeschäftsstellen und den Versicherungsträgern (dem Hauptverband).
+§ 69. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Urlaubskasse der Arbeiter in der Bauwirtschaft, die gesetzlichen Interessenvertretungen sowie die Berufsvereinigungen der Dienstgeber und der Dienstnehmer sind verpflichtet, die Landesgeschäftsstellen und die regionalen Geschäftsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beträge, mit denen sie versichert waren, an die regionalen Geschäftsstellen, Landesgeschäftsstellen sowie an das Bundesministerium für Arbeit und Soziales zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden. § 321 des Allgemeinen Sozialversicherungsgesetzes gilt auch zwischen den regionalen Geschäftsstellen bzw. Landesgeschäftsstellen und den Versicherungsträgern (dem Hauptverband).
 (2) Die Betriebsinhaber sind verpflichtet, den Landesgeschäftsstellen und den regionalen Geschäftsstellen alle zur Durchführung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
 (3) Die Finanzämter haben den regionalen Geschäftsstellen die Daten, die für diese zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen.
 (4) Der Bundesminister für Inneres hat den regionalen Geschäftsstellen die Meldedaten, die für diese zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung aus dem Zentralen Melderegister (ZMR) gemäß § 16 des Meldegesetzes 1991, BGBl. Nr. 9/1992, unentgeltlich in der Weise zur Verfügung zu stellen, dass diese den Gesamtdatensatz bestimmter Menschen im Datenfernverkehr ermitteln können.
@@ -926,7 +926,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40095448","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40099690","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1020,10 +1020,13 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (91) § 1 Abs. 2 lit. e und Abs. 8, § 7 Abs. 7, § 9 Abs. 1, 2, 7 und 8, § 10 Abs. 1 Z 1, § 12 mit Ausnahme des Abs. 1, § 14 Abs. 1, § 17 Abs. 3 und § 66a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft. Auf vor dem 1. Jänner 2008 geltend gemachte Ansprüche ist § 14 Abs. 1 in der bis zum Ablauf des 31. Dezember 2007 geltenden Fassung weiter anzuwenden.
 (92) § 1 Abs. 1 lit. e und h, § 20, § 25 Abs. 2 und § 41 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft und gelten für Sachverhalte, die nach Ablauf des 31. Dezember 2007 eintreten.
 (93) § 26 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und gilt hinsichtlich der Höhe des Weiterbildungsgeldes auch für laufende Bezüge, hinsichtlich der geänderten Anspruchsvoraussetzungen jedoch nur für Geltendmachungen nach dem 31. Dezember 2007.
-(94) Die §§ 3, 4, 11, 12 Abs. 1, 14 Abs. 4 lit. a, 15 Abs. 1, 2, 5 und 8, 19 Abs. 1 lit. a, 21 Abs. 1 und 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2009 in Kraft und gelten für nach dem Ablauf des 31. Dezember 2008 geltend gemachte Ansprüche. Auf vor dem 1. Jänner 2009 geltend gemachte Ansprüche sind diese Bestimmungen in der bis zum Ablauf des 31. Dezember 2008 geltenden Fassung weiter anzuwenden.
+(94) § 3, § 4, § 11, § 12 Abs. 1, § 14 Abs. 4 lit. a, § 15 Abs. 1, 2, 5 und 8 und § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 sowie § 19 Abs. 1 und § 37 in der Fassung der Bundesgesetze BGBl. I Nr. 104/2007 und BGBl. I Nr. 82/2008 treten mit 1. Jänner 2009 in Kraft und gelten für nach dem Ablauf des 31. Dezember 2008 geltend gemachte Ansprüche. Auf vor dem 1. Jänner 2009 geltend gemachte Ansprüche sind diese Bestimmungen in der bis zum Ablauf des 31. Dezember 2008 geltenden Fassung weiter anzuwenden.
 (95) Es treten in Kraft:
 - 1. mit 1. Jänner 2008 die §§ 32 Abs. 1 in der Fassung der Z 1 und Abs. 6 sowie 42 Abs. 1 in der Fassung der Z 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
-- 2. mit 1. Jänner 2014 die §§ 32 Abs. 1 in der Fassung der Z 2 sowie 42 Abs. 1 in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
+- 2. mit 1. Jänner 2009 § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008.
+(96) § 7 Abs. 8, § 12 Abs. 4, § 16 Abs. 2, § 20 Abs. 3, § 24 Abs. 2 und § 46 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
+(97) § 36 Abs. 3 lit. B lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft und gilt für nach Ablauf des 30. Juni 2008 geltend gemachte Ansprüche.
+(98) § 14 Abs. 8 und § 33 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Jänner 2009 in Kraft und gelten für nach Ablauf des 31. Dezember 2008 geltend gemachte Ansprüche.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
