@@ -184,7 +184,7 @@ Die Verhältniszahl gemäß Abs.5 darf jedoch nicht überschritten werden.
 (8) Nach Beendigung eines Ausbildungsversuches gemäß Abs.2 hat der Bundesminister für Handel, Gewerbe und Industrie unter Berücksichtigung der beim Ausbildungsversuch und bei den einschlägigen Prüfungen gemachten Erfahrungen zu prüfen, ob die in der Lehrberufsliste für den Lehrberuf festgesetzte Dauer der Lehrzeit zu ändern ist und - falls dies zutrifft - die Dauer der Lehrzeit für diesen Lehrberuf neu festzusetzen (§7).
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40044480","since":"2003-09-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 8b","id":"NOR40099522","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Integrative Berufsausbildung
 § 8b. (1) Zur Verbesserung der Eingliederung von benachteiligten Personen mit persönlichen Vermittlungshindernissen in das Berufsleben kann am Beginn oder im Laufe des Lehrverhältnisses im Lehrvertrag eine gegenüber der für den Lehrberuf festgesetzten Dauer der Lehrzeit (§ 7 Abs. 1 lit. b) längere Lehrzeit vereinbart werden. Die sich auf Grund der Lehrberufsliste ergebende Lehrzeit kann um höchstens ein Jahr, in Ausnahmefällen um bis zu zwei Jahre, verlängert werden, sofern dies für die Erreichung der Lehrabschlussprüfung notwendig ist.
@@ -213,7 +213,7 @@ Integrative Berufsausbildung
 (16) Die erstmalige Bewilligung ist hinsichtlich einer Ausbildung gemäß Abs. 1 unter Bedachtnahme auf die Lehrzeit der beantragten Lehrberufe und unter Zugrundelegung der Verlängerung der Lehrzeitdauer auf die Dauer des längsten der beantragten Lehrberufe samt Lehrzeitverlängerung zu erteilen. Hinsichtlich einer Ausbildung gemäß Abs. 2 ist die erstmalige Bewilligung unter Bedachtnahme auf die Lehrzeit der beantragten Lehrberufe, von welchen Teilqualifikationen vermittelt werden, auf die Dauer des längsten der betreffenden Lehrberufe zu erteilen. Sodann ist die Bewilligung unbefristet zu erteilen.
 (17) Um die Bewilligung hat der Inhaber der Ausbildungseinrichtung anzusuchen und die für die Prüfung des Vorliegens der im Abs. 15 geforderten Voraussetzungen notwendigen Angaben zu machen und die erforderlichen Unterlagen vorzulegen.
 (18) Wenn die im Abs. 15 lit. a bis d genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Bewilligung unter Androhung des Entzuges oder der Nichtverlängerung der Bewilligung eine angemessene, höchstens ein Jahr dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Wirtschaft und Arbeit die Bewilligung zu entziehen oder nicht zu verlängern.
-(19) Bewilligungen für besondere selbständige Ausbildungseinrichtungen gemäß § 30 können als Bewilligungen für selbständige Ausbildungseinrichtungen gemäß Abs. 15 beansprucht werden.
+(19) Bewilligungen für Ausbildungseinrichtungen gemäß § 30 können als Bewilligungen für Ausbildungseinrichtungen gemäß Abs. 15 beansprucht werden.
 (20) Die Bestimmungen der Abs. 1 bis 12 gelten sinngemäß.
 (21) Auf die Inhaber einer Bewilligung gemäß Abs. 15, auf die dort in Ausbildung Stehenden und die Ausbildungsverhältnisse überhaupt, finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der §§ 17 und 18 mit der Maßgabe sinngemäß Anwendung, dass im Falle der Ausbildung gemäß Abs. 1 kein Lehrvertrag abzuschließen ist und die Ausbildungsverhältnisse in Ausbildungen gemäß Abs. 1 und 2 bei der Lehrlingsstelle in Form einer Liste, die sämtliche im § 12 Abs. 3 geforderten Angaben enthalten muss, anzumelden sind.
 (22) Personen, die eine integrative Berufsausbildung gemäß den Bestimmungen der Abs. 1 bis 21 absolvieren, gelten als Lehrlinge im Sinne des Allgemeinen Sozialversicherungsgesetzes, im Sinne des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, im Sinne des Arbeitslosenversicherungsgesetzes 1977, im Sinne des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977 und im Sinne des Einkommensteuergesetzes. Dies gilt weiters für Personen, die sich in einer diesen Ausbildungen vorgelagerten Berufsorientierungsmaßnahme befinden, bis zum Ausmaß von sechs Monaten einer solchen Berufsorientierungsmaßnahme. Personen, die im Rahmen einer integrativen Berufsausbildung gemäß Abs. 1 ausgebildet werden, sind hinsichtlich der Berufsschulpflicht Lehrlingen gleichgestellt. Für Personen, die im Rahmen einer integrativen Berufsausbildung gemäß Abs. 2 ausgebildet werden, besteht nach Maßgabe der Festlegungen gemäß Abs. 8 die Pflicht bzw. das Recht zum Besuch der Berufsschule.
@@ -320,7 +320,7 @@ im Falle eines Lehrberufes, der gemäß §5 Abs.3a und §8 Abs.4 als modularer L
 (3) Wenn ein Lehrverhältnis gemäß Abs. 2 lit. d endet und der Lehrberechtigte innerhalb von sechs Monaten nach Endigung des Lehrverhältnisses seine Tätigkeit wieder aufnimmt, ist das Lehrverhältnis fortzusetzen, wenn der Lehrling innerhalb von zwei Wochen nach Verständigung von der Wiederaufnahme der Tätigkeit durch den Lehrberechtigten oder sonst innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit eine diesbezügliche schriftliche Erklärung abgibt. Die vier Monate übersteigende Zeit zwischen der Endigung des Lehrverhältnisses und seiner Fortsetzung ist auf die für den Lehrberuf festgesetzte Lehrzeit nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40011158","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40099524","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Vorzeitige Auflösung des Lehrverhältnisses
 § 15. (1) Während der ersten drei Monate kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis jederzeit einseitig auflösen; erfüllt der Lehrling seine Schulpflicht in einer lehrgangsmäßigen Berufsschule während der ersten drei Monate, kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis während der ersten sechs Wochen der Ausbildung im Lehrbetrieb (in der Ausbildungsstätte) jederzeit einseitig auflösen. Ansonsten ist außer einer einvernehmlichen vorzeitigen Auflösung des Lehrverhältnisses dessen vorzeitige Auflösung durch den Lehrberechtigten oder durch den Lehrling nur aus den in Abs. 3 und 4 angeführten Gründen gestattet.
@@ -342,7 +342,7 @@ Vorzeitige Auflösung des Lehrverhältnisses
 - f) der Lehrling von seinen Eltern oder sonstigen Erziehungsberechtigten wegen wesentlicher Änderung ihrer Verhältnisse zu ihrer Unterstützung oder zur vorwiegenden Verwendung in ihrem Betrieb benötigt wird;
 - g) der Lehrling seinen Lehrberuf aufgibt; oder
 - h) dem Lehrling eine vereinbarte Ausbildung im Rahmen eines Ausbildungsverbundes ohne gerechtfertigte Gründe nicht im hiefür vorgesehenen Lehrjahr vermittelt wird.
-(5) Bei einvernehmlicher Auflösung des Lehrverhältnisses nach Ablauf der gemäß Abs. 2 zutreffenden Frist muß eine Amtsbestätigung eines Gerichts (§ 92 ASGG) oder eine Bescheinigung einer Kammer für Arbeiter und Angestellte vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die vorzeitige Auflösung des Lehrverhältnisses belehrt wurde.
+(5) Bei einvernehmlicher Auflösung des Lehrverhältnisses nach Ablauf der gemäß Abs. 1 zutreffenden Frist muß eine Amtsbestätigung eines Gerichts (§ 92 ASGG) oder eine Bescheinigung einer Kammer für Arbeiter und Angestellte vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die vorzeitige Auflösung des Lehrverhältnisses belehrt wurde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12089081","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
@@ -362,16 +362,17 @@ Vorzeitige Auflösung des Lehrverhältnisses
 (4) Wird der Lehrling vom Lehrberechtigten zu einer ausländischen berufsorientierten Ausbildung im Sinne des § 27c Berufsausbildungsgesetz entsandt, dann ist der Lehrberechtigte für die Zeit der Teilnahme an dieser Ausbildung zur Bezahlung der Lehrlingsentschädigung verpflichtet.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12084574","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 17a","id":"NOR40099528","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Arbeitsverhinderung
-§ 17a. (1) Im Falle der Arbeitsverhinderung durch Krankheit (Unglücksfall) hat der Lehrberechtigte bis zur Dauer von vier Wochen die volle Lehrlingsentschädigung und bis zur Dauer von weiteren zwei Wochen ein Teilentgelt in der Höhe des Unterschiedsbetrages zwischen der vollen Lehrlingsentschädigung und dem aus der gesetzlichen Krankenversicherung gebührenden Krankengeld zu gewähren.
-(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Verwaltung gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Bundesamt für Soziales und Behindertenwesen oder einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Arbeitsverhinderung gemäß Abs. 1 gleichzuhalten.
-(3) Ist dieser Entgeltanspruch nach Abs. 1 und 2 innerhalb eines Lehrjahres ausgeschöpft, so gebührt bei einer weiteren Arbeitsverhinderung infolge Krankheit (Unglücksfall) innerhalb desselben Lehrjahres die volle Lehrlingsentschädigung für die ersten drei Tage, für die übrige Zeit der Arbeitsunfähigkeit, längstens jedoch bis zur Dauer von weiteren sechs Wochen, ein Teilentgelt in der Höhe des Unterschiedsbetrages zwischen der vollen Lehrlingsentschädigung und dem aus der gesetzlichen Krankenversicherung gebührenden Krankengeld.
+**Arbeitsverhinderung**
+§17a. (1) Im Falle der Arbeitsverhinderung durch Krankheit (Unglücksfall) hat der Lehrberechtigte bis zur Dauer von vier Wochen die volle Lehrlingsentschädigung und bis zur Dauer von weiteren zwei Wochen ein Teilentgelt in der Höhe des Unterschiedsbetrages zwischen der vollen Lehrlingsentschädigung und dem aus der gesetzlichen Krankenversicherung gebührenden Krankengeld zu gewähren.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Verwaltung gemäß §12 Abs.4 Opferfürsorgegesetz, einem Bundesamt für Soziales und Behindertenwesen oder einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch den Versicherten (Beschädigten) der Arbeitsverhinderung gemäß Abs.1 gleichzuhalten.
+(3) Ist dieser Entgeltanspruch nach Abs.1 und 2 innerhalb eines Lehrjahres ausgeschöpft, so gebührt bei einer weiteren Arbeitsverhinderung infolge Krankheit (Unglücksfall) innerhalb desselben Lehrjahres die volle Lehrlingsentschädigung für die ersten drei Tage, für die übrige Zeit der Arbeitsunfähigkeit, längstens jedoch bis zur Dauer von weiteren sechs Wochen, ein Teilentgelt in der Höhe des Unterschiedsbetrages zwischen der vollen Lehrlingsentschädigung und dem aus der gesetzlichen Krankenversicherung gebührenden Krankengeld.
 (4) Im Falle der Arbeitsverhinderung durch Arbeitsunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung, ist die volle Lehrlingsentschädigung ohne Rücksicht auf andere Zeiten einer Arbeitsverhinderung bis zur Dauer von acht Wochen und ein Teilentgelt in der Höhe des Unterschiedsbetrages zwischen der vollen Lehrlingsentschädigung und dem aus der gesetzlichen Krankenversicherung gebührenden Krankengeld bis zur Dauer von weiteren vier Wochen zu gewähren.
-(5) Wird ein in Abs. 2 genannter Aufenthalt nach einem Arbeitsunfall oder einer Berufskrankheit bewilligt oder angeordnet, so richtet sich der Anspruch nach Abs. 4.
+(5) Wird ein in Abs.2 genannter Aufenthalt nach einem Arbeitsunfall oder einer Berufskrankheit bewilligt oder angeordnet, so richtet sich der Anspruch nach Abs.4.
 (6) Die Verpflichtung des Lehrberechtigten zur Gewährung eines Teilentgelts besteht auch dann, wenn der Lehrling aus der gesetzlichen Krankenversicherung kein Krankengeld erhält.
-(7) Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 7, der §§ 3, 4, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG), sind anzuwenden.
+(7) Die Bestimmungen des Artikels I, Abschnitt 1, §2 Abs.7, der §§3, 4, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG), sind anzuwenden.
+(8) Wird das Lehrverhältnis während einer Arbeitsverhinderung wegen Erkrankung, Unfall, Arbeitsunfall oder Berufskrankheit durch den Lehrberechtigten gemäß §15a aufgelöst, besteht Anspruch auf Fortzahlung des Entgelts für die nach Abs.1 und Abs.4 vorgesehene Dauer, wenngleich das Lehrverhältnis vorher endet.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40011160","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
@@ -403,6 +404,25 @@ Arbeitsverhinderung
 
 **Ausbildungsberatung und Schiedsstelle**
 § 19a. Die kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer sollen im Rahmen ihres Wirkungsbereiches eine qualifizierte betriebliche Ausbildung fördern, Betriebe zur Lehrlingsausbildung motivieren, die Einrichtung von Ausbildungsverbundmaßnahmen (§ 2a) anregen, in besonderen Konfliktfällen aus dem Lehrverhältnis Hilfestellung anbieten und bei Nichteinigung paritätisch besetzte Schiedsstellen einrichten.
+
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR40099529","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Festlegung von Beihilfen für die betriebliche Ausbildung von Lehrlingen**
+§ 19b. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften hinsichtlich der Vergabe von Beihilfen für die betriebliche Ausbildung von Lehrlingen, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
+
+## § 19c
+<!-- {"label":"§ 19c","id":"NOR40099530","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+Beihilfen für die betriebliche Ausbildung von Lehrlingen
+§ 19c. (1) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+(2) Die näheren Bestimmungen über Art, Höhe, Dauer, Gewährung und Rückforderbarkeit der Beihilfen werden durch Richtlinien des Förderausschusses (§ 31b) festgelegt. Die Richtlinien bedürfen der Bestätigung des Bundesministers für Wirtschaft und Arbeit.
+(3) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+(4) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+(5) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+(6) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+(7) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+(8) (Anm.: Tritt mit 28.6.2008 in Kraft.)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40044487","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
@@ -749,6 +769,19 @@ Landes-Berufsausbildungsbeiräte
 (9) Die Bürogeschäfte des Landes-Berufsausbildungsbeirates sind von der Lehrlingsstelle zu führen. Der Beirat hat eine Geschäftsordnung zu beschließen, in welcher der Geschäftsgang auf Grund der gesetzlichen Vorschriften so geordnet wird, daß die Erfüllung der dem Beirat übertragenen Aufgaben sichergestellt ist.
 (10) Die Mitglieder (Ersatzmitglieder) des Landes-Berufsausbildungsbeirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beiraten haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und Ausbilderkursen und allfälligen Teilprüfungen jederzeit beizuwohnen.
 
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR40099549","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Förderausschuss**
+§31b. (1) Beim Bundes-Berufsausbildungsbeirat wird ein Ausschuss eingerichtet. Dieser hat Richtlinien betreffend Beihilfen für die betriebliche Ausbildung von Lehrlingen gemäß §19c festzulegen.
+(2) Der Ausschuss setzt sich aus insgesamt neun Mitgliedern zusammen. Die Mitglieder werden vom Bundesminister für Wirtschaft und Arbeit bestellt, davon drei Mitglieder auf Vorschlag der Wirtschaftskammer Österreich und drei Mitglieder auf Vorschlag der Bundesarbeitskammer. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
+(3) Der Ausschuss wählt einen Vorsitzenden sowie zwei Stellvertreter. Die Funktionen des Vorsitzenden und der beiden Stellvertreter sind auf die vom Bundesminister für Wirtschaft und Arbeit ohne Vorschlag bestellten sowie auf die von der Wirtschaftskammer Österreich und von der Bundesarbeitskammer vorgeschlagenen Mitglieder so aufzuteilen, dass je eine Funktion auf eine der drei genannten Gruppen von Mitgliedern entfällt.
+(4) Die Funktionsperiode der Mitglieder (Ersatzmitglieder) beträgt vier Jahre. Die Wiederbestellung ist zulässig.
+(5) Die Mitglieder (Ersatzmitglieder) können jederzeit gegenüber dem Bundesminister für Wirtschaft und Arbeit ihren Rücktritt erklären. Der Rücktritt wird mit Zugang der schriftlichen Erklärung wirksam.
+(6) Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Zeit, für die es bestellt ist, aus, so ist für den Rest der Funktionsperiode ein neues Mitglied (Ersatzmitglied) zu bestellen.
+(7) Die Mitglieder (Ersatzmitglieder) sind zur gewissenhaften und unparteiischen Ausübung ihrer Funktion und zur Verschwiegenheit über ihnen in Ausübung ihrer Funktion bekannt gewordene personenbezogene Daten verpflichtet. Der Bundesminister für Wirtschaft und Arbeit hat die Bestellung eines Mitgliedes (Ersatzmitgliedes) zu widerrufen, wenn ein wichtiger Grund, insbesondere bei grober Pflichtverletzung oder dauernder Unfähigkeit zur Ausübung der Funktion, vorliegt.
+(8) Die näheren Bestimmungen über das einzuhaltende Verfahren sind in einer vom Ausschuss zu erlassenden Geschäftsordnung zu regeln. Die Geschäftsordnung bedarf der Bestätigung des Bundesministers für Wirtschaft und Arbeit. Soweit die Geschäftsordnung nicht anderes vorsieht, obliegt die Einberufung und Leitung der Sitzungen des Ausschusses dem Vorsitzenden, ist die Beschlussfähigkeit des Ausschusses bei Anwesenheit von mindestens sieben Mitgliedern gegeben und bedürfen Beschlüsse einer qualifizierten Mehrheit der abgegebenen Stimmen von zwei Dritteln und einer Stimme. Bis zur Wahl des Vorsitzenden obliegt die Einberufung und Leitung der Sitzungen des Ausschusses einem vom Bundesminister für Wirtschaft und Arbeit bestimmten Mitglied. Die Geschäftsordnung kann die Beiziehung von Experten mit beratender Stimme vorsehen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40023572","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
@@ -800,7 +833,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (13) Die vom Landeshauptmann gemäß §29b des Berufsausbildungsgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 bestellten Prüfungskommissionen für die Ausbilderprüfung gelten bis zum Ablauf der Funktionsperiode als Kommissionen der Meisterprüfungsstelle.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40044554","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 34","id":"NOR40099550","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Schlußbestimmungen**
 § 34. (1) § 19, soweit die Möglichkeit der Übertragung der Besorgung der Angelegenheiten der Lehrlingsstellen an andere Lehrlingsstellen geregelt wird, und § 31 dieses Bundesgesetzes treten nach Ablauf des Tages der Kundmachung, die sonstigen Bestimmungen dieses Bundesgesetzes am 1. Jänner 1970 in Kraft. Auf dieses Bundesgesetz gestützte Verordnungen können schon vor diesem Zeitpunkt erlassen werden, treten aber frühestens zugleich mit diesem Bundesgesetz in Kraft.
@@ -823,8 +856,8 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
   - d) die Satzungen der Prüfungsämter für die Industrie-, Facharbeiter- und Gehilfenprüfungen der Industrie- und Handelskammer;
 - 5. für den Geltungsbereich dieses Bundesgesetzes Art. II und III des Bundesgesetzes vom 9. Juli 1953, BGBl. Nr. 141.
 (5) § 16 des Bäckereiarbeitergesetzes, BGBl. Nr. 69/1955, in der Fassung des Art. I Z 2 des Bundesgesetzes vom 1. Juni 1960, BGBl. Nr. 116, verliert zu dem Zeitpunkt seine Wirksamkeit, in dem die betreffende Angelegenheit vom Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung durch Verordnung gemäß § 8 Abs. 3 dieses Bundesgesetzes geregelt worden ist.
-(6) Die Bestimmungen des § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001, betreffend die Vorlehre treten mit Ablauf des 31. August 2003 außer Kraft. Sie bleiben für jene Personen anwendbar, die bis zu diesem Zeitpunkt eine Vorlehre begonnen haben.
-(7) Die Bestimmungen des § 8b betreffend integrative Berufsausbildung in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. September 2003 in Kraft und treten mit Ablauf des 31. Dezember 2008 außer Kraft. Der Bundesminister für Wirtschaft und Arbeit hat die im § 8b getroffenen Maßnahmen und ihre Auswirkungen bis 31. Dezember 2006 einer Evaluierung zu unterziehen.
+(6) Die Bestimmungen des § 8b betreffend integrative Berufsausbildung in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. September 2003 in Kraft.
+(7) Beihilfen gemäß § 19c Abs. 1 Z 1 können nur auf Grund von Lehrverhältnissen gewährt werden, die nach dem 27. Juni 2008 beginnen. Die übrigen Beihilfen gemäß § 19c können auf Grund von Lehrverhältnissen gewährt werden, die nach dem 27. Juni 2008 bestehen.
 
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR40044555","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
@@ -838,13 +871,15 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 §35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40073565","since":"2006-01-14","amended_by":"BGBl. I Nr. 5/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40099551","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Inkrafttreten
-§ 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
-(2) § 2 Abs. 6, § 8 Abs. 1, 2a und 3 bis 13, § 12 Abs. 3 Z 2, § 13 Abs. 1a, Abs. 2 lit. c und lit. k, § 17 Abs. 4, § 19 Abs. 4 und 4a, § 19a, § 20 Abs. 1, 2, 3 lit. f und 7, § 21 Abs. 4, § 22 Abs. 5 und 6, § 23 Abs. 2a und 3, § 24 Abs. 5, § 27 c, § 29a Abs. 3 und 5, § 29b Abs. 1 und 3, § 29c, § 29e Abs. 1 und 5, § 29f, § 30a Abs. 1 und 3, § 31 Abs. 2, § 31a Abs. 2 Z 5, 9 und 10, § 33 Abs. 11 und 13 sowie § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
-(3) § 23 Abs. 5, 6 und 9, § 25 Abs. 5 lit. b und Abs. 6 sowie § 33 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. Jänner 2004 in Kraft.
-(4) § 5 Abs. 3a, § 6 Abs. 2a, § 8, § 12 Abs. 3 Z 3, § 13 Abs. 6, § 22a samt Überschrift, § 23 Abs. 10, § 24 Abs. 6, § 26 Abs. 1 sowie § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2006 treten mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
+**Inkrafttreten**
+§36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr.142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr.22/1974 (§162 Abs.1 Z5), 399/1974 (Art.IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art.VII), 617/1987 (Art.I), 23/1993, 256/1993 (Art.17), BGBl.I Nr.67/1997 und BGBl.I Nr.100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. §8b, §13 Abs.2 lit.j und Abs.6, §15 Abs.1 und 2, §18 Abs.1, §27 Abs.4 und §35 in der Fassung des Bundesgesetzes BGBl.I Nr.83/2000 treten mit 1.September 2000 in Kraft. §32 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 tritt mit 1.Jänner 2002 in Kraft. §2 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
+(2) §2 Abs.6, §8 Abs.1, 2a und 3 bis 13, §12 Abs.3 Z2, §13 Abs.1a, Abs.2 lit.c und lit.k, §17 Abs.4, §19 Abs.4 und 4a, §19a, §20 Abs.1, 2, 3 lit.f und 7, §21 Abs.4, §22 Abs.5 und 6, §23 Abs.2a und 3, §24 Abs.5, §27 c, §29a Abs.3 und 5, §29b Abs.1 und 3, §29c, §29e Abs.1 und 5, §29f, §30a Abs.1 und 3, §31 Abs.2, §31a Abs.2 Z5, 9 und 10, §33 Abs.11 und 13 sowie §34a in der Fassung des Bundesgesetzes BGBl.I Nr.79/2003 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(3) §23 Abs.5, 6 und 9, §25 Abs.5 lit.b und Abs.6 sowie §33 Abs.12 in der Fassung des Bundesgesetzes BGBl.I Nr.79/2003 treten mit 1.Jänner 2004 in Kraft.
+(4) §5 Abs.3a, §6 Abs.2a, §8, §12 Abs.3 Z3, §13 Abs.6, §22a samt Überschrift, §23 Abs.10, §24 Abs.6, §26 Abs.1 sowie §27 in der Fassung des Bundesgesetzes BGBl.I Nr.5/2006 treten mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
+(5) §19c Abs.2 und §31b in der Fassung des BGBl.I Nr.82/2008 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(6) §8b Abs.14 und 22, §15 Abs.1 und 2, §15a, §15b, §19c Abs.1 und 3 bis 8, §19d, §19e, §19f, §19g, §30, §30b, §31 Abs.2 lit.d und Abs.4 sowie §31a Abs.2 Z5 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2008 treten mit 28.Juni 2008 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
