@@ -2746,7 +2746,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 §253. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40091656","since":"2007-10-25","amended_by":"BGBl. I Nr. 73/2007"} -->
+<!-- {"label":"§ 254","id":"NOR40099725","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Inkrafttreten**
 §254. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
@@ -2754,6 +2754,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
 (4) §56, §57, §65, §67 Abs.1, §68, §69 Abs.3, §93 Abs.3, §100 Abs.6, §104 Abs.2, §132 Abs.3, §157e Abs.2, §164 Abs.1, §164a und §165 Abs.1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl.I Nr.120/2005, treten mit 1.Jänner 2007 in Kraft.
 (5) §183 Abs.2 und §192 in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 treten mit 1.Jänner 2008 in Kraft.
+(6) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2008 tritt mit 1.Juli 2008 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
