@@ -184,7 +184,7 @@ Die Verhältniszahl gemäß Abs.5 darf jedoch nicht überschritten werden.
 (8) Nach Beendigung eines Ausbildungsversuches gemäß Abs.2 hat der Bundesminister für Handel, Gewerbe und Industrie unter Berücksichtigung der beim Ausbildungsversuch und bei den einschlägigen Prüfungen gemachten Erfahrungen zu prüfen, ob die in der Lehrberufsliste für den Lehrberuf festgesetzte Dauer der Lehrzeit zu ändern ist und - falls dies zutrifft - die Dauer der Lehrzeit für diesen Lehrberuf neu festzusetzen (§7).
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40099522","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 8b","id":"NOR40099523","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Integrative Berufsausbildung
 § 8b. (1) Zur Verbesserung der Eingliederung von benachteiligten Personen mit persönlichen Vermittlungshindernissen in das Berufsleben kann am Beginn oder im Laufe des Lehrverhältnisses im Lehrvertrag eine gegenüber der für den Lehrberuf festgesetzten Dauer der Lehrzeit (§ 7 Abs. 1 lit. b) längere Lehrzeit vereinbart werden. Die sich auf Grund der Lehrberufsliste ergebende Lehrzeit kann um höchstens ein Jahr, in Ausnahmefällen um bis zu zwei Jahre, verlängert werden, sofern dies für die Erreichung der Lehrabschlussprüfung notwendig ist.
@@ -320,7 +320,7 @@ im Falle eines Lehrberufes, der gemäß §5 Abs.3a und §8 Abs.4 als modularer L
 (3) Wenn ein Lehrverhältnis gemäß Abs. 2 lit. d endet und der Lehrberechtigte innerhalb von sechs Monaten nach Endigung des Lehrverhältnisses seine Tätigkeit wieder aufnimmt, ist das Lehrverhältnis fortzusetzen, wenn der Lehrling innerhalb von zwei Wochen nach Verständigung von der Wiederaufnahme der Tätigkeit durch den Lehrberechtigten oder sonst innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit eine diesbezügliche schriftliche Erklärung abgibt. Die vier Monate übersteigende Zeit zwischen der Endigung des Lehrverhältnisses und seiner Fortsetzung ist auf die für den Lehrberuf festgesetzte Lehrzeit nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40099524","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40099525","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Vorzeitige Auflösung des Lehrverhältnisses
 § 15. (1) Während der ersten drei Monate kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis jederzeit einseitig auflösen; erfüllt der Lehrling seine Schulpflicht in einer lehrgangsmäßigen Berufsschule während der ersten drei Monate, kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis während der ersten sechs Wochen der Ausbildung im Lehrbetrieb (in der Ausbildungsstätte) jederzeit einseitig auflösen. Ansonsten ist außer einer einvernehmlichen vorzeitigen Auflösung des Lehrverhältnisses dessen vorzeitige Auflösung durch den Lehrberechtigten oder durch den Lehrling nur aus den in Abs. 3 und 4 angeführten Gründen gestattet.
@@ -343,6 +343,27 @@ Vorzeitige Auflösung des Lehrverhältnisses
 - g) der Lehrling seinen Lehrberuf aufgibt; oder
 - h) dem Lehrling eine vereinbarte Ausbildung im Rahmen eines Ausbildungsverbundes ohne gerechtfertigte Gründe nicht im hiefür vorgesehenen Lehrjahr vermittelt wird.
 (5) Bei einvernehmlicher Auflösung des Lehrverhältnisses nach Ablauf der gemäß Abs. 1 zutreffenden Frist muß eine Amtsbestätigung eines Gerichts (§ 92 ASGG) oder eine Bescheinigung einer Kammer für Arbeiter und Angestellte vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die vorzeitige Auflösung des Lehrverhältnisses belehrt wurde.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40099526","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Ausbildungsübertritt**
+§15a. (1) Sowohl der Lehrberechtigte als auch der Lehrling können das Lehrverhältnis zum Ablauf des letzten Tages des zwölften Monats der Lehrzeit und bei Lehrberufen mit einer festgelegten Dauer der Lehrzeit von drei, dreieinhalb oder vier Jahren überdies zum Ablauf des letzten Tages des 24. Monats der Lehrzeit unter Einhaltung einer Frist von einem Monat einseitig außerordentlich auflösen.
+(2) Abs.1 ist auf Ausbildungsverträge gemäß §8b Abs.2 nicht anwendbar.
+(3) Die außerordentliche Auflösung des Lehrverhältnisses durch den Lehrberechtigten ist nur dann wirksam, wenn der Lehrberechtigte die beabsichtigte außerordentliche Auflösung und die geplante Aufnahme eines Mediationsverfahrens spätestens am Ende des neunten bzw.
+21. Lehrmonats dem Lehrling, der Lehrlingsstelle und gegebenenfalls dem Betriebsrat sowie dem Jugendvertrauensrat mitgeteilt hat und vor der Erklärung der außerordentlichen Auflösung ein Mediationsverfahren durchgeführt wurde und gemäß Abs.6 beendet ist. Die Voraussetzung der Durchführung und Beendigung eines Mediationsverfahrens entfällt, wenn der Lehrling die Teilnahme am Mediationsverfahren schriftlich ablehnt. Diese Ablehnung kann vom Lehrling innerhalb einer Frist von 14 Tagen schriftlich widerrufen werden. Die Mitteilung hat den Namen des Lehrlings, seine Adresse, seinen Lehrberuf sowie den Beginn und das Ende der Lehrzeit zu enthalten. Die Lehrlingsstelle hat die Arbeiterkammer binnen angemessener Frist über die Mitteilung zu informieren.
+(4) Auf das Mediationsverfahren ist das Zivilrechts-Mediations-Gesetz (ZivMediatG), BGBl.I Nr.29/2003, anzuwenden.
+(5) Der Lehrberechtigte hat dem Lehrling eine in der Liste gemäß §8 ZivMediatG eingetragene Person für die Durchführung des Mediationsverfahrens vorzuschlagen. Der Lehrling kann die genannte Person unverzüglich ablehnen. In diesem Fall hat der Lehrberechtigte zwei weitere in der Liste gemäß §8 ZivMediatG eingetragene Personen vorzuschlagen, von denen der Lehrling unverzüglich eine Person auszuwählen hat. Wählt der Lehrling keine Person aus, ist der Erstvorschlag angenommen. Der Lehrberechtigte hat den Mediator spätestens am Ende des zehnten Lehrmonats bzw. am Ende des 22. Lehrmonats zu beauftragen. In die Mediation sind der Lehrberechtigte, der Lehrling, bei dessen Minderjährigkeit auch der gesetzliche Vertreter und auf Verlangen des Lehrlings auch eine Person seines Vertrauens einzubeziehen. Zweck der Mediation ist es, die Problemlage für die Beteiligten nachvollziehbar darzustellen und zu erörtern, ob und unter welchen Vorraussetzungen eine Fortsetzung des Lehrverhältnisses möglich ist. Die Kosten des Mediationsverfahrens hat der Lehrberechtigte zu tragen.
+(6) Das Mediationsverfahren ist beendet, wenn ein Ergebnis erzielt wurde. Als Ergebnis gilt die Bereitschaft des Lehrberechtigten zur Fortsetzung des Lehrverhältnisses oder die Erklärung des Lehrlings, nicht weiter auf der Fortsetzung des Lehrverhältnisses zu bestehen. Das Mediationsverfahren ist auch beendet, wenn der Mediator die Mediation für beendet erklärt. Das Mediationsverfahren endet jedenfalls mit Beginn des fünften Werktages vor Ablauf des elften bzw. 23. Lehrmonats, sofern zumindest ein Mediationsgespräch unter Beteiligung des Lehrberechtigten oder in dessen Vertretung einer mit der Ausbildung des Lehrlings betrauten Person stattgefunden hat.
+(7) Im Falle der Auflösung hat der Lehrberechtigte der Lehrlingsstelle die Erklärung der außerordentlichen Auflösung des Lehrverhältnisses unverzüglich mitzuteilen. Die Lehrlingsstelle hat die regionale Geschäftstelle des Arbeitsmarktsservice von der Erklärung der außerordentlichen Auflösung eines Lehrverhältnisses unverzüglich in Kenntnis zu setzen, um einen reibungslosen Ausbildungsübertritt zu gewährleisten.
+(8) Auf die außerordentliche Auflösung durch den Lehrberechtigten ist der besondere Kündigungsschutz nach dem Mutterschutzgesetz1979, BGBl. Nr.221, dem Väter-Karenzgesetz, BGBl. Nr.651/1989, dem Arbeitsplatz-Sicherungsgesetz1991, BGBl. Nr.683, und für Mitglieder des Jugendvertrauensrates oder Betriebsrates nach dem Arbeitsverfassungsgesetz, BGBl. Nr.22/1974, anzuwenden. Maßgeblich ist der Zeitpunkt der Erklärung der Auflösung.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40099527","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Bericht**
+§15b. (1) Der Bundesminister für Wirtschaft und Arbeit hat dem Nationalrat alle zwei Jahre, beginnend mit 2010, bis längstens zum 30.Juni des jeweiligen Berichtsjahres, einen Bericht zur Situation der Jugendbeschäftigung vorzulegen. In diesem Bericht ist darzustellen, wie sich die gesetzlichen Grundlagen und die im Berichtszeitraum ergriffenen Maßnahmen auf die duale Berufsausbildung auswirken, insbesondere ob und inwieweit es zu einer Erhöhung der Zahl der in Ausbildung befindlichen Jugendlichen und der verfügbaren Lehrstellen, einer quantitativen und qualitativen Erweiterung der beruflichen Erstausbildung sowie einer Verbesserung der beruflichen Perspektiven der Jugendlichen gekommen ist und wie sich der Fachkräftebedarf der österreichischen Unternehmen entwickelt hat. Weiters ist die Anzahl der nach einem Mediationsverfahren außerordentlich aufgelösten Lehrverhältnisse anzugeben.
+(2) Der Bericht gemäß Abs.1 ist im Internet zu veröffentlichen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12089081","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
@@ -412,7 +433,7 @@ Vorzeitige Auflösung des Lehrverhältnisses
 § 19b. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften hinsichtlich der Vergabe von Beihilfen für die betriebliche Ausbildung von Lehrlingen, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
 
 ## § 19c
-<!-- {"label":"§ 19c","id":"NOR40099530","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 19c","id":"NOR40099531","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Beihilfen für die betriebliche Ausbildung von Lehrlingen
 § 19c. (1) (Anm.: Tritt mit 28.6.2008 in Kraft.)
@@ -423,6 +444,75 @@ Beihilfen für die betriebliche Ausbildung von Lehrlingen
 (6) (Anm.: Tritt mit 28.6.2008 in Kraft.)
 (7) (Anm.: Tritt mit 28.6.2008 in Kraft.)
 (8) (Anm.: Tritt mit 28.6.2008 in Kraft.)
+
+## § 19d
+<!-- {"label":"§ 19d","id":"NOR40099532","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Aufsicht des Bundesministers für Wirtschaft und Arbeit**
+§19d. (1) Soweit die Lehrlingsstellen Beihilfen gemäß §19c vergeben, unterstehen sie der Aufsicht des Bundesministers für Wirtschaft und Arbeit und, soweit dies für die gesetzes- und richtlinienkonforme Erfüllung der Aufgaben erforderlich ist, auch dem Weisungsrecht des Bundesministers für Wirtschaft und Arbeit.
+(2) Die Lehrlingsstellen sind verpflichtet, dem Bundesminister für Wirtschaft und Arbeit sowie dem gemäß §31b eingerichteten Förderausschuss auf Verlangen alle für die Wahrnehmung der Aufsicht erforderlichen Auskünfte zu geben und die erforderlichen Unterlagen zur Verfügung zu stellen.
+(3) Bei der Ausübung der Aufsicht sind die Gesetzmäßigkeit und die Einhaltung der nach diesem Gesetz ergangenen Vorschriften zu prüfen.
+
+## § 19e
+<!-- {"label":"§ 19e","id":"NOR40099534","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Prüfung der Zweckmäßigkeit und Wirkung der Beihilfen**
+§19e. Der Bundesminister für Wirtschaft und Arbeit hat die Zweckmäßigkeit und Wirkung der vom Förderausschuss gemäß §19c festgelegten Beihilfen zu prüfen. Er kann sich dabei erforderlichenfalls geeigneter externer Einrichtungen als Dienstleister bedienen. Dadurch dürfen schutzwürdige Interessen Dritter im Sinne des §1 Abs.1 DSG2000 nicht verletzt werden.
+
+## § 19f
+<!-- {"label":"§ 19f","id":"NOR40099536","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Informationspflicht**
+§ 19f. Alle Behörden und Ämter, die Träger der Sozialversicherung sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sind verpflichtet, die Lehrlingsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, zum Zweck der Beurteilung der Voraussetzungen für die Vergabe von Beihilfen gemäß § 19c auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Lehrlinge und die Beiträge, mit denen sie versichert waren, an die Lehrlingsstellen zu übermitteln, soweit diese Daten eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
+
+## § 19g
+<!-- {"label":"§ 19g","id":"NOR40099538","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Datenverarbeitung**
+§19g. (1) Die Lehrlingsstellen und das Bundesministerium für Wirtschaft und Arbeit sind zur Verarbeitung nachstehender Daten ermächtigt, soweit deren Verwendung für die Erfüllung der Aufgaben eine wesentliche Voraussetzung ist. Die in Frage kommenden Datenarten sind:
+- 1. Daten der Lehrlinge:
+  - a) Namen (Vornamen, Familiennamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) gesetzliche Vertreter minderjähriger Lehrlinge,
+  - g) Telefonnummer,
+  - h) E-Mail-Adresse,
+  - i) Lehrberuf,
+  - j) Beginn, Ende und Dauer des Lehrverhältnisses,
+  - k) Ergebnis der Lehrabschlussprüfung und allfälliger Teilprüfungen,
+  - l) Vorbildung und Zusatzausbildungen,
+  - m) anzuwendender Kollektivvertrag oder sonstige anzuwendende Rechtsquelle (Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung),
+  - n) Höhe der Lehrlingsentschädigung.
+- 2. Daten der Lehrberechtigten:
+  - a) Firmennamen und Betriebsnamen,
+  - b) Firmensitz und Betriebssitz,
+  - c) Struktur des Betriebes (zB Konzern-, Stamm-, Filialbetrieb),
+  - d) Betriebsgröße,
+  - e) Betriebsgegenstand,
+  - f) Branchenzugehörigkeit,
+  - g) Kollektivvertragszugehörigkeit,
+  - h) Zahl und Struktur der Beschäftigten,
+  - i) Betriebsinhaber und verantwortliche Mitglieder der Geschäftsführung,
+  - j) Ansprechpartner,
+  - k) Ausbilder/innen,
+  - l) Aus- und Weiterbildung von Ausbilder/innen,
+  - m) Lehrberufe,
+  - n) Ergebnisse von Qualitätsüberprüfungen,
+  - o) Auszeichnungen gemäß §30a,
+  - p) Ausbildungsverbünde und die daran beteiligten Unternehmen und Einrichtungen,
+  - q) Dienstgeberkontonummer und Unternehmenskennzahl,
+  - r) Telefonnummer,
+  - s) E-Mail-Adresse,
+  - t) sonstige Kontaktmöglichkeiten,
+  - u) Bankverbindung und Kontonummer.
+- 3. Daten über Beihilfen an Lehrberechtigte:
+  - a) Art und Zweck der Beihilfe,
+  - b) Höhe der Beihilfe,
+  - c) Beihilfenzeitraum (Beginn und Ende).
+(2) Die von den Lehrlingsstellen oder vom Bundesministerium für Wirtschaft und Arbeit verarbeiteten Daten gemäß Abs.1 dürfen an Behörden, Gerichte, Träger der Sozialversicherung, die Arbeiterkammern, die Wirtschaftskammern, das Arbeitsmarktservice und die Bundesanstalt Statistik Österreich im Wege der automationsunterstützten Datenverarbeitung übermittelt werden, soweit die entsprechenden Daten für die Vollziehung der jeweiligen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden. Die Behörden, Gerichte, Träger der Sozialversicherung, die Arbeiterkammern, die Wirtschaftskammern und das Arbeitsmarktservice dürfen von ihnen verarbeitete Daten gemäß Abs.1 an die Lehrlingsstellen und an das Bundesministerium für Wirtschaft und Arbeit im Wege der automationsunterstützten Datenverarbeitung übermitteln, soweit diese Daten für die Vollziehung der den Lehrlingsstellen und dem Bundesministerium für Wirtschaft und Arbeit gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
+(3) Die Lehrlingsstellen und das Bundesministerium für Wirtschaft und Arbeit dürfen die von ihnen verarbeiteten Daten gemäß Abs.1 an beauftragte Dienstleister im Wege der automationsunterstützten Datenverarbeitung überlassen, soweit die entsprechenden Daten eine unabdingbare Voraussetzung für die Erfüllung der übertragenen Aufgaben bilden. Eine derartige Aufgabe kann auch die Erfüllung eines vergebenen Forschungsauftrages zur Beurteilung der Zweckmäßigkeit und Wirkung der Beihilfen an Lehrberechtigte sein.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40044487","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
@@ -690,22 +780,29 @@ aufweisen.
 (5) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Berufe bezeichnen, die Lehrlinge ausbilden dürfen, ohne den Anforderungen des §2 Abs.2 lit.c zu entsprechen, wenn in den für die jeweiligen Berufe geltenden Berufszugangsregelungen ein Fachgespräch betreffend ausreichende Kenntnisse über die Aufgabenbereiche gemäß §29a Abs.2 integriert ist oder zusätzlich absolviert wird.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12089088","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
+<!-- {"label":"§ 30","id":"NOR40099541","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Besondere selbständige Ausbildungseinrichtungen
-§ 30. (1) Das Ausbilden von Personen in einem Lehrberuf in besonderen selbständigen Ausbildungseinrichtungen, die weder von einem Lehrberechtigten geführt werden, noch Schulen oder im § 29 angeführte Anstalten sind, bedarf einer Bewilligung.
-(2) Die Bewilligung gemäß Abs. 1 ist vom Bundesminister für Handel, Gewerbe und Industrie zu erteilen, wenn
-- a) die Organisation und Ausstattung der Ausbildungseinrichtung die Vermittlung aller für die praktische Erlernung des betreffenden Lehrberufes nötigen Fertigkeiten und Kenntnisse ermöglicht,
-- b) für die erforderliche Anzahl von Personen, die die persönlichen Voraussetzungen für das Ausbilden von Lehrlingen besitzen, vorgesorgt ist,
-- c) die Gestaltung der Ausbildung im wesentlichen dem Berufsbild des betreffenden Lehrberufes und das Ausbildungsziel den in der Prüfungsordnung dieses Lehrberufes gestellten Anforderungen entspricht und die Ausbildung mit der Ablegung der Lehrabschlußprüfung abgeschlossen wird,
-- d) glaubhaft gemacht wird, daß die Führung der Ausbildungseinrichtung für mehrere Jahre mit einem hohen Grad der Wahrscheinlichkeit sichergestellt ist, und
-- e) für die Wirtschaft und die Lehrstellenbewerber ein Bedarf nach einer selbständigen Ausbildungseinrichtung besteht und die Ausbildung von Lehrstellenbewerbern im betreffenden Lehrberuf in betrieblichen Lehrverhältnissen nicht gewährleistet ist.
-(3) Die erstmalige Bewilligung ist unter Bedachtnahme auf die Lehrzeit der beantragten Lehrberufe auf die Dauer des längsten der beantragten Lehrberufe zu erteilen. Sodann ist die Bewilligung unbefristet zu erteilen.
-(4) Um die Bewilligung hat der Inhaber der Ausbildungseinrichtung anzusuchen und die für die Prüfung des Vorliegens der im Abs. 2 geforderten Voraussetzungen notwendigen Angaben zu machen und die erforderlichen Unterlagen vorzulegen.
-(5) Wenn die im Abs. 2 lit. a bis d genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Bewilligung unter Androhung des Entzuges oder der Nichtverlängerung der Bewilligung eine angemessene, höchstens ein Jahr dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Handel, Gewerbe und Industrie die Bewilligung zu entziehen oder nicht zu verlängern.
-(6) Auf die Inhaber einer Bewilligung gemäß Abs. 1, auf die dort in Ausbildung Stehenden und die Ausbildungsverhältnisse überhaupt, finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der §§ 17 und 18 mit der Maßgabe sinngemäß Anwendung, daß
-- a) kein Lehrvertrag abzuschließen ist und die Ausbildungsverhältnisse bei der bei der Landeskammer der gewerblichen Wirtschaft errichteten Lehrlingsstelle in Form einer Liste, die sämtliche im § 12 Abs. 3 geforderten Angaben enthalten muß, anzumelden sind und
-- b) die in einer besonderen selbständigen Ausbildungseinrichtung zurückgelegte Zeit der Ausbildung der Lehrzeit im betreffenden Lehrberuf gleichgestellt ist.
+**Überbetriebliche Lehrausbildung**
+§30. (1) Das Ausbilden von Personen in einem Lehrberuf in Ausbildungseinrichtungen, die weder von einem Lehrberechtigten geführt werden noch Schulen oder im §29 angeführte Anstalten sind, bedarf einer Bewilligung des Bundesministers für Wirtschaft und Arbeit, soweit nicht die Voraussetzungen des §30b vorliegen.
+(2) Die Bewilligung ist zu erteilen, wenn
+- 1. die Organisation und Ausstattung der Ausbildungseinrichtung unter Berücksichtigung einer allfälligen ergänzenden Ausbildung die Vermittlung aller für die praktische Erlernung des betreffenden Lehrberufes nötigen Fertigkeiten und Kenntnisse ermöglicht,
+- 2. für die erforderliche Anzahl von Personen, die die persönlichen Voraussetzungen für das Ausbilden von Lehrlingen besitzen, vorgesorgt ist,
+- 3. die Gestaltung der Ausbildung im Wesentlichen dem Berufsbild des betreffenden Lehrberufes und das Ausbildungsziel den in der Prüfungsordnung dieses Lehrberufes gestellten Anforderungen entspricht und die Ausbildung mit der Ablegung der Lehrabschlussprüfung abgeschlossen wird,
+- 4. glaubhaft gemacht wird, dass die Führung der Ausbildungseinrichtung für die erforderliche Ausbildungsdauer mit einem hohen Grad der Wahrscheinlichkeit sichergestellt ist, und
+- 5. für die Wirtschaft oder die Lehrstellenbewerber ein Bedarf nach einer Ausbildungseinrichtung besteht und die Ausbildung von Lehrstellenbewerbern im betreffenden Lehrberuf in betrieblichen Lehrverhältnissen nicht gewährleistet ist.
+(3) Die Bewilligung kann mit Auflagen erteilt werden, insbesondere über
+- 1. das Mindestausmaß der praktischen Ausbildung,
+- 2. das Mindest- oder Höchstausmaß ergänzender Ausbildungen,
+- 3. das Höchstausmaß betrieblicher Praktika,
+- 4. die Vermittlung von Fertigkeiten und Kenntnissen zur Bewerbung und
+- 5. die Verpflichtung zur Setzung gezielter Bemühungen zur Übernahme der auszubildenden Personen in ein betriebliches Lehrverhältnis gemäß den §§1 und 2.
+(4) Die erstmalige Bewilligung ist unter Bedachtnahme auf die Lehrzeit der beantragten Lehrberufe auf die Dauer des längsten der beantragten Lehrberufe zu erteilen. Sodann ist die Bewilligung unbefristet zu erteilen.
+(5) Um die Bewilligung hat der Inhaber der Ausbildungseinrichtung anzusuchen und die für die Prüfung des Vorliegens der im Abs.2 geforderten Voraussetzungen notwendigen Angaben zu machen und die erforderlichen Unterlagen vorzulegen.
+(6) Wenn die im Abs.2 Z1 bis 5 genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Bewilligung unter Androhung des Entzuges oder der Nichtverlängerung der Bewilligung eine angemessene, höchstens ein halbes Jahr dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Wirtschaft und Arbeit die Bewilligung zu entziehen oder nicht zu verlängern.
+(7) Auf die Inhaber einer Bewilligung gemäß Abs.1, auf die dort in Ausbildung Stehenden und die Ausbildungsverhältnisse finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der §§15a, 17, 17a und 18 mit der Maßgabe sinngemäß Anwendung, dass
+- 1. kein Lehrvertrag abzuschließen ist und die Ausbildungsverhältnisse bei der Lehrlingsstelle in Form einer Liste, die sämtliche im §12 Abs.3 geforderten Angaben enthalten muss, anzumelden sind und
+- 2. die in einer Ausbildungseinrichtung zurückgelegte Zeit der Ausbildung der Lehrzeit im betreffenden Lehrberuf gleichgestellt ist.
+(8) Personen, die in einer Ausbildungseinrichtung gemäß Abs.1 ausgebildet werden, sind in einem Lehrverhältnis stehenden Personen (Lehrlingen) im Sinne des §4 Abs.1 Z2 des Allgemeinen Sozialversicherungsgesetzes sowie hinsichtlich der Berufsschulpflicht gleichgestellt. Sie gelten als Lehrlinge im Sinne des Arbeitslosenversicherungsgesetzes1977, des Insolvenz-Entgeltsicherungsgesetzes sowie des Familienlastenausgleichsgesetzes und haben Anspruch auf eine Ausbildungsbeihilfe, die die Beitragsgrundlage für die Bemessung der Sozialversicherungsbeiträge bildet.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40044549","since":"2003-06-27","amended_by":"BGBl. I Nr. 79/2003"} -->
@@ -716,21 +813,30 @@ Besondere selbständige Ausbildungseinrichtungen
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten hat die Auszeichnung zu widerrufen, wenn diese trotz Abmahnung nicht der Vorschrift des Abs.1 entsprechend geführt wird oder wenn die Voraussetzungen für die Verleihung der Auszeichnung nach Abs.2 nicht mehr gegeben sind. Der Landes-Berufsausbildungsbeirat, die Landeskammer der gewerblichen Wirtschaft oder die Kammer für Arbeiter und Angestellte können den Widerruf der Auszeichnung beantragen.
 (4) Ausbildungsbetriebe (Ausbildungsstätten), denen die Auszeichnung nicht verliehen oder diese widerrufen worden ist, dürfen diese nicht führen.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR40044550","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR40099542","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Bundes-Berufsausbildungsbeirat
-§ 31. (1) Bei der Bundeskammer der gewerblichen Wirtschaft ist ein Bundes-Berufsausbildungsbeirat zu errichten, der aus zwölf Mitgliedern mit beschließender Stimme und aus zwei Mitgliedern mit beratender Stimme besteht. Niemand kann gleichzeitig dem Bundes-Berufsausbildungsbeirat und einem Landes-Berufsausbildungsbeirat als Mitglied oder Ersatzmitglied angehören.
+Überbetriebliche Lehrausbildung im Auftrag des Arbeitsmarktservice
+§30b. (1) Hat das Arbeitsmarktservice entsprechend den Richtlinien des Verwaltungsrates für die überbetriebliche Lehrausbildung, die den Bestimmungen des §30 vergleichbare Qualitätsstandards enthalten, eine Ausbildungseinrichtung mit der überbetrieblichen Lehrausbildung beauftragt, so ist für den Zeitraum der Beauftragung keine Bewilligung des Bundesministers für Wirtschaft und Arbeit gemäß §30 Abs.1 erforderlich.
+(2) Abs.1 gilt auch, wenn im Auftrag des Arbeitsmarktservice einzelne Personen zusätzlich auf einem Ausbildungsplatz in einer Ausbildungseinrichtung in einem bestimmten Lehrberuf ausgebildet werden und dadurch die Anzahl der für diesen Lehrberuf gemäß §30 bewilligten oder ursprünglich vertraglich vereinbarten Ausbildungsplätze überschritten wird.
+(3) §30 Abs.7 und 8 gelten auch für die überbetriebliche Lehrausbildung im Auftrag des Arbeitsmarktservice.
+(4) Das Arbeitsmarktservice hat den Bundesminister für Wirtschaft und Arbeit und den Bundes-Berufsausbildungsbeirat über die Beauftragung einer Ausbildungseinrichtung zu informieren.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40099546","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Bundes-Berufsausbildungsbeirat**
+§31. (1) Bei der Bundeskammer der gewerblichen Wirtschaft ist ein Bundes-Berufsausbildungsbeirat zu errichten, der aus zwölf Mitgliedern mit beschließender Stimme und aus zwei Mitgliedern mit beratender Stimme besteht. Niemand kann gleichzeitig dem Bundes-Berufsausbildungsbeirat und einem Landes-Berufsausbildungsbeirat als Mitglied oder Ersatzmitglied angehören.
 (2) Dem Beirat obliegt
 - a) die Erstattung von Gutachten, in welchen die Notwendigkeit der Erlassung oder Abänderung von Verordnungen auf Grund dieses Bundesgesetzes unter gleichzeitiger Bekanntgabe und Begründung von diesbezüglichen Vorschlägen aufgezeigt wird,
 - b) die Erstattung von Gutachten und Vorschlägen zu Fragen der durch dieses Bundesgesetz geregelten Berufsausbildung an den Bundesminister für wirtschaftliche Angelegenheiten,
 - c) die Erstattung von Gutachten und Vorschlägen zu Fragen der durch dieses Bundesgesetz geregelten Berufsausbildung an die Bundesschulbehörden und
-- d) die Erstattung von Gutachten im Verfahren über die Gleichhaltung von im Ausland abgelegten Lehrabschlußprüfungen, von in- und ausländischen Prüfungen oder Ausbildungen, die sich auf die Aufgabenbereiche gemäß § 29a Abs. 2 beziehen und über die Erteilung und Entziehung einer Bewilligung zur Ausbildung von Personen in besonderen selbständigen Ausbildungseinrichtungen.
-- e) (Anm.: aufgehoben durch BGBl. I Nr. 79/2003)
+- d) die Erstattung von Gutachten im Verfahren über die Gleichhaltung von im Ausland abgelegten Lehrabschlußprüfungen, von in- und ausländischen Prüfungen oder Ausbildungen, die sich auf die Aufgabenbereiche gemäß §29a Abs.2 beziehen und über die Erteilung und Entziehung einer Bewilligung zur Ausbildung von Personen in Ausbildungseinrichtungen gemäß §30.
+- e) (Anm.: aufgehoben durch BGBl.I Nr.79/2003)
 Bei der Erstattung von Gutachten hat der Beirat auf die Ergebnisse der Berufsbildungsforschung entsprechend Bedacht zu nehmen.
-(3) Wenn der Bundesminister für Handel, Gewerbe und Industrie die Erlassung oder Abänderung einer der im Abs. 2 lit. a angeführten Verordnungen beabsichtigt, hat er unter Setzung einer angemessenen, mindestens zweimonatigen Frist ein Gutachten des Beirates einzuholen und auf ein fristgerecht erstattetes Gutachten bei Erlassung der entsprechenden Verordnung Bedacht zu nehmen.
-(4) Der Bundesminister für Handel, Gewerbe und Industrie hat die Mitglieder mit beschließender Stimme sowie für jedes dieser Mitglieder ein Ersatzmitglied auf Grund von Vorschlägen zu bestellen, welche die Bundeskammer der gewerblichen Wirtschaft und der Österreichische Arbeiterkammertag für je sechs Mitglieder und Ersatzmitglieder zu erstatten haben. Je ein Mitglied und Ersatzmitglied, das von der Bundeskammer der gewerblichen Wirtschaft und vom Österreichischen Arbeiterkammertag vorgeschlagen wird, muß beruflich auf dem Gebiete des Eisenbahnwesens oder des Post- und Fernmeldewesens tätig sein. Die zwei Mitglieder mit beratender Stimme sowie für jedes dieser Mitglieder ein Ersatzmitglied hat der Bundesminister für Handel, Gewerbe und Industrie auf Grund von Vorschlägen des Bundesministers für Unterricht und Kunst aus dem Kreise der Berufsschullehrer zu bestellen. Ferner hat der Bundesminister für Handel, Gewerbe und Industrie aus dem Kreis der Mitglieder auf Vorschlag der Bundeskammer der gewerblichen Wirtschaft nach Anhörung des Österreichischen Arbeiterkammertages einen Vorsitzenden und auf Vorschlag des Österreichischen Arbeiterkammertages nach Anhörung der Bundeskammer der gewerblichen Wirtschaft einen weiteren Vorsitzenden zu bestellen. Die Vorsitzenden haben einander in der Vorsitzführung zu Beginn jeder Sitzung abzuwechseln.
-(4a) Der Bundesminister für wirtschaftliche Angelegenheiten hat, falls er entgegen einem Gutachten gemäß Abs. 2 lit. a oder b vorzugehen beabsichtigt oder entgegen einem Gutachten gemäß Abs. 2 lit. d entscheidet, dem Bundes-Berufsausbildungsbeirat die hiefür maßgebenden Gründe bekanntzugeben.
+(3) Wenn der Bundesminister für Handel, Gewerbe und Industrie die Erlassung oder Abänderung einer der im Abs.2 lit.a angeführten Verordnungen beabsichtigt, hat er unter Setzung einer angemessenen, mindestens zweimonatigen Frist ein Gutachten des Beirates einzuholen und auf ein fristgerecht erstattetes Gutachten bei Erlassung der entsprechenden Verordnung Bedacht zu nehmen.
+(4) Der Bundesminister für Handel, Gewerbe und Industrie hat die Mitglieder mit beschließender Stimme sowie für jedes dieser Mitglieder ein Ersatzmitglied auf Grund von Vorschlägen zu bestellen, welche die Bundeskammer der gewerblichen Wirtschaft und der Österreichische Arbeiterkammertag für je sechs Mitglieder und Ersatzmitglieder zu erstatten haben. Die zwei Mitglieder mit beratender Stimme sowie für jedes dieser Mitglieder ein Ersatzmitglied hat der Bundesminister für Handel, Gewerbe und Industrie auf Grund von Vorschlägen des Bundesministers für Unterricht und Kunst aus dem Kreise der Berufsschullehrer zu bestellen. Ferner hat der Bundesminister für Handel, Gewerbe und Industrie aus dem Kreis der Mitglieder auf Vorschlag der Bundeskammer der gewerblichen Wirtschaft nach Anhörung des Österreichischen Arbeiterkammertages einen Vorsitzenden und auf Vorschlag des Österreichischen Arbeiterkammertages nach Anhörung der Bundeskammer der gewerblichen Wirtschaft einen weiteren Vorsitzenden zu bestellen. Die Vorsitzenden haben einander in der Vorsitzführung zu Beginn jeder Sitzung abzuwechseln.
+(4a) Der Bundesminister für wirtschaftliche Angelegenheiten hat, falls er entgegen einem Gutachten gemäß Abs.2 lit.a oder b vorzugehen beabsichtigt oder entgegen einem Gutachten gemäß Abs.2 lit.d entscheidet, dem Bundes-Berufsausbildungsbeirat die hiefür maßgebenden Gründe bekanntzugeben.
 (5) Der Bundesminister für Handel, Gewerbe und Industrie hat ein Mitglied (Ersatzmitglied) abzuberufen, wenn das Mitglied (Ersatzmitglied) selbst oder die Stelle, welche es vorgeschlagen hat, dies beantragt, wenn es zum Mitglied (Ersatzmitglied) eines Landes-Berufsausbildungsbeirates bestellt wird oder wenn es nicht die Gewähr bietet, daß es seine Aufgaben zu erfüllen vermag; gleichzeitig ist ein anderes Mitglied (Ersatzmitglied) zu bestellen.
 (6) In Abwesenheit des Vorsitzenden, der bei dieser Sitzung die Vorsitzführung innehaben sollte, führt das an Lebensjahren älteste stimmberechtigte Mitglied (Ersatzmitglied), das anwesend ist und auf Grund eines Vorschlages derselben Stelle wie der abwesende Vorsitzende bestellt wurde, den Vorsitz im Beirat. Der Beirat ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß eingeladen worden und mindestens sieben Mitglieder (Ersatzmitglieder) mit beschließender Stimme anwesend sind. Ist ein Mitglied an der Teilnahme an einer Sitzung des Beirates verhindert, so hat es für die entsprechende Verständigung und Information eines Ersatzmitgliedes zu sorgen.
 (7) Für das Zustandekommen von Beschlüssen des Beirates ist Stimmeneinhelligkeit erforderlich; kommt keine Stimmeneinhelligkeit zustande, so hat der Vorsitzende dies dem Bundesminister für Handel, Gewerbe und Industrie mitzuteilen und dieser Mitteilung die übereinstimmende Ansicht von mindestens vier bei der Beschlußfassung anwesenden Mitgliedern (Ersatzmitgliedern) mit beschließender Stimme als deren Stellungnahme anzuschließen.
@@ -739,26 +845,26 @@ Bei der Erstattung von Gutachten hat der Beirat auf die Ergebnisse der Berufsbil
 (10) Die Mitglieder (Ersatzmitglieder) des Beirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beirates haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und allfälligen Teilprüfungen jederzeit beizuwohnen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40044551","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 31a","id":"NOR40099548","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Landes-Berufsausbildungsbeiräte
-§ 31a. (1) Bei jeder Lehrlingsstelle ist ein Landes-Berufsausbildungsbeirat zu errichten, der aus vier Mitgliedern mit beschließender Stimme besteht.
+**Landes-Berufsausbildungsbeiräte**
+§31a. (1) Bei jeder Lehrlingsstelle ist ein Landes-Berufsausbildungsbeirat zu errichten, der aus vier Mitgliedern mit beschließender Stimme besteht.
 (2) Dem Beirat obliegt
 - 1. Die Erstattung von Gutachten, Vorschlägen und Anregungen
   - a) über die Vorgangsweise bei der Durchführung der den Lehrlingsstellen übertragenen Aufgaben,
   - b) zur Durchführung der Lehrabschlußprüfungen, allfälliger Teilprüfungen und der Ausbilderprüfungen sowie Ausbilderkurse,
-  - c) im Zusammenhang mit den unterstützenden Maßnahmen der Lehrlingsstelle gemäß § 22 Abs. 9,
+  - c) im Zusammenhang mit den unterstützenden Maßnahmen der Lehrlingsstelle gemäß §22 Abs.9,
   - d) zu Ausbildungsmaßnahmen im Rahmen eines Ausbildungsverbundes, insbesondere zu dessen Förderung auf Landesebene,
   - e) über finanzielle Förderungsmaßnahmen in Ausbildungsangelegenheiten,
   - f) über die Durchführung von Ausbildungsversuchen im Bundesland;
-- 2. die Übermittlung von Anträgen und die Erstattung von Gutachten an den Bundes-Berufsausbildungsbeirat in Angelegenheiten, für die dieser Beirat zuständig ist, insbesondere in Verfahren gemäß § 30 und in Fragen der Durchführung eines Ausbildungsversuches;
+- 2. die Übermittlung von Anträgen und die Erstattung von Gutachten an den Bundes-Berufsausbildungsbeirat in Angelegenheiten, für die dieser Beirat zuständig ist, insbesondere in Verfahren gemäß §30 und in Fragen der Durchführung eines Ausbildungsversuches;
 - 3. die Erstattung eines Vorschlages für die Bestellung der Vorsitzenden der Prüfungskommissionen für die Lehrabschlußprüfung und für die Ausbilderprüfung;
 - 4. die Erstattung von Vorschlägen und Anregungen an die Landesschulbehörden in Berufsausbildungsangelegenheiten;
-- 5. die Erstattung von Gutachten gemäß § 8 Abs. 10 und 11, § 13 Abs. 1a, § 13 Abs. 2 lit. e und j, § 13 Abs. 5 und § 28 Abs. 3, die Einholung von Auskünften gemäß § 8a Abs. 5 sowie in begründeten Fällen die Einholung von Auskünften über den Stand des Eintragungsverfahrens gemäß § 20 Abs. 2 betreffend bestimmte Lehrverträge und die Erstattung von Vorschlägen zur Erledigung;
+- 5. die Erstattung von Gutachten gemäß §8 Abs.13 und 14, §13 Abs.1a, §13 Abs.2 lit.e und j, §13 Abs.5 und §28 Abs.3, die Einholung von Auskünften gemäß §8a Abs.5 sowie in begründeten Fällen die Einholung von Auskünften über den Stand des Eintragungsverfahrens gemäß §20 Abs.2 betreffend bestimmte Lehrverträge und die Erstattung von Vorschlägen zur Erledigung;
 - 6. die Erstattung von Gutachten, Vorschlägen und Anregungen in sonstigen Berufsausbildungsangelegenheiten im Bundesland;
-- 7. die Erstattung von Vorschlägen und Anregungen im Zusammenhang mit Beschwerden bezüglich der dem Lehrberechtigten im § 9 Abs. 8 auferlegten Pflichten;
+- 7. die Erstattung von Vorschlägen und Anregungen im Zusammenhang mit Beschwerden bezüglich der dem Lehrberechtigten im §9 Abs.8 auferlegten Pflichten;
 - 8. die Erstattung von Gutachten an die Lehrlingsstelle über die Erteilung und Entziehung einer Berechtigung, Ausbilderkurse zu führen;
-- 9. Anregung und Förderung der Zusammenarbeit zwischen den kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer sowie den Vertretern der Lehrbetriebe, der zuständigen Schulbehörde, des Bundeslandes, der Lehrlingsstellen der Wirtschaftskammer und des Arbeitsmarktservice für die Förderung der betrieblichen Ausbildung und für die Einrichtung von Ausbildungsverbundmaßnahmen (§ 2a) im Sinne des § 19a;
+- 9. Anregung und Förderung der Zusammenarbeit zwischen den kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer sowie den Vertretern der Lehrbetriebe, der zuständigen Schulbehörde, des Bundeslandes, der Lehrlingsstellen der Wirtschaftskammer und des Arbeitsmarktservice für die Förderung der betrieblichen Ausbildung und für die Einrichtung von Ausbildungsverbundmaßnahmen (§2a) im Sinne des §19a;
 - 10. das Stellen von Anträgen, mit denen die Verleihung einer öffentlichen Auszeichnung an Ausbildungsbetriebe mit außergewöhnlichen Leistungen in der Ausbildung von Lehrlingen und im Lehrlingswesen empfohlen wird.
 (3) Bei Einholung eines Gutachtens oder Vorschlages ist dem Beirat, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, eine angemessene, mindestens zweimonatige Frist zu setzen und auf fristgerecht erstattete Gutachten und Vorschläge des Beirates bei der Entscheidung Bedacht zu nehmen.
 (4) Der Landeshauptmann hat die Mitglieder des Landes-Berufsausbildungsbeirates sowie für jedes Mitglied ein Ersatzmitglied auf Grund von Vorschlägen zu bestellen, welche die Landeskammer der gewerblichen Wirtschaft und die Kammer für Arbeiter und Angestellte für je zwei Mitglieder und Ersatzmitglieder zu erstatten haben. Ferner hat der Landeshauptmann aus dem Kreis der Mitglieder auf Vorschlag der Landeskammer der gewerblichen Wirtschaft nach Anhörung der Kammer für Arbeiter und Angestellte einen Vorsitzenden und auf Vorschlag der Kammer für Arbeiter und Angestellte nach Anhörung der Landeskammer der gewerblichen Wirtschaft einen weiteren Vorsitzenden zu bestellen. Die Vorsitzenden haben einander in der Vorsitzführung zu Beginn jeder Sitzung abzuwechseln.
