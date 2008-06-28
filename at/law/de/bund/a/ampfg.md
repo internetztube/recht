@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094332","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40099658","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -26,7 +26,7 @@ Gebarung Arbeitsmarktpolitik
 sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§ 41 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr. 313/1994,
-- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG, nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, und nach dem Beschäftigungsförderungsgesetz (BeFG), BGBl. I Nr. 114/2005,
+- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG, nach dem Beschäftigungsförderungsgesetz (BeFG), BGBl. I Nr. 114/2005, und gemäß den §§ 19c und 19e des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969,
 - 3. für Leistungen nach dem AlVG,
 - 4. für Leistungen nach dem Sonderunterstützungsgesetz (SUG), BGBl. Nr. 642/1973,
 - 5. für Kurzarbeitsbeihilfen nach dem Arbeitsmarktförderungsgesetz (AMFG), BGBl. Nr. 31/1969,
