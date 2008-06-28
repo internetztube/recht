@@ -469,13 +469,13 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (2) Die Geschäftsordnung hat insbesondere eine weitestmögliche Delegierung der Entscheidungsbefugnisse auf die regionale Ebene vorzusehen. Weiters sind in die Geschäftsordnung Bestimmungen über Einberufung, Anwesenheits- und Abstimmungsquoren der Organe nach diesem Bundesgesetz, soweit dies nicht bereits im Gesetz geregelt ist, vorzusehen. In der Geschäftsordnung können bestimmte Geschäftsfälle, deren Erledigung sich der Verwaltungsrat vorbehalten will, genannt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12108628","since":"1994-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40099554","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-2. TEIL
-Aufgaben
-1. HAUPTSTÜCK
-Allgemeines
-Ziel und Aufgabenerfüllung
+**2. TEIL**
+**Aufgaben**
+**1. HAUPTSTÜCK**
+**Allgemeines**
+**Ziel und Aufgabenerfüllung**
 § 29. (1) Ziel des Arbeitsmarktservice ist, im Rahmen der Vollbeschäftigungspolitik der Bundesregierung zur Verhütung und Beseitigung von Arbeitslosigkeit unter Wahrung sozialer und ökonomischer Grundsätze im Sinne einer aktiven Arbeitsmarktpolitik auf ein möglichst vollständiges, wirtschaftlich sinnvolles und nachhaltiges Zusammenführen von Arbeitskräfteangebot und -nachfrage hinzuwirken, und dadurch die Versorgung der Wirtschaft mit Arbeitskräften und die Beschäftigung aller Personen, die dem österreichischen Arbeitsmarkt zur Verfügung stehen, bestmöglich zu sichern. Dies schließt die Sicherung der wirtschaftlichen Existenz während der Arbeitslosigkeit im Rahmen der gesetzlichen Bestimmungen ein.
 (2) Das Arbeitsmarktservice hat zur Erreichung dieses Zieles im Rahmen der gesetzlichen Bestimmungen Leistungen zu erbringen, die darauf gerichtet sind,
 - 1. auf effiziente Weise die Vermittlung von geeigneten Arbeitskräften auf Arbeitsplätze herbeizuführen, die möglichst eine den Vermittlungswünschen des Arbeitsuchenden entsprechende Beschäftigung bieten,
@@ -484,6 +484,7 @@ Ziel und Aufgabenerfüllung
 - 4. quantitative oder qualitative Ungleichgewichte zwischen Arbeitskräfteangebot und Arbeitskräftenachfrage zu verringern,
 - 5. die Erhaltung von Arbeitsplätzen, wenn sie im Sinne des Abs. 1 sinnvoll ist, zu ermöglichen und
 - 6. die wirtschaftliche Existenz der Arbeitslosen zu sichern.
+(3) Zu den Aufgaben des Arbeitsmarktservice gehört insbesondere auch die Sicherstellung von beruflichen Ausbildungsmöglichkeiten für Jugendliche durch Vermittlung auf geeignete Lehrstellen und ergänzende Maßnahmen wie die Beauftragung von Ausbildungseinrichtungen zur überbetrieblichen Lehrausbildung gemäß § 30b des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, oder von Ausbildungseinrichtungen gemäß § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. I Nr. 298/1990.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12108629","since":"1994-07-01"} -->
@@ -494,7 +495,7 @@ Ziel und Aufgabenerfüllung
 (3) Soweit das Arbeitsmarktservice Aufgaben gemäß Abs. 2 nicht selbst besorgen kann oder deren Besorgung unzweckmäßig oder unwirtschaftlich wäre, hat es dafür Vorsorge zu treffen, daß diese Aufgaben auf Grund vertraglicher Vereinbarungen, zB durch Übertragung an geeignete Einrichtungen oder Beteiligung an solchen, besorgt werden. Durch eine solche vertragliche Vereinbarung dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 des Datenschutzgesetzes nicht verletzt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12108630","since":"1994-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40099555","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Grundsätze bei der Aufgabenerfüllung**
 § 31. (1) Die Leistungen des Arbeitsmarktservice, die nicht im behördlichen Verfahren erbracht werden, kann jedermann bei allen Geschäftsstellen und Einrichtungen des Arbeitsmarktservice in Anspruch nehmen, die diese Leistungen anbieten, sofern dem die in Abs. 5 genannten Grundsätze nicht entgegenstehen.
@@ -507,6 +508,7 @@ Ziel und Aufgabenerfüllung
 - – die Erreichung höchstmöglicher Effizienz und Zweckmäßigkeit der Leistungserbringung
 erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind, soweit nicht ausdrücklich etwas anderes bestimmt ist, durch die regionalen Organisationen zu erbringen.
 (5) Bei allen Tätigkeiten hat das Arbeitsmarktservice auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit unter dem Gesichtspunkt der bestmöglichen Erreichung des in § 29 genannten Zieles Bedacht zu nehmen. Zur Bewertung der Effizienz der Tätigkeit des Arbeitsmarktservice ist ein internes Controlling einzurichten.
+(6) Das Arbeitsmarktservice hat insbesondere bei Vorhaben betreffend die Sicherstellung von beruflichen Ausbildungsmöglichkeiten für Jugendliche gemäß § 29 Abs. 3 auf unterschiedliche Bedürfnisse in den einzelnen Bundesländern Bedacht zu nehmen und zur bestmöglichen Erfüllung der Aufgaben die Mitwirkung und angemessene finanzielle Beteiligung des jeweiligen Bundeslandes anzustreben.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40066208","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -539,9 +541,9 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 - 2. Beihilfen nach Maßgabe der Bestimmungen der §§ 34 bis 38.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12108633","since":"1994-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR40099556","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Beihilfen
+**Beihilfen**
 § 34. (1) Sofern Dienstleistungen im Sinne des § 32 zur Erfüllung der sich aus § 29 ergebenden Aufgaben nicht ausreichen, sind unter Beachtung der im § 31 Abs. 5 erster Satz genannten Grundsätze einmalige oder wiederkehrende finanzielle Leistungen an und für Personen (Beihilfen) nach Maßgabe der folgenden Bestimmungen zu erbringen.
 (2) Solche Beihilfen dienen im besonderen dem Zweck
 - 1. die Überwindung von kostenbedingten Hindernissen der Arbeitsaufnahme,
@@ -553,7 +555,17 @@ Beihilfen
 (5) Sofern für Dienstleistungen gemäß § 32 Abs. 3 die entsprechenden Einrichtungen nicht oder nicht im erforderlichen Ausmaß vorhanden sind, können Beihilfen für entsprechende Errichtungs-, Erweiterungs- oder Ausstattungsinvestitionen gewährt werden.
 (6) Für Hochschulausbildungen oder Ausbildungen an einer Lehranstalt, deren Lehrprogramme zu staatlich anerkannten Lehrzielen führen, dürfen keine Beihilfen des Arbeitsmarktservice zuerkannt werden. Diese Bestimmung gilt nicht, soweit der Verwaltungsrat im Hinblick auf die besonders schwierige Lage auf dem Arbeitsmarkt in Ermangelung eines anderen geeigneten Beitrages zur dauerhaften Lösung des Arbeitsplatzproblems solche finanziellen Leistungen für bestimmte Personengruppen im Sinne des § 31 Abs. 3 für zulässig erklärt hat. Allfällige Schülerbeihilfen, Studienbeihilfen und andere für den gleichen Zweck gewährte Zuwendungen sind bei der Zuerkennung derartiger finanzieller Leistungen zu berücksichtigen.
 (7) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Beihilfen festzulegen. Dabei ist auf die arbeitsmarktpolitischen Zielvorgaben des Bundesministers für Arbeit und Soziales (§ 59 Abs. 2) Bedacht zu nehmen.
-(8) Beihilfen gelten nicht als Entgelt im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223.
+(8) Beihilfen gelten nicht als Entgelt im Sinne des Umsatzsteuergesetz 1994, BGBl. I Nr. 663.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40099557","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Kombilohn**
+§ 34a. (1) Zur Förderung der Beschäftigungsaufnahme von Personen mit verminderten Eingliederungschancen in den Arbeitsmarkt können Beihilfen im Sinne des § 34 an und für arbeitslose Personen als Kombilohn gewährt werden.
+(2) Die Beihilfe hat für den Arbeitnehmer einen ausreichenden Anreiz für die Annahme einer Beschäftigung zu bieten. Die Beihilfe an den Arbeitnehmer gilt für die Sozialversicherung als Beihilfe zur Deckung des Lebensunterhaltes.
+(3) An den Arbeitgeber kann eine Beihilfe in Form eines Zuschusses in der Höhe eines Teiles des Bruttoentgeltes gewährt werden.
+(4) Der Verwaltungsrat hat auf Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen des Kombilohnes festzulegen. Die Richtlinie hat insbesondere die Höchstdauer der Beihilfengewährung und eine Entgeltobergrenze festzulegen und die Berücksichtigung von Sonderzahlungen bei der Gewährung der Beihilfe vorzusehen. Die Richtlinie bedarf der Bestätigung des Bundesministers für Wirtschaft und Arbeit.
+(5) Das Arbeitsmarktservice hat für eine Evaluierung des Kombilohnes zu sorgen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40066209","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -625,6 +637,15 @@ Besondere Vorschriften für Beihilfen zum Solidaritätsprämienmodell
 
 **Betreuungsplan**
 § 38c. Die regionale Geschäftsstelle hat für jede arbeitslose Person einen Betreuungsplan zu erstellen, der ausgehend vom zu erwartenden Betreuungsbedarf insbesondere die Art und Weise der Betreuung und die in Aussicht genommenen Maßnahmen sowie eine Begründung für die beabsichtigte Vorgangsweise enthält. Im Betreuungsplan ist insbesondere auf die gemäß § 9 Abs. 1 bis 3 AlVG maßgeblichen Gesichtspunkte Bedacht zu nehmen. Bei der Vermittlung und bei Maßnahmen zur Verbesserung der Vermittlungschancen ist von den auf dem Arbeitsmarkt verwertbaren Qualifikationen (Kenntnissen und Fertigkeiten beruflicher und fachlicher Natur) der arbeitslosen Person auszugehen und sind diese nach Möglichkeit zu erhalten oder bei Bedarf zu erweitern. Bei Änderung der für die Eingliederung in den Arbeitsmarkt bedeutsamen Umstände ist der Betreuungsplan entsprechend anzupassen. Die regionale Geschäftsstelle hat ein Einvernehmen mit der arbeitslosen Person über den Betreuungsplan anzustreben. Kann ein Einvernehmen nicht erzielt werden, ist der Betreuungsplan von der regionalen Geschäftsstelle unter weitestmöglicher Berücksichtigung der Interessen der arbeitslosen Person einseitig festzulegen. Der Betreuungsplan ist der arbeitslosen Person zur Kenntnis zu bringen. Auf einen bestimmten Betreuungsplan oder auf Maßnahmen, die im Betreuungsplan in Aussicht genommen sind, besteht kein Rechtsanspruch. Der Verwaltungsrat hat eine Richtlinie zur Gewährleistung einer einheitlichen Vorgangsweise bei der Erstellung und Anpassung von Betreuungsplänen zu erlassen.
+
+## § 38e
+<!-- {"label":"§ 38e","id":"NOR40099559","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+
+**Vermittlung eines Ausbildungsplatzes**
+§ 38e. Das Arbeitsmarktservice hat einem Lehrling, der die Fortsetzung seiner Ausbildung anstrebt, innerhalb von drei Monaten nach Erhalt der Information über die Beendigung des Lehrverhältnisses einen Ausbildungsplatz zu vermitteln. Der Ausbildungsplatz soll nach Maßgabe der Möglichkeiten eine Fortsetzung der Ausbildung im bisher erlernten Lehrberuf, in einem demselben Berufsbereich angehörenden Lehrberuf oder in einem anderen vom Jugendlichen gewünschten Lehrberuf ermöglichen. Für die Fortführung der Ausbildung kommen folgende vom Arbeitsmarktservice zu vermittelnde Ausbildungsplätze in Betracht:
+- 1. eine Lehrstelle bei einem Lehrberechtigten gemäß § 2 BAG oder gemäß § 2 Abs. 1 des land- und forstwirtschaftlichen Berufsausbildungsgesetzes,
+- 2. ein Ausbildungsplatz im Rahmen einer überbetrieblichen Lehrausbildung,
+- 3. eine Ausbildung durch eine sonstige Maßnahme, sofern die Vermittlung der wesentlichen Inhalte des Berufsbildes des betreffenden Lehrberufs gewährleistet ist und das Ausbildungsziel im Wesentlichen den in der Prüfungsordnung dieses Lehrberufes gestellten Anforderungen entspricht.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12112683","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
