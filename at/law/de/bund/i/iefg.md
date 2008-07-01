@@ -13,10 +13,12 @@ language_status: "official"
 # IEF-Service-GmbH-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40019573","since":"2001-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40099711","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-**IAF-Service GmbH**
-§ 1. Zur Besorgung der bisher von den Bundesämtern für Soziales und Behindertenwesen wahrgenommenen Aufgaben auf dem Gebiet der Insolvenz-Entgeltsicherung und zur Betriebsführung und Besorgung aller Geschäfte des Insolvenz-Ausfallgeld-Fonds (§ 3) wird unter dem Firmenwortlaut “IAF-Service GmbH” die Insolvenz-Ausfallgeld-Fonds Service Gesellschaft mit beschränkter Haftung errichtet.
+**IEF-Service GmbH**
+§ 1. (1) Zur Besorgung der bisher von den Bundesämtern für Soziales und Behindertenwesen wahrgenommenen Aufgaben auf dem Gebiet der Insolvenz-Entgeltsicherung und zur Betriebsführung und Besorgung aller Geschäfte des Insolvenz-Ausfallgeld-Fonds (§ 3) wird unter dem Firmenwortlaut „IAF-Service GmbH“ die Insolvenz-Ausfallgeld-Fonds Service Gesellschaft mit beschränkter Haftung errichtet.
+(2) Die gemäß Abs. 1 unter dem Firmenwortlaut „IAF-Service GmbH“ errichtete Gesellschaft erhält ab 1. Juli 2008 die Bezeichnung „Insolvenz-Entgelt-Fonds-Service Gesellschaft mit beschränkter Haftung“ und den Firmenwortlaut „IEF-Service GmbH“.
+(3) Die Gesellschaft ist berechtigt, das Bundeswappen zu führen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40019574","since":"2001-08-01"} -->
@@ -26,21 +28,21 @@ language_status: "official"
 (2) Das Stammkapital der Gesellschaft beträgt Nominale 70 000 Euro und ist zur Gänze bar einzuzahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40019575","since":"2001-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40099712","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Unternehmensgegenstand und Aufgaben**
 § 3. (1) Unternehmensgegenstand der Gesellschaft ist die Besorgung von Aufgaben auf dem Gebiet der Insolvenz-Entgeltsicherung. Die Aufgabenbesorgung hat in den vom Gesetz bestimmten Fällen hoheitlich, sonst in den Formen des Privatrechts zu erfolgen.
 (2) Hoheitlich hat die Gesellschaft jene Aufgaben zu vollziehen, die nach dem Insolvenz-Entgeltsicherungsgesetz (IESG), BGBl. Nr. 324/1977, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 142/2000, am 31. Juli 2001 von den Bundesämtern für Soziales und Behindertenwesen hoheitlich zu vollziehen sind sowie jene Angelegenheiten, die ihr nach In-Kraft-Treten dieses Bundesgesetzes ausdrücklich zum hoheitlichen Vollzug zugewiesen werden.
-(3) In den Formen des Privatrechts hat die Gesellschaft insbesondere die Betriebsführung und die Besorgung aller Geschäfte des Insolvenz-Ausfallgeld-Fonds zu vollziehen.
-(4) Der Insolvenz-Ausfallgeld-Fonds handelt in allen Angelegenheiten durch die Gesellschaft. Anderes gilt nur für den Fall von Streitigkeiten zwischen dem Insolvenz-Ausfallgeld-Fonds und der Gesellschaft; in einem solchen Fall hat der Bundesminister für Wirtschaft und Arbeit für den Insolvenz-Ausfallgeld-Fonds eine alternative Vertretung zu bestimmen.
+(3) In den Formen des Privatrechts hat die Gesellschaft insbesondere die Betriebsführung und die Besorgung aller Geschäfte des Insolvenz-Entgelt-Fonds zu vollziehen.
+(4) Der Insolvenz-Entgelt-Fonds handelt in allen Angelegenheiten durch die Gesellschaft. Anderes gilt nur für den Fall von Streitigkeiten zwischen dem Insolvenz-Entgelt-Fonds und der Gesellschaft; in einem solchen Fall hat der Bundesminister für Wirtschaft und Arbeit für den Insolvenz-Entgelt-Fonds eine alternative Vertretung zu bestimmen.
 (5) Für die in den Abs. 2 und 3 ausdrücklich bezeichneten Aufgaben besteht Betriebspflicht.
 (6) Die Gesellschaft ist neben den in Abs. 3 bezeichneten Angelegenheiten zu allen Leistungen, Geschäften und Maßnahmen berechtigt, die zur Erreichung ihres Unternehmensgegenstandes notwendig oder nützlich erscheinen, insbesondere zur Gründung von Tochtergesellschaften und zum Erwerb, Halten, Verwalten und Veräußern von Beteiligungen. Die Erfüllung der in den Abs. 2 und 3 ausdrücklich bezeichneten Angelegenheiten darf dadurch nicht beeinträchtigt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40019576","since":"2001-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40099713","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Aufwandersatz**
-§ 4. (1) Der Insolvenz-Ausfallgeld-Fonds ist verpflichtet, jenen Aufwand zu tragen, welcher der Gesellschaft aus der Betriebspflicht des § 3 Abs. 5 entsteht, und die damit in Zusammenhang stehenden Liquiditätserfordernisse der Gesellschaft im vorhinein sicherzustellen.
+§ 4. (1) Der Insolvenz-Entgelt-Fonds ist verpflichtet, jenen Aufwand zu tragen, welcher der Gesellschaft aus der Betriebspflicht des § 3 Abs. 5 entsteht, und die damit in Zusammenhang stehenden Liquiditätserfordernisse der Gesellschaft im vorhinein sicherzustellen.
 (2) Die in § 3 Abs. 2 und 3 ausdrücklich bezeichneten Angelegenheiten hat die Gesellschaft ohne Gewinnaufschlag zu besorgen.
 
 ## § 5
@@ -165,10 +167,10 @@ language_status: "official"
 (2) Soweit die Gesellschaft in hoheitlicher Vollziehung der Gesetze tätig ist, ist ihre Tätigkeit dem öffentlichen Bereich gemäß § 5 Abs. 1 und 2 DSG 2000 zuzurechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40019592","since":"2001-08-01"} -->
+<!-- {"label":"§ 20","id":"NOR40099714","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Überleitung der Bediensteten**
-§ 20. (1) Für Beamte gemäß Abs. 2 bis 4 wird bei der Gesellschaft das “Amt der IAF Service GmbH” eingerichtet, das dem Bundesminister für Wirtschaft und Arbeit unmittelbar nachgeordnet ist. Dieses wird von dem für Personalangelegenheiten zuständigen Geschäftsführer der Gesellschaft geleitet, der in dieser Funktion an die Weisungen des Bundesministers für Wirtschaft und Arbeit gebunden ist. Für diese Beamten ist der Bundesminister für Wirtschaft und Arbeit Dienstbehörde erster Instanz.
+§ 20. (1) Für Beamte gemäß Abs. 2 bis 4 wird bei der Gesellschaft das „Amt der IAF Service GmbH“ eingerichtet, das dem Bundesminister für Wirtschaft und Arbeit unmittelbar nachgeordnet ist. Dieses wird von dem für Personalangelegenheiten zuständigen Geschäftsführer der Gesellschaft geleitet, der in dieser Funktion an die Weisungen des Bundesministers für Wirtschaft und Arbeit gebunden ist. Für diese Beamten ist der Bundesminister für Wirtschaft und Arbeit Dienstbehörde erster Instanz.
 (2) Beamte, die bei In-Kraft-Treten dieses Bundesgesetzes den Geschäftsabteilungen W6 oder N5 des Bundesamts für Soziales und Behindertenwesen Wien Niederösterreich Burgenland oder dem Referat IESG des Bundesamts für Soziales und Behindertenwesen Salzburg angehören, sind mit In-Kraft-Treten dieses Bundesgesetzes für die Dauer ihres Dienststandes zum Amt der IAF Service GmbH versetzt. Die Bestimmungen der Reisegebührenvorschrift, BGBl. Nr. 133/1955, sind auf diese Versetzungen nicht anzuwenden.
 (3) Beamte der Geschäftsabteilung B5 des Bundesamts für Soziales und Behindertenwesen Wien Niederösterreich Burgenland, der Geschäftsabteilung 5 des Bundesamts für Soziales und Behindertenwesen Kärnten, der Geschäftsabteilung 3 des Bundesamts für Soziales und Behindertenwesen Oberösterreich, der Geschäftsabteilung 3 des Bundesamts für Soziales und Behindertenwesen Steiermark, der Geschäftsabteilung 4 des Bundesamts für Soziales und Behindertenwesen Tirol oder der Abteilung 1 des Bundesamts für Soziales und Behindertenwesen Vorarlberg, die bei In-Kraft-Treten dieses Bundesgesetzes zumindest überwiegend Aufgaben besorgen, die durch dieses Bundesgesetz der Gesellschaft übertragen werden, sind mit Bescheid des Bundesministers für Soziale Sicherheit und Generationen für die Dauer ihres Dienststandes zum Amt der IAF Service GmbH zu versetzen. Dieser Bescheid ist längstens innerhalb von vier Wochen nach Errichtung der Gesellschaft zu erlassen. Die Bestimmungen der Reisegebührenvorschrift sind auf diese Versetzungen nicht anzuwenden.
 (4) Beamte der Abteilung VI/C/11 des Bundesministeriums für Wirtschaft und Arbeit, die bei In-Kraft-Treten dieses Bundesgesetzes zumindest überwiegend Aufgaben besorgen, die durch dieses Bundesgesetz der Gesellschaft übertragen werden, sind mit Bescheid des Bundesministers für Wirtschaft und Arbeit zum Amt der IAF Service GmbH zu versetzen. Dieser Bescheid ist längstens innerhalb von vier Wochen nach Errichtung der Gesellschaft zu erlassen. Die Bestimmungen der Reisegebührenvorschrift sind auf diese Versetzungen nicht anzuwenden.
@@ -177,6 +179,7 @@ language_status: "official"
 (7) Die Beamten gemäß Abs. 2 bis 4 haben, wenn sie innerhalb von fünf Jahren nach dem In-Kraft-Treten dieses Bundesgesetzes ihren Austritt aus dem Bundesdienst erklären, Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Gesellschaft oder einer Gesellschaft, an der die Gesellschaft zumindest mehrheitlich beteiligt ist, und zwar mit Wirksamkeit von dem dem Austritt folgenden Monatsersten an und nach den zu diesem Zeitpunkt für neu eintretende Arbeitnehmer gültigen Bestimmungen. Die beim Bund verbrachte Dienstzeit ist dabei für alle dienstzeitabhängigen Ansprüche anzurechnen.
 (8) Für Beamte gemäß Abs. 2 bis 4 gilt das ArbeitnehmerInnenschutzgesetz (ASchG), BGBl. Nr. 450/1994.
 (9) Für Beamte gemäß Abs. 2 bis 4 hat die Gesellschaft dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen sowie einen Beitrag zur Deckung des Pensionsaufwandes zu leisten, der 31,8 vH des Aufwands an Aktivbezügen beträgt (Deckungsbeitrag). Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind mit Ausnahme der besonderen Pensionsbeiträge anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten gemäß § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956, ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Ausmaß. Die sonstigen Zahlungen an den Bund sind jeweils am Ende des betreffenden Monats fällig.
+(10) Das „Amt der IAF-Service GmbH“ erhält ab 1. Juli 2008 die Bezeichnung „Amt der IEF-Service GmbH“.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40019593","since":"2001-08-01"} -->
