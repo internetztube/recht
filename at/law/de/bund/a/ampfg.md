@@ -43,7 +43,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043999","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40099659","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Arbeitslosenversicherungsbeitrag
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Versicherungspflicht nach den Bestimmungen der §§ 1 bis 3 des Arbeitslosenversicherungsgesetzes 1977 unterliegen, und deren Dienstgebern eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der nach dem Allgemeinen Sozialversicherungsgesetz geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 des ASVG in der Pensionsversicherung festgelegten Höchstbeitragsgrundlage.
@@ -55,8 +55,8 @@ Arbeitslosenversicherungsbeitrag
 - a) wenn der Beitrag vom Dienstgeber, der die Vorrechte der Exterritorialität genießt, oder dem im Zusammenhang mit einem zwischen staatlichen Vertrag oder der Mitgliedschaft Österreichs bei internationalen Organisationen besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet wird,
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
-(7) Für Bedienstete gemäß § 1 Abs. 7 AlVG beträgt der Arbeitslosenversicherungsbeitrag ab 1. Jänner 2000 2 vH, ab 1. Jänner 2001 4 vH und ab 1. Jänner 2002 den für die übrigen Versicherten festgesetzten Prozentsatz.
-(8) Für Frauen, die das 56. Lebensjahr und für Männer, die das 58. Lebensjahr vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des folgenden Kalendermonates aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
+(7) Für Lehrlinge, die in einer Ausbildungseinrichtung gemäß § 8b Abs. 14, § 30 oder § 30b BAG oder § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 198/1990, ausgebildet werden, ist der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
+(8) Für Personen, die das 57. Lebensjahr vollendet haben oder das 56. Lebensjahr vor dem 1. Juli 2008 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108423","since":"1995-01-01"} -->
