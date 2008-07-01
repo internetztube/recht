@@ -175,12 +175,12 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (6) Der Beschäftiger von aus dem Europäischen Wirtschaftsraum überlassenen Arbeitskräften hat Aufzeichnungen gemäß Abs. 2 Z 1 und 3 zu führen, diese Aufzeichnungen sowie Ausfertigungen der schriftlichen Bestätigungen gemäß § 12 Abs. 1 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren und die Verpflichtungen gemäß Abs. 4 Z 1 und 3, geordnet nach Staaten, zu erfüllen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12103819","since":"1988-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40099716","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Bürgschaft**
 § 14. (1) Der Beschäftiger haftet für die gesamten der überlassenen Arbeitskraft für die Beschäftigung in seinem Betrieb zustehenden Entgeltansprüche und die entsprechenden Dienstgeber- und Dienstnehmerbeiträge zur Sozialversicherung als Bürge (§ 1355 des ABGB).
 (2) Hat der Beschäftiger seine Verpflichtungen aus der Überlassung bereits dem Überlasser nachweislich erfüllt, haftet er nur als Ausfallsbürge (§ 1356 des ABGB).
-(3) Bei Insolvenz des Überlassers entfällt die Haftung des Beschäftigers als Bürge, wenn die überlassene Arbeitskraft Anspruch auf Insolvenz-Ausfallgeld nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, hat, soweit dadurch die Befriedigung der in Abs. 1 erwähnten Ansprüche tatsächlich gewährleistet ist.
+(3) Bei Insolvenz des Überlassers entfällt die Haftung des Beschäftigers als Bürge, wenn die überlassene Arbeitskraft Anspruch auf Insolvenz-Entgelt nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, hat, soweit dadurch die Befriedigung der in Abs. 1 erwähnten Ansprüche tatsächlich gewährleistet ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40029990","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
