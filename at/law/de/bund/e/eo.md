@@ -1045,12 +1045,12 @@ Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle 
 (2) Dem betreibenden Gläubiger kann zugleich der Erlag eines Kostenvorschusses binnen einer mindestens vierwöchigen Frist zur Deckung der Mindestentlohnung des Zwangsverwalters aufgetragen werden.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12021022","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 99","id":"NOR40096257","since":"2008-07-01","amended_by":"BGBl. I Nr. 37/2008"} -->
 
-§. 99.
-(1) Sobald das Executionsgericht eine Zwangsverwaltung bewilligt oder um den Vollzug einer bewilligten Zwangsverwaltung ersucht wird, hat es einen Verwalter zu ernennen und den Verpflichteten zu verständigen, dass er sich jeder Verfügung über die von der Execution betroffenen Erträgnisse zu enthalten habe und sich an der Geschäftsführung des Verwalters gegen dessen Willen nicht betheiligen dürfe.
-(2) Dieser Beschluss ist dem betreibenden Gläubiger, dem Verpflichteten, dem ernannten Verwalter und den öffentlichen Organen, welche zur Eintreibung der von der Liegenschaft zu entrichtenden Steuern samt Zuschlägen, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufen sind, zuzustellen. Zugleich hat das Executionsgericht anzuordnen, dass die Liegenschaft dem Verwalter durch das Vollstreckungsorgan zur Verwaltung und Einziehung der Erträgnisse übergeben werde.
-(3) Wird gegen den Miteigenthümer einer Liegenschaft die Zwangsverwaltung des ihm zustehenden Liegenschaftsantheiles bewilligt, so sind nebst den in Absatz 2 bezeichneten Personen und Behörden auch die übrigen Miteigenthümer von dem Beschlusse des Executionsgerichtes zu verständigen. Die Übergabe der Liegenschaft an den Verwalter findet in diesem Falle nur nach Maßgabe der dem Verpflichteten zustehenden Besitzrechte statt.
+**Bestellung des Zwangsverwalters und Übernahme der Liegenschaft**
+§ 99. (1) Sobald der Kostenvorschuss erlegt ist, hat das Exekutionsgericht einen Verwalter zu bestellen und den Verpflichteten zu verständigen, dass er sich jeder Verwaltungshandlung, insbesondere jeder Verfügung über die von der Exekution betroffenen Erträgnisse, zu enthalten habe und sich an der Geschäftsführung des Verwalters gegen dessen Willen nicht beteiligen dürfe.
+(2) Der Beschluss nach Abs. 1 ist dem betreibenden Gläubiger, dem Verpflichteten, dem Verwalter und den öffentlichen Organen, die zur Eintreibung der von der Liegenschaft zu entrichtenden Steuern samt Zuschlägen, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufen sind, zuzustellen und unter Angabe der Person des Verpflichteten und der zu verwaltenden Liegenschaft in der Ediktsdatei öffentlich bekannt zu machen. Zugleich hat das Exekutionsgericht dem Verpflichteten aufzutragen, die Liegenschaft dem Verwalter zu übergeben. Wurde die Zwangsverwaltung hinsichtlich eines Liegenschaftsanteils, mit dem nicht Wohnungseigentum verbunden ist, bewilligt, so sind auch die übrigen Miteigentümer zu verständigen.
+(3) Kommt der Verpflichtete dem Auftrag nach Abs. 2 nicht nach, so kann das Exekutionsgericht auf Ersuchen des Verwalters anordnen, dass die Liegenschaft dem Verwalter durch das Vollstreckungsorgan zur Verwaltung und Einziehung der Erträgnisse übergeben wird.
 
 ## § 99a
 <!-- {"label":"§ 99a","id":"NOR40096258","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
@@ -1170,7 +1170,7 @@ Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle 
 (4) Die vom Zwangsverwalter bekannt gegebenen Umstände sind, wenn sie das Gericht nicht zum Anlass nimmt, um den Zwangsverwalter zu entheben, den Parteien weiterzuleiten.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40096819","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 108","id":"NOR40096270","since":"2008-07-01"} -->
 
 Bestellung eines anderen Verwalters - Enthebung
 § 108. (1) Der betreibende Gläubiger und der Verpflichtete können innerhalb von 14 Tagen nach Zustellung des Beschlusses über die Bestellung des Zwangsverwalters und der vom Zwangsverwalter bekannt gegebenen Umstände nach § 107 Abs. 4 dessen Enthebung beantragen. Der Enthebungsantrag ist zu begründen. Sofern dies rechtzeitig möglich ist, hat der Entscheidung über den Antrag die Einvernehmung des Verwalters und, je nach der Person des Antragstellers, des Verpflichteten oder des betreibenden Gläubigers vorauszugehen.
@@ -1326,7 +1326,7 @@ Die Bewilligung der Zwangsverwaltung ist auf die bei Anmerkung der Zwangsverwalt
 Die Vertheilung der nach Abzug der unmittelbar berichtigten Auslagen (§. 120) erübrigenden Erträgnisse (Ertragsüberschüsse) hat in der Regel nach Erledigung jeder einzelnen Verwaltungsrechnung stattzufinden. Das Gericht kann jedoch solche Verteilungen beim Vorhandensein hinreichender Zahlungsmittel auf Antrag während des Laufes einer Rechnungsperiode nach einer Zwischenrechnung oder, wenn die Einleitung einer besonderen Verteilungsverhandlung wegen der Geringfügigkeit der jährlichen Ertragsüberschüsse dem Gericht unzweckmäßig erscheint und die Rechte der Gläubiger durch eine solche Aufschiebung nicht leiden, auf Antrag oder von Amts wegen erst nach Verstreichen mehrerer Rechnungsperioden vornehmen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40096429","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 123","id":"NOR40096430","since":"2008-07-01","amended_by":"BGBl. I Nr. 37/2008"} -->
 
 Verteilungstagsatzung
 § 123. (1) Zur Verhandlung über die Verteilung hat das Gericht eine Tagsatzung anzuberaumen. Zu dieser sind außer dem Verpflichteten und dem betreibenden Gläubiger alle Personen zu laden, für welche nach den dem Gerichte vorliegenden Ausweisen auf der Liegenschaft oder auf den an der Liegenschaft haftenden Rechten zu Geldleistungen verpflichtende Forderungen und Rechte begründet sind.
@@ -3021,7 +3021,7 @@ Exekution auf Geldforderungen.
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
 ## § 290a
-<!-- {"label":"§ 290a","id":"NOR40009614","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 290a","id":"NOR40099726","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Beschränkt pfändbare Forderungen
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
