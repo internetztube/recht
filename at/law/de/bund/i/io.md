@@ -1189,11 +1189,11 @@ Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsfüh
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40070485","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 104","id":"NOR40099724","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Einbringung und Behandlung der Anmeldungen.
 §104.
-(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Ausfallgeld-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
+(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Konkurs einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
 (3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
