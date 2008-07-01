@@ -36,11 +36,10 @@ language_status: "official"
 § 3. Die Vereinsbehörden erster Instanz haben die gemäß § 16 Abs. 1 Z 1 bis 17 VerG verarbeiteten Daten unverzüglich dem Bundesminister für Inneres als Betreiber des ZVR und Dienstleister im Weg der Datenfernübertragung zu überlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40062676","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40099382","since":"2008-07-01","amended_by":"BGBl. II Nr. 218/2008"} -->
 
-Abfrageberechtigung
-§ 4. (1) Unbeschadet der Bestimmungen des Abs. 2 ist der Bundesminister für Inneres ermächtigt, jedermann die gebührenfreie Abfrage der im ZVR verarbeiteten Daten gemäß § 16 Abs. 1 Z 1 bis 7, 10 bis 13 und 16 VerG eines nach seinem Namen oder seiner ZVR-Zahl bestimmten Vereins, für den keine Auskunftssperre gemäß § 17 Abs. 4 VerG besteht, im Weg des Datenfernverkehrs zu eröffnen (Online-Einzelabfrage).
-(2) Ein Antrag oder Verlangen gemäß § 19 Abs. 2 VerG ist im Wege des namhaft gemachten Verantwortlichen (§ 5) schriftlich an den Betreiber zu richten und hat überdies den Hinweis zu enthalten, dass die beantragende oder verlangende Stelle die notwendigen technischen und organisatorischen Vorgaben des Betreibers für die Einräumung einer Abfrageberechtigung zustimmend zur Kenntnis genommen hat, die dieser allgemein zugänglich zur Verfügung stellt.
+**Abfrageberechtigung**
+§ 4. Ein Antrag oder Verlangen gemäß § 19 Abs. 2 VerG ist im Wege des namhaft gemachten Verantwortlichen (§ 5) schriftlich an den Betreiber zu richten und hat überdies den Hinweis zu enthalten, dass die beantragende oder verlangende Stelle die notwendigen technischen und organisatorischen Vorgaben des Betreibers für die Einräumung einer Abfrageberechtigung zustimmend zur Kenntnis genommen hat, die dieser allgemein zugänglich zur Verfügung stellt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40062677","since":"2006-01-01"} -->
@@ -56,11 +55,10 @@ Abfrageberechtigung
 § 6. Der gemäß § 5 benannte Verantwortliche hat in seinem Zuständigkeitsbereich die Zugriffsberechtigungen für das ZVR für die einzelnen Zugriffsberechtigten individuell zuzuweisen und dem Betreiber auf Verlangen Zugriff auf Verzeichnisse der Zugriffsberechtigten im Wege des Datenfernverkehrs zu gewähren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062679","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40099383","since":"2008-07-01","amended_by":"BGBl. II Nr. 218/2008"} -->
 
-Abfragemodalität
-§ 7. (1) Für eine Abfrage aus dem ZVR ist der gesuchte Verein nach seinem Namen oder seiner ZVR-Zahl eindeutig zu bestimmen.
-(2) Abfrageberechtigte haben vor Auskunftserteilung darüber hinaus jedenfalls noch einen Bezug zu einem bestimmten Aktenvorgang anzugeben.
+**Abfragemodalität**
+§ 7. Abfrageberechtigte haben, sofern es sich nicht um eine Online-Einzelabfrage handelt (§ 19 Abs. 3 VerG), vor Auskunftserteilung einen Bezug zu einem bestimmten Aktenvorgang anzugeben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40062680","since":"2006-01-01"} -->
