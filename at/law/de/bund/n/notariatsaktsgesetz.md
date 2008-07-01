@@ -42,6 +42,18 @@ In der Bukowina jedoch, in Tirol, mit Ausschluß der Sprengel der Gerichtshöfe 
 Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 Ischl, am 25. Juli 1871.
 
+## Art. 12 § 1
+<!-- {"label":"Art. 12 § 1","id":"NOR40098426","since":"2008-07-01"} -->
+
+**Artikel XII**
+**Inkrafttreten, Übergangs- und Schlussbestimmungen**
+**(Anm.: Zu § 2, RGBl. Nr. 76/1871)**
+§ 1. (1) Soweit im Folgenden nichts anderes angeordnet ist, tritt dieses Bundesgesetz mit 1. Juli 2008 in Kraft.
+(2) §§ 87a bis 87e Notariatsordnung (Art. I), sowie die Artikel II (Notariatsaktsgesetz), III (Gerichtskommissärsgesetz), IV (Außerstreitgesetz), VI (Notariatstarifgesetz) und VII (Gerichtskommissionstarifgesetz) treten mit 1. Jänner 2009 in Kraft und sind auf Aufträge anzuwenden, die dem Notar nach dem 31. Dezember 2008 erteilt werden. Auf Anträge auf Durchführung einer freiwilligen Feilbietung, die vor dem 1. Jänner 2009 bei Gericht eingelangt sind, bleiben die am 31. Dezember 2008 in Kraft stehenden Bestimmungen auch weiterhin anzuwenden. Von der Neuregelung unberührt bleiben Versteigerungen durch Gerichte oder Gebietskörperschaften sowie in Sondergesetzen vorgesehene Versteigerungen.
+(3) (Anm.: betrifft andere Rechtsvorschrift)
+(4) (Anm.: betrifft andere Rechtsvorschrift)
+(5) (Anm.: betrifft andere Rechtsvorschrift)
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40095106","since":"2007-12-29"} -->
 
