@@ -148,7 +148,7 @@ language_status: "official"
 §11. Bei Entscheidungen nach diesem Bundesgesetz ist das Gesamtverhalten des Fremden im Hinblick auf das allgemeine Wohl, die öffentlichen Interessen und das Ausmaß seiner Integration zu berücksichtigen. Zu dieser zählt insbesondere die Orientierung des Fremden am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich sowie an den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40076028","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 11a","id":"NOR40095981","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 §11a. (1) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des §10 Abs.1 Z2 bis 8, Abs.2 und 3 die Staatsbürgerschaft zu verleihen, wenn
 - 1. sein Ehegatte Staatsbürger ist und bei fünfjähriger aufrechter Ehe im gemeinsamen Haushalt mit ihm lebt;
@@ -159,7 +159,7 @@ language_status: "official"
 - 1. mit dem Ehegatten das zweite Mal verheiratet ist und
 - 2. diesem Ehegatten die Staatsbürgerschaft nach Scheidung der ersten gemeinsamen Ehe auf Grund der Heirat mit einem Staatsbürger verliehen wurde.
 (4) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des §10 Abs.1 Z2 bis 8, Abs.2 und 3 die Staatsbürgerschaft zu verleihen, wenn
-- 1. ihm der Status als Asylberechtigter zukommt, sofern die Asylbehörde auf Anfrage mitteilt, dass weder ein Verfahren nach §7 AsylG2005 eingeleitet wurde, noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen;
+- 1. ihm der Status als Asylberechtigter zukommt, sofern das Bundesasylamt auf Anfrage mitteilt, dass weder ein Verfahren nach §7 AsylG2005 eingeleitet wurde, noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen;
 - 2. er im Besitz der Staatsangehörigkeit eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), BGBl. Nr.909/1993, ist;
 - 3. er im Bundesgebiet geboren wurde oder
 - 4. die Verleihung auf Grund der vom Fremden bereits erbrachten und zu erwartenden außerordentlichen Leistungen auf wissenschaftlichem, wirtschaftlichem, künstlerischem oder sportlichem Gebiet im Interesse der Republik liegt.
@@ -213,18 +213,18 @@ language_status: "official"
 (2) Eine Unterbrechung des Fristenlaufes gemäß Abs. 1 Z 1 ist nicht zu beachten, wenn das Aufenthaltsverbot deshalb aufgehoben wurde, weil sich seine Erlassung in der Folge als unbegründet erwiesen hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40076033","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40095982","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 §16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8, Abs.2 und 3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
 - 1. sich dieser seit mindestens sechs Jahren rechtmäßig und ununterbrochen im Bundesgebiet aufhält;
 - 2. zum Zeitpunkt der Antragstellung
   - a) dieser rechtmäßig niedergelassen war (§2 Abs.2 NAG) oder
   - b) ihm zum Zeitpunkt der Antragstellung der Status des Asylberechtigten zugekommen ist oder
-  - c) dieser Inhaber einer Legitimationskarte (§95 FPG) ist;
+  - c) dieser Inhaber eines Lichtbildausweises für Träger von Privilegien und Immunitäten (§95 FPG) ist;
 - 3. die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist;
 - 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremder ist und
 - 5. die Ehe seit mindestens fünf Jahren aufrecht ist.
-(2) Das Fehlen der Voraussetzungen nach Abs.1 Z3 und §10 Abs.3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.6 verliehen wird.
+(2) Das Fehlen der Voraussetzungen nach Abs.1 Z1, 2 und 5 und §10 Abs.3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.6 verliehen wird.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40076034","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
@@ -423,12 +423,12 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 § 40. (Verfassungsbestimmung) Der Antrag gemäß § 28 kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12066961","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
+<!-- {"label":"§ 41","id":"NOR40095983","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 § 41. (1) Zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge ist jene Gemeinde (Gemeindeverband) zuständig, in deren Bereich die Person, auf die sich die Bestätigung bezieht, ihren Hauptwohnsitz hat. Zur Ausstellung von Bestätigungen für eine verstorbene Person ist die Gemeinde (Gemeindeverband) zuständig, in der diese Person im Zeitpunkt ihres Todes den Hauptwohnsitz hatte.
 (2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG, BGBl. Nr. 51/1991, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung.
 (3) Ergibt sich auch aus Abs. 2 erster Satz keine örtliche Zuständigkeit, so ist die Evidenzstelle (§ 49 Abs. 2) zuständig.
-(4) Erwirbt ein im Bundesgebiet niedergelassener Fremder die Staatsbürgerschaft anders als durch Abstammung, so hat die Behörde (§ 39) hievon jene Fremdenpolizeibehörde erster Instanz in Kenntnis zu setzen, in deren Sprengel der Hauptwohnsitz des Betroffenen liegt; handelt es sich dabei um eine Bundespolizeidirektion, so ist auch die Einwanderungsbehörde erster Instanz (§ 89 Abs. 1 FrG) entsprechend zu informieren. Die Behörde hat hiebei den Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse und bisherige Staatsangehörigkeit des Betroffenen anzuführen und das Datum des Erwerbs der Staatsbürgerschaft mitzuteilen.
+(4) Erwirbt ein im Bundesgebiet aufhältiger Fremder die Staatsbürgerschaft anders als durch Abstammung, so hat die Behörde (§ 39) hievon die nach dem Fremdenpolizeigesetz 2005 zuständige Fremdenpolizeibehörde und die nach dem Niederlassungs- und Aufenthaltsgesetz zuständige Aufenthaltsbehörde in Kenntnis zu setzen (§ 105 Abs. 4 FPG und § 37 Abs. 2 NAG). Die Behörde hat hiebei den Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse und bisherige Staatsangehörigkeit des Betroffenen anzuführen und das Datum des Erwerbs der Staatsbürgerschaft mitzuteilen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12061390","since":"1985-07-31"} -->
