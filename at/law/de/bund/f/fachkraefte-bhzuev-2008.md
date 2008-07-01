@@ -13,7 +13,7 @@ language_status: "official"
 # Fachkräfte-BHZÜV 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40092911","since":"2008-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40099627","since":"2008-07-01","amended_by":"BGBl. II Nr. 224/2008"} -->
 
 § 1. Für Fachkräfte, die den Übergangsbestimmungen zur EU-Arbeitnehmerfreizügigkeit unterliegen (§ 32a AuslBG), dürfen über die Bundeshöchstzahl (§ 12a Abs. 1 AuslBG) hinaus Beschäftigungsbewilligungen erteilt werden, wenn sie über eine der beantragten Tätigkeit entsprechende abgeschlossene Berufsausbildung in einem der folgenden Berufe verfügen:
 Maurer/innen
@@ -56,8 +56,24 @@ Augenoptiker/innen
 Reifenmonteur(e)innen
 Fleischer/innen
 Gaststättenköch(e)innen
+Steinmetze und –bildhauer/innen
+Schwarzdecker/innen
+Boden- und Estrichleger/innen
+Landmaschinenbauer/innen
+Bau- und Möbeltischler/innen
+Kunststoffverarbeiter/innen
+Versicherungsvermittler und –vertreter/innen
+Maschinenbautechniker/innen
+Elektrotechniker/innen
+Heizungstechniker/innen
+Entwicklungs- und Verfahrenstechniker/innen
+Projekt- und Servicetechniker/innen
+Werkstoffprüfer/innen
+Kalkulanten/innen
+Lohn- und Gehaltsverrechner/innen
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40092912","since":"2008-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40099628","since":"2008-07-01","amended_by":"BGBl. II Nr. 224/2008"} -->
 
-§ 2. Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
+§ 2. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 224/2008 tritt mit 1. Juli 2008 in Kraft.
