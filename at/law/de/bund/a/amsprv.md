@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40056974","since":"2004-10-25","amended_by":"BGBl. II Nr. 406/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40099180","since":"2008-07-01","amended_by":"BGBl. II Nr. 204/2008"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -107,7 +107,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - b) Arbeitsmarktservice Deutschlandsberg in Deutschlandsberg für den politischen Bezirk Deutschlandsberg
   - c) Arbeitsmarktservice Feldbach in Feldbach für den politischen Bezirk Feldbach
   - d) Arbeitsmarktservice Fürstenfeld in Fürstenfeld für den politischen Bezirk Fürstenfeld
-  - e) Arbeitsmarktservice Gleisdorf in Gleisdorf für den Gerichtsbezirk Gleisdorf
+  - e) Arbeitsmarktservice Gleisdorf in Gleisdorf für den Gerichtsbezirk Gleisdorf und die Gemeinden Sankt Ruprecht an der Raab und Unterfladnitz
   - f) Arbeitsmarktservice Graz in Graz für die Stadt Graz und den politischen Bezirk Graz-Umgebung
   - g) Arbeitsmarktservice Gröbming in Gröbming für die politische Expositur Gröbming mit Ausnahme der Gemeinde Niederöblarn
   - h) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg
@@ -120,7 +120,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - o) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
   - p) Arbeitsmarktservice Mureck in Mureck für den politischen Bezirk Radkersburg
   - q) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
-  - r) Arbeitsmarktservice Weiz in Weiz für den politischen Bezirk Weiz mit Ausnahme des Gerichtsbezirkes Gleisdorf
+  - r) Arbeitsmarktservice Weiz in Weiz für den politischen Bezirk Weiz mit Ausnahme des Gerichtsbezirkes Gleisdorf und der Gemeinden Sankt Ruprecht an der Raab und Unterfladnitz
 - 7. im Bereich der LGS Tirol:
   - a) Arbeitsmarktservice Imst in Imst für den politischen Bezirk Imst
   - b) Arbeitsmarktservice Innsbruck in Innsbruck für die Stadt Innsbruck und den politischen Bezirk Innsbruck-Land
