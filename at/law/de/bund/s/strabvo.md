@@ -214,7 +214,7 @@ tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB B
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40005473","since":"2008-07-01"} -->
 
-Oberbau
+**Oberbau**
 § 17. (1) Der Oberbau muß die vom maßgebenden Lastenzug bei der Streckenhöchstgeschwindigkeit ausgeübten statischen und dynamischen Kräfte sicher und ohne bleibende Verformung aufnehmen können.
 (2) Gleismaße und Fahrzeugmaße sind so aufeinander abzustimmen, daß bei den jeweils zulässigen Geschwindigkeiten auch im zulässigen Abnützungszustand der Bauteile eine sichere Spurführung sowie größtmögliche Laufruhe erhalten bleiben.
 (3) Bogenhalbmesser von Streckengleisen mit eigenem Bahnkörper müssen mindestens so groß sein, daß in den Gleisbogen keine Geschwindigkeitseinschränkungen notwendig sind, wenn die jeweilige Straßenraumnutzung und städtebaulichen Rahmenbedingungen dies zulassen.
@@ -236,7 +236,7 @@ nicht überschreiten.
 - 2. ein liegengebliebener Zug von einem anderen fortbewegt werden kann.
 (9) Fernstellbare Weichen müssen gegen Umstellen gesichert werden können, solange ihre beweglichen Teile von einem Zug besetzt sind.
 (10) Bewegliche Teile von Weichen, die mit mehr als 15 km/h gegen die Spitze befahren werden, müssen in ihren Endlagen formschlüssig festgelegt werden können.
-(11) (Anm.: tritt mit 1. 7. 2008 in Kraft)
+(11) Werden Weichen durch Fahrzeugeinrichtungen gestellt, darf der Stellvorgang nicht von der Stromaufnahme des Fahrzeugantriebes abhängig sein.
 (12) Abschlüsse an Gleisenden sind zu kennzeichnen und so zu gestalten, daß sie den Erfordernissen genügen.
 
 ## § 18
