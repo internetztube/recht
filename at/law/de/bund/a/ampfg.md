@@ -58,6 +58,19 @@ Arbeitslosenversicherungsbeitrag
 (7) Für Lehrlinge, die in einer Ausbildungseinrichtung gemäß § 8b Abs. 14, § 30 oder § 30b BAG oder § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 198/1990, ausgebildet werden, ist der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
 (8) Für Personen, die das 57. Lebensjahr vollendet haben oder das 56. Lebensjahr vor dem 1. Juli 2008 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40099661","since":"2008-07-01","amended_by":"BGBl. I Nr. 84/2008"} -->
+
+**Arbeitslosenversicherungsbeitrag bei geringem Einkommen**
+§ 2a. (1) Bei geringem Entgelt vermindert sich der gemäß § 2 zu entrichtende Arbeitslosenversicherungsbeitrag (Sonderbeitrag) durch eine Senkung des auf den Pflichtversicherten (§ 1 AlVG) entfallenden Anteils. Der vom Pflichtversicherten zu tragende Anteil des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) beträgt bei einer monatlichen Beitragsgrundlage
+- 1. bis 1 100 € 0 vH,
+- 2. über 1 100 bis 1 200 € 1 vH,
+- 3. über 1 200 bis 1 350 € 2 vH.
+(2) Die Beträge gemäß Abs. 1 Z 1 bis 3 sind jährlich mit der Aufwertungszahl gemäß § 108a ASVG zu vervielfachen und kaufmännisch auf volle Eurobeträge zu runden.
+(3) Der vom Dienstgeber zu tragende Anteil beträgt abweichend von § 2 Abs. 3 die Hälfte des gemäß § 2 Abs. 1 und 2 geltenden Arbeitslosenversicherungsbeitrages (Sonderbeitrages).
+(4) Ergibt sich auf Grund von Nachverrechnungen ein höherer Beitragssatz, ist der Differenzbetrag bei der nächsten Beitragsüberweisung abzuführen.
+(5) Der durch die Beitragssenkung bedingte Einnahmenentfall in der Gebarung Arbeitsmarktpolitik ist vom Bund zu tragen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108423","since":"1995-01-01"} -->
 
