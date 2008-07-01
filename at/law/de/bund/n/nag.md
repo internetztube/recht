@@ -455,13 +455,13 @@ Verfahren zur erstmaligen Erteilung eines Aufenthaltstitels bei
 (3) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40067967","since":"2006-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40095940","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Zentrale Verfahrensdatei; Informationsverbundsystem**
-§36. (1) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Der Bundesminister für Inneres übt dabei für die Behörden sowohl die Funktion des Betreibers gemäß §50 des Datenschutzgesetzes2000 (DSG2000), BGBl.I Nr.165/1999, als auch des Dienstleisters im Sinne des §4 Z5 DSG2000 aus.
-(2) Die Behörden nach diesem Bundesgesetz sind ermächtigt, von Asyl- und von Fremdenpolizeibehörden verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
+§ 36. (1) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Der Bundesminister für Inneres übt dabei für die Behörden sowohl die Funktion des Betreibers gemäß § 50 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
+(2) Die Behörden nach diesem Bundesgesetz sind ermächtigt, vom Bundesasylamt, vom Asylgerichtshof und von den Fremdenpolizeibehörden verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
 (3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz übertragenen Aufgabe erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
-(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt §34 Abs.2.
+(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 34 Abs. 2.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40071695","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
@@ -546,7 +546,7 @@ BESONDERER TEIL
 (2) Drittstaatsangehörige, denen auf Grund eines Rechtsaktes der Europäischen Union Niederlassungsfreiheit zukommt, kann für die Ausübung einer selbständigen Erwerbstätigkeit eine “Niederlassungsbewilligung - beschränkt” erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40067976","since":"2006-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40095943","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Aufenthaltstitel “Daueraufenthalt - EG”**
 §45. (1) Drittstaatsangehörigen, die in den letzten fünf Jahren ununterbrochen zur Niederlassung berechtigt waren, kann ein Aufenthaltstitel “Daueraufenthalt - EG” erteilt werden, wenn sie
@@ -555,7 +555,7 @@ BESONDERER TEIL
 (2) Die Fünfjahresfrist gemäß Abs.1 wird durchbrochen, wenn sich der Drittstaatsangehörige innerhalb dieser Frist insgesamt länger als zehn Monate, oder durchgehend mehr als sechs Monate außerhalb des Bundesgebietes aufgehalten hat. In diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen.
 (3) Aus besonders berücksichtigungswürdigen Gründen, wie einer schwerwiegenden Erkrankung, der Erfüllung einer sozialen Verpflichtung oder der Leistung eines der allgemeinen Wehrpflicht vergleichbaren Dienstes, kann sich der Drittstaatsangehörige innerhalb der Fünfjahresfrist bis zu 24 Monate außerhalb des Bundesgebietes aufhalten, ohne sie zu unterbrechen, wenn er dies der Behörde nachweislich mitgeteilt hat.
 (4) Weiters wird die Fünfjahresfrist nicht unterbrochen, wenn sich der Drittstaatsangehörige im Rahmen seiner beruflichen Tätigkeit, insbesondere zur grenzüberschreitenden Erbringung von Dienstleistungen, außerhalb des Bundesgebietes aufhält.
-(5) Liegt eine Verständigung der Asylbehörde gemäß §7 Abs.2 AsylG2005 vor, ist dem betreffenden Fremden ein Aufenthaltstitel “Daueraufenthalt - EG” von Amts wegen zu erteilen, es sei denn, es liegt ein Fall des §§47 oder 48 vor; in diesem Fall ist ihm ein Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” (§48) von Amts wegen zu erteilen. Diese Amtshandlungen unterliegen nicht der Gebührenpflicht. Die Asylbehörde ist von der rechtskräftigen Erteilung des Aufenthaltstitels zu verständigen.
+(5) Liegt eine Verständigung des Bundesasylamtes oder des Asylgerichtshofes gemäß §7 Abs.2 AsylG2005 vor, ist dem betreffenden Fremden ein Aufenthaltstitel “Daueraufenthalt - EG” von Amts wegen zu erteilen, es sei denn, es liegt ein Fall des §§47 oder 48 vor; in diesem Fall ist ihm ein Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” (§48) von Amts wegen zu erteilen. Diese Amtshandlungen unterliegen nicht der Gebührenpflicht. Das Bundesasylamt oder der Asylgerichtshof ist von der rechtskräftigen Erteilung des Aufenthaltstitels zu verständigen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40067977","since":"2006-01-01"} -->
