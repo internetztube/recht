@@ -41,7 +41,7 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40097348","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Berufsberechtigung
+**Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
 - 1. eigenberechtigt ist,
 - 2. die für die Erfüllung der Berufspflichten notwendige gesundheitliche Eignung und Vertrauenswürdigkeit besitzt,
@@ -52,7 +52,8 @@ Berufsberechtigung
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen medizinisch-technischen Dienstes zu befürchten ist.
 (3) Einem Diplom gemäß Abs. 1 Z 3 ist gleichgehalten:
 - 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz), oder
-- 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen, oder
+- 2. eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß Abs. 4 erworbener akademischer Grad gemäß § 5 Abs. 4 FHStG nostrifiziert wurde, oder
+- 2a. eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst, wenn die Gleichwertigkeit der Urkunde gemäß § 6 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 57/2008 oder gemäß den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes mit einem österreichischen Diplom festgestellt und die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind, oder
 - 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
 (4) Einem Diplom gemäß Abs. 1 Z 3 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für den entsprechenden gehobenen medizinisch-technischen Dienst gleichgehalten, sofern dieser
 - 1. unter der Leitung eines (einer) Angehörigen des entsprechenden gehobenen medizinisch-technischen Dienstes steht und
