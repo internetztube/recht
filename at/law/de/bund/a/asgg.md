@@ -486,14 +486,14 @@ oder
 (7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40019659","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 40","id":"NOR40099718","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Vertretung
+**Vertretung**
 § 40. (1) Zur Vertretung vor den Gerichten erster und zweiter Instanz qualifizierte Personen sind:
 - 1. Rechtsanwälte;
 - 2. Funktionäre und Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder in Betracht käme, wenn diese noch berufstätig wäre oder ihren Aufenthalt im Inland hätte; die Funktionäre oder Arbeitnehmer bedürfen einer Befugnis der Interessenvertretung oder Berufsvereinigung;
 - 3. wenn die Partei Versicherungsträger ist, ihre Arbeitnehmer sowie ihre Prokuristen, auch wenn diese keine Arbeitnehmer sind, die Mitglieder ihrer jeweils geschäftsführenden Organe, die Arbeitnehmer oder ein Mitglied eines geschäftsführenden Organs eines anderen Versicherungsträgers oder des Hauptverbandes der österreichischen Sozialversicherungsträger;
-- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 handelt, die Dienstnehmer, Prokuristen oder Geschäftsführer der Insolvenz-Ausfallgeld-Fonds-Service GmbH hinsichtlich der beklagten Parteien;
+- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 handelt, die Dienstnehmer, Prokuristen oder Geschäftsführer der Insolvenz-Entgelt-Fonds-Service GmbH hinsichtlich der beklagten Parteien;
 - 5. wenn es sich um Rechtsstreitigkeiten handelt, die Ansprüche nach dem BPGG zum Inhalt haben, die Bediensteten der sonstigen Entscheidungsträger nach § 22 Abs. 1 Z 3 bis 8 BPGG hinsichtlich der beklagten Parteien.
 (2) Vor den Gerichten erster Instanz dürfen sich die Parteien außer durch qualifizierte Personen noch vertreten lassen:
 - 1. Arbeitgeber durch einen ihrer Arbeitnehmer oder einen ihrer Prokuristen, auch wenn dieser kein Arbeitnehmer ist, oder durch ein Mitglied ihrer geschäftsführenden Organe;
@@ -711,7 +711,7 @@ ZPO;
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40022424","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 65","id":"NOR40099719","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
@@ -721,15 +721,15 @@ ZPO;
 - 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
 - 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
-- 7. Ansprüche auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
+- 7. Ansprüche auf Insolvenz-Entgelt oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
 - 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Kinderbetreuungsgeld und auf Zuschuss zum Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001.
 (2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40019660","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 66","id":"NOR40099720","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Einteilung der Parteien
-§ 66. (1) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf Träger der Sozialhilfe, Geschäftsstellen der Insolvenz-Ausfallgeld-Fonds-Service GmbH (§ 10 IESG) und sonstige Entscheidungsträger (§ 22 Abs. 1 Z 3 bis 8 BPGG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
+**Einteilung der Parteien**
+§ 66. (1) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf Träger der Sozialhilfe, Geschäftsstellen der Insolvenz-Entgelt-Fonds-Service GmbH (§ 10 IESG) und sonstige Entscheidungsträger (§ 22 Abs. 1 Z 3 bis 8 BPGG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
 (2) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsleistungen beziehen, sind auch auf Leistungen nach dem BPGG anzuwenden.
 
 ## § 67
