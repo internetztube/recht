@@ -274,18 +274,15 @@ zu erfolgen.
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40069492","since":"2005-10-28","amended_by":"BGBl. I Nr. 115/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40099552","since":"2008-07-01","amended_by":"BGBl. I Nr. 86/2008"} -->
 
 §10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des §6 Abs.1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
 (2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus §7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
 (3) Die besondere Entschädigung gemäß Abs.2 beträgt:
-1. für Motorfahrräder und Motorräder mit einem Hubraum bis
-250 cm3 je Fahrkilometer ........................ 0,119 Euro,
-2. für Motorräder mit einem Hubraum über 250 cm3 je
-Fahrkilometer ................................... 0,212 Euro,
-3. für Personen- und Kombinationskraftwagen je
-Fahrkilometer ................................... 0,376 Euro.
-(4) Für jede Person, deren Mitbeförderung dienstlich notwendig ist, gebührt ein Zuschlag von 0,045Euro je Fahrkilometer.
+- 1. für Motorfahrräder und Motorräder mit einem Hubraum bis 250 cm3 je Fahrkilometer 0,14 Euro,
+- 2. für Motorräder mit einem Hubraum über 250 cm3 je Fahrkilometer 0,24 Euro,
+- 3. für Personen- und Kombinationskraftwagen je Fahrkilometer 0,42 Euro.
+(4) Für jede Person, deren Mitbeförderung dienstlich notwendig ist, gebührt ein Zuschlag von 0,05€ je Fahrkilometer.
 (5) Bei Benützung eines eigenen Fahrrades gelten die Bestimmungen über das Kilometergeld (§11).
 (6) Bei Benützung eines dem Beamten unentgeltlich zur Verfügung gestellten Kraftfahrzeuges gebührt keine Reisekostenvergütung.
 (7) Bei Benützung eines dem Beamten zur Verfügung gestellten Dienstfahrrades gelten die Bestimmungen über das Kilometergeld mit der Maßgabe, daß die Entschädigung 25vH des Kilometergeldes beträgt und die Kosten der Mitbeförderung des Dienstfahrrades auf Massenbeförderungsmitteln ersetzt werden.
