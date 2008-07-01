@@ -53,7 +53,7 @@ Verantwortung für den Arbeitsmarkt
 - 10. Die Vermittlung in einen von Streik oder Aussperrung betroffenen Betrieb sowie die Vermittlung von streikenden oder ausgesperrten Dienstnehmern ist unzulässig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40029976","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40099692","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Berechtigung zur Arbeitsvermittlung
 § 4. (1) Arbeitsvermittlung darf unter Beachtung der Bestimmungen dieses Bundesgesetzes ausgeübt werden
@@ -62,7 +62,7 @@ Berechtigung zur Arbeitsvermittlung
 - 3. von gemeinnützigen Einrichtungen,
 - 4. von Inhabern einer Gewerbeberechtigung für das Gewerbe der Arbeitsvermittler oder, soweit ausschließlich Führungskräfte vermittelt werden, der Unternehmensberater einschließlich der Unternehmensorganisatoren.
 (2) Die Gewerbebehörden und der Bundesminister für Wirtschaft und Arbeit sowie die vom Bundesminister für Wirtschaft und Arbeit beauftragten Unternehmen und Einrichtungen sind berechtigt, Auskünfte über die Durchführung der Arbeitsvermittlung und Einsicht in die Unterlagen zu verlangen. Bei Bedarf nach regelmäßigen Informationen zum Zweck der Arbeitsmarktbeobachtung kann der Bundesminister für Wirtschaft und Arbeit durch Verordnung festlegen, dass bis zu zweimal jährlich bestimmte Eckdaten der Vermittlungstätigkeit mitzuteilen sind. Diese Verpflichtung kann abhängig vom Umfang der Vermittlungstätigkeit unterschiedlich festgelegt werden.
-(3) Die beabsichtigte Aufnahme der Vermittlungstätigkeit durch gemeinnützige Einrichtungen ist dem Bundesminister für Wirtschaft und Arbeit anzuzeigen. Die Anzeige hat die Vereinsstatuten und Angaben zur beabsichtigten Vermittlungstätigkeit zu enthalten.
+(3) Die beabsichtigte Aufnahme der Vermittlungstätigkeit durch gemeinnützige Einrichtungen ist dem Bundesminister für Wirtschaft und Arbeit anzuzeigen. Die Anzeige hat die Statuten und Angaben zur beabsichtigten Vermittlungstätigkeit zu enthalten.
 (4) Der Bundesminister für Wirtschaft und Arbeit kann den gemeinnützigen Einrichtungen Auflagen zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes erteilen.
 (5) Der Bundesminister für Wirtschaft und Arbeit hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit zu untersagen, wenn sie diese nicht unentgeltlich im Sinne des § 2 Abs. 2 ausgeübt hat oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen hat. Der Bundesminister für Wirtschaft und Arbeit hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit auch zu untersagen, wenn auf Grund bestimmter Tatsachen angenommen werden muss, dass die Vermittlungstätigkeit nicht unentgeltlich ausgeübt werden wird oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen werden wird.
 (6) Der Arbeitsvermittler darf nur jene offenen Stellen anbieten, über deren Anforderungen er Auskunft geben kann. Hat der Arbeitsvermittler falsche oder fehlerhafte Angaben gemacht oder Daten über Arbeitsuchende weitergegeben, die er nicht weitergeben darf, hat er den Arbeitsuchenden für den dadurch entstandenen Schaden Ersatz zu leisten.
