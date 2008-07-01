@@ -107,6 +107,15 @@ tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB B
 - 2. Betriebsvorkommnisse, die öffentliches Aufsehen erregen.
 (2) Bei Mitbenützung der Anlagen durch andere Unternehmen obliegen die Meldepflichten gemäß Abs. 1 allen durch die Unfälle oder Betriebsvorkommnisse berührten Unternehmen.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR40005326","since":"2008-07-01"} -->
+
+**Betriebsleiter**
+§ 8. (1) Der Betriebsleiter hat
+- 1. für die sichere Durchführung des Eisenbahnbetriebes unter Beachtung der einschlägigen Vorschriften zu sorgen,
+- 2. die betriebssichere Erhaltung und regelmäßige Untersuchung der Betriebsanlagen und Fahrzeuge zu überwachen.
+(2) Stellvertreter dürfen als Betriebsleiter außer in unvorhergesehenen Fällen nur nach schriftlicher Dienstübergabe tätig werden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40005327","since":"2000-07-01"} -->
 
@@ -203,7 +212,7 @@ tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB B
 (9) Bei Fahrbetrieb ohne Fahrzeugführer ist durch Einfriedungen oder auf andere Weise das unbefugte Betreten, Befahren oder Benutzen des Bahnkörpers zu verhindern. Wenn es die Betriebssicherheit erfordert, kann die Behörde dies auf bestimmten Streckenabschnitten auch bei anderen Betriebsarten vorschreiben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40005472","since":"2004-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40005473","since":"2008-07-01"} -->
 
 Oberbau
 § 17. (1) Der Oberbau muß die vom maßgebenden Lastenzug bei der Streckenhöchstgeschwindigkeit ausgeübten statischen und dynamischen Kräfte sicher und ohne bleibende Verformung aufnehmen können.
