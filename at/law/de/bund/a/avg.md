@@ -641,15 +641,14 @@ language_status: "official"
 § 67. Der III. Teil gilt auch für die Bescheide der Berufungsbehörde, doch ist der Spruch auch dann zu begründen, wenn dem Berufungsantrag stattgegeben wird.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40034166","since":"2003-01-01","amended_by":"BGBl. I Nr. 117/2002"} -->
+<!-- {"label":"§ 67a","id":"NOR40095834","since":"2008-07-01"} -->
 
 **2. Abschnitt: Besondere Bestimmungen für das Verfahren vor den unabhängigen Verwaltungssenaten**
 **Zuständigkeit; Besetzung**
-§ 67a. (1) Die unabhängigen Verwaltungssenate in den Ländern entscheiden:
+§ 67a. Die unabhängigen Verwaltungssenate in den Ländern entscheiden:
 - 1. über Anträge und Berufungen in Angelegenheiten, die ihnen durch die Verwaltungsvorschriften zugewiesen sind;
 - 2. über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt zu sein, ausgenommen in Finanzstrafsachen des Bundes.
 Soweit gesetzlich nicht anderes bestimmt ist, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. In den Angelegenheiten der Z 1 entscheiden sie über Anträge, für deren Erledigung sie als erste Instanz oder gemäß § 73 Abs. 2 zuständig sind, und über Berufungen gegen Bescheide des Landeshauptmannes, der Landesregierung, einer sonstigen Behörde, deren Sprengel das gesamte Landesgebiet, soweit es sich nicht um das Gebiet des Landes Wien handelt, umfasst, oder eines Kollegialorgans durch Kammern, die aus drei Mitgliedern bestehen. Über Berufungen gegen verfahrensrechtliche Bescheide entscheiden sie durch Einzelmitglied. In den Angelegenheiten der Nachprüfung einschließlich der Erlassung einstweiliger Verfügungen im Rahmen der Vergabe von Aufträgen im Unterschwellenbereich entscheiden sie durch Einzelmitglied.
-(2) Der unabhängige Bundesasylsenat ist oberste Instanz in Asylsachen. Soweit gesetzlich nicht anderes bestimmt ist, entscheidet er durch Einzelmitglied.
 
 ## § 67b
 <!-- {"label":"§ 67b","id":"NOR12066821","since":"1999-01-01"} -->
@@ -661,10 +660,10 @@ Soweit gesetzlich nicht anderes bestimmt ist, entscheiden die unabhängigen Verw
 - 3. im Verfahren auf Grund eines Devolutionsantrages: die Unterbehörde.
 
 ## § 67c
-<!-- {"label":"§ 67c","id":"NOR12066822","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 67c","id":"NOR40095835","since":"2008-07-01"} -->
 
 **Beschwerden wegen der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt**
-§ 67c. (1) Beschwerden nach § 67a Abs. 1 Z 2 sind innerhalb von sechs Wochen ab dem Zeitpunkt, in dem der Beschwerdeführer von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt Kenntnis erlangt hat, sofern er aber durch sie behindert war, von seinem Beschwerderecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung, bei dem unabhängigen Verwaltungssenat einzubringen, in dessen Sprengel dieser Verwaltungsakt gesetzt wurde.
+§ 67c. (1) Beschwerden nach § 67a Z 2 sind innerhalb von sechs Wochen ab dem Zeitpunkt, in dem der Beschwerdeführer von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt Kenntnis erlangt hat, sofern er aber durch sie behindert war, von seinem Beschwerderecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung, bei dem unabhängigen Verwaltungssenat einzubringen, in dessen Sprengel dieser Verwaltungsakt gesetzt wurde.
 (2) Die Beschwerde hat zu enthalten:
 - 1. die Bezeichnung des angefochtenen Verwaltungsaktes,
 - 2. soweit dies zumutbar ist, eine Angabe darüber, welches Organ den angefochtenen Verwaltungsakt gesetzt hat und welcher Behörde er zuzurechnen ist (belangte Behörde),
@@ -715,10 +714,10 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (3) Den Parteien ist eine schriftliche Ausfertigung des Bescheides zuzustellen.
 
 ## § 67h
-<!-- {"label":"§ 67h","id":"NOR40095837","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 67h","id":"NOR40095838","since":"2008-07-01"} -->
 
 **Entscheidung über Berufungen nach den Verwaltungsvorschriften**
-§ 67h. (1) In den Angelegenheiten des § 67a Abs. 1 Z 1 gilt § 66 mit der Maßgabe, dass der unabhängige Verwaltungssenat dann gemäß § 66 Abs. 4 in der Sache zu entscheiden hat, wenn die belangte Behörde dem nicht bei der Vorlage der Berufung unter Bedachtnahme auf die wesentliche Vereinfachung oder Beschleunigung des Verfahrens widerspricht.
+§ 67h. (1) In den Angelegenheiten des § 67a Z 1 gilt § 66 mit der Maßgabe, dass der unabhängige Verwaltungssenat dann gemäß § 66 Abs. 4 in der Sache zu entscheiden hat, wenn die belangte Behörde dem nicht bei der Vorlage der Berufung unter Bedachtnahme auf die wesentliche Vereinfachung oder Beschleunigung des Verfahrens widerspricht.
 (2) Im Fall eines Widerspruchs der belangten Behörde hebt der unabhängige Verwaltungssenat den Bescheid auf, sofern dieser rechtswidrig ist. Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überlässt, die belangte Behörde aber davon im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## § 68

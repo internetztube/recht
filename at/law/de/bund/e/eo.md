@@ -1328,9 +1328,9 @@ Die Vertheilung der nach Abzug der unmittelbar berichtigten Auslagen (§. 120) e
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40096430","since":"2008-07-01","amended_by":"BGBl. I Nr. 37/2008"} -->
 
-Verteilungstagsatzung
+**Verteilungstagsatzung**
 § 123. (1) Zur Verhandlung über die Verteilung hat das Gericht eine Tagsatzung anzuberaumen. Zu dieser sind außer dem Verpflichteten und dem betreibenden Gläubiger alle Personen zu laden, für welche nach den dem Gerichte vorliegenden Ausweisen auf der Liegenschaft oder auf den an der Liegenschaft haftenden Rechten zu Geldleistungen verpflichtende Forderungen und Rechte begründet sind.
-(2) (Anm.: Tritt mit 1.7.2008 in Kraft)
+(2) Die Verteilungstagsatzung ist in der Ediktsdatei öffentlich bekannt zu machen.
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40096431","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->

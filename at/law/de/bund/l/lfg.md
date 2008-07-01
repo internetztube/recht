@@ -28,25 +28,24 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40099317","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Kontrollierte Lufträume
-§ 3. (1) Kontrollierter Luftraum ist ein allseits umgrenzter Luftraum, der von der Austro Control GmbH nach Maßgabe der gemäß § 124 zu erlassenden Verordnung überwacht wird und in dem Luftfahrzeuge nur unter Beachtung der für solche Lufträume erlassenen Verkehrsvorschriften verkehren dürfen.
+| Kontrollierte Lufträume |
+§ 3. (1) Kontrollierter Luftraum ist ein allseits umgrenzter Luftraum, der nach Maßgabe der gemäß § 124 zu erlassenden Verordnung überwacht wird und in dem Luftfahrzeuge nur unter Beachtung der für solche Lufträume erlassenen Verkehrsvorschriften verkehren dürfen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Landesverteidigung nach Maßgabe der Erfordernisse der Verkehrssicherheit kontrollierte Lufträume, deren Klassifizierung sowie allfällige besondere Verfahren in diesen Lufträumen durch Verordnung festzulegen. Diese Verordnung ist in luftfahrtüblicher Weise kundzumachen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40099319","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Luftraumbeschränkungen
-§ 4. (1) Für allseits umgrenzte Lufträume können hinsichtlich des Durchfluges von Luftfahrzeugen dauernd oder für bestimmte Zeiträume folgende Beschränkungen bekanntgegeben werden (Luftraumbeschränkungsgebiete):
-- a) das Verbot des Durchfluges (Luftsperrgebiete),
-- b) die Anordnung, daß der Durchflug nur mit bestimmten Einschränkungen zulässig ist (Flugbeschränkungsgebiete), und
-- c) der Hinweis darauf, daß der Durchflug mit Gefahren verbunden ist (Gefahrengebiete).
+| Luftraumbeschränkungen |
+§ 4. (1) Für allseits umgrenzte Lufträume können dauernd oder für bestimmte Zeiträume folgende Beschränkungen bekannt gegeben werden (Luftraumbeschränkungsgebiete):
+- 1. das Verbot des Ein-, Aus-, Durchfluges oder Betriebes von Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät (Luftsperrgebiete),
+- 2. die Anordnung, dass der Ein-, Aus-, Durchflug oder Betrieb von Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät nur mit bestimmten Einschränkungen zulässig ist (Flugbeschränkungsgebiete), oder
+- 3. der Hinweis darauf, dass der Ein-, Aus-, Durchflug oder Betrieb von Luftfahrzeugen oder selbständig im Fluge verwendbarem Luftfahrtgerät mit Gefahren verbunden ist (Gefahrengebiete).
 (2) Luftraumbeschränkungsgebiete sind so anzuordnen, daß ihre seitliche Begrenzung mit Geländemerkmalen zusammenfällt, die aus der Luft leicht wahrzunehmen sind. Die obere Begrenzung des Luftraumbeschränkungsgebietes ist durch eine waagrechte Fläche zu bilden, deren absolute Höhe über dem Meeresspiegel anzugeben ist. Das gleiche gilt für die untere Begrenzungsfläche, sofern diese sich nicht nach der Erdoberfläche richtet oder mit ihr zusammenfällt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40099321","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Zuständigkeit zur Festlegung von
-Luftraumbeschränkungen
+| Zuständigkeit zur Festlegung von Luftraumbeschränkungen |
 § 5. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Landesverteidigung und der sonstigen in ihrem Wirkungsbereich berührten Bundesminister durch Verordnung Luftraumbeschränkungen im Sinne des § 4 Abs. 1 lit. a und b festzulegen oder auf Gefahrengebiete im Sinne des § 4 Abs. 1 lit. c hinzuweisen, soweit dies erforderlich ist:
 - a) im Interesse der Sicherheit der Luftfahrt, oder
 - b) zur Fernhaltung störender Einwirkungen der Luftfahrt auf Personen oder Sachen oder
@@ -57,8 +56,8 @@ Luftraumbeschränkungen
 (4) Der Bundesminister für Landesverteidigung hat überdies Luftraumbeschränkungsgebiete festzulegen, soweit dies
 - a) der Einsatz zur Abwehr von Verletzungen der Lufthoheit, oder
 - b) die Vorbereitung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001, BGBl. I Nr. 146 bei Gefahr im Verzug, oder
-- c) die Durchführung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. b des Wehrgesetzes 2001 erfordern.
-(5) Luftraumbeschränkungsgebiete gemäß Abs. 4 können nur für die Dauer von höchstens zwei Wochen festgelegt werden.
+- c) die Durchführung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001 erfordern.
+(5) Luftraumbeschränkungsgebiete gemäß Abs. 4 dürfen nur für die Dauer von höchstens zwei Wochen festgelegt werden. In den Verordnungen gemäß Abs. 3 und 4 kann festgelegt werden, ob und auf welche Art und Weise die verantwortlichen Piloten von Zivilluftfahrzeugen den Anweisungen der für das Luftraumbeschränkungsgebiet jeweils zuständigen militärischen Organe beim Ein-, Aus- oder Durchflug des Luftraumbeschränkungsgebietes nachkommen müssen.
 (6) Der örtlich zuständige Landeshauptmann hat im Rahmen seiner Zuständigkeiten gemäß §§ 85 ff. im Einvernehmen mit dem Bundesminister für Landesverteidigung und den sonstigen in ihrem Wirkungsbereich berührten Bundesministern bei Vorliegen der Voraussetzungen des Abs. 1 lit. a bis d auf Gefahrengebiete im Sinne des § 4 Abs. 1 lit. c durch Verordnung hinzuweisen.
 
 ## § 6
@@ -115,10 +114,10 @@ Ein- und Ausflüge von Flugfeldern gemäß Z 2 sind nur zulässig, wenn die Einh
 <!-- {"label":"§ 11","id":"NOR40099328","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
 **II. Teil: Luftfahrzeuge und Luftfahrtgerät.**
-A. Luftfahrzeuge.
-**Begriffsbestimmung**
+**A. Luftfahrzeuge.**
+| Begriffsbestimmung |
 § 11. (1) Luftfahrzeuge sind Fahrzeuge, die sich zur Fortbewegung von Personen oder Sachen in der Luft ohne mechanische Verbindung mit der Erde eignen, gleichgültig, ob sie schwerer als Luft (zum Beispiel Flugzeuge, Segelflugzeuge, Hänge- oder Paragleiter, Schwingenflugzeuge, Hubschrauber, Tragschrauber und Fallschirme) oder leichter als Luft (zum Beispiel Luftschiffe und Freiballone) sind.
-(2) Militärluftfahrzeuge sind Luftfahrzeuge, die das Kennzeichen eines Militärluftfahrzeuges tragen. Alle übrigen Luftfahrzeuge sind Zivilluftfahrzeuge.
+(2) Militärluftfahrzeuge sind Luftfahrzeuge, die das Kennzeichen eines österreichischen Militärluftfahrzeuges tragen oder im Dienste des Bundesheeres verwendet werden. Alle übrigen Luftfahrzeuge sind Zivilluftfahrzeuge.
 (3) Als im Fluge befindlich gilt:
 - a) ein Luftfahrzeug schwerer als Luft von dem Zeitpunkt an, in dem Kraft für die eigentliche Abflugsbewegung verwendet wird, bis zur Beendigung der eigentlichen Landungsbewegung,
 - b) ein Luftfahrzeug leichter als Luft vom Zeitpunkt der Loslösung von der Erdoberfläche bis zur Beendigung des neuerlichen Festmachens auf ihr.
@@ -145,11 +144,13 @@ S. 1, oder entsprechend dem § 164 versichert ist.
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40099330","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Staatszugehörigkeit
+| Staatszugehörigkeit |
 § 15. (1) Zivilluftfahrzeuge, die in das Luftfahrzeugregister (§ 16) eingetragen sind, sowie alle Militärluftfahrzeuge des Bundesheeres besitzen die österreichische Staatszugehörigkeit. Sie haben ein österreichisches Kennzeichen zu führen.
 (2) Das Kennzeichen besteht aus einem Staatszugehörigkeits- und einem Eintragungszeichen. Das Eintragungszeichen ist einem Zivilluftfahrzeug von der Austro Control GmbH zuzuteilen, sobald die Erfordernisse für die Eintragung in das Luftfahrzeugregister erfüllt sind.
-(3) Werden im Ausland registrierte Luftfahrzeuge im Inland auf eigene Rechnung und Gefahr eines österreichischen Luftverkehrsunternehmens betrieben, sind sie spätestens zwölf Monate nach der ersten Einbringung in das Bundesgebiet in das Luftfahrzeugregister einzutragen.
+(3) Im Ausland registrierte Luftfahrzeuge sind spätestens zwölf Monate, nachdem sie erstmalig auf eigene Rechnung und Gefahr eines österreichischen Luftverkehrsunternehmens verwendet worden sind, in das Luftfahrzeugregister einzutragen.
 (4) Die Austro Control GmbH kann auf Antrag des Halters des Luftfahrzeuges die Frist gemäß Abs. 3 um längstens zwölf Monate verlängern, wenn öffentliche Interessen nicht entgegenstehen.
+(5) Das Datum der erstmaligen Verwendung bleibt auch bei einem Wechsel des Luftfahrzeughalters unverändert. Die in Abs. 3 und 4 genannten Fristen werden für den Zeitraum der Verwendung des Luftfahrzeuges durch einen Luftfahrzeughalter, der nicht der Aufsicht inländischer Luftfahrtbehörden unterliegt, gehemmt und laufen bei erneuter Verwendung des Luftfahrzeuges durch einen der inländischen Aufsicht unterliegenden Luftfahrzeughalter weiter.
+(6) Unterliegen im Ausland registrierte Luftfahrzeuge auf Grund einer Vereinbarung gemäß § 24b der Aufsicht der Austro Control GmbH, sind die Abs. 3 bis 5 für die Geltungsdauer dieser Vereinbarung nicht anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40099331","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -205,8 +206,7 @@ Die gemäß der Z 1 erforderliche Gleichwertigkeit der ausländischen Beurkundun
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40099336","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Bau, Überprüfung und Ausrüstung von
-Luftfahrzeugen
+| Bau, Überprüfung und Ausrüstung von Luftfahrzeugen |
 § 21. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und unter Bedachtnahme auf die Art, die Konstruktionsmerkmale und den Verwendungszweck der Zivilluftfahrzeuge durch Verordnung insbesondere festzulegen:
 - 1. die Erfordernisse der Lufttüchtigkeit und die Mindestausrüstung der Zivilluftfahrzeuge,
 - 2. Art und Umfang der zur Feststellung der Lufttüchtigkeit erforderlichen Überprüfungen (insbesondere Musterprüfungen, Stückprüfungen, Nachprüfungen, Prüfungen der zulässigen Verwendungs-, Einsatz- und Navigationsarten und Prüfungen der Mindestausrüstung),
@@ -218,7 +218,13 @@ Luftfahrzeugen
 - 8. ob und inwieweit der Bundesminister für Verkehr, Innovation und Technologie oder die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde die Lufttüchtigkeit der im österreichischen Luftfahrzeugregister eingetragenen oder im österreichischen Hoheitsgebiet betriebenen Luftfahrzeuge außerhalb der Prüfungen gemäß Z 2 überprüfen kann,
 - 9. unter welchen Voraussetzungen von der Austro Control GmbH oder von einer auf Grund einer Übertragung gemäß § 140b zuständigen Behörde Instandhaltungs-, Entwicklungs-, Herstellungsbetriebe und Betriebe gemäß Anhang I, Unterabschnitt G, der Verordnung (EG) Nr. 2042/2003, ABl. Nr. L 315 vom 28.11.2003 S. 1, zu bewilligen oder zu widerrufen sind.
 Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen hiezu Regelungen verabschiedet haben, kann festgelegt werden, dass diese Regelungen anzuwenden sind.
-(2) Die Art der von Militärluftfahrzeugen (§ 11 Abs. 2) zu führenden Kennzeichen, Flaggen und Lichter sowie die Urkunden, mit denen Militärluftfahrzeuge versehen sein müssen, sind nach Maßgabe der Erfordernisse der Landesverteidigung und der Sicherheit der Luftfahrt vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie durch Verordnung zu regeln.
+(2) Der Bundesminister für Landesverteidigung hat nach Maßgabe der Erfordernisse der Landesverteidigung und der Sicherheit der Luftfahrt durch Verordnung insbesondere
+- 1. die Art der von Militärluftfahrzeugen (§ 11 Abs. 2) zu führenden Kennzeichen, Flaggen und Lichter,
+- 2. die Erfordernisse der Lufttüchtigkeit von Militärluftfahrzeugen,
+- 3. die Art und den Umfang der zur Feststellung und Aufrechterhaltung der Lufttüchtigkeit von Militärluftfahrzeugen erforderlichen Überprüfungen (insbesondere Muster-, Stück- und Nachprüfungen),
+- 4. die Urkunden, mit denen Militärluftfahrzeuge versehen sein müssen, und
+- 5. die Zulässigkeit des Nachweises der Lufttüchtigkeit durch ausländische Urkunden
+festzulegen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40099337","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -239,15 +245,18 @@ B. Luftfahrtgerät.
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40099340","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Militärisches Luftfahrtgerät
-§ 24. Militärisches Luftfahrtgerät darf nur verwendet werden, wenn und solange seine Betriebssicherheit gewährleistet ist.
+**Militärisches Luftfahrtgerät**
+§ 24. Der Bundesminister für Landesverteidigung hat nach Maßgabe der Erfordernisse der Landesverteidigung und der Sicherheit der Luftfahrt durch Verordnung zu bestimmen, ob und inwieweit militärisches Luftfahrtgerät einer Beurkundung als betriebstüchtig bedarf und die gemäß § 21 Abs. 2 zu erlassende Verordnung auf militärisches Luftfahrtgerät anzuwenden ist.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40099349","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-C. Internationale Bestimmungen
-Gemeinschaftsrechtliche Bestimmungen
-§ 24a. (1) Soweit Bestimmungen über die Lufttüchtigkeit und Lärmzulässigkeit von Zivilluftfahrzeugen und die Betriebstüchtigkeit von zivilem Luftfahrtgerät sowie die Genehmigung oder den Widerruf von Betrieben gemäß § 21 Abs. 1 Z 9 in der Verordnung (EG) Nr. 1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, ABl. Nr. L 240 vom 7.09.2002 S. 1, und in den auf Grund dieser Verordnung erlassenen Verordnungen (EG) Nr. 1702/2003, ABl. Nr. L 243 vom 27.9.2003 S. 6, und (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
+**C. Internationale Bestimmungen**
+**Gemeinschaftsrechtliche Bestimmungen**
+§ 24a. (1) Soweit Bestimmungen über die Lufttüchtigkeit und Lärmzulässigkeit von Zivilluftfahrzeugen und die Betriebstüchtigkeit von zivilem Luftfahrtgerät sowie die Genehmigung, die Untersagung oder den Widerruf von Betrieben gemäß § 21 Abs. 1 Z 9
+- 1. in der Verordnung (EG) Nr. 216/2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG, ABl. Nr. L 79 vom 19.3.2008 S.1, und
+- 2. in den Verordnungen (EG) Nr. 1702/2003, ABl. Nr. L 243 vom 27.9.2003 S. 6, und (EG) Nr. 2042/2003
+festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
 (2) Soweit für die Anwendung der gemeinschaftsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
 
 ## § 24b
@@ -526,19 +535,19 @@ C. Militärisches Luftfahrtpersonal.
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40099363","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Militärluftfahrt-Personalausweis
-§ 56. (1) Als Militärluftfahrer darf nur verwendet werden, wer einen vom Bundesminister für Landesverteidigung ausgestellten Militärluftfahrerschein besitzt. Die Bestimmungen des § 52 gelten sinngemäß.
-(2) Der Bundesminister für Landesverteidigung hat nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und der Interessen der Landesverteidigung durch Verordnung zu bestimmen, für welche sonstigen Tätigkeiten im Sinne des § 53 ein vom Bundesminister für Landesverteidigung ausgestellter Militärluftfahrt-Personalausweis erforderlich ist.
+| Militärluftfahrt-Personalausweis |
+§ 56. (1) Als Militärluftfahrer darf nur verwendet werden, wer einen Militärluftfahrerschein besitzt. Die Bestimmungen des § 52 gelten sinngemäß.
+(2) Der Bundesminister für Landesverteidigung hat nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und der Interessen der Landesverteidigung durch Verordnung zu bestimmen, für welche sonstigen Tätigkeiten im Sinne des § 53 ein Militärluftfahrt-Personalausweis erforderlich ist.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40099365","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Arten, Gültigkeitsdauer und Voraussetzungen
-der Ausstellung von Militärluftfahrt-Personalausweisen
-§ 57. Der Bundesminister für Landesverteidigung hat durch
-Verordnung
-- a) unter Bedachtnahme auf die Arten der Militärluftfahrzeuge, auf die Möglichkeiten ihrer Verwendung und auf die geistigen und körperlichen Anforderungen, die an das militärische Luftfahrtpersonal zu stellen sind, die Arten und die Form der Militärluftfahrt-Personalausweise sowie die Dauer und die Verlängerung ihrer Gültigkeit festzulegen;
-- b) nach Maßgabe der Erfordernisse der Verkehrssicherheit und der Landesverteidigung zu bestimmen, unter welchen Voraussetzungen Militärluftfahrt-Personalausweise ausgestellt werden dürfen.
+**Arten, Gültigkeitsdauer, Ausstellung und Entziehung von Militärluftfahrt-Personalausweisen**
+§ 57. Der Bundesminister für Landesverteidigung hat durch Verordnung unter Bedachtnahme auf die Arten der Militärluftfahrzeuge, auf die Möglichkeiten ihrer Verwendung und auf die geistigen und körperlichen Anforderungen, die an das militärische Luftfahrtpersonal zu stellen sind, die nach Maßgabe der Erfordernisse der Verkehrssicherheit und der Landesverteidigung erforderlichen Bestimmungen über
+- 1. die Arten und die Form,
+- 2. die Dauer und die Verlängerung ihrer Gültigkeit und
+- 3. die Ausstellung und den Entzug
+von Militärluftfahrt-Personalausweisen zu erlassen.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40099366","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -629,8 +638,8 @@ für Zwecke der Zivilluftfahrt erteilen, wenn keine Interessen der Landesverteid
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40099397","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Zivilflugplatz-Bewilligung
-§ 68. (1) Zum Betrieb von Zivilflugplätzen ist eine Bewilligung erforderlich (Zivilflugplatz-Bewilligung). Das gleiche gilt für jede Änderung des bescheidmäßig festgelegten Betriebsumfanges eines Zivilflugplatzes.
+**Zivilflugplatz-Bewilligung**
+§ 68. (1) Zivilflugplätze dürfen nur mit einer Bewilligung betrieben werden (Zivilflugplatz-Bewilligung). Das gleiche gilt für jede Änderung des bescheidmäßig festgelegten Betriebsumfanges eines Zivilflugplatzes.
 (2) Zur Erteilung der Bewilligung ist bei Flughäfen der Bundesminister für Verkehr, Innovation und Technologie, bei Flugfeldern die Bezirksverwaltungsbehörde zuständig.
 
 ## § 69
@@ -650,18 +659,18 @@ Zivilflugplatz-Bewilligung
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40099400","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Prüfung des Vorhabens
+**Prüfung des Vorhabens**
 § 70. (1) Die zur Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde (§ 68) hat nach Einlangen des Antrages gemäß § 69 vorerst zu prüfen, ob die in Aussicht genommene Land- oder Wasserfläche im Hinblick auf ihre Größe und Beschaffenheit sowie auf die Beschaffenheit ihrer Umgebung für den geplanten Zweck geeignet ist. Ergibt diese Prüfung, daß dies nicht der Fall ist, so ist der Antrag abzuweisen. Andernfalls ist der Antragsteller aufzufordern, in sechsfacher Ausfertigung vorzulegen:
 - a) Grundbuchsauszüge und Katasterpläne sämtlicher in den Zivilflugplatz einzubeziehenden Liegenschaften, und
 - b) Katasterpläne und die schriftliche Angabe der Grundbuchseinlagezahlen und der Eigentümer aller Liegenschaften, die von Beschränkungen im Sinne des § 69 Abs. 1 lit. d bis f betroffen werden.
 (2) Handelt es sich um die Errichtung eines Flughafens, so hat der Bundesminister für Verkehr, Innovation und Technologie zunächst hinsichtlich der in Aussicht genommenen Lage des geplanten Flughafens mit den Bundesministerien für Landesverteidigung, für Handel und Wiederaufbau und für Land- und Forstwirtschaft das Einvernehmen herzustellen. Sodann ist den vom Vorhaben berührten Ländern und Gemeinden sowie der örtlich zuständigen Landwirtschaftskammer Gelegenheit zur Stellungnahme zu geben. Anschließend ist die Stellungnahme der Bundeskammer der gewerblichen Wirtschaft, des Österreichischen Arbeiterkammertages sowie der Unternehmer bereits bewilligter Flughäfen einzuholen.
 (3) Wenn es sich um die Errichtung eines Flugfeldes handelt, hat die Bezirksverwaltungsbehörde den zuständigen Gemeinden und der Landwirtschaftskammer Gelegenheit zu geben, zu dem Vorhaben Stellung zu nehmen und die Stellungnahme des Bundesministers für Landesverteidigung einzuholen. Eine Zivilflugplatz-Bewilligung für ein Flugfeld darf nur erteilt werden, wenn der Bundesminister für Landesverteidigung eine zustimmende Stellungnahme abgegeben hat. Der Bundesminister für Landesverteidigung kann die Zustimmung verweigern, wenn zwingende Interessen der Landesverteidigung dies erfordern. Die Erteilung einer solchen Bewilligung ohne vorherige Einholung der Stellungnahme des Bundesministers für Landesverteidigung oder entgegen einer solchen Stellungnahme leidet an einem mit Nichtigkeit bedrohten Fehler.
-(4) Vor Erlassung des Bescheides über die Zivilflugplatz-Bewilligung ist in allen Fällen eine mündliche Verhandlung durchzuführen. Ist eine Sicherheitszone (§ 86) vorgesehen, so ist die Anberaumung der mündlichen Verhandlung unbeschadet der Bestimmungen des § 41 des AVG. 1950 in jedem Falle durch Anschlag in den Gemeinden, die ganz oder teilweise im Bereich der geplanten Sicherheitszone liegen, kundzumachen. Erweist sich nach der mündlichen Verhandlung eine Erweiterung der vorgesehenen Sicherheitszone als erforderlich, so ist eine neue mündliche Verhandlung durchzuführen.
+(4) Vor Erlassung des Bescheides über die Zivilflugplatz-Bewilligung ist in allen Fällen eine mündliche Verhandlung durchzuführen. Die §§ 40 bis 44g des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, sind anzuwenden, wobei die Anberaumung der mündlichen Verhandlung in jedem Fall durch Anschlag in den Gemeinden, die ganz oder teilweise im Bereich der Sicherheitszone (§ 86) und gegebenenfalls vorgesehenen Sicherheitszone liegen, kundzumachen ist. Erweist sich nach der mündlichen Verhandlung eine Erweiterung der vorgesehenen Sicherheitszone als erforderlich, so ist eine neue mündliche Verhandlung durchzuführen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40099402","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Voraussetzungen der Zivilflugplatz-Bewilligung
+| Voraussetzungen der Zivilflugplatz-Bewilligung |
 § 71. (1) Die Zivilflugplatz-Bewilligung ist zu erteilen, wenn
 - a) das Vorhaben vom technischen Standpunkt geeignet und eine sichere Betriebsführung zu erwarten ist,
 - b) der Bewilligungswerber verläßlich und zur Führung des Betriebes geeignet ist,
@@ -670,18 +679,21 @@ Voraussetzungen der Zivilflugplatz-Bewilligung
 (2) Voraussetzung für die Erteilung der Zivilflugplatz-Bewilligung eines öffentlichen Flugfeldes ist außerdem, daß ein Bedarf hiefür gegeben ist. Flughäfen dürfen nur bewilligt werden, wenn ihre Errichtung im öffentlichen Interesse gelegen ist. Ein Flughafen ist insbesondere dann nicht im öffentlichen Interesse gelegen, wenn
 - a) er von einem bereits bewilligten und in Betrieb befindlichen Flughafen weniger als 100 km in der Luftlinie entfernt ist und geeignet wäre, dessen Verkehrsaufgaben zu gefährden, und
 - b) der Unternehmer dieses bereits bestehenden Flughafens in der Lage und gewillt ist, binnen sechs Monaten die für den geplanten Flughafen in Aussicht genommenen Aufgaben selbst zu übernehmen.
+(3) Bei einem bloßen Wechsel in der Person des Zivilflugplatzhalters unter Beibehaltung des bestehenden bescheidmäßig festgelegten Betriebsumfanges sind von der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde (§ 68) lediglich die Voraussetzungen gemäß Abs. 1 lit. b und c zu prüfen. Werden diese Voraussetzungen vom Bewilligungswerber hinsichtlich des bestehenden Betriebsumfanges erfüllt, kann die zuständige Behörde die Zivilflugplatz-Bewilligung ohne weitere Prüfung gemäß Abs. 1 und 2 im bisherigen Umfang erteilen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40099404","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Bescheid über die Zivilflugplatz-Bewilligung
+| Bescheid über die Zivilflugplatz-Bewilligung |
 § 72. (1) Der Bescheid über die Zivilflugplatz-Bewilligung hat zu bestimmen:
 - a) die Arten der Luftfahrzeuge, die diesen Zivilflugplatz unter Bedachtnahme auf die Verkehrssicherheit und die zweckmäßige Gestaltung des Luftverkehrs benützen dürfen,
 - b) den Inhalt der allenfalls in Aussicht genommenen Sicherheitszonen-Verordnung,
 - c) den Auftrag zum Abschluß einer Haftpflichtversicherung bis zu einem Höchstbetrag von 145 Millionen Euro nach Maßgabe des Betriebsumfanges,
 - d) einen angemessenen Zeitraum, innerhalb dessen die Erteilung der Betriebsaufnahmebewilligung beantragt werden muß, und
 - e) Bedingungen und Auflagen, soweit sie mit Rücksicht auf die Bestimmungen des § 71 Abs. 1 und insbesondere unter Bedachtnahme auf die Verkehrsaufgaben des Zivilflugplatzes erforderlich sind.
-(2) Eine Zivilflugplatz-Bewilligung darf nur Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum erteilt werden.
+(2) Eine Zivilflugplatz-Bewilligung darf unbeschadet der Bestimmungen gemäß § 71 außerdem nur erteilt werden, wenn der Bewilligungswerber
+- 1. die Staatsangehörigkeit eines Mitgliedstaates der Europäischen Union oder eines durch zwischenstaatliche Vereinbarung gleichgestellten Staates besitzt und, falls sein Wohnsitz nicht im Inland gelegen ist, einen Zustellungsbevollmächtigten im Inland bestellt hat, oder
+- 2. eine juristische Person ist, die nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen Union oder eines durch zwischenstaatliche Vereinbarung gleichgestellten Staates gegründet worden ist und ihren satzungsmäßigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung innerhalb der Europäischen Union oder in einem durch zwischenstaatliche Vereinbarung gleichgestellten Staat hat sowie, falls diese keinen zur Empfangnahme von Urkunden befugten Vertreter mit Wohnsitz im Inland hat, einen Zustellungsbevollmächtigten im Inland bestellt hat.
 (3) Der Bescheid über die Zivilflugplatz-Bewilligung ist schriftlich zu erteilen, andernfalls leidet er an einem mit Nichtigkeit bedrohten Fehler.
 
 ## § 73
@@ -734,8 +746,8 @@ Bescheid über die Zivilflugplatz-Bewilligung
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40099411","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Bewilligung von zivilen Bodeneinrichtungen
-§ 78. (1) Für die Errichtung, die Benützung sowie jede wesentliche Änderung einer Bodeneinrichtung auf einem Zivilflugplatz (zivile Bodeneinrichtung) ist eine Bewilligung erforderlich.
+| Bewilligung von zivilen Bodeneinrichtungen |
+§ 78. (1) Eine Bodeneinrichtung auf einem Zivilflugplatz (zivile Bodeneinrichtung) darf nur mit einer Bewilligung der gemäß Abs. 2 zuständigen Behörde errichtet, benützt sowie wesentlich geändert werden.
 (2) Zur Erteilung dieser Bewilligung ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, wenn die Höhe der Bodeneinrichtung die in § 85 Abs. 2 lit. a und b festgelegten Grenzen übersteigt oder wenn die Anlage eine optische oder elektrische Störwirkung, durch die eine Gefährdung der Sicherheit der Luftfahrt verursacht werden könnte (§ 94), hervorruft. Vor der Entscheidung ist der Bundesminister für Landesverteidigung anzuhören.
 (3) In allen Fällen, in denen der Bundesminister für Verkehr, Innovation und Technologie nicht zuständig ist, hat die Bezirksverwaltungsbehörde zu entscheiden.
 
@@ -815,9 +827,9 @@ C. Militärflugplätze.
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40099421","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Sicherheitszonen
-§ 86. (1) Sicherheitszone ist der Bereich eines Flugplatzes und seiner Umgebung, innerhalb dessen für die Errichtung oder Erweiterung eines Luftfahrthindernisses im Sinne des § 85 Abs. 1 unbeschadet sonstiger gesetzlicher Vorschriften eine Bewilligung nach diesem Bundesgesetz erforderlich ist (Ausnahmebewilligung).
-(2) Für Flughäfen und Militärflugplätze ist eine Sicherheitszone auf jeden Fall, für Flugfelder jedoch nur dann festzulegen, wenn an der Festlegung derselben ein öffentliches Interesse besteht und andere öffentliche Interessen, die allenfalls einer solchen Festlegung entgegenstehen, nicht überwiegen.
+| Sicherheitszonen |
+§ 86. (1) Die Sicherheitszone ist der Bereich eines Flugplatzes und seiner Umgebung, innerhalb dessen ein Luftfahrthindernis gemäß § 85 Abs. 1 nur mit Bewilligung der gemäß § 93 zuständigen Behörde errichtet, abgeändert oder erweitert werden darf (Ausnahmebewilligung). Die nach sonstigen Rechtsvorschriften erforderlichen Bewilligungen bleiben unberührt.
+(2) Für Flughäfen und Militärflugplätze sowie für Flugfelder mit Instrumentenflugbetrieb ist eine Sicherheitszone auf jeden Fall, für sonstige Flugfelder jedoch nur dann festzulegen, wenn an der Festlegung derselben ein öffentliches Interesse besteht und andere öffentliche Interessen, die allenfalls einer solchen Festlegung entgegenstehen, nicht überwiegen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40099422","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -839,8 +851,8 @@ Sicherheitszonen
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40099425","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Kundmachung der Sicherheitszonen-Verordnung
-§ 89. Die Sicherheitszonen-Verordnung mit Ausnahme des Sicherheitszonenplanes ist in den Gemeinden, auf deren Gebiet sich die Sicherheitszone erstreckt, durch Anschlag an der Amtstafel kundzumachen. Der Sicherheitszonenplan ist in diesen Gemeinden zur Einsichtnahme aufzulegen. Nach der Kundmachung der Sicherheitszonen-Verordnung sind die genannten Gemeinden verpflichtet, in die Verordnung Einsicht zu gewähren.
+| Kundmachung der Sicherheitszonen-Verordnung |
+§ 89. Die Sicherheitszonen-Verordnung mit Ausnahme des Sicherheitszonenplanes ist in den Gemeinden, auf deren Gebiet sich die Sicherheitszone erstreckt, durch Anschlag an der Amtstafel kundzumachen. Der Sicherheitszonenplan ist in diesen Gemeinden zur Einsichtnahme aufzulegen. Nach der Kundmachung der Sicherheitszonen-Verordnung sind die genannten Gemeinden verpflichtet, in die Verordnung Einsicht zu gewähren. Die Sicherheitszonen-Verordnung ist außerdem in luftfahrtüblicher Weise kundzumachen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40078292","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
@@ -886,10 +898,10 @@ Diese Mitteilung muß innerhalb von vier Wochen nach Einlangen der Errichtungsan
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40099430","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Ausnahmebewilligungen
+| Ausnahmebewilligungen |
 § 92. (1) Unbeschadet der Bestimmungen des § 91a sind im Antrag auf Erteilung einer Ausnahmebewilligung (§ 86 und § 91) die Lage, die Art und Beschaffenheit sowie der Zweck des Luftfahrthindernisses anzugeben.
-(2) Eine Ausnahmebewilligung ist zu erteilen, wenn durch die Errichtung oder Erweiterung des Luftfahrthindernisses die Sicherheit der Luftfahrt nicht beeinträchtigt wird. Sie ist insoweit bedingt oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt oder zum Schutze der Allgemeinheit erforderlich ist.
-(3) Die Ausnahmebewilligung erlischt, wenn mit der Errichtung oder der Erweiterung des Luftfahrthindernisses nicht binnen zwei Jahren ab Eintritt der Rechtskraft der Ausnahmebewilligung begonnen wird. Wird der Betrieb des Luftfahrthindernisses nicht binnen einem Jahr nach der Errichtung oder Erweiterung aufgenommen oder ruht er länger als zwei Jahre, dann kann die zuständige Behörde aus Gründen der Sicherheit der Luftfahrt die Ausnahmebewilligung widerrufen und die Entfernung des Luftfahrthindernisses anordnen. Der Betreiber des Luftfahrthindernisses hat der zuständigen Behörde die Nichtaufnahme oder das Ruhen des Betriebes anzuzeigen.
+(2) Eine Ausnahmebewilligung ist mit Bescheid zu erteilen, wenn durch die Errichtung, Abänderung oder Erweiterung des Luftfahrthindernisses die Sicherheit der Luftfahrt nicht beeinträchtigt wird. Sie ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt oder zum Schutze der Allgemeinheit erforderlich ist, wobei insbesondere die Art und Weise der allenfalls erforderlichen Kennzeichnung des Luftfahrthindernisses (§ 95) festzulegen ist.
+(3) Die Ausnahmebewilligung erlischt, wenn mit der Errichtung, der Abänderung oder der Erweiterung des Luftfahrthindernisses nicht binnen zwei Jahren ab Eintritt der Rechtskraft der Ausnahmebewilligung begonnen wird. Wird der Betrieb des Luftfahrthindernisses nicht binnen einem Jahr nach der Errichtung, der Abänderung oder Erweiterung aufgenommen oder ruht er länger als zwei Jahre, dann kann die zuständige Behörde aus Gründen der Sicherheit der Luftfahrt die Ausnahmebewilligung widerrufen und dem Eigentümer die Entfernung des Luftfahrthindernisses auf seine Kosten anordnen. Der Betreiber des Luftfahrthindernisses hat der zuständigen Behörde die Nichtaufnahme oder das Ruhen des Betriebes anzuzeigen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12145741","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
@@ -904,22 +916,22 @@ Ausnahmebewilligungen
 <!-- {"label":"§ 94","id":"NOR40099432","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
 Anlagen mit optischer oder elektrischer Störwirkung
-§ 94. (1) Die Errichtung, die Erweiterung und der Betrieb von Anlagen mit optischer oder elektrischer Störwirkung, durch die eine Gefährdung der Sicherheit der Luftfahrt, insbesondere eine Verwechslung mit einer Luftfahrtbefeuerung oder eine Betriebsstörung von Flugsicherungseinrichtungen verursacht werden könnte, bedürfen unbeschadet der nach sonstigen Rechtsvorschriften erforderlichen Bewilligungen einer Bewilligung nach diesem Bundesgesetz. Diese ist zu erteilen, wenn die Sicherheit der Luftfahrt dadurch nicht beeinträchtigt wird. Sie ist insoweit bedingt oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist.
-(2) Über die Erteilung der in Abs. 1 bezeichneten Bewilligungen entscheidet für den Fall, daß sich die Anlage außerhalb der Sicherheitszone befindet, die Austro Control GmbH und für den Fall, daß sich die Anlage innerhalb der Sicherheitszone befindet, der Bundesminister für Verkehr, Innovation und Technologie jeweils nach Anhörung des Bundesministers für Landesverteidigung.
-(3) Die Bewilligung gemäß Abs. 1 erlischt, wenn mit der Errichtung oder der Erweiterung der Anlage nicht binnen zwei Jahren ab Eintritt der Rechtskraft der Bewilligung begonnen wird. Wird der Betrieb der Anlage nicht binnen einem Jahr nach der Errichtung oder Erweiterung aufgenommen oder ruht er länger als zwei Jahre, dann kann die zuständige Behörde aus Gründen der Sicherheit der Luftfahrt die Bewilligung widerrufen und die Entfernung der Anlage anordnen. Der Betreiber der Anlage hat der zuständigen Behörde die Nichtaufnahme oder das Ruhen des Betriebes anzuzeigen.
+(Anm.: § 94.) (1) Anlagen mit optischer oder elektrischer Störwirkung, durch die eine Gefährdung der Sicherheit der Luftfahrt, insbesondere eine Verwechslung mit einer Luftfahrtbefeuerung oder eine Beeinträchtigung von Flugsicherungseinrichtungen sowie eine Beeinträchtigung von ortsfesten Einrichtungen der Luftraumüberwachung oder ortsfesten Anlagen für die Sicherheit der Militärluftfahrt verursacht werden könnten, dürfen nur mit einer Bewilligung der gemäß Abs. 2 zuständigen Behörde errichtet, abgeändert, erweitert und betrieben werden. Die nach sonstigen Rechtsvorschriften erforderlichen Bewilligungen bleiben unberührt. Die Bewilligung ist zu erteilen, wenn die Sicherheit der Luftfahrt dadurch nicht beeinträchtigt wird. Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist.
+(2) Zur Erteilung der in Abs. 1 genannten Bewilligung ist für den Fall, dass sich die Anlage außerhalb der Sicherheitszone eines Militär- oder Zivilflugplatzes befindet, die Austro Control GmbH und für den Fall, dass sich die Anlage innerhalb der Sicherheitszone eines Zivilflugplatzes befindet, der Bundesminister für Verkehr, Innovation und Technologie, jeweils im Einvernehmen mit dem Bundesminister für Landesverteidigung zuständig. Bei Anlagen, die sich außerhalb von Sicherheitszonen befinden, hat die Austro Control GmbH in jenen Fällen, in denen ausschließlich eine Beeinträchtigung von ortsfesten Einrichtungen der Luftraumüberwachung oder ortsfester Anlagen für die Sicherheit der Militärluftfahrt verursacht werden könnte, den Antrag auf Bewilligung gemäß Abs. 1 unverzüglich dem Bundesminister für Landesverteidigung weiterzuleiten. Mit Einlangen des Antrages beim Bundesminister für Landesverteidigung geht die Zuständigkeit zur Entscheidung auf diesen über. Für den Fall, dass sich die Anlage innerhalb der Sicherheitszone eines Militärflugplatzes befindet, ist zur Erteilung der in Abs. 1 bezeichneten Bewilligungen der Bundesminister für Landesverteidigung zuständig.
+(3) Die Bewilligung gemäß Abs. 1 erlischt, wenn mit der Errichtung, der Abänderung oder der Erweiterung der Anlage nicht binnen zwei Jahren ab Eintritt der Rechtskraft der Bewilligung begonnen wird. Wird der Betrieb der Anlage nicht binnen einem Jahr nach der Errichtung, der Abänderung oder Erweiterung aufgenommen oder ruht er länger als zwei Jahre, dann kann die zuständige Behörde aus Gründen der Sicherheit der Luftfahrt die Bewilligung widerrufen und dem Eigentümer die Entfernung der Anlage auf seine Kosten anordnen. Der Betreiber der Anlage hat der zuständigen Behörde die Nichtaufnahme oder das Ruhen des Betriebes anzuzeigen.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40099434","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Kennzeichnung von Luftfahrthindernissen
-§ 95. (1) Der Eigentümer eines Luftfahrthindernisses ist verpflichtet, dieses auf seine Kosten zu kennzeichnen. Dies gilt auch für die laufende Instandhaltung und die allfällige Beseitigung der Kennzeichnungen.
-(2) Zur Kennzeichnung von Luftfahrthindernissen gemäß Abs. 1 ist innerhalb der Sicherheitszone eines Zivilflugplatzes der Flugplatzhalter von der zur Erteilung der Ausnahmebewilligung zuständigen Behörde durch Bescheid zu verpflichten. Innerhalb der Sicherheitszonen von Militärflugplätzen obliegt die Kennzeichnung von Luftfahrthindernissen dem Bundesminister für Landesverteidigung.
+**Kennzeichnung von Luftfahrthindernissen**
+§ 95. (1) Ist in der Ausnahmebewilligung gemäß § 92 Abs. 2 eine Kennzeichnung des Luftfahrthindernisses festgelegt worden, ist der Eigentümer des Luftfahrthindernisses verpflichtet, diese Kennzeichnung auf seine Kosten durchzuführen und für die laufende Instandhaltung der Kennzeichnung zu sorgen. Dies gilt auch für Luftfahrthindernisse, die vor dem 1. Juli 1994 errichtet worden sind, sowie für Luftfahrthindernisse, die vor dem 1. Jänner 1958 errichtet worden sind und für die mit Bescheid von Amts wegen Kennzeichnungsmaßnahmen vorgeschrieben worden sind. Ein diesbezüglich allfällig entgegenstehender Bescheidspruch ist nicht mehr anzuwenden.
+(2) Ist im Falle der Festlegung einer neuen oder geänderten Sicherheitszone bei Zivilflugplätzen mit Bescheid die Kennzeichnung von zum Zeitpunkt dieser Festlegung bereits bestehenden Objekten gemäß § 85 Abs. 1 lit. a und b vorgeschrieben worden, ist der Zivilflugplatzhalter zur Durchführung und laufenden Instandhaltung dieser Kennzeichnungen verpflichtet. Innerhalb der Sicherheitszonen von Militärflugplätzen obliegt die Kennzeichnung von Luftfahrthindernissen dem Bundesminister für Landesverteidigung.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40099436","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Beseitigungspflicht
-§ 96. (1) Die zur Erteilung einer Ausnahmebewilligung gemäß § 93 beziehungsweise die zur Erteilung einer Bewilligung gemäß den §§ 94 oder 122 zuständige Behörde hat unter Bedachtnahme auf die Sicherheit der Luftfahrt und auf den Schutz der Allgemeinheit zu bestimmen, ob, inwieweit und innerhalb welcher Frist Luftfahrthindernisse oder die in den §§ 94 oder 122 bezeichneten Anlagen, die entgegen den Bestimmungen dieses Bundesgesetzes errichtet oder erweitert wurden, von den Eigentümern auf ihre Kosten zu beseitigen, abzuändern oder zu kennzeichnen sind.
+| Beseitigungspflicht |
+§ 96. (1) Die zur Erteilung einer Ausnahmebewilligung gemäß § 93 beziehungsweise die zur Erteilung einer Bewilligung gemäß den §§ 94 oder 122 zuständige Behörde hat unter Bedachtnahme auf die Sicherheit der Luftfahrt und auf den Schutz der Allgemeinheit zu bestimmen, ob, inwieweit und innerhalb welcher Frist Luftfahrthindernisse bzw. deren Kennzeichnungen oder die in den §§ 94 oder 122 bezeichneten Anlagen, die entgegen den Bestimmungen dieses Bundesgesetzes oder entgegen den auf Grund dieses Bundesgesetzes erlassenen Bescheiden errichtet, abgeändert oder erweitert wurden bzw. betrieben werden, von den Eigentümern auf ihre Kosten zu beseitigen, abzuändern oder zu kennzeichnen sind.
 (2) Der Eigentümer von Gegenständen, die durch ihre Beschaffenheit, ihre Lage oder die Art ihrer Lagerung geeignet sind, den Betrieb von Flugsicherungsanlagen (§ 122) zu stören, ist vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Verkehrssicherheit durch Bescheid zu verpflichten, diese Gegenstände zu beseitigen. Die Kosten der Beseitigung sowie die damit verbundenen Vermögensnachteile hat der Bund zu ersetzen. Ersatzansprüche sind beim Bundesminister für Verkehr, Innovation und Technologie zu stellen. Werden diese Ersatzansprüche innerhalb von sechs Monaten nicht anerkannt, so hat auf Antrag des Eigentümers das Gericht im Verfahren außer Streitsachen zu entscheiden.
 
 ## § 96a
@@ -955,12 +967,11 @@ Beseitigungspflicht
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40099441","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Sinngemäße Anwendung des
-Eisenbahnenteignungsgesetzes 1954
-§ 99. (1) Hinsichtlich des Gegenstandes und des Umfanges der Enteignung, der Entschädigung, des Enteignungsverfahrens und des Vollzuges der Enteignung für Zwecke der Zivilluftfahrt gelten die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, nach Maßgabe der folgenden Bestimmungen sinngemäß.
+| Sinngemäße Anwendung des Eisenbahn-Enteignungsentschädigungsgesetzes |
+§ 99. (1) Hinsichtlich des Gegenstandes und des Umfanges der Enteignung, der Entschädigung, des Enteignungsverfahrens und des Vollzuges der Enteignung für Zwecke der Zivilluftfahrt gelten die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetz (EisbEG), BGBl. Nr. 71/1954, nach Maßgabe der folgenden Bestimmungen sinngemäß.
 (2) Auf Verlangen des von der Enteignung Betroffenen ist das ganze Grundstück oder die ganze Liegenschaft einzulösen, wenn der auf Grund der vorgesehenen Enteignung verbleibende Rest eines Grundstückes oder einer Liegenschaft nicht mehr zweckmäßig nutzbar ist.
 (3) Auf Verlangen des Enteigneten kann an die Stelle einer Geldentschädigung eine Entschädigung in Form einer gleichartigen Naturalleistung treten, wenn der Enteignungswerber ohne Verzögerung des Entschädigungsverfahrens hiezu imstande ist. Im Streitfalle hat das Gericht festzustellen, ob eine solche Entschädigung nach den Umständen des Falles tunlich und geeignet ist.
-(4) Die Bezirksverwaltungsbehörde hat binnen sechs Wochen ab dem Zeitpunkt, ab welchem die Grundeinlösungspläne und die Verzeichnisse der in Anspruch genommenen Grundstücke und Rechte in der betreffenden Gemeinde aufgelegt waren, eine Verhandlung an Ort und Stelle anzuberaumen.
+(4) Zuständig für das Enteignungsverfahren ist die Bezirksverwaltungsbehörde. Die Bezirksverwaltungsbehörde hat binnen sechs Wochen ab dem Zeitpunkt, ab welchem die Grundeinlösungspläne und die Verzeichnisse der in Anspruch genommenen Grundstücke und Rechte in der betreffenden Gemeinde aufgelegt waren, eine Verhandlung an Ort und Stelle anzuberaumen.
 (5) Auf Grund des rechtskräftigen Enteignungsbescheides gelten Verträge der schuldrechtlich Nutzungsberechtigten, Gebrauchsberechtigten oder Bestandnehmer und der dinglich Berechtigten, soweit sie nicht enteignet werden können, als zum nächsten gesetzlichen Kündigungstermin aufgekündigt und die Vertragsgegenstände sind innerhalb der gesetzlichen Fristen zu räumen, wenn auch vertraglich etwas anderes vereinbart ist.
 (6) In den Fällen des § 97 lit. b, in denen ein öffentlicher Flugplatz von der Enteignung betroffen wird, hat der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie zu entscheiden. Die Enteignung ist zulässig, wenn die Interessen der Landesverteidigung die der Zivilluftahrt (Anm.: Richtig: Zivilluftfahrt) überwiegen.
 
@@ -1087,9 +1098,9 @@ besitzen.
 ## § 116
 <!-- {"label":"§ 116","id":"NOR40099453","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-B. Luftfahrzeug-Vermietungsunternehmen.
-Vermietungsbewilligung
-§ 116. (1) Zur gewerbsmäßigen Vermietung von Zivilluftfahrzeugen ist eine Bewilligung des Landeshauptmannes erforderlich (Vermietungsbewilligung). § 103 ist sinngemäß anzuwenden.
+**B. Luftfahrzeug-Vermietungsunternehmen.**
+| Vermietungsbewilligung |
+§ 116. (1) Die gewerbsmäßige Vermietung von Zivilluftfahrzeugen darf nur mit einer Bewilligung des Landeshauptmannes durchgeführt werden (Vermietungsbewilligung). § 103 ist sinngemäß anzuwenden.
 (2) Zivilluftfahrzeuge dürfen nur an Personen vermietet werden, die den zur Führung des betreffenden Luftfahrzeuges erforderlichen Zivilluftfahrerschein besitzen.
 
 ## § 117
@@ -1113,28 +1124,31 @@ Vermietungsbewilligung
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40099457","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-VIII. Teil: Sicherung der Luftfahrt.
+**VIII. Teil: Sicherung der Luftfahrt.**
 A. Flugsicherung.
-Begriff der Flugsicherung
-§ 119. Die Flugsicherung umfaßt:
-- a) die Luftverkehrsregelung einschließlich der Bewegungslenkung auf Flugplätzen und der in luftfahrtüblicher Weise (insbesondere NOTAM und Aeronautical Information Publication Austria) kundzumachenden allgemeinen Anordnungen,
-- b) die flugsicherungstechnischen Dienste,
-- c) die Flugberatung,
-- d) den Flugwetterdienst,
-- e) die Überwachung der Einhaltung der im Luftverkehr geltenden Rechts- und Sicherheitsvorschriften,
-- f) die luftfahrtbehördliche Abfertigung der Luftfahrzeuge einschließlich ihrer Besatzung,
-- g) den Fernmeldeverkehr für Flugsicherungszwecke und
-- h) die Mitwirkung an dem der Luftfahrt dienenden Such- und Rettungsdienst, insbesondere den Alarmdienst.
+**Begriffsbestimmungen**
+§ 119. (1) Die Flugsicherung dient der sicheren, geordneten und flüssigen Abwicklung des Flugverkehrs.
+(2) Die Flugsicherung umfasst:
+- 1. die Flugsicherungsdienste und zwar die
+  - a) Flugverkehrsdienste (Flugverkehrskontrolldienste, Fluginformationsdienst, Alarmdienst),
+  - b) Kommunikations-, Navigations- und Überwachungsdienste,
+  - c) Flugwetterdienste und
+  - d) Flugberatungsdienste (Luftfahrtinformationsdienste),
+- 2. das Luftraummanagement,
+- 3. die Verkehrsflussregelung und
+- 4. die Festlegung von Flugverfahren und die Erlassung sonstiger, der Erfüllung der Flugsicherungsaufgaben dienenden allgemeinen Anordnungen (§ 120a).
+(3) Für die in diesem Abschnitt verwendeten Begriffe gelten die Begriffsbestimmungen des Art. 2 der Verordnung (EG) Nr. 549/2004 zur Festlegung des Rahmens für die Schaffung eines einheitlichen europäischen Luftraums („Rahmenverordnung“), ABl. Nr. L 96 vom 31.3.2004 S. 1.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40099459","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Wahrnehmung der Flugsicherung
-§ 120. (1) Die Flugsicherung obliegt, soweit in zwischenstaatlichen Vereinbarungen nichts anderes geregelt ist, der Austro Control GmbH. Dieses hat für Zwecke der Flugsicherung Außenstellen zu errichten, soweit dies zur sicheren und raschen Abwicklung des Luftverkehrs erforderlich ist (Flugsicherungsstellen).
-(2) Der Bundesminister für Verkehr, Innovation und Technologie kann auf Flugfeldern mit Bescheid geeignete natürliche oder juristische Personen zur Wahrnehmung von Aufgaben auf dem Gebiete der Flugsicherung ermächtigen. Diese Ermächtigung darf nur erteilt werden, wenn die zur Durchführung der in Betracht kommenden Aufgaben notwendigen Voraussetzungen (insbesondere geeignete Infrastruktur und geschultes Personal) erfüllt werden. Personen, denen eine Ermächtigung erteilt wurde, sind zur Wahrnehmung der in der Ermächtigung bezeichneten Aufgaben verpflichtet. Sie unterstehen bei der Wahrnehmung dieser Aufgaben unmittelbar der Austro Control GmbH und haben deren Weisungen zu beachten.
-(3) Der Ermächtigungsbescheid gemäß Abs. 2 kann im Interesse der Sicherheit der Luftfahrt bedingt, befristet oder mit Auflagen erteilt werden. Er ist zu widerrufen, wenn die Voraussetzungen, die zu seiner Erteilung geführt haben, nicht oder nicht mehr vorliegen oder gegen Auflagen verstoßen wurde.
-(4) Die gemäß Abs. 1 und 2 mit der Wahrnehmung der Flugsicherung Ermächtigten haben den von der Europäischen Organisation für Flugsicherung EUROCONTROL verabschiedeten Sicherheitsanforderungen (ESARRs) zu entsprechen. Diese Sicherheitsanforderungen sind in luftfahrtüblicher Weise in ihrer jeweils geltenden Fassung kundzumachen.
-(5) Die gemäß Abs. 1 und 2 mit der Wahrnehmung der Flugsicherung Ermächtigten unterliegen der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. § 141 Abs. 2 und 3 ist sinngemäß anzuwenden. Bei Durchführung der Aufsicht sind die diesbezüglichen Sicherheitsanforderungen (ESARRs) der EUROCONTROL anzuwenden. Diese sind in luftfahrtüblicher Weise in ihrer jeweils geltenden Fassung kundzumachen.
+**Wahrnehmung der Flugsicherung**
+§ 120. (1) Soweit in oder auf Grund von völkerrechtlichen Vereinbarungen, in gemeinschaftsrechtlichen Regelungen oder in diesem Bundesgesetz nichts anderes bestimmt ist, obliegt die Wahrnehmung der Flugsicherung als hoheitliche Aufgabe des Bundes der Austro Control GmbH. Die Austro Control GmbH ist zur Durchführung der Flugverkehrsdienste gemäß § 119 Abs. 2 Z 1 lit. a und der Flugwetterdienste gemäß § 119 Abs. 2 Z 1 lit. c auf ausschließlicher Grundlage im Sinne des Art. 8 und des Art. 9 der Verordnung (EG) Nr. 550/2004 über die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum („Flugsicherungsdienste-Verordnung“), ABl. Nr. L 96 vom 31.3.2004 S. 10, benannt.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie kann unbeschadet Abs. 1 aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit mit Verordnung auch andere Dienstleister zur Durchführung von Flugverkehrsdiensten (§ 119 Abs. 2 Z 1 lit. a) auf Flugfeldern benennen. Diese Dienstleister dürfen nur benannt werden, wenn sie die Anforderungen gemäß Art. 6 und 7 der Flugsicherungsdienste-Verordnung erfüllen.
+(3) Die Flugsicherungsorganisationen gemäß Abs. 1 und 2 sind zur Wahrnehmung der ihnen übertragenen Flugsicherungsaufgaben (§ 119 Abs. 2) entweder alleine oder durch Inanspruchnahme der Dienste von gemäß Art. 7 der Flugsicherungsdienste-Verordnung zertifizierten Dienstleistern verpflichtet und unterliegen den Weisungen der Aufsichtsbehörde gemäß § 120c. Im Falle der Erbringung der Flugverkehrsdienste und der Flugwetterdienste ist von den Flugsicherungsorganisationen vor Inanspruchnahme eines gemäß Art. 7 der Flugsicherungsdienste-Verordnung zertifizierten Dienstleisters die Zustimmung des Bundesministers für Verkehr, Innovation und Technologie einzuholen. Diese Zustimmung ist zu erteilen, wenn nicht auf Grund besonderer Umstände anzunehmen ist, dass die Inanspruchnahme eine Gefährdung der sicheren, geordneten und flüssigen Abwicklung des Luftverkehrs bewirken oder sonst den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit widersprechen würde, und gegebenenfalls eine gemäß Art. 2 Abs. 4 der Flugsicherungsdienste-Verordnung erforderliche Vereinbarung gemäß § 121a Z 2 abgeschlossen worden ist. Die Zustimmung ist zu widerrufen, wenn eine der Zustimmungsvoraussetzungen nicht oder nicht mehr gegeben ist.
+(4) Die Flugsicherungsorganisationen haben für die Zwecke der Flugsicherung Außenstellen zu errichten, soweit dies zur sicheren, geordneten und flüssigen Abwicklung des Luftverkehrs erforderlich ist (Flugsicherungsstellen).
+(5) Die Flugsicherungsorganisationen haben die zur ordnungsgemäßen und sicheren Erfüllung der ihnen übertragenen Flugsicherungsaufgaben erforderlichen und dem internationalen Standard entsprechenden Flugsicherungseinrichtungen vorzuhalten sowie im betriebssicheren Zustand zu erhalten und ordnungsgemäß zu betreiben.
+(6) Soweit für die Durchführung von Flugsicherungsdiensten eine Lizenz gemäß der Richtlinie 2006/23/EG über eine gemeinschaftliche Fluglotsenlizenz, ABl. Nr. L 114 vom 27.4.2006 S. 22, erforderlich ist, haben die Flugsicherungsorganisationen sicherzustellen, dass das von ihnen eingesetzte Personal eine von einem Mitgliedstaat ausgestellte aufrechte Lizenz im Sinne der Richtlinie 2006/23/EG innehat.
 
 ## § 120a
 <!-- {"label":"§ 120a","id":"NOR40099460","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1236,12 +1250,12 @@ Wahrnehmung der Flugsicherung
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40099471","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Verantwortlicher Pilot
+| Verantwortlicher Pilot |
 § 125. (1) Im Bereich der Zivilluftfahrt ist verantwortlicher Pilot jener Luftfahrer, der das Luftfahrzeug befehligt.
 (2) Der verantwortliche Pilot hat
 - a) alle zur Aufrechterhaltung von Ordnung und Sicherheit an Bord des Luftfahrzeuges notwendigen Maßnahmen zu treffen,
 - b) strafbare Handlungen an Bord des Luftfahrzeuges unbeschadet der nach sonstigen Rechtsvorschriften bestehenden Anzeigepflichten binnen 48 Stunden der Austro Control GmbH anzuzeigen,
-- c) das Bordbuch gemäß Artikel 34 des Abkommens über die Internationale Zivilluftfahrt, BGBl. Nr. 97/1949, auch für national verwendete Luftfahrzeuge zu führen und dieses und die im § 12 genannten Urkunden an Bord mitzuführen.
+- c) das Bordbuch gemäß Artikel 34 AIZ sowohl für international als auch für national verwendete Luftfahrzeuge zu führen und die im Art. 29 AIZ genannten Urkunden sowie etwaige gemäß den §§ 18 Abs. 2, 20 und 132 erteilte Bewilligungen oder auf Grund der gemeinschaftsrechtlichen Bestimmungen gemäß § 24a ausgestellte Fluggenehmigungen und etwaige gemäß § 24b Abs. 4 ausgestellte Abschriften von Vereinbarungen gemäß Art. 83bis AIZ bei jedem Flug an Bord mitzuführen.
 (3) Die sich aus Abs. 2 ergebenden Verpflichtungen treffen bei Ausfall des verantwortlichen Piloten dessen Stellvertreter.
 
 ## § 126
@@ -1256,8 +1270,8 @@ Verantwortlicher Pilot
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40099474","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Militärische Luftfahrtveranstaltungen
-§ 127. Über die Durchführung von militärischen Luftfahrtveranstaltungen (Paraden, Schauflüge, Wettbewerbe und ähnliche Veranstaltungen) hat der Bundesminister für Landesverteidigung das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
+**Militärische Luftfahrtveranstaltungen**
+§ 127. Die Durchführung von Paraden, Schauflügen, Wettbewerben und ähnlichen Veranstaltungen, an denen Militärflugzeuge oder andere Luftfahrzeuge, welche von Angehörigen des Bundesheeres befehligt werden, beteiligt sind (militärische Luftfahrtveranstaltungen), obliegt, unbeschadet sonstiger gesetzlicher Vorschriften, dem Bundesminister für Landesverteidigung. Dieser hat vor der Durchführung von militärischen Luftfahrtveranstaltungen das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40099475","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1292,10 +1306,9 @@ Militärische Luftfahrtveranstaltungen
 <!-- {"label":"§ 131","id":"NOR40099479","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
 C. Betrieb von Zivilluftfahrzeugen.
-Betriebsvorschriften
+| Betriebsvorschriften |
 § 131. (1) Beim Betrieb von Zivilluftfahrzeugen sind alle jene Vorsichtsmaßregeln zu beachten, die erforderlich sind, um Gefährdungen der Sicherheit der Luftfahrt auszuschließen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt die zur Gewährleistung eines sicheren Betriebes der Zivilluftfahrzeuge erforderlichen Betriebsvorschriften durch Verordnung zu regeln. Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen einschlägige Normen verabschiedet haben, können diese für verbindlich erklärt werden.
-Insbesondere sind zu regeln:
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt die zur Gewährleistung eines sicheren Betriebes der Zivilluftfahrzeuge erforderlichen Betriebsvorschriften durch Verordnung zu regeln. Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen einschlägige Normen verabschiedet haben, können diese für verbindlich erklärt werden. Diese Verordnung kann, soweit es sich als tunlich erweist, in luftfahrtüblicher Weise kundgemacht werden. Insbesondere sind zu regeln:
 - 1. die Flugplanung und Flugvorbereitung,
 - 2. die betrieblichen Verfahren für alle Arten von Flügen,
 - 3. die Wettermindestbedingungen für die Landung und den Start,
@@ -1309,6 +1322,8 @@ Insbesondere sind zu regeln:
 - 11. die maximalen Einsatzzeiten und die minimalen Ruhezeiten für die Besatzung,
 - 12. die erforderlichen Handbücher und sonstigen Unterlagen sowie die Meldungen an die Luftfahrtbehörde und
 - 13. die zur Vermeidung von rechtswidrigen Eingriffen zu treffenden Maßnahmen.
+(3) Zuständige Luftfahrtbehörde zur Vollziehung der gemäß Abs. 2 erlassenen Bestimmungen ist die Austro Control GmbH.
+(4) Die Bestimmungen gemäß Abs. 2 sind insoweit nicht anzuwenden, als Betriebsvorschriften in der Verordnung (EG) Nr. 3922/91 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. L 373 vom 31.12.1991 S. 4, in der Fassung der Verordnung (EG) Nr. 8/2008, ABl. Nr. L 10 vom 12.1.2008 S. 1, geregelt sind. Zuständige Luftfahrtbehörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40099480","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1340,21 +1355,22 @@ durch Verordnung zu regeln.
 ## § 134a
 <!-- {"label":"§ 134a","id":"NOR40099484","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-D. Besondere Sicherheitsmaßnahmen
-Sicherheitsmaßnahmen im Bereich der Zivilluftfahrt
-§ 134a. (1) Genehmigungen gemäß der Verordnung (EG) Nr. 2320/2002 für Flugplatzhalter, Luftverkehrsunternehmen, reglementierte Beauftragte oder reglementierte Postbehörden/-verwaltungen sind auf Antrag bei Vorliegen aller Voraussetzungen vom Bundesminister für Verkehr, Innovation und Technologie zu erteilen, soweit diese Genehmigungen nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst sind. Die vom Bundesminister für Verkehr, Innovation und Technologie zu erteilenden Genehmigungen sind insoweit befristet, bedingt oder mit Auflagen zu erlassen, als dies im Interesse der Luftsicherheit im Sinne der Verordnung (EG) Nr. 2320/2002 erforderlich ist. Diese Genehmigungen sind vom Bundesminister für Verkehr, Innovation und Technologie zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
-(2) Alle natürlichen und juristischen Personen, die gemäß der Verordnung (EG) Nr. 2320/2002 und/oder den Durchführungsvorschriften der Kommission Sicherheitsmaßnahmen umzusetzen bzw. einzuhalten haben, unterliegen diesbezüglich, unbeschadet anderer gesetzlicher Bestimmungen, der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie, soweit diese Aufsicht nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst ist. § 141 Abs. 2 und 3 ist sinngemäß anzuwenden.
-(3) Wird durch die Genehmigungen bzw. Aufsichtsmaßnahmen des Bundesministers für Verkehr, Innovation und Technologie gemäß Abs. 1 und 2 der Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung berührt, ist diesbezüglich das Einvernehmen mit diesen herzustellen.
-(4) Der Flughafenausweis für Personal, das Zugang zu den Sicherheitsbereichen eines Flughafens haben muss, darf nur jenen Personen ausgestellt werden, die sich einer Zuverlässigkeitsüberprüfung im Sinne der Verordnung (EG) Nr. 2320/2002 unterzogen haben. Zu diesem Zweck hat der Zivilflugplatzhalter die Daten jener Personen, die sich bei ihm um die Ausstellung eines Flughafenausweises beworben haben, mindestens vier Wochen vor der beabsichtigten Aufnahme der Tätigkeit dem Bundesminister für Verkehr, Innovation und Technologie vorzulegen. Diese Daten haben den Vor- und Familiennamen, das Geburtsdatum, den Geburtsort, die Staatsangehörigkeit, den Hauptwohnsitz und die Zustimmung zur Überprüfung der Zuverlässigkeit zu enthalten. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Daten unverzüglich den Sicherheitsbehörden zu übermitteln. Der Zivilflugplatzhalter darf den Flughafenausweis nur ausstellen, wenn der Bundesminister für Verkehr, Innovation und Technologie nicht spätestens bis zum Zeitpunkt der beabsichtigten Aufnahme der Tätigkeit mitgeteilt hat, dass gegen die überprüfte Person Bedenken im Sinne der Verordnung (EG) Nr. 2320/2002 bestehen. Bei Vorliegen von Anhaltspunkten, wonach eine Person nicht mehr zuverlässig sein könnte, ist die Überprüfung der Zuverlässigkeit zu wiederholen.
-(5) Der Flughafenausweis ist jeweils auf höchstens fünf Jahre zu befristen. Eine Verlängerung ist nur zulässig, wenn sich die betreffende Person einer erneuten Zuverlässigkeitsüberprüfung unterzogen hat. Bei Beendigung der Tätigkeit, die den Zugang zu den Sicherheitsbereichen erforderlich gemacht hat, ist der Flughafenausweis dem Zivilflugplatzhalter unverzüglich zurückzustellen. Der Verlust oder Diebstahl des Flughafenausweises ist von jener Person, auf deren Namen der Flughafenausweis ausgestellt worden ist, unverzüglich dem Zivilflugplatzhalter zu melden. Der Flughafenausweis ist im Sicherheitsbereich deutlich sichtbar zu tragen. Andere mittels Verordnung gemäß § 74 Abs. 1 festgelegte Bestimmungen über das Betreten oder Befahren der nicht allgemein zugänglichen Teile eines Zivilflugplatzes sowie die Rechte des Zivilflugplatzhalters, jedem das Betreten oder Befahren der nicht allgemein zugänglichen Teile des Zivilflugplatzes zu verweigern, bleiben unberührt.
-(6) Fracht, Kurier- und Expresssendungen dürfen von einem Luftverkehrsunternehmen oder dessen Beauftragten nur dann übernommen werden, wenn diese Sendungen einer entsprechenden Sicherheitskontrolle durch einen reglementierten Beauftragten gemäß Abs. 1 unterzogen worden sind. Dies gilt nicht, wenn
+**D. Besondere Sicherheitsmaßnahmen**
+**Sicherheitsmaßnahmen im Bereich der Zivilluftfahrt**
+§134a. (1) Genehmigungen gemäß der Verordnung (EG) Nr.2320/2002 für Flugplatzhalter, Luftverkehrsunternehmen, reglementierte Beauftragte oder reglementierte Postbehörden/-verwaltungen sind auf Antrag bei Vorliegen aller Voraussetzungen vom Bundesminister für Verkehr, Innovation und Technologie zu erteilen, soweit diese Genehmigungen nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst sind. Die vom Bundesminister für Verkehr, Innovation und Technologie zu erteilenden Genehmigungen sind insoweit befristet, bedingt oder mit Auflagen zu erlassen, als dies im Interesse der Luftsicherheit im Sinne der Verordnung (EG) Nr.2320/2002 erforderlich ist. Diese Genehmigungen sind vom Bundesminister für Verkehr, Innovation und Technologie zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
+(2) Alle natürlichen und juristischen Personen, die gemäß der Verordnung (EG) Nr.2320/2002 und/oder den Durchführungsvorschriften der Kommission Sicherheitsmaßnahmen umzusetzen bzw. einzuhalten haben, unterliegen diesbezüglich, unbeschadet anderer gesetzlicher Bestimmungen, der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie, soweit diese Aufsicht nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst ist. §141 Abs.2 und 3 ist sinngemäß anzuwenden.
+(3) Wird durch die Genehmigungen bzw. Aufsichtsmaßnahmen des Bundesministers für Verkehr, Innovation und Technologie gemäß Abs.1 und 2 der Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung berührt, ist diesbezüglich das Einvernehmen mit diesen herzustellen.
+(4) Der Flughafenausweis für Personal, das Zugang zu den Sicherheitsbereichen eines Flughafens haben muss, darf nur jenen Personen ausgestellt werden, die sich einer Zuverlässigkeitsüberprüfung im Sinne der Verordnung (EG) Nr.2320/2002 unterzogen haben. Zu diesem Zweck hat der Zivilflugplatzhalter die Daten jener Personen, die sich bei ihm um die Ausstellung eines Flughafenausweises beworben haben, mindestens vier Wochen vor der beabsichtigten Aufnahme der Tätigkeit dem Bundesminister für Verkehr, Innovation und Technologie vorzulegen. Diese Daten haben den Vor- und Familiennamen, das Geburtsdatum, den Geburtsort, die Staatsangehörigkeit, den Hauptwohnsitz und die Zustimmung zur Überprüfung der Zuverlässigkeit zu enthalten. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Daten unverzüglich den Sicherheitsbehörden zu übermitteln. Der Zivilflugplatzhalter darf den Flughafenausweis nur ausstellen, wenn der Bundesminister für Verkehr, Innovation und Technologie nicht spätestens bis zum Zeitpunkt der beabsichtigten Aufnahme der Tätigkeit mitgeteilt hat, dass gegen die überprüfte Person Bedenken im Sinne der Verordnung (EG) Nr.2320/2002 bestehen. Bei Vorliegen von Anhaltspunkten, wonach eine Person nicht mehr zuverlässig sein könnte, ist die Überprüfung der Zuverlässigkeit zu wiederholen.
+(5) Der Flughafenausweis ist jeweils auf höchstens fünf Jahre zu befristen. Eine Verlängerung ist nur zulässig, wenn sich die betreffende Person einer erneuten Zuverlässigkeitsüberprüfung unterzogen hat. Bei Beendigung der Tätigkeit, die den Zugang zu den Sicherheitsbereichen erforderlich gemacht hat, ist der Flughafenausweis dem Zivilflugplatzhalter unverzüglich zurückzustellen. Der Verlust oder Diebstahl des Flughafenausweises ist von jener Person, auf deren Namen der Flughafenausweis ausgestellt worden ist, unverzüglich dem Zivilflugplatzhalter zu melden. Der Flughafenausweis ist im Sicherheitsbereich deutlich sichtbar zu tragen. Andere mittels Verordnung gemäß §74 Abs.1 festgelegte Bestimmungen über das Betreten oder Befahren der nicht allgemein zugänglichen Teile eines Zivilflugplatzes sowie die Rechte des Zivilflugplatzhalters, jedem das Betreten oder Befahren der nicht allgemein zugänglichen Teile des Zivilflugplatzes zu verweigern, bleiben unberührt.
+(6) Fracht, Kurier- und Expresssendungen dürfen von einem Luftverkehrsunternehmen oder dessen Beauftragten nur dann übernommen werden, wenn diese Sendungen einer entsprechenden Sicherheitskontrolle durch einen reglementierten Beauftragten gemäß Abs.1 unterzogen worden sind. Dies gilt nicht, wenn
 - 1. diese Sendungen
   - a) von einem bekannten Versender selbst oder
-  - b) von einem reglementierten Beauftragten gemäß Abs. 1
+  - b) von einem reglementierten Beauftragten gemäß Abs.1
 angeliefert worden sind, oder
 - 2. es sich bei den Sendungen um Transferfracht handelt, die auf dem Luftweg angekommen ist und der Sicherheitsstatus aufrechterhalten worden ist.
 Vor Übernahme der Sendungen durch das Luftverkehrsunternehmen oder dessen Beauftragten ist vom bekannten Versender oder reglementierten Beauftragten der Sicherheitsstatus der Sendungen anzugeben.
-(7) Nach Übernahme der Fracht-, Kurier- und Expresssendungen gemäß Abs. 6 hat das Luftverkehrsunternehmen oder dessen Beauftragter dafür zu sorgen, dass die Sendungen ausschließlich innerhalb des Sicherheitsbereiches gelagert werden, damit der Sicherheitsstatus der Fracht aufrechterhalten wird.
+(7) Nach Übernahme der Fracht-, Kurier- und Expresssendungen gemäß Abs.6 hat das Luftverkehrsunternehmen oder dessen Beauftragter dafür zu sorgen, dass die Sendungen ausschließlich innerhalb des Sicherheitsbereiches gelagert werden, damit der Sicherheitsstatus der Fracht aufrechterhalten wird.
+(8) Der Bundesminister für Verkehr, Innovation und Technologie kann jene Unternehmen, die eine aufrechte Bewilligung als reglementierte Beauftragte gemäß Abs.1 innehaben, im Internet unter Angabe der Anschrift der Unternehmen bekannt geben.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40099485","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1477,14 +1493,14 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40099490","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Aufsicht
+| Aufsicht |
 § 141. (1) Zivilluftfahrerschulen, Schulen für sonstiges ziviles Luftfahrtpersonal, Instandhaltungsbetriebe, Entwicklungsbetriebe, Herstellungsbetriebe, Instandhaltungshilfsbetriebe, Betriebe gemäß Anhang I, Unterabschnitt G, der Verordnung (EG) Nr. 2042/2003, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen und Luftverkehrsunternehmen unterliegen der Aufsicht der Behörde, die zur Erteilung der jeweiligen Genehmigung oder Durchführung der Registrierung zuständig ist (Aufsichtsbehörde). Luftfahrtunternehmen unterliegen in Angelegenheiten des Flugbetriebes und in technischen Angelegenheiten der Aufsicht der Austro Control GmbH.
 (1a) Ein im Rahmen der Benützung eines Militärflugplatzes für Zwecke der Zivilluftfahrt gemäß § 62 Abs. 1 bewilligter Betrieb von internationalem Luftverkehr mit den hiefür erforderlichen ständigen Einrichtungen unterliegt der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Die Aufsicht kann daneben auch vom Bundesminister für Landesverteidigung ausgeübt werden, soweit dies für die Wahrung militärischer Interessen erforderlich ist. Die Abs. 2 bis 6 sind mit der Maßgabe anzuwenden, dass an die Stelle des Halters von Zivilflugplätzen der Inhaber einer Bewilligung gemäß § 62 Abs. 1 tritt.
 (2) Unternehmer von Zivilluftfahrerschulen bzw. von Schulen für sonstiges ziviles Luftfahrtpersonal, Unternehmer von Instandhaltungs-, Instandhaltungshilfs-, Entwicklungs- oder Herstellungsbetrieben, Unternehmer von Betrieben gemäß Anhang I, Unterabschnitt G, der Verordnung (EG) Nr. 2042/2003, Halter von Zivilflugplätzen, Luftfahrzeug-Vermietungsunternehmer und Luftverkehrsunternehmer haben der Aufsichtsbehörde jede im Interesse der Verkehrssicherheit oder der Luftverkehrsstatistik erforderliche Auskunft über ihren Betrieb zu erteilen und soweit zur ordnungsgemäßen Ausübung der Aufsicht erforderlich den Zutritt zu allen Betriebsräumlichkeiten zu gewähren. Bei juristischen Personen trifft diese Verpflichtung die vertretungsbefugten Organe.
 (3) Die Aufsichtsbehörde hat den in Abs. 2 erster Satz bezeichneten Personen die Durchführung jener Maßnahmen aufzuerlegen, die zur Wahrung der Sicherheit der Luftfahrt erforderlich sind.
 (4) Haupt- oder Generalversammlungen und Aufsichtsratssitzungen von juristischen Personen und Personengesellschaften, die Zivilluftfahrerschulen, Schulen für sonstiges ziviles Luftfahrtpersonal, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen oder Luftverkehrsunternehmen betreiben, sind der Aufsichtsbehörde rechtzeitig und unter Anschluss der für die Beurteilung der vorgesehenen Beschlüsse erforderlichen Unterlagen anzuzeigen. Gleiches gilt für Sitzungen von Ausschüssen dieser Organe.
 (5) Die Aufsichtsbehörde kann zu den in Abs. 4 bezeichneten Haupt- oder Generalversammlungen, Aufsichtsratssitzungen und Sitzungen von Ausschüssen dieser Organe einen rechtskundigen Vertreter entsenden. Dieser ist berechtigt, an den Haupt- oder Generalversammlungen, Aufsichtsratssitzungen und Sitzungen von Ausschüssen dieser Organe mit beratender Stimme teilzunehmen und alle Aufklärungen zu verlangen, die zur Beurteilung der vorgesehenen Beschlüsse erforderlich sind.
-(6) Im übrigen gelten die Bestimmungen des § 104 des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung sinngemäß.
+(6) Die Austro Control GmbH ist berechtigt, die Einhaltung der im Luftverkehr geltenden Rechts- und Sicherheitsvorschriften zu überprüfen. Soweit dies zur ordnungsgemäßen Durchführung der Aufsicht erforderlich ist, haben die verantwortlichen Piloten sowie die Zivilluftfahrzeughalter jede im Interesse der Sicherheit der Luftfahrt erforderliche Auskunft zu erteilen und auf Verlangen Einsicht in die an Bord mitzuführenden Dokumente zu gewähren.
 
 ## § 141a
 <!-- {"label":"§ 141a","id":"NOR40099491","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1526,13 +1542,13 @@ Aufsicht
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40099495","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
 
-Einsatzflüge
+| Einsatzflüge |
 § 145. (1) Für Militärluftfahrzeuge im Einsatz
 - a) gemäß § 2 Abs. 1 lit. a und b des Wehrgesetzes 2001, oder
 - b) gegen Luftfahrzeuge, welche die österreichische Lufthoheit verletzen,
 und für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit eingesetzt sind, gelten die Bestimmungen betreffend kontrollierte Lufträume (§ 3), Luftraumbeschränkungen (§ 4), Außenlandungen und Außenabflüge (§ 9), die Zivilflugplatz-Betriebsordnung (§ 74 Abs. 1) und die Luftverkehrsregeln (§ 124) nicht.
 (2) Über den Einflug von Zivilluftfahrzeugen im Sinne des Abs. 1 in Luftraumbeschränkungsgebiete, die gemäß § 5 Abs. 4 zur Abwehr von Verletzungen der Lufthoheit oder zur Vorbereitung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 2001 bei Gefahr im Verzuge festgelegt werden, hat das Bundesministerium für Inneres das Einvernehmen mit dem Bundesminister für Landesverteidigung herzustellen.
-(3) Einsatzflüge gemäß Abs. 1 sind von jener Dienststelle, die den Einsatz angeordnet hat, unverzüglich der nächstgelegenen Flugsicherungsstelle (§ 120 Abs. 1) unter Angabe des wahrscheinlichen Flugbereiches anzuzeigen.
+(3) Einsatzflüge gemäß Abs. 1 sind von jener Dienststelle, die den Einsatz angeordnet hat, unverzüglich der nächstgelegenen Flugsicherungsstelle (§ 120 Abs. 4) unter Angabe des wahrscheinlichen Flugbereiches anzuzeigen.
 
 ## § 145a
 <!-- {"label":"§ 145a","id":"NOR40099496","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
