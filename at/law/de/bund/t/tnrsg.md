@@ -78,7 +78,7 @@ pro Zigarette nicht überschreiten.
 § 4b. Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung geeignete Verfahren zur Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts bezüglich der in § 4 festgesetzten Höchstmengen und der gemäß § 4a anzugebenden Mengen vorzuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40044335","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40094365","since":"2008-07-01","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 **Warnhinweise**
 § 5. (1) Packungen von Tabakerzeugnissen, die zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung mit dem allgemeinen Warnhinweis
@@ -94,8 +94,8 @@ pro Zigarette nicht überschreiten.
 - 7. “Rauchen macht sehr schnell abhängig: Fangen Sie gar nicht erst an!”
 - 8. “Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und Lungenerkrankungen.”
 - 9. “Rauchen kann zu einem langsamen und schmerzhaften Tod führen.”
-- 10. “Hier finden Sie Hilfe, wenn Sie das Rauchen aufgeben möchten:
-Befragen Sie Ihren Arzt oder Apotheker.”
+- 10. Hier finden Sie Hilfe, wenn Sie das Rauchen aufgeben möchten:
+Kontaktieren Sie das Rauchertelefon (0810 810 013 zum Ortstarif oder www.rauchertelefon.at). Befragen Sie Ihren Arzt oder Apotheker.
 - 11. “Rauchen kann zu Durchblutungsstörungen führen und verursacht Impotenz.”
 - 12. “Rauchen lässt Ihre Haut altern.”
 - 13. “Rauchen kann Spermatozoen schädigen und schränkt die Fruchbarkeit ein.” oder
