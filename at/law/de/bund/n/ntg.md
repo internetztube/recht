@@ -537,3 +537,13 @@ gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 **zu den Artikeln 4 und 5**
 **(Anm.: aus BGBl. I Nr. 8/2006, zu § 21, BGBl. Nr. 576/1973)**
 § 2. Die Artikel 4 und 5 sind auf Eingaben anzuwenden, die nach dem 31. Dezember 2006 bei Gericht eingebracht werden.
+
+## Art. 12 § 1
+<!-- {"label":"Art. 12 § 1","id":"NOR40098438","since":"2008-07-01"} -->
+
+**Artikel XII**
+**Inkrafttreten, Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 68/2008, zu den §§ 5 und 20a, BGBl. Nr. 576/1973)**
+§ 1. (1) Soweit im Folgenden nichts anderes angeordnet ist, tritt dieses Bundesgesetz mit 1. Juli 2008 in Kraft.
+(2) §§ 87a bis 87e Notariatsordnung (Art. I), sowie die Artikel II (Notariatsaktsgesetz), III (Gerichtskommissärsgesetz), IV (Außerstreitgesetz), VI (Notariatstarifgesetz) und VII (Gerichtskommissionstarifgesetz) treten mit 1. Jänner 2009 in Kraft und sind auf Aufträge anzuwenden, die dem Notar nach dem 31. Dezember 2008 erteilt werden. Auf Anträge auf Durchführung einer freiwilligen Feilbietung, die vor dem 1. Jänner 2009 bei Gericht eingelangt sind, bleiben die am 31. Dezember 2008 in Kraft stehenden Bestimmungen auch weiterhin anzuwenden. Von der Neuregelung unberührt bleiben Versteigerungen durch Gerichte oder Gebietskörperschaften sowie in Sondergesetzen vorgesehene Versteigerungen.
+(Anm.: Abs. 3 bis 5 betreffen andere Rechtsvorschriften)

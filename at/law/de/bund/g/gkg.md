@@ -185,6 +185,16 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
+## Art. 12 § 1
+<!-- {"label":"Art. 12 § 1","id":"NOR40098425","since":"2008-07-01"} -->
+
+**Artikel XII**
+**Inkrafttreten, Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 68/2008, zu den §§ 1, 2 und 6a, BGBl. Nr. 343/1970)**
+§ 1. (1) Soweit im Folgenden nichts anderes angeordnet ist, tritt dieses Bundesgesetz mit 1. Juli 2008 in Kraft.
+(2) §§ 87a bis 87e Notariatsordnung (Art. I), sowie die Artikel II (Notariatsaktsgesetz), III (Gerichtskommissärsgesetz), IV (Außerstreitgesetz), VI (Notariatstarifgesetz) und VII (Gerichtskommissionstarifgesetz) treten mit 1. Jänner 2009 in Kraft und sind auf Aufträge anzuwenden, die dem Notar nach dem 31. Dezember 2008 erteilt werden. Auf Anträge auf Durchführung einer freiwilligen Feilbietung, die vor dem 1. Jänner 2009 bei Gericht eingelangt sind, bleiben die am 31. Dezember 2008 in Kraft stehenden Bestimmungen auch weiterhin anzuwenden. Von der Neuregelung unberührt bleiben Versteigerungen durch Gerichte oder Gebietskörperschaften sowie in Sondergesetzen vorgesehene Versteigerungen.
+(Anm.: Abs. 3 bis Abs. 5 betreffen andere Rechtsvorschriften)
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40094964","since":"2007-12-29"} -->
 
