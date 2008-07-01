@@ -607,7 +607,7 @@ den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Au
 - 3. die Durchbeförderung abgelehnt werden kann, wenn der Fremde wegen einer strafbaren Handlung verfolgt werden müsste.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40067854","since":"2006-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40095927","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **7. Hauptstück**
 **Refoulementverbot**
@@ -616,17 +616,17 @@ den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Au
 (2) Die Zurückweisung oder Zurückschiebung Fremder in einen Staat oder die Hinderung an der Einreise aus einem Staat ist unzulässig, wenn stichhaltige Gründe für die Annahme bestehen, dass dort ihr Leben oder ihre Freiheit aus Gründen ihrer Rasse, ihrer Religion, ihrer Nationalität, ihrer Zugehörigkeit zu einer bestimmten sozialen Gruppe oder ihrer politischen Ansichten bedroht wäre (Art.33 Z1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr.55/1955, in der Fassung des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr.78/1974), es sei denn, es bestehe eine innerstaatliche Fluchtalternative (§11 AsylG2005).
 (3) Fremde, die sich auf eine der in Abs.1 oder 2 genannten Gefahren berufen, dürfen erst zurückgewiesen oder zurückgeschoben werden, nachdem sie Gelegenheit hatten, entgegenstehende Gründe darzulegen. Die Fremdenpolizeibehörde ist in diesen Fällen vor der Zurückweisung vom Sachverhalt in Kenntnis zu setzen und hat dann über die Zurückweisung zu entscheiden.
 (4) Die Abschiebung Fremder in einen Staat, in dem sie zwar im Sinn des Abs.2 jedoch nicht im Sinn des Abs.1 bedroht sind, ist nur zulässig, wenn sie aus gewichtigen Gründen eine Gefahr für die Sicherheit der Republik darstellen oder wenn sie von einem inländischen Gericht wegen eines besonders schweren Verbrechens rechtskräftig verurteilt worden sind und wegen dieses strafbaren Verhaltens eine Gefahr für die Gemeinschaft bedeuten (Art.33 Z2 der Konvention über die Rechtsstellung der Flüchtlinge).
-(5) Das Vorliegen der Voraussetzungen gemäß Abs.4 ist mit Bescheid festzustellen. Dies obliegt in jenen Fällen, in denen ein Antrag auf internationalen Schutz abgewiesen wird oder in denen Asyl aberkannt wird, den Asylbehörden, sonst der Sicherheitsdirektion.
+(5) Das Vorliegen der Voraussetzungen gemäß Abs.4 ist mit Bescheid festzustellen. Dies obliegt in jenen Fällen, in denen ein Antrag auf internationalen Schutz abgewiesen wird oder in denen Asyl aberkannt wird, dem Bundesasylamt oder dem Asylgerichtshof, sonst der Sicherheitsdirektion.
 (6) Die Abschiebung in einen Staat ist unzulässig, solange der Abschiebung die Empfehlung einer vorläufigen Maßnahme durch den Europäischen Gerichtshof für Menschenrechte entgegensteht.
 (7) Erweist sich die Zurückweisung, die Zurückschiebung oder Abschiebung Fremder, deren Antrag auf internationalen Schutz nach dem Asylgesetz2005 wegen der Unzuständigkeit Österreichs zurückgewiesen worden ist, in den Drittstaat als nicht möglich, so ist hievon das Bundesasylamt unverzüglich in Kenntnis zu setzen.
 (8) §51 Abs.3, 1. Satz, gilt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40067855","since":"2006-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40095928","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 Feststellung der Unzulässigkeit der Abschiebung in einen bestimmten
 Staat
-§51. (1) Auf Antrag eines Fremden hat die Fremdenpolizeibehörde mit Bescheid festzustellen, ob stichhaltige Gründe für die Annahme bestehen, dass dieser Fremde in einem von ihm bezeichneten Staat gemäß §50 Abs.1 oder 2 bedroht ist. Dies gilt nicht, insoweit über die Frage der Unzulässigkeit der Abschiebung in einen bestimmten Staat die Entscheidung einer Asylbehörde vorliegt oder diese festgestellt hat, dass für den Fremden in einem Drittstaat Schutz vor Verfolgung besteht.
+§51. (1) Auf Antrag eines Fremden hat die Fremdenpolizeibehörde mit Bescheid festzustellen, ob stichhaltige Gründe für die Annahme bestehen, dass dieser Fremde in einem von ihm bezeichneten Staat gemäß §50 Abs.1 oder 2 bedroht ist. Dies gilt nicht, insoweit über die Frage der Unzulässigkeit der Abschiebung in einen bestimmten Staat die Entscheidung des Bundesasylamtes oder des Asylgerichtshofes vorliegt oder diese festgestellt hat, dass für den Fremden in einem Drittstaat Schutz vor Verfolgung besteht.
 (2) Der Antrag kann nur während des Verfahrens zur Erlassung einer Ausweisung oder eines Aufenthaltsverbotes eingebracht werden; hierüber ist der Fremde rechtzeitig in Kenntnis zu setzen.
 (3) Die Fremdenpolizeibehörde kann in Fällen, in denen die Ermittlung des maßgeblichen Sachverhaltes auf besondere Schwierigkeiten stößt, eine Äußerung des Bundesasylamtes zum Vorliegen einer Bedrohung einholen. Über Berufungen gegen Bescheide, mit denen die Zulässigkeit der Abschiebung in einen bestimmten Staat festgestellt wurde, ist binnen Wochenfrist zu entscheiden, es sei denn, die Anhaltung hätte vorher geendet.
 (4) Bis zur rechtskräftigen Entscheidung über den Antrag darf der Fremde in diesen Staat nicht abgeschoben werden, es sei denn, der Antrag wäre nach Abs.1 oder 2 zurückzuweisen. Nach Abschiebung des Fremden in einen anderen Staat ist das Feststellungsverfahren als gegenstandslos einzustellen.
@@ -950,20 +950,20 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 (4) Die Hausordnung für die Durchführung der Schubhaft in den Hafträumen der Fremdenpolizeibehörden hat der Bundesminister für Inneres zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter Berücksichtigung der räumlichen und personellen Gegebenheiten zu regeln.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40067884","since":"2006-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40095929","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Dauer der Schubhaft**
-§80. (1) Die Behörde ist verpflichtet, darauf hinzuwirken, dass die Schubhaft so kurz wie möglich dauert.
-(2) Die Schubhaft darf so lange aufrechterhalten werden, bis der Grund für ihre Anordnung weggefallen ist oder ihr Ziel nicht mehr erreicht werden kann. Sie darf außer in den Fällen des Abs.3 und 4 insgesamt nicht länger als zwei Monate dauern.
-(3) Darf ein Fremder deshalb nicht abgeschoben werden, weil über einen Antrag gemäß §51 noch nicht rechtskräftig entschieden ist, kann die Schubhaft bis zum Ablauf der vierten Woche nach rechtskräftiger Entscheidung, insgesamt jedoch nicht länger als sechs Monate aufrecht erhalten werden.
+§ 80. (1) Die Behörde ist verpflichtet, darauf hinzuwirken, dass die Schubhaft so kurz wie möglich dauert.
+(2) Die Schubhaft darf so lange aufrechterhalten werden, bis der Grund für ihre Anordnung weggefallen ist oder ihr Ziel nicht mehr erreicht werden kann. Sie darf außer in den Fällen des Abs. 3 und 4 insgesamt nicht länger als zwei Monate dauern.
+(3) Darf ein Fremder deshalb nicht abgeschoben werden, weil über einen Antrag gemäß § 51 noch nicht rechtskräftig entschieden ist, kann die Schubhaft bis zum Ablauf der vierten Woche nach rechtskräftiger Entscheidung, insgesamt jedoch nicht länger als sechs Monate aufrecht erhalten werden.
 (4) Kann oder darf ein Fremder deshalb nicht abgeschoben werden,
 - 1. weil die Feststellung seiner Identität und Staatsangehörigkeit nicht möglich ist oder
 - 2. weil die für die Ein- oder Durchreise erforderliche Bewilligung eines anderen Staates nicht vorliegt oder
-- 3. weil er die Abschiebung dadurch vereitelt, dass er sich der Zwangsgewalt (§13) widersetzt,
-kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von zwei Jahren nicht länger als sechs Monate aufrecht erhalten werden, es sei denn, die Nichtvornahme der Abschiebung ist dem Verhalten des Fremden zuzurechnen. In diesen Fällen darf der Fremde wegen desselben Sachverhalts innerhalb eines Zeitraumes von zwei Jahren nicht länger als zehn Monate in Schubhaft angehalten werden. Ebenso kann die Schubhaft, die gemäß §76 Abs.2 verhängt wurde, länger als sechs Monate in zwei Jahren, aber nicht länger als zehn Monate in zwei Jahren aufrechterhalten werden.
-(5) In Fällen, in denen die Schubhaft gemäß §76 Abs.2 verhängt wurde, kann diese bis zum Ablauf der vierten Woche nach rechtskräftig negativer Entscheidung über den Antrag auf internationalen Schutz aufrecht erhalten werden, es sei denn, es läge auch ein Fall des Abs.4 Z1 bis 3 vor. Wird der Berufung gegen eine Ausweisung, die mit einer zurückweisenden Entscheidung verbunden ist, die aufschiebende Wirkung gemäß §37 AsylG2005 zuerkannt, darf die Schubhaft bis zu Entscheidung des unabhängigen Bundesasylsenates aufrecht erhalten werden. Darüber hinaus darf die Schubhaft nur aufrechterhalten werden, wenn der unabhängige Bundesasylsenat eine zurück- oder abweisende Entscheidung erlässt.
+- 3. weil er die Abschiebung dadurch vereitelt, dass er sich der Zwangsgewalt (§ 13) widersetzt,
+kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von zwei Jahren nicht länger als sechs Monate aufrecht erhalten werden, es sei denn, die Nichtvornahme der Abschiebung ist dem Verhalten des Fremden zuzurechnen. In diesen Fällen darf der Fremde wegen desselben Sachverhalts innerhalb eines Zeitraumes von zwei Jahren nicht länger als zehn Monate in Schubhaft angehalten werden. Ebenso kann die Schubhaft, die gemäß § 76 Abs. 2 verhängt wurde, länger als sechs Monate in zwei Jahren, aber nicht länger als zehn Monate in zwei Jahren aufrechterhalten werden.
+(5) In Fällen, in denen die Schubhaft gemäß § 76 Abs. 2 verhängt wurde, kann diese bis zum Ablauf der vierten Woche nach rechtskräftig negativer Entscheidung über den Antrag auf internationalen Schutz aufrecht erhalten werden, es sei denn, es läge auch ein Fall des Abs. 4 Z 1 bis 3 vor. Wird der Beschwerde gegen eine Ausweisung, die mit einer zurückweisenden Entscheidung verbunden ist, die aufschiebende Wirkung gemäß § 37 AsylG 2005 zuerkannt, darf die Schubhaft bis zur Entscheidung des Asylgerichtshofes aufrecht erhalten werden. Darüber hinaus darf die Schubhaft nur aufrechterhalten werden, wenn der Asylgerichtshof eine zurück- oder abweisende Entscheidung erlässt.
 (6) Soll der Fremde länger als sechs Monate durchgehend in Schubhaft angehalten werden, so ist die Verhältnismäßigkeit der Anhaltung nach dem Tag, an dem das sechste Monat überschritten wurde, und danach alle acht Wochen vom örtlich zuständigen unabhängigen Verwaltungssenat von Amts wegen zu überprüfen. Die Behörde hat die Verwaltungsakten so rechtzeitig vorzulegen, dass den unabhängigen Verwaltungssenaten eine Woche zur Entscheidung vor den gegenständlichen Terminen bleibt. Dabei hat sie darzulegen, warum die Aufrechterhaltung der Schubhaft notwendig und verhältnismäßig ist. Der unabhängige Verwaltungssenat hat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen und ob die Aufrechterhaltung der Schubhaft verhältnismäßig ist.
-(7) Die Behörde hat einen Fremden, der ausschließlich aus den Gründen des Abs.3 oder 4 in Schubhaft anzuhalten ist, hievon unverzüglich schriftlich in Kenntnis zu setzen.
+(7) Die Behörde hat einen Fremden, der ausschließlich aus den Gründen des Abs. 3 oder 4 in Schubhaft anzuhalten ist, hievon unverzüglich schriftlich in Kenntnis zu setzen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40067885","since":"2006-01-01"} -->
@@ -1189,17 +1189,17 @@ EWR-Bürgern, Schweizern und Österreichern
 (4) Erkennungsdienstliche Daten Fremder, die eine Sicherheitsbehörde nach dem Sicherheitspolizeigesetz rechtmäßig verarbeitet, dürfen in den Fällen des § 99 Abs. 1 Z 1 bis 5 und 7 von den Fremdenpolizeibehörden ermittelt werden und nach den Bestimmungen dieses Bundesgesetzes weiterverarbeitet werden. Der Fremde ist über diese Ermittlung in einer den Umständen entsprechenden Art in Kenntnis zu setzen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40071686","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 101","id":"NOR40095930","since":"2008-07-01"} -->
 
 **Zentrales Fremdenregister; Informationsverbundsystem**
-§101. Der Bundesminister für Inneres ist ermächtigt, ein Zentrales Fremdenregister als Informationsverbundsystem (§4 Z13 DSG2000) zu betreiben. Der Bundesminister für Inneres übt sowohl die Funktion des Betreibers gemäß §50 DSG2000 als auch die eines Dienstleisters im Sinne des §4 Z5 DSG2000 aus.
-Datenschutzrechtlicher Auftraggeber sind die Behörden nach dem Fremdenpolizeigesetz, dem Niederlassungs- und Aufenthaltsgesetz und dem Asylgesetz2005.
+§ 101. Der Bundesminister für Inneres ist ermächtigt, ein Zentrales Fremdenregister als Informationsverbundsystem (§ 4 Z 13 DSG 2000) zu betreiben. Der Bundesminister für Inneres übt sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
+Datenschutzrechtlicher Auftraggeber sind die Behörden nach diesem Bundesgesetz und dem Niederlassungs- und Aufenthaltsgesetz sowie das Bundesasylamt und der Asylgerichtshof.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40071687","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 102","id":"NOR40095931","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Datenverwendung im Rahmen des Zentralen Fremdenregisters**
-§102. (1) Die Fremdenpolizeibehörden, die Niederlassungs- und Aufenthaltsbehörden sowie die Asylbehörden dürfen
+§ 102. (1) Die Behörden nach diesem Bundesgesetz und dem Niederlassungs- und Aufenthaltsgesetz sowie das Bundesasylamt und der Asylgerichtshof dürfen
 - 1. Namen,
 - 2. Geschlecht,
 - 3. frühere Namen,
@@ -1211,33 +1211,33 @@ Datenschutzrechtlicher Auftraggeber sind die Behörden nach dem Fremdenpolizeige
 - 9. Ausstellungsbehörden, Ausstellungsdaten und Nummern mitgeführter Dokumente,
 - 10. allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich sensibler Daten, soweit deren Verwendung zur Wahrung lebenswichtiger Interessen anderer notwendig ist,
 - 11. Daten, die für die Einreise- und Aufenthaltsberechtigung und für die Zulässigkeit der Anhaltung in Schubhaft maßgeblich sind,
-- 12. Fahndungsdaten zur Festnahme nach diesem Bundesgesetz oder dem Asylgesetz2005,
+- 12. Fahndungsdaten zur Festnahme nach diesem Bundesgesetz oder dem Asylgesetz 2005,
 - 13. Lichtbilder,
 - 14. Papillarlinienabdrücke der Finger,
 - 15. Unterschrift und
 - 16. verbale Beschreibung äußerlicher körperlicher Merkmale
-eines Fremden im Fremdenregister (§101) gemeinsam verarbeiten und benützen.
-(2) Abfragen aus dem Fremdenregister sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Für Zwecke des §107 Abs.2 dürfen als Anfragekriterium auch Daten zur Gültigkeit von Einreise- und Aufenthaltsberechtigungen verwendet werden. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinenabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
+eines Fremden im Fremdenregister (§ 101) gemeinsam verarbeiten und benützen.
+(2) Abfragen aus dem Fremdenregister sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Für Zwecke des § 107 Abs. 2 dürfen als Anfragekriterium auch Daten zur Gültigkeit von Einreise- und Aufenthaltsberechtigungen verwendet werden. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinenabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
 (3) Personenbezogene Daten Dritter dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diesen Dritten betreffenden Datensätze samt einem Hinweis auf den jeweiligen Auftraggeber dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
-(4) Übermittlungen der gemäß Abs.1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an österreichische Vertretungsbehörden im Ausland, die Finanzstrafbehörden und die mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden in Angelegenheiten der Sicherheitsverwaltung und an Sicherheitsbehörden, Personenstandsbehörden und an Staatsbürgerschaftsbehörden zulässig, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(4) Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an österreichische Vertretungsbehörden im Ausland, die Finanzstrafbehörden und die mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden in Angelegenheiten der Sicherheitsverwaltung und an Sicherheitsbehörden, Personenstandsbehörden und an Staatsbürgerschaftsbehörden zulässig, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (5) Alphanumerische Daten, Lichtbilder, Papillarlinienabdrücke und Unterschriften sind physisch getrennt zu verarbeiten. Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung ist so zu protokollieren, dass die Zulässigkeit der durchgeführten Verwendungsvorgänge überprüfbar ist. Die Protokollaufzeichnungen sind drei Jahre aufzubewahren.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40067907","since":"2006-01-01"} -->
+<!-- {"label":"§ 103","id":"NOR40095932","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Zentrales Fremdenregister; Sperren des Zugriffes und Löschung**
-§103. (1) Personenbezogene Daten, die gemäß §101 verarbeitet werden, sind für Zugriffe der Fremdenpolizeibehörden, Asylbehörden, Niederlassungs- und Aufenthaltsbehörden und österreichischen Vertretungsbehörden im Ausland als Auftraggeber zu sperren, sobald die Voraussetzungen für die Speicherung weggefallen sind oder die Daten sonst nicht mehr benötigt werden. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß §101 aufgehoben werden.
-(2) Die Behörden sind als Auftraggeber verpflichtet, unbefristete, gemäß §101 verarbeitete personenbezogene Daten, auf die der Zugriff nicht gesperrt ist und die sechs Jahre unverändert geblieben sind, daraufhin zu überprüfen, ob nicht die in Abs.1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Datensätze sind nach Ablauf weiterer drei Monate gemäß Abs.1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, dass der für die Speicherung maßgebliche Grund weiterhin besteht, oder nicht andere Löschungsverpflichtungen nach §99 bestehen.
+§ 103. (1) Personenbezogene Daten, die gemäß § 101 verarbeitet werden, sind für Zugriffe der Fremdenpolizeibehörden, der Aufenthaltsbehörden, des Bundesasylamtes, des Asylgerichtshofes und der österreichischen Vertretungsbehörden im Ausland als Auftraggeber zu sperren, sobald die Voraussetzungen für die Speicherung weggefallen sind oder die Daten sonst nicht mehr benötigt werden. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß § 101 aufgehoben werden.
+(2) Die Behörden und der Asylgerichtshof sind als Auftraggeber verpflichtet, unbefristete, gemäß § 101 verarbeitete personenbezogene Daten, auf die der Zugriff nicht gesperrt ist und die sechs Jahre unverändert geblieben sind, daraufhin zu überprüfen, ob nicht die in Abs. 1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Datensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, dass der für die Speicherung maßgebliche Grund weiterhin besteht, oder nicht andere Löschungsverpflichtungen nach § 99 bestehen.
 (3) Sobald erkennungsdienstliche Daten im Zentralen Fremdenregister verarbeitet werden, sind sie in der lokalen Anwendung zu löschen.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40067908","since":"2006-01-01"} -->
+<!-- {"label":"§ 104","id":"NOR40095933","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Zentrale Verfahrensdatei; Informationsverbundsystem**
-§104. (1) Die Fremdenpolizeibehörden sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Der Bundesminister für Inneres übt dabei für die Fremdenbehörden sowohl die Funktion des Betreibers gemäß §50 DSG2000 als auch des Dienstleisters im Sinne des §4 Z5 DSG2000 aus.
-(2) Die Fremdenpolizeibehörden sind ermächtigt, von Asyl- sowie von Niederlassungs- und Aufenthaltsbehörden verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
+§ 104. (1) Die Fremdenpolizeibehörden sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Der Bundesminister für Inneres übt dabei für die Fremdenbehörden sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
+(2) Die Fremdenpolizeibehörden sind ermächtigt, von den Aufenthaltsbehörden, vom Bundesasylamt und vom Asylgerichtshof verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
 (3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz übertragenen Aufgabe erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
-(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt §98 Abs.2.
+(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 98 Abs. 2.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40067909","since":"2006-01-01"} -->
@@ -1388,11 +1388,11 @@ festzuhalten, während eines Zeitraumes von 48 Stunden nach Ankunft des Beförde
 (5) Nach Abs.1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde von seinem Verschulden erfahren hat, an der Feststellung des Sachverhaltes mitwirkt.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40067923","since":"2006-01-01"} -->
+<!-- {"label":"§ 119","id":"NOR40095934","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
 
 **Erschleichung eines Einreise- oder Aufenthaltstitels**
 §119. (1) Wer in einem Verfahren zur Erteilung eines Einreisetitels oder eines Aufenthaltstitels vor der zur Ausstellung eines solchen Titels berufenen Behörde wissentlich falsche Angaben macht, um sich einen, wenn auch nur vorübergehenden, rechtmäßigen Aufenthalt im Bundesgebiet zu erschleichen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer in einem Asylverfahren vor einer Asylbehörde wissentlich falsche Angaben über seine Identität oder Herkunft macht, um die Duldung seiner Anwesenheit im Bundesgebiet oder einen, wenn auch nur vorübergehenden, rechtmäßigen Aufenthalt im Bundesgebiet zu erschleichen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer in einem Asylverfahren vor dem Bundesasylamt oder dem Asylgerichtshof wissentlich falsche Angaben über seine Identität oder Herkunft macht, um die Duldung seiner Anwesenheit im Bundesgebiet oder einen, wenn auch nur vorübergehenden, rechtmäßigen Aufenthalt im Bundesgebiet zu erschleichen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Eine Strafbarkeit nach §289 StGB schließt eine Strafbarkeit nach Abs.1 und 2 aus.
 
 ## § 120
