@@ -72,7 +72,7 @@ sowie Gemische dieser Waren mit anderen Mineralölen;
 ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087531","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40096516","since":"2008-07-01","amended_by":"BGBl. I Nr. 46/2008"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -106,7 +106,9 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) wenn die Steuerschuld nach dem 30. Juni 2007 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
     - bb) ansonsten 375 Euro;
-- 5. für 1 000 l gekennzeichnetes Gasöl (§ 9) 98 €;
+- 5. für 1 000 l gekennzeichnetes Gasöl (§ 9)
+  - a) mit einem Schwefelgehalt von höchstens 10 mg/kg 98 Euro;
+  - b) mit einem Schwefelgehalt von mehr als 10 mg/kg 128 Euro;
 - 6. für 1 000 kg gasförmige Kohlenwasserstoffe, die als Treibstoff verwendet werden, ausgenommen Erdgas, 261 €;
 - 7. für Heizöle der Unterpositionen 2710 19 61 bis 2710 19 69 der Kombinierten Nomenklatur,
   - a) wenn sie zum Verheizen oder zu einem nach § 4 Abs. 1 Z 9 lit. a begünstigten Zweck verwendet werden, für 1 000 kg 60 Euro,
@@ -120,7 +122,9 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
 (1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, Biowasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 47% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 36% des beigemischten Bio-MTBE.
 (2) Die Mineralölsteuer für Kraftstoffe beträgt 475 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 375 Euro.
-(3) Die Mineralölsteuer für Heizstoffe beträgt 98 € für 1 000 l.
+(3) Die Mineralölsteuer für Heizstoffe beträgt für 1 000 l
+- a) mit einem Schwefelgehalt von höchstens 10 mg/kg 98 Euro;
+- b) mit einem Schwefelgehalt von mehr als 10 mg/kg 128 Euro.
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
