@@ -3023,7 +3023,7 @@ Exekution auf Geldforderungen.
 ## § 290a
 <!-- {"label":"§ 290a","id":"NOR40099726","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Beschränkt pfändbare Forderungen
+**Beschränkt pfändbare Forderungen**
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
 - 1. Einkünfte aus einem privat- oder öffentlich-rechtlichen Arbeitsverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis und die gesetzlichen Leistungen an Präsenz- oder Ausbildungs- oder Zivildienstleistende;
 - 2. sonstige wiederkehrende Vergütungen für Arbeitsleistungen aller Art, die die Erwerbstätigkeit des Verpflichteten vollständig oder zu einem wesentlichen Teil in Anspruch nehmen;
@@ -3044,7 +3044,7 @@ Beschränkt pfändbare Forderungen
 - 11. wiederkehrende Leistungen, die auf Grund eines Ausgedingsvertrags oder eines Unterhaltszwecken dienenden Leibrentenvertrags zu gewähren sind;
 - 12. Leistungen wegen Minderung der Erwerbsfähigkeit, für Verdienstentgang, zur Sicherung des Lebensunterhalts und an die Hinterbliebenen für entgangenen Unterhalt, die wegen Tötung, Körperverletzung, Gesundheitsschädigung oder Krankheit zu gewähren sind, insbesondere Schadenersatzrenten.
 (2) Die Pfändung der in Abs. 1 genannten Leistungen umfaßt alle Beträge, die im Rahmen des der gepfändeten Forderung zugrunde liegenden Rechtsverhältnisses geleistet werden; insbesondere umfassen die in Abs. 1 Z 1 und 2 genannten Leistungen alle Vorteile aus diesen Tätigkeiten ohne Rücksicht auf ihre Benennung und Berechnungsart.
-(3) Gesetzliche Ansprüche auf Vorschüsse sowie der Anspruch auf Insolvenz-Ausfallgeld sind wie die Leistungen, für die der Vorschuß gewährt wird, pfändbar.
+(3) Gesetzliche Ansprüche auf Vorschüsse sowie der Anspruch auf Insolvenz-Entgelt sind wie die Leistungen, für die der Vorschuß gewährt wird, pfändbar.
 
 ## § 290b
 <!-- {"label":"§ 290b","id":"NOR40041590","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
