@@ -1172,11 +1172,11 @@ Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40096270","since":"2008-07-01"} -->
 
-Bestellung eines anderen Verwalters - Enthebung
+**Bestellung eines anderen Verwalters – Enthebung**
 § 108. (1) Der betreibende Gläubiger und der Verpflichtete können innerhalb von 14 Tagen nach Zustellung des Beschlusses über die Bestellung des Zwangsverwalters und der vom Zwangsverwalter bekannt gegebenen Umstände nach § 107 Abs. 4 dessen Enthebung beantragen. Der Enthebungsantrag ist zu begründen. Sofern dies rechtzeitig möglich ist, hat der Entscheidung über den Antrag die Einvernehmung des Verwalters und, je nach der Person des Antragstellers, des Verpflichteten oder des betreibenden Gläubigers vorauszugehen.
 (2) Das Exekutionsgericht hat den Zwangsverwalter überdies jederzeit aus wichtigen Gründen von Amts wegen oder auf Antrag zu entheben.
 (3) Wird der Zwangsverwalter seines Amtes enthoben, lehnt der Bestellte die Übernahme der Tätigkeit ab oder fällt er sonst weg, so hat das Gericht von Amts wegen eine andere Person zum Zwangsverwalter zu bestellen.
-(4) (Anm.: Tritt mit 1.7.2008 in Kraft.)
+(4) Die Enthebung und die Bestellung eines anderen Verwalters sind in der Ediktsdatei bekannt zu machen.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40096271","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
