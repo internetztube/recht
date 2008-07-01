@@ -39,7 +39,7 @@ language_status: "official"
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40097347","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40097348","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -75,39 +75,6 @@ Bei Änderung von Fachhochschul-Bachelorstudiengängen, die die Anforderungen de
 <!-- {"label":"§ 5","id":"NOR40049888","since":"2004-02-17"} -->
 
 § 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12139593","since":"1996-07-01"} -->
-
-Nostrifikation
-§ 6. (1) Personen, die
-- 1. einen Hauptwohnsitz in Österreich haben oder die sich nachweislich um eine Anstellung in Österreich bewerben, für die die Nostrifikation eine der Voraussetzungen ist, und
-- 2. an einer staatlich anerkannten ausländischen Ausbildungseinrichtung eine Ausbildung in einem gehobenen medizinisch-technischen Dienst absolviert haben,
-sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung im gehobenen medizinisch-technischen Dienst, ausgenommen Sonderausbildungen, beim Bundesminister für Gesundheit und Konsumentenschutz zu beantragen.
-(2) Der (Die) Antragsteller(in) hat folgende Nachweise vorzulegen:
-- 1. den Reisepaß,
-- 2. den Nachweis eines Hauptwohnsitzes in Österreich oder den Nachweis über eine Bewerbung für eine Anstellung in Österreich,
-- 3. den Nachweis, daß die im Ausland absolvierte Ausbildung in Inhalt und Umfang der entsprechenden österreichischen vergleichbar ist,
-- 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, über die abgelegten Prüfungen und über allfällige wissenschaftliche Arbeiten und
-- 5. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt.
-(3) Die in Abs. 2 Z 1 bis 5 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch eine(n) gerichtlich beeidigte(n) Übersetzer(in) vorzulegen.
-(4) Der Bundesminister für Gesundheit und Konsumentenschutz hat zu prüfen, ob die vom (von der) Antragsteller(in) im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Einschlägige Berufserfahrungen sind bei der Bewertung der praktischen Ausbildung zu berücksichtigen, sofern diese die fehlenden Fachgebiete abdecken. Zur Beurteilung der Gleichwertigkeit ist erforderlichenfalls ein Sachverständigengutachten einzuholen.
-(5) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 4 hat der Bundesminister für Gesundheit und Konsumentenschutz die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
-(6) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
-- 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
-- 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Akademie für den jeweiligen gehobenen medizinisch-technischen Dienst.
-(7) Der Bundesminister für Gesundheit und Konsumentenschutz kann von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 absehen, wenn innerhalb angemessener Frist glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen. Für die Überprüfung der Gleichwertigkeit der absolvierten Ausbildung ist in diesem Fall jedenfalls ein Sachverständigengutachten einzuholen.
-(8) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-(9) Die Entscheidung über einen Antrag gemäß Abs. 1 hat innerhalb eines Jahres ab Vorlage der erforderlichen Unterlagen zu erfolgen.
-
-## § 6a
-<!-- {"label":"§ 6a","id":"NOR12139594","since":"1996-07-01"} -->
-
-Ergänzungsausbildung und -prüfung
-§ 6a. (1) Über die Zulassung zur ergänzenden Ausbildung gemäß § 6 Abs. 6 entscheidet die Aufnahmekommission.
-(2) Hinsichtlich des Ausschlusses von der Ausbildung, der Durchführung der Prüfungen, der Zusammensetzung der Prüfungskommission, der Wertung der Prüfungsergebnisse und der Voraussetzungen, unter denen Prüfungen wiederholt werden können, gelten die Regelungen über die Ausbildung an einer medizinisch-technischen Akademie.
-(3) Die Erfüllung der auferlegten Bedingungen gemäß § 6 Abs. 6 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
-(4) Die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes in Österreich entsteht erst mit der Eintragung gemäß Abs. 3.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40097350","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -720,9 +687,11 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 2. der Rechtsträger der Schule dies bis längstens 1. März 1993 dem Landeshauptmann unter Vorlage des Bewilligungsbescheides eines diesem Bundesgesetz entsprechenden Lehrplanes und Angabe des(der) Direktors(Direktorin) und des(der) medizinischwissenschaftlichen Leiters(Leiterin) anzeigt.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR40066118","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 34a","id":"NOR40097358","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-§ 34a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2004 anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+§ 34a. (1) Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2004 anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+(2) Die zum Ablauf des 30. Juni 2008 anhängigen Verfahren gemäß § 6 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+(3) Ergänzungsausbildungen, die gemäß § 6 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40097359","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
