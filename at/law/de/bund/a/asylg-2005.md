@@ -481,10 +481,10 @@ einen Antrag auf internationalen Schutz, gilt dieser als Antrag auf Gewährung d
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40095591","since":"2008-07-01"} -->
 
-**Zuerkennung der aufschiebenden Wirkung einer Berufung**
-§ 37. (1) Wird gegen eine mit einer zurückweisenden Entscheidung über einen Antrag auf internationalen Schutz verbundene Ausweisung Berufung ergriffen, hat der unabhängige Bundesasylsenat dieser binnen sieben Tagen ab Berufungsvorlage die aufschiebende Wirkung zuzuerkennen, wenn anzunehmen ist, dass eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in den Staat, in den die Ausweisung lautet, eine reale Gefahr einer Verletzung von Art. 2 EMRK, Art. 3 EMRK oder der Protokolle Nr. 6 oder Nr. 13 zur Konvention bedeuten würde oder für ihn als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konfliktes mit sich bringen würde.
-(2) Bei der Entscheidung, ob einer Berufung gegen eine Ausweisung, die mit einer Entscheidung nach § 5 verbunden ist, die aufschiebende Wirkung zuerkannt wird, ist auch auf die gemeinschaftsrechtlichen Grundsätze der Art. 19 Abs. 2 und 20 Abs. 1 lit. e der Dublin - Verordnung und die Notwendigkeit der effektiven Umsetzung des Gemeinschaftrechts Bedacht zu nehmen.
-(3) Über eine Berufung gegen eine zurückweisende Entscheidung nach Abs. 1, der in Bezug auf die Ausweisung die aufschiebende Wirkung zuerkannt wurde, hat der unabhängige Bundesasylsenat binnen zwei Wochen zu entscheiden.
+**Zuerkennung der aufschiebenden Wirkung einer Beschwerde**
+§ 37. (1) Wird gegen eine mit einer zurückweisenden Entscheidung über einen Antrag auf internationalen Schutz verbundene Ausweisung Beschwerde ergriffen, hat der Asylgerichtshof dieser binnen einer Woche ab Vorlage der Beschwerde durch Beschluss die aufschiebende Wirkung zuzuerkennen, wenn anzunehmen ist, dass eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in den Staat, in den die Ausweisung lautet, eine reale Gefahr einer Verletzung von Art. 2 EMRK, Art. 3 EMRK oder der Protokolle Nr. 6 oder Nr. 13 zur Konvention bedeuten würde oder für ihn als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konfliktes mit sich bringen würde.
+(2) Bei der Entscheidung, ob einer Beschwerde gegen eine Ausweisung, die mit einer Entscheidung nach § 5 verbunden ist, die aufschiebende Wirkung zuerkannt wird, ist auch auf die gemeinschaftsrechtlichen Grundsätze der Art. 19 Abs. 2 und 20 Abs. 1 lit. e der Dublin - Verordnung und die Notwendigkeit der effektiven Umsetzung des Gemeinschaftrechts Bedacht zu nehmen.
+(3) Über eine Beschwerde gegen eine zurückweisende Entscheidung nach Abs. 1, der in Bezug auf die Ausweisung die aufschiebende Wirkung zuerkannt wurde, hat der Asylgerichtshof binnen zwei Wochen zu entscheiden.
 (4) Ein Ablauf der Frist nach Abs. 1 steht der Zuerkennung der aufschiebenden Wirkung nicht entgegen.
 
 ## § 38
@@ -551,14 +551,14 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 <!-- {"label":"§ 40","id":"NOR40095594","since":"2008-07-01"} -->
 
 **6. Abschnitt**
-**Sonderbestimmungen für das Verfahren in 2. Instanz**
-**Vorbringen in der Berufung**
-§ 40. (1) In einer Berufung gegen eine Entscheidung des Bundesasylamtes dürfen neue Tatsachen und Beweismittel nur vorgebracht werden,
+**Sonderbestimmungen für das Verfahren vor dem Asylgerichtshof**
+**Vorbringen in der Beschwerde**
+§ 40. (1) In einer Beschwerde gegen eine Entscheidung des Bundesasylamtes dürfen neue Tatsachen und Beweismittel nur vorgebracht werden,
 - 1. wenn sich der Sachverhalt, der der Entscheidung zu Grunde gelegt wurde, nach der Entscheidung erster Instanz maßgeblich geändert hat;
 - 2. wenn das Verfahren erster Instanz mangelhaft war;
 - 3. wenn diese dem Asylwerber bis zum Zeitpunkt der Entscheidung erster Instanz nicht zugänglich waren oder
 - 4. wenn der Asylwerber nicht in der Lage war, diese vorzubringen.
-(2) Über die Zulässigkeit des Vorbringens neuer Tatsachen und Beweise muss nicht entschieden werden, wenn diese für die Entscheidung des unabhängigen Bundesasylsenates nicht maßgeblich sind.
+(2) Über die Zulässigkeit des Vorbringens neuer Tatsachen und Beweise muss nicht entschieden werden, wenn diese für die Entscheidung des Asylgerichtshofes nicht maßgeblich sind.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40095595","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -582,9 +582,24 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40095596","since":"2008-07-01"} -->
 
-**Leitentscheidungen**
-§ 42. (1) Das zur Entscheidung zuständige Mitglied kann die Sache dem zuständigen großen Senat zur Entscheidung vorlegen, wenn es der Auffassung ist, dass die zu lösende Frage von grundsätzlicher Bedeutung ist und in einer großen Anzahl von anhängigen oder in naher Zukunft anstehenden Verfahren maßgeblich sein könnte. In weiteren gleich gelagerten Verfahren kann der unabhängige Bundesasylsenat ohne Abhaltung einer mündlichen Verhandlung entscheiden, wenn durch die Leitentscheidung die für die Entscheidung maßgeblichen Fragen geklärt sind.
-(2) Leitentscheidungen sind in anonymisierter Form zu veröffentlichen. In der Veröffentlichung ist auf später ergehende, auf die Leitentscheidung Bezug nehmende Erkenntnisse der Gerichtshöfe des öffentlichen Rechts hinzuweisen.
+**Grundsatzentscheidungen**
+§ 42. (1) Stellt sich dem in einem anhängigen Verfahren zur Entscheidung berufenen Einzelrichter oder Senat des Asylgerichtshofes
+- 1. eine Rechtsfrage, der grundsätzliche Bedeutung zukommt, weil
+  - a) von der Rechtsprechung des Verwaltungsgerichtshofes abgewichen werden würde,
+  - b) eine Rechtsprechung des Verwaltungsgerichtshofes fehlt oder
+  - c) die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, oder
+- 2. eine Rechtsfrage, die sich in einer erheblichen Anzahl von anhängigen oder in naher Zukunft zu erwartenden Verfahren stellt,
+so hat darüber auf Antrag des zuständigen Einzelrichters oder Senates ein verstärkter Senat des Asylgerichtshofes (Kammersenat) zu entscheiden (Grundsatzentscheidung).
+(2) Der für die Grundsatzentscheidung zuständige Kammersenat kann die Behandlung einer Rechtsfrage ablehnen, wenn seiner Ansicht nach die Voraussetzungen des Abs. 1 nicht gegeben sind.
+(3) Der zuständige Kammersenat hat eine Grundsatzentscheidung zu treffen, wenn dies der Bundesminister für Inneres aus Anlass einer Entscheidung des Asylgerichtshofes aus den Gründen des Abs. 1 beantragt. Dieser Antrag hat keine Auswirkungen auf den entschiedenen Anlassfall.
+(4) Wurde die Erlassung einer Grundsatzentscheidung beantragt und im Fall eines Antrages nach Abs. 1 deren Behandlung nicht abgelehnt, so hat der Vorsitzende des Kammersenates den Präsidenten darüber in Kenntnis zu setzen. Der Präsident hat unverzüglich alle übrigen Richter des Asylgerichtshofes und das Bundesasylamt von der Anhängigkeit eines solchen Verfahrens zu informieren.
+(5) Grundsatzentscheidungen der Kammersenate sind von Amts wegen vom Präsidenten des Asylgerichtshofes dem Verwaltungsgerichtshof vorzulegen.
+(6) Ist bei einem Kammersenat ein Verfahren zur Erlassung einer Grundsatzentscheidung anhängig, so können bei den Einzelrichtern und Senaten anhängige Verfahren – einschließlich des Anlassfalles für die Grundsatzentscheidung – mit Verfahrensanordnung ausgesetzt werden, wenn die Grundsatzentscheidung auch für diese Verfahren maßgeblich sein könnte. Der Ablauf gesetzlicher Entscheidungsfristen wird gehemmt.
+(7) Die nach Abs. 6 ausgesetzten Verfahren sind jedenfalls fortzusetzen, wenn der Kammersenat eine Grundsatzentscheidung getroffen hat und der Verwaltungsgerichtshof
+- 1. über die Grundsatzentscheidung in der Sache selbst entschieden hat oder
+- 2. nicht innerhalb von sechs Monaten nach Vorlage der Grundsatzentscheidung des Kammersenates eine Entscheidung getroffen hat, wobei eine allfällige Hemmung oder Unterbrechung dieser Frist zu berücksichtigen ist.
+(8) Die Aussetzung und die Fortsetzung des Verfahrens nach Abs. 6 und 7 sind dem Beschwerdeführer und dem Bundesasylamt mitzuteilen.
+(9) Grundsatzentscheidungen der Kammersenate sind auf geeignete Weise zu veröffentlichen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40067745","since":"2006-01-01"} -->
@@ -639,7 +654,7 @@ einer ersten Befragung (§ 19 Abs. 1) zu unterziehen.
 <!-- {"label":"§ 47","id":"NOR40095597","since":"2008-07-01"} -->
 
 **Eingriffe in das Recht auf persönliche Freiheit**
-§ 47. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden, der einen Antrag auf internationalen Schutz gestellt hat, zum Zwecke der Vorführung vor die Asylbehörden festzunehmen, wenn
+§ 47. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden, der einen Antrag auf internationalen Schutz gestellt hat, zum Zwecke der Vorführung vor das Bundesasylamt festzunehmen, wenn
 - 1. dieser Fremde nicht zum Aufenthalt im Bundesgebiet berechtigt ist oder
 - 2. gegen diesen Fremden ein Festnahmeauftrag (§ 26) erlassen worden ist.
 (2) Eine Festnahme gemäß Abs. 1 Z 1 darf nur so lange aufrecht erhalten werden, als dies notwendig ist; sie darf 48 Stunden jedenfalls nicht überschreiten.
