@@ -1,0 +1,449 @@
+---
+title: "Burgenländische Bauverordnung 2008"
+short: "Bgld. BauVO 2008"
+type: "landesrecht"
+first_published: "LGBl. Nr. 63/2008"
+source_id: "20000684"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Burgenländische Bauverordnung 2008
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40008683","since":"2008-07-01"} -->
+
+**§ 1**
+**Allgemeine bautechnische Erfordernisse**
+(1) Bauwerke und alle ihre Teile müssen so geplant und ausgeführt sein, dass sie unter Berücksichtigung der Wirtschaftlichkeit gebrauchstauglich sind und die in Folge angeführten bautechnischen Anforderungen erfüllen. Diese Anforderungen müssen entsprechend dem Stand der Technik bei vorhersehbaren Einwirkungen und bei normaler Instandhaltung über einen wirtschaftlich angemessenen Zeitraum erfüllt werden. Dabei sind Unterschiede hinsichtlich der Lage, der Größe und der Verwendung der Bauwerke zu berücksichtigen. Bautechnische Anforderungen an Bauwerke im Sinne dieser Verordnung sind:
+- 1. Mechanische Festigkeit und Standsicherheit,
+- 2. Brandschutz,
+- 3. Hygiene, Gesundheit und Umweltschutz,
+- 4. Nutzungssicherheit und Barrierefreiheit,
+- 5. Schallschutz,
+- 6. Energieeinsparung und Wärmeschutz.
+(2) Bauteile müssen aus entsprechend widerstandsfähigen Baustoffen hergestellt oder gegen schädigende Einwirkungen geschützt sein, wenn sie solchen Einwirkungen ausgesetzt sind. Schädigende Einwirkungen sind zB Umweltschadstoffe, Witterungseinflüsse, Erschütterungen oder korrosive Einwirkungen.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40008684","since":"2008-07-01"} -->
+
+**1. Abschnitt**
+**Mechanische Festigkeit und Standsicherheit**
+**§ 2**
+**Anforderungen**
+(1) Bauwerke und alle ihre Teile müssen entsprechend dem Stand der Technik so geplant und ausgeführt sein, dass sie bei Errichtung und Verwendung tragfähig sind; dabei sind ständige, veränderliche und außergewöhnliche Einwirkungen zu berücksichtigen. Die Gebrauchstauglichkeit darf unter Berücksichtigung der ständigen und veränderlichen Einwirkungen nicht durch Verformungen oder Schwingungen beeinträchtigt werden.
+(2) Insbesondere sind folgende Ereignisse zu vermeiden:
+- 1. Einsturz des gesamten Bauwerks oder eines Teiles,
+- 2. Verformungen, durch die die Gebrauchstauglichkeit oder sonst die Erfüllung der bautechnischen Anforderungen gemäß § 1 beeinträchtigt werden,
+- 3. Beschädigungen von Bauteilen, Einrichtungen oder Ausstattungen infolge zu großer Verformungen der tragenden Baukonstruktion oder
+- 4. Beschädigungen, die in Beziehung zu dem verursachenden Ereignis unverhältnismäßig groß sind.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40008685","since":"2008-07-01"} -->
+
+**2. Abschnitt**
+**Brandschutz**
+**§ 3**
+**Allgemeine Anforderungen**
+Bauwerke müssen so geplant und ausgeführt sein, dass der Gefährdung von Leben und Gesundheit von Personen durch Brand vorgebeugt sowie die Brandausbreitung wirksam eingeschränkt wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG40008686","since":"2008-07-01"} -->
+
+**§ 4**
+**Tragfähigkeit des Bauwerks im Brandfall**
+(1) Bauwerke müssen so geplant und ausgeführt sein, dass bei einem Brand die Tragfähigkeit mindestens für den Zeitraum erhalten bleibt, der für die sichere Fluchtmöglichkeit oder Rettung der Benutzer des Bauwerks erforderlich ist. Es sind dabei alle für die sichere Flucht oder Rettung maßgeblichen Umstände zu berücksichtigen, insbesondere die Größe und der Verwendungszweck des Bauwerks sowie die Zugangsmöglichkeiten für die Rettungsmannschaften.
+(2) Sollte es aufgrund der Lage und Größe des Bauwerks erforderlich sein, muss darüber hinaus gewährleistet werden, dass nicht durch Einsturz des Bauwerks oder von Bauwerksteilen größere Schäden an der auf Nachbargrundstücken zulässigen Bebauung entstehen können.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG40008687","since":"2008-07-01"} -->
+
+**§ 5**
+**Ausbreitung von Feuer und Rauch innerhalb des Bauwerks**
+(1) Bauwerke müssen so geplant und ausgeführt sein, dass bei einem Brand die Ausbreitung von Feuer und Rauch innerhalb des Bauwerks begrenzt wird.
+(2) Bauteile zur Abgrenzung von Nutzungseinheiten, zB Decken oder Wände zwischen Wohnungen, müssen einen Feuerwiderstand aufweisen, der
+- 1. die unmittelbare Gefährdung von Personen in anderen Nutzungseinheiten ausschließt und
+- 2. die Brandausbreitung wirksam einschränkt.
+Dabei ist der Verwendungszweck und die Größe des Bauwerks zu berücksichtigen.
+(3) Bauwerke sind in Brandabschnitte zu unterteilen, wenn es aufgrund des Verwendungszwecks oder der Größe des Bauwerks zur Sicherung der Fluchtwege und einer wirksamen Brandbekämpfung erforderlich ist. Insbesondere ist eine zweckentsprechende Größe und Anordnung der Brandabschnitte erforderlich. Die den einzelnen Brandabschnitt begrenzenden Bauteile müssen die Brandausbreitung wirksam einschränken.
+(4) Als eigene Brandabschnitte müssen jedenfalls eingerichtet werden:
+- 1. Räume, von denen aufgrund ihres Verwendungszwecks eine erhöhte Brandgefahr ausgeht, wie zB Heizräume oder Abfallsammelräume,
+- 2. Räume mit besonderen sicherheitsrelevanten Einrichtungen, wie zB Notstromanlagen.
+Die in diesen Räumen verwendeten Baustoffe, wie zB Fußbodenbeläge, Wand- und Deckenverkleidungen einschließlich der Dämmstoffe, dürfen die Brandentstehung und -ausbreitung nicht begünstigen.
+(5) Fassaden, einschließlich der Dämmstoffe, Unterkonstruktion und Verankerungen, müssen so ausgeführt sein, dass bei einem Brand ein Übergreifen auf andere Nutzungseinheiten und eine Gefährdung von Rettungsmannschaften weitestgehend verhindert werden. Dabei ist die Bauwerkshöhe zu berücksichtigen.
+(6) Hohlräume in Bauteilen, zB in Wänden, Decken, Böden oder Fassaden, dürfen nicht zur Ausbreitung von Feuer und Rauch beitragen. Haustechnische Anlagen, zB Lüftungsanlagen, dürfen nicht zur Entstehung und Ausbreitung von Feuer und Rauch beitragen.
+(7) Feuerungsanlagen sind in allen Teilen so anzuordnen und auszuführen, dass keine Brandgefahr, insbesondere durch eine Erwärmung von Bauteilen, entsteht.
+(8) Um die Ausbreitung eines Brandes im Entstehungsstadium bekämpfen zu können, müssen ausreichende und geeignete Einrichtungen für die erste und erweiterte Löschhilfe vorhanden sein; dabei müssen Lage, Größe und Verwendungszweck des Bauwerks oder Bauwerksteiles berücksichtigt werden. Überdies müssen geeignete Brandschutzeinrichtungen, wie zB automatische Brandmeldeanlagen, ortsfeste Löschanlagen, Rauch- und Wärmeabzugsanlagen, vorhanden sein, wenn dies aufgrund der Brandaktivierungsgefahr oder der Brandlast erforderlich ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG40008688","since":"2008-07-01"} -->
+
+**§ 6**
+**Ausbreitung von Feuer auf andere Bauwerke**
+(1) Bauwerke müssen so geplant und ausgeführt sein, dass der Ausbreitung von Feuer auf andere Bauwerke vorgebeugt wird.
+(2) Die Außenwände von Bauwerken müssen so ausgeführt werden, dass das Übergreifen eines Brandes auf andere Bauwerke verhindert wird oder, sofern dies aufgrund der Größe und des Verwendungszwecks der Bauwerke genügt, ausreichend verzögert wird. Eine solche Ausführung der Außenwände ist nicht erforderlich, wenn die Bauwerke in einem entsprechenden Abstand voneinander errichtet werden. Dabei ist auch die zulässige Bebauung auf Nachbargrundstücken zu berücksichtigen.
+(3) Dacheindeckungen, Dachaufbauten und lichtdurchlässige Elemente in Dächern (zB Dachflächenfenster, Lichtkuppeln, Lichtbänder) müssen so ausgeführt und angeordnet sein, dass eine Brandentstehung durch Flugfeuer oder Wärmestrahlung vermieden wird. Für Dachaufbauten und lichtdurchlässige Elemente in Dächern gilt Abs. 2 sinngemäß.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40008689","since":"2008-07-01"} -->
+
+**§ 7**
+**Fluchtwege**
+(1) Bauwerke müssen so geplant und ausgeführt sein, dass bei einem Brand den Benutzern ein rasches und sicheres Verlassen des Bauwerks möglich ist oder sie durch andere Maßnahmen gerettet werden können.
+(2) Bauwerke müssen Fluchtwege im Sinne des Abs. 3 aufweisen, soweit dies unter Berücksichtigung des Verwendungszwecks, der Größe und der Anwendbarkeit von Rettungsgeräten für ein rasches und sicheres Verlassen des Bauwerks erforderlich ist.
+(3) Die in Fluchtwegen verwendeten Baustoffe, wie zB Fußbodenbeläge, Wand- und Deckenverkleidungen, müssen so ausgeführt sein, dass bei einem Brand das sichere Verlassen des Bauwerks nicht durch Feuer, Rauch oder brennendes Abtropfen beeinträchtigt wird. Aufgrund der Größe und des Verwendungszwecks des Bauwerks können zusätzliche Maßnahmen erforderlich sein, wie zB Brandabschnittsbildung, Rauch- und Wärmeabzugsanlagen oder Fluchtweg-Orientierungsbeleuchtung.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG40008690","since":"2008-07-01"} -->
+
+**§ 8**
+**Erfordernisse für Rettung und Löscharbeiten im Brandfall**
+(1) Bauwerke müssen so geplant und ausgeführt sein, dass bei der Brandbekämpfung die Sicherheit der Löschkräfte und der Rettungsmannschaften weitestgehend gewährleistet ist und wirksame Löscharbeiten möglich sind.
+(2) Unter Berücksichtigung von Größe, Lage und Verwendungszweck des Bauwerks müssen die für die Rettungs- und Löscharbeiten erforderlichen Zugänge, Aufstellflächen und Bewegungsflächen sowie sonstige technische Einrichtungen (zB Löschwasserleitungen, Feuerwehraufzüge) vorhanden sein.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40008691","since":"2008-07-01"} -->
+
+**3. Abschnitt**
+**Hygiene, Gesundheit und Umweltschutz**
+**§ 9**
+**Allgemeine Anforderungen**
+Bauwerke müssen in allen ihren Teilen so geplant und ausgeführt sein, dass sie unter Berücksichtigung ihres Verwendungszwecks den Anforderungen an Hygiene, Gesundheit und Umweltschutz entsprechen.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG40008692","since":"2008-07-01"} -->
+
+**§ 10**
+**Sanitäreinrichtungen**
+Bauwerke mit Aufenthaltsräumen müssen mit einer ausreichenden Anzahl von Sanitäreinrichtungen, wie zB Toiletten oder Wasserentnahmestellen, ausgestattet sein. Diese müssen im Hinblick auf die Größe und den Verwendungszweck des Bauwerks den Erfordernissen der Hygiene entsprechen. Sonstige Bauwerke müssen diese Anforderungen auch erfüllen, wenn sie zur Ansammlung einer größeren Anzahl von Personen bestimmt sind.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG40008693","since":"2008-07-01"} -->
+
+**§ 11**
+**Abwässer**
+(1) Bei Bauwerken muss unter Berücksichtigung ihres Verwendungszwecks für das Sammeln und Beseitigen der Abwässer und Niederschlagswässer vorgesorgt sein.
+(2) Die Anlagen zur Sammlung und Beseitigung von Abwässern und Niederschlagswässern sind so auszuführen, dass Abwässer und Niederschlagswässer auf hygienisch einwandfreie, gesundheitlich unbedenkliche und belästigungsfreie Art gesammelt und beseitigt werden.
+(3) Die Tragfähigkeit des Untergrunds und die Trockenheit von Bauwerken darf durch Anlagen zum Sammeln und Beseitigen der Abwässer und Niederschlagswässer nicht beeinträchtigt werden.
+(4) Die Anlagen zur Sammlung und Beseitigung von Abwässern und Niederschlagswässern müssen ohne großen Aufwand überprüft und gereinigt werden können.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG40008694","since":"2008-07-01"} -->
+
+**§ 12**
+**Sonstige Abflüsse**
+Sonstige Abflüsse, insbesondere solche aus landwirtschaftlichen Anlagen, wie zB aus Stallungen, Düngersammelanlagen oder Silos, sind so zu sammeln, dass die Hygiene und die Gesundheit von Personen nicht gefährdet werden.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG40008695","since":"2008-07-01"} -->
+
+**§ 13**
+**Abfälle**
+Bei Bauwerken müssen unter Berücksichtigung ihres Verwendungszwecks Einrichtungen für die hygienisch einwandfreie, gesundheitlich unbedenkliche und belästigungsfreie Sammlung und Entsorgung von Abfällen bestehen.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG40008696","since":"2008-07-01"} -->
+
+**§ 14**
+**Abgase von Feuerstätten**
+(1) Abgase von Feuerstätten sind unter Berücksichtigung der Art der Feuerstätte und des Brennstoffes so ins Freie abzuführen, dass die Sicherheit und die Gesundheit von Personen nicht gefährdet werden und diese nicht unzumutbar belästigt werden.
+(2) Abgasanlagen müssen ohne großen Aufwand überprüft und gereinigt werden können.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG40008697","since":"2008-07-01"} -->
+
+**§ 15**
+**Schutz vor Feuchtigkeit**
+(1) Bauwerke müssen entsprechend ihrem Verwendungszweck gegen das Eindringen und Aufsteigen von Wasser und Feuchtigkeit aus dem Boden dauerhaft abgedichtet werden. Dabei ist insbesondere auch auf vorhersehbare Hochwasserereignisse Bedacht zu nehmen.
+(2) Dacheindeckungen, Außenwände, Außenfenster und -türen sowie sonstige Außenbauteile müssen Schutz gegen Niederschlagswässer bieten.
+(3) Bauwerke müssen in allen ihren Teilen entsprechend ihrem Verwendungszweck so ausgeführt sein, dass eine schädigende Feuchtigkeitsansammlung durch Wasserdampfkondensation in Bauteilen und auf Oberflächen von Bauteilen vermieden wird.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG40008698","since":"2008-07-01"} -->
+
+**§ 16**
+**Nutzwasser**
+(1) Eine eigene Nutzwasserversorgung darf nur so geplant und ausgeführt sein, dass diese nicht mit der Trinkwasserversorgung in Verbindung steht.
+(2) Eine Verwechslung von Nutz- und Trinkwasser ist durch geeignete Maßnahmen zu verhindern.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG40008699","since":"2008-07-01"} -->
+
+**§ 17**
+**Trinkwasser**
+(1) Bauwerke mit Aufenthaltsräumen müssen über eine Versorgung mit gesundheitlich einwandfreiem Trinkwasser verfügen.
+(2) Vorratsbehälter, Rohrleitungen, Armaturen, Bauteile zur Wasserbehandlung (zB Erwärmung, Enthärtung) und andere Bauteile, die mit Trinkwasser in Berührung kommen (zB Drucksteigerungsanlagen), dürfen die Wassereigenschaften nicht in hygienisch bedenklicher oder die Gesundheit beeinträchtigender Weise verändern.
+(3) Es ist sicherzustellen, dass das Trinkwasser nicht durch äußere Einwirkungen in hygienisch bedenklicher oder die Gesundheit beeinträchtigender Weise verunreinigt wird, zB durch schadhafte Dichtungen, durch unbeabsichtigten Rückfluss oder Migration, durch mineralische bzw. organische Schadstoffe oder in mikrobiologischer Hinsicht.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG40008700","since":"2008-07-01"} -->
+
+**§ 18**
+**Schutz vor gefährlichen Immissionen**
+(1) Bauwerke müssen in allen ihren Teilen so geplant und ausgeführt sein, dass durch sie keine die Gesundheit der Benutzerinnen oder Benutzer des Bauwerks gefährdenden Immissionen, wie zB gefährliche Gase, Partikel oder Strahlen, verursacht werden.
+(2) Wenn aufgrund des Verwendungszwecks des Bauwerks Emissionen in gefährlichen Konzentrationen nicht ausgeschlossen sind (zB in Garagen), müssen zur Vermeidung von Gesundheitsbeeinträchtigungen bauliche oder sonstige Maßnahmen getroffen werden. Als Maßnahmen können zB besondere Be- und Entlüftungseinrichtungen oder die Einrichtung von Warngeräten erforderlich sein.
+(3) Im Falle gefährlicher Emissionen aus dem Untergrund müssen Bauwerke in allen ihren Teilen so geplant und ausgeführt werden, dass die Gesundheit der Benutzerinnen oder Benutzer nicht gefährdet wird.
+
+## § 19
+<!-- {"label":"§ 19","id":"LBG40008701","since":"2008-07-01"} -->
+
+**§ 19**
+**Belichtung und Beleuchtung**
+(1) Aufenthaltsräume müssen über eine im Hinblick auf Gesundheit und Wohlbefinden erfahrungsgemäß ausreichende natürliche Belichtung verfügen, es sei denn, aufgrund des Verwendungszwecks ist eine ausschließlich künstliche Beleuchtung ausreichend. Dabei sind insbesondere die Raumgeometrie und die Belichtungsverhältnisse zu berücksichtigen.
+(2) Alle Räume und allgemein zugänglichen Bereiche in Bauwerken müssen ihrem Verwendungszweck entsprechend beleuchtbar sein.
+
+## § 20
+<!-- {"label":"§ 20","id":"LBG40008702","since":"2008-07-01"} -->
+
+**§ 20**
+**Belüftung und Beheizung**
+Räume sind ihrem Verwendungszweck entsprechend lüftbar und beheizbar einzurichten. Durch Lüftungsanlagen dürfen die Gesundheit von Personen nicht gefährdet und die ordnungsgemäße Ableitung der Abgase von Feuerstätten nicht beeinträchtigt werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"LBG40008703","since":"2008-07-01"} -->
+
+**§ 21**
+**Niveau und Höhe der Räume**
+(1) Das Fußbodenniveau der Räume gegenüber dem Gelände muss so geplant und ausgeführt sein, dass entsprechend dem Verwendungszweck Gesundheit und Wohlbefinden der Benutzerinnen oder Benutzer nicht beeinträchtigt werden. Dabei ist insbesondere auch auf vorhersehbare Hochwasserereignisse Bedacht zu nehmen.
+(2) Die Raumhöhe muss dem Verwendungszweck entsprechend und im Hinblick auf Gesundheit und Wohlbefinden der Benutzerinnen oder Benutzer ein ausreichendes Luftvolumen gewährleisten.
+
+## § 22
+<!-- {"label":"§ 22","id":"LBG40008704","since":"2008-07-01"} -->
+
+**§ 22**
+**Lagerung gefährlicher Stoffe**
+Bauwerke oder Bauwerksteile, in denen gefährliche Stoffe gelagert werden, müssen so ausgeführt sein, dass eine Gefährdung der Gesundheit von Personen und der Umwelt durch ein Entweichen der gefährlichen Stoffe und ein Eindringen in den Boden verhindert werden.
+
+## § 23
+<!-- {"label":"§ 23","id":"LBG40008705","since":"2008-07-01"} -->
+
+**4. Abschnitt**
+**Nutzungssicherheit und Barrierefreiheit**
+**§ 23**
+**Allgemeine Anforderungen an die Nutzungssicherheit**
+Bauwerke müssen so geplant und ausgeführt sein, dass bei ihrer Nutzung Unfälle vermieden werden, durch die das Leben oder die Gesundheit von Personen gefährdet werden, wie zB Rutsch-, Stolper-, Absturz- oder Aufprallunfälle. Dabei ist entsprechend dem Verwendungszweck besonders auch auf Kinder, ältere Personen und Personen mit Behinderungen Rücksicht zu nehmen.
+
+## § 24
+<!-- {"label":"§ 24","id":"LBG40008706","since":"2008-07-01"} -->
+
+**§ 24**
+**Erschließung**
+(1) Alle Bauwerksteile sind so zu erschließen, dass sie entsprechend dem Verwendungszweck sicher zugänglich und benutzbar sind. Die Durchgangshöhen bei Türen, Toren, Treppen sind so zu bemessen, dass eine gefahrlose Benützung möglich ist.
+(2) Die vertikale Erschließung hat durch Treppen oder Rampen zu erfolgen. Wenn es aufgrund des Verwendungszwecks unter Bedachtnahme auf die Bauwerkshöhe erforderlich ist, sind die Treppen in Treppenhäusern anzuordnen und zusätzlich Aufzüge zu errichten. Jedenfalls muss in Bauwerken mit Aufenthaltsräumen mit drei und mehr oberirdischen Geschoßen sowie in Garagen mit drei oder mehr unterirdischen Geschoßen ein Aufzug errichtet werden, welcher alle Geschoße miteinander verbindet. Diese Verpflichtung gilt nicht für Einfamilien-, Zweifamilien- und Reihenhäuser.
+(3) Für den Einbau, den Betrieb, die Wartung und die Prüfung von Aufzügen, die Bauwerke, ausgenommen gewerbliche Betriebsanlagen, dauerhaft bedienen, finden die Bestimmungen des III. Abschnitts „Einbau, Wartung, Inbetriebnahme und Prüfung von Aufzügen“ und der §§ 27 und 28 der Aufzüge-Sicherheitsverordnung 1996 (ASV 1996), BGBl. Nr. 780, in der Fassung BGBl. II Nr. 10/2007, sowie die Verordnung des Bundesministers für Wirtschaft und Arbeit über die sicherheitstechnische Prüfung und allfällige Nachrüstung von Aufzügen (STPAV), BGBl. II Nr. 442/2005, sinngemäß Anwendung. Aufzüge zur Personenbeförderung oder zur Personen- und Güterbeförderung mit einer Förderhöhe von mehr als zwei Meter, deren Fahrbahn nicht mehr als 15 Grad gegen die Senkrechte geneigt sind, müssen Fahrkörbe haben. Die §§ 17 und 18 der ASV 1996 gelten weiters auch für Lastenaufzüge mit einer Hubhöhe von mehr als zwei Metern sinngemäß.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG40008707","since":"2008-07-01"} -->
+
+**§ 25**
+**Schutz vor Rutsch- und Stolperunfällen**
+(1) Begehbare Bauwerksteile dürfen keine Rutsch- und Stolperstellen, etwa durch zu geringe oder unvermutet wechselnde Rutschhemmung, gefährliche Hindernisse oder Unebenheiten, aufweisen. Dabei ist der Verwendungszweck und das mögliche Auftreten von Nässe zu berücksichtigen.
+(2) Treppen und Rampen sind entsprechend dem Verwendungszweck, insbesondere hinsichtlich ihrer Abmessungen, so auszuführen, dass sie sicher und bequem benutzt werden können.
+
+## § 26
+<!-- {"label":"§ 26","id":"LBG40008708","since":"2008-07-01"} -->
+
+**§ 26**
+**Schutz vor Absturzunfällen**
+(1) An entsprechend dem Verwendungszweck zugänglichen Stellen des Bauwerks, bei denen Absturzgefahr besteht, müssen geeignete Schutzvorrichtungen gegen ein Abstürzen von Personen (zB Geländer, Brüstungen, absturzsichernde Verglasungen) angebracht werden, außer eine Absicherung widerspräche dem Verwendungszweck (zB bei Laderampen, Schwimmbecken).
+(2) Wenn absturzgefährliche Stellen des Bauwerks dem Verwendungszweck entsprechend auch für Kinder zugänglich sind, müssen Schutzvorrichtungen (Abs. 1) so ausgeführt sein, dass Kindern das Durchschlüpfen nicht möglich ist und das Hochklettern erschwert wird.
+(3) Schächte, Einbringöffnungen und dergleichen müssen trag- und verkehrssicher abgedeckt werden.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40008709","since":"2008-07-01"} -->
+
+**§ 27**
+**Schutz vor Aufprallunfällen und herabstürzenden Gegenständen**
+(1) Verglasungen müssen unter Berücksichtigung der Einbausituation gegen das Anprallen von Personen gesichert oder so ausgeführt sein, dass sie nicht gefahrbringend zersplittern.
+(2) Bauwerke sind so zu planen und auszuführen, dass deren Benutzerinnen oder Benutzer vor herabstürzenden Gegenständen geschützt sind. Dies schließt zB auch die sichere Befestigung von Bauteilen wie Fassaden und Glasteilen, Maßnahmen gegen das Herabfallen von gefahrbringenden Glasstücken bei Überkopfverglasungen sowie Maßnahmen gegen das Abrutschen von Schnee und Eis von Dächern ein.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG40008710","since":"2008-07-01"} -->
+
+**§ 28**
+**Schutz vor Verbrennungen**
+Einrichtungen und Anlagen für die Beheizung des Bauwerks sowie für die Bereitung, Speicherung und Verteilung von Warmwasser sind, soweit erforderlich, gegen gefahrbringende Berührungen abzusichern.
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG40008711","since":"2008-07-01"} -->
+
+**§ 29**
+**Blitzschutz**
+Bauwerke sind mit Blitzschutzanlagen auszustatten, wenn sie wegen ihrer Lage, Größe oder Bauweise durch Blitzschlag gefährdet sind oder wenn der Verwendungszweck oder die kulturhistorische Bedeutung des Bauwerks dies erfordern.
+
+## § 30
+<!-- {"label":"§ 30","id":"LBG40008712","since":"2008-07-01"} -->
+
+**§ 30**
+**Barrierefreie Gestaltung von Bauwerken**
+(1) Folgende Bauwerke müssen so barrierefrei geplant und ausgeführt sein, dass die für Bewohnerinnen und Bewohner, Besucherinnen und Besucher, Mitarbeiterinnen und Mitarbeiter und Kundinnen und Kunden bestimmten Teile auch für Kinder, ältere Personen und Personen mit Behinderungen gefahrlos und tunlichst ohne fremde Hilfe zugänglich sind, wobei diese Mindestanforderungen auch bei Umbau-, Zubau- und Sanierungsmaßnahmen der im Sinne der Z 1 bis 12 gewidmeten Räumlichkeiten einzuhalten sind:
+- 1. Bauten für öffentliche Zwecke (zB Behörden und Ämter),
+- 2. Bauten für Bildungszwecke (zB Kindergärten, Schulen, Hochschulen, Volksbildungseinrichtungen),
+- 3. Veranstaltungsstätten,
+- 4. Hotels und Gaststätten,
+- 5. Handelsbetriebe mit Konsumgütern des täglichen Bedarfs,
+- 6. Banken,
+- 7. Gesundheits- und Sozialeinrichtungen,
+- 8. Thermalbäder, Kuranstalten, Hallenbäder,
+- 9. Arztpraxen und Apotheken,
+- 10. öffentliche Toiletten,
+- 11. Wohnheime und Wohnhäuser im Sinne des § 3 Z 4 und 7 des Burgenländischen Wohnbauförderungsgesetzes 2005, LGBl. Nr. 1, in der jeweils geltenden Fassung, für die um Förderung angesucht werden soll, sowie
+- 12. sonstige Bauten, die allgemein zugänglich und für mindestens 50 Besucherinnen und Besucher oder Kundinnen und Kunden ausgelegt sind.
+(2) Zur Erfüllung dieser Mindestanforderungen müssen
+- 1. bei den in Abs. 1 Z 1 bis 8 sowie Z 12 genannten Bauvorhaben:
+  - a) mindestens ein Eingang, und zwar der Haupteingang oder ein Eingang in dessen unmittelbarer Nähe, stufenlos erreichbar sein,
+  - b) in Verbindungswegen Stufen, Schwellen und ähnliche Hindernisse grundsätzlich vermieden werden; unvermeidbare Niveauunterschiede sind durch entsprechende Rampen, Aufzüge oder andere Aufstiegshilfen zu überwinden oder auszugleichen,
+  - c) notwendige Mindestbreiten für Gänge und Türen eingehalten werden,
+  - d) eine dem Verwendungszweck entsprechende Anzahl von behindertengerechten Sanitärräumen eingerichtet werden sowie
+  - e) eine dem Verwendungszweck entsprechende Anzahl von behindertengerechten Stellplätzen für Personenkraftwagen vorgesehen werden;
+- 2. bei den in Abs. 1 Z 9 und Z 10 genannten Bauvorhaben die in Abs. 2 Z 1 lit. a bis d aufgezählten Mindestanforderungen eingehalten werden;
+- 3. bei den in Abs. 1 Z 11 genannten Bauvorhaben:
+  - a) mindestens ein Eingang, und zwar der Haupteingang oder ein Eingang in dessen unmittelbarer Nähe, stufenlos erreichbar sein,
+  - b) in Verbindungswegen Stufen, Schwellen und ähnliche Hindernisse grundsätzlich vermieden werden; unvermeidbare Niveauunterschiede sind durch entsprechende Rampen, Aufzüge oder andere Aufstiegshilfen zu überwinden oder auszugleichen,
+  - c) notwendige Mindestbreiten der Gänge und Türen, insbesondere bei den gemeinsamen Anlagen sowie der Wege in den Außenanlagen eingehalten werden, sowie
+  - d) bei mehr als sechs Wohneinheiten in einem Wohnhaus
+    - aa) mindestens ein behindertengerechter Stellplatz für Personenkraftwagen für jeweils zehn angefangene Wohneinheiten vorgesehen werden,
+    - bb) die stufenlose Erreichbarkeit von mindestens einem Drittel der Wohneinheiten oder der Einbau eines rollstuhlgerechten Personenaufzuges vorgesehen werden, wobei der Personenaufzug auf allen Ebenen niveaugleich erreichbar sein muss und die Aufstellflächen vor den Lifttüren ebenfalls rollstuhlgerecht dimensioniert sein müssen, sowie
+    - cc) das unter sub.lit. bb angeführte niveaugleich erreichbare Drittel der Wohneinheiten bzw. ein Drittel der Wohneinheiten in den Wohnhausanlagen, in denen ein rollstuhlgerechter Personenaufzug im Sinne der sub.lit. bb eingebaut ist, dahingehend behindertengerecht ausgestaltet sein, dass jedenfalls die notwendigen Mindestbreiten der Gänge und Türen eingehalten werden und die Schaffung eines Sanitärraums mit ausreichenden Bewegungsflächen durch Herausnahme einer nicht tragenden Zwischenwand möglich ist.
+(3) Bei Umbau-, Zubau- und Sanierungsmaßnahmen ist von den Mindestanforderungen nach Abs. 1 und 2 abzusehen, wenn das Verhältnis der Kosten zur Herstellung der Barrierefreiheit im Vergleich zu den Gesamtkosten unangemessen erscheint oder wenn hiedurch unbillige Härtefälle entstehen. Von den Mindestanforderungen betreffend die Errichtung barrierefreier Stellplätze für Personenkraftwagen ist abzusehen, wenn deren Errichtung auf Eigengrund entweder auf Grund der Grundstücksgröße oder Bebauungsweise nicht möglich oder auf Grund der Lage des Bauvorhabens, zB in einer Fußgängerzone, nicht zweckmäßig ist.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG40008713","since":"2008-07-01"} -->
+
+**5. Abschnitt**
+**Schallschutz**
+**§ 31**
+**Allgemeine Anforderungen**
+(1) Bauwerke müssen so geplant und ausgeführt sein, dass gesunde, normal empfindende Benutzerinnen oder Benutzer dieses oder eines unmittelbar anschließenden Bauwerks nicht durch bei bestimmungsgemäßer Verwendung auftretenden Schall und Erschütterungen in ihrer Gesundheit gefährdet oder belästigt werden. Dabei sind der Verwendungszweck sowie die Lage des Bauwerks und seiner Räume zu berücksichtigen.
+(2) Wenn der besondere Verwendungszweck es erfordert, ist eine entsprechende Raumakustik sicherzustellen.
+
+## § 32
+<!-- {"label":"§ 32","id":"LBG40008714","since":"2008-07-01"} -->
+
+**§ 32**
+**Bauteile**
+Alle Bauteile, insbesondere Außen- und Trennbauteile sowie begehbare Flächen in Bauwerken, müssen so geplant und ausgeführt sein, dass die Weiterleitung von Luft-, Tritt- und Körperschall so weit gedämmt wird, wie dies zur Erfüllung der Anforderungen des § 31 Abs. 1 erforderlich ist.
+
+## § 33
+<!-- {"label":"§ 33","id":"LBG40008715","since":"2008-07-01"} -->
+
+**§ 33**
+**Haustechnische Anlagen**
+Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei deren Betrieb Schall übertragen wird oder Erschütterungen auftreten können, sind so einzubauen und aufzustellen, dass die Erfüllung der Anforderungen des § 31 Abs. 1 gewährleistet ist.
+
+## § 34
+<!-- {"label":"§ 34","id":"LBG40008716","since":"2008-07-01"} -->
+
+**6. Abschnitt**
+**Energieeinsparung und Wärmeschutz**
+**§ 34**
+**Anforderungen**
+(1) Bauwerke und all ihre Teile müssen so geplant und ausgeführt sein, dass die bei der Verwendung benötigte Energiemenge nach dem Stand der Technik begrenzt wird. Auszugehen ist von der bestimmungsgemäßen Verwendung des Bauwerks; die damit verbundenen Bedürfnisse (insbesondere Heizung, Warmwasserbereitung, Kühlung, Lüftung, Beleuchtung) sind zu berücksichtigen.
+(2) Bei der Beurteilung, ob die Energiemenge gemäß Abs. 1 nach dem Stand der Technik begrenzt wird, ist insbesondere Bedacht zu nehmen auf
+- 1. Art und Verwendungszweck des Bauwerks,
+- 2. Gewährleistung eines dem Verwendungszweck entsprechenden Raumklimas; insbesondere sind ungünstige Auswirkungen, wie unzureichende Belüftung oder sommerliche Überwärmung, zu vermeiden,
+- 3. die Verhältnismäßigkeit von Aufwand und Nutzen hinsichtlich der Energieeinsparung.
+(3) Bei der Errichtung neuer Bauwerke mit einer Gesamtnutzfläche von mehr als 1 000 m² müssen alternative Systeme eingesetzt werden, sofern dies technisch, ökologisch und wirtschaftlich zweckmäßig ist. Alternative Systeme sind insbesondere
+- 1. dezentrale Energieversorgungssysteme auf der Grundlage von erneuerbaren Energieträgern,
+- 2. Kraft-Wärme-Koppelungsanlagen,
+- 3. Fern-/Blockheizung oder Fern-/Blockkühlung und
+- 4. Wärmepumpen.
+(4) Bei einer umfassenden Sanierung gelten die Abs. 1 und 2 nicht nur für die Bauteile, die Gegenstand der Sanierung sind, sondern für das gesamte bereits rechtmäßig bestehende Bauwerk.
+(5) Bei Gebäuden mit einer Gesamtnutzfläche von mehr als 1 000 m², die von Behörden oder von Einrichtungen genutzt werden, die für eine große Anzahl von Menschen öffentliche Dienstleistungen erbringen und die deshalb von diesen Menschen häufig aufgesucht werden, ist ein höchstens zehn Jahre alter Ausweis über die Gesamtenergieeffizienz an einer für die Öffentlichkeit gut sichtbaren Stelle anzubringen.
+
+## § 35
+<!-- {"label":"§ 35","id":"LBG40008717","since":"2008-07-01"} -->
+
+**7. Abschnitt**
+**Richtlinien und Ausnahmen**
+**§ 35**
+**Bauwerke untergeordneter Bedeutung**
+Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehend Bestand haben, sowie für land- oder forstwirtschaftliche Betriebsbauten untergeordneter Bedeutung sind Ausnahmen von den Abschnitten 1 bis 6 zulässig, sofern Gefährdungen der Sicherheit und der Gesundheit von Personen ausgeschlossen bleiben. Die wirksame Einschränkung der Brandausbreitung im Brandfall muss auch bei diesen Bauwerken gewährleistet sein.
+
+## § 36
+<!-- {"label":"§ 36","id":"LBG40008718","since":"2008-07-01"} -->
+
+**§ 36**
+**Richtlinien**
+(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik eingehalten werden:
+- 1. OIB-Richtlinie 1, Mechanische Festigkeit und Standsicherheit, Anlage 1,
+- 2. OIB-Richtlinie 2, Brandschutz, Anlage 2,
+- 3. OIB-Richtlinie 2.1, Brandschutz bei Betriebsbauten, Anlage 2.1,
+- 4. OIB-Richtlinie 2.2, Brandschutz bei Garagen, überdachten Stellplätzen und Parkdecks, Anlage 2.2,
+- 5. OIB-Richtlinie 3, Hygiene, Gesundheit und Umweltschutz, Anlage 3,
+- 6. OIB-Richtlinie 4, Nutzungssicherheit und Barrierefreiheit, Anlage 4,
+- 7. OIB-Richtlinie 5, Schallschutz, Anlage 5,
+- 8. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Anlage 6,
+- 9. OIB-Richtlinien - Begriffsbestimmungen, Anlage 7,
+- 10. OIB-Richtlinien - Zitierte Normen und sonstige technische Regelwerke, Anlage 8.
+Die angeführten Richtlinien werden hiemit für verbindlich erklärt.
+(2) Abweichend von Punkt 2.3.1 der OIB-Richtlinie 6 ist beim Neubau von Wohngebäuden folgender maximal zulässiger jährlicher Heizwärmebedarf HWB BGF,WG,max,Ref pro m² konditionierter Brutto-Grundfläche in Abhängigkeit der Geometrie (charakteristische Länge lc) und bezogen auf das Referenzklima gemäß OIB-Leitfaden einzuhalten:
+| vom 1. Juli 2008 bis 31. Dezember 2009 | HWB BGF,WG,max,Ref = 30,83 / lc + 30,33 [kWh/(m2.a)] | höchstens jedoch 55 [kWh/(m2.a)] |
+| ab 1. Jänner 2010 | HWB BGF,WG,max,Ref = 36,11 / lc + 21,11 [kWh/(m2.a)] | höchstens jedoch 50 [kWh/(m2.a)] |
+(3) Abweichend von Punkt 2.5.1 der OIB-Richtlinie 6 ist bei umfassender Sanierung von Wohngebäuden folgender maximal zulässiger jährlicher Heizwärmebedarf HWB BGF,WGsan,max,Ref pro m2 konditionierter Brutto-Grundfläche in Abhängigkeit der Geometrie (charakteristische Länge lc) und bezogen auf das Referenzklima gemäß OIB-Leitfaden einzuhalten:
+| vom 1. Juli 2008 bis 31. Dezember 2009 | HWB BGF,WGsan,max,Ref = 63,19 / lc + 29,44 [kWh/(m2.a)] | höchstens jedoch 80 [kWh/(m2.a)] |
+| ab 1. Jänner 2010 | HWB BGF,WGsan,max,Ref = 54,17 / lc + 26,67 [kWh/(m2.a)] | höchstens jedoch 70 [kWh/(m2.a)] |
+(4) Die Behörde kann auf Antrag Abweichungen von den Richtlinien zulassen, wenn die Bauwerberin oder der Bauwerber nachweisen, dass das gleiche Schutzniveau wie bei Anwendung der Richtlinien erreicht wird.
+(5) Außer den Fällen des Abs. 4 kann die Behörde auf Antrag in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen ausnahmsweise Abweichungen von den Richtlinien zulassen, wenn den in § 1 festgelegten Anforderungen trotzdem entsprochen wird.
+
+## § 37
+<!-- {"label":"§ 37","id":"LBG40008719","since":"2008-07-01"} -->
+
+**8. Abschnitt**
+**Sonderbestimmungen**
+**§ 37**
+**Verkehrsmäßige Erschließung**
+Für jeden Bau muss eine seinem Verwendungszweck entsprechende rechtlich gesicherte und technisch mögliche verkehrsmäßige Erschließung gewährleistet sein.
+
+## § 38
+<!-- {"label":"§ 38","id":"LBG40008720","since":"2008-07-01"} -->
+
+**§ 38**
+**Toilettenanlagen für öffentliche Gebäude und Gaststätten**
+Für öffentliche Gebäude sowie Gaststätten udgl. ist eine dem Verwendungszweck entsprechende Anzahl von Toilettenanlagen vorzusehen. Die Toilettenanlagen sind nach Geschlechtern getrennt einzurichten und mit Vorräumen auszustatten. Für je 50 Frauen und je 100 Männer müssen mindestens ein Klosett und für je 50 Männer überdies mindestens ein Pißstand vorhanden sein; für diese Berechnung ist der Fassungsraum zu gleichen Teilen auf Männer und Frauen aufzuschlüsseln. Ein Abweichen davon ist unter Berücksichtigung des Verwendungszwecks des Gebäudes zulässig.
+
+## § 39
+<!-- {"label":"§ 39","id":"LBG40008721","since":"2008-07-01"} -->
+
+**§ 39**
+**Notkamin**
+Unabhängig von der Art der Beheizung muss jede Wohnung wenigstens einen Anschluss an eine Abgasanlage haben. Dies gilt nicht für Passivhäuser deren Heizwärmebedarf kleiner als 15 kWh/m²a ist.
+
+## § 40
+<!-- {"label":"§ 40","id":"LBG40008722","since":"2008-07-01"} -->
+
+**§ 40**
+**Wohnhausanlagen**
+Für Wohnhausanlagen, die aus mindestens vier Wohnungen bestehen und sich auf ein oder mehrere Gebäude erstrecken, gelten folgende Mindestanforderungen:
+- 1. bei Wohnhausanlagen ist pro Wohnung mindestens eine Garage oder ein PKW-Abstellplatz vorzusehen;
+ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter Einrechnung der Garagen) mindestens ein PKW-Abstellplatz für Behinderte vorzusehen;
+- 2. bei Wohnhausanlagen ab neun Wohnungen sind entsprechende Freiflächen für Erholungs- und Spielzwecke vorzusehen.
+
+## § 41
+<!-- {"label":"§ 41","id":"LBG40008723","since":"2008-07-01"} -->
+
+**§ 41**
+**Einfriedungen**
+(1) Einfriedungen im Vorgartenbereich dürfen sowohl gegen die öffentliche Verkehrsfläche als auch nachbarseitig einschließlich Sockel 1,50 m nicht übersteigen und über dem Sockel (höchstens 0,60 m) nicht undurchsichtig ausgeführt werden. Einfriedungen außerhalb des Vorgartenbereichs dürfen nicht höher als zwei Meter sein und auch undurchsichtig ausgeführt werden, wobei lebende Zäune, Hecken udgl. entlang der Grundstücksgrenze nicht höher als drei Meter sein dürfen. Bei der Berechnung der Höhe ist vom Gehsteig bzw. vom höher gelegenen Grundstück an der Grundgrenze auszugehen.
+(2) Bei Einfriedungen dürfen als oberer Abschluss keine spitzen oder verletzungsgefährdenden Materialien verwendet werden.
+(3) Im Interesse der Sicherheit, des Anrainerinnen- oder Anrainerschutzes oder der Straßenansicht sind Ausnahmen von den Bestimmungen der Abs. 1 und 2 zulässig.
+
+## § 42
+<!-- {"label":"§ 42","id":"LBG40008724","since":"2008-07-01"} -->
+
+**9. Abschnitt**
+**Schlussbestimmungen**
+**§ 42**
+**Umsetzungs- und Informationsverfahrenshinweis**
+Die Burgenländische Bauverordnung 2008 Bgld. BauVO 2008, LGBl. Nr. 63/2008 dient der Umsetzung der Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16. 12. 2002 S. 65, und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2008/0088/A).
+
+## § 43
+<!-- {"label":"§ 43","id":"LBG40008725","since":"2008-07-01"} -->
+
+**§ 43**
+**In-Kraft-Treten und Übergangsbestimmungen**
+(1) Diese Verordnung tritt am auf die Kundmachung folgenden Monatsersten, frühestens jedoch mit dem In-Kraft-Treten des Gesetzes LGBl. Nr. 53/2008 (Burgenländische Baugesetz-Novelle 2008) in Kraft.
+(2) Gleichzeitig tritt die Verordnung der Burgenländischen Landesregierung vom 2. Feber 1998, mit der Vorschriften über die Zulässigkeit von Bauvorhaben erlassen werden (Bauverordnung BauVO), LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, außer Kraft.
+(3) Für die am 1. Juli 2008 anhängigen Verfahren sind die Bestimmungen der Bauverordnung BauVO, LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, weiterhin anzuwenden.
