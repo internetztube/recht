@@ -420,14 +420,14 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40007443","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 38","id":"LBG40008815","since":"2008-07-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 38**
 **Schulsprengel**
 (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
 (2) Der Schulsprengel kann für Haupt- und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden. Für die zweisprachigen Volksschulen (§ 32 Abs. 3) sind Pflichtsprengel festzusetzen, wobei für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden kann. Ansonsten sind für die in § 32 Abs. 2 und 4 genannten Volksschulen oder Volksschulklassen Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
 (3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Hauptschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen. Für die Polytechnischen Schulen gemäß § 23 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird. Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt.
-(4) Für Hauptschulen und Hauptschulklassen mit besonderer Berücksichtigung vor allem der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt. Für die Hauptschulen gemäß § 15 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
+(4) Für Hauptschulen und Hauptschulklassen mit besonderer Berücksichtigung vor allem der musischen oder sportlichen Ausbildung sowie für Hauptschulen, an denen ein Modellversuch gemäß § 7a Schulorganisationsgesetz, BGBl. Nr. 242/1962, zuletzt geändert durch das Gesetz BGBl. I Nr. 26/2008, durchgeführt wird, können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt. Für die Hauptschulen gemäß § 15 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
 (5) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. Die Entscheidung darüber, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben, fällt in die Zuständigkeit der Gemeinde (des Gemeindeverbandes).
 (6) Soferne sich ein Schulsprengel über das Landesgebiet hinaus oder in das Landesgebiet hinein erstrecken soll, hat die Landesregierung mit den beteiligten Bundesländern das Einvernehmen herzustellen.
 (7) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch Verordnung der Landesregierung nach Anhörung des Landesschulrates (Kollegium), aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
@@ -550,13 +550,13 @@ Gegen die Vorschreibung (§ 43 Abs. 1) und Abrechnung (§ 43 Abs. 3) der Schuler
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40007446","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 47","id":"LBG40008816","since":"2008-07-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 47**
 **Auflassung**
 (1) Die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuß) zu hören.
 (2) Die Landesregierung kann nach Anhörung des Landesschulrates (Kollegium) die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
-(3) Die Landesregierung hat die Auflassung einer Hauptschule zu verfügen, wenn die Zahl der Schülerinnen oder Schüler am 1. Oktober des jeweiligen Unterrichtsjahres die Zahl 90 unterschreitet. Abs. 1 zweiter Satz ist anzuwenden.
+(3) Die Landesregierung hat die Auflassung einer Hauptschule zu verfügen, wenn die Zahl der Schülerinnen oder Schüler am 1. Oktober des jeweiligen Unterrichtsjahres die Zahl 90 unterschreitet; dies gilt nicht für Hauptschulen, an denen ein Modellversuch gemäß § 7a Schulorganisationsgesetz, BGBl. Nr. 242/1962, zuletzt geändert durch das Gesetz BGBl. I Nr. 26/2008, durchgeführt wird. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40007447","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
