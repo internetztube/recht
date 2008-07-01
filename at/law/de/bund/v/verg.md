@@ -174,50 +174,53 @@ language_status: "official"
 (5) Bei den Sicherheitsdirektionen geführte Evidenzen beziehungsweise Datenanwendungen dürfen solange weitergeführt werden, bis das Zentrale Vereinsregister seinen Betrieb aufnimmt. Die Sicherheitsdirektionen sind ermächtigt, bei In-Kraft-Treten dieses Bundesgesetzes verarbeitete Registerdaten im Sinne des Abs. 1 an die Vereinsbehörden erster Instanz - soweit technisch möglich und sinnvoll - zu übermitteln. Die Vereinsbehörden erster Instanz sind ermächtigt, ihnen übermittelte Daten für Zwecke ihres Lokalen Vereinsregisters zu verwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40029828","since":"2002-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40096500","since":"2008-07-01","amended_by":"BGBl. I Nr. 45/2008"} -->
 
-Erteilung von Auskünften
-§ 17. (1) Das Lokale Vereinsregister ist insofern ein öffentliches Register im Sinne des § 17 Abs. 2 Z 2 DSG 2000, als die Vereinsbehörden erster Instanz auf Verlangen jedermann über die in § 16 Abs. 1 Z 1 bis 7, 10 bis 13 und 16 angeführten Daten eines nach seinem Namen oder seiner ZVR-Zahl (§ 18 Abs. 3) bestimmten Vereins (Einzelabfrage) Auskunft zu erteilen haben, soweit nicht auf Grund einer Auskunftssperre gegenüber Dritten gemäß Abs. 6 vorzugehen ist.
+**Erteilung von Auskünften**
+§ 17. (1) Das Lokale Vereinsregister ist insofern ein öffentliches Register im Sinne des § 17 Abs. 2 Z 2 DSG 2000, als die Vereinsbehörden erster Instanz auf Verlangen jedermann über die in § 16 Abs. 1 Z 1 bis 7, 10 bis 13 und 16 angeführten Daten eines nach
+- 1. seiner ZVR-Zahl (§ 18 Abs. 3) oder
+- 2. seinem Namen oder
+- 3. Namensbestandteilen, allenfalls ergänzt mit dem Vereinssitz, eindeutig bestimmbaren Vereins (Einzelabfrage) Auskunft zu erteilen haben, soweit nicht auf Grund einer Auskunftssperre gegenüber Dritten gemäß Abs. 6 vorzugehen ist.
 (2) Auskunft über die in § 16 Abs. 1 Z 8 und 14 angeführten Daten sowie über historische Daten (§ 16 Abs. 2) eines Vereins ist jedermann, soweit nicht auf Grund einer Auskunftssperre gegenüber Dritten gemäß Abs. 6 vorzugehen ist, nur auf ausdrückliches Verlangen und nur bei Glaubhaftmachung eines berechtigten Interesses, an Private überdies nur bei Nachweis ihrer Identität zu erteilen. Dem Verein selbst ist auf sein Verlangen jedenfalls Auskunft zu erteilen; die Bestimmungen des § 26 DSG 2000 und die Bestimmungen der §§ 17 und 17a AVG über die Akteneinsicht bleiben unberührt.
-(3) Die Auskunft ergeht mündlich oder in Form eines Vereinsregisterauszugs. Scheint der gesuchte Verein im Vereinsregister nicht auf, so hat die Antwort zu lauten: "Es liegen über den gesuchten Verein keine Daten für eine Vereinsregisterauskunft vor".
+(3) Die Auskunft ergeht mündlich oder in Form eines Vereinsregisterauszugs. Scheint der gesuchte Verein im Vereinsregister nicht auf, so hat die Antwort zu lauten: “Es liegen über den gesuchten Verein keine Daten für eine Vereinsregisterauskunft vor”.
 (4) Jeder im Vereinsregister eingetragene Verein kann im Fall einer außergewöhnlichen Gefährdung, insbesondere bei Vorliegen sensibler Daten (§ 15) bei der Vereinsbehörde beantragen, dass Auskünfte über ihn nicht erteilt werden (Auskunftssperre). Dem Antrag ist stattzugeben, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird. Die Auskunftssperre kann für die Dauer von höchstens zwei Jahren verfügt oder verlängert werden.
 (5) Die Auskunftssperre ist zu widerrufen, sobald sich herausstellt, dass
 - 1. sich der Antragsteller durch die Auskunftssperre rechtlichen Verpflichtungen entziehen will oder
 - 2. der Grund für die Verfügung der Auskunftssperre weggefallen ist.
-(6) Soweit eine Auskunftssperre besteht, hat die Antwort zu lauten: "Es liegen über den gesuchten Verein keine Daten für eine Vereinsregisterauskunft vor." Eine Auskunft gemäß Abs. 1 oder 2 ist dennoch zu erteilen, wenn der Auskunftswerber eine rechtliche Verpflichtung des Betroffenen geltend machen kann. In einem solchen Fall hat die Vereinsbehörde vor Erteilung der Auskunft den Betroffenen zu verständigen und ihm Gelegenheit zu einer Äußerung zu geben.
+(6) Soweit eine Auskunftssperre besteht, hat die Antwort zu lauten: “Es liegen über den gesuchten Verein keine Daten für eine Vereinsregisterauskunft vor.” Eine Auskunft gemäß Abs. 1 oder 2 ist dennoch zu erteilen, wenn der Auskunftswerber eine rechtliche Verpflichtung des Betroffenen geltend machen kann. In einem solchen Fall hat die Vereinsbehörde vor Erteilung der Auskunft den Betroffenen zu verständigen und ihm Gelegenheit zu einer Äußerung zu geben.
 (7) Auskünfte aus Statuten sind durch Einsichtgewährung oder nach Maßgabe der technisch-organisatorischen Möglichkeiten und gegen Kostenersatz durch Herstellung von Ablichtungen oder Ausdrucken zu erteilen.
 (8) Wer eine Auskunft einholt darf darauf vertrauen, dass sie richtig ist, es sei denn, er kennt die Unrichtigkeit oder muss sie kennen. Liegt die Ursache einer unrichtigen Auskunft auf Seite des Vereins, so haftet bei Vorliegen der sonstigen Voraussetzungen ausschließlich der Verein für den entstandenen Vertrauensschaden.
-(9) Auskünfte, die sich auf die Registerdaten aller oder mehrerer nach anderen gemeinsamen Kriterien als ihrem Namen bestimmter Vereine beziehen (Sammelabfrage), sind nicht zulässig. Sofern die Behörden das Register automationsunterstützt führen, darf nicht vorgesehen werden, dass die Gesamtmenge der gespeicherten Daten nach anderen gemeinsamen Auswahlkriterien als dem Vereinsnamen geordnet werden kann. Insbesondere darf die Auswählbarkeit der Vereinsdaten aus der Gesamtmenge nach dem Namen einer physischen Person nicht vorgesehen werden.
+(9) Auskünfte, die sich auf die Registerdaten aller oder mehrerer gemeinsamer Kriterien beziehen (Sammelabfrage), sind unzulässig. Sofern die Behörden das Register automationsunterstützt führen, darf nicht vorgesehen werden, dass die Gesamtmenge der gespeicherten Daten nach anderen als den in § 17 Abs. 1 genannten Auswahlkriterien geordnet werden kann. Insbesondere darf die Auswählbarkeit der Vereinsdaten aus der Gesamtmenge nach dem Namen einer physischen Person nicht vorgesehen werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40050270","since":"2006-04-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40096501","since":"2008-07-01","amended_by":"BGBl. I Nr. 45/2008"} -->
 
-Zentrales Vereinsregister
+**Zentrales Vereinsregister**
 § 18. (1) Der Bundesminister für Inneres hat ein automationsunterstütztes Zentrales Vereinsregister (ZVR) als Informationsverbundsystem im Sinne des § 4 Z 13 DSG 2000 zu führen, wobei der Bundesminister für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Datenschutzrechtliche Auftraggeber des ZVR sind die Vereinsbehörden erster Instanz.
 (2) Die Vereinsbehörden erster Instanz haben dem Bundesminister für Inneres für die Zwecke des ZVR ihre Vereinsdaten gemäß § 16 Abs. 1 Z 1 bis 17 im Weg der Datenfernübertragung zu überlassen; Näheres über die Vorgangsweise bei der Überlassung der Daten nach dem ersten Halbsatz und den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Überlassungen vorzunehmen haben, hat der Bundesminister für Inneres durch Verordnung festzulegen.
 (3) Der Bundesminister für Inneres hat zur Sicherung der Unverwechselbarkeit der erfassten Vereine bei Führung des ZVR für die Vereinsbehörden jedem Verein eine fortlaufende Vereinsregisterzahl (ZVR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält. Die ZVR-Zahl ist der zuständigen Vereinsbehörde erster Instanz rückzumelden. Die ZVR-Zahl ist von den Vereinen im Rechtsverkehr nach außen zu führen.
+(4) § 17 Abs. 1 gilt für das ZVR sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40050271","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40096502","since":"2008-07-01","amended_by":"BGBl. I Nr. 45/2008"} -->
 
-Verwendung der Daten des Zentralen Vereinsregisters
-§ 19. (1) Der Bundesminister für Inneres hat die ihm für Zwecke des ZVR überlassenen Vereinsdaten so zu verarbeiten, dass deren Auswählbarkeit aus der gesamten Menge nur nach dem Vereinsnamen und der ZVR-Zahl der Vereine vorgesehen ist; § 17 Abs. 1 gilt für das ZVR sinngemäß.
-(1a) Die Vereinsbehörden dürfen die im Zentralen Vereinsregister verarbeiteten Daten gemeinsam benützen und Auskünfte daraus erteilen. Für die Erteilung von Auskünften gilt § 17 sinngemäß, wobei diese - abweichend von § 9 Abs. 3 - unabhängig vom Sitz eines Vereins von jeder Vereinsbehörde erster Instanz zu erteilen sind.
-(2) Der Bundesminister für Inneres ist ermächtigt, Organen von Gebietskörperschaften auf Verlangen sowie Körperschaften öffentlichen Rechts auf deren Antrag eine Abfrage im Zentralen Vereinsregister in der Weise zu eröffnen, dass sie, soweit dies zur Besorgung einer gesetzlich übertragenen Aufgabe erforderlich ist, die dort verarbeiteten Daten - ausgenommen jene nach § 16 Abs. 1 Z 9 und 15 - bestimmter Vereine im Datenfernverkehr ermitteln können.
-(3) Unbeschadet der Bestimmungen des Abs. 2 ist der Bundesminister für Inneres ermächtigt, jedermann die gebührenfreie Abfrage der im ZVR verarbeiteten Daten gemäß § 16 Abs. 1 Z 1 bis 7, 10 bis 13 und 16 eines nach seinem Namen oder seiner ZVR-Zahl bestimmten Vereins, für den keine Auskunftssperre gemäß § 17 Abs. 4 besteht, im Weg des Datenfernverkehrs zu eröffnen (Online-Einzelabfrage).
-(4) Der Zeitpunkt der Aufnahme des Echtbetriebs des Zentralen Vereinsregisters sowie Näheres über die Vorgangsweise bei dem in Abs. 1 bis 3 vorgesehenen Verwenden von Daten im Hinblick auf die für die jeweilige Datenverwendung notwendigen Datensicherheitsmaßnahmen, sind vom Bundesminister für Inneres durch Verordnung festzulegen, wobei für das Verwenden von Daten gemäß Abs. 1a und 2 insbesondere vorzusehen ist, dass seitens des Empfängers sichergestellt wird, dass
+**Verwendung der Daten des Zentralen Vereinsregisters**
+§19. (1) Die Vereinsbehörden dürfen die im Zentralen Vereinsregister verarbeiteten Daten gemeinsam benützen und Auskünfte daraus erteilen. Für die Erteilung von Auskünften gilt §17 sinngemäß, wobei diese - abweichend von §9 Abs.3 - unabhängig vom Sitz eines Vereins von jeder Vereinsbehörde erster Instanz zu erteilen sind.
+(2) Der Bundesminister für Inneres ist ermächtigt, Organen von Gebietskörperschaften auf Verlangen sowie Körperschaften öffentlichen Rechts auf deren Antrag eine Abfrage im Zentralen Vereinsregister in der Weise zu eröffnen, dass sie, soweit dies zur Besorgung einer gesetzlich übertragenen Aufgabe erforderlich ist, die dort verarbeiteten Daten - ausgenommen jene nach §16 Abs.1 Z9 und 15 - bestimmter Vereine im Datenfernverkehr ermitteln können.
+(3) Insoweit das ZVR ein öffentliches Register ist (§17 Abs.1), ist unbeschadet der Bestimmungen des Abs.2 der Bundesminister für Inneres ermächtigt, jedermann die gebührenfreie Abfrage der im ZVR verarbeiteten Daten von Vereinen, für die keine Auskunftssperre gemäß §17 Abs.4 besteht, im Weg des Datenfernverkehrs zu eröffnen (Online-Einzelabfrage).
+(4) Der Zeitpunkt der Aufnahme des Echtbetriebs des Zentralen Vereinsregisters sowie Näheres über die Vorgangsweise bei dem in Abs.1 bis 3 vorgesehenen Verwenden von Daten im Hinblick auf die für die jeweilige Datenverwendung notwendigen Datensicherheitsmaßnahmen, sind vom Bundesminister für Inneres durch Verordnung festzulegen, wobei für das Verwenden von Daten gemäß Abs.1a und 2 insbesondere vorzusehen ist, dass seitens des Empfängers sichergestellt wird, dass
 - 1. in seinem Bereich ausdrücklich festgelegt wird, wer unter welchen Voraussetzungen eine Abfrage durchführen darf,
 - 2. abfrageberechtigte Mitarbeiter über ihre nach Datenschutzvorschriften bestehenden Pflichten belehrt werden,
 - 3. entsprechende Regelungen über die Abfrageberechtigungen und den Schutz vor Einsicht und Verwendung der Vereinsdaten durch Unbefugte getroffen werden,
 - 4. durch technische oder programmgesteuerte Vorkehrungen Maßnahmen gegen unbefugte Abfragen ergriffen werden,
 - 5. Aufzeichnungen geführt werden, damit tatsächlich durchgeführte Verwendungsvorgänge im Hinblick auf ihre Zulässigkeit im notwendigen Ausmaß nachvollzogen werden können,
 - 6. Maßnahmen zum Schutz vor unberechtigtem Zutritt zu Räumlichkeiten, von denen aus Abfragen durchgeführt werden können, ergriffen werden und
-- 7. eine Dokumentation über die gemäß Z 1 bis 6 getroffenen Maßnahmen geführt wird.
+- 7. eine Dokumentation über die gemäß Z1 bis 6 getroffenen Maßnahmen geführt wird.
 (5) Eine auf Antrag eröffnete Abfrageberechtigung im Zentralen Vereinsregister ist vom Bundesminister für Inneres zu unterbinden, wenn
 - 1. die Voraussetzungen, unter denen die Abfrageberechtigung erteilt wurde, nicht mehr vorliegen,
 - 1a. die damit ermittelten Daten zu anderen Zwecken als zur Erfüllung eines gesetzlichen Auftrages verwendet werden,
 - 2. schutzwürdige Geheimhaltungsinteressen Betroffener von Auskünften verletzt wurden,
-- 3. gegen Datensicherheitsmaßnahmen gemäß Abs. 4 Z 1 bis 7 verstoßen wurde oder
+- 3. gegen Datensicherheitsmaßnahmen gemäß Abs.4 Z1 bis 7 verstoßen wurde oder
 - 4. ausdrücklich auf sie verzichtet wird.
 
 ## § 20
