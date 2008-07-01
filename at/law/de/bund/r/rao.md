@@ -65,7 +65,7 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 (4) Die praktische Verwendung kann frühestens vom erfolgreichen Abschluss eines Studiums des österreichischen Rechts (§3) an gerechnet werden. Eine mehrfache Berücksichtigung von Zeiten nach Abs.1 bis 3 ist ausgeschlossen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40094708","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40097898","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 § 3. (1) Das zur Ausübung der Rechtsanwaltschaft erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§ 54 ff Universitätsgesetz 2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§ 51 Abs. 2 Z 26 Universitätsgesetz 2002) zu betragen.
 (2) Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse über folgende Wissensgebiete zu erwerben:
@@ -76,7 +76,7 @@ Erfordernisse zur Ausübung der Rechtsanwaltschaft.
 - 5. Europarecht; allgemeines Völkerrecht,
 - 6. erforderlichenfalls sonstige rechtswissenschaftliche Wissensgebiete und
 - 7. Grundlagen des Rechts; wirtschaftswissenschaftliche Wissensgebiete; sonstige Wissensgebiete mit Bezug zum Recht.
-Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Rechtsanwalts erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest 150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 4 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
+Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Rechtsanwalts erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest 150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 3 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
 (3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
 (4) Ein von einem Staatsangehörigen der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
 
@@ -122,15 +122,15 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (4) Sowohl die Kanzlei als auch die Niederlassungen sind Abgabestellen im Sinn des § 13 Abs. 4 ZustG.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40094718","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40097899","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
-II. Abschnitt.
-Rechte und Pflichten der Rechtsanwälte.
+**II. Abschnitt.**
+**Rechte und Pflichten der Rechtsanwälte.**
 § 8. (1) Das Vertretungsrecht eines Rechtsanwalts erstreckt sich auf alle Gerichte und Behörden der Republik Österreich und umfaßt die Befugnis zur berufsmäßigen Parteienvertretung in allen gerichtlichen und außergerichtlichen, in allen öffentlichen und privaten Angelegenheiten. Vor allen Gerichten und Behörden ersetzt die Berufung auf die Bevollmächtigung deren urkundlichen Nachweis.
 (2) Die Befugnis zur umfassenden berufsmäßigen Parteienvertretung im Sinn des Abs. 1 ist den Rechtsanwälten vorbehalten. Die Berufsbefugnisse, die sich aus den österreichischen Berufsordnungen für Notare, Patentanwälte, Wirtschaftstreuhänder und Ziviltechniker ergeben, werden hiedurch nicht berührt.
 (3) Jedenfalls unberührt bleiben auch die in sonstigen gesetzlichen Bestimmungen des österreichischen Rechts eingeräumten Befugnisse von Personen oder Vereinigungen zur sachlich begrenzten Parteienvertretung, der Wirkungsbereich von gesetzlichen Interessenvertretungen und von freiwilligen kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber oder der Arbeitnehmer, die Auskunftserteilung oder Beistandsleistung durch Personen oder Vereinigungen, soweit sie nicht unmittelbar oder mittelbar dem Ziel wirtschaftlicher Vorteile dieser Personen oder Vereinigungen dienen, sowie in sonstigen gesetzlichen Bestimmungen des österreichischen Rechts eingeräumte Befugnisse, die in den Berechtigungsumfang von reglementierten oder konzessionierten Gewerben fallen.
 (4) Die Berufsbezeichnung „Rechtsanwalt“ dürfen nur die in den Listen der Rechtsanwaltskammern eingetragenen Personen führen. Andere Personen, die auf Grund der Vorschriften des EIRAG die Berufsbezeichnung Rechtsanwalt zu führen berechtigt sind, dürfen diese Berufsbezeichnung nur mit dem Hinweis auf den Ort ihres Kanzleisitzes im Ausland führen. Die Bezeichnung „Rechtsanwalt“ darf nur der Firma einer berufsbefugten Rechtsanwalts-Gesellschaft (§ 21c) beigefügt und nur bei einer solchen als Geschäftszweig (§ 3 Z 5 FBG) angegeben und in das Firmenbuch eingetragen werden. Gleiches gilt auch für alle auf die Ausübung der Rechtsanwaltschaft hindeutenden Begriffe und Wendungen.
-(5) Wird ein Rechtsanwalt als Mediator tätig, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
+(5) Wird ein Rechtsanwalt als Mediator tätig oder führt er eine öffentliche Versteigerung nach § 87c NO durch, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40094719","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
