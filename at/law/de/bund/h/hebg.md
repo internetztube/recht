@@ -217,53 +217,13 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (7) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs.4 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Wohnsitz der Antragstellerin/des Antragstellers oder der/des Zustellungsbevollmächtigten gelegen ist, offen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40066128","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40097179","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-Qualifikationsnachweise - außerhalb des EWR
-§ 13. (1) Eine Urkunde über eine Ausbildung in einem ausländischen Staat, der nicht Vertragspartei des EWR-Abkommens ist, gilt als Qualifikationsnachweis, wenn
-- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 14 (Nostrifikation) festgestellt oder die Urkunde nach dem Hebammengesetz 1963 oder nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925, gültig erklärt wurde und
+**Qualifikationsnachweise - außerhalb des EWR**
+§ 13. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme, die nicht unter § 12 fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 11 Abs. 2 erworbener akademischer Grad gemäß § 5 Abs. 4 FHStG nostrifiziert wurde.
+(2) Weiters gilt als Qualifikationsnachweis eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme, wenn
+- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 14 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 57/2008 festgestellt oder die Urkunde nach dem Hebammengesetz 1963 oder nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925, gültig erklärt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
-(2) Abweichend von Abs. 1 gilt § 12 für
-- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem Vertragsstaat des EWR-Abkommens ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Hebammenausbildung ausgestellt wurde, und
-- 2. Staatsangehörige einer Vertragspartei des EWR-Abkommens, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Hebammenausbildung ausgestellt wurde.
-(3) Abs. 1 ist auch auf eine Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme anzuwenden, die
-- 1. von einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erworben wurde und
-- 2. nicht als Qualifikationsnachweis gemäß § 12 gilt.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12137629","since":"1995-01-01"} -->
-
-Nostrifikation
-§ 14. (1) Personen, die einen Hauptwohnsitz in Österreich haben oder die sich nachweislich um eine Anstellung in Österreich bewerben, für die die Nostrifikation eine der Voraussetzungen ist, und an einer staatlich anerkannten ausländischen Ausbildungseinrichtung eine Hebammenausbildung absolviert haben, sind berechtigt, die Anerkennung dieser außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Hebammenausbildung, ausgenommen Sonderausbildungen, beim Bundesminister für Gesundheit, Sport und Konsumentenschutz zu beantragen.
-(2) Die Antragstellerin/der Antragsteller hat folgende Nachweise vorzulegen:
-- 1. den Reisepaß,
-- 2. den Nachweis des Hauptwohnsitzes in Österreich oder den Nachweis über eine Bewerbung für eine Anstellung in Österreich,
-- 3. den Nachweis über eine vergleichbare Qualität der im Ausland absolvierten Ausbildung,
-- 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, abgelegten Prüfungen, einschließlich der Prüfungsarbeiten und einer allfälligen Diplomarbeit und
-- 5. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt.
-(3) Die in Abs. 2 Z 1 bis 5 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch eine/einen gerichtlich beeidigte/beeidigten Übersetzerin/Übersetzer vorzulegen.
-(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat zu prüfen, ob die von der Antragstellerin/vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte als der österreichischen Ausbildung gleichwertig anzusehen ist. Hierüber kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
-(5) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 4 hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
-(6) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, kann die Nostrifikation an die Bedingung geknüpft werden, daß die zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer Hebammenakademie ergänzt wird und/oder hierüber kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt und/oder Nachweise über erfolgreich abgelegte Praktika erbracht werden.
-(7) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 absehen, wenn innerhalb angemessener Frist glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen. Für die Überprüfung der Gleichwertigkeit der absolvierten Ausbildung ist in diesem Fall jedenfalls ein Sachverständigengutachten einzuholen.
-(8) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40031685","since":"2002-06-01"} -->
-
-§ 14a. (1) Bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die
-- 1. außerhalb des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft eine Urkunde über eine Ausbildung zur Hebamme erworben haben und
-- 2. in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft zur Ausübung des Hebammenberufes berechtigt sind,
-sind im Rahmen der Nostrifikation gemäß § 14 die im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und Ausbildung als Hebamme zu berücksichtigen.
-(2) Über eine Nostrifikation gemäß Abs. 1 entscheidet der Bundesminister für soziale Sicherheit und Generationen innerhalb von drei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12137388","since":"1994-04-29"} -->
-
-Ergänzungsausbildung und -prüfung
-§ 15. (1) Über die Zulassung zur ergänzenden Ausbildung gemäß § 14 Abs. 6 entscheidet die gemäß § 30 Abs. 1 gebildete Aufnahmekommission.
-(2) Hinsichtlich des Ausschlusses von der Ausbildung, der Durchführung der Prüfungen, der Zusammensetzung der Prüfungskommission, der Wertung der Prüfungsergebnisse und der Voraussetzungen, unter denen Prüfungen wiederholt werden können, gelten die Regelungen über die Ausbildung an einer Hebammenakademie.
-(3) Die erfolgreiche Absolvierung der theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des Hebammenberufes entsteht erst mit Eintragung.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12137630","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
@@ -802,9 +762,11 @@ enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 (2) Die Gremialbeiträge sind bis zur Festlegung der Beitragsordnung durch die Hauptversammlung (§ 46) in der Höhe einzuheben, die in den Satzungen der Landeshebammengremien auf Grund des Hebammengesetzes 1963 vor Inkrafttreten dieses Gesetzes festgelegt worden sind.
 
 ## § 61a
-<!-- {"label":"§ 61a","id":"NOR40029557","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 61a","id":"NOR40097195","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
-§ 61a. Die zum 1. Jänner 2003 anhängigen Verfahren gemäß § 12 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+§ 61a. (1) Die zum 1. Jänner 2003 anhängigen Verfahren gemäß § 12 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+(2) Die zum Ablauf des 30. Juni 2008 anhängigen Verfahren gemäß §§ 14 und 14a sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+(3) Ergänzungsausbildungen, die gemäß § 14 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
 ## § 61b
 <!-- {"label":"§ 61b","id":"NOR40097197","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
