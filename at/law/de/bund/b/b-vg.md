@@ -91,7 +91,7 @@ Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihr
 (4) Wer die Erfüllung der Wehrpflicht aus Gewissensgründen verweigert und hievon befreit wird, hat die Pflicht, einen Ersatzdienst (Zivildienst) zu leisten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40094595","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 10","id":"NOR40094596","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -942,10 +942,10 @@ Artikel 78c. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidir
 (2) Die Errichtung von Bundespolizeidirektionen und die Festsetzung ihres örtlichen Wirkungsbereiches erfolgen durch Verordnung der Bundesregierung.
 
 ## Art. 78d
-<!-- {"label":"Art. 78d","id":"NOR40045874","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 78d","id":"NOR40094611","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 78d. (1) Wachkörper sind bewaffnete oder uniformierte oder sonst nach militärischem Muster eingerichtete Formationen, denen Aufgaben polizeilichen Charakters übertragen sind. Zu den Wachkörpern sind insbesondere nicht zu zählen: Das zum Schutz einzelner Zweige der Landeskultur, wie der Land- und Forstwirtschaft (Feld-, Flur- und Forstschutz), des Bergbaues, der Jagd, der Fischerei oder anderer Wasserberechtigungen aufgestellte Wachpersonal, die Organe der Marktaufsicht, der Feuerwehr.
-(2) Im örtlichen Wirkungsbereich einer Bundespolizeidirektion, der eine Bundessicherheitswache beigegeben ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht aufgestellt oder unterhalten werden.
+(2) Im örtlichen Wirkungsbereich einer Bundespolizeidirektion darf von einer anderen Gebietskörperschaft ein Wachkörper nicht errichtet werden.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40045797","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1161,11 +1161,11 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR40068037","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"Art. 102","id":"NOR40094616","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeidirektionen, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Art. 20 Abs. 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Abs. 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
-(2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
-Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus ihm, Bundesfinanzen, Monopolwesen, Geld-, Kredit-, Börse-, Bank- und Vertragsversicherungswesen, Maß-, Gewichts-, Normen- und Punzierungswesen, Justizwesen, Passwesen, Meldewesen, Waffen-, Munitions- und Sprengmittelwesen sowie Schießwesen, Patentwesen, Schutz von Mustern, Marken und anderen Warenbezeichnungen, Verkehrswesen, Strom- und Schifffahrtspolizei, Post- und Fernmeldewesen, Bergwesen, Regulierung und Instandhaltung der Donau, Wildbachverbauung, Bau und Instandhaltung von Wasserstraßen, Vermessungswesen, Arbeitsrecht, Sozialversicherungswesen, Denkmalschutz, Organisation und Führung der Bundespolizei und der Bundesgendarmerie, Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit einschließlich der ersten allgemeinen Hilfeleistung, jedoch mit Ausnahme der örtlichen Sicherheitspolizei, Pressewesen, Vereins- und Versammlungsangelegenheiten und Fremdenpolizei; geschäftlicher Verkehr mit Saat- und Pflanzgut, Futter-, Dünge- und Pflanzenschutzmitteln sowie mit Pflanzenschutzgeräten, einschließlich der Zulassung und bei Saat- und Pflanzgut auch der Anerkennung; militärische Angelegenheiten, Angelegenheiten des Zivildienstes, Fürsorge für Kriegsteilnehmer und deren Hinterbliebene, Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat; Schulwesen sowie Erziehungswesen in den Angelegenheiten der Schüler- und Studentenheime, ausgenommen das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime; öffentliches Auftragswesen.
+(2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden besorgt werden:
+Grenzvermarkung; Waren- und Viehverkehr mit dem Ausland; Zollwesen; Regelung und Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus ihm; Passwesen; Aufenthaltsverbot, Ausweisung und Abschiebung; Asyl; Auslieferung; Bundesfinanzen; Monopolwesen; Geld-, Kredit-, Börse- und Bankwesen; Maß- und Gewichts-, Normen- und Punzierungswesen; Justizwesen; Pressewesen; Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit einschließlich der ersten allgemeinen Hilfeleistung, jedoch mit Ausnahme der örtlichen Sicherheitspolizei; Vereins- und Versammlungsrecht; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Verkehrswesen; Strom- und Schifffahrtspolizei; Post- und Fernmeldewesen; Bergwesen; Regulierung und Instandhaltung der Donau; Wildbachverbauung; Bau und Instandhaltung von Wasserstraßen; Vermessungswesen; Arbeitsrecht; Sozial- und Vertragsversicherungswesen; geschäftlicher Verkehr mit Saat- und Pflanzgut, Futter-, Dünge- und Pflanzenschutzmitteln sowie mit Pflanzenschutzgeräten, einschließlich der Zulassung und bei Saat- und Pflanzgut auch der Anerkennung; Denkmalschutz; Organisation und Führung der Bundespolizei; militärische Angelegenheiten; Angelegenheiten des Zivildienstes; Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat; Schulwesen sowie Erziehungswesen in den Angelegenheiten der Schüler- und Studentenheime, ausgenommen das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime; öffentliches Auftragswesen.
 (3) Dem Bund bleibt es vorbehalten, auch in den im Abs. 2 aufgezählten Angelegenheiten den Landeshauptmann mit der Vollziehung des Bundes zu beauftragen.
 (4) Die Errichtung von eigenen Bundesbehörden für andere als die im Abs. 2 bezeichneten Angelegenheiten kann nur mit Zustimmung der beteiligten Länder erfolgen.
 (5) Wenn in einem Land in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt dazu nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
@@ -1455,7 +1455,7 @@ Artikel127c. Schaffen die Länder für ihren Bereich dem Rechnungshof gleicharti
 Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR40094637","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 129","id":"NOR40094638","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Siebentes Hauptstück
 Garantien der Verfassung und Verwaltung
@@ -1484,18 +1484,32 @@ Artikel 129b. (1) Die unabhängigen Verwaltungssenate in den Ländern bestehen a
 (6) Die Organisation der unabhängigen Verwaltungssenate in den Ländern sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
 ## Art. 129c
-<!-- {"label":"Art. 129c","id":"NOR40068040","since":"2006-01-01","amended_by":"BGBl. I Nr. 100/2005"} -->
+<!-- {"label":"Art. 129c","id":"NOR40094639","since":"2008-07-01"} -->
 
-B. Unabhängiger Bundesasylsenat
-Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungssenat (unabhängiger Bundesasylsenat) eingerichtet werden. Dieser erkennt nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
-- 1. über Beschwerden in Asylsachen und
-- 2. über Beschwerden wegen Verletzung der Entscheidungspflicht in Angelegenheiten der Z 1.
-(2) Der unabhängige Bundesasylsenat besteht aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Die Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung ist eine solche auf unbestimmte Dauer.
-(3) Die Mitglieder des unabhängigen Bundesasylsenates sind bei Besorgung der ihnen zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind vom unabhängigen Bundesasylsenat als Kollegium auf die Mitglieder jährlich im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
-(4) Durch Gesetz wird eine Altersgrenze bestimmt, nach deren Erreichung die Mitglieder des unabhängigen Bundesasylsenates in den Ruhestand treten. Im Übrigen dürfen sie nur in den gesetzlich bestimmten Fällen und nur auf Grund eines Beschlusses des unabhängigen Bundesasylsenates ihres Amtes enthoben werden.
-(5) Die Mitglieder des unabhängigen Bundesasylsenates müssen rechtskundig sein. Sie dürfen während der Ausübung ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
-(6) Art. 89 gilt sinngemäß auch für den unabhängigen Bundesasylsenat.
-(7) Die näheren Bestimmungen werden durch Bundesgesetz getroffen. Darin wird insbesondere geregelt, in welchen Angelegenheiten der unabhängige Bundesasylsenat durch mehrere und in welchen Angelegenheiten er durch einzelne Mitglieder entscheidet.
+**B. Asylgerichtshof**
+Artikel 129c. Der Asylgerichtshof erkennt nach Erschöpfung des Instanzenzuges
+- 1. über Bescheide der Verwaltungsbehörden in Asylsachen,
+- 2. über Beschwerden wegen Verletzung der Entscheidungspflicht in Asylsachen.
+
+## Art. 129d
+<!-- {"label":"Art. 129d","id":"NOR40094640","since":"2008-07-01"} -->
+
+Artikel 129d. (1) Der Sitz des Asylgerichtshofes ist die Bundeshauptstadt Wien; die Errichtung von Außenstellen ist zulässig.
+(2) Der Asylgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern. Die Mitglieder des Asylgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung.
+(3) Alle Mitglieder des Asylgerichtshofes müssen das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen haben und zumindest über eine fünfjährige juristische Berufserfahrung verfügen.
+(4) Die Mitglieder des Asylgerichtshofes sind Richter. Art. 87 Abs. 1 und 2 und Art. 88 Abs. 1 und 2 sind sinngemäß anzuwenden.
+
+## Art. 129e
+<!-- {"label":"Art. 129e","id":"NOR40094641","since":"2008-07-01"} -->
+
+Artikel 129e. (1) Der Asylgerichtshof erkennt durch Einzelrichter oder in Senaten, die von der Vollversammlung oder einem aus ihrer Mitte zu wählenden Ausschuss, in dem der Präsident den Vorsitz führt, aus den Mitgliedern des Asylgerichtshofes zu bilden sind. Rechtsfragen, denen grundsätzliche Bedeutung zukommt, weil von der bisherigen Rechtsprechung des Verwaltungsgerichtshofes abgewichen werden würde, eine Rechtsprechung des Verwaltungsgerichtshofes fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, sowie Rechtsfragen, die sich in einer erheblichen Anzahl von Verfahren stellen, sind auf Antrag des Einzelrichters oder Senates in einem verstärkten Senat zu entscheiden (Grundsatzentscheidung). Auf Antrag des Bundesministers für Inneres ist eine Grundsatzentscheidung zu treffen.
+(2) Die Geschäfte sind durch die Vollversammlung oder deren Ausschuss auf die Einzelrichter und die Senate für die durch Bundesgesetz bestimmte Zeit im Voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Mitglied zufallende Sache darf ihm nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn es wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
+(3) Art. 89 gilt sinngemäß auch für den Asylgerichtshof.
+
+## Art. 129f
+<!-- {"label":"Art. 129f","id":"NOR40094642","since":"2008-07-01"} -->
+
+Artikel 129f. Die näheren Bestimmungen über die Organisation und das Verfahren des Asylgerichtshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 130
 <!-- {"label":"Art. 130","id":"NOR40045842","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1522,6 +1536,12 @@ Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 
 Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht durch Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war. In Verwaltungsstrafsachen ist eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht zulässig; dies gilt nicht für Privatanklage- und für Finanzstrafsachen.
 
+## Art. 132a
+<!-- {"label":"Art. 132a","id":"NOR40094643","since":"2008-07-01"} -->
+
+Artikel 132a. (1) Der Verwaltungsgerichtshof erkennt über Grundsatzentscheidungen des Asylgerichtshofes gemäß Art. 129e Abs. 1 zweiter Satz.
+(2) Grundsatzentscheidungen des Asylgerichtshofes sind dem Verwaltungsgerichtshof von Amts wegen vorzulegen. Der Verwaltungsgerichtshof hat immer in der Sache selbst zu entscheiden. Ergeht die Entscheidung des Verwaltungsgerichtshofes nicht innerhalb von sechs Monaten nach Vorlage der Grundsatzentscheidung, so gilt die Grundsatzentscheidung als bestätigt; durch Bundesgesetz kann für besondere Fälle eine Hemmung oder Unterbrechung dieser Frist vorgesehen werden. Grundsatzentscheidungen sind für alle Fälle verbindlich, in denen die mit ihnen beantwortete Rechtsfrage zu lösen ist.
+
 ## Art. 133
 <!-- {"label":"Art. 133","id":"NOR40046334","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
@@ -1542,11 +1562,11 @@ Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, eine
 (6) Die Mitglieder des Verwaltungsgerichtshofes sind Richter. Art. 87 Abs. 1 und 2 und Art. 88 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## Art. 135
-<!-- {"label":"Art. 135","id":"NOR40045845","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 135","id":"NOR40094644","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollversammlung aus den Mitgliedern des Gerichtshofes zu bilden sind.
-(2) Die Geschäfte sind durch die Vollversammlung auf die Senate für die durch Bundesgesetz bestimmte Zeit im voraus zu verteilen.
-(3) Eine nach dieser Einteilung einem Mitglied zufallende Sache darf diesem nur im Falle seiner Behinderung abgenommen werden.
+(2) Die Geschäfte sind durch die Vollversammlung auf die Senate für die durch Bundesgesetz bestimmte Zeit im Voraus zu verteilen.
+(3) Eine nach dieser Geschäftsverteilung einem Mitglied zufallende Sache darf ihm nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn es wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 (4) Art. 89 gilt sinngemäß auch für den Verwaltungsgerichtshof.
 
 ## Art. 136
@@ -1561,12 +1581,12 @@ Artikel 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verf
 Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche gegen den Bund, die Länder, die Gemeinden und die Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
 
 ## Art. 138
-<!-- {"label":"Art. 138","id":"NOR12007983","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 138","id":"NOR40094645","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Artikel 138. (1) Der Verfassungsgerichtshof erkennt ferner über Kompetenzkonflikte
-- a) zwischen Gerichten und Verwaltungsbehörden;
-- b) zwischen dem Verwaltungsgerichtshof und allen anderen Gerichten, insbesondere auch zwischen dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof selbst, sowie zwischen den ordentlichen Gerichten und anderen Gerichten;
-- c) zwischen den Ländern untereinander sowie zwischen einem Land und dem Bund.
+Artikel 138. (1) Der Verfassungsgerichtshof erkennt über Kompetenzkonflikte
+- 1. zwischen Gerichten und Verwaltungsbehörden;
+- 2. zwischen ordentlichen Gerichten und dem Asylgerichtshof oder dem Verwaltungsgerichtshof, zwischen dem Asylgerichtshof und dem Verwaltungsgerichtshof sowie zwischen dem Verfassungsgerichtshof selbst und allen anderen Gerichten;
+- 3. zwischen dem Bund und einem Land oder zwischen den Ländern untereinander.
 (2) Der Verfassungsgerichtshof stellt weiters auf Antrag der Bundesregierung oder einer Landesregierung fest, ob ein Akt der Gesetzgebung oder Vollziehung in die Zuständigkeit des Bundes oder der Länder fällt.
 
 ## Art. 138a
@@ -1595,9 +1615,9 @@ wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nic
 Artikel 139a. Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) auf Antrag eines Gerichtes, eines unabhängigen Verwaltungssenates oder des Bundesvergabeamtes, sofern aber der Verfassungsgerichtshof eine solche Kundmachung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit solcher Kundmachungen eines Landes auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit solcher Kundmachungen des Bundes auch auf Antrag einer Landesregierung. Er erkennt ferner über Gesetzwidrigkeit solcher Kundmachungen auch auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Kundmachung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist. Art. 139 Abs. 2 bis 6 ist sinngemäß anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR40045849","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 140","id":"NOR40094646","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes, eines zur Entscheidung in zweiter Instanz berufenen Gerichtes, eines unabhängigen Verwaltungssenates oder des Bundesvergabeamtes, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, dass ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Obersten Gerichtshofes oder eines zur Entscheidung in zweiter Instanz zuständigen Gerichtes, eines unabhängigen Verwaltungssenates, des Asylgerichtshofes, des Verwaltungsgerichtshofes oder des Bundesvergabeamtes, sofern er aber ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, dass ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
 (3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, dass das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlass für die Einleitung eines amtswegigen Gesetzesprüfungsverfahrens gegeben hat.
 (4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht, von einem unabhängigen Verwaltungssenat, vom Bundesvergabeamt oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
@@ -1654,6 +1674,12 @@ Artikel 143. Die Anklage gegen die in Art. 142 Genannten kann auch wegen strafge
 Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden.
 (2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluss ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
 (3) Findet der Verfassungsgerichtshof, dass durch den angefochtenen Bescheid der Verwaltungsbehörde ein Recht im Sinne des Abs. 1 nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten. Dies gilt sinngemäß bei Beschlüssen nach Abs. 2.
+
+## Art. 144a
+<!-- {"label":"Art. 144a","id":"NOR40094647","since":"2008-07-01"} -->
+
+Artikel 144a. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Entscheidungen des Asylgerichtshofes, soweit der Beschwerdeführer durch die Entscheidung in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet.
+(2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluss ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist.
 
 ## Art. 145
 <!-- {"label":"Art. 145","id":"NOR12002824","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
