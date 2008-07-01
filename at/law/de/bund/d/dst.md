@@ -454,9 +454,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 61. Die Rechtsanwaltskammer Wien wählt zwölf, die Rechtsanwaltskammern für Steiermark und Oberösterreich wählen je vier, die übrigen Rechtsanwaltskammern je zwei Anwaltsrichter der Obersten Berufungs- und Disziplinarkommission. Die Kammern können auch Anwaltsrichter wählen, die einer anderen Kammer angehören.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40094899","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 62","id":"NOR40097944","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
-§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von fünf Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen und jeweils zusätzlich auch die Mehrheit der Stimmen der Mitglieder aus dem Kreis der Richter erhält.
+§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von fünf Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen erhält, wobei für die Wahl zum Präsidenten zusätzlich die Mehrheit der Stimmen der Mitglieder aus dem Kreis der Richter und für die Wahl zum Vizepräsidenten zusätzlich die Mehrheit der Stimmen aus dem Kreis der Rechtsanwälte erforderlich ist.
 (2) Bei der Wahl ist die Vertretung durch ein anderes, schriftlich hiezu bevollmächtigtes Mitglied zulässig.
 (3) Der Präsident hat das Ergebnis der Wahl dem Bundesminister für Justiz und dem Österreichischen Rechtsanwaltskammertag mitzuteilen.
 (4) Bei Verhinderung des Präsidenten übt dessen Amt der Vizepräsident aus, bei dessen Verhinderung das Mitglied der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.
