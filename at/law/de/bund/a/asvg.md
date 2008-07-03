@@ -9595,6 +9595,15 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007, mit dem Ablauf d
 - 1. jene Pensionen, die 55 % der Höchstbeitragsgrundlage nach § 45 nicht überschreiten, mit dem Anpassungsfaktor zu vervielfachen sind und
 - 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55 % der Höchstbeitragsgrundlage nach § 45 mit dem Anpassungsfaktor entspricht.
 
+## § 635
+<!-- {"label":"§ 635","id":"NOR40099841","since":"2008-07-03","amended_by":"BGBl. I Nr. 91/2008"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 91/2008**
+§ 635. (1) Die §§ 67a bis 67d samt Überschriften, 112a samt Überschrift, 545 Abs. 8 und 625 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2008 treten zu dem Zeitpunkt in Kraft, in dem der Bundesminister für Soziales und Konsumentenschutz durch Verordnung feststellt, dass die zur Verfügung stehenden technischen Mittel für die Vollziehung der Bestimmungen über die AuftraggeberInnenhaftung für die von den Krankenversicherungsträgern einzuhebenden Beiträge und Umlagen geeignet sind. Bis zur Erlassung dieser Verordnung hat der Hauptverband dem Bundesminister für Soziales und Konsumentenschutz ab 1. Jänner 2009 monatlich einen Bericht über die technische Umsetzung der Bestimmungen über diese AuftraggeberInnenhaftung zu erstatten. (Anm. 1)
+(2) Anträge auf Aufnahme in die HFU-Liste nach § 67b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2008 können bereits ab 1. November 2008 gestellt werden.
+(_______
+Anm.: vgl. BGBl. II Nr. 216/2009)
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
