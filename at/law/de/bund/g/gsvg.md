@@ -4703,6 +4703,16 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 1. jene Pensionen, die 55% der Höchstbeitragsgrundlage nach § 45 ASVG nicht überschreiten, mit dem Anpassungsfaktor zu vervielfachen sind und
 - 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Anpassungsfaktor entspricht.
 
+## § 320
+<!-- {"label":"§ 320","id":"NOR40099737","since":"2008-07-03","amended_by":"BGBl. I Nr. 92/2008"} -->
+
+**Pensionsanpassung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
+§ 320. (1) Die Pensionsanpassung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
+- 1. § 50 Abs. 1 ist so anzuwenden, dass an die Stelle des 1. Jänner eines jeden Jahres und an die Stelle des 1. Jänner dieses Jahres jeweils der 1. November 2008 tritt;
+- 2. § 50 Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
+(2) Pensionen, die nach § 50 Abs. 1 letzter Satz erstmalig mit Wirksamkeit ab 1. Jänner 2009 anzupassen wären, sind bereits mit Wirksamkeit ab 1. November 2008 anzupassen.
+(3) Die Richtsätze nach § 150 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 150 Abs. 2 in Verbindung mit § 51 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
