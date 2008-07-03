@@ -247,14 +247,15 @@ Festsetzung von Zuschlägen
 § 25. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates, durch Verordnung zu den im Tarif als Entlohnung des Rechtsanwaltes angeführten festen Beträgen und zu dem im § 23a angeführten Betrag einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um den Rechtsanwälten eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Entlohnung zu sichern. Die sich hienach ergebende Entlohnung ist in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40016666","since":"1969-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40099566","since":"2008-07-03","amended_by":"BGBl. I Nr. 90/2008"} -->
 
-Schluß- und Übergangsbestimmungen
+**Schluß- und Übergangsbestimmungen**
 § 26. (1) Dieses Bundesgesetz tritt mit dem 1. Juli 1969 in Kraft.
 (2) Es ist auf Leistungen der Rechtsanwälte anzuwenden, die nach dem 30. Juni 1969 bewirkt werden, es sei denn, daß die Höhe der Entlohnung mit der Partei vereinbart worden ist.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes werden aufgehoben:
 - 1. das Bundesgesetz vom 4. Juni 1923, BGBl. Nr. 305, über den Rechtsanwaltstarif,
 - 2. die Verordnung des Bundesministeriums für Justiz vom 14. Jänner 1954, BGBl. Nr. 33, über den Rechtsanwaltstarif, in der Fassung der Verordnung vom 23. August 1961, BGBl. Nr. 218, der Kundmachung vom 30. August 1963, BGBl. Nr. 232, und der Verordnung vom 20. Juli 1964, BGBl. Nr. 177.
+(4) Die §§ 23a und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2008 treten mit 1. Oktober 2008 in Kraft. Sie sind auf Schriftsätze anzuwenden, die nach dem 30. September 2008 bei Gericht eingebracht werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40016667","since":"1969-07-01"} -->
