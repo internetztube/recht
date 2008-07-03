@@ -628,13 +628,14 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 62. Der Klageverband zur Durchsetzung der Rechte von Diskriminierungsopfern kann, wenn es ein/e Betroffene/r verlangt, einem Rechtsstreit zur Durchsetzung von Ansprüchen nach diesem Bundesgesetz als Nebenintervenient (§§ 17 bis 19 ZPO) beitreten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40066963","since":"2005-08-11","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 63","id":"NOR40100162","since":"2008-07-03","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **In-Kraft-Treten**
 § 63. (1) Dieses Bundesgesetz tritt mit 1. Juli 2004 in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im III. Teil,
 2. Abschnitt und im IV. Teil geregelten Grundsätzen sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 (3) §§ 12 Abs. 12, 22, 26 Abs. 12, 35 Abs. 3, 41, 44 Abs. 1 und 2, 48, 49 Abs. 3, 51 Abs. 9 sowie 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Juli 2004 in Kraft, §§ 15 Abs. 4, 29 Abs. 4 sowie 35 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft. Die Ausführungsgesetze zu §§ 41, 44 Abs. 1 und 2, 48, 49 Abs. 3, 51 Abs. 9 und 58 sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
+(4) §§ 6 Abs. 2, 7 Abs. 2, 8, 12 Abs. 1 Z 1, 7, 8, 11 und 13, 13 letzter Satz, 15 Abs. 1 und 1a, 17 Abs. 2, 21 Abs. 2, 22, 26 Abs. 1 Z 1, 7, 8, 11 und 13, 27, 29 Abs. 1 und 1a, 31 Abs. 2, 35 Abs. 2, 5 und 6, 36, der IIIa. Teil sowie §§ 46 Abs. 2, 47 Abs. 2, 51 Abs. 1 Z 1, 7, 8 und 10 sowie § 52 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2008 treten mit 1. August 2008 in Kraft. Die Ausführungsgesetze zu §§ 46 Abs. 2, 47 Abs. 2, 51 Abs. 1 Z 1, 7, 8 und 10 sowie § 52 letzter Satz sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40052944","since":"2004-07-01"} -->
