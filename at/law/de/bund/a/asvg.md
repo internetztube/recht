@@ -9604,6 +9604,18 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007, mit dem Ablauf d
 (_______
 Anm.: vgl. BGBl. II Nr. 216/2009)
 
+## § 636
+<!-- {"label":"§ 636","id":"NOR40099739","since":"2008-07-03","amended_by":"BGBl. I Nr. 92/2008"} -->
+
+**Pensionsanpassung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
+§ 636. (1) Die Pensionsanpassung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
+- 1. § 108 Abs. 5 ist so anzuwenden, dass an die Stelle des 30. November eines jeden Jahres der 31. Oktober 2008 tritt;
+- 2. § 108e Abs. 9 Z 1 ist so anzuwenden, dass an die Stelle des 31. Oktober eines jeden Jahres der 30. September 2008 tritt;
+- 3. § 108h Abs. 1 ist so anzuwenden, dass an die Stelle des 1. Jänner eines jeden Jahres und an die Stelle des 1. Jänner dieses Jahres jeweils der 1. November 2008 tritt;
+- 4. § 108h Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
+(2) Pensionen, die nach § 108h Abs. 1 letzter Satz erstmalig mit Wirksamkeit ab 1. Jänner 2009 anzupassen wären, sind bereits mit Wirksamkeit ab 1. November 2008 anzupassen.
+(3) Die Richtsätze nach § 293 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 293 Abs. 2 in Verbindung mit § 108 Abs. 6 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
