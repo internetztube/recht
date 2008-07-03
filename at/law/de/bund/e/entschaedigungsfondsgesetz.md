@@ -330,10 +330,11 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 142/2005)
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40016524","since":"2001-05-28"} -->
+<!-- {"label":"§ 38","id":"NOR40099562","since":"2008-07-03","amended_by":"BGBl. I Nr. 89/2008"} -->
 
 **Länder und Gemeinden**
-§ 38. Wenn und insoweit Länder oder Gemeinden Naturalrestitution von öffentlichem Vermögen vorsehen, können sie die Schiedsinstanz zur Prüfung von Anträgen auf Naturalrestitution in sinngemäßer Anwendung dieser Bestimmungen vorsehen. Die dadurch anfallenden Kosten sind vom jeweiligen Land oder der jeweiligen Gemeinde zu tragen.
+§ 38. (1) Wenn und insoweit Länder oder Gemeinden Naturalrestitution von öffentlichem Vermögen vorsehen, können sie die Schiedsinstanz - nach dem 31. Dezember 2009 mit deren Zustimmung - zur Prüfung von Anträgen auf Naturalrestitution in sinngemäßer Anwendung dieser Bestimmungen vorsehen. Die dadurch anfallenden Kosten sind vom jeweiligen Land oder der jeweiligen Gemeinde zu tragen.
+(2) Abweichend von § 29 endet die Antragsfrist in den Fällen des Abs. 1 am 31. Dezember 2009, jedoch nicht früher als mit Ablauf des 24. Kalendermonats nach dem Zeitpunkt, zu dem das Land oder die Gemeinde von der Möglichkeit des Abs. 1 Gebrauch gemacht hat. Der Allgemeine Entschädigungsfonds hat diese Fristen in geeigneter Weise bekannt zu machen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40016525","since":"2001-05-28"} -->
