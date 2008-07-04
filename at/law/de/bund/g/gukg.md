@@ -1798,7 +1798,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 § 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40097156","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 117","id":"NOR40099831","since":"2008-07-04","amended_by":"BGBl. I Nr. 101/2008"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1815,6 +1815,7 @@ in Kraft.
 (9) Mit 20. Oktober 2007 treten
 - 1. das Inhaltsverzeichnis sowie §§ 28a bis 30 samt Überschriften, §§ 31 und 32 Abs. 6, § 39 samt Überschrift, §§ 40 Abs. 2 Z 1, 68a Abs. 5, 87 und 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. § 32a samt Überschrift außer Kraft.
+(10) Die §§ 35 Abs. 1 Z 5 bis 7 und 90 Abs. 1 Z 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 treten mit 1. Jänner 2009 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
