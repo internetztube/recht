@@ -1207,7 +1207,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40097943","since":"2008-05-08","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"Art. 6","id":"NOR40100039","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 ARTIKEL VI
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -1268,6 +1268,7 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 29. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt mit 15. Dezember 2007 in Kraft.
 - 30. § 2 und Tarifpost 14 in der Fassung der Exekutionsordnungs-Novelle 2008, BGBl. I Nr. 37/2008, treten mit 1. März 2008 in Kraft.
 - 31. §§ 28 und 29 sowie die Tarifpost 12 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2008 treten mit 1. Jänner 2009 in Kraft. In ihrer bisherigen Fassung sind die genannten Bestimmungen aber noch auf freiwillige gerichtliche Feilbietungen anzuwenden, deren Durchführung vor dem 1. Jänner 2009 beantragt wurde.
+- 32. § 29a sowie die Tarifposten 9, 13 und 15 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft; Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 tritt mit 1. September 2008 in Kraft. Verordnungen auf Grund der Anmerkung 14 zur Tarifpost 9 können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie werden jedoch frühestens mit 1. Jänner 2009 wirksam. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 ist auf Einreichungen gemäß §§ 277 bis 281 UGB anzuwenden, die nach dem 31. August 2008 bei Gericht einlangen. Tarifpost 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 ist auf Apostillen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2008 entstanden ist. § 31a ist auf den mit dem Bundesgesetz BGBl. I Nr. 100/2008 geänderten Gebührenbetrag in der Tarifpost 10 Z I lit. b Z 5a sowie auf den mit diesem Bundesgesetz neu geschaffenen Gebührenbetrag in der Anmerkung 6b zur Tarifpost 15 mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung des geänderten Gebührenbetrags die für April 2006 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
