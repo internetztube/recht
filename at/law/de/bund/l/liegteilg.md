@@ -195,9 +195,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 (2) Durch die Zuschreibung erlangen alle auf den Grundbuchskörper, dem der Bestandteil zugeschrieben wird, sich beziehenden Eintragungen auch für das zugeschriebene Stück Wirksamkeit.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12023832","since":"1930-04-07"} -->
+<!-- {"label":"§ 26","id":"NOR40099965","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-**IV. Übereinstimmung des Grundbuches und der Grundbuchsmappe mit dem Grundkataster.**
+**IV. Übereinstimmung des Grundbuches mit dem Grundkataster.**
 § 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
 
 ## § 28
@@ -267,9 +267,13 @@ Für die Anfechtung sonstiger Beschlüsse über die in diesem Gesetze geregelten
 § 38. Soweit in anderen Gesetzen auf die Vorschriften des Gesetzes vom 6. Februar 1869, R. G. Bl. Nr. 18, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Gesetzes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12023845","since":"1930-04-07"} -->
+<!-- {"label":"§ 39","id":"NOR40099968","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 39. Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
+§ 39. (1) Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
+(2) §§ 2, 13, 14 Abs. 1, §§ 15, 16, 18 bis 20, 22, 32, 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Gleichzeitig treten §§ 17, 22a, 28a und 30 außer Kraft.
+(3) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 gilt nicht für Pläne, deren Bescheinigung nach § 39 VermG vor dem 1. Jänner 2009 ausgestellt worden ist.
+(4) Auf Pläne und Bescheinigungen, die nach dem 31. Dezember 2008 noch nicht im Geschäftsregister der Vermessungsbehörde gespeichert sind, ist § 2 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 100/2008 geltenden Fassung weiter anzuwenden.
+(5) Nach dem 31. Dezember 2008 sind die §§ 13, 15, 16, 18 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 auch dann anzuwenden und § 17 ist auch dann nicht mehr anzuwenden, wenn der Anmeldungsbogen vor dem 1. Jänner 2009 beim Grundbuchsgericht eingelangt ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160184","since":"1961-07-06"} -->
