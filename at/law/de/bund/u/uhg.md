@@ -67,11 +67,11 @@ Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke
 (3) Für jeden Gerichtsbezirk ist eine alphabetisch angelegte Namenskartei zu führen. Alle Personen, deren Rechte durch die Urkundenhinterlegung berührt werden, sind in die Namenskartei aufzunehmen. Dabei ist die Art des Rechtes oder der Last ersichtlich zu machen. Der Name einer Person darf in der Kartei nur einmal vorkommen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12029952","since":"1974-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40100027","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 § 7. (1) Vor der Entscheidung über den Hinterlegungsantrag ist durch Einsichtnahme in die Grundbücher und die zugehörigen Behelfe sowie die im § 6 Abs. 2 genannte Kartei festzustellen,
 - 1. ob die in der Urkunde als nicht verbüchert angeführte Liegenschaft tatsächlich in keinem Grundbuch eingetragen ist,
-- 2. ob das in der Urkunde angeführte Bauwerk im Grundbuch bereits ersichtlich gemacht ist,
+- 2. ob in Bezug auf das betroffene Grundstück bereits eine Urkundenhinterlegung ersichtlich gemacht ist,
 - 3. ob bereits eine Karteikarte über die nichtverbücherte Liegenschaft (das Bauwerk) besteht.
 (2) Das Ergebnis dieser Prüfung ist auf dem Antrag zu vermerken.
 
@@ -264,3 +264,10 @@ Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke
 <!-- {"label":"§ 40","id":"NOR12029985","since":"1974-06-01"} -->
 
 § 40. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40100030","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+§41. (1) §1 Abs.2, §10 Abs.1a und §20a in der Fassung des Bundesgesetzes BGBl.I Nr.100/2008 treten mit 1.Jänner 2009 in Kraft. Gleichzeitig treten §§11 und 19 außer Kraft.
+(2) Die Ersichtlichmachung der Urkundenhinterlegung ist nicht anzuordnen, wenn ein Bauwerk gemäß §19 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl.I Nr.100/2008 im Grundbuch ersichtlich gemacht ist. Die Ersichtlichmachung eines Bauwerkes ist zu löschen, wenn eine Urkunde eingereiht wird, die das Nichtbestehen des Bauwerks feststellt.
+(3) Die Verordnung auf Grund des §20a in der Fassung des Bundesgesetzes BGBl.I Nr.100/2008 kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie wird jedoch frühestens mit 1.Jänner 2009 wirksam.
