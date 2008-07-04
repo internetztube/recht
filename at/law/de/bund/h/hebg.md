@@ -155,15 +155,16 @@ zu enthalten.
 (2) Die Dokumentation ist mindestens zehn Jahre aufzubewahren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12137383","since":"1994-04-29"} -->
+<!-- {"label":"§ 10","id":"NOR40099842","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-3. Abschnitt
-Berufsberechtigung
+**3. Abschnitt**
+**Berufsberechtigung**
 § 10. Zur Ausübung des Hebammenberufes sind Personen berechtigt, die
 - 1. eigenberechtigt sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
-- 3. einen Qualifikationsnachweis (§§ 11 bis 13) erbringen und
-- 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen.
+- 3. einen Qualifikationsnachweis (§§ 11 bis 13) erbringen,
+- 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen und
+- 5. in das Hebammenregister eingetragen sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40097175","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -298,15 +299,18 @@ aufgenommen werden.
 - 2. ihr/ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht zurückgenommen ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40066132","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40099843","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-Zurücknahme der Berufsberechtigung
+**Zurücknahme der Berufsberechtigung**
 § 22. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zurückzunehmen, wenn
 - 1. die Voraussetzungen gemäß § 10 bereits anfänglich nicht gegeben waren oder weggefallen sind oder
 - 2. wenn der Verpflichtung zur Fortbildung (§ 37) trotz Aufforderung und Setzung einer Nachfrist von einem Jahr durch das Österreichische Hebammengremium nicht nachgekommen wird.
-(2) Aus Anlaß der Zurücknahme der Berufsberechtigung gemäß Abs. 1 ist der Hebammenausweis (§ 16) einzuziehen.
-(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen.
-(4) Vor der Zurücknahme der Berufsberechtigung ist das Österreichische Hebammengremium zu hören. Jede Zurücknahme und jede Wiedererteilung der Berufsberechtigung ist diesem mitzuteilen. Gegen die Zurücknahme der Berufsberechtigung hat das Österreichische Hebammengremium das Recht der Berufung.
+(2) Anlässlich der Zurücknahme der Berufsberechtigung gemäß Abs. 1 hat das Österreichische Hebammengremium
+- 1. die Streichung aus dem Hebammenregister vorzunehmen und
+- 2. den Hebammenausweis einzuziehen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Das Österreichische Hebammengremium hat die Wiedereintragung in das Hebammenregister vorzunehmen und den Hebammenausweis wieder auszufolgen.
+(4) Vor der Zurücknahme bzw. Wiedererteilung der Berufsberechtigung ist das Österreichische Hebammengremium zu hören. Jede Zurücknahme und jede Wiedererteilung der Berufsberechtigung ist diesem mitzuteilen. Gegen die Zurücknahme der Berufsberechtigung hat das Österreichische Hebammengremium das Recht der Berufung.
+(5) Gegen Bescheide gemäß Abs. 1 und 3 steht die Berufung an den unabhängigen Verwaltungssenat des Landes offen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12137396","since":"1994-04-29"} -->
@@ -448,8 +452,9 @@ Zurücknahme der Berufsberechtigung
 - 2. der/dem Betroffenen Gelegenheit zur Rechtfertigung vor der Kommission zu geben.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12137406","since":"1994-04-29"} -->
+<!-- {"label":"§ 32","id":"NOR40099844","since":"2008-07-04"} -->
 
+**Ausbildungsverordnung**
 § 32. Nähere Bestimmungen über den Lehrbetrieb, den Lehrplan, den Mindestumfang des theoretischen und praktischen Unterrichts, die fachlichen Voraussetzungen und Aufgaben der Akademieleitung sowie des erforderlichen Lehrpersonals sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz unter Bedachtnahme auf die wissenschaftlichen Erkenntnisse und Erfahrungen der Hebammenkunde sowie der Ausbildungs- und Berufsanforderungen durch Verordnung festzulegen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
 
 ## § 33
@@ -548,10 +553,11 @@ wahrzunehmen.
 (4) Das Österreichische Hebammengremium ist im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Hebammen ermächtigt. Eine Weitergabe dieser Daten ist untersagt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40097189","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40099845","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-Verhältnis zu Behörden und zur Sozialversicherung
-§ 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und es in seiner Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu dem gleichen Verhalten verpflichtet.
+**Informationsrechte und -pflichten**
+§ 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und es in seiner Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu
+dem gleichen Verhalten verpflichtet.
 (2) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung dem Österreichischen Hebammengremium zukommt, sind dem Österreichischen Hebammengremium unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
 (3) Die Staatsanwaltschaften sind verpflichtet, das Österreichische Hebammengremium
 - 1. von der Einleitung und Beendigung eines Ermittlungsverfahrens gegen sowie
@@ -568,20 +574,83 @@ ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urt
 - 2. die in Österreich den Hebammenberuf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Hebamme erbringen wollen, über die Rechtmäßigkeit der Berufsausübung der/des Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen strafrechtlichen Sanktionen vorliegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12137416","since":"1994-04-29"} -->
+<!-- {"label":"§ 42","id":"NOR40099852","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-Mitgliedschaft
-§ 42. (1) Dem Österreichischen Hebammengremium gehören, vorbehaltlich Abs. 7, alle Hebammen an, die ihren Beruf in Österreich ausüben.
-(2) Hebammen haben sich spätestens drei Tage nach Beginn ihrer Berufstätigkeit beim Österreichischen Hebammengremium unter Vorlage ihres Qualifikationsnachweises gemäß §§ 11 und 13 oder einer beglaubigten Abschrift oder der Bestätigung gemäß § 12 Abs. 6 sowie eines Nachweises über die gesundheitliche Eignung und eines Nachweises über die Vertrauenswürdigkeit für die Eintragung in das Hebammenregister anzumelden. Die Nachweise über die gesundheitliche Eignung und die Vertrauenswürdigkeit dürfen bei ihrer Vorlage nicht älter als drei Monate sein.
-(3) Erfolgt die Anmeldung bei einer Landesgeschäftsstelle, hat diese eine Kopie der in Abs. 2 genannten Nachweise dem Österreichischen Hebammengremium mindestens einmal monatlich zu übermitteln.
-(4) Das Österreichische Hebammengremium hat den Landeshauptmann darüber zu informieren, wenn bei Hebammen die für die Berufsausübung erforderlichen Voraussetzungen gemäß § 10 nicht oder nicht mehr vorliegen.
-(5) Die Mitgliedschaft erlischt
-- 1. durch dauernden und zeitweiligen Verzicht auf die Berechtigung zur Ausübung des Hebammenberufes oder
-- 2. bei Zurücknahme der Berechtigung zur Berufsausübung (§ 22) oder
-- 3. durch Tod.
-(6) Der Verzicht wird frühestens im Zeitpunkt des Einlangens der Meldung beim Österreichischen Hebammengremium wirksam.
-(7) Hebammen, die auf die Berechtigung zur Ausübung des Hebammenberufes verzichten, können sich bei der Landesgeschäftsstelle ihres Wohnsitzes als außerordentliche Mitglieder eintragen lassen.
-(8) Staatsangehörige einer Vertragspartei des EWR-Abkommens, die den Hebammenberuf gemäß § 21 vorübergehend in Österreich ausüben, sind vom Erfordernis der Mitgliedschaft befreit.
+**Hebammenregister**
+§ 42. (1) Das Österreichische Hebammengremium hat die Anmeldungen für die Ausübung des Hebammenberufs entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Angehörigen des Hebammenberufs (Hebammenregister) zu führen.
+(2) Das Hebammenregister hat folgende Daten zu enthalten:
+- 1. Eintragungsnummer;
+- 2. Vor- und Zunamen, gegebenenfalls Geburtsname;
+- 3. akademischer Grad;
+- 4. Geburtsdatum und Geburtsort;
+- 5. Staatsangehörigkeit;
+- 6. Qualifikationsnachweis (§§ 11 bis 13);
+- 7. Hauptwohnsitz;
+- 8. Zustelladresse;
+- 9. Berufssitze und Dienstorte;
+- 10. Errichtung, Betrieb und Schließung einer Hebammenpraxis;
+- 11. Telefonnummer und E-Mail-Adresse;
+- 12. Berufs- bzw. Ausbildungsbezeichnung;
+- 13. Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten.
+(3) Die unter Abs. 2 Z 1 bis 3 und 9 bis 13 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil des Hebammenregisters Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40099846","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+
+**Eintragung in das Hebammenregister**
+§ 42a. (1) Personen, die den Hebammenberuf in Österreich auszuüben beabsichtigen und die Erfordernisse gemäß § 10 Z 1 bis 4 erfüllen, haben sich vor Aufnahme ihrer beruflichen Tätigkeit beim Österreichischen Hebammengremium mittels eines vom Österreichischen Hebammengremium hiefür aufzulegenden Formblatts und unter eigenhändiger Unterschriftsleistung oder mittels elektronischer Signatur anzumelden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen.
+(2) Personen gemäß Abs. 1, die die Ausübung des Hebammenberufs im Rahmen eines Dienstverhältnisses anstreben und unter die Bestimmungen des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, fallen, haben bei der Anmeldung gemäß Abs. 1 zusätzlich die Erfüllung der ausländerbeschäftigungsrechtlichen Voraussetzungen für eine Beschäftigung in Österreich nachzuweisen.
+(3) Zum Nachweis der Vertrauenswürdigkeit sind
+- 1. eine Strafregisterbescheinigung oder ein vergleichbarer Nachweis des Heimat- oder Herkunftsstaats und
+- 2. sofern dies die Rechts- und Verwaltungsvorschriften des Heimat- oder Herkunftsstaats vorsehen, eine Disziplinarstrafregisterbescheinigung oder ein vergleichbarer Nachweis
+vorzulegen, die zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein dürfen.
+(4) Zum Nachweis der gesundheitlichen Eignung ist ein ärztliches Zeugnis vorzulegen, das zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein darf.
+(5) Die Nachweise gemäß Abs. 1, 3 und 4 sind, sofern sie nicht in deutscher Sprache ausgestellt sind, auch in beglaubigter Übersetzung vorzulegen.
+(6) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 und 2, so hat das Österreichische Hebammengremium sie in das Hebammenregister einzutragen. Die berufliche Tätigkeit darf erst nach Erhalt der Bestätigung über die Eintragung in das Hebammenregister aufgenommen werden.
+(7) Das Österreichische Hebammengremium hat jede Anmeldung ohne unnötigen Aufschub,
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 12 Abs. 1 Z 4 und 5) spätestens innerhalb von vier Monaten,
+- 2. in allen anderen Fällen spätestens innerhalb von drei Monaten
+nach vollständiger Vorlage der Unterlagen zu erledigen.
+(8) Das Österreichische Hebammengremium hat den Landeshauptmann umgehend darüber zu informieren, wenn bei Hebammen die für die Berufsausübung erforderlichen Voraussetzungen gemäß § 10 nicht oder nicht mehr vorliegen.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40099847","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+
+**Versagung der Eintragung**
+§ 42b. (1) Erfüllt die betreffende Person die Erfordernisse gemäß § 10 Z 1 bis 4 sowie gegebenenfalls § 42a Abs. 2 nicht, so hat das Österreichische Hebammengremium die Eintragung in das Hebammenregister mit Bescheid zu versagen.
+(2) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs. 1 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dessen Bereich die betreffende Person
+- 1. den in Aussicht genommenen Berufssitz oder Dienstort oder, sofern ein solcher noch nicht in Aussicht genommen ist,
+- 2. den Hauptwohnsitz
+hat.
+
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR40099848","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+
+**Änderungsmeldungen**
+§ 42c. (1) Hebammen, die in das Hebammenregister eingetragen sind, haben dem Österreichischen Hebammengremium folgende schriftliche Meldungen zu erstatten:
+- 1. jede Namensänderung und Änderung der Staatsangehörigkeit;
+- 2. jeden Wechsel des Hauptwohnsitzes sowie der Zustelladresse;
+- 3. jede Änderung der Telefonnummer und E-Mail-Adresse;
+- 4. jede Eröffnung, Verlegung und Auflassung bzw. Schließung eines Berufssitzes bzw. einer Hebammenpraxis.
+(2) Das Österreichische Hebammengremium hat die erforderlichen Änderungen und Ergänzungen im Hebammenregister vorzunehmen.
+
+## § 42d
+<!-- {"label":"§ 42d","id":"NOR40099849","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+
+**Streichung aus dem Hebammenregister**
+§ 42d. (1) Das Österreichische Hebammengremium hat in folgenden Fällen die Streichung aus dem Hebammenregister vorzunehmen:
+- 1. dauernder Verzicht auf die Berechtigung zur Ausübung des Hebammenberufs;
+- 2. zeitweiliger Verzicht auf die Berechtigung zur Ausübung des Hebammenberufs in der Dauer von mehr als drei Jahren;
+- 3. Zurücknahme der Berechtigung zur Berufsausübung (§ 22);
+- 4. Tod der/des Berufsangehörigen.
+(2) Der Verzicht gemäß Abs. 1 Z 1 und 2 wird frühestens im Zeitpunkt des Einlangens der Meldung beim Österreichischen Hebammengremium wirksam.
+
+## § 42e
+<!-- {"label":"§ 42e","id":"NOR40099850","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+
+**Mitgliedschaft**
+§ 42e. (1) Dem Österreichischen Hebammengremium gehören alle Hebammen an, die ihren Beruf in Österreich ausüben und im Hebammenregister eingetragen sind.
+(2) Hebammen, die auf die Berechtigung zur Ausübung des Hebammenberufs verzichten, können sich beim Österreichischen Hebammengremium als außerordentliche Mitglieder eintragen lassen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12137417","since":"1994-04-29"} -->
@@ -709,14 +778,13 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 § 54. (Anm.: tritt mit Ablauf des 31. Dezember 2001 außer Kraft)
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40097193","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 54a","id":"NOR40099851","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
 § 54a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
 - 2. jemanden, der eine Tätigkeit als Hebamme ausübt, ohne nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht, oder
 - 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
-- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2 und 4, § 20, § 21 Abs. 2 und 3, § 42 Abs. 2 oder § 51
-enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
+- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2 und 4, § 20, § 21 Abs. 2 und 3, § 42a Abs. 1, § 42c Abs. 1 oder § 51 enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 (3) Die Geldstrafen fließen dem Österreichischen Hebammengremium zu.
