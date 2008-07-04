@@ -732,9 +732,9 @@ in österreichisches Recht umgesetzt.
 nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40097362","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40099833","since":"2008-07-04","amended_by":"BGBl. I Nr. 101/2008"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
 (2) § 15 Abs. 4, § 30 Abs. 2, § 31 Abs. 2, § 32 Abs. 2 und die Bezeichnung des bisherigen Textes des § 36 als Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
 (3) § 3 Abs. 3 Z 3, § 6b samt Überschrift, § 7a Abs. 3, § 10 Abs. 2 sowie § 16 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 327/1996 treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -751,3 +751,4 @@ in Kraft.
 - 1. § 3 Abs. 3 Z 2 und 2a und § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. §§ 6 und 6a samt Überschriften und im Inhaltsverzeichnis die Zeilen „§ 6 ... Nostrifikation“ und „§ 6a ...
 Ergänzungsausbildung und -prüfung“ außer Kraft.
+(11) § 7 Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 tritt mit 1. Jänner 2009 in Kraft.
