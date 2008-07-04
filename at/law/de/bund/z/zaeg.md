@@ -203,11 +203,11 @@ nach vollständiger Vorlage der Unterlagen zu erledigen. Diese Frist wird im Fal
 (9) Die Österreichische Zahnärztekammer hat jede Eintragung in die Zahnärzteliste ohne Verzug im Wege der jeweiligen Landeszahnärztekammer dem nach dem gewählten Berufssitz, Dienstort oder Wohnsitz zuständigen Landeshauptmann mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40070386","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40099834","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-Versagung der Eintragung
+**Versagung der Eintragung**
 § 13. (1) Erfüllt die betreffende Person die Erfordernisse gemäß § 12 Abs. 1 und 2 nicht, so hat die Österreichische Zahnärztekammer die Eintragung in die Zahnärzteliste mit Bescheid zu versagen.
-(2) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den Landeshauptmann offen, in dessen Bereich die Anmeldung in die Zahnärzteliste gemäß § 12 Abs. 1 eingebracht wurde.
+(2) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dessen Bereich die Anmeldung in die Zahnärzteliste gemäß § 12 Abs. 1 eingebracht wurde.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40097418","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -546,13 +546,17 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 (5) Gegen Bescheide gemäß Abs. 4 ist kein Rechtsmittel zulässig.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40070416","since":"2006-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40099835","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-7. Abschnitt
-Beendigung der Berufsausübung
-Berufseinstellung
+**7. Abschnitt**
+**Beendigung der Berufsausübung**
+**Berufseinstellung**
 § 43. (1) Angehörige des zahnärztlichen Berufs, die ihre Berufsausübung beenden wollen (Berufseinstellung), haben dies der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer mitzuteilen.
-(2) Im Falle einer Berufseinstellung gemäß Abs. 1 hat die Österreichische Zahnärztekammer
+(1a) Eine Berufseinstellung liegt auch dann vor, wenn der/die Angehörige des zahnärztlichen Berufs
+- 1. die Berufsausübung in Österreich tatsächlich eingestellt hat und
+- 2. trotz dreimaliger Aufforderung keine entsprechende Mitteilung an die Österreichische Zahnärztekammer gemacht hat.
+In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung mit Bescheid festzustellen. Gegen diesen Bescheid steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dem der/die Angehörige des zahnärztlichen Berufs zuletzt seinen/ihren Berufssitz, Dienstort oder Wohnsitz hatte.
+(2) Im Falle einer Berufseinstellung gemäß Abs. 1 oder 1a hat die Österreichische Zahnärztekammer
 - 1. die Streichung aus der Zahnärzteliste durchzuführen und
 - 2. die betroffene Person und den örtlich zuständigen Landeshauptmann hievon zu verständigen.
 
@@ -571,9 +575,9 @@ Berufseinstellung
 zulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40097423","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 45","id":"NOR40099836","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-Entziehung der Berufsberechtigung
+**Entziehung der Berufsberechtigung**
 § 45. (1) Die Österreichische Zahnärztekammer hat die Berechtigung zur Ausübung des zahnärztlichen Berufs zu entziehen, wenn
 - 1. mindestens eine der Voraussetzungen zur Berufsausübung gemäß § 6 Abs. 1 Z 1 bis 5 weggefallen ist oder
 - 2. hervorkommt, dass eine für die Eintragung in die Zahnärzteliste erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
@@ -581,11 +585,11 @@ Entziehung der Berufsberechtigung
 - 1. die Streichung aus der Zahnärzteliste durchzuführen,
 - 2. der Zahnärzteausweis einzuziehen und
 - 3. der örtlich zuständige Landeshauptmann hievon zu verständigen.
-(3) Gegen einen Bescheid der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den Landeshauptmann offen.
+(3) Gegen einen Bescheid der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den unabhängigen Verwaltungssenat des Landes offen.
 (4) Eine Person, der die Berechtigung zur Ausübung des zahnärztlichen Berufs entzogen wurde, kann neuerlich die Berufsausübung gemäß § 12 anmelden, sobald das Vorliegen der Berufsausübungserfordernisse nachgewiesen werden kann.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40095654","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 46","id":"NOR40099837","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 46. (1) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs, gegen die
@@ -605,7 +609,7 @@ in Kenntnis zu setzen.
 - 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631,
 unverzüglich bekanntzugeben, soweit Angehörige des zahnärztlichen Berufs hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs als Beschuldigten/Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist die Österreichische Zahnärztekammer und bei Angehörigen des zahnärztlichen Berufs, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist der Österreichischen Zahnärztekammer sowie dem/der Dienstgeber/Dienstgeberin in jedem Falle mitzuteilen.
-(6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Berufung an den/die Bundesminister/Bundesministerin für Gesundheit und Frauen offen. Die Berufung hat keine aufschiebende Wirkung.
+(6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Berufung an den unabhängigen Verwaltungssenat des Landes offen. Die Berufung hat keine aufschiebende Wirkung.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40070420","since":"2006-01-01"} -->
@@ -765,9 +769,9 @@ zu führen.
 ist verboten.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40097426","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 55","id":"NOR40099838","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
 
-Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG
+**Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG**
 § 55. (1) Die Österreichische Zahnärztekammer hat Fachärzten/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde, die
 - 1. einen Qualifikationsnachweis gemäß § 53 erworben haben und
 - 2. während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang ununterbrochen, tatsächlich, rechtmäßig und hauptsächlich eine zahnärztliche Tätigkeit ausgeübt haben,
@@ -776,7 +780,7 @@ auf Antrag eine Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG über
 - 1. eine dreijährige Ausbildung nach der Verordnung betreffend die Regelung der Ausbildung zum Zahnarzt, in der Fassung des Bundesgesetzes BGBl. Nr. 829/1995, absolviert haben und
 - 2. eine Bescheinigung einer Medizinischen Universität in der Republik Österreich vorlegen, wonach diese Ausbildung der im Artikel 34 der Richtlinie 2005/36/EG genannten Ausbildung gleichwertig ist.
 (3) Liegen die Voraussetzungen der Abs. 1 und 2 nicht vor, so hat die Österreichische Zahnärztekammer die Ausstellung der Bescheinigung mit Bescheid zu versagen.
-(4) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 3 steht die Berufung an den Landeshauptmann offen, in dessen Bereich
+(4) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 3 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dessen Bereich
 - 1. der Hauptwohnsitz,
 - 2. wenn ein Hauptwohnsitz in Österreich nicht besteht, der zuletzt in Österreich innegehabte Hauptwohnsitz oder
 - 3. sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt in Österreich
