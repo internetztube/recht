@@ -13,14 +13,14 @@ language_status: "official"
 # Vermessungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12147428","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 1","id":"NOR40100047","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
 § 1. Aufgaben der Landesvermessung sind
-- 1. die Grundlagenvermessungen, und zwar
-  - a) die Schaffung und Erhaltung eines engmaschigen Festpunktfeldes,
-  - b) die astronomisch-geodätischen Arbeiten für die Zwecke des Festpunktfeldes und solche zur Erforschung der Erdgestalt,
+- 1. die Grundlagenvermessung für die geodätischen Bezugssysteme und zwar
+  - a) die Schaffung und Erhaltung der Festpunkte sowie die Bereitstellung von Messdaten aus dem Satellitenreferenzsystem,
+  - b) die astronomisch-geodätischen Arbeiten für die Zwecke der Bezugssysteme und zur Erforschung der Erdgestalt,
   - c) die Schaffung und Erhaltung von Höhenpunkten besonderer Genauigkeit (Präzisionsnivellement) und
   - d) die Arbeiten zur Erforschung des Schwerkraftfeldes der Erde und für die geophysikalische Landesaufnahme;
 - 2. die teilweise Neuanlegung des Grenzkatasters;
@@ -34,19 +34,20 @@ language_status: "official"
 - 10. die Vermarkung und Vermessung der Staatsgrenzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12147429","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 2","id":"NOR40100049","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 § 2. (1) Unbeschadet der im Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, im Ziviltechnikergesetz, BGBl. Nr. 146/1957, und in den Landesgesetzen in den Angelegenheiten der Bodenreform vorgesehenen Befugnisse sind die in § 1 angeführten Aufgaben von dem dem Bundesministerium für Bauten und Technik nachgeordneten Bundesamt für Eich- und Vermessungswesen und den Vermessungsämtern zu besorgen.
-(2) Das Bundesamt für Eich- und Vermessungswesen, dessen örtlicher Wirkungsbereich das gesamte Bundesgebiet umfaßt, hat die in § 1 Z. 1, 3, 4 und 7 bis 10 angeführten Aufgaben zu besorgen.
+(2) Das Bundesamt für Eich- und Vermessungswesen, dessen örtlicher Wirkungsbereich das gesamte Bundesgebiet umfasst, hat die in § 1 Z 1, 3 und 7 bis 10 angeführten Aufgaben zu besorgen.
 (3) Die dem Bundesamt für Eich- und Vermessungswesen nachgeordneten Vermessungsämter haben die übrigen in § 1 angeführten Aufgaben zu besorgen.
 (4) Die Errichtung, die Auflassung und den Sprengel der Vermessungsämter hat der Bundesminister für Bauten und Technik nach Maßgabe der Erfordernisse der Landesvermessung durch Verordnung zu bestimmen.
 (5) Das Bundesamt für Eich- und Vermessungswesen kann nach Maßgabe der Erfordernisse der Landesvermessung vermessungstechnische Arbeiten von Ingenieurkonsulenten für Vermessungswesen durchführen lassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12147430","since":"1969-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40100050","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 § 3. (1) Auf das behördliche Verfahren des Bundesamtes für Eich- und Vermessungswesen sowie der Vermessungsämter ist das Allgemeine Verwaltungsverfahrensgesetz – AVG. 1950, BGBl. Nr. 172, anzuwenden.
 (2) In den Fällen der §§ 34, 38, 40 und 41 ist ein Bescheid nur zu erlassen, wenn dem Antrag der Parteien nicht oder nicht vollinhaltlich stattgegeben wird.
+(3) Verordnungen, die vom Bundesamt für Eich- und Vermessungswesen auf Grund dieses Gesetzes erlassen werden, sind in dem in elektronischer Form herauszugebenden „Amtsblatt für das Vermessungswesen“ kundzumachen und unter der Webadresse www.bev.gv.at zur Abfrage bereit zu halten. Die kundgemachten Verordnungen treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, mit Ablauf des Tages der Freigabe zur Abfrage in Kraft.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12147431","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -73,7 +74,7 @@ language_status: "official"
 (2) Das Vermessungsamt hat auf Antrag der Eigentümer oder der zur Bauführung Berechtigten ohne unnötigen Aufschub die zeitweise oder dauernde Versetzung oder die Entfernung von Vermessungszeichen zu veranlassen oder die Entfernung zu bewilligen, wenn dies durch eine Bauführung oder eine sonstige wesentliche Veränderung am Grundstück notwendig wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12147434","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 7","id":"NOR40100054","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 § 7. (1) Katastralgemeinden sind diejenigen Teile der Erdoberfläche, die im Grenzkataster oder im Grundsteuerkataster als solche namentlich bezeichnet sind.
 (2) Die Neuschaffung, Änderung oder Auflassung von Katastralgemeinden ist vom Bundesamt für Eich- und Vermessungswesen nach Anhörung der Gemeinde im Einvernehmen mit dem Präsidenten des zuständigen Oberlandesgerichtes anzuordnen, wenn
@@ -81,9 +82,8 @@ language_status: "official"
 - 2. dies zur Erhaltung der topographischen Abgrenzung erforderlich ist, oder
 - 3. dies im Interesse der Verwaltungsvereinfachung liegt.
 (3) Die Benennung von Katastralgemeinden ist vom Bundesamt für Eich- und Vermessungswesen nach Anhörung der Gemeinde im Einvernehmen mit dem Präsidenten des zuständigen Oberlandesgerichtes anzuordnen, wenn dies anläßlich der Neuschaffung von Katastralgemeinden oder zur Vermeidung von Verwechslungen notwendig ist.
-(4) Die Verordnungen gemäß Abs. 2 und 3 sind in dem vom Bundesamt für Eich- und Vermessungswesen herauszugebenden „Amtsblatt für das Vermessungswesen“ kundzumachen. Sie treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, am Tage nach ihrer Verlautbarung in Kraft.
-(5) Vom Inkrafttreten der Verordnung sind die Gemeinden, das Amt der Landesregierung, die Ingenieurkammer (Länderkammer), die Notariatskammer (Länderkammer) und die Rechtsanwaltskammer (Länderkammer) in Kenntnis zu setzen.
-(6) Nach Inkrafttreten der Verordnung sind das Grundbuch und der Grenzkataster von Amts wegen zu berichtigen.
+(4) Vom Inkrafttreten der Verordnung sind die Gemeinden, das Amt der Landesregierung, die Ingenieurkammer (Länderkammer), die Notariatskammer (Länderkammer) und die Rechtsanwaltskammer (Länderkammer) in Kenntnis zu setzen.
+(5) Nach Inkrafttreten der Verordnung sind das Grundbuch und der Grenzkataster von Amts wegen zu berichtigen.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12147435","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -185,11 +185,13 @@ Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bund
 (3) Die Vereinigung ist vom Grundbuchsgericht auf Grund der Beurkundung vorzunehmen, wenn die im Abs. 1 Z. 2 angeführte Voraussetzung vorliegt. Bei Beurteilung dieser Frage haben Dienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39), außer Betracht zu bleiben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40086700","since":"2008-04-01","amended_by":"BGBl. I Nr. 8/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40100057","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 13. (Anm.: Abs. 1 bis 3 aufgehoben durch VfGH, BGBl. I Nr. 8/2007)
-(4) Ändert sich das Festpunktfeld durch Anpassung an einen übergeordneten Bezugsrahmen oder ergibt sich im Zuge der Arbeiten gemäß § 1 Z. 1 eine Änderung in den Unterlagen für die Festpunkte, so ist dies keine Berichtigung im Sinne des Abs. 1. Die Koordinaten der Grenzpunkte sowie die Geocodierungen der Adressen werden in diesem Fall von Amts wegen mit Verordnung des Bundesamts für Eich- und Vermessungswesen geändert.
-(5) Die Verordnung nach Abs. 4 ist im „Amtsblatt für das Vermessungswesen” kundzumachen.
+§ 13. (1) Ergibt sich, dass die Neuanlegung des Grenzkatasters oder eine in diesem enthaltene Einverleibung oder Anmerkung mit ihrer Grundlage nicht im Einklang steht oder fehlerhaft ist, so ist von Amts wegen oder auf Antrag des Eigentümers die Berichtigung mit Bescheid zu verfügen.
+(2) Die Einleitung eines Verfahrens nach Abs. 1 ist im Grenzkataster anzumerken. Die Anmerkung hat zur Folge, dass für die betroffenen Grundstücke die Angaben des Grenzkatasters nicht als verbindlicher Nachweis nach § 8 Z 1 anzusehen sind und der Schutz des guten Glaubens nach § 49 ausgeschlossen ist. Nach Eintritt der Rechtskraft des Bescheides nach Abs. 1 ist die Berichtigung vorzunehmen und die Anmerkung zu löschen.
+(3) Wird ein gutgläubiger Erwerb im Vertrauen auf den Grenzkataster gemäß § 49 behauptet und kommt über diese Frage im Zuge des Ermittlungsverfahrens kein Einvernehmen der Parteien zu Stande, so ist jene Partei, die den gutgläubigen Erwerb bestreitet, aufzufordern, binnen sechs Wochen ein zur Klärung dieser Frage bestimmtes gerichtliches Verfahren einzuleiten. Wird kein gerichtliches Verfahren eingeleitet oder wird ein anhängiges gerichtliches Verfahren nicht gehörig fortgesetzt, so ist die Berichtigung nicht zu verfügen.
+(4) Ändert sich das Festpunktfeld durch Anpassung an einen übergeordneten Bezugsrahmen oder ergibt sich im Zuge der Arbeiten gemäß § 1 Z 1 eine Änderung in den Unterlagen für die Festpunkte, so ist dies keine Berichtigung im Sinne des Abs. 1. Die Koordinaten der Grenzpunkte sowie die Geocodierungen der Adressen werden in diesem Fall von Amts wegen mit Verordnung des Bundesamts für Eich- und Vermessungswesen geändert.
+(5) Die Verordnung nach Abs. 4 ist im „Amtsblatt für das Vermessungswesen“ kundzumachen.
 Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
 ## § 14
@@ -449,16 +451,12 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke in Katastralgemeinden, in denen das teilweise Neuanlegungsverfahren eingeleitet ist, betroffen, die noch nicht im Grenzkataster enthalten sind, so sind überdies Zustimmungserklärungen der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke anzuschließen. Soweit solche Zustimmungserklärungen nicht zu erlangen waren, hat der Plan eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40050138","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 44","id":"NOR40100064","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT VI**
-**Mitwirkung der Grundeigentümer und der Behörden**
-§ 44. (1) Die Grundeigentümer und die Nutzungsberechtigten sind verpflichtet, dem Vermessungsamt folgende Änderungen an ihren Grundstücken innerhalb vier Wochen ab Kenntnisnahme zu melden
-- 1. Änderungen von Grenzen gemäß §§ 411 und 412 des allgemeinen bürgerlichen Gesetzbuches,
-- 2. Änderungen von Grenzen gemäß § 418 des allgemeinen bürgerlichen Gesetzbuches und
-- 3. die Beschädigung oder Zerstörung von Vermessungszeichen.
-(2) Die Gerichte sowie die sonstigen Behörden, Ämter und Dienststellen der Gebietskörperschaften sind verpflichtet, alle Wahrnehmungen oder ihnen zugekommenen Meldungen über Änderungen gemäß Abs. 1 sowie über Änderungen der Benützungsarten und deren Abgrenzungen dem Vermessungsamt mitzuteilen und ihnen zugekommene planliche Unterlagen hierüber zu übermitteln.
-(3) Die Gemeinden haben dem Adressregister die in § 9a Abs. 2 Z 1 bis 8 und die in § 9a Abs. 3 Z 1 bis 5 und 8 genannten Adressdaten zu melden; die in § 9a Abs. 2 Z 9 und in § 9a Abs. 3 Z 6, 7 und 9 bezeichneten Angaben können von den Gemeinden zusätzlich gemacht werden. Die Meldung hat jeweils umgehend nach der Vergabe oder Änderung einer Adresse im Sinne des § 9a Abs. 1 zu erfolgen. Für die Meldung ist die gemäß § 5 GWR-Gesetz unentgeltlich zur Verfügung gestellte Adress-GWR-Online-Applikation, beziehungsweise die darin enthaltene Datenschnittstelle zu verwenden. Durch die Meldung sind alle bundesgesetzlichen Meldepflichten der Gemeinden, die die bloße Zurverfügungsstellung von authentischen Adressdaten im Sinne des § 9a betrifft, erfüllt.
+**Mitwirkung der Behörden**
+§ 44. (1) Die Gerichte sowie die sonstigen Behörden, Ämter und Dienststellen der Gebietskörperschaften sind verpflichtet, alle Wahrnehmungen oder ihnen zugekommenen Meldungen über Änderungen der Benützungsarten und deren Abgrenzungen dem Vermessungsamt mitzuteilen und ihnen zugekommene planliche Unterlagen hierüber zu übermitteln.
+(2) Die Gemeinden haben dem Adressregister die in § 9a Abs. 2 Z 1 bis 8 und die in § 9a Abs. 3 Z 1 bis 5 und 8 genannten Adressdaten zu melden; die in § 9a Abs. 2 Z 9 und in § 9a Abs. 3 Z 6, 7 und 9 bezeichneten Angaben können von den Gemeinden zusätzlich gemacht werden. Die Meldung hat jeweils umgehend nach der Vergabe oder Änderung einer Adresse im Sinne des § 9a Abs. 1 zu erfolgen. Für die Meldung ist die gemäß § 5 GWR-Gesetz unentgeltlich zur Verfügung gestellte Adress-GWR-Online-Applikation, beziehungsweise die darin enthaltene Datenschnittstelle zu verwenden. Durch die Meldung sind alle bundesgesetzlichen Meldepflichten der Gemeinden, die die bloße Zurverfügungstellung von authentischen Adressdaten im Sinne des § 9a betrifft, erfüllt.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12147475","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
@@ -487,24 +485,19 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Soweit das Grundbuch auf automationsunterstützte Datenverarbeitung umgestellt ist, sind auf Antrag auch Abschriften aus dem Hauptbuch und mit Ausnahme des Personenverzeichnisses aus den Hilfsverzeichnissen abzugeben. Hiefür sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik durch Verordnung festzusetzen sind und deren Höhe sich nach den für gleichartige Amtshandlungen der Grundbuchsgerichte festgesetzten Gerichtsgebühren richtet.
 (4) Auszüge gemäß Abs. 2 und Abschriften gemäß Abs. 3 sind nur auf Antrag amtlich zu beglaubigen. Auszüge und Abschriften, die nicht amtlich beglaubigt sind und im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, sind von den Stempelgebühren befreit.
 
-## § 47a
-<!-- {"label":"§ 47a","id":"NOR40050145","since":"2005-01-01"} -->
-
-§ 47a. (1) Jedermann kann kostenlos aus dem Adressregister die in § 9a Abs. 2 Z 1 bis 4, 6, 7 und 10 und § 9a Abs. 3 Z 1 bis 3, 5 und 10 genannten Daten einer einzelnen Adresse abfragen. Die Aufzeichnung von Abfrageergebnissen zum Zweck der kommerziellen Verwertung, insbesondere durch Weitergabe an Dritte, ist unzulässig.
-(2) Abfragen und Auszüge aus dem Adressregister, die über Abs. 1, erster Satz, hinausgehen, sowie die unmittelbare Einsicht in das technische Operat oder das Grundstücksverzeichnis gemäß § 14 Abs. 4 und 6 unterliegen einem Kostenersatz. Der Kostenersatz ist durch den Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung entsprechend dem gemeinen Wert gemäß § 305 ABGB in Form von Bauschbeträgen festzulegen. Der Gemeindebund und der Städtebund sind vor Erlassung der Verordnung anzuhören.
-(3) Keine Kostenersatzpflicht für Abfragen und Auszüge aus dem Adressregister nach Abs. 2 besteht - sofern damit nicht die Weitergabe an Dritte für kommerzielle Zwecke verbunden ist - für Abfragen durch
-- 1. Behörden, soweit die Abfrage zur Wahrnehmung einer der Behörde gesetzlich übertragenen Aufgabe erforderlich ist,
-- 2. die Bundesanstalt Statistik Österreich für statistische Zwecke und
-- 3. Feuerwehren und Rettungsdienste für Aufgaben des Krisenmanagements und des Einsatz- und Rettungswesens.
-(4) Die auf Grund des Kostenersatzes nach Abs. 2 für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind nach Abzug des laufenden Aufwandes des Bundes für den Betrieb des Adressregisters den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im nachhinein zu überweisen.
-
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40070648","since":"2005-11-19","amended_by":"BGBl. I Nr. 136/2005"} -->
+<!-- {"label":"§ 48","id":"NOR40100068","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 48. (1) Neben den in § 47 angeführten Auszügen, Abschriften und Kopien sowie den in § 47a genannten Abfragen und Auszügen werden die im Rahmen der Aufgabenerfüllung der Landesvermessung gemäß § 1 erstellten raum- und ortsbezogenen Daten (Geobasisdaten) als Standardprodukte und nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen von Geoinformationsdiensten abgegeben.
-(2) Einschränkungen sind aus den in § 2 Abs. 3 und § 3 des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005, angeführten Gründen zulässig.
-(3) Für die Abgabe von Geobasisdaten, die Geobasisdienste und die Verwertung der Geobasisdaten ist eine angemessene Vergütung zu entrichten. Die Vergütung in Standardentgelten und die Nutzungsbedingungen sind vom Bundesamt für Eich- und Vermessungswesen festzulegen. Die Standardentgelte haben grundsätzlich den zusätzlichen Aufwand für die Reproduktion und Verbreitung der Geobasisdaten abzudecken.
+§ 48. (1) Neben den in § 47 angeführten Auszügen, Abschriften und Kopien werden die im Rahmen der Aufgabenerfüllung der Landesvermessung gemäß § 1 erstellten raum- und ortsbezogenen Daten (Geobasisdaten) als Standardprodukte und nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen von Geobasisdiensten abgegeben.
+(2) Einschränkungen sind aus den in § 2 Abs. 3 und § 3 des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005, in der jeweils geltenden Fassung angeführten Gründen zulässig.
+(3) Für die Abgabe von Geobasisdaten, die Geobasisdienste und die Verwertung der Geobasisdaten ist eine angemessene Vergütung zu entrichten. Die Vergütung in Standardentgelten und die Nutzungsbedingungen sind vom Bundesamt für Eich- und Vermessungswesen festzulegen. Vor der Festsetzung der Entgelte für Abfragen und Auszüge aus dem Adressregister sind der Gemeindebund und der Städtebund anzuhören. Die Standardentgelte haben grundsätzlich den zusätzlichen Aufwand für die Reproduktion und Verbreitung der Geobasisdaten abzudecken.
 (4) Das Bundesamt für Eich- und Vermessungswesen ist überdies berechtigt, Messungsaufnahmen aus Zivilluftfahrzeugen im Fluge gegen Kostenersatz durchzuführen.
+(5) Für Abfragen und Auszüge aus dem Adressregister (§ 9a), die nicht für kommerzielle Zwecke verwendet werden, ist keine Vergütung zu entrichten für
+- 1. Daten einer einzelnen Adresse,
+- 2. Gebietskörperschaften, soweit die Abfrage im Rahmen der Hoheitsverwaltung erforderlich ist,
+- 3. die Bundesanstalt Statistik Österreich für statistische Zwecke und
+- 4. Feuerwehren und Rettungsdienste für Aufgaben des Krisenmanagements und des Rettungseinsatzes.
+(6) Die für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind nach Abzug des laufenden Aufwandes des Bundes für den Betrieb des Adressregisters den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im nachhinein zu überweisen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12147479","since":"1969-01-01"} -->
@@ -519,18 +512,17 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 50. Die Ersitzung von Teilen eines im Grenzkataster enthaltenen Grundstückes ist ausgeschlossen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40023562","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40100069","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT X**
 **Strafbestimmungen**
-§ 51. (1) Wer ein Vermessungszeichen unbefugt zerstört, verändert, entfernt, beschädigt oder in seiner Benützbarkeit beeinträchtigt, begeht, sofern nicht ein gerichtlich zu ahndender Tatbestand vorliegt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 360 € oder mit Arrest bis zu zwei Wochen zu bestrafen.
-(2) Wer die im § 44 Abs. 1 vorgeschriebene Meldung nicht oder nicht rechtzeitig erstattet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis 36 € oder mit Arrest bis zu drei Tagen zu bestrafen.
-(3) Im Falle einer Verwaltungsübertretung nach Abs. 1 sind dem Täter im Straferkenntnis überdies die Kosten der Wiederherstellung des Vermessungszeichens zugunsten des Bundes aufzuerlegen.
-(4) Die Verjährungsfrist beträgt drei Jahre, die Frist, nach deren Ablauf im Verwaltungsstrafverfahren ein Straferkenntnis nicht mehr gefällt und eine Strafe nicht mehr vollstreckt werden darf, fünf Jahre.
-(5) In den Fällen der Absätze 1, 2 und 3 steht dem Bundesamt für Eich- und Vermessungswesen gegen den Bescheid der Verwaltungsbehörde die Berufung zu.
+§ 51. (1) Wer ein Vermessungszeichen unbefugt zerstört, verändert, entfernt, beschädigt oder in seiner Benutzbarkeit beeinträchtigt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 360 € oder mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(2) Im Falle einer Verwaltungsübertretung nach Abs. 1 sind dem Täter im Straferkenntnis überdies die Kosten der Wiederherstellung des Vermessungszeichens zugunsten des Bundes aufzuerlegen.
+(3) Die Verjährungsfrist beträgt drei Jahre, die Frist, nach deren Ablauf im Verwaltungsstrafverfahren ein Straferkenntnis nicht mehr gefällt und eine Strafe nicht mehr vollstreckt werden darf, fünf Jahre.
+(4) In den Fällen der Abs. 1 und 2 steht dem Bundesamt für Eich- und Vermessungswesen gegen den Bescheid der Verwaltungsbehörde die Berufung zu.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12147482","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 52","id":"NOR40100070","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT XI**
 **Übergangsbestimmungen**
@@ -540,6 +532,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 3. Grundstücke des Grundsteuerkatasters können unter der Voraussetzung des § 12 Abs. 1 von Amts wegen vereinigt oder geändert werden, wenn dies im Zuge von Erhebungen gemäß § 38 Abs. 1 Z. 2 zur Darstellung von Grundflächen gleicher Benützungsart in der Katastralmappe zweckmäßig ist.
 - 4. Die Vereinigung von im Grundsteuerkataster enthaltenen Grundstücken mit jenen des Grenzkatasters gemäß § 12 ist ausgeschlossen.
 - 5. Ergibt sich, daß die Darstellung des Grenzverlaufes eines Grundstückes in der Katastralmappe mit dem seit der letzten Vermessung unverändert gebliebenen Grenzverlauf dieses Grundstückes in der Natur nicht übereinstimmt, so ist die Berichtigung der Katastralmappe von Amts wegen vorzunehmen.
+- 6. Wird vom zuständigen Gericht auf Grund eines Verfahrens zur Grenzerneuerung oder Grenzberichtigung gemäß § 850 des allgemeinen bürgerlichen Gesetzbuches ein Plan übermittelt, so ist die Berichtigung des Grundsteuerkatasters von Amts wegen vorzunehmen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12147483","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -564,7 +557,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40095976","since":"2008-01-10","amended_by":"BGBl. I Nr. 13/2008"} -->
+<!-- {"label":"§ 57","id":"NOR40100071","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -596,6 +589,9 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.
 (4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (5) § 8, § 9 Abs. 1, 4 und 6, die §§ 9a und 10, § 13 Abs. 4 und 5, § 14 Abs. 1, § 44 Abs. 3, § 46, § 47 Abs. 1 erster Satz, 47a Abs. 2 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, treten am 1. März 2004 in Kraft. Zugleich tritt der Anhang in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 47a Abs. 1 und 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, tritt am 1. Jänner 2005 in Kraft. Der Bundesminister für Wirtschaft und Arbeit ist ermächtigt, von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2004 folgenden Tag an alle erforderlichen Maßnahmen zu treffen, damit der Zugang zum Adressregister gemäß § 47a gegeben ist. Dies umfasst auch die Erlassung der Verordnung gemäß § 47a Abs. 2.
+(6) § 8 Z 2, § 9 Abs. 1, 2 und 7, § 14 Abs. 1, § 18, § 20, § 37, § 39, § 43Abs. 5 und 6, § 45, § 46, § 47 Abs. 2 Z 3 und Abs. 3 in der Fassung des BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Der Zeitpunkt der technischen Umsetzung des Geschäftsregisters und der Trennstücktabelle gemäß § 9 Abs. 2 Z 4 sowie der Ersichtlichmachung gemäß § 8 Z 2 lit. c wird nach Maßgabe der technischen und personellen Möglichkeiten mit Verordnung des Bundesministers für Wirtschaft und Arbeit festgesetzt.
+(7) Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit dem Inkrafttreten der durchzuführenden Gesetzesbestimmung wirksam werden.
+(8) Bis zur Erlassung einer Verordnung gemäß § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 bleibt § 46 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2008 in Kraft.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
@@ -603,8 +599,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 58. (Anm.: Änderung des Gebührengesetzes 1957, BGBl. Nr. 267/1957)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40070652","since":"2005-11-19","amended_by":"BGBl. I Nr. 136/2005"} -->
+<!-- {"label":"§ 59","id":"NOR40100072","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 3 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs. 6 und 7, 39, 43 Abs. 3, 44 Abs. 2, 45, 47 Abs. 3 und 52 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich des § 14 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
+§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 2 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10, des § 9 Abs. 7 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs.1, 4 und 5, 39, 43 Abs. 3, 44 Abs. 1, 45, 47 Abs. 3 und 52 im Einvernehmen mit der Bundesministerin für Justiz und hinsichtlich des § 14 Abs. 7 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
