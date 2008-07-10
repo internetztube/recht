@@ -36,7 +36,8 @@ language_status: "official"
 (2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum 15. des auf den Kalendermonat zweitfolgenden Kalendermonats zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum 15. des auf das Kalendervierteljahr zweitfolgenden Kalendermonats zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40086050","since":"2006-12-28"} -->
+<!-- {"label":"§ 5","id":"NOR40100176","since":"2008-07-10","amended_by":"BGBl. II Nr. 245/2008"} -->
 
 § 5. (1) Auf elektronische Übermittlungen ab dem Inkrafttreten dieser Verordnung ist die Verordnung des Bundesministers für Finanzen über die elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen, BGBl. II Nr. 192/2004 in der Fassung BGBl. II Nr. 436/2005, nicht mehr anzuwenden.
 (2) Die elektronische Übermittlung der Unterlagen im Sinn des § 1 Abs. 2 ist erstmals anlässlich der elektronischen Übermittlung der Steuererklärung 2006 zulässig.
+(3) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 245/2008 tritt mit 1. August 2008 in Kraft. Datenübertragungen sind jedoch nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
