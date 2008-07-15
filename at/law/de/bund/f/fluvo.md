@@ -22,14 +22,13 @@ language_status: "official"
 (2) Diese Verordnung gilt nicht für die Untersuchung gemäß §§ 5 bis 8 der Lebensmittel-Direktvermarktungsverordnung, BGBl. II Nr. 108/2006.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076372","since":"2006-03-14"} -->
+<!-- {"label":"§ 2","id":"NOR40100188","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
 
-2. Abschnitt
-Untersuchung vor der Schlachtung (Schlachttieruntersuchung)
-Allgemeine Bestimmungen zur Durchführung der
-Schlachttieruntersuchung
-§ 2. (1) Der zum Zeitpunkt der Schlachtung über das Tier Verfügungsberechtigte hat beim zuständigen amtlichen Tierarzt drei Werktage vor einer beabsichtigten Schlachtung die Tiere zur Untersuchung anzumelden. Der Landeshauptmann hat für eine ortsübliche Bekanntmachung der für die Entgegennahme der Meldungen zuständigen amtlichen Tierärzte zu sorgen. Bei gleich bleibenden Schlachtzeiten und gleich bleibendem Schlachtumfang kann eine gesonderte Anmeldung entfallen.
-(2) Die Untersuchung der Schlachttiere ist bei ausreichender Beleuchtung an einem dafür geeigneten Untersuchungsplatz gemäß Verordnung (EG) Nr. 854/2004 vorzunehmen. Dabei müssen die Schlachttiere so gekennzeichnet zur Untersuchung gebracht werden, dass der amtliche Tierarzt oder der amtliche Fachassistent ihre Herkunft ermitteln kann. Insbesondere ist die vorschriftsmäßige Kennzeichnung gemäß Tierkennzeichungs- und Registrierungsverordnung 2005, BGBl. II Nr. 210/2005, und Rinderkennzeichnungs-Verordnung 1998, BGBl. II Nr. 408/1997, festzustellen. Allenfalls erforderliche Dokumente sind vorzulegen.
+**2. Abschnitt**
+**Untersuchung vor der Schlachtung (Schlachttieruntersuchung)**
+**Allgemeine Bestimmungen zur Durchführung derSchlachttieruntersuchung**
+§2. (1) Der zum Zeitpunkt der Schlachtung über das Tier Verfügungsberechtigte hat beim zuständigen amtlichen Tierarzt drei Werktage vor einer beabsichtigten Schlachtung die Tiere zur Untersuchung anzumelden. Der Landeshauptmann hat für eine ortsübliche Bekanntmachung der für die Entgegennahme der Meldungen zuständigen amtlichen Tierärzte zu sorgen. Bei gleich bleibenden Schlachtzeiten und gleich bleibendem Schlachtumfang kann eine gesonderte Anmeldung entfallen.
+(2) Die Untersuchung der Schlachttiere ist bei ausreichender Beleuchtung an einem dafür geeigneten Untersuchungsplatz gemäß Verordnung (EG) Nr.854/2004 vorzunehmen. Dabei müssen die Schlachttiere so gekennzeichnet zur Untersuchung gebracht werden, dass der amtliche Tierarzt oder der amtliche Fachassistent ihre Herkunft ermitteln kann. Insbesondere ist die vorschriftsmäßige Kennzeichnung gemäß Tierkennzeichnungs- und Registrierungsverordnung2007, BGBl.II Nr.166/2007, und Rinderkennzeichnungs-Verordnung1998, BGBl.II Nr.408/1997, festzustellen. Allenfalls erforderliche Dokumente sind vorzulegen.
 (3) Der Verfügungsberechtigte hat bei der Durchführung der Untersuchungen und allfälliger Probenahmen unentgeltlich die nötige Hilfe zu leisten oder auf seine Kosten zu veranlassen.
 
 ## § 3
@@ -67,29 +66,16 @@ Schlachttieruntersuchung
 (5) Abweichend von Abs. 4 dürfen genussuntaugliche Teile außer in Schlachtbetrieben auch in anderen Betrieben in dem Umfang und zu den Bedingungen entfernt werden, wie dies in der Verordnung (EG) Nr. 999/2001 vom 21. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. Nr. L 147 vom 31. Mai 2001) vorgesehen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087003","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40100189","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
 
-Zeitaufwand zur Fleischuntersuchung
-§ 7. (1) Der Zeitaufwand, welcher für die Untersuchung der einzelnen Tierkörper, Nebenprodukte der Schlachtung und Eingeweide zumindest aufzuwenden ist, ergibt sich aus den Tabellen des Anhanges I zu dieser Verordnung.
-(2) Werden bei der Fleischuntersuchung amtliche Fachassistenten eingesetzt, so darf deren Verhältnis zu den amtlichen Tierärzten 3:1 nicht überschreiten. Werden auch Tierärzte im Rahmen ihrer Ausbildung zu amtlichen Tierärzten eingesetzt, so darf pro Untersuchungsteam nur ein amtlicher Fachassistent durch maximal zwei Auszubildende ersetzt werden. Davon unberührt ist der Einsatz von betriebseigenen Hilfskräften gemäß Art. 5 Z 6 lit. a der Verordnung (EG) Nr. 854/2004.
+**Zeitaufwand zur Fleischuntersuchung**
+§7. (1) Der Zeitaufwand, welcher für die Untersuchung der einzelnen Tierkörper, Nebenprodukte der Schlachtung und Eingeweide zumindest aufzuwenden ist, ergibt sich aus den Tabellen des Anhanges I zu dieser Verordnung.
+(2) Werden bei der Fleischuntersuchung amtliche Fachassistenten eingesetzt, so darf deren Verhältnis zu den amtlichen Tierärzten 3:1 nicht überschreiten. Werden auch Tierärzte im Rahmen ihrer Ausbildung zu amtlichen Tierärzten eingesetzt, so darf pro Untersuchungsteam nur ein amtlicher Fachassistent durch maximal zwei Auszubildende ersetzt werden. Davon unberührt ist der Einsatz von betriebseigenen Hilfskräften gemäß Art.5 Z6 lit.a der Verordnung (EG) Nr.854/2004.
 (3) Die maximale Arbeitszeit einer mit der Schlachttier- und Fleischuntersuchung betrauten Person darf inklusive aller Nebentätigkeiten nicht mehr als 8 Stunden täglich betragen. Eine Überschreitung der maximalen Tagesarbeitszeit um eine Stunde ist einmal pro Woche bei Bedarf zulässig.
-(4) Der Landeshauptmann hat unter Beachtung von Abs. 1 bis 3 unter Berücksichtigung der gegebenen Örtlichkeiten, Anlagen und Einrichtungen in Schlachthöfen, in denen mehr als
-1000 Großvieheinheiten Säugetiere oder 150.000 Stück Geflügel jährlich geschlachtet werden, einen Untersuchungsplan festzulegen. Der Betriebsinhaber hat dem hauptverantwortlichen Tierarzt gemäß Abs. 6 alle beabsichtigten Änderungen in der Betriebsanlage oder im Ablauf, welche Einfluss auf die Schlachttier- und Fleischuntersuchung haben, so rechtzeitig bekannt zu geben, dass eine Änderung des Untersuchungsplanes zeitgerecht erfolgen kann.
-(5) Großvieheinheiten im Sinne des Abs. 4 sind:
-____________________________________________________________________
-Rinder über 300 kg LM *1) und Einhufer 1,00 GVE
-____________________________________________________________________
-Andere Rinder 0,50 GVE
-____________________________________________________________________
-Schweine über 100 kg LM 0,20 GVE
-____________________________________________________________________
-Sonstige Schweine 0,15 GVE
-____________________________________________________________________
-Schafe, Ziegen 0,10 GVE
-____________________________________________________________________
-Ziegenkitze, Schaflämmer und Ferkel unter 15 kg LM 0,05 GVE
-____________________________________________________________________
-(6) In Betrieben, wo mehrere Untersuchungsorgane gleichzeitig tätig sind, sind im Rahmen der Diensteinteilung Untersuchungsteams unter Leitung eines dienstführenden amtlichen Tierarztes zu bilden. Weiters ist vom Landeshauptmann ein für den Betrieb hauptverantwortlicher amtlicher Tierarzt, der für die Organisation des ordnungsgemäßen Ablaufes der Schlachttier- und Fleischuntersuchung und der vorgeschriebenen Kontrollen im Betrieb verantwortlich ist, und ein Stellvertreter zu bestellen. ____________________________________________________________________
+(4) Der Landeshauptmann hat unter Beachtung von Abs.1 bis 3 unter Berücksichtigung der gegebenen Örtlichkeiten, Anlagen und Einrichtungen in Schlachthöfen, in denen mehr als
+1000 Großvieheinheiten Säugetiere oder 150.000 Stück Geflügel jährlich geschlachtet werden, einen Untersuchungsplan festzulegen. Der Betriebsinhaber hat dem hauptverantwortlichen Tierarzt gemäß Abs.6 alle beabsichtigten Änderungen in der Betriebsanlage oder im Ablauf, welche Einfluss auf die Schlachttier- und Fleischuntersuchung haben, so rechtzeitig bekannt zu geben, dass eine Änderung des Untersuchungsplanes zeitgerecht erfolgen kann.
+(5) Für die Berechnung der Großvieheinheiten im Sinne des Abs.4 sind die Werte von Anhang Ia heranzuziehen.
+(6) In Betrieben, wo mehrere Untersuchungsorgane gleichzeitig tätig sind, sind im Rahmen der Diensteinteilung Untersuchungsteams unter Leitung eines dienstführenden amtlichen Tierarztes zu bilden. Weiters ist vom Landeshauptmann ein für den Betrieb hauptverantwortlicher amtlicher Tierarzt, der für die Organisation des ordnungsgemäßen Ablaufes der Schlachttier- und Fleischuntersuchung und der vorgeschriebenen Kontrollen im Betrieb verantwortlich ist, und ein Stellvertreter zu bestellen. ____________________
 *1) LM = Lebendmasse
 
 ## § 8
@@ -146,14 +132,14 @@ Diese Aufzeichnungs- und Meldepflichten gelten für Wild aus freier Wildbahn sin
 Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. Nr. L 18 vom 23. Jänner 2003) tierseuchenrechtlichen Beschränkungen unterliegen, für die aber kein Schlachtverbot besteht, sofern keine sonstigen Beanstandungsgründe vorliegen und durch die Bundesministerin für Gesundheit und Frauen keine diesbezüglichen Ausnahmen oder abweichenden Bestimmungen erlassen wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40076383","since":"2006-03-14"} -->
+<!-- {"label":"§ 13","id":"NOR40100190","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
 
-Beurteilung nach mikrobiologischen Kriterien
-§ 13. (1) Nach den Ergebnissen der mikrobiologischen Fleischuntersuchung ist das Fleisch in folgender Weise zu beurteilen:
-- 1. Sind Erreger einer anzeigepflichtigen Tierseuche nachgewiesen worden und ist gemäß Verordnung (EG) Nr. 854/2004 nichts anderes festgelegt, so ist gemäß dem Tierseuchengesetz vorzugehen.
+**Beurteilung nach mikrobiologischen Kriterien**
+§13. (1) Nach den Ergebnissen der mikrobiologischen Fleischuntersuchung ist das Fleisch in folgender Weise zu beurteilen:
+- 1. Sind Erreger einer anzeigepflichtigen Tierseuche nachgewiesen worden und ist gemäß Verordnung (EG) Nr.854/2004 nichts anderes festgelegt, so ist gemäß dem Tierseuchengesetz vorzugehen.
 - 2. Sind für den Menschen pathogene Mikroorganismen oder deren Stoffwechselprodukte nachgewiesen worden, ist das Fleisch genussuntauglich.
-- 3. Sind in Muskelproben andere als die unter Z 2 genannten Mikroorganismen hochgradig vorhanden, so liegen fortgeschrittene Fäulnis oder Zersetzungsvorgänge vor, und das Fleisch ist genussuntauglich.
-(2) Geflügel einer Herde, bei der kein negativer Salmonellenbefund gemäß Geflügelhygieneverordnung 2000, BGBl. II Nr. 243/2000, vorliegt, muss gesondert von anderem Geflügel geschlachtet und gelagert werden. Das Fleisch dieser Herde ist in einem zugelassenen Laboratorium nach den Bestimmungen der Verordnung (EG) Nr. 2073/2005 vom 15. November 2005 über die mikrobiologischen Kriterien für Lebensmittel (ABl. Nr. L 338 vom 22.12.2005) im Rahmen der Eigenkontrolle auf Salmonellen zu untersuchen. Das weitere Vorgehen durch den Verfügungsberechtigten hat sich nach dem Ergebnis dieser Untersuchung zu richten.
+- 3. Sind in Muskelproben andere als die unter Z2 genannten Mikroorganismen hochgradig vorhanden, so liegen fortgeschrittene Fäulnis oder Zersetzungsvorgänge vor, und das Fleisch ist genussuntauglich.
+(2) Wenn bei Geflügel einer Herde, nach einer Untersuchung gemäß §37 Abs.1 oder 2 der Geflügelhygieneverordnung2007, BGBl.II Nr.100/2007, oder bei nicht aus Österreich stammendem Geflügel nach einer dieser gleichwertigen Untersuchung kein negativer Salmonellenbefund vorliegt, so sind diese Herden gesondert zu schlachten, die Schlachtkörper dieser Herden zu den Stichproben gemäß der Verordnung (EG) Nr.2073/2005 über mikrobiologische Kriterien für Lebensmittel, ABl. Nr.L338 vom 22.Dezember 2005, berichtigt durch ABl. Nr.L278 vom 10.Oktober 2006, heranzuziehen und entsprechend den Ergebnissen Maßnahmen zu setzen, wobei die Vorschriften für Hühner und Puten sinngemäß für alle Geflügelarten anzuwenden sind.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40076384","since":"2006-03-14"} -->
@@ -286,10 +272,11 @@ Beurteilung nach mikrobiologischen Kriterien
 § 27. Diese Verordnung dient der Umsetzung der Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. Nr. L 18 vom 23. Jänner 2003).
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40076398","since":"2006-03-14"} -->
+<!-- {"label":"§ 28","id":"NOR40100192","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
 
-In-Kraft-Treten
+**In-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt mit 1. Februar 2006, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 13 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 250/2008 tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40076399","since":"2006-03-14"} -->
@@ -319,12 +306,12 @@ In-Kraft-Treten
 (2) §1 Abs.2, §7 Abs.2, §16 Abs.2 und§17 Abs.4 in der Fassung der Verordnung BGBl.II Nr.82/2007, treten am 1.Mai 2007 in Kraft. §8 und §17 Abs.1 in der Fassung von BGBl.II Nr.82/2007, treten am 1.Jänner 2008 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40076401","since":"2006-03-14"} -->
+<!-- {"label":"Anl. 1","id":"NOR40100193","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
 
-Anhang I
+**Anhang I**
 Zeitaufwand bei der Fleischuntersuchung
 Für die routinemäßige Untersuchung der Schlachtkörper, der Nebenprodukte der Schlachtung und der Eingeweide müssen mindestens die unten angeführten Zeiten zur Verfügung stehen:
-I. Rinderuntersuchung (über 6 Wochen)
+I. Rinderuntersuchung (über 6 Monate)
 ____________________________________________________________________
 Tätigkeit Zeit (sek.)
 ____________________________________________________________________
@@ -341,6 +328,24 @@ ____________________________________________________________________
 Tierkörperkennzeichnung 20
 ____________________________________________________________________
 Insgesamt 300
+____________________________________________________________________
+Ia. Rinderuntersuchung ( über 6 Wochen bis unter 6 Monate)
+____________________________________________________________________
+Tätigkeit Zeit (sek)
+____________________________________________________________________
+Kopf 60
+____________________________________________________________________
+Körper 50
+____________________________________________________________________
+Organe 60
+____________________________________________________________________
+Darm 20
+____________________________________________________________________
+Reinigung und Desinfektion 10
+____________________________________________________________________
+Tierkörperkennzeichung 10
+____________________________________________________________________
+Insgesamt 210
 ____________________________________________________________________
 II. Kälberuntersuchung (bis 6 Wochen)
 ____________________________________________________________________
@@ -399,7 +404,32 @@ ____________________________________________________________________
 In dieser Zeit sind Waschen und Desinfektion nicht enthalten. Hierfür werden im Durchschnitt 0,5 sec. veranschlagt, sodass sich die Untersuchungszeit pro Tier auf 3 sec. erhöht. Dies entspricht einer maximal möglichen Untersuchung von 1200 Schlachtkörpern pro Stunde.
 VI. Anmerkungen zu den Tabellen
 Die hier angeführten Zeiten verstehen sich als Mindestuntersuchungszeiten für die Fleischuntersuchung, die je nach örtlicher Gegebenheit und technischer Ausstattung des Betriebes nach oben hin variieren können.
-Als zusätzlicher Zeitaufwand ist die Schlachttieruntersuchung, ein Zurichten des Schlachtkörpers, eine Eingabe von Befunden an der Schlachtlinie, eine eventuell erforderliche Probenentnahme zur BSE-Testung, eine Probenentnahme für eine mikrobiologische Untersuchung (MBU), eine Untersuchung auf Rückstände oder sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, das Schreiben der Schlachtprotokolle entsprechend der tatsächlich aufgewendeten Zeit zu berücksichtigen, sofern nicht im Bescheid gemäß § 7 Abs. 4 Durchschnittszeiten festgelegt werden.
+Als zusätzlicher Zeitaufwand ist die Schlachttieruntersuchung, ein Zurichten des Schlachtkörpers, eine Eingabe von Befunden an der Schlachtlinie, eine eventuell erforderliche Probenentnahme zur BSE-Testung, eine Probenentnahme für eine mikrobiologische Untersuchung (MBU), eine Untersuchung auf Rückstände oder sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, das Schreiben der Schlachtprotokolle entsprechend der tatsächlich aufgewendeten Zeit zu berücksichtigen, sofern nicht im Bescheid gemäß §7 Abs.4 Durchschnittszeiten festgelegt werden.
+
+## Anl. 1a
+<!-- {"label":"Anl. 1a","id":"NOR40100194","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
+
+**Anhang Ia**
+**Berechnung der Großvieheinheiten gemäß § 7 Abs. 5**
+| Tiergattung | GVE |
+| Rinder bis 6 Wochen | 0.15 |
+| Rinder von 6 Wochen bis 6 Monate | 0.4 |
+| Rinder von 6 Monate bis 2 Jahre | 0.6 |
+| Rinder über 2 Jahre | 1.0 |
+| Einhufer bis 1 Jahr | 0.5 |
+| Einhufer über 1 Jahr | 1.0 |
+| Ferkel unter 15 kg LM | 0.05 |
+| Ferkel über 15 kg bis 30 kg LM | 0.07 |
+| Mastschweine über 30 kg LM bis160 kg LM | 0.15 |
+| Schlachtschweine über 160 kg LM | 0.3 |
+| Schafe und Ziegen unter 6 Monate | 0.07 |
+| Schafe und Ziegen über 6 Monate | 0.15 |
+| (Farm-)Rotwild bis 6 Monate | 0.07 |
+| (Farm-)Rotwild 6 Monate bis 1 Jahr | 0.15 |
+| (Farm-)Rotwild ab 1Jahr | 0.25 |
+| Sonstige (Farm-)Wildwiederkäuer, und Lamas bis 1 Jahr | 0.07 |
+| Sonstige (Farm-)Wildwiederkäuer, und Lamas über 1 Jahr | 0.15 |
+| Mastkaninchen | 0.0025 |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40076402","since":"2006-03-14"} -->
