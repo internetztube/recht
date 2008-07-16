@@ -476,13 +476,15 @@ nachkommt.
 (2) Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen eine Kopie der Arbeitszeitaufzeichnungen auszuhändigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40090340","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40101159","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-**Abschnitt 5**
+**ABSCHNITT 5**
 **Sonderbestimmungen für Arbeitnehmer in Betrieben des öffentlichen Verkehrs**
 **Allgemeine Sonderbestimmungen**
 § 18. (1) In dem öffentlichen Verkehr dienenden Unternehmen gelten, soweit sie nicht nach § 1 Abs. 2 von diesem Bundesgesetz ausgenommen sind, die Bestimmungen dieses Bundesgesetzes nach Maßgabe des Abschnittes 5 für
-- 1. Arbeitnehmer in Haupt- oder Nebenbahnunternehmen gemäß § 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60, die als Fahrpersonal eingesetzt sind oder fahrplangebundene Tätigkeiten ausüben;
+- 1. Arbeitnehmer, die
+  - a) auf Haupt- oder Nebenbahnen gemäß § 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60, als Zugpersonal (§ 18f Abs. 1 Z 1) eingesetzt sind, oder
+  - b) in Haupt- oder Nebenbahnunternehmen sonstige fahrplangebundene Tätigkeiten ausüben;
 - 2. Arbeitnehmer in Straßenbahn- oder Oberleitungsomnibusunternehmen gemäß § 5 des Eisenbahngesetzes, die
   - a) als Fahrpersonal eingesetzt sind,
   - b) fahrplangebundene Tätigkeiten ausüben oder
@@ -496,7 +498,7 @@ nachkommt.
 - 6. Arbeitnehmer, die in Unternehmen nach dem
   - a) Luftfahrtgesetz 1957, BGBl. Nr. 253,
   - b) Flughafen-Bodenabfertigungsgesetz, BGBl. I Nr. 97/1998,
-  - c) Luftfahrtsicherheitsgesetz – LSG, BGBl. Nr. 824/1992,
+  - c) Luftfahrtsicherheitsgesetz LSG, BGBl. Nr. 824/1992,
 als Flughafenpersonal oder als Flugsicherungspersonal Tätigkeiten ausüben, die zur Aufrechterhaltung des Luftverkehrs ständig erforderlich sind;
 auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 (2) Durch Kollektivvertrag kann zugelassen werden, daß die nach den §§ 3 oder 5 zulässige wöchentliche Normalarbeitszeit abweichend von § 4 und abweichend von der nach § 3 Abs. 1 zulässigen tägliche Normalarbeitszeit innerhalb eines mehrwöchigen Durchrechnungszeitraumes so verteilt wird, daß im wöchentlichen Durchschnitt die nach den §§ 3 oder 5 zulässige wöchentliche Normalarbeitszeit nicht überschritten wird. Dabei, sowie in den Fällen der Überstundenarbeit abweichend von § 7 Abs. 1 und 2, darf die Tagesarbeitszeit zehn Stunden, in den Fällen des § 5 jedoch zwölf Stunden, insoweit überschreiten, als dies die Aufrechterhaltung des Verkehrs erfordert.
@@ -505,10 +507,10 @@ auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 (5) Abweichungen nach Abs. 2 bis 4 oder §§ 18a bis 18d sind auch durch Betriebsvereinbarung zulässig, wenn für die betroffenen Arbeitnehmer kein Kollektivvertrag wirksam ist.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40051216","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 18a","id":"NOR40101160","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Arbeitnehmer in Eisenbahn-, Straßenbahn- und Seilbahnunternehmen
-§ 18a. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 1 bis 3 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit auf mindestens acht Stunden verkürzt wird. Diese Verkürzung ist innerhalb der nächsten 21 Tage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. An höchstens zwei Tagen pro Woche kann durch Kollektivvertrag eine Verkürzung auf mindestens sechs Stunden zugelassen werden, wobei die erste Verkürzung innerhalb von sieben Tagen auszugleichen ist, die zweite Verkürzung innerhalb von 14 Tagen.
+**Arbeitnehmer in Straßenbahn- und Seilbahnunternehmen**
+§ 18a. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 2 und 3 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit auf mindestens acht Stunden verkürzt wird. Diese Verkürzung ist innerhalb der nächsten 21 Tage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. An höchstens zwei Tagen pro Woche kann durch Kollektivvertrag eine Verkürzung auf mindestens sechs Stunden zugelassen werden, wobei die erste Verkürzung innerhalb von sieben Tagen auszugleichen ist, die zweite Verkürzung innerhalb von 14 Tagen.
 
 ## § 18b
 <!-- {"label":"§ 18b","id":"NOR40051217","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
@@ -533,10 +535,81 @@ Arbeitnehmer in Eisenbahn-, Straßenbahn- und Seilbahnunternehmen
 § 18d. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 6 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 zustehende tägliche Ruhezeit auf mindestens zehn Stunden verkürzt wird, wenn in der unmittelbar auf diese verkürzte Ruhezeit folgenden Arbeitszeit spätestens nach sechs Stunden neben der Ruhepause gemäß § 11 zusätzlich eine Ruhepause von 30 Minuten gewährt wird. § 12 Abs. 2 bleibt unberührt.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"NOR40081009","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 18e","id":"NOR40101161","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Fliegendes Personal
-§ 18e. Für das fliegende Personal von Luftfahrtunternehmen sind die Abschnitte 2 und 3 sowie die §§ 12a Abs. 4 bis 6, 20a und 20b nicht anzuwenden. Für diese Arbeitnehmer richten sich die höchstzulässigen Arbeitszeiten und die täglichen Mindestruhezeiten nach den auf Grund der Luftverkehrsbetreiberzeugnis-Verordnung 2004 – AOCV 2004, BGBl. II Nr. 425/2004, in der jeweils geltenden Fassung, durch Bescheid genehmigten Flugbetriebsvorschriften.
+**Fliegendes Personal**
+§ 18e. (1) Soweit in diesem Bundesgesetz
+- 1. auf die EU-OPS verwiesen wird, ist dies ein Verweis auf Anhang III der Verordnung (EG) Nr. 3922/91 des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. 373 vom 31.12.1991, S. 4, in der jeweils geltenden Fassung;
+- 2. auf die AOCV 2008 verwiesen wird, ist dies ein Verweis auf die Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend die Voraussetzungen für die Erteilung des Luftverkehrsbetreiberzeugnisses (AOCV 2008), BGBl. II Nr. 254/2008, in der jeweils geltenden Fassung;
+- 3. der Begriff „Blockzeit“ verwendet wird, bezeichnet dies die Zeit zwischen der ersten Bewegung eines Luftfahrzeugs aus seiner Parkposition zum Zweck des Startens bis zum Stillstand an der zugewiesenen Parkposition und bis alle Triebwerke abgestellt sind;
+- 4. der Begriff „Blockzeit“ für Hubschrauber verwendet wird, bezeichnet dies die Zeit vom Beginn des Drehens der Rotoren zum Zweck des Startens bis zum Stillstand.
+(2) Für das fliegende Personal von Luftfahrtunternehmen sind der Abschnitt 2, mit Ausnahme des § 2, und der Abschnitt 3 sowie die §§ 12a Abs. 4 bis 6, 20a und 20b nicht anzuwenden. Für diese Arbeitnehmer darf
+- 1. die Blockzeit 900 Stunden pro Jahr und
+- 2. die Jahresarbeitszeit 2000 Stunden
+nicht überschreiten. Die Jahresarbeitszeit ist möglichst gleichmäßig zu verteilen. Die Organisation des Arbeitsrhythmus durch den Arbeitgeber hat den allgemeinen Grundsatz zu berücksichtigen, dass die Arbeit dem Arbeitnehmer angepasst sein muss.
+(3) Für Arbeitnehmer, die unter den Geltungsbereich der EU-OPS fallen, sind überdies die Bestimmungen des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften anzuwenden.
+(4) Für Arbeitnehmer, die nicht unter den Geltungsbereich der EU-OPS fallen, sind überdies die Anhänge 1 und 2 der AOCV 2008 einschließlich österreichischer Durchführungsvorschriften anzuwenden.
+(5) § 26 gilt unbeschadet der in der EU-OPS oder in der AOCV 2008 vorgesehenen Aufzeichnungspflichten.
+
+## § 18f
+<!-- {"label":"§ 18f","id":"NOR40101163","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Unterabschnitt 5a**
+**Sonderbestimmungen für Arbeitnehmer auf Haupt- oder Nebenbahnen**
+**Begriffsbestimmungen**
+§ 18f. (1) Im Sinne dieses Bundesgesetzes ist
+- 1. Zugpersonal das Personal, das als Triebfahrzeugführer oder Zugbegleitpersonal an Bord eines Zuges beschäftigt wird;
+- 2. Triebfahrzeugführer jeder Arbeitnehmer, der für das Fahren eines Triebfahrzeuges verantwortlich ist;
+- 3. grenzüberschreitendes Zugpersonal jenes Zugpersonal, das mindestens eine Stunde seiner täglichen Arbeitszeit im interoperablen grenzüberschreitenden Verkehr gemäß Z 6 eingesetzt wird;
+- 4. eine auswärtige Ruhezeit eine tägliche Ruhezeit, die nicht am üblichen Wohnort des als Zugpersonal eingesetzten Arbeitnehmers genommen werden kann;
+- 5. Fahrzeit die Dauer der geplanten Tätigkeit, während der der Triebfahrzeugführer die Verantwortung für das Fahren des Triebfahrzeuges trägt, ausgenommen die Zeit, die für das Auf- und Abrüsten des Triebfahrzeuges eingeplant ist. Sie schließt jedoch geplante Unterbrechungen ein, in denen der Triebfahrzeugführer für das Fahren des Triebfahrzeuges verantwortlich bleibt;
+- 6. interoperabler grenzüberschreitender Verkehr ein grenzüberschreitender Verkehr, für den gemäß der Richtlinie 2001/14/EG, ABl. Nr. L 75 vom 15.03.2001, S. 29, mindestens zwei Sicherheitsbescheinigungen für das Eisenbahnunternehmen erforderlich sind.
+(2) Als interoperabler grenzüberschreitender Verkehr gemäß Abs. 1 Z 6 gilt jedoch nicht
+- 1. der grenzüberschreitende Personennah- und -regionalverkehr,
+- 2. der grenzüberschreitende Güterverkehr, welcher nicht mehr als 15 Kilometer über die Grenze hinausgeht,
+- 3. Zugbewegungen auf grenzüberschreitenden Strecken, die ihre Fahrt auf der Infrastruktur desselben Mitgliedstaats beginnen und beenden und die Infrastruktur eines anderen Mitgliedstaats nutzen, ohne dort anzuhalten (Korridorverkehr),
+- 4. der Verkehr zwischen den im Anhang der Richtlinie 2005/47/EG aufgeführten offiziellen Grenzbahnhöfen.
+
+## § 18g
+<!-- {"label":"§ 18g","id":"NOR40101164","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Tägliche Ruhezeit**
+§ 18g. (1) Abweichend von § 12 Abs. 1 beträgt die tägliche Ruhezeit des grenzüberschreitenden Zugpersonals zwölf Stunden. Sie kann in folgenden Fällen verkürzt werden:
+- 1. einmal pro Woche auf mindestens neun Stunden, wenn dafür eine entsprechende Verlängerung der nächsten täglichen Ruhezeit am Wohnort erfolgt;
+- 2. auf mindestens acht Stunden ohne Ausgleich, wenn es sich um eine auswärtige tägliche Ruhezeit handelt.
+Eine verkürzte Ruhezeit gemäß Z 1 darf nicht zwischen zwei auswärtigen Ruhezeiten gemäß Z 2 festgelegt werden. Auf eine auswärtige Ruhezeit hat jedenfalls eine tägliche Ruhezeit am Wohnort zu folgen.
+(2) Für das sonstige Zugpersonal und Arbeitnehmer nach § 18 Abs. 1 Z 1 lit. b ist § 18a anzuwenden.
+
+## § 18h
+<!-- {"label":"§ 18h","id":"NOR40101165","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Ruhepausen für das Zugpersonal**
+§ 18h. (1) Auf das Zugpersonal ist § 11 nicht anzuwenden.
+(2) Die Arbeitszeit der Triebfahrzeugführer ist bei einer
+- 1. Gesamtdauer der Arbeitszeit von mehr als sechs Stunden durch eine Ruhepause von mindestens 30 Minuten,
+- 2. Gesamtdauer der Arbeitszeit von mehr als acht Stunden durch eine Ruhepause von mindestens 45 Minuten
+zu unterbrechen.
+(3) Beträgt die Gesamtdauer der Arbeitszeit des Zugbegleitpersonals mehr als sechs Stunden, ist sie durch eine Ruhepause von mindestens 30 Minuten zu unterbrechen.
+(4) Die zeitliche Lage und die Länge der Ruhepause müssen ausreichend sein, um eine effektive Erholung des Zugpersonals zu sichern.
+
+## § 18i
+<!-- {"label":"§ 18i","id":"NOR40101166","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Fahrzeit für Triebfahrzeugführer**
+§ 18i. (1) Die Fahrzeit eines Triebfahrzeugführers zwischen zwei Ruhezeiten darf neun Stunden nicht überschreiten. Werden mindestens drei Stunden im Nachtzeitraum gemäß § 12a Abs. 1 gefahren, darf die Fahrzeit acht Stunden nicht überschreiten.
+(2) Innerhalb eines Zeitraumes von zwei aufeinander folgenden Wochen darf die Fahrzeit eines grenzüberschreitenden Triebfahrzeugführers 80 Stunden nicht überschreiten.
+
+## § 18j
+<!-- {"label":"§ 18j","id":"NOR40101167","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Abweichungen für den nationalen Verkehr**
+§ 18j. Für Zugpersonal, das nicht grenzüberschreitend eingesetzt wird, kann der Kollektivvertrag Abweichungen von den §§ 18h und 18i Abs. 1 vorsehen.
+
+## § 18k
+<!-- {"label":"§ 18k","id":"NOR40101168","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Arbeitszeitaufzeichnungen**
+§ 18k. Aufzeichnungen über die Arbeitszeit des Zugpersonals gemäß § 26 sind für mindestens ein Jahr aufzubewahren.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40008474","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
@@ -651,12 +724,12 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40081010","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40101169","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Abschnitt 7
-Ausnahmen
-Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+**Abschnitt 7**
+**Ausnahmen**
+**Außergewöhnliche Fälle**
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -697,23 +770,25 @@ Außergewöhnliche Fälle
 (5) Bei Einführung einer Wochenarbeitszeit von zweiundvierzig Stunden tritt an Stelle des im Abs. 2 genannten Zuschlages von 7,5 vH ein solcher von 5 vH. Eine Arbeitsstunde ist daher dann mit 63 Minuten in Anschlag zu bringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40081011","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40101171","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Ausnahmen im öffentlichen Interesse
-§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1 und 18d zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+**Ausnahmen im öffentlichen Interesse**
+§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40081012","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40101172","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
 **ABSCHNITT 8**
 **Gemeinsame Vorschriften**
 **Auflagepflicht**
-§ 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle einen Abdruck
+§ 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, soweit diese Vorschriften für die Betriebsstätte in Betracht kommen, einen Abdruck
 - 1. dieses Bundesgesetzes,
 - 2. der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
-- 3. der Verordnung (EG) Nr. 561/2006 und
-- 4. der Verordnung (EWG) Nr. 3821/85
-aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen, soweit diese Vorschriften für die Betriebsstätte in Betracht kommen.
+- 3. der Verordnung (EG) Nr. 561/2006,
+- 4. der Verordnung (EWG) Nr. 3821/85,
+- 5. des Abschnittes Q der EU-OPS oder
+- 6. der Anhänge 1 und 2 der AOCV 2008
+aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40034231","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
@@ -860,16 +935,17 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40081015","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40101174","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Bezugnahme auf Richtlinien
-§ 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
-- 1. Richtlinie 2003/88/EG des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr. L 299 vom 18.11.2003 S. 9);
-- 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
-- 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
-- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
-- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
-- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35).
+**Bezugnahme auf Richtlinien**
+§32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 2003/88/EG des Rates vom 4.November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr.L299 vom 18.11.2003S. 9);
+- 2. Richtlinie 97/81/EG des Rates vom 15.Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr.L14 vom 20.01.1998S. 9);
+- 3. Richtlinie 1999/63/EG des Rates vom 21.Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr.L167 vom 02.07.1999S. 33);
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13.Dezember 1999 (ABl. Nr.L14 vom 20.01.2000S. 29);
+- 5. Richtlinie 2000/79/EG des Rates vom 27.November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr.L302 vom 01.12.2000S. 57);
+- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11.März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr.L80 vom 23.03.2002S. 35);
+- 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18.Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr.L195 vom 27.07.2005,S. 15).
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -883,19 +959,20 @@ Bezugnahme auf Richtlinien
 § 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 5 Abs. 2 und 3, § 13b Abs. 2 und 3, § 13c Abs. 3, § 14 Abs. 4, § 14a Abs. 1 und 2, § 15a Abs. 5, § 16 Abs. 3 und 4 sowie § 18 Abs. 5.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40081017","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 32c","id":"NOR40101175","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Übergangsbestimmungen
-§ 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
-(2) Für die am 1. Mai 1997 anhängigen Verwaltungsverfahren der Arbeitsinspektorate und für rechtskräftige Bescheide in Angelegenheiten, die nach den Änderungen durch das Bundesgesetz, BGBl. I Nr. 46/1997, nicht mehr der Arbeitsinspektion zugewiesen sind, sowie Bescheide gemäß § 17 Abs. 4 gilt folgendes:
-- 1. Rechtskräftige Bescheide gemäß §§ 5 Abs. 2, 7 Abs. 5, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 bleiben unberührt.
-- 2. Anhängige Verwaltungsverfahren gemäß § 7 Abs. 5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§ 5 Abs. 2, 8 Abs. 4, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 sind einzustellen.
-- 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
-(3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
-(4) Sieht ein Kollektivvertrag oder eine Betriebsvereinbarung im Rahmen der Zulassung einer Arbeitszeitverlängerung nach § 14 in der Fassung vor In-Kraft-Treten der Änderungen durch das Bundesgesetz BGBl. I Nr. 138/2006 eine Regelung vor, die nach In-Kraft-Treten dieser Änderungen nicht mehr zulässig ist, gilt diese Regelung ab diesem Zeitpunkt auf das nach § 13b Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 höchstzulässige Ausmaß eingeschränkt.
-(5) Bis zum In-Kraft-Treten der Änderungen des § 28 Abs. 1a durch das Bundesgesetz BGBl. I Nr. 138/2006 sind Arbeitgeber und deren Bevollmächtigte nach § 28 Abs. 1a zu bestrafen, die
-- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß § 2 Abs. 2, § 13b Abs. 2 und 3 oder § 14 Abs. 2 hinaus einsetzen oder die Aufforderung nach § 13b Abs. 4 unterlassen;
-- 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
+**Übergangsbestimmungen**
+§32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art.II Abs.1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr.456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr.3821/85 ausgerüstet sind, ist §28 Abs.1b Z2 bis zum 31.Dezember 1994 nicht anzuwenden.
+(2) Für die am 1.Mai 1997 anhängigen Verwaltungsverfahren der Arbeitsinspektorate und für rechtskräftige Bescheide in Angelegenheiten, die nach den Änderungen durch das Bundesgesetz, BGBl.I Nr.46/1997, nicht mehr der Arbeitsinspektion zugewiesen sind, sowie Bescheide gemäß §17 Abs.4 gilt folgendes:
+- 1. Rechtskräftige Bescheide gemäß §§5 Abs.2, 7 Abs.5, 11 Abs.5, 12 Abs.2, 14 Abs.4 und 16 Abs.5 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl.I Nr.46/1997 bleiben unberührt.
+- 2. Anhängige Verwaltungsverfahren gemäß §7 Abs.5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§5 Abs.2, 8 Abs.4, 11 Abs.5, 12 Abs.2, 14 Abs.4 und 16 Abs.5 sind einzustellen.
+- 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß §17 Abs.4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl.I Nr.46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des §17 Abs.4. Eine Übermittlung an das Arbeitsinspektorat gemäß §17 Abs.4 vierter Satz kann entfallen.
+(3) Die Normen der kollektiven Rechtsgestaltung im Sinne des §12a Abs.5 sind längstens bis zum Ablauf des 31.Dezember 2002 zu erlassen oder anzupassen.
+(4) Sieht ein Kollektivvertrag oder eine Betriebsvereinbarung im Rahmen der Zulassung einer Arbeitszeitverlängerung nach §14 in der Fassung vor In-Kraft-Treten der Änderungen durch das Bundesgesetz BGBl.I Nr.138/2006 eine Regelung vor, die nach In-Kraft-Treten dieser Änderungen nicht mehr zulässig ist, gilt diese Regelung ab diesem Zeitpunkt auf das nach §13b Abs.2 und 3 in der Fassung des Bundesgesetzes BGBl.I Nr.138/2006 höchstzulässige Ausmaß eingeschränkt.
+(5) Bis zum In-Kraft-Treten der Änderungen des §28 Abs.1a durch das Bundesgesetz BGBl.I Nr.138/2006 sind Arbeitgeber und deren Bevollmächtigte nach §28 Abs.1a zu bestrafen, die
+- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß §2 Abs.2, §13b Abs.2 und 3 oder §14 Abs.2 hinaus einsetzen oder die Aufforderung nach §13b Abs.4 unterlassen;
+- 2. Ruhepausen gemäß §13c oder Ruhezeitverlängerungen gemäß §14 Abs.3 nicht gewähren.
+(6) Als kollektivvertragliche Regelungen im Sinne des §18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des §18j entsprechen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40090345","since":"2007-08-01","amended_by":"BGBl. I Nr. 61/2007"} -->

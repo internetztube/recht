@@ -251,11 +251,11 @@ notwendig sind. In den Fällen der Z 1, 4 und 5 ist die Beschäftigung von Arbei
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40060440","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40101186","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-5. ABSCHNITT
-Sonderbestimmungen
-Sonderbestimmungen für Arbeitnehmer in Verkehrsbetrieben
+**5. ABSCHNITT**
+**Sonderbestimmungen**
+**Sonderbestimmungen für Arbeitnehmer in Verkehrsbetrieben**
 § 19. (1) Für Arbeitnehmer
 - 1. in Verkehrsbetrieben im Sinne des
   - a) Kraftfahrliniengesetzes (KfLG),
@@ -272,8 +272,20 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
 - 3. In Fällen des besonderen Bedarfes kann zur Aufrechterhaltung des Verkehrs durch Betriebe im Sinne des Abs. 1 eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
 (3) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend festlegen, Regelungen im Sinne der Abs. 1 und 2 treffen.
-(4) Arbeitnehmern, die im Rahmen des fliegenden Personals von Luftfahrtunternehmen beschäftigt werden, sind in einem Durchrechnungszeitraum von einem Jahr pro Kalendermonat durchschnittlich mindestens acht, in jedem Monat jedoch mindestens sieben arbeitsfreie Kalendertage am Wohnsitzort zu gewähren. Arbeitsfreie Kalendertage sind den Arbeitnehmern mindestens zehn Tage im Voraus bekannt zu geben. Fallen diese in eine wöchentliche Ruhezeit, sind sie anzurechnen.
+(3a) Soweit in diesem Bundesgesetz auf die EU-OPS verwiesen wird, ist dies ein Verweis auf Anhang III der Verordnung (EG) Nr. 3922/91 des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. 373 vom 31.12.1991, S. 4, in der jeweils geltenden Fassung.
+(4) Arbeitnehmern, die im Rahmen des fliegenden Personals von Luftfahrtunternehmen beschäftigt werden, sind zu gewähren:
+- 1. sofern sie unter den Geltungsbereich der EU-OPS fallen, mindestens wöchentliche Ruhezeiten im Sinne der Bestimmungen des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften,
+- 2. im Übrigen jedoch in einem Durchrechnungszeitraum von einem Jahr pro Kalendermonat durchschnittlich mindestens acht, in jedem Monat jedoch mindestens sieben arbeitsfreie Kalendertage am Wohnsitzort. Arbeitsfreie Kalendertage sind den Arbeitnehmern zehn Tage im Voraus bekannt zu geben. Fallen diese in eine wöchentliche Ruhezeit, sind sie anzurechnen.
 (5) Auf Arbeitnehmer gemäß Abs. 4, für die kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten, sind die Abschnitte 2 bis 4 dieses Bundesgesetzes nicht anzuwenden.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40101187","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+
+**Sonderbestimmungen für das grenzüberschreitend eingesetzte Zugpersonal**
+§ 19a. Für Arbeitnehmer gemäß § 18f Abs. 1 Z 3 AZG ist § 19 mit Ausnahme von Abs. 2 Z 2 und 3 nicht anzuwenden. Diese haben statt dessen Anspruch auf die Gewährung einer 36stündigen wöchentlichen Ruhezeit pro Kalenderwoche. Darüber hinaus haben sie Anspruch
+- 1. auf die Verlängerung von zwölf wöchentlichen Ruhezeiten pro Jahr auf 60 Stunden, die den Samstag und den Sonntag umfassen müssen,
+- 2. auf die Verlängerung von zwölf weiteren wöchentlichen Ruhezeiten pro Jahr auf 60 Stunden, die nicht den Samstag und den Sonntag umfassen müssen, sowie
+- 3. auf 28 weitere 24stündige Ruhezeiten.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12100008","since":"1984-07-01"} -->
@@ -479,16 +491,17 @@ Strafbestimmungen
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40081026","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 32b","id":"NOR40101189","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Bezugnahme auf Richtlinien
-§ 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
-- 1. Richtlinie 2003/88/EG des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr. L 299 vom 18.11.2003 S. 9).
-- 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
-- 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
-- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
-- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
-- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35).
+**Bezugnahme auf Richtlinien**
+§32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 2003/88/EG des Rates vom 4.November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr.L299 vom 18.11.2003S. 9).
+- 2. Richtlinie 97/81/EG des Rates vom 15.Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr.L14 vom 20.01.1998S. 9);
+- 3. Richtlinie 1999/63/EG des Rates vom 21.Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr.L167 vom 02.07.1999S. 33);
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13.Dezember 1999 (ABl. Nr.L14 vom 20.01.2000S. 29);
+- 5. Richtlinie 2000/79/EG des Rates vom 27.November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr.L302 vom 01.12.2000S. 57);
+- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11.März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr.L80 vom 23.03.2002S. 35);
+- 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18.Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr.L195 vom 27.07.2005,S. 15).
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40090348","since":"2007-08-01","amended_by":"BGBl. I Nr. 61/2007"} -->
