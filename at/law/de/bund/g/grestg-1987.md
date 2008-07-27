@@ -106,6 +106,21 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (2) Bildet das Grundstück, das Gegenstand des Erwerbsvorganges ist, einen Teil einer wirtschaftlichen Einheit (Untereinheit), für die ein Einheitswert festgestellt ist, so ist als Wert das Dreifache des auf das Grundstück entfallenden Teilbetrages des Einheitswertes anzusetzen; im Falle des § 4 Abs. 2 Z 2 ist der entsprechende Teilbetrag des Einheitswertes anzusetzen. Der Teilbetrag ist unter sinngemäßer Anwendung der Grundsätze, die für die Zerlegung der Einheitswerte gelten, zu ermitteln.
 (3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen zu ermitteln, in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt. Wird ein besonderer Einheitswert festgestellt, ist - abgesehen vom Fall des § 4 Abs. 2 Z 2 - das Dreifache des besonderen Einheitswertes (Teilbetrages des besonderen Einheitswertes) anzusetzen.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40099513","since":"2008-07-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+
+**Steuersatz**
+§7. Die Steuer beträgt beim Erwerb von Grundstücken:
+1. durch den Ehegatten, einen Elternteil, ein Kind, ein
+Enkelkind, ein Stiefkind, ein Wahlkind oder ein
+Schwiegerkind des Übergebers ....................... 2vH,
+2. durch einen Ehegatten von dem anderen Ehegatten bei
+Aufteilung ehelichen Gebrauchsvermögens und
+ehelicher Ersparnisse anläßlich der Scheidung,
+Aufhebung oder Nichtigerklärung der Ehe ............ 2vH,
+3. durch andere Personen .............................. 3,5vH.
+Beim Erwerb von land- und forstwirtschaftlichen Grundstücken, wenn die Steuer nach §4 Abs.2 Z1 oder Z4 zu berechnen ist, ermäßigt sich diese um höchstens 110 Euro. Diese Ermäßigung steht innerhalb von zehn Jahren einmalig zu, wenn zwischen denselben Personen mehrere derartige Erwerbe von land- und forstwirtschaftlichen Grundstücken erfolgen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40099514","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
 
