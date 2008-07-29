@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40097733","since":"2008-04-24"} -->
+<!-- {"label":"Art. 1","id":"NOR40100603","since":"2008-07-29","amended_by":"BGBl. II Nr. 272/2008"} -->
 
 - 1. im Burgenland:
 Ambulantes Betreuungsangebot
@@ -30,7 +30,8 @@ Zentrum für seelische Gesundheit Oberwart
 Wienerstraße 40
 7400 Oberwart
 - 2. in Kärnten:
-Ambulantes Betreuungsangebot Arbeitsvereinigung der Sozialhilfeverbände (AvS) Psychosoziales Beratungszentrum
+Ambulantes Betreuungsangebot
+Arbeitsvereinigung der Sozialhilfeverbände (AvS) Psychosoziales Beratungszentrum
 Fischlstraße 40
 9021 Klagenfurt
 Arbeitsvereinigung der Sozialhilfeverbände (AvS)
@@ -71,6 +72,12 @@ Ambulantes Betreuungsangebot
 Niederösterreichische Suchtberatung
 Marienplatz 1 (Salvatorianerkloster)
 2130 Mistelbach
+Suchtberatung Baden des Anton-Proksch-Instituts
+Helenenstraße 40/4/41
+2500 Baden
+Suchtberatung Wiener Neustadt des Anton-Proksch-Instituts
+Lange Gasse 18
+2700 Wiener Neustadt
 Suchtberatung der Caritas
 Psychosozialer Dienst Amstetten
 Hauptplatz 37
