@@ -74,7 +74,7 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40052886","since":"2004-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40100134","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Sexuelle Belästigung**
 § 6. (1) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn eine Person
@@ -82,13 +82,13 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 2. durch den/die Arbeitgeber/in dadurch diskriminiert wird, indem er/sie es schuldhaft unterlässt, im Falle einer sexuellen Belästigung durch Dritte (Z 3) eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen,
 - 3. durch Dritte in Zusammenhang mit seinem/ihrem Arbeitsverhältnis belästigt wird oder
 - 4. durch Dritte außerhalb eines Arbeitsverhältnisses (§ 4) belästigt wird.
-(2) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
+(2) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt oder dies bezweckt, für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
+- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt oder
 - 2. der Umstand, dass die betroffene Person ein der sexuellen Sphäre zugehöriges Verhalten seitens des/der Arbeitgebers/Arbeitgeberin oder von Vorgesetzten oder Kolleg/inn/en zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zur Berufsausbildung, Beschäftigung, Weiterbeschäftigung, Beförderung oder Entlohnung oder zur Grundlage einer anderen Entscheidung in der Arbeitswelt gemacht wird.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur sexuellen Belästigung einer Person vor.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40052887","since":"2004-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40100135","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Belästigung**
 § 7. (1) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn eine Person durch geschlechtsbezogene Verhaltensweisen
@@ -96,16 +96,16 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 2. durch den/die Arbeitgeber/in dadurch diskriminiert wird, indem er/sie es schuldhaft unterlässt, im Falle einer Belästigung durch Dritte (Z 3) eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen,
 - 3. durch Dritte in Zusammenhang mit seinem/ihrem Arbeitsverhältnis belästigt wird oder
 - 4. durch Dritte außerhalb eines Arbeitsverhältnisses (§ 4) belästigt wird.
-(2) Geschlechtsbezogene Belästigung liegt vor, wenn ein geschlechtsbezogenes Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
+(2) Geschlechtsbezogene Belästigung liegt vor, wenn ein geschlechtsbezogenes Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt oder dies bezweckt, für die betroffene Person unerwünscht ist und
+- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt oder
 - 2. der Umstand, dass die betroffene Person eine geschlechtsbezogene Verhaltensweise seitens des/der Arbeitgebers/Arbeitgeberin oder Vorgesetzten oder Kolleg/inn/en zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zur Berufsausbildung, Beschäftigung, Weiterbeschäftigung, Beförderung und Entlohnung oder zur Grundlage einer anderen Entscheidung in der Arbeitswelt gemacht wird.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person vor.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40052888","since":"2004-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40100136","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Positive Maßnahmen**
-§ 8. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmerinnen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen Maßnahmen zur Förderung der Gleichstellung von Frauen und Männern, insbesondere durch Beseitigung tatsächlich bestehender Ungleichheiten im Sinne des Art. 7 Abs. 2 B-VG, gelten nicht als Diskriminierungen im Sinne dieses Gesetzes. Der Bund kann für besondere Aufwendungen, die Arbeitgeber/inne/n bei der Durchführung solcher Maßnahmen entstehen, Förderungen gewähren.
+§ 8. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmer/innen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen Maßnahmen zur Förderung der Gleichstellung von Frauen und Männern, insbesondere durch Beseitigung tatsächlich bestehender Ungleichheiten im Sinne des Art. 7 Abs. 2 B-VG, gelten nicht als Diskriminierungen im Sinne dieses Gesetzes. Dies gilt auch für Maßnahmen zur Förderung der Gleichstellung von Frauen und Männern in den in § 4 genannten Bereichen. Der Bund kann für besondere Aufwendungen, die Arbeitgeber/inne/n bei der Durchführung solcher Maßnahmen entstehen, Förderungen gewähren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40052889","since":"2004-07-01"} -->
@@ -128,11 +128,11 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 11. Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen weder Kriterien für die Beurteilung der Arbeit der Frauen einerseits und der Arbeit der Männer andererseits vorschreiben, die zu einer Diskriminierung führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40066948","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40100137","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 12. (1) Ist das Arbeitsverhältnis wegen Verletzung des Gleichbehandlungsgebotes des § 3 Z 1 nicht begründet worden, so ist der/die Arbeitgeber/in gegenüber dem/der Stellenwerber/in zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
-- 1. mindestens ein Monatsentgelt, wenn der/die Stellenwerber/in bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
+- 1. mindestens zwei Monatsentgelte, wenn der/die Stellenwerber/in bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
 - 2. bis 500 Euro, wenn der/die Arbeitgeber/in nachweisen kann, dass der einem/einer Stellenwerber/in durch die Diskriminierung entstandene Schaden nur darin besteht, dass die Berücksichtigung seiner/ihrer Bewerbung verweigert wird.
 (2) Erhält ein/e Arbeitnehmer/in wegen Verletzung des Gleichbehandlungsgebotes des § 3 Z 2 durch den/die Arbeitgeber/in für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, ein geringeres Entgelt als ein/e Arbeitnehmer/in des anderen Geschlechtes, so hat er/sie gegenüber dem/der Arbeitgeber/in Anspruch auf Bezahlung der Differenz und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (3) Bei Verletzung des Gleichbehandlungsgebotes des § 3 Z 3 hat der/die Arbeitnehmer/in Anspruch auf Gewährung der betreffenden Sozialleistung oder Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
@@ -141,18 +141,19 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 1. die Entgeltdifferenz für mindestens drei Monate, wenn der/die Arbeitnehmer/in bei diskriminierungsfreier Auswahl beruflich aufgestiegen wäre, oder
 - 2. bis 500 Euro, wenn der/die Arbeitgeber/in nachweisen kann, dass der einem/einer Arbeitnehmer/in durch die Diskriminierung entstandene Schaden nur darin besteht, dass die Berücksichtigung seiner/ihrer Bewerbung verweigert wird.
 (6) Bei Verletzung des Gleichbehandlungsgebotes des § 3 Z 6 hat der/die Arbeitnehmer/in Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein/e Arbeitnehmer/in des anderen Geschlechtes oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(7) Ist das Arbeitsverhältnis vom/von der Arbeitgeber/Arbeitgeberin wegen des Geschlechtes des/der Arbeitnehmers/Arbeitnehmerin oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendigt worden (§ 3 Z 7), so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
-(8) Bei Verletzung des Gleichbehandlungsgebotes des § 4 Z 1 hat die betroffene Person Anspruch auf Einbeziehung in die entsprechenden Berufsberatungs-, Weiterbildungs- und Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(7) Ist das Arbeitsverhältnis vom/von der Arbeitgeber/in wegen des Geschlechtes des/der Arbeitnehmers/Arbeitnehmerin oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendigt worden oder ist das Probearbeitsverhältnis wegen eines solchen Grundes aufgelöst worden (§ 3 Z 7), so kann die Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses bei Gericht angefochten werden. Ist ein befristetes, auf die Umwandlung in ein unbefristetes Arbeitsverhältnis angelegtes Arbeitsverhältnis wegen des Geschlechtes des/der Arbeitnehmers/in oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Arbeitsverhältnisses geklagt werden. Lässt der/die Arbeitnehmer/in die Beendigung gegen sich gelten, so hat er/sie Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(8) Bei Verletzung des Gleichbehandlungsgebotes des § 4 Z 1 hat die betroffene Person Anspruch auf Einbeziehung in die entsprechenden Berufsberatungs-, Berufsausbildungs-, Weiterbildungs- und Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (9) Bei Verletzung des Gleichbehandlungsgebotes des § 4 Z 2 hat die betroffene Person Anspruch auf Mitgliedschaft und Mitwirkung in der betroffenen Organisation sowie auf Inanspruchnahme der Leistungen der betreffenden Organisation oder Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (10) Bei Verletzung des Gleichbehandlungsgebotes des § 4 Z 3 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(11) Bei einer sexuellen Belästigung nach § 6 oder einer geschlechtsbezogenen Belästigung nach § 7 hat die betroffene Person gegenüber dem/der Belästiger/in und im Fall des § 6 Abs. 1 Z 2 oder § 7 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 400 Euro Schadenersatz, im Falle einer sexuellen Belästigung mindestens auf 720 Euro.
+(11) Bei einer sexuellen Belästigung nach § 6 oder einer geschlechtsbezogenen Belästigung nach § 7 hat die betroffene Person gegenüber dem/der Belästiger/in und im Fall des § 6 Abs. 1 Z 2 oder § 7 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 Euro Schadenersatz.
 (12) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 3, 4, 6 oder 7 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf §§ 3 oder 4 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne des § 5 Abs. 2 vorliegt. Bei Berufung auf §§ 6 oder 7 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+(13) Liegt eine Mehrfachdiskriminierung vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40052893","since":"2004-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40100138","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Benachteiligungsverbot**
-§ 13. Als Reaktion auf eine Beschwerde darf ein/e Arbeitnehmer/in durch den/die Arbeitgeber/in innerhalb des betreffenden Unternehmens (Betriebes) oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein/e andere/r Arbeitnehmer/in, der/die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines/einer anderen Arbeitnehmers/Arbeitnehmerin unterstützt, darf als Reaktion auf eine solche Beschwerde oder auf die Einleitung eines solchen Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 12 Abs. 12 gilt sinngemäß.
+§ 13. Als Reaktion auf eine Beschwerde darf ein/e Arbeitnehmer/in durch den/die Arbeitgeber/in innerhalb des betreffenden Unternehmens (Betriebes) oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein/e andere/r Arbeitnehmer/in, der/die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines/einer anderen Arbeitnehmers/Arbeitnehmerin unterstützt, darf als Reaktion auf eine solche Beschwerde oder auf die Einleitung eines solchen Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 12 gilt sinngemäß.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40052894","since":"2004-07-01"} -->
@@ -161,10 +162,11 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 14. Die Richtlinien über die Vergabe von Förderungen des Bundes an Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die die Bestimmungen des I. Teiles beachten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40066949","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40100139","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Fristen für die Geltendmachung von Ansprüchen**
-§ 15. (1) Ansprüche nach § 12 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 12 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 12 Abs. 11 sind binnen eines Jahres gerichtlich geltend zu machen. Eine Kündigung oder Entlassung gemäß § 12 Abs. 7 oder § 13 ist binnen 14 Tagen ab ihrem Zugang beim Gericht anzufechten. Für Ansprüche nach § 12 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, soweit für diese Ansprüche durch Kollektivverträge, die nach dem 1. Juli 2004 abgeschlossen werden, nicht anderes bestimmt wird.
+§ 15. (1) Ansprüche nach § 12 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 12 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 12 Abs. 11 sind binnen eines Jahres gerichtlich geltend zu machen. Für Ansprüche nach § 12 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+(1a) Eine Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses gemäß § 12 Abs. 7 ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten; eine Feststellungsklage nach § 12 Abs. 7 zweiter Satz ist binnen 14 Tagen ab Beendigung des Arbeitsverhältnisses durch Zeitablauf bei Gericht einzubringen. Ansprüche nach § 12 Abs. 7 letzter Satz sind binnen 6 Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses oder Beendigung des Arbeitsverhältnisses durch Zeitablauf gerichtlich geltend zu machen.
 (2) Die Einbringung des Antrages oder das Einlangen eines Verlangens eines Organs der Gleichbehandlungsanwaltschaft auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
 (3) Wird dem/der Arbeitnehmer/in nachweislich
 - 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
@@ -198,9 +200,9 @@ Für den Anwendungsbereich dieses Gesetzes gelten die Beschäftigungsverhältnis
 nach Österreich entsandt werden, für die Dauer der Entsendung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40052897","since":"2004-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40100140","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
-Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
+**Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis**
 § 17. (1) Auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
 - 1. bei der Begründung des Arbeitsverhältnisses,
 - 2. bei der Festsetzung des Entgelts,
@@ -209,7 +211,7 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 - 5. beim beruflichen Aufstieg, insbesondere bei Beförderungen,
 - 6. bei den sonstigen Arbeitsbedingungen,
 - 7. bei der Beendigung des Arbeitsverhältnisses.
-(2) Abs. 1 gilt nicht für unterschiedliche Behandlungen aus Gründen der Staatsangehörigkeit sowie eine Behandlung, die sich aus der Rechtsstellung von Staatsangehörigen dritter Staaten oder staatenloser Personen ergibt.
+(2) Abs. 1 berührt nicht die Vorschriften und die Bedingungen für die Einreise von Staatsangehörigen dritter Staaten oder staatenloser Personen oder deren Aufenthalt sowie eine Behandlung, die sich aus der Rechtsstellung von Staatsangehörigen dritter Staaten oder staatenloser Personen ergibt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40052898","since":"2004-07-01"} -->
@@ -245,7 +247,7 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 (5) Eine Diskriminierung auf Grund des Alters liegt auch nicht vor bei den betrieblichen Systemen der sozialen Sicherheit durch Festsetzung von Altersgrenzen als Voraussetzung für die Mitgliedschaft oder den Bezug von Altersrente oder von Leistungen bei Invalidität einschließlich der Festsetzung unterschiedlicher Altersgrenzen im Rahmen dieser Systeme für bestimmte Beschäftigte oder Gruppen oder Kategorien von Beschäftigten und die Verwendung im Rahmen dieser Systeme von Alterskriterien für versicherungsmathematische Berechnungen, sofern dies nicht zu Diskriminierungen auf Grund des Geschlechtes führt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40052901","since":"2004-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40100141","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Belästigung**
 § 21. (1) Eine Diskriminierung nach § 17 liegt auch vor, wenn eine Person
@@ -254,16 +256,16 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 - 3. durch Dritte in Zusammenhang mit seinem/ihrem Arbeitsverhältnis belästigt wird oder
 - 4. durch Dritte außerhalb eines Arbeitsverhältnisses (§ 18) belästigt wird.
 (2) Belästigung liegt vor, wenn eine unerwünschte Verhaltensweise, die mit einem der Gründe nach § 17 im Zusammenhang steht, gesetzt wird,
-- 1. die die Würde der betroffenen Person verletzt,
+- 1. die die Würde der betroffenen Person verletzt oder dies bezweckt,
 - 2. die für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-- 3. die ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person schafft.
+- 3. die ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person schafft oder dies bezweckt.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person vor.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40066950","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40100142","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Positive Maßnahmen**
-§ 22. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmer/innen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen spezifischen Maßnahmen zur Förderung der Gleichstellung im Berufsleben, mit denen Benachteiligungen wegen eines Diskriminierungsgrundes nach § 17 verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Gesetzes.
+§ 22. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmer/innen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen spezifischen Maßnahmen zur Förderung der Gleichstellung im Berufsleben, mit denen Benachteiligungen wegen eines Diskriminierungsgrundes nach § 17 verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Gesetzes. Dies gilt auch für Maßnahmen zur Förderung der Gleichstellung im Berufsleben in den in § 18 genannten Bereichen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40052903","since":"2004-07-01"} -->
@@ -286,11 +288,11 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 § 25. Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen keine Kriterien vorschreiben, die zu einer Diskriminierung wegen eines in § 17 genannten Grundes führen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40066952","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40100143","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 26. (1) Ist das Arbeitsverhältnis wegen Verletzung des Gleichbehandlungsgebotes des § 17 Abs. 1 Z 1 nicht begründet worden, so ist der/die Arbeitgeber/in gegenüber dem/der Stellenwerber/in zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
-- 1. mindestens ein Monatsentgelt, wenn der/die Stellenwerber/in bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
+- 1. mindestens zwei Monatsentgelte, wenn der/die Stellenwerber/in bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
 - 2. bis 500 Euro, wenn der/die Arbeitgeber/in nachweisen kann, dass der einem/einer Stellenwerber/in durch die Diskriminierung entstandene Schaden nur darin besteht, dass die Berücksichtigung seiner/ihrer Bewerbung verweigert wird.
 (2) Erhält ein/e Arbeitnehmer/in wegen Verletzung des Gleichbehandlungsgebotes des § 17 Abs. 1 Z 2 durch den/die Arbeitgeber/in für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, ein geringeres Entgelt als ein/e Arbeitnehmer/in, bei dem/der eine Diskriminierung wegen eines in § 17 genannten Grundes nicht erfolgt, so hat er/sie gegenüber dem/der Arbeitgeber/in Anspruch auf Bezahlung der Differenz und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (3) Bei Verletzung des Gleichbehandlungsgebotes des § 17 Abs. 1 Z 3 hat der/die Arbeitnehmer/in Anspruch auf Gewährung der betreffenden Sozialleistung oder Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
@@ -299,18 +301,19 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 - 1. die Entgeltdifferenz für mindestens drei Monate, wenn der/die Arbeitnehmer/in bei diskriminierungsfreier Auswahl beruflich aufgestiegen wäre, oder
 - 2. bis 500 Euro, wenn der/die Arbeitgeber/in nachweisen kann, dass der einem/einer Arbeitnehmer/in durch die Diskriminierung entstandene Schaden nur darin besteht, dass die Berücksichtigung seiner/ihrer Bewerbung verweigert wird.
 (6) Bei Verletzung des Gleichbehandlungsgebotes des § 17 Abs. 1 Z 6 hat der/die Arbeitnehmer/in Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein/e Arbeitnehmer/in, bei dem/der eine Diskriminierung wegen eines in § 17 genannten Grundes nicht erfolgt, oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(7) Ist das Arbeitsverhältnis vom/von der Arbeitgeber/Arbeitgeberin wegen eines in § 17 genannten Grundes oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendigt worden (§ 17 Abs. 1 Z 7), so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
-(8) Bei Verletzung des Gleichbehandlungsgebotes des § 18 Z 1 hat die betroffene Person Anspruch auf Einbeziehung in die entsprechenden Berufsberatungs-, Weiterbildungs- und Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(7) Ist das Arbeitsverhältnis vom/von der Arbeitgeber/in wegen eines in § 17 genannten Grundes oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendigt worden oder ist das Probearbeitsverhältnis wegen eines solchen Grundes aufgelöst worden (§ 17 Abs. 1 Z 7), so kann die Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses bei Gericht angefochten werden. Ist ein befristetes, auf die Umwandlung in ein unbefristetes Arbeitsverhältnis angelegtes Arbeitsverhältnis wegen eines in § 17 genannten Grundes oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Arbeitsverhältnisses geklagt werden. Lässt der/die Arbeitnehmer/in die Beendigung gegen sich gelten, so hat er/sie Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(8) Bei Verletzung des Gleichbehandlungsgebotes des § 18 Z 1 hat die betroffene Person Anspruch auf Einbeziehung in die entsprechenden Berufsberatungs-, Berufsausbildungs-, Weiterbildungs- und Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (9) Bei Verletzung des Gleichbehandlungsgebotes des § 18 Z 2 hat die betroffene Person Anspruch auf Mitgliedschaft und Mitwirkung in der betroffenen Organisation sowie auf Inanspruchnahme der Leistungen der betreffenden Organisation oder Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (10) Bei Verletzung des Gleichbehandlungsgebotes des § 18 Z 3 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(11) Bei einer Belästigung nach § 21 hat die betroffene Person gegenüber dem/der Belästiger/in und im Fall des § 21 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 400 Euro Schadenersatz.
+(11) Bei einer Belästigung nach § 21 hat die betroffene Person gegenüber dem/der Belästiger/in und im Fall des § 21 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 Euro Schadenersatz.
 (12) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 17, 18, oder 21 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf §§ 17 oder 18 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder ein Rechtfertigungsgrund im Sinne der §§ 19 Abs. 2 oder 20 vorliegt. Bei Berufung auf § 21 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+(13) Liegt eine Mehrfachdiskriminierung vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40052907","since":"2004-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40100144","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Benachteiligungsverbot**
-§ 27. Als Reaktion auf eine Beschwerde darf ein/e Arbeitnehmer/in durch den/die Arbeitgeber/in innerhalb des betreffenden Unternehmens (Betriebes) oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein/e andere/r Arbeitnehmer/in, der/die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines/einer anderen Arbeitnehmers/Arbeitnehmerin unterstützt, darf als Reaktion auf eine solche Beschwerde oder auf die Einleitung eines solchen Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 26 Abs. 12 gilt sinngemäß.
+§ 27. Als Reaktion auf eine Beschwerde darf ein/e Arbeitnehmer/in durch den/die Arbeitgeber/in innerhalb des betreffenden Unternehmens (Betriebes) oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein/e andere/r Arbeitnehmer/in, der/die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines/einer anderen Arbeitnehmers/Arbeitnehmerin unterstützt, darf als Reaktion auf eine solche Beschwerde oder auf die Einleitung eines solchen Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 26 gilt sinngemäß.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40052908","since":"2004-07-01"} -->
@@ -319,10 +322,11 @@ Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis
 § 28. Die Richtlinien über die Vergabe von Förderungen des Bundes an Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die die Bestimmungen des II. Teils beachten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40066953","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40100145","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Fristen für die Geltendmachung von Ansprüchen**
-§ 29. (1) Ansprüche nach § 26 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 26 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 26 Abs. 11 sind binnen sechs Monaten gerichtlich geltend zu machen. Eine Kündigung oder Entlassung gemäß § 26 Abs. 7 oder § 27 ist binnen 14 Tagen ab ihrem Zugang beim Gericht anzufechten. Für Ansprüche nach § 26 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, soweit für diese Ansprüche durch Kollektivverträge, die nach dem 1. Juli 2004 abgeschlossen werden, nicht anderes bestimmt wird.
+§ 29. (1) Ansprüche nach § 26 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 26 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 26 Abs. 11 sind binnen eines Jahres gerichtlich geltend zu machen. Für Ansprüche nach § 26 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+(1a) Eine Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses gemäß § 26 Abs. 7 ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten; eine Feststellungsklage nach § 26 Abs. 7 zweiter Satz ist binnen 14 Tagen ab Beendigung des Arbeitsverhältnisses durch Zeitablauf bei Gericht einzubringen. Ansprüche nach § 26 Abs. 7 letzter Satz sind binnen 6 Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses oder Beendigung des Arbeitsverhältnisses durch Zeitablauf gerichtlich geltend zu machen.
 (2) Die Einbringung des Antrages oder das Einlangen eines Verlangens eines Organs der Gleichbehandlungsanwaltschaft auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
 (3) Wird dem/der Arbeitnehmer/in nachweislich
 - 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
@@ -346,7 +350,7 @@ sonstigen Bereichen (Antirassismus)
 sofern dies in die unmittelbare Regelungskompetenz des Bundes fällt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40052911","since":"2004-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40100146","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Gleichbehandlungsgebot**
 § 31. (1) Auf Grund der ethnischen Zugehörigkeit darf niemand unmittelbar oder mittelbar diskriminiert werden
@@ -354,7 +358,7 @@ sofern dies in die unmittelbare Regelungskompetenz des Bundes fällt.
 - 2. bei sozialen Vergünstigungen,
 - 3. bei der Bildung,
 - 4. beim Zugang zu und Versorgung mit Gütern und Dienstleistungen, die der Öffentlichkeit zur Verfügung stehen, einschließlich von Wohnraum.
-(2) Abs. 1 gilt nicht für unterschiedliche Behandlungen aus Gründen der Staatsangehörigkeit sowie eine Behandlung, die sich aus der Rechtsstellung von Staatsangehörigen dritter Staaten oder staatenloser Personen ergibt.
+(2) Abs. 1 berührt nicht die Vorschriften und die Bedingungen für die Einreise von Staatsangehörigen dritter Staaten oder staatenloser Personen oder deren Aufenthalt sowie eine Behandlung, die sich aus der Rechtsstellung von Staatsangehörigen dritter Staaten oder staatenloser Personen ergibt.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40052912","since":"2004-07-01"} -->
@@ -381,19 +385,24 @@ gelten als Diskriminierung.
 (2) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person nach Abs. 1 vor.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40066955","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40100147","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
-**„Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
+**Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 35. (1) Bei Verletzung des Gleichbehandlungsgebotes des § 31 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und eine Entschädigung für die erlittene persönliche Beeinträchtigung
-(2) Bei einer Belästigung nach § 34 hat die betroffene Person gegenüber dem/der Belästiger/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 400 Euro Schadenersatz.
+(2) Bei einer Belästigung nach § 34 hat die betroffene Person gegenüber dem/der Belästiger/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 Euro Schadenersatz.
 (3) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 31 oder 34 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf § 31 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder ein Rechtfertigungsgrund im Sinne des § 32 Abs. 2 vorliegt. Bei Berufung auf § 34 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (4) Ansprüche nach Abs. 1 oder 2, die sowohl auf den Diskriminierungsgrund der ethnischen Zugehörigkeit als auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 10 und 11 Bundes-Behindertengleichstellungsgesetz, BGBl. Nr. 82/2005.
+(5) Die Einbringung des Antrages oder das Einlangen eines Verlangens eines Organs der Gleichbehandlungsanwaltschaft auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
+(6) Wird dem/der von der Diskriminierung Betroffenen nachweislich
+- 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
+- 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, dass die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall nicht bzw. nicht mehr vorliegen,
+zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Geltendmachung. Nach der Zustellung steht dem/der Betroffenen zur Erhebung der Klage zumindest noch eine Frist von drei Monaten offen. War die ursprüngliche Frist kürzer, so steht dem/der Betroffenen nur diese offen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40052916","since":"2004-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40100148","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Benachteiligungsverbot**
-§ 36. Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes darf der/die Einzelne nicht benachteiligt werden. § 35 Abs. 3 gilt sinngemäß.
+§ 36. Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes darf der/die Einzelne nicht benachteiligt werden. Auch eine andere Person, die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder die Beschwerde unterstützt, darf als Reaktion auf eine solche Beschwerde oder die Einleitung eines solchen Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht benachteiligt werden. § 35 gilt sinngemäß.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40052917","since":"2004-07-01"} -->
@@ -426,6 +435,85 @@ sofern dies in die Grundsatzgesetzgebungskompetenz des Bundes fällt.
 
 **Verpflichtung zur Schaffung oder Benennung einer unabhängigen Stelle**
 § 40. Zur Förderung der Verwirklichung des Grundsatzes der Gleichbehandlung aller Personen ohne Diskriminierung aufgrund der ethnischen Zugehörigkeit ist durch Landesgesetzgebung eine Stelle zu schaffen oder zu benennen, die den Anforderungen des Artikels 13 der Richtlinie 2000/43/EG des Rates vom 29. Juni 2000 zur Anwendung des Gleichbehandlungsgrundsatzes ohne Unterschied der Rasse oder der ethnischen Herkunft, ABl. Nr. L 180 vom 19. Juli 2000 S 22, entspricht.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40100149","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
+
+**IIIa. Teil**
+Gleichbehandlung von Frauen und Männern beim Zugang zu und bei der Versorgung mit Gütern und Dienstleistungen
+**Geltungsbereich**
+§ 40a. (1) Die Bestimmungen dieses Teiles gelten für Rechtsverhältnisse einschließlich deren Anbahnung oder Begründung und für die Inanspruchnahme oder Geltendmachung von Leistungen außerhalb eines Rechtsverhältnisses beim Zugang zu und bei der Versorgung mit Gütern und Dienstleistungen, die der Öffentlichkeit zur Verfügung stehen.
+(2) Soweit für Versicherungsverträge das Versicherungsvertragsgesetz 1958, BGBl. Nr. 2/1959, und das Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, besondere Regelungen enthalten, sind diese anzuwenden.
+(3) Ausgenommen sind Rechtsverhältnisse oder die Inanspruchnahme oder Geltendmachung von Leistungen im Sinne des Abs. 1, die
+- 1. in die Regelungskompetenz der Länder fallen,
+- 2. in den Anwendungsbereich des I. Teiles fallen,
+- 3. in den Bereich des Privat- und Familienlebens fallen,
+- 4. den Inhalt von Medien und Werbung betreffen,
+- 5. in den Bereich der öffentlichen oder privaten Bildung fallen.
+
+## § 40b
+<!-- {"label":"§ 40b","id":"NOR40100150","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
+
+**Gleichbehandlungsgebot**
+§ 40b. Auf Grund des Geschlechtes darf niemand unmittelbar oder mittelbar beim Zugang zu und bei der Versorgung mit Gütern und Dienstleistungen, die der Öffentlichkeit zur Verfügung stehen, diskriminiert werden. Diskriminierungen von Frauen auf Grund von Schwangerschaft oder Mutterschaft sind unmittelbar Diskriminierungen auf Grund des Geschlechts.
+
+## § 40c
+<!-- {"label":"§ 40c","id":"NOR40100151","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
+
+**Begriffsbestimmungen**
+§ 40c. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung als eine andere Person erfährt, erfahren hat oder erfahren würde.
+(2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen eines Geschlechts in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
+(3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
+
+## § 40d
+<!-- {"label":"§ 40d","id":"NOR40100152","since":"2008-08-01"} -->
+
+**Ausnahmebestimmung**
+§ 40d. Die Bereitstellung von Gütern oder Dienstleistungen ausschließlich oder überwiegend für ein Geschlecht ist keine Diskriminierung, wenn dies durch ein rechtmäßiges Ziel gerechtfertigt ist und die Mittel zur Erreichung dieses Ziels angemessen und erforderlich sind.
+
+## § 40e
+<!-- {"label":"§ 40e","id":"NOR40100153","since":"2008-08-01"} -->
+
+**Positive Maßnahmen**
+§ 40e. Die in Gesetzen, in Verordnungen oder auf andere Weise getroffenen Maßnahmen zur Förderung der Gleichstellung, mit denen Benachteiligungen auf Grund des Geschlechtes verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Gesetzes.
+
+## § 40f
+<!-- {"label":"§ 40f","id":"NOR40100154","since":"2008-08-01"} -->
+
+**Belästigung und sexuelle Belästigung**
+§ 40f. (1) Unerwünschte, unangebrachte oder anstößige Verhaltensweisen, die im Zusammenhang mit dem Geschlecht einer Person stehen oder der sexuellen Sphäre zugehörig sind, und bezwecken oder bewirken,
+- 1. dass die Würde der betroffenen Person verletzt wird und
+- 2. ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird,
+gelten als Diskriminierung.
+(2) Eine Diskriminierung liegt auch vor
+- 1. bei Anweisung zur Belästigung oder sexuellen Belästigung oder
+- 2. wenn die Zurückweisung oder Duldung einer Belästigung oder sexuellen Belästigung durch die belästigte Person zur Grundlage einer diese Person berührenden Entscheidung gemacht wird.
+
+## § 40g
+<!-- {"label":"§ 40g","id":"NOR40100155","since":"2008-08-01"} -->
+
+**Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
+§ 40g. (1) Bei Verletzung des Gleichbehandlungsgebotes des § 40b hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(2) Bei einer Belästigung nach § 40f hat die betroffene Person gegenüber dem/der Belästiger/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 Euro Schadenersatz.
+(3) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 40b oder 40f beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf § 40b zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder ein Rechtfertigungsgrund im Sinne des § 40c Abs. 1 oder 2 vorliegt. Bei Berufung auf § 40f obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+(4) Die Einbringung des Antrages oder das Einlangen eines Verlangens eines Organs der Gleichbehandlungsanwaltschaft auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
+(5) Wird dem/der von der Diskriminierung Betroffenen nachweislich
+- 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
+- 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, dass die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall nicht bzw. nicht mehr vorliegen,
+zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Geltendmachung. Nach der Zustellung steht dem/der Betroffenen zur Erhebung der Klage zumindest noch eine Frist von drei Monaten offen. War die ursprüngliche Frist kürzer, so steht dem/der Betroffenen nur diese offen.
+(6) Ansprüche nach Abs. 1 und 2, die auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 10 und 11 des Bundes-Behindertengleichstellungesetzes, BGBl. I Nr. 82/2005.
+
+## § 40h
+<!-- {"label":"§ 40h","id":"NOR40100156","since":"2008-08-01"} -->
+
+**Benachteiligungsverbot**
+§ 40h. Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes darf der/die Einzelne nicht benachteiligt werden. Auch eine andere Person, die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder die Beschwerde unterstützt, darf als Reaktion auf eine solche Beschwerde oder die Einleitung eines solchen Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht benachteiligt werden. § 40g gilt sinngemäß.
+
+## § 40i
+<!-- {"label":"§ 40i","id":"NOR40100157","since":"2008-08-01"} -->
+
+**Förderungsmaßnahmen**
+§ 40i. Die Richtlinien über die Vergabe von Förderungen des Bundes an natürliche oder juristische Personen haben Förderungen nur für natürliche oder juristische Personen vorzusehen, die die Bestimmungen des IIIa. Teiles beachten.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40066956","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
@@ -489,28 +577,28 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (5) Eine Diskriminierung auf Grund des Alters liegt auch nicht vor bei den betrieblichen Systemen der sozialen Sicherheit durch Festsetzung von Altersgrenzen als Voraussetzung für die Mitgliedschaft oder den Bezug von Altersrente oder von Leistungen bei Invalidität einschließlich der Festsetzung unterschiedlicher Altersgrenzen im Rahmen dieser Systeme für bestimmte Beschäftigte oder Gruppen oder Kategorien von Beschäftigten und die Verwendung im Rahmen dieser Systeme von Alterskriterien für versicherungsmathematische Berechnungen, sofern dies nicht zu Diskriminierungen wegen des Geschlechtes führt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40052926","since":"2004-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR40100158","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Sexuelle Belästigung**
 § 46. (1) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn eine Person
 - 1. vom/von der Arbeitgeber/in selbst sexuell belästigt wird,
 - 2. durch den/die Arbeitgeber/in dadurch diskriminiert wird, indem er/sie es schuldhaft unterlässt, im Falle einer sexuellen Belästigung durch Dritte (Z 3) eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen oder
 - 3. durch Dritte in Zusammenhang mit seinem/ihrem Arbeitsverhältnis belästigt wird.
-(2) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
+(2) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt oder dies bezweckt, für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
+- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt oder
 - 2. der Umstand, dass die betroffene Person ein der sexuellen Sphäre zugehöriges Verhalten seitens des/der Arbeitgebers/Arbeitgeberin oder Vorgesetzten oder Kolleg/inn/en zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zur Berufsausbildung, Beschäftigung, Weiterbeschäftigung, Beförderung oder Entlohnung oder zur Grundlage einer anderen Entscheidung in der Arbeitswelt gemacht wird.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur sexuellen Belästigung einer Person vor.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40052927","since":"2004-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40100159","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Belästigung**
 § 47. (1) Eine Diskriminierung liegt auch vor, wenn eine Person in der Arbeitswelt durch geschlechtsbezogene oder mit einem der Gründe nach § 43 Abs. 2 in Zusammenhang stehende Verhaltensweisen
 - 1. vom/von der Arbeitgeber/in selbst belästigt wird,
 - 2. durch den/die Arbeitgeber/in dadurch diskriminiert wird, indem er/sie es schuldhaft unterlässt, im Falle einer Belästigung durch Dritte eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen oder
 - 3. durch Dritte in Zusammenhang mit seinem/ihrem Arbeitsverhältnis belästig wird.
-(2) Belästigung liegt vor, wenn ein geschlechtsbezogenes oder mit einem der Gründe nach § 43 Abs. 2 in Zusammenhang stehendes Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
+(2) Belästigung liegt vor, wenn ein geschlechtsbezogenes oder mit einem der Gründe nach § 43 Abs. 2 in Zusammenhang stehendes Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt oder dies bezweckt, für die betroffene Person unerwünscht ist und
+- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt oder
 - 2. der Umstand, dass die betroffene Person eine solche Verhaltensweise seitens des/der Arbeitgebers/Arbeitgeberin oder Vorgesetzten oder Kolleg/inn/en zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zur Berufsausbildung, Beschäftigung, Weiterbeschäftigung, Beförderung und Entlohnung oder zur Grundlage einer anderen Entscheidung in der Arbeitswelt gemacht wird.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person vor.
 
@@ -535,11 +623,11 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 50. Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen weder Kriterien für die Beurteilung der Arbeit der Frauen einerseits und der Arbeit der Männer andererseits vorschreiben, die zu einer Diskriminierung führen, noch Kriterien vorschreiben, die zu einer Diskriminierung wegen eines in § 43 Abs. 2 genannten Grundes führen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40066960","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40100160","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 51. (1) Ist das Arbeitsverhältnis wegen Verletzung des Gleichbehandlungsgebotes des § 43 Abs. 1 Z 1 oder des § 43 Abs. 2 Z 1 nicht begründet worden, so ist der/die Arbeitgeber/in gegenüber dem/der Stellenwerber/in zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
-- 1. mindestens ein Monatsentgelt, wenn der/die Stellenwerber/in bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
+- 1. mindestens zwei Monatsentgelte, wenn der/die Stellenwerber/in bei diskriminierungsfreier Auswahl die Stelle erhalten hätte, oder
 - 2. bis 500 Euro, wenn der/die Arbeitgeber/in nachweisen kann, dass der einem/einer Stellenwerber/in durch die Diskriminierung entstandene Schaden nur darin besteht, dass die Berücksichtigung seiner/ihrer Bewerbung verweigert wird.
 (2) Erhält ein/e Arbeitnehmer/in wegen Verletzung des Gleichbehandlungsgebotes des § 43 Abs. 1 Z 2 oder des § 43 Abs. 2 Z 2 durch den/die Arbeitgeber/in für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, ein geringeres Entgelt als ein/e Arbeitnehmer/in des anderen Geschlechtes oder ein geringeres Entgelt als ein/e Arbeitnehmer/in, bei dem/der eine Diskriminierung wegen eines in § 43 Abs. 2 genannten Grundes nicht erfolgt, so hat er/sie gegenüber dem/der Arbeitgeber/in Anspruch auf Bezahlung der Differenz und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (3) Bei Verletzung des Gleichbehandlungsgebotes des § 43 Abs. 1 Z 3 oder des § 43 Abs. 2 Z 3 hat der/die Arbeitnehmer/in Anspruch auf Gewährung der betreffenden Sozialleistung oder Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
@@ -548,15 +636,16 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 - 1. die Entgeltdifferenz für mindestens drei Monate, wenn der/die Arbeitnehmer/in bei diskriminierungsfreier Auswahl beruflich aufgestiegen wäre, oder
 - 2. bis 500 Euro, wenn der/die Arbeitgeber/in nachweisen kann, dass der einem/einer Arbeitnehmer/in durch die Diskriminierung entstandene Schaden nur darin besteht, dass die Berücksichtigung seiner/ihrer Bewerbung verweigert wird.
 (6) Bei Verletzung des Gleichbehandlungsgebotes des § 43 Abs. 1 Z 6 oder des § 43 Abs. 2 Z 6 hat der/die Arbeitnehmer/in Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein/e Arbeitnehmer/in des anderen Geschlechtes oder wie ein/e Arbeitnehmer/in, bei dem/der eine Diskriminierung wegen eines in § 43 Abs. 2 genannten Grundes nicht erfolgt, oder auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(7) Ist das Arbeitsverhältnis vom/von der Arbeitgeber/in wegen des Geschlechtes des/der Arbeitnehmers/Arbeitnehmerin oder wegen eines in § 43 Abs. 2 genannten Grundes oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendigt worden (§ 43 Abs. 1 Z 7 oder § 43 Abs. 2 Z 7), so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
-(8) Bei einer sexuellen Belästigung nach § 46 oder einer Belästigung nach § 47 hat der/die Arbeitnehmer/in gegenüber dem/der Belästiger/in und im Fall des § 46 Abs. 1 Z 2 oder 47 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat der/die Arbeitnehmer/in zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 400 Euro Schadenersatz, im Falle einer sexuellen Belästigung mindestens auf 720 Euro Schadenersatz.
+(7) Ist das Arbeitsverhältnis vom/von der Arbeitgeber/in wegen des Geschlechtes des/der Arbeitnehmers/Arbeitnehmerin oder wegen eines in § 43 Abs. 2 genannten Grundes oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendigt worden oder ist das Probearbeitsverhältnis wegen eines solchen Grundes aufgelöst worden (§ 43 Abs. 1 Z 7 oder § 43 Abs. 2 Z 7), so kann die Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses bei Gericht angefochten werden. Ist ein befristetes, auf die Umwandlung in ein unbefristetes Arbeitsverhältnis angelegtes Arbeitsverhältnis wegen des Geschlechtes des/der Arbeitnehmers/Arbeitnehmerin oder wegen eines in § 43 Abs. 2 genannten Grundes oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Arbeitsverhältnisses geklagt werden. Lässt der/die Arbeitnehmer/in die Beendigung gegen sich gelten, so hat er/sie Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(8) Bei einer sexuellen Belästigung nach § 46 oder einer Belästigung nach § 47 hat der/die Arbeitnehmer/in gegenüber dem/der Belästiger/in und im Fall des § 46 Abs. 1 Z 2 oder 47 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 Euro Schadenersatz.
 (9) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 43, 46, oder 47 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf § 43 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§ 44 Abs. 2 oder 45 vorliegt. Bei Berufung auf §§ 46 oder 47 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+(10) Liegt eine Mehrfachdiskriminierung vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40052932","since":"2004-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR40100161","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
 
 **Benachteiligungsverbot**
-§ 52. Als Reaktion auf eine Beschwerde darf ein/e Arbeitnehmer/in durch den/die Arbeitgeber/in innerhalb des betreffenden Unternehmens (Betriebes) oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein/e andere/r Arbeitnehmer/in, der/die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines/einer anderen Arbeitnehmers/Arbeitnehmerin unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 51 Abs. 9 gilt sinngemäß.
+§ 52. Als Reaktion auf eine Beschwerde darf ein/e Arbeitnehmer/in durch den/die Arbeitgeber/in innerhalb des betreffenden Unternehmens (Betriebes) oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein/e andere/r Arbeitnehmer/in, der/die als Zeuge/Zeugin oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines/einer anderen Arbeitnehmers/Arbeitnehmerin unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 51 gilt sinngemäß.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40052933","since":"2004-07-01"} -->
