@@ -43,13 +43,28 @@ language_status: "official"
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099511","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40105819","since":"2008-08-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
 - 1. der Erwerb eines Grundstückes, wenn der für die Berechnung der Steuer maßgebende Wert 1 100 Euro nicht übersteigt,
-- 2. der Grundstückserwerb von Todes wegen und Grundstücksschenkungen unter Lebenden im Sinne des Erbschafts- und Schenkungssteuergesetzes 1955, BGBl. Nr. 141, in der jeweils geltenden Fassung. Schenkungen unter einer Auflage sowie Rechtsgeschäfte unter Lebenden, die teils entgeltlich und teils unentgeltlich sind, sind nur insoweit von der Besteuerung ausgenommen, als der Wert des Grundstückes den Wert der Auflage oder der Gegenleistung übersteigt,
-- 3. der Erwerb eines zum Nachlaß gehörigen Grundstückes durch Miterben zur Teilung des Nachlasses,
+- 2. Bei unentgeltlichen Erwerben von Vermögen gemäß lit. a, wenn ein Grunderwerbsteuertatbestand verwirklicht wird und die Steuer nach § 4 Abs. 2 Z 1 oder Z 4 zu berechnen ist, nach Maßgabe der lit. b und c bis zu einem Wert von 365 000 Euro (Freibetrag), sofern der Erwerber eine natürliche Person ist und der Übergeber im Falle einer Zuwendung unter Lebenden das 55. Lebensjahr vollendet hat oder wegen körperlicher oder geistiger Behinderung in einem Ausmaß erwerbsunfähig ist, dass er nicht in der Lage ist, seinen Betrieb fortzuführen oder die mit seiner Stellung als Gesellschafter verbundenen Aufgaben oder Verpflichtungen zu erfüllen. Das Vorliegen der Erwerbsunfähigkeit wegen körperlicher oder geistiger Behinderung ist auf Grundlage eines vom Steuerpflichtigen beizubringenden medizinischen Gutachtens eines allgemein beeideten und gerichtlich zertifizierten Sachverständigen zu beurteilen, es sei denn, es liegt eine medizinische Beurteilung durch den für den Steuerpflichtigen zuständigen Sozialversicherungsträger vor.
+  - a) Zum Vermögen zählen nur
+    - – Betriebe und Teilbetriebe, die der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988, in der jeweils geltenden Fassung, dienen;
+    - – Grundstücke, die der Mitunternehmerschaft von einem Mitunternehmer zur Nutzung überlassen sind (Sonderbetriebsvermögen), wenn diese gemeinsam mit Mitunternehmeranteilen zugewendet werden und der Übergeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel unmittelbar am Vermögen der Gesellschaft beteiligt ist.
+  - b) Der Freibetrag (Freibetragsteil gemäß lit. c) steht bei jedem Erwerb von Vermögen gemäß lit. a zu, wenn Gegenstand der Zuwendung ist
+    - – ein Anteil von mindestens einem Viertel des Betriebes,
+    - – ein gesamter Teilbetrieb oder ein Anteil des Teilbetriebes, vorausgesetzt der Wert des Teilbetriebes oder der Anteil desselben beträgt mindestens ein Viertel des gesamten Betriebes,
+    - – ein Mitunternehmeranteil in dem in lit. a zweiter Teilstrich angeführten Ausmaß.
+  - c) Der Freibetrag steht beim Erwerb
+    - – eines Anteiles eines Betriebes nur entsprechend dem Anteil des erworbenen Vermögens zu;
+    - – eines Teilbetriebes oder eines Anteiles daran nur in dem Verhältnis zu, in dem der Wert des Teilbetriebes (Anteil des Teilbetriebes) zum Wert des gesamten Betriebes steht;
+    - – eines Mitunternehmeranteiles (Teil eines Mitunternehmeranteiles) nur in dem Ausmaß zu, der dem übertragenen Anteil am Vermögen der Gesellschaft entspricht;
+Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichtigung der Teilstriche 1 bis 3 der seinem Anteil am erworbenen Vermögen entsprechende Teil des Freibetrages zu.
+  - d) Die Steuer ist nachzuerheben, wenn der Erwerber innerhalb von fünf Jahren nach dem Erwerb das zugewendete Vermögen oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb oder Teilbetrieb aufgegeben wird.
+  - e) Lit. d gilt nicht, wenn die Vermögensübertragung einen nach dieser Bestimmung steuerbegünstigten Erwerb darstellt oder das zugewendete Vermögen Gegenstand einer Umgründung nach dem Umgründungssteuergesetz, BGBl. Nr. 699/1991, in der jeweils geltenden Fassung, ist, sofern für das an seine Stelle getretene Vermögen kein in lit. d angeführter Grund für eine Nacherhebung der Steuer eintritt.
+  - f) Der Erwerber des begünstigten Vermögens hat Umstände, die zur Nacherhebung der Steuer führen, innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 52/2009)
 - 4. der Erwerb eines Grundstückes im Wege eines Zusammenlegungsverfahrens im Sinne des I. Hauptstückes,
 I. Abschnitt, und im Wege eines Flurbereinigungsverfahrens im Sinne des II. Hauptstückes des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103, in der jeweils geltenden Fassung,
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
