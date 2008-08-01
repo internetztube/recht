@@ -13,19 +13,15 @@ language_status: "official"
 # Arbeiterkammer-Wahlordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115001","since":"1998-09-25"} -->
+<!-- {"label":"§ 1","id":"NOR40100736","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Festlegung des Termins zur Wahl der Vollversammlung (Anordnung der
-Wahl)
+**Festlegung des Termins zur Wahl der Vollversammlung (Anordnung der Wahl)**
 § 1. (1) Die Wahl der Vollversammlung ist alle fünf Jahre, ausgehend vom Jahr 1994, abzuhalten. Die Wahl der Vollversammlung muß im Wahljahr durch Kundmachung des Wahlergebnisses gemäß § 41 Arbeiterkammergesetz 1992 (AKG) abgeschlossen werden.
 (2) Die Funktionsperiode der Vollversammlung beträgt fünf Jahre und beginnt mit der konstituierenden Vollversammlung. Sie verkürzt oder verlängert sich entsprechend bis zur Konstituierung der im nächstfolgenden Wahljahr gewählten Vollversammlung.
 (3) Muß die Vollversammlung einer Arbeiterkammer innerhalb des Fünfjahreszeitraumes neu gewählt werden, so endet ihre Funktionsperiode mit der Konstituierung der im nächstfolgenden Wahljahr (Abs. 1) gewählten Vollversammlung.
 (4) Wahltermin ist der Zeitraum, der vom ersten Montag im Oktober des Wahljahres bis einschließlich zum darauffolgenden Sonntag reicht. Der für die Ausübung des Wahlrechts maßgebende Stichtag ist der Montag der 12. Woche vor dem Wahltermin.
-(5) Der Vorstand der Arbeiterkammer kann abweichend von Abs. 4 den Wahltermin verlängern, verkürzen oder einen anderen Wahltermin festlegen. Der Wahltermin muß mindestens zwei Tage und darf höchstens drei Wochen umfassen und muß jedenfalls einen Sonntag beinhalten. Liegt der abweichende Wahltermin vor dem Wahltermin nach Abs. 4, so hat der Beschluß tunlichst bis zur 30. Woche, spätestens aber in der
-- 26. Woche vor dem abweichenden Wahltermin zu erfolgen. Liegt der abweichende Wahltermin nach dem Wahltermin nach Abs. 4, so hat der Beschluß tunlichst bis zur 30. Woche, spätestens aber in der
-- 26. Woche vor dem Wahltermin nach Abs. 4 zu erfolgen. Kommt kein Beschluß über einen abweichenden Wahltermin zustande, so gilt mit Ablauf der 26. Woche vor dem Wahltermin nach Abs. 4 die Wahl für diesen Termin als angeordnet. In den Fällen des Abs. 3 hat der Vorstand den Wahltermin zu bestimmen; für die Frist für die Beschlußfassung gilt der dritte Satz.
-(6) Der Vorstand der Arbeiterkammer kann abweichend von Abs. 4 einen anderen Stichtag bestimmen; dieser hat zwischen der 16. und der
-8. Woche vor dem Wahltermin zu liegen. Der Beschluß über einen abweichenden Stichtag hat, wenn gleichzeitig auch ein abweichender Wahltermin festgelegt wird, gemeinsam mit diesem zu erfolgen, sonst tunlichst bis zur 30. Woche, spätestens aber in der 26. Woche vor dem Wahltermin nach Abs. 4. Kommt kein Beschluß über einen abweichenden Stichtag zustande, so gilt mit Ablauf der 26. Woche vor dem Wahltermin der Stichtag gemäß Abs. 4 als festgelegt.
+(5) Der Vorstand der Arbeiterkammer kann abweichend von Abs. 4 den Wahltermin verlängern, verkürzen oder einen anderen Wahltermin festlegen. Der Wahltermin muss mindestens zwei Tage und darf höchstens zwei Wochen umfassen und muss jedenfalls einen Sonntag beinhalten. Liegt der abweichende Wahltermin vor dem Wahltermin nach Abs. 4, so hat der Beschluß tunlichst bis zur 30. Woche, spätestens aber in der 26. Woche vor dem abweichenden Wahltermin zu erfolgen. Liegt der abweichende Wahltermin nach dem Wahltermin nach Abs. 4, so hat der Beschluß tunlichst bis zur 30. Woche, spätestens aber in der 26. Woche vor dem Wahltermin nach Abs. 4 zu erfolgen. Kommt kein Beschluß über einen abweichenden Wahltermin zustande, so gilt mit Ablauf der 26. Woche vor dem Wahltermin nach Abs. 4 die Wahl für diesen Termin als angeordnet. In den Fällen des Abs. 3 hat der Vorstand den Wahltermin zu bestimmen; für die Frist für die Beschlußfassung gilt der dritte Satz.
+(6) Der Vorstand der Arbeiterkammer kann abweichend von Abs. 4 einen anderen Stichtag bestimmen; dieser hat zwischen der 16. und der 8. Woche vor dem Wahltermin zu liegen. Der Beschluß über einen abweichenden Stichtag hat, wenn gleichzeitig auch ein abweichender Wahltermin festgelegt wird, gemeinsam mit diesem zu erfolgen, sonst tunlichst bis zur 30. Woche, spätestens aber in der 26. Woche vor dem Wahltermin nach Abs. 4. Kommt kein Beschluß über einen abweichenden Stichtag zustande, so gilt mit Ablauf der 26. Woche vor dem Wahltermin der Stichtag gemäß Abs. 4 als festgelegt.
 (7) Die Beschlüsse über die Festlegung des Wahltermins und des Stichtages sind dem Bundesministerium für Arbeit, Gesundheit und Soziales mitzuteilen.
 
 ## § 2
@@ -77,11 +73,12 @@ Wahl)
 - 14. die Mandate zuzuweisen und das Gesamtergebnis der Wahl zu verlautbaren (§§ 54 und 56).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12115011","since":"1998-09-25"} -->
+<!-- {"label":"§ 6","id":"NOR40100737","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Geschäftsführung der Hauptwahlkommission
+**Geschäftsführung der Hauptwahlkommission**
 § 6. (1) Den Vorsitz führt der Wahlkommissär (Stellvertreter). Der Vorsitzende leitet die Beratungen und Abstimmungen der Hauptwahlkommission und trifft die zur Abwicklung des Wahlverfahrens notwendigen Verfügungen, soweit nicht ein anderes Organ gemäß den Bestimmungen dieser Verordnung hierfür zuständig ist.
 (2) Der Leiter des Wahlbüros, dessen Stellvertreter und der Direktor der Arbeiterkammer haben an den Sitzungen der Hauptwahlkommission mit beratender Stimme teilzunehmen.
+(3) Werden Umstände bekannt, die den Anfang, die Fortsetzung oder Beendigung der Wahlhandlung verhindern, so hat der Wahlkommissär, wenn die Dringlichkeit der Amtshandlung keinen Aufschub zulässt, unverzüglich die zur Sicherung der Durchführung einer geordneten Wahl notwendigen Verfügungen zu treffen und der Hauptwahlkommission darüber zu berichten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12115013","since":"1998-09-25"} -->
@@ -103,13 +100,13 @@ Geschäftsführung der Hauptwahlkommission
 - 4. das Abstimmungsergebnis der persönlich abgegebenen Stimmen in den Betriebswahlsprengeln und im Wahlkreis insgesamt festzustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12115016","since":"1998-09-25"} -->
+<!-- {"label":"§ 9","id":"NOR40100738","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Bildung der Sprengelwahlkommissionen
+**Bildung der Sprengelwahlkommissionen**
 § 9. (1) Die Sprengelwahlkommissionen für die Betriebswahlsprengel und den Allgemeinen Wahlsprengel sind vom Vorstand der Arbeiterkammer zu bestellen. Jede Sprengelwahlkommission besteht aus einem Vorsitzenden und mindestens zwei weiteren Mitgliedern. Jede im Vorstand vertretene wahlwerbende Gruppe hat das Recht, ein Mitglied der Sprengelwahlkommission vorzuschlagen. Der Vorstand hat diesen Vorschlag zu berücksichtigen. Bei der Bestimmung der Anzahl der Kommissionsmitglieder ist auf das Vorschlagsrecht der im Vorstand vertretenen wahlwerbenden Gruppen sowie auf die voraussichtliche Anzahl der Wahlberechtigten in den Wahlsprengeln Bedacht zu nehmen.
 (2) Soweit es zur ordnungsgemäßen Durchführung der Wahl und zur Sicherstellung der Arbeits- und Beschlußfähigkeit der Sprengelwahlkommissionen notwendig ist, können Ersatzmitglieder bestellt werden. Für ihre Bestellung gilt Abs. 1 erster, dritter und vierter Satz.
 (3) Der Vorstand der Arbeiterkammer hat die Vorsitzenden sowie die weiteren Mitglieder und Ersatzmitglieder der Sprengelwahlkommissionen spätestens sechs Wochen vor dem ersten Wahltag zu bestellen. Für den Vorsitzenden ist zugleich aus den weiteren Mitgliedern mindestens ein Stellvertreter zu bestellen; bei Bestellung mehrerer Stellvertreter ist gleichzeitig die Reihenfolge ihrer Vertretungsbefugnis festzulegen.
-(4) Die im Vorstand vertretenen wahlwerbenden Gruppen haben ihre Vorschläge bis spätestens zu Beginn der Sitzung des Vorstands, in der die Bestellung der Sprengelwahlkommissionen behandelt wird, zu erstatten.
+(4) Die im Vorstand vertretenen wahlwerbenden Gruppen haben ihre Vorschläge spätestens drei Tage vor dem Tag der Sitzung des Vorstands, in der die Bestellung der Sprengelwahlkommissionen behandelt wird, zu erstatten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12115017","since":"1998-09-25"} -->
@@ -195,20 +192,20 @@ der Sprengelwahlkommissionen und ihre Stellvertreter, die übrigen Mitglieder un
 (4) Neben den Betriebswahlsprengeln und Wahlkreisen ist ein Allgemeiner Wahlsprengel, der das gesamte Kammergebiet umfaßt, einzurichten. Die Hauptwahlkommission hat spätestens eine Woche vor Auflage der Wählerliste die gemäß § 33 erforderliche Anzahl von Sprengelwahlkommissionen für den Allgemeinen Wahlsprengel und deren Sitze zu bestimmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12115026","since":"1998-09-25"} -->
+<!-- {"label":"§ 19","id":"NOR40100739","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Wahlberechtigung
+**Wahlberechtigung**
 § 19. (1) Wahlberechtigt sind nach Maßgabe des Abs. 2 ohne Unterschied der Staatszugehörigkeit alle am Stichtag kammerzugehörigen Arbeitnehmer (§ 10 AKG).
-(2) Kammerzugehörige, die in zwei oder mehreren Arbeits- oder Beschäftigungsverhältnissen stehen, sind nur einmal, und zwar auf Grund jenes Arbeits- oder Beschäftigungsverhältnisses wahlberechtigt, in dem sie überwiegend beschäftigt sind. Als in Beschäftigung stehend sind insbesondere auch Personen anzusehen, die im Bundesheer Präsenzdienst- oder Ausbildungsdienst leisten oder die Zivildienst leisten und deren Arbeitsverhältnis nicht gelöst ist; ebenso Arbeitnehmer, die sich auf Karenzurlaub befinden, sowie Arbeitnehmer, die sich nach dem Berufsausbildungsgesetz oder nach gleichartigen Rechtsvorschriften in Berufsausbildung befinden.
+(2) Kammerzugehörige, die in zwei oder mehreren Arbeits- oder Beschäftigungsverhältnissen stehen, sind nur einmal, und zwar auf Grund jenes Arbeits- oder Beschäftigungsverhältnisses wahlberechtigt, in dem sie überwiegend beschäftigt sind. Als in Beschäftigung stehend sind insbesondere auch Personen anzusehen, die im Bundesheer Präsenzdienst- oder Ausbildungsdienst leisten oder die Zivildienst leisten und deren Arbeitsverhältnis nicht gelöst ist; ebenso Arbeitnehmer, die sich in Karenz befinden, sowie Arbeitnehmer, die sich nach dem Berufsausbildungsgesetz oder nach gleichartigen Rechtsvorschriften in Berufsausbildung befinden.
 (3) Ergeben sich im Wahlverfahren Zweifel über die Zugehörigkeit zur Arbeiterkammer, so gilt als wahlberechtigt auch derjenige, von dem im Monat des Stichtages die Arbeiterkammerumlage einbehalten wurde oder dem sie vorgeschrieben wurde.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12115199","since":"1998-11-12","amended_by":"BGBl. II Nr. 389/1998"} -->
+<!-- {"label":"§ 20","id":"NOR40100740","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Erfassung der wahlberechtigten umlagepflichtigen Arbeitnehmer
+**Erfassung der wahlberechtigten umlagepflichtigen Arbeitnehmer**
 § 20. (1) Die Erfassung der zur Wahl der Vollversammlung wahlberechtigten Kammerzugehörigen erfolgt unter Mitwirkung der für den Bereich der jeweiligen Arbeiterkammer zuständigen Sozialversicherungsträger, nämlich der Träger der gesetzlichen Krankenversicherung und der Krankenfürsorgeeinrichtungen im Sinne des § 2 Abs. 1 Z 2 des Beamten-, Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, in der jeweils geltenden Fassung. Auch solche Krankenfürsorgeeinrichtungen, die landesgesetzlichen Vorschriften unterliegen, sind zur Mitwirkung an der Erfassung der Wahlberechtigten verpflichtet.
 (2) Die Sozialversicherungsträger und Krankenfürsorgeeinrichtungen (im folgenden: Sozialversicherungsträger) haben zur Vorbereitung der Erfassung der Wahlberechtigten alle Vorkehrungen zu treffen, um bis spätestens 20 Wochen vor dem Wahltermin (§ 1) auf Antrag der Arbeiterkammer sämtliche Betriebe und Betriebsstätten und deren Anschriften sowie die Anzahl der diesen zuzuordnenden Arbeitnehmer bekanntgeben zu können. Der Wahltermin ist den Sozialversicherungsträgern von der Arbeiterkammer rechtzeitig mitzuteilen.
-(3) Die Sozialversicherungsträger haben auf Antrag der Arbeiterkammer unverzüglich folgende zum Stichtag der Wahl aktuellen Daten der in den Versicherungsunterlagen als kammerzugehörig und umlagepflichtig geführten Arbeitnehmer zu übermitteln: Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift, Name und Anschrift des Arbeitgebers, Dienstgeberkontonummer und Wirtschaftsklassenzuordnung des Arbeitgebers sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter).
+(3) Die Sozialversicherungsträger haben auf Antrag der Arbeiterkammer unverzüglich folgende zum Stichtag der Wahl aktuellen Daten der in den Versicherungsunterlagen als kammerzugehörig und umlagepflichtig geführten Arbeitnehmer zu übermitteln: Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift, Name und Anschrift des Arbeitgebers, Dienstgeberkontonummer und Wirtschaftsklassenzuordnung des Arbeitgebers sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder als freier Dienstnehmer oder geringfügig beschäftigt als Arbeiter oder Angestellter oder freier Dienstnehmer).
 (4) Soweit dies zur Zuordnung der Arbeitnehmer zu den Betriebswahlsprengeln erforderlich ist, hat das Wahlbüro den Arbeitgebern Verzeichnisse aller nach seinen Unterlagen (Mitgliederevidenz) beschäftigten Arbeitnehmer mit dem Auftrag zu übermitteln,
 - 1. die Verzeichnisse daraufhin zu überprüfen, ob alle am Stichtag beschäftigten Arbeitnehmer angeführt sind, und allfällige Korrekturen anzubringen,
 - 2. die Zuordnung der zum Stichtag beschäftigten Arbeitnehmer zu den einzelnen Betriebsstätten unter Bekanntgabe der Anschriften dieser Betriebsstätten vorzunehmen.
@@ -218,19 +215,19 @@ Die Arbeitgeber sind verpflichtet, die bearbeiteten Verzeichnisse bis spätesten
 (7) Die Richtigkeit und Vollständigkeit der gemäß Abs. 4 bearbeiteten Verzeichnisse soll von den jeweiligen Organen der Arbeitnehmerschaft bestätigt werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12115028","since":"1998-09-25"} -->
+<!-- {"label":"§ 21","id":"NOR40100741","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Erfassung der sonstigen Wahlberechtigten
+**Erfassung der sonstigen Wahlberechtigten**
 § 21. (1) Bei der Erfassung der sonstigen Wahlberechtigten zum Stichtag, das sind
 - 1. Arbeitslose im Sinne des § 10 Abs. 1 Z 1 AKG,
 - 2. nicht umlagepflichtige Arbeitnehmer nach § 17 Abs. 2 Z 1 AKG,
-- 3. kammerzugehörige Karenzurlauber nach dem Mutterschutzgesetz 1979 und dem Eltern-Karenzurlaubsgesetz,
+- 3. in Karenz nach dem Mutterschutzgesetz 1979 oder dem Väter-Karenzgesetz befindliche kammerzugehörige Arbeitnehmer,
 - 4. kammerzugehörige Arbeitnehmer, die Präsenz-, Ausbildungs- oder Zivildienst leisten,
 - 5. kammerzugehörige geringfügig beschäftigte Arbeitnehmer, soweit sie nicht nach § 20 erfaßt werden,
 - 6. kammerzugehörige Arbeitnehmer, deren Arbeitsverhältnis karenziert ist, soweit sie nicht nach § 20 erfaßt werden,
 haben das Arbeitsmarktservice und die Sozialversicherungsträger mitzuwirken.
 (2) Das Arbeitsmarktservice hat auf Antrag der Arbeiterkammer unverzüglich folgende Daten der Arbeitslosen zu übermitteln: Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer und Wohnanschrift. Ausgenommen sind die Daten jener Arbeitslosen, die nach den Unterlagen des Arbeitsmarktservice offensichtlich nicht kammerzugehörig sind.
-(3) Bezüglich der sonstigen Wahlberechtigten nach Abs. 1 Z 2 bis 6 haben die Sozialversicherungsträger folgende nach den Versicherungsunterlagen vorhandenen Daten der versicherten Arbeitnehmer, sofern diese nicht schon gemäß § 20 erfaßt sind, zu übermitteln: Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift, Name und Anschrift des Arbeitgebers, Dienstgeberkontonummer und Wirtschaftsklassenzuordnung des Arbeitgebers sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter). Ausgenommen sind die Daten jener versicherten Arbeitnehmer, die nach den Versicherungsunterlagen nicht als umlagepflichtig geführt werden und die offensichtlich von der Kammerzugehörigkeit ausgenommen sind.
+(3) Bezüglich der sonstigen Wahlberechtigten nach Abs. 1 Z 2 bis 6 haben die Sozialversicherungsträger folgende nach den Versicherungsunterlagen vorhandenen Daten der versicherten Arbeitnehmer, sofern diese nicht schon gemäß § 20 erfaßt sind, zu übermitteln: Name, Geburtsdatum, Staatsangehörigkeit, Geschlecht, Sozialversicherungsnummer, Wohnanschrift, Name und Anschrift des Arbeitgebers, Dienstgeberkontonummer und Wirtschaftsklassenzuordnung des Arbeitgebers sowie die Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder als freier Dienstnehmer oder geringfügig beschäftigt als Arbeiter oder Angestellter oder freier Dienstnehmer). Ausgenommen sind die Daten jener versicherten Arbeitnehmer, die nach den Versicherungsunterlagen nicht als umlagepflichtig geführt werden und die offensichtlich von der Kammerzugehörigkeit ausgenommen sind.
 (4) Das Wahlbüro hat die gemäß Abs. 2 und 3 bekanntgegebenen Personen, sofern deren Wohnanschrift mitgeteilt worden ist, schriftlich über die Voraussetzungen der Wahlberechtigung, insbesondere die Notwendigkeit der Aufnahme in die Wählerliste, spätestens eine Woche vor Auflage der Wählerliste zu informieren und einzuladen, die ihre Wahlberechtigung begründenden Umstände und die zur Wählererfassung notwendigen Daten bis spätestens am letzten Tag vor Auflage der Wählerliste bekanntzugeben. Die Information hat diese Frist datumsmäßig zu bezeichnen und weiters die Grundzüge des Einspruchsverfahrens zu enthalten. Die Information und Einladung an andere Personen, deren Wohnanschriften nicht übermittelt worden sind, bzw. die in den Unterlagen des Arbeitsmarktservice oder der Sozialversicherungsträger nicht aufscheinen, aber die Voraussetzungen für die Wahlberechtigung erfüllen, hat auf andere geeignete Weise, wie zum Beispiel durch öffentliche Kundmachung, zu erfolgen.
 
 ## § 22
@@ -295,13 +292,13 @@ haben das Arbeitsmarktservice und die Sozialversicherungsträger mitzuwirken.
 (2) In keinem Falle darf für eine abhanden gekommene oder unbrauchbar gewordene Wahlkarte eine Ersatzwahlkarte ausgefolgt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12115036","since":"1998-09-25"} -->
+<!-- {"label":"§ 29","id":"NOR40100742","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Wählbarkeit
+**Wählbarkeit**
 § 29. Wählbar in eine Arbeiterkammer sind alle kammerzugehörigen Arbeitnehmer, die am Stichtag
 - 1. das 19. Lebensjahr vollendet haben und
-- 2. in den letzten fünf Jahren insgesamt mindestens zwei Jahre in Österreich in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen und,
-- 3. abgesehen vom Erfordernis des Wahlalters, von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind.
+- 2. in den letzten zwei Jahren in Österreich insgesamt mindestens sechs Monate in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis standen und
+- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Wahlalters von der Wählbarkeit in den Nationalrat nicht ausgeschlossen sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40025163","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
@@ -336,14 +333,15 @@ Wählbarkeit
 § 32. Die Hauptwahlkommission hat die Wahlvorschläge spätestens vier Wochen vor dem ersten Wahltag abzuschließen und die gültigen Wahlvorschläge unter Angabe der Bezeichnung der wahlwerbenden Gruppen und der Listenführer spätestens eine Woche nach Abschluß im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Für die Reihenfolge, in der die Wahlvorschläge in der Verlautbarung angeführt werden, ist maßgeblich, wie viele Kammerräte von einer wahlwerbenden Gruppe bereits bei der letzten Arbeiterkammerwahl in die Vollversammlung gewählt wurden, bei gleicher Mandatszahl entscheidet die bei der letzten Wahl ermittelte Gesamtzahl der für eine wahlwerbende Gruppe abgegebenen Stimmen. Die Wahlvorschläge jener wahlwerbenden Gruppen, die nicht in der Vollversammlung vertreten sind, werden nach den anderen Wahlvorschlägen entsprechend dem Zeitpunkt ihrer Einbringung angeführt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12115040","since":"1998-09-25"} -->
+<!-- {"label":"§ 33","id":"NOR40100743","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-Bestimmung der Wahllokale und der Wahlzeit
+**Bestimmung der Wahllokale und der Wahlzeit**
 § 33. (1) Für jeden Betriebswahlsprengel ist mindestens ein Wahllokal einzurichten. Für den Allgemeinen Wahlsprengel ist in jeder Gemeinde mindestens ein Wahllokal einzurichten. Die Hauptwahlkommission hat mit Zwei-Drittel-Mehrheit jene Gemeinden zu bestimmen, in denen wegen der geringen Anzahl der Wahlberechtigten und des Bestehens einer zumutbaren Möglichkeit der Stimmabgabe auf anderem Weg kein Wahllokal einzurichten ist.
 (2) Das Wahlbüro hat spätestens drei Wochen vor dem ersten Wahltag die Wahllokale zu organisieren, wobei Wahllokale für Betriebswahlsprengel tunlichst im Betrieb, Wahllokale für den Allgemeinen Wahlsprengel tunlichst in Dienststellen der Arbeiterkammer eingerichtet werden sollen. Im übrigen haben die Gemeinden Wahllokale im erforderlichen Ausmaß zur Verfügung zu stellen.
 (3) Die Hauptwahlkommission hat jene Wahllokale im Allgemeinen Wahlsprengel zu bestimmen, in denen eine On-Line-Verbindung herzustellen ist und die automationsunterstützte Bearbeitung der Wählerliste zu erfolgen hat. Dabei hat die Hauptwahlkommission Wahllokale zu benennen, bei denen die Herstellung der On-Line-Verbindung technisch möglich und unter Berücksichtigung der Möglichkeit zur Stimmabgabe im Postweg und der Zahl der im Allgemeinen Wahlsprengel Wahlberechtigten erforderlich und angemessen ist.
 (4) Die Zweigwahlkommissionen haben spätestens drei Wochen vor dem ersten Wahltag die Stunden für die Stimmabgabe in den Betriebswahlsprengeln festzulegen. Bei der Festlegung der Stunden für die Stimmabgabe ist auf die Arbeitszeit der Betriebe und insbesondere darauf Bedacht zu nehmen, daß die Möglichkeit zur Ausübung des Wahlrechts für alle Wahlberechtigten gewährleistet ist. Bei Abhaltung der Wahl in mehreren Wahllokalen oder mittels eines mobilen Wahllokals sind für jedes der mehreren Wahllokale oder für jeden zu bestimmenden Standort des mobilen Wahllokals angemessene Stimmabgabezeiten unter sinngemäßer Anwendung des dritten Satzes festzulegen.
-(5) Die Hauptwahlkommission hat die Stunden für die Stimmabgabe für die Wahllokale des Allgemeinen Wahlsprengels festzulegen. Abs. 4 zweiter Satz gilt sinngemäß. Gibt es im Allgemeinen Wahlsprengel Wahllokale mit und ohne On-Line-Verbindung, so hat die Hauptwahlkommission für die Wahllokale ohne On-Line-Verbindung (ausschließliche Wahlkartenwahllokale) Stimmabgabestunden am Beginn des Wahltermines (§ 1) festzusetzen. Die Stimmabgabestunden für die Wahllokale mit On-Line-Verbindung sind so festzusetzen, daß sie jedenfalls erst nach Beendigung der Stimmabgabe in den Wahllokalen ohne On-Line-Verbindung und der für die Erfassung der in diesen Wahllokalen erfolgten Stimmabgaben in der Wählerliste notwendigen Zeit geöffnet werden.
+(4a) Treten nach dem Beschluss nach Abs. 4 Umstände ein, die die geordnete Durchführung der Wahl zu den festgesetzten Zeiten oder in den festgelegten Wahllokalen bzw. Standorten des mobilen Wahllokals verhindern, so kann die Zweigwahlkommission den Beschluss nach Abs. 4 nach Ablauf der in Abs. 4 erster Satz festgelegten Frist ändern. Die Beschlussfassung ist in diesem Fall auch im Umlaufweg zulässig, wenn kein Mitglied der Zweigwahlkommission widerspricht. Über im Umlaufweg gefasste Beschlüsse ist in der nächstfolgenden Kommissionssitzung zu berichten. Abs. 6 gilt sinngemäß.
+(5) Die Hauptwahlkommission hat die Stunden für die Stimmabgabe für die Wahllokale des Allgemeinen Wahlsprengels festzulegen. Abs. 4 zweiter Satz gilt sinngemäß. Gibt es im Allgemeinen Wahlsprengel Wahllokale mit und ohne On-Line-Verbindung, so hat die Hauptwahlkommission für die Wahllokale ohne On-Line-Verbindung (ausschließliche Wahlkartenwahllokale) Stimmabgabestunden am Beginn des Wahltermines (§ 1) festzusetzen. Die Stimmabgabestunden für die Wahllokale mit OnLineVerbindung sind so festzusetzen, daß sie jedenfalls erst nach Beendigung der Stimmabgabe in den Wahllokalen ohne On-Line-Verbindung und der für die Erfassung der in diesen Wahllokalen erfolgten Stimmabgaben in der Wählerliste notwendigen Zeit geöffnet werden.
 (6) Spätestens eine Woche vor dem ersten Wahltag hat das Wahlbüro die Wahllokale, die jeweilige Wahlzeit und die die Durchführung der Wahl betreffenden Anordnungen in geeigneter Weise, wie durch Anschlag in den Dienststellen der Arbeiterkammer, bei Betriebswahlsprengeln durch Anschlag im Betrieb, oder durch schriftliche Verständigung der Wahlberechtigten, kundzumachen.
 
 ## § 34
@@ -611,44 +609,46 @@ Wahlkreis/Wahlsprengel: ........................................................
 Beschäftigungsort: .............................
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12115070","since":"1998-09-25"} -->
+<!-- {"label":"Anl. 2","id":"NOR40100744","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-**Anlage 2 (zu § 30 Abs. 1 Z 3)**
-**Kammer für Arbeiter und Angestellte für ..............................................................................................**
-**Arbeiterkammerwahl .................................................................................................................................**
+| Anlage 2 |
+| (zu § 30 Abs. 1 Z 3) |
+Kammer für Arbeiter und Angestellte für ..............................................................................................
+Arbeiterkammerwahl ................................................................................................................................
 **Erklärung als Wahlwerber/in**
 | Name: ............................................................... | Wohnadresse: .............................................................. |
 | Geburtsdatum: ................................................. | Sozialversicherungsnummer: ..................................... |
 | Staatsangehörigkeit: ........................................ |
-Ich bestätige durch meine eigenhändige Unterschrift, daß ich am ..........................................................
+Ich bestätige durch meine eigenhändige Unterschrift, daß ich am .............................................................
 - a) bei der Firma .......................................................................................................................................
-- in ........................................................................................................................................................
-- in einem die Kammerzugehörigkeit begründenden Arbeitsverhältnis stand oder nicht länger als 52 Wochen (bzw. über 52 Wochen hinaus bei Bezug einer fortdauernden Leistung aus der Arbeitslosenversicherung) arbeitslos war,
-- b) in den letzten fünf Jahren insgesamt mindestens zwei Jahre in Österreich als Arbeitnehmer/in kammerzugehörig beschäftigt war
+in ...................................................................................................................................................
+in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis stand oder nicht länger als 52 Wochen (bzw. über 52 Wochen hinaus bei Bezug einer fortdauernden Leistung aus der Arbeitslosenversicherung) arbeitslos war,
+- b) in den letzten 2 Jahren in Österreich insgesamt mindestens 6 Monate in einem Kammerzugehörigkeit begründeten Arbeits- oder Beschäftigungsverhältnis stand
 und daß
 - c) kein Wahlausschließungsgrund im Sinne des § 22 Nationalrats-Wahlordnung 1992 vorliegt.
 Des weiteren erkläre ich, daß ich
-- d) mit der Aufnahme in den Wahlvorschlag ........................................................................................
+- d) mit der Aufnahme in den Wahlvorschlag ..............................................................................................
 einverstanden bin und
 - e) in keiner anderen Kammer für Arbeiter und Angestellte für die Arbeiterkammerwahl .......... kandidiere.
-| .................................................... | .................................................... |
+| ..................................................................... | ………………..................................................... |
 | Ort und Datum der Ausfertigung | eigenhändige Unterschrift |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12115071","since":"1998-09-25"} -->
+<!-- {"label":"Anl. 3","id":"NOR40100745","since":"2008-08-01","amended_by":"BGBl. II Nr. 280/2008"} -->
 
-**Anlage 3 (zu § 30 Abs. 2)**
-**Kammer für Arbeiter und Angestellte für .............................................................................................**
-**Arbeiterkammerwahl ...............................................................................................................................**
+| Anlage 3 |
+| (zu § 30 Abs. 2) |
+Kammer für Arbeiter und Angestellte für .............................................................................................
+Arbeiterkammerwahl ...............................................................................................................................
 **Unterstützungserklärung**
 | Name: .............................................................. | Wohnadresse: ........................................................... |
 | Geburtsdatum: ................................................. | Sozialversicherungsnummer: ................................... |
-Ich bestätige durch meine eigenhändige Unterschrift, daß ich am ...............................................................
-bei der Firma ..............................................................................................................................................
-in .................................................................................................................................................................
-in einem die Kammerzugehörigkeit begründenden Arbeitsverhältnis stand oder nicht länger als 52 Wochen (bzw. über 52 Wochen hinaus bei Bezug einer fortdauernden Leistung aus der Arbeitslosenversicherung) arbeitslos war.
-**Ich erkläre, daß ich den Wahlvorschlag ..................................................................................................**
-**durch meine Unterschrift unterstütze.**
+Ich bestätige durch meine eigenhändige Unterschrift, daß ich am ..............................................................
+bei der Firma ................................................................................................................................................
+in ..................................................................................................................................................................
+in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis stand oder nicht länger als 52 Wochen (bzw. über 52 Wochen hinaus bei Bezug einer fortdauernden Leistung aus der Arbeitslosenversicherung) arbeitslos war.
+Ich erkläre, daß ich den Wahlvorschlag ..................................................................................................
+durch meine Unterschrift unterstütze.
 | ............................................................... | ............................................................... |
 | Ort und Datum der Ausfertigung | eigenhändige Unterschrift |
 
