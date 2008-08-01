@@ -13,14 +13,14 @@ language_status: "official"
 # Erbschafts- und Schenkungssteuergesetz 1955
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12042592","since":"1955-07-15"} -->
+<!-- {"label":"§ 1","id":"NOR40088538","since":"2008-08-01","amended_by":"BGBl. I Nr. 39/2007"} -->
 
 **I. TEIL.**
 **Steuerpflicht.**
 **1. Gegenstand der Steuer.**
 § 1. (1) Der Steuer nach diesem Bundesgesetz unterliegen
-- 1. der Erwerb von Todes wegen,
-- 2. Schenkungen unter Lebenden,
+(Anm.: Z 1 aufgehoben durch VfGH, BGBl. I Nr. 9/2007)
+(Anm.: Z 2 aufgehoben durch VfGH, BGBl. I Nr. 39/2007)
 - 3. Zweckzuwendungen.
 (2) Soweit nichts Besonderes bestimmt ist, gelten die Vorschriften dieses Gesetzes über den Erwerb von Todes wegen auch für Schenkungen und Zweckzuwendungen, die Vorschriften über Schenkungen auch für Zweckzuwendungen unter Lebenden.
 
