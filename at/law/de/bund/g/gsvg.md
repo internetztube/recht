@@ -888,17 +888,17 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 49. Die Höchstbeitragsgrundlage ist kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40043300","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40102069","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
-§ 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
-- a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 113 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
-- b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 113 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
-mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt. Handelt es sich um eine erstmalige Anpassung, so ist diese erst mit Wirksamkeit ab 1. Jänner des dem Stichtag (§ 113 Abs. 2) zweitfolgenden Kalenderjahres vorzunehmen; abweichend davon ist für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
-(2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
-(3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
+§50. (1) Mit Wirksamkeit ab 1.Jänner eines jeden Jahres sind
+- a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§113 Abs.2) vor dem 1.Jänner dieses Jahres liegt,
+- b) alle Hinterbliebenenpensionen, für die der Stichtag (§113 Abs.2) am 1.Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
+mit dem Anpassungsfaktor (§47) zu vervielfachen. Lit.b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1.Jänner dieses Jahres liegt.
+(2) Der Anpassung nach Abs.1 ist die Pension zugrunde zu legen, auf die nach den am 31.Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(3) Zu der nach Abs.1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
 (4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
-(5) Abs. 4 gilt entsprechend bei der Anwendung des § 148.
+(5) Abs.4 gilt entsprechend bei der Anwendung des §148.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40021915","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -4309,9 +4309,9 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40088274","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 298","id":"NOR40102070","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
 
-Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71
+**Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2004 die §§ 25 Abs. 6a, 33a samt Überschrift, 43a letzter Satz, 50 Abs. 1, 60 Abs. 1 und 2, 71 Abs. 2, 116 Abs. 7, 118 Abs. 2 lit. h und i, 120 Abs. 7, 122 Abs. 1 und 2, 123 Abs. 1, 139 Abs. 2 bis 5, 141 Abs. 1, 143 samt Überschrift, 143a Abs. 1, 149 Abs. 1 und 7, 150 Abs. 1 lit. a sublit. aa sowie 219 Abs. 1a, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
 - 2. mit 1. Juli 2004 die §§ 112 Abs. 1 Z 1, 119a Abs. 2, 120 Abs. 6, 132 Abs. 1 Z 3 sowie 145 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
@@ -4434,16 +4434,18 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
   - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
 (11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 131 Abs. 2 weggefallen ist, ist die Leistung nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Bei der Ermittlung der Witwen(Witwer)pension nach § 145 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Jänner 1951 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1956 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 – so anzuwenden, dass abweichend von § 131 Abs. 1
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 – so anzuwenden, dass abweichend von § 131 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 119 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
 - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 116a oder 116b dieses Bundesgesetzes oder §§ 227a oder 228a ASVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
 - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
-- – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG).
-§ 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2010 erfüllt sind. Ab 1. Jänner 2011 ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+- – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG),
+- – Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG),
+- – Ersatzmonate nach § 116 Abs. 1 Z 1 dieses Bundesgesetzes und nach § 107 Abs. 1 Z 1 BSVG.
+§ 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
-(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
+(13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1953 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1958 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
 (13b) Personen, die die Anspruchsvoraussetzungen für eine vorzeitige Alterspension nach Abs. 13a – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 (14) § 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
 - 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
@@ -4461,11 +4463,11 @@ Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 141), darf i
 - – im Kalenderjahr 2008 der 713. Lebensmonat.
 (15) § 145 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate – für das jeweilige Quartal – treten.
 (16) Abweichend von § 149 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
-- a) im Jahr 2004 ein Betrag von 26%,
-- b) im Jahr 2005 ein Betrag von 25%,
-- c) im Jahr 2006 ein Betrag von 23%,
-- d) im Jahr 2007 ein Betrag von 22%,
-- e) im Jahr 2008 ein Betrag von 21%
+  - a) im Jahr 2004 ein Betrag von 26%,
+  - b) im Jahr 2005 ein Betrag von 25%,
+  - c) im Jahr 2006 ein Betrag von 23%,
+  - d) im Jahr 2007 ein Betrag von 22%,
+  - e) im Jahr 2008 ein Betrag von 21%
 des jeweiligen Richtsatzes.
 (17) Der Versicherungsträger wird in den Jahren 2004 bis 2006 ermächtigt, in den Richtlinien nach § 44 Abs. 4 zum Ausgleich besonderer Härten durch die ab 1. Jänner 2004 geltende neue Pensionsberechnung und die Anhebung des Pensionsanfallsalters (Abs. 10) vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 164, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Pensionsanfallsalters nach Abs. 10 ergibt, zu begrenzen. Abweichend von § 44 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
 (18) Bei Pensionen mit Stichtag nach dem 31. Dezember 2003 (Neupensionen) ist eine Vergleichsberechnung vorzunehmen. Zu diesem Zweck ist zum Stichtag (§ 113 Abs. 2) eine Vergleichspension unter Anwendung der am 31. Dezember 2003 in Geltung gestandenen Rechtslage zu ermitteln; dabei sind die §§ 108 Abs. 8 letzter Satz ASVG und 273 Abs. 18a viertletzter bis letzter Satz nicht anzuwenden. Die Vergleichspension ist der Neupension gegenüberzustellen. Ist die Neupension im jeweils angeführten Kalenderjahr um mehr als den in der linken Spalte genannten Prozentsatz niedriger als die Vergleichspension, so gilt der in der rechten Spalte genannte Prozentsatz der Vergleichspension als die gebührende Pension:
@@ -4704,13 +4706,13 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Anpassungsfaktor entspricht.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR40099737","since":"2008-07-03","amended_by":"BGBl. I Nr. 92/2008"} -->
+<!-- {"label":"§ 320","id":"NOR40102072","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 **Pensionsanpassung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 320. (1) Die Pensionsanpassung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
 - 1. § 50 Abs. 1 ist so anzuwenden, dass an die Stelle des 1. Jänner eines jeden Jahres und an die Stelle des 1. Jänner dieses Jahres jeweils der 1. November 2008 tritt;
 - 2. § 50 Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
-(2) Pensionen, die nach § 50 Abs. 1 letzter Satz erstmalig mit Wirksamkeit ab 1. Jänner 2009 anzupassen wären, sind bereits mit Wirksamkeit ab 1. November 2008 anzupassen.
+(2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 150 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 150 Abs. 2 in Verbindung mit § 51 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
 
 ## Art. 2
