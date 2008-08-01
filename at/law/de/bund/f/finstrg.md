@@ -292,7 +292,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40099533","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40099535","since":"2008-08-01","amended_by":"BGBl. I Nr. 85/2008"} -->
 
 Verjährung der Strafbarkeit.
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -492,6 +492,12 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 - b) durch Abgabe unrichtiger Voranmeldungen (§21 des Umsatzsteuergesetzes1972) ungerechtfertigte Abgabengutschriften geltend macht.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe geahndet, deren Höchstmaß die Hälfte des nicht oder verspätet entrichteten oder abgeführten Abgabenbetrages oder der geltend gemachten Abgabengutschrift beträgt.
 
+## Art. 1 § 49a
+<!-- {"label":"Art. 1 § 49a","id":"NOR40099537","since":"2008-08-01","amended_by":"BGBl. I Nr. 85/2008"} -->
+
+§49a. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer es vorsätzlich unterlässt, die gemäß §121a BAO anzeigepflichtigen Vorgänge anzuzeigen. Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 10% des gemeinen Wertes des durch die nicht angezeigten Vorgänge übertragenen Vermögens geahndet.
+(2) Straffreiheit einer Selbstanzeige tritt unbeschadet der in §29 Abs.3 genannten Gründe auch dann nicht mehr ein, wenn eine solche erst mehr als ein Jahr ab dem Ende der Anzeigefrist des §121a Abs.4 BAO erstattet wird.
+
 ## Art. 1 § 50
 <!-- {"label":"Art. 1 § 50","id":"NOR40093325","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
@@ -578,22 +584,22 @@ Verwaltungsbehördliches Finanzstrafverfahren.
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40078589","since":"2007-03-01","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40099539","since":"2008-08-01","amended_by":"BGBl. I Nr. 85/2008"} -->
 
-II. Hauptstück.
+**II. Hauptstück.**
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
-A. Zuständigkeit.
-§ 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
+**A. Zuständigkeit.**
+§58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
 - a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
 - b) für Abgabenhehlerei und Monopolhehlerei jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
-- c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
-- d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
-- e) in den Fällen der §§ 39 und 40 die Finanzämter Freistadt Rohrbach Urfahr, Salzburg-Land, Graz-Umgebung, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in den Ländern, in denen sie ihren Sitz haben, begangen oder entdeckt worden sind, und das Finanzamt für Gebühren und Verkehrsteuern in Wien, wenn diese Finanzvergehen in den Ländern Wien, Niederösterreich und Burgenland begangen oder entdeckt worden sind;
+- c) für Finanzvergehen nach §49a jenes Finanzamt, in dessen Bereich dieses Finanzvergehen entdeckt worden ist.
+- d) in den Fällen des §52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
+- e) in den Fällen der §§39 und 40 die Finanzämter Freistadt Rohrbach Urfahr, Salzburg-Land, Graz-Umgebung, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in den Ländern, in denen sie ihren Sitz haben, begangen oder entdeckt worden sind, und das Finanzamt für Gebühren und Verkehrsteuern in Wien, wenn diese Finanzvergehen in den Ländern Wien, Niederösterreich und Burgenland begangen oder entdeckt worden sind;
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
-- g) (Anm.: aufgehoben durch BGBl. I Nr. 99/2006).
-(2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
-- a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 11 000 Euro, bei allen übrigen Finanzvergehen 22 000 Euro übersteigt,
-- b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
+- g) (Anm.: aufgehoben durch BGBl.I Nr.99/2006).
+(2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß §53 gegeben ist, einem Spruchsenat (§65) als Organ der Finanzstrafbehörde erster Instanz,
+- a) wenn der strafbestimmende Wertbetrag bei den im §53 Abs.2 bezeichneten Finanzvergehen 11000 Euro, bei allen übrigen Finanzvergehen 22000Euro übersteigt,
+- b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß §125 Abs.3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
 (3) Die Finanzstrafbehörden erster Instanz sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amtshilfe zuständig, wenn die Amtshilfehandlung in ihrem Amtsbereich vorzunehmen ist.
 
 ## Art. 1 § 59
