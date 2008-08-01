@@ -13,9 +13,9 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40086046","since":"2006-12-28"} -->
+<!-- {"label":"§ 1","id":"NOR40100175","since":"2008-08-01","amended_by":"BGBl. II Nr. 245/2008"} -->
 
-§ 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung sowie der Steuererklärung zur einheitlichen und gesonderten Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
+§ 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur einheitlichen und gesonderten Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 
 ## § 2
