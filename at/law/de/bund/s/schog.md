@@ -211,6 +211,14 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (2) Der Festlegung der Standorte öffentlicher ganztägiger Schulformen hat eine Information der Erziehungsberechtigten voranzugehen. Auf der Grundlage der für die Bildung einer Schülergruppe (getrennte Abfolge von Unterricht und Tagesbetreuung) bzw. einer Klasse (verschränkte Form von Unterricht und Tagesbetreuung) erforderlichen Zahl an Anmeldungen von Schülern für die Tagesbetreuung ist die Schule als solche mit Tagesbetreuung zu führen.
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
 
+## § 8e
+<!-- {"label":"§ 8e","id":"NOR40100876","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+
+Sprachförderkurse
+§ 8e. (1) (Anm.: Tritt mit 1.9.2008 in Kraft)
+(2) (Anm.: Tritt mit 1.9.2008 in Kraft)
+(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2008/09 und 2009/10 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens ein Unterrichtsjahr und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40074649","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
 
@@ -261,17 +269,19 @@ Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtli
 (7) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127398","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40100880","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-Organisationsformen der Volksschule
+**Organisationsformen der Volksschule**
 § 12. (1) Volksschulen sind
 - 1. nur mit der Grundschule oder
 - 2. mit Grundschule und Oberstufe
 zu führen.
-(2) Die Grundschule ist in der Grundstufe I 1. mit einem getrennten Angebot von Vorschulstufe (bei Bedarf)
-sowie 1. und 2. Schulstufe oder
-2. mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen.
-(3) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
+(2) Die Grundschule ist in der Grundstufe I 1. mit einem getrennten Angebot von Vorschulstufe (bei Bedarf) sowie 1. und 2. Schulstufe oder 2. mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen.
+(2a) Volksschulen sind je nach den örtlichen Erfordernissen zu führen
+- 1. als selbständige Volksschulen oder
+- 2. als Volksschulklassen, die einer Hauptschule oder einer Sonderschule angeschlossen sind, oder
+- 3. als Expositurklassen einer selbständigen Volksschule.
+(3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12127399","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
@@ -283,18 +293,12 @@ sowie 1. und 2. Schulstufe oder
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12127400","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40100881","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 **Klassenschülerzahl**
-§ 14. (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – darf 30 nicht übersteigen und 10 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als 30 ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+§ 14. (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – hat 25 als Richtwert zu betragen und darf 10 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 (2) Die Zahl der Schüler in einer Vorschulklasse darf 10 nicht unterschreiten und 20 nicht überschreiten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40074651","since":"2006-02-17"} -->
-
-Sprachförderkurse
-§ 14a. In den Schuljahren 2006/07 und 2007/08 können in der Vorschulstufe sowie in den ersten vier Schulstufen jedenfalls ab einer Schülerzahl von acht Schülern Sprachförderkurse eingerichtet werden. Sprachförderkurse dauern höchstens ein Unterrichtsjahr und können auch schulstufen- oder schulübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12126488","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -336,6 +340,16 @@ Sprachförderkurse
 (3a) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Hauptschulklassen und Sonderschulklassen gemeinsam geführt werden.
 (4) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40100883","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+
+**Organisationsformen der Hauptschule**
+§ 18a. (1) Hauptschulen sind je nach den örtlichen Erfordernissen zu führen
+- 1. als selbständige Hauptschulen oder
+- 2. als Hauptschulklassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
+- 3. als Expositurklassen einer selbständigen Hauptschule.
+Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12118427","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
 
@@ -351,10 +365,10 @@ Sprachförderkurse
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12126493","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40100884","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-Klassenschülerzahl
-§ 21. Die Klassenschülerzahl an der Hauptschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als 30 ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+**Klassenschülerzahl**
+§ 21. Die Klassenschülerzahl an der Hauptschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12126494","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -412,10 +426,10 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12127403","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 27","id":"NOR40100885","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-§ 27. Klassenschülerzahl
-(1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 15 nicht übersteigen.
+**§ 27. Klassenschülerzahl**
+(1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 13 nicht übersteigen.
 (2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie jedenfalls 10 nicht übersteigen darf.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 (4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
@@ -462,11 +476,14 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12126505","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40100886","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-Organisationsformen
-§ 31. (1) Die Polytechnische Schule ist als selbständige Schule zu führen.
-(2) Ist die Schülerzahl für die Führung als selbständige Schule zu gering, so kann die Polytechnische Schule in organisatorischem Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführt werden.
+**Organisationsformen der Polytechnischen Schule**
+§ 31. Polytechnische Schulen sind je nach den örtlichen Erfordernissen zu führen
+- 1. als selbständige Polytechnische Schulen oder
+- 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Hauptschule oder einer Sonderschule angeschlossen sind, oder
+- 3. als Expositurklassen einer selbständigen Polytechnischen Schule.
+Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12126506","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -477,10 +494,10 @@ Organisationsformen
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12126507","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 33","id":"NOR40100887","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 § 33. Klassenschülerzahl
-Die Klassenschülerzahl an der Polytechnischen Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart.
+Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40079537","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -1161,7 +1178,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40096095","since":"2008-01-10","amended_by":"BGBl. I Nr. 26/2008"} -->
+<!-- {"label":"§ 131","id":"NOR40100896","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1254,6 +1271,16 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 5. § 3 Abs. 2 Z 3 und Abs. 5, § 8a Abs. 3a, die Überschrift des Teil C Abschnitt I des II. Hauptstückes, Teil C Abschnitt II des II. Hauptstückes (§§ 110 bis 128) sowie § 131e treten mit Ablauf des 30. September 2007 außer Kraft,
 - 6. (Grundsatzbestimmung) § 4 Abs. 4, § 8a Abs. 3, § 8b Abs. 3, § 8d Abs. 3 sowie § 130 Abs. 3 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Oktober 2007 in Kraft bzw. mit Ablauf des 30. September 2007 außer Kraft zu setzen.
 (20) (Grundsatzbestimmung hinsichtlich des zweiten Satzes) § 7 Abs. 6 und 7 sowie § 7a samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2008 treten, mit Ausnahme des § 7a Abs. 7, mit 1. Jänner 2008 in Kraft. Die Grundsatzbestimmung des § 7a Abs. 7 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Juli 2008 in Kraft zu setzen. Verordnungen auf Grund § 7a Abs. 1 können bereits von dem der Kundmachung im Bundesgesetzblatt folgenden Tag an erlassen werden; sie sind mit 1. September 2008 in Kraft zu setzen.
+(21) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2008 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 8 lit. j und k, § 8a Abs. 1 und 2, § 8e samt Überschrift (ausgenommen Abs. 3), § 10 Abs. 3 Z 1, § 16 Abs. 1 Z 1, § 33a Abs. 2, § 43 Abs. 1a, § 56 Abs. 3, § 99 Abs. 3 und § 107 Abs. 3 treten mit 1. September 2008 in Kraft,
+- 2. § 43 Abs. 1 tritt hinsichtlich der 1. und 2. Klassen (5. und 6. Schulstufe) mit 1. September 2008, hinsichtlich der
+- 3. Klassen (7. Schulstufe) mit 1. September 2009 und
+hinsichtlich der 4. Klassen (8. Schulstufe) mit 1. September 2010 in Kraft,
+- 3. § 37 Abs. 3, § 59 Abs. 1 und § 62a samt Überschrift treten
+hinsichtlich des 1. Semesters mit 1. September 2009,
+hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren Semester jeweils mit 1. September und mit 1. Februar der Folgejahre semesterweise aufsteigend in Kraft,
+- 4. § 9 Abs. 4 und § 10 Abs. 5 treten mit Ablauf des 31. August 2008 außer Kraft,
+- 5. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 2a und 3, § 14 Abs. 1, § 18a samt Überschrift, § 21 samt Überschrift, § 27 Abs. 1, § 31 samt Überschrift, § 33 sowie der Entfall des § 14a samt Überschrift treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen einem Jahr zu erlassen; sie sind hinsichtlich des § 8e Abs. 3, des § 27 Abs. 1 das Berufsvorbereitungsjahr (9. Schulstufe) betreffend und des § 33 für das Schuljahr 2008/09 und im Übrigen klassen- bzw. schulstufenweise aufsteigend so in Kraft zu setzen, dass sie hinsichtlich der §§ 14 und 21 für die 4. Klassen (4. und 8. Schulstufe) mit 1. September 2010 und hinsichtlich des § 27 Abs. 1 für die 4. und 8. Klassen (4. und 8. Schulstufe) mit 1. September 2011 wirksam werden.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
