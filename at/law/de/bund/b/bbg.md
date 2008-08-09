@@ -507,7 +507,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40094039","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 54","id":"NOR40100645","since":"2008-08-09","amended_by":"BGBl. I Nr. 109/2008"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -522,6 +522,8 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 - 2. § 35 tritt mit 1. Jänner 2004 in Kraft.
 - 3. § 1a, § 27, Abschnitt V samt Überschrift, § 41 Abs. 1 Z 2 und Z 3, § 41 Abs. 3, § 46, § 56 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 49 treten mit 1. Jänner 2005 in Kraft.
 (9) § 9 Abs. 1 Z 3, § 13a Abs. 2, Abschnitt IIb samt Überschrift sowie § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft.
+(10) § 9, § 11, § 13c und § 56 in der Fassung des BGBl. I Nr. 109/2008 treten mit 1. Jänner 2009 in Kraft, § 8, § 12 und § 13 samt Überschrift in der Fassung des BGBl. I Nr. 109/2008 treten am Tage des Inkrafttretens des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen vom 13. Dezember 2006 in Kraft. (Anm.: Mit 26.10.2008 in Kraft getreten vgl. BGBl. III Nr. 155/2008)
+(11) Die Mitglieder (Ersatzmitglieder) des Monitoringausschusses (§ 13) können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an bestellt werden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40059753","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
