@@ -185,16 +185,6 @@ nicht entsprechen.
 (2) Der Bundesminister für Gesundheit und Frauen kann unter Bedachtnahme auf einen Antrag gemäß § 18a oder gemäß Art. 3 der Verordnung (EG) Nr. 726/2004 Arzneispezialitäten vom Anwendungsbereich einer Verordnung gemäß Abs. 1 ausnehmen, sofern dadurch nach dem letzten Stand der medizinischen Wissenschaft eine Gefährdung der Arzneimittelsicherheit nicht zu besorgen ist.
 (3) Der Bundesminister für Gesundheit und Frauen kann unter Bedachtnahme auf eine Stellungnahme des in Art. 27 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, oder der in Art. 31 Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, vorgesehenen Koordinierungsgruppe Arzneispezialitäten, die einer auf der Grundlage des Abs. 1 erlassenen Verordnung nicht entsprechen, durch Bescheid vom Geltungsbereich dieser Verordnung ausnehmen, wenn nach dem letzten Stand der medizinischen Wissenschaft eine Gefährdung der Arzneimittelsicherheit nicht zu besorgen ist. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, dass die Voraussetzungen hierfür nicht gegeben sind.
 
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR40027555","since":"2002-03-01"} -->
-
-§ 5a. (1) Es ist verboten,
-- 1. Arzneimittel, die Stoffe der im Anhang der Anti-Doping-Konvention, BGBl. Nr. 451/1991, aufgeführten Gruppen von Dopingwirkstoffen enthalten, oder
-- 2. Stoffe oder Zubereitungen aus Stoffen gemäß einer Verordnung nach Abs. 3
-zu Zwecken des Dopings im Sport in den Verkehr zu bringen oder bei anderen anzuwenden.
-(2) Abs. 1 findet keine Anwendung, wenn das Inverkehrbringen oder Anwenden zur Behandlung von Krankheiten erfolgt oder erfolgen soll.
-(3) Der Bundesminister für öffentliche Leistung und Sport kann durch Verordnung weitere Stoffe oder Zubereitungen aus Stoffen bestimmen, auf die Abs. 1 Anwendung findet, soweit dies geboten ist, um eine unmittelbare oder mittelbare Gefährdung der Gesundheit durch Doping im Sport zu verhüten.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12133170","since":"1984-04-01"} -->
 
@@ -1698,15 +1688,6 @@ zu betreten, zu besichtigen, zu überprüfen sowie Proben in der für eine Unter
 (5) Das Bundesamt für Sicherheit im Gesundheitswesen hat innerhalb von 90 Tagen nach Abschluss einer Betriebsüberprüfung ein Zertifikat darüber auszustellen, wenn die Betriebsüberprüfung ergeben hat, dass der Betrieb den Bestimmungen dieses Abschnitts, der Arzneimittelbetriebsordnung und der Betriebsbewilligung entspricht. Form und Inhalt des Zertifikats berücksichtigen die von der Kommission veröffentlichte Leitlinie gemäß Artikel 47 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, und Art. 51 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG. Wenn diese Voraussetzungen nicht erfüllt sind, hat das Bundesamt für Sicherheit im Gesundheitswesen dies innerhalb der genannten Frist mit Bescheid festzustellen. Das Zertifikat ist zurückzunehmen, wenn nachträglich bekannt wird, dass die Voraussetzungen nicht vorgelegen haben. Es ist zu wiederrufen, wenn die Voraussetzungen nicht mehr gegeben sind. Das Bundesamt für Sicherheit im Gesundheitswesen ist verpflichtet, die von ihm ausgestellten Zertifikate und Bescheide im Sinne des dritten Satzes in der von der Agentur geführten Datenbank zu registrieren.
 (6) Die Abs. 1 bis 4 gelten sinngemäß für von Betrieben gemäß § 62 Abs. 1 mit Pharmakovigilanzaufgaben Beauftragte.
 
-## § 68a
-<!-- {"label":"§ 68a","id":"NOR40027570","since":"2002-03-01"} -->
-
-§ 68a. (1) Die Organe des Bundesministers für öffentliche Leistung und Sport sowie vom Bundesminister für öffentliche Leistung und Sport beauftragte Sachverständige sind zum Zweck der Überwachung des Verbots nach § 5a befugt, in sämtlichen Räumen von Vereinen oder anderen juristischen oder natürlichen Personen, die der Ausübung des Sportes oder der Förderung der Gesundheit oder Fitness gewidmet sind oder wo Sportveranstaltungen und Wettkämpfe stattfinden, Nachschau zu halten. Die Amtshandlungen sind, außer bei Gefahr im Verzug, während der üblichen Geschäfts-, Betriebs- oder Wettkampfzeiten durchzuführen.
-(2) Die Organe und Sachverständigen im Sinne des Abs. 1 haben darauf Bedacht zu nehmen, dass jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes tunlichst vermieden wird.
-(3) Die mit der Überwachung beauftragten Organe (Abs. 1) sind befugt, von den gelagerten Arznei- und sonstigen Mitteln, bei denen der Verdacht besteht, dass sie Stoffe im Sinne des § 5a enthalten, Proben zu fordern oder zu entnehmen. Soweit nicht ausdrücklich darauf verzichtet wird, ist ein Teil der Probe, oder sofern die Probe nicht oder nicht ohne Gefährdung des Untersuchungszwecks in Teile von gleicher Qualität teilbar ist, ein zweites Stück der gleichen Art wie das als Probe entnommene zurückzulassen. Die entnommenen und zurückgelassenen Proben sind zweckentsprechend zu verpacken, amtlich zu verschließen oder zu versiegeln und mit dem Datum zu versehen. Die entnommene Probe ist der amtlichen Untersuchung zuzuführen.
-(4) Die vertretungsbefugten Organe der Vereine, die Geschäfts- oder Betriebsinhaber, die für die Veranstaltung des Wettkampfes Verantwortlichen, ihre Stellvertreter und Beauftragten sind verpflichtet, den Organen und Sachverständigen im Sinne des Abs. 1 den Zutritt zu gestatten und die bei der Durchführung der Überwachung tätigen Organe bei der Erfüllung ihrer Aufgaben zu unterstützen, insbesondere ihnen auf Verlangen die Räume, Behälter und Behältnisse zu bezeichnen, den Zutritt zu gestatten, Auskünfte zu erteilen sowie die Einsicht in Unterlagen und Aufzeichnungen und die Entnahme der Proben zu ermöglichen.
-(5) Für gemäß Abs. 3 entnommene Proben gebührt keine Entschädigung.
-
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40068834","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
 
@@ -1868,9 +1849,9 @@ während der Betriebszeiten zu erfolgen.
 (6) Für die genommenen Proben gebührt keine Entschädigung. Werden die Proben in Betrieben gemäß Abs. 2 Z 3 oder 4, beim Verbraucher gemäß Abs. 3 oder beim Anwender gemäß Abs. 3a genommen, so hat der Hersteller oder Depositeur dafür durch Überlassung gleicher Stücke Ersatz zu leisten.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40051404","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 76a","id":"NOR40100867","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
 
-§ 76a. (1) Die Überwachung des Verkehrs mit Nahrungsergänzungsmitteln, die im Verdacht stehen, dass sie Arzneimittel sind (im Folgenden als „Waren“ bezeichnet), und die sich nach der Herstellung im Einzelhandel befinden, obliegt dem Landeshauptmann.
+§ 76a. (1) Die Überwachung des Verkehrs mit Nahrungsergänzungsmitteln, die im Verdacht stehen, dass sie Arzneimittel sind oder verbotene Wirkstoffe gemäß § 1 Abs. 2 Z 1 des Anti-Doping-Bundesgesetzes 2007 enthalten (im Folgenden als „Waren“ bezeichnet), und die sich nach der Herstellung im Einzelhandel befinden, obliegt dem Landeshauptmann.
 (2) Der Landeshauptmann hat sich zur Erfüllung dieser Aufgabe besonders geschulter Organe als Aufsichtsorgane zu bedienen. Als besonders geschult gelten:
 - 1. Ärzte, die die Physikatsprüfung abgelegt haben und
 - 2. Personen, die dem Ausbildungserfordernis nach § 35 Abs. 6 LMG 1975 entsprechen.
@@ -1878,12 +1859,12 @@ während der Betriebszeiten zu erfolgen.
 (4) Die genommene Probe ist, soweit dies ihrer Natur nach möglich ist und hiedurch nicht ihre einwandfreie Beurteilung vereitelt wird, in zwei gleiche Teile zu teilen, die amtlich zu verschließen sind. Ein Teil ist als Gegenprobe der Partei zu Beweiszwecken zurückzulassen. Ist eine Teilung nicht möglich, hat das Aufsichtsorgan die Probe ohne vorherige Teilung der Untersuchung zuzuführen. Für die genommenen Proben gebührt keine Entschädigung.
 (5) Anlässlich der Probenziehung ist vom Aufsichtsorgan ein Begleitschreiben auszufertigen und jedem Teil der Probe beizulegen, in dem die für den Begutachter beachtlichen Feststellungen und Wahrnehmungen des Organs enthalten sind. Die nähere Ausgestaltung des Probenbegleitschreibens ist vom Bundesminister für Gesundheit und Frauen festzulegen.
 (6) Die entnommene Probe ist der in Betracht kommenden Untersuchungsanstalt zu übermitteln. Diese Untersuchungsanstalt hat die Probe zu untersuchen und hierüber Befund und Gutachten zu erstellen. Befund und Gutachten sind unverzüglich an die probenziehende Stelle zu übermitteln. Wenn die Untersuchungsanstalt zur begründeten Auffassung gelangt, dass der Verdacht der Verletzung von Rechtsvorschriften gegeben ist, so hat sie dies in ihrem Gutachten festzustellen und die jeweils zuständige Behörde unverzüglich zu informieren.
-(7) Der Bundesminister für Gesundheit und Frauen hat mit Verordnung die in Betracht kommende Untersuchungsanstalt oder die in Betracht kommenden Untersuchungsanstalten gemäß Abs. 6 - sofern es sich um die Vornahme von Untersuchungen auf Stoffe im Sinne des § 5a handelt, im Einvernehmen mit dem Bundeskanzler - festzulegen.
+(7) Der Bundesminister für Gesundheit und Frauen hat mit Verordnung die in Betracht kommende Untersuchungsanstalt oder die in Betracht kommenden Untersuchungsanstalten gemäß Abs. 6 - sofern es sich um die Vornahme von Untersuchungen auf Stoffe im Sinne des § 1 Abs. 2 Z 1 des Anti-Doping-Bundesgesetzes 2007 handelt, im Einvernehmen mit dem Bundeskanzler - festzulegen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40095736","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 76b","id":"NOR40100868","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
 
-§ 76b. (1) Aufsichtsorgane nach § 76a Abs. 2 haben Ware vorläufig zu beschlagnahmen bzw. sicherzustellen, wenn der begründete Verdacht besteht, dass diese Stoffe im Sinne des § 5a enthält, oder diese eine Gefahr für das Leben oder die Gesundheit von Mensch oder Tier darstellen.
+§ 76b. (1) Aufsichtsorgane nach § 76a Abs. 2 haben Ware vorläufig zu beschlagnahmen bzw. sicherzustellen, wenn der begründete Verdacht besteht, dass diese Stoffe im Sinne des § 1 Abs. 2 Z 1 des Anti-Doping-Bundesgesetzes 2007 enthält, oder diese eine Gefahr für das Leben oder die Gesundheit von Mensch oder Tier darstellen.
 (2) Über die vorläufige Beschlagnahme bzw. Sicherstellung hat das Aufsichtsorgan dem bisher Verfügungsberechtigten eine Bescheinigung auszuhändigen, in welcher der Ort der Lagerung sowie Art und Menge der beschlagnahmten oder sichergestellten Waren anzugeben ist.
 (3) Im Fall der vorläufigen Beschlagnahme hat das Aufsichtsorgan unverzüglich Anzeige an die Bezirksverwaltungsbehörde zu erstatten, im Fall der Sicherstellung jedoch der Staatsanwaltschaft über die Sicherstellung zu berichten, je nachdem ob der Verstoß eine gerichtlich strafbare Handlung oder eine Verwaltungsübertretung darstellt. Im Fall einer Verwaltungsübertretung erlischt die vorläufige Beschlagnahme, wenn nicht binnen vier Wochen ein Beschlagnahmebescheid erlassen wird.
 (4) Hinsichtlich der Kosten einer Untersuchung gilt im Strafverfahren § 381 Abs. 1 Z 3 StPO. Im Verwaltungsstrafverfahren ist im Straferkenntnis dem Bestraften der Ersatz der Kosten der Untersuchung an die jeweilige Untersuchungsanstalt vorzuschreiben.
@@ -2016,24 +1997,6 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 25 000 Euro, im Wiederholungsfalle bis zu 50 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
-## § 84a
-<!-- {"label":"§ 84a","id":"NOR40027580","since":"2002-03-01"} -->
-
-§ 84a. (1) Wer entgegen § 5a Abs. 1 Arzneimittel, die nicht Suchtmittel im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, sind, zu Dopingzwecken im Sport
-- 1. in Verkehr bringt oder bei anderen anwendet, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen,
-- 2. an Minderjährige abgibt oder bei diesen Personen anwendet und selbst volljährig und mehr als zwei Jahre älter als der Minderjährige ist, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren,
-- 3. in einer Menge in Verkehr bringt, die geeignet ist, bei vielen Menschen eine Gesundheitsschädigung herbeizuführen, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren
-zu bestrafen.
-(2) Nach Abs. 1 ist der Täter nur zu bestrafen, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist.
-
-## § 84b
-<!-- {"label":"§ 84b","id":"NOR40027586","since":"2002-03-01"} -->
-
-§ 84b. Wer
-- 1. den in § 68a genannten Organen entgegen § 68a Abs. 4 das Betreten, Besichtigen, die Überprüfung oder die Entnahme von Proben verwehrt oder den Anordnungen dieser Personen nicht nachkommt,
-- 2. entgegen § 5a Abs. 1 Arzneimittel, die nicht Suchtmittel im Sinne des Suchtmittelgesetzes sind, zumindest grob fahrlässig in Verkehr bringt oder bei anderen anwendet,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 40 000 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
-
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40071288","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
 
@@ -2087,9 +2050,9 @@ außer Kraft.
 - 19. das Biozid-Produkte-Gesetz, BGBl. I Nr. 105/2000.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40068872","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 87","id":"NOR40100869","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
 
-§ 87. Untersuchungen und Begutachtungen nach diesem Bundesgesetz - mit Ausnahme solcher nach § 5a und § 68a - sind durch die Österreichische Agentur für Gesundheit und Ernährungssicherheit oder durch sonstige Sachverständige vorzunehmen, die durch das Bundesamt für Sicherheit im Gesundheitswesen oder das Bundesministerium für Gesundheit und Frauen beauftragt werden.
+§ 87. Untersuchungen und Begutachtungen nach diesem Bundesgesetz sind durch die Österreichische Agentur für Gesundheit und Ernährungssicherheit oder durch sonstige Sachverständige vorzunehmen, die durch das Bundesamt für Sicherheit im Gesundheitswesen oder das Bundesministerium für Gesundheit und Frauen beauftragt werden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12133261","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
@@ -2209,7 +2172,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (3) Eine Verordnung gemäß Abs.1 oder Abs.2 gilt höchstens für sechs Monate.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40096657","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
+<!-- {"label":"§ 95","id":"NOR40100870","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2232,6 +2195,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (8e) § 57b, § 62 Abs. 2 und § 75e in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2008 treten mit Inkrafttreten des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008 in Kraft. § 94c Abs. 7a und Abs. 8 erster Satz tritt mit 2. Jänner 2006 in Kraft.
 (9) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (10) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
+(11) § 5a, § 68a, § 76a Abs. 1 und 7, § 76b Abs. 1, § 84a, § 84b, § 87 in der Fassung BGBl. I Nr. 115/2008, treten mit 1. August 2008 in Kraft; wird dieses Bundesgesetz nach dem 31. Juli 2008 kundgemacht, mit Ablauf des Tages der Kundmachung.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -2239,14 +2203,14 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 § 95a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40095738","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 96","id":"NOR40100871","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
 
 § 96. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in Abs. 2 nicht anderes bestimmt ist, der Bundesminister für Gesundheit und Frauen betraut und zwar
 - 1. hinsichtlich des § 59 Abs. 3 und des § 60 Abs. 7 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und
 - 2. hinsichtlich des § 79 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Mit der Vollziehung
-- 1. des § 5a und § 68a sowie des § 76a Abs. 6 und 7 - soweit es sich um die Untersuchung auf Stoffe im Sinne des § 5a handelt - ist der Bundeskanzler und
-- 2. des § 76b Abs. 3 - sofern es sich um eine Sicherstellung oder Beschlagnahme im Verfahren nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975 handelt - und der §§ 84a und 85a dieses Bundesgesetzes ist der Bundesminister für Justiz
+- 1. des § 76a Abs. 6 und 7 – soweit es sich um die Untersuchung auf Stoffe im Sinne des § 1 Abs. 2 Z 1 des Anti-Doping-Bundesgesetzes 2007 handelt – ist der Bundeskanzler;
+- 2. des § 76b Abs. 3 - sofern es sich um eine Sicherstellung oder Beschlagnahme im Verfahren nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975 handelt - und der § 85a dieses Bundesgesetzes ist der Bundesminister für Justiz
 betraut.
 
 ## § 97
