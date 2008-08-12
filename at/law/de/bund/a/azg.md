@@ -828,61 +828,63 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40090344","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40101173","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Strafbestimmungen
-§ 28. (1) Arbeitgeber, die
-- 1. zusätzliche Ruhezeiten nach § 12a Abs. 4 bis 6 nicht gewähren;
-- 2. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen oder entgegen § 19a Abs. 9 beschäftigen;
-- 3. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen, oder die Aufzeichnungen gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 mangelhaft führen;
-- 4. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 12b Abs. 1 verletzen, oder
-- 5. Bescheide gemäß § 4 Abs. 2, § 5 Abs. 3 oder § 12 Abs. 4 nicht einhalten,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20 Euro bis 436 Euro zu bestrafen.
+**Strafbestimmungen**
+§28. (1) Arbeitgeber, die
+- 1. zusätzliche Ruhezeiten nach §12a Abs.4 bis 6 nicht gewähren;
+- 2. Arbeitnehmer entgegen §19a Abs.7 zur Ruferreichbarkeit oder §20a Abs.1 zur Rufbereitschaft heranziehen oder entgegen §19a Abs.9 beschäftigen;
+- 3. die Meldepflichten an das Arbeitsinspektorat gemäß §7 Abs.4, §11 Abs.8 oder 10 oder §20 Abs.2, die Auskunfts- und Einsichtspflichten gemäß §26 Abs.6, die Aufbewahrungspflichten gemäß §18k verletzen, oder die Aufzeichnungen gemäß §18b Abs.2, §18c Abs.2 sowie §26 Abs.1 bis 5 mangelhaft führen;
+- 4. die Verpflichtungen betreffend besondere Untersuchungen gemäß §12b Abs.1 verletzen, oder
+- 5. Bescheide gemäß §4 Abs.2, §5 Abs.3 oder §12 Abs.4 nicht einhalten,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20Euro bis 436Euro zu bestrafen.
 (2) Arbeitgeber, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
-- 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5, § 18 Abs. 4, § 18d oder § 19a Abs. 4 nicht gewähren;
-- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 18a, § 18b Abs. 1, § 18c Abs. 1, § 18d, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 1 nicht gewähren;
-- 4. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
-- 5. Bescheide gemäß § 11 Abs. 1, 5 und 6 nicht einhalten, oder
-- 6. keine Aufzeichnungen gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 führen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß §2 Abs.2, §7, §8 Abs.1, 2 oder 4, §9, §12a Abs.5, §18 Abs.2 oder 3, §19a Abs.2 oder 6 oder §20a Abs.2 Z1 hinaus einsetzen;
+- 2. Ruhepausen oder Kurzpausen gemäß §11 Abs.1, 3, 4 oder 5, §18 Abs.4, §18d, §18h oder §19a Abs.4 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß §12 Abs.1 bis 2b, §18a, §18b Abs.1, §18c Abs.1, §18d, §18g, §19a Abs.8, §20a Abs.2 Z2 oder §20b Abs.4 oder Ruhezeitverlängerungen gemäß §19a Abs.4, 5 oder 8 oder §20a Abs.2 Z1 nicht gewähren;
+- 4. Arbeitnehmer über die Höchstgrenzen der Fahrzeit gemäß §18i hinaus einsetzen;
+- 5. Verordnungen gemäß §12 Abs.4, §21 oder §23 übertreten;
+- 6. Bescheide gemäß §11 Abs.1, 5 und 6 nicht einhalten, oder
+- 7. keine Aufzeichnungen gemäß §18b Abs.2, §18c Abs.2 sowie §26 Abs.1 bis 5 führen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 815 Euro, im Wiederholungsfall von 145Euro bis 1 815Euro zu bestrafen.
 (3) Arbeitgeber, die
-- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß § 2 Abs. 2, § 13b Abs. 2 und 3 oder § 14 Abs. 2 hinaus einsetzen oder die Aufforderung nach § 13b Abs. 4 unterlassen;
-- 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren;
-- 3. Lenker über die gemäß § 14a Abs. 1 und 2 zulässige Lenkzeit hinaus einsetzen;
-- 4. Lenkpausen gemäß § 15 oder § 15a Abs. 4 nicht gewähren;
-- 5. die tägliche Ruhezeit gemäß § 15a Abs. 1 bis 3 oder § 15b Abs. 2 nicht gewähren;
-- 6. die Aufzeichnungspflichten gemäß § 15d verletzen;
-- 7. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten;
-- 8. Lenker über die gemäß § 16 Abs. 2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
-- 9. die Pflichten betreffend das Fahrtenbuch gemäß § 17 Abs. 1 und 2 verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
+- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß §2 Abs.2, §13b Abs.2 und 3 oder §14 Abs.2 hinaus einsetzen oder die Aufforderung nach §13b Abs.4 unterlassen;
+- 2. Ruhepausen gemäß §13c oder Ruhezeitverlängerungen gemäß §14 Abs.3 nicht gewähren;
+- 3. Lenker über die gemäß §14a Abs.1 und 2 zulässige Lenkzeit hinaus einsetzen;
+- 4. Lenkpausen gemäß §15 oder §15a Abs.4 nicht gewähren;
+- 5. die tägliche Ruhezeit gemäß §15a Abs.1 bis 3 oder §15b Abs.2 nicht gewähren;
+- 6. die Aufzeichnungspflichten gemäß §15d verletzen;
+- 7. Verordnungen gemäß §15e Abs.1 oder §17 Abs.3 oder Regierungsübereinkommen gemäß §15e Abs.2 übertreten;
+- 8. Lenker über die gemäß §16 Abs.2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
+- 9. die Pflichten betreffend das Fahrtenbuch gemäß §17 Abs.1 und 2 verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 815 Euro, im Wiederholungsfall von 145Euro bis 1 815Euro zu bestrafen.
 (4) Arbeitgeber, die
-- 1. Lenker über die gemäß Art. 6 Abs. 1 bis 3 der Verordnung (EG) Nr. 561/2006 zulässige Lenkzeit hinaus einsetzen;
-- 2. Lenkpausen gemäß Art. 7 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
-- 3. die tägliche Ruhezeit gemäß Art. 8 Abs. 2, 4 oder 5 oder Art. 9 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
-- 4. die Pflichten gemäß Art. 6 Abs. 5 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 verletzen;
-- 5. die Pflichten gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 verletzen, soweit sie sich auf das Kapitel II dieser Verordnung beziehen;
-- 6. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 16 Abs. 2 und 3 der Verordnung (EG) Nr. 561/2006 verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
-(5) Abweichend von Abs. 2 bis 4 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218 Euro bis 3 600 Euro zu bestrafen, wenn
-- 1. die Höchstgrenze der täglichen oder wöchentlichen Arbeitszeit (Abs. 2 Z 1 oder Abs. 4 Z 1) um mehr als 20% überschritten wurde, oder
-- 2. die tägliche Ruhezeit (Abs. 2 Z 3, Abs. 4 Z 5 oder Abs. 5 Z 3) weniger als acht Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
+- 1. Lenker über die gemäß Art.6 Abs.1 bis 3 der Verordnung (EG) Nr.561/2006 zulässige Lenkzeit hinaus einsetzen;
+- 2. Lenkpausen gemäß Art.7 der Verordnung (EG) Nr.561/2006 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß Art.8 Abs.2, 4 oder 5 oder Art.9 der Verordnung (EG) Nr.561/2006 nicht gewähren;
+- 4. die Pflichten gemäß Art.6 Abs.5 oder Art.12 Satz 2 der Verordnung (EG) Nr.561/2006 verletzen;
+- 5. die Pflichten gemäß Art.10 Abs.2 der Verordnung (EG) Nr.561/2006 verletzen, soweit sie sich auf das Kapitel II dieser Verordnung beziehen;
+- 6. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art.16 Abs.2 und 3 der Verordnung (EG) Nr.561/2006 verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 815 Euro, im Wiederholungsfall von 145Euro bis 1 815Euro zu bestrafen.
+(5) Abweichend von Abs.2 bis 4 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218Euro bis 3 600Euro zu bestrafen, wenn
+- 1. die Höchstgrenze der täglichen oder wöchentlichen Arbeitszeit (Abs.2 Z1 oder Abs.3 Z1) um mehr als 20% überschritten wurde, oder
+- 2. die tägliche Ruhezeit (Abs.2 Z3, Abs.3 Z5 oder Abs.4 Z3) weniger als acht Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
 (6) Arbeitgeber, die
-- 1. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck gemäß Anhang I B oder die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 ausgenommen die Abs. 4 und 6 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen;
-- 2. die Pflichten gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 verletzen, soweit sie sich auf die Verordnung (EWG) Nr. 3821/85 beziehen;
-- 3. die Pflichten betreffend das digitale Kontrollgerät gemäß § 17a verletzen;
-- 4. die Aufzeichnungs- und Aufbewahrungspflichten gemäß § 17b verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
-(7) Arbeitgeber, die
-- 1. Arbeitnehmer über die durch einen Bescheid gemäß § 18e festgelegten Arbeitszeiten hinaus beschäftigen, oder
-- 2. diesen Arbeitnehmern die durch einen Bescheid gemäß § 18e festgelegten täglichen Ruhezeiten nicht gewähren,
-sind, sofern die Tat nicht bereits gemäß § 169 des Luftfahrtgesetzes 1957 geahndet wurde, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
-(8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
-(9) Im Falle des § 13a Abs. 2 genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
-(10) Für Verstöße gegen die in Abs. 3 bis 6 angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
-(11) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 7 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
-(12) Abs. 1 bis 7 sind nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
+- 1. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck gemäß Anhang I B oder die Fahrerkarte gemäß Art.3 Abs.1, Art.13, Art.14, Art.15 ausgenommen Abs.6 oder Art.16 der Verordnung (EWG) Nr.3821/85 verletzen;
+- 2. die Pflichten gemäß Art.10 Abs.2 der Verordnung (EG) Nr.561/2006 verletzen, soweit sie sich auf die Verordnung (EWG) Nr.3821/85 beziehen;
+- 3. die Pflichten betreffend das digitale Kontrollgerät gemäß §17a verletzen;
+- 4. die Aufzeichnungs- und Aufbewahrungspflichten gemäß §17b verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218Euro bis 2 180 Euro, im Wiederholungsfall von 360Euro bis 3 600Euro zu bestrafen.
+(7) Arbeitgeber, die den Bestimmungen
+- 1. des §18e Abs.2,
+- 2. des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften, oder
+- 3. der Anhänge 1 und 2 der AOCV2008 einschließlich österreichischer Durchführungsvorschriften
+zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218Euro bis 2 180 Euro, im Wiederholungsfall von 360Euro bis 3 600 Euro, zu bestrafen.
+(8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß §18b Abs.2, §18c Abs.2 sowie §26 Abs.1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
+(9) Im Falle des §13a Abs.2 genügt abweichend von §44a Z2 des Verwaltungsstrafgesetzes1991 (VStG), BGBl. Nr.52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr.561/2006.
+(10) Für Verstöße gegen die in Abs.3 bis 6 angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von §31 Abs.2 VStG ein Jahr.
+(11) Wurden Verwaltungsübertretungen nach den Abs.1 bis 7 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
+(12) Abs.1 bis 7 sind nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art.20 Abs.1 erster Satz B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12113176","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
@@ -975,7 +977,7 @@ S. 415/1944.
 (6) Als kollektivvertragliche Regelungen im Sinne des §18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des §18j entsprechen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40090345","since":"2007-08-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 33","id":"NOR40101185","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -999,7 +1001,8 @@ S. 415/1944.
 (1r) Die §§ 13, 15d, 17 Abs. 2, 5 und 6, 17a, 17b sowie 28 Abs. 1b und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 treten mit 5. Mai 2005 in Kraft.
 (1s) Die §§ 6 Abs. 1, 9 Abs. 2, 3 und 5 Z 3, 13 Abs. 1, 13a Abs. 1, 13b, 13c, 14, 17a Abs. 1 und 3, 17c, 18 Abs. 1, 18e, 20, 23, 28 Abs. 5, 32 Z 1 und 6, 32b und 32c Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 1. Juli 2006 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 4 außer Kraft.
 (1t) Die §§ 13 Abs. 2 und 3, 13a Abs. 2 und 3, 14a, 15 bis 15f, 16 Abs. 1, 17 Abs. 6, 24 Z 3, 28 Abs. 1a bis 4 sowie § 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 5 außer Kraft.
-(1u) § 1a, § 4, § 4a Abs. 2 und 4, § 4b Abs. 4, § 5 (Anm.: richtig: § 5a) Abs. 4, § 6 Abs. 1a, § 7 Abs. 4, 4a, 6 und 6a, § 9 Abs. 2, § 15f Z 3, § 18 Abs. 5, § 19d Abs. 1, 2, 3a bis 3f und 8, § 19f, § 26 Abs. 8 sowie § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft. § 26 Abs. 8 ist nur auf Verfallsfristen anzuwenden, die ab diesem Zeitpunkt zu laufen beginnen würden.
+(1u) § 1a, § 4, § 4a Abs. 2 und 4, § 4b Abs. 4, § 5a Abs. 4, § 6 Abs. 1a, § 7 Abs. 4, 4a, 6 und 6a, § 9 Abs. 2, § 15f Z 3, § 18 Abs. 5, § 19d Abs. 1, 2, 3a bis 3f und 8, § 19f, § 26 Abs. 8 sowie § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft. § 26 Abs. 8 ist nur auf Verfallsfristen anzuwenden, die ab diesem Zeitpunkt zu laufen beginnen würden.
+(1v) § 18 Abs. 1 Z 1, § 18a samt Überschrift, § 18e, Unterabschnitt 5a, § 20, § 23, § 24, § 32 sowie § 32c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2008 treten am 16. Juli 2008 in Kraft. § 28 Abs. 1 Z 3, Abs. 2 und Abs. 7 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:

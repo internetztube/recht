@@ -415,16 +415,17 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40090347","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40101188","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Strafbestimmungen
-§ 27. (1) Arbeitgeber, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 2 180 Euro, im Wiederholungsfall von 145 Euro bis 2 180 Euro zu bestrafen.
-(2) Ebenso sind Arbeitgeber zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 und 7 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 nicht gewähren.
-(2a) Abweichend von Abs. 1 bis 2 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218 Euro bis 3 600 Euro zu bestrafen, wenn die wöchentliche Ruhezeit weniger als 24 Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
+**Strafbestimmungen**
+§27. (1) Arbeitgeber, die den §§3, 4, 5 Abs.1 und 2, §§6, 6a, 7, 8 und 9 Abs.1 bis 3 und 5 oder den §§10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 2 180 Euro, im Wiederholungsfall von 145Euro bis 2 180Euro zu bestrafen.
+(2) Ebenso sind Arbeitgeber zu bestrafen, die die wöchentliche Ruhezeit gemäß Art.8 Abs.6 und 7 oder Art.12 Satz 2 der Verordnung (EG) Nr.561/2006 nicht gewähren.
+(2a) Ebenso sind Arbeitgeber zu bestrafen, die in Bezug auf wöchentliche Ruhezeiten den Bestimmungen des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften zuwiderhandeln.
+(2b) Abweichend von Abs.1 bis 2 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218Euro bis 3 600Euro zu bestrafen, wenn die wöchentliche Ruhezeit weniger als 24 Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
 (3) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
-(4) Im Falle des § 22a Abs. 1 zweiter Satz genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
-(5) Für Verstöße gegen die in Abs. 2 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
-(6) Wurden Verwaltungsübertretungen nach den Abs. 1 und 2 nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
+(4) Im Falle des §22a Abs.1 zweiter Satz genügt abweichend von §44a Z2 des Verwaltungsstrafgesetzes1991 (VStG), BGBl. Nr.52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr.561/2006.
+(5) Für Verstöße gegen die in Abs.2 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von §31 Abs.2 VStG ein Jahr.
+(6) Wurden Verwaltungsübertretungen nach den Abs.1 und 2 nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12100016","since":"1984-07-01"} -->
@@ -504,24 +505,25 @@ Strafbestimmungen
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18.Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr.L195 vom 27.07.2005,S. 15).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40090348","since":"2007-08-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 33","id":"NOR40101190","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
 
-Inkrafttreten
-§ 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
-(1a) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
-(1b) Abschnitt 5a (§§ 22a bis 22c) sowie die §§ 27 Abs. 1, 1a, 3 und 4 und 32a, in der Fassung des Bundesgesetzes, BGBl. Nr. 446/1994, treten mit 1. Juli 1994 in Kraft.
-(1c) § 13a in der Fassung des Bundesgesetzes BGBl. Nr. 804/1995 tritt mit 1. Dezember 1995 in Kraft. Mit diesem Tag tritt auch § 7a außer Kraft.
-(1d) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 410/1996 tritt mit 1. Juli 1996 in Kraft.
-(1e) § 3 Abs. 4, § 6a, § 10a, § 12a, § 22a Abs. 1a, § 27 Abs. 1 und § 32a in der Fassung des Bundesgesetzes, BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft.
-(1f) § 21 Abs. 1, 3 und 4 und § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
-(1g) § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
-(1h) Die §§ 13, 13a, 18 Abs. 1, 19 Abs. 1 lit. f, 22 Abs. 1, 22d, 23, 24, 27 Abs. 1 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2003 treten gleichzeitig mit dem Öffnungszeitengesetz 2003 in Kraft.
-(1i) § 1 Abs. 2 Z 2, 3 und 6 lit. e, § 19 Abs. 1, § 25a sowie § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2004 treten mit 1. Mai 2004 in Kraft.
-(1j) Die §§ 7 Abs. 3, 19 Abs. 4 und 5 sowie 32b Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2004 treten mit 1. Jänner 2005 in Kraft. Gleichzeitig tritt § 1 Abs. 2 Z 3 außer Kraft.
-(1k) § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2004 tritt mit 5. Mai 2005 in Kraft.
-(1l) Die §§ 22a, 22c bis 22f, 27, 32b Z 1 und 6 sowie 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft.
-(1m) § 3 Abs. 2a und § 27 Abs. 1, 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
+**Inkrafttreten**
+§33. (1) Dieses Bundesgesetz tritt mit 1.Juli 1984 in Kraft.
+(1a) §17 Abs.1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr.158/1991 tritt mit 31.März 1991 in Kraft.
+(1b) Abschnitt 5a (§§22a bis 22c) sowie die §§27 Abs.1, 1a, 3 und 4 und 32a, in der Fassung des Bundesgesetzes, BGBl. Nr.446/1994, treten mit 1.Juli 1994 in Kraft.
+(1c) §13a in der Fassung des Bundesgesetzes BGBl. Nr.804/1995 tritt mit 1.Dezember 1995 in Kraft. Mit diesem Tag tritt auch §7a außer Kraft.
+(1d) §1 Abs.2 Z7 in der Fassung des Bundesgesetzes BGBl. Nr.410/1996 tritt mit 1.Juli 1996 in Kraft.
+(1e) §3 Abs.4, §6a, §10a, §12a, §22a Abs.1a, §27 Abs.1 und §32a in der Fassung des Bundesgesetzes, BGBl.I Nr.46/1997, treten mit 1.Mai 1997 in Kraft.
+(1f) §21 Abs.1, 3 und 4 und §27 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/1999 treten mit 1.Jänner 2000 in Kraft.
+(1g) §27 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.98/2001 tritt mit 1.Jänner 2002 in Kraft.
+(1h) Die §§13, 13a, 18 Abs.1, 19 Abs.1 lit.f, 22 Abs.1, 22d, 23, 24, 27 Abs.1 und 32 in der Fassung des Bundesgesetzes BGBl.I Nr.48/2003 treten gleichzeitig mit dem Öffnungszeitengesetz2003 in Kraft.
+(1i) §1 Abs.2 Z2, 3 und 6 lit.e, §19 Abs.1, §25a sowie §32b in der Fassung des Bundesgesetzes BGBl.I Nr.30/2004 treten mit 1.Mai 2004 in Kraft.
+(1j) Die §§7 Abs.3, 19 Abs.4 und 5 sowie 32b Z5 in der Fassung des Bundesgesetzes BGBl.I Nr.159/2004 treten mit 1.Jänner 2005 in Kraft. Gleichzeitig tritt §1 Abs.2 Z3 außer Kraft.
+(1k) §22c in der Fassung des Bundesgesetzes BGBl.I Nr.175/2004 tritt mit 5.Mai 2005 in Kraft.
+(1l) Die §§22a, 22c bis 22f, 27, 32b Z1 und 6 sowie 34 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.138/2006 treten mit 11.April 2007 in Kraft.
+(1m) §3 Abs.2a und §27 Abs.1, 2 und 2a in der Fassung des Bundesgesetzes BGBl.I Nr.61/2007 treten mit 1.Jänner 2008 in Kraft.
+(1n) §19 Abs.3a und 4, §19a sowie §32b in der Fassung des Bundesgesetzes BGBl.I Nr.124/2008 treten am 16.Juli 2008 in Kraft. §27 Abs.2a und 2b tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs.1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40081028","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
