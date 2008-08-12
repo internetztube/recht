@@ -1215,6 +1215,11 @@ ______________________________________
 
 § 116e. § 10 Abs. 5, § 62 Abs. 1 und 3 sowie § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 treten mit 1. April 2006 in Kraft.
 
+## § 116f
+<!-- {"label":"§ 116f","id":"NOR40101007","since":"2008-08-12"} -->
+
+§ 116f. § 1 Abs. 6 Z 3, § 2 Abs. 2 Z 2, § 10 Abs. 2 und 6, § 20 Abs. 2, § 39 Abs. 3, § 46 Abs. 5 Z 4, 6, und 7, § 49 Abs. 5, § 52 Abs. 8 und § 54 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 122/2008, treten mit 1. Juni 2009 in Kraft. § 5 Abs. 5, § 21 Abs. 1 Z 5, § 46 Abs. 5 zweiter Unterabsatz, treten mit Ablauf des 31. Mai 2009 außer Kraft.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
 
