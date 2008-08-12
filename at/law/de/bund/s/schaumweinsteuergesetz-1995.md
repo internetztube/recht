@@ -564,6 +564,11 @@ ________________
 (2) § 6 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 sind nach dem 31. März 2005 auf Schaumwein nicht mehr anzuwenden.
 (3) § 3 Abs. 1 Z 1 und Z 2, § 6, § 7 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 sind weiter auf Schaumwein anzuwenden, für den die Steuerschuld vor dem 1. April 2005 entstanden ist.
 
+## § 48e
+<!-- {"label":"§ 48e","id":"NOR40101021","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
+
+§ 48e. § 7 Abs. 2, 5 und 7, § 13 Abs. 3, § 20 Abs. 5 Z 4, 6 und 7, § 23 Abs. 5, § 26 Abs. 8 und § 28 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 122/2008, treten mit 1. Juni 2009 in Kraft. § 7 Abs. 2 letzter Satz und § 20 Abs. 5 zweiter Unterabsatz treten mit Ablauf des 31. Mai 2009 außer Kraft.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
 
