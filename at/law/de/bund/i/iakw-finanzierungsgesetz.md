@@ -21,7 +21,7 @@ language_status: "official"
 (3) Der Bund kann weiters die Planung, Errichtung und Finanzierung eines als Bundesgebäude zu errichtenden und in den Bereich des Internationalen Zentrums Wien zu integrierenden Konferenzgebäudes mit Errichtungskosten von höchstens 50 Millionen Euro (exklusive Umsatzsteuer) der Aktiengesellschaft gemäß Absatz 1 gegen Kostenersatz, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können, übertragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40051520","since":"2004-05-01","amended_by":"BGBl. I Nr. 40/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40101035","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 § 2. (1) Der Bund hat der Aktiengesellschaft gemäß § 1 die Kosten der in § 1 bezeichneten Aufgaben in Jahresraten zu ersetzen, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können.
 (2) Der vom Bund höchstens zu leistende gesamte Kostenersatz gemäß § 2 Abs. 1 und § 7 beträgt in den Jahren
@@ -32,7 +32,7 @@ language_status: "official"
 (3) Falls die in § 6 bezeichnete Aktiengesellschaft sich zur Erfüllung ihrer Aufgaben der Aktiengesellschaft gemäß § 1 im Sinne des § 6 Abs. 2 bedient, ist der Bund berechtigt, den Kostenersatz gemäß Abs. 2 insoweit auch direkt an diese Aktiengesellschaft zu leisten.
 (4) Die Zuweisung des Kostenersatzes gemäß Abs. 2 an die Aktiengesellschaft gemäß § 1 und die Aktiengesellschaft gemäß § 6 erfolgt nach Maßgabe der dem Bundesminister für Finanzen zur Genehmigung vorzulegenden jährlichen Finanz- und Wirtschaftspläne.
 (5) Die Forderung der Aktiengesellschaft gemäß § 1 Abs. 1 gegen den Bund auf Kostenersatz gemäß Abs. 1 ist höchstens mit jenem Betrag in die Jahresabschlüsse der Aktiengesellschaft einzusetzen, der sich nach Abzug eigener Einnahmen von den Kosten der in § 1 Abs. 1 und 2 bezeichneten Aufgaben ergibt.
-(6) Die Stadt Wien hat dem Bund zu den Kosten der Planung, Errichtung einschließlich Erweiterung, Erhaltung, Instandsetzung einschließlich Asbestsanierung und Finanzierung des Internationalen Amtsitzzentrums (§ 1) einen Kostenbeitrag in Höhe von 35 von Hundert zu leisten. Der Kostenbeitrag ist in Teilbeträgen entsprechend den jeweiligen Zahlungsverpflichtungen (Terminen) des Bundes zu leisten.
+(6) Die Stadt Wien hat dem Bund zu den Kosten der Planung, Errichtung einschließlich Erweiterung um die Konferenzhalle (Gebäude M) mit Gesamtkosten von maximal 50 Millionen Euro und der Asbestsanierung des Internationalen Amtssitzzentrums (§ 1) einen Kostenbeitrag in Höhe von 35 vH der jeweiligen Gesamtkosten zu leisten. Der Kostenbeitrag ist in jährlichen Teilbeträgen entsprechend den im jeweils vorangegangenen Jahr angefallenen Aufwendungen der IAKW AG an den Bund zu leisten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12007535","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
