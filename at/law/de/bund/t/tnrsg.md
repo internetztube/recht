@@ -31,7 +31,7 @@ language_status: "official"
 - 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076155","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40100917","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Verbot des Inverkehrbringens**
 § 2. (1) Das Inverkehrbringen von Tabakerzeugnissen,
@@ -40,15 +40,15 @@ language_status: "official"
 ist verboten.
 (2) Das In-Verkehr-Bringen von Einzelzigaretten, unverpackten Zigaretten oder Zigarettenpackungen unter einer Mindestgröße von 20 Stück ist verboten.
 (3) Verbote des In-Verkehr-Bringens von Tabakerzeugnissen auf Grund anderer Rechtsvorschriften bleiben unberührt.
-(4) Die Bundesministerin für Gesundheit und Frauen wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, im Interesse der Tabakprävention zur Sicherstellung eines Mindestpreisniveaus den Mindestkleinverkaufspreis für Tabakerzeugnisse durch Verordnung festzusetzen. Das Inverkehrbringen von Tabakerzeugnissen unter dem Mindestkleinverkaufspreis ist verboten.
+(4) Die Bundesministerin für Gesundheit, Familie und Jugend wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, im Interesse der Tabakprävention zur Sicherstellung eines Mindestpreisniveaus den Mindestkleinverkaufspreis für Tabakerzeugnisse durch Verordnung festzusetzen. Das Inverkehrbringen von Tabakerzeugnissen unter dem Mindestkleinverkaufspreis ist verboten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12138744","since":"1995-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40100918","since":"2008-08-12"} -->
 
 **Qualitätssicherung**
-§ 3. (1) Wenn es zum Schutz der Verbraucher vor vermeidbaren Gesundheitsschädigungen erforderlich ist, hat der Bundesminister für Gesundheit und Konsumentenschutz unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung zu bestimmen,
+§ 3. (1) Wenn es zum Schutz der Verbraucher vor vermeidbaren Gesundheitsschädigungen erforderlich ist, hat die Bundesministerin für Gesundheit, Familie und Jugend unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung zu bestimmen,
 - 1. welche Zusätze und Hilfsstoffe für die Herstellung von Tabakerzeugnissen, für welchen Verwendungszweck, in welcher Höchstmenge unter Zugrundelegung welcher Reinheitsanforderungen ausschließlich zugelassen sind,
-- 2. welche Geruchs- und Geschmacksstoffe bei der Herstellung von Tabakerzeugnissen nicht oder nur bis zu welchen Höchstmengen verwendet werden dürfen und
+- 2. welche Geruchs- und Geschmacksstoffe bei der Herstellung von Tabakerzeugnissen nicht oder nur bis zu welchen Höchstmengen verwendet werden dürfen, und
 - 3. welche Höchstmengen an Rückständen von Pflanzenschutz- und Vorratsschutzmitteln in Tabakerzeugnissen enthalten sein dürfen.
 (2) Bei der Bestimmung von Höchstmengen gemäß Abs. 1 Z 3 ist auch auf die internationale Vergleichbarkeit der Meßergebnisse im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union Bedacht zu nehmen.
 
@@ -65,45 +65,44 @@ pro Zigarette nicht überschreiten.
 (3) Die in Abs. 2 genannten Höchstmengen an Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalt im Rauch von Zigaretten gelten ab 1. Jänner 2007 auch für im Inland hergestellte Zigaretten, die für den Export aus der Europäischen Union bestimmt sind.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40044333","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 4a","id":"NOR40100919","since":"2008-08-12"} -->
 
-**Angabe des Kondesat-(Anm.:richtig: Kondensat-)(Teer-), Nikotin-**
-**und Kohlenmonoxidgehalts**
+**Angabe des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts**
 § 4a. Zigarettenpackungen müssen die Angabe des durchschnittlichen Gehalts an Kondensat-(Teer-), Nikotin- und Kohlenmonoxid im Rauch einer Zigarette der betreffenden Sorte aufweisen.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40044334","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 4b","id":"NOR40100920","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidegehalts**
-§ 4b. Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung geeignete Verfahren zur Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts bezüglich der in § 4 festgesetzten Höchstmengen und der gemäß § 4a anzugebenden Mengen vorzuschreiben.
+§ 4b. Die Bundesministerin für Gesundheit, Familie und Jugend hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung geeignete Verfahren zur Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts bezüglich der in § 4 festgesetzten Höchstmengen und der gemäß § 4a anzugebenden Mengen vorzuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40094365","since":"2008-07-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40100921","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Warnhinweise**
 § 5. (1) Packungen von Tabakerzeugnissen, die zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung mit dem allgemeinen Warnhinweis
-- 1. “Rauchen kann tödlich sein.” oder
-- 2. “Rauchen fügt Ihnen und den Menschen in Ihrer Umgebung erheblichen Schaden zu.” versehen werden.
+- 1. „Rauchen kann tödlich sein.“ oder
+- 2. „Rauchen fügt Ihnen und den Menschen in Ihrer Umgebung erheblichen Schaden zu.“ versehen werden.
 (2) Packungen von Tabakerzeugnissen, die zum Rauchen bestimmt sind, müssen ferner auf der anderen am ehesten ins Auge fallenden Breitseite der Packung mit dem ergänzenden Warnhinweis
-- 1. “Raucher sterben früher.”
-- 2. “Rauchen führt zur Verstopfung der Arterien und verursacht Herzinfarkte und Schlaganfälle.”
-- 3. “Rauchen verursacht tödlichen Lungenkrebs.”
-- 4. “Rauchen in der Schwangerschaft schadet Ihrem Kind.”
-- 5. “Schützen Sie Kinder - Lassen Sie sie nicht Ihren Tabakrauch einatmen!”
-- 6. “Ihr Arzt oder Apotheker kann Ihnen dabei helfen, das Rauchen aufzugeben.”
-- 7. “Rauchen macht sehr schnell abhängig: Fangen Sie gar nicht erst an!”
-- 8. “Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und Lungenerkrankungen.”
-- 9. “Rauchen kann zu einem langsamen und schmerzhaften Tod führen.”
+- 1. „Raucher sterben früher.“
+- 2. „Rauchen führt zur Verstopfung der Arterien und verursacht Herzinfarkte und Schlaganfälle.“
+- 3. „Rauchen verursacht tödlichen Lungenkrebs.“
+- 4. „Rauchen in der Schwangerschaft schadet Ihrem Kind.“
+- 5. „Schützen Sie Kinder Lassen Sie sie nicht Ihren Tabakrauch einatmen!“
+- 6. „Ihr Arzt oder Apotheker kann Ihnen dabei helfen, das Rauchen aufzugeben.“
+- 7. „Rauchen macht sehr schnell abhängig: Fangen Sie gar nicht erst an!“
+- 8. „Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und Lungenerkrankungen.“
+- 9. „Rauchen kann zu einem langsamen und schmerzhaften Tod führen.“
 - 10. Hier finden Sie Hilfe, wenn Sie das Rauchen aufgeben möchten:
-Kontaktieren Sie das Rauchertelefon (0810 810 013 zum Ortstarif oder www.rauchertelefon.at). Befragen Sie Ihren Arzt oder Apotheker.
-- 11. “Rauchen kann zu Durchblutungsstörungen führen und verursacht Impotenz.”
-- 12. “Rauchen lässt Ihre Haut altern.”
-- 13. “Rauchen kann Spermatozoen schädigen und schränkt die Fruchbarkeit ein.” oder
-- 14. “Rauch enthält Benzol, Nitrosamine, Formaldehyd und Blausäure.”
+Kontaktieren Sie das Rauchertelefon (0810 810 013 oder www.rauchertelefon.at). Befragen Sie Ihren Arzt oder Apotheker.
+- 11. „Rauchen kann zu Durchblutungsstörungen führen und verursacht Impotenz.“
+- 12. „Rauchen lässt Ihre Haut altern.“
+- 13. „Rauchen kann Spermatozoen schädigen und schränkt die Fruchbarkeit ein.“ oder
+- 14. „Rauch enthält Benzol, Nitrosamine, Formaldehyd und Blausäure.“
 versehen werden.
 (3) Die unter Abs. 1 und 2 angeführten Warnhinweise sind jeweils alternierend so zu verwenden, dass sie regelmäßig auf den Packungen erscheinen.
 (4) Die in Abs. 1 bis 3 sowie Abs. 5 festgesetzten Bestimmungen sind auch auf jede im Einzelhandelsverkauf verwendete Außenverpackung mit Ausnahme von durchsichtigen zusätzlichen Verpackungen anzuwenden.
-(5) Packungen von Tabakerzeugnissen, die nicht zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung folgenden Warnhinweis tragen: “Dieses Tabakerzeugnis kann Ihre Gesundheit schädigen und macht abhängig.”
+(5) Packungen von Tabakerzeugnissen, die nicht zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung folgenden Warnhinweis tragen: „Dieses Tabakerzeugnis kann Ihre Gesundheit schädigen und macht abhängig.“
 (6) Tabakerzeugnisse aus anderen Vertragsparteien des Europäischen Wirtschaftsraumes dürfen an Stelle der in den Abs. 1 bis 5 festgesetzten Warnhinweise einen nach den Rechtsvorschriften des Herstellerlandes zulässigen spezifischen Warnhinweis in deutscher Sprache tragen.
 
 ## § 6
@@ -125,11 +124,11 @@ versehen werden.
 - 8. sind an einem nicht aufklappbaren Teil der Packung so anzubringen, dass sie beim Öffnen der Verpackung nicht verdeckt, undeutlich gemacht oder getrennt werden können.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40044337","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40100922","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Sonstige Produktinformationen**
 § 7. (1) Zur Sicherstellung der Identifizierung und Rückverfolgung sind alle Tabakerzeugnisse in angemessener Form zu kennzeichnen, und zwar unter Angabe der Chargennummer oder einer entsprechenden Kennzeichnung auf der Verpackungseinheit, die die Feststellung des Ortes und des Zeitpunkts der Herstellung ermöglicht.
-(2) Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister kann bei Bedarf auf Grund dieses Gesetzes weitere Kennzeichnungen von Tabakerzeugnissen durch Verordnung festsetzen.
+(2) Die Bundesministerin für Gesundheit, Familie und Jugend kann bei Bedarf auf Grund dieses Gesetzes weitere Kennzeichnungen von Tabakerzeugnissen durch Verordnung festsetzen.
 (3) Auf Packungen dürfen keine Begriffe, Namen, Marken und figurative oder sonstige Zeichen verwendet werden, die den Eindruck erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei.
 
 ## § 7a
@@ -144,38 +143,49 @@ versehen werden.
 - 5. eine anteilige Zusammenstellung dieser Waren bis zu höchstens 250 Gramm.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40044338","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 8","id":"NOR40100923","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
-**Erhebung von verwendeten Inhaltsstoffen und Kondensat-(Teer-),**
-**Nikotin- und Kohlenmonoxidgehalt**
-§ 8. (1) Wer als Hersteller oder Importeur Tabakerzeugnisse in Verkehr bringt, hat längstens bis zum 31. Dezember jeden Jahres dem für Gesundheitsangelegenheiten zuständigen Bundesministerium eine nach Markennamen und Art gegliederte Liste aller Inhaltsstoffe, die bei der Herstellung dieser Tabakerzeugnisse verwendet werden, und ihrer Mengen zu übermitteln.
-(2) Werden Tabakerzeugnisse im Inland unter Lizenz oder über Auftrag ohne Verantwortung des Herstellers für die Spezifikation bezüglich der verwendeten Inhaltsstoffe hergestellt, kann die Übermittlung der Liste nach Abs. 1 durch die Lizenz- oder Auftraggeberin oder den Lizenz- oder Auftraggeber erfolgen. Die Herstellerin oder der Hersteller ist in diesem Falle nur dann von ihrer oder seiner Pflicht nach Abs. 1 entbunden, wenn sie oder er der für Gesundheitsangelegenheiten zuständigen Bundesministerin eine schriftliche Einverständniserklärung der Lizenz- oder Auftraggeberin oder des Lizenz- oder Auftraggebers zur Übernahme dieser Verpflichtung vorlegt.
-(3) Abs. 2 gilt sinngemäß für Importeurinnen oder Importeure, die nicht in den Herstellungsprozess eingebunden waren oder in den Herstellungsprozess im Ausland unter Lizenz oder Auftrag ohne Verantwortung des Herstellers für die Spezifikation bezüglich der verwendeten Inhaltsstoffe eingebunden waren.
-(4) Der Liste gemäß Abs. 1 ist eine Erklärung beizufügen, in der die Gründe für die Hinzufügung der Inhaltsstoffe zu den Tabakerzeugnissen erläutert werden. In dieser Erklärung sind Funktion und Kategorie dieser Inhaltsstoffe anzugeben sowie toxikologische Daten beizufügen, die dem Hersteller oder Importeur über diese Inhaltsstoffe - je nachdem in verbrannter oder unverbrannter Form - vorliegen, insbesondere hinsichtlich ihrer gesundheitlichen Auswirkungen und unter dem Gesichtspunkt jedweder süchtigmachender Wirkung. Die in dieser Erklärung enthaltenen Inhaltsstoffe sind in absteigender Reihenfolge bezüglich des Gewichts jedes Inhaltsstoffes des Erzeugnisses aufzulisten.
-(5) Die für Gesundheitsangelegenheiten zuständige Bundesministerin oder der für Gesundheitsangelegenheiten zuständige Bundesminister hat unter Bedachtnahme auf das Geschäftsgeheimnis der Hersteller oder Importeure durch Verordnung festzusetzen, in welchem Umfang und welcher Form die Daten nach Abs. 1, Abs. 2, Abs. 3 und Abs. 4 zu übermitteln sind sowie veröffentlicht werden.
-(6) Der Liste gemäß Abs. 1 ist ein Verzeichnis des auf den Packungen angegebenen Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts jener Zigaretten beizufügen, die im vergangenen Jahr durch den betreffenden Hersteller oder Importeur in Verkehr gebracht worden sind.
+**Erhebung von verwendeten Inhaltsstoffen und Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalt**
+§ 8. (1) Wer als Hersteller oder Importeur Tabakerzeugnisse im Bundesgebiet in Verkehr bringt, hat längstens bis zum 15. März jeden Jahres dem Bundesministerium für Gesundheit, Familie und Jugend eine nach Markennamen und Art gegliederte Liste aller Inhaltsstoffe, die bei der Herstellung dieser Tabakerzeugnisse verwendet werden, und ihrer Mengen zu übermitteln.
+(2) Werden Tabakerzeugnisse im Bundesgebiet unter Lizenz oder über Auftrag ohne Verantwortung des Herstellers für die Spezifikation bezüglich der verwendeten Inhaltsstoffe hergestellt, kann die Übermittlung der Liste nach Abs. 1 durch den Lizenz- oder Auftraggeber erfolgen. Der Hersteller ist in diesem Falle nur dann von seiner Pflicht nach Abs. 1 entbunden, wenn er der Bundesministerin für Gesundheit, Familie und Jugend eine schriftliche Einverständniserklärung des Lizenz- oder Auftraggebers zur Übernahme dieser Verpflichtung vorlegt.
+(3) Abs. 2 gilt auch für Importeure, die nicht in den Herstellungsprozess eingebunden waren, oder die in den Herstellungsprozess im Ausland unter Lizenz oder über Auftrag ohne Verantwortung des Herstellers für die Spezifikation der verwendeten Inhaltsstoffe eingebunden waren.
+(4) Der Liste gemäß Abs. 1 ist eine Erklärung beizufügen, in der die Gründe für die Verwendung jedes Inhaltsstoffes erläutert werden. In dieser Erklärung sind Funktion und Kategorie des Inhaltsstoffes anzugeben. Ferner sind toxikologische und sonstige Daten beizufügen, die dem Hersteller oder Importeur über diesen Inhaltsstoff je nachdem in verbrannter oder unverbrannter Form vorliegen, insbesondere hinsichtlich seiner gesundheitlichen Auswirkungen und unter dem Gesichtspunkt jedweder süchtig machenden Wirkung. Die Inhaltsstoffe sind nach ihrem Gewicht in absteigender Reihenfolge aufzulisten.
+(5) Der Liste gemäß Abs. 1 ist weiters ein Verzeichnis des auf den Packungen angegebenen Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts jener Zigaretten beizufügen, die im vergangenen Jahr durch den betreffenden Hersteller oder Importeur in Verkehr gebracht worden sind.
+(6) Die Bundesministerin für Gesundheit, Familie und Jugend hat unter Bedachtnahme auf allfällige Geschäftsgeheimnisse der Hersteller oder Importeure durch Verordnung festzusetzen, in welchem Umfang und welcher Form die Daten gemäß Abs. 1 bis 5 zu übermitteln sind und veröffentlicht werden.
+(7) Das Bundesministerium für Gesundheit, Familie und Jugend ist ermächtigt, die nach Abs. 1 bis 5 übermittelten Daten
+- 1. an die Europäische Kommission weiterzuleiten,
+- 2. unter Wahrung der darin enthaltenen Geschäftsgeheimnisse
+  - a) für Zwecke der statistischen Auswertung und Analyse zu verwenden,
+  - b) zu veröffentlichen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12138750","since":"1995-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40100924","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Überwachung**
-§ 9. (1) Der Bundesminister für Gesundheit und Konsumentenschutz hat die Einhaltung der §§ 3 bis 7 und der auf ihrer Grundlage erlassenen Verordnungen zu überwachen.
-(2) Zur Durchführung des Ermittlungsverfahrens hat sich der Bundesminister für Gesundheit und Konsumentenschutz besonders geschulter Organe als Aufsichtsorgane zu bedienen. Diese Schulung hat insbesondere die einschlägigen Gebiete der Warenkunde und die einschlägigen Rechtsvorschriften zu umfassen.
+§ 9. (1) Die Bundesministerin für Gesundheit, Familie und Jugend hat die Einhaltung der §§ 3 bis 7 und der auf ihrer Grundlage erlassenen Verordnungen zu überwachen.
+(2) Zur Durchführung des Ermittlungsverfahrens hat sich die Bundesministerin für Gesundheit, Familie und Jugend besonders geschulter Organe als Aufsichtsorgane zu bedienen. Diese Schulung hat insbesondere die einschlägigen Gebiete der Warenkunde und die einschlägigen Rechtsvorschriften zu umfassen.
 (3) Die Aufsichtsorgane sind befugt, Betriebe von Herstellern oder Importeuren von Tabakerzeugnissen und sonstige Betriebe, durch die Tabakerzeugnisse in Verkehr gebracht werden, zu besichtigen, Produktions- und Vertriebszwecken dienende Aufzeichnungen einzusehen sowie Proben von Tabakerzeugnissen in einem zur Überprüfung erforderlichen Ausmaß zu entnehmen.
 (4) Diese Amtshandlungen sind außer bei Gefahr im Verzug während der Betriebszeiten durchzuführen. Die Aufsichtsorgane haben darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
 (5) Die Betriebsinhaber haben den Aufsichtsorganen Zutritt zum Betrieb zu gewähren und ihre Überprüfungstätigkeit zu gestatten.
-(6) Eine gemäß Abs. 3 entnommene Probe ist, soweit dies ihrer Natur nach möglich ist und hiedurch nicht ihre einwandfreie Beurteilung gefährdet wird, in drei gleiche Teile zu teilen, die amtlich zu verschließen sind. Ein Teil der Probe ist, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, der amtlichen Prüfung zuzuführen, ein Teil verbleibt als Rückstellmuster beim Bundesministerium für Gesundheit und Konsumentenschutz, der dritte Teil ist dem Betriebsinhaber zu Beweiszwecken als Gegenprobe zurückzulassen. Dem Betriebsinhaber ist eine Bestätigung über die Probeentnahme auszufolgen. Diese Bestätigung ist gebührenfrei.
+(6) Eine gemäß Abs. 3 entnommene Probe ist, soweit dies ihrer Natur nach möglich ist und hierdurch nicht ihre einwandfreie Beurteilung gefährdet wird, in drei gleiche Teile zu teilen, die amtlich zu verschließen sind. Ein Teil der Probe ist, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, der amtlichen Prüfung zuzuführen, ein Teil verbleibt als Rückstellmuster beim Bundesministerium für Gesundheit, Familie und Jugend, der dritte Teil ist dem Betriebsinhaber zu Beweiszwecken als Gegenprobe zurückzulassen. Dem Betriebsinhaber ist eine Bestätigung über die Probeentnahme auszufolgen. Diese Bestätigung ist gebührenfrei.
 (7) Auf Antrag des Betriebsinhabers hat der Bund für die entnommene Probe eine von der zuständigen Behörde zu bestimmende Entschädigung in der Höhe des Einstandspreises zu leisten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40044339","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40100925","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Amtliche Untersuchung**
-§ 10. (1) Gemäß § 9 entnommene Proben sind, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, darauf zu untersuchen, ob sie den §§ 3, 4, 4a und 4b dieses Bundesgesetzes und den auf ihrer Grundlage erlassenen Verordnungen entsprechen.
-(2) Der Bundesminister für Gesundheit und Konsumentenschutz hat mit der Untersuchung und Begutachtung von Tabakerzeugnissen gemäß Abs. 1 Prüf- und Überwachungsstellen, die gemäß Akkreditierungsgesetz, BGBl. Nr. 468/1992, hierfür akkreditiert sind, zu beauftragen.
+§ 10. (1) Gemäß § 9 entnommene Proben sind, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, darauf zu untersuchen, ob
+- 1. sie den §§ 3, 4 und 4a dieses Bundesgesetzes und den auf ihrer Grundlage erlassenen Verordnungen entsprechen,
+- 2. bei der Herstellung der gemäß § 4b erlassenen Verordnung entsprochen wurde, und
+- 3. die Packungen der Tabakerzeugnisse
+den Erfordernissen des § 5 entsprechen.
+(2) Die Bundesministerin für Gesundheit, Familie und Jugend hat mit der Untersuchung und Begutachtung von Tabakerzeugnissen gemäß Abs. 1
+- 1. inländische Prüf- und Überwachungsstellen, die gemäß Akkreditierungsgesetz, BGBl. Nr. 468/1992, in der geltenden Fassung, hierfür akkreditiert sind, oder
+- 2. vergleichbare inländische oder ausländische Einrichtungen, die jene Anforderungen erfüllen, die der ISO 17025:2005 entsprechen,
+zu beauftragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40059199","since":"2007-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40100926","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Werbung und Sponsoring**
 § 11. (1) Werbung und Sponsoring für Tabakerzeugnisse sind verboten.
@@ -190,22 +200,21 @@ versehen werden.
 - 4. Werbung durch Tabaktrafikanten gemäß § 39 Abs. 1 Tabakmonopolgesetz, BGBl. Nr. 830/1995;
 - 5. (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft)
 - 6. (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft)
-(5) Werbung gemäß Abs. 4 Z 4 bis 6 ist mit einem deutlich lesbaren Warnhinweis gemäß § 5 Abs. 1 oder 2 in schwarzer Schrift und auf weißem Hintergrund in Gesamtgröße von 10% des jeweiligen Werbemittels zu versehen, der die Gesundheitsschädlichkeit des Tabakkonsums zu beinhalten hat. Darüber hinaus gilt:
-- 1. Plakatwerbung für Tabakerzeugnisse im allgemeinen Plakatanschlag ist nur bis zur Größe von 16 Bogenanschlägen zulässig. Sie ist unzulässig im direkten Sichtbereich von Schulen und Jugendzentren;
-- 2. Werbung für filterlose Zigaretten ist verboten;
-- 3. Werbung für Tabakerzeugnisse unter Verwendung von Aussagen, Aufmachungen oder Darstellungen, durch die der Eindruck hervorgerufen wird, dass der Genuss von Tabakerzeugnissen gesundheitlich unbedenklich sei, ist verboten;
-- 4. Werbung für Tabakerzeugnisse unter Verwendung von Aussagen oder Darstellungen, die sich speziell an die Zielgruppe Jugendliche richten, ist verboten;
-- 5. Werbung für Tabakerzeugnisse durch Darstellung von rauchenden oder zum Rauchen auffordernden Personen, deren Alter unter dem 30. Lebensjahr liegt oder die vom Verbraucher für jünger als 30 Jahre gehalten werden können, sowie durch Darstellung von Leistungssportlern und durch Darstellung oder Nennung von Prominenten jeweils auch in gezeichneter oder karikierter Form sowie durch Wiedergabe von deren Äußerungen über das Rauchen, ist verboten; Prominente im Sinne dieser Bestimmung sind Personen, von denen infolge ihrer Stellung, ihrer Tätigkeit oder ihrer Erfolge anzunehmen ist, dass sie in der Öffentlichkeit besonderes Ansehen genießen;
-- 6. Werbung für Tabakerzeugnisse unter Verwendung gezeichneter Bildererzählungen (Comics) sowie einzelner Figuren daraus ist verboten;
-- 7. Werbung für Tabakerzeugnisse durch Verteilung von im Zusammenhang mit Tabakerzeugnissen stehenden Werbeartikeln an Kinder und Jugendliche oder mit Werbeartikeln, die üblicherweise für Kinder bestimmt sind, ist verboten;
-- 8. Werbung für Tabakerzeugnisse durch Himmelschreiber oder ähnliche die allgemeine öffentliche Aufmerksamkeit erregende Aktionen ist verboten.
+(5) Werbung gemäß Abs. 4 Z 4 ist mit deutlich lesbarem Warnhinweis gemäß § 5 Abs. 1 oder 2 in schwarzer Schrift und auf weißem Hintergrund in Gesamtgröße von 10 % des jeweiligen Werbemittels zu versehen, der die Gesundheitsschädlichkeit des Tabakkonsums zu beinhalten hat.
+- 1. Werbung für filterlose Zigaretten ist verboten;
+- 2. Werbung für Tabakerzeugnisse unter Verwendung von Aussagen, Aufmachungen oder Darstellungen, durch die der Eindruck hervorgerufen wird, dass der Genuss von Tabakerzeugnissen gesundheitlich unbedenklich sei, ist verboten;
+- 3. Werbung für Tabakerzeugnisse unter Verwendung von Aussagen oder Darstellungen, die sich speziell an die Zielgruppe Jugendliche richten, ist verboten;
+- 4. Werbung für Tabakerzeugnisse durch Darstellung von rauchenden oder zum Rauchen auffordernden Personen, deren Alter unter dem 30. Lebensjahr liegt oder die vom Verbraucher für jünger als 30 Jahre gehalten werden können, sowie durch Darstellung von Leistungssportlern und durch Darstellung oder Nennung von Prominenten jeweils auch in gezeichneter oder karikierter Form sowie durch Wiedergabe von deren Äußerungen über das Rauchen, ist verboten; Prominente im Sinne dieser Bestimmung sind Personen, von denen infolge ihrer Stellung, ihrer Tätigkeit oder ihrer Erfolge anzunehmen ist, dass sie in der Öffentlichkeit besonderes Ansehen genießen;
+- 5. Werbung für Tabakerzeugnisse unter Verwendung gezeichneter Bildererzählungen (Comics) sowie einzelner Figuren daraus ist verboten;
+- 6. Werbung für Tabakerzeugnisse durch Verteilung von im Zusammenhang mit Tabakerzeugnissen stehenden Werbeartikeln an Kinder und Jugendliche oder mit Werbeartikeln, die üblicherweise für Kinder bestimmt sind, ist verboten;
+- 7. Werbung für Tabakerzeugnisse durch Himmelschreiber oder ähnliche die allgemeine öffentliche Aufmerksamkeit erregende Aktionen ist verboten.
 (6) Jede verbilligte Abgabe, Gratisverteilung und Zusendung von Tabakerzeugnissen mit dem Ziel der direkten oder indirekten Verkaufsförderung ist verboten.
 (7) Ausgenommen vom Verbot des Abs. 6 ist die stückweise Gratisabgabe an erwachsene Raucher in Tabaktrafiken anlässlich der Neueinführung einer Marke innerhalb eines Zeitraumes von sechs Monaten nach erstmaligem In-Verkehr-Bringen dieser Marke.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12138753","since":"1995-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40100927","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
-**Nichtraucherschutz**
+**Nichtraucherschutz in Räumen für Unterrichts- und Fortbildungszwecke sowie für schulsportliche Betätigung**
 § 12. (1) Rauchverbot gilt in Räumen für
 - 1. Unterrichts- und Fortbildungszwecke,
 - 2. Verhandlungszwecke und
@@ -214,12 +223,12 @@ versehen werden.
 (3) Abs. 1 und 2 gelten nicht für ausschließlich privaten Zwecken dienende Räume.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40059200","since":"2005-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40100928","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
-**Nichtraucherschutz**
+**Nichtraucherschutz in Räumen öffentlicher Orte**
 § 13. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der Regelung des § 12 gilt Rauchverbot in Räumen öffentlicher Orte.
 (2) Als Ausnahme vom Verbot des Abs. 1 können in jenen von Abs. 1 umfassten Einrichtungen, die über eine ausreichende Anzahl von Räumlichkeiten verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, dass der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt und das Rauchverbot dadurch nicht umgangen wird.
-(3) Die Ausnahme des Abs. 2 gilt nicht für schulische oder anderen Einrichtungen, in denen Kinder oder Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden.
+(3) Die Ausnahme des Abs. 2 gilt nicht für schulische oder andere Einrichtungen, in denen Kinder oder Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden.
 (4) Abs. 1 gilt nicht für
 - 1. Betriebe des Gastgewerbes,
 - 2. Betriebe nach § 111 Abs. 2 Z 2, 3, 4 oder 5 GewO,
@@ -263,7 +272,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40094372","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40100935","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 § 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
 (2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
@@ -271,18 +280,27 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Die Bestimmungen des § 11 Abs. 4 Z 5 und 6 treten mit Ablauf des 31. Dezembers 2006 außer Kraft.
 (5) § 5 Abs. 2 Z 10 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 tritt mit 1. Juli 2008 in Kraft.
 (6) § 7a und § 14 Abs. 1 Z 1a dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft und mit Ablauf des 31. Dezember 2010 außer Kraft.
+(7) Die §§ 13 Abs. 1 und 4, 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 treten mit 1. Januar 2009 in Kraft. Die §§ 13a und 14a dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2008 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40094374","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40100936","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
 (3) Tabakerzeugnisse, die dem § 5 Abs. 2 Z 10 in Verbindung mit § 5 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 nicht entsprechen und vor Ablauf des 30. Juni 2008 vermarktet worden sind, dürfen bis zum Ablauf des 31. Dezember 2008 in Verkehr gebracht werden.
 (4) Tabakerzeugnisse, die im Zeitraum zwischen dem 1. Jänner 2008 und dem 31. Dezember 2010 den Gegenstand einer nach § 14 Abs. 1 Z 1a strafbaren Handlung bilden, sind einzuziehen.
+(5) Tabakerzeugnisse, die dem § 5 Abs. 2 Z 10 in Verbindung mit § 5 Abs. 3 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 nicht entsprechen, dürfen noch bis zum Ablauf des 31. Dezember 2008 vermarktet und bis zum Ablauf des 30. Juni 2009 in Verkehr gebracht werden.
+(6) Auf
+- 1. Betriebe des Gastgewerbes gemäß § 111 Abs. 1 Z 2 der GewO,
+- 2. Betriebe des Gastgewerbes mit einer Berechtigung zur Beherbergung von Gästen gemäß § 111 Abs. 1 Z 1 oder Abs. 2 Z 2 oder 4 der GewO sowie
+- 3. Betriebe gemäß § 2 Abs. 9 oder § 111 Abs. 2 Z 3 oder 5 der GewO
+sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 sowie die Bestimmungen einer gemäß § 13b Abs. 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 erlassenen Verordnung bei Vorliegen der Voraussetzungen gemäß Abs. 7 erst ab dem 1. Juli 2010 anzuwenden.
+(7) Voraussetzungen gemäß Abs. 6 sind:
+- 1. der Betrieb verfügt zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 für die Verabreichung von Speisen oder Getränken an Gäste nur über einen Raum,
+- 2. die Grundfläche des Raumes beträgt mindestens 50 m2,
+- 3. die vom Inhaber beabsichtigten baulichen Maßnahmen zur Schaffung eines gesonderten Raumes für den im § 13a Abs. 2 genannten Zweck sind, einschließlich der allfällig erforderlichen Klärung bau-, feuer- oder denkmalschutzrechtlicher Vorfragen (§ 13a Abs. 3 Z 2), unverzüglich nach Ablauf des Tages, an dem dieses Bundesgesetz in der Fassung BGBl. I Nr. 120/2008 kundgemacht worden ist, in die Wege geleitet worden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40044341","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40100937","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die für
-Gesundheitsangelegenheiten zuständige Bundesministerin oder der für
-Gesundheitsangelegenheiten zuständige Bundesminister, hinsichtlich der §§ 3 bis 7 sowie 11 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
+§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Gesundheit, Familie und Jugend, hinsichtlich der §§ 3 bis 7 sowie 11 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
