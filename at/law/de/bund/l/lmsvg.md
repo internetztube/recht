@@ -1077,7 +1077,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40095649","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 95","id":"NOR40100994","since":"2008-08-12","amended_by":"BGBl. I Nr. 121/2008"} -->
 
 5. Hauptstück
 Schlussbestimmungen
@@ -1092,6 +1092,7 @@ In-Kraft-Treten und Außer-Kraft-Treten
 - 1. das Lebensmittelgesetz 1975, BGBl. Nr. 86/1975, mit Ausnahme dessen §§ 10 Abs. 4, 35 bis 40 und 74 Abs. 6 in Bezug auf Erzeugnisse, die unter den Anwendungsbereich der in § 10 Abs. 4 genannten Verordnung fallen, welche mit In-Kraft-Treten von diesen Gegenstand regelnden gesetzlichen Bestimmungen außer Kraft treten,
 - 2. das Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, mit Ausnahme dessen § 47, welcher mit Kundmachung einer Verordnung gemäß § 64 Abs. 4, spätestens jedoch am 31. Dezember 2007 außer Kraft tritt, und
 - 3. Artikel V des EU-Veterinärrechtsanpassungsgesetzes 1997, BGBl. I Nr. 66/1998.
+Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 ist in § 41 LMG 1975 geregelt.
 (7) Mit In-Kraft-Treten dieses Bundesgesetzes treten folgende Verordnungen - vorbehaltlich der Bestimmungen des Abs. 8 - außer Kraft:
 - 1. Verordnung vom 7. Mai 1947 betreffend den Verkehr mit Enteneiern, BGBl. Nr. 118/1947;
 - 2. Verordnung vom 13. Dezember 1972 über den Verkehr mit Speiseeis, BGBl. Nr. 6/1973;
