@@ -532,6 +532,11 @@ _______________________________________
 
 § 46d. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 tritt am 1. Jänner 2005 in Kraft. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 ist weiterhin auf Bier anzuwenden, für welches die Steuerschuld vor dem 1. Jänner 2005 entstanden ist.
 
+## § 46e
+<!-- {"label":"§ 46e","id":"NOR40101015","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
+
+§ 46e. § 10 Abs. 2 und 7, § 12 Abs. 4, § 14 Abs. 4, § 16 Abs. 3, § 23 Abs. 5, 6 und 7, § 29 Abs. 4, 7 und 8 (Anm.: § 29 Abs. 7 und 8 nicht von Novelle betroffen) und § 31 Abs. 4 in der Fassung des Bundesgesetzes, BGBl. I Nr. 122/2008, treten mit 1. Juni 2009 in Kraft. § 10 Abs. 2 letzter Satz, § 12 Abs. 4 letzter Satz,§ 23 Abs. 5 zweiter Unterabsatz treten mit Ablauf des 31. Mai 2009 außer Kraft.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12053279","since":"1995-01-01"} -->
 
