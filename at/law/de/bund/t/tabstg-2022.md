@@ -581,6 +581,11 @@ ________________________
 
 § 44h. § 4 Abs. 1 Z 1 und § 44f Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft.
 
+## § 44i
+<!-- {"label":"§ 44i","id":"NOR40101027","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
+
+§ 44i. § 12 Abs. 2 und 8, § 18 Abs. 3, § 24 Abs. 5 Z 4, 6 und 7, § 27 Abs. 5 und § 31 Abs. 4 und 5 (Anm.: § 31 Abs. 5 von Novelle nicht betroffen) in der Fassung des Bundesgesetzes, BGBl. I Nr. 122/2008, treten mit 1. Juni 2009 in Kraft. § 12 Abs. 2 letzter Satz und § 24 Abs. 5 zweiter Unterabsatz treten mit Ablauf des 31. Mai 2009 außer Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
