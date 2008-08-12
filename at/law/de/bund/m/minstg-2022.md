@@ -487,7 +487,7 @@ wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren od
 (4) Bei einer Beförderung im Steueraussetzungsverfahren hat der Inhaber des abgehenden Steuerlagers, im Falle des Abs. 2 der Anmelder oder der Inhaber des beziehenden Steuerlagers, Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Mineralöls in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Mineralölsteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40014018","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40101030","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 31. (1) Mineralöl darf unter Steueraussetzung im innergemeinschaftlichen Steuerversandverfahren
@@ -498,7 +498,7 @@ werden. Im Falle der Z 2 hat der Inhaber des abgehenden Steuerlagers (Versender)
 (2) Das Mineralöl ist unverzüglich
 - 1. vom Inhaber des abgehenden Steuerlagers aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom berechtigten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen. Mit der Aufnahme ist das innergemeinschaftliche Steuerversandverfahren abgeschlossen.
-(3) Mit der Aufnahme des Mineralöls in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, es ist im Rahmen einer Bewilligung zur steuerfreien Verwendung bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 23 sinngemäß. In jenen Fällen, in denen Mineralöl nicht regelmäßig in den Betrieb aufgenommen wird, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Mineralöl aufgenommen wird, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Mineralölsteuer hinweisen.
+(3) Mit der Aufnahme des Mineralöls in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, es ist im Rahmen einer Bewilligung zur steuerfreien Verwendung bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 23 sinngemäß. In jenen Fällen, in denen Mineralöl nicht regelmäßig in den Betrieb aufgenommen wird, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Mineralöl aufgenommen wird, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Mineralölsteuer hinweisen. Für die Anmeldung gilt § 23 Abs. 9 sinngemäß.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40014041","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -905,6 +905,11 @@ zu erstatten oder zu vergüten.
 
 § 64j. (1) § 3 Abs. 1 Z 5 und § 3 Abs. 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2008 treten mit 1. Juli 2008 in Kraft.
 (2) § 3 Abs. 1 Z 5 und § 3 Abs. 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Juli 2008 entstanden ist.
+
+## § 64k
+<!-- {"label":"§ 64k","id":"NOR40101034","since":"2008-08-12","amended_by":"BGBl. I Nr. 122/2008"} -->
+
+§ 64k. § 4 Abs. 1 Z 2, § 23 Abs. 3 und 9, § 38 Abs. 5 Z 4, 6 und 7, § 41 Abs. 5 und § 46 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 122/2008, treten mit 1. Juni 2009 in Kraft. § 23 Abs. 3 letzter Satz und § 38 Abs. 5 zweiter Unterabsatz treten mit Ablauf des 31. Mai 2009 außer Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
