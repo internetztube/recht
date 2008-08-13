@@ -24,7 +24,7 @@ language_status: "official"
 - - Personen, die an Kapitalgesellschaften im Sinne des § 22 Z 2 EStG 1988 beteiligt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12057302","since":"1999-08-14"} -->
+<!-- {"label":"§ 2","id":"NOR40101276","since":"2008-08-13","amended_by":"BGBl. II Nr. 288/2008"} -->
 
 **Begriff der Neugründung**
 § 2. (1) Unter einem Betrieb im Sinne des § 2 Z 1 NEUFÖG ist die Zusammenfassung menschlicher Arbeitskraft und sachlicher Betriebsmittel in einer organisatorischen Einheit zu verstehen. Ein Betrieb wird neu eröffnet, wenn die für den konkreten Betrieb wesentlichen Betriebsgrundlagen neu geschaffen werden. Der Betrieb muß der Erzielung von Einkünften aus Land- und Forstwirtschaft, Einkünften aus selbständiger Arbeit (einschließlich Einkünften aus sonstiger selbständiger Arbeit) oder von Einkünften aus Gewerbebetrieb dienen. Keine Neugründung eines Betriebes liegt bei Aufnahme einer Betätigung im Sinne des § 1 Abs. 2 der Liebhabereiverordnung, BGBl. Nr. 33/1993, vor.
@@ -33,7 +33,7 @@ language_status: "official"
 - - persönlich haftende Gesellschafter von Personengesellschaften,
 - - nicht persönlich haftende Gesellschafter von Personengesellschaften, wenn sie entweder zu mindestens 50% am Vermögen der Gesellschaft beteiligt sind oder wenn sie zu mehr als 25% am Vermögen der Gesellschaft beteiligt und zusätzlich zur Geschäftsführung befugt sind,
 - - Gesellschafter von Kapitalgesellschaften, wenn sie entweder zu mindestens 50% am Vermögen der Gesellschaft beteiligt sind oder wenn sie zu mehr als 25% am Vermögen der Gesellschaft beteiligt und zusätzlich zur Geschäftsführung befugt sind.
-(3) Keine Neugründung liegt vor, wenn sich der Betriebsinhaber (Abs. 2) innerhalb der letzten 15 Jahre vor dem Zeitpunkt der Neugründung als Betriebsinhaber (Abs. 2) eines Betriebes vergleichbarer Art betätigt hat. Vergleichbare Betriebe sind solche der selben Klasse im Sinne der Systematik der Wirtschaftstätigkeiten, ÖNACE 1995 (herausgegeben vom Österreichischen Statistischen Zentralamt).
+(3) Keine Neugründung liegt vor, wenn sich der Betriebsinhaber (Abs. 2) innerhalb der letzten 15 Jahre vor dem Zeitpunkt der Neugründung als Betriebsinhaber (Abs. 2) eines Betriebes vergleichbarer Art betätigt hat. Vergleichbare Betriebe sind solche der selben Klasse im Sinne der Systematik der Wirtschaftstätigkeiten, ÖNACE in der geltenden Fassung (herausgegeben von der Bundesanstalt Statistik Österreich).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12057303","since":"1999-08-14"} -->
