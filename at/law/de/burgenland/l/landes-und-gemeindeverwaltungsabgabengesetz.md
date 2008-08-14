@@ -22,12 +22,13 @@ language_status: "official"
 (4) Die Einhebung der Gemeindeverwaltungsabgaben fällt in den eigenen Wirkungsbereich der Gemeinde.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12001338","since":"1969-09-01"} -->
+<!-- {"label":"§ 2","id":"LBG40008806","since":"2008-08-14","amended_by":"LGBl. Nr. 74/2008"} -->
 
 **§ 2**
 (1) Für Amtshandlungen in den Angelegenheiten des Verwaltungsstrafverfahrens, des Verwaltungsvollstreckungsverfahrens, des Agrarverfahrens und des Dienstrechtsverfahrens sowie für solche der Abgabenverwaltung sind keine Verwaltungsabgaben einzuheben.
 (2) Für die Verleihung einer Berechtigung oder die Vornahme einer Amtshandlung ist keine Verwaltungsabgabe aufzuerlegen, wenn die Tätigkeit der Behörde zur Erfüllung gemeinnütziger, mildtätiger oder kirchlicher Aufgaben in Anspruch genommen wird.
 (3) Wenn ein im Verwaltungsverfahren als Partei auftretender Rechtsträger zur Vollziehung der Gesetze berufen ist, so unterliegt er insoweit der Verpflichtung zur Entrichtung von Verwaltungsabgaben nicht, als die Amtshandlung eine unmittelbare Voraussetzung der dem Rechtsträger obliegenden Vollziehung der Gesetze bildet. Die Gebietskörperschaften unterliegen ferner der Verpflichtung zur Entrichtung einer Verwaltungsabgabe nicht, wenn diese der als Partei einschreitenden Gebietskörperschaft zufließen würde.
+(4) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere die Ausstellung eines Staatsbürgerschaftsnachweises und in diesem Zusammenhang stehende Amtshandlungen), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Landesverwaltungsabgaben befreit.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40002092","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
