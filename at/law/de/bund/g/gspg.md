@@ -290,25 +290,25 @@ diese ist mit mindestens 10vH des Grundkapitals des Konzessionärs festzusetzen;
 § 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40081219","since":"2006-08-12","amended_by":"BGBl. I Nr. 145/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40101227","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
 
 **Spielbankbesucher**
-§ 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben. Als amtlicher Lichtbildausweis in diesem Sinn gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren erkennbaren Kopfbild der betreffenden Person versehen sind, und den Namen, das Geburtsdatum und die Unterschrift der Person sowie die ausstellende Behörde enthalten. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
+§ 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen des § 40 Abs. 1 BWG entspricht. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
 (2) Die Spielbankleitung kann Personen ohne Angabe von Gründen vom Besuch der Spielbank ausschließen.
 (3) Entsteht bei einem Inländer die begründete Annahme, dass Häufigkeit und Intensität seiner Teilnahme am Spiel für den Zeitraum, in welchem er mit dieser Intensität und Häufigkeit spielt, das Existenzminimum gefährden, hat die Spielbankleitung Auskünfte bei einer unabhängigen Einrichtung einzuholen, die Bonitätsauskünfte erteilt. Das Existenzminimum ist nach der Exekutionsordnung in der jeweils geltenden Fassung (allgemeiner monatlicher Grundbetrag) zu ermitteln. Ergibt sich aus diesen Auskünften die begründete Annahme, dass die fortgesetzte und nach Häufigkeit und Intensität unveränderte Teilnahme am Spiel das konkrete Existenzminimum dieses Spielers gefährdet, hat die Spielbankleitung den Spielteilnehmer schriftlich auf diese Gefahr hinzuweisen. Nimmt der Spielteilnehmer trotz dieser Warnung unverändert häufig und intensiv am Spiel teil, ist die Spielbankleitung verpflichtet, ihm den Besuch der Spielbank dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken. Ist die Einholung der erforderlichen Auskünfte nicht möglich oder verlaufen diese ergebnislos, so hat die Spielbankleitung den Spielteilnehmer über dessen Einkommens- und Vermögenssituation zu befragen und gemäß den Erkenntnissen aus dieser Befragung unter sinngemäßer Anwendung des Vorstehenden zu warnen und gegebenenfalls zu sperren. Unterlässt die Spielbankleitung die Überprüfung oder Warnung des Spielteilnehmers oder die Untersagung oder Einschränkung des Zugangs zur Spielbank und beeinträchtigt der Spielteilnehmer durch die deshalb unveränderte Teilnahme am Spiel sein konkretes Existenzminimum, haftet die Spielbankleitung für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste, wobei die Haftung der Spielbankleitung der Höhe nach mit der Differenz zwischen dem nach Verlusten das Existenzminimum unterschreitenden Nettoeinkommen des Spielers unter Berücksichtigung seines liquidierbaren Vermögens einerseits und dem Existenzminimum andererseits abschließend beschränkt ist; höchstens beträgt der Ersatz das konkrete Existenzminimum. Die Haftung ist innerhalb von 6 Monaten nach dem jeweiligen Verlust gerichtlich geltend zu machen. Die Spielbankleitung haftet nicht, sofern der Spielteilnehmer bei seiner Befragung unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist. Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen die Spielbankleitung in Zusammenhang mit der Gültigkeit des Spielvertrages oder mit Verlusten aus dem Spiel.
 (4) Den Spielbankbesuchern ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
 (5) Ergeben sich begründete Anhaltspunkte dafür, daß eine Person technische Hilfsmittel im Sinne des Abs. 4 mit sich führt, so hat die Spielbankleitung diese vom Besuch der Spielbank auszuschließen.
-(6) Die Spielbanken haben jede Transaktion besonders sorgfältig zu prüfen, deren Art besonders nahe legt, dass sie mit Geldwäsche zusammenhängen könnte. Ergibt sich der begründete Verdacht,
+(6) Der Konzessionär hat jeder Tätigkeit und jeder Transaktion besondere Aufmerksamkeit zu widmen und schriftlich festzuhalten, deren Art seines Erachtens besonders nahe legt, dass sie mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen könnte. Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
 - 1. dass eine Transaktion des Besuchers in der Spielbank der Geldwäscherei dient, oder
-- 2. dass der Kunde einer terroristischen Vereinigung gemäß § 278b StGB angehört oder dass eine Transaktion des Besuchers in der Spielbank der Terrorismusfinanzierung gemäß § 278d StGB dient,
-so hat der Konzessionär unverzüglich die Behörde (§ 6 SPG) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. § 41 Abs. 1 letzter Satz und Abs. 3 bis 4 und 7 Bankwesengesetz - BWG, BGBl. Nr. 532/1993 in der jeweils geltenden Fassung, sind mit der Maßgabe anzuwenden, dass die dort für Kredit- und Finanzinstitute genannten Bestimmungen auf den Konzessionär anzuwenden sind.
-(7) Ergibt sich der begründete Verdacht, dass der Besucher nicht auf eigene Rechnung handelt, so hat der Konzessionär den Besucher aufzufordern, die Identität des Treugebers nachzuweisen. Kommt der Besucher dieser Aufforderung nicht nach, so ist er vom Besuch der Spielbank auszuschließen und die Behörde (§ 6 SPG) in Kenntnis zu setzen.
-(8) Ergibt sich bei einer zur Überwachung oder Beaufsichtigung der Spielbanken zuständigen Behörde der Verdacht, dass eine Transaktion der Geldwäscherei dient, so hat sie die Behörde (§ 6 SPG) hievon unverzüglich in Kenntnis zu setzen.
+- 2. dass der Besucher der Spielbank einer terroristischen Vereinigung gemäß § 278b StGB angehört oder eine Transaktion des Besuchers in der Spielbank der Terrorismusfinanzierung gemäß § 278d StGB dient,
+so hat der Konzessionär unverzüglich die Behörde (§ 6 SPG) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. § 41 Abs. 1 vorletzter Satz und Abs. 3 bis 4 und 7 BWG sind auf den Konzessionär nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden.
+(7) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme, dass der Besucher der Spielbank nicht auf eigene Rechnung handelt, so hat der Konzessionär den Besucher aufzufordern, die Identität des Treugebers mit den gemäß § 40 Abs. 2 BWG erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch der Spielbank zu versagen und die Behörde (§ 6 SPG) in Kenntnis zu setzen.
+(8) Ergibt sich bei einer zur Überwachung oder Beaufsichtigung der Spielbanken zuständigen Behörde der Verdacht oder der berechtigte Grund zur Annahme, dass eine Transaktion der Geldwäscherei oder Terrorismusfinanzierung dient, so hat sie die Behörde (§ 6 SPG) hievon unverzüglich in Kenntnis zu setzen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40041912","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 25a","id":"NOR40101229","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
 
-§ 25a. Der Konzessionär hat geeignete interne Kontroll- und Mitteilungsverfahren zur Vorbeugung und Verhinderung von Transaktionen, die mit der Geldwäsche zusammenhängen, einzuführen. Weiters hat der Konzessionär für die Schulung seines Personals im Sinne des § 40 Abs. 4 Z 2 BWG Sorge zu tragen.
+§25a. Der Konzessionär hat zur Vorbeugung und Verhinderung von Transaktionen, die mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen, §41 Abs.4 BWG nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden. Die Behörde (§6 SPG) hat dem Konzessionär Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso sorgt sie dafür, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen nach §25 Abs.6 und 7 und die daraufhin getroffenen Maßnahmen erfolgt, soweit dies praktikabel ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12050489","since":"1990-01-01"} -->
@@ -519,31 +519,37 @@ für alle weiteren Beträge .......... 80vH.
 §50. Für Strafverfahren und für Betriebsschließungen nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß §51 Abs.1 VStG1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes und der Organe der Abgabenbehörde bedienen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40041913","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40101230","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
 
-Spielgeheimnis
-§ 51. (1) Die Veranstalter von dem Glücksspielmonopol unterliegenden Glücksspielen, ihre Organmitglieder, Beschäftigte, Vertragspartner sowie sonst für die Veranstalter tätige Personen, haben über die Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen.
+**Spielgeheimnis**
+§51. (1) Die Veranstalter von dem Glücksspielmonopol unterliegenden Glücksspielen, ihre Organmitglieder, Beschäftigte, Vertragspartner sowie sonst für die Veranstalter tätige Personen, haben über die Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs.2 entbunden werden dürfen.
 (2) Die Verpflichtung zur Wahrung des Spielgeheimnisses besteht nicht
-- 1. in Verfahren vor Zivil- und Strafgerichten;
+- 1. in Verfahren vor Zivilgerichten und in Zusammenhang mit einem Strafverfahren gemäß der StPO;
 - 2. gegenüber Verlassenschaftsabhandlungs- und Pflegschaftsgerichten;
 - 3. gegenüber Abgaben- und Finanzstrafbehörden für Zwecke von Abgabenverfahren und verwaltungsbehördlichen Finanzstrafverfahren;
 - 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt;
-- 5. in Fällen des § 25 Abs. 6 und 7.
+- 5. in Fällen des §25 Abs.6 und 7 sowie
+- 6. in den Fällen der §§19 und 31.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40047186","since":"2003-12-20","amended_by":"BGBl. I Nr. 125/2003"} -->
+<!-- {"label":"§ 52","id":"NOR40101259","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
 
 Straf- und Verfahrensbestimmungen
-§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen,
-- 1. wer Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet, diese bewirbt oder deren Bewerbung ermöglicht;
-- 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfaßten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überläßt;
+§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22.000 Euro zu bestrafen,
+- 1. wer Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes zur Teilnahme vom Inland aus veranstaltet, organisiert, anbietet oder unternehmerisch zugänglich macht;
+- 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfassten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überlässt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
 - 4. wer ein Glücksspiel trotz Untersagung oder nach Zurücknahme der Spielbewilligung durchführt;
 - 5. wer Glücksspielapparate oder Glücksspielautomaten, die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank betreibt (Veranstalter) oder zugänglich macht (Inhaber);
-- 6. wer Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden und die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank durchführt;
-- 7. wer in einer Spielbank technische Hilfsmittel mit sich führt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen;
-- 8. wer als Verantwortlicher einer Spielbank die Pflichten gemäß § 25 Abs. 6 bis 8 verletzt.
-(2) Gegenstände, mit deren Hilfe in das Glücksspielmonopol eingegriffen wurde, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
+- 6. wer Verwaltungsübertretungen nach Z 1 insbesondere durch die Vermittlung der Spielteilnahme, das Bereithalten von Eingriffsgegenständen oder die unternehmerische Schaltung von Internet-Links fördert oder ermöglicht;
+- 7. wer in einer Spielbank technische Hilfsmittel (zB eine entsprechend geeignete Fernbedienung) mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen oder den Spielablauf an Glücksspielapparaten oder an Glücksspielautomaten zu beeinflussen;
+- 8. wer als Verantwortlicher des Konzessionärs die Pflichten gemäß § 25 Abs. 6 und 7 oder § 25a verletzt;
+- 9. (Tritt mit 1.1.2009 in Kraft.)
+- 10. (Tritt mit 1.1.2009 in Kraft.)
+- 11. wer bei der Durchführung von Ausspielungen Trinkgelder direkt annimmt.
+(2) Gegenstände, mit deren Hilfe in das Glücksspielmonopol eingegriffen wurde, sind gemäß § 54 einzuziehen.
+(3) Die Teilnahme an Elektronischen Lotterien, für die keine Konzession des Bundesministers für Finanzen erteilt wurde, ist strafbar, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7.500 Euro, ansonsten mit einer Geldstrafe bis zu 1.500 Euro geahndet.
+(4) Die Verjährungsfrist (§ 31 Abs. 2 VStG 1950) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40018950","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
@@ -612,27 +618,28 @@ Teilnahme an ausländischen Glücksspielen
 (2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40071100","since":"2005-12-15","amended_by":"BGBl. I Nr. 143/2005"} -->
+<!-- {"label":"§ 59","id":"NOR40101262","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
 
-§ 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
-(2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
-(3) § 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 tritt mit 1. Jänner 1992 in Kraft, jedoch sind auf solche Sachverhalte die §§ 40 Abs. 2 bis 4, 46 bis 49 ab dem 1. April 1991 nicht mehr anzuwenden.
-(4) § 17 Abs. 7 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 23/1992 ist auf die ab 10. März 1992 fällige Konzessionsabgabe anzuwenden.
-(5) Die §§ 14 Abs. 2 Z 5 und 6, 15 Abs. 1 und 2, 15a, 21 Abs. 2 Z 5 und 6, 24 Abs. 1 und 2, 24a, 25 Abs. 4 und 5, 31a, 52 Abs. 1 Z 7, 53 Abs. 1 und 2, 54 Abs. 1, 3 und 4 sowie 55 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. Nr. 695/1993, treten mit 1. November 1993, die §§ 19 Abs. 4 und 31 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. Nr. 695/1993, mit 1. Jänner 1994 sowie § 27 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. Nr. 695/1993, mit Inkrafttreten des EWR-Abkommens in Kraft.
-(6) § 20 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1996 in Kraft.
-(7) Die §§ 2 Abs. 4, 4 Abs. 3, 52a, 53, 54, 55 Abs. 1 und 56 in der Fassung des Bundesgesetzes BGBl. Nr. 747/1996 treten mit 1. Jänner 1997 in Kraft.
-(8) § 56a in der Fassung des Bundesgesetzes BGBl. Nr. 747/1996 tritt mit 1. Jänner 1999 in Kraft.
-(9) § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 747/1996 ist auf alle nach dem 31. Dezember 1996 geleisteten oder im Falle von Sofortlotterien abrechenbare Wetteinsätze anzuwenden.
-(10) Die §§ 2 Abs. 2, 12a, 12b, 14 Abs. 1, 14 Abs. 2 Z 3, 16 Abs. 7 und 8, 17 Abs. 3, 19 Abs. 1, 21 Abs. 2 Z 3, 29 Abs. 3, 31 Abs. 1 und 46 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/1997 treten mit 1. Oktober 1997 in Kraft.
-(11) § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 tritt mit 1. Jänner 1998 in Kraft.
-(12) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/1998 tritt mit 1. Juli 1998 in Kraft.
-(13) § 20 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1999 tritt mit 1. Jänner 2000 in Kraft.
-(14) § 4 Abs. 1, § 4 Abs. 2 Z 1 und 2, § 4 Abs. 3, § 4 Abs. 5, § 14 Abs. 2 Z 3, § 17 Abs. 3 Z 1, § 17 Abs. 7, § 20 Abs. 1 und 4, § 21 Abs. 2 Z 3, § 28 Abs. 3 Z 1, § 36 Abs. 2, § 52 Abs. 1, § 52a, § 56 Abs. 2 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, treten mit 1. Jänner 2002 in Kraft.
-(15) § 20 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2002 tritt mit 1. Jänner 2003 in Kraft.
-(16) § 25 Abs. 1 und 6 bis 8, § 25a, § 51 Abs. 2 Z 5 und § 52 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 15. Juni 2003 in Kraft.
-(17) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
-(18) § 28 Abs. 3 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2005 tritt mit 1. Jänner 1999 in Kraft. § 17 Abs. 3 Z 1 und § 17 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2005 treten mit 1. Jänner 2006 in Kraft.
-(19) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2005 tritt mit 1. Jänner 2006 in Kraft.
+§59. (1) Dieses Bundesgesetz tritt mit 1.Jänner 1990 in Kraft.
+(2) Die §§16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.344/1991 sowie der Entfall des §5 treten mit 1.April 1991 in Kraft.
+(3) §4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.344/1991 tritt mit 1.Jänner 1992 in Kraft, jedoch sind auf solche Sachverhalte die §§40 Abs.2 bis 4, 46 bis 49 ab dem 1.April 1991 nicht mehr anzuwenden.
+(4) §17 Abs.7 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.23/1992 ist auf die ab 10.März 1992 fällige Konzessionsabgabe anzuwenden.
+(5) Die §§14 Abs.2 Z5 und 6, 15 Abs.1 und 2, 15a, 21 Abs.2 Z5 und 6, 24 Abs.1 und 2, 24a, 25 Abs.4 und 5, 31a, 52 Abs.1 Z7, 53 Abs.1 und 2, 54 Abs.1, 3 und 4 sowie 55 Abs.1 in der Fassung des Bundesgesetzes, BGBl. Nr.695/1993, treten mit 1.November 1993, die §§19 Abs.4 und 31 Abs.3 in der Fassung des Bundesgesetzes, BGBl. Nr.695/1993, mit 1.Jänner 1994 sowie §27 Abs.1 in der Fassung des Bundesgesetzes, BGBl. Nr.695/1993, mit Inkrafttreten des EWR-Abkommens in Kraft.
+(6) §20 in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 tritt mit 1.Jänner 1996 in Kraft.
+(7) Die §§2 Abs.4, 4 Abs.3, 52a, 53, 54, 55 Abs.1 und 56 in der Fassung des Bundesgesetzes BGBl. Nr.747/1996 treten mit 1.Jänner 1997 in Kraft.
+(8) §56a in der Fassung des Bundesgesetzes BGBl. Nr.747/1996 tritt mit 1.Jänner 1999 in Kraft.
+(9) §17 Abs.5 in der Fassung des Bundesgesetzes BGBl. Nr.747/1996 ist auf alle nach dem 31.Dezember 1996 geleisteten oder im Falle von Sofortlotterien abrechenbare Wetteinsätze anzuwenden.
+(10) Die §§2 Abs.2, 12a, 12b, 14 Abs.1, 14 Abs.2 Z3, 16 Abs.7 und 8, 17 Abs.3, 19 Abs.1, 21 Abs.2 Z3, 29 Abs.3, 31 Abs.1 und 46 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.69/1997 treten mit 1.Oktober 1997 in Kraft.
+(11) §20 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.130/1997 tritt mit 1.Jänner 1998 in Kraft.
+(12) §20 in der Fassung des Bundesgesetzes BGBl.I Nr.90/1998 tritt mit 1.Juli 1998 in Kraft.
+(13) §20 Abs.1 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.158/1999 tritt mit 1.Jänner 2000 in Kraft.
+(14) §4 Abs.1, §4 Abs.2 Z1 und 2, §4 Abs.3, §4 Abs.5, §14 Abs.2 Z3, §17 Abs.3 Z1, §17 Abs.7, §20 Abs.1 und 4, §21 Abs.2 Z3, §28 Abs.3 Z1, §36 Abs.2, §52 Abs.1, §52a, §56 Abs.2 und 3, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, treten mit 1.Jänner 2002 in Kraft.
+(15) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.156/2002 tritt mit 1.Jänner 2003 in Kraft.
+(16) §25 Abs.1 und 6 bis 8, §25a, §51 Abs.2 Z5 und §52 Abs.1 Z8 in der Fassung des Bundesgesetzes BGBl.I Nr.35/2003 treten mit 15.Juni 2003 in Kraft.
+(17) §20 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2004 tritt mit 1.Jänner 2005 in Kraft.
+(18) §28 Abs.3 Z2 und 3 in der Fassung des Bundesgesetzes BGBl.I Nr.105/2005 tritt mit 1.Jänner 1999 in Kraft. §17 Abs.3 Z1 und §17 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.105/2005 treten mit 1.Jänner 2006 in Kraft.
+(19) §20 in der Fassung des Bundesgesetzes BGBl.I Nr.143/2005 tritt mit 1.Jänner 2006 in Kraft.
+(20) Die Änderungen in §25 Abs.3, §52 Abs.1 Z9 und 10 und §56 jeweils in der Fassung des Bundesgesetzes, BGBl.I Nr.126/2008, treten mit 1.Jänner 2009 in Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12051274","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
