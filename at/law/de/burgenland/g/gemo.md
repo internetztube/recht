@@ -863,10 +863,12 @@ Alle Einnahmen und Ausgaben der Gemeinde sind in zeit- und sachgeordneter Reihen
 § 79. Die Aufsichtsbehörde hat das Recht die Gebarung der Gemeinde (des Gemeindeverbands) auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen. Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40004184","since":"2003-08-13"} -->
+<!-- {"label":"§ 80","id":"LBG40008807","since":"2008-08-30","amended_by":"LGBl. Nr. 75/2008"} -->
 
+**§ 80**
 **Haushaltsordnung**
-§ 80. Die Landesregierung hat über die Haushaltsführung der Gemeinden, insbesondere über die Erstellung des Voranschlags, sowie die Rechnungs- und Kassenführung im Verordnungsweg nähere Vorschriften zu erlassen (Haushaltsordnung), wobei die auf Grund des § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 im Einvernehmen mit dem Rechnungshof erlassenen Vorschriften und Richtlinien des Bundesministeriums für Finanzen zu beachten sind.
+(1) Die Landesregierung hat über die Haushaltsführung der Gemeinden, insbesondere über die Erstellung des Voranschlags, sowie die Rechnungs- und Kassenführung im Verordnungsweg nähere Vorschriften zu erlassen (Haushaltsordnung), wobei die auf Grund des § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 im Einvernehmen mit dem Rechnungshof erlassenen Vorschriften und Richtlinien des Bundesministeriums für Finanzen zu beachten sind.
+(2) Die Landesregierung hat durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über den Einsatz von Finanzinstrumenten festzulegen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"LBG40004185","since":"2003-08-13"} -->
@@ -933,7 +935,7 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 (6) Das Aufsichtsrecht ist unter möglichster Bedachtnahme auf die Eigenverantwortlichkeit der Gemeinde und unter möglichster Schonung erworbener Rechte Dritter auszuüben.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40004191","since":"2003-08-13"} -->
+<!-- {"label":"§ 87","id":"LBG40008808","since":"2008-08-30","amended_by":"LGBl. Nr. 75/2008"} -->
 
 **Genehmigungsvorbehalte**
 § 87. (1) Inwieweit außer den in diesem Verfassungsgesetz genannten Fällen Gemeinderatsbeschlüsse der Genehmigung der Aufsichtsbehörde unterliegen, wird in den einschlägigen Gesetzen bestimmt.
@@ -944,8 +946,8 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 - 4. die entgeltliche Veräußerung von unbeweglichen Sachen, wenn ihr Wert fünf % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres übersteigt;
 - 5. die Aufnahme von Darlehen mit Ausnahme von Kassenkrediten und Darlehen, die vom Land oder Bund oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt oder für Zwecke aufgenommen werden, für die nach dem Kindergarten- bzw. Schulbauprogramm des Landes eine Förderung gewährt wird;
 - 6. die Übernahme von Haftungen mit Ausnahme von Haftungen für Darlehen, die vom Bund oder Land oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt werden;
-- 7. Leasingverträge, die eine unbewegliche Sache zum Gegenstand haben;
-- 8. die Errichtung von und den Beitritt zu wirtschaftlichen Unternehmungen sowie jede Änderung dieser Rechtsgeschäfte, soweit damit eine Erhöhung der finanziellen Verpflichtungen der Gemeinde verbunden ist, mit Ausnahme des Beitritts zu Energieversorgungs-, Wasserversorgungs- und Abwasserentsorgungsunternehmen.
+- 7. den Abschluss von Immobilien-Leasingverträgen und von Leasingähnlichen Finanzierungsformen für Immobilien (zB Mietfinanzierungsverträge);
+- 8. die Errichtung von und den Beitritt zu wirtschaftlichen Unternehmungen, der Erwerb von Beteiligungen an wirtschaftlichen Unternehmungen sowie jede Änderung dieser Rechtsgeschäfte, soweit damit eine Erhöhung der finanziellen Verpflichtungen der Gemeinde verbunden ist, mit Ausnahme des Beitritts zu Energieversorgungs-, Wasserversorgungs- und Abwasserentsorgungsunternehmen.
 (3) Die Genehmigung darf in den Fällen des Abs. 2 nur versagt werden, wenn durch das beabsichtigte Rechtsgeschäft gesetzliche Vorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichts verhindert oder die ordnungsgemäße Erfüllung der der Gemeinde gesetzmäßig obliegenden Aufgaben oder ihrer privatrechtlichen Verpflichtungen gefährdet würden oder wenn das beabsichtigte Rechtsgeschäft für die Gemeinde mit einem finanziellen Nachteil oder Risiko verbunden ist.
 (4) Genehmigungspflichtige Rechtsgeschäfte der Gemeinden, die nach Gesetz oder Vereinbarung in Schriftform abgeschlossen werden, werden dritten Personen gegenüber erst durch die Beurkundung der aufsichtsbehördlichen Genehmigung auf dem Schriftstück rechtswirksam. Alle anderen genehmigungspflichtigen Rechtsgeschäfte der Gemeinden werden Dritten gegenüber mit der schriftlich erteilten Genehmigung dieses Rechtsgeschäfts durch die Landesregierung rechtswirksam.
 
