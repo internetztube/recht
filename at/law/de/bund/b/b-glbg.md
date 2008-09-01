@@ -100,28 +100,28 @@ language_status: "official"
 (4) Die Abs. 2 und 3 gelten nicht für Arbeitsplätze oder für Funktionen, für die ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40052820","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40100108","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Sexuelle Belästigung
+**Sexuelle Belästigung**
 § 8. (1) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn die Dienstnehmerin oder der Dienstnehmer im Zusammenhang mit ihrem oder seinem Dienst- oder Ausbildungsverhältnis
 - 1. von der Vertreterin oder vom Vertreter des Dienstgebers selbst sexuell belästigt wird,
 - 2. durch die Vertreterin oder den Vertreter des Dienstgebers dadurch diskriminiert wird, indem sie oder er es schuldhaft unterlässt, im Falle einer sexuellen Belästigung durch Dritte eine angemessene Abhilfe zu schaffen oder
 - 3. durch Dritte sexuell belästigt wird.
-(2) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht, unangebracht, entwürdigend, beleidigend oder anstößig ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
+(2) Sexuelle Belästigung liegt vor, wenn ein der sexuellen Sphäre zugehöriges Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt oder dies bezweckt, für die betroffene Person unerwünscht, unangebracht, entwürdigend, beleidigend oder anstößig ist und
+- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt oder
 - 2. bei dem der Umstand, dass die betroffene Person ein der sexuellen Sphäre zugehöriges Verhalten seitens einer Vertreterin oder eines Vertreters des Dienstgebers oder einer Kollegin oder eines Kollegen zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zur Aus- und Weiterbildung, Beschäftigung, Weiterbeschäftigung, Beförderung oder Entlohnung oder zur Grundlage einer anderen Entscheidung über das Dienst- oder Ausbildungsverhältnis gemacht wird.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur sexuellen Belästigung einer Person vor.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40052821","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 8a","id":"NOR40100109","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Belästigung
+**Belästigung**
 § 8a. (1) Eine Diskriminierung auf Grund des Geschlechtes liegt auch vor, wenn die Dienstnehmerin oder der Dienstnehmer im Zusammenhang mit seinem Dienst- oder Ausbildungsverhältnis durch geschlechtsbezogene Verhaltensweisen
 - 1. von der Vertreterin oder vom Vertreter des Dienstgebers selbst belästigt wird,
 - 2. durch die Vertreterin oder den Vertreter des Dienstgebers dadurch diskriminiert wird, indem sie oder er es schuldhaft unterlässt, im Falle einer Belästigung durch Dritte eine angemessene Abhilfe zu schaffen oder
 - 3. durch Dritte belästigt wird.
-(2) Geschlechtsbezogene Belästigung liegt vor, wenn ein geschlechtsbezogenes Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt, für die betroffene Person unerwünscht, unangebracht, entwürdigend, beleidigend oder anstößig ist und
-- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder
+(2) Geschlechtsbezogene Belästigung liegt vor, wenn ein geschlechtsbezogenes Verhalten gesetzt wird, das die Würde einer Person beeinträchtigt oder dies bezweckt, für die betroffene Person unerwünscht, unangebracht, entwürdigend, beleidigend oder anstößig ist und
+- 1. eine einschüchternde, feindselige oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt oder
 - 2. bei dem der Umstand, dass die betroffene Person eine geschlechtsbezogene Verhaltensweise seitens einer Vertreterin oder eines Vertreters des Dienstgebers oder einer Kollegin oder eines Kollegen zurückweist oder duldet, ausdrücklich oder stillschweigend zur Grundlage einer Entscheidung mit Auswirkungen auf den Zugang dieser Person zur Aus- und Weiterbildung, Beschäftigung, Weiterbeschäftigung, Beförderung oder Entlohnung oder zur Grundlage einer anderen Entscheidung über das Dienst- oder Ausbildungsverhältnis gemacht wird.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person vor.
 
@@ -132,13 +132,20 @@ Belästigung
 § 9. Jede unmittelbare oder mittelbare Diskriminierung auf Grund des Geschlechtes nach den §§ 4 und 5 bis 8a durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40052823","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40100110","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Vertretung von Frauen in Kommissionen
-§ 10. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, ist auf das zahlenmäßige Verhältnis der weiblichen und männlichen Dienstnehmer in dem vom Zuständigkeitsbereich der Kommission betroffenen Personenkreis Bedacht zu nehmen. Von den vom Dienstgeber zu bestellenden Personen sollen Frauen dabei in der Anzahl bestellt werden, die diesem zahlenmäßigen Verhältnis entspricht. Wird keine Frau zum Mitglied einer solchen Kommission oder eines ihrer Senate bestellt, hat die oder der Vorsitzende der Arbeitsgruppe oder eine von ihr oder ihm namhaft gemachte (weibliche) Bedienstete das Recht, an den Sitzungen der Kommission oder des betreffenden Senates mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
-(2) Von jeder Interessensvertretung soll bei der Nominierung von Mitgliedern derartiger Kommissionen und ihrer Senate auf dieses zahlenmäßige Verhältnis gemäß Abs. 1 Bedacht genommen werden.
-(3) Abs. 1 und 2 sind nur auf die Neubestellung von Kommissions- und Senatsmitgliedern anzuwenden.
-(4) Abs. 1 und 2 gelten nicht für Kommissionen und ihre Senate, deren Zuständigkeitsbereich sich auf zwei oder mehrere Ressorts erstreckt.
+**Vertretung von Frauen in Kommissionen**
+§10. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, Senaten, Kollegialorganen und Beiräten, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, hat von den vom Dienstgeber zu bestellenden Mitgliedern mindestens ein Mitglied weiblich und ein Mitglied männlich zu sein. Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte Bedienstete oder ein von ihr oder ihm namhaft gemachter Bediensteter hat das Recht, an den Sitzungen der Kommission oder des betreffenden Senates, des Kollegialorgans oder Beirates mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
+(2) Von jeder Interessensvertretung soll bei der Nominierung von Mitgliedern derartiger Kommissionen und ihrer Senate auf dieses zahlenmäßige Verhältnis gemäß Abs.1 Bedacht genommen werden.
+(3) Abs.1 und 2 sind nur auf die Neubestellung von Kommissions- und Senatsmitgliedern anzuwenden.
+(4) Abs.1 und 2 gelten nicht für Kommissionen und ihre Senate, deren Zuständigkeitsbereich sich auf zwei oder mehrere Ressorts erstreckt.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40100111","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+
+**Gebot der sprachlichen Gleichbehandlung**
+§ 10a. (1) Die Ausschreibungen von Arbeitsplätzen und Funktionen sowie an Bedienstete gerichtete Schriftstücke in allgemeinen Personalangelegenheiten haben Personenbezeichnungen in weiblicher und männlicher oder geschlechtsneutraler Form zu enthalten. Für Schriftstücke in individuellen Personalangelegenheiten ist jene Formulierung zu verwenden, die dem jeweiligen Geschlecht entspricht.
+(2) Abs. 1 gilt nicht für Ausschreibungen, bei denen ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40052824","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -193,6 +200,16 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 40% beträgt. §11 Abs.2 zweite
 
 **Vorrang bei der Aus- und Weiterbildung**
 § 11d. Frauen sind zur Teilnahme an Aus- und Weiterbildungsmaßnahmen, die zur Übernahme höherwertiger Verwendungen (Funktionen) qualifizieren, entsprechend den Vorgaben des Frauenförderungsplanes vorrangig zuzulassen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40100112","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+
+**3. Abschnitt**
+**Berichtswesen**
+**Bericht an die Bundeskanzlerin oder den Bundeskanzler**
+§ 12. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres der Bundeskanzlerin oder dem Bundeskanzler über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
+(2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundeskanzlerin oder der Bundeskanzler hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
+(3) Der von der Bundeskanzlerin oder vom Bundeskanzler der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die das 1. Hauptstück des I. Teiles dieses Bundesgesetzes betreffende Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes im Bundesdienst zu enthalten.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40052830","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -254,17 +271,17 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 40% beträgt. §11 Abs.2 zweite
 (2) Abs. 1 gilt nicht für Arbeitsplätze oder für Funktionen, für die das Vorliegen eines Merkmals, das im Zusammenhang mit einem der in § 13 genannten Diskriminierungsgründe steht, unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40052836","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40100113","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Belästigung
+**Belästigung**
 § 16. (1) Eine Diskriminierung nach § 13 liegt auch vor, wenn die Dienstnehmerin oder der Dienstnehmer im Zusammenhang mit seinem Dienst- oder Ausbildungsverhältnis
 - 1. von der Vertreterin oder vom Vertreter des Dienstgebers selbst belästigt wird,
 - 2. durch die Vertreterin oder den Vertreter des Dienstgebers dadurch diskriminiert wird, indem sie oder er es schuldhaft unterläßt, im Falle einer Belästigung durch Dritte eine angemessene Abhilfe zu schaffen oder
 - 3. durch Dritte belästigt wird.
 (2) Belästigung liegt vor, wenn eine unerwünschte Verhaltensweise, die mit einem der Gründe nach § 13 in Zusammenhang steht, gesetzt wird,
-- 1. die die Würde der betroffenen Person beeinträchtigt,
+- 1. die die Würde der betroffenen Person beeinträchtigt oder dies bezweckt,
 - 2. die für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
-- 3. die eine einschüchternde, feindselige, entwürdigende, beleidigende oder demütigende Arbeitsumwelt für die betroffene Person schafft.
+- 3. die eine einschüchternde, feindselige, entwürdigende, beleidigende oder demütigende Arbeitsumwelt für die betroffene Person schafft oder dies bezweckt.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person vor.
 
 ## § 16a
@@ -272,6 +289,12 @@ Belästigung
 
 **Diskriminierung als Dienstpflichtverletzung**
 § 16a. Jede unmittelbare oder mittelbare Diskriminierung sowie jede Anweisung zur Diskriminierung nach den §§ 13 Abs. 1 und 14 bis 16 durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40100114","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+
+**Berichtswesen**
+§ 16b. § 12 Abs. 3 ist mit der Maßgabe anzuwenden, dass der von der Bundeskanzlerin oder vom Bundeskanzler der Bundesregierung vorzulegende Bericht auch anonymisierte Angaben über die dieses Hauptstück betreffende Tätigkeit der Gleichbehandlungskommission zu enthalten hat.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40052838","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -332,10 +355,11 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 18b. Bei Verletzung des Gleichbehandlungsgebotes nach § 4 Z 6 oder § 13 Abs. 1 Z 6 hat die Dienstnehmerin oder der Dienstnehmer Anspruch auf die Gewährung der gleichen Arbeitsbedingungen wie eine Dienstnehmerin oder ein Dienstnehmer, bei der oder bei dem eine Diskriminierung wegen eines im § 4 oder § 13 genannten Grundes nicht erfolgt, oder auf Ersatz des Vermögensschadens und jeweils auf eine Entschädigung für die erlittenen persönliche Beeinträchtigung.
 
 ## § 18c
-<!-- {"label":"§ 18c","id":"NOR40052845","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 18c","id":"NOR40100115","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Beendigung des Dienst- oder Ausbildungsverhältnisses
-§ 18c. Ist das Dienst- oder Ausbildungsverhältnis der Dienstnehmerin oder des Dienstnehmers wegen einer der im § 4 oder § 13 Abs. 1 genannten Gründe gekündigt oder vorzeitig beendet worden (§ 4 Z 7 oder § 13 Abs. 1 Z 7), so ist die Kündigung oder Entlassung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären.
+§18c. (1) Ist das Dienst- oder Ausbildungsverhältnis oder ein Probedienstverhältnis der Dienstnehmerin oder des Dienstnehmers wegen eines im §4 oder §13 Abs.1 genannten Grundes gekündigt, vorzeitig beendet oder aufgelöst worden (§4 Z7 oder §13 Abs.1 Z7), so ist die Kündigung, Entlassung oder Auflösung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären.
+(2) Ist ein befristetes, auf Umwandlung in ein unbefristetes Dienstverhältnis angelegtes, Dienstverhältnis wegen eines im §4 oder §13 Abs.1 genannten Grundes durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Dienstverhältnisses geklagt werden.
+(3) Lässt die Dienstnehmerin oder der Dienstnehmer die Beendigung gegen sich gelten, so hat sie oder er Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40052846","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -345,18 +369,24 @@ Beendigung des Dienst- oder Ausbildungsverhältnisses
 (2) Im Fall einer Belästigung nach §§8 Abs.1 Z2 und 8a Abs.1 Z2 oder 16 Abs.1 Z2 besteht der Anspruch einer Dienstnehmerin oder eines Dienstnehmers auf Ersatz des erlittenen Schadens auch gegenüber dem Bund.
 (3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 720 Euro.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR40066912","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40100116","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-2. Abschnitt
-Geltendmachung von Ansprüchen
-Fristen
-§ 20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 18 und § 19 infolge Belästigung nach § 16 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge Belästigung nach §§ 8 und 8a sind binnen eines Jahres gerichtlich geltend zu machen. Eine Kündigung oder Entlassung der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers nach § 18c oder § 20b ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten. Für Ansprüche nach §§ 17a bis 17c und 18b gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
-(2) Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach § 18a und § 19 infolge Belästigung nach § 16 sind binnen sechs Monaten, Ansprüche nach § 19 infolge Belästigung nach §§ 8 und 8a binnen eines Jahres mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge Belästigung nach § 16 sind binnen sechs Monaten, Ansprüche nach § 19 infolge Belästigung nach §§ 8 und 8a binnen eines Jahres gerichtlich geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach § 18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
-(3) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
-(4) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
-(5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 3.
-(6) Ansprüche nach §§ 17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
+**Mehrfachdiskriminierung**
+§ 19a. Liegt eine Mehrfachdiskriminierung aus in § 4 oder § 13 Abs. 1 genannten Gründen vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40100117","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+
+**2. Abschnitt**
+**Geltendmachung von Ansprüchen**
+**Fristen**
+§20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach §17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach §18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach §19 infolge Belästigung nach §§8, 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Eine Anfechtung einer Kündigung, Entlassung oder Auflösung eines Probedienstverhältnisses der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers gemäß §18c Abs.1 oder §20b, sowie die Einbringung einer Feststellungsklage nach §18c Abs.2 oder §20b hat binnen 14 Tagen ab ihrem Zugang bei Gericht zu erfolgen. Ansprüche von vertraglichen Dienstnehmerinnen oder vertraglichen Dienstnehmern nach §18c Abs.3 sind binnen sechs Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses oder der Beendigung eines Dienstverhältnisses durch Zeitablauf gerichtlich geltend zu machen. Für Ansprüche nach §§17a bis 17c und 18b gilt die dreijährige Verjährungsfrist gemäß §1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+(2) Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach §18a sind binnen sechs Monaten, Ansprüche nach §19 infolge Belästigung nach §§8, 8a und 16 binnen eines Jahres mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach §19 infolge Belästigung nach §§8, 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach §18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
+(3) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß §18c Abs.1 oder §20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß §18c Abs.3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
+(4) Das Dienstrechtsverfahrensgesetz1984, BGBl. Nr.29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
+(5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs.1 bis 3.
+(6) Ansprüche nach §§17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40066914","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
@@ -386,12 +416,12 @@ Fristen
 - 5. die Kontaktfrauen (Frauenbeauftragten).
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40089088","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 22","id":"NOR40100118","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-1. Abschnitt
-Gleichbehandlungskommission
-Einrichtung
-§ 22. (1) Beim Bundeskanzleramt ist die Gleichbehandlungskommission des Bundes (in der Folge "Kommission" genannt) einzurichten.
+**1. Abschnitt**
+**Gleichbehandlungskommission**
+**Einrichtung**
+§ 22. (1) Beim Bundeskanzleramt ist die Gleichbehandlungskommission des Bundes (in der Folge „Kommission“ genannt) einzurichten.
 (2) Der Kommission gehören als Mitglieder an:
 - 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. zwei Personen, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben haben,
@@ -402,8 +432,9 @@ Einrichtung
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
 Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluss der rechtswissenschaftlichen Studien aufweisen.
 (3) Für jedes der in Abs. 2 Z 1 bis 5 genannten Mitglieder ist mindestens ein Ersatzmitglied zu bestellen.
-(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundesministerin oder vom Bundesminister für Frauen, Medien und öffentlichen Dienst, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
-(5) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundesministerin oder der Bundesminister für Frauen, Medien und öffentlichen Dienst die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen. Wiederbestellungen sind zulässig.
+(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundeskanzlerin oder vom Bundeskanzler, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
+(5) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundeskanzlerin oder der Bundeskanzler die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen.
+Wiederbestellungen sind zulässig.
 (6) Im Bedarfsfall ist die Kommission durch Neubestellung von Mitgliedern für den Rest der Funktionsdauer zu ergänzen.
 (7) Die oder der Vorsitzende des Senates I hat die Tätigkeit der Kommission zu koordinieren und insbesondere die Senate zu bilden.
 
@@ -417,9 +448,9 @@ Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluss der recht
 (2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der Rasse oder ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40089089","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 22b","id":"NOR40100119","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Zusammensetzung der Senate
+**Zusammensetzung der Senate**
 § 22b. (1) Jeder Senat hat aus der oder dem Vorsitzenden oder deren oder dessen Stellvertreterin oder Stellvertreter und weiteren Mitgliedern zu bestehen. Ein Mitglied kann auch beiden Senaten angehören.
 (2) Jedem Senat gehören als Mitglieder an:
 - 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
@@ -429,7 +460,7 @@ Zusammensetzung der Senate
 - 5. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
-(3) Die Bundesministerin oder der Bundesminister für Frauen, Medien und öffentlichen Dienst hat je ein Mitglied jedes Senates
+(3) Die Bundeskanzlerin oder der Bundeskanzler hat je ein Mitglied jedes Senates
 - 1. zur Vorsitzenden oder zum Vorsitzenden und
 - 2. zu deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen.
 
@@ -441,24 +472,24 @@ Zusammensetzung der Senate
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40093849","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 23a","id":"NOR40100121","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Gutachten
-§ 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der damit befasste Senat der Kommission ein Gutachten zu erstatten,
-- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16 oder
-- 2. ob eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d vorliegt.
+**Gutachten**
+§23a. (1) Auf Antrag einer der in Abs.2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
+- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§4 und 5 bis 8a, 13 und 14 bis 16 oder
+- 2. ob eine Verletzung des Frauenförderungsgebotes nach den §§11 und 11b bis 11d vorliegt.
 (2) Zur Antragstellung an die Kommission sind berechtigt:
 - 1. jede Bewerberin und jeder Bewerber um Aufnahme in ein Dienst- oder Ausbildungsverhältnis, und
 - 2. jede Dienstnehmerin und jeder Dienstnehmer, die oder der
-  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16,
-  - b) eine Benachteiligung nach § 20b oder
-  - c) eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d
+  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§4 und 5 bis 8a, 13 und 14 bis 16,
+  - b) eine Benachteiligung nach §20b oder
+  - c) eine Verletzung des Frauenförderungsgebotes nach den §§11 und 11b bis 11d
 behauptet,
 - 3. jede Arbeitsgruppe für Gleichbehandlungsfragen für ihren Ressortbereich,
 - 4. jede und jeder Gleichbehandlungsbeauftragte für ihren oder seinen Vertretungsbereich.
-(3) Betrifft ein Antrag gemäß Abs. 2 Z 3 oder 4 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
-(4) Betrifft ein Antrag nach Abs. 2 Z 1 oder 2 lit. a eine Diskriminierung im Sinne des 2. Hauptstückes des I. Teiles, hat die Antragstellerin oder der Antragsteller das Recht, sich durch eine Person ihres oder seines Vertrauens, insbesondere durch eine Vertreterin oder einen Vertreter einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag der von der Diskriminierung im Sinne des 2. Hauptstückes des I. Teiles betroffenen Person eine Vertreterin oder einen Vertreter einer von dieser Person namhaft gemachten Nichtregierungsorganisation als Auskunftsperson gemäß § 24 Abs. 4a beizuziehen.
-(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach §§ 8 und 8a binnen eines Jahres zulässig.
+(3) Betrifft ein Antrag gemäß Abs.2 Z3 oder 4 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
+(4) Die Antragstellerin oder der Antragsteller nach Abs.2 Z1 oder 2 hat das Recht, sich durch eine Person ihres oder seines Vertrauens, insbesondere durch eine Vertreterin oder einen Vertreter einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag der von der Diskriminierung betroffenen Person eine Vertreterin oder einen Vertreter einer von dieser Person namhaft gemachten Nichtregierungsorganisation als Auskunftsperson gemäß §24 Abs.4a beizuziehen.
+(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach §§8 und 8a binnen eines Jahres zulässig.
 (6) Sobald ein Verfahren bei der Kommission anhängig ist, hat die oder der Vorsitzende des befassten Senates hievon binnen zwei Wochen zu benachrichtigen:
 - 1. die Antragstellerin oder den Antragsteller,
 - 2. die Vertreterin oder den Vertreter des Dienstgebers, die oder der der Diskriminierung beschuldigt wird.
@@ -470,36 +501,34 @@ behauptet,
 - 2. sie oder ihn aufzufordern,
   - a) die Diskriminierung zu beenden und
   - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
-(9) Betreffen die Vorschläge nach Abs. 7 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
-1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 12a aufzunehmen.
-(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
+(9) Betreffen die Vorschläge nach Abs.8 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
+1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach §12a aufzunehmen.
+(10) Der befasste Senat hat Gutachten im Sinne des Abs.1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40100106","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40100122","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Geschäftsführung der Gleichbehandlungskommission
-§ 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
+**Geschäftsführung der Gleichbehandlungskommission**
+§24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
 (2) Ein Mitglied des Senates, das verhindert ist, seine Funktion auszuüben, ist durch sein Ersatzmitglied zu vertreten.
 (3) Der Senat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
-(4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
+(4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
 (5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-(6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundesministerin oder des Bundesministers für Frauen, Medien und öffentlichen Dienst näher zu regeln.
+(6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40066921","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40100124","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Verfahren vor der Gleichbehandlungskommission
+**Verfahren vor der Gleichbehandlungskommission**
 § 25. (1) Auf das Verfahren vor den Senaten der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
 (2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, dass eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4, 4a, 6 bis 8a, 13 Abs. 1 und 14 bis 16 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat darzulegen, dass
 - 1. bei Berufung auf § 4 oder § 13 Abs. 1 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass ein anderes von ihr oder ihm glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne des § 13b vorliegt,
 - 2. bei Berufung auf § 8, § 8a oder § 16 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass die von ihr oder ihm glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, dem befassten Senat der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, ist den Senaten der Kommission die Einsicht und Abschriftnahme (Ablichtung) in die für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenteile zu gestatten, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
-(5) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, soweit deren Einsichtnahme durch die Kommission
-- 1. eine Schädigung berechtigter Interessen einer Dienstnehmerin oder eines Dienstnehmers oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder
-- 2. den Zweck des Verfahrens beeinträchtigen würde.
+(4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, sind den Senaten der Kommission die Kopien der für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenbestandteile binnen drei Wochen zu übermitteln, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
+(5) Von der Übermittlung ausgenommen sind Aktenbestandteile, soweit deren Kenntnis durch die Kommission eine Schädigung berechtigter Interessen einer Dienstnehmerin oder eines Dienstnehmers oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
 (6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten hat jedes Mitglied eines Senates der Kommission gegenüber jedermann Stillschweigen zu bewahren.
 
 ## § 26
@@ -554,11 +583,11 @@ Verfahren vor der Gleichbehandlungskommission
 (3) Die Arbeitsgruppen können bei Bedarf der Leiterin oder dem Leiter der Zentralstelle bis Ende Jänner eines jeden Jahres einen schriftlichen Bericht über die Verwirklichung der Gleichbehandlung und Frauenförderung im Ressort im vorangegangenen Kalenderjahr vorlegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40089093","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40100123","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Geschäftsführung der Arbeitsgruppen
+**Geschäftsführung der Arbeitsgruppen**
 § 30. (1) Auf die Geschäftsführung der Arbeitsgruppen ist § 24 Abs. 1 bis 4 anzuwenden.
-(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundesministerin oder des Bundesministers für Frauen, Medien und öffentlichen Dienst näher zu regeln.
+(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (3) Für die Sacherfordernisse der Arbeitsgruppen und für die Besorgung ihrer Kanzleigeschäfte hat die jeweils zuständige Zentralstelle aufzukommen.
 
 ## § 31
@@ -569,17 +598,17 @@ Geschäftsführung der Arbeitsgruppen
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40089094","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40100120","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-4. Abschnitt
-Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen
-Einrichtung und Mitgliedschaft
-§ 32. (1) Beim Bundeskanzleramt ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge "Interministerielle Arbeitsgruppe" genannt) einzurichten.
+**4. Abschnitt**
+**Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen**
+**Einrichtung und Mitgliedschaft**
+§ 32. (1) Beim Bundeskanzleramt ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe“ genannt) einzurichten.
 (2) Der Interministeriellen Arbeitsgruppe gehören als Mitglieder an:
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen sowie
 - 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten.
 (3) Die im Abs. 2 Z 2 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
-(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister für Frauen, Medien und öffentlichen Dienst zu führen.
+(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundeskanzlerin oder der Bundeskanzler zu führen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40052865","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -610,10 +639,10 @@ Einrichtung und Mitgliedschaft
 (3) Die Kontaktfrauen (Frauenbeauftragten) sind auf die Dauer von fünf Jahren zu bestellen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40089096","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 36","id":"NOR40100125","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
 
-Aufgaben der Kontaktfrauen (Frauenbeauftragten)
-§ 36. (1) Die Kontaktfrauen (Frauenbeauftragten) haben sich mit den die Gleichbehandlung und Frauenförderung in ihrer Dienststelle betreffenden Fragen im Sinne des 1. Hauptstück des I. Teiles dieses Bundesgesetzes zu befassen.
+**Aufgaben der Kontaktfrauen (Frauenbeauftragten)**
+§ 36. (1) Die Kontaktfrauen (Frauenbeauftragten) haben sich mit den die Gleichbehandlung und Frauenförderung in ihrer Dienststelle betreffenden Fragen im Sinne des 1. Hauptstückes des I. Teiles dieses Bundesgesetzes zu befassen.
 (2) Die Kontaktfrauen (Frauenbeauftragten) haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Dienstnehmerinnen entgegenzunehmen und die Dienstnehmerinnen ihrer Dienststelle zu beraten und zu unterstützen.
 (3) Gegenstand der Beratung und Unterstützung gemäß Abs. 2 ist
 - 1. die Information der Dienstnehmerinnen über ihre Rechte,
@@ -751,6 +780,12 @@ tritt.
 (5) Die nach § 26 Abs. 4 in der bis zum Ablauf des 30. Juni 2004 geltenden Fassung bestellten Gleichbehandlungsbeauftragten und deren Stellvertreterinnen und Stellvertreter gelten ab 1. Juli 2004 bis zum Ablauf ihrer Funktionsdauer als nach § 26 in der ab 1. Juli 2004 geltenden Fassung bestellte Gleichbehandlungsbeauftragte und Stellvertreterinnen und Stellvertreter.
 (6) Die nach § 32 in der bis zum Ablauf des 30. Juni 2004 geltenden Fassung bestellten Mitglieder der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen gelten ab 1. Juli 2004 bis zum Ablauf ihrer Funktionsdauer als nach § 32 in der ab 1. Juli 2004 geltenden Fassung bestellte Mitglieder der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 (7) Die nach § 35 in der bis zum Ablauf des 30. Juni 2004 geltenden Fassung bestellten Kontaktfrauen gelten ab 1. Juli 2004 bis zum Ablauf ihrer Funktionsdauer als nach § 35 in der ab 1. Juli 2004 geltenden Fassung bestellte Kontaktfrauen.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40100126","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+
+**Übergangsbestimmung für die Vertretung von Frauen in Kommissionen**
+§ 45a. Auf die Zusammensetzung von am 1. September 2008 bestehenden nach Dienstrechtsvorschriften vorgesehenen Kommissionen ist bis zum Ablauf der Funktionsdauer ihrer Mitglieder § 10 in der bis zum Ablauf des 31. August 2008 geltenden Fassung anzuwenden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40052878","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
