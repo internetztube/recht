@@ -2028,7 +2028,7 @@ L 3 259,3 272,1 296,4 323,1 350,2
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40093461","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 61","id":"NOR40093462","since":"2008-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Überschreitet der Lehrer durch
@@ -2069,16 +2069,15 @@ Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für d
 - 4. 37,5% für eine Nachtdienststunde an Sonn- und Feiertagen.
 Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstalt geleistet, erhöht sich der gemäß Z 2 oder 4 vorgesehene Prozentsatz auf das 1,5fache Ausmaß.
 (8b) Abweichend von Abs. 8 gebührt in Fällen, in denen pro Tag mehr als drei Vertretungsstunden in Form eines Blockunterrichts (einschließlich der dafür notwendigen Vor- und Nachbereitung) durch einen für den betreffenden Unterrichtsgegenstand unterrichtsberechtigten Lehrer gehalten werden, nicht die Vergütung gemäß Abs. 8, sondern die Vergütung gemäß Abs. 1 bis 4.
-(9) Ist der Lehrer nach den dienstrechtlichen Bestimmungen zu nicht gesondert zu vergütenden Supplierungen verpflichtet (Supplierverpflichtung, insbesondere auch eine solche nach § 4 Abs. 2 BLVG), sind die in einer Woche geleisteten Vertretungsstunden der Reihe nach wie folgt zu berücksichtigen:
+(9) Ist der Lehrer nach den dienstrechtlichen Bestimmungen zu nicht gesondert zu vergütenden Supplierungen verpflichtet (Supplierverpflichtung), sind die in einer Woche geleisteten Vertretungsstunden der Reihe nach wie folgt zu berücksichtigen:
 - 1. Zunächst ist die gemäß Abs. 8 von einer Vergütung ausgenommene Vertretungsstunde der betreffenden Kalenderwoche zu erfüllen.
 - 2. Darüber hinaus geleistete Vertretungsstunden zählen auf die sich aus Leitungsfunktionen ergebende Supplierverpflichtung so lange, bis diese hinsichtlich der betreffenden Woche erfüllt ist.
-- 3. Darüber hinaus geleistete Vertretungsstunden zählen so lange auf die Supplierverpflichtung nach § 4 Abs. 2 BLVG, bis diese hinsichtlich des betreffenden Schuljahres erfüllt ist.
-- 4. Darüber hinaus geleistete Vertretungsstunden sind nach Abs. 8 zu vergüten.
-(10) Vertretungsstunden gemäß Abs. 9 Z 3 sind auf die Supplierverpflichtung als Stunden einer zwanzigstündigen Lehrverpflichtung anzurechnen. Die Supplierverpflichtung gilt hinsichtlich des betreffenden Schuljahres als erfüllt, sobald sie weniger als eine Stunde einer zwanzigstündigen Lehrverpflichtung beträgt.
+- 3. Darüber hinaus geleistete Vertretungsstunden sind nach Abs. 8 zu vergüten.
+(10) Die Supplierverpflichtung gilt hinsichtlich des betreffenden Schuljahres als erfüllt, sobald sie weniger als eine Stunde einer zwanzigstündigen Lehrverpflichtung beträgt.
 (11) Stunden einer Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung gemäß dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, und einer Abschlussprüfung gelten unter den Voraussetzungen des Abs. 8 erster Satz als Vertretungsstunden im Sinne der Abs. 8 bis 10.
 (12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
-1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1. 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der
-herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
+- 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
+- 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40093464","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2093,7 +2092,7 @@ Vergütung für die Führung der Klassenvorstandsgeschäfte
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40093465","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 61b","id":"NOR40093466","since":"2008-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
 Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2127,7 +2126,7 @@ b) für Lehrer der übrigen Verwendungsgruppen ....... 37,8 €.
 - 3. mit mindestens 30 Klassen Tätigkeiten im Ausmaß von drei Wochenstunden
 - 4. mit mindestens 40 Klassen Tätigkeiten im Ausmaß von vier Wochenstunden
 der Lehrverpflichtungsgruppe II einem Lehrer oder mehreren Lehrern zuweisen. Für diese Tätigkeiten gebührt ausschließlich eine Vergütung in der in Abs. 1 Z 1 vorgesehenen Höhe. Ferner kann der Schulleiter unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der für die betreffende Schule nach den vorstehenden Bestimmungen vorgesehenen Tätigkeiten vornehmen. Der Schulleiter hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
-(3) Der zuständige Bundesminister hat entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
+(3) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
 - 1. Nebenleistungen, die in keinem inhaltlichen Zusammenhang mit den nach dem Bundeslehrer-Lehrverpflichtungsgesetz durch Einrechnungen in die Lehrverpflichtung abzugeltenden Nebenleistungen stehen,
 - 2. Nebenleistungen, die in der Verwaltung einer Schüler-, Lehrer- oder Fachbücherei bestehen,
 - 3. sonstige Nebenleistungen, die in einem Ausmaß bemessen sind, das höchstens einer Einrechnung von zwei Wochenstunden der Lehrverpflichtungsgruppe II in die Lehrverpflichtung entspricht, und die Nebenleistungen, die im § 3 Abs. 1 Z 2 und 3 und im § 4 der Verordnung über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973, in der am 1. Oktober 2000 geltenden Fassung geregelt sind.
