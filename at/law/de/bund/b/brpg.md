@@ -13,18 +13,20 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40067458","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40100901","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
 - 1. Lehrabschlussprüfung gemäß § 21 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969,
 - 2. Facharbeiterprüfung gemäß § 7 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
 - 3. mindestens dreijährige mittlere Schule,
-- 4. Krankenpflegeschule oder Schule für Gesundheits- und Krankenpflege,
-- 5. mindestens 30 Monate umfassende Schule für den medizinisch-technischen Fachdienst,
+- 4. mindestens dreijährige Ausbildung nach dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
+- 5. mindestens 30 Monate umfassende Ausbildung nach dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
 - 6. Meisterprüfung gemäß § 20 der Gewerbeordnung 1994, BGBl. Nr. 194,
 - 7. Befähigungsprüfung gemäß § 22 der Gewerbeordnung 1994, BGBl. Nr. 194,
-- 8. land- und forstwirtschaftliche Meisterprüfung gemäß § 12 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990.
+- 8. land- und forstwirtschaftliche Meisterprüfung gemäß § 12 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
+- 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
+- 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform der genannten Schularten.
 (2) Zu den mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen zählen insbesondere die Berechtigung zum Besuch von Kollegs, Akademien, Fachhochschul-Studiengängen, Hochschulen und Universitäten sowie die Erfüllung der Ernennungserfordernisse gemäß Z 2.11 der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333.
 (3) Die Berufsreifeprüfung ist eine Externistenprüfung im Sinne des § 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in seiner jeweils geltenden Fassung. Soweit im Folgenden nicht anderes bestimmt wird, gelten die Vorschriften über Externistenprüfungen.
 
@@ -34,30 +36,34 @@ language_status: "official"
 § 2. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067460","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40100902","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Inhalt und Umfang der Berufsreifeprüfung**
 § 3. (1) Die Berufsreifeprüfung umfaßt folgende Teilprüfungen:
-- 1. Deutsch: eine fünfstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule;
+- 1. Deutsch: eine fünfstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule und eine mündliche Prüfung bestehend aus einer Präsentation der schriftlichen Klausurarbeit und Diskussion derselben;
 - 2. Mathematik (bzw. Mathematik und angewandte Mathematik): eine vierstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 3. Lebende Fremdsprache: nach Wahl des Prüfungskandidaten eine fünfstündige schriftliche Klausurarbeit oder eine mündliche Prüfung mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 4. Fachbereich: eine fünfstündige schriftliche Klausurarbeit über ein Thema aus dem Berufsfeld des Prüfungskandidaten (einschließlich des fachlichen Umfeldes) und eine diesbezügliche mündliche Prüfung mit dem Ziel einer Auseinandersetzung auf höherem Niveau.
+(1a) Die mündliche Prüfung gemäß Abs. 1 Z 1 entfällt für Prüfungskandidaten, welche die schriftliche Teilprüfung gemäß Abs. 1 Z 4 in Form einer projektorientierten Arbeit ablegen.
 (2) Die Prüfung gemäß Abs. 1 Z 3 bzw. Z 4 entfällt für Personen, die eine nach Inhalt, Prüfungsform, Prüfungsdauer und Niveau gleichwertige Prüfung erfolgreich abgelegt haben. Der zuständige Bundesminister hat durch Verordnung jene Meister-, Befähigungs- und sonstigen Prüfungen festzulegen, die diesen Anforderungen entsprechen.
-(3) Die Teilprüfung gemäß Abs. 1 Z 4 kann auch über ein Thema abgelegt werden, das sowohl der beruflichen Tätigkeit des Prüfungskandidaten als auch dem Ausbildungsziel einer berufsbildenden höheren Schule zugeordnet werden kann.
+(3) Die Teilprüfung gemäß Abs. 1 Z 4 kann
+- 1. auch über ein Thema abgelegt werden, das sowohl der beruflichen Tätigkeit des Prüfungskandidaten als auch dem Ausbildungsziel einer berufsbildenden höheren Schule zugeordnet werden kann, oder
+- 2. an Stelle der fünfstündigen schriftlichen Klausurarbeit auch in Form einer projektorientierten Arbeit (einschließlich einer Präsentation und Diskussion unter Einbeziehung des fachlichen Umfeldes) auf höherem Niveau abgelegt werden (Projektarbeit).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40067461","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40100903","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Zulassung zur Berufsreifeprüfung**
 § 4. (1) Das Ansuchen um Zulassung zur Berufsreifeprüfung ist bei der öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schule einzubringen, vor deren Prüfungskommission der Prüfungskandidat die Berufsreifeprüfung abzulegen wünscht. An der Schule müssen die für die abzulegenden Teilprüfungen erforderlichen Fachprüfer zur Verfügung stehen.
 (2) Das Ansuchen hat zu enthalten:
 - 1. den Nachweis der persönlichen Voraussetzungen gemäß § 1 Abs. 1 sowie des Geburtsdatums,
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 52/2000)
-- 3. die Wahl, ob die Teilprüfung „Lebende Fremdsprache” (§ 1 Abs. 1 Z 3) schriftlich oder mündlich abgelegt wird,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 52/2000)
+- 3. die Wahl, ob die Teilprüfung „Lebende Fremdsprache“ (§ 1 Abs. 1 Z 3) schriftlich oder mündlich abgelegt wird,
 - 4. Angaben zur Teilprüfung aus dem Fachbereich (§ 3 Abs. 1 Z 4),
-- 5. gegebenenfalls den Antrag auf Anerkennung von Prüfungen gemäß § 8b sowie
-- 6. den beabsichtigten Zeitpunkt der Ablegung der Berufsreifeprüfung (der Teilprüfungen).
-(3) Der Prüfungskandidat darf zur ersten Teilprüfung nicht vor Vollendung des 17. Lebensjahres und zur letzten Teilprüfung nicht vor Vollendung des 19. Lebensjahres antreten. Abweichend von § 1 Abs. 1 darf zu einer Teilprüfung bereits vor erfolgreichem Abschluß der in § 1 Abs. 1 genannten Ausbildung angetreten werden. Bei vierjährigen Lehrberufen darf darüber hinaus im letzten Lehrjahr zu einer weiteren Teilprüfung gemäß § 3 Abs. 1 Z 1 bis 3 oder in unmittelbarem Anschluss an die erfolgreiche Ablegung der Lehrabschlussprüfung (unter sinngemäßer Anwendung des § 8a und des § 11 Abs. 1) zur Teilprüfung über den Fachbereich angetreten werden.
+- 5. gegebenenfalls die in Aussicht genommene Anerkennung von Prüfungen gemäß § 8b Abs. 1 und 2 sowie
+- 6. den beabsichtigten Zeitpunkt der vor der Prüfungskommission (§ 5) abzulegenden Teilprüfungen der Berufsreifeprüfung.
+Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in Form einer Projektarbeit gemäß § 3 Abs. 3 Z 2 können die Angaben gemäß Z 4 auch einen Vorschlag für die Themenstellung und die inhaltliche Abgrenzung des fachlichen Umfeldes der Projektarbeit enthalten. Die Festlegung der Themenstellung und des fachlichen Umfeldes erfolgt auf Antrag und in Abstimmung mit dem Zulassungswerber durch den Vorsitzenden der Prüfungskommission (Abs. 4).
+(3) Der Prüfungskandidat darf zur letzten Teilprüfung nicht vor Vollendung des 19. Lebensjahres antreten. Abweichend von § 1 Abs. 1 darf der Prüfungskandidat zu höchstens drei Teilprüfungen bereits vor erfolgreichem Abschluss einer der in § 1 Abs. 1 genannten Ausbildungen bzw. Prüfungen antreten. Bei vierjährigen Lehrberufen kann die Teilprüfung über den Fachbereich unter sinngemäßer Anwendung des § 8a und des § 11 Abs. 1 auch im Rahmen der Lehrabschlussprüfung abgelegt werden.
 (4) Über die Zulassung hat der Vorsitzende der Prüfungskommission zu entscheiden.
 (5) Nach der Zulassung zur Berufsreifeprüfung ist ein Wechsel der Prüfungskommission nicht mehr zulässig.
 
@@ -70,56 +76,57 @@ language_status: "official"
 (3) Die Prüfer für die einzelnen Teilprüfungen sind vom Vorsitzenden (Abs. 2 erster Satz) zu bestellen. Bei Ablegung von Teilprüfungen im Rahmen einer Reifeprüfung gemäß § 6 Abs. 3 sind Lehrer zu Prüfern zu bestellen, die bereits der Reifeprüfungskommission angehören.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40067462","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40100904","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Durchführung der Prüfung**
 § 6. (1) Die Teilprüfungen können nach Wahl des Prüfungskandidaten gemeinsam zu einem Termin oder getrennt abgelegt werden. Die Festlegung der Prüfungstermine hat durch den Vorsitzenden zu erfolgen, wobei Wünschen des Prüfungskandidaten nach Möglichkeit zu entsprechen ist.
-(1a) Die Teilprüfungen der Berufsreifeprüfung sind innerhalb von drei Jahren, gerechnet vom Zeitpunkt der Zulassung (§ 4 Abs. 4), nach den zu diesem Zeitpunkt geltenden Lehrplan- und Prüfungsvorschriften, danach nach den jeweils geltenden Vorschriften abzulegen.
+(1a) Die Teilprüfungen der Berufsreifeprüfung sind innerhalb von fünf Jahren, gerechnet vom Zeitpunkt der Zulassung (§ 4 Abs. 4), nach den zu diesem Zeitpunkt geltenden Lehrplan- und Prüfungsvorschriften, danach nach den jeweils geltenden Vorschriften abzulegen.
 (2) Die Ablegung der mündlichen Prüfung(en) hat vor der Prüfungskommission (§ 5) zu erfolgen. Für die Beaufsichtigung während der schriftlichen Prüfung hat der Vorsitzende der Prüfungskommission Vorsorge zu treffen. Die Prüfungskommission kann die Prüfung auch am Standort einer Berufsschule oder einer mittleren Schule durchführen.
 (3) Die Teilprüfungen können auch im Rahmen einer Reifeprüfung an der Schule, bei der sich der Prüfungswerber angemeldet hat, abgelegt werden.
 (4) Die mündliche Prüfung ist öffentlich. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40067463","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40100905","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Beurteilung und Wiederholung der Teilprüfungen**
-§ 7. (1) Der Vorsitzende der Prüfungskommission für die einzelnen Teilprüfungen hat die allfällige schriftliche und die allfällige mündliche Prüfung nach Abgabe eines Beurteilungsvorschlages durch den Prüfer zu beurteilen und eine Gesamtbeurteilung für die Teilprüfung auszusprechen. Die Beurteilungsstufen sind: „Sehr gut”, „Gut”, „Befriedigend”, „Genügend” und „Nicht genügend”. Grundlage für die Beurteilung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, die hiebei gezeigte Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten des Prüfungsgebietes, die Eigenständigkeit im Denken und in der Anwendung des Inhaltes des Prüfungsgebietes sowie die Erreichung der Bildungs- und Lehraufgabe sowie der Lernziele des betreffenden Prüfungsgebietes.
+§ 7. (1) Der Vorsitzende der Prüfungskommission für die einzelnen Teilprüfungen hat die allfällige schriftliche und die allfällige mündliche Prüfung nach Abgabe eines Beurteilungsvorschlages durch den Prüfer zu beurteilen und eine Gesamtbeurteilung für die Teilprüfung auszusprechen. Die Beurteilungsstufen sind: „Sehr gut“, „Gut“, „Befriedigend“, „Genügend“ und „Nicht genügend“. Grundlage für die Beurteilung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, die dabei gezeigte Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten des Prüfungsgebietes, die Eigenständigkeit im Denken und in der Anwendung des Inhaltes des Prüfungsgebietes, die Erreichung der Bildungs- und Lehraufgabe sowie der Lernziele des betreffenden Prüfungsgebietes und die im Rahmen der Präsentation und Diskussion (§ 3 Abs. 1 Z 1 und 4) nachgewiesenen Kompetenzen in der Ausdrucks- und Diskursfähigkeit in der deutschen Sprache.
 (2) Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig. Die Teilprüfung ist zu beurteilen.
 (3) Vorgetäuschte Leistungen sind nicht zu beurteilen.
 (4) Nicht bestandene Teilprüfungen oder Teilprüfungen, die gemäß Abs. 3 nicht beurteilt wurden, dürfen jeweils nach Ablauf von drei Monaten höchstens zweimal wiederholt werden.
-(5) Über die Gesamtbeurteilung der einzelnen Teilprüfungen ist ein Zeugnis auszustellen, wobei im Zeugnis über die Fachprüfung gemäß § 3 Abs. 1 Z 4 die Themenstellung dieser Prüfung anzugeben sind. Zeugnisse über die einzelnen Teilprüfungen sind nicht auszustellen, sofern alle Teilprüfungen im Rahmen eines Prüfungstermines abgelegt werden und sofort ein Zeugnis über die Berufsreifeprüfung gemäß § 9 ausgestellt werden kann.
+(5) Über die Gesamtbeurteilung der einzelnen Teilprüfungen ist ein Zeugnis auszustellen, wobei im Zeugnis über die Teilprüfung im Fachbereich gemäß § 3 Abs. 1 Z 4 die Themenstellung dieser Prüfung und im Falle der Ablegung der Teilprüfung über den Fachbereich in Form einer projektorientierten Arbeit gemäß § 3 Abs. 3 Z 2 das Thema der Projektarbeit anzugeben ist. Zeugnisse über die einzelnen Teilprüfungen sind nicht auszustellen, sofern alle Teilprüfungen im Rahmen eines Prüfungstermines abgelegt werden und sofort ein Zeugnis über die Berufsreifeprüfung gemäß § 9 ausgestellt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40067464","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40100906","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung**
-§ 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, kann der zuständige Bundesminister einen Lehrgang als zur Vorbereitung auf die Berufsreifeprüfung geeignet anerkennen. Die Anerkennung hat zu erfolgen, wenn der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her jenen von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schulen gleichwertig ist und die Vortragenden sowie die Prüfer über eine facheinschlägige, zum Unterricht nach den Anforderungen einer berufsbildenden höheren Schule befähigende Qualifikation verfügen.
+§ 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit kann der zuständige Bundesminister einen Lehrgang als zur Vorbereitung auf die Berufsreifeprüfung geeignet anerkennen. Die Anerkennung hat zu erfolgen, wenn der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her jenen von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schulen gleichwertig ist und die Vortragenden sowie die Prüfer über eine facheinschlägige, zum Unterricht nach den Anforderungen einer berufsbildenden höheren Schule befähigende Qualifikation verfügen. Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkeit der Abschlüsse erforderlich ist, kompetenzbasierte Curricula für die Vorbereitung zu den einzelnen Teilprüfungen verordnen, welche den anerkannten Lehrgängen zu Grunde zu legen sind.
 (2) Die Anerkennung des Lehrgangs als zur Vorbereitung auf die Berufsreifeprüfung geeignet erfolgt im Hinblick auf den eingereichten, einer gesetzlich geregelten höheren Schulart zuordenbaren, Lehr- oder Studienplan auf die Dauer von höchstens fünf Jahren und ist bei Änderung oder Neuerlassung desselben neu zu beantragen.
-(3) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist der Landesschulrat zu hören. Die Anerkennung ist gemeinsam mit dem dem anerkannten Lehrgang zu Grunde liegenden Lehr- oder Studienplan an der Einrichtung der Erwachsenenbildung auf geeignete Weise kund zu machen.
+(3) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist der Landesschulrat zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan oder mit dem verordneten Curriculum, der bzw. das dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40067465","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 8a","id":"NOR40100907","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Durchführung der Prüfungen an Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung**
-§ 8a. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten mit einschlägigen Erfahrungen in der Durchführung von abschließenden Prüfungen statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Der Landesschulrat hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten des öffentlichen Schulwesens mit der Vorsitzführung zu betrauen.
+§ 8a. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten mit einschlägigen Erfahrungen in der Durchführung von abschließenden Prüfungen statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Der Landesschulrat hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten des öffentlichen Schulwesens mit der Vorsitzführung zu betrauen. Auf Antrag eines Rechtsträgers gemäß § 8 Abs. 1 hat der Landesschulrat auch fachkundige Experten des öffentlichen Schulwesens als Prüfer beizustellen.
 (2) Der Prüfung sind die Lehr- oder Studienpläne des anerkannten Lehrganges zu Grunde zu legen. Sie hat unter sinngemäßer Anwendung der Prüfungsordnung der entsprechenden höheren Schulart zu erfolgen. Die Beurteilung jeder einzelnen Teilprüfung erfolgt durch den Prüfer im Einvernehmen mit dem Vorsitzenden. Eine Wiederholung nicht bestandener oder nicht beurteilter Teilprüfungen darf frühestens nach Ablauf von drei Monaten erfolgen.
-(3) Die Einrichtungen der Erwachsenenbildung haben gemeinsam mit dem Vorsitzenden (Abs. 1) unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
-(4) Gleichzeitig mit dem Vorschlag des für die Vorsitzführung in Aussicht genommenen fachkundigen Experten (Abs. 1) sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Findet der Landesschulrat die vorgelegten Aufgabenstellungen im Hinblick auf den für das Prüfungsgebiet maßgeblichen Lehrplan und im Hinblick auf die geforderte Gleichwertigkeit ungeeignet, hat er unter Setzung einer angemessenen Frist die Vorlage neuer Aufgabenstellungen zu verlangen. Die Aufgabenstellungen der mündlichen Teilprüfungen sind dem Vorsitzenden am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(3) Die Rechtsträger gemäß § 8 Abs. 1 haben gemeinsam mit dem Vorsitzenden (Abs. 1) unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
+(4) Gleichzeitig mit dem Vorschlag des für die Vorsitzführung in Aussicht genommenen fachkundigen Experten (Abs. 1) sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten und die Themenstellungen der Projektarbeiten einschließlich der Abgrenzung des fachlichen Umfeldes gemäß § 3 Abs. 3 Z 2 zu übermitteln. Findet der Landesschulrat die vorgelegten Aufgabenstellungen im Hinblick auf den für das Prüfungsgebiet maßgeblichen Lehrplan und im Hinblick auf die geforderte Gleichwertigkeit ungeeignet, hat er unter Setzung einer angemessenen Frist die Vorlage neuer Aufgabenstellungen zu verlangen. Die Aufgabenstellungen der mündlichen Teilprüfungen sind dem Vorsitzenden am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(5) Nicht bestandene Abschlussprüfungen oder Abschlussprüfungen, die wegen vorgetäuschter Leistungen nicht beurteilt wurden, dürfen jeweils nach Ablauf von drei Monaten höchstens zweimal wiederholt werden.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40067466","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 8b","id":"NOR40100908","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Anerkennung von Prüfungen**
 § 8b. (1) Gemäß § 8a erfolgreich abgelegte Abschlussprüfungen an anerkannten Lehrgängen (§ 8) sind als Teilprüfungen der Berufsreifeprüfung im entsprechenden Fach anzuerkennen.
-(2) Erfolgreich abgelegte Prüfungen (Teilprüfungen) im Rahmen einer abschließenden Prüfung an einer höheren Schule sowie im Rahmen eines Studiums an einer Akademie für Sozialarbeit, an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, an einem Fachhochschul-Studiengang oder an einer Universität sind als Teilprüfungen der Berufsreifeprüfung anzuerkennen, sofern sie im Inhalt und der Dauer zumindest den im § 3 Abs. 1 Z 1 bis 4 vorgesehenen Erfordernissen entsprechen.
+(2) Erfolgreich abgelegte Prüfungen (Teilprüfungen) im Rahmen einer abschließenden Prüfung an einer höheren Schule sowie im Rahmen eines Studiums an einer Akademie für Sozialarbeit, an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, an einem Fachhochschul-Studiengang an einer Pädagogischen Hochschule oder an einer Universität sind als Teilprüfungen der Berufsreifeprüfung anzuerkennen, sofern sie im Inhalt und der Dauer zumindest den im § 3 Abs. 1 Z 1 bis 4 vorgesehenen Erfordernissen entsprechen.
 (3) Bei Anerkennung von Prüfungen gemäß Abs. 1 und 2 sind die diesbezüglichen Prüfungsunterlagen oder deren Kopien zusammen mit den sonstigen Unterlagen für die Berufsreifeprüfung bei der in § 4 Abs. 1 genannten Schule aufzubewahren.
 (4) Die Anerkennung von Prüfungen gemäß Abs. 1 und 2 ist nur in dem Maß zulässig, als zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 5) abzulegen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40067467","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40100909","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Gesamtbeurteilung der Berufsreifeprüfung**
-§ 9. Die Gesamtbeurteilung der Berufsreifeprüfung hat auf „Bestanden” zu lauten, wenn - gegebenenfalls unter Einbeziehung von Anerkennungen gemäß § 8b - alle Teilprüfungen beurteilt wurden, und keine Beurteilung auf „Nicht genügend” lautet. In diesem Fall ist ein Zeugnis über die Berufsreifeprüfung auszustellen. Im Berufsreifeprüfungszeugnis sind die Beurteilungen der Teilprüfungen sowie die Themenstellungen der Teilprüfung gemäß § 3 Abs. 1 Z 4 anzuführen. Ferner sind allfällige Anerkennungen gemäß § 8b zu vermerken.
+§ 9. Die Gesamtbeurteilung der Berufsreifeprüfung hat auf „Bestanden“ zu lauten, wenn gegebenenfalls unter Einbeziehung von Anerkennungen gemäß § 8b alle Teilprüfungen beurteilt wurden, und keine Beurteilung auf „Nicht genügend“ lautet. In diesem Fall ist ein Zeugnis über die Berufsreifeprüfung auszustellen. Im Zeugnis über die Berufsreifeprüfung (§ 9a) sind die Beurteilungen der Teilprüfungen sowie die Themenstellungen der Teilprüfung gemäß § 3 Abs. 1 Z 4 und im Falle der Ablegung der Teilprüfung über den Fachbereich in Form einer projektorientierten Arbeit gemäß § 3 Abs. 3 Z 2 das Thema der Projektarbeit anzuführen. Ferner sind allfällige Anerkennungen gemäß § 8b zu vermerken.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40067468","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
@@ -135,10 +142,10 @@ language_status: "official"
 § 10. Auf das Verfahren betreffend die Zulassung zur Berufsreifeprüfung, die Anerkennung von Prüfungen und die Berufung gegen eine nicht bestandene Teilprüfung der Berufsreifeprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, daß die Berufung innerhalb von zwei Wochen mit einem begründeten Berufungsantrag beim Vorsitzenden der Prüfungskommission einzubringen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40067469","since":"2006-03-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40100910","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
 
 **Abgeltung für die Prüfungstätigkeit**
-§ 11. (1) Dem Vorsitzenden, den Prüfern und dem Schriftführer der an öffentlichen Schulen eingerichteten Prüfungskommissionen sowie dem vom Landesschulrat gemäß § 8a Abs. 1 letzter Satz bestellten Vorsitzenden, sofern er aus dem öffentlichen Schulwesen kommt, gebührt eine Abgeltung gemäß dem Bundesgesetz über die Abgeltung für Prüfungstätigkeiten im Bereich des Schulwesens mit Ausnahme des Hochschulwesens und über die Entschädigung der Mitglieder von Gutachterkommissionen gemäß § 15 des Schulunterrichtsgesetzes, BGBl. Nr. 314/1976, nach Maßgabe der für Externistenreifeprüfungen vorgesehenen Abgeltung.
+§ 11. (1) Dem Vorsitzenden, den Prüfern und dem Schriftführer der an öffentlichen Schulen eingerichteten Prüfungskommissionen sowie dem vom Landesschulrat gemäß § 8a Abs. 1 bestellten Vorsitzenden und Prüfern, sofern sie aus dem öffentlichen Schulwesen kommen, gebührt eine Abgeltung gemäß dem Bundesgesetz über die Abgeltung für Prüfungstätigkeiten im Bereich des Schulwesens mit Ausnahme des Hochschulwesens und über die Entschädigung der Mitglieder von Gutachterkommissionen gemäß § 15 des Schulunterrichtsgesetzes, BGBl. Nr. 314/1976, nach Maßgabe der für Externistenreifeprüfungen vorgesehenen Abgeltung. Dabei gilt die in Form einer Projektarbeit (§ 3 Abs. 3 Z 2) abgelegte Teilprüfung im Rahmen der Prüfung über den Fachbereich als schriftliche Klausurarbeit im Sinne der zitierten Bestimmung.
 (2) Bei Ablegung der (Teil)Prüfung an einer öffentlichen Schule hat der Prüfungskandidat vor Antritt zur Prüfung eine Prüfungsgebühr in der Höhe der gemäß Abs. 1 vorgesehenen Prüfungstaxen zu entrichten. Bei Ablegung von Teilprüfungen im Rahmen von anerkannten Lehrgängen bzw. im Rahmen der Lehrabschlussprüfung über vierjährige Lehrberufe hat der Berufsreifeprüfungsabsolvent vor Antritt zur Prüfung eine Prüfungsgebühr in der Höhe der für die Vorsitzführung gemäß Abs. 1 vorgesehenen Prüfungstaxe zu entrichten.
 
 ## § 11a
@@ -146,6 +153,12 @@ language_status: "official"
 
 **Geltung und Wirksamkeit anderer Rechtsvorschriften**
 § 11a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40100911","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 118/2008**
+§ 11b. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 118/2008 bereits zur Berufsreifeprüfung zugelassen wurden, sind berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2008 zu begehren. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 118/2008 noch nicht zugelassene Prüfungskadidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2008 den Antrag zu stellen, die Berufsreifeprüfung nach der am 31. August 2008 geltenden Rechtslage zu absolvieren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40100912","since":"2008-08-09","amended_by":"BGBl. I Nr. 118/2008"} -->
