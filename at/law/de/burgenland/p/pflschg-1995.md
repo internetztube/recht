@@ -61,7 +61,7 @@ language_status: "official"
 (4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007952","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 5","id":"LBG40008809","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 5**
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes; schulautonome Gruppenbildung und Festlegung von Eröffnungs- und Teilungszahlen**
@@ -72,7 +72,7 @@ language_status: "official"
 (5) Zur Erreichung der Mindestanzahl können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden; auch in diesem Fall darf die für die betreffende Schulart geltende Klassenschülerhöchstzahl nicht überschritten werden. Wird dennoch die für die alternativen Pflichtgegenstände Technisches Werken und Textiles Werken an der Hauptschule und den Sonderschulen mit dem Lehrplan der Hauptschule vorgesehene Mindestanzahl nicht erreicht, kann ein solcher Unterrichtsgegenstand geführt werden, wenn sich mindestens ein Drittel der Schüler einer Klasse anmeldet.
 (6) Abweichend von den Bestimmungen des Abs. 1 bis 5 können ein alternativer Pflichtgegenstand, ein Freigegenstand, eine unverbindliche Übung und ein Förderunterricht bei einer geringeren Schülerzahl abgehalten werden, wenn hiefür die räumlichen und personellen Voraussetzungen gegeben sind. Gleiches gilt für die Bildung von Gruppen, wobei auch solche Unterrichtsgegenstände in Gruppen geführt werden können, für die eine Gruppenbildung nicht vorgesehen ist. Solange keine Bedenken im Hinblick auf die Sicherheit der Schüler bestehen, kann dieser Unterricht auch bei einer höheren Schülerzahl erteilt oder von einer Gruppenteilung Abstand genommen werden. In gleicher Weise ist bei den Schülermindestzahlen vorzugehen, ab denen ein Förderunterricht nach Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen wäre.
 (7) Die Entscheidung nach Abs. 6 obliegt dem Klassenforum (Schulgemeinschaftsausschuß). Schulautonome Gruppenbildungen und Festlegungen der Eröffnungs- und Teilungszahlen sind nur insoweit zulässig, als dadurch die Planstellensituation an der betreffenden Schule und der Stellenplan der Landeslehrer keine Veränderungen oder sonstige Beeinträchtigungen erfahren und den Maßnahmen ein pädagogisches Konzept zu Grunde liegt.
-(8) In den Schuljahren 2006/2007 und 2007/2008 können in der Vorschulstufe sowie in den ersten vier Schulstufen für mindestens acht als außerordentlich aufgenommene Schülerinnen oder Schüler Sprachförderkurse im Sinne der § 9 Abs. 4 und § 10 Abs. 5 Schulorganisationsgesetz, BGBl. Nr. 242/1962 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 113/2006, eingerichtet werden. Diese Sprachförderkurse dauern höchstens ein Jahr und können auch schulstufen- oder schulübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet nach Maßgabe des hiefür verfügbaren Lehrpersonals der Landesschulrat.
+(8) In den Schuljahren 2008/09 und 2009/10 können an öffentlichen Volksschulen, Hauptschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 1 Abs. 3 sind, Sprachförderkurse für mindestens acht als außerordentlich aufgenommene Schülerinnen und Schüler (§ 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Gesetzes BGBl. I Nr. 28/2008) eingerichtet werden. Sie dauern höchstens ein Unterrichtsjahr und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet nach Maßgabe des hiefür verfügbaren Lehrpersonals der Landesschulrat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40007432","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
@@ -128,18 +128,21 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (6) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40007434","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 11","id":"LBG40008810","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 11**
 **Organisationsformen**
 (1) Volksschulen sind nur mit der Grundschule zu führen.
 (2) Die Grundschule ist in der Grundstufe I grundsätzlich mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen. Bei Bedarf kann die Grundstufe I mit einem getrennten Angebot von Vorschulstufe sowie 1. und 2. Schulstufe geführt werden.
-(3) Neben diesen allgemeinen Formen der österreichischen Volksschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Volksschulen oder Klassen an Volksschulen zu führen:
+(3) Volksschulen sind grundsätzlich als selbständige Volksschulen zu führen. Je nach den örtlichen Erfordernissen können Volksschulklassen auch als
+- 1. Klassen, die einer Hauptschule oder einer Sonderschule angeschlossen sind, oder
+- 2. Expositurklassen einer selbständigen Volksschule geführt werden.
+(4) Neben diesen allgemeinen Formen der österreichischen Volksschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Volksschulen oder Klassen an Volksschulen zu führen:
 - 1. Volksschulen mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. Volksschulen oder Klassen an Volksschulen mit
   - a) kroatischer und deutscher Unterrichtssprache oder
   - b) ungarischer und deutscher Unterrichtssprache (zweisprachige Volksschulen oder Volksschulklassen).
-(4) Über die Organisationsform gemäß Abs. 2 zweiter Satz und 3 entscheidet nach den örtlichen Erfordernissen die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
+(5) Über die Organisationsform gemäß Abs. 2 zweiter Satz, Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40007953","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
@@ -175,18 +178,21 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (5) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12006062","since":"1995-06-23","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"§ 15","id":"LBG40008811","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 15**
 **Organisationsformen**
-(1) Hauptschulen oder einzelne ihrer Klassen können als Sonderformen unter besonderer Berücksichtigung vor allem der musischen oder der sportlichen Ausbildung geführt werden.
-(2) Neben den allgemeinen Formen der Hauptschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Hauptschulen oder Klassen an Hauptschulen zu führen:
+(1) Hauptschulen sind grundsätzlich als selbständige Hauptschulen zu führen. Je nach den örtlichen Erfordernissen können Hauptschulklassen auch als
+- 1. Klassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
+- 2. Expositurklassen einer selbständigen Hauptschule geführt werden.
+(2) Hauptschulen oder einzelne ihrer Klassen können als Sonderformen unter besonderer Berücksichtigung vor allem der musischen oder der sportlichen Ausbildung geführt werden.
+(3) Neben den allgemeinen Formen der Hauptschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Hauptschulen oder Klassen an Hauptschulen zu führen:
 - 1. Hauptschulen mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Hauptschulen mit deutscher Unterrichtssprache eingerichtet sind,
 - 3. eine Hauptschule mit kroatischer und deutscher Unterrichtssprache (zweisprachige Hauptschule) in Großwarasdorf,
 - 4. Klassen mit kroatischer und deutscher Unterrichtssprache (zweisprachige Klassen) an der Hauptschule Sankt Michael im Burgenland.
 Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürfen nur geführt werden, wenn die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im wesentlichen jenen des bis zum Schuljahr 1993/94 geführten zweisprachigen Schulversuchs entsprechen.
-(3) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
+(4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40007955","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
@@ -198,12 +204,12 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40007956","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 17","id":"LBG40008812","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 17**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse an der Hauptschule darf 25 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
-(2) In Hauptschulklassen können bis zu sechs Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
+(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse der Hauptschule darf 25 (in einer zweisprachigen Hauptschulklasse 18) nicht übersteigen und soll 20 (in einer zweisprachigen Hauptschulklasse 9) nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
+(2) In Hauptschulklassen können bis zu sechs Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 (in einer zweisprachigen Hauptschulklasse 18) nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
 (3) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 1 und ab sechs Klassen um 2 überschreiten. Wenn bei dieser Relation auf Schulstufen mit Parallelklassen mehrere Leistungsgruppen in einer Schülergruppe geführt werden müßten, darf die Anzahl der Schülergruppen in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 2 und ab sechs Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf an der betreffenden Schule im Durchschnitt 10 nicht unterschreiten. Abweichend von den vorstehenden Bestimmungen dürfen an Hauptschulen mit nur einer einzigen vierten Klasse für diese ab 21 Schülern drei Schülergruppen vorgesehen werden; in diesem Fall bezieht sich die Durchschnittszahl 10 nur auf die fünfte bis siebente Schulstufe der betreffenden Schule. Die Zahl der Schülerinnen oder Schüler in den Gruppen von Schülerinnen oder Schülern darf 25 nicht übersteigen.
 (4) Der Unterricht ist in Technischem Werken und Textilem Werken ab der Schülerzahl 20, in Geometrischem Zeichnen und in Hauswirtschaft ab der Schülerzahl 16 und in Einführung in die Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Einführung in die Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Falle darf die Teilungszahl 13 Schüler nicht unterschreiten.
 (5) In den Pflichtgegenständen Geometrisches Zeichnen, Technisches Werken, Textiles Werken und Hauswirtschaft sowie bei der Trennung nach Geschlechtern in Bewegung und Sport können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerzahl nicht überschritten wird.
@@ -252,11 +258,11 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40007957","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 21","id":"LBG40008813","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 21**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 7, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 9 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 14 nicht übersteigen. Bei Klassen mit mehreren Schulstufen verringert sich die Klassenschülerhöchstzahl um die Anzahl der in der Klasse zusammengefaßten Schulstufen.
+(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 7, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 9 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 13 nicht übersteigen. Bei Klassen mit mehreren Schulstufen verringert sich die Klassenschülerhöchstzahl um die Anzahl der in der Klasse zusammengefaßten Schulstufen.
 (2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie 10 nicht übersteigen darf.
 (3) Der Unterricht in Lebender Fremdsprache, Geometrischem Zeichnen, Werkerziehung, Technischem Werken, Textilem Werken, Hauswirtschaft, Informatik und Einführung in die Informatik ist ab der Schülerzahl 10 statt für die gesamte Klasse in Schülergruppen zu erteilen.
 (4) In den im Abs. 3 genannten Gegenständen und in Bewegung und Sport können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die in den Abs. 1 bis 3 bestimmte Schülerzahl nicht überschritten wird.
@@ -275,15 +281,17 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12006524","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
+<!-- {"label":"§ 23","id":"LBG40008814","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 23**
 **Organisationsformen**
-(1) Die Polytechnische Schule ist als selbständige Schule zu führen. Ist die Schülerzahl für die Führung als selbständige Schule zu gering, so kann die Polytechnische Schule im organisatorischen Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführt werden.
+(1) Polytechnische Schulen sind grundsätzlich als selbständige Polytechnische Schulen zu führen. Je nach den örtlichen Erfordernissen können Klassen der Polytechnischen Schule auch als
+- 1. Klassen die einer Volksschule, einer Hauptschule oder einer Sonderschule angeschlossen sind, oder
+- 2. Expositurklassen einer selbständigen Polytechnischen Schule geführt werden.
 (2) Neben den allgemeinen Formen der Polytechnischen Schule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Polytechnischen Schulen oder Klassen an Polytechnischen Schulen zu führen:
 - 1. Polytechnische Schule mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die an Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichtet sind.
-(3) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
+(3) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12006512","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
@@ -559,7 +567,7 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 (3) Die Landesregierung hat die Auflassung einer Hauptschule zu verfügen, wenn die Zahl der Schülerinnen oder Schüler am 1. Oktober des jeweiligen Unterrichtsjahres die Zahl 90 unterschreitet; dies gilt nicht für Hauptschulen, an denen ein Modellversuch gemäß § 7a Schulorganisationsgesetz, BGBl. Nr. 242/1962, zuletzt geändert durch das Gesetz BGBl. I Nr. 26/2008, durchgeführt wird. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40007447","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 48","id":"LBG40008817","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **Abschnitt IV**
 **Unterrichtszeit**
@@ -577,7 +585,7 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 - d) die Tage von Montag bis einschließlich Samstag der Semesterferien (Abs. 1 und 2);
 - e) die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - f) die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
-(6) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Klassen- oder Schulforum (der Schulgemeinschaftsausschuß) in jedem Unterrichtsjahr bis zu vier Tage und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklären. Bei Privatschulen mit Öffentlichkeitsrecht ist hiebei das Einvernehmen mit dem Schulerhalter herzustellen.
+(6) Der Landesschulrat hat in jedem Unterrichtsjahr zwei Schultage durch Verordnung schulfrei zu erklären; soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen, sind hiebei jene Tage zu wählen, die gemäß § 2 Abs. 5 dritter Satz Schulzeitgesetz 1985, BGBl. Nr. 77, zuletzt geändert durch das Gesetz BGBl. I Nr. 29/2008, für Bundesschulen schulfrei erklärt wurden. Außerdem kann das Klassen- oder Schulforum (der Schulgemeinschaftsausschuss) in jedem Unterrichtsjahr aus Anlässen des schulischen oder sonstigen öffentlichen Lebens zwei Tage, in besonderen Fällen weitere zwei Tage schulfrei erklären. Bei Privatschulen mit Öffentlichkeitsrecht ist hiebei das Einvernehmen mit dem Schulerhalter herzustellen.
 (7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit bis zu drei Tagen von der Bezirksverwaltungsbehörde und darüber hinaus von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als sechs, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schultage durch Verringerung der in den Abs. 3, 5, 6, 8 und 9 vorgesehenen schulfreien Tage - mit Ausnahme der im Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Anordnung treffen.
 (8) Das Klassen- oder Schulforum (der Schulgemeinschaftsausschuss) kann nach Anhörung der betroffenen Erziehungsberechtigten und Lehrerinnen oder Lehrer den Samstag auf Grund besonderer regionaler Erfordernisse zum Schultag erklären. Abs. 6 zweiter Satz gilt sinngemäß.
 (9) Aus Gründen der Organisation oder der Schüler- beförderung kann für allgemeinbildende Pflichtschulen ein Tag je Unterrichtswoche durch Verordnung der Landesregierung schulfrei erklärt werden, sofern nicht bereits auf Grund des Abs. 8 eine Schulfreierklärung erfolgt ist. Die Schulfreierklärung kann sich auf einzelne Schulen, Schulstufen oder Klassen erstrecken.
@@ -655,7 +663,7 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 (2) Beziehen sich die auf Grund des Abschnittes IV zu erlassenden Verordnungen nur auf einzelne Schulen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40007959","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 57","id":"LBG40008818","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **§ 57**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -666,6 +674,7 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 2. die übrigen Bestimmungen dieses Gesetzes mit Ablauf des Tages der Kundmachung im Landesgesetzblatt.
 (2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
 (3) Die §§ 13, 17, 21 in der Fassung der Novelle LGBl. Nr. 56/2007 treten aufsteigend mit den 1. Klassen der entsprechenden Schulart mit 1. September 2007 in Kraft. Die §§ 1, 5, 12, 16 und 25 in der Fassung der Novelle LGBl. Nr. 56/2007 treten mit 1. September in Kraft.
+(4) Die Änderungen des § 38 Abs. 4 und § 47 Abs. 3 in der Fassung der Novelle LGBl. Nr. 76/2008 treten mit 1. Juli 2008 in Kraft. Die Änderungen der Promulgationsklausel, des § 5 Abs. 8, des § 11 Abs. 3 bis 5, der §§ 15 und 17 Abs. 1 und 2, des § 21 Abs. 1, des § 23 Abs. 1 und 3, des § 48 Abs. 6 sowie der Z 6 des Anhangs C in der Fassung der Novelle LGBl. Nr. 76/2008 treten mit 1. September 2008 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
@@ -758,10 +767,10 @@ Oberpullendorf
 (im ehem. Gemeinde- bzw. Ortsteil Mitterpullendorf).
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG12005225","since":"1996-05-14","amended_by":"LGBl. Nr. 46/1996"} -->
+<!-- {"label":"Anl. 3","id":"LBG40008819","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
 
 **Anlage C zum Bgld. Pflichtschul- gesetz (§ 33 Abs. 3)**
-**Hauptschulen im Einzugsbereich zweisprachiger Volksschulen:**
+Hauptschulen im Einzugsbereich zweisprachiger Volksschulen:
 - 1. in den politischen Bezirken Eisenstadt-Stadt, Rust und Eisenstadt-Umgebung:
 Hauptschule Eisenstadt
 mit den Volksschulen
@@ -805,7 +814,9 @@ Kaisersdorf und Weingraben;
 Hauptschule Oberwart
 mit den Volksschulen Siget in der Wart, Spitzzicken und Unterwart,
 Hauptschule Rechnitz
-mit den Volksschulen Dürnbach und Weiden bei Rechnitz.
+mit der Volksschule Dürnbach,
+Hauptschule Großpetersdorf
+mit der Volksschule Weiden bei Rechnitz.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"LBG12006526","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
