@@ -132,7 +132,7 @@ Sekundarstufe I
 (7) (Grundsatzbestimmung) Die Ausführungsgesetze der Länder haben jene Regelungen vorzusehen, die zur Durchführung von Schulmodellen im Sinne dieser Bestimmung erforderlich sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40079526","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40100874","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 § 8. Begriffsbestimmungen
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -151,13 +151,14 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - j) unter ganztägigen Schulformen Schulen mit Tagesbetreuung, an denen neben dem Unterricht eine Tagesbetreuung angeboten wird, wobei zum Besuch der Tagesbetreuung eine Anmeldung erforderlich ist und die Tagesbetreuung aus folgenden Bereichen besteht:
   - aa) gegenstandsbezogene Lernzeit, die sich auf bestimmte Pflichtgegenstände bezieht, und/oder
   - bb) individuelle Lernzeit sowie
-  - cc) jedenfalls Freizeit (einschließlich Verpflegung).
+  - cc) jedenfalls Freizeit (einschließlich Verpflegung);
+- k) unter Richtwert jene Klassenschülerzahl, welche durch landesausführungsgesetzliche Regelungen unter Bedachtnahme auf Über- und Unterschreitungen anzustreben ist. Der Richtwert bildet zugleich eine der Grundlagen für die im Rahmen der Stellenpläne vom Bund zur Verfügung zu stellenden Ressourcen, die bei Überschreitung des Richtwertes auch für andere Maßnahmen der Förderung am jeweiligen Schulstandort zum Einsatz kommen können.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40079532","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8a","id":"NOR40100875","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
-§ 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
+§ 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, insbesondere in Klassen mit einer Klassenschülerzahl von mehr als 30 Schülern, sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
 - a) bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
 - b) bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
 - c) bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist,
@@ -166,7 +167,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - f) bei welcher Mindestzahl von zum Betreuungsteil angemeldeten Schülern an ganztägigen Schulformen Gruppen zu bilden sind und
 - g) bei welcher Mindestzahl von Schülern mit mangelnder Kenntnis der Unterrichtssprache Sprachförderkurse zu führen sind.
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
-(2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den zuständigen Bundesminister erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
+(2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den zuständigen Bundesminister erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen). An Praxisschulen gemäß § 33a Abs. 1 obliegt die Regelung im Sinne des Abs. 1 gemäß § 33a Abs. 3 dem Rektor der Pädagogischen Hochschule, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (hochschulautonome Festlegung von Eröffnungs- und Teilungszahlen).
 (3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, die dort genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
 (Anm.: Abs. 3a aufgehoben durch BGBl. I Nr. 113/2006)
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
@@ -212,7 +213,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40100876","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 8e","id":"NOR40100877","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 Sprachförderkurse
 § 8e. (1) (Anm.: Tritt mit 1.9.2008 in Kraft)
@@ -220,7 +221,7 @@ Sprachförderkurse
 (3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2008/09 und 2009/10 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens ein Unterrichtsjahr und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40074649","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40100878","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 **II. HAUPTSTÜCK.**
 **Besondere Bestimmungen über die Schulorganisation.**
@@ -234,22 +235,22 @@ Sprachförderkurse
 § 9. (1) Die Volksschule hat in der Vorschulstufe jene Kinder, die in dem betreffenden Kalenderjahr schulpflichtig geworden sind, jedoch noch nicht die Schulreife besitzen, und ebenso jene Kinder, deren vorzeitige Aufnahme in die 1. Schulstufe widerrufen wurde, im Hinblick auf die für die 1. Schulstufe erforderliche Schulreife zu fördern, wobei die soziale Integration behinderter Kinder zu berücksichtigen ist.
 (2) Die Volksschule hat in den ersten vier Schulstufen eine für alle Schüler gemeinsame Elementarbildung unter Berücksichtigung einer sozialen Integration behinderter Kinder zu vermitteln. Für Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der Fassung BGBl. Nr. 513/1993) sind die Bildungsaufgaben der der Behinderung entsprechenden Sonderschulart zu berücksichtigen.
 (3) Die Volksschule hat in der 5. bis 8. Schulstufe (Oberstufe) die Aufgabe, eine grundlegende Allgemeinbildung zu vermitteln sowie die Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für das Berufsleben und zum Übertritt in mittlere Schulen oder in höhere Schulen zu befähigen. Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Volksschuloberstufe anzustreben sind.
-(4) In Sprachförderkursen (§ 14a) hat die Volksschule die Aufgabe, Schülern, die gemäß § 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40074650","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40100879","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Bewegung und Sport.
 (2) Im Lehrplan (§ 6) der 1. bis 4. Schulstufe sind vorzusehen:
-- a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Bewegung und Sport;
-- b) als verbindliche Übungen: Verkehrserziehung und eine lebende Fremdsprache; für Schüler, die für den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, ist eine lebende Fremdsprache als unverbindliche Übung vorzusehen.
+  - a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Bewegung und Sport;
+  - b) als verbindliche Übungen: Verkehrserziehung und eine lebende Fremdsprache; für Schüler, die für den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, ist eine lebende Fremdsprache als unverbindliche Übung vorzusehen.
 (3) Im Lehrplan (§ 6) der Oberstufe sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
+- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
 - 2. als verbindliche Übung: Berufsorientierung in der 7. und 8. Schulstufe.
 Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtlichen Gegebenheiten am Lehrplan der Hauptschule (§ 16) zu orientieren.
 (4) Für Kinder mit sonderpädagogischem Förderbedarf findet der Lehrplan der Volksschule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
-(5) In den Sprachförderkursen (§ 14a) findet im Ausmaß von elf Wochenstunden an Stelle von in Abs. 1 und Abs. 2 lit. a genannten Pflichtgegenständen der Lehrplan-Zusatz “Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache” Anwendung.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12127397","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
@@ -311,11 +312,11 @@ zu führen.
 (3) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Hauptschule anzustreben sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40067209","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40100882","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 § 16. Lehrplan der Hauptschule
 (1) Im Lehrplan (§ 6) der Hauptschule sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
+- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
 - 2. als verbindliche Übung: Berufsorientierung in der 3. und 4. Klasse.
 (2) Für den Unterricht in Deutsch, Mathematik und Lebender Fremdsprache sind drei Leistungsgruppen vorzusehen. Die Anforderungen der höchsten Leistungsgruppe haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen.
 (3) Im Lehrplan ist als unverbindliche Übung Einführung in die Informatik vorzusehen.
@@ -500,12 +501,12 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40079537","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 33a","id":"NOR40100888","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-5. Praxisschulen
-Organisation der Praxisschulen
+**5. Praxisschulen**
+**Organisation der Praxisschulen**
 § 33a. (1) In öffentliche Pädagogische Hochschulen als Praxisschulen eingegliederte Volksschulen oder Hauptschulen sind Bundesschulen.
-(2) Neben den in Abs. 1 genannten Praxisschulen können mit Zustimmung des Schulerhalters auch andere öffentliche Schulen als Praxisschulen herangezogen werden.
+(2) Neben den in Abs. 1 genannten Praxisschulen können mit Zustimmung des Schulerhalters auch andere öffentliche Schulen oder Schulen mit Öffentlichkeitsrecht als Praxisschulen herangezogen werden.
 (3) Für Praxisschulen gemäß Abs. 1 finden die für die betreffende Schulart geltenden Bestimmungen dieses Teiles mit der Maßgabe Anwendung, dass die näheren Festlegungen über den Aufbau, die Organisationsform, die Lehrer und die Klassenschülerzahl unter Bedachtnahme auf die landesgesetzlichen Bestimmungen desjenigen Bundeslandes, in dem die Pädagogische Hochschule ihren Sitz hat, sowie weiters unter Bedachtnahme auf die zusätzlichen Aufgaben der Praxisschulen gemäß § 23 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durch den Rektor der Pädagogischen Hochschule zu treffen sind. Diese Festlegungen haben im Ziel- und Leistungsplan sowie im Ressourcenplan (§§ 30 und 31 des Hochschulgesetzes 2005) ihre Deckung zu finden und sind durch Anschlag in der Praxisschule kund zu machen.
 
 ## § 34
@@ -594,11 +595,11 @@ Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den ander
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12126514","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 43","id":"NOR40100890","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-§ 43. Klassenschülerzahl.
-(1) Die Klassenschülerzahl an der allgemeinbildenden höheren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
-(1a) Sofern in Klassen der allgemeinbildenden höheren Schulen ein integrativer Unterricht von Kindern mit und ohne sonderpädagogischem Förderbedarf erfolgt, sind im Durchschnitt (bezogen auf das Bundesland) mindestens fünf Schüler mit sonderpädagogischem Förderbedarf zu unterrichten. Bei der Feststellung der Klassenschülerzahl gemäß Abs. 1 zählt jedes Kind mit sonderpädagogischem Förderbedarf doppelt. Die Führung von Integrationsklassen ist kein Grund für die Überschreitung der Klassenschülerhöchstzahl gemäß Abs. 1.
+**§ 43. Klassenschülerzahl.**
+(1) Die Klassenschülerzahl an der allgemein bildenden höheren Schule darf in der Unterstufe 25 und in der Oberstufe 30 nicht übersteigen und soll jeweils 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+(1a) Sofern in Klassen der allgemeinbildenden höheren Schulen ein integrativer Unterricht von Kindern mit und ohne sonderpädagogischem Förderbedarf erfolgt, sind im Durchschnitt (bezogen auf das Bundesland) mindestens fünf Schüler mit sonderpädagogischem Förderbedarf zu unterrichten. Bei der Feststellung der Klassenschülerzahl gemäß Abs. 1 zählt jedes Kind mit sonderpädagogischem Förderbedarf doppelt.
 (2) Für die Wahlpflichtgegenstände sind ab der 10. Schulstufe Schülergruppen zu bilden. Eine Schülergruppe darf nur geführt werden, wenn sich auf der betreffenden Schulstufe einer Schule mindestens 5 Schüler für den betreffenden Pflichtgegenstand angemeldet haben. Die Gesamtzahl der Schülergruppen an einer Schule darf die vierfache Anzahl der an dieser Schule geführten Klassen ab der 10. Schulstufe nicht übersteigen. Die Schülergruppen können klassenübergreifend geführt werden. Auf der 10. und 11. Schulstufe dürfen Schülergruppen nur insoweit gebildet werden, als gesichert ist, daß die Schüler der 12. Schulstufe das vorgeschriebene Gesamtstundenausmaß an Wahlpflichtgegenständen erfüllen können. Ferner ist darauf zu achten, daß für die Schüler entsprechend deren Interessen ein möglichst differenziertes Angebot an Wahlpflichtgegenständen besteht. Wenn ein Wahlpflichtgegenstand wegen Nichterreichens der Mindestschülerzahl an einer Schule nicht geführt werden kann, darf der betreffende Wahlpflichtgegenstand schulübergreifend bei einer Anmeldung von mindestens 5 Schülern geführt werden, sofern das Einvernehmen der beteiligten Schulleiter hergestellt ist; in diesem Fall darf die Gesamtzahl der Schülergruppen der Schulen, aus denen Schüler an diesem Wahlpflichtgegenstand teilnehmen, die sich aus dem dritten Satz dieses Absatzes ergebende Zahl an Schülergruppen nicht übersteigen.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 323/1993)
 
@@ -724,12 +725,12 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12127761","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 56","id":"NOR40100891","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-§ 56. Lehrer.
+**§ 56. Lehrer.**
 (1) Der Unterricht in den Klassen der berufsbildenden mittleren Schulen ist durch Fachlehrer zu erteilen.
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
-(3) Die Bestimmung des § 42 Abs. 3 und für die Fachschule für Sozialberufe darüber hinaus die Bestimmung des § 123 Abs. 2 finden Anwendung.
+(3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können in der Fachschule für Sozialberufe bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12118466","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -1030,12 +1031,12 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12118510","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+<!-- {"label":"§ 99","id":"NOR40100894","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
 **Lehrer**
 § 99. (1) Der Unterricht in den Klassen der Bildungsanstalten für Kindergartenpädagogik ist durch Fachlehrer zu erteilen.
 (2) Für jede Bildungsanstalt für Kindergartenpädagogik sind ein Leiter, ein Abteilungsvorstand für den Übungskindergarten und den Übungshort und die erforderlichen weiteren Lehrer, für einen eingegliederten Übungskindergarten die erforderlichen Übungskindergärtner und für einen allenfalls eingegliederten Übungshort die erforderlichen Übungshorterzieher zu bestellen.
-(3) Die Bestimmungen der §§ 42 Abs. 3 und 123 Abs. 2 finden Anwendung.
+(3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12118511","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
@@ -1097,12 +1098,12 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12118518","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 107","id":"NOR40100895","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-§ 107. Lehrer.
+**§ 107. Lehrer.**
 (1) Der Unterricht in den Klassen der Bildungsanstalten für Sozialpädagogik ist durch Fachlehrer zu erteilen.
 (2) Für jede Bildungsanstalt für Sozialpädagogik sind ein Leiter und die erforderlichen weiteren Lehrer und Erzieher zu bestellen. An Bildungsanstalten für Sozialpädagogik, denen ein Übungsschülerheim oder ein Übungshort eingegliedert ist, ist ein Abteilungsvorstand zu bestellen, dem im Falle eines angeschlossenen Schülerheimes für Schüler der Bildungsanstalt auch die Unterstützung des Schulleiters in den Angelegenheiten dieses Schülerheimes obliegt.
-(3) Die Bestimmungen der §§ 42 Abs. 3 und 123 Abs. 2 finden Anwendung.
+(3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12118519","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
