@@ -347,9 +347,3 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur und dem Bundesminister für Finanzen;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Kultur.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40055312","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2004"} -->
-
-Übergangsbestimmung zu § 19
-§ 37. Die organisatorische Verbindung gemäß § 19 dieses Bundesgesetzes bezieht sich auch auf die jeweiligen Fachrichtungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 112/2004.
