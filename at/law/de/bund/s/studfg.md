@@ -89,20 +89,21 @@ zuerkannt werden.
 In der Verordnung ist auch der Umfang der gemäß § 24 Z 3 vorzulegenden Studiennachweise unter Berücksichtigung des Organisationsstatuts festzusetzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12127846","since":"1998-09-01","amended_by":"BGBl. I Nr. 71/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40096529","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 **II. HAUPTSTÜCK**
-STUDIENBEIHILFEN
+**STUDIENBEIHILFEN**
 **1. Abschnitt**
 **Voraussetzungen**
 § 6. Voraussetzung für die Gewährung einer Studienbeihilfe ist, daß der Studierende
 - 1. sozial bedürftig ist (§§ 7 bis 12),
 - 2. noch kein Studium (§ 13) oder keine andere gleichwertige Ausbildung absolviert hat,
 - 3. einen günstigen Studienerfolg nachweist (§§ 16 bis 25),
-- 4. das Studium, für das Studienbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat. Diese Altersgrenze erhöht sich für Selbsterhalter gemäß § 27
-  - a) um ein weiteres Jahr für jedes volle Jahr, in dem sie sich länger als vier Jahre zur Gänze selbst erhalten haben, sowie
-  - b) um die Hälfte der Zeit, die Selbsterhalter Kinder bis zum Ende des zweiten Lebensjahres gepflegt und erzogen haben, sofern sie dazu gesetzlich verpflichtet waren,
-höchstens jedoch um insgesamt fünf Jahre.
+- 4. das Studium, für das Studienbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat. Diese Altersgrenze erhöht sich
+  - a) für Selbsterhalter gemäß § 27 um ein weiteres Jahr für jedes volle Jahr, in dem sie sich länger als vier Jahre zur Gänze selbst erhalten haben, höchstens jedoch um insgesamt fünf Jahre,
+  - b) für Studierende gemäß § 28, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, um maximal zwei Jahre je Kind, höchstens jedoch um insgesamt fünf Jahre,
+  - c) für behinderte Studierende gemäß § 29 um fünf Jahre,
+  - d) für Studierende, die ein Masterstudium aufnehmen, um fünf Jahre, sofern sie das Bachelorstudium vor Überschreitung der Altersgrenze unter Berücksichtigung der lit. a bis c begonnen haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12125505","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -185,21 +186,20 @@ des Studierenden, seiner Eltern und seines Ehegatten.
 (2) Bei kombinationspflichtigen Studienrichtungen ist für den Bezug von Studienbeihilfe der günstige Studienerfolg aus jeder der beiden kombinierten Studienrichtungen nachzuweisen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40062810","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40096530","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 **Vorstudien**
 § 15. (1) Vorstudien sind für die Anspruchsdauer des Studiums insoweit zu berücksichtigen, als dem Studierenden Studienzeiten angerechnet oder Prüfungen anerkannt wurden. Bescheide über die Anrechnung von Vorstudienzeiten und Prüfungen sind für die Studienbeihilfenbehörde bindend. Wurden ausschließlich Prüfungen oder Lehrveranstaltungen anerkannt, so hat die Studienbeihilfenbehörde über die Berücksichtigung der Vorstudienzeiten für die Anspruchsdauer des nunmehr betriebenen Studiums zu entscheiden. Dazu ist die Zahl der Semesterstunden der anerkannten Lehrveranstaltungen und Prüfungen den insgesamt im Studienplan vorgesehenen Lehrveranstaltungen und Prüfungen gegenüberzustellen.
 (2) Anspruch auf Studienbeihilfe besteht trotz Absolvierung eines Kurzstudiums an einer Universität oder Kunsthochschule oder eines Hauptstudienganges eines Konservatoriums, wenn diese Vorstudienzeit zur Gänze für die Anspruchsdauer eines Diplomstudiums berücksichtigt wird.
-(3) Anspruch auf Studienbeihilfe für ein Magisterstudium besteht trotz Absolvierung eines Bakkalaureatsstudiums, wenn der Studierende
-- 1. das Magisterstudium spätestens 18 Monate nach Abschluss des Bakkalaureatsstudiums aufgenommen hat,
-- 2. die vorgesehene Studienzeit zur Absolvierung des Bakkalaureatsstudiums um nicht mehr als zwei Semester überschritten hat.
-(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 11/2005)
+(3) Anspruch auf Studienbeihilfe für ein Masterstudium besteht trotz Absolvierung eines Bachelorstudiums, wenn die Studierenden
+- 1. das Masterstudium spätestens 24 Monate nach Abschluss des Bachelorstudiums aufgenommen haben und
+- 2. die vorgesehene Studienzeit zur Absolvierung des Bachelorstudiums um nicht mehr als drei Semester überschritten haben.
 (4) Anspruch auf Studienbeihilfe für ein Doktoratsstudium besteht trotz Absolvierung eines Diplomstudiums oder eines Bakkalaureatsstudiums und eines an ein Bakkalaureatsstudium anschließendes Magisterstudium oder eines Fachhochschul-Studienganges, wenn der Studierende
 - 1. das Doktoratsstudium spätestens zwölf Monate nach Abschluss des vorangegangenen Studiums aufgenommen hat,
 - 2. die vorgesehene Studienzeit zur Absolvierung des zweiten und dritten Studienabschnittes des Diplomstudiums oder des Bakkalaureatsstudiums oder des daran anschließenden Magisterstudiums oder des Fachhochschul-Studienganges um nicht mehr als zwei Semester überschritten hat.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 11/2005)
 (5) Wenn für den zweiten oder dritten Studienabschnitt eines Vorstudiums Studienbeihilfe bezogen wurde, besteht außer in den Fällen des § 17 Abs. 2 und 3 kein Anspruch auf Studienbeihilfe.
-(6) In die Fristen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind die Zeiten des Präsenz- oder Zivildienstes und Zeiten in der Dauer des Mutterschutzes gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, nicht einzurechnen.
+(6) In die Fristen gemäß Abs. 3 Z 1 und 2 und Abs. 4 Z 1 und 2 sind die Zeiten des Präsenz- oder Zivildienstes und Zeiten in der Dauer des Mutterschutzes gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, sowie Zeiten, für die wichtige Gründe im Sinne des § 19 Abs. 2 nachgewiesen wurden, nicht einzurechnen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12126252","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -214,9 +214,9 @@ des Studierenden, seiner Eltern und seines Ehegatten.
 (2) Der Nachweis des günstigen Studienerfolges muß spätestens bis zum Ende der Antragsfrist erworben werden, um einen Anspruch auf Studienbeihilfe für das jeweilige Semester zu begründen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40010134","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40096531","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Studienwechsel
+**Studienwechsel**
 § 17. (1) Ein günstiger Studienerfolg liegt nicht vor, wenn der Studierende
 - 1. das Studium öfter als zweimal gewechselt hat oder
 - 2. das Studium nach dem jeweils dritten inskribierten Semester (nach dem zweiten Ausbildungsjahr) gewechselt hat oder
@@ -227,12 +227,12 @@ Studienwechsel
 - 3. Studienwechsel, die unmittelbar nach Absolvierung der Reifeprüfung einer höheren Schule erfolgen, wenn für das während des Besuchs der höheren Schule betriebene Studium keine Studienbeihilfe bezogen wurde,
 - 4. die Aufnahme eines Doktoratsstudiums gemäß § 15 Abs. 3.
 (3) Nicht als Studienwechsel im Sinne des § 17 Abs. 1 Z 1 und 2 gilt der Wechsel von der Studienrichtung Medizin zur Studienrichtung Zahnmedizin für Studierende, die die Studienrichtung Medizin vor dem Studienjahr 1998/99 aufgenommen haben und den Studienwechsel spätestens im Sommersemester 2001 vornehmen.
-(4) Ein Studienwechsel im Sinne des Abs. 1 Z 2 ist nicht mehr zu beachten, wenn der Studierende in dem nunmehr gewählten Studium so viele Semester wie in den vor dem Studienwechsel betriebenen Studien zurückgelegt hat.
+(4) Ein Studienwechsel im Sinne des Abs. 1 Z 2 ist nicht mehr zu beachten, wenn die Studierenden in dem nunmehr gewählten Studium so viele Semester wie in den vor dem Studienwechsel betriebenen Studien zurückgelegt haben. Anerkannte Prüfungen aus dem Vorstudium verkürzen diese Wartezeiten; dabei ist auf ganze Semester aufzurunden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40010135","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 18","id":"NOR40096532","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Anspruchsdauer
+**Anspruchsdauer**
 § 18. (1) Die Anspruchsdauer umfasst grundsätzlich die zur Absolvierung von Diplomprüfungen, Bakkalaureatsprüfungen, Magisterprüfungen, Rigorosen, Lehramtsprüfungen oder anderen das Studium oder den Studienabschnitt abschließenden Prüfungen vorgesehene Studienzeit zuzüglich eines weiteren Semesters. Sofern das Studien- oder Ausbildungsjahr nicht in Semester gegliedert ist, umfasst die Anspruchsdauer die vorgesehene Studienzeit zuzüglich eines halben Studien- oder Ausbildungsjahres. Sie richtet sich nach den Auszahlungsterminen des Semesters oder des Studien- oder Ausbildungsjahres (§ 47 Abs. 1). Wenn wichtige Gründe für die Überschreitung dieser Zeitspanne vorliegen, kann die Anspruchsdauer entsprechend verlängert werden (§ 19).
 (2) Nach Überschreitung der Anspruchsdauer liegt ein günstiger Studienerfolg so lange nicht vor, bis die abschließende Prüfung abgelegt wird.
 (3) Die Anspruchsdauer eines weiteren Studienabschnitts beginnt nicht vor jenem Semester, in dem die den vorangehenden Studienabschnitt abschließende Prüfung abgelegt wurde.
@@ -241,13 +241,13 @@ Anspruchsdauer
 - 1. infolge Platzmangels generelle Zugangsbeschränkungen zu Lehrveranstaltungen (§ 10 Abs. 4 AHStG) bestehen,
 - 2. die Frist über die Begutachtung von Diplomarbeiten oder Dissertationen (§ 26 Abs. 9 AHStG) generell nicht eingehalten wird oder
 - 3. mehr als die Hälfte der Studienbeihilfenbezieher die Anspruchsdauer gemäß Abs. 1 überschreiten, wobei die Gründe für diese Überschreitung im Bereich der Universitäten gelegen sein müssen.
-(6) Wenn die besonderen Studiengesetze und Studienordnungen keine Studiendauer für ein Doktoratsstudium vorsehen, ist in den Verordnungen über den Nachweis des günstigen Studienerfolges (§ 20 Abs. 3 und § 21 Abs. 3) unter Berücksichtigung der Studiendauer ähnlicher Doktoratsstudien der Zeitraum zu bestimmen, für den längstens Studienbeihilfe bezogen werden kann.
+(6) Bei der Berechnung der Studienzeit ist davon auszugehen, dass 30 ECTS-Punkte einer Studienzeit von einem Semester entsprechen.
+(7) Die Regelungen hinsichtlich der Studienabschnitte gelten nur für Diplomstudien.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40044368","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40096533","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Verlängerung der Anspruchsdauer aus wichtigen
-Gründen
+**Verlängerung der Anspruchsdauer aus wichtigen Gründen**
 § 19. (1) Die Anspruchsdauer ist zu verlängern, wenn der Studierende nachweist, daß die Studienzeitüberschreitung durch einen wichtigen Grund verursacht wurde.
 (2) Wichtige Gründe im Sinne des Abs. 1 sind:
 - 1. Krankheit des Studierenden, wenn sie durch fachärztliche Bestätigung nachgewiesen wird,
@@ -255,76 +255,32 @@ Gründen
 - 3. jedes unvorhergesehene oder unabwendbare Ereignis, wenn den Studierenden daran kein Verschulden oder nur ein minderer Grad des Versehens trifft.
 (3) Die Anspruchsdauer ist ohne weiteren Nachweis über die Verursachung der Studienverzögerung in folgendem Ausmaß zu verlängern:
 - 1. bei Schwangerschaft um ein Semester,
-- 2. bei der Pflege und Erziehung eines Kindes vor Vollendung des dritten Lebensjahres, zu der ein Studierender während seines Studiums gesetzlich verpflichtet ist, um insgesamt höchstens zwei Semester je Kind,
-- 3. bei Studierenden, deren Grad der Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50% festgestellt ist, um ein Semester,
+- 2. bei der Pflege und Erziehung eines Kindes vor Vollendung des sechsten Lebensjahres, zu der Studierende während ihres Studiums gesetzlich verpflichtet sind, um insgesamt höchstens zwei Semester je Kind,
+- 3. bei Studierenden, deren Grad der Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50% festgestellt ist, um zwei Semester,
 - 4. bei Ableistung des Präsenz- oder Zivildienstes während der Anspruchdauer um ein Semester für jeweils sechs Monate der Ableistung.
 (4) Der Bundesminister für Bildung, Wissenschaft und Kultur kann für Studierende im Sinne des Abs. 3 Z 3 durch Verordnung die Anspruchsdauer unter Berücksichtigung von spezifisch den Studienfortgang betreffenden Behinderungen um bis zu 50% der vorgesehenen Studienzeit verlängern.
 (5) Das Vorliegen eines wichtigen Grundes bewirkt nur die Verlängerung der Anspruchsdauer, ohne von der Verpflichtung zum Nachweis eines günstigen Studienerfolges im Sinne der §§ 20 bis 25 zu entheben.
-(6) Der Leiter der Studienbeihilfenbehörde hat auf Antrag des Studierenden
+(6) Auf Antrag der Studierenden ist
 - 1. bei Studien im Ausland, überdurchschnittlich umfangreichen und zeitaufwendigen wissenschaftlichen Arbeiten oder ähnlichen außergewöhnlichen Studienbelastungen die Anspruchsdauer um ein weiteres Semester zu verlängern oder
 - 2. bei Vorliegen wichtiger Gründe im Sinne der Z 1 oder der Abs. 2, 3 und 4 die Überschreitung der zweifachen Studienzeit des ersten Studienabschnittes zuzüglich eines Semesters (§ 20 Abs. 2), die Überschreitung der Studienzeit des zweiten und dritten Studienabschnittes des Diplomstudiums, die Überschreitung der Studienzeit des Bakkalaureatsstudiums oder des Magisterstudiums oder des Fachhochschul-Studienganges um mehr als zwei Semester (§ 15 Abs. 3 und 4) nachzusehen,
 wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten Gründe zurückzuführen und auf Grund der bisherigen Studienleistungen zu erwarten ist, dass der Studierende die Diplomprüfung, die Bakkalaureatsprüfung, die Magisterprüfung oder das Rigorosum innerhalb der Anspruchsdauer ablegen wird. Vor Erlassung des Bescheides ist innerhalb von sechs Wochen an Universitäten und Universitäten der Künste dem Studiendekan, sonst dem Leiter der Ausbildungseinrichtung Gelegenheit zu geben, zu Vorbringen von Studierenden über im Bereich der Ausbildungseinrichtung verursachte Studienverzögerungen Stellung zu nehmen.
 (7) Bei gleichzeitiger Einbringung eines Antrages gemäß Abs. 6 mit einer Vorstellung oder Berufung ist zuerst über den Antrag gemäß Abs. 6 zu entscheiden.
 (8) Ein mit rechtskräftigem Bescheid abgeschlossenes Verfahren über die Gewährung von Studienbeihilfe ist nach einer stattgebenden Entscheidung über einen Antrag gemäß Abs. 6 wiederaufzunehmen.
 (9) Anträge gemäß Abs. 6 Z 1 sind in der Antragsfrist auf Studienbeihilfe in dem auf die Anspruchsdauer unmittelbar folgenden Semester zu stellen. Verspätet eingebrachte Anträge sind zurückzuweisen.
-(10) Gegen Bescheide des Leiters der Studienbeihilfenbehörde ist eine Berufung unter Anwendung des § 46 zulässig. Die §§ 42 bis 45 sind nicht anzuwenden.
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 47/2008)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40010137","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 20","id":"NOR40096534","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Studienerfolg an Universitäten
-§ 20. (1) An Universitäten ist der Nachweis eines günstigen Studienerfolges zu erbringen:
-- 1. in den ersten beiden Semestern durch die Zulassung als ordentlicher Studierender;
-- 2. nach den ersten beiden Semestern insgesamt und nach den ersten beiden Semestern jeder Studienrichtung durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern in einem der Studienzeit entsprechenden Ausmaß; der Nachweis des günstigen Studienerfolges ist auch schon nach Abschluss des ersten Semesters einer Studienrichtung möglich; bei einem Studienwechsel nach dem ersten Semester kann der Studienerfolg auch je zur Hälfte aus den beiden Studienrichtungen nachgewiesen werden;
-- 3. nach jedem Studienabschnitt durch die Ablegung der Diplomprüfung oder des Rigorosums.
-- 4. nach dem sechsten Semester jeder Studienrichtung, die nicht in Studienabschnitte gegliedert ist oder deren vorgesehene Studienzeit im ersten Studienabschnitt mindestens sechs Semester umfasst, durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern in einem der Studienzeit entsprechenden Ausmaß.
+**Studienerfolg an Universitäten, Theologischen Lehranstalten und Fachhochschulen**
+§ 20. (1) Studierende an Universitäten, Theologischen Lehranstalten und Fachhochschulen erbringen den Nachweis eines günstigen Studienerfolges
+- 1. in den ersten beiden Semestern durch die Zulassung als ordentliche Studierende;
+- 2. nach den ersten beiden Semestern insgesamt und nach den ersten beiden Semestern jeder Studienrichtung durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 30 ECTS-Punkten oder 14 Semesterstunden; der Nachweis des günstigen Studienerfolges ist auch schon nach Abschluss des ersten Semesters einer Studienrichtung möglich; bei einem Studienwechsel nach dem ersten Semester kann der Studienerfolg auch je zur Hälfte aus den beiden Studienrichtungen nachgewiesen werden;
+- 3. nach jedem Studienabschnitt durch die Ablegung der Diplomprüfung oder des Rigorosums;
+- 4. nach dem sechsten Semester jeder Studienrichtung, die nicht in Studienabschnitte gegliedert ist oder deren vorgesehene Studienzeit im ersten Studienabschnitt mindestens sechs Semester umfasst, durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern im Ausmaß von 90 ECTS-Punkten oder 42 Semesterstunden;
+- 5. abweichend von Z 2 nach dem zweiten Semester eines Masterstudiums im Ausmaß von 20 ECTS-Punkten oder zehn Semesterstunden, nach dem zweiten Semester eines Doktoratsstudiums im Ausmaß von zwölf ECTS-Punkten oder sechs Semesterstunden.
 (2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein Studierender die erste Diplomprüfung (das erste Rigorosum) des Studiums, für das Studienbeihilfe beantragt wird, oder eines Vorstudiums nicht innerhalb der zweifachen vorgesehenen Studienzeit zuzüglich eines weiteren Semesters absolviert hat.
-(3) Der gemäß Abs. 1 Z 3 vorgesehene Nachweis hat folgenden Umfang:
-- 1. bei Diplomstudien und Bakkalaureatsstudien 10 vH der in der Anlage 1 zum UniStG für die jeweilige Studienrichtung festgelegten unteren Grenze des Gesamtstundenrahmens, jedoch nicht weniger als 14 und nicht mehr als 22 Semesterstunden, oder zwei Fachprüfungen der ersten Diplomprüfung oder der Bakkalaureatsprüfung, soweit im Folgenden nichts anderes festgelegt ist;
-- 2. bei Lehramtsstudien gemäß Anlage 1 Z 3 zum UniStG für jedes Unterrichtsfach 10 vH der in dieser Anlage für das jeweilige Unterrichtsfach festgelegten unteren Grenze des Gesamtstundenrahmens, jedoch nicht weniger als sieben und nicht mehr als elf Semesterstunden, oder eine Fachprüfung der ersten Diplomprüfung;
-- 3. bei Magisterstudien zehn Semesterstunden,
-- 4. bei Doktoratsstudien sechs Semesterstunden.
-(4) Der gemäß Abs. 1 Z 4 vorgesehene Nachweis umfasst 50 vH der in der Anlage 1 zum UniStG für die jeweilige Studienrichtung festgelegten unteren Grenze des Gesamtstundenrahmens.
-(5) Für Studienrichtungen, die nach dem AHStG eingerichtet wurden, sind Art und Umfang des Nachweises gemäß Abs. 1 Z 2 unter Berücksichtigung der besonderen Studiengesetze, Studienordnungen und Studienpläne vom zuständigen akademischen Organ durch Verordnung zu bestimmen.
-(6) Auf Antrag eines Studierenden, dem gemäß § 17 UniStG ein individuelles Diplomstudium oder gemäß § 13 Abs. 3 AHStG oder gemäß § 16 Abs. 3 KHStG ein studium irregulare bewilligt wurde, hat der Leiter der Studienbeihilfenbehörde den Nachweis eines günstigen Studienerfolges gemäß Abs. 1 vorzuschreiben. Gegen den Bescheid ist eine Berufung unter Anwendung des § 46 zulässig. Die §§ 42 bis 45 sind nicht anzuwenden.
-(7) Auf Antrag eines Studierenden, der ein Fernstudium an einer österreichischen Universität betreibt, hat der Leiter der Studienbeihilfenbehörde den Nachweis eines günstigen Studienerfolges gemäß Abs. 1 vorzuschreiben. Gegen den Bescheid ist eine Berufung unter Anwendung des § 46 zulässig. Die §§ 42 bis 45 sind nicht anzuwenden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40010138","since":"2001-09-01"} -->
-
-**Studienerfolg an Universitäten der Künste**
-§ 21. (1) An Universitäten der Künste ist für Studienrichtungen, die nach dem KHStG eingerichtet wurden, der Nachweis des günstigen Studienerfolges zu erbringen:
-- 1. in den ersten beiden Semestern durch den Nachweis der Aufnahme als ordentlicher Studierender;
-- 2. nach dem zweiten Semester und nach dem sechsten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus sonstigen Pflichtfächern der jeweiligen Studienrichtung in einem der zurückgelegten Studienzeit entsprechenden Ausmaß;
-- 3. nach jedem Studienabschnitt durch die Ablegung der jeweiligen Diplomprüfung;
-- 4. nach dem vierten Semester des zweiten Studienabschnittes durch Zeugnisse gemäß Z 3.
-(2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein Studierender die erste Diplomprüfung des Studiums, für das Studienbeihilfe beantragt wird, oder eines Vorstudiums nicht innerhalb der zweifachen vorgesehenen Studienzeit zuzüglich eines weiteren Semesters absolviert hat.
-(3) An Universitäten der Künste ist für Studienrichtungen, die nach dem UniStG eingerichtet sind, der Nachweis des günstigen Studienerfolges zu erbringen:
-- 1. in den ersten beiden Semestern durch den Nachweis der Aufnahme als ordentlicher Studierender;
-- 2. nach dem zweiten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen, die für die jeweilige Studienrichtung verpflichtend vorgeschrieben sind, in einem der zurückgelegten Studienzeit entsprechenden Ausmaß;
-- 3. nach jedem Studienabschnitt durch die Ablegung der jeweiligen Diplomprüfung;
-- 4. wenn das Studium nicht in Studienabschnitte gegliedert ist, nach dem sechsten Semester durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen, die für die jeweilige Studienrichtung verpflichtend vorgeschrieben sind, in einem der zurückgelegten Studienzeit entsprechenden Ausmaß.
-(4) Der gemäß Abs. 3 Z 2 und 4 vorgesehene Nachweis hat folgenden Umfang:
-- 1. nach dem zweiten Semester 10 vH der in der Anlage 1 unter Z 2, Z 2a und Z 3 zum UniStG für die jeweilige Studienrichtung festgelegten unteren Grenze des Gesamtstundenrahmens;
-- 2. nach dem sechsten Semester 50 vH der in der Anlage 1 unter Z 2, Z 2a und Z 3 zum UniStG für die jeweilige Studienrichtung festgelegten unteren Grenze des Gesamtstundenrahmens.
-(5) Auf Antrag eines Studierenden, dem gemäß § 16 Abs. 3 KHStG ein studium irregulare oder gemäß § 17 UniStG ein individuelles Diplomstudium bewilligt wurde oder dem Studien gemäß § 18 KHStG verkürzt oder gemäß § 30 KHStG angerechnet wurden, hat der Leiter der Studienbeihilfenbehörde den Nachweis eines günstigen Studienerfolges gemäß Abs. 1 oder Abs. 3 vorzuschreiben und die Anspruchsdauer festzustellen. Gleichzeitig hat er jenen Senat der Studienbeihilfenbehörde zu bestimmen, der über eine Vorstellung des Studierenden zu entscheiden hat. Gegen den Bescheid ist eine Berufung unter Anwendung des § 46 zulässig. Die §§ 42 bis 45 sind nicht anzuwenden.
-(6) Für Studienrichtungen, die noch durch Studienvorschriften nach dem AHStG geregelt sind, ist § 20 mit der Maßgabe anzuwenden, dass als Lehrveranstaltung im Sinne des § 20 Abs. 1 Z 2 auch der künstlerische Einzelunterricht anzusehen ist. Studierende der Studienrichtung Architektur an Universitäten der Künste, soweit diese noch nach Studienvorschriften auf Grund des AHStG eingerichtet ist, haben anstelle des Studiennachweises gemäß § 20 Abs. 1 Z 3 nach dem vierten Semester einen Nachweis gemäß § 20 Abs. 1 Z 2 zu erbringen, wenn das Studium nicht in Studienabschnitte gegliedert ist.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12123983","since":"1992-09-01"} -->
-
-Studienerfolg an Theologischen Lehranstalten
-§ 22. An den Theologischen Lehranstalten sind die Bestimmungen sinngemäß anzuwenden, die für Studierende an den Katholischtheologischen Fakultäten gelten.
-
-## § 22a
-<!-- {"label":"§ 22a","id":"NOR40010139","since":"2001-09-01"} -->
-
-**Studienerfolg in Fachhochschul-Studiengängen**
-§ 22a. (1) Für Fachhochschul-Studiengänge ist der Nachweis des günstigen Studienerfolges zu erbringen:
-- 1. im insgesamt ersten Semester durch die Aufnahme als Studierender des Fachhochschul-Studienganges;
-- 2. nach dem ersten, dem dritten, dem fünften und dem siebenten Semester durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 250 Stunden aus den Pflicht- und Wahlfächern des jeweils vorangegangenen Semesters;
-- 3. nach jedem Ausbildungsjahr durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 500 Stunden aus den Pflicht- und Wahlfächern des jeweils vorangegangenen Ausbildungsjahres.
-(2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein vorgeschriebenes Berufspraktikum ohne Erfolg absolviert oder wenn ein Studierender wegen Nichterreichens des Ausbildungszieles vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
+(3) bis (7) (Anm.: aufgehoben durch BGBl. I Nr. 47/2008)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40088693","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
@@ -389,19 +345,19 @@ Studienerfolg an Theologischen Lehranstalten
 (3) Zeiten des Präsenz- oder Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40088696","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40096535","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Zuschläge für Studierende mit Kindern
-§ 28. Studierenden, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, gebührt ein Zuschlag von monatlich 67 Euro (jährlich 804 Euro).
+**Höchststudienbehilfe für Studierende mit Kindern**
+§ 28. Die Höchststudienbeihilfe für Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, erhöht sich um monatlich 60 Euro für jedes Kind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40010145","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40096536","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Zuschläge für behinderte Studierende
-§ 29. Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 Zuschläge zur Studienbeihilfe festzulegen. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
+**Höchststudienbeihilfe für behinderte Studierende**
+§ 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung des Bundesministers für Wissenschaft und Forschung festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40088697","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40096537","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 6. Abschnitt
 Berechnung der Studienbeihilfe
@@ -415,42 +371,42 @@ Höhe der Studienbeihilfe
 - 5. den Jahresbetrag des Kinderabsetzbetrages gemäß § 33 Abs. 4 Z 3 EStG 1988, der für den Studierenden zusteht.
 (3) Für Selbsterhalter ist die Höchststudienbeihilfe nicht um die zumutbare Unterhaltsleistung der Eltern zu vermindern.
 (4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
-(5) Der so errechnete Jahresbetrag ist um 12 % zu erhöhen, durch zwölf zu teilen und dann auf ganze Euro zu runden.
-(6) Wenn die so errechnete monatliche Studienbeihilfe 15 Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
+(5) Der so errechnete Jahresbetrag ist um 12% zu erhöhen, durch zwölf zu teilen und dann auf ganze Euro zu runden.
+(6) Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40013582","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40096538","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 Zumutbare Unterhalts- und Eigenleistungen
-§ 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
-bis zu 4 725 Euro ........................................... 0%
-für die nächsten 4 725 Euro (bis 9 450 Euro) ................ 10%
-für die nächsten 5 450 Euro (bis 14 900 Euro) ............... 15%
-für die nächsten 10 905 Euro (bis 25 805 Euro) .............. 20%
-über 25 805 Euro ............................................ 25%
-der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht im gemeinsamen Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
-(2) Von einer geringeren zumutbaren Unterhaltsleistung ist auszugehen, wenn der Studierende nachweist, daß der ihm von einem Elternteil geleistete Unterhalt nicht die sich aus Abs. 1 ergebende Höhe erreicht, obwohl auf Grund der Eignung des Studierenden für das gewählte Studium grundsätzlich ein Unterhaltsanspruch besteht. Der Nachweis ist nur erbracht, wenn das zuständige Gericht dem Studierenden trotz ausdrücklichem Antrag einen niedrigeren Unterhalt als nach den obigen Sätzen zugesprochen hat oder der Studierende den Unterhalt trotz einer zur Hereinbringung der laufenden Unterhaltsbeträge geführten Exekution auf wiederkehrende Leistungen, die künftig fällig werden (§ 291c der Exekutionsordnung, RGBl. Nr. 79/1896), gegebenenfalls einer Exekution zur Sicherstellung (§ 372 der Exekutionsordnung), nicht erhalten hat.
-(3) Die zumutbare Unterhaltsleistung des Ehegatten beträgt 30% des 3 707 Euro übersteigenden Betrages seiner Bemessungsgrundlage.
-(4) Die zumutbare Eigenleistung des Studierenden umfasst den 5 814 Euro übersteigenden Betrag seiner Bemessungsgrundlage. Bei Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
+§31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
+bis zu 4 725Euro ..................................0%
+für die nächsten 4 725Euro (bis 9 450 Euro) .......10%
+für die nächsten 6 195Euro (bis 15 645 Euro) ......15%
+für die nächsten 15 315Euro (bis 30 960 Euro) .....20%
+über 30 960Euro ...................................25%
+der Bemessungsgrundlage. Ein negatives Einkommen gemäß §2 Abs.2 EStG1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht im gemeinsamen Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
+(2) Von einer geringeren zumutbaren Unterhaltsleistung ist auszugehen, wenn der Studierende nachweist, daß der ihm von einem Elternteil geleistete Unterhalt nicht die sich aus Abs.1 ergebende Höhe erreicht, obwohl auf Grund der Eignung des Studierenden für das gewählte Studium grundsätzlich ein Unterhaltsanspruch besteht. Der Nachweis ist nur erbracht, wenn das zuständige Gericht dem Studierenden trotz ausdrücklichem Antrag einen niedrigeren Unterhalt als nach den obigen Sätzen zugesprochen hat oder der Studierende den Unterhalt trotz einer zur Hereinbringung der laufenden Unterhaltsbeträge geführten Exekution auf wiederkehrende Leistungen, die künftig fällig werden (§291c der Exekutionsordnung, RGBl. Nr.79/1896), gegebenenfalls einer Exekution zur Sicherstellung (§372 der Exekutionsordnung), nicht erhalten hat.
+(3) Die zumutbare Unterhaltsleistung des Ehegatten beträgt 30% des 3 707Euro übersteigenden Betrages seiner Bemessungsgrundlage.
+(4) Die zumutbare Eigenleistung für Studierende umfasst den 8000Euro übersteigenden Betrag ihrer Bemessungsgrundlage. Bei Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß §12 Abs.3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40044377","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40096539","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Bemessungsgrundlage
-§ 32. (1) Die Bemessungsgrundlage des Studierenden, der Eltern sowie des Ehegatten des Studierenden umfasst das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte kraft Gesetzes Unterhalt leistet:
+**Bemessungsgrundlage**
+§32. (1) Die Bemessungsgrundlage des Studierenden, der Eltern sowie des Ehegatten des Studierenden umfasst das Einkommen gemäß den §§8 bis 10 abzüglich der Freibeträge gemäß Abs.4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte kraft Gesetzes Unterhalt leistet:
 - 1. für jede Person bis zur Vollendung des 6. Lebensjahres 2 762 Euro;
 - 2. für jede Person nach Vollendung des 6. Lebensjahres bis zur Vollendung des 14. Lebensjahres 3 707 Euro;
 - 3. für jede Person nach Vollendung des 14. Lebensjahres bis zur Vollendung des 18. Lebensjahres 4 216 Euro;
-- 4. für jede Person nach Vollendung des 18. Lebensjahres, die gemäß § 123 Abs. 4 ASVG als Angehörige gilt oder die gemäß § 76 Abs. 1 Z 2 ASVG begünstigt in der Krankenversicherung selbst versichert ist oder die Studienbeihilfe bezieht, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß § 26 Abs. 1; sofern es sich jedoch um auswärtige Studierende im Sinne des § 26 Abs. 2 handelt, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß § 26 Abs. 2;
-- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes 1967 weitere 1 890 Euro.
-(2) Für den Studierenden selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil und den Ehegatten eines Elternteiles, soweit es sich dabei um einen Angehörigen im Sinne des § 123 ASVG handelt, ist jedenfalls ein Absetzbetrag in der Höhe gemäß Abs. 1 Z 4 erster Fall zu berücksichtigen.
+- 4. für jede Person nach Vollendung des 18. Lebensjahres, die gemäß §123 Abs.4 ASVG als Angehörige gilt oder die gemäß §76 Abs.1 Z2 ASVG begünstigt in der Krankenversicherung selbst versichert ist oder die Studienbeihilfe bezieht, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß §26 Abs.1; sofern es sich jedoch um auswärtige Studierende im Sinne des §26 Abs.2 handelt, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß §26 Abs.2;
+- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes1967 weitere 1 890 Euro.
+(2) Für den Studierenden selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil und den Ehegatten eines Elternteiles, soweit es sich dabei um einen Angehörigen im Sinne des §123 ASVG handelt, ist jedenfalls ein Absetzbetrag in der Höhe gemäß Abs.1 Z4 erster Fall zu berücksichtigen. Dieser Absetzbetrag ist auch für frühere Ehegatten des Elternteiles zu berücksichtigen, wenn für diese eine Unterhaltsverpflichtung besteht.
 (3) Leben die Eltern nicht im gemeinsamen Haushalt und leisten beide für eine Person kraft Gesetzes Unterhalt, so ist das Einkommen jedes Elternteiles um die Hälfte des für diese Person zu berücksichtigenden Absetzbetrages zu vermindern. Ist jedoch das Einkommen eines Elternteiles geringer als der demnach abzuziehende Betrag, so ist der sein Einkommen übersteigende Teilbetrag vom Einkommen des anderen Elternteiles abzuziehen.
 (4) Als Freibeträge sind zu berücksichtigen
 - 1. bei den Eltern sowie dem Ehegatten des Studierenden,
-  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 1 454 Euro;
-  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 2 035 Euro;
-- 2. beim Studierenden, seinen Eltern und seinem Ehegatten, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 9 Z 1 und Z 3 zur Berechnung herangezogen werden, jeweils weitere 1 381 Euro.
-(5) Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
+  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des §25 Abs.1 EStG1988 zur Berechnung herangezogen werden, jeweils 1 454 Euro;
+  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit.a herangezogen werden, bei diesem 2 035 Euro;
+- 2. bei den Eltern und dem Ehegatten des Studierenden jeweils weitere 1 381 Euro, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des §25 Abs.1 EStG1988 und steuerfreie Bezüge gemäß §9 Z1 und Z3 zur Berechnung herangezogen werden.
+(5) Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des §25 Abs.1 EStG1988 nicht überschreiten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40044381","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -498,11 +454,11 @@ Bemessungsgrundlage
 - 6. die Stipendienstelle in Klagenfurt für Studierende an Einrichtungen in Kärnten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40010152","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 37","id":"NOR40096556","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Senate der Studienbeihilfenbehörde
+**Senate der Studienbeihilfenbehörde**
 § 37. (1) Senate der Studienbeihilfenbehörde entscheiden über Vorstellungen.
-(2) Bei jeder Stipendienstelle ist mindestens ein Senat einzurichten, der für Studierende aller zum örtlichen Wirkungsbereich der Stipendienstelle gehörenden Ausbildungseinrichtungen zuständig ist. Bei Stipendienstellen, die in eigenständige Organisationseinheiten (Referate) gegliedert sind, ist für jedes Referat ein eigener Senat einzurichten.
+(2) Bei jeder Stipendienstelle ist mindestens ein Senat einzurichten, der für Studierende aller zum örtlichen Wirkungsbereich der Stipendienstelle gehörenden Ausbildungseinrichtungen zuständig ist.
 (3) Die Senate haben eine Funktionsperiode von zwei Jahren.
 
 ## § 38
@@ -515,19 +471,19 @@ Senate der Studienbeihilfenbehörde
 (4) Vorsitzender des Senates ist das rechtskundige Mitglied. Diesem gebührt ein Sitzungsgeld, das durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur unter Berücksichtigung der zeitlichen Belastung festzulegen ist, und der Ersatz des durch die Sitzungen verursachten Baraufwandes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40088698","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 39","id":"NOR40096557","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-8. Abschnitt
-Verfahren
-Anträge
+**8. Abschnitt**
+**Verfahren**
+**Anträge**
 § 39. (1) Studienbeihilfen werden auf Antrag zuerkannt. Der Antrag gilt für die wiederholte Zuerkennung von Studienbeihilfe während des gesamten weiteren Studiums, sofern seit dem Antrag ununterbrochen Anspruch auf Studienbeihilfe besteht.
 (2) Anträge sind im Wintersemester in der Zeit vom 20. September bis 15. Dezember und im Sommersemester in der Zeit vom 20. Februar bis 15. Mai zu stellen. An medizinisch-technischen Akademien und Hebammenakademien, deren Ausbildungsjahr bis spätestens 30. April beginnt, sind Anträge in der Zeit vom 20. Februar bis 15. Mai, ansonsten in der Zeit vom 20. September bis 15. Dezember zu stellen. Innerhalb der Antragsfrist eingebrachte Anträge bewirken eine Zuerkennung der Studienbeihilfe ab Beginn des Auszahlungszeitraumes des jeweiligen Semesters (des Ausbildungsjahres), außer wenn der Antragsteller die Zuerkennung ab einem späteren Monat beantragt. Nach Ende der Antragsfrist eingebrachte Anträge bewirken die Zuerkennung der Studienbeihilfe erst ab dem der Antragstellung folgenden Monat. Vor Beginn der Antragsfrist eingebrachte Anträge gelten ab dem ersten Tag der Frist eingebracht. Anträge sind auch dann rechtzeitig eingebracht, wenn sie nachweislich spätestens am letzten Tag der Frist zur Post gegeben wurden.
 (3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an medizinisch-technischen Akademien und Hebammenakademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
-(4) Für die Anträge sind Formblätter zu verwenden, die der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung festzulegen hat. Die Formblätter haben Hinweise auf die gemäß § 40 vorzunehmende Datenübermittlung zu enthalten. Die Verordnung ist durch Auflegen im Bundesministerium für Bildung, Wissenschaft und Kultur kundzumachen. Die Tatsache des erfolgten Auflegens sowie der Zeitpunkt des Inkrafttretens sind vom Bundesminister für Bildung, Wissenschaft und Kultur gemäß § 2 Abs. 2 des Bundesgesetzes über das Bundesgesetzblatt 1985, BGBl. Nr. 200, im Bundesgesetzblatt kundzumachen.
+(4) Für die Anträge sind Formblätter zu verwenden, die von der Studienbeihilfenbehörde auch elektronisch zur Verfügung zu stellen sind. Die Formblätter haben Hinweise auf die gemäß § 40 vorzunehmende Datenübermittlung zu enthalten.
 (5) Studierende haben für die Erledigung ihres Antrages die maßgeblichen Familien- und Einkommensverhältnisse und die sonst für die Vollziehung dieses Bundesgesetzes erforderlichen Informationen wahrheitsgemäß und vollständig anzugeben, sofern diese nicht von der Studienbeihilfenbehörde automationsunterstützt ermittelt werden. Anträge auf Studienbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Studienbeihilfenbehörde zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten unter Verwendung sicherer elektronischer Signaturen nach dem Signaturgesetz, BGBl. I Nr. 190/1999, durch Verordnung zu bestimmen.
 (6) Die für die Beurteilung des Anspruches erforderlichen Nachweise sind anzuschließen. Wenn dafür Formblätter bestehen, sind diese zu verwenden.
 (7) Die für Anträge auf Studienbeihilfe geltenden Bestimmungen sind auch auf Anträge auf Abänderung einer zuerkannten Studienbeihilfe anzuwenden. Die Abänderung wird mit dem Beginn des Zuerkennungszeitraumes wirksam, sofern der Antrag innerhalb der Antragsfrist gestellt wird, sonst mit dem auf den Antrag folgenden Monatsersten.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 98/1997)
+(8) Gegen die Versäumung der Antragsfrist ist ein Antrag auf Wiedereinsetzung in den vorigen Stand gemäß § 71 AVG zulässig.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40044383","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -561,14 +517,14 @@ Anträge
 (9) Der Studienbeihilfenbehörde sind Verknüpfungen der nach Abs. 5 bis 7 ermittelten Daten gestattet.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40044385","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 41","id":"NOR40096558","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Erledigung des Antrages
+**Erledigung des Antrages**
 § 41. (1) Die Studienbeihilfe wird unbeschadet der Bestimmungen der §§ 49 und 50 für zwei Semester (ein Ausbildungsjahr) zuerkannt.
 (2) Über Anträge ist von der Studienbeihilfenbehörde ohne unnötigen Aufschub, spätestens aber binnen drei Monaten zu entscheiden. Der Fristenlauf beginnt mit dem Tag, an dem der Antrag bei der zuständigen Stipendienstelle vollständig eingelangt ist.
 (3) Auf Grund des vorgelegten Formularantrages ist ohne weiteres Ermittlungsverfahren unter zweckmäßiger Verwendung moderner technischer Hilfsmittel, insbesondere der automationsunterstützten Datenverarbeitung, mit Bescheid zu entscheiden.
 (4) Unrichtigkeiten in Bescheiden, die durch die unrichtige oder unvollständige Übermittlung von Daten gemäß § 40 Abs. 5 bewirkt wurden, kann die Studienbeihilfenbehörde jederzeit von Amts wegen berichtigen.
-(5) Nach Ablauf des Zuerkennungszeitraumes gemäß Abs. 1 ist auf Grund des letzten Antrages (§ 39 Abs. 1 zweiter Satz) der Anspruch neu zu beurteilen, wenn seit dem letzten Antrag ununterbrochen Anspruch auf Studienbeihilfe bestand; andernfalls ist ein neuer Antrag einzubringen. Der Bescheid ist binnen sechs Wochen ab Vollständigkeit der für die Erledigung erforderlichen Daten zu erlassen. Als maßgeblicher Zeitpunkt im Sinne der §§ 1 Abs. 4, 7 Abs. 2 und 41 Abs. 2 gilt im Wintersemester der 1. Oktober, im Sommersemester der 1. März.
+(5) Nach Ablauf des Zuerkennungszeitraumes gemäß Abs. 1 ist auf Grund des letzten Antrages (§ 39 Abs. 1 zweiter Satz) der Anspruch neu zu beurteilen, wenn seit dem letzten Antrag ununterbrochen Anspruch auf Studienbeihilfe oder Studienzuschuss bestand; andernfalls ist ein neuer Antrag einzubringen. Der Bescheid ist binnen sechs Wochen ab Vollständigkeit der für die Erledigung erforderlichen Daten zu erlassen. Als maßgeblicher Zeitpunkt im Sinne der §§ 1 Abs. 4, 7 Abs. 2 und 41 Abs. 2 gilt im Wintersemester der 1. Oktober, im Sommersemester der 1. März. Wenn sämtliche für die Erlassung eines neuerlichen Bescheides erforderlichen Daten vorliegen, kann der Bescheid bereits vor dem 1. Oktober erlassen werden.
 (6) Die Studienbeihilfenbehörde hat sich beim schriftlichen Verkehr mit den Studierenden nach Möglichkeit moderner Kommunikationstechnologien, insbesondere der automationsunterstützten Datenübertragung zu bedienen.
 
 ## § 42
@@ -622,37 +578,36 @@ Erledigung des Antrages
 (3) Die Anweisung von Studienbeihilfen hat im bargeldlosen Zahlungsverkehr zu erfolgen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40062811","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 48","id":"NOR40096559","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Nachweise
+**Nachweise**
 § 48. (1) Studierende, die in den ersten beiden insgesamt inskribierten Semestern (im ersten Ausbildungsjahr), in den ersten beiden Semestern eines Magisterstudiums oder in den ersten beiden Semestern eines Doktoratsstudiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der auf das zweite Semester folgenden Antragsfrist (§ 39 Abs. 2) Nachweise über ihren Studienerfolg vorzulegen. Dies gilt auch für Studierende, die erstmals im zweiten inskribierten Semester Studienbeihilfe bezogen haben.
 (2) Die Nachweise gemäß Abs. 1 müssen zum Ausschluß der Rückzahlungsverpflichtung wenigstens das halbe Stundenausmaß jener Nachweise umfassen, die für den weiteren Bezug von Studienbeihilfe gefordert werden. Studierende an medizinisch-technischen Akademien und an Hebammenakademien haben stattdessen eine Bestätigung der Direktion über die erfolgreiche Ablegung wenigstens der Hälfte der vorgeschriebenen Einzelprüfungen vorzulegen.
-(3) Studierende, die im ersten Semester Studienbeihilfe bezogen haben und danach nicht weiter inskribieren oder das Studium nicht unmittelbar fortsetzen, haben zum Ausschluß der Rückzahlungsverpflichtung in der auf das erste Semester folgenden Antragsfrist (§ 39 Abs. 2) Studiennachweise über Prüfungen und Lehrveranstaltungen aus Pflicht- und Wahlfächern ihres Studiums im Umfang von vier Semesterwochenstunden vorzulegen.
+(3) Studierende, die im ersten Semester Studienbeihilfe bezogen haben und danach nicht weiter inskribieren oder das Studium nicht unmittelbar fortsetzen, haben zum Ausschluss der Rückzahlungsverpflichtung in der auf das erste Semester folgenden Antragsfrist (§ 39 Abs. 2) Studiennachweise über Prüfungen und Lehrveranstaltungen aus Pflicht- und Wahlfächern ihres Studiums im Umfang von sieben ECTS-Punkten oder vier Semesterstunden vorzulegen.
 (4) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnis jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe zur Folge hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40044388","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40096560","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Ruhen des Anspruches
+**Ruhen des Anspruches**
 § 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende nicht grundsätzlich im vollen Umfang zum Studien- und Prüfungsbetrieb zugelassen sind (§ 3 Abs. 6), und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder durch mehr als zwei Wochen den Präsenz- oder Zivildienst leisten. Abweichend davon tritt trotz Nichtvorliegens einer Fortsetzungsmeldung kein Ruhen des Anspruches ein, wenn Studierende innerhalb der allgemeinen Zulassungsfrist oder der Nachfrist für die Fortsetzungsmeldung ihr Studium abschließen.
 (2) Der Anspruch ruht nicht während eines Studiums an einer Universität oder Hochschule künstlerischer Richtung im Ausland in der Dauer von höchstens vier Semestern sowie während eines Studiums an einer Fachhochschule oder an einer der Akademie gleichwertigen Einrichtung im Ausland in der Dauer von höchstens zwei Semestern.
-(3) Der Anspruch auf Studienbeihilfe ruht während eines Kalenderjahres in dem Ausmaß, in dem die Bemessungsgrundlage des Studierenden 5 814 Euro übersteigt. Einkünfte des Studierenden in Monaten, für die keine Studienbeihilfe ausbezahlt wird, bleiben dabei außer Betracht.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 23/1999)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 98/1997)
+(3) Der Anspruch auf Studienbeihilfe ruht während eines Kalenderjahres in dem Ausmaß, in dem die Bemessungsgrundlage des Studierenden 8 000 Euro übersteigt. Einkünfte des Studierenden in Monaten, für die keine Studienbeihilfe ausbezahlt wird, bleiben dabei außer Betracht.
+(4) und (5) (Anm.: aufgehoben durch BGBl. I Nr. 23/1999)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40074720","since":"2005-10-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 50","id":"NOR40096561","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Erlöschen des Anspruches
+**Erlöschen des Anspruches**
 § 50. (1) Der Anspruch auf Studienbeihilfe erlischt mit Ende des Monats, in dem der Studierende
 - 1. verstorben ist oder
 - 2. die österreichische Staatsbürgerschaft verloren hat oder
 - 3. das Studium abbricht oder
 - 4. die letzte in den Studienvorschriften vorgesehene Prüfung seines Studiums, für das er Studienbeihilfe bezieht, abgelegt hat.
 (2) Der Anspruch auf Studienbeihilfe erlischt mit dem Ende des letzten Monats jenes Semesters (halben Ausbildungsjahres),
-- 1. mit dem die Anspruchsdauer für das Studium (den Studienabschnitt) endet,
-- 2. für das der Studierende keinen Studiennachweis gemäß den §§ 20 Abs. 1 Z 2 und 21 Abs. 1 Z 2 und Abs. 3 Z 2 vorgelegt hat oder
-- 3. nach dem der Studierende ein anderes Studium aufnimmt; dies gilt auch für den Wechsel der in § 3 Abs. 1 genannten Einrichtungen.
+- 1. mit dem die Anspruchsdauer für den Studienabschnitt endet, sofern nicht innerhalb der Antragsfrist des folgenden Semesters der Studienabschnitt abgeschlossen wird;
+- 2. für das der Studierende keinen Studiennachweis gemäß § 20 Abs. 1 Z 2 vorgelegt hat oder
+- 3. nach dem der Studierende ein anderes Studium aufnimmt; dies gilt auch für den Wechsel der in § 3 Abs. 1 genannten Einrichtungen; das Erlöschen tritt nicht ein, wenn die Voraussetzungen für den Anspruch auf Studienbeihilfe zum Zeitpunkt des Studienwechsels vorliegen.
 (3) Bei Studierenden an medizinisch-technischen Akademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 17a Abs. 3 MTD-Gesetz vom weiteren Besuch der medizinisch-technischen Akademie ausgeschlossen wurde.
 (4) Bei Studierenden an Hebammenakademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Hebammenakademie ausgeschlossen wurde.
 (5) Bei Studierenden an Fachhochschul-Studiengängen erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem ein vorgeschriebenes Berufspraktikum negativ beurteilt wurde oder in dem der Studierende vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
@@ -700,14 +655,14 @@ Erlöschen des Anspruches
 (3) Für das Erlöschen und für die Rückzahlung des Versicherungskostenbeitrages sind die §§ 50 und 51 anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40062813","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 52b","id":"NOR40096562","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Studienabschluss-Stipendien
+**Studienabschluss-Stipendien**
 § 52b. (1) Studienabschluss-Stipendien dienen der Förderung von Studierenden, die sich in der Abschlussphase ihres Studiums befinden. Die Höhe der Studienabschluss-Stipendien beträgt zwischen 500 und 1 090 € monatlich. Die Auszahlung des Studienabschluss-Stipendiums erfolgt durch höchstens achtzehn Monate.
 (2) Studienabschluss-Stipendien werden von der Studienbeihilfenbehörde nach Richtlinien der zuständigen Bundesminister im Wege der Privatwirtschaftsverwaltung zuerkannt. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (3) Voraussetzung für die Gewährung ist, dass der Studierende jedenfalls
 - 1. voraussichtlich das Studium längstens innerhalb von achtzehn Monaten ab Zuerkennung des Studienabschluss-Stipendiums abschließen wird,
-- 2. noch kein Studium oder keine andere gleichwertige Ausbildung abgeschlossen hat,
+- 2. noch kein Studium und auch keine andere gleichwertige Ausbildung mit Ausnahme eines Bachelorstudiums abgeschlossen hat,
 - 3. zum Zeitpunkt der Zuerkennung des Studienabschluss-Stipendiums das 41. Lebensjahr noch nicht überschritten hat,
 - 4. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums mindestens drei volle Jahre zumindest halbbeschäftigt war oder ein diesem Beschäftigungsausmaß entsprechendes Einkommen erzielt hat, wobei Schutzfristen gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder gleichartigen österreichischen Rechtsvorschriften sowie Kindererziehungszeiten während eines Karenzurlaubes gemäß den §§ 15 ff. MSchG, §§ 2 ff. des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, oder gleichartigen österreichischen Rechtsvorschriften im vollen Ausmaß zu berücksichtigen sind,
 - 5. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums keine Studienbeihilfe bezogen hat,
@@ -718,7 +673,7 @@ Studienabschluss-Stipendien
 (6) Für Studienabschluss-Stipendien ist im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur jährlich ein Betrag von 2% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40096563","since":"2008-03-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 52c","id":"NOR40096564","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 Studienzuschuss
 § 52c. (1) Der Studienzuschuss ist eine Förderung zur Tragung des allgemeinen Studienbeitrages oder einer vergleichbaren Studiengebühr an Bildungseinrichtungen gemäß § 3 Abs. 1 oder gleichgestellten Bildungseinrichtungen.
@@ -728,6 +683,13 @@ Studienzuschuss
 (5) Der Studienzuschuss ist gemeinsam mit der Studienbeihilfe zu beantragen.
 (6) Der Studienzuschuss ist jährlich zweimal jeweils zur Hälfte im Wintersemester und im Sommersemester auszuzahlen.
 (7) Für das Ruhen, das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 49, 50 und 51 anzuwenden.
+
+## § 52d
+<!-- {"label":"§ 52d","id":"NOR40096565","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+
+**Refundierung der Studienbeiträge**
+§ 52d. (1) Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung die Refundierung von Studienbeiträgen anhand von Richtlinien an Studierende vorsehen, die gemeinnützige Tätigkeiten zur pädagogischen Unterstützung im Bildungsbereich (Mentoring) im Ausmaß von 60 Stunden pro Semester geleistet haben. Die Richtlinien sind vom Bundesminister oder der Bundesministerin für Wissenschaft und Forschung, hinsichtlich Studierender an Pädagogischen Hochschulen jedoch vom Bundesminister oder der Bundesministerin für Unterricht, Kunst und Kultur zu erlassen. Die Refundierung erfolgt nur unter der Voraussetzung, dass die Studierenden nicht in anderer Form von der Tragung der Studienbeiträge entlastet werden.
+(2) Die Refundierung der Studienbeiträge ist nicht als Entgelt im Sinne des Arbeitsvertragsrechts und des Sozialversicherungsrechts und nicht als Einnahme im Sinne des Einkommensteuergesetzes 1998 zu qualifizieren. Die auf Grund dieses Vertrages ausgeübte Tätigkeit (Mentoring) unterliegt nicht dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975 (AuslBG) und dem Arbeitsverfassungsgesetz, BGBl. Nr. 422/1974 (ArbVG). Die Tätigkeit zur Vermittlung von Studierenden an Einrichtungen, an denen die soziale Aktivität geleistet wird, gilt nicht als Arbeitsvermittlung im Sinne des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1963 (AMFG). In der Unfallversicherung gemäß § 175 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2007, gelten als Arbeitsunfälle auch Unfälle, die sich bei der ausgeübten Tätigkeit (Mentoring) sowie bei den Wegen von und zur Einrichtung, bei der diese Tätigkeit verrichtet wird, ereignen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40088700","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
@@ -759,13 +721,13 @@ Studierende haben
 - 4. dem Antrag die erforderlichen Nachweise beizuschließen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40062815","since":"2005-09-01","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 56","id":"NOR40096566","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 **Zuerkennung**
 § 56. (1) Die Höhe der Beihilfe für ein Auslandsstudium beträgt bis zu 582 Euro monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten vom Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
 (2) Beihilfe für ein Auslandsstudium ist für höchstens insgesamt 20 Monate zu gewähren.
 (3) Die Beihilfe für ein Auslandsstudium wird monatlich ausbezahlt.
-(4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen. Sofern im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 87/327/EWG, Amtsblatt Nr. L 166 vom 5. Juni 1987, CELEX-Nr. 387D0327) den im Ausland absolvierten Studien ECTS-Anrechnungspunkte zugeteilt sind, kann der Studienerfolgsnachweis auch dadurch erbracht werden, dass für jeden Monat des Auslandsstudiums mindestens drei ECTS-Anrechnungspunkte nachgewiesen werden.
+(4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen. Sofern im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 87/327/EWG, Amtsblatt Nr. L 166 vom 5. Juni 1987, CELEX-Nr. 387D0327) den im Ausland absolvierten Studien ECTS-Anrechnungspunkte zugeteilt sind, kann der Studienerfolgsnachweis auch dadurch erbracht werden, dass für jeden Monat des Auslandsstudiums mindestens drei ECTS-Anrechnungspunkte nachgewiesen werden. Die Frist für die Vorlage des Studienerfolgsnachweises über die im Ausland betriebenen Studien kann bei Vorliegen wichtiger Gründe im Sinne des § 19 Abs. 2 und 3 erstreckt werden.
 (5) Der Anspruch auf Beihilfe für ein Auslandsstudium erlischt mit Ende des Monats, mit dem das Auslandsstudium abgebrochen wurde. Im übrigen sind die Bestimmungen der §§ 50 und 51 anzuwenden.
 (6) Semester eines Auslandsstudiums, für die Studienbeihilfe oder eine Beihilfe für ein Auslandsstudium gewährt wurde, sind in die Anspruchsdauer auf Studienbeihilfe einzurechnen.
 
@@ -796,22 +758,33 @@ Studierende haben
 § 56c. (1) Sprachstipendien dienen zur Unterstützung von Studienbeihilfenbeziehern, die ein Auslandsstudium betreiben und zur Vorbereitung auf das Auslandsstudium einen Sprachkurs absolvieren.
 (2) Sprachstipendien werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
-## § 57
-<!-- {"label":"§ 57","id":"NOR40044399","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+## § 56d
+<!-- {"label":"§ 56d","id":"NOR40096567","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-3. Abschnitt
-Leistungsstipendien an Universitäten, Universitäten der Künste,
-Theologischen Lehranstalten und Fachhochschul-Studiengängen
-Förderungsziel
-§ 57. (1) Leistungsstipendien an Universitäten, Universitäten der Künste und Theologischen Lehranstalten dienen zur Anerkennung hervorragender Studienleistungen.
-(2) Leistungsstipendien für Studierende an Fachhochschul-Studiengängen (Fachhochschulen), dienen zur Anerkennung hervorragender Studienleistungen und zur Unterstützung bei der Anfertigung wissenschaftlicher Arbeiten.
+**Mobilitätsstipendien**
+§ 56d. (1) Mobilitätsstipendien dienen der Unterstützung von Studien, die zur Gänze an anerkannten Universitäten, Fachhochschulen und Pädagogischen Hochschulen außerhalb Österreichs in Ländern des Europäischen Wirtschaftsraumes oder in der Schweiz betrieben werden.
+(2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien des Bundesministers für Wissenschaft und Forschung zuerkannt.
+(3) Voraussetzung für die Gewährung ist, dass die Studierenden, die ein Mobilitätsstipendium beantragen,
+- 1. die Hochschulreife in Österreich erworben haben,
+- 2. den Wohnsitz und den Mittelpunkt der Lebensinteressen mindestens fünf Jahre vor Aufnahme des Studiums, für das ein Mobilitätsstipendium beantragt wird, in Österreich hatten und
+- 3. noch keine andere Förderung nach diesem Bundesgesetz beantragt haben.
+(4) Die sonstigen Voraussetzungen entsprechen jenen für die Studienbeihilfe (§§ 6 bis 25).
+(5) Die Berechnung und die Zuerkennung der Mobilitätsstipendien erfolgt nach den Bestimmungen der §§ 26 bis 51 mit der Maßgabe, dass generell von einem Höchststipendium gemäß § 26 Abs. 2 Z 4 (Studienbeihilfe für auswärtige Studierende) auszugehen ist und andere Ausbildungsförderungen anzurechnen sind. Die Zuerkennung erfolgt im Wege der Privatwirtschaftsverwaltung.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40096568","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+
+**3. Abschnitt**
+**Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengängen**
+**Förderungsziel**
+§ 57. Leistungsstipendien an Universitäten, Privatuniversitäten, Fachhochschul-Studiengängen und Theologischen Lehranstalten dienen zur Anerkennung hervorragender Studienleistungen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40062816","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 58","id":"NOR40096569","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Zuweisung der Förderungsmittel
-§ 58. (1) Pro Studienjahr ist für Leistungsstipendien an Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 3% der im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Wissenschaft (Budgetkapitel 14), im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
+**Zuweisung der Förderungsmittel**
+§ 58. (1) Pro Studienjahr ist für Leistungsstipendien und Förderungsstipendien (§§ 63 ff.) an Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 5 % der im Bereich des Bundesministeriums für Wissenschaft und Forschung im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
+(2) Der Bundesminister für Wissenschaft und Forschung hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventinnen und Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 700 Euro nicht unterschreiten.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40044401","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -833,13 +806,13 @@ Zuweisung der Förderungsmittel
 (2) Das Vorliegen der Voraussetzungen ist vom zuerkennenden Organ zu beurteilen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40088702","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 61","id":"NOR40096570","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Zuerkennung
+**Zuerkennung**
 § 61. (1) Ein Leistungsstipendium darf die Höhe des Studienbeitrages gemäß § 91 Abs. 1 des Universitätsgesetzes 2002 für zwei Semester nicht unterschreiten und 1 500 Euro nicht überschreiten.
 (2) Die Zuerkennung der Leistungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Bewerbungen der Studierenden. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (3) Die Zuerkennung der Leistungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden. Bei Förderung wissenschaftlicher Arbeiten ist § 66 sinngemäß anzuwenden.
-(4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
+(4) Die Bildungseinrichtungen haben eine Reihung der Bewerbungen zu veröffentlichen. Den Bewerberinnen und Bewerbern ist eine begründete Entscheidung über den Erfolg ihrer Bewerbung zu übermitteln.
 (5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Kultur jährlich einen Bericht über ihre Strategie bei der Leistungsförderung, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Leistungsstipendien zu übermitteln.
 
 ## § 62
@@ -856,19 +829,18 @@ Zuerkennung
 (5) Im übrigen sind die §§ 59 bis 61 sinngemäß anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12126269","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 63","id":"NOR40096571","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
 **5. Abschnitt**
 **Förderungsstipendien**
 **Förderungsziel**
-§ 63. Förderungsstipendien dienen zur Förderung wissenschaftlicher oder künstlerischer Arbeiten von Studierenden ordentlicher Studien an Universitäten, Kunsthochschulen und Theologischen Lehranstalten.
+§ 63. Förderungsstipendien dienen zur Förderung wissenschaftlicher oder künstlerischer Arbeiten von Studierenden ordentlicher Studien an Universitäten, Privatuniversitäten, Fachhochschul-Studiengängen und Theologischen Lehranstalten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40062817","since":"2005-02-16","amended_by":"BGBl. I Nr. 11/2005"} -->
+<!-- {"label":"§ 64","id":"NOR40096572","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-Zuweisung der Förderungsmittel
-§ 64. (1) Pro Kalenderjahr ist für Förderungsstipendien insgesamt ein Betrag von 1% der im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur, Vollziehungsbereich Wissenschaft (Budgetkapitel 14), im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Universitäten der Künste und Theologischen Lehranstalten nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
+**Zuweisung der Förderungsmittel**
+§ 64. Die Zuweisung der Förderungsmittel erfolgt gemeinsam mit den Mitteln für Leistungsstipendien (§ 58) durch Verordnung des Bundesministers für Wissenschaft und Forschung.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40044407","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -898,11 +870,21 @@ Zuweisung der Förderungsmittel
 (5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Kultur die Ausschreibung der Förderungsstipendien sowie jährlich einen Bericht über ihre Förderungsstrategie, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Förderungsstipendien zu übermitteln.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40010177","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 68","id":"NOR40096573","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
 
-6. Abschnitt
-Studienunterstützungen
-§ 68. (1) Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung an Studierende und Absolventen ordentlicher Studien, zum Ausgleich sozialer Härten oder besonders schwieriger Studienbedingungen, zur Unterstützung von Wohnkosten, zur Förderung von Studien an grenznahen nichtösterreichischen Universitäten und an nichtösterreichischen Fernuniversitäten, zur Förderung nach Maßgabe der Studienvorschriften besonderer Studienleistungen, zur Förderung von Auslandsaufenthalten, zur Förderung wissenschaftlicher oder künstlerischer Arbeiten, sowie zur Förderung des Erwerbs von Berufspraxis Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei Semester darf eine Studienunterstützung 180 Euro nicht unterschreiten und den Betrag der höchstmöglichen Studienbeihilfe für diesen Zeitraum nicht überschreiten.
+**6. Abschnitt**
+**Studienunterstützungen**
+§ 68. (1) Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung an Studierende sowie Absolventinnen und Absolventen ordentlicher Studien
+- 1. zum Ausgleich sozialer Härten oder besonders schwieriger Studienbedingungen,
+- 2. zur Unterstützung von Wohnkosten,
+- 3. zur Förderung von Studien an grenznahen nichtösterreichischen Universitäten und an nichtösterreichischen Fernuniversitäten,
+- 4. zur Förderung nach Maßgabe der Studienvorschriften besonderer Studienleistungen,
+- 5. zur Förderung von Auslandsaufenthalten,
+- 6. zur Förderung wissenschaftlicher oder künstlerischer Arbeiten,
+- 7. zur Förderung des Erwerbs von Berufspraxis,
+- 8. zur Unterstützung bei der Finanzierung von Studienbeiträgen,
+- 9. zur Förderung behinderter Studierender im Sinne des § 19 Abs. 3 Z 3
+Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei Semester darf eine Studienunterstützung 180 Euro nicht unterschreiten und den Betrag der höchstmöglichen Studienbeihilfe für diesen Zeitraum nicht überschreiten.
 (2) Für Studienunterstützungen ist im Bereich jedes Bundesministeriums jährlich ein Betrag von mindestens 1% der jeweiligen Aufwendungen des letzten Kalenderjahres für die Studienförderung zur Verfügung zu stellen.
 
 ## § 68a
@@ -967,7 +949,7 @@ Studienunterstützungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40088704","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 75","id":"NOR40102149","since":"2008-09-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
