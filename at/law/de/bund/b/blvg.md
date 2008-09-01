@@ -95,14 +95,13 @@ bis 3 ! 8 ! 7 ! 6
 Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGBl. Nr. 201/1975 geregelten Lehrplan geführt werden, sind die Schultage den Kurstagen gleichzuhalten. Als Schultag ist ein Kalendertag nur einmal zu zählen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40089242","since":"2007-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40072849","since":"2008-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
-§ 4. (1) Die §§ 2 und 3 sind
+§ 4. Die §§ 2 und 3 sind
 - 1. auf Lehrer an nicht ganzjährig geführten Schulen und Klassen,
 - 2. auf Lehrer an lehrgangs-, kurs- oder seminarmäßig geführten Schulen, Klassen und Studienveranstaltungen und
 - 3. auf Lehrer mit auf Grund der Lehrfächerverteilung, von Blockungen und anderen autonomen Gestaltungsmöglichkeiten unregelmäßiger oder nicht ganzjähriger Unterrichtserteilung
 mit wöchentlich unterschiedlichem Beschäftigungsausmaß mit der Maßgabe anzuwenden, dass die Gesamtzahl der Jahresstunden jener eines vergleichbaren Lehrers in den von Z 1 bis 3 nicht erfassten Fällen entspricht. Als nicht ganzjährig geführte Schulen und Klassen gelten insbesondere Schulen und Klassen, deren Unterrichtsjahr auf Grund schulzeitrechtlicher Vorschriften verkürzt wird, sowie Klassen, bei denen wegen einer abschließenden Prüfung (zB Reifeprüfung, Reife- und Diplomprüfung oder Abschlussprüfung) für Schüler das Unterrichtsjahr gemäß § 2 Abs. 2 Z 1 lit. c des Schulzeitgesetzes 1985, BGBl. Nr. 77, mit dem Tag vor dem Beginn der Klausurprüfung endet. Bei einem nicht im Ausmaß seiner vollen Lehrverpflichtung verwendeten Lehrer ist in den Fällen der Z 1 bis 3 eine unterschiedliche Verwendung in der Höhe des sich ergebenden Mittelwertes abzugelten.
-(2) Liegt die regelmäßige wöchentliche Lehrverpflichtung des Lehrers mit allfälligen Einrechnungen nach den §§ 9, 10 und 12 um höchstens 0,5 Werteinheiten unter 20 Werteinheiten, so ist er in dienst- und besoldungsrechtlicher Hinsicht wie ein vollbeschäftigter Lehrer zu behandeln. Dieser Lehrer ist vorrangig zu Supplierungen heranzuziehen. Das Ausmaß der Unterschreitung ist durch Überschreitung der regelmäßigen wöchentlichen Lehrverpflichtung innerhalb des laufenden Schuljahres im Verhältnis 1:1 auszugleichen. In diesem Fall ist jener Teil der Überschreitung, der diesem Ausgleich dient, für andere dienstrechtliche und für besoldungsrechtliche Ansprüche nicht zu berücksichtigen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12111461","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -114,12 +113,12 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß mit der Maßgabe anzuw
 sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese Umrechnung gilt nicht für an Samstag-Vormittagen gehaltene Unterrichtsstunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40061811","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40061812","since":"2008-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-§ 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden (Wochenstunden), sondern
+§ 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden Wochenstunden), sondern
 - 1. nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen oder
 - 2. Fernunterricht
-vorgesehen ist, hat der zuständige Bundesminister unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40072850","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
@@ -154,7 +153,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40089151","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40089152","since":"2008-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
@@ -180,7 +179,7 @@ Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 (3) Inwieweit Nebenleistungen, für die keine Vergütungen vorgesehen sind und die
 - 1. vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und
 - 2. durch die Bestimmungen dieses Bundesgesetzes nicht erfasst sind,
-in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Bestimmungen dieses Bundesgesetzes angeführten Leistungen.
+in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Bestimmungen dieses Bundesgesetzes angeführten Leistungen.
 (3a) Der Schulleiter kann unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der Einrechnungen vornehmen, die für die betreffende Schule nach den Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung vorgesehen sind. Er hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
 (3b) Zusätzlich zu den auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Einrechnungen kann der Schulleiter für die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht verwendeten Informationstechnologie-Arbeitsplätze an mittleren und höheren Schulen
 - 1. mit mindestens 11 Klassen eine Einrechnung von einer Wochenstunde,
@@ -197,7 +196,7 @@ der Lehrverpflichtungsgruppe II je Schule in die Lehrverpflichtung eines Lehrers
 § 9a. Die von einem Unterrichtspraktikanten in einem Unterrichtsgegenstand zu haltenden Unterrichtsstunden sind in die Lehrverpflichtung des Lehrers einzurechnen, der mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40061815","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40061816","since":"2008-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Einrechnung von Erziehertätigkeiten und Aufsichtsführung
 in die Lehrverpflichtung
@@ -217,7 +216,7 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 (10) Inwieweit Nebenleistungen, die vom Erzieher außerhalb
 - 1. der gemäß Abs. 1 bis 7 und 9 genannten Leistungen und
 - 2. der durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegoltenen Leistungen
-erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
+erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40089153","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
