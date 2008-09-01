@@ -951,7 +951,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40102149","since":"2008-09-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
 (2) An Studienbeihilfenbezieher, die am 1. März 1999 auf Grund eines rechtskräftigen Bescheides Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ab diesem Zeitpunkt unter Berücksichtigung der geänderten Höchststudienbeihilfenbeträge (§§ 26 bis 28), der geänderten Absetzbeträge (§ 32 Abs. 1 Z 4) und Freibeträge (§ 32 Abs. 4 Z 2) neu zu berechnen und unter Berücksichtigung der zwölfmonatigen Auszahlung auszubezahlen, ohne dass es hiezu eines Erhöhungsantrages bedarf. Dies gilt auch für Studienbeihilfenbezieher, die am 1. Jänner 2000 auf Grund eines rechtskräftigen Bescheides Anspruch auf Studienbeihilfe haben.
 (3) Auf Studierende, die vor Inkrafttreten dieses Bundesgesetzes ihr Studium nach Ablegung der ersten Diplomprüfung gewechselt haben, ist anstelle des § 17 dieses Bundesgesetzes der § 2 Abs. 3 lit. a des Studienförderungsgesetzes 1983 in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung anzuwenden.
@@ -984,6 +984,9 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (27) Studierende, die ein Studium an einer Pädagogischen Akademie vor dem Studienjahr 2007/08 aufgenommen haben, können den günstigen Studienerfolg auch gemäß § 23 in der bis 31. August 2007 geltenden Fassung nachweisen.
 (28) Für Studierende an Pädagogischen Hochschulen, die ein Lehramtsstudium vor dem Studienjahr 2006/07 an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, begonnen haben und dieses ab dem Studienjahr 2007/08 als Bachelorstudium fortführen, verlängert sich die Anspruchsdauer um weitere zwei Semester.
 (29) Bei Studierenden, denen eine Studienbeihilfe für das Sommersemester 2007 und das Wintersemester 2007/08 bewilligt wurde, ist die Studienbeihilfe für das Wintersemester 2007/08 unter Berücksichtigung der ab 1. September 2007 geltenden Bestimmungen um 12% zu erhöhen. Die Studierenden sind über diese Erhöhung zu informieren.
+(30) Bei Studierenden, denen eine Studienbeihilfe oder ein Studienzuschuss für das Sommersemester 2008 und das Wintersemester 2008/09 bewilligt wurde, sind die Studienbeihilfe und der Studienzuschuss mit Stichtag zum Zeitpunkt der Antragstellung unter Berücksichtigung der ab 1. September 2008 geltenden Bestimmungen neu zu berechnen.
+(31) § 18 Abs. 7 ist auf Studierende, die ihr Studium vor dem Studienjahr 2008/09 aufgenommen haben, nicht anzuwenden.
+(32) Die Höhe des Studienzuschusses für Studierende an österreichischen Universitäten, österreichischen Universitäten der Künste gemäß § 91 Abs. 1 Universitätsgesetz 2002 oder an österreichischen öffentlichen Pädagogischen Hochschulen gemäß § 69 Abs. 1 Hochschulgesetz 2005 für den Zeitraum 1. September 2008 bis 28. Februar 2009 entspricht abweichend von § 52c Abs. 2 dem jeweils entrichteten Studienbeitrag für ein Semester. Dieser Studienzuschuss ist abweichend von § 52c Abs. 6 zur Gänze im Wintersemester auszuzahlen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40088705","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
