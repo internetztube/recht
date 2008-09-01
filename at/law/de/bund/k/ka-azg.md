@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40071652","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40101221","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -26,8 +26,9 @@ language_status: "official"
 - 6. Sanatorien,
 - 7. selbständigen Ambulatorien insbesondere Röntgeninstituten und Zahnambulatorien,
 - 8. Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher/innen bestimmt sind,
-- 9. Krankenabteilungen in Justizanstalten und
-- 10. Kuranstalten
+- 9. Krankenabteilungen in Justizanstalten,
+- 10. Kuranstalten,
+- 11. Organisationseinheiten zur stationären Pflege in Pflegeheimen und ähnlichen Einrichtungen
 als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst zur Aufrechterhaltung des Betriebes ununterbrochen erforderlich ist.
 (2) Als Angehörige von Gesundheitsberufen im Sinne dieses Bundesgesetzes gelten
 - 1. Ärzte/Ärztinnen gemäß Ärztegesetz 1998, BGBl. I Nr. 169,
@@ -94,13 +95,14 @@ Für die Berechnung zählt eine durchgehende Arbeitszeit von mehr als 32 Stunden
 (6) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass abweichend von § 2 Z 3 als Wochenarbeitszeit die Arbeitszeit innerhalb eines anderen Zeitraumes von 168 aufeinander folgenden Stunden gilt. Eine solche Regelung muss einheitlich für sämtliche Dienstnehmer/innen einer Organisationseinheit, die verlängerte Dienste leisten, getroffen werden. Abs. 3 ist anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12113184","since":"1997-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40101222","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
 
-**Überstundenarbeit**
+**Überstundenarbeit und vertragsrechtliche Bestimmungen**
 § 5. (1) Überstundenarbeit liegt vor, wenn die Tagesarbeitszeit acht Stunden bzw. bei einer anderen Verteilung der Arbeitszeit innerhalb der Woche neun Stunden oder die Wochenarbeitszeit 40 Stunden übersteigt, soweit nicht durch Kollektivvertrag abweichende Regelungen getroffen werden. Für Krankenanstalten, für die mangels Bestehen einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann, können abweichende Regelungen durch Betriebsvereinbarung getroffen werden.
 (2) Dienstnehmer/innen dürfen außerhalb der festgelegten Arbeitszeiteinteilung zu Überstundenarbeit nur herangezogen werden, wenn berücksichtigungswürdige Interessen der Dienstnehmer/innen der Überstundenarbeit nicht entgegenstehen.
 (3) Für Überstundenarbeit gebührt ein Zuschlag von 50 vH. Der Berechnung dieses Zuschlages ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen.
-(4) Abs. 1 bis 3 gelten nicht für Dienstnehmer/innen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen. Dienstrechtliche Regelungen in Bundesgesetzen oder Landesgesetzen bleiben unberührt.
+(4) Die Bestimmungen der §§ 19c, 19d und 19g des Arbeitszeitgesetzes, BGBl. Nr. 461/1969, sind anzuwenden.
+(5) Abs. 1 bis 4 gelten nicht für Dienstnehmer/innen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen. Dienstrechtliche Regelungen in Bundesgesetzen oder Landesgesetzen bleiben unberührt.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40034259","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
@@ -193,7 +195,7 @@ verrichten.
 § 10. Der/die Dienstgeber/in hat in jeder Organisationseinheit an geeigneter, für die Dienstnehmer/innen leicht zugänglicher Stelle einen Aushang über die Diensteinteilung gut sichtbar anzubringen oder den Dienstnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40048287","since":"2004-01-01","amended_by":"BGBl. I Nr. 146/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40101223","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
 
 **Aufzeichnungspflicht**
 § 11. (1) Der/die Dienstgeber/in hat zur Überwachung der in diesem Bundesgesetz geregelten Angelegenheiten im Betrieb bzw. in der Dienststelle Aufzeichnungen über die geleisteten Arbeitsstunden zu führen.
@@ -204,18 +206,27 @@ verrichten.
   - b) es dem/der Dienstnehmer/in überlassen wird, innerhalb eines festgelegten Zeitraumes die Ruhepausen zu nehmen, und
 - 2. durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung keine längeren Ruhepausen als das Mindestausmaß gemäß § 6 Abs. 1 und 2 vorgesehen sind und
 - 3. von dieser Vereinbarung oder vom getroffenen Einvernehmen nicht abgewichen wird.
+(4) Ist wegen Fehlens von Aufzeichnungen über die geleisteten Dienststunden die Feststellung der tatsächlich geleisteten Arbeitszeit unzumutbar, werden Verfallsfristen gehemmt.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40101224","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
+
+**Überlassung**
+§ 11a. (1) Eine Überlassung im Sinne dieses Bundesgesetzes liegt vor, wenn Dienstnehmer/innen Dritten zur Verfügung gestellt werden, um für sie unter deren Kontrolle zu arbeiten. Überlasser/in ist, wer als Dienstgeber/in Dienstnehmer/innen zur Arbeitsleistung an Dritte verpflichtet. Beschäftiger/in ist, wer diese Dienstnehmer/innen zur Arbeitsleistung einsetzt.
+(2) Für die Dauer der Überlassung gelten die Beschäftiger/innen als Dienstgeber/innen im Sinne dieses Bundesgesetzes.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40034269","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40101225","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
 
 **Strafbestimmungen**
-§ 12. (1) Dienstgeber/innen und deren Bevollmächtigte, die
+§ 12. (1) Dienstgeber/innen, die
 - 1. Dienstnehmer/innen über die Grenzen gemäß §§ 3 oder 4 hinaus beschäftigen,
 - 2. Ruhepausen gemäß § 6 nicht gewähren,
 - 3. die Ruhezeit gemäß § 7 nicht gewähren,
 - 4. die Aufzeichnungspflicht gemäß § 11 verletzen,
 - 5. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 5b Abs. 1 verletzt,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
+(1a) Verstöße gegen die Aufzeichnungspflichten gemäß § 11 sind hinsichtlich jedes/jeder einzelnen Dienstnehmer/in gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz des B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## § 13
