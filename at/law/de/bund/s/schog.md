@@ -215,10 +215,13 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 ## § 8e
 <!-- {"label":"§ 8e","id":"NOR40100877","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
 
-Sprachförderkurse
-§ 8e. (1) (Anm.: Tritt mit 1.9.2008 in Kraft)
-(2) (Anm.: Tritt mit 1.9.2008 in Kraft)
-(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2008/09 und 2009/10 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens ein Unterrichtsjahr und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+**Sprachförderkurse**
+§8e. (1) In den Schuljahren 2008/09 und 2009/10 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen und Polytechnischen Schulen, die gemäß §4 Abs.2 lit.a des Schulunterrichtsgesetzes, BGBl. Nr.472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein Unterrichtsjahr und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
+(2) In den Sprachförderkursen findet im Ausmaß von elf Wochenstunden
+- 1. in der Volksschule an Stelle der in §10 Abs.1, Abs.2 lit.a und Abs.3 Z1 genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“,
+- 2. in der Hauptschule an Stelle der in §16 Abs.1 Z1 genannten Pflichtgegenstände der Pflichtgegenstand „Deutsch“ unter Zugrundelegung der für Deutsch als Zweitsprache vorgesehenen besonderen didaktischen Grundsätze und
+- 3. in der Polytechnischen Schule an Stelle der in §29 Abs.1 lit.a und b genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ Anwendung. Sprachförderkurse können auch integrativ im Unterricht der in Z1 bis 3 genannten Pflichtgegenstände stattfinden.
+(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß §33a sind, können in den Schuljahren 2008/09 und 2009/10 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens ein Unterrichtsjahr und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40100878","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
