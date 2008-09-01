@@ -368,7 +368,7 @@ VIII. Abschriftgebühr im Strafverfahren
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40096498","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40100035","since":"2008-09-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -737,7 +737,7 @@ der Niederlassung 8 Euro
 5. Durchführung der Revision 8 Euro
 5a. Einreichung des
 Jahresabschlusses und des
-Konzernabschlusses 41 Euro
+Konzernabschlusses 17 Euro
 6. Einbringung 78 Euro
 7. Vermögensübertragung 78 Euro
 8. Übernahme oder Übertragung von
@@ -854,8 +854,8 @@ werden, weil sie im Inland eine Zweigniederlassung errichten, unterliegen der Ge
 unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
 - 15. Im Fall der Löschung eines Rechtsträgers sind alle damit
 verbundenen Löschungen von den Eintragungsgebühren befreit.
-- 15a. Einreichungen gemäß §§ 277 bis 281 UGB, die nach Maßgabe der
-technischen Möglichkeiten im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5a befreit.
+- 15a. Einreichungen gemäß §§ 277 bis 281 UGB, die mangels
+Überschreitens der Umsatzerlösgrenze in Papierform erfolgen dürften (§ 277 Abs. 6 zweiter Satz UGB), die aber dennoch im Weg des elektronischen Rechtsverkehrs vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5a befreit.
 Zu Z II:
 - 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte
 für dieselbe Forderung an mehreren Schiffen erworben werden.
