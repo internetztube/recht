@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40100603","since":"2008-07-29","amended_by":"BGBl. II Nr. 272/2008"} -->
+<!-- {"label":"Art. 1","id":"NOR40101504","since":"2008-09-05","amended_by":"BGBl. II Nr. 313/2008"} -->
 
 - 1. im Burgenland:
 Ambulantes Betreuungsangebot
@@ -48,7 +48,7 @@ Rudolfsbahngürtel 30
 9020 Klagenfurt
 Oikos
 Verein für Suchtkranke - Beratungsstelle
-Hoffmanngasse 15
+Pischeldorferstraße 7
 9020 Klagenfurt
 Stationäres Betreuungsangebot
 Landeskrankenhaus Klagenfurt
@@ -72,6 +72,18 @@ Ambulantes Betreuungsangebot
 Niederösterreichische Suchtberatung
 Marienplatz 1 (Salvatorianerkloster)
 2130 Mistelbach
+Psychosoziale Zentren GmbH
+Suchtberatung Gänserndorf
+Bahnstraße 51
+2230 Gänserndorf
+Psychosoziale Zentren GmbH
+Suchtberatung Tulln
+Königstetterstraße 1
+3430 Tulln
+Psychosoziale Zentren GmbH
+Suchtberatung Bruck/Leitha
+Leithagürtel 17
+2460 Bruck/Leitha
 Suchtberatung Baden des Anton-Proksch-Instituts
 Helenenstraße 40/4/41
 2500 Baden
@@ -157,6 +169,10 @@ Landesverband für Psychohygiene
 Drogenberatung Salzburg
 St. Julien-Straße 9a
 5020 Salzburg
+Landesverband für Psychohygiene
+Substitutionsstelle für Opiatabhängige
+Auerspergstraße 46
+5020 Salzburg
 Sozialmedizinischer Dienst – Drogenberatung des Amtes der Salzburger Landesregierung Fanny-von-Lehnert-Strasse 1
 5020 Salzburg
 - 6. in der Steiermark:
@@ -225,8 +241,8 @@ Wagner Jauregg-Platz 13
 - 7. in Tirol:
 Ambulantes Betreuungsangebot
 Ambulante Suchtpräventionsstelle der Innsbrucker Soziale Dienste GmbH
-Haydnplatz 5
-6020 Innsbruck
+Bürgergarten
+Ing.-Etzel-Straße 5/3. St. 6020 Innsbruck
 Drogenberatungsstelle des Jugendzentrums Z 6
 Dreiheiligenstraße 9
 6020 Innsbruck
