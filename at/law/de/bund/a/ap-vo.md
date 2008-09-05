@@ -34,9 +34,9 @@ als “erläuterungsbedürftig” anzuführen, wenn sie vor Abschluss der Prüfu
 § 4. Die Anlage zum Prüfungsbericht über den Jahresabschluss gem. § 63 Abs. 5 BWG bzw. die Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 6 BWG ist der FMA und der Oesterreichischen Nationalbank innerhalb der Fristen des § 44 Abs. 1 und 4 BWG vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40091320","since":"2007-11-01","amended_by":"BGBl. II Nr. 269/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40101496","since":"2008-09-05","amended_by":"BGBl. II Nr. 310/2008"} -->
 
-In-Kraft-Treten
+**In-Kraft-Treten**
 § 5. (1) Diese Verordnung tritt mit 29. September 2005 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 29. September 2005 enden.
 (2) Beinhaltet ein Geschäftsjahr auch Monate vor November 2007, ist hinsichtlich der Monate vor November 2007 der Teil I Punkt 9 der Anlage in der Fassung der Verordnung BGBl. II Nr. 305/2005 weiterhin anzuwenden. Dabei ist
 - 1. Teil I Punkt 9.1. in der Fassung der Verordnung BGBl. II Nr. 305/2005 gemeinsam mit Teil I Punkt 9.1.,
@@ -51,6 +51,7 @@ zu beantworten.
 (3) Abs. 2 ist auf Zweigstellen von Wertpapierfirmen nicht anzuwenden. Beinhaltet ein Geschäftsjahr einer Zweigstelle einer Wertpapierfirma auch Monate vor November 2007, ist ein Prüfungsbericht für ein solches Geschäftsjahr nur hinsichtlich der vor November 2007 liegenden Monate zu erstatten. § 2, § 4 und die Anlage sind dabei in der Fassung BGBl. II Nr. 305/2005 anzuwenden.
 (4) § 2 und § 4 letzter Satz treten mit 31. Oktober 2007 außer Kraft.
 (5) Die Anlage mit Ausnahme von Teil I Punkt 9 der Anlage und § 1 in der Fassung der Verordnung BGBl. II Nr. 269/2007 treten mit 30. Dezember 2007 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2007 enden. Teil I Punkt 9 der Anlage und § 5 in der Fassung der Verordnung BGBl. II Nr. 269/2007 treten mit 1. November 2007 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Oktober 2007 enden.
+(6) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 310/2008 tritt mit 30. Dezember 2008 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2008 enden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40069361","since":"2005-09-29"} -->
