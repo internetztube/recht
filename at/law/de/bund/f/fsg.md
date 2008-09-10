@@ -326,7 +326,7 @@ Ein gesonderter physischer Nachweis über die Absolvierung der theoretischen Aus
 Ist die Lenkberechtigung durch eine Entziehungsdauer von mehr als 18 Monaten erloschen oder sind seit dem Erlöschen der Lenkberechtigung durch Fristablauf oder Verzicht mehr als 18 Monate vergangen und wird die Wiedererteilung der Lenkberechtigung für die gleiche Klasse oder Unterklasse beantragt, so hat die Behörde von einer theoretischen Prüfung abzusehen, wenn nicht auf Grund konkreter Bedenken anzunehmen ist, dass der Antragsteller nicht mehr ausreichende theoretische Kenntnisse besitzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40071518","since":"2006-10-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40096156","since":"2008-09-10","amended_by":"BGBl. I Nr. 31/2008"} -->
 
 **Fahrprüfung**
 § 11. (1) Die Fahrprüfung hat aus einer automationsunterstützten theoretischen und einer praktischen Prüfung zu bestehen.
@@ -347,6 +347,7 @@ Ist die Lenkberechtigung durch eine Entziehungsdauer von mehr als 18 Monaten erl
 - 3. eine Prüfungsfahrt auch auf Straßen mit starkem Verkehr von
 mindestens 25 Minuten für die Klassen A, B und B+E und von
 mindestens 45 Minuten für die Klassen C, C+E, D, D+E und die Unterklassen C1 und C1+E.
+(4a) Kandidaten für die Fahrprüfung für die Klassen C und/oder D sowie die Unterklasse C1, die die Grundqualifikation gemäß § 19a Abs. 1 Güterbeförderungsgesetz 1995 – GütbefG, BGBl. Nr. 593/1995 idF BGBl. I Nr. 153/2006, § 14b Abs. 1 Gelegenheitsverkehrs-Gesetz 1996 – GelverkG, BGBl. Nr. 112/1996 idF BGBl. I Nr. 153/2006 oder § 44b Abs. 1 Kraftfahrliniengesetz - KflG, BGBl. I Nr. 203/1999 idF BGBl. I Nr. 153/2006 erwerben wollen, können beantragen, dass die in Abs. 4 Z 3 genannte Prüfungsfahrt um 45 Minuten auf insgesamt mindestens 90 Minuten ausgedehnt wird. Bei dieser Prüfungsfahrt ist das rationelle Fahrverhalten und die Einhaltung der Verkehrssicherheit zu bewerten und hat das Fahren auf Straßen sowohl innerhalb als auch außerhalb des Ortsgebietes zu umfassen und soll nach Möglichkeit in Situationen mit unterschiedlicher Verkehrsdichte erfolgen. Dabei gelten die ersten 45 Minuten dieser Prüfungsfahrt als die in Abs. 4 Z 3 genannte Prüfungsfahrt für die Erteilung der Lenkberechtigung der jeweiligen Klasse und ist auch gesondert zu beurteilen. Über das Bestehen der gesamten 90 minütigen Fahrprüfung hat der Fahrprüfer dem Kandidaten eine Bestätigung auszustellen sowie die Eintragung im Führerscheinregister vorzunehmen.
 (5) Nach der Prüfung ist dem Kandidaten bekanntzugeben, ob er die Prüfung bestanden hat. Wenn er die Prüfung nicht bestanden hat, ist ihm
 - 1. die Begründung hiefür bekanntzugeben und, bei Nichtbestehen der praktischen Prüfung, der Durchschlag des Prüfungsprotokolls zu übergeben;
 - 2. mitzuteilen, wann die Prüfung frühestens wiederholt werden kann.
@@ -443,7 +444,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (5) Hat eine Person, die gemäß § 37 Abs. 3 Z 1 und 2, Abs. 4 Z 2 oder gemäß § 99 Abs. 1 bis 1b, Abs. 2 lit. a, c und d StVO 1960 bestraft wurde, ihren Wohnsitz nicht innerhalb des örtlichen Wirkungsbereiches der Behörde, die das Verwaltungsstrafverfahren durchgeführt hat, so hat die Strafbehörde erster Instanz die Wohnsitzbehörde von der rechtskräftigen Bestrafung zu verständigen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40096160","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
+<!-- {"label":"§ 16a","id":"NOR40096161","since":"2008-09-10","amended_by":"BGBl. I Nr. 31/2008"} -->
 
 **Führerscheinregister – Gespeicherte Daten**
 § 16a. Zum Zwecke der Erteilung oder Ausdehnung der Lenkberechtigung oder zur Durchführung sonstiger behördlicher Verfahren sind folgende Daten zu verarbeiten:
