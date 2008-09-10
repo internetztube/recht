@@ -299,13 +299,14 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C, C+E, D, D+E oder die Unterklassen C1 oder C1+E an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse (n) C, C+E, D, D+E oder die Unterklassen C1 oder C1+E.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40095617","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40095618","since":"2008-09-10","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
 | 1. | für theoretische Fahrprüfung je Antritt | 7,20 Euro |
 | 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse | 32,70 Euro |
-| 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E je Klasse oder Unterklasse | 50,80 Euro |
+| 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E gemäß § 11 Abs. 4 Z 3 FSG je Klasse oder Unterklasse | 50,80 Euro |
+| 4. | für die praktische Fahrprüfung für die Klassen C (C1) und D gemäß § 11 Abs. 4a FSG | 100 Euro |
 (2) Sagt ein Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht bis zwölf Uhr des der anberaumten praktischen Fahrprüfung vorangegangenen Tages, bei der Fahrschule, bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 10 genannten Gründen erfolgt ist.
 (3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
 - 1. Für die Gutachtertätigkeit:
