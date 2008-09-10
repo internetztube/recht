@@ -473,7 +473,8 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
   - g) die Zuweisung zum Amtsarzt,
   - h) Nachweis der Absolvierung der erforderlichen Fahrausbildung,
   - i) die Daten betreffend die Einteilung der theoretischen und praktischen Fahrprüfung;
-  - j) die Angabe, ob der Antragsteller zur theoretischen und praktischen Fahrprüfung für die betreffende Klasse(n) oder Unterklassen(n) angetreten ist und diese bestanden hat oder nicht;
+  - j) die Angabe, ob der Antragsteller zur theoretischen und praktischen Fahrprüfung für die betreffende Klasse(n) oder Unterklassen(n) angetreten ist und diese bestanden hat oder nicht,
+  - k) die Angabe, ob der Antragsteller die Grundqualifikation gemäß § 19a Abs. 1 GütbefG, § 14b Abs. 1 GelverkG oder § 44b Abs. 1 KflG erwerben will sowie die Tatsache, ob die praktische Fahrprüfung gemäß § 11 Abs. 4a bestanden wurde oder nicht;
 - 3. folgende Angaben im Zusammenhang mit der Ausstellung von Führerscheinen:
   - a) die Ausstellungsbehörde,
   - b) Klasse, Unterklasse, Berechtigung oder Gruppe, für die der Führerschein ausgestellt werden soll,
