@@ -13,20 +13,16 @@ language_status: "official"
 # Burgenländische Grundverkehrsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007898","since":"2007-06-19"} -->
+<!-- {"label":"§ 1","id":"LBG40008823","since":"2008-09-11","amended_by":"LGBl. Nr. 77/2008"} -->
 
 **1. Abschnitt**
 **Vorbehaltsgemeinden, schriftliche Erklärung**
 **§ 1**
 **Vorbehaltsgemeinden**
 In den nachstehenden Gemeinden sind die Bestimmungen des Burgenländischen Grundverkehrsgesetzes 2007 über den Rechtserwerb an Baugrundstücken anzuwenden (Vorbehaltsgemeinden):
-Frankenau-Unterpullendorf
-Kaisersdorf
-Kobersdorf
-Neudorf
-Pilgersdorf
-Potzneusiedl
-Weiden bei Rechnitz
+Bad Sauerbrunn
+Kittsee
+Potzneusiedl.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40007899","since":"2007-06-19"} -->
