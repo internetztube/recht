@@ -303,7 +303,39 @@ Die Wegdrehzahl “w” muss an die Gerätekonstante “k” mit einer Abweichun
 des Fahrtschreibers/Kontrollgerätes anfahren (40 km/h, 80 km/h, 120 km/h für einen Messbereich von 125 km/h, bei anderen Messbereichen drei Geschwindigkeiten nach den Angaben des Herstellers des Fahrtschreibers/Kontrollgerätes),
 6.2 Leitliniendiagramm aufzeichnen: kurzzeitiges Hochfahren bis zum Messbereichsendwert, nach etwa 60 Sekunden möglichst schneller Abfall der Geschwindigkeit bis zum Stillstand, wieder Hochfahren bis zum Messbereichsendwert, anschließend auf drei Geschwindigkeiten absenken, wobei auf jeder etwa 60 Sekunden zu verharren ist. Sofern der Fernschreiber/das Kontrollgerät mit einer Selbstdiagnose ausgerüstet ist, ist diese nach den Angaben des Herstellers zu überprüfen.
 6.3 Prüfschaublatt durch Auswertgerät mit Lupe kontrollieren, ob die Aufschriebe auf dem Schaublatt innerhalb der vom Hersteller des Fahrtschreibers/Kontrollgerätes festgelegten Grenzen liegen.
-(4) Nach jeder Prüfung des Fahrtschreibers oder des Kontrollgerätes ist ein Prüfnachweis auszustellen. Die Inhalte des Prüfnachweises müssen dem Muster der Anlage 7 (Anm.: Anlage 7 nicht darstellbar) entsprechen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten.
+(3a) Die Prüfung des digitalen Kontrollgerätes gemäß § 24 Abs. 7 KFG 1967 hat jedenfalls zu umfassen:
+- - ordnungsgemäße Arbeitsweise des Kontrollgeräts, einschließlich der Funktion Datenspeicherung auf Kontrollgerätkarten,
+- - die Einhaltung der Bestimmungen gemäß der Verordnung (EWG) Nr. 3821/85 Anhang IB Kapitel III.2.1 und III.2.2 über die zulässigen Fehlergrenzen des Geräts in eingebautem Zustand,
+- - die Unversehrtheit der Plombierung des Geräts und der anderen Einbauteile,
+- - das Vorhandensein des Einbauschilds,
+- - das Vorhandensein des Prüfzeichens auf dem Kontrollgerät,
+- - die Reifengröße und der tatsächliche Reifenumfang,
+- - Prüfausdruck mittels des im Kontrollgerät eingebauten Druckers. Bestandteil dieser Überprüfungen muss eine Kalibrierung sein.
+  - 1. Messung der Anzeigefehler:
+1.1 mit unbeladenem Fahrzeug im fahrbereiten Zustand nur mit einem Fahrer besetzt,
+1.2 verkehrssichere Fahrzeugreifen mit dem vom Fahrzeughersteller empfohlenen Innendruck,
+1.3 geradlinige Bewegung des Fahrzeuges auf ebener Straße mit einer Geschwindigkeit von mindestens 3 km/h und nicht mehr als 15 km/h oder auf einem kalibrierten Rollenprüfstand mit einer Geschwindigkeit von mindestens 2,5 km/h und nicht mehr als 50 km/h.
+2. Messung der zurückgelegten Wegstrecke:
+2.1 die Messung kann entweder nur bei Vorwärtsfahrten oder als Kumulierung der Vorwärts- und der Rückwärtsfahrt erfolgen,
+2.2 das Kontrollgerät muss Wegstrecken von 0 bis 9 999 999,9 km messen können,
+2.3 die simuliert gemessene Wegstrecke muss innerhalb folgender Fehlergrenzen liegen:
+2.3.1 +/-1% vor dem Einbau,
+2.3.2 +/-2% beim Einbau und den regelmäßigen Nachprüfungen,
+2.3.3 +/-4% während des Betriebes.
+Die Wegstreckenmessung hat auf mindestens 0,1 km genau zu erfolgen.
+3. Geschwindigkeitsmessung:
+3.1 das Kontrollgerät muss eine Geschwindigkeit von 0 bis 220 km/h messen können,
+3.2 zur Gewährleistung einer zulässigen Fehlergrenze der angezeigten Geschwindigkeit im Betrieb von +/-6 km/h und unter Berücksichtigung, einer Fehlergrenze von +/-2 km/h für Inputabweichungen (Reifenabweichungen, .), einer Fehlergrenze von +/-1 km/h bei Messungen beim Einbau oder bei den regelmäßigen Nachprüfungen, darf das Kontrollgerät bei Geschwindigkeiten zwischen 20 und 180 km/h und bei Wegdrehzahlen des Fahrzeugs zwischen 4 000 und 25 000 Imp/km die Geschwindigkeit innerhalb einer Fehlergrenze von +/-1 km/h (bei konstanter Geschwindigkeit) messen,
+3.3 aufgrund der Auflösung der Datenspeicherung ergibt sich eine weitere zulässige Fehlergrenze von +/-0,5 km/h für die vom Kontrollgerät gespeicherte Geschwindigkeit. Die Geschwindigkeitsmessung muss auf mindestens 1 km/h genau erfolgen.
+  - 4. Die Prüfabläufe und die Erstellung des Prüfdiagramms müssen nach den Vorgaben des Herstellers des digitalen Kontrollgerätes erfolgen.
+  - 5. Kalibrierung:
+Bei der Kalibrierung müssen folgende Vorgänge ausgeführt werden:
+5.1 Koppelung des Weg- und/oder Geschwindigkeitsgebers mit der Fahrzeugeinheit,
+5.2 digitale Angleichung der Konstante des Kontrollgerätes (k) an die Wegimpulszahl (w) des Fahrzeuges (Kraftfahrzeuge mit mehreren Hinterachsübersetzungen müssen mit einer Umschalteinrichtung ausgerüstet sein, durch die die verschiedenen Untersetzungsverhältnisse automatisch auf die Wegimpulszahl angebracht werden, für die das Gerät abgestimmt wurde),
+5.3 Kontrolle und gegebenenfalls Einstellung der aktuellen Uhrzeit (UTC - Zeit), gegebenenfalls die Einstellung des aktuellen Kilometerstandes (Gerätetausch),
+5.4 Aktualisierung der im Massenspeicher gespeicherten Kenndaten des Weg-, und/oder Geschwindigkeitsgebers,
+5.5 Kontrolle der Geschwindigkeitsgrenze.
+(4) Nach jeder Prüfung des Fahrtschreibers oder des analogen/digitalen Kontrollgerätes ist ein Prüfnachweis gemäß Anlage 7, oder ein elektronischer Ausdruck, sofern dieser inhaltlich der Anlage 7 entspricht, auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten. Nach jeder Prüfung/Kalibrierung des digitalen Kontrollgeräts muss ein Ausdruck der technischen Daten mittels des Druckers am Kontrollgerät sowie ein Download der Werkstattkartendaten erstellt werden. Beim Austausch oder bei der Reparatur eines digitalen Kontrollgerätes, jedem möglichen und nicht möglichen Datendownload durch einen gemäß § 24 Abs. 5 KFG Ermächtigten, ist ein Downloadzertifikat gemäß Anlage 8 auszustellen.
 (5) Fahrtschreiber/Kontrollgeräte sind nach jeder Prüfung mit einem leicht zugänglichen und gegen nachträgliche Abänderung gesicherten Einbauschild am Fahrtschreiber/Kontrollgerät zu versehen, welches gleichzeitig die Bescheinigung der Überprüfung darstellt. Bei Fahrtschreibern/Kontrollgeräten, auf denen die Anbringung nicht möglich oder die leichte Zugänglichkeit nicht gegeben ist, ist das Einbauschild an gut sichtbarer Stelle in der Nähe des Fahrtschreibers/Kontrollgerätes anzubringen und gegen nachträgliche Abänderung zu sichern. Das Einbauschild muss mindestens folgende Angaben aufweisen:
 1. Name, Anschrift oder Firmenzeichen des Ermächtigten mit Angabe
 des Plombierungszeichens,
@@ -321,7 +353,7 @@ oder “W= ... U/km”,
 - - wirksamer Reifenumfang
 - - Datum der Prüfung
 - - Datum der Anbringung des Einbauschildes, sofern das Schild erneuert wird.
-Das Verzeichnis ist fünf Jahre aufzubewahren und dem zuständigen Organ auf Verlangen vorzulegen.
+Das Verzeichnis, der Ausdruck der technischen Daten mittels des im digitalen Kontrollgerät eingebauten Druckers und das Downloadzertifikat sind fünf Jahre ab der letzten Eintragung aufzubewahren und den zuständigen Organen auf Verlangen vorzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40100084","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->

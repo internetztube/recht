@@ -217,6 +217,7 @@ wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pen
   - f) Personen, die Übergangsgeld nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 4 Abs. 1 Z 8 pflichtversichert sind;
   - g) Personen, die ihr Kind (§ 227a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 227a Abs. 4 bis 6 im Inland erziehen, wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pensionsversichert waren;
   - h) die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
+  - i) die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes bestellten Personen;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
   - a) alle selbständig Erwerbstätigen, die
     - – Mitglieder einer Wirtschaftskammer oder
