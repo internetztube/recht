@@ -222,12 +222,17 @@ jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Ei
 (10) Der Abs. 9 gilt nicht für Berufungsverfahren, in denen § 501 Abs. 1 ZPO anzuwenden ist.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40073646","since":"2007-01-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 23a","id":"NOR40099564","since":"2008-10-01","amended_by":"BGBl. I Nr. 90/2008"} -->
 
 **Erhöhung der Entlohnung im elektronischen Rechtsverkehr**
-§ 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 3,20 Euro (Anm. 1); dieser Betrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen. Werden in Grundbuch- und Firmenbuchsachen sämtliche Urkunden, die auf Grund der mit der Eingabe beantragten Eintragung in die Urkundensammlung des Grundbuchs oder Firmenbuchs aufzunehmen sind, im elektronischen Rechtsverkehr übermittelt, so gebührt dem Rechtsanwalt dafür eine weitere Erhöhung der Entlohnung von 7 Euro.
+§ 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 3,60 Euro (Anm. 1). Für weitere im Weg des elektronischen Rechtsverkehrs eingebrachte Schriftsätze gebührt dem Rechtsanwalt jeweils eine Erhöhung der Entlohnung von 1,80 Euro (Anm. 2). Der jeweilige Erhöhungsbetrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen. Werden in Grundbuch- und Firmenbuchsachen sämtliche Urkunden, die auf Grund der mit der Eingabe beantragten Eintragung in die Urkundensammlung des Grundbuchs oder Firmenbuchs aufzunehmen sind, im elektronischen Rechtsverkehr übermittelt, so gebührt dem Rechtsanwalt dafür eine weitere Erhöhung der Entlohnung von 7 Euro (Anm. 3).
 (___________
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,60 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 4,10 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 5,00 Euro
+Anm. 2: ab 1.1.2016: 2,10 Euro
+ab 1.5.2023: 2,60 Euro
+Anm. 3: ab 1.1.2016: 7,90 Euro
+ab 1.5.2023: 9,50 Euro)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40045483","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
@@ -241,10 +246,10 @@ Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,60 Euro)
 (2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, dass der Ersatz der Kosten und Gebühren nach dem Normalkostentarif verlangt wird.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40023525","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40099565","since":"2008-10-01","amended_by":"BGBl. I Nr. 90/2008"} -->
 
-Festsetzung von Zuschlägen
-§ 25. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates, durch Verordnung zu den im Tarif als Entlohnung des Rechtsanwaltes angeführten festen Beträgen und zu dem im § 23a angeführten Betrag einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um den Rechtsanwälten eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Entlohnung zu sichern. Die sich hienach ergebende Entlohnung ist in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
+**Festsetzung von Zuschlägen**
+§ 25. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates, durch Verordnung zu den im Tarif als Entlohnung des Rechtsanwaltes angeführten festen Beträgen und zu den im § 23a angeführten Beträgen einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um den Rechtsanwälten eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Entlohnung zu sichern. Die sich hienach ergebende Entlohnung ist in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40099566","since":"2008-07-03","amended_by":"BGBl. I Nr. 90/2008"} -->
