@@ -136,7 +136,7 @@ Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächs
 (2) Die Einsicht dieses Registers, sowie des Genossenschaftsvertrages und seiner allfälligen Abänderungen muß Jedermann gestattet werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40098044","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40098046","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
 Zweiter Abschnitt.
 Von dem Vorstande, dem Aufsichtsrathe und der Generalversammlung.
@@ -183,15 +183,15 @@ Eide Namens der Genossenschaft werden durch den Vorstand geleistet.
 Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft genügt es, wenn dieselbe an ein Mitglied des Vorstandes, welches zu zeichnen oder mitzuzeichnen befugt ist, oder an einen Beamten der Genossenschaft, welcher dieselbe vor Gericht zu vertreten berechtigt ist, geschieht.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40070230","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40098047","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-§. 22.
-§ 22. (1) Der Vorstand hat dafür zu sorgen, daß die Bücher der Genossenschaft geführt werden.
+**§. 22.**
+§ 22. (1) Der Vorstand hat dafür zu sorgen, dass ein Rechnungswesen geführt wird, das den Anforderungen des Unternehmens entspricht. Eine aufsichtsratspflichtige Genossenschaft (§ 24 Abs. 1) hat ein den Anforderungen des Unternehmens entsprechendes internes Kontrollsystem einzurichten.
 (2) Er hat ferner in den ersten fünf Monaten eines jeden Geschäftsjahres für das vorangegangene Geschäftsjahr einen Abschluß (Jahresabschluß oder sonstiger Rechnungsabschluß) sowie einen Bericht zu erstellen, der Angaben über den Geschäftsverlauf und die Lage des Unternehmens, über die Entwicklung des Mitgliederstandes, der Geschäftsanteile und der darauf entfallenden Haftsummen und geleisteten Beträge enthält, und dem Aufsichtsrat der Genossenschaft, falls ein solcher besteht, zur Prüfung und Weiterleitung an die Generalversammlung vorzulegen. Im Bericht ist auch auf die Erfüllung des Genossenschaftszwecks einzugehen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
-(4) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, gelten die ergänzenden Vorschriften des Zweiten Abschnitts des Dritten Buches des UGB mit der Maßgabe, daß das "Nennkapital" im Sinn des § 224 Abs. 3 UGB als "Gesamtnennbetrag der Geschäftsanteile" zu bezeichnen ist. Von den in Abs. 2 vorgesehenen Berichtsangaben sind jene über den Geschäftsverlauf und die Lage des Unternehmens in den Lagebericht, die übrigen in den Anhang aufzunehmen.
+(3) Der Vorstand einer aufsichtsratspflichtigen Genossenschaft (§ 24 Abs. 1) hat dem Aufsichtsrat mindestens einmal jährlich über grundsätzliche Fragen der künftigen Geschäftspolitik des Unternehmens zu berichten sowie die künftige Entwicklung der Vermögens-, Ertrags- und – sofern vom Jahresabschluss umfasst – Finanzlage anhand einer Vorschaurechnung darzustellen (Jahresbericht). Der Vorstand hat weiters dem Aufsichtsrat regelmäßig, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage des Unternehmens im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlass ist dem Vorsitzenden des Aufsichtsrats unverzüglich zu berichten; ferner ist über Umstände, die für die Rentabilität oder Liquidität der Genossenschaft von erheblicher Bedeutung sind, dem Aufsichtsrat unverzüglich zu berichten (Sonderbericht). Der Jahresbericht ist schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern.
+(4) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, gelten die ergänzenden Vorschriften des Zweiten Abschnitts des Dritten Buches des UGB mit der Maßgabe, daß das „Nennkapital“ im Sinn des § 224 Abs. 3 UGB als „Gesamtnennbetrag der Geschäftsanteile“ zu bezeichnen ist. Von den in Abs. 2 vorgesehenen Berichtsangaben sind jene über den Geschäftsverlauf und die Lage des Unternehmens in den Lagebericht, die übrigen in den Anhang aufzunehmen.
 (5) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland und gehört dem Mutterunternehmen eine Beteiligung gemäß § 228 UGB an dem oder den anderen unter der einheitlichen Leitung stehenden Unternehmen (Tochterunternehmen), oder stehen ihr bei diesen Unternehmen die Rechte nach § 244 Abs. 2 UGB zu, so gelten die Bestimmungen des Dritten Abschnitts des Dritten Buches des UGB und die Bestimmungen über die Offenlegung und Prüfung des Konzernabschlusses nach dem Vierten Abschnitt des Dritten Buches einschließlich des § 283 UGB mit der Maßgabe, daß Abschlußprüfer des Konzerns der für das Mutterunternehmen bestellte Revisor ist, sofern nicht von dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Revisionsverband oder dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Gericht ein anderer Revisor als Abschlußprüfer des Konzerns gemäß den §§ 2 und 3 GenRevG 1997 bestellt wird. Für Betriebe, die unter die Bestimmungen des II. Teils des ArbVG, BGBl. Nr. 22/1974, fallen, gilt überdies § 108 Abs. 4 ArbVG.
-(6) Für Genossenschaften, die mindestens zwei der im § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, und für Genossenschaften, die nach § 24 einen Aufsichtsrat zu bestellen haben, gelten die Vorschriften des Vierten Abschnitts des Dritten Buches des UGB über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen mit der Maßgabe, daß Abschlußprüfer und Gutachter im Sinn des § 26 Abs. 1 URG die gemäß §§ 2 und 3 GenRevG 1997 bestellten Revisoren sind.
+(6) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, gelten die Vorschriften des Vierten Abschnitts des Dritten Buches des UGB über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen mit der Maßgabe, dass Abschlussprüfer und Gutachter im Sinn des § 26 Abs. 1 URG die gemäß den §§ 2 und 3 GenRevG 1997 bestellten Revisoren sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12019883","since":"1873-07-01"} -->
@@ -200,17 +200,12 @@ Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft 
 Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränzen ihres Auftrages oder den Vorschriften dieses Gesetzes oder des Genossenschaftsvertrages entgegen handeln, haften persönlich und solidarisch für den dadurch entstandenen Schaden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40078738","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40098048","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-§ 24. (1) Die Genossenschaft hat einen Aufsichtsrat zu bestellen, wenn sie dauernd mindestens vierzig Arbeitnehmer beschäftigt. Dieser hat aus drei Mitgliedern zu bestehen, sofern nicht der Genossenschaftsvertrag eine höhere Anzahl festsetzt. Die Aufsichtsratsmitglieder sind von den Genossenschaftern aus ihrer Mitte, mit Ausschluß der Vorstandsmitglieder, zu wählen. Die Bestellung zum Aufsichtsratsmitglied kann jederzeit widerrufen werden.
-(2) Der Vorstand hat nach Maßgabe der folgenden Bestimmungen jeweils zum 1. Jänner festzustellen, ob die Genossenschaft dauernd mindestens vierzig Arbeitnehmer beschäftigt. Stellt er dies fest, so hat er es dem Firmenbuchgericht im Monat Jänner, in dem der vorgenannte Stichtag liegt, mitzuteilen; die nächste Feststellung der Arbeitnehmeranzahl ist jeweils drei Jahre nach dem im ersten Satz genannten Stichtag zum 1. Jänner durchzuführen. Eine Änderung der Arbeitnehmeranzahl innerhalb der jeweiligen drei Jahre ist auf die Notwendigkeit des Vorhandenseins eines Aufsichtsrats ohne Einfluß. Wird bei einer der Feststellungen ermittelt, daß die Arbeitnehmerzahl vierzig nicht erreicht, so ist die nächste Feststellung jeweils zum 1. Jänner der folgenden Jahre bis zur Feststellung des Erreichens der Zahl vierzig zu wiederholen.
-(3) In anderen Fällen als in dem im Abs. 1 erster Satz genannten Fall kann die Bestellung eines Aufsichtsrats im Genossenschaftsvertrag festgesetzt werden. Für diesen Aufsichtsrat gilt der Abs. 1 dritter und vierter Satz entsprechend.
-(4) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Er kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Genossenschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Aufsichtsratsmitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die von einem einzelnen Mitglied verlangte Berichterstattung ab, so kann das Mitglied auf dem Verlangen nur dann beharren, wenn ein anderes Aufsichtsratsmitglied dies unterstützt. Der Vorsitzende des Aufsichtsrates kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen. Der Aufsichtsrat kann die Bücher und Schriften der Genossenschaft sowie ihren Vermögensstand, namentlich die Bestände an Geld, Wertpapieren und Waren, einsehen und prüfen; er kann damit auch zwei oder mehrere Mitglieder oder mit bestimmten Aufgaben besondere Sachverständige betrauen.
-(4a) Prokura darf nur mit Zustimmung des Aufsichtsrats erteilt werden. Er kann, sobald es ihm notwendig erscheint, Vorstandsmitglieder und Beamte vorläufig, und zwar bis zur Entscheidung der demnächst zu berufenden Generalversammlung, von ihren Befugnissen entbinden und wegen einstweiliger Fortführung der Geschäfte die nötigen Anstalten treffen.
-(4b) Aufgaben der Geschäftsführung können dem Aufsichtsrat nicht übertragen werden. Der Genossenschaftsvertrag kann jedoch anordnen, dass bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden dürfen.
-(5) Er hat die Rechnungen über die einzelnen Geschäftsperioden, insbesondere die Jahresrechnungen, die Bilanzen und die Vorschläge zur Gewinnvertheilung zu prüfen und darüber alljährlich der Generalversammlung Bericht zu erstatten.
-(6) Er hat eine Generalversammlung zu berufen, wenn dieß im Interesse der Genossenschaft erforderlich ist.
-(7) Die Mitglieder des Aufsichtsrathes haften für den Schaden, welchen sie durch die Nichterfüllung ihrer Obliegenheiten verursachen.
+**Bestellung und Abberufung des Aufsichtsrats**
+§ 24. (1) Die Genossenschaft hat einen Aufsichtsrat zu bestellen, wenn sie dauernd mindestens vierzig Arbeitnehmer beschäftigt. Dieser hat aus drei Mitgliedern zu bestehen, sofern nicht der Genossenschaftsvertrag eine höhere Anzahl festsetzt. Die Aufsichtsratsmitglieder sind von der Generalversammlung aus dem Kreis der Genossenschafter und deren Organmitglieder, mit Ausschluss der Vorstandsmitglieder der Genossenschaft, zu wählen. Die Bestellung zum Aufsichtsratsmitglied kann von der Generalversammlung jederzeit widerrufen werden.
+(2) Der Vorstand hat nach Maßgabe der folgenden Bestimmungen jeweils zum 1. Jänner festzustellen, ob die Genossenschaft dauernd mindestens vierzig Arbeitnehmer beschäftigt. Stellt er dies fest, so hat er es dem Firmenbuchgericht im Monat Jänner, in dem der vorgenannte Stichtag liegt, mitzuteilen; die nächste Feststellung der Arbeitnehmeranzahl ist jeweils drei Jahre nach dem im ersten Satz genannten Stichtag zum 1. Jänner durchzuführen. Eine Änderung der Arbeitnehmeranzahl innerhalb der jeweiligen drei Jahre ist auf die Notwendigkeit des Vorhandenseins eines Aufsichtsrats ohne Einfluss. Wird bei einer der Feststellungen ermittelt, dass die Arbeitnehmerzahl vierzig nicht erreicht, so ist die nächste Feststellung jeweils zum 1. Jänner der folgenden Jahre bis zur Feststellung des Erreichens der Zahl vierzig zu wiederholen.
+(3) In anderen Fällen als in dem im Abs. 1 erster Satz genannten Fall kann die Bestellung eines Aufsichtsrats im Genossenschaftsvertrag festgesetzt werden. Für diesen Aufsichtsrat gilt Abs. 1 dritter und vierter Satz entsprechend.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR12019885","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -222,6 +217,57 @@ Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränze
 <!-- {"label":"§ 24b","id":"NOR12039222","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
 § 24b. Der Vorstand hat jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich nach § 5 Z 11 zu veröffentlichen und die Veröffentlichung zum Firmenbuch einzureichen. Die Veröffentlichung muß die Angaben nach § 5b enthalten.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40098049","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Innere Ordnung des Aufsichtsrats**
+§ 24c. (1) Der Aufsichtsrat hat aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen, sofern der Genossenschaftsvertrag nicht die Wahl durch die Generalversammlung vorsieht.
+(2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
+(3) Der Aufsichtsrat fasst seine Beschlüsse, falls der Genossenschaftsvertrag keine andere Art der Abstimmung zulässt, in Sitzungen. Beschlussfassungen außerhalb von Sitzungen sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
+(4) Beschlüsse bedürfen der einfachen Mehrheit der abgegebenen Stimmen. Jedes Aufsichtsratsmitglied hat eine Stimme. Der Aufsichtsrat ist nur beschlussfähig, wenn an der Sitzung wenigstens die Hälfte der Mitglieder teilnehmen. Der Genossenschaftsvertrag, die Generalversammlung oder der Aufsichtsrat können eine höhere Zahl festsetzen.
+(5) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bilden, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten, die Ausführung seiner Beschlüsse zu überwachen oder selbst Beschlüsse zu fassen.
+(6) In Genossenschaften mit den Merkmalen des § 271a Abs. 1 UGB ist ein Prüfungsausschuss zu bestellen. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten. Der Abschlussprüfer (Revisor) ist den Sitzungen des Prüfungsausschusses, die sich mit der Prüfung des Jahresabschlusses (Konzernabschlusses) beschäftigen, zuzuziehen und hat über die Abschlussprüfung (Revision) zu berichten. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Der Finanzexperte kann abweichend von § 24 Abs. 1 in den Aufsichtsrat gewählt werden, ohne Mitglied der Genossenschaft zu sein. Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied, leitender Angestellter (§ 80 Aktiengesetz 1965) oder Abschlussprüfer (Revisor) der Genossenschaft war oder den Bestätigungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig und unbefangen ist.
+Zu den Aufgaben des Prüfungsausschusses gehören:
+- 1. die Überwachung des Rechnungslegungsprozesses;
+- 2. die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Genossenschaft;
+- 3. die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung;
+- 4. die Prüfung des Jahresabschlusses, des Vorschlags für die Gewinnverteilung und des Lageberichts, sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
+- 5. gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat des Mutterunternehmens.
+(7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, dass ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlussfähigkeit nach Abs. 4 nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR40098050","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Einberufung des Aufsichtsrats**
+§ 24d. (1) Jedes Aufsichtsratsmitglied oder der Vorstand kann unter Angabe des Zwecks und der Gründe verlangen, dass der Vorsitzende des Aufsichtsrats unverzüglich den Aufsichtsrat einberuft. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
+(2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder vom Vorstand geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
+(3) In einer aufsichtsratspflichtigen Genossenschaft (§ 24 Abs. 1) muss der Aufsichtsrat mindestens vierteljährlich eine Sitzung abhalten.
+
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40098051","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+
+**Aufgaben, Rechte und Verantwortlichkeit des Aufsichtsrats**
+§ 24e. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Er kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Genossenschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Aufsichtsratsmitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die von einem einzelnen Mitglied verlangte Berichterstattung ab, so kann das Mitglied auf dem Verlangen nur dann beharren, wenn ein anderes Aufsichtsratsmitglied dies unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen. Der Aufsichtsrat kann die Bücher und Schriften der Genossenschaft sowie ihren Vermögensstand, namentlich die Bestände an Geld, Wertpapieren und Waren, einsehen und prüfen; er kann damit auch zwei oder mehrere Mitglieder oder mit bestimmten Aufgaben besondere Sachverständige betrauen.
+(2) Der Aufsichtsrat kann, sobald es ihm notwendig erscheint, Vorstandsmitglieder und Beamte vorläufig, und zwar bis zur Entscheidung der demnächst zu berufenden Generalversammlung, von ihren Befugnissen entbinden und wegen einstweiliger Fortführung der Geschäfte die nötigen Anstalten treffen. Ist für die endgültige Abberufung von Vorstandsmitgliedern die Generalversammlung zuständig, so hat der Aufsichtsrat diese – nötigenfalls nach Klärung des Sachverhalts – unverzüglich einzuberufen.
+(3) Der Genossenschaftsvertrag, die Generalversammlung oder der Aufsichtsrat können anordnen, dass bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden dürfen. Mindestens folgende Geschäfte sollen in aufsichtsratspflichtigen Genossenschaften (§ 24 Abs. 1) nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB) sowie der Erwerb, die Veräußerung und die Stilllegung von Unternehmen und Betrieben;
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften, soweit dies nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+- 3. die Errichtung und die Schließung von Zweigniederlassungen;
+- 4. Investitionen, die bestimmte Anschaffungskosten im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+- 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+- 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
+- 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte (§ 80 Aktiengesetz 1965);
+- 10. die Erteilung der Prokura;
+- 11. sofern der Genossenschaftsvertrag die Bestellung der Geschäftsleiter gemäß § 2 Z 1 lit. b BWG durch den Vorstand vorsieht, deren Bestellung;
+- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat und außerhalb des Bereichs der Zweckgeschäfte gegenüber der Genossenschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für derartige Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+- 13. die Übernahme einer leitenden Stellung (§ 80 Aktiengesetz 1965) in der Genossenschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer (Revisor), durch den Konzernabschlussprüfer (Revisor), durch den Abschlussprüfer (Revisor) eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist.
+Zu den in Z 1 und 2 genannten Geschäften können die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen; zu den in Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen.
+(4) Der Aufsichtsrat hat die Rechnungen über die einzelnen Geschäftsperioden, insbesondere die Jahresrechnungen, die Bilanzen und allfällige Vorschläge zur Gewinnverteilung zu prüfen und darüber alljährlich der Generalversammlung Bericht zu erstatten.
+(5) Er hat eine Generalversammlung einzuberufen, wenn dies im Interesse der Genossenschaft erforderlich ist.
+(6) Die Mitglieder des Aufsichtsrats haften für den Schaden, welchen sie durch die Nichterfüllung ihrer Obliegenheiten verursachen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12019886","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
