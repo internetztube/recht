@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrbeauftragtengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091600","since":"2007-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40091601","since":"2008-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
 
 § 1. (1) Dieses Bundesgesetz gilt für die Lehrbeauftragten, deren Einsatz durch das Bundesgesetz BGBl. Nr. 242/1962 über die Schulorganisation (Schulorganisationsgesetz), durch das Bundesgesetz vom 6. Februar 1974, BGBl. Nr. 140, über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern oder (hinsichtlich der öffentlichen Pädagogischen Hochschulen) durch das Hochschulgesetz 2005, BGBl. I Nr. 30/2006, vorgesehen ist. Weiters gilt dieses Gesetz für Besuchskindergärtner(innen) und Besuchserzieher, die die Schüler der Bildungsanstalten für Kindergartenpädagogik sowie der Bildungsanstalten für Sozialpädagogik im Rahmen der lehrplanmäßig vorgesehenen Praxis an den Besuchspraxisstätten dieser Bildungsanstalten während des Unterrichtsjahres zu betreuen haben.
 (2) Für die Lehrbeauftragten und Veranstaltungsleiter an Privatschulen gilt dieses Bundesgesetz nur im Rahmen der Voraussetzungen der §§ 18 und 21 des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung, soweit es sich um Schulen mit gesetzlich geregelter Schulartbezeichnung oder um Privatschulen mit Organisationsstatut handelt, welche mit den im Abs. 1 genannten gesetzlich geregelten Schulen hinsichtlich Bildungshöhe, Bildungsinhalt und Organisation vergleichbar sind. Für die Lehrbeauftragten und Veranstaltungsleiter an anerkannten privaten Pädagogischen Hochschulen bzw. anerkannten privaten Studiengängen, Hochschullehrgängen oder Lehrgängen gemäß § 1 Abs. 2 des Hochschulgesetzes 2005 gilt dieses Bundesgesetz unter der Voraussetzung, dass eine vertragliche Vereinbarung mit dem Bund über die Übernahme der Personalkosten für die betreffende private Bildungseinrichtung besteht und das betreffende Bildungsangebot im Rahmen des öffentlich-rechtlichen Bildungsauftrages der Pädagogischen Hochschule gemäß den §§ 8 bis 10 des Hochschulgesetzes 2005 liegt.
@@ -77,6 +77,28 @@ Formen des Fernunterrichtes oder des Fernstudiums einbezogen, sind die im Lehr- 
 <!-- {"label":"§ 3","id":"NOR40091605","since":"2007-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
 
 § 3. Der Bundesminister für Unterricht, Kunst und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten und der Hochschule für Agrar- und Umweltpädagogik Wien jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40091606","since":"2008-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
+
+**Fremdsprachenassistenz**
+§ 3a. (1) Auf die gemäß bilateralen Vereinbarungen ausgewählten und vom Bundesminister für Unterricht, Kunst und Kultur zur Unterstützung des Fremdsprachenunterrichts an mittleren und höheren Schulen sowie der einschlägigen Studienveranstaltungen an Pädagogischen Hochschulen bestellten Personen („Fremdsprachenassistenz“) sind die Abs. 2 bis 11 anzuwenden.
+(2) Die Aufgabe der Fremdsprachenassistenz besteht in der Sprachvermittlung im Ausmaß von 13 Wochenstunden im Rahmen des lehrplanmäßigen Fremdsprachenunterrichts oder fremdsprachlicher Studienveranstaltungen, die gemeinsam mit bzw. unter Anleitung und Aufsicht der verantwortlichen Fachlehrkraft und ohne Verpflichtung zur Leistungsbeurteilung und zur Korrektur schriftlicher Arbeiten zu leisten ist. Im Zuge der Tätigkeit ist der Fremdsprachenassistenz Gelegenheit zu bieten, die Sprachkompetenz zu festigen und pädagogische Fähigkeiten weiter zu entwickeln.
+(3) Die Bestellung umfasst den Zeitraum vom 1. Oktober bis zum 31. Mai des Folgejahres und kann auch für mehrere Bildungseinrichtungen gemäß Abs. 1 erfolgen.
+(4) Durch die Bestellung zur Fremdsprachenassistenz wird kein Dienstverhältnis zum Bund begründet.
+(5) Der Fremdsprachenassistenz gebührt für jeden vollen Monat ihrer Tätigkeit ein Beitrag im Ausmaß von 76% des Monatsentgelts, das einem Vertragslehrer der Entlohnungsgruppe l 2b 1, Entlohnungsstufe 3 für den ersten Monat des Bestellungszeitraumes (Abs. 3) gebührt. Der Beitrag ist zum 15. des Monats auszuzahlen.
+(6) Der Beitrag ist der durch Krankheit oder Unfall an der Aufgabenerfüllung verhinderten Fremdsprachenassistenz unter den Bedingungen und in der Höhe fortzuzahlen, die für die Fortzahlung des Monatsentgelts der Vertragsbediensteten gemäß § 24 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, maßgebend sind.
+(7) Auf den Beitrag gemäß Abs. 5 ist § 2 anzuwenden.
+(8) Die Fremdsprachenassistenz hat Anspruch auf Freistellung zu Erholungszwecken während der schulfreien (lehrveranstaltungsfreien) Tage. § 19 des Bundesgesetzes über das Unterrichtspraktikum, BGBl. Nr. 145/1988, ist anzuwenden. Aus wichtigen persönlichen Gründen kann der Fremdsprachenassistenz zusätzlich eine Freistellung im Ausmaß bis zu einer Kalenderwoche gewährt werden.
+(9) Auf die weibliche Fremdsprachenassistenz sind die §§ 3 bis 9 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, anzuwenden.
+(10) Die Fremdsprachenassistenz unterliegt:
+- 1. der Versicherungspflicht in der Kranken- und Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz, BGBl. Nr. 200/1967,
+- 2. der Versicherungspflicht in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955,
+- 3. der Versicherungspflicht in der Arbeitslosenversicherung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609.
+(11) Die Fremdsprachenassistenz endet
+- 1. mit Zeitablauf oder
+- 2. durch Austritt mit Ablauf des Monats, in dem der Austritt erklärt worden ist, sofern in der Erklärung nicht ein späterer Monat bestimmt ist oder
+- 3. durch einen von der für die Bildungseinrichtung zuständigen Dienstbehörde erster Instanz verfügten Ausschluss wegen Verlustes der Eignung, unbefriedigenden Arbeitserfolges oder pflichtwidrigen Verhaltens.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40091608","since":"2007-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
