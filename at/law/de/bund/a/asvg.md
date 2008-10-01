@@ -110,7 +110,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40094481","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40110480","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -126,6 +126,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 3b. Bedienstete der Länder, Gemeindeverbände und Gemeinden,
   - a) deren auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruhendes Dienstverhältnis nach Ablauf des 31. Dezember 2000 begründet wird oder
   - b) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+- 3c. die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes, BGBl. Nr. 656/1987, bestellten Personen;
 - 4. Universitäts(Hochschul)assistenten, soweit sie nicht unter Z 3 fallen, und die Angestellten des Dorotheums, soweit sie im pragmatischen Dienstverhältnis stehen oder der vom Vorstand des Dorotheums erlassenen und vom Kuratorium genehmigten Dienstordnung unterliegen;
 - 5. die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120;
 - 6. die ständigen Arbeiter des Hauptmünzamtes, die den Bestimmungen über die Ruhe- und Versorgungsgenüsse der Münzarbeiterschaft sowie deren Hinterbliebenen unterstellt sind;
@@ -190,7 +191,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40121091","since":"2008-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40121090","since":"2008-10-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -317,7 +318,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40060003","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40110516","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -332,7 +333,8 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 - 9. wenn sie gemäß § 4 Abs. 1 Z 10 versichert sind;
 - 10. wenn sie gemäß § 4 Abs. 1 Z 12 als ehemalige Militärpersonen auf Zeit versichert sind;
 - 11. wenn sie am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigt waren und ihr Beschäftigungsverhältnis zu den Österreichischen Bundesbahnen oder zu einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder zu einer Rechtsnachfolgerin eines dieser Unternehmen, oder zu einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, oder zu einem Unternehmen, auf das ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind, keine Anwartschaft auf Ruhe- und Versorgungsgenüsse begründet;
-- 12. wenn sie nach § 8 Abs. 1 Z 2 lit. h als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind.
+- 12. wenn sie nach § 8 Abs. 1 Z 2 lit. h als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind;
+- 13. wenn sie nach § 8 Abs. 1 Z 2 lit. i als zur Fremdsprachenassistenz bestellte Personen versichert sind.
 (2) Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen und des Hauptverbandes (§ 31) durch Verordnung die Berufsgruppen bezeichnen, welche nach Abs. 1 zur Pensionsversicherung der Angestellten zugehörig sind. Diese Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (3) Über den im Abs. 1 bezeichneten Personenkreis hinaus gehören auch Arbeiter, die eine besondere Fachausbildung aufweisen und entsprechend dieser Ausbildung in gehobener Verwendung stehen, zur Pensionsversicherung der Angestellten. Das Bundesministerium für soziale Verwaltung stellt durch Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, die Personengruppen fest, bei denen diese Voraussetzungen zutreffen.
 (4) Zur Pensionsversicherung der Angestellten gehören ferner die Vertragsbediensteten öffentlich-rechtlicher Körperschaften, die nach den für sie geltenden Entlohnungsvorschriften in ein Entlohnungsschema eingereiht sind, das einen gleichartigen Kreis von Bediensteten wie ein im Abs. 1 Z. 2 bezeichnetes Entlohnungsschema erfaßt.
@@ -966,7 +968,7 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 - c) wenn das Beschäftigungsverhältnis dem Dienstleistungsscheckgesetz unterliegt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40060009","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40110519","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Sonstige meldepflichtige Personen (Stellen).**
 § 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
@@ -986,7 +988,8 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 - 14. für die nach § 8 Abs. 1 Z 2 lit. d pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
 - 15. für die nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
 - 16. für die nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
-- 17. für die nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden dem Krankenversicherungsträger.
+- 17. für die nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden dem Krankenversicherungsträger;
+- 18. für die nach § 8 Abs. 1 Z 2 lit. i pflichtversicherten Fremdsprachenassistentinnen und Fremdsprachenassistenten dem Bundesministerium für Unterricht, Kunst und Kultur.
 (2) § 35 Abs. 3 gilt entsprechend.
 (3) Die im § 4 Abs. 1 Z 6 genannten Vorstandsmitglieder (Geschäftsleiter) sowie die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
 
@@ -1108,7 +1111,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40094491","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 44","id":"NOR40110921","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1120,7 +1123,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 - 2. bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5), und bei den nach § 4 Abs. 1 Z. 9 Pflichtversicherten die Bezüge, die der Versicherte vom Träger der Einrichtung, in der die Ausbildung erfolgt, bzw. von der Entwicklungshilfeorganisation für die Dauer der Beschäftigung oder Ausbildung erhält;
 - 3. bei den nach § 7 Z. 3 lit. c in der Unfallversicherung teilversicherten öffentlichen Verwaltern das Erwerbseinkommen, das diese Personen aus der die Pflichtversicherung begründenden Beschäftigung erzielen;
 - 4. bei den Heimarbeitern und den diesen gleichgestellten Personen (§ 4 Abs. 1 Z. 7) das aus der Heimarbeit gebührende Entgelt im Sinne des § 49 Abs. 5;
-(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
+- 5. bei den nach § 8 Abs. 1 Z 2 lit. i pflichtversicherten Personen der nach § 3a Abs. 5 des Lehrbeauftragtengesetzes gebührende Beitrag;
 - 6. bei den nach § 4 Abs. 1 Z 6 pflichtversicherten Personen die Bezüge, die diese Personen aus der die Pflichtversicherung begründenden Tätigkeit erzielen;
 - 7. bei den nach § 8 Abs. 1 Z 1 lit. e und Z 5 pflichtversicherten Personen das Monatsgeld, die Dienstgradzulage, die Monatsprämie, die Vergütungen nach den §§ 45 Abs. 3 und 4 sowie 6 Abs. 2 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, und die Anerkennungsprämie;
 - 8. bei den nach § 4 Abs. 1 Z 10 pflichtversicherten Personen der Ausbildungsbeitrag (§ 2c Abs. 2 und 3 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86);
@@ -1134,20 +1137,20 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
   - c) bei Ruhen des Anspruches auf Arbeitslosengeld oder Überbrückungshilfe oder Notstandshilfe oder erweiterte Überbrückungshilfe für Zeiten des Anspruches auf Urlaubsentschädigung nach § 16 Abs. 1 lit. l AlVG, in denen keine Pflichtversicherung in der Sozialversicherung besteht, 70% des durchschnittlichen monatlichen Entgelts (§ 49), ermittelt aus der letzten vor dem Ruhen liegenden Jahresbeitragsgrundlage;
   - d) bei Bezug einer Sonderunterstützung nach dem Sonderunterstützungsgesetz oder einer Beihilfe zur Deckung des Lebensunterhaltes diese Geldleistung;
 - 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Krankengeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2 Z 2,
-- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 456,62 €;
+- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 493,04 €;
 - 15a. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. bb pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie;
-- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden 1 456,62 €;
+- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden 1 493,04 €;
 - 17. bei den nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten ÜbergangsgeldbezieherInnen das Übergangsgeld;
-- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 456,62 €.
+- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 493,04 €.
 An die Stelle des Betrages von 1 350 € tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist. Bei geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ist Beitragszeitraum das Kalenderjahr. Ausgenommen hievon sind Fälle einer glaubhaft gemachten Vollversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung sowie einer besonderen Formalversicherung gemäß § 471g, bei denen für den Versicherten Beitragszeitraum der Kalendermonat ist. Aus Gründen der Verwaltungsvereinfachung oder wenn dies zur Sicherung des Beitragseinzuges erforderlich ist, kann die Satzung des Trägers der Krankenversicherung auch längere Beitragszeiträume bis zu einem Vierteljahr bestimmen.
 (3) Der Versicherungsträger kann nach Anhörung der in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber festsetzen, daß bei bestimmten Gruppen von Versicherten, die üblicherweise Trinkgelder erhalten, diese Trinkgelder der Bemessung der Beiträge pauschaliert zugrunde zu legen sind. Die Festsetzung hat unter Bedachtnahme auf die durchschnittliche Höhe der Trinkgelder, wie sie erfahrungsgemäß den Versicherten in dem betreffenden Erwerbszweig zufließen, zu erfolgen. Bei der Festsetzung ist auf Umstände, die erfahrungsgemäß auf die Höhe der Trinkgelder Einfluß haben (zB regionale Unterschiede, Standort und Größe der Betriebe, Art der Tätigkeit) Bedacht zu nehmen. Derartige Festsetzungen sind im Internet zu verlautbaren und haben sodann verbindliche Wirkung.
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 der Betrag von 59,00 €;
-- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 30,82 €;
-- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 21,91 €.
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 der Betrag von 60,48 €;
+- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 31,59 €;
+- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 22,46 €.
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
@@ -1315,7 +1318,7 @@ der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40060015","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 52","id":"NOR40110526","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Allgemeine Beiträge für Teilversicherte.**
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
@@ -1326,7 +1329,8 @@ der allgemeinen Beitragsgrundlage.
 - 2. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. b vom Arbeitsmarktservice;
 - 2a. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. d sublit. bb aus Mitteln des Bundesministeriums für Landesverteidigung;
 - 3. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. g zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes;
-- 4. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. h wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber die Universität (Universität der Künste) gilt, der die versicherte Person angehört.
+- 4. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. h wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber die Universität (Universität der Künste) gilt, der die versicherte Person angehört;
+- 5. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. i wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber das Bundesministerium für Unterricht, Kunst und Kultur gilt.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40070902","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
