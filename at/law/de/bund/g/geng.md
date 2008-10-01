@@ -138,10 +138,11 @@ Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächs
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40098046","since":"2008-10-01","amended_by":"BGBl. I Nr. 70/2008"} -->
 
-Zweiter Abschnitt.
-Von dem Vorstande, dem Aufsichtsrathe und der Generalversammlung.
+**Zweiter Abschnitt.**
+**Von dem Vorstande, dem Aufsichtsrathe und der Generalversammlung.**
 § 15. (1) Jede Genossenschaft muss einen von der Generalversammlung aus der Zahl der Genossenschafter oder deren vertretungsbefugter Organmitglieder zu wählenden Vorstand haben. Der Genossenschaftsvertrag kann statt dessen die Bestellung durch den Aufsichtsrat vorsehen.
-(2) Der Vorstand kann aus einem oder mehreren Mitgliedern bestehen, diese können besoldet oder unbesoldet sein. Ihre Bestellung ist zu jeder Zeit widerruflich, unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen.
+(2) Der Vorstand kann aus einem Mitglied oder mehreren Mitgliedern bestehen, diese können besoldet oder unbesoldet sein. Das Bestellungsorgan kann ihre Bestellung jederzeit widerrufen, unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen.
+(3) Sieht der Genossenschaftsvertrag die Bestellung des Vorstands durch den Aufsichtsrat vor und legt er für Vorstandsmitglieder jeweils eine Funktionsperiode fest, so kann er auch vorsehen, dass deren Bestellung vom Aufsichtsrat nur aus wichtigem Grund widerrufen werden kann. Ein in diesem Fall ohne Vorliegen eines wichtigen Grundes ausgesprochener Widerruf ist dennoch wirksam, solange nicht über seine Unwirksamkeit rechtskräftig entschieden ist. Die Generalversammlung kann die Entscheidung über den Widerruf der Bestellung auch bei einer solchen Satzungsregelung an sich ziehen und Vorstandsmitglieder ohne Vorliegen eines wichtigen Grundes abberufen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12019876","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
