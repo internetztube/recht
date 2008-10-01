@@ -298,7 +298,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
 - 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
 - 6. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
-- 7. für die in § 1 Abs. 1 Z 21 und 22 genannten Versicherten das Entgelt im Sinne des § 49 ASVG.
+- 7. für die in § 1 Abs. 1 Z 21 und 22 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
+- 8. für die in § 1 Abs. 1 Z 23 genannten Versicherten der Beitrag nach § 3a Abs. 5 des Lehrbeauftragtengesetzes.
 (2) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten, soweit es sich um Dienstnehmer handelt, die Bestimmungen des Abs. 1 Z. 1 entsprechend. Soweit es sich um Empfänger von Pensionsleistungen handelt, ist für die Bemessung der Beiträge
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
 - 2. § 73 ASVG auf die Pension nach dem ASVG anzuwenden, die einen Bestandteil des von einer im § 4 zweiter Satz genannten Einrichtung gewährten Ruhe(Versorgungs)bezuges bildet.
@@ -308,11 +309,9 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Der sich hienach ergebende Betrag ist durch Verordnung kundzumachen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen.
 (8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2 ASVG.
-(___________________
-Anm. 1: Ab 1. Jänner 2006 beträgt die monatliche Höchstbeitragsgrundlage 3 750,00 € und die monatliche Mindestbeitragsgrundlage 562,50 € (V BGBl. II Nr. 447/2005).
-Ab 1.1.2007 beträgt die monatliche Höchstbeitragsgrundlage 3 840 € und die monatliche Mindestbeitragsgrundlage 576 € (V, BGBl. II Nr. 531/2006).
-Ab 1.1.2008 beträgt die monatliche Höchstbeitragsgrundlage 3 930,00 € und die monatliche Mindestbeitragsgrundlage 589,50 € (V BGBl. II Nr. 360/2007).
-Ab 1.1.2009 beträgt die Höchstbeitragsgrundlage 4 020,00 € (V, BGBl. II Nr. 10/2009).)
+(__________________
+Anm. 1: Ab 1.1.2010 beträgt die Höchstbeitragsgrundlage 4 110,00 € vgl. BGBl. II Nr. 449/2009.
+Ab 1.1.2011 beträgt die Höchstbeitragsgrundlage 4 200,00 € vgl. BGBl. II Nr. 398/2010.)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -436,7 +435,8 @@ der Beitragsgrundlage.
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
 - 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt; § 19 Abs. 1 Z 3 zweiter Halbsatz ist anzuwenden;
 - 4. für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
-- 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit.
+- 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit;
+- 6. für die in § 1 Abs. 1 Z 23 genannten Versicherten der Beitrag nach § 3a Abs. 5 des Lehrbeauftragtengesetzes.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
 (4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 3 die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
