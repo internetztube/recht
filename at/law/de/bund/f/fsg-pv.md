@@ -118,7 +118,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 6. Gefahrenlehre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40095612","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40095613","since":"2008-10-01","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
@@ -344,11 +344,13 @@ Die jeweils gefahrene Geschwindigkeit ist mit einer Geschwindigkeitsmessanlage o
 (9) § 1 Abs. 2 und 3, § 2 Abs. 2 und § 3 Abs. 1, 2 und 5 treten am 31. März 2008 in Kraft. § 6 Abs. 1 bis 3 und 9 sowie Anlage 1 treten am 1. Oktober 2008 in Kraft. § 15 Abs. 1 tritt hinsichtlich der Klasse D am 10. September 2008, hinsichtlich der Klasse C und der Unterklasse C1 am 10. September 2009 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40075609","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40095620","since":"2008-10-01","amended_by":"BGBl. II Nr. 46/2008"} -->
 
 **Anlage 1**
-(Anm.: Formular (Prüfungsprotokoll) nicht darstellbar, es wird daher auf die gedruckte Form bzw. auf das PDF-Format im RIS verwiesen:
-Bundesgesetzblatt II Nr. 246/2000 )
+/Dokumente/Bundesnormen/NOR40095620/image001.jpg
+/Dokumente/Bundesnormen/NOR40095620/image002.png
+/Dokumente/Bundesnormen/NOR40095620/image003.png
+/Dokumente/Bundesnormen/NOR40095620/image004.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40075610","since":"2006-03-01","amended_by":"BGBl. II Nr. 65/2006"} -->
