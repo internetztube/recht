@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40066218","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40110459","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -50,17 +50,18 @@ language_status: "official"
     - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
     - cc) deren Dienstverhältnis auf dem Landesvertragslehrergesetz 1966, BGBl. Nr. 172, oder Land- und forstwirtschaftlichen Landesvertragslehrergesetz, BGBl. Nr. 244/1969, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
-- 18. Personen, die auf Grund eines Dienstverhältnisses nach Z 17 oder Z 22, einer Tätigkeit nach Z 19 oder einem Arbeitsverhältnis nach Z 21
+- 18. Personen, die auf Grund eines Dienstverhältnisses nach Z 17 oder Z 22, einer Tätigkeit nach Z 19 oder Z 23 oder einem Arbeitsverhältnis nach Z 21
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
 solange sie ihren Wohnsitz im Inland haben;
 - 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
 - 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist;
 - 21. ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002;
-- 22. Dienstnehmer und Dienstnehmerinnen der Versicherungsanstalt öffentlich Bediensteter, soweit sie nicht schon nach Z 5 versichert sind.
+- 22. Dienstnehmer und Dienstnehmerinnen der Versicherungsanstalt öffentlich Bediensteter, soweit sie nicht schon nach Z 5 versichert sind;
+- 23. die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes, BGBl. Nr. 656/1987, bestellten Personen.
 (2) Die Unfallversicherung erstreckt sich bei Personen
 - 1. nach Abs. 1 Z 1 bis 5, 17 und 22 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
-- 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15 und 19 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
+- 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15, 19 und 23 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
 - 3. nach Abs. 1 Z 14 lit. a auf ihre Dienstleistung bei dem dort bezeichneten Betrieb und
 - 4. nach Abs. 1 Z 21 auf ihr Arbeitsverhältnis zur Universität.
 (3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
@@ -117,27 +118,27 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40066221","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40110460","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
 - 1. bei den in § 1 Abs. 1 Z 1 bis 4, 17 und 22 genannten Versicherten, sofern sich nach Abs. 2 nichts anderes ergibt, mit dem Tag der Aufnahme in das Dienstverhältnis, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Zuweisung zur Dienstleistung bei dem dort bezeichneten Betrieb, bei den in § 1 Abs. 1 Z 21 genannten Versicherten mit dem Tag der Begründung des Arbeitsverhältnisses;
 - 2. bei den in § 1 Abs. 1 Z. 5 genannten Versicherten mit dem Tage des Eintrittes der Unkündbarkeit;
 - 3. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen bzw. auf Übergangsgeld;
-- 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
+- 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16, 19 und 23 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung;
 - 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag. Abweichend davon beginnt die Versicherung nach Wegfall des Ausnahmegrundes nach § 2 Abs. 1 Z 5 mit dem Tag des Wegfalles dieses Ausnahmegrundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40066223","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40110461","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
 - 1. bei den in § 1 Abs. 1 Z 1 bis 5, 17 und 22 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung, bei den in § 1 Abs. 1 Z 21 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Arbeitsverhältnisses;
 - 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
-- 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
+- 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16, 19 und 23 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird;
 - 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
@@ -225,7 +226,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40050205","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40110462","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -239,7 +240,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Erfüllung der Pflichten des Dienstgebers obliegt
 - 1. bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten dem Bund bzw. dem Land, dessen Landtag, Landesregierung oder Landes-(Stadt)Schulrat der Versicherte angehört;
 - 2. bezüglich der in § 1 Abs. 1 Z 10 lit. b genannten Versicherten der Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist;
-- 3. bezüglich der in § 1 Abs. 1 Z 13 genannten Versicherten der in Betracht kommenden Dienststelle für Bewährungshilfe bzw. der in Betracht kommenden privaten Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat.
+- 3. bezüglich der in § 1 Abs. 1 Z 13 genannten Versicherten der in Betracht kommenden Dienststelle für Bewährungshilfe bzw. der in Betracht kommenden privaten Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat;
+- 4. bezüglich der in § 1 Abs. 1 Z 23 genannten Versicherten dem Bundesministerium für Unterricht, Kunst und Kultur.
 (3) Abweichend von Abs. 1 hat die dem Dienstgeber obliegenden Pflichten bezüglich der im § 19 Abs. 1 Z 1 lit. g und § 26 Abs. 1 Z 1 lit. e genannten Zuschläge die jeweilige ausgegliederte Einrichtung zu erfüllen.
 
 ## § 14
@@ -279,7 +281,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40120561","since":"2006-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40120560","since":"2008-10-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -421,7 +423,7 @@ der Beitragsgrundlage.
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40120566","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40120565","since":"2008-10-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -525,17 +527,17 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40066235","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 30a","id":"NOR40110465","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Abschnitt VI**
-**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 und 22**
+**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19 und 21 bis 23**
 **Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Vorläufiger Beginn der Krankenversicherung für Pensionisten gemäß § 10 Abs. 7,
 Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
 Beitragspflicht während einer Arbeitsunfähigkeit gemäß § 57,
-Fälligkeit und Einzahlung der Beiträge gemäß § 58 Abs. 1, 4 und 6,§ 78 Abs. 1 und 3 jeweils zweiter Satz und § 79 Abs. 2,
+Fälligkeit und Einzahlung der Beiträge gemäß § 58 Abs. 1, 4 und 6, § 78 Abs. 1 und 3 jeweils zweiter Satz und § 79 Abs. 2,
 Entrichtung von Verzugszinsen gemäß § 59 Abs. 1,
 Abfuhr der Beiträge an die Träger der Pensionsversicherung gemäß § 63,
 Abfuhr der Zusatzbeiträge an den Ausgleichsfonds der Pensionsversicherungsträger gemäß § 63a,
@@ -1146,12 +1148,12 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40094923","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 84","id":"NOR40110466","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 22 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 23 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 und 22 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
