@@ -63,6 +63,12 @@ Die Verlässlichkeit ist vom Antragsteller durch Vorlage einer Strafregisterbesc
 **Hinweis auf die Notifikation**
 § 5. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, der Kommission notifiziert (Notifikationsnummer 2004/552/A).
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40101853","since":"2008-10-04","amended_by":"BGBl. II Nr. 354/2008"} -->
+
+**Inkrafttreten**
+§ 6. § 1 Abs. 1, § 3 Abs. 1 Z 1, 2, 3, 6, 8, 10 und 11, § 3 Abs. 2 und 3, § 4 und § 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 354/2008 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40066563","since":"2005-07-29"} -->
 
