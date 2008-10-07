@@ -778,11 +778,12 @@ Besondere Bestimmungen für den Versand von Schlachtgeflügel
 § 63. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40087374","since":"2007-05-01"} -->
+<!-- {"label":"§ 64","id":"NOR40101874","since":"2008-10-07","amended_by":"BGBl. II Nr. 355/2008"} -->
 
-In-Kraft-Treten und Außer-Kraft-Treten
+**In-Kraft-Treten und Außer-Kraft-Treten**
 § 64. (1) Diese Verordnung tritt, mit 1. Mai 2007, § 39 dieser Verordnung tritt mit 1. September 2007 in Kraft.
 (2) Die Geflügelhygieneverordnung 2000, BGBl. II Nr. 243/2000, tritt mit Ablauf des 30. April 2007 außer Kraft.
+(3) § 1 Abs. 2 Z 2, § 2 Z 9, die Überschrift zu § 3, § 3 Abs. 3 § 4 Abs. 1, § 6 Abs. 1, § 9 Abs. 2, § 10 Abs. 3, § 14 Abs. 2, § 25 Abs. 1 Z 1, § 25 Abs. 2, § 27 Abs. 2, § 28, § 33Abs. 2, § 36 Abs. 1 Z 11, § 37, § 39 Abs. 1 Z 1, § 41 Abs. 1, 3 und 4, § 42, § 43, § 56 Z 4 und Anhang B Z 6 in der Fassung des BGBl. II Nr. 355/2008 treten am 1. September 2008 in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40087375","since":"2007-05-01"} -->
