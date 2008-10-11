@@ -655,6 +655,12 @@ Einstufungs-, Verpackungs- und Kennzeichnungsbestimmungen nach anderen Rechtsvor
 Beschränkungen des Inverkehrbringens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen (Perfluoroctansulfonate), ABl. Nr. L 372 vom 27.12.2006 S. 32.
 - 2. Die Richtlinie 2006/139/EG vom 20. Dezember 2006 zur Änderung der Richtlinie 76/769/EWG des Rates hinsichtlich der Beschränkung des Inverkehrbringens und der Verwendung von Arsenverbindungen zwecks Anpassung ihres Anhangs I (Arsenverbindungen), ABl. Nr. L 384 vom 29.12.2006 S. 94.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR40101933","since":"2008-10-11","amended_by":"BGBl. II Nr. 361/2008"} -->
+
+§ 27. (1) § 18b tritt mit 3. April 2009 in Kraft.
+(2) Mit der Verordnung BGBl. II Nr. 361/2008 ist die Richtlinie 2007/51/EG zur Änderung der Richtlinie 76/769/EWG hinsichtlich der Beschränkung des Inverkehrbringens bestimmter quecksilberhaltiger Messinstrumente, ABl. Nr. L 257 vom 03.10.2007 S. 13, umgesetzt.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40087740","since":"2007-05-26"} -->
 
