@@ -565,7 +565,7 @@ Datum der Prioritätenklassifizierung: 15.9.2007
 ____________________________________________________________________
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40096864","since":"2008-03-01","amended_by":"BGBl. II Nr. 73/2008"} -->
+<!-- {"label":"Anl. 3","id":"NOR40101773","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
 
 Anhang 3
 Niederösterreich
@@ -1238,9 +1238,9 @@ Art der Altlast: Altstandort
 ____________________________________________________________________
 Datum der Altlastausweisung: 24.7.2000
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 4.5.2001
+Datum der Prioritätenklassifizierung: 15.10.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST N41: Deponie MA 48 - Zwölfaxing
@@ -1654,6 +1654,22 @@ ____________________________________________________________________
 Prioritätenklasse: -
 ____________________________________________________________________
 Datum der Prioritätenklassifizierung: -
+____________________________________________________________________
+____________________________________________________________________
+ALTLAST N63: Metallwarenfabrik Franke
+____________________________________________________________________
+Bezirk: Gmünd
+Gemeinde: Heidenreichstein
+Katastralgemeinde: Kleinpertholz (07120)
+Grundstücksnummern:11/2, 11/6, 12, 16/4, 16/5
+____________________________________________________________________
+Art der Altlast: Altstandort
+____________________________________________________________________
+Datum der Altlastausweisung: 15.10.2008
+____________________________________________________________________
+Prioritätenklasse: 2
+____________________________________________________________________
+Datum der Prioritätenklassifizierung: 15.10.2008
 ____________________________________________________________________
 *1) Mit der Verordnung BGBl. II Nr. 207/2007 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 448/18, 448/20, 448/23 wurden bei der ALTLAST N37 (Datum der Altlastausweisung: 13.3.2000; Prioritätenklasse: 3; Datum der Prioritätenklassifizierung: 21.6.2000) gestrichen und bei der ALTLAST N39 ergänzt.
 
@@ -2918,249 +2934,97 @@ Datum der Prioritätenklassifizierung: 1.3.2008
 ____________________________________________________________________
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40064993","since":"2005-06-01","amended_by":"BGBl. II Nr. 151/2005"} -->
+<!-- {"label":"Anl. 5","id":"NOR40101774","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
 
-Anhang 5
-Salzburg
-____________________________________________________________________
-ALTLAST S1: Deponie Anif
-____________________________________________________________________
-Bezirk: Salzburg-Umgebung
-Gemeinde: Anif
-Katastralgemeinde: Anif (56502)
-Grundstücksnummern: 1037/188, 1037/189, 1057/3,
-1069/3, 1069/6, 1069/7,
-1069/8, 1069/9, 1069/11, 1080,
-1081, 1110/1, 1110/2, 1111/1,
-1111/2, 1111/3, 1111/4,
-1111/5, 1113/3, 1113/4,
-1116/3, 1188
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.1990
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.5.1990
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S2: Raab Karcher/Bhf. Saalfelden
-____________________________________________________________________
-Bezirk: Zell am See
-Gemeinde: Saalfelden am Steinernen Meer
-Katastralgemeinde: Lichtenberg (57116)
-Grundstücksnummern: 726
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 12.3.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1995
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S3: Deponie Saalfelden
-____________________________________________________________________
-Bezirk: Zell am See
-Gemeinde: Saalfelden am Steinernen Meer
-Katastralgemeinde: Lichtenberg (57116)
-Grundstücksnummern: 1047/5, 1047/10, 1050/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S4: Reststoffdeponie Siggerwiesen
-____________________________________________________________________
-Bezirk: Salzburg-Umgebung
-Gemeinde: Bergheim
-Katastralgemeinde: Voggenberg (56543)
-Grundstücksnummern: 1646/6
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 12.3.1990
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 16.6.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S5: Deponie St. Veit-Grafenhof
-____________________________________________________________________
-Bezirk: St. Johann im Pongau
-Gemeinde: Sankt Veit im Pongau
-Katastralgemeinde: Schwarzach II (55129)
-Grundstücksnummern: 1111/1, 1111/3, 1112/4,
-1112/5, 1112/6
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 6.3.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.8.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S6: Renova
-____________________________________________________________________
-Bezirk: Zell am See
-Gemeinde: Saalfelden am Steinernen Meer
-Katastralgemeinde: Lichtenberg (57116)
-Grundstücksnummern: 698/2
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 18.6.1991
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.10.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S7: Arsenikhalde Rotgülden
-____________________________________________________________________
-Bezirk: Tamsweg
-Gemeinde: Muhr
-Katastralgemeinde: Hintermuhr (58005)
-Grundstücksnummern: 386/1, 386/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 26.2.1993
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.9.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S8: Esse Mitterberghütten
-____________________________________________________________________
-Bezirk: St. Johann im Pongau
-Gemeinde: Bischofshofen
-Katastralgemeinde: Haidberg (55505)
-Grundstücksnummern: 142/1, 142/2, 143/1, 143/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 23.2.1995
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 3.7.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S9: Hauptbahnhof Salzburg - Remise I
-____________________________________________________________________
-Bezirk: Salzburg
-Gemeinde: Salzburg
-Katastralgemeinde: Salzburg (56537)
-Grundstücksnummern: 1089/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 4.8.1995
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.8.1996
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S10: Hausmülldeponie Urstein
-____________________________________________________________________
-Bezirk: Hallein
-Gemeinde: Puch bei Hallein
-Katastralgemeinde: Thurnberg (56225)
-Grundstücksnummern: 439/1, 1136
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 15.1.1997
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S11: Deponie Herrenau
-____________________________________________________________________
-Bezirk: Salzburg
-Gemeinde: Salzburg
-Katastralgemeinde: Liefering II (56528)
-Grundstücksnummern: 252/2, 252/11, 252/12, 259/11,
-259/24, 259/26, 2549/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 11.2.1999
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein
-____________________________________________________________________
-Bezirk: Hallein
-Gemeinde: Puch bei Hallein
-Katastralgemeinde: Thurnberg (56225)
-Grundstücksnummern: 439/1, 1126/10
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 26.11.2001
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S13: Gaswerk Roseggerstraße
-____________________________________________________________________
-Bezirk: Salzburg
-Gemeinde: Salzburg
-Katastralgemeinde: Salzburg (56537)
-Grundstücksnummern: 3352/4, 3352/5
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 27.1.2003
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST S14: Salzachsee-Nord
-____________________________________________________________________
-Bezirk: Salzburg
-Gemeinde: Salzburg
-Katastralgemeinde: Liefering II (56528)
-Grundstücksnummern: 2560/1, 2560/2, 2562/2,
-2564/2, 2626
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.2003
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 12.2.2004
-____________________________________________________________________
+**Anhang 5**
+**Salzburg**
+| ALTLAST S1: Deponie Anif |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/5, 1113/3, 1113/4, 1116/3, 1188 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.1990 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 13.5.1990 |
+| ALTLAST S2: Raab Karcher/Bhf. Saalfelden |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 726 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 12.3.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 28.6.1995 |
+| ALTLAST S3: Deponie Saalfelden |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 1047/5, 1047/10, 1050/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST S4: Reststoffdeponie Siggerwiesen |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Bergheim Voggenberg (56543) 1646/6 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 12.3.1990 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 16.6.1993 |
+| ALTLAST S5: Deponie St. Veit-Grafenhof |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Johann im Pongau Sankt Veit im Pongau Schwarzach II (55129) 1111/1, 1111/3, 1112/4, 1112/5, 1112/6 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 6.3.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 28.8.2002 |
+| ALTLAST S6: Renova |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 698/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 18.6.1991 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 27.10.1999 |
+| ALTLAST S7: Arsenikhalde Rotgülden |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tamsweg Muhr Hintermuhr (58005) 386/1, 386/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 26.2.1993 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 28.9.1999 |
+| ALTLAST S8: Esse Mitterberghütten |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Johann im Pongau Bischofshofen Haidberg (55505) 142/1, 142/2, 143/1, 143/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 23.2.1995 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 3.7.2001 |
+| ALTLAST S9: Hauptbahnhof Salzburg - Remise I |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 1089/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 4.8.1995 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 23.8.1996 |
+| ALTLAST S10: Hausmülldeponie Urstein |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 1136 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.1.1997 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST S11: Deponie Herrenau |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 252/2, 252/11, 252/12, 259/11, 259/24, 259/26, 2549/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 11.2.1999 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 28.6.1999 |
+| ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 1126/10 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 26.11.2001 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST S13: Gaswerk Roseggerstraße |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 3352/4, 3352/5 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 27.1.2003 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST S14: Salzachsee-Nord |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 2560/1, 2560/2, 2562/2, 2564/2, 2626 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 5.9.2003 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40090575","since":"2007-09-15","amended_by":"BGBl. II Nr. 207/2007"} -->
+<!-- {"label":"Anl. 6","id":"NOR40101775","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
 
 Anhang 6
 Steiermark
@@ -3540,9 +3404,27 @@ Prioritätenklasse: 2
 ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 15.9.2007
 ____________________________________________________________________
+____________________________________________________________________
+ALTLAST ST23: Alpenteer
+____________________________________________________________________
+Bezirk: Graz
+Gemeinde: Graz
+Katastralgemeinde: Gries (63105)
+Grundstücksnummern: 1737/2, 1904/1, 1904/5,
+1905/1, 1905/3, 1905/4,
+1905/5, 1906/1, 1906/4
+____________________________________________________________________
+Art der Altlast: Altstandort
+____________________________________________________________________
+Datum der Altlastausweisung: 15.10.2008
+____________________________________________________________________
+Prioritätenklasse: 2
+____________________________________________________________________
+Datum der Prioritätenklassifizierung: 15.10.2008
+____________________________________________________________________
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40096866","since":"2008-03-01","amended_by":"BGBl. II Nr. 73/2008"} -->
+<!-- {"label":"Anl. 7","id":"NOR40101776","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
 
 Anhang 7
 Tirol
@@ -3552,15 +3434,15 @@ ____________________________________________________________________
 Bezirk: Lienz
 Gemeinde: Lavant
 Katastralgemeinde: Lavant (85017)
-Grundstücksnummern: 763/2
+Grundstücksnummern: 763/4
 ____________________________________________________________________
 Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 21.9.1990
 ____________________________________________________________________
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1991
+Datum der Prioritätenklassifizierung: 15.10.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST T2: Deponie Jochberg Wald
@@ -3723,9 +3605,9 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 31.3.1995
 ____________________________________________________________________
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 7.7.1995
+Datum der Prioritätenklassifizierung: 15.10.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST T11: Mülldeponie Rossau
@@ -3755,9 +3637,9 @@ Art der Altlast: Altablagerung
 ____________________________________________________________________
 Datum der Altlastausweisung: 26.4.1995
 ____________________________________________________________________
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 ____________________________________________________________________
-Datum der Prioritätenklassifizierung: 19.2.1999
+Datum der Prioritätenklassifizierung: 15.10.2008
 ____________________________________________________________________
 ____________________________________________________________________
 ALTLAST T12: Deponie Jungbrunntobel
