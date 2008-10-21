@@ -1858,22 +1858,22 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40089121","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 166d","id":"NOR40102087","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
 § 166d. (1) § 87 ist auf Richter, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-bis einschließlich 31. Dezember 1950 60.
-1. Jänner 1951 bis 31. Dezember 1951 61.
-1. Jänner 1952 bis 31. Dezember 1952 62.
-1. Jänner 1953 bis 31. Dezember 1953 63.
+bis einschließlich 31. Dezember 1953 60.
 1. Jänner 1954 bis 31. Dezember 1954 64.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
-- 5. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
+- 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
+- 6. Zeiten eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG) sowie
+- 7. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
+Eine doppelte Zählung ein und desselben Zeitraumes ist nicht zulässig.
 (3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
 (4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach
 Abs. 3 beträgt
