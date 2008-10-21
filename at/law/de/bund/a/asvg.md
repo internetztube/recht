@@ -9566,7 +9566,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 § 633. § 162 Abs. 3a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2007 tritt mit 1. Jänner 2008 in Kraft.
 
 ## § 634
-<!-- {"label":"§ 634","id":"NOR40095022","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 634","id":"NOR40102063","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 101/2007 (68. Novelle)**
 § 634. (1) Es treten in Kraft:
@@ -9612,7 +9612,7 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007, mit dem Ablauf d
 Anm.: vgl. BGBl. II Nr. 216/2009)
 
 ## § 636
-<!-- {"label":"§ 636","id":"NOR40102064","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 636","id":"NOR40102065","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
 
 **Pensionsanpassung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 636. (1) Die Pensionsanpassung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
@@ -9622,6 +9622,16 @@ Anm.: vgl. BGBl. II Nr. 216/2009)
 - 4. § 108h Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
 (2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 293 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 293 Abs. 2 in Verbindung mit § 108 Abs. 6 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
+
+## § 638
+<!-- {"label":"§ 638","id":"NOR40102067","since":"2008-10-21","amended_by":"BGBl. I Nr. 128/2008"} -->
+
+**Zuschuss zu den Energiekosten**
+§ 638. (1) Personen, die im November 2008 eine Ausgleichszulage zu einer Pension aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, gebührt in diesem Monat zur Pension ein Zuschuss zu den Energiekosten für die Monate Oktober 2008 bis April 2009. Dieser Zuschuss beträgt 210 €. Haben beide Eheleute Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuss nur zur höheren Pension; haben BezieherInnen einer Witwen(Witwer)pension und von Waisenpensionen Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuss nur zur Witwen(Witwer)pension.
+(2) Personen, die erstmalig im Zeitraum Dezember 2008 bis April 2009 eine Ausgleichszulage beziehen, gebührt der Zuschuss zu den Energiekosten im aliquoten Ausmaß, und zwar in der Höhe von 30 € je Monat ab dem erstmaligen Ausgleichszulagenbezug bis einschließlich April 2009.
+(3) Der Zuschuss zu den Energiekosten ist zu den im November 2008 laufenden Pensionen in diesem Monat, sonst zugleich mit der Aufnahme der laufenden Pensionszahlungen oder dem erstmaligen Ausgleichszulagenbezug in einem Gesamtbetrag flüssig zu machen. Die Zuschussbeträge nach Abs. 1 und 2 gelten für Zwecke der Bemessung des Bundesbeitrages als Aufwendungen.
+(4) Der Zuschuss zu den Energiekosten gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3.
+(5) Ein Bescheid ist nur bei Ablehnung des Zuschusses und auch dann nur auf Verlangen der berechtigten Person zu erlassen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
