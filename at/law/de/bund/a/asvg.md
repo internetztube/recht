@@ -9599,8 +9599,8 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007, mit dem Ablauf d
 - 4. mehr als 2 161,50 €, so ist sie um 36,75 € zu erhöhen.
 (11) Bezieht eine Person zwei oder mehrere Pensionen, die jeweils den Richtsatz nach § 293 Abs. 1 lit. a sublit. bb in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 nicht erreichen, so ist ausschließlich die Summe dieser Pensionen nach Abs. 10 zu erhöhen, wobei der Erhöhungsbetrag auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen ist.
 (12) Abweichend von § 108h Abs. 1 erster Satz hat der Bundesminister für Soziales und Konsumentenschutz in der Verordnung nach § 108 Abs. 5 für die Kalenderjahre 2009 und 2010 die Pensionsanpassung so vorzunehmen, dass
-- 1. jene Pensionen, die 55 % der Höchstbeitragsgrundlage nach § 45 nicht überschreiten, mit dem Anpassungsfaktor zu vervielfachen sind und
-- 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55 % der Höchstbeitragsgrundlage nach § 45 mit dem Anpassungsfaktor entspricht.
+- 1. jene Pensionen, die 60 % der Höchstbeitragsgrundlage nach § 45 nicht überschreiten, für das Kalenderjahr 2009 mit dem Faktor 1,034 und für das Kalenderjahr 2010 mit dem Anpassungsfaktor zu vervielfachen sind und
+- 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 60 % der Höchstbeitragsgrundlage nach § 45 mit dem Faktor 1,034 für das Kalenderjahr 2009 und mit dem Anpassungsfaktor für das Kalenderjahr 2010 entspricht.
 
 ## § 635
 <!-- {"label":"§ 635","id":"NOR40099841","since":"2008-07-03","amended_by":"BGBl. I Nr. 91/2008"} -->
@@ -9623,6 +9623,13 @@ Anm.: vgl. BGBl. II Nr. 216/2009)
 (2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 293 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 293 Abs. 2 in Verbindung mit § 108 Abs. 6 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
 
+## § 637
+<!-- {"label":"§ 637","id":"NOR40102066","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 129/2008**
+§ 637. (1) Die §§ 108h Abs. 1, 607 Abs. 12 und 14 sowie 636 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 treten rückwirkend mit 1. August 2008 in Kraft.
+(2) Werden die Anspruchsvoraussetzungen für die vorzeitige Alterspension (vorzeitige Knappschaftsalterspension) nach § 607 Abs. 12 erst unter Berücksichtigung der im vierten und fünften Teilstrich dieser Bestimmung in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 genannten Ersatzzeiten als Beitragszeiten erfüllt, so fällt die Leistung abweichend von § 86 Abs. 3 Z 2 jedenfalls auch dann mit dem Monatsersten an, an dem die Voraussetzungen erfüllt werden oder der der Erfüllung der Voraussetzungen nachfolgt, frühestens jedoch mit 1. August 2008, wenn die Leistung bis zum Ablauf des 31. Dezember 2008 beantragt wird. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## § 638
 <!-- {"label":"§ 638","id":"NOR40102067","since":"2008-10-21","amended_by":"BGBl. I Nr. 128/2008"} -->
 
@@ -9632,6 +9639,19 @@ Anm.: vgl. BGBl. II Nr. 216/2009)
 (3) Der Zuschuss zu den Energiekosten ist zu den im November 2008 laufenden Pensionen in diesem Monat, sonst zugleich mit der Aufnahme der laufenden Pensionszahlungen oder dem erstmaligen Ausgleichszulagenbezug in einem Gesamtbetrag flüssig zu machen. Die Zuschussbeträge nach Abs. 1 und 2 gelten für Zwecke der Bemessung des Bundesbeitrages als Aufwendungen.
 (4) Der Zuschuss zu den Energiekosten gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3.
 (5) Ein Bescheid ist nur bei Ablehnung des Zuschusses und auch dann nur auf Verlangen der berechtigten Person zu erlassen.
+
+## § 639
+<!-- {"label":"§ 639","id":"NOR40102068","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Einmalzahlung für das Jahr 2008**
+§ 639. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Oktober 2008 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2008 eine Einmalzahlung. Beträgt das Gesamtpensionseinkommen einer Person
+- 1. bis zu 747 €, so beläuft sich die Einmalzahlung auf 20 % des Gesamtpensionseinkommens;
+- 2. mehr als 747 € bis zu 1 000 € oder hat die Person Anspruch auf Ausgleichszulage, so beläuft sich die Einmalzahlung auf 150 €;
+- 3. mehr als 1 000 € bis zu 2 000 €, so beläuft sich die Einmalzahlung auf eine Höhe, die zwischen den genannten Werten von 150 € auf 50 € linear absinkt;
+- 4. mehr als 2 000 € bis zu 2 800 €, so beläuft sich die Einmalzahlung auf 50 €.
+Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Oktober 2008 Anspruch hat.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. November 2008 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
