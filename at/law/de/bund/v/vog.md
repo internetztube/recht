@@ -283,8 +283,27 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 
 § 15c. Die Kundmachung des Bundesministers für soziale Verwaltung vom 13. September 1973 betreffend die Auslobung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 497/1973, wird aufgehoben. Durch die Aufhebung dieser Kundmachung lebt die Auslobung vom 1. September 1972, die im Bundesgesetzblatt unter BGBl. Nr. 350/1972 kundgemacht wurde, nicht wieder auf. Die bisher zuerkannten Ansprüche auf Grund der Auslobung gelten ab dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 als öffentlichrechtliche Ansprüche. Wird erst nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 über Ansprüche entschieden, die Zeiträume vor diesem Zeitpunkt betreffen, ist noch für das Verfahren und die Entscheidung die Rechtslage vor dem In-Kraft-Treten weiter anzuwenden. Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes auf Grund der Auslobung anhängige zivilgerichtliche Verfahren gegen den Bund sind von den Zivilgerichten zu Ende zu führen.
 
+## Art. 2 § 15e
+<!-- {"label":"Art. 2 § 15e","id":"NOR40102121","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Zuschuss zu den Energiekosten**
+§ 15e. Die Bestimmungen des § 638 des Allgemeinen Sozialversicherungsgesetzes gelten entsprechend auch für Bezieher einer einkommensabhängigen Zusatzleistung (§ 3a) nach dem Verbrechensopfergesetz, die oder deren Ehegatten keinen Anspruch auf eine Ausgleichszulage aus der Pensionsversicherung haben.
+
+## Art. 2 § 15f
+<!-- {"label":"Art. 2 § 15f","id":"NOR40102122","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+§ 15f. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Beträge gemäß den §§ 3 Abs. 1 und 7 für das Jahr 2009 mit dem Faktor 1,034 vorzunehmen.
+
+## Art. 2 § 15g
+<!-- {"label":"Art. 2 § 15g","id":"NOR40102123","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Einmalzahlung für das Jahr 2008**
+§ 15g. (1) Personen mit gewöhnlichem Aufenthalt im Inland, die im November 2008 Anspruch auf eine einkommensabhängige Leistung gemäß § 3a und keinen Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2008 eine Einmalzahlung in Höhe von 150 €.
+(2) Die Einmalzahlung ist mit den Leistungen für November 2008 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
+
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40065018","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40102124","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -297,6 +316,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (8) (Anm.: Z 1 durch Art. 2 § 2 Abs. 2 Z 11, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 2. Die Überschrift nach Artikel I, die §§ 1 samt Überschrift, 2 Z 8 und 9, 3 Abs. 1 und 2, 3a samt Überschrift, 4 Abs. 1, Abs. 2 letzter Satz und Abs. 5, 5 Abs. 1 und 4, 5a Abs. 1 und 2 letzter Satz, 6, 7 erster Satz, 7a samt Überschrift, 8 Abs. 1 Z 3 und Abs. 2, 9 Abs. 1 bis 3 samt Überschrift, 9b bis 9d samt Überschriften, 10 Abs. 1, 3 und 4, 11 Abs. 2 und 3, 12 erster Satz, 14a, 15b Abs. 3 bis 5, 15c und 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 sowie die Aufhebung der bisherigen §§ 10 Abs. 4, 16 Abs. 3 und der Kundmachung des Bundesministers für soziale Verwaltung vom 13. September 1973 betreffend die Auslobung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 497/1973, treten mit 1. Juli 2005 in Kraft.
 - 3. § 9a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 tritt mit 1. Jänner 2006 in Kraft.
+(9) § 15d in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 tritt mit 1. November 2008 in Kraft.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096414","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
