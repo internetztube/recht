@@ -4684,7 +4684,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (3) § 298 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## § 319
-<!-- {"label":"§ 319","id":"NOR40094889","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 319","id":"NOR40102071","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 101/2007 (33. Novelle)**
 § 319. (1) Es treten in Kraft:
@@ -4700,8 +4700,8 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 4. mehr als 2 161,50 €, so ist sie um 36,75 € zu erhöhen.
 (6) Bezieht eine Person zwei oder mehrere Pensionen, die jeweils den Richtsatz nach § 150 Abs. 1 lit. a sublit. bb in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 nicht erreichen, so ist ausschließlich die Summe dieser Pensionen nach Abs. 5 zu erhöhen, wobei der Erhöhungsbetrag auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen ist.
 (7) Abweichend von § 108h Abs. 1 erster Satz ASVG hat der Bundesminister für Soziales und Konsumentenschutz in der Verordnung nach § 108 Abs. 5 ASVG für die Kalenderjahre 2009 und 2010 die Pensionsanpassung so vorzunehmen, dass
-- 1. jene Pensionen, die 55% der Höchstbeitragsgrundlage nach § 45 ASVG nicht überschreiten, mit dem Anpassungsfaktor zu vervielfachen sind und
-- 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Anpassungsfaktor entspricht.
+- 1. jene Pensionen, die 60% der Höchstbeitragsgrundlage nach § 45 ASVG nicht überschreiten, für das Kalenderjahr 2009 mit dem Faktor 1,034 und für das Kalenderjahr 2010 mit dem Anpassungsfaktor zu vervielfachen sind und
+- 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 60% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Faktor 1,034 für das Kalenderjahr 2009 und mit dem Anpassungsfaktor für das Kalenderjahr 2010 entspricht.
 
 ## § 320
 <!-- {"label":"§ 320","id":"NOR40102072","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
@@ -4712,6 +4712,36 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. § 50 Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
 (2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 150 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 150 Abs. 2 in Verbindung mit § 51 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
+
+## § 321
+<!-- {"label":"§ 321","id":"NOR40102073","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 129/2008**
+§ 321. (1) Die §§ 50 Abs. 1, 298 Abs. 12 und 13a sowie 320 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 treten rückwirkend mit 1. August 2008 in Kraft.
+(2) Werden die Anspruchsvoraussetzungen für die vorzeitige Alterspension nach § 298 Abs. 12 erst unter Berücksichtigung der im vierten und fünften Teilstrich dieser Bestimmung in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 genannten Ersatzzeiten als Beitragszeiten erfüllt, so fällt die Leistung abweichend von § 55 Abs. 2 Z 2 jedenfalls auch dann mit dem Monatsersten an, an dem die Voraussetzungen erfüllt werden oder der der Erfüllung der Voraussetzungen nachfolgt, frühestens jedoch mit 1. August 2008, wenn die Leistung bis zum Ablauf des 31. Dezember 2008 beantragt wird. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
+## § 322
+<!-- {"label":"§ 322","id":"NOR40102074","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Zuschuss zu den Energiekosten**
+§ 322. (1) Personen, die im November 2008 eine Ausgleichszulage zu einer Pension aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, gebührt in diesem Monat zur Pension ein Zuschuss zu den Energiekosten für die Monate Oktober 2008 bis April 2009. Dieser Zuschuss beträgt 210 €. Haben beide Eheleute Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuss nur zur höheren Pension; haben BezieherInnen einer Witwen(Witwer)pension und von Waisenpensionen Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuss nur zur Witwen(Witwer)pension.
+(2) Personen, die erstmalig im Zeitraum Dezember 2008 bis April 2009 eine Ausgleichszulage beziehen, gebührt der Zuschuss zu den Energiekosten im aliquoten Ausmaß, und zwar in der Höhe von 30 € je Monat ab dem erstmaligen Ausgleichszulagenbezug bis einschließlich April 2009.
+(3) Der Zuschuss zu den Energiekosten ist zu den im November 2008 laufenden Pensionen in diesem Monat, sonst zugleich mit der Aufnahme der laufenden Pensionszahlungen oder dem erstmaligen Ausgleichszulagenbezug in einem Gesamtbetrag flüssig zu machen. Die Zuschussbeträge nach Abs. 1 und 2 gelten für Zwecke der Bemessung des Bundesbeitrages als Aufwendungen.
+(4) Der Zuschuss zu den Energiekosten gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3.
+(5) Ein Bescheid ist nur bei Ablehnung des Zuschusses und auch dann nur auf Verlangen der berechtigten Person zu erlassen.
+
+## § 323
+<!-- {"label":"§ 323","id":"NOR40102075","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Einmalzahlung für das Jahr 2008**
+§ 323. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Oktober 2008 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2008 eine Einmalzahlung. Beträgt das Gesamtpensionseinkommen einer Person
+- 1. bis zu 747 €, so beläuft sich die Einmalzahlung auf 20 % des Gesamtpensionseinkommens;
+- 2. mehr als 747 € bis zu 1 000 € oder hat die Person Anspruch auf Ausgleichszulage, so beläuft sich die Einmalzahlung auf 150 €;
+- 3. mehr als 1 000 € bis zu 2 000 €, so beläuft sich die Einmalzahlung auf eine Höhe, die zwischen den genannten Werten von 150 € auf 50 € linear absinkt;
+- 4. mehr als 2 000 € bis zu 2 800 €, so beläuft sich die Einmalzahlung auf 50 €.
+Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Oktober 2008 Anspruch hat.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. November 2008 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
