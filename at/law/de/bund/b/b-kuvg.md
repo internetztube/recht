@@ -2587,6 +2587,11 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 3. rückwirkend mit 1. Jänner 2006 § 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
 (2) Die §§ 22 Abs. 3, 151 Abs. 4 sowie 212 Abs. 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 
+## § 219
+<!-- {"label":"§ 219","id":"NOR40102085","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
+
+§ 219. Die Anpassung der Bemessungsgrundlage für das Jahr 2009 ist rückwirkend mit 1. November 2008 vorzunehmen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
