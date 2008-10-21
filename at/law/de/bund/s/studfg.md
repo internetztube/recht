@@ -357,22 +357,22 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 § 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung des Bundesministers für Wissenschaft und Forschung festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40096537","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 30","id":"NOR40102147","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
 
-6. Abschnitt
-Berechnung der Studienbeihilfe
-Höhe der Studienbeihilfe
-§ 30. (1) Für die Höhe der Studienbeihilfe ist das Ausmaß der sozialen Bedürftigkeit maßgebend.
+**6. Abschnitt**
+**Berechnung der Studienbeihilfe**
+**Höhe der Studienbeihilfe**
+§30. (1) Für die Höhe der Studienbeihilfe ist das Ausmaß der sozialen Bedürftigkeit maßgebend.
 (2) Die Studienbeihilfe ist zu berechnen, indem die jährlich jeweils mögliche Höchststudienbeihilfe vermindert wird um
-- 1. die zumutbare Unterhaltsleistung der Eltern (§ 31 Abs. 1) oder den geringeren Unterhaltsbetrag (§ 31 Abs. 2),
-- 2. die zumutbare Unterhaltsleistung des Ehegatten (§ 31 Abs. 3),
-- 3. die zumutbare Eigenleistung des Studierenden (§ 31 Abs. 4) und
-- 4. den Jahresbetrag der Familienbeihilfe gemäß § 8 Abs. 2 und 3 des Familienlastenausgleichsgesetzes 1967, der für den Studierenden unter Berücksichtigung seines Alters als erstes Kind zustünde; der Jahresbetrag der Familienbeihilfe ist nicht abzuziehen, wenn der Studierende nachweist, dass für ihn trotz eines entsprechenden Antrages gemäß § 5 Abs. 2 des Familienlastenausgleichsgesetzes 1967 keine Familienbeihilfe zusteht,
-- 5. den Jahresbetrag des Kinderabsetzbetrages gemäß § 33 Abs. 4 Z 3 EStG 1988, der für den Studierenden zusteht.
+- 1. die zumutbare Unterhaltsleistung der Eltern (§31 Abs.1) oder den geringeren Unterhaltsbetrag (§31 Abs.2),
+- 2. die zumutbare Unterhaltsleistung des Ehegatten (§31 Abs.3),
+- 3. die zumutbare Eigenleistung des Studierenden (§31 Abs.4) und
+- 4. den Jahresbetrag der Familienbeihilfe gemäß §8 Abs.2 und 3 des Familienlastenausgleichsgesetzes1967 abzüglich der im September ausbezahlten Verdoppelung der Familienbeihilfe, der für den Studierenden unter Berücksichtigung seines Alters als erstes Kind zustünde; der Jahresbetrag der Familienbeihilfe ist nicht abzuziehen, wenn der Studierende nachweist, dass für ihn trotz eines entsprechenden Antrages gemäß §5 Abs.2 des Familienlastenausgleichsgesetzes1967 keine Familienbeihilfe zusteht,
+- 5. den Jahresbetrag des Kinderabsetzbetrages gemäß §33 Abs.4 Z3 EStG1988, der für den Studierenden zusteht.
 (3) Für Selbsterhalter ist die Höchststudienbeihilfe nicht um die zumutbare Unterhaltsleistung der Eltern zu vermindern.
-(4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
-(5) Der so errechnete Jahresbetrag ist um 12% zu erhöhen, durch zwölf zu teilen und dann auf ganze Euro zu runden.
-(6) Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
+(4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes1983, BGBl. Nr.455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
+(5) Der so errechnete Jahresbetrag ist um 12% zu erhöhen, durch zwölf zu teilen und dann auf ganzeEuro zu runden.
+(6) Wenn die so errechnete monatliche Studienbeihilfe fünfEuro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40096538","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
@@ -1006,7 +1006,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40096575","since":"2008-03-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 78","id":"NOR40102150","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1036,3 +1036,4 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (25) § 50 Abs. 6 sowie § 75 Abs. 24 und 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 treten mit Beginn des Studienjahres 2005/06 in Kraft. § 4 Abs. 1 und 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 tritt mit 1. Jänner 2006 in Kraft.
 (26) § 3 Abs. 1 und 5, § 23, § 26 Abs. 1 und 2, § 27 Abs. 1, § 28, § 30 Abs. 5, § 39 Abs. 3, § 46 Abs. 1, § 53 Abs. 2, § 56a, § 61 Abs. 1, § 62 Abs. 1 und 2, § 75 Abs. 26 bis 29 sowie § 76 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2007 treten mit 1. September 2007 in Kraft.
 (27) § 6 Z 4, § 15 Abs. 3 und Abs. 6, § 17 Abs. 4, § 18 Abs. 6 und 7, § 19 Abs. 3 Z 2 und 3 und Abs. 6, § 20 Abs. 1, § 28, § 29, § 30 Abs. 6, § 31 Abs. 1 und Abs. 4, § 32 Abs. 2 und Abs. 4 Z 2, § 37 Abs. 2, § 39 Abs. 4 und Abs. 8, § 41 Abs. 5, § 48 Abs. 3, § 49 Abs. 3, § 50 Abs. 2, § 52b Abs. 3 Z 2, § 52c Abs. 2 und 4, § 52d, § 56 Abs. 4, § 56d, § 57, § 58, § 61 Abs. 4, § 63, § 64, § 68 Abs. 1 sowie § 75 Abs. 30 und 31 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 10, § 20 Abs. 3 bis Abs. 7, § 21, § 22 und § 22a treten mit Ablauf des 31. August 2008 außer Kraft.
+(28) § 75 Abs. 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2008 tritt rückwirkend mit 1. September 2008 in Kraft. § 52c Abs. 2 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 134/2008 tritt mit 1. Jänner 2009 in Kraft.
