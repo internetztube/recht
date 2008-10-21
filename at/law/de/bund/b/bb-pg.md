@@ -551,7 +551,7 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40095980","since":"2008-01-10","amended_by":"BGBl. I Nr. 14/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40102101","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen,
 des Gehaltes und der ruhegenussfähigen Zulagen
@@ -559,7 +559,6 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 (2) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge mit Ausnahme der Zulagen gemäß §§ 23 und 24 sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
-Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
 (3) Die in § 634 Abs. 12 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 37a
@@ -979,7 +978,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40089203","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 60","id":"NOR40102102","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1001,6 +1000,8 @@ der Vollpension nicht überschreiten.
 (9) § 38 und die Aufhebung der §§ 39 bis 41 gelten für Todesfälle ab 1. Juli 2005.
 (10) § 14 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 ist auf Todesfälle anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) ist diese Bestimmung auch auf Todesfälle anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Derartige Anträge können bis 31. Dezember 2008 gestellt werden.
 (11) Die §§ 5 Abs. 3 und 16 Abs. 11 gelten auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
+(11a) § 638 ASVG ist sinngemäß anzuwenden.
+(12) § 638 Abs. 1 bis 3 und 5 ASVG ist sinngemäß anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
