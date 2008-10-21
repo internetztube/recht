@@ -119,7 +119,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40092589","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40102125","since":"2008-10-21","amended_by":"BGBl. I Nr. 131/2008"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Ab 1. Jänner 2003 beträgt die Familienbeihilfe für jedes Kind monatlich 105,4 €; sie erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 3. Lebensjahr vollendet, um monatlich 7,3 €; sie erhöht sich weiters für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 10. Lebensjahr vollendet, um monatlich 18,2 €; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 21,8 €. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
@@ -132,7 +132,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
-(Anm.: Abs. 8 aufgehoben durch BGBl. Nr. 201/1996)
+(8) Der Gesamtbetrag an Familienbeihilfe für September wird verdoppelt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40022121","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -1057,7 +1057,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40093962","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 55","id":"NOR40102126","since":"2008-10-21","amended_by":"BGBl. I Nr. 131/2008"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1078,6 +1078,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - d) die Gültigkeit der Bescheinigungen nach § 5 des Artikels II des Bundesgesetzes BGBl. Nr. 246/1993 endet mit 31. Mai 2008;
 - e) § 43 ist ab 1. Juni 2008 mit der Maßgabe anzuwenden, dass der Bund, die Länder und die Gemeinden, deren Einwohnerzahl 2000 übersteigt, sowie die gemeinnützigen Krankenanstalten den Dienstgeberbeitrag erstmals für die Arbeitslöhne des Kalendermonats Mai 2008 zu entrichten haben;
 - f) die Verordnung des Bundesministers für soziale Sicherheit und Generationen, BGBl. II Nr. 117/2003, betreffend die Feststellung der Länderbeiträge zum Ausgleichsfonds für Familienbeihilfen wird mit 31. Mai 2008 aufgehoben.
+(12) § 8 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2008 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf den September 2008 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
