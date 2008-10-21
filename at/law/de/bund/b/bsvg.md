@@ -5112,7 +5112,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 ## § 309
 <!-- {"label":"§ 309","id":"NOR40102079","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
 
-**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 101/2007 (33. Novelle)**
+**Pensionsanpassung, Anpassung der Renten aus der Unfallversicherung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 309. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2008 die §§ 24 Abs. 1 in der Fassung der Z 1, 26 Abs. 1 in der Fassung der Z 3, 77 Abs. 1 und 2, 84 Abs. 2, 86 Abs. 6, 141 Abs. 1, 284 Abs. 5 sowie 297 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
 - 2. mit 1. Jänner 2014 die §§ 24 Abs. 1 in der Fassung der Z 2 sowie 26 Abs. 1 in der Fassung der Z 4 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
@@ -5126,8 +5126,8 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 4. mehr als 2 161,50 €, so ist sie um 36,75 € zu erhöhen.
 (6) Bezieht eine Person zwei oder mehrere Pensionen, die jeweils den Richtsatz nach § 141 Abs. 1 lit. a sublit. bb in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 nicht erreichen, so ist ausschließlich die Summe dieser Pensionen nach Abs. 5 zu erhöhen, wobei der Erhöhungsbetrag auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen ist.
 (7) Abweichend von § 108h Abs. 1 erster Satz ASVG hat der Bundesminister für Soziales und Konsumentenschutz in der Verordnung nach § 108 Abs. 5 ASVG für die Kalenderjahre 2009 und 2010 die Pensionsanpassung so vorzunehmen, dass
-- 1. jene Pensionen, die 55% der Höchstbeitragsgrundlage nach § 45 ASVG nicht überschreiten, mit dem Anpassungsfaktor zu vervielfachen sind und
-- 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Anpassungsfaktor entspricht.
+- 1. jene Pensionen, die 60% der Höchstbeitragsgrundlage nach § 45 ASVG nicht überschreiten, für das Kalenderjahr 2009 mit dem Faktor 1,034 und für das Kalenderjahr 2010 mit dem Anpassungsfaktor zu vervielfachen sind und
+- 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 60% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Faktor 1,034 für das Kalenderjahr 2009 und mit dem Anpassungsfaktor für das Kalenderjahr 2010 entspricht.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR40102081","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
@@ -5138,6 +5138,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. § 46 Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
 (2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 141 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 141 Abs. 2 in Verbindung mit § 47 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
+(4) § 45 letzter Satz ist unter Bedachtnahme auf § 636 Abs. 4 ASVG anzuwenden.
 
 ## § 311
 <!-- {"label":"§ 311","id":"NOR40102082","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
