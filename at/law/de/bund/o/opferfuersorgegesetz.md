@@ -497,6 +497,25 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 
 § 17d. Versorgungsberechtigten, die im Dezember 2001 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Dezember 2001 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 2001 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 500 S (36,34 €) und für die übrigen Versorgungsberechtigten 350 S (25,44 €). Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten bei der Bemessung einkommensabhängiger Leistungen nach diesem Bundesgesetz und den übrigen Versorgungsgesetzen nicht als Einkommen.
 
+## § 17f
+<!-- {"label":"§ 17f","id":"NOR40102109","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Zuschuss zu den Energiekosten**
+§ 17f. Die Bestimmungen des § 638 des Allgemeinen Sozialversicherungsgesetzes gelten entsprechend auch für Bezieher einer vom Einkommen abhängigen Leistung nach dem Opferfürsorgegesetz, die oder deren Ehegatten keinen Anspruch auf eine Ausgleichszulage aus der Pensionsversicherung oder eine vom Einkommen abhängige Leistung nach dem Kriegsopferversorgungsgesetz 1957 haben.
+
+## § 17g
+<!-- {"label":"§ 17g","id":"NOR40102110","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+§ 17g. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen für das Jahr 2009 mit dem Faktor 1,034 vorzunehmen.
+
+## § 17h
+<!-- {"label":"§ 17h","id":"NOR40102111","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Einmalzahlung für das Jahr 2008**
+§ 17h. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im November 2008 Anspruch auf eine einkommensabhängige Leistung nach diesem Bundesgesetz und keinen Anspruch auf eine oder mehrere Pensionen oder eine Einmalzahlung nach dem Kriegsopferversorgungsgesetz 1957 haben, gebührt für das Jahr 2008 eine Einmalzahlung in Höhe von 150 €.
+(2) Die Einmalzahlung ist mit den Versorgungsansprüchen für November 2008 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40095235","since":"2008-01-01","amended_by":"BGBl. I Nr. 16/2008"} -->
 
@@ -518,21 +537,22 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (16) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40095236","since":"2008-01-10","amended_by":"BGBl. I Nr. 16/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40102112","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
-§ 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
-(2) § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
-(3) § 1 Abs. 2 erster Satz, § 11 Abs. 2, 5 und 7 erster Satz, § 11a Abs. 3, § 12 Abs. 1, 2, 3, 4 und 6 sowie § 17a und § 18 Abs. 6, 7 und 8 in der Fassung des Bundesgesetzes BGBl. Nr. 433/1995 treten mit 1. Jänner 1995 in Kraft.
-(4) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 830/1995 tritt mit 1. Jänner 1996 in Kraft.
-(5) § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
-(6) § 17c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/1999 tritt mit 1. Jänner 1999 in Kraft.
-(7) Die §§ 1 Abs. 1 lit. e, Abs. 2 lit. f, 5a Abs. 2 erster Satz, 11 Abs. 14 und 18 Abs. 8 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2001 sowie die Aufhebung des § 4 Abs. 6 treten am 1. März 2002 in Kraft.
+§19. (1) Der Abs.5 des §11 und der Abs.2 des §11a in der Fassung des Bundesgesetzes BGBl. Nr.17/1993 treten mit 1.Jänner 1993 in Kraft.
+(2) §6 Z4 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 tritt mit 1.Juli 1994 in Kraft.
+(3) §1 Abs.2 erster Satz, §11 Abs.2, 5 und 7 erster Satz, §11a Abs.3, §12 Abs.1, 2, 3, 4 und 6 sowie §17a und §18 Abs.6, 7 und 8 in der Fassung des Bundesgesetzes BGBl. Nr.433/1995 treten mit 1.Jänner 1995 in Kraft.
+(4) §7 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.830/1995 tritt mit 1.Jänner 1996 in Kraft.
+(5) §17b in der Fassung des Bundesgesetzes BGBl.I Nr.139/1997 tritt mit 1.Jänner 1998 in Kraft.
+(6) §17c in der Fassung des Bundesgesetzes BGBl.I Nr.16/1999 tritt mit 1.Jänner 1999 in Kraft.
+(7) Die §§1 Abs.1 lit.e, Abs.2 lit.f, 5a Abs.2 erster Satz, 11 Abs.14 und 18 Abs.8 bis 11 in der Fassung des Bundesgesetzes BGBl.I Nr.12/2001 sowie die Aufhebung des §4 Abs.6 treten am 1.März 2002 in Kraft.
 (8) Es treten in Kraft:
-- 1. mit 1. Dezember 2001 § 17d;
-- 2. mit 1. Jänner 2002 die §§ 2 Abs. 2, 6 Z 5, 11 Abs. 2, 5 und 7, 11a Abs. 3 erster Satz und Abs. 5, 12a Abs. 1, 13a Abs. 5 bis 7, 14 Abs. 4, 14a Abs. 1, 14b Abs. 1 und 2, 14c, 16 Abs. 1 zweiter Satz, 17b und 17c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2001.
-(9) § 11 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 tritt mit 1. Jänner 2002, die §§ 11a Abs. 5 und 11c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 treten mit 1. Jänner 2005 in Kraft.
-(10) Die §§ 1 Abs. 2 erster Satz, Abs. 2 lit. i und j, 7 Abs. 2, 11 Abs. 1, 6 bis 13, 12 Abs. 1 und Abs. 2 erster und letzter Satz, 15 Abs. 8 letzter Satz sowie 18 Abs. 11 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2005 sowie die Aufhebung des bisherigen § 11 Abs. 7 treten mit 1. Juli 2005 in Kraft.
-(11) § 18 Abs. 14 bis 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2008 tritt mit 1. Jänner 2008 in Kraft.
+- 1. mit 1.Dezember 2001 §17d;
+- 2. mit 1.Jänner 2002 die §§2 Abs.2, 6 Z5, 11 Abs.2, 5 und 7, 11a Abs.3 erster Satz und Abs.5, 12a Abs.1, 13a Abs.5 bis 7, 14 Abs.4, 14a Abs.1, 14b Abs.1 und 2, 14c, 16 Abs.1 zweiter Satz, 17b und 17c Abs.1 und 2 in der Fassung des Bundesgesetzes BGBl.I Nr.70/2001.
+(9) §11 Abs.6 in der Fassung des Bundesgesetzes BGBl.I Nr.48/2005 tritt mit 1.Jänner 2002, die §§11a Abs.5 und 11c Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.48/2005 treten mit 1.Jänner 2005 in Kraft.
+(10) Die §§1 Abs.2 erster Satz, Abs.2 lit.i und j, 7 Abs.2, 11 Abs.1, 6 bis 13, 12 Abs.1 und Abs.2 erster und letzter Satz, 15 Abs.8 letzter Satz sowie 18 Abs.11 bis 14 in der Fassung des Bundesgesetzes BGBl.I Nr.86/2005 sowie die Aufhebung des bisherigen §11 Abs.7 treten mit 1.Juli 2005 in Kraft.
+(11) §18 Abs.14 bis 16 in der Fassung des Bundesgesetzes BGBl.I Nr.16/2008 tritt mit 1.Jänner 2008 in Kraft.
+(12) §17e in der Fassung des Bundesgesetzes BGBl.I Nr.129/2008 tritt mit 1.November 2008 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
