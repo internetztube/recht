@@ -5110,7 +5110,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) § 287 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR40094912","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 309","id":"NOR40102079","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 101/2007 (33. Novelle)**
 § 309. (1) Es treten in Kraft:
@@ -5130,7 +5130,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung von 55% der Höchstbeitragsgrundlage nach § 45 ASVG mit dem Anpassungsfaktor entspricht.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR40102080","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 310","id":"NOR40102081","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
 
 **Pensionsanpassung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 310. (1) Die Pensionsanpassung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
@@ -5138,6 +5138,36 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 - 2. § 46 Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
 (2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 141 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 141 Abs. 2 in Verbindung mit § 47 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
+
+## § 311
+<!-- {"label":"§ 311","id":"NOR40102082","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 129/2008**
+§ 311. (1) Die §§ 46 Abs. 1, 287 Abs. 12 und 13a sowie 310 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 treten rückwirkend mit 1. August 2008 in Kraft.
+(2) Werden die Anspruchsvoraussetzungen für die vorzeitige Alterspension nach § 287 Abs. 12 erst unter Berücksichtigung der im vierten und fünften Teilstrich dieser Bestimmung in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 genannten Ersatzzeiten als Beitragszeiten erfüllt, so fällt die Leistung abweichend von § 51 Abs. 2 Z 2 jedenfalls auch dann mit dem Monatsersten an, an dem die Voraussetzungen erfüllt werden oder der der Erfüllung der Voraussetzungen nachfolgt, frühestens jedoch mit 1. August 2008, wenn die Leistung bis zum Ablauf des 31. Dezember 2008 beantragt wird. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR40102083","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Zuschuss zu den Energiekosten**
+§ 312. (1) Personen, die im November 2008 eine Ausgleichszulage zu einer Pension aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, gebührt in diesem Monat zur Pension ein Zuschuss zu den Energiekosten für die Monate Oktober 2008 bis April 2009. Dieser Zuschuss beträgt 210 €. Haben beide Eheleute Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuss nur zur höheren Pension; haben BezieherInnen einer Witwen(Witwer)pension und von Waisenpensionen Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuss nur zur Witwen(Witwer)pension.
+(2) Personen, die erstmalig im Zeitraum Dezember 2008 bis April 2009 eine Ausgleichszulage beziehen, gebührt der Zuschuss zu den Energiekosten im aliquoten Ausmaß, und zwar in der Höhe von 30 € je Monat ab dem erstmaligen Ausgleichszulagenbezug bis einschließlich April 2009.
+(3) Der Zuschuss zu den Energiekosten ist zu den im November 2008 laufenden Pensionen in diesem Monat, sonst zugleich mit der Aufnahme der laufenden Pensionszahlungen oder dem erstmaligen Ausgleichszulagenbezug in einem Gesamtbetrag flüssig zu machen. Die Zuschussbeträge nach Abs. 1 und 2 gelten für Zwecke der Bemessung des Bundesbeitrages als Aufwendungen.
+(4) Der Zuschuss zu den Energiekosten gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3.
+(5) Ein Bescheid ist nur bei Ablehnung des Zuschusses und auch dann nur auf Verlangen der berechtigten Person zu erlassen.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR40102084","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+**Einmalzahlung für das Jahr 2008**
+§ 313. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Oktober 2008 Anspruch auf eine oder mehrere Pensionen haben, gebührt für das Jahr 2008 eine Einmalzahlung. Beträgt das Gesamtpensionseinkommen einer Person
+- 1. bis zu 747 €, so beläuft sich die Einmalzahlung auf 20 % des Gesamtpensionseinkommens;
+- 2. mehr als 747 € bis zu 1 000 € oder hat die Person Anspruch auf Ausgleichszulage, so beläuft sich die Einmalzahlung auf 150 €;
+- 3. mehr als 1 000 € bis zu 2 000 €, so beläuft sich die Einmalzahlung auf eine Höhe, die zwischen den genannten Werten von 150 € auf 50 € linear absinkt;
+- 4. mehr als 2 000 € bis zu 2 800 €, so beläuft sich die Einmalzahlung auf 50 €.
+Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Oktober 2008 Anspruch hat.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. November 2008 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
