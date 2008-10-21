@@ -925,7 +925,7 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (11) Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. In den künstlerischen Studien kann im Curriculum festgelegt werden, dass die Ablegung der Ergänzungsprüfung spätestens vor der Meldung der Fortsetzung des Studiums für das dritte Semester nachzuweisen ist.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40078063","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 64","id":"NOR40102135","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Allgemeine Universitätsreife**
 § 64. (1) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
@@ -939,6 +939,7 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (3) Für die in Österreich ausgestellten Reifezeugnisse ist die Ablegung jener Zusatzprüfungen zur Reifeprüfung vorzuschreiben, die gemäß UBVO 1998 im Verlaufe des Studiums nachzuweisen sind.
 (4) Der Nachweis der allgemeinen Universitätsreife für die Zulassung zu Doktoratsstudien gilt jedenfalls durch den Nachweis des Abschlusses eines fachlich in Frage kommenden Diplomstudiums oder Masterstudiums, eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung als erbracht. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist das Rektorat berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Doktoratsstudiums abzulegen sind.
 (5) Die Zulassung zu einem Masterstudium setzt den Abschluss eines fachlich in Frage kommenden Bachelorstudiums oder eines fachlich in Frage kommenden Fachhochschul-Bakkalaureatsstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung voraus. Der Nachweis der allgemeinen Universitätsreife gilt durch den Nachweis dieser Zulassungsvoraussetzung jedenfalls als erbracht.
+(6) Für Master- und PhD Studien, die ausschließlich in einer Fremdsprache angeboten werden, kann das Rektorat die Zahl der Studierenden festlegen und die Zulassung durch ein Aufnahmeverfahren regeln. Vor dieser Festlegung ist dem Senat Gelegenheit zur Stellungnahme binnen zwei Monaten zu geben.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40033959","since":"2004-01-01"} -->
@@ -1864,7 +1865,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40092457","since":"2007-12-05","amended_by":"BGBl. I Nr. 87/2007"} -->
+<!-- {"label":"§ 143","id":"NOR40102140","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -1878,6 +1879,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (9) Die Bestimmungen des Universitäts-Studiengesetzes (UniStG) mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 (10) Das Inhaltsverzeichnis, § 13 Abs. 1 bis 3 und Abs. 8 bis 10, § 13a, § 31 Abs. 4, § 32 Abs. 1 erster Satz und Abs. 2, § 94 Abs. 1 und 3, § 122 Abs. 2 Z 5, 9, 10 und 11, § 135 Abs. 3 sowie § 141 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2004 treten mit 1. Oktober 2004 in Kraft.
 (11) § 124b tritt mit Ablauf des 31. Jänner 2010 außer Kraft.
+(12) § 61 Abs. 1 und Abs. 2, § 91 Abs. 1 und Abs. 2 sowie § 92 Abs. 1 Ziffer 4 bis 6, sowie § 141 Abs. 8 und 9 sowie § 143 Abs. 11 des Bundesgesetzes in der Fassung BGBl. I Nr. 134/2008 treten mit 1. Jänner 2009 in Kraft, §124b des Bundesgesetzes in der Fassung BGBl. I Nr. 134/2008 tritt mit 1. Juli 2009 in Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
