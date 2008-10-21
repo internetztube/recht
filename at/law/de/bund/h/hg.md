@@ -820,12 +820,14 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 § 70. Die Durchführung von (Hochschul)Lehrgängen der Fort- und Weiterbildung für Lehrer bzw. Lehrerinnen ist für die Teilnehmer und Teilnehmerinnen frei von Beiträgen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40075842","since":"2007-10-01"} -->
+<!-- {"label":"§ 71","id":"NOR40102145","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Erlass und Rückerstattung von Studienbeiträgen**
 § 71. (1) Der Studienbeitrag ist insbesondere zu erlassen
 - 1. Studierenden für die Semester, in denen sie nachweislich Studien oder Praxiszeiten im Rahmen von transnationalen EU-, staatlichen oder universitären Mobilitätsprogrammen absolvieren werden;
-- 2. Konventionsflüchtlingen.
+- 2. Studierenden, die die Voraussetzungen gemäß § 69 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes für Semester, in denen sie nachweislich mehr als 2 Monate durch Krankheit oder Schwangerschaft am Studium gehindert waren oder sich überwiegend der Betreuung von Kindern bis zum 7. Geburtstag oder einem allfälligen späteren Schuleintritt gewidmet haben.
+- 3. Studierenden, die die Voraussetzungen gemäß § 69 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn sie im Kalenderjahr vor dem jeweiligen Semesterbeginn durch eine Erwerbstätigkeit in Anspruch genommen waren, durch die sie ein Jahreseinkommen zumindest in der Höhe des 14-fachen Betrages gem. § 5 Abs. 2 ASVG in der jeweils geltenden Fassung erzielt haben. Die §§ 8 bis 11 Studienförderungsgesetz sind bei der Einkommensberechnung anzuwenden.
+- 4. Studierenden, die die Voraussetzungen gemäß § 69 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn eine Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50% festgestellt ist.
 (2) Über den Antrag auf Erlass des Studienbeitrages entscheidet das Rektorat. Dem Antrag sind die für die Entscheidung erforderlichen Nachweise beizufügen.
 (3) Studierende, denen gemäß Abs. 1 Z 1 der Studienbeitrag erlassen wurde und die in diesem Semester keine Studien oder Praxiszeiten im Sinne dieser Bestimmungen im Ausland absolviert haben, haben den Studienbeitrag nachträglich zu entrichten.
 (4) Sofern Studierende den Erlass des Studienbeitrages durch unvollständige oder unwahre Angaben maßgebender Tatsachen schuldhaft veranlasst oder erschlichen haben, haben sie unbeschadet strafrechtlicher Verantwortlichkeit den doppelten Studienbeitrag zu entrichten. Dies hat das Rektorat zu verfügen.
@@ -898,7 +900,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40098904","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
+<!-- {"label":"§ 80","id":"NOR40102146","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -910,6 +912,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 - 6. im Übrigen tritt dieses Bundesgesetz mit 1. Oktober 2007 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung im Bundesgesetzblatt folgenden Tag an erlassen werden; sie dürfen frühestens mit 1. Oktober 2007 in Kraft gesetzt werden.
 (3) § 7 Abs. 4, 5 und 6 sowie § 51 Abs. 2 Z 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2008 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(4) § 32 Abs. 2 Z 9 sowie § 52 sowie § 69 Abs. 1, Abs. 2 und Abs. 6 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 134/2008 treten mit 1. März 2009 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
