@@ -81,15 +81,16 @@ language_status: "official"
 (3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, das Bundesamt für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40018822","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40100639","since":"2008-10-26","amended_by":"BGBl. I Nr. 109/2008"} -->
 
-**ABSCHNITT II**
-**BUNDESBEHINDERTENBEIRAT**
+| ABSCHNITT II |
+| BUNDESBEHINDERTENBEIRAT |
 § 8. (1) Beim Bundesministerium für Arbeit und Soziales ist ein Bundesbehindertenbeirat zu errichten.
 (2) Dem Bundesbehindertenbeirat obliegen
 - 1. die Beratung des Bundesministers für Arbeit und Soziales in allen grundsätzlichen Fragen der Behindertenpolitik;
 - 2. die Abgabe von Gutachten und Stellungnahmen sowie die Erstattung von Empfehlungen in allen wichtigen, die Interessen behinderter Menschen berührenden Angelegenheiten;
-- 3. die Unterstützung des Bundesministers für Arbeit und Soziales bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenhilfe.
+- 3. die Unterstützung des Bundesministers für Arbeit und Soziales bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenhilfe;
+- 4. die Überwachung der Einhaltung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ vom 13. Dezember 2006 in Angelegenheiten, die in Gesetzgebung und Vollziehung Bundessache sind, durch einen unabhängigen und weisungsfreien Monitoringausschuss (§ 13).
 (3) Der Bundesbehindertenbeirat ist in allen wichtigen Fragen der Behindertenhilfe vom Bundesminister für Arbeit und Soziales zu hören. Er kann zur Vorbereitung und Behandlung bestimmter Aufgaben Ausschüsse einsetzen.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
 
@@ -131,20 +132,38 @@ language_status: "official"
 (2) Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern (Ersatzmitgliedern) und den gemäß § 9 Abs. 3 beigezogenen Fachleuten gebührt für die Teilnahme an den Sitzungen des Beirates und seiner Ausschüsse der Ersatz der Reise- und Aufenthaltskosten unter Anwendung der für Schöffen und Geschworne geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12116480","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40100642","since":"2008-10-26","amended_by":"BGBl. I Nr. 109/2008"} -->
 
 § 12. (1) Die Sitzungen des Beirates werden vom Vorsitzenden nach Bedarf einberufen, mindestens aber einmal im Jahr. Der Beirat ist auch dann einzuberufen, wenn mindestens ein Drittel seiner Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
 (2) Die Einladungen an die Mitglieder sollen mit der Tagesordnung nach Möglichkeit 14 Tage vor der Sitzung zugestellt werden.
 (3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Beirat bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Wurden die Mitglieder ordnungsgemäß geladen, ist der Beirat auch dann beschlußfähig, wenn nach Ablauf von 30 Minuten ab dem anberaumten Sitzungsbeginn weniger als die Hälfte der geladenen Mitglieder anwesend ist. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (4) Der Beirat hat aus seiner Mitte einen Schriftführer zu wählen. Über jede Sitzung ist durch Bedienstete des Bundesministeriums für Arbeit und Soziales ein Protokoll zu führen, das vom Schriftführer und vom Vorsitzenden zu unterfertigen ist. Den Mitgliedern und Ersatzmitgliedern ist eine Protokollausfertigung zu übermitteln.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12108177","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
-
-§ 13. Der Bundesminister für Arbeit und Soziales hat ein Mitglied (Ersatzmitglied) von seiner Funktion jedenfalls zu entheben,
+(5) Der Bundesminister für Arbeit und Soziales hat ein Mitglied (Ersatzmitglied) von seiner Funktion jedenfalls zu entheben,
 - 1. wenn es dies beantragt;
 - 2. wenn jene Stelle, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, die Enthebung beantragt;
 - 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40100643","since":"2008-10-26","amended_by":"BGBl. I Nr. 109/2008"} -->
+
+**MONITORINGAUSSCHUSS**
+§ 13. (1) Zur Wahrnehmung der Aufgaben gemäß § 8 Abs. 2 Z 4 ist ein Ausschuss zur Überwachung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ (Monitoringausschuss) zu bilden. Seine Mitglieder und Ersatzmitglieder werden vom Bundesminister für Soziales und Konsumentenschutz bestellt, die in den Z 1 bis 4 genannten Mitglieder (Ersatzmitglieder) unter Bedachtnahme auf die Vorschläge der in § 10 Abs. 1 Z 6 genannten Dachorganisation. Dem Ausschuss gehören an:
+- 1. vier Vertreter der organisierten Menschen mit Behinderung,
+- 2. ein Vertreter einer anerkannten im Bereich der Menschenrechte tätigen gemeinnützigen Nichtregierungsorganisation,
+- 3. ein Vertreter einer anerkannten im Bereich der Entwicklungszusammenarbeit tätigen gemeinnützigen Nichtregierungsorganisation,
+- 4. ein Experte aus dem Bereich der wissenschaftlichen Lehre
+als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums für Soziales und Konsumentenschutz sowie des jeweils betroffenen Ressorts oder obersten Organs der Vollziehung mit beratender Stimme.
+(2) Dem Ausschuss obliegt es,
+- 1. dem Bundesbehindertenbeirat regelmäßig über seine Beratungen zu berichten,
+- 2. im Einzelfall Stellungnahmen von Organen der Verwaltung einzuholen,
+- 3. Empfehlungen und Stellungnahmen betreffend die Rechte von Menschen mit Behinderungen im Zusammenhang mit Angelegenheiten im Sinne des § 8 Abs. 2 Z 4 gegenüber dem Bundesbehindertenbeirat abzugeben,
+(3) Die Mitglieder des Ausschusses sind in ihrer Tätigkeit unabhängig und an keine Weisungen gebunden.
+(4) Auf die Berufung der Mitglieder und Ersatzmitglieder ist § 11 sinngemäß anzuwenden. Für jedes Ausschussmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen. Der Bundesminister für Soziales und Konsumentenschutz hat einzelne Mitglieder auf deren Antrag hin zu entheben.
+(5) Die Mitglieder wählen für die Dauer der Funktionsperiode mit einfacher Mehrheit aus ihrer Mitte einen Vorsitzenden und dessen Stellvertreter. Der Vorsitzende und dessen Stellvertreter können mit Zweidrittelmehrheit abgewählt werden.
+(6) Für die Dauer der Funktionsperiode, die Weiterführung der Geschäfte nach deren Ablauf, die Beiziehung von Fachleuten sowie die Führung der Bürogeschäfte des Ausschusses ist § 9 Abs. 3 bis 5 sinngemäß anzuwenden. Für die Einberufung der Sitzungen, die Ladung der Mitglieder, die Beschlussfähigkeit und die Protokollführung ist § 12 Abs. 1 bis 4 sinngemäß anzuwenden.
+(7) Das Bundesamt für Soziales und Behindertenwesen hat den Monitoringausschuss bei der Erfüllung seiner Aufgaben nach Bedarf zu unterstützen. Die Landesstellen des Bundesamts für Soziales und Behindertenwesen dienen insbesondere auch als regionale Anlaufstellen für betroffene Personen in allen Angelegenheiten im Sinne des § 8 Abs. 2 Z 4.
+(8) (Grundsatzbestimmung) In Angelegenheiten, die in die Grundsatzgesetzgebungskompetenz des Bundes fallen, sind die Aufgaben gemäß Abs. 2 von zu schaffenden oder zu benennenden Einrichtungen der Länder wahrzunehmen, die den Anforderungen an einen unabhängigen Mechanismus gemäß Art. 33 der UN-Konvention entsprechen.
+(9) In Angelegenheiten, die in Gesetzgebung Bundessache und in Vollziehung Landessache sind, sind die Aufgaben gemäß Abs. 2 von den in Ausführung des Abs. 8 geschaffenen oder benannten Stellen wahrzunehmen.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40066877","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
