@@ -3622,6 +3622,11 @@ Am 1. Jänner 2008 anhängige Prüfungen der FMA gemäß § 70 Abs. 1 Z 3 in der
 - 5. (zu § 76 Abs. 1)
 Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt sind, deren Bilanzsumme zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 108/2007 eine Milliarde Euro nicht übersteigt, sind zum 31. Dezember 2010 von ihrer Funktion abzuberufen, wenn die Bilanzsumme des betreffenden Kreditinstitutes im Vermögens-, Erfolgs- und Risikoausweis gemäß § 74 Abs. 1 zum 30. September 2010 eine Milliarde Euro nicht übersteigt. Endet die bescheidmäßig festgesetzte Funktionsperiode eines Staatskommissärs oder Stellvertreters vor diesem Zeitpunkt, so verlängert sich die Funktionsperiode bis zum 31. Dezember 2010.
 
+## § 103h
+<!-- {"label":"§ 103h","id":"NOR40102188","since":"2008-10-27"} -->
+
+§ 103h. Ab dem 1. Jänner 2010 gilt § 93 Abs. 3 mit der Maßgabe, dass die Einlagen natürlicher Personen bis zu einem Betrag von 100 000 Euro gesichert sind. Weiters gilt ab dem 1. Jänner 2010 § 93a Abs. 3 mit der Maßgabe, dass die Sicherungseinrichtungen die Summe der Differenzbeträge mitzuteilen haben, die die Differenz zwischen 50 000 Euro und 100 000 Euro bilden und der Bundesminister für Finanzen diesen Differenzbetrag zur Verfügung zu stellen hat. Die für § 93a Abs. 3 erforderlichen Budgetmittel werden im Wege von Überschreitungsermächtigungen zur Verfügung gestellt (Artikel VII Abs. 1 Z 14 und Z 15 Bundesfinanzgesetz 2008) und dürfen auch durch Mehreinnahmen aus Kreditoperationen bedeckt werden; in diesem Fall ist § 41 Abs. 6 Bundeshaushaltsgesetz (BHG), BGBl. Nr. 213/1986, in der Fassung BGBl. I Nr. 20/2008 nicht anzuwenden.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
