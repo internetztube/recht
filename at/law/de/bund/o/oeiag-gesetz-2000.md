@@ -13,17 +13,20 @@ language_status: "official"
 # ÖIAG-Gesetz 2000
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40043754","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40102183","since":"2008-10-27","amended_by":"BGBl. I Nr. 136/2008"} -->
 
-Artikel I
-Organisation/Satzung/Aufgaben der ÖIAG
-Firma, Gegenstand, Grundkapital
+**Artikel I**
+**Organisation/Satzung/Aufgaben der ÖIAG**
+**Firma, Gegenstand, Grundkapital**
 § 1. (1) Die Österreichische Industrieholding Aktiengesellschaft (ÖIAG) hat ihren Sitz in Wien.
 (2) Wesentliche Aufgaben der Gesellschaft sind
 - a) die Abgabe von Anteilen (Privatisierungsmanagement),
 - b) das Halten, die Verwaltung und die Ausübung von Anteilsrechten (Beteiligungsmanagement) an Unternehmen, an denen die ÖIAG beteiligt ist oder die ihr künftig durch Bundesgesetz oder Rechtsgeschäft übertragen werden (Beteiligungsgesellschaften), sowie
 - c) der Erwerb von Anteilsrechten gemäß § 9 Abs. 3 und 4.
+- d) die Abwicklung von Maßnahmen nach § 2 Abs. 1 Z 1 bis 3 und 6 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, als Bevollmächtigte des Bundes;
+- e) der Erwerb von Beteiligungen an Rechtsträgern gemäß § 1 FinStaG nach § 2 Abs. 1 Z 4 und 5 FinStaG.
 Die genannten Aufgaben sind jedenfalls in die Satzung der Gesellschaft aufzunehmen.
+(2a) Die Aufgaben nach Abs. 1 lit. d und e sind auf die nach § 3 Abs. 5 FinStaG zu gründende Tochtergesellschaft zu übertragen.
 (3) Das Grundkapital beträgt 363 365 000 Euro und ist geteilt in 5 000 Stück Stückaktien.
 
 ## Art. 1 § 2
@@ -94,6 +97,15 @@ Hauptversammlungsbeschlüsse, die nach dem Aktiengesetz mindestens einer Dreivie
 (3) Die ÖIAG ist berechtigt, zur Aufrechterhaltung ihres Einflusses und, soweit dies zur Einhaltung bestehender Verträge erforderlich ist, an Kapitalerhöhungen teilzunehmen.
 (4) Der Erwerb von Anteilen an Beteiligungsgesellschaften ist insoweit zulässig, als dies auf Grund bestehender Verträge, zur Sicherstellung eines Mindestanteils gemäß § 9 Abs. 2 lit. a), im Rahmen von Umstrukturierungen oder im Rahmen des Portfoliomanagements geboten ist; der Erwerb von Anteilen an Beteiligungsgesellschaften, an denen die ÖIAG vor diesem Erwerb bereits mindestens 25% und eine Aktie hält, ist lediglich vorübergehend zulässig.
 (5) Die ÖIAG ist weiters berechtigt, alle Maßnahmen zu ergreifen, die die Beteiligungsgesellschaften und deren Geschäftsbetrieb fördern. Zu diesem Zweck kann die ÖIAG geeignete Kooperationspartner am Grundkapital der Beteiligungsgesellschaft durch Abgabe von Anteilen oder über Kapitalerhöhungen beteiligen.
+
+## Art. 1 § 9a
+<!-- {"label":"Art. 1 § 9a","id":"NOR40102184","since":"2008-10-27","amended_by":"BGBl. I Nr. 136/2008"} -->
+
+**Erwerb und Verwaltung von Anteilen an Rechtsträgern gemäß § 1 FinStaG**
+§ 9a. (1) Die ÖIAG oder eine Gesellschaft gemäß § 3 Abs. 5 FinStaG hat über Auftrag des Bundesministers für Finanzen im Wege der Kapitalerhöhung ausgegebene Anteile an Rechtsträgern gemäß § 1 FinStaG oder Wandelanleihen von solchen zu erwerben, bestehende Gesellschaftsanteile zu kaufen sowie vom Bund nach § 2 Abs. 2 FinStaG übernommene Gesellschaftsanteile zu übernehmen. Die Begrenzungen des § 9 Abs. 2 und 4 finden auf derartige Beteiligungen keine Anwendung.
+(2) Die Übertragung von Gesellschaftsanteilen von Rechtsträgern gemäß § 1 FinStaG, die vom Bund nach § 2 Abs. 2 FinStaG übernommen wurden, erfolgt gegen Refundierung der Entschädigungen durch die ÖIAG oder eine Gesellschaft gemäß § 3 Abs. 5 FinStaG an den Bund.
+(3) Der Bund hat die Finanzierung von Maßnahmen nach Abs. 1 und 2 sicherzustellen. Erlöse aus Privatisierungen von Rechtsträgern gemäß § 1 FinStaG sind vorrangig zur Rückzahlung allfälliger Mittelzuführungen zu verwenden.
+(4) Die ÖIAG oder eine Gesellschaft gemäß § 3 Abs. 5 FinStaG hat die erworbenen Gesellschaftsanteile gemäß § 223 Abs. 4 Unternehmensgesetzbuch (UGB), DRGBl 1897 S 219, gesondert auszuweisen. Als Anschaffungskosten der übertragenen Anteilsrechte im Sinne des UGB gilt der Nennbetrag; in gleicher Höhe ist eine nicht gebundene Kapitalrücklage zu bilden.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR40007567","since":"2000-05-17"} -->
