@@ -428,10 +428,10 @@ Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmi
 Artikel 26a. Die Durchführung und Leitung der Wahlen zum Europäischen Parlament, der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten und von Volksabstimmungen sowie die Mitwirkung bei der Überprüfung von Volksbegehren und Volksbefragungen obliegt Wahlbehörden, die vor jeder Wahl zum Nationalrat neu gebildet werden. Diesen haben als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören, der Bundeswahlbehörde auch Richter des Dienst- oder Ruhestandes; die Zahl der Beisitzer ist in der Wahlordnung zum Nationalrat festzusetzen. Die nichtrichterlichen Beisitzer werden auf Grund von Vorschlägen der wahlwerbenden Parteien entsprechend ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke berufen. Im zuletzt gewählten Nationalrat vertretene wahlwerbende Parteien, die danach keinen Anspruch auf Berufung von Beisitzern hätten, sind jedoch berechtigt, einen Beisitzer für die Bundeswahlbehörde vorzuschlagen.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR40045755","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 27","id":"NOR40087977","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
 
-Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Nationalrat zusammentritt.
-(2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, dass der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
+Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert fünf Jahre, vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Nationalrat zusammentritt.
+(2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, dass der neugewählte Nationalrat am Tag nach dem Ablauf des fünften Jahres der Gesetzgebungsperiode zusammentreten kann.
 
 ## Art. 28
 <!-- {"label":"Art. 28","id":"NOR40045756","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1076,10 +1076,10 @@ Artikel 91. (1) Das Volk hat an der Rechtsprechung mitzuwirken.
 (3) Im Strafverfahren wegen anderer strafbarer Handlungen nehmen Schöffen an der Rechtsprechung teil, wenn die zu verhängende Strafe ein vom Gesetz zu bestimmendes Maß überschreitet.
 
 ## Art. 92
-<!-- {"label":"Art. 92","id":"NOR12002766","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 92","id":"NOR40094813","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 92. (1) Oberste Instanz in Zivil- und Strafrechtssachen ist der Oberste Gerichtshof.
-(2) Dem Obersten Gerichtshof können Mitglieder der Bundesregierung, einer Landesregierung oder eines allgemeinen Vertretungskörpers nicht angehören; für Mitglieder der allgemeinen Vertretungskörper, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Zum Präsidenten oder Vizepräsidenten des Obersten Gerichtshofes kann nicht bestellt werden, wer eine der eben erwähnten Funktionen in den letzten vier Jahren bekleidet hat.
+(2) Dem Obersten Gerichtshof können Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören; für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Zum Präsidenten oder Vizepräsidenten des Obersten Gerichtshofes kann nicht ernannt werden, wer eine der eben erwähnten Funktionen in den letzten fünf Jahren ausgeübt hat.
 
 ## Art. 93
 <!-- {"label":"Art. 93","id":"NOR12002767","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1335,13 +1335,13 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (4) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen sowie zusätzliche Leistungen für Pensionen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten durch Einholung von Auskünften bei diesen Unternehmungen und Einrichtungen zu erheben und darüber dem Nationalrat zu berichten. Die durchschnittlichen Einkommen der genannten Personenkreise sind hiebei für jede Unternehmung und jede Einrichtung gesondert auszuweisen.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR12015136","since":"1997-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 122","id":"NOR40094814","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung und der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung des Bundes fallen, als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung sowie der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung der Länder fallen, als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
 (3) Der Rechnungshof besteht aus einem Präsidenten und den erforderlichen Beamten und Hilfskräften.
 (4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
-(5) Der Präsident des Rechnungshofes darf keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
+(5) Der Präsident des Rechnungshofes darf weder einem allgemeinen Vertretungskörper noch dem Europäischen Parlament angehören und in den letzten fünf Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
 <!-- {"label":"Art. 123","id":"NOR40045829","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1538,7 +1538,7 @@ Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes 
 - 4. die Angelegenheiten, über die in oberster Instanz die Entscheidung einer Kollegialbehörde zusteht, wenn nach dem die Einrichtung dieser Behörde regelnden Bundes- oder Landesgesetz unter den Mitgliedern sich wenigstens ein Richter befindet, auch die übrigen Mitglieder in Ausübung dieses Amtes an keine Weisungen gebunden sind, die Bescheide der Behörde nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und nicht, ungeachtet des Zutreffens dieser Bedingungen, die Anrufung des Verwaltungsgerichtshofes ausdrücklich für zulässig erklärt ist.
 
 ## Art. 134
-<!-- {"label":"Art. 134","id":"NOR40094834","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 134","id":"NOR40094815","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder des Verwaltungsgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung. Die Bundesregierung erstattet ihre Vorschläge, soweit es sich nicht um die Stelle des Präsidenten oder des Vizepräsidenten handelt, auf Grund von Dreiervorschlägen der Vollversammlung des Verwaltungsgerichtshofes.
@@ -1679,13 +1679,13 @@ Artikel146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nach
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art.67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR40045857","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 147","id":"NOR40094816","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder und Ersatzmitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte des Dienststandes, die zu Mitgliedern oder Ersatzmitgliedern ernannt werden, sind unter Entfall ihrer Bezüge außer Dienst zu stellen. Dies gilt nicht für zum Ersatzmitglied ernannte Verwaltungsbeamte, die von allen weisungsgebundenen Tätigkeiten befreit worden sind, für die Dauer dieser Befreiung.
 (3) Der Präsident, der Vizepräsident sowie die übrigen Mitglieder und die Ersatzmitglieder müssen das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen und bereits durch mindestens zehn Jahre eine Berufsstellung bekleidet haben, für die der Abschluss dieser Studien vorgeschrieben ist.
-(4) Dem Verfassungsgerichtshof können nicht angehören: Mitglieder der Bundesregierung oder einer Landesregierung, ferner Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers; für Mitglieder dieser Vertretungskörper, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
-(5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht bestellt werden, wer eine der im Abs. 4 bezeichneten Funktionen in den letzten vier Jahren bekleidet hat.
+(4) Dem Verfassungsgerichtshof können Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören; für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
+(5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht ernannt werden, wer eine der im Abs. 4 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
 (6) Auf die Mitglieder und die Ersatzmitglieder des Verfassungsgerichtshofes finden Art. 87 Abs. 1 und 2 und Art. 88 Abs. 2 Anwendung; die näheren Bestimmungen werden in dem gemäß Art. 148 ergehenden Bundesgesetz geregelt. Als Altersgrenze, nach deren Erreichung ihr Amt endet, wird der 31. Dezember des Jahres bestimmt, in dem der Richter das siebzigste Lebensjahr vollendet hat.
 (7) Wenn ein Mitglied oder Ersatzmitglied drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat, so hat dies nach seiner Anhörung der Verfassungsgerichtshof festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft oder der Eigenschaft als Ersatzmitglied zur Folge.
 
