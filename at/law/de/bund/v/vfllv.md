@@ -57,3 +57,8 @@ language_status: "official"
 <!-- {"label":"§ 8","id":"NOR12058147","since":"1928-01-01"} -->
 
 § 8. Für die Widmung des Erlöses verfallener Gegenstände sowie für die Widmung verfallen erklärter Erlöse gilt die Vorschrift des § 15 des Verwaltungsstrafgesetzes.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40102278","since":"2008-10-30","amended_by":"BGBl. II Nr. 381/2008"} -->
+
+§ 9. Der Titel, § 1 Abs. 2, § 2, § 3 Abs. 3 und 4, § 4, § 7 Abs. 2 und § 8 in der Fassung der Verordnung BGBl. II Nr. 381/2008 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft; gleichzeitig tritt § 5 außer Kraft.
