@@ -230,11 +230,12 @@ getötete Rinder zu untersuchen sind
 Derzeit keine Gebiete.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40101607","since":"2008-09-16"} -->
+<!-- {"label":"Anl. 2","id":"NOR40102282","since":"2008-10-31"} -->
 
-Anhang 2
-Gebiete, in denen innerhalb des genannten Zeitraums auf Grund der epidemiologischen Situation Tbc-Tests durchzuführen sind
-Bezirke Innsbruck Land, Imst, Reutte und Landeck bis zum 31.12.2008.
+**Anhang 2**
+Gebiete, in denen innerhalb des genannten Zeitraums auf Grund der
+epidemiologischen Situation Tbc-Tests durchzuführen sind
+Bezirke Innsbruck Land, Imst, Reutte und Landeck bis zum 31.März 2009.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40101608","since":"2008-09-16"} -->
