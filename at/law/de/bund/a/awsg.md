@@ -13,10 +13,8 @@ language_status: "official"
 # Austria Wirtschaftsservice-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088301","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40102405","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
 
-**Artikel I**
-**(Austria Wirtschaftsservice-Gesetz)**
 **Errichtung durch Verschmelzung zur Neugründung**
 § 1. (1) Die Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung und die BÜRGES Förderungsbank Gesellschaft mit beschränkter Haftung (im Folgenden: die übertragenden Gesellschaften) werden mit Wirksamkeit zum 31. Dezember 2001 (Tagesablauf) unter Ausschluss der Abwicklung durch Übertragung der Vermögen dieser Gesellschaften mit allen Rechten und Pflichten im Wege der Gesamtrechtsnachfolge auf die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im Folgenden: die Gesellschaft) mit dem Sitz in Wien gegen Gewährung sämtlicher Geschäftsanteile an den Bund verschmolzen [§ 96 Abs. 1 Z 2 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbHG), RGBl. Nr. 58/1906]. Die Generalversammlungen der übertragenden Gesellschaften haben dazu den Gesellschaftsvertrag der Gesellschaft zu beschließen; mit diesen Beschlussfassungen ist die Gesellschaft mit Wirkung zum 1. Jänner 2002 errichtet. Verschmelzungsbeschlüsse der Generalversammlungen der übertragenden Gesellschaften sind nicht erforderlich.
 (2) Die Konzessionen und Bewilligungen der übertragenden Gesellschaften gehen auf die Gesellschaft über. Wird in Gesetzen, Verordnungen oder Richtlinien des Bundes auf die übertragenden Gesellschaften Bezug genommen, so tritt an ihre Stelle jeweils die Gesellschaft.
@@ -33,9 +31,10 @@ language_status: "official"
 - 3. der gebundenen Kapitalrücklage der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung für die Abdeckung von Verlusten aus oder im Zusammenhang mit Beteiligungen an Investitionsgesellschaften zum 31. Dezember 2001 (§ 5 Abs. 3 des Gesellschaftsvertrages der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung),
 - 4. der Deckungsrücklage der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung gemäß § 2 Abs. 1 Garantiegesetz zum 31. Dezember 2001, und aus
 - 5. der gebundenen Kapitalrücklage der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung für die Deckung der Risken aus den Kapitalgarantien gemäß § 14 Abs. 1 Garantiegesetz 1977 zum 31. Dezember 2001 (§ 5 Abs. 4a des Gesellschaftsvertrages der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung).
+(11) Die Gesellschaft hat zum Zwecke der Durchführung der Aufgaben gemäß § 2 Abs. 2 lit. h Rücklagen zu bilden. Diese sind getrennt von den Rücklagen nach Abs. 9 zu führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40088304","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40102406","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
 
 **Aufgaben der Gesellschaft**
 § 2. (1) Aufgabe der Gesellschaft ist die Vergabe und die Abwicklung von unternehmensbezogenen Wirtschaftsförderungen des Bundes sowie die Erbringung sonstiger, im öffentlichen Interesse liegender Finanzierungs- und Beratungsleistungen zur Unterstützung der Wirtschaft. Die Gesellschaft übt ihre Tätigkeit unter Beachtung der Vorschriften des europäischen Beihilfenkontrollrechtes mit dem Ziel der Stärkung der Wettbewerbsfähigkeit von Unternehmen mit Sitz oder Betriebsstätte in Österreich unter Berücksichtigung der besonderen Bedeutung der Technologie- und Innovationsförderung für die Wirtschaftsentwicklung und Wertschöpfung sowie der Standortsicherung und der Sicherung und Schaffung von Arbeitsplätzen aus. Die Gesellschaft hat das unternehmensbezogene Förderungswesen des Bundes effizient und serviceorientiert zu gestalten.
@@ -46,7 +45,10 @@ language_status: "official"
 - d) die Besorgung der Aufgaben und Geschäfte des ERP-Fonds (BGBl. Nr. 207/1962);
 - e) die Vergabe und Abwicklung von Förderungen und sonstigen Finanzierungen sowie die Übernahme von Geschäftsbesorgungen, die der Gesellschaft durch Gesetz oder Abwicklungsvertrag übertragen werden; der Abschluss von Abwicklungsverträgen mit Dritten oder mit dem Bund, sofern dieser dabei nicht durch einen der Eigentümervertreter gem. § 1 Abs. 8 selbst vertreten wird, bedürfen der einvernehmlichen Zustimmung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Verkehr, Innovation und Technologie;
 - f) die Erbringung von Beratungsleistungen, insbesondere gegenüber dem Bund;
-- g) die Erstellung von Vorschlägen für die Mehrjahresprogramme und die Umsetzung der gemäß § 5 genehmigten Mehrjahresprogramme.
+- g) die Erstellung von Vorschlägen für die Mehrjahresprogramme und die Umsetzung der gemäß § 5 genehmigten Mehrjahresprogramme;
+- h) die direkte Beteiligung vornehmlich an kleinen und mittleren Unternehmen;
+- i) der Abschluss von Kreditverträgen und die Gewährung von Darlehen;
+- j) die Durchführung von Kreditoperationen zur Refinanzierung der Aufgaben gemäß lit. h und i).
 (3) Die Gesellschaft hat ihre Aufgaben nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit durchzuführen.
 (4) Die Gesellschaft erbringt ihre Leistungen an Förderungsnehmer sowie an den jeweiligen Auftraggeber grundsätzlich gegen Entgelt.
 
@@ -104,12 +106,12 @@ language_status: "official"
 (5) Dem zum Zeitpunkt der Erlangung der Rechtspersönlichkeit der Gesellschaft eingerichteten Dienststellenausschuss kommt hinsichtlich der in § 8 Abs. 1 genannten Bediensteten bis zur Konstituierung des ersten gewählten Betriebsrates die Funktion des Betriebsrates im Sinne des ArbVG zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40034379","since":"2002-08-14"} -->
+<!-- {"label":"§ 9","id":"NOR40102407","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
 
 **Abgaben- und Gebührenbefreiung**
 § 9. (1) Die gemäß § 2 Abs. 2 lit. a, b, c, d und e dieses Bundesgesetzes erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren befreit. Die durch dieses Bundesgesetz unmittelbar veranlassten Eingaben sind von den Stempelgebühren befreit.
-(2) Unentgeltliche Zuwendungen an die Gesellschaft sind von der Erbschafts- und Schenkungssteuer und Leistungen des Bundes zur Dotierung der Rücklagen gemäß § 1 Abs. 9 zum Zwecke der Risikovorsorge sind von der Gesellschaftssteuer befreit.
-(3) Zuführungen zu den gemäß § 1 Abs. 9 gebildeten Rücklagen sind steuerlich abzugsfähig. Die Auflösung der Rücklagen ist insoweit aliquot steuerwirksam, als die Zuführung abzugsfähig gewesen ist.
+(2) Leistungen des Bundes zur Dotierung der Rücklagen gemäß § 1 Abs. 9 zum Zwecke der Risikovorsorge und gemäß § 1 Abs. 11 zum Zwecke der direkten Beteiligung an kleinen und mittleren Unternehmen sind von der Gesellschaftsteuer befreit.
+(3) Zuführungen zu den gemäß § 1 Abs. 9 und 11 gebildeten Rücklagen sind steuerlich abzugsfähig. Die Auflösung der Rücklagen ist insoweit aliquot steuerwirksam, als die Zuführung abzugsfähig gewesen ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40034380","since":"2002-08-14"} -->
