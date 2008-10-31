@@ -13,11 +13,11 @@ language_status: "official"
 # Garantiegesetz 1977
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088316","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40102409","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
 
-Abschnitt I
-§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können. Finanzierungen von Unternehmen im Sinne dieses Bundesgesetzes können in Form von Eigenkapital oder von Fremdkapital erfolgen.
-(2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+**Abschnitt I**
+§1. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können. Finanzierungen von Unternehmen im Sinne dieses Bundesgesetzes können in Form von Eigenkapital oder von Fremdkapital erfolgen.
+(2) Der Bundesminister für Finanzen darf vorbehaltlich des §4 Verpflichtungen gemäß Abs.1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1,5 MilliardenEuro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die von der Gesellschaft zu übernehmenden Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäfte (im folgenden Garantien genannt) der Aufbringung von Eigenkapital oder zur langfristigen Finanzierung von
   - a) Investitionen einschließlich nicht aktivierungsfähiger Projektaufwendungen und des damit verbundenen Betriebsmittelbedarfes oder
   - b) Forschungs- und Entwicklungsprojekten oder Umweltschutz- oder Energieeinsparungsinvestitionen oder
@@ -44,9 +44,9 @@ dienen,
 § 3. Die Gesellschaft hat für ihre Garantieübernahme ein Entgelt festzusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40053111","since":"2004-07-01","amended_by":"BGBl. I Nr. 68/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40102410","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
 
-§ 4. Der Bundesminister für Finanzen darf Verpflichtungen gemäß § 1 Abs. 1, § 11 Abs. 1 und § 14 Abs. 1 insgesamt nur bis zu einem jeweils ausstehenden Gesamtbetrag von 2 175 000 000 Euro an Kapital zuzüglich Zinsen und Kosten übernehmen.
+§4. Der Bundesminister für Finanzen darf Verpflichtungen gemäß §1 Abs.1, §11 Abs.1 und §14 Abs.1 insgesamt nur bis zu einem jeweils ausstehenden Gesamtbetrag von 3 725000000Euro an Kapital zuzüglich Zinsen und Kosten übernehmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40034492","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
@@ -91,14 +91,14 @@ dienen,
 § 10. Unter der Bezeichnung „Ost-West-Fonds“ wird für die Gesellschaft nach Maßgabe dieses Abschnittes ein weiterer Garantierahmen geschaffen. Die Gesellschaft hat die entsprechenden Garantien im Jahresabschluß gesondert auszuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40088321","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40102411","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
 
-§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Garantien genannt) auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
-(2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+§11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Garantien genannt) auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
+(2) Der Bundesminister für Finanzen darf vorbehaltlich des §4 Verpflichtungen gemäß Abs.1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1,5 MilliardenEuro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die Gesellschaft gegenüber Unternehmen mit Sitz oder Betriebsstätte im Inland Garantien zur Deckung von wirtschaftlichen Risken im Zusammenhang mit Beteiligungen oder sonstigen Investitionen im Ausland übernimmt oder
 - 2. die Gesellschaft Garantien zur Förderung der langfristigen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen mit Sitz oder Betriebsstätte im Inland übernimmt.
-(3) Garantien gemäß Abs. 2 dürfen nur dann übernommen werden, wenn auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwartet werden kann, daß die Beteiligung oder sonstige Investition im Ausland einen positiven Beitrag zur wirtschaftlichen Entwicklung des Unternehmens leistet und bei Garantieübernahme gemäß Abs. 2 Z 2 die Verbindlichkeiten aus den garantierten Finanzierungen vereinbarungsgemäß zurückgezahlt werden können.
-(4) Für die Übernahme der Garantien gemäß Abs. 2 hat der Bundesminister für Finanzen unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die insbesondere nachstehende Regelungen enthalten müssen:
+(3) Garantien gemäß Abs.2 dürfen nur dann übernommen werden, wenn auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwartet werden kann, daß die Beteiligung oder sonstige Investition im Ausland einen positiven Beitrag zur wirtschaftlichen Entwicklung des Unternehmens leistet und bei Garantieübernahme gemäß Abs.2 Z2 die Verbindlichkeiten aus den garantierten Finanzierungen vereinbarungsgemäß zurückgezahlt werden können.
+(4) Für die Übernahme der Garantien gemäß Abs.2 hat der Bundesminister für Finanzen unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die insbesondere nachstehende Regelungen enthalten müssen:
 - 1. Festlegung der Staaten, die als Standort der Beteiligungen oder sonstigen Investitionen in Betracht kommen;
 - 2. Festlegung des Kreises der begünstigten Unternehmen mit Sitz im Inland;
 - 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien;
