@@ -271,11 +271,10 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 § 14a. Die dieses Bundesgesetz vollziehenden Stellen gelten für Zwecke der Bemessung einer Witwen- oder Witwerpension oder eines Witwen- oder Witwerversorgungsbezuges als Versicherungsträger im Sinne der §§ 321 und 460e ASVG.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40089200","since":"2005-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 14b","id":"NOR40104575","since":"2008-11-01","amended_by":"BGBl. I Nr. 15/2009"} -->
 
 **Erhöhung des Witwen- und Witwerversorgungsbezuges**
-§ 14b. (1) Erreicht die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin nicht den Betrag von 1.503,50 €, so ist, solange diese Voraussetzung zutrifft, der Versorgungsbezug soweit zu erhöhen, dass die Summe den genannten Betrag erreicht. Der Prozentsatz des so ermittelten Versorgungsbezuges darf jedoch 60 nicht überschreiten. An die Stelle des Betrages von 1.503,50 €
-tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2005, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit dem jeweiligen Anpassungsfaktor (§ 108f ASVG) vervielfachte Betrag.
+§ 14b. (1) Erreicht die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin nicht den Betrag von 1 671,20 €, so ist, solange diese Voraussetzung zutrifft, der Versorgungsbezug soweit zu erhöhen, dass die Summe den genannten Betrag erreicht. Der Prozentsatz des so ermittelten Versorgungsbezuges darf jedoch 60 nicht überschreiten. An die Stelle des Betrages von 1 671,20 € tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit dem jeweiligen Anpassungsfaktor (§ 108f ASVG) vervielfachte Betrag.
 (2) Die Erhöhung des Versorgungsbezuges nach Abs. 1 ist erstmalig im Zuge der Bemessung des Versorgungsbezuges vorzunehmen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind.
 (3) Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, gebührt diese auf besonderen Antrag. Wird dieser Antrag innerhalb eines Jahres ab Erfüllung der Voraussetzungen gestellt, gebührt die Erhöhung ab dem Beginn des Monats, in dem die Voraussetzungen erfüllt sind, andernfalls ab dem Beginn des Monats, in dem der Antrag gestellt wurde.
 
@@ -978,29 +977,30 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40102102","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 60","id":"NOR40104576","since":"2008-11-01","amended_by":"BGBl. I Nr. 15/2009"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
 (2) Erwerbseinkommen gemäß § 55 Abs. 2 Z 4 lit. c sind dem Gesamteinkommen nur dann hinzuzurechnen, wenn die jeweilige Funktion, auf Grund der ein Erwerbseinkommen bezogen wird, nach dem 31. Dezember 2000 erstmals oder neuerlich angetreten wird.
 (3) Abweichend von § 56 Abs. 2 Z 4 lit. a darf der Ruhensbetrag
-1. im Jahr 2001 ................. 10%,
-2. im Jahr 2002 ................. 20%,
-3. im Jahr 2003 ................. 30% und
-4. im Jahr 2004 ................. 40%
+- 1. im Jahr 2001 10%,
+- 2. im Jahr 2002 20%,
+- 3. im Jahr 2003 30% und
+- 4. im Jahr 2004 40%
 der Vollpension nicht überschreiten.
 (4) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist in nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden. § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist bereits in allen zum Zeitpunkt seines In-Kraft-Tretens anhängigen Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden.
 (5) § 37 Abs. 2 und § 64 Abs. 3 sind auf vor dem 1. Jänner 2005 angefallene Ruhegenüsse anzuwenden.
 (6) Folgende Bestimmungen sind auch auf Personen anzuwenden, die zum Zeitpunkt des In-Kraft-Tretens der jeweiligen Änderung Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten:
 - 1. § 16 Abs. 3 und 4 in der Fassung des Art. 9 Z 4 des Bundesgesetzes BGBl. I Nr. 130/2003,
 - 2. die §§ 14b und 14c in der Fassung des Art. 2 Z 2 des Bundesgesetzes BGBl. I Nr. 134/2004 und
-- 3. § 37 Abs. 2 und 3 in der Fassung des Art. 17 Z 3 und 4 des Bundesgesetzes BGBl. I Nr. 142/2004.
+- 3. § 37 Abs. 2 und 3 in der jeweils geltenden Fassung,
+- 4. § 14b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2009.
 (7) Die Aufhebung des § 38 Abs. 1 Z 3 durch Art. 9 Z 5 des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für Todesfälle ab 1. Jänner 2004.
 (8) Die Aufhebung des § 37a gilt auch für Personen, die am 31. Dezember 2004 Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten.
 (9) § 38 und die Aufhebung der §§ 39 bis 41 gelten für Todesfälle ab 1. Juli 2005.
 (10) § 14 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2006 ist auf Todesfälle anzuwenden, die nach dem 31. Dezember 2005 eingetreten sind. Auf Antrag der Witwe (des Witwers) ist diese Bestimmung auch auf Todesfälle anzuwenden, die nach dem 1. Juni 2004 und vor dem 1. Jänner 2006 eingetreten sind; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Derartige Anträge können bis 31. Dezember 2008 gestellt werden.
 (11) Die §§ 5 Abs. 3 und 16 Abs. 11 gelten auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
-(11a) § 638 ASVG ist sinngemäß anzuwenden.
+(11a) § 639 ASVG ist sinngemäß anzuwenden.
 (12) § 638 Abs. 1 bis 3 und 5 ASVG ist sinngemäß anzuwenden.
 
 ## § 61
