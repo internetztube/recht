@@ -2236,7 +2236,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40080775","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 145","id":"NOR40105014","since":"2008-11-01","amended_by":"BGBl. I Nr. 14/2009"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2272,7 +2272,7 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
 - 4. außerordentliche Versorgungsbezüge, Administrativpensionen und laufende Überbrückungszahlungen auf Grund von Sozialplänen, die einer Administrativpension entsprechen,
 - 5. Pensionen auf Grund ausländischer Versicherungs- oder Versorgungssysteme (mit Ausnahme eines Kinderzuschusses), soweit es sich nicht um Hinterbliebenenleistungen aus dem gleichen Versicherungsfall handelt.
 (5a) Ist die Summe der Beitragsgrundlagen einer Selbst- oder Weiterversicherung in der Pensionsversicherung, die zum Zeitpunkt des Todes bereits seit mindestens einem Jahr bestanden hat, höher als das gleichzeitig bezogene Einkommen des (der) verstorbenen Versicherten nach Abs. 5 innerhalb der letzten zwei (vier) Kalenderjahre vor dem Zeitpunkt seines (ihres) Todes, so tritt für die Ermittlung der Berechnungsgrundlage nach Abs. 4 der im genannten Zeitraum als Summe der Beitragsgrundlagen ausgewiesene Betrag an die Stelle des gleichzeitig bezogenen Einkommens nach Abs. 5.
-(6) Erreicht die Summe aus dem eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 1 503,50 € (Anm. 1) monatlich, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, dass die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 1 503,50 € (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 1 503,50 € (Anm. 1). An die Stelle des Betrages von 1 503,50 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
+(6) Erreicht die Summe aus dem eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 1 671,20 € (Anm. 1) monatlich, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, dass die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 1 671,20 € (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 1 671,20 € (Anm. 1). An die Stelle des Betrages von 1 671,20 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
 (6a) Überschreitet in einem Kalendermonat die Summe aus
 - 1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und
 - 2. der Witwen-(Witwer-)Pension mit Ausnahme des besonderen Steigerungsbetrages (§ 141)
@@ -2288,10 +2288,11 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 1 564,20 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 1 589,23 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 1 616,25 €)
+(________________
+Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 1 616,25 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 1 667,97 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 1 696,27 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
