@@ -219,9 +219,6 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 104 Lenkberechtigung ist auf Grund ärztlicher
 Kontrolluntersuchungen gemäß § 2 Abs. 3 letzter Satz der
 Führerscheingesetz-Gesundheitsverordnung (FSG-GV) zu verlängern
-105 Lenkberechtigung der Klasse C berechtigt zum Lenken von
-unbesetzten Fahrzeugen der Klasse D innerhalb Österreichs
-(ab TT.MM.JJJJ)
 110 Verlängerung der Probezeit
 110.01 Erste Verlängerung der Probezeit bis (TT.MM.JJJJ)
 110.02 Zweite Verlängerung der Probezeit bis (TT.MM.JJJJ)
