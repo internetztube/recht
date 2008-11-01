@@ -283,6 +283,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 
 § 15c. Die Kundmachung des Bundesministers für soziale Verwaltung vom 13. September 1973 betreffend die Auslobung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 497/1973, wird aufgehoben. Durch die Aufhebung dieser Kundmachung lebt die Auslobung vom 1. September 1972, die im Bundesgesetzblatt unter BGBl. Nr. 350/1972 kundgemacht wurde, nicht wieder auf. Die bisher zuerkannten Ansprüche auf Grund der Auslobung gelten ab dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 als öffentlichrechtliche Ansprüche. Wird erst nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 über Ansprüche entschieden, die Zeiträume vor diesem Zeitpunkt betreffen, ist noch für das Verfahren und die Entscheidung die Rechtslage vor dem In-Kraft-Treten weiter anzuwenden. Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes auf Grund der Auslobung anhängige zivilgerichtliche Verfahren gegen den Bund sind von den Zivilgerichten zu Ende zu führen.
 
+## Art. 2 § 15d
+<!-- {"label":"Art. 2 § 15d","id":"NOR40102120","since":"2008-11-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+
+§ 15d. Abweichend von der Bestimmung des § 3 Abs. 1 ist die Anpassung der Beträge für das Jahr 2009 bereits mit Wirksamkeit ab 1. November 2008 vorzunehmen.
+
 ## Art. 2 § 15e
 <!-- {"label":"Art. 2 § 15e","id":"NOR40102121","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
 
