@@ -33,14 +33,15 @@ language_status: "official"
 § 2. Die Urkunde über die Erteilung einer Amateurfunkbewilligung ist nach dem Muster der Anlage 1 auszufertigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40049928","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40102467","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Anerkennung von CEPT-Lizenzen
+**Anerkennung von CEPT-Lizenzen und CEPT Novizen-Lizenzen**
 § 3. (1) Die CEPT-Lizenz ist eine Amateurfunkbewilligung, die einen Hinweis darauf enthält, dass sie eine CEPT-Lizenz darstellt, und von der Behörde eines Staates, der die CEPT-Empfehlung T/R61-01 anwendet, erteilt wurde, oder eine Urkunde, die einen Hinweis darauf enthält, dass sie eine CEPT-Lizenz darstellt, und von der Behörde eines Staates, der die CEPT-Empfehlung T/R61-01 anwendet, ausgestellt wurde.
-(2) Die CEPT-Lizenz kann die Zuordnung zur CEPT-Klasse 1 oder 2 enthalten.
-(3) Eine CEPT-Lizenz entspricht einer Amateurfunkbewilligung der Bewilligungsklasse 1.
-(4) Personen, die Inhaber einer ausländischen CEPT-Lizenz sind und das 14. Lebensjahr vollendet haben, dürfen drei Monate ab dem Tag der Einreise nach Österreich eine Amateurfunkstelle errichten und betreiben.
-(5) Die CEPT-Lizenz berechtigt nicht zum Betrieb einer Amateurfunkstelle an Bord eines Luftfahrzeuges.
+(1a) Die CEPT Novizen-Lizenz ist eine Amateurfunkbewilligung, die einen Hinweis darauf enthält, dass sie eine CEPT Novizen-Lizenz darstellt und von der Behörde eines Staates, der die CEPT-Empfehlung ERC/REC(05)06 anwendet, erteilt wurde, oder eine Urkunde, die einen Hinweis darauf enthält, dass sie eine CEPT Novizen-Lizenz darstellt und von der Behörde eines Staates, der die CEPT-Empfehlung ERC/REC (05)06 anwendet, ausgestellt wurde.
+(2) Eine CEPT-Lizenz kann die Zuordnung zur CEPT-Klasse 1 oder 2 enthalten.
+(3) Eine CEPT-Lizenz entspricht einer Amateurfunkbewilligung der Bewilligungsklasse 1. Eine CEPT Novizen-Lizenz entspricht einer Amateurfunkbewilligung der Bewilligungsklasse 4.
+(4) Personen, die Inhaber einer ausländischen CEPT-Lizenz oder einer ausländischen CEPT Novizen-Lizenz sind und das 14. Lebensjahr vollendet haben, dürfen drei Monate ab dem Tag der Einreise nach Österreich eine Amateurfunkstelle errichten und betreiben.
+(5) Die CEPT-Lizenz und die CEPT Novizen-Lizenz berechtigen nicht zum Betrieb einer Amateurfunkstelle an Bord eines Luftfahrzeuges.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12159628","since":"1999-04-23"} -->
@@ -49,20 +50,20 @@ Anerkennung von CEPT-Lizenzen
 § 4. Die Befristung einer Amateurfunkbewilligung, die auf Grund einer im Ausland erteilten Amateurfunkbewilligung erteilt wird, ist unter Bedachtnahme auf den mit der betreffenden ausländischen Verwaltung vereinbarten Zeitraum sowie auf die Angaben im Antrag vorzunehmen, darf jedoch jeweils ein Jahr nicht überschreiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40045182","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40102468","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Zuteilung von Rufzeichen
-§ 5. (1) Das vom Fernmeldebüro zugeteilte Rufzeichen besteht aus den Buchstaben „OE”, einer Ziffer und einem oder drei weiteren Buchstaben. Durch die Buchstaben „OE” wird die Amateurfunkstelle als österreichische Funkstelle gekennzeichnet. Die Ziffer gibt jenes Bundesland an, in dem sich der in der Amateurfunkbewilligung genannte feste Standort der Amateurfunkstelle befindet.
+**Zuteilung von Rufzeichen**
+§ 5. (1) Das vom Fernmeldebüro zugeteilte Rufzeichen besteht aus den Buchstaben „OE“, einer Ziffer und einem oder drei weiteren Buchstaben. Durch die Buchstaben „OE“ wird die Amateurfunkstelle als österreichische Funkstelle gekennzeichnet. Die Ziffer gibt jenes Bundesland an, in dem sich der in der Amateurfunkbewilligung genannte feste Standort der Amateurfunkstelle befindet.
 (2) Die Ziffern sind den Bundesländern wie folgt zugeordnet:
-1 - Wien 6 - Steiermark
-2 - Salzburg 7 - Tirol
-3 - Niederösterreich 8 - Kärnten
-4 - Burgenland 9 - Vorarlberg
-5 - Oberösterreich
-(3) Österreichischen Amateurfunkstellen, die in Gebieten betrieben werden, die sich nicht im Hoheitsgebiet eines Staates befinden, ist die Ziffer "0" zuzuteilen.
-(4) Bei Rufzeichen von Klubfunkstellen ist nach der Ziffer der Buchstabe „X” einzufügen.
-(5) Bei Rufzeichen von Relaisfunkstellen ist nach der das Bundesland kennzeichnenden Ziffer der Buchstabe „X” einzufügen. Bei Rufzeichen von Digipeatern in Packet-Radio-Netzen ist nach dem Buchstaben „X” und dem frei wählbaren Buchstaben der Buchstabe „R” anzufügen.
-(6) In einer Amateurfunkbewilligung gemäß § 4 Abs. 4 Amateurfunkgesetz ist ein Rufzeichen der Serie OE 1 ZAA - OE 9 ZZZ zuzuteilen, sofern die Befristung den mit der betreffenden ausländischen Verwaltung vereinbarten Zeitraum überschreitet. Anderenfalls ist ein Rufzeichen zuzuteilen, das gebildet wird aus dem in der zugrundeliegenden ausländischen Amateurfunkbewilligung zugeteilten Rufzeichen und dem Suffix „/OE”.
+| 1 – Wien | 6 – Steiermark |
+| 2 – Salzburg | 7 – Tirol |
+| 3 – Niederösterreich | 8 – Kärnten |
+| 4 – Burgenland | 9 – Vorarlberg |
+| 5 – Oberösterreich |
+(3) Österreichischen Amateurfunkstellen, die in Gebieten betrieben werden, die sich nicht im Hoheitsgebiet eines Staates befinden, ist die Ziffer „0“ zuzuteilen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 390/2008)
+(5) Bei Rufzeichen von Relaisfunkstellen, von Bakenfunkstellen sowie von anderen Klubfunkstellen ist nach der das Bundesland kennzeichnenden Ziffer der Buchstabe „X“ einzufügen. Bei Rufzeichen von Digipeatern in Packet-Radio-Netzen ist nach dem Buchstaben „X“ und dem frei wählbaren Buchstaben der Buchstabe „R“ anzufügen.
+(6) In einer Amateurfunkbewilligung gemäß § 4 Abs. 4 Amateurfunkgesetz ist ein Rufzeichen der Serie OE 1 ZAA – OE 9 ZZZ zuzuteilen, sofern die Befristung den mit der betreffenden ausländischen Verwaltung vereinbarten Zeitraum überschreitet. Anderenfalls ist ein Rufzeichen zuzuteilen, das gebildet wird aus dem in der zugrundeliegenden ausländischen Amateurfunkbewilligung zugeteilten Rufzeichen und dem Suffix „/OE“.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12159630","since":"1999-04-23"} -->
@@ -74,19 +75,19 @@ Zuteilung von Rufzeichen
 (2) Der Anlage 2 können die für einzelne Frequenzbereiche zusätzlich erforderlichen Verhaltensvorschriften angefügt werden. Diese sind bei der Durchführung von Aussendungen zu befolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12159631","since":"1999-04-23"} -->
+<!-- {"label":"§ 7","id":"NOR40102469","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Sendearten
-§ 7. (1) Für den Amateurfunkdienst sind die in Anlage 3 ersichtlichen Sendearten festgesetzt.
-(2) Der Anlage 3 können die für einzelne Sendearten erforderlichen Verhaltensvorschriften angefügt werden. Diese sind bei der Durchführung von Aussendungen zu befolgen.
+**Sendearten**
+§ 7. (1) Für den Amateurfunkdienst sind sämtliche technisch möglichen Sendearten festgesetzt.
+(2) In Anlage 3 können die für einzelne Sendearten erforderlichen Verhaltensvorschriften festgelegt werden. Diese sind bei der Durchführung von Aussendungen zu befolgen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40049929","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40102470","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Bewilligungsklassen
-§ 8. (1) Der Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 1 darf alle in Anlage 2 bezeichneten Frequenzbereiche und alle in Anlage 3 bezeichneten Sendearten unter Beachtung allfälliger dort enthaltener Einschränkungen benutzen. Voraussetzung für die Erteilung einer Amateurfunkbewilligung dieser Bewilligungsklasse ist die erfolgreiche Ablegung der Amateurfunkprüfung der Prüfungskategorie 1.
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 89/2004)
-(3) Der Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 3 darf nur den in Anlage 2 besonders bezeichneten Frequenzbereich (430-440 MHz) und die in der Anlage 3 bezeichneten Sendearten unter Beachtung allfälliger dort enthaltener Einschränkungen benutzen. Voraussetzung für die Erteilung einer Amateurfunkbewilligung dieser Bewilligungsklasse ist die erfolgreiche Ablegung der Amateurfunkprüfung der Prüfungskategorie 3. Auf Grund einer Amateurfunkbewilligung dieser Bewilligungsklasse dürfen keine Selbstbauanlagen, sondern nur kommerziell gefertigte und nicht veränderte Sendeanlagen verwendet werden. Der Betrieb ist nur mit Leistungsstufe A zulässig.
+**Bewilligungsklassen**
+(Anm.: § 8) (1) Der Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 1 darf alle in Anlage 2 bezeichneten Frequenzbereiche unter Beachtung allfälliger dort enthaltener Einschränkungen und unter Beachtung der Verhaltensvorschriften der Anlage 3 benutzen. Voraussetzung für die Erteilung einer Amateurfunkbewilligung dieser Bewilligungsklasse ist die erfolgreiche Ablegung der Amateurfunkprüfung der Prüfungskategorie 1.
+(3) Der Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 3 darf nur die in Anlage 2 besonders bezeichneten Frequenzbereiche (144-146 MHz, 430-440 MHz) unter Beachtung allfälliger dort enthaltener Einschränkungen und unter Beachtung der Verhaltensvorschriften der Anlage 3 benutzen. Voraussetzung für die Erteilung einer Amateurfunkbewilligung dieser Bewilligungsklasse ist die erfolgreiche Ablegung der Amateurfunkprüfung der Prüfungskategorie 3. Auf Grund einer Amateurfunkbewilligung dieser Bewilligungsklasse dürfen keine Selbstbauanlagen sondern nur kommerziell gefertigte und nicht veränderte Sendeanlagen verwendet werden. Der Betrieb ist nur mit Leistungsstufe A zulässig.
+(4) Der Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 4 darf nur die in Anlage 2 besonders bezeichneten Frequenzbereiche unter Beachtung allfälliger dort enthaltener Einschränkungen und unter Beachtung der Verhaltensvorschriften der Anlage 3 benutzen. Voraussetzung für die Erteilung einer Amateurfunkbewilligung dieser Bewilligungsklasse ist die erfolgreiche Ablegung der Amateurfunkprüfung der Prüfungskategorie 4. Auf Grund einer Amateurfunkbewilligung dieser Bewilligungsklasse dürfen keine Selbstbauanlagen, sondern nur kommerziell gefertigte und nicht veränderte Sendeanlagen verwendet werden. Der Betrieb ist nur mit Leistungsstufe A zulässig.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12159633","since":"1999-04-23"} -->
@@ -102,38 +103,21 @@ Bewilligungsklassen
 (4) Eine Amateurfunkbewilligung für die Leistungsstufe D ist auf Antrag nur Amateurfunkvereinen und im öffentlichen Interesse tätigen Organisationen zu erteilen und kann von den Ergebnissen der Durchführung eines Probebetriebes abhängig gemacht werden. In diesem Fall ist eine mit sechs Monaten befristete Bewilligung zur Durchführung des Probebetriebes zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40045183","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40102471","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Belegte Bandbreiten
+**Belegte Bandbreiten**
 § 10. (1) Die belegte Bandbreite ist entsprechend dem Stand der Technik auf das für die verwendete Sendeart notwendige Ausmaß zu beschränken.
 (2) Im Amateurfunkdienst darf die belegte Bandbreite folgende Werte nicht überschreiten:
-Belegte
-Frequenzbereich Bandbreite Belegte Bandbreite für
-für alle Fernsehen
-Betriebsarten
-außer
-Fernsehen
-Bis 1,5 MHz Gemäß Absatz 3 Nicht anwendbar (Fernsehen
-nicht zulässig)
-1,5 bis 30 MHz 7 kHz 7 kHz (nur in
-Frequenzbereichen über 2 MHz
-zulässig)
-30 bis 300 MHz 40 kHz 40 kHz
-300 bis 3 000 MHz 1 000 kHz 9 000 kHz für
-amplitudenmodulierte
-Aussendungen;
-20 000 kHz für frequenz- oder
-phasenmodulierte Aussendungen
-(nur in Frequenzbereichen über
-440 MHz zulässig)
-über 3 000 MHz 10 000 kHz 10 000 kHz für
-amplitudenmodulierte
-Aussendungen;
-20 000 kHz für frequenz- oder
-phasenmodulierte Aussendungen
+| Frequenzbereich | Belegte Bandbreite für alle Betriebsarten außer Fernsehen | Belegte Bandbreite für Fernsehen und digitale Übertragungstechniken unterschiedlicher Inhalte |
+| Bis | 1,5 MHz | Gemäß Absatz 3 | Nicht anwendbar (Fernsehen nicht zulässig) |
+| 1,5 bis 30 MHz | 7 kHz | 7 kHz (nur in Frequenzbereichen über 2 MHz zulässig) |
+| 30 bis 300 MHz | 40 kHz | 40 kHz |
+| 300 bis 3 000 MHz | 1 000 kHz | 9 000 kHz für amplitudenmodulierte Aussendungen; 20 000 kHz für frequenz- oder phasenmodulierte Aussendungen (nur in Frequenzbereichen über 440 MHz zulässig) |
+| über 3 000 MHz | 10 000 kHz | 10 000 kHz für amplitudenmodulierte Aussendungen; |
+| 20 000 kHz für frequenz- oder |
+| phasenmodulierte Aussendungen |
 (3) Die belegte Bandbreite der Aussendung muss innerhalb des für die jeweilige Sendeart zulässigen Frequenzbereiches liegen, wobei auch die Frequenztoleranz des Senders und allfällige sich aus Anlage 2 ergebende Einschränkungen zu berücksichtigen sind.
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 455/2003)
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 455/2003)
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. II Nr. 455/2003)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12159635","since":"1999-04-23"} -->
@@ -187,22 +171,19 @@ phasenmodulierte Aussendungen
 § 16. An Bord eines Luftfahrzeuges entscheidet der verantwortliche Pilot, an Bord eines Seefahrzeuges entscheidet der Kapitän, ob Amateurfunkverkehr durchgeführt werden darf.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12159641","since":"1999-04-23"} -->
+<!-- {"label":"§ 17","id":"NOR40102472","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Unerwünschte Aussendungen
+**Unerwünschte Aussendungen**
 § 17. (1) Unerwünschte Aussendungen sind auf das geringstmögliche Maß zu beschränken.
 (2) Für unerwünschte Aussendungen gelten nachstehende Grenzwerte:
-Maximal gemessen im
-Absenkung gegen zulässige Abstand von
-Frequenzbereich Grundwelle Leistung der
-der Bandmitten-
-unerwünschten frequenz
-Aussendung
-bis 30 MHz 50 dB -13 dBm 10 kHz
-30 bis 235 MHz 70 dB -13 dBm 62,5 kHz
-235 bis 1 000 MHz 70 dB -13 dBm 62,5 kHz
-über 1 000 MHz 70 dB -13 dBm 250 kHz
-Es gilt der jeweils weniger strenge Wert.
+| Frequenzbereich | Erforderliche Dämpfung unerwünschter Aussendungen gegenüber der Maximalen PEP des Senders 1) | Alternative maximale Leistung unerwünschter Aussendungen eines Senders 1) |
+| 1 | 2 | 3 |
+| 0,15 MHz – 1,7 MHz | 60 dB | 0,25 μW (-36 dBm) |
+| 1,7 MHz – 35 MHz | 40 dB |
+| 35 MHz – 50 MHz | 40dB + 129,1. 1g /Dokumente/Bundesnormen/NOR40102472/image001.png dB mit ƒ … Frequenz in MHz |
+| 50 MHz – 1000 MHz | 60 dB |
+| 1000 MHz – 40 GHz | 50 dB | 1μW (-30 dBm) |
+1) Es gilt der jeweils weniger strenge Wert.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12159642","since":"1999-04-23"} -->
@@ -247,21 +228,22 @@ Es gilt der jeweils weniger strenge Wert.
 (2) Innerhalb des Bundesgebietes darf Katastrophenfunkverkehr darüber hinaus auch auf Frequenzen aus dem dem Amateurfunkdienst zugewiesenen Frequenzbereich 430-439,1 MHz durchgeführt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12159646","since":"1999-04-23"} -->
+<!-- {"label":"§ 22","id":"NOR40102473","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Rufzeichen
+**Rufzeichen**
 § 22. (1) Bei längeren Aussendungen ist das Rufzeichen mindestens alle zehn Minuten auszusenden.
-(2) Bei beweglichem Betrieb ist die Ziffer, die den in der Amateurfunkbewilligung angegebenen festen ersten Standort kennzeichnet, zu verwenden und dem Rufzeichen ein Schrägstrich und die Ziffer jenes Bundeslandes anzuschließen, in dem der bewegliche Betrieb stattfindet.
-(3) Bei beweglichem Betrieb an Bord eines Seeschiffes außerhalb der Hoheitsgewässer sind nach dem Schrägstrich die Buchstaben „MM'' (maritime mobile), bei Betrieb an Bord eines Luftfahrzeuges die Buchstaben „AM'' (air mobile) anzufügen.
+(2) Bei beweglichem Betrieb ist die Ziffer, die den in der Amateurfunkbewilligung angegebenen festen ersten Standort kennzeichnet, zu verwenden und dem Rufzeichen ein Schrägstrich und die Ziffer jenes Bundeslandes anzuschließen, in dem der bewegliche Betrieb stattfindet. Anstelle der das Bundesland bezeichnenden Ziffer kann dem Rufzeichen auch das Suffix „/M“ (mobile) beziehungsweise „/P“ (portable) angefügt werden.
+(2a) Abs. 2 gilt nicht bei Verwendung der Betriebsart APRS und Übermittlung der genauen, mittels Satellitennavigationssystemen (GPS im Koordinatensystem WGS84) ermittelten, Position.
+(3) Bei beweglichem Betrieb an Bord eines Seeschiffes außerhalb der Hoheitsgewässer sind nach dem Schrägstrich die Buchstaben „MM“ (maritime mobile), bei Betrieb an Bord eines Luftfahrzeuges die Buchstaben „AM“ (air mobile) anzufügen.
 (4) Das Rufzeichen muss zweifelsfrei erkennbar sein und in Texten oder Bildern durch mindestens ein Leerfeld getrennt angezeigt werden.
 (5) Werden digitale Sendearten verwendet, ist das Rufzeichen im Adressfeld entsprechend dem jeweiligen Übertragungsprotokoll auszusenden. Ist dieses Betriebsrufzeichen nicht mit dem zugeteilten Rufzeichen ident, so ist das zugeteilte Rufzeichen im Textteil der Aussendung auszusenden, und zwar am Beginn und vor dem Ende sowie bei länger dauernden Verbindungen alle zehn Minuten.
-(6) Der Inhaber einer ausländischen CEPT-Lizenz hat beim Amateurfunkbetrieb im Bundesgebiet seinem Heimatrufzeichen das Präfix „OE/'' voranzustellen und allenfalls das Suffix „/M'' (mobile) bzw. „/P'' (portable) nachzustellen.
+(6) Der Inhaber einer ausländischen CEPT-Lizenz hat beim Amateurfunkbetrieb im Bundesgebiet seinem Heimatrufzeichen das Präfix „OE/“ voranzustellen und allenfalls das Suffix „/M“ (mobile) bzw. „/P“ (portable) nachzustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40049931","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40102474","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Mitbenützung von Klubfunkstellen
-§ 23. Eine Klubfunkstelle, für die eine Amateurfunkbewilligung der Bewilligungsklasse 1 vorliegt, darf auch von Personen mitbenutzt werden, die eine Amateurfunkprüfung der Prüfungskategorie 3 erfolgreich abgelegt haben, wenn dies zum Zweck der Ausbildung geschieht und der Funkbetrieb von einer Person überwacht wird, die Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 1 ist.
+**Mitbenützung von Klubfunkstellen**
+§ 23. Eine Klubfunkstelle, für die eine Amateurfunkbewilligung der Bewilligungsklasse 1 vorliegt, darf auch von Personen mitbenutzt werden, die eine Amateurfunkprüfung der Prüfungskategorie 3 oder 4 erfolgreich abgelegt haben, wenn dies zum Zweck der Ausbildung geschieht und der Funkbetrieb von einer Person überwacht wird, die Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 1 ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12159648","since":"1999-04-23"} -->
@@ -297,19 +279,19 @@ In diesen Fällen gilt auch eine chronologisch geführte Tondokumentation als Fu
 (4) Die Errichtung und der Betrieb einer Mailbox bedürfen keiner gesonderten Bewilligung. Ihre erste Inbetriebnahme sowie die dauernde Außerbetriebnahme ist jedoch der örtlich zuständigen Funküberwachung schriftlich anzuzeigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40074885","since":"2006-02-03","amended_by":"BGBl. II Nr. 42/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40102475","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Abschnitt 4
-Amateurfunkprüfung
-Prüfungskategorien
-§ 26. (1) Die Prüfungskategorie 1 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen in allen für den Amateurfunkdienst festgesetzten Frequenzbereichen mit allen festgesetzten Sendearten.
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 89/2004)
-(3) Die Prüfungskategorie 3 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen innerhalb Österreichs im Frequenzbereich 430-440 MHz mit allen festgesetzten Sendearten.
+**Abschnitt 4**
+**Amateurfunkprüfung**
+**Prüfungskategorien**
+§ 26. (1) Die Prüfungskategorie 1 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen in allen für den Amateurfunkdienst festgesetzten Frequenzbereichen.
+(3) Die Prüfungskategorie 3 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen innerhalb Österreichs in den Frequenzbereichen 144-146 MHz und 430 – 440 MHz.
+(4) Die Prüfungskategorie 4 umfasst den Nachweis der erforderlichen Kenntnisse für den Betrieb von Amateurfunkstellen in den in Anlage 2 für die Bewilligungsklasse 4 festgesetzten Frequenzbereichen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40049933","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40102476","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Prüfungsumfang
+**Prüfungsumfang**
 § 27. (1) Die Prüfung hat folgende Gegenstände zu umfassen:
 - 1. Rechtliche Bestimmungen:
   - a) Telekommunikationsgesetz
@@ -337,7 +319,7 @@ Prüfungsumfang
   - f) Führung des Funktagebuches
   - g) IARU-Bandpläne
   - h) Abwicklung des Amateurfunkverkehrs (Rufzeichen, Not- und Katastrophenfunkverkehr)
-(2) Der Umfang des Prüfungsstoffes hat sich an den Vorgaben der CEPT-Empfehlung T/R-61-02 zu orientieren und ist auf den Berechtigungsumfang der angestrebten Prüfungskategorie abzustimmen.
+(2) Der Prüfungsstoff ist auf den Berechtigungsumfang der angestrebten Prüfungskategorie abzustimmen und hat sich für die Prüfungsklasse 1 an den Vorgaben der CEPT-Empfehlung T/R-61-02 und für die Prüfungsklasse 4 am ERC REPORT 32 zu orientieren.
 (3) Im Rahmen einer Ergänzungsprüfung zur Erlangung eines Amateurfunkprüfungszeugnisses einer höheren Prüfungskategorie sind mit Bedacht auf die damit erweiterten Befugnisse die zusätzlich erforderlichen Kenntnisse und Fertigkeiten nachzuweisen.
 (4) Auf Antrag kann eine zusätzliche Prüfung in Morsetelegraphie abgelegt werden. Diese Prüfung besteht im Aufnehmen und Geben eines Amateurfunk-Klartextes durch jeweils drei Minuten, im Tempo von mindestens 12 Worten pro Minute (60 Zeichen pro Minute) ohne fremde Hilfe mit einer Morsetaste freier Wahl. Es sind höchstens vier Fehler bei der Aufnahme und höchstens ein unkorrigierter und vier korrigierte Fehler beim Geben zulässig.
 
@@ -371,24 +353,15 @@ Prüfungsumfang
 - 2. der Einsatz der Betriebsfrequenzen hinsichtlich bereits zugeteilter oder geplanter in- und ausländischer Frequenzen störungsfrei erfolgen kann.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40028351","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
+<!-- {"label":"§ 31","id":"NOR40102477","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Bewilligungsverfahren für Bakensender
+**Bewilligungsverfahren für Bakensender**
 § 31. Dem Antrag ist eine technische Beschreibung des Bakensenders sowie ein technisches Zusatzblatt anzuschließen, aus welchem die zu übertragenden Informationen sowie die nachstehenden Daten hervorgehen:
-Vorschlag für die Bildung eines Rufzeichens
 Standort
-Geographische Koordinaten (auf Sekunden)
-Seehöhe (m)
-Antennenhöhe (m)
-Polarisation
-Antennengewinn (dB)
-Azimut (Grad)
-Öffnungswinkel (Grad)
+Geographische Koordinaten, auf Sekunden genau (WGS84)
 Sendefrequenz (MHz)/Kanalbezeichnung
-Bezeichnung der Aussendung (Bandbreite und Sendeart)
 Sendeleistung/Strahlungsleistung (W)
-Kabeldämpfung (dB)
-Fernsteuer-Empfänger: Frequenz/Sendeart
+Fernsteuer-Empfänger: Frequenz
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12159656","since":"1999-04-23"} -->
@@ -405,6 +378,18 @@ Fernsteuer-Empfänger: Frequenz/Sendeart
 (2) Gleichzeitige Aussendungen eines Bakensenders in verschiedenen Frequenzbändern sind zulässig.
 (3) Die Frequenztoleranz beträgt 1 x 10-6 der zugeteilten Frequenz.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40102478","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
+
+**Äquivalente Strahlungsleistung bei Bakensendern**
+§ 33a. Die maximal zulässige äquivalente Strahlungsleistung beträgt:
+| im Frequenzbereich | ERP |
+| 3 – 30 | MHz | 100 | Watt |
+| 50 – 52 | MHz | 10 | Watt |
+| 144 – 146 | MHz | 15 | Watt |
+| 430 – 439,1 | MHz | 50 | Watt |
+| über 440 | MHz | 100 | Watt |
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12159658","since":"1999-04-23"} -->
 
@@ -412,10 +397,10 @@ Fernsteuer-Empfänger: Frequenz/Sendeart
 § 34. (1) Es können auch Messdaten betreffend die am Standort des Bakensenders bestehenden meteorologischen Bedingungen ausgesendet werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12159659","since":"1999-04-23"} -->
+<!-- {"label":"§ 35","id":"NOR40102479","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Rufzeichen von Bakensendern
-§ 35. Das zugeteilte Rufzeichen ist in Morsetelegraphie automatisch mindestens alle fünf Minuten, beginnend von der ersten Inbetriebnahme bzw. Wiederinbetriebnahme, mit einer Geschwindigkeit von maximal 60 Zeichen/Minute auszusenden.
+**Rufzeichen von Bakensendern**
+§ 35. Das zugeteilte Rufzeichen ist in Morsetelegraphie automatisch mindestens alle fünf Minuten mit einer Geschwindigkeit von maximal 60 Zeichen/Minute auszusenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12159660","since":"1999-04-23"} -->
@@ -428,24 +413,14 @@ Rufzeichen von Bakensendern
 - 2. der Einsatz der Betriebsfrequenzen hinsichtlich bereits zugeteilter oder geplanter in- und ausländischer Frequenzen störungsfrei erfolgen kann.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40028352","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
+<!-- {"label":"§ 37","id":"NOR40102480","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Bewilligungsverfahren für Relaisfunkstellen
+**Bewilligungsverfahren für Relaisfunkstellen**
 § 37. Dem Antrag ist eine technische Beschreibung der Relaisfunkstelle sowie ein technisches Zusatzblatt anzuschließen, aus welchem die nachstehenden Daten hervorgehen:
-Vorschlag für die Bildung eines Rufzeichens
 Standort
-Geographische Koordinaten (auf Sekunden)
-Seehöhe (m)
-Antennenhöhe (m)
-Polarisation
-Antennengewinn (dB)
-Azimut (Grad)
-Öffnungswinkel (Grad)
+Geographische Koordinaten, auf Sekunden genau (WGS84)
 Sende- und Empfangsfrequenz (MHz)/Kanalbezeichnung
-Bezeichnung der Aussendung (Bandbreite und Sendeart)
-Sendeleistung/Strahlungsleistung (W)
-Kabeldämpfung (dB)
-Fernsteuer-Empfänger: Frequenz/Sendeart
+Fernsteuer-Empfänger: Frequenz
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12159662","since":"1999-04-23"} -->
@@ -455,12 +430,12 @@ Fernsteuer-Empfänger: Frequenz/Sendeart
 (2) Wenn es die Erreichbarkeit des Standortes der Relaisfunkstelle erfordert, ist die Amateurfunkbewilligung unter der Auflage zu erteilen, dass eine Fernabschaltemöglichkeit installiert wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12159663","since":"1999-04-23"} -->
+<!-- {"label":"§ 39","id":"NOR40102481","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Frequenzen für Relaisfunkstellen
-§ 39. (1) Sender und Empfänger einer Relaisfunkstelle können auf Frequenzen aus verschiedenen dem Amateurfunkdienst zugewiesenen Frequenzbereichen über 3 MHz betrieben werden. Aussendungen dürfen jeweils nur auf einer Frequenz erfolgen.
+**Frequenzen für Relaisfunkstellen**
+§ 39. (1) Sender und Empfänger einer Relaisfunkstelle können auf Frequenzen aus verschiedenen dem Amateurfunkdienst zugewiesenen Frequenzbereichen über 3 MHz betrieben werden.
 (2) Falls es die Verbindung zwischen Relaisfunkstellen erfordert, können auch mehrere Sende- und Empfangsfrequenzen mit zeitgleicher oder zeitversetzter Aussendung betrieben werden.
-(3) Die Frequenztoleranz beträgt im Frequenzbereich bis 30 MHz 50 Hz, im Frequenzbereich 30 bis 3 000 MHz 20 x 10 hoch -6, im Frequenzbereich über 3 000 MHz 100 x 10 hoch -6.
+(3) Die Frequenztoleranz beträgt im Frequenzbereich bis 30 MHz 50 Hz, im Frequenzbereich 30 bis 3 000 MHz 20 x 10-6, im Frequenzbereich über 3 000 MHz 100 x 10-6.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12159664","since":"1999-04-23"} -->
@@ -470,22 +445,19 @@ Frequenzen für Relaisfunkstellen
 (2) Zur Überprüfung der zulässigen Sendeleistung ist der Senderausgang mit einer handelsüblichen Koaxialbuchse auszurüsten oder der Inhaber der Amateurfunkbewilligung stellt bei der fernmeldebehördlichen Überprüfung ein geeignetes Übergangsstück zur Verfügung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40074886","since":"2006-02-03","amended_by":"BGBl. II Nr. 42/2006"} -->
+<!-- {"label":"§ 41","id":"NOR40102482","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Äquivalente Strahlungsleistung bei Relaisfunkstellen
+**Äquivalente Strahlungsleistung bei Relaisfunkstellen**
 § 41. Die maximal zulässige äquivalente Strahlungsleistung beträgt:
-im Frequenzbereich ERP
-3- 30 MHz 100 Watt
-50-52 MHz 10 Watt
-144-146 MHz 15 Watt
-430-439,1 MHz 50 Watt
-über 440 MHz 100 Watt
-bei Amateurfunk-Fernsehen
-bis 439,1 MHz 100 Watt
-über 440 MHz 400 Watt
-bei Verbindung von Netzwerkknoten in Packet-Radio-Netzen
-bis 439,1 MHz 100 Watt
-über 440 MHz 200 Watt
+| im Frequenzbereich | ERP |
+| 3 – 30 | MHz | 100 | Watt |
+| 50 – 52 | MHz | 10 | Watt |
+| 144 – 146 | MHz | 15 | Watt |
+| 430 – 439,1 | MHz | 50 | Watt |
+| über 440 | MHz | 100 | Watt |
+| Bei Amateurfunk-Fernsehen und bei Verbindung von Netzwerkknoten in Packet-Radio-Netzen |
+| bis 439,1 | MHz | 100 | Watt |
+| über 440 | MHz | 200 | Watt |
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12159666","since":"1999-04-23"} -->
@@ -533,305 +505,88 @@ bis 439,1 MHz 100 Watt
 § 47. (1) Vor In-Kraft-Treten des Amateurfunkgesetzes ausgestellte Zeugnisse über den Nachweis der erforderlichen Kenntnisse und Fertigkeiten entsprechen einem Amateurfunkprüfungszeugnis der Prüfungskategorie 1.
 (2) Vor In-Kraft-Treten der Amateurfunkverordnung in der Fassung BGBl. II Nr. 455/2003 ausgestellte Amateurfunkprüfungszeugnisse der Prüfungskategorie 2 entsprechen einem Amateurfunkprüfungszeugnis der Prüfungskategorie 1.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40049939","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+## § 48
+<!-- {"label":"§ 48","id":"NOR40102483","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Anlage 1
-REPUBLIK ÖSTERREICH
-Fernmeldebehörde I. Istanz
-Republic of Austria
-Republique d`Autriche
-(Anm.: Wappen nicht darstellbar)
-AMATEURFUNKBEWILLIGUNG
-Radio Amateur Licence
-Licence de Radioamateur
-Fernmeldebüro für
-Telecommunication Office for:
-................................
-GZ ...............
-Gültigkeitsdauer/Validity/Duree de la validite:
-unbefristet/indefinite/indeterminee
-Dem Inhaber wird gemäß § 74 Telekommunikationsgesetz, BGBl. I Nr. 70/2003, und §§ 3 und 4 Amateurfunkgesetz, BGBl. I Nr. 25/1998, die Bewilligung erteilt, nach den Bestimmungen des Amateurfunkgesetzes und der darauf ergangenen Verordnungen Amateurfunkstellen zu errichten und zu betreiben.
-Für diese Bewilligung ist gemäß § 8 Amateurfunkgesetz, BGBl. I Nr. 25/1998, in Verbindung mit der Amateurfunkgebührenverordnung, BGBl. I Nr. 125/1999, in der jeweils geltenden Fassung, eine monatliche Gebühr zu entrichten.
-Für den Leiter:
-.............., am
-Inhaber/Holder/Titulaire
-------------------------
-Familienname/Surname/Nom de famille: .....................
-Vorname/First name/Prenom: ...............................
-Geburtsdatum/Date of birth/Date de naissance: ... ........
-Anschrift/Address/adresse:
-...................................................................
-Bewilligungsdaten/Licence data/Indications de licence
------------------------------------------------------
-Bewilligungsklasse/Class of Licence/Classe de licence ....
-Leistungsstufe/Power Class/Etage de puissance: ...........
-Rufzeichen/Call Sign/Indicatif d`appel: ..................
-Nur für Österreich/only for Austria/Seulement pour l`Autriche
-Standort(e) der festen Amateurfunkstelle:
-1 ...........................................
-2 ...........................................
-3 ...........................................
-4. ...........................................
-Beweglicher Betrieb ist im gesamten Bundesgebiet zulässig.
-Änderungen der Bewilligung:
----------------------------
-Diese Bewilligung stellt eine CEPT-Lizenz im Sinn der CEPT-Empfehlung T/R 61-01 dar. Der Inhaber ist berechtigt, eine Amateurfunkstelle nach den Bestimmungen dieser Empfehlung in den Staaten zu betreiben in denen diese angewendet wird.
-This licence is a radio amateur`s licence issued in accordance with the CEPT Recommendation T/R 61-01.
-Cette est une licence de radioamateur correspondante a la Recommandation T/R 61-01 de la CEPT.
+**Außerkrafttreten**
+§ 48. Die Aussendungen auf Frequenzen über 275,000 GHz betreffende Zeile in Anlage 2 tritt mit 31. Dezember 2011 außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40102484","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
+
+**Anlage 1**
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40074887","since":"2006-02-03","amended_by":"BGBl. II Nr. 42/2006"} -->
+<!-- {"label":"Anl. 2","id":"NOR40102485","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Anlage 2
-Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche
-zugelassene
-Bereich Status Bewilligungs- Leistungs- Bemerkungen,
-klasse stufe Einschränkungen
-135,7-137,8 kHz S 1 A nur Sendearten
-A1A, A1B, max.
-ERP 1 W
-1810-1830 kHz S 1 A nur Sendearten
-A1A, A1B
-1830-1840 kHz S 1 A, B nur Sendearten
-A1A, A1B
-1840-1850 kHz S 1 A, B nur Sendearten
-A1A, A1B, J3E
-1850-1950 kHz S 1 A nur Sendearten
-A1A, A1B, J3E
-3500-3800 kHz P 1 A,B,C,D
-7000-7100 kHz Pex 1 A,B,C,D SAT
-7100-7200 kHz S 1 A, B
-10100-10150 kHz S 1 A,B
-14000-14350 kHz Pex 1 A,B,C,D SAT: 14000-
-14250 kHz
-18068-18168 kHz Pex 1 A,B,C,D SAT
-21000-21450 kHz Pex 1 A,B,C,D SAT
-24890-24990 kHz Pex 1 A,B,C,D SAT
-28000-29700 kHz Pex 1 A,B,C,D SAT
-50-52 MHz S 1 siehe Fuß- siehe
-note *1) Fußnote *1)
-144-146 MHz Pex 1 A,B,C,D SAT
-430-439,1 MHz P 1 A, B ISM-Bereich
-433,05-434,79 MHz
-3 A SAT: 435-438 MHz
-Weitere
-Bestimmungen:
-siehe Fußnoten
-*2) und *3)
-439,1-440 MHz S 1,3 nur
-Empfangsbetrieb
-1,240-1,300 GHz S 1 A,B SAT: 1,260-
-1,270 GHz
-(Erde-Weltraum)
-2,304-2,310 GHz S 1 A
-2,320-2,322 GHz S 1 A
-2,400-2,450 GHz S 1 A ISM-Bereich
-SAT
-5,650-5,850 GHz S 1 A ISM-Bereich
-5,725-
-5,875 GHz;
-SAT: 5,650-
-5,670 GHz
-(Erde-Weltraum)
-SAT: 5,830-
-5,850 GHz
-(Weltraum-Erde)
-10,368-
-10,370 GHz S 1 A max. EIRP
-40 dBW
-10,400-
-10,500 GHz S 1 A SAT: 10,450-
-10,500 GHz
-24,000-
-24,050 GHz P 1 A ISM-Bereich
-SAT
-24,050-
-24,250 GHz S 1 A ISM-Bereich
-47,000-
-47,200 GHz Pex 1 A SAT
-76,000-
-77,500 GHz S 1 A SAT
-77,500-
-78,000 GHz P 1 A SAT
-78,000-
-81,000 GHz S 1 A SAT
-122,250-
-123,00 GHz S 1 A
-134,000-
-136,000 GHz P 1 A SAT
-136,000-
-141,000 GHz S 1 A SAT
-241,000-
-248,000 GHz S 1 A ISM-Bereich
-244-246 GHz;
-SAT
-248,000-
-250,000 GHz P 1 A SAT
-- - Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
-- - Fußnote *1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
-Einsatzgebiet für Amateurfunkstellen an festen Standorten:
-ein Sendebetrieb an festen Standorten ist nur in den nachstehenden
-Gebieten zulässig:
-Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Standorten der Fernsehsender- Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellensender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Standorten der Fernsehsender Freistadt – Erla – Maria Neustift – Altenmarkt/Enns.
-Einsatzgebiet bei Mobilbetrieb:
-Ein Sendebetrieb von mobilen oder portablen Amateurfunkstellen ist
-nur in den nachstehenden Gebieten zulässig:
-Vorarlberg, Tirol, Kärnten, Salzburg und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Standorten der Fernsehsender- Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellensender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Oberösterreich und Steiermark westlich und südlich der Verbindungslinie zwischen den Standorten der Fernsehsender Vorderweissenbach – Linz 1 Lichtenberg – Erla – Maria Neustift – Altenmarkt/Enns – Hieflau/Buchegg – Semmering/Sonnwendstein. Zulässige technische Merkmale für feste und mobile
-Amateurfunkstellen:
-Sendearten: A1A, J2B, J2D, F1B, F1D, F2D, F3E, und J3E (inklusive Packet Radio)
-Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt
-Zusätzliche technische Merkmale bei Mobilbetrieb:
-Sendeantenne(n): Länge des Strahlers maximal Lambda/4
-Betriebliche Bestimmungen:
-Der Betrieb von Relaisfunkstellen und Bakenfunkstellen ist mit einer äquivalenten Strahlungsleistung von maximal 10 Watt ERP zulässig. Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 50-52 MHz sind der örtlich zuständigen Funküberwachung anzuzeigen.
-Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der Amateurfunkstelle veranlassen zu können.
-- - Fußnote *2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
-- - Fußnote *3) Im Frequenzbereich 430-439,1 MHz ist der Betrieb von Amateurfunkstellen mit den Leistungsstufen C und D für den Erde-Mond-Erde- und den Meteorscatter-Betrieb für Inhaber von Amateurfunkbewilligungen der Bewilligungsklasse 1 unter den nachfolgenden Bedingungen zulässig:
+**Anlage 2**
+**Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche**
+| zugelassene |
+| Bereich | Status | Bewilligungs-klasse | Leistungs-stufe | Bemerkungen, Einschränkungen |
+| 135,7 - 137,8 kHz | S | 1 | A | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) max.ERP 1W |
+| 1810 – 1830 kHz | S | 1, 4 | A | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) |
+| 1830 – 1840 kHz | S | 1 | A, B | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) |
+| 4 | A |
+| 1840 – 1850 kHz | S | 1 | A, B | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) Fernsprechen (J3E) |
+| 4 | A |
+| 1850 – 1950 kHz | S | 1, 4 | A | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) Fernsprechen (J3E) |
+| 3500 – 3800 kHz | P | 1 | A,B,C,D |
+| 4 | A |
+| 7000 – 7100 kHz | Pex | 1 | A,B,C,D | SAT |
+| 7100-7200 kHz | S | 1 | A, B |
+| 10100 – 10150 kHz | S | 1 | A,B |
+| 14000 – 14350 kHz | Pex | 1 | A,B,C,D | SAT: 14000-14250 kHz |
+| 18068 – 18168 kHz | Pex | 1 | A,B,C,D | SAT |
+| 21000 – 21450 kHz | Pex | 1 | A,B,C,D | SAT |
+| 4 | A |
+| 24890 – 24990 kHz | Pex | 1 | A,B,C,D | SAT |
+| 28000 – 29700 kHz | Pex | 1 | A,B,C,D | SAT |
+| 4 | A |
+| 50 - 52 MHz | S | 1 | A |
+| 144 – 146 MHz | Pex | 1 | A,B,C,D | SAT |
+| 3, 4 | A |
+| 430 - 439,1 MHz | P | 1 | A,B | ISM-Bereich |
+| 3, 4 | A | 433,05 - 434,79 MHz; SAT: 435 - 438 MHz; Weitere Bestimmungen: siehe Fußnoten 2 und 3 |
+| 439,1 – 440 MHz | S | 1, 3, 4 | nur Empfangsbetrieb |
+| 1,240 - 1,300 GHz | S | 1 | A,B | SAT: 1,260-1,270 GHz (Erde-Weltraum) |
+| 2,304 - 2,310 GHz | S | 1 | A |
+| 2,320 - 2,322 GHz | S | 1 | A |
+| 2,400 - 2,450 GHz | S | 1 | A | ISM-Bereich SAT |
+| 5,650 - 5,850 GHz | S | 1 | A | ISM-Bereich 5,725-5,875 GHz; SAT: 5,650-5,670 GHz (Erde-Weltraum) SAT: 5,830-5,850 GHz (Weltraum-Erde) |
+| 10,368-10,370 GHz | S | 1 | A | max.EIRP 40 dBW |
+| 10,400-10,500 GHz | S | 1 | A | SAT: 10,450-10,500 GHz |
+| 24,000-24,050 GHz | P | 1 | A | ISM-Bereich SAT |
+| 24,050-24,250 GHz | S | 1 | A | ISM-Bereich |
+| 47,000-47,200 GHz | Pex | 1 | A | SAT |
+| 76,000-77,500 GHz | S | 1 | A | SAT |
+| 77,500-78,000 GHz | P | 1 | A | SAT |
+| 78,000-81,000 GHz | S | 1 | A | SAT |
+| 122,250-123,000 GHz | S | 1 | A |
+| 134,000-136,000 GHz | P | 1 | A | SAT |
+| 136,000-141,000 GHz | S | 1 | A | SAT |
+| 241,000-248,000 GHz | S | 1 | A | ISM-Bereich 244-246 GHz; SAT |
+| 248,000-250,000 GHz | P | 1 | A | SAT |
+Auf Frequenzen über 275,00 GHZ können auf sekundärer Basis durch Inhaber einer Bewilligung der Klasse1 Aussendungen durchgeführt werden.
+- Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
+- Fußnote 2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig,wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
+- Fußnote 3) Im Frequenzbereich 430-439,1 MHz ist der Betrieb von Amateurfunkstellen mit den Leistungsstufen C und D für den Erde-Mond-Erde- und den Meteorscatter-Betrieb für Inhaber von Amateurfunkbewilligungen der Bewilligungsklasse 1 unter den nachfolgenden Bedingungen zulässig:
 Zulässige technische Merkmale:
-Sendeantenne(n): Nur Richtantennen mit einem Gewinn von mindestens
-15 dBd
+Sendeantenne(n): Nur Richtantennen mit einem Gewinn von mindestens 15 dBd
 Betriebliche Bestimmungen:
-Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 430-439,1 MHz für den Erde-Mond-Erde- und den Meteorscatter-Betrieb sind der örtlich zuständigen Funküberwachung anzuzeigen.
+Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 430-439,1 MHz sind der örtlich zuständigen Funküberwachung anzuzeigen.
 Der Bewilligungsinhaber/Stationsverantwortliche muss während des Erde-Mond-Erde- bzw. des Meteorscatter-Betriebs jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der Amateurfunkstelle veranlassen zu können.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40049941","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"Anl. 3","id":"NOR40102487","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Anlage 3
-Für den Amateurfunkdienst gemäß § 7 festgesetzte Sendearten
-Für den Amateurfunkdienst werden unter allfälligen Einschränkungen, die sich aus der Bandbreite oder des benutzen Frequenzbereiches ergeben, folgende Sendearten festgesetzt:
-Art der Aussendung Bezeichnung zulässig in
-Bewilligungsklassen(n)
-Einschränkungen
-AMPLITUDENMODULIERTE (A) AUSSENDUNGEN
-Zweiseitenband, ein einziger Kanal, der quantisierte oder digitale Information enthält, ohne Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie A1A 1
-Fernschreibtelegraphie A1B 1
-Faksimile A1C 1,3
-Fernwirken A1D nur Relais
-Zweiseitenband, ein einziger Kanal, der quantisierte oder digitale
-Information enthält, unter Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie A2A 1
-Fernschreibtelegraphie A2B 1
-Faksimile A2C 1,3
-Fernwirken A2D nur Relais
-Zweiseitenband, ein einziger Kanal, der analoge Information
-enthält:
-Faksimile A3C 1,3
-Fernsprechen A3E 1,3
-Fernsehen (Bild) A3F 1
-Restseitenband, ein einziger Kanal, der analoge Informationen
-enthält:
-Fernsehen (Bild) C3F 1,3
-Einseitenband, unterdrückter Träger, ein einziger Kanal, der quantisierte oder digitale Informationen enthält unter Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie J2A 1
-Fernschreibtelegraphie J2B 1
-Faksimile J2C 1,3
-Fernwirken J2D nur Relais
-Packet Radio J2D 1,3
-Einseitenband, unterdrückter Träger, ein einziger Kanal, der
-analoge Informationen enthält:
-Faksimile J3C 1,3
-Fernsprechen J3E 1,3
-Fernsehen (Bild) J3F 1,3
-Einseitenband, voller Träger, ein einziger Kanal, der analoge
-Informationen enthält:
-Fernsehen (Bild) H3F 1,3
-Einseitenband, verminderter Träger oder Träger mit variablem
-Pegel, ein einziger Kanal, der analoge Informationen enthält:
-Fernsprechen R3E 1,3
-Fernsehen (Bild) R3F 1,3
-FREQUENZMODULIERTE (F) oder PHASENMODULIERTE (G) AUSSENDUNGEN
-Im Amateurfunkdienst darf auch Phasenmodulation verwendet werden. In diesem Fall ist das erste Hauptmerkmal "F" durch "G" zu ersetzen.
-Frequenzmodulation, ein einziger Kanal, der quantisierte oder digitale Information enthält, ohne Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie F1A 1
-Fernschreibtelegraphie F1B 1
-Fernschreibtelegraphie (RRTY) F1B 1,3
-Faksimile F1C 1,3
-Fernwirken F1D nur Relais
-Packet Radio F1D 1,3
-Frequenzmodulation, ein einziger Kanal, der quantisierte oder digitale Information enthält, unter Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie F2A 1
-Fernschreibtelegraphie F2B 1
-Faksimile F2C 1,3
-Fernwirken F2D nur Relais
-Packet Radio F2D 1,3
-Frequenzmodulation, ein einziger Kanal, der analoge Information
-enthält:
-Faksimile F3C 1,3
-Fernsprechen F3E 1,3
-Fernsehen (Bild) F3F 1
-Fernsehen (Bild in FM mit
-Tonunterträger in FM) F8W 1
-Digitales Fernsehen G7F 1
-PULSMODULIERTE (P) AUSSENDUNGEN
-Pulsmodulation, ein einziger Kanal, der quantisierte oder digitale Information enthält, ohne Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie K1A 1
-Pulsmodulation, ein einziger Kanal, der quantisierte oder digitale
-Information enthält, unter Verwendung eines modulierten Hilfsträgers:
-Morsetelegraphie K2A 1
-L2A 1
-M2A 1
-Pulsmodulation, ein einziger Kanal, der analoge Information
-enthält:
-Fernsprechen K3E 1
-L3E 1
-M3E 1
-Q3E 1
-KOMBINIERTE AMPLITUDEN-FREQUENZMODULIERTE AUSSENDUNGEN
-Fernsehen (Bild und Ton) D8W 1,3
-(Bild in C3F wobei der Bildträger zusätzlich mit Schmalband F3E mit einem Hub von maximal 5 kHz moduliert wird.)
+**Anlage 3**
+**Gemäß § 7 Abs. 2 bei der Durchführung von Aussendungen zu beachtende Verhaltensvorschriften**
+Fernsehen (Bild und Ton) unterhalb von 440 MHz: Bild in C3F wobei der Bildträger zusätzlich mit Schmalband F3E
+mit einem Hub von maximal 5 kHz moduliert wird.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40049942","since":"2004-02-26","amended_by":"BGBl. II Nr. 89/2004"} -->
+<!-- {"label":"Anl. 4","id":"NOR40102488","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
-Anlage 4
-REPUBLIK ÖSTERREICH
-Republik of Austria
-Republique Autriche
-Fernmeldebüro für
-............................. GZ
-als Fernmeldebehörde I. Instanz
-AMATEURFUNKPRÜFUNGSZEUGNIS
-Radio Amateur Certificate
-Certificat de Radioamateur
-.................................. ........................
-Familienname/Surname/Nom de famille Vorname/First name/Prenom
-...........................................
-Geburtsdatum/Date of birth/Date de naissance
-hat am die gemäß § 20 Amateurfunkgesetz, BGBl. I
-Nr. 25/1999, in Verbindung mit § 26 Amateurfunkverordnung, BGBl. II Nr. 126/1999, vorgesehene Amateurfunkprüfung erfolgreich abgelegt, welche den Erfordernissen entspricht, wie sie von der Internationalen Fernmeldeunion (ITU) festgelegt sind. Die abgelegte Prüfung entspricht der in der CEPT-Empfehlung T/R 61-02 (HAREC) beschriebenen Prüfung. Gemäß dem Amateurfunkgesetz, BGBl. I Nr. 25/1999, ist der Inhaber dieser Bescheinigung berechtigt, eine nationale Amateurfunkbewilligung der Klasse 1 zu erwerben.
-has passed an amateur radio examination which fulfills the requirements laid down by the International Telecommunications Union (ITU). The passed examination corresponds to the examination described in CEPT Recommandation T/R 61-02 (HAREC). According to the amateur radio regulations of Austria the holder of this certificate is entitled to receive the national licence class 1.
-a reussi un examende radioamateur conformement au reglement de l`Union internationale des telecommunications (UIT). L`epreuve en question correspond a l`examen decrit dans la Recommandation CEPT T/R 61-02 (HAREC). Conformement a la reglementation regissant les radioamateurs de l`Autriche, le titulaire du present certificat est en droit d`obtenir la licence nationale dela categorie 1.
-Zusatz: Die Prüfung aus Morsetelegrafie wurde im Tempo von 12 Worten pro Minute (60 Zeichen pro Minute) abgelegt.
-Supplement: The examination has been passed with a speed of 12 words per minute (60 signs per minute).
-Note additionelle: L`examen a ete reussi a la vitesse de 12 mots a la minute (60 signes a la minute).
-.................., am ...................
-Vorsitzender
-Prüfer Prüfer
-Behörden, die Auskünfte über diese Bescheinigung erhalten möchten, sollten ihre Anfragen an die genannte ausstellende nationale Behörde richten.
-Officials requiring information about this certificate should address their enquiries to the issuing national Authority.
-Les autorites officielles desirant des informations sur ce document devront adresser leurs demandes a l`Autorite nationale competente mentionnee ci-dessous.
-Anschrift/Address/Adresse
-Fernmeldebüro für ........................
-..........................................
-..........................................
-Telefon/Telephone/Telephone
-..........................................
-Telefax/Telefax/Telefax
-..........................................
-REPUBLIK ÖSTERREICH
-Fernmeldebüro für
-............................. GZ ........
-als Fernmeldebehörde I. Instanz
-AMATEURFUNKPRÜFUNGSZEUGNIS
-.................................. ........................
-Familienname/Surname/Nom de famille Vorname/First name/Prenom
-...........................................
-Geburtsdatum/Date of birth/Date de naissance
-hat am die gemäß § 20 Amateurfunkgesetz, BGBl. I
-Nr. 25/1999, in Verbindung mit § 26 Amateurfunkverordnung, BGBl. II Nr. 126/1999, vorgesehene Amateurfunkprüfung der Prüfungskategorie 3 erfolgreich abgelegt.
-.................., am ...................
-Vorsitzender
-Prüfer Prüfer
+**Anlage 4**
+(Anm.: Anlage ist als PDF dokumentiert.)
