@@ -73,7 +73,8 @@ Kalkulanten/innen
 Lohn- und Gehaltsverrechner/innen
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099628","since":"2008-07-01","amended_by":"BGBl. II Nr. 224/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40102508","since":"2008-11-19","amended_by":"BGBl. II Nr. 395/2008"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 224/2008 tritt mit 1. Juli 2008 in Kraft.
+(3) § 1 in der Fassung der Verordnung BGBl. II Nr. 395/2008 tritt mit 1. Dezember 2008 in Kraft.
