@@ -13,7 +13,7 @@ language_status: "official"
 # Waffengewerbe-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40039107","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102660","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 1. Zugangsvoraussetzungen
 Erzeugung, Bearbeitung und Instandsetzung nichtmilitärischer Waffen
@@ -23,58 +23,64 @@ und nichtmilitärischer Munition (einschließlich der Tätigkeit der Büchsenmac
 - 2. Zeugnisse über die Erfüllung der Befähigungsnachweisvoraussetzungen für das Gewerbe der Erzeugung, Bearbeitung und Instandsetzung militärischer Waffen und militärischer Munition (§ 5) oder
 - 3. Zeugnisse über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
 - 4. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige erfolgreich abgeschlossene mindestens dreijährige Ausbildung gemäß Abs. 3 nachgewiesen wird, die staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannt ist, oder
-- 5. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
-- 6. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine vorherige erfolgreich abgeschlossene mindestens dreijährige Ausbildung gemäß Abs. 3 nachgewiesen wird, die staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannt ist.
-(2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
-(3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die vorher erfolgreich abgeschlossenen Ausbildungen nach Abs. 4 Z 1 und Abs. 5, die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder eine andere vorher erfolgreich abgeschlossene mindestens dreijährige staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
+- 5. Zeugnisse über eine ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige erfolgreich abgeschlossene mindestens zweijährige Ausbildung gemäß Abs. 3 nachgewiesen wird, die staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannt ist, oder
+- 6. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 7. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine vorherige erfolgreich abgeschlossene mindestens dreijährige Ausbildung gemäß Abs. 3 nachgewiesen wird, die staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannt ist.
+(2) Die im Abs. 1 Z 3 und 6 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
+(3) Ausbildungen nach Abs. 1 Z 4, 5 und 7 sind die vorher erfolgreich abgeschlossenen Ausbildungen nach Abs. 4 Z 1 und Abs. 5, die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
 (4) Die Befähigung für das Gewerbe gemäß Abs. 1, wenn es in der Form eines Industriebetriebes ausgeübt wird, kann auch nachgewiesen werden durch Zeugnisse über
 - 1. den erfolgreichen Abschluss der Studienrichtung Maschinenbau oder Wirtschaftsingenieurwesen - Maschinenbau oder Technische Physik oder Physik oder Technische Chemie oder eines diesen Studienrichtungen entsprechenden Fachhochschul-Studienganges oder über den erfolgreichen Abschluss einer berufsbildenden höheren Schule, deren Ausbildung im Bereich Maschineningenieurwesen bzw. Maschinenbau mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, und
 - 2. die erfolgreich abgelegte Unternehmerprüfung, sofern diese nicht auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 entfällt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40039115","since":"2003-01-29"} -->
+<!-- {"label":"§ 2","id":"NOR40102661","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
-Handel mit nichtmilitärischen Waffen und nichtmilitärischer Munition
+**Handel mit nichtmilitärischen Waffen und nichtmilitärischer**
+**Munition**
 § 2. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes des Handels mit nichtmilitärischen Waffen und nichtmilitärischer Munition nachzuweisen:
 - 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für die Erzeugung, Bearbeitung und Instandsetzung nichtmilitärischer Waffen und nichtmilitärischer Munition oder
 - 2. Zeugnisse
   - a) über eine mindestens einjährige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) im Gewerbe des Handels mit nichtmilitärischen Waffen und nichtmilitärischer Munition und
-  - b) über die erfolgreich abgelegte Prüfung betreffend die übrigen Waffengewerbe.
-(2) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes des Handels mit nichtmilitärischen Waffen und nichtmilitärischer Munition hinsichtlich des Kleinhandels nachzuweisen:
-- 1. Zeugnisse über die Qualifikation nach Abs. 1 oder
-- 2. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
-- 3. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
-- 4. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens dreijährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
-- 5. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
-(3) Die im Abs. 2 Z 2 und 4 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
-(4) Ausbildungen nach Abs. 2 Z 3 und 5 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene mindestens dreijährige staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
-(5) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes des Handels mit nichtmilitärischen Waffen und nichtmilitärischer Munition hinsichtlich des Großhandels nachzuweisen:
-- 1. Zeugnisse über die Qualifikation nach Abs. 1 oder
-- 2. Belege über die Absolvierung einer dreijährigen einschlägigen Tätigkeit als Selbstständiger oder als Betriebsleiter, wobei diese Tätigkeit vom Zeitpunkt des Einlangens der Gewerbeeinreichung an gerechnet nicht vor mehr als zwei Jahren beendet worden sein darf.
+  - b) über die erfolgreich abgelegte Prüfung betreffend die übrigen Waffengewerbe oder
+- 3. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 4. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
+- 5. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens dreijährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 6. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
+(2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
+(3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40039116","since":"2003-01-29"} -->
+<!-- {"label":"§ 3","id":"NOR40102662","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Vermieten nichtmilitärischer Waffen**
 § 3. (1) Die Befähigung für das Gewerbe des Vermietens nichtmilitärischer Waffen ist nachzuweisen durch
 - 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für die Erzeugung, Bearbeitung und Instandsetzung nichtmilitärischer Waffen und nichtmilitärischer Munition oder
 - 2. Zeugnisse
   - a) über eine mindestens einjährige fachliche Tätigkeit im Gewerbe des Handels mit nichtmilitärischen Waffen und nichtmilitärischer Munition oder des Vermietens von nichtmilitärischen Waffen und
-  - b) über die erfolgreich abgelegte Prüfung betreffend die übrigen Waffengewerbe.
-(2) Hinsichtlich des Vermietens an Nichtgewerbetreibende wird der Befähigungsnachweis auch durch die im Sinne von § 2 Abs. 2, 3 und 4 vorgelegten Nachweise erbracht.
-(3) Hinsichtlich des Vermietens an Gewerbetreibende wird der Befähigungsnachweis auch durch die im Sinne von § 2 Abs. 5 und 6 vorgelegten Nachweise erbracht.
+  - b) über die erfolgreich abgelegte Prüfung betreffend die übrigen Waffengewerbe oder
+- 3. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 4. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
+- 5. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens dreijährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 6. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
+(2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
+(3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40039117","since":"2003-01-29"} -->
+<!-- {"label":"§ 4","id":"NOR40102663","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
-**Vermittlung des Kaufes und Verkaufes von nichtmilitärischen Waffen**
-**und nichtmilitärischer Munition**
-§ 4. Die Befähigung für das Gewerbe der Vermittlung des Kaufes und Verkaufes von nichtmilitärischen Waffen und nichtmilitärischer Munition ist nachzuweisen durch
+Vermittlung des Kaufes und Verkaufes von nichtmilitärischen Waffen
+und nichtmilitärischer Munition
+§ 4. (1) Die Befähigung für das Gewerbe der Vermittlung des Kaufes und Verkaufes von nichtmilitärischen Waffen und nichtmilitärischer Munition ist nachzuweisen durch
 - 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für die Erzeugung, Bearbeitung und Instandsetzung nichtmilitärischer Waffen und nichtmilitärischer Munition oder
 - 2. Zeugnisse
   - a) über eine mindestens einjährige fachliche Tätigkeit im Gewerbe des Handels mit nichtmilitärischen Waffen und nichtmilitärischer Munition oder der Vermittlung des Kaufes und Verkaufes von nichtmilitärischen Waffen und nichtmilitärischer Munition und
   - b) über die erfolgreich abgelegte Prüfung betreffend die übrigen Waffengewerbe oder
-- 3. die Absolvierung einer dreijährigen einschlägigen Tätigkeit als Selbstständiger oder als Betriebsleiter, wobei diese Tätigkeit vom Zeitpunkt des Einlangens der Gewerbeeinreichung an gerechnet nicht vor mehr als zwei Jahren beendet worden sein darf.
+- 3. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 4. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
+- 5. Belege über eine ununterbrochene zweijährige einschlägige Tätigkeit als Selbständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens dreijährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 6. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
+(2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
+(3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40039118","since":"2003-01-29"} -->

@@ -13,7 +13,7 @@ language_status: "official"
 # Reisebüro-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038945","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102670","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 § 1. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes der Reisebüros (§ 94 Z 56 GewO 1994) als erfüllt anzusehen:
 - 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
@@ -26,7 +26,7 @@ language_status: "official"
   - 5. a) Zeugnisse über den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt, und
   - b) eine nachfolgende, mindestens zweijährige fachliche Tätigkeit oder
 - 6. Zeugnisse über die Absolvierung folgender Tätigkeiten:
-  - a) ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
+  - a) ununterbrochene fünfjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
   - b) ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine Ausbildung wie in Z 2a, 3a, 4a, oder 5a, die aber mindestens dreijährig gewesen sein muss, nachgewiesen wird, oder
   - c) ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine Ausbildung wie in Z 2a, 3a, 4a, oder 5a, die aber mindestens zweijährig gewesen sein muss, nachgewiesen wird, oder
   - d) ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder

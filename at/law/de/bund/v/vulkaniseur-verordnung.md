@@ -13,10 +13,10 @@ language_status: "official"
 # Vulkaniseur-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40039102","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102657","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zugangsvoraussetzungen**
-§ 1. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes Vulkaniseur (§ 94 Z 78 GewO 1994) als erfüllt anzusehen:
+§ 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes Vulkaniseur (§ 94 Z 78 GewO 1994) als erfüllt anzusehen:
 - 1. Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
 - 2. Zeugnisse über
   - a) den erfolgreichen Abschluss einer Studienrichtung oder eines Fachhochschul-Studienganges oder einer Fachakademie, sofern die schwerpunktmäßige Ausbildung im mechanisch-technischen Bereich oder im Bereich der Kraftfahrzeugtechnik oder Flugtechnik oder Kunststofftechnik oder Chemie liegt, und
@@ -32,8 +32,13 @@ language_status: "official"
   - b) eine mindestens zweijährige fachliche Tätigkeit oder
 - 6. ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
 - 7. ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit der erfolgreiche vorherige Abschluss einer mindestens dreijährigen Ausbildung im Sinne von Z 2a bis 5a oder einer sonst schwerpunktmäßig vergleichbaren, durch ein staatlich anerkanntes Zeugnis bestätigten oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung nachgewiesen wird, oder
-- 8. ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn der Anerkennungswerber für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachweist, oder
-- 9. ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige einschlägige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens,
+- 8. ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit der erfolgreiche vorherige Abschluss einer mindestens zweijährigen Ausbildung im Sinne von Z 2a bis 5a oder einer sonst schwerpunktmäßig vergleichbaren, durch ein staatlich anerkanntes Zeugnis bestätigten oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung nachgewiesen wird, oder
+- 9. ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn der Anerkennungswerber für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachweist, oder
+- 10. ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige einschlägige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens,
 wenn für die betreffende Tätigkeit der erfolgreiche vorherige
 Abschluss einer mindestens dreijährigen Ausbildung im Sinne von Z 2a bis 5a oder einer sonst schwerpunktmäßig vergleichbaren, durch ein staatlich anerkanntes Zeugnis bestätigten oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung nachgewiesen wird.
-(2) Das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung gemäß Abs. 1 Z 1 ist nicht mehr zu berücksichtigen, wenn der Inhaber des Zeugnisses seit der Ablegung der Prüfung zehn Jahre lang nicht mehr die den Gegenstand des Gewerbes der Vulkaniseure bildenden Tätigkeiten ausgeübt hat.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40102658","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
+
+§ 2. Das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung gemäß Abs. 1 Z 1 ist nicht mehr zu berücksichtigen, wenn der Inhaber des Zeugnisses seit der Ablegung der Prüfung zehn Jahre lang nicht mehr die den Gegenstand des Gewerbes der Vulkaniseure bildenden Tätigkeiten ausgeübt hat.

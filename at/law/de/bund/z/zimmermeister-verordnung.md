@@ -13,7 +13,7 @@ language_status: "official"
 # Zimmermeister-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40039127","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102664","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zugangsvoraussetzungen**
 § 1. (1) Die fachliche Qualifikation zum Antritt des Gewerbes der Zimmermeister (§ 94 Z 82 GewO 1994) ist durch
@@ -27,11 +27,16 @@ language_status: "official"
 - 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung nach Abs. 1 Z 2 oder
 - 2. Belege über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
 - 3. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige erfolgreich abgeschlossene Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
-- 4. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
-- 5. Belege über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige einschlägige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige erfolgreich abgeschlossene Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
-(4) Die im Abs. 3 Z 2 und 4 geregelten Tätigkeiten dürfen vom Zeitpunkt der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
-(5) Ausbildungen im Sinne von Abs. 3 Z 3 und 5 sind die Folgenden:
-Studienrichtung Architektur oder Bauingenieurwesen oder Wirtschaftsingenieurwesen - Bauwesen oder Kulturtechnik und Wasserwirtschaft; mindestens dreijähriger fachlich einschlägiger Fachhochschul-Studiengang; berufsbildende höhere Schule oder deren Sonderform, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt; Lehrabschlussprüfung im Lehrberuf Zimmerer bzw. Zimmerei; zuvor nicht angeführte, mindestens dreijährige berufsbildende Schule oder deren Sonderform deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt oder andere mindestens dreijährige vorher erfolgreich abgeschlossene Ausbildung, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist mit vergleichbarer Schwerpunktsetzung.
+- 4. Belege über eine ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens zweijährige vorherige erfolgreich abgeschlossene Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
+- 5. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 6. Belege über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige einschlägige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige erfolgreich abgeschlossene Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
+(4) Die im Abs. 3 Z 2 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
+(5) Ausbildungen im Sinne von Abs. 3 Z 3, 4 und 6 sind die Folgenden:
+- 1. Studienrichtung Architektur oder Bauingenieurwesen oder Wirtschaftsingenieurwesen - Bauwesen oder Kulturtechnik und Wasserwirtschaft;
+- 2. Fachlich einschlägiger Fachhochschul-Studiengang;
+- 3. Berufsbildende höhere Schule oder deren Sonderform, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt;
+- 4. Lehrabschlussprüfung im Lehrberuf Zimmerer bzw. Zimmerei;
+- 5. In den Z 1 bis 4 nicht angeführte berufsbildende Schule oder deren Sonderform, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, oder andere vorher erfolgreich abgeschlossene Ausbildung, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, mit vergleichbarer Schwerpunktsetzung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40039128","since":"2003-01-29"} -->

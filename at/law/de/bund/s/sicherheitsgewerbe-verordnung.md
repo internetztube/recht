@@ -25,7 +25,7 @@ language_status: "official"
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40039013","since":"2003-01-29"} -->
+<!-- {"label":"§ 2","id":"NOR40102677","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 § 2. (1) Die fachliche Qualifikation zu den Tätigkeiten des Bewachungsgewerbes (§ 94 Z 62 GewO 1994) wird durch folgende Belege nachgewiesen:
   - 1. a) Zeugnisse
@@ -35,7 +35,8 @@ language_status: "official"
     - dd) Zeugnisse über eine mindestens siebenjährige fachliche Tätigkeit (Abs. 2) und
   - b) das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
 - 2. Zeugnisse
-  - a) über den erfolgreichen Abschluss einer der im Folgenden angeführten Studienrichtungen: Rechtswissenschaften, Soziologie, Sozialwirtschaft, Sozial- und Wirtschaftsstatistik, Volkswirtschaft, Betriebswirtschaft, angewandte Betriebswirtschaft, internationale Betriebswirtschaft, internationale Wirtschaftswissenschaften, Handelswissenschaften, Wirtschaftspädagogik, Wirtschaftsingenieur-Bauwesen oder Wirtschaftsingenieurwesen-Maschinenbau und
+  - a) über den erfolgreichen Abschluss einer der im Folgenden angeführten Studienrichtungen oder eines fachlich einschlägigen Fachhochschul-Studienganges:
+Rechtswissenschaften, Soziologie, Sozialwirtschaft, Sozial- und Wirtschaftsstatistik, Volkswirtschaft, Betriebswirtschaft, angewandte Betriebswirtschaft, internationale Betriebswirtschaft, internationale Wirtschaftswissenschaften, Handelswissenschaften, Wirtschaftspädagogik, Wirtschaftsingenieur-Bauwesen oder Wirtschaftsingenieurwesen-Maschinenbau und
   - b) über eine mindestens einjährige fachliche Tätigkeit (Abs. 2).
 (2) Die im Abs. 1 vorgeschriebene fachliche Tätigkeit muss insbesondere die Ausarbeitung von Sicherungsplänen für Objekte, die Erstellung von Diensteinteilungen für Personal, die Einführung von Arbeitnehmern in wahrzunehmende Aufgaben und dienstleistungsbezogene Praxis auf den Gebieten der Buchhaltung, der Lohnverrechnung und der Kalkulation umfassen und kann aus einer solchen fachlichen Tätigkeit im Bewachungsgewerbe, im öffentlichen Sicherheitsdienst, in der Justizwache, in der Zollwache oder im Bundesheer bestehen.
 

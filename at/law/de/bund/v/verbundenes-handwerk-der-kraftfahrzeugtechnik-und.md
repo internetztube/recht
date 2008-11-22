@@ -13,12 +13,12 @@ language_status: "official"
 # Verbundenes Handwerk der Kraftfahrzeugtechnik und der Karosseriebauer einschließlich Karosseriespengler und Karosserielackierer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038858","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102633","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Kraftfahrzeugtechniker (§ 94 Z 43 GewO 1994) als erfüllt anzusehen:
 - 1. Zeugnis über die erfolgreich abgelegte Meisterprüfung oder
 - 2. Zeugnisse über
-  - a) den erfolgreichen Abschluss einer Studienrichtung, deren schwerpunktmäßige Ausbildung im Bereich Maschinenbau oder eines Fachhochschul-Studienganges, dessen Ausbildung im Bereich Maschineningenieurwesen - Maschinenbau mit Schwerpunkt Fahrzeugtechnik liegt, und
+  - a) den erfolgreichen Abschluss einer Studienrichtung oder eines Fachhochschul-Studienganges, deren/dessen schwerpunktmäßige Ausbildung im Bereich Maschinenbau liegt, und
   - b) eine mindestens einjährige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) oder
 - 3. Zeugnisse über
   - a) den erfolgreichen Besuch einer berufsbildenden höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich Maschineningenieurwesen oder Maschinenbau mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
@@ -32,19 +32,22 @@ language_status: "official"
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Kraftfahrzeugmechaniker oder Kraftfahrzeugtechnik oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung im Bereich Maschineningenieurwesen oder Maschinenbau mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens dreijährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
 - 7. Zeugnisse über
+  - a) den erfolgreichen Abschluss einer mindestens zweijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung, durch die schwerpunktmäßig die für das Handwerk spezifischen Qualifikationen vermittelt werden, und
+  - b) eine nachfolgende ununterbrochene, mindestens vierjährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 8. Zeugnisse über
   - a) eine ununterbrochene, mindestens dreijährige einschlägige Tätigkeit als Selbständiger und
   - b) eine mindestens fünfjährige einschlägige Tätigkeit als Unselbständiger oder
-- 8. Zeugnisse über
+- 9. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Kraftfahrzeugmechaniker oder Kraftfahrzeugtechnik oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung im Bereich Maschineningenieurwesen oder Maschinenbau mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40038859","since":"2003-01-29"} -->
+<!-- {"label":"§ 2","id":"NOR40102635","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Karosseriebauer einschließlich Karosseriespengler und Karosserielackierer (§ 94 Z 43 GewO 1994) als erfüllt anzusehen:
 - 1. Zeugnis über die erfolgreich abgelegte Meisterprüfung oder
 - 2. Zeugnisse über
-  - a) den erfolgreichen Abschluss einer Studienrichtung, deren schwerpunktmäßige Ausbildung im Bereich Maschinenbau oder eines Fachhochschul-Studienganges, dessen Ausbildung im Bereich Maschineningenieurwesen - Maschinenbau mit Schwerpunkt Fahrzeugtechnik liegt, und
+  - a) den erfolgreichen Abschluss einer Studienrichtung oder eines Fachhochschul-Studienganges, deren/dessen schwerpunktmäßige Ausbildung im Bereich Maschinenbau liegt, und
   - b) eine mindestens einjährige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) oder
 - 3. Zeugnisse über
   - a) den erfolgreichen Besuch einer berufsbildenden höheren Schule, deren Ausbildung im Bereich Maschineningenieurwesen oder Maschinenbau mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
@@ -58,8 +61,11 @@ language_status: "official"
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Karosseur oder Karosseriebautechnik oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung im Bereich Maschineningenieurwesen oder Maschinenbau mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens dreijährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
 - 7. Zeugnisse über
+  - a) den erfolgreichen Abschluss einer mindestens zweijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung, durch die schwerpunktmäßig die für das Handwerk spezifischen Qualifikationen vermittelt werden, und
+  - b) eine nachfolgende ununterbrochene, mindestens vierjährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 8. Zeugnisse über
   - a) eine ununterbrochene, mindestens dreijährige einschlägige Tätigkeit als Selbständiger und
   - b) eine mindestens fünfjährige einschlägige Tätigkeit als Unselbständiger oder
-- 8. Zeugnisse über
+- 9. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Karosseur oder Karosseriebautechnik oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung im Bereich Maschineningenieurwesen oder Maschinenbau mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).

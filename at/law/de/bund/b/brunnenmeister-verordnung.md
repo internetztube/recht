@@ -13,15 +13,16 @@ language_status: "official"
 # Brunnenmeister-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038501","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102575","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zugangsvoraussetzungen**
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation für das Gewerbe der Brunnenmeister (§ 94 Z 5 GewO 1994) als erfüllt anzusehen:
 - 1. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für das Brunnenmeistergewerbe oder
 - 2. ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
 - 3. ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
-- 4. ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
-- 5. ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
+- 4. ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens zweijährige vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
+- 5. ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 6. ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40038502","since":"2003-01-29"} -->

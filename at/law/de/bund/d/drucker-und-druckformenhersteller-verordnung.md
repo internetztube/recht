@@ -13,7 +13,7 @@ language_status: "official"
 # Drucker und Druckformenhersteller-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038610","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102598","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zugangsvoraussetzungen**
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des unbeschränkten Gewerbes der Drucker und Druckformenhersteller (§ 94 Z 15 GewO 1994) als erfüllt anzusehen:
@@ -32,8 +32,9 @@ language_status: "official"
 - 5. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
 - 6. Zeugnisse über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
 - 7. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn der Gewerbeanmelder für die betreffende Tätigkeit eine vorherige mindestens dreijährige Ausbildung wie in Z 1a, 2a, 3a oder 4a oder eine vorherige mindestens dreijährige Ausbildung mit vergleichbarer Schwerpunktsetzung nachweist, oder
-- 8. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn der Gewerbeanmelder für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachweist, oder
-- 9. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine vorherige mindestens dreijährige Ausbildung wie in Z 1a, 2a, 3a oder 4a oder eine vorherige mindestens dreijährige Ausbildung mit vergleichbarer Schwerpunktsetzung nachgewiesen wird.
+- 8. Zeugnisse über eine ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn der Gewerbeanmelder für die betreffende Tätigkeit eine vorherige mindestens zweijährige Ausbildung wie in Z 1a, 2a, 3a oder 4a oder eine vorherige mindestens zweijährige Ausbildung mit vergleichbarer Schwerpunktsetzung nachweist, oder
+- 9. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn der Gewerbeanmelder für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachweist, oder
+- 10. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine vorherige mindestens dreijährige Ausbildung wie in Z 1a, 2a, 3a oder 4a oder eine vorherige mindestens dreijährige Ausbildung mit vergleichbarer Schwerpunktsetzung nachgewiesen wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40038611","since":"2003-01-29"} -->
