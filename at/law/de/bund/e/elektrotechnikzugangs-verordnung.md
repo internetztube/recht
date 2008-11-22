@@ -13,7 +13,7 @@ language_status: "official"
 # Elektrotechnikzugangs-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038614","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102599","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zugangsvoraussetzungen**
 § 1. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des unbeschränkten Gewerbes der Elektrotechnik (§ 94 Z 16 GewO 1994) als erfüllt anzusehen:
@@ -35,20 +35,21 @@ language_status: "official"
   - d) eine mindestens zweijährige fachliche Tätigkeit oder
 - 5. Zeugnisse über eine ununterbrochene sechsjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter oder
 - 6. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nach Abs. 3, die mindestens dreijährig war, nachgewiesen wird, oder
-- 7. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
-- 8. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nach Abs. 3, die mindestens dreijährig war, nachgewiesen wird.
-(2) Die im Abs. 1 Z 5 und 7 geregelten Tätigkeiten dürfen, vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet, nicht vor mehr als zehn Jahren beendet worden sein.
-(3) Ausbildungen nach Abs. 1 Z 6 und 8 sind:
+- 7. Zeugnisse über eine ununterbrochene vierjährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nach Abs. 3, die mindestens zweijährig war, nachgewiesen wird, oder
+- 8. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
+- 9. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nach Abs. 3, die mindestens dreijährig war, nachgewiesen wird.
+(2) Die im Abs. 1 Z 5 und 8 geregelten Tätigkeiten dürfen, vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet, nicht vor mehr als zehn Jahren beendet worden sein.
+(3) Ausbildungen nach Abs. 1 Z 6, 7 und 9 sind:
 - 1. der erfolgreiche Abschluss der Studienrichtung Elektrotechnik oder eines fachlich einschlägigen Fachhochschul-Studienganges oder
 - 2. der erfolgreiche Besuch einer im § 1 Z 3 lit. a genannten berufsbildenden höheren Schule oder
 - 3. die erfolgreiche Ablegung der Lehrabschlussprüfung in einem Lehrberuf, dessen schwerpunktmäßige Ausbildung im Bereich der elektrischen Energietechnik liegt, oder
 - 4. der erfolgreiche Besuch einer nicht in Z 2 angeführten Schule, deren schwerpunktmäßige Ausbildung im Bereich der elektrischen Energietechnik liegt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40038615","since":"2003-01-29"} -->
+<!-- {"label":"§ 2","id":"NOR40102600","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zulassungsvoraussetzungen bei eingeschränktem Berechtigungsumfang**
-§ 2. Zur Ausübung des Gewerbes der Elektrotechnik unter Ausschluss der Errichtung von Alarmanlagen entfällt bei den Voraussetzungen gemäß § 1 Abs. 1 Z 2 bis 4 die Notwendigkeit der Absolvierung des in Anlage 2 festgelegten Lehrgangs über sicherheitstechnisches Fachwissen für die Errichtung von Alarmanlagen, bei den Tätigkeiten gemäß § 1 Abs. 1 Z 5 bis 8 die Notwendigkeit einer entsprechenden Tätigkeit betreffend die Errichtung von Alarmanlagen.
+§ 2. Zur Ausübung des Gewerbes der Elektrotechnik unter Ausschluss der Errichtung von Alarmanlagen entfällt bei den Voraussetzungen gemäß § 1 Abs. 1 Z 2 bis 4 die Notwendigkeit der Absolvierung des in Anlage 2 festgelegten Lehrgangs über sicherheitstechnisches Fachwissen für die Errichtung von Alarmanlagen, bei den Tätigkeiten gemäß § 1 Abs. 1 Z 5 bis 9 die Notwendigkeit einer entsprechenden Tätigkeit betreffend die Errichtung von Alarmanlagen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40038616","since":"2003-01-29"} -->
@@ -60,9 +61,9 @@ language_status: "official"
   - c) eine mindestens zweijährige fachliche Tätigkeit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40038617","since":"2003-01-29"} -->
+<!-- {"label":"§ 4","id":"NOR40102601","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
-§ 4. Zur Ausübung des Gewerbes der Elektrotechnik eingeschränkt auf die Errichtung von Alarmanlagen entfällt bei den Voraussetzungen gemäß § 1 Abs. 1 Z 2 bis 4 die Notwendigkeit der Absolvierung des in Anlage 1 festgelegten Lehrgangs über elektrotechnische Sicherheitsvorschriften, bei den Tätigkeiten gemäß § 1 Abs. 1 Z 5 bis 8 die Notwendigkeit fachlicher Tätigkeiten, ausgenommen solche betreffend die Errichtung von Alarmanlagen. Zusätzlich kann die fachliche Qualifikation für die solcherart eingeschränkte Gewerbeausübung auch durch folgende Belege erbracht werden:
+§ 4. Zur Ausübung des Gewerbes der Elektrotechnik eingeschränkt auf die Errichtung von Alarmanlagen entfällt bei den Voraussetzungen gemäß § 1 Abs. 1 Z 2 bis 4 die Notwendigkeit der Absolvierung des in Anlage 1 festgelegten Lehrgangs über elektrotechnische Sicherheitsvorschriften, bei den Tätigkeiten gemäß § 1 Abs. 1 Z 5 bis 9 die Notwendigkeit fachlicher Tätigkeiten, ausgenommen solche betreffend die Errichtung von Alarmanlagen. Zusätzlich kann die fachliche Qualifikation für die solcherart eingeschränkte Gewerbeausübung auch durch folgende Belege erbracht werden:
 - 1. Zeugnisse über
   - a) den erbrachten Befähigungsnachweis für das Handwerk der Mechatroniker für Maschinen- und Fertigungstechnik oder für das Handwerk der Mechatroniker für Büro und EDV-Systemtechnik oder für das Handwerk der Kommunikationselektronik oder für das Handwerk der Schlosser und
   - b) den erfolgreichen Abschluss des in der Anlage 2 festgelegten Lehrganges über sicherheitstechnisches Fachwissen für die Errichtung von Alarmanlagen oder

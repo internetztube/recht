@@ -13,11 +13,11 @@ language_status: "official"
 # Fremdenführer-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038629","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40102678","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
 **Zugangsvoraussetzung**
 § 1. (1) Die fachliche Qualifikation zum Gewerbe der Fremdenführer (§ 94 Z 21 GewO 1994) wird durch Zeugnisse über den erfolgreichen Abschluss des in der Anlage festgesetzten Lehrganges für Fremdenführer und die erfolgreich abgelegte Befähigungsprüfung erbracht.
-(2) Vom Abschluss der Gegenstände „Rechtskunde” und „Grundzüge der Wirtschafts- und Sozialkunde einschließlich Rechnungswesen und Betriebswirtschaft” des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer die erfolgreiche Ablegung der Unternehmerprüfung oder das Vorliegen der Voraussetzungen für deren Entfall auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 oder den erfolgreichen Abschluss einer der folgenden Studienrichtungen nachweist:
+(2) Vom Abschluss der Gegenstände „Rechtskunde” und „Grundzüge der Wirtschafts- und Sozialkunde einschließlich Rechnungswesen und Betriebswirtschaft” des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer die erfolgreiche Ablegung der Unternehmerprüfung oder das Vorliegen der Voraussetzungen für deren Entfall auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 oder den erfolgreichen Abschluss einer der folgenden Studienrichtungen oder eines fachlich einschlägigen Fachhochschul-Studienganges nachweist:
 - 1. Rechtswissenschaften,
 - 2. Volkswirtschaft,
 - 3. Betriebswirtschaft,
