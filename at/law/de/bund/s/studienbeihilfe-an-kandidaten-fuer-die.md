@@ -13,9 +13,9 @@ language_status: "official"
 # Studienbeihilfe an Kandidaten für die Studienberechtigungsprüfung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12125711","since":"1994-11-26"} -->
+<!-- {"label":"§ 1","id":"NOR40102873","since":"2008-11-29","amended_by":"BGBl. II Nr. 426/2008"} -->
 
-§ 1. (1) Personen, die zur Studienberechtigungsprüfung an Akademien gemäß § 8c des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 642/1994, oder gemäß § 8c des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 647/1994, zugelassen wurden, werden ordentlichen Studierenden der betreffenden Akademie hinsichtlich des Anspruches auf Studienbeihilfe nach dem Studienförderungsgesetz gleichgestellt.
+§ 1. (1) Personen, die zur Studienberechtigungsprüfung an Pädagogischen Hochschulen gemäß dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, oder zu einer dieser Prüfung entsprechenden Prüfung an anerkannten privaten Pädagogischen Hochschulen oder Studiengängen zugelassen wurden, werden ordentlichen Studierenden der betreffenden Pädagogischen Hochschule bzw. der betreffenden anerkannten privaten Pädagogischen Hochschule oder des Studienganges hinsichtlich des Anspruches auf Studienbeihilfe nach dem Studienförderungsgesetzes 1992, BGBl. Nr. 305, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2008, gleichgestellt.
 (2) Die Gleichstellung erfolgt lediglich zur erstmaligen Erlangung der Studienberechtigung für ein ordentliches Studium im Sinne des § 3 Abs. 1 StudFG.
 (3) Als erstes Semester der Gleichstellung gilt frühestens das Semester, in dem der Bewerber zur Studienberechtigungsprüfung zugelassen wurde, und spätestens das auf die Zulassung nächstfolgende Semester. Die Wahl steht dem Bewerber frei.
 
@@ -37,6 +37,7 @@ language_status: "official"
 (2) Wird jedoch in dem auf die Ablegung der Studienberechtigungsprüfung folgenden Semester kein ordentliches Studium aufgenommen, erlischt der Anspruch auf Studienbeihilfe nach dieser Verordnung bereits mit Ende des Monats, in dem das letzte Prüfungsfach der Studienberechtigungsprüfung absolviert wurde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12125715","since":"1994-11-26"} -->
+<!-- {"label":"§ 5","id":"NOR40102874","since":"2008-11-29","amended_by":"BGBl. II Nr. 426/2008"} -->
 
-§ 5. Diese Verordnung ist für Anträge auf Studienbeihilfe ab dem Studienjahr 1994/95 anzuwenden.
+§ 5. (1) Diese Verordnung ist für Anträge auf Studienbeihilfe ab dem Studienjahr 1994/95 anzuwenden.
+(2) § 1 Abs. 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 426/2008 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft und ist für Anträge auf Studienbeihilfe ab dem Studienjahr 2008/09 anzuwenden.
