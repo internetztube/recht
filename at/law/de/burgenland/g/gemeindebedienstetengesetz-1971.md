@@ -535,13 +535,16 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 9. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2005.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40008440","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 47","id":"LBG40008891","since":"2008-11-29","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **§ 47**
-**Inkrafttreten**
-In der Fassung des Gesetzes LGBl. Nr. 27/2008 treten in Kraft:
+**In-Kraft-Treten, Außer-Kraft-Treten**
+(1) In der Fassung des Gesetzes LGBl. Nr. 27/2008 treten in Kraft:
 - 1. § 3 Abs. 3 und § 38 Abs. 3 mit 1. Jänner 2006,
 - 2. der Titel, die Überschrift des I. Teils, § 1, § 3 Abs. 1 und 2, §§ 4, 5, die Überschrift zu § 6, § 6 Abs. 1, 2, 3 und 4, § 7 Abs. 1, §§ 8, 9, 10 Abs. 3, §§ 11 bis 18, § 19 samt Überschrift, § 20 Abs. 2, § 22 Abs. 1, 2 und 3, § 23 Abs. 2, §§ 25, 26, 27 Abs. 2, § 29 samt Überschrift, § 32 Abs. 1a, 1b und 2, § 33 Abs. 1, § 34 Abs. 1 und 3, § 35 Abs. 1, 3 und 4, die Überschrift zu § 36, § 36 Abs. 1 und 2, § 37 Abs. 1, 3 und 4, § 38 Abs. 1, 2 und 4 und die Überschrift zu § 38, die Überschrift des 2. Abschnitts des IV. Teils, § 41, § 42 Abs. 2, § 46, § 47 sowie der Entfall des § 39 Abs. 2 und 3, des § 30 und des § 45 mit 1. Jänner 2007.
+(2) Hinsichtlich des In-Kraft-Tretens des Gesetzes LGBl. Nr. 88/2008 wird Folgendes festgelegt:
+- 1. § 18 Abs. 1 Z 2, § 18 Abs. 3, § 22 Abs. 2 lit. a bis c und Abs. 3 sowie § 36 Abs. 1 und 2 treten mit 1. Jänner 2007 in Kraft,
+- 2. § 46 Z 7 und 8 tritt mit 1. Jänner 2009 in Kraft; gleichzeitig tritt § 4 Abs. 4 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
