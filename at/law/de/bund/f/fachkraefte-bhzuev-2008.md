@@ -13,7 +13,7 @@ language_status: "official"
 # Fachkräfte-BHZÜV 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099627","since":"2008-07-01","amended_by":"BGBl. II Nr. 224/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40102507","since":"2008-12-01","amended_by":"BGBl. II Nr. 395/2008"} -->
 
 § 1. Für Fachkräfte, die den Übergangsbestimmungen zur EU-Arbeitnehmerfreizügigkeit unterliegen (§ 32a AuslBG), dürfen über die Bundeshöchstzahl (§ 12a Abs. 1 AuslBG) hinaus Beschäftigungsbewilligungen erteilt werden, wenn sie über eine der beantragten Tätigkeit entsprechende abgeschlossene Berufsausbildung in einem der folgenden Berufe verfügen:
 Maurer/innen
@@ -44,12 +44,22 @@ GWH-Installateur(e)innen
 Schweißer/innen
 Kraftfahrzeugmechaniker/innen
 Elektroinstallateur(e)innen, -monteur(e)innen
-Baugeräte- und Kranführer/innen Servicestationsarbeiter/innen Bautechniker/innen mit mittlerer Ausbildung Bautechniker/innen mit höherer Ausbildung
+Baugeräte- und Kranführer/innen
+Servicestationsarbeiter/innen
+Bautechniker/innen mit mittlerer Ausbildung
+Bautechniker/innen mit höherer Ausbildung
 Maschinenbauingenieur(e)innen mit mittlerer Ausbildung
 Maschinenbauingenieur(e)innen mit höherer Ausbildung
 Starkstromtechniker/innen mit mittlerer Ausbildung
-Starkstromtechniker/innen mit höherer Ausbildung Heizungstechniker/innen mit mittlerer Ausbildung Heizungstechniker/innen mit höherer Ausbildung Verkaufstechniker/innen
-Datentechniker/innen mit mittlerer Ausbildung Datentechniker/innen mit höherer Ausbildung Servicetechniker/innen mit mittlerer Ausbildung Servicetechniker/innen mit höherer Ausbildung Triebfahrzeugführer/innen
+Starkstromtechniker/innen mit höherer Ausbildung
+Heizungstechniker/innen mit mittlerer Ausbildung
+Heizungstechniker/innen mit höherer Ausbildung
+Verkaufstechniker/innen
+Datentechniker/innen mit mittlerer Ausbildung
+Datentechniker/innen mit höherer Ausbildung
+Servicetechniker/innen mit mittlerer Ausbildung
+Servicetechniker/innen mit höherer Ausbildung
+Triebfahrzeugführer/innen
 Flughafenarbeiter/innen und Dispatcher/innen
 Fahrzeugfertiger/in
 Augenoptiker/innen
@@ -71,6 +81,8 @@ Projekt- und Servicetechniker/innen
 Werkstoffprüfer/innen
 Kalkulanten/innen
 Lohn- und Gehaltsverrechner/innen
+Isolierer/innen
+Kaffee- und andere Nahrungsmittelhersteller/innen
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40102508","since":"2008-11-19","amended_by":"BGBl. II Nr. 395/2008"} -->
