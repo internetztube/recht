@@ -13,13 +13,14 @@ language_status: "official"
 # Verbrauchsteuerbefreiungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12054356","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40102706","since":"2008-12-01","amended_by":"BGBl. II Nr. 405/2008"} -->
 
 § 1. (1) Verbrauchsteuerpflichtige Waren, die aus einem Drittland in das Steuergebiet im Sinne der Verbrauchsteuergesetze eingeführt werden, sind, soweit in den §§ 2 bis 5 nicht anderes bestimmt ist, von den Verbrauchsteuern befreit, wenn sie bei einer Einfuhr in das Zollgebiet der Gemeinschaft nach
 - 1. der Verordnung (EWG) Nr. 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen, ABl. EG Nr. L 105 S. 1, und den zu ihrer Durchführung erlassenen Rechtsvorschriften,
 - 2. der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften, ABl. EG Nr. L 302 S. 1, und den zu ihrer Durchführung erlassenen Rechtsvorschriften,
 - 3. dem Zollrechts-Durchführungsgesetz, BGBl. Nr. 659/1994,
 zollfrei sind.
+(1a) Verbrauchsteuerpflichtige Waren, die aus einem Drittland in das Steuergebiet im Sinne der Verbrauchsteuergesetze eingeführt werden, sind von den Verbrauchsteuern befreit, wenn ihre Einfuhr nach § 6 Abs. 5 und 6 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, steuerfrei ist.
 (2) Soweit in den §§ 4 und 5 dieser Verordnung nicht anderes bestimmt ist, treten für die Befreiung von den Verbrauchsteuern an die Stelle des Zollgebietes der Gemeinschaft das Steuergebiet im Sinne der Verbrauchsteuergesetze, an die Stelle eines Drittlandes jedes Land, auf das die Richtlinie 92/12/EWG des Rates vom 25. Februar 1992 über das allgemeine System, den Besitz, die Beförderung und die Kontrolle verbrauchsteuerpflichtiger Waren, ABl. EG Nr. L 76 S. 1, keine Anwendung findet.
 
 ## § 2
@@ -39,18 +40,9 @@ zollfrei sind.
 § 3. Bei der Einfuhr von Waren zu Prüfungs-, Analyse- oder Versuchszwecken gemäß Artikel 100 bis 106 der in § 1 Abs. 1 Z 1 genannten Verordnung ist Mineralöl von der Verbrauchsteuerbefreiung ausgenommen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12056380","since":"1997-07-01","amended_by":"BGBl. II Nr. 162/1997"} -->
+<!-- {"label":"§ 3a","id":"NOR40102707","since":"2008-12-01"} -->
 
-§ 3a. (1) Für Tabakwaren, die im persönlichen Gepäck von Reisenden eingeführt werden, die ihren normalen Wohnsitz im Anwendungsgebiet haben und die über eine Landgrenze zu anderen Staaten als den Mitgliedstaaten der Europäischen Union und den EFTA-Staaten in das Anwendungsgebiet einreisen, ist die Verbrauchsteuerbefreiung auf
-- 1. 25 Stück Zigaretten oder
-- 2. 5 Stück Zigarren oder
-- 3. 10 Stück Zigarillos (Zigarren mit einem Stückgewicht von höchstens 3 Gramm) oder
-- 4. 25 Gramm Rauchtabak oder
-- 5. eine anteilige Zusammenstellung dieser Waren bis zu 25 Gramm
-beschränkt.
-(2) Absatz 1 gilt nicht für Tabakwaren, die nachweislich im Anwendungsgebiet oder in einem anderen Mitgliedstaat der Europäischen Union im steuerrechtlich freien Verkehr erworben wurden und für die keine Erstattung oder Vergütung der Verbrauchsteuer erfolgte.
-(3) Absatz 1 gilt auch für Tabakwaren, die aus dem schweizerischen Zollausschlußgebiet Samnauntal eingeführt werden.
-(4) Bei der Einfuhr von Tabakwaren ist die Tabaksteuer abweichend von § 9 der Zollrechts-Durchführungsverordnung, BGBl. Nr. 1104/1994, buchmäßig zu erfassen.
+§ 3a. Bei der Einfuhr von Tabakwaren in den Fällen des § 6 Abs. 5 lit. b des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, ist die Tabaksteuer abweichend von § 14 der Zollrechts-Durchführungsverordnung 2004, BGBl. II Nr. 184/2004, buchmäßig zu erfassen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12054359","since":"1995-01-01"} -->
