@@ -976,21 +976,6 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 §94. (1) Unmittelbare Nähe des Betriebssitzes eines Landwirts und des von diesem bewirtschafteten Grundstücks zur Zollgrenze im Sinn des Kapitels I Titel IX und X der Zollbefreiungsverordnung ist dann gegeben, wenn der Betriebssitz nicht mehr als 5 Kilometer von der Zollgrenze entfernt ist und die Fläche des bewirtschafteten Grundstücks innerhalb eines 5 Kilometer tiefen Streifens längs der Zollgrenze liegt.
 (2) Die Einfuhrabgabenfreiheit für Saatgut, Düngemittel und andere Erzeugnisse zur Boden- oder Pflanzenbehandlung gemäß Kapitel I Titel X der Zollbefreiungsverordnung ist nur zu gewähren, wenn und soweit der betreffende Drittstaat Gegenseitigkeit gewährt.
 
-## § 95
-<!-- {"label":"§ 95","id":"NOR40018992","since":"2002-01-01"} -->
-
-§ 95. Bei Einführen von Waren im persönlichen Gepäck von Reisenden gemäß Kapitel I Titel XI der Zollbefreiungsverordnung durch
-- - Personen, die an einem Ort einreisen, der weniger als 15 Kilometer Luftlinie von ihrem normalen Wohnsitz entfernt ist, und deren Reise nachweislich über einen Umkreis von 15 Kilometer Luftlinie um den Ort der Einreise nicht hinausgeführt hat,
-- - Personen, die beruflich oder dienstlich auf gewerblich verwendeten Beförderungsmitteln tätig sind und dabei üblicherweise mehr als einmal im Kalendermonat einreisen,
-- - Grenzarbeitnehmer, die im Rahmen der Ausübung ihrer beruflichen Tätigkeit einreisen,
-ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfreiheit auf folgende Mengen beschränkt:
-  - 1. Tabakwaren:
-25 Stück Zigaretten oder 5 Stück Zigarren oder 10 Stück Zigarillos oder 25 Gramm Rauchtabak oder eine anteilige Zusammenstellung dieser Waren;
-  - 2. Alkohol und alkoholische Getränke:
-    - - destillierte Getränke und Spirituosen mit einem Alkoholgehalt von mehr als 22% vol.; unvergällter Ethylalkohol mit einem Alkoholgehalt von 80% vol. oder mehr: 0,25 Liter;
-    - - destillierte Getränke und Spirituosen, Aperitifs aus Wein oder Alkohol, Taffia, Sake oder ähnliche Getränke mit einem Alkoholgehalt von 22% vol. oder weniger; Schaumweine, Likörweine; nicht schäumende Weine; eine anteilige Zusammenstellung dieser Waren: 1 Liter;
-  - 3. andere als die in Nr. 1 und 2 genannten Waren, soweit deren Wert insgesamt 20 Euro nicht übersteigt, wovon 4 Euro auf Lebensmittel, Bier und nichtalkoholische Getränke entfallen dürfen. Die in Artikel 46 der Zollbefreiungsverordnung festgelegten mengenmäßigen Beschränkungen für Parfums und Toilettewasser dürfen hiebei nicht überschritten werden.
-
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12053900","since":"1995-01-01"} -->
 
