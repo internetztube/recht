@@ -124,8 +124,13 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (5) Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern in den Jahren 2004 bis einschließlich 2006 gilt Abs. 4 und § 3a Abs. 3 mit der Maßgabe, dass der Sondernachlass 4,6 vH beträgt.
 (6) Hausapothekenführende Ärztinnen/Ärzte, für die ein Jahresumsatz nach § 5 in der Fassung vor der Novelle BGBl. II Nr. 629/2003 zum 31. Dezember 2003 in der Höhe bis einschließlich 65 400 Euro festgestellt wurde, haben ab 1. Jänner 2004 einen Sondernachlass in Höhe von 1 vH zu gewähren. Diese Sondernachlassgewährung ist für Umsätze in den Jahren 2004 bis einschließlich 2006 zu gewähren, sofern nicht die Voraussetzung des § 3a Abs. 1 eintritt. Dieser Sondernachlass ist von der ohne Mehrwertsteuer berechneten Endsumme der Rechnungsbeträge vor Abzug der Rezept- und Verordnungsgebühren sowie etwaiger Kostenanteile zu berechnen. Arzneispezialitäten mit einem Apothekeneinstandspreis von mehr als 200 Euro sind von der Nachlassgewährung ausgenommen.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40102875","since":"2008-12-03","amended_by":"BGBl. II Nr. 440/2008"} -->
+
+§ 10a. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern in den Jahren 2009 bis einschließlich 2011 gelten §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 4,02 vH beträgt.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40099092","since":"2008-06-17","amended_by":"BGBl. II Nr. 196/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40102876","since":"2008-12-03","amended_by":"BGBl. II Nr. 440/2008"} -->
 
 § 11. (1) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 34/1993 tritt mit 1. Februar 1993 in Kraft.
 (2) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 399/1993 tritt mit 1. Juli 1993 in Kraft.
@@ -161,6 +166,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (32) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 146/2007 tritt mit 1. Juli 2007 in Kraft.
 (33) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 345/2007 tritt mit 1. Jänner 2008 in Kraft.
 (34) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 196/2008 tritt mit 1. Juli 2008 in Kraft.
+(35) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 440/2008 tritt mit 1. Jänner 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40048939","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
