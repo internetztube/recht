@@ -136,10 +136,11 @@ gilt als erfolgreicher Abschluss der Grundausbildung nach dieser Verordnung.
 (2) Auf Grundausbildungen für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung, die bis zum Ablauf des 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung, BGBl. II Nr. 522/2003, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40090956","since":"2007-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40103101","since":"2008-12-16","amended_by":"BGBl. II Nr. 467/2008"} -->
 
 Schlussbestimmungen
 § 12. (1) Diese Verordnung tritt mit 1. September 2007 in Kraft.
+(1a) Die Promulgationsklausel und § 10, jeweils in der Fassung der Verordnung BGBl. II Nr. 467/2008, treten mit 1. Jänner 2009 in Kraft
 (2) Mit Ablauf des 31. August 2007 tritt die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung, BGBl. II Nr. 522/2003, außer Kraft.
 
 ## Anl. 1
