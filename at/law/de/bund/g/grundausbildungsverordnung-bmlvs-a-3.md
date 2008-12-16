@@ -262,10 +262,11 @@ gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe 
 (2) Auf Grundausbildungen für die Verwendungsgruppe A 3 im Ressortbereich des Bundesministeriums für Landesverteidigung, die bis zum Ablauf des 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 3, BGBl. II Nr. 521/2003, anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40090934","since":"2007-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40103099","since":"2008-12-16","amended_by":"BGBl. II Nr. 466/2008"} -->
 
 Schlussbestimmungen
 § 16. (1) Diese Verordnung tritt mit 1. September 2007 in Kraft.
+(1a) Die Promulgationsklausel und § 10 (Anm.: richtig: § 14), jeweils in der Fassung der Verordnung BGBl. II Nr. 466/2008, treten mit 1. Jänner 2009 in Kraft".
 (2) Mit Ablauf des 31. August 2007 tritt die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 3, BGBl. II Nr. 521/2003, außer Kraft.
 
 ## Anl. 1
