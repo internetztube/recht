@@ -31,37 +31,19 @@ language_status: "official"
 (3) Werden im Zusammenhang mit der Gewährung der vollen freien Station Kostenersätze durch den Arbeitnehmer geleistet, vermindert sich der Betrag von 196,20 Euro um den entsprechenden Anteilswert im Sinne des Abs. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40025087","since":"2001-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40103330","since":"2008-12-17","amended_by":"BGBl. II Nr. 468/2008"} -->
 
-**Wohnraumbewertung**
-§ 2. (1) Der Wert des Wohnraumes, den der Arbeitgeber seinen Arbeitnehmern kostenlos oder verbilligt zur Verfügung stellt, ist mit folgenden Quadratmeterpreisen pro Monat anzusetzen:
-____________________________________________________________________
-Quadratmeterpreise in Euro
-__________________________________________________
-Kategorie 1 Kategorie 2 Kategorie 3
-_________________________________________________
-Dienstwohnungen andere Wohnungen in
-für Hausbesorger Dienstwohnungen Eigenheimen
-Portiere Einfamilien-
-häuser
-____________________________________________________________________
-Baujahr bis 1949 0,94 1,16 1,45
-____________________________________________________________________
-1950 bis 1960 1,23 1,45 1,81
-____________________________________________________________________
-1961 bis 1970 1,45 1,81 2,18
-____________________________________________________________________
-1971 bis 1980 1,67 2,18 2,61
-____________________________________________________________________
-1981 bis 1992 1,96 2,61 3,05
-____________________________________________________________________
-ab 1993 2,10 2,76 3,27
-____________________________________________________________________
-(2) Im Falle einer Generalsanierung gilt das Kalenderjahr des Abschlusses der Sanierung als Baujahr.
-(3) Die Ermittlung des Wohnflächenausmaßes ist nach den Bestimmungen der Wohnbauförderungsgesetze vorzunehmen.
-(4) Die Quadratmeterpreise beinhalten auch die üblichen Betriebskosten. Sind die Betriebskosten vom Dienstnehmer zu bezahlen, ist von den Quadratmeterpreisen ein Abschlag von 20% vorzunehmen. Bei angemieteten Wohnungen sind die Quadratmeterpreise der um 25% gekürzten tatsächlichen Miete (samt Betriebskosten) einschließlich der vom Arbeitgeber bezahlten Betriebskosten gegenüberzustellen; der höhere Wert bildet den maßgeblichen Sachbezug.
-(5) Sofern die Heizkosten durch den Arbeitgeber bezahlt werden, ist bei allen Kategorien von Wohnraum ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m2 anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
-(6) Der Heizkostenzuschlag bei angemieteten Objekten ist ungekürzt anzusetzen. Bei angemieteten Wohnungen ist der Heizkostenzuschlag um Beiträge des Arbeitnehmers zu kürzen.
+§ 2. (1) Stellt der Arbeitgeber seinem Arbeitnehmer Wohnraum kostenlos oder verbilligt zur Verfügung, ist als monatlicher Quadratmeterwert der jeweils am 31. Oktober des Vorjahres geltende Richtwert gemäß § 5 des Richtwertgesetzes, BGBl. Nr. 800/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2008, bezogen auf das Wohnflächenausmaß gemäß Abs. 5 anzusetzen. Kostenbeiträge des Arbeitnehmers vermindern den Sachbezugswert.
+(2) Der Quadratmeterwert gemäß Abs. 1 ist auf einen Wohnraum anzuwenden, der hinsichtlich der Ausstattung - unabhängig vom Ausmaß der Nutzfläche - der mietrechtlichen Normwohnung gemäß § 2 des Richtwertgesetzes entspricht.
+(3) Der Wert gemäß Abs. 1 verändert sich folgendermaßen:
+- 1. Für Wohnraum, der den Standard der mietrechtlichen Normwohnung nicht erreicht, ist der Wert gemäß Abs. 1 um 30% zu vermindern.
+- 2. Bei Dienstwohnungen für Hausbesorger, Hausbetreuer und Portiere ist der Wert gemäß Abs. 1 in Verbindung mit Z 1 um 35% zu vermindern.
+(4) Für Wohnraum, dessen um 25% verminderter üblicher Mittelpreis des Verbrauchsortes um mehr als 50% niedriger oder um mehr als 100% höher ist als der sich aus Abs. 1 und 3 ergebende Wert, ist der um 25% verminderte fremdübliche Mietzins anzusetzen.
+(5) Die Ermittlung des Wohnflächenausmaßes ist im Sinne des § 17 Abs. 2 und 3 des Mietrechtsgesetzes BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2006 vorzunehmen.
+(6) Die Quadratmeterwerte beinhalten auch die Betriebskosten im Sinne des § 21 des Mietrechtsgesetzes. Werden die Betriebskosten vom Arbeitnehmer getragen, ist von den Quadratmeterwerten ein Abschlag von 25% vorzunehmen.
+(7) Bei einer vom Arbeitgeber gemieteten Wohnung sind die Quadratmeterwerte gemäß Abs. 1 und 3 der um 25% gekürzten tatsächlichen Miete (samt Betriebskosten, exklusive Heizkosten) einschließlich der vom Arbeitgeber getragenen Betriebskosten gegenüberzustellen; der höhere Wert bildet den maßgeblichen Sachbezug.
+(8) Trägt die Heizkosten der Arbeitgeber, ist ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m² anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
+(9) Trägt der Arbeitgeber bei einer von ihm gemieteten Wohnung die Heizkosten, ist der Sachbezugswert um die auf die Wohnung entfallenden tatsächlichen Heizkosten des Arbeitgebers zu erhöhen. Können die tatsächlichen Kosten nicht ermitteln werden, ist ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m² anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40025088","since":"2001-12-01"} -->
@@ -155,8 +137,12 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059781","since":"2004-12-10","amended_by":"BGBl. II Nr. 467/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40103102","since":"2008-12-17","amended_by":"BGBl. II Nr. 468/2008"} -->
 
-§ 8. Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
+§ 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - - die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
 - - die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2004 enden.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 468/2008 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2008 enden. War vom Arbeitgeber für den Lohnzahlungszeitraum Dezember 2008 ein Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 416/2001 anzusetzen und ist der Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 468/2008 höher als der Sachbezugswert für Dezember 2008, ist für die Kalenderjahre 2009, 2010 und 2011 jeweils der Differenzbetrag zwischen dem Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 468/2008 und dem Sachbezugswert gemäß § 2 der Verordnung in der Fassung BGBl. II Nr. 416/2001 zu ermitteln. Der sich gemäß § 2 Abs. 1 bis 4 ergebende Sachbezugswert vermindert sich
+- - für Lohnzahlungszeiträume des Jahres 2009 um 75% des Differenzbetrages,
+- - für Lohnzahlungszeiträume des Jahres 2010 um 50% des Differenzbetrages und
+- - für Lohnzahlungszeiträume des Jahres 2011 um 25% des Differenzbetrages.
