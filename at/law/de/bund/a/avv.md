@@ -13,37 +13,37 @@ language_status: "official"
 # Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40092995","since":"2008-01-01","amended_by":"BGBl. II Nr. 364/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40103114","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
 
-§ 1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 21g Abs. 4 Z 1 GehG in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 62,54 €.
+§1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß §21g Abs.4 Z1 GehG in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 64,76€.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40092996","since":"2008-01-01","amended_by":"BGBl. II Nr. 364/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40103117","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
 
-Auslandsverwendungszulage
-§ 2. (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
+**Auslandsverwendungszulage**
+§2. (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
 (3) Der Funktionszuschlag beträgt für Beamte an österreichischen Vertretungsbehörden
-- 1. 1 260,23 € bei einer dauernden dienstlichen Verwendung als
+- 1. 1 304,97€ bei einer dauernden dienstlichen Verwendung als
   - a) Leiter einer Botschaft;
   - b) Leiter einer Ständigen Vertretung bei internationalen Organisationen;
   - c) Leiter der Militärvertretung in Brüssel;
-- 2. 1 110,08 € bei einer dauernden dienstlichen Verwendung als
+- 2. 1 149,49€ bei einer dauernden dienstlichen Verwendung als
   - a) Leiter eines Generalkonsulates;
   - b) Leiter des Kulturforums in Budapest, Istanbul, London, New York, Rom oder Warschau;
   - c) Geschäftsträger e. p.;
-- 3. 1 061,61 € bei einer dauernden dienstlichen Verwendung als
+- 3. 1 099,30€ bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an der Botschaft in Berlin, London, Moskau, Paris oder Washington;
   - b) Erstzugeteilter an der Ständigen Vertretung bei der EU in Brüssel oder bei den Vereinten Nationen in New York oder Genf;
-- 4. 873,46 € bei einer dauernden dienstlichen Verwendung als
-  - a) Erstzugeteilter oder Verteidigungsattaché an einer anderen als in Z 3 lit. a genannten Botschaft;
-  - b) Erstzugeteilter an einer anderen als in Z 3 lit. b genannten Ständigen Vertretung bei internationalen Organisationen;
+- 4. 904,47€ bei einer dauernden dienstlichen Verwendung als
+  - a) Erstzugeteilter oder Verteidigungsattaché an einer anderen als in Z3 lit.a genannten Botschaft;
+  - b) Erstzugeteilter an einer anderen als in Z3 lit.b genannten Ständigen Vertretung bei internationalen Organisationen;
   - c) Erstzugeteilter an einem Generalkonsulat;
   - d) Leiter des Kulturforums in Agram, Berlin, Kairo, Mailand, Paris, Prag oder Teheran;
   - e) Chef des Stabes und Stellvertreter des Leiters der Militärvertretung in Brüssel;
   - f) Militärberater in der Verwendungsgruppe M BO 1, Militärattaché oder leitender Planungsoffizier an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - g) Leiter der Rüstungsabteilung an der Militärvertretung in Brüssel;
-- 5. 762,44 € bei einer dauernden dienstlichen Verwendung als
+- 5. 789,51€ bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler mit der Funktion des Erstzugeteilten an einer Botschaft;
   - b) Spezialattaché in der Verwendungsgruppe A 1 an einer Botschaft, einer Ständigen Vertretung bei internationalen Organisationen oder einem Generalkonsulat;
   - c) Erstzugeteilter am Kulturforum in London, New York oder Rom;
@@ -51,71 +51,70 @@ Auslandsverwendungszulage
   - e) Militärberater in der Verwendungsgruppe M BO 2 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - f) Zweitzugeteilter an einer Botschaft oder einem Generalkonsulat;
   - g) zugeteilter Beamter in der Verwendungsgruppe A 1 an einer Ständigen Vertretung bei internationalen Organisationen;
-  - h) Leiter der Konsularabteilung in Bangkok, Belgrad, Budapest, Bukarest, Moskau, Peking, Prag, Rom oder Washington;
+  - h) Leiter der Konsularabteilung in Bangkok, Belgrad, Moskau, Peking, Prag, Rom oder Washington;
   - i) Leiter der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
-  - j) beigeordneter Verteidigungsattaché an einem anderen als in lit. d genannten Dienstort;
+  - j) beigeordneter Verteidigungsattaché an einem anderen als in lit.d genannten Dienstort;
   - k) Planungsoffizier in der Verwendungsgruppe M BO 1 oder Referatsleiter in der Verwendungsgruppe M BO 1 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
-- 6. 645,16 € bei einer dauernden dienstlichen Verwendung als
+- 6. 668,06€ bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 1 an einer Vertretungsbehörde oder einem Kulturforum;
   - b) Planungsoffizier in der Verwendungsgruppe M BO 2 oder Referatsleiter in der Verwendungsgruppe M BO 2 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - c) zugeteilter Offizier in der Verwendungsgruppe M BO 1;
-- 7. 599,25 € bei einer dauernden dienstlichen Verwendung als
+- 7. 620,52€ bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler;
   - b) Leiter einer Konsularabteilung;
   - c) Spezialattaché in der Verwendungsgruppe A 2;
   - d) Stellvertreter des Leiters der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - e) Leiter der Verwaltung der Militärvertretung in Brüssel;
   - f) Diplom-Dolmetscher, Diplom-Übersetzer oder selbstständiger Bibliothekar;
-- 8. 510,42 € bei einer dauernden dienstlichen Verwendung als
+- 8. 528,54€ bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 2;
   - b) zugeteilter Offizier in der Verwendungsgruppe M BO 2;
-  - c) Beamter in der Verwendungsgruppe A 3, A 4 oder A 5 mit besonderen Anforderungen im fremdenrechtlichen Bereich im Rahmen der konsularischen Tätigkeit in Amman, Ankara, Bangkok, Belgrad, Bern, Bogotá, Bukarest, Islamabad, Istanbul, Jakarta, Kairo, Kiew, Lagos, Moskau, New Delhi, Peking, Pretoria, Riyadh, Sarajewo, Shanghai, Skopje, Taipei, Teheran, Tirana, Washington oder Zürich;
-- 9. 436,17 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
-- 10. 393,55 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder
+  - c) Beamter in der Verwendungsgruppe A 3, A 4 oder A 5 mit besonderen Anforderungen im fremdenrechtlichen Bereich im Rahmen der konsularischen Tätigkeit in Abuja, Amman, Ankara, Bangkok, Belgrad, Bern, Bogotá, Bukarest, Islamabad, Istanbul, Jakarta, Kairo, Kiew, Moskau, New Delhi, Peking, Pretoria, Riyadh, Sarajewo, Shanghai, Skopje, Taipei, Teheran, Tirana, Washington oder Zürich;
+- 9. 451,65€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
+- 10. 407,52€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder
 A 5;
-- 11. 187,22 € bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
-- 12. 160,21 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
-Für weitere besondere Verwendungen an österreichischen Vertretungsbehörden oder an anderen Dienststellen im Ausland kann ein Funktionszuschlag mit Bedacht auf die in Z 1 bis 12 angeführten Verwendungen im Einzelfall festgesetzt werden.
+- 11. 193,87€ bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
+- 12. 165,90€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
+Für weitere besondere Verwendungen an österreichischen Vertretungsbehörden oder an anderen Dienststellen im Ausland kann ein Funktionszuschlag mit Bedacht auf die in Z1 bis 12 angeführten Verwendungen im Einzelfall festgesetzt werden.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in
 - 1. Agram, Budapest, Laibach oder Prag: 1 WE;
 - 2. Belgrad, Berlin, Bern, Frankfurt am Main, Krakau, Mailand, München, Padua, Sarajewo, Strassburg, Warschau oder Zürich:
 2 WE;
-- 3. Bonn, Brüssel, Bukarest, Den Haag, Düsseldorf, Genf, Hamburg, Kiew, Kopenhagen, Luxemburg, Lyon, Paris, Rom, Skopje, Sofia,
-Tirana oder Wilna: 3 WE;
+- 3. Bonn, Brüssel, Bukarest, Den Haag, Genf, Hamburg, Kiew, Kopenhagen, Luxemburg, Lyon, Paris, Prishtina, Rom, Shkodra,
+Skopje, Sofia, Tirana oder Wilna: 3 WE;
 - 4. Athen, Barcelona, Helsinki, Istanbul, London, Oslo, Riga,
 Stockholm, Tallinn, Tunis oder Valletta: 4 WE;
 - 5. Algier, Ankara, Dublin, Madrid, Moskau oder Tripolis: 5 WE;
-- 6. Abu Dhabi, Amman, Bagdad, Beirut, Casablanca, Damaskus, Jeddah, Kairo, Kuwait, Lissabon, Nikosia, Rabat, Riyadh, Teheran oder
-Tel Aviv: 6 WE;
-- 7. Abidjan, Addis Abeba, Dakar, Islamabad, Lagos, Maskat,
-Montreal, Nairobi, New Delhi, New York, Ottawa oder Toronto:
-7 WE;
-- 8. Atlanta, Bangkok, Caracas, Chicago, Hanoi, Harare, Havanna, Hongkong, Johannesburg, Kapstadt, Kuala Lumpur, Peking,
-Pretoria, Seoul, Shanghai, Taipei, Tokio oder Washington: 8 WE;
+- 6. Abu Dhabi, Abuja, Amman, Astana, Bagdad, Beirut, Casablanca, Damaskus, Jeddah, Kairo, Kuwait, Lissabon, Nikosia, Rabat,
+Riyadh, Teheran oder Tel Aviv: 6 WE;
+- 7. Addis Abeba, Dakar, Islamabad, Maskat, Montreal, Nairobi,
+New Delhi, New York, Ottawa oder Toronto: 7 WE;
+- 8. Bangkok, Caracas, Chicago, Hanoi, Harare, Havanna, Hongkong, Johannesburg, Kapstadt, Kuala Lumpur, Peking, Pretoria, Seoul,
+Shanghai, Taipei, Tokio oder Washington: 8 WE;
 - 9. Bogota, Brasilia, Buenos Aires, Canberra, Guatemala, Jakarta, Lima, Los Angeles, Manila, Mexiko City, Rio de Janeiro,
 Santiago de Chile, Sao Paulo, Singapur oder Sydney: 9 WE.
-Für in Z 1 bis 9 nicht angeführte Dienstorte ist, sofern die Anspruchsvoraussetzungen des § 21a Z 3 GehG zutreffen, der Zonenzuschlag im Einzelfall festzusetzen.
+Für in Z1 bis 9 nicht angeführte Dienstorte ist, sofern die Anspruchsvoraussetzungen des §21a Z3 GehG zutreffen, der Zonenzuschlag im Einzelfall festzusetzen.
 (5) Der Klimazuschlag beträgt bei einer Verwendung in
-- 1. Ankara, Buenos Aires, Bukarest, Guatemala, Helsinki, Lima, Madrid, Montreal, Peking, Riga, Rom, Santiago de Chile, Seoul, Shanghai, Skopje, Tallinn, Tirana, Tripolis, Valletta,
+- 1. Ankara, Buenos Aires, Bukarest, Guatemala, Helsinki, Lima, Madrid, Montreal, Peking, Riga, Rom, Santiago de Chile, Seoul, Shanghai, Shkodra, Skopje, Tallinn, Tirana, Tripolis, Valletta,
 Washington oder Wilna: 1 WE;
 - 2. Athen, Beirut, Moskau, Ottawa, Rio de Janeiro, Tel Aviv oder
 Tunis: 2 WE;
-- 3. Brasilia, Dakar, Hongkong oder Taipei: 3 WE;
+- 3. Astana, Brasilia, Dakar, Hongkong oder Taipei: 3 WE;
 - 4. Amman, Nikosia oder Teheran: 4 WE;
 - 5. Damaskus, Hanoi oder Havanna: 5 WE;
 - 6. Abu Dhabi, Jakarta, Kairo oder Kuwait: 6 WE;
-- 7. Abidjan, Bagdad, Bangkok, Islamabad, Jeddah, Kuala Lumpur, Manila, Maskat, New Delhi oder Singapur: 7 WE;
-- 8. Lagos oder Riyadh: 8 WE.
-Für die in dieser Verordnung erfassten, jedoch in Z 1 bis 8 nicht angeführten Dienstorte kommt kein Klimazuschlag in Betracht. Für neu hinzu tretende Dienstorte ist, sofern die Anspruchsvoraussetzungen des § 21a Z 4 GehG zutreffen, der Klimazuschlag im Einzelfall festzusetzen.
-(6) Der Härtezuschlag ist, solange die Anspruchsvoraussetzungen des § 21a Z 5 GehG zutreffen, im Ausmaß von 1 bis 10 WE je nach Schwere und Vielfalt der maßgebenden Umstände im Einzelfall festzusetzen.
-(7) Der Krisenzuschlag ist, solange die Anspruchsvoraussetzungen des § 21a Z 6 GehG zutreffen, im Ausmaß von 1 bis 6 WE je nach Schwere des außerordentlichen Ereignisses im Einzelfall festzusetzen.
+- 7. Bagdad, Bangkok, Islamabad, Jeddah, Kuala Lumpur, Manila, Maskat, New Delhi oder Singapur: 7 WE;
+- 8. Abuja oder Riyadh: 8 WE.
+Für die in dieser Verordnung erfassten, jedoch in Z1 bis 8 nicht angeführten Dienstorte kommt kein Klimazuschlag in Betracht. Für neu hinzu tretende Dienstorte ist, sofern die Anspruchsvoraussetzungen des §21a Z4 GehG zutreffen, der Klimazuschlag im Einzelfall festzusetzen.
+(6) Der Härtezuschlag ist, solange die Anspruchsvoraussetzungen des §21a Z5 GehG zutreffen, im Ausmaß von 1 bis 10 WE je nach Schwere und Vielfalt der maßgebenden Umstände im Einzelfall festzusetzen.
+(7) Der Krisenzuschlag ist, solange die Anspruchsvoraussetzungen des §21a Z6 GehG zutreffen, im Ausmaß von 1 bis 6 WE je nach Schwere des außerordentlichen Ereignisses im Einzelfall festzusetzen.
 (8) Der Ehegattenzuschlag beträgt
-- 1. für den an den ausländischen Dienstort mit- oder nachübersiedelten Ehegatten: 2,8 WE zuzüglich 35% der allfälligen Zuschläge nach Abs. 4 bis 7;
+- 1. für den an den ausländischen Dienstort mit- oder nachübersiedelten Ehegatten: 2,8 WE zuzüglich 35% der allfälligen Zuschläge nach Abs.4 bis 7;
 - 2. für den Ehegatten, der bereits vor der Eheschließung mit dem Beamten oder vor dessen Versetzung an den ausländischen Dienstort den Mittelpunkt seiner Lebensinteressen im Empfangsstaat gehabt hat: 2,8 WE.
 Für den Beamten, dem vom Dienstgeber eine aktive Öffentlichkeitsarbeit und Kontaktpflege aufgetragen worden ist, kann nach Maßgabe dieses Auftrages und des Umfanges der Teilnahme des Ehegatten im Einzelfall ein um bis zu 50% des Funktionszuschlages des Beamten höherer Ehegattenzuschlag bemessen werden.
 (9) Der Kinderzuschlag beträgt für jedes Kind
-- 1. vor der Vollendung des 10. Lebensjahres: 1,2 WE zuzüglich 15% der allfälligen Zuschläge nach Abs. 4 bis 7;
-- 2. ab dem vollendeten 10. Lebensjahr: 1,6 WE zuzüglich 20% der allfälligen Zuschläge nach Abs. 4 bis 7.
+- 1. vor der Vollendung des 10. Lebensjahres: 1,2 WE zuzüglich 15% der allfälligen Zuschläge nach Abs.4 bis 7;
+- 2. ab dem vollendeten 10. Lebensjahr: 1,6 WE zuzüglich 20% der allfälligen Zuschläge nach Abs.4 bis 7.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40063671","since":"2005-04-22"} -->
@@ -173,23 +172,24 @@ zwingend erforderlich ist;
 § 7. Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40092997","since":"2008-01-01","amended_by":"BGBl. II Nr. 364/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40103119","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
 
-§ 8. Der Zuschuss zur Vorbeugung vor Tropenkrankheiten beträgt für jeden Familienangehörigen bei einer Verwendung des Beamten in
-- 1. Abidjan, Abu Dhabi, Bagdad, Bangkok, Dakar, Guatemala, Hanoi, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Lagos, Manila, Maskat, New Delhi, Riyadh, Shanghai oder Taipei monatlich 25,01 €;
-- 2. Addis Abeba, Algier, Amman, Beirut, Bogota, Brasilia, Caracas, Damaskus, Harare, Havanna, Kairo, Kuwait, Lima, Mexiko City, Nairobi, Rabat, Rio de Janeiro, Teheran, Tripolis oder Tunis monatlich 14,18 €.
+§8. Der Zuschuss zur Vorbeugung vor Tropenkrankheiten beträgt für jeden Familienangehörigen bei einer Verwendung des Beamten in
+- 1. Abu Dhabi, Abuja, Bagdad, Bangkok, Dakar, Guatemala, Hanoi, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Manila, Maskat, New Delhi, Riyadh, Shanghai oder Taipei monatlich 25,90€;
+- 2. Addis Abeba, Algier, Amman, Beirut, Bogota, Brasilia, Caracas, Damaskus, Harare, Havanna, Kairo, Kuwait, Lima, Mexiko City, Nairobi, Rabat, Rio de Janeiro, Teheran, Tripolis oder Tunis monatlich 14,68€.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40063676","since":"2005-04-22"} -->
+<!-- {"label":"§ 9","id":"NOR40103120","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
 
-Ausstattungszuschuss
+**Ausstattungszuschuss**
 § 9. (1) Der Ausstattungszuschuss beträgt
 - 1. für Beamte in der Verwendungsgruppe A 1 oder einer gleichwertigen Verwendungsgruppe: 35,0 WE zuzüglich 12,3 WE für den Ehegatten und 2,6 WE für jedes Kind;
 - 2. für Beamte in der Verwendungsgruppe A 2 oder einer gleichwertigen Verwendungsgruppe: 26,3 WE zuzüglich 9,2 WE für den Ehegatten und 2,6 WE für jedes Kind;
 - 3. für Beamte in den Verwendungsgruppen A 3 bis A 7 oder einer gleichwertigen Verwendungsgruppe: 17,5 WE zuzüglich 6,1 WE für den Ehegatten und 2,6 WE für jedes Kind.
 (2) Der Ausstattungszuschuss erhöht sich im Falle der Versetzung
-- 1. nach Helsinki, Moskau, Ottawa, Riga, Tallinn oder Wilna um 12% oder
-- 2. an einen im § 2 Abs. 5 Z 4 bis 8 genannten Dienstort um 16% des sich nach Abs. 1 ergebenden Ausmaßes.
+- 1. nach Astana, Helsinki, Moskau, Ottawa, Riga, Tallinn oder Wilna um 12% oder
+- 2. an einen im § 2 Abs. 5 Z 4 bis 8 genannten Dienstort um 16%
+des sich nach Abs. 1 ergebenden Ausmaßes.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40063677","since":"2005-04-22"} -->
@@ -206,37 +206,36 @@ Ausstattungszuschuss
 Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulveranstaltungen, Verpflegung, Versicherungen, Überweisungsgebühren) stellen keinen anspruchsbegründenden Aufwand dar.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40063678","since":"2005-04-22"} -->
+<!-- {"label":"Anl. 1","id":"NOR40103122","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
 
-Anlage
-zu § 4
-Verfahren zur Feststellung
-der Angemessenheit einer Wohnung und der Höhe des
-Wohnkostenzuschusses
+**Anlage**
+**zu §4**
+**Verfahren zur Feststellung**
+der Angemessenheit einer Wohnung und der Höhe des Wohnkostenzuschusses
 Die Beurteilung der Angemessenheit einer Wohnung in Bezug auf ihre Art, Lage, Größe und Ausstattung erfolgt anhand des folgenden Bewertungsverfahrens, welches zur Gewährleistung einer größtmöglichen Objektivität und weltweiten Gleichbehandlung aller im Ausland verwendeten Beamten als reines Rechenverfahren ausgelegt ist. Um neben der Wohnfläche auch alle anderen Gesichtspunkte, die für eine umfassende Bewertung einer Wohnung maßgebend sind, auf einen gemeinsamen Nenner bringen zu können, gilt als Recheneinheit 1 Punkt. Dieser entspricht, soweit es sich um Wohnräume handelt, 1 m² Wohnfläche; in Relation dazu sind je nach ihrer Bedeutung auch alle übrigen Bewertungsaspekte in Punkten ausgedrückt:
 - 1. Feststellung des objektivierten Wohnbedarfes (Vorgabepunkte)
 Der objektivierte Wohnbedarf beträgt
 60 Punkte für den Beamten,
 21 Punkte für seinen Ehegatten, für den er Anspruch auf
-Ehegattenzuschlag gemäß § 21a Z 7 GehG
+Ehegattenzuschlag gemäß §21a Z7 GehG
 hat, und
 12 Punkte für jedes Kind, für das er Anspruch auf Kinderzuschlag
-gemäß § 21a Z 8 GehG hat.
+gemäß §21a Z8 GehG hat.
 Hinzu treten auf Grund der besonderen Lebens- und Wohnverhältnisse am ausländischen Dienstort
 30 Punkte (Ortsklasse I) bei einer Verwendung in allen Orten, die
 nicht ausdrücklich einer höheren Ortsklasse zugeordnet sind;
-70 Punkte (Ortsklasse II) bei einer Verwendung in Ankara, Bangkok,
-Bogotá, Brasilia, Buenos Aires, Bukarest, Caracas, Dakar, Guatemala, Hanoi, Havanna, Istanbul, Kairo, Kiew, Lima, Mexiko, Moskau, Peking, Rio de Janeiro, Santiago de Chile, Seoul, Shanghai, Sofia, Taipei, Tel Aviv, Tirana oder Tunis;
-120 Punkte (Ortsklasse III) bei einer Verwendung in Abidjan, Abu
-Dhabi, Addis Abeba, Algier, Amman, Bagdad, Beirut, Damaskus, Harare, Islamabad, Jakarta, Kapstadt, Kuala Lumpur, Kuwait, Lagos, Manila, Maskat, Nairobi, New Delhi, Pretoria, Rabat, Riyadh, Teheran oder Tripolis.
+70 Punkte (Ortsklasse II) bei einer Verwendung in Ankara, Astana,
+Bangkok, Bogotá, Brasilia, Buenos Aires, Bukarest, Caracas, Dakar, Guatemala, Hanoi, Havanna, Istanbul, Kairo, Kiew, Lima, Mexiko, Moskau, Nikosia, Peking, Rio de Janeiro, Santiago de Chile, Seoul, Shanghai, Shkodra, Sofia, Taipei, Tel Aviv, Tirana oder Tunis;
+120 Punkte (Ortsklasse III) bei einer Verwendung in Abu Dhabi,
+Abuja, Addis Abeba, Algier, Amman, Bagdad, Beirut, Damaskus, Harare, Islamabad, Jakarta, Kapstadt, Kuala Lumpur, Kuwait, Manila, Maskat, Nairobi, New Delhi, Pretoria, Rabat, Riyadh, Teheran oder Tripolis.
 Die Zuordnung neu auftretender Dienstorte in die Ortsklasse kann nach Maßgabe der jeweiligen besonderen Lebens- und Wohnverhältnisse im Einzelfall erfolgen.
-Der objektivierte Wohnbedarf erhöht sich bei Zutreffen der Voraussetzungen des § 21c Abs. 1 Z 3 GehG
+Der objektivierte Wohnbedarf erhöht sich bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG
 weiters um
-90 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 1 und 2;
-45 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 3 und 4;
-40 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 5 lit. a bis e;
-25 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 5 lit. f bis k;
-20 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 6 und 7 lit. a bis d. Im Falle einer anderen als im § 2 Abs. 3 Z 1 bis 12 aufgezählten Verwendung kann bei Zutreffen der Voraussetzungen des § 21c Abs. 1 Z 3 GehG ein allenfalls erforderlicher erweiterter Raumbedarf mit Bedacht auf die aufgezählten Verwendungen im Einzelfall festgesetzt werden.
+90 Punkte für Verwendungen gemäß §2 Abs.3 Z1 und 2;
+45 Punkte für Verwendungen gemäß §2 Abs.3 Z3 und 4;
+40 Punkte für Verwendungen gemäß §2 Abs.3 Z5 lit.a bis e;
+25 Punkte für Verwendungen gemäß §2 Abs.3 Z5 lit.f bis k;
+20 Punkte für Verwendungen gemäß §2 Abs.3 Z6 und 7 lit.a bis d. Im Falle einer anderen als im §2 Abs.3 Z1 bis 12 aufgezählten Verwendung kann bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG ein allenfalls erforderlicher erweiterter Raumbedarf mit Bedacht auf die aufgezählten Verwendungen im Einzelfall festgesetzt werden.
 ____________________________________________________________________
 Objektivierter Wohnbedarf Vorgabe
 ____________________________________________________________________
@@ -246,8 +245,8 @@ Kind(er) (Anzahl: ___ x 12 Punkte) ___ Punkte
 ____________________________________________________________________
 Ortsklasse I, II oder III (30, 70 oder 120 Punkte) ___ Punkte
 ____________________________________________________________________
-allfälliger Raumbedarf gemäß § 21c
-Abs. 1 Z 3 GehG (90, 45, 40, 25, 20
+allfälliger Raumbedarf gemäß §21c
+Abs.1 Z3 GehG (90, 45, 40, 25, 20
 oder 0 Punkte) ___ Punkte
 ____________________________________________________________________
 ___ Punkte
