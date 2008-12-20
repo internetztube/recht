@@ -20,23 +20,25 @@ language_status: "official"
 (2) Dieser Verordnung unterliegen die im Anhang dieser Verordnung erfaßten Stoffe in Substanz sowie, soweit nicht auf psychotrope Stoffe in Substanz Bezug genommen wird, Zubereitungen, die psychotrope Stoffe enthalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12141458","since":"1998-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40103166","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
 Erzeugung, Verarbeitung, Umwandlung, Erwerb, Besitz und Abgabe
-§ 2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen ist, außer in den im § 30 Abs. 2 Z 1 Suchtmittelgesetz angeführten Fällen des Erwerbes und Besitzes und sofern die §§ 6 und 7 nicht anderes bestimmen, unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen nur nach Maßgabe einer Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales gestattet.
-(2) Bewilligungen gemäß Abs. 1 dürfen, soweit Abs. 3 nicht anderes bestimmt, nur Gewerbetreibenden mit einer Berechtigung zur Herstellung, Abfüllung oder Abpackung von Arzneimitteln gemäß § 213 Abs. 1 Z 1 Gewerbeordnung 1994 sowie Gewerbetreibenden mit einer Berechtigung zum Großhandel mit Arzneimitteln gemäß § 213 Abs. 1 Z 5 Gewerbeordnung 1994 und jeweils nur im notwendigen Umfang erteilt werden.
-(3) Bewilligungen zur Erzeugung, Verarbeitung, zum Erwerb und Besitz von psychotropen Stoffen können unbeschadet des Abs. 2 auch Personen erteilt werden, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind, sofern hiefür ein psychotroper Stoff benötigt wird (§ 6 Abs. 5 Suchtmittelgesetz).
-(4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs. 2 oder 3 ist beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis 30. September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
+§2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen ist, außer in den im §30 Abs.3 Z1 Suchtmittelgesetz angeführten Fällen des Erwerbes und Besitzes und, sofern die §§6 und 7 nicht anderes bestimmen, unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen nur nach Maßgabe einer Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend gestattet.
+(2) Bewilligungen gemäß Abs.1 dürfen, soweit Abs.3 nicht anderes bestimmt, nur Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß §94 Z32 der Gewerbeordnung und jeweils nur im notwendigen Umfang erteilt werden.
+(3) Bewilligungen zur Erzeugung, Verarbeitung, zum Erwerb und Besitz von psychotropen Stoffen können unbeschadet des Abs.2 auch Personen erteilt werden, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind, sofern hiefür ein psychotroper Stoff benötigt wird (§6 Abs.5 Suchtmittelgesetz).
+(4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs.2 oder 3 ist beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis 30.September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
 - 1. die Firma sowie die Anschrift des Antragstellers,
 - 2. den Nachweis der gewerberechtlichen Berechtigung, auf Grund derer der Antragsteller seine Tätigkeit ausübt,
-- 3. die Benennung eines Verantwortlichen im Sinne des § 9 Verwaltungsstrafgesetz 1991,
+- 2a. bei Anträgen gemäß Abs.2 den Nachweis einer gültigen Bewilligung gemäß §63 Abs.1 des Arzneimittelgesetzes (BGBl. Nr.185/1983);
+- 2b. jener psychotrope Stoff bzw. eine Auflistung jener psychotropen Stoffe, für den bzw. die um Bewilligung eingekommen wird, einschließlich des Zwecks (der Zwecke) gemäß Abs.2 oder 3, für den (die) der psychotrope Stoff benötigt wird;
+- 3. die Benennung eines Verantwortlichen im Sinne des §9 Verwaltungsstrafgesetz1991,
 - 4. die Art und den Verwendungszweck der psychotropen Stoffe sowie eine schätzungsweise Zusammenstellung jener psychotropen Stoffe, deren Einfuhr oder Erzeugung im folgenden Kalenderjahr beabsichtigt ist,
 - 5. bei Erzeugung, Verarbeitung oder Umwandlung von psychotropen Stoffen eine kurze Beschreibung der Arbeitsvorgänge und die Nennung der Ausgangsstoffe und Endprodukte,
 - 6. eine Beschreibung des Standortes des Betriebes und der Lagerstätte(n) einschließlich der Sicherungsmaßnahmen gegen unbefugte Entnahme der psychotropen Stoffe.
 (5) Die Bewilligung wird jeweils bis zum Ende des nächstfolgenden Kalenderjahres erteilt.
 (6) Die Bewilligung ist zu versagen, wenn
 - 1. kein Bedarf für einen psychotropen Stoff gegeben ist,
-- 2. ein Verantwortlicher (Abs. 4 Z 3) nicht benannt ist oder
+- 2. ein Verantwortlicher (Abs.4 Z3) nicht benannt ist oder
 - 3. Tatsachen vorliegen, aus denen sich begründete Bedenken ergeben, daß der Verantwortliche seine Aufabe (Anm.: richtig: Aufgabe) nicht uneingeschränkt erfüllen kann, oder
 - 4. Tatsachen vorliegen, aus denen sich sonstige erhebliche Bedenken hinsichtlich der Zuverlässigkeit des Verantwortlichen, des Antragstellers, seines gesetzlichen Vertreters oder bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten ergeben, oder
 - 5. keine ausreichenden Sicherungen gegen unbefugte Entnahmen von psychotropen Stoffen vorhanden sind oder
@@ -58,9 +60,9 @@ erteilt werden.
 §4. Personen, denen eine Bewilligung gemäß §2 erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales jede Änderung der im §2 Abs.4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der psychotropen Stoffe, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person oder in der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12141461","since":"1998-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40103168","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
-§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen psychotrope Stoffe nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung, Abfüllung oder Abpackung von Arzneimitteln gemäß § 213 Abs. 1 Z 1 Gewerbeordnung 1994, an Gewerbetreibende mit einer Berechtigung zum Großhandel mit Arzneimitteln gemäß § 213 Abs. 1 Z 5 Gewerbeordnung 1994, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes (§ 7 Abs. 1) und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, an die Sanitätseinrichtungen des Bundesheeres, an die öffentlichen Apotheken und Anstaltsapotheken sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
+§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen psychotrope Stoffe nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an die Sanitätseinrichtungen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
 (2) Den im § 2 Abs. 3 Genannten ist die Inverkehrsetzung von psychotropen Stoffen oder der unter Verwendung eines psychotropen Stoffes hergestellten Erzeugnisse, sofern eine Rückgewinnung von psychotropen Stoffen durch leicht anwendbare Mittel möglich ist, nicht gestattet (§ 6 Abs. 7 Suchtmittelgesetz).
 
 ## § 6
@@ -73,41 +75,43 @@ erteilt werden.
 (5) Die für die Ausstellung der Bestätigung gemäß Abs.2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit psychotropen Stoffen zu überwachen und dem Bundesministerium für Arbeit, Gesundheit und Soziales auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Arbeit, Gesundheit und Soziales von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs.1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12141463","since":"1998-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40103170","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
-§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes der Bundesgendarmerie, der Bundespolizeidirektionen, des Bundesministeriums für Inneres, die Organe der Zollwache sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
-(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales, als sie diese für die ärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
+§7. (1) Die Organe des öffentlichen Sicherheitsdienstes der Bundesgendarmerie, der Bundespolizeidirektionen, des Bundesministeriums für Inneres, die Organe der Zollwache sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
+(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
+(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie diese für die notärztliche Tätigkeit benötigen.
 (3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales.
-(4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Tierärzte, Dentisten, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher Verschreibung abgegeben worden sind, ist § 2 Abs. 1 nicht anzuwenden.
+(4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Zahnärzte, Dentisten, Tierärzte, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden sind, ist §2 Abs.1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12141464","since":"1998-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40103171","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
-Dokumentation
-§ 8. (1) Erzeuger pharmazeutischer Zubereitungen und Arzneimittelgroßhändler sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen Bezug und Abgabe einschließlich Bezugsquelle und Abnehmer ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
-(2) Die im § 2 Abs. 3 Genannten sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen der Bezug einschließlich der Bezugsquelle ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
-(3) Die Vormerkungen nach den Abs. 1 und 2, die auch automationsunterstützt geführt werden können, sind samt den dazu gehörenden Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Über die Eignung der jeweiligen Vormerkungen entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
-(4) Die öffentlichen Apotheken und Anstaltsapotheken, die ärztlichen und tierärztlichen Hausapotheken, die Krankenanstalten und die Kliniken der Veterinärmedizinischen Universität, ferner die im § 6 genannten Institute und Anstalten haben über den Bezug von psychotropen Stoffen in Substanz für den Zeitraum von drei Jahren derart genaue Vormerkungen zu führen, daß sie den Behörden über Verlangen hierüber Auskünfte erteilen können. Abs. 3 zweiter bis vierter Satz ist anzuwenden.
+**Dokumentation**
+§8. (1) Erzeuger pharmazeutischer Zubereitungen und Arzneimittelgroßhändler sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen Bezug und Abgabe einschließlich Bezugsquelle und Abnehmer ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
+(2) Die im §2 Abs.3 Genannten sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen der Bezug einschließlich der Bezugsquelle ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
+(3) Die Vormerkungen nach den Abs.1 und 2, die auch automationsunterstützt geführt werden können, sind samt den dazu gehörenden Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Über die Eignung der jeweiligen Vormerkungen entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
+(4) Die öffentlichen Apotheken und Anstaltsapotheken, die ärztlichen und tierärztlichen Hausapotheken, die Krankenanstalten, die organisierten Notarztdienste und die Kliniken der veterinärmedizinischen Universität, ferner die in §6 genannten Institute und Anstalten haben über den Bezug von psychotropen Stoffen in Substanz für den Zeitraum von drei Jahren derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen hierüber Auskünfte erteilen können. Abs.3 zweiter bis vierter Satz ist anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12141465","since":"1998-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40103173","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
-Nachweisungen
-§ 9. (1) Die im § 2 Abs. 2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31. Jänner jeden Jahres dem Bundesministerium für Arbeit, Gesundheit und Soziales in dreifacher Ausfertigung Nachweisungen über den Verkehr mit psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung im abgelaufenen Kalenderjahr vorzulegen. Die im § 2 Abs. 3 Genannten haben bis zum 31. Jänner jeden Jahres dem Bundesministerium für Arbeit, Gesundheit und Soziales in dreifacher Ausfertigung Nachweisungen über den Bezug von psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung im abgelaufenen Kalenderjahr vorzulegen.
-(2) Die Nachweisungen gemäß Abs. 1 haben folgende Angaben zu enthalten:
+**Nachweisungen**
+§9. (1) Die im §2 Abs.2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31.Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Verkehr mit psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung im abgelaufenen Kalenderjahr vorzulegen. Die im §2 Abs.3 Genannten haben bis zum 31.Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Bezug von psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen.
+(2) Die Nachweisungen gemäß Abs.1 haben folgende Angaben zu enthalten:
 - 1. den Namen oder die Firma und den Standort,
 - 2. den Bestand an psychotropen Stoffen,
 - 3. die Verwendung der psychotropen Stoffe,
 - 4. den Bezug von psychotropen Stoffen einschließlich der Einfuhren nach Österreich sowie
-- 5. bei Erzeugern und Arzneimittelgroßhändlern (§ 2 Abs. 2) auch die Abgänge an psychotropen Stoffen einschließlich der Ausfuhr aus Österreich.
+- 5. bei Erzeugern und Arzneimittelgroßhändlern (§2 Abs.2) auch die Abgänge an psychotropen Stoffen einschließlich der Ausfuhr aus Österreich.
 (3) Für die Nachweisungen sind die hiefür vom Bundesministerium für Arbeit, Gesundheit und Soziales aufgelegten Formblätter zu verwenden.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit, Familie und Jugend bis längstens 10.Juni jeden Jahres die zur Berichterstattung über psychotrope Stoffe an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12141466","since":"1998-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40103174","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
-Ärztliche Behandlung, Verschreibung und Abgabe
-§ 10. (1) Arzneimittel, die psychotrope Stoffe enthalten, dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen oder veterinärmedizinischen Wissenschaft verschrieben, abgegeben oder im Rahmen einer ärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
-(2) Der Arzt darf pro Verschreibung höchstens den sich aus der Fachinformation ergebenden Bedarf für zwei Monate, den der Patient hinsichtlich eines Arzneimittels, das einen psychotropen Stoff enthält, hat, in der hiefür in Betracht kommenden Packungsgröße verschreiben. Erweisen sich diese Mengen für einen Patienten als unzureichend, so ist die Verschreibung vom Arzt durch den Vermerk „necesse est'' zu kennzeichnen.
+**Behandlung, Verschreibung und Abgabe**
+§ 10. (1) Arzneimittel, die psychotrope Stoffe enthalten, dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder veterinärmedizinischen Wissenschaft verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
+(2) Der Arzt oder Zahnarzt darf pro Verschreibung höchstens den sich aus der Fachinformation ergebenden Bedarf für zwei Monate, den der Patient hinsichtlich eines Arzneimittels, das einen psychotropen Stoffe enthält, hat, in der hiefür in Betracht kommenden Packungsgröße verschreiben. Erweisen sich diese Mengen für einen Patienten als unzureichend, so ist die Verschreibung vom Arzt oder Zahnarzt durch den Vermerk „necesse est“ zu kennzeichnen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12141467","since":"1998-01-01"} -->
@@ -231,10 +235,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 21. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40062276","since":"2005-02-18","amended_by":"BGBl. II Nr. 40/2005"} -->
+<!-- {"label":"Anl. 1","id":"NOR40103175","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
 
-Anhang
-- 1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+**Anhang**
+1.Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 Amobarbital
 Butalbital
 Cathin; (+)-Norpseudoephedrin
@@ -242,9 +246,8 @@ Cyclobarbital
 Flunitrazepam
 Glutethimid
 Pentobarbital
-die Salze der unter 1. angeführten Stoffe, falls das Bestehen
-solcher Salze möglich ist
-- 2. Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+die Salze der unter 1. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
+2.Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 Allobarbital
 Alprazolam
 Amfepramon
@@ -307,4 +310,4 @@ Tetrazepam
 Triazolam
 Vinylbital
 Zolpidem
-die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist
+die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
