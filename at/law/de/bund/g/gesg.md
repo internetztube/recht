@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202174","since":"2008-03-20","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40202175","since":"2008-12-20","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -124,9 +124,9 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40096662","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40103169","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
 
-Aufgaben der Agentur
+**Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
 (2) Die Agentur hat zur Verwirklichung des im § 1 und in Abs. 1 genannten Zieles und zum Schutz der Gesundheit der Menschen und des Tierbestandes insbesondere die folgenden Aufgaben zu erfüllen:
 - 1. Untersuchung, Diagnose und Begutachtung im Zusammenhang mit Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten;
@@ -144,7 +144,8 @@ Aufgaben der Agentur
 - 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln, wissenschaftliche Beratung von potentiellen Antragstellern;
 - 14. Untersuchung und Bewertung von Medizinprodukten;
 - 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
-- 16. Untersuchung und Begutachtung von menschlichen Zellen und Geweben nach dem Gewebesicherheitsgesetz.
+- 16. Untersuchung und Begutachtung von menschlichen Zellen und Geweben nach dem Gewebesicherheitsgesetz,
+- 17. Anbau von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke (§ 6a des Suchtmittelgesetzes).
 (3) Die Forschungs- und Informationstätigkeit der Agentur umfasst insbesondere folgende Aufgaben:
 - 1. die Beratung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, insbesondere Risikobewertung und Erstattung von Vorschlägen für das Risikomanagement im Sinne des 1. Hauptstückes;
 - 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung und ihrer gesundheitlichen Auswirkungen oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
@@ -155,7 +156,7 @@ Aufgaben der Agentur
 - 7. die Vorhaltung von Laborkapazitäten für Krisen und Notstandsfälle;
 - 8. die fachliche Zusammenarbeit in nationalen und internationalen Organisationen.
 (4) Die Agentur hat dem Bundesamt für Ernährungssicherheit und dem Bundesamt für Sicherheit im Gesundheitswesen sämtliche erforderliche Mittel zur Wahrnehmung der Aufgaben gemäß §§ 6 und 6a zur Verfügung zu stellen.
-(5) Die Tätigkeiten der Agentur auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
+(5) Die Tätigkeiten der Agentur auf Grund dieses Bundesgesetzes oder des Suchtmittelgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
 (6) Die Agentur hat im Rahmen der ihr übertragenen Aufgaben über Aufforderung des Bundesministers für Gesundheit und Frauen oder des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die folgenden Tätigkeiten zu erbringen:
 - 1. fachliche Stellungnahmen zu Entwürfen von Richtlinien, Verordnungen, Beschlüssen, Empfehlungen oder Mitteilungen der Organe der Europäischen Union und anderer internationaler Organisationen, unbeschadet gleicher Rechte anderer Stellen;
 - 2. Vertretung der fachlichen Stellungnahmen im Rahmen der österreichischen Position in den Einrichtungen der Europäischen Union und in anderen internationalen Organisationen;
@@ -187,14 +188,17 @@ Besondere Grundsätze bei der Aufgabenwahrnehmung
 (6) Die Agentur ist verpflichtet, Befunde, die im Hinblick auf Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten relevant sind, sowie alle sonstigen damit zusammehängenden Informationen den zuständigen Behörden umgehend zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40068998","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40103172","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
 
-Organe der Agentur
+**Organe der Agentur**
 § 10. (1) Die Geschäftsführung der Agentur besteht aus bis zu drei Mitgliedern, die unter Anwendung der Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, zu bestellen sind. Die Funktionsperiode beträgt fünf Jahre. Geht ein Bundesbeamter als Geschäftsführer ein Dienstverhältnis mit der Agentur ein, so ist dieser Bundesbeamte für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Geschäftsführung hat bis Mai 2003 ein Unternehmenskonzept vorzulegen, das der Genehmigung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf. Das Unternehmenskonzept hat insbesondere die von der Agentur angestrebten Strategien und die angestrebte Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und die Finanzierung zu enthalten.
 (2) In Bezug auf Angelegenheiten
-- 1. gemäß § 6a Abs. 1 sowie § 8 Abs. 2 Z 1 bis 7 und Z 13 bis 15, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben, oder
+- 1. gemäß § 6a Abs. 1 sowie § 8 Abs. 2 Z 1 bis 7 und Z 13 bis 17, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben, oder
 - 2. gemäß § 6 Abs. 1 sowie § 8 Abs. 2 Z 8 bis 12, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben,
 sind im Falle der Z 1 dem Bundesminister für Gesundheit und Frauen, im Falle der Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und auf entsprechende Aufforderung alle entsprechenden Unterlagen zu übermitteln. Im Falle des ersten Satzes Z 1 kann der Bundesminister für Gesundheit und Frauen der Geschäftsführung, insbesondere in Erfüllung seines Aufsichtsrechtes, allgemeine Weisungen oder Weisungen im Einzelfall erteilen. Im Falle des ersten Satzes Z 2 kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Geschäftsführung, insbesondere in Erfüllung seines Aufsichtsrechtes, allgemeine Weisungen oder Weisungen im Einzelfall erteilen. Diese Weisungen sind schriftlich zu erteilen und zu begründen.
+(2a) Die Bundesministerin für Gesundheit, Familie und Jugend kann der Agentur oder einer Tochtergesellschaft gemäß § 6a Abs. 1 des Suchtmittelgesetzes hinsichtlich ihrer Aufgaben gemäß § 8 Abs. 2 Z 17 zum Zweck der sicheren Gebarung mit den Cannabispflanzen und dem daraus gewonnenen Cannabis sowie zur Verhinderung deren Missbrauchs Auflagen erteilen oder den Anbau von Cannabispflanzen untersagen und die Vernichtung des Bestandes an Cannabispflanzen oder Cannabis anordnen, wenn
+- 1. kein Bedarf für die Cannabispflanzen oder das Cannabis gegeben ist oder
+- 2. dies zur Sicherheit oder Kontrolle des Verkehrs oder der Gebarung mit den Cannabispflanzen oder dem aus den Cannabispflanzen gewonnenen Cannabis oder wegen internationalen Suchtmittelübereinkommen oder Beschlüssen, Anordnungen oder Empfehlungen supranationaler oder zwischenstaatlicher Einrichtungen zur Kontrolle von Suchtgift geboten ist.
 (3) Es ist ein Aufsichtsrat einzurichten, der aus elf Mitgliedern besteht, von denen
 - 1. drei Mitglieder vom Bundesminister für Gesundheit und Frauen zu bestellen sind,
 - 2. drei Mitglieder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellen sind,
