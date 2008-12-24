@@ -30,7 +30,7 @@ language_status: "official"
 (3) Geräte, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, sind von dieser Verordnung ausgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40086639","since":"2007-03-02","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40103548","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -50,7 +50,7 @@ language_status: "official"
 - 8. „Elektro- und Elektronik-Altgeräte aus privaten Haushalten“ Elektro- und Elektronikgeräte für private Haushalte, die als Abfall anfallen,
 - 9. „Elektro- und Elektronikgeräte für gewerbliche Zwecke“ Elektro- und Elektronikgeräte, die nicht als Elektro- und Elektronikgeräte für private Haushalte gemäß Z 7 gelten,
 - 10. „Elektro- und Elektronik-Altgeräte aus gewerblichen Zwecken“ Elektro- und Elektronik-Altgeräte, die nicht als Elektro- und Elektronik-Altgeräte aus privaten Haushalten gemäß Z 8 gelten,
-- 11. „gefährliche Stoffe oder Zubereitungen“ Stoffe oder Zubereitungen, die gemäß § 3 Abs. 1 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2004, als gefährlich gelten,
+- 11. „gefährliche Stoffe oder Zubereitungen“ Stoffe oder Zubereitungen, die gemäß § 3 Abs. 1 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2006, als gefährlich gelten,
 - 12. „In-Verkehr-Setzen“ die erwerbsmäßige Übergabe eines Elektro- und Elektronikgerätes an eine andere Rechtsperson,
 - 13. „Sammelstellen“ von
   - a) den Gemeinden oder Gemeindeverbänden gemäß § 28a AWG 2002 oder
@@ -95,7 +95,7 @@ Die Übernahme von Elektro- und Elektronik-Altgeräten aus privaten Haushalten, 
 Abs. 1 vorletzter und letzter Satz gilt sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40063862","since":"2005-08-13"} -->
+<!-- {"label":"§ 6","id":"NOR40103549","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Sammelstellen**
 § 6. (1) Die Sammlung und Bereitstellung von Elektro- und Elektronik-Altgeräten hat bei den Sammelstellen gemäß § 3 Z 13 zumindest getrennt nach den in Anhang 3 genannten Sammel- und Behandlungskategorien zu erfolgen, soweit über die Aussortierung von Elektro- und Elektronik-Altgeräten kein anders lautender Vertrag besteht.
@@ -111,20 +111,19 @@ der Koordinierungsstelle gemäß § 19 einen Abholbedarf gemäß Abs. 4 melden.
 - 2. Sammel- und Behandlungskategorie,
 - 3. geschätzte Masse und
 - 4. Anzahl, Art, Form und Größe des Sammelbehälters.
-(5) Die erstmalige Meldung eines Abholbedarfs gemäß Abs. 2 Z 1 und Abs. 3 darf frühestens ab dem 31. Oktober 2005 erfolgen.
+(5) (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40063863","since":"2005-08-13"} -->
+<!-- {"label":"§ 7","id":"NOR40103550","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
-Rücknahme von Elektro- und Elektronik-Altgeräten aus privaten
-Haushalten durch Hersteller
+**Rücknahme von Elektro- und Elektronik-Altgeräten aus privaten Haushalten durch Hersteller**
 § 7. (1) Hersteller von Elektro- und Elektronikgeräten für private Haushalte haben Elektro- und Elektronik-Altgeräte, die nach dem 12. August 2005 gesammelt werden, von Sammelstellen gemäß § 3 Z 13 lit. a, vom Letztvertreiber oder Letztverbraucher an Sammelstellen gemäß § 3 Z 13 lit. b und – sofern sie sonstige Rückgabemöglichkeiten eingerichtet haben – vom Letztverbraucher zumindest unentgeltlich zurückzunehmen. § 5 Abs. 1 vorletzter und letzter Satz gilt sinngemäß.
 (2) Hersteller haben für Elektro- und Elektronikgeräte für private Haushalte, die vor dem 13. August 2005 in Verkehr gesetzt wurden, ihre Verpflichtung zur Rücknahme gemäß Abs. 1 im Verhältnis ihrer in Verkehr gesetzten Geräte zu den gesamt in Verkehr gesetzten Geräten durch Teilnahme an einem Sammel- und Verwertungssystem gemäß § 15 zu erfüllen. Ein Wechsel zwischen verschiedenen Sammel- und Verwertungssystemen ist nur mit Ende eines Kalenderquartals zulässig.
 (3) Hersteller haben für Elektro- und Elektronikgeräte für private Haushalte, die nach dem 12. August 2005 in Verkehr gesetzt werden, ihre Verpflichtung zur Rücknahme gemäß Abs. 1 entweder
 - 1. individuell durch Aussortierung aller von ihnen in Verkehr gesetzten Elektro- und Elektronikgeräte zu erfüllen; diese Hersteller haben mit den Betreibern von allen Sammelstellen, bei denen ihre Geräte anfallen können, Verträge über die Aussortierung der von ihnen in Verkehr gesetzten Elektro- und Elektronikgeräte für private Haushalte abzuschließen und ein Verfahren gemäß § 13a Abs. 3 AWG 2002 unter Nachweis der abgeschlossenen Verträge, einer Sicherstellung gemäß § 8 Abs. 1 Z 2 oder 3 und der zur Erfüllung der Aussortierung nötigen technischen Voraussetzungen durch eine Anzeige beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzuleiten; oder
 - 2. im Verhältnis ihrer in Verkehr gesetzten Elektro- und Elektronikgeräte zu den von den Sammel- und Verwertungssystemen als gesamt in Verkehr gesetzt gemeldeten Elektro- und Elektronikgeräten durch Teilnahme an einem Sammel- und Verwertungssystem gemäß § 15 zu erfüllen.
 Ein Wechsel zwischen der Rücknahme gemäß Z 1 und Z 2 oder zwischen verschiedenen Sammel- und Verwertungssystemen ist nur mit Ende eines Kalenderquartals zulässig.
-(4) Hersteller haben für Elektro- und Elektronikgeräte für private Haushalte, die im Rahmen des Fernabsatzes (im Sinne des § 5a des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979 idF BGBl. I Nr. 62/2004) in anderen Mitgliedstaaten der Europäischen Union an private Letztverbraucher vertrieben werden, die Anforderungen der jeweiligen nationalen Umsetzung des Art. 8 Abs. 1 bis 3 der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 37 vom 13.02.2003 S. 24, des Mitgliedstaates, in dem der Käufer des Geräts ansässig ist, einzuhalten.
+(4) Hersteller haben für Elektro- und Elektronikgeräte für private Haushalte, die im Rahmen des Fernabsatzes (im Sinne des § 5a des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979 idF BGBl. I Nr. 21/2008) in anderen Mitgliedstaaten der Europäischen Union an private Letztverbraucher vertrieben werden, die Anforderungen der jeweiligen nationalen Umsetzung des Art. 8 Abs. 1 bis 3 der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 37 vom 13.02.2003 S. 24, des Mitgliedstaates, in dem der Käufer des Geräts ansässig ist, einzuhalten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40063864","since":"2005-08-13"} -->
@@ -159,13 +158,13 @@ erfolgen. Die ausgewiesenen Kosten dürfen nachweislich die tatsächlich entstan
 (3) Hersteller können hinsichtlich der Elektro- und Elektronik-Altgeräte aus gewerblichen Zwecken mit den Nutzern der Geräte, ausgenommen mit privaten Haushalten, abweichend zu Abs. 1 und 2 andere Vereinbarungen über die Finanzierung der Sammlung oder Behandlung treffen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40063867","since":"2005-08-13"} -->
+<!-- {"label":"§ 11","id":"NOR40103551","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Wiederverwendung und Behandlung**
 § 11. (1) Hersteller haben für jene Elektro- und Elektronik-Altgeräte, die sie gemäß den §§ 7 oder 10 zurückgenommen haben, nachweislich sicherzustellen, dass
 - 1. ganze Elektro- und Elektronik-Altgeräte einer Wiederverwendung zugeführt werden, sofern die Geräte aufgrund ihres technischen Zustandes dafür geeignet sind, dies ökologisch sinnvoll und wirtschaftlich zumutbar ist; die Kategorien der Elektro- und Elektronikgeräte, die zur Wiederverwendung weitergegeben werden, und die Masse dieser Geräte sind aufzuzeichnen,
 - 2. nicht wiederverwendete Elektro- und Elektronik-Altgeräte entsprechend dem Stand der Technik behandelt werden,
-- 3. die Anforderungen gemäß der Abfallbehandlungspflichtenverordnung, BGBl. II Nr. 459/2004, eingehalten werden,
+- 3. die Anforderungen gemäß der Abfallbehandlungspflichtenverordnung, BGBl. II Nr. 459/2004, in der jeweils geltenden Fassung eingehalten werden,
 - 4. für Elektro- und Elektronik-Altgeräte gemäß Z 2 bis spätestens 31. Dezember 2006 die in Anhang 3 genannten Wiederverwendungs- und Verwertungsziele erreicht werden,
 - 5. im Hinblick auf die Berechnung der Zielvorgaben gemäß Z 4 Aufzeichnungen über die Masse der Elektro- und Elektronik-Altgeräte, ihre Bauteile, Werkstoffe und Substanzen geführt werden, wenn diese
   - a) einer Behandlungsanlage zugeführt werden oder diese verlassen oder
@@ -185,11 +184,11 @@ Für die Aufzeichnungen gemäß Z 1 und 5 gilt § 17 Abs. 5 erster bis dritter S
 (3) Hersteller, die ein Elektro- oder Elektronikgerät nach dem 12. August 2005 in Verkehr setzen, haben dieses mit einem Kennzeichen zu versehen, das den Hersteller eindeutig identifiziert. Wird ein Gerät von einem anderen Mitgliedstaat nach Österreich eingeführt, wird der Kennzeichnungspflicht auch entsprochen, wenn ersichtlich ist, dass das Gerät nach dem 12. August 2005 in Verkehr gesetzt wurde und die Verpflichtung zur Rücknahme und Behandlung durch den Hersteller nachweislich auf andere Weise gewährleistet wird, wie insbesondere durch die Erfüllung dieser Pflichten im Verhältnis der von ihm in Verkehr gesetzten Elektro- und Elektronikgeräte zu den von den Sammel- und Verwertungssystemen als gesamt in Verkehr gesetzt gemeldeten Elektro- und Elektronikgeräten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40063869","since":"2005-08-13"} -->
+<!-- {"label":"§ 13","id":"NOR40103552","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Informationen für Letztverbraucher**
 § 13. Hersteller haben den Letztverbrauchern von Elektro- und Elektronikgeräten für private Haushalte zumindest über folgende Bereiche Informationen in geeigneter Weise, zB in Printmedien und über das Internet, zugänglich zu machen:
-- 1. Sinn und Zweck der getrennten Sammlung von Elektro- und Elektronik-Altgeräten und Nachteile der Beseitigung gemeinsam mit unsortierten Siedlungsabfällen,
+- 1. Sinn und Zweck der getrennten Sammlung von Elektro- und Elektronik-Altgeräten und Nachteile der Beseitigung gemeinsam mit gemischten Siedlungsabfällen,
 - 2. die zur Verfügung stehenden Rückgabe- und Sammelmöglichkeiten,
 - 3. die Sinnhaftigkeit der Wiederverwendung, der stofflichen Verwertung und anderer Formen der Verwertung von Elektro- und Elektronik-Altgeräten,
 - 4. die potenziellen Auswirkungen auf die Umwelt und die menschliche Gesundheit, die durch das Vorhandensein von gefährlichen Stoffen in Elektro- und Elektronikgeräten bedingt sind, und
@@ -212,9 +211,9 @@ Die in Z 2 genannten Informationen sind mit den Betreibern von Sammelstellen gem
 (4) Hersteller haben dem jeweiligen Sammel- und Verwertungssystem entsprechende Prüfrechte, insbesondere über die von ihnen in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten, einzuräumen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40086640","since":"2007-04-01","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40103553","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
-Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertungssystems
+**Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertungssystems**
 § 16. (1) Ein Sammel- und Verwertungssystem für Elektro- und Elektronik-Altgeräte kann zur Übernahme der Verpflichtungen gemäß § 15 Abs. 1 oder 2 nur gesamthaft für eine oder mehrere Sammel- und Behandlungskategorien errichtet und betrieben werden.
 (2) Sammel- und Verwertungssysteme haben eine entsprechende Flächendeckung im gesamten Bundesgebiet nachzuweisen, wobei jedenfalls der Verpflichtung des § 5 Abs. 4 entsprechend mindestens eine Sammelstelle je politischem Bezirk eingerichtet und ein Entsorgungslogistikplan erstellt werden muss, der nachweist, dass die Abholung von den Sammelstellen gemäß § 3 Z 13 erfolgen kann.
 (2a) Die Einhebung der Mittel hat nach folgenden Grundsätzen zu erfolgen:
@@ -227,6 +226,7 @@ Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertung
 - 1. ein Massenanteil von mindestens 5% der jährlich insgesamt in Verkehr gesetzten Elektro- und Elektronikgeräte der jeweiligen Sammel- und Behandlungskategorie oder
 - 2. ein Massenanteil von mindestens 20% an jährlich in Verkehr gesetzten Elektro- und Elektronikgeräten, der sich durch Summierung der Massenanteile der einzelnen Sammel- und Behandlungskategorien, für die das Sammel- und Verwertungssystem genehmigt ist, ergibt,
 erreicht wird. Werden die Massenanteile auch nach Setzung einer angemessenen Nachfrist nicht erreicht, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß § 31 Abs. 2 Z 5 lit. b AWG 2002 die Genehmigung für den Betrieb des Sammel- und Verwertungssystems mit Ablauf des laufenden Kalenderquartals entsprechend einzuschränken oder zu entziehen.
+(6) Ein Sammel- und Verwertungssystem für Elektro- und Elektronik-Altgeräte darf seinen Betrieb nur zum Ende eines Kalenderquartals beenden, ausgenommen in einem Bescheid gemäß § 31 Abs. 2 Z 5 AWG 2002 wird etwas anderes bestimmt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40086641","since":"2007-04-01","amended_by":"BGBl. II Nr. 48/2007"} -->
@@ -280,7 +280,7 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 (4) Die Koordinierungsstelle hat bei der Erfüllung ihrer Aufgaben die in Anhang 5 genannten Vorgaben einzuhalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40063876","since":"2005-08-13"} -->
+<!-- {"label":"§ 20","id":"NOR40103554","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Meldung und Weiterleitung eines Abholbedarfs**
 § 20. (1) Sammel- und Verwertungssysteme haben entsprechend ihrem Verpflichtungsanteil gemäß Anhang 5 je Sammel- und Behandlungskategorie Elektro- und Elektronik-Altgeräte von Sammelstellen gemäß § 3 Z 13 abzuholen, wenn ihnen die Koordinierungsstelle einen Abholbedarf von Elektro- und Elektronik-Altgeräten aus privaten Haushalten elektronisch im Wege des Registers weiterleitet. Die Weiterleitung des Abholbedarfs hat folgende Angaben zu enthalten:
@@ -289,21 +289,20 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 - 3. geschätzte Masse und
 - 4. Anzahl, Art, Form und Größe des Sammelbehälters.
 (2) Das Sammel- und Verwertungssystem hat der Koordinierungsstelle unverzüglich die GLN des beauftragten Übernehmers im Wege des Registers zu melden.
-(3) Der beauftragte Übernehmer hat vor der Übernahme von Elektro- und Elektronik-Altgeräten das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, im Wege des Registers der Koordinierungsstelle zu melden. Bei gefährlichen Elektro- und Elektronik-Altgeräten hat der beauftragte Übernehmer zusätzlich das vorgesehene Behandlungsverfahren, den Transporteur und die Art des Transportes zu melden.
-(4) Die Daten gemäß Abs. 1 bis 3 können bei gefährlichen Elektro- und Elektronik-Altgeräten als Begleitscheindaten § 18 Abs. 3 AWG 2002 für den Transport verwendet werden.
+(3) Der beauftragte Übernehmer hat vor der Übernahme von Elektro- und Elektronik-Altgeräten das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, im Wege des Registers der Koordinierungsstelle zu melden.
+(4) (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
 (5) Der beauftragte Übernehmer hat nach erfolgter Abholung die GLN des Standortes, zu dem die Abfälle gebracht wurden, das Datum des Empfangs und die gewogene Masse im Wege des Registers der Koordinierungsstelle zu melden.
-(6) Für gefährliche Elektro- und Elektronik-Altgeräte gelten die Daten gemäß Abs. 1 bis 5 als Meldung der Begleitscheindaten gemäß § 18 Abs. 3 AWG 2002.
-(7) Sammel- und Verwertungssysteme können die Meldestrukturen gemäß Abs. 1 bis 5 für die Erfassung eigener Sammelleistungen verwenden. In diesem Fall hat der beauftragte Übernehmer abweichend zu Abs. 2 und 3 das Sammel- und Verwertungssystem, für das die eigene Sammelleistung erfasst werden soll, anzugeben. Werden die Daten gemäß Abs. 1 bis 3 und Abs. 5 im Wege des Registers übermittelt, gelten auch diese Daten als Begleitscheindaten gemäß § 18 Abs. 3 AWG 2002.
+(6) (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
+(7) Sammel- und Verwertungssysteme können die Meldestrukturen gemäß Abs. 1 bis 3 und 5 für die Erfassung eigener Sammelleistungen verwenden. In diesem Fall hat der beauftragte Übernehmer abweichend zu Abs. 2 und 3 das Sammel- und Verwertungssystem, für das die eigene Sammelleistung erfasst werden soll, anzugeben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40063890","since":"2005-08-13"} -->
+<!-- {"label":"§ 21","id":"NOR40103555","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Registrierung der Verpflichteten**
 § 21. (1) Hersteller, welche die Verpflichtung zur Rücknahme gemäß § 7 Abs. 2 oder 3 Z 2, oder § 10 erfüllen, haben folgende Daten elektronisch über die Internetseite der Umweltbundesamt Gesellschaft mit beschränkter Haftung (Umweltbundesamt) im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherstellen, dass diese Daten bis spätestens 30. September 2005 zur Verfügung stehen:
-- 1. Namen, Anschriften (zB Sitz) des Herstellers und die für die Zustellung maßgebliche Geschäftsanschrift,
-- 2. Firmenbuchnummern, Vereinsregisternummern, Ergänzungsregisternummern oder bei natürlichen Personen die bereichsspezifische Personenkennzeichen,
-- 3. Branchenzuordnungen (vierstellig) gemäß der Verordnung (EWG) Nr. 3037/90 des Rates betreffend die statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft, ABl. Nr. L 293 vom 24.10.1990 S. 1, in der Fassung der Verordnung (EG) Nr. 29/2002 der Kommission, ABl. Nr. L 6 vom 10.01.2002
-S. 3,
+- 1. Namen, Anschriften (zB Sitz) - einschließlich der Angabe des Bezirkes und des Bundeslandes - der Person und eine für die Zustellung maßgebliche inländische Geschäftsanschrift,
+- 2. Firmenbuchnummern, Vereinsregisternummern oder Ergänzungsregisternummern,
+- 3. Branchencode gemäß § 2 Abs. 8 Z 6 AWG 2002,
 - 4. Kontaktadressen, einschließlich vorhandener E-Mail-Adressen, und Kontaktpersonen,
 - 5. die in Verkehr gesetzten Elektro- und Elektronikgeräte unter Angabe der Sammel- und Behandlungskategorie,
 - 6. Angabe, ob Elektro- und Elektronikgeräte für private Haushalte oder für gewerbliche Zwecke in Verkehr gesetzt werden,
@@ -373,13 +372,13 @@ und
 § 25. Letztverbraucher, die Elektro- und Elektronikgeräte für den Betrieb ihres Unternehmens erwerben, sind für den Fall, dass kein Hersteller für die Rücknahme der Geräte verpflichtet ist und auch keine Teilnahme hinsichtlich dieser Elektro- und Elektronikgeräte bei einem Sammel- und Verwertungssystem erfolgt, verpflichtet, diese Geräte nachweislich auf seine Kosten einem berechtigten Abfallsammler oder -behandler zu übergeben; die unentgeltliche Abgabe dieser Elektro- und Elektronik-Altgeräte bei einer Sammelstelle gemäß § 3 Z 13 oder bei einem Letztvertreiber gemäß § 5 Abs. 2 oder 3 ist nicht zulässig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40063882","since":"2005-04-30"} -->
+<!-- {"label":"§ 26","id":"NOR40103556","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Datenstrukturen der Meldungen**
-§ 26. Für Meldungen nach dieser Verordnung im Wege des Registers sind die Datenstrukturen gemäß der ON-Regel 192150, „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. Jänner 2005, zu verwenden. Die sich daraus ergebenden Strukturen der Meldungen werden auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Form einer xml-Schema-Datei veröffentlicht.
+§ 26. Für Meldungen nach dieser Verordnung ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40086644","since":"2007-03-02","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40103557","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 Umsetzung von Gemeinschaftsrecht
 § 27. Mit dieser Verordnung werden
@@ -391,12 +390,13 @@ S. 65,
 - 5. die Entscheidung 2005/747/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 280 vom 25.10.2005 S. 18,
 - 6. die Entscheidung 2006/310/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 115 vom 28.04.2006 S. 38,
 - 7. die Entscheidung 2006/690/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei in Kristallglas zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 47,
-- 8. die Entscheidung 2006/691/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei und Cadmium zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 48, und
-- 9. die Entscheidung 2006/692/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von sechswertigem Chrom zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 50,
+- 8. die Entscheidung 2006/691/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei und Cadmium zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 48,
+- 9. die Entscheidung 2006/692/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von sechswertigem Chrom zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 50, und
+- 10. die Entscheidung 2008/385/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei und Cadmium zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 136 vom 24.05.2008 S. 9,
 umgesetzt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40086645","since":"2007-03-02","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40103558","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -406,6 +406,7 @@ umgesetzt.
 (5) § 4 Abs. 1, § 17 Abs. 3, § 18 Abs. 2, § 27 und Anhang 2 in der Fassung der Verordnung BGBl. II Nr. 183/2006 treten mit 1. Mai 2006 in Kraft.
 (6) § 3 Z 14, § 18 Abs. 1, § 23 Abs. 3, § 27 und die Anhänge 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 48/2007 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 16 Abs. 2a und § 17 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 48/2007 treten mit 1. April 2007 in Kraft.
+(8) § 3 Z 11, § 7 Abs. 4, § 11 Abs. 1, § 13 Z 1, § 16 Abs. 6, § 20, § 21 Abs. 1, § 26, § 27 Z 8 bis 10 und die Anhänge 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 496/2008 treten mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt § 6 Abs. 5 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40063885","since":"2005-04-30"} -->
@@ -442,7 +443,7 @@ zB Rauchmelder; Heizregler; Thermostate; Geräte zum Messen, Wiegen oder Regeln 
 zB Heißgetränkeautomaten; Automaten für heiße oder kalte Flaschen oder Dosen; Automaten für feste Produkte; Geldautomaten; jegliche Geräte zur automatischen Abgabe von Produkten
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40086646","since":"2007-03-02","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"Anl. 2","id":"NOR40103559","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Anhang 2**
 Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
@@ -461,7 +462,7 @@ Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
 - 10. Blei in keramischen Elektronikbauteilen (zB piezoelektronische Bauteile)
 - 11. Cadmium und Cadmiumverbindungen in elektrischen Kontakten sowie Cadmiumbeschichtungen, ausgenommen Verwendungen, die gemäß der Richtlinie 91/338/EWG zur zehnten Änderung der Richtlinie 76/769/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des Inverkehrsetzens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen, ABl. Nr. L 186 vom 12.07.1991 S. 59, verboten sind
 - 12. Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken
-- 13. Deca-Bromdiphenylether (Deca-BDE) in Polymerverwendungen
+- 13. (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
 - 14. Blei in Bleibronze-Lagerschalen und -buchsen
 - 15. Blei in Einpresssteckverbindungen mit flexibler Zone
 - 16. Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul
@@ -482,6 +483,9 @@ Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
 - 31. Bleilegierungen als Lötmittel für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB-SPL und darüber)
 - 32. Sechswertiges Chrom in Korrosionsschutzschichten von unlackierten Blechverkleidungen und metallischen Befestigungsteilen zur Verhinderung von Korrosion und zur Abschirmung gegen elektromagnetische Störfelder in Geräten der Kategorie 3 des Anhangs 1 (IT- und Telekommunikationsgeräte). Diese Ausnahmeregelung gilt bis zum 1. Juli 2007.
 - 33. Gebundenes Blei in Hochbleikristall, Bleikristall und Kristallglas gemäß § 1 Abs. 2 Z 1 bis 3 der Verordnung über die Kennzeichnung von Kristallglaserzeugnissen (Kristallglaskennzeichnungsverordnung), BGBl. Nr. 89/1996.
+- 34. Cadmiumlegierungen als elektromechanische Lötmittel für elektrische Leiter, die direkt auf der voice coil in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden
+- 35. Blei in Glasloten in quecksilberfreien flachen Leuchtstofflampen (beispielsweise für Flüssigkristallanzeigen (LCD), Designer- oder Industriebeleuchtung)
+- 36. Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton-Laserröhren
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40063887","since":"2005-04-30"} -->
@@ -612,32 +616,33 @@ Elektro- und Elektronikgeräte sind mit der durchgestrichenen Abfalltonne auf R�
 /Dokumente/Bundesnormen/NOR40063888/image001.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40086647","since":"2007-03-02","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"Anl. 5","id":"NOR40103560","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
 
 **Anhang 5**
-Regeln für die Koordinierungsstelle gemäß § 19
-- 1. Massenanteil an Elektro- und Elektronikgeräten
+**Regeln für die Koordinierungsstelle gemäß § 19**
+**1. Massenanteil an Elektro- und Elektronikgeräten**
 Für die Berechnung des Massenanteils sind die seit Beginn des Kalenderjahres als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte je Sammel- und Behandlungskategorie heranzuziehen.
 Der Massenanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalenderquartal zu ermitteln und ist jeweils bis spätestens zwei Wochen nach Ablauf der Meldefrist gemäß § 23 festzusetzen und wird für die Berechnung des Verpflichtungsanteils des nächstfolgenden Kalenderquartals wirksam.
 Die Massenanteile sind den Systemen bekannt zu geben. Der Massenanteil eines Systems bezogen auf eine Sammel- und Behandlungskategorie errechnet sich wie folgt:
 Der Massenanteil eines Systems (MAS) ist die vom System (von dessen Teilnehmenden) gemeldete Masse an Elektro- und Elektronikgeräten für private Haushalte (MS) geteilt durch die Gesamtmasse aller von allen Systemen gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte (Mgesamt) in Prozent:
-MA tief S in % = 100 x M tief S/M tief gesamt
+MAS in % = 100 x MS/Mgesamt
 Bei der Errechnung des Massenanteils ist zu berücksichtigen, ob ein Sammel- und Verwertungssystem nur für vor dem 13. August 2005 oder auch für nach dem 12. August 2005 in Verkehr gesetzte Elektro- und Elektronikgeräte für private Haushalte betrieben wird. Der Massenanteil ändert sich infolge
 - a) der Meldungen der in Verkehr gesetzten oder zum Eigengebrauch importierten Geräte (je Quartal),
 - b) der Festsetzung des Anteils der als Abfall anfallenden Elektro- und Elektronikgeräte für private Haushalte, die vor dem 13. August 2005 in Verkehr gesetzt wurden, an den insgesamt anfallenden Elektro- und Elektronik-Altgeräten aus privaten Haushalten gemäß Punkt 3., sofern ein Sammel- und Verwertungssystem entweder nur für solche Geräte oder nur für Geräte, die nach dem 12. August 2005 in Verkehr gesetzt oder zum Eigengebrauch importiert wurden, verpflichtet ist.
-  - 2. Berücksichtigung von gesammelten Elektro- und Elektronik-Altgeräten aus privaten Haushalten gemäß § 17 (eigene Sammelleistung)
-Berücksichtigt werden nur Elektro- und Elektronik-Altgeräte aus privaten Haushalten derselben Sammlungs- und Behandlungskategorie. Die im Rahmen der eigenen Sammelleistung gesammelten Massen werden erst berücksichtigt, wenn eine Meldung entsprechend den Vorgaben des § 17 Abs. 3 erfolgt ist.
+Für den Fall, dass ein Sammel- und Verwertungssystem seinen Betrieb mit Ende eines Kalenderquartals beendet, sind die in Verkehr gesetzten Massen dieses Systems der der Beendigung vorangehenden Quartale nicht mehr in die Berechnung der Massenanteile der verbleibenden Systeme der der Beendigung folgenden Quartale einzurechnen.
+**2. Berücksichtigung von gesammelten Elektro- und Elektronik-Altgeräten aus privaten Haushalten gemäß § 17 (eigene Sammelleistung)**
+Berücksichtigt werden nur Elektro- und Elektronik-Altgeräte aus privaten Haushalten derselben Sammlungs- und Behandlungskategorie.
+Die im Rahmen der eigenen Sammelleistung gesammelten Massen werden erst berücksichtigt, wenn eine Meldung entsprechend den Vorgaben des § 17 Abs. 3 erfolgt ist.
 Die Koordinierungsstelle prüft die eingelangten Meldungen gemäß § 17 Abs. 3 unverzüglich auf Plausibilität und berechnet entsprechend den gemeldeten Massen den Verpflichtungsanteil des Sammel- und Verwertungssystems neu.
-  - 3. Bestimmung des Anteils der vor dem 13. August 2005 in Verkehr
-gesetzten und als Abfall anfallenden Elektro- und Elektronikgeräte für private Haushalte an den Elektro- und Elektronik-Altgeräten aus privaten Haushalten
+**3. Bestimmung des Anteils der vor dem 13. August 2005 in Verkehr gesetzten und als Abfall anfallenden Elektro- und Elektronikgeräte für private Haushalte an den Elektro- und Elektronik-Altgeräten aus privaten Haushalten**
 Die Koordinierungsstelle hat mindestens einmal jährlich durch geeignete Methoden (Müllanalysen, Marktanalysen, fundierte Schätzungen) je Sammel- und Behandlungskategorie den Anteil der vor dem 13. August 2005 in Verkehr gesetzten Elektro- und Elektronikgeräte für private Haushalte, die in einem Kalenderjahr als Abfall anfallen, an den in diesem Kalenderjahr insgesamt anfallenden Elektro- und Elektronik-Altgeräten aus privaten Haushalten zu bestimmen.
-  - 4. Auswahlkriterien für die Weiterleitung eines Abholbedarfs
+**4. Auswahlkriterien für die Weiterleitung eines Abholbedarfs**
 Auswahlkriterium für die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem ist der Verpflichtungsanteil, der sich aus dem Massenanteil und dem Abholanteil errechnet:
 4.1. Abholanteil
 Die Ermittlung des Abholanteils hat fortlaufend auf Basis der bisher im Kalenderjahr von Sammel- und Verwertungssystemen gesammelten Elektro- und Elektronik-Altgeräte aus privaten Haushalten je Sammel- und Behandlungskategorie zu erfolgen.
 Der Abholanteil eines Systems errechnet sich wie folgt:
 Der Abholanteil (AAS) eines Systems ist die vom System gesammelte (abgeholte) Masse an Elektro- und Elektronik-Altgeräten aus privaten Haushalten (AS) geteilt durch die Gesamtmasse aller von Systemen gesammelten (abgeholten) Massen an Elektro- und Elektronik-Altgeräten (Agesamt) in Prozent:
-AA tief S in % = 100 x A tief S/A tief gesamt
+AAS in % = 100 x AS/Agesamt
 Der Abholanteil ändert sich infolge
 - a) einer Weiterleitung des Abholbedarfs aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß Punkt 5.a),
 - b) einer Weiterleitung der Abholbedarfs gemäß Punkt 5.b),
@@ -651,20 +656,22 @@ Der Verpflichtungsanteil ist der Zahlenwert in Prozent, der die Höhe der Verpfl
 Nach jeder Änderung des Abholanteils ist der Verpflichtungsanteil neu zu berechnen und dem jeweiligen System elektronisch bekannt zu geben und auf der Internetseite der Koordinierungsstelle zu veröffentlichen.
 Der Verpflichtungsanteil eines Systems errechnet sich wie folgt:
 Die Ermittlung des laufenden Verpflichtungsanteils eines Systems (VAS) hat auf Basis des Massenanteils (MAS) gemäß Punkt 1. geteilt durch den laufend ermittelten Abholanteil (AAS) gemäß Punkt 4.1 zu erfolgen.
-VA tief S in % = 100 x MA tief S/AA tief S
+VAS in % = 100 x MAS/AAS
 Nach Überschreiten eines Kalenderquartals sind bei der Berechnung des Verpflichtungsanteils die jeweils neu ermittelten Massenanteile der Sammel- und Verwertungssysteme heranzuziehen.
-- 5. Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem
+**5. Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem**
 Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme, gereiht nach der Höhe der sich ergebenden Verpflichtungsanteile zu führen und laufend zu aktualisieren. Diese Liste ist getrennt nach den Sammel- und Behandlungskategorien zu führen und den Sammel- und Verwertungssystemen bekannt zu geben. Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat im Wege des Registers wie folgt zu erfolgen:
-  - a) Die Weiterleitung aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß § 19 Abs. 2 Z 1 lit. a hat an das Sammel- und Verwertungssystem zu erfolgen, das sich zur freiwillige Übernahme bereit erklärt hat; sofern sich mehrere Systeme zu eine freiwilligen Übernahme bereit erklärt haben, hat die Koordinierungsstelle von diesen Systemen jenes auszuwählen, das den höchsten Verpflichtungsanteil zum Ende der Frist für die Erklärung der freiwilligen Übernahme des Abholbedarfs hat.
-  - b) Sofern sich kein System für eine freiwillige Übernahme des Abholbedarfs bereit erklärt hat, hat die Weiterleitung des Abholbedarfs an das Sammel- und Verwertungssystem zu erfolgen, das den höchsten zahlenmäßigen Verpflichtungsanteil zum Zeitpunkt des Einlangens des Abholbedarfs einer Sammelstelle nach § 3 Z 13 aufweist. Für den Fall, dass die Verpflichtungsanteile von zwei oder mehreren Systemen ident sind, ist das System heranzuziehen, das den höheren Massenanteil aufweist.
+- a) Die Weiterleitung aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß § 19 Abs. 2 Z 1 lit. a hat an das Sammel- und Verwertungssystem zu erfolgen, das sich zur freiwillige Übernahme bereit erklärt hat; sofern sich mehrere Systeme zu eine freiwilligen Übernahme bereit erklärt haben, hat die Koordinierungsstelle von diesen Systemen jenes auszuwählen, das den höchsten Verpflichtungsanteil zum Ende der Frist für die Erklärung der freiwilligen Übernahme des Abholbedarfs hat.
+- b) Sofern sich kein System für eine freiwillige Übernahme des Abholbedarfs bereit erklärt hat, hat die Weiterleitung des Abholbedarfs an das Sammel- und Verwertungssystem zu erfolgen, das den höchsten zahlenmäßigen Verpflichtungsanteil zum Zeitpunkt des Einlangens des Abholbedarfs einer Sammelstelle nach § 3 Z 13 aufweist. Für den Fall, dass die Verpflichtungsanteile von zwei oder mehreren Systemen ident sind, ist das System heranzuziehen, das den höheren Massenanteil aufweist.
 Der Zeitpunkt des Einlangens eines Abholbedarfs und das Ende der Frist für die Erklärung der freiwilligen Übernahme sind minutengenau festzustellen. Der Verpflichtungsanteil des zur Abholung verpflichteten Sammel- und Verwertungssystems ist vor der Bearbeitung eines neuen Abholbedarfs neu zu berechnen, wodurch sich eine Neureihung der Verpflichtungsanteile ergibt.
 Eine Änderung des Verpflichtungsanteils nach Weiterleitung einer Abholung beeinflusst bereits erfolgte Weiterleitungen nicht.
-- 6. Jahresausgleich
+**6. Jahresausgleich**
 Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme zu vermeiden. Der Jahresausgleich ist bis zum Ende des zweiten Quartals des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
-6.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Elektro- und Elektronik-Altgeräte aus privaten Haushalten einer Sammel- und Behandlungskategorie in den Sammelstellen gemäß § 3 Z 13 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
-6.2. Addition der Sammelleistungen des Sammel- und Verwertungssystems im Kalenderjahr einer Sammel- und Behandlungskategorie (SLS). Die Berücksichtigung von Sammelleistungen erfolgt für die Jahresausgleichsrechnungen der Jahre 2006 und 2007 nur bis zu 40% Übererfüllung der Masse, die das Sammel- und Verwertungssystem im jeweiligen Kalenderjahr aufgrund seines Verpflichtungsanteils sammeln musste. Ab 1. Jänner 2008, erstmals für die Jahresausgleichsrechnung des Jahres 2008, verringert sich dieser Übererfüllungsprozentsatz auf maximal 10%.
-6.3. Berechnung des Massenanteils eines Systems einer Sammel- und Behandlungskategorie für das gesamte Kalenderjahr auf Basis der vom System als (von dessen Teilnehmenden) im Kalenderjahr in Verkehr gesetzt oder zum Eigengebrauch importiert und gemäß § 18 Abs. 1 Z 1 gemeldeten Masse an Elektro- und Elektronikgeräten für private Haushalte geteilt durch die Gesamtmasse aller von allen Systemen als im Kalenderjahr in Verkehr gesetzt oder zum Eigengebrauch importiert und gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte (MAS_Jahr). Bei der Errechnung des Massenanteiles ist zu berücksichtigen, ob ein Sammel- und Verwertungssystem nur für Elektro- und Elektronik-Altgeräte aus privaten Haushalten, die vor dem 13. August 2005 in Verkehr gesetzt wurden, oder auch für nach dem 12. August 2005 in Verkehr gesetzte oder zum Eigengebrauch importierte und als Abfall angefallene Elektro- und Elektronikgeräte für private Haushalte zur Abholung verpflichtet ist.
-6.4. Ein Sammel- und Verwertungssystem hat seine Abholverpflichtungen für ein Kalenderjahr für eine Sammel- und Behandlungskategorie erfüllt, wenn folgende Bedingung erfüllt ist:
-SL tief S = SL tief gesamt x MA tief S_Jahr
-6.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz zu Beginn des dritten Quartals des der Berechnung folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich des nächstfolgenden Kalenderjahres als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
-6.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab Beginn des dritten Quartals des der Berechnung folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+- 6.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Elektro- und Elektronik-Altgeräte aus privaten Haushalten einer Sammel- und Behandlungskategorie in den Sammelstellen gemäß § 3 Z 13 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
+- 6.2. Addition der Sammelleistungen des Sammel- und Verwertungssystems im Kalenderjahr einer Sammel- und Behandlungskategorie (SLS).
+- 6.3. Berechnung des Massenanteils eines Systems einer Sammel- und Behandlungskategorie für das gesamte Kalenderjahr auf Basis der vom System als (von dessen Teilnehmenden) im Kalenderjahr in Verkehr gesetzt oder zum Eigengebrauch importiert und gemäß § 18 Abs. 1 Z 1 gemeldeten Masse an Elektro- und Elektronikgeräten für private Haushalte geteilt durch die Gesamtmasse aller von allen Systemen als im Kalenderjahr in Verkehr gesetzt oder zum Eigengebrauch importiert und gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte (MAS_Jahr). Bei der Errechnung des Massenanteiles ist zu berücksichtigen, ob ein Sammel- und Verwertungssystem nur für Elektro- und Elektronik-Altgeräte aus privaten Haushalten, die vor dem 13. August 2005 in Verkehr gesetzt wurden, oder auch für nach dem 12. August 2005 in Verkehr gesetzte oder zum Eigengebrauch importierte und als Abfall angefallene Elektro- und Elektronikgeräte für private Haushalte zur Abholung verpflichtet ist.
+- 6.4. Ein Sammel- und Verwertungssystem hat seine Abholverpflichtungen für ein Kalenderjahr für eine Sammel- und Behandlungskategorie erfüllt, wenn folgende Bedingung erfüllt ist:
+SLS = SLgesamt x MAS_Jahr
+- 6.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz zu Beginn des dritten Quartals des der Berechnung folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich des nächstfolgenden Kalenderjahres als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
+- 6.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab Beginn des dritten Quartals des der Berechnung folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+**7. Beendigung eines Systems**
+Für den Fall der Beendigung eines Sammel- und Verwertungssystems auf Basis eines rechtskräftigen Bescheides hat die Koordinierungsstelle für auf die der Beendigung folgenden Kalenderquartale eine Neuberechnung der Massenanteile auf Basis der gemeldeten Massen gemäß Punkt 1. der verbliebenen Sammel- und Verwertungssysteme durchzuführen und zu veröffentlichen. Vorangegangene Berechnungen der Massenanteile für die auf die Beendigung folgenden Kalenderquartale werden damit ungültig.
