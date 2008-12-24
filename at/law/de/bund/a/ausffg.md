@@ -35,9 +35,9 @@ language_status: "official"
 § 2a. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Rechtsgeschäfte abzuschließen, durch die das Risiko des Gesamtportfolios aus Haftungen gemäß §§ 1 und 2 verbessert wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40089508","since":"2007-08-01","amended_by":"BGBl. I Nr. 58/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40103177","since":"2008-12-24","amended_by":"BGBl. I Nr. 145/2008"} -->
 
-§ 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 45 Milliarden Euro nicht übersteigen.
+§ 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 50 Milliarden Euro nicht übersteigen.
 (2) Auf den Haftungsrahmen sind anzurechnen:
 - 1. die gedeckten Grundbeträge (Höchstbeträge im Ausmaß der Deckungsquote) aus Haftungen gemäß § 1 Abs. 1 und 3;
 - 2. die Summe des gemeldeten Finanzierungsbedarfes und der bei Nichtmeldung als Finanzierungsbedarf geltenden Höchstbeträge aus Haftungen gemäß § 2.
