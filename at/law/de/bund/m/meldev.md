@@ -146,7 +146,7 @@ language_status: "official"
 § 16. Der Echtbetrieb des ZMR wird am 1. März 2002 aufgenommen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40093166","since":"2008-01-01","amended_by":"BGBl. II Nr. 386/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40103346","since":"2008-12-24","amended_by":"BGBl. II Nr. 495/2008"} -->
 
 In- und Außer-Kraft-Treten sowie Übergangsbestimmungen
 § 17. (1) Diese Verordnung tritt mit 1. März 2002 in Kraft, gleichzeitig tritt die Meldedatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 174/2001, außer Kraft.
@@ -156,3 +156,4 @@ In- und Außer-Kraft-Treten sowie Übergangsbestimmungen
 (5) Die Pauschalierung gem. § 15 Abs. 5 ist auf den Zeitraum 1. Juli 2004 bis 31. Dezember 2008 begrenzt. Der Pauschalbetrag für das Jahr 2004 ist im dritten Quartal des Jahres 2004 zu entrichten, wobei für das Jahr 2004 bereits geleistete Zahlungen anzurechnen sind.
 (6) § 17 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 486/2006 tritt mit 1. Jänner 2007 in Kraft.
 (7) § 17 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 386/2007 tritt mit 1. Jänner 2008 in Kraft.
+(8) § 17 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 495/2008 tritt mit 1. Jänner 2009 in Kraft.
