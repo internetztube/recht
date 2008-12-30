@@ -4744,6 +4744,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. November 2008 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 324
+<!-- {"label":"§ 324","id":"NOR40103540","since":"2008-12-30","amended_by":"BGBl. I Nr. 146/2008"} -->
+
+**Anpassung der Ausgleichszulagenrichtsätze für das Kalenderjahr 2009**
+§ 324. Abweichend von § 150 Abs. 2 sind die Ausgleichszulagenrichtsätze für das Kalenderjahr 2009 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,034 zu vervielfachen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
