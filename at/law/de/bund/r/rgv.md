@@ -764,17 +764,17 @@ keinen Anspruch auf Reisezulage.
 §44. §39 ist auch auf Angehörige des Wachkörpers Bundespolizei in Polizeiinspektionen von Stadtpolizeikommanden, deren örtlicher Wirkungsbereich sich auf angrenzende politische Bezirke erstreckt und die in diesen Bezirken gelegen sind, anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12116633","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 45","id":"NOR40103894","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Richter und Staatsanwälte**
-§45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist vom Bundesminister für Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
-(2) Als Dienstort eines Richteramtsanwärters gilt der Sitz desjenigen Gerichtshofes erster Instanz, in dessen Sprengel der vom Richteramtsanwärter im Sinn des §61 Abs.1 RDG gewählte Wohnsitz liegt. Liegt der Wohnsitz außerhalb des Oberlandesgerichtssprengels, für den der Richteramtsanwärter ernannt ist, gilt als Dienstort der dem Wohnsitz nächstliegende Gerichtshof erster Instanz innerhalb dieses Oberlandesgerichtssprengels.
-(3) Auf Sprengelrichter und auf Sprengelstaatsanwälte ist Abs.2 mit der Maßgabe anzuwenden, daß bei Sprengelstaatsanwälten anstelle der Verweisung auf §61 Abs.1 RDG die Verweisung auf §55 Abs.1 BDG1979 tritt.
+§ 45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist vom Bundesminister für Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
+(2) Als Dienstort eines Richteramtsanwärters gilt der Sitz desjenigen Gerichtshofes erster Instanz, in dessen Sprengel der vom Richteramtsanwärter im Sinn des § 61 Abs. 1 Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr. 305/1961, gewählte Wohnsitz liegt. Liegt der Wohnsitz außerhalb des Oberlandesgerichtssprengels, für den der Richteramtsanwärter ernannt ist, gilt als Dienstort der dem Wohnsitz nächstliegende Gerichtshof erster Instanz innerhalb dieses Oberlandesgerichtssprengels.
+(3) Auf Sprengelrichter und auf Sprengelstaatsanwälte ist Abs. 2 mit der Maßgabe anzuwenden, daß bei Sprengelstaatsanwälten anstelle der Verweisung auf § 61 Abs. 1 RStDG die Verweisung auf § 55 Abs. 1 BDG 1979 tritt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12103191","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 46","id":"NOR40103895","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-§46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter in Vollziehung der über ihn verhängten Disziplinarstrafe der Versetzung an einen anderen Dienstort (§104 Abs.1 lit.d RDG) ernannt wurde.
+§ 46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter in Vollziehung der über ihn verhängten Disziplinarstrafe der Versetzung an einen anderen Dienstort (§ 104 Abs. 1 lit. d RStDG) ernannt wurde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12117524","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1047,7 +1047,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40099553","since":"2008-06-27","amended_by":"BGBl. I Nr. 86/2008"} -->
+<!-- {"label":"§ 77","id":"NOR40103896","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1109,6 +1109,7 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 - 2. §49a Abs.1 Z2 und Abs.2 Z2 mit 1.Oktober 2007.
 (27) §3 Abs.1 und §74 Z2 in der Fassung des Bundesgesetzes BGBl.I Nr.96/2007 treten mit 1.Oktober 2007 in Kraft.
 (28) §10 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.86/2008 tritt mit 1.Juli 2008 in Kraft und mit Ablauf des 31.Dezember 2009 außer Kraft. Mit 1.Jänner 2010 tritt §10 Abs.3 und 4 in der bis zum Ablauf des 30.Juni 2008 geltenden Fassung wieder in Kraft.
+(29) §44a in der Fassung des Bundesgesetzes BGBl.I Nr.147/2008 tritt mit 1.Jänner 2009 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
