@@ -152,9 +152,9 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40103907","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Ruhegenußberechnungsgrundlage
+**Ruhegenußberechnungsgrundlage**
 § 5a. (1) Die Ruhegenußberechnungsgrundlage ist wie folgt zu ermitteln:
-- 1. Für jeden nach dem 31. Dezember 1979 liegenden Monat der Dienstzeit, für den ein Pensionsbeitrag geleistet wurde (Beitragsmonat), ist die Bemessungsgrundlage für den Pensionsbeitrag (Beitragsgrundlage) nach § 10 Abs. 2 bzw. § 7 Abs. 3 in der jeweils geltenden Fassung zu ermitteln. Sonderzahlungen und der Nebengebührendurchschnittssatz bleiben dabei außer Betracht.
+- 1. Für jeden Monat der Dienstzeit, für den ein Pensionsbeitrag geleistet wurde (Beitragsmonat), ist die Bemessungsgrundlage für den Pensionsbeitrag (Beitragsgrundlage) nach § 10 Abs. 2 bzw. § 7 Abs. 3 in der jeweils geltenden Fassung zu ermitteln. Sonderzahlungen und der Nebengebührendurchschnittssatz bleiben dabei außer Betracht.
 - 2. Die ermittelten Beitragsgrundlagen sind mit den Aufwertungsfaktoren gemäß den §§ 108 Abs. 4 und 108c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, aufzuwerten.
 - 3. Ein Vierhundertachtzigstel der Summe der 480 höchsten Beitragsgrundlagen nach Z 1 und 2 bildet die Ruhegenussberechnungsgrundlage. Sind gemäß § 18c Abs. 2 oder gemäß Z 4 oder Z 5 weniger als 480 Beitragsgrundlagen heranzuziehen, so entspricht der Divisor immer der Anzahl der heranzuziehenden Beitragsmonate.
 - 4. Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 des Pensionsgesetzes 1965 (PG 1965), BGBl. Nr. 340, verringern die Anzahl der zur Ermittlung der Ruhegenussberechnungsgrundlage heranzuziehenden Beitragsmonate um höchstens 36 pro Kind, wobei sich überlagernde Zeiten der Kindererziehung abweichend von § 25a Abs. 3 zweiter Satz PG 1965 für jedes Kind gesondert zählen. Die Anzahl von 180 Beitragsmonaten darf dadurch nicht unterschritten werden.
