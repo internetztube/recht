@@ -2855,11 +2855,11 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40103778","since":"2008-12-30"} -->
 
-Vorrückungsstichtag und europäische Integration
+**Vorrückungsstichtag und europäische Integration**
 § 82a. (1) Weist ein Vertragsbediensteter Vordienstzeiten
 - 1. gemäß § 26 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat, oder
 - 2. gemäß § 26 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001, oder
-- 3. gemäß § 26 Abs. 2f Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003, oder
+- 3. gemäß § 26 Abs. 2f Z 3, oder
 - 4. gemäß § 26 Abs. 2f Z 1 oder 4
 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, und die nun auf Grund des jeweils angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern.
 (2) Antragsberechtigt sind weiters
