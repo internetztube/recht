@@ -438,13 +438,14 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40091654","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 45","id":"NOR40103905","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
 (2) Organisatorische und personelle Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung folgenden Tag an getroffen werden.
 (3) Das Bundesgesetz vom 4. Juli 1962, BGBl. Nr. 180, betreffend die Besorgung gerichtlicher Geschäfte durch Rechtspfleger (Rechtspflegergesetz), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 136/1983, wird aufgehoben.
 (4) § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am 15. Dezember 2007 in Kraft.
+(5) § 24 Abs. 2 und 3, § 25 Abs. 1 Z 1, § 25a samt Überschrift, § 27 Abs. 3, § 27a samt Überschrift, § 28 und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 treten mit 1. Jänner 2009 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12037305","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
