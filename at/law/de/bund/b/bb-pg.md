@@ -510,15 +510,14 @@ nicht übersteigen.
 (3) Ist der Fälligkeitstag ein Samstag, ein Sonntag oder ein gesetzlicher Feiertag, so ist am vorhergehenden Werktag auszuzahlen. Darüber hinaus ist eine vorzeitige Auszahlung nur zulässig, um verspätete Auszahlungen zu vermeiden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40035054","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 32","id":"NOR40103813","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Auszahlung der Geldleistungen**
-§ 32. (1) Geldleistungen sind dem Anspruchsberechtigten oder seinem gesetzlichen Vertreter nach den für den Zahlungsverkehr der Österreichischen Bundesbahnen geltenden Vorschriften im Inland zuzustellen. Sie können auf Verlangen des Anspruchsberechtigten oder seines gesetzlichen Vertreters auch auf ein Scheckkonto bei der Österreichischen Postsparkasse oder auf ein Girokonto bei einer anderen inländischen Kreditunternehmung überwiesen werden.
-(2) Die Gebühren für die Zustellung der Geldleistungen im Inland tragen die Österreichischen Bundesbahnen.
-(3) Die Auszahlung wiederkehrender Geldleistungen durch Überweisung ist unter folgenden Voraussetzungen zulässig:
-- 1. Über das Konto, auf das die Geldleistungen überwiesen werden sollen, muss der Anspruchsberechtigte allein verfügungsberechtigt sein. Außer dem Anspruchsberechtigten kann jedoch seinem Ehegatten die Verfügungsberechtigung eingeräumt werden, wenn er sich unwiderruflich verpflichtet, den Österreichischen Bundesbahnen Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, bis zur Höhe jenes Betrages zu ersetzen, den er nach dem Tod des Anspruchsberechtigten von dessen Konto behoben hat. Der Ersatz zu Unrecht empfangener Geldleistungen hat nach Maßgabe der Bestimmungen des § 36 Abs. 2 zu erfolgen.
-- 2. Außerdem muss sich die Kreditunternehmung verpflichten, die wiederkehrenden Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, den Österreichischen Bundesbahnen insoweit zu erstatten, als diese nicht gemäß Z 1 vom weiteren Verfügungsberechtigten zu ersetzen sind.
-(4) Der Anspruchsberechtigte hat auf Verlangen binnen einer angemessenen Frist amtliche Lebensbestätigungen beizubringen. Wenn die amtliche Lebensbestätigung nicht rechtzeitig vorgelegt wird, ist bis zu ihrem Einlangen mit der Zahlung auszusetzen.
+§ 32. (1) Geldleistungen sind dem Anspruchsberechtigten, seinem gesetzlichen Vertreter oder dem vom Anspruchsberechtigten dafür mit einer Vorsorgevollmacht nach § 284f des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, Bevollmächtigten nach den für den Zahlungsverkehr der Österreichischen Bundesbahnen geltenden Vorschriften im Inland zuzustellen. Sie können auf Verlangen des Anspruchsberechtigten, seines gesetzlichen Vertreters oder des vom Anspruchsberechtigten dafür mit einer Vorsorgevollmacht nach § 284f ABGB Bevollmächtigten auch auf ein Girokonto bei einem Kreditinstitut in einem Mitgliedstaat des Europäischen Wirtschaftsraums (EWR) überwiesen werden.
+(2) Die Gebühren für die Zustellung oder Überweisung der Geldleistungen im Inland und der Standardüberweisung in Mitgliedstaaten des EWR tragen die Österreichischen Bundesbahnen, diejenigen für die sonstigen Überweisungen auf ein Girokonto der Empfänger.
+(3) Die Auszahlung wiederkehrender Geldleistungen ist nur zulässig, wenn der Anspruchsberechtigte über das Konto, auf das die Geldleistungen überwiesen werden sollen, verfügungsberechtigt ist. Außerdem muss sich das Kreditinstitut verpflichten, die wiederkehrenden Geldleistungen den Österreichischen Bundesbahnen zu ersetzen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind.
+(4) Sind für das Konto, auf das die Geldleistungen überwiesen werden sollen, weitere Personen zeichnungsberechtigt, so ist die Überweisung wiederkehrender Geldleistungen auf dieses Konto nur zulässig, wenn sich sämtliche weiteren zeichnungsberechtigten Personen schriftlich verpflichten, den Österreichischen Bundesbahnen die Geldleistungen zu ersetzen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dieses Konto überwiesen worden sind.
+(5) Der Anspruchsberechtigte hat auf Verlangen binnen einer angemessenen Frist eine amtliche Lebensbestätigung beizubringen. Wenn die amtliche Lebensbestätigung nicht rechtzeitig vorgelegt wird, ist bis zu ihrem Einlangen mit der Zahlung auszusetzen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40020604","since":"2000-10-01"} -->
@@ -550,15 +549,14 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40102101","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40103814","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen,
-des Gehaltes und der ruhegenussfähigen Zulagen
+**Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
 (2) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge mit Ausnahme der Zulagen gemäß §§ 23 und 24 sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
-(3) Die in § 634 Abs. 12 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
+(3) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1014,7 +1012,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40093861","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 62","id":"NOR40103816","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1055,6 +1053,10 @@ der Vollpension nicht überschreiten.
 - 1. § 14b Abs. 1 rückwirkend mit 1. Jänner 2005,
 - 2. § 5 Abs. 3 und § 16 Abs. 11 mit 1. Juli 2007.
 (17) § 16 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 tritt am 1. Oktober 2008 in Kraft und gilt auch für Personen, die vor diesem Tag einen Anspruch auf Pensionsversorgung erworben haben.
+(18) In der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 treten in Kraft:
+- 1. § 4 Abs. 3 mit 1. Jänner 2005,
+- 2. § 60 Abs. 6 Z 3 und Abs. 11a mit 1. November 2008.
+(19) Bei der Anpassung der Ruhe- und Versorgungsbezüge für das Jahr 2009 tritt anstelle des in § 37 Abs. 2 genannten 1. Jänner des betreffenden Jahres jeweils der 1. November 2008.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1106,13 +1108,13 @@ der Vollpension nicht überschreiten.
 (2) Bei der Bemessung von Witwen- und Witwerversorgungsgenüssen nach Todesfällen von Beamten und Beamtinnen, die im Zeitraum von 1. Juni 2004 bis 30. November 2004 eintreten, sind die §§ 14 bis 14c in der bis zum 30. Juni 2004 geltenden Fassung weiter anzuwenden, sofern ausschließlich Berechnungsgrundlagen nach § 14 Abs. 1 Z 2, Abs. 1a Z 2 oder Abs. 2, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, heranzuziehen sind.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40085959","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 66","id":"NOR40103817","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Abschnitt XII**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
 **Parallelrechnung**
 § 66. (1) Abschnitt XIII gilt nur für Beamte, die nach dem 31. Dezember 1954 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
-(2) Dem Beamten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 7 bzw. § 64 Abs. 1 entspricht, das sich aus der vom Beamten bis zum 31. Dezember 2004 erworbenen ruhegenussfähigen Gesamtdienstzeit ergibt.
+(2) Dem Beamten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 8 bzw. § 64 Abs. 1 entspricht, das sich aus der vom Beamten bis zum 31. Dezember 2004 erworbenen ruhegenussfähigen Gesamtdienstzeit ergibt.
 (3) Neben dem Ruhebezug ist für den Beamten eine Pension unter Anwendung des APG zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
 (4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
 (5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
