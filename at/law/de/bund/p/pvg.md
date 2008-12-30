@@ -528,9 +528,9 @@ Organe der Personalvertretung wahlberechtigt:
 - 2. für die Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss beim Landesschulrat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40010260","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 36","id":"NOR40103857","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung, Wissenschaft und Kultur, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrer zuständig ist.
+§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Unterricht, Kunst und Kultur, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 37
@@ -679,11 +679,11 @@ im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwe
 (2) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nehmen die im Bereich der Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Institute, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Institute nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, am 30. September 2007 eingerichteten Dienststellenausschüsse die Aufgaben weiter wahr, die den Dienststellenausschüssen bei den Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 zukommen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40031487","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 43","id":"NOR40103858","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-ABSCHNITT VI
-Schlußbestimmungen
-§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 44 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1994 (HDG 1994), BGBl. Nr. 522, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
+**ABSCHNITT VI**
+**Schlußbestimmungen**
+§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 44 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 2002 (HDG 2002), BGBl. I Nr. 167, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40010271","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
