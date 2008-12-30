@@ -167,13 +167,13 @@ Dauer und Ablauf des Ausbildungsdienstes
 § 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40093723","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40103824","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Richteramtsprüfung
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
 (2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
 (3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivilrecht und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind Sammlungen von Musterbeispielen und Formularbücher.
-(4) Folgende Gebiete der österreichischen Rechtsordnung – jeweils unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
+(4) Folgende Gebiete der österreichischen Rechtsordnung – hinsichtlich der Z 1 bis 8 unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
 - 1. bürgerliches Recht einschließlich des Internationalen Privatrechts sowie das Arbeits- und Sozialrecht;
 - 2. Unternehmensrecht einschließlich des Wechsel- und Scheckrechts, des Immaterialgüterrechts sowie des gewerblichen Rechtsschutzes;
 - 3. Zivilverfahrensrecht einschließlich des Außerstreitverfahrens-, Exekutions-, Konkurs-, Ausgleichs- und Anfechtungsrechts;
@@ -1132,23 +1132,22 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 § 76g. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40048396","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 77","id":"NOR40103836","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-VIII. ABSCHNITT
-Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
-Dienstverhältnisses
-Änderung der Verwendung
+**VIII. ABSCHNITT**
+**Änderung der Verwendung, des Dienstverhältnisses und Auflösung des Dienstverhältnisses**
+**Änderung der Verwendung**
 § 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 6 und 8 sowie in den §§ 65a und 78 nichts anderes bestimmt ist. Die Tätigkeit als Mitglied eines Personalsenates bei einem übergeordneten Gerichtshof bleibt hievon unberührt.
 (2) Für die Bezirksgerichte, bei denen nicht mehr als zwei volle Planstellen systemisiert sind, hat der Personalsenat des Gerichtshofes erster Instanz Richter benachbarter Bezirksgerichte mit der Vertretung zu betrauen. Zur Vertretung bei benachbarten Bezirksgerichten darf ein Richter ohne seine Zustimmung nicht mehr als 44 Arbeitstage je Kalenderjahr eingesetzt werden.
 (3) Für jene Fälle, in denen
 - 1. bei einem Bezirksgericht der Leiter einer Gerichtsabteilung aus anderen Gründen als wegen Erholungsurlaubes voraussichtlich oder tatsächlich länger als 44 Arbeitstage ohne Unterbrechung vom Dienst abwesend ist und die anderen Richter dieses Bezirksgerichtes durch die Vertretung erheblich stärker ausgelastet wären als es die Richter des übergeordneten Gerichtshofes sind und
-- 2. weder eine richterliche Ersatzplanstelle nach dem Allgemeinen Teil des jährlichen Stellenplans besetzt noch ein Sprengelrichter zugeteilt werden kann,
+- 2. weder eine richterliche Ersatzplanstelle nach dem Allgemeinen Teil des jährlichen Personalplans besetzt noch ein Sprengelrichter zugeteilt werden kann,
 hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter auszuweisen und festzulegen, für welche Bezirksgerichte die einzelnen Vertretungsrichter in welcher Reihenfolge vorgesehen sind. Vertretungsrichter sind diejenigen Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten), deren Ersternennung zum Richter am wenigsten lang zurückliegt. Die Zahl dieser Richter hat 5 vH der bei den unterstellten Bezirksgerichten systemisierten Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung), mindestens jedoch vier zu betragen; die Zahl und die Mindestzahl erhöhen sich um die Zahl der beim Gerichtshof besetzten richterlichen Ersatzplanstellen. Für die Dauer der Verwendung bei einem Bezirksgericht ist der Vertretungsrichter von den ihm beim Gerichtshof obliegenden Geschäften so zu entlasten, daß insgesamt eine möglichst gleichmäßige Auslastung der Richter des Gerichtshofes erreicht wird (§ 32 Abs. 1 des Gerichtsorganisationsgesetzes).
 (4) Soweit die nach Abs. 3 umschriebenen Vertretungsfälle Gerichtsabteilungen bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte betreffen, in denen ausschließlich oder weit überwiegend Strafsachen zu bearbeiten sind, hat die Geschäftsverteilung des jeweiligen Landesgerichtes für Strafsachen die im Abs. 3 angeordneten Festlegungen zu treffen.
 (5) Ein Vertretungsrichter ist tunlichst so lange bei dem betreffenden Bezirksgericht zu verwenden, wie der Ersatzfall andauert, es sei denn, der betreffende Richter scheidet aus dem Kreis der Vertretungsrichter aus. Falls mehrere Richter wegen desselben Ernennungstages für das Ausscheiden in Betracht kommen, entscheidet die längere für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
-(6) Soweit bei einem Gerichtshof erster Instanz auf Grund des Allgemeinen Teils des jährlichen Stellenplans mehr Richter ernannt sind als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, ist (sind) derjenige (diejenigen) Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten) Inhaber der auf Grund des Allgemeinen Teils des jährlichen Stellenplans zur Verfügung stehenden richterlichen Ersatzplanstelle(n), dessen (deren) Ersternennung zum Richter am wenigsten lang zurückliegt. Inhaber derartiger Planstellen können für die Dauer des Zeitraums, währenddessen - nach Auslaufen eines Ersatzfalles nach dem Allgemeinen Teil des jährlichen Stellenplans - bei diesem Gerichtshof mehr Richter tätig sind (oder wären) als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, für einen anderen Ersatzfall nach dem Allgemeinen Teil des Stellenplans auch außerhalb des Sprengels des Gerichtshofes erster Instanz verwendet werden. Die Inhaber der richterlichen Ersatzplanstellen sind in der Geschäftsverteilung auszuweisen.
-(7) Sobald eine Richterin die beabsichtigte Inanspruchnahme eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 meldet, kann die Ausschreibung (§ 30) der nach dem Allgemeinen Teil des jährlichen Stellenplans hiefür vorgesehenen Ersatzplanstellen erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Richterin besetzt werden.
-(8) Soweit im Abs. 6 sowie im Allgemeinen Teil des jährlichen Stellenplans auf Gerichtshöfe erster Instanz abgestellt wird, sind darunter sinngemäß auch Bezirksgerichte mit zumindest zehn (ganzen) systemisierten Richterplanstellen zu verstehen.
+(6) Soweit bei einem Gerichtshof erster Instanz auf Grund des Allgemeinen Teils des jährlichen Personalplans mehr Richter ernannt sind als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, ist (sind) derjenige (diejenigen) Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten) Inhaber der auf Grund des Allgemeinen Teils des jährlichen Personalplans zur Verfügung stehenden richterlichen Ersatzplanstelle(n), dessen (deren) Ersternennung zum Richter am wenigsten lang zurückliegt. Inhaber derartiger Planstellen können für die Dauer des Zeitraums, währenddessen - nach Auslaufen eines Ersatzfalles nach dem Allgemeinen Teil des jährlichen Personalplans - bei diesem Gerichtshof mehr Richter tätig sind (oder wären) als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, für einen anderen Ersatzfall nach dem Allgemeinen Teil des Personalplans auch außerhalb des Sprengels des Gerichtshofes erster Instanz verwendet werden. Die Inhaber der richterlichen Ersatzplanstellen sind in der Geschäftsverteilung auszuweisen.
+(7) Sobald eine Richterin die beabsichtigte Inanspruchnahme eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 meldet, kann die Ausschreibung (§ 30) der nach dem Allgemeinen Teil des jährlichen Personalplans hiefür vorgesehenen Ersatzplanstellen erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Richterin besetzt werden.
+(8) Soweit im Abs. 6 sowie im Allgemeinen Teil des jährlichen Personalplans auf Gerichtshöfe erster Instanz abgestellt wird, sind darunter sinngemäß auch Bezirksgerichte mit zumindest zehn (ganzen) systemisierten Richterplanstellen zu verstehen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107827","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1348,7 +1347,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 - 2. die wissentliche Täuschung über die Erfüllung unmittelbarer oder mittelbarer gesetzlicher Voraussetzungen für das Richteramt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40048408","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 102","id":"NOR40103837","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Verjährung**
 § 102. (1) Durch Verjährung wird die Verfolgung des Richters wegen Verletzung der Standes- oder Amtspflichten ausgeschlossen, wenn gegen ihn innerhalb der Verjährungsfristen ein Disziplinarverfahren nicht eingeleitet, über ihn eine Ordnungsstrafe nicht verhängt oder zu seinem Nachteil ein rechtskräftig beendetes Disziplinarverfahren nicht wieder aufgenommen worden ist.
@@ -1356,7 +1355,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (3) Die Verjährungsfrist beträgt bei Dienstvergehen fünf Jahre, bei Ordnungswidrigkeiten zwei Jahre.
 (4) Der Lauf der Verjährungsfrist beginnt im Zeitpunkt der Beendigung des pflichtwidrigen Verhaltens oder, wenn dieses bereits Gegenstand eines Disziplinarverfahrens gewesen ist, mit dessen rechtskräftiger Erledigung.
 (5) Der Lauf der Verjährungsfrist wird unterbrochen, wenn der Richter innerhalb der Verjährungsfrist eine neue, als Dienstvergehen oder Ordnungswidrigkeit zu ahndende Pflichtverletzung begangen hat. Sie beginnt im Zeitpunkt der Beendigung des neuen pflichtwidrigen Verhaltens von neuem zu laufen.
-(6) Der Lauf der Verjährungsfrist wird für die Dauer des strafgerichtlichen Verfahrens oder des Verwaltungsstrafverfahrens gehemmt, wenn die Pflichtverletzung des Richters Gegenstand eines solchen Verfahrens ist.
+(6) Der Lauf der Verjährungsfrist wird für die Dauer des Strafverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, oder des Verwaltungsstrafverfahrens gehemmt, wenn die Pflichtverletzung des Richters Gegenstand eines solchen Verfahrens ist.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR40048409","since":"2003-12-31"} -->
@@ -1672,10 +1671,10 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 143. Das Disziplinarverfahren ist einzustellen, wenn der Beschuldigte vor Rechtskraft des Erkenntnisses stirbt oder aus dem Dienstverhältnis austritt.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40048448","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 144","id":"NOR40103838","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Ruhen des Disziplinarverfahrens
-§ 144. Wird gegen den Richter wegen der ihm zur Last gelegten Pflichtverletzung auch ein strafgerichtliches Verfahren eingeleitet, so ruht das Disziplinarverfahren bis zum Abschluß des strafgerichtlichen Verfahrens.
+**Ruhen des Disziplinarverfahrens**
+§ 144. Wird gegen den Richter wegen der ihm zur Last gelegten Pflichtverletzung auch ein strafgerichtliches Verfahren eingeleitet, so ruht das Disziplinarverfahren bis zum Abschluß des Strafverfahrens nach der StPO.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40048449","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1858,29 +1857,27 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40102087","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 166d","id":"NOR40103839","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
-Versetzung in den Ruhestand
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
+**Versetzung in den Ruhestand**
 § 166d. (1) § 87 ist auf Richter, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-bis einschließlich 31. Dezember 1953 60.
-1. Jänner 1954 bis 31. Dezember 1954 64.
+| bis einschließlich 31. Dezember 1953 | 60. |
+| 1. Jänner 1954 bis 31. Dezember 1954 | 64. |
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
 - 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
+- 5a. Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 BSVG, soweit sie nach dem vollendeten 18. Lebensjahr liegen,
 - 6. Zeiten eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG) sowie
 - 7. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
 Eine doppelte Zählung ein und desselben Zeitraumes ist nicht zulässig.
 (3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
-(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach
-Abs. 3 beträgt
-1. für Zeiten nach § 53 Abs. 2 lit. h des
-Pensionsgesetzes 1965 ....................... 1 868,3 Euro und
-2. für Zeiten nach § 53 Abs. 2 lit. i des
-Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
+(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs. 3 beträgt
+| 1. für Zeiten nach § 53 Abs. 2 lit. h desPensionsgesetzes 1965 | 1 868,3 € und |
+| 2. für Zeiten nach § 53 Abs. 2 lit. i des Pensionsgesetzes 1965 | 3 736,6 €. |
 Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 22 Abs. 2 des Gehaltsgesetzes 1956 in der am 31. Dezember 2004 geltenden Fassung ergibt.
 (5a) Wurden nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs. 4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
@@ -2200,13 +2197,13 @@ ____________________________________________________________________
 (3) Mit Ermächtigung des Bundesministeriums für Justiz haben der Leiter der Generalprokuratur die Ausschreibung der übrigen Planstellen bei der Generalprokuratur und der Leiter der Oberstaatsanwaltschaft die Ausschreibung der übrigen Planstellen im Bereich der Oberstaatsanwaltschaft zu veranlassen.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40093749","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 178","id":"NOR40103846","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 § 178. (1) Die Ausschreibung hat die staatsanwaltschaftliche Planstelle zu bezeichnen und den Hinweis zu enthalten, dass Bewerber die gesetzlichen Voraussetzungen für die Ernennung zum Staatsanwalt erfüllen müssen.
 (2) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
 (3) Die Ausschreibung hat im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen soll.
-(5) Sobald eine Staatsanwältin, die bei Justizbehörden in den Ländern, oder bei der Generalprokuratur verwendet wird, die beabsichtigte Inanspruchnahme einer Karenz nach dem MSchG meldet, kann die Ausschreibung der nach dem Allgemeinen Teil des jährlichen Stellenplans hiefür vorgesehenen Ersatzplanstelle erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Staatsanwältin besetzt werden.
+(5) Sobald eine Staatsanwältin, die bei Justizbehörden in den Ländern, oder bei der Generalprokuratur verwendet wird, die beabsichtigte Inanspruchnahme einer Karenz nach dem MSchG meldet, kann die Ausschreibung der nach dem Allgemeinen Teil des jährlichen Personalplans hiefür vorgesehenen Ersatzplanstelle erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Staatsanwältin besetzt werden.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR40093750","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2575,7 +2572,7 @@ in der Gehaltsstufe 16 .................... 52,6 €.
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind § 4, § 4a, § 22, § 65 und § 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40093895","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 207","id":"NOR40103855","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **5. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2687,6 +2684,8 @@ mit 1. Jänner 2002.
 (47) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
 - 1. Die Änderung des Titels, Artikel I Abs. 1, Artikel IIa samt Überschrift, § 16 Abs. 4, § 54 Abs. 1, § 57 Abs. 1, § 72 Abs. 8, die Bezeichnungsänderung des 3. Teils, die übrigen Bestimmungen des 4. Teils (§§ 173 bis 206), die Bezeichnungsänderung des bisherigen 4. Teils und der Bisherigen §§ 173 und 174 sowie die Aufhebung des § 16 Abs. 6 mit 1. Jänner 2008. § 16 Abs. 4 und Abs. 6 bleiben jedoch auf jene Fälle weiterhin anwendbar, in denen ein Ansuchen auf Zulassung zur Richteramtsprüfung (§ 21 Abs. 1) bis zum 31. März 2008 gestellt wird. § 203 ist mit der Maßgabe anzuwenden, dass als Ernennung im Sinne dieser Bestimmungen nur Ernennungen mit Wirksamkeit ab 1. Jänner 2008 gelten. Zum 31. Dezember 2007 anhängige Disziplinarverfahren gegen Staatsanwälte auf Grund der Bestimmungen des BDG 1979 sind nach diesen Bestimmungen zu Ende zu führen.
 - 2. Die Änderung des § 2 Abs. 1 Z 4 lit. a, § 2a und § 3 Abs. 4 mit 1. September 2009. Diese Bestimmungen sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31. August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnenen Fristenlauf hat.
+(48) Art. IIa, § 2 Abs. 1 Z 3, § 9 Abs. 2, § 9 Abs. 4 erster Satz, § 14 Abs. 2 und 3, § 16 Abs. 4 Z 8 und 9, § 54 Abs. 1 Z 4 und 6, § 57, § 66 Abs. 1, § 67, § 68, § 72b Abs. 5, § 73, § 75a Abs. 2 Z 2, § 75c Abs. 6 und § 108a samt Überschrift, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 175 Abs. 1, § 181 Abs. 1, § 190, § 192, § 197, § 198, § 200 Abs. 1, § 204a samt Überschrift, die Überschrift zu § 206 und § 206 zweiter Satz sowie der Entfall des § 72 Abs. 8 und des § 173 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 treten mit 1. Jänner 2009 in Kraft. Die fünfjährige Amtsperiode für die Mitglieder der Personalkommission beim Bundesministerium für Justiz gilt erstmals für die mit Wirkung vom 1. Juli 2010 erfolgenden Entsendungen.
+(49) § 75a Abs. 2 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 ist auf Karenzurlaube anzuwenden, die am 1. Jänner 2009 bestehen oder danach angetreten werden. Die gemäß § 75a Abs. 2 lit. b in der bis zum Ablauf des 31. Dezember 2008 geltenden Fassung verfügte Berücksichtigung der Zeit eines Karenzurlaubes für zeitabhängige Rechte gilt bei diesen Karenzurlauben auch für die nach der jeweiligen Verfügung nicht mehr für zeitabhängige Rechte zu berücksichtigende Zeit des Karenzurlaubes.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40093743","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2753,15 +2752,11 @@ Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 1
 (4) Der Bundeskanzler ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40072878","since":"2006-07-01"} -->
+<!-- {"label":"Art. 7","id":"NOR40103819","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Artikel VII**
-**In-Kraft-Treten, Übergangsbestimmungen und Vollziehung**
-**(Anm.: aus BGBl. I Nr. 7/2006, zu § 63, BGBl. Nr. 305/1961)**
-(1) Dieses Bundesgesetz tritt mit 1. Juli 2006 in Kraft.
-(2) Auf Schiedsverfahren, die noch vor dem 1. Juli 2006 eingeleitet wurden, sind die bisher geltenden Bestimmungen anzuwenden.
-(3) Die Wirksamkeit von Schiedsvereinbarungen, die vor dem 1. Juli 2006 geschlossen worden sind, richtet sich nach den bisher geltenden Bestimmungen.
-(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
+**Mitwirkung bei Ernennungen**
+Bei der Besetzung von Planstellen ist § 3 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, sinngemäß anzuwenden.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
