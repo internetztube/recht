@@ -134,17 +134,18 @@ Ausschreibung
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40093904","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40103869","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Abschnitt IV
-Arten und Zusammensetzung der Begutachtungskommissionen
-Gemeinsame Bestimmungen
-§ 7. (1) Bei den für die Ausschreibung zuständigen Stellen (§ 5 Abs. 1 und Abs. 1a) sind Begutachtungskommissionen, und zwar
-- 1. für Ausschreibungen gemäß den §§ 2 und 3 Begutachtungskommissionen im Einzelfall und
-- 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
+**Abschnitt IV**
+**Arten und Zusammensetzung der Begutachtungskommissionen**
+**Gemeinsame Bestimmungen**
+§7. (1) Bei den für die Ausschreibung zuständigen Stellen (§5 Abs.1 und Abs.1a) sind Begutachtungskommissionen, und zwar
+- 1. für Ausschreibungen gemäß den §§2 und 3 Begutachtungskommissionen im Einzelfall und
+- 2. für Ausschreibungen gemäß §4 ständige Begutachtungskommissionen,
 einzurichten.
+(1a) Für Ausschreibungen gemäß §2 Abs.1 Z3 ist im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten die gemäß Abs.1 Z2 eingerichtete ständige Begutachtungskommission zuständig.
 (2) Die Begutachtungskommissionen haben aus vier Mitgliedern zu bestehen. Die Leiterin/der Leiter der zuständigen Zentralstelle hat ein weibliches und ein männliches Mitglied zu bestellen. Die Gewerkschaft Öffentlicher Dienst und der zuständige Zentralausschuss haben je ein Mitglied zu entsenden.
-(2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs. 2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
+(2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs.2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
 (3) Jeder Bundesbedienstete hat einer Bestellung zum Mitglied einer Begutachtungskommission Folge zu leisten.
 (4) Der Leiter der zuständigen Zentralstelle hat eines der von ihm bestellten Mitglieder mit dem Vorsitz der Begutachtungskommission zu betrauen.
 (5) Bedienstete, die außer Dienst gestellt wurden, und Bedienstete, gegen die ein Disziplinarverfahren eingeleitet wurde, dürfen einer Begutachtungskommission nicht angehören.
