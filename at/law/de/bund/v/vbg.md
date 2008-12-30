@@ -1544,10 +1544,18 @@ des Gehaltsgesetzes 1956.
 (8) Die Bestimmungen des §24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des §46 Abs.2 bis 6 gilt.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40080157","since":"2006-09-01","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 46a","id":"NOR40103757","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Verwendungsbezeichnung
-§ 46a. Lehrer der Entlohnungsgruppen l pa und l 1 führen die Verwendungsbezeichnung „Professor“.
+**Verwendungsbezeichnung**
+§ 46a. (1) Vertragslehrer führen:
+- 1. in den Entlohnungsgruppen l ph und l 1 die Verwendungsbezeichnung „Professor“,
+- 2. in den Entlohnungsgruppen l 2 und l 3 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrer“, „Erzieher“, „Fachlehrer“, „Kindergärtner“, „Sonderkindergärtner“, „Sonderschullehrer“ oder „Praxisschullehrer“.
+(2) Abweichend von Abs. 1 führt:
+- 1. der Leiter einer Schule oder eines Bundeskonvikts die Verwendungsbezeichnung „Direktor“,
+- 2. der Vorstand einer Abteilung einer Lehranstalt im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Abteilungsvorstand“,
+- 3. der Fachvorstand im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Fachvorstand“,
+- 4. der Erziehungsleiter an einer Internatsschule des Bundes die Verwendungsbezeichnung „Erziehungsleiter“.
+(3) Vertragslehrerinnen führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40160483","since":"2004-08-02","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -1665,11 +1673,11 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
 ## § 49f
-<!-- {"label":"§ 49f","id":"NOR40089037","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 49f","id":"NOR40103760","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-2. Unterabschnitt
-Professoren
-Dienstverhältnis
+**2. Unterabschnitt**
+**Professoren**
+**Dienstverhältnis**
 § 49f. (1) Professoren üben die Funktion eines Universitätsprofessors (§ 97 des Universitätsgesetzes 2002) aus. Diese Professoren und Vertragsprofessoren gemäß § 57 sind einander in funktioneller Hinsicht gleichgestellt.
 (2) Professoren gemäß Abs. 1 stehen in einem zeitlich befristeten oder in einem unbefristeten Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens sieben Jahren zu begrenzen.
 (3) Anstellungserfordernisse für Professoren der wissenschaftlichen Fächer sind:
@@ -1690,7 +1698,7 @@ Dienstverhältnis
 Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende künstlerische oder künstlerisch-wissenschaftliche Eignung ersetzt werden.
 (5) Die Universität hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
 (6) Im Dienstvertrag sind die Fachbezeichnung und die Universität anzuführen.
-(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 4 und 6, 22a, 22b, 26, 27a Abs. 1 und 4 bis 8 und 10, 27c, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 4 und 6, 22a, 22b, 26, 27a Abs. 1 und 4 bis 8, 27c, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Wissenschaft und Forschung und ist an die Zustimmung der beteiligten Universitäten gebunden.
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
@@ -2095,13 +2103,17 @@ gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzu
 § 54c. Auf die Abgeltung der Lehrtätigkeit ist § 52 des Gehaltsgesetzes 1956 anzuwenden. § 21 ist auf diese Geldleistungen nicht anzuwenden.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR40093693","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 54e","id":"NOR40103764","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
 Krankenanstalt
 § 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 341,4 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 466,7 €.
-(2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub oder eine Freistellung gemäß § 160 BDG 1979, während dessen (derer) der Vertragsassistent den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Unterbleibt die Mitwirkung an den im Abs. 1 genannten Aufgaben aus einem anderen Grund für länger als einen Monat, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Tag an bis zum letzten Tag des Unterbleibens der Mitwirkung. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
+(2) Unterbleibt die Mitwirkung an den in Abs. 1 genannten Aufgaben länger als einen Monat, ruht die Vergütung nach Abs. 1 vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages des Unterbleibens der Mitwirkung. Zeiträume
+- 1. eines Urlaubs, während dessen der Vertragsassistent den Anspruch auf Monatsentgelt behält,
+- 2. einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung des Monatsentgelts oder
+- 3. einer Dienstverhinderung auf Grund eines Dienstunfalls
+einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1 bis 3 in einen Zeitraum im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (3) Nicht vollbeschäftigte Vertragsassistenten erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
 (4) Personen, deren Dienstverhältnis am 1. Jänner 2000 nicht mehr bestanden hat, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
 
@@ -2112,17 +2124,16 @@ Krankenanstalt
 § 54f. § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 84 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40060288","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 55","id":"NOR40103766","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Abschnitt IV
-Sonderbestimmungen für Vertragsprofessoren an Universitäten und
-Vertragsdozenten an Universitäten
-Vertragsdozenten
+**Abschnitt IV**
+**Sonderbestimmungen für Vertragsprofessoren an Universitäten und Vertragsdozenten an Universitäten**
+**Vertragsdozenten**
 § 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitätsdozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
 (1a) Abs. 1 ist auf einen Vertragslehrer an Universitäten (§ 50) und auf einen Vertragsbediensteten des höheren Dienstes in wissenschaftlicher Verwendung mit einer für ihre Verwendung in Betracht kommenden Lehrbefugnis als Universitätsdozent anzuwenden, wenn sie organisationsrechtlich zum wissenschaftlichen und künstlerischen Universitätspersonal (§ 94 Abs. 1 Z 4 des Universitätsgesetzes 2002) gehören oder wie ein Vertragsassistent verwendet werden.
 (2) Ein vor der Überstellung allenfalls noch gemäß den §§ 52 oder 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
 (3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
-(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 8 und 10, 27c, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 8, 27c, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (5) Personen, die am 1. Oktober 1997 in einem Dienstverhältnis als Vertragsassistent stehen und eine für ihre Verwendung in Betracht kommende Lehrbefugnis als Universitäts(Hochschul)dozent besitzen, gelten ab diesem Tag als Vertragsdozenten gemäß Abs. 1. Diese Vertragsdozenten sind vom Rektor der betreffenden Universität (Hochschule) vom Wirksamwerden der Überleitung schriftlich zu verständigen. Eine solche Überleitung unterbleibt, wenn der Vertragsassistent dem Rektor bis spätestens 30. September 1997 schriftlich mitteilt, daß er sie nicht wünscht.
 
 ## § 55a
@@ -2194,10 +2205,10 @@ Krankenanstalt
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40060291","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 57","id":"NOR40103769","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vertragsprofessoren
-Aufnahme
+**Vertragsprofessoren**
+**Aufnahme**
 § 57. (1) Vertragsprofessoren üben die Funktion eines Universitätsprofessors (§ 97 des Universitätsgesetzes 2002) aus. Sie stehen in einem zeitlich befristeten (Abs. 2) oder in einem unbefristeten (Abs. 3) Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens fünf Jahren zu begrenzen, eine einmalige Verlängerung um höchstens fünf Jahre ist zulässig.
 (2) Die Aufnahme in ein zeitlich befristetes Dienstverhältnis darf erfolgen:
 - 1. als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten (§ 160 BDG 1979) Universitätsprofessor oder
@@ -2209,7 +2220,7 @@ Aufnahme
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten zuständigen Bundesministers aufgenommen werden.
 (6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
-(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 5a bis 6c, 10 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 8 und 10, 27c, 28b, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 5a bis 6c, 10 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 8, 27c, 28b, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (8) Aufnahmen gemäß Abs. 2 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
 
 ## § 57a
@@ -2322,11 +2333,14 @@ ____________________________________________________________________
 § 62. Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Pflegedienst-Chargenzulage im Ausmaß der um 5% erhöhten Pflegedienst-Chargenzulage, auf die die vergleichbaren Beamten des Krankenpflegedienstes nach § 111 des Gehaltsgesetzes 1956 Anspruch haben.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40093697","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 63","id":"NOR40103771","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung für Vertragsbedienstete des Krankenpflegedienstes
+**Vergütung für Vertragsbedienstete des Krankenpflegedienstes**
 § 63. (1) Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Vergütung. Der Anspruch auf diese Vergütung richtet sich mit der Maßgabe nach § 112 Abs. 1 des Gehaltsgesetzes 1956, daß an die Stelle der Gehaltsstufen Entlohnungsstufen treten.
-(2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub, während dessen der Vertragsbedienstete den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Vertragsbedienstete aus einem anderen Grund länger als einen Monat vom Dienst abwesend, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Tag an bis zum letzten Tag der Abwesenheit vom Dienst. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
+(2) Ist der Vertragsbedienstete länger als einen Monat vom Dienst abwesend, ruht die Vergütung nach Abs. 1 vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages der Abwesenheit vom Dienst. Zeiträume
+- 1. eines Urlaubs, während dessen der Vertragsbedienstete den Anspruch auf Monatsentgelt behält, oder
+- 2. einer Dienstverhinderung auf Grund eines Dienstunfalls
+einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1 oder 2 in eine Abwesenheit im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (3) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
 
 ## § 64
@@ -2423,6 +2437,15 @@ angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von 
 (2) Die Vertragsbediensteten der Entlohnungsschemata v und h sind verpflichtet, jene Grundausbildung zu absolvieren, die nach dem BDG 1979 und den auf Grund des BDG 1979 erlassenen Grundausbildungsverordnungen als Ernennungs- oder Definitivstellungserfordernis für einen Beamten vorgesehen ist, der auf dem betreffenden Arbeitsplatz verwendet wird oder verwendet werden soll. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden. Der Dienstgeber hat dafür zu sorgen, dass dem Vertragsbediensteten der Entlohnungsschemata v oder h die Grundausbildung so rechtzeitig vermittelt wird, dass er die Dienstprüfung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Ausbildungsphase ablegen kann.
 (3) Der Dienstgeber hat den Vertragsbediensteten der nach Abs. 2 in Betracht kommenden Grundausbildung zuzuweisen. Erfolgt die Zuweisung nicht so rechtzeitig, dass der Vertragsbedienstete die Grundausbildung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist abschließen kann, gilt die Ausbildungsphase abweichend von § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
 (4) Würde die Ausbildungsphase wegen Anrechnung von Zeiten nach § 66 Abs. 3 vor dem Tag enden, an dem die einjährige Dauer des gegenwärtigen Dienstverhältnisses vollendet wird, hat die Zuweisung abweichend vom Abs. 3 zweiter Satz so rechtzeitig zu erfolgen, daß sie der Vertragsbedienstete spätestens nach einjähriger Dauer des Dienstverhältnisses abschließen kann. Wird in diesem Fall die Dienstprüfung innerhalb dieses Jahres erfolgreich abgelegt oder ist die Zuweisung so spät erfolgt, daß der Vertragsbedienstete die Dienstprüfung nicht innerhalb dieses Jahres erfolgreich ablegen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
+
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR40103772","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+
+**Verwendungsbezeichnungen**
+§ 67a. (1) Vertragsbedienstete des Verwaltungsdienstes führen bei entsprechender Verwendung die im § 140 Abs. 3 BDG 1979 vorgesehenen Verwendungsbezeichnungen.
+(2) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 vom Bundesminister für europäische und internationale Angelegenheiten durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
+(3) Weibliche Vertragsbedienstete führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
+(4) Verwendungsbezeichnungen können mit einem Zusatz geführt werden, der auf die Verwendung in einer bestimmten Dienststelle hinweist. Dieser Zusatz ist nicht Bestandteil der Verwendungsbezeichnung.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40093699","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2830,7 +2853,7 @@ in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden
 - 2. ist §26 Abs.1a anzuwenden.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR40089040","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 82a","id":"NOR40103778","since":"2008-12-30"} -->
 
 Vorrückungsstichtag und europäische Integration
 § 82a. (1) Weist ein Vertragsbediensteter Vordienstzeiten
@@ -2963,9 +2986,9 @@ innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein �
 § 85. Vertragsbediensteten, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 131 des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 131 des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40093707","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 86","id":"NOR40103779","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung im militärluftfahrttechnischen Dienst
+**Vergütung im militärluftfahrttechnischen Dienst**
 § 86. (1) Vertragsbediensteten der Entlohnungsschemata I und II gebührt eine monatliche Vergütung, wenn sie
 - 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968, BGBl. Nr. 395, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
@@ -2974,7 +2997,10 @@ Vergütung im militärluftfahrttechnischen Dienst
 - 2. des Ausdrucks „(Verwendungsgruppen A 1)” der Ausdruck „(Entlohnungsgruppe a)”
 treten.
 (2a) Abweichend von Abs. 2 ist für Vertragsbedienstete, die gemäß § 61 Abs. 15 WG 2001 zu einer Unteroffiziersfunktion herangezogen werden, auf die Höhe der Vergütung § 101 Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
-(3) Der Anspruch auf die Vergütung wird durch einen Urlaub, während dessen der Vertragsbedienstete den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Vertragsbedienstete aus einem anderen Grund länger als einen Monat vom Dienst abwesend, ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Tag an bis zum letzten Tag der Abwesenheit vom Dienst. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
+(3) Ist der Vertragsbedienstete länger als einen Monat vom Dienst abwesend, ruht die Vergütung vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages der Abwesenheit vom Dienst. Zeiträume
+- 1. eines Urlaubs, während dessen der Vertragsbedienstete den Anspruch auf Monatsentgelt behält, oder
+- 2. einer Dienstverhinderung auf Grund eines Dienstunfalls
+einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1 oder 2 in eine Abwesenheit im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
@@ -3248,9 +3274,9 @@ Sonderverträge und Teuerungszulage
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40093711","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 100","id":"NOR40103782","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Inkrafttreten von Änderungen dieses Bundesgesetzes
+**Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
 - 1. § 41 Abs. 5 bis 12, § 44a Abs. 1 und § 73c in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
 - 2. § 44a Abs. 5 in der Fassung des Art. III Z 19 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
@@ -3347,7 +3373,7 @@ Mit Ablauf des 31. Dezember 2003 tritt § 22 Abs. 5 in der bis zu diesem Zeitpun
 (26) § 52a Abs. 3 und § 52b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 treten mit 1. Jänner 2000 in Kraft.
 (27) § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 27h, § 28a Abs. 3, § 29b Abs. 3, § 29c Abs. 2, § 29d Abs. 2, § 29f Abs. 1 Z 2, § 29g Abs. 3, § 32 Abs. 3 Z 1 lit. a, § 35 Abs. 3 Z 2 lit. c, Z 3 und 4 und Abs. 4a, § 41 Abs. 1, § 42c Abs. 1 Z 1, § 42f Abs. 1 Z 2, § 44, § 44a Abs. 2, 3, 4, 5, 6, 7, 8 und 9, § 44b, § 44c Abs. 1, § 52 Abs. 3 Z 1 lit. a, § 52a Abs. 4 Z 1, § 54, § 56 Abs. 1, § 58c Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 (28) In der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten in Kraft:
-- 1. § 83 (der vor dem 1. Jänner 1999 die Bezeichnung "§ 72a" führte) Abs. 3 mit 1. September 1998,
+- 1. § 83 (der vor dem 1. Jänner 1999 die Bezeichnung “§ 72a” führte) Abs. 3 mit 1. September 1998,
 - 2. die Überschrift zu § 22, § 22 Abs. 6, die §§ 54e und 56e samt Überschriften, die Neubezeichnung des bisherigen § 54e als § 54f und § 78 samt Überschrift mit 1. Jänner 1999,
 - 3. die Anlage zu § 26 Abs. 2a Z 3 und (Anm.: § 26) Abs. 6 Z 2 mit 1. August 1999,
 - 4. § 89 samt Überschrift mit 1. Jänner 2000,
@@ -3434,11 +3460,15 @@ mit 30. September 2001,
 - 3. § 26 Abs. 2, § 26 Abs. 2f Z 4, § 29f Abs. 1 Z 1 und 2 und Abs. 4 Z 2 und § 82a Abs. 1 Z 4, § 84 Abs. 7, § 84a und § 92c Abs. 5 mit 1. Juli 2007,
 - 4. die die §§ 20a, 20b und 47a betreffenden Zeilen des Inhaltsverzeichnisses, § 20a samt Überschrift, § 20b samt Überschrift, § 29e Abs. 2 Z 2, § 37a Abs. 1 und § 47a samt Überschrift mit 1. September 2007 und
 - 5. § 40 Abs. 3 Z 1 mit 1. Oktober 2007.
-(47) Vereinbarungen gemäß § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 können bereits von dem der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag an geschlossen werden, sie dürfen jedoch frühestens mit 1. Jänner 2008, bei Vertragslehrern des Entlohnungsschemas I L mit 1. September 2007, rechtswirksam werden. Die §§ 20a und 20b sind mit den in § 47a vorgesehenen Maßgaben ab 1. Jänner 2014 nur mehr auf Vertragslehrer des Entlohnungsschemas I L anzuwenden. Für alle anderen Vertragsbediensteten hat die Rahmenzeit im Sinne des § 20a Abs. 1 spätestens mit Ablauf des 31. Dezember 2013 zu enden.
+(47) Vereinbarungen gemäß § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 können bereits von dem der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag an geschlossen werden, sie dürfen jedoch frühestens mit 1. Jänner 2008, bei Vertragslehrern des Entlohnungsschemas I L mit 1. September 2007, rechtswirksam werden. Die §§ 20a und 20b sind mit den in § 42a vorgesehenen Maßgaben ab 1. Jänner 2019 nur mehr auf Vertragslehrer des Entlohnungsschemas I L anzuwenden. Für alle anderen Vertragsbediensteten hat die Rahmenzeit im Sinne des § 20a Abs. 1 spätestens mit Ablauf des 31. Dezember 2018 zu enden.
 (48) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
 - 1. § 2 mit 10. August 2002,
 - 2. § 15 Abs. 4 und 5, § 67 Abs. 1, § 77 Abs. 3, § 80a samt Überschrift und § 100 Abs. 46 Z 3 mit 1. Juli 2007,
 - 3. § 3b Abs. 1 und 2, § 11 Abs. 1, § 14 Abs. 1, § 17 Abs. 3, § 22 Abs. 1 und 2, § 26 Abs. 10 und 11, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1 und 2, § 56, § 56e Abs. 1, § 61 Abs. 1, § 63 Abs. 2, § 68 Abs. 6, § 69 Abs. 7, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 86 Abs. 3, § 95 Abs. 1 und 1a, § 95a mit 1. Jänner 2008.
+(49) In der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 treten in Kraft:
+- 1. § 29 Abs. 2 Z 1 und Abs. 4 mit 1. Jänner 2008 und
+- 2. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 27g Abs. 6, § 29 Abs. 7, § 29c Abs. 4 Z 2, § 29f Abs. 8, § 35 samt Überschrift, § 37a Abs. 1 (Anm.: von Novelle nicht betroffen), § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 47 Abs. 2, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 92c Abs. 3, § 95 Abs. 1 sowie der Entfall des § 27a Abs. 10 mit 1. Jänner 2009.
+(50) § 29c Abs. 4 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 ist auf Karenzurlaube anzuwenden, die am 1. Jänner 2009 bestehen oder danach angetreten werden. Die gemäß § 29c Abs. 2 lit. b in der bis zum Ablauf des 31. Dezember 2008 geltenden Fassung verfügte Berücksichtigung der Zeit eines Karenzurlaubes für zeitabhängige Rechte gilt bei diesen Karenzurlauben auch für die nach der jeweiligen Verfügung nicht mehr für zeitabhängige Rechte zu berücksichtigende Zeit des Karenzurlaubes.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
