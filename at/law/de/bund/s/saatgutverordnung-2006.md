@@ -13,14 +13,14 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091740","since":"2007-11-01","amended_by":"BGBl. II Nr. 301/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40103783","since":"2008-12-30","amended_by":"BGBl. II Nr. 503/2008"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. (1) Mit dieser Verordnung werden Durchführungsbestimmungen zum SaatG 1997 erlassen.
 (2) Neben den Bestimmungen dieser Verordnung und anderer auf Grund des SaatG 1997 erlassener Verordnungen sind im Rahmen der Vollziehung des SaatG 1997 folgende Rechtsvorschriften anzuwenden:
-- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
+- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Richtlinie 2007/72/EG, ABl. Nr. L 329 vom 14.12.2007 S. 37;
 - 2. Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2309, zuletzt geändert durch die Richtlinie 2006/55/EG, ABl. Nr. L 159 vom 13.6.2006 S. 13;
 - 3. Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten, ABl. Nr. L vom 20.7.2002 S. 1, zuletzt geändert durch die Verordnung 2003/1829, ABl. Nr. L 268 vom 18.10.2003 S.1;
 - 4. Richtlinie 2002/54/EG über den Verkehr mit Betarübensaat, ABl. Nr. L 193 vom 20.7.2002 S. 7, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
@@ -28,11 +28,12 @@ language_status: "official"
 - 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Richtlinie 2003/61/EG, ABl. Nr. L 165 vom 3.7.2003 S. 23;
 - 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
 - 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Art. 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2007/48/EG, ABl. Nr. L 195 vom 27.7.2007 S. 29;
-- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2007/49/EG, ABl. Nr. L 195 vom 27.7.2007 S. 33;
+- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2007/49/EG, ABl. Nr. L 195 vom 27.7.2007 S. 33,zuletzt geändert durch die Richtlinie 2008/83/EG, ABl. Nr. L 219 vom 14.8.2008 S. 55;
 - 10. Entscheidung 2004/371/EG der Kommission über die Bedingungen für das Inverkehrbringen von Saatgutmischungen für Futterpflanzen, ABl. Nr. L 116 vom 22.4.2004 S. 39;
 - 11. Entscheidung 2004/842/EG der Kommission über Durchführungsbestimmungen, nach denen die Mitgliedstaaten das Inverkehrbringen von Saatgut der Sorten genehmigen können, für die die Aufnahme in den einzelstaatlichen Sortenkatalog für landwirtschaftliche Pflanzenarten oder für Gemüsearten beantragt wurde, ABl. Nr. L 362 vom 9.12.2004 S. 21;
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
-- 13. Richtlinie 2006/47/EG zur Festlegung besonderer Voraussetzungen im Hinblick auf das Vorhandensein von Avena fatua in Getreidesaatgut, ABl. Nr. L 136 vom 24.5.2006 S. 18.
+- 13. Richtlinie 2006/47/EG zur Festlegung besonderer Voraussetzungen im Hinblick auf das Vorhandensein von Avena fatua in Getreidesaatgut, ABl. Nr. L 136 vom 24.5.2006 S. 18;
+- 14. Richtlinie 2008/62/EG mit Ausnahmeregelungen für die Zulassung von Landsorten und anderen Sorten, die an die natürlichen und regionalen Gegebenheiten angepasst und von genetischer Erosion bedroht sind, sowie für das Inverkehrbringen von Saatgut bzw. Pflanzkartoffeln dieser Sorten, ABl. Nr. L 162 vom 21.6.2008 S. 13.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40084308","since":"2006-11-15"} -->
@@ -49,9 +50,9 @@ language_status: "official"
 - 7. „S“ für Standardsaatgut.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40084309","since":"2006-11-15"} -->
+<!-- {"label":"§ 3","id":"NOR40103784","since":"2008-12-30","amended_by":"BGBl. II Nr. 503/2008"} -->
 
-Termine für Anträge auf Anerkennung oder Zulassung
+**Termine für Anträge auf Anerkennung oder Zulassung**
 § 3. (1) Die Anträge auf Anerkennung oder Zulassung von Feldbeständen oder Pflanzenbeständen zur Produktion von Saatgut sind bis spätestens zu folgenden Terminen beim Bundesamt für Ernährungssicherheit zu stellen:
 - 1. bis zum 30. September des Anbaujahres bei
   - a) Winterraps, Winterrübsen sowie weiteren Öl- und Faserpflanzen mit Überwinterungsanbau,
@@ -79,8 +80,9 @@ Termine für Anträge auf Anerkennung oder Zulassung
 - 8. bis 30. Juni des Anbaujahres bei
   - a) Kohlrübe, Futterkohl, Futter- und Zuckerrübe zur Prüfung des Aufwuchses bei Sommerstecklingen,
   - b) Rotklee mit Samenernte im zweiten Schnitt,
-  - c) Zichorie,
-- 9. bis 15. Juli des Anbaujahres bei Luzernen mit Samenernte im zweiten Schnitt.
+  - c) Zichorie bei Samenernte von Samenträgern aus Sommerstecklingen,
+- 9. bis 15. Juli des Anbaujahres bei Luzernen mit Samenernte im zweiten Schnitt,
+- 10. bis 31. August des Anbaujahres bei Zichorie zur Prüfung des Aufwuchses bei Sommerstecklingen.
 (2) Abweichend von den in Abs. 1 genannten Terminen kann das Bundesamt für Ernährungssicherheit auf begründeten Antrag spätere Termine festlegen.
 (3) Für alle nicht in Abs. 1 genannten Arten kann der Antrag auf Anerkennung oder Zulassung abhängig vom Vegetationsablauf und dem Erfordernis, Überprüfungen in bestimmten Entwicklungsphasen der Pflanzen durchzuführen, beim Bundesamt für Ernährungssicherheit eingebracht werden, es sei denn im Sorten- und Saatgutblatt werden andere vegetationsbedingte Termine veröffentlicht.
 
@@ -94,6 +96,16 @@ Termine für Anträge auf Anerkennung oder Zulassung
 - 1. die Landwirte oder Saatgutanwender sich nicht mit dem Saatguthandel befassen und
 - 2. die Sorte des betreffenden Saatgutes nicht in der österreichischen Sortenliste, den gemeinschaftlichen Sortenkatalogen oder der OECD-Liste für den internationalen Saatgutverkehr zur Eintragung angemeldet oder eingetragen ist oder diese Sorte vor mehr als fünf Jahren aus einer dieser Listen gelöscht wurde und
 - 3. die in der Anlage Spalte 4 genannten Mengen an Saatgut nicht überschritten werden.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40103785","since":"2008-12-30","amended_by":"BGBl. II Nr. 503/2008"} -->
+
+**Erhaltungssorten**
+§ 4a. (1) Für die Zulassung von Erhaltungssorten und das Inverkehrbringen von Saatgut von Erhaltungssorten hat das Bundesamt für Ernährungssicherheit die Richtlinie 2008/62/EG, ABl. Nr. L 162 vom 21.6.2008 S. 13, anzuwenden.
+(2) Es gelangen die Zertifizierungsanforderungen der niedrigsten jeweils zulässigen Kategorie unter Berücksichtigung der Anforderungen von Art. 4 und 5 der Richtlinie 2008/62/EG zur Anwendung.
+(3) Die für das Inverkehrbringen zulässige Gesamtmenge des zertifizierten Saatgutes aller Erhaltungssorten einer Art wird nicht unter die für 100 Hektar erforderliche Aussaatmenge der betreffenden Art gekürzt.
+(4) Das Bundesamt für Ernährungssicherheit veröffentlicht im Sorten- und Saatgutblatt die pro Art und Vegetationsperiode für das Inverkehrbringen zulässigen Mengen von Saatgut von Erhaltungssorten.
+(5) Das Bundesamt für Ernährungssicherheit erstattet Mitteilungen an die Kommission und an die anderen Mitgliedstaaten im Sinne von Art. 8 Abs. 2, Art. 11 Abs. 2, Art. 13 Abs. 2, Art. 20 zweiter Satz und Art. 21 der Richtlinie 2008/62/EG.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40084311","since":"2006-11-15"} -->
@@ -243,9 +255,9 @@ Termine für Anträge auf Anerkennung oder Zulassung
 (3) Die in der Richtlinie 2006/124/EG Art. 3 Abs. 1 zweiter Unterabsatz vorgesehene Übergangsbestimmung findet Anwendung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40088401","since":"2007-06-29","amended_by":"BGBl. II Nr. 150/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40103786","since":"2008-12-30","amended_by":"BGBl. II Nr. 503/2008"} -->
 
-Anlage zu § 2 und § 4
+Anlage zu §2 und §4
 ____________________________________________________________________
 1. Landwirtschaftliche Arten
 ____________________________________________________________________
@@ -279,13 +291,13 @@ ____________________________________________________________________
 Spalte 3 Saatgutkategorie
 ____________________________________________________________________
 Spalte 4 Menge für amtliche oder amtlich beauftragte Prüfungen
-in kg gemäß § 4
+in kg gemäß §4
 (Die Menge gilt pro Person (Firma), Jahr und
 Sorte/Herkunft/Ökotyp/pflanzengenetischer Ressource)
 ____________________________________________________________________
 Spalte 5 Menge für Züchtungs-, Forschungs- und
 Ausstellungszwecke und für den persönlichen Gebrauch
-in kg gemäß § 4
+in kg gemäß §4
 (Die Menge gilt pro Person (Firma), Jahr und
 Sorte/Herkunft/Ökotyp/pflanzengenetischer Ressource)
 ____________________________________________________________________
@@ -698,10 +710,9 @@ Gelb- L.,
 klee Medicago
 lupulina
 ____________________________________________________________________
-1.2.2.7. Luzerne, Medicago Vm, Z 15,0 0,15
+1.2.2.7. Luzerne, Medicago Vm, Z1, Z2 15,0 0,15
 Blaue sativa L.,
-Luzerne Medicago
-sativa
+Luzerne Medicago sativa
 ____________________________________________________________________
 1.2.2.8. Bastard- Medicago x Vm, Z 15,0 0,15
 luzerne varia T.
@@ -804,7 +815,13 @@ wicke villosa
 Roth,
 Vicia
 villosa
-____________________________________________________________________
+_____________________________________________________________________
+1.2.2.22. Geiß- Galega Vm, Z 15,0 0,15
+raute orientalis
+Lam.,
+Galega
+orientalis
+_____________________________________________________________________
 1.2.3. Sonstige Futterpflanzen
 ____________________________________________________________________
 1.2.3.1. Kohl- Brassica Vm, Z 5,00 0,15
@@ -1015,11 +1032,11 @@ vulgaris
 var.
 crassa
 ____________________________________________________________________
-* 1 Unit (U) = 100 000 Samen
+* 1 Unit (U) = 100000 Samen
 ____________________________________________________________________
 1.5. Kartoffel
 ____________________________________________________________________
-1.5. Kartof- Solanum Vm, Z 2 000 200
+1.5. Kartof- Solanum Vm, Z 2000 200
 fel tuberosum
 L.,
 Solanum
@@ -1027,73 +1044,73 @@ tuberosum
 ____________________________________________________________________
 2. Gemüse
 ____________________________________________________________________
-2.1. Zwiebel, Allium cepa L., Vm, Z, S 1,00 0,50
+2.1. Zwiebel, Allium cepa L., Vm, Z,S 1,00 0,50
 Schalotte Allium cepa
 ____________________________________________________________________
-2.1.1. Zwiebel Allium cepa L., Vm, Z, S 1,00 0,50
+2.1.1. Zwiebel Allium cepa L., Vm, Z,S 1,00 0,50
 Cepa-Gruppe
 ____________________________________________________________________
-2.1.2. Schalotte Allium cepa L., Vm, Z, S 1,00 0,50
+2.1.2. Schalotte Allium cepa L., Vm, Z,S 1,00 0,50
 Aggregatum-Gruppe
 ____________________________________________________________________
-2.2. Winterhecken- Allium fistulosum L., Vm, Z, S 1,00 0,50
+2.2. Winterhecken- Allium fistulosum L., Vm, Z,S 1,00 0,50
 zwiebel Allium fistulosum
 ____________________________________________________________________
-2.3. Porree Allium porrum L., Vm, Z, S 0,50 0,10
+2.3. Porree Allium porrum L., Vm, Z,S 0,50 0,10
 Allium porrum
 ____________________________________________________________________
-2.4. Knoblauch Allium sativum L., Vm, Z, S 0,50 0,10
+2.4. Knoblauch Allium sativum L., Vm, Z,S 0,50 0,10
 Allium sativum
 ____________________________________________________________________
-2.5. Schnittlauch Allium schoenoprasum Vm, Z, S 0,50 0,10
+2.5. Schnittlauch Allium schoenoprasum Vm, Z,S 0,50 0,10
 L.,
 Allium schoenoprasum
 ____________________________________________________________________
-2.6. Kerbel Anthriscus cerefolium Vm, Z, S 1,50 0,20
+2.6. Kerbel Anthriscus cerefolium Vm, Z,S 1,50 0,20
 (L.) Hoffm.,
 Anthriscus cerefolium
 ____________________________________________________________________
-2.7. Sellerie Apium graveolens L., Vm, Z, S 0,03 0,01
+2.7. Sellerie Apium graveolens L., Vm, Z,S 0,03 0,01
 Apium graveolens
 ____________________________________________________________________
-2.8. Spargel Asparagus officinalis Vm, Z, S 0,50 0,10
+2.8. Spargel Asparagus officinalis Vm, Z,S 0,50 0,10
 L.,
 Asparagus officinalis
 ____________________________________________________________________
-2.9. Rote Rübe, Beta vulgaris L., Vm, Z, S 1,50 0,50
+2.9. Rote Rübe, Beta vulgaris L., Vm, Z,S 1,50 0,50
 Mangold Beta vulgaris
 ____________________________________________________________________
-2.9.1. Rote Rübe Beta vulgaris L., Vm, Z, S 1,50 0,50
+2.9.1. Rote Rübe Beta vulgaris L., Vm, Z,S 1,50 0,50
 Beta vulgaris
 ____________________________________________________________________
-2.9.2. Mangold Beta vulgaris L., Vm, Z, S 1,50 0,50
+2.9.2. Mangold Beta vulgaris L., Vm, Z,S 1,50 0,50
 Beta vulgaris
 ____________________________________________________________________
 2.10. Kohlarten Brassica oleracea L., Vm, Z, S
 Brassica oleracea
 ____________________________________________________________________
-2.10.1 Karfiol, Brassica oleracea L., Vm, Z, S 0,15 0,04
+2.10.1 Karfiol, Brassica oleracea L., Vm, Z,S 0,15 0,04
 Blumenkohl Brassica oleracea
 ____________________________________________________________________
-2.10.2. Kohlrabi Brassica oleracea L., Vm, Z, S 0,15 0,04
+2.10.2. Kohlrabi Brassica oleracea L., Vm, Z,S 0,15 0,04
 Brassica oleracea
 ____________________________________________________________________
-2.10.3. Krauskohl, Brassica oleracea L., Vm, Z, S 0,15 0,10
+2.10.3. Krauskohl, Brassica oleracea L., Vm, Z,S 0,15 0,10
 Grünkohl Brassica oleracea
 ____________________________________________________________________
-2.10.4. Brokkoli Brassica oleracea L., Vm, Z, S 0,15 0,10
+2.10.4. Brokkoli Brassica oleracea L., Vm, Z,S 0,15 0,10
 Brassica oleracea
 ____________________________________________________________________
-2.10.5. Weißkraut, Brassica oleracea L., Vm, Z, S 0,15 0,10
+2.10.5. Weißkraut, Brassica oleracea L., Vm, Z,S 0,15 0,10
 Weißkohl Brassica oleracea
 ____________________________________________________________________
-2.10.6. Rotkraut, Brassica oleracea L., Vm, Z, S 0,15 0,10
+2.10.6. Rotkraut, Brassica oleracea L., Vm, Z,S 0,15 0,10
 Rotkohl Brassica oleracea
 ____________________________________________________________________
-2.10.7. Wirsing, Brassica oleracea L., Vm, Z, S 0,15 0,10
+2.10.7. Wirsing, Brassica oleracea L., Vm, Z,S 0,15 0,10
 Wirsingkohl Brassica oleracea
 ____________________________________________________________________
-2.10.8. Sprossenkohl, Brassica oleracea L., Vm, Z, S 0,15 0,10
+2.10.8. Sprossenkohl, Brassica oleracea L., Vm, Z,S 0,15 0,10
 Rosenkohl Brassica oleracea
 ____________________________________________________________________
 2.11. Chinakohl, Brassica rapa L., Vm, Z, S
@@ -1101,87 +1118,87 @@ Stoppelrübe, Brassica rapa
 Herbstrübe,
 Mairübe
 ____________________________________________________________________
-2.11.1. Chinakohl Brassica rapa L., Vm, Z, S 0,25 0,10
+2.11.1. Chinakohl Brassica rapa L., Vm, Z,S 0,25 0,10
 Brassica rapa
 ____________________________________________________________________
-2.11.2. Stoppelrübe, Brassica rapa L., Vm, Z, S 1,50 0,20
+2.11.2. Stoppelrübe, Brassica rapa L., Vm, Z,S 1,50 0,20
 Herbstrübe, Brassica rapa
 Mairübe
 ____________________________________________________________________
-2.12. Paprika, Capsicum annuum L., Vm, Z, S 0,03 0,01
+2.12. Paprika, Capsicum annuum L., Vm, Z,S 0,03 0,01
 Pfefferoni Capsicum annuum
 ____________________________________________________________________
-2.13. Endivie, Cichorium endivia L., Vm, Z, S 0,10 0,05
+2.13. Endivie, Cichorium endivia L., Vm, Z,S 0,10 0,05
 Winterendivie Cichorium endivia
 ____________________________________________________________________
-2.14. Zichorie Cichorium intybus L., Vm, Z, S 0,10 0,05
+2.14. Zichorie Cichorium intybus L., Vm, Z,S 0,10 0,05
 Cichorium intybus
 ____________________________________________________________________
-2.14.1. Gemüse-, Cichorium intybus L., Vm, Z, S 0,10 0,05
+2.14.1. Gemüse-, Cichorium intybus L., Vm, Z,S 0,10 0,05
 Blattzichorie Cichorium intybus
 ____________________________________________________________________
 2.14.2. Wurzel-, Cichorium intybus L., Vm, Z 0,10 0,05
 Industrie- Cichorium intybus
 zichorie
 ____________________________________________________________________
-2.15. Wassermelone Citrullus lanatus Vm, Z, S 0,30 0,10
+2.15. Wassermelone Citrullus lanatus Vm, Z,S 0,30 0,10
 (Thunb.) Matsum. et
 Nakai,
 Citrullus lanatus
 ____________________________________________________________________
-2.16. Zuckermelone, Cucumis melo L., Vm, Z, S 0,30 0,10
+2.16. Zuckermelone, Cucumis melo L., Vm, Z,S 0,30 0,10
 Melone Cucumis melo
 ____________________________________________________________________
-2.17. Gurke Cucumis sativus L., Vm, Z, S 0,15 0,08
+2.17. Gurke Cucumis sativus L., Vm, Z,S 0,15 0,08
 Cucumis sativus
 ____________________________________________________________________
-2.18. Riesenkürbis Cucurbita maxima Vm, Z, S 0,30 0,10
+2.18. Riesenkürbis Cucurbita maxima Vm, Z,S 0,30 0,10
 Duchesne,
 Cucurbita maxima
 ____________________________________________________________________
-2.19. Gartenkürbis, Cucurbita pepo L., Vm, Z, S 0,30 0,10
+2.19. Gartenkürbis, Cucurbita pepo L., Vm, Z,S 0,30 0,10
 Zucchini Cucurbita pepo
 ____________________________________________________________________
 2.19.1. Ölkürbis, Cucurbita pepo L., Vm, Z 1,00 0,10
 Schalenloser Cucurbita pepo
 Kürbis
 ____________________________________________________________________
-2.20. Kardonen- Cynara cardunculus L., Vm, Z, S 3,00 0,50
+2.20. Kardonen- Cynara cardunculus L., Vm, Z,S 3,00 0,50
 Artischocke, Cynara cardunculus
 Cardy,
 Kardonen-
 artischocke
 ____________________________________________________________________
-2.21. Karotte, Daucus carota L., Vm, Z, S 1,00 0,50
+2.21. Karotte, Daucus carota L., Vm, Z,S 1,00 0,50
 Möhre Daucus carota
 ____________________________________________________________________
-2.22. Fenchel Foeniculum vulgare Vm, Z, S 1,50 0,20
+2.22. Fenchel Foeniculum vulgare Vm, Z,S 1,50 0,20
 Mill.,
 Foeniculum vulgare
 ____________________________________________________________________
-2.23. Salat Lactuca sativa L., Vm, Z, S 0,10 0,03
+2.23. Salat Lactuca sativa L., Vm, Z,S 0,10 0,03
 Lactuca sativa
 ____________________________________________________________________
-2.23.1. Kopfsalat Lactuca sativa L., Vm, Z, S 0,10 0,03
+2.23.1. Kopfsalat Lactuca sativa L., Vm, Z,S 0,10 0,03
 Lactuca sativa
 ____________________________________________________________________
-2.23.2. Schnittsalat Lactuca sativa L., Vm, Z, S 0,10 0,03
+2.23.2. Schnittsalat Lactuca sativa L., Vm, Z,S 0,10 0,03
 Lactuca sativa
 ____________________________________________________________________
-2.23.3. Kochsalat Lactuca sativa L., Vm, Z, S 0,10 0,03
+2.23.3. Kochsalat Lactuca sativa L., Vm, Z,S 0,10 0,03
 Lactuca sativa
 ____________________________________________________________________
-2.24. Tomate Lycopersicon Vm, Z, S 0,03 0,01
+2.24. Tomate Lycopersicon Vm, Z,S 0,03 0,01
 esculentum Mill.,
 Lycopersicon
 esculentum
 ____________________________________________________________________
-2.25. Petersilie Petroselinum crispum Vm, Z, S 0,50 0,10
+2.25. Petersilie Petroselinum crispum Vm, Z,S 0,50 0,10
 (Mill.) Nyman ex A. W.
 Hill,
 Petroselinum crispum
 ____________________________________________________________________
-2.26. Feuerbohne, Phaseolus coccineus Vm, Z, S 5,00 2,00
+2.26. Feuerbohne, Phaseolus coccineus Vm, Z,S 5,00 2,00
 L.,
 Prunkbohne Phaseolus coccineus
 ____________________________________________________________________
@@ -1189,55 +1206,55 @@ ____________________________________________________________________
 L.,
 Phaseolus vulgaris
 ____________________________________________________________________
-2.27.1. Buschbohne Phaseolus vulgaris L., Vm, Z, S 10,0 2,00
+2.27.1. Buschbohne Phaseolus vulgaris L., Vm, Z,S 10,0 2,00
 Phaseolus vulgaris
 ____________________________________________________________________
-2.27.2. Stangenbohne Phaseolus vulgaris L., Vm, Z, S 5,00 2,00
+2.27.2. Stangenbohne Phaseolus vulgaris L., Vm, Z,S 5,00 2,00
 Phaseolus vulgaris
 ____________________________________________________________________
-2.28. Erbse, Pisum sativum L. Vm, Z, S 15,0 2,00
+2.28. Erbse, Pisum sativum L. Vm, Z,S 15,0 2,00
 (partim),
 Markerbse, Pisum sativum
 Schalerbse,
 Zuckererbse
 ____________________________________________________________________
-2.29. Radieschen, Raphanus sativus L., Vm, Z, S 5,00 2,00
+2.29. Radieschen, Raphanus sativus L., Vm, Z,S 5,00 2,00
 Rettich Raphanus sativus
 ____________________________________________________________________
-2.29.1. Rettich Raphanus sativus L., Vm, Z, S 5,00 2,00
+2.29.1. Rettich Raphanus sativus L., Vm, Z,S 5,00 2,00
 Raphanus sativus
 ____________________________________________________________________
-2.29.2. Radieschen Raphanus sativus L., Vm, Z, S 5,00 2,00
+2.29.2. Radieschen Raphanus sativus L., Vm, Z,S 5,00 2,00
 Raphanus sativus
 ____________________________________________________________________
-2.30. Rhabarber Rheum rhabarbarum L., Vm, Z, S 0,10 0,05
+2.30. Rhabarber Rheum rhabarbarum L., Vm, Z,S 0,10 0,05
 Rheum rhabarbarum
 ____________________________________________________________________
-2.31. Schwarzwurzel Scorzonera hispanica Vm, Z, S 0,50 0,10
+2.31. Schwarzwurzel Scorzonera hispanica Vm, Z,S 0,50 0,10
 L.,
 Scorzonera hispanica
 ____________________________________________________________________
-2.32. Eierfrucht, Solanum melongena L., Vm, Z, S 0,03 0,01
+2.32. Eierfrucht, Solanum melongena L., Vm, Z,S 0,03 0,01
 Aubergine Solanum melongena
 ____________________________________________________________________
-2.33. Spinat Spinacia oleracea L., Vm, Z, S 10,0 2,00
+2.33. Spinat Spinacia oleracea L., Vm, Z,S 10,0 2,00
 Spinacia oleracea
 ____________________________________________________________________
-2.34. Feldsalat, Valerianella locusta Vm, Z, S 1,00 0,10
+2.34. Feldsalat, Valerianella locusta Vm, Z,S 1,00 0,10
 Rapunzel (L.) Laterr.,
 Valerianella locusta
 ____________________________________________________________________
-2.35. Puffbohne, Vicia faba L. Vm, Z, S 15,0 2,00
+2.35. Puffbohne, Vicia faba L. Vm, Z,S 15,0 2,00
 (partim),
 Dicke Bohne Vicia faba
 ____________________________________________________________________
-2.36. Zuckermais, Zea mays L. (partim), Vm, Z, S 4 (2*)
+2.36. Zuckermais, Zea mays L. (partim), Vm, Z,S 4 (2*)
 Puffmais Zea mays 0,4 (0,2*)
 ____________________________________________________________________
-2.36.1 Zuckermais Zea mays L. (partim), Vm, Z, S 4 (2*)
+2.36.1 Zuckermais Zea mays L. (partim), Vm, Z,S 4 (2*)
 Zea mays 0,4 (0,2*)
 ____________________________________________________________________
-2.36.2 Puffmais Zea mays L. (partim), Vm, Z, S 4 (2*)
+2.36.2 Puffmais Zea mays L. (partim), Vm, Z,S 4 (2*)
 Zea mays 0,4 (0,2*)
 ____________________________________________________________________
 *= Erbkomponenten
