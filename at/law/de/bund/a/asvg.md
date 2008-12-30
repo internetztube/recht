@@ -9612,7 +9612,7 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007, mit dem Ablauf d
 Anm.: vgl. BGBl. II Nr. 216/2009)
 
 ## § 636
-<!-- {"label":"§ 636","id":"NOR40102065","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
+<!-- {"label":"§ 636","id":"NOR40103538","since":"2008-12-30","amended_by":"BGBl. I Nr. 146/2008"} -->
 
 **Pensionsanpassung, Anpassung der Renten aus der Unfallversicherung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 636. (1) Die Pensionsanpassung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
@@ -9622,9 +9622,10 @@ Anm.: vgl. BGBl. II Nr. 216/2009)
 - 4. § 108h Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
 (2) Pensionen mit einem Stichtag 1. November 2008 und 1. Dezember 2008 sind mit Wirksamkeit ab ihrer Zuerkennung nach den Bestimmungen für die Pensionsanpassung für das Jahr 2009 zu erhöhen.
 (3) Die Richtsätze nach § 293 Abs. 1 sind für das Kalenderjahr 2009 abweichend von § 293 Abs. 2 in Verbindung mit § 108 Abs. 6 bereits mit Wirksamkeit ab 1. November 2008 zu vervielfachen.
-(4) Die Anpassung der Renten aus der Unfallversicherung für das Jahr 2009 hat nach folgenden Maßgaben zu erfolgen:
-- 1. § 108g Abs. 1 ist so anzuwenden, dass an die Stelle des 1. Jänner eines jeden Jahres und an die Stelle des 1. Jänner diesen Jahres jeweils der 1. November 2008 tritt;
-- 2. § 108g Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangenen Jahres der 31. Oktober 2008 tritt.
+(4) Die Anpassung der Renten aus der Unfallversicherung für das Jahr 2009 hat unter Bedachtnahme auf § 640 nach folgenden Maßgaben zu erfolgen:
+- 1. § 108g Abs. 1 ist so anzuwenden, dass an die Stelle des 1. Jänner eines jeden Jahres der 1. November 2008 tritt;
+- 2. § 108g Abs. 2 ist so anzuwenden, dass an die Stelle des 31. Dezember des vorangegangen Jahres der 31. Oktober 2008 tritt;
+- 3. Renten, die im November und Dezember 2008 gebühren, sind nach ihrer Zuerkennung nach den Bestimmungen für die Anpassung der Renten für das Jahr 2009 zu erhöhen.
 
 ## § 637
 <!-- {"label":"§ 637","id":"NOR40102066","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
@@ -9655,6 +9656,12 @@ Anm.: vgl. BGBl. II Nr. 216/2009)
 Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Oktober 2008 Anspruch hat.
 (2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. November 2008 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
+## § 640
+<!-- {"label":"§ 640","id":"NOR40103539","since":"2008-12-30","amended_by":"BGBl. I Nr. 146/2008"} -->
+
+**Anpassung der Leistungen aus der Unfallversicherung und der Ausgleichszulagenrichtsätze für das Kalenderjahr 2009**
+§ 640. Abweichend von den §§ 108g Abs. 1 und 293 Abs. 2 sind die Renten aus der Unfallversicherung, die Bemessungsgrundlagen nach den §§ 77 Abs. 4, 181 Abs. 1, Abs. 2 Z 1 und 2 sowie Abs. 6 und 181b lit. a, b und c sowie die Beträge nach § 212 Abs. 3 und die Ausgleichszulagenrichtsätze für das Kalenderjahr 2009 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,034 zu vervielfachen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
