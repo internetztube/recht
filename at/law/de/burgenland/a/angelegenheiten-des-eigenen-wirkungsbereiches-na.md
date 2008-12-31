@@ -13,7 +13,7 @@ language_status: "official"
 # Angelegenheiten des eigenen Wirkungsbereiches nachstehend angeführten Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40006635","since":"2002-01-05","amended_by":"LGBl. Nr. 7/2002"} -->
+<!-- {"label":"Art. 1","id":"LBG40008964","since":"2008-12-31","amended_by":"LGBl. Nr. 96/2008"} -->
 
 - 1. In jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist: Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung. Die Übertragung bezieht sich auf den gesamten Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigung unterliegt;
 - 2. für Bauten in Grünflächen (§ 16 des Burgenländischen Raumplanungsgesetzes): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
@@ -59,7 +59,7 @@ Die Übertragung erfolgt bezüglich folgender Gemeinden:
   - - Markt Sankt Martin
   - - Neutal
   - - Oberloisdorf
-  - - Ritzing
+  - - Ritzing; ausgenommen für Bauten in Grünflächen gemäß Z 2
   - - Unterrabnitz-Schwendgraben
   - - Weppersdorf
 - 7. Bezirkshauptmannschaft Oberwart:
