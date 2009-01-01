@@ -175,7 +175,10 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 <!-- {"label":"Art. 2 § 12","id":"NOR40099679","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Arbeitslosigkeit**
-§ 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
+§ 12. (1) Arbeitslos ist, wer
+- 1. eine (unselbständige oder selbständige) Erwerbstätigkeit (Beschäftigung) beendet hat,
+- 2. nicht mehr der Pflichtversicherung in der Pensionsversicherung unterliegt oder dieser ausschließlich auf Grund des Weiterbestehens der Pflichtversicherung für den Zeitraum, für den Kündigungsentschädigung gebührt oder eine Ersatzleistung für Urlaubsentgelt oder eine Urlaubsabfindung gewährt wird (§ 16 Abs. 1 lit. k und l), unterliegt und
+- 3. keine neue oder weitere (unselbständige oder selbständige) Erwerbstätigkeit (Beschäftigung) ausübt.
 (2) Ein selbständiger Pecher gilt in der Zeit der saisonmäßigen Erwerbsmöglichkeit, das ist vom dritten Montag im März bis einschließlich dritten Sonntag im November eines jeden Jahres, nicht als arbeitslos. In der übrigen Zeit des Jahres gilt der selbständige Pecher als arbeitslos, wenn er keine andere Beschäftigung gefunden hat.
 (3) Als arbeitslos im Sinne der Abs. 1 und 2 gilt insbesondere nicht:
 - a) wer in einem Dienstverhältnis steht;
@@ -227,7 +230,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR40095645","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-§ 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Inland
+§ 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
 - 2. arbeitsuchend bei der regionalen Geschäftsstelle gemeldet gewesen ist, Sondernotstandshilfe bezogen hat oder als Vorschuss auf eine nicht zuerkannte Pension Arbeitslosengeld oder Notstandshilfe bezogen hat;
 - 3. eine Abfertigung aus einem Dienstverhältnis bezogen hat;
@@ -238,7 +241,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 8. eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
 - 9. auf behördliche Anordnung angehalten worden ist;
 - 10. bei Sterbebegleitung eines nahen Verwandten oder bei Begleitung eines schwersterkrankten Kindes gemäß § 29 oder § 32 krankenversichert war oder im Sinne des § 31 Anspruch auf Leistungen der Krankenfürsorge hatte.
-(2) Die Rahmenfrist verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Ausland
+(2) Die Rahmenfrist verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Ausland
 - 1. sich einer Ausbildung unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
 - 2. eine der in Abs. 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
 (3) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen der Arbeitslose im Inland
@@ -249,10 +252,10 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 5. ein behindertes Kind gepflegt hat und entweder gemäß § 18a ASVG oder gemäß § 8 Abs. 1 Z 2 lit. g ASVG, § 3 Abs. 3 Z 4 GSVG oder § 4a Z 4 BSVG in der Pensionsversicherung versichert war oder Ersatzzeiten für Kindererziehung gemäß § 227a ASVG erworben hat;
 - 6. Kinderbetreuungsgeld bezogen hat.
 (4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen der Arbeitslose im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
-(5) Die Rahmenfrist verlängert sich weiters um Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG.
+(5) Die Rahmenfrist verlängert sich um Zeiträume einer der Pflichtversicherung in der Pensionsversicherung unterliegenden oder gemäß § 5 GSVG von der Pflichtversicherung in der Pensionsversicherung ausgenommenen Erwerbstätigkeit, wenn davor mindestens fünf Jahre arbeitslosenversicherungspflichtiger Beschäftigung liegen. In den übrigen Fällen verlängert sich die Rahmenfrist um höchstens fünf Jahre um Zeiträume einer der Pflichtversicherung in der Pensionsversicherung unterliegenden oder gemäß § 5 GSVG von der Pflichtversicherung in der Pensionsversicherung ausgenommenen Erwerbstätigkeit.
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
 (7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
-(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 71/2003)
+(8) Die Rahmenfrist verlängert sich um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind, wenn davor mindestens fünf Jahre arbeitslosenversicherungspflichtiger Beschäftigung liegen. In den übrigen Fällen verlängert sich die Rahmenfrist um höchstens fünf Jahre um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40099681","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
