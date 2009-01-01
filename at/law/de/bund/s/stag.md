@@ -27,6 +27,16 @@ language_status: "official"
 § 2. (1) Am Sitz jedes in Strafsachen tätigen Landesgerichts besteht eine Staatsanwaltschaft, am Sitz jedes Oberlandesgerichts eine Oberstaatsanwaltschaft und beim Obersten Gerichtshof die Generalprokuratur. Die Staatsanwaltschaften sind den Oberstaatsanwaltschaften und diese sowie die Generalprokuratur dem Bundesminister für Justiz unmittelbar untergeordnet und weisungsgebunden.
 (2) Den Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur steht ein Leiter vor. Dieser vertritt die Behörde nach außen, beaufsichtigt die Tätigkeiten der ihm unterstehenden Organe und erteilt ihnen erforderlichenfalls Weisungen. Er ist im Einzelfall befugt, die Amtsverrichtungen aller ihm untergeordneten Organe selbst zu übernehmen oder mit der Wahrnehmung staatsanwaltschaftlicher Aufgaben aus schwerwiegenden Gründen einen anderen als den nach der Geschäftsverteilung zuständigen Staatsanwalt zu betrauen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40093872","since":"2009-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+
+Korruptionsstaatsanwaltschaft
+§ 2a. (1) Zur Durchführung einer wirksamen bundesweiten Verfolgung von Korruption, gerichtlich strafbaren Verletzungen der Amtspflicht und verwandten Straftaten sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz des Oberlandesgerichts Wien für das gesamte Bundesgebiet unter der Bezeichnung „Korruptionsstaatsanwaltschaft“ (KStA) eine zentrale Staatsanwaltschaft.
+(2) Der Wirkungsbereich der KStA erstreckt sich auf das gesamte Bundesgebiet. Außenstellen der KStA sind am Sitz der Oberstaatsanwaltschaften Linz, Innsbruck und Graz einzurichten. Die personelle Ausstattung der KStA und ihrer Außenstellen hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnissen, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen im Tätigkeitsbereich Bedacht zu nehmen.
+(3) Der KStA steht eine Leiterin oder ein Leiter auf einer Planstelle gemäß § 13 Abs. 1 Z 7 vor.
+(4) Für die KStA sind im Übrigen die für die Staatsanwaltschaften geltenden Bestimmungen dieses Bundesgesetzes sinngemäß mit der Maßgabe anzuwenden, dass sie in den Fällen des § 8 Abs. 1 der Oberstaatsanwaltschaft Wien gemäß § 8 Abs. 3 zweiter Satz zu berichten hat. Die Oberstaatsanwaltschaft Wien hat sodann gemäß § 8a vorzugehen.
+(5) Die KStA hat dem Bundesminister für Justiz bis Ende April eines jeden Jahres über die im abgelaufenen Kalenderjahr erledigten und über die noch anhängigen Strafsachen zu berichten. In diesen Bericht hat die KStA ihre Wahrnehmungen über Zustand und Gang der Korruptionsbekämpfung sowie über Mängel der Gesetzgebung oder des Geschäftsganges aufzunehmen und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40093873","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
