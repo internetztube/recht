@@ -262,34 +262,34 @@ Entlohnungsgruppe e = Hilfsdienst.
 
 **Monatsentgelt des Entlohnungsschemas I**
 §11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- _________________________________________________________
-stufe a b c d e
-_________________________________________________________
-Euro
-____________________________________________________________________
-1 1 856,4 1 466,5 1 298,9 1 245,0 1 191,4
-2 1 902,1 1 502,2 1 329,8 1 269,1 1 204,9
-3 1 948,1 1 537,8 1 360,5 1 292,9 1 218,3
-4 1 994,3 1 574,0 1 391,1 1 316,8 1 231,8
-5 2 040,4 1 612,0 1 421,8 1 340,6 1 245,0
-6 2 086,6 1 650,9 1 452,4 1 364,4 1 258,8
-7 2 164,5 1 692,2 1 483,3 1 388,2 1 272,1
-8 2 242,8 1 733,8 1 513,9 1 411,9 1 285,7
-9 2 320,6 1 792,2 1 544,5 1 436,0 1 299,1
-10 2 398,0 1 852,0 1 575,5 1 459,9 1 312,7
-11 2 475,9 1 930,2 1 608,4 1 483,7 1 326,1
-12 2 553,2 2 008,8 1 641,9 1 507,3 1 339,7
-13 2 631,1 2 087,4 1 676,7 1 531,2 1 353,0
-14 2 709,0 2 165,2 1 712,2 1 555,3 1 366,5
-15 2 786,5 2 243,0 1 747,9 1 579,5 1 379,8
-16 2 887,9 2 320,8 1 783,9 1 604,7 1 393,5
-17 2 989,4 2 399,0 1 820,2 1 630,7 1 407,0
-18 3 090,8 2 476,2 1 856,4 1 656,8 1 420,5
-19 3 192,3 2 554,4 1 892,6 1 684,7 1 434,0
-20 3 294,0 2 631,7 1 928,7 1 712,2 1 447,4
-21 -- -- 1 964,9 1 740,0 1 460,8
+__________________________________________________________________
+| in der Entlohnungsgruppe
+in der Ent- |_________________________________________________
+lohnungs- | a | b | c | d | e
+stufe |_________|_________|_________|_________|_________
+| Euro
+________________|_________________________________________________
+1 | 1922,3 | 1518,6 | 1345,0 | 1289,2 | 1233,7
+2 | 1969,6 | 1555,5 | 1377,0 | 1314,2 | 1247,7
+3 | 2017,3 | 1592,4 | 1408,8 | 1338,8 | 1261,5
+4 | 2065,1 | 1629,9 | 1440,5 | 1363,5 | 1275,5
+5 | 2112,8 | 1669,2 | 1472,3 | 1388,2 | 1289,2
+6 | 2160,7 | 1709,5 | 1504,0 | 1412,8 | 1303,5
+7 | 2241,3 | 1752,3 | 1536,0 | 1437,5 | 1317,3
+8 | 2322,4 | 1795,3 | 1567,6 | 1462,0 | 1331,3
+9 | 2403,0 | 1855,8 | 1599,3 | 1487,0 | 1345,2
+10 | 2483,1 | 1917,7 | 1631,4 | 1511,7 | 1359,3
+11 | 2563,8 | 1998,7 | 1665,5 | 1536,4 | 1373,2
+12 | 2643,8 | 2080,1 | 1700,2 | 1560,8 | 1387,3
+13 | 2724,5 | 2161,5 | 1736,2 | 1585,6 | 1401,0
+14 | 2805,2 | 2242,1 | 1773,0 | 1610,5 | 1415,0
+15 | 2885,4 | 2322,6 | 1810,0 | 1635,6 | 1428,8
+16 | 2990,4 | 2403,2 | 1847,2 | 1661,7 | 1443,0
+17 | 3095,5 | 2484,2 | 1884,8 | 1688,6 | 1456,9
+18 | 3200,5 | 2564,1 | 1922,3 | 1715,6 | 1470,9
+19 | 3305,6 | 2645,1 | 1959,8 | 1744,5 | 1484,9
+20 | 3410,9 | 2725,1 | 1997,2 | 1773,0 | 1498,8
+21 | -- | -- | 2034,7 | 1801,8 | 1512,7
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
@@ -315,34 +315,34 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 **Monatsentgelt des Entlohnungsschemas II**
 §14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- _________________________________________________________
-stufe p 1 p 2 p 3 p 4 p 5
-_________________________________________________________
-Euro
-____________________________________________________________________
-1 1 305,7 1 278,6 1 251,6 1 224,4 1 197,2
-2 1 336,6 1 305,3 1 275,5 1 243,2 1 211,0
-3 1 367,7 1 331,9 1 299,5 1 262,1 1 224,5
-4 1 398,6 1 358,4 1 323,6 1 280,8 1 238,5
-5 1 429,8 1 384,9 1 347,6 1 299,5 1 251,8
-6 1 460,5 1 411,5 1 371,8 1 318,3 1 265,3
-7 1 491,6 1 438,3 1 395,3 1 336,9 1 278,9
-8 1 522,5 1 464,3 1 419,2 1 355,7 1 292,7
-9 1 553,6 1 491,0 1 443,3 1 374,4 1 306,0
-10 1 585,0 1 517,9 1 467,4 1 393,5 1 319,7
-11 1 618,2 1 544,3 1 491,3 1 412,1 1 333,3
-12 1 651,9 1 570,9 1 515,3 1 431,0 1 347,3
-13 1 688,0 1 598,8 1 539,1 1 449,7 1 360,6
-14 1 724,0 1 628,0 1 563,2 1 468,4 1 374,1
-15 1 759,9 1 656,8 1 587,8 1 487,6 1 387,9
-16 1 796,4 1 687,8 1 613,4 1 506,4 1 401,0
-17 1 832,8 1 718,7 1 639,6 1 525,0 1 415,1
-18 1 869,3 1 749,4 1 666,6 1 543,9 1 428,5
-19 1 905,9 1 780,5 1 694,8 1 562,6 1 442,1
-20 1 942,5 1 811,6 1 722,4 1 581,7 1 455,6
-21 1 978,7 1 843,2 1 750,4 1 601,9 1 469,6
+______________________________________________________________
+| in der Entlohnungsgruppe
+in der Ent-|_________________________________________________
+lohnungs- | p 1 | p 2 | p 3 | p 4 | p 5
+stufe |_________|_________|_________|_________|_________
+| Euro
+____________|_________________________________________________
+1 | 1352,1 | 1324,0 | 1296,0 | 1267,9 | 1239,7
+2 | 1384,0 | 1351,6 | 1320,8 | 1287,3 | 1254,0
+3 | 1416,3 | 1379,2 | 1345,6 | 1306,9 | 1268,0
+4 | 1448,3 | 1406,6 | 1370,6 | 1326,3 | 1282,5
+5 | 1480,6 | 1434,1 | 1395,4 | 1345,6 | 1296,2
+6 | 1512,3 | 1461,6 | 1420,5 | 1365,1 | 1310,2
+7 | 1544,6 | 1489,4 | 1444,8 | 1384,4 | 1324,3
+8 | 1576,5 | 1516,3 | 1469,6 | 1403,8 | 1338,6
+9 | 1608,8 | 1543,9 | 1494,5 | 1423,2 | 1352,4
+10 | 1641,3 | 1571,8 | 1519,5 | 1443,0 | 1366,5
+11 | 1675,6 | 1599,1 | 1544,2 | 1462,2 | 1380,6
+12 | 1710,5 | 1626,7 | 1569,1 | 1481,8 | 1395,1
+13 | 1747,9 | 1655,6 | 1593,7 | 1501,2 | 1408,9
+14 | 1785,2 | 1685,8 | 1618,7 | 1520,5 | 1422,9
+15 | 1822,4 | 1715,6 | 1644,2 | 1540,4 | 1437,2
+16 | 1860,2 | 1747,7 | 1670,7 | 1559,9 | 1450,7
+17 | 1897,9 | 1779,7 | 1697,8 | 1579,1 | 1465,3
+18 | 1935,7 | 1811,5 | 1725,8 | 1598,7 | 1479,2
+19 | 1973,6 | 1843,7 | 1755,0 | 1618,1 | 1493,3
+20 | 2011,5 | 1875,9 | 1783,5 | 1637,9 | 1507,3
+21 | 2048,9 | 1908,6 | 1812,5 | 1658,8 | 1521,8
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
@@ -776,7 +776,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40103748","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Heimaturlaub
+**Heimaturlaub**
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
 (2) Heimaturlaub gebührt an Stelle des Erholungsurlaubes nach einer ununterbrochenen Verwendungsdauer
 - 1. von jeweils zwölf Monaten in Abidjan, Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
@@ -787,7 +787,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Das Ausmaß des Heimaturlaubes beträgt 240 Stunden, jedoch im Fall einer Verwendung in Abuja, Astana, Jakarta, Maskat und Riyadh 320 Stunden.
 (5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
 (6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
-(7) Die §§ 27a Abs. 9 und 10, 27b, 27e Abs. 1 und 27f bis 28 gelten auch für den Heimaturlaub.
+(7) § 27a Abs. 8 und 9, die §§ 27b und 27c, § 27e Abs. 1 und die §§ 27f bis 28 gelten auch für den Heimaturlaub.
 (8) Die Abs. 1 bis 7 sind nicht auf den Vertragsbediensteten anzuwenden, der gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet ist.
 
 ## § 29a
@@ -1090,17 +1090,11 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40212479","since":"2009-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
-**Anwendung des BMVG**
-§ 35. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
-- 1. Entgelt im Sinne des § 6 Abs. 1 bis 4 BMVG ist das Monatsentgelt gemäß § 8a Abs. 1.
-- 2. Abweichend von § 9 Abs. 1 BMVG hat die Auswahl der Mitarbeitervorsorgekasse für Bedienstete des Bundes durch den Bundeskanzler nach Anhörung der Gewerkschaft Öffentlicher Dienst zu erfolgen.
-- 2a. Abweichend von Z 2 erfolgt die Auswahl der Mitarbeitervorsorge-Kasse
-| für Bedienstete | durch |
-| der Parlamentsdirektion | den Präsidenten des Nationalrates |
-| des Rechnungshofes | den Präsidenten des Rechnungshofes |
-| der Volksanwaltschaft | den Vorsitzenden der Volksanwaltschaft |
-nach Anhörung der Gewerkschaft Öffentlicher Dienst.
-- 3. § 6 Abs. 5, § 9 Abs. 1, § 10 und § 47 BMVG sind nicht anzuwenden.
+**Anwendung des BMSVG**
+§ 35. (1) Das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
+- 1. Abweichend von § 9 Abs. 1 BMSVG hat die Auswahl der Betrieblichen Vorsorgekasse für Bedienstete des Bundes durch den Bundeskanzler nach Anhörung der Gewerkschaft Öffentlicher Dienst zu erfolgen.
+- 2. Abweichend von Z 1 erfolgt die Auswahl der Betrieblichen Vorsorgekasse für Bedienstete der Parlamentsdirektion durch den Präsidenten des Nationalrates, für Bedienstete des Rechnungshofes durch den Präsidenten des Rechnungshofes und für Bedienstete der Volksanwaltschaft durch den Vorsitzenden der Volksanwaltschaft nach Anhörung der Gewerkschaft Öffentlicher Dienst.
+- 3. § 10 und § 47 BMSVG sind nicht anzuwenden.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 36
@@ -1574,7 +1568,7 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn der Vertragslehrer nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Lehrverpflichtung aus den im § 61 Abs. 1 des Gehaltsgesetzes 1956 angeführten Gründen überschritten wird.
 - 4. Entfallen durch die Pflegefreistellung Zeiten einer Verwaltungstätigkeit, die in die Lehrverpflichtung einzurechnen ist, so ist jede Stunde als halbe Wochenstunde auf die Höchstdauer nach den Z 2 und 3 anzurechnen.
 - 5. Bei der Anwendung des § 29f Abs. 6 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr.
-- 6. § 29f Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
+- 6. § 29f Abs. 6 Satz 2, Abs. 7 und 8 sind nicht anzuwenden.
 (3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 47a
@@ -1920,22 +1914,22 @@ Arbeitsplatz besteht und
 
 **Entgelt**
 §49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
-____________________________
+______________________________
 in der
-Entlohnungs-
-stufe Euro
-____________________________
-1 2 182,1
-2 2 477,9
-3 2 562,2
-4 2 780,7
-5 2 999,5
-6 3 218,1
-7 3 411,7
-8 3 605,2
-9 3 731,3
-10 3 857,5
-11 3 941,6
+Entlohnungs- Euro
+stufe
+______________________________
+1 | 2 259,6
+2 | 2 565,9
+3 | 2 653,2
+4 | 2 879,4
+5 | 3 106,0
+6 | 3 332,3
+7 | 3 532,8
+8 | 3 733,2
+9 | 3 863,8
+10 | 3 994,4
+11 | 4 081,5
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1. Die Entlohnungsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Entlohnungsstufen maßgebenden Dienstzeit. §19 ist mit der Maßgabe anzuwenden, dass Vertragsbedienstete nach einer Dienstzeit von sieben Jahren in die Entlohnungsstufe2 und sodann nach jeweils vier Jahren in die Entlohnungsstufen3 bis 11 vorrücken.
 (3) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten gemäß §27 des Universitätsgesetzes2002, soweit hiefür eine gesonderte Abgeltung (§49c Abs.4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 (4) Auf Staff Scientists, die als Oberärzte im Klinischen Bereich einer Medizinischen Universität verwendet werden, ist §40c des Gehaltsgesetzes1956 in Verbindung mit §78 dieses Bundesgesetzes anzuwenden.
@@ -2108,17 +2102,16 @@ gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzu
 ## § 54e
 <!-- {"label":"§ 54e","id":"NOR40103765","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung für die Erfüllung von ärztlichen oder
-zahnärztlichen Aufgaben im Rahmen einer öffentlichen
-Krankenanstalt
-§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 341,4 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 466,7 €.
-(2) Unterbleibt die Mitwirkung an den in Abs. 1 genannten Aufgaben länger als einen Monat, ruht die Vergütung nach Abs. 1 vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages des Unterbleibens der Mitwirkung. Zeiträume
+**Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen**
+**Krankenanstalt**
+§54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß §155 Abs.5 BDG1979 eine monatliche Vergütung. Die Vergütung beträgt 353,5€. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß §3 Abs.4 und §4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 483,3€.
+(2) Unterbleibt die Mitwirkung an den in Abs.1 genannten Aufgaben länger als einen Monat, ruht die Vergütung nach Abs.1 vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages des Unterbleibens der Mitwirkung. Zeiträume
 - 1. eines Urlaubs, während dessen der Vertragsassistent den Anspruch auf Monatsentgelt behält,
-- 2. einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung des Monatsentgelts oder
+- 2. einer Freistellung gemäß §160 BDG1979 unter Beibehaltung des Monatsentgelts oder
 - 3. einer Dienstverhinderung auf Grund eines Dienstunfalls
-einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1 bis 3 in einen Zeitraum im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
-(3) Nicht vollbeschäftigte Vertragsassistenten erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
-(4) Personen, deren Dienstverhältnis am 1. Jänner 2000 nicht mehr bestanden hat, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
+einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z1 bis 3 in einen Zeitraum im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
+(3) Nicht vollbeschäftigte Vertragsassistenten erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs.1.
+(4) Personen, deren Dienstverhältnis am 1.Jänner 2000 nicht mehr bestanden hat, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs.1 nur auf Antrag.
 
 ## § 54f
 <!-- {"label":"§ 54f","id":"NOR40033178","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -2297,34 +2290,34 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 **Monatsentgelt des Entlohnungsschemas K**
 §61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
 ____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- _______________________________________________________
-stufe k 6 k 5 k 4 k 3 k 2 k 1
-_______________________________________________________
-Euro
-____________________________________________________________________
-1 1 488,5 1 614,1 1 658,3 1 925,2 1 756,7 1 952,7
-2 1 514,0 1 654,1 1 700,6 1 975,7 1 805,7 2 007,6
-3 1 539,7 1 695,2 1 743,2 2 026,3 1 854,8 2 062,6
-4 1 565,4 1 736,2 1 785,7 2 076,8 1 904,0 2 117,5
-5 1 591,9 1 777,4 1 828,7 2 127,2 1 953,0 2 172,2
-6 1 618,3 1 819,1 1 871,6 2 177,4 2 054,2 2 284,8
-7 1 645,2 1 860,8 1 914,8 2 227,4 2 155,6 2 397,0
-8 1 679,5 1 914,6 1 969,8 2 291,6 2 255,7 2 509,6
-9 1 714,3 1 967,9 2 025,2 2 356,2 2 356,2 2 621,6
-10 1 749,3 2 021,8 2 080,2 2 420,2 2 456,3 2 734,0
-11 1 784,2 2 075,2 2 135,5 2 484,5 2 556,6 2 846,3
-12 1 819,3 2 128,6 2 190,5 2 548,7 2 657,1 2 958,6
-13 1 854,8 2 181,9 2 244,9 2 613,1 2 757,3 3 070,9
-14 1 890,1 2 248,2 2 313,5 2 693,4 2 857,5 3 171,7
-15 1 925,2 2 314,9 2 381,7 2 773,8 2 957,8 3 267,1
-16 1 960,4 2 381,1 2 450,2 2 854,0 3 058,1 3 362,6
-17 1 996,1 2 447,3 2 518,6 2 934,5 3 150,4 3 458,0
-18 2 031,3 2 513,7 2 587,0 3 014,9 3 235,6 3 553,8
-19 2 066,4 2 579,9 2 655,3 3 095,1 3 320,9 3 658,7
-20 2 102,0 2 646,3 2 723,5 3 165,1 3 406,0 3 768,2
-21 2 137,3 2 712,2 2 791,8 3 234,8 3 491,5 3 878,0
-22 2 190,0 2 811,8 2 894,6 3 339,8 3 619,5 4 042,4
+in der Ent- | in der Entlohnungsgruppe
+lohnungs- |_____________________________________________________
+stufe | k 6 | k 5 | k 4 | k 3 | k 2 | k 1
+|________|________|________|________|________|________
+| Euro
+______________|_____________________________________________________
+1 | 1541,3 | 1671,4 | 1717,2 | 1993,5 | 1819,1 | 2022,0
+2 | 1567,7 | 1712,8 | 1761,0 | 2045,8 | 1869,8 | 2078,9
+3 | 1594,4 | 1755,4 | 1805,1 | 2098,2 | 1920,6 | 2135,8
+4 | 1621,0 | 1797,8 | 1849,1 | 2150,5 | 1971,6 | 2192,7
+5 | 1648,4 | 1840,5 | 1893,6 | 2202,7 | 2022,3 | 2249,3
+6 | 1675,7 | 1883,7 | 1938,0 | 2254,7 | 2127,1 | 2365,9
+7 | 1703,6 | 1926,9 | 1982,8 | 2306,5 | 2232,1 | 2482,1
+8 | 1739,1 | 1982,6 | 2039,7 | 2373,0 | 2335,8 | 2598,7
+9 | 1775,2 | 2037,8 | 2097,1 | 2439,8 | 2439,8 | 2714,7
+10 | 1811,4 | 2093,6 | 2154,0 | 2506,1 | 2543,5 | 2831,1
+11 | 1847,5 | 2148,9 | 2211,3 | 2572,7 | 2647,4 | 2947,3
+12 | 1883,9 | 2204,2 | 2268,3 | 2639,2 | 2751,4 | 3063,6
+13 | 1920,6 | 2259,4 | 2324,6 | 2705,9 | 2855,2 | 3179,9
+14 | 1957,2 | 2328,0 | 2395,6 | 2789,0 | 2958,9 | 3284,3
+15 | 1993,5 | 2397,1 | 2466,3 | 2872,3 | 3062,8 | 3383,1
+16 | 2030,0 | 2465,6 | 2537,2 | 2955,3 | 3166,7 | 3482,0
+17 | 2067,0 | 2534,2 | 2608,0 | 3038,7 | 3262,2 | 3580,8
+18 | 2103,4 | 2602,9 | 2678,8 | 3121,9 | 3350,5 | 3680,0
+19 | 2139,8 | 2671,5 | 2749,6 | 3205,0 | 3438,8 | 3788,6
+20 | 2176,6 | 2740,2 | 2820,2 | 3277,5 | 3526,9 | 3902,0
+21 | 2213,2 | 2808,5 | 2890,9 | 3349,6 | 3615,4 | 4015,7
+22 | 2267,7 | 2911,6 | 2997,4 | 3458,4 | 3748,0 | 4185,9
 (2) Das Monatsengelt beginnt mit der Entlohnungsstufe 1.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
@@ -2502,65 +2495,65 @@ Monatsentgelt der Entlohnungsschemata v und h
 Vertragsbediensteten des Entlohnungsschemas v wird durch die
 Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und
 beträgt
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- _________________________________________________________
-stufe v1 v2 v3 v4 v5
-_________________________________________________________
-Euro
-____________________________________________________________________
-1 2 182,1 1 685,1 1 508,1 1 401,2 1 333,5
-2 2 182,1 1 723,4 1 525,1 1 426,4 1 348,8
-3 2 182,1 1 766,3 1 567,8 1 450,5 1 363,8
-4 2 301,9 1 854,7 1 597,8 1 474,8 1 379,0
-5 2 426,4 1 943,2 1 627,6 1 499,0 1 394,3
-6 2 592,7 2 031,4 1 657,5 1 523,3 1 409,6
-7 2 723,8 2 118,0 1 688,0 1 547,5 1 424,4
-8 2 863,9 2 210,1 1 718,4 1 571,7 1 439,8
-9 3 010,1 2 257,2 1 748,9 1 595,9 1 452,1
-10 3 100,4 2 304,1 1 779,6 1 620,3 1 464,5
-11 3 183,5 2 351,3 1 810,5 1 644,7 1 476,8
-12 3 230,6 2 398,0 1 841,3 1 669,1 1 489,2
-13 3 278,1 2 445,1 1 872,3 1 694,0 1 501,7
-14 3 325,2 2 492,2 1 903,3 1 718,6 1 513,9
-15 3 372,6 2 539,2 1 934,1 1 743,4 1 526,3
-16 3 419,7 2 586,2 1 965,0 1 768,1 1 538,7
-17 3 466,9 2 633,2 1 996,1 1 793,6 1 551,2
-18 3 514,3 2 680,2 2 026,9 1 818,5 1 563,6
-19 3 561,6 2 727,3 2 058,0 1 845,8 1 575,7
-20 3 609,0 2 774,2 2 088,9 1 872,3 1 588,2
-21 3 655,9 2 776,5 2 119,9 1 925,3 1 600,6
+______________________________________________________________
+| in der Entlohnungsgruppe
+in der Ent-|_________________________________________________
+lohnungs- | v1 | v2 | v3 | v4 | v5
+stufe |_________|_________|_________|_________|_________
+| Euro
+____________|_________________________________________________
+1 | 2259,6 | 1744,9 | 1561,6 | 1450,9 | 1380,8
+2 | 2259,6 | 1784,6 | 1579,2 | 1477,0 | 1396,7
+3 | 2259,6 | 1829,0 | 1623,5 | 1502,0 | 1412,2
+4 | 2383,6 | 1920,5 | 1654,5 | 1527,2 | 1428,0
+5 | 2512,5 | 2012,2 | 1685,4 | 1552,2 | 1443,8
+6 | 2684,7 | 2103,5 | 1716,3 | 1577,4 | 1459,6
+7 | 2820,5 | 2193,2 | 1747,9 | 1602,4 | 1475,0
+8 | 2965,6 | 2288,6 | 1779,4 | 1627,5 | 1490,9
+9 | 3117,0 | 2337,3 | 1811,0 | 1652,6 | 1503,6
+10 | 3210,5 | 2385,9 | 1842,8 | 1677,8 | 1516,5
+11 | 3296,5 | 2434,8 | 1874,8 | 1703,1 | 1529,2
+12 | 3345,3 | 2483,1 | 1906,7 | 1728,4 | 1542,1
+13 | 3394,5 | 2531,9 | 1938,8 | 1754,1 | 1555,0
+14 | 3443,2 | 2580,7 | 1970,9 | 1779,6 | 1567,6
+15 | 3492,3 | 2629,3 | 2002,8 | 1805,3 | 1580,5
+16 | 3541,1 | 2678,0 | 2034,8 | 1830,9 | 1593,3
+17 | 3590,0 | 2726,7 | 2067,0 | 1857,3 | 1606,3
+18 | 3639,1 | 2775,3 | 2098,9 | 1883,1 | 1619,1
+19 | 3688,0 | 2824,1 | 2131,1 | 1911,3 | 1631,6
+20 | 3737,1 | 2872,7 | 2163,1 | 1938,8 | 1644,6
+21 | 3785,7 | 2875,1 | 2195,2 | 1993,6 | 1657,4
 (2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten
 des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr
 durch die Entlohnungsstufe bestimmt und beträgt
-____________________________________________________________________
-in der Ent- in der Entlohnungsgruppe
-lohnungs- _________________________________________________________
-stufe h1 h2 h3 h4 h5
-_________________________________________________________
-Euro
-____________________________________________________________________
-1 1 518,0 1 445,0 1 410,6 1 376,3 1 342,2
-2 1 535,1 1 469,9 1 435,4 1 396,4 1 357,2
-3 1 578,2 1 494,3 1 459,9 1 416,4 1 372,8
-4 1 608,3 1 518,8 1 484,3 1 436,1 1 387,9
-5 1 638,1 1 543,2 1 508,8 1 455,9 1 403,4
-6 1 668,4 1 567,4 1 533,2 1 475,9 1 418,5
-7 1 699,2 1 592,1 1 557,5 1 495,8 1 434,0
-8 1 730,0 1 616,3 1 582,0 1 515,5 1 449,1
-9 1 760,7 1 640,8 1 606,4 1 533,9 1 461,6
-10 1 791,7 1 665,6 1 631,1 1 552,5 1 474,2
-11 1 822,9 1 690,5 1 655,4 1 570,9 1 486,5
-12 1 853,9 1 715,5 1 680,3 1 589,4 1 499,0
-13 1 885,0 1 740,1 1 705,1 1 607,8 1 511,4
-14 1 916,2 1 769,1 1 730,2 1 626,3 1 523,9
-15 1 947,4 1 799,0 1 755,0 1 644,8 1 536,3
-16 1 978,4 1 830,1 1 780,3 1 663,3 1 548,7
-17 2 009,8 1 861,7 1 805,7 1 682,1 1 561,1
-18 2 041,0 1 892,8 1 830,7 1 700,9 1 573,9
-19 2 072,0 1 924,1 1 858,6 1 720,7 1 586,2
-20 2 103,2 1 955,5 1 885,0 1 740,3 1 598,6
-21 2 134,4 1 987,0 1 938,6 1 773,0 1 611,2
+______________________________________________________________
+| in der Entlohnungsgruppe
+in der Ent-|_________________________________________________
+lohnungs- | h1 | h2 | h3 | h4 | h5
+stufe |_________|_________|_________|_________|_________
+| Euro
+____________|_________________________________________________
+1 | 1571,9 | 1496,3 | 1460,7 | 1425,2 | 1389,8
+2 | 1589,6 | 1522,1 | 1486,4 | 1446,0 | 1405,4
+3 | 1634,2 | 1547,3 | 1511,7 | 1466,7 | 1421,5
+4 | 1665,4 | 1572,7 | 1537,0 | 1487,1 | 1437,2
+5 | 1696,3 | 1598,0 | 1562,4 | 1507,6 | 1453,2
+6 | 1727,6 | 1623,0 | 1587,6 | 1528,3 | 1468,9
+7 | 1759,5 | 1648,6 | 1612,8 | 1548,9 | 1484,9
+8 | 1791,4 | 1673,7 | 1638,2 | 1569,3 | 1500,5
+9 | 1823,2 | 1699,0 | 1663,4 | 1588,4 | 1513,5
+10 | 1855,3 | 1724,7 | 1689,0 | 1607,6 | 1526,5
+11 | 1887,6 | 1750,5 | 1714,2 | 1626,7 | 1539,3
+12 | 1919,7 | 1776,4 | 1740,0 | 1645,8 | 1552,2
+13 | 1951,9 | 1801,9 | 1765,6 | 1664,9 | 1565,1
+14 | 1984,2 | 1831,9 | 1791,6 | 1684,0 | 1578,0
+15 | 2016,5 | 1862,9 | 1817,3 | 1703,2 | 1590,8
+16 | 2048,6 | 1895,1 | 1843,5 | 1722,3 | 1603,7
+17 | 2081,1 | 1927,8 | 1869,8 | 1741,8 | 1616,5
+18 | 2113,5 | 1960,0 | 1895,7 | 1761,3 | 1629,8
+19 | 2145,6 | 1992,4 | 1924,6 | 1781,8 | 1642,5
+20 | 2177,9 | 2024,9 | 1951,9 | 1802,1 | 1655,4
+21 | 2210,2 | 2057,5 | 2007,4 | 1835,9 | 1668,4
 (3) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
