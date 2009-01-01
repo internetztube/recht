@@ -41,7 +41,7 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 (3) § 35a des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, ist auf Gemeindebeamtinnen und Gemeindebeamte, sowie auf Beamtinnen und Beamte von Gemeindeverbänden mit der Maßgabe anzuwenden, dass zur Erteilung einer Pensionskassenzusage und zum Abschluss einer Vereinbarung im Sinne des § 3 Abs. 2 des Betriebspensionsgesetzes - BPG, BGBl. Nr. 282/1990, der jeweilige Dienstgeber berechtigt aber nicht verpflichtet ist und dass eine solche Vereinbarung mit dem Zentralausschuss, soweit ein solcher nicht eingerichtet ist, dem Personalvertreterausschuss oder der Vertrauensperson, oder, soweit eine Personalvertretung nicht besteht, mit der Beamtin oder dem Beamten abzuschließen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008394","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 4","id":"LBG40008886","since":"2009-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **§ 4**
 **Anstellungserfordernisse**
@@ -56,7 +56,6 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 - b) Personen, deren Handlungsfähigkeit aus einem anderen Grund als dem der Minderjährigkeit beschränkt ist,
 - c) Personen, die das 40. Lebensjahr überschritten haben, soferne sie bei Erreichung dieses Lebensalters und seither bis zur Anstellung als Gemeindebeamter nicht im Dienst einer Gebietskörperschaft, eines Gemeindeverbandes oder einer Verwaltungsgemeinschaft (§ 21 der Burgenländischen Gemeindeordnung 2003 - Bgld. GmO 2003, LGBl. Nr. 55), gestanden sind.
 (3) Zur Leiterin oder zum Leiter eines Gemeindeamtes (§ 47 Abs. 1 der Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann nur bestellt werden, wer die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
-(4) Auf Landesbeamtinnen oder Landesbeamte anwendbare Vorschriften, die einen Ersatz des Anstellungserfordernisses gemäß Abs. 1 lit. e oder die Nachsicht von diesem Anstellungserfordernis vorsehen, finden auf Gemeindebeamtinnen oder Gemeindebeamte keine Anwendung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40008395","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -385,7 +384,7 @@ Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Deze
 (4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1985 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 70 Abs. 4), obliegt der Landesregierung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40008431","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 33","id":"LBG40009720","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **III. Teil**
 **Gemeindeverbände**
@@ -406,7 +405,7 @@ Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Deze
 (3) Auf die Sitzungen und Beschlüsse des Gemeindeverbandsausschusses sind die Bestimmungen der §§ 36 - 42 und 44 Abs. 1 - 6 der Bgld. Gemeindeordnung sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40008432","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 35","id":"LBG40009721","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 35**
 **Mitglieder des Gemeindeverbandsausschusses**
@@ -431,7 +430,7 @@ zu betragen.
 (2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte die Obfrau oder den Obmann sowie eine Stellvertreterin oder einen Stellvertreter für diese Funktion zu wählen. Bis zur Wahl der Obfrau oder des Obmannes führt die Bürgermeisterin oder der Bürgermeister der Sitzgemeinde den Vorsitz.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40008434","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 37","id":"LBG40009722","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 37**
 **Aufbringung der Mittel**
@@ -519,7 +518,7 @@ Disziplinarbehörden sind
 § 45 entfällt laut LGBl. Nr. 27/2008.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40008439","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 46","id":"LBG40008890","since":"2009-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
 
 **§ 46**
 **Verweisungen auf andere Gesetze**
@@ -530,8 +529,8 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 4. Landesbeamten-Besoldungsrechtsgesetz 2001 - LBBG 2001, LGBl. Nr. 67, in der jeweils geltenden Fassung;
 - 5. Landesbeamten-Pensionsgesetz 2002 - LBPG 2002, LGBl. Nr. 103, in der jeweils geltenden Fassung;
 - 6. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung;
-- 7. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2007;
-- 8. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001;
+- 7. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 58/2008;
+- 8. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 3/2008;
 - 9. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2005.
 
 ## § 47
