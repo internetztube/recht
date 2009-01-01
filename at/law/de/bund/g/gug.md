@@ -32,6 +32,33 @@ language_status: "official"
 (3) Der Bundesminister für Justiz kann durch Verordnung anordnen, daß weitere Eintragungen des Grundsteuer- oder Grenzkatasters mit den Eintragungen des Hauptbuchs wiedergegeben werden, soweit ein berechtigtes Interesse an einer solchen zusätzlichen Information bei der Grundbuchseinsicht besteht und die Führung der Grundstücksdatenbank dadurch nicht unangemessen erschwert wird.
 (4) Die Urkundensammlung (§ 1 GBG) ist nur durch Speicherung der Urkunden in einer Urkundendatenbank zu führen; die Zurückbehaltung von Abschriften (§ 6 Abs. 1 GBG) hat zu unterbleiben.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40099926","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Elektronische Umschreibung**
+§ 2a. (1) Der Bundesminister für Justiz kann durch Verordnung die elektronische Umschreibung der Daten des Grundbuchs („Datenmigration“) anordnen, wenn dies nach Maßgabe der technischen Entwicklung zweckmäßig und wirtschaftlich vertretbar ist.
+(2) In der elektronisch umgeschriebenen Einlage ist in der Aufschrift der Umstand der Umschreibung unter Angabe des Datums ersichtlich zu machen. Gleichzeitig ist die Einlage (Gutsbestands-, Eigentums- und Lastenblatt, nicht jedoch die Aufschrift) in ihrer ursprünglichen Fassung in das Verzeichnis der gelöschten Eintragungen zu übertragen; hiebei ist im Verzeichnis der gelöschten Eintragungen ein Hinweis auf die Umschreibung unter Angabe des Datums einzutragen. Diese Eintragung und die Ersichtlichmachung der Umschreibung im Grundbuch sind im Weg der automationsunterstützten Datenverarbeitung vorzunehmen, ohne dass es eines gerichtlichen Beschlusses bedarf.
+(3) In Katastralgemeinden, in denen für einzelne Teile der Katastralgemeinde gesonderte Abteilungen des Hauptbuchs geführt werden, sind die Einlagezahlen im Weg der elektronischen Datenverarbeitung um die in der Anlage bestimmte Grundzahl der jeweiligen Abteilung zu erhöhen, ohne dass es eines gerichtlichen Beschlusses bedarf. Nach der elektronischen Umschreibung sind die gesonderten Abteilungen nicht weiter zu führen.
+(4) Für die Berichtigung der umgeschriebenen Einlagen gilt § 21 sinngemäß. Innerhalb von sechs Monaten nach der Umschreibung ist bei der Ausfertigung von Abschriften nach § 5 und bei der Grundbuchsabfrage nach § 6 mit dem Inhalt der Einlage auf Verlangen auch die übertragene ursprüngliche Fassung wiederzugeben; eine Erhöhung der hiefür anfallenden Gerichtsgebühren bzw. Verwaltungsabgaben tritt dadurch nicht ein.
+(5) Das Bundesministerium für Justiz hat die erfolgte Umschreibung unter Angabe der betroffenen Einlagen und des jeweiligen Datums unverzüglich in der Ediktsdatei kundzumachen.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40099929","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Elektronische Einbücherung des öffentlichen Guts**
+§ 2b. (1) In Katastralgemeinden, für die die elektronische Umschreibung durch Verordnung nach § 2a angeordnet ist, ist das in der Grundstücksdatenbank unter einer Einlagezahl gespeicherte nicht verbücherte öffentliche Gut (§§ 287 und 288 ABGB) im Weg der automationsunterstützten Datenverarbeitung einzubüchern; eines gerichtlichen Beschlusses bedarf es dazu nicht.
+(2) Die Einbücherung hat unter der Einlagezahl zu geschehen, unter der das öffentliche Gut bereits gespeichert ist; die dort in der Aufschrift, im A1- und B-Blatt gespeicherten Eintragungen sind mit Ausnahme des Hinweises, dass es sich um keine Grundbuchseinlage handelt, zu übernehmen. In der Aufschrift ist der Umstand der elektronischen Einbücherung unter Angabe des Datums ersichtlich zu machen.
+(3) Das Bundesministerium für Justiz hat die erfolgte elektronische Einbücherung unter Angabe der betroffenen Einlagen und des jeweiligen Datums unverzüglich in der Ediktsdatei kundzumachen.
+(4) Rechte, die in das Grundbuch eingetragen werden können und die im Zeitpunkt der elektronischen Einbücherung an der betroffenen Liegenschaft bestehen, bedürfen der Eintragung in das Grundbuch nicht.
+
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR40099932","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Eintragung des Eigentümers des öffentlichen Gutes**
+§ 2c. (1) Personen, denen am öffentlichen Gut Rechte zustehen, die in das Grundbuch eingetragen werden können, sind berechtigt, die Eintragung des Eigentümers zu beantragen.
+(2) Über den Antrag eines Eigentümers oder eines Berechtigten hat das Gericht von Amts wegen nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen zu pflegen. Dabei sind der Bund und die anderen Gebietskörperschaften, zu denen die antragsgegenständlichen Grundstücke gehören, zur Stellungnahme über das Eigentum an diesen Grundstücken aufzufordern. Wurden zum Erwerb von Rechten an den antragsgegenständlichen Grundstücken Urkunden hinterlegt, so ist auch den Personen, zu deren Gunsten die Hinterlegung vorgenommen wurde, nach Möglichkeit Gelegenheit zur Stellungnahme zu geben. Ferner ist der Antrag in den beteiligten Ortsgemeinden und durch Aufnahme seines wesentlichen Inhalts in die Ediktsdatei öffentlich bekannt zu machen.
+(3) Stehen die in die eingebücherte Einlage aufgenommenen Grundstücke im Eigentum verschiedener Gebietskörperschaften, so sind sämtliche Grundstücke des betroffenen Eigentümers in eine neue Einlage aufzunehmen, es sei denn, dass die als Eigentümer einzutragende Gebietskörperschaft die Bildung gesonderter Einlagen für bestimmte belastete Grundstücke begehrt oder hinsichtlich einzelner nicht vom Antrag erfasster Grundstücke das Eigentumsrecht strittig ist.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12032128","since":"1981-01-01"} -->
 
@@ -43,14 +70,15 @@ language_status: "official"
 (5) In das Verzeichnis der gelöschten Eintragungen sind im Weg der automationsunterstützten Datenverarbeitung auch Hinweise über den Vollzug der Eintragungen im Hauptbuch unter Angabe des Datums (Tag, Monat, Jahr) aufzunehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12032129","since":"1981-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40099939","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-**Hilfsverzeichnisse**
-§ 4. (1) In der Grundstücksdatenbank ist auch ein Verzeichnis der Anschriften der Grundstücke (Anschriftenverzeichnis) zu führen.
+**Hilfsverzeichnisse und Mappe**
+§ 4. (1) In der Grundstücksdatenbank ist auch ein Verzeichnis der Anschriften der Grundstücke (Anschriftenverzeichnis) sowie ein Verzeichnis der Liegenschaftsgruppen (Gruppenverzeichnis) zu führen. Die Führung der Mappe nach § 3 AllgGAG hat zu unterbleiben.
+(1a) Der Bundesminister für Justiz kann durch Verordnung anordnen, dass im Personenverzeichnis auch bestimmte im Lastenblatt eingetragene Buchberechtigte einzutragen sind, soweit ein berechtigtes Interesse an einer solchen zusätzlichen Information bei der Grundbuchseinsicht besteht und die Führung der Grundstücksdatenbank dadurch nicht unangemessen erschwert wird.
 (2) Die Hilfsverzeichnisse (Grundstücks-, Anschriften- und Personenverzeichnis) sind nur durch Verknüpfung der in der Grundstücksdatenbank gespeicherten Eintragungen des Grundbuchs und des Grundsteuer- oder Grenzkatasters zu führen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40045665","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40099942","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **Grundbuchsabschriften und Grundbuchseinsicht bei Gericht**
 § 5. (1) An der Stelle von Grundbuchsauszügen sind Abschriften auszufertigen.
@@ -58,16 +86,20 @@ language_status: "official"
 (3) Abschriften aus dem Hauptbuch, der Urkundensammlung und den Hilfsverzeichnissen sind nur auf Verlangen mit dem Gerichtssiegel zu versehen und zu unterfertigen.
 (4) Abschriften und Mitteilungen aus dem Personenverzeichnis sind den dort eingetragenen Personen über die sie betreffenden Eintragungen zu erteilen. Darüber hinaus sind Abschriften und Mitteilungen aus dem Personenverzeichnis nur denjenigen Personen, die ein rechtliches Interesse daran darlegen, in dem dadurch gerechtfertigten Umfang zu erteilen. Über die Verweigerung der Erteilung einer Abschrift ist mit Beschluß zu entscheiden. Die Anfechtung dieses Beschlusses richtet sich nach den Vorschriften über das Verfahren außer Streitsachen.
 (5) Abschriften (Abs. 1) und Einsicht (Abs. 2) sowie Abschriften aus der Urkundensammlung sind auch über Grundbücher zu gewähren, die bei anderen Gerichten geführt werden.
+(6) Nach Maßgabe der technischen Möglichkeiten haben die Grundbuchsgerichte auch Einsicht in die Katastralmappe zu gewähren; die Abs. 2, 3 und 5 gelten hiefür sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40045666","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40099943","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **Grundbuchsabfrage**
 § 6. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage des Grundbuchs, der Urkundensammlung und der Hilfsverzeichnisse mit Ausnahme des Personenverzeichnisses aus der Grundstücksdatenbank und der Urkundendatenbank mittels automationsunterstützter Datenverarbeitung (Grundbuchsabfrage) befugt.
 (2) Auch zur Abfrage des Personenverzeichnisses sind jedoch befugt:
 - 1. Notare, um als Gerichtskommissär in Verlassenschaftssachen oder als Erbenmachthaber verbücherte Rechte des Erblassers zu ermitteln, und nach Maßgabe des § 7;
 - 1a. Rechtsanwälte, um als Erbenmachthaber verbücherte Rechte des Erblassers zu ermitteln und um Personen, die im Personenverzeichnis eingetragen sind, Abschriften und Mitteilungen über die sie betreffenden Eintragungen zu erteilen;
-- 2. die Dienststellen des Bundes, der Länder und der Gemeinden sowie die Sozialversicherungsträger und der Hauptverband der Sozialversicherungsträger, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben notwendig ist.
+- 1b. Notare und Rechtsanwälte, um als Vertreter des Gläubigers einer vollstreckbaren Geldforderung verbücherte Rechte des Schuldners zu ermitteln;
+- 2. die Dienststellen des Bundes, der Länder und der Gemeinden sowie die Sozialversicherungsträger und der Hauptverband der Sozialversicherungsträger (Anm. 1), soweit dies zur Erfüllung der ihnen übertragenen Aufgaben notwendig ist.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12039924","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
@@ -81,11 +113,18 @@ language_status: "official"
 **Auflagen**
 § 8. Der Bundesminister für Justiz kann durch Verordnung Auflagen für die Durchführung der Grundbuchsabfrage anordnen, soweit dies zur Sicherung des ordnungsgemäßen Betriebs notwendig ist.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40099944","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Liegenschaftsgruppen**
+§ 8a. Der Eigentümer kann beantragen, dass die Zugehörigkeit mehrerer Liegenschaften oder Liegenschaftsanteile zu einer Liegenschaftsgruppe mit einem bestimmten Namen in der Aufschrift der betroffenen Einlagen ersichtlich gemacht wird; dieser Name darf in der Grundstücksdatenbank nur einmal für eine Liegenschaftsgruppe vorkommen.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12032135","since":"1981-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40099945","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **Anträge**
-§ 10. Der Bundesminister für Justiz kann für die Einbringung von Grundbuchsanträgen mit Verordnung die Verwendung von amtlichen Formularen anordnen, um deren zweckmäßigere Behandlung zu ermöglichen.
+§ 10. (1) Der Bundesminister für Justiz kann für die Einbringung von Grundbuchsanträgen mit Verordnung die Verwendung von amtlichen Formularen anordnen, um deren zweckmäßigere Behandlung zu ermöglichen.
+(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12032136","since":"1981-01-01"} -->
@@ -147,6 +186,27 @@ language_status: "official"
 § 18. (1) Abgesonderte Eigentums- und Lastenblätter (§ 6 Abs. 1 AllgGAG) sind nicht anzulegen.
 (2) In Tirol sind die gesonderten Abteilungen des Hauptbuchs (§ 69 AllgGAG) dadurch zu bilden, daß den Einlagen der geschlossenen Höfe die Einlagezahlen von 90000 aufwärts, den anderen Einlagen die Einlagezahlen bis 90000 vorbehalten werden.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40099946","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Entscheidung durch ein anderes als das Lagegericht**
+§ 18a. (1) Hat ein Grundbuchsgericht über die Eintragung in einem Grundbuch zu entscheiden, das von einem anderen Gericht geführt wird (Lagegericht), so ist im Weg der elektronischen Datenverarbeitung zugleich mit der Eintragung des Grundbuchsstücks im Tagebuch auch dessen Eintragung im Tagebuch des Lagegerichts zu veranlassen.
+(2) Das entscheidende Gericht hat über die Zulässigkeit der Eintragung auch mit Rücksicht auf den Grundbuchsstand zu entscheiden und die Eintragung selbst zu vollziehen. In der Eintragung ist nach der Tagebuchzahl des Lagegerichts auch die Tagebuchzahl des entscheidenden Gerichts anzugeben.
+(3) Der Rang der Eintragung richtet sich nach dem Zeitpunkt der Eintragung des Grundbuchsstücks im Tagebuch des Lagegerichts.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40099947","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Simultanhypotheken**
+§ 18b. (1) Bei Simultanhypotheken (§ 15 GBG) hat die Bezeichnung einer Einlage als Haupteinlage und der übrigen Einlagen als Nebeneinlagen zu unterbleiben, jedoch ist in allen Einlagen die Simultanhaftung mit den jeweils anderen Einlagen anzumerken.
+(2) Der Antrag auf Eintragung einer Simultanhypothek bei mehreren Grundbuchsgerichten ist bei einem dieser Gerichte zu stellen; das Gleiche gilt für Anträge, die sich auf ein solches Pfandrecht beziehen.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40099948","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Ab- und Zuschreibung**
+§ 18c. Sind die Verfügungen über die Ab- und Zuschreibung im Sinn des § 23 LiegTeilG in den Büchern zweier Gerichte zu vollziehen, so hat das Gericht, das die Abschreibung vornehmen soll, auch über die Zuschreibung zu entscheiden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40021740","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
@@ -193,6 +253,31 @@ language_status: "official"
 § 24. (1) Die Übertragung von Grundbuchskörpern oder Teilen von Grundbuchskörpern gemäß § 68 Abs. 2 AllgGAG ist nach der Umstellung einer Landtafel auf automationsunterstützte Datenverarbeitung auf Anordnung des Präsidenten des Oberlandesgerichtes auch von Amts wegen vorzunehmen, wenn dies mit Rücksicht auf den Stand der Umstellung der betroffenen Grundbücher auf automationsunterstützte Datenverarbeitung zweckmäßig ist.
 (2) Erstrecken sich die zu übertragenden Grundbuchskörper oder Teile von Grundbuchskörpern innerhalb eines Gerichtsbezirks über mehrere Katastralgemeinden, so können unter Berücksichtigung der Übersichtlichkeit des Grundbuchs und der leichteren Grundbuchsführung für diesen Gerichtsbezirk auch mehrere Grundbuchskörper gebildet werden.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40099949","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**3a. Abschnitt**
+**Eisenbahnen**
+**Auflösung des Eisenbahnbuchs**
+§ 24a. (1) Die elektronische Umschreibung (§ 2a) des Eisenbahnbuchs hat dadurch zu geschehen, dass die dort eingetragenen Grundstücke unter Beachtung der §§ 24b und 24c in das Grundbuch der jeweiligen Katastralgemeinde übertragen werden. Die Ersichtlichmachung der Umschreibung in der elektronisch umgeschriebenen Einlage sowie die Eintragung des Hinweises auf die Umschreibung im Verzeichnis der gelöschten Eintragungen nach § 2a Abs. 2 sind dabei um den Hinweis auf die Übertragung unter Angabe der Einlagen zu ergänzen, aus denen beziehungsweise in die übertragen wurde.
+(2) Nach der elektronischen Umschreibung des Eisenbahnbuchs sind Eisenbahnen nur noch nach den §§ 24b und 24c zu verbüchern.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40099950","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Eisenbahneinlagen**
+§ 24b. (1) Grundstücke, die zu einer bücherlichen Einheit im Sinn des § 5 des Eisenbahnbuchgesetzes (EisBG), RGBl. Nr. 70/1874, gehören, sind in jedem Grundbuch zu einem Grundbuchskörper zu vereinigen. Die Einlagen, in denen diese Grundstücke eingetragen sind, sind in der Aufschrift als Eisenbahneinlagen zu bezeichnen.
+(2) Für Eisenbahneinlagen nach dieser Bestimmung gelten die §§ 46, 47, 50 bis 52 und 54 EisBG sinngemäß. Die Anmerkung der Simultanhaftung mit den anderen zu derselben bücherlichen Einheit gehörigen Einlagen ist nicht erforderlich.
+(3) Soweit sich bundesgesetzliche Vorschriften auf Einlagen des Eisenbahnbuchs beziehen, gelten sie – gegebenenfalls sinngemäß – auch für Eisenbahneinlagen im Sinn des Abs. 1.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40099951","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Bücherliche Einheit**
+§ 24c. (1) In jeder Eisenbahneinlage ist die Zugehörigkeit zu einer bestimmten bücherlichen Einheit im Sinn des § 5 EisBG unter Angabe des Namens und der Richtung der Bahn sowie des für die Anlegung und Führung der bücherlichen Einheit zuständigen Grundbuchsgerichts (Abs. 2) einzutragen. Die §§ 2 und 5 bis 7 EisBG gelten für die Gesamtheit der zu einer bücherlichen Einheit gehörenden Eisenbahneinlagen sinngemäß, § 44 Abs. 1 bis 3 und 5 sowie § 45 Abs. 1 bis 3 EisBG mit der Maßgabe, dass an die Stelle von Zuschreibungen und Abschreibungen die entsprechenden Änderungen der Anmerkung der Zugehörigkeit zu einer bücherlichen Einheit treten.
+(2) Zur Anlegung und Führung von Eisenbahneinlagen ist dasjenige Grundbuchsgericht zuständig, das über die jeweilige bücherliche Einheit für die Anlegung und Führung des Eisenbahnbuchs zuständig wäre.
+(3) In der Grundstücksdatenbank ist sicherzustellen, dass alle zu einer bestimmten bücherlichen Einheit gehörenden Eisenbahneinlagen gemeinsam abgefragt werden können.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12032150","since":"1981-01-01"} -->
 
@@ -208,11 +293,10 @@ language_status: "official"
 § 26. (Anm.: Änderung des Gerichtskommissärsgesetzes, BGBl. Nr. 343/1970)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40045667","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40099952","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **Gebühren**
-§ 29. (1) Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
-(2) Für die Grundbuchsabfrage nach den §§ 6 und 7 aus der Grundstücksdatenbank sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz festzusetzen sind.
+§ 29. Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40099953","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -226,12 +310,10 @@ language_status: "official"
 (6) Die §§ 8a und 18a bis 18c in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 sind nur anzuwenden, soweit das Grundbuch nach § 2a in der Fassung dieses Bundesgesetzes elektronisch umgeschrieben ist; die §§ 24b und 24c in der Fassung dieses Bundesgesetzes sind nur anzuwenden, soweit das Eisenbahnbuch nach § 24a in der Fassung dieses Bundesgesetzes elektronisch umgeschrieben ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12039928","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+<!-- {"label":"§ 31","id":"NOR40099954","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **Vollziehung**
-§ 31. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. mit der in der Z 2 bestimmten Ausnahme der Bundesminister für Justiz, und zwar im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten, soweit die Führung der Grundstücksdatenbank berührt wird, und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 1.
-- 2. nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich der Einrichtung und Betreibung der für die Grundstücksdatenbank erforderlichen Mittel der automationsunterstützten Datenverarbeitung mit Ausnahme der Datenendstationen im Wirkungsbereich des Bundesministers für Justiz und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 2.
+§ 31. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut, und zwar im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, soweit die Führung der Grundstücksdatenbank berührt wird, und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160321","since":"1997-04-01"} -->
@@ -250,3 +332,27 @@ language_status: "official"
 **Justizverwaltungsmaßnahmen**
 **(Anm.: aus BGBl. I Nr. 76/2002 zu § 6, BGBl. Nr. 550/1980)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40099955","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Anlage zu § 2a Abs. 3 GUG**
+| Wiener Neustadt | Wiener Neustadt-Vorstadt | 0 |
+| Wiener Neustadt | Wiener Neustadt-Stadt | 20 000 |
+| Salzburg | Innere Stadt | 0 |
+| Salzburg | Äußerer Stein | 10 000 |
+| Salzburg | Froschheim | 20 000 |
+| Salzburg | Lehen | 30 000 |
+| Salzburg | Mönchsberg | 40 000 |
+| Salzburg | Mülln | 50 000 |
+| Salzburg | Nonntal | 60 000 |
+| Salzburg | Riedenburg | 70 000 |
+| Salzburg | Schallmoos | 80 000 |
+| Klagenfurt | 1. Bezirk | 10 000 |
+| Klagenfurt | 2. Bezirk | 20 000 |
+| Klagenfurt | 3. Bezirk | 30 000 |
+| Klagenfurt | 4. Bezirk | 40 000 |
+| Klagenfurt | 5. Bezirk | 50 000 |
+| Klagenfurt | 6. Bezirk | 60 000 |
+| Klagenfurt | 7. Bezirk | 70 000 |
+| Klagenfurt | 8. Bezirk | 80 000 |
