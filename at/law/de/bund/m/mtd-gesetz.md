@@ -144,19 +144,20 @@ zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die m
 (3) Der (Die) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen das Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen der Fachhochschulrat hat jährlich spätestens bis zum 15. März des jeweils folgenden Kalenderjahrs einen Bericht an den (die) Bundesminister(in) für Gesundheit, Familie und Jugend über die Anzahl der erfolgreich bzw. nicht erfolgreich absolvierten Anpassungslehrgänge und Eignungsprüfungen zu erstatten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40066112","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40099832","since":"2009-01-01","amended_by":"BGBl. I Nr. 101/2008"} -->
 
-Berufsausübung
-§ 7. (1) Eine Berufsausübung darf freiberuflich oder
+**Berufsausübung**
+§7. (1) Eine Berufsausübung darf freiberuflich oder
 - 1. im Dienstverhältnis zum Träger einer Krankenanstalt oder
 - 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
-- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen)
+- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen) oder
+- 4. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl.I Nr.101/2008
 erfolgen.
 (2) Der Diätdienst und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem (einer) Gastgewerbetreibenden und zu Einrichtungen der Forschung, Wissenschaft und Industrie ausgeübt werden.
 (3) Der physiotherapeutische Dienst, der Diätdienst und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiologische Dienst dürfen auch
 - 1. im Dienstverhältnis zu nicht unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen oder
 - 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
-sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
+sofern dieser Tätigkeit eine Meldung gemäß §7a Abs.2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
