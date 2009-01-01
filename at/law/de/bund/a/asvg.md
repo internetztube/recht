@@ -1733,12 +1733,12 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) des Kale
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen sowie ein Ergänzungsbeitrag nach § 51e zu entrichten. Die §§ 51b Abs. 1 erster Satz und 51d sind anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
 (2) In der Pensionsversicherung ist der Beitragssatz für alle Weiter- und Selbstversicherten, ausgenommen für Selbstversicherte nach § 19a, jener nach § 51 Abs. 1 Z 3. Für die Höherversicherung in der Pensionsversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf das Sechzigfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 nicht übersteigen.
-(2a) Der monatliche Beitrag für Selbstversicherte in der Kranken- und Pensionsversicherung gemäß § 19a beträgt 49,25 €, wovon auf die Krankenversicherung 27,3% und auf die Pensionsversicherung 72,7% entfallen. An die Stelle des Betrages von 49,25 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2a) Der monatliche Beitrag für Selbstversicherte in der Kranken- und Pensionsversicherung gemäß § 19a beträgt 50,48 €, wovon auf die Krankenversicherung 27,3% und auf die Pensionsversicherung 72,7% entfallen. An die Stelle des Betrages von 50,48 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Der Beitragssatz für Selbstversicherte in der Unfallversicherung (§ 19) wird durch die Satzung des Versicherungsträgers im Rahmen des Erforderlichen festgesetzt.
 (4) Die Beiträge für die Höherversicherung in der Unfallversicherung gemäß § 20 Abs. 1 betragen unter Zugrundelegung der zusätzlichen Bemessungsgrundlage (§ 181 Abs. 1 letzter Satz) von
-10 536,03 € für das Kalenderjahr 91,78 €,
-15 881,81 € für das Kalenderjahr 137,86 €.
-An die Stelle der Beträge von 10 536,03 € und 15 881,81 € treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. An die Stelle der Beträge von 91,78 € und 137,86 € treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+10 894,26 € für das Kalenderjahr 94,07 €,
+16 421,79 € für das Kalenderjahr 141,31 €.
+An die Stelle der Beträge von 10 894,26 € und 16 421,79 € treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. An die Stelle der Beträge von 94,07 € und 141,31 € treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (5) Die Beiträge nach den Abs. 1 bis 4 sind zur Gänze vom Versicherten zu tragen, soweit in den folgenden Absätzen nichts anderes bestimmt wird.
 (6) Weiterversicherte nach § 17, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben in der Pensionsversicherung nur die Beitragsteile, die nach § 51 Abs. 3 Z 2 auf den Versicherten entfallen, zu tragen; die nach der genannten Bestimmung auf den Dienstgeber entfallenden Beitragsteile sind aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 (7) Für die nach § 18a Selbstversicherten sind die Beiträge zur Gänze aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
@@ -2988,7 +2988,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - c) Zeiten, während deren die Versicherte nach den §§ 14a oder 14b AVRAG oder einer gleichartigen Regelung zum Zwecke der Sterbebegleitung eines (einer) nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes nicht das volle oder kein Arbeitsentgelt bezogen hat,
 so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdienstes außer Betracht. Liegen in dem maßgebenden Zeitraum nur Zeiten der in lit. a, b oder c bezeichneten Art vor, so verlängert sich der maßgebende Zeitraum um diese Zeiten; diese Zeiten bleiben bei der Berechnung des durchschnittlichen Arbeitsverdienstes außer Betracht. In den Fällen des § 122 Abs. 3 erster Satz sind, wenn dies für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes nicht die letzten 13 Wochen bzw. drei Kalendermonate vor dem Eintritt des Versicherungsfalles der Mutterschaft heranzuziehen, sondern die letzten 13 Wochen bzw. drei Kalendermonate vor dem Ende der Pflichtversicherung oder vor dem Ende des Dienstverhältnisses.
 (3a) Abweichend von Abs. 3 gebührt das Wochengeld
-- 1. den nach § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten in der Höhe von 7,55 € täglich;
+- 1. den nach § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten in der Höhe von 7,79 € täglich;
 - 2. den BezieherInnen von Kinderbetreuungsgeld in der Höhe des um 80% erhöhten Kinderbetreuungsgeldes. Berechnungsgrundlage ist der im § 3 Abs. 1 KBGG genannte Betrag.
 An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
 (4) Die auf die letzten 13 Wochen bzw. auf die letzten drei Kalendermonate entfallenden Sonderzahlungen sind bei der Bemessung des Wochengeldes in der Weise zu berücksichtigen, daß der nach Abs. 3 ermittelte Netto-Arbeitsverdienst um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der Sonderzahlungen festgesetzt werden. Werden jedoch die Sonderzahlungen auf Grund einer Festsetzung gemäß § 54 Abs. 2 mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt, so ist der Netto-Arbeitsverdienst um den gleichen Hundertsatz zu erhöhen, der der Berechnung des Sonderbeitrages zugrunde gelegt worden ist.
@@ -3160,15 +3160,15 @@ und von der/dem Erziehungsberechtigten eine Zustimmung sowie die Bestätigung ü
 <!-- {"label":"§ 181","id":"NOR40104049","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Bemessungsgrundlage nach festen Beträgen.**
-§ 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 16 584,57 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
+§ 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 17 148,45 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
 (2) Für die gemäß § 3 des Bauern-Sozialversicherungsgesetzes und § 8 Abs. 1 Z 3 lit. d Teilversicherten gilt als Bemessungsgrundlage
-- 1. zur Bemessung der Versehrtenrenten an Schwerversehrte (§ 205 Abs. 4) und der Witwen(Witwer)renten ein Betrag von 10 536,03 € im Kalenderjahr,
-- 2. in allen übrigen Fällen ein Betrag von 5 267,61 € im Kalenderjahr.
+- 1. zur Bemessung der Versehrtenrenten an Schwerversehrte (§ 205 Abs. 4) und der Witwen(Witwer)renten ein Betrag von 10 894,26 € im Kalenderjahr,
+- 2. in allen übrigen Fällen ein Betrag von 5 446,71 € im Kalenderjahr.
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Für die gemäß § 11 des Bauern-Sozialversicherungsgesetzes und die gemäß § 19 in der Unfallversicherung Selbstversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 76b Abs. 1.
 (4) Für die gemäß § 8 Abs. 1 Z 3 lit. c in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 74 Abs. 2.
 (5) Kommen für Versicherte mehrere der in Abs. 1 bis 4 genannten Bemessungsgrundlagen in Betracht, so sind sie unbeschadet der Bestimmungen des § 178 zusammenzurechnen.
-(6) Für die gemäß § 8 Abs. 1 Z 3 lit. k in der Unfallversicherung Teilversicherten, für die aus anderen Dienstverhältnissen, Erwerbstätigkeiten und sonstigen Tätigkeiten keine Bemessungsgrundlage ermittelt werden kann, gilt als Bemessungsgrundlage ein Betrag von 5 267,61 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+(6) Für die gemäß § 8 Abs. 1 Z 3 lit. k in der Unfallversicherung Teilversicherten, für die aus anderen Dienstverhältnissen, Erwerbstätigkeiten und sonstigen Tätigkeiten keine Bemessungsgrundlage ermittelt werden kann, gilt als Bemessungsgrundlage ein Betrag von 5 446,71 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR12093669","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -3182,9 +3182,9 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 
 **Bemessungsgrundlage in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i**
 § 181b. Für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
-- a) die nach Vollendung des 15., aber vor Vollendung des 18. Lebensjahres gebühren, ein Betrag von 8 291,64 €;
-- b) die nach Vollendung des 18., aber vor Vollendung des 24. Lebensjahres gebühren, ein Betrag von 11 056,59 €;
-- c) die nach Vollendung des 24. Lebensjahres gebühren, ein Betrag von 16 584,57 €.
+- a) die nach Vollendung des 15., aber vor Vollendung des 18. Lebensjahres gebühren, ein Betrag von 8 573,56 €;
+- b) die nach Vollendung des 18., aber vor Vollendung des 24. Lebensjahres gebühren, ein Betrag von 11 432,51 €;
+- c) die nach Vollendung des 24. Lebensjahres gebühren, ein Betrag von 17 148,45 €.
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. Die Bemessungsgrundlage nach § 180 hat für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten außer Betracht zu bleiben.
 
 ## § 182
@@ -3487,10 +3487,10 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 § 212. (1) Der Träger der Unfallversicherung kann bis zum Ablauf eines Jahres nach dem Eintritt des Versicherungsfalles an Stelle der Versehrtenrente Versehrtengeld gewähren, wenn zu erwarten ist, daß über diese Zeit hinaus eine Versehrtenrente nicht gebührt. Besteht kein Anspruch auf Versehrtenrente, kann der Träger der Unfallversicherung für die Dauer der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit Versehrtengeld gewähren, wenn und solange der Versehrte keinen Anspruch auf Krankengeld aus der Krankenversicherung hat und keinen Arbeitsverdienst oder keine Einkünfte aus der die Versicherung begründenden Beschäftigung bezieht.
 (2) Das Versehrtengeld wird für Personen, die nach diesem Bundesgesetz krankenversichert sind, in der Höhe des sonst dem Versicherten in der Krankenversicherung gemäß § 141 gebührenden Krankengeldes gewährt; das Versehrtengeld ist auf Ersuchen des Unfallversicherungsträgers vom zuständigen Krankenversicherungsträger gegen Ersatz auszuzahlen. Für andere Versehrte beträgt das tägliche Versehrtengeld den 60. Teil eines Zwölftels der Bemessungsgrundlage in der Unfallversicherung. § 208 gilt entsprechend.
 (3) Die nach § 8 Abs. 1 Z. 3 lit. h und i teilversicherten Schüler und Studenten, außer in den Fällen des § 175 Abs. 5 Z 2, erhalten als einmalige Leistung ein Versehrtengeld, wenn die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus eine Minderung der Erwerbsfähigkeit von mindestens 20 v. H. verursachen. Dieses Versehrtengeld wird nach dem Grad der nach Abschluß der Heilbehandlung bestehenden Minderung der Erwerbsfähigkeit bemessen und beträgt bei einer Minderung der Erwerbsfähigkeit von
-20 vH bis unter 30 vH 575,62 €,
-30 vH bis unter 40 vH 1 252,11 €,
-40 vH 2 311,33 €,
-und für je weitere 10 vH 577,72 €.
+20 vH bis unter 30 vH 595,19 €,
+30 vH bis unter 40 vH 1 294,68 €,
+40 vH 2 389,92 €,
+und für je weitere 10 vH 597,36 €.
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1984, die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. Auf eine aus demselben Versicherungsfall anfallende Versehrtenrente ist das Versehrtengeld insoweit anzurechnen, als es den Betrag übersteigt, der bei früherem Anfall dieser Rente für die Zeit bis zu dem im § 204 Abs. 4 bestimmten Zeitpunkt gebührt hätte.
 
 ## § 213
@@ -4242,11 +4242,11 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 
 (6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 Z 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (7) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 990,18 € nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 1 021,87 € nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 990,18 € bis 1 485,33 € sind 30%,
-  - b) über 1 485,33 € bis 1 980,37 € sind 40% und
-  - c) über 1 980,37 € sind 50%
+  - a) über 1 021,87 € bis 1 532,86 € sind 30%,
+  - b) über 1 532,86 € bis 2 043,74 € sind 40% und
+  - c) über 2 043,74 € sind 50%
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension noch das Erwerbseinkommen übersteigen.
 An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
@@ -4527,7 +4527,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 <!-- {"label":"§ 283","id":"NOR40104054","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Knappschaftssold, Ausmaß**
-§ 283. Der Knappschaftssold beträgt monatlich 88,59 €. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+§283. Der Knappschaftssold beträgt monatlich 91,42€. An die Stelle dieses Betrages tritt ab 1.Jänner eines jeden Jahres der unter Bedachtnahme auf §108 Abs.6 mit dem jeweiligen Anpassungsfaktor (§108f) vervielfachte Betrag.
 
 ## § 284
 <!-- {"label":"§ 284","id":"NOR40043202","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -4566,7 +4566,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 <!-- {"label":"§ 288","id":"NOR40104055","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Bergmannstreuegeld, Ausmaß.**
-§ 288. (1) Das Bergmannstreuegeld beträgt für jedes volle Jahr einer Gewinnungshauertätigkeit oder ihr gleichgestellten Tätigkeit (§ 281 Abs. 3), während dessen Knappschaftssold bezogen wurde oder hätte bezogen werden können, 1 328,99 €, insgesamt jedoch höchstens das 10fache dieses Betrages. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+§ 288. (1) Das Bergmannstreuegeld beträgt für jedes volle Jahr einer Gewinnungshauertätigkeit oder ihr gleichgestellten Tätigkeit (§ 281 Abs. 3), während dessen Knappschaftssold bezogen wurde oder hätte bezogen werden können, 1 371,52 €, insgesamt jedoch höchstens das 10fache dieses Betrages. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
 (2) Auf das Bergmannstreuegeld kann dem Versicherten vor dessen Anfall eine Vorauszahlung einmalig gewährt werden. Diese darf die Hälfte des im Zeitpunkt der Vorauszahlung erworbenen Ausmaßes nicht übersteigen.
 
 ## § 289
@@ -4697,15 +4697,15 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 120,00 €,
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 747,00 €,
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension 747,00 €,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 158,08 €,
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 772,40 €,
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension 772,40 €,
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 €,
-falls beide Elternteile verstorben sind 412,54 €,
-  - bb) nach Vollendung des 24. Lebensjahres 488,24 €,
-falls beide Elternteile verstorben sind 747,00 €.
-Der Richtsatz nach lit. a erhöht sich um 78,29 € für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+  - aa) bis zur Vollendung des 24. Lebensjahres 284,10 €,
+falls beide Elternteile verstorben sind 426,57 €,
+  - bb) nach Vollendung des 24. Lebensjahres 504,84 €,
+falls beide Elternteile verstorben sind 772,40 €.
+Der Richtsatz nach lit. a erhöht sich um 80,95 € für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
@@ -7601,7 +7601,7 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 
 **Witwenrente aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939.**
 § 522k. (1) Anspruch auf Witwenrente aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenrente hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
-(2) Die Witwenpension nach Abs. 1 beträgt 175,01 € monatlich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+(2) Die Witwenpension nach Abs. 1 beträgt 180,61 € monatlich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
 (3) Die Leistungszugehörigkeit und Leistungszuständigkeit richten sich nach der Art der letzten Versicherungszeit. Der Aufwand gilt zur Gänze als Rentenaufwand des hienach leistungszuständigen Versicherungsträgers.
 
 ## § 522l
