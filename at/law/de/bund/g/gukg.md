@@ -621,7 +621,7 @@ zu beschränken.
 (7) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 6 ist eine Berufung nicht zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40066077","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40099829","since":"2009-01-01","amended_by":"BGBl. I Nr. 101/2008"} -->
 
 **Berufsausübung**
 § 35. (1) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege kann
@@ -629,8 +629,9 @@ zu beschränken.
 - 2. im Dienstverhältnis zu einer Krankenanstalt,
 - 3. im Dienstverhältnis zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 4. im Dienstverhältnis zu freiberuflich tätigen Ärzten,
-- 5. im Dienstverhältnis zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten und
-- 6. im Dienstverhältnis zu einer physischen Person
+- 5. im Dienstverhältnis zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten
+- 6. im Dienstverhältnis zu einer physischen Person und
+- 7. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
 erfolgen.
 (2) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des Arbeitskräfteüberlassungsgesetzes – AÜG, BGBl. Nr. 196/1988, unter der Voraussetzung zulässig, dass Beschäftiger im Sinne des § 3 Abs. 3 AÜG
 - 1. nicht mehr als 15 v.H. des Pflegepersonals durch Arbeitskräfteüberlassung einsetzen sowie
@@ -1436,15 +1437,16 @@ gelten die Regelungen über die Ausbildung in der Pflegehilfe.
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40066088","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 90","id":"NOR40099830","since":"2009-01-01","amended_by":"BGBl. I Nr. 101/2008"} -->
 
 **Berufsausübung**
 § 90. (1) Eine Berufsausübung in der Pflegehilfe kann im Dienstverhältnis
 - 1. zu einer Krankenanstalt,
 - 2. zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 3. zu freiberuflich tätigen Ärzten,
-- 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege und
-- 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten,
+- 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
+- 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten, und
+- 6. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
 erfolgen.
 (2) Eine Berufsausübung in der Pflegehilfe ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des AÜG unter der Voraussetzung zulässig, dass Beschäftiger im Sinne des § 3 Abs. 3 AÜG
 - 1. nicht mehr als 15 v.H. des Pflegepersonals durch Arbeitskräfteüberlassung einsetzen sowie
