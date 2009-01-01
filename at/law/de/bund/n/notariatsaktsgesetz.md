@@ -29,11 +29,9 @@ An den sonst bestehenden besonderen Bestimmungen, betreffend das Erforderniß de
 (4) Auf die Ungültigkeit eines Rechtsgeschäftes wegen Fehlens des nach § 1 Abs. 1 lit. e erforderlichen Notariatsaktes kann sich nur die behinderte Person berufen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12019841","since":"1871-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40097932","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
-§. 2.
-Dieses Gesetz hat an demselben Tage in Wirksamkeit zu treten, an welchem die neue Notariatsordnung in Geltung tritt.
-In der Bukowina jedoch, in Tirol, mit Ausschluß der Sprengel der Gerichtshöfe von Trient und Roveredo, in Vorarlberg, Salzburg, Kärnthen, Krain und Dalmatien hat dieses Gesetz erst mit dem Zeitpuncte in Wirksamkeit zu treten, welcher nach der erfolgten Bestellung einer genügenden Anzahl von Notaren durch Verordnung des Justizministers hiefür bestimmt und im Reichsgesetzblatte kundgemacht werden wird.
+§ 2. Liegenschaften, Superädifikate und Baurechte können nur im Wege öffentlicher Versteigerung unter Einhaltung der in den §§ 87a bis 87e NO vorgeschriebenen Beurkundung von Tatsachen und Erklärungen durch einen Notar freiwillig feilgeboten werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12019842","since":"1871-11-01"} -->
