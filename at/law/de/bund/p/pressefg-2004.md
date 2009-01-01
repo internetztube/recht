@@ -155,6 +155,15 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 **Ansuchen; Nachweis über die Verwendung der Fördermittel**
 § 12. Ansuchen um Zuteilung von Fördermitteln nach diesem Abschnitt sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria einzubringen. Das Ansuchen hat die Erfüllung der Voraussetzungen für die Förderung darzulegen und die notwendigen Bescheinigungen zu enthalten.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40105938","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Förderung der Selbstkontrolle der Presse**
+§ 12a. (1) Zur Förderung der Selbstkontrolle der österreichischen Presse sind der KommAustria jährlich 0,15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung “Fonds zur Förderung der Selbstkontrolle der Presse” nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
+(2) Die KommAustria hat einer repräsentativen Einrichtung der Selbstkontrolle im Bereich der österreichischen Presse im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der angefallenen Kosten jährlich einen Zuschuss im Ausmaß des in Abs. 1 genannten Betrages, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Das Ansuchen hat Nachweise über die in Erfüllung der Aufgaben angefallenen Kosten zu enthalten.
+(3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
+(4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 Rechnungshofgesetz.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048060","since":"2004-01-01"} -->
 
@@ -178,10 +187,10 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (2) Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40048063","since":"2004-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40105939","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Vollziehung**
-§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
+§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40048064","since":"2004-01-01"} -->
