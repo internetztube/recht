@@ -362,10 +362,11 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 - 2. Abs. 6 ist auch dann anzuwenden, wenn der Empfänger dem Zustelldienst eine Abgabestelle bekanntgegeben hat.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40096052","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40096054","since":"2009-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 **Zustellung an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde**
-§ 37. Zustellungen ohne Zustellnachweis können auch an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde erfolgen. Bei der Zustellung an einer elektronischen Zustelladresse gilt das Dokument mit dem Zeitpunkt des Einlangens beim Empfänger als zugestellt. Bestehen Zweifel darüber, ob bzw. wann das Dokument beim Empfänger eingelangt ist, hat die Behörde Tatsache und Zeitpunkt des Einlangens von Amts wegen festzustellen. Bei der Zustellung über das elektronische Kommunikationssystem der Behörde gilt die Zustellung als am dritten Werktag nach dem erstmaligen Bereithalten des Dokuments als bewirkt.
+§ 37. (1) Zustellungen ohne Zustellnachweis können auch an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde erfolgen. Bei der Zustellung an einer elektronischen Zustelladresse gilt das Dokument mit dem Zeitpunkt des Einlangens beim Empfänger als zugestellt. Bestehen Zweifel darüber, ob bzw. wann das Dokument beim Empfänger eingelangt ist, hat die Behörde Tatsache und Zeitpunkt des Einlangens von Amts wegen festzustellen. Bei der Zustellung über das elektronische Kommunikationssystem der Behörde gilt die Zustellung als am dritten Werktag nach dem erstmaligen Bereithalten des Dokuments als bewirkt.
+(2) Bevor eine Zustellung über das elektronische Kommunikationssystem erfolgt, hat die Behörde einen Auftrag gemäß § 34 Abs. 1 zu erteilen. Die Zustellung über das elektronische Kommunikationssystem ist unzulässig, wenn sich ergibt, dass die Voraussetzungen für die Zustellung durch einen Zustelldienst vorliegen.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40096053","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->

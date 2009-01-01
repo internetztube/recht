@@ -888,12 +888,12 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 (3) In eine Verstümmelung oder sonstige Verletzung der Genitalien, die geeignet ist, eine nachhaltige Beeinträchtigung des sexuellen Empfindens herbeizuführen, kann nicht eingewilligt werden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40093645","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 91","id":"NOR40093649","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
 
 Raufhandel
 § 91. (1) Wer an einer Schlägerei tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn die Schlägerei eine schwere Körperverletzung (§ 84 Abs. 1) eines anderen verursacht, wenn sie aber den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
 (2) Wer an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn der Angriff eine Körperverletzung eines anderen verursacht, wenn er aber eine schwere Körperverletzung eines anderen verursacht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen, wenn er den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
-(2a) Wer an einer Schlägerei oder einem Angriff mehrerer in einem Sicherheitsbereich bei einer Sportgroßveranstaltung (§ 36b SPG) tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2a) (Anm.: Tritt mit 31.12.2008 außer Kraft.)
 (3) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
 
 ## § 92
