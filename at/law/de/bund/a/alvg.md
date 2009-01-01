@@ -48,26 +48,27 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 § 2. Für die Versicherung der in Heimarbeit beschäftigten Personen gilt § 1 Abs. 1 nur insoweit, als nicht durch Verordnung abweichende, die Eigenart dieser Beschäftigungsverhältnisse berücksichtigende Bestimmungen getroffen werden. Diese können sich auf die Meldungen, den Beginn und das Ende der Versicherungspflicht, die Berechnung, Einhebung und Einzahlung der Versicherungsbeiträge sowie auf die Voraussetzungen des Anspruches auf die Versicherungsleistungen beziehen. (BGBl. Nr. 17/1962, Art. I Z. 7; BGBl. Nr. 289/1976, Art. I Z. 2)
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40059650","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40095428","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-§ 3. (1) Personen, die in einer Grenzzone Österreichs ihren ständigen Wohnsitz oder gewöhnlichen Aufenthalt haben und zur Ausübung einer Beschäftigung als Dienstnehmer im Gebiet eines Nachbarstaates mindestens einmal wöchentlich die Grenze hin und zurück überschreiten (Grenzgänger), können durch Verordnung des Bundesministers für soziale Verwaltung in die Arbeitslosenversicherung einbezogen werden, wenn die von ihnen ausgeübte Beschäftigung ihrer Art nach im Inland arbeitslosenversicherungspflichtig wäre und die Einbeziehung in die Arbeitslosenversicherung im Interesse des sozialpolitischen Schutzes der Dienstnehmer geboten erscheint.
-(2) Für die Arbeitslosenversicherung der Grenzgänger gilt dieses Bundesgesetz nach Maßgabe der folgenden Bestimmungen:
-- a) Bei Ermittlung der Anwartschaftszeit sind auch Dienstverhältnisse im Nachbarstaat, soweit sie dem Abs. 1 entsprechen, zu berücksichtigen.
-- b) Die Arbeitslosenversicherungspflicht beginnt jeweils mit der Aufnahme einer Beschäftigung gemäß Abs. 1, soweit jedoch eine solche Beschäftigung vor Inkrafttreten der Verordnung, mit der die Grenzgänger in die Arbeitslosenversicherungspflicht einbezogen worden sind, aufgenommen wurde, mit dem Tage des Inkrafttretens dieser Verordnung. Die Arbeitslosenversicherungspflicht endet mit dem Ende des Beschäftigungsverhältnisses. Den Beitrag zur Arbeitslosenversicherung haben die Versicherten selbst zu tragen.
-- c) Die in die Arbeitslosenversicherung einbezogenen Grenzgänger haben den Antritt und die Beendigung einer Beschäftigung gemäß Abs. 1 dem nach ihrem Wohnort oder dem Ort ihres gewöhnlichen Aufenthaltes örtlich zuständigen Träger der gesetzlichen Krankenversicherung zu melden, die zur Durchführung der Arbeitslosenversicherung erforderlichen Unterlagen beizubringen und den Arbeitslosenversicherungsbeitrag an den Träger der gesetzlichen Krankenversicherung zu entrichten.
-- d) Sind für Grenzgänger die Meldung zur gesetzlichen Krankenversicherung und die Einhebung des Beitrages zu dieser anders geregelt als für im Inland beschäftigte Dienstnehmer, so kann durch Verordnung angeordnet werden, daß diese Regelung auch für die Durchführung der Arbeitslosenversicherung gilt.
-(3) Der Bundesminister für Arbeit und Soziales kann durch Verordnung Personengruppen von österreichischen Staatsbürgern, die im Interesse Österreichs Hilfe im Ausland leisten, zur freiwilligen Selbstversicherung in der Arbeitslosenversicherung zulassen. Die Selbstversicherung beginnt mit Antragstellung, frühestens ab Beginn der Tätigkeit, und endet mit Ende der Tätigkeit. Für die freiwillige Selbstversicherung in der Arbeitslosenversicherung ist die für das Land Wien bestehende Gebietskrankenkasse örtlich zuständig. Hinsichtlich des Arbeitslosenversicherungsbeitrages gelten die §§ 2 bis 4 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994. Liegt kein Entgelt im Sinne des § 49 des Allgemeinen Sozialversicherungsgesetzes vor, so ist als täglicher Arbeitsverdienst der dreifache Betrag des im § 44 Abs. 6 lit. c des Allgemeinen Sozialversicherungsgesetzes angeführten Betrages als Berechnungs- und Beitragsgrundlage (§ 21 und § 2 Abs. 1 und 2 AMPFG) anzunehmen.
+**Arbeitslosenversicherung selbständig Erwerbstätiger**
+§ 3. (1) Erwerbstätige Personen, die auf Grund einer Erwerbstätigkeit der Pflichtversicherung in der Pensionsversicherung nach dem GSVG unterliegen oder gemäß § 5 GSVG von dieser Pflichtversicherung ausgenommen sind, können nach Maßgabe der folgenden Bestimmungen in die Arbeitslosenversicherung einbezogen werden, wenn diese nicht auf Grund ihres Lebensalters gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommen sind.
+(2) Personen, die die Voraussetzungen des Abs. 1 erfüllen, werden in die Arbeitslosenversicherung einbezogen, wenn sie fristgerecht ihren Eintritt in die Arbeitslosenversicherung erklären. Diese Personen sind von der Sozialversicherunganstalt der gewerblichen Wirtschaft unmittelbar nach Einlangen der Meldung oder sonstigen Kenntnisnahme der Pflichtversicherung in der Pensionsversicherung oder Ausnahme von der Pflichtversicherung gemäß § 5 GSVG schriftlich auf die maßgeblichen Umstände der Einbeziehung in die Arbeitslosenversicherung, insbesondere die Frist für den zulässigen Eintritt in die Arbeitslosenversicherung, die Bindungsdauer der Entscheidung für oder gegen die Einbeziehung und die Wahlmöglichkeit der Beitragsgrundlage hinzuweisen.
+(3) Die Frist für den Eintritt in die Arbeitslosenversicherung gemäß Abs. 2 beträgt sechs Monate ab der Verständigung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft. Der Eintritt ist schriftlich mitzuteilen. Wird der Eintritt in die Arbeitslosenversicherung binnen drei Monaten ab der Verständigung mitgeteilt, so erfolgt die Einbeziehung in die Arbeitslosenversicherung ab dem Beginn der die Pflichtversicherung in der Pensionsversicherung oder deren Ausnahme von der Pflichtversicherung gemäß § 5 GSVG begründenden Erwerbstätigkeit, frühestens ab 1. Jänner 2009, in den übrigen Fällen ab dem Beginn des auf das Einlangen der Mitteilung folgenden Kalendermonats. Werden Erwerbstätige rückwirkend in die Pflichtversicherung in der Pensionsversicherung einbezogen, so erfolgt die Einbeziehung in die Arbeitslosenversicherung nur, wenn auch eine laufende Pflichtversicherung besteht, und frühestens ab dem Beginn des auf die Feststellung der Pflichtversicherung in der Pensionsversicherung folgenden Kalendermonats.
+(4) Personen, die den Eintritt in die Arbeitslosenversicherung erklären, haben eine der gemäß § 2 AMPFG zur Auswahl stehenden Beitragsgrundlagen auszuwählen. Die gewählte Beitragsgrundlage gilt ab dem Beginn der Einbeziehung in die Arbeitslosenversicherung. Die Einbeziehung in die Arbeitslosenversicherung und die gewählte Beitragsgrundlage gelten, soweit kein zulässiger Austritt erfolgt, für alle (künftigen) Zeiträume, in denen die Voraussetzungen des Abs. 1 vorliegen.
+(5) Personen, deren nicht genützte Eintrittsmöglichkeit in die Arbeitslosenversicherung oder deren Austritt aus der Arbeitslosenversicherung acht Jahre oder ein Vielfaches von acht Jahren zurück liegt, können (neuerlich) in die Arbeitslosenversicherung einbezogen werden. Der Antrag ist bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft jeweils binnen sechs Monaten nach Ende des (letzten) achtjährigen Bindungszeitraums einzubringen. Die Frist von sechs Monaten erstreckt sich um Zeiträume, in denen die Voraussetzungen des Abs. 1 nicht vorliegen. Die (neuerliche) Einbeziehung in die Arbeitslosenversicherung erfolgt ab dem Vorliegen der Voraussetzungen, frühestens mit Beginn des folgenden Kalendermonats.
+(6) Personen, deren (zuletzt erfolgte) Einbeziehung in die Arbeitslosenversicherung gemäß Abs. 1 oder Abs. 5 acht Jahre oder ein Vielfaches von acht Jahren zurück liegt, können aus der Arbeitslosenversicherung austreten. Der Austritt ist der Sozialversicherungsanstalt der gewerblichen Wirtschaft jeweils binnen sechs Monaten nach Ende des (letzten) achtjährigen Bindungszeitraums mitzuteilen. Die Frist von sechs Monaten erstreckt sich um Zeiträume, in denen die Voraussetzungen des Abs. 1 nicht vorliegen. Die Arbeitslosenversicherung endet mit dem Ende des auf die Mitteilung des Austritts folgenden Kalendermonats.
+(7) Für die Durchführung der Arbeitslosenversicherung im Sinne der Abs. 1 bis 6 ist, soweit diese für Pflichtversicherte in der Arbeitslosenversicherung den Krankenversicherungsträgern obliegt (wie insbesondere die Feststellung der Versicherung, die Beitragseinhebung und Beitragsabfuhr) die Sozialversicherungsanstalt der gewerblichen Wirtschaft zuständig. Soweit dieses Bundesgesetz oder das AMPFG keine abweichenden Regelungen enthalten, gelten die vom jeweiligen Sozialversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
+(8) Personen, die gemäß dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in andere Staaten entsandt werden, sind zur Arbeitslosenversicherung zugelassen. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung weitere Personengruppen, die im Interesse Österreichs Hilfe im Ausland leisten, zur Arbeitslosenversicherung zulassen. Die Arbeitslosenversicherung dieser Personen beginnt mit Antragstellung, frühestens ab Beginn der Tätigkeit, und endet mit Ende der Tätigkeit. Für die Durchführung der Arbeitslosenversicherung dieser Personen ist die Wiener Gebietskrankenkasse zuständig.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12098166","since":"1977-12-22"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40095429","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-§ 4. (1) Dienstgeber und selbständige Pecher sind verpflichtet, dem Träger der Krankenversicherung alle für die Durchführung der Arbeitslosenversicherung maßgebenden Daten mitzuteilen.
-(2) Der Versicherte hat die gemäß Abs. 1 vorgeschriebenen Meldungen selbst zu erstatten,
-- a) wenn der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind,
-- b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat oder
-- c) wenn er nach den Vorschriften des Allgemeinen Sozialversicherungsgesetzes selbstversichert ist.
-(3) Die An- und Abmeldungen arbeitslosenversicherungspflichtiger Personen zur gesetzlichen Krankenversicherung sowie die An- und Abmeldungen zur Selbstversicherung in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz (§ 19a ASVG) gelten auch als Meldungen zur Arbeitslosenversicherung.
-(BGBl. Nr. 17/1962, Art. I Z. 8)
+**Meldungen zur Arbeitslosenversicherung**
+§ 4. (1) Dienstgeber und selbständige Pecher sowie gemäß § 3 in die Arbeitslosenversicherung einbezogene Personen sind verpflichtet, dem zuständigen Sozialversicherungsträger alle für die Durchführung der Arbeitslosenversicherung maßgebenden Daten mitzuteilen.
+(2) Die arbeitslosenversicherungspflichtig beschäftigte Person hat die gemäß Abs. 1 vorgeschriebenen Meldungen zu erstatten, wenn
+- 1. der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind oder
+- 2. der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat und für diesen keine Meldepflicht besteht.
+(3) Die An- und Abmeldungen arbeitslosenversicherungspflichtiger Personen zur gesetzlichen Krankenversicherung gelten auch als Meldungen zur Arbeitslosenversicherung.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR12098167","since":"1977-12-22"} -->
@@ -165,12 +166,13 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (3) Der Verlust des Anspruches gemäß Abs. 1 ist in berücksichtigungswürdigen Fällen wie zB bei Aufnahme einer anderen Beschäftigung nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40053731","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40095433","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-§ 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB bei freiwilliger Beendigung eines Dienstverhältnisses aus gesundheitlichen Gründen oder wegen Aufnahme einer anderen Beschäftigung, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
+§ 11. (1) Arbeitslose, deren Dienstverhältnis in Folge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. Dies gilt auch für gemäß § 3 versicherte Personen, deren Erwerbstätigkeit in Folge eigenen Verschuldens oder freiwillig beendet worden ist.
+(2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40099678","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40099679","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -204,7 +206,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40095436","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40099680","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Anwartschaft
 § 14. (1) Bei der erstmaligen Inanspruchnahme von Arbeitslosengeld ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft auf Arbeitslosengeld auch dann erfüllt, wenn der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war.
@@ -222,7 +224,7 @@ Anwartschaft
 (7) Wird nach einem Bezug von Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40095644","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40095645","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -314,7 +316,7 @@ Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehm
 (10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40013498","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40099682","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
@@ -335,10 +337,10 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 104/2007)
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40069446","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40095442","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
 § 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Durch Teilung des Entgelts der maßgeblichen Jahresbeitragsgrundlagen durch zwölf ergibt sich das monatliche Bruttoeinkommen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, die einen Zeitraum enthalten, in dem Karenz(urlaubs)geld oder Kinderbetreuungsgeld oder ein Kombilohn (§ 34a AMSG) bezogen wurde oder die Normalarbeitszeit zum Zwecke der Sterbebegleitung eines nahen Verwandten oder der Begleitung eines schwerst erkrankten Kindes gemäß § 14a oder § 14b AVRAG oder einer gleichartigen Regelung herabgesetzt wurde, bleiben außer Betracht, wenn diese niedriger als die sonst heranzuziehenden Jahresbeitragsgrundlagen sind. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung älter als vier Jahre, so sind diese mit den Aufwertungsfaktoren gemäß § 108 Abs. 4 ASVG der betreffenden Jahre aufzuwerten.
-Jahresbeitragsgrundlagen, die Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit enthalten, gelten als Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt.
+Jahresbeitragsgrundlagen, die Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit enthalten, gelten als Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt. Für Personen, die gemäß § 3 versichert waren, sind die entsprechenden Jahresbeitragsgrundlagen in der Arbeitslosenversicherung heranzuziehen. Bei Zusammentreffen von Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt mit Jahresbeitragsgrundlagen auf Grund der Versicherung gemäß § 3 sind die Gesamtbeitragsgrundlagen heranzuziehen.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung des Grundbetrages des Arbeitslosengeldes das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Durch Teilung des Entgelts der letzten sechs Kalendermonate durch sechs ergibt sich das monatliche Bruttoeinkommen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
 (3) Als Grundbetrag des Arbeitslosengeldes gebühren täglich 55 vH des täglichen Nettoeinkommens, kaufmännisch gerundet auf einen Cent. Zur Ermittlung des täglichen Nettoeinkommens ist das nach Abs. 1 oder Abs. 2 ermittelte monatliche Bruttoeinkommen um die zum Zeitpunkt der Geltendmachung für einen alleinstehenden Angestellten maßgeblichen sozialen Abgaben und die maßgebliche Einkommensteuer unter Berücksichtigung der ohne Antrag gebührenden Freibeträge zu vermindern und sodann mit zwölf zu vervielfachen und durch 365 zu teilen. Das monatliche Einkommen ist nur bis zu der drei Jahre vor der Geltendmachung des Arbeitslosengeldes für den Arbeitslosenversicherungsbeitrag maßgeblichen Höchstbeitragsgrundlage (§ 2 Abs. 1 AMPFG) zu berücksichtigen.
 (4) Das tägliche Arbeitslosengeld gebührt einschließlich eines allenfalls erforderlichen Ergänzungsbetrages mindestens in der Höhe eines Dreißigstels des Betrages, der dem Richtsatz gemäß § 293 Abs. 1 lit. a lit. bb ASVG entspricht, soweit dadurch die Obergrenzen gemäß Abs. 5 nicht überschritten werden, kaufmännisch gerundet auf einen Cent.
@@ -484,7 +486,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40100362","since":"2008-06-27","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40100363","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Kranken- und Pensionsversicherung für Arbeitslose
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
@@ -501,7 +503,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 (6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH, im Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR40053742","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 33","id":"NOR40099685","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Abschnitt 3**
 **Notstandshilfe**
@@ -583,7 +585,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (6) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 36a Abs. 5 und § 36b Abs. 2 vorlegt bzw. keine Erklärung nach § 36a Abs. 6 und § 36b Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Familienzuschlag und auf Notstandshilfe gegeben.
 
 ## Art. 2 § 37
-<!-- {"label":"Art. 2 § 37","id":"NOR12114851","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 37","id":"NOR40099687","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 Fortbezug der Notstandshilfe
 § 37. Wenn der Arbeitslose den Bezug der Notstandshilfe unterbricht, kann ihm innerhalb von drei Jahren, gerechnet vom Tag des letzten Bezuges der Notstandshilfe, der Fortbezug der Notstandshilfe gewährt werden, sofern er die sonstigen Bedingungen für die Gewährung der Notstandshilfe erfüllt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
@@ -648,7 +650,7 @@ Fortbezug der Notstandshilfe
 Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40100364","since":"2008-06-27","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40100365","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,45 vH der bezogenen Leistung abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
