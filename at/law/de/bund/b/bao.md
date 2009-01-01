@@ -1006,9 +1006,9 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 31 Abs. 4 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40078619","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 134","id":"NOR40104658","since":"2009-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-§134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Umsatzsteuer sowie für die einheitliche und gesonderte Feststellung von Einkünften sind bis zum Ende des Monates April jeden Folgejahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Diese Fristen können vom Bundesminister für Finanzen allgemein erstreckt werden.
+§ 134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Umsatzsteuer sowie für die Feststellung der Einkünfte (§ 188) sind bis zum Ende des Monates April jeden Folgejahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Diese Fristen können vom Bundesminister für Finanzen allgemein erstreckt werden.
 (2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
 
 ## § 135
