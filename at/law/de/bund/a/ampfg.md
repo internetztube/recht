@@ -45,18 +45,18 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40104474","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Arbeitslosenversicherungsbeitrag
-§ 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Versicherungspflicht nach den Bestimmungen der §§ 1 bis 3 des Arbeitslosenversicherungsgesetzes 1977 unterliegen, und deren Dienstgebern eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der nach dem Allgemeinen Sozialversicherungsgesetz geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 des ASVG in der Pensionsversicherung festgelegten Höchstbeitragsgrundlage.
+**Arbeitslosenversicherungsbeitrag**
+§ 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
 (2) Von Sonderzahlungen (§ 49 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) sind Sonderbeiträge im Ausmaß von 6 vH der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zu dem in § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes angeführten Betrag der Höchstbeitragsgrundlage in der Pensionsversicherung zu berücksichtigen.
 (3) Der Arbeitslosenversicherungsbeitrag (Sonderbeitrag) ist vom Versicherten und vom Dienstgeber, soweit in den Abs. 4 bis 6 nichts anderes bestimmt ist, zu gleichen Teilen zu tragen. § 53 Abs. 1 ASVG bleibt hiedurch unberührt; § 53 Abs. 4 ASVG gilt sinngemäß.
 (4) Für Versicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch den auf den Versicherten entfallenden Beitragsteil zu tragen.
-(5) Der Arbeitslosenversicherungsbeitrag ist vom selbständigen Pecher zur Gänze zu tragen; davon ist ihm die Hälfte von den Besitzern der Wälder zu erstatten, in denen die Harzprodukte gewonnen werden.
+(5) Der Arbeitslosenversicherungsbeitrag ist vom selbständig Erwerbstätigen und von sonstigen gemäß § 3 AlVG Versicherten zur Gänze zu tragen. Dem selbständigen Pecher ist die Hälfte des Beitrages von den Besitzern der Wälder zu erstatten, in denen die Harzprodukte gewonnen werden.
 (6) Der Versicherte hat den Arbeitslosenversicherungsbeitrag (Sonderbeitrag) zur Gänze zu entrichten,
 - a) wenn der Beitrag vom Dienstgeber, der die Vorrechte der Exterritorialität genießt, oder dem im Zusammenhang mit einem zwischen staatlichen Vertrag oder der Mitgliedschaft Österreichs bei internationalen Organisationen besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet wird,
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
 (7) Für Lehrlinge, die in einer Ausbildungseinrichtung gemäß § 8b Abs. 14, § 30 oder § 30b BAG oder § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 198/1990, ausgebildet werden, ist der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
-(8) Für Personen, die das 57. Lebensjahr vollendet haben oder das 56. Lebensjahr vor dem 1. Juli 2008 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
+(8) Für Personen, die der Pflichtversicherung unterliegen und das 57. Lebensjahr vollendet haben oder das 56. Lebensjahr vor dem 1. Juli 2008 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40099661","since":"2008-07-01","amended_by":"BGBl. I Nr. 84/2008"} -->
@@ -139,11 +139,9 @@ Arbeitslosenversicherungsbeitrag
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40104475","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Sonstige Beiträge und Überweisungen
+**Sonstige Beiträge und Überweisungen**
 § 6. (1) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
-(2) Das Arbeitsmarktservice ist berechtigt, im Jahr 2005 bis zu 6 800 000 Euro und im Jahr 2006 bis zu 20 100 000 Euro aus den für Zwecke der unternehmensbezogenen Arbeitsmarktförderung nicht verwendeten Mitteln für Leistungen gemäß § 1 Abs. 2 Z 2 zu verwenden.
-(3) Das Arbeitsmarktservice hat ab dem Jahr 2009 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 Euro nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
-(4) Der Bundesminister für Wirtschaft und Arbeit ist berechtigt, dem Arbeitsmarktservice in den Jahren 2006 und 2007 für Zwecke des Kombilohnes (§ 34a AMSG) und für Maßnahmen nach dem BeFG bis zu 285 Mio. Euro zur Verfügung zu stellen.
+(2) Das Arbeitsmarktservice hat ab dem Jahr 2009 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 Euro nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
