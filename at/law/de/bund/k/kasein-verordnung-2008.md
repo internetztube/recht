@@ -50,14 +50,14 @@ language_status: "official"
 (3) Der Beihilfeempfänger ist verpflichtet, soweit ihm eine Umsatzsteuer-Identifikationsnummer (UID-Nummer) erteilt wurde, der AMA das Finanzamt, bei dem er zur Umsatzsteuer erfasst ist, die diesbezügliche Steuernummer sowie die UID-Nummer bekanntzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40101460","since":"2008-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40101468","since":"2009-01-01"} -->
 
-3. Abschnitt
-Verwendung von Kasein und Kaseinat
-Genehmigung
+**3. Abschnitt**
+**Verwendung von Kasein und Kaseinat**
+**Genehmigung**
 § 5. Der Antrag auf Erteilung der gemäß den in § 1 genannten Rechtsakten erforderlichen Genehmigung für eine Verwendung von Kasein und Kaseinat
 - 1. bei der Herstellung von Schmelzkäse im Sinne des Codes 0406 30 der Kombinierten Nomenklatur (KN), von Schmelzkäse gerieben des KN-Codes ex 0406 20 oder Schmelzkäse in Pulverform des KN-Codes ex 0406 20 (im Folgenden Schmelzkäse genannt)
-- 2. (Anm.: Tritt mit 1.1.2009 in Kraft)
+- 2. bei der Beimischung zu Erzeugnissen des KN-Codes 0406, soweit diese nicht in Z 1 genannt werden,
 ist bei der AMA zu stellen.
 
 ## § 6
