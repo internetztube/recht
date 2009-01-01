@@ -78,14 +78,14 @@ Der Gemeindearzt antwortet unter Leistung eines Handschlages:
 (2) Ein Gelöbnis unter Bedingungen oder mit Zusätzen gilt als verweigert; die Beifügung einer religiösen Eidesformel ist zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12001629","since":"1972-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40009711","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **2. Abschnitt**
 **Gemeindeverbände (Sanitätskreise)**
 **§ 7**
 **Bildung, Änderung und Auflösung**
 (1) Die Landesregierung kann zur gemeinsamen Anstellung von Ärzten (Kreisärzten) und zur Besorgung der sich aus diesem Gesetz ergebenden, die Kreisärzte betreffenden dienstrechtlichen Maßnahmen durch Verordnung aus Gemeinden desselben politischen Bezirkes Gemeindeverbände bilden. Hiebei ist unter Berücksichtigung der Bevölkerungszahl und Flächenausdehnung der Gemeinden sowie der berechtigten wirtschaftlichen Interessen der Kreisärzte auf die Erzielung einer weitgehenden Minderung der den Gemeinden erwachsenden Belastungen Bedacht zu nehmen.
-(2) In den Verordnungen ist, unter Bedachtnahme auf die Einwohnerzahl und die Verkehrslage der beteiligten Gemeinden, zu bestimmen, in welchen Gemeinden die Gemeindeverbände ihren Sitz haben. In der Verordnung sind auch die Berufssitze der Kreisärzte zu bestimmen.
+(2) In den Verordnungen ist, unter Bedachtnahme auf die kundgemachte Volkszahl nach der letzten Volkszählung und die Verkehrslage der beteiligten Gemeinden, zu bestimmen, in welchen Gemeinden die Gemeindeverbände ihren Sitz haben. In der Verordnung sind auch die Berufssitze der Kreisärzte zu bestimmen.
 (3) Die Gemeindeverbände sind aufzulösen oder zu ändern, wenn sie den Bedingungen ihres Bestandes (Abs. 1) nicht mehr entsprechen.
 (4) Vor Bildung, Änderung oder Auflösung von Gemeindeverbänden sind die Gemeinderäte der zu einem Gemeindeverband zusammenzuschließenden bzw. zusammengeschlossenen Gemeinden und, wenn hiebei eine Gemeinde einem Sanitätskreis angehört, die Gemeinderäte sämtlicher diesem Sanitätskreis angehörigen Gemeinden sowie die Ärztekammer für Burgenland zu hören.
 
@@ -99,12 +99,12 @@ Der Gemeindearzt antwortet unter Leistung eines Handschlages:
 (3) Auf die Sitzungen und Beschlüsse des Sanitätsausschusses sind die Bestimmungen der §§ 36 bis 43 und 45 Abs. 1 bis 6 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Sanitätsausschuß und an die Stelle des Bürgermeisters der Obmann des Sanitätsausschusses.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12001630","since":"1972-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40009712","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 9**
 **Mitglieder des Sanitätsausschusses**
 (1) Die Mitglieder des Sanitätsausschusses werden von den verbandsangehörigen Gemeinden entsendet. Der Gemeinderat jeder verbandsangehörigen Gemeinde hat binnen sechs Wochen nach seiner konstituierenden Sitzung aus seiner Mitte nach den Grundsätzen der Verhältniswahl die in Abs. 2 festgesetzte Anzahl von Mitgliedern des Sanitätsausschusses und deren Ersatzmänner zu wählen.
-(2) Die Zahl der von einem Gemeinderat zu wählenden Mitglieder des Sanitätsausschusses richtet sich nach der anläßlich der letzten Volkszählung ermittelten Einwohnerzahl der Gemeinde und hat für Gemeinden
+(2) Die Zahl der von einem Gemeinderat zu wählenden Mitglieder des Sanitätsausschusses richtet sich nach der anläßlich der letzten Volkszählung ermittelten Volkszahl der Gemeinde und hat für Gemeinden
 mit höchstens 1000 Einwohnern 2
 mit 1001 bis 1500 Einwohnern 3
 mit 1501 bis 2000 Einwohnern 4
@@ -398,23 +398,23 @@ der Beschuldigte seinen Berufssitz hat,
 Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die Disziplinarkommission und die Disziplinaroberkommission je einen Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG12006102","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 37","id":"LBG40009713","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **6. Abschnitt**
 **Kostentragung**
 **§ 37**
 **Aufwandersatz des Landes**
-(1) Das Land hat den Gemeinden den Aufwand zu ersetzen, der durch die Anwendung der §§ 22, 25, 26, 27 und 30 auf die Gemeinde- bzw. Kreisärzte erwächst. Die Gemeinden und Sanitätskreise haben dem Land einen Beitrag zu leisten; dieser ist mit dem Betrage zu bemessen, der sich durch die Aufteilung der Hälfte des gesamten Pensionsaufwandes auf die einzelnen Gemeinden und Sanitätskreise nach Maßgabe ihrer Einwohnerzahl ergibt. Für die Berechnung der Einwohnerzahl ist das Ergebnis der letzten Volkszählung maßgebend.
+(1) Das Land hat den Gemeinden den Aufwand zu ersetzen, der durch die Anwendung der §§ 22, 25, 26, 27 und 30 auf die Gemeinde- bzw. Kreisärzte erwächst. Die Gemeinden und Sanitätskreise haben dem Land einen Beitrag zu leisten; dieser ist mit dem Betrag zu bemessen, der sich durch die Aufteilung der Hälfte des gesamten Pensionsaufwands auf die einzelnen Gemeinden und Sanitätskreise nach Maßgabe ihrer Volkszahl ergibt. Diese Volkszahl (Wohnbevölkerung) bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der auf das Feststehen der endgültigen Volkszahl zum Stichtag 31. Oktober 2008 folgenden Jahresabrechnung zu erfolgen.
 (2) Der Pensionsaufwand gemäß Abs. 1 vermindert sich um die im § 29 Abs. 2 angeführten Einnahmen und erhöht sich um die im § 29 Abs. 3 angeführten Ausgaben des Landes.
 (3) Das Amt der Landesregierung hat die Beiträge zum Pensionsaufwand (Abs. 1) den Gemeinden und Sanitätskreisen halbjährlich im nachhinein vorzuschreiben. Nach Ablauf eines Monates nach erfolgter Vorschreibung nicht entrichtete Beiträge (Rückstände) können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG12006106","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 38","id":"LBG40009714","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 38**
 **Aufbringung der Mittel durch die Gemeinden (die Sanitätskreise)**
 (1) Neben dem nach Maßgabe des § 37 Abs. 1 zu ersetzenden Aufwand haben die Gemeinden (Sanitätskreise) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
-(2) Vom Gesamtaufwand der Sanitätskreise (einschließlich des Beitrages zum Pensionsaufwand), der sich um die in den §§ 28 und 46 angeführten Einnahmen vermindert, haben die Hälfte vorweg die Gemeinden zu tragen, in welchen sich die Berufssitze der Kreisärzte befinden. Die andere Hälfte tragen alle Gemeinden der Sanitätskreise nach Maßgabe ihrer Einwohnerzahl. Der Aufwand für Kreisärzte, deren Berufssitz außerhalb des Sanitätskreises liegt, ist ausschließlich nach Maßgabe der Einwohnerzahl auf die Gemeinden aufzuteilen. Für die Berechnung der Einwohnerzahl ist das Ergebnis der letzten Volkszählung maßgebend.
+(2) Vom Gesamtaufwand der Sanitätskreise (einschließlich des Beitrages zum Pensionsaufwand), der sich um die in den §§ 28 und 46 angeführten Einnahmen vermindert, haben die Hälfte vorweg die Gemeinden zu tragen, in welchen sich die Berufssitze der Kreisärzte befinden. Die andere Hälfte tragen alle Gemeinden der Sanitätskreise nach Maßgabe ihrer Volkszahl. Der Aufwand für Kreisärzte, deren Berufssitz außerhalb des Sanitätskreises liegt, ist ausschließlich nach Maßgabe der Volkszahl auf die Gemeinden aufzuteilen. Für die Berechnung der Einwohnerzahl ist das Ergebnis der letzten Volkszählung maßgebend. Für die Berechnung der Volkszahl und den Ausgleich der Jahresabrechnungen gilt § 37 Abs. 1.
 (3) Die Obmänner der Sanitätsausschüsse haben den nach Maßgabe des § 37 Abs. 1 von den Sanitätskreisen zu tragenden Aufwand den verbandsangehörigen Gemeinden unmittelbar nach erfolgter Vorschreibung durch das Amt der Landesregierung zur Zahlung innerhalb von zwei Wochen vorzuschreiben. Der übrige zur Erfüllung der Aufgaben der Sanitätskreise voraussichtlich erforderliche Aufwand ist den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 39
