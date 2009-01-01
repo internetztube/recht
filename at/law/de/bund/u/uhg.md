@@ -13,10 +13,10 @@ language_status: "official"
 # Urkundenhinterlegungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12029946","since":"1974-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40099989","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-I. ABSCHNITT
-Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke
+**I. ABSCHNITT**
+**Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke**
 § 1. (1) In die Sammlung der bei Gericht hinterlegten und eingereihten Liegenschafts- und Bauwerksurkunden werden aufgenommen
 - 1. durch Hinterlegung
   - a) die in den §§ 434 bis 437, 451 und 481 ABGB bezeichneten Urkunden;
@@ -31,7 +31,7 @@ Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke
   - d) Beschlüsse, mit denen ein Antrag auf Hinterlegung oder Einreihung abgewiesen wird;
   - e) Rekurse gegen Beschlüsse, mit denen die Hinterlegung oder die Einreihung bewilligt oder abgewiesen worden ist, und Beschlüsse, mit denen über solche Rekurse entschieden wird;
   - f) Urkunden über sonstige Umstände, sofern diese im Fall der Verbücherung Gegenstand einer Anmerkung, Ersichtlichmachung oder Löschung sein könnten.
-(2) Soweit die Wirkungen der Urkundenhinterlegung nicht bereits in anderen Vorschriften geregelt sind, entstehen die durch den Abs. 1 Z. 1 betroffenen Rechte und Lasten bzw. deren dingliche Wirkung erst mit der Urkundenhinterlegung. Der § 29 GBG 1955 ist sinngemäß anzuwenden.
+(2) Soweit die Wirkungen der Urkundenhinterlegung nicht bereits in anderen Vorschriften geregelt sind, entstehen die durch den Abs. 1 Z 1 betroffenen Rechte und Lasten bzw. deren dingliche Wirkung erst mit der Urkundenhinterlegung. § 29 GBG und § 10 Abs. 2 GUG sind sinngemäß anzuwenden.
 (3) Die folgenden Bestimmungen über die Hinterlegung gelten für die Einreihung, soweit diese nicht gesondert genannt wird, sinngemäß.
 
 ## § 2
@@ -91,16 +91,12 @@ Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke
 (3) Die in einer Urkunde enthaltene Bewilligung zur Einverleibung ersetzt die Erklärung der Einwilligung zur Hinterlegung der Urkunde, jedoch ist ein Antrag auf Einverleibung nicht als Antrag auf Hinterlegung anzusehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12029955","since":"1974-06-01"} -->
+<!-- {"label":"§ 10","id":"NOR40100028","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 § 10. (1) Über den Hinterlegungsantrag ist ohne Vernehmung der Parteien zu entscheiden. Wenn kein Bedenken besteht, ist im Beschluß auszusprechen, daß die gerichtliche Hinterlegung der Urkunde bewilligt wird. In dem Beschluß sind die Urkunde durch Angabe des Tages ihrer Ausstellung und die Liegenschaft oder das Bauwerk durch Anführung der Katastralgemeinde und der Grundstücksnummer sowie eines kennzeichnenden Wortes zu bezeichnen. Liegt Gleichzeitigkeit vor (§ 5 zweiter Satz), so ist in dem Beschluß auch darauf hinzuweisen.
+(1a) In dem bewilligenden Beschluss ist die Ersichtlichmachung der Urkundenhinterlegung für ein Bauwerk im Gutsbestandsblatt des Grundbuchs für das betroffene Grundstück anzuordnen, sofern noch keine Urkundenhinterlegung für dieses Grundstück ersichtlich gemacht ist. Von der Anordnung der Ersichtlichmachung der Urkundenhinterlegung sind auch die Buchberechtigten zu verständigen. Die Ersichtlichmachung der Urkundenhinterlegung ist zu löschen, wenn eine Urkunde eingereiht wird, die das Nichtbestehen der Bauwerke, für die Urkunden hinterlegt wurden, auf dem betroffenen Grundstück feststellt.
 (2) Die §§ 93, 95 bis 98, 102 Abs. 1 sowie die §§ 103 und 104 GBG 1955 sind sinngemäß anzuwenden.
 (3) Die Entscheidung über den Hinterlegungsantrag ist in die Kartei nach § 6 Abs. 2 einzutragen.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12029956","since":"1974-06-01"} -->
-
-§ 11. Die vollzogene Hinterlegung ist auf der Urschrift der Urkunde ersichtlich zu machen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12029957","since":"1974-06-01"} -->
@@ -139,17 +135,18 @@ Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke
 
 § 18. Jedermann kann das Tagebuch, die Karteien und die Sammlung der bei Gericht hinterlegten und eingereihten Urkunden einsehen und abschreiben. Die Vorschriften über die Einsicht in das Grundbuch, die Grundbuchsabschriften und die Grundbuchsauszüge gelten sinngemäß.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12029964","since":"1974-06-01"} -->
-
-§ 19. (1) Wird die Hinterlegung einer Urkunde über ein Bauwerk im Sinn des § 435 ABGB mit Zustimmung des Eigentümers der Liegenschaft, auf der das Bauwerk als befindlich behauptet wird, beantragt und festgestellt, daß das Bauwerk im Grundbuch nicht ersichtlich gemacht ist (§ 7 Abs. 1 Z. 2), so ist von Amts wegen im Gutsbestandsblatt ersichtlich zu machen, daß ein Bauwerk im Sinn des § 435 ABGB besteht.
-(2) Von diesem Beschluß ist jeder Buchberechtigte zu verständigen. Ein Buchberechtigter kann gegen die Ersichtlichmachung des Bauwerks binnen 30 Tagen vom Tag der Zustellung des bewilligenden Beschlusses an Einspruch erheben, wenn ein Bauwerk überhaupt nicht oder nicht im behaupteten Umfang besteht. Über den Einspruch hat das Gericht von Amts wegen nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen zu pflegen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist mit Beschluß zu entscheiden. Wird dem Einspruch stattgegeben, so ist nach Eintritt der Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen wiederherzustellen. Die § 6 Abs. 2 und § 7 des Liegenschaftsteilungsgesetzes sind anzuwenden.
-(3) Wird dem Grundbuchsgericht bekannt, daß das selbständige Eigentum am Bauwerk untergegangen ist, so ist die Ersichtlichmachung des Bauwerks im Grundbuch zu löschen.
-
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12029965","since":"1974-06-01"} -->
 
 § 20. Auf die Unkenntnis von Tatsachen und Rechten, die aus den Karteien sowie aus den dort verzeichneten Urkunden ersichtlich sind, sowie auf die Vollständigkeit und Richtigkeit der Karteien kann sich niemand berufen.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40100029","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+
+**Umstellung auf ADV**
+§ 20a. (1) Der Bundesminister für Justiz kann nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit mit Verordnung die Umstellung der nach § 6 zu führenden Verzeichnisse (Tagebuch und Karteien) auf automationsunterstützte Datenverarbeitung anordnen.
+(2) Abweichend von § 6 Abs. 3 ist die umgestellte Namenskartei für jedes Bundesland zu führen.
+(3) Die Daten der umgestellten Kartei (§ 6 Abs. 2) sind mit den Daten des Grundbuchs zu verknüpfen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12029966","since":"1974-06-01"} -->
