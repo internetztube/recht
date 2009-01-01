@@ -247,59 +247,6 @@ Die Kenntnis der Besonderheiten des Eisenbahnunternehmens ist durch eine entspre
 oder gegebenenfalls
 - 11. Bescheide über vorherige Genehmigungen der Bestellung zum verantwortlichen Betriebsleiter oder dessen Stellvertreter.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40040553","since":"2003-03-15"} -->
-
-**3. Hauptstück**
-**Betriebsbedienstete**
-**Allgemeine Anforderungen an Betriebsbedienstete**
-§ 15. (1) Als Betriebsbediensteter darf nur tätig sein, wer
-- 1. mindestens 18 Jahre alt ist,
-- 2. geistig und körperlich tauglich ist und
-- 3. nicht durch Tatsachen belastet ist, die ihn für die Tätigkeit als unzuverlässig erscheinen lassen.
-(2) Die Tauglichkeit des Betriebsbediensteten ist vor erstmaliger Aufnahme der Tätigkeit unter Berücksichtigung der Art der Verwendung durch einen vom Eisenbahnunternehmen beauftragten Arzt festzustellen.
-(3) Zur Tauglichkeit gehören auch ein ausreichendes Seh- und Hörvermögen. Betriebsbedienstete, die bei ihrer Tätigkeit farbige Signale zu beachten haben, müssen ausreichendes Farbunterscheidungsvermögen besitzen. Insbesondere muss ein Betriebsbediensteter
-- 1. ohne oder mit Sehhilfe (Brillen, Kontaktlinsen) eine Sehschärfe nach Snellen von mindestens 0,5 auf einem Auge und mindestens 0,3 auf dem anderen Auge haben und
-- 2. die Umgangssprache auf einem Ohr mindestens auf fünf Meter und auf dem anderen Ohr mindestens auf drei Meter verstehen.
-Das Seh- und Hörvermögen ist durch praktische Prüfung festzustellen.
-(4) Betriebsbedienstete müssen bis zum vollendeten 50. Lebensjahr alle fünf Jahre, danach alle drei Jahre auf ihre körperliche Tauglichkeit untersucht werden, sofern nicht der vom Eisenbahnunternehmen beauftragte Arzt im Einzelfall eine kürzere Frist festsetzt.
-(5) Bestehen begründete Zweifel am Weiterbestehen der Tauglichkeit, insbesondere nach schwerer Krankheit, darf der Betriebsbedienstete als solcher erst weiterbeschäftigt werden, wenn seine Tauglichkeit durch einen Arzt gemäß Abs. 2 erneut festgestellt worden ist.
-(6) Über Betriebsbedienstete sind Aufzeichnungen zu führen, aus denen insbesondere ihre Art der Verwendung, Tauglichkeit, Ausbildung, Ergebnisse von Prüfungen, Beaufsichtigungen, Unterweisungen und Nachschulungen ersichtlich sein müssen.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40040554","since":"2003-03-15"} -->
-
-**Besondere Anforderungen an Fahrbedienstete**
-§ 16. Fahrbedienstete, die Züge führen, begleiten oder abfertigen, müssen für die Leistung erster Hilfe entsprechend ausgebildet sein.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40040555","since":"2003-03-15"} -->
-
-**Ausbildung und Prüfung der Betriebsbediensteten**
-§ 17. (1) Das Eisenbahnunternehmen hat für Ausbildung und Prüfung der Betriebsbediensteten zu sorgen.
-(2) Betriebsbedienstete sind unter Aufsicht von zuverlässigen und geeigneten Lehrbediensteten für ihre Tätigkeit auszubilden.
-(3) Während der Ausbildung trägt der Lehrbedienstete die Verantwortung für die ordnungsgemäße Bedienung von Betriebsanlagen und Fahrbetriebsmitteln.
-(4) Nach Abschluss der Ausbildung hat der Betriebsleiter oder ein von ihm beauftragter Betriebsbediensteter, der an der Ausbildung nicht beteiligt war, durch eine Prüfung die Eignung des Ausgebildeten für die vorgesehene Tätigkeit festzustellen.
-(5) Nach bestandener Eignungsprüfung ist ein vom Betriebsleiter oder dessen Beauftragten gefertigter Ausweis auszustellen, aus dem hervorgeht, für welche Tätigkeit der Betriebsbedienstete befähigt ist. Dieser Ausweis ist vom Betriebsbediensteten während der Ausübung seines Dienstes mit sich zu führen. Der Ausweis ist einzuziehen, wenn die Voraussetzungen für seine Ausstellung nicht mehr gegeben sind.
-(6) Betriebsbedienstete sind nach Abschluss ihrer Ausbildung in regelmäßigen Abständen nachzuschulen.
-(7) Für die Ausbildung und Prüfung von Triebfahrzeugführern gelten abweichend von den Abs. 1 bis 6 die Bestimmungen der Triebfahrzeugführer-Verordnung, BGBl. II Nr. 64/1999.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40040556","since":"2003-03-15"} -->
-
-**Verhalten während des Dienstes**
-§ 18. (1) Betriebsbedienstete haben bei der Bedienung von Betriebsanlagen und Fahrbetriebsmitteln jene Sorgfalt anzuwenden, die eine sichere und ordnungsgemäße Betriebsführung gewährleistet.
-(2) Betriebsbedienstete haben sich besonnen und rücksichtsvoll zu verhalten.
-(3) Betriebsbediensteten ist es untersagt, während des Dienstes und der Dienstbereitschaft alkoholische Getränke oder andere die dienstliche Tätigkeit beeinträchtigende Mittel zu sich zu nehmen oder den Dienst anzutreten, wenn sie unter der Wirkung solcher Getränke oder Mittel stehen.
-(4) Fahrbediensteten ist es untersagt, während des Fahrbetriebes Empfangs- und Wiedergabegeräte für Ton oder Bild zu anderen als betrieblichen Zwecken zu benützen.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40040557","since":"2003-03-15"} -->
-
-**Verhalten bei Krankheit und Übermüdung**
-§ 19. (1) Betriebsbedienstete, die durch Krankheit oder Übermüdung bei der Dienstausübung beeinträchtigt sind, dürfen vom Eisenbahnunternehmen nicht eingesetzt werden.
-(2) Fahrbedienstete, die Züge führen, begleiten oder abfertigen, oder Betriebsbedienstete, die Fahrgäste bedienen, dürfen für diese Tätigkeit nicht eingesetzt werden, solange sie oder ein Mitglied ihrer häuslichen Gemeinschaft an einer anzeigepflichtigen Krankheit leiden und die Gefahr einer Übertragung der Krankheit im Eisenbahnverkehr besteht.
-
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40040558","since":"2003-03-15"} -->
 
