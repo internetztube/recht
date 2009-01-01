@@ -23,14 +23,14 @@ language_status: "official"
 § 2. Der Rechtsträger einer Einrichtung kommt seiner Verpflichtung zur angemessenen Verpflegung von Zivildienstleistenden gemäß § 28 Abs. 1 ZDG nach, indem er täglich Frühstück, eine warme Hauptmahlzeit und eine weitere Mahlzeit (Naturalverpflegung) zur Verfügung stellt. Auf ärztliche Anordnungen oder religiöse Gebote ist Bedacht zu nehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40075327","since":"2006-02-03"} -->
+<!-- {"label":"§ 3","id":"NOR40104220","since":"2009-01-01","amended_by":"BGBl. II Nr. 37/2009"} -->
 
-§ 3. Nimmt der Zivildienstleistende an einer ihm angebotenen Naturalverpflegung mit Zustimmung des Vorgesetzten (§ 38 Abs. 5 ZDG) nicht teil, so gebührt ihm als Ersatz derjenige Betrag, der den durchschnittlichen Kosten entspricht, die dem Rechtsträger der Einrichtung für diese Verpflegung erwachsen. Dieser Betrag darf im Falle der Nichtteilnahme an allen Mahlzeiten die Höhe von € 3,40 nicht unterschreiten.
+§ 3. Nimmt der Zivildienstleistende an einer ihm angebotenen Naturalverpflegung mit Zustimmung des Vorgesetzten (§ 38 Abs. 5 ZDG) nicht teil, so gebührt ihm als Ersatz derjenige Betrag, der den durchschnittlichen Kosten entspricht, die dem Rechtsträger der Einrichtung für diese Verpflegung erwachsen. Dieser Betrag darf im Falle der Nichtteilnahme an allen Mahlzeiten die Höhe von € 4,00 nicht unterschreiten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40075328","since":"2006-02-03"} -->
+<!-- {"label":"§ 4","id":"NOR40104221","since":"2009-01-01","amended_by":"BGBl. II Nr. 37/2009"} -->
 
-§ 4. (1) Soweit dem Rechtsträger die Naturalverpflegung nicht möglich ist, hat dieser dem Zivildienstleistenden einen Betrag von 13,60 € abzugelten.
+§ 4. (1) Soweit dem Rechtsträger die Naturalverpflegung nicht möglich ist, hat dieser dem Zivildienstleistenden einen Betrag von 16,00 € abzugelten.
 (2) Soweit dem Rechtsträger die Naturalverpflegung nicht möglich ist, kann er von dem in Abs. 1 genannten Betrag
 - 1. 15 v.H. in Abzug bringen, wenn der Zivildienstleistende seinen Dienst an einem gleichbleibenden Dienstort verrichtet;
 - 2. bis zu 10 v.H. in Abzug bringen, wenn der Zivildienstleistende im Rahmen seiner festgelegten Dienstleistungen überwiegend zu Tätigkeiten herangezogen wird, die mit geringer körperlicher Belastung verbunden sind, wie etwa der Dienst in der Betreuung von Asylwerbern und Flüchtlingen oder in der Vorsorge für die öffentliche Sicherheit und die Sicherheit im Straßenverkehr;
