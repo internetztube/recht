@@ -691,7 +691,8 @@ erworben werden.
   - e) die Eintragung einer Ersatzhypothek nach § 222 EO.
 Zu c und d:
 - 13. (Anm.: aufgehoben durch BGBl. Nr. 694/1991)
-- 14. (Anm.: aufgehoben durch BGBl. I Nr. 131/2001)
+- 14. Die Gebühren für Abfragen nach den §§ 6 und 7 GUG bestimmt
+der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
 - 15. Abschriften aus dem Hauptbuch des Grundbuchs und aus dessen
 Hilfsverzeichnissen werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
 Tarifpost Gegenstand Höhe der
@@ -1009,10 +1010,7 @@ Notwegs,
 7. Gesuche zwecks Erlags 66 Euro
 bei der
 Verwahrungsabteilung;
-d) 1. freiwillige vom erzielten 1,5 vH
-gerichtliche Preis
-Feilbietungen
-(§§ 191 ff AußStrG),
+d) 1. (Anm.: aufgehoben durch BGBl. I Nr. 68/2008)
 2. Ermittlung der vom ermittelten 1,5 vH
 Entschädigung in Entschädigungs-
 Enteignungs- und betrag
@@ -1045,7 +1043,7 @@ Anmerkungen
   - 2a. Wird der Antrag auf Scheidung der Ehe im Einvernehmen nach § 55a EheG während eines zwischen den Ehegatten anhängigen Rechtsstreits wegen Ehescheidung gestellt, so entfällt die Zahlungspflicht nach Tarifpost 12 lit. a Z 2, sofern zwischen der Einbringung der Scheidungsklage und jener des Scheidungsantrags nicht mehr als drei Jahre verstrichen sind.
   - 3. Für die Vereinbarung nach § 55a Abs. 2 EheG ist – unabhängig davon, ob sie dem Gericht unterbreitet oder vor Gericht geschlossen wurde – neben der Gebühr nach Tarifpost 12 lit. a
 Z 2 eine weitere Pauschalgebühr von 198 Euro zu entrichten. Ist Gegenstand der Vereinbarung die Übertragung des Eigentums an einer unbeweglichen Sache oder die Begründung sonstiger bücherlicher Rechte, so beträgt die Pauschalgebühr 297 Euro.
-  - 4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist im Fall der lit. d Z 1 eine Gebühr von 33 Euro und in den Fällen der lit. d Z 2 bis 4 eine Gebühr von 66 Euro zu entrichten.
+  - 4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 66 Euro zu entrichten.
   - 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
 V. Strafverfahren auf Grund von Privatanklagen
 ---------------------------------------------------------------------
@@ -1070,8 +1068,7 @@ Rücksicht auf den Ausgang des Strafverfahrens zu entrichten.
 zu entrichten; dies gilt auch dann, wenn infolge der Aufhebung der Entscheidung des Strafgerichtes das Verfahren fortgesetzt wird.
   - 4. Die Eingabengebühr nach Tarifpost 13 lit. b Z 1 ist in gleicher
 Höhe auch für Berufungsanmeldungen zu entrichten; in diesen Fällen entfällt eine Gebührenpflicht für die Einbringung der Berufungsausführung.
-  - 5. Übernimmt der Staatsanwalt die Vertretung des Privatanklägers
-(§ 46 Abs. 4 StPO 1975), so haftet er nicht für die Gebühren des zahlungspflichtigen Privatanklägers.
+  - 5. (Anm.: aufgehoben durch BGBl. I Nr. 100/2008)
 VI. Justizverwaltung
 ---------------------------------------------------------------------
 Tarif-I Gegenstand I Höhe der
@@ -1172,6 +1169,8 @@ die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren
 eine Gebühr in Höhe von 40 Cent zu entrichten.
   - 6a. Für Ausdrucke aus der Ediktsdatei, die im Weg der
 automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 9 Euro.
+  - 6b. Für die Ausstellung einer Apostille nach dem Bundesgesetz
+BGBl. Nr. 28/1968 ist eine Gebühr von 11 Euro zu entrichten.
   - 7. Abschriften (Duplikate, Abschriften aus der Urkundensammlung
 des Grundbuchs und des Firmenbuchs, aus den Hilfsverzeichnissen des Firmenbuchs sowie aus den Grundbuch-, Firmenbuch- und Schiffsregisterakten) und Amtsbestätigungen (Zeugnisse) werden erst ausgefertigt, wenn die Gebühr hiefür beigebracht wird.
   - 8. § 31a ist auf die Gebührenbeträge in Tarifpost 15 lit. a und b
