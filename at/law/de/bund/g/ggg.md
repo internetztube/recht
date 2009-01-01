@@ -305,31 +305,28 @@ Bewertung einzelner Streitigkeiten
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR40073579","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40097940","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
-VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen
-Verfahrens
-§ 28. Zahlungspflichtig sind:
-- 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
-- 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz) beide Ehegatten;
+**VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen Verfahrens**
+§28. Zahlungspflichtig sind:
+- 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
+- 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§81 bis 98 Ehegesetz) beide Ehegatten;
 - 3. bei Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken der Gläubiger und die Eigentümer der Liegenschaften;
 - 4. bei Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen derjenige, zu dessen Gunsten die Enteignung oder der enteignungsähnliche Vorgang stattfindet;
-- 5. bei den in § 117 Abs. 4 bis 6 WRG 1959 geregelten Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 der Bund;
-- 6. bei freiwilligen gerichtlichen Feilbietungen der bisherige Eigentümer und der Ersteher;
+- 5. bei den in §117 Abs.4 bis 6 WRG1959 geregelten Verfahren über den Kostenersatz nach §31 Abs.3 und 4 oder §138 Abs.3 und 4 WRG1959 der Bund;
+- 6. (Anm.: aufgehoben durch BGBl.I Nr.68/2008)
 - 7. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlasst hat oder in dessen Interesse sie stattfindet;
-- 8. bei Verfahren über die Abstammung oder Nichtabstammung der Antragsteller; ist der Antragsteller jedoch minderjährig, entfällt eine Zahlungspflicht nach Tarifpost 12 lit. b Z 2;
+- 8. bei Verfahren über die Abstammung oder Nichtabstammung der Antragsteller; ist der Antragsteller jedoch minderjährig, entfällt eine Zahlungspflicht nach Tarifpost 12 lit.b Z2;
 - 9. in allen übrigen Fällen die Antragsteller.
 
 ## Art. 1 § 29
-<!-- {"label":"Art. 1 § 29","id":"NOR40047077","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"Art. 1 § 29","id":"NOR40097941","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
-VII. Wertberechnung bei der Ermittlung der Entschädigung in
-Enteignungs- und enteignungsähnlichen Fällen und des Kostenersatzes
-sowie bei der freiwilligen gerichtlichen Feilbietung
-§ 29. Die Gebühr für die Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen sowie für die Ermittlung des Kostenersatzes nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 ist vom ermittelten Entschädigungs- bzw. Ersatzbetrag ohne Abzug der mit der Ermittlung der Entschädigung bzw. des Ersatzes verbundenen Kosten zu bemessen. Die Gebühr für freiwillige gerichtliche Feilbietungen ist vom Feilbietungserlös ohne Abzug der Feilbietungskosten zu bemessen und sofort vom Erlös abzuziehen.
+**VII. Wertberechnung bei der Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen und des Kostenersatzes**
+§ 29. Die Gebühr für die Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen sowie für die Ermittlung des Kostenersatzes nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 ist vom ermittelten Entschädigungs- bzw. Ersatzbetrag ohne Abzug der mit der Ermittlung der Entschädigung bzw. des Ersatzes verbundenen Kosten zu bemessen.
 
 ## Art. 1 § 29a
-<!-- {"label":"Art. 1 § 29a","id":"NOR12038471","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 1 § 29a","id":"NOR40100034","since":"2009-01-01"} -->
 
 VIII. Abschriftgebühr im Strafverfahren
 § 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 45 Abs. 2 und § 45a StPO bleiben unberührt.
@@ -368,7 +365,7 @@ VIII. Abschriftgebühr im Strafverfahren
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40100035","since":"2008-09-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40100036","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
