@@ -92,23 +92,28 @@ language_status: "official"
 (2) Grundstücke werden durch Grundbuchsbeschluß oder im Zuge der Neuanlegung des Grundbuches neu gebildet oder gelöscht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40050132","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40100055","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT II**
 **Der Grenzkataster**
 § 8. Der nach Katastralgemeinden angelegte Grenzkataster ist bestimmt:
 - 1. zum verbindlichen Nachweis der Grenzen der Grundstücke,
-- 2. zur Ersichtlichmachung der Benützungsarten, Flächenausmaße und sonstigen Angaben zur leichteren Kenntlichmachung der Grundstücke und
+- 2. zur Ersichtlichmachung
+  - a) der Benützungsarten,
+  - b) der Flächenausmaße,
+  - c) der vermessungsbehördlich bescheinigten Änderungen des Katasters,
+  - d) sonstiger Angaben zur leichteren Kenntlichmachung der Grundstücke und
 - 3. zur Ersichtlichmachung der geocodierten (raumbezogenen) Adressen der Grundstücke und der darauf befindlichen Gebäude.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40050133","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40100056","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 9. (1) Der Grenzkataster besteht aus dem technischen Operat (Abs. 2), dem Grundstücksverzeichnis (Abs. 3) und dem Adressregister (§ 9a). Er ist, soweit technisch möglich, automationsunterstützt zu führen (Grundstücksdatenbank).
-(2) Das technische Operat umfaßt
+§ 9. (1) Der Grenzkataster besteht aus dem technischen Operat (Abs. 2), dem Grundstücksverzeichnis (Abs. 3) und dem Adressregister (§ 9a). Er ist, soweit technisch möglich, automationsunterstützt zu führen und mit dem Grundbuch zu verknüpfen (Grundstücksdatenbank).
+(2) Das technische Operat umfasst
 - 1. die technischen Unterlagen zur Lagebestimmung der Festpunkte und der Grenzen der Grundstücke,
-- 2. die technischen Unterlagen für die Ersichtlichmachungen und
-- 3. die Katastralmappe, die im System der Landesvermessung (3-Grad-Streifen-Systeme der Gauß-Krüger-Projektion mit den Bezugsmeridianen 28, 31 und 34 Grad östlich von Ferro) angelegt ist und zur Darstellung der Festpunkte, der Grenzen der Grundstücke, der Abgrenzungen der Benützungsabschnitte (Flächen gleicher Benützungsart, die das Mindestausmaß übersteigen) und allfälliger weiterer Angaben zur leichteren Kenntlichmachung der Grundstücke bestimmt ist.
+- 2. die technischen Unterlagen für die Ersichtlichmachungen,
+- 3. die Katastralmappe, die zur Darstellung der Festpunkte, der Grenzen der Grundstücke, der Abgrenzungen der Benützungsabschnitte (Flächen gleicher Benützungsart) und allfälliger weiterer Angaben zur leichteren Kenntlichmachung der Grundstücke bestimmt ist und
+- 4. das Geschäftsregister, in dem die Trennstücktabellen und alle für die Geschäftsfälle relevanten Urkunden, geordnet nach Geschäftsfallnummern, enthalten sind. Der gespeicherte Dateninhalt gilt bis zum Nachweis des Gegenteils als ein Original der gespeicherten Urkunde.
 (3) Das Grundstücksverzeichnis enthält für jedes Grundstück
 - 1. die Grundstücksnummer,
 - 2. die Benützungsarten der Benützungsabschnitte,
@@ -118,6 +123,7 @@ language_status: "official"
 (4) Die näheren Vorschriften über den Umfang und die technische Ausstattung der Grundstücksdatenbank hinsichtlich des technischen Operats und des Grundstücksverzeichnisses erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung. Hinsichtlich des Abs. 6 ist das Einvernehmen mit dem Bundeskanzler herzustellen.
 (5) Mit den Angaben des Grenzkatasters sind die Eintragungen des Grundbuches über die Eigentümer wiederzugeben.
 (6) Im Grenzkataster sind die Zählsprengel entsprechend der Mitteilung der Bundesanstalt Statistik Österreich wiederzugeben.
+(7) Die Daten aus dem Zentralen Melderegister sind der Vermessungsbehörde zur Erfüllung ihres gesetzlichen Auftrages zur Verfügung zu stellen.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40050134","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
@@ -195,9 +201,9 @@ Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bund
 Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40050137","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40100058","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der im § 9a Abs. 2 Z 8 und 9 und § 9a Abs. 3 Z 6, 7 und 8 enthaltenen melderelevanten Angaben.
+§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in §§ 8 Z 2 lit. c, 9a Abs. 2 Z 8 und 9 sowie 9a Abs. 3 Z 6, 7 und 8 enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
 (2) Jedermann kann zu den festgesetzten Zeiten den Grenzkataster unter Aufsicht eines Organs des Vermessungsamtes einsehen.
 (3) Die Einsicht hinsichtlich der in der Grundstücksdatenbank geführten Bestandteile des Grenzkatasters ist durch die Ausfertigung von Auszügen zu gewähren und erstreckt sich auch auf Angaben des Grenzkatasters, deren Führung anderen Vermessungsämtern obliegt. Auf Verlangen sind kurze Mitteilungen über Angaben des Grenzkatasters mündlich zu erteilen; statt dessen kann auch die Einsicht in Auszüge oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (4) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann befugt, in den Grenzkataster mittels automationsunterstützter Datenverarbeitung unmittelbar Einsicht zu nehmen.
@@ -233,9 +239,9 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 5. von Amts wegen im Falle des § 18a Abs. 2 und der §§ 19 und 41.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12147446","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 18","id":"NOR40100059","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 18. Dem Antrag auf Umwandlung gemäß § 17 Z. 1 hinsichtlich eines Grundstückes ist ein Plan einer der im § 1 Abs. 1 Z. 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, bezeichneten Personen oder Dienststellen, der den Voraussetzungen der §§ 37 und 43 entspricht, anzuschließen.
+§ 18. Dem Antrag auf Umwandlung gemäß § 17 Z 1 ist ein Plan einer der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, bezeichneten Personen oder Dienststellen, der den Voraussetzungen des § 39 Abs. 3 entspricht, anzuschließen.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12147447","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -252,10 +258,9 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 § 19. Sind alle an ein Grundstück angrenzenden Grundstücke bereits im Grenzkataster enthalten, so hat das Vermessungsamt die Umwandlung hinsichtlich dieses Grundstückes von Amts wegen vorzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12147449","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 20","id":"NOR40100060","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 20. (1) Die Umwandlung gemäß § 17 Z. 3 und 4 ist gemeinsam mit der Bescheinigung gemäß § 39 mit Bescheid unter der Bedingung zu verfügen, daß der Plan im Grundbuch durchgeführt wird.
-(2) In allen übrigen Fällen ist die Umwandlung mit Bescheid zu verfügen und nach Eintritt der Rechtskraft desselben im Grundstücksverzeichnis des Grundsteuerkatasters einzutragen.
+§ 20. Die Umwandlung ist mit Bescheid zu verfügen und nach Eintritt der Rechtskraft desselben im Grundstücksverzeichnis einzutragen. In den Fällen des § 17 Z 3 und 4 erfolgt die Umwandlung erst nach grundbücherlicher Durchführung des Planes.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12147450","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -388,15 +393,17 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Bauten und Technik durch Verordnung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12147467","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 37","id":"NOR40100061","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 § 37. (1) Pläne im Sinne des § 35 haben zu enthalten
 - 1. das Datum der Vermessung und der Planausfertigung,
-- 2. sofern die Vermessung länger als zwei Jahre zurückliegt, eine Erklärung, daß der dargestellte Grenzverlauf mit dem Naturstand übereinstimmt,
+- 2. sofern die Vermessung länger als zwei Jahre zurückliegt, eine Erklärung, dass der dargestellte Grenzverlauf mit dem Naturstand übereinstimmt,
 - 3. Angaben über die Art der Kennzeichnung der Grenzen,
-- 4. im Falle von Veränderungen eine Gegenüberstellung des Katasterstandes unter Berücksichtigung der angemerkten Pläne und Anmeldungsbogen und des Standes nach der Vermessung, wobei die vom Vermessungsamt vorläufig festgesetzten Grundstücksnummern anzugeben sind, und
-- 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen.
-(2) Die näheren Vorschriften über die gemäß Abs. 1, Z. 3, 4 und 5 erforderlichen Angaben erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Bauten und Technik durch Verordnung.
+- 4. im Falle von Veränderungen eine Gegenüberstellung des Katasterstandes unter Berücksichtigung der angemerkten Geschäftsfälle und des Standes nach der Vermessung, wobei die vom Vermessungsamt vorläufig festgesetzten Grundstücksnummern anzugeben sind,
+- 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen und
+- 6. die rechtlich erforderliche elektronische Signatur des Vermessungsbefugten.
+(2) Enthält ein Plan nur Grundstücke, die durch eine neue Flureinteilung bei einem Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform in der Natur nicht mehr bestehen, sind die die Vermessung und die Kennzeichnung der Grenzen betreffenden Angaben nicht erforderlich.
+(3) Die näheren Vorschriften über die gemäß Abs. 1 Z 3 bis 6 erforderlichen Angaben sowie die zulässigen Formate und technischen Anforderungen für die Einbringung von Plänen erlässt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wirtschaft und Arbeit durch Verordnung.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12147468","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -408,15 +415,18 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die Abgrenzungen der Benützungsarten sind so zu vermessen, daß sie in der Katastralmappe lagerichtig darstellbar sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12147469","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 39","id":"NOR40100062","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 39. (1) Pläne der im § 1 Abs. 1 Z. 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, bezeichneten Personen oder Dienststellen bedürfen zu ihrer grundbücherlichen Durchführung einer Bescheinigung des Vermessungsamtes, die innerhalb zweier Jahre vor dem Einlangen beim Grundbuchsgericht ausgestellt ist.
-(2) Die Bescheinigung ist zu erteilen, wenn
-- 1. der Plan den Voraussetzungen der §§ 37 und 43 Abs. 4, 5 und 6 entspricht, wobei eine Erklärung gemäß § 37 Abs. 1 Z. 2 zum Zeitpunkt des Einlangens des Antrages beim Vermessungsamt nicht älter als drei Monate sein darf, und
-- 2. ein für den Grenzkataster bestimmtes Gleichstück des Planes vorgelegt wurde.
-(3) Enthält ein Plan nur Grundstücke, die zufolge einer neuen Flureinteilung bei einem Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform in der Natur nicht mehr bestehen, sind die die Vermessung und die Kennzeichnung der Grenzen betreffenden Angaben nicht erforderlich.
-(4) Setzt die grundbücherliche Durchführung eines Planes die Durchführung eines angemerkten Planes oder Anmeldungsbogens (§ 11 Abs. 1 Z. 2) voraus, so ist, sofern die Voraussetzungen des Abs. 2 vorliegen, die Bescheinigung unter der Bedingung auszustellen, daß der angemerkte Plan oder Anmeldungsbogen im Grundbuch spätestens gleichzeitig durchgeführt wird.
-(5) Gemeinsam mit der Bescheinigung sind die zur grundbücherlichen Durchführung erforderlichen Grundstücksnummern endgültig festzusetzen.
+§ 39. (1) Pläne der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes bezeichneten Personen oder Dienststellen bedürfen zu ihrer grundbücherlichen Durchführung einer Bescheinigung des Vermessungsamtes, die innerhalb von 18 Monaten vor dem Einlangen des Antrages auf Verbücherung beim Grundbuchsgericht erteilt worden ist.
+(2) Diese Pläne sind beim Vermessungsamt in automationsunterstützter Form einzubringen und mit einem elektronischen Zeitstempel gemäß § 10 Signaturgesetz, BGBl. I Nr. 190/1999 in der jeweils geltenden Fassung, zu versehen. Pläne von Ingenieurkonsulenten für Vermessungswesen sind direkt aus dem Urkundenarchiv der Ziviltechniker gemäß § 16 Abs. 8 des Ziviltechnikergesetzes 1993, BGBl. Nr. 156/1994 in der jeweils geltenden Fassung, zu übermitteln.
+(3) Die Bescheinigung ist zu erteilen, wenn
+- 1. der Plan den Voraussetzungen des § 37 und der dazu erlassenen Verordnung sowie des § 43 Abs. 4, 5 und 6 entspricht,
+- 2. eine Erklärung gemäß § 37 Abs. 1 Z 2 zum Zeitpunkt des Einlangens des Antrages beim Vermessungsamt nicht älter als drei Monate ist und
+- 3. der Plan auf den bisherigen Angaben des Grenzkatasters aufbaut und im Grenzkataster durchführbar ist.
+(4) Die Bescheinigung umfasst
+- 1. die Festsetzung der für die grundbücherliche Durchführung erforderlichen Grundstücksnummern und
+- 2. erforderlichenfalls die Bedingung, dass ein angemerkter Plan (Vorausplan) oder Anmeldungsbogen vorab grundbücherlich durchgeführt werden muss.
+(5) Die Pläne und die Bescheinigungen sind in das Geschäftsregister aufzunehmen und gemeinsam mit der Trennstücktabelle dem Grundbuch im Wege der automationsunterstützten Datenverarbeitung zur Verfügung zu stellen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12147470","since":"1969-01-01"} -->
@@ -436,7 +446,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Bei Grenzvermessungen gemäß Abs. 1 Z. 1 ist hinsichtlich der Grundstücke, deren Grenzen zur Gänze von der Grenzvermessung erfaßt worden sind, der Grundsteuerkataster von Amts wegen in den Grenzkataster umzuwandeln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12147473","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 43","id":"NOR40100063","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Vermessungsbefugte**
@@ -447,8 +457,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (2) Bei Ausübung der Befugnisse nach Abs. 1 sind Beeinträchtigungen der Ausübung von Rechten an den Grundstücken soweit wie möglich zu vermeiden.
 (3) Für die Schadloshaltung gemäß § 1323 des allgemeinen bürgerlichen Gesetzbuches für Schäden, die durch Arbeiten nach Abs. 1 entstehen, haben die Bestimmungen des § 5 Anwendung zu finden.
 (4) Vermessungen für die in den §§ 34 und 52 Z. 5 angeführten Zwecke sind gemäß § 36 durchzuführen.
-(5) Die Pläne über Vermessungen nach Abs. 4 haben neben den in § 37 angeführten Angaben noch einen Hinweis auf die Berechtigung des Planverfassers sowie bei Mappenberichtigungen überdies eine Beurkundung des Vermessungsbefugten, daß hinsichtlich des unverändert gebliebenen Grenzverlaufes zwischen den beteiligten Eigentümern Übereinstimmung besteht, zu enthalten. Werden von einer Teilung sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen, so ist der Plan derart anzulegen, daß sämtliche Grenzen der ersteren festgelegt sind.
-(6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke in Katastralgemeinden, in denen das teilweise Neuanlegungsverfahren eingeleitet ist, betroffen, die noch nicht im Grenzkataster enthalten sind, so sind überdies Zustimmungserklärungen der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke anzuschließen. Soweit solche Zustimmungserklärungen nicht zu erlangen waren, hat der Plan eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten.
+(5) Die Pläne über Vermessungen nach Abs. 4 haben neben den in § 37 angeführten Angaben einen Hinweis auf die Berechtigung des Planverfassers zu enthalten. Werden von einer Teilung sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen, so ist der Plan derart anzulegen, dass sämtliche Grenzen der ersteren festgelegt sind.
+(6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke betroffen, die noch nicht im Grenzkataster enthalten sind, so ist ein beurkundetes Protokoll über die Festlegung des Grenzverlaufes anzuschließen. Wenn die Unterschriften der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke (Zustimmungserklärungen) nicht zu erlangen waren, hat der Plan eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten. Bei Mappenberichtigungen hat das Protokoll überdies die Erklärung der Eigentümer zu enthalten, dass der Grenzverlauf seit der letzten Vermessung unverändert geblieben ist.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40100064","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -459,21 +469,21 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (2) Die Gemeinden haben dem Adressregister die in § 9a Abs. 2 Z 1 bis 8 und die in § 9a Abs. 3 Z 1 bis 5 und 8 genannten Adressdaten zu melden; die in § 9a Abs. 2 Z 9 und in § 9a Abs. 3 Z 6, 7 und 9 bezeichneten Angaben können von den Gemeinden zusätzlich gemacht werden. Die Meldung hat jeweils umgehend nach der Vergabe oder Änderung einer Adresse im Sinne des § 9a Abs. 1 zu erfolgen. Für die Meldung ist die gemäß § 5 GWR-Gesetz unentgeltlich zur Verfügung gestellte Adress-GWR-Online-Applikation, beziehungsweise die darin enthaltene Datenschnittstelle zu verwenden. Durch die Meldung sind alle bundesgesetzlichen Meldepflichten der Gemeinden, die die bloße Zurverfügungstellung von authentischen Adressdaten im Sinne des § 9a betrifft, erfüllt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12147475","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
+<!-- {"label":"§ 45","id":"NOR40100065","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT VII**
-**Verhältnis zu den Grundbuchsgerichten und den Finanzbehörden**
-§ 45. (1) Grenzkataster und Grundbuch sind in Übereinstimmung zu halten. Nach Umstellung des Grundbuches auf automationsunterstützte Datenverarbeitung ist das Grundstücksverzeichnis des Grenzkatasters mit dem Hauptbuch des Grundbuches zu verknüpfen.
-(2) Dem Grundbuchsgericht sind die Ergebnisse der Amtshandlungen, die Eintragungen im Grundbuch nach sich ziehen können, mittels Anmeldungsbogen mitzuteilen.
-(3) Dem Grundbuchsgericht ist in angemessenen Zeitabständen eine Kopie der Katastralmappe zur Verwendung als Grundbuchsmappe zu übersenden.
+**Zusammenarbeit mit den Grundbuchsgerichten und den Abgabebehörden des Bundes**
+§ 45. (1) Grenzkataster und Grundbuch sind in Übereinstimmung zu halten.
+(2) Dem Grundbuchsgericht sind die Ergebnisse von Amtshandlungen, die Eintragungen im Grundbuch nach sich ziehen können, mit Anmeldungsbogen mitzuteilen.
+(3) Dem Grundbuchsgericht ist die unmittelbare Einsicht in den Kataster gemäß § 14 Abs. 5 zu gewähren.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40050139","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40100066","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 46. Den Finanzämtern sind Auszüge aus dem Grundstücksverzeichnis im Wege der automationsunterstützten Datenverarbeitung zu übermitteln. Diese Auszüge sind vor Übermittlung mit den wirtschaftlichen Einheiten des Grundbesitzes im Sinne des Bewertungsgesetzes 1955, BGBl. Nr. 148/1955, in der jeweils geltenden Fassung, zu verknüpfen, soweit diese von den Finanzämtern bekannt gegeben werden.
+§ 46. Die Abgabenbehörden des Bundes sind berechtigt, zur automationsunterstützten Erhebung von Abgaben Verknüpfungen von Daten der Abgabenbehörden mit Daten des Grenzkatasters in diesem vorzunehmen. Abgabenrechtlich bedeutsame Änderungen des Grenzkatasters sind den Abgabenbehörden des Bundes automationsunterstützt zur Verfügung zu stellen. Die näheren Vorschriften über die zur Verfügung zu stellenden Daten und die technischen Anforderungen erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40050140","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+<!-- {"label":"§ 47","id":"NOR40100067","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **ABSCHNITT VIII**
 **Verwaltungsabgaben und Kosten**
@@ -481,8 +491,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (2) Auszüge und Amtshandlungen im Sinne des Abs. 1 sind
 - 1. Auszüge aus dem Grundstücksverzeichnis,
 - 2. Auszüge aus dem technischen Operat,
-- 3. Amtshandlungen nach den §§ 12 (auf Antrag des Eigentümers), 34, 38 Abs. 1 Z 1 (auf Antrag des Eigentümers), 39, 40 und 41.
-(3) Soweit das Grundbuch auf automationsunterstützte Datenverarbeitung umgestellt ist, sind auf Antrag auch Abschriften aus dem Hauptbuch und mit Ausnahme des Personenverzeichnisses aus den Hilfsverzeichnissen abzugeben. Hiefür sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik durch Verordnung festzusetzen sind und deren Höhe sich nach den für gleichartige Amtshandlungen der Grundbuchsgerichte festgesetzten Gerichtsgebühren richtet.
+- 3. Amtshandlungen nach den §§ 12 (auf Antrag des Eigentümers), 18, 34, 38 Abs. 1 Z 1 (auf Antrag des Eigentümers), 39, 40 und 41 sowie Beurkundungen gemäß § 13 des Liegenschaftsteilungsgesetzes.
+(3) Für Abschriften aus dem Hauptbuch des Grundbuches und aus den Hilfsverzeichnissen sind Gerichtsgebühren gemäß den Tarifposten des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984, in der jeweils geltenden Fassung zu entrichten.
 (4) Auszüge gemäß Abs. 2 und Abschriften gemäß Abs. 3 sind nur auf Antrag amtlich zu beglaubigen. Auszüge und Abschriften, die nicht amtlich beglaubigt sind und im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, sind von den Stempelgebühren befreit.
 
 ## § 48
