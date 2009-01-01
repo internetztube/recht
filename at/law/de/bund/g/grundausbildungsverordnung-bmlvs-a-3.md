@@ -237,7 +237,7 @@ Prüfungsorgane
 (3) Der Prüfungssenat hat aus mindestens drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen. Bei Stimmengleichheit entscheidet die Stimme der oder des Senatsvorsitzenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40090932","since":"2007-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40103098","since":"2009-01-01","amended_by":"BGBl. II Nr. 466/2008"} -->
 
 Anrechnung auf die Grundausbildung
 § 14. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Juli 2006 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
@@ -245,11 +245,11 @@ Anrechnung auf die Grundausbildung
 - 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung,
 - 2. des Fachhochschul-Diplomstudienganges „Militärische Führung“ und
 - 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung.
-(3) Der erfolgreiche Abschluss jeder Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffizierslehrgang) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
-(4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffizierslehrgang) in der Verwendung technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des technischen Dienstes.
-(5) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffizierslehrgang) in der Verwendung Wirtschaftsdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Wirtschaftsdienstes.
-(6) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffizierslehrgang) in der Verwendung Feldzeugdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Feldzeugdienstes.
-(7) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffizierslehrgang) in der Verwendung Kraftfahrbetriebsdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Kraftfahrdienstes.
+(3) Der erfolgreiche Abschluss jeder Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
+(4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des technischen Dienstes.
+(5) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung Wirtschaftsdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Wirtschaftsdienstes.
+(6) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung Feldzeugdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Feldzeugdienstes.
+(7) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung Kraftfahrbetriebsdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Kraftfahrdienstes.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40090933","since":"2007-09-01"} -->
