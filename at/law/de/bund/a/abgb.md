@@ -1282,10 +1282,10 @@ a) Auswahl des Sachwalters;
 § 299. Schuldforderungen werden durch die Sicherstellung auf ein unbewegliches Gut nicht in ein unbewegliches Vermögen verwandelt.
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR12018026","since":"1979-01-01","amended_by":"BGBl. Nr. 304/1978"} -->
+<!-- {"label":"§ 300","id":"NOR40100031","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-**Nach welchen Gesetzen die unwegelichen; und nach welchen die beweglichen Sachen zu beurtheilen sind.**
-§300. (Anm.: Aufgehoben durch §51 Abs.1 Z2, BGBl. Nr.304/1978.)
+**Kellereigentum**
+§ 300. An Räumen und Bauwerken, die sich unter der Erdoberfläche der Liegenschaft eines anderen befinden und nicht der Fundierung von über der Erdoberfläche errichteten Bauwerken dienen, wie Kellern, Tiefgaragen und industriellen oder wirtschaftlichen Zwecken gewidmeten Stollen, kann mit Einwilligung des Liegenschaftseigentümers gesondert Eigentum begründet werden.
 
 ## § 301
 <!-- {"label":"§ 301","id":"NOR12018027","since":"1812-01-01"} -->
