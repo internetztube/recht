@@ -223,7 +223,7 @@ zu beauftragen.
 (3) Abs. 1 und 2 gelten nicht für ausschließlich privaten Zwecken dienende Räume.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40100928","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40100929","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Nichtraucherschutz in Räumen öffentlicher Orte**
 § 13. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der Regelung des § 12 gilt Rauchverbot in Räumen öffentlicher Orte.
@@ -236,14 +236,54 @@ zu beauftragen.
 - 4. Tabaktrafiken.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40059201","since":"2005-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
+<!-- {"label":"§ 13a","id":"NOR40100930","since":"2009-01-01"} -->
 
-§ 13a. (1) Rauchverbote nach §§ 12 und 13 sind in den unter das Rauchverbot fallenden Räumen und Einrichtungen durch den Rauchverbotshinweis „Rauchen verboten“ kenntlich zu machen.
-(2) Anstatt des Rauchverbotshinweises nach Abs. 1 können Rauchverbote nach §§ 12 und 13 auch durch Rauchverbotssymbole, aus denen eindeutig das bestehende Rauchverbot hervorgeht, kenntlich gemacht werden.
-(3) Die Rauchverbotshinweise nach Abs. 1 oder die Rauchverbotssymbole nach Abs. 2 sind in ausreichender Zahl und Größe so anzubringen, dass sie überall im Raum oder der Einrichtung klar ersichtlich sind.
+**Nichtraucherschutz in Räumen der Gastronomie**
+§ 13a. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der §§ 12 und 13 gilt Rauchverbot in den der Verabreichung von Speisen oder Getränken an Gäste dienenden Räumen
+- 1. der Betriebe des Gastgewerbes gemäß § 111 Abs. 1 Z 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194/1994, in der geltenden Fassung,
+- 2. der Betriebe des Gastgewerbes mit einer Berechtigung zur Beherbergung von Gästen gemäß § 111 Abs. 1 Z 1 oder Abs. 2 Z 2 oder 4 der GewO,
+- 3. der Betriebe gemäß § 2 Abs. 9 oder § 111 Abs. 2 Z 3 oder 5 der GewO.
+(2) Als Ausnahme vom Verbot des Abs. 1 können in Betrieben, die über mehr als eine für die Verabreichung von Speisen oder Getränken an Gäste geeignete Räumlichkeit verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, dass der Tabakrauch nicht in die mit Rauchverbot belegten Räumlichkeiten dringt und das Rauchverbot dadurch nicht umgangen wird. Es muss jedoch der für die Verabreichung von Speisen oder Getränken vorgesehene Hauptraum vom Rauchverbot umfasst sein, und es darf nicht mehr als die Hälfte der für die Verabreichung von Speisen oder Getränken vorgesehenen Verabreichungsplätze in Räumen gelegen sein, in denen das Rauchen gestattet wird.
+(3) Das Rauchverbot gemäß Abs. 1 gilt ferner nicht, wenn nur ein für die Verabreichung von Speisen oder Getränken an Gäste geeigneter Raum zur Verfügung steht, und
+- 1. der Raum eine Grundfläche von weniger als 50 m2 aufweist, oder,
+- 2. sofern der Raum eine Grundfläche zwischen 50 m2 und 80 m2 aufweist, die für eine Teilung des Raumes zur Schaffung eines gesonderten Raumes für den im Abs. 2 genannten Zweck erforderlichen baulichen Maßnahmen aufgrund einer rechtskräftigen Entscheidung der nach den bau-, feuer- oder denkmalschutzrechtlichen Vorschriften zuständigen Behörde nicht zulässig sind.
+(4) Das Rauchen darf jedoch auch in Räumen, in denen das Rauchverbot gemäß Abs. 1 nicht gilt, nur gestattet werden, wenn für den Betrieb ein Kollektivvertrag gilt, wonach
+- 1. ein nicht dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, in der jeweils geltenden Fassung, unterliegender Arbeitnehmer Anspruch auf Abfertigung im gesetzlichen Ausmaß hat, wenn er sein Arbeitsverhältnis wegen der Belastung durch die Einwirkung des Passivrauchens kündigt, und
+- 2. die notwendige Zeit zum Besuch von diagnostischen Maßnahmen sowie Untersuchungen im Zusammenhang mit Passivrauchen am Arbeitsplatz zu gewähren ist, und
+- 3. gesundheitsfördernde Maßnahmen im Zusammenhang mit Passivrauchen am Arbeitsplatz im Einvernehmen zwischen Arbeitnehmer und Arbeitgeber festzulegen sind, und,
+- 4. im Falle, dass der Betrieb über Räume verfügt, in denen Rauchverbot gilt oder das Rauchen vom Inhaber nicht gestattet wird, die Ausbildung oder Beschäftigung Jugendlicher überwiegend in jenen Räumen zu erfolgen hat, in denen nicht geraucht werden darf.
+(5) Werdende Mütter dürfen in Räumen, in denen sie der Einwirkung von Tabakrauch ausgesetzt sind, nicht arbeiten.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40100931","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+
+**Kennzeichnungspflicht**
+§ 13b. (1) Rauchverbote gemäß den §§ 12 und 13 sind in den unter das Rauchverbot fallenden Räumen und Einrichtungen durch den Rauchverbotshinweis „Rauchen verboten“ kenntlich zu machen.
+(2) Anstatt des Rauchverbotshinweises gemäß Abs. 1 können die Rauchverbote auch durch Rauchverbotssymbole, aus denen eindeutig das Rauchverbot hervorgeht, kenntlich gemacht werden.
+(3) Die Rauchverbotshinweise gemäß Abs. 1 oder die Rauchverbotssymbole gemäß Abs. 2 sind in ausreichender Zahl und Größe so anzubringen, dass sie überall im Raum oder der Einrichtung gut sichtbar sind.
+(4) In Betrieben gemäß § 13a Abs. 1 ist kenntlich zu machen, ob in den der Verabreichung von Speisen oder Getränken an Gäste dienenden Räumen Rauchverbot gilt oder nicht, oder, sofern Rauchverbot nicht gilt, das Rauchen vom Inhaber gestattet wird oder nicht. In Räumen, in denen geraucht werden darf, hat die Kennzeichnung überdies den Warnhinweis „Rauchen gefährdet Ihre Gesundheit und die Gesundheit Ihrer Mitmenschen“ zu enthalten und ist die Kennzeichnung in ausreichender Größe und Zahl so anzubringen, dass sie überall im Raum gut sichtbar und der Warnhinweis gut lesbar ist.
+(5) Die Bundesministerin für Gesundheit, Familie und Jugend wird ermächtigt, Näheres über Inhalt, Art und Form der Kennzeichnung durch Verordnung festzulegen.
+
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40100932","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+
+**Obliegenheiten betreffend den Nichtraucherschutz**
+§ 13c. (1) Die Inhaber von
+- 1. Räumen für Unterrichts- oder Fortbildungszwecke oder für schulsportliche Betätigung gemäß § 12,
+- 2. Räumen eines öffentlichen Ortes gemäß § 13,
+- 3. Betrieben gemäß § 13a Abs. 1,
+haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich einer gemäß § 13b Abs. 4 erlassenen Verordnung Sorge zu tragen.
+(2) Jeder Inhaber gemäß Abs. 1 hat insbesondere dafür Sorge zu tragen, dass
+- 1. in einem Raum gemäß § 12 Abs. 1 nicht geraucht wird;
+- 2. in einem Raum gemäß § 12 Abs. 2, soweit Rauchverbot gilt, nicht geraucht wird;
+- 3. in den Räumen eines öffentlichen Ortes, soweit nicht die Ausnahme gemäß § 13 Abs. 2 zum Tragen kommt, nicht geraucht wird;
+- 4. in den Räumen der Betriebe gemäß § 13a Abs. 1, soweit Rauchverbot besteht oder das Rauchen gemäß § 13a Abs. 4 nicht gestattet werden darf, weil für den Betrieb ein Kollektivvertrag gemäß § 13a Abs. 4 Z 1 bis 4 nicht gilt, nicht geraucht wird;
+- 5. in jenen Räumen der Betriebe gemäß § 13a Abs. 1, in denen das Rauchverbot wegen Vorliegens einer der Voraussetzungen gemäß § 13a Abs. 2 oder 3 nicht gilt, das Rauchen nur gestattet wird, wenn für den Betrieb ein Kollektivvertrag gemäß § 13a Abs. 4 Z 1 bis 4 gilt;
+- 6. die Bestimmungen des § 13a Abs. 4 Z 4 oder Abs. 5 hinsichtlich Jugendlicher oder werdender Mütter eingehalten werden,
+- 7. der Kennzeichnungspflicht gemäß § 13b oder einer gemäß § 13 Abs. 5 erlassenen Verordnung entsprochen wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40094368","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40100933","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
@@ -254,11 +294,8 @@ zu beauftragen.
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
 (2) Tabakerzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen, es sei denn, es ist gewährleistet, daß sie nicht unter Verletzung der Bestimmungen dieses Bundesgesetzes und seiner Verordnungen in Verkehr gebracht werden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, daß der Hersteller oder Importeur von Tabakerzeugnissen die Vorschriften der §§ 3 bis 7 oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40059203","since":"2007-01-01"} -->
-
-§ 14a. Wer die Kennzeichnungspflichten von Rauchverboten nach § 13a verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 720 Euro zu bestrafen.
+(4) Wer als Inhaber gemäß § 13c Abs. 1 gegen eine der im § 13c Abs. 2 festgelegten Obliegenheiten verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2000 Euro, im Wiederholungsfall bis zu 10 000 Euro zu bestrafen.
+(5) Wer an einem Ort, an dem gemäß den §§ 12 Abs. 1 oder 2, 13 Abs. 1 oder 13a Abs. 1 Rauchverbot besteht oder an dem das Rauchen vom Inhaber nicht gestattet wird, raucht, begeht, sofern der Ort gemäß § 13b Abs. 1 bis 4 oder einer gemäß § 13b Abs. 4 erlassenen Verordnung gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 Euro, im Wiederholungsfall bis zu 1 000 Euro zu bestrafen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12138757","since":"1995-07-01"} -->
