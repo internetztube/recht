@@ -278,21 +278,29 @@ language_status: "official"
 § 23. Gerichtsbedienstete, die die Erfordernisse für die Ernennung auf eine Planstelle der Verwendungsgruppe B (Gehobener Dienst) erfüllen und die Gerichtskanzleiprüfung sowie die Prüfung für den Fachdienst bei Gericht erfolgreich abgelegt haben, sind nach Maßgabe des § 24 Abs. 2 zur Ausbildung zum Rechtspfleger zuzulassen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40078419","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40103898","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Zulassung**
 § 24. (1) Über den Antrag eines Gerichtsbediensteten auf Zulassung zur Rechtspflegerausbildung für eines der im § 2 angeführten Arbeitsgebiete hat der Präsident des Oberlandesgerichtes zu entscheiden.
-(2) Der Antrag ist abzulehnen, wenn voraussichtlich kein Bedarf auf dem angestrebten Arbeitsgebiet gegeben ist, wenn die Zulassung aus dienstlichen Gründen nicht möglich ist oder wenn dem Antragsteller die persönliche und fachliche Eignung für die mit der Ausübung des Amtes eines Rechtspflegers verbundenen Aufgaben offenbar fehlt.
+(2) Der Antrag ist abzulehnen, wenn voraussichtlich kein Bedarf auf dem angestrebten Arbeitsgebiet gegeben ist, wenn die Zulassung aus dienstlichen Gründen nicht möglich ist oder wenn dem Antragsteller die persönliche und fachliche Eignung, einschließlich der erforderlichen sozialen Fähigkeiten (§ 27a Abs. 3 Z 7), für die mit der Ausübung des Amtes eines Rechtspflegers verbundenen Aufgaben offenbar fehlt.
+(3) Bei der Auswahl der Kandidaten für die Rechtspflegerausbildung ist zur Verbreiterung der Entscheidungsgrundlage auf anerkannte Methoden der Personalauswahl zurückzugreifen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12033918","since":"1986-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40103899","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Gegenstand und Dauer der Ausbildung**
 § 25. (1) Die Ausbildung des Gerichtsbediensteten zum Rechtspfleger umfaßt:
-- 1. die Verwendung bei einem oder mehreren Gerichten mit der Vorbereitung von Erledigungen auf dem angestrebten Arbeitsgebiet,
+- 1. die aufeinanderfolgende Verwendung bei zumindest zwei Gerichten mit der Vorbereitung von Erledigungen auf dem angestrebten Arbeitsgebiet,
 - 2. die Teilnahme am Grundlehrgang sowie am Lehrgang für das angestrebte Arbeitsgebiet (Arbeitsgebietslehrgang) und
 - 3. die erfolgreiche Ablegung der Prüfung über die Stoffgebiete des Grundlehrganges sowie die Prüfung über das Arbeitsgebiet.
 (2) Die Dauer der Ausbildung beträgt drei Jahre. Der Arbeitsgebietslehrgang und die Prüfung über das Arbeitsgebiet können auch noch innerhalb eines Jahres nach Ablauf der Ausbildungsdauer absolviert werden.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40103900","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+
+**Ablauf des Ausbildungsdienstes**
+§ 25a. (1) Bei der Gestaltung des Ausbildungsdienstes ist darauf zu achten, dass der Rechtspflegeranwärter im Laufe seiner Ausbildung aufeinanderfolgend zumindest drei Rechtspflegern zur Ausbildung zugewiesen wird.
+(2) Nach Absolvierung des Grundlehrganges ist, nach Möglichkeit auf dem angestrebten Arbeitsgebiet, überdies eine dreimonatige Ausbildung bei einem Richter vorzusehen. Darüber hinaus kann auch eine höchstens zweimonatige Ausbildung bei einem Vorsteher der Geschäftsstelle vorgesehen werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12033919","since":"1986-01-01"} -->
@@ -301,19 +309,43 @@ language_status: "official"
 § 26. Für einen Gerichtsbediensteten, der bereits für eines oder mehrere der im § 2 angeführten Arbeitsgebiete zum Rechtspfleger bestellt ist und der die Ausbildung für ein weiteres Arbeitsgebiet anstrebt, sind die Teilnahme am Grundlehrgang und die Ablegung der Prüfung über die Stoffgebiete des Grundlehrganges nicht erforderlich. Die Dauer der Ausbildung beträgt in diesem Fall zwei Jahre.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12033920","since":"1986-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40103901","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Verwendung bei Gericht**
 § 27. (1) Der Präsident des Oberlandesgerichtes hat den zur Ausbildung als Rechtspfleger zugelassenen Gerichtsbediensteten (Rechtspflegeranwärter) für die Dauer der Ausbildung solchen Gerichten zuzuweisen, bei denen er auf dem angestrebten Arbeitsgebiet verwendet werden kann.
 (2) Der Rechtspflegeranwärter ist während der ersten drei Monate seiner Ausbildung in der Geschäftsstelle des Gerichtes auf dem angestrebten Arbeitsgebiet zu verwenden. Diese Ausbildung ist jedoch nicht erforderlich, wenn der Rechtspflegeranwärter innerhalb der letzten drei Jahre vor der Zulassung sechs Monate hindurch ausschließlich auf dem betreffenden Arbeitsgebiet in der Geschäftsstelle eines Gerichtes tätig gewesen ist.
-(3) Während der übrigen Ausbildungszeit ist der Rechtspflegeranwärter vom Vorsteher des Bezirksgerichtes (Präsidenten des Gerichtshofes) mindestens halbtägig mit der Vorbereitung von Erledigungen auf dem angestrebten Arbeitsgebiet zu betrauen.
-(4) Rechtspflegeranwärter für das Arbeitsgebiet Zivilprozeß- und Exekutionssachen sind - außer für vorbereitende Erledigungen auf ihrem künftigen Arbeitsgebiet - drei Monate hindurch mindestens während der halben Wochendienstzeit im Gerichtsvollzieherdienst zu verwenden. Diese Ausbildung ist jedoch nicht erforderlich, wenn der Rechtspflegeranwärter innerhalb der letzten drei Jahre vor der Zulassung sechs Monate hindurch ausschließlich im Gerichtsvollzieherdienst tätig gewesen ist.
+(3) Während der übrigen Ausbildungszeit ist der Rechtspflegeranwärter vom Vorsteher des Bezirksgerichtes (Präsidenten des Gerichtshofes) mindestens im Ausmaß von 70% mit der Vorbereitung von Erledigungen auf dem angestrebten Arbeitsgebiet zu betrauen. Eine Verwendung in der Geschäftsstelle des Gerichts darf das Ausmaß von 30% nicht überschreiten und soll insbesondere auf dem angestrebten Arbeitsgebiet erfolgen.
+(4) Rechtspflegeranwärter für das Arbeitsgebiet Zivilprozeß- und Exekutionssachen sind außer für vorbereitende Erledigungen auf ihrem künftigen Arbeitsgebiet drei Monate hindurch mindestens während der halben Wochendienstzeit im Gerichtsvollzieherdienst zu verwenden. Diese Ausbildung ist jedoch nicht erforderlich, wenn der Rechtspflegeranwärter innerhalb der letzten drei Jahre vor der Zulassung sechs Monate hindurch ausschließlich im Gerichtsvollzieherdienst tätig gewesen ist.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40103902","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+
+**Beurteilung des Ausbildungsstandes**
+§ 27a. (1) Jeder mit der Ausbildung des Rechtspflegeranwärters betraute Richter, Rechtspfleger oder Bedienstete hat dessen Leistungen, Ausbildungsstand und Eignung für den Rechtspflegerberuf auch unter dem Blickwinkel von dessen sozialer Kompetenz nach den in Abs. 3 bis 6 genannten Erfordernissen schriftlich zu beurteilen. Der Leiter der Dienststelle hat diese Beurteilung unter Anschluss seiner Stellungnahme dem Präsidenten des Oberlandesgerichtes im Dienstweg vorzulegen.
+(2) Der Präsident des Oberlandesgerichtes soll dem Rechtspflegeranwärter insoweit mündlich Auskunft über den wesentlichen Inhalt der Beurteilung geben, als dadurch eine Steigerung der Leistungen des Rechtspflegeranwärters zu erwarten ist. Auf Ersuchen des Rechtspflegeranwärters ist diese Auskunft jedenfalls zu erteilen.
+(3) Bei der Beurteilung sind zu berücksichtigen:
+- 1. Umfang und Aktualität der fachlichen Kenntnisse, insbesondere der zur Amtsführung notwendigen Vorschriften,
+- 2. die Fähigkeiten und die Auffassung,
+- 3. der Fleiß, die Ausdauer, Gewissenhaftigkeit, Verlässlichkeit, Entschlusskraft und Zielstrebigkeit,
+- 4. die Kommunikationsfähigkeit und die Eignung für den Parteienverkehr,
+- 5. die Ausdrucksfähigkeit (schriftlich und mündlich) in der deutschen Sprache und nach Maßgabe dienstlicher Erfordernisse die Kenntnis von Fremdsprachen,
+- 6. das Verhalten im Dienst, insbesondere das Verhalten gegenüber Vorgesetzten, Mitarbeitern, Kollegen und Parteien, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten,
+- 7. die sozialen Fähigkeiten (z. B. Kritik-, Konflikt-, Kommunikations- und Teamfähigkeit) und
+- 8. der Erfolg der Verwendung.
+(4) Darüber hinaus sind sonstige für die Beurteilung relevante Umstände anzuführen.
+(5) Die Beurteilung hat zu lauten:
+- 1. ausgezeichnet, bei weit über dem Durchschnitt liegenden hervorragenden Kenntnissen und Fähigkeiten,
+- 2. sehr gut, bei überdurchschnittlichen Kenntnissen und Fähigkeiten,
+- 3. gut, bei durchschnittlichen Kenntnissen und Fähigkeiten, oder
+- 4. nicht entsprechend, bei unterdurchschnittlichen Kenntnissen und Fähigkeiten.
+(6) Die Beurteilung ist von jedem Richter, Rechtspfleger oder Bediensteten, dem der Rechtspflegeranwärter zur Ausbildung zugewiesen ist, spätestens nach dem Ende der jeweiligen Ausbildungszuteilung zur erstatten. Erforderlichenfalls hat eine Zwischenbeurteilung zu erfolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12037304","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 28","id":"NOR40103903","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Dienstabwesenheit**
-§ 28. Die Zeit, während der der Rechtspflegeranwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer der Ausbildungszeit nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet. Erreicht die nicht zu berücksichtigende Zeit der Dienstabwesenheit zweieinhalb Jahre, kann die Ausbildung nicht fortgesetzt werden, es sei denn, daß der Rechtspflegeranwärter die Prüfung über das Arbeitsgebiet bereits bestanden hat. Der Abbruch einer Ausbildung steht jedoch einer neuerlichen Zulassung zur Rechtspflegerausbildung nicht entgegen.
+§ 28. (1) Die Zeit, während der der Rechtspflegeranwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer der Ausbildungszeit nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet. Erreicht die nicht zu berücksichtigende Zeit der Dienstabwesenheit zweieinhalb Jahre, kann die Ausbildung nicht fortgesetzt werden, es sei denn, daß der Rechtspflegeranwärter die Prüfung über das Arbeitsgebiet bereits bestanden hat. Der Abbruch einer Ausbildung steht jedoch einer neuerlichen Zulassung zur Rechtspflegerausbildung nicht entgegen.
+(2) Die Zeit einer Herabsetzung der Wochendienstzeit nach den §§ 50a ff BDG 1979 oder einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG zählt bei der Berechnung der Dauer des Ausbildungsdienstes und der im § 27 festgelegten Mindest- und Höchstdauer von Ausbildungsstationen nur anteilig.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12033922","since":"1986-01-01"} -->
@@ -324,10 +356,12 @@ language_status: "official"
 (3) Der Bundesminister für Justiz hat aus dem Kreis der zur Ausübung des Richteramtes befähigten Personen den Leiter eines Ausbildungslehrganges und aus demselben Kreis sowie aus dem Kreis der Rechtspfleger und anderer Gerichtsbediensteter die erforderliche Anzahl von Lehrern zu bestellen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12033923","since":"1986-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40103904","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Aufgaben der Lehrgänge**
-§ 30. Der Grundlehrgang hat die theoretischen und praktischen Kenntnisse zu vermitteln, die für alle Arbeitsgebiete unerläßlich sind, der Arbeitsgebietslehrgang die besonderen Kenntnisse für den betreffenden Wirkungskreis.
+§ 30. (1) Der Grundlehrgang hat die theoretischen und praktischen Kenntnisse zu vermitteln, die für alle Arbeitsgebiete unerläßlich sind, der Arbeitsgebietslehrgang die besonderen Kenntnisse für den betreffenden Wirkungskreis, jeweils einschließlich der Vertiefung der sozialen Kompetenz.
+(2) Bei der Gestaltung der Lehrgangsinhalte ist für alle Arbeitsgebiete insbesondere auch darauf Bedacht zu nehmen, dass den Rechtspflegeranwärtern die für den Rechtspflegerberuf notwendigen Kenntnisse über das Verhalten im Parteienverkehr und die Grundsätze des Zeitmanagements im Allgemeinen sowie auf den Gebieten der Kommunikation, der Verhandlungsführung und der Grundzüge des Konfliktmanagements im Besonderen vermittelt werden. Im Arbeitsgebietslehrgang für das Arbeitsgebiet nach § 2 Z 2 bilden diese Ausbildungsinhalte einen besonderen Ausbildungsschwerpunkt.
+(3) Die näheren Ausbildungsinhalte und formen für den Grundlehrgang und für die einzelnen Arbeitgebietslehrgänge sowie die auf die einzelnen Lehrgegenstände entfallenden Stundenausmaße sind durch Verordnung der Bundesministerin für Justiz festzulegen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12033924","since":"1986-01-01"} -->
