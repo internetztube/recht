@@ -13,7 +13,7 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40062569","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40108494","since":"2009-01-01","amended_by":"BGBl. I Nr. 73/2009"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
@@ -28,7 +28,7 @@ language_status: "official"
 - 2. an die Stelle des Arbeitgebers tritt der Bund oder eine andere Gebietskörperschaft;
 - 3. an die Stelle der Beendigung des Arbeitsverhältnisses tritt das Ende des Anspruches auf einen Bezug nach dem BBG oder einer gleichartigen landesgesetzlichen Vorschrift;
 - 4. an die Stelle des § 5 Betriebspensionsgesetz (BPG) tritt § 7 Pensionskassenvorsorgegesetz (PKVG) oder eine gleichartige landesgesetzliche Vorschrift.
-(6) Für Pensionskassenzusagen gemäß § 78a des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, tritt in § 27 Abs. 5 und § 29 Abs. 3 an die Stelle des Betriebsrates der Österreichische Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst sowie in § 27 Abs. 5 Z 3 an die Stelle der Betriebsvereinbarung gemäß § 3 Abs. 1 BPG der Kollektivvertrag.
+(6) Für Pensionskassenzusagen gemäß § 78a des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86, und § 22a des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54, tritt in § 27 Abs. 5 und § 29 Abs. 3 an die Stelle des Betriebsrates der Österreichische Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst sowie in § 27 Abs. 5 Z 3 an die Stelle der Betriebsvereinbarung gemäß § 3 Abs. 1 BPG der Kollektivvertrag.
 (7) Für Anwartschaftsberechtigte gemäß § 5 Z 1 lit. a sublit. cc tritt an die Stelle des Arbeitgebers der Bund.
 (8) Für Pensionszusagen an öffentlich-rechtliche Bedienstete ist das PKG mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle des Arbeitnehmers tritt der Anwartschaftsberechtigte gemäß § 5 Z 1 lit. a sublit. dd;
@@ -44,6 +44,20 @@ language_status: "official"
 (2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (in der Ertragsrechnung einer Veranlagungs- und Risikogemeinschaft ausgewiesener Veranlagungsüberschuss abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen einer Veranlagungs- und Risikogemeinschaft (Gesamtsumme des in der Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft ausgewiesenen veranlagten Vermögens abzüglich der Verbindlichkeiten aus dem Ankauf von Vermögenswerten) im Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist ein Fehlbetrag zu ermitteln. Bei der erstmaligen Feststellung des Fehlbetrages ist die Pension, die sich aus der Verrentung des Fehlbetrages ergibt, dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben.
 (3) Nach der erstmaligen Feststellung eines Fehlbetrages ist in Folgejahren zusätzlich zur Berechnung gemäß Abs. 2 ein Vergleichswert zu ermitteln und jeweils dem Fehlbetrag gegenüber zu stellen, wobei die Berechnung gemäß Abs. 2 zu erfolgen hat. Der Durchrechnungszeitraum für die Ermittlung des Vergleichswertes verlängert sich dabei von 60 Monaten um jeweils zwölf Monate pro Folgejahr. Die Pension, die sich aus der Verrentung des höheren der beiden Werte ergibt, ist dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der Pensionskasse gutzuschreiben. Diese zusätzliche Berechnung ist jährlich solange weiter zu führen, bis aus ihr erstmals kein positiver Vergleichswert mehr entsteht. Ist in weiteren Folgejahren erneut ein Fehlbetrag gemäß Abs. 2 zu ermitteln, so ist der Abs. 3 sinngemäß anzuwenden.
 (4) Bei Ermittlung des Mindestertrages ist das für den Anwartschafts- und Leistungsberechtigten am jeweiligen Bilanzstichtag zugeordnete Vermögen heranzuziehen. Die FMA kann die für die Vollziehung der Abs. 2 und 3 notwendigen Berechnungsmodalitäten, insbesondere auch hinsichtlich des Soll- und Istwertes, der Ermittlung der Differenz gemäß Abs. 2, der Vergleichsrechnung gemäß Abs. 3 sowie der Gutschrift auf die Konten der Leistungsberechtigten durch Verordnung festsetzen, wobei sie dabei die anerkannten Regeln der Versicherungsmathematik, das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten zu beachten hat.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40108495","since":"2009-01-01","amended_by":"BGBl. I Nr. 73/2009"} -->
+
+**Betriebliche Pensionskassen**
+§ 3. (1) Betriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers durchzuführen.
+(2) Am Grundkapital betrieblicher Pensionskassen dürfen nur der beitragleistende Arbeitgeber und Arbeitnehmer, die bei diesen beschäftigt und Anwartschaftsberechtigte sind, beteiligt sein. Die Satzung der betrieblichen Pensionskasse hat Übertragungsbestimmungen für die Aktien vorzusehen.
+(3) Mehrere Arbeitgeber, die zu einem Konzern nach § 15 Aktiengesetz oder nach § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung gehören, sind einem Arbeitgeber im Sinne des Abs. 1 gleichzuhalten.
+(4) Einem Konzern im Sinne des Abs. 3 sind auch gleichzuhalten:
+- 1. Der Bund samt
+  - a) jenen Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare oder mittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht; im Falle einer mittelbaren mehrheitlichen Kapitalbeteiligung des Bundes an einer Gesellschaft gilt dies allerdings nur dann, wenn die mittelbare mehrheitliche Beteiligung des Bundes an der betroffenen Gesellschaft 100 vH beträgt; sowie
+  - b) jenen Stiftungen, Anstalten und Fonds, die gemäß Art. 126b Abs. 1 B-VG der Kontrolle des Rechnungshofes unterliegen; sowie
+  - c) jenen Bundesländern, die von der Verordnungsermächtigung gemäß § 22a Abs. 4a Z 2 GehG und § 78a Abs. 6 Z 2 VBG Gebrauch gemacht haben, hinsichtlich der von diesen Verordnungen erfassten Personengruppen;
+- 2. die durch ein Bundesgesetz oder auf Grund eines Bundesgesetzes jeweils zur Vertretung der Interessen ihrer Mitglieder errichteten Körperschaften öffentlichen Rechtes.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12076900","since":"1990-07-01"} -->
