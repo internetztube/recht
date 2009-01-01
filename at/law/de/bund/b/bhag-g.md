@@ -312,12 +312,12 @@ language_status: "official"
 (4) Auf nach ihrer Errichtung in ein Arbeitsverhältnis eintretende Arbeitnehmer der Buchhaltungsagentur finden die für private Arbeitsverhältnisse geltenden arbeitsrechtlichen Rechtsvorschriften Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40051499","since":"2004-05-01"} -->
+<!-- {"label":"§ 26","id":"NOR40115373","since":"2009-01-01","amended_by":"BGBl. I Nr. 7/2010"} -->
 
 **Erbringung von Leistungen für die Buchhaltungsagentur**
 § 26. (1) Die Buchhaltungsagentur hat für die Anwendung und Wartung der IT-Verfahren des Haushalts- und Rechnungswesens des Bundes die vom Bundesminister für Finanzen festgelegten IT-Systeme und Support-Einrichtungen gegen Entgelt in Anspruch zu nehmen.
 (2) Für IT-Dienstleistungen, die zur Erfüllung von über die im Abs. 1 genannten hinaus gehenden Aufgaben der Buchhaltungsagentur erforderlich sind, hat die Buchhaltungsagentur die Bundesrechenzentrum GmbH zu beauftragen.
-(3) Die Buchhaltungsagentur ist berechtigt, sich von der Finanzprokuratur gemäß Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten zu lassen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 7/2010)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40051500","since":"2004-05-01"} -->
