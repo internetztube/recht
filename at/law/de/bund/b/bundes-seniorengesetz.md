@@ -171,12 +171,12 @@ bestellt.
 (4) Auf die Seniorenkurie finden die §§ 12 bis 15 und § 17 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40019325","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40106199","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-4. Abschnitt
-Förderung der Senioren
-Allgemeine Seniorenförderung
-§ 19. (1) Der Bund stellt jährlich pro Person gemäß § 2 einen Betrag von 0,8 Euro zur Unterstützung der Beratung, Information und Betreuung von Senioren durch Seniorenorganisationen als Allgemeine Seniorenförderung sowie für den Ersatz der Aufwendungen der Seniorenkurie zur Verfügung. Bei der Feststellung des Gesamtbetrages dieser Mittel ist vom Ergebnis der letzten kundgemachten Volkszählung auszugehen.
+**4. Abschnitt**
+**Förderung der Senioren**
+**Allgemeine Seniorenförderung**
+§ 19. (1) Der Bund stellt jährlich pro Person gemäß § 2 einen Betrag von 1 Euro zur Unterstützung der Beratung, Information und Betreuung von Senioren durch Seniorenorganisationen als Allgemeine Seniorenförderung sowie für den Ersatz der Aufwendungen der Seniorenkurie zur Verfügung. Bei der Feststellung des Gesamtbetrages dieser Mittel ist vom Ergebnis der letzten kundgemachten Volkszählung auszugehen.
 (2) Die Allgemeine Seniorenförderung darf nur Seniorenorganisationen gewährt werden, die
 - 1. die in Abs. 1 angeführten Aufgaben wahrnehmen,
 - 2. die Voraussetzungen gemäß § 3 Abs. 1 und Abs. 2 Z 1 und 2 erfüllen und
