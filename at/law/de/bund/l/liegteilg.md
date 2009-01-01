@@ -25,9 +25,10 @@ language_status: "official"
 (3) Die durch eine Verordnung gemäß Abs. 2 verliehene Berechtigung erlischt, wenn kein Bediensteter, der die genannten Voraussetzungen aufweist, dieser Dienststelle mehr angehört.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12023808","since":"1969-01-01","amended_by":"BGBl. Nr. 306/1968"} -->
+<!-- {"label":"§ 2","id":"NOR40099956","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 2. Nebst der Urschrift des Planes ist eine vom Verfasser desselben oder von einer der in § 1 bezeichneten Person oder Stelle beglaubigte gebührenfreie Kopie für die Urkundensammlung und die Bescheinigung des Vermessungsamtes gemäß § 39 Vermessungsgesetz beizulegen. Die für die Urkundensammlung bestimmte Kopie kann durch die Urschrift ersetzt werden.
+§ 2. (1) Ein Plan im Sinn des § 1 darf nur zur Gänze grundbücherlich durchgeführt werden.
+(2) Im Grundbuchsantrag ist auf die Speicherung des Plans und der Bescheinigung nach § 39 VermG im Geschäftsregister der Vermessungsbehörde hinzuweisen. Diese Urkunden sind dem Antrag nicht beizulegen, sie sind auch nicht zur Urkundensammlung (§ 1 GBG) zu nehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12023809","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -99,62 +100,58 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 12. Über Anträge auf Unwirksamerklärung eines Einspruches hat das Gericht nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen durchzuführen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Antrag auf Unwirksamerklärung des Einspruches durch Beschluß zu entscheiden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40021877","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40099957","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **B. Abschreibung geringwertiger Trennstücke.**
-§ 13. (1) Sollen ein Trennstück oder mehrere Trennstücke lastenfrei abgeschrieben werden, so kann die Vermessungsbehörde den Antrag auf bücherliche Durchführung und bei Übertragung des Eigentums auch den Titel des Eigentumserwerbes beurkunden, wenn die Voraussetzungen für die Zulässigkeit der Abschreibung hinsichtlich des Wertes oder des Flächeninhaltes des Trennstückes oder der Trennstücke (Abs. 3 oder 5) offenbar gegeben sind.
-(2) Auf Grund dieser Beurkundung und des dem Anmeldungsbogen angeschlossenen Planes ist, sofern die in den Abs. 3 oder 5 genannten Voraussetzungen vorliegen, die Ab- und Zuschreibung zu bewilligen. Hiezu bedarf es unbeschadet sonstiger Voraussetzungen weder der Vorlegung einer Urkunde noch der Zustimmung oder Aufforderung (§ 4) der Buchberechtigten. Doch sind diese von der Abschreibung zu verständigen.
-(3) Die Abschreibung von einem unbelasteten Grundbuchskörper ist zulässig, wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung jedes einzelnen Trennstückes offenbar um nicht mehr als je 1 300 Euro verringern würde.
-(4) Ein Grundbuchskörper, der nur mit Dienstbarkeiten belastet ist, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 GBG. 1955) und die sich nicht auf die abzuschreibenden Trennstücke beziehen, wird wie ein unbelasteter Grundbuchskörper behandelt.
-(5) Im übrigen ist die Abschreibung von einem belasteten Grundbuchskörper zulässig,
-- a) wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung insgesamt offenbar um nicht mehr als 1 300 Euro verringern würde,
-- b) wenn die Summe der Flächeninhalte der Trennstücke ein Hundertstel des Flächeninhaltes des zusammenhängenden Teiles des Grundbuchskörpers nicht übersteigt,
-- c) wenn innerhalb eines Zeitraumes von fünf Jahren vor der Bewilligung der Abschreibung keine lastenfreie Abschreibung auf Grund dieses Absatzes vorgenommen worden ist und
-- d) wenn durch die begehrte Abschreibung die Ausübung einer Grunddienstbarkeit nicht unmöglich gemacht oder behindert würde.
+§ 13. (1) Wenn ein Trennstück oder mehrere Trennstücke lastenfrei oder unter Mitübertragung von Grunddienstbarkeiten abgeschrieben werden sollen und die Voraussetzungen für die Zulässigkeit der Abschreibung nach den Abs. 3 oder 4 offenbar gegeben sind, kann die Vermessungsbehörde den Antrag auf bücherliche Durchführung, die Zustimmung der Buchberechtigten zur lastenfreien Abschreibung und den Titel des Eigentumserwerbs beurkunden.
+(2) Auf Grund dieser Beurkundung und des dem Anmeldungsbogen zugrundeliegenden Planes ist, sofern die in den Abs. 3 oder 4 genannten Voraussetzungen vorliegen, die Ab- und Zuschreibung zu bewilligen. Hiezu bedarf es unbeschadet sonstiger Voraussetzungen weder der Vorlage einer Urkunde noch der Zustimmung oder Aufforderung (§ 4) der Buchberechtigten. Doch sind diese von der Abschreibung zu verständigen.
+(3) Die Abschreibung von einem Grundbuchskörper ist zulässig, wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung jedes einzelnen Trennstücks offenbar um nicht mehr als je 2 000 Euro verringert.
+(4) Die Abschreibung von einem belasteten Grundbuchskörper ist überdies nur zulässig,
+- 1. wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke zuzüglich des Werts der gleichzeitig zugeschriebenen Trennstücke infolge der Abschreibung insgesamt offenbar um nicht mehr als 2 000 Euro verringert,
+- 2. wenn die Summe der Flächeninhalte der Trennstücke 5 vom Hundert des Flächeninhalts des Grundbuchskörpers nicht übersteigt,
+- 3. wenn innerhalb eines Zeitraums von fünf Jahren vor der Bewilligung der Abschreibung keine lastenfreie Abschreibung auf Grund dieses Absatzes vorgenommen worden ist und
+- 4. wenn durch die begehrte Abschreibung die Ausübung einer Dienstbarkeit nicht unmöglich gemacht oder behindert wird.
+(5) Die folgenden bücherlichen Rechte gelten nicht als Belastung im Sinn des Abs. 4:
+- 1. Dienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 GBG) und die sich nicht auf die abzuschreibenden Trennstücke beziehen (§ 3 Abs. 2),
+- 2. Grunddienstbarkeiten, die mitübertragen werden (§ 3 Abs. 1), und
+- 3. Lasten, bei denen die Buchberechtigten der lastenfreien Abschreibung zugestimmt haben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12023846","since":"1961-07-06","amended_by":"BGBl. Nr. 166/1961"} -->
+<!-- {"label":"§ 14","id":"NOR40099958","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 14. (1) Ein Buchberechtigter kann gegen die lastenfreie Abschreibung innerhalb 30 Tagen vom Tage der Zustellung des bewilligenden Beschlusses an Einspruch erheben, wenn er behauptet, daß eine der Voraussetzungen für die Zulässigkeit der Abschreibung gemäß § 13 Abs. 5 nicht gegeben ist. Über den Einspruch hat das Gericht von Amts wegen nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen zu pflegen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Einspruch durch Beschluß zu entscheiden. Wird ihm stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen wiederherzustellen. Die Bestimmungen des § 6 Abs. 2 und der §§ 7 und 10 sind sinngemäß anzuwenden.
+§ 14. (1) Ein Buchberechtigter kann gegen die lastenfreie Abschreibung innerhalb 30 Tagen vom Tag der Zustellung des bewilligenden Beschlusses an Einspruch erheben, wenn er behauptet, dass eine der Voraussetzungen für die Zulässigkeit der Abschreibung gemäß § 13 Abs. 4 nicht gegeben ist und er der lastenfreien Abschreibung nicht zugestimmt hat. Über den Einspruch hat das Gericht von Amts wegen nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen zu pflegen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Einspruch durch Beschluß zu entscheiden. Wird ihm stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen wiederherzustellen. Die Bestimmungen des § 6 Abs. 2 und der §§ 7 und 10 sind sinngemäß anzuwenden.
 (2) Wurde das Trennstück einem andern Grundbuchskörper zugeschrieben oder wurde aus ihm ein neuer Grundbuchsköper gebildet, so ist der Einspruch in der Einlage dieses Grundbuchskörpers anzumerken. Die Anmerkung hat die Wirkung, daß der Abschreibung nachfolgende Eintragungen die Wiederherstellung des früheren Grundbuchsstandes nicht hindern, wenn dem Einspruche stattgegeben wird. Sie ist nach rechtskräftiger Erledigung des Einspruches von Amts wegen zu löschen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12023820","since":"1961-07-06","amended_by":"BGBl. Nr. 166/1961"} -->
+<!-- {"label":"§ 15","id":"NOR40099959","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
 **C. Sonderbestimmungen für die Verbücherung von Straßen-, Weg-, Eisenbahn- und Wasserbauanlagen.**
 § 15. Die folgenden Bestimmungen sind anzuwenden:
-- 1. auf Grundstücke, die zur Herstellung, Umlegung oder Erweiterung und Erhaltung einer Straßen-, Weg- oder Eisenbahnanlage oder einer Anlage zur Leitung, Benützung, Reinhaltung oder Abwehr eines Gewässers (zum Beispiel Bewässerungs-, Entwässerungs-, Kanalisations-, Wasserleitungsanlage, Schutz- oder Regulierungsbau, Wildbachverbauung), einschließlich der hiezu erforderlichen besonderen Werkanlagen (zum Beispiel Trieb- und Stauwerke), verwendet worden sind;
-- 2. auf Teile eines bei der Herstellung einer solchen Anglage aufgelassenen Straßenkörpers, Weges oder Eisenbahngrundstückes oder eines frei gewordenen Gewässerbettes;
-- 3. auf Grundstücksreste, die durch eine solche Anglage von den Stammgrundstücken abgeschnitten worden sind.
+- 1. auf Grundstücke, die zur Herstellung, Umlegung oder Erweiterung und Erhaltung einer Straßen-, Weg- oder Eisenbahnanlage oder einer Anlage zur Leitung, Benützung, Reinhaltung oder Abwehr eines Gewässers oder zur Abwehr von Lawinen und dergleichen (zum Beispiel Bewässerungs-, Entwässerungs-, Kanalisations-, Wasserleitungsanlage, Schutz- oder Regulierungsbau, Wildbachverbauung) einschließlich der hiezu erforderlichen besonderen Werkanlagen (zum Beispiel Trieb- und Stauwerke), verwendet worden sind;
+- 2. auf Grundstücksreste, die durch eine solche Anlage von den Stammgrundstücken abgeschnitten worden sind, und zwar auch bei Übertragung des Eigentumsrechts;
+- 3. auf aufgelassene Straßenkörper, Wege oder Eisenbahngrundstücke oder das Bett frei gewordener Gewässer.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12023821","since":"1961-07-06","amended_by":"BGBl. Nr. 166/1961"} -->
+<!-- {"label":"§ 16","id":"NOR40099960","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 16. Die Vermessungsbehörde hat auf dem Anmeldungsbogen nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, daß es sich um eine Straßen-, Weg-, Eisenbahn- oder Wasserbauanlage handelt.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40021878","since":"2002-01-01"} -->
-
-§ 17. (1) Hinsichtlich der im § 15, Z 1 und 2, bezeichneten Grundstücke hat das Gericht nach Einlangen des Anmeldungsbogens zu ermitteln, ob ihr Wert den Betrag von 5 200 Euro wahrscheinlich nicht übersteigt, und zwar ist hinsichtlich der im § 15, Z 1, bezeichneten Grundstücke der Wert der von jedem einzelnen Grundbuchskörper abzuschreibenden Trennstücke festzustellen.
-(2) Der Wert ist ohne förmliche Schätzung durch Bedachtnahme auf Wertermittlungen gelegentlich von Verkäufen oder Schätzungen gleichartiger benachbarter Grundstücke, allenfalls durch Vernehmung von Vertrauensmännern der Gemeinde, zu ermitteln.
+§ 16. Die Vermessungsbehörde kann den Antrag auf lastenfreie Ab- und Zuschreibung der in § 15 angeführten Grundstücke beurkunden; wenn der Antragsteller gegenüber der Vermessungsbehörde erklärt, dass bestimmte Dienstbarkeiten, die auf diesen Grundstücken lasten, aufrecht bleiben sollen, ist der Antrag auf Mitübertragung dieser Dienstbarkeiten zu beurkunden. Überdies hat die Vermessungsbehörde in der Beurkundung nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, dass eine der in § 15 angeführten Anlagen errichtet bzw. aufgelassen wurde.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40021879","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40099961","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 18. (1) Übersteigt der Wert den Betrag von 5 200 Euro wahrscheinlich nicht, so sind die durch die Anlage verursachten, aus dem Anmeldungsbogen und seinen Beilagen ersichtlichen Änderungen hinsichtlich der im § 15 Z 1 und 2 bezeichneten Grundstücke sofort und von Amts wegen bücherlich durchzuführen. Der Zustimmung der Eigentümer oder der Buchgläubiger bedarf es unbeschadet sonstiger Voraussetzungen nicht. Das gleiche gilt von den im § 15 Z 3 angeführten Grundstücken, sofern für sie keine neue Grundbuchseinlage eröffnet werden muß.
-(2) War die aufgelassene Anlage als öffentliches Gut oder Gemeindegut im Grundbuche nicht eingetragen, so bedarf es einer Einleitung des Einbücherungsverfahrens (§ 65 Allg. G. A. G.) nicht, doch ist durch Befragung der Gemeindevorstehung oder in anderer einfacher Weise festzustellen, ob und welche Lasten auf dem Grundstücke haften.
-(3) Übersteigt der Wert der zu der Anlage verwendeten, von einem Grundbuchskörper abzuschreibenden Trennstücke den Betrag von 5 200 Euro, so kann die die bücherliche Durchführung gleichwohl gemäß Absatz 1 erfolgen, wenn der Mehrbetrag voraussichtlich durch die Wertsteigerung ausgeglichen wird, welche die bei dem Grundbuchskörper verbleibenden Grundstücke durch die Anlage erfahren haben.
+§ 18. Der Beschluss über die die Ab- und Zuschreibung ergeht auf Grund dieser Beurkundung und des dem Anmeldungsbogen zugrundeliegenden Planes. Eines Nachweises der Zustimmung der Eigentümer oder der Buchberechtigten bedarf es nicht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12023824","since":"1930-04-07"} -->
+<!-- {"label":"§ 19","id":"NOR40099962","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 19. (1) Der Beschluß über die bücherliche Durchführung der Veränderungen ist dem Bauherrn, den Eigentümern der betroffenen Grundstücke und den Buchberechtigten nach den für die Zustellung von Klagen geltenden Vorschriften zuzustellen.
-(2) Für Personen, an die der Beschluß nicht zugestellt werden kann, weil sie unbekannten Aufenthaltes sind, oder an die er nur in umständlicher Weise zugestellt werden könnte, weil sie sich in einem Staat aufhalten, mit dem der Zustellungsverkehr erfahrungsgemäß schwierig ist, hat das Gericht auf Kosten des Bauherrn von Amts wegen Kuratoren zu bestellen. Vor Bestellung eines Kurators ist dem Bauherrn Gelegenheit zur Äußerung zu geben.
+§ 19. (1) Der Beschluss über die bücherliche Durchführung der Veränderungen ist dem Antragsteller, den Eigentümern der betroffenen Grundstücke und den Buchberechtigten nach den für die Zustellung von Klagen geltenden Vorschriften zuzustellen.
+(2) Für Personen, an die der Beschluss nicht zugestellt werden kann, weil sie unbekannten Aufenthaltes sind, hat das Gericht auf Kosten des Antragstellers von Amts wegen Kuratoren zu bestellen. Vor Bestellung eines Kurators ist dem Antragsteller Gelegenheit zur Äußerung zu geben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40021880","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40099963","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 20. Allfällige Ersatzansprüche der Eigentümer, Buchberechtigten oder sonstiger Beteiligter, die aus Anlass der bücherlichen Durchführung der durch die Anlage verursachten Veränderungen erhoben werden, verjähren gegen die Personen, die nach den Grundsätzen des Privatrechtes zum Schadenersatz verpflichtet sind, in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekannt geworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft der Eintragung. Ist dem Geschädigten der Schaden nicht bekannt geworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Anspruch erst nach zehn Jahren nach der Entstehung des Schadens. Auf diese Rechtslage ist im Beschluss hinzuweisen.
+§ 20. (1) Ein Eigentümer oder ein Buchberechtigter, der behauptet, durch die bücherliche Durchführung der Änderungen in seinen bücherlichen Rechten verletzt zu sein, weil weder Einvernehmen über die Rechtsabtretung bzw. den Rechtsverlust besteht, noch ein förmliches Enteignungsverfahren durchgeführt wurde, kann innerhalb von 30 Tagen nach Zustellung des Beschlusses Einspruch erheben. Der Einspruch eines Buchberechtigten ist jedoch unbegründet, soweit die Voraussetzungen für die lastenfreie Abschreibung nach § 13 Abs. 4 gegeben sind und innerhalb eines Zeitraums von fünf Jahren auch keine Abschreibung auf Grund des § 18 vorgenommen worden ist. § 14 Abs. 1 zweiter bis fünfter Satz und Abs. 2 gelten für den Einspruch des Eigentümers oder eines Buchberechtigten nach dieser Bestimmung sinngemäß. Wird dem Einspruch stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen nur in dem Grundbuchskörper wiederherzustellen, an dem die bücherlichen Rechte desjenigen bestehen, der den Einspruch erhoben hat.
+(2) Wer einen Antrag nach § 16 stellt, ohne dass zuvor das Einvernehmen über eine Rechtsabtretung oder einen Rechtsverlust hergestellt oder ein förmliches Enteignungsverfahren durchgeführt wurde, haftet dem in seinen bücherlichen Rechten Verletzten für den Schaden, der durch die bücherliche Durchführung der Veränderungen entstanden ist. Der Ersatzanspruch verjährt in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekannt geworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft der Eintragung. Ist dem Geschädigten der Schaden nicht bekannt geworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Anspruch erst nach zehn Jahren nach der Entstehung des Schadens.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12023826","since":"1930-04-07"} -->
@@ -162,15 +159,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 21. Soweit die durch die Anlage verursachten Veränderungen nicht nach den vorstehenden Bestimmungen bücherlich durchgeführt werden können, ist gemäß § 28 vorzugehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12023827","since":"1944-10-01","amended_by":"dRGBl. I S 216/1944"} -->
+<!-- {"label":"§ 22","id":"NOR40099964","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 22. (1) Berührt die Anlage die Sprengel mehrerer Bezirksgerichte, so ist jedes für den in seinem Sprengel gelegenen Teil der Anlage zuständig. Diese Gerichte haben das Verfahren auch für die von der Anlage berührten landtäflichen oder im Eisenbahnbuch oder Bergbuch eingetragenen Liegenschaften durchzuführen.
-(Anm.: Abs. 2 aufgehoben durch den Ersten Abschnitt § 5, dRGBl. I S 216/1944)
-
-## § 22a
-<!-- {"label":"§ 22a","id":"NOR12023828","since":"1944-10-01"} -->
-
-§ 22a. Der Reichsminister der Justiz kann im Verwaltungswege bestimmen, das die Vorschriften der §§ 15 bis 22 des Liegenschaftsteilungsgesetzes auch bei anderen im öffentlichen Interesse errichteten Anlagen anwendbar sind.
+§ 22. Berührt die Anlage die Sprengel mehrerer Bezirksgerichte, so ist jedes für den in seinem Sprengel gelegenen Teil der Anlage zuständig. Diese Gerichte haben das Verfahren auch für die von der Anlage berührten, in Eisenbahneinlagen eingetragenen Liegenschaften durchzuführen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12023829","since":"1930-04-07"} -->
@@ -208,29 +199,15 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 (3) Das Überschreiten der Frist, deren Einhaltung von Amts wegen zu überwachen ist, wird durch eine im vorhinein anzudrohende und im Falle der Wiederholung zu steigernde Geldstrafe bis 500 Euro geahndet.
 (4) Das Verfahren hat sich nach den Bestimmungen über das Verfahren in Angelegenheiten außer Streitsachen zu richten.
 
-## § 28a
-<!-- {"label":"§ 28a","id":"NOR12023835","since":"1969-01-01"} -->
-
-§ 28a. (1) Betreffen die angezeigten Veränderungen Grundstücke, bezüglich deren das Grundbuch bei mehreren Gerichten geführt wird, so haben diese Gerichte miteinander das Einvernehmen zu pflegen. Das Gericht, bei dem der Anmeldungsbogen eingebracht wurde, hat bei seinen Erhebungen (Vernehmungen) auch auf die bei dem anderen Gericht vorzunehmenden Amtshandlungen Bedacht zu nehmen, dem anderen Gerichte den zweiten Durchschlag oder eine Abschrift des Anmeldungsbogens und der aufgenommenen, zur Erledigung notwendigen Protokolle zu übersenden und hiebei mitzuteilen, welche Erledigung es beabsichtigt.
-(2) Sind die beiden Gerichte einig, so erlassen sie entsprechende Beschlüsse. Ist nach Ansicht beider Gerichte ein Auftrag zur Herstellung der Grundbuchsordnung zu erteilen, so obliegt das weitere Verfahren ausschließlich dem Gerichte, dessen Grundstück verkleinert werden soll.
-(3) Sind die beiden Gerichte verschiedener Meinung, so ist zunächst die Ansicht des Gerichtes maßgebend, das eine weitergehende Veränderung annimmt, zum Beispiel nicht eine Mappenberechtigung, sondern die Erteilung eines Auftrages zur Herstellung der Grundbuchsordnung beabsichtigt. Erwächst dieser Beschluß in Rechtskraft, so sind beide Gerichte an diese Entscheidung gebunden.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12023786","since":"1975-07-01"} -->
-
-**V. Schlußbestimmungn**
-§ 30. Ein Grundstück ist jener Teil einer Katastralgemeinde, der im Grenzkataster oder im Grundsteuerkataster als solcher mit einer eigenen Nummer bezeichnet ist.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12023837","since":"1930-04-07"} -->
 
 § 31. Gesuche um Grundteilungen, um Abschreibung und Zuschreibung zu einem demselben Eigentümer gehörigen Grundbuchskörper oder um Bildung eines selbständigen Grundbuchskörpers für denselben Eigentümer sowie um Aufforderung der Buchgläubiger gemäß § 4 bedürfen keiner Beglaubigung der Unterschrift des Antragstellers.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12023838","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 32","id":"NOR40099966","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
 
-§ 32. Die Anfechtung von Beschlüssen, die sich auf das Ansuchen einer Partei um Bewilligung einer grundbücherlichen Eintragung beziehen, richtet sich nach den Bestimmungen der §§ 122 ff. GBG. 1955
-Für die Anfechtung sonstiger Beschlüsse über die in diesem Gesetze geregelten Angelegenheiten gelten die Grundsätze des Verfahrens außer Steitsachen.
+§ 32. Die Anfechtung von Beschlüssen, die sich auf das Ansuchen einer Partei um Bewilligung einer grundbücherlichen Eintragung beziehen, richtet sich nach den Bestimmungen der §§ 122 ff. GBG 1955. Für die Anfechtung von Beschlüssen über Anträge, die von Vermessungsbehörden beurkundet wurden, und für die Anfechtung sonstiger Beschlüsse über die in diesem Bundesgesetz geregelten Angelegenheiten gelten die Grundsätze des Verfahrens außer Streitsachen. Wird einem Rekurs gegen einen Beschluss nach § 18 stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand nur in demjenigen Grundbuchskörper wiederherzustellen, an dem die bücherlichen Rechte des Rekurswerbers bestehen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12023839","since":"1930-04-07"} -->
@@ -243,13 +220,12 @@ Für die Anfechtung sonstiger Beschlüsse über die in diesem Gesetze geregelten
 § 34. Die Bestimmungen der §§ 15 bis 22 sind auf bereits anhängige Fälle der Verbücherung von Straßen-, Weg- und Wasserbauanlagen anzuwenden, sofern nicht die Anordnungen im Sinne der §§ 3 und 16 des Gesetzes vom 11. Mai 1894, R. G. Bl. Nr. 126, schon getroffen worden sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12023841","since":"1930-04-07"} -->
+<!-- {"label":"§ 35","id":"NOR40099967","since":"2009-01-01"} -->
 
-§ 35. (1) Gebührenfrei sind:
+§ 35. Gebührenfrei sind:
 - 1. Die Eintragungen gemäß § 3 dieses Gesetzes;
-- 2. die Beurkundungen gemäß §§ 13 und 27, Absatz 1, hinsichtlich der festen Stempelgebühr;
+- 2. die Beurkundungen gemäß § 13, hinsichtlich der festen Stempelgebühr;
 - 3. Amtshandlungen, Ausfertigungen, Protokolle, Eingaben und Beilagen, sofern sie nur die Anwendung der Bestimmungen der §§ 15 bis 22 und 28 betreffen und nicht das Ansuchen einer Partei um Bewilligung einer bücherlichen Eintragung zum Gegenstande haben.
-(2) Dagegen unterliegen die im § 8 vorgesehenen Bestätigungen der Gebühr nach T. P. 116a, aa, des Allgemeinen Gebührentarifs 1925, B. G. Bl. Nr. 208, und die im § 11 vorgesehenen Erkenntnisse der Gebühr gemäß T. P. 28 g der Gerichtsgebührennovelle 1926, B. G. Bl. Nr. 272.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12023842","since":"1930-04-07"} -->
