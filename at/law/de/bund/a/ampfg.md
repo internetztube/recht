@@ -43,7 +43,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099659","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40104474","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
 Arbeitslosenversicherungsbeitrag
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Versicherungspflicht nach den Bestimmungen der §§ 1 bis 3 des Arbeitslosenversicherungsgesetzes 1977 unterliegen, und deren Dienstgebern eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der nach dem Allgemeinen Sozialversicherungsgesetz geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 des ASVG in der Pensionsversicherung festgelegten Höchstbeitragsgrundlage.
@@ -81,20 +81,20 @@ Arbeitslosenversicherungsbeitrag
 (2) Eine Verordnung gemäß Abs. 1 bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115440","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40094335","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-Einhebung des Arbeitslosenversicherungsbeitrages
-§ 4. (1) Für den Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1) und für den Sonderbeitrag (§ 2 Abs. 2) gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt.
-(2) Selbstversicherte nach den Vorschriften des Allgemeinen Sozialversicherungsgesetzes haben den Arbeitslosenversicherungsbeitrag (Sonderbeitrag) dem zuständigen Krankenversicherungsträger einzuzahlen. Dem Selbstversicherten hat jeder Dienstgeber gegen Nachweis der bestehenden Selbstversicherung die Hälfte des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) zu ersetzen, der auf das von ihm ausgezahlte Entgelt (§ 49 ASVG) entfällt; der Ersatzanspruch ist bei sonstigem Verlust spätestens innerhalb von zwei Monaten nach Zahlung des jeweiligen Entgeltes vom Selbstversicherten geltend zu machen. Diese Vorschriften gelten für die Entrichtung eines Beitrages gemäß § 2 Abs. 6 sinngemäß.
+**Einhebung des Arbeitslosenversicherungsbeitrages**
+§ 4. (1) Für den Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1) und für den Sonderbeitrag (§ 2 Abs. 2) der pflichtversicherten Personen gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt.
+(2) Soweit die Beitragsabfuhr nicht durch den Dienstgeber zu erfolgen hat, haben die Versicherten den Arbeitslosenversicherungsbeitrag (Sonderbeitrag) dem zuständigen Versicherungsträger einzuzahlen. Dem gemäß § 2 Abs. 6 Versicherten hat der Dienstgeber die Hälfte des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) zu ersetzen, wenn der Ersatzanspruch vom Versicherten innerhalb von zwei Monaten nach nachweislicher Zahlung des jeweiligen Entgeltes geltend gemacht wird.
 (3) Für die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes ist kein Beitrag zur Arbeitslosenversicherung zu leisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112689","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40094337","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
 
-§ 5. (1) Die Beiträge gemäß § 2 sind durch die Träger der gesetzlichen Krankenversicherung gemeinsam mit dem Beitrag zur Krankenversicherung einzuheben. Für diese Beiträge gelten die Vorschriften der gesetzlichen Krankenversicherung über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge entsprechend, soweit sich aus bundesgesetzlichen Vorschriften nichts Abweichendes ergibt.
-(2) Die Träger der Krankenversicherung haben die Beiträge an die vom Bundesminister für Arbeit und Soziales bestimmte Stelle abzuführen. Die näheren Bestimmungen über das Verfahren bei Verrechnung, Abfuhr und Aufrechnung der Beiträge werden durch Verordnung des Bundesministers für Arbeit und Soziales getroffen.
-(3) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Einhebung des Arbeitslosenversicherungsbeitrages und des Zuschlages gemäß § 12 Abs. 1 Z 4 des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977, mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung. Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Höhe der Vergütung und die Zahlungsweise nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger auf der Grundlage der bisher geleisteten Einhebungsvergütung und der zu erwartenden Kostenentwicklung nach den Grundsätzen der Einfachheit, Zweckmäßigkeit und Sparsamkeit durch Verordnung festzusetzen.
-(4) Der Bundesminister für Arbeit und Soziales kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
+§5. (1) Die Beiträge gemäß §2 sind durch die zuständigen Sozialversicherungsträger einzuheben, soweit es sich um Beiträge pflichtversicherter Personen handelt, gemeinsam mit dem Beitrag zur Krankenversicherung. Für die Beiträge pflichtversicherter Personen und gemäß §3 Abs.8 AlVG versicherter Personen gelten die vom jeweils zuständigen Sozialversicherungsträger anzuwendenden krankenversicherungsrechtlichen Vorschriften über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge mit der Maßgabe, dass an die Stelle der Beiträge zur Krankenversicherung die Beiträge zur Arbeitslosenversicherung treten, soweit sich aus bundesgesetzlichen Vorschriften nicht Abweichendes ergibt. Für die Beiträge gemäß §3 AlVG versicherter selbständig erwerbstätiger Personen gelten die von der Sozialversicherungsanstalt der gewerblichen Wirtschaft anzuwendenden pensionsversicherungsrechtlichen Vorschriften über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge mit der Maßgabe, dass an die Stelle der Beiträge zur Pensionsversicherung die Beiträge zur Arbeitslosenversicherung treten, soweit sich aus bundesgesetzlichen Vorschriften nicht Abweichendes ergibt.
+(2) Die Sozialversicherungsträger haben die Beiträge an die vom Bundesminister für Wirtschaft und Arbeit bestimmte Stelle abzuführen. Die näheren Bestimmungen über das Verfahren bei Verrechnung, Abfuhr und Aufrechnung der Beiträge werden durch Verordnung des Bundesministers für Wirtschaft und Arbeit getroffen.
+(3) Soweit die Sozialversicherungsträger, ausgenommen die Betriebskrankenkassen, an der Einhebung des Arbeitslosenversicherungsbeitrages und des Zuschlages gemäß §12 Abs.1 Z4 des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr.324/1977, mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung. Der Bundesminister für Wirtschaft und Arbeit hat die Höhe der Vergütung und die Zahlungsweise nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger unter Berücksichtigung der bisher geleisteten Einhebungsvergütung und der zu erwartenden Kostenentwicklung nach den Grundsätzen der Einfachheit, Zweckmäßigkeit und Sparsamkeit durch Verordnung festzusetzen.
+(4) Der Bundesminister für Wirtschaft und Arbeit kann durch Beauftragte bei den Sozialversicherungsträgern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40053755","since":"2004-08-01"} -->
@@ -137,7 +137,7 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40087637","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40104475","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
 Sonstige Beiträge und Überweisungen
 § 6. (1) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
