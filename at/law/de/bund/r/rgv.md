@@ -763,6 +763,11 @@ keinen Anspruch auf Reisezulage.
 
 §44. §39 ist auch auf Angehörige des Wachkörpers Bundespolizei in Polizeiinspektionen von Stadtpolizeikommanden, deren örtlicher Wirkungsbereich sich auf angrenzende politische Bezirke erstreckt und die in diesen Bezirken gelegen sind, anzuwenden.
 
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40103893","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+
+§ 44a. Eine unter Anwendung des § 41 Abs. 4 BDG 1979 durchgeführte Versetzung eines Beamten begründet keinen Anspruch auf Leistungen nach Abschnitt VII des I. Hauptstücks dieses Bundesgesetzes.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40103894","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
