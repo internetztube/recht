@@ -473,12 +473,12 @@ für 2008: 644,05 €
 für 2009: 660,15 €)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40094835","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 23a","id":"NOR40102008","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
 § 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 350 € (Anm. 1), Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des Betrages von 1 350 € tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
-(________________
-Anm. 1: K, BGBl. II Nr. 359/2007: Für das Kalenderjahr 2008 werden die festen Beträge nach dem BSVG auf Grund des § 47 BSVG (in Verbindung mit den §§ 141 Abs. 1 und 309 Abs. 4 BSVG) wie folgt festgestellt: im § 23a statt 1 423,87 € mit 1 456,62 €)
+(_______________
+Anm. 1: K, BGBl. II Nr. 346/2008: Für das Kalenderjahr 2009 werden die mit der Aufwertungszahl zu vervielfachenden festen Beträge nach dem BSVG auf Grund des § 47 BSVG wie folgt festgestellt: im § 23a statt 1 456,62 € mit 1 493,04 €)
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40071167","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
@@ -1463,7 +1463,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 96a
-<!-- {"label":"§ 96a","id":"NOR40094734","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 96a","id":"NOR40102012","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 96a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 83 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1477,7 +1477,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Der Versicherungsträger als Träger der Krankenversicherung kann die Durchführung von medizinischen Maßnahmen der Rehabilitation dem Versicherungsträger als Pensionsversicherungsträger oder einem anderen Pensionsversicherungsträger mit dessen Zustimmung übertragen. Er hat dem Pensionsversicherungsträger in einem solchen Fall die Kosten zu ersetzen. Die beteiligten Versicherungsträger können jedoch zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Anzahl der in Betracht kommenden Fälle und die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
 (5) Der Versicherungsträger als Krankenversicherungsträger hat die von ihm jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 160 zu koordinieren und aufeinander abzustimmen.
 (6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 161) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
-(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 6,83 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,00 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
 
 ## § 96b
 <!-- {"label":"§ 96b","id":"NOR40006125","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
@@ -1501,7 +1501,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40100981","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 98","id":"NOR40104154","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird. Weiters gebührt Betriebshilfe für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz.
@@ -1524,7 +1524,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 § 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Bauern einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40094736","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 100","id":"NOR40102013","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1536,7 +1536,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
   - b) der Verschlimmerung einer bestehenden Krankheit;
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
 - 5. Übernahme von Kosten für Betriebshelfer und Haushaltshelferinnen.
-(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 6,83 € und höchstens 17,38 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten.
+(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,00 € und höchstens 17,81 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 101
@@ -2222,7 +2222,7 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40066242","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 140","id":"NOR40120863","since":"2009-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2710,7 +2710,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instand setzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrag, den der Versicherungsträger hätte aufwenden müssen.
 
 ## § 149d
-<!-- {"label":"§ 149d","id":"NOR40088302","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 149d","id":"NOR40105293","since":"2009-01-01","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Anspruch auf Betriebsrente und Anfall der Betriebsrente**
 § 149d. (1) Anspruch auf Betriebsrente besteht, wenn
@@ -2918,7 +2918,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40094746","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 152","id":"NOR40102015","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Medizinische Maßnahmen**
 § 152. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2929,7 +2929,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
 (2) Die Maßnahmen nach Abs. 1 werden vom Versicherungsträger als Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Versicherungsträger als Pensionsversicherungsträger kann die Gewährung der vom Versicherungsträger als Krankenversicherungsträger oder von einem anderen Krankenversicherungsträger nach Maßgabe des § 96a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des anderen Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Versicherungsträger hat in diesen Fällen dem anderen Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den anderen Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
 (3) (Grundsatzbestimmung) Nach Art. 12 Abs. 1 Z 1 B-VG gilt als Grundsatz, dass der Versicherungsträger im Rahmen der im § 148 ASVG geregelten Beziehungen zu den landesgesundheitsfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern nach dem ASVG gleichgestellt ist.
-(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 6,83 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,00 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40006250","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2999,7 +2999,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40094749","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 161","id":"NOR40102016","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -3012,7 +3012,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 100 Abs. 3 gilt entsprechend.
 (3) Der Versicherungsträger kann Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Der Versicherungsträger kann Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 151) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
-(5) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 6,83 € und höchstens 17,38 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten.
+(5) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,00 € und höchstens 17,81 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR40022096","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
