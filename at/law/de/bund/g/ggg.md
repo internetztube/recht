@@ -328,8 +328,8 @@ Bewertung einzelner Streitigkeiten
 ## Art. 1 § 29a
 <!-- {"label":"Art. 1 § 29a","id":"NOR40100034","since":"2009-01-01"} -->
 
-VIII. Abschriftgebühr im Strafverfahren
-§ 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 45 Abs. 2 und § 45a StPO bleiben unberührt.
+**VIII. Abschriftgebühr im Strafverfahren**
+§ 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 52 Abs. 2 und 3 StPO bleibt unberührt.
 
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR12041047","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
