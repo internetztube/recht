@@ -114,7 +114,7 @@ mündlichen Prüfungsteil abzulegen. Der mündliche Prüfungsteil gibt den Aussc
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40090954","since":"2007-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40103100","since":"2009-01-01","amended_by":"BGBl. II Nr. 467/2008"} -->
 
 Anrechnung auf die Grundausbildung
 § 10. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Juli 2006 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
@@ -122,8 +122,8 @@ Anrechnung auf die Grundausbildung
 - 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung,
 - 2. des Fachhochschul-Diplomstudienganges „Militärische Führung“ und
 - 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung.
-(3) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffizierslehrgang) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
-(4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffizierslehrgang) in der Verwendung Technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des technischen Dienstes.
+(3) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffiziersausbildung) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
+(4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffiziersausbildung) in der Verwendung Technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des technischen Dienstes.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40090955","since":"2007-09-01"} -->
