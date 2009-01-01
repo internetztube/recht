@@ -169,11 +169,11 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40103825","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Richteramtsprüfung
-§ 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
+**Richteramtsprüfung**
+§16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
 (2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
 (3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivilrecht und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind Sammlungen von Musterbeispielen und Formularbücher.
-(4) Folgende Gebiete der österreichischen Rechtsordnung – hinsichtlich der Z 1 bis 8 unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
+(4) Folgende Gebiete der österreichischen Rechtsordnung – hinsichtlich der Z1 bis 8 unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
 - 1. bürgerliches Recht einschließlich des Internationalen Privatrechts sowie das Arbeits- und Sozialrecht;
 - 2. Unternehmensrecht einschließlich des Wechsel- und Scheckrechts, des Immaterialgüterrechts sowie des gewerblichen Rechtsschutzes;
 - 3. Zivilverfahrensrecht einschließlich des Außerstreitverfahrens-, Exekutions-, Konkurs-, Ausgleichs- und Anfechtungsrechts;
@@ -181,9 +181,10 @@ Richteramtsprüfung
 - 5. Verfassung und innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz;
 - 6. Verfassungsrecht, die Grund- und Menschenrechte einschließlich des Gleichbehandlungs- und Antidiskriminierungsrechts, die Verfassungs- und die Verwaltungsgerichtsbarkeit sowie die Grundzüge des Verwaltungs- und des Finanzrechts;
 - 7. Dienstrecht der Richter und Staatsanwälte unter Berücksichtigung der Grundzüge des Dienstrechts der anderen Bundesbediensteten;
-- 8. Verfahrensleitung und Verhandlungsführung durch den Richter einschließlich der Gestaltung richterlicher Entscheidungen und Verfügungen, die Besorgung der Aufgaben der Staatsanwaltschaft, die Zusammenarbeit und Koordination zwischen Justiz- und Exekutivorganen sowie Opferschutzeinrichtungen und Interventionsstellen sowie die Gewaltprävention und das Gewaltschutzrecht.
+- 8. Verfahrensleitung und Verhandlungsführung durch den Richter einschließlich des adäquaten Umgangs mit besonderen Verhandlungssituationen, die Gestaltung richterlicher Entscheidungen und Verfügungen, die Besorgung der Aufgaben der Staatsanwaltschaft, die Zusammenarbeit und Koordination zwischen Justiz- und Exekutivorganen sowie Opferschutzeinrichtungen und Interventionsstellen sowie die Gewaltprävention und das Gewaltschutzrecht;
+- 9. Grundzüge des materiellen und formellen Europarechts, insbesondere Vorabentscheidungsverfahren.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
+(6) (Anm.: aufgehoben durch BGBl.I Nr.96/2007)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40048352","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -753,26 +754,26 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 <!-- {"label":"§ 66","id":"NOR40120915","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Richters**
-§66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-__________________________________________________
-in der in der Gehaltsgruppe
-Gehalts - ______________________________________
-stufe R 1a R 1b R 2 R 3
-______________________________________
-Euro
-__________________________________________________
-1 3 258,0 3 258,0 -- --
-2 3 739,3 3 739,3 -- --
-3 4 176,9 4 176,9 -- --
-4 4 614,5 4 614,5 5 139,5 --
-5 5 051,9 5 183,4 5 664,7 6 889,8
-6 5 446,0 5 577,2 6 189,8 7 502,6
-7 5 752,2 5 883,5 6 715,0 8 115,4
-8 6 014,8 6 146,1 7 196,4 9 101,6
+§66. Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+____________________________________________________
+| in der Gehaltsgruppe
+in der |_______________________________________
+Gehalts- | R 1a | R 1b | R 2 | R 3
+stufe |_________|_________|_________|_________
+| Euro
+____________|_______________________________________
+1 | 3373,7 | 3373,7 | -- | --
+2 | 3872,0 | 3872,0 | -- | --
+3 | 4325,2 | 4325,2 | -- | --
+4 | 4778,3 | 4778,3 | 5322,0 | --
+5 | 5231,2 | 5367,4 | 5865,8 | 7134,4
+6 | 5639,3 | 5775,2 | 6409,5 | 7768,9
+7 | 5956,4 | 6092,4 | 6953,4 | 8403,5
+8 | 6228,3 | 6364,3 | 7451,9 | 9424,7
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 10 059,7€,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 10 023,5€,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 11 062,8€.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 10 416,8€,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 10 379,3€,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 11 455,5€.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -1998,28 +1999,29 @@ Vizepräsident des Oberlandesgerichtes
 III Hofrat des Obersten Gerichtshofes
 Senatspräsident des Obersten Gerichtshofes
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-in der in der Gehaltsgruppe
-Gehalts- _______________________________________
-stufe I II III
-_______________________________________
-Euro
-__________________________________________________
-1 2 239,5 -- --
-2 2 474,1 -- --
-3 2 709,3 -- --
-4 2 943,9 -- --
-5 3 178,9 -- --
-6 3 414,0 -- --
-7 3 649,1 -- --
-8 3 803,2 4000,3 --
-9 4 026,4 4 235,1 4 290,0
-10 4 249,8 4 470,0 4 524,9
-11 4 473,6 4 705,0 4 995,0
-12 4 696,9 4 940,1 5 699,7
-13 4 920,2 5 174,6 5 934,6
-14 5 155,1 5 644,5 6 169,7
-15 5 390,1 6 114,2 6 404,5
-16 5 625,2 6 349,4 6 639,5
+_________________________________________________
+in der | in der Gehaltsgruppe
+Gehalts- |____________________________________
+stufe | I | II | III
+|___________|___________|____________
+| Euro
+____________|____________________________________
+1 | 2 319,0 | -- | --
+2 | 2 561,9 | -- | --
+3 | 2 805,5 | -- | --
+4 | 3 048,4 | -- | --
+5 | 3 291,8 | -- | --
+6 | 3 535,2 | -- | --
+7 | 3 778,6 | -- | --
+8 | 3 938,2 | 4 142,3 | --
+9 | 4 169,3 | 4 385,4 | 4 442,3
+10 | 4 400,7 | 4 628,7 | 4 685,5
+11 | 4 632,4 | 4 872,0 | 5 172,3
+12 | 4 863,6 | 5 115,5 | 5 902,0
+13 | 5 094,9 | 5 358,3 | 6 145,3
+14 | 5 338,1 | 5 844,9 | 6 388,7
+15 | 5 581,4 | 6 331,3 | 6 631,9
+16 | 5 824,9 | 6 574,8 | 6 875,2
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
@@ -2280,23 +2282,23 @@ in der Gehaltsstufe 16 ............................... 54,5€.
 
 **Gehalt des Staatsanwaltes**
 §190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-____________________________________________________
-in der in der Gehaltsgruppe
-Gehalts- _______________________________________
-stufe St 1 St 2 St 3
-_______________________________________
-Euro
-__________________________________________________
-1 3 459,1 -- --
-2 3 940,7 -- --
-3 4 378,2 -- --
-4 4 815,8 5 139,5 --
-5 5 253,5 5 664,7 6 889,8
-6 5 647,2 6 189,8 7 502,6
-7 5 953,5 6 715,0 8 115,4
-8 6 216,2 7 196,4 9 101,6
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß
-von 10 240,3€.
+_________________________________________________
+in der | in der Gehaltsgruppe
+Gehalts- |____________________________________
+stufe | St 1 | St 2 | St 3
+|___________|___________|____________
+| Euro
+____________|____________________________________
+1 | 3 581,9 | -- | --
+2 | 4 080,6 | -- | --
+3 | 4 533,6 | -- | --
+4 | 4 986,8 | 5 322,0 | --
+5 | 5 440,0 | 5 865,8 | 7 134,4
+6 | 5 847,7 | 6 409,5 | 7 768,9
+7 | 6 164,8 | 6 953,4 | 8 403,5
+8 | 6 436,9 | 7 451,9 | 9 424,7
+Dem Leiter der Generalprokuratur gebührt ein festes Gehalt im Ausmaß
+von 10 603,8€.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -2307,7 +2309,10 @@ von 10 240,3€.
 - 2. Gehaltsgruppe St 2:
   - a) Stellvertreter des Leiters einer Oberstaatsanwaltschaft,
   - b) Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft,
-  - c) Leiter einer Oberstaatsanwaltschaft;
+  - c) Leiter einer Oberstaatsanwaltschaft,
+  - d) Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft,
+  - e) Erster Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft,
+  - f) Leiter der Korruptionsstaatsanwaltschaft;
 - 3. Gehaltsgruppe St 3:
   - a) Stellvertreter des Leiters der Generalprokuratur,
   - b) Erste Stellvertreter des Leiters der Generalprokuratur.
@@ -2383,57 +2388,66 @@ Generalprokuratur .................................... 281,1€.
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 §197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
 ____________________________________________________________________
-Gehaltsgruppe Planstelle
-____________________________________________________________________
-Staatsanwalt für den Sprengel der
-Oberstaatsanwaltschaft (Sprengelstaatsanwalt)
-_________________________________________________
-Staatsanwalt
-I _________________________________________________
-Leiter einer staatsanwaltschaftlichen Gruppe
-(Gruppenleiter)
-_________________________________________________
-Erster Stellvertreter des Leiters einer
-Staatsanwaltschaft
-_________________________________________________
-Leiter einer Staatsanwaltschaft
-____________________________________________________________________
-Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft
-II _______________________________________________
-Erster Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft
-_________________________________________________
-Leiter einer Oberstaatsanwaltschaft
-____________________________________________________________________
-Stellvertreter des Leiters der Generalprokuratur
-III Erster Stellvertreter des Leiters der
-Generalprokuratur
+Gehaltsgruppe | Planstelle
+_________________|__________________________________________________
+| Staatsanwalt für den Sprengel der
+| Oberstaatsanwaltschaft (Sprengelstaatsanwalt)
+|__________________________________________________
+| Staatsanwalt
+|__________________________________________________
+I | Leiter einer staatsanwaltschaftlichen Gruppe
+| (Gruppenleiter)
+|__________________________________________________
+| Erster Stellvertreter des Leiters einer
+| Staatsanwaltschaft
+|__________________________________________________
+| Leiter einer Staatsanwaltschaft
+_________________|__________________________________________________
+| Stellvertreter des Leiters einer
+| Oberstaatsanwaltschaft
+|__________________________________________________
+| Erster Stellvertreter des Leiters einer
+| Oberstaatsanwaltschaft
+II |__________________________________________________
+| Leiter einer Oberstaatsanwaltschaft
+|__________________________________________________
+| Stellvertreter des Leiters der
+| Korruptionsstaatsanwaltschaft
+|__________________________________________________
+| Erster Stellvertreter des Leiters der
+| Korruptionsstaatsanwaltschaft
+|__________________________________________________
+| Leiter der Korruptionsstaatsanwaltschaft
+_________________|__________________________________________________
+| Stellvertreter des Leiters der Generalprokuratur
+III |__________________________________________________
+| Erster Stellvertreter des Leiters der
+| Generalprokuratur
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-____________________________________________________
-in der in der Gehaltsgruppe
-Gehalts- _______________________________________
-stufe I II III
-_______________________________________
-Euro
-__________________________________________________
-1 2 239,5 -- --
-2 2 474,1 -- --
-3 2 709,3 -- --
-4 2 943,9 -- --
-5 3 178,9 -- --
-6 3 414,0 -- --
-7 3 649,1 -- --
-8 3 803,2 4000,3 --
-9 4 026,4 4 235,1 4 290,0
-10 4 249,8 4 470,0 4 524,9
-11 4 473,6 4 705,0 4 995,0
-12 4 696,9 4 940,1 5 699,7
-13 4 920,2 5 174,6 5 934,6
-14 5 155,1 5 644,5 6 169,7
-15 5 390,1 6 114,2 6 404,5
-16 5 625,2 6 349,4 6 639,5
+_________________________________________________
+in der | in der Gehaltsgruppe
+Gehalts- |____________________________________
+stufe | I | II | III
+|___________|___________|____________
+| Euro
+____________|____________________________________
+1 | 2 319,0 | -- | --
+2 | 2 561,9 | -- | --
+3 | 2 805,5 | -- | --
+4 | 3 048,4 | -- | --
+5 | 3 291,8 | -- | --
+6 | 3 535,2 | -- | --
+7 | 3 778,6 | -- | --
+8 | 3 938,2 | 4 142,3 | --
+9 | 4 169,3 | 4 385,4 | 4 442,3
+10 | 4 400,7 | 4 628,7 | 4 685,5
+11 | 4 632,4 | 4 872,0 | 5 172,3
+12 | 4 863,6 | 5 115,5 | 5 902,0
+13 | 5 094,9 | 5 358,3 | 6 145,3
+14 | 5 338,1 | 5 844,9 | 6 388,7
+15 | 5 581,4 | 6 331,3 | 6 631,9
+16 | 5 824,9 | 6 574,8 | 6 875,2
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 GehG gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 GehG anzuwenden.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 GehG zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
