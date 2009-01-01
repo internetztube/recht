@@ -95,12 +95,12 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40066876","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40100640","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
-- 3. je ein Vertreter des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz, des Bundesministeriums für Finanzen, des Bundesministeriums für Gesundheit und Frauen sowie des Bundesministeriums für Wirtschaft und Arbeit,
+- 3. je ein Vertreter des Bundesministeriums für Soziales und Konsumentenschutz, des Bundesministeriums für Finanzen, des Bundesministeriums für Gesundheit, Familie und Jugend, des Bundesministeriums für Wirtschaft und Arbeit sowie das Bundeskanzleramt,
 - 4. zwei Vertreter der Bundesländer,
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
@@ -126,9 +126,9 @@ language_status: "official"
 (4) Für jedes Beiratsmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40018824","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40100641","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
 
-§ 11. (1) Beiratsmitglied kann nur sein, wer in den Nationalrat wählbar ist.
+§ 11. (1) Beiratsmitglied kann nur sein, wer in den Nationalrat wählbar ist. Bei Staatsangehörigen von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft ist vom Erfordernis der Staatsbürgerschaft abzusehen.
 (2) Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern (Ersatzmitgliedern) und den gemäß § 9 Abs. 3 beigezogenen Fachleuten gebührt für die Teilnahme an den Sitzungen des Beirates und seiner Ausschüsse der Ersatz der Reise- und Aufenthaltskosten unter Anwendung der für Schöffen und Geschworne geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136.
 
 ## § 12
@@ -185,11 +185,11 @@ als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums f�
 § 13b. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat einen Anwalt für Gleichbehandlungsfragen für Menschen mit Behinderungen (Behindertenanwalt) zu bestellen.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40066881","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 13c","id":"NOR40100644","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
 
 **Aufgaben des Behindertenanwalts**
 § 13c. (1) Der Behindertenanwalt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, oder der §§ 7a bis 7q des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung diskriminiert fühlen. Er kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten. Der Behindertenanwalt ist in Ausübung seiner Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden.
-(2) Der Behindertenanwalt kann, unbeschadet des § 19 Abs. 2 bis 6 BGStG, Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
+(2) Der Behindertenanwalt kann, unbeschadet des § 19 Abs. 2 bis 10 BGStG, Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
 (3) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten.
 
 ## § 13d
@@ -552,18 +552,19 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40066891","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 56","id":"NOR40100646","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
 
 **Vollziehung**
 § 56. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 2 bis 7 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundeskanzler;
-- 2. hinsichtlich des § 10 Abs. 1 Z 2 und des § 13d Abs. 3 die Bundesminister für soziale Sicherheit und Generationen sowie für Finanzen;
+- 2. hinsichtlich des § 10 Abs. 1 Z 2 die Bundesminister für Soziales und Konsumentenschutz, für Finanzen, für Gesundheit, Familie und Jugend, für Wirtschaft und Arbeit sowie das Bundeskanzleramt;
 - 3. hinsichtlich des § 13a Abs. 3 und des § 13d Abs. 2 die Bundesregierung;
 - 4. hinsichtlich der §§ 29 und 51 die Bundesminister für Finanzen und für Justiz;
-- 5. hinsichtlich des § 32, des Abschnittes IVa und der §§ 36 Abs. 1, 37 und 52 Abs. 1 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. hinsichtlich des § 13e Abs. 3, des § 32, des Abschnittes IVa und der §§ 36 Abs. 1, 37 und 52 Abs. 1 der Bundesminister für Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen;
 - 6. hinsichtlich § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz;
 - 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen;
 - 7. hinsichtlich des § 45 Abs. 3 (Verfassungsbestimmung) die Bundesregierung.
+- 8. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Soziales und Konsumentenschutz.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12104741","since":"1990-07-01"} -->
