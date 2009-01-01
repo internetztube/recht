@@ -290,7 +290,7 @@ diese ist mit mindestens 10vH des Grundkapitals des Konzessionärs festzusetzen;
 § 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40101227","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40101228","since":"2009-01-01","amended_by":"BGBl. I Nr. 126/2008"} -->
 
 **Spielbankbesucher**
 § 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen des § 40 Abs. 1 BWG entspricht. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
@@ -532,7 +532,7 @@ für alle weiteren Beträge .......... 80vH.
 - 6. in den Fällen der §§19 und 31.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40101259","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
+<!-- {"label":"§ 52","id":"NOR40101260","since":"2009-01-01","amended_by":"BGBl. I Nr. 126/2008"} -->
 
 Straf- und Verfahrensbestimmungen
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22.000 Euro zu bestrafen,
@@ -585,15 +585,15 @@ Straf- und Verfahrensbestimmungen
 (3) Geld, das sich in beschlagnahmten Gegenständen befindet, ist dem Veranstalter auf die Geldstrafe anzurechnen, ansonsten auszufolgen. Meldet sich der Veranstalter innerhalb eines Zeitraumes von drei Jahren nach Bestrafung oder nach selbständiger Einziehung nicht bei der Behörde, so geht das Geld in das Eigentum des Bundes über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40047187","since":"2003-12-20","amended_by":"BGBl. I Nr. 125/2003"} -->
+<!-- {"label":"§ 56","id":"NOR40101261","since":"2009-01-01","amended_by":"BGBl. I Nr. 126/2008"} -->
 
-Teilnahme an ausländischen Glücksspielen
-§ 56. (1) Verboten ist:
-- 1. Das Entgegennehmen von Einsätzen für ausländische Glücksspiele im Inland sowie die Weiterleitung solcher Einsätze aus dem Inland;
-- 2. die Bereithaltung von Einrichtungen zur Einsatzleistung an ausländischen Glücksspielen aus dem Inland oder die Ermöglichung einer solchen Einsatzleistung auf andere Art und Weise;
-- 3. die Bewerbung oder die Ermöglichung der Bewerbung ausländischer Glücksspiele.
-(2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 22 000 Euro, ansonsten mit einer Geldstrafe bis zu 3 000 Euro geahndet.
-(3) Verboten ist auch die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
+**Zulässige Werbung**
+§56. (1) Die Konzessionäre und Bewilligungsinhaber nach diesem Bundesgesetz haben bei ihren Werbeauftritten einen verantwortungsvollen Maßstab zu wahren.
+Die Einhaltung dieses verantwortungsvollen Maßstabes ist ausschließlich im Aufsichtswege durch den Bundesminister für Finanzen zu überwachen und nicht dem Klagswege nach §§1 ff UWG zugänglich. Abs.1 Satz 1 stellt kein Schutzgesetz im Sinne des §1311 ABGB dar.
+(2) Spielbanken aus Mitgliedstaaten der Europäischen Union oder Staaten des Europäischen Wirtschaftsraumes dürfen im Inland den Besuch ihrer ausländischen, in Mitgliedstaaten der Europäischen Union oder Staaten des Europäischen Wirtschaftsraumes gelegenen Betriebsstätten gemäß den Grundsätzen des Abs.1 bewerben, wenn dem Betreiber der Spielbank dafür eine Bewilligung durch den Bundesminister für Finanzen erteilt wurde. Eine solche Bewilligung ist zu erteilen, wenn der Betreiber der Spielbank dem Bundesminister für Finanzen nachgewiesen hat, dass
+- 1. die für den Betrieb der Spielbank erteilte Konzession §21 entspricht und im Konzessionserteilungsland, das ein Mitgliedstaat der Europäischen Union oder ein Staat des Europäischen Wirtschaftsraumes ist, ausgeübt wird, und
+- 2. die gesetzlichen Spielerschutzbestimmungen dieses Mitgliedstaates der Europäischen Union oder Staates des Europäischen Wirtschaftsraumes den inländischen zumindest entsprechen.
+Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs.1, kann dem Betreiber der ausländischen Spielbank die Werbung durch den Bundesminister für Finanzen untersagt werden.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR12055576","since":"1999-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
