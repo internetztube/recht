@@ -31,37 +31,19 @@ language_status: "official"
 (4) Die Jahresrechnungen sind gemäß Abs. 1 Z 2 unter Zugrundelegung der bei der letzten Erhebung der Merkmale gemäß Anlage I und II ermittelten Daten und den gemäß § 3 Z 2 erhobenen Budgetdaten zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40044700","since":"2003-08-30"} -->
+<!-- {"label":"§ 2","id":"NOR40098304","since":"2009-01-01","amended_by":"BGBl. II Nr. 150/2008"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
-- 1. Forschung und experimentelle Entwicklung: schöpferische Arbeit,
------------------------------------------
-die auf systematische Weise unter Verwendung wissenschaftlicher Methoden mit dem Ziel durchgeführt wird, den Stand des Wissens zu vermehren sowie neue Anwendungen dieses Wissens zu erarbeiten;
-- 2. Unternehmen: Unternehmen im Sinne Artikel 1 und 2 der
-------------
-Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft;
-- 3. Unternehmen im Unternehmenssektor "firmeneigener Bereich":
-----------------------------------------------------------
-Unternehmen, die schwerpunktmäßig Wirtschaftstätigkeiten gemäß der Abschnitte A bis K, M und N und O des Anhanges zur Verordnung (EWG) Nr. 3037/90 betreffend die statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten;
-- 4. Einrichtungen im Unternehmenssektor "kooperativer Bereich":
------------------------------------------------------------
-Einrichtungen, die selbständig und regelmäßig Forschung und Entwicklung für Unternehmen betreiben, unabhängig davon, ob die Einrichtung in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils tätig ist;
-- 5. Hochschulsektor: Universitäten (Institute, Kliniken und
-----------------
-sonstige universitäre Einrichtungen), die Österreichische Akademie der Wissenschaften, die Versuchsanstalten an den Höheren Technischen Bundeslehranstalten, Privatuniversitäten, Fachhochschulen und Fachhochschul-Studiengänge;
-- 6. Sektor "Staat": Bundeseinrichtungen (ohne jene des
----------------
-Hochschulsektors), Landes-, Gemeinde-, und Kammereinrichtungen, Einrichtungen von Sozialversicherungsträgern und vorwiegend von der öffentlichen Hand finanzierte und kontrollierte private Organisationen ohne Erwerbscharakter;
-- 7. Öffentlicher Sektor: Bund, Länder, Gemeinden, Kammern,
---------------------
-Sozialversicherungsträger, Forschungsförderungsfonds, Österreichische Akademie der Wissenschaften, sonstige öffentlich-rechtliche Körperschaften und Stiftungen;
-- 8. Privater gemeinnütziger Sektor: private Organisationen ohne
--------------------------------
-Erwerbscharakter, die als Nichtmarktproduzenten privaten Haushalten dienen. Ihre Hauptmittel stammen aus freiwilligen Geld- oder Sachbeiträgen, die private Haushalte in ihrer Eigenschaft als Konsumenten leisten;
-- 9. Universitäten: Universitäten gemäß Bundesgesetz über die
---------------
-Organisation der Universitäten (UOG 1993), BGBl. Nr. 805, sowie gemäß Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, und Universitäten gemäß Universitätsgesetz 2002, BGBl. I Nr. 120.
+- 1. Forschung und experimentelle Entwicklung: schöpferische Arbeit, die auf systematische Weise unter Verwendung wissenschaftlicher Methoden mit dem Ziel durchgeführt wird, den Stand des Wissens zu vermehren sowie neue Anwendungen dieses Wissens zu erarbeiten;
+- 2. Unternehmen: Unternehmen im Sinne Artikel 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft;
+- 3. Unternehmen im Unternehmenssektor „firmeneigener Bereich“: Unternehmen, die schwer-punktmäßig Wirtschaftstätigkeiten der Abschnitte A-N und P-S des Anhangs zur Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbstständig, regelmäßig und in der Absicht zur Erzielung eines Ertrags oder sonstigen wirtschaftlichen Vorteils verrichten.
+- 4. Einrichtungen im Unternehmenssektor „kooperativer Bereich“: Einrichtungen, die selbständig und regelmäßig Forschung und Entwicklung für Unternehmen betreiben, unabhängig davon, ob die Einrichtung in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils tätig ist;
+- 5. Hochschulsektor: Universitäten (Institute, Kliniken und sonstige universitäre Einrichtungen), die Österreichische Akademie der Wissenschaften, die Versuchsanstalten an den Höheren Technischen Bundeslehranstalten, Privatuniversitäten, Fachhochschulen und Fachhochschul-Studiengänge;
+- 6. Sektor „Staat“: Bundeseinrichtungen (ohne jene des Hochschulsektors), Landes-, Gemeinde-, und Kammereinrichtungen, Einrichtungen von Sozialversicherungsträgern und vorwiegend von der öffentlichen Hand finanzierte und kontrollierte private Organisationen ohne Erwerbscharakter;
+- 7. Öffentlicher Sektor: Bund, Länder, Gemeinden, Kammern, Sozialversicherungsträger, Forschungsförderungsfonds, Österreichische Akademie der Wissenschaften, sonstige öffentlich-rechtliche Körperschaften und Stiftungen;
+- 8. Privater gemeinnütziger Sektor: private Organisationen ohne Erwerbscharakter, die als Nichtmarktproduzenten privaten Haushalten dienen. Ihre Hauptmittel stammen aus freiwilligen Geld- oder Sachbeiträgen, die private Haushalte in ihrer Eigenschaft als Konsumenten leisten;
+- 9. Universitäten: Universitäten gemäß Bundesgesetz über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805, sowie gemäß Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, und Universitäten gemäß Universitätsgesetz 2002, BGBl. I Nr. 120.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40098305","since":"2008-01-01","amended_by":"BGBl. II Nr. 150/2008"} -->
@@ -152,15 +134,16 @@ Organisation der Universitäten (UOG 1993), BGBl. Nr. 805, sowie gemäß Bundesg
 § 13. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40044712","since":"2003-08-30"} -->
+<!-- {"label":"§ 14","id":"NOR40098306","since":"2009-01-01","amended_by":"BGBl. II Nr. 150/2008"} -->
 
-Verweisungen
+**Verweisungen**
 § 14. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der folgenden Fassung anzuwenden:
 - 1. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30. März 1993, S. 1 (CELEX Nr. 31993R0696);
 - 2. Verordnung (EWG) Nr. 3037/90 betreffend die statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft, ABl. Nr. L 293 vom 24. Oktober 1990, S. 1 (CELEX Nr. 31990R3037), zuletzt geändert durch Verordnung (EG) Nr. 29/2002, ABl. Nr. L 6 vom 10. Jänner 2002, S. 3 (CELEX Nr. 32002R0029);
-- 3. Bundesgesetz über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
-- 4. Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
-- 5. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Stammfassung.
+- 3. Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30. Dezember 2006, S. 1 (CELEX Nr. 32006R1893);
+- 4. Bundesgesetz über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
+- 5. Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
+- 6. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Stammfassung.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40098307","since":"2008-05-09","amended_by":"BGBl. II Nr. 150/2008"} -->
