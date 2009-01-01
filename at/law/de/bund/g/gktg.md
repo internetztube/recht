@@ -28,12 +28,12 @@ language_status: "official"
 § 2. Die tarifmäßige Gebühr enthält die Entlohnung für alle gewöhnlich mit Amtshandlungen gleicher Art verbundenen Verrichtungen und Vorarbeiten am Amtssitz des Notars einschließlich der Kanzleiarbeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40095046","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40097936","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 **Grundlage der Gebührenbemessung**
 § 3. (1) Die Gebühr wird nach dem bei der Amtshandlung ermittelten Wert des Gegenstands bemessen. Hierbei ist vom Vermögen ohne Abzug von Schulden, Barauslagen und Gebühren auszugehen. Betrifft die Amtshandlung ein Unternehmen, so ist der Gebührenbemessung der Wert des Unternehmens nach Abzug der darauf bezüglichen Schulden, mindestens aber ein Viertel des Wertes ohne Abzug dieser Schulden zugrunde zu legen; betrifft sie den Anteil eines Gesellschafters, so ist der Gebührenbemessung der Wert des Gesellschaftsanteils nach Abzug der darauf bezüglichen anteiligen Schulden, mindestens aber ein Viertel seines Wertes ohne Abzug dieser Schulden zugrunde zu legen. Bei Anteilen an einer börsenotierten Gesellschaft ist deren Verkehrswert maßgeblich.
 (2) Betrifft eine Amtshandlung nur einen Teil des Vermögens oder nur Einkünfte, so wird die Gebühr nach dem Wert dieses Teiles oder nach der Summe der Einkünfte bemessen.
-(3) Bei freiwilligen Feilbietungen ist ihr Erlös maßgebend; wenn es aber nicht zum Verkauf kommt, der halbe Ausrufspreis.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 68/2008)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40095049","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -235,15 +235,15 @@ Anm. 10: ab 1.8.2010: 10,80 Euro)
 § 21. Nimmt der Notar im Zug eines Verlassenschaftsverfahrens eine Amtshandlung zu einer im § 5 Abs. 2 genannten Zeit und unter den dort angeführten Voraussetzungen vor, so hat er außer der Gebühr nach dem § 13 Anspruch auf die Hälfte der sich nach den §§ 14 bis 17 für diese Amtshandlung, wäre sie allein vorgenommen worden, ergebenden Gebühr.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40095071","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 22","id":"NOR40097937","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 **III. Abschnitt**
 **Amtshandlungen in anderen Sachen**
 § 22. Für die nachstehenden Amtshandlungen beträgt die Gebühr die jeweils genannten Hundertsätze der sich nach dem § 13 ergebenden Gebühr:
 - 1. Errichtung eines Inventars, Verfassung einer Rechnung, eines Ausweises, Durchführung einer Vermögensteilung 40 vH;
 der § 17 letzter Halbsatz und der § 20 gelten sinngemäß;
-- 2. Vornahme einer freiwilligen Schätzung oder Feilbietung Unbeweglicher Sachen 50 vH;
-- 3. Überprüfung einer Rechnung oder eines Ausweises 15 vH.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 68/2008)
+- 3. Überprüfung einer Rechnung oder eines Ausweises . 15 vH.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40095072","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
