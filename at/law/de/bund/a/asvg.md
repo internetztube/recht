@@ -110,7 +110,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40110480","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40110919","since":"2009-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -674,7 +674,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146929","since":"2008-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146930","since":"2009-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -804,7 +804,7 @@ Der durch die Verwendung von Bestandteilen des ELSY für diese Zwecke entstehend
 (7) Der Hauptverband hat nach Maßgabe der technischen Möglichkeiten den Krankenanstalten für deren Leistungserbringung und –verrechnung auf automationsunterstütztem Weg über das elektronische Verwaltungssystem (§ 31a) durch Verwendung der ecard Auskünfte zur Feststellung von Ansprüchen der Versicherten aus der Krankenversicherung zu erteilen. Die Krankenversicherungsträger haben die für diese Auskunftserteilung notwendigen Daten (Sozialversicherungsnummer, Vorname, Familienname, Titel, Geburtsdatum, Geschlecht, leistungszuständiger Sozialversicherungsträger, Versicherungsart, Geld- oder Sachleistungsberechtigung, Versichertenkategorie, Gebührenbefreiung) bereit zu stellen. Für Fälle, in denen in der Krankenanstalt keine ecard vorgelegt wird, ist ebenfalls eine gesicherte online-Prüfungsmöglichkeit von Versicherungsansprüchen mittels der Sozialversicherungsnummer, der Europäischen Krankenversicherungskarte oder eines gleichwertigen Anspruchsnachweises vorzusehen.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40061094","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 31b","id":"NOR40110518","since":"2009-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Durchführung des ELSY**
 § 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
@@ -1185,7 +1185,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40110523","since":"2008-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40110524","since":"2009-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1414,13 +1414,13 @@ wenn eine entsprechende Vereinbarung mit dem den Beitrag einhebenden Versicherun
 (4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40094495","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 56a","id":"NOR40101937","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Beiträge während der Leistung des Präsenz- oder Ausbildungsdienstes**
 § 56a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten und seines Dienstgebers in der Krankenversicherung.
 (2) Der Bund hat an den Versicherungsträger
-- 1. einen Pauschalbetrag in der Höhe von 56,69 € sowie
-- 2. einen Zusatzbeitrag in der Höhe von 4,53 €
+- 1. einen Pauschalbetrag in der Höhe von 58,11 € sowie
+- 2. einen Zusatzbeitrag in der Höhe von 4,64 €
 monatlich für jeden Familienangehörigen gemäß § 123 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten (§ 8 Abs. 1 Z 1 lit. c) zu leisten. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der dreißigste Teil des monatlichen Pauschalbetrages (Zusatzbeitrages) gilt als auf den Tag entfallender Pauschalbetrag (Zusatzbeitrag), der siebenfache Tagespauschalbetrag (Zusatzbeitrag) gilt als auf die Woche entfallender Pauschalbetrag (Zusatzbeitrag).
 (3) Abs. 1 und 2 gelten nicht für Personen, die gemäß § 8 Abs. 1 Z 1 lit. e in der Kranken- bzw. gemäß § 8 Abs. 1 Z 5 in der Kranken- und in der Pensionsversicherung teilversichert sind. Für diese Personen gilt § 52 Abs. 3.
 
@@ -1641,12 +1641,12 @@ der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlung
 Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40094985","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 74","id":"NOR40101938","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Beiträge für Teilversicherte in der Unfallversicherung.**
 § 74. (1) Der Beitrag beläuft sich für den Kalendermonat
-- 1. bei den nach § 8 Abs. 1 Z 3 lit. a teilversicherten selbständig Erwerbstätigen auf 7,65 €;
-- 2. bei den nach § 8 Abs. 1 Z 3 lit. e, g und j teilversicherten Personen auf 1,92 €.
+- 1. bei den nach § 8 Abs. 1 Z 3 lit. a teilversicherten selbständig Erwerbstätigen auf 7,84 €;
+- 2. bei den nach § 8 Abs. 1 Z 3 lit. e, g und j teilversicherten Personen auf 1,97 €.
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (2) Der Beitrag für die nach § 8 Abs. 1 Z 3 lit. c und f teilversicherten Personen ist von einer festen kalendertagsbezogenen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung des Unfallversicherungsträgers einheitlich festzusetzen ist; sie muss sich mindestens auf 2,18 € belaufen und darf die Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreiten. Der Beitragssatz wird gleichfalls durch die Satzung des Trägers der Unfallversicherung im Rahmen des Erforderlichen einheitlich festgesetzt.
 (3) Die Beiträge sind zur Gänze zu tragen:
@@ -1657,7 +1657,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 5. für die nach § 8 Abs. 1 Z 3 lit. j teilversicherten Personen vom Bund.
 (4) Auf die Beiträge nach Abs. 1 und 2 sind die Bestimmungen des § 55 über die Dauer der Beitragspflicht, des § 59 über die Verzugszinsen, des § 62 über die Mitteilung von Beitragsrückständen und Beitragsabrechnung, der §§ 64 bis 67 über die Eintreibung und Sicherung der Beiträge sowie die sonstigen Bestimmungen über Beiträge der §§ 68 und 69 entsprechend anzuwenden.
 (5) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. h und i teilversicherten Personen hat die Allgemeine Unfallversicherungsanstalt zuzüglich zu dem aus Mitteln des Familienlastenausgleichsfonds zu leistenden Beitrag jährlich den Betrag bereitzustellen, der zur Deckung des Aufwandes der Unfallversicherung für diese Personen notwendig ist.
-(6) Als Beitrag für die nach § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich im Voraus einen Pauschbetrag in der Höhe von 19 392,02 € an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(6) Als Beitrag für die nach § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich im Voraus einen Pauschbetrag in der Höhe von 19 876,82 € an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 
 ## § 74a
 <!-- {"label":"§ 74a","id":"NOR40021934","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -1674,14 +1674,14 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40094499","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 76","id":"NOR40101939","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **3. UNTERABSCHNITT.**
 **Beiträge zur freiwilligen Versicherung.**
 **Beitragsgrundlage für Selbstversicherte in der Krankenversicherung**
 § 76. (1) Die Beitragsgrundlage für den Kalendertag beläuft sich
-- 1. für alle mit Ausnahme der in Z 2 genannten Selbstversicherten auf 147,28 €;
-- 2. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2 angehören, auf 20,54 €; an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
+- 1. für alle mit Ausnahme der in Z 2 genannten Selbstversicherten auf 150,96 €;
+- 2. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2 angehören, auf 21,05 €; an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
   - a) ein Einkommen bezieht, das den im § 49 Abs. 3 des Studienförderungsgesetzes 1992 genannten Betrag übersteigt, oder
   - b) vor dem gegenwärtigen Studium das Studium im Sinne des § 17 des Studienförderungsgesetzes 1992 gewechselt hat oder die gesamte Anspruchsdauer auf Studienbeihilfe für die Studienrichtung im Sinne des § 18 Abs. 1 und 5 des Studienförderungsgesetzes 1992 ohne wichtige Gründe (§ 19 Abs. 2 bis 4 des Studienförderungsgesetzes 1992) um mehr als vier Semester überschritten hat oder
   - c) vor dem gegenwärtigen Studium schon ein Hochschulstudium im Sinne der §§ 13 bis 15 des Studienförderungsgesetzes 1992 absolviert hat;
@@ -1699,35 +1699,35 @@ von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemes
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40094501","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 76a","id":"NOR40101940","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Beitragsgrundlage für Weiterversicherte in der Pensionsversicherung**
 § 76a. (1) Beitragsgrundlage für den Kalendertag für Weiterversicherte in der Pensionsversicherung ist der 360. Teil der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung, wenn die Pflichtversicherung das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist anstelle des 360. Teiles die Anzahl der Tage der Pflichtversicherung in diesem Kalenderjahr heranzuziehen. Hat der Versicherte Beitragszeiten der Pflichtversicherung nur im Beitragsjahr des Ausscheidens aus der Pflichtversicherung erworben, so ist dieses Beitragsjahr heranzuziehen. Die demnach in Betracht kommende Beitragsgrundlage ist mit dem sich gemäß Abs. 2 ergebenden Faktor zu vervielfachen. Hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 16a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 5; hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 18a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 4.
 (2) Der nach Abs. 1 anzuwendende Faktor ergibt sich aus der Teilung der Höchstbeitragsgrundlage des Jahres, für das die Beiträge entrichtet werden, durch die Höchstbeitragsgrundlage des Jahres, aus dem die nach Abs. 1 heranzuziehende Beitragsgrundlage stammt.
-(3) Die sich nach den Abs. 1 und 2 ergebende Beitragsgrundlage darf 21,33 € nicht unterschreiten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(3) Die sich nach den Abs. 1 und 2 ergebende Beitragsgrundlage darf 21,86 € nicht unterschreiten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (4) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach seinen wirtschaftlichen Verhältnissen gerechtfertigt erscheint, auf einer niedrigeren als der nach Abs. 1 bis 3 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter den dort angeführten Mindestbeträgen zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 bis 3 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 bis 3 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
 (5) Bei Prüfung der wirtschaftlichen Verhältnisse nach Abs. 4 ist § 76 Abs. 3 mit der Maßgabe entsprechend anzuwenden, daß an die Stelle der Beitragsgrundlage nach § 76 Abs. 1 das Dreißigfache der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) tritt.
 (6) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem Faktor zu vervielfachen, der sich aus der Teilung der Höchstbeitragsgrundlage dieses Jahres durch die Höchstbeitragsgrundlage des vorangegangenen Jahres ergibt, jedoch höchstens bis zu dem Betrag der um ein Sechstel ihres Betrages erhöhten Höchstbeitragsgrundlage in der Pensionsversicherung. Der vervielfachte Betrag ist auf Cent zu runden.
 (7) Beitragszeitraum ist der Kalendermonat, er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40094502","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 76b","id":"NOR40101941","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 Beitragsgrundlage für Selbstversicherte
-§ 76b. (1) Beitragsgrundlage für den Kalendertag ist für Selbstversicherte in der Unfallversicherung ein durch die Satzung des Versicherungsträgers festzusetzender Betrag, der sich mindestens auf 14,47 € belaufen muss und die Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreiten darf. An die Stelle des Betrages von 14,14 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+§ 76b. (1) Beitragsgrundlage für den Kalendertag ist für Selbstversicherte in der Unfallversicherung ein durch die Satzung des Versicherungsträgers festzusetzender Betrag, der sich mindestens auf 14,83 € belaufen muss und die Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreiten darf. An die Stelle des Betrages von 14,83 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (2) Monatliche Beitragsgrundlage für die in der Kranken- und Pensionsversicherung gemäß § 19a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2.
 (3) Die monatliche Beitragsgrundlage für Selbstversicherte nach § 18 beläuft sich
 - 1. für die in § 227 Abs. 1 Z 1 genannten Zeiten des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf auf das Zwanzigfache,
 - 2. für die sonstigen in § 227 Abs. 1 Z 1 genannten Zeiten auf das Zehnfache
 der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) des Kalenderjahres, für das die Beiträge entrichtet werden. Werden die Beiträge erst nach Ablauf jenes Kalenderjahres entrichtet, für das sie gelten sollen, so sind sie mit dem Produkt der Aufwertungszahlen nach dem APG bis zum Kalenderjahr der Beitragsentrichtung zu vervielfachen.
 (3a) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach § 18 besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach § 18 abweichend von Abs. 3 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§ 70 Abs. 1 letzter Satz) nicht übersteigt.
-(4) Die Beitragsgrundlage für den Kalendertag beläuft sich für Selbstversicherte in der Pensionsversicherung nach § 18a auf 32,54 €. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(4) Die Beitragsgrundlage für den Kalendertag beläuft sich für Selbstversicherte in der Pensionsversicherung nach § 18a auf 33,35 €. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (5) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung gemäß § 16a Selbstversicherte die um ein Sechstel ihres Betrages erhöhte halbe Höchstbeitragsgrundlage (§ 45 Abs. 1). Geht der Selbstversicherung gemäß § 16a eine Pflichtversicherung voran, so ist die Beitragsgrundlage für den Kalendertag gemäß § 76a Abs. 1 zu ermitteln. § 76a Abs. 4 und 5 ist anzuwenden.
 (5a) Monatliche Beitragsgrundlage für Selbstversicherte nach § 18b ist der im § 44 Abs. 1 Z 18 genannte Betrag. Überschneiden sich Zeiten einer Selbstversicherung nach § 18b mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für Selbstversicherte nach § 18b so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen die jeweils geltende monatliche Höchstbeitragsgrundlage (§ 70 Abs. 1 letzter Satz) nicht übersteigt.
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40094505","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 77","id":"NOR40104047","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen sowie ein Ergänzungsbeitrag nach § 51e zu entrichten. Die §§ 51b Abs. 1 erster Satz und 51d sind anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
@@ -2420,7 +2420,7 @@ die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, 
 Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40094988","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 122","id":"NOR40101943","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
 § 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
@@ -2440,7 +2440,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 - 4. an Personen, die gemäß § 2 Abs. 2 Z 6 KGG oder gemäß § 2 Abs. 3 KGG keinen Anspruch auf Karenzgeld oder gemäß § 79 Abs. 39 AlVG in Verbindung mit § 2 Abs. 3 KGG keinen Anspruch auf Karenzurlaubsgeld haben.
 (3) Über die Bestimmungen des Abs. 2 hinaus sind die Leistungen aus dem Versicherungsfall der Mutterschaft auch zu gewähren, wenn der Versicherungsfall nach dem Ende der Pflichtversicherung eintritt und der Beginn der 32. Woche vor dem Eintritt des Versicherungsfalles in den Zeitraum des Bestandes der beendeten Pflichtversicherung, die mindestens 13 Wochen bzw. drei Kalendermonate ununterbrochen gedauert haben muß, fällt; fallen in diesen Zeitraum auch Zeiten der Arbeitsunfähigkeit infolge Krankheit oder Zeiten eines Leistungsbezuges aus dem Versicherungsfall der Mutterschaft, so gelten solche Zeiten bei der Anwendung dieser Bestimmung als Zeiten der Pflichtversicherung. Dies gilt jedoch nicht, wenn die Pflichtversicherung auf Grund einer einvernehmlichen Lösung des Dienstverhältnisses, einer Kündigung durch die Dienstnehmerin, eines unberechtigten vorzeitigen Austrittes oder einer verschuldeten Entlassung der Dienstnehmerin geendet hat oder wenn die Dienstnehmerin aus einem dieser Gründe unmittelbar im Anschluß an einen Zeitraum des Bezuges eines Karenzgeldes nach dem KGG ihre vorherige Beschäftigung nicht wieder aufgenommen hat. Die Voraussetzung von mindestens 13 Wochen bzw. drei Kalendermonaten entfällt, wenn die Versicherte in den letzten 36 Monaten vor dem Ausscheiden aus der Pflichtversicherung mindestens zwölf Monate in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert war. Tritt in der Zeit zwischen dem Ende der Pflichtversicherung und dem Eintritt des Versicherungsfalles oder danach während der Zeit, für die Anspruch auf Leistungen aus dem Versicherungsfall der Mutterschaft besteht, der Versicherungsfall der Krankheit ein, gebühren die Leistungen aus diesem Versicherungsfall.
 (3a) Über die Bestimmungen des Abs. 2 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
-(4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 418,29 € monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 418,29 € monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 418,29 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
+(4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 428,75 € monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 428,75 € monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 428,75 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 
 ## § 123
@@ -2663,14 +2663,14 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40094991","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 136","id":"NOR40101944","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel werden vom Träger der Krankenversicherung durch Abrechnung mit den Apotheken übernommen.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,80 € zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist, soweit im Folgenden nichts anderes bestimmt wird, eine Rezeptgebühr in der Höhe von 4,90 € zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Hauptverbandes gemäß § 31 Abs. 5 Z 16 vorgesehenen Obergrenze abzusehen.
@@ -2726,14 +2726,14 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 § 140. Zeiten, für die der Anspruch auf Krankengeld gemäß § 89 oder gemäß § 143 Abs. 1 Z 1, Z 3 zweiter Halbsatz und Z 4 sowie Abs. 6 ruht, sind auf die Höchstdauer gemäß § 139 anzurechnen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40094510","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 141","id":"NOR40101945","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Höhe des Krankengeldes.**
 § 141. (1) Als gesetzliche Mindestleistung wird das Krankengeld im Ausmaß von 50 v. H. der Bemessungsgrundlage für den Kalendertag gewährt.
 (2) Ab dem 43. Tag einer mit Arbeitsunfähigkeit verbundenen Erkrankung erhöht sich das Krankengeld auf 60 v. H. der Bemessungsgrundlage für den Kalendertag.
-(3) Als satzungsmäßige Mehrleistung kann das Krankengeld von einem durch die Satzung zu bestimmenden Zeitpunkt an erhöht werden, wenn der Versicherte Angehörige im Sinne des § 123 Abs. 2, 4, 7 oder 8 hat, die sich gewöhnlich im Inland aufhalten; eine Erhöhung gebührt nicht für einen Angehörigen, der aus selbständiger oder unselbständiger Erwerbstätigkeit, aus einem Lehr- oder Ausbildungsverhältnis oder auf Grund des Bezuges von Geldleistungen aus der Sozialversicherung ausgenommen von Einkünften, die wegen des besonderen körperlichen Zustandes gewährt werden, ein Einkommen von mehr als 418,29 € monatlich bezieht. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(3) Als satzungsmäßige Mehrleistung kann das Krankengeld von einem durch die Satzung zu bestimmenden Zeitpunkt an erhöht werden, wenn der Versicherte Angehörige im Sinne des § 123 Abs. 2, 4, 7 oder 8 hat, die sich gewöhnlich im Inland aufhalten; eine Erhöhung gebührt nicht für einen Angehörigen, der aus selbständiger oder unselbständiger Erwerbstätigkeit, aus einem Lehr- oder Ausbildungsverhältnis oder auf Grund des Bezuges von Geldleistungen aus der Sozialversicherung ausgenommen von Einkünften, die wegen des besonderen körperlichen Zustandes gewährt werden, ein Einkommen von mehr als 428,75 € monatlich bezieht. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (4) Das Gesamtausmaß des erhöhten Krankengeldes darf 75 v. H. der Bemessungsgrundlage nicht übersteigen.
-(5) Abweichend von den Abs. 1 bis 4 gebührt das Krankengeld den gemäß § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten im Ausmaß von 125,36 € für den Kalendermonat. Für den Kalendertag gebührt der dreißigste Teil dieses Betrages. An die Stelle des Betrages von 125,36 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(5) Abweichend von den Abs. 1 bis 4 gebührt das Krankengeld den gemäß § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten im Ausmaß von 128,49 € für den Kalendermonat. Für den Kalendertag gebührt der dreißigste Teil dieses Betrages. An die Stelle des Betrages von 128,49 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034240","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
@@ -2883,7 +2883,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154a
-<!-- {"label":"§ 154a","id":"NOR40094511","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 154a","id":"NOR40101946","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 154a. (1) Die Krankenversicherungsträger gewähren, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 133 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -2897,7 +2897,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Der Krankenversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation einem Pensionsversicherungsträger mit dessen Zustimmung übertragen. Er hat dem Pensionsversicherungsträger in einem solchen Fall die Kosten zu ersetzen. Die beteiligten Versicherungsträger können jedoch zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Anzahl der in Betracht kommenden Fälle und die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
 (5) Die Krankenversicherungsträger haben die von ihnen jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 307c zu koordinieren und aufeinander abzustimmen.
 (6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 155 und 307d) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
-(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 6,83 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,00 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
 
 ## § 154b
 <!-- {"label":"§ 154b","id":"NOR12093641","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -2908,7 +2908,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (3) Der Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40094512","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 155","id":"NOR40101947","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **6. UNTERABSCHNITT.**
 **Maßnahmen zur Festigung der Gesundheit; Krankheitsverhütung**
@@ -2921,7 +2921,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
-(3) Werden Versicherte (Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 6,83 € und höchstens 17,38 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Krankenversicherungsträger zu entrichten.
+(3) Werden Versicherte (Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,00 € und höchstens 17,81 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Krankenversicherungsträger zu entrichten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 676/1991)
 
@@ -2976,7 +2976,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40100951","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 162","id":"NOR40104048","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG, KGG oder KBGG sowie Versicherte nach § 43 Abs. 2 KGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3156,7 +3156,7 @@ und von der/dem Erziehungsberechtigten eine Zustimmung sowie die Bestätigung ü
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40094997","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 181","id":"NOR40104049","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Bemessungsgrundlage nach festen Beträgen.**
 § 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 16 584,57 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
@@ -3177,7 +3177,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (2) Abs. 1 gilt entsprechend für die Ermittlung der Bemessungsgrundlage in den Fällen des § 176, wenn der Verletzte oder Getötete zur Zeit des Eintrittes des Versicherungsfalles in der Unfallversicherung versichert war. Wenn der Versicherungsfall in Ausübung der den Mitgliedern der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen) obliegenden Pflichten eingetreten ist, gilt im Falle einer zu diesem Zeitpunkt bestehenden Zusatzversicherung gemäß § 22a als Bemessungsgrundlage das 1½-fache des sich nach § 181 Abs. 1 jeweils ergebenden Betrages, sofern sich nicht aus der Anwendung der §§ 178 bis 181 eine höhere Bemessungsgrundlage ergibt.
 
 ## § 181b
-<!-- {"label":"§ 181b","id":"NOR40094515","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 181b","id":"NOR40104050","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Bemessungsgrundlage in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i**
 § 181b. Für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
@@ -3480,7 +3480,7 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (3) In den Fällen des Abs. 1 können außerdem berufliche und soziale Maßnahmen der Rehabilitation gewährt werden. Die §§ 198 bis 201a sind entsprechend anzuwenden.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40094516","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 212","id":"NOR40104051","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Versehrtengeld aus der Unfallversicherung.**
 § 212. (1) Der Träger der Unfallversicherung kann bis zum Ablauf eines Jahres nach dem Eintritt des Versicherungsfalles an Stelle der Versehrtenrente Versehrtengeld gewähren, wenn zu erwarten ist, daß über diese Zeit hinaus eine Versehrtenrente nicht gebührt. Besteht kein Anspruch auf Versehrtenrente, kann der Träger der Unfallversicherung für die Dauer der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit Versehrtengeld gewähren, wenn und solange der Versehrte keinen Anspruch auf Krankengeld aus der Krankenversicherung hat und keinen Arbeitsverdienst oder keine Einkünfte aus der die Versicherung begründenden Beschäftigung bezieht.
@@ -4222,7 +4222,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40094517","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 254","id":"NOR40104052","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
@@ -4523,7 +4523,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40094519","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 283","id":"NOR40104054","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Knappschaftssold, Ausmaß**
 § 283. Der Knappschaftssold beträgt monatlich 88,59 €. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
@@ -4562,7 +4562,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40094520","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 288","id":"NOR40104055","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Bergmannstreuegeld, Ausmaß.**
 § 288. (1) Das Bergmannstreuegeld beträgt für jedes volle Jahr einer Gewinnungshauertätigkeit oder ihr gleichgestellten Tätigkeit (§ 281 Abs. 3), während dessen Knappschaftssold bezogen wurde oder hätte bezogen werden können, 1 328,99 €, insgesamt jedoch höchstens das 10fache dieses Betrages. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
@@ -4654,7 +4654,7 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 § 291j. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40094521","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 292","id":"NOR40121102","since":"2009-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -4691,7 +4691,7 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (13) In den Fällen des § 100 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 8, 10 und 11 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40095332","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 293","id":"NOR40104057","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -4788,7 +4788,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen können die Pensionsversicherungsträger auch Angehörigen (§ 123) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 260), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 302 Abs. 1 Z. 1 und § 304 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40094523","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 302","id":"NOR40101951","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Medizinische Maßnahmen**
 § 302. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -4799,7 +4799,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
 (2) Die Maßnahmen nach Abs. 1 werden vom Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Pensionsversicherungsträger kann die Gewährung der von einem Krankenversicherungsträger nach Maßgabe des § 154a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Pensionsversicherungsträger hat in diesen Fällen dem Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
 (3) (Grundsatzbestimmung) Nach Art. 12 Abs. 1 Z 1 B-VG gilt als Grundsatz, dass die Unfallversicherungsträger im Rahmen der im § 148 geregelten Beziehungen zu den landesgesundheitsfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern gleichgestellt sind.
-(4) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 6,83 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(4) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,00 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
 
 ## § 303
 <!-- {"label":"§ 303","id":"NOR12093828","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -4867,7 +4867,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 8. Grundsätze für die Gewährung von Maßnahmen der Rehabilitation für die im § 300 Abs. 1 bezeichneten Pensionsbezieher.
 
 ## § 307d
-<!-- {"label":"§ 307d","id":"NOR40094525","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 307d","id":"NOR40101952","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Gesundheitsvorsorge der Pensionsversicherungsträger**
 §307d. (1) Die Pensionsversicherungsträger können unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -4881,7 +4881,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (3) Die Pensionsversicherungsträger können Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Die Pensionsversicherungsträger können Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§123) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
 (5) Der Pensionsversicherungsträger kann die Durchführung von Maßnahmen der Gesundheitsvorsorge einem Krankenversicherungsträger übertragen. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
-(6) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs.2 Z1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 6,83€ und höchstens 17,38€ pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1.Jänner eines jeden Jahres, erstmals ab 1.Jänner 1997, die unter Bedachtnahme auf §108 Abs.6 mit der jeweiligen Aufwertungszahl (§108a Abs.1) vervielfachten Beträge. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§31 Abs.5 Z27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten.
+(6) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs.2 Z1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,00€ und höchstens 17,81€ pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1.Jänner eines jeden Jahres, erstmals ab 1.Jänner 1997, die unter Bedachtnahme auf §108 Abs.6 mit der jeweiligen Aufwertungszahl (§108a Abs.1) vervielfachten Beträge. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§31 Abs.5 Z27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten.
 
 ## § 307e
 <!-- {"label":"§ 307e","id":"NOR40021994","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -5532,7 +5532,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Die Pensionsversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) hat in den bundesgesetzlich vorgesehenen Fällen gegen Kostenersatz durch Erstattung von Befund und Gutachten in Ruhestandsversetzungsverfahren von Personen, die von der Pensionsversicherung nach diesem Bundesgesetz ausgenommen sind, mitzuwirken.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40088193","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 351c","id":"NOR40105284","since":"2009-01-01","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Abschnitt V**
 **Aufnahme von Arzneispezialitäten in den Erstattungskodex**
@@ -5560,7 +5560,7 @@ verwendbar sind. Diese Liste samt einer Begründung für die Anführung der Arzn
 - 3. Ist abzusehen, dass bei einer Arzneispezialität trotz rechtlicher Möglichkeit in Österreich kein Generikum vorliegen wird und der Hauptverband mit dem vertriebsberechtigten Unternehmen ab diesem Zeitpunk keine Preisreduktion vereinbaren kann, so kann der Hauptverband ein Jahr davor den Wirkstoff oder die Wirkstoffklasse auf Empfehlung der Heilmittel-Evaluierungs-Kommission ausschreiben.
 
 ## § 351d
-<!-- {"label":"§ 351d","id":"NOR40088196","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 351d","id":"NOR40105285","since":"2009-01-01","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Entscheidung des Hauptverbandes**
 § 351d. (1) Der Hauptverband hat über den Antrag auf Aufnahme in den gelben oder grünen Bereich des Erstattungskodex innerhalb von 90 Tagen (wird auch über den Preis entschieden, innerhalb von 180 Tagen) ab Antragstellung auf Grundlage der Empfehlung der Heilmittel-Evaluierungs-Kommission zu entscheiden. Der Fristenlauf wird gehemmt, wenn die vom vertriebsberechtigten Unternehmen vorzulegenden Unterlagen (zB Studien, Gutachten usw.) nicht, nicht vollständig oder nicht in der aktuellen Fassung vorgelegt werden.
@@ -5568,7 +5568,7 @@ verwendbar sind. Diese Liste samt einer Begründung für die Anführung der Arzn
 (3) Ist ein Verfahren abgeschlossen, so ist der Hauptverband zur Entscheidung über einen neuerlichen Antrag hinsichtlich ein und der selben Arzneispezialität erst dann verpflichtet, wenn das vertriebsberechtigte Unternehmen dem Hauptverband das Vorliegen wesentlicher neuer Erkenntnisse nachweist.
 
 ## § 351e
-<!-- {"label":"§ 351e","id":"NOR40049793","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 351e","id":"NOR40105286","since":"2009-01-01","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Änderung der Verschreibbarkeit, Preiserhöhung**
 § 351e. (1) Das vertriebsberechtigte Unternehmen kann die Änderung der Verschreibbarkeit seiner im gelben und grünen Bereich des Erstattungskodex angeführten Arzneispezialität (entweder allgemein oder nur für bestimmte Verwendungen) fordern. Der Hauptverband entscheidet über den Antrag (einschließlich des Preises) innerhalb von 180 Tagen.
@@ -5618,7 +5618,7 @@ Die Beisitzer(innen) sowie jeweils ein(e) Stellvertreter(in) werden von der Bund
 - 2. seine Pflichten nicht erfüllt oder nicht in der Lage ist, seine Pflichten zu erfüllen.
 
 ## § 351i
-<!-- {"label":"§ 351i","id":"NOR40088202","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 351i","id":"NOR40105289","since":"2009-01-01","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Aufgaben der Unabhängigen Heilmittelkommission**
 § 351i. (1) Die Unabhängige Heilmittelkommission entscheidet
@@ -7269,7 +7269,7 @@ Für die Berechnung der Zusatzbeiträge und des Ergänzungsbeitrages in der Kran
 (2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40094528","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 502","id":"NOR40101953","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
 
 **Begünstigte Erwerbung von Anwartschaften und Ansprüchen.**
 § 502. (1) Zeiten einer aus den Gründen des § 500 veranlaßten Untersuchungshaft, Verbüßung einer Freiheitsstrafe, Anhaltung oder Arbeitslosigkeit, ferner Zeiten der Ausbürgerung (§ 501 Abs. 1) gelten für Personen, die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226, Ersatzzeiten gemäß §§ 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz, BGBl. Nr. 290/1961, erworben haben, als Pflichtbeitragszeiten mit der höchstzulässigen Beitragsgrundlage, und zwar in der Pensions(renten)versicherung, in der der Versicherte vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit oder Ausbürgerung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Pflichtbeitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Zeiten der Arbeitslosigkeit gelten auch Zeiten einer nachweisbaren Arbeitslosigkeit im Ausland bis zum ersten Antritt einer Beschäftigung im Ausland, soweit sie nicht das Ausmaß von zwei Jahren übersteigen. Solche als Pflichtbeitragszeiten geltende Zeiten sind beitragsfrei zu berücksichtigen. Amtlich bestätigte Zeiten des Militärdienstes in der bewaffneten Macht einer der alliierten Armeen in der Zeit vom 26. August 1939 bis 31. Dezember 1948 sind in sozialversicherungsrechtlicher Hinsicht geleistetem Wehrdienst gleichzustellen. § 228 Abs. 1 Z. 1 ist mit der Maßgabe anzuwenden, daß für begünstigte Personen (§ 500) das Erfordernis der österreichischen Staatsbürgerschaft entfällt. Zeiten der Auswanderung gemäß Abs. 4 bis 31. März 1959 gelten ab Vollendung des 15. Lebensjahres der in Betracht kommenden Person als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt, und zwar in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt.
@@ -7279,7 +7279,7 @@ Für die Berechnung der Zusatzbeiträge und des Ergänzungsbeitrages in der Kran
 - 3. wenn weder eine Versicherungszeit nach Z 1 noch eine Versicherungszeit nach Z 2 vorhanden ist, der Pensionsversicherung der Angestellten.
 (2) Personen, denen in ihren Anwartschaften oder Ansprüchen aus der Pensionsversicherung ein Nachteil dadurch erwächst, daß der früher der Angestelltenversicherung angehörende Versicherte aus einem der im § 500 genannten Gründe nur eine invalidenversicherungspflichtige Beschäftigung ausüben durfte, können für die Zeit einer solchen Beschäftigung, längstens aber für die Zeit bis 31. Dezember 1945, durch Nachzahlung von Beiträgen Steigerungsbeträge in der Pensionsversicherung der Angestellten erwerben. Für die Abstattung der nachzuzahlenden Beiträge sind Teilzahlungen zu bewilligen, wenn dem Antragsteller die Zahlung in einem Betrage nach seiner wirtschaftlichen Lage nicht zugemutet werden kann. Teilbeträge, die bei Eintritt des Versicherungsfalles noch nicht abgestattet sind, können nach diesem Zeitpunkt entrichtet werden; Steigerungsbeträge aus nachentrichteten Beiträgen werden nach Abstattung der Beiträge gewährt. Für Versicherte, die als Pflichtbeitragszeiten geltende Zeiten gemäß Abs. 1 nachweisen, entfällt die Pflicht zur Nachzahlung der Beiträge; die Bestimmungen des Abs. 1 dritter Satz sind entsprechend anzuwenden.
 (3) Personen, denen in ihren Anwartschaften oder Ansprüchen aus der Pensionsversicherung der Angestellten dadurch ein Nachteil erwächst, daß sie aus einem der im § 500 genannten Gründe eine angestelltenversicherungspflichtige Beschäftigung mit einer niedrigeren Beitragsgrundlage als in der letzten vorangegangenen angestelltenversicherungspflichtigen Beschäftigung ausgeübt haben, können für die Dauer der ersteren Beschäftigung, längstens jedoch für die Zeit bis 31. Dezember 1945, den Unterschied auf die Beiträge nachzahlen, die zur Angestelltenversicherung bei Fortdauer der vorangegangenen Beschäftigung nach den in dieser zuletzt erzielten Einkommen entfallen wären. Abs. 2 zweiter bis letzter Satz gelten entsprechend.
-(4) Personen, die in der im § 500 angeführten Zeit aus einem der dort angeführten Gründe ausgewandert sind und die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226 oder Ersatzzeiten gemäß § 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz zurückgelegt haben, können für die Zeiten der Auswanderung, längstens aber für die Zeit bis 31. März 1959, Beiträge nachentrichten. Die nachzuentrichtenden Beiträge belaufen sich für jeden Monat der Auswanderung auf 28,00 €; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1989, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. § 227 Abs. 4 ist sinngemäß mit der Maßgabe anzuwenden, daß die Beitragsentrichtung bei der Pensionsversicherungsanstalt zu erfolgen hat, wenn bei keinem Versicherungsträger Versicherungszeiten erworben worden sind. Für die Abstattung der nachzuzahlenden Beiträge gilt Abs. 2 zweiter bis letzter Satz entsprechend.
+(4) Personen, die in der im § 500 angeführten Zeit aus einem der dort angeführten Gründe ausgewandert sind und die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226 oder Ersatzzeiten gemäß § 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz zurückgelegt haben, können für die Zeiten der Auswanderung, längstens aber für die Zeit bis 31. März 1959, Beiträge nachentrichten. Die nachzuentrichtenden Beiträge belaufen sich für jeden Monat der Auswanderung auf 28,70 €; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1989, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. § 227 Abs. 4 ist sinngemäß mit der Maßgabe anzuwenden, daß die Beitragsentrichtung bei der Pensionsversicherungsanstalt zu erfolgen hat, wenn bei keinem Versicherungsträger Versicherungszeiten erworben worden sind. Für die Abstattung der nachzuzahlenden Beiträge gilt Abs. 2 zweiter bis letzter Satz entsprechend.
 (5) Abs. 4 gilt entsprechend auch für Personen, die sich nach dem 9. Mai 1945 in Österreich aufgehalten haben und danach ausgewandert sind, sofern diese Auswanderung aus Gründen, auf die der (die) Betreffende keinen Einfluß hatte, nicht früher möglich war und sie nicht später als am 31. Dezember 1949 erfolgt ist.
 (6) Abs. 1 und 4 gelten auch für Personen, die vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit, Ausbürgerung oder Auswanderung aus Gründen, auf die der (die) Betreffende keinen Einfluß hatte, keine Beitragszeiten gemäß § 226 oder Ersatzzeiten gemäß den §§ 228 und 229 zurückgelegt haben, sofern der (die) Betreffende am 12. März 1938 seinen (ihren) Wohnsitz im Gebiet der Republik Österreich hatte und, in den Fällen des Abs. 4, spätestens am 12. März 1938 geboren wurde. Eine solche Nachentrichtung, soweit sie für die Zeiten der Auswanderung erfolgt, ist unbeschadet des Abs. 1 letzter Satz frühestens für Zeiten nach der Vollendung des 15. Lebensjahres der in Betracht kommenden Person zulässig.
 (7) Bei der Anwendung der Vorschriften der Abs. 1 bis 5 gilt § 228 Abs. 1 Z 3 mit der Maßgabe, daß Schuljahre, die aus einem der im § 500 genannten Gründe abgebrochen werden mußten, als vollendet gelten. Zeiten des Besuches einer mittleren oder höheren Schule oder einer Hochschule im Ausland zwischen dem 4. März 1933 und dem 31. März 1959 sind für begünstigte Personen (§ 500) den Zeiten im Sinne des § 227 Abs. 1 Z 1 bzw. § 228 Abs. 1 Z 3 gleichzustellen.
@@ -7596,7 +7596,7 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
 ## § 522k
-<!-- {"label":"§ 522k","id":"NOR40094529","since":"2008-01-01","amended_by":"BGBl. II Nr. 359/2007"} -->
+<!-- {"label":"§ 522k","id":"NOR40104058","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
 
 **Witwenrente aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939.**
 § 522k. (1) Anspruch auf Witwenrente aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenrente hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
