@@ -25,13 +25,13 @@ language_status: "official"
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078352","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40103820","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Aufnahmeerfordernisse
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
 - 1. die österreichische Staatsbürgerschaft;
 - 2. die volle Handlungsfähigkeit;
-- 3. die uneingeschränkte persönliche und fachliche Eignung für die mit der Ausübung des richterlichen Amtes verbundenen Aufgaben;
+- 3. die uneingeschränkte persönliche und fachliche Eignung einschließlich der erforderlichen sozialen Fähigkeiten (§ 14 Abs. 2) für die mit der Ausübung des richterlichen Amtes verbundenen Aufgaben;
   - 4. a) die Zurücklegung des rechtswissenschaftlichen Magister- oder Diplomstudiums nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
@@ -87,15 +87,15 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 § 8. Wird der Richteramtsanwärter zu einer Strafe verurteilt, die den Verlust des Amtes kraft Gesetzes nach sich zieht, so ist vom Präsidenten des Oberlandesgerichtes die Dienstentlassung zu vollziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40048346","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40103822","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-II. ABSCHNITT
-Ausbildung des Richteramtsanwärters
-Dauer und Ablauf des Ausbildungsdienstes
+**II. ABSCHNITT**
+**Ausbildung des Richteramtsanwärters**
+**Dauer und Ablauf des Ausbildungsdienstes**
 § 9. (1) Der Ausbildungsdienst dauert vier Jahre; wird die Richteramtsprüfung nicht innerhalb dieses Zeitraumes erfolgreich abgelegt, verlängert sich der Ausbildungsdienst bis zur erfolgreichen Ablegung der Richteramtsprüfung.
-(2) Der Ausbildungsdienst ist beim Bezirksgericht, beim Gerichtshof erster Instanz, bei einer Staatsanwaltschaft, bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen sowie bei einem Rechtsanwalt oder bei einem Notar oder bei der Finanzprokuratur zu leisten.
+(2) Der Ausbildungsdienst ist beim Bezirksgericht, beim Gerichtshof erster Instanz, bei einer Staatsanwaltschaft, bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen, bei einem Rechtsanwalt oder bei einem Notar oder bei der Finanzprokuratur sowie bei einer Opferschutz- oder Fürsorgeeinrichtung zu leisten.
 (3) Ein Teil des Ausbildungsdienstes kann beim Oberlandesgericht, beim Obersten Gerichtshof, beim Bundesministerium für Justiz und bei einer Dienststelle für Bewährungshilfe (§ 24 Abs. 2 des Bewährungshilfegesetzes 1969, BGBl. Nr. 146) geleistet werden.
-(4) Der Ausbildungsdienst beim Bezirksgericht und beim Gerichtshof erster Instanz hat mindestens je ein Jahr, der Ausbildungsdienst bei der Staatsanwaltschaft und beim Rechtsanwalt (oder beim Notar oder bei der Finanzprokuratur) mindestens je fünf Monate und der Ausbildungsdienst bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen mindestens drei Wochen zu dauern. Der Ausbildungsdienst beim Oberlandesgericht, beim Obersten Gerichtshof und beim Bundesministerium für Justiz darf jeweils die Dauer von sechs Monaten, der Ausbildungsdienst bei einer Dienststelle für Bewährungshilfe die Dauer von vier Wochen nicht überschreiten.
+(4) Der Ausbildungsdienst beim Bezirksgericht und beim Gerichtshof erster Instanz hat mindestens je ein Jahr, der Ausbildungsdienst bei der Staatsanwaltschaft und beim Rechtsanwalt (oder beim Notar oder bei der Finanzprokuratur) mindestens je fünf Monate, der Ausbildungsdienst bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen mindestens drei Wochen und der Ausbildungsdienst bei einer Opferschutz- oder Fürsorgeeinrichtung mindestens zwei Wochen zu dauern. Der Ausbildungsdienst beim Oberlandesgericht, beim Obersten Gerichtshof und beim Bundesministerium für Justiz darf jeweils die Dauer von sechs Monaten, der Ausbildungsdienst bei einer Dienststelle für Bewährungshilfe die Dauer von vier Wochen nicht überschreiten.
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
@@ -151,12 +151,12 @@ Dauer und Ablauf des Ausbildungsdienstes
 (2) Die Zeit einer Herabsetzung der Auslastung nach § 76a oder einer Teilauslastung nach dem MSchG oder nach dem VKG zählt bei der Berechnung der Dauer des Ausbildungsdienstes und der im § 9 Abs. 4 festgelegten Mindest- und Höchstdauer von Ausbildungsstationen nur zur Hälfte.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40048349","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40103823","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Übungskurse zur Ausbildung
+**Übungskurse zur Ausbildung**
 § 14. (1) Beim Oberlandesgericht, erforderlichenfalls auch beim Gerichtshof erster Instanz sind Übungskurse zur Ausbildung der Richteramtsanwärter einzurichten.
-(2) Die Übungskurse sollen den Richteramtsanwärter in Stand setzen, seine Rechtskenntnisse praktisch zu verwerten, seine Fähigkeit, Rechtsfälle mündlich und schriftlich darzustellen und zu entscheiden, fördern und sein Verständnis für die gesellschaftlichen und wirtschaftlichen Zusammenhänge und ihre Bedeutung für die Rechtsanwendung wecken.
-(3) Dem Richteramtsanwärter ist im Rahmen von Kursen, Seminaren, Exkursionen und Übungen Gelegenheit zu geben, auch die für den Richter unerläßlichen Kenntnisse auf den Gebieten der Kriminologie, der Rede-, Gesprächs- und Verhandlungstechnik, der Vernehmungstaktik, der Soziologie, der forensischen Medizin, der Psychologie, der Psychiatrie und der automationsunterstützten Datenverarbeitung sowie auf kulturellem, technischem, volkswirtschaftlichem und betriebswirtschaftlichem Gebiet zu erwerben.
+(2) Die Übungskurse sollen den Richteramtsanwärter in Stand setzen, seine Rechtskenntnisse praktisch zu verwerten, seine Fähigkeit, Rechtsfälle mündlich und schriftlich darzustellen und zu entscheiden, fördern, seine sozialen Fähigkeiten (z. B. Kritik-, Konflikt-, Kommunikations- und Teamfähigkeit) stärken und sein Verständnis für die gesellschaftlichen und wirtschaftlichen Zusammenhänge und ihre Bedeutung für die Rechtsanwendung wecken.
+(3) Dem Richteramtsanwärter ist im Rahmen von Kursen, Seminaren, Exkursionen und Übungen Gelegenheit zu geben, auch die für den Richter unerläßlichen Kenntnisse auf den Gebieten der Kriminologie, der Rede-, Gesprächs- und Verhandlungstechnik, der Vernehmungstaktik, des Verhaltens im Parteienverkehr, der Kommunikation, des Konflikt- und Zeitmanagements, der Soziologie, der forensischen Medizin, der Psychologie, der Psychiatrie und der automationsunterstützten Datenverarbeitung sowie auf kulturellem, technischem, volkswirtschaftlichem und betriebswirtschaftlichem Gebiet zu erwerben.
 (4) Soweit es mit dem Ausbildungszweck und den dienstlichen Interessen vereinbar ist, ist dem Richteramtsanwärter auch Gelegenheit zu geben, an Aus- und Fortbildungsveranstaltungen anderer Behörden, Anstalten und Organisationen teilzunehmen.
 (5) An den in Abs. 1 bis 3 aufgezählten Veranstaltungen haben auch Richteramtsanwärter mit Herabsetzung der Auslastung oder mit Teilauslastung teilzunehmen. Soweit die Teilnahme an diesen Veranstaltungen die auf Grund der Herabsetzung der Auslastung oder der Teilauslastung vorgesehene dienstliche Anwesenheit des Richteramtsanwärters übersteigt, hat innerhalb der nächsten zehn Wochen ein Ausgleich zu erfolgen.
 
@@ -167,7 +167,7 @@ Dauer und Ablauf des Ausbildungsdienstes
 § 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40103824","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 16","id":"NOR40103825","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Richteramtsprüfung
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
@@ -570,16 +570,16 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40093724","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 54","id":"NOR40103826","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Gesamtbeurteilung
+**Gesamtbeurteilung**
 § 54. (1) Bei der Dienstbeschreibung sind zu berücksichtigen:
 - 1. Umfang und Aktualität der fachlichen Kenntnisse, insbesondere der zur Amtsführung notwendigen Vorschriften;
 - 2. die Fähigkeiten und die Auffassung;
 - 3. der Fleiß, die Ausdauer, Gewissenhaftigkeit, Verläßlichkeit, Entschlußkraft und Zielstrebigkeit;
-- 4. die Kommunikationsfähigkeit und die Eignung für den Parteienverkehr;
+- 4. die sozialen Fähigkeiten (§ 14 Abs. 2), die Kommunikationsfähigkeit und die Eignung für den Parteienverkehr;
 - 5. die Ausdrucksfähigkeit (schriftlich und mündlich) in der deutschen Sprache und, sofern es für den Dienst erforderlich ist, die Kenntnis von Fremdsprachen;
-- 6. das Verhalten im Dienst, insbesondere das Verhalten gegenüber Vorgesetzten, Mitarbeitern und Parteien, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten;
+- 6. das sonstige Verhalten im Dienst, insbesondere gegenüber Vorgesetzten, Mitarbeitern und Parteien, sowie das Verhalten außerhalb des Dienstes, sofern Rückwirkungen auf den Dienst eintreten;
 - 7. bei Richtern, die auf eine leitende Planstelle ernannt sind oder bei denen die Ernennung auf eine solche Planstelle in Frage kommt, die Eignung hiefür;
 - 8. der Erfolg der Verwendung.
 (2) Besondere, für die Dienstbeschreibung entscheidende Umstände sind ausdrücklich anzuführen.
@@ -607,15 +607,15 @@ Gesamtbeurteilung
 § 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40093725","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 57","id":"NOR40103827","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-VI. ABSCHNITT
-Pflichten
-Allgemeine Pflichten
-§ 57. (1) Der Richter ist der Republik Österreich zur Treue verpflichtet und hat die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Er hat sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, die Pflichten seines Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die bei Gericht anhängigen Angelegenheiten so rasch wie möglich zu erledigen.
-(2) Soweit sich der Richter nicht in Ausübung seines richterlichen Amtes befindet, hat er den dienstlichen Anordnungen seiner Vorgesetzten Folge zu leisten und bei deren Durchführung die ihm anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
-(3) Der Richter hat sich im und außer Dienst vorwurfsfrei zu benehmen und alles zu unterlassen, was das Vertrauen in die richterlichen Amtshandlungen oder die Achtung vor dem Richterstande schmälern könnte. Es ist ihm verboten, einer ausländischen, politische Zwecke verfolgenden Gesellschaft anzugehören.
-(4) Auch im Ruhestand ist der Richter zu einer dem Standesansehen angemessenen Haltung verpflichtet.
+**VI. ABSCHNITT**
+**Pflichten**
+**Allgemeine Pflichten**
+§ 57. (1) Richter und Staatsanwälte sind der Republik Österreich zur Treue verpflichtet und haben die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Sie haben sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, die Pflichten ihres Amtes gewissenhaft, unparteiisch und uneigennützig zu erfüllen und die ihnen übertragenen Amtsgeschäfte so rasch wie möglich zu erledigen.
+(2) Befinden sich Richter nicht in Ausübung ihres richterlichen Amtes oder sind Richter und Staatsanwälte nicht sonst in Besorgung der übertragenen Amtsgeschäfte weisungsfrei gestellt, haben sie den dienstlichen Anordnungen ihrer Vorgesetzten Folge zu leisten und dabei die ihnen anvertrauten Interessen des Dienstes nach bestem Wissen und Können wahrzunehmen.
+(3) Richter und Staatsanwälte haben sich im und außer Dienst so zu verhalten, dass das Vertrauen in die Rechtspflege sowie das Ansehen ihrer Berufsstände nicht gefährdet wird.
+(4) Auch im Ruhestand haben Richter und Staatsanwälte das Standesansehen angemessen zu wahren.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12094610","since":"1988-01-01","amended_by":"BGBl. Nr. 641/1987"} -->
@@ -750,7 +750,7 @@ Allgemeine Pflichten
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120916","since":"2007-12-29","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40120915","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Richters**
 §66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -795,36 +795,36 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40093727","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 67","id":"NOR40103829","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Gehalt des Richteramtsanwärters
-§ 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 2 128,0 € und
-- 2. für Richteramtsanwärter mit Prüfung 2 186,1 €. § 66 Abs. 3 erster Satz ist anzuwenden.
+§67. Das Gehalt beträgt
+- 1. für Richteramtsanwärter ohne Prüfung 2 203,5€ und
+- 2. für Richteramtsanwärter mit Prüfung 2 263,7€. §66 Abs.3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40093729","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 68","id":"NOR40103830","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Dienstzulage
-§ 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
+**Dienstzulage**
+§68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind ........ 131,3 €,
+Richterplanstellenanteile systemisiert sind ........ 136,0€,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind .... 192,6 €,
+drei ganze Richterplanstellen systemisiert sind .... 199,4€,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind .... 297,5 €,
+zehn ganze Richterplanstellen systemisiert sind .... 308,1€,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ...... 350,2 €,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 446,4 €,
-6. Vizepräsident eines Gerichtshofes erster Instanz ... 297,5 €,
+20 ganze Richterplanstellen systemisiert sind ...... 362,6€,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 462,2€,
+6. Vizepräsident eines Gerichtshofes erster Instanz ... 308,1€,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist ............ 822,6 €,
+soweit er nicht unter Z8 angeführt ist ............ 851,8€,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien .......................................... 1 023,9 €,
-9. Vizepräsident eines Oberlandesgerichtes ............ 752,7 €.
+Wien .......................................... 1 060,2€,
+9. Vizepräsident eines Oberlandesgerichtes ............ 779,4€.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -903,26 +903,26 @@ Wien .......................................... 1 023,9 €,
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40093733","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 72","id":"NOR40103831","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Urlaubsausmaß
-§ 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
+**Urlaubsausmaß**
+§72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
 - 1. 200 Stunden bei Richteramtsanwärtern,
 - 2. 200 Stunden bei einer Dienstzeit von weniger als 14 Jahren,
 - 3. 216 Stunden bei einer Dienstzeit von 14 oder mehr Jahren und
 - 4. 240 Stunden bei einer Dienstzeit von 21 oder mehr Jahren und für die Richter der Gehaltsgruppen R 3 und III sowie für die Richter mit festem Gehalt.
-(2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli.
-(3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1. Juli erreicht, wenn sie vor Ablauf des dem 1. Juli folgenden 30. September vollendet wird.
+(2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1.Juli.
+(3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1.Juli erreicht, wenn sie vor Ablauf des dem 1.Juli folgenden 30.September vollendet wird.
 (4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
 (5) Der Anspruch auf Erholungsurlaub vermindert sich für jenes Kalenderjahr, in das Zeiten
 - 1. eines Karenzurlaubes oder einer Karenz,
 - 2. einer Außerdienststellung,
-- 3. einer Dienstfreistellung gemäß § 75d Abs. 2 oder § 75e Abs. 1 Z 2 oder
+- 3. einer Dienstfreistellung gemäß §75d Abs.2 oder §75e Abs.1 Z2 oder
 - 4. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
 fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
-(6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
-(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
-(8) Fällt während der Zeit des Erholungsurlaubes ein gesetzlicher Feiertag auf einen Samstag, so besteht Anspruch auf einen zusätzlichen Urlaub von acht Stunden. Dieser Anspruch besteht auch dann, wenn ein Samstagfeiertag an das Ende eines mindestens fünf Arbeitstage dauernden Erholungsurlaubes anschließt.
+(6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs.4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
+(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs.4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
+(8) (Anm.: aufgehoben durch BGBl.I Nr.147/2008)
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40048391","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -939,19 +939,20 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 (3) (Anm.: Aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR40048392","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 72b","id":"NOR40103832","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Erkrankung während des Erholungsurlaubes
+**Erkrankung während des Erholungsurlaubes**
 § 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind, wenn die Erkrankung länger als drei Kalendertage gedauert hat, so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Richter durch die Erkrankung an der Ausübung seiner Tätigkeit verhindert war. § 72 Abs. 7 ist anzuwenden.
 (2) Der Richter hat der Dienststelle, die den Erholungsurlaub festlegt, nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Richter zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hindernisgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Richter ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Richter während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgte und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Richter diesen Verpflichtungen in zumutbarer Zeit und Weise nicht nach, so ist Abs. 1 nicht anzuwenden.
 (3) Erkrankt ein Richter, der während eines Erholungsurlaubes eine dem Erholungszwecke des Urlaubes widersprechende Erwerbstätigkeit ausübt, so ist Abs. 1 nicht anzuwenden, wenn die Erkrankung mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für den Richter, der infolge eines Unfalles dienstunfähig war.
+(5) Die Abs. 1 und 2 gelten auch für die notwendige Pflege eines Angehörigen gemäß § 75c Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12094633","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+<!-- {"label":"§ 73","id":"NOR40103833","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Verfall des Erholungsurlaubes
-§ 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
+**Verfall des Erholungsurlaubes**
+§73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40031349","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -984,19 +985,20 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40060471","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 75a","id":"NOR40103834","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
+**Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte**
 § 75a. (1) Die Zeit eines Karenzurlaubes ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
 (2) Abweichend von Abs. 1 ist die Zeit eines Karenzurlaubes für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
 - 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
 - 2. wenn der Karenzurlaub
-  - a) zur Ausbildung des Richters für seine dienstliche Verwendung oder
-  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
-  - c) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
-  - d) zur Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten) oder
-  - e) zur Begründung eines Dienstverhältnisses zu einer anderen inländischen Gebietskörperschaft, zu einem inländischen Gemeindeverband oder zu einer vergleichbaren Einrichtung eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist,
-gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfasste Karenzurlaube insgesamt höchstens drei Jahre.
+  - a) zur Ausbildung des Richters oder Staatsanwalts für seine dienstliche Verwendung gewährt worden ist: höchstens drei Jahre;
+  - b) zur
+    - aa) Begründung eines Dienstverhältnisses gemäß den §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
+    - bb) Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten) oder
+    - cc) Begründung eines Dienstverhältnisses zu einer anderen inländischen Gebietskörperschaft, zu einem inländischen Gemeindeverband oder zu einer vergleichbaren Einrichtung eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist,
+gewährt worden ist: insgesamt höchstens fünf Jahre;
+  - c) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, gewährt worden ist: höchstens zehn Jahre.
 (3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
 (4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
@@ -1017,18 +1019,19 @@ gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf J
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR40089120","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 75c","id":"NOR40103835","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Pflegefreistellung
-§ 75c. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+**Pflegefreistellung**
+§75c. (1) Der Richter hat - unbeschadet des §74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
-(2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
-(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr sechs Werktage nicht übersteigen.
-(4) Darüber hinaus besteht - unbeschadet des § 74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von weiteren sechs Werktagen im Kalenderjahr, wenn der Richter
-- 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des §15d Abs.2 Z1 bis 4 MSchG für diese Pflege ausfällt.
+(2) Als nahe Angehörige im Sinne des Abs.1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
+(3) Die Pflegefreistellung nach Abs.1 darf im Kalenderjahr sechs Werktage nicht übersteigen.
+(4) Darüber hinaus besteht - unbeschadet des §74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von weiteren sechs Werktagen im Kalenderjahr, wenn der Richter
+- 1. den Anspruch auf Pflegefreistellung nach Abs.1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
-(5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
+(5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs.4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach §71 Abs.3 angetreten werden.
+(6) Die Dauer einer Urlaubsunterbrechung gemäß §72b Abs.5 ist auf das Ausmaß nach den Abs.3 und 4 anzurechnen.
 
 ## § 75d
 <!-- {"label":"§ 75d","id":"NOR40031350","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1966,7 +1969,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40120925","since":"2007-12-29","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 168","id":"NOR40120924","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 §168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2025,11 +2028,11 @@ __________________________________________________
 (8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40093738","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 168a","id":"NOR40103841","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Begünstigungen für ehemals politisch Verfolgte
-§ 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 326,1 €.
+**Begünstigungen für ehemals politisch Verfolgte**
+§168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
+(2) Einem Richter, der dem im Abs.1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 337,7€.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2060,30 +2063,29 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40093739","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 169a","id":"NOR40103842","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 358,6 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+**Dienstalterszulage der Richter der Gehaltsgruppen I bis III**
+§169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 371,3€. Die §§8 und 10 des Gehaltsgesetzes1956 und §66 Abs.5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40093740","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 170","id":"NOR40103843","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Leistungsstrukturzulage für bestimmte Richter der
-Gehaltsgruppen I und II
-§ 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
+**Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
+§170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 .............................. 109,3 €,
-in der Gehaltsstufe 11 .............................. 100,7 €,
-in der Gehaltsstufe 12 ............................... 91,9 €,
-in der Gehaltsstufe 13 ............................... 83,3 €,
-in der Gehaltsstufe 14 ............................... 74,6 €,
-in der Gehaltsstufe 15 ............................... 65,7 €,
-in der Gehaltsstufe 16 ............................... 56,8 €,
+in der Gehaltsstufe 10 .............................. 113,2€,
+in der Gehaltsstufe 11 .............................. 104,3€,
+in der Gehaltsstufe 12 ............................... 95,2€,
+in der Gehaltsstufe 13 ............................... 86,3€,
+in der Gehaltsstufe 14 ............................... 77,2€,
+in der Gehaltsstufe 15 ............................... 68,0€,
+in der Gehaltsstufe 16 ............................... 58,8€,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ............................... 78,8 €,
-in der Gehaltsstufe 14 ............................... 70,2 €,
-in der Gehaltsstufe 15 ............................... 61,3 €,
-in der Gehaltsstufe 16 .............................. 52,6 €.
+in der Gehaltsstufe 13 ............................... 81,6€,
+in der Gehaltsstufe 14 ............................... 72,7€,
+in der Gehaltsstufe 15 ............................... 63,5€,
+in der Gehaltsstufe 16 ............................... 54,5€.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2117,12 +2119,12 @@ in der Gehaltsstufe 16 .............................. 52,6 €.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40093744","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 173","id":"NOR40103844","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **4. Teil**
 **Sonderbestimmungen für Staatsanwälte**
 **Staatsanwälte**
-§ 173. Die bei den Staatsanwaltschaften ernannten und ständig tätigen Staatsanwälte sowie die in § 205 genannten Organe arbeiten selbständig und in eigener Verantwortung im Rahmen der Weisungen ihrer Vorgesetzten. Die Staatsanwälte sind der Republik Österreich zur Treue verpflichtet und haben die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten. Sie haben sich mit voller Kraft und allem Eifer dem Dienst zu widmen, sich fortzubilden, und die Pflichten ihres Amtes so rasch wie möglich, gewissenhaft, unparteiisch und uneigennützig zu erfüllen.
+§ 173. Die bei den Staatsanwaltschaften ernannten und ständig tätigen Staatsanwälte sowie die in § 205 genannten Organe arbeiten selbständig und in eigener Verantwortung im Rahmen der Weisungen ihrer Vorgesetzten.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40093745","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2132,42 +2134,22 @@ in der Gehaltsstufe 16 .............................. 52,6 €.
 (2) Die Nichterfüllung des Erfordernisses einer einjährigen Praxis gemäß Abs. 1 kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40093746","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 175","id":"NOR40103845","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Planstellen und Amtstitel
+**Planstellen und Amtstitel**
 § 175. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
-Planstelle Amtstitel
-____________________________________________________________________
-1. Staatsanwalt für den Sprengel der Staatsanwalt
-Oberstaatsanwaltschaft
-(Sprengelstaatsanwalt)
-____________________________________________________________________
-2. Staatsanwalt Staatsanwalt
-____________________________________________________________________
-3. Leiter einer staatsanwaltschaftlichen Staatsanwalt
-Gruppe (Gruppenleiter)
-____________________________________________________________________
-4. Erster Stellvertreter des Leiters Erster Staatsanwalt
-der Staatsanwaltschaft
-____________________________________________________________________
-5. Leiter der Staatsanwaltschaft Leitender Staatsanwalt
-____________________________________________________________________
-6. Stellvertreter des Leiters der Oberstaatsanwalt
-Oberstaatsanwaltschaft
-____________________________________________________________________
-7. Erster Stellvertreter des Leiters Erster
-der Oberstaatsanwalt Oberstaatsanwaltschaft
-____________________________________________________________________
-8. Leiter der Oberstaatsanwaltschaft Leitender
-Oberstaatsanwalt
-____________________________________________________________________
-9. Stellvertreter des Leiters der Generalanwalt
-Generalprokuratur
-____________________________________________________________________
-10. Erster Stellvertreter des Erster Generalanwalt
-Leiters der Generalprokuratur
-____________________________________________________________________
-11. Leiter der Generalprokuratur Generalprokurator
+| Planstelle | Amtstitel |
+| 1. | Staatsanwalt für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwalt) | Staatsanwalt |
+| 2. | Staatsanwalt | Staatsanwalt |
+| 3. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) | Staatsanwalt |
+| 4. | Erster Stellvertreter des Leiters der Staatsanwaltschaft | Erster Staatsanwalt |
+| 5. | Leiter der Staatsanwaltschaft und Leiter der Korruptionsstaatsanwaltschaft | Leitender Staatsanwalt |
+| 6. | Stellvertreter des Leiters der Oberstaatsanwaltschaft, Erster Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft, Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft | Oberstaatsanwalt |
+| 7. | Erster Stellvertreter des Leiters der Oberstaatsanwaltschaft | Erster Oberstaatsanwalt |
+| 8. | Leiter der Oberstaatsanwaltschaft | Leitender Oberstaatsanwalt |
+| 9. | Stellvertreter des Leiters der Generalprokuratur | Generalanwalt |
+| 10. | Erster Stellvertreter des Leiters der Generalprokuratur | Erster Generalanwalt |
+| 11. | Leiter der Generalprokuratur | Generalprokurator |
 (2) Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Staatsanwälten,
 - 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
@@ -2226,9 +2208,9 @@ ____________________________________________________________________
 (5) Die Mitglieder der Personalkommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40093752","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 181","id":"NOR40103847","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-§ 181. (1) Die Personalkommission beim Bundesministerium für Justiz ist mit Wirkung vom 1. Juli auf die Dauer von jeweils zwei Jahren einzurichten. Sie ist zur Erstattung des Vorschlages für die Besetzung der Planstellen des Leiters der Oberstaatsanwaltschaft und des Leiters der Generalprokuratur zuständig.
+§ 181. (1) Die Personalkommission beim Bundesministerium für Justiz ist mit Wirkung vom 1. Juli auf die Dauer von jeweils fünf Jahren einzurichten. Sie ist zur Erstattung des Vorschlages für die Besetzung der Planstellen des Leiters der Oberstaatsanwaltschaft und des Leiters der Generalprokuratur zuständig.
 (2) Die Personalkommissionen bei der Generalprokuratur und bei der Oberstaatsanwaltschaft sind auf Dauer einzurichten.
 (3) Die Personalkommission bei der Generalprokuratur ist zur Erstattung des Vorschlages für die Besetzung der Planstellen bei der Generalprokuratur mit Ausnahme der Planstelle des Leiters der Generalprokuratur zuständig.
 (4) Die Personalkommission bei der Oberstaatsanwaltschaft ist zur Erstattung des Vorschlages für die Besetzung der gemäß § 177 Abs. 3 vom Leiter der Oberstaatsanwaltschaft auszuschreibenden Planstellen zuständig.
@@ -2294,7 +2276,7 @@ ____________________________________________________________________
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40120932","since":"2008-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 190","id":"NOR40120931","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Staatsanwaltes**
 §190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -2343,27 +2325,27 @@ von 10 240,3€.
 (2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 3.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40093763","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 192","id":"NOR40103849","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Dienstzulage
-§ 192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
+**Dienstzulage**
+§192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
 1. Leiter einer staatsanwaltschaftlichen
-Gruppe (Gruppenleiter) ............................... 236,3 €,
+Gruppe (Gruppenleiter) ............................... 244,7€,
 2. Erster Stellvertreter des Leiters einer
-Staatsanwaltschaft ................................... 297,5 €,
+Staatsanwaltschaft ................................... 308,1€,
 3. Leiter einer Staatsanwaltschaft, der nicht
-unter Z 4 oder 5 angeführt ist, ...................... 621,3 €,
+unter Z4 oder 5 angeführt ist, ...................... 643,4€,
 4. a) Leiter einer Staatsanwaltschaft am Sitz eines
-Oberlandesgerichtes, soweit er nicht unter Z 5
+Oberlandesgerichtes, soweit er nicht unter Z5
 angeführt ist,
 b) Leiter der Staatsanwaltschaft Klagenfurt,
-c) Leiter der Staatsanwaltschaft Salzburg ............ 822,6 €,
-5. Leiter der Staatsanwaltschaft Wien ................. 1 023,9 €,
+c) Leiter der Staatsanwaltschaft Salzburg ............ 851,8€,
+5. Leiter der Staatsanwaltschaft Wien ................. 1 060,2€,
 6. Erster Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ............................... 752,7 €,
-7. Leiter einer Oberstaatsanwaltschaft ................... 96,4 €,
+Oberstaatsanwaltschaft ............................... 779,4€,
+7. Leiter einer Oberstaatsanwaltschaft ................... 99,8€,
 8. Erster Stellvertreter des Leiters der
-Generalprokuratur .................................... 271,5 €.
+Generalprokuratur .................................... 281,1€.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40093764","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2396,7 +2378,7 @@ Generalprokuratur .................................... 271,5 €.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40120935","since":"2008-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 197","id":"NOR40120934","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 §197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2461,10 +2443,10 @@ __________________________________________________
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40093769","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 198","id":"NOR40103851","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
-§ 198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 358,6 €. Die §§ 8 und 10 GehG sind sinngemäß anzuwenden.
+§198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 371,3€. Die §§8 und 10 GehG sind sinngemäß anzuwenden.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40093770","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2488,24 +2470,23 @@ Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40093771","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 200","id":"NOR40103852","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Leistungsstrukturzulage für bestimmte Staatsanwälte der
-Gehaltsgruppen I und II
-§ 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
+Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II
+§200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 1. den Staatsanwälten der Gehaltsgruppe I
-in den Gehaltsstufen 6 bis 10 ............ 109,3 €,
-in der Gehaltsstufe 11 ................... 100,7 €,
-in der Gehaltsstufe 12 .................... 91,9 €,
-in der Gehaltsstufe 13 .................... 83,3 €,
-in der Gehaltsstufe 14 .................... 74,6 €,
-in der Gehaltsstufe 15 .................... 65,7 €,
-in der Gehaltsstufe 16 .................... 56,8 €,
+in den Gehaltsstufen 6 bis 10 ............ 113,2€,
+in der Gehaltsstufe 11 ................... 104,3€,
+in der Gehaltsstufe 12 .................... 95,2€,
+in der Gehaltsstufe 13 .................... 86,3€,
+in der Gehaltsstufe 14 .................... 77,2€,
+in der Gehaltsstufe 15 .................... 68,0€,
+in der Gehaltsstufe 16 .................... 58,8€,
 2. den Staatsanwälten der Gehaltsgruppe II
-in den Gehaltsstufen 10 bis 13 ............ 78,8 €,
-in der Gehaltsstufe 14 .................... 70,2 €,
-in der Gehaltsstufe 15 .................... 61,3 €,
-in der Gehaltsstufe 16 .................... 52,6 €.
+in den Gehaltsstufen 10 bis 13 ............ 81,6€,
+in der Gehaltsstufe 14 .................... 72,7€,
+in der Gehaltsstufe 15 .................... 63,5€,
+in der Gehaltsstufe 16 .................... 54,5€.
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
@@ -2550,6 +2531,15 @@ in der Gehaltsstufe 16 .................... 52,6 €.
 - 5. der Oberste Gerichtshof für die Mitglieder der Generalprokuratur und die Leiter sowie die Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften und die in § 205 genannten Staatsanwälte.
 (2) § 120 gilt mit der Maßgabe, dass für einen Staatsanwalt auch ein Staatsanwalt des Dienst- oder Ruhestandes als Verteidiger beigezogen oder bestellt werden kann.
 
+## § 204a
+<!-- {"label":"§ 204a","id":"NOR40103853","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+
+**Korruptionsstaatsanwaltschaft**
+§204a. (1) Die Korruptionsstaatsanwaltschaft gilt als Staatsanwaltschaft im Sprengel der Oberstaatsanwaltschaft Wien.
+(2) Abweichend von §192 und von §199 gebührt
+- 1. dem Leiter der Korruptionsstaatsanwaltschaft in der Gehaltsgruppe St 2 eine Dienstzulage gemäß §192 Z5, in der Gehaltsgruppe II eine Dienstzulage gemäß §199 Abs.2 Z4,
+- 2. dem Ersten Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft in der Gehaltsgruppe St 2 eine Dienstzulage gemäß §192 Z2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß §199 Abs.5 Z2.
+
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40093776","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
@@ -2567,9 +2557,10 @@ in der Gehaltsstufe 16 .................... 52,6 €.
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40093777","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 206","id":"NOR40103854","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind § 4, § 4a, § 22, § 65 und § 78e BDG 1979.
+**Ergänzende Bestimmungen**
+§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40103855","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
@@ -2708,12 +2699,12 @@ mit 1. Jänner 2002.
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40093717","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"Art. 2a","id":"NOR40103818","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Artikel IIa
-Staatsanwälte
-(1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
-(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme des § 58a, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76e bis 76g, der VIII. Abschnitt, § 111 sowie der 3. Teil mit Ausnahme des § 170b.
+**ArtikelIIa**
+**Staatsanwälte**
+(1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art.90a des Bundes-Verfassungsgesetzes genannten Organe.
+(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§26 und 32b, der IV. Abschnitt, §52, der VI. Abschnitt mit Ausnahme der §§57 und 58a, der VII. Abschnitt mit Ausnahme der §§68a, 72 und 76e bis 76g, der VIII. Abschnitt, §111 sowie der 3. Teil mit Ausnahme des §170b.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40048341","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
