@@ -194,13 +194,13 @@ Weiterbesuch der Volks-, Haupt- oder Sonderschule im 9. Schuljahr
 (2) Schüler, die nach Erfüllung ihrer allgemeinen Schulpflicht den Polytechnischen Lehrgang noch nicht besucht haben, sind - ohne Rücksicht darauf, ob sie das Lehrziel der Volks-, Haupt- oder Sonderschule erreicht haben - berechtigt, die Polytechnische Schule in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr zu besuchen. (BGBl. Nr. 322/1975, Art. I Z 19)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40042639","since":"2003-09-01","amended_by":"BGBl. I Nr. 57/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40042684","since":"2009-01-01","amended_by":"BGBl. I Nr. 57/2003"} -->
 
-ABSCHNITT II
-Berufsschulpflicht
-Personenkreis
+**ABSCHNITT II**
+**Berufsschulpflicht**
+**Personenkreis**
 § 20. (1) Für alle Lehrlinge im Sinne des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, sowie für Personen, die in einem Lehrberuf in besonderen selbständigen Ausbildungseinrichtungen gemäß § 30 des Berufsausbildungsgesetzes ausgebildet werden, besteht Berufsschulpflicht nach Maßgabe dieses Abschnittes.
-(2) Für Personen, die im Rahmen einer integrativen Berufsausbildung gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, ausgebildet werden, besteht nach Maßgabe der Festlegungen gemäß § 8b Abs. 8 des Berufsausbildungsgesetzes die Pflicht bzw. das Recht zum Besuch der Berufsschule.
+(2) (Anm.: tritt mit Ablauf des 31. Dezember 2008 außer Kraft)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12121427","since":"1987-05-01","amended_by":"BGBl. Nr. 161/1987"} -->
