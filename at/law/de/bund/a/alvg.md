@@ -208,12 +208,12 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR40099680","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Anwartschaft
+**Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme von Arbeitslosengeld ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft auf Arbeitslosengeld auch dann erfüllt, wenn der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war.
 (2) Bei jeder weiteren Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 12 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 28 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Die Anwartschaft ist im Falle einer weiteren Inanspruchnahme auch dann erfüllt, wenn der Arbeitslose die Anwartschaft gemäß § 14 Abs. 1 erster Satz erfüllt.
 (3) In Zeiten empfindlicher Arbeitslosigkeit kann durch Verordnung des Bundesministers für soziale Verwaltung für einzelne Berufsgruppen, in denen die Beschäftigungslage besonders ungünstig ist, bestimmt werden, daß die Anwartschaft auch dann erfüllt ist, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches auf Arbeitslosengeld im Inland insgesamt 26 Wochen arbeitslosenversicherungspflichtig beschäftigt war.
 (4) Auf die Anwartschaft sind folgende im Inland zurückgelegte oder auf Grund inländischer Rechtsvorschriften erworbene Zeiten anzurechnen:
-- a) Zeiten, die der Arbeitslosenversicherungspflicht unterlagen, sowie Zeiten der Selbstversicherung in der Arbeitslosenversicherung;
+- a) Zeiten, die der Arbeitslosenversicherungspflicht unterlagen, sowie sonstige Zeiten der Versicherung in der Arbeitslosenversicherung;
 - b) die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes, wenn innerhalb der Rahmenfrist mindestens 13 Wochen sonstige Anwartschaftszeiten liegen;
 - c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
 - d) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
@@ -222,6 +222,7 @@ Anwartschaft
 (5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist.
 (6) Die in den Abs. 4 und 5 angeführten Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
 (7) Wird nach einem Bezug von Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
+(8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR40095645","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
@@ -320,9 +321,9 @@ Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehm
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
-- a) wenn die Geltendmachung innerhalb eines Zeitraumes von drei Jahren gerechnet vom Tag des letzten Bezuges des Arbeitslosengeldes, erfolgt und
+- a) wenn die Geltendmachung innerhalb eines Zeitraumes von fünf Jahren gerechnet vom Tag des letzten Bezuges des Arbeitslosengeldes, erfolgt und
 - b) wenn, abgesehen von der Anwartschaft, die Voraussetzungen für den Anspruch erfüllt sind.
-Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
+Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 15 und gemäß § 81 Abs. 10 und 8.
 (2) Der Anspruch auf Fortbezug des Arbeitslosengeldes ist nicht gegeben, wenn der Arbeitslose die Voraussetzungen für eine neue Anwartschaft erfüllt.
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
@@ -488,7 +489,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 ## Art. 2 § 32
 <!-- {"label":"Art. 2 § 32","id":"NOR40100363","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Kranken- und Pensionsversicherung für Arbeitslose
+**Kranken- und Pensionsversicherung für Arbeitslose**
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
 - 1. der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder
 - 2. der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG
@@ -500,7 +501,7 @@ zu widmen, sind im Fall der Z 1 für längstens sechs Monate und im Fall der Z 2
 - 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
 zu tragen und jährlich im Nachhinein abzurechnen.
 (5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
-(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH, im Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
+(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR40099685","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
@@ -511,7 +512,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 § 33. (1) Arbeitslosen, die den Anspruch auf Arbeitslosengeld oder Übergangsgeld erschöpft haben, kann auf Antrag Notstandshilfe gewährt werden.
 (2) Notstandshilfe ist nur zu gewähren, wenn der (die) Arbeitslose der Vermittlung zur Verfügung steht (§ 7 Abs. 2 und 3) und sich in Notlage befindet.
 (3) Notlage liegt vor, wenn dem Arbeitslosen die Befriedigung der notwendigen Lebensbedürfnisse unmöglich ist.
-(4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Übergangsgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
+(4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb von fünf Jahren nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Übergangsgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 und gemäß § 81 Abs. 10.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 103/2001)
 
 ## Art. 2 § 34
@@ -587,8 +588,8 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 ## Art. 2 § 37
 <!-- {"label":"Art. 2 § 37","id":"NOR40099687","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
-Fortbezug der Notstandshilfe
-§ 37. Wenn der Arbeitslose den Bezug der Notstandshilfe unterbricht, kann ihm innerhalb von drei Jahren, gerechnet vom Tag des letzten Bezuges der Notstandshilfe, der Fortbezug der Notstandshilfe gewährt werden, sofern er die sonstigen Bedingungen für die Gewährung der Notstandshilfe erfüllt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
+**Fortbezug der Notstandshilfe**
+§ 37. Wenn der Arbeitslose den Bezug der Notstandshilfe unterbricht, kann ihm innerhalb von fünf Jahren, gerechnet vom Tag des letzten Bezuges der Notstandshilfe, der Fortbezug der Notstandshilfe gewährt werden, sofern er die sonstigen Bedingungen für die Gewährung der Notstandshilfe erfüllt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 und gemäß § 81 Abs. 10.
 
 ## Art. 2 § 38
 <!-- {"label":"Art. 2 § 38","id":"NOR12098204","since":"1977-12-22"} -->
@@ -656,7 +657,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
-(5) Abweichend von Abs. 1 beträgt der Krankenversicherungbeitrag in den Jahren 2005 bis 2007 7,5 vH, im Jahr 2008 7,65 vH der bezogenen Leistung.
+(5) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH der bezogenen Leistung.
 
 ## Art. 2 § 43
 <!-- {"label":"Art. 2 § 43","id":"NOR12112134","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
