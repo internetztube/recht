@@ -1,0 +1,83 @@
+---
+title: "Rücklagen-Verordnung"
+short: "Rücklagen-Verordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 462/2008"
+source_id: "20006133"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Rücklagen-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40103061","since":"2009-01-01"} -->
+
+**Rücklagenbildung**
+§1. (1) Sind nach Ablauf eines Finanzjahres die tatsächlichen Ausgaben niedriger als die gemäß §78 Abs.2 BHG verfügbaren Ausgaben, so kann der Differenzbetrag als Rücklage gebildet und in späteren Finanzjahren vom haushaltsleitenden Organ ausgegeben werden. Dasselbe gilt für Ausgaben, die im Zusammenhang mit Einnahmen gemäß §2 Abs.4 bis 7 stehen.
+(2) Die Differenzbeträge der einzelnen Rücklagen werden durch den Bundesminister für Finanzen ermittelt und nicht voranschlagswirksam ausgewiesen. Die Ermittlung erfolgt auf Ebene der Voranschlagsansätze, wenn erforderlich auf Ebene von Voranschlagsposten.
+(3) Bei der Ermittlung der Untergliederungs-Rücklage (§2 Abs.2) sind auszuklammern:
+- 1. Ausgaben nach Maßgabe zweckgebundener Einnahmen sowie nach Maßgabe der Einnahmen von der EU;
+- 2. Variable Ausgaben gemäß §12a Abs.2 Z2 BHG;
+- 3. Gebundene Ausgaben;
+- 4. Mittel gemäß §17 Abs.5a BHG;
+- 5. Ausgaben, die zu einer gemäß §17a BHG flexibilisierten Organisationseinheit gehören;
+- 6. Mehrausgaben in der vom Bundesminister für Finanzen gemäß §41 Abs.6 Z6 BHG genehmigten Höhe.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40103062","since":"2009-01-01"} -->
+
+**Rücklagenarten**
+§2. (1) Es sind folgende Rücklagen vorgesehen:
+- 1. Untergliederungs-Rücklage (§53 Abs.1 und 5 BHG);
+- 2. Variable Ausgaben-Rücklage (§53 Abs.2 BHG);
+- 3. EU-Einnahmen-Rücklage (§53 Abs.3 BHG);
+- 4. Zweckgebundene Einnahmen-Rücklage (§53 Abs.4 BHG);
+- 5. Flexibilisierungs-Rücklage (§17a Abs.4 BHG).
+(2) Sind nach Ablauf eines Finanzjahres die Ausgaben einer Untergliederung niedriger als die verfügbaren, so kann der Differenzbetrag in späteren Finanzjahren ohne Beschränkung auf einen bestimmten Verwendungszweck vom haushaltsleitenden Organ ausgegeben werden.
+(3) Sind nach Ablauf eines Finanzjahres die variablen Ausgaben einer Untergliederung niedriger als die verfügbaren, so kann der Differenzbetrag in späteren Finanzjahren unter Aufrechterhaltung des Verwendungszweckes vom haushaltsleitenden Organ ausgegeben werden. Die variablen Ausgaben sind gesondert von den übrigen Ausgaben vorzusehen.
+(4) Mehreinnahmen von der EU, denen keine dementsprechenden Mehrausgaben gegenüberstehen, sind im jeweiligen Finanzjahr im Sinne von §38 Abs.1 BHG zu verwenden und können die Rücklagen erhöhen, wobei die Zweckbestimmung erhalten bleibt. Dasselbe gilt für nicht durch Zahlung in Anspruch genommene Teile jener veranschlagten Einnahmen, die Organe des Bundes von der EU erhalten.
+(5) Durch Zahlungen nicht in Anspruch genommene zweckgebundene Einnahmen (§17 Abs.5 BHG) sind im jeweiligen Finanzjahr im Sinne von §38 Abs.1 BHG zu verwenden und erhöhen die Rücklagen, wobei die Zweckbestimmung erhalten bleibt.
+(6) Ergeben sich im laufenden Finanzjahr tatsächliche Mehreinnahmen, die auf Grund bundesfinanzgesetzlicher Ermächtigungen für Mehrausgaben herangezogen werden dürfen, so sind diese Mehreinnahmen den Rücklagen gleichzuhalten, wobei die nicht voranschlagswirksame Rücklagenermittlung schon vor Ende des Finanzjahres erfolgen kann. Durch Zahlung nicht in Anspruch genommene Mehreinnahmen sind im jeweiligen Finanzjahr im Sinne von §38 Abs.1 BHG zu verwenden und erhöhen die Rücklage gemäß Abs.2.
+(7) Durch Zahlung nicht in Anspruch genommene Geldmittel, die aufgrund spezieller Rechtsvorschriften auf Sonderkonten des Bundes veranlagt werden, sind innerhalb der jeweiligen Rücklage (Abs.1) jedenfalls gesondert zu erfassen und auszuweisen. Die Zweckbestimmung bleibt erhalten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40103063","since":"2009-01-01"} -->
+
+**Rücklagenermittlung**
+§3. (1) Die Reihenfolge der Ermittlung ist so vorzunehmen, dass zuerst die Rücklagen gemäß §2 Abs.1 Z2 bis 5 festzustellen sind und dann die Rücklage der jeweiligen Untergliederung.
+(2) Die Ermittlung der Rücklagen darf nach Maßgabe des §53 BHG bis zum 30.Jänner des folgenden Finanzjahres vorgenommen werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40103064","since":"2009-01-01"} -->
+
+**Rücklagennachweis**
+§4. (1) Die ermittelten Rücklagen sind unter gesonderten siebenstelligen Kennzahlen nachzuweisen, für die die Konten des Kontenplanes des Bundes nicht heranzuziehen sind.
+(2) Die Rücklagen-Kennzahl hat in der ersten und zweiten Stelle die Rubrik und die Untergliederung, in der dritten Stelle die Art der Rücklage anzugeben, die vierte Stelle steht für eine weitere Detailgliederung der Rücklagenart zur Verfügung und kann bei Bedarf nach einer einheitlichen Auswertung (beispielsweise im Zusammenhang mit Forschung und Entwicklung oder Infrastruktur) vom Bundesminister für Finanzen in geeigneter Weise (wie insbesondere im Rahmen der Durchführungsbestimmungen zum jährlichen Bundesfinanzgesetz) vorgegeben werden. Die fünfte bis siebente Stelle kann als laufende Nummer bei den einzelnen Rücklagenarten verwendet werden.
+(3) Für die Rücklagenart (dritte Stelle der Kennzahlen) sind folgende Kennziffern zu verwenden:
+- 1 für Untergliederungs-Rücklage;
+- 2 für variable Ausgaben-Rücklage;
+- 3 für EU-Einnahmen-Rücklage;
+- 4 für zweckgebundene Einnahmen-Rücklage;
+- 5 für Flexibilisierungs-Rücklage.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40103065","since":"2009-01-01"} -->
+
+**Verständigung vom Rücklagenstand**
+§5. Die Rücklagen sind vom Bundesminister für Finanzen nach Arten (§2 Abs.1) und innerhalb dieser in der jeweiligen Detailgliederung auszuweisen. Darüber hinaus sind für jede Rücklageart der bis zum 30.Jänner des folgenden Finanzjahres ermittelte Stand sowie der Stand des Vorjahres und die Veränderung zum Vorjahr auszuweisen. Der Bundesminister für Finanzen hat diesen Ausweis jeweils unverzüglich den haushaltsleitenden Organen und dem Rechnungshof - diesem nur, soweit ihm dieser Ausweis nicht ohnedies bereits unmittelbar im Wege automatisierter Verfahren zugänglich ist - zu übermitteln.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40103066","since":"2009-01-01"} -->
+
+**Rücklagenverwendung**
+§6. (1) Werden Rücklagen im Laufe eines Finanzjahres für Mehrausgaben benötigt, hat das haushaltsleitende Organ einen entsprechenden Antrag für überplanmäßige Ausgaben an den Bundesminister für Finanzen zu stellen. In diesem Antrag sind jedenfalls die siebenstellige Kennzahl der jeweiligen Rücklage sowie der jeweilige Voranschlagsansatz, bei dem die Inanspruchnahme der Rücklage erfolgt, anzugeben. Die Änderung des Rücklagenstandes durch die Verwendung der Rücklage ist durch den Bundesminister für Finanzen laufend festzuhalten und bei der Ermittlung des Rücklagenstandes nach Ablauf des Finanzjahres zusammenfassend zu berücksichtigen.
+(2) Die Inanspruchnahme der Rücklagen gemäß §2 Abs.7 hat voranschlagswirksam zu erfolgen. Alle übrigen Mehrausgaben, die durch die Verwendung von Rücklagen getätigt werden, sind durch Mehreinnahmen aus Kreditoperationen zu bedecken.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40103067","since":"2009-01-01"} -->
+
+**Inkrafttreten**
+§7. Diese Verordnung tritt am 1.Jänner 2009 in Kraft und ist erstmals bei der Ermittlung der Rücklagen für das Finanzjahr 2009 anzuwenden.
