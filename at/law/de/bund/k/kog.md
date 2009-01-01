@@ -130,10 +130,10 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 (4) Darüber hinaus ist es Aufgabe der RTR-GmbH im Rahmen des Kompetenzzentrums unter der gemeinsamen Verantwortung der Geschäftsführer der Fachbereiche Rundfunk und Telekommunikation bereichsübergreifende Analysen, Publikationen und Fachveranstaltungen, insbesondere zu Fragen der Konvergenz der Branchen Rundfunk und Telekommunikation durchzuführen. Die Finanzierung dieser Tätigkeiten hat anteilig entsprechend dem Verhältnis der branchenspezifischen Gesamtaufwendungen zueinander zu erfolgen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40063561","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 9a","id":"NOR40105928","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Digitalisierungsfonds, Ziele, Aufbringung der Mittel**
-§ 9a. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards im Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 6,75 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Dieser Betrag verändert sich ab dem Jahr 2007 um jenen Betrag, um den sich der für die Finanzierung des Fachbereichs Rundfunk in § 10a Abs. 1 angeführte Betrag von 0,75 Millionen Euro jährlich durch die Veränderung des Verbraucherpreisindex vermindert oder erhöht (§10a Abs. 1 letzter Satz). Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Digitalisierungsfonds“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
+§ 9a. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards in Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 0,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Digitalisierungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
 (2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 9b bis 9e in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 
 ## § 9b
@@ -223,6 +223,76 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 - 2. durch Tod,
 - 3. durch Abberufung,
 - 4. durch Verzicht auf die Funktion.
+
+## § 9i
+<!-- {"label":"§ 9i","id":"NOR40105930","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Fonds zur Förderung des nichtkommerziellen Rundfunks**
+§ 9i. (1) Zur Förderung des privaten nichtkommerziellen Rundfunks und seiner Inhalte sind der RTR-GmbH jährlich 1 Million Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fonds zur Förderung des nichtkommerziellen Rundfunks” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieses Bundesgesetzes zu verwenden.
+(2) Die Mittel dienen der Förderung des nichtkommerziellen Rundfunks innerhalb der österreichischen Medienlandschaft sowie seiner Unterstützung in der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. Die Mittel können nach Maßgabe der zu erstellenden Richtlinien insbesondere für die Förderung des Programmangebotes durch finanzielle Unterstützung der Herstellung und Erstausstrahlung von Sendungen oder der Förderung von Projekten, welche zur Herstellung und Ausstrahlung von Sendungen führen, ferner für die Förderung der facheinschlägigen Aus- und Weiterbildung der programmgestaltenden, kaufmännischen und rundfunktechnischen Mitarbeiter von Veranstaltern oder für die Förderung der Durchführung und Verbesserung qualitativer und quantitativer Reichweitenerhebungen und vergleichbarer Datenerhebungen von oder im Auftrag von Veranstaltern verwendet werden.
+(3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem Privatradiogesetz und nichtkommerzielle Rundfunkveranstalter nach dem Privatfernsehgesetz („Veranstalter“) gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Programm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 PrTV-G oder § 8 Z 4 PrR-G ausgeschlossen wären.
+
+## § 9j
+<!-- {"label":"§ 9j","id":"NOR40105931","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Fonds zur Förderung des privaten Rundfunks**
+§ 9j. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fonds zur Förderung des privaten Rundfunks” (“Privatrundfunkfonds”) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
+(2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. § 9i Abs. 2 zweiter Satz ist anzuwenden.
+(3) Aus den Mitteln des Privatrundfunksfonds können Hörfunkveranstalter nach dem Privatradiogesetz und Rundfunkveranstalter nach dem Privatfernsehgesetz (“Veranstalter”) gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Programm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 9i Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 PrTV-G oder § 8 Z 4 PrR-G ausgeschlossen wären.
+(4) Die Förderung in Bezug auf Programme,
+- 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 PrTV-G darstellen, oder
+- 2. die nicht im Sinne von § 3 Abs. 2 FERG frei zugänglich sind, oder
+- 3. die überwiegend aus Sendungen zur Vermittlung von Erotik oder Sendungen mit Darstellungen sexueller Handlungen bestehen, oder
+- 4. für welche die Veranstalter über eine Zulassung verfügen, welche auf eine Dauer von weniger als einem Jahr befristet ist,
+ist nicht zulässig.
+
+## § 9k
+<!-- {"label":"§ 9k","id":"NOR40105932","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Richtlinien und gemeinsame Bestimmungen**
+§ 9k. (1) Die RTR-GmbH hat als Grundlage für die Vergabe der Förderungen aus den Fonds nach § 9i und § 9j jeweils eigene Richtlinien zu erstellen, die in geeigneter Weise zu veröffentlichen sind.
+(2) Die Richtlinien haben in Konkretisierung der Bestimmungen dieses Bundesgesetzes Regelungen zu enthalten über:
+- 1. Gegenstand der Förderung und Mittelvergabe, wobei insbesondere zu regeln ist, aus welchen zusätzlichen Kriterien sich die Förderfähigkeit von Inhalten ergibt. Die Richtlinien können dabei insbesondere nach den Bereichen Hörfunk und Fernsehen differenzieren;
+- 2. förderbare direkte Kosten und Gemeinkosten sowie Regelungen über die Kostenrechnungsmethoden zur anteilsmäßigen Zuordnung von Gemeinkosten;
+- 3. persönliche und sachliche Voraussetzungen (Qualifikationen) für die Gewährung von Mitteln;
+- 4. Ausmaß und Art der Förderung;
+- 5. Verfahren;
+  - a) Ansuchen (Art, Inhalt, Ausstattung der Unterlagen, Sicherstellungen) ;
+  - b) Auszahlungsmodus sowie die Möglichkeit, in berücksichtigungswürdigen Fällen eine Vorauszahlung auf eine zugesagte Inhalteförderung zu erhalten;
+  - c) Berichtslegung (Kontrollrechte), Abrechnung, Endüberprüfung;
+  - d) Einstellung und Rückforderung der Förderung;
+- 6. Vertragsmodalitäten (Förderungsverträge, Werkverträge, Dienstverträge).
+(3) Die Richtlinien können auch weitere Bestimmungen darüber enthalten, ob und gegebenenfalls welche Sendungen nicht gefördert werden.
+(4) Die Richtlinien können auch sonst an den Kosten orientierte prozentmäßige Begrenzungen des Förderungsausmaßes bestimmen sowie Regelungen darüber enthalten, welche Einnahmen von diesen Kosten in Abzug zu bringen sind. Gemeinkosten können nach einem anerkannten Kostenrechnungsverfahren den anfallenden direkten Kosten zugerechnet werden.
+(5) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach § 9i und § 9j in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den jeweils zur Verfügung gestellten Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte zu bestreiten.
+(6) Auf die Gewährung einer Förderung besteht kein Rechtsanspruch. Eine Förderung darf nur auf Grundlage eines zwischen der RTR-GmbH als Vertreterin des Bundes und dem Antragsteller abgeschlossenen Vertrags gewährt werden, welcher den gesetzlichen Vorgaben und den erlassenen Richtlinien zu entsprechen hat.
+(7) Über die Verwendung der Mittel ist von der RTR-GmbH jährlich bis 30. März des folgenden Jahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Der Bericht ist jährlich vom Bundeskanzler dem Nationalrat vorzulegen.
+(8) Bei der Verwendung der Mittel ist auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Bedacht zu nehmen. Die Geschäfte sind mit der Sorgfalt eines ordentlichen Kaufmanns zu führen.
+(9) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage für die Zwecke der Förderung zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
+
+## § 9l
+<!-- {"label":"§ 9l","id":"NOR40105933","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Fachbeirat**
+§ 9l. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus den beiden Fonds nach § 9i und § 9j und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
+(2) Die RTR-GmbH hat vor Entscheidung über ein Förderungsansuchen eine Äußerung des Beirates einzuholen, welcher zur Erfüllung der Förderungsvoraussetzungen und weiterer, in den Richtlinien aufgestellter Förderkriterien Stellung zu nehmen hat. Zu diesem Zweck kann der Fachbeirat jederzeit den Förderungswerber anhören. Der Fachbeirat hat eine begründete schriftliche Stellungnahme abzugeben.
+(3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die von der Bundesregierung für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Rundfunkbereich zu sein und über mehrjährige einschlägige Praxis zu verfügen. Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
+(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind je zur Hälfte aus den für die beiden Fonds nach § 9i und § 9j zur Verfügung stehenden Mitteln zu bestreiten.
+(5) Der Fachbeirat hat aus seiner Mitte eine/n Vorsitzende/n zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
+(6) Die Funktionsperiode der Mitglieder endet
+- 1. durch Zeitablauf,
+- 2. durch Tod,
+- 3. durch Abberufung,
+- 4. durch Verzicht auf die Funktion.
+
+## § 9m
+<!-- {"label":"§ 9m","id":"NOR40105934","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation**
+§ 9m. (1) Zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation sind der KommAustria jährlich 0,05 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung „Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation“ nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
+(2) Die KommAustria hat einer anerkannten Einrichtung der Selbstkontrolle im Bereich der kommerziellen Kommunikation in Medien im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der angefallenen Kosten jährlich einen Zuschuss im Ausmaß des in Abs. 1 genannten Betrages, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Als anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten. Das Ansuchen hat Nachweise über die in Erfüllung der Aufgaben angefallenen Kosten zu enthalten. Die KommAustria hat Richtlinien zu erstellen, die insbesondere nähere Regelungen über Form und Inhalt von Ansuchen sowie Fristen für die Einbringung derartiger Ansuchen zu enthalten haben.
+(3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene, aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
+(4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40063563","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
@@ -355,15 +425,16 @@ entfallen.
 (9) §§ 2 und 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 treten mit 1. August 2007 in Kraft.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40063570","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 17a","id":"NOR40105936","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Übergangsbestimmung**
 § 17a. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
 (2) Auf die Berechnung und Entrichtung von Finanzierungsbeiträgen für den in Abs. 1 genannten Zeitraum sowie auf von der KommAustria und vom Bundeskommunikationssenat zu führende Verfahren über die Höhe von Finanzierungsbeiträgen für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind die Bestimmungen des § 10a Abs. 3 und Abs. 11 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 anzuwenden. Aufgrund der Aufteilung und Berechnung nach Abs. 1 zu viel geleistete Finanzierungsbeiträge sind rückzuerstatten.
 (3) Unverzüglich nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 21/2005 haben die Telekom-Control-Kommission gemäß § 10 Abs. 6 und die KommAustria nach § 10a Abs. 5 für das Jahr 2005 eine Verordnung zu erlassen. Für die Berechnung und Entrichtung von Finanzierungsbeiträgen gemäß § 10a für das Jahr 2005 ist der branchenspezifische Gesamtumsatz gemäß § 10a Abs. 7 unverzüglich zu veröffentlichen. Die Höhe der Finanzierungsbeiträge sowie bereits erfolgte Vorschreibungen für das Jahr 2005 sind zu berichtigen und bei der nächstfolgenden Vorschreibung zu berücksichtigen oder es sind, sofern keine Beitragspflicht mehr besteht, die für das Jahr 2005 geleisteten Finanzierungsbeiträge rückzuerstatten. Auf Antrag hat die Telekom-Control-Kommission für den Fachbereich Telekommunikation oder die KommAustria für den Fachbereich Rundfunk hierüber mit Bescheid abzusprechen.
+(4) Für das Jahr 2009 ist die Differenz zwischen dem bereits nach § 9a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 überwiesenen Betrag und den insgesamt zur Verfügung stehenden 0,5 Millionen Euro von der RTR-GmbH per 30. Juni 2009 auf das Konto des Fernsehfilmförderungsfonds (§ 9f) zu übertragen. Anstelle des gemäß § 9a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 per 30. Juni 2009 zu überweisenden zweiten Teilbetrages ist zu diesem Datum ein zusätzlicher Betrag von 3 138 998,75 Euro auf das Konto des Fernsehfilmförderungsfonds zu überweisen. Die in § 9i Abs. 1, § 9j Abs. 1 und § 9m Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 genannten Beträge sind im Jahr 2009 per 30. Juni 2009 zu überweisen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40063571","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40105937","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Vollziehung**
-§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der §§ 9a Abs. 1 erster Satz, 9f Abs. 1 erster Satz, 10 Abs. 1 zweiter Satz und 10a Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
+§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der § 9a Abs. 1 erster Satz, § 9f Abs. 1 erster Satz, § 9i Abs. 1 erster Satz, § 9j Abs. 1 erster Satz, § 9m Abs. 1 erster Satz, § 10 Abs. 1 zweiter Satz und § 10a Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
