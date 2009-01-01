@@ -410,7 +410,7 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 (3) Hat das Gericht (die Gemeinde, § 39) die Überprüfung der von den Mietern gegen die Hauptmietzinsabrechnung der vorausgegangenen zehn Kalenderjahre erhobenen Einwendungen vorbehalten (§ 18 Abs. 3) oder stellt sich während oder nach der Durchführung der aufgetragenen Erhaltungsarbeit heraus, daß sich die veranschlagten Kosten geändert haben und daß daher die zur Finanzierung des Deckungserfordernisses bewilligte Einhebung eines erhöhten Hauptmietzinses zur Deckung eines erhöhten Aufwands nicht ausreicht oder überhöht ist, so ist auf Antrag des Vermieters, des nach § 6 Abs. 2 bestellten Verwalters oder eines Hauptmieters der zur Tilgung des Deckungserfordernisses notwendige erhöhte Hauptmietzins neu zu berechnen und für die restliche Dauer des Verteilungszeitraums dementsprechend zu erhöhen oder zu senken.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40080539","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40105101","since":"2009-01-01","amended_by":"BGBl. I Nr. 25/2009"} -->
 
 **Hauptmietzinsabrechnung**
 § 20. (1) Der Vermieter hat in übersichtlicher Form eine Abrechnung über die Einnahmen und Ausgaben eines jeden Kalenderjahres zu legen.
@@ -420,7 +420,7 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
     - aa) den jeweiligen Richtwert (§§ 3, 5 und 6 RichtWG), wenn es sich um eine Wohnung der Ausstattungskategorie A oder um eine Geschäftsräumlichkeit handelt; sofern aber bei Geschäftsräumlichkeiten erwiesen wird, daß dieser Betrag den für die Geschäftsräumlichkeit nach § 16 Abs. 1 angemessenen monatliche Hauptmietzins übersteigt, der nach § 16 Abs. 1 angemessene Hauptmietzins,
     - bb) 75 vH des jeweiligen Richtwerts, wenn es sich um eine Wohnung der Ausstattungskategorie B handelt,
     - cc) 50 vH des jeweiligen Richtwerts, wenn es sich um eine Wohnung der Ausstattungskategorie C handelt und
-    - dd) 0,66 Euro (Anm.: gemäß BGBl. II Nr. 296/2006 ab 1.9.2006: 0,73 Euro und gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 0,77 Euro) valorisiert entsprechend der Regelung des § 16 Abs. 6, wenn es sich um eine Wohnung der Ausstattungskategorie D handelt;
+    - dd) 0,66 Euro (Anm. 1) valorisiert entsprechend der Regelung des § 16 Abs. 6, wenn es sich um eine Wohnung der Ausstattungskategorie D handelt;
   - c) für Objekte des Hauses, die ein Wohnungseigentümer benützt oder vermietet, die Kategoriebeträge gemäß § 15a Abs. 3 je Quadratmeter der Nutzfläche und Monat;
   - d) für die Objekte des Hauses, die der Vermieter trotz ihrer Vermietbarkeit mehr als sechs Monate leerstehen ließ, das Eineinhalbfache des jeweils nach lit. b anzusetzenden Betrages je Quadratmeter der Nutzfläche und Monat; die sechsmonatige Frist erhöht sich um ein Jahr, wenn der Vermieter zur Anhebung des Standards eines Mietgegenstands nützliche Verbesserungen (§§ 4 oder 5 Abs. 1) durchführen ließ;
   - e) 25 vH der vom Vermieter aus der Vermietung oder Überlassung von Dach- oder Fassadenflächen des Hauses zu Werbezwecken erzielten Einnahmen;
@@ -432,10 +432,21 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
   - c) die Beträge, die vom Vermieter für die mit dem Eigentum des Hauses verbundene Vermögensteuer samt Zuschlägen entrichtet wurden;
   - d) die zur Tilgung und Verzinsung eines Förderungsdarlehens des Bundes, eines Landes oder eines öffentlich-rechtlichen Fonds oder eines von diesem geförderten Darlehens (Kredites) erforderlichen Beträge, soweit sich das Darlehen (der Kredit) nicht ausschließlich auf vom Vermieter benützte oder trotz ihrer Vermietbarkeit leerstehende Objekte beziehen;
   - e) die in § 10 Abs. 6 dritter Satz genannten Beträge;
-  - f) sofern der Vermieter in dem Kalenderjahr keine nach §§ 18 ff. erhöhten Hauptmietzinse vereinnahmt hat, vom Überschuss der Einnahmen (Z 1) über die Ausgaben (lit. a bis e) 35 vH bei Einkommensteuerpflicht oder 25 vH bei Körperschaftsteuerpflicht des Vermieters.
+  - f) die Beträge, die der Vermieter für die Erstellung eines Energieausweises nach § 2 Z 3 EAVG für das gesamte Gebäude aufgewendet hat;
+  - g) sofern der Vermieter in dem Kalenderjahr keine nach §§ 18 ff. erhöhten Hauptmietzinse vereinnahmt hat, vom Überschuss der Einnahmen (Z 1) über die Ausgaben (lit. a bis f) 35 vH bei Einkommensteuerpflicht oder 25 vH bei Körperschaftsteuerpflicht des Vermieters.
 (2) Der Unterschiedsbetrag, der sich aus der Gegenüberstellung der so ausgewiesenen Einnahmen und Ausgaben eines Kalenderjahres errechnet, ist die Mietzinsreserve oder der Mietzinsabgang des Kalenderjahres.
 (3) Der Vermieter ist verpflichtet, spätestens zum 30. Juni eines jeden Kalenderjahres die Abrechnung über das vorausgegangene Kalenderjahr an einer geeigneten Stelle im Haus zur Einsicht durch die Hauptmieter aufzulegen und den Hauptmietern in geeigneter Weise Einsicht in die Belege – bei Belegen auf Datenträgern Einsicht in Ausdrucke der Belege – zu gewähren. Auf Verlangen eines Hauptmieters sind von der Abrechnung und (oder) den Belegen auf seine Kosten Abschriften (Ablichtungen, weitere Ausdrucke) anfertigen zu lassen.
 (4) Kommt der Vermieter der in den Abs. 1 und 3 ausgesprochenen Verpflichtung zur Abrechnung und Einsichtgewährung nicht nach, so ist er auf Antrag eines Hauptmieters vom Gericht (der Gemeinde, § 39) dazu zu verhalten. Weigert er sich auch bei der mündlichen Verhandlung vor Gericht (der Gemeinde), die Mietzinsabrechnung zu legen oder die Einsicht in die Belege zu gewähren, oder erscheint er zur Verhandlung nicht, so hat das Gericht (die Gemeinde) auf Antrag eines Hauptmieters dem Vermieter unter Androhung einer Ordnungsstrafe bis zu 2 000 Euro aufzutragen, binnen einer angemessenen, 14 Tage nicht übersteigenden Frist die Abrechnung zu legen und (oder) die Einsicht in die Belege zu gewähren. Die Ordnungsstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
+(5) Wenn der Vermieter die Kosten für die Erstellung eines Energieausweises unter den Ausgaben nach Abs. 1 Z 2 verrechnet, hat er jedem Hauptmieter auf dessen Verlangen Einsicht in den Energieausweis zu gewähren und ihm gegen Ersatz der Kopierkosten eine Ablichtung desselben zur Verfügung zu stellen.
+(___________________________
+Anm. 1: gemäß BGBl. II Nr. 295/2008 ab 1.9.2008: 0,77 Euro
+gemäß BGBl. II Nr. 218/2011 ab 1.8.2011: 0,81 Euro
+gemäß BGBl. II Nr. 62/2014 ab 1.4.2014: 0,86 Euro
+gemäß BGBl. II Nr. 10/2018 ab 1.2.2018: 0,90 Euro
+gemäß BGBl. II Nr. 138/2022 ab 1.4.2022: 0,95 Euro
+gemäß BGBl. II Nr. 209/2022 ab 1.6.2022: 1,00 Euro
+gemäß BGBl. II Nr. 363/2022 ab 1.11.2022: 1,06 Euro
+gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40008322","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
