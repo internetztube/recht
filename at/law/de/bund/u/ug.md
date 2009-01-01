@@ -867,11 +867,11 @@ oder „DI“.
 (6) Universitäten gemäß § 6 Z 1 bis 15 stellen ausländischen Antragstellerinnen und Antragstellern, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zu. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Antragstellerinnen und Antragsteller auf Zulassung zum Studium zur Weiterleitung an die zuständige Universität ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der Antragstellerin oder dem Antragsteller Gelegeheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40078061","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 61","id":"NOR40102134","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Zulassungsfristen**
-§ 61. (1) Das Rektorat hat nach Anhörung des Senates für jedes Semester die allgemeine Zulassungsfrist festzulegen. Dies ist der Zeitraum, in dem die in Abs. 3 bezeichneten Personen ihre Anträge auf Zulassung einzubringen und den Studienbeitrag zu entrichten haben. Die allgemeine Zulassungsfrist hat mindestens vier Wochen zu betragen und spätestens vier Wochen nach Beginn des Semesters zu enden.
-(2) Mit Ablauf der allgemeinen Zulassungsfrist beginnt die Nachfrist, die im Wintersemester am 30. November, im Sommersemester am 30. April endet. Innerhalb der Nachfrist ist die Zulassung und die Meldung der Fortsetzung des Studiums zulässig, wenn der erhöhte Studienbeitrag einbezahlt wird.
+§ 61. (1) Das Rektorat hat nach Anhörung des Senates für jedes Semester die allgemeine Zulassungsfrist festzulegen. Dies ist der Zeitraum, in dem die in Abs. 3 bezeichneten Personen ihre Anträge auf Zulassung einzubringen und Studierende gemäß § 91 Abs. 2 weiters den Studienbeitrag zu entrichten haben. Die allgemeine Zulassungsfrist hat mindestens vier Wochen zu betragen und spätestens vier Wochen nach Beginn des Semesters zu enden.
+(2) Mit Ablauf der allgemeinen Zulassungsfrist beginnt die Nachfrist, die im Wintersemester am 30. November, im Sommersemester am 30. April endet. Innerhalb der Nachfrist ist die Zulassung und die Meldung der Fortsetzung des Studiums zulässig, für Studierende gemäß § 91 Abs. 2 dann, wenn der erhöhte Studienbeitrag einbezahlt wird.
 (3) Die allgemeine Zulassungsfrist gilt für:
 - 1. österreichische Staatsangehörige;
 - 2. Staatsangehörige einer anderen Vertragspartei des EU-Beitrittsvertrages, BGBl. Nr. 45/1995, oder einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, BGBl. Nr. 909/1993;
@@ -1189,12 +1189,12 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40033985","since":"2004-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR40102136","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **8. Abschnitt**
 **Studienbeitrag**
-§ 91. (1) Studierende, welche die österreichische Staatsbürgerschaft besitzen oder denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, haben jedes Semester einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
-(2) Studierende, die nicht die österreichische Staatsbürgerschaft besitzen und auf die kein völkerrechtlicher Vertrag gemäß Abs. 1 anzuwenden ist, haben jedes Semester einen Studienbeitrag in der Höhe von 726,72 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
+§ 91. (1) Studierende, welche die österreichische Staatsbürgerschaft besitzen, EU Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages (wie zB der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955) dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, haben, wenn sie die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als zwei Semester überschreiten, keinen Studienbeitrag zu entrichten. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden. Zeiten des Präsenz- und Zivildienstes, der während der Studienzeit absolviert wird, werden auf die vorgesehene Studienzeit nicht angerechnet.
+(2) Studierende, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben jedes Semester einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
 (3) Studierende, die zu mehreren Studien, auch an mehreren Universitäten, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten.
 (4) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Zur Sicherstellung der Einhebung des Studienbeitrages sind der Bundesministerin oder dem Bundesminister von den Universitäten folgende Daten der Studierenden zu übermitteln:
 - 1. die Matrikelnummer;
@@ -1209,14 +1209,16 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 (8) Anlässlich der Entrichtung des Studienbeitrages sind die Studierenden berechtigt, zwischen den vom Senat gemäß § 25 Abs. 1 Z 13 festgelegten Möglichkeiten der Zweckwidmung der Studienbeiträge zu wählen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40054380","since":"2004-07-31","amended_by":"BGBl. I Nr. 96/2004"} -->
+<!-- {"label":"§ 92","id":"NOR40102137","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 92. (1) Der Studienbeitrag ist insbesondere zu erlassen
 - 1. Studierenden für die Semester, in denen sie nachweislich Studien oder Praxiszeiten im Rahmen von transnationalen EU-, staatlichen oder universitären Mobilitätsprogrammen absolvieren werden;
 - 2. Studierenden für die Semester, in denen sie auf Grund verpflichtender Bestimmungen im Curriculum Studien im Ausland absolvieren werden;
 - 3. ordentlichen ausländischen Studierenden gemäß § 91 Abs. 2, deren dort zuletzt besuchte Universität mit der österreichischen Universität bzw. mit österreichischen Universitäten ein universitäres Partnerschaftsabkommen abgeschlossen hat, welches auch den gegenseitigen Erlass des Studienbeitrages vorsieht, sowie ordentlichen ausländischen Studierenden gemäß § 91 Abs. 2 aus den am wenigsten entwickelten Ländern, wobei diese Länder durch Verordnung der Bundesministerin oder des Bundesministers festzulegen sind;
-- 4. Konventionsflüchtlingen.
+- 4. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes für Semester, in denen sie nachweislich mehr als 2 Monate durch Krankheit oder Schwangerschaft am Studium gehindert waren oder sich überwiegend der Betreuung von Kindern bis zum 7. Geburtstag oder einem allfälligen späteren Schuleintritt gewidmet haben.
+- 5. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn sie im Kalenderjahr vor dem jeweiligen Semesterbeginn durch eine Erwerbstätigkeit in Anspruch genommen waren, durch die sie ein Jahreseinkommen zumindest in der Höhe des 14-fachen Betrages gem. § 5 Abs. 2 ASVG in der jeweils geltenden Fassung erzielt haben. Die §§ 8 bis 11 Studienförderungsgesetz sind bei der Einkommensberechnung anzuwenden.
+- 6. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn eine Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50 % festgestellt ist.
 (2) Über den Antrag auf Erlass des Studienbeitrages entscheidet das Rektorat.
 (3) Dem Antrag sind die für den Erlass des Studienbeitrages erforderlichen Nachweise beizufügen.
 (4) Die Entscheidung der Universität ist in geeigneter Form zu dokumentieren.
@@ -1832,7 +1834,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (4) Die Universitäten haben dafür zu sorgen, dass bestehenden Auflagen, Bedingungen und Widmungen bestmöglich entsprochen wird. Eine interne personenbezogene Drittmittel-Zuweisung des damit verbundenen Vermögenswertes ist dadurch nicht ausgeschlossen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40054384","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
+<!-- {"label":"§ 141","id":"NOR40102139","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **6. Abschnitt**
 **Budget**
@@ -1853,6 +1855,8 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (5) Zur Finanzierung von Anreizen für die erfolgreiche Umstrukturierung der Organisation und des Studienbereichs der Universitäten im Sinne der Profilentwicklung werden von der Bundesministerin oder vom Bundesminister vom Globalbudget jeder Universität für das Jahr 2005 0,4 vH und für das Jahr 2006 0,8 vH einbehalten.
 (6) Den Universitäten sind mit dem Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes die jeweils bestehenden Rücklagen gemäß § 53 Abs. 2 des Bundeshaushaltsgesetzes zur Verfügung zu stellen. Dies gilt auch für veranlagte Mittel.
 (7) Für die erste Leistungsperiode (§ 121 Abs. 17) ist § 13 Abs. 8 mit der Maßgabe anzuwenden, dass der auf die Universität entfallende Anteil des Globalbetrages gemäß § 141 Abs. 1 und 2 abzüglich des Teilbetrags für das formelgebundene Budget bis zur Rechtskraft des Bescheides als provisorisches Grundbudget der Universität gilt.
+(8) Die Universitäten haben einen Anspruch gegenüber dem Bund auf jenen Betrag, welcher der jeweiligen Universität bei Geltung des § 91 Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002 zufließen würde (Studienbeitragsersatz, der sich mit der Anzahl der Studierenden entwickelt), zusätzlich zur Universitätsfinanzierung aus Bundesmitteln gemäß § 12. Weiters haben die Universitäten gegenüber dem Bund einen Anspruch auf jenen Betrag, der jenen Studierenden erlassen wird, die die Kriterien des § 92 Abs. 1 Ziffer 4 bis 6 erfüllen.
+(9) Die den Universitäten durch BGBl. I Nr. 134/2008 entstehenden nachgewiesenen Mehrkosten sind den Universitäten zur Gänze und dauerhaft aus dem Bundeshaushalt zusätzlich zur Universitätsfinanzierung aus Bundesmitteln gemäß § 12 zu ersetzen. Bei der Festlegung der Höhe des Ersatzes ist auf international übliche Betreuungsverhältnisse Bedacht zu nehmen.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034036","since":"2002-10-01"} -->
@@ -1865,7 +1869,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40102140","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 143","id":"NOR40102141","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
