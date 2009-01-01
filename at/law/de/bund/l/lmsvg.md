@@ -723,18 +723,31 @@ zu verstehen.
 § 60. Für die Behandlung oder Beseitigung von Lebensmitteln tierischer Herkunft, die für den menschlichen Verzehr nicht oder nicht mehr geeignet oder bestimmt sind, sowie für nicht zum menschlichen Verzehr bestimmte tierische Nebenprodukte, die bei der Schlachtung und bei der Bearbeitung von Fleisch anfallen, gelten die Vorschriften des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, sowie die Verordnung (EG) Nr. 1774/2002.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40074157","since":"2008-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40106206","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-6. Abschnitt
-Gebühren
-Amtliche Kontrollen
-§ 61. (1) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung der Landeshauptmänner mit Verordnung im Einvernehmen mit dem Bundesminister für Finanzen die Höhe von Verwaltungsabgaben festzulegen, die Unternehmer auf Grund
+**6. Abschnitt**
+**Gebühren**
+**Amtliche Kontrollen**
+§61. (1) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung der Landeshauptmänner mit Verordnung im Einvernehmen mit dem Bundesminister für Finanzen die Höhe von Verwaltungsabgaben festzulegen, die Unternehmer auf Grund
 - 1. der Wahrnehmung von Verstößen gegen lebensmittelrechtliche Vorschriften für zusätzlich erforderliche amtliche Kontrollen oder
-- 2. der Tätigkeit der Aufsichtsorgane gemäß § 48 im Rahmen der amtlichen Kontrolle bei der Einfuhr oder
-- 3. der Tätigkeit der Aufsichtsorgane gemäß § 31 im Rahmen der amtlichen Kontrolle bei Betrieben, bei denen auf Grund der Art und Menge der be- oder verarbeiteten Waren ein erhöhtes Risiko besteht,
+- 2. der Tätigkeit der Aufsichtsorgane gemäß §48 im Rahmen der amtlichen Kontrolle bei der Einfuhr oder
+- 3. der Tätigkeit der Aufsichtsorgane gemäß §31 im Rahmen der amtlichen Kontrolle bei Betrieben, bei denen auf Grund der Art oder Menge der be- oder verarbeiteten Waren ein erhöhtes Risiko besteht,
 zu entrichten haben.
 (2) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
-(3) Die Kosten für die Untersuchung und Begutachtung im Rahmen der in Abs. 1 genannten Kontrolltätigkeit sind gemäß dem Gebührentarif (§ 66) der betreffenden Untersuchungsstelle gemäß §§ 65 oder 72 durch den Unternehmer zu ersetzen. Die Kosten können im Verwaltungsweg eingebracht werden.
+(3) Die Kosten für die Untersuchung und Begutachtung im Rahmen der in Abs.1 genannten Kontrolltätigkeit sind gemäß dem Gebührentarif (§66) der betreffenden Untersuchungsstelle gemäß §§65 oder 72 durch den Unternehmer zu ersetzen. Die Kosten können im Verwaltungsweg eingebracht werden.
+- (4) Für die Tätigkeit im Rahmen der amtlichen Kontrolle haben Betriebe, ausgenommen solche, die eine Gebühr gemäß einer nach §64 erlassenen Verordnung zu entrichten haben, eine jährliche Gebühr zu entrichten. Die Gebühr bemisst sich nach Risikokategorie der jeweiligen Betriebsart wie folgt:
+| Risikokategorie | Gebühr [€] |
+| 1 | 0 |
+| 2 | 0 |
+| 3 | 47 |
+| 4 | 94 |
+| 5 | 140 |
+| 6 | 187 |
+| 7 | 234 |
+| 8 | 281 |
+| 9 | 327. |
+Der Bundesminister/Die Bundesministerin für Gesundheit, Familie und Jugend hat nach Anhörung der Landeshauptmänner mit Verordnung die Zuordnung einer Betriebsart zu einer Risikokategorie festzusetzen.
+(5) Hinsichtlich der Gebühr nach Abs.4 sind unbeschadet von Abs.2 der jeweiligen Untersuchungsstelle gemäß §§65 oder 72 die Kosten für die Untersuchung und Begutachtung gemäß dem Gebührentarif (§66) zu ersetzen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40087581","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -778,11 +791,11 @@ zu entrichten haben.
 §66. Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle sind von der Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Finanzen auf Vorschlag der Agentur mit Verordnung Gebühren nach Maßgabe eines Tarifs kostendeckend festzusetzen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40074163","since":"2006-01-21"} -->
+<!-- {"label":"§ 67","id":"NOR40106207","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Auskunftspflicht
+**Auskunftspflicht**
 § 67. (1) Die Agentur hat den Untersuchungsanstalten der Länder und den gemäß § 73 autorisierten Personen, die mit der Untersuchung einer Gegenprobe befasst sind, sowie den in anderen Mitglied- oder Vertragsstaaten der EU oder EWR-Staaten mit der Untersuchung von Gegenproben betrauten autorisierten Untersuchungsanstalten und Personen, auf Anfrage alle Auskünfte über die Untersuchung bekanntzugeben, die für die Prüfung der Gegenprobe unerlässlich sind, sofern dadurch die Zielsetzung des Gesetzes nicht gefährdet ist.
-(2) Der Partei ist auf Verlangen auch Befund und Gutachten über amtliche Proben bekanntzugeben, wenn die Untersuchung keinen Anlass zu einer Beanstandung gegeben hat. Der Gebührentarif (§ 66) ist anzuwenden.
+(2) Der Partei sind auf Verlangen auch Befund und Gutachten über amtliche Proben bekanntzugeben, wenn die Untersuchung keinen Anlass zu einer Beanstandung gegeben hat. Der Gebührentarif (§ 66) ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40074164","since":"2006-01-21"} -->
