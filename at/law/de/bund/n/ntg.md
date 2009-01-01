@@ -49,7 +49,7 @@ language_status: "official"
 § 4a. Ergibt sich bei sonst gleichen Voraussetzungen für die Erfüllung eines Auftrages aus der Behinderung einer Partei ein zusätzliches oder strengeres Beurkundungserfordernis, ist dieser Umstand bei Berechnung der tarifmäßigen Gebühr außer acht zu lassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12029171","since":"1974-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40097938","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 **Bemessung der Wertgebühr**
 § 5. (1) Die Gebühr wird, soweit nicht anderes bestimmt ist, nach dem Wert des Gegenstandes, auf den sich die Tätigkeit bezieht, ohne Abzug von Schulden, Barauslagen und Gebühren bemessen.
@@ -61,6 +61,7 @@ language_status: "official"
 (7) Bei Vermögensteilungen ist der Gesamtwert des zu teilenden Vermögens maßgebend.
 (8) Bei Beurkundung eines Beschlusses auf Gründung einer Gesellschaft ist der Nennbetrag des Gesellschaftskapitals und bei einer Änderung des Kapitals der Nennbetrag des Kapitals, um das das Kapital geändert wird, maßgebend. Im Fall eines Ausgabebetrages ist dieser maßgebend.
 (9) Bei Gold- und Silbermünzen, bei ausländischen Währungen und bei an der Börse notierten Wertpapieren ist der Kurs des dem Geschäftsabschluß vorhergegangenen letzten Börsentags, bei nicht notierten Wertpapieren, soweit sich aus der Parteienvereinbarung nicht ein höherer Wert ergibt, der Nennwert maßgebend.
+(10) Bei freiwilligen Feilbietungen ist ihr Erlös maßgebend; wenn es aber nicht zum Verkauf kommt, der halbe Ausrufpreis.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12029172","since":"1974-01-01"} -->
@@ -315,6 +316,36 @@ Anm. 11: ab 1.8.2010: 4,70 Euro
 ab 1.5.2023: 6,20 Euro
 Anm. 12: ab 1.8.2010: 15,80 Euro
 ab 1.5.2023: 20,60 Euro)
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40097939","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+
+§ 20a. (1) Für die Durchführung einer freiwilligen Feilbietung bei einer Bemessungsgrundlage
+- 1. bis einschließlich 70 Euro 5,45 Euro,
+- 2. über 70 Euro bis einschließlich 110 Euro 8,20 Euro,
+- 3. über 110 Euro bis einschließlich 150 Euro 10,90 Euro,
+- 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 4,10 Euro mehr,
+- 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 7,10 Euro mehr,
+- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 10,90 Euro mehr,
+- 7. über 4 360 Euro bis einschließlich 5 090 Euro um 14,50 Euro mehr,
+- 8. über 5 090 Euro bis einschließlich 5 810 Euro um 64,70 Euro mehr,
+- 9. über 5 810 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 18,10 Euro mehr,
+- 10. über 7 270 Euro bis einschließlich 36 340 Euro für je angefangene weitere 1 820 Euro um 22,55 Euro mehr,
+- 11. über 36 340 Euro bis einschließlich 50 870 Euro für je angefangene weitere 3 630 Euro um 18,75 Euro mehr,
+- 12. über 50 870 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 17,40 Euro mehr,
+- 13. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 17,75 Euro mehr,
+- 14. über 363 360 Euro für je angefangene weitere 7 270 Euro um 18,10 mehr, jedoch nie mehr als 9 682,80 Euro.
+(2) Betrifft jedoch die Tätigkeit hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, so beträgt die Gebühr bei einer Bemessungsgrundlage
+- 1. bis einschließlich 70 Euro 3,45 Euro,
+- 2. über 70 Euro bis einschließlich 110 Euro 5,15 Euro,
+- 3. über 110 Euro bis einschließlich 150 Euro 6,85 Euro,
+- 4. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 2,75 Euro mehr,
+- 5. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 5,45 Euro mehr,
+- 6. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 8,45 Euro mehr,
+- 7. bei einem Wert über 4 360 Euro bis einschließlich 5 090 Euro die Gebühr nach dem Abs. 1, vermindert um 40,90 Euro,
+- 8. bei einem Wert über 5 090 Euro bis einschließlich 1 090 090 Euro die Gebühr nach dem Abs. 1, vermindert um 51,15 Euro,
+- 9. bei einem Wert über 1 090 090 Euro die Gebühr nach dem Abs. 1, vermindert um 102,20 Euro.
+(3) Die Gebühr nach Abs. 1 und 2 umfasst die Durchführung der freiwilligen Feilbietung, insbesondere auch die Beurkundung des tatsächlichen Vorgangs der Versteigerung und die Ausstellung der Amtsbestätigung, nicht jedoch die Prüfung der Feilbietungsbedingungen und die Bekanntmachung in der Ediktsdatei. Besorgt der Notar auch die grundbücherliche Durchführung, so hat er für die damit verbundenen Tätigkeiten bei einer Bemessungsgrundlage bis einschließlich 7 270 Euro Anspruch auf zwei Drittel, bei einer Bemessungsgrundlage von über 7 270 Euro Anspruch auf die Hälfte der ihm für diese anderen Tätigkeiten zustehenden Entlohnung.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40073648","since":"2007-01-01","amended_by":"BGBl. I Nr. 8/2006"} -->

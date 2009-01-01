@@ -13,16 +13,14 @@ language_status: "official"
 # Gerichtskommissärsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40047054","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40097933","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 **Umfang der Tätigkeit**
 § 1. (1) Die Notare haben im Verfahren außer Streitsachen folgende Amtshandlungen zu besorgen:
 - 1. in Verlassenschaftssachen
   - a) die Todesfallaufnahme und die mit dieser im Zusammenhang stehenden unaufschiebbaren Maßnahmen;
   - b) die anderen im Zug einer Verlassenschaftsabhandlung erforderlichen Amtshandlungen;
-- 2. außerhalb einer Verlassenschaftsabhandlung
-  - a) die Feilbietung von Liegenschaften, Superädifikaten und Baurechten;
-  - b) die Errichtung eines Inventars und die Verfassung und Prüfung einer Rechnung oder eines Ausweises, einschließlich eines Ausweises über eine Vermögensteilung.
+- 2. außerhalb einer Verlassenschaftsabhandlung die Errichtung eines Inventars und die Verfassung und Prüfung einer Rechnung oder eines Ausweises, einschließlich eines Ausweises über eine Vermögensteilung.
 (2) Von den im Abs. 1 genannten Amtshandlungen bleiben jedoch ausgenommen
 - 1. richterliche Entscheidungen;
 - 2. soweit nichts anderes angeordnet ist, die Protokollierung gerichtlicher Vergleiche (§ 30 AußStrG);
@@ -31,11 +29,11 @@ language_status: "official"
 (3) Bei Besorgung der ihm durch Gesetz oder Auftrag übertragenen Amtshandlungen handelt der Notar als Gerichtskommissär; er ist Beamter im Sinne des Strafgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40047055","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40097934","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 **Notwendiges Gerichtskommissariat. Bestellung in anderen Fällen**
-§ 2. (1) Die im § 1 Abs. 1 Z 1 und Z 2 lit. a bezeichneten Amtshandlungen hat jener Notar als Gerichtskommissär durchzuführen, dessen Zuständigkeit sich aus der Verteilungsordnung ergibt. Sind vom Gerichtskommissär vor Einleitung des gerichtlichen Verfahrens bereits Verfahrenshandlungen zu setzen, so hat er das Gericht davon unverzüglich zu verständigen.
-(2) Die im § 1 Abs. 1 Z 2 lit. b angeführten Amtshandlungen dürfen dem Notar, dessen Zuständigkeit sich aus der Verteilungsordnung ergibt, nur übertragen werden, wenn dies wegen des Umfangs oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
+§ 2. (1) Die im § 1 Abs. 1 Z 1 bezeichneten Amtshandlungen hat jener Notar als Gerichtskommissär durchzuführen, dessen Zuständigkeit sich aus der Verteilungsordnung ergibt. Sind vom Gerichtskommissär vor Einleitung des gerichtlichen Verfahrens bereits Verfahrenshandlungen zu setzen, so hat er das Gericht davon unverzüglich zu verständigen.
+(2) Die im § 1 Abs. 1 Z 2 angeführten Amtshandlungen dürfen dem Notar, dessen Zuständigkeit sich aus der Verteilungsordnung ergibt, nur übertragen werden, wenn dies wegen des Umfangs oder der Schwierigkeit der einzelnen Amtshandlung oder wegen der Notwendigkeit beträchtlicher Vorarbeiten dem Vorteil der Sache dient.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12039929","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
@@ -92,14 +90,13 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 (3) In den Fällen der Abs. 1 und 2 ist ein anderer Notar zum Gerichtskommissär zu bestellen; hierbei ist auf die für die Vornahme der Amtshandlung gegebenen örtlichen Verhältnisse Bedacht zu nehmen. Kann nach den örtlichen Verhältnissen die Heranziehung eines anderen Notars den Parteien nicht zugemutet werden, so hat das Gericht die Amtshandlung selbst durchzuführen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40047059","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 6a","id":"NOR40097935","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
 **Unvereinbarkeit**
 § 6a. (1) Geschäfte zwischen dem Gerichtskommissär, seinem Dauersubstituten, seinem Notarpartner, einem mit ihm in Regiegemeinschaft stehenden Notar oder einer Person, die zu ihm oder einem Notarpartner oder zu einem mit ihm in Regiegemeinschaft stehenden Notar in einem Dienstverhältnis steht, sowie deren im § 33 NO genannten Angehörigen einerseits und der vom Gerichtskommissär abzuhandelnden Verlassenschaft andererseits sind nicht zulässig.
 (2) Weder der Gerichtskommissär noch sein Dauersubstitut, sein Notarpartner, ein mit ihm in Regiegemeinschaft stehender Notar noch eine Person, die zu ihm oder einem Notarpartner oder zu einem mit ihm in Regiegemeinschaft stehenden Notar in einem Dienstverhältnis steht, darf als Kurator oder bevollmächtigter Parteienvertreter Vertretungshandlungen setzen
 - 1. für die Verlassenschaft oder
-- 2. für eine andere Person in Bezug auf das Verlassenschaftsverfahren bis zur Einantwortung oder
-- 3. in Bezug auf die Durchführung einer freiwilligen Feilbietung.
+- 2. für eine andere Person in Bezug auf das Verlassenschaftsverfahren bis zur Einantwortung.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12028605","since":"1970-12-01"} -->
