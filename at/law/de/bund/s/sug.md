@@ -66,7 +66,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 § 6. Arbeitslosen, die Sonderunterstützung bereits bezogen haben, ist auf Antrag der Fortbezug der Sonderunterstützung zu gewähren, sofern nicht die Anspruchsvoraussetzungen für die Gewährung einer im § 4 genannten Pension erfüllt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40094794","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40100367","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Krankenversicherung**
 § 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 5 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
@@ -76,7 +76,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 - 4. für die Leistungen aus der Krankenversicherung der Anspruch auf Sonderunterstützung dem Bezug einer Pension gleichsteht.
 (2) Für die Zeit von der Antragstellung auf Zuerkennung der Sonderunterstützung bis zum Erhalt der darüber ergangenen Erledigung sind die §§ 10 Abs. 7, 12 Abs. 5 zweiter Satz und 79 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, der § 6 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes bzw. der § 6 Abs. 2 des Bauern-Sozialversicherungsgesetzes über die vorläufige Krankenversicherung anzuwenden.
 (3) Der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 ist von der Sonderunterstützung einzubehalten. Dies gilt jedoch nicht für Ansprüche gemäß Art. IV Abs. 3. Das Ausmaß des einbehaltenen Beitrages beträgt bei Bezügen, die vor dem Jahr 2004 angefallen sind, im Jahr 2005 4,25 vH und im Jahr 2006 und im Jahr 2007 4,75 vH. Bei Bezügen, die im Jahr 2004 angefallen sind, beträgt das Ausmaß des Beitrages im Jahr 2005 3,75 vH, im Jahr 2006 4,25 vH und im Jahr 2007 4,75 vH. Bei Bezügen, die im Jahr 2005 oder später anfallen, beträgt der Beitrag in den Jahren 2005 und 2006 4,25 vH und im Jahr 2007 4,75 vH. Ab dem Jahr 2008 ist der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 in einem Ausmaß, das dem jeweils aktuellen Krankenversicherungsbeitrag für Bezieher einer Pension nach dem ASVG (§ 8 Abs. 1 Z 1 ASVG in Verbindung mit § 73 Abs. 1 Z 1 ASVG) entspricht, von der Sonderunterstützung einzubehalten.
-(4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH, im Jahr 2008 7,65 vH.
+(4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40059392","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
