@@ -1319,45 +1319,45 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 ## § 40b
 <!-- {"label":"§ 40b","id":"NOR40103642","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung im militärluftfahrttechnischen Dienst
-§ 40b. (1) Den Beamten des Allgemeinen Verwaltungsdienstes gebührt eine monatliche Vergütung, wenn sie
-- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968, BGBl. Nr. 395, berechtigt sind und
+**Vergütung im militärluftfahrttechnischen Dienst**
+§40b. (1) Den Beamten des Allgemeinen Verwaltungsdienstes gebührt eine monatliche Vergütung, wenn sie
+- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung1968, BGBl. Nr.395, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
 (2) Diese Vergütung beträgt
 - 1. im luftfahrttechnischen Assistenzdienst
-  - a) ohne einschlägige Berufsausbildung 9,3 €,
-  - b) mit einschlägiger Berufsausbildung in praktischer und theoretischer Ausbildung zum Wart 18,5 €,
-- 2. als Wart mit Grundbefähigung 157,0 €,
-- 3. als Wart I. Klasse mit Grundbefähigung 267,7 €,
-- 4. als Prüf- und Werkmeister mit Grundbefähigung 369,4 €,
-- 5. im leitenden militärluftfahrttechnischen Dienst (Verwendungsgruppe A 2) 346,2 €, und
-- 6. im leitenden militärluftfahrttechnischen Dienst (Verwendungsgruppe A 1) 290,9 €.
-(3) Auf die Vergütung nach Abs. 1 ist § 15 Abs. 1 letzter Satz und Abs. 5 anzuwenden.
-(4) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+  - a) ohne einschlägige Berufsausbildung 9,6€,
+  - b) mit einschlägiger Berufsausbildung in praktischer und theoretischer Ausbildung zum Wart 19,2€,
+- 2. als Wart mit Grundbefähigung 162,6€,
+- 3. als Wart I. Klasse mit Grundbefähigung 277,2€,
+- 4. als Prüf- und Werkmeister mit Grundbefähigung 382,5€,
+- 5. im leitenden militärluftfahrttechnischen Dienst (Verwendungsgruppe A 2) 358,5€, und
+- 6. im leitenden militärluftfahrttechnischen Dienst (Verwendungsgruppe A 1) 301,2€.
+(3) Auf die Vergütung nach Abs.1 ist §15 Abs.1 letzter Satz und Abs.5 anzuwenden.
+(4) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (5) Die Vergütung gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§50a oder 50b BDG1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
-in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
+in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs.4 für den Zeitraum wirksam, für den die Maßnahme nach Z1 oder 2 gilt.
 
 ## § 40c
 <!-- {"label":"§ 40c","id":"NOR40103645","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen
 Aufgaben im Rahmen einer öffentlichen Krankenanstalt
-§ 40c. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Beamten des Allgemeinen Verwaltungsdienstes gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 341,4 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl. I Nr. 8/1997, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 466,7 €.
-(2) Auf die Vergütung nach Abs. 1 sind anzuwenden:
-- 1. § 15 Abs. 1 letzter Satz und
-- 2. § 15 Abs. 5 mit der Maßgabe, dass
-  - a) an die Stelle der Abwesenheit vom Dienst das Unterbleiben der Mitwirkung an den in Abs. 1 genannten Aufgaben tritt und
-  - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 Z 1 und 2 genannten Zeiträume zu behandeln sind.
-(3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
-(4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+§40c. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Beamten des Allgemeinen Verwaltungsdienstes gebührt für ihre Mitwirkung gemäß §155 Abs.5 BDG1979 eine monatliche Vergütung. Die Vergütung beträgt 353,5€. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß §3 Abs.4 und §4 Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl.I Nr.8/1997, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 483,3€.
+(2) Auf die Vergütung nach Abs.1 sind anzuwenden:
+- 1. §15 Abs.1 letzter Satz und
+- 2. §15 Abs.5 mit der Maßgabe, dass
+  - a) an die Stelle der Abwesenheit vom Dienst das Unterbleiben der Mitwirkung an den in Abs.1 genannten Aufgaben tritt und
+  - b) Zeiträume einer Freistellung gemäß §160 BDG1979 unter Beibehaltung der Bezüge wie die in §15 Abs.5 Z1 und 2 genannten Zeiträume zu behandeln sind.
+(3) Anfall und Einstellung der Vergütung nach Abs.1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(4) Die Vergütung nach Abs.1 gebührt dem Beamten
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§50a oder 50b BDG1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
-in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
-(6) Personen, die am 1. Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
+in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs.3 für den Zeitraum wirksam, für den die Maßnahme nach Z1, 2 oder 3 gilt.
+(5) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
+(6) Personen, die am 1.Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs.1 nur auf Antrag.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40093441","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -1563,22 +1563,22 @@ Abgeltung der Lehrtätigkeit der Universitätsassistenten
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40103652","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen
-Aufgaben im Rahmen einer öffentlichen Krankenanstalt
-§ 53b. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Universitätsassistenten und Universitätsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 341,4 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 466,7 €.
-(2) Auf die Vergütung nach Abs. 1 sind anzuwenden:
-- 1. § 15 Abs. 1 letzter Satz und
-- 2. § 15 Abs. 5 mit der Maßgabe, dass
-  - a) an die Stelle der Abwesenheit vom Dienst das Unterbleiben der Mitwirkung an den in Abs. 1 genannten Aufgaben tritt und
-  - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 Z 1 und 2 genannten Zeiträume zu behandeln sind.
-(3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
-(4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+**Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen**
+**Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
+§53b. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Universitätsassistenten und Universitätsdozenten gebührt für ihre Mitwirkung gemäß §155 Abs.5 BDG1979 eine monatliche Vergütung. Die Vergütung beträgt 353,5€. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß §3 Abs.4 und §4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 483,3€.
+(2) Auf die Vergütung nach Abs.1 sind anzuwenden:
+- 1. §15 Abs.1 letzter Satz und
+- 2. §15 Abs.5 mit der Maßgabe, dass
+  - a) an die Stelle der Abwesenheit vom Dienst das Unterbleiben der Mitwirkung an den in Abs.1 genannten Aufgaben tritt und
+  - b) Zeiträume einer Freistellung gemäß §160 BDG1979 unter Beibehaltung der Bezüge wie die in §15 Abs.5 Z1 und 2 genannten Zeiträume zu behandeln sind.
+(3) Anfall und Einstellung der Vergütung nach Abs.1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(4) Die Vergütung nach Abs.1 gebührt dem Beamten
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§50a oder 50b BDG1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
-in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
-(6) Personen, die am 1. Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
+in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs.3 für den Zeitraum wirksam, für den die Maßnahme nach Z1, 2 oder 3 gilt.
+(5) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
+(6) Personen, die am 1.Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs.1 nur auf Antrag.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40047564","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2149,46 +2149,46 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 ## § 61b
 <!-- {"label":"§ 61b","id":"NOR40103665","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung für Kustodiate und Nebenleistungen
-§ 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
+**Vergütung für Kustodiate und Nebenleistungen**
+§61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 1. für die in der Anlage 2 angeführten Tätigkeiten jeweils im
 Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe II
-a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 134,6 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 113,6 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 139,4€,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 117,6€,
 2. für die in der Anlage 3 angeführten Tätigkeiten
 jeweils im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe V
-a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 105,2 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 92,5 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 108,9€,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 95,8€,
 3. für die in der Anlage 4 Abschnitt A und B angeführten
 Tätigkeiten an allgemein bildenen Praxisschulen, die
 einer Pädagogischen Hochschule eingegliedert sind,
-sowie die in der Anlage 4 Abschnitt C Z 1 angeführten
+sowie die in der Anlage 4 Abschnitt C Z1 angeführten
 Tätigkeiten an mittleren und höheren Schulen jeweils
 im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 92,5 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 75,7 €,
-4. für die in der Anlage 4 Abschnitt C Z 2 angeführten
+a) für Lehrer der Verwendungsgruppe L 1 und L PH ... 95,8€,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 78,4€,
+4. für die in der Anlage 4 Abschnitt C Z2 angeführten
 Tätigkeiten an mittleren und höheren Schulen im Ausmaß
 einer halben Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 ............ 46,3 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 37,8 €.
-(2) Zusätzlich zu den gemäß Abs. 1 sowie auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Vergütungen kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
+a) für Lehrer der Verwendungsgruppe L 1 ............ 47,9€,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 39,1€.
+(2) Zusätzlich zu den gemäß Abs.1 sowie auf Grund einer Verordnung gemäß Abs.3 an einer Schule zustehenden Vergütungen kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
 - 1. mit mindestens 11 Klassen Tätigkeiten im Ausmaß von einer Wochenstunde
 - 2. mit mindestens 20 Klassen Tätigkeiten im Ausmaß von zwei Wochenstunden
 - 3. mit mindestens 30 Klassen Tätigkeiten im Ausmaß von drei Wochenstunden
 - 4. mit mindestens 40 Klassen Tätigkeiten im Ausmaß von vier Wochenstunden
-der Lehrverpflichtungsgruppe II einem Lehrer oder mehreren Lehrern zuweisen. Für diese Tätigkeiten gebührt ausschließlich eine Vergütung in der in Abs. 1 Z 1 vorgesehenen Höhe. Ferner kann der Schulleiter unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der für die betreffende Schule nach den vorstehenden Bestimmungen vorgesehenen Tätigkeiten vornehmen. Der Schulleiter hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
-(3) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundeskanzler entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
+der Lehrverpflichtungsgruppe II einem Lehrer oder mehreren Lehrern zuweisen. Für diese Tätigkeiten gebührt ausschließlich eine Vergütung in der in Abs.1 Z1 vorgesehenen Höhe. Ferner kann der Schulleiter unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der für die betreffende Schule nach den vorstehenden Bestimmungen vorgesehenen Tätigkeiten vornehmen. Der Schulleiter hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
+(3) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundeskanzler entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs.1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs.1 vorgesehen werden:
 - 1. Nebenleistungen, die in keinem inhaltlichen Zusammenhang mit den nach dem Bundeslehrer-Lehrverpflichtungsgesetz durch Einrechnungen in die Lehrverpflichtung abzugeltenden Nebenleistungen stehen,
 - 2. Nebenleistungen, die in der Verwaltung einer Schüler-, Lehrer- oder Fachbücherei bestehen,
-- 3. sonstige Nebenleistungen, die in einem Ausmaß bemessen sind, das höchstens einer Einrechnung von zwei Wochenstunden der Lehrverpflichtungsgruppe II in die Lehrverpflichtung entspricht, und die Nebenleistungen, die im § 3 Abs. 1 Z 2 und 3 und im § 4 der Verordnung über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973, in der am 1. Oktober 2000 geltenden Fassung geregelt sind.
-Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs. 1 angeführten Leistungen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+- 3. sonstige Nebenleistungen, die in einem Ausmaß bemessen sind, das höchstens einer Einrechnung von zwei Wochenstunden der Lehrverpflichtungsgruppe II in die Lehrverpflichtung entspricht, und die Nebenleistungen, die im §3 Abs.1 Z2 und 3 und im §4 der Verordnung über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr.346/1973, in der am 1.Oktober 2000 geltenden Fassung geregelt sind.
+Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs.1 angeführten Leistungen.
+(4) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
 (5) Wird während eines Monates ein anderer Lehrer mit Tätigkeiten im Sinne der Absätze 1 bis 3 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
-(6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder 2 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
+(6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs.1 oder 2 oder auf Grund einer Verordnung gemäß Abs.3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61c
 <!-- {"label":"§ 61c","id":"NOR40103666","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
@@ -2789,39 +2789,42 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40103681","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-ABSCHNITT VIII
-MILITÄRISCHER DIENST
-UNTERABSCHNITT A
-Berufsmilitärpersonen
+**ABSCHNITT VIII**
+**MILITÄRISCHER DIENST**
+**UNTERABSCHNITT A**
+**Berufsmilitärpersonen**
 Gehalt
-§ 85. (1) Das Gehalt der Berufsmilitärpersonen wird durch die
+§85. (1) Das Gehalt der Berufsmilitärpersonen wird durch die
 Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und
 beträgt
 _____________________________________________________________
-in der in der Verwendungsgruppe
-Gehalts - M BO 1 M BO 2 M BUO 1 M BUO 2
-stufe Euro
-1 1 988,5 -- -- 1 415,0
-2 1 988,5 -- -- 1 438,5
-3 1 988,5 1 782,7 1 583,0 1 461,6
-4 2 057,9 1 782,7 1 583,0 1 484,9
-5 2 126,5 1 821,3 1 612,9 1 508,4
-6 2 225,7 1 860,1 1 642,8 1 531,7
-7 2 391,6 1 948,8 1 672,9 1 556,8
-8 2 558,3 2 037,3 1 718,8 1 582,4
-9 2 724,5 2 125,9 1 764,4 1 607,6
-10 2 890,7 2 264,5 1 811,0 1 632,8
-11 3 057,0 2 403,2 1 857,7 1 658,1
-12 3 223,3 2 467,0 1 904,4 1 683,9
-13 3 389,7 2 560,3 1 958,9 1 709,7
-14 3 556,0 2 686,3 2 013,7 1 740,1
-15 3 722,2 2 760,2 2 081,6 1 770,9
-16 3 888,7 2 841,9 2 149,1 1 839,7
-17 4 055,0 2 929,4 2 219,3 1 908,8
-18 4 221,9 3 016,5 2 290,0 1 977,8
-19 4 452,7 3 226,0 2 360,6 2 003,5
+in der | in der Verwendungsgruppe
+Gehalts- |___________________________________________
+stufe | M BO 1 | M BO 2 | M BUO 1 | M BUO 2
+|__________|__________|__________|__________
+| Euro
+_________________|___________________________________________
+1 | 2 059,1 | -- | -- | 1 465,2
+2 | 2 059,1 | -- | -- | 1 489,6
+3 | 2 059,1 | 1 846,0 | 1 639,2 | 1 513,5
+4 | 2 131,0 | 1 846,0 | 1 639,2 | 1 537,6
+5 | 2 202,0 | 1 886,0 | 1 670,2 | 1 561,9
+6 | 2 304,7 | 1 926,1 | 1 701,1 | 1 586,1
+7 | 2 476,5 | 2 018,0 | 1 732,3 | 1 612,1
+8 | 2 649,1 | 2 109,6 | 1 779,8 | 1 638,6
+9 | 2 821,2 | 2 201,4 | 1 827,0 | 1 664,7
+10 | 2 993,3 | 2 344,9 | 1 875,3 | 1 690,8
+11 | 3 165,5 | 2 488,5 | 1 923,6 | 1 717,0
+12 | 3 337,7 | 2 554,6 | 1 972,0 | 1 743,7
+13 | 3 510,0 | 2 651,2 | 2 028,4 | 1 770,4
+14 | 3 682,2 | 2 781,7 | 2 085,2 | 1 801,9
+15 | 3 854,3 | 2 858,2 | 2 155,5 | 1 833,8
+16 | 4 026,7 | 2 942,8 | 2 225,4 | 1 905,0
+17 | 4 199,0 | 3 033,4 | 2 298,1 | 1 976,6
+18 | 4 371,8 | 3 123,6 | 2 371,3 | 2 048,0
+19 | 4 610,8 | 3 340,5 | 2 444,4 | 2 074,6
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
-(3) § 13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 (HDG 2002), BGBl. I Nr. 167, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(3) §13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§81 bis 85 des Heeresdisziplinargesetzes2002 (HDG2002), BGBl.I Nr.167, an die Stelle der in der Z2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12109252","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2857,31 +2860,33 @@ b) ab dem sechsten Jahr ..................... 9 424,7€.
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40103684","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-UNTERABSCHNITT B
-Militärpersonen auf Zeit
+**UNTERABSCHNITT B**
+**Militärpersonen auf Zeit**
 Gehalt
-§ 89. (1) Das Gehalt der Militärpersonen auf Zeit wird durch die
+§89. (1) Das Gehalt der Militärpersonen auf Zeit wird durch die
 Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und
 beträgt
-_________________________________________________________________
-in der in der Verwendungsgruppe
-Gehalts- M ZO 1 M ZO 2 M ZUO 1 M ZUO 2 M ZCh
-stufe Euro
-_________________________________________________________________
-1 1 988,5 -- -- 1 415,0 1 301,0
-2 1 988,5 1 744,2 -- 1 438,5 1 315,8
-3 1 988,5 1 782,7 1 583,0 1 461,6 1 331,0
-4 2 057,9 1 782,7 1 583,0 1 484,9 1 345,9
-5 2 126,5 1 821,3 1 612,9 1 508,4 1 361,0
-6 2 225,7 1 860,1 1 642,8 1 531,7 1 376,1
-7 2 391,6 1 948,8 1 672,9 1 556,8 1 391,1
-8 2 558,3 2 037,3 1 718,8 1 582,4 1 406,2
-9 2 724,5 2 125,9 1 764,4 1 607,6 1 421,2
-10 2 890,7 2 264,5 1 811,0 1 632,8 1 436,1
-11 3 057,0 2 403,2 1 857,7 1 658,1 1 451,2
-12 3 223,3 2 467,0 1 904,4 1 683,9 1 466,2
+________________________________________________________________
+| in der Verwendungsgruppe
+in der |___________________________________________________
+Gehalts- | M ZO 1 | M ZO 2 | M ZUO 1 | M ZUO 2 | M ZCh
+stufe |_________|_________|_________|_________|___________
+| Euro
+____________|___________________________________________________
+1 | 2059,1 | -- | -- | 1465,2 | 1347,2
+2 | 2059,1 | 1806,1 | -- | 1489,6 | 1362,5
+3 | 2059,1 | 1846,0 | 1639,2 | 1513,5 | 1378,3
+4 | 2131,0 | 1846,0 | 1639,2 | 1537,6 | 1393,7
+5 | 2202,0 | 1886,0 | 1670,2 | 1561,9 | 1409,3
+6 | 2304,7 | 1926,1 | 1701,1 | 1586,1 | 1425,0
+7 | 2476,5 | 2018,0 | 1732,3 | 1612,1 | 1440,5
+8 | 2649,1 | 2109,6 | 1779,8 | 1638,6 | 1456,1
+9 | 2821,2 | 2201,4 | 1827,0 | 1664,7 | 1471,7
+10 | 2993,3 | 2344,9 | 1875,3 | 1690,8 | 1487,1
+11 | 3165,5 | 2488,5 | 1923,6 | 1717,0 | 1502,7
+12 | 3337,7 | 2554,6 | 1972,0 | 1743,7 | 1518,3
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
-(3) § 13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(3) §13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§81 bis 85 des Heeresdisziplinargesetzes2002 an die Stelle der in der Z2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40089009","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -3428,18 +3433,18 @@ medizinisch-technische Oberassistenten) .......... 312,9€.
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40103694","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Vergütung für Beamte des Krankenpflegedienstes
-§ 112. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
-- 1. 141,8 € in den Gehaltsstufen 1 bis 7 und im ersten Jahr in der Gehaltsstufe 8,
-- 2. 161,4 € im zweiten Jahr in der Gehaltsstufe 8 und in den höheren Gehaltsstufen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
-(3) Auf die Vergütung nach Abs. 1 ist § 15 Abs. 1 letzter Satz und Abs. 5 anzuwenden.
-(3a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
-(4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+**Vergütung für Beamte des Krankenpflegedienstes**
+§112. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
+- 1. 146,8€ in den Gehaltsstufen 1 bis 7 und im ersten Jahr in der Gehaltsstufe 8,
+- 2. 167,1€ im zweiten Jahr in der Gehaltsstufe 8 und in den höheren Gehaltsstufen.
+(2) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
+(3) Auf die Vergütung nach Abs.1 ist §15 Abs.1 letzter Satz und Abs.5 anzuwenden.
+(3a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(4) Die Vergütung nach Abs.1 gebührt dem Beamten
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§50a oder 50b BDG1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
-in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend von Abs. 3a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
+in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend von Abs.3a für den Zeitraum wirksam, für den die Maßnahme nach Z1, 2 oder 3 gilt.
 
 ## § 112a
 <!-- {"label":"§ 112a","id":"NOR12117421","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -4245,12 +4250,12 @@ eine ruhegenußfähige Omnibuslenkerzulage von 70,3€.
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40103707","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
-Beamte in Unteroffiziersfunktion
-§ 131. (1) Beamten, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 206,3 €.
-(2) § 98 ist auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
-- 1. die Höhe der Truppendienstzulage 46,2 € beträgt und
-- 2. sich die Truppendienstzulage für Beamte, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a WG 2001 befähigt sind und als Militärpilot verwendet werden, um das Fünffache des im § 98 Abs. 2 Z 1 genannten Betrages erhöht.
-(3) Die §§ 123 und 124 sind auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
+**Beamte in Unteroffiziersfunktion**
+§131. (1) Beamten, die nach §61 Abs.15 WG2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 213,6€.
+(2) §98 ist auf die im Abs.1 angeführten Beamten mit der Maßgabe anzuwenden, daß
+- 1. die Höhe der Truppendienstzulage 47,8€ beträgt und
+- 2. sich die Truppendienstzulage für Beamte, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß §2 Abs.1 lit.a WG2001 befähigt sind und als Militärpilot verwendet werden, um das Fünffache des im §98 Abs.2 Z1 genannten Betrages erhöht.
+(3) Die §§123 und 124 sind auf die im Abs.1 angeführten Beamten mit der Maßgabe anzuwenden, daß
 - 1. Sanitätsunteroffiziere mit
   - a) einer Berufsberechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege nach dem GuKG oder
   - b) der erfolgreich abgelegten Prüfung für Unteroffiziere des Truppendienstes mit der Fachrichtung „Sanitätsdienst” und einschlägiger Verwendung Beamten des Krankenpflegefachdienstes und
@@ -4258,7 +4263,7 @@ Beamte in Unteroffiziersfunktion
   - a) einer im MTF-SHD-G vorgesehenen Berufsberechtigung zur Ausübung des betreffenden Sanitätshilfsdienstes gemäß dem MTF-SHD-G oder
   - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
 und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen.
-(4) § 13 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 81 bis 85 des Heeresdisziplinargesetzes 2002 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(4) §13 ist auf die im Abs.1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§81 bis 85 des Heeresdisziplinargesetzes2002 an die Stelle der in der Z2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12109284","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
