@@ -81,13 +81,13 @@ Inhalte und Umfang der Weiterbildung sind in den Anhängen 1 und 2 festgelegt. D
 (2) Der Arzt oder die Ärztin hat der Bezirksverwaltungsbehörde unverzüglich jede Änderung von Umständen, die seine/ihre Eintragung in die jeweilige Liste betreffen, mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40085067","since":"2007-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40103958","since":"2009-01-03","amended_by":"BGBl. II Nr. 5/2009"} -->
 
 **Übergangs- und In-Kraft-Tretensbestimmungen**
 § 9. (1) Diese Verordnung tritt mit 1. März 2007 in Kraft.
 (2) Die Österreichische Ärztekammer hat die Organisation des Basismoduls gemäß § 4 österreichweit so rechtzeitig zu veranlassen, dass die Möglichkeit der Absolvierung durch die in Betracht kommenden Ärzte und Ärztinnen längstens bis zum Ablauf des 31.12.2007 sichergestellt ist.
 (3) Bis zum Ablauf des 31.12.2008 ist dem Qualifikationsnachweis gemäß § 3 Abs. 1 Z 1 eine ununterbrochene Berufsausübung auf dem Gebiet der Substitutionsbehandlung in der Dauer von zumindest sechs Monaten gleichzuhalten, sofern deren Ende nicht länger als zwölf Monate zurückliegt. Dies ist der Bezirksverwaltungsbehörde zugleich mit dem Antrag auf Eintragung in die Liste (§ 5) glaubhaft zu machen.
-(4) Die Bezirksverwaltungsbehörde hat Ärzte und Ärztinnen, die auf Grund einer Berufsausübung gemäß Abs. 3 in die Liste eingetragen wurden, längstens bis zum Ablauf des 31.12.2008 aus der Liste zu streichen, sofern nicht bis dahin die Eintragung auf Grund des Qualifikationsnachweises über die Absolvierung des Basismoduls gemäß § 3 Abs. 1 Z 1 erfolgt ist und nicht Abs. 5 anzuwenden ist.
+(4) Die Bezirksverwaltungsbehörde hat Ärzte und Ärztinnen, die auf Grund einer Berufsausübung gemäß Abs. 3 in die Liste eingetragen wurden, längstens bis zum Ablauf des 31.12.2009 aus der Liste zu streichen, sofern nicht bis dahin die Eintragung auf Grund des Qualifikationsnachweises über die Absolvierung des Basismoduls gemäß § 3 Abs. 1 Z 1 erfolgt ist und nicht Abs. 5 anzuwenden ist.
 (5) Ärzte und Ärztinnen, die eine Berufsausübung (Abs. 3) in der Dauer von mehr als 24 Monaten glaubhaft gemacht haben, sind längstens nach Ablauf des 31.12.2009 aus der Liste zu streichen, sofern nicht bis dahin die Eintragung auf Grund des Qualifikationsnachweises über die Absolvierung des Basismoduls gemäß § 3 Abs. 1 Z 1 erfolgt ist. In diesen Fällen gilt § 3 Abs. 1 Z 1 mit der Maßgabe, dass das Basismodul insgesamt zumindest 18 Einheiten umfasst, die Weiterbildungsinhalte gemäß Anhang 1 Z 1 entfallen und die Weiterbildungsinhalte
 - 1. gemäß Anhang 1 Z 2 und 3 im Umfang von insgesamt drei Mindesteinheiten,
 - 2. gemäß Anhang 1 Z 4, 6 und 8 im Umfang von jeweils drei Mindesteinheiten,
