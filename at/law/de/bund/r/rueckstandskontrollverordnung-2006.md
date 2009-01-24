@@ -60,24 +60,25 @@ Im Übrigen gelten die Begriffsbestimmungen des LMSVG und der dieses Gesetz und 
 - 3. die Bestimmungen betreffend die Vorgangsweise bei den Probenahmen sowie den Umfang und die Häufigkeit der Probenahmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40076417","since":"2006-03-14"} -->
+<!-- {"label":"§ 4","id":"NOR40104065","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-Kriterien des Überwachungsplanes
+**Kriterien des Überwachungsplanes**
 § 4. Bei der Erstellung des Überwachungsplanes gelten folgende Kriterien:
 - 1. bei Stoffen der Gruppe A des Anhanges dieser Verordnung sind Umfang und Art der zu prüfenden Stoffe im Hinblick auf den Nachweis der vorschriftswidrigen Verwendung zugelassener und nicht zugelassener Stoffe oder Erzeugnisse zu berücksichtigen;
 - 2. bei Stoffen der Gruppe B des Anhanges dieser Verordnung sind Umfang und Art der zu prüfenden Stoffe
   - a) im Hinblick auf den Nachweis der vorschriftswidrigen Verwendung,
   - b) im Hinblick auf den Nachweis der Überschreitung der Höchstmengen oder Höchstwerte folgender Rechtsvorschriften:
-aa. Anhänge I und III der Verordnung (EWG) Nr. 2377/90, bb. Schädlingsbekämpfungsmittel-Höchstwerteverordnung, BGBl. II Nr. 441/2002,
-cc. Verordnung (EG) Nr. 466/2001 zur Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln (ABl. Nr. L 77 vom 8. März 2001 S. 1) und
+    - aa. Anhänge I und III der Verordnung (EWG) Nr. 2377/90,
+    - (bb) Verordnung (EG) Nr. 396/2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG (ABl. Nr. L 70 vom 16. März 2005, S. 1),
+    - (cc) Verordnung (EG) Nr. 1881/2006 zur Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln (ABl. Nr. L 364 vom 20. Dezember 2006, S. 5) und
   - c) im Hinblick auf den Nachweis der Überschreitung von Höchstmengen oder Höchstwerten auch die Richt- und Höchstwerte für Schadstoffe des Österreichischen Lebensmittelbuches, III. Auflage,
 zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40083746","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40104066","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-Probenahme
-§ 5. (1) Die Durchführung der Probenahme obliegt dem Landeshauptmann. Dieser hat auf Grund des Überwachungsplanes gemäß § 3 einen Probenziehungsplan für das jeweilige Bundesland zu erstellen. Die vom Landeshauptmann betrauten Personen haben die Proben unabhängig vom Probeentnahmeort unvorhersehbar und unerwartet an unterschiedlichen Wochentagen und zu unterschiedlichen Tageszeiten zu nehmen. Die Probenahme hat unter Bedachtnahme auf Hinweise betreffend eine vorschriftswidrige Behandlung oder Überschreitung von Höchst- oder Richtwerten zu erfolgen.
+**Probenahme**
+§ 5. (1) Die Durchführung der Probenahme obliegt dem Landeshauptmann. Die Auswahl der jährlich zu beprobenden und zu kontrollierenden Betriebe eines jeden Bundeslandes hat durch den Landeshauptmann auf Basis des Überwachungsplanes gemäß § 3 risikobasiert und bundesländerspezifisch sowie unter Befassung der Agentur zu erfolgen (Probenziehungsplan des Bundeslandes). Der Landeshauptmann hat die hierfür notwendigen Unterlagen und Informationen, insbesondere die Liste der Herkunftsbetriebe, die durch eine vorschriftswidrige Behandlung oder Überschreitung von Höchst- oder Richtwerten auffällig sind, der Agentur zur Verfügung zu stellen. Die vom Landeshauptmann betrauten Personen haben die Proben unabhängig vom Probeentnahmeort unvorhersehbar und unerwartet an unterschiedlichen Wochentagen und zu unterschiedlichen Tageszeiten, über das gesamte Probenjahr verteilt, zu nehmen.
 (2) Für die Auswahl der Tiere, der Tierkörper, des Fleisches oder der tierischen Primärerzeugnisse, von denen eine Probe zu entnehmen ist, hat die vom Landeshauptmann betraute Person insbesondere folgende Kriterien zu berücksichtigen:
 - 1. Geschlecht, Alter, Tierart, Haltungs- und Produktionssystem der Tiere;
 - 2. Informationen über den Unternehmer;
@@ -127,16 +128,17 @@ Tierart, Art und Menge, Entnahmeart, Entnahmeort und Entnahmedatum der Probe sow
 dem Bundesministerium für Gesundheit und Frauen oder einer anderen von der Bundesministerin für Gesundheit und Frauen benannten Stelle zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40076423","since":"2006-03-14"} -->
+<!-- {"label":"§ 10","id":"NOR40104067","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-3. Abschnitt
-Betriebliche Bestimmungen und Eigenkontrollen
-Bestimmungen für Betriebe
-§ 10. (1) Betriebe, die Nutztiere halten, sowie Betriebe, die Erzeugnisse der Aquakultur, Milch, Eier oder Honig in Verkehr bringen, müssen gemäß § 10 LMSVG entweder eingetragen oder zugelassen sein und sind in die Kontrollen gemäß dem 4. Abschnitt einzubeziehen.
-(2) Für Betriebe gemäß Abs. 1 gelten hinsichtlich der von ihnen gehaltenen Nutztiere folgende Bestimmungen:
+**3. Abschnitt**
+**Betriebliche Bestimmungen und Eigenkontrollen**
+**Bestimmungen für Betriebe**
+§ 10. (1) Betriebe, die Nutztiere halten sowie Betriebe, die Erzeugnisse der Aquakultur im Sinne des § 1 Abs. 2 Z 4 erster Satz erzeugen, aufziehen, halten oder in Verkehr bringen, als auch Betriebe, die Milch, Eier oder Honig in Verkehr bringen, sind in die Kontrollen gemäß dem 4. Abschnitt einzubeziehen.
+(2) Für Betriebe gemäß Abs. 1 gelten hinsichtlich der von ihnen gehaltenen Nutztiere oder lebenden Erzeugnisse der Aquakultur (in Folge als „Tiere“ bezeichnet) folgende Bestimmungen:
 - 1. Es dürfen nur Tiere eingebracht oder gehalten werden, die keiner vorschriftswidrigen Behandlung unterzogen worden sind; ausgenommen hievon sind vorschriftswidrig behandelte Tiere, die unter amtlicher Aufsicht stehen, bis zu deren Tötung.
 - 2. Es dürfen nur Tiere zur Lebensmittelgewinnung herangezogen oder zur Schlachtung in Verkehr gebracht werden, die keiner vorschriftswidrigen Behandlung unterzogen worden sind.
 - 3. Es dürfen nur Tiere zur Lebensmittelgewinnung herangezogen oder zur Schlachtung in Verkehr gebracht werden, bei denen nach Verabreichung von zugelassenen Stoffen oder Erzeugnissen die vorgeschriebene Wartezeit eingehalten worden ist.
+- 4. Tiere können nach Verabreichung eines Arzneimittels mit einer festgelegten Wartezeit noch vor Ablauf der Wartezeit zur weiteren Nutzung, aber nicht direkt zur Schlachtung in Verkehr gebracht werden. Die Gewinnung und das Inverkehrbringen tierischer Primärerzeugnisse von diesen Tieren sind jedoch nur nach Ablauf der entsprechenden Wartezeit zulässig. Der über die Tiere Verfügungsberechtigte hat den Beginn und die Dauer der Wartezeiten nachweislich in den die Tiere begleitenden Bescheinigungen und Dokumenten anzugeben.
 (3) Schlachtbetriebe dürfen Tiere nur übernehmen, wenn der über diese Tiere Verfügungsberechtigte schriftlich bestätigt, dass
 - 1. die Wartezeiten eingehalten wurden,
 - 2. die Tiere keine Rückstände in Mengen aufweisen, welche die zulässigen Höchstmengen überschreiten und
@@ -144,7 +146,7 @@ Bestimmungen für Betriebe
 (4) Fleisch oder Erzeugnisse der Aquakultur dürfen nur dann übernommen werden, wenn der Schlachtbetrieb oder der Produzent von Erzeugnissen der Aquakultur schriftlich bestätigt, dass
 - 1. keine Rückstände in Mengen, welche die zulässigen Höchstmengen überschreiten, vorhanden sind und
 - 2. keine Rückstände von nicht zugelassenen oder verbotenen Stoffen oder Erzeugnissen darin enthalten sind.
-(5) Erstverarbeitungsbetriebe dürfen Milch, Eier oder Honig nur dann übernehmen - unabhängig davon, ob die Übernahme vom Tierhalter oder einer anderen natürlichen oder juristischen Person erfolgt - wenn eine schriftliche Bestätigung vorliegt, dass diese Erzeugnisse
+(5) Erstverarbeitungsbetriebe dürfen Milch, Eier oder Honig nur dann übernehmen – unabhängig davon, ob die Übernahme vom Tierhalter oder einer anderen natürlichen oder juristischen Person erfolgt – wenn eine schriftliche Bestätigung vorliegt, dass diese Erzeugnisse
 - 1. von Tieren stammen, die keiner vorschriftswidrigen Behandlung unterzogen worden sind,
 - 2. auf Basis der Ergebnisse der Eigenkontrolle keine Rückstände von nicht zugelassenen Stoffen oder Erzeugnissen enthalten,
 - 3. von Tieren stammen, bei denen nach Verabreichung von zugelassenen Stoffen oder Erzeugnissen die vorgeschriebene Wartezeit eingehalten worden ist und
@@ -167,10 +169,10 @@ Diese schriftliche Bestätigung kann auch Teil bestehender Verträge sein.
 (4) Die Einhaltung der Bestimmung des § 10 Abs. 3 ist beim Inverkehrbringen von Fleisch durch den Schlachtbetrieb schriftlich auf den Begleitpapieren zu bestätigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40083748","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40104068","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-Aufzeichnungen
-§ 12. (1) Der behandelnde Tierarzt ist verpflichtet, im Rahmen seiner Tätigkeit in Tierhaltungsbetrieben die Bestimmungen dieser Verordnung einzuhalten. Dabei ist im Bestandsregister fortlaufend Zeitpunkt und Art der verordneten oder durchgeführten Behandlungen, die genauen Angaben zur Identität der behandelten Tiere und bei Erzeugnissen der Aquakultur die genaue Kennzeichnung der Teiche sowie die jeweiligen Wartezeiten noch am Tage der Behandlung einzutragen. Bei Rindern ist zur Feststellung der Identität die Rinderkennzeichnungs-Verordnung 1998, BGBl. II Nr. 408/1997, bei Schweinen, Schafen und Ziegen ist die Tierkennzeichnungs- und Registrierungsverordnung 2005, BGBl. II Nr. 210/2005, zu beachten.
+**Aufzeichnungen**
+§ 12. (1) Der behandelnde Tierarzt ist verpflichtet, im Rahmen seiner Tätigkeit in Tierhaltungsbetrieben die Bestimmungen dieser Verordnung einzuhalten. Dabei ist im Bestandsregister fortlaufend Zeitpunkt und Art der verordneten oder durchgeführten Behandlungen, die genauen Angaben zur Identität der behandelten Tiere und bei Erzeugnissen der Aquakultur die genaue Kennzeichnung der Teiche sowie die jeweiligen Wartezeiten noch am Tage der Behandlung einzutragen. Bei Rindern ist zur Feststellung der Identität die Rinderkennzeichnungs-Verordnung 2008, BGBl. II Nr. 201/2008, bei Schweinen, Schafen und Ziegen ist die Tierkennzeichnungs- und Registrierungsverordnung 2007, BGBl. II Nr. 166/2007, zu beachten.
 (2) Tierhalter, Betriebsinhaber, Produzenten von Erzeugnissen der Aquakultur sowie Imker sind verpflichtet, Zeitpunkt und Art der durchgeführten Behandlungen und die Angaben gemäß Abs. 1 noch am Tage der Behandlung in das Bestandsregister fortlaufend einzutragen, sofern dies nicht bereits durch den Tierarzt erfolgt ist, sowie die Wartezeiten einzuhalten. Diese Aufzeichnungen sind fünf Jahre lang aufzubewahren und den vom Landeshauptmann betrauten Personen auf Verlangen zur Einsicht vorzulegen.
 (3) Der behandelnde Tierarzt hat den Tierhalter, Betriebsinhaber beziehungsweise Produzenten bei der Verschreibung, Verabreichung oder Abgabe von Arzneimitteln, die Rückstände verursachen, nachweislich über die einzuhaltende Wartezeit zu informieren.
 
@@ -201,9 +203,9 @@ Aufzeichnungen
 (3) Betriebsinhaber, Tierhalter, Produzenten von Erzeugnissen der Aquakultur, Imker und behandelnder Tierarzt haben bei Verdacht auf vorschriftswidrige Behandlung den Aufsichtsorganen auf Verlangen alle schriftlichen Aufzeichnungen, welche die Art der Behandlung rechtfertigen können, zur Einsicht vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40083749","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40104069","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-Vorschriftswidrige Behandlung
+**Vorschriftswidrige Behandlung**
 § 15. (1) Besteht auf Grund von Kontrollen gemäß § 3 oder gemäß einer Meldung im Sinne des § 4 Abs. 4 der Fleischuntersuchungsverordnung 2006 oder von Kontrollen von Lebensmitteln tierischer Herkunft nach dem LMSVG der Verdacht auf vorschriftswidrige Behandlung oder wird eine vorschriftswidrige Behandlung nachgewiesen, so hat der Landeshauptmann über den betroffenen Bestand unverzüglich gemäß § 58 LMSVG mit Bescheid eine Sperre zu verhängen. Die Tiere des betroffenen Bestandes sind in geeigneter Weise eindeutig zu kennzeichnen oder zu definieren. Erforderlichenfalls kann die Sperre auf alle Tierbestände des Betriebes ausgedehnt werden.
 (2) Bei Erstellung des Bescheides gemäß Abs. 1 sind folgende Kriterien zu beachten:
 - 1. den Namen des Verfügungsberechtigten über die betroffenen Tiere (Tierhalter beziehungsweise Betriebsinhaber),
@@ -214,12 +216,12 @@ Vorschriftswidrige Behandlung
 - 6. die Dauer der Sperre, die mindestens bis zum Abschluss der Untersuchungen und sodann unter Berücksichtigung von § 17 Abs. 1 zu bemessen ist.
 (3) Hinsichtlich Honig sind die Standorte gemäß § 39 Abs. 1 Z 2 LMSVG zu sperren und die Kennzeichnung der Bienenstöcke anzuordnen.
 (4) Im Bescheid gemäß Abs. 1 oder 3 sind die erforderlichen Maßnahmen gemäß § 39 Abs. 1 Z 1 LMSVG für Milch, Eier oder Honig vorzusehen.
-(5) Der Landeshauptmann hat die unverzügliche Meldung oder Eintragung der Bestands- oder Betriebssperre in bestehende Tierdatenbanken wie die österreichische Rinderdatenbank, die Zentrale Schweinedatenbank (ZSDB) oder das Veterinärinformationssystem (VIS) zu veranlassen.
+(5) Der Landeshauptmann hat die unverzügliche Meldung oder Eintragung der Bestands- oder Betriebssperre in das Verbrauchergesundheitsinformationssystem (VIS) zu veranlassen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40083750","since":"2006-11-01","amended_by":"BGBl. II Nr. 395/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40104070","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-Maßnahmen
+**Maßnahmen**
 § 16. (1) In den gesperrten Beständen oder Betrieben ist vom Landeshauptmann Folgendes durchzuführen:
 - 1. Es sind Untersuchungen an Tieren, ausgenommen Erzeugnisse der Aquakultur, vorzunehmen, um vorschriftswidrige Behandlungen und vor allem etwaige Spuren von Einpflanzungen (zB arzneimittelabgebende Implantate) feststellen zu können, und es ist eine repräsentative Anzahl an Stichproben zu entnehmen. Hierzu besteht die Möglichkeit, wenn dies zur Abklärung eines Verdachtes auf vorschriftswidrige Behandlung unverzichtbar ist, auch Schlachtungen gemäß § 4 Abs. 2 der Fleischuntersuchungsverordnung 2006 anzuordnen.
 - 2. Bei Erzeugnissen der Aquakultur sind bei Kontrollen mehr als die Hälfte der Teiche der betroffenen Teichwirtschaft zu beproben, wobei der Probenumfang abhängig von der Größe der einzelnen Teiche mindestens zwei bis höchstens zehn Fische umfassen muss. Es sind vorzugsweise Fische zu beproben, die zur Abgabe bestimmt sind. Erforderlichenfalls sind auch amtliche Proben von Futtermitteln und andere weiterführende Proben zu entnehmen.
@@ -228,9 +230,9 @@ Maßnahmen
 - 5. Bei Milch, Eiern oder Honig sind Kontrollen gemäß § 35 LMSVG durchzuführen.
 (2) Erstreckt sich der Verdacht auf vorschriftswidrige Behandlung auch auf andere Tierarten sowie auf weitere Bestände von Tieren in anderen Betrieben, die in wirtschaftlicher Verbindung zum kontrollierten Betrieb stehen, so sind die notwendigen Kontrollen vorzunehmen und erforderlichenfalls ist gemäß § 15 vorzugehen.
 (3) Für die Bewertung der Untersuchungsergebnisse betreffend die in den gesperrten Beständen gezogenen Proben gemäß Abs. 1 Z 1 oder 2 gilt Folgendes:
-- 1. Ergibt sich bei der Hälfte oder bei mehr als der Hälfte der genommenen Proben - ausgenommen Erzeugnisse der Aquakultur- ein positiver Befund, so hat der Betriebsinhaber die Wahl, ob er alle zum betroffenen Bestand gehörenden Tiere auf eigene Kosten kontrollieren lässt oder ob der Bestand gemäß §§ 15 und 17 Abs. 1 bis zur Abgabe der Tiere zur Tötung gesperrt bleiben soll. Werden auf Veranlassung des Betriebsinhabers alle Tiere des betroffenen Bestandes kontrolliert, so ist die Sperre der für unbedenklich befundenen Tiere aufzuheben.
+- 1. Ergibt sich bei der Hälfte oder bei mehr als der Hälfte der genommenen Proben – ausgenommen Erzeugnisse der Aquakultur- ein positiver Befund, so hat der Betriebsinhaber die Wahl, ob er alle zum betroffenen Bestand gehörenden Tiere auf eigene Kosten kontrollieren lässt oder ob der Bestand gemäß §§ 15 und 17 Abs. 1 bis zur Abgabe der Tiere zur Tötung gesperrt bleiben soll. Werden auf Veranlassung des Betriebsinhabers alle Tiere des betroffenen Bestandes kontrolliert, so ist die Sperre der für unbedenklich befundenen Tiere aufzuheben.
 - 2. Ergibt sich bei weniger als der Hälfte der genommenen Proben – ausgenommen Erzeugnisse der Aquakultur- ein positiver Befund, so sind bei den nicht beprobten Tieren des Bestandes vor dem Verbringen zur Schlachtung Stichproben zu entnehmen und untersuchen zu lassen. Erforderlichenfalls ist § 4 Abs. 2 Fleischuntersuchungsverordnung 2006 in Verbindung mit § 17 Abs. 4 Satz 2 bis 4 anzuwenden. Ist bei der Untersuchung der Stichproben wenigstens ein Tier positiv, so sind alle Tiere zu untersuchen. Die Sperre der für unbedenklich befundenen Tiere ist aufzuheben.
-- 3. Ergibt sich bei Erzeugnissen der Aquakultur bei mehr als der Hälfte der beprobten Teiche ein positiver Befund, so hat der Betriebsinhaber die Wahl, ob er auf eigene Kosten alle in der Anlage vorhandenen Teiche oder Becken oder teichähnliche Becken, in denen Fische gehalten werden, kontrollieren lassen will oder ob er alle Fische zur Tötung abgibt.
+- 3. Ergibt sich bei Erzeugnissen der Aquakultur bei der Hälfte oder mehr als der Hälfte der beprobten Teiche ein positiver Befund, so hat der Betriebsinhaber die Wahl, ob er auf eigene Kosten alle in der Anlage vorhandenen Teiche oder Becken oder teichähnliche Becken, in denen Fische gehalten werden, kontrollieren lassen will (Stichprobenkontrollen gemäß Abs. 1 Z 2) oder ob er alle Fische zur Tötung abgibt. Werden alle Teiche oder Becken oder teichähnliche Becken auf Veranlassung des Betriebsinhabers kontrolliert, so sind die Fische aus Teichen mit positivem Befund zu töten. Für die als unbedenklich befundenen Teiche ist die Sperre aufzuheben.
 - 4. Ergibt sich bei Erzeugnissen der Aquakultur bei weniger als der Hälfte der beprobten Teiche ein positiver Befund, so sind alle Fische der betroffenen Teiche mit positivem Befund zu töten. Vor einem beabsichtigten Verbringen von Fischen aus der gesperrten Teichanlage aus nicht beprobten Teichen sind repräsentative Stichprobenkontrollen gemäß Abs. 1 Z 2 durchzuführen. Ist eine Probe positiv, so sind alle in der Anlage vorhandenen Teiche oder Becken oder teichähnliche Becken, in denen Fische gehalten werden, zu untersuchen. Für die als unbedenklich befundenen Teiche ist die Sperre aufzuheben.
 - 5. Ergeben die Untersuchungen bei keinem der Tiere beziehungsweise bei keinem der Teiche einen positiven Befund, so ist die Sperre unter Einhaltung des Abs. 6 aufzuheben.
 (4) Aus einem gemäß § 15 Abs. 1 gesperrten Bestand oder gemäß Abs. 3 gesperrten Standort dürfen im Betrieb vorhandene Primärerzeugnisse der betroffenen Tierart und aus diesen hergestellte Verarbeitungsprodukte, die noch keiner Untersuchung unterzogen worden sind, nur dann in Verkehr gebracht werden, wenn sich nach amtlicher Probenziehung und Untersuchung keine Beanstandungsgründe ergeben, anderenfalls ist gemäß § 60 LMSVG vorzugehen. Dies gilt auch für die während der Sperre gewonnenen Primärerzeugnisse der betroffenen Tierart und aus diesen hergestellte Verarbeitungsprodukte.
@@ -250,10 +252,10 @@ Maßnahmen
 (5) Zulieferbetriebe des betroffenen Betriebes sind zum Nachweis des Ursprungs des vorschriftswidrig angewendeten Stoffes zusätzlich zu den Kontrollen gemäß § 13 einer verstärkten Kontrolle zu unterziehen. Dies gilt insbesondere auch für alle jene Betriebe, die der gleichen Zulieferungskette für Tiere und Futtermittel angehören.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40076431","since":"2006-03-14"} -->
+<!-- {"label":"§ 18","id":"NOR40104071","since":"2009-01-24","amended_by":"BGBl. II Nr. 24/2009"} -->
 
-Maßnahmen bei Höchstwertüberschreitungen
-§ 18. (1) Werden bei Kontrollen nach dieser Verordnung oder gemäß einer Meldung im Sinne des § 4 Abs. 4 der Fleischuntersuchungsverordnung 2006 oder bei sonstigen Kontrollen im Rahmen des jährlichen Revisions- und Probenplans bei tierischen Primärerzeugnissen gemäß § 31 LMSVG Rückstände von zugelassenen Stoffen oder von Kontaminanten in Mengen festgestellt, welche die in den Anhängen I und III der Verordnung (EWG) Nr. 2377/90 festgelegten Höchstmengen oder die in den lebensmittelrechtlichen Vorschriften festgelegten Höchst- beziehungsweise Richtwerte oder die Höchstgehalte der Verordnung (EG) Nr. 466/2001 überschreiten, so hat der Landeshauptmann im Herkunftsbetrieb der Tiere Ermittlungen und Kontrollen gemäß Abs. 2 zur Feststellung der Ursachen der Überschreitung durchzuführen.
+**Maßnahmen bei Höchstwertüberschreitungen**
+§ 18. (1) Werden bei Kontrollen nach dieser Verordnung oder gemäß einer Meldung im Sinne des § 4 Abs. 4 der Fleischuntersuchungsverordnung 2006 oder bei sonstigen Kontrollen im Rahmen des jährlichen Revisions- und Probenplans bei tierischen Primärerzeugnissen gemäß § 31 LMSVG Rückstände von zugelassenen Stoffen oder von Kontaminanten in Mengen festgestellt, welche die in den Anhängen I und III der Verordnung (EWG) Nr. 2377/90 festgelegten Höchstmengen oder die in den lebensmittelrechtlichen Vorschriften festgelegten Höchst- beziehungsweise Richtwerte oder die Höchstgehalte der Verordnung (EG) Nr. 1881/2006 überschreiten, so hat der Landeshauptmann im Herkunftsbetrieb der Tiere Ermittlungen und Kontrollen gemäß Abs. 2 zur Feststellung der Ursachen der Überschreitung durchzuführen.
 (2) Die Ermittlungen und Kontrollen gemäß Abs. 1 haben zumindest Folgendes zu umfassen:
 - 1. alle notwendigen Angaben zur Identifizierung der Tiere des betroffenen Bestandes sowie des Herkunftsbetriebes,
 - 2. alle Daten betreffend die Kontrollen und deren Ergebnisse,
