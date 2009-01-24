@@ -21,13 +21,13 @@ language_status: "official"
 Soweit Landesgesetze den Verkehr mit bebauten oder zur Bebauung bestimmten Grundstücken verwaltungsbehördlichen Beschränkungen unterwerfen (Art. 19 Abs. 1 Z 6 B-VG) und mit einer solchen Beschränkung zivilrechtliche Wirkungen verbunden sein sollen, sind im Sinn des Art. 15 Abs. 9 B-VG die entsprechenden zivilrechtlichen Bestimmungen, jedoch nur in Übereinstimmung mit den folgenden Regelungen, zu treffen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG12004813","since":"1993-04-17"} -->
+<!-- {"label":"Art. 2","id":"LBG40009342","since":"2009-01-24","amended_by":"LGBl. Nr. 41/2009"} -->
 
 **Abschnitt II**
 **Zivilrechtliche Wirkung der Verkehrsbeschränkung**
 **Artikel 2**
 (1) Solange die erforderliche verwaltungsbehördliche Genehmigung oder eine Bestätigung der Behörde über die Nichtuntersagung eines nach landesgesetzlichen Vorschriften anzuzeigenden Rechtsvorgangs nicht erteilt oder eine nach diesen Vorschriften erforderliche Erklärung nicht abgegeben ist, darf das zugrundeliegende Rechtsgeschäft nicht durchgeführt werden; insbesondere ist eine grundbücherliche Eintragung des Rechts nicht zulässig. Die Parteien sind jedoch an das Rechtsgeschäft gebunden. Mit der Versagung der Genehmigung beziehungsweise mit der Untersagung wird das Rechtsgeschäft rückwirkend rechtsunwirksam.
-(2) Ein Rechtsgeschäft wird auch unwirksam, wenn nicht binnen zweier Jahre nach Ablauf der dafür bestimmten Frist das Ansuchen um die verwaltungsbehördliche Genehmigung, die Anzeige des Rechtsvorgangs bei der Behörde beziehungsweise die erforderliche Erklärung nachgeholt wird.
+(2) Ein Rechtsgeschäft wird auch unwirksam, wenn die Behörde davon Kenntnis erlangt und eine angemessene Frist zur Nachholung des Ansuchens um die erforderliche verwaltungsbehördliche Genehmigung, der erforderlichen Anzeige des Rechtsvorganges bei der Behörde oder der erforderlichen Erklärung setzt, diese Handlung aber nicht innerhalb dieser Frist nachgeholt wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"LBG12004814","since":"1993-04-17"} -->
@@ -109,12 +109,12 @@ Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bew
 (3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Überbieter untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht das Überbot zurückzuweisen.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG12004821","since":"1993-04-17"} -->
+<!-- {"label":"Art. 10","id":"LBG40009343","since":"2009-01-24","amended_by":"LGBl. Nr. 41/2009"} -->
 
 **Abschnitt V**
 **Freiwillige Feilbietung**
 **Artikel 10**
-Der Abschnitt IV ist auf die freiwillige Feilbietung einer Liegenschaft (§§ 267 ff. Außerstreitgesetz) und die Versteigerung einer gemeinschaftlichen Liegenschaft (§ 352 EO) entsprechend anzuwenden.
+Der Abschnitt IV ist auf die freiwillige Feilbietung einer Liegenschaft (§§ 191 ff Außerstreitgesetz) und die Versteigerung einer gemeinschaftlichen Liegenschaft (§ 352 EO) entsprechend anzuwenden.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"LBG12004822","since":"1993-04-17"} -->
