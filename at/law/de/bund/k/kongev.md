@@ -105,3 +105,9 @@ language_status: "official"
 - 3. Rücknahme abgegebener Karten und Eintragung im Register,
 - 4. Auskunftserteilungen,
 - 5. Aufteilung der eingehobenen Kostenersätze.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40104094","since":"2009-01-29","amended_by":"BGBl. II Nr. 28/2009"} -->
+
+**Inkrafttreten**
+§ 8. § 6 in der Fassung der Verordnung BGBl. II Nr. 28/2009 tritt mit 1. Feber 2009 in Kraft.
