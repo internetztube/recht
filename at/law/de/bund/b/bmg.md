@@ -260,7 +260,7 @@ Einrichtung der Bundesministerien
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40095776","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 17b","id":"NOR40103931","since":"2009-01-31","amended_by":"BGBl. I Nr. 3/2009"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -312,6 +312,14 @@ Einrichtung der Bundesministerien
 - 1. Abschnitt A Z 7, Abschnitt B, Abschnitt H Z 16 und Abschnitt L Z 16 und 17 des Teiles 2 der Anlage zu § 2 treten mit 1. März 2007 in Kraft.
 - 2. Abschnitt E Z 1, Abschnitt F Z 6 und Abschnitt K Z 13 des Teiles 2 der Anlage zu § 2 treten mit 1. Jänner 2008 in Kraft.
 - 3. § 16 Z 6 ist bezüglich der aus dem Bundesministerium für Inneres in das Bundeskanzleramt übernommenen Bediensteten anzuwenden.
+(20) Für das Inkrafttreten durch die Bundesministeriengesetz-Novelle 2009, BGBl. I Nr. 3/2009, neu gefasster oder eingefügter Bestimmungen, für das Außerkrafttreten durch dasselbe Bundesgesetz aufgehobener Teile dieses Bundesgesetzes sowie für den Übergang zur neuen Rechtslage gelten §§ 16 und 16a sowie die folgenden Bestimmungen:
+- 1. § 1 Abs. 1, § 7 Abs. 6 und 10, § 8 Abs. 1, Z 3 und 7 des Teiles 1 der Anlage zu § 2 sowie Abschnitt A Z 6, Abschnitt C (neu), die Bezeichnungen der neuen Abschnitte D bis I, Abschnitt D (neu) Z 2, die Überschriften der Abschnitte E (neu) und L, Abschnitt F (neu) Z 1, Abschnitt H (neu), Abschnitt I (neu) Z 7 und 17, Abschnitt J Z 5, Abschnitt K Z 13, Abschnitt L Z 21 lit. i und 34 bis 41 wie auch Abschnitt M Z 3 des Teiles 2 der Anlage zu § 2 treten mit 1. Februar 2009 in Kraft. Zugleich treten § 7 Abs. 7 sowie Abschnitt A Z 17, Abschnitt E (neu) Z 7 bis 13 und der bisherige Abschnitt I des Teiles 2 der Anlage zu § 2 außer Kraft.
+- 2. § 16 Z 6 ist bezüglich
+  - a) der aus dem Bundeskanzleramt in das Bundesministerium für Landesverteidigung und Sport,
+  - b) der aus dem Bundesministerium für Gesundheit, Familie und Jugend in das Bundesministerium für Wirtschaft, Familie und Jugend sowie
+  - c) der aus dem Bundesministerium für Wirtschaft und Arbeit in das Bundesministerium für Arbeit, Soziales und Konsumentenschutz
+übernommenen Bediensteten anzuwenden.
+- 3. § 3a und § 7 Abs. 5a treten mit 1. Jänner 2013 in Kraft. Die durch sie erforderlich werdenden Maßnahmen sind jedoch so rechtzeitig zu treffen, dass sie spätestens mit dem genannten Zeitpunkt wirksam werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
