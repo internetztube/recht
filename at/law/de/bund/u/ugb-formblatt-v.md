@@ -32,11 +32,10 @@ language_status: "official"
 (2) Die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 9/2009 treten mit 1. Februar 2009 in Kraft. Die nach der Stammfassung der UGB-Formblatt-V ausgegebenen Formblätter “UGB-Form 2” und “UGBForm 4” dürfen aufbrauchend weiter verwendet werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40101555","since":"2008-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40103980","since":"2009-02-01","amended_by":"BGBl. II Nr. 9/2009"} -->
 
-Anlage 1
-(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-Bundesgesetzblatt II Nr. 316/2008
+**Anlage 1**
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40101556","since":"2008-11-01"} -->
@@ -113,8 +112,7 @@ ________
 3) Der Jahresabschluss kann daher gemäß § 277 Abs. 6 UGB in Papierform eingereicht werden.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40101557","since":"2008-11-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40103981","since":"2009-02-01","amended_by":"BGBl. II Nr. 9/2009"} -->
 
-Anlage 3
-(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-Bundesgesetzblatt II Nr. 316/2008
+**Anlage 3**
+(Anm.: Anlage ist als PDF dokumentiert.)
