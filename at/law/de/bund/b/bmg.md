@@ -841,7 +841,7 @@ Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspekto
 <!-- {"label":"Anl. 2L","id":"NOR40147779","since":"2009-02-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Anlage zu § 2**
-**L. Bundesministerium für Wirtschaft und Arbeit**
+**L. Bundesministerium für Wirtschaft, Familie und Jugend**
 - 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Verkehr, Innovation und Technologie fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten des Handels und der Verrichtung von
@@ -887,7 +887,7 @@ Soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen,
   - f) Angelegenheiten des Abschlusses von für die Bundesverwaltung verbindlichen Rahmenverträgen auf dem Gebiet der Beschaffung von Energielieferungen;
   - g) die Koordination des gesamten Raummanagements des Bundes im In- und Ausland, einschließlich in Bestand genommener Objekte und solcher, die ansonsten in die Verwaltung eines anderen Ressorts fallen;
   - h) die Erarbeitung eines Bedarfsplanes für die gesamte Raumnutzung des Bundes unter Zugrundelegung der Planungen der Fachressorts als Grundlage für die Mietenbudgetierung;
-  - i) die Bestimmungen der lit. g und h gelten für das Bundesministerium für Landesverteidigung nur insoweit, als dadurch die Erfüllung der Verpflichtungen gemäß § 23 Bundesimmobiliengesetz BGBl. I Nr. 141/2000 umfasst sind.
+  - i) die Bestimmungen der lit. g und h gelten für das Bundesministerium für Landesverteidigung und Sport nur insoweit, als dadurch die Erfüllung der Verpflichtungen gemäß § 23 Bundesimmobiliengesetz BGBl. I Nr. 141/2000 umfasst sind.
 Die Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H., der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergartengesellschaft m.b.H., solange der Bund Gesellschafter ist.
 - 22. Baukoordinierung.
 - 23. Bundesmobilienverwaltung.
@@ -907,29 +907,22 @@ Angelegenheiten der Koordination der raumbezogenen Grundlagen im Krisenmanagemen
 - 31. Regionalförderung, soweit es sich um einzelbetriebliche Förderungsmaßnahmen im industriell-gewerblichen Bereich handelt.
 - 32. Angelegenheiten des ERP-Fonds sowie des Verkehrs mit den für wirtschaftliche Hilfsmaßnahmen zuständigen Stellen der Vereinigten Staaten von Amerika in diesen Angelegenheiten.
 - 33. Angelegenheiten staatseigener Unternehmen, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
-- 34. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
+- 34. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
+- 35. Angelegenheiten des Familienpolitischen Beirates.
+- 36. Angelegenheiten der Familienberatungsförderung.
+- 37. Angelegenheiten des Familienlastenausgleiches.
+- 38. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+  - a) Wohnungswesen;
+  - b) öffentliche Abgaben;
+  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+  - e) Volksbildung.
+- 39. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+- 40. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
 Dazu gehören insbesondere auch:
-  - a) Arbeitsvertragsrecht.
-Dazu gehören insbesondere auch:
-Arbeitsvertragsrechtliche Sonderregelungen für einzelne Arbeitnehmergruppen, wie Angelegenheiten des Urlaubes und der Schlechtwetterentschädigung für Bauarbeiter;
-Angelegenheiten der Heimarbeit und der Rechtsverhältnisse arbeitnehmerähnlicher Personen;
-hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen.
-  - b) Arbeitnehmerschutzrecht.
-Dazu gehören insbesondere auch:
-Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
-Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
-Arbeitsinspektorate mit Ausnahme des Verkehrs-Arbeitsinspektorates.
-  - c) Arbeits- und Betriebsverfassungsrecht.
-Dazu gehören insbesondere auch:
-Gesetzliche Interessenvertretungen der Arbeitnehmer;
-Angelegenheiten des Schlichtungswesens;
-Angelegenheiten der Betriebsvertretung.
-  - d) Kollektive Rechtsgestaltung auf dem Gebiet des Arbeitsrechts.
-Dazu gehören insbesondere auch:
-Recht der Gesamtarbeitsverträge und der Festsetzung von
-Lohntarifen.
-- 35. Angelegenheiten des Arbeitsmarktes;
-Arbeitslosenversicherung.
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
+Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
+- 41. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz.
 
 ## Anl. 2M
 <!-- {"label":"Anl. 2M","id":"NOR40103959","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
