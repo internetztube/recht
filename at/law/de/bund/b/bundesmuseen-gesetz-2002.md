@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die besondere Zweckbestimmung jedes einzelnen Bundesmuseums (§ 2) ist in der Museumsordnung (§ 6) zu regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40106157","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40106158","since":"2009-02-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 5. (1) Der Bundesminister für Finanzen ist ermächtigt, im Einvernehmen mit der/dem Bundesminister/in für Unterricht, Kunst und Kultur und dem Bundesminister für Wirtschaft und Arbeit die in der Anlage A verzeichneten Immobilien (bzw. Teile von Immobilien) samt Zubehör den Bundesmuseen zum entgeltlichen Gebrauch zu überlassen, wobei sich das Entgelt am Kategoriemietzins D orientiert. Die Überlassung erfolgt auf Grund eines Überlassungsvertrages, der gleichzeitig mit der Erlassung der Museumsordnung des jeweiligen Bundesmuseums abzuschließen ist. Im Überlassungsvertrag ist festzulegen, dass die Erhaltung der Immobilie im Äußeren und in den konstruktiven Teilen vom für den staatlichen Hochbau zuständigen Bundesminister (derzeit Bundesminister für Wirtschaft und Arbeit) wahrgenommen wird; weiters, welche Teile der Liegenschaftsverwaltung vom jeweiligen Museum zu übernehmen sind; weiters Bestimmungen über die Verpflichtungen des jeweiligen Museums zur Erhaltung des betriebsbereiten Zustandes für dessen Zwecke, über das Zustimmungsverfahren des Bundes bei baubewilligungspflichtigen Maßnahmen des Museums und über die Inanspruchnahme technischer Dienstleistungen der Burghauptmannschaft Österreich; weiters unter welchen Bedingungen der Vertrag aufzulösen ist. Weiters ist der Bundesminister für Finanzen ermächtigt, gleichzeitig mit Erlassung der Museumsordnung und im Einvernehmen mit der/dem Bundesminister/in für Unterricht, Kunst und Kultur
 - 1. das bereits vorhandene sowie das vom Bund gemäß § 31a FOG und das gemäß § 4 Abs. 1 erworbene Sammlungsgut dem jeweiligen Bundesmuseum als Leihgabe zu überlassen;
@@ -86,13 +86,13 @@ language_status: "official"
 (5) Geht ein/e öffentlich-rechtlich Bedienstete/r des Bundes als Geschäftsführer/in ein Dienstverhältnis mit einem der im § 1 Z 1 bis 7 genannten Bundesmuseen ein, so ist er/sie für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087716","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40106159","since":"2009-02-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 7. (1) Die Kuratorien gemäß § 6 setzen sich wie folgt zusammen:
 - 1. aus zwei von der/dem Bundesminister/in für Unterricht, Kunst und Kultur bestellten Mitgliedern,
 - 2. aus einem vom Bundesminister für Finanzen entsandten Mitglied,
 - 3. aus einem vom Bundeskanzler entsandten Mitglied,
-- 4. aus einem vom Bundesminister für Wirtschaft und Arbeit entsandten Mitglied,
+- 4. aus einem vom Bundesminister für Wirtschaft, Familie und Jugend entsandten Mitglied,
 - 5. aus einem von der/dem Bundesminister/in für Unterricht, Kunst und Kultur bestellten, auf dem Forschungsgebiet des betreffenden Bundesmuseums tätigen Wissenschafter, der nicht Bediensteter dieses Bundesmuseums sein darf,
 - 6. aus einem von der/dem Bundesminister/in für Unterricht, Kunst und Kultur bestellten Mitglied aus dem Kreis der Förderer des betreffenden Bundesmuseums,
 - 7. aus einem vom zuständigen Betriebsrat entsandten Mitglied,
@@ -215,16 +215,16 @@ language_status: "official"
 § 20. Auf die Arbeitnehmer der Anstalten ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, mit Ausnahme des dritten Teiles, Abschnitt 4 und 5 und des fünften Teiles, anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40087723","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40106160","since":"2009-02-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 21. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 4 Abs. 1 der Bundesminister für Finanzen im Einvernehmen mit der/dem Bundesminister/in für Justiz und der/dem Bundesminister/in für Unterricht, Kunst und Kultur;
-- 2. hinsichtlich des § 5 Abs. 1 erster bis vierter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und der/dem Bundesminister/in für Unterricht, Kunst und Kultur;
+- 2. hinsichtlich des § 5 Abs. 1 erster bis vierter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend und der/dem Bundesminister/in für Unterricht, Kunst und Kultur;
 - 3. hinsichtlich des § 5 Abs. 1 fünfter bis letzter Satz der Bundesminister für Finanzen im Einvernehmen mit der/dem Bundesminister/in für Unterricht, Kunst und Kultur;
-- 4. hinsichtlich § 5 Abs. 5, § 6 Abs. 1 Z 4 sowie hinsichtlich § 15 Abs. 4 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit der/dem Bundesminister/in für Unterricht, Kunst und Kultur;
+- 4. hinsichtlich § 5 Abs. 5, § 6 Abs. 1 Z 4 sowie hinsichtlich § 15 Abs. 2 der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit der/dem Bundesminister/in für Unterricht, Kunst und Kultur;
 - 5. hinsichtlich § 7 Abs. 1 Z 2 der Bundesminister für Finanzen;
 - 6. hinsichtlich § 7 Abs. 1 Z 3 der Bundeskanzler;
-- 7. hinsichtlich § 7 Abs. 1 Z 4 der Bundesminister für Wirtschaft und Arbeit;
+- 7. hinsichtlich § 7 Abs. 1 Z 4 der Bundesminister für Wirtschaft, Familie und Jugend;
 - 8. hinsichtlich § 9 der Bundesminister für Finanzen, soweit Gerichts- und Justizverwaltungsgebühren betroffen sind, die/der Bundesminister/in für Justiz;
 - 9. hinsichtlich § 18 die/der Bundesminister/in für Justiz;
 - 10. im Übrigen die/der Bundesminister/in für Unterricht, Kunst und Kultur.
