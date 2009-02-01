@@ -385,17 +385,17 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 (2) Es treten mit 1. Jänner 2007 § 7 Abs. 2 und 4 sowie mit 1. März 2007 §§ 3, 4, 12, 13, 17, 18 und 32 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, in Kraft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40087618","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40106156","since":"2009-02-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Vollziehung**
 § 32. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 3 Abs. 1, Abs. 3 und 7, § 7 Abs. 2 und 3, § 13 Abs. 12 und des § 27 der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen;
 - 2. hinsichtlich des § 5 Abs. 1 und 2 der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Unterricht, Kunst und Kultur;
 - 3. hinsichtlich des § 5 Abs. 2 vorletzter Satz, § 7 Abs. 1, § 8, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, § 13 Abs. 3 Z 3, § 13 Abs. 4 Z 3, § 17 Abs. 5, § 21 Abs. 1 bis 3 der Bundesminister für Finanzen;
-- 4. hinsichtlich des § 11, § 17 Abs. 4, § 20, § 21 Abs. 4 und § 22 der Bundesminister für Wirtschaft und Arbeit;
+- 4. hinsichtlich des § 11, § 17 Abs. 4, § 21 Abs. 4 und § 22 der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - 5. hinsichtlich des § 13 Abs. 3 Z 4 und § 13 Abs. 4 Z 4 der Bundeskanzler;
 - 6. hinsichtlich des § 8, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
-- 7. hinsichtlich des § 17 Abs. 6 und § 25 der Bundesminister für Wirtschaft und Arbeit;
+- 7. hinsichtlich des § 17 Abs. 6 und § 25 der Bundesminister für Wirtschaft, Familie und Jugend;
 - 8. hinsichtlich der §§ 24 und 31 der jeweils zuständige Bundesminister;
 - 9. hinsichtlich des § 3 Abs. 3, letzter Satz, die Bundesregierung;
 - 10. im übrigen der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur.
