@@ -86,14 +86,15 @@ language_status: "official"
   - g) Sprache.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40062290","since":"2005-02-26"} -->
+<!-- {"label":"§ 6","id":"NOR40104093","since":"2009-02-01","amended_by":"BGBl. II Nr. 28/2009"} -->
 
 **Kostenersatz**
-§ 6. Für die Ausstellung der Kontrollgerätekarten ist ein Kostenersatz in folgender Höhe zu entrichten:
+§ 6. (1) Für die Ausstellung der Kontrollgerätekarten ist ein Kostenersatz in folgender Höhe zu entrichten:
 1. Werkstattkarte ............................. 97 Euro,
 2. Fahrerkarte ................................ 70 Euro,
 3. Unternehmenskarte .......................... 85 Euro,
 4. Kontrollkarte .............................. 70 Euro.
+(2) Wird in den Fällen des § 4 eine neue Fahrerkarte beantragt (Ersatzkarte), so ist für die Ausstellung der Ersatz-Fahrerkarte ein Kostenersatz von 14 Euro pro angefangenem Jahr der verbleibenden Gültigkeitsdauer zu entrichten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40062291","since":"2005-02-26"} -->
