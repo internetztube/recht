@@ -13,14 +13,14 @@ language_status: "official"
 # Arbeitsmarktförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40029973","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40104461","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Abschnitt 1
-Ziele und Aufgaben
-Verantwortung für den Arbeitsmarkt
-§ 1. (1) Der Bundesminister für Wirtschaft und Arbeit hat mit allen zu Gebote stehenden Mitteln zur Erreichung und Aufrechterhaltung der Vollbeschäftigung und zur optimalen Funktionsfähigkeit des Arbeitsmarktes beizutragen.
-(2) Die Aufgaben des Bundesministers für Wirtschaft und Arbeit gegenüber dem Arbeitsmarktservice richten sich nach dem Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994.
-(3) Der Bundesminister für Wirtschaft und Arbeit kann geeignete Unternehmen oder Einrichtungen mit der Wahrnehmung bestimmter Aufgaben nach diesem Bundesgesetz oder nach dem Arbeitskräfteüberlassungsgesetz (AÜG), BGBl. Nr. 196/1988, beauftragen.
+**Abschnitt 1**
+**Ziele und Aufgaben**
+**Verantwortung für den Arbeitsmarkt**
+§ 1. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat mit allen zu Gebote stehenden Mitteln zur Erreichung und Aufrechterhaltung der Vollbeschäftigung und zur optimalen Funktionsfähigkeit des Arbeitsmarktes beizutragen.
+(2) Die Aufgaben des Bundesministers für Arbeit, Soziales und Konsumentenschutz gegenüber dem Arbeitsmarktservice richten sich nach dem Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994.
+(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann geeignete Unternehmen oder Einrichtungen mit der Wahrnehmung bestimmter Aufgaben nach diesem Bundesgesetz oder nach dem Arbeitskräfteüberlassungsgesetz (AÜG), BGBl. Nr. 196/1988, beauftragen.
 (4) Die Beauftragung mit Aufgaben gemäß Abs. 3 hat nach den Grundsätzen der sparsamen, wirtschaftlichen und zweckmäßigen Erreichung der Ziele dieses Bundesgesetzes und des AÜG zu erfolgen. Die Leistungen sind in Form von Dienst- oder Werkleistungen zu erbringen.
 (5) Bei der Erbringung der Leistungen ist auf einen angemessenen Ausgleich der Interessen der Arbeitgeber und der Arbeitnehmer zu achten.
 
@@ -53,18 +53,18 @@ Verantwortung für den Arbeitsmarkt
 - 10. Die Vermittlung in einen von Streik oder Aussperrung betroffenen Betrieb sowie die Vermittlung von streikenden oder ausgesperrten Dienstnehmern ist unzulässig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099692","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40104462","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Berechtigung zur Arbeitsvermittlung
+**Berechtigung zur Arbeitsvermittlung**
 § 4. (1) Arbeitsvermittlung darf unter Beachtung der Bestimmungen dieses Bundesgesetzes ausgeübt werden
 - 1. vom Arbeitsmarktservice,
 - 2. von gesetzlichen Interessenvertretungen und kollektivvertragsfähigen Berufsvereinigungen,
 - 3. von gemeinnützigen Einrichtungen,
 - 4. von Inhabern einer Gewerbeberechtigung für das Gewerbe der Arbeitsvermittler oder, soweit ausschließlich Führungskräfte vermittelt werden, der Unternehmensberater einschließlich der Unternehmensorganisatoren.
-(2) Die Gewerbebehörden und der Bundesminister für Wirtschaft und Arbeit sowie die vom Bundesminister für Wirtschaft und Arbeit beauftragten Unternehmen und Einrichtungen sind berechtigt, Auskünfte über die Durchführung der Arbeitsvermittlung und Einsicht in die Unterlagen zu verlangen. Bei Bedarf nach regelmäßigen Informationen zum Zweck der Arbeitsmarktbeobachtung kann der Bundesminister für Wirtschaft und Arbeit durch Verordnung festlegen, dass bis zu zweimal jährlich bestimmte Eckdaten der Vermittlungstätigkeit mitzuteilen sind. Diese Verpflichtung kann abhängig vom Umfang der Vermittlungstätigkeit unterschiedlich festgelegt werden.
-(3) Die beabsichtigte Aufnahme der Vermittlungstätigkeit durch gemeinnützige Einrichtungen ist dem Bundesminister für Wirtschaft und Arbeit anzuzeigen. Die Anzeige hat die Statuten und Angaben zur beabsichtigten Vermittlungstätigkeit zu enthalten.
-(4) Der Bundesminister für Wirtschaft und Arbeit kann den gemeinnützigen Einrichtungen Auflagen zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes erteilen.
-(5) Der Bundesminister für Wirtschaft und Arbeit hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit zu untersagen, wenn sie diese nicht unentgeltlich im Sinne des § 2 Abs. 2 ausgeübt hat oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen hat. Der Bundesminister für Wirtschaft und Arbeit hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit auch zu untersagen, wenn auf Grund bestimmter Tatsachen angenommen werden muss, dass die Vermittlungstätigkeit nicht unentgeltlich ausgeübt werden wird oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen werden wird.
+(2) Die Gewerbebehörden und der Bundesminister für Arbeit, Soziales und Konsumentenschutz sowie die vom Bundesminister für Arbeit, Soziales und Konsumentenschutz beauftragten Unternehmen und Einrichtungen sind berechtigt, Auskünfte über die Durchführung der Arbeitsvermittlung und Einsicht in die Unterlagen zu verlangen. Bei Bedarf nach regelmäßigen Informationen zum Zweck der Arbeitsmarktbeobachtung kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung festlegen, dass bis zu zweimal jährlich bestimmte Eckdaten der Vermittlungstätigkeit mitzuteilen sind. Diese Verpflichtung kann abhängig vom Umfang der Vermittlungstätigkeit unterschiedlich festgelegt werden.
+(3) Die beabsichtigte Aufnahme der Vermittlungstätigkeit durch gemeinnützige Einrichtungen ist dem Bundesminister für Arbeit, Soziales und Konsumentenschutz anzuzeigen. Die Anzeige hat die Statuten und Angaben zur beabsichtigten Vermittlungstätigkeit zu enthalten.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann den gemeinnützigen Einrichtungen Auflagen zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes erteilen.
+(5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit zu untersagen, wenn sie diese nicht unentgeltlich im Sinne des § 2 Abs. 2 ausgeübt hat oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen hat. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit auch zu untersagen, wenn auf Grund bestimmter Tatsachen angenommen werden muss, dass die Vermittlungstätigkeit nicht unentgeltlich ausgeübt werden wird oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen werden wird.
 (6) Der Arbeitsvermittler darf nur jene offenen Stellen anbieten, über deren Anforderungen er Auskunft geben kann. Hat der Arbeitsvermittler falsche oder fehlerhafte Angaben gemacht oder Daten über Arbeitsuchende weitergegeben, die er nicht weitergeben darf, hat er den Arbeitsuchenden für den dadurch entstandenen Schaden Ersatz zu leisten.
 (7) Der Arbeitsvermittler muss über angemessene Geschäftsräume verfügen. Die Berechtigung zur Arbeitsvermittlung ist den Kunden in geeigneter Weise mitzuteilen.
 (8) Arbeitsuchende, die nicht die Staatsbürgerschaft einer Vertragspartei des EWR-Abkommens besitzen, dürfen, soweit es sich nicht um Künstler handelt, von den Berechtigten gemäß Abs. 1 Z 3 und 4 nur vermittelt werden, wenn die Arbeitsuchenden zur Ausübung einer unselbständigen Beschäftigung in Österreich ohne Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, nachweislich berechtigt sind oder die Vermittlung im Einvernehmen mit dem Arbeitsmarktservice erfolgt.
@@ -120,35 +120,34 @@ Berechtigung zur Arbeitsvermittlung
 (Anm.: § 18a aufgehoben durch BGBl. Nr. 314/1994)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40052745","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40104463","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Beihilfen als Anreiz zur Vereinbarung von Teilzeitarbeit für Eltern
-von Kleinkindern und zur Schaffung zusätzlicher Arbeitsplätze
+**Beihilfen als Anreiz zur Vereinbarung von Teilzeitarbeit für Eltern von Kleinkindern und zur Schaffung zusätzlicher Arbeitsplätze**
 § 26. (1) Zur finanziellen Abgeltung der erhöhten Aufwendungen bei Teilzeitarbeit, die durch die Verringerung der Arbeitszeit von Arbeitskräften mit Betreuungspflichten für Kleinkinder einschließlich der dadurch erforderlichen Einstellung von Ersatzarbeitskräften in Kleinunternehmen mit bis zu 20 Beschäftigten entstehen, können Beihilfen als Zuschuss gewährt werden. Derartige Aufwendungen können insbesondere durch die erforderliche Umstellung der Ablauforganisation und die Einrichtung zusätzlicher Arbeitsplätze entstehen.
 (2) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
 (3) Andere nach bundes- oder landesgesetzlichen Vorschriften gewährte Beihilfen und sonstige Zuwendungen sind bei der Gewährung von Beihilfen nach Abs. 1 zu berücksichtigen.
-(4) Der Bundesminister für Wirtschaft und Arbeit hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen gemäß Abs. 1 zu erlassen.
+(4) Der Bundesminister für Wirtschaft, Familie und Jugend hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen gemäß Abs. 1 zu erlassen.
 (5) Anträge auf Gewährung einer Beihilfe gemäß Abs. 1 sind bei der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung einzubringen. Über diese Begehren entscheidet die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung.
 (6) Anlässlich der Gewährung einer Beihilfe ist zu vereinbaren, dass der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12108782","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 27","id":"NOR40104464","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
+**Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen**
 § 27. (1) Zum Ausgleich kurzfristiger Beschäftigungsschwankungen können zur Sicherung von Arbeitsplätzen oder zur Schaffung zusätzlicher Arbeitsgelegenheiten Beihilfen gewährt werden, um
-- a) Arbeiten oder Arten von Arbeiten zu fördern, die geeignet sind, Arbeitslosigkeit zu verhüten oder zu verringern, und zwar durch Beschaffung zusätzlicher Arbeitsgelegenheiten für Arbeitslose oder für Arbeitskräfte, die in nächster Zeit infolge einer Betriebseinstellung, -einschränkung oder -umstellung von Arbeitslosigkeit betroffen werden,
-- b) den Lohnausfall bei Kurzarbeit teilweise abzugelten.
+- a) Arbeiten oder Arten von Arbeiten zu fördern, die geeignet sind, Arbeitslosigkeit zu verhüten oder zu verringern, und zwar durch Beschaffung zusätzlicher Arbeitsgelegenheiten für Arbeitslose oder für Arbeitskräfte, die in nächster Zeit infolge einer Betriebseinstellung, -einschränkung oder -umstellung von Arbeitslosigkeit betroffen werden.
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 12/2009)
 (2) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
 (3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach Abs. 1 zu berücksichtigen.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 314/1994)
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40013481","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 27a","id":"NOR40104465","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen
+**Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen**
 § 27a. (1) Beihilfen gemäß § 27 Abs. 1 lit. a an Unternehmen können ausschließlich an Klein- und Mittelunternehmen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten.
 (2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
-(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Klein- und Mittelunternehmen zu erlassen.
+(3) Der Bundesminister für Wirtschaft, Familie und Jugend hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Klein- und Mittelunternehmen zu erlassen.
 (4) Eine Beihilfe darf nur nach Abschluß eines schriftlichen Förderungsvertrages gewährt werden, der jene Bedingungen und Auflagen enthält, welche die Erreichung des Förderungszweckes gewährleisten sollen.
 (5) Beihilfen können als
 - 1. verzinsliches oder unverzinsliches Darlehen,
@@ -160,52 +159,11 @@ gewährt werden.
 (7) Ein Zinsenzuschuß darf erst ab Anfall von Zinsen und nicht länger als fünf Jahre gewährt werden. Bei Vorliegen eines besonderen arbeitsmarktpolitischen Interesses kann dieser Zeitraum auf 20 Jahre verlängert werden.
 (8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten des Bundes gewährt werden. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 BHG für Haftungsübernahmen die Ausfallsbürgschaft oder die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem im Bundesfinanzgesetz festgelegten Ausmaß zu übernehmen. Zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1995, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2000 eingegangene Haftungsübernahmen gehen mit allen damit verbundenen Rechten und Pflichten mit Ablauf des 31. Dezember 2000 auf den Bund über.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40013482","since":"2000-12-30"} -->
-
-Kurzarbeitsbeihilfen
-§ 29. (1) Beihilfen gemäß § 27 Abs. 1 lit. b können bei empfindlichen Störungen der Wirtschaft den Dienstgebern für die als Kurzarbeitsunterstützung geleistete Entschädigung im Sinne des Abs. 2 gewährt werden, wenn
-- a) diese Störungen voraussichtlich längere Zeit andauern werden,
-- b) die regionale Geschäftsstelle des Arbeitsmarktservice rechtzeitig verständigt wurde und in einer zwischen dem Arbeitsmarktservice und dem Dienstgeber durchzuführenden Beratung, der vom Arbeitsmarktservice der Betriebsrat beizuziehen ist, unter Bedachtnahme auf die nach diesem Bundesgesetz möglichen Maßnahmen keine andere Lösungsmöglichkeit für die bestehenden Beschäftigungsschwierigkeiten gefunden wurde und
-- c) zwischen den für den Wirtschaftszweig in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer Vereinbarungen über die Leistung einer Entschädigung während der Kurzarbeit getroffen werden.
-Das Arbeitsmarktservice hat die gemäß lit. c in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer von einer Beratung gemäß lit. b zu verständigen; diese sind berechtigt, an der Beratung teilzunehmen.
-(2) Durch die Vereinbarung muß hinsichtlich des Beschäftigtenstandes, der Arbeitszeit und der Entschädigung sichergestellt sein:
-- a) während der Kurzarbeit und in einem allenfalls darüber hinaus zusätzlich vereinbarten Zeitraum nach deren Beendigung wird der Beschäftigtenstand aufrechterhalten, es sei denn, daß die regionale Organisation des Arbeitsmarktservice in besonderen Fällen eine Ausnahme bewilligt,
-- b) in vier aufeinanderfolgenden Wochen wird im Betrieb insgesamt mindestens vier Fünftel der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit gearbeitet und
-- c) nicht voll beschäftigten Dienstnehmern wird durch den Dienstgeber, wenn die ausfallende Arbeitszeit innerhalb von vier aufeinanderfolgenden Wochen insgesamt mindestens zwei Fünftel der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit beträgt, für den Arbeitsausfall als Kurzarbeitsunterstützung eine Entschädigung geleistet. Die Kurzarbeitsunterstützung beträgt für jede ausgefallene Arbeitsstunde mindestens ein Achtel des Tagessatzes des Arbeitslosengeldes.
-(3) Als Tagessatz des Arbeitslosengeldes im Sinne des Abs. 2 lit. c gilt der tägliche Grundbetrag des Arbeitslosengeldes (§ 21 Abs. 3 des Arbeitslosenversicherungsgesetzes 1977), den der betreffende Dienstnehmer im Falle der Arbeitslosigkeit unter Zugrundelegung seines Arbeitsverdienstes bei Vollarbeit beziehen würde, zuzüglich der Aufwendungen, die bei Arbeitslosengeldbezug für die Pensions- und die Krankenversicherung zu erbringen wären. An Stelle der Tagessätze können Pauschalsätze treten, die vom Bundesminister für Arbeit und Soziales unter Bedachtnahme auf den Wochen- beziehungsweise Monatsverdienst, einen allfälligen Alleinverdienerabsetzbetrag und die Anzahl der Kinder laut Familienbeihilfenkarte des von Kurzarbeit betroffenen Dienstnehmers festgesetzt werden.
-(4) Die Vereinbarungen müssen auf bestimmte Zeit abgeschlossen werden.
-(5) Sind von der Kurzarbeit zu einem wesentlichen Teil Arbeitnehmer, die das 45. Lebensjahr vollendet haben, betroffen, so kann bei Erfüllung der Voraussetzungen des Abs. 2 lit. a und c der Abschluß einer Vereinbarung gemäß Abs. 1 lit. c entfallen und der gemäß Abs. 2 lit. b maßgebliche Durchrechnungszeitraum verlängert werden. Im Durchrechnungszeitraum muß insgesamt mindestens ein Fünftel der wöchentlichen Normalarbeitszeit gearbeitet werden. Der Kurzarbeitszeitraum darf jedoch nicht länger als ein Jahr betragen.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12109044","since":"1994-07-01"} -->
-
-§ 30. Eine Beihilfe gemäß § 27 Abs. 1 lit. b kann auch aus Anlaß von Naturkatastrophen, wie Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnlichen Katastrophen vergleichbarer Tragweite, und deren Folgen gewährt werden. Hierbei gelten die Bestimmungen des § 29 mit der Maßgabe, daß die Erfordernisse des Abs. 1 lit. c und des Abs. 2 lit. b entfallen und Abs. 2 lit. a und c sinngemäß gelten.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12109045","since":"1994-07-01"} -->
-
-§ 31. Der Bezug von Schlechtwetterentschädigung nach den Vorschriften des Bauarbeiter-Schlechtwetterentschädigungsgesetzes 1957, BGBl. Nr. 129, schließt die Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. b aus.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR12109046","since":"1994-07-01"} -->
-
-§ 32. (1) Für die Höhe der Beihilfe gemäß § 27 Abs. 1 lit. b sind die im § 29 Abs. 2 lit. c und Abs. 3 festgesetzten Mindestansätze oder Pauschalsätze maßgeblich.
-(2) Anläßlich der Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. b ist zu vereinbaren, daß der Empfänger einer solchen Beihilfe, der eine Vereinbarung gemäß § 29 Abs. 1 lit. c, eine aus den sonstigen Bestimmungen über die Kurzarbeit sich ergebende Pflicht oder eine mit der Beihilfengewährung verbundene Auflage nicht eingehalten hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
-(3) Die Kurzarbeitsunterstützung gilt für die Lohnsteuer als steuerpflichtiger Lohn und für sonstige Abgaben und Beihilfen auf Grund bundesgesetzlicher Vorschriften als Entgelt. Während des Bezuges der Kurzarbeitsunterstützung richten sich die Beiträge und die Leistungen der Sozialversicherung nach der letzten Bemessungsgrundlage vor Eintritt der Kurzarbeit.
-(4) Eine Kommunalsteuer hat der Dienstgeber für die Kurzarbeitsunterstützung nicht zu entrichten.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12109047","since":"1994-07-01"} -->
-
-§ 33. Die näheren Bestimmungen über die Gewährung von Beihilfen gemäß § 27 Abs. 1 lit. b sind vom Bundesminister für Arbeit und Soziales nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer im Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten zu treffen.
-
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40034511","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 34","id":"NOR40104466","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-§ 34. (1) Anträge um Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. a sind bei der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung einzubringen. Über diese Begehren entscheidet der Bundesminister für Arbeit und Soziales nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von 220 000 € übersteigt, im Einvernehmen mit dem Bundesminister für Finanzen, dessen Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit dem Bundesminister für Finanzen entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie der Bundesminister für Finanzen ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
-(2) Begehren um Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. b sind bei der für den Standort des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen. Über diese Begehren entscheidet das zuständige Landesdirektorium.
-(3) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
+§ 34. (1) Anträge um Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. a sind bei der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung einzubringen. Über diese Begehren entscheidet der Bundesminister für Wirtschaft, Familie und Jugend nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von 220 000 € übersteigt, im Einvernehmen mit dem Bundesminister für Finanzen, dessen Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit dem Bundesminister für Finanzen entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie der Bundesminister für Finanzen ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
+(2) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12108791","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -219,24 +177,24 @@ Das Arbeitsmarktservice hat die gemäß lit. c in Betracht kommenden kollektivve
 (3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen gemäß Abs. 1 zu berücksichtigen.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40013483","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 35a","id":"NOR40104467","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
+**Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen**
 § 35a. (1) Beihilfen gemäß § 35 Abs. 1 lit. a an Unternehmen können ausschließlich an Unternehmen in Problemregionen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten.
 (2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht mit besonderer Bedeutung für die jeweilige Region zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
-(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Unternehmen in Problemregionen zu erlassen.
+(3) Der Bundesminister für Wirtschaft, Familie und Jugend hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Unternehmen in Problemregionen zu erlassen.
 (4) Die Beihilfe kann als Haftungsübernahme in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten des Bundes gewährt werden. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 BHG für Haftungsübernahmen die Ausfallsbürgschaft oder die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem im Bundesfinanzgesetz festgelegten Ausmaß zu übernehmen. Zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1995, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2000 eingegangene Haftungsübernahmen gehen mit allen damit verbundenen Rechten und Pflichten mit Ablauf des 31. Dezember 2000 auf den Bund über.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40034512","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
+<!-- {"label":"§ 39","id":"NOR40104468","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-§ 39. (1) Anträge um Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. a sind bei der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung einzubringen. Über diese Begehren entscheidet der Bundesminister für Arbeit und Soziales nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von 220 000 € übersteigt, im Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten, deren Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie die Bundesminister für Finanzen und für wirtschaftliche Angelegenheiten ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
+§ 39. (1) Anträge um Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. a sind bei der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung einzubringen. Über diese Begehren entscheidet der Bundesminister für Wirtschaft, Familie und Jugend nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von 220 000 € übersteigt, im Einvernehmen mit dem Bundesminister für Finanzen, dessen Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit dem Bundesminister für Finanzen entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie der Bundesminister für Finanzen ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
 (2) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40013484","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 40","id":"NOR40104469","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-§ 40. Beihilfen nach diesem Bundesgesetz, ausgenommen gemäß § 29, sind aus Bundesmitteln zu bestreiten. Der Bund tritt unmittelbar in alle im Zusammenhang mit Beihilfen an Unternehmen nach diesem Bundesgesetz, ausgenommen gemäß § 29, bestehenden Rechte und Pflichten ein.
+§ 40. Beihilfen nach diesem Bundesgesetz sind aus Bundesmitteln zu bestreiten. Der Bund tritt unmittelbar in alle im Zusammenhang mit Beihilfen an Unternehmen nach diesem Bundesgesetz bestehenden Rechte und Pflichten ein.
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR12116499","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
@@ -294,12 +252,12 @@ ausgesprochen werden.
 § 49. Gemeinnützige Einrichtungen, die am 30. Juni 2002 zur Durchführung der unentgeltlichen Arbeitsvermittlung berechtigt waren, dürfen die Arbeitsvermittlung ohne Anzeige gemäß § 4 Abs. 3 weiter ausüben.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR40013485","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 51a","id":"NOR40104470","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
+**Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln**
 § 51a. (1) Beihilfen nach diesem Bundesgesetz können für das Jahr 1993 und für das erste Halbjahr 1994 auch in Verfolgung übergeordneter beschäftigungspolitischer Ziele gewährt werden. Welche Förderungsinstrumente nach diesem Bundesgesetz diesfalls zum Einsatz kommen, ist in dem in der Anlagen enthaltenen beschäftigungspolitischen Sonderprogramm festgelegt. Die einzelnen Beihilfen sind nach den Bestimmungen dieses Bundesgesetzes abzuwickeln. Beihilfen, die im Rahmen dieses Sonderprogrammes für die zwischen 1. Jänner 1993 und 30. Juni 1994 begonnenen Maßnahmen gewährt werden, können noch im Jahre 1994 und im ersten Halbjahr 1995 zur Auszahlung gelangen.
 (2) Das gemäß Abs. 1 festgelegte Sonderprogramm ist mit einem maximalen Ausgabenrahmen in Höhe von einer Milliarde Schilling, die Ausgaben in den Jahren 1993, 1994 und 1995 zusammengenommen, begrenzt. Davon ist ein Ausgabenrahmen in Höhe von zusammen hundert Millionen Schilling für gemäß § 27 Abs. 1 lit. a in Verbindung mit § 28 und gemäß § 35 Abs. 1 lit. a oder b in Verbindung mit § 36 dieses Bundesgesetzes an kleinere und mittlere Unternehmen zu gewährende Beihilfen vorzusehen. Über die Gewährung solcher Beihilfen ist im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu entscheiden.
-(3) In Verfolgung wichtiger wirtschafts- und beschäftigungspolitischer Ziele können Beihilfen gemäß § 27 Abs. 1 lit. a und gemäß § 35 Abs. 1 lit. a und b an arbeitsmarkt- und regionalpolitisch bedeutende Unternehmen einschließlich Leitunternehmen im gewerblichen Bereich gewährt werden. Im Falle von Rettungs- und Begleitbeihilfen zur Vermeidung der Schließung erhaltungswürdiger Betriebe sind die Bestimmungen des § 27a Abs. 1 und 3 sowie des § 35a Abs. 1 und 3 nicht anzuwenden. Nähere Richtlinien hat der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen. Über die Gewährung einer Beihilfe entscheidet der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen. Förderungen im Rahmen der Regionalen Innovationsprämie, die vor dem Ablauf des 31. Dezember 2000 nach anderen Richtlinien bewilligt wurden, gelten als Beihilfen im Sinne dieses Absatzes. In den vergangenen Jahren für arbeitsmarktpolitische Maßnahmen gemäß § 51a gebildete Rücklagen können auch für regional- und strukturpolitische Maßnahmen verwendet werden.
+(3) In Verfolgung wichtiger wirtschafts- und beschäftigungspolitischer Ziele können Beihilfen gemäß § 27 Abs. 1 lit. a und gemäß § 35 Abs. 1 lit. a und b an arbeitsmarkt- und regionalpolitisch bedeutende Unternehmen einschließlich Leitunternehmen im gewerblichen Bereich gewährt werden. Im Falle von Rettungs- und Begleitbeihilfen zur Vermeidung der Schließung erhaltungswürdiger Betriebe sind die Bestimmungen des § 27a Abs. 1 und 3 sowie des § 35a Abs. 1 und 3 nicht anzuwenden. Nähere Richtlinien hat der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen. Über die Gewährung einer Beihilfe entscheidet der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen. Förderungen im Rahmen der Regionalen Innovationsprämie, die vor dem Ablauf des 31. Dezember 2000 nach anderen Richtlinien bewilligt wurden, gelten als Beihilfen im Sinne dieses Absatzes. In den vergangenen Jahren für arbeitsmarktpolitische Maßnahmen gemäß § 51a gebildete Rücklagen können auch für regional- und strukturpolitische Maßnahmen verwendet werden.
 (4) Beihilfen gemäß Abs. 1 und 3 sind endgültig aus Bundesmitteln zu bestreiten.
 (5) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 BHG für Beihilfen in Verfolgung wichtiger wirtschafts- und beschäftigungspolitischer Ziele sowie für Rettungs- und Begleitbeihilfen zur Vermeidung der Schließung erhaltungswürdiger Betriebe die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem im Bundesfinanzgesetz festgelegten Ausmaß zu übernehmen.
 
@@ -321,12 +279,12 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40099693","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 53","id":"NOR40104471","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
 
 Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das (Anm.: richtig: der) Bundesminister für Wirtschaft und Arbeit betraut.
-(3) Die Vertretung des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt dem Bundesminister für Wirtschaft und Arbeit.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hinsichtlich der Abschnitte IV und VIII der Bundesminister für Wirtschaft, Familie und Jugend und hinsichtlich der übrigen Abschnitte der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
+(3) Die Vertretung des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt dem jeweils zuständigen Bundesminister.
 (4) Die §§ 27a und 35a in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
 (5) Die §§ 16 und 29 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 und 45a in der Fassung der Bundesgesetze BGBl. Nr. 18/1993 und 502/1993 treten mit 1. August 1993 in Kraft.
 (6) § 51 sowie § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
