@@ -963,7 +963,7 @@ zu wählen.
 (9) Auf vermögensrechtliche Ansprüche auf Grund dieses Bundesgesetzes kann vom Anspruchsberechtigten jederzeit verzichtet werden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40093632","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 76c","id":"NOR40104172","since":"2009-02-12","amended_by":"BGBl. I Nr. 5/2009"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -989,6 +989,7 @@ zu wählen.
 (22) Abschnitt VIIa und § 69a treten mit Ablauf des 30. September 2005 außer Kraft. § 7 Abs. 2 erster Satz und Abs. 6 treten mit Ablauf des 31. Dezember 2005 außer Kraft.
 (23) (Verfassungsbestimmung) (Anm.: Erster und zweiter Satz durch Art. 2 § 2 Abs. 1 Z 6 und Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.) Die §§ 5 Abs. 5 und 75b in der Fassung vor BGBl. I Nr. 106/2005 (ZDG-Novelle 2005) gelten für vor diesem Zeitpunkt mit Bescheid erlassene Waffenverbote weiter.
 (24) § 28 Abs. 4 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2006 tritt mit 1. Februar 2006 in Kraft.
+(25) § 28 Abs. 2 und 4 in der Fassung BGBl. I Nr. 5/2009 tritt mit 1. Jänner 2009 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
