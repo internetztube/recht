@@ -46,6 +46,7 @@ hat er dem Zivildienstleistenden die Verpflegskosten abzugelten.
 (2) Die Abgeltung für das Frühstück hat höchstens 20 v.H., die warme Hauptmahlzeit höchstens 50 v.H. und die weitere Mahlzeit höchstens 30 v.H. des Betrages, der sich aus § 4 ergibt, zu betragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40075350","since":"2006-02-03"} -->
+<!-- {"label":"§ 6","id":"NOR40104222","since":"2009-02-14","amended_by":"BGBl. II Nr. 37/2009"} -->
 
-§ 6. Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+§ 6. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 3 und 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 37/2009 treten mit 1. Jänner 2009 in Kraft.
