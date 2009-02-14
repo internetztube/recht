@@ -24,15 +24,14 @@ language_status: "official"
 - 5. Erzeugerpreise von unternehmensnahen Dienstleistungen zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40088370","since":"2007-06-28"} -->
+<!-- {"label":"§ 2","id":"NOR40104212","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung sind
 - 1. Sachgüter:
-  - a) Produkte gemäß dem nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Güterverzeichnis für den Produzierenden Bereich – ÖPRODCOM – CODE 1010113000 bis 4199000000, in der
-für die Berichtsperiode geltenden Fassung sowie
-  - b) Güter gemäß der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Grundsystematik der Güter – ÖCPA 2002 – Abschnitte C bis E;
-- 2. unternehmensnahe Dienstleistungen: Dienstleistungen der Abschnitte I bis K gemäß der ÖCPA 2002;
+  - a) Produkte gemäß dem nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Güterverzeichnis für den Produzierenden Bereich – ÖPRODCOM in der für die Berichtsperiode geltenden Fassung sowie
+  - b) Güter gemäß der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Grundsystematik der Güter – ÖCPA 2008 – Abschnitte B bis E;
+- 2. unternehmensnahe Dienstleistungen: Dienstleistungen der Abschnitte H bis N gemäß der ÖCPA 2008;
 - 3. branchenspezifische Strukturdaten: Informationen über die relative Bedeutung von Sachgütern und Dienstleistungen im gesamten Produktions-, Handels- und Investitionsspektrum von Meldeeinheiten und Branchen, die es erlauben, eine selektive Auswahl von Produkten und eine Gewichtungsstruktur auf der Elementarebene (Mikrogewichte) zu erstellen.
 
 ## § 3
@@ -52,52 +51,60 @@ abweichend von Z 2 der 31. März, der 30. Juni, der 30. September und der 31. De
 (3) Fällt bei den Erhebungen gemäß Abs. 2 Z 1 bis 3 der Stichtag auf einen Sonn- und Feiertag, ist der Stichtag der darauf folgende Arbeitstag.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088372","since":"2007-06-28"} -->
+<!-- {"label":"§ 4","id":"NOR40104213","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Erhebungsmasse, Statistische Einheiten
+**Erhebungsmasse, Statistische Einheiten**
 § 4. (1) Statistische Einheiten im Sinne dieser Verordnung sind:
 - 1. Unternehmen und fachliche Einheiten auf örtlicher Ebene (Betriebe) gemäß Art. 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft und
 - 2. Betriebe gewerblicher Art von Körperschaften des öffentlichen Rechts (§ 2 Körperschaftsteuergesetz),
 die eine Tätigkeit gemäß Abs. 2 selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
-(2) Tätigkeiten im Sinne des Abs. 1 sind jene, die nachstehenden Gliederungsebenen der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2003 zuzuordnen sind:
-- 1. Abteilung 10, 11, 13 und 14 (Bergbau und Gewinnung von Steinen und Erden);
-- 2. Abteilung 15 bis 36 (Sachgütererzeugung), ausgenommen das „Verlagswesen“, die „Herstellung und Verarbeitung von Spalt- und Brutstoffen“, die „Herstellung von Waffen und Munition“, den „Schiffbau“ sowie den „Luft- und Raumfahrzeugbau“;
-- 3. Abteilung 40 und 41 (Energie- und Wasserversorgung);
-- 4. Abteilung 45 (Bauwesen);
-- 5. Abteilung 50 und 51 (Kfz-Handel; Instandhaltung und Reparatur von Kraftfahrzeugen und Gebrauchsgütern;
-Tankstellen; Handelsvermittlung und Großhandel);
-- 6. Abteilung 60 bis 64 (Verkehr und Nachrichtenübermittlung), die Klasse 60.24 (Güterbeförderung im Straßenverkehr), die Gruppen 61.1 (See- und Küstenschifffahrt) und 62.1 (Linienflugverkehr), die Klassen 63.11
-(Frachtumschlag), 63.12 (Lagerei), 64.11 (Postdienste) sowie 64.12 (Private Kurierdienste) und die Gruppe 64.2 (Fernmeldedienste);
-- 7. Abteilung 72 (Datenverarbeitung und Datenbanken);
-- 8. Abteilung 74 (Erbringung von unternehmensbezogenen Dienstleistungen) ohne die Klasse 74.15 (Managementtätigkeiten von Holdinggesellschaften) und ohne die Gruppe 74.8 (Erbringung von sonstigen unternehmensbezogenen Dienstleistungen), jedoch die Klassen 74.11 (Rechtsberatung), 74.12 (Wirtschaftsprüfer und Steuerberater), 74.13 (Markt- und Meinungsforschung), 74.14 (Unternehmens- und Public Relations-Beratung), 74.2 (Architektur- und Ingenieurbüros), 74.3 (technische, physikalische und chemische Untersuchungen), 74.4 (Werbung), 74.5 (gewerbsmäßige Überlassung von Arbeitskräften), 74.6 (Detekteien und Schutzdienste) und 74.7 (Reinigungsgewerbe).
-(3) Die örtliche Ebene im Sinne des Abs. 1 Z 1 ist durch den Standort, die fachliche Einheit grundsätzlich durch Zuordnung der jeweiligen Tätigkeit zu den in Abs. 2 angeführten Gliederungsebenen der ÖNACE 2003 bestimmt.
+(2) Tätigkeiten im Sinne des Abs. 1 sind jene, die nachstehenden Gliederungsebenen der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten - ÖNACE 2008 zuzuordnen sind:
+- 1. Abteilung 05 bis 09 (Bergbau und Gewinnung von Steinen und Erden), ausgenommen der “NE-Metallerzbergbau”;
+- 2. Abteilungen 10 bis 33 (Herstellung von Waren), ausgenommen die “Aufbereitung von Kernbrennstoffen”, die “Herstellung von Waffen und Munition”, der “Schiff- und Bootsbau” sowie der “Luft- und Raumfahrzeugbau”, die “Herstellung von militärischen Kampffahrzeugen”;
+- 3. Abteilungen 35 und 36 (Energie- und Wasserversorgung);
+- 4. Abteilungen 41 bis 43 (Bau);
+- 5. Abteilungen 45 (Handel mit Kraftfahrzeugen, Instandhaltung und Reparatur von Kraftfahrzeugen) und 46 (Großhandel ohne Handel mit Kraftfahrzeugen);
+- 6. von den Abteilungen 49 bis 53 (Verkehr und Lagerei) die Gruppen 49.4 (Güterbeförderung im Straßenverkehr, Umzugstransporte), 50.1 (Personenbeförderung in der See- und Küstenschifffahrt) und 50.2 (Güterbeförderung in der See- und Küstenschifffahrt), die Abteilung 51 (Luftfahrt), die Gruppe 52.1 (Lagerei), die Klasse 52.24 (Frachtumschlag) sowie die Gruppen 53.1 (Postdienste von Universaldienstleistungsanbietern) und 53.2 (Sonstige Post-, Kurier- und Expressdienste);
+- 7. Abteilung 61 (Telekommunikation);
+- 8. Abteilung 62 (Erbringung von Dienstleistungen der Informationstechnologie);
+- 9. Abteilung 63 (Informationsdienstleistungen);
+- 10. Abteilung 69 (Rechts- und Steuerberatung, Wirtschaftsprüfung);
+- 11. Gruppe 70.2 (Public-Relations- und Unternehmensberatung);
+- 12. Abteilung 71 (Architektur- und Ingenieurbüros; technische, physikalische und chemische Untersuchung);
+- 13. Abteilung 73 (Werbung und Marktforschung);
+- 14. Abteilung 78 (Vermittlung und Überlassung von Arbeitskräften);
+- 15. Abteilung 80 (Wach- und Sicherheitsdienste sowie Detekteien);
+- 16. Gruppe 81.2 (Reinigung von Gebäuden, Straßen und Verkehrsmitteln).
+(3) Die örtliche Ebene im Sinne des Abs. 1 Z 1 ist durch den Standort, die fachliche Einheit grundsätzlich durch Zuordnung der jeweiligen Tätigkeit zu den in Abs. 2 angeführten Gliederungsebenen der ÖNACE 2008 bestimmt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40088373","since":"2007-06-28"} -->
+<!-- {"label":"§ 5","id":"NOR40104214","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Erhebungsmerkmale
+**Erhebungsmerkmale**
 § 5. (1) Es sind zu erheben:
 - 1. die tatsächlich in Rechnung gestellten Preise und preisbestimmenden Merkmale von im Großhandel verkauften Sachgütern und damit in Zusammenhang erbrachten Dienstleistungen;
 - 2. die vertraglich vereinbarten Preise und die preisbestimmenden Merkmale von Bauleistungen;
-- 3. die vertraglich vereinbarten Preise und preisbestimmenden Merkmale für Ausrüstungsgüter (zB Kauf einer Maschine) zuzüglich der damit zusammenhängenden Dienstleistungen, wie beispielsweise Planungs-, Transport- und Installationskosten;
+- 3. die vertraglich vereinbarten Preise und
+preisbestimmenden Merkmale für Ausrüstungsgüter (zB Kauf einer Maschine) zuzüglich der damit
+zusammenhängenden Dienstleistungen, wie beispielsweise Planungs-, Transport- und Installationskosten;
 - 4. die tatsächlich in Rechnung gestellten Preise und preisbestimmenden Merkmale von ab Werk im Inland und im Export verkauften Sachgütern;
 - 5. die tatsächlich in Rechnung gestellten Preise (Transaktionspreise) und preisbestimmenden Merkmale von im Inland und im Export abgesetzten unternehmensnahen Dienstleistungen;
 - 6. die produktspezifischen Anteile von Sachgütern und unternehmensnahen Dienstleistungen am Gesamtumsatz der betreffenden statistischen Einheit;
 - 7. die branchenspezifischen Strukturdaten soweit sie nicht schon aufgrund der Verordnung über die Konjunkturstatistiken im Produzierenden Bereich, BGBl. II Nr. 210/2003, der Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003 oder aufgrund der Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003, durch die Bundesanstalt erhoben werden.
-(2) Preisbestimmende Merkmale gemäß Abs. 1 sind Merkmale gemäß der Verordnung (EG) 588/2001 zur Durchführung der Verordnung (EG) 1165/98 über Konjunkturstatistiken: Definition der Variablen.
+(2) Preisbestimmende Merkmale gemäß Abs. 1 sind Merkmale gemäß der Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung.
 (3) Die Preise gemäß Abs. 1 sind ohne Umsatzsteuer abzüglich gewährter Rabatte und bei exportierten Sachgütern (Abs. 1 Z 4) frei Staatsgrenze bzw. „free on board“ zu erheben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40088374","since":"2007-06-28"} -->
+<!-- {"label":"§ 6","id":"NOR40104215","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Art der Erhebung
+**Art der Erhebung**
 § 6. (1) Die Erhebung hat in Form einer Stichprobenerhebung zu erfolgen.
 (2) Es sind in der Art der Befragung zu erheben:
 - 1. die Merkmale gemäß § 5 Abs. 1 Z 1 bei statistischen Einheiten, die eine Tätigkeit gemäß § 4 Abs. 2 Z 5 ausüben;
 - 2. die Merkmale gemäß § 5 Abs. 1 Z 2 in Bezug auf Wohnhaus- und Siedlungsbau sowie Sonstigen Hochbau bei statistischen Einheiten, die eine Tätigkeit gemäß § 4 Abs. 2 Z 4 ausüben;
 - 3. die Merkmale gemäß § 5 Abs. 1 Z 3 bei statistischen Einheiten, die eine Tätigkeit gemäß § 4 Abs. 2 Z 1 bis 6 ausüben;
 - 4. die Merkmale gemäß § 5 Abs. 1 Z 4 bei statistischen Einheiten, die eine Tätigkeit gemäß § 4 Abs. 2 Z 1 bis 3 ausüben;
-- 5. die Merkmale gemäß § 5 Abs. 1 Z 5 bei statistischen Einheiten, die eine Tätigkeit gemäß § 4 Abs. 2 Z 6 bis 8 ausüben.
+- 5. die Merkmale gemäß § 5 Abs. 1 Z 5 bei statistischen Einheiten, die eine Tätigkeit gemäß § 4 Abs. 2 Z 6 bis 16 ausüben.
 (3) Die Merkmale gemäß § 5 Abs. 1 Z 2 in Bezug auf Straßenbau, Brückenbau und Sonstigen Tiefbau sind durch Beschaffung von Verwaltungsdaten bei folgenden Einrichtungen zu erheben:
 - 1. bei den hierfür zuständigen Dienststellen des Bundes, des Landes, der Gemeinden oder Gemeindeverbänden,
 - 2. bei juristischen Personen, denen durch Bundes- oder Landesgesetz Planung, Finanzierung, Bau, Erhaltung oder Betrieb
@@ -137,11 +144,11 @@ Art der Erhebung
 die Preise einzuholen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40088378","since":"2007-06-28"} -->
+<!-- {"label":"§ 10","id":"NOR40104216","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Auskunftspflicht
+**Auskunftspflicht**
 § 10. (1) Bei der Erhebung der Indizes gemäß § 1 Z 4 und 5 besteht Auskunftspflicht
-(2) Zur Auskunftserteilung sind jene natürlichen Personen, juristischen Personen oder Personengesellschaften des Handelsrechts verpflichtet, die eine statistische Einheit gemäß § 4 im eigenen Namen betreiben, die gemäß § 7 ausgewählt wurde.
+(2) Zur Auskunftserteilung sind jene natürlichen Personen, juristischen Personen oder eingetragenen Personengesellschaften verpflichtet, die eine statistische Einheit gemäß § 4 im eigenen Namen betreiben, die gemäß § 7 ausgewählt wurde.
 (3) Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
 
 ## § 11
@@ -178,9 +185,9 @@ der Bundesanstalt an die in der Erhebungsunterlage angegebene Adresse zu übermi
 - 5. für die Indizes der Erzeugerpreise von unternehmensnahen Dienstleistungen die gemäß § 5 Abs. 1 Z 5 bis 7 erhobenen Daten sowie die Daten der Konjunkturstatistik im Dienstleistungsbereich.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40088383","since":"2007-06-28"} -->
+<!-- {"label":"§ 15","id":"NOR40104217","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Veröffentlichung der Ergebnisse
+**Veröffentlichung der Ergebnisse**
 § 15. (1) Die Bundesanstalt hat die Indizes gemäß § 1 der Öffentlichkeit kostenlos im Internet zugänglich zu machen:
 - 1. den Großhandelspreisindex innerhalb von zehn Tagen nach Ende des Berichtsmonats,
 - 2. den Baupreisindex innerhalb von 45 Tagen nach Ende des Berichtsquartals,
@@ -189,22 +196,22 @@ Veröffentlichung der Ergebnisse
 - 5. den Erzeugerpreisindex von Sachgütern innerhalb von 50 Tagen nach Ende des Berichtsmonats,
 - 6. den Erzeugerpreisindex von unternehmensnahen Dienstleistungen innerhalb von 90 Tagen nach Ende des Berichtsquartals.
 (2) Die Veröffentlichung gemäß Abs. 1 hat unter Berücksichtigung des § 19 Abs. 2 des Bundesstatistikgesetzes 2000 in folgender Tiefengliederung zu erfolgen:
-- 1. der Großhandelspreisindex in Teilindizes auf der sechsten Ebene der ÖCPA 2002,
+- 1. der Großhandelspreisindex in Teilindizes auf der sechsten Ebene der ÖCPA 2008,
 - 2. der Baupreisindex in der Gliederung Hochbau (untergliedert nach Wohnungs- und Siedlungsbau und Sonstiger Hochbau) und Tiefbau (untergliedert nach Straßenbau, Brückenbau und Sonstiger Tiefbau),
 - 3. der Baukostenindex für den Wohnhaus- und Siedlungsbau untergliedert in Baumeisterarbeiten und Gesamtbaukosten,
 - 4. der Baukostenindex für den Tiefbau untergliedert in Straßenbau (untergliedert in Gesamtbaukosten, Lohnkosten und Sonstige Baukosten) und Brückenbau (untergliedert in Lohnkosten und Sonstige Baukosten),
-- 5. der Preisindex für Ausrüstungsgüter in Teilindizes auf der Ebene der Abteilungen der ÖCPA 2002 ,
-- 6. der Erzeugerpreisindex von Sachgütern in Teilindizes auf der Ebene der Abteilungen der ÖNACE 2003 und der Abteilungen der ÖCPA 2002,
-- 7. der Erzeugerpreisindex von unternehmensnahen Dienstleistungen in Teilindizes auf der Ebene der Abteilungen, Gruppen und Klassen der ÖNACE 2003.
+- 5. der Preisindex für Ausrüstungsgüter in Teilindizes auf der Ebene der Abteilungen der ÖCPA 2008,
+- 6. der Erzeugerpreisindex von Sachgütern in Teilindizes auf der Ebene der Abteilungen der ÖNACE 2008 und der Abteilungen der ÖCPA 2008,
+- 7. der Erzeugerpreisindex von unternehmensnahen Dienstleistungen in Teilindizes auf der Ebene der Abteilungen, Gruppen und Klassen der ÖNACE 2008.
 (3) Die Bundesanstalt hat die Berechnung der Indizes durch Metadaten entsprechend dem Special Data Dissemination Standard des Internationalen Währungsfonds zu dokumentieren. Insbesondere sind für alle Indizes die jeweils gültigen Gewichtungsschemata und die Verkettungsfaktoren (für alle existierenden alten Indexreihen) auf der Homepage der Bundesanstalt kostenlos zur Verfügung zu stellen.
 (4) In den von der Bundesanstalt veröffentlichten Index-Reihen ist der jeweils aktuelle Indexwert als vorläufig anzusehen. Ein als vorläufig veröffentlichter Index ist für den Baukostenindex Straßen- und Brückenbau in der drittfolgenden Periode, für die Erzeugerpreise von Sachgütern in der zweitfolgenden Periode und für alle anderen Indizes in der folgenden Periode in endgültiger Form vorzulegen.
 (5) In den von der Bundesanstalt veröffentlichten Index-Reihen sind Revisionen deutlich zu kennzeichnen.
 (6) Die Veröffentlichungstermine für alle in § 1 genannten Indizes sind bis 31. Dezember des der Veröffentlichung des Indizes vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40088384","since":"2007-06-28"} -->
+<!-- {"label":"§ 16","id":"NOR40104218","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Kostenersatz
+**Kostenersatz**
 § 16. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz in folgender Höhe:
 - 1. im Jahr 2007: 276 835 Euro
 - 2. im Jahr 2008: 285 140 Euro
@@ -212,12 +219,12 @@ Kostenersatz
 - 4. im Jahr 2010: 302 505 Euro
 (2) Im Jahr 2009 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die Erhebungsjahre ab 2011 neu festzulegen.
 (3) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
-(4) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesministerium für Wirtschaft und Arbeit, gegenüber dem Bundesministerium für Verkehr, Innovationen und Technologie sowie gegenüber dem Bundesministerium für Justiz in folgender Höhe:
-BMWA BMVIT BMJ
+(4) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesministerium für Wirtschaft und Arbeit (BMWA), dem Bundesministerium für Verkehr, Innovation und Technologie (BMVIT), dem Bundesministerium für Justiz (BMJ) sowie dem Bundeskanzleramt (BKA) in folgender Höhe:
+BMWA BMVIT BMJ BKA
 2007 179 472 Euro 83 992 Euro 13 371 Euro
 2008 184 857 Euro 86 511 Euro 13 772 Euro
-2009 190 402 Euro 89 107 Euro 14 185 Euro
-2010 196 114 Euro 91 780 Euro 14 611 Euro
+2009 188 502 Euro 89 107 Euro 14 185 Euro 1 900 Euro
+2010 194 157 Euro 91 780 Euro 14 611 Euro 1 957 Euro
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40088385","since":"2007-06-28"} -->
@@ -226,22 +233,19 @@ BMWA BMVIT BMJ
 § 17. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40088386","since":"2007-06-28"} -->
+<!-- {"label":"§ 18","id":"NOR40104219","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
 
-Verweisungen
+**Verweisungen**
 § 18. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1 (CELEX-Nr. 31998R1156), in der Fassung der Verordnung (EG) Nr. 1158/2005, ABl. Nr. L 191 vom 22.07.2005 S. 1 (CELEX-Nr. 32005R1158);
-- 2. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1 (CELEX-Nr. 31996R2223), zuletzt geändert durch Verordnung (EG) Nr. 1267/2003, ABl. Nr. L 180 vom 18.07.2003 S. 1 (CELEX-Nr. 32003R1267);
-- 3. Verordnung (EWG) Nr. 347/2003 zur Erstellung der „PRODCOM-Liste“ der Industrieprodukte für 2003 gemäß der Verordnung (EWG) Nr. 3924/91, ABl. Nr. L 57 vom 03.03.2003 S. 1 (CELEX-Nr. 32003R0347);
-- 4. Verordnung (EWG) Nr. 3037/90 betreffend die statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft, ABl. Nr. L 293 vom 24.10.1990 S. 1 (CELEXNr. 31990R3037), zuletzt geändert durch Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1 (CELEX-Nr. 32003R1882);
-- 5. Verordnung (EWG) Nr. 3696/93 betreffend die statistische Güterklassifikation in Verbindung mit den Wirtschaftszweigen in den Europäischen Wirtschaftsgemeinschaften, ABl. Nr. L 342 vom 31.12.1993 S. 1 (CELEX-Nr. 31993R3696), zuletzt geändert durch Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1 (CELEX-Nr. 32003R1882);
-- 6. Verordnung (EG) 588/2001 zur Durchführung der Verordnung (EG) 1165/98 über Konjunkturstatistiken:
-Definition der Variablen idF der Verordnung (EG) Nr. 1503/2006;
-- 7. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 S. 1 vom 30.03.1993 (CELEXNr. 31993R0696);
-- 8. Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 161/2005;
-- 9. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung, BGBl. II Nr. 70/2005;
-- 10. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, in der Fassung der Verordnung BGBl. II Nr. 49/2005;
-- 11. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003.
+- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, in der Fassung der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1;
+- 2. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1, in der Fassung der Verordnung (EG) Nr. 1267/2003, ABl. Nr. L 180 vom 18.07.2003 S. 1;
+- 3. Verordnung (EG) Nr. 588/2001 zur Durchführung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken: Definition der Variablen, ABl. Nr. L 86 vom 27.03.2001 S. 18, in der Fassung der Verordnung (EG) Nr. 1503/2006, ABl. Nr. L 281 vom 12.10.2006 S. 15;
+- 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 S. 1 vom 30.03.1993, in der Fassung der Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1;
+- 5. Verordnung (EG) Nr. 451/2008 zur Schaffung einer neuen statistischen Güterklassifikation in Verbindung mit den Wirtschaftszweigen (CPA) und zur Aufhebung der Verordnung (EWG) Nr. 3696/93, ABl. Nr. L 145 vom 04.06.2008 S. 65;
+- 6. Körperschaftsteuergesetz 1988, BGBl. Nr. 401, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2008;
+- 7. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 315/2007;
+- 8. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, in der Fassung der Verordnung BGBl. II Nr. 49/2005;
+- 9. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003, in der Fassung der Kundmachung BGBl. II Nr. 131/2008.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40088387","since":"2007-06-28"} -->
