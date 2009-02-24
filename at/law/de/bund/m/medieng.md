@@ -290,6 +290,16 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (4) Die Pflicht zur Veröffentlichung trifft den Medieninhaber. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001, so können die Angaben zum Impressum gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden.
 (5) Dem Impressum kann die Angabe über den Verleger nach den §§ 1172f ABGB angefügt werden.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40104328","since":"2009-02-24","amended_by":"BGBl. I Nr. 8/2009"} -->
+
+**Offenlegung**
+§ 25. (1) Der Medieninhaber jedes periodischen Mediums hat alljährlich die in den Abs. 2 bis 4 bezeichneten Angaben zu veröffentlichen. Diese Veröffentlichung ist bei periodischen Medienwerken in der ersten Nummer und jährlich innerhalb des Monats Jänner, falls aber in diesem Monat keine Nummer erscheint, in jeder ersten Nummer nach Beginn eines Kalenderjahres im Anschluß an das Impressum vorzunehmen. Bei Rundfunkprogrammen sind alle diese Angaben entweder ständig auf einer leicht auffindbaren Teletextseite zur Verfügung zu stellen oder im Amtsblatt zur “Wiener Zeitung” binnen eines Monats nach Beginn der Ausstrahlung und im ersten Monat jedes Kalenderjahres zu verlautbaren. Auf einer Website sind diese Angaben ständig leicht und unmittelbar auffindbar zur Verfügung zu stellen. Bei wiederkehrenden elektronischen Medien ist entweder anzugeben, unter welcher Web-Adresse diese Angaben ständig leicht und unmittelbar auffindbar sind, oder es sind diese Angaben jeweils dem Medium anzufügen. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001, so können die Angaben zur Offenlegung gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden.
+(2) Anzugeben sind mit Namen oder Firma, mit Unternehmensgegenstand, mit Wohnort, Sitz oder Niederlassung und mit Art und Höhe der Beteiligung der Medieninhaber und, wenn er eine Gesellschaft oder ein Verein ist, der oder die Geschäftsführer, die Mitglieder des Vorstandes und Aufsichtsrates und die Gesellschafter, deren Einlage oder Stammeinlage 25 vH übersteigt. Ist ein Gesellschafter seinerseits eine Gesellschaft, so sind auch deren Gesellschafter nach Maßgabe des ersten Satzes anzugeben. Übersteigt eine mittelbare Beteiligung 50 vH, so ist nach Maßgabe der vorstehenden Bestimmungen auch ein solcher mittelbarer Beteiligter anzugeben.
+(3) Ist eine nach den vorstehenden Bestimmungen anzugebende Person zugleich Inhaber eines anderen Medienunternehmens oder Mediendienstes oder an solchen Unternehmen in der in Abs. 2 bezeichneten Art und in dem dort bezeichneten Umfang beteiligt, so müssen auch die Firma, der Betriebsgegenstand und der Sitz dieses Unternehmens angeführt werden.
+(4) Zu veröffentlichen ist ferner eine Erklärung über die grundlegende Richtung eines periodischen Druckwerks (Blattlinie) oder sonst eines periodischen Mediums. Im Sinne des § 2 werden Änderungen und Ergänzungen der grundlegenden Richtung erst wirksam, sobald sie veröffentlicht sind.
+(5) Für ein Medium im Sinne von § 1 Abs. 1 Z 5a lit. b und c, das keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweist, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, gilt Abs. 2 mit der Maßgabe, dass nur der Name oder die Firma, gegebenenfalls der Unternehmensgegenstand, sowie der Wohnort oder der Sitz des Medieninhabers anzugeben sind. Abs. 3 und 4 finden auf solche Medien keine Anwendung.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12010106","since":"1982-01-01"} -->
 
@@ -490,6 +500,12 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 **Anschlagen von Druckwerken**
 § 48. Zum Anschlagen, Aushängen und Auflegen eines Druckwerkes an einem öffentlichen Ort bedarf es keiner behördlichen Bewilligung. Doch kann die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese, zur Aufrechterhaltung der öffentlichen Ordnung durch Verordnung anordnen, daß das Anschlagen nur an bestimmten Plätzen erfolgen darf.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR40104334","since":"2009-02-24","amended_by":"BGBl. I Nr. 8/2009"} -->
+
+**Verwaltungsübertretung**
+§ 49. Wer der Bestimmung des § 47 oder einer Verordnung nach § 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40065037","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
 
@@ -535,16 +551,6 @@ entweder besorgt oder veranlasst werden;
 - 12. "Medieninhaltsdelikt": eine durch den Inhalt eines Mediums begangene, mit gerichtlicher Strafe bedrohte Handlung, die in einer an einen größeren Personenkreis gerichteten Mitteilung oder Darbietung besteht.
 (2) Zu den Medienwerken gehören auch die in Medienstücken vervielfältigten Mitteilungen der Mediendienste. Im übrigen gelten die Mitteilungen der Mediendienste ohne Rücksicht auf die technische Form, in der sie geliefert werden, als Medien.
 
-## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR40065019","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
-
-Offenlegung
-§ 25. (1) Der Medieninhaber jedes periodischen Mediums hat alljährlich die in den Abs. 2 bis 4 bezeichneten Angaben zu veröffentlichen. Diese Veröffentlichung ist bei periodischen Medienwerken in der ersten Nummer und jährlich innerhalb des Monats Jänner, falls aber in diesem Monat keine Nummer erscheint, in jeder ersten Nummer nach Beginn eines Kalenderjahres im Anschluß an das Impressum vorzunehmen. Bei Rundfunkprogrammen sind alle diese Angaben entweder ständig auf einer leicht auffindbaren Teletextseite zur Verfügung zu stellen oder im Amtsblatt zur "Wiener Zeitung" binnen eines Monats nach Beginn der Ausstrahlung und im ersten Monat jedes Kalenderjahres zu verlautbaren. Auf einer Website sind diese Angaben ständig leicht und unmittelbar auffindbar zur Verfügung zu stellen. Bei wiederkehrenden elektronischen Medien ist entweder anzugeben, unter welcher Web-Adresse diese Angaben ständig leicht und unmittelbar auffindbar sind, oder es sind diese Angaben jeweils dem Medium anzufügen. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001, so können die Angaben zur Offenlegung gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden.
-(2) Anzugeben sind mit Namen oder Firma, mit Unternehmensgegenstand, mit Wohnort, Sitz oder Niederlassung und mit Art und Höhe der Beteiligung der Medieninhaber und, wenn er eine Gesellschaft oder ein Verein ist, der oder die Geschäftsführer, die Mitglieder des Vorstandes und Aufsichtsrates und die Gesellschafter, deren Einlage oder Stammeinlage 25 vH übersteigt. Ist ein Gesellschafter seinerseits eine Gesellschaft, so sind auch deren Gesellschafter nach Maßgabe des ersten Satzes anzugeben. Übersteigt eine mittelbare Beteiligung 50 vH, so ist nach Maßgabe der vorstehenden Bestimmungen auch ein solcher mittelbarer Beteiligter anzugeben.
-(3) Ist eine nach den vorstehenden Bestimmungen anzugebende Person zugleich Inhaber eines anderen Medienunternehmens oder Mediendienstes oder an solchen Unternehmen in der in Abs. 2 bezeichneten Art und in dem dort bezeichneten Umfang beteiligt, so müssen auch die Firma, der Betriebsgegenstand und der Sitz dieses Unternehmens angeführt werden.
-(4) Zu veröffentlichen ist ferner eine Erklärung über die grundlegende Richtung eines periodischen Druckwerks (Blattlinie) oder sonst eines periodischen Mediums. Im Sinne des § 2 werden Änderungen und Ergänzungen der grundlegenden Richtung erst wirksam, sobald sie veröffentlicht sind.
-(5) Für eine Website, die keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweist, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, gilt Abs. 2 mit der Maßgabe, dass nur der Name oder die Firma, gegebenenfalls der Unternehmensgegenstand, sowie der Wohnort oder der Sitz des Medieninhabers anzugeben sind. Abs. 3 und 4 finden auf eine solche Website keine Anwendung.
-
 ## Art. 1 § 44
 <!-- {"label":"Art. 1 § 44","id":"NOR40065034","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
 
@@ -560,12 +566,6 @@ Ablieferung und Vergütung
 Durchsetzung
 § 45. (1) Werden Bibliotheksstücke nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43 oder § 43a dazu Verpflichteten aufgetragen wird.
 (2) Wer der ihm nach § 43 oder § 43a obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
-
-## Art. 1 § 49
-<!-- {"label":"Art. 1 § 49","id":"NOR40023233","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
-
-Verwaltungsübertretung
-§ 49. Wer einer der Bestimmungen der §§ 47 und 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## Art. 1 § 50
 <!-- {"label":"Art. 1 § 50","id":"NOR40065036","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
