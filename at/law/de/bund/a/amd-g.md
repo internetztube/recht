@@ -854,7 +854,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40089221","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
+<!-- {"label":"§ 69","id":"NOR40104313","since":"2009-02-24","amended_by":"BGBl. I Nr. 7/2009"} -->
 
 **In-Kraft-Treten**
 §69. (1) Dieses Bundesgesetz tritt mit 1.August 2001 in Kraft.
@@ -864,6 +864,7 @@ nicht nachkommt.
 (5) §10 Abs.5 und §46 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.169/2004 treten mit 1.Jänner 2005 in Kraft.
 (6) §13 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.66/2006 tritt mit 1.August 2001 in Kraft. Vertragliche Vereinbarungen, die auf Grundlage des §13 in der Fassung des Bundesgesetzes BGBl.I Nr.84/2001 abgeschlossen wurden, bleiben unberührt. §20 Abs.2 und §67 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.66/2006 treten mit 1.Juli 2006 in Kraft.
 (7) §§1, 2, 6, 9, 10, 11, 12, 23, 25, 25a, 26, 28 und 56 samt Überschriften in der Fassung des Bundesgesetzes BGBl.I Nr.52/2007 treten mit 1.August 2007 in Kraft. Mit Ablauf des 31.Dezember 2009 tritt die Bestimmung des §25a Abs.5 Z6 außer Kraft; auf diese Bestimmung gestützte Auflagen sind entsprechend zu befristen.
+(8) §§36, 44, 45 und 46 samt Überschriften in der Fassung des Bundesgesetzes BGBl.I Nr.7/2009 treten mit 1.März 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40019544","since":"2001-08-01"} -->
