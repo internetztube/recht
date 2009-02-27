@@ -141,7 +141,7 @@ so kann der Bewilligungswerberin oder dem Bewilligungswerber im Falle des lit. a
 (3) Der Geldbetrag ist von der für die Erteilung der Bewilligung zuständigen Behörde vorzuschreiben oder in einer Vereinbarung zwischen dem Land Burgenland und der Bewilligungswerberin oder dem Bewilligungswerber festzulegen und in beiden Fällen von dieser Behörde einzuheben. Er bildet eine Einnahme des Landes und ist im Falle des Abs. 1 lit. a für die Erreichung der Ziele dieses Gesetzes, im Falle des Abs. 1 lit. b für Projekte der betroffenen Gemeinde zur Verbesserung der ökologischen Infrastruktur oder im Zusammenhang mit naturnahen Erholungsformen, der Bildung oder der Umwelterziehung zu verwenden. § 48 Abs. 6 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40008465","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
+<!-- {"label":"§ 11","id":"LBG40010216","since":"2009-02-27","amended_by":"LGBl. Nr. 24/2009"} -->
 
 **III. Abschnitt**
 **Verbote zum Schutz des Erholungsraumes**
@@ -156,8 +156,8 @@ so kann der Bewilligungswerberin oder dem Bewilligungswerber im Falle des lit. a
 (2) Eine solche Verunstaltung wird insbesondere herbeigeführt durch
 - a) die Errichtung, Aufstellung oder Anbringung von Werbeanlagen,
 - b) Anlagen zur Anbringung von Werbematerial sowie
-- c) die sonstige Anbringung von Werbung, einschließlich jeder politischen Werbung,
-- d) insbesondere Werbungen und Dankadressen im Zusammenhang mit der Ausübung der demokratischen Rechte der Bürger, wie zB für Wahlen des Bundespräsidenten, für Wahlen zu den allgemeinen Vertretungskörpern und den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen oder für Volksabstimmungen.
+- c) (Anm.: aufgehoben mit LGBl. Nr. 24/2009)
+- d) (Anm.: aufgehoben mit LGBl. Nr. 24/2009)
 (3) Unter Werbung sind alle Ankündigungen mit dem Ziel, das Interesse von Personen auf Waren, Veranstaltungen, Leistungen oder Einrichtungen des privaten oder öffentlichen Lebens zu lenken, zu verstehen.
 Ausgenommen von diesem Verbot sind:
 - a) amtliche Bekanntmachungen, Bezeichnungen, Hinweise,
