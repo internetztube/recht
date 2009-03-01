@@ -449,7 +449,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (4) Sämtliche Organe der Pädagogischen Hochschule sind verpflichtet, dem zuständigen Regierungsmitglied alle zweckdienlichen Auskünfte zu erteilen, Unterlagen vorzulegen und von ihm angeordnete Erhebungen durchzuführen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40075803","since":"2007-10-01"} -->
+<!-- {"label":"§ 32","id":"NOR40102142","since":"2009-03-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Mitteilungsblatt**
 § 32. (1) Jede Pädagogische Hochschule hat ein Mitteilungsblatt herauszugeben und im Internet auf einer einzurichtenden Homepage der Pädagogischen Hochschule öffentlich zugänglich zu machen.
@@ -462,7 +462,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 6. Mitteilungen an die Studierenden sowie sonstige Verlautbarungen von allgemeinem Interesse,
 - 7. die Ausschreibung und Ergebnisse von Wahlen,
 - 8. die Mitglieder der Organe der Pädagogischen Hochschule,
-- 9. die Art der Verwendung der Studienbeiträge.
+- 9. die Art der Verwendung der Studienbeiträge sowie des Studienbeitragsersatzes.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40075804","since":"2007-10-01"} -->
@@ -651,10 +651,10 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die näheren Bestimmungen über das Verfahren zur Feststellung der Eignung zum Bachelorstudium, über die Voraussetzungen zum Studium von (Hochschul)Lehrgängen sowie über das Aufnahmeverfahren sind durch Verordnung des zuständigen Regierungsmitgliedes sowie weiters nach den Anforderungen der Curricula durch Verordnung der Studienkommission festzulegen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40075823","since":"2007-10-01"} -->
+<!-- {"label":"§ 52","id":"NOR40102143","since":"2009-03-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **Zulassungsfristen**
-§ 52. Das Rektorat hat nach Anhörung der Studienkommission für die Zulassung zu Studiengängen für jedes Semester die allgemeine Zulassungsfrist sowie für (Hochschul)Lehrgänge besondere Zulassungsfristen festzulegen. Die Studierenden haben innerhalb der Zulassungsfristen ihre Anträge auf Zulassung einzubringen und den Studienbeitrag zu entrichten.
+§ 52. Das Rektorat hat nach Anhörung der Studienkommission für die Zulassung zu Studiengängen für jedes Semester die allgemeine Zulassungsfrist sowie für (Hochschul)Lehrgänge besondere Zulassungsfristen festzulegen. Die Studierenden haben innerhalb der Zulassungsfristen ihre Anträge auf Zulassung einzubringen, Studierende gemäß § 69 Abs. 2 weiters den Studienbeitrag zu entrichten.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40075824","since":"2007-10-01"} -->
@@ -802,16 +802,17 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40075840","since":"2007-10-01"} -->
+<!-- {"label":"§ 69","id":"NOR40102144","since":"2009-03-01","amended_by":"BGBl. I Nr. 134/2008"} -->
 
 **6. Abschnitt**
 **Studienbeiträge**
 **Studienbeitrag**
-§ 69. (1) Studierende von Studiengängen an Pädagogischen Hochschulen, welche die österreichische Staatsbürgerschaft besitzen oder denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Studierenden, haben für jedes Semester eines Erststudiums an einer Pädagogischen Hochschule im Voraus einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
-(2) Studierende von Studiengängen, die nicht die österreichische Staatsbürgerschaft besitzen und auf die kein völkerrechtlicher Vertrag gemäß Abs. 1 anzuwenden ist, haben für jedes Semester eines Erststudiums an einer Pädagogischen Hochschule im Voraus einen Studienbeitrag in der Höhe von 726,72 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
+§ 69. (1) Studierende von Studiengängen an Pädagogischen Hochschulen, welche die österreichische Staatsbürgerschaft besitzen, EU-Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Studierenden, haben, wenn sie die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als ein Semester überschreiten, keinen Studienbeitrag zu entrichten. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden.
+(2) Studierende von Studiengängen, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben für jedes Semester eines Erststudiums an einer Pädagogischen Hochschule im Voraus einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
 (3) Bei mehreren Studien, auch an mehreren Pädagogischen Hochschulen, ist der Studienbeitrag nur ein Mal zu entrichten.
 (4) Die näheren Bestimmungen über die Einhebung des Studienbeitrages sind durch das zuständige Regierungsmitglied durch Verordnung festzulegen.
 (5) Die Studienbeiträge verbleiben der jeweiligen Pädagogischen Hochschule in der zweckgebundenen Gebarung im Sinne des § 17 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986.
+(6) Das den Pädagogischen Hochschulen zur Verfügung stehende Budget darf durch das Außerkrafttreten des Abs. 1 und Abs. 2 in der Fassung BGBl. I Nr. 30/2006 nicht verringert werden. Der Betrag, welcher den Pädagogischen Hochschulen bei Geltung der Abs. 1 und Abs. 2 in der Fassung BGBl. I Nr. 30/2006 in der zweckgebundenen Gebarung im Sinne des § 17 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, verbleiben würde, ist im jährlichen Bundesfinanzgesetz getrennt auszuweisen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40075841","since":"2007-10-01"} -->
