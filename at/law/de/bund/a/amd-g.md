@@ -528,14 +528,14 @@ Zugang zu Multiplex-Plattformen
 (2) Ein Werbetreibender oder Auftraggeber von Patronanzsendungen darf keinen redaktionellen Einfluss auf den Programminhalt ausüben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40054521","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40104304","since":"2009-03-01","amended_by":"BGBl. I Nr. 7/2009"} -->
 
-**Unterbrechung von Fernsehsendungen**
-§36. (1) Fernsehwerbung und Teleshopping sind grundsätzlich in Blöcken zwischen einzelnen Fernsehsendungen auszustrahlen. Einzeln gesendete Werbe- und Teleshoppingspots müssen die Ausnahme bilden. Unter den in den Abs.2 bis 5 genannten Voraussetzungen können Fernsehwerbung und Teleshoppingsendungen auch in die laufenden Sendungen eingespielt werden, sofern sie den Zusammenhang und den Wert der Sendungen nicht beeinträchtigen, wobei die natürlichen Programmunterbrechungen und die Länge und die Art des Programms zu berücksichtigen sind. Gegen die Rechte von Rechtsinhabern darf dabei nicht verstoßen werden.
-(2) Bei Sendungen, die aus eigenständigen Teilen bestehen, oder bei Sportsendungen und Sendungen über ähnlich strukturierte Ereignisse und Darbietungen mit Pausen darf Fernsehwerbung und Teleshopping nur zwischen die eigenständigen Teile oder in die Pausen eingefügt werden.
-(3) Die Übertragung audiovisueller Werke wie Kinospielfilme und Fernsehfilme (mit Ausnahme von Serien, Reihen, leichten Unterhaltungssendungen und Dokumentarsendungen) kann für jeden vollen Zeitraum von 45 Minuten einmal unterbrochen werden. Eine weitere Unterbrechung ist zulässig, wenn die programmierte Sendedauer um mindestens 20 Minuten über zwei oder mehrere volle 45 Minuten Zeiträume hinausgeht.
-(4) Werden andere als die unter Abs.2 fallenden Sendungen durch Fernsehwerbung oder Teleshopping unterbrochen, so hat zwischen zwei aufeinander folgenden Unterbrechungen innerhalb der Sendungen ein Abstand von mindestens 20 Minuten zu liegen.
-(5) Die Übertragung von Gottesdiensten darf nicht durch Werbung oder Teleshopping unterbrochen werden. Nachrichten, Magazine über das aktuelle Zeitgeschehen, Dokumentarfilme, Sendungen religiösen Inhalts und Kindersendungen, die eine programmierte Sendezeit von weniger als 30 Minuten haben, dürfen nicht durch Werbung oder Teleshopping unterbrochen werden. Beträgt ihre programmierte Sendezeit mindestens 30 Minuten, so gelten die Bestimmungen der vorangegangenen Absätze.
+**Unterbrechung von Sendungen**
+§36. (1) Fernsehwerbung und Teleshopping sind grundsätzlich in Blöcken zwischen einzelnen Fernsehsendungen auszustrahlen. Einzeln gesendete Werbespots und Teleshopping-Spots müssen, außer bei der Übertragung von Sportveranstaltungen, die Ausnahme bilden.
+(2) Unter den in den Abs.3 und 4 genannten Einschränkungen können Fernsehwerbung und Teleshopping auch in die laufenden Sendungen eingespielt werden, sofern sie den Zusammenhang der Sendungen nicht beeinträchtigen, wobei die natürlichen Sendungsunterbrechungen und die Art und Dauer der Sendung zu berücksichtigen sind. Gegen die Rechte von Rechteinhabern darf dabei nicht verstoßen werden.
+(3) Die Übertragung von Fernsehfilmen (mit Ausnahme von Serien, Reihen und Dokumentarfilmen), Kinospielfilmen und Nachrichtensendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten einmal für Fernsehwerbung und Teleshopping unterbrochen werden. Die Übertragung von Kindersendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten höchstens einmal unterbrochen werden, jedoch nur wenn die Gesamtdauer der Sendung nach dem Sendeplan mehr als 30 Minuten beträgt.
+(4) Die Übertragung von Gottesdiensten darf nicht durch Fernsehwerbung oder Teleshopping unterbrochen werden.
+(5) Für Kabel- und Satellitenhörfunkprogramme gilt die Bestimmung des §19 Abs.6 des Privatradiogesetzes (PrR-G), BGBl.I Nr.136/2001.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40019511","since":"2001-08-01"} -->
@@ -599,22 +599,32 @@ Zugang zu Multiplex-Plattformen
 (2) Teleshopping darf darüber hinaus Minderjährige nicht dazu anhalten, Kauf-, Miet- oder Pachtverträge für Waren oder Dienstleistungen zu schließen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40054524","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 44","id":"NOR40104305","since":"2009-03-01","amended_by":"BGBl. I Nr. 7/2009"} -->
 
 **Werbe- und Teleshoppingdauer**
-§44. (1) Die Sendezeit für Fernsehwerbung darf 15vH der täglichen Sendezeit nicht überschreiten. Der Vomhundertsatz kann auf 20vH angehoben werden, wenn er Teleshopping mit Ausnahme von Teleshopping-Fenstern im Sinne des Abs.4 oder andere Formen der Werbung umfasst und wenn die Sendezeit für Werbespots insgesamt 15vH nicht überschreitet. Werbung im Hörfunk darf im Jahresdurchschnitt die tägliche Dauer von 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20vH pro Tag zulässig sind.
-(2) Innerhalb eines Einstundenzeitraumes, gerechnet ab der letzten vollen Stunde, darf die Dauer von Werbespots und Teleshopping-Spots insgesamt 20vH nicht überschreiten.
-(3) Hinweise des Rundfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind, sowie Beiträge im Dienst der Öffentlichkeit und kostenlose Spendenaufrufe zu wohltätigen Zwecken gelten nicht als Werbung im Sinne der vorstehenden Absätze.
-(4) Teleshopping-Fenster, die in einem Programm gesendet werden, das nicht ausschließlich für Teleshopping bestimmt ist, müssen eine Dauer von mindestens 15 Minuten ohne Unterbrechung haben. Es sind höchstens acht solcher Fenster täglich zulässig. Ihre Gesamtsendedauer darf drei Stunden pro Tag nicht überschreiten. Die Fenster müssen optisch und akustisch klar als Teleshopping-Fenster gekennzeichnet sein.
+§44. (1) Die Dauer von Werbespots und Teleshopping-Spots im Fernsehen darf innerhalb eines Einstundenzeitraumes, gerechnet ab der letzten vollen Stunde, insgesamt 20vH nicht überschreiten.
+(2) Werbung im Hörfunk darf im Jahresdurchschnitt die tägliche Dauer von 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20vH pro Tag zulässig sind.
+(3) Nicht in die höchstzulässige Dauer einzurechnen sind
+- 1. Hinweise des Rundfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind;
+- 2. Beiträge im Dienst der Öffentlichkeit;
+- 3. kostenlose Spendenaufrufe zu wohltätigen Zwecken;
+- 4. ungestaltete An- und Absagen von Patronanzsendungen.
+(4) Ein Teleshopping-Fenster muss mindestens 15 Minuten ohne Unterbrechung dauern. Es muss optisch und akustisch klar als solches gekennzeichnet sein.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40104306","since":"2009-03-01","amended_by":"BGBl. I Nr. 7/2009"} -->
+
+**Teleshopping-, Werbe- und Eigenwerbeprogramme**
+§45. Die Bestimmungen zur Unterbrechung von Sendungen und zur Werbe- und Teleshoppingdauer gelten nicht für Programme, die ausschließlich Teleshopping und Werbung ausstrahlen, und für Eigenwerbeprogramme, die ausschließlich Eigenwerbung ausstrahlen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40059210","since":"2005-01-01","amended_by":"BGBl. I Nr. 169/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40104307","since":"2009-03-01","amended_by":"BGBl. I Nr. 7/2009"} -->
 
 **Patronanzsendungen**
 §46. (1) Eine Patronanzsendung liegt vor, wenn ein nicht im Bereich der Produktion von audiovisuellen Werken oder Hörfunkprogrammen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke oder Programme mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Unternehmens zu fördern.
 (2) Patronanzsendungen müssen folgenden Anforderungen genügen:
 - 1. Inhalt und Programmplatz einer Patronanzsendung dürfen vom Auftraggeber auf keinen Fall in der Weise beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit der Rundfunkveranstalter in Bezug auf die Sendungen angetastet werden.
-- 2. Sie sind als Patronanzsendung durch den Namen oder das Firmenemblem des Auftraggebers am Programmanfang oder am Programmende eindeutig zu kennzeichnen (An- oder Absage).
+- 2. Sie sind als Patronanzsendung durch den Namen, das Firmenemblem oder ein anderes Symbol des Auftraggebers, etwa einen Hinweis auf seine Produkte oder Dienstleistungen oder ein entsprechendes unterscheidungskräftiges Zeichen, am Programmanfang oder am Programmende eindeutig zu kennzeichnen (An- oder Absage).
 - 3. Sie dürfen nicht zu Kauf, Miete oder Pacht von Erzeugnissen oder zur Inanspruchnahme von Dienstleistungen des Auftraggebers oder eines Dritten, insbesondere durch spezifische verkaufsfördernde Hinweise auf diese Erzeugnisse oder Dienstleistungen, anregen.
 (3) Patronanzsendungen dürfen nicht von natürlichen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß §39 oder nach anderen gesetzlichen Bestimmungen verboten ist.
 (4) Bei Patronanzsendungen von Unternehmen, deren Tätigkeit die Herstellung oder den Verkauf von Arzneimitteln und therapeutischen Behandlungen umfasst, darf nur auf den Namen oder das Erscheinungsbild des Unternehmens hingewiesen werden, nicht aber auf Arzneimittel oder therapeutische Behandlungen, die nur auf ärztliche Verordnung erhältlich sind.
