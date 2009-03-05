@@ -668,10 +668,10 @@ In den übrigen Fällen haben die Prüfungen durch eine geeignete und fachkundig
 § 62. Bei der Lagerung brennbarer Flüssigkeiten sind die Bestimmungen der Verordnung über brennbare Flüssigkeiten VbF, BGBl. Nr. 240/1991, in der jeweils geltenden Fassung, mit der Maßgabe anzuwenden, dass zuständige Behörde der Bundesminister für Wirtschaft und Arbeit ist.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40070975","since":"2005-11-11"} -->
+<!-- {"label":"§ 63","id":"NOR40104449","since":"2009-03-05","amended_by":"BGBl. II Nr. 60/2009"} -->
 
-Übergangsbestimmungen
-§ 63. (1) Diese Verordnung ist auch auf in § 2 genannte Tätigkeiten, die vor dem In-Kraft-Treten dieser Verordnung begonnen wurden, anzuwenden. Dabei gilt jedoch Folgendes:
+**Übergangsbestimmungen**
+§ 63. (1) Bergbauanlagen und Bohrlöcher, mit deren Herstellung (Errichtung) vor Inkrafttreten dieser Verordnung bereits begonnen wurde, dürfen nach den bis zum Inkrafttreten dieser Verordnung in Geltung gewesenen Bestimmungen fertiggestellt werden. Auf den Betrieb (die Benützung) der genannten Bergbauanlagen und Bohrlöcher sowie auf sonstige unter § 2 fallende Tätigkeiten ist diese Verordnung anzuwenden. In der Fällen des ersten und zweiten Satzes gilt jedoch Folgendes:
 - 1. Bei Tätigkeiten, welche bei In-Kraft-Treten dieser Verordnung bereits ausgeübt werden, müssen die in den §§ 11, 15 und 22 genannten Dokumente ab 1. Juli 2006 dieser Verordnung entsprechen. Weiters müssen bis zu diesem Zeitpunkt die Alarmierungsstreifen gemäß § 30 Abs. 4 in das Bergbaukartenwerk eingetragen werden.
 - 2. Die Bergbauberechtigten haben bis 31. Dezember 2006 zu ermitteln und beurteilen, ob ihre Bergbauanlagen den Bestimmungen der §§ 28 Abs. 3, 44, 45, 54 Abs. 2 und 56 entsprechen, und erforderliche Anpassungen bis 31. Dezember 2008 vorzunehmen.
 - 3. Für bestehende Sonden ist bis 1. Juli 2006 ein Sondenbuch anzulegen. Soweit die Vergangenheit betroffen ist, hat dieses zumindest Unterlagen gemäß § 49 Abs. 1 Z 1 und Z 6 zu enthalten.
