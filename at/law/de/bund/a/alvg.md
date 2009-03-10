@@ -931,7 +931,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40099690","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40104478","since":"2009-03-10","amended_by":"BGBl. I Nr. 12/2009"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1032,6 +1032,7 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (96) § 7 Abs. 8, § 12 Abs. 4, § 16 Abs. 2, § 20 Abs. 3, § 24 Abs. 2 und § 46 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
 (97) § 36 Abs. 3 lit. B lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft und gilt für nach Ablauf des 30. Juni 2008 geltend gemachte Ansprüche.
 (98) § 14 Abs. 8 und § 33 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Jänner 2009 in Kraft und gelten für nach Ablauf des 31. Dezember 2008 geltend gemachte Ansprüche.
+(99) § 18 Abs. 6 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 tritt mit 1. Februar 2009 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
