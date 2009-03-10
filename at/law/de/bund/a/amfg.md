@@ -279,9 +279,9 @@ ausgesprochen werden.
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40104471","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40104472","since":"2009-03-10","amended_by":"BGBl. I Nr. 12/2009"} -->
 
-Inkrafttreten und Vollziehung
+**Inkrafttreten und Vollziehung**
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hinsichtlich der Abschnitte IV und VIII der Bundesminister für Wirtschaft, Familie und Jugend und hinsichtlich der übrigen Abschnitte der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 (3) Die Vertretung des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt dem jeweils zuständigen Bundesminister.
@@ -300,6 +300,8 @@ Inkrafttreten und Vollziehung
 (16) § 26 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 tritt mit 1. Juli 2004 in Kraft.
 (17) § 5 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
 (18) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
+(19) § 27 Abs. 1, § 34 und § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 sowie der Entfall der §§ 29 bis 33 treten mit 1. Februar 2009 in Kraft. Diese Bestimmungen sind jedoch auf vor diesem Zeitpunkt vereinbarte Kurzarbeitsbeihilfen in der davor geltenden Fassung weiterhin anzuwenden.
+(20) § 1 Abs. 1 bis 3, § 4 Abs. 2 bis 5, § 26 Abs. 4, § 27a Abs. 3, § 34 Abs. 1, § 35a Abs. 3, § 39 Abs. 1, § 51a Abs. 3 und § 53 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 treten mit 1. Februar 2009 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
