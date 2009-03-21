@@ -137,7 +137,8 @@ Pässe mit Datenträger
 § 16. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40079192","since":"2006-06-16"} -->
+<!-- {"label":"§ 17","id":"NOR40104533","since":"2009-03-21","amended_by":"BGBl. II Nr. 79/2009"} -->
 
-In-Kraft-Treten
-§ 17. Diese Verordnung tritt mit 16. Juni 2006 in Kraft.
+**In-Kraft-Treten**
+§17. (1) Diese Verordnung tritt mit 16.Juni 2006 in Kraft.
+(2) Die §§4a samt Überschrift, 6 Abs.2 und 14 Abs.5 in der Fassung der Verordnung BGBl.II Nr.79/2009 treten mit 30.März 2009 in Kraft.
