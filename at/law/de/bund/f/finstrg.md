@@ -2172,12 +2172,16 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (4) Der Täter ist nur auf Verlangen des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## Art. 3 § 254
-<!-- {"label":"Art. 3 § 254","id":"NOR12043287","since":"1959-01-01"} -->
+<!-- {"label":"Art. 3 § 254","id":"NOR40104726","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 ARTIKEL III.
 **Bestimmungen für den Bereich des landesgesetzlichen Abgabenstrafrechtes.**
-§ 254. (1) Für den Bereich des landesgesetzlichen Abgabenstrafrechtes gilt das VStG. 1950. Die Verjährungsfrist des ersten Satzes des § 31 Abs. 2 des VStG. 1950 gilt jedoch nur insoweit, als durch Landesgesetz nicht anderes bestimmt ist. Die §§ 37, 39 und 50 des VStG. 1950 sind von den Organen der Gemeinden ohne eigenes Statut nicht anzuwenden.
-(2) Die Regelung des Abs. 1 gilt nicht für jene Fälle, in denen zur Durchführung des Strafverfahrens in erster Instanz gemäß Artikel 97 Abs. 2 des B.-VG. eine Finanzstrafbehörde des Bundes zuständig ist. In diesen Fällen gelten für das Verfahren in allen Instanzen die verfahrensrechtlichen Bestimmungen des Artikels I dieses Bundesgesetzes.
+§ 254. (1) Für den Bereich des landesgesetzlichen Abgabenstrafrechtes gelten § 29 und das Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52, mit folgenden Maßgaben:
+- 1. Die Verjährungsfrist gemäß § 31 Abs. 2 erster Satz VStG beträgt ein Jahr.
+- 2. Die §§ 37, 39 und 50 VStG sind von den Organen der Gemeinden mit Ausnahme der Städte mit eigenem Statut nicht anzuwenden.
+- 3. Die §§ 51a Abs. 5 und 52b VStG sind sinngemäß anzuwenden.
+- 4. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens gemäß § 52 VStG ist nur innerhalb der in der Z 1 genannten Frist zulässig.
+(2) Abs. 1 gilt nicht für jene Fälle, in denen zur Durchführung des Strafverfahrens in erster Instanz eine Finanzstrafbehörde des Bundes zuständig ist. In diesen Fällen gelten für das Verfahren in allen Instanzen die verfahrensrechtlichen Bestimmungen des Art. I.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160676","since":"1994-01-01"} -->
