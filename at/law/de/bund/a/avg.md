@@ -274,16 +274,15 @@ language_status: "official"
 § 35. Gegen Personen, die offenbar mutwillig die Tätigkeit der Behörde in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Behörde eine Mutwillensstrafe bis 726 Euro verhängen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40095825","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40104714","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-**Widmung und Vollzug der Ordnungs- und Mutwillensstrafen; Rechtsmittel**
+**Widmung und Vollzug der Ordnungs- und Mutwillensstrafen**
 § 36. Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40095826","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 36a","id":"NOR40104715","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-**7. Abschnitt**
-**Begriffsbestimmungen**
+**7. Abschnitt: Begriffsbestimmungen**
 **Angehörige**
 § 36a. (1) Angehörige im Sinne dieses Bundesgesetzes sind
 - 1. der Ehegatte,
@@ -377,10 +376,10 @@ language_status: "official"
 (3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen. In der Zeit vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner ist die Kundmachung durch Edikt nicht zulässig.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40095829","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 44b","id":"NOR40104716","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 § 44b. (1) Wurde ein Antrag durch Edikt kundgemacht, so hat dies zur Folge, daß Personen ihre Stellung als Partei verlieren, soweit sie nicht rechtzeitig bei der Behörde schriftlich Einwendungen erheben. § 42 Abs. 3 ist sinngemäß anzuwenden.
-(2) Der Antrag, die Antragsunterlagen und die vorliegenden Gutachten der Sachverständigen sind, soweit sie nicht von der Akteneinsicht ausgenommen sind, während der Einwendungsfrist bei der Behörde und bei der Gemeinde zur öffentlichen Einsicht aufzulegen. Die Beteiligten können sich hievon Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Soweit die Behörde die die Sache betreffenden Akten elektronisch führt, kann den Beteiligten auf Verlangen die Akteneinsicht in jeder technisch möglichen Form gewährt werden. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien zur Verfügung zu stellen.
+(2) Der Antrag, die Antragsunterlagen und die vorliegenden Gutachten der Sachverständigen sind, soweit sie nicht von der Akteneinsicht ausgenommen sind, während der Einwendungsfrist bei der Behörde und bei der Gemeinde zur öffentlichen Einsicht aufzulegen. Die Beteiligten können sich hievon Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Soweit die Behörde die die Sache betreffenden Akten elektronisch führt, kann den Beteiligten auf Verlangen die Akteneinsicht in jeder technisch möglichen Form gewährt werden. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien oder Ausdrucken zur Verfügung zu stellen.
 
 ## § 44c
 <!-- {"label":"§ 44c","id":"NOR12066802","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
@@ -398,11 +397,11 @@ language_status: "official"
 - 2. Ort und Zeit der Verhandlung.
 
 ## § 44e
-<!-- {"label":"§ 44e","id":"NOR40095830","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 44e","id":"NOR40104717","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 § 44e. (1) Die durch Edikt anberaumte mündliche Verhandlung ist öffentlich.
 (2) § 67e ist sinngemäß anzuwenden.
-(3) Die Verhandlungsschrift ist spätestens eine Woche nach Schluß der mündlichen Verhandlung bei der Behörde und bei der Gemeinde während der Amtsstunden mindestens drei Wochen zur öffentlichen Einsicht aufzulegen. Wurde eine Aufzeichnung oder ein Stenogramm in Vollschrift übertragen, so können die Beteiligten während der Einsichtsfrist bei der Behörde Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Die Beteiligten können sich von der Verhandlungsschrift Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien zur Verfügung zu stellen. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat die Behörde die Verhandlungsschrift im Internet bereitzustellen.
+(3) Die Verhandlungsschrift ist spätestens eine Woche nach Schluß der mündlichen Verhandlung bei der Behörde und bei der Gemeinde während der Amtsstunden mindestens drei Wochen zur öffentlichen Einsicht aufzulegen. Wurde eine Aufzeichnung oder ein Stenogramm in Vollschrift übertragen, so können die Beteiligten während der Einsichtsfrist bei der Behörde Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Die Beteiligten können sich von der Verhandlungsschrift Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien oder Ausdrucken zur Verfügung zu stellen. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat die Behörde die Verhandlungsschrift im Internet bereitzustellen.
 
 ## § 44f
 <!-- {"label":"§ 44f","id":"NOR40000142","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
@@ -501,9 +500,9 @@ language_status: "official"
 (4) Der Bestellung zum nichtamtlichen Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis die Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist. Nichtamtliche Sachverständige sind zu beeiden, wenn sie nicht schon für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet sind. Die §§ 49 und 50 gelten auch für nichtamtliche Sachverständige.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12063042","since":"1991-02-01"} -->
+<!-- {"label":"§ 53","id":"NOR40104718","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-§ 53. (1) Auf Amtssachverständige ist § 7 anzuwenden. Andere Sachverständige sind ausgeschlossen, wenn einer der Gründe des § 7 Abs. 1 Z 1 bis 3 und 5 zutrifft; außerdem können sie von einer Partei abgelehnt werden, wenn diese Umstände glaubhaft macht, die die Unbefangenheit oder Fachkunde des Sachverständigen in Zweifel stellen. Die Ablehnung kann vor der Vernehmung des Sachverständigen, später aber nur dann erfolgen, wenn die Partei glaubhaft macht, daß sie den Ablehnungsgrund vorher nicht erfahren oder wegen eines für sie unüberwindbaren Hindernisses nicht rechtzeitig geltend machen konnte.
+§ 53. (1) Auf Amtssachverständige ist § 7 anzuwenden. Andere Sachverständige sind ausgeschlossen, wenn einer der Gründe des § 7 Abs. 1 Z 1, 2 und 4 zutrifft; außerdem können sie von einer Partei abgelehnt werden, wenn diese Umstände glaubhaft macht, die die Unbefangenheit oder Fachkunde des Sachverständigen in Zweifel stellen. Die Ablehnung kann vor der Vernehmung des Sachverständigen, später aber nur dann erfolgen, wenn die Partei glaubhaft macht, daß sie den Ablehnungsgrund vorher nicht erfahren oder wegen eines für sie unüberwindbaren Hindernisses nicht rechtzeitig geltend machen konnte.
 (2) Über den Ablehnungsantrag entscheidet die Behörde endgültig.
 
 ## § 53a
@@ -849,18 +848,17 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 79. Die in den §§ 76 bis 78 vorgesehenen Leistungen sind nur insoweit einzuheben, als dadurch der notwendige Unterhalt des Beteiligten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40024017","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 79a","id":"NOR40104719","since":"2009-03-26"} -->
 
-**Kosten bei Beschwerden wegen Ausübung unmittelbarer**
-**verwaltungsbehördlicher Befehls- und Zwangsgewalt**
+**Kosten bei Beschwerden wegen Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt**
 § 79a. (1) Die im Verfahren nach § 67c obsiegende Partei hat Anspruch auf Ersatz ihrer Aufwendungen durch die unterlegene Partei.
 (2) Wenn der angefochtene Verwaltungsakt für rechtswidrig erklärt wird, dann ist der Beschwerdeführer die obsiegende und die belangte Behörde die unterlegene Partei.
 (3) Wenn die Beschwerde zurückgewiesen oder abgewiesen wird oder vom Beschwerdeführer vor der Entscheidung durch den unabhängigen Verwaltungssenat zurückgezogen wird, dann ist die belangte Behörde die obsiegende und der Beschwerdeführer die unterlegene Partei.
 (4) Als Aufwendungen gemäß Abs. 1 gelten:
 - 1. die Stempel- und Kommissionsgebühren sowie die Barauslagen, für die der Beschwerdeführer aufzukommen hat,
 - 2. die Fahrtkosten, die mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem unabhängigen Verwaltungssenat verbunden waren, sowie
-- 3. die durch Verordnung des Bundeskanzlers im Einvernehmen mit dem Hauptausschuss des Nationalrates festzusetzenden Pauschbeträge für den Schriftsatz-, den Verhandlungs- und den Vorlageaufwand.
-(5) Die Höhe des Schriftsatz- und des Verhandlungsaufwandes hat den durchschnittlichen Kosten der Vertretung bzw. der Einbringung des Schriftsatzes durch einen Rechtsanwalt zu entsprechen. Für den Ersatz der den Behörden erwachsenden Kosten ist ein Pauschbetrag festzusetzen, der dem durchschnittlichen Vorlage-, Schriftsatz- und Verhandlungsaufwand der Behörden entspricht.
+- 3. die durch Verordnung des Bundeskanzlers im Einvernehmen mit dem Hauptausschuss des Nationalrates festzusetzenden Pauschalbeträge für den Schriftsatz-, den Verhandlungs- und den Vorlageaufwand.
+(5) Die Höhe des Schriftsatz- und des Verhandlungsaufwandes hat den durchschnittlichen Kosten der Vertretung bzw. der Einbringung des Schriftsatzes durch einen Rechtsanwalt zu entsprechen. Für den Ersatz der den Behörden erwachsenden Kosten ist ein Pauschalbetrag festzusetzen, der dem durchschnittlichen Vorlage-, Schriftsatz- und Verhandlungsaufwand der Behörden entspricht.
 (6) Aufwandersatz ist auf Antrag der Partei zu leisten. Der Antrag kann bis zum Schluß der mündlichen Verhandlung gestellt werden.
 (7) Die §§ 52 bis 54 des Verwaltungsgerichtshofgesetzes 1985 gelten auch für den Aufwandersatz nach Abs. 1.
 

@@ -185,9 +185,9 @@ erlitten hat.
 § 23. Wegen einer Verwaltungsübertretung darf eine Strafe nur auf Grund eines nach diesem Bundesgesetz durchgeführten Verfahrens verhängt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40029422","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40104720","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 36 Abs. 2, 37 zweiter Satz, 39 Abs. 3, 41, 42, 44a bis 44g, 51, 51d, 57, 63 Abs. 1, 64 Abs. 2, 66 Abs. 2, 67a bis 67d, 67h, 68 Abs. 2 und 3, 75, 76a zweiter Satz, 78, 78a, 79, 79a, 80, 81 und 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
+§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 37 zweiter Satz, 39 Abs. 3, 41, 42, 44a bis 44g, 51, 51d, 57, 63 Abs. 1, 64 Abs. 2, 66 Abs. 2, 67a bis 67d, 67h, 68 Abs. 2 und 3, 75, 76a zweiter Satz, 78, 78a, 79, 79a, 80, 81 und 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12063108","since":"1991-02-01"} -->
@@ -240,11 +240,11 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (4) Die Gerichte und die sonst in Betracht kommenden Verwaltungsbehörden haben eine entgegen Abs. 3 vollstreckte Verwaltungsstrafe auf die von ihnen wegen derselben Tat verhängte Strafe anzurechnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12066838","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 31","id":"NOR40104721","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 **Verjährung**
 § 31. (1) Die Verfolgung einer Person ist unzulässig, wenn gegen sie binnen der Verjährungsfrist von der Behörde keine Verfolgungshandlung (§ 32 Abs. 2 und 3) vorgenommen worden ist.
-(2) Die Verjährungsfrist beträgt bei den Verwaltungsübertretungen der Gefährdung, Verkürzung oder Hinterziehung von Landes- und Gemeindeabgaben ein Jahr, bei allen anderen Verwaltungsübertretungen sechs Monate. Diese Frist ist von dem Zeitpunkt zu berechnen, an dem die strafbare Tätigkeit abgeschlossen worden ist oder das strafbare Verhalten aufgehört hat; ist der zum Tatbestand gehörende Erfolg erst später eingetreten, so läuft die Frist erst von diesem Zeitpunkt.
+(2) Die Verjährungsfrist beträgt sechs Monate. Diese Frist ist von dem Zeitpunkt zu berechnen, an dem die strafbare Tätigkeit abgeschlossen worden ist oder das strafbare Verhalten aufgehört hat; ist der zum Tatbestand gehörende Erfolg erst später eingetreten, so läuft die Frist erst von diesem Zeitpunkt.
 (3) Sind seit dem in Abs. 2 bezeichneten Zeitpunkt drei Jahre vergangen, so darf ein Straferkenntnis nicht mehr gefällt werden. Eine Strafe darf nicht mehr vollstreckt werden, wenn seit ihrer rechtskräftigen Verhängung drei Jahre vergangen sind. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof, vor dem Verwaltungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften sowie Zeiten, während deren die Strafvollstreckung unzulässig, ausgesetzt, aufgeschoben oder unterbrochen war, sind nicht einzurechnen.
 
 ## § 32
@@ -476,14 +476,14 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (7) Sind in einem Verfahren, in dem nur dem Beschuldigten das Recht der Berufung zusteht, seit dem Einlangen der Berufung gegen ein Straferkenntnis 15 Monate vergangen, so tritt das Straferkenntnis von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist in diese Frist nicht einzurechnen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12066844","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 51a","id":"NOR40104722","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 **Verfahrenshilfeverteidiger**
 § 51a. (1) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die Kosten der Verteidigung zu tragen, so hat der unabhängige Verwaltungssenat auf Antrag des Beschuldigten zu beschließen, daß diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, wenn und soweit dies im Interesse der Verwaltungsrechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist.
 (2) Der Antrag auf Beigebung eines Verteidigers kann schriftlich oder mündlich gestellt werden. Er ist ab Erlassung des Bescheides bis zur Vorlage der Berufung bei der Behörde, ab Vorlage der Berufung beim unabhängigen Verwaltungssenat einzubringen. Wird der Antrag innerhalb der Berufungsfrist beim unabhängigen Verwaltungssenat eingebracht, so gilt er als rechtzeitig gestellt. In dem Antrag ist die Strafsache bestimmt zu bezeichnen, für die die Beigebung eines Verteidigers begehrt wird.
 (3) Der unabhängige Verwaltungssenat hat über den Antrag durch Einzelmitglied zu entscheiden. Hat der unabhängige Verwaltungssenat die Beigebung eines Verteidigers beschlossen, so hat er den Ausschuß der nach dem Sitz des unabhängigen Verwaltungssenates zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Verteidiger bestelle. Dabei hat der Ausschuß Wünschen des Beschuldigten zur Auswahl der Person des Verteidigers im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
 (4) Die Bestellung eines Verteidigers erlischt mit dem Einschreiten eines Bevollmächtigten.
-(5) In Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht sind die Abs. 1 bis 4 mit der Maßgabe anzuwenden, daß der Antrag auf Beigebung eines Verteidigers auch gestellt werden kann, wenn der Bescheid nicht innerhalb der Entscheidungsfrist erlassen worden ist. Er kann frühestens gleichzeitig mit dem Devolutionsantrag gestellt werden und ist beim unabhängigen Verwaltungssenat einzubringen.
+(5) In Privatanklagesachen sind die Abs. 1 bis 4 mit der Maßgabe anzuwenden, daß der Antrag auf Beigebung eines Verteidigers auch gestellt werden kann, wenn der Bescheid nicht innerhalb der Entscheidungsfrist erlassen worden ist. Er kann frühestens gleichzeitig mit dem Devolutionsantrag gestellt werden und ist beim unabhängigen Verwaltungssenat einzubringen.
 
 ## § 51c
 <!-- {"label":"§ 51c","id":"NOR40029423","since":"2002-04-20"} -->
@@ -551,11 +551,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 51i. Wenn eine Verhandlung durchgeführt wurde, dann ist bei der Fällung des Erkenntnisses nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist. Auf Aktenstücke ist nur insoweit Rücksicht zu nehmen, als sie bei der Verhandlung verlesen wurden, es sei denn, der Beschuldigte hätte darauf verzichtet, oder als es sich um Beweiserhebungen handelt, deren Erörterung infolge des Verzichts auf eine fortgesetzte Verhandlung gemäß § 51e Abs. 5 entfallen ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12065034","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 52","id":"NOR40104723","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 **6. Abschnitt: Sonstige Abänderung von Bescheiden**
 **Wiederaufnahme des Verfahrens zum Nachteil des Beschuldigten**
-§ 52. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens ist nur innerhalb der in § 31 Abs. 2 bezeichneten Fristen zulässig.
+§ 52. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens ist nur innerhalb der in § 31 Abs. 2 bezeichneten Frist zulässig.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40095496","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
@@ -565,10 +565,10 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz 2005 (StEG 2005), BGBl. I Nr. 125/2004, zu entschädigen.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40034173","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
+<!-- {"label":"§ 52b","id":"NOR40104724","since":"2009-03-26"} -->
 
 **Entscheidungspflicht**
-§ 52b. § 73 AVG ist nur in Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat.
+§ 52b. § 73 AVG ist nur in Privatanklagesachen anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40095498","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
