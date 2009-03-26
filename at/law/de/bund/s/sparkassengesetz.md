@@ -415,18 +415,19 @@ Satzung der Sparkasse
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40094688","since":"2007-12-29","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40104840","since":"2009-03-26","amended_by":"BGBl. I Nr. 22/2009"} -->
 
-Inkrafttreten
-§ 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
-(2) Die nachstehend angeführten Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 treten mit dem 1. Jänner 1994 in Kraft:
-§ 1 Abs. 1 und 3, § 6 Abs. 2, § 9 Abs. 2 Z 7, § 14 Abs. 2, § 15, § 20, § 21, § 22 Abs. 1 und 3, § 23 Abs. 2 und 3, § 24 Abs. 1, 2 und 7, § 28 Abs. 2, § 29 Abs. 1, 2, 4 und 5, § 30, §§ 32 bis 37, § 39 Abs. 2, § 41, § 42, § 43, § 44 und § 45 sowie folgende §§ der Anlage zu § 24 - Prüfungsordnung für Sparkassen: § 1 Abs. 2, § 2 Abs. 2, § 3, § 4 Abs. 2, § 5, § 7, § 9, § 10 und § 12.
-(3) § 29 Abs. 1, 2 und 4 sowie § 44 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 treten mit dem 31. Dezember 1994 in Kraft.
-(4) § 1 Abs. 3 zweiter Satz, § 2 Abs. 1, § 2 Abs. 2a, § 6 Abs. 1 und 2, § 9 Abs. 2 Z 7 bis 10, § 10 Abs. 5, § 12 Abs. 1 zweiter Satz, § 12 Abs. 2 letzter Satz, § 13 Abs. 4 und 5, § 15 Abs. 3 Z 2, § 21, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 2, §§ 27a bis 27c, § 39 Abs. 2, § 41, § 42 Abs. 4 und § 43 idF des Bundesgesetzes BGBl. I Nr. 184/1998 treten mit 1. Jänner 1999 in Kraft.
-(5) § 22 Abs. 4, § 24 Abs. 1 zweiter Satz, der Entfall von Abs. 5, Abs. 8 Z 1 und Abs. 12 Z 4, § 27a Abs. 4 Z 3, § 27c Abs. 2, § 42 Abs. 5 und § 2 Abs. 2 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2001 treten mit 1. April 2001 in Kraft.
-(6) § 24 Abs. 13 und § 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
-(7) § 1 Abs. 1, § 2 Abs. 2a, § 5 Abs. 1 und 3 bis 6, § 9 Abs. 1, § 10 Abs. 1, § 12, § 13 Abs. 4, § 16 Abs. 10, § 18 Abs. 1 und 3, § 20, § 22 Abs. 4, § 24 Abs. 8 Z 1 und 2, Abs. 12 Z 1, Abs. 16 und der Entfall des Abs. 15, § 24a, § 26 Abs. 2 bis 4, § 27 Abs. 1 bis 3 und Abs. 6 bis 8, § 27a Abs. 3 und 6, § 27b Abs. 4, § 28 Abs. 1 und 2, § 29, § 30, § 31 Abs. 1, § 38, § 39 Abs. 2, § 43 Z 1, § 44 und die Anlage zu § 24, § 6, § 9 Abs. 3, § 10 und § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
-(8) § 17 Abs. 7 und 8 und § 44 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 treten mit 1. Jänner 2008 in Kraft.
+**Inkrafttreten**
+§42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
+(2) Die nachstehend angeführten Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr.532/1993 treten mit dem 1.Jänner 1994 in Kraft:
+§1 Abs.1 und 3, §6 Abs.2, §9 Abs.2 Z7, §14 Abs.2, §15, §20, §21, §22 Abs.1 und 3, §23 Abs.2 und 3, §24 Abs.1, 2 und 7, §28 Abs.2, §29 Abs.1, 2, 4 und 5, §30, §§32 bis 37, §39 Abs.2, §41, §42, §43, §44 und §45 sowie folgende §§der Anlage zu §24 - Prüfungsordnung für Sparkassen: §1 Abs.2, §2 Abs.2, §3, §4 Abs.2, §5, §7, §9, §10 und §12.
+(3) §29 Abs.1, 2 und 4 sowie §44 in der Fassung des Bundesgesetzes BGBl. Nr.22/1995 treten mit dem 31.Dezember 1994 in Kraft.
+(4) §1 Abs.3 zweiter Satz, §2 Abs.1, §2 Abs.2a, §6 Abs.1 und 2, §9 Abs.2 Z7 bis 10, §10 Abs.5, §12 Abs.1 zweiter Satz, §12 Abs.2 letzter Satz, §13 Abs.4 und 5, §15 Abs.3 Z2, §21, §22 Abs.2, §23 Abs.2, §24 Abs.2, §§27a bis 27c, §39 Abs.2, §41, §42 Abs.4 und §43 idF des Bundesgesetzes BGBl.I Nr.184/1998 treten mit 1.Jänner 1999 in Kraft.
+(5) §22 Abs.4, §24 Abs.1 zweiter Satz, der Entfall von Abs.5, Abs.8 Z1 und Abs.12 Z4, §27a Abs.4 Z3, §27c Abs.2, §42 Abs.5 und §2 Abs.2 der Anlage zu §24 in der Fassung des Bundesgesetzes BGBl.I Nr.15/2001 treten mit 1.April 2001 in Kraft.
+(6) §24 Abs.13 und §31 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.97/2001 treten mit 1.Jänner 2002 in Kraft.
+(7) §1 Abs.1, §2 Abs.2a, §5 Abs.1 und 3 bis 6, §9 Abs.1, §10 Abs.1, §12, §13 Abs.4, §16 Abs.10, §18 Abs.1 und 3, §20, §22 Abs.4, §24 Abs.8 Z1 und 2, Abs.12 Z1, Abs.16 und der Entfall des Abs.15, §24a, §26 Abs.2 bis 4, §27 Abs.1 bis 3 und Abs.6 bis 8, §27a Abs.3 und 6, §27b Abs.4, §28 Abs.1 und 2, §29, §30, §31 Abs.1, §38, §39 Abs.2, §43 Z1, §44 und die Anlage zu §24, §6, §9 Abs.3, §10 und §11 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.97/2001 treten mit 1.April 2002 in Kraft.
+(8) §17 Abs.7 und 8 und §44 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.108/2007 treten mit 1.Jänner 2008 in Kraft.
+(9) §13 Abs.2 Z5 in der Fassung des Bundesgesetzes BGBl.I Nr.22/2009 tritt mit 1.April 2009 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40020795","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -455,11 +456,11 @@ im § 2 Abs. 1, § 17 Abs. 3 und 5, § 18 Abs. 4 und § 39 Abs. 3 werden die Wor
 in § 2 Abs. 1 entfällt der Klammerausdruck „(§ 8a KWG)“, in § 17 Abs. 3 und 5, § 18 Abs. 4 und § 79 Abs. 3 (Anm.: richtig: § 39 Abs. 3) wird der Verweis auf „§ 8a“ durch „§ 92 BWG“ ersetzt; im § 22 Abs. 2 werden die Verweise auf „§ 12 Abs. 2 KWG“ durch „§ 22 Abs. 1 BWG“ und die Ausdrücke „das Haftkapital“ durch „die Eigenmittel“ ersetzt.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40081229","since":"2006-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40104841","since":"2009-03-26"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 141/2006, zu den §§ 6, 10, 24 und 24a, sowie §§ 1 und 2 (Prüfungsordnung für Sparkassen), BGBl. Nr. 64/1979)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
+**(Anm.: aus BGBl. I Nr. 22/2009, zu § 13, BGBl. Nr. 64/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160536","since":"1987-01-01"} -->

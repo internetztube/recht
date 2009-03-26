@@ -107,12 +107,9 @@ language_status: "official"
 **Schlußbestimmungen**
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40093714","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40104857","since":"2009-03-26"} -->
 
-§ 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
-(2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-(4) (Anm.: Durch Art. 2 § 2 Abs. 1 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.
-(6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 22/2009, zu § 1, BGBl. Nr. 763/1992)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
