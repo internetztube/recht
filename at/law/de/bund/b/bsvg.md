@@ -5173,6 +5173,15 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Anpassung der Leistungen aus der Unfallversicherung und der Ausgleichszulagenrichtsätze für das Kalenderjahr 2009**
 § 314. Abweichend von den §§ 45 und 141 Abs. 2 sind die Renten aus der Unfallversicherung, die Bemessungsgrundlagen nach § 148f Abs. 1 und 3 sowie der Betrag nach § 149g Abs. 2 und die Ausgleichszulagenrichtsätze für das Kalenderjahr 2009 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,034 zu vervielfachen.
 
+## § 315
+<!-- {"label":"§ 315","id":"NOR40104571","since":"2009-03-26","amended_by":"BGBl. I Nr. 14/2009"} -->
+
+**Neufestsetzung des Schutzbetrages bei der Witwen(Witwer)pension**
+§ 315. (1) Rückwirkend mit 1. November 2008 werden ersetzt:
+- 1. im § 136 Abs. 6 der Ausdruck „1 667,97 €“ jeweils durch den Ausdruck „1 671,20 €“ und
+- 2. im § 136 Abs. 6 in der am 30. September 2000 in Geltung gestandenen Fassung der Ausdruck „1 412,41 €“ jeweils durch den Ausdruck „1 415,14 €“.
+(2) Die in Abs. 1 Z 1 und 2 jeweils zweitgenannten Beträge sind erstmals ab 1. Jänner 2010 mit dem Anpassungsfaktor (§ 45) zu vervielfachen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
