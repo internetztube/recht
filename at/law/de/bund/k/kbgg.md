@@ -498,7 +498,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40091847","since":"2007-11-14","amended_by":"BGBl. I Nr. 76/2007"} -->
+<!-- {"label":"§ 49","id":"NOR40104736","since":"2009-03-26","amended_by":"BGBl. I Nr. 24/2009"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Dieses Bundesgesetz tritt - mit Ausnahme der §§ 24 Abs. 4 und 38 Abs. 3 - am 1. Jänner 2002 in Kraft und ist für Geburten nach dem 31. Dezember 2001 anzuwenden.
@@ -513,9 +513,10 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (10) § 3a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2006 tritt mit 1. Jänner 2007 in Kraft und ist auf Geburten nach dem 31. Dezember 2006 anzuwenden. § 33 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2006 tritt mit 1. Juli 2006 in Kraft.
 (11) § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2006 tritt mit 1. Juli 2006 in Kraft.
 (12) Abweichend von § 4 Abs. 2 können Anträge auf rückwirkende Gewährung des Kinderbetreuungsgeldes in den Fällen des § 2 Abs. 1 Z 5 für Kinder, die nach Ablauf des 31. Dezember 2005 und vor dem 1. Jänner 2007 geboren werden, längstens bis 1. Juli 2007 wirksam gestellt werden.
-(13) §§ 2 Abs. 1 Z 1 und 3, 2 Abs. 5, 3a Abs. 1 bis 3, 5 Abs. 5, 5a, 5b, 6 Abs. 3, 7 Abs. 3 und 4, 9 Abs. 2 bis 4, 12, 19 Abs. 1 und 2, 24 Abs. 1, 26a, 31 Abs. 4, 36 Abs. 2 Z 5, 42, 43 und 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2007 treten mit 1. Jänner 2008 in Kraft.
+(13) §§ 2 Abs. 1 Z 1 und 3, 2 Abs. 5, 3a Abs. 1 bis 3, 5 Abs. 5, 5a, 5b, 6 Abs. 3, 7 Abs. 3 und 4, 9 Abs. 2 bis 4, 12, 19 Abs. 2, 24 Abs. 1, 26a, 31 Abs. 4, 36 Abs. 2 Z 5, 42, 43 und 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2007 treten mit 1. Jänner 2008 in Kraft.
 (14) §§ 8 Abs. 1 Z 1, 8a und 31 Abs. 7 treten mit 1. Jänner 2008 in Kraft und sind auf Bezugszeiträume nach dem Jahr 2007 anzuwenden.
 § 3 Abs. 2 und 7 Abs. 2 treten mit 1. Jänner 2008 in Kraft und sind auf Geburten nach dem 31. Dezember 2007 anzuwenden.
 (15) Mit Ablauf des 31. Dezember 2007 tritt die Verordnung des Bundesministers für soziale Sicherheit und Generationen, mit der die Kriterien für Härtefälle nach dem Kinderbetreuungsgeldgesetz festgelegt werden (KBGG-Härtefälle-Verordnung), BGBl. II Nr. 405/2001 idF BGBl. II Nr. 91/2004, außer Kraft. Auf Anspruchsüberprüfungen der Kalenderjahre 2002 bis 2007 ist sie jedoch weiter anzuwenden.
 (16) Für Geburten vor 2008 kann trotz bereits erfolgter Antragstellung und Bezug des Kinderbetreuungsgeldes ab 1. Jänner 2008 einmalig auf das Kinderbetreuungsgeld als Kurzleistung (§ 5a oder § 5b) umgestiegen werden. Hiezu ist eine gesonderte Antragstellung spätestens bis 30. Juni 2008 nötig. § 26a zweiter und dritter Satz sowie § 4 Abs. 2 gelten sinngemäß.
 (17) Das Recht, die Abgabe gemäß Abschnitt 4 festzusetzen, verjährt für die Jahre 2002 und 2003 frühestens Ende 2008.
+(18) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2007 und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2009 treten mit 1. Jänner 2002 in Kraft und sind auf Geburten nach dem 31. Dezember 2001 anzuwenden.
