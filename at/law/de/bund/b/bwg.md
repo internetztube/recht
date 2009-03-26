@@ -3676,7 +3676,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40102189","since":"2008-10-27","amended_by":"BGBl. I Nr. 136/2008"} -->
+<!-- {"label":"§ 107","id":"NOR40104875","since":"2009-03-26","amended_by":"BGBl. I Nr. 22/2009"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3743,6 +3743,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (58) § 39 Abs. 3, § 40 Abs. 9 und § 41 Abs. 8 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (59) Die §§ 61 Abs. 2 und 63b in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten am 1. Juni 2008 in Kraft. § 63b ist auf nach dem 31. Mai 2008 geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (60) § 93 Abs. 3 und 4 und § 93a Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 136/2008 treten mit 1. Oktober 2008 in Kraft.
+(61) Die Änderungen zum Inhaltsverzeichnis, § 2 Z 3, § 2 Z 59 und Z 59a, § 20 samt Überschrift, § 20a samt Überschrift, § 20b samt Überschrift, § 21 Abs. 1 Z 2, § 21 Abs. 4 Z 3, § 22b Abs. 2 Z 2 lit. c, § 23 Abs. 14 Z 7, § 40c, § 61 Abs. 2, § 63a Abs. 4, § 73 Abs. 1 und 2, § 76 Abs. 4, § 78 Abs. 9 Z 3, § 93b, § 98 Abs. 2 Z 3, § 98 Abs. 2 Z 4, § 99 Z 4 und 5, § 103h (Anm.: richtig § 103i), § 105 Abs. 3, 5 und 6 und § 108 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 treten am 1. April 2009 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3760,11 +3761,11 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40089837","since":"2007-08-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40104877","since":"2009-03-26"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 60/2007, zu den §§ 1, 2, 3, 9, 10, 22a, 23, 25, 44, 51, 56, 63, 93, 93a, 93c, 94, 101, 103f, und 105, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2006/31/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente in Bezug auf bestimmte Fristen (ABl. Nr. L 114 vom 27.04.2006, S. 60) und der Richtlinie 2006/73/EG der Kommission zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. Nr. L 241 vom 02.09.2006, S. 26).
+**(Anm.: aus BGBl. I Nr. 22/2009, zu den §§ 2, 20, 20a, 20b, 21, 22b, 23, 40c, 61, 63a, 73, 76, 78, 93b, 98, 99, 103i, 105 und 108, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
