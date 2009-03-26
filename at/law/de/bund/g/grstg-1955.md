@@ -343,12 +343,11 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40019025","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40104710","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-ABSCHNITT IV.
+**ABSCHNITT IV.**
 **Übergangs- und Schlußbestimmungen.**
-§31. Inkrafttreten, Aufhebung und Weitergeltung bisheriger
-Rechtsvorschriften.
+**§31. Inkrafttreten, Aufhebung und Weitergeltung bisheriger Rechtsvorschriften.**
 (1) Dieses Bundesgesetz tritt am 1.Jänner 1956 in Kraft. Abweichend vom §20 Abs.3 gelten die zum 1.Jänner 1956 festgesetzten Grundsteuermeßbeträge erst vom Beginn des Kalenderjahres 1958. Soweit der Grundsteuermeßbetrag durch Fortschreibungsveranlagung geändert wird, ist der Jahresbetrag der Grundsteuer für das Kalenderjahr 1958 auf Grund des zum 1.Jänner 1958 maßgebenden Grundsteuermeßbetrages festzusetzen. Bei der Berechnung der Grundsteuer für die Kalenderjahre 1956 und 1957 ist weiterhin von der für das Kalenderjahr 1955 geltenden Bemessungsgrundlage (Grundsteuermeßbetrag oder Erstarrungsbetrag) auszugehen; Änderungen in der Zurechnung des Steuergegenstandes oder von Teilen eines bisherigen Steuergegenstandes sind lediglich durch eine entsprechende Aufteilung der Bemessungsgrundlage auf die Steuerschuldner zu berücksichtigen. Andere Veränderungen des Steuergegenstandes sind nicht zu beachten. Die Verpflichtung zur Entrichtung von Vorauszahlungen gemäß §29 Abs.3 gilt erstmals für das Kalenderjahr 1958.
 (2) Soweit die Grundsteuer im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zur Gänze von den Finanzämtern verwaltet wird, obliegt für die Kalenderjahre 1956 und 1957 die Verwaltung der Grundsteuer im bisherigen Umfang weiterhin den Finanzämtern.
 (3) Die in diesem Bundesgesetz nicht enthaltenen Vorschriften auf dem Gebiete der Grundsteuer sind unbeschadet der Bestimmungen des Abs.4 letztmalig für das Kalenderjahr 1955 anzuwenden.
@@ -356,6 +355,7 @@ Rechtsvorschriften.
 (5) §29 Abs.1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 ist auf Zeiträume nach dem 31.Dezember 1996 anzuwenden.
 (6) §14 Abs.3, §15 Abs.2, §18 Abs.1 zweiter bis vierter Satz, §19, §24 zweiter und dritter Satz und §25 Abs.3, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, sind erstmals bei Fortschreibungsveranlagungen und Nachveranlagungen der Steuermessbeträge anzuwenden, die Stichtage ab dem 1.Jänner 2002 betreffen.
 (7) §29 Abs.1 und 2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 sind erstmals auf Zeiträume nach dem 31.Dezember 2001 anzuwenden.
+(8) §28c in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 tritt mit 1.Jänner 2010 in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042567","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
