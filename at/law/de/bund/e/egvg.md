@@ -13,10 +13,11 @@ language_status: "official"
 # Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40099728","since":"2008-07-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40104711","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 **Artikel I**
-(1) Die Verwaltungsverfahrensgesetze regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
+(1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, Verwaltungsstrafgesetz 1991 -
+VStG und Verwaltungsvollstreckungsgesetz 1991 - VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
 (2) Von den Verwaltungsverfahrensgesetzen sind anzuwenden:
 A. das AVG und das VStG – unbeschadet der lit. F – auf das behördliche Verfahren
 - 1. der Behörden der allgemeinen staatlichen Verwaltung in den Ländern;
@@ -103,3 +104,9 @@ begeht, hinsichtlich der Tat nach Z 4 dann, wenn sie nicht gerichtlich strafbar 
 
 **Artikel IV**
 Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40104713","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+
+**Artikel V**
+Art. I Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
