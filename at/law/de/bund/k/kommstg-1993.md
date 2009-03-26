@@ -65,6 +65,14 @@ Bemessungsgrundlage
 **Steuerschuldner**
 § 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens zur Arbeitsleistung überlassen, ist der überlassende Unternehmer Steuerschuldner. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988. Als Steuerschuldner des Unternehmens ÖBB-Gesellschaften (§ 3 Abs. 4) gilt die ÖBB-Holding AG.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40104703","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+
+**Haftung**
+§6a. (1) Die in den §§80 ff der Bundesabgabenordnung bezeichneten Vertreter haften neben den durch sie vertretenen Abgabepflichtigen für die diese treffende Kommunalsteuer insoweit, als diese Abgabe infolge schuldhafter Verletzung der ihnen auferlegten abgabenrechtlichen oder sonstigen Pflichten nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Fall der Konkurseröffnung. §9 Abs.2 Bundesabgabenordnung gilt sinngemäß.
+(2) Soweit Personen auf die Erfüllung der Pflichten der Abgabepflichtigen und der in §§80 ff Bundesabgabenordnung bezeichneten Vertreter tatsächlich Einfluss nehmen, haben sie diesen Einfluss dahingehend auszuüben, dass diese Pflichten erfüllt werden.
+(3) Die in Abs.2 bezeichneten Personen haften für die Kommunalsteuer insoweit, als diese Abgabe infolge ihrer Einflussnahme nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Falle der Konkurseröffnung.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40062127","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
@@ -103,13 +111,12 @@ Zerlegung und Zuteilung der Bemessungsgrundlage
 (6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40093333","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40104705","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und
-Steuererklärung
+**Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und Steuererklärung**
 § 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonates, in dem Lohnzahlungen gewährt, Gestellungsentgelte gezahlt (§ 2 lit. b) oder Aktivbezüge ersetzt (§ 2 lit. c) worden sind. Lohnzahlungen, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für den vorangegangenen Kalendermonat gewahrt werden, sind dem vorangegangenen Kalendermonat zuzurechnen.
 (2) Die Kommunalsteuer ist vom Unternehmer für jeden Kalendermonat selbst zu berechnen und bis zum 15. des darauffolgenden Monates (Fälligkeitstag) an die Gemeinde zu entrichten. Werden laufende Bezüge für das Vorjahr nach dem 15. Jänner bis zum 15. Februar ausgezahlt, ist die Kommunalsteuer bis zum 15. Februar abzuführen.
-(3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen.
+(3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen. Von der Erlassung eines solchen Bescheides ist abzusehen, wenn der Steuerschuldner nachträglich die Selbstberechnung berichtigt.
 (4) Für jedes abgelaufene Kalenderjahr hat der Unternehmer bis Ende März des folgenden Kalenderjahres der Gemeinde eine Steuererklärung abzugeben. Die Steuererklärung hat die gesamte auf das Unternehmen entfallende Bemessungsgrundlage aufgeteilt auf die beteiligten Gemeinden zu enthalten. Im Falle der Schließung der einzigen Betriebsstätte in der Gemeinde ist zusätzlich binnen einem Monat ab Schließung an diese Gemeinde eine Steuererklärung mit der Bemessungsgrundlage dieser Gemeinde abzugeben. Die Übermittlung der Steuererklärung hat elektronisch im Wege von FinanzOnline zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Ist dem Unternehmer die elektronische Übermittlung mangels technischer Voraussetzungen unzumutbar, ist der Gemeinde die Steuerklärung unter Verwendung eines amtlichen Vordruckes zu übermitteln. Die Gemeinden haben die Daten der Steuererklärung hinsichtlich der jeweils auf sie entfallenden Bemessungsgrundlagen der Finanzverwaltung des Bundes im Wege des FinanzOnline zu übermitteln.
 Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung nach Maßgabe des § 14 Abs. 2 zu verwenden.
 (5) Der Unternehmer hat jene Aufzeichnungen zu führen, die zur Erfassung der abgabepflichtigen Tatbestände dienen.
@@ -128,15 +135,24 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (2) Ist diese im Ausland, ist das Finanzamt örtlich zuständig, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Unternehmers befindet; für Wanderunternehmen ist die (voraussichtlich) längste inländische Betriebsdauer maßgebend, bei gleich langer Dauer die zuletzt ausgeübte unternehmerische Tätigkeit.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40047787","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 14","id":"NOR40104706","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-Kommunalsteuerprüfung
-§ 14. (1) Die Prüfung der für Zwecke der Kommunalsteuer zu führenden Aufzeichnungen (Kommunalsteuerprüfung) obliegt dem für die Lohnsteuerprüfung zuständigen Finanzamt (§ 81 EStG 1988) oder dem für die Sozialversicherungsprüfung zuständigen Krankenversicherungsträger (§ 41a Abs. 1 und 2 ASVG). Die Prüfung ist gemeinsam mit der Lohnsteuerprüfung (§ 86 EStG 1988) und mit der Sozialversicherungsprüfung (§ 41a ASVG) durchzuführen. Den Prüfungsauftrag hat jenes Finanzamt oder jener Krankenversicherungsträger zu erteilen, das/der den Prüfungsauftrag für die Lohnsteuerprüfung oder die Sozialversicherungsprüfung zu erteilen hat. Für die Kommunalsteuerprüfung gelten die für Prüfungen gemäß § 147 Abs. 1 BAO maßgeblichen Vorschriften der Bundesabgabenordnung. Bei der Durchführung der Kommunalsteuerprüfung ist das Prüfungsorgan des Finanzamtes oder des Krankenversicherungsträgers als Organ der jeweils berührten Gemeinde tätig. Die berührten Gemeinden sind von der Prüfung sowie vom Inhalt des Prüfungsberichtes oder der aufgenommenen Niederschrift zu verständigen. Die Gemeinden sind berechtigt, in begründeten Einzelfällen eine Kommunalsteuerprüfung anzuregen. Das Recht der Gemeinden auf Durchführung einer Nachschau gemäß der jeweils für sie geltenden Landesabgabenordnung (Abgabenverfahrensgesetz) bleibt unberührt, wobei § 148 Abs. 3 der Bundesabgabenordnung sinngemäß anzuwenden ist.
+**Kommunalsteuerprüfung**
+§ 14. (1) Die Prüfung der für Zwecke der Kommunalsteuer zu führenden Aufzeichnungen (Kommunalsteuerprüfung) obliegt dem für die Lohnsteuerprüfung zuständigen Finanzamt (§ 81 EStG 1988) oder dem für die Sozialversicherungsprüfung zuständigen Krankenversicherungsträger (§ 41a Abs. 1 und 2 ASVG). Die Prüfung ist gemeinsam mit der Lohnsteuerprüfung (§ 86 EStG 1988) und mit der Sozialversicherungsprüfung (§ 41a ASVG) durchzuführen. Den Prüfungsauftrag hat jenes Finanzamt oder jener Krankenversicherungsträger zu erteilen, das/der den Prüfungsauftrag für die Lohnsteuerprüfung oder die Sozialversicherungsprüfung zu erteilen hat. Für die Kommunalsteuerprüfung gelten die für Prüfungen gemäß § 147 Abs. 1 BAO maßgeblichen Vorschriften der Bundesabgabenordnung. Bei der Durchführung der Kommunalsteuerprüfung ist das Prüfungsorgan des Finanzamtes oder des Krankenversicherungsträgers als Organ der jeweils berührten Gemeinde tätig. Die berührten Gemeinden sind von der Prüfung sowie vom Inhalt des Prüfungsberichtes zu verständigen. Die Gemeinden sind berechtigt, in begründeten Einzelfällen eine Kommunalsteuerprüfung anzuregen. Das Recht der Gemeinden auf Durchführung einer Nachschau gemäß der jeweils für sie geltenden Landesabgabenordnung (Abgabenverfahrensgesetz) bleibt unberührt, wobei § 148 Abs. 3 der Bundesabgabenordnung sinngemäß anzuwenden ist.
 (2) Die Gemeinden haben den Finanzämtern (§ 81 EStG 1988) und den Krankenversicherungsträgern (§ 23 Abs. 1 ASVG) alle für die Erhebung der Kommunalsteuer bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verwendet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verwendung nicht notwendiger Daten (Ballastwissen, Überschusswissen) ist unzulässig. Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
 (3) Der Aufwand für die Kommunalsteuerprüfung ist bei Prüfungen durch das Finanzamt vom Bund, bei Prüfungen durch den Krankenversicherungsträger vom Krankenversicherungsträger zu tragen.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40104707","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+
+**Strafbestimmungen**
+§ 15. (1) Wer unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht die Kommunalsteuer verkürzt, begeht eine Verwaltungsübertretung. Die Tat wird mit Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung bis zum Zweifachen des verkürzten Betrages, höchstens aber 50.000 Euro, bei fahrlässiger Begehung bis zum Einfachen des verkürzten Betrages, höchstens aber 25.000 Euro, beträgt. Für den Fall der Uneinbringlichkeit der Geldstrafe ist bei vorsätzlicher Tatbegehung eine Ersatzfreiheitsstrafe bis zu sechs Wochen, bei fahrlässiger Begehung bis zu drei Wochen festzusetzen.
+(2) Wer, ohne hiedurch den Tatbestand des Abs. 1 zu verwirklichen, vorsätzlich die Kommunalsteuer nicht spätestens am fünften Tag nach Fälligkeit entrichtet oder abführt, es sei denn, dass der zuständigen Abgabenbehörde bis zu diesem Zeitpunkt die Höhe des geschuldeten Betrages bekanntgegeben wird, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5.000 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
+(3) Wer, ohne hiedurch den Tatbestand des Abs. 1 zu verwirklichen, vorsätzlich die Kommunalsteuererklärung nicht termingemäß einreicht oder eine abgabenrechtliche Pflicht zur Führung oder Aufbewahrung von Büchern oder sonstigen Aufzeichnungen verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu einer Woche festzusetzen.
+(4) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40062130","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40104708","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -147,6 +163,7 @@ Inkrafttreten
 (6) § 2 lit. b, § 5 Abs. 1, § 6, § 7 Abs. 1, § 9, § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 sind erstmals für den Monat Jänner 2002 anzuwenden.
 (7) § 11 Abs. 5 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002, sind erstmals für den Monat Jänner 2003 anzuwenden. § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist erstmals auf Kommunalsteuerprüfungen anzuwenden, die nach dem 31. Dezember 2002 begonnen werden. § 14 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 132/2002 ist letztmals für Dienstgeberbeiträge anzuwenden, für die der Anspruch vor dem 1. Jänner 2003 entsteht.
 (8) § 3 Abs. 4, § 6, § 7 Abs. 2 und § 8 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind erstmals für den Monat Oktober 2004 anzuwenden. § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist erstmals auf Steuererklärungen für das Kalenderjahr 2005 anzuwenden.
+(9) § 10 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
