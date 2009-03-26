@@ -285,13 +285,14 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40081244","since":"2006-08-12","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40104884","since":"2009-03-26","amended_by":"BGBl. I Nr. 22/2009"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
 § 18. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2005 in Kraft. Auf die aufsichtsbehördliche Prüfung der Jahresabschlüsse findet es für das nach dem 31. Dezember 2004 beginnende Geschäftsjahr erstmalig Anwendung.
 (2) Verordnungen auf Grund dieses Bundesgesetzes dürfen bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens auf Geschäftsjahre, die nach dem 31. Dezember 2004 beginnen, anzuwenden sein.
 (3) § 14 Abs. 3 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
+(4) § 9 Abs. 3, § 10 Abs. 3 und § 14 Abs. 3 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 treten am 1. April 2009 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
@@ -304,8 +305,8 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 20. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40081245","since":"2006-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40104885","since":"2009-03-26"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 141/2006, zu § 14, BGBl. I Nr. 70/2004)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
+**(Anm.: aus BGBl. I Nr. 22/2009, zu den §§ 9, 10 und 14, BGBl. I Nr. 70/2004)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
