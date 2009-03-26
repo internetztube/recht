@@ -403,7 +403,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40095335","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40104879","since":"2009-03-26","amended_by":"BGBl. I Nr. 22/2009"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -419,6 +419,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (11) § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2007 tritt mit 1. August 2007 in Kraft.
 (12) § 2 Abs. 3, § 19 Abs. 4 und 10, § 22a, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 treten mit 1. November 2007 in Kraft.
 (14) § 2 Abs. 1, § 5 Abs. 2, § 18 Abs. 1, § 19 Abs. 1, 5 und 5a und § 26b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 treten mit 1. Jänner 2008 in Kraft.
+(15) § 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -429,8 +430,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40089481","since":"2007-08-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40104880","since":"2009-03-26"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 60/2007, zu den §§ 2, 5, 10, 19, 22a, 22b, 22c und 22d, BGBl. I Nr. 97/2001)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2006/31/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente in Bezug auf bestimmte Fristen (ABl. Nr. L 114 vom 27.04.2006, S. 60) und der Richtlinie 2006/73/EG der Kommission zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. Nr. L 241 vom 02.09.2006, S. 26).
+**(Anm.: aus BGBl. I Nr. 22/2009, zu § 21, BGBl. I Nr. 97/2001)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
