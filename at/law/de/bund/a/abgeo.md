@@ -704,7 +704,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40093332","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 90a","id":"NOR40104702","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
@@ -714,6 +714,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (6) § 68 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn das Arbeitseinkommen nach dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 161/2005 absinkt.
 (7) § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn die Zustellung des Zahlungsverbotes nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 161/2005 erfolgt.
 (8) § 26 Abs. 1 in der Fassung BGBl. I Nr. 99/2007 ist anzuwenden, wenn die gebührenpflichtige Amtshandlung nach dem 31. Dezember 2007 vorgenommen worden ist.
+(9) § 2 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
