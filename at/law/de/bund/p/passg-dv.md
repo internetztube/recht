@@ -52,6 +52,19 @@ language_status: "official"
 (5) Das Gesicht muss gleichmäßig ausgeleuchtet und in allen Bereichen scharf abgebildet, kontrastreich und klar sein. Schattenbildung im Gesicht und Reflexionen sind zu vermeiden. Bei Brillenträgern müssen die Augen klar und deutlich erkennbar sein.
 (6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs.4 zulässig.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40104530","since":"2009-03-30","amended_by":"BGBl. II Nr. 79/2009"} -->
+
+**Papillarlinienabdrücke**
+§ 4a. (1) Wer einen Reisepass, ausgenommen einen Reisepass gemäß § 4a Passgesetz 1992, beantragt, hat bei der Abnahme der Papillarlinien gemäß Abs. 2 bis 4 mitzuwirken.
+(2) Soweit nicht Abs. 3 bis 6 zur Anwendung gelangen sind die flachen Abdrücke des linken und rechten Zeigefingers zu erfassen.
+(3) Ist die Abnahme der Papillarlinien des Zeigefingers auch nur vorübergehend nicht oder nur in ungenügender Qualität möglich, sind Papillarlinienabdrücke eines Fingers derselben Hand in der Reihenfolge Daumen, Mittelfinger und Ringfinger heran zu ziehen.
+(4) Ist die Abnahme von Papillarlinienabdrücken der in Abs. 3 genannten Finger einer Hand wegen eines mehr als drei Monate dauernden Hinderungsgrundes nicht möglich, sind, soweit vorhanden, Abdrücke zweier Finger der anderen Hand heran zu ziehen. Diese Regelung gilt unabhängig von der Dauer des Hinderungsgrundes auch bei der Ausstellung eines Dienst- oder Diplomatenpasses.
+(5) Stehen für die Ausstellung eines gewöhnlichen Reisepasses der Erfassung der Papillarlinien auch nur einer Hand nicht länger als 3 Monate dauernde Hinderungsgründe entgegen, kann nur ein Reisepass gemäß § 4a Passgesetz 1992 ausgestellt werden.
+(6) Stehen der Erfassung von Papillarlinienabdrücken von Fingern beider Hände länger als drei Monate dauernde Hinderungsgründe entgegen, so ist ein Reisedokument ohne dieses biometrische Merkmal auszustellen.
+(7) Ist ein länger als drei Monate dauernder Hinderungsgrund nicht offenkundig, hat der Antragsteller diesen, etwa durch eine ärztliche Bestätigung, glaubhaft zu machen.
+(8) Wird für Minderjährige, die das zwölfte Lebensjahr noch nicht vollendet haben, ein Reisepass beantragt, ist von der Abnahme von Papillarlinien Abstand zu nehmen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40079180","since":"2006-06-16"} -->
 
@@ -65,12 +78,11 @@ language_status: "official"
 (3) Rechtfertigen Tatsachen die Annahme, dass die vorgelegten Urkunden nicht den tatsächlichen Verhältnissen entsprechen, so hat der Passwerber eine aktuelle Amtsbestätigung des Pflegschaftsgerichts über die Obsorge beizubringen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40079181","since":"2006-06-16"} -->
+<!-- {"label":"§ 6","id":"NOR40104531","since":"2009-03-30","amended_by":"BGBl. II Nr. 79/2009"} -->
 
-Akademische Grade, Standesbezeichnungen, Amts-, Berufs-, Ehrentitel
-und Künstlernamen
+**Akademische Grade, Standesbezeichnungen, Amts-, Berufs-, Ehrentitel und Künstlernamen**
 § 6. (1) Personen, denen von einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder von einer anerkannten postsekundären Einrichtung einer anderen Vertragspartei des EU-Beitrittsvertrages oder des Abkommens über den Europäischen Wirtschaftsraum ein akademischer Grad verliehen wurde, können die Eintragung des akademischen Grades in abgekürzter Form in den Pass beantragen. Andere Standesbezeichnungen dürfen in den Pass nur dann eingetragen werden, wenn dafür eine gesonderte gesetzliche Grundlage besteht.
-(2) Amts-, Berufs- und Ehrentitel werden in gewöhnlichen Reisepässen nicht eingetragen; hinsichtlich der Dienst- und Diplomatenpässe gilt dies nur für die Seite 2. Die Eintragung von Künstlernamen in Reisepässen in unzulässig.
+(2) Amts-, Berufs- und Ehrentitel werden in gewöhnlichen Reisepässen nicht eingetragen; hinsichtlich der Dienst- und Diplomatenpässe gilt dies nur für die Seite 2. Die Eintragung von Künstlernamen in Reisepässen ist unzulässig.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40079182","since":"2006-06-16"} -->
@@ -116,13 +128,14 @@ und Künstlernamen
 § 13. Weitere gewöhnliche Reisepässe, Dienstpässe oder Diplomatenpässe gemäß § 10 Passgesetz 1992 können mit einer Gültigkeitsdauer von längstens fünf Jahren ausgestellt werden, wenn der Antragsteller glaubhaft macht, dass der Besitz mehrerer Reisepässe aus beruflichen Gründen notwendig ist. Werden ausschließlich private Gründe glaubhaft gemacht, ist die Gültigkeitsdauer weiterer Reisepässe mit längstens drei Jahren festzusetzen. Bei der Festsetzung der Gültigkeitsdauer ist auf den Grund der Ausstellung Bedacht zu nehmen. Eine Verlängerung der Gültigkeitsdauer ist unzulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40079189","since":"2006-06-16"} -->
+<!-- {"label":"§ 14","id":"NOR40104532","since":"2009-03-30","amended_by":"BGBl. II Nr. 79/2009"} -->
 
-Pässe mit Datenträger
+**Pässe mit Datenträger**
 § 14. (1) Der Zeitpunkt gemäß § 3 Abs. 8 Passgesetz 1992 wird mit 16. Juni 2006 festgelegt.
 (2) Ab dem gemäß Abs. 1 festgelegten Zeitpunkt sind gewöhnliche Reisepässe mit einem elektronischen Datenträger zu versehen.
 (3) Andere als die im Abs. 2 genannten Reisepässe sind ab 28. August 2006 mit einem elektronischen Datenträger zu versehen.
 (4) Abs. 2 und 3 gelten nicht, soweit gemäß § 8 Abs. 5 Passgesetz 1992 für Minderjährige etwas anderes vorgesehen ist.
+(5) Der Zeitpunkt gemäß § 25 Abs. 11 in Verbindung mit § 3 Abs. 8 Passgesetz 1992, BGBl. Nr. 839, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2009, wird mit 30. März 2009 festgelegt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40079190","since":"2006-06-16"} -->
