@@ -13,9 +13,9 @@ language_status: "official"
 # Wasserkraftnutzung der Traun unterhalb des Traunsees
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12131019","since":"1964-07-11"} -->
+<!-- {"label":"§ 1","id":"NOR40104992","since":"2009-03-31","amended_by":"BGBl. II Nr. 92/2009"} -->
 
-§ 1. Das Wasserdarbieten der Traun von ihrem Ausfluß aus dem Traunsee bis Fluß-km 8,5 (oberhalb des Kleinmünchner Wehres) wird, unbeschadet bestehender Rechte und unter Berücksichtigung der wasserwirtschaftlichen Erfordernisse der Abwasserbeseitigung und der Reinhaltung des Grundwassers in der Welser Heide, der Wasserkraftnutzung mit dem Ziel der Einrichtung einer möglichst geschlossenen, nach einem wasser- und energiewirtschaftlich einheitlichen Betriebsplan arbeitenden Krafwerkskette gewidmet.
+§ 1. Das Wasserdarbieten der Traun von ihrem Ausfluss aus dem Traunsee bis Flusskilometer 8,5 (oberhalb des Kleinmünchner Wehres) – ausgenommen die Abschnitte der Traun von Flusskilometer 38,5 bis 44,0 (Saag) und Flusskilometer 51,0 bis 53,5 (Stadl-Paura) – wird, unbeschadet bestehender Rechte und unter Berücksichtigung der wasserwirtschaftlichen Erfordernisse der Abwasserbeseitigung und der Reinhaltung des Grundwassers in der Welser Heide, der Wasserkraftnutzung mit dem Ziel der Einrichtung einer möglichst geschlossenen, nach einem wasser- und energiewirtschaftlich einheitlichen Betriebsplan arbeitenden Kraftwerkskette gewidmet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12131020","since":"1964-07-11"} -->
