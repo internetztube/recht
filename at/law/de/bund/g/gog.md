@@ -384,10 +384,10 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 (2) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat unter Bedachtnahme auf seine Aufgaben als Vorsitzender zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12014795","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 47","id":"NOR40105069","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 § 47. (1) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Richter zu enthalten, wobei für jeden Richter zumindest drei Vertreter und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind.
-(2) § 26a, § 27 Abs. 2 bis 4, § 27a, § 28a, § 34 Abs. 1, § 36 und § 37 Abs. 1 Z 1 bis 8 sind anzuwenden. Der Begutachtungssenat des Oberlandesgerichtes hat überdies das im § 82 Abs. 2 vorgesehene Gutachten über den Gang der Rechtspflege abzugeben.
+(2) § 26a, § 27 Abs. 2 bis 4, § 27a, § 28a, § 34 Abs. 1, § 36 und § 37 Abs. 1 Z 1 bis 8 sind anzuwenden. Der Begutachtungssenat des Oberlandesgerichtes hat überdies das im § 82 vorgesehene Gutachten über den Gang der Rechtspflege abzugeben.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -781,6 +781,13 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (3) Kurze Mitteilungen aus der Ediktsdatei sind von den nach Abs. 2 zuständigen Gerichten jedoch mündlich zu erteilen; statt dessen kann eine dementsprechende Einsicht in die Ediktsdatei mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (4) Kann eine Einsicht durch Sammelabfrage nicht automationsunterstützt vorgenommen werden, so ist sie schriftlich bei einem Gericht zu beantragen, das für eines der Verfahren zuständig ist, in dem die nachgefragten Daten bekanntgemacht werden könnten.
 
+## § 89l
+<!-- {"label":"§ 89l","id":"NOR40105070","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+**Registerauskunft**
+§ 89l. (1) Jedermann kann beim Bezirksgericht seines Wohnsitzes oder gewöhnlichen Aufenthalts Auskunft über Gericht und Aktenzahl aller im elektronischen Register enthaltenen zivilgerichtlichen Verfahren beantragen, in denen er Partei ist. Diese Auskunft ist nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen zu erteilen.
+(2) Nach anderen gesetzlichen Vorschriften bestehende Auskunftsrechte bleiben unberührt.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -803,13 +810,6 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 § 91. (1) Ist ein Gericht mit der Vornahme einer Verfahrenshandlung, etwa der Anberaumung oder Durchführung einer Tagsatzung oder Verhandlung, der Einholung eines Sachverständigengutachtens oder der Ausfertigung einer Entscheidung, säumig, so kann eine Partei stets bei diesem Gericht den an den übergeordneten Gerichtshof gerichteten Antrag stellen, er möge dem Gericht für die Vornahme der Verfahrenshandlung eine angemessene Frist setzen; außer im Fall des Abs. 2 hat das Gericht diesen Antrag mit seiner Stellungnahme dem übergeordneten Gericht sofort vorzulegen.
 (2) Führt das Gericht alle im Antrag genannten Verfahrenshandlungen binnen vier Wochen nach dessen Einlangen durch und verständigt es hievon die Partei, so gilt der Antrag als zurückgezogen, wenn nicht die Partei binnen vierzehn Tagen nach Zustellung der Verständigung erklärt, ihren Antrag aufrechtzuerhalten.
 (3) Die Entscheidung über den Antrag nach Abs. 1 hat der übergeordnete Gerichtshof durch einen Senat von drei Berufsrichtern, von denen einer den Vorsitz zu führen hat, mit besonderer Beschleunigung zu fällen; liegt keine Säumnis des Gerichtes vor, so ist der Antrag abzuweisen. Die Entscheidung ist unanfechtbar.
-
-## § 91a
-<!-- {"label":"§ 91a","id":"NOR40058169","since":"2005-01-01"} -->
-
-Verwendung technischer Einrichtungen zur Wort- und Bildübertragung
-bei der Beweisaufnahme
-§ 91a. Das Gericht kann in zivilgerichtlichen Verfahren nach Maßgabe der technischen Möglichkeiten und unter Berücksichtigung der Verfahrensökonomie statt der Einvernahme durch einen ersuchten Richter eine unmittelbare Beweisaufnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen.
 
 ## § 91b
 <!-- {"label":"§ 91b","id":"NOR40079157","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
