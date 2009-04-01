@@ -80,7 +80,7 @@ language_status: "official"
 Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40067809","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40104944","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Sachliche Zuständigkeit im Inland**
 §5. (1) Den Fremdenpolizeibehörden erster Instanz obliegt
@@ -91,7 +91,7 @@ Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
 - 5. die Vorschreibung von Kosten nach §113.
 (2) Der Bundesminister für Inneres kann, wenn dies der Erleichterung des Reiseverkehrs dient oder im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist, durch Verordnung die Fremdenpolizeibehörden erster Instanz ermächtigen, bei bestimmten Grenzübergangsstellen Visa zu erteilen.
 (3) Die Erteilung von Visa mit Ausnahme von Flugtransitvisa obliegt ausschließlich jenen Fremdenpolizeibehörden erster Instanz, auf die sich eine Ermächtigung gemäß Abs.2 bezieht. Die Fremdenpolizeibehörden erster Instanz sind ermächtigt, Visa B und C sowie von Österreich erteilte Visa D und D+C an Grenzübergangsstellen für ungültig zu erklären.
-(4) Die Erteilung oder die Ungültigerklärung von Dienstvisa obliegt dem Bundesminister für Inneres, jene von Diplomatenvisa dem Bundesminister für auswärtige Angelegenheiten.
+(4) Die Erteilung oder die Ungültigerklärung von Dienstvisa und Visa gemäß §21 Abs.9 obliegt dem Bundesminister für Inneres, jene von Diplomatenvisa dem Bundesminister für auswärtige Angelegenheiten.
 (5) Durch zwischenstaatliche Vereinbarungen, die Erleichterungen des Reiseverkehrs für Fremde in grenznahen Gebieten der Republik Österreich vorsehen (§17 Abs.2), können auch andere als die Fremdenpolizeibehörden erster Instanz zur Ausstellung sowie Gegenzeichnung der im Rahmen einer solchen Vereinbarung für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente bestimmt werden.
 (6) Enthält eine der in Abs.5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Fremdenpolizeibehörden erster Instanz. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
 
@@ -268,7 +268,7 @@ erteilt.
 (7) Die äußere Form der Visa wird durch Verordnung des Bundesministers für Inneres kundgemacht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40067825","since":"2006-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40104945","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Erteilung von Visa**
 §21. (1) Visa dürfen einem Fremden auf Antrag erteilt werden, wenn
@@ -300,6 +300,7 @@ Bedacht zu nehmen.
 - 4. insoweit ein Reisevisum in Verbindung mit einem bereits abgelaufenen Reisevisum einen drei Monate übersteigenden Aufenthalt innerhalb des der ersten Einreise folgenden Halbjahres ermöglichen würde oder
 - 5. wenn der Fremde im Verfahren zur Erteilung eines Visums über seine wahre Identität, seiner Staatsangehörigkeit oder die Echtheit seiner Dokumente zu täuschen versucht hat.
 (8) Drittstaatsangehörige, die auf Grund eines Staatsvertrages, eines Bundesgesetzes oder eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union zwar Niederlassungsfreiheit aber nicht Sichtvermerksfreiheit genießen, haben nach Maßgabe dieses Staatsvertrages, Bundesgesetzes oder Rechtsaktes Anspruch auf Erteilung eines Visums.
+(9) Fremden kann, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts, ein Visum erteilt werden, wenn dies zur medizinischen Weiterbehandlung aus gesundheitlichen Gründen zwingend erforderlich ist.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40067826","since":"2006-01-01"} -->
@@ -322,14 +323,14 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 (3) Die Verordnung hat die Krankheit zu bezeichnen, für die die Voraussetzungen nach Abs. 1 gegeben sind, sowie den Inhalt und die Gültigkeitsdauer des Gesundheitszeugnisses festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40071679","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40104946","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zu Erwerbszwecken**
 §24. (1) Die Aufnahme
 - 1. einer bloß vorübergehenden selbständigen Erwerbstätigkeit (§2 Abs.4 Z16);
 - 2. einer bloß vorübergehenden unselbständigen Tätigkeit (§2 Abs.4 Z17) oder
 - 3. einer Tätigkeit, zu deren Ausübung eine Beschäftigungsbewilligung nach §5 AuslBG Voraussetzung ist,
-im Bundesgebiet ist nur nach Erteilung eines Aufenthalts-Reisevisums möglich. In diesem Fall ist dem Fremden unter Berücksichtigung des §21 Abs.1 und im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes bei Vorliegen einer Sicherungsbescheinigung nach §11 AuslBG ein Aufenthalts-Reisevisum bis zu sechsmonatiger Gültigkeitsdauer zu erteilen.
+im Bundesgebiet ist nur nach Erteilung eines Aufenthaltsvisums möglich. In diesem Fall ist dem Fremden unter Berücksichtigung des §21 Abs.1 und im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes bei Vorliegen einer Sicherungsbescheinigung nach §11 AuslBG ein Aufenthaltsvisum bis zu sechsmonatiger Gültigkeitsdauer zu erteilen.
 (2) Abs.1 findet auf Fremde, die zur sichtvermerksfreien Einreise berechtigt sind, zur Aufnahme einer Tätigkeit gemäß Abs.1 Z3 keine Anwendung.
 (3) Teilt eine Behörde nach dem Niederlassungs- und Aufenthaltsgesetz der zuständigen Vertretungsbehörde im Ausland mit, dass einem Fremden, der der Sichtvermerkspflicht unterliegt, ein Aufenthaltstitel erteilt werden wird, so ist ihm unter Berücksichtigung des §21 Abs.1 Z1, 3 und 4 ein Aufenthaltsvisum mit viermonatiger Gültigkeitsdauer zu erteilen.
 
@@ -797,15 +798,22 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 (4) Wird der Status des subsidiär Schutzberechtigten aberkannt und wird eine Ausweisung durchsetzbar, gilt das Rückkehrverbot im Fall der Ausweisung als Aufenthaltsverbot.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40067870","since":"2006-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40104947","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **4. Abschnitt**
 **Gemeinsame Verfahrensbestimmungen**
 **Schutz des Privat- und Familienlebens**
 §66. (1) Würde durch eine Ausweisung in das Privat- oder Familienleben des Fremden eingegriffen, so ist die Ausweisung zulässig, wenn dies zur Erreichung der im Art.8 Abs.2 EMRK genannten Ziele dringend geboten ist.
-(2) Eine Ausweisung gemäß §54 Abs.1, 3 und 4 darf jedenfalls nicht erlassen werden, wenn die Auswirkungen auf die Lebenssituation des Fremden und seiner Familie schwerer wiegen, als die nachteiligen Folgen der Abstandnahme von seiner Erlassung. Bei dieser Abwägung ist insbesondere auf folgende Umstände Bedacht zu nehmen:
-- 1. die Dauer des Aufenthaltes und das Ausmaß der Integration des Fremden oder seiner Familienangehörigen;
-- 2. die Intensität der familiären oder sonstigen Bindungen.
+(2) Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art.8 EMRK sind insbesondere zu berücksichtigen:
+- 1. die Art und Dauer des bisherigen Aufenthalts und die Frage, ob der bisherige Aufenthalt des Fremden rechtswidrig war;
+- 2. das tatsächliche Bestehen eines Familienlebens;
+- 3. die Schutzwürdigkeit des Privatlebens;
+- 4. der Grad der Integration;
+- 5. die Bindungen zum Heimatstaat des Fremden;
+- 6. die strafgerichtliche Unbescholtenheit;
+- 7. Verstöße gegen die öffentliche Ordnung, insbesondere im Bereich des Asyl-, Fremdenpolizei- und Einwanderungsrechts;
+- 8. die Frage, ob das Privat- und Familienleben des Fremden in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren.
+(3) Über die Zulässigkeit der Ausweisung ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs.1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Ausweisung ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Ausweisung schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein gemeinschaftsrechtliches oder unbefristetes Niederlassungsrecht (§§45 und 48 oder §§51 ff NAG) verfügen, unzulässig wäre.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40067871","since":"2006-01-01"} -->
@@ -1240,7 +1248,7 @@ eines Fremden im Fremdenregister (§ 101) gemeinsam verarbeiten und benützen.
 (4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 98 Abs. 2.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40067909","since":"2006-01-01"} -->
+<!-- {"label":"§ 105","id":"NOR40104948","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Verständigungspflichten**
 §105. (1) Die Sicherheitsbehörden haben den Fremdenpolizeibehörden den Verdacht der Begehung einer gerichtlich strafbaren Handlung durch Fremde unter Mitteilung der relevanten Umstände mitzuteilen. Die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz obliegt der Fremdenpolizeibehörde.
@@ -1249,6 +1257,7 @@ eines Fremden im Fremdenregister (§ 101) gemeinsam verarbeiten und benützen.
 (4) Die Staatsbürgerschaftsbehörden haben der zuständigen Fremdenpolizeibehörde die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
 (5) Die Bezirksverwaltungsbehörden haben Anträge auf Namensänderung und die Zivilgerichte Anträge auf Adoptionen von Fremden der zuständigen Fremdenpolizeibehörde mitzuteilen. Ist der Fremde Asylwerber, ist von dieser die Information an das Bundesasylamt weiterzuleiten.
 (6) Angaben im Zusammenhang mit Ausweisungen nach §§53 und 54 und Aufenthaltsverboten nach §60 sind der zuständigen Behörde für die Durchführung des Verwaltungsstrafverfahrens nach dem Ausländerbeschäftigungsgesetz (§28 AuslBG) zur Verfügung zu stellen.
+(7) Ist eine Ausweisung aus den Gründen des §66 rechtskräftig auf Dauer für unzulässig erklärt worden, hat die Behörde der zuständigen Niederlassungs- und Aufenthaltsbehörde die Entscheidung zwecks Erteilung einer Niederlassungsbewilligung gemäß §44a NAG unverzüglich zu übermitteln.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40067910","since":"2006-01-01"} -->
@@ -1452,7 +1461,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40078609","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 125","id":"NOR40104949","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Übergangsbestimmungen**
 §125. (1) Verfahren zur Erlassung eines Aufenthaltsverbotes oder einer Ausweisung, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach dessen Bestimmungen weiterzuführen.
@@ -1464,9 +1473,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (7) Die vor In-Kraft-Treten dieses Bundesgesetzes ausgestellten Fremdenpässe, Konventionsreisepässe, Ausweise für Träger von Privilegien und Immunitäten, Lichtbildausweise für Fremde und Lichtbildausweise für EWR-Bürger behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (8) Am 1.Jänner 2006 bestehende Ermächtigungen gemäß §110 Abs.2 des Bundesgesetzes über die Einreise und den Aufenthalt und die Niederlassung von Fremden - FrG, BGBl.I Nr.75/1997 gelten als nach §4 Abs.1 erlassene Verordnungen und sind kundzumachen.
 (9) Für am 31.Dezember 2005 bei einer Sicherheitsdirektion anhängige Verfahren nach dem Fremdengesetz1997, für die mit 1.Jänner 2006 gemäß §9 die Zuständigkeit eines unabhängigen Verwaltungssenates begründet wird, beginnt die Frist gemäß §73 AVG am 1.Jänner 2006 neu zu laufen.
+(10) Soweit ein Fremder einen Asylantrag oder einen Antrag auf internationalen Schutz gestellt hat und das Bundesasylamt §8 Abs.2 AsylG1997, BGBl.I Nr.106/1998 in der Fassung BGBl.I Nr.101/2003, oder §10 AsylG2005, BGBl I. Nr.100/2005 anzuwenden hatte, ist §66 Abs.3 erster Satz nicht anzuwenden.
+(11) Vor dem Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 gemäß §24 Abs.1 erteilte Aufenthalts-Reisevisa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40095936","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 126","id":"NOR40104950","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1474,6 +1485,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (3) Verordnungen oder Regierungsübereinkommen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen oder abgeschlossen werden; sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft treten.
 (4) § 2 Abs. 4 Z 2, 2a und 11 und die §§ 9 Abs. 2, 24 Abs. 2 und 3, 31, 46 Abs. 1, 56 Abs. 3, 62 Abs. 1, 65 Abs. 2 und 3, 74 Abs. 2 Z 2, 101, 102 Abs. 1 Z 12, die Überschrift zu § 112 sowie § 115 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2005 treten mit 1. Jänner 2006 in Kraft.
 (5) Die §§ 50 Abs. 5, 51 Abs. 1, 80 Abs. 5, 101 Abs. 1, 102 Abs. 1, 103 Abs. 1 und 2, 104 Abs. 2 sowie 119 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
+(6) Die §§ 5 Abs. 4, 21 Abs. 9, 24 Abs. 1, 66 Abs. 2 und 3, 105 Abs. 7 sowie 125 Abs. 10 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 treten mit 1. April 2009 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40067931","since":"2006-01-01"} -->
