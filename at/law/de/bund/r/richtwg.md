@@ -64,11 +64,12 @@ Eine gesonderte Kundmachung dieser Richtwerte durch die Bundesministerin für Ju
 (2) Beginnend mit dem 1. April 2010 vermindern oder erhöhen sich die in Abs. 1 angeführten Richtwerte jedes zweite Jahr in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Jahresdurchschnittswerts des Verbraucherpreisindex 2000 des jeweiligen Vorjahrs gegenüber dem Indexwert 114,6 (Durchschnittswert des Jahres 2007) ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten jeweils ab dem 1. April des betreffenden Jahres. Die Bundesministerin für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertänderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40079578","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40105107","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
 
 **II. Abschnitt**
-Inkrafttreten, Vollzugsklausel
+**Inkrafttreten, Vollzugsklausel**
 (1) Der I. Abschnitt tritt mit 1. Dezember 1993 in Kraft.
+(1a) § 5 Abs. 1 und 2 in der Fassung der Wohnrechtsnovelle 2009, BGBl. I Nr. 25/2009, tritt mit 31. März 2009 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 2 § 2
