@@ -145,7 +145,7 @@ wenn eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in seine
 (2) Die Aberkennung des Status des subsidiär Schutzberechtigten ist mit dem Entzug der Aufenthaltsberechtigung als subsidiär Schutzberechtigter zu verbinden. Der Fremde hat nach Rechtskraft der Aberkennung Karten, die den Status des subsidiär Schutzberechtigten bestätigen, der Behörde zurückzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40091854","since":"2007-11-09","amended_by":"BGBl. I Nr. 75/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40104929","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **5. Abschnitt**
 **Gemeinsame Bestimmungen**
@@ -157,9 +157,18 @@ wenn eine Zurückweisung, Zurückschiebung oder Abschiebung des Fremden in seine
 - 4. einem Fremden der Status des subsidiär Schutzberechtigten aberkannt wird.
 (2) Ausweisungen nach Abs. 1 sind unzulässig, wenn
 - 1. dem Fremden im Einzelfall ein nicht auf dieses Bundesgesetz gestütztes Aufenthaltsrecht zukommt oder
-- 2. diese eine Verletzung von Art. 8 EMRK darstellen würden.
+- 2. diese eine Verletzung von Art. 8 EMRK darstellen würden. Dabei sind insbesondere zu berücksichtigen:
+  - a) die Art und Dauer des bisherigen Aufenthalts und die Frage, ob der bisherige Aufenthalt des Fremden rechtswidrig war;
+  - b) das tatsächliche Bestehen eines Familienlebens;
+  - c) die Schutzwürdigkeit des Privatlebens;
+  - d) der Grad der Integration;
+  - e) die Bindungen zum Herkunftsstaat des Fremden;
+  - f) die strafgerichtliche Unbescholtenheit;
+  - g) Verstöße gegen die öffentliche Ordnung, insbesondere im Bereich des Asyl-, Fremdenpolizei- und Einwanderungsrechts;
+  - h) die Frage, ob das Privat- und Familienleben des Fremden in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren.
 (3) Wenn die Durchführung der Ausweisung aus Gründen, die in der Person des Asylwerbers liegen, eine Verletzung von Art. 3 EMRK darstellen würde und diese nicht von Dauer sind, ist die Durchführung für die notwendige Zeit aufzuschieben.
 (4) Eine Ausweisung, die mit einer Entscheidung gemäß Abs. 1 Z 1 verbunden ist, gilt stets auch als Feststellung der Zulässigkeit der Zurückweisung, Zurückschiebung oder Abschiebung in den betreffenden Staat. Besteht eine durchsetzbare Ausweisung, hat der Fremde unverzüglich auszureisen.
+(5) Über die Zulässigkeit der Ausweisung ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß § 10 Abs. 2 Z 2 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Ausweisung ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Ausweisung schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein gemeinschaftsrechtliches oder unbefristetes Niederlassungsrecht (§§ 45 und 48 oder §§ 51 ff NAG) verfügen, unzulässig wäre.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40067713","since":"2006-01-01"} -->
@@ -190,11 +199,11 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 § 13. Ein Asylwerber, dessen Asylverfahren zugelassen ist, ist bis zur Erlassung einer durchsetzbaren Entscheidung, bis zur Einstellung oder Gegenstandslosigkeit des Verfahrens oder bis zum Entzug des Aufenthaltsrechts (§ 62 Abs. 1 FPG) zum Aufenthalt im Bundesgebiet berechtigt. Ein auf Grund anderer Bundesgesetze bestehendes Aufenthaltsrecht bleibt unberührt. Wird Asylwerbern gemäß § 62 FPG ihr Aufenthaltsrecht entzogen, kommt ihnen faktischer Abschiebeschutz (§ 12) zu.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40095573","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40104930","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Wiedereinreise**
-§ 14. (1) Einem Asylwerber, dessen Beschwerde gegen eine mit einer zurückweisenden oder abweisenden Entscheidung des Bundesasylamtes verbundenen Ausweisung keine aufschiebende Wirkung zukam, ist an der Grenzübergangsstelle unter Vorlage der Berufungsentscheidung die Wiedereinreise zu gestatten, wenn seiner Beschwerde Folge gegeben wurde und er seine Verfahrensidentität nachweisen kann. Sein Verfahren ist, wenn das Asylverfahren nicht mit der Berufungsentscheidung rechtskräftig entschieden wurde, zuzulassen.
-(2) Ein Asylwerber, gegen den eine durchsetzbare, aber nicht rechtskräftige Ausweisungsentscheidung durchgesetzt wird, ist nachweislich darüber zu belehren, dass er sich für Zustellungen im Asylverfahren eines Zustellbevollmächtigten bedienen kann und dass er der Behörde auch im Ausland seinen Aufenthaltsort und seine Anschrift bekannt zu geben und Änderungen so rasch wie möglich zu melden hat (§ 15 Abs. 1 Z 4). Darüber hinaus ist ihm die Postanschrift des Bundesasylamtes und des unabhängigen Bundesasylsenates mitzuteilen. Soweit möglich, ist ihm ein schriftliches Informationsblatt in einer ihm verständlichen Sprache auszufolgen.
+§ 14. (1) Einem Asylwerber, dessen Beschwerde gegen eine mit einer zurückweisenden oder abweisenden Entscheidung des Bundesasylamtes verbundenen Ausweisung keine aufschiebende Wirkung zukam, ist an der Grenzübergangsstelle unter Vorlage der Beschwerdeentscheidung die Wiedereinreise zu gestatten, wenn seiner Beschwerde Folge gegeben wurde und er seine Verfahrensidentität nachweisen kann. Sein Verfahren ist, wenn das Asylverfahren nicht mit der Beschwerdeentscheidung rechtskräftig entschieden wurde, zuzulassen.
+(2) Ein Asylwerber, gegen den eine durchsetzbare, aber nicht rechtskräftige Ausweisungsentscheidung durchgesetzt wird, ist nachweislich darüber zu belehren, dass er sich für Zustellungen im Asylverfahren eines Zustellbevollmächtigten bedienen kann und dass er der Behörde auch im Ausland seinen Aufenthaltsort und seine Anschrift bekannt zu geben und Änderungen so rasch wie möglich zu melden hat (§ 15 Abs. 1 Z 4). Darüber hinaus ist ihm die Postanschrift des Bundesasylamtes und des Asylgerichtshofes mitzuteilen. Soweit möglich, ist ihm ein schriftliches Informationsblatt in einer ihm verständlichen Sprache auszufolgen.
 (3) Zum Nachweis der Verfahrensidentität genügt ein positiver Abgleich mit vorhandenen erkennungsdienstlichen Daten. Eine hierzu nötige erkennungsdienstliche Behandlung hat nur nach Antrag des Betroffenen zu erfolgen. Die im Rahmen dieser Behandlung ermittelten Daten sind nach dem erfolgten Abgleich zu löschen.
 (4) Die Entscheidung über die Beschwerde gegen eine zurückweisende oder abweisende Entscheidung des Bundesasylamtes ist, wenn der Beschwerde gegen die damit verbundene Ausweisung eine aufschiebende Wirkung nicht zukam, soweit möglich, an der letzten dem Bundesasylamt oder dem Asylgerichtshof bekannten Zustelladresse zuzustellen; liegt die Zustelladresse im Ausland, gilt die Zustellung mit Eintreffen der Entscheidung an dieser Adresse als bewirkt.
 
@@ -226,7 +235,7 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 (4) Der Asylwerber ist zu Beginn des Verfahrens auf seine Mitwirkungspflichten und die Folgen einer allfälligen Verletzung dieser nachweislich hinzuweisen. Ihm ist darüber hinaus - soweit möglich - ein schriftliches Informationsblatt in einer ihm verständlichen Sprache auszufolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40067718","since":"2006-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40104931","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **4. Hauptstück**
 **Verfahrensrecht**
@@ -234,13 +243,13 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 **Allgemeines Verfahren**
 **Handlungsfähigkeit**
 § 16. (1) Für den Eintritt der Handlungsfähigkeit nach diesem Bundesgesetz ist ungeachtet der Staatsangehörigkeit des Fremden österreichisches Recht maßgeblich.
-(2) In Verfahren nach diesem Bundesgesetz ist jeder Elternteil für sich zur Vertretung des Kindes befugt. Widerstreiten die Erklärungen beider Elternteile bei ehelichen Kindern, ist die zeitlich frühere Erklärung relevant; ein Berufungsverzicht kann nicht gegen den erklärten Willen eines Elternteils abgegeben werden. Die Vertretung für das uneheliche Kind kommt bei widerstreitenden Erklärungen der Elternteile der Mutter zu, soweit nicht der Vater alleine mit der Obsorge betraut ist. Ein Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt Anträge auf internationalen Schutz zu stellen.
+(2) In Verfahren nach diesem Bundesgesetz ist jeder Elternteil für sich zur Vertretung des Kindes befugt. Widerstreiten die Erklärungen beider Elternteile bei ehelichen Kindern, ist die zeitlich frühere Erklärung relevant; ein Beschwerdeverzicht kann nicht gegen den erklärten Willen eines Elternteils abgegeben werden. Die Vertretung für das uneheliche Kind kommt bei widerstreitenden Erklärungen der Elternteile der Mutter zu, soweit nicht der Vater alleine mit der Obsorge betraut ist. Ein Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt Anträge auf internationalen Schutz zu stellen.
 (3) Ein mündiger Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt, Anträge zu stellen und einzubringen. Gesetzlicher Vertreter für Verfahren nach diesem Bundesgesetz ist mit Einbringung des Antrags auf internationalen Schutz (§ 17 Abs. 2) der Rechtsberater in der Erstaufnahmestelle, nach Zulassung des Verfahrens und nach Zuweisung an eine Betreuungsstelle der örtlich zuständige Jugendwohlfahrtsträger jenes Bundeslandes, in dem der Minderjährige einer Betreuungsstelle zugewiesen wurde. Widerspricht der Rechtsberater vor der ersten Einvernahme im Zulassungsverfahren einer erfolgten Befragung (§ 19 Abs. 1) eines mündigen Minderjährigen, ist diese in seinem Beisein zu wiederholen.
 (4) Entzieht sich der mündige Minderjährige dem Verfahren (§ 24 Abs. 1) oder lässt sich aus anderen Gründen nach Abs. 3 kein gesetzlicher Vertreter bestimmen, ist der Jugendwohlfahrtsträger, dem die gesetzliche Vertretung zuletzt zukam, gesetzlicher Vertreter bis nach Abs. 3 wieder ein gesetzlicher Vertreter bestimmt wurde. Hatte im bisherigen Verfahren nur der Rechtsberater die gesetzliche Vertretung inne, bleibt dieser gesetzlicher Vertreter, bis die gesetzliche Vertretung nach Abs. 3 erstmals einem Jugendwohlfahrtsträger zufällt.
 (5) Bei einem unmündigen Minderjährigen, dessen Interessen von seinen gesetzlichen Vertretern nicht wahrgenommen werden können, ist der Rechtsberater ab Ankunft in der Erstaufnahmestelle gesetzlicher Vertreter. Solche Fremde dürfen nur im Beisein des Rechtsberaters befragt (§ 19 Abs. 1) werden. Im Übrigen gelten die Abs. 3 und 4.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40095575","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 17","id":"NOR40104932","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Verfahrensablauf**
 § 17. (1) Ein Antrag auf internationalen Schutz ist gestellt, wenn ein Fremder in Österreich vor einem Organ des öffentlichen Sicherheitsdienstes, einer Sicherheitsbehörde oder bei einer Erstaufnahmestelle (§ 59) um Schutz vor Verfolgung ersucht.
@@ -251,7 +260,7 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 (6) Unterbleibt die Vorführung nach § 45 Abs. 1 und 2, gilt der Antrag auf internationalen Schutz nach Durchführung der Befragung und gegebenenfalls der Durchsuchung und der erkennungsdienstlichen Behandlung als eingebracht; dem Asylwerber ist binnen drei Tagen eine Verfahrenskarte auszustellen. Das Zulassungsverfahren eines Asylwerbers, dessen Vorführung gemäß § 45 Abs. 1 Z 2 unterblieb, kann auch durch eine Außenstelle des Bundesasylamtes geführt werden; es ist binnen angemessener Frist zu beginnen. Die Fristen nach dem
 2. Abschnitt beginnen diesfalls mit der Setzung einer Verfahrenshandlung durch das Bundesasylamt.
 (7) Ein in der Rechtsmittelfrist gestellter weiterer Antrag auf internationalen Schutz gilt als Beschwerde oder Beschwerdeergänzung gegen den zurückweisenden oder abweisenden Bescheid des Bundesasylamtes.
-(8) Wird während eines anhängigen Beschwerdeverfahrens ein weiterer Antrag auf internationalen Schutz gestellt oder eingebracht, wird dieser Antrag im Rahmen des anhängigen Beschwerdeverfahrens mitbehandelt. Ein diesfalls gestellter schriftlicher Antrag auf internationalen Schutz gilt als Berufungsergänzung; das Bundesasylamt hat diesen Antrag unverzüglich dem Asylgerichtshof zu übermitteln.
+(8) Wird während eines anhängigen Beschwerdeverfahrens ein weiterer Antrag auf internationalen Schutz gestellt oder eingebracht, wird dieser Antrag im Rahmen des anhängigen Beschwerdeverfahrens mitbehandelt. Ein diesfalls gestellter schriftlicher Antrag auf internationalen Schutz gilt als Beschwerdeergänzung; das Bundesasylamt hat diesen Antrag unverzüglich dem Asylgerichtshof zu übermitteln.
 (9) Der Bundesminister für Inneres hat ein Merkblatt über die einem Asylwerber obliegenden Pflichten und zustehenden Rechte aufzulegen. Dieses ist spätestens bei Antragseinbringung in der Erstaufnahmestelle in einer dem Asylwerber verständlichen Sprache zu übergeben. Dieses Merkblatt ist in jenen Sprachen bereitzuhalten, von denen anzunehmen ist, dass die Asylwerber sie verstehen. In diesem Merkblatt ist insbesondere auf die Verpflichtung des Asylwerbers, sich den Behörden für Zwecke eines Verfahrens nach diesem Bundesgesetz zur Verfügung zu halten sowie auf die Rechtsfolgen einer Verletzung hinzuweisen.
 
 ## § 18
@@ -288,7 +297,7 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 § 21. Sichergestellte oder gemäß § 15 Abs. 1 Z 5 übergebene Dokumente und Gegenstände sind dem Asylwerber so schnell wie möglich zurückzustellen, wenn sie für das Verfahren nach diesem Bundesgesetz, in einem Verfahren nach einem Vertrag über die Zuständigkeit zur Prüfung des Asylantrags oder des Antrages auf internationalen Schutz oder der Dublin - Verordnung nicht mehr benötigt werden. Die Sicherstellung nach anderen Bundesgesetzen bleibt unberührt. Die Beweismittel sind erforderlichenfalls der zuständigen Behörde oder dem zuständigen Gericht zu übergeben. Dem Betroffenen ist über Verlangen Auskunft zu geben und die Übergabe nach Satz 3 zu bestätigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40095579","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40104933","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Entscheidungen**
 § 22. (1) Entscheidungen des Bundesasylamtes über Anträge auf internationalen Schutz ergehen in Bescheidform. Entscheidungen des Asylgerichtshofes in der Sache selbst ergehen in Form eines Erkenntnisses, alle anderen in Form eines Beschlusses. Die Entscheidungen des Bundesasylamtes und des Asylgerichtshofes haben den Spruch und die Rechtsmittelbelehrung auch in einer dem Asylwerber verständlichen Sprache zu enthalten.
@@ -299,6 +308,7 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 (6) Verfahren über Anträge auf internationalen Schutz sind, wenn sich der Asylwerber in Schubhaft befindet, je nach Stand des Verfahrens vom Bundesasylamt oder vom Asylgerichtshof vordringlich zu behandeln. Diese Fälle sind schnellstmöglich, längstens jedoch binnen je drei Monaten zu entscheiden. Wird der Asylwerber während des Verfahrens, aber vor Ablauf der jeweiligen Entscheidungsfrist, aus der Schubhaft entlassen, sind die Verfahren nach der Frist des § 73 Abs. 1 AVG zu Ende zu führen; § 27 bleibt unberührt.
 (7) Das Bundesasylamt und der Asylgerichtshof haben die zuständige Fremdenpolizeibehörde über die Durchsetzbarkeit von Entscheidungen zu verständigen.
 (8) Kommt die Richtlinie 2001/55/EG über vorübergehenden Schutz im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastung, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten zur Anwendung oder wird eine Verordnung gemäß § 76 NAG erlassen, ist der Fristenlauf von Verfahren Betroffener nach diesem Bundesgesetz für die Dauer des vorübergehenden Schutzes gehemmt.
+(9) Ist eine Ausweisung gemäß § 10 rechtskräftig auf Dauer für unzulässig erklärt worden, haben das Bundesasylamt und der Asylgerichtshof der zuständigen Niederlassungs- und Aufenthaltsbehörde die Entscheidung zwecks Erteilung einer Niederlassungsbewilligung gemäß § 44a NAG unverzüglich zu übermitteln, wenn der Fremde weder über ein Aufenthaltsrecht nach diesem Bundesgesetz oder nach vorigen asylgesetzlichen Bestimmungen verfügt, noch faktischen Abschiebeschutz genießt. Im Übrigen ist eine rechtskräftige Entscheidung der örtlich zuständigen Fremdenpolizeibehörde zu übermitteln, wenn dem Fremden weder der Status des Asylberechtigten noch der Status des subsidiär Schutzberechtigten zuerkannt wurde.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40112476","since":"2008-07-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -325,7 +335,7 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 (4) Ein Asylwerber entfernt sich ungerechtfertigt aus der Erstaufnahmestelle, wenn er trotz Aufforderung zu den ihm vom Bundesasylamt im Zulassungsverfahren gesetzten Terminen nicht kommt und in der Erstaufnahmestelle nicht angetroffen werden kann. Insbesondere ist ein Krankenhausaufenthalt kein ungerechtfertigtes Entfernen aus der Erstaufnahmestelle.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40095582","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40104934","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Gegenstandslosigkeit und Zurückziehen von Anträgen**
 § 25. (1) Ein Antrag auf internationalen Schutz ist als gegenstandslos abzulegen
@@ -333,7 +343,7 @@ Nach Ablauf des 20. Tages nach Stellung des Antrages auf internationalen Schutz 
 - 2. wenn der Antrag vor einem Organ des öffentlichen Sicherheitsdienstes gestellt wird und der zum Aufenthalt in Österreich berechtigte Fremde diesen nicht binnen vierzehn Tagen persönlich in einer Erstaufnahmestelle einbringt (§ 43 Abs. 1);
 - 3. wenn der Fremde freiwillig in den Herkunftsstaat abreist, mit seiner Ausreise oder
 - 4. wenn der Antrag, soweit dies nicht gemäß § 17 Abs. 3 zulässig war, schriftlich gestellt wurde.
-(2) Das Zurückziehen eines Antrags auf internationalen Schutz ist im Verfahren erster Instanz nicht möglich, es sei denn, der Asylwerber ist in Österreich rechtmäßig niedergelassen (§ 2 Abs. 2 NAG). Das Zurückziehen eines Antrags auf internationalen Schutz in Verfahren zweiter Instanz gilt als Zurückziehung der Beschwerde. Anbringen, mit denen Anträge auf internationalen Schutz zurückgezogen werden sollen, sind nach Belehrung des Asylwerbers über die Rechtsfolgen als gegenstandslos abzulegen, wenn das Anbringen nicht als Zurückziehen der Beschwerde gilt.
+(2) Das Zurückziehen eines Antrags auf internationalen Schutz ist im Verfahren vor dem Bundesasylamt nicht möglich, es sei denn, der Asylwerber ist in Österreich rechtmäßig niedergelassen (§ 2 Abs. 2 NAG). Das Zurückziehen eines Antrags auf internationalen Schutz im Verfahren vor dem Asylgerichtshof gilt als Zurückziehung der Beschwerde. Anbringen, mit denen Anträge auf internationalen Schutz zurückgezogen werden sollen, sind nach Belehrung des Asylwerbers über die Rechtsfolgen als gegenstandslos abzulegen, wenn das Anbringen nicht als Zurückziehen der Beschwerde gilt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40095583","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -426,7 +436,7 @@ hat eine Mitteilung nach § 29 Abs. 3 Z 5 nicht zu erfolgen. Der Antrag ist im Z
 (4) Die Sicherung der Zurückweisung ist zu beenden, wenn das Bundesasylamt mitteilt, dass dem Asylwerber die Einreise zu gestatten ist. Die Sicherung der Zurückweisung darf nur so lange dies unbedingt nötig ist, jedenfalls nicht länger als sechs Wochen aufrechterhalten werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40095588","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40104935","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Besondere Verfahrensregeln für das Flughafenverfahren**
 § 33. (1) In der Erstaufnahmestelle am Flughafen ist die Abweisung eines Antrages nur zulässig, wenn sich kein begründeter Hinweis findet, dass dem Asylwerber der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuzuerkennen wäre und
@@ -435,17 +445,17 @@ hat eine Mitteilung nach § 29 Abs. 3 Z 5 nicht zu erfolgen. Der Antrag ist im Z
 - 3. der Asylwerber keine Verfolgung im Herkunftsstaat geltend gemacht hat oder
 - 4. der Asylwerber aus einem sicheren Herkunftsstaat (§ 39) stammt.
 (2) Die Abweisung eines Antrags auf internationalen Schutz nach Abs. 1 und eine Zurückweisung des Antrags wegen bestehenden Schutzes in einem sicheren Drittstaat (§ 4) darf durch das Bundesasylamt nur mit Zustimmung des Hochkommissärs der Vereinten Nationen für Flüchtlinge erfolgen. Im Flughafenverfahren genügt eine Einvernahme.
-(3) Die Beschwerdefrist gegen eine Entscheidung des Bundesasylamtes im Flughafenverfahren beträgt sieben Tage.
-(4) Der Asylgerichtshof hat im Flughafenverfahren binnen zwei Wochen ab Vorlage der Beschwerde zu entscheiden. Eine Verhandlung im Beschwerdeverfahren ist in der Erstaufnahmestelle am Flughafen durchzuführen. Dem betreffenden Asylwerber ist mitzuteilen, dass es sich um eine Verhandlung der Berufungsbehörde handelt.
+(3) Die Beschwerdefrist gegen eine Entscheidung des Bundesasylamtes im Flughafenverfahren beträgt eine Woche.
+(4) Der Asylgerichtshof hat im Flughafenverfahren binnen zwei Wochen ab Vorlage der Beschwerde zu entscheiden. Eine Verhandlung im Beschwerdeverfahren ist in der Erstaufnahmestelle am Flughafen durchzuführen. Dem betreffenden Asylwerber ist mitzuteilen, dass es sich um eine Verhandlung des Asylgerichtshofes als Beschwerdeinstanz handelt.
 (5) Im Flughafenverfahren ist über die Ausweisung nicht abzusprechen. Die Zurückweisung darf erst nach Rechtskraft der gänzlich ab- oder zurückweisenden Entscheidung durchgesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40095589","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 34","id":"NOR40104936","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **4. Abschnitt**
 **Sonderbestimmungen für das Familienverfahren**
 **Familienverfahren im Inland**
-§ 34. (1) Stellt ein Familienangehöriger (§ 2 Z 22) von
+§ 34. (1) Stellt ein Familienangehöriger (§ 2 Abs. 1 Z 22) von
 - 1. einem Fremden, dem der Status des Asylberechtigten zuerkannt worden ist;
 - 2. einem Fremden, dem der Status des subsidiär Schutzberechtigten (§ 8) zuerkannt worden ist oder
 - 3. einem Asylwerber
@@ -467,12 +477,12 @@ einen Antrag auf internationalen Schutz, gilt dieser als Antrag auf Gewährung d
 (4) Die Berufsvertretungsbehörde hat dem Fremden nach Abs. 1 oder 2 ohne weiteres ein Visum zur Einreise zu erteilen, wenn das Bundesasylamt mitgeteilt hat, dass die Gewährung des Status des Asylberechtigen oder des subsidiär Schutzberechtigten wahrscheinlich ist. Eine derartige Mitteilung darf das Bundesasylamt nur erteilen, wenn das zu befassende Bundesministerium für Inneres mitgeteilt hat, dass eine Einreise den öffentlichen Interessen nach Art. 8 Abs. 2 EMRK nicht widerspricht. Die Berufsvertretungsbehörde hat weiters den Fremden zu informieren, dass der Antrag erst nach persönlicher Stellung in der Erstaufnahmestelle als eingebracht gilt (§ 17 Abs. 2).
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40095590","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40104937","since":"2009-04-01"} -->
 
 **5. Abschnitt**
 **Beschwerden beim Asylgerichtshof**
 **Wirkung von Beschwerden**
-§ 36. (1) Einer Beschwerde gegen eine Entscheidung, mit der ein Antrag zurückgewiesen wird, kommt eine aufschiebende Wirkung nicht zu. Einer Beschwerde gegen eine mit einer solchen Entscheidung verbundenen Ausweisung kommt die aufschiebende Wirkung nur zu, wenn sie vom unabhängigen Bundesasylsenat zuerkannt wird.
+§ 36. (1) Einer Beschwerde gegen eine Entscheidung, mit der ein Antrag zurückgewiesen wird, kommt eine aufschiebende Wirkung nicht zu. Einer Beschwerde gegen eine mit einer solchen Entscheidung verbundenen Ausweisung kommt die aufschiebende Wirkung nur zu, wenn sie vom Asylgerichtshof zuerkannt wird.
 (2) Der Beschwerde gegen andere Entscheidungen und der damit verbundenen Ausweisung kommt die aufschiebende Wirkung zu, wenn sie nicht aberkannt wird.
 (3) Wird gegen eine zurückweisende oder abweisende Entscheidung im Familienverfahren auch nur von einem betroffenen Familienmitglied Beschwerde erhoben, gilt diese auch als Beschwerde gegen die die anderen Familienangehörigen (§ 2 Z 22) betreffenden Entscheidungen; keine dieser Entscheidungen ist dann der Rechtskraft zugänglich. Allen Beschwerden gegen Entscheidungen im Familienverfahren kommt aufschiebende Wirkung zu, sobald zumindest einer Beschwerde im selben Familienverfahren aufschiebende Wirkung zukommt.
 (4) Kommt einer Beschwerde gegen eine Ausweisung die aufschiebende Wirkung nicht zu, ist die Ausweisung durchsetzbar. Mit der Durchführung der diese Ausweisung umsetzenden Abschiebung oder Zurückschiebung ist bis zum Ende der Rechtsmittelfrist, wird ein Rechtsmittel ergriffen bis zum Ablauf des siebenten Tages ab Beschwerdevorlage zuzuwarten. Der Asylgerichtshof hat das Bundesasylamt unverzüglich vom Einlangen der Beschwerdevorlage und von der Gewährung der aufschiebenden Wirkung in Kenntnis zu setzen.
@@ -561,15 +571,15 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 (2) Über die Zulässigkeit des Vorbringens neuer Tatsachen und Beweise muss nicht entschieden werden, wenn diese für die Entscheidung des Asylgerichtshofes nicht maßgeblich sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40095595","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40104938","since":"2009-04-01"} -->
 
 **Verfahren vor dem Asylgerichtshof**
 § 41. (1) Zu Verhandlungen vor dem Asylgerichtshof ist das Bundesasylamt zu laden; diesem kommt das Recht zu, Anträge und Fragen zu stellen (§ 67b Z 1 AVG).
 (2) Der Asylgerichtshof erkennt über Beschwerden gegen Entscheidungen, mit denen ein Antrag im Zulassungsverfahren zurückgewiesen wurde, binnen acht Wochen, soweit der Beschwerde gegen die mit der Entscheidung verbundenen Ausweisung die aufschiebende Wirkung nicht zuerkannt wurde.
 (3) In einem Verfahren über eine Beschwerde gegen eine zurückweisende Entscheidung und die damit verbundene Ausweisung ist § 66 Abs. 2 AVG nicht anzuwenden. Ist der Beschwerde gegen die Entscheidung des Bundesasylamts im Zulassungsverfahren statt zu geben, ist das Verfahren zugelassen. Der Beschwerde gegen die Entscheidung im Zulassungsverfahren ist auch statt zu geben, wenn der vorliegende Sachverhalt so mangelhaft ist, dass die Durchführung oder Wiederholung einer mündlichen Verhandlung unvermeidlich erscheint.
-(4) Über die Zuerkennung der aufschiebenden Wirkung einer Beschwerde, der diese von Gesetz wegen nicht zukommt (§ 37) oder der diese vom Bundesasylamt aberkannt wurde (§ 38), und über Beschwerden gegen zurückweisende Entscheidungen im Zulassungsverfahren kann der unabhängige Bundesasylsenat ohne Abhaltung einer mündlichen Verhandlung entscheiden. In anderen Verfahren gilt § 67d AVG.
+(4) Über die Zuerkennung der aufschiebenden Wirkung einer Beschwerde, der diese von Gesetz wegen nicht zukommt (§ 37) oder der diese vom Bundesasylamt aberkannt wurde (§ 38), und über Beschwerden gegen zurückweisende Entscheidungen im Zulassungsverfahren kann der Asylgerichtshof ohne Abhaltung einer mündlichen Verhandlung entscheiden. In anderen Verfahren gilt § 67d AVG.
 (5) In Verfahren gegen eine Entscheidung im Flughafenverfahren hat der Asylgerichtshof, wenn der Sachverhalt hinreichend festgestellt wurde, eine inhaltliche Entscheidung zu treffen.
-(6) Wird gegen eine Ausweisung ein ordentliches Rechtsmittel ergriffen und hält sich der Fremde zum Zeitpunkt der Erlassung der Berufungsentscheidung nicht mehr im Bundesgebiet auf, so hat der unabhängige Bundesasylsenat nur festzustellen, ob die Ausweisung zum Zeitpunkt der Erlassung rechtmäßig war. War die Ausweisung nicht rechtmäßig, ist die Wiedereinreise unter einem zu gestatten.
+(6) Wird gegen eine Ausweisung Beschwerde beim Asylgerichtshof erhoben und hält sich der Fremde zum Zeitpunkt der Erlassung der Beschwerdeentscheidung nicht mehr im Bundesgebiet auf, so hat der Asylgerichtshof festzustellen, ob die Ausweisung zum Zeitpunkt der Erlassung rechtmäßig war. War die Ausweisung nicht rechtmäßig, ist die Wiedereinreise unter einem zu gestatten.
 (7) Eine mündliche Verhandlung kann unterbleiben, wenn der Sachverhalt aus der Aktenlage in Verbindung mit der Beschwerde geklärt erscheint oder sich aus den bisherigen Ermittlungen zweifelsfrei ergibt, dass das Vorbringen nicht den Tatsachen entspricht. Im Übrigen gilt § 67d AVG.
 (8) Für den Ausschluss der Öffentlichkeit von Verhandlungen gilt, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, § 67e AVG.
 (9) Für die Erlassung der Entscheidung des Asylgerichtshofes gilt Folgendes:
@@ -751,7 +761,7 @@ erkennungsdienstlich zu behandeln.
 (4) Für in der zentralen Verfahrensdatei verarbeiteten Daten gilt § 54 Abs. 3.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40095601","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 57","id":"NOR40104939","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Besondere Übermittlungen**
 § 57. (1) Die gemäß § 102 Abs. 1 FPG sowie § 56 verarbeiteten Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
@@ -775,7 +785,7 @@ erkennungsdienstlich zu behandeln.
 übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen.
 (4) Die Sicherheitsbehörden haben dem Bundesasylamt die bei ihnen erarbeiteten erkennungsdienstlichen Daten von Fremden zu übermitteln, von denen das Bundesasylamt im Rahmen einer erkennungsdienstlichen Behandlung gemäß § 55 unterschiedliche Daten derselben Art ermittelt hat.
 (5) Die Personenstandsbehörden haben Anträge auf Verehelichung von Asylwerbern und Fremden, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, dem Bundesasylamt mitzuteilen. Die Staatsbürgerschaftsbehörden haben dem Bundesasylamt die Verleihung der Staatsbürgerschaft an einen Asylwerber und an einen Fremden, dem der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, mitzuteilen.
-(6) Eine Mitteilung gemäß § 105 Abs. 2 FPG hat das Bundesasylamt dem Asylgerichtshof zu übermitteln, soweit das Verfahren in 2. Instanz anhängig ist. Die Sicherheitsbehörden haben dem Bundesasylamt und - soweit ein Beschwerdeverfahren anhängig ist - dem Asylgerichtshof den Verdacht der Begehung einer strafbaren Handlung durch Asylwerber unter Mitteilung der wesentlichen Umstände mitzuteilen.
+(6) Eine Mitteilung gemäß § 105 Abs. 2 FPG hat das Bundesasylamt dem Asylgerichtshof zu übermitteln, soweit das Verfahren vor diesem anhängig ist. Die Sicherheitsbehörden haben dem Bundesasylamt und - soweit ein Beschwerdeverfahren anhängig ist - dem Asylgerichtshof den Verdacht der Begehung einer strafbaren Handlung durch Asylwerber unter Mitteilung der wesentlichen Umstände mitzuteilen.
 (7) Die Berufsvertretungsbehörden (§ 35 Abs. 1) haben dem Bundesasylamt alle Amtshandlungen in Bezug auf Personen mitzuteilen, über die sie Kenntnis von einem in Österreich anhängigen Verfahren wegen eines Antrags auf internationalen Schutz haben.
 (8) Bei einer dem Bundesasylamt und dem Asylgerichtshof nach dem Meldegesetz eröffneten Abfrage im zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden.
 (9) Sofern die Bundesregierung gemäß Art. 66 Abs. 2 B-VG zum Abschluss von Staatsverträgen ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird und ein mit Österreich vergleichbares Datenschutzniveau vorhanden ist, zwischenstaatliche Vereinbarungen über das Übermitteln von Daten gemäß Abs. 1, die für Zwecke gemäß Abs. 1 benötigt werden, abschließen. Hierbei ist die Übermittlung dieser Daten dem Bundesminister für Inneres vorzubehalten und vorzusehen, dass die Löschung übermittelter Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt und dass Staatsangehörige der Vertragsstaaten vom Geltungsbereich dieser Vereinbarungen ausgenommen sind.
@@ -808,7 +818,7 @@ erkennungsdienstlich zu behandeln.
 § 59. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Erstaufnahmestellen einzurichten. Diese sind Teil des Bundesasylamtes und dem Direktor unterstellt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40095603","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 60","id":"NOR40104940","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Staatendokumentation**
 § 60. (1) Das Bundesasylamt hat eine Staatendokumentation zu führen, in der für das Verfahren nach diesem Bundesgesetz relevante Tatsachen zur Situation in den betreffenden Staaten samt den Quellen festzuhalten sind.
@@ -817,8 +827,8 @@ erkennungsdienstlich zu behandeln.
 - 2. für die Beurteilung der Glaubwürdigkeit der Angaben von Asylwerbern und
 - 3. für die Entscheidung, ob ein bestimmter Staat sicher im Sinne des § 39 (sicherer Herkunftsstaat) oder des § 4 (sicherer Drittstaat) ist.
 Die gesammelten Tatsachen sind länderspezifisch zusammenzufassen, nach objektiven Kriterien wissenschaftlich aufzuarbeiten (allgemeine Analyse) und in allgemeiner Form zu dokumentieren. Die Dokumentation ist in Bezug auf Fakten, die nicht oder nicht mehr den Tatsachen entsprechen, zu berichtigen. Eine allenfalls auf diese Tatsachen aufbauende Analyse ist richtig zu stellen.
-(3) Der Asylgerichtshof und die Gerichtshöfe des öffentlichen Rechts sind berechtigt, das Bundesasylamt im Rahmen der Staatendokumentation die Sammlung von verfügbaren Informationen und die Auswertung von vorhandenen oder zu sammelnden Informationen zu einer bestimmten Frage im Wege der Amtshilfe zu ersuchen. Das Bundesasylamt hat diesem Ersuchen zu entsprechen.
-(4) Beim Bundesministerium für Inneres ist ein Beirat (Beirat für die Führung der Staatendokumentation) einzurichten, der insbesondere Empfehlungen für die Führung der Staatendokumentation, der Sammlung von relevanten Tatsachen und der Bewertung der verwendeten Quellen sowie für das Erstellen der Analyse abgibt. Der Bundesminister für Inneres ernennt den Vorsitzenden und neun Mitglieder des Beirats, die über entsprechendes Fachwissen im Bereich des Asyl- oder Fremdenrechtes verfügen sollen, für eine Funktionsdauer von fünf Jahren; dem Beirat sollen jedenfalls ein Mitglied des unabhängigen Bundesasylsenates und je ein Vertreter des Hochkommissärs der Vereinten Nationen für Flüchtlinge und des Bundesministeriums für auswärtige Angelegenheiten angehören. Darüber hinaus hat der Direktor des Bundesasylamtes einen Sitz im Beirat; er kann sich in dieser Funktion von einem rechtskundigen Mitarbeiter des Bundesasylamtes vertreten lassen. Die Mitarbeit im Beirat ist ehrenamtlich. Den Mitgliedern des Beirats sind die notwendigen Reisekosten zu ersetzen. Für den Ersatz der Reisekosten gilt § 66 Abs. 4. Der Bundesminister für Inneres hat mit Verordnung eine Geschäftsordnung zu erlassen und hiebei vorzusehen, dass bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im Übrigen hat die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen und die Kriterien für das Vorliegen einer qualifizierten Mindermeinung zu regeln.
+(3) Der Asylgerichtshof und die Gerichtshöfe des öffentlichen Rechts sind berechtigt, das Bundesasylamt im Rahmen der Staatendokumentation um die Sammlung von verfügbaren Informationen und die Auswertung von vorhandenen oder zu sammelnden Informationen zu einer bestimmten Frage im Wege der Amtshilfe zu ersuchen. Das Bundesasylamt hat diesem Ersuchen zu entsprechen.
+(4) Beim Bundesministerium für Inneres ist ein Beirat (Beirat für die Führung der Staatendokumentation) einzurichten, der insbesondere Empfehlungen für die Führung der Staatendokumentation, der Sammlung von relevanten Tatsachen und der Bewertung der verwendeten Quellen sowie für das Erstellen der Analyse abgibt. Der Bundesminister für Inneres ernennt den Vorsitzenden und neun Mitglieder des Beirats, die über entsprechendes Fachwissen im Bereich des Asyl- oder Fremdenrechtes verfügen sollen, für eine Funktionsdauer von fünf Jahren; dem Beirat sollen jedenfalls ein Mitglied des Asylgerichtshofes und je ein Vertreter des Hochkommissärs der Vereinten Nationen für Flüchtlinge und des Bundesministeriums für auswärtige Angelegenheiten angehören. Darüber hinaus hat der Direktor des Bundesasylamtes einen Sitz im Beirat; er kann sich in dieser Funktion von einem rechtskundigen Mitarbeiter des Bundesasylamtes vertreten lassen. Die Mitarbeit im Beirat ist ehrenamtlich. Den Mitgliedern des Beirats sind die notwendigen Reisekosten zu ersetzen. Für den Ersatz der Reisekosten gilt § 66 Abs. 4. Der Bundesminister für Inneres hat mit Verordnung eine Geschäftsordnung zu erlassen und hiebei vorzusehen, dass bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im Übrigen hat die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen und die Kriterien für das Vorliegen einer qualifizierten Mindermeinung zu regeln.
 (5) Die Staatendokumentation ist öffentlich. Von der Öffentlichkeit sind Dokumente, die der Geheimhaltung unterliegen oder sonst von der Akteneinsicht ausgenommen sind (§ 17 AVG), auszunehmen. Weiters können das Bundesasylamt und der Asylgerichtshof Dokumente, die lediglich dem internen Dienstgebrauch dienen, von der Öffentlichkeit ausnehmen.
 (6) Die Staatendokumentation steht
 - 1. Behörden, die im Rahmen der Bundesvollziehung tätig sind;
@@ -861,7 +871,7 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 (4) Der Präsident des Asylgerichtshofes kann seine Zuständigkeit zur Entscheidung über Fristsetzungsanträge auf die Kammervorsitzenden übertragen. Eine solche Übertragung kann vom Präsidenten nur mit gleichzeitiger Wirksamkeit für alle Kammervorsitzenden widerrufen werden. Dieser Widerruf hat jedoch keine Auswirkungen auf bereits eingelangte Fristsetzungsanträge.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40067765","since":"2006-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40104941","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **2. Abschnitt**
 **Internationaler Schutz der Asylwerber und Flüchtlinge**
@@ -869,7 +879,7 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 § 63. (1) Einem Asylwerber ist jederzeit Gelegenheit zu geben, sich an den Hochkommissär der Vereinten Nationen für Flüchtlinge zu wenden.
 (2) Der Hochkommissär der Vereinten Nationen für Flüchtlinge ist unverzüglich zu verständigen,
 - 1. von der Einleitung eines Verfahrens über einen Antrag auf internationalen Schutz;
-- 2. wenn gegen einen Asylwerber ein Verfahren zur Zurückweisung, Zurückschiebung, Ausweisung, Verhängung eines Aufenthaltsverbotes, Abschiebung oder Aberkennung des Status des Asylsberechtigten geführt wird.
+- 2. wenn gegen einen Asylwerber ein Verfahren zur Zurückweisung, Zurückschiebung, Ausweisung, Verhängung eines Aufenthaltsverbotes, Abschiebung oder Aberkennung des Status des Asylberechtigten geführt wird.
 (3) Der Hochkommissär der Vereinten Nationen für Flüchtlinge ist in allen diesen Verfahren berechtigt, Auskunft zu verlangen, Akteneinsicht zu nehmen (§ 17 AVG), bei Befragungen, Einvernahmen und mündlichen Verhandlungen vertreten zu sein und jederzeit mit den Betroffenen Kontakt aufzunehmen.
 (4) Verwaltungsvorschriften zur Vollziehung dieses Bundesgesetzes sind dem Hochkommissär der Vereinten Nationen für Flüchtlinge unverzüglich zuzuleiten. Dasselbe gilt für Verwaltungsvorschriften zur Vollziehung des FPG und des NAG, soweit sie für Asylwerber oder Fremde, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, von Bedeutung sind.
 
@@ -970,7 +980,7 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
   - b) hinsichtlich der §§ 60 Abs. 6 letzter Satz und 66 Abs. 4 im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40095607","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 73","id":"NOR40104942","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -980,6 +990,7 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 (5) § 2 Abs. 1 Z 24, § 4 Abs. 5, § 5 Abs. 1 letzter Satz und 3, § 7 Abs. 2, § 14 Abs. 1 und 4, § 15, § 17 Abs. 6 bis 8, § 18 Abs. 1, § 19 Abs. 5 und 6, § 20 Abs. 2 bis 4, § 22, § 23 Abs. 3, § 24 Abs. 1 und Abs. 3, § 25 Abs. 2, § 26 Abs. 3 Z 2, § 27, § 28 Abs. 3, § 29 Abs. 3 und 4, § 32 Abs. 3, § 33, § 34 Abs. 3 und 5, die Überschrift zum 5. Abschnitt des 4. Hauptstücks, § 36 samt Überschrift, § 37 samt Überschrift, § 38 samt Überschrift, § 39, die Überschrift zum
 - 6. Abschnitt des 4. Hauptstücks, § 40 samt Überschrift, § 41 samt Überschrift, § 42 samt Überschrift, § 47 Abs. 1, § 54, § 55 Abs. 6, § 56 Abs. 1 und 2, § 57 Abs. 6 und 8, die Überschrift zum
 - 1. Abschnitt des 8. Hauptstücks, § 58 Abs. 1, § 60 Abs. 3 und 5, § 61 samt Überschrift, § 62 samt Überschrift, § 72 samt Überschrift und § 75 Abs. 1 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
+(6) Die §§ 10 Abs. 2 Z 2 und Abs. 5, 14 Abs. 1 und 2, 16 Abs. 2, 17 Abs. 8, 22 Abs. 9, 25 Abs. 2, 33 Abs. 3 und 4, 34 Abs. 1, 36 Abs. 1, 41 Abs. 4 und 6, 57 Abs. 6, 60 Abs. 3 und 4, 63 Abs. 2 Z 2 sowie 75 Abs. 1 erster Satz und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 treten mit 1. April 2009 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
@@ -988,10 +999,10 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 § 74. Die Bestimmungen der Genfer Flüchtlingskonvention bleiben unberührt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40095608","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 75","id":"NOR40104943","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
 
 **Übergangsbestimmungen**
-§ 75. (1) Alle am 31. Dezember 2005 anhängigen Verfahren sind nach den Bestimmungen des Asylgesetzes 1997 zu Ende zu führen. § 44 AsylG 1997 gilt. Die §§ 24, 26, 54 bis 57 und 60 dieses Bundesgesetzes sind auf diese Verfahren anzuwenden. § 27 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass das Bundesasylamt oder der Asylgerichtshof zur Erlassung einer Ausweisung zuständig ist und der Sachverhalt, der zur Einleitung des Ausweisungsverfahrens führen würde, nach dem 31. Dezember 2005 verwirklicht wurde. § 57 Abs. 5 und 6 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass nur Sachverhalte, die nach dem 31. Dezember 2005 verwirklicht wurden, zur Anwendung dieser Bestimmungen führen.
+§ 75. (1) Alle am 31. Dezember 2005 anhängigen Verfahren sind nach den Bestimmungen des Asylgesetzes 1997 mit der Maßgabe zu Ende zu führen, dass in Verfahren, die nach dem 31. März 2009 beim Bundesasylamt anhängig sind oder werden, § 10 in der Fassung BGBl. I Nr. 29/2009 mit der Maßgabe anzuwenden ist, dass eine Abweisung des Asylantrages, wenn unter einem festgestellt wurde, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Asylwerbers in seinen Herkunftsstaat zulässig ist, oder eine Zurückweisung des Asylantrages als Entscheidung nach dem Asylgesetz 2005 gilt. § 44 AsylG 1997 gilt. Die §§ 24, 26, 54 bis 57 und 60 dieses Bundesgesetzes sind auf diese Verfahren anzuwenden. § 27 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass das Bundesasylamt oder der Asylgerichtshof zur Erlassung einer Ausweisung zuständig ist und der Sachverhalt, der zur Einleitung des Ausweisungsverfahrens führen würde, nach dem 31. Dezember 2005 verwirklicht wurde. § 57 Abs. 5 und 6 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass nur Sachverhalte, die nach dem 31. Dezember 2005 verwirklicht wurden, zur Anwendung dieser Bestimmungen führen.
 (2) Ein nach dem Bundesgesetz über die Gewährung von Asyl - Asylgesetz 1991, BGBl. Nr. 8/1992, eingestelltes Verfahren ist bis zum 31. Dezember 2007 nach den Bestimmungen des Asylgesetzes 1991 fortzusetzen und gilt als anhängiges Verfahren im Sinne des Abs. 1. Ein nach dem AsylG 1997 eingestelltes Verfahren ist bis zum 31. Dezember 2007 nach den Bestimmungen des AsylG 1997 fortzusetzen und gilt als anhängiges Verfahren im Sinne des Abs. 1.
 (3) Karten nach dem AsylG 1997 behalten ihre Gültigkeit bis zum vorgesehenen Zeitpunkt.
 (4) Ab- oder zurückweisende Bescheide auf Grund des Asylgesetzes, BGBl. Nr. 126/1968, des Asylgesetzes 1991, BGBl. Nr. 8/1992, sowie des Asylgesetzes 1997 begründen in derselben Sache in Verfahren nach diesem Bundesgesetz den Zurückweisungstatbestand der entschiedenen Sache (§ 68 AVG).
@@ -1001,3 +1012,4 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 - 1. Mitglieder des unabhängigen Bundesasylsenates, die zu Richtern des Asylgerichtshofes ernannt worden sind, haben alle bei ihnen anhängigen Verfahren, in denen bereits eine mündliche Verhandlung stattgefunden hat, als Einzelrichter weiterzuführen.
 - 2. Verfahren gegen abweisende Bescheide, in denen eine mündliche Verhandlung noch nicht stattgefunden hat, sind von dem nach der ersten Geschäftsverteilung des Asylgerichtshofes zuständigen Senat weiterzuführen.
 - 3. Verfahren gegen abweisende Bescheide, die von nicht zu Richtern des Asylgerichtshofes ernannten Mitgliedern des unabhängigen Bundesasylsenates geführt wurden, sind nach Maßgabe der ersten Geschäftsverteilung des Asylgerichtshofes vom zuständigen Senat weiterzuführen.
+(8) Auf Verfahren nach diesem Bundesgesetz, die vom Bundesasylamt vor dem 1. April 2009 entschieden worden sind, ist § 10 in der Fassung des BGBl. I Nr. 4/2008 anzuwenden, es sei denn, dass nach dem 1. April 2009 abermals eine Zuständigkeit des Bundesasylamtes für die Entscheidung über den Antrag entsteht.
