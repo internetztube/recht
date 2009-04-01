@@ -255,7 +255,7 @@ Beschlüsse.
 (5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind - mit Ausnahme der Zentralausschüsse der Landeslehrer - zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12015029","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 20","id":"NOR40105085","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Wahlkörper der Arbeitgeber**
 § 20. (1) Wahlkörper der Arbeitgeber auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen sind:
@@ -263,21 +263,20 @@ Beschlüsse.
 - 2. für die Berufsgruppe 2
   - a) die Vollversammlung der Österreichischen Ärztekammer,
   - b) die Delegierten der Abteilungsversammlung der selbständigen Apotheker der Österreichischen Apothekerkammer,
-  - c) die Hauptversammlung der Österreichischen Dentistenkammer,
+  - c) der Bundesausschuss der Österreichischen Zahnärztekammer,
   - d) die Vertreterversammlung des Österreichischen Rechtsanwaltskammertags,
   - e) der Delegiertentag der Österreichischen Notariatskammer,
   - f) die Hauptversammlung der Patentanwaltskammer,
   - g) der Kammertag der Kammer der Wirtschaftstreuhänder,
   - h) der Kammertag der Bundes-, Architekten- und Ingenieurkonsulentenkammer,
-  - i) die Hauptversammlung der Bundeskammer der Tierärzte Österreichs.
+  - i) die Hauptversammlung der Österreichischen Tierärztekammer.
 (2) Wahlkörper der Arbeitgeber auf Landesebene sind:
 - 1. für die Berufsgruppe 1 die Vollversammlung der jeweiligen Wirtschaftskammer,
 - 2. für die Berufsgruppe 2
   - a) die Vollversammlung der jeweiligen Ärztekammer,
   - b) die Plenarversammlung der jeweiligen Rechtsanwaltskammer,
   - c) die jeweilige Versammlung der Gruppe der Notare des Notariatskollegiums,
-  - d) die Kammervollversammlung der jeweiligen Architekten- und Ingenieurkonsulentenkammer,
-  - e) die Hauptversammlung der jeweiligen Landeskammer der Tierärzte Österreichs.
+  - d) die Kammervollversammlung der jeweiligen Architekten- und Ingenieurkonsulentenkammer.
 (3) Wahlkörper der Arbeitgeber für die Berufsgruppe 3 sind für die im § 19 Abs. 4 genannten Bereiche:
 - 1. in Tirol die Kammerversammlung der Bauernkammer,
 - 2. in Vorarlberg die Sektionsversammlung der Landwirte in der Landwirtschaftskammer,
@@ -851,10 +850,10 @@ ZPO;
 § 80. Schriften, Amtshandlungen und Vollmachten sind von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit. Wird außerhalb des Verfahrens über Sozialrechtssachen von den Schriften oder Vollmachten Gebrauch gemacht, so sind die Stempelgebühren zu entrichten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12011341","since":"1987-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40105086","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Verständigung vom Verfahrensausgang
-§ 81. Je eine Ausfertigung der Entscheidung, mit der die Sozialrechtssache für die Instanz vollständig erledigt wird, ist auch dem Bundesministerium für soziale Verwaltung und dem Hauptverband der österreichischen Sozialversicherungsträger unmittelbar zu übersenden.
+**Verständigung vom Verfahrensausgang**
+§ 81. Eine Ausfertigung der Entscheidung, mit der die Sozialrechtssache für die Instanz vollständig erledigt wird, ist auch dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz unmittelbar zu übersenden.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12011342","since":"1987-01-01"} -->
@@ -982,11 +981,11 @@ Verständigung vom Verfahrensausgang
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40099721","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 98","id":"NOR40105087","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-FÜNFTES HAUPTSTÜCK
-Schluß- und Übergangsbestimmungen
-Inkrafttreten
+**FÜNFTES HAUPTSTÜCK**
+**Schluß- und Übergangsbestimmungen**
+**Inkrafttreten**
 § 98. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1987 in Kraft.
 (2) § 40 Abs. 1 Z 4 und § 66 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 2 lit. b des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen sowie ihrer Bediensteten den regionalen Geschäftsstellen des Arbeitsmarktservice und deren Bediensteten.
 (3) § 4 Abs. 1 Z 3 und § 50 Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Mai 1996 in Kraft.
@@ -1002,11 +1001,12 @@ Inkrafttreten
 (13) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. Jänner 2003 in Kraft.
 (14) § 5c und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 treten mit dem 8. Oktober 2004 in Kraft.
 (15) § 4 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2005 treten mit 1. Jänner 2006 in Kraft.
-(15) § 5d Abs. 2 Z 2, § 5e und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2007 treten mit dem 15. Dezember 2007 in Kraft.
 (16) § 5d und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten mit dem 18. August 2006 in Kraft.
 (17) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt am 1. Juli 2006 in Kraft.
-(18) § 4 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 tritt mit 1. Jänner 2008 in Kraft.
-(19) § 40 Abs. 1 Z 4, § 65 Abs. 1 Z 7 und § 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
+(18) § 5d Abs. 2 Z 2, § 5e und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2007 treten mit dem 15. Dezember 2007 in Kraft.
+(19) § 4 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 tritt mit 1. Jänner 2008 in Kraft.
+(20) § 40 Abs. 1 Z 4, § 65 Abs. 1 Z 7 und § 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
+(21) §§ 20 und 81 sowie die Änderungen in Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
@@ -1237,54 +1237,18 @@ Z 3 (§ 66 Abs. 2 EO), 63 Z 6 (§ 138 Abs. 4 KO) sowie Art. 94 Z 7, 8, 13, 17 un
 (Anm.: Z 8 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12011363","since":"1987-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40105088","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Anlage 1
-Aufstellung der für die fachkundigen Laienrichter der Gerichte
-der Sozialgerichtsbarkeit maßgebenden Berufsgruppen
-----------------------------------------------------------------
-Kreis Haupt- Unter- Bezeichnung
-der gruppe gruppe
-----------------------------------------------------------------
-1 Unternehmer, die Mitglieder einer Kammer
-der gewerblichen Wirtschaft sind.
-------------------------------------------------------
-2 Freiberuflich Tätige, die Mitglieder
-einer (der) Ärztekammer, Apothekerkam-
-Arbeit- mer, Dentistenkammer, Rechtsanwalts-
-geber kammer, Notariatskammer, Patentan-
-waltskammer, Kammer der Wirtschaftstreu-
-händer, Ingenieurkammer oder einer Kam-
-mer der Tierärzte sind.
-------------------------------------------------------
-3 Inhaber von Betrieben der Land- und
-Forstwirtschaft im Sinne des § 5 des
-Landarbeitsgesetzes vom 2. Juni 1948,
-BGBl. Nr. 140.
-------------------------------------------------------
-4 Gebietskörperschaften.
-----------------------------------------------------------------
-5 Arbeiter, die einer Kammer für Arbeiter
-und Angestellte zugehören, soweit sie
-nicht zur Berufsgruppe 7 zählen.
-------------------------------------------------------
-Angestellte, die einer Kammer für Ar-
-6 beiter und Angestellte zugehören, so-
-weit sie nicht zur Berufsgruppe 7
-zählen.
-------------------------------------------------------
-Arbeit- 7 Verkehrsbedienstete, die einer Kammer
-nehmer für Arbeiter und Angestellte zugehören.
-------------------------------------------------------
-A Gutsangestellte von Arbeitgebern, die
-zur Berufsgruppe 3 zählen.
-8 -----------------------------------------------
-B Arbeiter und sonstige Arbeitnehmer
-von Arbeitgebern, die zur Berufs-
-gruppe 3 zählen.
-------------------------------------------------------
-Bedienstete des Bundes, der Länder,
-9 der Gemeinden und der Gemeindeverbände,
-soweit sie nicht einer Kammer für Arbei-
-ter und Angestellte zugehören.
-----------------------------------------------------------------
+**Anlage./1**
+| Aufstellung der für die fachkundigen Laienrichter der Gerichte der Sozialgerichtsbarkeit maßgebenden Berufsgruppen |
+| Kreis der | Haupt-gruppe | Unter-gruppe | Bezeichnung |
+| Arbeitgeber | 1 | Unternehmer, die Mitglieder einer Kammer der gewerblichen Wirtschaft sind. |
+| 2 | Freiberuflich Tätige, die Mitglieder einer (der) Ärztekammer, Apothekerkammer, Zahnärztekammer, Rechtsanwaltskammer, Notariatskammer, Patentanwaltskammer, Kammer der Wirtschaftstreuhänder, Ingenieurkammer oder der Tierärztekammer sind. |
+| 3 | Inhaber von Betrieben der Land- und Forstwirtschaft im Sinne des § 5 des Landarbeitsgesetzes vom 2. Juni 1948, BGBl. Nr. 140. |
+| 4 | Gebietskörperschaften. |
+| Arbeitnehmer | 5 | Arbeiter, die einer Kammer für Arbeiter und Angestellte zugehören, soweit sie nicht zur Berufsgruppe 7 zählen. |
+| 6 | Angestellte, die einer Kammer für Arbeiter und Angestellte zugehören, soweit sie nicht zur Berufsgruppe 7 zählen. |
+| 7 | Verkehrsbedienstete, die einer Kammer für Arbeiter und Angestellte zugehören. |
+| 8 | A | Gutsangestellte von Arbeitgebern, die zur Berufsgruppe 3 zählen. |
+| B | Arbeiter und sonstige Arbeitnehmer von Arbeitgebern, die zur Berufsgruppe 3 zählen. |
+| 9 | Bedienstete des Bundes, der Länder, der Gemeinden und der Gemeindeverbände, soweit sie nicht einer Kammer für Arbeiter und Angestellte zugehören. |
