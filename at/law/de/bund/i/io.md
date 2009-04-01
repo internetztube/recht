@@ -777,10 +777,10 @@ Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer ein
 (5) Über Rekurse gegen Beschlüsse, mit denen einstweilige Vorkehrungen angeordnet, geändert oder aufgehoben werden, entscheidet das Gericht zweiter Instanz endgültig.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40030116","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 74","id":"NOR40105071","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Bekanntmachung der Eröffnung des Konkurses.
-§74.
+**Bekanntmachung der Eröffnung des Konkurses.**
+**§74.**
 (1) Die Eröffnung des Konkurses ist durch ein Edikt öffentlich bekanntzumachen.
 (2) Das Edikt hat zu enthalten:
 - 1. Bezeichnung des Gerichtes;
@@ -790,7 +790,7 @@ Bekanntmachung der Eröffnung des Konkurses.
 - 4. Ort, Zeit und Zweck der ersten Gläubigerversammlung mit der Aufforderung an die Gläubiger, die Belege für die Glaubhaftmachung ihrer Forderungen mitzubringen;
 - 5. die Aufforderung an die Konkursgläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden;
 - 5a. die Aufforderung an die Aussonderungsberechtigten und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, ihre Aussonderungs- oder Absonderungsrechte innerhalb der Anmeldungsfrist geltend zu machen;
-- 6. eine kurze Belehrung über die Folgen einer Versäumung der Anmeldungsfrist oder der Bestellung eines Zustellungsbevollmächtigten (§104);
+- 6. eine kurze Belehrung über die Folgen einer Versäumung der Anmeldungsfrist;
 - 7. Ort und Zeit der allgemeinen Prüfungstagsatzung.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Konkurseröffnung und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
 
@@ -1189,13 +1189,13 @@ Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsfüh
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40099724","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 104","id":"NOR40105072","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Einbringung und Behandlung der Anmeldungen.
-§104.
+**Einbringung und Behandlung der Anmeldungen.**
+**§104.**
 (1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Konkurs einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
-(3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
+(3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
 (5) Die Beteiligten können in die Anmeldungen und deren Beilagen Einsicht nehmen.
 (6) Der Masseverwalter hat die Forderungen nach der beanspruchten Rangordnung in ein Verzeichnis einzutragen, das dem Konkursgerichte vorzulegen ist.
@@ -2034,12 +2034,13 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 (4) Eine Wiedereinsetzung in den vorigen Stand findet weder gegen die Versäumung einer Tagsatzung noch gegen die Versäumung einer Frist statt.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12023429","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 176","id":"NOR40105073","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Rekurs**
 §176. (1) Die Rekursfrist beträgt vierzehn Tage.
 (2) In Rekursen können neue Tatsachen, soweit sie bereits zur Zeit der Beschlußfassung in erster Instanz entstanden waren, und neue Beweismittel angeführt werden.
 (3) Das Gericht kann einem Rekurs außer in den in §522 ZPO bezeichneten Fällen selbst stattgeben, wenn die Verfügung oder Entscheidung ohne Nachteil eines Beteiligten geändert werden kann.
+(4) §521a ZPO ist – soweit in diesem Gesetz nichts anderes angeordnet ist – nicht anzuwenden.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12039528","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -2746,7 +2747,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 §253. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40099725","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 254","id":"NOR40105074","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Inkrafttreten**
 §254. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
@@ -2755,6 +2756,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (4) §56, §57, §65, §67 Abs.1, §68, §69 Abs.3, §93 Abs.3, §100 Abs.6, §104 Abs.2, §132 Abs.3, §157e Abs.2, §164 Abs.1, §164a und §165 Abs.1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl.I Nr.120/2005, treten mit 1.Jänner 2007 in Kraft.
 (5) §183 Abs.2 und §192 in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 treten mit 1.Jänner 2008 in Kraft.
 (6) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2008 tritt mit 1.Juli 2008 in Kraft.
+(7) §176 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.30/2009 tritt mit 1.April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31.März 2009 liegt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
