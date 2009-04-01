@@ -305,12 +305,6 @@ Die dem Besitzer einer unbeweglichen Sache oder eines dinglichen Rechtes gemäß
 **Artikel XL.**
 Wenn nach den Vorschriften der Civilprocessordnung ein Eid abzulegen ist, so sind bei der Vornahme der Beeidigung die Bestimmungen des Gesetzes vom 3. Mai 1868, R. G. Bl. Nr. 33, zu beachten.
 
-## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12020115","since":"1895-09-23"} -->
-
-**Artikel XLI.**
-Vormünder und Curatoren können in den Processen ihrer Mündel und Pflegebefohlenen die Beweisführung durch Vernehmung der Parteien beantragen, ohne hiezu der Einwilligung des vormundschaftlichen oder Curatelsgerichtes zu bedürfen.
-
 ## Art. 42
 <!-- {"label":"Art. 42","id":"NOR12020116","since":"1895-09-23"} -->
 
