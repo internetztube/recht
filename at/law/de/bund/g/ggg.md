@@ -365,7 +365,7 @@ Bewertung einzelner Streitigkeiten
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40100036","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40105083","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -393,7 +393,7 @@ Streitwert
 zuzüglich
 1 661 Euro
 Anmerkungen
-- 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
+- 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
 - 2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte.
 - 2a. Die Pauschalgebühr nach Tarifpost 1 ist auch für einen Vergleich zu entrichten, dessen Gegenstand - allein oder neben anderen Vergleichsinhalten - eine bei selbständiger Geltendmachung im streitigen Verfahren zu begehrende Leistung ist, der aber gemäß § 30 Abs. 1 AußStrG dennoch in einem Verfahren außer Streitsachen geschlossen wird; die für das Außerstreitverfahren entrichtete Pauschalgebühr ist dabei nicht einzurechnen.
 - 3. Wird die Klage oder ein in den Anmerkungen 1 oder 2 zur Tarifpost 1 angeführter Antrag vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage oder der Antrag - ausgenommen den Fall einer Überweisung nach § 230a ZPO - von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
@@ -1203,9 +1203,9 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40100039","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"Art. 6","id":"NOR40105084","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-ARTIKEL VI
+**ARTIKEL VI**
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 1. Dieses Bundesgesetz tritt mit dem 1. Jänner 1985 in Kraft.
 - 2. Durchführungsverordnungen können bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie dürfen jedoch frühestens mit 1. Jänner 1985 in Kraft treten.
@@ -1265,6 +1265,7 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 30. § 2 und Tarifpost 14 in der Fassung der Exekutionsordnungs-Novelle 2008, BGBl. I Nr. 37/2008, treten mit 1. März 2008 in Kraft.
 - 31. §§ 28 und 29 sowie die Tarifpost 12 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2008 treten mit 1. Jänner 2009 in Kraft. In ihrer bisherigen Fassung sind die genannten Bestimmungen aber noch auf freiwillige gerichtliche Feilbietungen anzuwenden, deren Durchführung vor dem 1. Jänner 2009 beantragt wurde.
 - 32. § 29a sowie die Tarifposten 9, 13 und 15 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft; Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 tritt mit 1. September 2008 in Kraft. Verordnungen auf Grund der Anmerkung 14 zur Tarifpost 9 können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie werden jedoch frühestens mit 1. Jänner 2009 wirksam. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 ist auf Einreichungen gemäß §§ 277 bis 281 UGB anzuwenden, die nach dem 31. August 2008 bei Gericht einlangen. Tarifpost 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 ist auf Apostillen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2008 entstanden ist. § 31a ist auf den mit dem Bundesgesetz BGBl. I Nr. 100/2008 geänderten Gebührenbetrag in der Tarifpost 10 Z I lit. b Z 5a sowie auf den mit diesem Bundesgesetz neu geschaffenen Gebührenbetrag in der Anmerkung 6b zur Tarifpost 15 mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung des geänderten Gebührenbetrags die für April 2006 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichten Verbraucherpreisindex 2000 ist.
+- 33. Tarifpost 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
