@@ -76,12 +76,12 @@ language_status: "official"
 Abgeordnete derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Für die Anerkennung eines solchen Zusammenschlusses ist die Zahl von mindestens fünf Mitgliedern erforderlich. Abgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich in einem Klub nur mit Zustimmung des Nationalrates zusammenschließen. Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12015902","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40105273","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 § 8
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
 (2) Die Präsidialkonferenz ist ein beratendes Organ. Sie erstattet insbesondere Vorschläge zur Durchführung der Arbeitspläne, zur Festlegung der Tagesordnungen und der Sitzungszeiten des Nationalrates, zur Zuweisung von Vorlagen an die Ausschüsse und zur Koordinierung der Sitzungszeiten derselben sowie bezüglich der Wahrnehmung internationaler parlamentarischer Beziehungen.
-(3) Die Erlassung der Hausordnung (§ 14 Abs. 1), die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2) sowie die Verfügungen des Präsidenten hinsichtlich der Liste der Abgeordneten (§ 14 Abs. 7), der Redezeitbeschränkung (§ 57 Abs. 2 Z 2 und Abs. 3), der Redeordnung (§ 60 Abs. 8), des Zeitpunktes der Debatte gemäß § 81 Abs. 2 und des Entfalls der Fragestunde (§ 94 Abs. 4) bedürfen jedenfalls der vorherigen Beratung in der Präsidialkonferenz.
+(3) Die Erlassung der Hausordnung (§ 14 Abs. 1), die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2) sowie die Verfügungen des Präsidenten hinsichtlich der Liste der Abgeordneten (§ 14 Abs. 7), der Anzahl der Verlangen gemäß § 28b Abs. 4, der Redezeitbeschränkung (§ 57 Abs. 2 Z 2 und Abs. 3), der Redeordnung (§ 60 Abs. 8), des Zeitpunktes der Debatte gemäß § 81 Abs. 2 und des Entfalls der Fragestunde (§ 94 Abs. 4) bedürfen jedenfalls der vorherigen Beratung in der Präsidialkonferenz.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12008314","since":"1975-10-01"} -->
@@ -184,10 +184,10 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 (5) Für die Mitglieder der Volksanwaltschaft gelten Abs. 4 sowie bei den Verhandlungen über die Berichte der Volksanwaltschaft und die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes Abs. 1 bis 3 sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40063938","since":"2005-05-26","amended_by":"BGBl. I Nr. 29/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40105274","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 **V. Gegenstände der Verhandlung**
-§ 21
+**§ 21**
 (1) Gegenstände der Verhandlung des Nationalrates sowie der Vorberatung seiner Ausschüsse sind folgende schriftliche Vorlagen:
 Selbständige Anträge von Abgeordneten;
 Vorlagen der Bundesregierung;
@@ -204,6 +204,7 @@ Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 
 Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG;
 Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates;
 Petitionen und Bürgerinitiativen.
+(1a) Volksbegehren, Bürgerinitiativen, Berichte des Rechnungshofes und Bundesrechnungsabschlüsse sowie Berichte der Volksanwaltschaft, die im Nationalrat der vorangegangenen Gesetzgebungsperiode eingebracht und nicht erledigt wurden, sind Gegenstände der Verhandlung des auf die Einbringung nächst gewählten Nationalrates sowie der Vorberatung seiner Ausschüsse.
 (2) Gegenstände der Verhandlung des Nationalrates sind weiters folgende Vorlagen der Ausschüsse:
 Selbständige Anträge von Ausschüssen;
 Berichte von Untersuchungsausschüssen;
@@ -285,12 +286,13 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (2) Wird gegen diesen Vorschlag des Präsidenten Widerspruch erhoben, so hat die Zuweisung zur Vorberatung durch Ausschüsse zu erfolgen.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR12015911","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 28b","id":"NOR40105275","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 § 28b. (1) Berichte der Bundesregierung und ihrer Mitglieder werden vom Präsidenten einem Ausschuß zur Enderledigung zugewiesen.
-(2) Bei der Debatte und Abstimmung über Berichte, die im Ausschuß enderledigt werden, wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig.
-(3) In einer solchen Debatte soll keine Wortmeldung zehn Minuten übersteigen. Darüber hinaus soll am Beginn der Sitzung ein zeitlicher Rahmen für die öffentliche Enderledigung in Aussicht genommen werden.
-(4) Aus wichtigen Gründen kann der Ausschuß bis zum Eingang in die Debatte über einen Bericht gemäß Abs. 1 beschließen, den Bericht nicht endzuerledigen. In diesem Fall folgt der Vorberatung durch den Ausschuß die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
+(2) Bei der Debatte und Abstimmung über Berichte der Bundesregierung und ihrer Mitglieder wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig.
+(3) Für die Debatte soll am Beginn der Sitzung ein zeitlicher Rahmen in Aussicht genommen werden. Keine Wortmeldung soll zehn Minuten übersteigen.
+(4) Aus wichtigen Gründen kann der Ausschuss bis zum Schluss der Debatte beschließen, den Bericht nicht endzuerledigen. Eine Vorberatung durch den Ausschuss findet auch statt, wenn ein Klub dies verlangt. Wie viele Verlangen von einem Klub eingebracht werden können, verfügt der Präsident nach Beratung in der Präsidialkonferenz, wobei jedem Klub in einem Jahr mindestens ein solches Verlangen zusteht. In diesen Fällen folgt der Vorberatung durch den Ausschuss die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
+(5) Gemeinsam mit einem Verlangen gemäß Abs. 4 2. Satz kann der Klub auch verlangen, dass der betreffende Bericht im Rahmen der zwei auf das Verlangen nächstfolgenden Sitzungswochen im Sinne des § 13 Abs. 5 vom Nationalrat behandelt wird.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12016412","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
@@ -1089,21 +1091,21 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (6) Kann eine Sitzung, die mit einer Fragestunde eingeleitet werden soll, nicht zur vorgesehenen Zeit beginnen, so kann der Präsident für den Beginn der Fragestunde eine bestimmte Uhrzeit festlegen, die auch dann einzuhalten ist, wenn allenfalls die vorhergehende Sitzung noch nicht beendet ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12014661","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 95","id":"NOR40105276","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 § 95. (1) Zulässig sind kurze Fragen im Sinne des § 90. Jede Anfrage darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein.
 (2) Anfragen, die diese Bedingungen nicht erfüllen, werden vom Präsidenten an den anfragenden Abgeordneten zurückgestellt.
 (3) Die Anfragen sind im Wege der Parlamentsdirektion in fünffacher Ausfertigung, spätestens 48 Stunden vor der Sitzung, in der sie aufgerufen werden sollen — Samstage, Sonntage und gesetzliche Feiertage nicht eingerechnet —, einzubringen. Die Parlamentsdirektion hat die eingebrachten Anfragen dem Befragten unverzüglich mitzuteilen.
 (4) Der Präsident reiht nach Rücksprache mit den Mitgliedern der Präsidialkonferenz unter Bedachtnahme auf die ressortmäßige Zugehörigkeit und die Abwechslung zwischen den Klubs und Standpunkten die in der Fragestunde zum Aufruf gelangenden Anfragen.
-(5) Die zum Aufruf vorgesehenen Anfragen werden vor der Sitzung vervielfältigt und an alle Abgeordneten verteilt. Beim Aufruf ist die Frage vom Anfragesteller mündlich zu wiederholen.
+(5) Die zum Aufruf vorgesehenen Anfragen werden vor der Sitzung vervielfältigt und an alle Abgeordneten verteilt.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12015942","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 96","id":"NOR40105277","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
-§ 96. (1) Entsprechend ihrer Reihung ruft der Präsident die Anfragen auf. Der Aufruf unterbleibt, wenn der anfragende Abgeordnete nicht anwesend ist.
-(2) Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zuläßt.
-(3) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, eine Zusatzfrage zu stellen. Danach können auch andere Abgeordnete Zusatzfragen stellen, wobei in der Regel jeder Klub, mit Ausnahme des Klubs des Fragestellers, berücksichtigt wird; Abgeordnete ohne Klubzugehörigkeit sollen gleichfalls im Verlauf einer Fragestunde in angemessener Weise berücksichtigt werden. Melden sich mehrere Abgeordnete gleichzeitig zu einer weiteren Zusatzfrage zum Wort, so bestimmt der Präsident die Reihenfolge unter Bedachtnahme auf die Grundsätze des § 60 Abs. 3.
-(4) Jede Zusatzfrage muß in unmittelbarem Zusammenhang mit der Hauptfrage stehen und den Bestimmungen des § 95 Abs. 1 entsprechen.
+§ 96. (1) Entsprechend ihrer Reihung ruft der Präsident die Anfragen auf. Zur Ausführung der Anfrage steht dem Fragesteller eine Redezeit von einer Minute zur Verfügung. Der Aufruf unterbleibt, wenn der anfragende Abgeordnete nicht anwesend ist.
+(2) Die Beantwortung der Anfrage soll eine Dauer von zwei Minuten nicht übersteigen.
+(3) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, eine Zusatzfrage zu stellen. Danach können auch andere Abgeordnete Zusatzfragen stellen, wobei in der Regel jeder Klub, mit Ausnahme des Klubs des Fragestellers, berücksichtigt wird. Zur Ausführung einer Zusatzfrage steht dem Fragesteller eine Minute Redezeit zur Verfügung. Die Beantwortung der Zusatzfrage soll ebenfalls die Dauer von einer Minute nicht übersteigen. Abgeordnete ohne Klubzugehörigkeit sollen in angemessener Weise berücksichtigt werden. Melden sich mehrere Abgeordnete gleichzeitig zu einer weiteren Zusatzfrage zu Wort, so bestimmt der Präsident die Reihenfolge unter Bedachtnahme auf die Grundsätze des § 60 Abs. 3.
+(4) Jede Zusatzfrage muß in unmittelbarem Zusammenhang mit der Anfrage stehen und den Bestimmungen des § 95 Abs. 1 entsprechen.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12008373","since":"1975-10-01"} -->
@@ -1157,12 +1159,12 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (6) Der Rechnungshof hat dem Nationalrat über die Durchführung der Gebarungsüberprüfung gemäß Abs. 1 oder Abs. 2 zu berichten.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12014970","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 100","id":"NOR40105278","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 **XVI. Parlamentarische Petitionen und parlamentarische Bürgerinitiativen**
 § 100. (1) Dem Nationalrat unterbreitete Anliegen sind nur zu verhandeln, wenn sie schriftlich vorgelegt werden, sich auf eine Angelegenheit beziehen, die in Gesetzgebung oder Vollziehung Bundessache ist, und
 - 1. als Petitionen von einem Mitglied des Nationalrates überreicht oder
-- 2. als Bürgerinitiativen von mindestens 500 österreichischen Staatsbürgern, die im Zeitpunkt der Unterstützung das 19. Lebensjahr vollendet haben, unterstützt worden sind.
+- 2. als Bürgerinitiativen von mindestens 500 österreichischen Staatsbürgern, die im Zeitpunkt der Unterstützung das 16. Lebensjahr vollendet haben, unterstützt worden sind.
 (2) Die Unterstützung einer Bürgerinitiative erfolgt durch eigenhändige Angabe von Namen, Adresse, Geburtsdatum und Datum der Unterstützung sowie durch die Unterschrift des Unterstützenden. Der Erstunterzeichner einer Bürgerinitiative muß in der Wählerevidenz eingetragen sein.
 (3) Eine Bürgerinitiative ist der Parlamentsdirektion durch den Erstunterzeichner vorzulegen, wobei dieser seinen Hauptwohnsitz nachzuweisen hat. Die Parlamentsdirektion hat zu überprüfen, ob die Eintragung des Erstunterzeichners in der Wählerevidenz gegeben ist; eine Überprüfung der für die Unterstützer geforderten Voraussetzungen kann auf Anordnung des Präsidenten stattfinden, der die Art und Weise derselben bestimmt.
 (4) Der Präsident weist Petitionen und Bürgerinitiativen, die die Voraussetzungen der Abs. 1 bis 3 erfüllen, dem Ausschuß für Petitionen und Bürgerinitiativen zu. Anläßlich der Überreichung von Petitionen kann jedoch das betreffende Mitglied des Nationalrates dem Ausschuß für Petitionen und Bürgerinitiativen vorschlagen, die Zuweisung derselben an einen anderen Ausschuß zu veranlassen.
