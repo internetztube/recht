@@ -13,7 +13,7 @@ language_status: "official"
 # Mietrechtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080526","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40105099","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
 
 **I. Hauptstück**
 **Miete**
@@ -29,7 +29,7 @@ language_status: "official"
 - 4. Wohnungen oder Wohnräume, die vom Mieter bloß als Zweitwohnung zu Zwecken der Erholung oder der Freizeitgestaltung gemietet werden; eine Zweitwohnung im Sinne der Z 3 und 4 liegt vor, wenn daneben ein gewöhnlicher Aufenthalt im Sinne des § 66 JN besteht,
 - 5. Mietgegenstände in einem Gebäude mit nicht mehr als zwei selbständigen Wohnungen oder Geschäftsräumlichkeiten, wobei Räume, die nachträglich durch einen Ausbau des Dachbodens neu geschaffen wurden oder werden, nicht zählen.
 (3) Für Mietgegenstände in Gebäuden, die von einer gemeinnützigen Bauvereinigung im eigenen Namen errichtet worden sind, gelten die Bestimmungen dieses Bundesgesetzes nach Maßgabe des § 20 des Wohnungsgemeinnützigkeitsgesetzes.
-(4) Die §§ 14, 29 bis 36, 45, 46 und 49, nicht jedoch die übrigen Bestimmungen des I. und II. Hauptstückes, gelten für
+(4) Die §§ 14, 16b, 29 bis 36, 45, 46 und 49, nicht jedoch die übrigen Bestimmungen des I. und II. Hauptstückes, gelten für
 - 1. Mietgegenstände, die in Gebäuden gelegen sind, die ohne Zuhilfenahme öffentlicher Mittel auf Grund einer nach dem 30. Juni 1953 erteilten Baubewilligung neu errichtet worden sind,
 - 2. Mietgegenstände, die durch den Ausbau eines Dachbodens oder einen Aufbau auf Grund einer nach dem 31. Dezember 2001 erteilten Baubewilligung neu errichtet worden sind, sowie unausgebaute Dachbodenräumlichkeiten, die mit der Abrede vermietet werden, dass – wenn auch zum Teil oder zur Gänze durch den Hauptmieter – entweder in ihnen oder in einem an ihrer Stelle durchgeführten Aufbau eine Wohnung oder Geschäftsräumlichkeit errichtet werde,
 - 2a. Mietgegenstände, die durch einen Zubau auf Grund einer nach dem 30. September 2006 erteilten Baubewilligung neu errichtet worden sind,
@@ -335,6 +335,15 @@ ab 1.4.2014: 1,71 Euro)
 § 16a. (1) Vereinbarungen, die eine Erhöhung des Hauptmietzinses für den Fall einer Änderung der gesetzlichen Vorschriften über die Höhe des Hauptmietzinses vorsehen, sind rechtsunwirksam. Darunter sind auch Vereinbarungen zu verstehen, in denen sich der Mieter für den Fall einer Änderung der gesetzlichen Vorschriften über die Höhe des Hauptmietzinses zum Abschluß einer neuen Mietzinsvereinbarung verpflichtet hat.
 (2) Ist oder war das Vorliegen einer Zinsanpassungsklausel im Sinn des Abs. 1 Beweggrund für den Abschluß einer Mietzinsvereinbarung, so ist diese Vereinbarung rechtsunwirksam; in diesem Fall gilt eine frühere Mietzinsvereinbarung weiter.
 
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40105100","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
+
+**Kaution**
+§16b. (1) Für die dem Vermieter aus dem Mietvertrag künftig entstehenden Ansprüche gegen den Mieter kann die Übergabe einer Kaution an den Vermieter vereinbart werden. Wenn die Kaution dem Vermieter nicht ohnehin bereits in Gestalt eines Sparbuchs, sondern als Geldbetrag übergeben wird, hat sie der Vermieter auf einem Sparbuch fruchtbringend zu veranlagen und den Mieter darüber auf Verlangen schriftlich zu informieren. Andere Arten der Kautionsveranlagung sind zulässig, wenn sie eine gleich gute Verzinsung und - insbesondere durch Anwendbarkeit der gesetzlichen Einlagensicherung - eine gleich hohe Sicherheit wie eine Spareinlage bieten und wenn sie eine eindeutige Abgrenzung vom Vermögen des Vermieters und bei dessen Insolvenz eine Absonderung ermöglichen.
+(2) Nach Ende des Mietvertrags hat der Vermieter dem Mieter die Kaution samt den aus ihrer Veranlagung erzielten Zinsen unverzüglich zurückzustellen, soweit sie nicht zur Tilgung von berechtigten Forderungen des Vermieters aus dem Mietverhältnis herangezogen wird.
+(3) Wird über das Vermögen des Vermieters ein Insolvenzverfahren eröffnet, so darf darin die Kaution für Ansprüche, die nicht im Zusammenhang mit dem Mietverhältnis stehen, nicht herangezogen werden. Nach Ende des Mietvertrags kann der Mieter wegen des Rückforderungsanspruchs nach Abs.2 - soweit ihm nicht ohnehin weitergehende Rechte zukommen - abgesonderte Befriedigung aus dem Kautionssparbuch verlangen (§48 KO).
+(4) Über die Höhe des Rückforderungsanspruchs nach Abs.2 ist auch dann im Verfahren nach §§37 bis 41 zu entscheiden, wenn es sich um einen der in §1 Abs.4 genannten Mietgegenstände handelt.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40008317","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
 
@@ -534,7 +543,7 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 § 28. Besteht der vereinbarte Hauptmietzins ganz oder teilweise in Dienstleistungen des Hauptmieters, so kann der Hauptmieter verlangen, daß der Wert der Dienstleistungen in der Höhe veranschlagt werde, die dem jeweiligen ortsüblichen Entgelt für Dienstleistungen solcher Art entspricht. Ergibt sich dadurch für die Dienstleistungen des Hauptmieters ein erheblich höherer Betrag als der nach diesem Bundesgesetz zulässige Mietzins, so hat der Vermieter dem Hauptmieter für die Dienstleistungen das angemessene Entgelt zu bezahlen. Der Vermieter kann aber seinerseits vom Hauptmieter statt der Dienstleistungen die Entrichtung des nach diesem Bundesgesetz zulässigen Mietzinses in barem begehren; das gleiche gilt, wenn zwar das Dienstverhältnis, nicht aber das Hauptmietverhältnis beendet wird.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40080540","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"§ 29","id":"NOR40105102","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
 
 **Auflösung und Erneuerung des Mietvertrages; Zurückstellung des Mietgegenstandes**
 § 29. (1) Der Mietvertrag wird aufgelöst
@@ -546,9 +555,9 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro)
 - 3a. durch Ablauf des dreijährigen Erneuerungszeitraums im Fall des Abs. 3 lit. b erster Satz,
 - 4. wenn der Mieter vom Vertrag vor dem Ablauf der bedungenen Zeit aus den Gründen des § 1117 des allgemeinen bürgerlichen Gesetzbuchs absteht,
 - 5. wenn der Vermieter wegen erheblich nachteiligen Gebrauches des Mietgegenstandes oder wegen Säumnis bei der Bezahlung des Mietzinses nach § 1118 des allgemeinen bürgerlichen Gesetzbuches die frühere Aufhebung des Vertrages fordert.
-(2) Im Fall eines nach Abs. 1 Z 3 befristeten Haupt- oder Untermietvertrags über eine Wohnung hat der Mieter nach Ablauf eines Jahres der ursprünglich vereinbarten oder verlängerten Dauer des Mietverhältnisses das unverzichtbare und unbeschränkbare Recht, den Mietvertrag vor Ablauf der bedungenen Zeit jeweils zum Monatsletzten schriftlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen.
+(2) Im Fall eines nach Abs. 1 Z 3 befristeten Haupt- oder Untermietvertrags über eine Wohnung hat der Mieter nach Ablauf eines Jahres der ursprünglich vereinbarten oder verlängerten Dauer des Mietverhältnisses das unverzichtbare und unbeschränkbare Recht, den Mietvertrag vor Ablauf der bedungenen Zeit jeweils zum Monatsletzten gerichtlich oder schriftlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen.
 (3) a) Mietverträge auf bestimmte Zeit, deren Ablauf wegen eines Verstoßes gegen die Regelungen des Abs. 1 Z 3 oder des Abs. 4 nicht durchgesetzt werden kann, gelten als auf unbestimmte Zeit abgeschlossen oder erneuert.
-b) Mietverträge auf bestimmte Zeit, die nach Ablauf der wirksam vereinbarten oder verlängerten Vertragsdauer weder vertraglich verlängert noch aufgelöst werden, gelten einmalig als auf drei Jahre erneuert; der Mieter hat jedoch jederzeit das unverzichtbare und unbeschränkbare Recht, den erneuerten Mietvertrag jeweils zum Monatsletzten schriftlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen. Wird der Mietvertrag nach Ablauf dieser drei Jahre ein weiteres Mal nicht aufgelöst, gilt er als auf unbestimmte Zeit erneuert.
+b) Mietverträge auf bestimmte Zeit, die nach Ablauf der wirksam vereinbarten oder verlängerten Vertragsdauer weder vertraglich verlängert noch aufgelöst werden, gelten einmalig als auf drei Jahre erneuert; der Mieter hat jedoch jederzeit das unverzichtbare und unbeschränkbare Recht, den erneuerten Mietvertrag jeweils zum Monatsletzten gerichtlich oder schriftlich unter Einhaltung einer dreimonatigen Kündigungsfrist zu kündigen. Wird der Mietvertrag nach Ablauf dieser drei Jahre ein weiteres Mal nicht aufgelöst, gilt er als auf unbestimmte Zeit erneuert.
 (4) Nach Abs. 1 Z 3 befristete Mietverträge können schriftlich beliebig oft um jede – bei Wohnungen jedoch drei Jahre jeweils nicht unterschreitende – Vertragsdauer erneuert werden. Nach Abs. 3 lit. b erster Satz befristete Mietverträge können schriftlich – bei Wohnungen um mindestens drei Jahre – erneuert werden.
 (Anm.: Abs. 4a bis 4c aufgehoben durch BGBl. I Nr. 36/2000)
 (Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 22/1997)
@@ -601,7 +610,7 @@ b) Mietverträge auf bestimmte Zeit, die nach Ablauf der wirksam vereinbarten od
 (5) Der Vermieter hat überdies dem Mieter nach der Räumung die für den Umzug in der Gemeinde erforderlichen Übersiedlungskosten zu ersetzen. Das gleiche gilt im Fall des Umzugs in eine angebotene Ersatzwohnung oder Geschäftsräumlichkeit, die außerhalb des Gemeindegebiets gelegen ist. Zieht der Betroffene in eine außerhalb des Gemeindegebiets gelegene Wohnung um, die nicht angeboten (Abs. 2) worden ist, so hat der Vermieter die Übersiedlungskosten in einer für den Umzug innerhalb der Gemeinde erforderlichen Höhe zu ersetzen. Dieser Anspruch auf Ersatz der Übersiedlungskosten besteht auch in den Fällen einer Kündigung aus den Gründen des § 30 Abs. 2 Z 8 oder in den Fällen einer Kündigung wegen Eigenbedarfs nach § 30 Abs. 2 Z 12.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40080541","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40105103","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 Gerichtliche Kündigung
 § 33. (1) Mietverträge können vom Mieter gerichtlich oder schriftlich, vom Vermieter jedoch nur gerichtlich gekündigt werden. Geht die Kündigung dem Vertragspartner erst nach Beginn der für den darin genannten Kündigungstermin einzuhaltenden Kündigungsfrist zu, so entfaltet sie ihre Wirkung für den ersten späteren Kündigungstermin, für den die Frist zu diesem Zeitpunkt noch offen ist. Der Vermieter hat in der Kündigung die Kündigungsgründe kurz anzuführen; andere Kündigungsgründe kann er in diesem Verfahren nicht mehr geltend machen. Werden gegen die Kündigung Einwendungen erhoben, so hat der Vermieter nachzuweisen, daß der von ihm geltend gemachte Kündigungsgrund gegeben ist. Gegen die Versäumung der Frist zur Anbringung von Einwendungen ist die Wiedereinsetzung in den vorigen Stand nach den Bestimmungen der §§ 146 ff. ZPO zulässig.
@@ -646,7 +655,7 @@ Gerichtliche Kündigung
 § 36. Der Vermieter, der aus Gründen des § 30 Abs. 2 Z 8, 9, 10, 11, 14, 15 oder 16, ebenso der Vermieter, der auf Grund einer Kündigung nach § 30 Abs. 2 Z 13 wegen des Eintritts eines bestimmten Bedarfes einen gerichtlichen Exekutionstitel auf Räumung des Mietgegenstandes erwirkt hat, der den Mietgegenstand aber nach dessen Räumung entweder gar nicht oder anderweitig verwertet, ohne durch eine mittlerweile eingetretene Änderung der Verhältnisse dazu veranlaßt zu sein, hat dem so ausgemieteten Mieter den durch die Ausmietung tatsächlich erlittenen Schaden zu ersetzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40080542","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"§ 37","id":"NOR40105104","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
 
 **Entscheidungen im Verfahren außer Streitsachen**
 § 37. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel das Miethaus gelegen ist:
@@ -659,9 +668,10 @@ Gerichtliche Kündigung
 - 7. Wohnungstausch (§ 13);
 - 8. Angemessenheit des vereinbarten oder begehrten Hauptmietzinses (§§ 12a, 16, 43, 44, 45, 46, 46a, 46c), Untermietzinses (§ 26) und Anrechnung von Dienstleistungen auf den Hauptmietzins (§ 28);
 - 8a. Aufgliederung eines Pauschalmietzinses (§ 15 Abs. 4);
+- 8b. Höhe des rückforderbaren Kautionsbetrags (§ 16b Abs. 2);
 - 9. Verteilung der Gesamtkosten und Anteil eines Mietgegenstandes an den Gesamtkosten (§ 17);
 - 10. Erhöhung der Hauptmietzinse (§§ 18, 18a, 18b, 19) sowie Höhe und Zuordnung der Kosten von Baumaßnahmen gemäß § 18c (§ 18c Abs. 4);
-- 11. Legung der Abrechnungen (§ 20 Abs. 3 und 4, § 21 Abs. 5, § 24 Abs. 3, § 45 Abs. 2);
+- 11. Legung der Abrechnungen (§ 20 Abs. 3 und 4, § 21 Abs. 5, § 24 Abs. 3, § 45 Abs. 2) Vorlage und Kopie des Energieausweises (§ 20 Abs. 5);
 - 12. Betriebskosten und laufende öffentliche Abgaben, Auslagen für die Verwaltung, Aufwendungen für die Hausbetreuung, besondere Aufwendungen (§§ 21 bis 24);
 - 12a. Entgelt für mitvermietete Einrichtungsgegenstände und sonstige Leistungen (§ 25);
 - 13. Angemessenheit des Erhaltungs- und Verbesserungsbeitrags und Rückzahlung sowie Bekanntgabe der Erhaltungs- und Verbesserungsarbeiten (§ 45);
@@ -942,6 +952,14 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 (7) § 29 Abs. 3 in der Fassung der Wohnrechtsnovelle 2006 ist anzuwenden, wenn die wirksam vereinbarte oder durch Vereinbarung verlängerte Vertragsdauer nach dem 30. September 2006 endet. § 29 Abs. 4a, 4b und 4c sowie § 34 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind nicht mehr anzuwenden, wenn die wirksam vereinbarte oder durch Vereinbarung verlängerte Vertragsdauer nach dem 30. September 2006 endet.
 (8) § 33 Abs. 1 in der Fassung der Wohnrechtsnovelle 2006 ist auf Kündigungserklärungen anzuwenden, die nach dem 30. September 2006 abgegeben werden.
 (9) Im Übrigen ist die Wohnrechtsnovelle 2006 ab dem 1. Oktober 2006 auch auf Mietverträge anzuwenden, die vor dem 1. Oktober 2006 geschlossen worden sind.
+
+## § 49f
+<!-- {"label":"§ 49f","id":"NOR40105105","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
+
+**Übergangsregelung zur Wohnrechtsnovelle 2009**
+§ 49f. (1) § 16b sowie die Änderungen der §§ 1, 29 und 37 durch die Wohnrechtsnovelle 2009, BGBl. I Nr. 25/2009, treten mit 1. April 2009 in Kraft; die Änderung des § 20 durch diese Novelle tritt mit 1. Jänner 2009 in Kraft.
+(2) Die Wohnrechtsnovelle 2009 ist ab dem 1. April 2009 auch auf Mietverträge anzuwenden, die vor dem 1. April 2009 geschlossen worden sind. Hat im Fall eines vor dem 1. April 2009 geschlossenen Mietvertrags der Vermieter die von ihm entgegengenommene Kaution nicht in der in § 16b Abs. 1 vorgesehenen Weise veranlagt, so hat er dies bis 30. September 2009 nachzuholen.
+(3) § 16b Abs. 4 und § 37 Abs. 1 in der Fassung der Wohnrechtsnovelle 2009, BGBl. I Nr. 25/2009, sind anzuwenden, wenn die Sache nach dem 31. März 2009 anhängig geworden ist. Alle vorher anhängig gewordenen Verfahren sind im streitigen Verfahren weiterzuführen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12032540","since":"1982-01-01"} -->
