@@ -21,12 +21,12 @@ language_status: "official"
 § 1. Rechtspfleger sind Gerichtsbeamte, denen als Organen des Bundes auf Grund der Bestimmungen dieses Bundesgesetzes die Besorgung von Geschäften der Gerichtsbarkeit übertragen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12037301","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40105089","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Arbeitsgebiete**
 § 2. Ein Gerichtsbeamter kann für eines oder mehrere der folgenden Arbeitsgebiete zum Rechtspfleger bestellt werden:
 - 1. Zivilprozeß-, Exekutions- und Insolvenzsachen;
-- 2. Verlassenschafts- und Pflegschaftssachen sowie Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse;
+- 2. Verlassenschaftssachen, Kindschafts- und Sachwalterschaftsangelegenheiten sowie Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse;
 - 3. Grundbuchs- und Schiffsregistersachen;
 - 4. Sachen des Firmenbuchs.
 
@@ -137,14 +137,14 @@ language_status: "official"
 (2) Der Gerichtsbeamte hat die Urkunde, mit der ihm die Befugnis zur Besorgung von Geschäften der Gerichtsbarkeit übertragen wurde, binnen drei Tagen nach Zustellung des Bescheides im Dienstweg dem Bundesministerium für Justiz zurückzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40066100","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40105090","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **II. ABSCHNITT**
 **Wirkungskreis des Rechtspflegers**
 **Gemeinsame Bestimmungen**
 § 16. (1) Jeder Wirkungskreis (§§ 17 bis 22) umfaßt:
 - 1. die Durchführung
-  - a) des Mahnverfahrens, einschließlich der Zurückweisung der Klage, bis die Anordnung einer Tagsatzung erforderlich wird, sowie
+  - a) des Mahnverfahrens (§§ 244 bis 251, § 448 ZPO), einschließlich der Zurückweisung der Klage, bis die Anordnung einer Tagsatzung erforderlich wird, sowie
   - b) von Kraftloserklärungsverfahren bis zur Erhebung eines Widerspruchs oder einer vergleichbaren Verfahrenshandlung;
 - 2. die Bestätigung der Rechtskraft und der Vollstreckbarkeit der gerichtlichen Entscheidungen im jeweiligen Wirkungskreis sowie von richterlichen Entscheidungen im jeweiligen Arbeitsgebiet;
 - 3. die Aufhebung einer von einem Rechtspfleger erteilten Bestätigung der Rechtskraft und der Vollstreckbarkeit;
@@ -154,7 +154,7 @@ language_status: "official"
 - 7. die Ausstellung der Bestätigung als Europäischer Vollstreckungstitel im jeweiligen Wirkungskreis sowie die Berichtigung und der Widerruf der von einem Rechtspfleger erteilten solchen Bestätigung.
 (2) Dem Richter bleiben stets vorbehalten:
 - 1. die Berichte an vorgesetzte Behörden;
-- 2. die Schreiben an österreichische Vertretungsbehörden im Ausland, an ausländische Vertretungsbehörden im Inland, an andere ausländische Behörden und an zwischenstaatliche Organisationen;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 30/2009)
 - 3. die Erledigung von Beschwerden;
 - 4. die Anordnung und die Abnahme eines Eides;
 - 5. die Anordnung der Haft sowie die Umwandlung von Geldstrafen in Haft;
@@ -205,13 +205,13 @@ language_status: "official"
 (3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40047202","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40105091","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten**
 § 19. (1) Der Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten umfasst:
 - 1. die Geschäfte in Pflegschaftsangelegenheiten;
-- 2. die Entscheidung über Anträge auf Bewilligung einer im § 17 Abs. 2 Z 1 genannten Exekution sowie der Exekution zur Sicherstellung nach § 372 EO durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht geschaffenen Exekutionstitels über Unterhaltsbeiträge;
-- 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO;
+- 2. die Entscheidung über Anträge auf Bewilligung einer Exekution zur Sicherstellung nach § 372 EO durch die in § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht geschaffenen Exekutionstitels über Unterhaltsbeiträge;
+- 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO sowie einer einstweiligen Verfügung nach § 382 Z 8 lit. a EO, sofern das damit in Zusammenhang stehende Verfahren in der Hauptsache in den Wirkungskreis des Rechtspflegers fällt;
 - 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder.
 (2) Dem Richter bleiben vorbehalten:
 - 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
@@ -472,7 +472,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40103905","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 45","id":"NOR40105092","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -480,9 +480,10 @@ language_status: "official"
 (3) Das Bundesgesetz vom 4. Juli 1962, BGBl. Nr. 180, betreffend die Besorgung gerichtlicher Geschäfte durch Rechtspfleger (Rechtspflegergesetz), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 136/1983, wird aufgehoben.
 (4) § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am 15. Dezember 2007 in Kraft.
 (5) § 24 Abs. 2 und 3, § 25 Abs. 1 Z 1, § 25a samt Überschrift, § 27 Abs. 3, § 27a samt Überschrift, § 28 und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 treten mit 1. Jänner 2009 in Kraft.
+(5) Die §§ 2, 16, 19 und 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft. § 19 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 ist anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 31. März 2009 bei Gericht eingelangt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12037305","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 46","id":"NOR40105093","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Übergangsvorschriften**
 § 46. (1) Der im § 23 vorgesehenen Gerichtskanzleiprüfung ist die Erste Kanzleiprüfung, der Prüfung für den Fachdienst bei Gericht die Grundbuchsführerprüfung gleichzuhalten.
@@ -491,6 +492,7 @@ language_status: "official"
 - 2. die Dauer der Ausbildung beträgt drei Monate;
 - 3. der Prüfungsurlaub beträgt einen Arbeitstag;
 - 4. für die schriftliche Prüfung ist eine Dauer von vier Stunden festzusetzen.
+(3) Eine vor dem 1. April 2009 erfolgte Bestellung für ein den Wirkungskreis der Pflegschaftssachen umfassendes Arbeitsgebiet gilt als Bestellung für ein den Wirkungskreis „Kindschafts- und Sachwalterschaftsangelegenheiten“ umfassendes Arbeitsgebiet.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12033940","since":"1986-01-01"} -->
