@@ -13,12 +13,12 @@ language_status: "official"
 # Bundesfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12051468","since":"1992-12-05"} -->
+<!-- {"label":"§ 1","id":"NOR40104855","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
 
 **Österreichische Bundesfinanzierungsagentur**
 § 1. (1) (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ermächtigt, zur Durchführung der in § 2 bezeichneten Aufgaben eine Gesellschaft mit beschränkter Haftung zu gründen, die zur Gänze im Eigentum des Bundes steht. Der Sitz der Gesellschaft mit beschränkter Haftung ist Wien. Das Stammkapital beträgt eine Million Schilling.
-(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Österreichische Bundesfinanzierungsagentur“ (ÖBFA) und ist berechtigt, das Bundeswappen zu führen. Eine Gründermehrheit ist nicht erforderlich. Das GmbH-Gesetz ist auf die ÖBFA mit Ausnahme des § 5 Abs. 2 GmbH-Gesetz nach Maßgabe der Bestimmungen dieses Bundesgesetzes anzuwenden. § 30j Abs. 5 des GmbH-Gesetzes findet auf von der ÖBFA gemäß § 2 im Namen und auf Rechnung des Bundes zu besorgende Aufgaben keine Anwendung.
-(3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
+(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Österreichische Bundesfinanzierungsagentur” (ÖBFA) und ist berechtigt, das Bundeswappen zu führen. Eine Gründermehrheit ist nicht erforderlich. Das GmbH-Gesetz ist auf die ÖBFA mit Ausnahme des § 5 Abs. 2 GmbH-Gesetz nach Maßgabe der Bestimmungen dieses Bundesgesetzes anzuwenden. § 30j Abs. 5 des GmbH-Gesetzes findet auf von der ÖBFA gemäß § 2 im Namen und auf Rechnung des Bundes zu besorgende Aufgaben keine Anwendung.
+(3) Die Bestimmungen des Bankwesengesetzes, des Wertpapieraufsichtsgesetzes 2007 und der Gewerbeordnung sind auf die Tätigkeiten der ÖBFA nicht anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40093713","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -106,6 +106,17 @@ language_status: "official"
 
 **Schlußbestimmungen**
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40104856","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+
+§ 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
+(2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+(4) (Anm.: Durch Art. 2 § 2 Abs. 1 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.
+(6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(7) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40104857","since":"2009-03-26"} -->

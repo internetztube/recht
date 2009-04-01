@@ -129,16 +129,16 @@ language_status: "official"
 (5) Der FMA ist die Auflösung des Vereins anzuzeigen, diese ist von der FMA im,Amtsblatt zur Wiener Zeitung` oder in einem anderen bundesweit verbreiteten Bekanntmachungsblatt bekannt zu machen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40020775","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40104839","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
 
-Satzung der Sparkasse
+**Satzung der Sparkasse**
 § 13. (1) Jede Sparkasse muß eine Satzung haben, die bei einer neugegründeten Gemeindesparkasse von der Haftungsgemeinde (§ 2 Abs. 1), bei einer Vereinssparkasse vom Sparkassenverein (§ 3 Abs. 1) zu erstellen ist.
 (2) Die Satzung hat insbesondere zu enthalten:
 - 1. den Namen und den Sitz der Sparkasse;
 - 2. den Geschäftsgegenstand der Sparkasse;
 - 3. die Art der Sparkasse;
 - 4. bei einer Gemeindesparkasse den Namen aller für die Verbindlichkeiten der Sparkasse haftenden Gemeinden;
-- 5. bei Gemeindesparkassen mit mehreren Haftungsgemeinden den Namen jener Haftungsgemeinde, deren Bürgermeister Vorsitzender des Sparkassenrats ist, und die auf die einzelnen Haftungsgemeinden entfallende Anzahl der Mitglieder des Sparkassenrats;
+- 5. bei Gemeindesparkassen mit mehreren Haftungsgemeinden die auf die einzelnen Haftungsgemeinden entfallende Anzahl der Mitglieder des Sparkassenrats;
 - 6. die Zahl der Mitglieder des Sparkassenrats;
 - 7. die Zahl der Mitglieder und der stellvertretenden Mitglieder des Vorstands;
 - 8. die Form der Bekanntmachungen der Sparkasse.
