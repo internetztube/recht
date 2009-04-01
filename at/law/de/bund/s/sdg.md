@@ -114,12 +114,12 @@ eingetragen werden.
 (2) Die Ablegung dieses Eides hat die Wirkung, daß der Sachverständige, solange er in der Sachverständigenliste eingetragen ist, bei seiner Tätigkeit vor den Gerichten nicht besonders zu beeiden ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40095157","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40105080","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Befristung des Eintrags**
-§ 6. (1) Die Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist zunächst mit dem Ende des fünften auf die Eintragung für das jeweilige Fachgebiet folgenden Kalenderjahres befristet und kann danach auf Antrag um jeweils zehn Jahre verlängert werden (Rezertifizierung).
+§ 6. (1) Die Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist zunächst mit dem Ende des fünften auf die Eintragung für das jeweilige Fachgebiet folgenden Kalenderjahres befristet und kann danach auf Antrag um jeweils fünf Jahre verlängert werden (Rezertifizierung).
 (2) Der Antrag auf Rezertifizierung ist frühestens ein Jahr und spätestens drei Monate vor Ablauf der jeweiligen Frist zu stellen (§ 4 Abs. 1 erster Satz). Der allgemein beeidete und gerichtlich zertifizierte Sachverständige bleibt über den Fristablauf hinaus jedenfalls bis zur Entscheidung über einen fristgerecht gestellten Verlängerungsantrag in die Liste eingetragen. Die Rezertifizierung kann erfolgen, wenn die Voraussetzungen nach § 2 Abs. 2, mit Ausnahme der Z 1 lit. b und der Z 2, sowie nach § 2a weiterhin gegeben sind. Auf Rezertifizierung besteht kein Anspruch.
-(3) Im Antrag sind die gerichtlichen Verfahren, in denen der oder die Sachverständige seit der Eintragung, bei häufiger Heranziehung in einem maßgeblichen Zeitraum unmittelbar vor der Antragstellung, tätig geworden ist, mit Aktenzeichen und Gericht anzuführen. Weiters hat der Antrag einen Hinweis auf die absolvierten Fortbildungsaktivitäten zu enthalten. Ist die Eignung der oder des Sachverständigen dem Entscheidungsorgan nicht ohnehin - besonders wegen der häufigen Heranziehung in Gerichtsverfahren - bekannt, so sind Kopien des Antrags zur Erhebung von Stichproben Leitern von Gerichtsabteilungen, denen die von der oder dem Sachverständigen angeführten Verfahren zur Erledigung zugewiesen sind oder waren, zur schriftlichen Stellungnahme über die Eignung der oder des Sachverständigen, besonders zur Äußerung über die Sorgfalt der Befundaufnahme, über die Rechtzeitigkeit der Gutachtenserstattung sowie über die Schlüssigkeit, die Nachvollziehbarkeit und den richtigen Aufbau der Gutachten, zu übermitteln. Das Entscheidungsorgan hat auf Grund der vorgelegten Berichte und der Nachweise über die Fortbildung die weitere Eignung der oder des Sachverständigen zu prüfen. Für diese Prüfung kann das Entscheidungsorgan weitere Ermittlungen anstellen und ein Gutachten der Kommission (§ 4a) oder eine Äußerung eines qualifizierten Mitglieds dieser Kommission einholen.
+(3) Im Antrag sind die gerichtlichen Verfahren, in denen der oder die Sachverständige seit der Eintragung, bei häufiger Heranziehung in einem maßgeblichen Zeitraum unmittelbar vor der Antragstellung, tätig geworden ist, mit Aktenzeichen und Gericht anzuführen. Weiters hat der Antrag einen Hinweis auf die absolvierten Fortbildungsaktivitäten zu enthalten. Ist die Eignung der oder des Sachverständigen dem Entscheidungsorgan nicht ohnehin – besonders wegen der häufigen Heranziehung in Gerichtsverfahren – bekannt, so sind Kopien des Antrags zur Erhebung von Stichproben Leitern von Gerichtsabteilungen, denen die von der oder dem Sachverständigen angeführten Verfahren zur Erledigung zugewiesen sind oder waren, zur schriftlichen Stellungnahme über die Eignung der oder des Sachverständigen, besonders zur Äußerung über die Sorgfalt der Befundaufnahme, über die Rechtzeitigkeit der Gutachtenserstattung sowie über die Schlüssigkeit, die Nachvollziehbarkeit und den richtigen Aufbau der Gutachten, zu übermitteln. Das Entscheidungsorgan hat auf Grund der vorgelegten Berichte und der Nachweise über die Fortbildung die weitere Eignung der oder des Sachverständigen zu prüfen. Für diese Prüfung kann das Entscheidungsorgan weitere Ermittlungen anstellen und ein Gutachten der Kommission (§ 4a) oder eine Äußerung eines qualifizierten Mitglieds dieser Kommission einholen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40047110","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
@@ -261,10 +261,14 @@ eingetragen werden.
 (6) Die §§ 14b bis 14e treten mit 31. Dezember 2003 außer Kraft.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40095162","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 16c","id":"NOR40105081","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 16c. Die §§ 1, 4a, 4b, 6, 10, 14a (Anm.: richtig: 14) und 14b in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2008 in Kraft.
-§ 4a ist auf Prüfungen anzuwenden, die aufgrund eines schriftlichen Antrags (§ 4) abgehalten werden, der nach dem 31. Dezember 2007 gestellt wurde. § 6 ist auf jene Rezertifizierungsverfahren anzuwenden, bei denen der Zeitpunkt des Fristablaufs gemäß § 6 Abs. 1 frühestens auf den 1. Jänner 2008 fällt. § 14b ist auf Verhaltensweisen anzuwenden, die nach dem 31. Dezember 2007 gesetzt werden.
+§ 16c. Die §§ 1, 4a, 4b, 6, 10, 14 und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2007 treten mit 1. Jänner 2008 in Kraft. § 4a ist auf Prüfungen anzuwenden, die aufgrund eines schriftlichen Antrags (§ 4) abgehalten werden, der nach dem 31. Dezember 2007 gestellt wurde. § 6 ist auf jene Rezertifizierungsverfahren anzuwenden, bei denen der Zeitpunkt des Fristablaufs gemäß § 6 Abs. 1 frühestens auf den 1. Jänner 2008 fällt. § 14b ist auf Verhaltensweisen anzuwenden, die nach dem 31. Dezember 2007 gesetzt werden.
+
+## § 16d
+<!-- {"label":"§ 16d","id":"NOR40105082","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+§ 16d. Die §§ 6 und 16c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft. § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 ist auf Rezertifizierungsverfahren anzuwenden, bei denen die Befristung der aufrechten Eintragung nach dem 31. Dezember 2009 endet.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095163","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
