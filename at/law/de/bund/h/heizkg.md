@@ -261,7 +261,7 @@ und
 § 24a. Nimmt ein Wärmeabnehmer, nachdem bereits die Voraussetzungen für die Ermittlung der Verbrauchsanteile (§ 5 Abs. 1) vorgelegen sind, eine Zusatzheizung in Betrieb, so berechtigt ihn allein dieser Umstand nicht, eine Untauglichkeit im Sinn des § 5 Abs. 2 und 3 geltend zu machen oder Einwendungen gegen die Abrechnung zu erheben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40047088","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40105115","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
 
 **IV. Abschnitt**
 **Besondere Verfahrensvorschriften**
@@ -275,6 +275,7 @@ und
 - 6. Trennung der Heiz- und Warmwasserkosten (§ 9);
 - 7. Duldung der Erfassung (Messung) der Verbrauchsanteile sowie der Feststellung der beheizbaren Nutzfläche (§ 11 Abs. 2);
 - 8. Legung der Abrechnung (§§ 17 bis 20, 22 Abs. 1 und 3);
+- 8a. Überprüfung der inhaltlichen Richtigkeit der Abrechnung (§§ 17 bis 20, 22 Abs. 1 und 3);
 - 9. Durchsetzung des Anspruchs auf Zwischenermittlung der Verbrauchsanteile (§ 23 Abs. 1);
 - 10. Änderung der vor dem 1. Jänner 1993 angewendeten Aufteilungsschlüssel (§ 29 Abs. 5).
 (2) In den im Abs. 1 genannten Angelegenheiten entscheidet das Gericht im Verfahren außer Streitsachen. § 37 Abs. 3 und 4 und die §§ 39, 40 und 41 MRG sind sinngemäß anzuwenden.
