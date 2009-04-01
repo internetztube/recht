@@ -13,14 +13,14 @@ language_status: "official"
 # Betriebspensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12088311","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40104852","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Sicherung von Leistungen und Anwartschaften aus Zusagen zur die gesetzliche Pensionsversicherung ergänzenden Alters-, Invaliditäts- und Hinterbliebenenversorgung (Leistungszusagen), die dem Arbeitnehmer im Rahmen eines privatrechtlichen Arbeitsverhältnisses vom Arbeitgeber gemacht werden.
-(2) Dieses Bundesgesetz gilt auch für Zusagen gemäß Abschnitt 2 an Mitglieder von Vertretungsorganen juristischer Personen des Privatrechts, sofern
+(2) Dieses Bundesgesetz gilt auch für Zusagen gemäß Abschnitt 2 oder 2a an Mitglieder von Vertretungsorganen juristischer Personen des Privatrechts, sofern
 - 1. sie aus dieser Tätigkeit Einkünfte aus nichtselbständiger Arbeit (§ 25 EStG 1988) beziehen und
-- 2. der Arbeitgeber Träger einer betrieblichen Pensionskasse ist oder zugunsten seiner Arbeitnehmer einer überbetrieblichen Pensionskasse beigetreten ist.
+- 2. der Arbeitgeber Träger einer betrieblichen Pensionskasse ist oder zugunsten seiner Arbeitnehmer einer überbetrieblichen Pensionskasse beigetreten ist oder für seine Arbeitnehmer eine betriebliche Kollektivversicherung abgeschlossen hat.
 (3) Dieses Bundesgesetz gilt nicht für Leistungszusagen und Leistungen
 - 1. im Rahmen von Arbeitsverhältnissen der land- und forstwirtschaftlichen Arbeiter, im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
 - 2. auf Grund der Bundesforste-Dienstordnung 1986, BGBl. Nr. 298;
