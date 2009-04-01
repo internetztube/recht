@@ -161,13 +161,13 @@ Ein Richter kann in bürgerlichen Rechtssachen abgelehnt werden:
 - 2. weil ein zureichender Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12020796","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+<!-- {"label":"§ 20","id":"NOR40105032","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 §. 20.
 Richter sind von der Ausübung des Richteramtes in bürgerlichen Rechtssachen ausgeschlossen:
 - 1. in Sachen, in welchen sie selbst Partei sind, oder in Ansehung deren sie zu einer der Parteien in dem Verhältnisse eines Mitberechtigten, Mitverpflichteten oder Regresspflichtigen stehen;
 - 2. in Sachen ihrer Ehegatten oder solcher Personen, welche mit ihnen in gerader Linie verwandt oder verschwägert sind, oder mit welchen sie in der Seitenlinie bis zum vierten Grade verwandt oder im zweiten Grade verschwägert sind;
-- 3. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder, ihrer Mündel und Pflegebefohlenen;
+- 3. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder und Pflegebefohlenen;
 - 4. in Sachen, in welchen sie als Bevollmächtigte einer der Parteien bestellt waren oder noch bestellt sind;
 - 5. in Sachen, in welchen sie bei einem untergeordneten Gerichte an der Erlassung des angefochtenen Urtheiles oder Beschlusses theilgenommen haben.
 
@@ -591,12 +591,12 @@ Alle Klagen, für welche nicht ein besonderer Gerichtsstand bei einem anderen Ge
 Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewöhnlichen Aufenthalt haben, wird der allgemeine Gerichtsstand durch den Ort ihres jeweiligen Aufenthalts im Inland begründet. Mangels eines solchen oder bei Unbekanntheit des inländischen Aufenthaltsortes können diese Personen wegen aller während ihres Aufenthaltes im Inlande begründeten oder hier zu erfüllenden Verbindlichkeiten bei dem Gerichte des letzten Wohnsitzes oder Aufenthaltes belangt werden, den sie im Inlande gehabt haben.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40060602","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40105033","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 68.
-(1) Für die in activer Dienstleistung stehenden Personen des Heeres, der Kriegsmarine und der Landwehr, einschließlich aller bei der Militärverwaltung in activer Dienstleistung stehenden Militärpersonen, sowie endlich für die in activer Dienstleistung stehenden Personen der Bundespolizei gilt in Ansehung des Gerichtsstandes der Ort der Garnison als Wohnsitz.
+**§. 68.**
+(1) Für die Soldaten des Bundesheeres gemäß § 1 Abs. 3 Wehrgesetz 2001 gilt in Ansehung des Gerichtsstandes der Ort der Garnison als Wohnsitz.
 (2) Der hiedurch begründete Gerichtsstand dauert im Falle eines Wechsels der Garnison bis zum Eintreffen in eine neue Garnison fort.
-(3) Als Wohnsitz der Militärpersonen, welche sich nicht im Inlande befinden, gilt bei Ausmittlung des Gerichtsstandes der letzte inländische Garnisonsort des Militärkörpers, dem sie angehören, oder der letzte inländische Garnisonsort dieser Militärpersonen.
+(3) Als Wohnsitz von Soldaten, welche sich nicht im Inland befinden, gilt bei Ausmittlung des Gerichtsstandes der Garnisonsort des entsendenden Kommandos. Für diejenigen Personen, welche nicht Soldaten sind und unter Leitung des Bundesministers für Landesverteidigung gemäß dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG) entsendet werden, gilt als Wohnsitz der Ort der Dienststelle, welche diese Entsendung führt.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12020848","since":"1898-01-01"} -->
@@ -636,9 +636,9 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 - 3. der Kläger seinen gewöhnlichen Aufenthalt im Inland hat und entweder beide Ehegatten ihren letzten gemeinsamen gewöhnlichen Aufenthalt im Inland gehabt haben oder der Kläger staatenlos ist oder zur Zeit der Eheschließung österreichischer Staatsbürger gewesen ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40057869","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 76a","id":"NOR40105034","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 76a. Das Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (Abs. 2 Z 2 und 2b sowie Abs. 3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
+§76a. Das Gericht, bei dem eine im §76 Abs.1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (§49 Abs.2 Z2 und 2b sowie Abs.3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40046890","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
@@ -1021,17 +1021,17 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 Die Vornahme aller Realakte, als insbesondere eines Augenscheines und Sachverständigenbefundes, einer Inventur, Schätzung, Feilbietung, Einführung eines Verwalters kommt, soferne nicht bezüglich einzelner Akte oder bestimmter Verfahren etwas anderes angeordnet ist, dem Bezirksgerichte zu, in dessen Sprengel sich die Sache befindet.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12020915","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 118","id":"NOR40105035","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 **Anlegung und Führung der öffentlichen Bücher.**
 § 118. Zur Anlegung und Führung der öffentlichen Bücher, für die das Allgemeine Grundbuchsgesetz 1955 gilt, sind nach der Lage der unbeweglichen Sachen zuständig:
 - 1. bei unbeweglichen Sachen, die Gegenstand der Landtafeln sind,
-  - a) das Bezirksgericht für Zivilrechtssachen Graz I für Steiermark,
+  - a) das Bezirksgericht Graz-Ost I für Steiermark,
   - b) das Bezirksgericht Klagenfurt für Kärnten,
   - c) das Bezirksgericht Linz für Oberösterreich,
   - d) das Bezirksgericht Innere Stadt Wien für Wien, Niederösterreich und Burgenland;
 - 2. bei unbeweglichen Sachen, die Gegenstand der Bergbücher sind,
-  - a) das Bezirksgericht für Zivilrechtssachen Graz I für den Sprengel des Landesgerichtes für Zivilrechtssachen Graz,
+  - a) das Bezirksgericht Graz-Ost I für den Sprengel des Landesgerichtes für Zivilrechtssachen Graz,
   - b) das Bezirksgericht Innsbruck für Tirol und Vorarlberg,
   - c) das Bezirksgericht Klagenfurt für Kärnten,
   - d) das Bezirksgericht Leoben für den Sprengel des Landesgerichtes Leoben,
@@ -1039,7 +1039,7 @@ Die Vornahme aller Realakte, als insbesondere eines Augenscheines und Sachverst�
   - f) das Bezirksgericht Steyr für Oberösterreich,
   - g) das Bezirksgericht Innere Stadt Wien für Wien, Niederösterreich und Burgenland;
 - 3. bei unbeweglichen Sachen, die Gegenstand der Eisenbahnbücher sind,
-das Bezirksgericht am Sitze des Gerichtshofes, der nach den besonderen Vorschriften zur Anlegung und Führung der Eisenbahnbücher zuständig war, in Wien das Bezirksgericht Innere Stadt Wien, in Graz das Bezirksgericht für Zivilrechtssachen Graz I;
+das Bezirksgericht am Sitze des Gerichtshofes, der nach den besonderen Vorschriften zur Anlegung und Führung der Eisenbahnbücher zuständig war, in Wien das Bezirksgericht Innere Stadt Wien, in Graz das Bezirksgericht Graz-Ost I;
 - 4. bei anderen unbeweglichen Sachen
 das Bezirksgericht, in dessen Sprengel die unbeweglichen Sachen ganz oder mit ihren Hauptbestandteilen liegen.
 
@@ -1051,10 +1051,9 @@ das Bezirksgericht, in dessen Sprengel die unbeweglichen Sachen ganz oder mit ih
 Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Grundbuchsgesetz) hat stets bei dem Grundbuchsgerichte zu erfolgen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40078404","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 120","id":"NOR40105036","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Führung des Firmenbuchs; gesellschaftsrechtliche
-Angelegenheiten
+**Führung des Firmenbuchs; gesellschaftsrechtliche Angelegenheiten**
 § 120. (1) Die mit Handelssachen betrauten Gerichtshöfe erster Instanz sind sachlich zuständig
 - 1. zur Führung des Firmenbuchs;
 - 2. für die nach §§ 146 Abs. 2, 147, 157 Abs. 2, 166 Abs. 3, 183 Abs. 3, 270 Abs. 3 bis 5, 282 und 283 UGB vom Gericht zu erledigenden Angelegenheiten;
@@ -1062,7 +1061,7 @@ Angelegenheiten
 - 4. für die nach dem SpaltG vom Gericht zu erledigenden Angelegenheiten;
 - 5. für die nach dem UmwG vom Gericht zu erledigenden Angelegenheiten;
 - 6. für die nach dem GesAusG vom Gericht zu erledigenden Angelegenheiten.
-(2) Örtlich zuständig ist jenes Gericht (Abs. 1 Z 1 und 2), in dessen Sprengel das Unternehmen seine Hauptniederlassung oder seinen Sitz hat. Dieses Gericht hat auch zu prüfen, ob eine Zweigniederlassung errichtet und ob § 29 UGB beachtet ist.
+(2) Örtlich zuständig ist jenes Gericht (Abs. 1 Z 1, 2 und 6), in dessen Sprengel das Unternehmen seine Hauptniederlassung oder seinen Sitz hat. Dieses Gericht hat auch zu prüfen, ob eine Zweigniederlassung errichtet und ob § 29 UGB beachtet ist.
 (3) Liegt die Hauptniederlassung oder der Sitz eines Unternehmens im Ausland, so richtet sich die örtliche Zuständigkeit nach dem Ort der inländischen Zweigniederlassung, bei mehreren inländischen Zweigniederlassungen nach dem Ort der frühesten inländischen Zweigniederlassung.
 (4) Ist vor der Entscheidung ein anderes als das angerufene oder von Amts wegen eingeschrittene Gericht nach Abs. 2 oder 3 zuständig geworden, so ist die Sache an dieses zu überweisen.
 (5) Eine Delegation aus Gründen der Zweckmäßigkeit ist unzulässig.

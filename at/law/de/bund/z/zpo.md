@@ -62,9 +62,9 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über Parteie
 (3) Die im Absatz 2 bezeichneten gerichtlichen Verfügungen können durch ein abgesondertes Rechtsmittel nicht angefochten werden. Eine Verlängerung der zur Behebung des Mangels gewährten Frist ist nur dann zulässig, wenn die Behebung des Mangels durch Umstände behindert wird, auf deren Beseitigung die Partei oder deren Vertreter einen Einfluß zu nehmen nicht vermag.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12020137","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 6a","id":"NOR40105037","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 6a. Ergeben sich bei einer Partei, die der inländischen Pflegschaftsgerichtsbarkeit (§ 110 JN) unterliegt, Anzeichen für das Vorliegen der Voraussetzungen des § 273 ABGB mit Beziehung auf den Rechtsstreit, so ist das Pflegschaftsgericht zu verständigen. Das Pflegschaftsgericht hat dem Prozeßgericht ehestens mitzuteilen, ob ein (einstweiliger) Sachwalter bestellt oder sonst eine entsprechende Maßnahme getroffen wird. An die Entscheidung des Pflegschaftsgerichts ist das Prozeßgericht gebunden. Der § 6 Abs. 2 zweiter Satz und Abs. 3 erster Satz ist sinngemäß anzuwenden.
+§ 6a. Ergeben sich bei einer Partei, die der inländischen Pflegschaftsgerichtsbarkeit (§ 110 JN) unterliegt, Anzeichen für das Vorliegen der Voraussetzungen des § 268 ABGB mit Beziehung auf den Rechtsstreit, so ist das Pflegschaftsgericht zu verständigen. Das Pflegschaftsgericht hat dem Prozeßgericht ehestens mitzuteilen, ob ein (einstweiliger) Sachwalter bestellt oder sonst eine entsprechende Maßnahme getroffen wird. An die Entscheidung des Pflegschaftsgerichts ist das Prozeßgericht gebunden. Der § 6 Abs. 2 zweiter Satz und Abs. 3 erster Satz ist sinngemäß anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12020138","since":"1898-01-01"} -->
@@ -146,13 +146,13 @@ Wer die Sache oder das Recht, worüber zwischen anderen Personen ein Rechtsstrei
 (2) Zu solchem Beitritte sind ferner alle Personen befugt, welchen durch gesetzliche Vorschriften die Berechtigung zur Nebenintervention eingeräumt ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12020149","since":"1898-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40105038","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 18.
+**§. 18.**
 (1) Die Nebenintervention kann in jeder Lage des Rechtsstreites bis zu dessen rechtskräftiger Entscheidung durch Zustellung eines Schriftsatzes an beide Parteien erfolgen. Der Intervenient hat das Interesse, welches er am Siege einer der Processparteien hat, bestimmt anzugeben.
 (2) Über den von einer der Processparteien gestellten Antrag auf Zurückweisung des Nebenintervenienten ist nach vorhergehender mündlicher Verhandlung zwischen dem Bestreitenden und dem Intervenienten durch Beschluss zu entscheiden. Hiedurch wird der Fortgang des Hauptverfahrens nicht gehemmt.
 (3) Solange dem Zurückweisungsantrage nicht rechtskräftig stattgegeben ist, muss der Intervenient dem Hauptverfahren zugezogen werden und können Processhandlungen desselben nicht ausgeschlossen werden.
-(4) Die Entscheidung, durch welche die Nebenintervention für zulässig erklärt wird, kann nicht durch ein abgesondertes Rechtsmittel angefochten werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 30/2009)
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12020150","since":"1898-01-01"} -->
@@ -383,10 +383,10 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 (2) Die Partei, welcher der Ersatz solcher Kosten bereits während des Rechtsstreites zugesprochen wurde, ist zu deren Wiedererstattung auch dann nicht verpflichtet, wenn sie in der Hauptsache zum Ersatze der Gerichtskosten verurtheilt wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12020182","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 50","id":"NOR40105039","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 50.
-(1) Die Bestimmungen der §§. 40 bis 49 sind auch für das Rechtsmittelverfahren und für die Entscheidungen maßgebend, welche von den Gerichten zweiter und dritter Instanz über die Kosten des Rechtsmittelverfahrens, sowie im Falle der Änderung einer untergerichtlichen Entscheidung, über die Kosten des gesammten vorausgegangenen Verfahrens zu fällen sind. Der Umstand, dass eine Partei Sprüche der unteren Instanzen für sich hat, ist für die Frage des Kostenersatzes nicht maßgebend.
+**§. 50.**
+(1) Die Bestimmungen der §§ 40 bis 48 sind auch für das Rechtsmittelverfahren und für die Entscheidungen maßgebend, welche von den Gerichten zweiter und dritter Instanz über die Kosten des Rechtsmittelverfahrens, sowie im Falle der Änderung einer untergerichtlichen Entscheidung, über die Kosten des gesammten vorausgegangenen Verfahrens zu fällen sind. Der Umstand, dass eine Partei Sprüche der unteren Instanzen für sich hat, ist für die Frage des Kostenersatzes nicht maßgebend.
 (2) Fällt bei einem Rechtsmittel das Rechtsschutzinteresse nachträglich weg, so ist dies bei der Entscheidung über die Kosten des Rechtsmittelverfahrens nicht zu berücksichtigen; würde hiebei die Klärung von Tatsachen einen unverhältnismäßigen Verfahrensaufwand erfordern, so ist über den Kostenersatz nach freier Überzeugung zu entscheiden (§ 273).
 
 ## § 51
@@ -501,23 +501,24 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (4) Die Bestimmungen über die Verfahrenshilfe gelten auch für den Nebenintervenienten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40057873","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 64","id":"NOR40105040","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
+§64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
 - 1. die einstweilige Befreiung von der Entrichtung
   - a) der Gerichtsgebühren und anderen bundesgesetzlich geregelten staatlichen Gebühren;
   - b) der Kosten von Amtshandlungen außerhalb des Gerichtes;
   - c) der Gebühren der Zeugen, Sachverständigen, Dolmetscher, Übersetzer und Beisitzer;
   - d) der Kosten der notwendigen Verlautbarungen;
-  - e) der Kosten eines Kurators, die die Partei nach § 10 zu bestreiten hätte;
+  - e) der Kosten eines Kurators, die die Partei nach §10 zu bestreiten hätte;
   - f) der notwendigen Barauslagen, die von dem vom Gericht bestellten gesetzlichen Vertreter oder von dem der Partei beigegebenen Rechtsanwalt oder Vertreter gemacht worden sind;
 diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; die unter den Buchstaben b bis e und die unter diesem Buchstaben genannten Kosten, Gebühren und Auslagen werden vorläufig aus Amtsgeldern berichtigt;
 - 2. die Befreiung von der Sicherheitsleistung für die Prozeßkosten;
-- 3. sofern die Vertretung durch einen Rechtsanwalt gesetzlich geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläufig unentgeltliche Beigebung eines Rechtsanwalts, die sich auch auf eine vorprozessuale Rechtsberatung im Hinblick auf eine außergerichtliche Streitbeilegung erstreckt; dieser bedarf keiner Prozeßvollmacht, jedoch der Zustimmung der Partei zu einem Anerkenntnis, einem Verzicht oder der Schließung eines Vergleiches. § 31 Abs. 2 und 4 sind sinngemäß anzuwenden;
+- 3. sofern die Vertretung durch einen Rechtsanwalt gesetzlich geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläufig unentgeltliche Beigebung eines Rechtsanwalts, die sich auch auf eine vorprozessuale Rechtsberatung im Hinblick auf eine außergerichtliche Streitbeilegung erstreckt; dieser bedarf keiner Prozeßvollmacht, jedoch der Zustimmung der Partei zu einem Anerkenntnis, einem Verzicht oder der Schließung eines Vergleiches. §31 Abs.2 und 3 sind sinngemäß anzuwenden;
 - 4. sofern in einer Rechtssache, in der die Vertretung durch einen Rechtsanwalt gesetzlich nicht geboten ist und der Partei auch ein Rechtsanwalt nicht beigegeben wird, die Klage bei einem Gericht außerhalb des Bezirksgerichtssprengels angebracht werden soll, in dem die Partei ihren Aufenthalt hat, das Recht, die Klage gemeinsam mit dem Antrag auf Bewilligung der Verfahrenshilfe beim Bezirksgericht ihres Aufenthalts zu Protokoll zu erklären und zu begehren, daß dieses Protokoll dem Prozeßgericht übersendet, und daß von diesem für die Partei zur unentgeltlichen Wahrung ihrer Rechte bei der mündlichen Verhandlung ein Gerichtsbediensteter oder ein Rechtspraktikant als ihr Vertreter bestellt werde; deren Auswahl obliegt dem Vorsteher des Gerichtes;
-- 5. sofern das Gericht deren persönliche Anwesenheit zur Einvernahme oder zur Erörterung des Sachverhalts anordnet, den Ersatz der notwendigen Reisekosten der Partei in sinngemäßer Anwendung der für Zeugen geltenden Bestimmungen des GebAG 1975; diese Kosten werden vorläufig aus Amtsgeldern ersetzt.
-(2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs. 1 aufgezählten Begünstigungen und welche zur Gänze oder zum Teil gewährt werden. Die Begünstigung nach Abs. 1 Z 3 darf nur in vollem Ausmaß gewährt werden.
-(3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
+- 5. sofern das Gericht deren persönliche Anwesenheit zur Einvernahme oder zur Erörterung des Sachverhalts anordnet, den Ersatz der notwendigen Reisekosten der Partei in sinngemäßer Anwendung der für Zeugen geltenden Bestimmungen des GebAG1975; diese Kosten werden vorläufig aus Amtsgeldern ersetzt.
+(2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs.1 aufgezählten Begünstigungen und welche zur Gänze oder zum Teil gewährt werden. Die Begünstigung nach Abs.1 Z3 darf nur in vollem Ausmaß gewährt werden.
+(3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs.1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs.1 Z1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
+(4) Den in Abs.1 Z1 lit.f genannten Vertretern ist auf Antrag ein angemessener Vorschuss auf die vorläufig zu leistenden notwendigen Barauslagen zu gewähren, wenn diese insgesamt den Betrag von 100Euro voraussichtlich übersteigen.
 
 ## § 64a
 <!-- {"label":"§ 64a","id":"NOR40057874","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
@@ -587,6 +588,14 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 § 73. (1) Weder der Antrag auf Bewilligung der Verfahrenshilfe noch ein anderer nach diesem Titel zulässiger Antrag berechtigt die Parteien, die Einlassung in den Rechtsstreit oder die Fortsetzung der Verhandlung zu verweigern oder die Erstreckung von Fristen oder die Verlegung von Tagsatzungen zu begehren.
 (2) Hat die beklagte Partei vor Ablauf der Frist, innerhalb deren sie die Klage zu beantworten, den Einspruch gegen einen Zahlungsbefehl, die Einwendungen im Mandatsverfahren und im Bestandverfahren oder den Widerspruch gegen ein Versäumungsurteil einzubringen hätte, die Bewilligung der Verfahrenshilfe einschließlich der Beigebung eines Rechtsanwalts beantragt, so beginnt die Frist zur Einbringung der Klagebeantwortung, des Einspruchs gegen einen Zahlungsbefehl, der Einwendungen im Mandatsverfahren und im Bestandverfahren oder des Widerspruchs gegen ein Versäumungsurteil frühestens mit der Zustellung des Bescheides, mit dem der Rechtsanwalt bestellt wird, beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird. Der Bescheid über die Bestellung des Rechtsanwalts ist durch das Gericht zuzustellen.
 (3) Wird nach dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird, von derselben Partei neuerlich ein Antrag gestellt, ihr einen Rechtsanwalt kostenlos beizugeben, so bleibt hievon der weitere Ablauf der schon einmal nach dem Abs. 2 unterbrochenen Frist unberührt.
+
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40105041","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+**Achter Titel**
+**Gebärdensprachdolmetscher**
+§ 73a. (1) Ist eine Partei gehörlos, hochgradig hörbehindert oder sprachbehindert, so ist dem Verfahren ein Dolmetscher für die Gebärdensprache beizuziehen, sofern sich die Partei in dieser verständigen kann. Die Kosten des Dolmetschers trägt der Bund.
+(2) Der Bund trägt auch die Gebärdensprachdolmetscher-Kosten, die die Partei für den zur Führung des Verfahrens notwendigen Kontakt mit ihrem Rechtsvertreter aufgewendet hat. Diese sind ihr bis zu dem Ausmaß zu vergüten, das sich in sinngemäßer Anwendung der Bestimmungen des Gebührenanspruchsgesetzes 1975 ergibt.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020207","since":"1898-01-01"} -->
@@ -731,13 +740,20 @@ Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Per
 (2) In Rechtssachen, die sich auf den Betrieb des Unternehmens einer Person beziehen, kann die Zustellung für den Empfänger an den Prokuristen erfolgen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12020230","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 97","id":"NOR40105042","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Zustellungsbevollmächtigter
+**Zustellungsbevollmächtigter**
 § 97. (1) Ist eine Prozeßhandlung durch oder gegen mehrere Personen vorzunehmen, die keinen gemeinschaftlichen Vertreter oder Zustellungsbevollmächtigten haben, so kann ihnen das Gericht auf Antrag des Gegners oder von Amts wegen auftragen, einen von ihnen oder einen Dritten als gemeinschaftlichen Zustellungsbevollmächtigten namhaft zu machen.
 (2) Wird dieser Auftrag nicht befolgt, so hat das Gericht ihnen auf Antrag des Gegners oder von Amts wegen auf ihre Gefahr und Kosten einen gemeinschaftlichen Zustellungsbevollmächtigten zu bestellen.
 (3) Das Gericht hat eine solche Anordnung dann zu treffen, wenn zu erwarten ist, daß dadurch das Verfahren vereinfacht oder beschleunigt wird. Es hat sie zu unterlassen, zu ändern oder aufzuheben, wenn erkennbar ist oder diese Personen glaubhaft machen, daß sie ein rechtliches Interesse daran haben, nicht gemeinsam vertreten zu werden.
-(4) Der § 9 Abs. 3 des Zustellgesetzes gilt nicht.
+(4) Der § 9 Abs. 5 des Zustellgesetzes gilt nicht.
+(5) Einer Person, die keine Abgabestelle im Inland hat, kann eine Zustellungsvollmacht nicht wirksam erteilt werden. § 9 Abs. 2 des Zustellgesetzes gilt nicht.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR40105043","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+§ 98. (1) Parteien oder Bevollmächtigten, die keine Abgabestelle im Inland haben, kann vom Gericht aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden, mindestens vierzehntägigen Frist ab Zustellung des Auftrages für diesen Rechtsstreit einen Zustellungsbevollmächtigten namhaft zu machen. Wird diesem Auftrag nicht fristgerecht nachgekommen, so erfolgen weitere Zustellungen durch Übersendung des jeweiligen Schriftstücks ohne Zustellnachweis, bis ein geeigneter Zustellungsbevollmächtigter dem Gericht namhaft gemacht oder dem Gericht eine Abgabestelle im Inland bekannt gegeben wird. Das Schriftstück gilt 14 Tage nach Aufgabe zur Post als zugestellt. Auf diese Rechtsfolge ist im Auftrag hinzuweisen.
+(2) Für den Zustellungsbevollmächtigen gilt § 97 Abs. 5.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12020232","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -806,11 +822,12 @@ Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur
 (2) Die Mitteilung nach § 115 ist zu löschen, wenn seit ihrer Aufnahme ein Monat vergangen ist und das Gericht keine längere Bekanntmachungsdauer bestimmt hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12020254","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 121","id":"NOR40105044","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Zustellung im Ausland
+**Zustellung im Ausland**
 § 121. (1) Für Zustellungen an Personen im Ausland, die nicht zu den im § 11 Abs. 2 und 3 des Zustellgesetzes aufgezählten Empfängern gehören, kann der Bundesminister für Justiz im Einvernehmen mit dem Bundeskanzler durch Verordnung die Zustellung durch die Post unter Benützung der im Weltpostverkehr üblichen Rückscheine nach denjenigen Staaten zulassen, in denen die Zustellung nach § 11 Abs. 1 des Zustellgesetzes nicht möglich oder mit Schwierigkeiten verbunden ist.
 (2) Wenn die Bestätigung über die erfolgte Zustellung an eine im Ausland befindliche Person binnen einer angemessenen Zeit nicht einlangt, kann die betreibende Partei je nach Lage der Sache die Zustellung durch öffentliche Bekanntmachung (§ 25 des Zustellgesetzes) oder eine Kuratorbestellung nach § 116 beantragen. Gleiches gilt auch für den Fall, daß eine Zustellung im Ausland vergeblich versucht worden ist oder das Ersuchen wegen offenkundiger Verweigerung der Rechtshilfe durch die ausländische Behörde keinen Erfolg verspricht.
+(3) Die Vorschriften der Verordnung (EG) Nr. 1393/2007 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke in Zivil- oder Handelssachen in den Mitgliedstaaten und zur Aufhebung der Verordnung (EG) Nr. 1348/2000, ABl. Nr. L 324 vom 10.12.2007 S. 79, bleiben unberührt.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12020256","since":"1898-01-01"} -->
@@ -1278,11 +1295,11 @@ Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tags
 (2) Wird eine Frage vom Vorsitzenden als unangemessen zurückgewiesen oder die Zulässigkeit einer Frage vom Gegner bestritten, so kann die Partei darüber die Entscheidung des Senates begehren.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12040792","since":"1999-01-01","amended_by":"BGBl. I Nr. 21/1999"} -->
+<!-- {"label":"§ 185","id":"NOR40105045","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 185.
+**§. 185.**
 (1) Ist eine ohne Bevollmächtigten zur mündlichen Verhandlung erschienene Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung nicht fähig, so ist die Tagsatzung vom Vorsitzenden auf thunlichst kurze Zeit zu erstrecken und die betreffende Partei anzuweisen, bei der neuerlichen Tagsatzung unter Vertretung eines geeigneten Bevollmächtigten, erforderlichenfalls eines Rechtsanwalts zu erscheinen, widrigens sie als ausgeblieben angesehen werden würde. Eine wiederholte Erstreckung der Tagsatzung kann aus diesem Grunde nicht stattfinden.
-(1a) Ist aber eine gehörlose oder stumme Partei, die im übrigen zu einer verständlichen Äußerung über den Gegenstand des Rechtsstreites und der mündlichen Verhandlung fähig ist, zur mündlichen Verhandlung weder mit einem geeigneten Bevollmächtigten (Abs. 1) noch mit einem Dolmetsch für die Gebärdensprache erschienen, so ist die Tagsatzung vom Vorsitzenden auf tunlichst kurze Zeit zu erstrecken und zur neuerlichen Tagsatzung ein solcher Dolmetsch beizuziehen. Die Kosten des Dolmetsch für die Gebärdensprache trägt der Bund.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 30/2009)
 (2) Die vorstehenden Bestimmungen haben auch dann sinngemäße Anwendung zu finden, wenn der Bevollmächtigte einer Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung unfähig ist und entweder die Partei selbst nicht anwesend ist oder die Verhandlung mit ihr mit Rücksicht auf die Bestimmungen des §. 27, Absatz 1, nicht durchgeführt werden kann.
 
 ## § 186
@@ -1730,10 +1747,10 @@ Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage i
 § 240. Wird die Einrede der sachlichen oder örtlichen Unzuständigkeit des Gerichtes nicht in der Klagebeantwortung geltend gemacht, so kann deren Fehlen nur noch berücksichtigt werden, wenn das Gericht auch durch ausdrückliche Vereinbarung der Parteien nicht zuständig gemacht werden könnte und die Unzuständigkeit noch nicht geheilt ist (§ 104 JN).
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40030224","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 244","id":"NOR40105046","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 Mahnverfahren
-§ 244. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 30 000 Euro nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
+§ 244. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 30 000 Euro nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 555 bis 559).
 (2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
 - 1. die Klage zurückzuweisen ist;
 - 2. die Forderung nach den Angaben in der Klage oder offenkundig (§ 269) nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist;
@@ -1930,6 +1947,12 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 **§. 276.**
 (1) Die Beweise, die das Gericht für erheblich hält, sind im Lauf der Verhandlung vor dem erkennenden Gericht aufzunehmen, sofern nicht das Gericht gemäß den Bestimmungen dieses Gesetzes eine Beweisaufnahme außerhalb der Verhandlungstagsatzung anordnet.
 (2) Wird die Aufnahme eines Beweises außerhalb der Verhandlungstagsatzung durch einen beauftragten oder ersuchten Richter nothwendig, so ist vom Processgerichte das Erforderliche zu verfügen.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR40105048","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+**Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bei der Beweisaufnahme**
+§277. Das Gericht kann nach Maßgabe der technischen Möglichkeiten und unter Berücksichtigung der Verfahrensökonomie statt der Einvernahme durch einen ersuchten Richter eine unmittelbare Beweisaufnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR40030243","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -2204,11 +2227,11 @@ Wenn einer der im §. 305 angeführten Gründe nur einzelne Theile des Inhaltes 
 (2) Hält das Gericht die Echtheit für zweifelhaft, so kann es auf Antrag oder von amtswegen die Behörde oder die Person, von welcher die Urkunde errichtet sein soll, zu einer Erklärung über die Echtheit veranlassen. Lässt sich der Zweifel an der Echtheit der Urkunde nicht auf diese Art beseitigen, so obliegt der Beweis ihrer Echtheit demjenigen, der diese Urkunde als Beweismittel gebrauchen will.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR12020447","since":"1898-01-01"} -->
+<!-- {"label":"§ 311","id":"NOR40105049","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 311.
+**§. 311.**
 (1) Ob eine Urkunde, welche sich als von einer ausländischen Behörde oder von einer mit öffentlichem Glauben versehenen Person des Auslandes errichtet darstellt, ohne näheren Nachweis als echt anzusehen sei, hat das Gericht nach den Umständen des Falles zu ermessen.
-(2) Zum Beweise der Echtheit einer solchen Urkunde genügt, sofern nicht durch besondere Bestimmungen etwas anderes festgesetzt ist, die Beglaubigung durch das Ministerium des Äußern oder durch einen österreichisch-ungarischen Gesandten oder Consul.
+(2) Zum Beweis der Echtheit einer solchen Urkunde genügt, sofern nicht durch besondere Bestimmungen etwas anderes festgesetzt ist, die Beglaubigung durch die örtlich zuständige österreichische Vertretungsbehörde.
 
 ## § 312
 <!-- {"label":"§ 312","id":"NOR12020448","since":"1898-01-01"} -->
@@ -2376,10 +2399,10 @@ Alle Umstände, welche auf die Unbefangenheit des Zeugen und die Glaubwürdigkei
 Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
 
 ## § 332
-<!-- {"label":"§ 332","id":"NOR40022191","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 332","id":"NOR40105050","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 §. 332.
-(1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 100 Euro voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
+(1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 200 Euro voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
 (2) Bei nicht rechtzeitigem Erlag dieses Vorschusses hat die Ausfertigung der Ladung zu unterbleiben und ist die Verhandlung auf Antrag des Gegners ohne Rücksicht auf die ausständige Beweisaufnahme fortzusetzen (§ 279). Der Beschluß, mit dem der Erlag eines Kostenvorschusses aufgetragen wird, ist nur hinsichtlich seiner Höhe und nur dann anfechtbar, wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 2 500 Euro übersteigt.
 
 ## § 333
@@ -3346,12 +3369,11 @@ Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereiten
 (2) Wurde der Rechtsstreit durch das angefochtene Urtheil nicht vollständig erledigt und soll die Verhandlung über die noch unerledigten Punkte während des Berufungsverfahrens fortgesetzt werden, so sind dem Berufungsgerichte amtliche Abschriften der auf den Gegenstand des Berufungsverfahrens bezüglichen Theile derjenigen Processacten vorzulegen, welche zugleich für das Verfahren in erster Instanz benöthigt werden.
 
 ## § 470
-<!-- {"label":"§ 470","id":"NOR12020611","since":"1898-01-01"} -->
+<!-- {"label":"§ 470","id":"NOR40105051","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Verfahren vor dem Berufungsgerichte.
-Vorverfahren.
-§. 470.
-Nach dem Einlangen der Berufungsacten beim Berufungsgerichte hat der Vorsteher dieses Gerichtes oder ein vom Vorsteher mit den Verrichtungen eines Vorsitzenden des Berufungssenates betrauter Richter die Berufungsacten einer Prüfung zu unterziehen.
+**Verfahren vor dem Berufungsgerichte.**
+**Vorverfahren.**
+§ 470. Nach dem Einlangen der Berufungsakten beim Berufungsgericht hat der mit den Verrichtungen eines Vorsitzenden des Berufungssenates betraute Richter die Berufungsakten zu prüfen.
 
 ## § 471
 <!-- {"label":"§ 471","id":"NOR12039813","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -3822,22 +3844,17 @@ Erhebung des Recurses.
 (2) Wenn ein Beschluß wegen der ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung mit Rekurs angefochten wird, ist der §506 Abs.2 entsprechend anzuwenden.
 
 ## § 521
-<!-- {"label":"§ 521","id":"NOR40022203","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 521","id":"NOR40105052","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 521. (1) Die Rekursfrist beträgt 14 Tage, in den Fällen des § 521a Abs. 1 Z 1 bis 3 jedoch vier Wochen; sie kann nicht verlängert werden.
+§ 521. (1) Die Rekursfrist beträgt 14 Tage. Richtet sich der Rekurs gegen einen Endbeschluss oder einen Aufhebungsbeschluss nach § 519 Abs. 1 Z 2, so beträgt die Rekursfrist jedoch vier Wochen. Die Rekursfrist kann nicht verlängert werden.
 (2) Die Frist beginnt mit der Zustellung der schriftlichen Ausfertigung des anzufechtenden Beschlusses oder der Rekursentscheidung.
 (3) Der § 464 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 521a
-<!-- {"label":"§ 521a","id":"NOR40022204","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 521a","id":"NOR40105053","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 521a. (1) Richtet sich ein rechtzeitig erhobener Rekurs gegen
-- 1. einen Endbeschluß,
-- 2. einen Aufhebungsbeschluß nach § 519 Abs. 1 Z 2,
-- 3. einen Beschluß, mit dem eine Klage nach Eintritt der Streitanhängigkeit zurückgewiesen oder ein Antrag auf Zurückweisung der Klage verworfen worden ist oder
-- 4. eine Entscheidung über die Prozesskosten,
-so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Gegner des Rekurswerbers durch das Prozeßgericht erster Instanz zuzustellen. Der Rekursgegner kann in den Fällen der Z 1 bis 3 binnen der Notfrist von vier Wochen, im Fall der Z 4 binnen der Notfrist von 14 Tagen ab der Zustellung des Rekurses bei dem Prozessgericht erster Instanz eine Rekursbeantwortung anbringen. Der § 520 Abs. 1 letzter Satz und der § 464 Abs. 3 gelten sinngemäß.
-(2) Der Abs. 1 gilt im Fall des Abs. 1 Z 3 auch für Rekurse gegen Entscheidungen des Rekursgerichts, für außerordentliche Revisionsrekurse jedoch mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§ 507, 507a, 507b und 508a ergeben.
+§521a. (1) Richtet sich nach Streitanhängigkeit ein Rekurs gegen einen Beschluss, der nicht bloß verfahrensleitend ist, so hat das Prozessgericht erster Instanz, wenn es den Rekurs nicht zurückweist, die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Gegner des Rekurswerbers zuzustellen. Der Rekursgegner kann binnen der Notfrist von 14 Tagen, in den Fällen des §521 Abs.1 zweiter Satz binnen der Notfrist von vier Wochen, ab der Zustellung der Rekursschrift oder des sie ersetzenden Protokolls bei dem Prozessgericht erster Instanz eine Rekursbeantwortung anbringen. §520 Abs.1 letzter Satz und §464 Abs.3 gelten sinngemäß.
+(2) Für Revisionsrekurse nach §528 Abs.2a und für außerordentliche Revisionsrekurse gilt Abs.1 mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§507, 507a, 507b, 508 und 508a ergeben.
 
 ## § 522
 <!-- {"label":"§ 522","id":"NOR40030272","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -4055,83 +4072,55 @@ Ergibt sich erst bei der mündlichen Verhandlung, daß die Wiederaufnahms- oder 
 (2) Auf die Vollstreckbarkeit einer angefochtenen rechtskräftigen Entscheidung ist die Einbringung einer Nichtigkeitsklage oder einer Wiederaufnahmsklage ohne Einfluss.
 
 ## § 548
-<!-- {"label":"§ 548","id":"NOR12020694","since":"1898-01-01"} -->
+<!-- {"label":"§ 548","id":"NOR40105054","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
 Sechster Theil.
 Besondere Arten des Verfahrens.
-Erster Abschnitt.
-Mandatsverfahren.
-§. 548.
-In einer zur Geltendmachung einer Forderung an Geld oder anderen vertretbaren Sachen eingebrachten Klage kann der Kläger beantragen, dass gegen den Beklagten ein Zahlungsauftrag (Mandat) erlassen werde, wenn alle Thatsachen, auf welche der Anspruch des Klägers in der Hauptsache sowie die Nebenforderungen sich gründen, durch in Urschrift von unbedenklicher äußerer Form beigebrachte Urkunden der nachbezeichneten Art bewiesen werden:
-- 1. durch im Geltungsgebiete dieses Gesetzes errichtete öffentliche Urkunden;
-- 2. durch Privaturkunden, auf welchen die Unterschriften der Aussteller von einem inländischen Gerichte oder Notar beglaubigt sind;
-- 3. durch andere Urkunden, auf Grund welcher für die eingeklagte Forderung ein dingliches Recht in einem inländischen öffentlichen Buche einverleibt ist, wenn zugleich gegen die gerichtliche Verordnung, infolge deren diese Einverleibung geschah, weder ein Recurs anhängig, noch auch bücherlich angemerkt ist, dass diese Einverleibung streitig ist.
+**Erster Abschnitt**
+**Europäisches Bagatellverfahren**
+§548. (1) Soweit die Verordnung (EG) Nr.861/2007 zur Einführung eines europäischen Verfahrens für geringfügige Forderungen, ABl. Nr.L199 vom 31.7.2007S. 1, nicht anderes anordnet, sind die für den jeweiligen Verfahrensgegenstand geltenden Verfahrensvorschriften anzuwenden.
+(2) Auf das Verfahren nach der Verordnung hat die verhandlungsfreie Zeit keinen Einfluss.
+(3) Fällt die Widerklage nach Art.5 Abs.6 der Verordnung nicht in deren Anwendungsbereich, dann ist sie – außer im Fall des Art.5 Abs.7 der Verordnung – zurückzuweisen. Im Fall der Widerklage nach Art.5 Abs.7 der Verordnung sind die Verfahren fortzuführen.
+(4) Bei Vorliegen der Voraussetzungen nach Art.7 Abs.3 der Verordnung hat das Gericht von Amts wegen ein Versäumungsurteil nach §396 zu fällen. Ein Widerspruch nach §397a ist zulässig.
+(5) Das für das Europäische Bagatellverfahren zuständige Gericht erster Instanz ist auch für die Überprüfung nach Art.18 der Verordnung zuständig; hiefür gelten die §§149 und 153 entsprechend. Erklärt das Gericht das Urteil nach Art.18 der Verordnung für nichtig, so tritt der Rechtsstreit in die Lage zurück, in der er sich vor dem zur Nichtigerklärung führenden Verfahrensschritt befunden hat.
 
-## § 549
-<!-- {"label":"§ 549","id":"NOR12020695","since":"1983-05-01"} -->
+## § 555
+<!-- {"label":"§ 555","id":"NOR40105055","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 549.
-Wenn die Klage nicht von derjenigen Person, welche nach den der Klage zugrunde liegenden Urkunden als berechtigt erscheint, oder wenn sie gegen eine andere Person als den in diesen Urkunden benannten Verpflichteten erhoben wird, kann dem Antrage auf Erlassung eines Zahlungsauftrages nur dann stattgegeben werden, wenn und soweit durch Urkunden der in §. 548 bezeichneten Beschaffenheit bewiesen wird, daß der Anspruch oder die Verpflichtung ganz oder theilweise von dem ursprünglich Berechtigten oder Verpflichteten auf diejenigen Personen übergegangen sind, von welchen oder wider welche die Klage erhoben wird.
+**Zweiter Abschnitt**
+**Verfahren in Wechselstreitigkeiten**
+§555. (1) Wenn sich die mit der Klage geltend gemachte Forderung auf einen Wechsel gründet, der alle Erfordernisse der Gültigkeit besitzt und gegen dessen Echtheit sich keine Bedenken ergeben, und wenn zugleich mit der Klage außer dem Wechsel auch der Protest und die quittierte Rechnung, soweit diese Urkunden im einzelnen Fall zur Begründung der klägerischen Ansprüche erforderlich sind, in Urschrift vorgelegt werden, kann die klagende Partei begehren, dass der beklagten Partei aufgetragen werde, binnen der Notfrist von vierzehn Tagen bei sonstiger Exekution die Wechselschuld samt den ausgewiesenen Nebenforderungen und den angesprochenen und vom Richter bestimmten Kosten zu bezahlen oder Einwendungen dagegen zu erheben (Zahlungsauftrag).
+(2) Ist eine Wechselerklärung von einem Machthaber unterschrieben, so kann der Zahlungsauftrag nur erlassen werden, wenn außer den in Abs.1 bezeichneten Urkunden die Vollmacht des Machtgebers beigebracht wird.
+(3) Abs.1 und 2 gelten auch für die Geltendmachung von Rückgriffsansprüchen vor Verfall des Wechsels, wenn die in den Art.43 und 44 Wechselgesetz weiters hiefür geforderten Voraussetzungen durch glaubwürdige, der Klage in Urschrift beigelegte Urkunden nachgewiesen sind. Zum Nachweis der Eröffnung des Konkursverfahrens (Ausgleichsverfahrens, der Geschäftsaufsicht) genügt die Vorlage einer der im Art.44 Abs.6 Wechselgesetz angeführten Bekanntmachungen.
 
-## § 550
-<!-- {"label":"§ 550","id":"NOR12039834","since":"1998-01-01"} -->
+## § 556
+<!-- {"label":"§ 556","id":"NOR40105059","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 550.
-(1) Infolge eines gemäß §§. 548 und 549 gestellten Antrages ist der Zahlungsauftrag ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Beklagten zu erlassen. Falls zur Erlassung des Zahlungsauftrages ein Bezirksgericht zuständig ist, kann der Kläger, insoweit die nach §§. 548 und 549 zur Begründung seiner Ansprüche erforderlichen Urkunden in Urschrift bei eben diesem Gerichte erliegen, die Vorlage der Urkunden durch die Berufung auf die bezüglichen Gerichtsacten ersetzen.
-(1a) Ein Zahlungsauftrag ist nicht zu erlassen, wenn der Beklagte seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat.
-(2) In dem Zahlungsauftrage ist auszusprechen, daß der Beklagte binnen vierzehn Tagen nach Zustellung des Zahlungsauftrages bei sonstiger Execution die gegen ihn geltend gemachten Ansprüche nebst den vom Gerichte bestimmten Kosten zu befriedigen oder Einwendungen gegen den Zahlungsauftrag zu erheben habe. Diese Frist kann nicht verlängert werden; es ist jedoch der § 464 Abs. 3 sinngemäß anzuwenden.
-(3) Der Zahlungsauftrag ist dem Beklagten nach den für Klagen geltenden Bestimmungen zuzustellen.
+§ 556. (1) Infolge eines in der Klage gestellten Antrags ist der Zahlungsauftrag ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung der beklagten Partei zu erlassen.
+(2) Ein Zahlungsauftrag ist nicht zu erlassen, wenn die beklagte Partei ihren Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat.
+(3) In dem Zahlungsauftrag ist auszusprechen, dass die beklagte Partei binnen vierzehn Tagen nach Zustellung des Zahlungsauftrags bei sonstiger Exekution die gegen sie geltend gemachten Ansprüche samt den vom Gericht bestimmten Kosten zu befriedigen oder Einwendungen gegen den Zahlungsauftrag zu erheben habe. Diese Frist kann nicht verlängert werden; § 464 Abs. 3 ist jedoch sinngemäß anzuwenden.
+(4) Der Zahlungsauftrag ist der beklagten Partei nach den für Klagen geltenden Bestimmungen zuzustellen.
+(5) Kann dem in der Klage gestellten Antrag auf Erlassung eines Zahlungsauftrags nicht stattgegeben werden, so ist, falls sich die Klage zur Bestimmung der Tagsatzung zur mündlichen Verhandlung vor diesem Gericht eignet, nach Vorschrift des Gesetzes vorzugehen; sonst ist die Klage als zur Einleitung des Verfahrens nicht geeignet zurückzuweisen.
 
-## § 551
-<!-- {"label":"§ 551","id":"NOR12020697","since":"1898-01-01"} -->
+## § 557
+<!-- {"label":"§ 557","id":"NOR40105060","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 551.
-Wird in einer schriftlich angebrachten Klage die Erlassung des Zahlungsauftrages gegen mehrere Beklagte beantragt, so kann diesem Antrage nur in Ansehung derjenigen Beklagten Folge gegeben werden, für welche mit Abschriften aller Beilagen versehene Exemplare der Klageschrift vorgelegt werden. Hiebei ist die Reihenfolge maßgebend, in welcher die Beklagten in der Klage genannt sind.
-
-## § 552
-<!-- {"label":"§ 552","id":"NOR40030273","since":"2003-01-01"} -->
-
-§. 552.
-(1) Gegen die Erlassung des Zahlungsauftrages ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsauftrage enthaltene Entscheidung über die Kosten mittels Recurs angefochten werden.
-(2) Die Einwendungen gegen den Zahlungsauftrag sind innerhalb der im Zahlungsauftrage bezeichneten Frist bei dem Gerichte anzubringen, welches den Auftrag erlassen hat. Verspätet angebrachte Einwendungen sind ohne Verhandlung zurückzuweisen.
-(3) Über rechtzeitig erhobene Einwendungen ist ohne neuerlichen Antrag des Klägers auf thunlichst kurze Zeit eine vorbereitende Tagsatzung anzuberaumen.
-(4) Die Klage kann ohne Zustimmung des Beklagten nur bis zur Erhebung der Einwendungen gegen den Zahlungsauftrag, wenn aber der Kläger zugleich auf den Anspruch verzichtet, noch bis zum Schlusse der mündlichen Streitverhandlung zurückgenommen werden (§ 237).
+§ 557. (1) Gegen die Erlassung des Zahlungsauftrags ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsauftrag enthaltene Entscheidung über die Kosten mittels Rekurs angefochten werden.
+(2) Die Einwendungen gegen den Zahlungsauftrag sind innerhalb der im Zahlungsauftrag bezeichneten Frist bei dem Gericht anzubringen, welches den Auftrag erlassen hat. Verspätet angebrachte Einwendungen sind ohne Verhandlung zurückzuweisen.
+(3) Über rechtzeitig erhobene Einwendungen ist ohne neuerlichen Antrag der klagenden Partei auf tunlichst kurze Zeit eine vorbereitende Tagsatzung anzuberaumen.
+(4) Die Klage kann ohne Zustimmung der beklagten Partei nur bis zur Erhebung der Einwendungen gegen den Zahlungsauftrag, wenn aber die klagende Partei zugleich auf den Anspruch verzichtet, noch bis zum Schluss der mündlichen Streitverhandlung zurückgenommen werden (§ 237).
 (5) Auf die Zurücknahme der Einwendungen finden die Vorschriften über die Zurücknahme der Berufung (§ 484) entsprechende Anwendung.
 (6) Bleibt eine der Parteien nach rechtzeitig erhobenen Einwendungen von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
 
-## § 553
-<!-- {"label":"§ 553","id":"NOR12020699","since":"1898-01-01"} -->
-
-§. 553.
-In dem das Verfahren erledigenden Urtheile ist auszusprechen, ob der an den Beklagten erlassene Zahlungsauftrag aufrecht erhalten bleibe oder ob und inwiefern derselbe aufgehoben werde.
-
-## § 554
-<!-- {"label":"§ 554","id":"NOR12020700","since":"1898-01-01"} -->
-
-§. 554.
-Kann dem in der Klage gestellten Antrage auf Erlassung eines Zahlungsauftrages nicht stattgegeben werden, so ist, falls sich die Klage zur Bestimmung der Tagsatzung zur mündlichen Verhandlung vor diesem Gerichte eignet, nach Vorschrift des Gesetzes vorzugehen; außer diesem Falle ist die Klage als zur Einleitung des Verfahrens nicht geeignet zurückzuweisen.
-
-## § 556
-<!-- {"label":"§ 556","id":"NOR12020702","since":"1898-01-01"} -->
-
-§. 556.
-In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen Stand und die Wiederaufnahme des Verfahrens zum Nachtheile einer Partei, die in dem Hauptprocesse in gutem Glauben gehandelt hat, nicht statt, wenn diese Partei in der Zwischenzeit ihre wechselmäßigen Ansprüche an Dritte durch Ablauf der Zeit ganz oder zum Theile verloren hat oder doch wegen Kürze der noch übrigen Zeit nicht mehr geltend machen kann.
-
-## § 557
-<!-- {"label":"§ 557","id":"NOR12020703","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
-
-§ 557. (1) Wenn sich die mit der Klage geltend gemachte Forderung auf einen Wechsel gründet, der alle Erfordernisse der Gültigkeit besitzt und gegen dessen Echtheit sich keine Bedenken ergeben, und wenn zugleich mit der Klage nebst dem Wechsel auch der Protest und die quittierte Rechnung, soweit diese Urkunden im einzelnen Fall zur Begründung der klägerischen Ansprüche erforderlich sind, in Urschrift vorgelegt werden, kann der Kläger begehren, daß dem Beklagten aufgetragen werde, binnen der unerstreckbaren Frist von vierzehn Tagen bei sonstiger Exekution die Wechselschuld nebst den ausgewiesenen Nebenforderungen und den angesprochenen und vom Richter bestimmten Kosten zu bezahlen oder Einwendungen dagegen zu erheben (Zahlungsauftrag).
-(2) Ist eine Wechselerklärung von einem Machthaber unterschrieben, so kann Zahlungsauftrag nur erlassen werden, wenn außer den im ersten Absatz bezeichneten Urkunden die Vollmacht des Machtgebers beigebracht wird.
-
 ## § 558
-<!-- {"label":"§ 558","id":"NOR12020704","since":"1955-05-01","amended_by":"BGBl. Nr. 49/1955"} -->
+<!-- {"label":"§ 558","id":"NOR40105061","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 558. Die Vorschriften des § 557 gelten auch für die Geltendmachung von Rückgriffsansprüchen vor Verfall des Wechsels, wenn die in den Art. 43 und 44 des Wechselgesetzes weiters hiefür geforderten Voraussetzungen durch glaubwürdige, der Klage in Urschrift beigelegte Urkunden nachgewiesen sind. Zum Nachweis der Eröffnung des Konkurses (Ausgleichsverfahrens, der Geschäftsaufsicht) genügt die Vorlegung einer der im Art. 44 Abs. 6 des Wechselgesetzes angeführten Bekanntmachungen.
+§ 558. In dem das Verfahren erledigenden Urteil ist auszusprechen, ob der gegen die beklagte Partei erlassene Zahlungsauftrag aufrecht erhalten bleibe oder ob und inwiefern derselbe aufgehoben werde.
 
 ## § 559
-<!-- {"label":"§ 559","id":"NOR12020705","since":"1934-01-01","amended_by":"BGBl. Nr. 291/1932"} -->
+<!-- {"label":"§ 559","id":"NOR40105062","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§ 559. Wenn in der Klage der Antrag auf Erlassung eines Zahlungsauftrages gestellt wird, haben auf das weitere Verfahren die Bestimmungen des ersten Abschnittes (§§ 550 bis 554) entsprechende Anwendung zu finden.
+§ 559. In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen Stand und die Wiederaufnahme des Verfahrens zum Nachteil einer Partei, die in dem Hauptprozess in gutem Glauben gehandelt hat, nicht statt, wenn diese Partei in der Zwischenzeit ihre wechselmäßigen Ansprüche an Dritte durch Ablauf der Zeit ganz oder zum Teile verloren hat oder doch wegen Kürze der noch übrigen Zeit nicht mehr geltend machen kann.
 
 ## § 560
 <!-- {"label":"§ 560","id":"NOR12020706","since":"1958-06-01","amended_by":"BGBl. Nr. 257/1957"} -->
@@ -4163,29 +4152,26 @@ In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen 
 (2) Aufkündigungen, welche diesen Vorschriften nicht entsprechen oder bei einem unzuständigen Gerichte angebracht werden, sind, falls nicht der vorhandene Mangel gemäß §. 84 behoben werden kann, von amtswegen durch Beschluss zurückzuweisen.
 
 ## § 563
-<!-- {"label":"§ 563","id":"NOR12020709","since":"1898-01-01"} -->
+<!-- {"label":"§ 563","id":"NOR40105063","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 563.
-(1) Damit eine gerichtliche Aufkündigung für den nächstfolgenden Termin wirksam sei, muss sie vor Ablauf der im §. 560, Z 1 und 2, bestimmten Fristen bei Gericht angebracht und zugestellt sein. Aufkündigungen, welche erst nach Ablauf dieser Fristen angebracht werden, sind von amtswegen durch Beschluss zurückzuweisen.
-(2) Vor Beginn der vertragsmäßigen oder gesetzlichen Aufkündigungsfrist angebrachte Aufkündigungen dürfen aus diesem Grunde allein nicht zurückgewiesen werden.
+§ 563. (1) Eine gerichtliche Aufkündigung muss vor Beginn der für den darin genannten Kündigungstermin gemäß § 560 Abs. 1 Z 1 und 2 einzuhaltenden Kündigungsfrist bei Gericht angebracht werden. Nach Fristbeginn angebrachte Aufkündigungen sind von Amts wegen durch Beschluss zurückzuweisen. Hingegen sind vor Fristbeginn angebrachte Aufkündigungen dem Gegner auch dann zuzustellen, wenn die Zustellung nicht mehr vor Beginn der Kündigungsfrist bewirkt werden kann.
+(2) Eine gerichtliche Aufkündigung ist für den darin genannten Kündigungstermin wirksam, wenn sie dem Gegner vor Beginn der für diesen Kündigungstermin gemäß § 560 Abs. 1 Z 1 und 2 einzuhaltenden Kündigungsfrist zugestellt wird oder wenn der Gegner bei verspäteter Zustellung gegen sie keine Einwendungen erhebt oder die Verspätung nicht rügt. Wenn der Gegner die Verspätung aber rügt, ist die Aufkündigung für den ersten späteren Kündigungstermin wirksam, für den die Frist zum Zeitpunkt ihrer Zustellung noch offen war.
 
 ## § 564
-<!-- {"label":"§ 564","id":"NOR12020710","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 564","id":"NOR40105064","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 564.
-(1) Der über die Aufkündigung vom Gerichte an den Gegner der aufkündigenden Partei gemäß §. 562 erlassene Auftrag ist dem Gegner unter Mittheilung eines Exemplares des Schriftsatzes oder einer Protokollsabschrift nach den für die Zustellung von Klagen maßgebenden Vorschriften unverzüglich zuzustellen.
-(2) Erfolgt dennoch die Zustellung in den Fällen des §. 560 Z 1 und 2 erst nach Ablauf der daselbst bestimmten Kündigungsfristen, so ist die Aufkündigung dennoch wirksam, wenn gegen den gerichtlichen Auftrag binnen der dazu anberaumten Frist Einwendungen nicht angebracht werden.
+**§. 564.**
+Der über die Aufkündigung vom Gerichte an den Gegner der aufkündigenden Partei gemäß §. 562 erlassene Auftrag ist dem Gegner unter Mittheilung eines Exemplares des Schriftsatzes oder einer Protokollsabschrift nach den für die Zustellung von Klagen maßgebenden Vorschriften unverzüglich zuzustellen.
 
 ## § 567
-<!-- {"label":"§ 567","id":"NOR12039903","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
+<!-- {"label":"§ 567","id":"NOR40105065","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Auftrag zur Übergabe oder Übernahme des
-Bestandgegenstandes.
-§. 567.
+**Auftrag zur Übergabe oder Übernahme des Bestandgegenstandes.**
+**§. 567.**
 (1) Bei Bestandverträgen, welche ohne vorhergegangene Aufkündigung nach Ablauf einer bestimmten Zeit erlöschen, kann jede Partei noch vor Ablauf der Bestandzeit eine gerichtliche Verfügung beantragen, mittels welcher dem Gegner aufgetragen wird, den Bestandgegenstand zur bestimmten Zeit bei sonstiger Execution zu übergeben oder zu übernehmen, oder gegen diesen Auftrag binnen vier Wochen Einwendungen bei Gericht anzubringen.
 (2) Wenn das Bestandverhältnis für mehr als sechs Monate eingegangen ist, kann dieser Antrag nur in den letzten sechs Monaten gestellt werden.
-(3) Die Bestimmung des §. 564 Absatz 1 ist auch auf die Zustellung solcher Anträge anzuwenden.
-(4) Bedarf es zur Aufhebung des Bestandvertrages einer Aufkündigung, so kann der Anspruch auf Übergabe oder Übernahme des Bestandgegenstandes schon vor Ablauf der Kündigungsfrist mittels Klage geltend gemacht und auch die Kündigung mit der Klage verbunden werden.
+(3) Die Bestimmung des §. 564 ist auch auf die Zustellung solcher Anträge anzuwenden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 30/2009)
 
 ## § 568
 <!-- {"label":"§ 568","id":"NOR12020714","since":"1898-01-01"} -->
@@ -4219,10 +4205,10 @@ Die in den §§. 560 bis 569 festgesetzten Fristen können nicht verlängert wer
 (4) Bleibt eine der Parteien nach rechtzeitig erhobenen Einwendungen von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
 
 ## § 572
-<!-- {"label":"§ 572","id":"NOR12020718","since":"1898-01-01"} -->
+<!-- {"label":"§ 572","id":"NOR40105066","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-§. 572.
-In dem das Verfahren über Einwendungen erledigenden Urtheile ist auszusprechen, ob und inwieweit die Aufkündigung oder der nach §. 567 erlassene Auftrag als wirksam erkannt oder aufgehoben wird, sowie ob und wann der Beklagte verpflichtet ist, den Bestandgegenstand zu übergeben oder zu übernehmen.
+**§. 572.**
+In dem das Verfahren über Einwendungen erledigenden Urtheile ist auszusprechen, ob und inwieweit und – bei Behauptung verspäteter Zustellung – zu welchem Termin die Aufkündigung oder der nach §. 567 erlassene Auftrag als wirksam erkannt oder aufgehoben wird, sowie ob und wann der Beklagte verpflichtet ist, den Bestandgegenstand zu übergeben oder zu übernehmen.
 
 ## § 573
 <!-- {"label":"§ 573","id":"NOR12020719","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -4723,6 +4709,17 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (5) Art. II Z 51 und 52 (§§ 357, 359 ZPO) ist anzuwenden, wenn der Auftrag zur Gutachtenserstattung nach dem 31. Dezember 2002 erteilt worden ist.
 (6) Art. II Z 75 (§ 502 ZPO) und Art. III Z 5 und Z 6 (§§ 44 Abs. 1, 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung zweiter Instanz nach dem 31. Dezember 2002 liegt.
 (Anm.: Abs. 7 bis 10 betreffen andere Rechtsvorschriften)
+
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR40105117","since":"2009-04-01"} -->
+
+**Artikel XIV**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 30/2009, zu den §§ 252, 520 und 521a, RGBl. Nr. 113/1895)**
+(1) Die Art. I, II, III, VIII und Art. X dieses Bundesgesetzes treten, soweit nichts anderes angeordnet ist, mit 1. April 2009 in Kraft.
+(2) Art. III Z 15 und 16 (§§ 521, 521a ZPO) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt. Art. III Z 10 (§ 252 ZPO) tritt mit 1. Juli 2009 in Kraft; § 252 Abs. 2 erster Satz und Abs. 3 ZPO sind auf Anträge anzuwenden, die nach dem 30. Juni 2009 bei Gericht eingelangt sind.
+(Anm.: Abs. 3 betrifft andere Rechtsvorschrfiten)
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR40057970","since":"2005-01-01"} -->

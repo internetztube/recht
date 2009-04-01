@@ -708,12 +708,13 @@ Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu e
 (3) Wenn hienach die Zustellung einer schriftlichen Ausfertigung nicht zu erfolgen hat, begründet die mündliche Verkündung die Wirkung der Zustellung.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12020988","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+<!-- {"label":"§ 65","id":"NOR40105067","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Recurs.
-§. 65.
+**Recurs.**
+**§. 65.**
 (1) Wider die im Executionsverfahren ergehenden gerichtlichen Beschlüsse ist das Rechtsmittel des Recurses zulässig, soweit das gegenwärtige Gesetz dieselben weder für unanfechtbar erklärt, noch ein abgesondertes Rechtsmittel wider sie versagt.
 (2) § 517 ZPO gilt nicht für die Exekution auf das unbewegliche Vermögen, für Beschlüsse, mit denen über die Bewilligung, Einstellung, Aufschiebung oder Fortsetzung der Exekution, eine Geldstrafe oder eine Haft entschieden wird, sowie für die im § 402 aufgezählten Beschlüsse.
+(3) § 521a ZPO ist – soweit es sich nicht um Entscheidungen über die Kosten des Exekutionsverfahrens handelt oder soweit in diesem Gesetz nichts anderes angeordnet ist – nicht anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40021409","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -786,16 +787,6 @@ Ersuchen an eine Behörde.
 **Executionsacten.**
 **§. 73.**
 Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
-
-## § 73a
-<!-- {"label":"§ 73a","id":"NOR12038463","since":"1996-05-01"} -->
-
-Elektronische Einsicht in Geschäftsbehelfe des
-Exekutionsverfahrens
-§ 73a. (1) Der Bundesminister für Justiz hat nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch die Geschäftsbehelfe des Exekutionsverfahrens, insbesondere die Namensverzeichnisse, die Register über Pfändungen und die Listen der Vermögensverzeichnisse, zu bestimmen, in die Rechtsanwälte, Notare und Körperschaften des öffentlichen Rechts mittels automationsunterstützter Datenübermittlung Einsicht nehmen dürfen, wenn sie die auf diese Weise erlangten Daten zur Einleitung eines Rechtsstreites oder einer Exekution, zur Geltendmachung von Einwendungen gegen eine bereits eingeleitete Exekution oder sonst zur Führung eines gerichtlichen Verfahrens benötigen.
-(2) Die Einsicht ist nach Maßgabe der technischen Möglichkeiten für den Sprengel eines Bezirksgerichts oder eines Landesgerichts oder bundesweit zu ermöglichen.
-(3) Die nähere Vorgangsweise bei dieser elektronischen Einsicht ist durch Verordnung des Bundesministers für Justiz zu regeln.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40058039","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
@@ -4479,6 +4470,13 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 
 **Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 82/2008**
 § 411. § 290a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
+
+## § 412
+<!-- {"label":"§ 412","id":"NOR40105068","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur ZVN 2009**
+§ 412. (1) § 65 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt.
+(2) Die Aufhebung des § 73a tritt mit 1. April 2009 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
