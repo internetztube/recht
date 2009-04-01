@@ -239,12 +239,12 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (4) Im Finanzplan ist die Rücklage und deren Dotierung entsprechend vorzusehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40020507","since":"2002-04-01"} -->
+<!-- {"label":"§ 21","id":"NOR40104878","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
 
 **Amtshilfe**
 § 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger, soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind.
-(2) Die Gerichte, der Bundesminister für Finanzen im Rahmen seiner Aufgaben nach den in § 2 genannten Bundesgesetzen, die Oesterreichische Nationalbank im Rahmen ihrer bundesgesetzlichen Aufgaben sowie ihrer Aufgaben im Rahmen des Europäischen Systems der Zentralbanken (ESZB), die Übernahmekommission sowie das zuständige Börseunternehmen nach dem BörseG arbeiten mit der FMA in wechselseitiger Hilfeleistung zusammen.
-(3) Eine Amtshilfeleistung der FMA an Organe der Finanzverwaltung, insbesondere gemäß § 158 Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, findet nicht statt.
+(2) Die Gerichte, der Bundesminister für Finanzen im Rahmen seiner Aufgaben nach den in § 2 genannten Bundesgesetzen, die Oesterreichische Nationalbank im Rahmen ihrer bundesgesetzlichen Aufgaben sowie ihrer Aufgaben im Rahmen des Europäischen Systems der Zentralbanken (ESZB), die Übernahmekommission, die E-Control GmbH, die Bundeswettbewerbsbehörde sowie das zuständige Börseunternehmen nach dem BörseG arbeiten mit der FMA in wechselseitiger Hilfeleistung zusammen.
+(3) Eine Amtshilfeleistung der FMA an Organe der Finanzverwaltung, insbesondere gemäß § 158 Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, findet nicht statt.
 (4) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse gemäß § 2 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
 (5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
 (6) Die Oesterreichische Nationalbank kann sich zur Vornahme der ihr gemeinschaftsrechtlich übertragenen, in den Aufgabenbereich des Europäischen Systems der Zentralbanken (ESZB) fallenden Überprüfungen im Einvernehmen mit der FMA auch der Prüforgane der FMA bedienen, wenn hierdurch das Verfahren wesentlich vereinfacht oder beschleunigt wird oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
