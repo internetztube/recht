@@ -378,23 +378,30 @@ ab 1.1.2024: 57,60 Euro)
 (3) Auf seine Ansprüche und die allfällige Notwendigkeit der Bescheinigung ist der Sachverständige in der Ladung aufmerksam zu machen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40095142","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 39","id":"NOR40105075","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Bestimmung der Gebühr
-§ 39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen. Den im § 40 Abs. 1 Z 1 bis 3 genannten Personen ist der Gebührenantrag zur Äußerung binnen einer angemessenen, 14 Tage nicht übersteigenden Frist zu übermitteln.
+**Bestimmung der Gebühr**
+§39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen.
+(1a) Den Parteien (§40 Abs.1) ist Gelegenheit zur Äußerung zum Gebührenantrag zu geben. Wird die Äußerungsmöglichkeit schriftlich eingeräumt, so ist eine angemessene Frist von mindestens sieben, im Regelfall jedoch 14 Tagen festzusetzen.
 (2) Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
-(3) Der Beschluß, mit dem die Gebühr bestimmt oder über die Gewährung eines Vorschusses entschieden wird, ist zu begründen. Haben die im § 40 Abs. 1 Z 1 bis 3 genannten Personen gegen die Bestimmung der Gebühr in der vom Sachverständigen beantragten Höhe keine Einwendungen erhoben, so kann das Gericht, wenn es die Gebühr in dieser Höhe bestimmt, zur Begründung des Beschlusses auf den diesen Personen zugestellten Gebührenantrag verweisen.
-(4) Hat der Sachverständige seine Gebühr nach § 34 Abs. 1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach § 42 Abs. 1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach § 42 Abs. 1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach § 34 Abs. 2 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
+(3) Werden gegen die antragsgemäße Bestimmung der Gebühr keine Einwendungen erhoben oder verzichten die nach Abs.1a zu verständigenden Parteien auf Einwendungen, so kann das Gericht, wenn es keine Bedenken gegen die Höhe der Gebühren hegt,
+- 1. ohne Beschlussfassung die Auszahlung der verzeichneten Gebühren anordnen; oder
+- 2. bei Beschlussfassung in antragsgemäßer Höhe zur Begründung des Beschlusses auf den diesen Parteien zugestellten Gebührenantrag verweisen.
+Soll eine Person zur endgültigen Tragung der nach Z1 ausgezahlten Gebühren verpflichtet werden, die zuvor nicht gemäß Abs.1a gehört wurde und Einwendungen gegen die Gebühren erhebt, so sind die Gebühren nachträglich beschlussmäßig zu bestimmen.
+(4) Hat der Sachverständige seine Gebühr nach §34 Abs.1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach §42 Abs.1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach §42 Abs.1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach §34 Abs.2 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40095143","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40105076","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Zustellung
-§ 40. (1) Der Beschluss, mit dem die Gebühr bestimmt wird, ist zuzustellen
-- 1. in Zivilsachen den Parteien;
-- 2. in Strafsachen der Anklagevertretung mit Ausnahme der Staatsanwaltschaft sowie jenen Personen, gegen die sich das Verfahren richtet;
-- 3. in Zivil- und Strafsachen den Revisorinnen und Revisoren, wenn die Gebühr nicht zur Gänze aus einem bereits erlegten Vorschuss bezahlt werden kann oder nach § 34 Abs. 1 oder § 37 Abs. 2 bestimmt worden ist;
-- 4. den Sachverständigen.
+**Zustellung**
+§ 40. (1) Der Beschluss, mit dem die Gebühr bestimmt wird, ist den Parteien zuzustellen. Parteien sind folgende Personen:
+- 1. in Zivilsachen die Verfahrensparteien;
+- 2. in Strafsachen die Anklagevertretung mit Ausnahme der Staatsanwaltschaft sowie jene Personen, gegen die sich das Verfahren richtet;
+- 3. in Zivil- und Strafsachen die Revisorinnen und Revisoren, es sei denn,
+  - a. die Gebühr kann zur Gänze aus einem bereits erlegten Vorschuss bezahlt werden, oder
+  - b. die Sachverständigen haben nach § 34 Abs. 1 oder § 37 Abs. 2 wirksam auf Auszahlung aus Amtsgeldern verzichtet oder
+  - c. der nach Abschluss der Tätigkeit verzeichnete Gebührenbetrag übersteigt nicht 200 Euro;
+- 4. die Sachverständigen.
 (2) Der Beschluß über die Gewährung eines Vorschusses ist nur dem Sachverständigen zuzustellen.
 
 ## § 41
@@ -406,12 +413,12 @@ Rechtsmittel
 (3) Parteien, die nicht durch einen Rechtsanwalt vertreten oder verteidigt sind, können Rechtsmittel oder Rechtsmittelbeantwortungen auch mündlich zu Protokoll erklären; ihre schriftlichen Rechtsmittel oder Rechtsmittelbeantwortungen bedürfen nicht der Unterschrift eines Rechtsanwalts. Ein Kostenersatz findet nicht statt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12037755","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 42","id":"NOR40105077","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Zahlung. Zurückzahlung
-§ 42. (1) Bei der Bestimmung der Sachverständigengebühren nach § 34 Abs. 1 oder § 37 Abs. 2 hat das Gericht, soweit die Zahlung nicht aus einem erliegenden. Kostenvorschuß erfolgen kann, unter sinngemäßer Anwendung des § 2 Abs. 1 GEG 1962, BGBl. Nr. 288, auszusprechen, welche Partei zur Bezahlung der Gebühren an den Sachverständigen verpflichtet ist. Gegen diesen Beschluß ist der Rekurs zulässig. Ersucht der Sachverständige um die Einhebung des durch einen erliegenden Kostenvorschuß nicht gedeckten Betrags, so ist dieser nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften für den Sachverständigen einzubringen. In den Fällen des § 34 Abs. 2 erster Satz sind dem Sachverständigen die Gebühren, soweit die Zahlung nicht aus einem erliegenden Kostenvorschuß erfolgen kann, aus den Amtsgeldern des Gerichtes zu zahlen. Die Gebühr ist dem Sachverständigen nach Eintritt der Rechtskraft des Beschlusses, mit dem sie bestimmt worden ist, kostenfrei zu zahlen. In den Fällen des § 34 Abs. 2 erster Satz kann der Sachverständige auch verlangen, daß ihm die Gebühr vor Eintritt der Rechtskraft dieses Beschlusses gezahlt wird.
+**Zahlung. Zurückzahlung**
+§ 42. (1) Bei der Bestimmung der Sachverständigengebühren nach § 34 Abs. 1 oder § 37 Abs. 2 hat das Gericht, soweit die Zahlung nicht aus einem erliegenden Kostenvorschuß erfolgen kann, unter sinngemäßer Anwendung des § 2 Abs. 1 GEG 1962, BGBl. Nr. 288, auszusprechen, welche Partei zur Bezahlung der Gebühren an den Sachverständigen verpflichtet ist. Gegen diesen Beschluß ist der Rekurs zulässig. Ersucht der Sachverständige um die Einhebung des durch einen erliegenden Kostenvorschuß nicht gedeckten Betrags, so ist dieser nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften für den Sachverständigen einzubringen. In den Fällen des § 34 Abs. 2 erster Satz sind dem Sachverständigen die Gebühren, soweit die Zahlung nicht aus einem erliegenden Kostenvorschuß erfolgen kann, aus den Amtsgeldern des Gerichtes zu zahlen. Die Gebühr ist dem Sachverständigen – außer im Fall des § 39 Abs. 3 Z 1 – nach Eintritt der Rechtskraft des Beschlusses, mit dem sie bestimmt worden ist, kostenfrei zu zahlen. In den Fällen des § 34 Abs. 2 erster Satz kann der Sachverständige auch verlangen, daß ihm die Gebühr vor Eintritt der Rechtskraft dieses Beschlusses gezahlt wird.
 (2) Wird die zunächst bestimmte Gebühr durch eine Rechtsmittelentscheidung erhöht, so ist der Mehrbetrag dem Sachverständigen kostenfrei nachzuzahlen.
-(3) Wird die Gebühr vor ihrer rechtskräftigen Bestimmung gezahlt und durch eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Sachverständigen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Sachverständige den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er vom Gericht (vom Vorsitzenden) unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Sachverständigen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
+(3) Wird die Gebühr vor ihrer rechtskräftigen Bestimmung gezahlt und durch einen nachträglichen Beschluss oder eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Sachverständigen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Sachverständige den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er vom Gericht (vom Vorsitzenden) unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Sachverständigen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40095145","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -858,22 +865,23 @@ Anm. 6: ab 1.7.2007: 22,70 €
 ab 1.1.2024: 32,90 Euro)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40095146","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 52","id":"NOR40105078","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-Besonderheiten im Ermittlungsverfahren der
-Staatsanwaltschaft (§ 103 Abs. 2 StPO)
+**Besonderheiten im Ermittlungsverfahren der Staatsanwaltschaft (§ 103 Abs. 2 StPO)**
 § 52. (1) Die Bestimmungen des III. Abschnitts sind auf von der Staatsanwaltschaft gemäß § 126 Abs. 3 StPO bestellte Sachverständige mit der Maßgabe anzuwenden, dass an Stelle des Gerichts außer in Ansehung des Gebührenbestimmungsverfahrens die Staatsanwaltschaft tritt, vor der die Beweisaufnahme stattgefunden hat.
-(2) Die Staatsanwaltschaft hat der Revisorin oder dem Revisor sowie jenen Personen, gegen die sich das Verfahren richtet, den Gebührenantrag zur Äußerung binnen einer angemessenen, 14 Tage nicht übersteigenden Frist zu übermitteln. Davor kann die Staatsanwaltschaft die Sachverständigen auffordern, sich über Umstände, die zur Prüfung des Gebührenanspruchs maßgeblich sind, zu äußern und innerhalb einer bestimmten Frist noch fehlende Bestätigungen über ihren Aufwand vorzulegen.
+(2) Die Staatsanwaltschaft hat der Revisorin oder dem Revisor, wenn der nach Abschluss der Tätigkeit verzeichnete Gebührenbetrag 200 Euro überschreitet, sowie jenen Personen, gegen die sich das Verfahren richtet, Gelegenheit zur Äußerung zum Gebührenantrag zu geben; § 39 Abs. 1a gilt sinngemäß. Davor kann die Staatsanwaltschaft die Sachverständigen auffordern, sich über Umstände, die zur Prüfung des Gebührenanspruchs maßgeblich sind, zu äußern und innerhalb einer bestimmten Frist noch fehlende Bestätigungen über ihren Aufwand vorzulegen.
 (3) Werden innerhalb der Frist keine Einwendungen erhoben oder verzichten die in Abs. 2 genannten Personen auf Einwendungen, und hegt die Staatsanwaltschaft selbst keine Bedenken gegen die Höhe der Gebühren, ordnet sie die Auszahlung der verzeichneten Gebühren aus Amtsgeldern an. Andernfalls stellt sie bei dem für das Ermittlungsverfahren zuständigen Gericht den Antrag auf Bestimmung der Gebühr (§§ 39 ff; § 101 StPO). Das Gericht kann von einer neuerlichen Zustellung des Gebührenantrags an die in Abs. 2 genannten Personen absehen.
 (4) Auf Antrag kann die Staatsanwaltschaft einen angemessenen Vorschuss auszahlen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40095147","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 53","id":"NOR40105079","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
 
-IV. ABSCHNITT
-Dolmetscher
-Umfang. Geltendmachung und Bestimmung der Gebühr
-§ 53. (1) Auf den Umfang, die Geltendmachung und Bestimmung der Gebühr der Dolmetscherinnen und Dolmetscher sind die §§ 24 bis 34, 36, 37 Abs. 2, 38 bis 42 und 52 sinngemäß anzuwenden; § 34 Abs. 3 Z 1 bis 3 mit der Maßgabe, dass für schriftliche Übersetzungen je nach konkret erforderlichem Ausbildungsgrad Gebührenrahmen von 1,40 bis 1,60 Euro (Z 1), von 1,50 bis 1,70 Euro (Z 2) und von 1,60 bis 1,80 Euro je Zeile anzuwenden sind, wobei als Zeile 55 Anschläge (einschließlich Leerzeichen) der Übersetzung gelten.
+**IV. ABSCHNITT**
+**Dolmetscher**
+**Umfang. Geltendmachung und Bestimmung der Gebühr**
+§ 53. (1) Für den Umfang, die Geltendmachung und die Bestimmung der Gebühr der Dolmetscherinnen und Dolmetscher gelten die §§ 24 bis 34, 36, 37 Abs. 2, 38 bis 42 und 52 mit folgenden Besonderheiten sinngemäß:
+- 1. für die Zwecke des § 34 Abs. 3 Z 1 bis 3 sind für schriftliche Übersetzungen je nach konkret erforderlichem Ausbildungsgrad Gebührenrahmen von 1,40 bis 1,60 Euro (Z 1), von 1,50 bis 1,70 Euro (Z 2) und von 1,60 bis 1,80 Euro je Zeile anzuwenden, wobei als Zeile 55 Anschläge (einschließlich Leerzeichen) der Übersetzung gelten;
+- 2. § 38 Abs. 1 ist mit der Maßgabe anzuwenden, dass die Gebühr für die Tätigkeit an einem Verhandlungs- oder Vernehmungstag jeweils an dessen Ende geltend gemacht werden kann.
 (2) Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
 
 ## § 54
@@ -979,6 +987,17 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 (Anm.: Z 3 Inkrafttretensbestimmung)
 - 4. Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten der betreffenden Bestimmung in Wirksamkeit gesetzt werden.
 - 5. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR40105118","since":"2009-04-01"} -->
+
+**Artikel XIV**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 30/2009, zu den §§ 39, 40, 42, 52 und 53, BGBl. Nr. 136/1975)**
+(1) Die Art. I, II, III, VIII und Art. X dieses Bundesgesetzes treten, soweit nichts anderes angeordnet ist, mit 1. April 2009 in Kraft.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschrift)
+(3) Art. X (§§ 39 Abs. 1, 1a und 3, 40 Abs. 1, 42 Abs. 1 und 3, 52 Abs. 2 und 53 Abs. 1 GebAG) ist auf alle Anträge anzuwenden, mit denen nach dem 31. März 2009 Gebührenansprüche geltend gemacht werden.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40095150","since":"2007-12-29"} -->
