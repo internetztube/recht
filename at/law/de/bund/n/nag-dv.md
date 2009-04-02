@@ -21,9 +21,9 @@ language_status: "official"
 §1. Aufenthaltstitel (§8 Abs.1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr.1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr.L157 vom 15.06.2002S. 1, erteilt und sind nach dem Muster der Anlage A (Anm.: Anlage nicht darstellbar) auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40093163","since":"2008-01-01","amended_by":"BGBl. II Nr. 385/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40104996","since":"2009-04-02","amended_by":"BGBl. II Nr. 97/2009"} -->
 
-Aufenthaltszwecke
+**Aufenthaltszwecke**
 § 2. (1) Eine Niederlassungsbewilligung kann nur für folgende Aufenthaltszwecke erteilt werden:
 - 1. „Schlüsselkraft“ (§ 8 Abs. 2 Z 1 NAG);
 - 2. „ausgenommen Erwerbstätigkeit“ (§ 8 Abs. 2 Z 2 NAG);
@@ -41,7 +41,7 @@ Aufenthaltszwecke
 - 8. „Sozialdienstleistender“ (§ 66 NAG);
 - 9. „Forscher“ (§ 67 NAG);
 - 10. „Familiengemeinschaft“ (§ 69 NAG);
-- 11. „Humanitäre Gründe“ (§ 72 NAG).
+- 11. „§ 69a NAG“ (§ 69a NAG).
 (3) Der Bezeichnung der Aufenthaltstitel „Niederlassungsbewilligung“ und „Aufenthaltsbewilligung“ sind der jeweilige Aufenthaltszweck (Abs. 1 oder 2) und eine diesem entsprechende Information über den Zugang zum Arbeitsmarkt beizufügen.
 (4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist – unbeschadet des Abs. 5 – an Stelle der Information über den Zugang zum Arbeitsmarkt ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
 (5) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“, die vom Inhaber
@@ -83,19 +83,19 @@ abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenfüh
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40086214","since":"2007-01-09","amended_by":"BGBl. II Nr. 8/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40104997","since":"2009-04-02","amended_by":"BGBl. II Nr. 97/2009"} -->
 
-Urkunden und Nachweise für alle Aufenthaltstitel
-§ 7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§ 8 und 9 – folgende Urkunden und Nachweise anzuschließen:
-- 1. Kopie des gültigen Reisedokuments (§ 2 Abs. 1 Z 2 und 3 NAG);
+**Urkunden und Nachweise für alle Aufenthaltstitel**
+§7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§8 und 9 – folgende Urkunden und Nachweise anzuschließen:
+- 1. Kopie des gültigen Reisedokuments (§2 Abs.1 Z2 und 3 NAG);
 - 2. Geburtsurkunde oder ein dieser gleichzuhaltendes Dokument (nur bei Erstanträgen);
 - 3. aktuelles Lichtbild des Antragstellers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
 - 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde;
 - 5. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandrechtliche Vorverträge oder Eigentumsnachweise;
-- 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§ 11 Abs. 2 Z 3 NAG);
-- 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung.
-(2) Beruft sich der Antragsteller betreffend Abs. 1 Z 5, 6 oder 7 auf Leistungen eines verpflichteten Dritten, so ist jeweils ein Nachweis dieser Leistung durch den Dritten anzuschließen.
-(3) Im Fall des erstmaligen Antrags eines Kindes nach § 23 Abs. 4 NAG binnen sechs Monaten nach der Geburt (§ 21 Abs. 2 Z 4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG), das Erfordernis der Vorlage der Kopie des gültigen Reisedokuments (Abs. 1 Z 1).
+- 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§11 Abs.2 Z3 NAG);
+- 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung oder Patenschaftserklärung.
+(2) Beruft sich der Antragsteller betreffend Abs.1 Z5, 6 oder 7 auf Leistungen eines verpflichteten Dritten, so ist jeweils ein Nachweis dieser Leistung durch den Dritten anzuschließen.
+(3) Im Fall des erstmaligen Antrags eines Kindes nach §23 Abs.4 NAG binnen sechs Monaten nach der Geburt (§21 Abs.2 Z4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§2 Abs.1 Z2 und 3 NAG), das Erfordernis der Vorlage der Kopie des gültigen Reisedokuments (Abs.1 Z1).
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40073047","since":"2006-01-01"} -->
@@ -263,10 +263,11 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 § 12. Die §§ 6 bis 9 sind auf Verfahren, die vor dem In-Kraft-Treten dieser Verordnung bereits anhängig waren, aber noch nicht rechtskräftig entschieden worden sind, nicht anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40093164","since":"2007-12-22","amended_by":"BGBl. II Nr. 385/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40104998","since":"2009-04-02","amended_by":"BGBl. II Nr. 97/2009"} -->
 
-§ 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
-(2) § 2 Abs. 4 und 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 385/2007, tritt mit 1. Jänner 2008 in Kraft.
+§13. (1) Diese Verordnung tritt am 1.Jänner 2006 in Kraft.
+(2) §2 Abs.4 und 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl.II Nr.385/2007, tritt mit 1.Jänner 2008 in Kraft.
+(3) Die §§2 Abs.1 Z11 sowie 7 Abs.1 Z7 in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl.II Nr.97/2009, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073053","since":"2006-01-01"} -->
