@@ -462,6 +462,19 @@ bestimmt sind, sind verboten.
 - 2. als Prozesslösungsmittel in geschlossenen chemischen Anwendungen für Chlorierungsreaktionen oder
 - 3. zur Herstellung von 1,3,5-Trinitro-2,4,6-triaminobenzol (TATB).
 
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40101932","since":"2009-04-03"} -->
+
+**Quecksilber**
+§ 18b. (1) Das Inverkehrsetzen von Quecksilber (CAS-Nr. 7439-97-6) in
+- 1. Fieberthermometern und
+- 2. anderen zum Verkauf an die breite Öffentlichkeit bestimmten Messinstrumenten (zB Manometer, Barometer, Sphygmomanometer, andere Thermometer als Fieberthermometer)
+ist verboten.
+(2) Das Verbot des Inverkehrsetzens gemäß Abs. 1 gilt jedoch nicht
+- 1. für Messinstrumente gemäß Abs. 1 Z 2 (einschließlich Barometern), die am 3. Oktober 2007 älter als 50 Jahre waren, und
+- 2. bis zum 3. Oktober 2009 für Barometer, die nicht unter Z 1 fallen.
+(3) Die Verbote und Beschränkungen der Abs. 1 und 2 gelten nicht für jene quecksilberhaltigen Geräte, die entweder bereits in Verwendung sind oder als gebraucht verkauft werden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40045995","since":"2003-08-01"} -->
 
