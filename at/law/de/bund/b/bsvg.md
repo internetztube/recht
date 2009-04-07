@@ -5182,6 +5182,15 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 2. im § 136 Abs. 6 in der am 30. September 2000 in Geltung gestandenen Fassung der Ausdruck „1 412,41 €“ jeweils durch den Ausdruck „1 415,14 €“.
 (2) Die in Abs. 1 Z 1 und 2 jeweils zweitgenannten Beträge sind erstmals ab 1. Jänner 2010 mit dem Anpassungsfaktor (§ 45) zu vervielfachen.
 
+## § 316
+<!-- {"label":"§ 316","id":"NOR40105295","since":"2009-04-07","amended_by":"BGBl. I Nr. 33/2009"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 33/2009**
+§ 316. (1) Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 2009 § 149d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2009;
+- 2. rückwirkend mit 1. Juli 2007 § 307 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2009;
+(2) § 149d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2009 ist auf Versicherungsfälle anzuwenden, die nach dem 31. Dezember 2006 eingetreten sind.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
