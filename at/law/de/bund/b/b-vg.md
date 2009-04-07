@@ -1776,7 +1776,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40094653","since":"2008-01-05","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 151","id":"NOR40105272","since":"2009-04-07","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1850,6 +1850,7 @@ Art.51a in der Fassung des Bundesgesetzes BGBl.I Nr.100/2003 ist bis zum Ablauf 
 - 4. Am 1.Juli 2008 beim unabhängigen Bundesasylsenat anhängige Verfahren sind vom Asylgerichtshof weiterzuführen. Beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof anhängige Verfahren über Beschwerden gegen Bescheide des unabhängigen Bundesasylsenates sind von diesen mit der Maßgabe weiterzuführen, dass als belangte Behörde der Asylgerichtshof gilt.
 - 5. Ab dem 28.November 2007 ist in Verfahren, die beim unabhängigen Bundesasylsenat anhängig sind, eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht mehr zulässig. Beim Verwaltungsgerichtshof bereits anhängige Verfahren wegen Verletzung der Entscheidungspflicht durch den unabhängigen Bundesasylsenat gelten mit Ablauf des 30.Juni 2008 als eingestellt; die Verfahren, auf die sich die Beschwerde wegen Verletzung der Entscheidungspflicht bezieht, sind vom Asylgerichtshof weiterzuführen.
 (40) Art.27 Abs.2, Art.92 Abs.2, Art.122 Abs.5, Art.134 Abs.4 und 5 sowie Art.147 Abs.4 erster Satz und Abs.5 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.2/2008 treten mit Beginn der XXIV. Gesetzgebungsperiode in Kraft. Auf Personen, die am Beginn der XXIV. Gesetzgebungsperiode bereits eine Funktion im Sinne des Art.92 Abs.2, Art.122 Abs.5, Art.134 Abs.4 und 5 sowie Art.147 Abs.4 erster Satz und Abs.5 ausüben, sind diese Bestimmungen in der bis zu diesem Zeitpunkt geltenden Fassung weiterhin anzuwenden.
+(41) Art.28 Abs.4, in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.31/2009, tritt mit 1.April 2009 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
