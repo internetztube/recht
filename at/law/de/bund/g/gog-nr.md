@@ -1258,11 +1258,12 @@ Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Nationalra
 Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordneten (§ 26) geändert werden. Solche Anträge sind nach Durchführung der ersten Lesung einer Ausschußberatung zu unterziehen. Der Ausschuß hat schriftlich Bericht zu erstatten, worauf die zweite Lesung im Nationalrat und frühestens 24 Stunden nach Abschluß der zweiten Lesung die dritte Lesung stattfindet. Im übrigen gelten die Bestimmungen des § 82 Abs. 2 Z. 2.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12008382","since":"1975-10-01"} -->
+<!-- {"label":"§ 109","id":"NOR40105279","since":"2009-04-07","amended_by":"BGBl. I Nr. 31/2009"} -->
 
 § 109
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
 (2) Mit Inkrafttreten dieses Bundesgesetzes verliert das Bundesgesetz vom 6. Juli 1961, BGBl. Nr. 178, betreffend die Geschäftsordnung des Nationalrates, seine Wirksamkeit.
+(3) § 8 Abs. 3, § 21 Abs. 1a, § 28b Abs. 2 bis 5, § 95 Abs. 5, § 96 Abs. 1 bis 4 und § 100 Abs. 1 Ziffer 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2009, treten mit 1. April 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12016416","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
