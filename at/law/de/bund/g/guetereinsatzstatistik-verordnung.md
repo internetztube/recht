@@ -62,12 +62,12 @@ Erhebungsgegenstände und -merkmale
 - 2. alle übrigen Merkmale durch Befragung der statistischen Einheiten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40042541","since":"2003-07-30"} -->
+<!-- {"label":"§ 6","id":"NOR40105532","since":"2009-04-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
 **Auskunftspflicht**
 § 6. (1) Bei der Befragung gemäß § 5 Abs. 2 besteht Auskunftspflicht gemäß § 9 Bundesstatistikgesetz 2000 über
-- 1. Betriebe (§ 3 Abs. 1 Z 1) und Betriebe gewerblicher Art (§ 3 Abs. 1 Z 3) mit durchschnittlich mehr als 19 Beschäftigten und einer Wirtschaftsleistung von mehr als 7,49 Millionen Euro in der Berichtsperiode,
-- 2. alle Betriebe von Mehrbetriebsunternehmen (§ 3 Abs. 3) mit durchschnittlich mehr als 19 Beschäftigten und einer Wirtschaftsleistung von mehr als 7,49 Millionen Euro in der Berichtsperiode,
+- 1. Betriebe (§ 3 Abs. 1 Z 1) und Betriebe gewerblicher Art (§ 3 Abs. 1 Z 3) mit durchschnittlich mehr als 19 Beschäftigten und einer Wirtschaftsleistung von 10 Millionen Euro und mehr in der Berichtsperiode,
+- 2. alle Betriebe von Mehrbetriebsunternehmen (§ 3 Abs. 3) mit durchschnittlich mehr als 19 Beschäftigten und einer Wirtschaftsleistung von 10 Millionen Euro und mehr in der Berichtsperiode,
 - 3. Arbeitsgemeinschaften (§ 3 Abs. 4) unabhängig von der Beschäftigtenzahl und Wirtschaftsleistung und
 - 4. alle während der Berichtsperiode neu gegründeten oder durch Umstrukturierung entstandenen Betriebe gemäß Z 1 und Mehrbetriebsunternehmen gemäß Z 2.
 (2) Die Auskunftspflicht gemäß Abs. 1 besteht:
@@ -75,7 +75,7 @@ Erhebungsgegenstände und -merkmale
 - 2. bei statistischen Einheiten gemäß Abs. 1 Z 4 für das Kalender- bzw. Wirtschaftsjahr ihrer Gründung oder Entstehung, in weiterer Folge gemäß Z 3,
 - 3. bei allen anderen statistischen Einheiten für die Berichtsperiode, in der die Voraussetzungen gemäß Abs. 1 Z 1 bzw. 2 vorliegen.
 (3) Die Bundesanstalt hat die durchschnittliche Beschäftigungszahl und die Wirtschaftsleistung gemäß Abs. 1 Z 1 und 2 auf Grundlage der Daten, die gemäß Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Konjunkturstatistik im Produzierenden Bereich (BGBl. II Nr. 210/2003) zuletzt erhoben worden sind, festzustellen. Als durchschnittliche Zahl der Beschäftigten gilt das arithmetische Mittel der Anzahl aus der Summe des in jedem Kalendermonat der Berichtsperiode tätigen Eigenpersonals (unabhängig vom Beschäftigungsausmaß die Gesamtzahl der selbständig und unselbständig Beschäftigten sowie Heimarbeiter) und Fremdpersonals; als Wirtschaftsleistung die Summe der in der Berichtsperiode abgesetzten Produktion sowie unternehmensinternen Lieferungen und Leistungen (ohne Handelswaren und den sonstigen nicht-industriellen Dienstleistungen) zu den in der Berichtsperiode geltenden Marktpreisen ohne Umsatzsteuer.
-(4) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie Personengesellschaften des Handelsrechts verpflichtet, die eine statistische Einheit, über die gemäß Abs. 1 und 2 Auskunftspflicht besteht, im eigenen Namen betreiben.
+(4) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften verpflichtet, die eine statistische Einheit, über die gemäß Abs. 1 und 2 Auskunftspflicht besteht, im eigenen Namen betreiben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40042542","since":"2003-07-30"} -->
@@ -84,10 +84,10 @@ Erhebungsgegenstände und -merkmale
 § 7. Die Bundesanstalt hat die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an die statistischen Einheiten zu sorgen, für die gemäß § 6 Auskunftspflicht besteht. Auf Verlangen sind die Erhebungsformulare auf elektronischem Weg zur Verfügung zu stellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40042543","since":"2003-07-30"} -->
+<!-- {"label":"§ 8","id":"NOR40105533","since":"2009-04-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
 **Mitwirkungspflicht der Auskunftspflichtigen**
-§ 8. (1) Die Auskunftspflichtigen gemäß § 6 Abs. 4 sind verpflichtet, die von der Bundesanstalt aufgelegten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und diese für die im Jahre 2002 abgelaufene Berichtsperiode bis zum 30. August 2003 und in der Folge bis zum 31. Mai des der Berichtsperiode folgenden Jahres der Bundesanstalt an die im Erhebungsformular angegebene Adresse zu übermitteln.
+§ 8. (1) Die Auskunftspflichtigen gemäß § 6 Abs. 4 sind verpflichtet, die von der Bundesanstalt aufgelegten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und diese für die im Jahr 2008 abgelaufene Berichtsperiode bis zum 30. Juni 2009 und in der Folge bis zum 31. Mai des der Berichtsperiode folgenden Jahres der Bundesanstalt an die im Erhebungsformular angegebene Adresse zu übermitteln
 (2) Die Bundesanstalt hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Wege erfolgen können.
 
 ## § 9
@@ -97,11 +97,11 @@ Erhebungsgegenstände und -merkmale
 § 9. Die Bundesanstalt hat die Auskunftspflichtigen über die Rechtsfolgen gemäß § 66 Bundesstatistikgesetz 2000 bei Verweigerung der Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40042545","since":"2003-07-30"} -->
+<!-- {"label":"§ 10","id":"NOR40105534","since":"2009-04-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
 **Publikation der Ergebnisse**
-§ 10. (1) Die Bundesanstalt hat die Ergebnisse der Gütereinsatzstatistik längstens neun Monate nach den im § 8 Abs. 1 festgelegten Einsendeterminen in der Gliederung nach Abteilungen gemäß Anhang zur Verordnung (EWG) Nr. 3696/93 (Güteransatz) sowie nach Abteilungen gemäß Anhang zur Verordnung (EWG) Nr. 3037/90 (Aktivitätsansatz) der Öffentlichkeit unentgeltlich im Internet zugänglich zu machen.
-(2) Gleichzeitig mit der Veröffentlichung gemäß Abs. 1 sind die Ergebnisse der Gütereinsatzstatistik nach der Gütergliederung gemäß Anhang zur Verordnung (EWG) Nr. 3696/93 in der elektronischen Datenbank gemäß § 30 Abs. 2 Bundesstatistikgesetz 2000 detailliert zu veröffentlichen.
+§ 10. (1) Die Bundesanstalt hat die Ergebnisse der Gütereinsatzstatistik längstens neun Monate nach dem im § 8 Abs. 1 festgelegten Termin in der Gliederung nach Abteilungen gemäß Anhang zur Verordnung (EG) Nr. 451/2008 (Güteransatz) sowie nach Abteilungen der ÖNACE 2008 (Aktivitätsansatz) der Öffentlichkeit unentgeltlich im Internet zugänglich zu machen.
+(2) Gleichzeitig mit der Veröffentlichung gemäß Abs. 1 sind die Ergebnisse der Gütereinsatzstatistik nach der Gütergliederung gemäß Anhang zur Verordnung (EG) Nr. 451/2008 in der elektronischen Datenbank gemäß § 30 Abs. 2 Bundesstatistikgesetz 2000 detailliert zu veröffentlichen.
 (3) Die Bundesanstalt hat die Berechnung der Ergebnisse der Gütereinsatzstatistik durch Metadaten zu dokumentieren.
 
 ## § 11
@@ -111,17 +111,23 @@ Erhebungsgegenstände und -merkmale
 § 11. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40042547","since":"2003-07-30"} -->
+<!-- {"label":"§ 12","id":"NOR40105535","since":"2009-04-07","amended_by":"BGBl. II Nr. 132/2009"} -->
+
+**Schluss- und Übergangsbestimmungen**
+§ 12. Die §§ 1 bis 4, 6 und 10 in der Fassung der Verordnung BGBl. II Nr. 349/2003 finden auf die Berichtsperioden bis einschließlich dem Kalender- oder Wirtschaftsjahr 2007 Anwendung.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40105537","since":"2009-04-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
 **Verweisungen**
-§ 12. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der folgenden Fassung anzuwenden:
-- 1. Verordnung (EG, EURATOM) Nr. 58/97 über die strukturelle Unternehmensstatistik, ABl. Nr. L 14 vom 17. 1. 1997 S 1 (CELEX 31997R0058), zuletzt geändert durch Verordnung (EG, EURATOM) Nr. 2056/2002, ABl. Nr. L 317 vom 21. 11. 2002 S 1 (CELEX 32002R2056);
-- 2. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30. 11. 1996 S 1 (CELEX 31996R2223), zuletzt geändert durch Verordnung (EG) Nr. 113/2002, ABl. Nr. L 021 vom 24. 1. 2002 S 3 (CELEX 32002R0113);
-- 3. Verordnung (EWG) Nr. 3037/90 betreffend die statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft, ABl. Nr. L 293 vom 24. 10. 1990 S 1 (CELEX 31990R3037), zuletzt geändert durch Verordnung (EG) Nr. 29/2002, ABl. Nr. L 6 vom 10. 1. 2002 S 3 (CELEX 32002R0029);
-- 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30. 3. 1993 S 1 (CELEX 31993R0696);
-- 5. Verordnung (EWG) Nr. 3696/93 betreffend die statistische Güterklassifikation in Verbindung mit den Wirtschaftszweigen in der Europäischen Wirtschaftsgemeinschaft, ABl. Nr. L 342 vom 31. 12. 1993 S 1 (CELEX 31993R3696), zuletzt geändert durch Verordnung (EG) Nr. 204/2002, ABl. Nr. L 36 vom 6. 2. 2002 S 1 (CELEX 32002R0204);
-- 6. Körperschaftsteuergesetz, BGBl. Nr. 401/1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002;
-- 7. Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003.
+§ 13. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der folgenden Fassung anzuwenden:
+- 1. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1392/2007, ABl. Nr. L 324 vom 10.12.2007 S. 1;
+- 2. Verordnung (EG) Nr. 1099/2008 über die Energiestatistik, ABl. Nr. L 304 vom 14.11.2008 S. 1;
+- 3. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.3.1993 S. 1, in der Fassung der Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1;
+- 4. Verordnung (EG) Nr. 451/2008 zur Schaffung einer neuen statistischen Güterklassifikation in Verbindung mit den Wirtschaftszweigen (CPA) und zur Aufhebung der Verordnung (EWG) Nr. 3696/93, ABl. Nr. L 145 vom 4.6.2008 S. 65;
+- 5. Körperschaftsteuergesetz, BGBl. Nr. 401/1988, zuletzt geändert durch die Kundmachung BGBl. I Nr. 81/2008;
+- 6. Umsatzsteuergesetz 1994 (UStG), BGBl. Nr. 663/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 140/2008;
+- 7. Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 315/2007.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40042548","since":"2003-07-30"} -->
