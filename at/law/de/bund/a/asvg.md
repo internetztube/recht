@@ -9538,7 +9538,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (3) Personen, die im Jänner 2007 Anspruch auf Ausgleichszulage haben, gebührt keine Einmalzahlung nach § 629. Ergibt sich jedoch auf Grund der Anpassung mit dem Anpassungsfaktor und der Einmalzahlung nach § 629 ein höherer Betrag als auf Grund der Erhöhung der Ausgleichszulagenrichtsätze mit 1. Jänner 2007, so ist der Unterschiedsbetrag als besondere Einmalzahlung auszuzahlen. Auf die besondere Einmalzahlung ist § 629 Abs. 2 anzuwenden.
 
 ## § 631
-<!-- {"label":"§ 631","id":"NOR40088214","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 631","id":"NOR40105291","since":"2009-04-07","amended_by":"BGBl. I Nr. 33/2009"} -->
 
 **Schlussbestimmungen zu Art. 1 Teil 1 des Bundesgesetzes BGBl. I Nr. 31/2007 (67. Novelle)**
 § 631. (1) Es treten in Kraft:
@@ -9546,7 +9546,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 - 2. mit 1. Jänner 2008 die §§ 351c Überschrift, Abs. 1, 5 und 7 Z 1, 351d Abs. 1 sowie § 351i Abs. 1 und 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007;
 - 3. rückwirkend mit 1. August 2006 die §§ 351c Abs. 6, 351h Abs. 3 Z 5 sowie 442 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007.
 (2) Falls über die einheitlichen Grundsätze für die elektronische Abrechnung mit den Vertragspartnern (§§ 340a, 348g und 349a) am 30. Juni 2007 nicht ohnehin bereits vertragliche Regelungen bestehen, haben sich die Vertragspartner bis zum 31. Dezember 2007 über diese Grundsätze vertraglich zu einigen. Erfolgt bis zu diesem Zeitpunkt keine Einigung, so sind diese Grundsätze durch den Hauptverband nach Weisungen der zuständigen Bundesministerin festzusetzen und im Internet unter www.avsv.at kundzumachen. Die Abrechnungsgrundsätze, die vom Hauptverband nach den §§ 340a, 348g und 349a im Internet kundgemacht wurden, sind in ihrer am 30. Juni 2007 geltenden Fassung bis zum 31. März 2008 weiter anzuwenden.
-(3) Auf Anträge auf Aufnahme in den Erstattungskodex und auf sonstige Anträge nach der Verfahrensordnung zur Herausgabe des Erstattungskodex nach § 351g ASVG, die bis zum Ablauf des 31. Dezember 2008 beim Hauptverband einlangen, ist die am 31. Dezember 2007 geltende Rechtslage anzuwenden. Dies gilt auch für sonstige Verfahren nach dieser Verfahrensordnung, die bis zum Ablauf des 31. Dezember 2008 eingeleitet wurden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 33/2009)
 
 ## § 632
 <!-- {"label":"§ 632","id":"NOR40088216","since":"2007-06-30","amended_by":"BGBl. I Nr. 31/2007"} -->
@@ -9673,6 +9673,13 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 1. im § 264 Abs. 6 der Ausdruck „1 667,97 €“ jeweils durch den Ausdruck „1 671,20 €“ und
 - 2. im § 264 Abs. 6 in der am 30. September 2000 in Geltung gestandenen Fassung der Ausdruck „1 412,41 €“ jeweils durch den Ausdruck „1 415,14 €“.
 (2) Die in Abs. 1 Z 1 und 2 jeweils zweitgenannten Beträge sind erstmals ab 1. Jänner 2010 mit dem Anpassungsfaktor (§ 108f) zu vervielfachen.
+
+## § 642
+<!-- {"label":"§ 642","id":"NOR40105292","since":"2009-04-07","amended_by":"BGBl. I Nr. 33/2009"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 33/2009**
+§ 642. (1) § 31 Abs. 3 Z 12, die Überschrift zu Abschnitt V, Sechster Teil, die Überschrift zu § 351c sowie die §§ 351c Abs. 1, 5 und 7 Z 1, 351d Abs. 1 letzter Satz, 351e Abs. 1 erster Satz und Abs. 2 erster Satz, 351i Abs. 1 Z 1 lit. a sowie Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2009 treten rückwirkend mit 1. Jänner 2009 in Kraft.
+(2) Auf Anträge auf Aufnahme in den Erstattungskodex und auf sonstige Anträge nach der Verfahrensordnung zur Herausgabe des Erstattungskodex nach § 351g, die bis zum Ablauf des 31. Dezember 2008 beim Hauptverband eingelangt sind, ist die am 31. Dezember 2007 geltende Rechtslage anzuwenden. Dies gilt auch für sonstige Verfahren nach dieser Verfahrensordnung, die bis zum Ablauf des 31. Dezember 2008 eingeleitet wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
