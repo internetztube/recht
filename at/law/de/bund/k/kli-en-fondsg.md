@@ -28,14 +28,14 @@ language_status: "official"
 zu leisten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40088513","since":"2007-07-07"} -->
+<!-- {"label":"§ 2","id":"NOR40105302","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-2. Abschnitt
-Klima- und Energiefonds
-Errichtung und Fondszweck
+**2. Abschnitt**
+**Klima- und Energiefonds**
+**Errichtung und Fondszweck**
 § 2. (1) Zum Zweck der Verwirklichung der Ziele gemäß § 1 wird ein Fonds eingerichtet. Der Fonds trägt die Bezeichnung „Klima- und Energiefonds“.
 (2) Der Fonds ist ein Fonds öffentlichen Rechts mit eigener Rechtspersönlichkeit und hat seinen Sitz in Wien. Der Fonds dient ausschließlich gemeinnützigen Zwecken und ist berechtigt, das Bundeswappen zu führen.
-(3) Der Fonds wird nach außen durch beide Geschäftsführer gemeinsam vertreten; diesen obliegt gemeinsam auch die rechtsverbindliche Zeichnung für den Fonds.
+(3) Der Fonds wird nach außen durch die Geschäftsführung vertreten. Werden zwei Geschäftsführer vom Präsidium bestellt, obliegt diesen gemeinsam die rechtsverbindliche Zeichnung für den Fonds.
 (4) Das Geschäftsjahr des Fonds ist das Kalenderjahr.
 (5) Der Fonds hat für den sich aus der Besorgung der Fondsgeschäfte ergebenden Aufwand (Sach- und Personalaufwand) selbst aufzukommen.
 (6) Für den Fonds ist eine Geschäftsstelle einzurichten.
@@ -81,26 +81,24 @@ dienen.
 - 3. die Geschäftsführung (§ 10).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40088517","since":"2007-07-07"} -->
+<!-- {"label":"§ 6","id":"NOR40105303","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Präsidium
+**Präsidium**
 § 6. (1) Dem Präsidium gehören an
-- 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder eine von ihm entsandte Vertretung,
-- 2. der Bundesminister für Wirtschaft und Arbeit oder eine von ihm entsandte Vertretung,
-- 3. der Bundesminister für Verkehr, Innovation und Technologie oder eine von ihm entsandte Vertretung und
-- 4. der Bundeskanzler oder eine von ihm entsandte Vertretung.
+- 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder eine von ihm entsandte Vertretung und
+- 2. der Bundesminister für Verkehr, Innovation und Technologie oder eine von ihm entsandte Vertretung.
 (2) Den Vorsitz führt abwechselnd jeweils ein Mitglied des Präsidiums für ein Jahr.
 (3) Das Präsidium tritt zumindest zweimal jährlich, erstmals spätestens ein Monat nach In-Kraft-Treten dieses Bundesgesetzes, zusammen. Das Präsidium fasst seine Beschlüsse einstimmig bei Anwesenheit aller seiner Mitglieder. Stimmenthaltung ist zulässig. Die Beschlussfassung im schriftlichen Umlauf ist zulässig, wobei der Vorsitzende den wirksam gefassten Beschluss feststellt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40088518","since":"2007-07-07"} -->
+<!-- {"label":"§ 7","id":"NOR40105304","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Aufgaben des Präsidiums
+**Aufgaben des Präsidiums**
 § 7. (1) Das Präsidium ist das oberste Organ des Fonds.
 (2) Das Präsidium genehmigt und veröffentlicht die Geschäftsordnung des Fonds.
 (3) Das Präsidium bestellt die Geschäftsführung und kann diese abberufen. Es beschließt über die Einrichtung der Geschäftsstelle.
 (4) Das Präsidium bestellt die Mitglieder und Ersatzmitglieder des Expertenbeirates und kann diese abberufen.
-(5) Das Präsidium beschließt und veröffentlicht das Strategische Planungsdokument, die Richtlinien und das Jahresprogramm. Vor Beschlussfassung der Richtlinien ist die Zustimmung des Bundesministers für Finanzen sowie des Bundesministers für Soziales und Konsumentenschutz einzuholen.
+(5) Das Präsidium beschließt und veröffentlicht das Strategische Planungsdokument, die Richtlinien und das Jahresprogramm. Vor Beschlussfassung der Richtlinien ist die Zustimmung des Bundesministers für Finanzen einzuholen.
 (6) Das Präsidium kontrolliert die ordnungsgemäße Veranlagung und die widmungsgemäße Verwendung des Fondsvermögens. Es genehmigt und veröffentlicht den Jahresbericht, der den Jahresrechnungsabschluss enthält, und entlastet die Geschäftsführung.
 (7) Das Präsidium kann jederzeit Auskünfte und Berichte von der Geschäftsführung und den Abwicklungsstellen anfordern sowie der Geschäftsführung Weisungen erteilen.
 (8) Das Präsidium genehmigt die Verträge, die die Tätigkeiten der Abwicklungsstellen festlegen.
@@ -108,35 +106,30 @@ Aufgaben des Präsidiums
 (10) Das Präsidium entscheidet über die Gewährung einer Förderung bzw. über die Erteilung eines Auftrages und über die Gewährung von Finanzierungsmitteln für Maßnahmen gemäß § 3. In der Geschäftsordnung kann festgelegt werden, dass über bestimmte Bereiche von Förderungs- und Auftragsvergaben ein Mitglied des Präsidiums allein entscheidet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40088519","since":"2007-07-07"} -->
+<!-- {"label":"§ 8","id":"NOR40105305","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Expertenbeirat
-§ 8. (1) Der Expertenbeirat besteht aus vier Mitgliedern und vier Ersatzmitgliedern, wobei jeweils ein Mitglied und ein Ersatzmitglied auf Vorschlag eines Mitglieds des Präsidiums bestellt werden. Die Bestellung erfolgt jeweils auf die Dauer von vier Jahren.
+**Expertenbeirat**
+§ 8. (1) Der Expertenbeirat besteht aus vier Mitgliedern und vier Ersatzmitgliedern, die vom Präsidium bestellt werden. Die Bestellung erfolgt jeweils auf die Dauer von vier Jahren.
 (2) Der Expertenbeirat wählt aus der Reihe seiner Mitglieder einen Vorsitzenden und einen stellvertretenden Vorsitzenden.
 (3) Scheidet ein Mitglied des Expertenbeirates freiwillig, durch Tod, durch Zeitablauf oder durch Abberufung durch das Präsidium aus, rückt bis zur Bestellung eines neuen Mitgliedes sein Ersatzmitglied an seine Stelle.
 (4) Der Expertenbeirat fasst seine Beschlüsse mit einfacher Stimmenmehrheit bei Anwesenheit von mindestens drei Mitgliedern. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden, ist dieser nicht anwesend, jene des stellvertretenden Vorsitzenden den Ausschlag.
 (5) Den Mitgliedern des Expertenbeirats, den Ersatzmitgliedern jedoch nur für den Fall und die Dauer der Vertretung eines Mitglieds, gebührt eine angemessene Aufwandsentschädigung, deren Höhe die Geschäftsordnung festlegt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40088520","since":"2007-07-07"} -->
+<!-- {"label":"§ 9","id":"NOR40105306","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Aufgaben des Expertenbeirates
+**Aufgaben des Expertenbeirates**
 § 9. (1) Der Expertenbeirat berät das Präsidium hinsichtlich der Richtlinien, des Strategischen Planungsdokuments, der Programmlinien sowie des Jahresprogramms.
-(2) Der Expertenbeirat gibt Empfehlungen zur Förderwürdigkeit von Förderansuchen und zur Zweckmäßigkeit von Anboten und der Finanzierung von Maßnahmen (§ 3) im Hinblick auf die Ziele gemäß § 1 ab.
-(3) Das Präsidium kann den Expertenbeirat mit zusätzlichen Aufgaben betrauen.
+(2) Das Präsidium kann den Expertenbeirat mit zusätzlichen Aufgaben, wie insbesondere der Abgabe von Empfehlungen zur Förderwürdigkeit von Förderansuchen und zur Zweckmäßigkeit von Anboten und der Finanzierung von Maßnahmen (§ 3) im Hinblick auf die Ziele gemäß § 1, betrauen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 37/2009)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40088521","since":"2007-07-07"} -->
+<!-- {"label":"§ 10","id":"NOR40105307","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Geschäftsführung
-§ 10. (1) Die Geschäftsführung besteht aus zwei Geschäftsführern, die vom Präsidium bestellt werden. Sie bedient sich zur Erledigung der administrativen Aufgaben einer Geschäftsstelle.
+**Geschäftsführung**
+§ 10. (1) Die Geschäftsführung besteht aus bis zu zwei Geschäftsführern, die vom Präsidium bestellt werden. Sie bedient sich zur Erledigung der administrativen Geschäftsführung einer Geschäftsstelle.
 (2) Den Geschäftsführern obliegt gemeinsam die Geschäftsführung des Fonds, die Vertretung des Fonds nach außen sowie die rechtsverbindliche Zeichnung für den Fonds.
-(3) Die Geschäftsführung hat für die ordnungsgemäße Erfüllung der Aufgaben des Fonds gemäß § 3 zu sorgen. Sie ist dem Präsidium gegenüber verantwortlich. Der Geschäftsführung obliegt insbesondere
-- 1. die Sichtung und Aufbereitung der eingelangten Förderansuchen und der Auftragsanbote sowie deren Zuteilung an die Abwicklungsstellen,
-- 2. die Vorlage der Förderansuchen und der Auftragsanbote an den Expertenbeirat zur Beratung,
-- 3. die Vorlage der Förderansuchen und der Auftragsanbote zusammen mit einer Empfehlung des Expertenbeirates an das Präsidium zur Entscheidung über die Gewährung einer Förderung bzw. der Erteilung eines Auftrages gemäß § 7 Abs. 10,
-- 4. die Vorbereitung der Finanzierung von Maßnahmen im Rahmen bestehender einschlägiger Finanzierungsinstrumente (§ 3) und
-- 5. die Vor- und Nachbereitung der Sitzungen und Beschlussfassungen des Expertenbeirates und des Präsidiums.
+(3) Die Geschäftsführung hat für die ordnungsgemäße Erfüllung der Aufgaben des Fonds gemäß § 3 zu sorgen. Sie ist dem Präsidium gegenüber verantwortlich.
 (4) Die Geschäftsführung hat das Präsidium hinsichtlich des Strategischen Planungsdokuments bzw. der Richtlinien zu beraten, bis spätestens drei Monate nach einem diesbezüglichen Auftrag durch das Präsidium das Strategische Planungsdokument bzw. die Richtlinien auszuarbeiten und diese dem Expertenbeirat zur Beratung sowie dem Präsidium zur Beschlussfassung vorzulegen.
 (5) Die Geschäftsführung hat jährlich bis zum 31. Oktober das Jahresprogramm für das folgende Geschäftsjahr auszuarbeiten und dem Präsidium zur Genehmigung vorzulegen.
 (6) Die Geschäftsführung hat jährlich bis zum 31. März den Jahresbericht, der den Jahresrechnungsabschluss enthält, für das vergangene Geschäftsjahr auszuarbeiten und dem Präsidium zur Genehmigung vorzulegen.
@@ -183,12 +176,12 @@ Geschäftsführung
 (5) Nach Ausarbeitung der Richtlinien gem. § 10 Abs. 4 sind diese vor Beschlussfassung durch das Präsidium gemäß § 7 Abs. 5 der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich (Präsidentenkonferenz der Landwirtschaftskammern Österreichs), der Bundesarbeitskammer, dem Österreichischen Gewerkschaftsbund und der Vereinigung der Österreichischen Industrie unter Einräumung einer angemessenen Frist zur Stellungnahme zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40088526","since":"2007-07-07"} -->
+<!-- {"label":"§ 15","id":"NOR40105308","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Strategisches Planungsdokument und Jahresprogramm
+**Strategisches Planungsdokument und Jahresprogramm**
 § 15. (1) Das Strategische Planungsdokument stellt anhand der in § 3 Abs. 1 angeführten Programmlinien die Strategie für die Tätigkeit des Fonds zur Erreichung der Ziele gemäß § 1 dar.
 (2) Das Jahresprogramm legt unter Bedachtnahme auf die Ziele gemäß § 1, auf die Programmlinien gemäß § 3 sowie auf das Strategische Planungsdokument die jährlichen Schwerpunkte der Tätigkeit des Fonds sowie das ziffernmäßige Ausmaß oder den prozentuellen Anteil der im jeweils folgenden Geschäftsjahr einzusetzenden Fondsmittel und ihre Aufteilung auf die Programmlinien gemäß § 3 fest. Darüber hinaus beinhaltet das Jahresprogramm einen Wirtschafts- und Finanzplan der Geschäftsführung.
-(3) Nach Ausarbeitung des Strategischen Planungsdokuments gem. § 10 Abs. 4 und des Jahresprogrammes gem. § 10 Abs. 5 sind diese vor Beschlussfassung durch das Präsidium gemäß § 7 Abs. 5 dem Bundesministerium für Finanzen, der Bundesminister für Soziales und Konsumentenschutz, der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich (Präsidentenkonferenz der Landwirtschaftskammern Österreichs), der Bundesarbeitskammer, dem Österreichischen Gewerkschaftsbund und der Vereinigung der Österreichischen Industrie unter Einräumung einer angemessenen Frist zur Stellungnahme zu übermitteln.
+(3) Nach Ausarbeitung des Strategischen Planungsdokuments gem. § 10 Abs. 4 und des Jahresprogramms gem. § 10 Abs. 5 sind diese vor Beschlussfassung durch das Präsidium gemäß § 7 Abs. 5 dem Bundesministerium für Finanzen, der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich (Präsidentenkonferenz der Landwirtschaftskammern Österreichs), der Bundesarbeitskammer, dem Österreichischen Gewerkschaftsbund und der Vereinigung der Österreichischen Industrie unter Einräumung einer angemessenen Frist zur Stellungnahme zu übermitteln.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40088527","since":"2007-07-07"} -->
@@ -253,7 +246,7 @@ Strategisches Planungsdokument und Jahresprogramm
 § 23. Die verwendeten personenbezogenen Bezeichnungen gelten für Frauen und Männer in gleicher Weise.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40088535","since":"2007-07-07"} -->
+<!-- {"label":"§ 24","id":"NOR40105309","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
 
-Vollziehung
-§ 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der § 4 Abs. 1 Z 1, § 4 Abs. 2 und § 13 der Bundesminister für Finanzen betraut. Hinsichtlich der übrigen Bestimmungen sind mit der Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, der Bundesminister für Wirtschaft und Arbeit, der Bundesminister für Verkehr, Innovation und Technologie und der Bundeskanzler betraut.
+**Vollziehung**
+§ 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der § 4 Abs. 1 Z 1 und § 13 der Bundesminister für Finanzen betraut. Hinsichtlich der übrigen Bestimmungen sind mit der Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Verkehr, Innovation und Technologie betraut.
