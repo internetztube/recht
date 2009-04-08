@@ -3701,7 +3701,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40104875","since":"2009-03-26","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 107","id":"NOR40104979","since":"2009-04-08","amended_by":"BGBl. I Nr. 39/2009"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3769,6 +3769,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (59) Die §§ 61 Abs. 2 und 63b in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten am 1. Juni 2008 in Kraft. § 63b ist auf nach dem 31. Mai 2008 geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (60) § 93 Abs. 3 und 4 und § 93a Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 136/2008 treten mit 1. Oktober 2008 in Kraft.
 (61) Die Änderungen zum Inhaltsverzeichnis, § 2 Z 3, § 2 Z 59 und Z 59a, § 20 samt Überschrift, § 20a samt Überschrift, § 20b samt Überschrift, § 21 Abs. 1 Z 2, § 21 Abs. 4 Z 3, § 22b Abs. 2 Z 2 lit. c, § 23 Abs. 14 Z 7, § 40c, § 61 Abs. 2, § 63a Abs. 4, § 73 Abs. 1 und 2, § 76 Abs. 4, § 78 Abs. 9 Z 3, § 93b, § 98 Abs. 2 Z 3, § 98 Abs. 2 Z 4, § 99 Z 4 und 5, § 103h (Anm.: richtig § 103i), § 105 Abs. 3, 5 und 6 und § 108 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 treten am 1. April 2009 in Kraft.
+(62) Die Anlage 2 zu Artikel I § 43, Teil 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2009 tritt am 1. Mai 2009 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
