@@ -1052,7 +1052,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (12) Beim Bundesminister für Inneres bei Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 anhängige Verfahren zur Zustimmung gemäß §75 in der Fassung vor dem Bundesgesetz BGBl.I Nr.29/2009 sind ohne weitere Behandlung der Behörde (§3 Abs.1) zu übermitteln. Abs.11 gilt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40104976","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 82","id":"NOR40105315","since":"2009-04-08","amended_by":"BGBl. I Nr. 38/2009"} -->
 
 **In-Kraft-Treten**
 §82. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2006 in Kraft.
@@ -1065,6 +1065,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (8) Verordnungen auf Grund des Bundesgesetzes BGBl.I Nr.29/2009 können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 in Kraft gesetzt werden.
 (9) Die §§1 Abs.2 Z1, 2 Abs.1 Z15 bis 18, 3 Abs.2 und 5, 8 Abs.1 Z5, 11 Abs.1 und 3, 19 Abs.7 bis 10, 20 Abs.2, 21 Abs.3 bis 6, 23 Abs.2, 24 Abs.1 und 2, 28 Abs.1, 43, 44 Abs.3 und 4, 44a und 44b samt Überschrift, 46 Abs.6, 50 Abs.2, die Überschrift des 7. Hauptstückes des 2. Teiles, §§73 bis 75 samt Überschriften, §§76 Abs.1 und 5, 77 Abs.1 und Abs.2 Z2, 81 Abs.8 bis 12 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.I Nr.29/2009 treten mit 1.April 2009 in Kraft. Der §72 samt Überschrift tritt mit Ablauf des 31.März 2009 außer Kraft.
 (10) §69a samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.29/2009 tritt mit 1.April 2009 in Kraft und mit Ablauf des 31.Mai 2009 außer Kraft.
+(11) §69a in der Fassung des Bundesgesetzes BGBl.I Nr.38/2009 tritt mit 1.Juni 2009 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40068014","since":"2006-01-01"} -->
