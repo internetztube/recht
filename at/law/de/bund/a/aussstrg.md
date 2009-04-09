@@ -1707,6 +1707,12 @@ Beglaubigung von Übersetzungen
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 30/2009**
 § 207c. §§ 4, 5, 35 und 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft.
 
+## § 207d
+<!-- {"label":"§ 207d","id":"NOR40105200","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 40/2009**
+§ 207d. §§ 7, 10a und § 35 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
