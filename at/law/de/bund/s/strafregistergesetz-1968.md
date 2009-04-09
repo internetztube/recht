@@ -156,17 +156,19 @@ Zwecken
 § 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9 und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40095519","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40105192","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Schlußbestimmungen
-§ 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
+**Schlußbestimmungen**
+§14. (1) Dieses Bundesgesetz tritt mit 1.Oktober 1968 in Kraft.
 (2) Gleichzeitig treten folgende Rechtsvorschriften außer Kraft:
-- 1. die Strafregisterverordnung 1933, BGBl. Nr. 258;
-- 2. § 21 der Vollzugsanweisung der Staatsämter für Justiz, für Inneres und Unterricht und für soziale Verwaltung im Einvernehmen mit dem Staatsamt für Finanzen vom 23. September 1920, StGBl. Nr. 438, zur Durchführung des Gesetzes über die bedingte Verurteilung;
-- 3. § 8 Abs. 3 der Durchführungsverordnung zum Arbeitshausgesetz, BGBl. Nr. 232/1933;
-- 4. Abs. 2 und 3 des § 22 der Verordnung der Bundesministerien für Justiz, für Inneres und für soziale Verwaltung vom 4. August 1960, BGBl. Nr. 172, über die bedingte Entlassung.
-(3) § 10 Abs. 4 und die Bezeichnung des früheren Abs. 4 als Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
-(4) § 2 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt am 1. Jänner 2008 in Kraft.
+- 1. die Strafregisterverordnung1933, BGBl. Nr.258;
+- 2. §21 der Vollzugsanweisung der Staatsämter für Justiz, für Inneres und Unterricht und für soziale Verwaltung im Einvernehmen mit dem Staatsamt für Finanzen vom 23.September 1920, StGBl. Nr.438, zur Durchführung des Gesetzes über die bedingte Verurteilung;
+- 3. §8 Abs.3 der Durchführungsverordnung zum Arbeitshausgesetz, BGBl. Nr.232/1933;
+- 4. Abs.2 und 3 des §22 der Verordnung der Bundesministerien für Justiz, für Inneres und für soziale Verwaltung vom 4.August 1960, BGBl. Nr.172, über die bedingte Entlassung.
+(3) §10 Abs.4 und die Bezeichnung des früheren Abs.4 als Abs.5 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
+(4) §2 Abs.3 in der Fassung des Bundesgesetzes, BGBl.I Nr.112/2007 tritt am 1.Jänner 2008 in Kraft.
+(5) Die §§2 Abs.1 Z6 bis 8, 2 Abs.1a, 4 Abs.5, 9 Abs.1, 10 Abs.1, 11 Abs.1 und 2, 12, 13a und 14a in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Juni 2009 in Kraft.
+(6) Die §§3 Abs.2a und 9a in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Dezember 2009 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12027829","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
