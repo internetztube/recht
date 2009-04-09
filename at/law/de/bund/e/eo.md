@@ -4478,6 +4478,12 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 § 412. (1) § 65 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt.
 (2) Die Aufhebung des § 73a tritt mit 1. April 2009 in Kraft.
 
+## § 413
+<!-- {"label":"§ 413","id":"NOR40105216","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zum 2. Gewaltschutzgesetz**
+§ 413. §§ 382b, 382e, 382g Abs. 2 und 3, § 387 Abs. 3 und 4, § 390 Abs. 4 und § 393 Abs. 2 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft und sind anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 31. Mai 2009 bei Gericht einlangt.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 

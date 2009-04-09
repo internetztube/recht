@@ -3124,12 +3124,13 @@ durchgeführt wird.
 (4) Welche Bundesgesetze mit dem Tag des Inkrafttretens dieses Bundesgesetzes aufgehoben oder an die Bestimmungen dieses Bundesgesetzes angepaßt werden, bestimmen besondere Bundesgesetze.
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR12029873","since":"1975-01-01"} -->
+<!-- {"label":"§ 323","id":"NOR40105146","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 323. (1) Die §§ 27, 28, 31 bis 38 und 40 bis 56 sind auch auf Taten anzuwenden, auf die im übrigen die Gesetze anzuwenden sind, die vor dem Inkrafttreten dieses Bundesgesetzes gegolten haben.
 (2) Dieses Bundesgesetz ist in Strafsachen nicht anzuwenden, in denen vor seinem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteiles infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder eines Einspruches ist jedoch im Sinne der §§ 1 und 61 in Verbindung mit Abs. 1 vorzugehen.
 (3) Die Bestimmungen dieses Bundesgesetzes darüber, daß der Täter einer strafbaren Handlung nur auf Verlangen, auf Antrag oder mit Ermächtigung einer Person zu verfolgen ist, gelten auch für strafbare Handlungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen worden sind, es sei denn, daß im Zeitpunkt des Inkrafttretens bereits die Anklageschrift oder der Antrag auf Bestrafung eingebracht sind.
+(4) Bei einer Tat, wegen der zum Zeitpunkt des Inkrafttretens des Strafprozessreformgesetzes, BGBl. I Nr. 19/2004, bereits gerichtliche Fahndungsmaßnahmen gegen den Beschuldigten eingeleitet waren oder Anklage eingebracht worden ist, wird die Zeit, während der wegen dieser Tat Fahndungsmaßnahmen aufrecht sind oder ein Hauptverfahren anhängig ist, nicht in die Verjährungsfrist eingerechnet.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR12029874","since":"1975-01-01"} -->
@@ -3234,6 +3235,15 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 **(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 19, 20a, 27, 45, 50, 53, 54, 81, 88, 89, 90, 126, 126a, 128, 132, 133, 134, 135, 136, 138, 147, 148a, 153, 153b, 156, 159, 162, 164, 165, 180, 201, 206, 233, 234, 275, 276, 278a, 302 und 304, BGBl. Nr. 60/1974)**
 (1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 (2) Die §§ 53 und 54 des Strafgesetzbuches in der Fassung dieses Bundesgesetzes sind auch auf vor dem In-Kraft-Treten begangene Taten anzuwenden, sofern die bedingte Entlassung nach dem In-Kraft-Treten ausgesprochen wird.
+
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR40105226","since":"2009-04-09"} -->
+
+**Artikel XIV**
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 40/2009, zu § 58, BGBl. Nr. 60/1974)**
+(1) Art. II und Art. V Z 1 bis Z 15 sowie Art. XIII des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft.
+(2) Art. V Z 8 ist auch auf vor dem Inkrafttreten des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009 begangene Taten anzuwenden, sofern die Strafbarkeit zu diesem Zeitpunkt noch nicht erloschen ist.
 
 ## Art. 20
 <!-- {"label":"Art. 20","id":"NOR12160231","since":"1988-03-01"} -->

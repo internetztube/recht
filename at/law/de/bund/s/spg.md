@@ -1328,7 +1328,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40095996","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 94","id":"NOR40105195","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1357,6 +1357,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (22) Die §§ 35 Abs. 1 Z 9, 49a, b und c samt Überschriften, 57 Abs. 1 Z 11a, 84 Abs. 1 Z 5 und Abs. 1a, 96 Abs. 5, die Abschnittsbezeichnungen sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2007 treten mit 1. Jänner 2008 in Kraft. Die §§ 36b und c samt Überschriften treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (23) § 58b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 tritt mit 1. Juli 2008 in Kraft.
 (24) Die §§ 11 Abs. 2, 15b Abs. 1, 22 Abs. 3, 23 Abs. 1 Z 2, 39 Abs. 7, 45 Abs. 2, 53 Abs. 2, 3a, 3b und 3c, 53a samt Überschrift, 53b samt Überschrift, 54a Abs. 1 und 2, 55 Abs. 4, 55a Abs. 2 Z 4 und Abs. 4, 55c, 57 Abs. 1 Z 2 und 12 sowie Abs. 2, 58 Abs. 1 Z 8, 10 und 11, 58d samt Überschrift, 65 Abs. 1, 5 und 6, 75 Abs. 1, 91c Abs. 1 und 2, 96, sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2007 treten mit 1. Jänner 2008 in Kraft.
+(25) § 38a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2009 tritt mit 1. Juni 2009 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
