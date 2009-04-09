@@ -51,27 +51,29 @@ language_status: "official"
 § 5. Wer, wenn auch nur fahrlässig, dem Verbot des § 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Bundesgesetzen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40095973","since":"2008-01-08"} -->
+<!-- {"label":"§ 6","id":"NOR40105123","since":"2009-04-09","amended_by":"BGBl. I Nr. 41/2009"} -->
 
-Einziehung und Verfall
+**Einziehung und Verfall**
 § 6. (1) Streumunition, die den Gegenstand einer nach § 5 strafbaren Handlung bildet, ist vom Gericht einzuziehen.
 (2) Maschinen und Anlagen zur Herstellung der dem Verbot des § 2 unterliegenden Streumunition können vom Gericht für verfallen erklärt werden. Es ist auf Kosten des Eigentümers sicherzustellen, dass diese nicht weiter entgegen dem Verbot des § 2 verwendet werden können.
 (3) Zum Transport von Gegenständen, die dem Verbot des § 2 unterliegen, verwendete Mittel können vom Gericht für verfallen erklärt werden.
-(4) Die verfallenen Gegenstände nach Abs. 2 und 3 gehen in das Eigentum des Bundes über. Die eingezogenen Gegenstände nach Abs. 1 gehen in das Eigentum des Bundes über und sind dem Bundesministerium für Landesverteidigung zur Vernichtung gemäß § 4 zu melden.
+(4) Die verfallenen Gegenstände nach Abs. 2 und 3 gehen in das Eigentum des Bundes über. Die eingezogenen Gegenstände nach Abs. 1 gehen in das Eigentum des Bundes über und sind dem Bundesministerium für Landesverteidigung und Sport beziehungsweise dem Bundesministerium für Inneres zur Vernichtung gemäß § 4 zu melden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40095974","since":"2008-01-08"} -->
+<!-- {"label":"§ 7","id":"NOR40105124","since":"2009-04-09","amended_by":"BGBl. I Nr. 41/2009"} -->
 
-Vollziehung
+**Vollziehung**
 § 7. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 3 der Bundesminister für Inneres und der Bundesminister für Landesverteidigung,
-- 2. hinsichtlich des § 4 der Bundesminister für Landesverteidigung,
-- 3. hinsichtlich der §§ 5 und 6 Abs. 1 bis 3 der Bundesminister für Justiz,
-- 4. hinsichtlich des § 6 Abs. 4 der Bundesminister für Justiz und der Bundesminister für Landesverteidigung,
-- 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Inneres.
+- 1. hinsichtlich des § 3 die Bundesministerin für Inneres und der Bundesminister für Landesverteidigung und Sport,
+- 2. hinsichtlich des § 4 die Bundesministerin für Inneres und der Bundesminister für Landesverteidigung und Sport,
+- 3. hinsichtlich der §§ 5 und 6 Abs. 1 bis 3 die Bundesministerin für Justiz,
+- 4. hinsichtlich des § 6 Abs. 4 die Bundesministerin für Justiz, die Bundesministerin für Inneres und der Bundesminister für Landesverteidigung und Sport,
+- 5. hinsichtlich der übrigen Bestimmungen die Bundesministerin für Inneres.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40095975","since":"2008-01-08"} -->
+<!-- {"label":"§ 8","id":"NOR40105125","since":"2009-04-09","amended_by":"BGBl. I Nr. 41/2009"} -->
 
-Inkrafttreten
-§ 8. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
+**Inkrafttreten und Übergangsbestimmung**
+§ 8. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) Die §§ 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2009 treten mit Ablauf des Tages der Kundmachung des Übereinkommens über Streumunition in Kraft.
+(3) Für Kriegsmaterial, das erst mit Inkrafttreten des § 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2009 unter den Begriff „Streumunition“ fällt, beginnen die in § 4 genannten Fristen ab diesem Zeitpunkt zu laufen.
