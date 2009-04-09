@@ -1731,7 +1731,7 @@ Verfahren
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde aber dieser zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40093818","since":"2007-12-29","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 181","id":"NOR40105169","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1751,6 +1751,7 @@ Verfahren
 (14) Die §§ 10 Abs. 1, 12, 13 Abs. 2, 14, 14a, 15b Abs. 1, 18 Abs. 6 und 8, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 78 Abs. 2, 80 Abs. 2, 84 Abs. 1 und 3, 91 Abs. 3, 101 Abs. 2, 106 Abs. 3, 121 Abs. 5, 134 Abs. 1 und 6, 135 Abs. 2 und 161 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2006 treten mit 1. Jänner 2007 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 (15) § 101 sowie der Sechste und der Siebente Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Jänner 2007 in Kraft.
 (16) Die §§ 3 Abs. 1, 3 und 5, 3a, 7 Abs. 2, 9 Abs. 1 bis 3, 15, 16, 17, 32 Abs. 4, 65, 99 Abs. 5, 99a Abs. 3, 106 Abs. 1, 118 Abs. 1 bis 3, 121 Abs. 3, 126 Abs. 5, 131 Abs. 1, 133a, 147 Abs. 2, 152 Abs. 1 und 2, 152a Abs. 1 und 3, 162 Abs. 1, 179 Abs. 1 und 2 und 180 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2007 treten mit 1. Jänner 2008 in Kraft.
+(17) Die Bestimmungen der §§ 152 Abs. 2 und 179a Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten mit 1. Juni 2009 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->

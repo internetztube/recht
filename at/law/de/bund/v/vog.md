@@ -308,7 +308,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40102124","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40105182","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -322,6 +322,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 - 2. Die Überschrift nach Artikel I, die §§ 1 samt Überschrift, 2 Z 8 und 9, 3 Abs. 1 und 2, 3a samt Überschrift, 4 Abs. 1, Abs. 2 letzter Satz und Abs. 5, 5 Abs. 1 und 4, 5a Abs. 1 und 2 letzter Satz, 6, 7 erster Satz, 7a samt Überschrift, 8 Abs. 1 Z 3 und Abs. 2, 9 Abs. 1 bis 3 samt Überschrift, 9b bis 9d samt Überschriften, 10 Abs. 1, 3 und 4, 11 Abs. 2 und 3, 12 erster Satz, 14a, 15b Abs. 3 bis 5, 15c und 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 sowie die Aufhebung der bisherigen §§ 10 Abs. 4, 16 Abs. 3 und der Kundmachung des Bundesministers für soziale Verwaltung vom 13. September 1973 betreffend die Auslobung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 497/1973, treten mit 1. Juli 2005 in Kraft.
 - 3. § 9a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 tritt mit 1. Jänner 2006 in Kraft.
 (9) § 15d in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 tritt mit 1. November 2008 in Kraft.
+(10) Die §§ 2 Z 9 und 10, 6a samt Überschrift und 10 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2009 treten mit 1. Juni 2009 in Kraft. § 6a ist auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die nach dem 31. Mai 2009 begangen wurden.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096414","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
