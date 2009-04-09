@@ -28,12 +28,12 @@ language_status: "official"
 (2) Den Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur steht ein Leiter vor. Dieser vertritt die Behörde nach außen, beaufsichtigt die Tätigkeiten der ihm unterstehenden Organe und erteilt ihnen erforderlichenfalls Weisungen. Er ist im Einzelfall befugt, die Amtsverrichtungen aller ihm untergeordneten Organe selbst zu übernehmen oder mit der Wahrnehmung staatsanwaltschaftlicher Aufgaben aus schwerwiegenden Gründen einen anderen als den nach der Geschäftsverteilung zuständigen Staatsanwalt zu betrauen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40093872","since":"2009-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 2a","id":"NOR40105175","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Korruptionsstaatsanwaltschaft
+**Korruptionsstaatsanwaltschaft**
 § 2a. (1) Zur Durchführung einer wirksamen bundesweiten Verfolgung von Korruption, gerichtlich strafbaren Verletzungen der Amtspflicht und verwandten Straftaten sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz des Oberlandesgerichts Wien für das gesamte Bundesgebiet unter der Bezeichnung „Korruptionsstaatsanwaltschaft“ (KStA) eine zentrale Staatsanwaltschaft.
 (2) Der Wirkungsbereich der KStA erstreckt sich auf das gesamte Bundesgebiet. Außenstellen der KStA sind am Sitz der Oberstaatsanwaltschaften Linz, Innsbruck und Graz einzurichten. Die personelle Ausstattung der KStA und ihrer Außenstellen hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnissen, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen im Tätigkeitsbereich Bedacht zu nehmen.
-(3) Der KStA steht eine Leiterin oder ein Leiter auf einer Planstelle gemäß § 13 Abs. 1 Z 7 vor.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 40/2009)
 (4) Für die KStA sind im Übrigen die für die Staatsanwaltschaften geltenden Bestimmungen dieses Bundesgesetzes sinngemäß mit der Maßgabe anzuwenden, dass sie in den Fällen des § 8 Abs. 1 der Oberstaatsanwaltschaft Wien gemäß § 8 Abs. 3 zweiter Satz zu berichten hat. Die Oberstaatsanwaltschaft Wien hat sodann gemäß § 8a vorzugehen.
 (5) Die KStA hat dem Bundesminister für Justiz bis Ende April eines jeden Jahres über die im abgelaufenen Kalenderjahr erledigten und über die noch anhängigen Strafsachen zu berichten. In diesen Bericht hat die KStA ihre Wahrnehmungen über Zustand und Gang der Korruptionsbekämpfung sowie über Mängel der Gesetzgebung oder des Geschäftsganges aufzunehmen und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 
@@ -271,7 +271,7 @@ Ermittlungsakt
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40093893","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40105178","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 Inkrafttreten
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -285,8 +285,9 @@ Inkrafttreten
 (6) Die §§ 13 Abs. 2, 34a und 34b in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2005 treten mit 1. Jänner 2006 in Kraft. § 13 Abs. 2 tritt mit 31. Dezember 2007 wieder außer Kraft.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
 (8) § 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007, § 42 Abs. 6 letzter Satz, der Entfall des § 42 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 und der Abschnitte IV und IX jeweils samt Überschrift treten mit 1. Jänner 2008 in Kraft.
-(8) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
-(9) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
+(9) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
+(10) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
+(11) Die Bestimmungen der §§ 34 Abs. 1 und 34c in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten am 1. Juni 2009 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
