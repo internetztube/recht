@@ -82,2857 +82,1513 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40090572","since":"2007-09-15","amended_by":"BGBl. II Nr. 207/2007"} -->
+<!-- {"label":"Anl. 2","id":"NOR40105017","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
 
-Anhang 2
-Kärnten
-____________________________________________________________________
-ALTLAST K1: Deponie St. Veit an der Glan
-____________________________________________________________________
-Bezirk: St. Veit an der Glan
-Gemeinde: St. Veit an der Glan
-Katastralgemeinde: St. Veit an der Glan (74528)
-Grundstücksnummern: 1080/1, 1214, 1215, 1216,
-1219, 1220, 1223, 1224, 1225,
-1226, 1227, 1228
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.1990
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.3.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K2: Hörtendorf
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: Hörtendorf (72123)
-Grundstücksnummern: .173, .174, 720, 721, 722,
-723/3, 1033/1, 1033/2, 1034,
-1035, 1036, 1037, 1038/1,
-1038/2, 1038/3, 1172, 1361,
-1364, 1365, 1366, 1367, 1368,
-1369, 1374, 1375, 1376
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1990
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K3: Tauschitz-Gründe
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: Hörtendorf (72123)
-Grundstücksnummern: 49/1, 49/2, 83/2, 366, 367/1,
-367/2, 367/3, 608/1, 608/2,
-608/3, 608/4, 608/5, 608/6,
-608/7, 1040/1, 1042/3, 1042/5,
-1042/9, 1042/10, 1043/3, 1044,
-1318, 1377/1, 1377/2, 1378,
-1382,
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1990
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1991
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K4: Flatschacherstraße-Lastenstraße
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-(72175)
-Grundstücksnummern: 558/2, 879, 947
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1990
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.4.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K5: Donau Chemie Brückl
-____________________________________________________________________
-Bezirk: St. Veit an der Glan
-Gemeinde: Brückl
-Katastralgemeinde: Brückl (74102)
-Grundstücksnummern: 718
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 27.7.1993
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 19.2.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K6: BBU Blei- und Zinkhütte Arnoldstein
-____________________________________________________________________
-Bezirk: Villach Land
-Gemeinde: Arnoldstein
-Katastralgemeinde: Arnoldstein (75402)
-Grundstücksnummern: 131, .159, 264/5, .346, 771,
-777, 787/3, 808, 809, 811/2,
-815/1, 815/4, 817/3, 817/4,
-818/2, 836, 840/1, 840/2,
-1051/2, 1053/1, 1053/2,
-1056/1, 1056/3, 1057/1,
-1057/16, 1057/17, 1057/18,
-1057/19, 1057/20, 1057/21,
-1057/22, 1057/23, 1057/24,
-1057/25, 1057/26, 1057/27,
-1057/28, 1057/29, 1057/30,
-1057/31, 1057/32, 057/33,
-1057/34, 1057/35, 1057/36,
-1057/37, 1057/38, 1057/39,
-1057/40, 1057/41, 1057/42,
-1057/43, 1057/44, 1057/45,
-1057/46, 1057/47, 1057/48,
-1057/49, 1057/50, 1057/51,
-1057/52, 1057/53, 1057/54,
-1057/55, 1057/56, 1057/57,
-1057/58, 1060, 1061, 1062/4,
-1062/5, 1063/2, 1064, 1205/2,
-1221/3, 1223/1, 1223/2,
-1223/5, 1223/14, 1227/2, 1228,
-1234/1, 1234/6, 1234/7,
-1234/8, 1234/9, 1234/10,
-1234/11, 1234/12, 1250
-Gemeinde: Hohenthurn
-Katastralgemeinde: Hohenthurn (75419)
-Grundstücksnummern: 1608/10, 1613/2, 1618
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 4.8.1993
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.5.1994
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K7: Deponie Roßwiese
-____________________________________________________________________
-Bezirk: St. Veit an der Glan
-Gemeinde: Althofen
-Katastralgemeinde: Treibach (74017)
-Grundstücksnummern: 59
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 10.1.1994
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.8.1996
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K8: ÖMV Tanklager St. Peterstraße
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-(72175)
-Grundstücksnummern: 869, 1207
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 3.3.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 7.11.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K9: Deponie Orterlache
-____________________________________________________________________
-Bezirk: Villach Land
-Gemeinde: Feld am See
-Katastralgemeinde: Rauth (75435)
-Grundstücksnummern: 981/5, 981/6
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 31.3.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 21.12.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K10: Schüttbach
-____________________________________________________________________
-Bezirk: Spittal an der Drau
-Gemeinde: Baldramsdorf
-Katastralgemeinde: Baldramsdorf (73402)
-Grundstücksnummern: .151, .225, .226, 1629/1,
-1632/1, 1632/4, 1637/1,
-1637/3, 1637/4, 1638/1,
-1639/1, 1639/2, 1639/3,
-1639/4, 1640, 1642, 1665/5
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 11.5.1994
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 6.7.1994
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K11: ECO Wärmetauscher
-____________________________________________________________________
-Bezirk: Hermagor
-Gemeinde: Kötschach-Mauthen
-Katastralgemeinde: Kötschach (75105)
-Grundstücksnummern: 642/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.12.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K12: Philips Haushaltsgerätewerk
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-(72175)
-Grundstücksnummern: 941
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 27.6.1994
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.3.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K13: ÖCW Weißenstein
-____________________________________________________________________
-Bezirk: Villach Land
-Gemeinde: Weißenstein
-Katastralgemeinde: Weißenstein (75217)
-Grundstücksnummern: 1016/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 5.1.1995
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 2.2.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K14: Tauerngold
-____________________________________________________________________
-Bezirk: Feldkirchen
-Gemeinde: Glanegg
-Katastralgemeinde: Glanegg (72309)
-Grundstücksnummern: 254/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 4.5.1995
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.12.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K15: BBU Schlackendeponie neu
-____________________________________________________________________
-Bezirk: Villach Land
-Gemeinde: Arnoldstein
-Katastralgemeinde: Arnoldstein (75402)
-Grundstücksnummern: 808, 842
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 18.10.1995
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.12.1995
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K16: Raiffeisenstraße 114 - Klagenfurt
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-(72175)
-Grundstücksnummern: 240/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 20.8.1996
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 9.6.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K17: Filterwerk Knecht
-____________________________________________________________________
-Bezirk: Völkermarkt
-Gemeinde: Feistritz ob Bleiburg
-Katastralgemeinde: St. Michael (76017)
-Grundstücksnummern: 1114, 1123, 1124
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 21.1.1998
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.3.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K18: Deponie Hart
-____________________________________________________________________
-Bezirk: Wolfsberg
-Gemeinde: Lavamünd
-Katastralgemeinde: Lavamünd (77117)
-Grundstücksnummern: 51, 52, 53, 58
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 28.1.1998
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 16.10.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K19: ELAN Tanklager Raiffeisenstraße
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: St. Ruprecht bei Klagenfurt (72175)
-Grundstücksnummern: 197/10
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 25.8.2000
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K20: Kalkdeponie Brückl I/II
-____________________________________________________________________
-Bezirk: St. Veit an der Glan
-Gemeinde: Brückl
-Katastralgemeinde: Brückl (74102)
-Grundstücksnummern: 618/1, 624/2, 625, 626/3, 627
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 20.10.2000
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 12.2.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K21: Betriebsdeponie Heraklithwerke Ferndorf
-____________________________________________________________________
-Bezirk: Villach Land
-Gemeinde: Ferndorf
-Katastralgemeinde: Ferndorf (75202)
-Grundstücksnummern: 818, 819, 821, 824/2, 824/3, 827/2,
-836/1, 836/2, 836/4, 840
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 7.11.2000
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K22: Lederfabrik Neuner
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: Klagenfurt (72127)
-Grundstücksnummern: 365/3, 366/5, 366/6, 366/7,
-366/9, 370/1, 370/3, 370/4,
-383/3, 383/8, 383/9, 383/10,
-383/11, 383/12, 462/5, .1795,
-.2608, .2609, .2610
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 28.11.2000
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.4.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K23: Pale
-____________________________________________________________________
-Bezirk: Wolfsberg
-Gemeinde: Wolfsberg
-Katastralgemeinde: St. Stefan (77247)
-Grundstücksnummern: 11/10, 11/11, 12/7, 12/8,
-301/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 24.6.2002
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 16.9.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K24: BP-Tanklager Flatschacherstraße
-____________________________________________________________________
-Bezirk: Klagenfurt
-Gemeinde: Klagenfurt
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-(72175)
-Grundstücksnummern: 561/5
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 7.2.2003
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K25: Deponie Tschinowitsch
-____________________________________________________________________
-Bezirk: Villach
-Gemeinde: Villach
-Katastralgemeinde: Maria Gail (75429)
-Grundstücksnummern: 1288, 1291, 1327, 1328, 1330,
-1332, 1333, 1334, 1335, 1336,
-1337, 1338/1, 1338/2, 1339,
-1341, 1357/1, 1361, 1449/3
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 26.11.2003
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 12.2.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST K26: Holzimprägnierung Leitgeb
-____________________________________________________________________
-Bezirk: Völkermarkt
-Gemeinde: Eberndorf
-Katastralgemeinde: Kühnsdorf (76108)
-Grundstücksnummern: .327, .328, 627, 628/2, 629/1,
-629/3-4, 630, 631, 1195, 1196
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2007
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
+**Anhang 2**
+**Kärnten**
+| ALTLAST K1: Deponie St. Veit an der Glan |
+| Bezirk: | St. Veit an der Glan |
+| Gemeinde: | St. Veit an der Glan |
+| Katastralgemeinde: | St. Veit an der Glan (74528) |
+| Grundstücksnummern: | 1080/1, 1214, 1215, 1216, 1219, 1220, 1223, 1224, 1225, 1226, 1227, 1228 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.1990 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 22.3.1999 |
+| ALTLAST K2: Hörtendorf |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | Hörtendorf (72123) |
+| Grundstücksnummern: | .173, .174, 720, 721, 722, 723/3, 1033/1, 1033/2, 1034, 1035, 1036, 1037, 1038/1, 1038/2, 1038/3, 1172, 1361, 1364, 1365, 1366, 1367, 1368, 1369, 1374, 1375, 1376 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 5.9.1990 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST K3: Tauschitz-Gründe |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | Hörtendorf (72123) |
+| Grundstücksnummern: | 49/1, 49/2, 83/2, 366, 367/1, 367/2, 367/3, 608/1, 608/2, 608/3, 608/4, 608/5, 608/6, 608/7, 1040/1, 1042/3, 1042/5, 1042/9, 1042/10, 1043/3, 1044, 1318, 1377/1, 1377/2, 1378, 1382, |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 5.9.1990 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| ALTLAST K4: Flatschacherstraße-Lastenstraße |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
+| Grundstücksnummern: | 558/2, 879, 947 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: 5.9.1990 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| ALTLAST K5: Donau Chemie Brückl |
+| Bezirk: | St. Veit an der Glan |
+| Gemeinde: | Brückl |
+| Katastralgemeinde: | Brückl (74102) |
+| Grundstücksnummern: | 718 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 27.7.1993 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 19.2.1999 |
+| ALTLAST K6: BBU Blei- und Zinkhütte Arnoldstein |
+| Bezirk: | Villach Land |
+| Gemeinde: | Arnoldstein |
+| Katastralgemeinde: | Arnoldstein (75402) |
+| Grundstücksnummern: | 131, .159, 264/5, .346, 771, 777, 787/3, 808, 809, 811/2, 815/1, 815/4, 817/3, 817/4, 818/2, 836, 840/1, 840/2, 1051/2, 1053/1, 1053/2, 1056/1, 1056/3, 1057/1, 1057/16, 1057/17, 1057/18, 1057/19, 1057/20, 1057/21, 1057/22, 1057/23, 1057/24, 1057/25, 1057/26, 1057/27, 1057/28, 1057/29, 1057/30, 1057/31, 1057/32, 057/33, 1057/34, 1057/35, 1057/36, 1057/37, 1057/38, 1057/39, 1057/40, 1057/41, 1057/42, 1057/43, 1057/44, 1057/45, 1057/46, 1057/47, 1057/48, 1057/49, 1057/50, 1057/51, 1057/52, 1057/53, 1057/54, 1057/55, 1057/56, 1057/57, 1057/58, 1060, 1061, 1062/4, 1062/5, 1063/2, 1064, 1205/2, 1221/3, 1223/1, 1223/2, 1223/5, 1223/14, 1227/2, 1228, 1234/1, 1234/6, 1234/7, 1234/8, 1234/9, 1234/10, 1234/11, 1234/12, 1250 |
+| Gemeinde: | Hohenthurn |
+| Katastralgemeinde: | Hohenthurn (75419) |
+| Grundstücksnummern: | 1608/10, 1613/2, 1618 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 4.8.1993 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 10.5.1994 |
+| ALTLAST K7: Deponie Roßwiese |
+| Bezirk: | St. Veit an der Glan |
+| Gemeinde: | Althofen |
+| Katastralgemeinde: | Treibach (74017) |
+| Grundstücksnummern: | 59 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 10.1.1994 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 23.8.1996 |
+| ALTLAST K8: ÖMV Tanklager St. Peterstraße |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
+| Grundstücksnummern: | 869, 1207 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 3.3.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 7.11.2000 |
+| ALTLAST K9: Deponie Orterlache |
+| Bezirk: | Villach Land |
+| Gemeinde: | Feld am See |
+| Katastralgemeinde: | Rauth (75435) |
+| Grundstücksnummern: | 981/5, 981/6 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 31.3.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 21.12.2000 |
+| ALTLAST K10: Schüttbach |
+| Bezirk: | Spittal an der Drau |
+| Gemeinde: | Baldramsdorf |
+| Katastralgemeinde: | Baldramsdorf (73402) |
+| Grundstücksnummern: | .151, .225, .226, 1629/1, 1632/1, 1632/4, 1637/1, 1637/3, 1637/4, 1638/1, 1639/1, 1639/2, 1639/3, 1639/4, 1640, 1642, 1665/5 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 11.5.1994 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 6.7.1994 |
+| ALTLAST K11: ECO Wärmetauscher |
+| Bezirk: | Hermagor |
+| Gemeinde: | Kötschach-Mauthen |
+| Katastralgemeinde: | Kötschach (75105) |
+| Grundstücksnummern: | 642/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 5.9.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 10.12.2001 |
+| ALTLAST K12: Philips Haushaltsgerätewerk |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
+| Grundstücksnummern: | 941 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 27.6.1994 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 22.3.2002 |
+| ALTLAST K13: ÖCW Weißenstein |
+| Bezirk: | Villach Land |
+| Gemeinde: | Weißenstein |
+| Katastralgemeinde: | Weißenstein (75217) |
+| Grundstücksnummern: | 1016/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 5.1.1995 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| ALTLAST K14: Tauerngold |
+| Bezirk: | Feldkirchen |
+| Gemeinde: | Glanegg |
+| Katastralgemeinde: | Glanegg (72309) |
+| Grundstücksnummern: | 254/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 4.5.1995 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 14.12.2001 |
+| ALTLAST K15: BBU Schlackendeponie neu |
+| Bezirk: | Villach Land |
+| Gemeinde: | Arnoldstein |
+| Katastralgemeinde: | Arnoldstein (75402) |
+| Grundstücksnummern: | 808, 842 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 18.10.1995 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 28.12.1995 |
+| ALTLAST K16: Raiffeisenstraße 114 – Klagenfurt |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
+| Grundstücksnummern: | 240/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 20.8.1996 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| ALTLAST K17: Filterwerk Knecht |
+| Bezirk: | Völkermarkt |
+| Gemeinde: | Feistritz ob Bleiburg |
+| Katastralgemeinde: | St. Michael (76017) |
+| Grundstücksnummern: | 1114, 1123, 1124 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 21.1.1998 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 22.3.2002 |
+| ALTLAST K18: Deponie Hart |
+| Bezirk: | Wolfsberg |
+| Gemeinde: | Lavamünd |
+| Katastralgemeinde: | Lavamünd (77117) |
+| Grundstücksnummern: | 51, 52, 53, 58 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 28.1.1998 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 16.10.2000 |
+| ALTLAST K19: ELAN Tanklager Raiffeisenstraße |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
+| Grundstücksnummern: | 197/10 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 25.8.2000 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST K20: Kalkdeponie Brückl I/II |
+| Bezirk: | St. Veit an der Glan |
+| Gemeinde: | Brückl |
+| Katastralgemeinde: | Brückl (74102) |
+| Grundstücksnummern: | 618/1, 624/2, 625, 626/3, 627 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 20.10.2000 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
+| ALTLAST K21: Betriebsdeponie Heraklithwerke Ferndorf |
+| Bezirk: | Villach Land |
+| Gemeinde: | Ferndorf |
+| Katastralgemeinde: | Ferndorf (75202) |
+| Grundstücksnummern: | 818, 819, 821, 824/2, 824/3, 827/2, 836/1, 836/2, 836/4, 840 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 7.11.2000 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST K22: Lederfabrik Neuner |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | Klagenfurt (72127) |
+| Grundstücksnummern: | 365/3, 366/5, 366/6, 366/7, 366/9, 370/1, 370/3, 370/4, 383/3, 383/8, 383/9, 383/10, 383/11, 383/12, 462/5, .1795, .2608, .2609, .2610 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 28.11.2000 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 14.4.2003 |
+| ALTLAST K23: Pale |
+| Bezirk: | Wolfsberg |
+| Gemeinde: | Wolfsberg |
+| Katastralgemeinde: | St. Stefan (77247) |
+| Grundstücksnummern: | 11/10, 11/11, 12/7, 12/8, 301/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 24.6.2002 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 16.9.2002 |
+| ALTLAST K24: BP-Tanklager Flatschacherstraße |
+| Bezirk: | Klagenfurt |
+| Gemeinde: | Klagenfurt |
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
+| Grundstücksnummern: | 561/5 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 7.2.2003 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST K25: Deponie Tschinowitsch |
+| Bezirk: | Villach |
+| Gemeinde: | Villach |
+| Katastralgemeinde: | Maria Gail (75429) |
+| Grundstücksnummern: | 1288, 1291, 1327, 1328, 1330, 1332, 1333, 1334, 1335, 1336, 1337, 1338/1, 1338/2, 1339, 1341, 1357/1, 1361, 1449/3 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 26.11.2003 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
+| ALTLAST K26: Holzimprägnierung Leitgeb |
+| Bezirk: | Völkermarkt |
+| Gemeinde: | Eberndorf |
+| Katastralgemeinde: | Kühnsdorf (76108) |
+| Grundstücksnummern: | .327, .328, 627, 628/2, 629/1, 629/3-4, 630, 631, 1195, 1196 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.2007 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST K27: Katz Klumpp |
+| Bezirk: | Villach-Land |
+| Gemeinde: | Finkenstein am Faaker See |
+| Katastralgemeinde: | Fürnitz (75413) |
+| Grundstücksnummern: | 96, 98/1, 111/1, 103/1, .239, .240, 256 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 10.4.2009 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40101773","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
+<!-- {"label":"Anl. 3","id":"NOR40105018","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
 
-Anhang 3
-Niederösterreich
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N1: Fischer-Deponie
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Theresienfeld
-Katastralgemeinde: Theresienfeld (23436)
-Grundstücksnummern: 513/1, 514/1, 514/4, 514/73,
-514/89, 514/90, 514/91, 630/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.2.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.3.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N2: Stiftsdeponie
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Klosterneuburg
-Katastralgemeinde: Kritzendorf (1705)
-Grundstücksnummern: 1105/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 22.5.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.2.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N3: Deponie beim Geschirrwasser
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Klosterneuburg
-Katastralgemeinde: Kritzendorf (1705)
-Grundstücksnummern: 1104/2, 1144/20
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 22.5.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.2.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N4: Grünabfalldeponie
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Klosterneuburg
-Katastralgemeinde: Kritzendorf (1705)
-Grundstücksnummern: 1105/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 22.5.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.2.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N5: Gemeindedeponie Aderklaa
-____________________________________________________________________
-Bezirk: Gänserndorf
-Gemeinde: Aderklaa
-Katastralgemeinde: Aderklaa (06030)
-Grundstücksnummern: 199/1, 200
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 21.9.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N6: Aluminiumschlackendeponie
-____________________________________________________________________
-Bezirk: Wiener Neustadt
-Gemeinde: Wiener Neustadt
-Katastralgemeinde: Wiener Neustadt (23443)
-Grundstücksnummern: 3188, 3189, 3190
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 19.2.1991
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1991
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N7: Mülldeponie S.A.D.
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Lichtenwörth
-Katastralgemeinde: Lichtenwörth (23419)
-Grundstücksnummern: 806/1, 806/14, 806/21
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 27.3.1991
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1991
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N8: St. Georgi Stollen
-____________________________________________________________________
-Bezirk: Neunkirchen
-Gemeinde: Pitten
-Katastralgemeinde: Pitten (23327)
-Grundstücksnummern: 94/1, 107/1, 108/2, 109
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 17.4.1991
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.12.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N9: Mülldeponie Helene Berger
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Weikersdorf am Steinfelde
-Katastralgemeinde: Weikersdorf (23439)
-Grundstücksnummern: 969/1, 969/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 2.5.1991
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.1.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N10: NUA Müllkompostierungsanlage Traiskirchen
-____________________________________________________________________
-Bezirk: Baden
-Gemeinde: Traiskirchen
-Katastralgemeinde: Wienersdorf (4038)
-Grundstücksnummern: 1224/1, 1224/7
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 2.5.1991
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.5.1994
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N11: Mülldeponie St. Valentin VA 01
-____________________________________________________________________
-Bezirk: Amstetten
-Gemeinde: Sankt Valentin
-Katastralgemeinde: Rems (3128)
-Grundstücksnummern: 671
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 13.5.1991
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.6.1991
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N12: Kapellerfeld
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Gerasdorf bei Wien
-Katastralgemeinde: Gerasdorf (1708)
-Grundstücksnummern: 2781/1, 2781/2, 2819/1,
-2819/2, 2844/1, 2844/2,
-2905/1, 2905/2, 2921/2,
-2921/3, 2935/1, 2935/2,
-2944/1, 2944/2, 2944/3, 2944/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 2.9.1991
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.4.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N13: Gipsdeponie Jungbunzlauer
-____________________________________________________________________
-Bezirk: Mistelbach
-Gemeinde: Großharras
-Katastralgemeinde: Zwingendorf (13056)
-Grundstücksnummern: 1364, 1380
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 18.12.1991
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N14: Deponie Waggonreparaturwerkstätte
-____________________________________________________________________
-Bezirk: Gänserndorf
-Gemeinde: Deutsch-Wagram
-Katastralgemeinde: Deutsch-Wagram (6031)
-Grundstücksnummern: 1979, 1980, 1983, 1984/1,
-1984/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 16.1.1992
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.6.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N15: Werksdeponie Neupack
-____________________________________________________________________
-Bezirk: Neunkirchen
-Gemeinde: Reichenau an der Rax
-Katastralgemeinde: Hirschwang (23116)
-Grundstücksnummern: 16/1, 16/5, 16/6, 16/7, 16/8,
-16/9, 16/10, .190
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 7.2.1992
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 24.8.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N16: Tuttendorfer Breite
-____________________________________________________________________
-Bezirk: Korneuburg
-Gemeinde: Korneuburg
-Katastralgemeinde: Korneuburg (11006)
-Grundstücksnummern: 476/2, 476/3, 476/4, 476/14,
-656/12, 656/15, 656/16,
-656/17, 656/19, 656/38,
-656/41, 656/47, 656/51,
-656/53, 656/55, 673/1, .758,
-.759, .873, 1373, .1375
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.4.1992
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 6.11.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N17: Gaswerk Wiener Neustadt
-____________________________________________________________________
-Bezirk: Wiener Neustadt
-Gemeinde: Wiener Neustadt
-Katastralgemeinde: Wiener Neustadt (23443)
-Grundstücksnummern: 3650/4, 3650/80
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.7.1992
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 12.2.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N18: ÖMV-Raffinerie Schwechat
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Schwechat
-Katastralgemeinde: Mannswörth (5211)
-Grundstücksnummern: 751
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 30.11.1992
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N19: Mülldeponie Purgstall-Süd
-____________________________________________________________________
-Bezirk: Scheibbs
-Gemeinde: Purgstall an der Erlauf
-Katastralgemeinde: Purgstall (22125)
-Grundstücksnummern: 589/6
-Katastralgemeinde: Petzelsdorf (22123)
-Grundstücksnummern: 213, 214, 240/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 11.1.1993
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.4.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N20: Raffinerie Vösendorf
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Vösendorf
-Katastralgemeinde: Vösendorf (16126)
-Grundstücksnummern: .310, .785, 878/3, 878/5,
-878/10, 878/11, 878/12
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.4.1993
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 2.2.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N21: VOEST-Schredderanlage Laxenburg
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Laxenburg
-Katastralgemeinde: Laxenburg (16117)
-Grundstücksnummern: 455/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.6.1993
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 26.7.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N22: Schmid Schraubenwerke Landsthal
-____________________________________________________________________
-Bezirk: Lilienfeld
-Gemeinde: Hainfeld
-Katastralgemeinde: Landsthal (19022)
-Grundstücksnummern: 4/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 7.10.1994
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N23: Mülldeponie Horn
-____________________________________________________________________
-Bezirk: Horn
-Gemeinde: Horn
-Katastralgemeinde: Horn (10027)
-Grundstücksnummern: 451/1, 458, 1919, 1924/3
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 22.11.1994
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N24: Paukner
-____________________________________________________________________
-Bezirk: Gänserndorf
-Gemeinde: Schönkirchen-Reyersdorf
-Katastralgemeinde: Schönkirchen (6020)
-Grundstücksnummern: 219/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 26.5.1995
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N25: Hutter-Deponie
-____________________________________________________________________
-Bezirk: Krems-Land
-Gemeinde: Mautern an der Donau
-Katastralgemeinde: Mautern (12162)
-Grundstücksnummern: 119, 121
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 19.2.1997
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 7.11.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N26: Säureteerablagerung Unterlanzendorf
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Lanzendorf
-Katastralgemeinde: Unterlanzendorf (5221)
-Grundstücksnummern: 222/12
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1997
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.11.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N27: Parkplatz Brevillier Urban
-____________________________________________________________________
-Bezirk: Neunkirchen
-Gemeinde: Neunkirchen
-Katastralgemeinde: Neunkirchen (23321)
-Grundstücksnummern: 314/3
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 11.12.1997
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.5.1998
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N28: Linoleumfabrik Brunn am Gebirge
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Brunn am Gebirge
-Katastralgemeinde: Brunn am Gebirge (16105)
-Grundstücksnummern: 1741/2, 1741/3, 1741/10,
-1741/11, 1741/12
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.10.1998
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 9.6.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N29: MKE Heidenreichstein
-____________________________________________________________________
-Bezirk: Gmünd
-Gemeinde: Heidenreichstein
-Katastralgemeinde: Heidenreichstein (7111)
-Grundstücksnummern: .299/6, 300/1, 300/3, 300/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 23.11.1998
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 19.2.1999
-_____________________________________________________________________
-___________________________________________________________________
-ALTLAST N30: Deponie Glasfabrik Moosbrunn
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Moosbrunn
-Katastralgemeinde: Moosbrunn (5213)
-Grundstücksnummern: 1200/47, 1200/50, 1200/51,
-1200/56, 1200/57
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 11.2.1999
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 9.6.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N31: Deponie Metran
-____________________________________________________________________
-Bezirk: Amstetten
-Gemeinde: Kematen an der Ybbs
-Katastralgemeinde: Niederhausleiten (3337)
-Grundstücksnummern: 93/1, 93/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 17.2.1999
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N32: Deponie Ortmann
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Pernitz
-Katastralgemeinde: Pernitz (23453)
-Grundstücksnummern: 20
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 19.2.1999
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 31.7.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N33: Werft Korneuburg
-____________________________________________________________________
-Bezirk: Korneuburg
-Gemeinde: Korneuburg
-Katastralgemeinde: Korneuburg (11006)
-Grundstücksnummern: 533/10, 533/15, 533/17,
-533/24, 533/49, 533/50,
-533/56, 533/57, 916/1, 916/2,
-.1325, .1326, .1327, .1328,
-1334/2, 1334/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 6.7.1999
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 2.2.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N34: Neunkirchner Schraubenwerke
-____________________________________________________________________
-Bezirk: Neunkirchen
-Gemeinde: Neunkirchen
-Katastralgemeinde: Neunkirchen (23321)
-Grundstücksnummern: .288/22, .288/29
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 9.7.1999
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N35: Glanzstoff - Deponie Nord
-____________________________________________________________________
-Bezirk: St. Pölten
-Gemeinde: St. Pölten
-Katastralgemeinde: Viehofen (19594)
-Grundstücksnummern: 315/1, 316, 317/1, 318/2,
-318/5, 318/6
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 30.11.1999
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 2.2.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N36: Deponie Deutsch Wagram - Spindler
-____________________________________________________________________
-Bezirk: Gänserndorf
-Gemeinde: Deutsch-Wagram
-Katastralgemeinde: Deutsch-Wagram (6031)
-Grundstücksnummern: 1708/1, 1708/15, 1708/16,
-1708/17, 1719/1, 1719/2, 2319
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 18.1.2000
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 21.6.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N37: Deponie Wiener Neudorf
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Wiener Neudorf
-Katastralgemeinde: Wiener Neudorf (16128)
-Grundstücksnummern: 434/3, 435/3, 436/20, 448/2,
-448/21, 448/22, 448/24,
-448/26, 448/27, 895
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 13.3.2000
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N38: Fa. Kreihsl
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Purkersdorf
-Katastralgemeinde: Purkersdorf (1906)
-Grundstücksnummern: 59/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 21.3.2000
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 21.6.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N39: Sportplatz Wiener Neudorf
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Wiener Neudorf
-Katastralgemeinde: Wiener Neudorf (16128)
-Grundstücksnummern *1): 436/17, 436/19, 448/8,
-448/11, 448/12, 448/13,
-448/14, 448/15, 448/18,
-448/20, 448/23
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 13.4.2000
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 21.6.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N40: Gaswerk Stockerau
-____________________________________________________________________
-Bezirk: Korneuburg
-Gemeinde: Stockerau
-Katastralgemeinde: Stockerau (11142)
-Grundstücksnummern: .408
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 24.7.2000
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.10.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N41: Deponie MA 48 - Zwölfaxing
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Zwölfaxing
-Katastralgemeinde: Zwölfaxing (5224)
-Grundstücksnummern: 641/1, 641/2, 642/1, 642/2, 642/3,
-645/1, 645/2, 645/3, 645/4, 645/5,
-646/1, 646/2, 646/3, 646/4, 646/6,
-646/7, 646/8, 646/9, 646/11
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 30.8.2000
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N42: Gaswerk Baden
-____________________________________________________________________
-Bezirk: Baden
-Gemeinde: Baden
-Katastralgemeinde: Baden (4002)
-Grundstücksnummern: .557
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 31.8.2000
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 4.5.2001
-____________________________________________________________________
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N43: Waggonreparaturwerkstätte Deutsch-Wagram
-____________________________________________________________________
-Bezirk: Gänserndorf
-Gemeinde: Deutsch-Wagram
-Katastralgemeinde: Deutsch-Wagram (6031)
-Grundstücksnummern: 1937
-Art der Altlast: Altstandort
-Datum der Altlastausweisung: 7.11.2000
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 4.5.2001
-____________________________________________________________________
-ALTLAST N44: Betriebsdeponie Farbenfabrik Habich
-____________________________________________________________________
-Bezirk: Melk
-Gemeinde: Leiben
-Katastralgemeinde: Weitenegg (14170)
-Grundstücksnummern: 197/1, 197/3
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 4.4.2001
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N45: Putzerei Baumgartner
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Purkersdorf
-Katastralgemeinde: Purkersdorf (1906)
-Grundstücksnummern: .67/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 14.6.2001
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.8.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N46: Tanklager Mare
-____________________________________________________________________
-Bezirk: Korneuburg
-Gemeinde: Korneuburg
-Katastralgemeinde: Korneuburg (11006)
-Grundstücksnummern: .1330, .1331, .1332, .1333,
-1340
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 27.8.2001
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N47: Wilhelmsburger Eisenwerke
-____________________________________________________________________
-Bezirk: St. Pölten Land
-Gemeinde: Wilhelmsburg
-Katastralgemeinde: Göblasbruck (19456)
-Grundstücksnummern: 1177/2, 1177/37
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 26.11.2001
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.3.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N48: Sanitätslager Maria Enzersdorf
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Maria Enzersdorf
-Katastralgemeinde: Maria Enzersdorf (16118)
-Grundstücksnummern: 171
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 21.6.2002
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N49: Deponie Tulln
-____________________________________________________________________
-Bezirk: Tulln
-Gemeinde: Tulln an der Donau
-Katastralgemeinde: Tulln (20189)
-Grundstücksnummern: 2845/1, 2848, 2849, 2850, 2853
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 24.6.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 16.9.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N50: Betriebsdeponie Wilhelmsburger Eisenwerke
-____________________________________________________________________
-Bezirk: St. Pölten Land
-Gemeinde: Wilhelmsburg
-Katastralgemeinde: Göblasbruck (19456)
-Grundstücksnummern: 1177/1, 1177/36
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.4.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N51: Berndorf Objekt 92
-____________________________________________________________________
-Bezirk: Baden
-Gemeinde: Berndorf
-Katastralgemeinde: Berndorf I (4302)
-Grundstücksnummern: 727/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 4.4.2003
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N52: Angerler Grube
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Theresienfeld
-Katastralgemeinde: Theresienfeld (23436)
-Grundstücksnummern: 473
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 2.6.2003
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N53: Teerfabrik Rütgers - Angern
-____________________________________________________________________
-Bezirk: Gänserndorf
-Gemeinde: Angern an der March
-Katastralgemeinde: Angern (6001)
-Grundstücksnummern: 616/1, 616/2, 616/3, 616/4,
-620/2, 621, 715, 716/1,
-.716/2, .716/3, 716/4, 716/5,
-716/8, 716/12, 716/13, 716/14,
-716/15, .716/16, 716/17,
-716/18, 716/19, 716/20,
-.716/21, 716/22, 716/24,
-.716/26, 716/27, 716/28,
-716/29, .716/30, 716/31,
-716/32, 716/33, 716/34,
-.716/35, .716/36, 716/37,
-716/38, .716/39, .716/40,
-716/41, 716/42, 716/43,
-716/45, 716/46, 716/47,
-716/48, 716/49, 716/50,
-.716/51, 716/52, 716/53,
-716/54, 716/55, 716/61,
-716/62, 716/65, 716/69,
-716/70, 716/73, 716/74,
-716/78, 716/79, 716/80,
-716/81, .716/82, 716/83,
-716/84, 716/85, .716/86,
-716/89, 716/90, 716/91,
-716/92, 716/93, 716/94,
-.716/95, 716/96, 716/97,
-716/98, 716/99, 716/100,
-716/101, 716/102, 716/104,
-716/105, 716/106, 716/107,
-716/108, .717, 718/1, .719/3,
-721/2, 721/3, 721/4, 721/8,
-723/1, 723/2, 723/3, 723/5,
-723/7, 723/8, 723/9, 723/10,
-723/12, .723/13, .723/14,
-.723/15, 723/16, 793/1, 793/2
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.9.2003
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N54: Beizschlammdeponie Ternitz
-____________________________________________________________________
-Bezirk: Neunkirchen
-Gemeinde: Ternitz
-Katastralgemeinde: Dunkelstein (23303)
-Grundstücksnummern: 734/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2004
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N55: Betongrubenfelder – Grube 1
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Eggendorf
-Katastralgemeinde: Obereggendorf (23426)
-Grundstücksnummern: 845/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.6.2005
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N56: Betongrubenfelder – Grube 2
-____________________________________________________________________
-Bezirk: Wiener Neustadt Land
-Gemeinde: Eggendorf
-Katastralgemeinde: Obereggendorf (23426)
-Grundstücksnummern: 845/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.6.2005
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N57: Deponie Wienerberger
-____________________________________________________________________
-Bezirk: Wien Umgebung
-Gemeinde: Leopoldsdorf
-Katastralgemeinde: Leopoldsdorf (05210)
-Grundstücksnummern: 266/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.2006
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N58: Heferlbach
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Schwechat
-Katastralgemeinde: Mannswörth (05211)
-Grundstücksnummern: 226/2, 227/1, 230, 231,
-233/1, 234, 235, 238/1, 240,
-244, 246, 248/2, 250, 251/1,
-253/1, 253/2, 256, 259, 260,
-265/1, 267/3, 268, 269,
-284/2, 295/10, 295/25,
-295/34, 295/44, 295/48,
-295/50, 295/112, 295/117,
-295/118, 295/119, 295/120,
-295/122, 295/124, 295/125,
-295/126, 295/127, 295/128,
-295/129, 295/130, 295/131,
-295/145, 295/146, 295/147,
-295/148, 295/149, 295/150,
-295/151, 295/152, 295/153,
-295/160, 298/1, 298/2, 299/1,
-299/2, 299/3, 299/4, 299/5,
-300/1, 300/2, 300/3, 300/4,
-301/1, 301/4, 301/5, 301/6,
-302/2, 812/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2006
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N59: Putzerei Alaska
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Zwölfaxing
-Katastralgemeinde: Zwölfaxing (05224)
-Grundstücksnummern: 199/9
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2006
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N60: Lackfabrik Eisenstädter – Teilbereich Ost
-____________________________________________________________________
-Bezirk: Mödling
-Gemeinde: Vösendorf
-Katastralgemeinde: Vösendorf (16126)
-Grundstücksnummern: .230/2, .230/3, 839
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2006
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N61: Deponie Rechte Kremszeile
-____________________________________________________________________
-Bezirk: Krems an der Donau
-Gemeinde: Krems an der Donau
-Katastralgemeinde: Krems (12114)
-Grundstücksnummern: 3369/10, 3395/2, 3503, 3504,
-3505
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2007
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N62: Deponie MA 48 - Eisenbahndreieck
-____________________________________________________________________
-Bezirk: Wien-Umgebung
-Gemeinde: Gerasdorf bei Wien
-Katastralgemeinde: Gerasdorf (01708)
-Grundstücksnummern: 742/2, 743/1, 748/2, 769/1,
-775/2, 776/1, 782/2, 783/1,
-783/3, 810/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.2008
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST N63: Metallwarenfabrik Franke
-____________________________________________________________________
-Bezirk: Gmünd
-Gemeinde: Heidenreichstein
-Katastralgemeinde: Kleinpertholz (07120)
-Grundstücksnummern:11/2, 11/6, 12, 16/4, 16/5
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.10.2008
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.10.2008
-____________________________________________________________________
-*1) Mit der Verordnung BGBl. II Nr. 207/2007 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 448/18, 448/20, 448/23 wurden bei der ALTLAST N37 (Datum der Altlastausweisung: 13.3.2000; Prioritätenklasse: 3; Datum der Prioritätenklassifizierung: 21.6.2000) gestrichen und bei der ALTLAST N39 ergänzt.
+**Anhang 3**
+**Niederösterreich**
+| ALTLAST N1: Fischer-Deponie |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Theresienfeld |
+| Katastralgemeinde: | Theresienfeld (23436) |
+| Grundstücksnummern: | 513/1, 514/1, 514/4, 514/73, 514/89, 514/90, 514/91, 630/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.2.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| ALTLAST N2: Stiftsdeponie |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Klosterneuburg |
+| Katastralgemeinde: | Kritzendorf (1705) |
+| Grundstücksnummern: | 1105/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 22.5.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 13.2.2003 |
+| ALTLAST N3: Deponie beim Geschirrwasser |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Klosterneuburg |
+| Katastralgemeinde: | Kritzendorf (1705) |
+| Grundstücksnummern: | 1104/2, 1144/20 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 22.5.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 13.2.2003 |
+| ALTLAST N4: Grünabfalldeponie |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Klosterneuburg |
+| Katastralgemeinde: | Kritzendorf (1705) |
+| Grundstücksnummern: | 1105/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 22.5.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 13.2.2003 |
+| ALTLAST N5: Gemeindedeponie Aderklaa |
+| Bezirk: | Gänserndorf |
+| Gemeinde: | Aderklaa |
+| Katastralgemeinde: | Aderklaa (06030) |
+| Grundstücksnummern: | 199/1, 200 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 21.9.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST N6: Aluminiumschlackendeponie |
+| Bezirk: | Wiener Neustadt |
+| Gemeinde: | Wiener Neustadt |
+| Katastralgemeinde: | Wiener Neustadt (23443) |
+| Grundstücksnummern: | 3188, 3189, 3190 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 19.2.1991 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| ALTLAST N7: Mülldeponie S.A.D. |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Lichtenwörth |
+| Katastralgemeinde: | Lichtenwörth (23419) |
+| Grundstücksnummern: | 806/1, 806/14, 806/21 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 27.3.1991 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| ALTLAST N8: St. Georgi Stollen |
+| Bezirk: | Neunkirchen |
+| Gemeinde: | Pitten |
+| Katastralgemeinde: | Pitten (23327) |
+| Grundstücksnummern: | 94/1, 107/1, 108/2, 109 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 17.4.1991 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 22.12.2003 |
+| ALTLAST N9: Mülldeponie Helene Berger |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Weikersdorf am Steinfelde |
+| Katastralgemeinde: | Weikersdorf (23439) |
+| Grundstücksnummern: | 969/1, 969/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 2.5.1991 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 23.1.2003 |
+| ALTLAST N10: NUA Müllkompostierungsanlage Traiskirchen |
+| Bezirk: | Baden |
+| Gemeinde: | Traiskirchen |
+| Katastralgemeinde: | Wienersdorf (4038) |
+| Grundstücksnummern: | 1224/1, 1224/7 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 2.5.1991 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.5.1994 |
+| ALTLAST N11: Mülldeponie St. Valentin VA 01 |
+| Bezirk: | Amstetten |
+| Gemeinde: | Sankt Valentin |
+| Katastralgemeinde: | Rems (3128) |
+| Grundstücksnummern: | 671 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 13.5.1991 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| ALTLAST N12: Kapellerfeld |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Gerasdorf bei Wien |
+| Katastralgemeinde: | Gerasdorf (1708) |
+| Grundstücksnummern: | 2781/1, 2781/2, 2819/1, 2819/2, 2844/1, 2844/2, 2905/1, 2905/2, 2921/2, 2921/3, 2935/1, 2935/2, 2944/1, 2944/2, 2944/3, 2944/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 2.9.1991 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| ALTLAST N13: Gipsdeponie Jungbunzlauer |
+| Bezirk: | Mistelbach |
+| Gemeinde: | Großharras |
+| Katastralgemeinde: | Zwingendorf (13056) |
+| Grundstücksnummern: | 1364, 1380 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 18.12.1991 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N14: Deponie Waggonreparaturwerkstätte |
+| Bezirk: | Gänserndorf |
+| Gemeinde: | Deutsch-Wagram |
+| Katastralgemeinde: | Deutsch-Wagram (6031) |
+| Grundstücksnummern: | 1979, 1980, 1983, 1984/1, 1984/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 16.1.1992 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 20.6.2002 |
+| ALTLAST N15: Werksdeponie Neupack |
+| Bezirk: | Neunkirchen |
+| Gemeinde: | Reichenau an der Rax |
+| Katastralgemeinde: | Hirschwang (23116) |
+| Grundstücksnummern: | 16/1, 16/5, 16/6, 16/7, 16/8, 16/9, 16/10, .190 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 7.2.1992 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 24.8.2000 |
+| ALTLAST N16: Tuttendorfer Breite |
+| Bezirk: | Korneuburg |
+| Gemeinde: | Korneuburg |
+| Katastralgemeinde: | Korneuburg (11006) |
+| Grundstücksnummern: | 476/2, 476/3, 476/4, 476/14, 656/12, 656/15, 656/16, 656/17, 656/19, 656/38, 656/41, 656/47, 656/51, 656/53, 656/55, 673/1, .758, .759, .873, 1373, .1375 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.4.1992 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 6.11.1992 |
+| ALTLAST N17: Gaswerk Wiener Neustadt |
+| Bezirk: | Wiener Neustadt |
+| Gemeinde: | Wiener Neustadt |
+| Katastralgemeinde: | Wiener Neustadt (23443) |
+| Grundstücksnummern: | 3650/4, 3650/80 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.7.1992 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
+| ALTLAST N18: ÖMV-Raffinerie Schwechat |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Schwechat |
+| Katastralgemeinde: | Mannswörth (5211) |
+| Grundstücksnummern: | 751 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 30.11.1992 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N19: Mülldeponie Purgstall-Süd |
+| Bezirk: | Scheibbs |
+| Gemeinde: | Purgstall an der Erlauf |
+| Katastralgemeinde: | Purgstall (22125) |
+| Grundstücksnummern: | 589/6 |
+| Katastralgemeinde: | Petzelsdorf (22123) |
+| Grundstücksnummern: | 213, 214, 240/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 11.1.1993 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.4.1993 |
+| ALTLAST N20: Raffinerie Vösendorf |
+| Bezirk: | Mödling |
+| Gemeinde: | Vösendorf |
+| Katastralgemeinde: | Vösendorf (16126) |
+| Grundstücksnummern: | .310, .785, 878/3, 878/5, 878/10, 878/11, 878/12 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.4.1993 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| ALTLAST N21: VOEST-Schredderanlage Laxenburg |
+| Bezirk: | Mödling |
+| Gemeinde: | Laxenburg |
+| Katastralgemeinde: | Laxenburg (16117) |
+| Grundstücksnummern: | 455/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.6.1993 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 26.7.1993 |
+| ALTLAST N22: Schmid Schraubenwerke Landsthal |
+| Bezirk: | Lilienfeld |
+| Gemeinde: | Hainfeld |
+| Katastralgemeinde: | Landsthal (19022) |
+| Grundstücksnummern: | 4/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 7.10.1994 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST N23: Mülldeponie Horn |
+| Bezirk: | Horn |
+| Gemeinde: | Horn |
+| Katastralgemeinde: | Horn (10027) |
+| Grundstücksnummern: | 451/1, 458, 1919, 1924/3 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 22.11.1994 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST N24: Paukner |
+| Bezirk: | Gänserndorf |
+| Gemeinde: | Schönkirchen-Reyersdorf |
+| Katastralgemeinde: | Schönkirchen (6020) |
+| Grundstücksnummern: | 219/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 26.5.1995 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N25: Hutter-Deponie |
+| Bezirk: | Krems-Land |
+| Gemeinde: | Mautern an der Donau |
+| Katastralgemeinde: | Mautern (12162) |
+| Grundstücksnummern: | 119, 121 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 19.2.1997 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 7.11.2000 |
+| ALTLAST N26: Säureteerablagerung Unterlanzendorf |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Lanzendorf |
+| Katastralgemeinde: | Unterlanzendorf (5221) |
+| Grundstücksnummern: | 222/12 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 5.9.1997 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 14.11.1997 |
+| ALTLAST N27: Parkplatz Brevillier Urban |
+| Bezirk: | Neunkirchen |
+| Gemeinde: | Neunkirchen |
+| Katastralgemeinde: | Neunkirchen (23321) |
+| Grundstücksnummern: | 314/3 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 11.12.1997 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 13.5.1998 |
+| ALTLAST N28: Linoleumfabrik Brunn am Gebirge |
+| Bezirk: | Mödling |
+| Gemeinde: | Brunn am Gebirge |
+| Katastralgemeinde: | Brunn am Gebirge (16105) |
+| Grundstücksnummern: | 1741/2, 1741/3, 1741/10, 1741/11, 1741/12 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.10.1998 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| ALTLAST N29: MKE Heidenreichstein |
+| Bezirk: | Gmünd |
+| Gemeinde: | Heidenreichstein |
+| Katastralgemeinde: | Heidenreichstein (7111) |
+| Grundstücksnummern: | .299/6, 300/1, 300/3, 300/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 23.11.1998 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 19.2.1999 |
+| ALTLAST N30: Deponie Glasfabrik Moosbrunn |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Moosbrunn |
+| Katastralgemeinde: | Moosbrunn (5213) |
+| Grundstücksnummern: | 1200/47, 1200/50, 1200/51, 1200/56, 1200/57 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 11.2.1999 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| ALTLAST N31: Deponie Metran |
+| Bezirk: | Amstetten |
+| Gemeinde: | Kematen an der Ybbs |
+| Katastralgemeinde: | Niederhausleiten (3337) |
+| Grundstücksnummern: | 93/1, 93/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 17.2.1999 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST N32: Deponie Ortmann |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Pernitz |
+| Katastralgemeinde: | Pernitz (23453) |
+| Grundstücksnummern: | 20 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 19.2.1999 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 31.7.2000 |
+| ALTLAST N33: Werft Korneuburg |
+| Bezirk: | Korneuburg |
+| Gemeinde: | Korneuburg |
+| Katastralgemeinde: | Korneuburg (11006) |
+| Grundstücksnummern: | 533/10, 533/15, 533/17, 533/24, 533/49, 533/50, 533/56, 533/57, 916/1, 916/2, .1325, .1326, .1327, .1328, 1334/2, 1334/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 6.7.1999 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| ALTLAST N34: Neunkirchner Schraubenwerke |
+| Bezirk: | Neunkirchen |
+| Gemeinde: | Neunkirchen |
+| Katastralgemeinde: | Neunkirchen (23321) |
+| Grundstücksnummern: | .288/22, .288/29 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 9.7.1999 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST N35: Glanzstoff - Deponie Nord |
+| Bezirk: | St. Pölten |
+| Gemeinde: | St. Pölten |
+| Katastralgemeinde: | Viehofen (19594) |
+| Grundstücksnummern: | 315/1, 316, 317/1, 318/2, 318/5, 318/6 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 30.11.1999 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| ALTLAST N36: Deponie Deutsch Wagram – Spindler |
+| Bezirk: | Gänserndorf |
+| Gemeinde: | Deutsch-Wagram |
+| Katastralgemeinde: | Deutsch-Wagram (6031) |
+| Grundstücksnummern: | 1708/1, 1708/15, 1708/16, 1708/17, 1719/1, 1719/2, 2319 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 18.1.2000 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 21.6.2000 |
+| ALTLAST N37: Deponie Wiener Neudorf |
+| Bezirk: | Mödling |
+| Gemeinde: | Wiener Neudorf |
+| Katastralgemeinde: | Wiener Neudorf (16128) |
+| Grundstücksnummern: | 434/3, 435/3, 436/20, 448/2, 448/21, 448/22, 448/24, 448/26, 448/27, 895 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 13.3.2000 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST N38: Fa. Kreihsl |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Purkersdorf |
+| Katastralgemeinde: | Purkersdorf (1906) |
+| Grundstücksnummern: | 59/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 21.3.2000 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 21.6.2000 |
+| ALTLAST N39: Sportplatz Wiener Neudorf |
+| Bezirk: | Mödling |
+| Gemeinde: | Wiener Neudorf |
+| Katastralgemeinde: | Wiener Neudorf (16128) |
+| Grundstücksnummern *1): | 436/17, 436/19, 448/8, 448/11, 448/12, 448/13, 448/14, 448/15, 448/18, 448/20, 448/23 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 13.4.2000 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 21.6.2000 |
+| *) Mit der Verordnung BGBl. II Nr. 207/2007 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 448/18, 448/20, 448/23 wurden bei der ALTLAST N37 (Datum der Altlastausweisung: 13.3.2000; Prioritätenklasse: 3; Datum der Prioritätenklassifizierung: 21.6.2000) gestrichen und bei der ALTLAST N39 ergänzt. |
+| ALTLAST N40: Gaswerk Stockerau |
+| Bezirk: | Korneuburg |
+| Gemeinde: | Stockerau |
+| Katastralgemeinde: | Stockerau (11142) |
+| Grundstücksnummern: | .408 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 24.7.2000 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST N41: Deponie MA 48 – Zwölfaxing |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Zwölfaxing |
+| Katastralgemeinde: | Zwölfaxing (5224) |
+| Grundstücksnummern: | 641/1, 641/2, 642/1, 642/2, 642/3, 645/1, 645/2, 645/3, 645/4, 645/5, 646/1, 646/2, 646/3, 646/4, 646/6, 646/7, 646/8, 646/9, 646/11 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 30.8.2000 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST N42: Gaswerk Baden |
+| Bezirk: | Baden |
+| Gemeinde: | Baden |
+| Katastralgemeinde: | Baden (4002) |
+| Grundstücksnummern: | .557 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 31.8.2000 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| ALTLAST N43: Waggonreparaturwerkstätte Deutsch-Wagram |
+| Bezirk: | Gänserndorf |
+| Gemeinde: | Deutsch-Wagram |
+| Katastralgemeinde: | Deutsch-Wagram (06031) |
+| Grundstücksnummern: | 1937 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 7.11.2000 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST N44: Betriebsdeponie Farbenfabrik Habich |
+| Bezirk: | Melk |
+| Gemeinde: | Leiben |
+| Katastralgemeinde: | Weitenegg (14170) |
+| Grundstücksnummern: | 197/1, 197/3 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 4.4.2001 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST N45: Putzerei Baumgartner |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Purkersdorf |
+| Katastralgemeinde: | Purkersdorf (1906) |
+| Grundstücksnummern: | .67/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 14.6.2001 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| ALTLAST N46: Tanklager Mare |
+| Bezirk: | Korneuburg |
+| Gemeinde: | Korneuburg |
+| Katastralgemeinde: | Korneuburg (11006) |
+| Grundstücksnummern: | .1330, .1331, .1332, .1333, 1340 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 27.8.2001 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N47: Wilhelmsburger Eisenwerke |
+| Bezirk: | St. Pölten Land |
+| Gemeinde: | Wilhelmsburg |
+| Katastralgemeinde: | Göblasbruck (19456) |
+| Grundstücksnummern: | 1177/2, 1177/37 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 26.11.2001 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST N48: Sanitätslager Maria Enzersdorf |
+| Bezirk: | Mödling |
+| Gemeinde: | Maria Enzersdorf |
+| Katastralgemeinde: | Maria Enzersdorf (16118) |
+| Grundstücksnummern: | 171 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 21.6.2002 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST N49: Deponie Tulln |
+| Bezirk: | Tulln |
+| Gemeinde: | Tulln an der Donau |
+| Katastralgemeinde: | Tulln (20189) |
+| Grundstücksnummern: | 2845/1, 2848, 2849, 2850, 2853 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 24.6.2002 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 16.9.2002 |
+| ALTLAST N50: Betriebsdeponie Wilhelmsburger Eisenwerke |
+| Bezirk: | St. Pölten Land |
+| Gemeinde: | Wilhelmsburg |
+| Katastralgemeinde: | Göblasbruck (19456) |
+| Grundstücksnummern: | 1177/1, 1177/36 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.11.2002 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST N51: Berndorf Objekt 92 |
+| Bezirk: | Baden |
+| Gemeinde: | Berndorf |
+| Katastralgemeinde: | Berndorf I (4302) |
+| Grundstücksnummern: | 727/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 4.4.2003 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST N52: Angerler Grube |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Theresienfeld |
+| Katastralgemeinde: | Theresienfeld (23436) |
+| Grundstücksnummern: | 473 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 2.6.2003 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST N53: Teerfabrik Rütgers – Angern |
+| Bezirk: | Gänserndorf |
+| Gemeinde: | Angern an der March |
+| Katastralgemeinde: | Angern (6001) |
+| Grundstücksnummern: | 616/1, 616/2, 616/3, 616/4, 620/2, 621, 715, 716/1, .716/2, .716/3, 716/4, 716/5, 716/8, 716/12, 716/13, 716/14, 716/15, .716/16, 716/17, 716/18, 716/19, 716/20, .716/21, 716/22, 716/24, .716/26, 716/27, 716/28, 716/29, .716/30, 716/31, 716/32, 716/33, 716/34, .716/35, .716/36, 716/37, 716/38, .716/39, .716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, .716/51, 716/52, 716/53, 716/54, 716/55, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, .716/82, 716/83, 716/84, 716/85, .716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, .716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, .717, 718/1, .719/3, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, .723/13, .723/14, .723/15, 723/16, 793/1, 793/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.9.2003 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N54: Beizschlammdeponie Ternitz |
+| Bezirk: | Neunkirchen |
+| Gemeinde: | Ternitz |
+| Katastralgemeinde: | Dunkelstein (23303) |
+| Grundstücksnummern: | 734/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.9.2004 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST N55: Betongrubenfelder – Grube 1 |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Eggendorf |
+| Katastralgemeinde: | Obereggendorf (23426) |
+| Grundstücksnummern: | 845/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.6.2005 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST N56: Betongrubenfelder – Grube 2 |
+| Bezirk: | Wiener Neustadt Land |
+| Gemeinde: | Eggendorf |
+| Katastralgemeinde: | Obereggendorf (23426) |
+| Grundstücksnummern: | 845/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.6.2005 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST N57: Deponie Wienerberger |
+| Bezirk: | Wien Umgebung |
+| Gemeinde: | Leopoldsdorf |
+| Katastralgemeinde: | Leopoldsdorf (05210) |
+| Grundstücksnummern: | 266/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.2006 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST N58: Heferlbach |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Schwechat |
+| Katastralgemeinde: | Mannswörth (05211) |
+| Grundstücksnummern: | 226/2, 227/1, 230, 231, 233/1, 234, 235, 238/1, 240, 244, 246, 248/2, 250, 251/1, 253/1, 253/2, 256, 259, 260, 265/1, 267/3, 268, 269, 284/2, 295/10, 295/25, 295/34, 295/44, 295/48, 295/50, 295/112, 295/117, 295/118, 295/119, 295/120, 295/122, 295/124, 295/125, 295/126, 295/127, 295/128, 295/129, 295/130, 295/131, 295/145, 295/146, 295/147, 295/148, 295/149, 295/150, 295/151, 295/152, 295/153, 295/160, 298/1, 298/2, 299/1, 299/2, 299/3, 299/4, 299/5, 300/1, 300/2, 300/3, 300/4, 301/1, 301/4, 301/5, 301/6, 302/2, 812/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.11.2006 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST N59: Putzerei Alaska |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Zwölfaxing |
+| Katastralgemeinde: | Zwölfaxing (05224) |
+| Grundstücksnummern: | 199/9 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.11.2006 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST N60: Lackfabrik Eisenstädter – Teilbereich Ost |
+| Bezirk: | Mödling |
+| Gemeinde: | Vösendorf |
+| Katastralgemeinde: | Vösendorf (16126) |
+| Grundstücksnummern: | .230/2, .230/3, 839 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.11.2006 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST N61: Deponie Rechte Kremszeile |
+| Bezirk: | Krems an der Donau |
+| Gemeinde: | Krems an der Donau |
+| Katastralgemeinde: | Krems (12114) |
+| Grundstücksnummern: | 3369/10, 3395/2, 3503, 3504, 3505 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.9.2007 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST N62: Deponie MA 48 – Eisenbahndreieck |
+| Bezirk: | Wien-Umgebung |
+| Gemeinde: | Gerasdorf bei Wien |
+| Katastralgemeinde: | Gerasdorf (01708) |
+| Grundstücksnummern: | 742/2, 743/1, 748/2, 769/1, 775/2, 776/1, 782/2, 783/1, 783/3, 810/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.2008 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N63: Metallwarenfabrik Franke |
+| Bezirk: | Gmünd |
+| Gemeinde: | Heidenreichstein |
+| Katastralgemeinde: | Kleinpertholz (07120) |
+| Grundstücksnummern: | 11/2, 11/6, 12, 16/4, 16/5 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.10.2008 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40096865","since":"2008-03-01","amended_by":"BGBl. II Nr. 73/2008"} -->
+<!-- {"label":"Anl. 4","id":"NOR40105019","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
 
-Anhang 4
-Oberösterreich
-____________________________________________________________________
-ALTLAST O1: Werksdeponie Klostermühle
-____________________________________________________________________
-Bezirk: Braunau am Inn
-Gemeinde: Braunau am Inn
-Katastralgemeinde: Ranshofen (40014)
-Grundstücksnummern: 1853/7
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.1990
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 11.3.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O2: Kiener-Deponie
-____________________________________________________________________
-Bezirk: Wels-Land
-Gemeinde: Aichkirchen
-Katastralgemeinde: Aichkirchen (51101)
-Grundstücksnummern: 345/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.1990
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.6.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O3: Bezirksmülldeponie Kröpfel
-____________________________________________________________________
-Bezirk: Vöcklabruck
-Gemeinde: Attnang-Puchheim
-Katastralgemeinde: Attnang-Puchheim (50303)
-Grundstücksnummern: 2320/6, 2320/8, 2405, 2408, 2411,
-2412, 2420/1, 2420/2, 2420/3
-Gemeinde: Redlham
-Katastralgemeinde: Redlham (50212)
-Grundstücksnummern: 3202/2, 3203, 3205, 3206, 3207, 3208,
-3209, 3210, 3211, 3212, 3213, 3217
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.1990
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 15.3.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O4: Wageneder Schottergrube
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Laakirchen
-Katastralgemeinde: Laakirchen (42131)
-Grundstücksnummern: 62/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 27.2.1990
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 16.8.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O5: Schwermetallsilos
-____________________________________________________________________
-Bezirk: Wels-Land
-Gemeinde: Aichkirchen
-Katastralgemeinde: Aichkirchen (51101)
-Grundstücksnummern: 345/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 13.5.1991
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 31.10.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O6: Mülldeponie Blankenbach
-____________________________________________________________________
-Bezirk: Braunau am Inn
-Gemeinde: Braunau am Inn
-Katastralgemeinde: Ranshofen (40014)
-Grundstücksnummern: 1853/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 19.8.1991
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O7: Kinderspielplatz Poschacherstraße
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-Grundstücksnummern: 457/1, 457/81
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 16.1.1992
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.4.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O8: Mülldeponie Steyr
-____________________________________________________________________
-Bezirk: Steyr-Stadt
-Gemeinde: Steyr
-Katastralgemeinde: Gleink (49207)
-Grundstücksnummern: 1077/1, 1077/2, 1080, 1081,
-1082, 1083, 1084, 1085/1,
-1085/2, 1086, 1088, 1089,
-1092/2, 1094/1, 1094/2,
-1094/3, 1097
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 16.1.1992
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O9: UNITECH
-____________________________________________________________________
-Bezirk: Kirchdorf an der Krems
-Gemeinde: Kirchdorf an der Krems
-Katastralgemeinde: Kirchdorf an der Krems (49105)
-Grundstücksnummern: .641, 753
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 25.3.1993
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.11.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O10: Alte Mülldeponie Taufkirchen
-____________________________________________________________________
-Bezirk: Grieskirchen
-Gemeinde: Taufkirchen an der Trattnach
-Katastralgemeinde: Mödelbach (44018)
-Grundstücksnummern: 471
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 2.7.1993
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.3.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O11: Putzerei Gassl
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Katzbach (45214)
-Grundstücksnummern: 274
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.1993
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O12: Büromöbelfabrik Hali
-____________________________________________________________________
-Bezirk: Eferding
-Gemeinde: Eferding
-Katastralgemeinde: Eferding (45005)
-Grundstücksnummern: 406/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 25.11.1993
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.2.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O13: Deponie Kappern
-____________________________________________________________________
-Bezirk: Wels-Land
-Gemeinde: Marchtrenk
-Katastralgemeinde: Marchtrenk (51216)
-Grundstücksnummern: 832/5
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 27.12.1993
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 13.2.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O14: Lagerplatz Kapler
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Linz (45203)
-Grundstücksnummern: 460/2
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 17.2.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O15: ACAMP
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Vorchdorf
-Katastralgemeinde: Eggenberg (42110)
-Grundstücksnummern: 418/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 21.2.1994
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.7.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O16: Putzerei Wasserbauer
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Vorchdorf
-Katastralgemeinde: Vorchdorf (42164)
-Grundstücksnummern: .38/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.3.1994
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O17: Putzerei Kirchmair
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Vorchdorf
-Katastralgemeinde: Vorchdorf (42164)
-Grundstücksnummern: .379
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.3.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 7.2.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O18: Jarosik
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Vorchdorf
-Katastralgemeinde: Vorchdorf (42164)
-Grundstücksnummern: 170/9
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.3.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.3.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O19: Spenglerei Aumayr
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Katzbach (45214)
-Grundstücksnummern: .25/3, .25/4, .25/5, 220/1
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: 676/2, .1586
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 16.6.1994
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 24.8.1994
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O20: Gerbereischlammdeponie Grubhof
-____________________________________________________________________
-Bezirk: Grieskirchen
-Gemeinde: Taufkirchen an der Trattnach
-Katastralgemeinde: Keneding (44012)
-Grundstücksnummern: 903/1, 903/2, 934/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.3.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O21: Wozabal Textilservice
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Katzbach (45214)
-Grundstücksnummern: .33/1, .33/6, .33/7, 313/2
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.11.1994
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 4.5.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O22: Eucalora
-____________________________________________________________________
-Bezirk: Kirchdorf an der Krems
-Gemeinde: Ried im Traunkreis
-Katastralgemeinde: Voitsdorf (51025)
-Grundstücksnummern *): .129, 517/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.11.1994
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 4.5.2001
-____________________________________________________________________
-*) Mit der Verordnung BGBl. II Nr. 73/2008 wurden die
-Grundstücksnummern aktualisiert. Die Grundstücksnummer 517/6 wurde
-gestrichen.
-____________________________________________________________________
-ALTLAST O23: Putzerei Pointner
-____________________________________________________________________
-Bezirk: Steyr-Stadt
-Gemeinde: Steyr
-Katastralgemeinde: Steyr (49233)
-Grundstücksnummern: 1224/27, .1969
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.12.1994
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 18.6.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O24: Landmaschinenfabrik Pöttinger, Werk II
-____________________________________________________________________
-Bezirk: Grieskirchen
-Gemeinde: Grieskirchen
-Katastralgemeinde: Parz (44020)
-Grundstücksnummern: 33
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 5.1.1995
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 16.8.1995
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O25: OKA-Mastlager
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Gmunden
-Katastralgemeinde: Gmunden (42116)
-Grundstücksnummern: 288/1, .548
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 31.3.1995
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 9.6.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O26: Redtenbacher Präzisionsteile
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Scharnstein
-Katastralgemeinde: Viechtwang (42163)
-Grundstücksnummern: .457, .481
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 31.7.1995
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.8.1996
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O27: Königswieser Maschinenbau
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Vorchdorf
-Katastralgemeinde: Feldham (42115)
-Grundstücksnummern: 228, 229/5, 229/6
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.9.1995
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.11.1998
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O28: Gaswerk Bad Ischl
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Bad Ischl
-Katastralgemeinde: Ahorn (42001)
-Grundstücksnummern: 360
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 25.1.1996
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 15.3.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O29: Hoval
-____________________________________________________________________
-Bezirk: Wels-Land
-Gemeinde: Marchtrenk
-Katastralgemeinde: Marchtrenk (51216)
-Grundstücksnummern: 1566/2
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 6.3.1996
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 3.7.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O30: Shell-Tanklager/Linz
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-____________________________________________________________________
-Grundstücksnummern: 1238/1, 1238/14, 1238/18
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 17.7.1996
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.7.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O31: Fa. Kempl
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Kleinmünchen (45202)
-Grundstücksnummern: 434/61, 462/2, 2093/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.8.1996
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O32: Betriebsdeponie Merckens
-____________________________________________________________________
-Bezirk: Freistadt
-Gemeinde: Tragwein
-Katastralgemeinde: Mistlberg (41109)
-Grundstücksnummern: 2182, 2183, 126/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 15.8.1996
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.3.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O33: Rohrbacher Lederfabrik
-____________________________________________________________________
-Bezirk: Rohrbach
-Gemeinde: Rohrbach in Oberösterreich
-Katastralgemeinde: Rohrbach (47320)
-Grundstücksnummern: .53/1, .53/2, .53/3, 3427, 3428
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 5.11.1996
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O34: Deponie Gradinger
-____________________________________________________________________
-Bezirk: Ried im Innkreis
-Gemeinde: Ort im Innkreis
-Katastralgemeinde: Aichberg (46001)
-Grundstücksnummern: 693/2, 702/1, 702/2, 702/3,
-705/1, 705/2, 705/3
-Katastralgemeinde: Ort im Innkreis (46025)
-Grundstücksnummern: 246/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 23.4.1997
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.3.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O35: Sofortdienst Zimmermann
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: 586/7
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 10.6.1997
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O36: Fural Metalldecken
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Gmunden
-Katastralgemeinde: Schlagen (42156)
-Grundstücksnummern: 18/1, .118
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 16.2.1998
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.8.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O37: Reindlmühl
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Altmünster
-Katastralgemeinde: Gmundnerberg (42117)
-Grundstücksnummern: 106, 111/3, 111/4, 1410/1,
-1443
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 16.2.1998
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 22.3.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O38: Steinmassl Grube
-____________________________________________________________________
-Bezirk: Kirchdorf an der Krems
-Gemeinde: Grünburg
-Katastralgemeinde: Obergrünburg (49009)
-Grundstücksnummern: 172, 173/2, 181/2, 475/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 13.4.1998
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.3.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O39: Glashütte Ingrid
-____________________________________________________________________
-Bezirk: Braunau am Inn
-Gemeinde: Lengau
-Katastralgemeinde: Krenwald (40114)
-Grundstücksnummern: .67/3, 594/3, 595/1, 613/3,
-613/6, 613/13, 615/6, 990/1,
-990/2, 990/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.5.1998
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O40: Holzmüllerstraße
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Kleinmünchen (45202)
-Grundstücksnummern: 409/5, 434/60
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 26.5.1998
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.8.1998
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O41: Ehemaliges Tanklager Seifriedsberger
-____________________________________________________________________
-Bezirk: Ried im Innkreis
-Gemeinde: Ried im Innkreis
-Katastralgemeinde: Ried im Innkreis (46149)
-Grundstücksnummern: 646/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 24.8.1998
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 15.3.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O42: Mülldeponie Reitling
-____________________________________________________________________
-Bezirk: Freistadt
-Gemeinde: Wartberg ob der Aist
-Katastralgemeinde: Untergaisbach (41114)
-Grundstücksnummern: 432, 476, 477
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 23.11.1998
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 19.6.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O43: Putzerei Lengauer
-____________________________________________________________________
-Bezirk: Perg
-Gemeinde: Schwertberg
-Katastralgemeinde: Schwertberg (43112)
-Grundstücksnummern: .66
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 28.10.1999
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 2.2.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O44: Chemiepark Linz
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-Grundstücksnummern: 568/7, 570/3, 570/5, 570/8,
-593/1, 601/1, 631/52, 1495/3,
-1615/1, 1615/2, 1616/1,
-1616/2, 1625/2, 1625/8,
-1625/10, 1625/11, 1625/12,
-1625/15, 1625/16, 1625/17,
-1625/18, 1625/20, 1625/21,
-1625/24, 1625/25, 1625/26,
-1625/28, 1625/30, 1625/32,
-1625/34, 1625/36, 1625/37,
-1625/38, 1625/48, 1625/56,
-1625/60, 1625/69, 1625/86,
-1625/94, 1625/105, 1625/106,
-1625/107, 1625/108, 1625/109,
-1625/112, 1629, 1639/5,
-1639/9, 1639/11, 1639/12,
-1640, 1641/5, 1641/6, 1642,
-1643/5, 1644, 1645/4, 1645/5,
-1645/6, 1651/1, 1651/2,
-1651/4, 1651/6, 1651/11, 1652,
-1663, 1665, 1670/4, 1671/1,
-1679/3, 1679/5, 1679/6,
-1679/7, 1679/13, 1679/14,
-1679/15, 1679/16, 1745, 1746
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 16.12.1999
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O45: Imprägnieranstalt Enns
-____________________________________________________________________
-Bezirk: Linz-Land
-Gemeinde: Enns
-Katastralgemeinde: Lorch (45107)
-Grundstücksnummern: 387/1, 387/3, 390/1, 390/4,
-390/6, 390/7, 525/1, 525/2,
-1700/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 2.2.2000
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O46: Deponie Piesslinger
-____________________________________________________________________
-Bezirk: Kirchdorf an der Krems
-Gemeinde: Molln
-Katastralgemeinde: Außerbreitenau (49002)
-Grundstücksnummern: 1003, 1004/5
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 23.10.2000
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.8.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O47: Krötzl-Grube
-____________________________________________________________________
-Bezirk: Wels-Land
-Gemeinde: Edt bei Lambach
-Katastralgemeinde: Kreisbichl (51115)
-Grundstücksnummern: 460, 461
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 9.11.2000
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.3.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O48: Spattgrube
-____________________________________________________________________
-Bezirk: Linz-Land
-Gemeinde: Enns
-Katastralgemeinde: Enns (45102)
-Grundstücksnummern: 1143/15, 1149/1, 1149/6,
-1149/7, 1149/8, 1149/9,
-1149/10, 1149/11, 1149/12,
-1149/20, 1149/22, 1149/23,
-1149/24, 1149/25, 1149/26,
-1149/29, 1149/31, 1149/32,
-1149/33, 1149/34, 1149/35,
-1149/36, 1149/37, 1149/38,
-1149/39, 1149/40, 1149/41,
-1149/42, 1149/43, 1149/44,
-1149/45, 1149/46, 1149/47,
-1149/48, 1149/49, 1149/50,
-1149/51, 1149/52, 1149/53,
-1149/54, 1149/55, 1149/56,
-1149/57, 1149/58, 1149/59,
-1149/60, 1149/61
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 21.12.2000
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.8.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O49: Zwidl Grube
-____________________________________________________________________
-Bezirk: Wels-Land
-Gemeinde: Steinhaus
-Katastralgemeinde: Oberschauersberg (51220)
-Grundstücksnummern: 2269
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 2.4.2001
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 23.5.2002
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O50: Schwellenimprägnierung Schneegattern
-____________________________________________________________________
-Bezirk: Braunau am Inn
-Gemeinde: Lengau
-Katastralgemeinde: Krenwald (40114)
-Grundstücksnummern: 470/1, 523/5, 604/3, 956,
-985/4, 986/7
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 21.8.2001
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O51: Hausmülldeponie Hollaberergraben
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-Grundstücksnummern: 650/7, 658/1, 658/2, 658/4,
-658/5, 658/6, 979/1, 979/2,
-1464/1, 1464/5, 1464/6,
-1464/7, 1464/8, 1464/14,
-1464/15, 1464/16
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 8.10.2001
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006)
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O53: Deponie Gusswerkstraße
-____________________________________________________________________
-Bezirk: Steyr-Stadt
-Gemeinde: Steyr
-Katastralgemeinde: Hinterberg (49210)
-Grundstücksnummern: 67
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 24.6.2002
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O54: Retentionsbecken Gusswerkstraße
-____________________________________________________________________
-Bezirk: Steyr-Stadt
-Gemeinde: Steyr
-Katastralgemeinde: Hinterberg (49210)
-Grundstücksnummern: 67
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 24.6.2002
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O55: Eumig
-____________________________________________________________________
-Bezirk: Kirchdorf an der Krems
-Gemeinde: Kirchdorf an der Krems
-Katastralgemeinde: Kirchdorf an der Krems (49105)
-Grundstücksnummern: .641, .642, .643, 753
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 16.7.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O56: Tontaubenschießplatz Treffling
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Katzbach (45214)
-Grundstücksnummern: 1444, 1445/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.8.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.3.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O57: Tontaubenschießplatz Kuchlmühle
-____________________________________________________________________
-Bezirk: Perg
-Gemeinde: Allerheiligen im Mühlkreis
-Katastralgemeinde: Lebing (43210)
-Grundstücksnummern: 1407, 1410/1, 1411, 1421,
-1424/2
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 19.8.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.4.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O58: Putzerei Gruber
-____________________________________________________________________
-Bezirk: Rohrbach
-Gemeinde: Rohrbach in Oberösterreich
-Katastralgemeinde: Rohrbach (47320)
-Grundstücksnummern: 34/2, .351
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 19.12.2002
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O59: BP-Tanklager Linz 2
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-Grundstücksnummern: 1599/1, 1599/2, 1599/3,
-1599/4, 1599/5, 1600/1,
-1600/2, 1600/3, 1600/4,
-1600/5, 1600/6, 1600/7
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 23.6.2003
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-ALTLAST O60: Putzerei Exclusiv Schwab
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: .318/7
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 29.8.2003
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O61: Putzerei Szöts
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: .900
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2003
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O62: Putzerei Schwab-Norge
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: .466
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 10.9.2003
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O63: Lokomotivfabrik Krauss - Trafoölschaden
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-Grundstücksnummern: 268/18
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 22.12.2003
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O64: Kitzmantel
-____________________________________________________________________
-Bezirk: Gmunden
-Gemeinde: Vorchdorf
-Katastralgemeinde: Vorchdorf (42164)
-Grundstücksnummern: 376/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 25.12.2003
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O65: Rappersberger Chemikalien
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: 482/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2004
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O66: Putzerei Käferböck
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: 951
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2004
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O67: BP-Tanklager Linz 1 alt - Schadensfall SF2A
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Lustenau (45204)
-Grundstücksnummern: 1485/2, 1485/8
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2004
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2004
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O68: Textilreinigung Britta
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Urfahr (45212)
-Grundstücksnummern: 155/19
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.6.2005
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O69: Deponie Freistadt
-____________________________________________________________________
-Bezirk: Freistadt
-Gemeinde: Freistadt
-Katastralgemeinde: Freistadt (41002)
-Grundstücksnummern: 252/3, 253, 262, 263/1, 263/2, 263/3
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.6.2005
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O70: Trilager Lederfabrik
-____________________________________________________________________
-Bezirk: Rohrbach
-Gemeinde: Rohrbach in Oberösterreich
-Katastralgemeinde: Rohrbach (47320)
-Grundstücksnummern: 47/2, 3424, 3426
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.2006
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.3.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O71: Christ Lacke
-____________________________________________________________________
-Bezirk: Linz
-Gemeinde: Linz
-Katastralgemeinde: Ufer (45209)
-Grundstücksnummern: 909/2, 914/3, 914/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2006
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O72: Putzerei Wurm
-____________________________________________________________________
-Bezirk: Urfahr-Umgebung
-Gemeinde: Gallneukirchen
-Katastralgemeinde: Gallneukirchen (45624)
-Grundstücksnummern: .93
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2006
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O73: Tankstelle Stiglechner
-____________________________________________________________________
-Bezirk: Urfahr-Umgebung
-Gemeinde: Gallneukirchen
-Katastralgemeinde: Gallneukirchen (45624)
-Grundstücksnummern: 120/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.11.2006
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.11.2006
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST O74: Klärschlammteiche Regionalkläranlage Asten
-____________________________________________________________________
-Bezirk: Linz-Land
-Gemeinde: Asten
-Katastralgemeinde: Raffelstetten (45110)
-Grundstücksnummern: 867/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.3.2008
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.3.2008
-____________________________________________________________________
+**Anhang 4**
+**Oberösterreich**
+| ALTLAST O1: Werksdeponie Klostermühle |
+| Bezirk: | Braunau am Inn |
+| Gemeinde: | Braunau am Inn |
+| Katastralgemeinde: | Ranshofen (40014) |
+| Grundstücksnummern: | 1853/7 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.1990 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 11.3.2002 |
+| ALTLAST O2: Kiener-Deponie |
+| Bezirk: | Wels-Land |
+| Gemeinde: | Aichkirchen |
+| Katastralgemeinde: | Aichkirchen (51101) |
+| Grundstücksnummern: | 345/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 20.6.2002 |
+| ALTLAST O3: Bezirksmülldeponie Kröpfel |
+| Bezirk: | Vöcklabruck |
+| Gemeinde: | Attnang-Puchheim |
+| Katastralgemeinde: | Attnang-Puchheim (50303) |
+| Grundstücksnummern: | 2320/6, 2320/8, 2405, 2408, 2411, 2412, 2420/1, 2420/2, 2420/3 |
+| Gemeinde: | Redlham |
+| Katastralgemeinde: | Redlham (50212) |
+| Grundstücksnummern: | 3202/2, 3203, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3213, 3217 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.1990 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.3.2007 |
+| ALTLAST O4: Wageneder Schottergrube |
+| Bezirk: | Gmunden |
+| Gemeinde: | Laakirchen |
+| Katastralgemeinde: | Laakirchen (42131) |
+| Grundstücksnummern: | 62/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 27.2.1990 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 16.8.1999 |
+| ALTLAST O5: Schwermetallsilos |
+| Bezirk: | Wels-Land |
+| Gemeinde: | Aichkirchen |
+| Katastralgemeinde: | Aichkirchen (51101) |
+| Grundstücksnummern: | 345/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 13.5.1991 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 31.10.1992 |
+| ALTLAST O6: Mülldeponie Blankenbach |
+| Bezirk: | Braunau am Inn |
+| Gemeinde: | Braunau am Inn |
+| Katastralgemeinde: | Ranshofen (40014) |
+| Grundstücksnummern: | 1853/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 19.8.1991 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST O7: Kinderspielplatz Poschacherstraße |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 457/1, 457/81 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 16.1.1992 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 27.4.1997 |
+| ALTLAST O8: Mülldeponie Steyr |
+| Bezirk: | Steyr-Stadt |
+| Gemeinde: | Steyr |
+| Katastralgemeinde: | Gleink (49207) |
+| Grundstücksnummern: | 1077/1, 1077/2, 1080, 1081, 1082, 1083, 1084, 1085/1, 1085/2, 1086, 1088, 1089, 1092/2, 1094/1, 1094/2, 1094/3, 1097 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 16.1.1992 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.11.2002 |
+| ALTLAST O9: UNITECH |
+| Bezirk: | Kirchdorf an der Krems |
+| Gemeinde: | Kirchdorf an der Krems |
+| Katastralgemeinde: | Kirchdorf an der Krems (49105) |
+| Grundstücksnummern: | .641, 753 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 25.3.1993 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
+| ALTLAST O10: Alte Mülldeponie Taufkirchen |
+| Bezirk: | Grieskirchen |
+| Gemeinde: | Taufkirchen an der Trattnach |
+| Katastralgemeinde: | Mödelbach (44018) |
+| Grundstücksnummern: | 471 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 2.7.1993 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 20.3.2000 |
+| ALTLAST O11: Putzerei Gassl |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Katzbach (45214) |
+| Grundstücksnummern: | 274 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.1993 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST O12: Büromöbelfabrik Hali |
+| Bezirk: | Eferding |
+| Gemeinde: | Eferding |
+| Katastralgemeinde: | Eferding (45005) |
+| Grundstücksnummern: | 406/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 25.11.1993 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 13.2.1997 |
+| ALTLAST O13: Deponie Kappern |
+| Bezirk: | Wels-Land |
+| Gemeinde: | Marchtrenk |
+| Katastralgemeinde: | Marchtrenk (51216) |
+| Grundstücksnummern: | 832/5 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 27.12.1993 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 13.2.2003 |
+| ALTLAST O14: Lagerplatz Kapler |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Linz (45203) |
+| Grundstücksnummern: | 460/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 17.2.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST O15: ACAMP |
+| Bezirk: | Gmunden |
+| Gemeinde: | Vorchdorf |
+| Katastralgemeinde: | Eggenberg (42110) |
+| Grundstücksnummern: | 418/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 21.2.1994 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.7.2002 |
+| ALTLAST O16: Putzerei Wasserbauer |
+| Bezirk: | Gmunden |
+| Gemeinde: | Vorchdorf |
+| Katastralgemeinde: | Vorchdorf (42164) |
+| Grundstücksnummern: | .38/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.3.1994 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST O17: Putzerei Kirchmair |
+| Bezirk: | Gmunden |
+| Gemeinde: | Vorchdorf |
+| Katastralgemeinde: | Vorchdorf (42164) |
+| Grundstücksnummern: | .379 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.3.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 7.2.2003 |
+| ALTLAST O18: Jarosik |
+| Bezirk: | Gmunden |
+| Gemeinde: | Vorchdorf |
+| Katastralgemeinde: | Vorchdorf (42164) |
+| Grundstücksnummern: | 170/9 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.3.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 23.3.1999 |
+| ALTLAST O19: Spenglerei Aumayr |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Katzbach (45214) |
+| Grundstücksnummern: | .25/3, .25/4, .25/5, 220/1 |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | 676/2, .1586 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 16.6.1994 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 24.8.1994 |
+| ALTLAST O20: Gerbereischlammdeponie Grubhof |
+| Bezirk: | Grieskirchen |
+| Gemeinde: | Taufkirchen an der Trattnach |
+| Katastralgemeinde: | Keneding (44012) |
+| Grundstücksnummern: | 903/1, 903/2, 934/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 5.9.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 23.3.2004 |
+| ALTLAST O21: Wozabal Textilservice |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Katzbach (45214) |
+| Grundstücksnummern: | .33/1, .33/6, .33/7, 313/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.11.1994 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| ALTLAST O22: Eucalora |
+| Bezirk: | Kirchdorf an der Krems |
+| Gemeinde: | Ried im Traunkreis |
+| Katastralgemeinde: | Voitsdorf (51025) |
+| Grundstücksnummern *): | .129, 517/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.11.1994 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| *) Mit der Verordnung BGBl. II Nr. 73/2008 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 517/6 wurde gestrichen. |
+| ALTLAST O23: Putzerei Pointner |
+| Bezirk: | Steyr-Stadt |
+| Gemeinde: | Steyr |
+| Katastralgemeinde: | Steyr (49233) |
+| Grundstücksnummern: | 1224/27, .1969 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.12.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 18.6.2003 |
+| ALTLAST O24: Landmaschinenfabrik Pöttinger, Werk II |
+| Bezirk: | Grieskirchen |
+| Gemeinde: | Grieskirchen |
+| Katastralgemeinde: | Parz (44020) |
+| Grundstücksnummern: | 33 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 5.1.1995 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 16.8.1995 |
+| ALTLAST O25: OKA-Mastlager |
+| Bezirk: | Gmunden |
+| Gemeinde: | Gmunden |
+| Katastralgemeinde: | Gmunden (42116) |
+| Grundstücksnummern: | 288/1, .548 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 31.3.1995 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| ALTLAST O26: Redtenbacher Präzisionsteile |
+| Bezirk: | Gmunden |
+| Gemeinde: | Scharnstein |
+| Katastralgemeinde: | Viechtwang (42163) |
+| Grundstücksnummern: | .457, .481 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 31.7.1995 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 23.8.1996 |
+| ALTLAST O27: Königswieser Maschinenbau |
+| Bezirk: | Gmunden |
+| Gemeinde: | Vorchdorf |
+| Katastralgemeinde: | Feldham (42115) |
+| Grundstücksnummern: | 228, 229/5, 229/6 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.9.1995 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 27.11.1998 |
+| ALTLAST O28: Gaswerk Bad Ischl |
+| Bezirk: | Gmunden |
+| Gemeinde: | Bad Ischl |
+| Katastralgemeinde: | Ahorn (42001) |
+| Grundstücksnummern: | 360 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 25.1.1996 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.3.2007 |
+| ALTLAST O29: Hoval |
+| Bezirk: | Wels-Land |
+| Gemeinde: | Marchtrenk |
+| Katastralgemeinde: | Marchtrenk (51216) |
+| Grundstücksnummern: | 1566/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 6.3.1996 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 3.7.2003 |
+| ALTLAST O30: Shell-Tanklager/Linz |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 1238/1, 1238/14, 1238/18 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 17.7.1996 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 28.7.1997 |
+| ALTLAST O31: Fa. Kempl |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Kleinmünchen (45202) |
+| Grundstücksnummern: | 434/61, 462/2, 2093/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.8.1996 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST O32: Betriebsdeponie Merckens |
+| Bezirk: | Freistadt |
+| Gemeinde: | Tragwein |
+| Katastralgemeinde: | Mistlberg (41109) |
+| Grundstücksnummern: | 2182, 2183, 126/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.8.1996 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 22.3.2004 |
+| ALTLAST O33: Rohrbacher Lederfabrik |
+| Bezirk: | Rohrbach |
+| Gemeinde: | Rohrbach in Oberösterreich |
+| Katastralgemeinde: | Rohrbach (47320) |
+| Grundstücksnummern: | .53/1, .53/2, .53/3, 3427, 3428 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 5.11.1996 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST O34: Deponie Gradinger |
+| Bezirk: | Ried im Innkreis |
+| Gemeinde: | Ort im Innkreis |
+| Katastralgemeinde: | Aichberg (46001) |
+| Grundstücksnummern: | 693/2, 702/1, 702/2, 702/3, 705/1, 705/2, 705/3 |
+| Katastralgemeinde: | Ort im Innkreis (46025) |
+| Grundstücksnummern: | 246/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 23.4.1997 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| ALTLAST O35: Sofortdienst Zimmermann |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | 586/7 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 10.6.1997 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST O36: Fural Metalldecken |
+| Bezirk: | Gmunden |
+| Gemeinde: | Gmunden |
+| Katastralgemeinde: | Schlagen (42156) |
+| Grundstücksnummern: | 18/1, .118 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 16.2.1998 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| ALTLAST O37: Reindlmühl |
+| Bezirk: | Gmunden |
+| Gemeinde: | Altmünster |
+| Katastralgemeinde: | Gmundnerberg (42117) |
+| Grundstücksnummern: | 106, 111/3, 111/4, 1410/1, 1443 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 16.2.1998 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 22.3.2002 |
+| ALTLAST O38: Steinmassl Grube |
+| Bezirk: | Kirchdorf an der Krems |
+| Gemeinde: | Grünburg |
+| Katastralgemeinde: | Obergrünburg (49009) |
+| Grundstücksnummern: | 172, 173/2, 181/2, 475/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 13.4.1998 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| ALTLAST O39: Glashütte Ingrid |
+| Bezirk: | Braunau am Inn |
+| Gemeinde: | Lengau |
+| Katastralgemeinde: | Krenwald (40114) |
+| Grundstücksnummern: | .67/3, 594/3, 595/1, 613/3, 613/6, 613/13, 615/6, 990/1, 990/2, 990/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.5.1998 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST O40: Holzmüllerstraße |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Kleinmünchen (45202) |
+| Grundstücksnummern: | 409/5, 434/60 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 26.5.1998 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 27.8.1998 |
+| ALTLAST O41: Ehemaliges Tanklager Seifriedsberger |
+| Bezirk: | Ried im Innkreis |
+| Gemeinde: | Ried im Innkreis |
+| Katastralgemeinde: | Ried im Innkreis (46149) |
+| Grundstücksnummern: | 646/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 24.8.1998 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.3.2007 |
+| ALTLAST O42: Mülldeponie Reitling |
+| Bezirk: | Freistadt |
+| Gemeinde: | Wartberg ob der Aist |
+| Katastralgemeinde: | Untergaisbach (41114) |
+| Grundstücksnummern: | 432, 476, 477 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 23.11.1998 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 19.6.2001 |
+| ALTLAST O43: Putzerei Lengauer |
+| Bezirk: | Perg |
+| Gemeinde: | Schwertberg |
+| Katastralgemeinde: | Schwertberg (43112) |
+| Grundstücksnummern: | .66 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 28.10.1999 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| ALTLAST O44: Chemiepark Linz |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 568/7, 570/3, 570/5, 570/8, 593/1, 601/1, 631/52, 1495/3, 1615/1, 1615/2, 1616/1, 1616/2, 1625/2, 1625/8, 1625/10, 1625/11, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/24, 1625/25, 1625/26, 1625/28, 1625/30, 1625/32, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/56, 1625/60, 1625/69, 1625/86, 1625/94, 1625/105, 1625/106, 1625/107, 1625/108, 1625/109, 1625/112, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1745, 1746 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 16.12.1999 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST O45: Imprägnieranstalt Enns |
+| Bezirk: | Linz-Land |
+| Gemeinde: | Enns |
+| Katastralgemeinde: | Lorch (45107) |
+| Grundstücksnummern: | 387/1, 387/3, 390/1, 390/4, 390/6, 390/7, 525/1, 525/2, 1700/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 2.2.2000 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST O46: Deponie Piesslinger |
+| Bezirk: | Kirchdorf an der Krems |
+| Gemeinde: | Molln |
+| Katastralgemeinde: | Außerbreitenau (49002) |
+| Grundstücksnummern: | 1003, 1004/5 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 23.10.2000 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| ALTLAST O47: Krötzl-Grube |
+| Bezirk: | Wels-Land |
+| Gemeinde: | Edt bei Lambach |
+| Katastralgemeinde: | Kreisbichl (51115) |
+| Grundstücksnummern: | 460, 461 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 9.11.2000 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 27.3.2001 |
+| ALTLAST O48: Spattgrube |
+| Bezirk: | Linz-Land |
+| Gemeinde: | Enns |
+| Katastralgemeinde: | Enns (45102) |
+| Grundstücksnummern: | 1143/15, 1149/1, 1149/6, 1149/7, 1149/8, 1149/9, 1149/10, 1149/11, 1149/12, 1149/20, 1149/22, 1149/23, 1149/24, 1149/25, 1149/26, 1149/29, 1149/31, 1149/32, 1149/33, 1149/34, 1149/35, 1149/36, 1149/37, 1149/38, 1149/39, 1149/40, 1149/41, 1149/42, 1149/43, 1149/44, 1149/45, 1149/46, 1149/47, 1149/48, 1149/49, 1149/50, 1149/51, 1149/52, 1149/53, 1149/54, 1149/55, 1149/56, 1149/57, 1149/58, 1149/59, 1149/60, 1149/61 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 21.12.2000 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| ALTLAST O49: Zwidl Grube |
+| Bezirk: | Wels-Land |
+| Gemeinde: | Steinhaus |
+| Katastralgemeinde: | Oberschauersberg (51220) |
+| Grundstücksnummern: | 2269 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 2.4.2001 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 23.5.2002 |
+| ALTLAST O50: Schwellenimprägnierung Schneegattern |
+| Bezirk: | Braunau am Inn |
+| Gemeinde: | Lengau |
+| Katastralgemeinde: | Krenwald (40114) |
+| Grundstücksnummern: | 470/1, 523/5, 604/3, 956, 985/4, 986/7 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 21.8.2001 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST O51: Hausmülldeponie Hollaberergraben |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 650/7, 658/1, 658/2, 658/4, 658/5, 658/6, 979/1, 979/2, 1464/1, 1464/5, 1464/6, 1464/7, 1464/8, 1464/14, 1464/15, 1464/16 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 8.10.2001 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006) |
+| ALTLAST O53: Deponie Gusswerkstraße |
+| Bezirk: | Steyr-Stadt |
+| Gemeinde: | Steyr |
+| Katastralgemeinde: | Hinterberg (49210) |
+| Grundstücksnummern: | 67 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 24.6.2002 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST O54: Retentionsbecken Gusswerkstraße |
+| Bezirk: | Steyr-Stadt |
+| Gemeinde: | Steyr |
+| Katastralgemeinde: | Hinterberg (49210) |
+| Grundstücksnummern: | 67 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 24.6.2002 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST O55: Eumig |
+| Bezirk: | Kirchdorf an der Krems |
+| Gemeinde: | Kirchdorf an der Krems |
+| Katastralgemeinde: | Kirchdorf an der Krems (49105) |
+| Grundstücksnummern: | .641, .642, .643, 753 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 16.7.2002 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST O56: Tontaubenschießplatz Treffling |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Katzbach (45214) |
+| Grundstücksnummern: | 1444, 1445/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.8.2002 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| ALTLAST O57: Tontaubenschießplatz Kuchlmühle |
+| Bezirk: | Perg |
+| Gemeinde: | Allerheiligen im Mühlkreis |
+| Katastralgemeinde: | Lebing (43210) |
+| Grundstücksnummern: | 1407, 1410/1, 1411, 1421, 1424/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 19.8.2002 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 14.4.2003 |
+| ALTLAST O58: Putzerei Gruber |
+| Bezirk: | Rohrbach |
+| Gemeinde: | Rohrbach in Oberösterreich |
+| Katastralgemeinde: | Rohrbach (47320) |
+| Grundstücksnummern: | 34/2, .351 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 19.12.2002 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST O59: BP-Tanklager Linz 2 |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 1599/1, 1599/2, 1599/3, 1599/4, 1599/5, 1600/1, 1600/2, 1600/3, 1600/4, 1600/5, 1600/6, 1600/7 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 23.6.2003 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST O60: Putzerei Exclusiv Schwab |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | .318/7 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 29.8.2003 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST O61: Putzerei Szöts |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | .900 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.2003 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST O62: Putzerei Schwab-Norge |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | .466 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 10.9.2003 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST O63: Lokomotivfabrik Krauss – Trafoölschaden |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 268/18 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 22.12.2003 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST O64: Kitzmantel |
+| Bezirk: | Gmunden |
+| Gemeinde: | Vorchdorf |
+| Katastralgemeinde: | Vorchdorf (42164) |
+| Grundstücksnummern: | 376/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 25.12.2003 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST O65: Rappersberger Chemikalien |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | 482/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.2004 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST O66: Putzerei Käferböck |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | 951 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.2004 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST O67: BP-Tanklager Linz 1 alt - Schadensfall SF2A |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 1485/2, 1485/8 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.2004 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| ALTLAST O68: Textilreinigung Britta |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummern: | 155/19 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.6.2005 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST O69: Deponie Freistadt |
+| Bezirk: | Freistadt |
+| Gemeinde: | Freistadt |
+| Katastralgemeinde: | Freistadt (41002) |
+| Grundstücksnummern: | 252/3, 253, 262, 263/1, 263/2, 263/3 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.6.2005 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST O70: Trilager Lederfabrik |
+| Bezirk: | Rohrbach |
+| Gemeinde: | Rohrbach in Oberösterreich |
+| Katastralgemeinde: | Rohrbach (47320) |
+| Grundstücksnummern: | 47/2, 3424, 3426 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.3.2006 |
+| Prioritätenklasse: | 2 |
+| Datum derPrioritätenklassifizierung: | 1.3.2006 |
+| ALTLAST O71: Christ Lacke |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Ufer (45209) |
+| Grundstücksnummern: | 909/2, 914/3, 914/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.11.2006 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST O72: Putzerei Wurm |
+| Bezirk: | Urfahr-Umgebung |
+| Gemeinde: | Gallneukirchen |
+| Katastralgemeinde: | Gallneukirchen (45624) |
+| Grundstücksnummern: | .93 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.11.2006 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST O73: Tankstelle Stiglechner |
+| Bezirk: | Urfahr-Umgebung |
+| Gemeinde: | Gallneukirchen |
+| Katastralgemeinde: | Gallneukirchen (45624) |
+| Grundstücksnummern: | 120/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.11.2006 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| ALTLAST O74: Klärschlammteiche Regionalkläranlage Asten |
+| Bezirk: | Linz-Land |
+| Gemeinde: | Asten |
+| Katastralgemeinde: | Raffelstetten (45110) |
+| Grundstücksnummern: | 867/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.3.2008 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| ALTLAST O75: Schlammteiche Vogl |
+| Bezirk: | Braunau/Inn |
+| Gemeinde: | Mattighofen |
+| Katastralgemeinde: | Mattighofen (40117) |
+| Grundstücksnummern: | 664/5, 688/1, 886, 928 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 10.4.2009 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40101774","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
@@ -3025,688 +1681,333 @@ ____________________________________________________________________
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40101775","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
+<!-- {"label":"Anl. 6","id":"NOR40105020","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
 
-Anhang 6
-Steiermark
-____________________________________________________________________
-ALTLAST ST1: Teerfabrik Lederer-Mellitzer
-____________________________________________________________________
-Bezirk: Leibnitz
-Gemeinde: Stocking
-Katastralgemeinde: Sukdull (66428)
-Grundstücksnummern: .37/1, 812/4, 812/11
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 25.7.1990
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.5.1994
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST2: Ehemalige Glasfabrik
-____________________________________________________________________
-Bezirk: Graz
-Gemeinde: Graz
-Katastralgemeinde: Gösting (63112)
-Grundstücksnummern: 436/1
-Katastralgemeinde: Algersdorf (63107)
-Grundstücksnummern: 388
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 19.2.1991
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST3: Schlackenhalde Judenburg
-____________________________________________________________________
-Bezirk: Judenburg
-Gemeinde: Judenburg
-Katastralgemeinde: Waltersdorf (65035)
-Grundstücksnummern: 178/1, 178/2, 178/3, 178/4,
-.264
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 17.7.1991
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 29.12.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST4: Rigips-Deponie Eselsbach
-____________________________________________________________________
-Bezirk: Liezen
-Gemeinde: Bad Aussee
-Katastralgemeinde: Straßen (67010)
-Grundstücksnummern: 1420/1, 1423/1, 1423/2,
-1424/1, 1424/9, 1424/10,
-1432/2, 1576/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 19.9.1991
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 26.9.1996
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST5: Rösslergrube
-____________________________________________________________________
-Bezirk: Leibnitz
-Gemeinde: Lang
-Katastralgemeinde: Jöss (66127)
-Grundstücksnummern: 780
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 18.11.1991
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.4.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST6: Deponie Steirische Montanwerke AG
-____________________________________________________________________
-Bezirk: Graz-Umgebung
-Gemeinde: Deutschfeistritz
-Katastralgemeinde: Prenning (63021)
-Grundstücksnummern: 555/1, 555/2, 557/1, 558/2,
-559, 560, 566, 567, 568,
-570/1, 570/2, 570/3, 574/1,
-574/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 9.3.1992
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.4.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST7: Gärtnerei Thianich
-____________________________________________________________________
-Bezirk: Graz-Umgebung
-Gemeinde: Zettling
-Katastralgemeinde: Zettling (63294)
-Grundstücksnummern: 51/5
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 26.8.1992
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 6.11.1992
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST8: Bildröhrenwerk Lebring
-____________________________________________________________________
-Bezirk: Leibnitz
-Gemeinde: Lebring-Sankt Margarethen
-Katastralgemeinde: Lebring (66418)
-Grundstücksnummern: 168, 188, 189, 191
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 4.11.1992
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.4.1996
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST9: AGIP/St. Michael
-____________________________________________________________________
-Bezirk: Leoben
-Gemeinde: Sankt Michael in
-Obersteiermark
-Katastralgemeinde: Liesingthal (60331)
-Grundstücksnummern: 333/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 30.11.1992
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.11.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST10: Halde Donawitz
-____________________________________________________________________
-Bezirk: Leoben
-Gemeinde: Leoben
-Katastralgemeinde: Waasen (60365)
-Grundstücksnummern: 277/11, 333, 366/2, 366/3,
-368/1, 368/3, 383/1, 388,
-392/1, 396, 397, 399, 400,
-402, 403
-Katastralgemeinde: Donawitz (60303)
-Grundstücksnummern: 614/1, 614/4, 622, 623
-Katastralgemeinde: Judendorf (60315)
-Grundstücksnummern: 298, 302/1, 302/4, 304, 307/1,
-308, 310, 316, 371
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 21.12.1992
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.4.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST11: Deponie Alois-Gerstl-Weg
-____________________________________________________________________
-Bezirk: Feldbach
-Gemeinde: Feldbach
-Katastralgemeinde: Feldbach (62111)
-Grundstücksnummern: 111/1, 111/2, 111/4, 111/5,
-111/7, 111/9, .831, .832,
-.833, .834, .835, .836, .837,
-.838, .839, .840
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 1.4.1993
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.2.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST12: Putzerei Pammer
-____________________________________________________________________
-Bezirk: Feldbach
-Gemeinde: Fehring
-Katastralgemeinde: Fehring (62004)
-Grundstücksnummern: 976
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 16.9.1993
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.11.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST13: Putzerei Andrea
-____________________________________________________________________
-Bezirk: Feldbach
-Gemeinde: Fehring
-Katastralgemeinde: Fehring (62004)
-Grundstücksnummern: 1023
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.1993
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.11.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST14: Chemische Reinigung Rath
-____________________________________________________________________
-Bezirk: Deutschlandsberg
-Gemeinde: Eibiswald
-Katastralgemeinde: Eibiswald (61112)
-Grundstücksnummern: .70, 923/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.1993
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 10.11.1993
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST15: Alte Gemeindedeponie Frohnleiten
-____________________________________________________________________
-Bezirk: Graz-Umgebung
-Gemeinde: Frohnleiten
-Katastralgemeinde: Laas (63013)
-Grundstücksnummern: 2/1, 2/4, .5, 8, 9, 10, 11,
-18/1, 18/2, 19/1, 19/2, 19/3,
-19/4, 19/5, 19/6, 20, 23, 24
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 6.12.1994
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.8.1998
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST16: Schwellenimprägnierung Stainach
-____________________________________________________________________
-Bezirk: Liezen
-Gemeinde: Stainach
-Katastralgemeinde: Stainach (67315)
-Grundstücksnummern: 289/4, 306/1, 320, 321/2,
-638/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 1.4.1996
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST17: Frachtenbahnhof Mürzzuschlag
-____________________________________________________________________
-Bezirk: Mürzzuschlag
-Gemeinde: Mürzzuschlag
-Katastralgemeinde: Mürzzuschlag (60517)
-Grundstücksnummern: 504/1, 653/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 27.5.1996
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST18: Putzerei Scherf
-____________________________________________________________________
-Bezirk: Graz-Umgebung
-Gemeinde: Frohnleiten
-Katastralgemeinde: Frohnleiten (63004)
-Grundstücksnummern: .46
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.2.1998
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST19: Gerbereideponie Schmidt
-____________________________________________________________________
-Bezirk: Weiz
-Gemeinde: Weiz
-Katastralgemeinde: Weiz (68266)
-Grundstücksnummern: 740/1, 740/2, 785/1, 1367
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 26.2.1998
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 13.5.1998
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST20: Gaswerk Rudersdorf
-____________________________________________________________________
-Bezirk: Graz
-Gemeinde: Graz
-Katastralgemeinde: Rudersdorf (63118)
-Grundstücksnummern: 347/4, .350, 428/13, 573
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 11.3.1999
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 9.6.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST21: Putzerei Hlatky
-____________________________________________________________________
-Bezirk: Judenburg
-Gemeinde: Judenburg
-Katastralgemeinde: Judenburg (65013)
-Grundstücksnummern: .58/1, .949
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 26.3.2001
-____________________________________________________________________
-Prioritätenklasse: -
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: -
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST22: Ventrex
-____________________________________________________________________
-Bezirk: Graz
-Gemeinde: Graz
-Katastralgemeinde: Jakomini (63106)
-Grundstücksnummern: 2236/4, 2241/2, 2241/17,
-2241/23
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.9.2007
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.9.2007
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST ST23: Alpenteer
-____________________________________________________________________
-Bezirk: Graz
-Gemeinde: Graz
-Katastralgemeinde: Gries (63105)
-Grundstücksnummern: 1737/2, 1904/1, 1904/5,
-1905/1, 1905/3, 1905/4,
-1905/5, 1906/1, 1906/4
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 15.10.2008
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.10.2008
-____________________________________________________________________
+**Anhang 6**
+**Steiermark**
+| ALTLAST ST1: Teerfabrik Lederer-Mellitzer |
+| Bezirk: | Leibnitz |
+| Gemeinde: | Stocking |
+| Katastralgemeinde: | Sukdull (66428) |
+| Grundstücksnummern: | 37/1, 812/4, 812/11 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 25.7.1990 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.5.1994 |
+| ALTLAST ST2: Glasfabrik Gösting |
+| Bezirk: | Graz |
+| Gemeinde: | Graz |
+| Katastralgemeinde: | Algersdorf (63107) |
+| Grundstücksnummern: | 388 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 19.2.1991 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST ST3: Schlackenhalde Judenburg |
+| Bezirk: | Judenburg |
+| Gemeinde: | Judenburg |
+| Katastralgemeinde: | Waltersdorf (65035) |
+| Grundstücksnummern: | 178/1, 178/2, 178/3, 178/4, .264 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 17.7.1991 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 29.12.1999 |
+| ALTLAST ST4: Rigips-Deponie Eselsbach |
+| Bezirk: | Liezen |
+| Gemeinde: | Bad Aussee |
+| Katastralgemeinde: | Straßen (67010) |
+| Grundstücksnummern: | 1420/1, 1423/1, 1423/2, 1424/1, 1424/9, 1424/10, 1432/2, 1576/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 19.9.1991 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 26.9.1996 |
+| ALTLAST ST5: Rösslergrube |
+| Bezirk: | Leibnitz |
+| Gemeinde: | Lang |
+| Katastralgemeinde: | Jöss (66127) |
+| Grundstücksnummern: | 780 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 18.11.1991 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| ALTLAST ST6: Deponie Steirische Montanwerke AG |
+| Bezirk: | Graz-Umgebung |
+| Gemeinde: | Deutschfeistritz |
+| Katastralgemeinde: | Prenning (63021) |
+| Grundstücksnummern: | 555/1, 555/2, 557/1, 558/2, 559, 560, 566, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 9.3.1992 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| ALTLAST ST7: Gärtnerei Thianich |
+| Bezirk: | Graz-Umgebung |
+| Gemeinde: | Zettling |
+| Katastralgemeinde: | Zettling (63294) |
+| Grundstücksnummern: | 51/5 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 26.8.1992 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 6.11.1992 |
+| ALTLAST ST8: Bildröhrenwerk Lebring |
+| Bezirk: | Leibnitz |
+| Gemeinde: | Lebring-Sankt Margarethen |
+| Katastralgemeinde: | Lebring (66418) |
+| Grundstücksnummern: | 168, 188, 189, 191 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 4.11.1992 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.4.1996 |
+| ALTLAST ST9: AGIP/St. Michael |
+| Bezirk: | Leoben |
+| Gemeinde: | Sankt Michael in |
+| Obersteiermark |
+| Katastralgemeinde: | Liesingthal (60331) |
+| Grundstücksnummern: | 333/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 30.11.1992 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 20.11.1997 |
+| ALTLAST ST10: Halde Donawitz |
+| Bezirk: | Leoben |
+| Gemeinde: | Leoben |
+| Katastralgemeinde: | Waasen (60365) |
+| Grundstücksnummern: | 277/11, 333, 366/2, 366/3, 368/1, 368/3, 383/1, 388, 392/1, 396, 397, 399, 400, 402, 403 |
+| Katastralgemeinde: | Donawitz (60303) |
+| Grundstücksnummern: | 614/1, 614/4, 622, 623 |
+| Katastralgemeinde: | Judendorf (60315) |
+| Grundstücksnummern: | 298, 302/1, 302/4, 304, 307/1, 308, 310, 316, 371 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 21.12.1992 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.4.1993 |
+| ALTLAST ST11: Deponie Alois-Gerstl-Weg |
+| Bezirk: | Feldbach |
+| Gemeinde: | Feldbach |
+| Katastralgemeinde: | Feldbach (62111) |
+| Grundstücksnummern: | 111/1, 111/2, 111/4, 111/5, 111/7, 111/9, .831, .832, .833, .834, .835, .836, .837, .838, .839, .840 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.4.1993 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 13.2.2003 |
+| ALTLAST ST12: Putzerei Pammer |
+| Bezirk: | Feldbach |
+| Gemeinde: | Fehring |
+| Katastralgemeinde: | Fehring (62004) |
+| Grundstücksnummern: | 976 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 16.9.1993 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
+| ALTLAST ST13: Putzerei Andrea |
+| Bezirk: | Feldbach |
+| Gemeinde: | Fehring |
+| Katastralgemeinde: | Fehring (62004) |
+| Grundstücksnummern: | 1023 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.1993 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
+| ALTLAST ST14: Chemische Reinigung Rath |
+| Bezirk: | Deutschlandsberg |
+| Gemeinde: | Eibiswald |
+| Katastralgemeinde: | Eibiswald (61112) |
+| Grundstücksnummern: | 70, 923/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.1993 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
+| ALTLAST ST15: Alte Gemeindedeponie Frohnleiten |
+| Bezirk: | Graz-Umgebung |
+| Gemeinde: | Frohnleiten |
+| Katastralgemeinde: | Laas (63013) |
+| Grundstücksnummern: | 2/1, 2/4, .5, 8, 9, 10, 11, 18/1, 18/2, 19/1, 19/2, 19/3, 19/4, 19/5, 19/6, 20, 23, 24 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 6.12.1994 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 27.8.1998 |
+| ALTLAST ST16: Schwellenimprägnierung Stainach |
+| Bezirk: | Liezen |
+| Gemeinde: | Stainach |
+| Katastralgemeinde: | Stainach (67315) |
+| Grundstücksnummern: | 289/4, 306/1, 320, 321/2, 638/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.4.1996 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST ST17: Frachtenbahnhof Mürzzuschlag |
+| Bezirk: | Mürzzuschlag |
+| Gemeinde: | Mürzzuschlag |
+| Katastralgemeinde: | Mürzzuschlag (60517) |
+| Grundstücksnummern: | 504/1, 653/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 27.5.1996 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST ST18: Putzerei Scherf |
+| Bezirk: | Graz-Umgebung |
+| Gemeinde: | Frohnleiten |
+| Katastralgemeinde: | Frohnleiten (63004) |
+| Grundstücksnummern: | .46 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.2.1998 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST ST19: Gerbereideponie Schmidt |
+| Bezirk: | Weiz |
+| Gemeinde: | Weiz |
+| Katastralgemeinde: | Weiz (68266) |
+| Grundstücksnummern: | 740/1, 740/2, 785/1, 1367 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 26.2.1998 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 13.5.1998 |
+| ALTLAST ST20: Gaswerk Rudersdorf |
+| Bezirk: | Graz |
+| Gemeinde: | Graz |
+| Katastralgemeinde: | Rudersdorf (63118) |
+| Grundstücksnummern: | 347/4, .350, 428/13, 573 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 11.3.1999 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| ALTLAST ST21: Putzerei Hlatky |
+| Bezirk: | Judenburg |
+| Gemeinde: | Judenburg |
+| Katastralgemeinde: | Judenburg (65013) |
+| Grundstücksnummern: | 58/1, .949 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 26.3.2001 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST ST22: Ventrex |
+| Bezirk: | Graz |
+| Gemeinde: | Graz |
+| Katastralgemeinde: | Jakomini (63106) |
+| Grundstücksnummern: | 2236/4, 2241/2, 2241/17, 2241/23 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.9.2007 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST ST23: Alpenteer |
+| Bezirk: | Graz |
+| Gemeinde: | Graz |
+| Katastralgemeinde: | Gries (63105) |
+| Grundstücksnummern: | 1737/2, 1904/1, 1904/5, 1905/1, 1905/3, 1905/4, 1905/5, 1906/1, 1906/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.10.2008 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST ST24: Tankstelle Lorenzoni |
+| Bezirk: | Feldbach |
+| Gemeinde: | Fehring |
+| Katastralgemeinde: | Fehring (62004) |
+| Grundstücksnummern: | 1165/5 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 10.4.2009 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40101776","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
+<!-- {"label":"Anl. 7","id":"NOR40105021","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
 
-Anhang 7
-Tirol
-____________________________________________________________________
-ALTLAST T1: Deponie Lavant
-____________________________________________________________________
-Bezirk: Lienz
-Gemeinde: Lavant
-Katastralgemeinde: Lavant (85017)
-Grundstücksnummern: 763/4
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 21.9.1990
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.10.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T2: Deponie Jochberg Wald
-____________________________________________________________________
-Bezirk: Kitzbühel
-Gemeinde: Jochberg
-Katastralgemeinde: Jochberg (82105)
-Grundstücksnummern: .424, 1553, 1554
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 19.2.1991
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 29.12.1999
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T3: Ahrental
-____________________________________________________________________
-Bezirk: Innsbruck
-Gemeinde: Innsbruck
-Katastralgemeinde: Vill (81134)
-Grundstücksnummern: 612/1, 614/1, 614/2, 616, 618/1,
-618/2, 623/1, 624, 625, 626, 629,
-630, 631, 632, 633, 634, 635, 636,
-637, 638, 639, 640, 641, 642, 643/1,
-644, 694/1, 694/3, 697, 698, 699,
-700, 701, 702, 703, 704, 705, 706/1,
-706/2, 706/3, 707, 754/1, 754/5,
-754/6, 756, 757
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 17.4.1991
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der
-Prioritätenklassifizierung: 1.6.2005
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T4: Aral-Flyggen/St. Bartlmä
-____________________________________________________________________
-Bezirk: Innsbruck
-Gemeinde: Innsbruck
-Katastralgemeinde: Wilten (81136)
-Grundstücksnummern: 616/1, 616/2, 616/10, 616/11,
-628/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 7.10.1991
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 11.12.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T5: Dachpappenfabrik Rum
-____________________________________________________________________
-Bezirk: Innsbruck
-Gemeinde: Innsbruck
-Katastralgemeinde: Arzl (81103)
-Grundstücksnummern: 858/2
-Bezirk: Innsbruck Land
-Gemeinde: Rum
-Katastralgemeinde: Rum (81014)
-Grundstücksnummern: 651/1, 660/1
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 13.7.1992
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T6: PAM/Troppacher
-____________________________________________________________________
-Bezirk: Innsbruck
-Gemeinde: Innsbruck
-Katastralgemeinde: Hötting (81111)
-Grundstücksnummern: 1706
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 31.8.1992
-____________________________________________________________________
-Prioritätenklasse: saniert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 9.8.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T7: Rotteballendeponie Pill
-____________________________________________________________________
-Bezirk: Schwaz
-Gemeinde: Pill
-Katastralgemeinde: Pill (87006)
-Grundstücksnummern: 1612, 1614, 1616, 1617, 1618,
-1621, 1623
-Gemeinde: Weer
-Katastralgemeinde: Weer (87012)
-Grundstücksnummern: .197, 1644, 1645, 1647, 1648,
-1651, 1652, 1654, 1655, 1659,
-1660, 1661, 1662, 1663, 1664,
-1665, 1670/1, 1673
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 25.3.1993
-____________________________________________________________________
-Prioritätenklasse: 2
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 27.12.1996
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T8: Mülldeponie Elferbauer
-____________________________________________________________________
-Bezirk: Kufstein
-Gemeinde: Langkampfen
-Katastralgemeinde: Langkampfen (83009)
-Grundstücksnummern: 252, 253, 257, 262/1, 2802
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 25.5.1993
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 14.8.2000
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T9: Rekord Reinigung
-____________________________________________________________________
-Bezirk: Innsbruck
-Gemeinde: Innsbruck
-Katastralgemeinde: Pradl (81125)
-Grundstücksnummern: 1841/3
-____________________________________________________________________
-Art der Altlast: Altstandort
-____________________________________________________________________
-Datum der Altlastausweisung: 5.9.1994
-____________________________________________________________________
-Prioritätenklasse: 1
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 20.5.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T10: Deponie Pflach
-____________________________________________________________________
-Bezirk: Reutte
-Gemeinde: Pflach
-Katastralgemeinde: Pflach (86030)
-Grundstücksnummern: 60, 61/3, 62/3, 981/1, 990/1,
-990/6
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 31.3.1995
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.10.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T11: Mülldeponie Rossau
-____________________________________________________________________
-Bezirk: Innsbruck
-Gemeinde: Innsbruck
-Katastralgemeinde: Amras (81102)
-Grundstücksnummern: 553/1, 622, 623/3, 623/7,
-624/1, 624/3, 628/11, 2885/2,
-2889/2, 2998/2, 3002
-Bezirk: Innsbruck Land
-Gemeinde: Ampass
-Katastralgemeinde: Ampaß (81002)
-Grundstücksnummern: 1242/2, 1247, 1248, 1249,
-1250/1, 1250/2, 1251, 1252/1,
-1252/2, 1252/3, 1256, 1258/1,
-1258/2, 1259/1, 1259/4, 1323,
-1331/1, 1331/2, 1331/3,
-1331/4, 1331/5, 1331/6,
-1331/7, 1331/8, 1331/9,
-1331/10, 1344/1, 1344/2, 1345,
-1346/1, 1346/2, 1346/3,
-1346/4, 1346/5, 1346/6,
-1346/7, 1346/8, 1346/9, 1347/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 26.4.1995
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 15.10.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T12: Deponie Jungbrunntobel
-____________________________________________________________________
-Bezirk: Landeck
-Gemeinde: St. Anton am Arlberg
-Katastralgemeinde: St. Anton am Arlberg (84010)
-Grundstücksnummern: 2524/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 24.2.1997
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.5.1997
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T13: Deponie Kleinsöll-Unterholzen
-____________________________________________________________________
-Bezirk: Kufstein
-Gemeinde: Breitenbach am Inn
-Katastralgemeinde: Breitenbach (83104)
-Grundstücksnummern: 1228, 5871
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 3.9.1997
-____________________________________________________________________
-Prioritätenklasse: gesichert
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 1.3.2008
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T14: Deponie Ochsentanne
-____________________________________________________________________
-Bezirk: Innsbruck Land
-Gemeinde: Leutasch
-Katastralgemeinde: Leutasch (81118)
-Grundstücksnummern: 2880/1
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 7.5.2001
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 28.8.2001
-____________________________________________________________________
-____________________________________________________________________
-ALTLAST T15: Deponie Erpfendorf
-____________________________________________________________________
-Bezirk: Kitzbühel
-Gemeinde: Kirchdorf in Tirol
-Katastralgemeinde: Kirchdorf (82106)
-Grundstücksnummern: 1142/2, 1142/3, 1143/6,
-1143/7, 1144/1, 1144/2
-____________________________________________________________________
-Art der Altlast: Altablagerung
-____________________________________________________________________
-Datum der Altlastausweisung: 7.2.2003
-____________________________________________________________________
-Prioritätenklasse: 3
-____________________________________________________________________
-Datum der Prioritätenklassifizierung: 5.9.2003
-____________________________________________________________________
+**Anhang 7**
+**Tirol**
+| ALTLAST T1: Deponie Lavant |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Lienz Lavant Lavant (85017) 763/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 21.9.1990 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST T2: Deponie Jochberg Wald |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: . | Kitzbühel Jochberg Jochberg (82105) 424, 1553, 1554 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 19.2.1991 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 29.12.1999 |
+| ALTLAST T3: Ahrental |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Vill (81134) 612/1, 614/1, 614/2, 616, 618/1, 618/2, 623/1, 624, 625, 626, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643/1, 644, 694/1, 694/3, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706/1, 706/2, 706/3, 707, 754/1, 754/5, 754/6, 756, 757 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 17.4.1991 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST T4: Aral-Flyggen/St. Bartlmä |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Wilten (81136) 616/1, 616/2, 616/10, 616/11, 628/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 7.10.1991 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 11.12.1997 |
+| ALTLAST T5: Dachpappenfabrik Rum |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Arzl (81103) 858/2 Innsbruck Land Rum Rum (81014) 651/1, 660/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 13.7.1992 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST T6: PAM/Troppacher |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Hötting (81111) 1706 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 31.8.1992 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 9.8.2000 |
+| ALTLAST T7: Rotteballendeponie Pill |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Gemeinde: Katastralgemeinde: Grundstücksnummern: . | Schwaz Pill Pill (87006) 1612, 1614, 1616, 1617, 1618, 1621, 1623 Weer Weer (87012) 197, 1644, 1645, 1647, 1648, 1651, 1652, 1654, 1655, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1670/1, 1673 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 25.3.1993 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 27.12.1996 |
+| ALTLAST T8: Mülldeponie Elferbauer |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kufstein Langkampfen Langkampfen (83009) 252, 253, 257, 262/1, 2802 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 25.5.1993 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 14.8.2000 |
+| ALTLAST T9: Rekord Reinigung |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Pradl (81125) 1841/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 5.9.1994 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 20.5.1997 |
+| ALTLAST T10: Deponie Pflach |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Reutte Pflach Pflach (86030) 60, 61/3, 62/3, 981/1, 990/1, 990/6 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 31.3.1995 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST T11: Mülldeponie Rossau |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Amras (81102) 553/1, 622, 623/3, 623/7, 624/1, 624/3, 628/11, 2885/2, 2889/2, 2998/2, 3002 Innsbruck Land Ampass Ampaß (81002) 1242/2, 1247, 1248, 1249, 1250/1, 1250/2, 1251, 1252/1, 1252/2, 1252/3, 1256, 1258/1, 1258/2, 1259/1, 1259/4, 1323, 1331/1, 1331/2, 1331/3, 1331/4, 1331/5, 1331/6, 1331/7, 1331/8, 1331/9, 1331/10, 1344/1, 1344/2, 1345, 1346/1, 1346/2, 1346/3, 1346/4, 1346/5, 1346/6, 1346/7, 1346/8, 1346/9, 1347/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 26.4.1995 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST T12: Deponie Jungbrunntobel |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) 2524/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 24.2.1997 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.5.1997 |
+| ALTLAST T13: Deponie Kleinsöll-Unterholzen |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kufstein Breitenbach am Inn Breitenbach (83104) 1228, 5871 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 3.9.1997 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| ALTLAST T14: Deponie Ochsentanne |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Land Leutasch Leutasch (81118) 2880/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 7.5.2001 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| ALTLAST T15: Deponie Erpfendorf |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kitzbühel Kirchdorf in Tirol Kirchdorf (82106) 1142/2, 1142/3, 1143/6, 1143/7, 1144/1, 1144/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 7.2.2003 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| ALTLAST T16: Deponie Seebach |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Lienz Nußdorf-Debant Unternußdorf (85041) 456/1, 456/2, 456/3, 456/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 10.4.2009 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40052539","since":"2004-07-01"} -->
