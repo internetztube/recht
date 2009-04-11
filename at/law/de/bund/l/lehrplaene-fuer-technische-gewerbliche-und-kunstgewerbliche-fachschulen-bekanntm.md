@@ -123,7 +123,7 @@ Zugleich tritt Artikel I § 2 außer Kraft.
 - 2. die Änderungen in den Anlagen 1D und 1E in der Fassung vor der Verordnung BGBl. II Nr. 313/2006 treten mit 1. September 2006 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR12110853","since":"1995-09-01","amended_by":"BGBl. Nr. 664/1995"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40105488","since":"2009-04-11","amended_by":"BGBl. II Nr. 106/2009"} -->
 
 § 2. (1) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für gewerbliche, technische und kunstgewerbliche Fachschulen, BGBl. Nr. 162/1963, in der Fassung der Verordnungen BGBl. Nr. 125/1964, 280/1965, 176/1969, 416/1979, 517/1982 und 88/1984 enthaltenen Lehrpläne der Fachschulen für Elektrotechnik (Anlage A 36) und der Fachschule für elektrische Nachrichtentechnik und Elektronik (Anlage A 37) außer Kraft.
 (2) Mit dem Inkrafttreten der in § 1 Abs. 2 genannten Bestimmungen treten folgende in der Verordnung über die Lehrpläne für gewerbliche, technische und kunstgewerbliche Fachschulen, BGBl. Nr. 162/1963, in der Fassung der Verordnungen BGBl. Nr. 125/1964, BGBl. Nr. 280/1965, BGBl. Nr. 176/1969; BGBl. Nr. 416/1979, BGBl. Nr. 517/1982, BGBl. Nr. 88/1984, BGBl. Nr. 592/1986, BGBl. Nr. 631/1987, BGBl. Nr. 452/1989 und BGBl. Nr. 762/1990, enthaltene Lehrpläne wie folgt außer Kraft:
@@ -140,6 +140,24 @@ Metallbearbeitung und Werkzeugbau, Motoren- und Kraftfahrzeugbau, Motoren und La
 - 5. Bauhandwerkerschule für Maurer (Anlage C/1),
 - 6. Bauhandwerkerschule für Zimmerer (Anlage C/2) und
 - 7. Bauhandwerkerschule für Steinmetzen (Anlage C/3).
+(4) § 1 Z 1, 2, 5, 6, 8, 9, 10, 11, 12, 17, 18 und 19 treten jeweils mit Ablauf des 31. August 2010 außer Kraft.
+(5) § 1 Z 3 und 4 treten jeweils mit Ablauf des 31. August 2011 außer Kraft.
+(6) Folgende in den Anlagen enthaltene Lehrpläne treten jeweils hinsichtlich der 1. Klasse mit 31. August 2007 und hinsichtlich der
+- 2. Klasse mit Ablauf des 31. August 2008 und hinsichtlich der
+weiteren Klassen klassenweise auslaufend außer Kraft:
+  - 1. Fachschule für Bautechnik – Ausbildungszweig Maurer und Zimmerer (Anlage 1A.1.1),
+  - 2. Fachschule für Tischlerei (Anlage 1A.1.2),
+  - 3. Fachschule für Elektrotechnik (Anlage 1A.3.1),
+  - 4. Fachschule für Elektronik (Anlage 1A.3.2),
+  - 5. Fachschule für Maschinenbau – Ausbildungszweig Fertigungstechnik (Anlage 1A.4.3),
+  - 6. Fachschule für Maschinenbau – Ausbildungszweig allgemeiner Maschinenbau (Anlage 1A.4.1),
+  - 7. Fachschule für Maschinenbau – Ausbildungszweig Kraftfahrzeugbau (Anlage 1A.4.2),
+  - 8. Fachschule für Flugtechnik (Anlage 1A.6.7),
+  - 9. Fachschule für Chemie – Ausbildungszweig technische Chemie (Anlage 1A.2.1),
+- 10. Fachschule für Chemie – Ausbildungszweig Biochemie und Biotechnologie (Anlage 1A.2.2),
+- 11. Fachschule für Reproduktions- und Drucktechnik – Ausbildungszweig Druckformentechnik (Anlage 1A.6.5) sowie
+- 12. Fachschule für Reproduktions- und Drucktechnik – Ausbildungszweig Drucktechnik (Anlage 1A.6.6).
+(7) Die in den Anlagen 1A.1.3 und 1A.1.4 enthaltenen Lehrpläne der Fachschule für Zimmerer und der Fachschule für Holzwirtschaft und Sägetechnik treten jeweils hinsichtlich der 1. Klasse mit Ablauf des 31. August 2008 und hinsichtlich der weiteren Klassen klassenweise auslaufend außer Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12106815","since":"1993-10-16","amended_by":"BGBl. Nr. 702/1993"} -->
