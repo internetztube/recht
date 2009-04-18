@@ -13,13 +13,13 @@ language_status: "official"
 # Objektivierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40008360","since":"2008-03-01","amended_by":"LGBl. Nr. 28/2008"} -->
+<!-- {"label":"§ 1","id":"LBG40009254","since":"2009-04-18","amended_by":"LGBl. Nr. 32/2009"} -->
 
 **§ 1**
 (1) Jeder Erstaufnahme einer oder eines vom Geltungsbereich des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung, oder des Landesbeamten-Dienstrechtsgesetzes 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung, erfaßten oder nach einem Kollektivvertrag entlohnten Bediensteten in den Landesdienst hat eine öffentliche Ausschreibung voranzugehen.
 (2) Eine Ausschreibung ist nicht einzuleiten:
 - 1. für die Begründung eines befristeten Dienstverhältnisses, wenn Gegenstand eine Verwendung im Büro eines Mitgliedes der Landesregierung oder im Büro eines Landtagsklubs ist,
-- 2. bei Besetzung einer Planstelle mit einer oder einem geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes oder
+- 2. bei Besetzung einer Planstelle mit einer oder einem geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes oder mit einer oder einem geeigneten Bediensteten eine juristischen Person des privaten oder öffentlichen Rechts, deren Anteile überwiegend im Eigentum des Landes Burgenland stehen, oder
 - 3. wenn nach einer Ausschreibung weniger Bewerberinnen oder Bewerber, die die Ausschreibungsbedingungen gemäß § 2 Abs. 1 und 2 erfüllen, vorhanden sind, als Planstellen zu besetzen sind; dies gilt für die Besetzung einer solchen Planstelle und für die Dauer eines Jahres ab dem Zeitpunkt des Ablaufes der Bewerbungsfrist oder
 - 4. für die Begründung eines befristeten, die Dauer von einem Jahr nicht übersteigenden Dienstverhältnisses im Falle eines dringenden Personalbedarfs zur Vermeidung von Beeinträchtigungen im Dienstbetrieb.
 
