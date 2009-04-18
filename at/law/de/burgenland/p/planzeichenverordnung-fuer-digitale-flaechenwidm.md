@@ -1,0 +1,49 @@
+---
+title: "Planzeichenverordnung für Digitale Flächenwidmungspläne 2008"
+short: "PLANZEICHENVERORDNUNG-FUER-DIGITALE-FLAECHENWIDM"
+type: "landesrecht"
+first_published: "LGBl. Nr. 33/2009"
+source_id: "20000724"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Planzeichenverordnung für Digitale Flächenwidmungspläne 2008
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40009261","since":"2009-04-18"} -->
+
+**§ 1**
+**Digitaler Flächenwidmungsplan**
+(1) Flächenwidmungspläne (§§ 12 ff des Burgenländischen Raumplanungsgesetzes) sind digital zu erstellen. Die Flächenwidmungspläne sind ausschließlich auf Grundlage der vom Amt der Burgenländischen Landesregierung zur Verfügung gestellten Digitalen Katastralmappe (DKM) für das gesamte Gemeindegebiet herzustellen.
+(2) Flächenwidmungspläne sind ausschließlich in digitaler Form der Landesregierung gemäß § 18 Abs. 5 des Burgenländischen Raumplanungsgesetzes zur Genehmigung vorzulegen.
+(3) Im rechtswirksamen Digitalen Flächenwidmungsplan dürfen nur Änderungen, die im Rahmen eines gemäß § 18a oder § 19 Burgenländisches Raumplanungsgesetz durchgeführten Änderungsverfahrens getätigt wurden, vorgenommen werden. Darstellungen, denen Verordnungen gemäß § 20 Abs. 2 Burgenländisches Raumplanungsgesetz zugrunde liegen, sind in den digitalen Datensatz einzuarbeiten. Bei jeder Änderung des Flächenwidmungsplanes ist die Darstellung der Kenntlichmachungen gemäß § 13 Abs. 3 Burgenländisches Raumplanungsgesetz auf den aktuellen Stand zu bringen.
+(4) Für die Darstellung der Flächenwidmungen im Flächenwidmungsplan sind die in der Anlage enthaltenen Planzeichen zu verwenden.
+(5) Bei zukünftigen, bei In-Kraft-Treten der Verordnung, LGBl. Nr. 33/2009, nicht absehbaren Maßnahmen in Grünflächen, für die eine entsprechende Flächenwidmungsplanänderung erforderlich ist, können neue Planzeichen entwickelt werden, wenn
+- 1. mit den in der Anlage vorhandenen Planzeichen nicht das Auslangen gefunden wird und
+- 2. die in der Anlage festgelegten Planzeichen eine eindeutige Flächenwidmung nicht gewährleisten.
+Die Entwicklung neuer Planzeichen darf nur durch das Amt der Burgenländischen Landesregierung erfolgen. Diese neuen Planzeichen sind auf der Homepage des Landes Burgenland unter www.burgenland.at bekannt zu machen und können bis zur nächstfolgenden Novellierung der Verordnung, LGBl. Nr. 33/2009, angewendet werden.
+(6) Die genehmigte Ausfertigung des Digitalen Flächenwidmungsplanes ist jener digitale Datensatz, welcher der Gemeinde inklusive der vollständigen Dokumentationsdatei, die auch die Genehmigungsdaten enthält, von der Burgenländischen Landesregierung zusammen mit dem Genehmigungsbescheid zugestellt wird. Dies ist der rechtswirksame Digitale Flächenwidmungsplan der Gemeinde. In ihm dürfen keine Veränderungen vorgenommen werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40009262","since":"2009-04-18"} -->
+
+**§ 2**
+**Änderungen des Flächenwidmungsplanes**
+(1) Änderungen des Flächenwidmungsplanes im Sinne des § 18a und des § 19 Burgenländisches Raumplanungsgesetz, in der jeweils geltenden Fassung, sowie Kenntlichmachungen im Sinne des § 13 Abs. 3 Burgenländisches Raumplanungsgesetz, in der jeweils geltenden Fassung, sind ausschließlich digital vorzunehmen. Für die Bearbeitung einer Änderung des Digitalen Flächenwidmungsplanes ist ausschließlich der genehmigte Datensatz der dieser Änderung vorangegangenen genehmigten Fassung des Flächenwidmungsplanes zu verwenden.
+(2) Die einzelnen Änderungsfälle sind in den Erläuterungen zu dokumentieren und zu begründen. Den Erläuterungen ist eine grafische Darstellung der jeweiligen Änderungen anzuschließen.
+(3) Jede Änderung des Digitalen Flächenwidmungsplanes samt den dazugehörigen Erläuterungen ist auf einem neuen Datenträger mit dem gesamten Digitalen Flächenwidmungsplan einer Gemeinde der Landesregierung vorzulegen.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40009263","since":"2009-04-18"} -->
+
+**In-Kraft-Treten**
+§3. (1) Mit dem In-Kraft-Treten der Verordnung, LGBl. Nr.33/2009, tritt die Planzeichenverordnung für Flächenwidmungspläne, LGBl. Nr.105/2002, in der Fassung der Verordnung LGBl. Nr.110/2002, außer Kraft.
+(2) Für jene Gemeinden, deren Flächenwidmungspläne zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung noch nicht auf den Digitalen Flächenwidmungsplan umgestellt wurden, ist bis zur digitalen Umstellung die Planzeichenverordnung für Flächenwidmungspläne, LGBl. Nr.105/2002, in der Fassung der Verordnung LGBl. Nr.110/2002, anzuwenden.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40009264","since":"2009-04-18"} -->
+
+Anlage nicht darstellbar
