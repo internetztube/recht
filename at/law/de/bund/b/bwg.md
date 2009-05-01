@@ -4002,11 +4002,11 @@ erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4
 - 7. Hybrides Kapital gemäß § 24 Abs. 2 Z 5 und 6
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40061621","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"Anl. 6","id":"NOR40104980","since":"2009-05-01","amended_by":"BGBl. I Nr. 39/2009"} -->
 
 Anlage 2
 -------------------------
-zu Artikel I § 43, Teil 2
+zu ArtikelI §43, Teil 2
 Gliederung der Gewinn- und Verlustrechnung
 1. Zinsen und ähnliche Erträge
 darunter:
@@ -4039,6 +4039,7 @@ darunter:
 - 10. Sonstige betriebliche Aufwendungen
 ---------------------------------------------------------------------
 III. BETRIEBSAUFWENDUNGEN
+darunter: fixe Gemeinkosten
 IV. BETRIEBSERGEBNIS
 - 11. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
 - 12. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
