@@ -31,9 +31,9 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40097825","since":"2008-04-30","amended_by":"BGBl. II Nr. 136/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40105551","since":"2009-05-07","amended_by":"BGBl. II Nr. 133/2009"} -->
 
-Anlage
+**Anlage**
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 I. Urproduktion
 - 1. Bergbau
@@ -91,7 +91,7 @@ Vortrocknen und Zerkleinern des Rohmaterials, Aufbereiten einschließlich des Br
 - 11. Tonwaren und Porzellan
   - a) Beaufsichtigung und Regelung der Trocknung;
   - b) Bedienung der Tunnel-, Kammer- und Herdwagenöfen.
-- 12. Glashütten, Erzeugung von Steinwolle
+- 12. Glaserzeugung, Glasbe- und Glasverarbeitung, Erzeugung von Steinwolle
 Wannenöfen, Hafenöfen, Tageswannen, kontinuierlich betriebene Gesteinsschmelzöfen, Maschinen für die vollautomatische Glasverarbeitung und synchrongeschaltete Bearbeitungsmaschinen, Kühlöfen
 Bedienung der Gasgeneratoren und Heizungseinrichtungen, Aufbereiten, Befördern und Einlegen des Gemenges und der Scherben, Führung des Schmelzprozesses und Warmhalten der Öfen, Qualitätskontrolle, die im kontinuierlichen Anschluß erforderliche Verpackung und der Abtransport ins Lager.
 - 13. Doppelwände und Elementdecken aus Beton im durchgehend vernetzten CAD/CIM-Verfahren auf Basis individuellen Plottens, Bewehrens und Betonierens
@@ -530,7 +530,7 @@ Bedienen der Anlagen zur Erzeugung der vorvernetzten Mischungen, die selbst oder
 Bedienen und Überwachen von automatischen Produktionsanlagen zum Abdichten von Printrelais unter Anwendung von unter UV-Licht polymerisierenden Kunstharzen, deren sekundäre oxygene Aushärtungskomponente einen kontinuierlichen Stofffluß erfordert.
 - 54. Herstellung von Papiermaschinensieben
 Einziehen und Einknüpfen am Webstuhl, Bedienen der Webmaschine.
-- 55. Erzeugung von Rapsmethylester und der dabei anfallenden Zwischenprodukte:
+- 55. Erzeugung von Fettsäure-Methylester und der dabei anfallenden Zwischenprodukte:
 Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses einschließlich allenfalls erforderlicher Ein- und Auslagerungstätigkeiten.
 - 56. Herstellung von Waschmitteln und Waschmittelkonzentraten im Dampftrocknungsverfahren
 Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage durch überhitzten Wasserdampf erzeugten Produkte.
