@@ -13,13 +13,13 @@ language_status: "official"
 # Gütereinsatzstatistik – Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40042536","since":"2003-07-30"} -->
+<!-- {"label":"§ 1","id":"NOR40105525","since":"2009-05-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
 **Anordnung zur Erstellung der Statistik**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
-- 1. der Artikel 4 und 5 sowie der Abschnitte 4 Z 4 der Anhänge 2 und 4 der Verordnung (EG, EURATOM) Nr. 58/97 über die strukturelle Unternehmensstatistik und
-- 2. der Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft
-gemäß dieser Verordnung statistische Erhebungen durchzuführen und die entsprechenden Statistiken über den Gütereinsatz im “Produzierenden Bereich” zu erstellen.
+- 1. der Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft,
+- 2. der Verordnung (EG) 1099/2008 über die Energiestatistik
+gemäß dieser Verordnung statistische Erhebungen durchzuführen und die entsprechenden Statistiken über den Gütereinsatz im „Produzierenden Bereich“ zu erstellen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40042537","since":"2003-07-30"} -->
@@ -28,30 +28,32 @@ gemäß dieser Verordnung statistische Erhebungen durchzuführen und die entspre
 § 2. Die Erhebungen sowie die Statistiken über den Gütereinsatz im Produzierenden Bereich sind jährlich über das jeweils vorangegangene Kalender- oder Wirtschaftsjahr (Berichtsperiode) durchzuführen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40042538","since":"2003-07-30"} -->
+<!-- {"label":"§ 3","id":"NOR40105526","since":"2009-05-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
 **Erhebungsmasse, Statistische Einheiten**
 § 3. (1) Statistische Einheiten im Sinne dieser Verordnung sind:
-- 1. Unternehmen (Ein- und Mehrbetriebsunternehmen) und fachliche Einheiten auf örtlicher Ebene (Betriebe) gemäß Artikel 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft,
+- 1. Unternehmen als Ein- und Mehrbetriebsunternehmen (rechtliche Einheiten) und Betriebe (fachliche Einheiten) gemäß Artikel 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft,
 - 2. Arbeitsgemeinschaften und
-- 3. Betriebe gewerblicher Art von Körperschaften öffentlichen Rechts (§ 2 Körperschaftsteuergesetz),
-die eine Wirtschaftstätigkeit gemäß der Abteilungen 10 bis 45 des Anhanges zur Verordnung (EWG) Nr. 3037/90 betreffend die statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft oder eine mit dieser Wirtschaftstätigkeit verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
-(2) Die örtliche Ebene im Sinne des Abs. 1 Z 1 ist durch den Standort, die fachliche Einheit grundsätzlich durch Zuordnung der jeweiligen Wirtschaftstätigkeit zu den Abteilungen 10 bis 45 des Anhanges zur Verordnung (EWG) Nr. 3037/90 bestimmt.
-(3) Einbetriebsunternehmen sind Unternehmen, die nur einen Betrieb (eine fachliche Einheit auf örtlicher Ebene) und Mehrbetriebsunternehmen sind Unternehmen, die mehrere Betriebe (mehrere fachliche Einheiten auf örtlicher Ebene) führen.
+- 3. Betriebe im Sinne des § 2 des Körperschaftsteuergesetzes 1988, sofern diese Unternehmer im Sinne des § 2 Abs. 3 des Umsatzsteuergesetzes 1994 sind, sowie Wasserwerke, Schlachthöfe, Anstalten zur Müllbeseitigung und zur Abfuhr von Spülwasser und Abfällen, die von öffentlich rechtlichen Körperschaften betrieben werden,
+die eine Wirtschaftstätigkeit gemäß den Abschnitten B bis F der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt Statistik Österreich aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 oder eine mit dieser Wirtschaftstätigkeit verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
+(2) Die Örtlichkeit der statistischen Einheit ist durch den Standort, die Klassifikation ihrer Wirtschaftstätigkeit grundsätzlich durch Zuordnung der jeweiligen Tätigkeit zu den Abschnitten B bis F der ÖNACE 2008 bestimmt.
+(3) Einbetriebsunternehmen sind Unternehmen, die nur einen Betrieb (eine fachliche Einheit) und Mehrbetriebsunternehmen sind Unternehmen, die mehrere Betriebe (fachliche Einheiten) führen.
 (4) Eine Arbeitsgemeinschaft ist ein Zusammenschluss mehrerer Unternehmen, die sich vertraglich zur gemeinsamen Durchführung eines Projektes ab einem Gesamtauftragswert exklusive Umsatzsteuer von einer Million Euro verpflichtet haben und deren kaufmännische Leitung (kaufmännische Federführung) einem Unternehmen obliegt.
-(5) Von der Tätigkeit gemäß Abs. 1 sind die Bereiche der Bauinstallation (45.3 des Anhanges zur Verordnung (EWG) Nr. 3037/90) und des Sonstigen Ausbaus [45.4 des Anhanges zur Verordnung (EWG) Nr. 3037/90] ausgenommen.
+(5) (Anm.: aufgehoben durch BGBl. II Nr. 132/2009)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40042539","since":"2003-07-30"} -->
+<!-- {"label":"§ 4","id":"NOR40105529","since":"2009-05-07","amended_by":"BGBl. II Nr. 132/2009"} -->
 
-Erhebungsgegenstände und -merkmale
+**Erhebungsgegenstände und -merkmale**
 § 4. (1) Es sind zu erheben:
 - 1. Identifikationsmerkmale (Umsatzsteuernummer, Firmenbuchnummer, Tätigkeit, Name, Standort);
 - 2. Berichtsperiode im Falle eines vom Kalenderjahr abweichenden Wirtschaftsjahres;
 - 3. die im Produktionsprozess eingesetzte
-  - a) Menge und Wert (tatsächlicher Verbrauch) der Energieträger gegliedert nach den einzelnen Arten gemäß Anlage zu dieser Verordnung und
-  - b) Menge und Wert (tatsächlicher Verbrauch) der Betriebs-, Roh-, Grund- und Hilfsstoffe sowie Halbfabrikate und für den Einbau bestimmte Fertigprodukte gemäß Anhang der Verordnung (EWG) Nr. 3696/93 betreffend die statistische Güterklassifikation in Verbindung mit den Wirtschaftszweigen in der Europäischen Wirtschaftsgemeinschaft gegliedert nach den einzelnen Arten.
+  - a. Menge und Wert (tatsächlicher Verbrauch) der Energieträger,
+  - b. Menge und Wert (tatsächlicher Verbrauch) der Betriebs-, Roh-, Grund- und Hilfsstoffe sowie Halbfabrikate und für den Einbau bestimmte Fertigprodukte,
+gegliedert nach den einzelnen Arten gemäß dem in der Bundesanstalt Statistik Österreich aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Güterverzeichnis – GV-Gütereinsatz (GV-GES) – in der für die Berichtsperiode geltenden Fassung. Die Gliederung der einzelnen Arten im GV-GES hat durch Angabe einzelner oder zusammengefasster Positionen der im Anhang der Verordnung (EG) Nr. 451/2008 angeführten Güter zu erfolgen.
 (2) Ist die Erhebung des tatsächlichen Verbrauchs nicht möglich, so ist Menge und Wert der Energieträger, Stoffe, Fabrikate und Produkte gemäß Abs. 1 Z 3 an Hand der Einkaufsrechnungen und deren Lagerbestand am Ende der vorangegangenen und der aktuellen Berichtsperiode zu erheben.
+(3) Ausgenommen von der Erhebung der Merkmale gemäß Abs. 1 Z 3 lit. b sind statistische Einheiten gemäß § 3 Abs. 1, die eine Wirtschaftstätigkeit gemäß den Abteilungen 37 und 39 sowie den Gruppen 38.1, 38.2 und 41.1 – der ÖNACE 2008 oder eine mit dieser Wirtschaftstätigkeit verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40042540","since":"2003-07-30"} -->
@@ -128,79 +130,3 @@ Erhebungsgegenstände und -merkmale
 - 5. Körperschaftsteuergesetz, BGBl. Nr. 401/1988, zuletzt geändert durch die Kundmachung BGBl. I Nr. 81/2008;
 - 6. Umsatzsteuergesetz 1994 (UStG), BGBl. Nr. 663/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 140/2008;
 - 7. Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 315/2007.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40042548","since":"2003-07-30"} -->
-
-Anlage
-Art der Energieträger gemäß § 4 Abs. 1 Z 3 lit. a
-____________________________________________________________________
-Code Bezeichnung Maßeinheit
-____________________________________________________________________
-11 Steinkohle Tonnen
-____________________________________________________________________
-12 Braunkohle Tonnen
-____________________________________________________________________
-13 Braunkohlenbriketts Tonnen
-____________________________________________________________________
-14 Koks (einschließlich Gießereistückkoks) Tonnen
-____________________________________________________________________
-15 Brennholz Tonnen
-____________________________________________________________________
-16 Rinde, lose Tonnen
-____________________________________________________________________
-17 Sägenebenprodukte, Hackschnitzel Tonnen
-____________________________________________________________________
-18 Brennbare Abfälle Tonnen
-____________________________________________________________________
-19 Briketts aus Biomasse Tonnen
-____________________________________________________________________
-20 Ablaugen Tonnen
-____________________________________________________________________
-21 Benzin (Motorennormal- und Superbenzin) Tonnen
-____________________________________________________________________
-22 Dieselkraftstoff (Gasöl) Tonnen
-____________________________________________________________________
-23 Ofenheizöl (Gasöl für Heizzwecke) Tonnen
-____________________________________________________________________
-24 Heizöl leicht Tonnen
-____________________________________________________________________
-25 Heizöl mittel Tonnen
-____________________________________________________________________
-26 Heizöl schwer Tonnen
-____________________________________________________________________
-27 Petroleum Tonnen
-____________________________________________________________________
-28 Flüssiggas Tonnen
-____________________________________________________________________
-29 Raffinerierestgas Tonnen
-____________________________________________________________________
-30 Erdgas (Naturgas) 1 000 Kubikmeter
-____________________________________________________________________
-31 Kokereigas 1 000 Kubikmeter
-____________________________________________________________________
-32 Gichtgas 1 000 Kubikmeter
-____________________________________________________________________
-33 Bio-/Klär-/Deponiegas Tonnen
-____________________________________________________________________
-34 Rapsmethylester Tonnen
-____________________________________________________________________
-35 Energie aus Wärmepumpen Megawattstunden
-____________________________________________________________________
-36 Geothermische Energie Megawattstunden
-____________________________________________________________________
-37 Energie aus Solarkollektoren Megawattstunden
-____________________________________________________________________
-38 Elektrischer Strom aus
-Photovoltaikanlagen Megawattstunden
-____________________________________________________________________
-39 Elektrischer Strom aus Windkraftanlagen Megawattstunden
-____________________________________________________________________
-40 Wasserkraft im Direktantrieb Megawattstunden
-____________________________________________________________________
-41 Fernwärme Megawattstunden
-____________________________________________________________________
-42 Strom aus Eigenanlagen Megawattstunden
-____________________________________________________________________
-43 Fremdstrom Megawattstunden
-____________________________________________________________________
