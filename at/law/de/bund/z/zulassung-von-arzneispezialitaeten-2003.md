@@ -23,15 +23,17 @@ language_status: "official"
 § 2. Der Antrag auf Zulassung einer Arzneispezialität zur Anwendung im oder am Tier hat alle Daten und Angaben gemäß Anhang I der Richtlinie 2001/82/EG zur Schaffung eines Gemeinschaftskodex für Tierarzneimittel (ABl. Nr. L 311 vom 28. November 2001, S 1) zu enthalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40045520","since":"2003-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40105580","since":"2009-05-14","amended_by":"BGBl. II Nr. 146/2009"} -->
 
-§ 3. Durch diese Verordnung werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 2001/82/EG (ABl. Nr. L 311 vom 28. November 2001, S 1),
-- 2. Richtlinie 2001/83/EG (ABl. Nr. L 311 vom 28. November 2001, S 67) und
-- 3. Richtlinie 2003/63/EG (ABl. Nr. L 159 vom 27. Juni 2003, S 46).
+§3. Durch diese Verordnung werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 2001/82/EG (ABl. Nr.L311 vom 28.November 2001,S 1),
+- 2. Richtlinie 2001/83/EG (ABl. Nr.L311 vom 28.November 2001,S 67) und
+- 3. Richtlinie 2003/63/EG (ABl. Nr.L159 vom 27.Juni 2003,S 46),
+- 4. Richtlinie 2009/9/EG (ABl. Nr.L44 vom 14.Februar 2009,S 10).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40045521","since":"2003-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40105581","since":"2009-05-14","amended_by":"BGBl. II Nr. 146/2009"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. November 2003 in Kraft.
 (2) Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Zulassung von Arzneispezialitäten, BGBl. II Nr. 44/2000, außer Kraft.
+(3) § 2 in der Fassung der Verordnung BGBl. I Nr. 146/2009 tritt mit 6. September 2009 in Kraft.
