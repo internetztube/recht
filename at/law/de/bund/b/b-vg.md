@@ -1027,9 +1027,9 @@ Artikel 87. (1) Die Richter sind in Ausübung ihres richterlichen Amtes unabhän
 (3) Die Geschäfte sind unter die Richter eines Gerichtes für die in der Gerichtsverfassung bestimmte Zeit im voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Richter zufallende Sache darf ihm nur durch Verfügung des durch die Gerichtsverfassung hiezu berufenen Senates und nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## Art. 87a
-<!-- {"label":"Art. 87a","id":"NOR40045803","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 87a","id":"NOR40105680","since":"2009-05-23","amended_by":"BGBl. I Nr. 47/2009"} -->
 
-Artikel 87a. (1) Durch Bundesgesetz kann die Besorgung einzelner, genau zu bezeichnender Arten von Geschäften der Gerichtsbarkeit erster Instanz in Zivilrechtssachen besonders ausgebildeten nichtrichterlichen Bundesbediensteten übertragen werden.
+Artikel 87a. (1) Durch Bundesgesetz kann die Besorgung einzelner, genau zu bezeichnender Arten von Geschäften der Gerichtsbarkeit erster Instanz besonders ausgebildeten nichtrichterlichen Bundesbediensteten übertragen werden.
 (2) Der nach der Geschäftsverteilung zuständige Richter kann jedoch jederzeit die Erledigung solcher Geschäfte sich vorbehalten oder an sich ziehen.
 (3) Bei der Besorgung der im Abs. 1 bezeichneten Geschäfte sind die nichtrichterlichen Bundesbediensteten nur an die Weisungen des nach der Geschäftsverteilung zuständigen Richters gebunden. Art. 20 Abs. 1 dritter Satz ist anzuwenden.
 
