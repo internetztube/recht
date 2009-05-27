@@ -184,10 +184,11 @@ gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe 
 (3) Für Ausbildungsabschnitte, die bis zum 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 1, BGBl. II Nr. 321/2005, anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40090843","since":"2007-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40105706","since":"2009-05-27","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Schlussbestimmungen
+**Schlussbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. September 2007 in Kraft.
+(1a) Der Titel, die Promulgationsklausel, § 1, § 2, § 5 Abs. 2, § 10 Abs. 1 und 3, § 11 Abs. 1, 2 und 3, § 12 Abs. 4 sowie die Anlagen 2 und 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 158/2009, treten mit 1. Juni 2009 in Kraft.
 (2) Mit Ablauf des 31. August 2007 tritt die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 1, BGBl. II Nr. 321/2005, außer Kraft.
 
 ## Anl. 1
