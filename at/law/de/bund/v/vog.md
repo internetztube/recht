@@ -57,7 +57,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (8) Einer Körperverletzung und einer Gesundheitsschädigung im Sinne des Abs. 1 stehen die Beschädigung eines am Körper getragenen Hilfsmittels, insbesondere einer Brille, von Kontaktlinsen oder von Zahnersatz gleich, wenn die zur Beschädigung führende Handlung nach Abs. 1 nach dem 30. Juni 2005 begangen wurde. Der Ersatz und die Reparatur richten sich nach § 5 Abs. 2.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40064934","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40105179","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **Hilfeleistungen**
 § 2. Als Hilfeleistungen sind vorgesehen:
@@ -88,7 +88,8 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
   - b) Übergangsgeld (§ 306 ASVG 1955);
 - 7. Pflegezulagen, Blindenzulagen;
 - 8. Ersatz der Bestattungskosten;
-- 9. einkommensabhängige Zusatzleistung.
+- 9. einkommensabhängige Zusatzleistung;
+- 10. Pauschalentschädigung für Schmerzengeld.
 
 ## Art. 2 § 3
 <!-- {"label":"Art. 2 § 3","id":"NOR40064936","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
@@ -139,6 +140,12 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 
 **Pflegezulagen und Blindenzulagen**
 § 6. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 1 so hilflos, daß er für lebenswichtige Verrichtungen der Hilfe einer anderen Person bedarf, so ist ihm nach Maßgabe des § 18 des Kriegsopferversorgungsgesetzes 1957 eine Pflegezulage zu gewähren. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 1 erblindet, so ist ihm nach Maßgabe des § 19 des Kriegsopferversorgungsgesetzes 1957 eine Blindenzulage zu gewähren. Hiebei ist eine Körperverletzung oder Gesundheitsschädigung im Sinne des § 1 Abs. 1 einer Dienstbeschädigung im Sinne des Kriegsopferversorgungsgesetzes 1957 gleichzuhalten.
+
+## Art. 2 § 6a
+<!-- {"label":"Art. 2 § 6a","id":"NOR40105180","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Pauschalentschädigung für Schmerzengeld**
+§ 6a. Hilfe nach § 2 Z 10 ist für eine schwere Körperverletzung (§ 84 Abs. 1 StGB) infolge einer Handlung im Sinne des § 1 Abs. 1 als einmalige Geldleistung im Betrag von 1 000 € zu leisten. Zieht die Handlung eine Körperverletzung mit schweren Dauerfolgen (§ 85 StGB) nach sich, gebührt ein einmaliger Betrag von 5 000 €.
 
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR40064942","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
@@ -213,10 +220,10 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 9d. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40064953","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40105181","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **Beginn und Ende der Hilfeleistungen, Rückersatz und Ruhen**
-§ 10. (1) Leistungen nach § 2 Z 1, 7 und 9 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern der Antrag binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 1) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 4) gestellt wird. Für die Leistungen nach § 2 Z 2 bis 6 und Z 8 beträgt diese Frist zwei Jahre. Wird ein Antrag erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z 1 bis 7 und 9 mit Beginn des auf den Antrag folgenden Monates zu erbringen. Bei erstmaliger Zuerkennung von Ersatz des Verdienst- und Unterhaltsentganges ist von Amts wegen auch darüber zu entscheiden, ob und in welcher Höhe eine einkommensabhängige Zusatzleistung zu gewähren ist. Anträge auf Leistungen gemäß § 4 Abs. 5 unterliegen keiner Frist.
+§ 10. (1) Leistungen nach § 2 Z 1, 7 und 9 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern der Antrag binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 1) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 4) gestellt wird. Für die Leistungen nach § 2 Z 2 bis 6 und Z 8 beträgt diese Frist zwei Jahre. Wird ein Antrag erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z 1 bis 7 und 9 mit Beginn des auf den Antrag folgenden Monates zu erbringen. Bei erstmaliger Zuerkennung von Ersatz des Verdienst- und Unterhaltsentganges ist von Amts wegen auch darüber zu entscheiden, ob und in welcher Höhe eine einkommensabhängige Zusatzleistung zu gewähren ist. Anträge auf Leistungen gemäß §§ 4 Abs. 5 und 6a unterliegen keiner Frist.
 (2) Die Hilfeleistung endet, wenn sich die für die Hilfeleistung maßgebenden Umstände ändern, nachträglich ein Ausschließungsgrund (§ 8) eintritt oder nachträglich hervorkommt, daß die Voraussetzungen für eine Hilfeleistung nicht gegeben sind.
 (3) Hinsichtlich der Anzeige- und Ersatzpflicht des Leistungsempfängers sind die §§ 57 und 58 des Heeresversorgungsgesetzes anzuwenden.
 (4) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt. § 12 Abs. 1 des Heeresversorgungsgesetzes ist sinngemäß anzuwenden.
