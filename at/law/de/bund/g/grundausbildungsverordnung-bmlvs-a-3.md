@@ -13,10 +13,10 @@ language_status: "official"
 # Grundausbildungsverordnung BMLVS – A 3
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40090919","since":"2007-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40105738","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Anwendungsbereich
-§ 1. Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 3 im Ressortbereich des Bundesministeriums für Landesverteidigung für
+**Anwendungsbereich**
+§ 1. Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 3 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport für
 - 1. den Verwaltungsdienst,
 - 2. den technischen Dienst,
 - 3. den Baudienst,
@@ -28,10 +28,10 @@ Anwendungsbereich
 - 9. die sonstigen Verwendungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40090920","since":"2007-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40105739","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Ziele
-§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung als Fachkraft auf einem Arbeitsplatz der Verwendungsgruppe A 3 im Ressortbereich des Bundesministeriums für Landesverteidigung erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
+**Ziele**
+§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung als Fachkraft auf einem Arbeitsplatz der Verwendungsgruppe A 3 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
 - 1. Vermittlung des erforderlichen Grundlagenwissens im Bereich des Verfassungsrechtes und der Behördenorganisation, des Rechtes der Europäischen Union, des Verwaltungsverfahrensrechtes, des Wehrrechtes und des Dienst- und Besoldungsrechtes der Bundesbediensteten,
 - 2. Erwerb des erforderlichen Grundlagen- und Spezialwissens in den für die jeweiligen Bereiche nach § 1 typischen Aufgabenfeldern,
 - 3. Vermittlung von vertiefenden Kenntnissen in den Bereichen nach § 1, soweit diese für den vorgesehenen Aufgabenbereich erforderlich sind,
@@ -61,11 +61,11 @@ Für den Vermessungsdienst umfasst das Fachmodul den erfolgreichen Abschluss der
 (5) Das Wahlmodul dient der Weiterentwicklung des sozial-kommunikativen Verhaltens sowie der Vermittlung und Vertiefung von ökonomischen und effizienten Arbeitstechniken. Im Rahmen des Wahlmoduls ist unter Berücksichtigung der Anforderungen ihres Arbeitsplatzes durch die Kandidatinnen und Kandidaten jeweils ein in der Anlage 10 enthaltenes Modul zu absolvieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40090922","since":"2007-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40105740","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Ablauf der Grundausbildung (Prüfungsplan)
+**Ablauf der Grundausbildung (Prüfungsplan)**
 § 4. (1) Im Rahmen der Grundausbildung sind, sofern nicht ausdrücklich anderes bestimmt ist, alle Ausbildungsabschnitte (Module) zu absolvieren. Diese können in beliebiger Reihenfolge absolviert werden.
-(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
+(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung und Sport heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
 (3) Für den Verwaltungsdienst und die sonstigen Verwendungen ist das Fachmodul unmittelbar im Anschluss an das Basismodul zu absolvieren.
 (4) Nach positiver Absolvierung aller Module ist die Grundausbildung abgeschlossen. Die erforderlichen Kenntnisse der Lehrinhalte des Basismoduls und des Fachmoduls sind jedenfalls durch die positive Beurteilung der in der jeweiligen Prüfungsordnung angeführten Prüfungsfächer nachzuweisen.
 (5) Für den Vermessungsdienst sind die erforderlichen Kenntnisse der Lehrinhalte des Fachmoduls durch die positive Beurteilung der in § 3 Abs. 4 angeführten Ausbildungsmodule nach § 13 BEV-Grundausbildungsverordnung nachzuweisen.
@@ -154,16 +154,16 @@ jeweils als Gesamtprüfung abzulegen. Das Prüfungsfach nach Abs. 1 Z 7 ist schr
 (4) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40090927","since":"2007-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40105741","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Prüfungsordnung für den Feldzeugdienst
+**Prüfungsordnung für den Feldzeugdienst**
 § 9. (1) Die Dienstprüfung umfasst die Prüfungsfächer
 - 1. Grundlagen des Verfassungsrechtes und der Behördenorganisation sowie das Recht der Europäischen Union,
 - 2. Grundlagen des Dienst- und Besoldungsrechtes der Bundesbediensteten,
 - 3. Verwaltungsverfahrensrecht I,
 - 4. Wehrrecht I,
-- 5. Abfallbestimmungen im österreichischen Bundesheer,
-- 6. Logistikgrundlagen im österreichischen Bundesheer und
+- 5. Abfallbestimmungen im Österreichischen Bundesheer,
+- 6. Logistikgrundlagen im Österreichischen Bundesheer und
 - 7. Grundlagen der Verwaltungsnormen im Feldzeugdienst.
 Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 4 ergibt sich aus den Lehrinhalten der Anlage 2 und jenes der Prüfungsfächer nach Z 5 bis 7 aus den Lehrinhalten der Anlage 7.
 (2) Die Dienstprüfung ist in den Prüfungsfächern
@@ -227,24 +227,24 @@ Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 4 ergibt sich aus den L
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40090931","since":"2007-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40105742","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Prüfungsorgane
+**Prüfungsorgane**
 § 13. (1) Die Prüfungskommission hat zu bestehen aus
-- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung als Vorsitzende oder Vorsitzenden und
+- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung und Sport als Vorsitzende oder Vorsitzenden und
 - 2. der erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamtinnen und Beamten der Verwendungsgruppe A 1 oder A 2 oder A 3 oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen in ihrem Fach anerkannten Personen für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsperiode um weitere Mitglieder zu ergänzen.
 (3) Der Prüfungssenat hat aus mindestens drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen. Bei Stimmengleichheit entscheidet die Stimme der oder des Senatsvorsitzenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40103098","since":"2009-01-01","amended_by":"BGBl. II Nr. 466/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40105743","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Anrechnung auf die Grundausbildung
-§ 14. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Juli 2006 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
+**Anrechnung auf die Grundausbildung**
+§ 14. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Juli 2006 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
 (2) Als erfolgreicher Abschluss des Einführungsmoduls gilt jedenfalls der erfolgreiche Abschluss
-- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung,
-- 2. des Fachhochschul-Diplomstudienganges „Militärische Führung“ und
-- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung.
+- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport,
+- 2. des Fachhochschul-Bachelorstudienganges „Militärische Führung“ und
+- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
 (3) Der erfolgreiche Abschluss jeder Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
 (4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des technischen Dienstes.
 (5) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung Wirtschaftsdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Wirtschaftsdienstes.
@@ -252,14 +252,15 @@ Anrechnung auf die Grundausbildung
 (7) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 1 (Stabsunteroffiziersausbildung) in der Verwendung Kraftfahrbetriebsdienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 hinsichtlich des Kraftfahrdienstes.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40090933","since":"2007-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40105744","since":"2009-06-01","amended_by":"BGBl. II Nr. 160/2009"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 15. (1) Der erfolgreiche Abschluss der Grundausbildung
 - 1. nach der Verordnung der Bundesregierung über die Grundausbildung für die Verwendungsgruppe C, BGBl. Nr. 518/1979, sowie
 - 2. nach der Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 3, BGBl. II Nr. 521/2003,
 gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 3 nach dieser Verordnung.
 (2) Auf Grundausbildungen für die Verwendungsgruppe A 3 im Ressortbereich des Bundesministeriums für Landesverteidigung, die bis zum Ablauf des 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 3, BGBl. II Nr. 521/2003, anzuwenden.
+(3) Auf Personen, die die Truppenoffiziersausbildung vor dem 1. Jänner 2008 begonnen haben, ist § 14 Abs. 2 in der bis zum Ablauf des 31. Mai 2009 geltenden Fassung anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40105745","since":"2009-05-27","amended_by":"BGBl. II Nr. 160/2009"} -->
