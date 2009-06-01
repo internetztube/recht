@@ -290,32 +290,33 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (3) Ist die Unterlassung einer rechtzeitigen Antragstellung auf einen Fehler der Behörde, der Amtshaftungsfolgen auslösen kann, wie zum Beispiel eine mangelnde oder unrichtige Auskunft, zurück zu führen, so kann die zuständige Landesgeschäftsstelle die regionale Geschäftsstelle amtswegig unter Berücksichtigung der Zweckmäßigkeit und der Erfolgsaussichten in einem Amtshaftungsverfahren zu einer Zuerkennung des Arbeitslosengeldes ab einem früheren Zeitpunkt, ab dem die übrigen Voraussetzungen für die Gewährung der Leistung vorliegen, ermächtigen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40104477","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40108762","since":"2009-06-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Dauer des Bezuges**
-§ 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
+§18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
 (2) Die Bezugsdauer erhöht sich
 - a) auf 39 Wochen, wenn in den letzten zehn Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 312 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 40. Lebensjahr vollendet hat,
 - b) auf 52 Wochen, wenn in den letzten 15 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 468 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 50. Lebensjahr vollendet hat,
 - c) auf 78 Wochen, wenn in den letzten 25 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 780 Wochen nachgewiesen werden und der Arbeitslose im Jahr 2000 dem Jahrgang 1940, im Jahr 2001 dem Jahrgang 1940 oder 1941 und im Jahr 2002 dem Jahrgang 1940, 1941 oder 1942 angehört und die Arbeitslose im Jahr 2000 dem Jahrgang 1945, im Jahr 2001 dem Jahrgang 1945 oder 1946 und im Jahr 2002 dem Jahrgang 1945, 1946 oder 1947 angehört.
-(3) Bei der Festsetzung der Bezugsdauer sind die im § 14 Abs. 4 angeführten Zeiten zu berücksichtigen.
-(4) Die Bezugsdauer verlängert sich um die Dauer der Teilnahme an Maßnahmen gemäß § 12 Abs. 5.
-(5) Die Bezugsdauer verlängert sich um höchstens 156 Wochen um Zeiten, in denen der Arbeitslose an einer Maßnahme im Sinne des Abs. 6 teilnimmt. Diese Verlängerung kann um höchstens insgesamt 209 Wochen erfolgen,
+(3) Bei der Festsetzung der Bezugsdauer sind die im §14 Abs.4 angeführten Zeiten zu berücksichtigen.
+(4) Die Bezugsdauer verlängert sich um die Dauer der Teilnahme an Maßnahmen gemäß §12 Abs.5.
+(5) Die Bezugsdauer verlängert sich um höchstens 156 Wochen um Zeiten, in denen der Arbeitslose an einer Maßnahme im Sinne des Abs.6 teilnimmt. Diese Verlängerung kann um höchstens insgesamt 209 Wochen erfolgen,
 - 1. wenn die Maßnahme in einer Ausbildung besteht, für die gesetzliche oder auf gesetzlicher Grundlage erlassene Vorschriften eine längere Dauer vorsehen, für die Zeit dieser Ausbildung;
-- 2. wenn der Arbeitslose das 50. Lebensjahr vollendet hat und trotz Teilnahme an Maßnahmen im Sinne des Abs. 6 die Arbeitslosigkeit noch immer fortdauert oder wieder eingetreten ist.
-Für Maßnahmen im Sinne des Abs. 6 kann das Ruhen des Arbeitslosengeldes wegen Ausbildung im Ausland (§ 16 Abs. 3) in besonders gelagerten Fällen über drei Monate hinaus nachgesehen werden.
-(6) Eine Maßnahme im Sinne des Abs. 5 ist von der Landesgeschäftsstelle anzuerkennen, wenn
-- a) ein oder mehrere Unternehmen für arbeitslos gewordene Arbeitnehmer eine Einrichtung bereitstellen, die für die Planung und Durchführung von Maßnahmen der in lit. b genannten Art nach einem einheitlichen Konzept verantwortlich ist und diesem Konzept von den für den Wirtschaftszweig in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und Dienstnehmer zugestimmt worden ist,
+- 2. wenn der Arbeitslose das 50. Lebensjahr vollendet hat und trotz Teilnahme an Maßnahmen im Sinne des Abs.6 die Arbeitslosigkeit noch immer fortdauert oder wieder eingetreten ist.
+Für Maßnahmen im Sinne des Abs.6 kann das Ruhen des Arbeitslosengeldes wegen Ausbildung im Ausland (§16 Abs.3) in besonders gelagerten Fällen über drei Monate hinaus nachgesehen werden.
+(6) Eine Maßnahme im Sinne des Abs.5 ist von der Landesgeschäftsstelle anzuerkennen, wenn
+- a) ein oder mehrere Unternehmen für arbeitslos gewordene Arbeitnehmer eine Einrichtung bereitstellen, die für die Planung und Durchführung von Maßnahmen der in lit.b genannten Art nach einem einheitlichen Konzept verantwortlich ist und diesem Konzept von den für den Wirtschaftszweig in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und Dienstnehmer zugestimmt worden ist,
 - b) es sich um Maßnahmen handelt, die dem Arbeitslosen die Wiedererlangung eines Arbeitsplatzes insbesondere durch eine Ausbildung oder Weiterbildung im Rahmen des Unternehmens, der Einrichtung oder von anderen Schulungseinrichtungen erleichtern sollen und nach dem Inhalt und nach den angestrebten Zielen den arbeitsmarktpolitischen Erfordernissen dienen,
 - c) die Maßnahme eine Vollauslastung des Arbeitslosen gleich einem Arbeitnehmer unter Berücksichtigung von Freizeiten, üblichen Urlaubsansprüchen u. dgl. bewirkt, oder bei Arbeitslosen, die das 50. Lebensjahr vollendet haben, an die Stelle der Vollauslastung eine intensive Betreuung durch die Einrichtung mit dem Ziel der Beendigung der Arbeitslosigkeit tritt,
-- d) die Realisierung des Konzeptes unter Bedachtnahme auf lit. a und b durch ausreichende Bereitstellung der finanziellen, organisatorischen, sachlichen und personellen Voraussetzungen von der Einrichtung sichergestellt ist, und
+- d) die Realisierung des Konzeptes unter Bedachtnahme auf lit.a und b durch ausreichende Bereitstellung der finanziellen, organisatorischen, sachlichen und personellen Voraussetzungen von der Einrichtung sichergestellt ist, und
 - e) dem Arbeitslosen eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr gewährt wird.
-(7) Anstelle eines Unternehmens kann die Einrichtung im Sinne des Abs. 6 lit. a auch bereitgestellt werden
-- 1. durch eine Gebietskörperschaft oder eine andere geeignete juristische Person, wenn ein Unternehmen infolge von Insolvenztatbeständen im Sinne des § 1 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, oder aus anderen schwerwiegenden Gründen dazu nicht in der Lage ist, oder
-- 2. durch die gesetzliche Interessenvertretung der Arbeitgeber im Zusammenhang mit wirtschaftlichen Schwierigkeiten in bestimmten Wirtschaftszweigen.
-(8) Vor der Festsetzung der Zuschussleistung im Sinne des Abs. 6 lit. e sind die in Betracht kommenden kollektivvertraglichen Körperschaften der Dienstgeber und der Dienstnehmer anzuhören, wenn dieser nicht bereits im Rahmen des Konzeptes gemäß Abs. 6 lit. a zugestimmt worden ist.
+(7) Anstelle eines Unternehmens kann die Einrichtung im Sinne des Abs.6 lit.a auch bereitgestellt werden
+- 1. durch eine Gebietskörperschaft oder eine andere geeignete juristische Person, wenn ein Unternehmen infolge von Insolvenztatbeständen im Sinne des §1 Abs.1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr.324/1977, oder aus anderen schwerwiegenden Gründen dazu nicht in der Lage ist, oder
+- 2. durch die gesetzliche Interessenvertretung der Arbeitgeber im Zusammenhang mit wirtschaftlichen Schwierigkeiten in bestimmten Wirtschaftszweigen oder
+- 3. durch die kollektivvertragsfähigen Körperschaften der Arbeitgeber oder auch der Arbeitnehmer im Zusammenhang mit außergewöhnlichen wirtschaftlichen Schwierigkeiten vor allem zur Ausbildung junger Arbeitsloser.
+(8) Vor der Festsetzung der Zuschussleistung im Sinne des Abs.6 lit.e sind die in Betracht kommenden kollektivvertraglichen Körperschaften der Dienstgeber und der Dienstnehmer anzuhören, wenn dieser nicht bereits im Rahmen des Konzeptes gemäß Abs.6 lit.a zugestimmt worden ist.
 (9) Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehmen oder die Einrichtung, sofern sie Rechtspersönlichkeit besitzt, Parteistellung hat. Die Anerkennung der Maßnahme kann mit Auflagen verbunden werden, die der Sicherstellung der Einhaltung der gesetzlichen Voraussetzungen dienen.
-(10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
+(10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs.5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs.6 lit.b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
 
 ## Art. 2 § 19
 <!-- {"label":"Art. 2 § 19","id":"NOR40099682","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
