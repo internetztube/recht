@@ -13,10 +13,10 @@ language_status: "official"
 # Grundausbildungsverordnung BMLVS - A 2
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40090901","since":"2007-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40105727","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Anwendungsbereich
-§ 1. Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 2 im Ressortbereich des Bundesministeriums für Landesverteidigung für
+**Anwendungsbereich**
+§ 1. Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 2 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport für
 - 1. den Verwaltungsdienst,
 - 2. den technischen Dienst,
 - 3. den Baudienst,
@@ -24,10 +24,10 @@ Anwendungsbereich
 - 5. die sonstigen Verwendungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40090902","since":"2007-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40105728","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Ziele
-§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung als Führungs- und Fachkraft auf einem Arbeitsplatz der Verwendungsgruppe A 2 im Ressortbereich des Bundesministeriums für Landesverteidigung erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
+**Ziele**
+§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung als Führungs- und Fachkraft auf einem Arbeitsplatz der Verwendungsgruppe A 2 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
 - 1. Vermittlung des erforderlichen Grundlagen- und Fachwissens im Bereich des Verfassungsrechtes und der Behördenorganisation, des Rechtes der Europäischen Union, des Verwaltungsverfahrensrechtes, des Wehrrechtes, des Dienst- und Besoldungsrechtes der Bundesbediensteten und des Haushaltsrechtes,
 - 2. Erwerb des erforderlichen Grundlagen- und Spezialwissens in den für die jeweiligen Bereiche nach § 1 typischen Aufgabenfeldern,
 - 3. Vermittlung von vertiefenden Kenntnissen in den Bereichen nach § 1, soweit diese für den vorgesehenen Aufgabenbereich erforderlich sind,
@@ -54,21 +54,20 @@ Für den Vermessungsdienst umfasst das Fachmodul den erfolgreichen Abschluss der
 (5) Das Wahlmodul dient der Weiterentwicklung des sozial-kommunikativen Verhaltens sowie der Vermittlung und Vertiefung von ökonomischen und effizienten Arbeitstechniken. Im Rahmen des Wahlmoduls ist unter Berücksichtigung der Anforderungen ihres Arbeitsplatzes durch die Kandidatinnen und Kandidaten jeweils ein in der Anlage 6 enthaltenes Seminar zu absolvieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40090904","since":"2007-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40105729","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Ablauf der Grundausbildung (Prüfungsplan)
+**Ablauf der Grundausbildung (Prüfungsplan)**
 § 4. (1) Im Rahmen der Grundausbildung sind, sofern nicht ausdrücklich anderes bestimmt ist, alle Module zu absolvieren. Diese können in beliebiger Reihenfolge absolviert werden.
-(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
+(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung und Sport heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
 (3) Für den Verwaltungsdienst und die sonstigen Verwendungen ist das Fachmodul unmittelbar im Anschluss an das Basismodul zu absolvieren.
 (4) Nach positiver Absolvierung aller Module ist die Grundausbildung abgeschlossen. Die erforderlichen Kenntnisse der Lehrinhalte des Basismoduls und des Fachmoduls sind jedenfalls durch die positive Beurteilung der in der jeweiligen Prüfungsordnung angeführten Prüfungsfächer nachzuweisen.
 (5) Für den Vermessungsdienst sind die erforderlichen Kenntnisse der Lehrinhalte des Fachmoduls durch die positive Beurteilung der in § 3 Abs. 4 angeführten Ausbildungsmodule nach § 13 BEVGrundausbildungsverordnung nachzuweisen.
 (6) Über die Lehrinhalte des Einführungs- und des Wahlmoduls sind keine Prüfungen abzulegen. In diesen Fällen ist die erfolgreiche Teilnahme zu bestätigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40090905","since":"2007-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40105730","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Prüfungsordnung für den Verwaltungsdienst und die sonstigen
-Verwendungen
+**Prüfungsordnung für den Verwaltungsdienst und die sonstigen Verwendungen**
 § 5. (1) Die Dienstprüfung umfasst die Prüfungsfächer
 - 1. Verfassungsrecht und Behördenorganisation sowie Recht der Europäischen Union,
 - 2. Dienst- und Besoldungsrecht der Bundesbediensteten,
@@ -81,8 +80,8 @@ Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 5 ergibt sich aus den L
 und jenes der Prüfungsfächer nach Z 6 und 7 aus den Lehrinhalten der Anlage 3.
 (2) Die Dienstprüfung ist als Gesamtprüfung abzulegen in den Prüfungsfächern
 - 1. nach Abs. 1 Z 1 bis 6 mündlich und
-- 2. nach Abs. 1 Z 7 schriftlich und mündlich.
-Im Prüfungsfach nach Abs. 1 Z 7 ist der schriftliche Prüfungsteil als Klausurarbeit abzulegen. Der mündliche Prüfungsteil gibt den Ausschlag.
+- 2. nach Abs. 1 Z 7 schriftlich.
+Der schriftliche Prüfungsteil im Prüfungsfach nach Abs. 1 Z 7 ist als Klausurarbeit jedenfalls vor dem mündlichen Prüfungsteil in den Prüfungsfächern nach Abs. 1 Z 1 bis 6 abzulegen. Der mündliche Prüfungsteil gibt den Ausschlag.
 (3) Die Wiederholungsprüfungen sind jeweils innerhalb von drei Monaten zu ermöglichen.
 
 ## § 6
@@ -139,30 +138,30 @@ Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 5 ergibt sich aus den L
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40090909","since":"2007-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40105731","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Prüfungsorgane
+**Prüfungsorgane**
 § 9. (1) Die Prüfungskommission hat zu bestehen aus
-- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung als Vorsitzende oder Vorsitzenden und
+- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung und Sport als Vorsitzende oder Vorsitzenden und
 - 2. der erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamtinnen und Beamten der Verwendungsgruppe A 1 oder A 2 oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen in ihrem Fach anerkannten Personen für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsperiode um weitere Mitglieder zu ergänzen.
 (3) Der Prüfungssenat hat aus mindestens drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen. Bei Stimmengleichheit entscheidet die Stimme der oder des Senatsvorsitzenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40090910","since":"2007-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40105732","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Anrechnung auf die Grundausbildung
-§ 10. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Jänner 2005 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
+**Anrechnung auf die Grundausbildung**
+§ 10. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Jänner 2005 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
 (2) Als erfolgreicher Abschluss des Einführungsmoduls gilt jedenfalls der erfolgreiche Abschluss
-- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung,
-- 2. des Fachhochschul-Diplomstudienganges „Militärische Führung“ und
-- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung.
-(3) Die erforderlichen Kenntnisse in den Prüfungsfächern nach den §§ 5 bis 8, jeweils Abs. 1 Z 1 bis 4, sind durch den erfolgreichen Abschluss des Fachhochschul-Diplomstudienganges „Militärische Führung“ jedenfalls nachgewiesen.
+- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport,
+- 2. des Fachhochschul-Bachelorstudienganges „Militärische Führung“ und
+- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
+(3) Die erforderlichen Kenntnisse in den Prüfungsfächern nach den §§ 5 bis 8, jeweils Abs. 1 Z 1 bis 4, sind durch den erfolgreichen Abschluss des Fachhochschul-Bachelorstudienganges „Militärische Führung“ jedenfalls nachgewiesen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40090911","since":"2007-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40105733","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 11. (1) Der erfolgreiche Abschluss der Grundausbildung
 - 1. nach der Verordnung der Bundesregierung über die Grundausbildung für die Verwendungsgruppe B, BGBl. Nr. 9/1979,
 - 2. nach der Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 2, BGBl. II Nr. 520/2003, sowie
@@ -170,6 +169,7 @@ Anrechnung auf die Grundausbildung
 gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 2 nach dieser Verordnung.
 (2) Der erfolgreiche Abschluss von Ausbildungsabschnitten der Grundausbildung nach der Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 2, BGBl. II Nr. 322/2005, gilt als erfolgreicher Abschluss der entsprechenden Ausbildungsabschnitte nach dieser Verordnung.
 (3) Für Ausbildungsabschnitte, die bis zum 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 2, BGBl. II Nr. 322/2005, anzuwenden.
+(4) Auf Personen, die die Truppenoffiziersausbildung vor dem 1. Jänner 2008 begonnen haben, ist § 10 Abs. 2 und 3 in der bis zum Ablauf des 31. Mai 2009 geltenden Fassung anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40105734","since":"2009-05-27","amended_by":"BGBl. II Nr. 159/2009"} -->
@@ -192,123 +192,29 @@ gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe 
 | Einführung in die Organisation und in die Aufgaben des Bundesheeres | 16 | Grundlagen der Organisation des Ressorts; Einsatz- und Friedensgliederung einschließlich der militärischen Dienstgrade und der Ausbildung zum Offizier und Unteroffizier; Grundlagen der Kommunikation und Führung; Überblick über die Aufgaben des Bundesheeres im In- und Ausland; |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40090914","since":"2007-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40105735","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Anlage 2
-Lehr- und Stundenplan
-„Basismodul A 2“
-____________________________________________________________________
-Ausbildungs- Richtstunden-
-und anzahl Lehrinhalte - Schwerpunkte
-Prüfungsfach
-____________________________________________________________________
-Österreichisches 32 Grundprinzipien der Verfassung,
-Verfassungsrecht Stufenbau der Rechtsordnung,
-und Kompetenzverteilung zwischen
-Behördenorganisation Bund und Ländern, Weg der
-sowie Recht der Bundesgesetzgebung, Organisation
-Europäischen Union der Verwaltung und
-Gerichtsbarkeit,
-Selbstverwaltung, Rechtsschutz
-Kontrolle, Grund- und
-Freiheitsrechte, Rechtsgrundlagen
-und Strukturen der Europäischen
-Union insbesondere im Bereich der
-Europäischen Sicherheits- und
-Verteidigungspolitik
-____________________________________________________________________
-Dienst- und 27 Darstellung der Rahmenbedingungen
-Besoldungsrecht des Öffentlichen der Dienstes und
-Bundesbediensteten Unterschiede zur
-Privatwirtschaft, Unterschiede
-der Dienstverhältnisse innerhalb
-des Öffentlichen Dienstes unter
-gezielter Berücksichtigung der
-Besonderheiten im Ressort, Rechte
-und Pflichten im
-Dienstverhältnis, Besoldungsrecht
-im Öffentlichen Dienst,
-Darstellung weiterer relevanter
-Rechtsbereiche insbesondere des
-Bundesgleichbehandlungsrechtes,
-des Bundesbedienstetenschutzes,
-der ressortbezogenen Aspekte der
-Lehrlingsausbildung sowie der
-Aspekte des Pensions- und
-Sozialversicherungsrechtes,
-Personalvertretungsrecht
-____________________________________________________________________
-Verwaltungsverfahrens 25 Einführungsgesetz zu den
--recht I Verwaltungsverfahrensgesetzen,
-Allgemeines
-Verwaltungsverfahrensgesetz,
-Verwaltungsstrafgesetz,
-Zustellgesetz
-____________________________________________________________________
-Wehrrecht I 32 Wehrverfassung, Wehrgesetz,
-Heeresdisziplinargesetz,
-Heeresgebührengesetz,
-Auslandseinsatzrecht,
-Militärbefugnisgesetz,
-Erörterung aktueller
-rechtspolitischer
-Problemstellungen
-____________________________________________________________________
-Grundlagen des 16 Grundlagen der Staatsverrechnung
-Haushaltsrechtes und der wichtigsten
-des Bundes Haushaltsvorschriften des Bundes
-____________________________________________________________________
-Zusätzliches Richt-
-Ausbildungsfach stunden- Lehrinhalte - Schwerpunkte
-anzahl
-____________________________________________________________________
-Grundsätze der 24 Wahrnehmung, Körpersprache und
-Führung und der Kommunikation, Teamentwicklung
-Kommunikation und Führungsstile, Grundlagen der
-sowie Argumentation, Grundsätze der
-Organisationslehre Organisationsformen, „New
-Public Management“, „Gender
-Mainstreaming“
-____________________________________________________________________
+**Anlage 2**
+**Lehr- und Stundenplan**
+**„Basismodul A 2“**
+| Ausbildungs- und Prüfungsfach | Richtstunden-anzahl | Lehrinhalte – Schwerpunkte |
+| Österreichisches Verfassungsrecht und Behördenorganisation sowie Recht der Europäischen Union | 30 | Grundprinzipien der Verfassung, Stufenbau der Rechtsordnung, Kompetenzverteilung zwischen Bund und Ländern, Weg der Bundesgesetzgebung, Organisation der Verwaltung und Gerichtsbarkeit, Selbstverwaltung, Rechtsschutz und Kontrolle, Grund- und Freiheitsrechte, Rechtsgrundlagen und Strukturen der Europäischen Union insbesondere im Bereich der Europäischen Sicherheits- und Verteidigungspolitik |
+| Dienst- und Besoldungsrecht der Bundesbediensteten | 27 | Darstellung der Rahmenbedingungen des Öffentlichen Dienstes und Unterschiede zur Privatwirtschaft, Unterschiede der Dienstverhältnisse innerhalb des Öffentlichen Dienstes unter gezielter Berücksichtigung der Besonderheiten im Ressort, Rechte und Pflichten im Dienstverhältnis, Besoldungsrecht im Öffentlichen Dienst, Darstellung weiterer relevanter Rechtsbereiche insbesondere des Bundesgleichbehandlungsrechtes, des Bundesbediensteten-schutzes, der ressortbezogenen Aspekte der Lehrlings-ausbildung sowie der Aspekte des Pensions- und Sozialversicherungsrechtes, Personalvertretungsrecht |
+| Verwaltungsverfahrens-recht I | 25 | Einführungsgesetz zu den Verwaltungsverfahrensgesetzen, Allgemeines Verwaltungsverfahrensgesetz, Verwaltungs-strafgesetz, Zustellgesetz |
+| Wehrrecht I | 36 | Wehrverfassung, Wehrgesetz, Heeresdisziplinargesetz, Heeres-gebührengesetz, Auslandseinsatzrecht, Militärbefugnisgesetz, Grundzüge des Sperrgebietsgesetzes, des Munitionslager-gesetzes und des Militärauszeichnungsgesetzes |
+| Grundlagen des Haushaltsrechtes des Bundes | 20 | Grundlagen der Staatsverrechnung und der wichtigsten Haushaltsvorschriften des Bundes, Grundzüge der bundessportrechtlichen Förderungsverwaltung |
+| Zusätzliches Ausbildungsfach | Richtstunden-anzahl | Lehrinhalte – Schwerpunkte |
+| Grundsätze der Führung und der Kommunikation sowie Organisationslehre | 24 | Wahrnehmung, Körpersprache und Kommunikation, Teamentwicklung und Führungsstile, Grundlagen der Argumentation, Grundsätze der Organisationsformen, „New Public Management“, „Gender Mainstreaming“ |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40090915","since":"2007-09-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40105736","since":"2009-06-01","amended_by":"BGBl. II Nr. 159/2009"} -->
 
-Anlage 3
-Lehr- und Stundenplan
-„Fachmodul A 2-Verwaltungsdienst“
-____________________________________________________________________
-Ausbildungs- Richtstunden-
-und anzahl Lehrinhalte - Schwerpunkte
-Prüfungsfach
-____________________________________________________________________
-Verwaltungs- 20 Verwaltungsvollstreckungsgesetz,
-verfahrens Vertiefung der Lehrinhalte des
--recht II Prüfungsfaches
-Verwaltungsverfahrensrecht I,
-jeweils unter besonderer
-Berücksichtigung der praktischen
-Anwendung und Bearbeitung von
-Fallbeispielen
-____________________________________________________________________
-Wehrrecht II 30 Sperrgebietsgesetz,
-Munitionslagergesetz,
-Militärauszeichnungsgesetz,
-Überblick über einsatzrelevante
-Bestimmungen im Bundes- und
-Landesrecht, humanitäres
-Völkerrecht, Vertiefung der
-Lehrinhalte des Prüfungsfaches
-Wehrrecht I, jeweils unter
-besonderer Berücksichtigung der
-praktischen Anwendung,
-Bearbeitung von Fallbeispielen
-einschließlich der abschließenden
-Erledigung von konkreten
-Verwaltungsverfahren des
-Wehrrechtes, insbesondere
-Erstellen von Bescheiden
-____________________________________________________________________
+**Anlage 3**
+**Lehr- und Stundenplan**
+**„Fachmodul A 2-Verwaltungsdienst“**
+| Ausbildungs- und Prüfungsfach | Richtstunden-anzahl | Lehrinhalte – Schwerpunkte |
+| Verwaltungsverfahrens-recht II | 20 | Verwaltungsvollstreckungsgesetz, Vertiefung der Lehrinhalte des Prüfungsfaches Verwaltungsverfahrensrecht I, jeweils unter besonderer Berücksichtigung der praktischen Anwendung und Bearbeitung von Fallbeispielen |
+| Wehrrecht II | 30 | Überblick über einsatzrelevante Bestimmungen im Bundes- und Landesrecht, humanitäres Völkerrecht, Vertiefung der Lehrinhalte des Prüfungsfaches Wehrrecht I, jeweils unter besonderer Berücksichtigung der praktischen Anwendung, Bearbeitung von Fallbeispielen einschließlich der abschließenden Erledigung von konkreten Verwaltungsverfahren des Wehrrechtes, insbesondere Erstellen von Bescheiden, Erörterung aktueller rechtspolitischer Problemstellungen |
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40090916","since":"2007-09-01"} -->
