@@ -13,7 +13,7 @@ language_status: "official"
 # Alkoholsteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055393","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40100996","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Teil I**
 **Alkoholsteuer**
@@ -26,19 +26,19 @@ language_status: "official"
 (6) Alkohol im Sinne des Abs. 1 sind Waren
 - 1. der Positionen 2207 und 2208 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 1,2% vol,
 - 2. der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 22% vol,
-- 3. der Position 2204 der Kombinierten Nomenklatur mit einem Alkoholgehalt von nicht mehr als 22% vol, der als Brennwein im Sinne des Weingesetzes 1985, BGBl. Nr. 444, in ein Steuerlager zur Verarbeitung aufgenommen wurde.
+- 3. der Position 2204 der Kombinierten Nomenklatur mit einem Alkoholgehalt von nicht mehr als 24% vol, der als Brennwein im Sinne, in ein Steuerlager zur Verarbeitung aufgenommen wurde.
 (7) Alkoholhaltige Waren im Sinne des Abs. 1 sind andere ethylalkoholhaltige Erzeugnisse als die des Kapitels 22 der Kombinierten Nomenklatur, die unter Verwendung von Alkohol hergestellt werden und deren Alkoholgehalt höher als 1,2% vol, bei nichtflüssigen als 1% mas ist. Ethylalkoholhaltige Erzeugnisse sind für Zwecke der Besteuerung im Zweifel alkoholhaltige, dem Regelsatz (§ 2 Abs. 1) unterliegende Waren.
 (8) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der Fassung des Anhanges zur Verordnung (EG) Nr. 3009/95 der Kommission vom 22. Dezember 1995 (ABl. EG Nr. L 319 S. 1) und die dazu erlassenen Rechtsvorschriften.
 (9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40007947","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40100997","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Steuersätze**
 § 2. (1) Die Alkoholsteuer beträgt 1 000 Euro je 100 l A (Regelsatz). Für Erzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Alkoholsteuer 13 800 S je 100 l A.
 (2) Die Alkoholsteuer ermäßigt sich auf 54 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der
 - 1. unter Abfindung (§ 55) im Rahmen der Erzeugungsmenge (§ 65 Abs. 1) oder
-- 2. in Verschlussbrennereien (§ 20) mit einer Jahreserzeugung bis zu 400 l A
+- 2. über Antrag in Verschlussbrennereien (§ 20) mit einer Jahreserzeugung bis zu 400 l A
 hergestellt worden ist.
 (3) Die Alkoholsteuer ermäßigt sich auf 90 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der unter Abfindung bis höchstens 100 l A über die Erzeugungsmenge hinaus hergestellt wird.
 
@@ -86,16 +86,16 @@ Verordnung
 - 8. die Alkoholsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40014270","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40100998","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
-Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebiet
+**Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebiet**
 § 5. (1) Die Steuer wird auf Antrag erstattet oder vergütet, wenn ein Erzeugnis in ein Alkohollager aufgenommen wurde und dem Zollamt, in dessen Bereich sich das Alkohollager befindet, nachgewiesen wird, daß
 - 1. für dieses Erzeugnis die Steuer nach dem Regelsatz entrichtet worden ist und
 - 2. das Erzeugnis keinen Alkohol enthält, der unter Abfindung hergestellt worden ist.
 (2) Für Alkohol, der in eine Verschlußbrennerei aufgenommen wird, gilt Abs. 1 sinngemäß.
 (3) Erstattungs- oder vergütungsberechtigt ist der Inhaber des Steuerlagers.
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme des Erzeugnisses in das Steuerlager folgenden Kalenderjahres zu stellen.
-(5) Die Erstattung oder Vergütung der Steuer ist durch den Inhaber des Steuerlagers mit der Steueranmeldung (§ 10) geltend zu machen und selbst zu berechnen. Die Vornahme einer solchen Berechnung gilt als Antrag im Sinne des Abs. 1.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 122/2008)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40014272","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -153,15 +153,15 @@ Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebi
 - 7. in den Fällen des § 8 Abs. 2 der Zollschuldner.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40072374","since":"2005-04-01","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40100999","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Anmeldung, Selbstberechnung, Fälligkeit**
 § 10. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hat der Steuerschuldner bis zum 25. eines jeden Kalendermonats bei dem Zollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Alkoholmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, schriftlich anzumelden. Erzeugnisse, die bis zum Tag der Aufzeichnung (§§ 74 und 76) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
-(2) Der Steuerschuldner hat in der Anmeldung von der anzumeldenden Alkoholmenge jene darin enthaltenen Mengen abzuziehen, die unter Steueraussetzung verbracht oder gemäß § 4 Abs. 1 und 2 von der Alkoholsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen aufzugliedern. Von der nach Vornahme dieser Abzüge verbleibenden Alkoholmenge hat der Steuerschuldner die Alkoholsteuer zu berechnen (Selbstberechnung). Der errechnete Steuerbetrag ist bis zum 25. des auf das Entstehen der Steuerschuld zweitfolgenden Kalendermonats bei dem im Abs. 1 angeführten Zollamt zu entrichten. Die Verpflichtung des Inhabers eines Steuerlagers zur Anmeldung besteht auch dann, wenn für die anzumeldenden Alkoholmengen keine Steuer zu entrichten ist.
+(2) Der Steuerschuldner hat in der Anmeldung von der anzumeldenden Alkoholmenge jene darin enthaltenen Mengen abzuziehen, die unter Steueraussetzung verbracht oder gemäß § 4 Abs. 1 und 2 von der Alkoholsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen aufzugliedern. Von der nach Vornahme dieser Abzüge verbleibenden Alkoholmenge hat der Steuerschuldner die Alkoholsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Alkoholsteuerbeträge abziehen, die gemäß § 5 Abs. 1 oder § 54 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 oder § 54 Abs. 1. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Alkoholsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt. Der errechnete Steuerbetrag ist bis zum 25. des auf das Entstehen der Steuerschuld zweitfolgenden Kalendermonats bei dem im Abs. 1 angeführten Zollamt zu entrichten. Die Verpflichtung des Inhabers eines Steuerlagers zur Anmeldung besteht auch dann, wenn für die anzumeldenden Alkoholmengen keine Steuer zu entrichten ist.
 (3) Entsteht die Steuerschuld nach § 8 Abs. 1 Z 3 bis 8, so hat der Steuerschuldner die Alkoholmengen binnen einer Woche nach Entstehen der Steuerschuld bei dem Zollamt schriftlich anzumelden, die auf die anzumeldenden Mengen entfallende Steuer selbst zu berechnen und den errechneten Steuerbetrag zu entrichten.
 (4) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (5) Der Abfindungsberechtigte (§ 55) hat mindestens fünf Werktage vor Beginn der Herstellung von Alkohol bei dem Zollamt, in dessen Bereich der ordentliche Wohnsitz des Abfindungsberechtigten liegt, eine Abfindungsanmeldung einzubringen. Das Zollamt kann von der Einhaltung dieser Frist absehen, wenn die Anmeldung noch vor Beginn der Herstellung beim zuständigen Zollamt persönlich oder mittels der dafür vorgesehenen elektronischen Abfindungsanmeldung eingebracht wird. Die Abfindungsanmeldung ist eine Abgabenerklärung.
-(6) Sind amtliche Vordrucke oder Muster für die Anmeldungen vorgesehen, so sind diese zu verwenden.
+(6) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Steueranmeldung mit Verordnung festzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40014279","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -270,16 +270,16 @@ soweit diesen eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worde
 (3) Abs. 1 Z 2 gilt nicht für Alkohol gemäß § 2 Abs. 2 Z 2 und vollständig vergällten Alkohol.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40014295","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 20","id":"NOR40101000","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Verschlußbrennereien**
 § 20. (1) Verschlußbrennereien im Sinne dieses Bundesgesetzes sind Teile von Betrieben, in welchen auf verschlußsicher eingerichteten Herstellungsanlagen (§ 28) unter Steueraussetzung Alkohol durch Destillation oder andere Verfahren gewonnen, gereinigt und anschließend einer üblichen Lagerbehandlung unterzogen werden kann. Gewinnen von Alkohol ist die Herstellung von Alkohol aus Waren, die nicht Alkohol sind. Reinigen ist das Ausscheiden von Wasser und Gärungsnebenbestandteilen.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist es verboten, Alkohol außerhalb einer Verschlußbrennerei herzustellen. Das Verbringen oder das Verbringen lassen von Alkohol, der in einer Verschlußbrennerei mit einer Jahreserzeugung bis zu 400 l A hergestellt worden ist, außerhalb des Steuergebietes durch den Inhaber der Verschlußbrennerei ist verboten.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist es verboten, Alkohol außerhalb einer Verschlußbrennerei herzustellen. Wurde der ermäßigte Steuersatz gemäß § 2 Abs. 2 Z 2 in Anspruch genommen, ist es für den Inhaber der Verschlussbrennerei verboten, den Alkohol außerhalb des Steuergebietes zu verbringen oder verbringen zu lassen.
 (3) Wer Alkohol gewerblich unter Steueraussetzung herstellen will, bedarf einer Bewilligung (Betriebsbewilligung für eine Verschlußbrennerei). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen, kein Ausschließungsgrund (§ 21 Abs. 5) vorliegt und eine verschlußsicher eingerichtete Herstellungsanlage im Betrieb vorhanden ist. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
 (4) Als Inhaber der Verschlußbrennerei gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Betriebsbewilligung lautet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40030651","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40101001","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Errichten und Betreiben von Verschlußbrennereien**
 § 21. (1) Der Antrag auf Erteilung einer Betriebsbewilligung ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Betrieb befindet. Der Antrag hat zu enthalten:
@@ -287,7 +287,7 @@ soweit diesen eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worde
 - 2. den Standort der Verschlußbrennerei und deren örtliche Begrenzung,
 - 3. die Erklärung über Art und Umfang der Alkoholherstellung in der Verschlußbrennerei,
 - 4. die Erklärung über Art und Umfang der Lagerbehandlung in der Verschlußbrennerei,
-- 5. gegebenenfalls die Erklärung, daß eine Verschlußbrennerei mit einer Jahreserzeugung bis zu 400 l A errichtet wird,
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 122/2008)
 - 6. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen.
 (2) Dem Antrag sind anzuschließen:
 - 1. eine mit einem Grundriß versehene Beschreibung des Betriebes,
@@ -517,7 +517,7 @@ gelten die §§ 32 und 33 sinngemäß. Das Zollamt hat einen die Lagerbewilligun
 (5) Der Versender hat das nach der Verordnung (EWG) Nr. 2719/92 der Kommission vom 11. September 1992 zum begleitenden Verwaltungsdokument bei der Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr. L 276 S. 1) vorgeschriebene Versandpapier (begleitendes Verwaltungsdokument) auszufertigen. Als begleitendes Verwaltungsdokument gelten auch Handelsdokumente, wenn sie die gleichen Angaben unter Hinweis auf das entsprechende Feld im Vordruck des begleitenden Verwaltungsdokuments enthalten. Der Beförderer hat die zweite bis vierte Ausfertigung des Begleitdokuments bei der Beförderung des Erzeugnisses mitzuführen. Der Versender hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen. § 43 gilt sinngemäß.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40014330","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40101002","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 39. (1) Ein Erzeugnis darf unter Steueraussetzung im innergemeinschaftlichen Steuerversandverfahren
@@ -528,7 +528,7 @@ werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender)
 (2) Das Erzeugnis ist unverzüglich
 - 1. vom Inhaber des abgebenden Steuerlagers aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom berechtigten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen. Mit der Aufnahme ist das innergemeinschaftliche Steuerversandverfahren abgeschlossen.
-(3) Mit der Aufnahme des Erzeugnisses in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, es ist in Form von Alkohol auf Grund eines Freischeines bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß. In jenen Fällen, in denen Erzeugnisse nicht regelmäßig in den Betrieb aufgenommen werden, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Erzeugnisse aufgenommen werden, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen.
+(3) Mit der Aufnahme des Erzeugnisses in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, es ist in Form von Alkohol auf Grund eines Freischeines bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2, 4 und 6 sinngemäß. In jenen Fällen, in denen Erzeugnisse nicht regelmäßig in den Betrieb aufgenommen werden, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Erzeugnisse aufgenommen werden, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40014331","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -589,7 +589,7 @@ verwendet werden.
 (5) Der Inhaber des Steuerlagers hat das Erzeugnis unverzüglich auszuführen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40047849","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 46","id":"NOR40101003","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 46. (1) Wird ein Erzeugnis während der Beförderung nach den §§ 38, 39, 45 oder 48 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, dass es nachweislich untergegangen ist. Schwund steht dem Untergang gleich. Ein Erzeugnis gilt als entzogen, wenn es In den Fällen des § 38 Abs. 3, des § 39 Abs. 2 oder der §§ 45 Abs. 5 und 48 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
@@ -604,8 +604,9 @@ gilt es als im Steuergebiet dem Steueraussetzungsverfahren entzogen.
 - 1. der Versender,
 - 2. neben dem Versender auch der Empfänger im Steuergebiet, wenn er vor Entstehung der Steuerschuld die Gewahrsame am Erzeugnis erlangt hat,
 - 3. neben dem Versender auch der Beförderer oder Eigentümer des Erzeugnisses, sofern dieser für das innergemeinschaftliche Steuerversandverfahren an Stelle des Versenders Sicherheit geleistet hat.
-Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck. Wird für ein Erzeugnis, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Erzeugnis an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreien Erzeugnissen oder von Erzeugnissen unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
-(6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben oder dass das Erzeugnis nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
+- 4. Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat.
+(6) Für die Anmeldung gilt § 10 Abs. 6 sinngemäß. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck. Wird für ein Erzeugnis, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Erzeugnis an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreien Erzeugnissen oder von Erzeugnissen unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
+(7) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben oder dass das Erzeugnis nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12053375","since":"1995-01-01"} -->
@@ -620,7 +621,7 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Erzeugnis entzogen hat. Di
 (2) Das Erzeugnis ist unverzüglich in das Steuerlager oder den Verwendungsbetrieb zu verbringen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40047850","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40101004","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Verbringen außerhalb des Steueraussetzungsverfahrens**
 **Bezug zu gewerblichen Zwecken**
@@ -631,7 +632,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (2) Wird ein Erzeugnis aus dem freien Verkehr eines anderen Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, daß es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer es in Gewahrsame hält oder verwendet.
 (3) Wer ein Erzeugnis nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Zollamt Innsbruck zu erstatten.
 (4) In der Anzeige sind die Art des Erzeugnisses, die voraussichtlich benötigte Menge und der Zweck anzugeben, für den das Erzeugnis bezogen, in Gewahrsame gehalten oder verwendet werden soll; dabei ist auch anzugeben, ob gleichartige Erzeugnisse des freien Verkehrs gehandelt, gelagert oder verwendet werden.
-(5) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung dessen beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
+(5) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung dessen beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig. Für die Anmeldung gilt § 10 Abs. 6 sinngemäß.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12053378","since":"1995-01-01"} -->
@@ -653,7 +654,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (3) Die Steuerschuld für ein Erzeugnis, das nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die das Erzeugnis in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen des § 49 Abs. 3 bis 5.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40047851","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 52","id":"NOR40101005","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Versandhandel**
 § 52. (1) Versandhandel betreibt, wer ein Erzeugnis aus dem freien Verkehr des Mitgliedstaates, in dem er seinen Geschäftssitz hat, an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Erzeugnisses an den Erwerber selbst durchführt oder durch andere durchführen läßt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
@@ -663,7 +664,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (5) Auf Antrag des Versandhändlers kann eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Der Beauftragte wird neben dem Versandhändler Steuerschuldner und hat die sonstigen steuerlichen Pflichten des Versandhändlers zu erfüllen.
 (6) Der Antrag (Abs. 5) ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, Art und Menge des zu liefernden Erzeugnisses sowie die Höhe der voraussichtlich während zweier Kalendermonaten entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
 (7) Soll ein Erzeugnis nicht nur gelegentlich im Versandhandel geliefert werden, kann das Zollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
-(8) Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2 und 4 sinngemäß.
+(8) Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2, 4 und 6 sinngemäß.
 (9) Wer beabsichtigt, ein Erzeugnis des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Zollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Art und Menge des Erzeugnisses und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
 
 ## § 53
@@ -676,7 +677,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch ehe Einrichtung des öffentlic
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40047853","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 54","id":"NOR40101006","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen
 Zwecken in andere Mitgliedstaaten oder Drittländer
@@ -686,7 +687,7 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (2) Eine Erstattung oder Vergütung wird nicht gewährt für ein Erzeugnis, in dem Alkohol enthalten ist, der unter Abfindung (§ 55) oder in einer Verschlußbrennerei mit einer Jahreserzeugung bis zu 400 l A (§ 20 Abs. 2) hergestellt worden ist.
 (3) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn das Verfahren nach § 52 oder § 53 eingehalten, die Verbringung dem im Abs. 6 genannten Zollamt vorher angezeigt worden ist und der Berechtigte (Abs. 4) in den Fällen des Abs. 1 Z 1 eine amtliche Bestätigung des anderen Mitgliedstaates darüber, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist, oder in den Fällen des Abs. 1 Z 2 einen Nachweis des Ausgangs des Erzeugnisses aus dem Zollgebiet vorlegt. Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen und wenn Steuerbelange dadurch nicht beeinträchtigt werden kann das Zollamt in Fällen, in denen ein Erzeugnis nicht unmittelbar in ein Drittland ausgeführt werden soll, die Anwendung des Verfahrens nach § 45 dieses Bundesgesetzes jedoch nicht zumutbar ist, zulassen, dass nach Vorliegen eines Nachweises des Ausgangs des Erzeugnisses aus dem Zollgebiet eine Erstattung oder Vergütung nach Abs. 1 Z 2 gewährt wird.
 (4) Erstattungs- oder vergütungsberechtigt ist derjenige, auf dessen Rechnung das Erzeugnis in den anderen Mitgliedstaat verbracht oder in das Drittland ausgeführt wurde.
-(5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Der Inhaber eines Steuerlagers oder ein berechtigter Empfänger kann die Erstattung oder Vergütung der Steuer mit der Steueranmeldung (§ 10) geltend machen und selbst berechnen. Die Vornahme einer solchen Berechnung gilt als Antrag im Sinne des ersten Satzes. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Alkoholsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im § 10 Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
+(5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Für die Anträge gilt § 10 Abs. 6 sinngemäß.
 (6) Die Erstattung oder Vergütung der Alkoholsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen dem Zollamt Innsbruck.
 
 ## § 55
