@@ -151,12 +151,12 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 25. Den die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gerichten obliegt auch die Gerichtsbarkeit über Erwachsene wegen der §§ 198 und 199 StGB, wenn durch die Tat ausschließlich oder überwiegend Minderjährige verletzt oder gefährdet worden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40093025","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40106024","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Sachliche Zuständigkeit**
 § 27. (1) In Jugendstrafsachen und in Strafsachen wegen Straftaten, die vor Vollendung des einundzwanzigsten Lebensjahres begangen worden sind, obliegt dem Landesgericht als Geschworenengericht die Hauptverhandlung und Urteilsfällung
 - 1. wegen der im § 31 Abs. 2 Z 2 bis 12 StPO angeführten strafbaren Handlungen und
-- 2. in den Fällen, in denen auf eine mehr als zehnjährige Freiheitsstrafe erkannt werden kann und das herabgesetzte Mindestmaß der Strafdrohung zumindest ein Jahr beträgt.
+- 2. in den in § 5 Z 2 sowie in § 36 zweiter Satz StGB angeführten Fällen.
 (2) Für die Abgrenzung der Zuständigkeit zwischen dem Landesgericht als Einzelrichter und dem Landesgericht als Schöffengericht sowie zwischen Bezirksgericht und Landesgericht bleibt die Herabsetzung der Strafdrohungen nach § 5 Z 4 außer Betracht.
 
 ## § 28
@@ -409,12 +409,12 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 § 57. Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen an Jugendlichen hat in den nach den §§ 158 und 159 des Strafvollzugsgesetzes für den Vollzug dieser Maßnahmen an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt der Vollzugsdirektion (§ 161 des Strafvollzugsgesetzes). § 55 Abs. 2 bis 6 gilt dem Sinne nach hinsichtlich der Trennung der im Vollzug einer vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12037076","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 58","id":"NOR40106025","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Behandlung jugendlicher Strafgefangener**
 § 58. (1) Bei Ausführungen und Überstellungen ist darauf Bedacht zu nehmen, daß der Strafgefangene möglichst nicht vor der Öffentlichkeit bloßgestellt wird. Wenn nicht im einzelnen Fall Bedenken bestehen, sind Ausführungen und Überstellungen von Beamten in Zivilkleidung durchzuführen. Weibliche Gefangene sind nach Möglichkeit von Beamtinnen zu begleiten.
 (2) Jugendliche Strafgefangene sind ihrer körperlichen Entwicklung entsprechend reichlicher zu verpflegen.
-(3) Wenn es die Witterung gestattet, haben sich jugendliche Strafgefangene, die nicht im Freien arbeiten, täglich, andere jugendliche Strafgefangene an arbeitsfreien Tagen mindestens zwei Stunden im Freien zu bewegen, wobei diese Zeit womöglich zur körperlichen Entwicklung durch Leibesübungen, Sport und Spiel zu verwenden ist. Bei schlechter Witterung ist zu diesem Zweck von den dafür geeigneten Räumlichkeiten innerhalb der Anstalt Gebrauch zu machen.
+(3) Jugendliche Strafgefangene, die nicht im Freien arbeiten, haben täglich, andere jugendliche Strafgefangene an arbeitsfreien Tagen das Recht, sich unter Rücksichtnahme auf ihren Gesundheitszustand zwei Stunden im Freien aufzuhalten, wobei diese Zeit womöglich zur körperlichen Entwicklung durch Leibesübungen, Sport und Spiel zu verwenden ist. Ist eine Bewegung im Freien auf Grund der Witterung ohne Gefahr für die Gesundheit nicht möglich, so ist an ihrer Stelle die Bewegung in den zur Sportausübung geeigneten Räumlichkeiten innerhalb der Anstalt zu ermöglichen.
 (4) Jugendliche Strafgefangene sind nur mit Arbeiten zu beschäftigen, die auch erzieherisch nützlich sind. Sie sind insbesondere auch zu Arbeiten im Freien heranzuziehen. Zu Arbeiten außerhalb der Anstalt dürfen jugendliche Strafgefangene nur verwendet werden, wenn sie dabei der Öffentlichkeit nicht in einer Weise ausgesetzt sind, die geeignet ist, ihr Ehrgefühl abzustumpfen. Die tägliche Arbeitszeit ist durch mindestens zwei längere Erholungspausen zu unterbrechen.
 (5) In den Sonderanstalten haben die Strafgefangenen regelmäßigen Unterricht zu erhalten. In anderen Anstalten zum Vollzug von Freiheitsstrafen ist im Jugendstrafvollzug Unterricht zu erteilen, soweit das möglich und tunlich ist. Der Unterricht hat die Beseitigung von Mängeln der Pflichtschulbildung der Strafgefangenen anzustreben und darüber hinaus ihre Allgemeinbildung zu fördern. Die Erfolge des Unterrichtes sind in geeigneter Weise festzustellen. Die Zeit des Unterrichtes ist in die Arbeitszeit einzurechnen.
 (6) Die Bestimmungen über einen generellen Ausschluß Strafgefangener vom Paketempfang (§ 91 Abs. 3 zweiter und dritter Satz des Strafvollzugsgesetzes) sind auf jugendliche Strafgefangene nicht anzuwenden.
