@@ -597,6 +597,14 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 § 73a. (1) Ist eine Partei gehörlos, hochgradig hörbehindert oder sprachbehindert, so ist dem Verfahren ein Dolmetscher für die Gebärdensprache beizuziehen, sofern sich die Partei in dieser verständigen kann. Die Kosten des Dolmetschers trägt der Bund.
 (2) Der Bund trägt auch die Gebärdensprachdolmetscher-Kosten, die die Partei für den zur Führung des Verfahrens notwendigen Kontakt mit ihrem Rechtsvertreter aufgewendet hat. Diese sind ihr bis zu dem Ausmaß zu vergüten, das sich in sinngemäßer Anwendung der Bestimmungen des Gebührenanspruchsgesetzes 1975 ergibt.
 
+## § 73b
+<!-- {"label":"§ 73b","id":"NOR40105201","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Neunter Titel**
+**Prozessbegleitung**
+§ 73b. (1) Wurde einem Opfer im Strafverfahren psychosoziale Prozessbegleitung gewährt, so gilt diese auf sein Verlangen auch für einen zwischen ihm und dem Beschuldigten des Strafverfahrens geführten Zivilprozess, wenn der Gegenstand des Zivilprozesses in sachlichem Zusammenhang mit dem Gegenstand des Strafverfahrens steht und soweit dies zur Wahrung der prozessualen Rechte des Opfers unter größtmöglicher Bedachtnahme auf seine persönliche Betroffenheit erforderlich ist. Dies ist von der Opferschutzeinrichtung, die die Prozessbegleitung bereit stellt, zu beurteilen. Gleiches gilt, wenn das Opfer als Zeuge über den Gegenstand des Strafverfahrens vernommen werden soll. Die psychosoziale Prozessbegleitung wird für den Zivilprozess bis zu einem Höchstbetrag von 800 Euro gewährt; genießt das Opfer Verfahrenshilfe, so beträgt der Höchstbetrag 1 200 Euro.
+(2) Der psychosoziale Prozessbegleiter hat im Verfahren die Stellung einer Vertrauensperson. Er darf das Opfer auf dessen Wunsch zu allen Verhandlungen und Vernehmungen begleiten. Er ist vom Gericht von diesen Terminen zu verständigen. Das Gericht hat nach rechtskräftiger Entscheidung über die Streitsache den Gegner zum Ersatz der für die psychosoziale Prozessbegleitung aufgewendeten Beträge gegenüber dem Bund zu verpflichten, soweit dem Gegner die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat.
+
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020207","since":"1898-01-01"} -->
 
@@ -616,11 +624,20 @@ Jeder Schriftsatz hat zu enthalten:
 - 2. die Bezeichnung der Beilagen und ihrer Zahl sowie die Angabe, ob die Beilagen in Urschrift oder Abschrift angeschlossen sind;
 - 3. die Unterschrift der Partei selbst oder ihres gesetzlichen Vertreters oder Bevollmächtigten, im Anwaltsprocesse aber, wenn nicht die Bestimmung des §. 28 Absatz 1, zur Anwendung kommt, die Unterschrift des Rechtsanwalts.
 
-## § 76
-<!-- {"label":"§ 76","id":"NOR12020209","since":"1898-01-01"} -->
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR40105202","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-§. 76.
-In jedem Schriftsatze sind ferner die thatsächlichen Verhältnisse, durch welche die im Schriftsatze gestellten Anträge begründet werden, in knapper, übersichtlicher Fassung gedrängt darzustellen und, wenn es eines Beweises oder einer Glaubhaftmachung dieser Anführungen bedarf, auch die Beweismittel im Einzelnen zu bezeichnen, deren man sich behufs Erbringung dieses Nachweises oder behufs Glaubhaftmachung bedienen will.
+§ 75a. (1) Eine Partei kann in Schriftsätzen von der Angabe ihres Wohnortes absehen, wenn sie ein schutzwürdiges Geheimhaltungsinteresse dartut und einen Zustellungsbevollmächtigten namhaft macht; der Wohnort ist dem Gericht in einem gesonderten Schriftsatz bekannt zu geben.
+(2) Die Angaben der Partei über den Wohnort sind vom Gericht unter Verschluss zu halten und geeignet zu verwahren. Urkunden, die Angaben über den Wohnort der Partei enthalten, sind von der Partei auch anonymisiert vorzulegen. Von allen sonstigen Aktenstücken, die solche Angaben enthalten, hat das Gericht eine anonymisierte Abschrift herzustellen. Die Originale sind ebenfalls unter Verschluss zu halten und geeignet zu verwahren. Diese Aktenteile sind von der Einsicht ausgenommen.
+(3) Das Gericht hat der gegnerischen Partei auf deren Antrag die unter Verschluss gehaltene Angabe über den Wohnort bekannt zu geben, wenn das berechtigte Interesse der gegnerischen Partei an der Angabe das Geheimhaltungsinteresse überwiegt.
+(4) Das Gericht hat über die Anträge nach Abs. 1 und 3 mit unanfechtbarem Beschluss zu entscheiden.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR40105203","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**§. 76.**
+(1) In jedem Schriftsatze sind ferner die thatsächlichen Verhältnisse, durch welche die im Schriftsatze gestellten Anträge begründet werden, in knapper, übersichtlicher Fassung gedrängt darzustellen und, wenn es eines Beweises oder einer Glaubhaftmachung dieser Anführungen bedarf, auch die Beweismittel im Einzelnen zu bezeichnen, deren man sich behufs Erbringung dieses Nachweises oder behufs Glaubhaftmachung bedienen will.
+(2) Der Beweisführer kann von der Angabe des Wohnortes eines Zeugen absehen, soweit er ein schutzwürdiges Geheimhaltungsinteresse des Zeugen dartut; der Wohnort ist dem Gericht in einem gesonderten Schriftsatz bekannt zu geben. § 75a Abs. 2 bis 4 ist sinngemäß anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12020210","since":"1898-01-01"} -->
@@ -1228,10 +1245,10 @@ Wenn bei einer zur mündlichen Verhandlung anberaumten Tagsatzung keine der Part
 Vor dem erkennenden Gerichte verhandeln die Parteien über den Rechtsstreit mündlich. In Rechtssachen, in welchen die Vertretung durch Rechtsanwälte geboten ist, wird die mündliche Verhandlung durch Schriftsätze vorbereitet. Außerdem ist die Überreichung vorbereitender Schriftsätze nur in den in diesem Gesetze besonders bezeichneten Fällen nothwendig.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12020310","since":"1898-01-01"} -->
+<!-- {"label":"§ 177","id":"NOR40105204","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-§. 177.
-(1) Nach dem Aufrufe der Sache sind die Parteien mit ihren Anträgen, mit dem zur Begründung derselben oder zur Bekämpfung der gegnerischen Anträge bestimmten thatsächlichen Vorbringen, sowie mit ihren Beweisen und Beweisanbietungen und mit den das Streitverhältnis betreffenden rechtlichen Ausführungen zu hören (Vorträge der Parteien). Das Ablesen schriftlicher Aufsätze statt mündlichen Vorbringens ist unzulässig.
+**§. 177.**
+(1) Nach dem Aufrufe der Sache sind die Parteien mit ihren Anträgen, mit dem zur Begründung derselben oder zur Bekämpfung der gegnerischen Anträge bestimmten thatsächlichen Vorbringen, sowie mit ihren Beweisen und Beweisanbietungen und mit den das Streitverhältnis betreffenden rechtlichen Ausführungen zu hören (Vorträge der Parteien). Das Ablesen schriftlicher Aufsätze statt mündlichen Vorbringens ist unzulässig. § 76 Abs. 2 gilt sinngemäß.
 (2) Schriftstücke, auf welche in den Vorträgen Bezug genommen wird, sind nur insoweit vorzulesen, als diese Schriftstücke dem Gerichte oder dem Gegner noch nicht bekannt sind oder als es auf den wörtlichen Inhalt ankommt.
 
 ## § 178
@@ -2053,6 +2070,23 @@ Mit Beweisaufnahmen, welche außerhalb der Verhandlungstagsatzung am Orte des Pr
 (1) Die Parteien können bei der Beweisaufnahme zugegen sein; sie können an die Zeugen und Sachverständigen diejenigen Fragen durch den Vorsitzenden oder den die Beweisaufnahme leitenden Richter stellen lassen oder mit deren Zustimmung selbst stellen, welche sie zur Aufklärung oder Vervollständigung der Aussage, sowie zur Aufklärung des Streitverhältnisses oder der für die Beweiskraft der Aussagen wesentlichen Verhältnisse für dienlich erachten. Fragen, welche dem Richter unangemessen erscheinen, hat er zurückzuweisen.
 (2) Mit der Beweisaufnahme ist, soweit dies nach Lage der Sache geschehen kann, vorzugehen, wenn auch keine der verständigten Parteien erschienen ist. Es kann jedoch vom erkennenden Gerichte, oder, so lange die Beweisaufnahme noch nicht beendet ist, auch von dem beauftragten oder ersuchten Richter eine Ergänzung der Beweisaufnahme zugelassen werden, wenn die Partei glaubhaft macht, dass ihr durch ein unvorhergesehenes Ereignis verursachtes Nichterscheinen eine wesentliche Unvollständigkeit der Beweisaufnahme zur Folge hatte und wenn zugleich die Ergänzung der Beweisaufnahme ohne erhebliche Verzögerung des Rechtsstreites stattfinden kann.
 
+## § 289a
+<!-- {"label":"§ 289a","id":"NOR40105205","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Abgesonderte Vernehmung**
+§ 289a. (1) Steht der Gegenstand des Zivilprozesses in sachlichem Zusammenhang mit einem Strafverfahren, so ist bei der Vernehmung einer Person, die in diesem Strafverfahren Opfer im Sinn des § 65 Z 1 lit. a StPO ist, auf deren Antrag die Teilnahme der Parteien des Verfahrens und ihrer Vertreter an der Vernehmung derart zu beschränken, dass diese die Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung mitverfolgen und ihr Fragerecht ausüben können, ohne bei der Befragung anwesend zu sein. Ist das Opfer ein unmündiger Minderjähriger, so ist ein geeigneter Sachverständiger mit der Befragung zum Gegenstand des Strafverfahrens zu beauftragen.
+(2) Das Gericht kann auf Antrag eine Person auf die in Abs. 1 beschriebene Art und Weise vernehmen, wenn der zu vernehmenden Person eine Aussage in Anbetracht des Beweisthemas und der persönlichen Betroffenheit in Anwesenheit der Parteien des Verfahrens und ihrer Vertreter nicht zumutbar ist.
+(3) Gegen Entscheidungen nach Abs. 1 und 2 ist kein Rechtsmittel zulässig.
+
+## § 289b
+<!-- {"label":"§ 289b","id":"NOR40105206","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Vernehmung minderjähriger Personen**
+§ 289b. (1) Ist die zu vernehmende Person minderjährig, so kann das Gericht auf Antrag oder von Amts wegen von ihrer Vernehmung zur Gänze oder zu einzelnen Themenbereichen absehen, wenn durch die Vernehmung das Wohl der minderjährigen Person unter Berücksichtigung ihrer geistigen Reife, des Gegenstands der Vernehmung und ihres Naheverhältnisses zu den Prozessparteien gefährdet würde.
+(2) Das Gericht kann auf Antrag oder von Amts wegen die Vernehmung auf die in § 289a Abs. 1 beschriebene Art und Weise, allenfalls auch durch einen geeigneten Sachverständigen, vornehmen lassen, wenn das Wohl der minderjährigen Person zwar nicht durch die Vernehmung an sich, jedoch unter Berücksichtigung ihrer geistigen Reife, des Gegenstands der Vernehmung und ihres Naheverhältnisses zu den Prozessparteien durch die Vernehmung in Anwesenheit der Parteien oder ihrer Vertreter gefährdet würde.
+(3) Der Vernehmung der minderjährigen Person ist, soweit es in ihrem Interesse zweckmäßig ist, eine Person ihres Vertrauens beizuziehen.
+(4) Gegen die Entscheidung nach Abs. 1 ist ein abgesondertes Rechtsmittel nicht zulässig. Gegen die Entscheidung nach Abs. 2 ist kein Rechtsmittel zulässig.
+
 ## § 290
 <!-- {"label":"§ 290","id":"NOR12020426","since":"1898-01-01"} -->
 
@@ -2462,10 +2496,10 @@ Die Feststellung der vom Zeugen in den Fällen der §§. 326 und 333 zu ersetzen
 (4) Zeugen, deren Aussagen von einander abweichen, können einander gegenübergestellt werden.
 
 ## § 340
-<!-- {"label":"§ 340","id":"NOR12020476","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 340","id":"NOR40105207","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-§. 340.
-(1) Die Vernehmung des Zeugen beginnt damit, daß der Zeuge über Namen, Tag der Geburt, Beschäftigung und Wohnort befragt wird. Erforderlichenfalls sind ihm auch Fragen über solche Umstände, welche seine Glaubwürdigkeit in der vorliegenden Sache betreffen, insbesondere über seine Beziehungen zu den Parteien, vorzulegen. Vor seiner Beeidigung ist der Zeuge auch nach seiner Religion zu befragen.
+**§. 340.**
+(1) Die Vernehmung des Zeugen beginnt damit, daß der Zeuge über Namen, Tag der Geburt, Beschäftigung und Wohnort befragt wird. Bei Vorliegen der Voraussetzungen des § 76 Abs. 2 hat eine Befragung zum Wohnort zu unterbleiben. Erforderlichenfalls sind ihm auch Fragen über solche Umstände, welche seine Glaubwürdigkeit in der vorliegenden Sache betreffen, insbesondere über seine Beziehungen zu den Parteien, vorzulegen. Vor seiner Beeidigung ist der Zeuge auch nach seiner Religion zu befragen.
 (2) Bei der Abhörung hat der Vorsitzende oder der die Vernehmung leitende beauftragte oder ersuchte Richter an den Zeugen über diejenigen Thatsachen, deren Beweis durch seine Aussage hergestellt werden soll, sowie zur Erforschung des Grundes, auf welchem das Wissen des Zeugen beruht, die geeigneten Fragen zu stellen. Außer dem Vorsitzenden können, wenn die Vernehmung vor dem erkennenden Gerichte stattfindet, auch die übrigen Mitglieder des Senates an den Zeugen Fragen richten.
 
 ## § 341
@@ -3016,13 +3050,13 @@ Wenn das Urteil nicht sofort nach Schluß der mündlichen Verhandlung gefällt w
 (3) Ein in Anwesenheit beider Parteien verkündetes Urteil auf Grund von Verzicht oder Anerkenntnis wird mit der Verkündung den Parteien gegenüber wirksam und ist in schriftlicher Ausfertigung nur auf Verlangen der Parteien zuzustellen. Das dem Klagebegehren stattgebende Versäumungsurteil wird dem Kläger gegenüber mit der Verkündung (§ 414 Absatz 1) wirksam, eine Ausfertigung dieses Urteils wird dem Kläger nur auf sein Verlangen behändigt.
 
 ## § 417
-<!-- {"label":"§ 417","id":"NOR40030261","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 417","id":"NOR40105208","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Schriftliche Ausfertigung.
-§. 417.
+**Schriftliche Ausfertigung.**
+**§. 417.**
 (1) Das Urteil hat in schriftlicher Ausfertigung zu enthalten:
 - 1. die Bezeichnung des Gerichtes und die Namen der Richter, die bei der Entscheidung mitgewirkt haben; wenn ein Landesgericht ein Urteil der besonderen Gerichtsbarkeit in Handelssachen oder ein selbständiges Handelsgericht ein Urteil der allgemeinen Gerichtsbarkeit fällt, ist auch dies anzuführen.
-- 2. die Bezeichnung der Parteien nach Namen (Vor- und Zunamen), Beschäftigung, Wohnort und Parteistellung sowie die Bezeichnung ihrer Vertreter; in Personenstandssachen überdies auch den Tag und den Ort der Geburt der Parteien;
+- 2. die Bezeichnung der Parteien nach Namen (Vor- und Zunamen), Beschäftigung, Wohnort und Parteistellung sowie die Bezeichnung ihrer Vertreter; in Personenstandssachen überdies auch den Tag und den Ort der Geburt der Parteien; in den Fällen des § 75a hat die Angabe des Wohnortes zu entfallen;
 - 3. den Urteilsspruch;
 - 4. die Entscheidungsgründe.
 (2) Der Urteilsspruch und die Entscheidungsgründe sind äußerlich zu sondern. Die Entscheidungsgründe haben in gedrängter Darstellung zu enthalten: das wesentliche Vorbringen und die Anträge der Parteien, die Außerstreitstellungen, die Tatsachenfeststellungen, die Beweiswürdigung und die rechtliche Beurteilung.

@@ -4139,19 +4139,15 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach §382 Abs.1 Z8 lit.a bleibt unberührt.
 
 ## § 382b
-<!-- {"label":"§ 382b","id":"NOR40041599","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 382b","id":"NOR40105209","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Schutz vor Gewalt in der Familie
-§ 382b. (1) Das Gericht hat einer Person, die einem nahen Angehörigen durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammenleben unzumutbar macht, auf dessen Antrag
+**Schutz vor Gewalt in Wohnungen**
+§ 382b. (1) Das Gericht hat einer Person, die einer anderen Person durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammenleben unzumutbar macht, auf deren Antrag
 - 1. das Verlassen der Wohnung und deren unmittelbarer Umgebung aufzutragen und
 - 2. die Rückkehr in die Wohnung und deren unmittelbare Umgebung zu verbieten,
 wenn die Wohnung der Befriedigung des dringenden Wohnbedürfnisses des Antragstellers dient.
-(2) Das Gericht hat einer Person, die einem nahen Angehörigen durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammentreffen unzumutbar macht, auf dessen Antrag
-- 1. den Aufenthalt an bestimmt zu bezeichnenden Orten zu verbieten und
-- 2. aufzutragen, das Zusammentreffen sowie die Kontaktaufnahme mit dem Antragsteller zu vermeiden,
-soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
-(3) Nahe Angehörige im Sinne der Abs. 1 und 2 sind jene Personen, die mit dem Antragsgegner in einer familiären oder familienähnlichen Gemeinschaft leben oder gelebt haben.
-(4) Eine einstweilige Verfügung nach Abs. 1 oder 2 kann unabhängig vom Fortbestehen der häuslichen Gemeinschaft der Parteien und auch ohne Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, einem Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder einem Verfahren zur Klärung der Benützungsberechtigung an der Wohnung erlassen werden, doch darf, solange ein solches Verfahren nicht anhängig ist, die Zeit, für die eine derartige Verfügung getroffen wird, insgesamt drei Monate nicht übersteigen.
+(2) Bei einstweiligen Verfügungen nach Abs. 1 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens sechs Monate getroffen wird.
+(3) Verfahren in der Hauptsache im Sinne des § 391 Abs. 2 können Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse und Verfahren zur Klärung der Benützungsberechtigung an der Wohnung sein.
 
 ## § 382c
 <!-- {"label":"§ 382c","id":"NOR12040736","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
@@ -4175,13 +4171,16 @@ unverzüglich zu verständigen.
 (4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
 
 ## § 382e
-<!-- {"label":"§ 382e","id":"NOR12041163","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 382e","id":"NOR40105210","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
-§ 382e. (1) Der Anspruch eines Ehegatten auf Befriedigung seines dringenden Wohnbedürfnisses sowie die ihm auf Grund einer Verletzung dieses Anspruchs zustehenden, nicht in Geld bestehenden Forderungen können insbesondere durch die Sicherungsmittel nach § 382 Abs. 1 Z 4 bis 7 gesichert werden.
-(2) Ist zwischen den Parteien ein Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe anhängig, so kann die einstweilige Verfügung nach Abs. 1 erlassen werden, auch wenn die in § 381 bezeichneten Voraussetzungen nicht zutreffen.
-(3) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung ist insbesondere abzusehen, wenn zu besorgen ist, daß dadurch der Zweck der einstweiligen Verfügung vereitelt würde.
-(4) Die Zeit, für die die einstweilige Verfügung getroffen wird, darf über den Zeitpunkt nicht hinausgehen, ab dem ein die Ehewohnung betreffender Anspruch im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe nicht mehr geltend gemacht werden kann oder ein Verfahren darüber rechtskräftig beendet ist.
+**Allgemeiner Schutz vor Gewalt**
+§ 382e. (1) Das Gericht hat einer Person, die einer anderen Person durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammentreffen unzumutbar macht, auf deren Antrag
+- 1. den Aufenthalt an bestimmt zu bezeichnenden Orten zu verbieten und
+- 2. aufzutragen, das Zusammentreffen sowie die Kontaktaufnahme mit dem Antragsteller zu vermeiden,
+soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
+(2) Bei einstweiligen Verfügungen nach Abs. 1 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens ein Jahr getroffen wird. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
+(3) Wird eine einstweilige Verfügung nach Abs. 1 gemeinsam mit einer einstweiligen Verfügung nach § 382b Abs. 1 erlassen, so gelten § 382b Abs. 3 und § 382c Abs. 4 sinngemäß.
+(4) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 die Sicherheitsbehörden betrauen. § 382d Abs. 4 ist sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts im Ersten Teil zu vollziehen.
 
 ## § 382f
 <!-- {"label":"§ 382f","id":"NOR40046914","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
@@ -4191,9 +4190,9 @@ Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
 (2) Der einstweilige Mietzins nach Abs. 1 ist mit dem in § 45 Abs. 1 oder 2 MRG für den jeweiligen Mietgegenstand vorgesehenen Betrag zuzüglich des im Antragszeitpunkt für den Mietgegenstand vorgeschriebenen gleichbleibenden Teilbetrags an Betriebskosten und öffentlichen Abgaben nach § 21 Abs. 3 MRG festzusetzen. Liegt aber der vertraglich vereinbarte Hauptmietzins unter dem für den Mietgegenstand geltenden Betrag nach § 45 Abs. 1 oder 2 MRG, so ist der Festsetzung des einstweiligen Mietzinses die Mietzinsvereinbarung zugrunde zu legen. § 15 Abs. 2 MRG ist anzuwenden. Bei einer Wohnung ist für die Bescheinigung der Ausstattungskategorie deren Anführung in der Mietvertragsurkunde ausreichend.
 
 ## § 382g
-<!-- {"label":"§ 382g","id":"NOR40077317","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 382g","id":"NOR40105212","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Schutz vor Eingriffen in die Privatsphäre
+**Schutz vor Eingriffen in die Privatsphäre**
 § 382g. (1) Der Anspruch auf Unterlassung von Eingriffen in die Privatsphäre kann insbesondere durch folgende Mittel gesichert werden:
 - 1. Verbot persönlicher Kontaktaufnahme sowie Verbot der Verfolgung der gefährdeten Partei,
 - 2. Verbot brieflicher, telefonischer oder sonstiger Kontaktaufnahme,
@@ -4201,8 +4200,17 @@ Schutz vor Eingriffen in die Privatsphäre
 - 4. Verbot der Weitergabe und Verbreitung von persönlichen Daten und Lichtbildern der gefährdeten Partei,
 - 5. Verbot, Waren oder Dienstleistungen unter Verwendung personenbezogener Daten der gefährdeten Partei bei einem Dritten zu bestellen,
 - 6. Verbot, einen Dritten zur Aufnahme von Kontakten mit der gefährdeten Partei zu veranlassen.
-(2) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 Z 1 und 3 die Sicherheitsbehörden betrauen. § 382d Abs. 4 ist sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts zu vollziehen.
-(3) Auf einstweilige Verfügungen nach Abs. 1 Z 1 und 2 sowie Z 4 bis 6 ist § 391 Abs. 2 nicht anzuwenden. Die Zeit, für die eine solche einstweilige Verfügung getroffen wird, darf ein Jahr nicht übersteigen.
+(2) Bei einstweiligen Verfügungen nach Abs. 1 Z 1 bis 6 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens ein Jahr getroffen wird. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
+(3) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 Z 1 und 3 die Sicherheitsbehörden betrauen. § 382d Abs. 4 ist sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts im Ersten Teil zu vollziehen.
+
+## § 382h
+<!-- {"label":"§ 382h","id":"NOR40105211","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Sicherung des dringenden Wohnbedürfnisses eines Ehegatten**
+§ 382h. (1) Der Anspruch eines Ehegatten auf Befriedigung seines dringenden Wohnbedürfnisses sowie die ihm auf Grund einer Verletzung dieses Anspruchs zustehenden, nicht in Geld bestehenden Forderungen können insbesondere durch die Sicherungsmittel nach § 382 Abs. 1 Z 4 bis 7 gesichert werden.
+(2) Ist zwischen den Parteien ein Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe anhängig, so kann die einstweilige Verfügung nach Abs. 1 erlassen werden, auch wenn die in § 381 bezeichneten Voraussetzungen nicht zutreffen.
+(3) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung ist insbesondere abzusehen, wenn zu besorgen ist, daß dadurch der Zweck der einstweiligen Verfügung vereitelt würde.
+(4) Die Zeit, für die die einstweilige Verfügung getroffen wird, darf über den Zeitpunkt nicht hinausgehen, ab dem ein die Ehewohnung betreffender Anspruch im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe nicht mehr geltend gemacht werden kann oder ein Verfahren darüber rechtskräftig beendet ist.
 
 ## § 383
 <!-- {"label":"§ 383","id":"NOR40009626","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -4238,13 +4246,14 @@ Schutz vor Eingriffen in die Privatsphäre
 (3) Die Kosten einer solchen, nicht im öffentlichen Haftlocale zu vollziehenden Haft und insbesondere die mit der entsprechenden Überwachung des Verhafteten verbundenen Kosten hat dieser selbst zu tragen. Die Bestimmungen des §. 366 finden auf diese Kosten in der Art Anwendung, dass bei nicht rechtzeitigem Vorauserlag der Kosten der Verhaftete in das öffentliche Haftlocal zu bringen ist.
 
 ## § 387
-<!-- {"label":"§ 387","id":"NOR12038998","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 387","id":"NOR40105213","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Zuständigkeit.
-§. 387.
+**Zuständigkeit.**
+**§. 387.**
 (1) Für die Bewilligung einstweiliger Verfügungen, für die zu deren Durchführung nothwendigen Anordnungen, sowie für die aus Anlass solcher Verfügungen sich ergebenden sonstigen Antragstellungen und Verhandlungen ist, falls in diesem Gesetze nichts anderes bestimmt wird, das Gericht zuständig, vor welchem der Process in der Hauptsache oder das Executionsverfahren, in Ansehung deren eine Verfügung getroffen werden soll, zur Zeit des ersten Antrages anhängig ist.
 (2) Falls solche Verfügungen vor Einleitung eines Rechtsstreites oder nach rechtskräftigem Abschlusse desselben, jedoch vor Beginn der Execution beantragt werden, ist für die bezeichneten Bewilligungen Anordnungen, Antragstellungen und Verhandlungen das Bezirksgericht zuständig, bei dem der Gegner der gefährdeten Partei zur Zeit der ersten Antragstellung seinen allgemeinen Gerichtsstand in Streitsachen hat, wenn aber ein solcher für ihn im Geltungsgebiete dieses Gesetzes nicht begründet ist, das inländische Bezirksgericht, in dessen Sprengel sich die Sache befindet, in Ansehung deren eine Verfügung getroffen werden soll, oder der Drittschuldner seinen Wohnsitz, Sitz oder Aufenthalt hat, oder in dessen Sprengel sonst die dem Vollzuge der einstweiligen Verfügung dienende Handlung vorzunehmen ist.
-(3) Abweichend vom Abs. 2 ist auch in diesen Fällen das Gericht zuständig, das für den Prozeß in der Hauptsache zuständig wäre, wenn es sich um einstweilige Verfügungen nach § 382 Abs. 1 Z 8 oder nach § 382b oder solche wegen unlauteren Wettbewerbs, nach dem Urheberrechtsgesetz oder nach den §§ 28 bis 30 des Konsumentenschutzgesetzes handelt. Wird nur eine einstweilige Verfügung nach § 382b Abs. 2 beantragt, so ist das Bezirksgericht zuständig, in dessen Sprengel der Antragsteller seinen gewöhnlichen Aufenthalt hat.
+(3) Abweichend vom Abs. 2 ist auch in diesen Fällen das Gericht zuständig, das für den Prozeß in der Hauptsache zuständig wäre, wenn es sich um einstweilige Verfügungen nach § 382 Abs. 1 Z 8 oder nach § 382b oder solche wegen unlauteren Wettbewerbs, nach dem Urheberrechtsgesetz oder nach den §§ 28 bis 30 des Konsumentenschutzgesetzes handelt. Wird nur eine einstweilige Verfügung nach § 382e beantragt, so ist das Bezirksgericht zuständig, in dessen Sprengel der Antragsteller seinen allgemeinen Gerichtsstand in Streitsachen hat.
+(4) Abweichend von Abs. 2 ist in den dort genannten Fällen für eine einstweilige Verfügung nach § 382g das Bezirksgericht zuständig, bei dem die gefährdete Partei ihren allgemeinen Gerichtsstand in Streitsachen hat.
 
 ## § 388
 <!-- {"label":"§ 388","id":"NOR12021341","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -4262,14 +4271,14 @@ Zuständigkeit.
 (2) Bei Forderungen ist insbesondere der geschuldete Geldbetrag oder der Geldwert des sonst zu leistenden Gegenstandes und, falls die antragstellende Partei statt der beantragten einstweiligen Verfügung mit der Sicherstellung durch gerichtliche Hinterlegung einer bestimmten Geldsumme sich begnügen zu wollen erklärt, diese Geldsumme anzugeben.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR40077318","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 390","id":"NOR40105214","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Anordnung.
-§. 390.
+**Anordnung.**
+**§. 390.**
 (1) Das Gericht kann bei nicht ausreichender Bescheinigung des von der antragstellenden Partei behaupteten Anspruches eine einstweilige Verfügung anordnen, wenn die dem Gegner hieraus drohenden Nachtheile durch Geldersatz ausgeglichen werden können und vom Antragsteller zu diesem Zwecke eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit geleistet wird.
 (2) Das Gericht kann die Bewilligung einer einstweiligen Verfügung nach Lage der Umstände von einer solchen Sicherheitsleistung abhängig machen, wenngleich die antragstellende Partei die ihr obliegenden Bescheinigungen in genügender Art beigebracht hat.
 (3) In diesen Fällen darf mit dem Vollzuge der Verfügung nicht vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit begonnen werden.
-(4) Die Bewilligung einer einstweiligen Verfügung nach § 382 Abs. 1 Z 8 lit. a, §§ 382a, 382b oder 382g kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
+(4) Die Bewilligung einer einstweiligen Verfügung nach § 382 Abs. 1 Z 8 lit. a, §§ 382a, 382b, 382e oder 382g kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
 
 ## § 391
 <!-- {"label":"§ 391","id":"NOR12021344","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4286,11 +4295,11 @@ Anordnung.
 (2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40077319","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 393","id":"NOR40105215","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-§. 393.
+**§. 393.**
 (1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385). Ein allfälliger Kostenersatzanspruch des Gegners der gefährdeten Partei richtet sich nach den Kostenersatzbestimmungen des Verfahrens in der Hauptsache.
-(2) Im Verfahren über einstweilige Verfügungen nach §§ 382b und 382g Abs. 1 Z 1 und 2 sowie Z 4 bis 6 richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
+(2) Im Verfahren über einstweilige Verfügungen nach §§ 382b, 382e und 382g richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
 (3) Bei Bewilligung einer einstweiligen Verfügung kann, auch außer dem Falle der Anordnung einer Haft, der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im vorhinein in der Gerichtskanzlei zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
 ## § 394

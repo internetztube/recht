@@ -872,10 +872,10 @@ language_status: "official"
 (3) Der Jugendwohlfahrtsträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40013344","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 215","id":"NOR40105196","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 § 215. (1) Der Jugendwohlfahrtsträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen; er hat diese Entscheidung unverzüglich, jedenfalls innerhalb von acht Tagen, zu beantragen. Im Umfang der getroffenen Maßnahmen ist der Jugendwohlfahrtsträger vorläufig mit der Obsorge betraut.
-(2) Eine einstweilige Verfügung nach § 382b EO und deren Vollzug nach § 382d EO kann der Jugendwohlfahrtsträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 212 Abs. 4 gilt hiefür entsprechend.
+(2) Eine einstweilige Verfügung nach den §§ 382b und 382e EO sowie deren Vollzug kann der Jugendwohlfahrtsträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 212 Abs. 4 gilt hiefür entsprechend.
 
 ## § 215a
 <!-- {"label":"§ 215a","id":"NOR40013345","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->

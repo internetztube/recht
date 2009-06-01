@@ -85,10 +85,10 @@ language_status: "official"
 (2) Der Täter ist nicht entschuldigt, wenn er sich der Gefahr ohne einen von der Rechtsordnung anerkannten Grund bewußt ausgesetzt hat. Der Täter ist wegen fahrlässiger Begehung zu bestrafen, wenn er die Voraussetzungen, unter denen seine Handlung entschuldigt wäre, in einem Irrtum angenommen hat, der auf Fahrlässigkeit beruhte, und die fahrlässige Begehung mit Strafe bedroht ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12029552","since":"1975-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40105128","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Zurechnungsunfähigkeit
-§ 11. Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
+**Zurechnungsunfähigkeit**
+§ 11. Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen einer geistigen Behinderung, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12029553","since":"1975-01-01"} -->
@@ -464,10 +464,10 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 (4) Die Entscheidung, daß die Überstellung des Rechtsbrechers in die Anstalt für gefährliche Rückfallstäter nicht mehr notwendig ist (§ 24 Abs. 2), steht einer bedingten Entlassung aus der Anstalt für gefährliche Rückfallstäter gleich.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40093638","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 48","id":"NOR40105129","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Probezeiten
-§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre, so beträgt die Probezeit fünf Jahre. Bei der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe beträgt die Probezeit zehn Jahre. Erweist sich die Fortsetzung einer Behandlung im Sinne von § 51 Abs. 3, zu der sich der Verurteilte bereit erklärt hat, als notwendig, um eine bedingte Entlassung rechtfertigen zu können (§ 46 Abs. 4), so ist die Probezeit mit mindestens einem und höchstens fünf Jahren zu bemessen.
+**Probezeiten**
+§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Erweist sich die Fortsetzung einer Behandlung im Sinne von § 51 Abs. 3, zu der sich der Verurteilte bereit erklärt hat, als notwendig, um eine bedingte Entlassung rechtfertigen zu können (§ 46 Abs. 4), so ist die Probezeit mit mindestens einem und höchstens fünf Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre oder erfolgt die bedingte Entlassung aus einer Freiheitsstrafe wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung von mehr als einem Jahr, so beträgt die Probezeit fünf Jahre.
 (2) Die Probezeit bei der Entlassung aus einer Anstalt für geistig abnorme Rechtsbrecher und aus einer Anstalt für gefährliche Rückfallstäter beträgt zehn Jahre, ist die der Unterbringung zugrunde liegende strafbare Handlung aber mit keiner strengeren Strafe als einer Freiheitsstrafe von zehn Jahren bedroht, nur fünf Jahre. Bei der Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist die Probezeit mindestens mit einem und höchstens mit fünf Jahren zu bestimmen.
 (3) Wird die bedingte Nachsicht des Strafrestes oder die bedingte Entlassung aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nicht widerrufen, so ist sie für endgültig zu erklären. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt oder die vorbeugende Maßnahme vollzogen ist, sind in einem solchen Fall ab der bedingten Entlassung aus der Strafe oder aus der vorbeugenden Maßnahme zu berechnen.
 
@@ -478,49 +478,62 @@ Probezeiten
 § 49. Die Probezeit beginnt mit der Rechtskraft der Entscheidung, mit der die bedingte Nachsicht (§§ 43 bis 45) oder die bedingte Entlassung (§§ 46 und 47) ausgesprochen worden ist. Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, werden in die Probezeit nicht eingerechnet. Wird ein Verurteilter aus dem nicht bedingt nachgesehenen Teil einer Freiheitsstrafe vor Ablauf der für den bedingt nachgesehenen Strafteil bestimmten Probezeit bedingt entlassen, so laufen beide Probezeiten nur gemeinsam ab.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40093640","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 50","id":"NOR40105130","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Erteilung von Weisungen und Anordnung der Bewährungshilfe
+**Erteilung von Weisungen und Anordnung der Bewährungshilfe**
 § 50. (1) Wird einem Rechtsbrecher die Strafe oder die mit Freiheitsentziehung verbundene vorbeugende Maßnahme bedingt nachgesehen oder wird er aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen, so hat das Gericht ihm Weisungen zu erteilen oder Bewährungshilfe anzuordnen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Dasselbe gilt, wenn der Ausspruch der Strafe für eine Probezeit vorbehalten wird (§ 13 des Jugendgerichtsgesetzes 1988) oder die Einleitung des Vollzuges einer Freiheitsstrafe, die wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden ist, nach § 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes oder nach § 52 des Jugendgerichtsgesetzes 1988 für die Dauer von mehr als drei Monaten aufgeschoben wird.
 (2) Bewährungshilfe ist stets anzuordnen, wenn ein Verurteilter
 - 1. vor Verbüßung von zwei Dritteln einer Freiheitsstrafe (§ 46 Abs. 1),
 - 2. aus einer Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat,
+- 2a. aus einer Freiheitsstrafe wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung,
 - 3. aus einer mehr als fünfjährigen Freiheitsstrafe oder
 - 4. aus lebenslanger Freiheitsstrafe
 bedingt entlassen wird. In den Fällen der Z 1 bis 2 ist von der Anordnung der Bewährungshilfe nur abzusehen, wenn nach der Art der Tat, der Person des Rechtsbrechers und seiner Entwicklung angenommen werden kann, dass er auch ohne eine solche Anordnung keine weiteren strafbaren Handlungen begehen werde.
 (3) Weisungen sowie die Anordnung der Bewährungshilfe gelten für die Dauer des vom Gericht bestimmten Zeitraums, höchstens jedoch bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden. Im Fall des Abs. 2 Z 3 ist Bewährungshilfe zumindest für das erste Jahr und im Fall der Abs. 2 Z 4 zumindest für die ersten drei Jahre nach der Entlassung anzuordnen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12039041","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 51","id":"NOR40105131","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Weisungen
+**Weisungen**
 § 51. (1) Als Weisungen kommen Gebote und Verbote in Betracht, deren Beachtung geeignet scheint, den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Weisungen, die einen unzumutbaren Eingriff in die Persönlichkeitsrechte oder in die Lebensführung des Rechtsbrechers darstellen würden, sind unzulässig.
 (2) Dem Rechtsbrecher kann insbesondere aufgetragen werden, an einem bestimmten Ort, bei einer bestimmten Familie oder in einem bestimmten Heim zu wohnen, eine bestimmte Wohnung, bestimmte Orte oder einen bestimmten Umgang zu meiden, sich alkoholischer Getränke zu enthalten, einen geeigneten, seinen Kenntnissen, Fähigkeiten und Neigungen tunlichst entsprechenden Beruf zu erlernen oder auszuüben, jeden Wechsel seines Aufenthaltsortes oder Arbeitsplatzes anzuzeigen und sich in bestimmten Zeitabständen bei Gericht oder einer anderen Stelle zu melden. Den aus seiner Tat entstandenen Schaden nach Kräften gutzumachen, kann dem Rechtsbrecher auch dann aufgetragen werden, wenn das von Einfluß darauf ist, ob es der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 (3) Mit seiner Zustimmung kann dem Rechtsbrecher unter den Voraussetzungen des Abs. 1 auch die Weisung erteilt werden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder
 einer medizinischen Behandlung zu unterziehen. Die Weisung, sich
 einer medizinischen Behandlung zu unterziehen, die einen operativen Eingriff umfaßt, darf jedoch auch mit Zustimmung des Rechtsbrechers nicht erteilt werden.
 (4) Das Gericht hat während der Probezeit Weisungen auch nachträglich zu erteilen oder erteilte Weisungen zu ändern oder aufzuheben, soweit dies nach § 50 geboten scheint.
+(5) Für Weisungen im Zusammenhang mit der bedingten Nachsicht einer vorbeugenden Maßnahme nach § 45 gilt § 179a des Strafvollzugsgesetzes (StVG), BGBl. Nr. 144/1969, sinngemäß.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40093641","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 52","id":"NOR40105132","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Bewährungshilfe
+**Bewährungshilfe**
 § 52. (1) Ordnet das Gericht die Bewährungshilfe an, so hat der Leiter der zuständigen Geschäftsstelle für Bewährungshilfe dem Rechtsbrecher einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben. Der Bewährungshelfer hat sich mit Rat und Tat darum zu bemühen, dem Rechtsbrecher zu einer Lebensführung und Einstellung zu verhelfen, die diesen in Zukunft von der Begehung mit Strafe bedrohter Handlungen abzuhalten vermag. Soweit es dazu nötig ist, hat er ihn auf geeignete Weise bei seinen Bemühungen zu unterstützen, wesentliche Lebensbedürfnisse zu decken, insbesondere Unterkunft und Arbeit zu finden.
 (2) Der Bewährungshelfer hat dem Gericht über seine Tätigkeit und seine Wahrnehmungen zu berichten,
 - 1. soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, um den Zweck der Bewährungshilfe zu erreichen,
 - 2. wenn Anlaß besteht, die Bewährungshilfe aufzuheben,
-- 3. in jedem Fall aber sechs Monate nach Anordnung der Bewährungshilfe sowie bei deren Beendigung.
+- 3. in jedem Fall aber sechs Monate nach Anordnung der Bewährungshilfe sowie bei deren Beendigung,
+- 4. während der gerichtlichen Aufsicht (§ 52a Abs. 2).
 (3) Das Gericht hat während der Probezeit die Bewährungshilfe auch nachträglich anzuordnen oder sie aufzuheben, soweit dies nach § 50 geboten erscheint. In den Fällen des § 50 Abs. 2 Z 1 bis 3 ist jedenfalls nach Ablauf eines Jahres seit der Entlassung nach Einholung eines Berichtes des Bewährungshelfers und einer Stellungnahme des Leiters der zuständigen Geschäftsstelle für Bewährungshilfe zu entscheiden, ob die Anordnung der Bewährungshilfe weiterhin notwendig oder zweckmäßig ist.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR40093642","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR40105133","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Widerruf der bedingten Strafnachsicht und der bedingten Entlassung
-aus einer Freiheitsstrafe
+**Gerichtliche Aufsicht bei Sexualstraftätern und sexuell motivierten Gewalttätern**
+§ 52a. (1) Wird ein Rechtsbrecher, der wegen einer strafbaren Handlung
+- 1. gegen die sexuelle Integrität und Selbstbestimmung oder
+- 2. gegen Leib und Leben oder die Freiheit, wenn diese Handlung begangen wurde, um sich geschlechtlich zu erregen oder zu befriedigen,
+zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme angeordnet worden ist, bedingt entlassen, so ist er für die Dauer der Probezeit unter gerichtliche Aufsicht zu stellen, soweit die Überwachung des Verhaltens des Rechtsbrechers (Abs. 2), insbesondere hinsichtlich der Befolgung einer Weisung gemäß § 51 Abs. 3 oder einer Weisung, bestimmte Tätigkeiten nicht auszuüben, notwendig oder zweckmäßig ist, ihn von weiteren solchen mit Strafe bedrohten Handlungen abzuhalten.
+(2) Das Gericht hat während der gerichtlichen Aufsicht das Verhalten des Rechtsbrechers und die Erfüllung der Weisungen mit Unterstützung der Bewährungshilfe, in geeigneten Fällen unter Betrauung der Sicherheitsbehörden, der Jugendgerichtshilfe oder anderer geeigneter Einrichtungen, zu überwachen. Die mit der Überwachung betrauten Stellen haben dem Gericht über die von ihnen gesetzten Maßnahmen und ihre Wahrnehmungen zu berichten. Der Bewährungshelfer hat dem Gericht bei Anordnung der gerichtlichen Aufsicht, soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, in jedem Fall aber in der ersten Hälfte der gerichtlichen Aufsicht mindestens alle drei, in der zweiten Hälfte mindestens alle sechs Monate zu berichten.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind zur Erfüllung der den Sicherheitsbehörden gemäß Abs. 2 übertragenen Aufgaben zur Feststellung der Identität einer Person nach den Vorschriften des Sicherheitspolizeigesetzes ermächtigt, wenn aufgrund bestimmter Tatsachen anzunehmen ist, sie stehe unter gerichtlicher Aufsicht und habe die ihr erteilten Weisungen nicht befolgt oder sonst ein Verhalten gesetzt, das mit den Zwecken der gerichtlichen Aufsicht nicht vereinbar ist.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40105134","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Widerruf der bedingten Strafnachsicht und der bedingten Entlassung aus einer Freiheitsstrafe**
 § 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Die bedingte Nachsicht des Teiles einer Freiheitsstrafe und die bedingte Entlassung aus dem nicht bedingt nachgesehenen Strafteil können nur gemeinsam widerrufen werden. Im Fall des Widerrufs der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe steht der Strafrest hinsichtlich der zeitlichen Voraussetzungen für eine abermalige bedingte Entlassung einer Freiheitsstrafe von zehn Jahren gleich. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
 (2) Wenn der Rechtsbrecher während des vom Gericht bestimmten Zeitraumes eine Weisung trotz förmlicher Mahnung mutwillig nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen, wenn dies nach den Umständen geboten erscheint, um den Rechtsbrecher von der Begehung strafbarer Handlungen abzuhalten. Abs. 1 Satz 2 und 3 gilt entsprechend.
 (3) Wird in den Fällen der Abs. 1 und 2 die bedingte Strafnachsicht oder Entlassung nicht widerrufen, so kann das Gericht die Probezeit, falls sie kürzer bestimmt war, bis auf höchstens fünf Jahre verlängern; im Falle der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe kann das Gericht die Probezeit bis auf höchstens fünfzehn Jahre verlängern. Zugleich hat es zu prüfen, ob und welche Weisungen neu zu erteilen sind und ob, falls das noch nicht geschehen sein sollte, Bewährungshilfe anzuordnen ist.
-(4) Bestehen gegen Ende der ursprünglichen oder verlängerten Probezeit nach bedingter Entlassung aus einer lebenslangen Freiheitsstrafe sonst besondere Gründe zur Annahme, dass es einer weiteren Erprobung des Rechtsbrechers bedarf, so kann das Gericht die Probezeit um höchstens drei Jahre verlängern. Eine wiederholte Verlängerung ist zulässig.
+(4) Bestehen gegen Ende der ursprünglichen oder verlängerten Probezeit nach bedingter Entlassung aus einer lebenslangen Freiheitsstrafe oder aus einer Freiheitsstrafe wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung von mehr als fünf Jahren sonst besondere Gründe zur Annahme, dass es einer weiteren Erprobung des Rechtsbrechers bedarf, so kann das Gericht die Probezeit um höchstens drei Jahre verlängern. Eine wiederholte Verlängerung ist zulässig.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40023103","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
@@ -573,17 +586,17 @@ oder nur mit Geldstrafe bedroht ist.
 (4) Mit dem Eintritt der Verjährung werden auch die Abschöpfung der Bereicherung, der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40093000","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 58","id":"NOR40105135","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Verlängerung der Verjährungsfrist
-§ 58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im § 57 Abs. 2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
+**Verlängerung der Verjährungsfrist**
+§58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im §57 Abs.2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
 (2) Begeht der Täter während der Verjährungsfrist neuerlich eine mit Strafe bedrohte Handlung, die auf der gleichen schädlichen Neigung beruht, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (3) In die Verjährungsfrist werden nicht eingerechnet:
-- 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz in der Fassung von 1929 und Abs. 4 nichts anderes bestimmen;
-- 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter (§§ 164, 165 StPO), der Ergreifung von Fahndungsmaßnahmen durch die Staatsanwaltschaft (§ 168 Abs. 1 StPO) oder der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter (§§ 93 Abs. 1, 105 Abs. 1 StPO) wegen der Tat und der rechtskräftigen Beendigung des Verfahrens;
-- 3. die Zeit bis zur Erreichung der Volljährigkeit des Verletzten einer Genitalverstümmelung (§ 90 Abs. 3) oder einer strafbaren Handlung nach den §§ 201, 202, 205, 206, 207, 207b, 212 oder
-- 213.
-- 4. die Probezeit nach § 203 Abs. 1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß § 204 Abs. 3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§ 204 Abs. 4 StPO).
+- 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz in der Fassung von 1929 und Abs.4 nichts anderes bestimmen;
+- 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter, der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter wegen der Tat (§§93 Abs.1, 105 Abs.1 StPO), der ersten staatsanwaltlichen Anordnung oder Antragstellung auf Durchführung oder Bewilligung von im
+- 8. Hauptstück der StPO geregelten Ermittlungsmaßnahmen und Beweisaufnahmen zur Aufklärung des gegen den Täter gerichteten Verdachts, der Anordnung der Fahndung oder Festnahme, des Antrags auf Verhängung der Untersuchungshaft oder der Einbringung der Anklage und der rechtskräftigen Beendigung des Verfahrens;
+- 3. die Zeit bis zur Erreichung des 28. Lebensjahres des Opfers einer strafbaren Handlung gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung, wenn das Opfer zur Zeit der Tatbegehung minderjährig war;
+- 4. die Probezeit nach §203 Abs.1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§200 Abs.2 und 3, 201 Abs.1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß §204 Abs.3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§204 Abs.4 StPO).
 (4) Wird die Tat nur auf Verlangen oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
@@ -888,20 +901,19 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 (3) In eine Verstümmelung oder sonstige Verletzung der Genitalien, die geeignet ist, eine nachhaltige Beeinträchtigung des sexuellen Empfindens herbeizuführen, kann nicht eingewilligt werden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40093649","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 91","id":"NOR40105136","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Raufhandel
+**Raufhandel**
 § 91. (1) Wer an einer Schlägerei tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn die Schlägerei eine schwere Körperverletzung (§ 84 Abs. 1) eines anderen verursacht, wenn sie aber den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
 (2) Wer an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn der Angriff eine Körperverletzung eines anderen verursacht, wenn er aber eine schwere Körperverletzung eines anderen verursacht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen, wenn er den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
-(2a) (Anm.: Tritt mit 31.12.2008 außer Kraft.)
+(2a) Wer an einer Schlägerei oder einem Angriff mehrerer in einem Sicherheitsbereich bei einer Sportgroßveranstaltung (§ 49a SPG) tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12029635","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 92","id":"NOR40105137","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Quälen oder Vernachlässigen unmündiger, jüngerer oder
-wehrloser Personen
-§ 92. (1) Wer einem anderen, der seiner Fürsorge oder Obhut untersteht und der das achtzehnte Lebensjahr noch nicht vollendet hat oder wegen Gebrechlichkeit, Krankheit oder Schwachsinns wehrlos ist, körperliche oder seelische Qualen zufügt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+**Quälen oder Vernachlässigen unmündiger, jüngerer oder wehrloser Personen**
+§ 92. (1) Wer einem anderen, der seiner Fürsorge oder Obhut untersteht und der das achtzehnte Lebensjahr noch nicht vollendet hat oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlos ist, körperliche oder seelische Qualen zufügt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer seine Verpflichtung zur Fürsorge oder Obhut einem solchen Menschen gegenüber gröblich vernachlässigt und dadurch, wenn auch nur fahrlässig, dessen Gesundheit oder dessen körperliche oder geistige Entwicklung beträchtlich schädigt.
 (3) Hat die Tat eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, hat sie den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
@@ -996,10 +1008,10 @@ wehrloser Personen
 (2) Wird das Opfer durch die Tat keiner erheblichen Gefahr ausgesetzt, so ist der Täter mit Freiheitsstrafe von fünf bis zu zehn Jahren zu bestrafen.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12029647","since":"1975-01-01"} -->
+<!-- {"label":"§ 104","id":"NOR40105138","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Sklavenhandel
-§ 104. (1) Wer Sklavenhandel treibt, ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+**Sklaverei**
+§ 104. (1) Wer Sklavenhandel treibt oder sonst einer anderen Person in Form von Sklaverei oder einer sklavereiähnlichen Lage die persönliche Freiheit entzieht, ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer bewirkt, daß ein anderer versklavt oder in eine sklavereiähnliche Lage gebracht wird oder daß sich ein anderer in Sklaverei oder eine sklavereiähnliche Lage begibt.
 
 ## § 104a
@@ -1053,6 +1065,18 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 - 3. unter Verwendung ihrer personenbezogenen Daten Waren oder Dienstleistungen für sie bestellt oder
 - 4. unter Verwendung ihrer personenbezogenen Daten Dritte veranlasst, mit ihr Kontakt aufzunehmen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 93/2007)
+
+## § 107b
+<!-- {"label":"§ 107b","id":"NOR40105139","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Fortgesetzte Gewaltausübung**
+§ 107b. (1) Wer gegen eine andere Person eine längere Zeit hindurch fortgesetzt Gewalt ausübt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Gewalt im Sinne von Abs. 1 übt aus, wer eine andere Person am Körper misshandelt oder vorsätzliche mit Strafe bedrohte Handlungen gegen Leib und Leben oder gegen die Freiheit mit Ausnahme der strafbaren Handlungen nach §§ 107a, 108 und 110 begeht.
+(3) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer
+- 1. die Tat gegen eine unmündige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Person begeht oder
+- 2. durch die Tat eine umfassende Kontrolle des Verhaltens der verletzten Person herstellt oder eine erhebliche Einschränkung der autonomen Lebensführung der verletzten Person bewirkt.
+(4) Wer eine Tat nach Abs. 3 auf qualvolle Weise begeht oder im Rahmen einer fortgesetzten Gewaltausübung nach Abs. 3 wiederholt Straftaten gegen die sexuelle Selbstbestimmung und Integrität begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat eine Tat nach Abs. 3 eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge oder wird die Gewalt nach Abs. 3 länger als ein Jahr ausgeübt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der verletzten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+(5) Der Täter ist nicht nach den vorstehenden Bestimmungen zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12029651","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2041,19 +2065,18 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 (2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der vergewaltigten Person zur Folge oder wird die vergewaltigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat aber den Tod der vergewaltigten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40050387","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 202","id":"NOR40105140","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Geschlechtliche Nötigung
-§ 202. (1) Wer außer den Fällen des § 201 eine Person mit Gewalt oder durch gefährliche Drohung zur Vornahme oder Duldung einer geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe bis zu fünf Jahren zu bestrafen.
+**Geschlechtliche Nötigung**
+§ 202. (1) Wer außer den Fällen des § 201 eine Person mit Gewalt oder durch gefährliche Drohung zur Vornahme oder Duldung einer geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der genötigten Person zur Folge oder wird die genötigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat aber den Tod der genötigten Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40050388","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 205","id":"NOR40105141","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Sexueller Missbrauch einer wehrlosen oder psychisch
-beeinträchtigten Person
-§ 205. (1) Wer eine wehrlose Person oder eine Person, die wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewusstseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, die Bedeutung des Vorgangs einzusehen oder nach dieser Einsicht zu handeln, unter Ausnützung dieses Zustands dadurch missbraucht, dass er an ihr eine geschlechtliche Handlung vornimmt oder von ihr an sich vornehmen lässt oder sie zu einer geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe bis zu fünf Jahren zu bestrafen.
-(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat die Tat jedoch den Tod der missbrauchten Person zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+**Sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person**
+§ 205. (1) Wer eine wehrlose Person oder eine Person, die wegen einer Geisteskrankheit, wegen einer geistigen Behinderung, wegen einer tiefgreifenden Bewusstseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, die Bedeutung des Vorgangs einzusehen oder nach dieser Einsicht zu handeln, unter Ausnützung dieses Zustands dadurch missbraucht, dass er an ihr eine geschlechtliche Handlung vornimmt oder von ihr an sich vornehmen lässt oder sie zu einer geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Hat die Tat jedoch den Tod der missbrauchten Person zur Folge, so ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40023134","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
@@ -2065,25 +2088,25 @@ beeinträchtigten Person
 (4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als drei Jahre, besteht die geschlechtliche Handlung nicht in der Penetration mit einem Gegenstand und hat die Tat weder eine schwere Körperverletzung (§ 84 Abs. 1) noch den Tod der unmündigen Person zur Folge, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das 13. Lebensjahr noch nicht vollendet.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12040599","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 207","id":"NOR40105142","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Sexueller Mißbrauch von Unmündigen
+**Sexueller Mißbrauch von Unmündigen**
 § 207. (1) Wer außer dem Fall des § 206 eine geschlechtliche Handlung an einer unmündigen Person vornimmt oder von einer unmündigen Person an sich vornehmen läßt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine unmündige Person zu einer geschlechtlichen Handlung (Abs. 1) mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen.
-(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 (4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 207a
-<!-- {"label":"§ 207a","id":"NOR40050389","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 207a","id":"NOR40105143","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Pornographische Darstellungen Minderjähriger
+**Pornographische Darstellungen Minderjähriger**
 § 207a. (1) Wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4)
 - 1. herstellt oder
-- 2. zum Zweck der Verbreitung einführt, befördert oder ausführt oder
-- 3. einem anderen anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht,
+- 2. einem anderen anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht,
 ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer die Tat gewerbsmäßig begeht. Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat als Mitglied einer kriminellen Vereinigung oder so begeht, dass sie einen besonders schweren Nachteil der minderjährigen Person zur Folge hat; ebenso ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) unter Anwendung schwerer Gewalt herstellt oder bei der Herstellung das Leben der dargestellten minderjährigen Person vorsätzlich oder grob fahrlässig gefährdet.
+(2) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) zum Zweck der Verbreitung herstellt, einführt, befördert oder ausführt oder eine Tat nach Abs. 1 gewerbsmäßig begeht. Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat als Mitglied einer kriminellen Vereinigung oder so begeht, dass sie einen besonders schweren Nachteil der minderjährigen Person zur Folge hat; ebenso ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) unter Anwendung schwerer Gewalt herstellt oder bei der Herstellung das Leben der dargestellten minderjährigen Person vorsätzlich oder grob fahrlässig gefährdet.
 (3) Wer sich eine pornographische Darstellung einer mündigen minderjährigen Person (Abs. 4 Z 3 und 4) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer sich eine pornographische Darstellung einer unmündigen Person (Abs. 4) verschafft oder eine solche besitzt.
+(3a) Nach Abs. 3 wird auch bestraft, wer im Internet wissentlich auf eine pornographische Darstellung Minderjähriger zugreift.
 (4) Pornographische Darstellungen Minderjähriger sind
 - 1. wirklichkeitsnahe Abbildungen einer geschlechtlichen Handlung an einer unmündigen Person oder einer unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier,
 - 2. wirklichkeitsnahe Abbildungen eines Geschehens mit einer unmündigen Person, dessen Betrachtung nach den Umständen den Eindruck vermittelt, dass es sich dabei um eine geschlechtliche Handlung an der unmündigen Person oder der unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier handelt,
@@ -2091,7 +2114,7 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
   - a) einer geschlechtlichen Handlung im Sinne der Z 1 oder eines Geschehens im Sinne der Z 2, jedoch mit mündigen Minderjährigen, oder
   - b) der Genitalien oder der Schamgegend Minderjähriger,
 soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von anderen Lebensäußerungen losgelöste Abbildungen handelt, die der sexuellen Erregung des Betrachters dienen;
-- 4. bildliche Darstellungen, deren Betrachtung - zufolge Veränderung einer Abbildung oder ohne Verwendung einer solchen - nach den Umständen den Eindruck vermittelt, es handle sich um eine Abbildung nach den Z 1 bis 3.
+- 4. bildliche Darstellungen, deren Betrachtung zufolge Veränderung einer Abbildung oder ohne Verwendung einer solchen nach den Umständen den Eindruck vermittelt, es handle sich um eine Abbildung nach den Z 1 bis 3.
 (5) Nach Abs. 1 Z 1 und Abs. 3 ist nicht zu bestrafen, wer
 - 1. eine pornographische Darstellung einer mündigen minderjährigen Person mit deren Einwilligung und zu deren eigenem Gebrauch herstellt oder besitzt oder
 - 2. eine pornographische Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 4 zu seinem eigenen Gebrauch herstellt oder besitzt, sofern mit der Tat keine Gefahr der Verbreitung der Darstellung verbunden ist.
@@ -2142,11 +2165,11 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 (2) Handelt der Täter, um sich oder einem anderen einen Vermögensvorteil zu verschaffen, so ist er mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40050393","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 214","id":"NOR40105144","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Entgeltliche Vermittlung von Sexualkontakten mit Minderjährigen
+**Entgeltliche Vermittlung von Sexualkontakten mit Minderjährigen**
 § 214. (1) Wer die persönliche Annäherung einer unmündigen mit einer anderen Person zur Vornahme einer geschlechtlichen Handlung herbeiführt, um sich oder einem anderen einen Vermögensvorteil zu verschaffen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(2) Wer außer dem Fall des Abs. 1 die persönliche Annäherung einer minderjährigen mit einer anderen Person zur Vornahme einer geschlechtlichen Handlung herbeiführt, um sich oder einem anderen einen Vermögensvorteil zu verschaffen, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer außer dem Fall des Abs. 1 die persönliche Annäherung einer minderjährigen mit einer anderen Person zur Vornahme einer geschlechtlichen Handlung herbeiführt, um sich oder einem anderen einen Vermögensvorteil zu verschaffen, ist mit Freiheitsstrafe von sechs Monaten bis zu zwei Jahren zu bestrafen.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR40050394","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
@@ -2200,6 +2223,17 @@ belästigt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer
 
 **Werbung für Unzucht mit Tieren**
 § 220a. Wer in einem Druckwerk, in einem Laufbild oder sonst öffentlich zur Unzucht mit Tieren auffordert oder sie in einer Art gutheißt, die geeignet ist, solche Unzuchtshandlungen nahezulegen, ist, sofern er nicht als Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 220b
+<!-- {"label":"§ 220b","id":"NOR40105145","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Tätigkeitsverbot**
+§ 220b. (1) Hat der Täter eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung einer minderjährigen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger einschließt, so ist ihm für eine Dauer von mindestens einem und höchstens fünf Jahren die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
+(2) Besteht die Gefahr, dass der Täter bei Ausübung der Tätigkeit strafbare Handlungen der in Abs. 1genannten Art mit schweren Folgen begehen werde, oder hat der Täter unter Ausnützung der ihm durch seine Tätigkeit gebotenen Gelegenheit eine strafbare Handlung der in Abs. 1 genannten Art begangen, obwohl ihm zum Zeitpunkt der Tat die Ausübung dieser Tätigkeit strafgerichtlich untersagt war, so ist das Verbot auf unbestimmte Zeit auszusprechen.
+(3) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Tätigkeitsverbot ausgesprochen worden wäre, hat das Gericht das Tätigkeitsverbot aufzuheben.
+(4) Im Falle eines auf unbestimmte Zeit ausgesprochenen Tätigkeitsverbotes hat das Gericht mindestens alle fünf Jahre zu überprüfen, ob die Voraussetzungen nach Abs. 2 vorliegen.
+(5) Die Dauer des Tätigkeitsverbotes beginnt mit Rechtskraft der Entscheidung, mit der das Verbot ausgesprochen wird. Zeiten, in denen der Täter auf behördliche Anordnung angehalten wird, werden in diese Zeit nicht eingerechnet.
+(6) Wer einer Tätigkeit nachgeht, obwohl er weiß, dass ihm deren Ausübung nach den vorstehenden Bestimmungen untersagt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40033823","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
