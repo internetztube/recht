@@ -13,22 +13,23 @@ language_status: "official"
 # Grundausbildungsverordnung BMLVS – A 1
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40090831","since":"2007-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40105700","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Anwendungsbereich
-§ 1. Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 1 im Ressortbereich des Bundesministeriums für Landesverteidigung für
+**Anwendungsbereich**
+§ 1. (1) Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 1 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport für
 - 1. den rechtskundigen Dienst,
 - 2. den technischen Dienst,
 - 3. den Baudienst,
 - 4. den Vermessungsdienst,
 - 5. den Bibliotheksdienst und
 - 6. die sonstigen Verwendungen.
+(2) Für Bedienstete mit abgeschlossenem Hochschulstudium der Rechtswissenschaften und mit erfolgreicher Absolvierung des Aufstiegskurses gelten jedenfalls die Bestimmungen über den rechtskundigen Dienst nach dieser Verordnung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40090832","since":"2007-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40105701","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Ziele
-§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung als Führungs- und Fachkraft auf einem Arbeitsplatz der Verwendungsgruppe A 1 im Ressortbereich des Bundesministeriums für Landesverteidigung erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
+**Ziele**
+§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung als Führungs- und Fachkraft auf einem Arbeitsplatz der Verwendungsgruppe A 1 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
 - 1. Vermittlung des erforderlichen Fachwissens im Bereich des Verfassungsrechtes, des Wehrrechtes, des Völkerrechtes, des Rechtes der Europäischen Union, des Verwaltungs- und Zivilrechtes, des Dienst- und Besoldungsrechtes der Bundesbediensteten und des Haushaltsrechtes,
 - 2. Erwerb des erforderlichen Grundlagen- und Spezialwissens in den für die jeweiligen Bereiche nach § 1 typischen Aufgabenfeldern,
 - 3. Analyse aktueller Probleme in den jeweiligen Bereichen nach § 1 und selbständige Entwicklung von Lösungsansätzen unter vernetzter Anwendung des erworbenen Wissens,
@@ -68,11 +69,11 @@ Für den Vermessungsdienst umfasst das Fachmodul die Ausbildungsmodule „Einsch
 (2) Die Gesamtdauer der Job-Rotation hat mindestens ein und höchstens zwei Monate zu betragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40090835","since":"2007-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40105702","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Ablauf der Grundausbildung (Prüfungsplan)
+**Ablauf der Grundausbildung (Prüfungsplan)**
 § 5. (1) Im Rahmen der Grundausbildung sind, sofern nicht ausdrücklich anderes bestimmt ist, alle Module zu absolvieren. Diese können in beliebiger Reihenfolge absolviert werden.
-(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
+(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung und Sport heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
 (3) Nach positiver Absolvierung aller Module ist die Grundausbildung abgeschlossen. Die erforderlichen Kenntnisse der Lehrinhalte des Basismoduls sind jedenfalls durch die positive Beurteilung der in der jeweiligen Prüfungsordnung angeführten Prüfungsfächer nachzuweisen. Die erforderlichen Kenntnisse der Lehrinhalte des Fachmodules sind nachzuweisen
 - 1. für den rechtskundigen Dienst und die sonstigen Verwendungen durch die positive Beurteilung der Hausarbeit,
 - 2. für den technischen Dienst durch die positive Beurteilung der in der Prüfungsordnung angeführten Prüfungsfächer und der Hausarbeit,
@@ -151,37 +152,38 @@ Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 5 ergibt sich aus den L
 (3) § 6 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40090840","since":"2007-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40105703","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Prüfungsorgane
+**Prüfungsorgane**
 § 10. (1) Die Prüfungskommission hat zu bestehen aus
-- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung als Vorsitzende oder Vorsitzenden und
+- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung und Sport als Vorsitzende oder Vorsitzenden und
 - 2. der erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamtinnen und Beamten der Verwendungsgruppe A 1 oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen in ihrem Fach anerkannten Personen für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsperiode um weitere Mitglieder zu ergänzen.
-(3) Die Prüferinnen und Prüfer in den Prüfungsfächern nach § 6 Abs. 1 Z 1 bis 4 müssen rechtskundig sein. Die Prüferinnen und Prüfer in den in den §§ 7 bis 9, jeweils Abs. 1 Z 1 bis 4 angeführten Prüfungsfächern, müssen rechtskundig sein oder über besondere Erfahrungen in der praktischen Anwendung der Lehrinhalte des in Frage kommenden Prüfungsfaches verfügen.
+(3) Die Prüferinnen und Prüfer in den Prüfungsfächern nach § 6 Abs. 1 Z 1 bis 4 sowie die Beurteilerinnen und Beurteiler der Hausarbeit für den rechtskundigen Dienst nach § 3 Abs. 4 Z 1 müssen rechtskundig sein. Die Prüferinnen und Prüfer in den in den §§ 7 bis 9, jeweils Abs. 1 Z 1 bis 4 angeführten Prüfungsfächern, müssen rechtskundig sein oder über besondere Erfahrungen in der praktischen Anwendung der Lehrinhalte des in Frage kommenden Prüfungsfaches verfügen.
 (4) Der Prüfungssenat hat aus mindestens drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen. Bei Stimmengleichheit entscheidet die Stimme der oder des Senatsvorsitzenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40090841","since":"2007-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40105704","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Anrechnung auf die Grundausbildung
-§ 11. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Jänner 2005 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
+**Anrechnung auf die Grundausbildung**
+§ 11. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Jänner 2005 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
 (2) Als erfolgreicher Abschluss des Einführungsmoduls gilt jedenfalls der erfolgreiche Abschluss
-- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung,
-- 2. des Fachhochschul-Diplomstudienganges „Militärische Führung“ und
-- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung.
-(3) Die erforderlichen Kenntnisse in den Prüfungsfächern nach den §§ 7 bis 9, jeweils Abs. 1 Z 1 bis 4, sind durch den erfolgreichen Abschluss des Fachhochschul-Diplomstudienganges „Militärische Führung“ jedenfalls nachgewiesen.
+- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport,
+- 2. des Fachhochschul-Bachelorstudienganges „Militärische Führung“ und
+- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
+(3) Die erforderlichen Kenntnisse in den Prüfungsfächern nach den §§ 7 bis 9, jeweils Abs. 1 Z 1 bis 4, sind durch den erfolgreichen Abschluss des Fachhochschul-Bachelorstudienganges „Militärische Führung“ jedenfalls nachgewiesen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40090842","since":"2007-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40105705","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 12. (1) Der erfolgreiche Abschluss der Grundausbildung
 - 1. nach der Verordnung der Bundesregierung über die Grundausbildung für die Verwendungsgruppe A, BGBl. Nr. 468/1980, sowie
 - 2. nach der Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 1, BGBl. II Nr. 321/2005,
 gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 1 nach dieser Verordnung.
 (2) Der erfolgreiche Abschluss von Ausbildungsabschnitten der Grundausbildung nach der Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 1, BGBl. II Nr. 321/2005, gilt als erfolgreicher Abschluss der entsprechenden Ausbildungsabschnitte nach dieser Verordnung.
 (3) Für Ausbildungsabschnitte, die bis zum 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 1, BGBl. II Nr. 321/2005, anzuwenden.
+(4) Auf Personen, die die Truppenoffiziersausbildung vor dem 1. Jänner 2008 begonnen haben, ist § 11 Abs. 2 und 3 in der bis zum Ablauf des 31. Mai 2009 geltenden Fassung anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40105706","since":"2009-05-27","amended_by":"BGBl. II Nr. 158/2009"} -->
@@ -204,228 +206,34 @@ gilt als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe 
 | Einführung in die Organisation und in die Aufgaben des Bundesheeres | 16 | Grundlagen der Organisation des Ressorts; Einsatz- und Friedensgliederung einschließlich der militärischen Dienstgrade und der Ausbildung zum Offizier und Unteroffizier; Grundlagen der Kommunikation und Führung; Überblick über die Aufgaben des Bundesheeres im In- und Ausland; |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40090845","since":"2007-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40105707","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Anlage 2
-Lehr- und Stundenplan
-„Basismodul A 1-Rechtskundiger Dienst“
-____________________________________________________________________
-Ausbildungs- und Richt-
-Prüfungsfach stunden- Lehrinhalte - Schwerpunkte
-anzahl
-Ressortbezogenes 90 Umfassende Landesverteidigung,
-Verfassungsrecht allgemeine Wehrpflicht und
-sowie Wehrrecht Wehrdienstverweigerung sowie
-Wehrdienst von Frauen,
-Kompetenztatbestand „militärische
-Angelegenheiten“, budgetäre
-Vorsorgen, Überprüfung der
-militärischen Nachrichtendienste,
-Aufgaben des Bundesheeres,
-Leitungsbefugnisse über das
-Bundesheer, Mitwirkung der
-Länder, Rechtsstellung der
-Angehörigen des Bundesheeres,
-Landesverteidigung und
-Grundrechte, Landesverteidigung
-und Datenschutz, Wehrgesetz,
-Allgemeine Dienstvorschriften für
-das Bundesheer,
-Einsatzzulagengesetz, Kräfte für
-internationale Operationen
-(KIOP), Heeresdisziplinarrecht,
-Militärstrafrecht,
-Heeresgebührengesetz, Sozial- und
-Arbeitslosenversicherung,
-Arbeitsplatz-Sicherungsgesetz,
-Heeresversorgungsgesetz,
-Bundesverfassungsgesetz über
-Kooperation und Solidarität bei
-der Entsendung von Einheiten und
-Einzelpersonen in das Ausland,
-Auslandseinsatzgesetz,
-Auslandszulagen- und
--hilfeleistungsgesetz,
-Sperrgebietsgesetz,
-Munitionslagergesetz,
-Militärbefugnisgesetz,
-militärisches Auszeichnungsrecht,
-Überblick über militärspezifische
-Sondernormen im Bundes- und
-Landesrecht einschließlich der
-jeweiligen einsatzrechtlichen
-Bestimmungen; jeweils unter
-besonderer Berücksichtigung der
-praktischen Anwendung, Erörterung
-aktueller rechtspolitischer
-Problemstellungen
-____________________________________________________________________
-Ressortbezogenes 50 Ressortspezifische Fragen des
-Völkerrecht sowie allgemeinen Völkerrechts,
-Recht der Internationales Einsatzrecht,
-Europäischen Union Humanitäres Völkerrecht
-einschließlich der Rechtsfragen
-des Kulturgüterschutzes,
-Rechtsgrundlagen und Strukturen
-der Europäischen Union im Bereich
-der Europäischen Sicherheits- und
-Verteidigungspolitik,
-insbesondere der EU-geführten
-Streitkräfteeinsätze; jeweils
-unter besonderer Berücksichtigung
-der praktischen Anwendung
-____________________________________________________________________
-Ressortbezogenes 50 Ressortbezogene Darstellung des
-Verwaltungs- und Einführungsgesetzes zu den
-Zivilrecht Verwaltungsverfahrensgesetzen,
-des Allgemeinen
-Verwaltungsverfahrensgesetzes,
-des Verwaltungsstrafgesetzes, des
-Verwaltungsvollstreckungs-
-gesetzes, des Zustellgesetzes,
-des Bundesvergabegesetzes, des
-E-Government-Gesetzes sowie des
-Schadenersatzwesens; jeweils
-unter besonderer Berücksichtigung
-der praktischen Anwendung
-____________________________________________________________________
-Dienst- und 44 Darstellung der Rahmenbedingungen
-Besoldungsrecht der des Öffentlichen Dienstes und der
-Bundesbediensteten Unterschiede zur
-Privatwirtschaft, Unterschiede
-der Dienstverhältnisse innerhalb
-des Öffentlichen Dienstes unter
-gezielter Berücksichtigung der
-Besonderheiten im Ressort, Rechte
-und Pflichten im Dienstverhältnis
-sowie Besoldungsrecht im
-Öffentlichen Dienst unter
-besonderer Berücksichtigung der
-Rechtssprechung, Darstellung
-weiterer relevanter
-Rechtsbereiche, insbesondere des
-Bundesgleichbehandlungsrechtes,
-des Bundesbedienstetenschutzes,
-der Aspekte der
-Lehrlingsausbildung, sowie der
-Aspekte des Pensions- und
-Sozialversicherungsrechtes,
-Personalvertretungsrecht; jeweils
-unter besonderer Berücksichtigung
-der praktischen Anwendung
-____________________________________________________________________
-Haushaltsrecht des 20 Rechtsgrundlagen des
-Bundes Staatshaushaltes unter spezieller
-Berücksichtigung des
-Bundesfinanzgesetzes, des
-Bundeshaushaltsgesetzes, der
-Bundeshaushaltsverordnung und der
-Leistungsabgeltungsverordnung,
-Organisation der
-Haushaltsführung,
-Haushaltsvollzug mit Rücksicht
-auf die ressortspezifischen
-informationstechnologischen
-Anwendungen,
-Jahresabschlussrechnungen;
-jeweils unter besonderer
-Berücksichtigung der praktischen
-Anwendung
-____________________________________________________________________
-Zusätzliches Richt-
-Ausbildungsfach stunden- Lehrinhalte - Schwerpunkte
-anzahl
-____________________________________________________________________
-Grundsätze der 32 Wahrnehmung, Körpersprache und
-Führung und der Kommunikation, Teamentwicklung
-Kommunikation sowie und Führungsstile, Grundlagen der
-Organisationslehre Argumentation, Grundsätze der
-Organisationsformen, „New Public
-Management“, „Gender
-Mainstreaming“, Erörterung
-ausgewählter spezifischer
-Rechtsthemen in der Praxis im
-Rahmen von Truppenbesuchen
-____________________________________________________________________
+**Anlage 2**
+**Lehr- und Stundenplan**
+**„Basismodul A 1-Rechtskundiger Dienst“**
+| Ausbildungs- und Prüfungsfach | Richtstundenanzahl | Lehrinhalte – Schwerpunkte |
+| Ressortbezogenes Verfassungsrecht sowie Wehrrecht | 90 | Umfassende Landesverteidigung, allgemeine Wehrpflicht und Wehrdienstverweigerung sowie Wehrdienst von Frauen, Kompetenztatbestand „militärische Angelegenheiten“, budgetäre Vorsorgen, Überprüfung der militärischen Nachrichtendienste, Aufgaben des Bundesheeres, Leitungsbefugnisse über das Bundesheer, Mitwirkung der Länder, Rechtsstellung der Angehörigen des Bundesheeres, Landesverteidigung und Grundrechte, Landesverteidigung und Datenschutz, Wehrgesetz, Allgemeine Dienstvorschriften für das Bundesheer, Einsatzzulagengesetz, Kräfte für internationale Operationen (KIOP), Heeresdisziplinarrecht, Militärstrafrecht, Heeresgebührengesetz, Sozial- und Arbeitslosenversicherung, Arbeitsplatz-Sicherungsgesetz, Heeresversorgungsgesetz, Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland, Auslandseinsatzgesetz, Auslandszulagen- und -hilfeleistungsgesetz, Sperrgebietsgesetz, Munitionslagergesetz, Militärbefugnisgesetz, militärisches Auszeichnungsrecht, Überblick über militär- spezifische Sondernormen im Bundes- und Landesrecht einschließlich der jeweiligen einsatzrechtlichen Bestimmungen, jeweils unter besonderer Berücksichtigung der praktischen Anwendung, Erörterung aktueller rechtspolitischer Problemstellungen |
+| Ressortbezogenes Völkerrecht sowie Recht der Europäischen Union | 50 | Ressortspezifische Fragen des allgemeinen Völkerrechts, Internationales Einsatzrecht, Humanitäres Völkerrecht einschließlich der Rechtsfragen des Kulturgüterschutzes, Rechtsgrundlagen und Strukturen der Europäischen Union im Bereich der Europäischen Sicherheits- und Verteidigungspolitik, insbesondere der EU-geführten Streitkräfteeinsätze, jeweils unter besonderer Berücksichtigung der praktischen Anwendung |
+| Ressortbezogenes Verwaltungs- und Zivilrecht | 50 | Ressortbezogene Darstellung des Verwaltungsverfahrensrechts sowie ausgewählter Elemente des Zivil- und Verwaltungsrechts, insbesondere des Umweltrechts, des Vergaberechts, des Waffenrechts, des Kraftfahrt- und Verkehrsrechts, des Luftfahrtrechts und des Schadenersatzrechts, jeweils unter besonderer Berücksichtigung der praktischen Anwendung |
+| Dienst- und Besoldungsrecht der Bundesbediensteten | 44 | Darstellung der Rahmenbedingungen des Öffentlichen Dienstes und der Unterschiede zur Privatwirtschaft, Unterschiede der Dienstverhältnisse innerhalb des Öffentlichen Dienstes unter gezielter Berücksichtigung der Besonderheiten im Ressort, Rechte und Pflichten im Dienstverhältnis sowie Besoldungsrecht im Öffentlichen Dienst unter besonderer Berücksichtigung der Rechtssprechung, Darstellung weiterer relevanter Rechtsbereiche, insbesondere des Bundesgleichbehandlungsrechts, des Bundesbedienstetenschutzes, der Aspekte der Lehrlingsausbildung, sowie der Aspekte des Pensions- und Sozialversicherungsrechtes, Personalvertretungsrecht, jeweils unter besonderer Berücksichtigung der praktischen Anwendung |
+| Haushaltsrecht des Bundes | 24 | Rechtsgrundlagen des Staatshaushaltes unter spezieller Berücksichtigung des Bundesfinanzgesetzes, des Bundeshaushaltsgesetzes, der Bundeshaushaltsverordnung und der Leistungsabgeltungsverordnung, Organisation der Haushaltsführung, Haushaltsvollzug mit Rücksicht auf die ressortspezifischen informationstechnologischen Anwendungen, Jahresabschlussrechnungen, Grundzüge der bundessportrechtlichen Förderungsverwaltung, jeweils unter besonderer Berücksichtigung der praktischen Anwendung |
+| Zusätzliches Ausbildungsfach | Richtstundenanzahl | Lehrinhalte – Schwerpunkte |
+| Grundsätze der Führung und der Kommunikation sowie Organisationslehre | 32 | Wahrnehmung, Körpersprache und Kommunikation, Teamentwicklung und Führungsstile, Grundlagen der Argumentation, Grundsätze der Organisationsformen, „New Public Management“, „Gender Mainstreaming“, Erörterung ausgewählter spezifischer Rechtsthemen in der Praxis im Rahmen von Truppenbesuchen |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40090846","since":"2007-09-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40105708","since":"2009-06-01","amended_by":"BGBl. II Nr. 158/2009"} -->
 
-Anlage 3
-Lehr- und Stundenplan
-„Basismodul A 1“
-____________________________________________________________________
-Ausbildungs- und Richt-
-Prüfungsfach stunden- Lehrinhalte - Schwerpunkte
-anzahl
-____________________________________________________________________
-Verfassungsrecht und 32 Grundprinzipien der Verfassung,
-Behördenorganisation Stufenbau der Rechtsordnung,
-sowie Recht der Kompetenzverteilung zwischen Bund
-Europäischen Union und Ländern, Weg der
-Bundesgesetzgebung, Organisation
-der Verwaltung und
-Gerichtsbarkeit,
-Selbstverwaltung, Rechtsschutz
-und Kontrolle, Grund- und
-Freiheitsrechte, Rechtsgrundlagen
-und Strukturen der Europäischen
-Union insbesondere im Bereich der
-Europäischen Sicherheits- und
-Verteidigungspolitik
-____________________________________________________________________
-Dienst- und 27 Darstellung der Rahmenbedingungen
-Besoldungsrecht der des Öffentlichen Dienstes und
-Bundesbediensteten Unterschiede zur
-Privatwirtschaft, Unterschiede
-der Dienstverhältnisse innerhalb
-des Öffentlichen Dienstes unter
-gezielter Berücksichtigung der
-Besonderheiten im Ressort, Rechte
-und Pflichten im
-Dienstverhältnis, Besoldungsrecht
-im Öffentlichen Dienst,
-Darstellung weiterer relevanter
-Rechtsbereiche insbesondere des
-Bundesgleichbehandlungsrechtes,
-des Bundesbedienstetenschutzes,
-der ressortbezogenen Aspekte der
-Lehrlingsausbildung sowie der
-Aspekte des Pensions- und
-Sozialversicherungsrechtes,
-Personalvertretungsrecht
-____________________________________________________________________
-Verwaltungs- 25 Einführungsgesetz zu den
-verfahrensrecht I Verwaltungsverfahrensgesetzen,
-Allgemeines
-Verwaltungsverfahrensgesetz,
-Verwaltungsstrafgesetz,
-Zustellgesetz
-____________________________________________________________________
-Wehrrecht I 32 Wehrverfassung, Wehrgesetz,
-Heeresdisziplinargesetz,
-Heeresgebührengesetz,
-Auslandseinsatzrecht,
-Militärbefugnisgesetz, Erörterung
-aktueller rechtspolitischer
-Problemstellungen
-____________________________________________________________________
-Grundlagen des 16 Grundlagen der Staatsverrechnung
-Haushaltsrechtes des und der wichtigsten
-Bundes Haushaltsvorschriften des Bundes
-____________________________________________________________________
-Zusätzliches Richt-
-Ausbildungsfach stunden- Lehrinhalte - Schwerpunkte
-anzahl
-____________________________________________________________________
-Grundsätze der 24 Wahrnehmung, Körpersprache und
-Führung und der Kommunikation, Teamentwicklung
-Kommunikation sowie und Führungsstile, Grundlagen der
-Organisationslehre Argumentation, Grundsätze der
-Organisationsformen, „New Public
-Management“, „Gender
-Mainstreaming“
-____________________________________________________________________
+**Anlage 3**
+**Lehr- und Stundenplan**
+**„Basismodul A 1“**
+| Ausbildungs- und Prüfungsfach | Richtstundenanzahl | Lehrinhalte – Schwerpunkte |
+| Österreichisches Verfassungsrecht und Behördenorganisation sowie Recht der Europäischen Union | 30 | Grundprinzipien der Verfassung, Stufenbau der Rechtsordnung, Kompetenzverteilung zwischen Bund und Ländern, Weg der Bundesgesetzgebung, Organisation der Verwaltung und Gerichtsbarkeit, Selbstverwaltung, Rechtsschutz und Kontrolle, Grund- und Freiheitsrechte, Rechtsgrundlagen und Strukturen der Europäischen Union insbesondere im Bereich der Europäischen Sicherheits- und Verteidigungspolitik |
+| Dienst- und Besoldungsrecht der Bundesbediensteten | 27 | Darstellung der Rahmenbedingungen des Öffentlichen Dienstes und Unterschiede zur Privatwirtschaft, Unterschiede der Dienstverhältnisse innerhalb des Öffentlichen Dienstes unter gezielter Berücksichtigung der Besonderheiten im Ressort, Rechte und Pflichten im Dienstverhältnis, Besoldungsrecht im Öffentlichen Dienst, Darstellung weiterer relevanter Rechtsbereiche insbesondere des Bundesgleichbehandlungsrechtes, des Bundesbedienstetenschutzes, der ressortbezogenen Aspekte der Lehrlingsausbildung sowie der Aspekte des Pensions- und Sozialversicherungsrechtes, Personalvertretungsrecht |
+| Verwaltungsverfahrensrecht I | 25 | Einführungsgesetz zu den Verwaltungsverfahrensgesetzen, Allgemeines Verwaltungsverfahrensgesetz, Verwaltungsstrafgesetz, Zustellgesetz |
+| Wehrrecht I | 36 | Wehrverfassung, Wehrgesetz, Heeresdisziplinargesetz, Heeresgebührengesetz, Auslandseinsatzrecht, Militärbefugnisgesetz, Grundzüge des Sperrgebietsgesetzes, des Munitionslagergesetzes und des Militärauszeichnungsgesetzes |
+| Grundlagen des Haushaltsrechtes des Bundes | 20 | Grundlagen der Staatsverrechnung und der wichtigsten Haushaltsvorschriften des Bundes, Grundzüge der bundessportrechtlichen Förderungsverwaltung |
+| Zusätzliches Ausbildungsfach | Richtstundenanzahl | Lehrinhalte – Schwerpunkte |
+| Grundsätze der Führung und der Kommunikation sowie Organisationslehre | 24 | Wahrnehmung, Körpersprache und Kommunikation, Teamentwicklung und Führungsstile, Grundlagen der Argumentation, Grundsätze der Organisationsformen, „New Public Management“, „Gender Mainstreaming“ |
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40090847","since":"2007-09-01"} -->
