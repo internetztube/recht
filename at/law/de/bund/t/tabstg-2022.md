@@ -157,16 +157,17 @@ verwendet werden, sofern diese Verwendung gemäß § 8 bewilligt wurde (Tabakwar
 (5) Die Beschriftungen und die Hinweise sind an Stellen anzubringen, von denen sie ohne vorherige Öffnung einer Umschließung abgelesen werden können.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40047861","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40101022","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Anmeldung, Selbstberechnung und Fälligkeit**
 § 12. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats bei dem Zollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Tabakwarenmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, nach Gattungen und bei Zigaretten nach Preisklassen getrennt und unter Angabe der Kleinverkaufspreise (§ 5) schriftlich anzumelden. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. Tabakwaren, die bis zum Tag der Aufzeichnung (§ 41) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
-(2) Der Steuerschuldner hat in der Anmeldung von den anzumeldenden Mengen jene darin enthaltenen Mengen abzuziehen, die auf Tabakwaren entfallen, die unter Steueraussetzung verbracht oder nach § 6 von der Tabaksteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 6 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner die Tabaksteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Tabaksteuerbeträge abziehen, die gemäß § 7 Abs. 1 oder § 31 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 7 Abs. 1 oder § 31 Abs. 1. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Tabaksteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt. Sind amtliche Vordrucke oder Muster für die Anmeldungen vorgesehen, so sind diese zu verwenden.
+(2) Der Steuerschuldner hat in der Anmeldung von den anzumeldenden Mengen jene darin enthaltenen Mengen abzuziehen, die auf Tabakwaren entfallen, die unter Steueraussetzung verbracht oder nach § 6 von der Tabaksteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 6 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner die Tabaksteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Tabaksteuerbeträge abziehen, die gemäß § 7 Abs. 1 oder § 31 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 7 Abs. 1 oder § 31 Abs. 1. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Tabaksteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (3) Der Steuerschuldner hat für jedes Steuerlager eine gesonderte Anmeldung einzureichen. Die Verpflichtung zur Anmeldung besteht auch dann, wenn für die anzumeldenden Mengen keine Tabaksteuer zu entrichten ist.
 (4) Entsteht die Steuerschuld nach § 9 Abs. 1, ist die Tabaksteuer bis zum Ablauf der Anmeldefrist bei dem im Abs. 1 genannten Zollamt zu entrichten. Abweichend davon ist die Tabaksteuer, für die die Steuerschuld im Kalendermonat November entsteht, jeweils bis zum nachfolgenden 20. Dezember zu entrichten.
 (5) Entsteht die Steuerschuld nach § 9 Abs. 2 oder 3, so hat der Steuerschuldner die Tabakwarenmengen binnen einer Woche nach Entstehen der Steuerschuld bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich anzumelden. Weiters hat der Steuerschuldner die auf die anzumeldenden Mengen entfallende Tabaksteuer selbst zu berechnen und den errechneten Steuerbetrag bis zum Ablauf der Anmeldefrist zu entrichten.
 (6) Auf Antrag des Steuerschuldners kann das Zollamt, in dessen Bereich sich der Geschäftssitz des Steuerschuldners befindet, zulassen, daß für mehrere Steuerlager desselben Steuerschuldners bei dem genannten Zollamt eine gemeinsame Steueranmeldung abgegeben und die Tabaksteuer entrichtet wird.
 (7) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
+(8) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Steueranmeldung mit Verordnung festzulegen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12053458","since":"1995-01-01"} -->
@@ -233,7 +234,7 @@ Begriff
 (4) Bei einer Beförderung im Steueraussetzungsverfahren hat der Inhaber des abgebenden Steuerlagers im Falle des Abs. 2 der Anmelder oder der Inhaber des beziehenden Steuerlagers, Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme der Tabakwaren in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Tabaksteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40047864","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40101023","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 18. (1) Tabakwaren dürfen unter Steueraussetzung im innergemeinschaftlichen Steuerversandverfahren
@@ -244,7 +245,7 @@ werden. Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender)
 (2) Die Tabakwaren sind unverzüglich
 - 1. vom Inhaber des abgebenden Steuerlagers aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom berechtigten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen. Mit der Aufnahme ist das innergemeinschaftliche Steuerversandverfahren abgeschlossen.
-(3) Mit der Aufnahme der Tabakwaren in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, sie sind im Rahmen einer Bewilligung zur steuerfreien Verwendung bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 12 Abs. 1 bis 4 und 7 sinngemäß. In jenen Fällen, in denen Tabakwaren nicht regelmäßig in den Betrieb aufgenommen werden, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Tabakwaren aufgenommen werden, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Tabaksteuer hinweisen.
+(3) Mit der Aufnahme der Tabakwaren in den Betrieb des berechtigten Empfängers entsteht die Steuerschuld, es sei denn, sie sind im Rahmen einer Bewilligung zur steuerfreien Verwendung bezogen worden. Steuerschuldner ist der berechtigte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 12 Abs. 1 bis 4, 7 und 8 sinngemäß. In jenen Fällen, in denen Tabakwaren nicht regelmäßig in den Betrieb aufgenommen werden, kann das Zollamt auf Antrag zulassen, dass die Verpflichtung zur Vornahme von Anmeldungen auf jene Monate eingeschränkt wird, in denen Tabakwaren aufgenommen werden, wenn der zur Abgabe der Anmeldung Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Tabaksteuer hinweisen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40047865","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -296,9 +297,9 @@ verwendet werden.
 (5) Der Inhaber des Steuerlagers hat die Tabakwaren unverzüglich auszuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40047866","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40101024","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
-6. Unregelmäßigkeiten im Verkehr unter Steueraussetzung
+**6. Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 24. (1) Werden Tabakwaren während der Beförderung nach den §§ 17, 18, 23 oder 26 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, dass sie nachweislich untergegangen sind. Schwund steht dem Untergang gleich. Tabakwaren gelten als entzogen, wenn sie in den Fällen des § 17 Abs. 3, des § 18 Abs. 2, des § 23 Abs. 5 oder des § 26 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt werden.
 (2) Wird im Steuergebiet festgestellt, daß Tabakwaren bei der Beförderung aus einem Steuerlager eines anderen Mitgliedstaates dem Steueraussetzungsverfahren entzogen worden sind, und kann nicht ermittelt werden, wo die Tabakwaren entzogen worden sind, gelten sie als im Steuergebiet entzogen. Der erste Satz gilt sinngemäß, wenn eine sonstige Unregelmäßigkeit festgestellt worden ist, die einem Entziehen aus dem Steueraussetzungsverfahren gleichsteht.
 (3) Sind Tabakwaren im innergemeinschaftlichen Steuerversandverfahren aus einem Steuerlager im Steuergebiet an ein Steuerlager, einen berechtigten Empfänger oder eine Ausgangszollstelle in einem anderen Mitgliedstaat versandt worden und führt der Versender nicht innerhalb einer Frist von vier Monaten ab dem Tag des Versandbeginns den Nachweis, daß die Tabakwaren
@@ -311,8 +312,9 @@ gelten sie als im Steuergebiet dem Steueraussetzungsverfahren entzogen.
 - 1. der Versender,
 - 2. neben dem Versender auch der Empfänger im Steuergebiet, wenn er vor Entstehung der Steuerschuld die Gewahrsame an den Tabakwaren erlangt hat,
 - 3. neben dem Versender auch der Beförderer oder Eigentümer der Tabakwaren, sofern dieser für das innergemeinschaftliche Steuerversandverfahren an Stelle des Versenders Sicherheit geleistet hat.
-Im Falle des Abs. 1 ist auch Steuerschuldner, wer die Tabakwaren entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck. Wird für Tabakwaren, die im Steuergebiet dem Steueraussetzungsverfahren entzogen wurden, im Einzelfall nachgewiesen, dass die betreffenden Tabakwaren an Personen im Steuergebiet abgegeben wurden, die zum Bezug von steuerfreien Tabakwaren oder von Tabakwaren unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
-(6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben worden ist oder dass die Tabakwaren nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden sind, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
+- 4. Im Falle des Abs. 1 ist auch Steuerschuldner, wer die Tabakwaren entzogen hat.
+(6) Für die Anmeldung gilt § 12 Abs. 8 sinngemäß. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb oder seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck. Wird für Tabakwaren, die im Steuergebiet dem Steueraussetzungsverfahren entzogen wurden, im Einzelfall nachgewiesen, dass die betreffenden Tabakwaren an Personen im Steuergebiet abgegeben wurden, die zum Bezug von steuerfreien Tabakwaren oder von Tabakwaren unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
+(7) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben worden ist oder dass die Tabakwaren nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden sind, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12053470","since":"1995-01-01"} -->
@@ -327,9 +329,10 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer die Tabakwaren entzogen hat. D
 (2) Die Tabakwaren sind unverzüglich in das Steuerlager oder den Tabakwarenverwendungsbetrieb zu verbringen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40047867","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40101025","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
-8. Verbringen außerhalb des Steueraussetzungsverfahrens Bezug zu gewerblichen Zwecken
+**8. Verbringen außerhalb des Steueraussetzungsverfahrens**
+**Bezug zu gewerblichen Zwecken**
 § 27. (1) Werden Tabakwaren aus dem freien Verkehr eines Mitgliedstaates zu gewerblichen Zwecken bezogen, entsteht die Steuerschuld dadurch, daß der Bezieher
 - 1. die Tabakwaren im Steuergebiet in Empfang nimmt oder
 - 2. die außerhalb des Steuergebietes in Empfang genommenen Tabakwaren in das Steuergebiet verbringt oder verbringen läßt.
@@ -337,7 +340,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch eine Einrichtung des öffentli
 (2) Werden Tabakwaren aus dem freien Verkehr eines Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, daß sie erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet werden. Steuerschuldner ist, wer sie in Gewahrsame hält oder verwendet.
 (3) Wer Tabakwaren nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Zollamt Innsbruck zu erstatten.
 (4) In der Anzeige sind die Gattungen, die voraussichtlich benötigten Mengen der Tabakwaren und der Zweck anzugeben, für den sie bezogen, in Gewahrsame gehalten oder verwendet werden sollen; dabei ist auch anzugeben, ob gleichartige Tabakwaren des freien Verkehrs gehandelt, gelagert oder verwendet werden.
-(5) Der Steuerschuldner hat für die Tabakwaren, für die die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
+(5) Der Steuerschuldner hat für die Tabakwaren, für die die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig. Für die Anmeldung gilt § 12 Abs. 8 sinngemäß.
 (6) Für Personen oder Personenvereinigungen, die Tabakwaren an Letztverbraucher abgeben, ist es unzulässig, Tabakwaren aus dem freien Verkehr eines Mitgliedstaates zu gewerblichen Zwecken zu beziehen oder gemäß Abs. 2 in Gewahrsame zu halten oder zu verwenden.
 (7) (Anm.: aufgehoben durch BGBl. Nr. 427/1996)
 
@@ -394,7 +397,7 @@ Steuerschuldner ist der Bezieher. Der Bezug durch eine Einrichtung des öffentli
 (5) (Anm.: aufgehoben durch BGBl. Nr. 427/1996)
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40047871","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 31","id":"NOR40101026","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
 
 Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen
 Zwecken in andere Mitgliedstaaten oder Drittländer
@@ -403,7 +406,7 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 - b) unmittelbar in ein Drittland ausgeführt worden sind.
 (2) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn das Verfahren nach § 28a oder § 30 eingehalten, die Verbringung dem im Abs. 5 genannten Zollamt vorher angezeigt worden ist und der Berechtigte (Abs. 3) in den Fällen des Abs. 1 lit. a eine amtliche Bestätigung des anderen Mitgliedstaates darüber, dass die Tabakwaren dort ordnungsgemäß steuerlich erfasst worden sind, oder in den Fällen des Abs. 1 lit. b einen Nachweis des Ausgangs der Tabakwaren aus dem Zollgebiet vorlegt. Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen und wenn Steuerbelange dadurch nicht beeinträchtigt werden kann das Zollamt in Fällen, in denen Tabakwaren nicht unmittelbar in ein Drittland ausgeführt werden sollen, die Anwendung des Verfahrens nach § 23 dieses Bundesgesetzes jedoch nicht zumutbar ist, zulassen, dass nach Vorliegen eines Nachweises des Ausgangs der Tabakwaren aus dem Zollgebiet eine Erstattung oder Vergütung nach Abs. 1 lit. b gewährt wird.
 (3) Erstattungs- oder vergütungsberechtigt ist derjenige, auf dessen Rechnung die Tabakwaren in den anderen Mitgliedstaat verbracht oder in das Drittland ausgeführt wurden.
-(4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr der Tabakwaren folgenden Kalenderjahres zu stellen.
+(4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr der Tabakwaren folgenden Kalenderjahres zu stellen. Für die Anträge gilt § 12 Abs. 8 sinngemäß.
 (5) Die Erstattung oder Vergütung der Tabaksteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, dem Zollamt Innsbruck.
 
 ## § 32
