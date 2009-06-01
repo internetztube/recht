@@ -188,10 +188,10 @@ language_status: "official"
 § 33. Alle staatsanwaltschaftlichen Behörden sind berechtigt, zur Wahrnehmung ihrer Aufgaben in die gerichtlichen Akten Einsicht zu nehmen und Auskünfte über deren Inhalt einzuholen. In Beratungsprotokolle darf jedoch nur dann Einsicht genommen werden, wenn dies zur Prüfung einer behaupteten Gesetzesverletzung erforderlich ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40093888","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 34","id":"NOR40105176","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 Tagebuch
-§ 34. (1) Für jede Strafsache ist bei den Staatsanwaltschaften ein Tagebuch zu führen (§ 34a Abs. 2).
+§ 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften nach Maßgabe des § 34a ein Tagebuch geführt werden.
 (2) Die Gründe für die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sind in das Tagebuch einzutragen.
 (3) Von Strafanträgen, Anklageschriften, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften ist die Urschrift, von Berichten und Anordnungen von Zwangsmaßnahmen eine Ausfertigung dem Tagebuch anzuschließen. Die Ergebnisse der Hauptverhandlung sowie allfällige Rechtsmittelerklärungen sind im Tagebuch festzuhalten.
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
@@ -216,10 +216,11 @@ Tagebuch
 - 2. bei Daten, die von der Staatsanwaltschaft zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers.
 
 ## § 34c
-<!-- {"label":"§ 34c","id":"NOR40093890","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 34c","id":"NOR40105177","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Ermittlungsakt
-§ 34c. Sobald in einem Ermittlungsverfahren der Staatsanwaltschaft gemäß § 100 StPO berichtet wurde, hat die Staatsanwaltschaft einen Ermittlungsakt nach den Bestimmungen der DV-StAG anzulegen, es sei denn dass ein Verfahren gegen unbekannte Täter ohne weitere Ermittlungen gemäß § 197 Abs. 2 StPO unverzüglich abgebrochen wird. Dieser Ermittlungsakt ist im Fall von Anträgen gemäß § 101 Abs. 2 StPO, von Stellungnahmen im Verfahren über Beschwerden (§§ 88 und 89 StPO), auf Grund eines Einspruchs wegen Rechtsverletzung (§ 106 StPO), auf Einstellung des Verfahrens (§ 108 StPO) oder auf Fortführung des Verfahrens (§ 195 StPO) sowie mit Einbringen der Anklage dem Gericht zu übermitteln.
+**Ermittlungsakt**
+§ 34c. (1) Sobald in einem Ermittlungsverfahren der Staatsanwaltschaft gemäß § 100 StPO berichtet wurde, hat die Staatsanwaltschaft einen Ermittlungsakt nach den Bestimmungen der DV-StAG anzulegen, es sei denn, dass ein Verfahren ohne weitere Ermittlungen unverzüglich gemäß § 197 Abs. 2 oder 2a StPO abgebrochen oder gemäß §§ 190 bis 192 StPO eingestellt wird. Dieser Ermittlungsakt ist im Fall von Anträgen gemäß § 101 Abs. 2 StPO, von Stellungnahmen im Verfahren über Beschwerden (§§ 88 und 89 StPO), auf Grund eines Einspruchs wegen Rechtsverletzung (§ 106 StPO), auf Einstellung des Verfahrens (§ 108 StPO) oder auf Fortführung des Verfahrens (§ 195 StPO) sowie mit Einbringen der Anklage dem Gericht zu übermitteln.
+(2) Im Ermittlungsverfahren wegen Straftaten, für die im Hauptverfahren das Bezirksgericht zuständig wäre, kann von der Führung eines Ermittlungsaktes abgesehen werden. Ein Ermittlungsakt ist jedoch jedenfalls anzulegen, sobald ein Antrag an das Gericht oder Anklage (Strafantrag) eingebracht wird.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40093891","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
