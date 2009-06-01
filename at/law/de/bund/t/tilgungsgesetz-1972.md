@@ -49,20 +49,30 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (4) Andere Strafen als Freiheits- oder Geldstrafen und vorbeugende Maßnahmen haben unbeschadet der Z 3 des Abs. 1 auf das Ausmaß der Tilgungsfristen keinen Einfluß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40095521","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40105170","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **Tilgungsfrist bei mehreren Verurteilungen**
 § 4. (1) Wird jemand rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein.
 (2) Die Tilgungsfrist ist im Falle des Abs. 1 unter Zugrundelegung der Summe der in allen noch nicht getilgten Verurteilungen verhängten Strafen nach § 3 zu bestimmen, sie muß aber mindestens die nach § 3 bestimmte Einzelfrist, die am spätesten enden würde, um so viele Jahre übersteigen, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 (3) Verurteilungen, bei denen die verhängte Freiheits- oder Ersatzfreiheitsstrafe oder deren Summe einen Monat nicht übersteigt, bewirken keine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig werden ihre Tilgungsfristen durch andere Verurteilungen verlängert. Die Tilgung aller Verurteilungen tritt jedoch auch in diesem Fall nur gemeinsam ein (Abs. 1).
 (4) Die Tilgung der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches tritt unabhängig davon ein, ob andere Verurteilungen vorliegen. Eine solche Anordnung hindert weder die Tilgung anderer Verurteilungen, noch bewirkt sie eine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig wird die Tilgungsfrist einer solchen Anordnung durch andere Verurteilungen verlängert.
+(4a) Eine Verlängerung der Tilgungsfrist gemäß § 4a hindert weder die Tilgung anderer Verurteilungen, noch bewirkt sie eine Verlängerung der Tilgungsfrist anderer noch nicht getilgter Verurteilungen nach Abs. 2.
 (5) Verurteilungen, die zueinander im Verhältnis des § 265 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, stehen, gelten für die Tilgung nicht als gesonderte Verurteilungen. Die Tilgungsfrist ist unter Zugrundelegung der Summe der verhängten Strafen nach § 3 zu bestimmen. Das gleiche gilt für Verurteilungen, die wegen derselben Tat im Inland und im Ausland erfolgt sind.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12029052","since":"1974-01-01"} -->
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40105171","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Untilgbare Verurteilungen
-§ 5. Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
+**Tilgung von Verurteilungen wegen Sexualstraftaten**
+§ 4a. (1) Im Fall einer Verurteilung wegen einer strafbaren Handlung nach den §§ 201, 202, 205, 206, 207, 207a oder 207b StGB zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um das Einfache.
+(2) Im Fall einer Verurteilung wegen einer sonstigen im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer unbedingten Freiheitsstrafe oder im Fall einer Anordnung einer Unterbringung gemäß § 21 Abs. 1 StGB wegen einer solchen Tat verlängert sich die Tilgungsfrist (§ 3) um die Hälfte.
+(3) Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Verlängerung der Tilgung gemäß Abs. 1 oder 2 zu beenden ist. Ein solcher Antrag ist frühestens nach Ablauf der Tilgungsfrist nach § 3 zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40105172","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Untilgbare Verurteilungen**
+§ 5. (1) Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
+(2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40076236","since":"2006-01-01","amended_by":"BGBl. I Nr. 37/2006"} -->
@@ -89,12 +99,13 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Straftaten handelt, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, achtzehn Monate nicht übersteigt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12039010","since":"1998-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40105173","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Ausländische Verurteilungen
+**Ausländische Verurteilungen**
 § 7. (1) Ausländische Verurteilungen stehen tilgungsrechtlich inländischen Verurteilungen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 (2) Die Tilgungsfrist ausländischer Verurteilungen beginnt mit dem Tag, der sich ergibt, wenn man dem Tag ihrer Rechtskraft die Dauer der mit ihr ausgesprochenen Freiheits- oder Ersatzfreiheitsstrafe oder der Summe dieser Strafen hinzurechnet. Ist keine Freiheits- oder Ersatzfreiheitsstrafe verhängt worden, so beginnt die Tilgungsfrist mit Rechtskraft der Verurteilung.
 (3) Ausländische Verurteilungen gelten aber auch dann als getilgt, wenn sie nach dem Recht des Staates, in dem sie erfolgt sind, getilgt sind, sobald dies durch eine öffentliche Urkunde bescheinigt wird.
+(4) §§ 4a und 5 Abs. 2 gelten für ausländische Verurteilungen wegen solcher Taten sinngemäß. Abs. 3 gilt hingegen für derartige Verurteilungen nicht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12029055","since":"1974-01-01"} -->
