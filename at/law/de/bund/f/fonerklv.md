@@ -13,10 +13,17 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40105432","since":"2009-04-21","amended_by":"BGBl. II Nr. 113/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40105433","since":"2009-06-01","amended_by":"BGBl. II Nr. 113/2009"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
+(3) Die elektronische Übermittlung der Anmeldungen und Anträge nach
+- 1. §§ 10 Abs. 6, 39 Abs. 3, 46 Abs. 6, 49 Abs. 5, § 52 Abs. 8 und 54 Abs. 5 Alkoholsteuergesetz,
+- 2. §§ 10 Abs. 7, 16 Abs. 3, 23 Abs. 6, 29 Abs. 8 und 31 Abs. 4 Biersteuergesetz 1995,
+- 3. §§ 7 Abs. 7, 13 Abs. 3, 20 Abs. 7, 26 Abs. 8 und § 28 Abs. 5 Schaumweinsteuergesetz 1995,
+- 4. §§ 12 Abs. 8, 18 Abs. 3, 24 Abs. 6, 27 Abs. 5 und § 31 Abs. 4 Tabaksteuergesetz 1995,
+- 5. §§ 23 Abs. 9, 31 Abs. 3, 38 Abs. 6, 41 Abs. 5 und § 46 Abs. 5 Mineralölsteuergesetz 1995
+hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
