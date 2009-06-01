@@ -75,10 +75,10 @@ language_status: "official"
 (4) Soweit im Übrigen nichts anderes angeordnet ist, sind die Bestimmungen der Zivilprozessordnung über Bevollmächtigte sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40057976","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40105197","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Verfahrenshilfe
-§ 7. (1) Die Bestimmungen der Zivilprozessordnung über die Verfahrenshilfe sind sinngemäß anzuwenden. Der Beschluss über die Bewilligung der Verfahrenshilfe ist nur jener Partei, die sie beantragt hat sowie dem Revisor zuzustellen. Nur diesen steht ein Rekurs oder eine Rekursbeantwortung zu.
+**Verfahrenshilfe und Prozessbegleitung**
+§ 7. (1) Die Bestimmungen der Zivilprozessordnung über die Verfahrenshilfe und die Prozessbegleitung sind sinngemäß anzuwenden. Der Beschluss über die Bewilligung der Verfahrenshilfe ist nur jener Partei, die sie beantragt hat sowie dem Revisor zuzustellen. Nur diesen steht ein Rekurs oder eine Rekursbeantwortung zu.
 (2) Beantragt eine Partei innerhalb einer verfahrensrechtlichen Notfrist oder einer für eine solche eingeräumten Verbesserungsfrist die Beigebung eines Rechtsanwalts im Wege der Verfahrenshilfe, so beginnt für sie die Frist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts und, wenn ein Schriftstück fristauslösend war, mit Zustellung auch dieses an den bestellten Rechtsanwalt neu zu laufen; der Bescheid ist durch das Gericht zuzustellen. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Rechtsanwalts abgewiesen, so beginnt die Frist mit dem Eintritt der Rechtskraft des abweisenden Beschlusses.
 
 ## § 8
@@ -108,6 +108,11 @@ Verfahrenshilfe
 (3) Anbringen müssen die Bezeichnung der Sache, Vor- und Familiennamen und Anschrift des Einschreiters, seines Vertreters sowie - soweit dies erforderlich ist - Namen und Anschriften der ihm bekannten anderen Parteien, in Personenstandssachen überdies auch Tag und Ort der Geburt sowie die Staatsangehörigkeit der Parteien enthalten.
 (4) Leidet das Anbringen an einem Form- oder Inhaltsmangel, der weitere Verfahrensschritte hindert, so hat es das Gericht nicht sogleich ab- oder zurückzuweisen, sondern erst für die Verbesserung zu sorgen. War bei dem Anbringen eine Frist einzuhalten, so ist die Partei unter Setzung einer angemessenen Frist aufzufordern, den Mangel zu verbessern. Die Aufforderung hat den Mangel zu bezeichnen und ist nachweislich zuzustellen.
 (5) Wird die gesetzte Frist eingehalten, so gilt das Anbringen als zum ursprünglichen Zeitpunkt eingebracht. Die für eine Notfrist eingeräumte Verbesserungsfrist kann nicht verlängert werden.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40105198","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+§ 10a. Die Bestimmungen der Zivilprozessordnung über die Geheimhaltung der Wohnanschrift von Parteien und Zeugen sind sinngemäß anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40046639","since":"2005-01-01"} -->
@@ -293,9 +298,9 @@ Verfahrenshilfe
 § 34. Wenn feststeht, dass einer Partei eine Geldleistung zusteht, die Erhebung der Höhe des Betrages jedoch nicht möglich ist oder mit unverhältnismäßigen Schwierigkeiten verbunden wäre, so kann das Gericht auf Antrag oder von Amts wegen auch unter Abstandnahme von der Aufnahme angebotener Beweise die Höhe des Betrages nach freier Überzeugung festsetzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40105096","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40105199","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-§ 35. Soweit nichts anderes angeordnet ist, sind die Bestimmungen der Zivilprozessordnung über die Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bei der Beweisaufnahme, über die Beweisaufnahme durch einen ersuchten oder beauftragten Richter, über die Beweisaufnahme im Ausland und über die einzelnen Beweismittel mit Ausnahme der Bestimmungen über die Gemeinschaftlichkeit der Beweise, die Fortsetzung des Verfahrens ohne Rücksicht auf die ausstehende Beweisaufnahme sowie die eidliche Vernehmung eines Zeugen oder einer Partei sinngemäß anzuwenden.
+§ 35. Soweit nichts anderes angeordnet ist, sind die Bestimmungen der Zivilprozessordnung über die Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bei der Beweisaufnahme, über die Beweisaufnahme durch einen ersuchten oder beauftragten Richter, über die abgesonderte Vernehmung von Parteien oder Zeugen, über die Vernehmung minderjähriger Personen, über die Beweisaufnahme im Ausland und über die einzelnen Beweismittel mit Ausnahme der Bestimmungen über die Gemeinschaftlichkeit der Beweise, die Fortsetzung des Verfahrens ohne Rücksicht auf die ausstehende Beweisaufnahme sowie die eidliche Vernehmung eines Zeugen oder einer Partei sinngemäß anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40046664","since":"2005-01-01"} -->
