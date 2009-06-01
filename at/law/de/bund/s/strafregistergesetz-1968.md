@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Führung des Strafregisters obliegt der Bundespolizeidirektion Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095518","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40105183","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 **Gegenstand der Aufnahme in das Strafregister**
 § 2. (1) In das Strafregister sind aufzunehmen:
@@ -42,7 +42,10 @@ language_status: "official"
   - l) das endgültige Absehen von der Verhängung einer Strafe;
   - m) die Tilgung einer Verurteilung;
 - 5. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Mitteilungen darüber, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen worden sind oder nicht mehr vollzogen werden dürfen;
-- 6. alle sich auf in das Strafregister aufgenommene Verurteilungen durch ausländische Strafgerichte beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe, die den in Z 4 und 5 genannten Entschließungen, Entscheidungen und Mitteilungen gleichstehen.
+- 6. alle sich auf in das Strafregister aufgenommene Verurteilungen durch ausländische Strafgerichte beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe, die den in Z 4 und 5 genannten Entschließungen, Entscheidungen und Mitteilungen gleichstehen;
+- 7. die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB sowie Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden;
+- 8. rechtskräftige Tätigkeitsverbote gemäß § 220b StGB gemeinsam mit Daten gemäß § 3 Abs. 2 Z 1 bis 3.
+(1a) Verurteilungen wegen einer strafbaren Handlungen gegen die sexuelle Integrität und Selbstbestimmung, die nach Z 1 bis 3 in das Strafregister aufgenommen wurden, sind für Zwecke der Beauskunftung nach § 9a gesondert zu kennzeichnen.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes gelten folgende Verurteilungen als getilgt und sind in das Strafregister nicht aufzunehmen:
 - a) alle vor dem 27. April 1945 erfolgten Verurteilungen durch inländische oder ausländische Strafgerichte, sofern sie nicht auf Todesstrafe oder lebenslange Freiheitsstrafe lauten;
 - b) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Strafgerichte zu nicht mehr als fünf Jahren Freiheitsstrafe;
@@ -70,13 +73,14 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (5) Die näheren Vorschriften über die Form der Strafkarten sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12027816","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 4","id":"NOR40105185","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Sonstige Mitteilungen
-§ 4. (1) Die sich auf eine der in den Z. 1 bis 3 des § 2 Abs. 1 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und rechtskräftigen Entscheidungen inländischer Strafgerichte sind der Bundespolizeidirektion Wien von dem Gerichte mitzuteilen, das den Verurteilten davon zu verständigen hat. In der Mitteilung ist die Verurteilung anzugeben, auf die sich die Entschließung oder Entscheidung bezieht. Die näheren Vorschriften über die äußere Form dieser Mitteilungen sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
-(2) Der Umstand, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen werden dürfen (§ 2 Abs. 1 Z. 5), ist der Bundespolizeidirektion Wien durch das Gericht, das in erster Instanz erkannt hat, mitzuteilen. Liegt in den Fällen einer Verurteilung im Sinne des § 6 Abs. 4 des Tilgungsgesetzes 1972, BGBl. Nr. 68, zu einer nicht bedingt nachgesehenen Freiheitsstrafe oder zu einer ganz oder zum Teil bedingt nachgesehenen Freiheitsstrafe, deren Nachsicht widerrufen worden ist, der Zeitpunkt der Entlassung aus der Freiheitsstrafe vor dem im ersten Satz angegebenen Zeitpunkt, so ist auch diese Entlassung mitzuteilen.
+**Sonstige Mitteilungen**
+§ 4. (1) Die sich auf eine der in den Z 1 bis 3 des § 2 Abs. 1 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und rechtskräftigen Entscheidungen inländischer Strafgerichte sind der Bundespolizeidirektion Wien von dem Gerichte mitzuteilen, das den Verurteilten davon zu verständigen hat. In der Mitteilung ist die Verurteilung anzugeben, auf die sich die Entschließung oder Entscheidung bezieht. Die näheren Vorschriften über die äußere Form dieser Mitteilungen sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
+(2) Der Umstand, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen werden dürfen (§ 2 Abs. 1 Z 5), ist der Bundespolizeidirektion Wien durch das Gericht, das in erster Instanz erkannt hat, mitzuteilen. Liegt in den Fällen einer Verurteilung im Sinne des § 6 Abs. 4 des Tilgungsgesetzes 1972, BGBl. Nr. 68, zu einer nicht bedingt nachgesehenen Freiheitsstrafe oder zu einer ganz oder zum Teil bedingt nachgesehenen Freiheitsstrafe, deren Nachsicht widerrufen worden ist, der Zeitpunkt der Entlassung aus der Freiheitsstrafe vor dem im ersten Satz angegebenen Zeitpunkt, so ist auch diese Entlassung mitzuteilen.
 (3) Die Verurteilungen und die sich auf Verurteilungen beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe sind der Bundespolizeidirektion Wien von allen inländischen Behörden und Ämtern mitzuteilen, die hievon Kenntnis erlangen, falls ihnen nicht bekannt ist, daß der Bundespolizeidirektion Wien bereits eine entsprechende Mitteilung zugegangen ist.
 (4) Erlangen inländische Behörden oder Ämter Kenntnis vom Ableben einer Person, deren Verurteilung in das Strafregister aufzunehmen war, so haben sie hievon der Bundespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
+(5) Die Gerichte haben der Bundespolizeidirektion Wien die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB, Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlungen gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden, rechtskräftige Tätigkeitsverbote und ihre Dauer gemäß § 220b StGB sowie Beschlüsse, mit denen die Verlängerung der Tilgungsfrist beendet oder die Tilgbarkeit ausgesprochen wird (§§ 4a Abs. 3 und 5 Abs. 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68), für die Aufnahme in das Strafregister zu übermitteln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12027817","since":"1968-10-01"} -->
@@ -109,39 +113,39 @@ Sonstige Mitteilungen
 (3) Wird einem Antrag gemäß Abs. 1 ganz oder teilweise Folge gegeben, so ist das Strafregister zu berichtigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40060662","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40105186","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Strafregisterauskünfte
-§ 9. (1) Von den in anderen Bundesgesetzen und in zwischenstaatlichen Vereinbarungen vorgesehenen Fällen abgesehen, hat die Bundespolizeidirektion Wien über Verlangen kostenfrei aus dem Strafregister Auskunft zu erteilen:
+**Strafregisterauskünfte**
+§ 9. (1) Von den in anderen Bundesgesetzen und in zwischenstaatlichen Vereinbarungen vorgesehenen Fällen abgesehen, hat die Bundespolizeidirektion Wien über Verlangen kostenfrei aus dem Strafregister Auskunft über die gemäß § 2 Abs. 1 Z 1 bis 6 aufgenommenen Daten zu erteilen:
 - 1. allen inländischen Behörden, den Dienststellen der Bundespolizei sowie hinsichtlich der Angehörigen des Bundesheeres auch den militärischen Kommanden,
 - 2. allen ausländischen Behörden, sofern Gegenseitigkeit besteht.
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12036667","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 10","id":"NOR40105188","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Strafregisterbescheinigungen
-§ 10. (1) Die Bürgermeister, in Orten, für welche Bundespolizeibehörden bestehen, diese, sowie die österreichischen Vertretungsbehörden im Ausland haben auf Antrag auf Grund der bei der Bundespolizeidirektion Wien gesammelten Unterlagen Bescheinigungen über die im Strafregister enthaltenen Verurteilungen des Antragstellers oder darüber auszustellen, daß das Strafregister keine solche Verurteilung enthält (Strafregisterbescheinigungen).
+**Strafregisterbescheinigungen**
+§ 10. (1) Die Bürgermeister, in Orten, für welche Bundespolizeibehörden bestehen, diese, sowie die österreichischen Vertretungsbehörden im Ausland haben auf Antrag auf Grund der bei der Bundespolizeidirektion Wien gesammelten Unterlagen Bescheinigungen über die im Strafregister enthaltenen Verurteilungen des Antragstellers mit Ausnahme von Daten gemäß § 2 Abs. 1 Z 7 und 8 oder darüber auszustellen, daß das Strafregister keine solche Verurteilung enthält (Strafregisterbescheinigungen).
 (2) Die örtliche Zuständigkeit zur Ausstellung dieser Bescheinigungen richtet sich nach dem Aufenthaltsort des Antragstellers.
 (3) Der Antrag ist abzulehnen, wenn sich der Antragsteller über seine Person nicht auszuweisen vermag. Der Antrag ist weiters abzulehnen, wenn nach dem Antragsteller zum Zwecke der Aufenthaltsermittlung, Verhaftung oder Festnahme gefahndet wird.
 (4) Wird ein Antrag durch den Bürgermeister oder die Bundespolizeibehörde abgelehnt, so hat in letzter Instanz die Sicherheitsdirektion zu entscheiden.
 (5) Wo in bestehenden bundesgesetzlichen Vorschriften von Sitten-, Leumunds- oder Führungszeugnissen die Rede ist, treten an deren Stelle die in Abs. 1 genannten Bescheinigungen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12027823","since":"1972-07-01","amended_by":"BGBl. Nr. 101/1972"} -->
+<!-- {"label":"§ 11","id":"NOR40105189","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen
-§ 11. (1) Die Verurteilungen einer Person und die sich darauf beziehenden Entschließungen, Entscheidungen und Verfügungen (§ 2) dürfen in Auskünfte oder Bescheinigungen im Sinne der §§ 9 und 10 nicht mehr aufgenommen werden, wenn seit dem Tode dieser Person fünf Jahre verstrichen sind oder diese Person das 90. Lebensjahr vollendet hat.
-(2) Die in anderen Gesetzen bestehenden Verbote, bestimmte Verurteilungen in Auskünfte oder Bescheinigungen im Sinne der §§ 9 und 10 aufzunehmen, bleiben unberührt.
+**Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen**
+§ 11. (1) Die Verurteilungen einer Person und die sich darauf beziehenden Entschließungen, Entscheidungen und Verfügungen (§ 2) dürfen in Auskünfte oder Bescheinigungen im Sinne der §§ 9, 9a und 10 nicht mehr aufgenommen werden, wenn seit dem Tode dieser Person fünf Jahre verstrichen sind oder diese Person das 90. Lebensjahr vollendet hat.
+(2) Die in anderen Gesetzen bestehenden Verbote, bestimmte Verurteilungen in Auskünfte oder Bescheinigungen im Sinne der §§ 9, 9a und 10 aufzunehmen, bleiben unberührt.
 (3) Tilgungen ausländischer Verurteilungen nach dem Recht des Staates, in dem die Verurteilung erfolgt ist, sind in Auskünften und Bescheinigungen zu berücksichtigen, sobald die Tilgung der Bundespolizeidirektion Wien mit einer öffentlichen Urkunde mitgeteilt worden ist.
 (4) Sind im Strafregister keine oder nur solche Verurteilungen enthalten, die in die Auskunft bzw. Bescheinigung nicht aufgenommen werden dürfen, so hat die Auskunft bzw. Bescheinigung zu lauten:
-"Im Strafregister scheint keine Verurteilung auf."
+“Im Strafregister scheint keine Verurteilung auf.”
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12039007","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40105190","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Löschung von Strafregisterdaten
-§ 12. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen.
+**Löschung von Strafregisterdaten**
+§ 12. Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB bestimmt sich nach deren vom Gericht verfügten Dauer.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12027826","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
@@ -149,11 +153,10 @@ Löschung von Strafregisterdaten
 § 13. Die Bundespolizeidirektion Wien hat innerhalb der ersten sechs Monate jedes Kalenderjahres dem Österreichischen Statistischen Zentralamt die zur Erstellung der Kriminalstatistik erforderlichen Daten des Strafregisters bekanntzugeben.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12027827","since":"1975-01-01","amended_by":"BGBl. Nr. 797/1974"} -->
+<!-- {"label":"§ 13a","id":"NOR40105191","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Bekanntgabe von Strafregisterdaten zu wissenschaftlichen
-Zwecken
-§ 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9 und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
+**Bekanntgabe von Strafregisterdaten zu wissenschaftlichen Zwecken**
+§ 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9, 9a und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40105192","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -169,6 +172,12 @@ Zwecken
 (4) §2 Abs.3 in der Fassung des Bundesgesetzes, BGBl.I Nr.112/2007 tritt am 1.Jänner 2008 in Kraft.
 (5) Die §§2 Abs.1 Z6 bis 8, 2 Abs.1a, 4 Abs.5, 9 Abs.1, 10 Abs.1, 11 Abs.1 und 2, 12, 13a und 14a in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Juni 2009 in Kraft.
 (6) Die §§3 Abs.2a und 9a in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Dezember 2009 in Kraft.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40105193","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Übergangsbestimmung**
+§ 14a. Die Bundespolizeidirektion Wien ist ermächtigt, mit Inkrafttreten dieses Bundesgesetzes (§ 14 Abs. 6) Mitteilungen gemäß § 4 Abs. 5 nachträglich zu erfassen und Kennzeichnungen gemäß § 2 Abs. 1a vorzunehmen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12027829","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
