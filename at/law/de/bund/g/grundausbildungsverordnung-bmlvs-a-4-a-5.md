@@ -13,20 +13,20 @@ language_status: "official"
 # Grundausbildungsverordnung BMLVS – A 4/A 5
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40090945","since":"2007-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40105746","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Anwendungsbereich
+**Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe A 4 für
 - 1. den Verwaltungsdienst,
 - 2. den technischen Dienst und
 - 3. die sonstigen Verwendungen,
-die Grundausbildung für die Verwendungsgruppe A 5 und die Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung.
+die Grundausbildung für die Verwendungsgruppe A 5 und die Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40090946","since":"2007-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40105747","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Ziele
-§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung auf einem Arbeitsplatz der Verwendungsgruppe A 4 und A 5 im Ressortbereich des Bundesministeriums für Landesverteidigung erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
+**Ziele**
+§ 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung auf einem Arbeitsplatz der Verwendungsgruppe A 4 und A 5 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
 - 1. Vermittlung des erforderlichen Grundlagenwissens im Bereich des Verfassungsrechtes und der Behördenorganisation, des Rechtes der Europäischen Union, des Verwaltungsverfahrensrechtes, und des Dienst- und Besoldungsrechtes der Bundesbediensteten und
 - 2. Erwerb des erforderlichen Grundlagen- und Spezialwissens in dem für den jeweiligen Bereich nach § 1 typischen Aufgabenfeld.
 
@@ -45,11 +45,11 @@ Ziele
 (4) Das Fachmodul dient der Vermittlung und Vertiefung des für den technischen Dienst erforderlichen Fachwissens und hat die in der Anlage 4 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Fachmodul A 4 – Technischer Dienst“) zu umfassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40090948","since":"2007-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40105748","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Ablauf der Grundausbildung (Prüfungsplan)
+**Ablauf der Grundausbildung (Prüfungsplan)**
 § 4. (1) Im Rahmen der Grundausbildung sind, sofern nicht ausdrücklich anderes bestimmt ist, alle Ausbildungsabschnitte (Module) zu absolvieren. Diese können in beliebiger Reihenfolge absolviert werden.
-(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
+(2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung und Sport heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
 (3) Nach positiver Absolvierung aller Module ist die Grundausbildung abgeschlossen. Die erforderlichen Kenntnisse der Lehrinhalte sind jedenfalls durch die positive Beurteilung der in der jeweiligen Prüfungsordnung angeführten Prüfungsfächer nachzuweisen. Über die Lehrinhalte des Einführungsmoduls sind keine Prüfungen abzulegen. In diesem Fall ist die erfolgreiche Teilnahme zu bestätigen.
 
 ## § 5
@@ -90,20 +90,20 @@ Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 2 ergibt sich aus den L
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40090952","since":"2007-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40105750","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Prüfungsorgane
+**Prüfungsorgane**
 § 8. (1) Die Prüfungskommission hat zu bestehen aus
-- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung als Vorsitzende oder als Vorsitzenden und
+- 1. der Leiterin oder dem Leiter der Zentralsektion in der Zentralstelle des Bundesministeriums für Landesverteidigung und Sport als Vorsitzende oder als Vorsitzenden und
 - 2. der erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamtinnen und Beamten der Verwendungsgruppe A 1 oder A 2 oder A 3 oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen in ihrem Fach anerkannten Personen für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsperiode um weitere Mitglieder zu ergänzen.
 (3) Der Prüfungssenat hat aus mindestens drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen. Bei Stimmengleichheit entscheidet die Stimme der Senatsvorsitzenden oder des Senatsvorsitzenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40090953","since":"2007-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40105751","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Facharbeiter-Aufstiegsausbildung
-§ 9. (1) Zur Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung sind nur jene Bedienstete zuzulassen, die zum Zeitpunkt der Dienstprüfung die jeweilige fachbezogene Tätigkeit nach Vollendung des 18. Lebensjahres bereits durch einen Zeitraum ausgeübt haben, der der Dauer der Lehrzeit für den betreffenden Lehrberuf entspricht.
+**Facharbeiter-Aufstiegsausbildung**
+§ 9. (1) Zur Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport sind nur jene Bedienstete zuzulassen, die zum Zeitpunkt der Dienstprüfung die jeweilige fachbezogene Tätigkeit nach Vollendung des 18. Lebensjahres bereits durch einen Zeitraum ausgeübt haben, der der Dauer der Lehrzeit für den betreffenden Lehrberuf entspricht.
 (2) Die Facharbeiter-Aufstiegsausbildung hat zu umfassen:
 - 1. die in der Anlage 3 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Basismodul A 4 – Technischer Dienst“, „Basismodul A 5“) und
 - 2. eine Prüfung aus dem der fachlichen Tätigkeit der oder des betreffenden Bediensteten entsprechenden Lehrberufes oder gleichwertigen Fachgebietes.
@@ -114,26 +114,27 @@ mündlichen Prüfungsteil abzulegen. Der mündliche Prüfungsteil gibt den Aussc
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40103100","since":"2009-01-01","amended_by":"BGBl. II Nr. 467/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40105752","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Anrechnung auf die Grundausbildung
-§ 10. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Juli 2006 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
+**Anrechnung auf die Grundausbildung**
+§ 10. (1) Bedienstete der Verwendungen nach § 1, die vor dem 1. Juli 2006 in ein Dienstverhältnis im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport aufgenommen wurden, sind von der Absolvierung des Einführungsmoduls befreit.
 (2) Als erfolgreicher Abschluss des Einführungsmoduls gilt jedenfalls der erfolgreiche Abschluss
-- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung,
-- 2. des Fachhochschul-Diplomstudienganges „Militärische Führung“ und
-- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung.
+- 1. einer Grundausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport,
+- 2. des Fachhochschul-Bachelorstudienganges „Militärische Führung“ und
+- 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
 (3) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffiziersausbildung) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
 (4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffiziersausbildung) in der Verwendung Technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des technischen Dienstes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40090955","since":"2007-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40105753","since":"2009-06-01","amended_by":"BGBl. II Nr. 161/2009"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 11. (1) Der erfolgreiche Abschluss der Grundausbildung
 - 1. nach der Verordnung der Bundesregierung über die Grundausbildung für die Verwendungsgruppe D und P3 und über die Facharbeiter-Aufstiegsausbildung, BGBl. Nr. 519/1979, sowie
 - 2. nach der Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung, BGBl. II Nr. 522/2003,
 gilt als erfolgreicher Abschluss der Grundausbildung nach dieser Verordnung.
 (2) Auf Grundausbildungen für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung, die bis zum Ablauf des 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung, BGBl. II Nr. 522/2003, anzuwenden.
+(3) Auf Personen, die die Truppenoffiziersausbildung vor dem 1. Jänner 2008 begonnen haben, ist § 10 Abs. 2 in der bis zum Ablauf des 31. Mai 2009 geltenden Fassung anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40105754","since":"2009-05-27","amended_by":"BGBl. II Nr. 161/2009"} -->
