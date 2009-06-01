@@ -13,7 +13,7 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073641","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40105126","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
 § 1. Das Gericht hat nachstehende Beträge von Amts wegen einzubringen:
 - 1. Gerichts- und Justizverwaltungsgebühren;
@@ -26,14 +26,13 @@ language_status: "official"
   - c) die Gebühren der Zeugen, Sachverständigen, Dolmetsche und Beisitzer,
   - d) die Einschaltungskosten,
   - e) die anläßlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten, mit Ausnahme der Belohnung des Verwahrers,
-  - f) die einer Partei auf Grund der ihr bewilligten Verfahrenshilfe ersetzten Reisekosten;
-- 6. die auf Grund besonderer Vorschriften aus Anlaß eines
-gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Beträge, insbesondere
+  - f) die einer Partei auf Grund der ihr bewilligten Verfahrenshilfe ersetzten Reisekosten,
+  - g) der gemäß § 73b Abs. 2 ZPO bestimmte Betrag an Kosten der psychosozialen Prozessbegleitung;
+- 6. die auf Grund besonderer Vorschriften aus Anlaß eines gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Beträge, insbesondere
   - a) die Belohnung des gerichtlichen Zwangsverwalters und die ihm rechtskräftig auferlegten Ersätze sowie die Belohnung des gerichtlich bestellten Verwahrers,
   - b) die gerichtlich bestimmten Gebühren der Notare für ihre Amtshandlungen, sofern der Notar um ihre Einhebung ersucht,
   - c) die Kosten der durch einen gerichtlich bestellten Revisor vorgenommenen Revision von Erwerbs- und Wirtschaftsgenossenschaften;
-- 7. in bürgerlichen Rechtssachen die Kosten, die von einer
-ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
+- 7. in bürgerlichen Rechtssachen die Kosten, die von einer ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechtshilfeersuchens getragen wurden, auch wenn sie der ersuchten Behörde nicht zu ersetzen sind, sofern sich diese Kosten aus den in Erledigung des Ersuchens übersendeten Akten ergeben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40023294","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
