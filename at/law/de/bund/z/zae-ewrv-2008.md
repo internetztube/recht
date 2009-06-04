@@ -13,12 +13,12 @@ language_status: "official"
 # Zahnärzte-EWR-Qualifikationsnachweis-Verordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099043","since":"2007-10-20"} -->
+<!-- {"label":"§ 1","id":"NOR40105770","since":"2009-06-04","amended_by":"BGBl. II Nr. 166/2009"} -->
 
-1. Abschnitt
-Umsetzung von Gemeinschaftsrecht
+**1. Abschnitt**
+**Umsetzung von Gemeinschaftsrecht**
 § 1. (1) Durch diese Verordnung werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005, S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006, S. 141, sowie
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estlands, Zyperns, Lettlands, Litauens, Ungarns, Maltas, Polens, Sloweniens und der Slowakei als Vertragsparteien infolge ihre Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006, S. 30, BGBl. III Nr. 162/2006,
 in österreichisches Recht umgesetzt.
 
@@ -81,6 +81,15 @@ begonnen wurde,
 - 3. eine Bescheinigung der gleichen Behörde darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten des/der Zahnarztes/Zahnärztin in Slowenien ausgeübt hat
 (Artikel 23 Abs. 5 Richtlinie 2005/36/EG).
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40105771","since":"2009-06-04","amended_by":"BGBl. II Nr. 166/2009"} -->
+
+**Erworbene Rechte für zahnärztliche Ausbildungsnachweise – Weitermigration**
+§ 6a. Als zahnärztliche Qualifikationsnachweise sind von der ehemaligen Sowjetunion bzw. vom ehemaligen Jugoslawien ausgestellte zahnärztliche Ausbildungsnachweise gemäß §§ 5 bzw. 6 anzuerkennen, sofern
+- 1. sie in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft nach den entsprechenden Bestimmungen der Artikel 23 Abs. 4 bzw. 5 der Richtlinie 2005/36/EG anerkannt wurden und
+- 2. eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang im Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft tatsächlich und rechtmäßig Tätigkeiten des/der Zahnarztes/Zahnärztin ausgeübt hat
+(Artikel 23 Abs. 1 in Verbindung mit Artikel 23 Abs. 4 bzw. 5 Richtlinie 2005/36/EG).
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40099049","since":"2007-10-20"} -->
 
@@ -129,21 +138,30 @@ begonnen wurde,
 - 2. berechtigt ist, diese Tätigkeit unter denselben Bedingungen auszuüben wie die Inhaber/Inhaberinnen des in der Anlage für Rumänien angeführten Ausbildungsnachweises
 (Artikel 37 Abs. 1 Richtlinie 2005/36/EG).
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40099053","since":"2007-10-20"} -->
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40105773","since":"2009-06-04","amended_by":"BGBl. II Nr. 166/2009"} -->
 
-4. Abschnitt
-Allgemeines Anerkennungssystem
-Anerkennung bei Nichterfüllen der Berufspraxis
-§ 11. Als zahnärztliche Qualifikationsnachweise sind zahnärztliche oder ärztliche Ausbildungsnachweise gemäß §§ 3 bis 10, deren Inhaber/Inhaberinnen nicht die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis erfüllen, nach Maßgabe des § 13 anzuerkennen (Artikel 10 lit. b Richtlinie 2005/36/EG).
+**Erworbene Rechte für ärztliche Ausbildungsnachweise – Weitermigration**
+§ 10a. Als zahnärztliche Qualifikationsnachweise sind von Italien, von Spanien, von der ehemaligen Tschechoslowakei bzw. von Rumänien ausgestellte ärztliche Ausbildungsnachweise gemäß §§ 7, 8, 9 bzw. 10 anzuerkennen, sofern
+- 1. sie in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft nach den entsprechenden Bestimmungen des Artikels 37 der Richtlinie 2005/36/EG anerkannt wurden und
+- 2. eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang im Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft tatsächlich und rechtmäßig Tätigkeiten des/der Zahnarztes/Zahnärztin ausgeübt hat
+(Artikel 23 Abs. 1 in Verbindung mit Artikel 37 Richtlinie 2005/36/EG).
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40105772","since":"2009-06-04","amended_by":"BGBl. II Nr. 166/2009"} -->
+
+**4. Abschnitt**
+**Allgemeines Anerkennungssystem**
+**Anerkennung bei Nichterfüllen der Berufspraxis**
+§ 11. Als zahnärztliche Qualifikationsnachweise sind zahnärztliche oder ärztliche Ausbildungsnachweise gemäß §§ 3 bis 10a, deren Inhaber/Inhaberinnen nicht die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis erfüllen, nach Maßgabe des § 13 anzuerkennen (Artikel 10 lit. b Richtlinie 2005/36/EG).
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40099054","since":"2007-10-20"} -->
+<!-- {"label":"§ 12","id":"NOR40105774","since":"2009-06-04","amended_by":"BGBl. II Nr. 166/2009"} -->
 
-Anerkennung von Drittlanddiplomen
-§ 12. (1) Als zahnärztliche Qualifikationsnachweise sind außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte zahnärztliche Ausbildungsnachweise, deren Inhaber/Inhaberinnen
+**Anerkennung von Drittlanddiplomen**
+§ 12. Als zahnärztliche Qualifikationsnachweise sind außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte zahnärztliche Ausbildungsnachweise, deren Inhaber/Inhaberinnen
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des zahnärztlichen Berufs berechtigt sind und
-- 3. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegen, dass sie drei Jahre den zahnärztlichen Beruf im Hoheitsgebiet dieses Staates ausgeübt haben,
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegen, dass sie drei Jahre den zahnärztlichen Beruf im Hoheitsgebiet dieses Staates ausgeübt haben,
 nach Maßgabe des § 13 anzuerkennen (Artikel 10 lit. g in Verbindung mit Artikel 3 Abs. 3 Richtlinie 2005/36/EG).
 
 ## § 13
@@ -180,192 +198,37 @@ wobei die von der betreffenden Person im Rahmen ihrer Berufspraxis erworbenen Ke
 § 16. Mit Inkrafttreten dieser Verordnung treten § 1 Abs. 1 Z 2 und 3, §§ 13 bis 17 sowie die Anlage E der Verordnung der Bundesministerin für Gesundheit und Frauen betreffend die ärztlichen und zahnärztlichen Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise aus dem Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft (EWR-Ärzte-ZahnärzteV 2004 – EWR-ÄZV 2004), BGBl. II Nr. 359, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40099059","since":"2007-10-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40105775","since":"2009-06-04","amended_by":"BGBl. II Nr. 166/2009"} -->
 
 **Anlage**
 **Zahnärztliche Ausbildungsnachweise gemäß Anhang V der Richtlinie 2005/36/EG**
 | Land | Ausbildungs-nachweis | Ausstellende Stelle | Zusätzliche Bescheinigung | Stichtag |
-| 1. | Belgien | Diploma van | - De universiteiten/ |
-| tandarts/ | Les universités |
-| Diplôme licencié | - De bevoegde |
-| en science | Examencommissie |
-| dentaire | van de Vlaamse | 28. Jänner 1980 |
-| Gemeenschap/Le |
-| Jury compétent |
-| d'enseignement de la |
-| Communauté |
-| française |
-| 2. | Bulgarien | Диплома за | Факултет по |
-| висше | дентална |
-| образование на | медицина към |
-| образователнок | Медицински |
-| валификацио | университет |
-| нна степен |
-| ‚Магистър‘по |
-| ‚Дентална | 1. Jänner 2007 |
-| мед-ицина‘ с |
-| професионална |
-| квалификация |
-| ‚Магистър |
-| лекар по |
-| дентална |
-| медицина‘ |
-| 3. | Dänemark | Bevis for | Tandlægehøjskolerne, | Autorisation som |
-| tandlægeeksa- | Sundhedsvidenskabe- | tandlæge, udstedt |
-| men | ligt | af Sundheds- | 28. Jänner 1980 |
-| (odontologisk | universitetsfakultet | styrelsen |
-| kandidateksa- |
-| men) |
-| 4. | Deutsch- | Zeugnis über die | Zuständige Behörden |
-| land | Zahnärztliche | 28. Jänner 1980 |
-| Prüfung |
-| 5. | Estland | Diplom | Tartu Ülikool | 1. Mai 2004 |
-| hambaarstitea- |
-| duse õppekava |
-| läbimise kohta |
-| 6. | Finnland | Hammaslääketie- | - Helsingin yliopisto/ | Terveydenhuol- |
-| teen | Helsingfors universitet | lon oikeusturva- |
-| lisensiaatin | - Oulun yliopisto | keskuksen |
-| tutkinto/ | - Turun yliopisto | päätös käytännön |
-| Odontologie | palvelun |
-| licentiatexamen | hyväksymisestä/ |
-| Beslut av | 1. Jänner 1994 |
-| Rättskyddscen- |
-| tralen för |
-| hälsovården om |
-| godkännande av |
-| praktisk |
-| tjänstgöring |
-| 7. | Frank- | Diplôme | Universités |
-| reich | d'Etat de docteur |
-| en chirurgie | 28. Jänner 1980 |
-| dentaire |
-| 8. | Griechen- | Πτυχίo | Παvεπιστήμιo | 1. Jänner 1981 |
-| land | Οδovτιατρικής |
-| 9. | Irland | - Bachelor in | - Universities |
-| Dental Science | - Royal College of |
-| (B.Dent.Sc.) | Surgeons in Ireland |
-| - Bachelor of |
-| Dental Surgery | 28. Jänner 1980 |
-| (BDS) |
-| - Licentiate in |
-| Dental Surgery |
-| (LDS) |
-| 10. | Island | Próf frá | Tannlæknadeild |
-| tannlæknadeild | Háskóla Íslands | 1. Jänner 1994 |
-| Háskóla Íslands |
-| 11. | Italien | Diploma di | Università | Diploma di |
-| laurea in | abilitazione |
-| Odontoiatria e | all'esercizio della | 28. Jänner 1980 |
-| Protesi Dentaria | professione di |
-| odontoiatra |
-| 12. | Lettland | Zobārsta diploms | Universitātes tipa | Rezidenta |
-| augstskola | diploms par |
-| zobārsta |
-| pēcdiploma |
-| izglītības |
-| programmas |
-| pabeigšanu, ko |
-| izsniedz |
-| universitātes |
-| tipa augstskola |
-| un „Sertifikāts“ – | 1. Mai 2004 |
-| kompetentas |
-| iestādes |
-| izsniegts |
-| dokuments, |
-| kas apliecina, ka |
-| persona ir |
-| nokārtojusi |
-| sertifikācijas |
-| eksāmenu |
-| zobārstniecībā |
-| 13. | Litauen | Aukštojo mokslo | Universitetas | Internatūros |
-| diplomas, | pažymėjimas, |
-| nurodantis | nurodantis |
-| suteiktą gydytojo | suteiktą |
-| odontologo | gydytojo | 1. Mai 2004 |
-| kvalifikaciją | odontologo |
-| profesinę |
-| kvalifikaciją |
-| 14. | Luxem- | Diplôme d'Etat | Jury d'examen d'Etat |
-| burg | de docteur en |
-| médecine | 28. Jänner 1980 |
-| dentaire |
-| 15. | Malta | Lawrja fil- | Universita`ta' Malta |
-| Kirurġija Dentali | 1. Mai 2004 |
-| 16. | Nieder- | Universitair | Faculteit |
-| lande | getuigschrift van | Tandheelkunde |
-| een met goed | 28. Jänner 1980 |
-| gevolg afgelegd |
-| tandartsexamen |
-| 17. | Norwegen | Master i | Odontologisk |
-| odontologi | universitetsfakultet | 1. Jänner 1994 |
-| 18. | Polen | Dyplom | - Akademia Medyczna, | Lekarsko – |
-| ukończenia | - Uniwersytet | Dentystyczny |
-| studiów | Medyczny, | Egzamin |
-| wyższych z | - Collegium Medicum | Państwowy | 1. Mai 2004 |
-| tytułem „lekarz | Uniwersytetu |
-| dentysta“ | Jagiellońskiego |
-| 19. | Portugal | Carta de curso de | - Faculdades |
-| licenciatura em | - Institutos Superiores |
-| medicina | 1. Jänner 1986 |
-| dentária |
-| 20. | Rumänien | Diplomă de | Universităţi |
-| licenţă de medic | 1. Jänner 2007 |
-| dentist |
-| 21. | Schweden | Tandläkar- | - Universitetet i Umeå | Endast för |
-| examen | - Universitetet i | examensbevis |
-| Göteborg | som erhållits |
-| - Karolinska Institutet | före den 1 juli |
-| - Malmö Högskola | 1995, ett | 1. Jänner 1994 |
-| utbildningsbevis |
-| som utfärdats av |
-| Socialstyrelsen |
-| 22. | Schweize- | Eidgenössisches | Eidgenössisches |
-| rische | Zahnarztdiplom/ | Departement des |
-| Eidgenos- | Diplôme fédérale | Innern/Départment |
-| senschaft | de médecin- | fédéral de l´intérieur/ | 1. Juni 2002 |
-| dentiste/Diploma | Dipartimento federale |
-| federale di | dell´interno |
-| medico-dentista |
-| 23. | Slowakei | Vysokoškolský | Vysoká škola |
-| diplom o udelení |
-| akademického |
-| titulu „doktor | 1. Mai 2004 |
-| zubného |
-| lekárstva“ |
-| („MDDr.“) |
-| 24. | Slowenien | Diploma, s | Univerza | Potrdilo o |
-| katero se | opravljenem |
-| podeljuje | strokovnem |
-| strokovni naslov | izpitu za poklic |
-| „doktor dentalne | zobozdravnik/ | 1. Mai 2004 |
-| medicine/dokto- | zobozdravnica |
-| rica dentalne |
-| medicine“ |
-| 25. | Spanien | Título de | El rector de una |
-| Licenciado en | universidad | 1. Jänner 1986 |
-| Odontología |
-| 26. | Tsche- | Diplom o | Lékařská fakulta | Vysvědčení o |
-| chische | ukončení studia | univerzity v České | státní rigorózní |
-| Republik | ve studijním | republice | zkoušce |
-| programu zubní |
-| lékařství (doktor | 1. Mai 2004 |
-| zubniho |
-| lékařství, |
-| MDDr.)) |
-| 27. | Ungarn | Fogorvos oklevél | Egyetem |
-| (doctor |
-| medicinae | 1. Mai 2004 |
-| dentariae, röv.: |
-| dr. med. dent.) |
-| 28. | Vereinig- | - Bachelor of | - Universities |
-| tes König- | Dental Surgery | - Royal Colleges |
-| reich | (BDS or |
-| B.Ch.D.) | 28. Jänner 1980 |
-| - Licentiate in |
-| Dental Surgery |
-| 29. | Zypern | Πιστοποιητικό | Οδοντιατρικό |
-| Εγγραφής | Συμβούλιο | 1. Mai 2004 |
-| Οδοντιάτρου |
+| 1. | Belgien | Diploma van tandarts/ Diplôme licencié en science dentaire | - De universiteiten/Les universités - De bevoegde Examencommissie van de Vlaamse Gemeenschap/Le Jury compétent d'enseignement de la Communauté française | 28. Jänner 1980 |
+| 2. | Bulgarien | Диплома за Висше образование на образователно- квалифика- ционна степен „Магистър“ по „Дентална медицина“ с профе-сионална квалификация „Магистър- лекар по дентална медицина“ | Университет | 1. Jänner 2007 |
+| 3. | Dänemark | Bevis for tandlægeek-samen (odontologisk-kandidateksa-men) | Tandlægehøjskolerne, Sundhedsvidenskabe-ligt universitetsfakultet | - Autorisation som tandlæge, udstedt af Sundhedsstyrel-sen - Tilladelse til Selvstændig virke som tandlæge | 28. Jänner 1980 |
+| 4. | Deutsch- land | Zeugnis über die Zahnärztliche Prüfung | Zuständige Behörden | 28. Jänner 1980 |
+| 5. | Estland | Diplom hambaarstitea-duse õppekava läbimise kohta | Tartu Ülikool | 1. Mai 2004 |
+| 6. | Finnland | Hammaslääketie- Teen Lisensiaatin tutkinto/ Odontologie licentiatexamen | - Helsingin yliopisto/ Helsingfors universitet - Oulun yliopisto - Turun yliopisto | Terveydenhuol- lon oikeusturva- keskuksen päätös käytännön palvelun hyväksymisestä/ Beslut av Rättskyddscen- tralen för hälsovården om godkännande av praktisk tjänstgöring | 1. Jänner 1994 |
+| 7. | Frank-reich | Diplôme d'Etat de docteur en chirurgie dentaire | Universités | 28. Jänner 1980 |
+| 8. | Griechen-land | Πτυχίo Οδovτιατρικής | Παvεπιστήμιo | 1. Jänner 1981 |
+| 9. | Irland | - Bachelor in Dental Science (B.Dent.Sc.) - Bachelor of Dental Surgery (BDS) - Licentiate in Dental Surgery (LDS) | - Universities - Royal College of Surgeons in Ireland | 28. Jänner 1980 |
+| 10. | Island | Próf frá Tannlæknadeild Háskóla Íslands | Tannlæknadeild Háskóla Íslands | 1. Jänner 1994 |
+| 11. | Italien | Diploma di laurea in Odontoiatria e Protesi Dentaria | Università | Diploma di Abilitazione all'esercizio della professione di odontoiatra | 28. Jänner 1980 |
+| 12. | Lettland | Zobārsta diploms | Universitātes tipa augstskola | Rezidenta diploms par zobārsta pēcdiploma izglītības programmas pabeigšanu, ko izsniedz universitātes tipa augstskola un „Sertifikāts“ – kompetentas iestādes izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu zobārstniecībā | 1. Mai 2004 |
+| 13. | Litauen | Aukštojo mokslo diplomas, nurodantis suteiktą gydytojo odontologo kvalifikaciją | Universitetas | Internatūros pažymėjimas, nurodantis suteiktą gydytojo odontologo profesinę kvalifikaciją | 1. Mai 2004 |
+| 14. | Luxem- burg | Diplôme d'Etat de docteur en médecine dentaire | Jury d'examen d'Etat | 28. Jänner 1980 |
+| 15. | Malta | Lawrja fil- Kirurġija Dentali | Universita`ta' Malta | 1. Mai 2004 |
+| 16. | Nieder-lande | Universitair getuigschrift van een met goed gevolg afgelegd tandartsexamen | Faculteit Tandheelkunde | 28. Jänner 1980 |
+| 17. | Norwegen | Master i odontologi | Odontologisk universitetsfakultet | 1. Jänner 1994 |
+| 18. | Polen | Dyplom Ukończenia Studiów wyższych z tytułem „lekarz dentysta“ | - Akademia Medyczna, - Uniwersytet Medyczny, - Collegium Medicum Uniwersytetu Jagiellońskiego | Lekarsko – Dentystyczny Egzamin Państwowy | 1. Mai 2004 |
+| 19. | Portugal | Carta de curso de licenciatura em medicina dentária | - Faculdades - Institutos Superiores | 1. Jänner 1986 |
+| 20. | Rumänien | Diplomă de licenţă de medic dentist | Universităţi | 1. Jänner 2007 |
+| 21. | Schweden | Tandläkar- examen | - Universitetet i Umeå - Universitetet i Göteborg - Karolinska Institutet - Malmö Högskola | Endast för Examensbevis som erhållits före den 1 juli 1995, ett Utbildningsbevis som utfärdats av Socialstyrelsen | 1. Jänner 1994 |
+| 22. | Schweize- rische Eidgenos- senschaft | Eidgenössisches Zahnarztdiplom/ Diplôme fédérale de médecin- dentiste/Diploma federale di medico-dentista | Eidgenössisches Departement des Innern/Départment fédéral de l´intérieur/ Dipartimento federale dell´interno | 1. Juni 2002 |
+| 23. | Slowakei | Vysokoškolský diplom o udelení akademického titulu „doktor zubného lekárstva“ („MDDr.“) | Vysoká škola | 1. Mai 2004 |
+| 24. | Slowenien | Diploma, s katero se podeljuje strokovni naslov „doktor dentalne medicine/dokto- rica dentalne medicine“ | Univerza | Potrdilo o Opravljenem Strokovnem izpitu za poklic zobozdravnik/ zobozdravnica | 1. Mai 2004 |
+| 25. | Spanien | Título de Licenciado en Odontología | El rector de una universidad | 1. Jänner 1986 |
+| 26. | Tsche-chische Republik | Diplom o ukončení studia ve studijním programu zubní lékařství (doktor zubniho lékařství, MDDr.)) | Lékařská fakulta univerzity v České republice | 1. Mai 2004 |
+| 27. | Ungarn | Fogorvos oklevél (doctor Medicinae dentariae, röv.: dr. med. dent.) | Egyetem | 1. Mai 2004 |
+| 28. | Vereinig-tes König- reich | - Bachelor of Dental Surgery (BDS or B.Ch.D.) - Licentiate in Dental Surgery | - Universities - Royal Colleges | 28. Jänner 1980 |
+| 29. | Zypern | Πιστοποιητικό Εγγραφής Οδοντιάτρου | Οδοντιατρικό Συμβούλιο | 1. Mai 2004 |
