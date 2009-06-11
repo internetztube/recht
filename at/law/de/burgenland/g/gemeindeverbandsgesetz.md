@@ -145,10 +145,11 @@ des Verbandsvorstandes für den durch ihre Stellung erforderlichen Mehraufwand, 
 (3) Die Bestellung des Verbandsobmannes und des Verbandsobmannstellvertreters sowie jede Änderung sind öffentlich kundzumachen. § 21 Abs. 1 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12003157","since":"1986-12-31"} -->
+<!-- {"label":"§ 11","id":"LBG40009300","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
 
-Geschäftsführung
-§ 11. Soweit durch dieses Gesetz nicht anderes bestimmt wird, ist die Geschäftsführung der Verbandsorgane unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 42, 44 Abs. 1 bis 5, 44 Abs. 6 erster Satz und 48 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Verbandsvorstand und an die Stelle des Bürgermeisters der Verbandsobmann. Für die von der Verbandsversammlung bzw. vom Verbandsvorstand zu fassenden Beschlüsse können in der Satzung strengere Erfordernisse festgelegt werden.
+**§ 11**
+**Geschäftsführung**
+Soweit durch dieses Gesetz nicht anderes bestimmt wird, ist die Geschäftsführung der Verbandsorgane unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 43, § 45 Abs. 1 bis 5, § 45 Abs. 6 erster Satz und § 49 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Verbandsvorstand und an die Stelle des Bürgermeisters der Verbandsobmann. Für die von der Verbandsversammlung bzw. vom Verbandsvorstand zu fassenden Beschlüsse können in der Satzung strengere Erfordernisse festgelegt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12003158","since":"1986-12-31"} -->
@@ -238,31 +239,35 @@ zu erfolgen.
 (2) Für die Auflösung des Gemeindeverbandes gelten die Bestimmungen des § 17 Abs. 1 lit. b und Abs. 3 sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12003167","since":"1986-12-31"} -->
+<!-- {"label":"§ 21","id":"LBG40009301","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
 
-4. Abschnitt
-Gemeinsame Bestimmungen
-Kundmachung von Verordnungen
-§ 21. (1) Verordnungen gemäß §§ 4 Abs. 4, 17 Abs. 1 lit. b und Abs. 2, 18 Abs. 1 und 20 sind von den Bürgermeistern der beteiligten Gemeinden durch Anschlag an der Amtstafel bekanntzumachen. Die Dauer des Anschlages hat zwei Wochen zu betragen.
-(2) Verordnungen des Gemeindeverbandes sind vom Verbandsobmann an der Amtstafel des Sitzes des Gemeindeverbandes gemäß § 75 Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965 in der jeweils geltenden Fassung, kundzumachen und von den Bürgermeistern der verbandsangehörigen Gemeinden durch Anschlag an der Amtstafel bekanntzumachen. Abs. 1 letzter Satz gilt sinngemäß.
+**4. Abschnitt**
+**Gemeinsame Bestimmungen**
+**§ 21**
+**Kundmachung von Verordnungen**
+(1) Verordnungen gemäß §§ 4 Abs. 4, 17 Abs. 1 lit. b und Abs. 2, 18 Abs. 1 und 20 sind von den Bürgermeistern der beteiligten Gemeinden durch Anschlag an der Amtstafel bekanntzumachen. Die Dauer des Anschlages hat zwei Wochen zu betragen.
+(2) Verordnungen des Gemeindeverbandes sind vom Verbandsobmann an der Amtstafel des Sitzes des Gemeindeverbandes § 82 Burgenländische Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, kundzumachen und von den Bürgermeistern der verbandsangehörigen Gemeinden durch Anschlag an der Amtstafel bekanntzumachen. Abs. 1 letzter Satz gilt sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12003168","since":"1986-12-31"} -->
+<!-- {"label":"§ 22","id":"LBG40009302","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
 
-Vorstellung
-§ 22. Wer durch einen Bescheid des Verbandsvorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Zustellung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung an die Aufsichtsbehörde erheben. Die Bestimmungen des § 77 Abs. 2 bis 6 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 in der jeweils geltenden Fassung, gelten hiebei sinngemäß. Die Vorstellung ist beim Gemeindeverband einzubringen.
+**§ 22**
+**Vorstellung**
+Wer durch einen Bescheid des Verbandsvorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Zustellung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung an die Aufsichtsbehörde erheben. Die Bestimmungen des § 84 Abs. 4 bis 6 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, gelten hiebei sinngemäß. Die Vorstellung ist beim Gemeindeverband einzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12003169","since":"1986-12-31"} -->
+<!-- {"label":"§ 23","id":"LBG40009303","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
 
-Haushaltsführung
-§ 23. Soweit durch dieses Gesetz nicht anderes bestimmt wird, gelten für die Haushaltsführung des Gemeindeverbandes die Bestimmungen des IV. Hauptstückes der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 in der jeweils geltenden Fassung, sinngemäß.
+**§ 23**
+**Haushaltsführung**
+Soweit durch dieses Gesetz nicht anderes bestimmt wird, gelten für die Haushaltsführung des Gemeindeverbandes die Bestimmungen des 4. Hauptstücks der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12003170","since":"1986-12-31"} -->
+<!-- {"label":"§ 24","id":"LBG40009304","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
 
-Aufsicht
-§ 24. Der Gemeindeverband unterliegt - soweit er Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde aus dem Bereich der Landesvollziehung besorgt - der Aufsicht der Landesregierung. Die Vorschriften des VI. Hauptstückes der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 in der jeweils geltenden Fassung, sind dabei sinngemäß anzuwenden.
+**§ 24**
+**Aufsicht**
+Der Gemeindeverband unterliegt - soweit er Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde aus dem Bereich der Landesvollziehung besorgt - der Aufsicht der Landesregierung. Die Vorschriften des 6. Hauptstücks der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, sind dabei sinngemäß anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12003171","since":"1986-12-31"} -->
