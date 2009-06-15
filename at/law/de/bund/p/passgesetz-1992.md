@@ -101,7 +101,7 @@ language_status: "official"
 § 7. Reisepässe werden auf Antrag oder, wenn der Reisepaß für einen Auslandsaufenthalt zur Besorgung von Angelegenheiten des Bundes, der Länder oder sonstiger öffentlich-rechtlicher Körperschaften benötigt wird, von Amts wegen ausgestellt. Das gleiche gilt für die Erweiterung des Geltungsbereiches und die Änderung von Reisepässen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40104175","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40105904","since":"2009-06-15","amended_by":"BGBl. I Nr. 48/2009"} -->
 
 **Paßausstellung für Minderjährige**
 § 8. (1) Mündige Minderjährige können die Ausstellung eines Reisepasses selbst beantragen. Die Ausstellung bedarf in solchen Fällen der Zustimmung des gesetzlichen Vertreters; diese ist vom Antragsteller nachzuweisen und gilt für alle Verfahrenshandlungen.
@@ -110,16 +110,13 @@ language_status: "official"
 - 2. eine Person, der die Pflege und Erziehung des Minderjährigen zusteht, dem Antrag widerspricht.
 (3) Abs. 1 und 2 gelten auch für die Erweiterung des Geltungsbereiches von Reisepässen Minderjähriger.
 (4) Bestehen hinsichtlich der gesetzlichen Vertretung begründete Zweifel, so ist diese von demjenigen nachzuweisen, der behauptet, gesetzlicher Vertreter zu sein. In den Fällen des Abs. 2 Z 2 ist der Nachweis des Rechts zur Pflege und Erziehung von der widersprechenden Person zu erbringen.
-(5) In einer Verordnung gemäß § 3 Abs. 2 kann vorgesehen werden, dass für Minderjährige bis zur Vollendung des 12. Lebensjahres Reisepässe ausgestellt werden, die über keine Datenträger gemäß § 3 Abs. 5 verfügen.
+(5) Für Minderjährige bis zur Vollendung des 12. Lebensjahres sind Reisepässe ohne Papillarlinienabdrücke auszustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40104176","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40105905","since":"2009-06-15"} -->
 
-**Miteintragung von Minderjährigen**
-§ 9. (1) Minderjährige, die das 12. Lebensjahr noch nicht vollendet haben und keinen eigenen Reisepaß besitzen, können über Antrag eines Elternteiles oder einer Person, der ihre Pflege und Erziehung zusteht, in deren Reisepaß miteingetragen werden.
-(2) Ein Antragsteller, der nicht Elternteil ist, hat den Nachweis, daß ihm die Pflege und Erziehung des Minderjährigen zusteht, durch Vorlage einer Amtsbestätigung des Pflegschaftsgerichtes zu erbringen.
-(3) Sofern dem Antragsteller gemäß Abs. 1 die Vertretungsbefugnis nicht selbst zusteht, bedarf die Miteintragung der Zustimmung des gesetzlichen Vertreters des Minderjährigen. Für die Miteintragung gelten außerdem die §§ 7 und 8 Abs. 2.
-(4) In gewöhnliche Reisepässe, Dienstpässe und Diplomatenpässe dürfen nur minderjährige Staatsbürger miteingetragen werden.
+**Miteingetragene Minderjährige**
+§ 9. (Anm.: Abs. 1 bis Abs. 4 aufgehoben durch BGBl. I Nr. 48/2009)
 (5) In Reisepässen, deren Gültigkeitsdauer nicht länger als fünf Jahre abgelaufen ist, ist die Miteintragung für ungültig zu erklären, wenn
 - 1. für einen miteingetragenen Minderjährigen ein eigener Reisepaß, ausgenommen solche gemäß § 4a, ausgestellt wird,
 - 2. Tatsachen die Annahme rechtfertigen, daß durch einen Auslandsaufenthalt das Wohl des Minderjährigen beeinträchtigt wäre und ein Beschluß des Pflegschaftsgerichtes wegen Gefahr im Verzug nicht rechtzeitig erwirkt werden kann, oder
@@ -242,11 +239,11 @@ language_status: "official"
 (6) Die Bundesrechenzentrum GmbH hat bei der Führung von Datenanwendungen gemäß § 22a und § 22b gegen Entgelt mitzuwirken.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40104181","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40105907","since":"2009-06-15","amended_by":"BGBl. I Nr. 48/2009"} -->
 
 **Entscheidungspflicht**
 § 17. (1) Die Behörden haben über Anträge auf Ausstellung, Erweiterung des Geltungsbereiches und Änderung von gewöhnlichen Reisepässen binnen drei Monaten zu entscheiden, widrigenfalls gilt § 73 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51.
-(2) Bedient sich die Passbehörde bei der Einbringung der Daten in einen gewöhnlichen Reisepass eines Dienstleisters (§ 3 Abs. 6 und 7), kann der Antragsteller erklären, dass er aus besonderen, bei der Antragstellung der Behörde darzulegenden Gründen, eine beschleunigte Zustellung des Dokuments wünscht (Expresspass). In diesem Fall ist der Reisepass im Produktionsprozess vorrangig zu behandeln und beschleunigt zuzustellen.
+(2) Bedient sich die Passbehörde bei der Einbringung der Daten in einen gewöhnlichen Reisepass eines Dienstleisters (§ 3 Abs. 6 und 7), kann der Antragssteller erklären, dass er eine beschleunigte Zustellung des Dokuments wünscht (Expresspass). Weiters kann der Antragssteller eine darüber hinaus beschleunigte Zustellung durch besondere Zustelldienste verlangen (Ein-Tages-Expresspass), sobald der Bundesminister für Inneres den Dienstleister dazu durch Verordnung ermächtigt. In diesen Fällen ist der Reisepass im Produktionsprozess vorrangig zu behandeln und beschleunigt auszustellen. Die beschleunigte Zustellung ist nur im Inland möglich.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40076281","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
