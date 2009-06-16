@@ -28,10 +28,10 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40079204","since":"2006-06-15","amended_by":"BGBl. II Nr. 228/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40105914","since":"2009-06-16","amended_by":"BGBl. II Nr. 174/2009"} -->
 
-Anhang
-- 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997:
+**Anhang**
+- 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl.II Nr.374/1997:
 Substanz: Mengen in Gramm:
 Acetorphin 20,0
 Acetyl-alpha-methylfentanyl 1,0
@@ -115,6 +115,7 @@ Norlevorphanol 1,2
 Normethadon 15,0
 Normorphin 20,0
 Norpipanon 6,0
+Oripavin 20,0
 Oxycodon 20,0
 Oxymorphon 2,0
 Para-fluorofentanyl 0,5
@@ -180,6 +181,7 @@ Zipeprol 40,0
 Substanz: Mengen in Gramm:
 N-Äthyl MDA 30,0
 Brolamfetamin, DOB 1,0
+Benzylpiperazin (BZP) 40,0
 Cathinon 4,0
 2C-B 12,0
 2C-I 12,0
