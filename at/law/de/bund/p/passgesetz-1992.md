@@ -364,7 +364,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40104186","since":"2009-02-12","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40105908","since":"2009-06-16","amended_by":"BGBl. I Nr. 48/2009"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -379,6 +379,8 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (9) Die §§ 3, 3 Abs. 2, 2a und 5 bis 10, 4, 4a, 5 Abs. 1, 6 Abs. 1, 7, 8 Abs. 3, 4 und 5, 9 Abs. 3 und 5, 10, 10a, 10a Abs. 2, 11 Abs. 1, 12 Abs. 1 und 2, 13 Abs. 1, 14 Abs. 1 und 3, 15 Abs. 5, 16 Abs. 1 und 2, 4, 5 und 6, 17 Abs. 2, 18 Abs. 1, 19 Abs. 6, 22 Abs. 2, 22a, 22b, 22c und 25c treten mit dem gemäß § 3 Abs. 8 festgelegten Zeitpunkt in Kraft. Gleichzeitig tritt § 20 außer Kraft. Mit Kundmachung dieses Bundesgesetzes, in der Fassung des BGBl. I Nr. 44/2006, darf ein Probebetrieb durchgeführt werden; die allein für den Probebetrieb verarbeiteten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit In-Kraft-Treten dieses Bundesgesetzes.
 (10) Die bis zum In-Kraft-Treten des Passgesetzes, in der Fassung des BGBl. I Nr. 44/2006, in den Registern der Passbehörden verwendeten ZMR-Zahlen dürfen bis zu diesem Zeitpunkt weiterverwendet werden.
 (11) Die §§ 3 Abs. 2, 5 und 5a, 4a Abs. 1 Z 3 und 4, 8 Abs. 1, 9 Abs. 5 Z 1, 14 Abs. 1 Z 1 und Abs. 4, 15 Abs. 2 Z 1, Abs. 2a und 3, 16 Abs. 1, 2, 3 und 5, 17 Abs. 1, 19 Abs. 3 und 5, 22a Abs. 1, 3 und 5a, 22b Abs. 1, 22d samt Überschrift und 26 treten mit dem gemäß § 3 Abs. 8 festzulegenden Zeitpunkt in Kraft, gleichzeitig treten § 11 Abs. 3 und § 19 Abs. 7 und 8 außer Kraft. Mit Kundmachung dieses Bundesgesetzes in der Fassung BGBl. I Nr. 6/2009 darf ein Testbetrieb durchgeführt werden; die allein für den Testbetrieb verwendeten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes.
+(12) § 8 Abs. 5, die Überschrift des § 9 und § 17 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2009 treten mit 15. Juni 2009 in Kraft; gleichzeitig tritt § 9 Abs. 1 bis 4 außer Kraft.
+(13) In § 15a entfallen mit Ablauf des 14. Juni 2012 in Abs. 1 die Z 2 und in Abs. 2 Z 2 der erste Halbsatz; zu diesem Zeitpunkt bestehende Miteintragungen werden ungültig.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
