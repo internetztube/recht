@@ -291,10 +291,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 § 31. Der Fachwahlausschuß (§ 17 Abs. 1 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn der Fachausschuß weniger als 1000 Bedienstete vertritt, aus drei Mitgliedern. Vertritt der Fachausschuß 1000 bis 2000 Bedienstete, so besteht der Fachwahlausschuß aus fünf Mitgliedern, vertritt er mehr als 2000 Bedienstete, so besteht der Fachwahlausschuß aus sieben Mitgliedern.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40055267","since":"2004-09-09","amended_by":"BGBl. II Nr. 351/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40105920","since":"2009-06-17","amended_by":"BGBl. II Nr. 176/2009"} -->
 
-32. (1) Die Ausschreibung der Wahl des Fachausschusses ist von den Dienststellenwahlausschüssen des Fachausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
-(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Fachausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Fachwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die vierfache Zahl der zu wählenden Mitglieder des Fachausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten und die Mindestzahl der Unterschriften von zum Fachausschuß Wahlberechtigten, die jeder Vorschlag aufweisen muß, zu enthalten.
+§ 32. (1) Die Ausschreibung der Wahl des Fachausschusses ist von den Dienststellenwahlausschüssen des Fachausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
+(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Fachausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Fachwahlausschusses spätestens vier Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die vierfache Zahl der zu wählenden Mitglieder des Fachausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten und die Mindestzahl der Unterschriften von zum Fachausschuß Wahlberechtigten, die jeder Vorschlag aufweisen muß, zu enthalten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12095313","since":"1967-07-12"} -->
@@ -311,10 +311,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (5) Ist ein Bediensteter nur für die Wahl des Fachausschusses und nicht auch für die Wahl eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Fachausschuß errichtet ist. Diesem Bediensteten ist außer dem amtlichen Stimmzettel für die Wahl des Fachausschusses kein sonstiger Stimmzettel zu übermitteln oder zu übergeben.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12095315","since":"1967-07-12"} -->
+<!-- {"label":"§ 35","id":"NOR40105921","since":"2009-06-17","amended_by":"BGBl. II Nr. 176/2009"} -->
 
 § 35. (1) Der Vorsitzende des Dienststellenwahlausschusses hat die für die Wahl zum Fachausschuß abgegebenen Stimmzettel im Sinne des § 23 Abs. 2 gesondert zu ordnen und die für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
-(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Fachausschuß ist vom Vorsitzenden des Dienststellenwahlausschusses dem Fachwahlausschuß ohne Verzug sowohl telephonisch oder, wenn dies nicht möglich ist, telegraphisch als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
+(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Fachausschuss ist vom Vorsitzenden des Dienststellenwahlausschusses dem Fachwahlausschuss ohne Verzug sowohl telefonisch, per Telefax oder per E-Mail als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
 (3) Die gemäß § 25 Abs. 2 dem Dienststellenwahlausschuß obliegenden Aufgaben hat der Fachwahlausschuß zu erfüllen.
 
 ## § 36
@@ -346,10 +346,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 § 40. Der Zentralwahlausschuß (§ 18 Abs. 1 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn der Zentralausschuß weniger als 4000 Bedienstete vertritt, aus fünf Mitgliedern. Vertritt der Zentralausschuß 4000 bis 8000 Bedienstete, so besteht der Zentralwahlausschuß aus sieben Mitgliedern, vertritt er mehr als 8000 Bedienstete, so besteht der Zentralwahlausschuß aus neun Mitgliedern.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40055268","since":"2004-09-09","amended_by":"BGBl. II Nr. 351/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40105922","since":"2009-06-17","amended_by":"BGBl. II Nr. 176/2009"} -->
 
 § 41. (1) Die Ausschreibung der Wahl des Zentralausschusses ist von den Dienststellenwahlausschüssen des Zentralausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
-(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Zentralausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Zentralwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die vierfache Zahl der zu wählenden Mitglieder des Zentralausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten, und die Mindestzahl der Unterschriften von zum Zentralausschuß Wahlberechtigten, die jeder Wahlvorschlag aufweisen muß, zu enthalten.
+(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Zentralausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Zentralwahlausschusses spätestens vier Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die vierfache Zahl der zu wählenden Mitglieder des Zentralausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten, und die Mindestzahl der Unterschriften von zum Zentralausschuß Wahlberechtigten, die jeder Wahlvorschlag aufweisen muß, zu enthalten.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095321","since":"1967-07-12"} -->
@@ -367,10 +367,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (6) Ist ein Bediensteter für die Wahl des Fach- und des Zentralausschusses und nicht auch für die Wahl eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Fachausschuß errichtet ist. Diesem Bediensteten sind amtliche Stimmzettel für die Wahl des Zentral- und des Fachausschusses, nicht jedoch für die Wahl des Dienststellenausschusses (der Vertrauenspersonen) zu übermitteln (auszuhändigen).
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12095323","since":"1967-07-12"} -->
+<!-- {"label":"§ 44","id":"NOR40105923","since":"2009-06-17","amended_by":"BGBl. II Nr. 176/2009"} -->
 
 § 44. (1) Der Vorsitzende des Dienststellenwahlausschusses hat die für die Wahl des Zentralausschusses abgegebenen Stimmzettel im Sinne des § 23 Abs. 2 gesondert zu ordnen und die für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
-(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Zentralausschuß ist dem Zentralwahlausschuß vom Vorsitzenden des Dienststellenwahlausschusses ohne Verzug sowohl telephonisch oder, wenn dies nicht möglich ist, telegraphisch als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
+(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Zentralausschuss ist dem Zentralwahlausschuss vom Vorsitzenden des Dienststellenwahlausschusses ohne Verzug sowohl telefonisch, per Telefax oder per E-Mail als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
 (3) Die gemäß § 25 Abs. 2 dem Dienststellenwahlausschuß obliegenden Aufgaben hat der Zentralwahlausschuß zu erfüllen.
 
 ## § 45
