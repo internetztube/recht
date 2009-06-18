@@ -403,7 +403,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16a. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40089238","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40105935","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -423,6 +423,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 entfallen.
 (8) Die §§ 3, 5a Abs. 1, 7 Abs. 1, 10a, 11 Abs. 1 und 4 sowie § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2006 treten mit 1. Juli 2006 in Kraft.
 (9) §§ 2 und 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 treten mit 1. August 2007 in Kraft.
+(10) §§ 9a, 9i, 9j, 9k, 9l, 9m, 17a, und 18 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2009 in Kraft. § 9f Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40105936","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
