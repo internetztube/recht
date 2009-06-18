@@ -188,10 +188,10 @@ language_status: "official"
 § 33. Alle staatsanwaltschaftlichen Behörden sind berechtigt, zur Wahrnehmung ihrer Aufgaben in die gerichtlichen Akten Einsicht zu nehmen und Auskünfte über deren Inhalt einzuholen. In Beratungsprotokolle darf jedoch nur dann Einsicht genommen werden, wenn dies zur Prüfung einer behaupteten Gesetzesverletzung erforderlich ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40105176","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40106027","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Tagebuch
-§ 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften nach Maßgabe des § 34a ein Tagebuch geführt werden.
+**Tagebuch**
+§ 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften ab Einbringen der Anklage nach Maßgabe des § 34a ein Tagebuch geführt werden.
 (2) Die Gründe für die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sind in das Tagebuch einzutragen.
 (3) Von Strafanträgen, Anklageschriften, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften ist die Urschrift, von Berichten und Anordnungen von Zwangsmaßnahmen eine Ausfertigung dem Tagebuch anzuschließen. Die Ergebnisse der Hauptverhandlung sowie allfällige Rechtsmittelerklärungen sind im Tagebuch festzuhalten.
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
@@ -272,9 +272,9 @@ Tagebuch
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40105178","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40106028","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
 (2) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, in Kraft:
 - 1. Die §§ 6a, 40 und 41 mit 1. Juli 1994,
@@ -289,6 +289,7 @@ Inkrafttreten
 (9) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
 (10) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 (11) Die Bestimmungen der §§ 34 Abs. 1 und 34c in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten am 1. Juni 2009 in Kraft.
+(12) Die Bestimmung des § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt am XX.XXXX 2009 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
