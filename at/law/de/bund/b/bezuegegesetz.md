@@ -975,6 +975,12 @@ weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist im Fall de
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 142/2004**
 § 49q. § 49h Abs. 3 zweiter Satz gilt auch für jene Fälle, in denen ab dem 1. August 1997 ein Überweisungsbetrag an die Pensionsversicherungsanstalt (die Pensionsversicherungsanstalt der Angestellten) überwiesen wurde. Der Anwendung des § 49h Abs. 3 zweiter Satz steht die Rechtskraft bereits ergangener Entscheidungen nicht entgegen. In diesen Fällen sind die Überweisungsbeträge auf Antrag von der Pensionsversicherungsanstalt mit dem Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG aufzuwerten und bis zum 31. März 2005 an die im § 49h Abs. 3 zweiter Satz angeführten Versorgungseinrichtungen zu überweisen.
 
+## Art. 8b § 49r
+<!-- {"label":"Art. 8b § 49r","id":"NOR40105836","since":"2009-06-18","amended_by":"BGBl. I Nr. 53/2009"} -->
+
+**Entfall der Anpassung der Ruhebezüge für das Jahr 2010**
+§ 49r. Die in den §§ 31, 34 Abs. 4, 44 Abs. 1 und 44k vorgesehene Anwendung des § 41 Abs. 2 und 3 des Pensionsgesetzes 1965 entfällt bis 31. Dezember 2010.
+
 ## Art. 9 § 50
 <!-- {"label":"Art. 9 § 50","id":"NOR12016246","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
