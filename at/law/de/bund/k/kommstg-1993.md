@@ -152,9 +152,9 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (4) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40104708","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40105892","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
 (2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) § 7 Abs. 2 und § 8 Z 1, jeweils in der Fassung BGBl. I Nr. 10/1998, sind erstmals für den Monat Jänner 1998 anzuwenden.
@@ -164,6 +164,7 @@ Inkrafttreten
 (7) § 11 Abs. 5 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002, sind erstmals für den Monat Jänner 2003 anzuwenden. § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist erstmals auf Kommunalsteuerprüfungen anzuwenden, die nach dem 31. Dezember 2002 begonnen werden. § 14 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 132/2002 ist letztmals für Dienstgeberbeiträge anzuwenden, für die der Anspruch vor dem 1. Jänner 2003 entsteht.
 (8) § 3 Abs. 4, § 6, § 7 Abs. 2 und § 8 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind erstmals für den Monat Oktober 2004 anzuwenden. § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist erstmals auf Steuererklärungen für das Kalenderjahr 2005 anzuwenden.
 (9) § 10 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
+(10) § 2 lit. a und § 5 Abs. 1 lit. a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
