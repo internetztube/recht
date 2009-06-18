@@ -117,15 +117,14 @@ language_status: "official"
 (4) Sämtliche Arbeitsstätten der Gesellschaft bilden einen einheitlichen Betrieb im Sinne des § 34 Arbeitsverfassungsgesetz – ArbVG.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40053634","since":"2004-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40106180","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Haftungsbestimmungen**
-§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, die Gesellschaft schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 4 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 5 und auf § 12 sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 4 zu regeln. Der Abschluss dieses Vertrages bedarf der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Wirtschaft und Arbeit.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo in Höhe von 145 345 668,-- Euro an Kapital zuzüglich Zinsen und Kosten übernehmen. Im Einzelfall darf der Bundesminister für Finanzen eine Verpflichtung nur bis zu 3 633 641,-- Euro an Kapital zuzüglich Zinsen und Kosten und für eine Laufzeit von maximal zehn Jahren übernehmen. Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur dann begründen, wenn das gesamte vom Fonds besicherte Obligo des geförderten Unternehmens einen Betrag von 7 267 283,-- Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
-(3) Die Gesellschaft kann ohne Schadloshaltung des Bundes gemäß Abs. 1 über das Gesamtobligo gemäß Abs. 2 hinaus Haftungen eingehen. Das Gesamtobligo dieser Haftungen darf 109 009 251,-- Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigen.
-(4) Die Gesellschaft hat für Haftungen gemäß Abs. 1 und 3 Konten für Haftungsrücklagen einzurichten und mit mindestens vier Prozent des jeweiligen Haftungsobligos zu dotieren.
-(5) Der Bund kann von der Gesellschaft aus seinen Verpflichtungen gemäß Abs. 1 nur insoweit in Anspruch genommen werden, als die Summe der Belastungen auf dem diesbezüglichen Konto gemäß Abs. 4 die Summe der Gutschriften übersteigt.
-(6) Der vom Bund gem. § 11a Abs. 1 FTFG mit dem FFF abgeschlossene Vertrag geht im Rahmen der mit § 2 normierten Gesamtrechtsnachfolge auf die Gesellschaft über. Sollte dieser Vertrag modifiziert oder neu abgeschlossen werden, bedarf dies der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Wirtschaft und Arbeit.
+§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, die Gesellschaft schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 3 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 4 und auf § 12 sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 3 zu regeln. Der Abschluss dieses Vertrages bedarf der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesminister für Wirtschaft, Familie und Jugend.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils aushaftenden Gesamtobligo in Höhe von 320 000 000,-- Euro an Kapital zuzüglich Zinsen und Kosten übernehmen. Im Einzelfall darf der Bundesminister für Finanzen eine Verpflichtung nur bis zu 6 000 000,-- Euro an Kapital zuzüglich Zinsen und Kosten und für eine Laufzeit von maximal zehn Jahren übernehmen. Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur dann begründen, wenn das gesamte von der Gesellschaft besicherte Obligo des geförderten Unternehmens einen Betrag von 12 000 000,-- Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
+(3) Die Gesellschaft hat für Haftungen gemäß Abs. 1 ein Konto für Haftungsrücklagen einzurichten und mit mindestens fünf Prozent des jeweiligen Haftungsobligos zu dotieren.
+(4) Der Bund kann von der Gesellschaft aus seinen Verpflichtungen gemäß Abs. 1 nur insoweit in Anspruch genommen werden, als die Summe der Belastungen auf dem diesbezüglichen Konto gemäß Abs. 3 die Summe der Gutschriften übersteigt.
+(5) Der vom Bund gem. § 11a Abs. 1 FTFG mit dem FFF abgeschlossene Vertrag geht im Rahmen der mit § 2 normierten Gesamtrechtsnachfolge auf die Gesellschaft über. Sollte dieser Vertrag modifiziert oder neu abgeschlossen werden, bedarf dies der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Wirtschaft, Familie und Jugend.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40053635","since":"2004-09-01"} -->
@@ -141,13 +140,13 @@ language_status: "official"
 § 13. Auf Verpflichtungen zur Schadloshaltung, die der Bundesminister für Finanzen gemäß diesem Bundesgesetz übernimmt, ist § 66 Abs. 2 Bundeshaushaltsgesetz – BHG nicht anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40053637","since":"2004-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40106182","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Abgaben und Gebührenbefreiung**
-§ 14. (1) Die Verwendung des Vermögens der in § 2 Abs. 2 bis 4 genannten Körperschaften gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 des Bundesgesetzes betreffend allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes verwalteten Abgaben (Bundesabgabenordnung - BAO), BGBl. Nr. 194/1961.
+§ 14. (1) Die Verwendung des Vermögens der in § 2 Abs. 2 bis 4 genannten Körperschaften gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 des Bundesgesetzes betreffend allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes verwalteten Abgaben (Bundesabgabenordnung – BAO), BGBl. Nr. 194/1961.
 (2) Die zur Durchführung der Aufgaben gem. §§ 3 und 4 erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit.
 (3) Unentgeltliche Zuwendungen an die Gesellschaft sind von der Erbschafts- und Schenkungssteuer befreit. Die Übertragung des Vermögens gemäß § 2 und Leistungen des Bundes zur Durchführung der in § 3 genannten Aufgaben der Gesellschaft sind von der Gesellschaftssteuer befreit.
-(4) Zuführungen zu den gemäß § 11 Abs. 4 gebildeten Rücklagen sind steuerlich abzugsfähig. Die Auflösung der Rücklagen ist insoweit aliquot steuerwirksam, als die Zuführung abzugsfähig gewesen ist.
+(4) Zuführungen zu den gemäß § 11 Abs. 3 gebildeten Rücklagen sind steuerlich abzugsfähig. Die Auflösung der Rücklagen ist insoweit aliquot steuerwirksam, als die Zuführung abzugsfähig gewesen ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40053638","since":"2004-09-01"} -->
