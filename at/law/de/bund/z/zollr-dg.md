@@ -45,6 +45,11 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 (3) Bestimmungen über die Amtshilfe werden durch die vorstehenden Absätze nicht berührt.
 (4) In den Fällen des Abs. 1 kann der nach Artikel 2 Abs. 3 des Beschlusses des Rates vom 29. September 2000 über das System der Eigenmittel der Europäischen Gemeinschaften, ABl. EG Nr. L 253 vom 7. Oktober 2000, S 42, an Erhebungskosten von den Mitgliedstaaten einzubehaltende Betrag von 25% der Eigenmittel auf die am Zollverfahren beteiligten Mitgliedstaaten aufgeteilt werden. Bei den dazu mit anderen Mitgliedstaaten zu treffenden Verwaltungsabsprachen ist für das Ausmaß der Aufteilung auf den im Anwendungsgebiet entstehenden Verwaltungsaufwand Bedacht zu nehmen.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40105950","since":"2009-06-18"} -->
+
+§ 2b. Sofern keine anderen diesbezüglichen Vorschriften bestehen, ist für die Erhebung von Eingangs- und Ausgangsabgaben das Zollamt örtlich zuständig, das auf Antrag mit der Sache befasst wird oder von Amts wegen als erstes einschreitet.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12053807","since":"1995-01-01"} -->
 
@@ -299,13 +304,14 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 (5) Das Zollamt kann für Zeiten geringen Verkehrs die Verbringung von Waren über die Zollgrenze auf Zollstraßen im Sinn des Abs. 2 Nr. 3 untersagen oder dort nur den Grenzübertritt mit Waren zulassen, die durch andere Formen der Willensäußerung (Artikel 233 ZK-DVO) angemeldet werden können und keinen Verboten und Beschränkungen unterliegen, wenn den Bedürfnissen des grenzüberschreitenden Verkehrs über nahegelegene andere Zollstraßen oder Nebenwege ausreichend Rechnung getragen ist. Solche Verordnungen sind durch Anschlag an der betreffenden Zollstraße und beim Gemeindeamt der Ortsgemeinde, in deren Gebiet sich die Zollstraße befindet, kundzumachen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40047803","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 21","id":"NOR40105951","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Nebenwegverkehr
+**Nebenwegverkehr**
 § 21. (1) Außerhalb von Zollstraßen ist der Verkehr über die Zollgrenze (Nebenwegverkehr) zulässig für
 - a) Reisende, die nur Waren mit sich führen, die durch andere Formen der Willensäußerung (Artikel 233 ZK-DVO) angemeldet werden können und keinen Verboten und Beschränkungen unterliegen, unter Einhaltung der vom Zollamt bestimmten Überwachungsmaßnahmen;
 - b) Waren, die anläßlich eines Elementarereignisses oder Unfalles geborgen werden; nach der Bergung sind die Waren sobald wie möglich der nächsten Zollstelle zu gestellen;
-- c) Waren zur Hilfeleistung bei Elementarereignissen oder Unglücksfällen.
+- c) Waren zur Hilfeleistung bei Elementarereignissen oder Unglücksfällen;
+- d) Luftfahrzeuge im Sinne des § 31 Abs. 1 Z 3 sowie die von ihnen oder ihrer Besatzung mitgeführten Waren, letztere nur unter der Voraussetzung, dass sie durch andere Form der Willensäußerung (Artikel 233 ZK-DVO) angemeldet werden können und keinen Verboten und Beschränkungen unterliegen. Die nähere Vorgangsweise zur Durchführung dieses Nebenwegverkehrs wird durch Verordnung des Bundesministers für Finanzen festgelegt.
 (2) Die Zollämter können auch in anderen als den im Abs. 1 angeführten Fällen einen Nebenwegverkehr zulassen; dabei haben sie die zur Einhaltung der Zollvorschriften notwendigen Überwachungsmaßnahmen und, wenn die Einbringung der Abgaben gefährdet wäre, auch die Leistung einer Sicherheit anzuordnen.
 (3) Verordnungen nach Abs. 1 Buchstabe a oder Abs. 2 sind durch Anschlag beim Gemeindeamt der Ortsgemeinde, in deren Gebiet sich der Nebenweg befindet, kundzumachen.
 
@@ -335,11 +341,11 @@ treffen besondere Aufzeichnungspflichten.
 (5) Das Führen von Aufzeichnungen mit Mitteln der Datenverarbeitung ist zulässig, sofern sich aus den anwendbaren Rechtsvorschriften nicht gegenteiliges ergibt. Die Aufbewahrung von Belegen auf Datenträgern ist zulässig, sofern die Anmeldung im Informatikverfahren abgegeben wird und die im Einzelfall anwendbaren Rechtsvorschriften keine Aufbewahrung der Originale erforderlich machen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40051432","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40105952","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Nachschauen
-§ 24. (1) In Ausübung der Zollaufsicht sind die Zollbehörden befugt, bei den in § 23 Abs. 1 genannten Personen und bei anderen Personen, bei welchen nach dem Gemeinschaftsrecht Prüfungen zulässig sind, Nachschauen vorzunehmen. Die Nachschau kann die Einsichtnahme in die betrieblichen oder sonstigen Aufzeichnungen und Belege über zollrechtlich bedeutsame Vorgänge, die Prüfung von Waren und die Prüfung und Untersuchung von im grenzüberschreitenden Verkehr eingesetzten Umschließungen und Beförderungsmitteln einschließen. Für die Prüfung von Waren gelten die Bestimmungen des Zollkodex über die` Beschau. Die mit der Vornahme der Nachschau betrauten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Prüfungsauftrag, der den Gegenstand der Nachschau zu umschreiben hat, vorzuweisen. Gegen den Prüfungsauftrag ist ein abgesondertes Rechtsmittel nicht zulässig.
-(2) Zur Anordnung von Nachschauen nach Abs. 1 ist, soweit die Nachschau im Rahmen einer zollrechtlichen Bewilligung erfolgt, die Zollbehörde zuständig, die diese Bewilligung erteilt hat, im übrigen das Zollamt, in dessen Bereich der Betroffene einen Wohnsitz oder den Sitz, die Hauptverwaltung oder eine dauernde Niederlassung hat.
+**Nachschauen**
+§24. (1) In Ausübung der Zollaufsicht sind die Zollbehörden befugt, bei den in §23 Abs.1 genannten Personen und bei anderen Personen, bei welchen nach dem Gemeinschaftsrecht Kontrollen zulässig sind, Nachschauen (§§144 bis 146 BAO) vorzunehmen. Die Nachschau kann die Einsichtnahme in die betrieblichen oder sonstigen Aufzeichnungen und Belege über zollrechtlich bedeutsame Vorgänge, die Kontrolle von Waren und die Kontrolle und Untersuchung von im grenzüberschreitenden Verkehr eingesetzten Umschließungen und Beförderungsmitteln einschließen. Für die Kontrolle von Waren gelten die Bestimmungen des Gemeinschaftsrechts über die Beschau.
+(2) Zur Anordnung von Nachschauen nach Abs.1 ist, soweit die Nachschau im Rahmen einer zollrechtlichen Bewilligung erfolgt, die Zollbehörde zuständig, die diese Bewilligung erteilt hat, im übrigen das Zollamt, in dessen Bereich der Betroffene einen Wohnsitz oder den Sitz, die Hauptverwaltung oder eine dauernde Niederlassung hat.
 (3) Kann der Ausführer oder Lieferant der betroffenen Waren den Zollbehörden bei einer Nachschau zur Prüfung von Präferenznachweisen oder Lieferantenerklärungen das Zutreffen der Erfordernisse für die Anwendung der Zollpräferenzmaßnahmen nicht nachweisen, so gilt der Präferenznachweis oder die Lieferantenerklärung als zu Unrecht erteilt oder ausgestellt. Dies ist mit Bescheid festzustellen.
 
 ## § 25
@@ -409,17 +415,18 @@ Nachschauen
 (2) Die der gewerbsmäßigen Beförderung von Personen oder Waren über die Zollgrenze dienenden Unternehmen sind verpflichtet, den Zollstellen und Zollorganen über Aufforderung für Zwecke der Ausübung der Zollaufsicht Auskünfte über ihnen vorliegende Daten wie Name, Herkunft und Bestimmung der beförderten Personen sowie über Herkunft, Bestimmung, Versender und Empfänger der beförderten Waren zu geben und den Zollorganen Einblick in die diesbezüglich vorhandenen Aufzeichnungen zu gestatten, selbst wenn diese automationsunterstützt geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40087560","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40105953","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Überwachung im Luftverkehr
-§ 31. (1) Aus Drittstaaten eingeflogene oder zum Abflug nach Drittstaaten bestimmte Luftfahrzeuge dürfen im Anwendungsgebiet nur landen oder abfliegen
+**Überwachung im Luftverkehr**
+§31. (1) Aus Drittstaaten eingeflogene oder zum Abflug nach Drittstaaten bestimmte Luftfahrzeuge dürfen im Anwendungsgebiet nur landen oder abfliegen
 - 1. auf einem Flugplatz, auf dem eine Zollstelle eingerichtet ist (Zollflugplatz), oder
-- 2. außerhalb eines solchen Flugplatzes nach Maßgabe des § 21 Abs. 1 und 2, zur und nach Hilfeleistung bei Elementarereignissen oder Unglücksfällen sowie im Falle akuter Krankheits- oder anderer medizinisch begründeter Fälle.
+- 2. außerhalb eines solchen Flugplatzes nach Maßgabe des §21 Abs.1 und 2, zur und nach Hilfeleistung bei Elementarereignissen oder Unglücksfällen sowie im Falle akuter Krankheits- oder anderer medizinisch begründeter Fälle, oder
+- 3. auf Militärflugplätzen nach Maßgabe des §21 Abs.1 lit.d, sofern es sich bei den landenden oder abfliegenden Flugzeugen um Militärluftfahrzeuge oder um Zivilluftfahrzeuge handelt, die Personen und Waren zu ausschließlich militärischen Zwecken befördern.
 Die Einrichtung einer Zollstelle auf einem Flugplatz (Zollflugplatz) obliegt dem für den örtlichen Bereich zuständigen Zollamt nach Maßgabe der Verkehrsbedürfnisse sowie einer zweckmäßigen, einfachen und kostensparenden Vollziehung und ist entsprechend kundzumachen.
-(2) Vor der Landung und nach dem Abflug im Sinn des Abs. 1 dürfen aus dem Luftfahrzeug im Anwendungsgebiet Waren nur mit Zustimmung der Zollstelle abgeworfen werden. Die Zustimmung ist zu erteilen, wenn sichergestellt ist, daß der zollamtlichen Überwachung unterliegende Waren dem vorgesehenen Zollverfahren zugeführt werden.
+(2) Vor der Landung und nach dem Abflug im Sinn des Abs.1 dürfen aus dem Luftfahrzeug im Anwendungsgebiet Waren nur mit Zustimmung der Zollstelle abgeworfen werden. Die Zustimmung ist zu erteilen, wenn sichergestellt ist, daß der zollamtlichen Überwachung unterliegende Waren dem vorgesehenen Zollverfahren zugeführt werden.
 (3) Von Notlandungen, Notabwürfen und Notabsprüngen ist die nächstgelegene Zollstelle, allenfalls im Weg der nächstgelegenen Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei, zu verständigen. Zur Wahrung der zollamtlichen Überwachung sind einschreitende Zoll- oder Sicherheitsorgane befugt, in die die Waren betreffenden Aufzeichnungen Einsicht zu nehmen und das Luftfahrzeug und die Waren unter Aufsicht zu nehmen.
 (4) Der Halter eines Zollflugplatzes hat auf diesem unter Beachtung diesbezüglichen Gemeinschaftsrechts Sorge zu tragen, daß ein Bereich eingerichtet ist, in dem sich Personen vor der Anmeldung von Waren anläßlich der Ankunft aus Drittstaaten oder nach der Anmeldung von Waren anläßlich des Abflugs nach Drittstaaten oder zwischen der Ankunft und dem Abflug aufhalten und Waren während dieser Zeiten aufbewahrt werden können. Der Verkehr zwischen diesem Bereich und dem übrigen Anwendungsgebiet ist nur über die von der Zollstelle zugelassenen Zu- und Abgänge gestattet. Diese sind vom Flugplatzhalter unter Sperre oder Aufsicht zu halten, soweit sie nicht durch Behördenorgane überwacht werden. Personen dürfen sich in diesem Bereich nur aufhalten, wenn ihnen der Zutritt nach den für die Benützung des Zivilflugplatzes geltenden Rechtsvorschriften gestattet ist und sie sich als berechtigt ausweisen können.
-(5) Wer in dem im Abs. 4 bezeichneten Bereich Waren oder Dienstleistungen anbietet, hat dies der Zollstelle anzuzeigen. Die Abgabe von Waren, die der zollamtlichen Überwachung unterliegen, bedarf der Bewilligung der Zollstelle. Diese ist nur zu erteilen, wenn der Anbieter Gewähr für die Einhaltung der Zollvorschriften bietet und gewährleistet ist, daß die Abgabe solcher Waren nur an Personen erfolgt, die unmittelbar danach im Luftverkehr nach Drittstaaten reisen und keine Gelegenheit haben, die Waren im Zollgebiet der Gemeinschaft zu belassen. Bei der Abgabe von Waren sind gesetzliche Ausfuhrverbote zu beachten.
+(5) Wer in dem im Abs.4 bezeichneten Bereich Waren oder Dienstleistungen anbietet, hat dies der Zollstelle anzuzeigen. Die Abgabe von Waren, die der zollamtlichen Überwachung unterliegen, bedarf der Bewilligung der Zollstelle. Diese ist nur zu erteilen, wenn der Anbieter Gewähr für die Einhaltung der Zollvorschriften bietet und gewährleistet ist, daß die Abgabe solcher Waren nur an Personen erfolgt, die unmittelbar danach im Luftverkehr nach Drittstaaten reisen und keine Gelegenheit haben, die Waren im Zollgebiet der Gemeinschaft zu belassen. Bei der Abgabe von Waren sind gesetzliche Ausfuhrverbote zu beachten.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40061874","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
@@ -836,14 +843,14 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 § 85. Für die Berechnung der Zinsen nach Artikel 241 ZK gilt § 78 sinngemäß.
 
 ## § 85a
-<!-- {"label":"§ 85a","id":"NOR40047823","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 85a","id":"NOR40105955","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Zu Art. 243 ZK
+**Zu Art. 243 ZK**
 § 85a. (1) Soweit nicht in Abgabenvorschriften ein Rechtsbehelf für unzulässig erklärt wird, steht im Rahmen des Geltungsbereichs des § 2 Abs. 1 und 2 als Rechtsbehelf der ersten Stufe (Artikel 243 Abs. 2 Buchstabe a ZK) die Berufung zu
 - 1. gegen Entscheidungen von Zollbehörden,
 - 2. wegen der Behauptung einer Rechtsverletzung durch Ausübung unmittelbarer Befehls- oder Zwangsgewalt durch ein Zollorgan,
 - 3. wegen Verletzung der Entscheidungspflicht, wenn eine Zollbehörde entgegen Artikel 6 Abs. 2 ZK über einen Antrag nicht innerhalb einer im geltenden Recht festgelegten Frist, insbesondere innerhalb der Sechsmonatsfrist gemäß § 311 Abs. 2 erster Satz BAO oder innerhalb der Fristen gemäß Artikel 7 Abs. 1 ZK-DVO entscheidet.
-(2) Die Berufung gegen Entscheidungen der Zollstellen sowie die Berufung gegen die Ausübung unmittelbarer Befehls- und Zwangsgewalt durch ein Zollorgan ist beim örtlich zuständigen Zollamt, die Berufung gegen Entscheidungen sonstiger Zollbehörden aber bei diesen einzubringen; in den Fällen des Abs. 1 Z 3 ist die Berufung beim örtlich zuständigen Zollamt, im Falle der Säumigkeit des Bundesministers für Finanzen beim Bundesminister für Finanzen selbst einzubringen.
+(2) Die Berufung gegen Entscheidungen der Zollstellen sowie die Berufung gegen die Ausübung unmittelbarer Befehls– und Zwangsgewalt durch ein Zollorgan ist beim örtlich zuständigen Zollamt einzubringen; bei einer Entscheidung im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b ist abweichend davon die Berufung bei dem für die Feststellung der Einfuhrabgabenfreiheit zuständigen Zollamt einzubringen. Die Berufung gegen Entscheidungen sonstiger Zollbehörden ist bei diesen einzubringen. In den Fällen des Abs. 1 Z 3 ist die Berufung beim örtlich zuständigen Zollamt, im Falle der Säumigkeit des Bundesministers für Finanzen beim Bundesminister für Finanzen selbst einzubringen.
 
 ## § 85b
 <!-- {"label":"§ 85b","id":"NOR40032058","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -1221,11 +1228,11 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40102424","since":"2008-11-11","amended_by":"BGBl. I Nr. 140/2008"} -->
+<!-- {"label":"§ 120","id":"NOR40105956","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
-§ 120. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union in Kraft *1). Die §§ 2, 5a, 12 Abs. 1, § 21 Abs. 1, § 24 Abs. 1, § 25 Abs. 1, § 26 Abs. 1 Nr. 2 (Anm.: richtig: Z 2), § 31 Abs. 5, §§ 35, 37, 38, 38a, 40, 43, 47, 48 Abs. 4, §§ 50, 54 Abs. 2, § 59 Abs. 5, § 62 Abs. 3, § 63 Abs. 1 und 3, § 68a, § 72 Abs. 3 und 5, §§ 82, 86 Abs. 2 und 3, § 91 Abs. 1, §§ 92, 93 Abs. 3, §§ 94, 95, 97a, 98 Abs. 4, § 118 Abs. 1, § 120 Abs. 1 und 2, § 134 Abs. 1 Nr. 1 und 2 (Anm.: richtig: Z 1 und 2) in der Fassung des Bundesgesetzes BGBl. Nr. 516/1995 treten am 1. August 1995 in Kraft, sind jedoch auch auf alle Fälle anzuwenden, welche zu diesem Zeitpunkt noch nicht rechtskräftig entschieden wurden.
+§ 120. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union in Kraft *). Die §§ 2, 5a, 12 Abs. 1, § 21 Abs. 1, § 24 Abs. 1, § 25 Abs. 1, § 26 Abs. 1 Nr. 2 (Anm.: richtig: Z 2), § 31 Abs. 5, §§ 35, 37, 38, 38a, 40, 43, 47, 48 Abs. 4, §§ 50, 54 Abs. 2, § 59 Abs. 5, § 62 Abs. 3, § 63 Abs. 1 und 3, § 68a, § 72 Abs. 3 und 5, §§ 82, 86 Abs. 2 und 3, § 91 Abs. 1, §§ 92, 93 Abs. 3, §§ 94, 95, 97a, 98 Abs. 4, § 118 Abs. 1, § 120 Abs. 1 und 2, § 134 Abs. 1 Nr. 1 und 2 (Anm.: richtig: Z 1 und 2) in der Fassung des Bundesgesetzes BGBl. Nr. 516/1995 treten am 1. August 1995 in Kraft, sind jedoch auch auf alle Fälle anzuwenden, welche zu diesem Zeitpunkt noch nicht rechtskräftig entschieden wurden.
 (1a) Rechtskräftig entschiedene Fälle sind auf Antrag entsprechend den geänderten Bestimmungen zu entscheiden.
 (1b) Die §§ 12 Abs. 4, 15a, 20 Abs. 4 und 134 Abs. 1 Z 2 und 3a in der Fassung des BGBl. Nr. 422/1996 treten mit 1. September 1996 in Kraft.
 (1c) Der § 59 Abs. 5 in der Fassung des BGBl. I Nr. 13/1998 tritt mit 1. Jänner 1999, die §§ 2a, 4, 9, 22, 26, 27a, 29, 30, 38, 46, 47, 51 bis 55, 59, 62, 63, 68, 71a, 72, 72a, 74, 76, 78, 82, 83, 85a bis 85f, 89, 90, 93 bis 95, 97a, 98, 99, 105 bis 108, 117, 118, 120 und 122 in der Fassung des BGBl. I Nr. 13/1998 treten mit 1. Jänner 1998 in Kraft. § 39 samt Überschrift tritt mit 1. Jänner 1998 außer Kraft. Die §§ 85a bis 85f sind auf Sachverhalte anzuwenden, die sich nach dem EU-Beitritt ereignet haben. Diese Bestimmungen sind auf solche Sachverhalte nicht anzuwenden, wenn vor ihrem Inkrafttreten eine Berufung nicht erhoben wurde oder aber eine Berufungsvorentscheidung erlassen und ein zulässiger Vorlageantrag (§ 276 Abs. 1 BAO) nicht gestellt wurde; das gleiche gilt, wenn vor dem Inkrafttreten dieser Bestimmungen eine Entscheidung einer Finanzlandesdirektion oder des Bundesministers für Finanzen nicht beim Verwaltungsgerichtshof oder Verfassungsgerichtshof angefochten wurde oder wenn im Fall der Ausübung unmittelbarer Befehls- oder Zwangsgewalt durch ein Zollorgan eine Beschwerde an einen Unabhängigen Verwaltungssenat nicht erhoben oder ein diesbezüglicher Bescheid eines Unabhängigen Verwaltungssenates nicht beim Verwaltungsgerichtshof oder Verfassungsgerichtshof angefochten wurde. Wurde in Fällen, in denen die §§ 85a bis 85f anzuwenden sind, gegen eine Entscheidung einer Finanzlandesdirektion oder des Bundesministers für Finanzen Beschwerde an den Verwaltungsgerichtshof oder Verfassungsgerichtshof erhoben, dann gilt diese als Rechtsbehelf gemäß den §§ 85a oder 85c und ist an die zuständige Rechtsbehelfsinstanz abzutreten.
@@ -1242,6 +1249,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (1n) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit 1. Jänner 2007 in Kraft. Die §§ 17b Abs. 1 und 2 und 17c Abs. 1 und 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 1. August 2006, § 17b Abs. 3 und 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 treten mit 15. Juni 2007 in Kraft.
 (1o) § 9 Abs. 1a, § 11 Abs. 1, 2 und 9, § 20 Abs. 2 Z 3, § 23 Abs. 2a, § 29 Abs. 4, § 31 Abs. 1, § 34, § 55 Abs. 4, § 85c Abs. 8 und § 99 Abs. 1 Z 3 (Anm.: richtig: Z 4) in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Juli 2007 in Kraft. § 11 Abs. 3 wird mit Ablauf des 30. Juni 2007 aufgehoben.
 (1p) Die Aufhebung des § 95 tritt mit Ablauf des 30. November 2008 in Kraft.
+(1q) § 54a Abs. 2 und 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 52/2009 tritt mit 1. Juli 2009 außer Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
@@ -1267,8 +1275,8 @@ samt den zu diesen Bundesgesetzen jeweils ergangenen Verordnungen. Diese Rechtsv
 - – § 29 Bundesstraßen-Mautgesetz,
 - – Wachebediensteten-Hilfeleistungsgesetz, BGBl. Nr. 177/1992,
 - – Bundes-Personalvertretungsgesetz.
-_______________________________________
-*1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+_________________________________
+*) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12053925","since":"1995-01-01"} -->
