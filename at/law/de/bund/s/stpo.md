@@ -958,10 +958,10 @@ language_status: "official"
 (5) Das Protokoll ist zum Akt zu nehmen. Soweit die vernommene Person zur Akteneinsicht berechtigt ist, ist ihr auf Verlangen sogleich eine Abschrift oder Kopie auszufolgen, sofern dem schutzwürdige Interessen des Verfahrens oder Dritter nicht entgegen stehen; § 54 ist anzuwenden. Auf Kurzschriften und Tonaufnahmen (Abs. 2) ist § 271 Abs. 6 anzuwenden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40050556","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 97","id":"NOR40105984","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Ton- und Bildaufnahme**
-§ 97. (1) Nach ausdrücklicher Information der vernommenen Person ist es zulässig, eine Ton- oder Bildaufnahme einer Vernehmung anzufertigen, sofern diese zur Gänze aufgenommen wird. Im Fall der Vernehmung eines Zeugen hat dies, unbeschadet besonderer gesetzlicher Bestimmungen (§§ 150, 165, 247a, 250 Abs. 3), zu unterbleiben, wenn und sobald der Zeuge der Aufnahme widerspricht.
+§ 97. (1) Nach ausdrücklicher Information der vernommenen Person ist es zulässig, eine Tonaufnahme oder Ton- und Bildaufnahme einer Vernehmung anzufertigen, sofern diese zur Gänze aufgenommen wird. Im Fall der Vernehmung eines Zeugen hat dies, unbeschadet besonderer gesetzlicher Bestimmungen (§§ 150, 165, 247a, 250 Abs. 3), zu unterbleiben, wenn und sobald der Zeuge der Aufnahme widerspricht.
 (2) Im Falle einer Aufnahme nach Abs. 1 kann an Stelle eines Protokolls eine schriftliche Zusammenfassung des Inhalts der Vernehmung erstellt werden, welche der Leiter der Amtshandlung unterfertigt und zum Akt nimmt. Auf diese Zusammenfassung sind im Übrigen die Vorschriften der §§ 96 Abs. 1 und 3 und 271 Abs. 6 anzuwenden.
 
 ## § 98
@@ -1144,7 +1144,7 @@ erforderlich scheint.
 § 112. Widerspricht die von der Sicherstellung betroffene oder bei ihr anwesende Person der Sicherstellung von schriftlichen Aufzeichnungen oder Datenträgern unter Berufung auf eine gesetzlich anerkannte Pflicht zur Verschwiegenheit, so sind diese Aufzeichnungen und Datenträger auf geeignete Art und Weise gegen unbefugte Einsichtnahme oder Veränderung zu sichern und dem Gericht vorzulegen; zuvor dürfen sie nicht eingesehen werden. Das Gericht hat die Aufzeichnungen und Datenträger zu sichten und zu entscheiden, ob und in welchem Umfang sie zu beschlagnahmen (§ 115) oder dem Betroffenen zurückzustellen sind. Eine dagegen erhobene Beschwerde hat aufschiebende Wirkung.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40105988","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 113","id":"NOR40105989","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 113. (1) Die Sicherstellung endet,
 - 1. wenn die Kriminalpolizei sie aufhebt (Abs. 2),
@@ -4245,7 +4245,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40105165","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 514","id":"NOR40106023","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4254,6 +4254,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (2) Die Bestimmungen der §§ 31 Abs. 3, 82 Abs. 3, 83 Abs. 2, 133 Abs. 2, 139 Abs. 2, 153 Abs. 4, 265 Abs. 1, 285e, 288 Abs. 2 Z 2a, 381 Abs. 3 Z 3, 390 Abs. 1, 409 Abs. 3, 470 Z 3, 475 Abs. 4 und 502 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 109/2007 treten mit 1. Jänner 2008 in Kraft.
 (3) Die Bestimmungen der §§ 19 Abs. 1 Z 3, 20a, 28a und 100a in der Fassung des Bundesgesetzes, BGBl. I Nr. 109/2007 treten mit 1. Jänner 2009 in Kraft, wobei die Regelungen über die Zuständigkeit der KStA für die Verfolgung von strafbaren Handlungen gemäß § 20a Abs. 1 gelten, die nach diesem Zeitpunkt begangen werden.
 (4) Die Bestimmungen der §§ 26 Abs. 2, 28a Abs. 1, 32 Abs. 3, 43 Abs. 2, 45 Abs. 1, 47 Abs. 3, 77 Abs. 2, 183 Abs. 2 und 3, 197, 221 Abs. 4, 410 Abs. 1, 435, 437, 439 Abs. 1, 441 Abs. 1, 485, 498 Abs. 2 und 516 in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten mit 1. Juni 2009, die Bestimmungen des § 128 Abs. 2 und 2a in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 jedoch erst mit 1. Oktober 2009 in Kraft.
+(5) Die Bestimmungen der §§ 20a Abs. 2, 25 Abs. 3, 28, 29 Abs. 2, 31 Abs. 1, 2 und 5, 32 Abs. 1 und 3, 33 Abs. 1 Z 3, 38, 41 Abs. 1, 43 Abs. 2, 49 Z 10, 52 Abs. 1 und 3, 53 Abs. 1, 66 Abs. 1 Z 4 und 6 und Abs. 2, 75 Abs. 1, 82 Abs. 2, 105 Abs. 1, 111 Abs. 4, 112, 113 Abs. 3, 114 Abs. 1, 115 Abs. 2, 126 Abs. 3, 127 Abs. 2, 133 Abs. 1 und 2, 147 Abs. 1 Z 2, 176 Abs. 2, 182 Abs. 3a, 194 bis 196, 221 Abs. 1, 247a Abs. 1, 260 Abs. 3, 270 Abs. 4, 271 Abs. 1a, 343 Abs. 1, 357 Abs. 2, 377, 381 Abs. 3, 445a Abs. 2, 458 und 488 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Juni 2009 in Kraft. Die Bestimmungen der §§ 83 Abs. 5 und 115a bis 115d in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten jedoch mit 1. Jänner 2010 in Kraft. Die durch dieses Bundesgesetz geänderten Bestimmungen sind in Strafverfahren nicht anzuwenden, in denen vor seinem Inkrafttreten das Urteil gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen. Die Bestimmungen der §§ 115a bis 115d in der Fassung dieses Bundesgesetzes sind auch auf Verfahren anzuwenden, die vor ihrem Inkrafttreten abgebrochen wurden. Die Bestimmungen der §§ 194 bis 196 in der Fassung dieses Bundesgesetzes sind auch auf vor dem Inkrafttreten eingebrachte Anträge auf Fortführung anzuwenden, soweit sie von der Oberstaatsanwaltschaft noch nicht dem Oberlandesgericht vorgelegt wurden. Die Oberstaatsanwaltschaft hat in diesen Fällen in sinngemäßer Anwendung der Bestimmung des § 195 Abs. 3 in der Fassung dieses Bundesgesetzes vorzugehen.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

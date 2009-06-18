@@ -8164,6 +8164,16 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 (2) § 279 ABGB in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 ist bei der erstmaligen Bestellung zum Sachwalter ab dem 1. Juli 2007 anzuwenden. Zudem hat das Gericht in angemessenen Zeitabständen zu überprüfen, ob anstelle eines Sachwalters, der die Voraussetzungen des § 279 Abs. 5 ABGB nicht erfüllt, ein anderer Sachwalter in Betracht kommt. Bis zum 1. Juli 2010 sollen tunlichst alle Sachwalter diese Voraussetzungen erfüllen.
 (3) (Anm.: betrifft andere Rechtsvorschrift)
 
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40105805","since":"2009-06-18"} -->
+
+**Artikel 16**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen zum 1. Abschnitt**
+**(Anm.: aus BGBl. I Nr. 52/2009, zu § 279, JGS Nr. 946/1811)**
+(1) Die Art. 4, 5, 6, 7, 8, 10, 11, 12, 14 und 15 treten, soweit nichts anderes angeordnet ist, mit 1. Juli 2009 in Kraft.
+(2) Art. 4 (§ 279 Abs. 5 ABGB) in der Fassung dieses Bundesgesetzes ist ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag anzuwenden. Zudem hat das Gericht in angemessenen Zeitabständen zu überprüfen, ob anstelle eines Sachwalters, der die Voraussetzungen des § 279 Abs. 5 ABGB nicht erfüllt, ein anderer Sachwalter in Betracht kommt. Bis zum 1. Juli 2012 sollen tunlichst alle Sachwalter diese Voraussetzungen erfüllen.
+(3) – (19) (Anm.: betrifft andere Rechtsvorschriften)
+
 ## Art. 18 § 2
 <!-- {"label":"Art. 18 § 2","id":"NOR40013555","since":"2001-07-01"} -->
 

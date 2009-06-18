@@ -1099,15 +1099,15 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40057871","since":"2005-01-01"} -->
+<!-- {"label":"Art. 16","id":"NOR40106052","since":"2009-06-18"} -->
 
-**Artikel XVI**
-**In-Kraft-Treten und Vollziehung**
-**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 55 und 101, RGBl. Nr. 111/1895)**
-(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
-(2) §§ 55 und 101 JN sowie §§ 27, 502 und 517 ZPO in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist.
-(Anm.: Abs. 3 bis Abs. 5 betreffen andere Rechtsvorschriften)
-(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**Artikel 16**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen zum 1. Abschnitt**
+**(Anm.: aus BGBl. I Nr. 52/2009, zu den §§ 7a, 56 und 60, RBGBl. Nr. 111/1895)**
+(1) Die Art. 4, 5, 6, 7, 8, 10, 11, 12, 14 und 15 treten, soweit nichts anderes angeordnet ist, mit 1. Juli 2009 in Kraft.
+(Anm.: Abs. 2 bis Abs. 4 betreffen andere Rechtsvorschriften)
+(5) Art. 5 Z 3 und 4 (§§ 101 und 162 AußStrG), Art. 12 Z 1, 2 und 3 (§§ 7a, 56 und § 60 JN), Art. 6 Z 1 (§ 54b EO) und Art. 15 Z 1, 2 und 9 (§§ 27, 29 und 244 ZPO) in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 30. Juni 2009 bei Gericht angebracht wurde.
+(Anm.: Abs. 6 bis Abs. 13 betreffen andere Rechtsvorschriften)
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160152","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->

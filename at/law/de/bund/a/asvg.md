@@ -1794,7 +1794,7 @@ Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles de
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40066290","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 80a","id":"NOR40105957","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 80a. (1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 1,5 Milliarden Schilling am 20. November 1992 zu überweisen.
 (2) Abweichend von § 80 Abs. 1 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich gegenüber dem nach § 80 Abs. 1 zu ermittelnden Betrag vermindert:
@@ -1811,6 +1811,7 @@ Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles de
 zu überweisen.
 (6) Die Allgemeine Unfallversicherungsanstalt hat am 16. Oktober 2000 an den beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g) 1 000 Millionen Schilling zu überweisen.
 (7) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a) 100 Millionen Euro am 15. September 2005 zu überweisen.
+(8) Der Bund leistet am 1. Juli 2009 für das Geschäftsjahr 2009 dem Hauptverband einen Betrag von 45 Millionen Euro, den dieser auf die Gebietskrankenkassen entsprechend deren negativem Reinvermögen zum 31. Dezember 2008 unverzüglich aufzuteilen hat.
 
 ## § 80b
 <!-- {"label":"§ 80b","id":"NOR12093541","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -9680,6 +9681,14 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 33/2009**
 § 642. (1) § 31 Abs. 3 Z 12, die Überschrift zu Abschnitt V, Sechster Teil, die Überschrift zu § 351c sowie die §§ 351c Abs. 1, 5 und 7 Z 1, 351d Abs. 1 letzter Satz, 351e Abs. 1 erster Satz und Abs. 2 erster Satz, 351i Abs. 1 Z 1 lit. a sowie Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2009 treten rückwirkend mit 1. Jänner 2009 in Kraft.
 (2) Auf Anträge auf Aufnahme in den Erstattungskodex und auf sonstige Anträge nach der Verfahrensordnung zur Herausgabe des Erstattungskodex nach § 351g, die bis zum Ablauf des 31. Dezember 2008 beim Hauptverband eingelangt sind, ist die am 31. Dezember 2007 geltende Rechtslage anzuwenden. Dies gilt auch für sonstige Verfahren nach dieser Verfahrensordnung, die bis zum Ablauf des 31. Dezember 2008 eingeleitet wurden.
+
+## § 643
+<!-- {"label":"§ 643","id":"NOR40105965","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Schlussbestimmungen zu Art. 48 des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52**
+§ 643. (1) § 447a Abs. 5 tritt mit Ablauf des 30. September 2009 außer Kraft.
+(2) Die Aufteilung der Mittel der Rücklage nach § 447a Abs. 5 hat in der Weise zu erfolgen, dass die Wiener Gebietskrankenkasse 33 Millionen Euro erhält. Die verbleibenden Mittel sind auf die übrigen Gebietskrankenkassen entsprechend ihrer in den Ausgleichsfonds nach § 447a im Jahr 2008 eingezahlten Beiträge aufzuteilen.
+(3) Ab dem Geschäftsjahr 2009 sind die Mittel der pauschalen Beihilfe nach § 1 Abs. 2 GSBG in der Höhe von 4,3 % der Krankenversicherungsaufwendungen, die bei Versicherungsträgern mit negativem Reinvermögen über die vollständige Abgeltung der nicht abziehbaren Vorsteuer hinausgehen (Überdeckung), vom Hauptverband auf diese Krankenversicherungsträger entsprechend der jeweiligen nicht abziehbaren Vorsteuer des Abrechnungsjahres zu verteilen; bei Versicherungsträgern mit positivem Reinvermögen ist eine derartige Überdeckung vom Hauptverband auf die Krankenversicherungsträger entsprechend deren negativem Reinvermögen des Abrechnungsjahres zu verteilen. Bei der vorläufigen monatlichen Weiterleitung ist vom negativen Reinvermögen des zuletzt abgeschlossenen Geschäftsjahres auszugehen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

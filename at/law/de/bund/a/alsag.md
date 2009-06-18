@@ -40,7 +40,7 @@ language_status: "official"
 (17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach Umlagerung – anfällt. Der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, darf nicht mehr als fünf Volumsprozent betragen und es dürfen auch keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen (Kunststoffe, Holz, Papier usw.), vorliegen; diese bodenfremden Bestandteile müssen bereits vor der Aushub- oder Abräumtätigkeit im Boden oder Untergrund vorhanden sein. Das Bodenaushubmaterial kann von einem oder mehreren Standorten stammen, wenn das Vermischungsverbot eingehalten wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40096275","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40106201","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -61,19 +61,15 @@ language_status: "official"
 - 4. Bodenaushubmaterial, sofern dieses zulässigerweise für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet wird,
 - 5. Erdaushub, der im Zusammenhang mit einer Baumaßnahme im unbedingt erforderlichen Ausmaß zulässigerweise für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet wird; weiters Erdaushub, sofern dieser die Grenzwerte für die Annahme von Abfällen auf einer Inertabfalldeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 3 und 4), BGBl. II Nr. 39/2008, oder die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39/2008, einhält und auf einer dafür genehmigten Deponie abgelagert wird,
 - 6. mineralische Baurestmassen, wie Asphaltgranulat, Betongranulat, Asphalt/Beton-Mischgranulat, Granulat aus natürlichem Gestein, Mischgranulat aus Beton oder Asphalt oder natürlichem Gestein oder gebrochene mineralische Hochbaurestmassen, sofern durch ein Qualitätssicherungssystem gewährleistet wird, dass eine gleichbleibende Qualität gegeben ist, und diese Abfälle im Zusammenhang mit einer Baumaßnahme im unbedingt erforderlichen Ausmaß zulässigerweise für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet werden,
-- 7. Abfälle mit hohem biogenen Anteil gemäß § 5 Abs. 1 Z 5 des Ökostromgesetzes, BGBl. I Nr. 149/2002, welche für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
+- 7. Abfälle mit hohem biogenen Anteil gemäß § 5 Abs. 1 Z 1 des Ökostromgesetzes, BGBl. I Nr. 149/2002, welche für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 8. tierische Nebenprodukte gemäß der Verordnung (EG) Nr. 1774/2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 273 vom 10.10.2002 S 1, zuletzt geändert durch die Verordnung (EG) Nr. 829/2007, ABl. Nr. L 191 vom 21.07.2007 S 1, welche nach der in Anhang V Kapitel III dieser Verordnung genannten Methode 1 verarbeitet wurden und für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 9. nicht gefährliche Schlämme aus Anlagen zur Behandlung von Abwässern, sofern die Schlämme für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 10. Rückstände aus dem Betrieb einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, sofern diese Rückstände auf einer dafür genehmigten Deponie abgelagert oder zulässigerweise im Bergversatz verwendet werden.
 Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nimmt, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für die Ausnahme vorliegen.
 (2) Von der Beitragspflicht ausgenommen ist
-(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 40/2008)
-- 2. das Umlagern von Abfällen innerhalb einer Deponie oder
-- 3. eine beitragspflichtige Tätigkeit, soweit für diese Abfälle bereits ein Altlastenbeitrag entrichtet wurde.
-Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, dass Sicherungs- oder Sanierungsmaßnahmen für die entsprechende Verdachtsfläche oder Altlast genehmigt oder beauftragt wurden, zu erbringen.
-(3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
-- 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
-- 2. die Herstellung erfolgt nach detaillierten Plänen eines konkreten Projekts, wobei die relevanten Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) gewährleistet und die Anforderungen der Anlage 1 eingehalten werden.
+- 1. das Umlagern von Abfällen innerhalb einer Deponie oder
+- 2. eine beitragspflichtige Tätigkeit, soweit für diese Abfälle bereits ein Altlastenbeitrag entrichtet wurde.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 40/2008)
 (3a) Von der Beitragspflicht ausgenommen ist eine
 - 1. Rekultivierungsschicht oder
 - 2. temporäre Oberflächenabdeckung,
@@ -199,13 +195,13 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 - 7. zur Finanzierung von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40087625","since":"2007-06-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40106202","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
 (2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht. Für die Besorgung der Aufgaben des Landeshauptmanns gemäß § 13 können angemessene Vorschüsse geleistet werden. Die Endabrechnung des Landeshauptmanns mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat längstens zwei Monate nach Vorliegen der Endabrechnung des Auftragnehmers zu erfolgen.
-(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2007 und 2008 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür pro Jahr bis zu 7,5 Millionen Euro aus den Mitteln der Altlastenbeiträge zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal- und Amtssachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
+(4) Für den Fall, dass über die budgetären Vorkehrungen im Jahr 2010 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür bis zu 7,5 Millionen Euro aus den Mitteln der Altlastenbeiträge zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal- und Amtssachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40059773","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -321,7 +317,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40096284","since":"2008-01-31","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"Art. 7","id":"NOR40106203","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -348,6 +344,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (16) § 11 Abs. 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 treten mit 1. Juni 2007 in Kraft.
 (17) § 2 Abs. 8 und 17, § 3 Abs. 1, 1a und 3a, § 4 Z 1 und 2, § 6 Abs. 1, 4, 4b und 6, § 7 Abs. 1, § 8, § 9 Abs. 1, 1a und 2, § 9a Abs. 1 bis 3 und § 10 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2008 treten mit 1. April 2008 in Kraft. Zugleich treten § 2 Abs. 8a bis 10, § 3 Abs. 2, § 6 Abs. 2 und 3 und § 27, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 (18) § 2 Abs. 15, § 3 Abs. 3 und Anlage 1 treten mit Ablauf des 30. Juni 2009 außer Kraft.
+(19) § 3 Abs. 1a und 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->

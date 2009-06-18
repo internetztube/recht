@@ -4764,17 +4764,23 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 Durch Art. II Z 3 bis 7 (§§ 64, 64a, 64b, 68, 70 und 71 ZPO) und Art. VII (Übermittlung von Anträgen auf Verfahrenshilfe im Anwendungsbereich der Richtlinie 2003/8/EG zur Verbesserung des Zugangs zum Recht bei Streitsachen mit grenzüberschreitendem Bezug durch Festlegung gemeinsamer Mindestvorschriften für die Prozesskostenhilfe in derartigen Streitsachen (Prozesskostenhilferichtlinie 2003/8/EG – PKH-RL)) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen über die Verfahrenshilfe in der Zivilprozessordnung (§§ 63ff ZPO) wird die Richtlinie des Rates 2003/8/EG zur Verbesserung des Zugangs zum Recht bei Streitsachen mit grenzüberschreitendem Bezug durch Festlegung gemeinsamer Mindestvorschriften für die Prozesskostenhilfe in derartigen Streitsachen umgesetzt. Durch Art. V Z 6 im Verein mit den geltenden Bestimmungen über den Datenschutz im Datenschutzgesetz 2000 wird die Richtlinie des Rates 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr umgesetzt.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40057971","since":"2005-01-01"} -->
+<!-- {"label":"Art. 16","id":"NOR40106077","since":"2009-06-18"} -->
 
-**Artikel XVI**
-**In-Kraft-Treten und Vollziehung**
-**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 27, 64, 64a, 64b, 68, 70, 71, 72, 224, 502 und 517, RGBl. Nr. 113/1895)**
-(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
-(2) §§ 55 und 101 JN sowie §§ 27, 502 und 517 ZPO in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist.
-(3) Art. II Z 3 bis 8 und 11 (§§ 64, 64a, 64b, 68, 70, 71, 72 und 224 ZPO) sowie Art. VI Z 3 (§ 45 RAO) treten mit 1. Dezember 2004 in Kraft. Der Inhalt der gewährten Begünstigungen richtet sich –
-mit Ausnahme des § 64 Abs. 1 Z 5 ZPO – ab diesem Zeitpunkt auch dann nach den Bestimmungen in der Fassung dieses Bundesgesetzes, wenn die Verfahrenshilfe schon vor dem In-Kraft-Treten bewilligt wurde. Die in § 64 Abs. 1 Z 5 ZPO genannte Begünstigung muss in einem solchen Fall ergänzend beantragt werden. § 72 ZPO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Datum der Entscheidung nach dem 30. November 2004 liegt.
-(Anm.: Abs. 4 und 5 betrifft andere Rechtsvorschrift)
-(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**Artikel 16**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen zum 1. Abschnitt**
+**(Anm.: aus BGBl. I Nr. 52/2009, zu den §§ 27, 29, 54, 63, 93, 106, 244, 332, 371, 440 480, 483, 492, 500, 501, 502, 505, 508, 517, 518 und 528, RBGBl. Nr. 113/1895)**
+(1) Die Art. 4, 5, 6, 7, 8, 10, 11, 12, 14 und 15 treten, soweit nichts anderes angeordnet ist, mit 1. Juli 2009 in Kraft.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschrift)
+(3) Art. 15 Z 14, 15, 16 und 18 lit. b (§§ 480, 483, 492 und 501 Abs. 1 letzter Satz ZPO) in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. Juni 2009 liegt.
+(4) Art. 5 Z 1 und 2 (§§ 62 und 63 AußStrG) und Art. 16 Z 17, 19, 20, 21 und 24 (§§ 500, 502, 505, 508 und § 528 ZPO) in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 30. Juni 2009 liegt.
+(5) Art. 5 Z 3 und 4 (§§ 101 und 162 AußStrG), Art. 12 Z 1, 2 und 3 (§§ 7a, 56 und § 60 JN), Art. 6 Z 1 (§ 54b EO) und Art. 15 Z 1, 2 und 9 (§§ 27, 29 und 244 ZPO) in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 30. Juni 2009 bei Gericht angebracht wurde.
+(Anm.: Abs. 6 und . 7 betreffen andere Rechtsvorschriften)
+(8) Art. 6 Z 3 (§ 66 EO) und Art. 15 Z 11, 13, 18 lit. a, 22 und 23 (§§ 332, 440, 501 Abs. 1 erster Satz, 517 und § 518 ZPO) in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn das Datum der Entscheidung der ersten Instanz nach dem 30. Juni 2009 liegt.
+(Anm.: Abs. 9 betrifft andere Rechtsvorschrift)
+(10) Art. 15 Z 2a (§ 54 ZPO) in der Fassung dieses Bundesgesetzes ist auf Verfahren anzuwenden, in denen der Schluss der mündlichen Verhandlung erster Instanz nach dem 30. Juni 2009 liegt.
+(11) Art. 15 Z 3 (§ 63 ZPO) in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Antrag auf Bewilligung der Verfahrenshilfe nach dem 30. Juni 2009 gestellt wird.
+(12) Art. 15 Z 4 und 12 (§§ 93 und 371 ZPO) treten mit 1. Jänner 2010 in Kraft. Sie sind in der Fassung dieses Bundesgesetzes anzuwenden, wenn das zuzustellende Schriftstück nach dem 31. Dezember 2009 abgefertigt wird.
+(13) Art. 15 Z 5 (§ 106 ZPO) in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das zuzustellende Schriftstück nach dem 30. Juni 2009 abgefertigt wird.
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160147","since":"1983-05-01"} -->

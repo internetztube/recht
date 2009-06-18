@@ -143,13 +143,13 @@ Dritter Abschnitt
 (2) Die zeitliche Freiheitsstrafe beträgt mindestens einen Tag und höchstens zwanzig Jahre.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40059216","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40105966","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Geldstrafen
+**Geldstrafen**
 § 19. (1) Die Geldstrafe ist in Tagessätzen zu bemessen. Sie beträgt mindestens zwei Tagessätze.
-(2) Der Tagessatz ist nach den persönlichen Verhältnissen und der wirtschaftlichen Leistungsfähigkeit des Rechtsbrechers im Zeitpunkt des Urteils erster Instanz zu bemessen. Der Tagessatz ist jedoch mindestens mit 2 Euro und höchstens mit 500 Euro festzusetzen.
+(2) Der Tagessatz ist nach den persönlichen Verhältnissen und der wirtschaftlichen Leistungsfähigkeit des Rechtsbrechers im Zeitpunkt des Urteils erster Instanz zu bemessen. Der Tagessatz ist jedoch mindestens mit 4 Euro und höchstens mit 5 000 Euro festzusetzen.
 (3) Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe festzusetzen. Ein Tag Ersatzfreiheitsstrafe entspricht dabei zwei Tagessätzen.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 762/1996)
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 762/1996)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40033801","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
