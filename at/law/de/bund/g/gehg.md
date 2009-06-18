@@ -2083,7 +2083,7 @@ L 3 | 268,5 | 281,8 | 306,9 | 334,6 | 362,6
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40103662","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 61","id":"NOR40105996","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Überschreitet der Lehrer durch
@@ -2133,6 +2133,23 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 (12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
 - 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
+(13) Der Lehrer kann durch Erklärung bewirken, dass Mehrdienstleistungen, die mit einer Vergütung gemäß Abs. 2 (gegebenenfalls in Verbindung mit Abs. 4) abzugelten wären, zur Gänze oder zu einem bestimmten Hundertsatz nicht zu vergüten sind, sondern mit der Zahl von Unterrichtsstunden im Sinne des Abs. 2 (Wochen-Werteinheiten) seinem Zeitkonto gutgeschrieben werden (Teilgutschrift).
+(14) Die Erklärung gemäß Abs. 13 bezieht sich auf ein Unterrichtsjahr. Sie ist bis 30. September des betreffenden Unterrichtsjahres abzugeben und ist unwiderruflich.
+(15) Die von Erklärungen gemäß Abs. 13 und 14 erfassten Unterrichtsjahre bilden die Ansparphase. Die Summe der während der Ansparphase je Unterrichtsjahr erworbenen Teilgutschriften bildet die Gesamtgutschrift. Die jeweiligen Teilgutschriften und die Gesamtgutschrift sind dem Lehrer auf Verlangen einmal jährlich mitzuteilen.
+(16) Der Verbrauch von gutgeschriebenen Wochen-Werteinheiten ist unter folgenden Voraussetzungen zulässig:
+- 1. Der Lehrer muss zum Zeitpunkt des Beginns des Verbrauchs das 50. Lebensjahr bereits vollendet haben.
+- 2. Die durch den Verbrauch frei werdenden Wochenstunden sind von einer neu aufzunehmenden Lehrkraft zu übernehmen.
+- 3. Der Verbrauch ist auf Antrag zu bewilligen, wenn dem Verbrauch keine wichtigen dienstlichen Interessen entgegenstehen oder der Verbrauch ansonsten während der verbleibenden aktiven Dienstzeit nicht möglich wäre. Der Antrag kann nur bis 1. März des vorangehenden Unterrichtsjahres gestellt werden.
+- 4. Der Verbrauch hat in Form einer Freistellung von der regelmäßigen Lehrverpflichtung für ein ganzes Schuljahr im Ausmaß von 50 bis 100 vH der regelmäßigen Lehrverpflichtung zu erfolgen. Im Schuljahr, in dem der Lehrer in den Ruhestand versetzt wird oder übertritt, ist ein Verbrauch auch für einen Teil des Schuljahres zulässig.
+- 5. Für eine Freistellung im Ausmaß 100 vH der regelmäßigen Lehrverpflichtung sind 720 Wochen-Werteinheiten von der Gesamtgutschrift abzubuchen. Für eine anteilige Freistellung ist der entsprechende Anteil abzubuchen. Im Fall der Z 4 letzter Satz sind für einen Monat 60 Wochen-Werteinheiten und für einen Tag zwei Wochen-Werteinheiten abzubuchen.
+- 6. Während einer gänzlichen Freistellung ruht der Anspruch auf eine Dienstzulage nach den §§ 57 bis 59 oder auf eine Dienstzulage und eine Vergütung nach § 71.
+(17) Während einer gänzlichen Freistellung darf der Lehrer nicht zur Dienstleistung herangezogen werden. Während einer teilweisen Freistellung ist § 213 Abs. 7 zweiter Satz BDG 1979 sinngemäß anzuwenden.
+(18) Nicht durch Freistellung verbrauchte Wochen-Werteinheiten sind
+- 1. auf Antrag, wobei sich dieser nur auf die Gesamtgutschrift beziehen kann,
+- 2. im Fall des Ausscheidens aus dem Dienststand oder Dienstverhältnis oder
+- 3. im Fall der Überstellung in eine andere Besoldungsgruppe
+gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpunkt der Antragstellung, des Ausscheidens oder der Überstellung zu vergüten.
+(19) Die Bundesministerin für Unterricht, Kunst und Kultur hat im Einvernehmen mit dem Bundeskanzler der Bundesregierung jährlich, erstmals im Jahr 2010, einen schriftlichen Bericht über die Inanspruchnahme des Zeitkontomodells und über die aufgrund von Freistellungen erforderlichen Neuaufnahmen vorzulegen.
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40103663","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
@@ -3685,26 +3702,26 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
 
 ## § 113h
-<!-- {"label":"§ 113h","id":"NOR40093520","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 113h","id":"NOR40106014","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich
 des Bundesministeriums für Inneres
 und die Bundesheerreform 2010
-§ 113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des § 113e Abs. 2 an Stelle der Zulagen nach § 36 und § 77 eine ruhegenussfähige Ergänzungszulage.
-(1a) Wird in Folge der Bundesheerreform 2010 im Bereich des Bundesministeriums für Landesverteidigung ein Beamter des Militärischen Dienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen, oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm
+§113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß §38 BDG1979 versetzt oder gemäß §40 Abs.2 BDG1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des §113e Abs.2 an Stelle der Zulagen nach §36 und §77 eine ruhegenussfähige Ergänzungszulage.
+(1a) Wird in Folge der Bundesheerreform 2010 im Bereich des Bundesministeriums für Landesverteidigung ein Beamter des Militärischen Dienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes gemäß §38 BDG1979 versetzt oder gemäß §40 Abs.2 BDG1979 einer Verwendungsänderung unterzogen, oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm
 - 1. ein Differenzausgleich und
-- 2. wenn der Beamte des Militärischen Dienstes nicht mehr in einem Bereich, der der Einsatzorganisation zugeordnet ist, tätig ist, an Stelle der Zulage nach § 98 für die Dauer von 6 Jahren eine ruhegenussfähige Ergänzungszulage.
-§ 113e ist mit der Maßgabe anzuwenden, dass abweichend von § 113e Abs. 2 der Zeitraum des möglichen Fortbezuges der bisherigen Funktionszulage spätestens nach sechs Jahren endet.
-(2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
-(3) Die Höhe des Differenzausgleiches nach Abs. 1 und 1a Z 1 ergibt sich aus dem Unterschied zwischen
-- 1. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
-- 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
-solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
-(4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind anzuwenden:
-- 1. § 15 Abs. 4 und 5 und
-- 2. § 15a Abs. 2.
-(5) Die Abs. 1, 2, 3 und 4 sind nur auf jene Beamten des Bundesministeriums für Inneres anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31. März 2006 erfolgt ist.
-(6) Die Abs. 1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1. Juli 2009 erfolgt ist.
+- 2. wenn der Beamte des Militärischen Dienstes nicht mehr in einem Bereich, der der Einsatzorganisation zugeordnet ist, tätig ist, an Stelle der Zulage nach §98 für die Dauer von 6 Jahren eine ruhegenussfähige Ergänzungszulage.
+§113e ist mit der Maßgabe anzuwenden, dass abweichend von §113e Abs.2 der Zeitraum des möglichen Fortbezuges der bisherigen Funktionszulage spätestens nach sechs Jahren endet.
+(2) Die Höhe der Ergänzungszulage nach Abs.1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
+(3) Die Höhe des Differenzausgleiches nach Abs.1 und 1a Z1 ergibt sich aus dem Unterschied zwischen
+- 1. der Summe der Nebengebühren gemäß den §§18, 19a, 19b, 82, 82a, 83 und Art.XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
+- 2. der Summe der Nebengebühren gemäß den §§18, 19a, 19b, 82, 82a, 83 und Art.XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
+solange die in Z1 angeführte Summe die in Z2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
+(4) Auf den nach Abs.3 gebührenden Differenzausgleich sind anzuwenden:
+- 1. §15 Abs.4 und 5 und
+- 2. §15a Abs.2.
+(5) Die Abs.1, 2, 3 und 4 sind nur auf jene Beamten des Bundesministeriums für Inneres anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31.März 2006 erfolgt ist.
+(6) Die Abs.1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung und Sport anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1.Jänner 2011 erfolgt.
 
 ## § 113i
 <!-- {"label":"§ 113i","id":"NOR40103696","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
