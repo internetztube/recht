@@ -103,20 +103,13 @@ Ort des innergemeinschaftlichen Erwerbs
 (8) Der innergemeinschaftliche Erwerb wird in dem Gebiet des Mitgliedstaates bewirkt, in dem sich der Gegenstand am Ende der Beförderung oder Versendung befindet. Verwendet der Erwerber gegenüber dem Lieferer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt der Erwerb solange in dem Gebiet dieses Mitgliedstaates als bewirkt, bis der Erwerber nachweist, daß der Erwerb durch den im ersten Satz bezeichneten Mitgliedstaat besteuert worden ist. Im Falle des Nachweises gilt § 16 sinngemäß.
 
 ## Art. 3a
-<!-- {"label":"Art. 3a","id":"NOR12054864","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 3a","id":"NOR40106441","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Sonstige Leistung
-Vermittlungsleistungen
-Art. 3a. (1) Verwendet bei einer Vermittlungsleistung der Leistungsempfänger gegenüber dem Vermittler eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt die unter dieser Nummer in Anspruch genommene Vermittlungsleistung als in dem Gebiet des anderen Mitgliedstaates ausgeführt. Diese Regelung gilt nicht für die unter § 3a Abs. 6 und Abs. 10 Z 11 fallenden Vermittlungsleistungen.
-Beförderungsleistungen und damit zusammenhängende sonstige Leistungen
-(2) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und in dem Gebiete eines anderen Mitgliedstaates endet (innergemeinschaftliche Beförderung eines Gegenstandes), wird an dem Ort ausgeführt, an dem die Beförderung des Gegenstandes beginnt. Verwendet der Leistungsempfänger gegenüber dem Beförderungsunternehmer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt die unter dieser Nummer in Anspruch genommene Beförderungsleistung als in dem Gebiet des anderen Mitgliedstaates ausgeführt.
-Das gilt auch für die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und endet, und die damit in Zusammenhang stehenden in § 3a Abs. 8 lit. b bezeichneten Leistungen, wenn die Beförderung in unmittelbarem Zusammenhang mit einer innergemeinschaftlichen Beförderung dieses Gegenstandes erfolgt.
-(3) Für in § 3a Abs. 8 lit. b bezeichnete Leistungen, die im Zusammenhang mit der innergemeinschaftlichen Beförderung eines Gegenstandes stehen, gilt Abs. 1 erster Satz entsprechend.
-(4) Die Vermittlung der innergemeinschaftlichen Beförderung eines Gegenstandes wird an dem Ort erbracht, an dem die Beförderung des Gegenstandes beginnt.
-Die Vermittlung einer im Abs. 3 bezeichneten Leistung wird an dem Ort erbracht, an dem die vermittelte Leistung gemäß § 3a Abs. 8 lit. b erbracht wird.
-(5) Im Falle einer unfreien Versendung (§ 12 Abs. 2 Z 3) gilt die Beförderung als für das Unternehmen des Empfängers der Sendung ausgeführt, wenn diesem die Rechnung über die Beförderung erteilt wird.
-Leistungen an beweglichen körperlichen Gegenständen
-(6) Für die in § 3a Abs. 8 lit. c bezeichneten Leistungen gilt Abs. 1 erster Satz entsprechend, ausgenommen der Gegenstand verbleibt nach Erbringung der sonstigen Leistung im Mitgliedstaat, in dem diese Leistung erbracht worden ist.
+Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und in dem Gebiete eines anderen Mitgliedstaates endet (innergemeinschaftliche Beförderung eines Gegenstandes), für einen Nichtunternehmer im Sinne des § 3a Abs. 5 Z 3, wird an dem Ort ausgeführt, an dem die Beförderung des Gegenstandes beginnt.
+(2) Im Falle einer unfreien Versendung (§ 12 Abs. 2 Z 3) gilt die Beförderung als für das Unternehmen des Empfängers der Sendung ausgeführt, wenn diesem die Rechnung über die Beförderung erteilt wird.
+(3) Werden Restaurant- und Verpflegungsdienstleistungen an Bord eines Schiffes, in einem Luftfahrzeug oder in einer Eisenbahn während einer Beförderung innerhalb der Gemeinschaft erbracht, so gilt der Abgangsort des jeweiligen Personenbeförderungsmittels im Gemeinschaftsgebiet als Ort der sonstigen Leistung.
+(4) Als Beförderung innerhalb des Gemeinschaftsgebiets im Sinne des Abs. 3 gilt die Beförderung oder der Teil der Beförderung zwischen dem Abgangsort und dem Ankunftsort des Beförderungsmittels im Gemeinschaftsgebiet ohne Zwischenaufenthalt außerhalb des Gemeinschaftsgebiets. Abgangsort im Sinne des ersten Satzes ist der erste Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende in das Beförderungsmittel einsteigen können. Ankunftsort im Sinne des ersten Satzes ist der letzte Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende das Beförderungsmittel verlassen können. Hin- und Rückfahrt gelten als gesonderte Beförderungen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12054193","since":"1995-01-01"} -->
@@ -158,11 +151,11 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40062055","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 11","id":"NOR40106442","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
-Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 und 6 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
-(2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 oder über sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 und 6 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
+Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
+(2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 180/2004)
 (5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen.
@@ -183,15 +176,16 @@ Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten 
 (4) § 12 Abs. 2 Z 2 gilt nicht für den innergemeinschaftlichen Erwerb.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR40062057","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 18","id":"NOR40106443","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Aufzeichnungspflichten**
-Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen – für den innergemeinschaftlichen Erwerb von Gegenständen und – für die Lieferungen, für die die Steuer gemäß Art. 25 Abs. 5
-geschuldet wird,
+Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen
+– für den innergemeinschaftlichen Erwerb von Gegenständen und
+– für die Lieferungen, für die die Steuer gemäß Art. 25 Abs. 5 geschuldet wird,
 jeweils getrennt nach Steuersätzen, sowie die hierauf entfallenden Steuerbeträge zu ersehen sein.
 Aus den Aufzeichnungen des Erwerbers, der eine inländische Umsatzsteuer-Identifikationsnummer verwendet, müssen die Entgelte für die Lieferungen im Sinne des Art. 25 Abs. 5 sowie die Umsatzsteuer-Identifikationsnummern der Empfänger dieser Lieferungen zu ersehen sein.
 (2) Gegenstände, die der Unternehmer zu seiner Verfügung vom Inland in das übrige Gemeinschaftsgebiet verbringt, müssen aufgezeichnet werden, wenn es sich um eine vorübergehende Verwendung im Sinne des Art. 3 Abs. 1 Z 1 lit. e bis g handelt.
-(3) Gegenstände, die der Unternehmer aus einem anderen Mitgliedstaat zur Ausführung einer sonstigen Leistung im Sinne des Art. 3a Abs. 6 erhält, müssen aufgezeichnet werden.
+(3) Gegenstände, die der Unternehmer von einem im übrigen Gemeinschaftsgebiet ansässigen Unternehmer im Sinne des § 3a Abs. 5 Z 1 und 2 zur Ausführung von Arbeiten an diesen beweglichen körperlichen Gegenständen oder zur Begutachtung erhält, müssen aufgezeichnet werden.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR40044041","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -214,7 +208,7 @@ Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40068091","since":"2005-08-20","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"Art. 21","id":"NOR40106444","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Voranmeldung und Vorauszahlung, Veranlagung
 **Nichtunternehmer**
@@ -222,7 +216,7 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 **Fahrzeugeinzelbesteuerung**
 (2) In den Fällen der Fahrzeugeinzelbesteuerung (Art. 20 Abs. 2) hat der Erwerber spätestens bis zum Ablauf eines Monates, nach dem die Steuerschuld entstanden ist (Fälligkeitstag), eine Steuererklärung auf amtlichem Vordruck abzugeben, in der er die zu entrichtende Steuer selbst zu berechnen hat (Steueranmeldung). Gibt der Erwerber die Steueranmeldung nicht ab oder erweist sich die Selbstberechnung als nicht richtig, so kann das Finanzamt die Steuer festsetzen. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 **Zusammenfassende Meldung**
-(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jeden Kalendermonat (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen ausgeführt hat, beim Finanzamt eine Meldung abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Unternehmer, für die das Kalendervierteljahr der Voranmeldungszeitraum ist (§ 21 Abs. 2), haben diese Meldung bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates abzugeben. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
+(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jeden Kalendermonat (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen ausgeführt hat, beim Finanzamt eine Meldung abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Das gilt auch, wenn er im übrigen Gemeinschaftsgebiet steuerpflichtige sonstige Leistungen ausgeführt hat, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet. Unternehmer, für die das Kalendervierteljahr der Voranmeldungszeitraum ist (§ 21 Abs. 2), haben diese Meldung bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates abzugeben. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
 (4) Eine innergemeinschaftliche Warenlieferung im Sinne dieser Vorschrift ist
 - 1. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 1 mit Ausnahme der Lieferungen neuer Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer;
 - 2. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 2 Z 1;
@@ -235,10 +229,13 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 - 2. für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 Z 2
   - a) die Umsatzsteuer-Identifikationsnummern des Unternehmers in den Mitgliedstaaten, in die er Gegenstände verbracht hat und
   - b) die darauf entfallende Summe der Bemessungsgrundlagen;
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 756/1996)
+- 3. für im übrigen Gemeinschaftsgebiet ausgeführte steuerpflichtige sonstige Leistungen, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet
+  - a) die Umsatzsteuer-Identifikationsnummer jedes Leistungsempfängers, die ihm in einem anderen Mitgliedstaat erteilt worden ist und unter der die steuerpflichtigen sonstigen Leistungen an ihn erbracht worden sind, und
+  - b) für jeden Leistungsempfänger die Summe der Bemessungsgrundlagen der an ihn erbrachten steuerpflichtigen sonstigen Leistungen.
 (7) Die Angaben nach Abs. 6 Z 1 und 2 sind für den Meldezeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Warenlieferung ausgestellt wird, spätestens jedoch für den Meldezeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Warenlieferung folgende Monat endet.
+Die Angaben nach Abs. 6 Z 3 sind für den Meldezeitraum zu machen, in dem die steuerpflichtige sonstige Leistung ausgeführt wird.
 (8) Erkennt der Unternehmer nachträglich, daß eine von ihm abgegebene Zusammenfassende Meldung unrichtig oder unvollständig ist, so ist er verpflichtet, die ursprüngliche Zusammenfassende Meldung innerhalb eines Monates zu berichtigen.
-(9) Die Zusammenfassende Meldung gilt als Steuererklärung. § 135 der Bundesabgabenordnung ist sinngemäß mit der Maßgabe anzuwenden, daß der Verspätungszuschlag 1% der Summe aller nach Abs. 6 Z 1 lit. b und Z 2 lit. b zu meldenden Bemessungsgrundlagen für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 nicht übersteigen und höchstens 2 200 Euro betragen darf.
+(9) Die Zusammenfassende Meldung gilt als Steuererklärung. § 135 der Bundesabgabenordnung ist sinngemäß mit der Maßgabe anzuwenden, dass der Verspätungszuschlag 1% der Summe aller nach Abs. 6 Z 1 lit. b, Z 2 lit. b und Z 3 lit. b zu meldenden Bemessungsgrundlagen für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 und im übrigen Gemeinschaftsgebiet ausgeführte steuerpflichtige sonstige Leistungen, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet, nicht übersteigen und höchstens 2 200 Euro betragen darf.
 (10) Die Übermittlung der Zusammenfassenden Meldung hat elektronisch zu erfolgen. Ist dem Unternehmer die elektronische Übermittlung der Steuererklärung mangels technischer Voraussetzungen unzumutbar, hat die Übermittlung der Zusammenfassenden Meldung auf dem amtlichen Vordruck zu erfolgen.
 Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Zusammenfassenden Meldung mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich der Unternehmer einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle zu bedienen hat; weiters kann ein vom Abs. 3 abweichender Abgabetermin bestimmt werden.
 **Gesonderte Erklärung innergemeinschaftlicher Lieferungen im Besteuerungsverfahren**
@@ -344,10 +341,10 @@ Fiskalvertreter
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR40093313","since":"2008-01-01","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"Art. 28","id":"NOR40106445","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Umsatzsteuer-Identifikationsnummer**
-Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, eine Umsatzsteuer-Identifikationsnummer zu erteilen. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese für innergemeinschaftliche Lieferungen oder innergemeinschaftliche Erwerbe benötigen. Der zweite Satz gilt für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist. Der Unternehmer ist verpflichtet, jede Änderung der tatsächlichen oder rechtlichen Verhältnisse, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind, insbesondere die Aufgabe seiner unternehmerischen Tätigkeit, dem Finanzamt binnen eines Kalendermonats anzuzeigen.
+Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, eine Umsatzsteuer-Identifikationsnummer zu erteilen. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese für innergemeinschaftliche Lieferungen, innergemeinschaftliche Erwerbe oder für im Inland ausgeführte steuerpflichtige sonstige Leistungen, für die sie als Leistungsempfänger die Steuer entsprechend Art. 196 der Richtline 2006/112/EG in der Fassung der Richtlinie 2008/8/EG schulden, benötigen. Der zweite Satz gilt – soweit er sich auf innergemeinschaftliche Lieferungen und innergemeinschaftliche Erwerbe bezieht, für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist. Der Unternehmer ist verpflichtet, jede Änderung der tatsächlichen oder rechtlichen Verhältnisse, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind, insbesondere die Aufgabe seiner unternehmerischen Tätigkeit, dem Finanzamt binnen eines Kalendermonats anzuzeigen.
 Bestätigungsverfahren
 (2) Das Bundesministerium für Finanzen bestätigt dem Unternehmer im Sinne des § 2 auf Anfrage die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sowie den Namen und die Anschrift der Person, der die Umsatzsteuer-Identifikationsnummer von einem anderen Mitgliedstaat erteilt wurde. Der Bundesminister für Finanzen kann mit Verordnung das Bestätigungsverfahren regeln.
 (3) Anfragen und Bestätigungen über die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sind von den Stempelgebühren befreit.
