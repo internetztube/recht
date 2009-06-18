@@ -191,12 +191,13 @@ language_status: "official"
 § 23. Den Bediensteten des Bundes, die bei einer Behörde oder Dienststelle im Sinne des § 2 Abs. 1 Z. 3 beschäftigt sind, die dort zugelassene Sprache einer Volksgruppe beherrschen und sie in Vollziehung dieses Bundesgesetzes verwenden, gebührt nach Maßgabe besoldungsrechtlicher Vorschriften eine Zulage.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12008787","since":"1977-02-01"} -->
+<!-- {"label":"§ 24","id":"NOR40105942","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Feber 1977 in Kraft.
 (2) Damit Verordnungen auf Grund dieses Bundesgesetzes bereits zu dem in Abs. 1 bezeichneten Zeitpunkt kundgemacht werden können, können die notwendigen Maßnahmen einschließlich der in diesem Bundesgesetz vorgesehenen Herstellung des Einvernehmens mit dem Hauptausschuß des Nationalrates bereits vor diesem Zeitpunkt getroffen werden. Diese Verordnungen dürfen jedoch frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt kundgemacht und in Kraft gesetzt werden.
 (3) Das Bundesgesetz vom 6. Juli 1972, BGBl. Nr. 270, mit dem Bestimmungen über die Anbringung von zweisprachigen topographischen Bezeichnungen und Aufschriften in den Gebieten Kärntens mit slowenischer oder gemischter Bevölkerung getroffen werden, tritt außer Kraft.
 (4) Die derzeit geltenden Vorschriften über die Verwendung der Sprache einer Volksgruppe im Verkehr mit Behörden und Dienststellen einschließlich des Bundesgesetzes vom 19. März 1959, BGBl. Nr. 102, zur Durchführung der die Amtssprache bei Gericht betreffenden Bestimmungen des Art. 7 § 3 des Staatsvertrages, treten zu dem Zeitpunkt und insoweit außer Kraft, als sie durch Verordnungen nach § 2 Abs. 1 Z 3 in Verbindung mit Abschnitt V ersetzt werden.
+(5) § 8 Abs. 2 und Abs. 3 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit 1. Juli 2009 in Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12008788","since":"1977-02-01"} -->
