@@ -32,82 +32,89 @@ Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087540","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40105893","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
-- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) des Fahrzeuges.
+- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
 - 2. Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
 - 3. Vorgänge in Bezug auf
-  - - Vorführkraftfahrzeuge,
-  - - Fahrschulkraftfahrzeuge,
-  - - Miet-, Taxi- und Gästewagen,
-  - - Kraftfahrzeuge, die zur kurzfristigen Vermietung verwendet werden,
-  - - Kraftfahrzeuge, die für Zwecke der Krankenbeförderung und im Rettungswesen verwendet werden,
-  - - Leichenwagen,
-  - - Einsatzfahrzeuge der Feuerwehren und
-  - - Begleitfahrzeuge für Sondertransporte.
+  - – Vorführkraftfahrzeuge,
+  - – Fahrschulkraftfahrzeuge,
+  - – Miet-, Taxi- und Gästewagen,
+  - – Kraftfahrzeuge, die zur kurzfristigen Vermietung verwendet werden,
+  - – Kraftfahrzeuge, die für Zwecke der Krankenbeförderung und im Rettungswesen verwendet werden,
+  - – Leichenwagen,
+  - – Einsatzfahrzeuge der Feuerwehren und
+  - – Begleitfahrzeuge für Sondertransporte.
 Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck nachgewiesen wird.
   - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
-  - c) Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
-  - d) (Anm.: aufgehoben durch BGBl. I Nr. 24/2007)
+  - c) Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
+(Anm.: lit. d aufgehoben durch BGBl. I Nr. 24/2007)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40087541","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40105894","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Abgabenschuldner**
 § 4. Abgabenschuldner ist
 - 1. in den Fällen der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4) der Unternehmer, der die Lieferung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 setzt,
 - 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO).
+- 3. im Falle der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre (§ 1 Z 3), der Zulassungsbesitzer und derjenige, der das Fahrzeug verwendet, als Gesamtschuldner (§ 6 Abs. 1 BAO).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013799","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40105895","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) nach dem Entgelt im Sinne des § 4 UStG 1972 zu bemessen.
-(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 2, Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Gemeinschaftsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
+(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Gemeinschaftsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40025126","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40105896","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Tarif**
 § 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 125 Kubikzentimetern beträgt der Steuersatz 0%.
 (2) Der Steuersatz beträgt für andere Kraftfahrzeuge
 - 1. mit Benzinmotoren 2% vervielfacht mit dem um drei Liter verminderten Kraftstoffverbrauch in Litern,
 - 2. mit Dieselmotoren 2% vervielfacht mit dem um zwei Liter verminderten Kraftstoffverbrauch in Litern,
-- 3. mit Motoren für andere Kraftstoffarten 2% vervielfacht mit dem um drei Liter verminderten Kraftstoffverbrauch in Liter bzw. Kilogramm,
-wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 1980/1268 in der Fassung 1993/116 bzw. 1999/100 zugrunde zu legen ist.
-Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (bei Fahrzeugen mit Dieselmotor von nicht mehr als zwei Litern) beträgt der Steuersatz 0%.
+- 3. mit Motoren für andere Kraftstoffarten 2% vervielfacht mit dem um drei Liter verminderten Kraftstoffverbrauch in Liter; liegt ein Kraftstoffverbrauch in Kubikmeter Erdgas vor, gilt ein Normkubikmeter Erdgas als ein Liter Benzin,
+wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 1980/1268 in der Fassung der Richtlinie 2004/3/EG, ABl. Nr. L 49 vom 19.02.2004 S. 36 zugrunde zu legen ist. Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (bei Fahrzeugen mit Dieselmotor von nicht mehr als zwei Litern) beträgt der Steuersatz 0%.
 (3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 16% der Bemessungsgrundlage.
-(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des Gesamtverbrauchs gemäß MVEG-Zyklus, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Steuersatz mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
-(5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen den Gesamtverbrauch gemäß MVEG-Zyklus festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung” kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
+(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 28 Abs. 3b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des Gesamtverbrauchs gemäß MVEG-Zyklus, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Steuersatz mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen den Gesamtverbrauch gemäß MVEG-Zyklus festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesanstalt für Verkehr (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung” kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40096512","since":"2008-03-01","amended_by":"BGBl. I Nr. 46/2008"} -->
+<!-- {"label":"§ 6a","id":"NOR40105897","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 6a. (1) Die gemäß § 6 Abs. 2 bis 6 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
+§ 6a. (1) Die § 6 Abs. 2 bis 5 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
 - 1. Für Fahrzeuge, deren Ausstoß an CO tief 2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
   - 2. a) Für Fahrzeuge, deren CO tief 2-Ausstoß größer als 180 g/km ist, erhöht sich die Steuerschuld im Zeitraum vom 1. Juli 2008 bis zum 31. Dezember 2009 für den die Grenze von 180 g/km übersteigenden CO tief 2-Ausstoß um 25 Euro je g/km.
   - b) Für Fahrzeuge, deren CO tief 2-Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld ab dem 1. Jänner 2010 für den die Grenze von 160 g/km übersteigenden CO tief 2-Ausstoß um 25 Euro je g/km.
 - 3. Für Fahrzeuge mit Benzinantrieb, die die Schadstoffgrenze von 60 mg/km NOx bzw. für Fahrzeuge mit Dieselantrieb, die die Schadstoffgrenze von 80 mg/km NOx einhalten und bei denen die partikelförmigen Luftverunreinigungen nicht mehr als 0,005 g/km betragen, vermindert sich die Steuerschuld um höchstens 200 Euro.
 - 4. Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb; Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. August 2012 um höchstens 500 Euro.
 (2) Die Summe der Steuerverminderungen gemäß Abs. 1 darf den Betrag von 500 Euro nicht übersteigen. Die Berechnung kann zu keiner Gutschrift an Steuer führen.
-(3) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO tief 2-Emissionswert vorliegt, erhöht sich die Steuer für die die Grenze von 100 Kilowatt übersteigende Leistung um 20 Euro je Kilowatt.
+(3) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO2-Emissionswert vorliegt, gilt Folgendes:
+- 1. Liegt nur der Kraftstoffverbrauchswert gemäß § 6 Abs. 4 vor, dann gilt
+  - a) bei Fahrzeugen mit Benzinmotoren oder mit Motoren für andere Kraftstoffarten der Kraftstoffverbrauch vervielfacht mit 25 als CO2-Emissionswert und
+  - b) bei Fahrzeugen mit Dieselmotoren der Kraftstoffverbrauch vervielfacht mit 28 als CO2-Emissionswert.
+- 2. Liegt weder ein CO2-Emissionswert noch ein Kraftstoffverbrauchswert vor, ist der Kraftstoffverbrauch in Liter je 100 km nach folgender Formel zu berechnen:
+Ein Zehntel der Leistung in kW plus 3 bei Benzinmotoren oder
+ein Zehntel der Leistung in kW plus 2 bei Dieselmotoren.
+Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbrauchswert nachgewiesen, ist dieser heranzuziehen.
 (4) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden und bei denen die partikelförmigen Luftverunreinigungen mehr als 0,005 g/km betragen, erhöht sich die nach § 6 berechnete Steuer um 300 Euro.
 (5) Für die Befreiungen gemäß § 3 Z 3 sind Abs. 1 bis 4 nicht anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087542","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40105898","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Entstehen der Steuerschuld**
 § 7. (1) Die Steuerschuld entsteht
 - 1. im Falle der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
-- 2. im Falle der Zulassung nach § 1 Z 3 für einen Unternehmer, der Kraftfahrzeuge gewerblich veräußert, mit Ablauf des Kalendermonats dieser Zulassung,
-- 3. in allen anderen Fällen mit dem Tag der Zulassung.
-(2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1972 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden § 17 UStG 1972 ist anzuwenden.
+- 2. im Falle der Zulassung nach § 1 Z 3 mit dem Tag der Zulassung oder bei der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, mit dem Tag, an dem die Zulassung zu erfolgen hat.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
+(2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1972 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden. § 17 UStG 1972 ist anzuwenden.
 (3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des Durchschnittsverbrauchs entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
 
 ## § 8
@@ -129,39 +136,40 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 - 2. der Unternehmer den Nachweis über den begünstigten Verwendungszweck fortlaufend geordnet aufbewahrt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12051118","since":"1991-12-31"} -->
+<!-- {"label":"§ 10","id":"NOR40105899","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Bescheinigungspflicht**
-§ 10. Der Unternehmer hat bei der Lieferung und gewerblichen Vermietung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
+§ 10. Der Unternehmer hat bei der Lieferung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12052908","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 11","id":"NOR40105900","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Abgabenerhebung**
-§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und 2 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
-(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 3 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 2 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40087543","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40105901","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Vergütung**
 § 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
 - 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
 - 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
 - 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
-(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) des Fahrzeuges, für das die Vergütung beantragt wird.
+(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40087544","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 12a","id":"NOR40105902","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 12a. Wird ein Fahrzeug
 - - durch den Zulassungsbesitzer selbst nachweisbar ins Ausland verbracht
-- - nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder
-- - durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht bzw. geliefert,
+- - nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder geliefert
+- - durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht oder geliefert
+- - durch einen Unternehmer, der das Fahrzeug überwiegend betrieblich genutzt hat, nachweisbar ins Ausland verbracht oder geliefert,
 dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet.
-Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) des Fahrzeuges, für das die Vergütung beantragt wird.
+Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40087545","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -178,18 +186,8 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 **Verweisungen**
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40090577","since":"2007-08-01"} -->
-
-**Fahrzeuge mit fortschrittlichem Abgasverhalten**
-§ 14a. (1) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden, gilt folgendes:
-- 1. Die Steuerschuld vermindert sich zwischen dem 1. Juli 2005 und dem 30. Juni 2008 um 300 Euro, wenn das Fahrzeug eine partikelförmige Luftverunreinigung von höchstens 0,005 g/km aufweist.
-- 2. Die Steuerschuld erhöht sich zwischen dem 1. Juli 2005 und dem 30. Juni 2006 um 0,75% der Bemessungsgrundlage, höchstens um 150 Euro und ab dem 1. Juli 2006 um 1,5% der Bemessungsgrundlage, höchstens um 300 Euro, wenn die partikelförmige Luftverunreinigung mehr als 0,005 g/km beträgt.
-- 3. Für Fahrzeuge mit einer Leistung von höchstens 80 kW tritt jeweils an die Stelle des Datums 1. Juli 2005 das Datum 1. Jänner 2006.
-(2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
-
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40096513","since":"2008-03-01","amended_by":"BGBl. I Nr. 46/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40105903","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -202,6 +200,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (8) § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2006 ist auf Vorgänge nach dem 31. Dezember 2006 anzuwenden.
 (9) Die §§ 1, 3, 4, 7 und 13 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, sind auf Vorgänge nach dem 30. Juni 2007 anzuwenden.
 (10) § 6a in der Fassung des BGBl. I Nr. 46/2008 ist auf Vorgänge nach dem 30. Juni 2008 anzuwenden.
+(11) § 14a ist auf Vorgänge nach dem 30. Juni 2008 nicht mehr anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->

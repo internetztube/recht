@@ -13,7 +13,7 @@ language_status: "official"
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40072857","since":"2006-09-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40106218","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §1. (1) Auf die Landesvertragslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
@@ -33,6 +33,7 @@ language_status: "official"
   - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 zweiter Satz,
   - cc) der vorübergehenden Mitverwendung von Berufsschullehrern an einer Berufsschule eines anderen Landes §22 Abs.1a,
 sowie §22 Abs.2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind.
+- j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz1985 anzuwenden ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12095831","since":"1969-09-01"} -->
