@@ -29,11 +29,11 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40030638","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40105806","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
-2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an jene Finanzlandesdirektion, in deren Amtsbereich sich die jeweilige Behörde befindet, abzüglich der im § 14 Tarifpost 8 Abs. 4, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
+2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt, in dessen Amtsbereich sich die jeweilige Behörde befindet, abzüglich der im § 14 Tarifpost 8 Abs. 4, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
 (3) Die Hundertsatzgebühren sind, sofern in diesem Bundesgesetz nichts anderes bestimmt ist, mit Bescheid festzusetzen.
 (4) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat das Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Betriebes des Gebührenschuldners befindet, einem Gebührenschuldner, der in seinem Betrieb laufend eine Vielzahl gleichartiger Rechtsgeschäfte abschließt und die Gewähr für die ordnungsgemäße Einhaltung der Gebührenvorschriften bietet, auf Antrag zu bewilligen, dass er die auf diese Rechtsgeschäfte entfallenden Hundertsatzgebühren anstelle der sonst in diesem Bundesgesetz angeordneten Entrichtungsformen selbst berechnet und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt entrichtet. Personen, die auf Grund der erteilten Bewilligung verpflichtet sind, die Hundertsatzgebühren auf diese Art zu entrichten, haben über diese gebührenpflichtigen Rechtsgeschäfte fortlaufende Aufschreibungen zu führen, welche die für die Gebührenbemessung erforderlichen Angaben enthalten. Innerhalb der Zahlungsfrist ist dem Finanzamt für den jeweiligen Berechnungs- und Zahlungszeitraum eine Abschrift dieser Aufschreibungen zu übersenden. Die Übersendung der Abschrift gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk anzubringen, der die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen enthält. Mit Erteilung einer Bewilligung, die Gebühren für bestimmte Rechtsgeschäfte selbst zu berechnen, wird das Finanzamt für die Erhebung dieser Gebühren örtlich zuständig. Es hat jeweils für den Zeitraum eines Kalenderjahres die Hundertsatzgebühren für jedes gebührenpflichtige Rechtsgeschäft, das in den Aufschreibungen abgerechnet wurde, mit Bescheid festzusetzen.
 (4a) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind Rechtsanwälte, Notare und Wirtschaftstreuhänder (Parteienvertreter) befugt, innerhalb der Anzeigefrist des § 31 Abs. 1 die Hundertsatzgebühr für Rechtsgeschäfte als Bevollmächtigte eines Gebührenschuldners oder eines für die Gebühr Haftenden selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich sich die Geschäftsleitung oder der Sitz des Parteienvertreters befindet. Parteienvertreter, die von der Befugnis zur Selbstberechnung Gebrauch machen wollen, haben beim Finanzamt die Zuteilung einer Steuernummer zu beantragen. Sie haben über die gebührenpflichtigen Rechtsgeschäfte Aufschreibungen zu führen. Diese haben die für die Gebührenberechnung erforderlichen Angaben zu enthalten. Insbesondere sind Angaben zur Art des Rechtsgeschäftes, zu den Gebührenschuldnern oder zu den für die Gebühr Haftenden, zum Zeitpunkt des Entstehens der Gebührenschuld, zur Bemessungsgrundlage und zur Höhe der selbst berechneten Gebühr aufzunehmen. Eine Abschrift dieser Aufschreibungen für die in einem Kalendermonat selbst berechneten Rechtsgeschäfte ist dem Finanzamt bis zum Fälligkeitstag zu übermitteln; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der die Steuernummer des Parteienvertreters, die Nummer der Aufschreibungen und die Höhe des berechneten Gebührenbetrages enthält. Der Parteienvertreter hat die Aufschreibungen und je eine Abschrift (Durchschrift, Gleichschrift) der über die Rechtsgeschäfte ausgefertigten Urkunden sieben Jahre aufzubewahren. Im übrigen ist § 132 BAO anzuwenden. Die selbst berechnete Gebühr ist spätestens am Fälligkeitstag zu entrichten. Im Zweifel ist bei den betreffenden Gebührenschuldnern oder Haftenden eine verhältnismäßige Entrichtung anzunehmen. Ein gemäß § 201 BAO festgesetzter Gebührenbetrag hat den im ersten Satz genannten Fälligkeitstag. Die Parteienvertreter haften für die Entrichtung der selbst berechneten Gebühr. Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in die Aufschreibungen aufzunehmenden Angaben durchzuführen.
@@ -49,9 +49,9 @@ language_status: "official"
 (3) Die in den Tarifbestimmungen „für jeden Bogen“ festgesetzte Gebühr ist im vollen Betrage zu entrichten, auch wenn zu der bezüglichen Schrift weniger als ein Bogen verwendet wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40025076","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40105807","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 6. Bei den einer festen Gebühr unterliegenden Schriften ist für den zweiten und jeden weiteren Bogen die für den ersten Bogen vorgeschriebene Gebühr zu entrichten; beträgt jedoch die feste Gebühr für den ersten Bogen mehr als 13 Euro, so unterliegt jeder weitere Bogen der festen Gebühr von 13 Euro.
+§ 6. Bei Schriften mit einer vom ersten Bogen festen Gebühr (§ 14 Tarifpost 2 und Tarifpost 7 Abs. 1 Z 4 und Z 5) unterliegen der zweite und jeder weitere Bogen einer Gebühr von 13 Euro.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12042952","since":"1957-12-20"} -->
@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40104188","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40105809","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -195,7 +195,7 @@ Gebühr ................................................ 13,20 Euro.
 - 1. Ansuchen um Erteilung einer Befugnis oder die Anerkennung einer Befähigung oder sonstigen
 gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
 - 2. Ansuchen um Ernennung zum Notar, Handelsmakler, um Zulassung als Steuerberater oder Wirtschaftsprüfer, um Eintragung als Patentanwalt;
-- 3. Ansuchen um die Verleihung der österreichischen Staatsbürgerschaft;
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
 - 4. Ansuchen um Bewilligung, ausländische Orden
 anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
 - 5. Patent- und Gebrauchsmusteranmeldungen;
@@ -216,7 +216,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
 - 9. Eingaben um Befreiung von der Rundfunk-, Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
-- 11. Eingaben im Studien- und Prüfungswesen der Universitäten, Kunsthochschulen, der Akademie der bildenden Künste in Wien und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
+- 11. Eingaben im Studien- und Prüfungswesen der Universitäten, Pädagogischen Hochschulen und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
 - 12. Eingaben von Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, um Anleitung zur Vornahme von Verfahrenshandlungen während eines Verfahrens;
 - 13. Eingaben von Zeugen und Auskunftspersonen zur Erlangung der gesetzlich vorgesehenen Zeugengebühren;
 - 14. Verlustanzeigen;
@@ -225,7 +225,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 17. Eingaben, mit welchen in einem anhängigen Verfahren zu einer vorangegangenen Eingabe eine ergänzende Begründung erstattet, eine Erledigung urgiert oder eine Eingabe zurückgezogen wird;
 - 18. Eingaben nach den landesgesetzlichen Vorschriften zur Förderung des Wohnbaues und der Wohnhaussanierung;
 - 19. Eingaben in Angelegenheiten des Außenhandelsgesetzes und auf Grund einer auf Artikel 113 des Vertrages zur Gründung der Europäischen Gemeinschaft gestützten Verordnung im Bereich der handelspolitischen Maßnahmen;
-- 20. Einwendungen und Stellungnahmen zur Wahrung der rechtlichen Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anlagen aller Art sowie im Verfahren zur Genehmigung solcher Vorhaben;
+- 20. Einwendungen und Stellungnahmen zur Wahrung der rechtlichen Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anlagen aller Art sowie im Verfahren zur Genehmigung solcher Vorhaben dies gilt nicht für Eingaben des Bewilligungswerbers;
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
@@ -374,9 +374,9 @@ Bogen feste Gebühr ..................................... 13,20 Euro.
 - 2. Zeugnisse, die im öffentlichen Fürsorgewesen
 beizubringen sind;
 - 3. Impfzeugnisse;
-- 4. Zeugnisse in Unterrichtsangelegenheiten von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen, von Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme der Zeugnisse über Lehramtsprüfungen und Diplomprüfungen von Akademien oder verwandten Lehranstalten und diesen vergleichbaren Schulen sowie Zeugnisse über Externistenprüfungen;
+- 4. Zeugnisse in Unterrichtsangelegenheiten von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen, von Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme der Zeugnisse über Externistenprüfungen;
 - 5. Zeugnisse zur Rechtfertigung des Fernbleibens der Schüler vom Unterricht in diesen Schulen;
-- 6. Zeugnisse in Studienangelegenheiten im Universitäts- und Kunsthochschulbereich, im Bereich der Akademie der bildenden Künste in Wien und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Zeugnisse dieser Einrichtungen im Rahmen der Studienberechtigung;
+- 6. Zeugnisse in Studienangelegenheiten im Bereich der Universitäten, der Pädagogischen Hochschulen und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Zeugnisse dieser Einrichtungen im Rahmen der Studienberechtigung;
 - 7. Zeugnisse über die Anmeldung des Übertrittes von einem Glaubensbekenntnisse zu einem anderen;
 - 8. Zeugnisse, die aus Sanitätsrücksichten von einer öffentlichen Behörde oder einem Amte gefordert werden;
 - 9. Zeugnisse zum Nachweise der Voraussetzungen für den Bezug eines Unterhaltsbeitrages von einer Gebietskörperschaft, einer öffentlichen Anstalt, einem Privatpensionsinstitut, einer Versorgungsanstalt;
@@ -400,7 +400,9 @@ Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden
 - 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 25. Zeugnisse über Dienstleistungen;
 - 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
-- 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen.
+- 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen;
+- 28. (Anm.: tritt mit 1.9.2009 in Kraft)
+- 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können.
 (Anm.: Tarifpost 15)
 - 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
@@ -439,8 +441,7 @@ einem Führerschein, ohne Rücksicht auf ihre
 Anzahl ........................................ 33,10 Euro,
 2. Wiederausfolgung des Führerscheines nach
 Ablauf der Entziehungsdauer ................... 36,50 Euro.
-(3) Ausstellung eines Mopedausweises für eine Person,
-die das 16. Lebensjahr noch nicht vollendet hat ........ 36,50 Euro.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
 (4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
@@ -598,7 +599,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40087681","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 33","id":"NOR40105813","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -619,8 +620,8 @@ Dritten eine Leistung an eine andere Person aufgetragen
 wird, vom Werte der Leistung ............................ 2 v.H.
 (2) Der Gebühr unterliegen nicht
 1. amtliche Anweisungen;
-2. kaufmännische Anweisungen von Kaufleuten oder auf
-Kaufleute, unbeschadet der Bestimmungen der TP. 22.
+2. Anweisungen von Unternehmern oder auf Unternehmer, unbeschadet
+der Bestimmungen der TP 22.
 Tarifpost 5
 Bestandverträge
 (1) Bestandverträge (§§ 1090 ff. ABGB) und sonstige Verträge,
@@ -686,10 +687,7 @@ Ehepakte
 auf die eheliche Verbindung geschlossen werden,
 nach dem Wert ............................................ 1 v.H.
 (2) Als Wert ist das Heiratsgut oder das der Gütergemeinschaft bei Lebzeiten (§ 1233 ABGB.)
-unterzogene Vermögen anzunehmen. Wird durch einen
-solchen Vertrag das Eigentum (Miteigentum) einer
-unbeweglichen Sache oder von Wertpapieren übertragen,
-so finden die Bestimmungen des Grunderwerbsteuergesetzes oder des Kapitalverkehrsteuergesetzes Anwendung.
+unterzogene Vermögen anzunehmen. Wird durch einen solchen Vertrag das Eigentum (Miteigentum) einer unbeweglichen Sache übertragen, so finden die Bestimmungen des Grunderwerbsteuergesetzes Anwendung.
 Tarifpost 12
 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost 13
@@ -768,11 +766,11 @@ Kreditverträge
 - 2. im übrigen ......................................... 1,5 v.H.
 (2) Auf Kreditverträge von Gesellschaftern an ihre Gesellschaft sind die Bestimmungen des § 33 Tarifpost 8 Abs. 4 sinngemäß anzuwenden.
 (2a) Wird über einen Kreditvertrag eine Urkunde im Ausland errichtet, ist § 33 TP 8 Abs. 3a sinngemäß anzuwenden.
-(3) 1. Den Kreditverträgen stehen die im Rahmen des Factoringgeschäftes (§ 1 Abs. 2 Z 12 KWG) getroffenen Vereinbarungen über die Gewährung eines Rahmens für die Inanspruchnahme von Anzahlungen gleich.
+(3) 1. Den Kreditverträgen stehen die im Rahmen des Factoringgeschäftes (§ 1 Abs. 1 Z 16 BWG) getroffenen Vereinbarungen über die Gewährung eines Rahmens für die Inanspruchnahme von Anzahlungen gleich.
 2. Urkunden über Kreditauftragsverträge, durch die der Auftragnehmer verpflichtet wird, einem Dritten im eigenen Namen und auf eigene Rechnung Kredit zu gewähren, gelten als Urkunden über den Kreditvertrag mit dem aus dem Kreditverhältnis Begünstigten.
 (4) Gebührenfrei sind:
 - 1. Prolongationen von Kreditverträgen, für die nach diesem Bundesgesetz eine Gebühr zu entrichten war, bis zu einer Dauer des Kreditverhältnisses von fünf Jahren; im übrigen bei wiederholten Prolongationen jene, mit denen nicht ein Vielfaches von fünf Jahren überschritten wird;
-- 2. Verträge über Kredite an Kreditinstituten, die zum Kreditgeschäft (§ 1 Abs. 2 Z 3 KWG) berechtigt sind oder gebührenpflichtige Kredite gemäß Abs. 3 gewähren, sowie Verträge über Kredite an die Oesterreichische Nationalbank und an Bausparkassen, ausgenommen Verträge über Kredite zur Schaffung von Ergänzungskapital im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung;
+- 2. Verträge über Kredite an Kreditinstituten, die zum Kreditgeschäft (§ 1 Abs. 1 Z 3 BWG) berechtigt sind oder gebührenpflichtige Kredite gemäß Abs. 3 gewähren, sowie Verträge über Kredite an die Oesterreichische Nationalbank und an Bausparkassen, ausgenommen Verträge über Kredite zur Schaffung von Ergänzungskapital im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung;
 - 3. Verträge über Kredite von Kreditinstituten und der Oesterreichischen Nationalbank an Kreditnehmer, die im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt) noch ihre Geschäftsleitung oder ihren Sitz haben;
 - 4. Kreditverträge zur Finanzierung von Rechtsgeschäften oder Rechten, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Verträge über Kredite, die aus Mitteln der Exportfonds-Gesellschaft mit beschränkter Haftung refinanziert werden;
@@ -803,14 +801,14 @@ Zessionen
 - 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
 - 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter Haftung, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
-- 7. Zessionen an Verbriefungsgesellschaften.
+- 7. Zessionen an Verbriefungsspezialgesellschaften.
 Tarifpost 22
 Wechsel
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
 (2) Alle Vervielfältigungen eines Wechsels (Secunda, Tertia usw.) sowie alle girierten Wechselkopien unterliegen derselben Gebühr wie das erste Exemplar. Ebenso unterliegt jede schriftliche Prolongation eines Wechsels der gleichen Gebühr wie der Wechsel.
 (3) Die einem Wechsel beigesetzte Hypothekarverschreibung unterliegt der in der Tarifpost 18 festgesetzten Gebühr. Alle sonstigen wechselrechtlichen Zusätze sind gebührenfrei.
 (4) Für im Ausland ausgestellte und ausschließlich im Auslande zahlbare Wechsel ermäßigt sich die unter Abs. 1 festgesetzte Gebühr auf die Hälfte. Wird ein solcher Wechsel nachträglich im Inlande zahlbar gemacht oder gelangt er im Inlande zu einem amtlichen Gebrauche, so ist beim Eintritt dieses Umstandes die Gebühr auf das unter Abs. 1 festgesetzte Ausmaß zu ergänzen.
-(5) Dem Wechsel stehen Anweisungen auf einen Kaufmann und Verpflichtungsscheine eines Kaufmannes gleich, wenn sie an Order lauten und über eine Geldleistung ausgestellt sind.
+(5) Dem Wechsel stehen Anweisungen auf einen Unternehmer und Verpflichtungsscheine eines Unternehmers gleich, wenn sie an Order lauten und über eine Geldleistung ausgestellt sind.
 (6) Die Gebühr ist
 - a) bei Inlandswechseln vom Aussteller oder Inhaber oder Akzeptanten,
 - b) bei Auslandswechseln vom ersten inländischen Inhaber oder Akzeptanten
@@ -818,8 +816,8 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (7) Gebührenfrei sind
 - 1. Finanzwechsel und deren Prolongationen, die für einen ERP-Kredit beigebracht werden müssen, sofern sie mit einem von der Oesterreichischen Nationalbank oder von einem von der Geschäftsführung des ERP-Fonds ermächtigten Kreditinstitut zu fertigenden Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
 - 2. Finanzwechsel und deren Prolongationen, die für einen Kredit, für den eine Refinanzierungszusage der Exportfonds-Gesellschaft mit beschränkter Haftung besteht, beigebracht werden müssen, sofern sie mit einem von der Exportfonds-Gesellschaft mit beschränkter Haftung oder von einem von dieser ermächtigten Kreditinstitut zu fertigenden Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
-- 3. Finanzwechsel und deren Prolongationen, die für Kredite begeben werden, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrfinanzierungsförderungsgesetz 1981 übernommen hat, sofern sie von der Österreichischen Kontrollbank Aktiengesellschaft mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
-- 4. Finanzwechsel und deren Prolongationen über Forderungen aus Ausfuhrgeschäften und Kreditverträgen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, sofern sie von der Österreichischen Kontrollbank Aktiengesellschaft mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind.
+- 3. Finanzwechsel und deren Prolongationen, die für Kredite begeben werden, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrfinanzierungsförderungsgesetz 1981 übernommen hat, sofern sie von einem Bevollmächtigten des Bundes im Sinne des § 5 Abs. 1 Ausfuhrförderungsgesetz 1981 mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
+- 4. Finanzwechsel und deren Prolongationen über Forderungen aus Ausfuhrgeschäften und Kreditverträgen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, sofern sie von einem Bevollmächtigten des Bundes im Sinne des § 5 Abs. 1 Ausfuhrförderungsgesetz 1981 mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12042979","since":"1963-06-02","amended_by":"BGBl. Nr. 115/1963"} -->
@@ -847,7 +845,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 nicht anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40104189","since":"2009-02-12","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40105814","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -871,6 +869,11 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (19) § 14 Tarifpost 8 Abs. 1 Z 1 bis 3, Abs. 1a und 1b sowie Abs. 2 Z 2 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Juni 2007 in Kraft und ist auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 31. Mai 2007 entsteht. § 33 Tarifpost 5 Abs. 4 Z 2 in der Fassung des Budgetbegleitgesetzes 2007 ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 2001 entstanden ist. § 14 Tarifpost 8 Abs. 1 Z 1 bis 3 in der Fassung vor dem Budgetbegleitgesetz 2007 ist letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Juni 2007 entsteht.
 (20) § 35 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 2007 verwirklicht werden.
 (21) § 14 Tarifpost 9 Abs. 2 Z 1a und Abs. 5, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2009, tritt gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz 1992 geändert wird, BGBl. I Nr. 6/2009, in Kraft.
+(22) § 14 Tarifpost 4 Abs. 4, Tarifpost 5 Abs. 3 Z 3 bezüglich Schriften und Druckwerke, die einem Ansuchen um Verleihung der österreichischen Staatsbürgerschaft beigelegt werden, Tarifpost 6 Abs. 3 lit. b, Tarifpost 7 Abs. 3 und Tarifpost 14 Abs. 2 Z 28, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, treten mit 1. September 2009 in Kraft und sind auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. August 2009 entsteht.
+§ 11 Abs. 1 Z 1, Tarifpost 5 Abs. 3 Z 3 bezüglich Schriften und Druckwerke, die einem Ansuchen um Erteilung eines Aufenthaltstitels beigelegt werden, Tarifpost 6 Abs. 3 lit. a sowie Abs. 5 Z 24, § 14 Tarifpost 8 Abs. 5 und 7 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Juli 2009 in Kraft und sind auf alle Sachverhalte anzuwenden, für die das Ansuchen um Erteilung eines Aufenthaltstitels nach dem 30. Juni 2009 gestellt wird.
+§ 14 Tarifpost 6 Abs. 5 Z 24 sowie Tarifpost 8 Abs. 5 und 7, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 52/2009, sind letztmalig auf Sachverhalte anzuwenden, für die das Ansuchen um Erteilung eines Aufenthaltstitels vor dem 1. Juli 2009 gestellt wird.
+§ 14 Tarifpost 6 Abs. 2 Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 52/2009 ist letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. September 2009 entsteht.
+§ 15 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit 1. August 2008 in Kraft und ist auf alle Sachverhalte anzuwenden, die nach dem 31. Juli 2008 verwirklicht werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
