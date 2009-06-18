@@ -376,6 +376,12 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 § 44. (1) Leistungen nach diesem Bundesgesetz können erst erfolgen, nachdem die Klagen nach § 2 Abs. 1 abgewiesen worden sind. Die Bundesregierung gibt diesen Tag im Bundesgesetzblatt I bekannt.
 (2) Die Definition des Begriffs „österreichische Unternehmen“ im Sinne dieses Bundesgesetzes wird im Anhang zu diesem Bundesgesetz festgelegt.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR40105854","since":"2009-06-18","amended_by":"BGBl. I Nr. 54/2009"} -->
+
+**Inkrafttreten**
+§ 45. § 2 Abs. 1, § 5 Abs. 1, § 5 Abs. 3, 3a und 3b, § 16 Abs. 1 und § 18 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2009, treten mit 1. Juli 2009 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40016531","since":"2001-05-28"} -->
 
