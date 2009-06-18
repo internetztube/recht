@@ -65,18 +65,18 @@ language_status: "official"
 (3) Rechtspraktikanten können nach einer neunmonatigen Ausbildung bei Gericht unter sinngemäßer Anwendung dieses Bundesgesetzes auch bei einer Justizanstalt ausgebildet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12034232","since":"1988-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40106148","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Übungskurse
-§ 7. (1) Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst anstreben (Aufnahmewerber), haben an den für Richteramtsanwärter eingerichteten Übungskursen (§ 14 des Richterdienstgesetzes, BGBl. Nr. 305/1961) teilzunehmen. Nach Maßgabe der personellen und räumlichen Voraussetzungen können für Aufnahmewerber auch eigene Übungskurse eingerichtet werden.
+**Übungskurse**
+§7. (1) Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst anstreben (Aufnahmewerber), haben an den für Richteramtsanwärter eingerichteten Übungskursen (§14 des Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr.305/1961) teilzunehmen. Nach Maßgabe der personellen und räumlichen Voraussetzungen können für Aufnahmewerber auch eigene Übungskurse eingerichtet werden.
 (2) Den Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst nicht anstreben, steht es frei, an den für Aufnahmewerber eingerichteten Übungskursen teilzunehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12034233","since":"1988-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40106149","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Ausbildungsausweis und Beurteilung
-§ 8. (1) Für den Rechtspraktikanten, der die Aufnahme in den richterlichen Vorbereitungsdienst nicht anstrebt, ist ein Ausbildungsausweis zu führen, in dem jeweils nach Ablauf einer Zuweisung das Gericht, der Ausbildungszeitraum, die Geschäftssparten und der mit der Ausbildung betraute Richter sowie die von diesem festgesetzte Gesamtnote einzutragen sind. Die Gesamtnote ist in sinngemäßer Anwendung des § 54 Abs. 3 des Richterdienstgesetzes festzusetzen und dem Rechtspraktikanten auf dessen Ersuchen mündlich mitzuteilen. Nach Beendigung der Gerichtspraxis ist der Ausbildungsausweis vom Präsidenten des Oberlandesgerichtes aufzubewahren.
-(2) Bei Aufnahmewerbern ist § 12 Abs. 1 und 2 des Richterdienstgesetzes sinngemäß anzuwenden.
+**Ausbildungsausweis und Beurteilung**
+§ 8. (1) Für den Rechtspraktikanten, der die Aufnahme in den richterlichen Vorbereitungsdienst nicht anstrebt, ist ein Ausbildungsausweis zu führen, in dem jeweils nach Ablauf einer Zuweisung das Gericht, der Ausbildungszeitraum, die Geschäftssparten und der mit der Ausbildung betraute Richter sowie die von diesem festgesetzte Gesamtnote einzutragen sind. Die Gesamtnote ist in sinngemäßer Anwendung des § 54 Abs. 3 RStDG festzusetzen und dem Rechtspraktikanten auf dessen Ersuchen mündlich mitzuteilen. Nach Beendigung der Gerichtspraxis ist der Ausbildungsausweis vom Präsidenten des Oberlandesgerichtes aufzubewahren.
+(2) Bei Aufnahmewerbern ist § 12 Abs. 1 und 2 RStDG sinngemäß anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12034234","since":"1988-01-01"} -->
@@ -147,20 +147,21 @@ Ausbildungsausweis und Beurteilung
 (2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50vH des Ausbildungsbeitrages gemäß Abs.1 und der Kinderzulage gemäß §19.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40019918","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40106150","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Kürzung und Entfall des Ausbildungsbeitrages
+**Kürzung und Entfall des Ausbildungsbeitrages**
 § 18. (1) Einem Rechtspraktikanten, der die Gerichtspraxis vor dem letzten Arbeitstag im Monat beendet oder unterbricht oder der von der Gerichtspraxis ausgeschlossen wird, gebührt nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen ist. Sinngemäß gebührt auch bei der Sonderzahlung nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Neunzigstel der Sonderzahlung zu rechnen ist.
 (2) Solange ein Rechtspraktikant nicht die im § 9 Abs. 5 vorgesehenen Fähigkeiten aufweist, steht der Ausbildungsbeitrag für die Dauer der Ausbildung in Strafsachen nur zur Hälfte zu; sinngemäß gilt dies auch für Sonderzahlungen.
 (3) Für die Zeit, in der der Rechtspraktikant eigenmächtig der Ausbildung fernbleibt, ohne einen Rechtfertigungsgrund zu bescheinigen, entfällt der Ausbildungsbeitrag, wobei Abs. 1 sinngemäß Anwendung findet.
+(4) Rechtspraktikanten, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf den Ausbildungsbeitrag. Das gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12039980","since":"1996-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 19","id":"NOR40106152","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Kinderzulage und Fahrtkostenzuschuß
+**Kinderzulage und Fahrtkostenzuschuß**
 § 19. (1) Die für die Bundesbeamten geltenden Bestimmungen betreffend Kinderzulage und Fahrtkostenzuschuß sind auf Rechtspraktikanten mit der Maßgabe sinngemäß anzuwenden, daß Kinderzulage und Fahrtkostenzuschuß nur für Zeiträume zustehen, für die ein Ausbildungsbeitrag gebührt, und daß die Auszahlung jeweils gleichzeitig mit dem Ausbildungsbeitrag zu erfolgen hat.
-(2) Der Anspruch auf Fahrtkostenzuschuß entfällt, wenn der Rechtspraktikant aus Gründen, die nicht im Ausbildungsinteresse gelegen sind, auf seinen Wunsch einem anderen als dem der Wohnung nächstgelegenen Bezirksgericht (Gerichtshof erster Instanz) zugewiesen wird.
-(3) Hat der Rechtspraktikant nur deshalb keinen Anspruch auf Fahrtkostenzuschuß, weil er zur Vermeidung regelmäßiger Fahrten zwischen dem Gericht, dem er zur Ausbildung zugewiesen ist, und der nächtsgelegenen (Anm.: richtig: nächstgelegenen) Wohnung sich am Sitz des Ausbildungsgerichtes eine vorübergehende Unterkunft nimmt, so gebührt ihm als Ersatz für die Unterkunftskosten eine Aufwandsentschädigung bis zur Höhe des sonst gebührenden Fahrtkostenzuschusses. Auf diese Aufwandsentschädigung sind § 15 Abs. 5 erster Satz und § 20b Abs. 8 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß anzuwenden.
+(2) Der Anspruch auf Fahrtkostenzuschuß entfällt, wenn der Rechtspraktikant aus Gründen, die nicht im Ausbildungsinteresse gelegen sind, auf seinen Wunsch einem anderen als dem der Wohnung nächstgelegenen Bezirksgericht (Gerichtshof erster Instanz) zugewiesen wird. Der Entfall des Ausbildungsbeitrags nach § 18 Abs. 4 lässt den Anspruch auf Fahrtkostenzuschuss unberührt.
+(3) Hat der Rechtspraktikant nur deshalb keinen Anspruch auf Fahrtkostenzuschuß, weil er zur Vermeidung regelmäßiger Fahrten zwischen dem Gericht, dem er zur Ausbildung zugewiesen ist, und der nächstgelegenen Wohnung sich am Sitz des Ausbildungsgerichtes eine vorübergehende Unterkunft nimmt, so gebührt ihm als Ersatz für die Unterkunftskosten eine Aufwandsentschädigung bis zur Höhe des sonst gebührenden Fahrtkostenzuschusses.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40012955","since":"2000-11-29","amended_by":"BGBl. I Nr. 120/2000"} -->
@@ -238,25 +239,26 @@ Kinderzulage und Fahrtkostenzuschuß
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40095561","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 29","id":"NOR40106155","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Aufhebung von Rechtsvorschriften,
-Inkrafttreten und Vollziehung
-§ 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
-(2) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
-- 1. § 19 samt Überschrift mit Wirksamkeit vom 1. September 1996,
-- 2. § 14 Abs. 3, § 18 mit Wirksamkeit vom 1. Juni 1997.
-(2a) § 1 Abs. 3, § 22, § 27 und § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2000 treten mit 1. August 2000 in Kraft.
-(2b) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 in Kraft:
-- 1. § 4 Abs. 1, § 17 Abs. 2 und § 18 Abs. 1 und 2 mit 1. Juli 2001,
-- 2. § 17 Abs. 1 mit 1. Jänner 2002.
-(2c) § 6 Abs. 3 und § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2002 treten mit 1. September 2002 in Kraft.
-(2d) §§ 5 Abs. 2, 4 Abs. 2 und 6 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+**Aufhebung von Rechtsvorschriften,**
+**Inkrafttreten und Vollziehung**
+§29. (1) Dieses Bundesgesetz tritt mit 1.Jänner 1988 in Kraft.
+(2) In der Fassung des Bundesgesetzes BGBl.I Nr.61/1997 treten in Kraft:
+- 1. §19 samt Überschrift mit Wirksamkeit vom 1.September 1996,
+- 2. §14 Abs.3, §18 mit Wirksamkeit vom 1.Juni 1997.
+(2a) §1 Abs.3, §22, §27 und §29 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.109/2000 treten mit 1.August 2000 in Kraft.
+(2b) Es treten in der Fassung des Bundesgesetzes BGBl.I Nr.87/2001 in Kraft:
+- 1. §4 Abs.1, §17 Abs.2 und §18 Abs.1 und 2 mit 1.Juli 2001,
+- 2. §17 Abs.1 mit 1.Jänner 2002.
+(2c) §6 Abs.3 und §26a in der Fassung des Bundesgesetzes BGBl.I Nr.136/2002 treten mit 1.September 2002 in Kraft.
+(2d) §§5 Abs.2, 4 Abs.2 und 6 Abs.3 in der Fassung des Bundesgesetzes, BGBl.I Nr.112/2007 treten mit 1.Jänner 2008 in Kraft.
+(2e) §7 Abs.1, §8, §18 Abs.4 und §19 Abs.2 und 3 in der Fassung des Bundesgesetzes BGBl.I Nr.52/2009 treten mit XXXXXX in Kraft. §18 Abs.4 gilt für Rechtspraktikanten, die ihre Zulassung zur Gerichtspraxis nach dem Inkrafttreten beantragt haben.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
-- 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
-- 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
-- 3. die Verordnung RGBl. Nr. 5/1911 zum Vollzuge des Gesetzes über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten.
-(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 24 im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen betraut.
+- 1. §§16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr.217/1896,
+- 2. das Gesetz RGBl. Nr.1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
+- 3. die Verordnung RGBl. Nr.5/1911 zum Vollzuge des Gesetzes über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des §24 im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095562","since":"2007-12-29"} -->
