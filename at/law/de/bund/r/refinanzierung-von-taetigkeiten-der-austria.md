@@ -13,11 +13,11 @@ language_status: "official"
 # Refinanzierung von Tätigkeiten der Austria Wirtschaftsservice GesmbH
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102402","since":"2008-10-31"} -->
+<!-- {"label":"§ 1","id":"NOR40106167","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung Bürgschaften oder Garantien für von der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung zur Refinanzierung ihrer Aufgaben gemäß § 2 Abs. 2 lit. i und j Austria Wirtschaftsservice-Gesetz, BGBl. I Nr. 130/2002 in der jeweils geltenden Fassung durchzuführende Kreditoperationen zu übernehmen.
+§ 1. (1) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung Bürgschaften oder Garantien für von der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung gemäß § 2 Abs. 2 lit. j Austria Wirtschaftsservice-Gesetz, BGBl. I Nr. 130/2002 in der jeweils geltenden Fassung durchzuführende Kreditoperationen zu übernehmen.
 (2) Die Übernahme der Garantien erfolgt unter Einrechnung auf den Rahmen gemäß § 4 Garantiegesetz, BGBl. Nr. 296/1977 in der jeweils geltenden Fassung.
-(3) Die Übernahme von Bürgschaften und Garantien ist an die Zustimmung des Bundesministers für Finanzen gebunden. Die diesbezüglichen Bestimmungen des Garantiegesetzes, BGBl. Nr. 296/1977 in der jeweils geltenden Fassung, insbesondere dessen § 5 Abs. 2 sind anwendbar.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40102403","since":"2008-10-31"} -->
