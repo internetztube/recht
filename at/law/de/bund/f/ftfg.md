@@ -13,18 +13,18 @@ language_status: "official"
 # Forschungs- und Technologieförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073853","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40106185","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-ABSCHNITT I
-Allgemeines
-Zielsetzungen
-§ 1. Gegenstand dieses Bundesgesetzes ist die Förderung der wissenschaftlichen Forschung im Sinne des § 2 sowie die Förderung der wirtschaftlich-technischen Forschung durch Förderungsprogramme und ergänzende Maßnahmen. Die Förderungsprogramme können auch angrenzende Forschungs- und Entwicklungsstufen umfassen.
+**ABSCHNITT I**
+**Allgemeines**
+**Zielsetzungen**
+§ 1. Gegenstand dieses Bundesgesetzes ist die Förderung der wissenschaftlichen Forschung durch den Fonds zur Förderung der wissenschaftlichen Forschung sowie die Förderung von angewandter Forschung, technologischer Entwicklung und Innovation gemäß Abschnitt II.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073854","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40106186","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Fonds zur Förderung der wissenschaftlichen Forschung
-§ 2. Zur Förderung der Forschung, die dem Erkenntnisgewinn und der Erweiterung sowie Vertiefung der wissenschaftlichen Kenntnisse in Österreich dient und nicht auf Gewinn gerichtet ist, wird ein "Fonds zur Förderung der wissenschaftlichen Forschung" (in weiterer Folge: "Wissenschaftsfonds") mit Sitz in Wien errichtet. Der Wissenschaftsfonds besitzt eigene Rechtspersönlichkeit; er ist zur Führung des Bundeswappens berechtigt.
+**Fonds zur Förderung der wissenschaftlichen Forschung**
+§ 2. Zur Förderung der Forschung, die dem Erkenntnisgewinn und der Erweiterung sowie Vertiefung der wissenschaftlichen Kenntnisse dient und nicht auf Gewinn gerichtet ist, wird ein „Fonds zur Förderung der wissenschaftlichen Forschung“ (in weiterer Folge: „Wissenschaftsfonds“) mit Sitz in Wien errichtet. Der Wissenschaftsfonds besitzt eigene Rechtspersönlichkeit; er ist zur Führung des Bundeswappens berechtigt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40053645","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -37,21 +37,23 @@ Fonds zur Förderung der wissenschaftlichen Forschung
 - e) aus sonstigen öffentlichen oder privaten Zuwendungen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088279","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40106187","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 4. (1) Dem Wissenschaftsfonds obliegen nachstehende Aufgaben:
-- a) Förderung von wissenschaftlichen Forschungsvorhaben einzelner oder mehrerer natürlicher Personen auf jede geeignete Weise;
+- a) Förderung von wissenschaftlichen Forschungsvorhaben einzelner oder mehrerer natürlicher oder juristischer Personen auf jede geeignete Weise;
 - b) widmungsgemäße Verwaltung der dem Wissenschaftsfonds zufließenden Mittel (§ 3);
-- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der wissenschaftlichen Forschung (§ 2) sowie ihre für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der wissenschaftlichen Forschung insbesondere unter Bedachtnahme auf deren kulturelle, soziale, wirtschaftliche und ökologische Bedeutung; der Bericht ist der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung bis 31. März eines jeden Jahres vorzulegen;
+- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der wissenschaftlichen Forschung (§ 2) sowie ihre für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der wissenschaftlichen Forschung insbesondere unter Bedachtnahme auf deren kulturelle, soziale, wirtschaftliche und ökologische Bedeutung; der Bericht ist der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung bis 31. März eines jeden Jahres vorzulegen;
 - d) Sensibilisierung der Öffentlichkeit für die Bedeutung der wissenschaftlichen Forschung und ihrer Förderung, insbesondere durch neue Formen partizipativer Kommunikation;
 - e) Abwicklung von Forschungsförderungen und Durchführung von Programmen auf vertraglicher Basis im Namen und auf Rechnung des Bundes nach Maßgabe von gesondert bereitzustellenden finanziellen Mitteln.
+- f) Teilnahme an gemeinsamen europäischen und internationalen Programmen und Förderungsinstrumenten im Rahmen seines Wirkungsbereichs sowie im Auftrag der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers.
 (2) Bei der Bestellung der Organe und Beiräte ist der Frage eines ausgewogenen Geschlechterverhältnisses besondere Beachtung zu schenken.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40088280","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 4a","id":"NOR40106188","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 4a. (1) Der Wissenschaftsfonds hat unter Bedachtnahme auf die Ziele und Prinzipien der gesamtösterreichischen Forschungs- und Technologiepolitik, insbesondere der Forschungsstrategien des Bundes, Mehrjahresprogramme für die Umsetzung der in § 4 genannten Aufgaben zu erstellen. Die Mehrjahresprogramme sind durch jährliche Arbeitsprogramme zu operationalisieren.
-(2) Die Programme sind den Aufsichtsbehörden zur Genehmigung vorzulegen; für die Arbeitsprogramme hat das bis zum 30. September eines jeden Jahres zu erfolgen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
+(2) Die Teilnahme an europäischen und internationalen Programmen und Förderungsinstrumenten gemäß § 4 Abs. 1 lit. f ist im jeweiligen jährlichen Arbeitsprogramm vorzusehen. Das Kuratorium ist ermächtigt, im Rahmen des zuständigen Gremiums des jeweiligen europäischen oder internationalen Förderungsinstruments Entscheidungen über die Verwendung von Mitteln des Wissenschaftsfonds für Vorhaben gemäß § 4 Abs. 1 lit. f zu treffen.
+(3) Die Programme sind der Aufsichtsbehörde zur Genehmigung vorzulegen. Die Aufsichtsbehörde hat sich bei der Genehmigung der Programme mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie abzustimmen. Die Vorlage der Arbeitsprogramme hat bis zum 30. September eines jeden Jahres zu erfolgen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und der Präsidentin oder dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40053648","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -63,9 +65,9 @@ Fonds zur Förderung der wissenschaftlichen Forschung
 - d) der Aufsichtsrat (§ 5a).
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40088281","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 5a","id":"NOR40106189","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 5a. (1) Der Aufsichtsrat besteht aus neun Mitgliedern. Vier Mitglieder werden von der Delegiertenversammlung gewählt, je zwei Mitglieder werden von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie und der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung entsendet. Ein weiteres Mitglied wird von den acht Mitgliedern des Aufsichtsrates einvernehmlich bestellt. Kommt es innerhalb von sechs Wochen nach Bestellung der acht Mitglieder zu keiner einvernehmlichen Bestellung des weiteren Mitglieds, haben die Aufsichtsbehörden eine angemessene Nachfrist zu setzen. Verstreicht diese ergebnislos, ist dieses Mitglied des Aufsichtsrats von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung auf Basis eines vom Rat für Forschung und Technologieentwicklung zu erstellenden Dreiervorschlages zu bestellen. Die vorgeschlagenen Personen sind oder waren in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Wissenschaft, Kultur oder Wirtschaft tätig und können aufgrund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben des Wissenschaftsfonds leisten. Mitarbeiterinnen und Mitarbeiter eines Bundesministeriums sowie die Mitglieder der Ratsversammlung des Rates für Forschung und Technologieentwicklung dürfen dem Vorschlag nicht angehören. Den Sitzungen des Aufsichtsrates ist die oder der Vorsitzende des Aufsichtsrates der Österreichischen Forschungsförderungsgesellschaft mbH zur Beratung beizuziehen.
+§ 5a. (1) Der Aufsichtsrat besteht aus neun Mitgliedern. Vier Mitglieder werden von der Delegiertenversammlung gewählt, drei Mitglieder werden von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung und ein Mitglied wird von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie entsendet. Ein weiteres Mitglied wird von den acht Mitgliedern des Aufsichtsrates einvernehmlich bestellt. Kommt es innerhalb von sechs Wochen nach Bestellung der acht Mitglieder zu keiner einvernehmlichen Bestellung des weiteren Mitglieds, hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht diese ergebnislos, ist dieses Mitglied des Aufsichtsrats von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie auf Basis eines vom Rat für Forschung und Technologieentwicklung zu erstellenden Dreiervorschlages zu bestellen. Die vorgeschlagenen Personen sind oder waren in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Wissenschaft, Kultur oder Wirtschaft tätig und können aufgrund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben des Wissenschaftsfonds leisten. Mitarbeiterinnen und Mitarbeiter eines Bundesministeriums sowie die Mitglieder der Ratsversammlung des Rates für Forschung und Technologieentwicklung dürfen dem Vorschlag nicht angehören. Den Sitzungen des Aufsichtsrates ist die oder der Vorsitzende des Aufsichtsrates der Österreichischen Forschungsförderungsgesellschaft mbH zur Beratung beizuziehen.
 (2) Der Aufsichtsrat hat aus seinen Mitgliedern eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter zu wählen, wobei eine oder einer der beiden ein von der Aufsichtsbehörde entsendetes Mitglied zu sein hat und die oder der Vorsitzende sowohl über wissenschaftliche Kompetenzen als auch über unternehmerische Erfahrung verfügen soll. Die Mitglieder des Aufsichtsrates dürfen weder der Delegiertenversammlung, dem Präsidium, noch dem Kuratorium angehören.
 (3) Die Funktionsperiode der Mitglieder beträgt drei Jahre. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Aufsichtsrats ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu bestellen.
 (4) Dem Aufsichtsrat obliegt:
@@ -78,13 +80,13 @@ Fonds zur Förderung der wissenschaftlichen Forschung
 - g) Beschlussfassung über die Mehrjahresprogramme und jährlichen Arbeitsprogramme nach § 4a.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40088282","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40106190","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 6. (1) Der Delegiertenversammlung gehören als stimmberechtigte Mitglieder an:
 - a) die Mitglieder des Präsidiums (§ 8);
 - b) je eine Vertreterin oder ein Vertreter aus dem Kreis des wissenschaftlichen Personals der Universitäten (§ 6 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002);
 - c) je ein wirkliches Mitglied der philosophisch-historischen und der mathematisch-naturwissenschaftlichen Klasse der Österreichischen Akademie der Wissenschaften;
-- d) vier von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie ernannte Vertreterinnen oder Vertreter aus dem Bereich der außeruniversitären Forschungseinrichtungen, je ein/e weitere/r von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung ernannte/r Vertreter/in sowie
+- d) je zwei von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung und von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie ernannte Vertreterinnen oder Vertreter aus dem Bereich der außeruniversitären Forschungseinrichtungen, je ein/e weitere/r von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung und von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie ernannte/r Vertreter/in sowie
 - e) eine Vertreterin oder ein Vertreter der Österreichischen Hochschülerschaft.
 Die in den lit. b bis e angeführten Vertreterinnen oder Vertreter sind für jeweils drei Jahre zur entsenden. Für jedes dieser Mitglieder der Delegiertenversammlung ist eine Stellvertreterin oder ein Stellvertreter gleichfalls für je drei Jahre zu entsenden. Jedes ordentliche oder stellvertretende Mitglied kann seine Funktion nur durch drei aufeinanderfolgende Funktionsperioden ausüben; die Wiederentsendung für eine spätere Funktionsperiode ist zulässig.
 (2) Die Vertreterinnen oder Vertreter der Universitäten gemäß Abs. 1 lit. b haben je nach Größe der Universitäten jeweils ein bis drei Stimmen. Die Stimmgewichtung ist durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft und Forschung festzulegen.
@@ -135,18 +137,20 @@ Die in den lit. b bis e angeführten Vertreterinnen oder Vertreter sind für jew
 (3) Die Geschäftsführung ist an die Weisungen der Präsidentin oder des Präsidenten gebunden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40073856","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40106191","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-ABSCHNITT II
-Förderung von wirtschaftlich-technischer Forschung
-Förderungsvorhaben und Förderungsmittel
-§ 11. Zur Förderung der wirtschaftlich-technischen Forschung, insbesondere durch Förderungsprogramme sowie ergänzende Maßnahmen im Bereich anwendungsorientierter Forschung und Entwicklung, stellt der Bund Mittel nach Maßgabe des jährlichen Bundesfinanzgesetzes für folgende Vorhaben bereit:
-- 1. Vorhaben der wirtschaftlich-technischen Forschung und Technologieentwicklung;
-- 2. Vorhaben im Bereich der Grundlagenforschung oder Ausbildungsmaßnahmen in Ergänzung zu Vorhaben der wirtschaftlich-technischen Forschung und Technologieentwicklung;
-- 3. Technische Durchführbarkeitsstudien;
-- 4. wirtschaftlich-technische Vorhaben im Bereich der nationalen und internationalen FTE – Kooperation;
+**ABSCHNITT II**
+**Förderung von angewandter Forschung, technologischer Entwicklung und Innovation**
+**Förderungsprogramme und –vorhaben**
+§ 11. (1) Zur Förderung von angewandter Forschung, technologischer Entwicklung und damit verbundener Innovation durch Förderungsprogramme, welche auch ergänzend Grundlagenforschung umfassen können, sowie ergänzende Förderungsmaßnahmen stellt der Bund nach Maßgabe des jährlichen Bundesfinanzgesetzes Mittel bereit.
+(2) Im Sinne des Abs. 1 förderbar sind folgende Vorhaben:
+- 1. anwendungs-, technologie- oder innovationsorientierte Vorhaben, welche sowohl Forschung, einschließlich ergänzender Grundlagenforschung, als auch technologische Entwicklung sowie Innovation umfassen können;
+- 2. Vorhaben der Überleitung von Forschungs-, Entwicklungs- und Innovationsergebnissen in Pilot- und Demonstrationsprojekte;
+- 3. Vorhaben zum Aufbau von Humanressourcen und zur Förderung von Ausbildungsmaßnahmen im Bereich Forschung, Entwicklung und Innovation;
+- 4. Technische Durchführbarkeitsstudien;
 - 5. Technologietransfer;
 - 6. Gründung technologieorientierter Unternehmen.
+(3) Programme sowie ergänzende Förderungsmaßnahmen gemäß Abs. 1 können zur Teilnahme an gemeinsamen europäischen oder internationalen Initiativen eingesetzt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40073857","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
@@ -176,29 +180,29 @@ Förderungsvorhaben und Förderungsmittel
 (2) Darüber hinaus kann die Abwicklungsstelle Beratungsleistungen erbringen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40073859","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40106192","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Förderungsnehmer
+**Förderungsnehmer**
 § 14. Förderungsmittel für Vorhaben gemäß § 11 können gewährt werden an:
 - 1. natürliche Personen;
 - 2. juristische Personen;
-- 3. Personengesellschaften des bürgerlichen und des Handelsrechts.
+- 3. Personengesellschaften.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40073860","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40106193","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Richtlinien
+**Richtlinien**
 § 15. (1) Die zuständigen Bundesministerinnen oder Bundesminister haben jeweils für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen Förderungsrichtlinien zu erlassen.
-(2) Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, Art und Ausmaß der Förderung, die förderbaren Kosten, die spezifischen Voraussetzungen für die Gewährung der Förderung, das Verfahren, die Evaluierungsgrundsätze sowie den Gerichtsstand. Die wettbewerbsrechtlichen Regeln der Europäischen Union sind zu beachten. Die Richtlinien sind im "Amtsblatt zur Wiener Zeitung" kundzumachen und auf der Website des jeweils zuständigen Bundesministeriums zu veröffentlichen.
-(3) Die auf Grund des Innovations- und Technologiefondsgesetzes (ITFG), BGBl. Nr. 603/1987, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 71/2003, erlassenen Richtlinien treten spätestens mit 31. Dezember 2006 außer Kraft.
-(4) Bis zum Erlass eigener Richtlinien durch die Bundesministerin oder den Bundesminister für Wirtschaft und Arbeit finden die gemäß Abs. 3 erlassenen Richtlinien für den Wirkungsbereich der Bundesministerin oder des Bundesministers für Wirtschaft und Arbeit sinngemäße Anwendung.
+(2) Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, Art und Ausmaß der Förderung, die förderbaren Kosten, die spezifischen Voraussetzungen für die Gewährung der Förderung, das Verfahren, die Evaluierungsgrundsätze sowie den Gerichtsstand. Die wettbewerbsrechtlichen Regeln der Europäischen Union sind zu beachten. Die Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen und auf der Website des jeweils zuständigen Bundesministeriums zu veröffentlichen.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 52/2009)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40073861","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40106194","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Förderungsentscheidung
-§ 16. (1) Die Entscheidungsbefugnis für Förderungen gemäß § 11 obliegt der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister.
-(2) Zur Entscheidung kann die jeweilige Bundesministerin oder der jeweilige Bundesminister im Rahmenvertrag gemäß § 12 die Abwicklungsstelle ermächtigen, sofern ausreichende Aufsichts- oder Weisungsbefugnisse gegenüber der Abwicklungsstelle vorhanden sind. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes.
+**Förderungsentscheidung**
+§ 16. (1) Die Entscheidungsbefugnis für Förderungen gemäß § 11 obliegt grundsätzlich der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister.
+(2) Die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister entscheidet über Vorhaben im Rahmen von Programmen gemäß § 11 Abs. 3 als Mitglied des jeweils zuständigen Organs gemäß den europäischen oder internationalen Verfahrensregelungen.
+(3) Zur Entscheidung gemäß Abs. 1 und 2 kann die jeweilige Bundesministerin oder der jeweilige Bundesminister im Rahmenvertrag gemäß § 12 die Abwicklungsstelle ermächtigen, sofern ausreichende Aufsichts- oder Weisungsbefugnisse gegenüber der Abwicklungsstelle vorhanden sind. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40053659","since":"2004-09-01","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -281,11 +285,11 @@ Förderungsentscheidung
 (3) Die Gebarung des FTE-Rates unterliegt der Prüfung des Rechnungshofes. Für die im Namen des FTE-Rats begründeten Rechte und Pflichten trifft den Bund keine Haftung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40088285","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40106195","since":"2009-06-18"} -->
 
-ABSCHNITT IV
-Sonstige Bestimmungen
-§ 18. (1) Der Wissenschaftsfonds hat in allen Angelegenheiten, die nach diesem Bundesgesetz in seinen Wirkungsbereich fallen, den zuständigen Bundesministerinnen oder Bundesministern auf deren Ersuchen Berichte und Vorschläge zu erstatten. Ihnen sind die notwendigen Daten für die Erfüllung ihrer Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die erteilten Förderungen sind gemäß § 7 des Bundesgesetzes vom 1. Juli 1981 über die Forschungsorganisation in Österreich und über Änderungen des Forschungsförderungsgesetzes (Forschungsorganisationsgesetz – FOG), BGBl. Nr. 314/1981, der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen.
+**ABSCHNITT IV**
+**Sonstige Bestimmungen**
+§ 18. (1) Der Wissenschaftsfonds hat in allen Angelegenheiten, die nach diesem Bundesgesetz in seinen Wirkungsbereich fallen, der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung auf Ersuchen Berichte und Vorschläge zu erstatten und die notwendigen Daten für die Erfüllung der Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die erteilten Förderungen sind gemäß § 7 des Bundesgesetzes vom 1. Juli 1981 über die Forschungsorganisation in Österreich und über Änderungen des Forschungsförderungsgesetzes (Forschungsorganisationsgesetz – FOG), BGBl. Nr. 341/1981, der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen.
 (2) Der Wissenschaftsfonds hat Vorsorge für eine geeignete Verbreitung und Verwertung der Ergebnisse der geförderten Forschungsvorhaben zu treffen, soweit nicht aus Gründen der Landesverteidigung oder gemäß § 13 des Patentgesetzes 1970, BGBl. Nr. 259/1970, eine Geheimhaltung geboten oder unter Bedachtnahme auf die Wahrung von Geschäftsgeheimnissen eine Veröffentlichung nicht zweckmäßig ist.
 
 ## § 19
@@ -326,15 +330,16 @@ Sonstige Bestimmungen
 § 24. Die Organe sowie die Dienststellen des Bundes und der Länder, die gesetzlichen Interessenvertretungen und die Universitäten sind verpflichtet, dem Wissenschaftsfonds auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und ihn in seiner Wirksamkeit zu unterstützen. Der Wissenschaftsfonds ist gegenüber diesen Stellen zu dem gleichen Verhalten verpflichtet.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40088290","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40106196","since":"2009-06-18"} -->
 
-§ 25. (1) Der Wissenschaftsfonds wird bei seiner Geschäftsführung und Gebarung von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung beaufsichtigt. Die Aufsicht umfasst die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörden haben Beschlüsse der Organe des Wissenschaftsfonds, die nicht ihrer Genehmigung bedürfen, aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe des Wissenschaftsfonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
+§ 25. (1) Der Wissenschaftsfonds wird bei seiner Geschäftsführung und Gebarung von der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung beaufsichtigt. Die Aufsicht umfasst die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe des Wissenschaftsfonds, die nicht ihrer Genehmigung bedürfen, aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe des Wissenschaftsfonds sind in einem
+solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
 (2) In folgenden Angelegenheiten bedürfen die Beschlüsse der Organe des Wissenschaftsfonds der Genehmigung der Aufsichtsbehörde:
 - a) Rechnungsabschluss und Jahresvoranschlag;
 - b) Abschluss von Rechtsgeschäften, die eine dauernde oder mehrjährige Belastung des Fonds zum Gegenstand haben, sofern diese Verpflichtungen nicht aus Rückflüssen von Darlehensgewährungen oder aus dem sonstigen Vermögen des Fonds bedeckbar sind.
 - c) Abschluss von Rechtsgeschäften, die eine dauernde oder mehrjährige Belastung des Fonds zum Gegenstand haben, sofern diese Verpflichtungen nicht im Rahmen der Arbeitsprogramme gemäß § 4a genehmigt wurden bzw. aus dem sonstigen Vermögen des Fonds bedeckbar sind.
 - d) Mehrjahres- und Arbeitsprogramme (§ 4a).
-(3) Die Aufsichtsbehörden haben das Recht, an den Sitzungen von Delegiertenversammlung und Kuratorium teilzunehmen. Die Protokolle über die Sitzungen der Organe des Wissenschaftsfonds sind den Aufsichtsbehörden unverzüglich zur Kenntnis zu bringen. Den Aufsichtsbehörden sind auf deren Wunsch die Akten über die von diesen bezeichneten Gegenstände vorzulegen und die von diesen gewünschten Auskünfte zu erteilen. Insbesondere hat die Geschäftsführung des Wissenschaftsfonds der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung alle für die Erfüllung der Pflichten der Republik Österreich nach dem Beihilfenrecht der EU erforderlichen Berichte, Meldungen und Auskünfte sowie die für die Förderungsdokumentation und –information notwendigen Daten fristgerecht und vollständig zur Verfügung zu stellen. Sie hat Organen oder Beauftragten des Bundes und der EU die Überprüfung der Gebarung mit den Förderungsmitteln und deren widmungsgemäße Verwendung zu ermöglichen und alle Unterlagen zehn Jahre ab dem Ende des Jahres der Auszahlung der gesamten Förderung aufzubewahren.
+(3) Die Aufsichtsbehörde hat das Recht, an den Sitzungen von Delegiertenversammlung und Kuratorium teilzunehmen. Die Protokolle über die Sitzungen der Organe des Wissenschaftsfonds sind der Aufsichtbehörde unverzüglich zur Kenntnis zu bringen. Der Aufsichtsbehörde sind auf ihren Wunsch die Akten über die von ihr bezeichneten Gegenstände vorzulegen und die von ihr gewünschten Auskünfte zu erteilen. Insbesondere hat die Geschäftsführung des Wissenschaftsfonds der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung alle für die Erfüllung der Pflichten der Republik Österreich nach dem Beihilfenrecht der EU erforderlichen Berichte, Meldungen und Auskünfte sowie die für die Förderungsdokumentation und –information notwendigen Daten fristgerecht und vollständig zur Verfügung zu stellen. Sie hat Organen oder Beauftragten des Bundes und der EU die Überprüfung der Gebarung mit den Förderungsmitteln und deren widmungsgemäße Verwendung zu ermöglichen und alle Unterlagen zehn Jahre ab dem Ende des Jahres der Auszahlung der gesamten Förderung aufzubewahren.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40053675","since":"2004-07-15","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -366,23 +371,24 @@ Sonstige Bestimmungen
 (4) Die § 1, § 2, § 3, § 4, § 4a, § 5 lit. d, § 5a, § 6, § 7, § 8, § 9, § 10, § 16b Abs. 1, § 16b Abs. 2 Z 1 bis 3 und Z 5, § 16e, § 16f, § 17, § 17a, § 17b, § 17c, § 17d, § 17e, § 17f, § 17g, § 18, § 19, § 21, § 22, § 24, § 25 und der V. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2004, treten mit 1. September 2004 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40073863","since":"2006-01-14","amended_by":"BGBl. I Nr. 11/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40106197","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Übergangsbestimmungen für den Wissenschaftsfonds
+**Übergangsbestimmungen für den Wissenschaftsfonds**
 § 30. (1) Die bisherigen Organe des Wissenschaftsfonds führen die Geschäfte bis zur Konstituierung der neuen Organe gemäß den Abs. 2 bis 4 weiter.
-(2) Die Delegiertenversammlung hat sich bis zum 30. November 2004 neu zu konstituieren und die drei Mitglieder des Aufsichtsrats gemäß § 5a Abs. 1 zu wählen. Bis zu diesem Zeitpunkt sind auch die von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Kultur zu entsendenden Mitglieder des Aufsichtsrates zu nominieren.
-(3) Der Aufsichtsrat hat sich bis zum 31. Jänner 2005 zu konstituieren und die Ausschreibung der Funktionen der Präsidentin oder des Präsidenten und der drei Vizepräsidentinnen oder Vizepräsidenten gemäß § 8 Abs. 2 vorzunehmen sowie einen Dreiervorschlag für die Funktion der Präsidentin oder des Präsidenten zu erstatten.
+(2) Die Delegiertenversammlung hat sich bis zum 30. September 2009 neu zu konstituieren und die vier Mitglieder des Aufsichtsrats gemäß § 5a Abs. 1 zu wählen. Bis zu diesem Zeitpunkt sind auch die von der Bundesministerin bzw. vom Bundesminister für Wissenschaft und Forschung und von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie zu entsendenden Mitglieder des Aufsichtsrates zu nominieren.
+(3) Der Aufsichtsrat hat sich bis zum 1. November 2009 zu konstituieren und die Ausschreibung der Funktionen der Präsidentin bzw. des Präsidenten und der drei Vizepräsidentinnen bzw. Vizepräsidenten gemäß § 8 Abs. 2 vorzunehmen sowie einen Dreiervorschlag für die Funktion der Präsidentin oder des Präsidenten zu erstatten.
 (4) Die Delegiertenversammlung hat unverzüglich nach Erstattung des Dreiervorschlages für die Präsidentin oder den Präsidenten durch den Aufsichtsrat gemäß Abs. 3 die Mitglieder des Präsidiums zu wählen.
-(5) Die Verordnung gemäß § 6 Abs. 2 ist von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Kultur erstmals bis zum 1. Oktober 2004 zu erlassen.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40088291","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40106198","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Vollziehung
+**Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 1 und 24 die Bundesregierung;
-- 2. hinsichtlich der §§ 11, 12, 13, 14, 15 Abs. 2 und 3 sowie 16 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit für ihren Wirkungsbereich; hinsichtlich des § 15 Abs. 1 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen; hinsichtlich des § 15 Abs. 4 die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit.
+- 2. “hinsichtlich der §§ 11, 12, 13, 14, 15 Abs. 2 sowie 16 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft, Familie und Jugend für ihren Wirkungsbereich; hinsichtlich des § 15 Abs. 1 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft, Familie und Jugend für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
 - 3. hinsichtlich des § 17g Abs. 3 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen;
 - 4. hinsichtlich des § 26 die Bundesministerin oder der Bundesminister für Finanzen und, soweit es sich dabei um Bundesverwaltungsabgaben handelt, die Bundeskanzlerin oder der Bundeskanzler;
-- 5. hinsichtlich der §§ 2 bis 10, 18 bis 25 sowie 27 bis 30 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie sowie die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung im jeweiligen Einvernehmen mit Ausnahme der individuellen Mitgliederentsendungen gemäß § 5 Abs.1 zweiter Satz und der individuellen Delegiertenernennungen gemäß § 6 Abs. 1 lit. d.
-- 6. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie.
+- 5. hinsichtlich der §§ 2 bis 10, 18 bis 25 sowie 27 und 30 die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung mit Ausnahme der individuellen Mitgliederentsendungen gemäß § 5a Abs. 1 zweiter Satz und der individuellen Delegiertenernennungen gemäß § 6 Abs. 1 lit. d, soweit diese gemäß Z 7 erfolgen;
+- 6. hinsichtlich des § 28 die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung und die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Wirtschaft, Familie und Jugend;
+- 7. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie.
