@@ -156,12 +156,12 @@ language_status: "official"
 § 16. Das Gericht hat die Entscheidung, mit der Bewährungshilfe angeordnet wird, nach deren Rechtskraft dem Leiter der Dienststelle für Bewährungshilfe, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, zuzustellen. Der Dienststellenleiter hat die Person des Bewährungshelfers zu bestimmen und diese dem Gericht unverzüglich bekanntzugeben. Zur Vorbereitung der Entscheidung des Dienststellenleiters sind die Bestimmungen des § 19 Abs. 1 bis 3 dem Sinne nach anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12028143","since":"1969-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40106029","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Auswahl des Bewährungshelfers**
 § 17. (1) Als Bewährungshelfer darf nur eine solche Person bestimmt werden, die als hauptamtlich tätiger Bewährungshelfer für jene Dienststelle bestellt ist, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, oder die als ehrenamtlich tätiger Bewährungshelfer in das Verzeichnis (§ 12 Abs. 1) dieser Dienststelle eingetragen ist.
 (2) Stehen mehrere Bewährungshelfer zur Verfügung, so ist derjenige auszuwählen, dessen Bestellung im Hinblick auf seine Kenntnisse und Fähigkeiten sowie im Hinblick auf die Eigenart und die persönlichen Verhältnisse des Rechtsbrechers am besten geeignet erscheint, den Zweck der Bewährungshilfe zu erfüllen.
-(3) Ein hauptamtlich tätiger Bewährungshelfer darf nicht mehr als 30 und ein ehrenamtlich tätiger Bewährungshelfer in der Regel nicht mehr als fünf Schützlinge betreuen; hierauf ist bei der Auswahl Bedacht zu nehmen.
+(3) Ein hauptamtlich tätiger Bewährungshelfer darf nicht mehr als 35 und ein ehrenamtlich tätiger Bewährungshelfer in der Regel nicht mehr als fünf Schützlinge betreuen; hierauf ist bei der Auswahl Bedacht zu nehmen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12039014","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -234,22 +234,22 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 § 25. Private Vereinigungen, denen die Besorgung von Aufgaben nach diesem Bundesgesetz übertragen wurde oder die Einrichtungen für Entlassenenhilfe nach Artikel II des Bundesgesetzes vom 15. Dezember 1980, BGBl. Nr. 578, betreiben, sind zum Zweck der Erfüllung dieser Aufgaben ermächtigt, Daten über Straftaten, strafgerichtliche Verurteilungen und vorbeugende Maßnahmen zu verwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40059108","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40106030","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Verwendung von Beamten bei einer privaten Vereinigung**
 § 26. (1) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, gilt für die Verwendung der dieser Vereinigung zur Verfügung gestellten Bundesbeamten folgendes:
 - 1. Der Arbeitsplatz des Beamten bei der Vereinigung muß die Erfordernisse des § 36 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, erfüllen.
 - 2. Der Beamte darf für die Dauer der Verwendung bei der Vereinigung nur auf einem Arbeitsplatz verwendet werden, der bis 31. Dezember 1998 gemäß § 137 Abs. 1 BDG 1979 in der Fassung des Besoldungsreform-Gesetzes 1994, BGBl. Nr. 550, bewertet und zugeordnet worden ist.
-- 3. Die Dienstaufsicht des Bundesministeriums für Justiz und des Präsidenten des Oberlandesgerichtes Wien (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und dem Präsidenten des Oberlandesgerichtes Wien vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
+- 3. Die Dienstaufsicht des Bundesministeriums für Justiz und der Vollzugsdirektion (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und der Vollzugsdirektion vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
 (2) Ab 1. März 1999 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung keine Beamten neu zur Verfügung gestellt werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40059109","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 26a","id":"NOR40106031","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Dienstrechtliche Sonderbestimmungen**
-§ 26a. (1) Dem Präsidenten des Oberlandesgerichtes Wien obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
-(2) Dem Präsidenten des Oberlandesgerichtes Wien obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können vom Bundesminister für Justiz nach Einholung eines Vorschlages des Präsidenten des Oberlandesgerichtes Wien an den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
-(3) Das Oberlandesgericht Wien mit dem Präsidenten des Oberlandesgerichtes Wien als Dienststellenleiter ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
+§ 26a. (1) Der Vollzugsdirektion obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
+(2) Der Vollzugsdirektion obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können von der Bundesministerin für Justiz nach Einholung eines Vorschlages der Vollzugsdirektion an den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
+(3) Die Vollzugsdirektion ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12040834","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -344,7 +344,7 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (4) Die Förderung erstreckt sich nicht auf allfällige Tätigkeiten der in Abs. 1 bezeichneten Stellen, die diese gegenüber Personen nach Ablauf des ersten auf den Tag der letzten Entlassung folgenden Jahres entfalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40079557","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40106032","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Achter Abschnitt**
 **Schlußbestimmungen**
@@ -353,6 +353,7 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (2) Soweit das Bundesministerium für Justiz bereits vor dem Inkrafttreten dieses Bundesgesetzes entsprechende Maßnahmen zur Vollziehung des IV. Hauptstückes des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278, getroffen hat, gelten diese als Maßnahmen im Sinne der §§ 24 Abs. 1, 25 und 26.
 (3) § 26e tritt mit Ablauf des 31. Dezember 2004 außer Kraft. Die §§ 26 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft. Abweichend von § 23 Abs. 2 lit. a PVG hat der bei In-Kraft-Treten bereits gewählte Dienststellenausschuss für die im § 26 genannten Beamten seine Aufgaben gemäß § 26a Abs. 3 ab dem 1. Jänner 2005 gegenüber dem Präsidenten des Oberlandesgerichtes Wien wahrzunehmen.
 (4) Der Siebente und der Achte Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten mit 1. Jänner 2007 in Kraft.
+(5) Die Bestimmungen der §§ 17 Abs. 3, c, 26 Abs. 1 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit XX. XXXX 2009 in Kraft.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40059111","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
