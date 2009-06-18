@@ -121,7 +121,7 @@ des Ausgangsbetrages nach § 1.
 (3) Eine Pensionsregelung für neu oder weiter bestellte Funktionäre der Oesterreichischen Nationalbank hat den Grundsätzen der entsprechenden bezügerechtlichen Regelung des Bundes zu folgen, wobei früher erworbene Anwartschaften auf Pensionsansprüche gegenüber der Oesterreichischen Nationalbank unter Zugrundelegung der Bemessungsgrundlage des nach der Wiederbestellung gebührenden Bezuges gewahrt bleiben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40024573","since":"2001-11-17","amended_by":"BGBl. I Nr. 119/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40105841","since":"2009-06-18","amended_by":"BGBl. I Nr. 53/2009"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesverfassungsgesetz tritt mit 1. August 1997 in Kraft.
@@ -139,6 +139,8 @@ des Ausgangsbetrages nach § 1.
 (13) Der Präsident des Rechnungshofes hat bis spätestens 30. November 2001 für den Zeitraum vom 1. Jänner 2002 bis zum Ablauf des 30. Juni 2002 im “Amtsblatt zur Wiener Zeitung” kundzumachen:
 - 1. den Ausgangsbetrag von 7 418,62 € (§ 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001);
 - 2. die (Obergrenzen der) Bezüge, die für die in § 1 Abs. 1 und in § 3 Abs. 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, genannten Funktionen gebühren, gerundet auf 10 Cent.
+(14) Die in § 3 Abs. 1 vorgesehene Anpassung entfällt bis 31. Dezember 2010.
+(15) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2009 tritt am 1. September 2010 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12016207","since":"1997-08-01"} -->
