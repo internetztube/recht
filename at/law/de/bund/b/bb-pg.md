@@ -1108,6 +1108,12 @@ der Vollpension nicht überschreiten.
 § 65a. (1) Die §§ 14 bis 14c in der Fassung dieser Novelle sind bei der Bemessung von Witwen- und Witwerversorgungsgenüssen, die ab 1. Juli 2004 gebühren, anzuwenden.
 (2) Bei der Bemessung von Witwen- und Witwerversorgungsgenüssen nach Todesfällen von Beamten und Beamtinnen, die im Zeitraum von 1. Juni 2004 bis 30. November 2004 eintreten, sind die §§ 14 bis 14c in der bis zum 30. Juni 2004 geltenden Fassung weiter anzuwenden, sofern ausschließlich Berechnungsgrundlagen nach § 14 Abs. 1 Z 2, Abs. 1a Z 2 oder Abs. 2, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, heranzuziehen sind.
 
+## § 65b
+<!-- {"label":"§ 65b","id":"NOR40106151","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Befristeter Entfall der Zustimmung des Bundesministers für Finanzen zu vorzeitigen Ruhestandsversetzungen**
+§ 65b. Das in § 2 Abs. 4 vorgesehene Erfordernis der Zustimmung des Bundesministers für Finanzen entfällt für einen Zeitraum von drei Jahren. Dieser Zeitraum beginnt am Tag des Inkrafttretens der in § 52 Abs. 2a des Bundesbahngesetzes, BGBl. Nr. 825/1992, vorgesehenen Verordnung.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40103817","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
