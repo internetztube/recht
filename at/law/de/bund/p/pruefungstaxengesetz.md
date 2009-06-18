@@ -52,7 +52,7 @@ Z 2a lit. a oder Z 2b lit. a oder Abschnitt V Z 4 lit. a sublit. cc subsublit. a
 (2) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 1 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zu Grunde zu legen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40100914","since":"2008-08-09","amended_by":"BGBl. I Nr. 119/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40106226","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 6. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1976 in Kraft.
 (2) § 3 Abs. 3 und Abschnitt II Z 1 und 2 und Abschnitt V lit. d sublit. aa der Anlage I in der Fassung des Bundesgesetzes BGBl. Nr. 517/1993 treten mit 1. Mai 1993 in Kraft. Anlage I Abschnitt II Z 1 bis 3, Abschnitt III Z 1 bis 3, 6 und 7, Abschnitt V lit. d (Überschrift), Abschnitt V lit. d sublit. aa Z 1 und 2 und sublit. cc in der Fassung des Bundesgesetzes BGBl. Nr. 645/1994 treten mit 15. April 1994 in Kraft. Anlage I Abschnitt II Z 8 und Abschnitt III Z 1 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/1997 treten mit 1. März 1997 in Kraft.
@@ -70,6 +70,7 @@ Z 1, Z 3, Z 4, Z 5, Z 6, Z 7, Z 8, Abschnitt V lit. d sublit. aa Z 1, Z 2, subli
 - 2. der Titel sowie alle Änderungen in Anlage I Abschnitte IV, V und VI treten mit 1. Oktober 2007 in Kraft,
 - 3. Anlage I Abschnitt VI tritt mit Ablauf des 30. September 2009 außer Kraft.
 Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, vor dem Studienjahr 2006/2007 begonnen haben und die dieses Studium nach den zu Beginn des Studiums geltenden Rechtsvorschriften an einer öffentlichen Pädagogischen Hochschule fortsetzen, findet die in Anlage I Abschnitt VI über die Abgeltung besonderer Leistungen im Rahmen der Prüfungstätigkeit vorgesehene Regelung für die Begutachtung der Diplomarbeit und die abgehaltenen Prüfungen sinngemäß Anwendung.
+(10) Anlage I in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt am 1. Jänner 2010 in Kraft. Auf diese Beträge, die dem Stand des Jahres 1976 entsprechen, ist für die Zeit vom 1. Jänner 2010 bis 31. August 2010 der zum 1. September 2009 zu errechnende Valorisierungsfaktor anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40100915","since":"2007-03-01","amended_by":"BGBl. I Nr. 119/2008"} -->
