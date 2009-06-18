@@ -31,46 +31,46 @@ language_status: "official"
 (2) Dieses Bundesgesetz dient ferner der Umsetzung und Durchführung von Rechtsakten der Europäischen Gemeinschaft, die den Geltungsbereich dieses Gesetzes betreffen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087574","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40106204","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Begriffsbestimmungen
-§ 3. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
-- 1. Lebensmittel: Lebensmittel gemäß Art. 2 der Verordnung (EG) Nr. 178/2002.
-- 2. Wasser für den menschlichen Gebrauch: Wasser vom Wasserspender bis zum Abnehmer zum Zweck der Verwendung als Lebensmittel und in Lebensmittelunternehmen gemäß Z 10 1. Satz.
+**Begriffsbestimmungen**
+§3. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
+- 1. Lebensmittel: Lebensmittel gemäß Art.2 der Verordnung (EG) Nr.178/2002.
+- 2. Wasser für den menschlichen Gebrauch: Wasser vom Wasserspender bis zum Abnehmer zum Zweck der Verwendung als Lebensmittel und in Lebensmittelunternehmen gemäß Z10 1. Satz.
 - 3. Diätetische Lebensmittel: Lebensmittel, die für eine besondere Ernährung bestimmt sind und die sich auf Grund ihrer besonderen Zusammensetzung oder des besonderen Verfahrens ihrer Herstellung deutlich von den Lebensmitteln des allgemeinen Verzehrs unterscheiden, die sich für den angegebenen Ernährungszweck eignen und mit dem Hinweis darauf in Verkehr gebracht werden, dass sie für diesen Zweck geeignet sind.
 Eine besondere Ernährung muss den besonderen Ernährungserfordernissen folgender Verbrauchergruppen entsprechen:
   - a) bestimmter Gruppen von Personen, deren Verdauungs- bzw. Resorptionsprozess oder Stoffwechsel gestört ist, oder
   - b) bestimmter Gruppen von Personen, die sich in besonderen physiologischen Umständen befinden und deshalb einen besonderen Nutzen aus der kontrollierten Aufnahme bestimmter in der Nahrung enthaltener Stoffe ziehen können, oder
   - c) gesunder Säuglinge oder Kleinkinder.
-Nur Erzeugnisse gemäß lit. a und b dürfen durch das Wort „diätetisch“ gekennzeichnet werden.
+Nur Erzeugnisse gemäß lit.a und b dürfen durch das Wort „diätetisch“ gekennzeichnet werden.
 - 4. Nahrungsergänzungsmittel: Lebensmittel, die dazu bestimmt sind, die normale Ernährung zu ergänzen und die aus Einfach- oder Mehrfachkonzentraten von Nährstoffen oder sonstigen Stoffen mit ernährungsspezifischer oder physiologischer Wirkung bestehen und in dosierter Form in Verkehr gebracht werden, d.h. in Form von zB Kapseln, Pastillen, Tabletten, Pillen und anderen ähnlichen Darreichungsformen, Pulverbeuteln, Flüssigampullen, Flaschen mit Tropfeinsätzen und ähnlichen Darreichungsformen von Flüssigkeiten und Pulvern zur Aufnahme in abgemessenen kleinen Mengen.
 - 5. Lebensmittelzusatzstoffe: Stoffe mit oder ohne Nährwert, die in der Regel weder selbst zu Ernährungs- oder Genusszwecken verzehrt noch als charakteristische Zutat eines Lebensmittels verwendet werden und die einem Lebensmittel aus technologischen Gründen beim Herstellen, Verarbeiten, Zubereiten, Behandeln, Verpacken, Befördern oder Lagern zugesetzt werden, wodurch sie selbst oder ihre Nebenprodukte (mittelbar oder unmittelbar) zu einem Bestandteil des Lebensmittels werden oder werden können.
 Als Lebensmittelzusatzstoffe gelten nicht:
   - a) Verarbeitungshilfsstoffe;
-  - b) Aromen gemäß der Richtlinie 88/388/EWG vom 22. Juni 1988 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aromen zur Verwendung in Lebensmitteln und über Ausgangsstoffe für ihre Herstellung (ABl. Nr. L 184 vom 15. Juli 1988);
+  - b) Aromen gemäß der Richtlinie 88/388/EWG vom 22.Juni 1988 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aromen zur Verwendung in Lebensmitteln und über Ausgangsstoffe für ihre Herstellung (ABl. Nr.L184 vom 15.Juli 1988);
   - c) Stoffe, die Lebensmitteln zu Ernährungszwecken beigefügt werden (zB Mineralstoffe, Spurenelemente oder Vitamine);
   - d) Stoffe, die gemäß den Gemeinschaftsbestimmungen über Pflanzenschutz für den Schutz von Pflanzen oder Pflanzenerzeugnissen verwendet werden.
 - 6. Verarbeitungshilfsstoffe: Stoffe, die nicht selbst als Lebensmittelzutat verzehrt werden, jedoch bei der Verarbeitung von Rohstoffen, Lebensmitteln oder deren Zutaten aus technologischen Gründen, während der Be- oder Verarbeitung verwendet werden und unbeabsichtigte, technisch unvermeidbare Rückstände oder Rückstandsderivate im Enderzeugnis hinterlassen können, unter der Bedingung, dass diese Rückstände gesundheitlich unbedenklich sind und sich technisch nicht auf das Enderzeugnis auswirken.
 - 7. Gebrauchsgegenstände:
-  - a) Materialien und Gegenstände gemäß Art. 1 Abs. 2 der Verordnung (EG) Nr. 1935/2004;
+  - a) Materialien und Gegenstände gemäß Art.1 Abs.2 der Verordnung (EG) Nr.1935/2004;
   - b) Materialien und Gegenstände, die bestimmungsgemäß oder vorhersehbar in Kontakt mit kosmetischen Mitteln kommen zu dem ausschließlichen oder überwiegenden Zweck, als Umschließungen für die Verwendung bei kosmetischen Mitteln zu dienen;
   - c) Gegenstände, die dazu bestimmt sind, ausschließlich oder überwiegend in Kontakt mit dem Mund oder der Mundschleimhaut von Kindern zu kommen;
   - d) Gegenstände, die bestimmungsgemäß äußerlich mit dem menschlichen Körper oder den Schleimhäuten in Berührung kommen zu dem ausschließlichen oder überwiegenden Zweck der Körperhygiene, sofern sie nicht kosmetische Mittel oder Medizinprodukte sind;
   - e) Spielzeug für Kinder bis zum vollendeten 14. Lebensjahr.
 - 8. Kosmetische Mittel: Stoffe oder Zubereitungen, die dazu bestimmt sind, äußerlich mit den verschiedenen Teilen des menschlichen Körpers (Haut, Behaarungssystem, Nägel, Lippen und intime Regionen) oder mit den Zähnen und den Schleimhäuten der Mundhöhle in Berührung zu kommen, und zwar zu dem ausschließlichen oder überwiegenden Zweck, diese zu reinigen, zu parfümieren, ihr Aussehen zu verändern oder den Körpergeruch zu beeinflussen oder um sie zu schützen oder in gutem Zustand zu halten.
-- 9. Inverkehrbringen: Inverkehrbringen gemäß Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel. Für Wasser für den menschlichen Gebrauch gilt auch die Abgabe zum Zweck der Gemeinschaftsversorgung als Inverkehrbringen, sofern diese nicht im Rahmen des familiären Verbandes erfolgt.
-Davon abweichend ist als Inverkehrbringen bei ursprünglich auf Grund des Lebensmittelgesetzes 1975 – LMG 1975, BGBl. Nr. 86, erlassenen Verordnungen das Gewinnen, Herstellen, Behandeln, Einführen, Lagern, Verpacken, Bezeichnen, Feilhalten, Ankündigen, Werben, Verkaufen, jedes sonstige Überlassen und das Verwenden für andere zu verstehen, sofern es zu Erwerbszwecken oder für Zwecke der Gemeinschaftsversorgung geschieht. Bei Beurteilung einer Ware ist jedoch auch zu berücksichtigen, ob sich ihre etwaige den lebensmittelrechtlichen Vorschriften gemäß Z 13 nicht entsprechende Beschaffenheit bloß aus der Besonderheit jener Phase des Inverkehrbringens ergibt, aus der sie stammt. Ein Inverkehrbringen liegt nicht vor, wenn sichergestellt ist, dass die Ware in ihrer den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Die Befugnisse der Aufsichtsorgane gemäß §§ 35, 39 und 41 bleiben davon unberührt.
-- 10. Unternehmen: Lebensmittelunternehmen gemäß Art. 3 Z 2 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 2 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
+- 9. Inverkehrbringen: Inverkehrbringen gemäß Art.3 Z8 der Verordnung (EG) Nr.178/2002. Art.3 Z8 der Verordnung (EG) Nr.178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel. Für Wasser für den menschlichen Gebrauch gilt auch die Abgabe zum Zweck der Gemeinschaftsversorgung als Inverkehrbringen, sofern diese nicht im Rahmen des familiären Verbandes erfolgt.
+Davon abweichend ist als Inverkehrbringen bei ursprünglich auf Grund des Lebensmittelgesetzes1975 – LMG1975, BGBl. Nr.86, erlassenen Verordnungen das Gewinnen, Herstellen, Behandeln, Einführen, Lagern, Verpacken, Bezeichnen, Feilhalten, Ankündigen, Werben, Verkaufen, jedes sonstige Überlassen und das Verwenden für andere zu verstehen, sofern es zu Erwerbszwecken oder für Zwecke der Gemeinschaftsversorgung geschieht. Bei Beurteilung einer Ware ist jedoch auch zu berücksichtigen, ob sich ihre etwaige den lebensmittelrechtlichen Vorschriften gemäß Z13 nicht entsprechende Beschaffenheit bloß aus der Besonderheit jener Phase des Inverkehrbringens ergibt, aus der sie stammt. Ein Inverkehrbringen liegt nicht vor, wenn sichergestellt ist, dass die Ware in ihrer den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Die Befugnisse der Aufsichtsorgane gemäß §§35, 39 und 41 bleiben davon unberührt.
+- 10. Unternehmen: Lebensmittelunternehmen gemäß Art.3 Z2 der Verordnung (EG) Nr.178/2002. Art.3 Z2 der Verordnung (EG) Nr.178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
 Als Lebensmittelunternehmen gelten auch Unternehmen, die Wasser für den menschlichen Gebrauch bereitstellen.
-- 11. Unternehmer: Lebensmittelunternehmer gemäß Art. 3 Z 3 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 3 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
-Als Lebensmittelunternehmer gelten auch Unternehmer, die Wasser für den menschlichen Gebrauch bereitstellen. Als Unternehmer im Sinne dieses Gesetzes ist auch jeder sonstige Inverkehrbringer von Waren zu verstehen. Die Verordnungen (EG) Nr. 852/2004 und Nr. 853/2004 sowie die Bestimmungen des 1. Hauptstückes 3. Abschnitt dieses Bundesgesetzes finden auf den sonstigen Inverkehrbringer keine Anwendung.
+- 11. Unternehmer: Lebensmittelunternehmer gemäß Art.3 Z3 der Verordnung (EG) Nr.178/2002. Art.3 Z3 der Verordnung (EG) Nr.178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
+Als Lebensmittelunternehmer gelten auch Unternehmer, die Wasser für den menschlichen Gebrauch bereitstellen. Als Unternehmer im Sinne dieses Gesetzes ist auch jeder sonstige Inverkehrbringer von Waren zu verstehen. Die Verordnungen (EG) Nr.852/2004 und Nr.853/2004 sowie die Bestimmungen des 1. Hauptstückes 3. Abschnitt dieses Bundesgesetzes finden auf den sonstigen Inverkehrbringer keine Anwendung.
 - 12. Betrieb: jede Einheit eines Unternehmens.
 - 13. Lebensmittelrechtliche Vorschriften: Vorschriften dieses Bundesgesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sowie die im Rahmen dieses Bundesgesetzes zu vollziehenden unmittelbar anwendbaren Rechtsakte der Europäischen Gemeinschaft und zu kontrollierenden Rechtsvorschriften.
 - 14. Waren: Lebensmittel, Wasser für den menschlichen Gebrauch, Gebrauchsgegenstände und kosmetische Mittel.
-- 15. Amtlicher Tierarzt: der bestellte, in einem Dienstverhältnis zu einer Gebietskörperschaft stehende Tierarzt gemäß § 24 Abs. 3 und der beauftragte freiberuflich tätige Tierarzt gemäß § 24 Abs. 4.
-- 16. Amtlicher Fachassistent: eine Person gemäß § 24 Abs. 5,
-- 17. Agentur: die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH gemäß § 7 des Gesundheits- und Ernährungssicherheitsgesetzes - GESG, BGBl. I Nr. 63/2002.
-- 18. Untersuchungsanstalt der Länder: eine Untersuchungsanstalt gemäß § 72.
+- 15. Amtlicher Tierarzt: der bestellte, in einem Dienstverhältnis zu einer Gebietskörperschaft oder einer juristischen Person, die im Eigentum eines Landes oder mehrerer Länder steht, stehende Tierarzt gemäß §24 Abs.3 und der beauftragte freiberuflich tätige Tierarzt gemäß §24 Abs.4.
+- 16. Amtlicher Fachassistent: eine Person gemäß §24 Abs.5,
+- 17. Agentur: die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH gemäß §7 des Gesundheits- und Ernährungssicherheitsgesetzes - GESG, BGBl.I Nr.63/2002.
+- 18. Untersuchungsanstalt der Länder: eine Untersuchungsanstalt gemäß §72.
 - 19. Schlachten: das Töten eines Tieres durch Blutentzug und nachfolgendes Ausweiden zum Zweck der Fleischgewinnung.
 - 20. Notschlachtung: Schlachtung eines Tieres auf Grund eines Unfalls.
 Im Übrigen gelten die in den unmittelbar anwendbaren, den Geltungsbereich dieses Gesetzes betreffenden, Rechtsakten der Europäischen Gemeinschaft angeführten Definitionen.
@@ -282,23 +282,23 @@ sicherzustellen.
 (2) Für die Erstbewertung im Rahmen von Antragsverfahren gemäß §4 Abs.4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß §66 an die Agentur zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40080932","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40106205","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-2. Hauptstück
-Amtliche Kontrolle
-1. Abschnitt
-Aufsichtsorgane
-Allgemeines
-§ 24. (1) Die Kontrolle der Einhaltung der lebensmittelrechtlichen Vorschriften obliegt dem Landeshauptmann. Dem Landeshauptmann obliegt daher auch die Kontrolle der Einhaltung
-- 1. der Verordnung (EG) Nr. 510/2006 vom 20. März 2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel (ABl. Nr. L 93 vom 31. März 2006) sowie
-- 2. des Bundesgesetzes über den Verkehr mit Speisesalz, BGBl. Nr. 112/1963.
-(2) Die amtliche Kontrolle hat in Übereinstimmung mit der Verordnung (EG) Nr. 178/2002, der Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004, berichtigt durch ABl. Nr. L 191 vom 28. Mai 2004) und der Verordnung (EG) Nr. 854/2004 samt Änderungsverordnungen und Durchführungsvorschriften sowie entsprechend dem Stand der Wissenschaft und Technologie zu erfolgen.
-(3) Der Landeshauptmann hat sich zur Erfüllung seiner Aufgaben besonders geschulter Organe als Aufsichtsorgane zu bedienen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen und deren Bestellung durch einen entsprechenden Bestellungsakt kundzutun ist. Als besonders geschult gelten Aufsichtsorgane, die den Ausbildungserfordernissen gemäß § 29 entsprechen. Für die Schlachttier- und Fleischuntersuchung sowie für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben müssen die Aufsichtsorgane, ausgenommen Personen gemäß Abs. 5, ein Studium der Veterinärmedizin abgeschlossen haben. Sie gelten als amtliche Tierärzte im Sinne der Verordnung (EG) Nr. 854/2004.
-(4) Wird mit den unter Abs. 3 genannten bestellten amtlichen Tierärzten nicht das Auslangen gefunden, kann der Landeshauptmann Tierärzte, die in keinem Dienstverhältnis zu einer Gebietskörperschaft stehen und die die Ausbildungserfordernisse gemäß § 29 erfüllen, für die Schlachttier- und Fleischuntersuchung, für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben sowie für die Entnahme von Proben von lebenden Tieren gemäß § 56 als amtliche Tierärzte gemäß § 28 beauftragen.
-(5) Der Landeshauptmann kann zur Unterstützung der amtlichen Tierärzte bei der Schlachttier- und Fleischuntersuchung und den Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben amtliche Fachassistenten heranziehen, die die Ausbildungserfordernisse gemäß § 29 erfüllen. Diese unterliegen in ihrer Tätigkeit nach diesem Bundesgesetz der Fachaufsicht und den fachlichen Weisungen des amtlichen Tierarztes. Der Umfang der Tätigkeit ergibt sich aus Art. 5 Z 4 der Verordnung (EG) Nr. 854/2004. Diese können sowohl in einem Dienstverhältnis zu einer Gebietskörperschaft stehen als auch gemäß § 28 beauftragt werden.
-(6) Der Landeshauptmann kann unter den in Art. 5 Z 6 der Verordnung (EG) Nr. 854/2004 gegebenen Bedingungen betriebseigene Hilfskräfte dem zuständigen amtlichen Tierarzt auf Antrag des Betriebes zur Hilfestellung für bestimmte Aufgaben zuordnen.
-(7) Sämtliche in Abs. 3 bis 6 genannten Personen müssen einen Gesundheitszustand aufweisen, der sicherstellt, dass bei der Tätigkeit mit Lebensmitteln keine Möglichkeit der Übertragung von Krankheitserregern besteht. Die Bundesministerin für Gesundheit und Frauen kann nach Anhören des Ständigen Hygieneausschusses der Codexkommission nähere Bestimmungen in Form von Leitlinien hierfür erlassen.
-(8) Der Landeshauptmann kann beauftragte amtliche Tierärzte und beauftragte amtliche Fachassistenten, zusätzlich zu den in Abs. 3
+**2. Hauptstück**
+**Amtliche Kontrolle**
+**1. Abschnitt**
+**Aufsichtsorgane**
+**Allgemeines**
+§24. (1) Die Kontrolle der Einhaltung der lebensmittelrechtlichen Vorschriften obliegt dem Landeshauptmann. Dem Landeshauptmann obliegt daher auch die Kontrolle der Einhaltung
+- 1. der Verordnung (EG) Nr.510/2006 vom 20.März 2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel (ABl. Nr.L93 vom 31.März 2006) sowie
+- 2. des Bundesgesetzes über den Verkehr mit Speisesalz, BGBl. Nr.112/1963.
+(2) Die amtliche Kontrolle hat in Übereinstimmung mit der Verordnung (EG) Nr.178/2002, der Verordnung (EG) Nr.882/2004 vom 29.April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr.L165 vom 30.April 2004, berichtigt durch ABl. Nr.L191 vom 28.Mai 2004) und der Verordnung (EG) Nr.854/2004 samt Änderungsverordnungen und Durchführungsvorschriften sowie entsprechend dem Stand der Wissenschaft und Technologie zu erfolgen.
+(3) Der Landeshauptmann hat sich zur Erfüllung seiner Aufgaben besonders geschulter Organe als Aufsichtsorgane zu bedienen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen und deren Bestellung durch einen entsprechenden Bestellungsakt kundzutun ist. Als besonders geschult gelten Aufsichtsorgane, die den Ausbildungserfordernissen gemäß §29 entsprechen. Für die Schlachttier- und Fleischuntersuchung sowie für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben müssen die Aufsichtsorgane, ausgenommen Personen gemäß Abs.5, ein Studium der Veterinärmedizin abgeschlossen haben. Sie gelten als amtliche Tierärzte im Sinne der Verordnung (EG) Nr.854/2004. Diese können auch in einem Dienstverhältnis zu einer juristischen Person, die sich im Eigentum eines Landes oder mehrerer Länder befindet, stehen.
+(4) Wird mit den unter Abs.3 genannten bestellten amtlichen Tierärzten nicht das Auslangen gefunden, kann der Landeshauptmann Tierärzte, die in keinem Dienstverhältnis zu einer Gebietskörperschaft stehen und die die Ausbildungserfordernisse gemäß §29 erfüllen, für die Schlachttier- und Fleischuntersuchung, für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben sowie für die Entnahme von Proben von lebenden Tieren gemäß §56 als amtliche Tierärzte gemäß §28 beauftragen.
+(5) Der Landeshauptmann kann zur Unterstützung der amtlichen Tierärzte bei der Schlachttier- und Fleischuntersuchung und den Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben amtliche Fachassistenten heranziehen, die die Ausbildungserfordernisse gemäß §29 erfüllen. Diese unterliegen in ihrer Tätigkeit nach diesem Bundesgesetz der Fachaufsicht und den fachlichen Weisungen des amtlichen Tierarztes. Der Umfang der Tätigkeit ergibt sich aus Art.5 Z4 der Verordnung (EG) Nr.854/2004. Diese können sowohl in einem Dienstverhältnis zu einer Gebietskörperschaft stehen als auch gemäß §28 beauftragt werden.
+(6) Der Landeshauptmann kann unter den in Art.5 Z6 der Verordnung (EG) Nr.854/2004 gegebenen Bedingungen betriebseigene Hilfskräfte dem zuständigen amtlichen Tierarzt auf Antrag des Betriebes zur Hilfestellung für bestimmte Aufgaben zuordnen.
+(7) Sämtliche in Abs.3 bis 6 genannten Personen müssen einen Gesundheitszustand aufweisen, der sicherstellt, dass bei der Tätigkeit mit Lebensmitteln keine Möglichkeit der Übertragung von Krankheitserregern besteht. Die Bundesministerin für Gesundheit und Frauen kann nach Anhören des Ständigen Hygieneausschusses der Codexkommission nähere Bestimmungen in Form von Leitlinien hierfür erlassen.
+(8) Der Landeshauptmann kann beauftragte amtliche Tierärzte und beauftragte amtliche Fachassistenten, zusätzlich zu den in Abs.3
 3. Satz genannten Betrieben, auch in Fleischverarbeitungsbetrieben und in Kühlhäusern, in denen Fleisch gelagert wird, zur Kontrolle heranziehen.
 
 ## § 25
@@ -1090,46 +1090,47 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40100994","since":"2008-08-12","amended_by":"BGBl. I Nr. 121/2008"} -->
+<!-- {"label":"§ 95","id":"NOR40106208","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-5. Hauptstück
-Schlussbestimmungen
-1. Abschnitt
-In-Kraft-Treten und Außer-Kraft-Treten
-§ 95. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006, nicht jedoch vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
-(2) § 22 Z 2 tritt mit 27. Oktober 2006 in Kraft.
-(3) § 30 tritt mit 1. Jänner 2007 in Kraft.
-(4) § 61 Abs. 1 Z 1 tritt mit Kundmachung einer auf Grund dieser Bestimmung erlassenen Verordnung, frühestens jedoch mit 1. Jänner 2007 in Kraft.
-(5) § 64 tritt mit Kundmachung einer Verordnung gemäß dessen Abs. 4, spätestens jedoch mit 1. Jänner 2008 in Kraft.
-(6) Mit In-Kraft-Treten dieses Bundesgesetzes treten folgende Rechtsvorschriften - vorbehaltlich der Bestimmungen des Abs. 7 - außer Kraft:
-- 1. das Lebensmittelgesetz 1975, BGBl. Nr. 86/1975, mit Ausnahme dessen §§ 10 Abs. 4, 35 bis 40 und 74 Abs. 6 in Bezug auf Erzeugnisse, die unter den Anwendungsbereich der in § 10 Abs. 4 genannten Verordnung fallen, welche mit In-Kraft-Treten von diesen Gegenstand regelnden gesetzlichen Bestimmungen außer Kraft treten,
-- 2. das Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, mit Ausnahme dessen § 47, welcher mit Kundmachung einer Verordnung gemäß § 64 Abs. 4, spätestens jedoch am 31. Dezember 2007 außer Kraft tritt, und
-- 3. Artikel V des EU-Veterinärrechtsanpassungsgesetzes 1997, BGBl. I Nr. 66/1998.
-Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 ist in § 41 LMG 1975 geregelt.
-(7) Mit In-Kraft-Treten dieses Bundesgesetzes treten folgende Verordnungen - vorbehaltlich der Bestimmungen des Abs. 8 - außer Kraft:
-- 1. Verordnung vom 7. Mai 1947 betreffend den Verkehr mit Enteneiern, BGBl. Nr. 118/1947;
-- 2. Verordnung vom 13. Dezember 1972 über den Verkehr mit Speiseeis, BGBl. Nr. 6/1973;
-- 3. Verordnung vom 3. Juni 1986 über Lebensmitteltransportbehälter, BGBl. Nr. 313/1986;
-- 4. Verordnung vom 30. Dezember 1986 über die Beschaffenheit und Reinigung von Schankanlagen (Schankanlagenverordnung), BGBl. Nr. 16/1987;
-- 5. Verordnung vom 10. Februar 1988 über die Hygiene bei Zuckerwaren aus Automaten, BGBl. Nr. 127/1988;
-- 6. Verordnung über Hygienevorschriften für die Herstellung und Vermarktung von Rohmilch, wärmebehandelter Milch und Erzeugnissen auf Milchbasis (Milchhygieneverordnung), BGBl. Nr. 897/1993;
-- 7. Verordnung über die Hygiene bei Stielbonbons und Stiellutschern, BGBl. Nr. 572/1994;
-- 8. Verordnung über die hygienischen Anforderungen an das Behandeln und Inverkehrbringen von Hühnereiern und roheihaltigen Lebensmitteln (Hühnereierverordnung), BGBl. Nr. 656/1995;
-- 9. Verordnung über Eiprodukte (Eiprodukteverordnung), BGBl. Nr. 527/1996;
-- 10. Verordnung über lebende Muscheln (Muschelverordnung), BGBl. II Nr. 93/1997;
-- 11. Verordnung über Hygienebestimmungen für das Inverkehrbringen von Fischereierzeugnissen (Fischhygieneverordnung), BGBl. II Nr 260/1997;
-- 12. Verordnung über allgemeine Lebensmittelhygiene (Lebensmittelhygieneverordnung), BGBl. II Nr. 31/1998.
-(8) Die in Abs. 7 Z 6 und 9 genannten Verordnungen bleiben hinsichtlich der mikrobiologischen Kriterien und Temperaturkontrollerfordernisse, soweit diese nicht in der Verordnung (EG) Nr. 853/2004 geregelt sind, bis zur Erlassung von Rechtsakten der Europäischen Gemeinschaft, die diese Gegenstände regeln, in Kraft.
-(9) Abgesehen von Abs. 7 treten folgende Verordnungen auf Grund des LMG 1975 außer Kraft:
-- 1. Verordnung über die Bundesanstalten für Lebensmitteluntersuchung, BGBl. Nr. 231/1980;
-- 2. Verordnung über mit Lebensmitteln verwechselbare Gebrauchsgegenstände, BGBl. Nr. 417/1994;
-- 3. Verordnung über Speisepilze (Speisepilzverordnung), BGBl. II Nr. 386/1997.
-(10) Mit In-Kraft-Treten dieses Bundesgesetzes tritt § 4 der Gebührentarifverordnung, BGBl. 189/1989, außer Kraft.
-(11) Bescheide gemäß § 9 Abs. 3 LMG 1975 treten mit Erlassung von diesen Gegenstand regelnden Rechtsakten der Europäischen Gemeinschaft außer Kraft.
-(12) Die §§ 58 bis 64 LMG 1975 sind auf strafbare Handlungen, die vor dem In-Kraft-Treten dieses Bundesgesetzes begangen worden sind, weiter anzuwenden.
-(13) § 8 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, tritt mit 1. Jänner 2008 in Kraft.
-(14) § 61 Abs. 1, 4 und 5 sowie § 67 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. Jänner 2009 in Kraft.
-(15) Die §§ 41, 71 und 88 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+**5. Hauptstück**
+**Schlussbestimmungen**
+**1. Abschnitt**
+**In-Kraft-Treten und Außer-Kraft-Treten**
+§95. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2006, nicht jedoch vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
+(2) §22 Z2 tritt mit 27.Oktober 2006 in Kraft.
+(3) §30 tritt mit 1.Jänner 2007 in Kraft.
+(4) §61 Abs.1 Z1 tritt mit Kundmachung einer auf Grund dieser Bestimmung erlassenen Verordnung, frühestens jedoch mit 1.Jänner 2007 in Kraft.
+(5) §64 tritt mit Kundmachung einer Verordnung gemäß dessen Abs.4, spätestens jedoch mit 1.Jänner 2008 in Kraft.
+(6) Mit In-Kraft-Treten dieses Bundesgesetzes treten folgende Rechtsvorschriften - vorbehaltlich der Bestimmungen des Abs.7 - außer Kraft:
+- 1. das Lebensmittelgesetz1975, BGBl. Nr.86/1975, mit Ausnahme dessen §§10 Abs.4, 35 bis 40 und 74 Abs.6 in Bezug auf Erzeugnisse, die unter den Anwendungsbereich der in §10 Abs.4 genannten Verordnung fallen, welche mit In-Kraft-Treten von diesen Gegenstand regelnden gesetzlichen Bestimmungen außer Kraft treten,
+- 2. das Fleischuntersuchungsgesetz, BGBl. Nr.522/1982, mit Ausnahme dessen §47, welcher mit Kundmachung einer Verordnung gemäß §64 Abs.4, spätestens jedoch am 31.Dezember 2007 außer Kraft tritt, und
+- 3. ArtikelV des EU-Veterinärrechtsanpassungsgesetzes1997, BGBl.I Nr.66/1998.
+Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z1 ist in §41 LMG1975 geregelt.
+(7) Mit In-Kraft-Treten dieses Bundesgesetzes treten folgende Verordnungen - vorbehaltlich der Bestimmungen des Abs.8 - außer Kraft:
+- 1. Verordnung vom 7.Mai 1947 betreffend den Verkehr mit Enteneiern, BGBl. Nr.118/1947;
+- 2. Verordnung vom 13.Dezember 1972 über den Verkehr mit Speiseeis, BGBl. Nr.6/1973;
+- 3. Verordnung vom 3.Juni 1986 über Lebensmitteltransportbehälter, BGBl. Nr.313/1986;
+- 4. Verordnung vom 30.Dezember 1986 über die Beschaffenheit und Reinigung von Schankanlagen (Schankanlagenverordnung), BGBl. Nr.16/1987;
+- 5. Verordnung vom 10.Februar 1988 über die Hygiene bei Zuckerwaren aus Automaten, BGBl. Nr.127/1988;
+- 6. Verordnung über Hygienevorschriften für die Herstellung und Vermarktung von Rohmilch, wärmebehandelter Milch und Erzeugnissen auf Milchbasis (Milchhygieneverordnung), BGBl. Nr.897/1993;
+- 7. Verordnung über die Hygiene bei Stielbonbons und Stiellutschern, BGBl. Nr.572/1994;
+- 8. Verordnung über die hygienischen Anforderungen an das Behandeln und Inverkehrbringen von Hühnereiern und roheihaltigen Lebensmitteln (Hühnereierverordnung), BGBl. Nr.656/1995;
+- 9. Verordnung über Eiprodukte (Eiprodukteverordnung), BGBl. Nr.527/1996;
+- 10. Verordnung über lebende Muscheln (Muschelverordnung), BGBl.II Nr.93/1997;
+- 11. Verordnung über Hygienebestimmungen für das Inverkehrbringen von Fischereierzeugnissen (Fischhygieneverordnung), BGBl.II Nr 260/1997;
+- 12. Verordnung über allgemeine Lebensmittelhygiene (Lebensmittelhygieneverordnung), BGBl.II Nr.31/1998.
+(8) Die in Abs.7 Z6 und 9 genannten Verordnungen bleiben hinsichtlich der mikrobiologischen Kriterien und Temperaturkontrollerfordernisse, soweit diese nicht in der Verordnung (EG) Nr.853/2004 geregelt sind, bis zur Erlassung von Rechtsakten der Europäischen Gemeinschaft, die diese Gegenstände regeln, in Kraft.
+(9) Abgesehen von Abs.7 treten folgende Verordnungen auf Grund des LMG1975 außer Kraft:
+- 1. Verordnung über die Bundesanstalten für Lebensmitteluntersuchung, BGBl. Nr.231/1980;
+- 2. Verordnung über mit Lebensmitteln verwechselbare Gebrauchsgegenstände, BGBl. Nr.417/1994;
+- 3. Verordnung über Speisepilze (Speisepilzverordnung), BGBl.II Nr.386/1997.
+(10) Mit In-Kraft-Treten dieses Bundesgesetzes tritt §4 der Gebührentarifverordnung, BGBl. 189/1989, außer Kraft.
+(11) Bescheide gemäß §9 Abs.3 LMG1975 treten mit Erlassung von diesen Gegenstand regelnden Rechtsakten der Europäischen Gemeinschaft außer Kraft.
+(12) Die §§58 bis 64 LMG1975 sind auf strafbare Handlungen, die vor dem In-Kraft-Treten dieses Bundesgesetzes begangen worden sind, weiter anzuwenden.
+(13) §8 Abs.1 in der Fassung des Budgetbegleitgesetzes2007, BGBl.I Nr.24, tritt mit 1.Jänner 2008 in Kraft.
+(14) §61 Abs.1, 4 und 5 sowie §67 Abs.2 in der Fassung des Budgetbegleitgesetzes2007, BGBl.I Nr.24, treten mit 1.Jänner 2009 in Kraft.
+(15) Die §§41, 71 und 88 in der Fassung des Bundesgesetzes, BGBl.I Nr.112/2007 treten mit 1.Jänner 2008 in Kraft.
+(16) §61 Abs.1 Z2 und 3 sowie §67 Abs.2 in der Fassung des Budgetbegleitgesetzes2009, BGBl.I Nr.52, treten rückwirkend mit 1.Jänner 2009 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
