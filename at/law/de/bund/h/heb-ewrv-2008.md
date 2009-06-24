@@ -13,21 +13,22 @@ language_status: "official"
 # Hebammen-EWR-Qualifikationsnachweis-Verordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099075","since":"2007-10-20"} -->
+<!-- {"label":"§ 1","id":"NOR40106251","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
 
-1. Abschnitt
-Allgemeines
-Umsetzung von Gemeinschaftsrecht
+**1. Abschnitt**
+**Allgemeines**
+**Umsetzung von Gemeinschaftsrecht**
 § 1. Durch diese Verordnung werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005, S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006, S. 141, sowie
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihre Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006, S. 30, BGBl. III Nr. 162/2006,
 in österreichisches Recht umgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099076","since":"2007-10-20"} -->
+<!-- {"label":"§ 2","id":"NOR40106252","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
 
-Verweisungen
-§ 2. Soweit in dieser Verordnung auf die Gesundheits- und Krankenpflege-EWR-Qualifikationsnachweis-Verordnung 2008 (GuK-EWRV 2008), BGBl. II Nr. 193/2008, verwiesen wird, ist diese in ihrer jeweils geltenden Fassung anzuwenden.
+**Verweisungen**
+§ 2. (1) Soweit in dieser Verordnung auf die Gesundheits- und Krankenpflege-EWR-Qualifikationsnachweis-Verordnung 2008 (GuK-EWRV 2008), BGBl. II Nr. 193/2008, verwiesen wird, ist diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in dieser Verordnung auf das Hebammengesetz (HebG), BGBl. Nr. 310/1994, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2008 und der Bundesministeriengesetz-Novelle 2009, BGBl. I Nr. 3, anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40099077","since":"2007-10-20"} -->
@@ -131,13 +132,22 @@ begonnen wurde,
 - 2. eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten sieben Jahre vor Ausstellung der Bescheinigung mindestens fünf Jahre tatsächlich und rechtmäßig Tätigkeiten einer Hebamme in Rumänien ausgeübt hat
 (Artikel 43a Richtlinie 2005/36/EG).
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40099085","since":"2007-10-20"} -->
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40106253","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
 
-3. Abschnitt
-Allgemeines Anerkennungssystem
-Anerkennung bei Nichterfüllen der Berufspraxis
-§ 11. Als Qualifikationsnachweise der Hebamme sind Ausbildungsnachweise gemäß §§ 4 bis 10, deren Inhaber/Inhaberinnen nicht die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis erfüllen, nach Maßgabe des § 13 anzuerkennen (Artikel 10 lit. b Richtlinie 2005/36/EG).
+**Erworbene Rechte – Weitermigration**
+§ 10a. Als Qualifikationsnachweise der Hebamme sind von der ehemaligen Tschechoslowakei, von der ehemaligen Sowjetunion, vom ehemaligen Jugoslawien, von Polen bzw. von Rumänien ausgestellte Ausbildungsnachweise der Hebammen gemäß §§ 6, 7, 8, 9 Abs. 1 bzw. 10 anzuerkennen, sofern
+- 1. sie in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft nach den entsprechenden Bestimmungen der Artikel 23 Abs. 3 bis 5, 43 Abs. 3 bzw. 33a der Richtlinie 2005/36/EG anerkannt wurden und
+- 2. eine Bescheinigung darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang im Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft tatsächlich und rechtmäßig Tätigkeiten der Hebamme ausgeübt hat
+(Artikel 23 Abs. 1 in Verbindung mit Artikel 23 Abs. 3 bis 5, 43 Abs. 3 bzw. 43a Richtlinie 2005/36/EG).
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40106254","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
+
+**3. Abschnitt**
+**Allgemeines Anerkennungssystem**
+**Anerkennung bei Nichterfüllen der Berufspraxis**
+§ 11. Als Qualifikationsnachweise der Hebamme sind Ausbildungsnachweise gemäß §§ 4 bis 10a, deren Inhaber/Inhaberinnen nicht die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis erfüllen, nach Maßgabe des § 13 anzuerkennen (Artikel 10 lit. b Richtlinie 2005/36/EG).
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40099086","since":"2007-10-20"} -->
@@ -149,24 +159,51 @@ Anerkennung bei Nichterfüllen der Berufspraxis
 nach Maßgabe des § 13 anzuerkennen (Artikel 10 lit. g in Verbindung mit Artikel 3 Abs. 3 Richtlinie 2005/36/EG).
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40099087","since":"2007-10-20"} -->
+<!-- {"label":"§ 13","id":"NOR40106255","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
 
-Ausgleichsmaßnahmen
-§ 13. Die Anerkennung von Ausbildungsnachweisen gemäß §§ 11 und 12 ist an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung zu knüpfen, wenn der Ausbildungsnachweis eine Ausbildung abschließt,
+**Ausgleichsmaßnahmen**
+§ 13. Die Anerkennung von Ausbildungsnachweisen gemäß §§ 11 und 12 ist an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung oder eines höchstens dreijährigen Anpassungslehrgangs zu knüpfen, wenn der Ausbildungsnachweis eine Ausbildung abschließt,
 - 1. deren Dauer mindestens ein Jahr unter der Dauer der österreichischen Hebammenausbildung liegt oder
 - 2. deren Fächer bedeutende Abweichungen hinsichtlich Dauer oder Inhalt gegenüber der im Rahmen der österreichischen Hebammenausbildung vorgeschriebenen Ausbildung aufweisen, deren Kenntnis eine wesentliche Voraussetzung für die Ausübung des Hebammenberufs ist,
 wobei die von der betreffenden Person im Rahmen ihrer Berufspraxis erworbenen Kenntnisse zu berücksichtigen sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40099088","since":"2007-10-20"} -->
+<!-- {"label":"§ 14","id":"NOR40106256","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
 
-Eignungsprüfung
+**Eignungsprüfung**
 § 14. (1) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des/der Berufsangehörigen betreffende Prüfung, mit der die Fähigkeit, den Hebammenberuf in Österreich auszuüben, beurteilt wird.
 (2) Die Eignungsprüfung ist anhand eines Verzeichnisses jener Sachgebiete,
 - 1. die auf Grund eines Vergleichs zwischen der im Rahmen der österreichischen Hebammenausbildung vorgeschriebenen Unterrichtsfächer und Fachbereiche und der von der betreffenden Person absolvierten Ausbildung von dieser nicht abgedeckt werden und
 - 2. deren Kenntnis eine wesentliche Voraussetzung für die Ausübung des Hebammenberufs ist,
 durchzuführen.
-(3) Die Eignungsprüfung darf höchstens zweimal wiederholt werden.
+(3) Eine Eignungsprüfung ist
+- 1. an einem Fachhochschul-Bachelorstudiengang gemäß § 11 Abs. 2 Hebammengesetz durchzuführen und
+- 2. an Fachhochschulen vom Fachhochschulkollegium bzw. an fachhochschulischen Einrichtungen vom Fachhochschulrat zu beurteilen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40106257","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
+
+**Anpassungslehrgang**
+§ 14a. (1) Ein Anpassungslehrgang
+- 1. ist die Ausübung des Hebammenberufs in Österreich unter der Verantwortung einer qualifizierten Berufsangehörigen und
+- 2. hat, sofern dies fachlich erforderlich ist, mit einer Zusatzausbildung einherzugehen.
+(2) Ein Anpassungslehrgang ist
+- 1. an einem Fachhochschul-Bachelorstudiengang gemäß § 11 Abs. 2 Hebammengesetz durchzuführen und
+- 2. an Fachhochschulen vom Fachhochschulkollegium bzw. an fachhochschulischen Einrichtungen vom Fachhochschulrat zu beurteilen.
+(3) Personen, die einen Anpassungslehrgang absolvieren, dürfen nur Tätigkeiten des Hebammenberufs ausüben, die in unmittelbarem Zusammenhang mit den zu erlernenden Fähigkeiten und Fertigkeiten stehen. Sie haben Aufzeichnungen über die durchgeführten Tätigkeiten zu führen, die
+- 1. von der qualifizierten Berufsangehörigen, unter deren Anleitung und Aufsicht der Anpassungslehrgang absolviert wird, unter Hinzufügung einer Kurzbeurteilung schriftlich abzuzeichnen und
+- 2. nach Abschluss des Anpassungslehrgangs dem Fachhochschulkollegium bzw. dem Fachhochschulrat zur Durchführung der Bewertung vorzulegen
+sind.
+
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR40106258","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
+
+**Beurteilung und Bestätigung**
+§ 14b. (1) Die Leistungen im Rahmen des Anpassungslehrgangs bzw. der Prüfungserfolg im Rahmen der Eignungsprüfung sind mit den Beurteilungsstufen
+- 1. „bestanden“ oder
+- 2. „nicht bestanden“
+zu beurteilen. Ein Anpassungslehrgang bzw. eine Eignungsprüfung, der bzw. die mit „nicht bestanden“ beurteilt wird, darf höchstens zweimal wiederholt werden.
+(2) Über den absolvierten Anpassungslehrgang bzw. die absolvierte Eignungsprüfung ist eine Bestätigung vom Fachhochschulkollegium bzw. vom Fachhochschulrat auszustellen. Die Bestätigung ist zu unterzeichnen, mit der Stampiglie der Fachhochschule bzw. der fachhochschulischen Einrichtung zu versehen und dem Zulassungsbescheid anzufügen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40099089","since":"2007-10-20"} -->
@@ -183,7 +220,45 @@ durchzuführen.
 § 16. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für soziale Sicherheit und Generationen betreffend die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise von Hebammen aus dem Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft (Hebammen-EWR-Verordnung 2002 – Heb-EWRV 2002), BGBl. II Nr. 382/2002, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40099091","since":"2007-10-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40157552","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
 
-(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-Bundesgesetzblatt II Nr. 195/2008
+**Anlage**
+**Ausbildungsnachweise der Hebammen gemäß Anhang V der Richtlinie 2005/36/EG**
+| Land | Ausbildungsnachweis | Ausstellende Stelle | Stichtag |
+| 1. | Belgien | Diploma van vroedvrouw / Diplôme d'accoucheuse | - De erkende opleidingsinstituten / Les établissements d'enseignement - De bevoegde Examen- commissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française | 29. Juni 1979 |
+| 2. | Bulgarien | Диплома за висше образование на образователно-квалификационна степен ‚Бакалавър‘ с професионална квалификация ‚Акушерка‘ | Университет | 1. Jänner 2007 |
+| 3. | Dänemark | Bevis for bestået jordemodereksamen | Danmarks jordemoderskole | 29. Juni 1979 |
+| 4. | Deutschland | Zeugnis über die staatliche Prüfung für Hebammen und Entbindungspfleger | Staatlicher Prüfungsausschuss | 29. Juni 1979 |
+| 5. | Estland | Diplom ämmaemanda erialal | 1. Tallinna Meditsiinikool 2. Tartu Meditsiinikool | 1. Mai 2004 |
+| 6. | Finnland | 1. Kätilön tutkinto/barnmorskeexamen 2. Sosiaali- ja terveysalan ammattikorkeakoulututkinto, kätilö (AMK)/yrkeshögskoleexamen inom hälsovård och det sociala området, barnmorska (YH) | 1. Terveydenhuoltooppi-laitokset/hälsovårdsläroanstalter 2. Ammattikorkeakoulut/ Yrkeshögskolor | 1. Jänner 1994 |
+| 7. | Frankreich | Diplôme de sage-femme | L'Etat | 29. Juni 1979 |
+| 8. | Griechenland | 1. Πτυχίο Τμήματος Μαιευτικής Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (Τ.Ε.Ι.) | 1. Τεχνολογικά Εκπαιδευτικά Ιδρύματα (Τ.Ε.Ι.) | 1. Jänner 1981 |
+| 2. Πτυχίο του Τμήματος Μαιών της Ανωτέρας Σχολής Στελεχών Υγείας και Κοινων. Πρόνοιας (ΚΑΤΕΕ) | 2. ΚΑΤΕΕ Υπουργείου Εθνικής Παιδείας και Θρησκευμάτων |
+| 3. Πτυχίο Μαίας Ανωτέρας Σχολής Μαιών | 3. Υπουργείο Υγείας και Πρόνοιας |
+| 9. | Irland | Certificate in Midwifery | An Board Altranais | 29. Juni 1979 |
+| 10. | Island | 1. Embættispróf í ljósmóðurfræði 2. Próf í ljósmæðrafræðum | 1. Háskóli Íslands 2. Ljósmæðraskóli Íslands | 1. Jänner 1994 |
+| 11. | Italien | Diploma d'ostetrica | Scuole riconosciute dallo Stato | 29. Juni 1979 |
+| 12. | Lettland | Diploms par vecmātes kvalifikācijas iegūšanu | Māsu skola | 1. Mai 2004 |
+| 13. | Litauen | 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją - Pažymėjimas, liudijantis profesinę praktiką akušerijoje | 1. Universitetas | 1. Mai 2004 |
+| 2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją - Pažymėjimas, liudijantis profesinę praktiką akušerijoje | 2. Kolegija |
+| 3. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą akušerio profesinę kvalifikaciją | 3. Kolegija |
+| 14. | Luxemburg | Diplôme de sage-femme | Ministère de l'éducation nationale, de la formation professionnelle et des sports | 29. Juni 1979 |
+| 15. | Malta | Lawrja jew diploma fl- Istudji tal-Qwiebel | Universita´ ta' Malta | 1. Mai 2004 |
+| 16. | Niederlande | Diploma van verloskundige | Door het Ministerie van Volksgezondheid, Welzijn en Sport erkende opleidings-instellingen | 29. Juni 1979 |
+| 17. | Norwegen | Vitnemål for bestått jordmorutdanning | Høgskole | 1. Jänner 1994 |
+| 18. | Polen | Dyplom ukończenia studiów wyższych na kierunku położnictwo z tytułem „magister położnictwa“ | Instytucja prowadząca kształcenie na poziomie wyższym uznana przez właściwe władze (von zuständigen Behörden anerkannte höhere Bildungseinrichtung) | 1. Mai 2004 |
+| 19. | Portugal | 1. Diploma de enfermeiro especialista em enfermagem de saúde materna e obstétrica | 1. Ecolas de Enfermagem | 1. Jänner 1986 |
+| 2. Diploma/carta de curso de estudos superiores especializados em enfermagem de saúde materna e obstétrica | 2. Escolas Superiores de Enfermagem |
+| 3. Diploma (do curso de pós-licenciatura) de especialização em enfermagem de saúde materna e obstétrica | 3. – Escolas Superiores de Enfermagem - Escolas Superiores de Saúde |
+| 20. | Rumänien | Diplomă de licenţă de moaşă | Universităţi | 1. Jänner 2007 |
+| 21. | Schweden | Barnmorskeexamen | Universitet eller högskola | 1. Jänner 1994 |
+| 22. | Schweizerische Eidgenossenschaft | Diplomierte Hebamme / Sage-femme diplômée / Levatrice diplomata | Schulen, die staatlich anerkannte Bildungsgänge durchführen | 1. Juni 2002 |
+| 23. | Slowakei | 1. Vysokoškolský diplom o udelení akademického titulu „bakalár z pôrodnej asistencie“ („Bc.“) | 1. Vysoká škola | 1. Mai 2004 |
+| 2. Absolventský diplom v študijnom odbore diplomovaná pôrodná asistentka | 2. Stredná zdravotnícka škola |
+| 24. | Slowenien | Diploma, s katero se podeljuje strokovni naslov „diplomirana babica/diplomirani babičar“ | 1. Univerza 2. Visoka strokovna šola | 1. Mai 2004 |
+| 25. | Spanien | - Título de Matrona - Título de Asistente obstétrico (matrona) - Título de Enfermería obstétricaginecológica | Ministerio de Educación y Cultura | 1. Jänner 1986 |
+| 26. | Tschechische Republik | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) | 1. Vysoká škola zřízená nebo uznaná státem | 1. Mai 2004 |
+| - Vysvědčení o státní závěrečné zkoušce 2. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) - Vysvědčení o absolutoriu | 2. Vyšší odborná škola zřízená nebo uznaná státem |
+| 27. | Ungarn | Szülésznő bizonyítvány | Iskola/főiskola | 1. Mai 2004 |
+| 28. | Vereinigtes Königreich | Statement of registration as a Midwife on part 10 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health visiting | Various | 29. Juni 1979 |
+| 29. | Zypern | Δίπλωμα στο μεταβασικό πρόγραμμα Μαιευτικής | Νοσηλευτική Σχολή | 1. Mai 2004 |
