@@ -245,22 +245,22 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (3) Ist jedoch der Anspruch nach Abs.1 auf den Insolvenz-Entgelt-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im §1 Abs.1 Z1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich, Ausgleich, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Entgelt-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge) einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach §1 allerdings wegen schweren Betruges (§147 StGB), wegen gewerbsmäßigen Betruges (§148 StGB), wegen Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§153c StGB), wegen betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (§153d StGB), wegen organisierter Schwarzarbeit (§153e StGB), wegen betrügerischer Krida (§156 StGB), wegen Schädigung fremder Gläubiger (§157 StGB) oder wegen Begünstigung eines Gläubigers (§158 StGB) verurteilt, so ist der Insolvenz-Entgelt-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40099625","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40108850","since":"2009-07-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Aufbringung der Mittel und Deckung des Aufwandes**
-§ 12. (1) Die Mittel des Insolvenz-Entgelt-Fonds (§ 13) werden bestritten aus:
-- 1. Mitteln, die dem Insolvenz-Entgelt-Fonds auf Grund übergegangener Ansprüche (§ 11) zufließen,
-- 2. Eingängen der gemäß § 16 Abs. 1 verhängten Geldstrafen,
+§12. (1) Die Mittel des Insolvenz-Entgelt-Fonds (§13) werden bestritten aus:
+- 1. Mitteln, die dem Insolvenz-Entgelt-Fonds auf Grund übergegangener Ansprüche (§11) zufließen,
+- 2. Eingängen der gemäß §16 Abs.1 verhängten Geldstrafen,
 - 3. Zinsen aus dem Geldverkehr und
-- 4. einem nach Maßgabe der gemäß Z 1 bis 3 zufließenden Mittel für die ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds im Sinne der Abs. 2 und 3 erforderlichen, mit Verordnung des Bundesministers für Wirtschaft und Arbeit festzusetzenden Zuschlag zu dem vom Dienstgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages gemäß § 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, der vom Arbeitgeber zu tragen ist. Die Arbeitgeber von Personen im Sinne des § 1 Abs. 6 haben für diese Personen keinen Zuschlag zu entrichten. Für Lehrlinge ist für die gesamte Lehrzeit kein Zuschlag zu entrichten. Für Personen, die das 60. Lebensjahr vollendet haben, ist ab Beginn des folgenden Kalendermonates kein Zuschlag zu entrichten. Für Personen, für die gemäß § 2 Abs. 8 AMPFG der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen ist, ist bis zum Ablauf des Kalendermonates, in dem diese das 60. Lebensjahr vollendet haben, ein Zuschlag zu entrichten.
-(2) Zur Sicherstellung einer ausgeglichenen Gebarung des Insolvenz-Entgelt-Fonds ist der durch die letzte Verordnung festgelegte Zuschlag gemäß Abs. 1 Z 4
-- 1. zu erhöhen, wenn der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres unter Berücksichtigung allfälliger Reserven und der Kreditmöglichkeiten gemäß § 13 Abs. 3 nicht gedeckt ist,
-- 2. zu senken, wenn sich unter Berücksichtigung des Ergebnisses der Bilanz des Vorjahres sowie des voraussichtlichen Gebarungsabschlusses des laufenden Jahres und des Folgejahres laut Voranschlag ein Überschuß ergibt, der 20 vH des durchschnittlichen Leistungsaufwandes dieser Jahre übersteigt.
-(3) Die Erhöhung des Zuschlages gemäß Abs. 2 Z 1 ist so zu bemessen, daß nach Abdeckung allfälliger Kredite (§ 13 Abs. 3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag einen Überschuß ergibt, der 10 vH des durchschnittlichen Leistungsaufwandes dieser Jahre nicht übersteigt.
-(4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 4 findet § 5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Entgelt-Fonds (§ 13 Abs. 6) abzuführen.
-(5) Die Mittel des Insolvenz-Ausfallgeld-Fonds gemäß Abs. 1 Z 1 bis 4 sind für die gesetzlich übertragenen Aufgaben zweckgebunden.
-(6) Der Bundesminister für Wirtschaft und Arbeit hat jährlich im zweiten Halbjahr zu prüfen, ob die Voraussetzungen für eine Veränderung der Höhe des Zuschlages gemäß Abs. 1 Z 4 im Sinne des Abs. 2 vorliegen.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 82/2008)
+- 4. einem nach Maßgabe der gemäß Z1 bis 3 zufließenden Mittel für die ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds im Sinne der Abs.2 und 3 erforderlichen, mit Verordnung des Bundesministers für Wirtschaft und Arbeit festzusetzenden Zuschlag zu dem vom Dienstgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages gemäß §2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr.315/1994, der vom Arbeitgeber zu tragen ist. Die Arbeitgeber von Personen im Sinne des §1 Abs.6 haben für diese Personen keinen Zuschlag zu entrichten. Für Lehrlinge ist für die gesamte Lehrzeit kein Zuschlag zu entrichten. Für Personen, die das 60. Lebensjahr vollendet haben, ist ab Beginn des folgenden Kalendermonates kein Zuschlag zu entrichten. Für Personen, für die gemäß §2 Abs.8 AMPFG der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen ist, ist bis zum Ablauf des Kalendermonates, in dem diese das 60. Lebensjahr vollendet haben, ein Zuschlag zu entrichten.
+(2) Zur Sicherstellung einer ausgeglichenen Gebarung des Insolvenz-Entgelt-Fonds ist der durch die letzte Verordnung festgelegte Zuschlag gemäß Abs.1 Z4
+- 1. zu erhöhen, wenn der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres unter Berücksichtigung allfälliger Reserven und der Kreditmöglichkeiten gemäß §13 Abs.3 nicht gedeckt ist,
+- 2. zu senken, wenn sich unter Berücksichtigung des Ergebnisses der Bilanz des Vorjahres sowie des voraussichtlichen Gebarungsabschlusses des laufenden Jahres und des Folgejahres laut Voranschlag ein Überschuß ergibt, der 20vH des durchschnittlichen Leistungsaufwandes dieser Jahre übersteigt.
+(3) Die Erhöhung des Zuschlages gemäß Abs.2 Z1 ist so zu bemessen, daß nach Abdeckung allfälliger Kredite (§13 Abs.3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag einen Überschuß ergibt, der 10vH des durchschnittlichen Leistungsaufwandes dieser Jahre nicht übersteigt.
+(4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs.1 Z4 findet §5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Entgelt-Fonds (§13 Abs.6) abzuführen.
+(5) Die Mittel des Insolvenz-Entgelt-Fonds gemäß Abs.1 Z1 bis 4 sind für die gesetzlich übertragenen Aufgaben zweckgebunden.
+(6) Der Bundesminister für Wirtschaft und Arbeit hat jährlich im zweiten Halbjahr zu prüfen, ob die Voraussetzungen für eine Veränderung der Höhe des Zuschlages gemäß Abs.1 Z4 im Sinne des Abs.2 vorliegen.
+(7) (Anm.: aufgehoben durch BGBl.I Nr.82/2008)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40099629","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
@@ -282,10 +282,10 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 - 5. vor Erlassung von Richtlinien des Insolvenz-Entgelt-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach §11 übergegangene Forderungen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40099630","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 13a","id":"NOR40108851","since":"2009-07-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung**
-§ 13a. (1) Der Anspruch des Arbeitnehmers auf Insolvenz-Ausfallgeld umfaßt auch die auf den Dienstnehmer entfallenden Beitragsanteile zur gesetzlichen Sozialversicherung.
+§ 13a. (1) Der Anspruch des Arbeitnehmers auf Insolvenz-Entgelt umfaßt auch die auf den Dienstnehmer entfallenden Beitragsanteile zur gesetzlichen Sozialversicherung.
 (2) Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung, die für gesicherte Ansprüche fällig werden und Dienstnehmerbeitragsanteile, soweit diese bis längstens zwei Jahre vor der Konkurseröffnung bzw. vor jenen Zeitpunkten, welche dieser gemäß § 1 Abs. 1 gleichgestellt sind, rückständig sind, schuldet der Insolvenz-Entgelt-Fonds dem zur Beitragseinhebung zuständigen Sozialversicherungsträger. Die Verrechnung hat zwischen diesem Sozialversicherungsträger und dem Fonds nach Maßgabe der folgenden Bestimmungen im direkten Wege zu erfolgen.
 (3) Die von den Sozialversicherungsträgern im beantragten oder durchgeführten Insolvenzverfahren oder durch die Verwertung von Absonderungs- und diesen gleichgestellten Rechten sowie von Aussonderungsrechten nicht hereinbringbaren Dienstnehmerbeitragsanteile für die in Abs. 2 genannten Zeiträume sind vom zuständigen Sozialversicherungsträger für alle im laufenden Kalenderjahr im nachstehenden Sinne beendeten Insolvenzfälle dem Fonds bis Ende April des Folgejahres bekanntzugeben. Als Beendigung der Insolvenz gelten:
 - 1. die Aufhebung des Konkursverfahrens, im Falle eines Zwangsausgleiches dessen Erfüllung;
@@ -444,12 +444,10 @@ Diese Mittel sind auf die gemäß Abs.1 erster Satz zur Verfügung zu stellenden
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40078247","since":"2006-06-24","amended_by":"BGBl. I Nr. 86/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40108853","since":"2009-07-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Sonderbestimmungen**
-§ 19. (1) Die Höhe der Zuschläge gemäß § 12 Abs. 1 Z 4 für jene Anlassfälle, auf die gemäß Art. 139 Abs. 6 B-VG die auf Grund des Erkenntnisses des Verfassungsgerichtshofes vom 13. Oktober 2005,
-G 39/05, V 25-31/05-12, G 40/05, V 32-37/05-10, G 82/05,
-V 56-63/05-9, BGBl. II Nr. 380/2005, aufgehobenen Verordnungen nicht mehr anzuwenden sind, wird wie folgt festgesetzt:
+§ 19. (1) Die Höhe der Zuschläge gemäß § 12 Abs. 1 Z 4 für jene Anlassfälle, auf die gemäß Art. 139 Abs. 6 B-VG die auf Grund des Erkenntnisses des Verfassungsgerichtshofes vom 13. Oktober 2005, G 39/05, V 25-31/05-12, G 40/05, V 32-37/05-10, G 82/05, V 56-63/05-9, BGBl. II Nr. 380/2005, aufgehobenen Verordnungen nicht mehr anzuwenden sind, wird wie folgt festgesetzt:
 - 1. für das Jahr 2000 ab Beginn der Beitragsperiode 2000 mit 0,4 vH,
 - 2. für das Jahr 2001 ab Beginn der Beitragsperiode 2001 mit 0,4 vH,
 - 3. für das Jahr 2002 ab Beginn der Beitragsperiode 2002 mit 0,4 vH,
@@ -458,7 +456,7 @@ V 56-63/05-9, BGBl. II Nr. 380/2005, aufgehobenen Verordnungen nicht mehr anzuwe
 - 6. für das Jahr 2005 ab Beginn der Beitragsperiode 2005 mit 0,7 vH.
 (2) Die Differenz zwischen den auf Grund der Verordnungen BGBl. II Nr. 511/1999, BGBl. II Nr. 410/2000, BGBl. II Nr. 452/2001, BGBl. II Nr. 454/2002, BGBl. II Nr. 560/2003 und BGBl. II Nr. 503/2004 eingehobenen Zuschlägen von jeweils 0,7 vH und den für die jeweilige Beitragsperiode gemäß Abs. 1 für die Anlassfälle festgesetzten Zuschlägen zuzüglich gesetzlicher Zinsen in der Höhe von 4 vH ist den betroffenen Dienstgebern für die jeweils betroffenen Teile dieser Beitragsperioden rückzuerstatten.
 (3) Die Träger der Krankenversicherung haben die Rückerstattungen nach Abs. 2 innerhalb von drei Monaten, nachdem ihnen der neu erlassene Bescheid zugestellt wurde, zu leisten.
-(4) Die Träger der Krankenversicherung sind berechtigt, die rückerstatteten Zuschläge einschließlich der gesetzlichen Zinsen von der Summe der an den Insolvenz-Ausfallgeld-Fonds abzuführenden Zuschläge abzuziehen.
+(4) Die Träger der Krankenversicherung sind berechtigt, die rückerstatteten Zuschläge einschließlich der gesetzlichen Zinsen von der Summe der an den Insolvenz-Entgelt-Fonds abzuführenden Zuschläge abzuziehen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40094352","since":"2007-12-29"} -->
