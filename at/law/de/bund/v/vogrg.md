@@ -70,12 +70,13 @@ language_status: "official"
 § 7. Zur Behandlung von Fragen, die mehrere Volksgruppen gemeinsam betreffen, können die in Frage kommenden Volksgruppenbeiräte auf Einladung des Bundeskanzlers zu gemeinsamen Sitzungen zusammentreten. Der Bundeskanzler hat zu solchen Sitzungen binnen zwei Wochen einzuladen, wenn es von einem Volksgruppenbeirat verlangt wird. Im übrigen ist auf diese Sitzungen § 5 sinngemäß mit der Maßgabe anzuwenden, daß der Vorsitz abwechselnd von den Vorsitzenden der jeweils beteiligten Volksgruppenbeiräte auszuüben ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12008771","since":"1977-02-01"} -->
+<!-- {"label":"§ 8","id":"NOR40105941","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **ABSCHNITT III**
 **Volksgruppenförderung**
-§ 8. (1) Der Bund hat - unbeschadet allgemeiner Förderungsmaßnahmen - Maßnahmen und Vorhaben, die der Erhaltung und Sicherung des Bestandes der Volksgruppen, ihres Volkstums sowie ihrer Eigenschaften und Rechte dienen, zu fördern.
-(2) Der Bundesminister für Finanzen hat unter Berücksichtigung der Lage des Bundeshaushaltes und der Ziele des Abs. 1 in dem der Bundesregierung vorzulegenden Entwurf des jährlichen Bundesvoranschlages einen angemessenen Betrag für Förderungszwecke aufzunehmen, und zwar getrennt für Leistungen nach § 9 Abs. 1 und Leistungen nach § 9 Abs. 5.
+§ 8. (1) Der Bund hat unbeschadet allgemeiner Förderungsmaßnahmen Maßnahmen und Vorhaben, die der Erhaltung und Sicherung des Bestandes der Volksgruppen, ihres Volkstums sowie ihrer Eigenschaften und Rechte dienen, zu fördern.
+(2) Der Bund hat interkulturelle Projekte, die dem Zusammenleben der Volksgruppen dienen, zu fördern.
+(3) Der Bundesminister für Finanzen hat unter Berücksichtigung der Lage des Bundeshaushaltes und der Ziele des Abs. 1 in dem der Bundesregierung vorzulegenden Entwurf des jährlichen Bundesvoranschlages einen angemessenen Betrag für Förderungszwecke aufzunehmen, und zwar getrennt für Leistungen nach § 9 Abs. 1 und Leistungen nach § 9 Abs. 5.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12008772","since":"1977-02-01"} -->
