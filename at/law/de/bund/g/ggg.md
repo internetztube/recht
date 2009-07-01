@@ -183,15 +183,15 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40106773","since":"2009-07-01","amended_by":"BGBl. II Nr. 188/2009"} -->
 
-Bewertung einzelner Streitigkeiten
-§ 16. (1) Die Bemessungsgrundlage beträgt:
-- 1. 694 Euro bei
-  - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie arbeitsrechtliche Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist;
+**Bewertung einzelner Streitigkeiten**
+§16. (1) Die Bemessungsgrundlage beträgt:
+- 1. 733Euro bei
+  - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie bei arbeitsrechtlichen Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag – sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren – Gegenstand der Klage ist;
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
   - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
-  - d) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
-- 2. 2 334 Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
-(2) Bei den in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis bestimmt sich die Höhe der Pauschalgebühren
+  - d) Streitigkeiten über Oppositions- (§35 EO), Impugnations- (§36 EO) und Exszindierungsklagen (§37 EO);
+- 2. 2465Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
+(2) Bei den in §49 Abs.2 Z2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis bestimmt sich die Höhe der Pauschalgebühren
 - 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
 - 2. bei zivilgerichtlichen Rechtsmittelverfahren zweiter Instanz nach der Anmerkung 6 zu Tarifpost 2,
 - 3. bei zivilgerichtlichen Rechtsmittelverfahren dritter Instanz nach der Anmerkung 6 zu Tarifpost 3.
@@ -200,9 +200,9 @@ Bewertung einzelner Streitigkeiten
 <!-- {"label":"Art. 1 § 17","id":"NOR40106774","since":"2009-07-01","amended_by":"BGBl. II Nr. 188/2009"} -->
 
 **Bewertung des Streitgegenstandes mangels anderer Grundlagen**
-§ 17. Läßt sich die Bemessungsgrundlage nicht nach den Bestimmungen der §§ 14 bis 16 ermitteln, so ist folgender Wert zugrunde zu legen:
-- a) bei bezirksgerichtlichen und arbeitsrechtlichen Streitigkeiten ein Betrag von 1 167 Euro;
-- b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 5 835 Euro.
+§17. Läßt sich die Bemessungsgrundlage nicht nach den Bestimmungen der §§14 bis 16 ermitteln, so ist folgender Wert zugrunde zu legen:
+- a) bei bezirksgerichtlichen und arbeitsrechtlichen Streitigkeiten ein Betrag von 1232 Euro;
+- b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 6162 Euro.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12033554","since":"1985-01-01"} -->
