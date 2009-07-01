@@ -89,19 +89,19 @@ language_status: "official"
 (3) Benützt der Zeuge ein anderes Berförderungsmittel als ein Massenbeförderungsmittel, ohne daß die Voraussetzungen nach Abs. 1 hierfür vorliegen, so gebührt ihm der Ersatz der Kosten, die er für die Benützung eines Massenbeförderungsmittels hätte aufwenden müssen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12030096","since":"1975-05-01"} -->
+<!-- {"label":"§ 10","id":"NOR40106044","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Flugzeug
-§ 10. Dem Zeugen gebührt die Vergütung für die Benützung eines Flugzeugs nur dann, wenn das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattfinden soll oder stattgefunden hat, das Vorliegen der Voraussetzung für diese Vergütung bestätigt. Diese Voraussetzung ist,
-- 1. daß bei Benützung dieses Beförderungsmittels die Gebühr nicht höher ist als bei Benützung eines anderen Massenbeförderungsmittels,
-- 2. daß wegen der Länge des Reisewegs eine andere Beförderungsart unzumutbar ist, oder
-- 3. daß die Rechtssache die sofortige Vernehmung des Zeugen erfordert, dieser aber bei Benützung eines anderen Beförderungsmittels zur Vernehmung nicht mehr rechtzeitig kommen könnte.
+**Flugzeug**
+§ 10. Dem Zeugen gebührt die Vergütung für die Benützung eines Flugzeugs nur unter der Voraussetzung, dass
+- 1. bei Benützung dieses Beförderungsmittels die Gebühr nicht höher ist als bei Benützung eines anderen Massenbeförderungsmittels,
+- 2. wegen der Länge des Reisewegs eine andere Beförderungsart unzumutbar ist oder
+- 3. die Rechtssache die sofortige Vernehmung des Zeugen erfordert, dieser aber bei Benützung eines anderen Beförderungsmittels zur Vernehmung nicht mehr rechtzeitig kommen könnte, wobei das Vorliegen dieser Umstände vom Gericht (dem Vorsitzenden), vor dem die Beweisaufnahme stattgefunden hat, zu bestätigen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12030097","since":"1975-05-01"} -->
+<!-- {"label":"§ 11","id":"NOR40106045","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Schlafwagen und Kabine
-§ 11. Dem Zeugen gebührt die Vergütung des Fahrpreises für einen Schlafwagen auf der Eisenbahn oder für eine Kabine auf einem Schiff nur dann, wenn das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattfinden soll oder stattgefunden hat, das Vorliegen der Voraussetzung für diese Vergütung bestätigt. Diese Voraussetzung ist, daß der Zeuge, um möglichst wenig Zeit zu verlieren, die Reise zur Nachtzeit (22 Uhr bis 6 Uhr) antreten oder nach Mitternacht beenden muß.
+**Schlafwagen und Kabine**
+§ 11. Dem Zeugen gebührt die Vergütung des Fahrpreises für einen Schlafwagen oder für eine Schiffskabine nur dann, wenn er, um möglichst wenig Zeit zu verlieren, die Reise zur Nachtzeit (22 Uhr bis 6 Uhr) antreten oder nach Mitternacht beenden muss.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40021642","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -253,12 +253,12 @@ gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 20,60 Euro)
 § 26. Dem Sachverständigen ist auf Antrag ein angemessener Vorschuß zu gewähren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12030113","since":"1975-05-01"} -->
+<!-- {"label":"§ 27","id":"NOR40106046","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Reisekosten
+**Reisekosten**
 § 27. (1) Die §§ 6, 7 und 12 sind, soweit im folgenden nicht anderes bestimmt ist, sinngemäß anzuwenden.
 (2) Das gleiche gilt für den § 9, soweit es sich nicht um ein eigenes Kraftfahrzeug oder ein Fahrrad handelt.
-(3) Das gleiche gilt für die §§ 10 und 11, doch entfallen die dort vorgesehenen Bestätigungen.
+(3) Das gleiche gilt für die §§ 10 und 11, doch entfällt die in § 10 Z 3 vorgesehene Bestätigung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12030114","since":"1975-05-01"} -->
@@ -405,10 +405,10 @@ Soll eine Person zur endgültigen Tragung der nach Z1 ausgezahlten Gebühren ver
 (2) Der Beschluß über die Gewährung eines Vorschusses ist nur dem Sachverständigen zuzustellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40095144","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 41","id":"NOR40106047","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Rechtsmittel
-§ 41. (1) Gegen jeden Beschluß, mit dem eine Sachverständigengebühr bestimmt wird, können die im § 40 genannten Personen binnen 14 Tagen nach der Zustellung dieses Beschlusses an sie in Zivilsachen den Rekurs, in Strafsachen die Beschwerde an den übergeordneten Gerichtshof erheben. Übersteigt die Gebühr, deren Zuspruch oder Aberkennung beantragt wird, 300 Euro, so ist die Rechtsmittelschrift oder eine Abschrift des sie ersetzenden Protokolls den in § 40 Abs. 1 genannten Personen zuzustellen. Diese Personen können binnen 14 Tagen nach Zustellung eine Rekursbeziehungsweise Beschwerdebeantwortung anbringen.
+**Rechtsmittel**
+§ 41. (1) Gegen jeden Beschluß, mit dem eine Sachverständigengebühr bestimmt wird, können die im § 40 genannten Personen, die Revisorinnen und Revisoren aber nur dann, wenn der Betrag, dessen Aberkennung beantragt wird, 50 Euro übersteigt, binnen 14 Tagen nach der Zustellung dieses Beschlusses an sie in Zivilsachen den Rekurs, in Strafsachen die Beschwerde an den übergeordneten Gerichtshof erheben. Übersteigt die Gebühr, deren Zuspruch oder Aberkennung beantragt wird, 300 Euro, so ist die Rechtsmittelschrift oder eine Abschrift des sie ersetzenden Protokolls den in § 40 Abs. 1 genannten Personen zuzustellen. Diese Personen können binnen 14 Tagen nach Zustellung eine Rekursbeziehungsweise Beschwerdebeantwortung anbringen.
 (2) Gegen den Beschluß, mit dem ein Antrag des Sachverständigen auf Gewährung eines Vorschusses ganz oder teilweise abgewiesen worden ist, kann nur der Sachverständige das im Abs. 1 genannte Rechtsmittel erheben. Gegen die Gewährung eines Vorschusses ist ein Rechtsmittel nicht zulässig.
 (3) Parteien, die nicht durch einen Rechtsanwalt vertreten oder verteidigt sind, können Rechtsmittel oder Rechtsmittelbeantwortungen auch mündlich zu Protokoll erklären; ihre schriftlichen Rechtsmittel oder Rechtsmittelbeantwortungen bedürfen nicht der Unterschrift eines Rechtsanwalts. Ein Kostenersatz findet nicht statt.
 
