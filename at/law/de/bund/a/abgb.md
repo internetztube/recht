@@ -1080,15 +1080,15 @@ language_status: "official"
 (3) Das Gericht hat in angemessenen, fünf Jahre nicht überschreitenden Zeitabständen zu prüfen, ob das Wohl des Pflegebefohlenen die Beendigung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40079109","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 279","id":"NOR40105803","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Besondere Vorschriften für die Sachwalterschaft
-a) Auswahl des Sachwalters;
+**Besondere Vorschriften für die Sachwalterschaft**
+**a) Auswahl des Sachwalters;**
 § 279. (1) Bei der Auswahl des Sachwalters ist besonders auf die Bedürfnisse der behinderten Person und darauf Bedacht zu nehmen, dass der Sachwalter nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einer Krankenanstalt, einem Heim oder einer sonstigen Einrichtung steht, in der sich die behinderte Person aufhält oder von der sie betreut wird. Wünsche der behinderten Person, insbesondere solche, die sie vor Verlust der Geschäftsfähigkeit und Einsichts- und Urteilsfähigkeit geäußert hat (Sachwalterverfügung), und Anregungen nahe stehender Personen sind zu berücksichtigen, sofern sie dem Wohl der behinderten Person entsprechen.
 (2) Einer behinderten Person ist eine geeignete, ihr nahe stehende Person zum Sachwalter zu bestellen. Wird eine behinderte Person volljährig, so ist ein bisher mit der Obsorge betrauter Elternteil zum Sachwalter zu bestellen, sofern dies dem Wohl der behinderten Person nicht widerspricht.
 (3) Ist eine geeignete, nahe stehende Person nicht verfügbar, so ist ein geeigneter Verein mit dessen Zustimmung zum Sachwalter zu bestellen. Kommt auch ein Verein nicht in Betracht, so ist nach Maßgabe des § 274 Abs. 2 ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) oder eine andere geeignete Person mit deren Zustimmung zu bestellen.
 (4) Ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) ist vor allem dann zum Sachwalter zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein geeigneter Verein vor allem dann, wenn sonst besondere Anforderungen mit der Sachwalterschaft verbunden sind.
-(5) Eine Person darf nur so viele Sachwalterschaften übernehmen, wie sie unter Bedachtnahme auf die Pflichten eines Sachwalters, insbesondere jene zur persönlichen Kontaktnahme, ordnungsgemäß besorgen kann. Eine Person – ausgenommen ein geeigneter Verein – darf insgesamt nicht mehr als fünf, ein Rechtsanwalt oder Notar nicht mehr als 25 Sachwalterschaften übernehmen; Sachwalterschaften zur Besorgung einzelner Angelegenheiten bleiben dabei außer Betracht.
+(5) Eine Person darf nur so viele Sachwalterschaften übernehmen, wie sie unter Bedachtnahme auf die Pflichten eines Sachwalters, insbesondere jene zur persönlichen Kontaktnahme, ordnungsgemäß besorgen kann. Es wird vermutet, dass eine Person – ausgenommen ein geeigneter Verein – insgesamt nicht mehr als fünf, ein Rechtsanwalt oder Notar nicht mehr als 25 Sachwalterschaften übernehmen kann; Sachwalterschaften zur Besorgung einzelner Angelegenheiten bleiben dabei außer Betracht.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR40079110","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
@@ -8156,12 +8156,12 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 § 2. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## Art. 10 § 4
-<!-- {"label":"Art. 10 § 4","id":"NOR40079129","since":"2007-07-01"} -->
+<!-- {"label":"Art. 10 § 4","id":"NOR40105804","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Übergangsbestimmung
-(Anm.: Zu den §§ 279 und 281, JGS Nr. 946/1811)
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 92/2006, zu den §§ 279 und 281, JGS Nr. 946/1811)**
 § 4. (1) Wurde ein Sachwalter gemäß § 281 Abs. 2 ABGB in der bisher geltenden Fassung bestellt, so geht die Sachwalterschaft mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 92/2006 auf den Verein über, der ihn namhaft gemacht hat. Der bisherige Sachwalter gilt als die vom Verein gemäß § 279 Abs. 2 ABGB in der Fassung dieses Bundesgesetzes bekannt gemachte Person, die mit der Wahrnehmung der Sachwalterschaft betraut ist (Vereinssachwalter).
-(2) § 279 ABGB in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 ist bei der erstmaligen Bestellung zum Sachwalter ab dem 1. Juli 2007 anzuwenden. Zudem hat das Gericht in angemessenen Zeitabständen zu überprüfen, ob anstelle eines Sachwalters, der die Voraussetzungen des § 279 Abs. 5 ABGB nicht erfüllt, ein anderer Sachwalter in Betracht kommt. Bis zum 1. Juli 2010 sollen tunlichst alle Sachwalter diese Voraussetzungen erfüllen.
+(2) § 279 ABGB in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 ist bei der erstmaligen Bestellung zum Sachwalter ab dem 1. Juli 2007 anzuwenden.
 (3) (Anm.: betrifft andere Rechtsvorschrift)
 
 ## Art. 16

@@ -569,12 +569,12 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 - 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR40096249","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 54b","id":"NOR40106039","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Vereinfachtes Bewilligungsverfahren
+**Vereinfachtes Bewilligungsverfahren**
 § 54b. (1) Das Gericht hat über einen Exekutionsantrag im vereinfachten Bewilligungsverfahren zu entscheiden, wenn
 - 1. der betreibende Gläubiger Exekution wegen Geldforderungen, nicht jedoch auf das unbewegliche Vermögen, ein Superädifikat oder ein Baurecht beantragt,
-- 2. die hereinzubringende Forderung an Kapital 30.000 Euro nicht übersteigt; Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind; bei einer Exekution wegen Forderungen auf wiederkehrende Leistungen sind nur die bereits fälligen Ansprüche maßgebend,
+- 2. die hereinzubringende Forderung an Kapital 50.000 Euro nicht übersteigt; Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind; bei einer Exekution wegen Forderungen auf wiederkehrende Leistungen sind nur die bereits fälligen Ansprüche maßgebend,
 - 3. die Vorlage anderer Urkunden als des Exekutionstitels nicht vorgeschrieben ist,
 - 4. sich der betreibende Gläubiger auf einen inländischen, einen diesem gleichgestellten (§ 2) oder einen rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
 - 5. der betreibende Gläubiger nicht bescheinigt hat, daß ein vorhandenes Exekutionsobjekt durch Zustellung der Exekutionsbewilligung vor Vornahme der Pfändung der Exekution entzogen würde.
@@ -616,10 +616,10 @@ Vereinfachtes Bewilligungsverfahren
 (3) Hat der betreibende Gläubiger im Exekutionsantrag oder einem sonstigen Antrag eine neue Anschrift oder einen neuen Namen des Schuldners angegeben und steht fest, dass dadurch ein Dritter als Verpflichteter in das Exekutionsverfahren einbezogen wurde, insbesondere durch Einstellung der Exekution nach § 39 Abs. 1 Z 10, so hat der betreibende Gläubiger dem Verpflichteten die notwendigen Kosten zu ersetzen. Diese Kosten sind, wenn nicht höhere Kosten nachgewiesen werden, mit 50 Euro festzusetzen.
 
 ## § 54g
-<!-- {"label":"§ 54g","id":"NOR40021408","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 54g","id":"NOR40106040","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Mutwillensstrafe
-§ 54g. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 72 Euro aufzuerlegen.
+**Mutwillensstrafe**
+§ 54g. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 100 Euro aufzuerlegen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12038992","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
@@ -717,7 +717,7 @@ Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu e
 (3) § 521a ZPO ist – soweit es sich nicht um Entscheidungen über die Kosten des Exekutionsverfahrens handelt oder soweit in diesem Gesetz nichts anderes angeordnet ist – nicht anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40021409","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 66","id":"NOR40106041","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 66. (1) Gegen Beschlüsse, durch die
 - 1. Tagsatzungen anberaumt oder erstreckt werden oder
@@ -725,7 +725,7 @@ Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu e
 - 3. der Auftrag zur Vorlage des Exekutionstitels nach § 54b Abs. 2 oder § 54d Abs. 1 erteilt wird, sowie
 - 4. gegen die zur Durchführung einzelner Exekutionsakte an die Vollstreckungsorgane erlassenen Aufträge
 ist ein abgesondertes Rechtsmittel nicht gestattet.
-(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 2 000 Euro übersteigt.
+(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 2 700 Euro übersteigt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12020990","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -2498,10 +2498,10 @@ Execution auf körperliche Sachen.
 (2) Hat der Verpflichtete zur Begleichung der Forderung einen Scheck zahlungshalber dem Vollstreckungsorgan übergeben, so ist das Vermögensverzeichnis erst aufzunehmen, wenn der rechtzeitig vorgelegte Scheck nicht eingelöst wird.
 
 ## § 253b
-<!-- {"label":"§ 253b","id":"NOR40066144","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 253b","id":"NOR40106042","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Kostenersatz für die Beteiligung
-§ 253b. Der betreibende Gläubiger hat keinen Anspruch auf Ersatz der Kosten für die Beteiligung am Exekutionsvollzug, wenn die hereinzubringende Forderung an Kapital 2.000 Euro nicht übersteigt. Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind.
+**Kostenersatz für die Beteiligung**
+§ 253b. Der betreibende Gläubiger hat keinen Anspruch auf Ersatz der Kosten für die Beteiligung am Exekutionsvollzug, wenn die hereinzubringende Forderung an Kapital 2 700 Euro nicht übersteigt. Prozesskosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind.
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12038132","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
