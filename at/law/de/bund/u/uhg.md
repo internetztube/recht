@@ -41,9 +41,9 @@ language_status: "official"
 (2) Wäre zur Bewilligung der Eintragung in das Grundbuch ein anderes Gericht zuständig, so ist um die Hinterlegung bei diesem Gericht anzusuchen; wird die Hinterlegung bewilligt, so ist das im Abs. 1 genannte Gericht um den Vollzug zu ersuchen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12029948","since":"1974-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40105964","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 3. (1) Anträge auf Hinterlegung sind schriftlich einzubringen. Bei den Bezirksgerichten können sie auch mündlich zu Protokoll gegeben werden.
+§ 3. (1) Anträge auf Hinterlegung sind schriftlich einzubringen.
 (2) Der Antrag auf Urkundenhinterlegung ist in einer Ausfertigung zu überreichen. Im übrigen gilt der § 92 Abs. 2 bis 5 GBG 1955 sinngemäß.
 (3) Dem Antrag ist die Urkunde, die hinterlegt werden soll, in Urschrift anzuschließen.
 
