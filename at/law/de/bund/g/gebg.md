@@ -186,7 +186,8 @@ Tarifpost
 - 1. Armutszeugnisse;
 - 2. die in- und ausländischen öffentlichen
 Kreditpapiere, deren Kupons und Talons und die
-geldvertretenden Papiere.
+geldvertretenden Papiere;
+- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung eines Aufenthaltstitels beigelegt werden.
 Tarifpost
 6 Eingaben
 (1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste
@@ -200,7 +201,9 @@ gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
 anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
 - 5. Patent- und Gebrauchsmusteranmeldungen;
 - 6. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
+(3) Der erhöhten Eingabengebühr
+- a) von 80 Euro, bei Minderjährigen von 50 Euro, unterliegen Ansuchen um Erteilung eines Aufenthaltstitels. § 14 Tarifpost 8 Abs. 4 gilt sinngemäß mit der Maßgabe, dass dieser Gebietskörperschaft je Ansuchen ein Betrag von 15 Euro zusteht;
+- b) (Anm.: tritt mit 1.9.2009 in Kraft)
 (4) Werden Eingaben in mehrfacher Ausfertigung
 überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
@@ -229,7 +232,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
-- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
+- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1, Abs. 5a und Abs. 5b, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz.
@@ -287,10 +290,12 @@ besitzt (Visum D + C) ....................... 76 Euro.
 (4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 2,10 Euro zu.
 (5) Erteilung und Ausfolgung eines Aufenthaltstitels durch eine
 Behörde mit dem Sitz im Inland
-1. befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1,
-2 und 5 NAG) .................................. 100 Euro
-2. unbefristeter Aufenthaltstitel (§ 8 Abs. 1
-Z 3 und 4 NAG) ................................ 150 Euro.
+1. befristeter Aufenthaltstitel
+(§ 8 Abs. 1 Z 1, 2 und 5 NAG) 20 Euro,
+bei Minderjährigen 50 Euro
+2. unbefristeter Aufenthaltstitel
+(§ 8 Abs. 1 Z 3 und 4 NAG) 70 Euro,
+bei Minderjährigen 100 Euro.
 (5a) Ausstellung
 1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) .... 15 Euro
 2. einer Daueraufenthaltskarte (§ 9 Abs. 1 Z 2
@@ -302,7 +307,7 @@ die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19
 Abs. 4 NAG).............................................. 10 Euro.
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
 (6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 und die Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a sind von den Verwaltungsabgaben des Bundes befreit.
-(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 35 Euro, im Falle des Abs. 5 Z 2 50 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 20 Euro, im Falle des Abs. 5 Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 9 Reisedokumente
 (1) Reisepässe
