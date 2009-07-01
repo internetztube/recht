@@ -523,25 +523,25 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 61. Das Gericht, an das eine Sache infolge eines Beschlusses des Rekursgerichts zur gänzlichen oder teilweisen neuerlichen Durchführung des Verfahrens oder Entscheidung zurückverwiesen wird, ist an die rechtliche Beurteilung gebunden, von welcher das Rekursgericht bei seinem Beschluss ausgegangen ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40046690","since":"2005-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40106033","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-5. Abschnitt
-Revisionsrekurs
-Zulässigkeit des Revisionsrekurses
+**5. Abschnitt**
+**Revisionsrekurs**
+**Zulässigkeit des Revisionsrekurses**
 § 62. (1) Gegen einen im Rahmen des Rekursverfahrens ergangenen Beschluss des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig
 - 1. über den Kostenpunkt,
 - 2. über die Verfahrenshilfe sowie
 - 3. über die Gebühren.
-(3) Weiters ist der Revisionsrekurs - außer im Fall des § 63 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert insgesamt 20 000 Euro nicht übersteigt und das Rekursgericht nach § 59 Abs. 1 Z 2 den ordentlichen Revisionsrekurs für nicht zulässig erklärt hat.
+(3) Weiters ist der Revisionsrekurs außer im Fall des § 63 Abs. 3 jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert insgesamt 30 000 Euro nicht übersteigt und das Rekursgericht nach § 59 Abs. 1 Z 2 den ordentlichen Revisionsrekurs für nicht zulässig erklärt hat.
 (4) Der Abs. 3 gilt nicht, soweit der Entscheidungsgegenstand nicht rein vermögensrechtlicher Natur ist.
-(5) Hat das Rekursgericht nach § 59 Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist, so kann dennoch ein Revisionsrekurs erhoben werden, wenn der Entscheidungsgegenstand insgesamt 20 000 Euro übersteigt oder soweit er nicht rein vermögensrechtlicher Natur ist (außerordentlicher Revisionsrekurs).
+(5) Hat das Rekursgericht nach § 59 Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist, so kann dennoch ein Revisionsrekurs erhoben werden, wenn der Entscheidungsgegenstand insgesamt 30 000 Euro übersteigt oder soweit er nicht rein vermögensrechtlicher Natur ist (außerordentlicher Revisionsrekurs).
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40046691","since":"2005-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40106034","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Zulassungsvorstellung
-§ 63. (1) Übersteigt der Entscheidungsgegenstand nicht insgesamt 20 000 Euro und hat das Rekursgericht nach § 59 Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nach § 62 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Rekursgericht stellen, seinen Ausspruch dahin gehend abzuändern, dass der ordentliche Revisionsrekurs doch für zulässig erklärt werde (Zulassungsvorstellung); der Antrag muss hinreichend erkennen lassen, warum - entgegen dem Ausspruch des Rekursgerichts - nach § 62 Abs. 1 der ordentliche Revisionsrekurs für zulässig erachtet wird. Mit demselben Schriftsatz ist der ordentliche Revisionsrekurs auszuführen.
+**Zulassungsvorstellung**
+§ 63. (1) Übersteigt der Entscheidungsgegenstand nicht insgesamt 30 000 Euro und hat das Rekursgericht nach § 59 Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nach § 62 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Rekursgericht stellen, seinen Ausspruch dahin gehend abzuändern, dass der ordentliche Revisionsrekurs doch für zulässig erklärt werde (Zulassungsvorstellung); der Antrag muss hinreichend erkennen lassen, warum entgegen dem Ausspruch des Rekursgerichts nach § 62 Abs. 1 der ordentliche Revisionsrekurs für zulässig erachtet wird. Mit demselben Schriftsatz ist der ordentliche Revisionsrekurs auszuführen.
 (2) Die Zulassungsvorstellung, verbunden mit dem ordentlichen Revisionsrekurs, ist beim Gericht erster Instanz binnen vierzehn Tagen zu stellen; die Frist beginnt mit der Zustellung der Entscheidung des Rekursgerichts zu laufen. § 65 Abs. 1 zweiter Satz und Abs. 2 gilt sinngemäß.
 (3) Erachtet das Rekursgericht die Zulassungsvorstellung für stichhältig, so hat es seinen Ausspruch mit Beschluss abzuändern und auszusprechen, dass der ordentliche Revisionsrekurs doch nach § 62 Abs. 1 zulässig ist; dieser Beschluss ist kurz zu begründen (§ 59 Abs. 3 letzter Satz).
 (4) Erachtet das Rekursgericht die Zulassungsvorstellung für nicht stichhältig, so hat es diese samt dem ordentlichen Revisionsrekurs mit Beschluss zurückzuweisen; dabei kann sich das Rekursgericht mit einem Hinweis auf die Begründung seines aufrechterhaltenen Ausspruchs begnügen, wonach der ordentliche Revisionsrekurs nicht zulässig ist. Gegen diesen Beschluss ist kein Rechtsmittel zulässig.
@@ -906,12 +906,12 @@ Zulassungsvorstellung
 § 100. Die §§ 97 bis 99 sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften Anderes bestimmt ist.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40072366","since":"2006-01-14","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 101","id":"NOR40106035","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-6. Abschnitt
-Unterhalt
-Besondere Verfahrensbestimmungen
-§ 101. (1) Die Parteien können sich in Verfahren über Unterhaltsansprüche zwischen volljährigen Kindern und ihren Eltern, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, nur durch einen Rechtsanwalt vertreten lassen.
+**6. Abschnitt**
+**Unterhalt**
+**Besondere Verfahrensbestimmungen**
+§ 101. (1) Die Parteien können sich in Verfahren über Unterhaltsansprüche zwischen volljährigen Kindern und ihren Eltern, deren Streitwert an Geld oder Geldeswert 5 000 Euro übersteigt, nur durch einen Rechtsanwalt vertreten lassen.
 (2) In Verfahren über Unterhaltsansprüche eines minderjährigen Kindes findet ein Kostenersatz nicht statt.
 (3) Hängt der Unterhaltsanspruch vom Ergebnis eines Abstammungsverfahrens ab, so kann ein Antrag auf Unterhalt gestellt werden, wenn spätestens gleichzeitig ein auf Einleitung des Abstammungsverfahrens zielender Antrag bei Gericht eingebracht wird. Über den Unterhaltsantrag ist nicht vor rechtskräftiger Beendigung des Abstammungsverfahrens zu entscheiden.
 (4) Die Verpflichtung zur Leistung noch nicht fälligen Unterhalts ist zulässig, wenn die Unterhaltspflicht bereits verletzt wurde oder verletzt zu werden droht.
@@ -1400,9 +1400,9 @@ Besondere Verfahrensbestimmungen
 (2) Auch während des Verfahrens über das Erbrecht sind all jene Abhandlungsmaßnahmen weiterzuführen, die von der Feststellung des Erbrechts unabhängig sind.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40046790","since":"2005-01-01"} -->
+<!-- {"label":"§ 162","id":"NOR40106036","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 162. Im Verfahren über das Erbrecht ist mündlich zu verhandeln. Die Parteien können sich nur durch einen Rechtsanwalt vertreten lassen; übersteigt der Wert der Aktiven der Verlassenschaft voraussichtlich 4 000 Euro, so müssen sie sich durch einen Rechtsanwalt vertreten lassen. Stellt sich im Verfahren heraus, dass der Wert der Aktiven diesen Betrag übersteigt, so hat das Gericht dies den Parteien bekannt zu geben und ihnen zur Bevollmächtigung eines Vertreters eine Frist zu setzen.
+§ 162. Im Verfahren über das Erbrecht ist mündlich zu verhandeln. Die Parteien können sich nur durch einen Rechtsanwalt vertreten lassen; übersteigt der Wert der Aktiven der Verlassenschaft voraussichtlich 5 000 Euro, so müssen sie sich durch einen Rechtsanwalt vertreten lassen. Stellt sich im Verfahren heraus, dass der Wert der Aktiven diesen Betrag übersteigt, so hat das Gericht dies den Parteien bekannt zu geben und ihnen zur Bevollmächtigung eines Vertreters eine Frist zu setzen.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40046791","since":"2005-01-01"} -->
