@@ -9455,7 +9455,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (2) § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist auf Versicherungsfälle der Mutterschaft anzuwenden, die nach dem 30. Juni 2005 eintreten. § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist darüber hinaus dann anzuwenden, wenn eine Neuberechnung des Wochengeldes spätestens bis zum Ablauf des 31. Dezember 2005 beantragt wird.
 
 ## § 625
-<!-- {"label":"§ 625","id":"NOR40095020","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 625","id":"NOR40110922","since":"2009-07-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 132/2005 (65. Novelle)**
 § 625. (1) Es treten in Kraft:
@@ -9478,6 +9478,11 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (12) Als träger- bzw. versicherungsspezifische Abzugsposten kommen in Betracht:
 - 1. für längstens fünf Jahre die Kosten der Auflösung und Umgestaltung von Organisationseinheiten (insbesondere jener der elektronischen Datenverarbeitung), soweit diese auf Grund der Zusammenführung von gemeinsamen Aufgaben oder der Zusammenführung von Versicherungsträgern bzw. der Schaffung von Einrichtungen im Sinne des § 81 Abs. 2 entstehen (Fusionskosten);
 - 2. der Aufwand für die Administration der Entgeltfortzahlung im Bereich der Unfallversicherung.
+- 3. (Anm.: Tritt mit 1.9.2009 in Kraft.)
+- 4. 5 % des Aufwandes für Bedienstete,
+  - a) denen die Sachverhaltsfeststellung in Melde-, Versicherungs- und Beitragsangelegenheiten sowie in Leistungssachen überwiegend durch Erhebungen an Ort und Stelle, z. B. in Betrieben der DienstgeberInnen, übertragen ist;
+  - b) denen die Überprüfung der Einhaltung der Melde- und Beitragspflicht nach § 42 Abs. 1 eigenverantwortlich obliegt;
+  - c) die nach § 41a dieses Bundesgesetzes in Verbindung mit § 86 Abs. 1 EStG 1988 mit der Sozialversicherungs-, Lohn- und Kommunalsteuerprüfung betraut sind.
 (13) Pensionen, Abfertigungen und Sterbegelder sowie Miete und Leasingaufwendungen, die bereits nach Abs. 9 abgezogen wurden, können im Rahmen der Fusionskosten nach Abs. 12 Z 1 nicht mehr berücksichtigt werden.
 (14) Für den Hauptverband sind die Abs. 9 bis 13 so anzuwenden, dass der Vergleich des Verwaltungsaufwandes des Hauptverbandes ab dem Geschäftsjahr 2005 bis zum Geschäftsjahr 2011 mit dem jährlichen Verwaltungszielwert unter Heranziehung des der Kopfquotenberechnung nach Abs. 9 zugrunde liegenden Basiswertes zu erfolgen hat, wobei der jährliche Verwaltungszielwert aus dem ab dem Geschäftsjahr 2004 um die Inflationsrate des jeweils vorangegangenen Jahres erhöhten Basiswert des Jahres 2004 besteht. Der Verbandsvorstand hat der Trägerkonferenz über eine Zielwertverfehlung zu berichten.
 
