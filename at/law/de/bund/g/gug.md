@@ -120,11 +120,11 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 8a. Der Eigentümer kann beantragen, dass die Zugehörigkeit mehrerer Liegenschaften oder Liegenschaftsanteile zu einer Liegenschaftsgruppe mit einem bestimmten Namen in der Aufschrift der betroffenen Einlagen ersichtlich gemacht wird; dieser Name darf in der Grundstücksdatenbank nur einmal für eine Liegenschaftsgruppe vorkommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40099945","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40105963","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Anträge**
 § 10. (1) Der Bundesminister für Justiz kann für die Einbringung von Grundbuchsanträgen mit Verordnung die Verwendung von amtlichen Formularen anordnen, um deren zweckmäßigere Behandlung zu ermöglichen.
-(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind.
+(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind. Werden zeitlich unmittelbar anschließend mehrere Eingaben eingebracht, so kann der Einbringer erklären, dass diese Eingaben gleichzeitig oder in einer bestimmten Reihenfolge bei Gericht als eingelangt anzusehen sind. Die Erklärung wird wirksam, wenn und sobald die Daten aller Eingaben bei Gericht eingelangt sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12032136","since":"1981-01-01"} -->
