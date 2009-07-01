@@ -1434,15 +1434,16 @@ als Sachverständige heranzuziehen.
 (5) Bei Fahrzeugen, deren Besatzung von einer ausländischen Behörde festgelegt wurde, muss die Besatzung den in der Zulassungsurkunde eingetragenen Angaben einschließlich deren Rechtsgrundlage entsprechen. Sofern in der Zulassungsurkunde eines Fahrzeugs keine Mindestbesatzung eingetragen ist, sind für die Beurteilung der nach Zahl und Befähigung ausreichenden Besatzung gemäß § 5 Abs. 1 die Bestimmungen der Abs. 2 und 3 sinngemäß anzuwenden.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40104809","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 112","id":"NOR40104811","since":"2009-07-01","amended_by":"BGBl. I Nr. 17/2009"} -->
 
-5. Hauptstück
-Verzeichnis
-Verzeichnis
-§ 112. (1) Die Behörde hat ein Verzeichnis über die zugelassenen Fahrzeuge zu führen.
-(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach den Namen der Verfügungsberechtigten alphabetisch geordneten Sammlung der Zulassungsurkunden für Fahrzeuge und einer nach der Reihenfolge der Kennzeichen geordneten Aufstellung.
+**5. Hauptstück**
+**Verzeichnis**
+**Verzeichnis**
+§112. (1) Die Behörde hat ein Verzeichnis über die zugelassenen Fahrzeuge zu führen.
+(2) Das Verzeichnis gemäß Abs.1 besteht aus einer nach den Namen der Verfügungsberechtigten alphabetisch geordneten Sammlung der Zulassungsurkunden für Fahrzeuge und einer nach der Reihenfolge der Kennzeichen geordneten Aufstellung.
 (3) Personen, die ein rechtliches Interesse glaubhaft machen, ist über die Person des Verfügungsberechtigten, das Kennzeichen und die technischen Daten eines Fahrzeuges Auskunft zu geben.
 (4) Den für die Erteilung der Zulassung (Schiffsattest, Gemeinschaftszeugnis, Gefahrgut-Zulassungszeugnis) zuständigen Behörden von EWR-Staaten, Vertragsstaaten der Revidierten Rheinschifffahrtsakte sowie Vertragsparteien des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) ist nach Maßgabe der Gegenseitigkeit Zugang zum Zulassungsverzeichnis zu gewähren.
+(5) Organen des öffentlichen Sicherheitsdienstes ist für Zwecke der Sicherheitspolizei und der Strafrechtspflege die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens erfolgen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40104810","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
