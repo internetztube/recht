@@ -42,9 +42,9 @@ language_status: "official"
 (3) In den Fällen des § 70 ZPO ist der Gegner der zur Verfahrenshilfe zugelassenen Partei zum Ersatz der im § 1 Z 5 genannten Kosten, die die Verfahrenshilfe genießende Partei zu entrichten gehabt hätte, nur verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Kosten einzuheben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12037745","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
+<!-- {"label":"§ 3","id":"NOR40105816","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§ 3. In bürgerlichen Rechtssachen soll das Gericht, soweit nicht besondere Vorschriften bestehen, die Vornahme jeder mit Kosten verbundenen Amtshandlung von dem Erlag eines Kostenvorschusses abhängig machen, wenn die Partei, welche die Amtshandlung beantragt oder in deren Interesse sie vorzunehmen ist, nicht die Verfahrenshilfe genießt. Die Höhe eines für Sachverständigengebühren erlegten Kostenvorschusses ist dem Sachverständigen vom Gericht mitzuteilen. Hat der Sachverständige darauf hingewiesen, daß zu erwarten ist, daß die tatsächlich entstehende Gebühr des Sachverständigen die Höhe des erlegten Kostenvorschusses erheblich übersteigen wird (§ 25 Abs. 1 GebAG 1975), so soll das Gericht die Anordnung des Kostenvorschusses nachträglich ergänzen.
+§ 3. In bürgerlichen Rechtssachen soll das Gericht, soweit nicht besondere Vorschriften bestehen, die Vornahme jeder mit Kosten verbundenen Amtshandlung von dem Erlag eines Kostenvorschusses abhängig machen, wenn die Partei, welche die Amtshandlung beantragt oder in deren Interesse sie vorzunehmen ist, nicht die Verfahrenshilfe genießt. Die Höhe eines für Sachverständigengebühren erlegten Kostenvorschusses ist dem Sachverständigen vom Gericht mitzuteilen. Hat der Sachverständige darauf hingewiesen, daß zu erwarten ist, daß die tatsächlich entstehende Gebühr des Sachverständigen die Höhe des erlegten Kostenvorschusses übersteigen wird (§ 25 Abs. 1a GebAG), so soll das Gericht die Anordnung des Kostenvorschusses nachträglich ergänzen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12026982","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
