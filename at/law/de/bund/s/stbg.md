@@ -166,14 +166,14 @@ language_status: "official"
 (5) Eine Person, die an Bord eines die Seeflagge der Republik Österreich führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs.4 Z3 als im Bundesgebiet geboren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40076029","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40100370","since":"2009-07-01","amended_by":"BGBl. I Nr. 108/2008"} -->
 
 §12. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8, Abs.2 und 3 die Staatsbürgerschaft zu verleihen, wenn er
 - 1. nicht infolge der Entziehung der Staatsbürgerschaft (§§33 und 34) oder des Verzichts auf die Staatsbürgerschaft (§37) Fremder ist und entweder
   - a) seit mindestens 30 Jahren ununterbrochen seinen Hauptwohnsitz im Bundesgebiet hat oder
   - b) seit mindestens 15 Jahren seinen rechtmäßigen und ununterbrochenen Aufenthalt im Bundesgebiet hat und seine nachhaltige persönliche und berufliche Integration nachweist;
 - 2. die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach §33 verloren hat, seither Fremder ist, sich rechtmäßig im Bundesgebiet aufhält und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
-- 3. die Staatsbürgerschaft nach §17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hierfür maßgebliche Elternteil (Wahlelternteil) bereits Staatsbürger ist und die Voraussetzungen nach §16 Abs.1 Z2 vorliegen.
+- 3. die Staatsbürgerschaft nach §17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hierfür maßgebliche Elternteil (Wahlelternteil) bereits Staatsbürger ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40076030","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
