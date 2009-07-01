@@ -214,7 +214,7 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40057872","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40106053","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, in Rechtsstreitigkeiten nach § 502 Abs. 5 Z 3 und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
 (2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
@@ -229,7 +229,7 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Wird gegen eine solche Partei während der Dauer des Processes die Disciplinarstrafe der Streichung von der Liste der Rechtsanwälte, der Entsetzung vom Amte, der Versetzung in den Ruhestand oder der Dienstentlassung verhängt, so ist von ihr für das weitere Verfahren, sofern in demselben die Vertretung durch Rechtsanwalt geboten ist, ein Rechtsanwalt zu bestellen. Eine Unterbrechung des Verfahrens findet deshalb nicht statt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40046899","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40106054","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2a JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
 (2) Der § 27 Abs. 3 gilt sinngemäß.
@@ -412,7 +412,7 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 (2) Bei der mündlichen Verkündung des Urtheiles oder eines die Verpflichtung zum Kostenersatze aussprechenden Beschlusses kann jedoch in allen Fällen, in welchen das Urtheil oder der Beschluss noch schriftlich auszufertigen sind, die Festsetzung des Kostenbetrages dieser schriftlichen Ausfertigung vorbehalten werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12020186","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 54","id":"NOR40106055","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 54.
 (1) Die Partei, welche Kostenersatz anspricht, hat bei sonstigem Verluste des Ersatzanspruches das Verzeichnis der Kosten sammt den zur Bescheinigung der Ansätze und Angaben dieses Verzeichnisses etwa erforderlichen Belegen vor Schluss der der Entscheidung über den Kostenersatzanspruch (§. 52) unmittelbar vorangehenden Verhandlung, wenn aber die Beschlussfassung ohne vorgängige Verhandlung erfolgen soll, bei ihrer Einvernehmung oder gleichzeitig mit dem der Beschlussfassung zu unterziehenden Antrage dem Gerichte zu übergeben.
@@ -491,7 +491,7 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (2) Ergibt sich im Laufe des Rechtsstreites, dass die geleistete Sicherheit nicht hinreicht, so kann der Beklagte die Ergänzung derselben beantragen, sofern nicht ein zur Deckung ausreichender Theil des erhobenen Anspruches unbestritten ist. Einem solchen Antrage kommt aufschiebende Wirkung nicht zu; der Beschluss, wodurch die Ergänzung der Sicherheit angeordnet wird, ist nach eingetretener Rechtskraft vollstreckbar.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12039788","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 63","id":"NOR40106056","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Siebenter Titel**
 **Verfahrenshilfe**
@@ -792,7 +792,7 @@ Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Per
 § 103. Die Ersatzzustellung an eine im § 16 Abs. 2 des Zustellgesetzes genannte Person darf nicht erfolgen, wenn sie an dem Rechtsstreit als Gegner des Empfängers beteiligt ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40070448","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 106","id":"NOR40106058","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Zustellung von Klagen
 § 106. (1) Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Unternehmens beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
@@ -1418,14 +1418,14 @@ Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Au
 (4) Wenn eine an der Verhandlung betheiligte Person entfernt wurde, kann auf Antrag gegen sie in gleicher Weise verfahren werden, als wenn sie sich freiwillig entfernt hätte.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40022188","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 199","id":"NOR40106059","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 199.
 (1) Demjenigen, der sich bei der Verhandlung einer gröberen Ungebür, insbesondere einer Beleidigung der Mitglieder des Gerichtes, einer Partei, eines Vertreters, Zeugen oder Sachverständigen schuldig macht, kann, vorbehaltlich der strafgerichtlichen oder disciplinaren Verfolgung, eine Ordnungsstrafe bis zu 1 450 Euro durch Beschluss des Senates auferlegt werden.
 (2) Gegen denjenigen, welcher sich den zur Erhaltung der Ordnung und Ruhe getroffenen Anordnungen des Vorsitzenden oder des Senates widersetzt, kann Haft bis zu drei Tagen verhängt werden.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40022189","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 200","id":"NOR40106060","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 200.
 (1) Macht sich ein Processbevollmächtigter einer Störung der Verhandlung (§. 198) oder einer Ungebür oder Beleidigung (§. 199) schuldig, so kann er vom Senate mit einem Verweise oder einer Geldstrafe bis zum Betrage von 1 450 Euro belegt werden.
@@ -1586,7 +1586,7 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (4) Zum Zweck der nicht personenbezogenen Auswertung für die Statistik, für wissenschaftliche Arbeiten oder für vergleichbare, im öffentlichen Interesse liegende Untersuchungen können das Bundesministerium für Justiz und die Vorsteher der Gerichte auf Ersuchen des Leiters einer anerkannten wissenschaftlichen Einrichtung die Einsicht in Akten, die Herstellung von Abschriften (Ablichtungen) und die Übermittlung von Daten aus solchen bewilligen. Die so erlangten Daten dürfen nicht für andere Zwecke verwendet werden.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40030196","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 220","id":"NOR40106061","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Siebenter Titel.
 Strafen.
@@ -1764,7 +1764,7 @@ Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage i
 § 240. Wird die Einrede der sachlichen oder örtlichen Unzuständigkeit des Gerichtes nicht in der Klagebeantwortung geltend gemacht, so kann deren Fehlen nur noch berücksichtigt werden, wenn das Gericht auch durch ausdrückliche Vereinbarung der Parteien nicht zuständig gemacht werden könnte und die Unzuständigkeit noch nicht geheilt ist (§ 104 JN).
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40105046","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 244","id":"NOR40106062","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Mahnverfahren
 § 244. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 30 000 Euro nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 555 bis 559).
@@ -1775,7 +1775,7 @@ Mahnverfahren
 - 4. die Klage unschlüssig ist.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40030225","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 245","id":"NOR40106063","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 245. (1) Hat eine Partei durch unrichtige oder unvollständige Angaben in der Klage die Erlassung eines bedingten Zahlungsbefehls über eine oder mehrere Forderungen samt Zinsen oder bestimmter Kosten erschlichen oder zu erschleichen versucht, insbesondere durch die Geltendmachung einer Nebenforderung im Sinne des § 54 Abs. 2 JN als Teil der Hauptforderung, ohne dies gesondert anzuführen, so hat das Gericht über sie eine Mutwillensstrafe von mindestens 70 Euro zu verhängen.
 (2) Vermutet das Gericht insbesondere schon auf Grund der Klagsangaben, dass ein solcher bedingter Zahlungsbefehl erschlichen werden soll, so kann die Klage mit der Anweisung zurückgestellt werden, die gleichzeitig zu bezeichnenden, für die Entkräftung der Vermutung erheblichen tatsächlichen Angaben zu machen.
@@ -1826,6 +1826,18 @@ Mahnverfahren
 - 2. An die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie die vom Kläger vorzulegenden (§ 81 Abs. 1) Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse.
 - 3. Ergeht ein Auftrag zur Verbesserung einer Eingabe (§ 84), weil sich der Kläger nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen.
 (Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 128/2004)
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR40105047","since":"2009-07-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+
+**Europäisches Mahnverfahren**
+§ 252. (1) Soweit die Verordnung (EG) Nr. 1896/2006 zur Einführung eines Europäischen Mahnverfahrens, ABl. Nr. L 399 vom 30.12.2006 S. 1, nicht anderes anordnet, sind die für den jeweiligen Verfahrensgegenstand geltenden Verfahrensvorschriften anzuwenden.
+(2) Für die Durchführung des Mahnverfahrens ist ausschließlich das Bezirksgericht für Handelssachen Wien zuständig. Der Antrag auf Erlassung eines Europäischen Zahlungsbefehls ist einer Klage gleichzuhalten.
+(3) Nach Einlangen eines fristgerechten Einspruchs hat das Gericht diesen dem Antragsteller mit der Aufforderung zuzustellen, binnen einer Frist von 30 Tagen das für die Durchführung des ordentlichen Verfahrens zuständige Gericht namhaft zu machen, sofern das Verfahren nicht gemäß Art. 7 Abs. 4 der Verordnung zu beenden ist. Macht der Antragsteller fristgerecht ein Gericht namhaft, so ist die Rechtssache an dieses zu überweisen. Die Streitanhängigkeit wird durch die Überweisung nicht aufgehoben. Die Prüfung der Zuständigkeit obliegt dem Gericht, an das die Rechtssache überwiesen wurde. Macht der Antragsteller innerhalb der Frist kein Gericht namhaft, so ist die Klage zurückzuweisen.
+(4) Nach Überweisung der Rechtssache nach Abs. 3 hat das Gericht nach §§ 257 ff vorzugehen. Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte vorzubringen, bevor er sich in die Verhandlung über die Hauptsache einlässt. Nach Einlassung des Beklagten zur Hauptsache kann die Unzuständigkeit des Gerichts nur unter den Voraussetzungen des § 240 berücksichtigt werden.
+(5) Das für die Durchführung des Mahnverfahrens zuständige Gericht ist auch für die Überprüfung nach Art. 20 der Verordnung zuständig. Für Anträge nach Art. 20 Abs. 1 der Verordnung gelten die §§ 149 und 153 entsprechend, für Anträge nach Art. 20 Abs. 2 gilt § 149 entsprechend. Erklärt das Gericht den Europäischen Zahlungsbefehl nach Art. 20 Abs. 1 der Verordnung für nichtig, so ist, sofern der Antragsteller nicht eine Erklärung nach Art. 7 Abs. 4 der Verordnung abgegeben hat, das ordentliche Verfahren einzuleiten. Liegt eine Erklärung nach Art. 7 Abs. 4 der Verordnung vor oder erklärt das Gericht den Europäischen Zahlungsbefehl nach Art. 20 Abs. 2 der Verordnung für nichtig, so ist das Verfahren beendet. Eine Wiedereinsetzung in den vorigen Stand nach den §§ 146 ff findet wegen Versäumung der Frist nach Art. 16 Abs. 2 der Verordnung nicht statt. Eine Nichtigkeits- oder Wiederaufnahmsklage kann nicht erhoben werden.
+(6) Auf die Frist zur Erhebung eines Einspruchs gegen einen Europäischen Zahlungsbefehl hat die verhandlungsfreie Zeit keinen Einfluss.
+(7) Wird der Antrag nach Art. 10 der Verordnung geändert, so gilt er für den verbleibenden Teil der Forderung als ohne Verzicht auf den Anspruch zurückgenommen.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR40030237","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -2433,7 +2445,7 @@ Alle Umstände, welche auf die Unbefangenheit des Zeugen und die Glaubwürdigkei
 Steht die als Zeuge zu ladende Person in einem öffentlichen Amte oder Dienste und muss voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren unmittelbarer Vorgesetzter von der ergangenen Ladung zu benachrichtigen.
 
 ## § 332
-<!-- {"label":"§ 332","id":"NOR40105050","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 332","id":"NOR40106064","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 332.
 (1) Ist einem Zeugen voraussichtlich eine Vergütung zu leisten und ist dem Beweisführer nicht die Verfahrenshilfe bewilligt, so hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des durch die Vernehmung des Zeugen entstehenden Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. Hievon ist abzusehen, wenn die vom Staatsschatze in dem Verfahren vorläufig zu leistenden Zeugengebühren insgesamt den Betrag von 200 Euro voraussichtlich nicht übersteigen und mit ihrer Einbringung bestimmt zu rechnen ist.
@@ -3211,7 +3223,7 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 (2) In diesem Falle ist das Klagebegehren in dem Verhandlungsprotokolle aufzuzeichnen.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR40030264","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 440","id":"NOR40106066","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 440.
 (1) Im bezirksgerichtlichen Verfahren soll tunlichst schon in der vorbereitenden Tagsatzung das Beweisverfahren durchgeführt werden. Ist aber insbesondere nach dem Inhalt der Klage anzunehmen, dass sich der Beklagte nicht in den Streit einlassen werde, so kann die vorbereitende Tagsatzung auf die in § 258 Abs. 1 Z 1 und 2 genannten Punkte beschränkt werden; § 258 Abs. 2 ist in diesem Fall nicht anzuwenden.
@@ -3507,7 +3519,7 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 (2) Der Berufungsenat entscheidet, wie das Berufungsgericht im weiteren Verfahren zusammenzusetzen ist. Die Entscheidung ist nicht besonders auszufertigen, sondern in die Berufungsentscheidung aufzunehmen. Sie unterliegt keiner Anfechtung.
 
 ## § 480
-<!-- {"label":"§ 480","id":"NOR12020622","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 480","id":"NOR40106067","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Anberaumung der Berufungsverhandlung.
 §. 480.
@@ -3530,7 +3542,7 @@ Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Beruf
 (2) Thatumstände und Beweise, die nach Inhalt des Urteils und der sonstigen Prozeßakten in erster Instanz nicht vorgekommen sind, dürfen von den Parteien im Berufungsverfahren nur zur Darthuung oder Widerlegung der geltend gemachten Berufungsgründe vorgebracht werden; auf solches neues Vorbringen darf überdies nur dann Rücksicht genommen werden, wenn es vorher im Wege der Berufungsschrift oder der Berufungsbeantwortung (§. 468) dem Gegner mitgetheilt wurde.
 
 ## § 483
-<!-- {"label":"§ 483","id":"NOR12020625","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 483","id":"NOR40106068","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 483.
 (1) In der mündlichen Verhandlung dürfen die Berufungsanträge ohne Einwilligung des Gegners weder erweitert, noch durch andere ersetzt werden. Das Gleiche gilt von den in der Berufungsschrift angegebenen Berufungsgründen.
@@ -3597,7 +3609,7 @@ Das Berufungsgericht hat auf Antrag noch vor Entscheidung über die Berufung dur
 Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandeln und mit Berücksichtigung des in der Berufungsschrift und einer etwa erstatteten Berufungsbeantwortung Vorgebrachten zu entscheiden. Ob ein neues Vorbringen (§. 482 Absatz 2) als zugestanden oder als bestritten anzusehen sei, hat das Berufungsgericht unter Berücksichtigung des angefochtenen Urtheiles und aller sonstigen Processacten erster und zweiter Instanz zu entscheiden.
 
 ## § 492
-<!-- {"label":"§ 492","id":"NOR12039817","since":"1998-01-01"} -->
+<!-- {"label":"§ 492","id":"NOR12020635","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 §. 492.
 (1) Die Parteien können auf die Anordnung einer Tagsatzung zur mündlichen Verhandlung über die Berufung verzichten. Hat weder der Berufungswerber in der Berufungsschrift noch der Berufungsgegner in der gemäß § 468 Abs. 2 zur Erstattung der Berufungsbeantwortung oder in der gemäß § 473a Abs. 2 zur Erstattung eines Schriftsatzes offenstehenden Frist die Anberaumung einer mündlichen Berufungsverhandlung ausdrücklich beantragt, so wird angenommen, daß die Parteien auf die Anordnung einer Tagsatzung zur mündlichen Berufungsverhandlung verzichtet haben.
@@ -3658,7 +3670,7 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 (4) Das Gleiche gilt, wenn das Berufungsgericht das Urtheil, durch welches eine Wiederaufnahmsklage als unzulässig erkannt wurde, abändert und die Verhandlung in erster Instanz auf die Frage der Zulässigkeit der Wiederaufnahme des Verfahrens beschränkt war.
 
 ## § 500
-<!-- {"label":"§ 500","id":"NOR40022196","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 500","id":"NOR40106069","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 500. (1) Das Urteil oder der Beschluß des Berufungsgerichts, wodurch die Berufung erledigt wird, ist den Parteien stets in schriftlicher Ausfertigung zuzustellen.
 (2) Das Berufungsgericht hat in seinem Urteil auszusprechen,
@@ -3677,13 +3689,13 @@ zutrifft;
 § 500a. In der Ausfertigung seiner Entscheidung kann das Berufungsgericht die Wiedergabe des Parteivorbringens und der tatsächlichen Entscheidungsgrundlagen auf das beschränken, was zum Verständnis seiner Rechtsausführungen erforderlich ist. Soweit das Berufungsgericht die Rechtsmittelausführungen für nicht stichhältig, hingegen die damit bekämpften Entscheidungsgründe des angefochtenen Urteils für zutreffend erachtet, kann es sich unter Hinweis auf deren Richtigkeit mit einer kurzen Begründung seiner Beurteilung begnügen. Der § 417a ist nicht anzuwenden.
 
 ## § 501
-<!-- {"label":"§ 501","id":"NOR40022197","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 501","id":"NOR40106070","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 501. (1) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 2 000 Euro nicht übersteigt, so kann das Urteil nur wegen Nichtigkeit und wegen einer ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung der Sache angefochten werden; der § 473a ist nicht anzuwenden. Eine mündliche Verhandlung über die Berufung ist nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40057889","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 502","id":"NOR40106071","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
@@ -3716,7 +3728,7 @@ Die Revision kann nur aus einem der folgenden Gründe begehrt werden:
 (2) Neue thatsächliche Behauptungen oder Beweise können in der Revisionsinstanz nur zur Unterstützung oder Bekämpfung der Behauptung vorgebracht werden, dass das Urtheil des Berufungsgerichtes wegen eines der im §. 477 bezeichneten Mängel nichtig sei, oder dass das Berufungsverfahren an einem Mangel leide, welcher die erschöpfende Erörterung und gründliche Beurtheilung der Streitsache zu hindern vermochte.
 
 ## § 505
-<!-- {"label":"§ 505","id":"NOR40022199","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 505","id":"NOR40106072","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Erhebung der Revision.
 §. 505.
@@ -3772,7 +3784,7 @@ Erhebung der Revision.
 (4) Ordentliche Revisionen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind, hat das Berufungsgericht zurückzuweisen, wenn das Prozeßgericht erster Instanz dies noch nicht getan hat; dies vorbehaltlich des § 508.
 
 ## § 508
-<!-- {"label":"§ 508","id":"NOR40057890","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 508","id":"NOR40106073","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1 und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
 (2) Der Antrag nach Abs. 1 verbunden mit der ordentlichen Revision ist beim Prozeßgericht erster Instanz binnen vier Wochen einzubringen; die Frist beginnt mit der Zustellung des Berufungserkenntnisses zu laufen; sie kann nicht verlängert werden. Die §§ 464 Abs. 3 und 507 Abs. 6 sind sinngemäß anzuwenden.
@@ -3841,7 +3853,7 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
 ## § 517
-<!-- {"label":"§ 517","id":"NOR40057891","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 517","id":"NOR40106074","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 517.
 (1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 2 000 Euro, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
@@ -3854,7 +3866,7 @@ In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Bes
 (2) Abs. 1 gilt nicht für die im § 502 Abs. 5 Z 3 bezeichneten Streitigkeiten.
 
 ## § 518
-<!-- {"label":"§ 518","id":"NOR40022202","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 518","id":"NOR40106075","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 §. 518.
 (1) Im Verfahren über Klagen wegen Störung des Besitzstandes (§. 454) kann nur gegen Beschlüsse, durch welche die Einleitung oder Fortsetzung des Verfahrens über die Klage verweigert wird, und gegen den Endbeschluss Recurs ergriffen werden. Der § 461 Abs. 2 gilt sinngemäß.
@@ -3933,7 +3945,7 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet; § 528 Abs. 2 Z 1a, Abs. 2a und 3 gilt nicht.
 
 ## § 528
-<!-- {"label":"§ 528","id":"NOR40046910","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 528","id":"NOR40106076","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,
