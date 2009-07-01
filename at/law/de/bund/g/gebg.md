@@ -78,10 +78,10 @@ language_status: "official"
 § 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40025078","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40105808","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 11. (1) Die Gebührenschuld entsteht
-- 1. bei Eingaben, Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
+- 1. bei Ansuchen um Erteilung und Ausfolgung eines Aufenthaltstitels (§ 14 Tarifpost 8 Abs. 5) mit Überreichung, bei den übrigen Eingaben sowie bei Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
 - 2. bei amtlichen Ausfertigungen mit deren Hinausgabe (Aushändigung, Übersendung);
 - 3. bei Amtshandlungen mit deren Beginn;
 - 4. bei Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 im Zeitpunkt der Unterzeichnung;
@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40105809","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40105810","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
