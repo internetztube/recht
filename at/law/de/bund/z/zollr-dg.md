@@ -586,12 +586,12 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 (3) Wird der Antrag auf Erteilung eines Präferenznachweises erst nach Ausfuhr der Ware, auf die sich dieser Nachweis bezieht, gestellt, so kann das mit der Sache befaßte Zollamt den Antrag an ein anderes dem Wohnsitz (Sitz) des Ausführers oder der Betriebsstätte, aus der die ausgeführte Ware stammt, nähergelegenes sachlich zuständiges Zollamt weiterleiten, sofern dies zur Vereinfachung oder Beschleunigung des Verfahrens zweckdienlich ist und nicht überwiegende Interessen des Antragstellers entgegenstehen. Der Antragsteller ist von der Weiterleitung zu verständigen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40072387","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 54a","id":"NOR40105954","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Zu Art. 61 ZK
+**Zu Art. 61 ZK**
 § 54a. (1) Soweit der Inhalt der schriftlich oder mit Mitteln der Datenverarbeitung abgegebenen Anmeldung nicht bereits durch die Durchführungsbestimmungen zum Zollkodex festgelegt ist, hat der Bundesminister für Finanzen diese Festlegung mit Verordnung zu treffen; dabei hat er auch die für eine automationsunterstützte Bearbeitung notwendigen Codes zu bestimmen.
-(2) Zur Bezeichnung von am Zollverfahren beteiligten Personen (Anmelder, Versender, Empfänger, Aussteller von Unterlagen u.a.) können Zollbeteiligten-Identifikationsnummern (TIN – Trader-Identifikations-Nummer) festgelegt werden. Die Zollverwaltung hat über die festgelegten Zollbeteiligten-Identifikationsnummern eine Datenbank zu führen.
-(3) Jeder, der eine Zollbeteiligten-Identifikationsnummer im Zollverfahren benötigt, kann im Rahmen eines zugelassenen Informatikverfahrens nach § 55 beantragen, dass eine solche Nummer für ihn oder für eine andere am Zollverfahren beteiligte Person bekannt gegeben wird. Der Antrag hat Name/Firma und Anschrift der Person zu enthalten, deren Nummer bekanntgegeben werden soll. Über die Zollbeteiligten-Identifikationsnummer ist dem Antragsteller eine Bestätigung zu erteilen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
 (4) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
 
 ## § 55
