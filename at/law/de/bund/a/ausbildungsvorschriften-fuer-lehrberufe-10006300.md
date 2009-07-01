@@ -137,7 +137,7 @@ Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Ab
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40065340","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR12072637","since":"1980-01-01","amended_by":"BGBl. Nr. 15/1980"} -->
 
 Anlage 3
 ------------
@@ -201,7 +201,7 @@ Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in de
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40065341","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR12073805","since":"1984-04-28","amended_by":"BGBl. Nr. 161/1984"} -->
 
 Anlage 6
 ------------
@@ -375,7 +375,7 @@ Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Ab
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40065343","since":"2005-04-01"} -->
+<!-- {"label":"Anl. 9","id":"NOR12072640","since":"1980-01-01","amended_by":"BGBl. Nr. 15/1980"} -->
 
 Anlage 9
 ------------
@@ -421,75 +421,6 @@ Maurerarbeiten !
 Herstellen von Waagrissen, Aufstichen und Gefällen
 --------------------------------------------------------------------
 Einteilen und Auswinkeln
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
-Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
-**Verhältniszahlen**
-**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-
-## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40065344","since":"2005-04-01"} -->
-
-Anlage 10
--------------
-Ausbildungsvorschriften
-für den Lehrberuf Porzellanmaler
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Arbeitsbehelfe und Materialien
---------------------------------------------------------------------
-Naturstudien in Bleistiftzeichnung und ! -
-Aquarellmalerei !
---------------------------------------------------------------------
-- !Freihandzeichnen und Aquarellieren nach
-!Entwürfen
---------------------------------------------------------------------
-Verteilen von Mustern auf gegebene Flächen
---------------------------------------------------------------------
-Aufbereiten von !Aufbereiten von Edelmetallpräparaten
-Farben !
-----------------------!---------------------------------------------
-Malen einfacher Dekore!Malen mittel- !Malen schwieriger
-!schwieriger Dekore !Dekore
-----------------------!---------------------------------------------
-- !Zentrieren und Rändern von Werkstücken
-----------------------!---------------------------------------------
-- !Staffieren
-----------------------!---------------------------------------------
-- !Federzeichnen
-----------------------!---------------------------------------------
-- !Malen von Schriften
-----------------------!---------------------------------------------
-- !Fondstuppen
-----------------------!---------------------------------------------
-- ! - !Linieren und Bändern
-! !von Werkstücken
-----------------------!----------------------!----------------------
-- ! - !Polieren und Gravieren
-! !der aufgeschmolzenen
-! !Edelmetalle
-----------------------!----------------------!----------------------
-- ! - !Figurale, Landschafts-
-! !und Tiermalerei
-----------------------!----------------------!----------------------
-- ! - !Malen im Ensemble
----------------------------------------------!----------------------
-Grundkenntnisse der wichtigsten Farboxyde ! -
-und Edelmetallpräparate !
---------------------------------------------------------------------
-Kenntnis des Einbrennens, der Muffelöfen, des Setzens und Ausnehmens
 --------------------------------------------------------------------
 Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
 Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
