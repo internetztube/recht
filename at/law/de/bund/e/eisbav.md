@@ -301,7 +301,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (6) Sind Maßnahmen gemäß Abs. 2 bis 5 nicht möglich, so darf die Fahrt eines Schienenfahrzeuges erst nach Räumung des Gefahrenraumes des Gleises zugelassen werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40086135","since":"2006-12-30","amended_by":"BGBl. II Nr. 536/2006"} -->
+<!-- {"label":"§ 26a","id":"NOR40107225","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
 
 **Sicherungsmaßnahmen im Tunnel**
 § 26a. (1) Bei der Festlegung von Sicherungsmaßnahmen für Bauarbeiten im Tunnel müssen Arbeitgeber sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder die Gleise im Tunnel vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt sind.
@@ -315,6 +315,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (7) Bei Arbeiten im Tunnel im Arbeitskorb im Bereich der Tunneldecke
 - a) ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Arbeiten rechtzeitig einstellen können und
 - b) ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 80 km/h zu beschränken.
+(8) In zweigleisigen Tunneln, in denen zwischen der Gleisachse des Betriebsgleises und der Tunnelwand neben dem Arbeitsgleis ein Abstand von mindestens 7,0 m vorhanden ist, ist abweichend von Abs. 5 lit. a und Abs. 7 lit. b die Geschwindigkeit für Schienenfahrzeuge auf höchstens 100 km/h zu beschränken.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR40091414","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
@@ -538,7 +539,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (4) Führerstände von Triebfahrzeugen und Steuerwagen müssen so gebaut sein, dass sie im Notfall rasch verlassen werden können.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40091417","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 48","id":"NOR40107226","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
 
 **8. Abschnitt**
 **Nachweis der Fachkenntnisse**
@@ -546,11 +547,11 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 48. (1) Zusätzlich zu den in § 2 der Fachkenntnisnachweis-Verordnung genannten Tätigkeiten dürfen Arbeitgeber mit nachfolgenden Arbeiten nur Arbeitnehmer beschäftigen, die die entsprechenden Fachkenntnisse durch ein Zeugnis gemäß § 4 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, nachweisen:
 - 1. Arbeiten als Sicherungsposten (§ 30),
 - 2. Arbeiten als Sicherungsaufsicht (§ 27),
-- 3. Arbeiten als Betriebsleiter auf Anschlussbahnen (§ 7 Z 1 und Z 2 sowie § 21 Abs. 1 und Abs. 5 des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957).
+- 3. Arbeiten als Betriebsleiter (§ 21 des Eisenbahngesetzes 1957, BGBl. Nr. 60).
 (2) Die Ausnahme des § 3 Abs. 3 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gilt nicht für die unter Abs. 1 angeführten Arbeiten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40091418","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 49","id":"NOR40107227","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
 
 **Fachkenntnisausbildung**
 § 49. Die Ausbildung für die unter § 48 angeführten Arbeiten muss je nach Ausbildungsgebiet mindestens die nachfolgend angeführte Gesamtzahl an Unterrichtseinheiten (einschließlich praktischer Übungen) umfassen:
@@ -558,7 +559,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 24 Unterrichtseinheiten (Anhang 1),
 - 2. Arbeiten als Sicherungsaufsicht: mindestens
 24 Unterrichtseinheiten (Anhang 2),
-- 3. Arbeiten als Betriebsleiter auf Anschlussbahnen: mindestens 28 Unterrichtseinheiten (Anhang 3).
+- 3. Arbeiten als Betriebsleiter: mindestens 28 Unterrichtseinheiten (Anhang 3).
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40091419","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
@@ -573,7 +574,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 51. Die Bestimmungen des § 14 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gelten über die in § 14 Abs. 1 Z 1 der Fachkenntnisnachweis-Verordnung angeführten Ausbildungen hinaus auch für die in §§ 48 und 49 sowie Anhang 1 bis Anhang 3 dieser Verordnung angeführten Ausbildungen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40091421","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 52","id":"NOR40107228","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
 
 **9. Abschnitt**
 **Schlußbestimmungen**
@@ -595,7 +596,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (9) Die Bestimmungen der Abs. 5 bis Abs. 7 gelten nicht für Straßenbahnen.
 (10) Die Bestimmungen der §§ 43 Abs. 2, 44, 46 Abs. 2, Abs. 3, Abs. 7 und Abs. 11 sowie 47 Abs. 1 letzter Satz und Abs. 3 dieser Verordnung gelten nicht für Arbeitsmittel, für die vor dem 1. Juli 2005 die eisenbahnrechtliche Baugenehmigung gemäß § 36 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde.
 (11) Arbeitnehmer, die vor dem 1. Jänner 2008 nachweislich mit Arbeiten gemäß § 48 Z 1 und Z 2 in der Fassung der Verordnung BGBl. II Nr. 281/2007 beschäftigt wurden, dürfen mit diesen Arbeiten uneingeschränkt ohne Nachweis der Fachkenntnisse weiter beschäftigt werden. Dies gilt jeweils auch im Falle eines Wechsels des Arbeitgebers.
-(12) Bescheide zur Bestellung von Betriebsleitern gemäß § 48 Z 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007, die vor dem 1. Jänner 2008 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
+(12) Bescheide zur Bestellung von Betriebsleitern von Anschlussbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007, die vor dem 1. Jänner 2008 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung. Bescheide zur Bestellung von Betriebsleitern von Hauptbahnen, Nebenbahnen und Straßenbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 208/2009, die vor dem 1. Jänner 2010 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40091422","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
@@ -632,29 +633,13 @@ Zulassungsvoraussetzung gemäß § 50 ist der Fachkenntnisnachweis gemäß § 48
 | Gesamtzahl der Unterrichtseinheiten | 24 UE |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40091425","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"Anl. 3","id":"NOR40107229","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
 
-Anhang 3
-Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 3
-BETRIEBSLEITER ANSCHLUSSBAHN
-____________________________________________________________________
-Ausbildungsinhalte Unterrichtseinheiten
-____________________________________________________________________
-Arbeitnehmerschutzvorschriften für
-Anschlussbahnen (Grundzüge des ASchG,
-Eisenbahn-ArbeitnehmerInnenschutzverordnung, 4 UE
-Betriebsvorschrift für Anschlussbahnen,
-Unfalluntersuchung)
-____________________________________________________________________
-Eisenbahnbetrieb auf Anschlussbahnen
-(Betriebsführung, Baustellen, Umschlag, 12 UE
-Ausbildung und Einsatz der
-Betriebsbediensteten)
-____________________________________________________________________
-Eisenbahntechnik für Anschlussbahnen
-(Bautechnik, Maschinentechnik einschließlich 12 UE
-Fahrzeugtechnik, Elektrotechnik,
-Instandhaltung)
-____________________________________________________________________
-Gesamtzahl der Unterrichtseinheiten 28 UE
-____________________________________________________________________
+**Anhang 3**
+**Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 3**
+**BETRIEBSLEITER**
+| Ausbildungsinhalte | Unterrichtseinheiten |
+| Arbeitnehmerschutzvorschriften für Eisenbahnunternehmen (Grundsätze des ASchG, Eisenbahn-ArbeitnehmerInnenschutzverordnung, Unfalluntersuchung) | 4 UE |
+| betriebliche Angelegenheiten des Arbeitnehmerschutzes bei Eisenbahnen (Betriebsführung, Baustellen, Umschlag, Ausbildung und Einsatz der Betriebsbediensteten) | 12 UE |
+| technische Angelegenheiten des Arbeitnehmerschutzes bei Eisenbahnen (Bautechnik, Maschinentechnik einschließlich Fahrzeugtechnik, Elektrotechnik, Instandhaltung) | 12 UE |
+| Gesamtzahl der Unterrichtseinheiten | 28 UE“ |
