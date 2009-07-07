@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40101504","since":"2008-09-05","amended_by":"BGBl. II Nr. 313/2008"} -->
+<!-- {"label":"Art. 1","id":"NOR40108333","since":"2009-07-07","amended_by":"BGBl. II Nr. 213/2009"} -->
 
 - 1. im Burgenland:
 Ambulantes Betreuungsangebot
@@ -30,43 +30,44 @@ Zentrum für seelische Gesundheit Oberwart
 Wienerstraße 40
 7400 Oberwart
 - 2. in Kärnten:
-Ambulantes Betreuungsangebot
-Arbeitsvereinigung der Sozialhilfeverbände (AvS) Psychosoziales Beratungszentrum
-Fischlstraße 40
-9021 Klagenfurt
-Arbeitsvereinigung der Sozialhilfeverbände (AvS)
-Psychosozialer Dienst
-Bräuhausgasse 23
-9300 St. Veit/Glan
-Arbeitsvereinigung der Sozialhilfeverbände (AvS)
-Psychosozialer Dienst - Roots
-Gerbergasse 6/3
-9500 Villach
-Drogenambulanz/Beratungsstelle Viva
-Magistrat Klagenfurt
-Rudolfsbahngürtel 30
-9020 Klagenfurt
-Oikos
-Verein für Suchtkranke - Beratungsstelle
-Pischeldorferstraße 7
-9020 Klagenfurt
-Stationäres Betreuungsangebot
-Landeskrankenhaus Klagenfurt
-Abteilung für Neurologie und Psychiatrie des Kindes- und Jugendalters
-St. Veiter-Straße 47
-9020 Klagenfurt
-Landeskrankenhaus Klagenfurt
-Zentrum für seelische Gesundheit
-St. Veiter-Straße 47
-9026 Klagenfurt
-Landeskrankenhaus Villach
-Neurologie und Psychosomatik
-Nikolaigasse 43
-9500 Villach
-Oikos
-Verein für Suchtkranke „Haus 90“
-Wörthersee Süduferstraße 90
-9027 Klagenfurt-Viktring
+| Ambulantes Betreuungsangebot |
+| Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
+| Psychosoziales Beratungszentrum |
+| Fischlstraße 40 |
+| 9021 Klagenfurt |
+| Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
+| Psychosozialer Dienst |
+| Bräuhausgasse 23 |
+| 9300 St. Veit/Glan |
+| Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
+| Psychosozialer Dienst - Roots |
+| Gerbergasse 6/3 |
+| 9500 Villach |
+| Drogenambulanz/Beratungsstelle Viva |
+| Magistrat Klagenfurt |
+| Rudolfsbahngürtel 30 |
+| 9020 Klagenfurt |
+| Oikos |
+| Verein für Suchtkranke - Beratungsstelle |
+| Pischeldorferstraße 7 |
+| 9020 Klagenfurt |
+| Stationäres Betreuungsangebot |
+| Landeskrankenhaus Klagenfurt |
+| Abteilung für Neurologie und Psychiatrie des Kindes- und Jugendalters |
+| St. Veiter-Straße 47 |
+| 9020 Klagenfurt |
+| Landeskrankenhaus Klagenfurt |
+| Abteilung für Psychiatrie und Psychotherapie |
+| St. Veiter-Straße 47 |
+| 9026 Klagenfurt |
+| Landeskrankenhaus Villach |
+| Neurologie und Psychosomatik |
+| Nikolaigasse 43 |
+| 9500 Villach |
+| Oikos |
+| Verein für Suchtkranke „Haus 90“ |
+| Wörthersee Süduferstraße 90 |
+| 9027 Klagenfurt-Viktring |
 - 3. in Niederösterreich:
 Ambulantes Betreuungsangebot
 Niederösterreichische Suchtberatung
@@ -239,31 +240,33 @@ Abteilung für Abhängigkeitserkrankungen
 Wagner Jauregg-Platz 13
 8053 Graz
 - 7. in Tirol:
-Ambulantes Betreuungsangebot
-Ambulante Suchtpräventionsstelle der Innsbrucker Soziale Dienste GmbH
-Bürgergarten
-Ing.-Etzel-Straße 5/3. St. 6020 Innsbruck
-Drogenberatungsstelle des Jugendzentrums Z 6
-Dreiheiligenstraße 9
-6020 Innsbruck
-Universitätsklinik für Psychiatrie Innsbruck
-Ambulanz für Abhängigkeitserkrankungen
-(Drogenambulanz)
-Innrain 66a
-6020 Innsbruck
-Verein B.I.T. – Begleitung, Integration, Toleranz Verein zur Hilfe der Suchtkranken und deren Eltern Kirchgasse 6
-6111 Volders
-Stationäres Betreuungsangebot
-Haus am Seespitz
-Kurzzeittherapie für Drogenabhängige
-6212 Maurach Nr. 124
-Psychiatrisches Krankenhaus des Landes Tirol
-Drogenentzugsstation B3
-Thurnfeldgasse 14
-6060 Hall in Tirol
-Verein K.I.T.
-Schlinglberg 10
-6130 Schwaz
+| Ambulantes Betreuungsangebot |
+| Ambulante Suchtpräventionsstelle der |
+| Innsbrucker Soziale Dienste GmbH |
+| Bürgergarten |
+| Ing.-Etzel-Straße 5/3. St. |
+| 6020 Innsbruck |
+| Drogenberatungsstelle des |
+| Jugendzentrums Z 6 |
+| Dreiheiligenstraße 9 |
+| 6020 Innsbruck |
+| Universitätsklinik für Psychiatrie Innsbruck |
+| Ambulanz für Abhängigkeitserkrankungen |
+| (Drogenambulanz) |
+| Innrain 66a |
+| 6020 Innsbruck |
+| Verein B.I.T. – Begleitung, Integration, Toleranz |
+| Verein zur Hilfe der Suchtkranken und deren Eltern |
+| Kirchgasse 6 |
+| 6111 Volders |
+| Stationäres Betreuungsangebot |
+| Haus am Seespitz |
+| Kurzzeittherapie für Drogenabhängige |
+| 6212 Maurach Nr. 124 |
+| Psychiatrisches Krankenhaus des Landes Tirol |
+| Drogenentzugsstation B3 |
+| Thurnfeldgasse 14 |
+| 6060 Hall in Tirol |
 - 8. in Vorarlberg:
 Ambulantes Betreuungsangebot
 Clean Bludenz
@@ -292,64 +295,82 @@ der Stiftung Maria Ebene
 Herrengasse 41
 6812 Meiningen
 - 9. in Wien:
-Ambulantes Betreuungsangebot
-Allgemeines Krankenhaus der Stadt Wien - Universitätsklinik für Psychiatrie
-Klinische Abteilung für Allgemeine Psychiatrie
-Drogenambulanz
-Währinger Gürtel 18-20
-1090 Wien
-B.A.S.I.S. – Verein zur Vernetzung psychosozialer Berufsgruppen
-Radetzkystraße 31/1/8b
-1030 Wien
-Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Wien
-Hermanngasse 12
-1070 Wien
-Kolping Österreich – Drogenberatungsstelle
-für Kinder und Jugendliche
-Paulanergasse 11
-1040 Wien
-Kriseninterventionszentrum Wien
-Lazarettgasse 14A, Ebene 02
-1090 Wien
-P.A.S.S. – Hilfe bei Suchtproblemen
-Lerchenfelder Straße 144-146/3
-1080 Wien
-Sucht- und Drogenkoordination Wien
-gemeinnützige GmbH
-Ambulatorium für Suchtkranke
-Modecenterstraße 16/Döblerhofstraße 10A
-1030 Wien
-Sucht- und Drogenkoordination Wien
-gemeinnützige GmbH
-Institut für Suchtdiagnostik
-Modecenterstraße 16
-1030 Wien
-Sucht- und Drogenkoordination Wien
-gemeinnützige GmbH
-Spitalsverbindungsdienst Contact
-Modecenterstraße 16/Döblerhofstraße 10A
-1030 Wien
-Verein Dialog – Beratungsstelle Hegelgasse
-Hegelgasse 8/3/11
-1010 Wien
-Verein Wiener Sozialprojekte
-Rotenmühlgasse 26
-1120 Wien
-Stationäres Betreuungsangebot
-Allgemeines Krankenhaus der Stadt Wien - Universitätsklinik für Psychiatrie
-Klinische Abteilung für Allgemeine Psychiatrie
-Intensivstation 4C
-Währinger Gürtel 18-20
-1090 Wien
-Anton-Proksch-Institut Klinikum
-Abteilung V - Drogenabteilung
-Entzugsstation und Kurzzeittherapie
-Breitenfurter Straße 517
-1230 Wien
-Drogeninstitut des Sozialmedizinischen Zentrums Baumgartner Höhe – Otto Wagner Spital mit Pflegezentrum Baumgartner Höhe 1
-1140 Wien
-SHH Schweizer Haus Hadersdorf
-Evangelisches Haus Hadersdorf - WOBES
-Mauerbachstraße 34
-1140 Wien“
+| Ambulantes Betreuungsangebot |
+| Allgemeines Krankenhaus der Stadt Wien - |
+| Universitätsklinik für Psychiatrie |
+| Klinische Abteilung für Allgemeine Psychiatrie |
+| Drogenambulanz |
+| Währinger Gürtel 18-20 |
+| 1090 Wien |
+| B.A.S.I.S. – Verein zur Vernetzung psychosozialer Berufsgruppen |
+| Radetzkystraße 31/1/8b |
+| 1030 Wien |
+| Grüner Kreis – Ambulantes Beratungs- und |
+| Betreuungszentrum Wien |
+| Hermanngasse 12 |
+| 1070 Wien |
+| Kolping Österreich - Drogenberatungsstelle |
+| für Kinder und Jugendliche |
+| Paulanergasse 11 |
+| 1040 Wien |
+| Kriseninterventionszentrum Wien |
+| Lazarettgasse 14A, Ebene 02 |
+| 1090 Wien |
+| P.A.S.S. – Hilfe bei Suchtproblemen |
+| Lerchenfelder Straße 144-146/3 |
+| 1080 Wien |
+| Sucht- und Drogenkoordination Wien |
+| gemeinnützige GmbH |
+| Ambulatorium für Suchtkranke |
+| Modecenterstraße 16/Döblerhofstraße 10A |
+| 1030 Wien |
+| Sucht- und Drogenkoordination Wien |
+| gemeinnützige GmbH |
+| Institut für Suchtdiagnostik |
+| Modecenterstraße 16 |
+| 1030 Wien |
+| Sucht- und Drogenkoordination Wien |
+| gemeinnützige GmbH |
+| Spitalsverbindungsdienst Contact |
+| Modecenterstraße 16/Döblerhofstraße 10A |
+| 1030 Wien |
+| Verein Dialog |
+| Integrative Suchtberatung (BBZ) |
+| Wassermanngasse 7 |
+| 1210 Wien |
+| Verein Dialog |
+| Integrative Suchtberatung (D10) |
+| Gudrunstraße 184/3 |
+| 1100 Wien |
+| Verein Dialog |
+| Integrative Suchtberatung (Hega) |
+| Hegelgasse 8 |
+| 1010 Wien |
+| Verein Dialog |
+| Sucht und Beschäftigung (NoP) |
+| Gudrunstraße 184/2 |
+| 1100 Wien |
+| Verein Wiener Sozialprojekte |
+| Rotenmühlgasse 26 |
+| 1120 Wien |
+| Stationäres Betreuungsangebot |
+| Allgemeines Krankenhaus der Stadt Wien - |
+| Universitätsklinik für Psychiatrie |
+| Klinische Abteilung für Allgemeine Psychiatrie |
+| Intensivstation 4C |
+| Währinger Gürtel 18-20 |
+| 1090 Wien |
+| Anton-Proksch-Institut Klinikum |
+| Abteilung V - Drogenabteilung |
+| Entzugsstation und Kurzzeittherapie |
+| Breitenfurter Straße 517 |
+| 1230 Wien |
+| Drogeninstitut des Sozialmedizinischen Zentrums |
+| Baumgartner Höhe – Otto Wagner Spital mit Pflegezentrum |
+| Baumgartner Höhe 1 |
+| 1140 Wien |
+| SHH Schweizer Haus Hadersdorf |
+| Evangelisches Haus Hadersdorf - WOBES |
+| Mauerbachstraße 34 |
+| 1140 Wien |
 Diese Kundmachung ersetzt die Kundmachung BGBl. II Nr. 379/1997, zuletzt geändert durch BGBl. II Nr. 344/2007.
