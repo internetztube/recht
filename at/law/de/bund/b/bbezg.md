@@ -13,13 +13,13 @@ language_status: "official"
 # Bundesbezügegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12016208","since":"1997-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40106521","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich**
-§ 1. (1) Den obersten Organen des Bundes und den Mitgliedern des Nationalrates und des Bundesrates sowie den von Österreich entsandten Mitgliedern des Europäischen Parlaments gebühren Bezüge nach diesem Bundesgesetz.
+§ 1. (1) Den obersten Organen des Bundes und den Mitgliedern des Nationalrates und des Bundesrates gebühren Bezüge nach diesem Bundesgesetz.
 (2) Oberste Organe des Bundes sind der Bundespräsident, die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident des Rechnungshofes und die Mitglieder der Volksanwaltschaft.
-(3) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als „Organe” bezeichnet.
+(3) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als „Organe“ bezeichnet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40024574","since":"2002-01-01","amended_by":"BGBl. I Nr. 119/2001"} -->
@@ -31,7 +31,7 @@ language_status: "official"
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40042204","since":"2003-07-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40106522","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
 
 **Höhe der Bezüge**
 § 3. (1) Die Bezüge betragen für
@@ -45,18 +45,18 @@ language_status: "official"
 - 6. den Präsidenten des Rechnungshofes 180%,
 - 7. einen Staatssekretär, der mit der Besorgung bestimmter Aufgaben betraut ist, 180%,
 - 8. den zweiten und den dritten Präsidenten des Nationalrates 170%,
-- 9. den Obmann eines Klubs des Nationalrates - wenn jedoch für den betreffenden Klub ein geschäftsführender Obmann bestellt ist, dann nur für diesen - 170%,
+- 9. den Obmann eines Klubs des Nationalrates – wenn jedoch für den betreffenden Klub ein geschäftsführender Obmann bestellt ist, dann nur für diesen – 170%,
 - 10. einen Staatssekretär, der nicht mit der Besorgung bestimmter Aufgaben betraut ist, 160%,
 - 11. ein Mitglied der Volksanwaltschaft 160%,
 - 12. ein Mitglied des Nationalrates 100%,
-- 13. ein von Österreich entsandtes Mitglied des Europäischen Parlaments 100%,
+(Anm.: Z 13 aufgehoben durch BGBl. I Nr. 60/2009)
 - 14. den Präsidenten des Bundesrates 100%,
 - 15. einen Stellvertreter des Vorsitzenden des Bundesrates 70%,
 - 16. einen Fraktionsvorsitzenden im Bundesrat 70%,
 - 17. ein Mitglied des Bundesrates 50%
 des Ausgangsbetrages nach § 2.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
-(3) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach dem Bezügegesetz, BGBl. Nr. 273/1972, nach den bezügerechtlichen Regelungen der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
+(3) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach dem Bezügegesetz, BGBl. Nr. 273/1972, nach den bezügerechtlichen Regelungen der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften oder des Europäischen Parlaments, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12016211","since":"1997-08-01"} -->
@@ -117,10 +117,9 @@ besteht.
 (3) Mit Einverständnis des Präsidenten des Bundesrates ist dessen Dienstwagen auch seinen Stellvertretern für Dienstfahrten in der Bundeshauptstadt zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12016217","since":"1997-08-01"} -->
+<!-- {"label":"§ 10","id":"NOR40106523","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
 
-**Vergütung der Aufwendungen von Mitgliedern des Nationalrates,**
-**des Bundesrates und des Europäischen Parlaments**
+**Vergütung der Aufwendungen von Mitgliedern des Nationalrates und des Bundesrates**
 § 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 6% des Ausgangsbetrages nach § 2 je Monat.
 (2) Für Mitglieder des Nationalrates und des Bundesrates, deren Wohnsitz vom Parlament so weit entfernt ist, daß die Anreise zum Parlament unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 3% des Ausgangsbetrages nach § 2 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
 (3) Nach der Angelobung des Mitgliedes ist mit Bescheid festzustellen, wie lange es nach den tatsächlichen Verkehrsverhältnissen im Durchschnitt zur Anreise von seinem Wohnsitz zum Parlament benötigt. An die Stelle des Wohnsitzes tritt der Ort des Mittelpunktes der politischen Tätigkeit des Mitgliedes, wenn es üblicherweise von diesem anreist.
@@ -132,9 +131,7 @@ für die An- und Rückreise. Von der Vergütung nach den Z 1 und 2 sind 10% als 
 (6) Die Aufwendungen im Sinne des Abs. 1 sind bei der Parlamentsdirektion spätestens drei Monate nach dem Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Nationalrates oder Bundesrates für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
 (7) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Nationalrates oder des Bundesrates hat derartige Änderungen anzuzeigen.
 (8) Für Mitglieder des Nationalrates oder des Bundesrates, die gleichzeitig Mitglieder der Parlamentarischen Versammlung des Europarates sind, erhöht sich der Betrag nach Abs. 1 um 6% des Ausgangsbetrages.
-(9) Die Abs. 1 bis 8 sind auf die Mitglieder des Europäischen Parlaments mit den Maßgaben anzuwenden, daß
-- 1. die Obergrenze der Vergütung lediglich nach Abs. 1 und nicht auch nach Abs. 2 zu bemessen ist und
-- 2. die Vergütung ausschließlich für die in Ausübung des Mandates entstandenen Aufwendungen für Reisen zwischen dem Wohnsitz bzw. dem Ort des Mittelpunktes der politischen Tätigkeit und dem Parlament in Wien gebührt, soweit sie nicht von der Europäischen Union abgegolten werden.
+(9) (Anm.: aufgehoben durch BGBl. I Nr. 60/2009)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12016218","since":"1997-08-01"} -->
@@ -253,11 +250,11 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 § 19. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tag der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen dürfen frühestens mit dem Tag in Kraft gesetzt werden, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12016227","since":"1997-08-01"} -->
+<!-- {"label":"§ 20","id":"NOR40106524","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der Mitglieder des Nationalrates, des Bundesrates, des Europäischen Parlaments und der Volksanwaltschaft und des Präsidenten des Rechnungshofes sowie deren Hinterbliebenen der Präsident des Nationalrates,
+- 1. hinsichtlich der Mitglieder des Nationalrates, des Bundesrates, der Volksanwaltschaft und des Präsidenten des Rechnungshofes sowie deren Hinterbliebenen der Präsident des Nationalrates,
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
@@ -278,3 +275,9 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 142/2004**
 § 22. § 13 Abs. 1 letzter Satz gilt auch für jene Fälle, in denen ab dem 1. August 1997 ein Anrechnungsbetrag an die Pensionsversicherungsanstalt (die Pensionsversicherungsanstalt der Angestellten) überwiesen wurde. Der Anwendung des § 13 Abs. 1 letzter Satz steht die Rechtskraft bereits ergangener Entscheidungen nicht entgegen. In diesen Fällen sind die Anrechnungsbeträge auf Antrag von der Pensionsversicherungsanstalt mit dem Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG aufzuwerten und bis zum 31. März 2005 an die im § 13 Abs. 1 letzter Satz angeführten Versorgungseinrichtungen zu überweisen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40106526","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
+
+**Übergangsbestimmung für Mitglieder des Europäischen Parlaments**
+§ 23. Auf Mitglieder des Europäischen Parlaments, die vor dem Inkrafttreten des Abgeordnetenstatuts des Europäischen Parlaments diesem bereits angehörten und wiedergewählt wurden und dem Präsidenten des Europäischen Parlaments bis zum 13. August 2009 schriftlich erklärt haben, dass auf sie weiterhin die Bestimmungen dieses Bundesgesetzes anzuwenden sind, sind § 1 Abs. 1, § 3 Abs. 1 Z 13 und Abs. 3, die Überschrift zu § 10, § 10 Abs. 9 und § 20 Z 1 in der bis zum Ablauf des 13. Juli 2009 geltenden Fassung weiter anzuwenden.
