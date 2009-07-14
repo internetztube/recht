@@ -827,7 +827,7 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 § 49d. Die §§ 49e bis 49j sind auf Zeiträume anzuwenden, die nach dem Ablauf des 31. Juli 1997 liegen, § 49k ist auf Zeiträume anzuwenden, die nach dem im § 49k Abs. 6 genannten Zeitpunkt liegen.
 
 ## Art. 8 § 49e
-<!-- {"label":"Art. 8 § 49e","id":"NOR12016239","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 8 § 49e","id":"NOR40106520","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
 
 **Weiteranwendung der Bestimmungen über Ruhe- und Versorgungsbezüge kraft Gesetzes**
 § 49e. (1) Einen Anspruch auf Ruhebezug nach diesem Bundesgesetz können nur mehr Personen erwerben, die mit Ablauf des 31. Juli 1997
@@ -843,6 +843,7 @@ aufweisen.
   - b) Abschnitt II, wenn die Voraussetzungen für den Anfall eines Ruhe- oder Versorgungsbezuges erfüllt sind oder wenn es sich um die Anwendung des § 23j handelt, und
   - c) Abschnitt III, soweit er sich auf die anzuwendenden Bestimmungen der Abschnitte I und II bezieht.
 (5) Auf Personen nach den Abs. 1 bis 3 sind die §§ 12 und 23g und die Bestimmungen dieses Bundesgesetzes über Ruhe- und Versorgungsbezüge mit der Maßgabe anzuwenden, daß dem Pensionsbeitrag, dem allfälligen Ruhebezug und dem allfälligen Versorgungsbezug nicht die Bezüge (hinsichtlich des Pensionsbeitrages auch die Sonderzahlung) nach dem Bundesbezügegesetz zugrunde zu legen sind, sondern die Bezüge (hinsichtlich des Pensionsbeitrages auch die Sonderzahlung), auf die die betreffende Person jeweils nach diesem Bundesgesetz Anspruch hätte.
+(6) Auf Personen nach Abs. 1, die am 14. Juli 2009 als Mitglied des Europäischen Parlaments angelobt wurden, sind die Bestimmungen der Abs. 3 bis 5 für Zeiten ab dem 14. Juli 2009 nur anzuwenden, wenn sie dem Europäischen Parlament bereits vor dem 14. Juli 2009 angehörten und dem Präsidenten des Europäischen Parlaments bis zum 13. August 2009 schriftlich erklären, dass auf sie weiterhin diese Bestimmungen anzuwenden sind.
 
 ## Art. 8 § 49f
 <!-- {"label":"Art. 8 § 49f","id":"NOR12016240","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
