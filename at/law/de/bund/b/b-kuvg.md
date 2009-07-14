@@ -399,10 +399,10 @@ der Beitragsgrundlage.
 (2) Beiträge nach § 20d sind binnen 14 Tagen nach der Vorschreibung einzuzahlen. Für nicht rechtzeitig eingezahlte Beiträge gelten die Bestimmungen des Abs. 1.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12095488","since":"1967-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40106826","since":"2009-07-14","amended_by":"BGBl. I Nr. 61/2009"} -->
 
 **Abzug des Versichertenbeitrages**
-§ 24. Der auf den Versicherten entfallende Beitragsteil ist vom Dienstgeber monatlich von den Bezügen des Versicherten abzuziehen. Soweit die Beiträge des Versicherten auf diesem Wege nicht eingebracht werden können, belasten sie den Dienstgeber. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Bezugszahlung nicht mehr Beiträge abgezogen werden, als auf zwei Kalendermonate entfallen.
+§ 24. Der auf den Versicherten entfallende Beitragsteil ist vom Dienstgeber monatlich von den Bezügen des Versicherten abzuziehen. Abweichend davon haben die von Österreich entsandten Mitglieder des Europäischen Parlaments den auf den Versicherten entfallenden Beitragsteil an den Dienstgeber monatlich abzuführen. Soweit die Beiträge des Versicherten auf diesem Wege nicht eingebracht werden können, belasten sie den Dienstgeber. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Bezugszahlung nicht mehr Beiträge abgezogen werden, als auf zwei Kalendermonate entfallen.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40071322","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
