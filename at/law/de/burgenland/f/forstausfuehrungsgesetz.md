@@ -13,27 +13,27 @@ language_status: "official"
 # Burgenländisches Forstausführungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40009494","since":"1991-04-13","amended_by":"LGBl. Nr. 41/1991"} -->
+<!-- {"label":"§ 1","id":"LBG40009363","since":"2009-07-15","amended_by":"LGBl. Nr. 53/2009"} -->
 
 **1. Abschnitt**
 **Waldteilung**
 **§ 1**
 Die Teilung von Grundstücken, die zumindest teilweise die Benützungsart Wald aufweisen, ist nur gestattet, wenn
-- 1. die Waldflächen durch die Teilung nicht betroffen sind oder für die durch die Teilung betroffenen Waldflächen eine rechtskräftige unbefristete Rodungsbewilligung (§§ 17 und 18 Forstgesetz 1975) vorliegt;
+- 1. die Waldflächen durch die Teilung nicht betroffen sind oder für die durch die Teilung betroffenen Waldflächen eine rechtskräftige unbefristete Rodungsbewilligung (§§ 17 und 18 Forstgesetz 1975, BGBl. Nr. 440, zuletzt geändert durch das Gesetz BGBl. Nr. 55/2007) vorliegt;
 - 2. die Waldfläche auf den durch Teilung entstandenen Grundstücken ein Mindestmaß von 1 ha und eine durchschnittliche Mindestbreite von 50 m aufweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009495","since":"1991-04-13","amended_by":"LGBl. Nr. 41/1991"} -->
+<!-- {"label":"§ 2","id":"LBG40009364","since":"2009-07-15","amended_by":"LGBl. Nr. 53/2009"} -->
 
 **§ 2**
 Die Behörde hat Ausnahmen von § 1 Z 2 zu bewilligen, wenn
 - 1. die aufzuteilenden Waldflächen mit angrenzenden Grundstücken, die zur Gänze die Benützungsart Wald aufweisen, vereinigt werden sollten;
 - 2. die aufzuteilenden Waldflächen mit angrenzenden Grundstücken, die teilweise die Benützungsart Wald aufweisen, vereinigt werden sollen und die Waldflächen nach der Teilung zweckmäßiger bewirtschaftet werden können als vorher;
-- 3. die aufzuteilende Waldfläche als Windschutzanlage im Sinne des § 2 Abs. 3 Forstgesetz 1975, BGBl. Nr. 440, in der Fassung des BGBl. Nr. 576/1987, anzusehen ist, diese gemeinsam mit einer im selben Eigentum befindlichen angrenzenden landwirtschaftlichen Grundfläche aufgeteilt werden soll und infolge der Teilung eine Beeinträchtigung der Schutzwirkung der Windschutzanlage (z. B. durch Errichtung von Durchfahrtswegen oder durch Bewirtschaftungsmaßnahmen) nicht zu erwarten ist. Zur Sicherung der Schutzwirkung ist die Vorschreibung von Bedingungen und Auflagen zulässig;
-- 4. es sich um die Abschreibung geringwertiger Trennstücke im Sinne des § 13 Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930 in der Fassung BGBl. Nr. 91/1976, handelt;
+- 3. die aufzuteilende Waldfläche als Windschutzanlage im Sinne des § 2 Abs. 3 Forstgesetz 1975 anzusehen ist, diese gemeinsam mit einer im selben Eigentum befindlichen angrenzenden landwirtschaftlichen Grundfläche aufgeteilt werden soll und infolge der Teilung eine Beeinträchtigung der Schutzwirkung der Windschutzanlage (z. B. durch Errichtung von Durchfahrtswegen oder durch Bewirtschaftungsmaßnahmen) nicht zu erwarten ist. Zur Sicherung der Schutzwirkung ist die Vorschreibung von Bedingungen und Auflagen zulässig;
+- 4. es sich um die Abschreibung geringwertiger Trennstücke im Sinne des § 13 Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, zuletzt geändert durch das Gesetz BGBl. I Nr. 100/2008, handelt;
 - 5. ohne die Grundstücksteilung Anlagen im öffentlichen Interesse, wie der umfassenden Landesverteidigung, des Eisenbahn-, Luft- und öffentlichen Straßenverkehrs, des Post- und Fernmeldewesens, des Bergbaues, des Energiewesens, der Seil- und Güterwege oder der Abfallwirtschaft überhaupt nicht oder nur mit einem unverhältnismäßig hohen Aufwand errichtet werden könnten;
 - 6. an einer Teilung ein öffentliches Interesse besteht, das die für die Walderhaltung und eine zweckmäßige Waldbewirtschaftung zu erwartenden Nachteile überwiegt. Als solches kommen die Agrarstrukturverbesserung oder das Siedlungswesen in Betracht;
-- 7. eine Vereinigung gemäß Z 1 oder 2 auf Grund vermessungs- oder grundbuchsrechtlicher Vorschriften (§§ 7a, 12 und 52 des Vermessungsgesetzes, BGBl. Nr. 306/1968 in der Fassung BGBl. Nr. 480/1980; § 5 des Allgemeinen Grundbuchsanlegungsgesetzes BGBl. Nr. 2/1930 in der Fassung BGBl. Nr. 306/1968) nicht möglich ist, eine zusammenhängende Bewirtschaftung dadurch jedoch nicht verhindert wird.
+- 7. eine Vereinigung gemäß Z 1 oder 2 auf Grund vermessungs- oder grundbuchsrechtlicher Vorschriften (§§ 7a, 12 und 52 des Vermessungsgesetzes, BGBl. Nr. 306/1968, zuletzt geändert durch das Gesetz BGBl. I Nr. 100/2008; § 5 des Allgemeinen Grundbuchsanlegungsgesetzes BGBl. Nr. 2/1930, zuletzt geändert durch das Gesetz BGBl. I Nr. 112/2003) nicht möglich ist, eine zusammenhängende Bewirtschaftung dadurch jedoch nicht verhindert wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12003095","since":"1987-09-17"} -->
@@ -76,16 +76,16 @@ Die Behörde hat die Errichtungsbewilligung zu erteilen, wenn
 - c) Nachbargrundstücke, die nicht zum Windschutzgebiet gehören, sowie die innerhalb und außerhalb des Windschutzgebietes liegenden Verkehrsanlagen durch Durchwurzelung, Beschattung oder Schneeverwehung nicht nachteilig beeinflußt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12003099","since":"1987-09-17"} -->
+<!-- {"label":"§ 7","id":"LBG40009365","since":"2009-07-15","amended_by":"LGBl. Nr. 53/2009"} -->
 
 **§ 7**
 (1) Nach Rechtskraft der Errichtungsbewilligung hat die Behörde eine Ausfertigung der zeichnerischen Darstellung gemäß § 4 Abs. 1 lit. a jener Ausfertigung dieser Bewilligung anzuschließen, die gemäß § 3 Abs. 2 des Forstgesetzes 1975 dem Vermessungsamt zu übermitteln ist.
 (2) Nach Rechtskraft der Errichtungsbewilligung kann mit der Errichtung der Windschutzanlage begonnen werden.
 (3) Die Grundeigentümer sind verpflichtet, die im Projekt ausgewiesenen Grundstücksteile für die Errichtung der Windschutzanlagen zur Verfügung zu stellen und das Nutzungsrecht an die Eigentümer der geschützten Flächen, Anlagen oder Objekte abzutreten. Hiefür steht den Grundeigentümern eine angemessene Entschädigung zu.
 (4) Die Höhe der Entschädigung ist, sofern hierüber kein Übereinkommen erzielt wird, auf Antrag von der Behörde mit Bescheid festzusetzen. Ein während dieses Verfahrens zustande kommendes Übereinkommen hat die Behörde zu beurkunden. Der Antrag gilt damit als zurückgezogen.
-(5) Bei der Ermittlung der Entschädigung sind die Vorschriften der §§ 4 bis 9 Abs. 1 des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, sinngemäß anzuwenden. Die Entschädigung ist von demjenigen zu leisten, dem das Nutzungsrecht abgetreten wurde.
+(5) Bei der Ermittlung der Entschädigung sind die Vorschriften der §§ 4 bis 9 Abs. 1 des Eisenbahn-Enteignungsentschädigungsgesetzes-EisbEG, BGBl. Nr. 71/1954, zuletzt geändert durch das Gesetz BGBl. I Nr. 112/2003, sinngemäß anzuwenden. Die Entschädigung ist von demjenigen zu leisten, dem das Nutzungsrecht abgetreten wurde.
 (6) Gegen den Entschädigungsbescheid ist kein Rechtsmittel zulässig. Es kann jedoch jede Partei innerhalb von sechs Monaten ab seiner Erlassung die Festsetzung der Entschädigung bei dem nach der örtlichen Lage der Windschutzanlage zuständigen Bezirksgericht beantragen, welches hierüber im Verfahren außer Streitsachen zu entscheiden hat. Mit der Einbringung des Antrages bei Gericht tritt der Entschädigungsbescheid außer Kraft. Wurde die Entschädigung in Form einer wiederkehrenden Leistung zuerkannt, kann jede der Parteien die Neufestsetzung durch das Bezirksgericht jederzeit beantragen. Die Entschädigung ist in diesem Fall neu festzusetzen, wenn sich die für die Bemessung maßgeblichen Umstände wesentlich geändert haben.
-(7) Für das gerichtliche Entschädigungsverfahren sind ebenfalls die Vorschriften des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, sinngemäß anzuwenden.
+(7) Für das gerichtliche Entschädigungsverfahren sind ebenfalls die Vorschriften des Eisenbahn-Enteignungsentschädigungsgesetzes-EisbEG sinngemäß anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12003100","since":"1987-09-17"} -->
@@ -119,12 +119,12 @@ Die Wiederbewaldung ist innerhalb des der Fällung folgenden Kalenderjahres durc
 Eine Windschutzanlage kann aufgelassen werden, wenn der volle Ertrag landwirtschaftlicher Grundstücke durch Windschäden nicht mehr gefährdet oder ein Schutz für Verkehrsanlagen, Siedlungsgebiete oder ähnliche Objekte nicht mehr notwendig ist und für die Windschutzanlage eine Rodungsbewilligung (§ 17 Forstgesetz 1975) erteilt wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12003104","since":"1987-09-17"} -->
+<!-- {"label":"§ 12","id":"LBG40009366","since":"2009-07-15","amended_by":"LGBl. Nr. 53/2009"} -->
 
 **3. Abschnitt**
 **Waldbrandbekämpfung**
 **§ 12**
-Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu verstehen, die als Wald im Sinne des Forstgesetzes 1975, als Windschutzanlage (§ 2 Abs. 3 Forstgesetz), als Neubewaldungsfläche (§ 4 Forstgesetz) oder als Gefährdungsbereich im Sinne des § 40 Abs. 1 Forstgesetz 1975 anzusehen ist, wenn das Feuer seinen Herd verlassen hat und geeignet ist, Schäden an forstlichem Bewuchs oder Forstproduktion zu verursachen.
+Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu verstehen, die als Wald im Sinne des Forstgesetzes 1975, als Windschutzanlage (§ 2 Abs. 3 Forstgesetz 1975), als Neubewaldungsfläche (§ 4 Forstgesetz 1975) oder als Gefährdungsbereich im Sinne des § 40 Abs. 1 Forstgesetz 1975 anzusehen ist, wenn das Feuer seinen Herd verlassen hat und geeignet ist, Schäden an forstlichem Bewuchs oder Forstproduktion zu verursachen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40009906","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
