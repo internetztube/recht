@@ -59,6 +59,17 @@ language_status: "official"
 
 § 4. Bei Bedarf können auf die nach diesem Bundesgesetz zu erwartenden Mittel Vorschüsse geleistet werden. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung sämtlicher Mittel zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40106821","since":"2009-07-16","amended_by":"BGBl. I Nr. 67/2009"} -->
+
+**Bereitstellung und Verwendung von Reserven des Fonds**
+§ 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 29 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
+(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
+(2a) Insoweit die in § 3 Z 4 lit. h vorgesehenen 3 Millionen Euro am Ende des Haushaltsjahres 2003 noch nicht in Anspruch genommen wurden, erhöht sich die in Abs. 1 normierte Obergrenze für die Rücklage und ist im Jahr 2004 der Erhöhungsbetrag der Rücklage für die Zwecke gemäß § 3 Z 4 lit. h zu verwenden.
+(2b) In den Jahren 2006 bis 2011 werden die Mittel zur Beschaffung von Einsatzgeräten der Feuerwehren gemäß § 3 Z 2 aus der Rücklage erforderlichenfalls um den Betrag erhöht, um den die Summe aus den Überweisungen des Bundes an die Länder aus der Feuerschutzsteuer in diesen Jahren auf Basis des Aufkommens in den Monaten Oktober des Vorjahres bis September des laufenden Jahres (§ 18 Abs. 3 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004 bzw. des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007) und aus den Anteilen gemäß § 3 Z 2 auf Basis der Aufkommen an Einkommensteuer und Körperschaftsteuer in den Monaten November des Vorjahres bis Oktober des laufenden Jahres den Betrag von 90 Millionen Euro in den Jahren 2006 bis 2008 bzw. von 93 Millionen Euro in den Jahren 2009 bis 2011 unterschreitet.
+(3) In den Jahren 2001 bis 2003 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
+(4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
+
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40094194","since":"2008-01-01","amended_by":"BGBl. I Nr. 103/2007"} -->
 
@@ -105,14 +116,3 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 <!-- {"label":"§ 8","id":"NOR40097798","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
 
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j und k ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-
-## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR40078156","since":"2006-06-22","amended_by":"BGBl. I Nr. 79/2006"} -->
-
-**Bereitstellung und Verwendung von Reserven des Fonds**
-§ 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 29 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
-(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
-(2a) Insoweit die in § 3 Z 4 lit. h vorgesehenen 3 Millionen Euro am Ende des Haushaltsjahres 2003 noch nicht in Anspruch genommen wurden, erhöht sich die in Abs. 1 normierte Obergrenze für die Rücklage und ist im Jahr 2004 der Erhöhungsbetrag der Rücklage für die Zwecke gemäß § 3 Z 4 lit. h zu verwenden.
-(2b) In den Jahren 2006 bis 2008 werden die Mittel zur Beschaffung von Einsatzgeräten der Feuerwehren gemäß § 3 Z 2 aus der Rücklage erforderlichenfalls um den Betrag erhöht, um den die Summe aus den Überweisungen des Bundes an die Länder aus der Feuerschutzsteuer in diesen Jahren auf Basis des Aufkommens in den Monaten Oktober des Vorjahres bis September des laufenden Jahres (§ 18 Abs. 3 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004) und aus den Anteilen gemäß § 3 Z 2 auf Basis der Aufkommen an Einkommensteuer und Körperschaftsteuer in den Monaten November des Vorjahres bis Oktober des laufenden Jahres den Betrag von 90 Millionen Euro unterschreitet.
-(3) In den Jahren 2001 bis 2003 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
-(4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
