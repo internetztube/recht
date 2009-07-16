@@ -153,11 +153,12 @@ Diese Aufzeichnungen sind zumindest fünf Jahre im Apothekenbetrieb aufzubewahre
 (4) Die Unterlagen im Sinne des Abs. 3 müssen sich im Betrieb des Importeurs oder desjenigen, für den die Ware bestimmt ist, befinden oder es muss durch vertragliche Vereinbarung sichergestellt sein, dass sie dem Bundesamt für Sicherheit im Gesundheitswesen über dessen Aufforderung unverzüglich zur Überprüfung vorgelegt werden können.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40027433","since":"2002-01-16"} -->
+<!-- {"label":"§ 8","id":"NOR40107311","since":"2009-07-16"} -->
 
 **Strafbestimmungen**
 § 8. (1) Wer Waren im Sinne des § 1 entgegen diesem Bundesgesetz in das österreichische Bundesgebiet einführt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 7 260 Euro zu bestrafen.
-(2) Die dem Täter oder Mitschuldigen gehörigen Waren, die den Gegenstand der strafbaren Handlung bilden, können für verfallen erklärt werden, wenn die Tat vorsätzlich begangen worden ist. Auf den Verfall dieser Waren kann auch selbständig erkannt werden, wenn keine bestimmte Person verfolgt oder bestraft werden kann.
+(2) Der Versuch ist strafbar.
+(3) Die dem Täter oder Mitschuldigen gehörigen Waren, die den Gegenstand der strafbaren Handlung bilden, können für verfallen erklärt werden, wenn die Tat vorsätzlich begangen worden ist. Auf den Verfall dieser Waren kann auch selbständig erkannt werden, wenn keine bestimmte Person verfolgt oder bestraft werden kann.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027434","since":"2002-01-16"} -->
