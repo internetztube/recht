@@ -68,7 +68,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40104858","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40107511","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -76,9 +76,8 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
   - a) Diejenigen natürlichen Personen, die nach dem Gesetz oder der Satzung zur Führung der Geschäfte und zur organschaftlichen Vertretung des Kredit- oder Finanzinstitutes nach außen vorgesehen sind;
   - b) bei Kreditgenossenschaften diejenigen natürlichen Personen, die vom Vorstand, dem Aufsichtsrat oder der Generalversammlung mit der Führung der Geschäfte betraut sowie als Geschäftsleiter namhaft gemacht wurden; zur Vertretung der Kreditgenossenschaft sind – unbeschadet einer Prokura (§ 48 HGB) oder Handlungsvollmacht (§ 54 HGB) – ausschließlich die Geschäftsleiter befugt; die Betrauung als Geschäftsleiter ist im Firmenbuch einzutragen;
   - c) bei Zweigstellen ausländischer Kredit- oder Finanzinstitute diejenigen natürlichen Personen, die zur Führung der Geschäfte und zur Vertretung der Zweigstelle nach außen vorgesehen sind;
-- 2. Beteiligung: das direkte oder indirekte Halten von mindestens 20 vH der Stimmrechte oder des Kapitals an einem anderen Unternehmen; dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht; werden weniger als 20 vH der Stimmrechte oder des Kapitals an einem anderen Unternehmen gehalten, liegt eine Beteiligung vor, wenn die Anteile dazu bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesem Unternehmen zu dienen;
-persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts sind stets an der Personengesellschaft beteiligt;
-- 3. Qualifizierte Beteiligung: das direkte oder indirekte Halten von wenigstens 10 vH des Kapitals oder der Stimmrechte an einem Unternehmen oder die Möglichkeit der Wahrnehmung eines maßgeblichen Einflusses auf seine Geschäftsführung; bei der Feststellung der Stimmrechte hinsichtlich § 4 Abs. 3 Z 5 und § 5 Abs. 1 Z 3 und bei der Feststellung der Stimmrechte hinsichtlich der §§ 20 bis 20b ist § 91 Abs. 1a bis Abs. 2a in Verbindung mit §§ 92 und 92a Abs. 2 und 3 Börsegesetz 1989 anzuwenden, wobei im Falle der §§ 20 bis 20b dieses Bundesgesetzes Stimmrechte oder Kapitalanteile, die Wertpapierfirmen oder Kreditinstitute infolge einer Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung im Sinne des § 1 Z 2 lit. f des WAG 2007 halten, nicht zu berücksichtigen sind, vorausgesetzt, diese Rechte werden nicht ausgeübt oder anderweitig benutzt, um in die Geschäftsführung des Emittenten einzugreifen, und werden innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert;
+- 2. Beteiligung: das direkte oder indirekte Halten von mindestens 20 vH der Stimmrechte oder des Kapitals an einem anderen Unternehmen; dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht; werden weniger als 20 vH der Stimmrechte oder des Kapitals an einem anderen Unternehmen gehalten, liegt eine Beteiligung vor, wenn die Anteile dazu bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesem Unternehmen zu dienen; persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts sind stets an der Personengesellschaft beteiligt;
+- 3. Qualifizierte Beteiligung: das direkte oder indirekte Halten von wenigstens 10 vH des Kapitals oder der Stimmrechte an einem Unternehmen oder die Möglichkeit der Wahrnehmung eines maßgeblichen Einflusses auf seine Geschäftsführung; bei der Feststellung der Stimmrechte hinsichtlich § 4 Abs. 3 Z 5 und § 5 Abs. 1 Z 3 und bei der Feststellung der Stimmrechte hinsichtlich der §§ 20 bis 20b und § 21 Abs. 1 Z 2 ist § 91 Abs. 1a bis Abs. 2a in Verbindung mit §§ 92 und 92a Abs. 2 und 3 Börsegesetz 1989 anzuwenden, wobei im Falle der §§ 20 bis 20b und § 21 Abs. 1 Z 2 dieses Bundesgesetzes Stimmrechte oder Kapitalanteile, die Wertpapierfirmen oder Kreditinstitute infolge einer Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung im Sinne des § 1 Z 2 lit. f des WAG 2007 halten, nicht zu berücksichtigen sind, vorausgesetzt, diese Rechte werden nicht ausgeübt oder anderweitig benutzt, um in die Geschäftsführung des Emittenten einzugreifen, und werden innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert;
 - 4. Satzung: entsprechend der Rechtsform des Unternehmens die Satzung, der Gesellschafts- oder der Genossenschaftsvertrag;
 - 5. Mitgliedstaat: jeder Staat, der dem Europäischen Wirtschaftsraum angehört;
 - 5a. Zentralstaat: der Bund und die Zentralregierungen der Mitgliedstaaten und Drittländer;
@@ -91,8 +90,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
   - c) für Märkte: der Mitgliedstaat, in dem der für den Handel zuständige Rechtsträger seinen satzungsmäßigen Sitz hat, oder, wenn dieser Rechtsträger gemäß dem für ihn geltenden Recht keinen satzungsmäßigen Sitz hat, der Mitgliedstaat, in dem sein Hauptverwaltungssitz liegt;
 - 7. Aufnahmemitgliedstaat: der Mitgliedstaat, in dem
   - a) ein Kreditinstitut oder
-  - b) ein Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG oder eine Wertpapierfirma im Sinne von Art. 4 Abs. 1 Z 1 der Richtlinie 2004/39/EG, die in einem anderen Mitgliedstaat zugelassen sind,
-eine Zweigstelle betreiben oder Dienstleistungen erbringen;
+  - b) ein Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG oder eine Wertpapierfirma im Sinne von Art. 4 Abs. 1 Z 1 der Richtlinie 2004/39/EG, die in einem anderen Mitgliedstaat zugelassen sind, eine Zweigstelle betreiben oder Dienstleistungen erbringen;
 - 8. Drittland: jeder Staat, der nicht dem Europäischen Wirtschaftsraum angehört;
 - 9. zuständige Behörden: diejenigen einzelstaatlichen Behörden in den Mitgliedstaaten, die auf Grund von Rechts- oder Verwaltungsvorschriften die Aufsichtsbefugnis über Kreditinstitute oder Wertpapierfirmen haben;
 - 9a. Zentralbank:
@@ -235,8 +233,7 @@ eigenen Forderungen und potentiellen Forderungen sind jene von Unternehmen, zu d
 - 70. bargeldähnliches Instrument: ein Einlagenzertifikat oder ähnliches Instrument, das vom ausleihenden Kreditinstitut ausgestellt wurde;
 - 71. vertragliche Netting-Vereinbarungen: bilaterale Schuldumwandlungsverträge und sonstige bilaterale Aufrechnungsvereinbarungen; ein bilateraler Schuldumwandlungsvertrag liegt vor, wenn gegenseitige Forderungen und Verbindlichkeiten automatisch so zusammengefasst werden, dass sich bei jeder Schuldumwandlung ein einziger Nettobetrag ergibt und ein einziger rechtsverbindlicher neuer Vertrag geschaffen wird, der die früheren Verträge erlöschen lässt;
 - 72. politisch exponierte Personen: diejenigen natürlichen Personen, die wichtige öffentliche Ämter ausüben oder bis vor einem Jahr ausgeübt haben, und deren unmittelbare Familienmitglieder oder ihnen bekanntermaßen nahe stehende Personen.
-  - a) „Wichtige öffentliche Ämter“ hiebei sind die folgenden
-Funktionen:
+  - a) „Wichtige öffentliche Ämter“ hiebei sind die folgenden Funktionen:
     - aa) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre;
     - bb) Parlamentsmitglieder;
     - cc) Mitglieder von obersten Gerichten, Verfassungsgerichten oder sonstigen hochrangigen Institutionen der Justiz, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel eingelegt werden kann;
@@ -312,7 +309,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - d) unabhängig von den Eigenmittelanforderungen gemäß Z 1 und § 20 BMSVG dürfen die Eigenmittel der Mitarbeitervorsorgekasse zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40081077","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40107513","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -338,7 +335,8 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 3. ein Kreditinstitut, das durch die selbe natürliche oder juristische Person wie ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, eine Wertpapierfirma oder ein Versicherungsunternehmen kontrolliert wird, den Antrag nach Abs. 3 gestellt hat.
 Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuholen, wenn sie die Eignung der Personen, die eine qualifizierte Beteiligung halten, gemäß § 5 Abs. 1 Z 3 und den Leumund und die Erfahrung der Geschäftsleiter gemäß § 5 Abs. 1 Z 6 bis 9 eines anderen Unternehmens derselben Gruppe überprüft.
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat die FMA unter gleichzeitiger Verständigung des Bundesministers für Finanzen die Oesterreichische Nationalbank anzuhören; die Verständigung des Bundesministers für Finanzen umfasst auch die Vorlage des Konzessionsantrags, der Beilagen und späterer ergänzender Unterlagen. Umfasst der Konzessionsantrag die Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen (§ 93 Abs. 2) oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen (§ 93 Abs. 2a), so hat die FMA vor Erteilung der Konzession auch die Sicherungseinrichtungen anzuhören.
-(7) Die FMA ist berechtigt, im Einzelfall durch Kundmachung im ,Amtsblatt zur Wiener Zeitung` oder in einem anderen bundesweit verbreiteten Bekanntmachungsblatt die Öffentlichkeit zu informieren, dass ein namentlich genanntes Unternehmen zur Vornahme bestimmter Bankgeschäfte nicht berechtigt ist. Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat bis zum 1. Jänner 2004 eine Datenbank aufzubauen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
+(7) Die FMA kann durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass eine namentlich genannte natürliche oder juristische Person (Person) zur Vornahme bestimmter Bankgeschäfte nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit erforderlich und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Die Person muss in der Veröffentlichung eindeutig identifizierbar sein; zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift, Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden. Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen einer Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen.
+(8) Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat eine Datenbank zu führen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40041812","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
@@ -2626,7 +2624,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 7. eine Liste der Länder und Gemeinden, deren Verbindlichkeiten ein Gewicht von 0 vH erhalten.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40102185","since":"2008-10-27","amended_by":"BGBl. I Nr. 136/2008"} -->
+<!-- {"label":"§ 70","id":"NOR40107613","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 § 70. (1) In ihrem Zuständigkeitsbereich als Bankenaufsichtsbehörde (§ 69 Abs. 1 Z 1 und 2) kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit zur Beaufsichtigung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2664,7 +2662,7 @@ vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Be
 (4a) Unbeschadet des Abs. 4 hat die FMA einem Kreditinstitut oder einer Kreditinstitutsgruppe ein über das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 hinausgehendes Eigenmittelerfordernis in einem für die Begrenzung der bankgeschäftlichen und bankbetrieblichen Risiken angemessenen und erforderlichen Ausmaß vorzuschreiben, wenn bei einem Kreditinstitut oder einer Kreditinstitutsgruppe keine angemessene Begrenzung der bankgeschäftlichen und bankbetrieblichen Risiken des Kreditinstituts oder der Kreditinstitutsgruppe (§§ 39 und 39a) vorliegt und eine kurzfristige angemessene Erfassung und Begrenzung dieser Risiken durch das Kreditinstitut oder die Kreditinstitutsgruppe nicht zu erwarten ist. Die FMA hat zusätzliche Eigenmittel nach diesem Absatz dann unmittelbar vorzuschreiben, wenn andere Maßnahmen nach diesem Bundesgesetz im Hinblick auf die Umstände des Falles nicht erwarten lassen, dass durch sie eine angemessene Erfassung und Begrenzung der Risiken oder der gesetzliche Zustand in einem angemessenen Zeitraum hergestellt werden können; dabei ist die FMA nicht verpflichtet, bei der Vorschreibung zusätzlicher Eigenmittel zunächst gemäß Abs. 4 Z 1 vorzugehen.
 (5) Alle von der FMA gemäß Abs. 2 und 2a angeordneten Maßnahmen ruhen für die Dauer eines Geschäftsaufsichtsverfahrens (XVII. Abschnitt).
 (6) Dem Regierungskommissär ist von der FMA eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und den Aufwendungen hiefür steht. Der Regierungskommissär ist zur Rechnungslegung über das jeweils vorangegangene Quartal sowie nach Beendigung seiner Tätigkeit berechtigt. Die FMA hat die Vergütung unverzüglich nach Rechnungsprüfung zu leisten.
-(7) Die FMA ist zur Information der Öffentlichkeit berechtigt, von ihr getroffene Maßnahmen nach Abs. 2, 3 und 4 durch Abdruck im ,Amtsblatt zur Wiener Zeitung` oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder im Internet oder durch Aushang an geeigneter Stelle in den Geschäftsräumlichkeiten des Kreditinstituts bekannt zu machen. Veröffentlichungen von Maßnahmen nach Abs. 4 Z 1 sind jedoch nur vorzunehmen, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich ist. Diese Veröffentlichungsmaßnahmen können alternativ oder kumulativ getroffen werden.
+(7) Die FMA ist zur Information der Öffentlichkeit berechtigt, von ihr getroffene Maßnahmen nach Abs. 2, 3 und 4 durch Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder im Internet oder durch Aushang an geeigneter Stelle in den Geschäftsräumlichkeiten des Kreditinstituts bekannt zu machen. Veröffentlichungen von Maßnahmen nach Abs. 4 Z 1 sind jedoch nur vorzunehmen, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wurde einer Beschwerde gegen einen Bescheid gemäß Abs. 2, 3 oder 4 in einem höchstgerichtlichen Verfahren aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 (8) Die Kreditinstitute haben unverzüglich alle auf Grund der in § 69 genannten Bestimmungen ergangenen Bescheide der FMA dem Vorsitzenden des Aufsichtsorgans zur Kenntnis zu bringen.
 (9) Bescheide, mit denen Geschäftsleitern die Führung des Kreditinstituts ganz oder teilweise untersagt wird (Abs. 2 Z 3 und Abs. 4 Z 2), sind wie auch eine allfällige Aufhebung dieser Maßnahme von der FMA dem Firmenbuchgericht zur Eintragung in das Firmenbuch zu übermitteln.
 (10) Die FMA kann bei Repräsentanzen von Kreditinstituten mit Sitz in einem Mitgliedstaat oder einem Drittland die in Abs. 1 Z 1 bis 3 genannten Auskünfte und sonstigen Informationen einholen und Prüfungshandlungen durchführen lassen, um die Einhaltung der §§ 1 Abs. 1 und 73 zu überwachen; Abs. 7 ist anzuwenden. Im Fall der Verletzung dieser Bestimmungen hat die FMA unbeschadet § 98 Abs. 1
@@ -2705,14 +2703,14 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40104868","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40107614","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen, wobei im Fall einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist:
 - 1. Jede Satzungsänderung und den Beschluss auf Auflösung;
 - 2. jede Änderung der Voraussetzungen gemäß § 5 Abs. 1 Z 6, 7, 10 und 13 bei bestehenden Geschäftsleitern;
 - 3. jede Änderung in der Person der Geschäftsleiter sowie die Einhaltung von § 5 Abs. 1 Z 6 bis 11 und 13;
-- 4. die Eröffnung, Verlegung, Schließung oder vorübergehende Einstellung des Geschäftsbetriebes der Hauptniederlassung oder von Zweigstellen;
+- 4. die Eröffnung, Verlegung, Schließung oder vorübergehende Einstellung des Geschäftsbetriebes der Hauptniederlassung;
 - 5. Umstände, die für einen ordentlichen Geschäftsleiter erkennen lassen, daß die Erfüllbarkeit der Verpflichtungen gefährdet ist;
 - 6. den Eintritt der Zahlungsunfähigkeit oder der Überschuldung;
 - 7. jede Erweiterung des Geschäftsgegenstandes;
@@ -3702,7 +3700,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40104979","since":"2009-04-08","amended_by":"BGBl. I Nr. 39/2009"} -->
+<!-- {"label":"§ 107","id":"NOR40107621","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3771,7 +3769,9 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (60) § 93 Abs. 3 und 4 und § 93a Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 136/2008 treten mit 1. Oktober 2008 in Kraft.
 (61) Die Änderungen zum Inhaltsverzeichnis, § 2 Z 3, § 2 Z 59 und Z 59a, § 20 samt Überschrift, § 20a samt Überschrift, § 20b samt Überschrift, § 21 Abs. 1 Z 2, § 21 Abs. 4 Z 3, § 22b Abs. 2 Z 2 lit. c, § 23 Abs. 14 Z 7, § 40c, § 61 Abs. 2, § 63a Abs. 4, § 73 Abs. 1 und 2, § 76 Abs. 4, § 78 Abs. 9 Z 3, § 93b, § 98 Abs. 2 Z 3, § 98 Abs. 2 Z 4, § 99 Z 4 und 5, § 103h (Anm.: richtig § 103i), § 105 Abs. 3, 5 und 6 und § 108 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 treten am 1. April 2009 in Kraft.
 (62) Die Anlage 2 zu Artikel I § 43, Teil 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2009 tritt am 1. Mai 2009 in Kraft.
---------------------------------------------------------------------
+(63) § 93 Abs. 3d, § 93 Abs. 4, 4a, 5 und 8 und § 93a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. Juli 2009 in Kraft. § 93 Abs. 3, § 93a Abs. 10 und § 103k in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. Jänner 2011 in Kraft.
+(64) § 1 Abs. 1 Z 6, § 1 Abs. 2 Z 7, § 1 Abs. 3, § 3 Abs. 1 Z 9, § 4 Abs. 7 und 8, § 9 Abs. 7 und 8, § 23 Abs. 13 Z 3 und 4, § 34, § 37 Abs. 3, § 40 Abs. 8 (Einleitungsteil), § 40 Abs. 8 Z 1 und 2, § 69a Abs. 8, § 70 Abs. 7, § 73 Abs. 1 Z 4, § 94 Abs. 1, § 98 Abs. 3, § 103e, § 103j, § 105 Abs. 5 Z 1 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten am 1. November 2009 in Kraft; § 1 Abs. 1 Z 23 tritt mit Ablauf des 31. Oktober 2009 außer Kraft. § 2 Abs. 3, § 4 Abs. 7 und 8 und § 70 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
+______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
@@ -3788,11 +3788,11 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40104877","since":"2009-03-26"} -->
+<!-- {"label":"Art. 1","id":"NOR40107626","since":"2009-07-16"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 22/2009, zu den §§ 2, 20, 20a, 20b, 21, 22b, 23, 40c, 61, 63a, 73, 76, 78, 93b, 98, 99, 103i, 105 und 108, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
+**(Anm.: aus BGBl. I Nr. 66/2009, zu den §§ 1, 2, 3, 4, 9, 23, 34, 37, 40, 69a, 70, 73, 93, 93a, 94, 98, 103e, 103j, 103k und 105, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/64/EG des Europäischen Parlaments und des Rates vom 13. November 2007 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG (ABl. Nr. L 319 vom 5.12. 2007, S. 1) und der Richtlinie 2009/14/EG des Europäischen Parlaments und des Rates vom 11. März 2009 zur Änderung der Richtlinie 94/19/EG über Einlagensicherungssysteme im Hinblick auf die Deckungssumme und die Auszahlungsfrist (ABl. Nr. L 68 vom 13.3.2009, S. 3).
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
