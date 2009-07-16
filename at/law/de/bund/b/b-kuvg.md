@@ -2592,6 +2592,13 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 
 § 219. Die Anpassung der Bemessungsgrundlage für das Jahr 2009 ist rückwirkend mit 1. November 2008 vorzunehmen.
 
+## § 222
+<!-- {"label":"§ 222","id":"NOR40106827","since":"2009-07-16","amended_by":"BGBl. I Nr. 61/2009"} -->
+
+**Schlussbestimmungen zu Art. II des Bundesgesetzes BGBl. I Nr. 61/2009**
+§ 222. (1) § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2009 tritt mit 14. Juli 2009 in Kraft.
+(2) Für Mitglieder des Europäischen Parlaments im Sinne des § 23 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, gilt § 24 in der bis zum Ablauf des 13. Juli 2009 geltenden Fassung.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
