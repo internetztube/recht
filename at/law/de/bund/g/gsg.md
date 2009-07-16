@@ -13,10 +13,10 @@ language_status: "official"
 # Gewebesicherheitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40096668","since":"2008-03-20"} -->
+<!-- {"label":"§ 1","id":"NOR40107316","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Geltungsbereich**
-§ 1. (1) Dieses Bundesgesetz regelt die Gewinnung von menschlichen Zellen und Geweben zur Verwendung beim Menschen. Weiters regelt es die Verarbeitung, Lagerung und Verteilung von menschlichen Zellen und Geweben zur Verwendung beim Menschen, sofern diese nicht zur Herstellung von Arzneispezialitäten, Prüfpräparaten oder Medizinprodukten verwendet werden.
+§ 1. (1) Dieses Bundesgesetz regelt die Gewinnung von menschlichen Zellen und Geweben zur Verwendung beim Menschen. Weiters regelt es die Verarbeitung, Lagerung und Verteilung von menschlichen Zellen und Geweben zur Verwendung beim Menschen, sofern diese nicht zur Herstellung von Arzneimitteln, die im Voraus stets in gleicher Zusammensetzung hergestellt und unter der gleichen Bezeichnung in einer zur Abgabe an den Verbraucher oder Anwender bestimmten Form in Verkehr gebracht werden, von Prüfpräparaten oder von Medizinprodukten verwendet werden.
 (2) Bei der Gewinnung, Verarbeitung, Lagerung und Verteilung von menschlichen Zellen und Geweben ist der Stand der Wissenschaften und Technik einzuhalten.
 (3) Dieses Bundesgesetz gilt nicht für
 - 1. Zellen und Gewebe, die innerhalb ein und desselben medizinischen Eingriffs als autologes Transplantat verwendet werden,
@@ -24,7 +24,7 @@ language_status: "official"
 - 3. menschliche Organe und Teile von Organen, wenn sie zum selben Zweck wie das Organ im menschlichen Körper verwendet werden sollen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096669","since":"2008-03-20"} -->
+<!-- {"label":"§ 2","id":"NOR40107317","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet
@@ -49,13 +49,14 @@ language_status: "official"
 - 19. Qualitätssystem: die Organisationsstruktur, festgelegte Zuständigkeiten, Verfahren, Prozesse und Ressourcen für die Durchführung des Qualitätsmanagements, einschließlich aller Tätigkeiten, die direkt oder indirekt zur Qualität beitragen;
 - 20. Validierung (oder „Qualifizierung“ in Bezug auf Anlagen oder Umgebungen): Erbringung eines dokumentierten Nachweises, der mit hoher Sicherheit belegt, dass ein spezifischer Prozess, Standardverfahren, Ausrüstungsgegenstand oder eine Umgebung ausnahmslos ein Produkt herstellt, das den vorher festgelegten Spezifikationen und Qualitätsmerkmalen entspricht; ein Prozess wird validiert, um zu bewerten, wie effektiv die Leistung eines Systems für den Verwendungszweck ist;
 - 21. Rückverfolgbarkeit: die Möglichkeit, das Gewebe bzw. die Zelle auf jeder Stufe von der Entnahme über die Verarbeitung, Testung und Lagerung bis zur Verwendung beim Empfänger oder zur Entsorgung zu lokalisieren und zu identifizieren, einschließlich der Möglichkeit, den Spender und die Gewebebank, welche die Gewebe bzw. Zellen erhält, verarbeitet oder lagert, zu ermitteln, sowie der Möglichkeit, beim Anwender den/die jeweiligen Empfänger zu ermitteln; Rückverfolgbarkeit bedeutet auch die Möglichkeit, alle zweckdienlichen Daten im Zusammenhang mit den Produkten und Materialien zu lokalisieren und zu ermitteln, die mit diesen Geweben bzw. Zellen in Berührung kommen;
-- 22. Arzneimittel für neuartige Therapien: Arzneimittel nach Teil IV des Anhangs I der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel, zuletzt geändert durch die Richtlnie 2004/27/EG.
+- 22. Arzneimittel für neuartige Therapien: Gentherapeutika und somatische Zelltherapeutika gemäß Anhang I Teil IV der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel, zuletzt geändert durch die Richtlinie 2004/27/EG sowie biotechnologisch bearbeitete Gewebeprodukte gemäß Artikel 2 Abs. 1 lit. b der Verordnung (EG) Nr. 1394/2007 des Europäischen Parlaments und des Rates vom 13. November 2007 über Arzneimittel für neuartige Therapien und zur Änderung der Richtlinie 2001/83/EG und der Verordnung (EG) Nr. 726/2004.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40096670","since":"2008-03-20"} -->
+<!-- {"label":"§ 3","id":"NOR40107318","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Gewinnung**
 § 3. (1) Die Gewinnung von Zellen und Geweben darf nur durch Entnahmeeinrichtungen erfolgen, die dem Bundesamt für Sicherheit im Gesundheitswesen gemäß § 19 gemeldet wurden.
+(1a) Abweichend von Abs. 1 darf die Gewinnung von Zellen und Geweben auch durch nicht gemeldete Entnahmeeinrichtungen erfolgen, wenn sich im Rahmen eines medizinischen Eingriffs unvorhergesehen entsprechend dem Stand der medizinischen Wissenschaft die Notwendigkeit zur späteren autologen Verwendung dieser Zellen und Gewebe ergibt.
 (2) Jede Entnahmeeinrichtung hat die nach dem jeweiligen Stand der Wissenschaften und Technik erforderliche personelle, räumliche, betriebliche und technische Ausstattung aufzuweisen. Das mit der Gewinnung oder der Testung befasste Personal muss durch entsprechende Fortbildungsmaßnahmen rechtzeitig und regelmäßig auf den neuesten Stand der Wissenschaften und Technik gebracht werden.
 (3) Als Entnahmeeinrichtung gemäß Abs. 1 gelten auch Organisationsformen, bei denen die Gewinnung von Zellen und Geweben teilweise oder ausschließlich durch mobile Entnahmeteams außerhalb der eigenen Betriebsräume erfolgt.
 (4) Die Ausstattung muss so beschaffen sein, dass dem jeweiligen Stand der Wissenschaften und Technik entsprechend ein störungsfreier Organisationsablauf gewährleistet ist, die erforderlichen Hygienestandards gewahrt werden und Lebendspendern jederzeit eine notfallmedizinische Erstversorgung zukommen kann.
@@ -78,7 +79,7 @@ language_status: "official"
 (7) Abs. 6 steht der Gewährung einer angemessenen Entschädigung lebender Spender für Verdienstentgang und andere angemessene Ausgaben, die durch die Entnahme und die damit verbundenen medizinischen Maßnahmen verursacht werden, und der Gewährung von Schadenersatz im Falle des Eintritts eines Schadens in Folge der Entnahme und der sonstigen damit in Zusammenhang stehenden medizinischen Maßnahmen nicht entgegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40096672","since":"2008-03-20"} -->
+<!-- {"label":"§ 5","id":"NOR40107319","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Dokumentation, Kennzeichnung, Verpackung**
 § 5. (1) Die Ergebnisse der Beurteilung der gesundheitlichen Eignung der Spender sind von der Entnahmeeinrichtung zu dokumentieren, relevante anomale Befunde sind dem Lebendspender mitzuteilen.
@@ -86,7 +87,7 @@ language_status: "official"
 (3) Die Dokumentation hat schriftlich, elektronisch oder auf einem sonstigen Datenträger, sofern sichergestellt ist, dass die erforderlichen Angaben während der Dauer der Aufbewahrungsfrist verfügbar sind, zu erfolgen.
 (4) Die Dokumentation ist durch mindestens zehn Jahre - jene Teile, die für die lückenlose Rückverfolgbarkeit unerlässlich sind, durch mindestens 30 Jahre - aufzubewahren und zur jederzeitigen Einsichtnahme durch die nach diesem Bundesgesetz zuständigen Kontrollorgane bereitzuhalten.
 (5) Jede Entnahmeeinrichtung hat Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 zu ergreifen.
-(6) Gewonnene Zellen oder Gewebe sind mit dem Identifizierungscode ISBT 128 zu kennzeichnen. Sie sind dem Stand der Wissenschaften und Technik entsprechend zu verpacken und an die Gewebebank oder an Anwender zur Direktverwendung weiterzugeben.
+(6) Gewonnene Zellen oder Gewebe – mit Ausnahme von im Rahmen einer Partnerspende gewonnene Keimzellen – sind mit dem Identifizierungscode ISBT 128 zu kennzeichnen. Sie sind dem Stand der Wissenschaften und Technik entsprechend zu verpacken und an die Gewebebank oder an Anwender zur Direktverwendung weiterzugeben.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40096673","since":"2008-03-20"} -->
@@ -103,10 +104,10 @@ language_status: "official"
 (7) Auf Verlangen des Bundesamtes für Sicherheit im Gesundheitswesen hat die Entnahmeeinrichtung Kopien ihrer Vereinbarungen mit Gewebebanken und mit Dritten vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40096674","since":"2008-03-20"} -->
+<!-- {"label":"§ 7","id":"NOR40107320","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Verordnungsermächtigung hinsichtlich der Gewinnung**
-§ 7. Der Bundesminister für Gesundheit, Familie und Jugend kann, soweit dies zum Schutz der Spender und der einwandfreien Beschaffenheit von gespendeten Zellen und Geweben erforderlich ist, durch Verordnung nähere Regelungen
+§ 7. (1) Der Bundesminister für Gesundheit, Familie und Jugend kann, soweit dies zum Schutz der Spender und der einwandfreien Beschaffenheit von gespendeten Zellen und Geweben erforderlich ist, durch Verordnung nähere Regelungen
 - 1. der Anforderungen an die erforderliche personelle, räumliche, betriebliche und technische Ausstattung einschließlich des bereitzustellenden Qualitätssystems,
 - 2. der Auswahlkriterien für die Spender von Zellen und Geweben einschließlich welche Befunde zeitlich begrenzt oder dauernd die gesundheitliche Eignung als Spender ausschließen, sowie dieser Kriterien im Falle einer autologen Verwendung,
 - 3. welche Informationen in welcher Form dem Lebendspender vor der Spende zu geben sind und welche relevanten anomalen Befunde mitzuteilen sind,
@@ -116,6 +117,8 @@ language_status: "official"
 - 7. der Verpackung, Kennzeichnung und Weitergabe von Zellen und Geweben an Gewebebanken oder an Anwender zur Direktverwendung einschließlich der dabei zu gebenden Information und zu übermittelnden Unterlagen, und
 - 8. hinsichtlich einer Versicherungspflicht für allogene Spender
 erlassen.
+(2) Sofern dies mit dem Schutz der Spender und der einwandfreien Beschaffenheit von gespendeten Zellen vereinbar und im Hinblick auf die Besonderheiten der medizinisch unterstützten Fortpflanzung erforderlich ist, kann der Bundesminister für Gesundheit Abweichungen von den Anforderungen nach § 6 vorsehen.
+(3) Der Bundesminister für Gesundheit hat durch Verordnung für die Gewinnung nach § 3 Abs. 1a Abweichungen von §§ 6, 11 und 12 Abs. 3 vorzusehen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40096675","since":"2008-03-20"} -->
@@ -145,7 +148,7 @@ erlassen.
 (4) Jede Gewebebank hat sicherzustellen, dass die Unterlagen im Rahmen des Qualitätssystems bei Inspektionen jederzeit vollständig zur Verfügung stehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40096678","since":"2008-03-20"} -->
+<!-- {"label":"§ 11","id":"NOR40107321","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Beziehungen zu Entnahmeeinrichtungen und zu Dritten**
 § 11. (1) Jede Gewebebank hat mit den Entnahmeeinrichtungen, von denen Zellen oder Gewebe entgegengenommen werden, schriftliche Vereinbarungen abzuschließen, die die Verantwortlichkeiten jeder Seite klar festlegen. Dabei sind insbesondere ein Verfahren zur Risikobewertung durch die verantwortliche Person hinsichtlich Spendern, die den Auswahlkriterien einer Verordnung nach § 7 nicht entsprechen, und die Verantwortlichkeiten für die Weitergabe der Zellen oder Gewebe an die Gewebebank zu regeln.
@@ -155,6 +158,7 @@ erlassen.
 - 3. wenn eine Gewebebank Dienstleistungen für eine Gewebebank erbringt, die dafür nicht bewilligt ist,
 - 4. wenn eine Gewebebank von Dritten verarbeitete Gewebe oder Zellen verteilt.
 (3) Eine Übertragung von einer Gewebebank vorbehaltenen Tätigkeiten durch die Gewebebank ist nur zulässig, wenn der Betrieb über eine Bewilligung gemäß § 22 oder eine entsprechende Bewilligung einer zuständigen Behörde einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum verfügt, oder wenn der Betrieb, sofern dieser außerhalb des Europäischen Wirtschaftsraumes liegt, die in diesem Bundesgesetz und der auf seiner Grundlage erlassenen Verordnungen vorgeschriebenen Standards einhalten kann.
+(3a) Die Verteilung von Zellen oder Gewebe kann auch einem Betrieb übertragen werden, der über keine Bewilligung nach § 22 verfügt. Für diesen Betrieb gilt § 15 Abs. 2 sinngemäß.
 (4) Jede Gewebebank muss eine vollständige Liste ihrer mit Entnahmeeinrichtungen und mit Dritten abgeschlossenen Vereinbarungen gemäß Abs. 1 und 2 führen. Die Vereinbarungen müssen in der Gewebebank im Original oder in Kopie ständig aufliegen.
 (5) In den Vereinbarungen zwischen der Gewebebank und einem Dritten sind die Verantwortlichkeiten, die von Dritten wahrgenommen werden, und die genauen Verfahren festzulegen. Ein Auftragnehmer darf keine ihm vertraglich übertragene Aufgabe ohne schriftliche Genehmigung des Auftraggebers an Dritte weitergeben.
 (6) Auf Verlangen des Bundesamtes für Sicherheit im Gesundheitswesen haben die Gewebebanken diesem Kopien ihrer Vereinbarungen mit Entnahmeeinrichtungen und mit Dritten vorzulegen.
@@ -305,7 +309,7 @@ zu melden und alle relevanten Informationen weiterzugeben, um die Rückverfolgba
 § 25. Durch den Wechsel in der Person des Inhabers einer gemäß § 22 bewilligten Gewebebank wird die Wirksamkeit dieser Bewilligung nicht berührt. Der Rechtsnachfolger hat dem Bundesamt für Sicherheit im Gesundheitswesen den Wechsel in der Person des Inhabers unverzüglich bekannt zu geben.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40096693","since":"2008-03-20"} -->
+<!-- {"label":"§ 26","id":"NOR40107322","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Inspektionen**
 § 26. (1) Die Überwachung der Einhaltung dieses Bundesgesetzes durch Entnahmeeinrichtungen und durch Gewebebanken obliegt dem Bundesamt für Sicherheit im Gesundheitswesen. Die Inspektionen haben in regelmäßigen Abständen von nicht mehr als zwei Jahren stattzufinden.
@@ -315,6 +319,7 @@ zu melden und alle relevanten Informationen weiterzugeben, um die Rückverfolgba
 - 2. die Möglichkeit zu geben, die nach diesem Bundesgesetz und der auf seiner Grundlage erlassenen Verordnungen durchgeführten Tätigkeiten und Verfahren zu überprüfen und zu beurteilen, und soweit dies zur Beweissicherung erforderlich ist, Fotografien und Videoaufzeichnungen im Betrieb anzufertigen,
 - 3. auf ihr Verlangen in alle Unterlagen und Aufzeichnungen die erforderliche Einsicht zu gewähren, und hievon Kopien oder Fotografien anzufertigen und
 - 4. die Entnahme von Proben in der für eine Untersuchung erforderlichen Menge zu ermöglichen.
+(3a) Die in Abs. 3 angeführten Befugnisse der Organe des Bundesamtes für Sicherheit im Gesundheitswesen bestehen auch in Bezug auf Einrichtungen oder Beförderungsmittel solcher Betriebe, die von Gewebebanken mit der Verteilung von Zellen oder Gewebe beauftragt worden sind.
 (4) Erfolgt die Gewinnung außerhalb der Betriebsräume, so hat die Entnahmeeinrichtung in ihrer Vereinbarung mit den betreffenden Institutionen sicherzustellen, dass auch deren Räumlichkeiten, in denen die Gewinnung erfolgt, im Rahmen von Inspektionen überprüft werden können und den Organen des Bundesamtes für Sicherheit im Gesundheitswesen und den von ihr beigezogenen Sachverständigen alle Rechte nach Abs. 3 zukommen.
 (5) Die Inspektionen sind außer bei Gefahr in Verzug oder wenn die begründete Annahme besteht, dass die Wirksamkeit der Amtshandlung dadurch beeinträchtigt werden könnte, vorher anzukündigen.
 (6) Es ist darauf Bedacht zu nehmen, dass jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
@@ -409,7 +414,7 @@ unverzüglich der Gewebebank, von der sie die Zellen oder das Gewebe erhalten ha
 - 3. zuständige Behörden anderer Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40096702","since":"2008-03-20"} -->
+<!-- {"label":"§ 35","id":"NOR40107323","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 35. (1) Wer
@@ -452,6 +457,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 3. als verantwortliche Person die Meldeverpflichtungen nach § 17 Abs. 3 nicht einhält, oder
 - 4. als verantwortliche Person den ihr auf Grund einer Verordnung nach § 30 obliegenden Verpflichtungen zuwiderhandelt,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7.270 Euro zu bestrafen.
+(3a) Wer als mit der Verteilung von Zellen oder Gewebe Beauftragter die Anforderungen nach § 15 Abs. 2 nicht einhält, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallende strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7.270 Euro zu bestrafen.
 (4) Der Versuch ist strafbar.
 
 ## § 36
