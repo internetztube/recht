@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202175","since":"2008-12-20","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40202176","since":"2009-07-16","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -126,28 +126,28 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40103169","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40107313","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Aufgaben der Agentur**
-§ 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
-(2) Die Agentur hat zur Verwirklichung des im § 1 und in Abs. 1 genannten Zieles und zum Schutz der Gesundheit der Menschen und des Tierbestandes insbesondere die folgenden Aufgaben zu erfüllen:
+§8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
+(2) Die Agentur hat zur Verwirklichung des im §1 und in Abs.1 genannten Zieles und zum Schutz der Gesundheit der Menschen und des Tierbestandes insbesondere die folgenden Aufgaben zu erfüllen:
 - 1. Untersuchung, Diagnose und Begutachtung im Zusammenhang mit Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten;
 - 2. Führung von Referenzzentralen und Erfassung und Beobachtung der epidemiologischen Situation betreffend übertragbare Krankheiten, Beratung und Unterstützung der zur Vollziehung von Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten zuständigen Behörden durch die Referenzzentralen, Vorbereitung der Erstellung eines österreichischen Zoonoseberichtes;
 - 3. Durchführung von mikrobiologisch-hygienischen, serologischen und physikalisch-chemischen Untersuchungen sowie Erhebung von Antibiotikaresistenzen und Immunitätsdaten;
 - 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors;
 - 5. Verarbeitung von Badegewässerdaten;
-- 6. Untersuchungen und Begutachtungen von Proben nach dem LMSVG 2006 und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
+- 6. Untersuchungen und Begutachtungen von Proben nach dem LMSVG2006 und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
 - 7. Mitwirkung, Untersuchung, Diagnose und Begutachtung im Rahmen der Tierseuchen- und Zoonosenbekämpfung und Überwachung der Tiergesundheit sowie im Rahmen der Schlachttier und Fleischuntersuchung, veterinärmedizinische Untersuchungen von Proben und Materialien tierischer Herkunft sowie die Herstellung und Prüfung von Sera, Impfstoffen gegen Tierkrankheiten, Bakterienpräparaten, Hämoderivaten, Arzneimitteln und von Desinfektionsmitteln, Lagerung und In-Verkehr-Bringen von Sera und Impfstoffen gegen Tierkrankheiten;
-- 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
-- 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
-- 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994;
-- 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes 1997 sowie von Proben nach dem Pflanzenschutzgesetz 1995;
+- 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes1997, des Pflanzgutgesetzes1997 sowie des Sortenschutzgesetzes2001;
+- 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes1999;
+- 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes1994;
+- 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes1997 sowie von Proben nach dem Pflanzenschutzgesetz1995;
 - 12. Untersuchung und Begutachtung von Waren nach dem Qualitätsklassengesetz;
-- 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln, wissenschaftliche Beratung von potentiellen Antragstellern;
+- 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln;
 - 14. Untersuchung und Bewertung von Medizinprodukten;
 - 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
 - 16. Untersuchung und Begutachtung von menschlichen Zellen und Geweben nach dem Gewebesicherheitsgesetz,
-- 17. Anbau von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke (§ 6a des Suchtmittelgesetzes).
+- 17. Anbau von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke (§6a des Suchtmittelgesetzes).
 (3) Die Forschungs- und Informationstätigkeit der Agentur umfasst insbesondere folgende Aufgaben:
 - 1. die Beratung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, insbesondere Risikobewertung und Erstattung von Vorschlägen für das Risikomanagement im Sinne des 1. Hauptstückes;
 - 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung und ihrer gesundheitlichen Auswirkungen oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
@@ -157,15 +157,15 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 6. die Weitergabe von Kenntnissen, insbesondere im Rahmen von Ausbildungsprogrammen, Kursen, Seminaren, sonstigen eigenen und fremden Veranstaltungen und der Beratung;
 - 7. die Vorhaltung von Laborkapazitäten für Krisen und Notstandsfälle;
 - 8. die fachliche Zusammenarbeit in nationalen und internationalen Organisationen.
-(4) Die Agentur hat dem Bundesamt für Ernährungssicherheit und dem Bundesamt für Sicherheit im Gesundheitswesen sämtliche erforderliche Mittel zur Wahrnehmung der Aufgaben gemäß §§ 6 und 6a zur Verfügung zu stellen.
-(5) Die Tätigkeiten der Agentur auf Grund dieses Bundesgesetzes oder des Suchtmittelgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
+(4) Die Agentur hat dem Bundesamt für Ernährungssicherheit und dem Bundesamt für Sicherheit im Gesundheitswesen sämtliche erforderliche Mittel zur Wahrnehmung der Aufgaben gemäß §§6 und 6a zur Verfügung zu stellen.
+(5) Die Tätigkeiten der Agentur auf Grund dieses Bundesgesetzes oder des Suchtmittelgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung1994, BGBl. Nr.194.
 (6) Die Agentur hat im Rahmen der ihr übertragenen Aufgaben über Aufforderung des Bundesministers für Gesundheit und Frauen oder des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die folgenden Tätigkeiten zu erbringen:
 - 1. fachliche Stellungnahmen zu Entwürfen von Richtlinien, Verordnungen, Beschlüssen, Empfehlungen oder Mitteilungen der Organe der Europäischen Union und anderer internationaler Organisationen, unbeschadet gleicher Rechte anderer Stellen;
 - 2. Vertretung der fachlichen Stellungnahmen im Rahmen der österreichischen Position in den Einrichtungen der Europäischen Union und in anderen internationalen Organisationen;
 - 3. fachliche Stellungnahmen zu innerstaatlichen Gesetzes- und Verordnungsentwürfen;
 - 4. Vertretung der fachlichen Stellungnahmen auf innerstaatlicher Ebene.
-(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§ 6 und 6a und gemäß Abs. 1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs. 2 Z 13 dürfen – sofern es sich nicht um die wissenschaftliche Beratung von potentiellen Antragstellern handelt - Leistungen für Dritte nicht erbracht werden.
-(8) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in Abs. 1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Gesundheit und Frauen der Agentur durch Verordnung weitere Aufgaben übertragen.
+(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß §§6 und 6a und gemäß Abs.1 bis 6 zulässt, gegenüber Dritten gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen. Im Bereich des Abs.2 Z13 dürfen Leistungen für Dritte durch den Bereich nach §8 Abs.2 Z13 bis 16 nicht erbracht werden.
+(8) Wenn es zur Erreichung der in §1 angeführten Ziele oder der in Abs.1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Gesundheit und Frauen der Agentur durch Verordnung weitere Aufgaben übertragen.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40106209","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -226,13 +226,13 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (8) Zur Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40106211","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40107314","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Bundesmittel**
 § 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
 (2) Der Bund hat der Agentur jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
 (3) Die in den Abs. 1, 2 und 8 genannten Beträge sind bis zum Ablauf des 31. Dezember 2006 jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Ab 1. Jänner 2007 sind diese Beträge zu 40 vH Teilen vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und zu 60 vH Teilen vom Bundesministerium für Gesundheit und Frauen zu tragen.
-(4) Das Bundesministerium für Gesundheit und Frauen hat der Agentur nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel für Aufwendungen, die ihr mit der Erfüllung der im § 6a und § 8 Abs. 2 Z 13 bis 15 übertragenen Aufgaben entstehen, eine Leistungsabgeltung zu gewähren. Voraussetzung dafür ist, dass zwischen dem Bundesministerium für Gesundheit und Frauen und der Geschäftsführung der Agentur eine Leistungsvereinbarung über die Eckdaten der Leistungserfüllung abgeschlossen wird, und diese Leistungsvereinbarung auch erfüllt wird.
+(4) Das Bundesministerium für Gesundheit und Frauen hat der Agentur nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel für Aufwendungen, die ihr mit der Erfüllung der im § 6a und § 8 Abs. 2 Z 13 bis 16 übertragenen Aufgaben entstehen, eine Leistungsabgeltung zu gewähren. Voraussetzung dafür ist, dass zwischen dem Bundesministerium für Gesundheit und Frauen und der Geschäftsführung der Agentur eine Leistungsvereinbarung über die Eckdaten der Leistungserfüllung abgeschlossen wird, und diese Leistungsvereinbarung auch erfüllt wird.
 (5) Zusätzlich zu den Zuwendungen gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel die Erhöhung von Aufwendungen gemäß Abs. 1 unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (6) Werden der Agentur weitere Aufgaben gemäß § 8 Abs. 8 oder § 19 Abs. 2 übertragen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende Bundesministerium zu tragen, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (7) Werden Tätigkeiten im Auftrag des Eigentümers von der Agentur wahrgenommen, die über das jährlich festgelegte Arbeitsprogramm gemäß § 8a Abs. 1 hinausgehen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende bzw. beauftragende Bundesministerium zu tragen.
@@ -338,7 +338,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40106214","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40107315","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -357,7 +357,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (12) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung bei der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (13) Die Agentur stellt eine gemeinnützige Körperschaft zur Gesundheitspflege im Sinne des § 8 Z 2 des Kommunalsteuergesetzes 1993 dar.
 (14) Die Bestimmungen des Bundesbediensteten-Sozialplangesetzes, BGBl. I Nr. 6/2001, finden auf die Vertragsbediensteten gemäß § 13 Abs. 7 bis 9 sinngemäß Anwendung.
-(15) Einnahmen aus Tätigkeiten gemäß den §§ 6, 6a und 8, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß § 8 Abs. 7 sowie in Bezug auf die Aufgaben gemäß §§ 6a und 8 Abs. 2 Z 13 bis 15 jeweils in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Außerdem sind im Jahresabschluss der Agentur diese Aufgabenbereiche jeweils in einem gesonderten Abschnitt auszuweisen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 15 genannten Aufgaben verwendet werden.
+(15) Einnahmen aus Tätigkeiten gemäß den §§ 6, 6a und 8, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß § 8 Abs. 7, in Bezug auf die Aufgaben gemäß §§ 6a und 8 Abs. 2 Z 13 bis 16 sowie in Bezug auf die Aufgabe nach § 8 Abs. 2 Z 17 jeweils in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Außerdem sind im Jahresabschluss der Agentur diese Aufgabenbereiche jeweils in einem gesonderten Abschnitt auszuweisen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 16 genannten Aufgaben verwendet werden.
 (16) Die Agentur hat sicherzustellen, dass die Entlohnung ihrer Dienstnehmer nicht von der Anzahl oder dem Ergebnis von oder von den Einnahmen aus Untersuchungen für Privatpersonen gemäß § 45 Lebensmittelgesetz 1975 (Anm.: ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) oder aus vergleichbarer Untersuchungstätigkeit im Veterinärbereich (§ 8 Abs. 2 Z 7) abhängt.
 (17) Die Untersuchung und Begutachtung von Proben, die nach den aufgrund des Pflanzenschutzgrundsatzgesetzes, BGBl. I Nr. 140/1999, erlassenen Pflanzenschutzgesetzen der Länder in amtlicher Probenahme gezogen und an die Agentur zur Untersuchung und Begutachtung übermittelt werden, gilt als amtliche Feststellung im Sinne des Artikels 2 Abs. 1 lit. i der Richtlinie 2000/29/EG über Maßnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse (ABl. Nr. L 169 vom 10. Juli 2000, S 1).
 (18) Die Überschrift vor § 3, § 3a samt Überschrift, die Überschriften vor § 4 und § 5, die Überschrift des Zweiten Hauptstückes, die Überschrift vor § 6, § 6a samt Überschrift, § 8 Abs. 2 Z 1 bis 3 und Z 13 bis 15, Abs. 3 Z 2, Abs. 4 und Abs. 7, § 9 Abs. 3, 5 und 6, § 10 Abs. 2 Z 1, § 11 Abs. 5a, § 12 Abs. 1 Einleitungssatz, Abs. 3a, Abs. 7 und Abs. 8, § 13 Abs. 1a, 2a, 7a, 8a, 13 und 14, § 14 Abs. 1 zweiter Satz, Abs. 3 und Abs. 4, § 17 Abs. 1 zweiter Satz und Abs. 2, § 18 Abs. 1a und Abs. 5a, § 19 Abs. 15, 18, 19 und 20 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 treten mit 1. Jänner 2006 in Kraft.
