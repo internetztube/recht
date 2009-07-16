@@ -742,32 +742,33 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40096151","since":"2008-01-10","amended_by":"BGBl. I Nr. 21/2008"} -->
+<!-- {"label":"§ 41a","id":"NOR40107632","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
 
-§ 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
-(2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
-(3) Die Änderungen in § 1 Abs. 4, § 3 Abs. 3, § 3a, § 4 Abs. 1, § 6 Abs. 1 Z 9, 14 und 15, Abs. 2 Z 6 sowie Abs. 3, § 7, § 16 Abs. 1 Z 1 und Abs. 3, § 19 Z 2, § 20 Abs. 1, § 24 Abs. 1 Z 5, §§ 25a bis 25d, § 26c Abs. 2, § 26d, § 27a, §§ 28 und 29, § 30 Abs. 1, § 31 Abs. 2, § 31a, § 31f Abs. 1 und 2, § 32 Abs. 1, § 41a Abs. 1 und § 42 durch das Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft. § 6 Abs. 1 Z 5 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 tritt mit 1. März 1997 in Kraft.
-(4) Nicht in der in Abs. 3 genannten Fassung anzuwenden sind
-- 1. § 28 auf Empfehlungen, die vor dem 1. Jänner 1997 abgegeben worden sind.
-- 2. § 3 Abs. 3, § 3a, § 4 Abs. 1, § 6 Abs. 1 Z 9, 14 und 15, Abs. 2 Z 6 sowie Abs. 3, § 7, § 16 Abs. 1 Z 1 und Abs. 3, § 19 Z 2, § 20 Abs. 1, § 24 Abs. 1, §§ 25a bis 25d, § 26c Abs. 2, § 26d, § 27a, § 31 Abs. 2, § 31a, § 31f Abs. 1 und 2 sowie § 32 Abs. 1 auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, sowie
-- 3. § 6 Abs. 1 Z 5 und 13 auf Verträge, die vor dem 1. März 1997 geschlossen worden sind.
-(5) § 13a tritt mit dem Tag in Kraft, an dem das Übereinkommen vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht für die Republik Österreich in Kraft tritt; er ist auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen worden sind.
-(6) § 1 Abs. 5, § 5j und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Oktober 1999 in Kraft.
-(7) § 1 Abs. 5 ist auf den Beitritt und die Mitgliedschaft bei Vereinen nicht anzuwenden, wenn der Beitritt vor dem 1. Oktober 1999 erfolgt ist. § 5j ist auf Gewinnzusagen und andere vergleichbare Mitteilungen, die einem bestimmten Verbraucher vor dem 1. Oktober 1999 zugegangen sind, nicht anzuwenden.
-(8) Die §§ 5a bis 5i, 13a Abs. 1, 31a und 32 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Juni 2000 in Kraft.
-(9) Die in Abs. 8 genannten Bestimmungen sind auf Verträge, die vor dem 1. Juni 2000 geschlossen worden sind, nicht anzuwenden.
-(10) Die §§ 28a und 29 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2001 in Kraft.
-(11) Die §§ 8, 9, 9a, 9b, 13a und 28a in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 treten mit 1. Jänner 2002 in Kraft. Sie sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2001 geschlossen werden.
-(12) Die §§ 3, 12a, 16, 20, 26b, 32 und 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
-(13) Die §§ 3, 12a, 16, 20 und 26b in der in Abs. 12 genannten Fassung sind auf Verträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 32 in der in Abs. 12 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
-(14) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
-(15) Die §§ 6, 28, 30b, 31f und 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2003 treten mit 1. Jänner 2004 in Kraft. Sie sind auf Verträge oder Vertragserklärungen, die vor diesem Zeitpunkt geschlossen bzw. abgegeben worden sind, nicht anzuwenden.
-(16) Die §§ 3 und 31e in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2003 treten mit 1. Jänner 2004 in Kraft.
-(17) Die §§ 27b bis 27i, 28a und 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2004 treten mit 1. Juli 2004 in Kraft. Sie sind nur auf Sachverhalte anzuwenden, die nach diesem Zeitpunkt verwirklicht werden.
-(18) Die §§ 5b, 13a und 31a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2004 treten mit 1. Oktober 2004 in Kraft. Auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, sind diese Bestimmungen in ihrer bisher geltenden Fassung anzuwenden.
-(19) § 27d Abs. 1 Z 6 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 tritt mit 1. Juli 2007 in Kraft. Die in § 27d Abs. 1 Z 6 vorgesehene Offenlegung der vom Träger der Sozial- oder Behindertenhilfe gedeckten Leistungen und § 27d Abs. 6 sind auf Verträge, die vor diesem Zeitpunkt geschlossen worden sind, nicht anzuwenden.
-(20) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007 tritt mit 1. November 2007 in Kraft.
-(21) § 3 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2008 tritt am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
+§41a. (1) Die §§3 Abs.1, 16 Abs.1 Z1, 19 Z2 und 26b sowie die §§12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr.247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§31b bis 31f jedoch frühestens mit 1.Mai 1994.
+(2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs.1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
+(3) Die Änderungen in §1 Abs.4, §3 Abs.3, §3a, §4 Abs.1, §6 Abs.1 Z9, 14 und 15, Abs.2 Z6 sowie Abs.3, §7, §16 Abs.1 Z1 und Abs.3, §19 Z2, §20 Abs.1, §24 Abs.1 Z5, §§25a bis 25d, §26c Abs.2, §26d, §27a, §§28 und 29, §30 Abs.1, §31 Abs.2, §31a, §31f Abs.1 und 2, §32 Abs.1, §41a Abs.1 und §42 durch das Bundesgesetzes BGBl.I Nr.6/1997 treten mit 1.Jänner 1997 in Kraft. §6 Abs.1 Z5 und 13 in der Fassung des Bundesgesetzes BGBl.I Nr.6/1997 tritt mit 1.März 1997 in Kraft.
+(4) Nicht in der in Abs.3 genannten Fassung anzuwenden sind
+- 1. §28 auf Empfehlungen, die vor dem 1.Jänner 1997 abgegeben worden sind.
+- 2. §3 Abs.3, §3a, §4 Abs.1, §6 Abs.1 Z9, 14 und 15, Abs.2 Z6 sowie Abs.3, §7, §16 Abs.1 Z1 und Abs.3, §19 Z2, §20 Abs.1, §24 Abs.1, §§25a bis 25d, §26c Abs.2, §26d, §27a, §31 Abs.2, §31a, §31f Abs.1 und 2 sowie §32 Abs.1 auf Verträge, die vor dem 1.Jänner 1997 geschlossen worden sind, sowie
+- 3. §6 Abs.1 Z5 und 13 auf Verträge, die vor dem 1.März 1997 geschlossen worden sind.
+(5) §13a tritt mit dem Tag in Kraft, an dem das Übereinkommen vom 19.Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht für die Republik Österreich in Kraft tritt; er ist auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen worden sind.
+(6) §1 Abs.5, §5j und §42 in der Fassung des Bundesgesetzes BGBl.I Nr.185/1999 treten mit 1.Oktober 1999 in Kraft.
+(7) §1 Abs.5 ist auf den Beitritt und die Mitgliedschaft bei Vereinen nicht anzuwenden, wenn der Beitritt vor dem 1.Oktober 1999 erfolgt ist. §5j ist auf Gewinnzusagen und andere vergleichbare Mitteilungen, die einem bestimmten Verbraucher vor dem 1.Oktober 1999 zugegangen sind, nicht anzuwenden.
+(8) Die §§5a bis 5i, 13a Abs.1, 31a und 32 Abs.1 Z7 in der Fassung des Bundesgesetzes BGBl.I Nr.185/1999 treten mit 1.Juni 2000 in Kraft.
+(9) Die in Abs.8 genannten Bestimmungen sind auf Verträge, die vor dem 1.Juni 2000 geschlossen worden sind, nicht anzuwenden.
+(10) Die §§28a und 29 Abs.2 und 3 in der Fassung des Bundesgesetzes BGBl.I Nr.185/1999 treten mit 1.Jänner 2001 in Kraft.
+(11) Die §§8, 9, 9a, 9b, 13a und 28a in der Fassung des Bundesgesetzes BGBl.I Nr.48/2001 treten mit 1.Jänner 2002 in Kraft. Sie sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31.Dezember 2001 geschlossen werden.
+(12) Die §§3, 12a, 16, 20, 26b, 32 und 41a in der Fassung des Bundesgesetzes BGBl.I Nr.98/2001 treten mit 1.Jänner 2002 in Kraft.
+(13) Die §§3, 12a, 16, 20 und 26b in der in Abs.12 genannten Fassung sind auf Verträge anzuwenden, die nach dem 31.Dezember 2001 abgeschlossen worden sind. §32 in der in Abs.12 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31.Dezember 2001 begangen worden sind.
+(14) §3 in der Fassung des Bundesgesetzes BGBl.I Nr.111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
+(15) Die §§6, 28, 30b, 31f und 42 in der Fassung des Bundesgesetzes BGBl.I Nr.91/2003 treten mit 1.Jänner 2004 in Kraft. Sie sind auf Verträge oder Vertragserklärungen, die vor diesem Zeitpunkt geschlossen bzw. abgegeben worden sind, nicht anzuwenden.
+(16) Die §§3 und 31e in der Fassung des Bundesgesetzes BGBl.I Nr.91/2003 treten mit 1.Jänner 2004 in Kraft.
+(17) Die §§27b bis 27i, 28a und 42 in der Fassung des Bundesgesetzes BGBl.I Nr.12/2004 treten mit 1.Juli 2004 in Kraft. Sie sind nur auf Sachverhalte anzuwenden, die nach diesem Zeitpunkt verwirklicht werden.
+(18) Die §§5b, 13a und 31a in der Fassung des Bundesgesetzes BGBl.I Nr.62/2004 treten mit 1.Oktober 2004 in Kraft. Auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, sind diese Bestimmungen in ihrer bisher geltenden Fassung anzuwenden.
+(19) §27d Abs.1 Z6 und Abs.6 in der Fassung des Bundesgesetzes BGBl.I Nr.92/2006 tritt mit 1.Juli 2007 in Kraft. Die in §27d Abs.1 Z6 vorgesehene Offenlegung der vom Träger der Sozial- oder Behindertenhilfe gedeckten Leistungen und §27d Abs.6 sind auf Verträge, die vor diesem Zeitpunkt geschlossen worden sind, nicht anzuwenden.
+(20) §28a Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.60/2007 tritt mit 1.November 2007 in Kraft.
+(21) §3 Abs.5 in der Fassung des Bundesgesetzes BGBl.I Nr.21/2008 tritt am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen werden.
+(22) §28a Abs.1 in der Fassung des Bundesgesetzes BGBl.INr.66/2009 tritt mit 1.November 2009 in Kraft; §31a tritt mit Ablauf des 31.Oktober 2009 außer Kraft, ist jedoch weiterhin auf Geschäftsfälle anzuwenden, bei denen eine Zahlungskarte oder deren Daten vor dem 1.November 2009 missbräuchlich verwendet worden sind.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
@@ -775,11 +776,11 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 27b Abs. 2 der Bundesminister für Finanzen, hinsichtlich des § 32 der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40090166","since":"2007-08-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40107633","since":"2009-07-16"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 60/2007, zu § 28a, BGBl. Nr. 140/1979)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2006/31/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente in Bezug auf bestimmte Fristen (ABl. Nr. L 114 vom 27.04.2006, S. 60) und der Richtlinie 2006/73/EG der Kommission zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. Nr. L 241 vom 02.09.2006, S. 26).
+**(Anm.: aus BGBl. I Nr. 66/2009, zu § 28a, BGBl. Nr. 140/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/64/EG des Europäischen Parlaments und des Rates vom 13. November 2007 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG (ABl. Nr. L 319 vom 5.12. 2007, S. 1) und der Richtlinie 2009/14/EG des Europäischen Parlaments und des Rates vom 11. März 2009 zur Änderung der Richtlinie 94/19/EG über Einlagensicherungssysteme im Hinblick auf die Deckungssumme und die Auszahlungsfrist (ABl. Nr. L 68 vom 13.3.2009, S. 3).
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
