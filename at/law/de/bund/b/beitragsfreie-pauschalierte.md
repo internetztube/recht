@@ -31,6 +31,7 @@ tätig sind, sofern diese Tätigkeit nicht den Hauptberuf und die Hauptquelle ih
 § 2. Fahrt- und Reisekostenvergütungen für die Teilnahme an Veranstaltungen (Wettkämpfen) sind im Pauschalbetrag nach § 1 nicht berücksichtigt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40036991","since":"2002-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40108796","since":"2009-07-29","amended_by":"BGBl. II Nr. 246/2009"} -->
 
-§ 3. Diese Verordnung tritt mit 1. November 2002 in Kraft. Die Verordnungen BGBl. II Nr. 41/1998 und BGBl. II Nr. 248/1999 treten mit Ablauf des 31. Oktober 2002 außer Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. November 2002 in Kraft. Die Verordnungen BGBl. II Nr. 41/1998 und BGBl. II Nr. 248/1999 treten mit Ablauf des 31. Oktober 2002 außer Kraft.
+(2) § 1 Z 1 tritt mit Ablauf des 31. Juli 2009 außer Kraft; § 2 in der Fassung der Verordnung BGBl. II Nr. 246/2009 tritt mit 1. August 2009 in Kraft.
