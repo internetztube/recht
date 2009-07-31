@@ -19,13 +19,15 @@ language_status: "official"
 Im Interesse der Förderung des Tourismus wird der Regionalverband LEITHAAUEN Neusiedlersee errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009286","since":"2009-05-15","amended_by":"LGBl. Nr. 37/2009"} -->
+<!-- {"label":"§ 2","id":"LBG40009410","since":"2009-07-31","amended_by":"LGBl. Nr. 61/2009"} -->
 
-§ 2. Dem Regionalverband LEITHAAUEN Neusiedlersee gehören die örtlichen Tourismusverbände folgender Gemeinden an:
+**§ 2**
+Dem Regionalverband LEITHAAUEN Neusiedlersee gehören die örtlichen Tourismusverbände folgender Gemeinden an:
 - 1. Deutsch Jahrndorf,
 - 2. Edelstal,
 - 3. Gattendorf,
 - 4. Kittsee,
-- 5. Nickelsdorf,
-- 6. Neudorf bei Parndorf und
-- 7. Pama.
+- 5. Neudorf bei Parndorf,
+- 6. Nickelsdorf,
+- 7. Pama und
+- 8. Zurndorf.
