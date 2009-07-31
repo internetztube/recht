@@ -361,13 +361,6 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 - e) über 600 km monatlich 58 €.
 Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft verkehrenden öffentlichen Verkehrsmittels zu messen. Sofern ein öffentliches Verkehrsmittel auf der Strecke nicht verkehrt, ist die Entfernung nach der kürzesten Straßenverbindung zu messen.
 
-## § 30o
-<!-- {"label":"§ 30o","id":"NOR40036152","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
-
-§ 30o. (1) Die Fahrtenbeihilfe wird für einen Lehrling nur einmal gewährt. Wird die Familienbeihilfe für den Lehrling gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Fahrtenbeihilfe der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
-(2) Die Fahrtenbeihilfe für Lehrlinge wird für jeden Monat gewährt, in dem der Lehrling auf Grund eines gültigen Lehrverhältnisses in Ausbildung steht, in einem Kalenderjahr jedoch höchstens für neun Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge gemäß § 30n Abs. 1 vor, so ist diese Fahrtenbeihilfe in Höhe des höheren Pauschbetrages zu gewähren. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge für die Fahrt zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft (§ 30n Abs. 2) vor, so ist diese Fahrtenbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
-(3) Liegen in einem Monat die Voraussetzungen für die Gewährung der Schulfahrtbeihilfe gemäß § 30c (4) und der Fahrtenbeihilfe gemäß § 30n (2) für Lehrlinge vor, so ist die Fahrtenbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
-
 ## § 30p
 <!-- {"label":"§ 30p","id":"NOR12110421","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
