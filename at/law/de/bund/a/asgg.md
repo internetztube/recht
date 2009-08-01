@@ -850,10 +850,10 @@ ZPO;
 § 80. Schriften, Amtshandlungen und Vollmachten sind von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit. Wird außerhalb des Verfahrens über Sozialrechtssachen von den Schriften oder Vollmachten Gebrauch gemacht, so sind die Stempelgebühren zu entrichten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40105086","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 81","id":"NOR40110115","since":"2009-08-01","amended_by":"BGBl. I Nr. 97/2009"} -->
 
 **Verständigung vom Verfahrensausgang**
-§ 81. Eine Ausfertigung der Entscheidung, mit der die Sozialrechtssache für die Instanz vollständig erledigt wird, ist auch dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz unmittelbar zu übersenden.
+§ 81. Eine Ausfertigung der Entscheidung, mit der die Sozialrechtssache für die Instanz vollständig erledigt wird, ist auch dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz im Wege des elektronischen Rechtsverkehrs zu übermitteln.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12011342","since":"1987-01-01"} -->
