@@ -108,10 +108,10 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 (2) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40059400","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40108836","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Anwendung der Vorschriften des Arbeitslosenversicherungsgesetzes 1958**
-§ 13. Die §§ 8, 9, 10, 11, 12, 21a und 22 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 sind mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes die Sonderunterstützung tritt. Bei der Anrechnung von Einkommen aus einer vorübergehenden Beschäftigung sind Sonderzahlungen von der Anrechnung ausgenommen.
+§ 13. Die §§ 7 bis 12, 21a, 22 Abs. 1 und 3, 39a Abs. 1 dritter bis fünfter Satz sowie 49 des Arbeitslosenversicherungsgesetzes 1977 sind mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes die Sonderunterstützung tritt. Bei der Anrechnung von Einkommen aus einer vorübergehenden Beschäftigung sind Sonderzahlungen von der Anrechnung ausgenommen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12111615","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
