@@ -40,12 +40,12 @@ language_status: "official"
 (3) Die bloße Mitgliedschaft in einem Revisionsverband bewirkt keine Befangenheit oder Ausgeschlossenheit des von diesem Revisionsverband bestellten Revisors bei der Durchführung einer Revision, einer Abschlussprüfung oder einer Bankprüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitglieds oder Mitarbeiters eines Revisionsverbands kann nicht den Schluss begründen, dass auch eine andere Person, die bei diesem Revisionsverband oder einem anderen unter derselben Bezeichnung agierenden Revisionsverband angestellt oder von diesem Revisionsverband bestellt worden ist, befangen oder ausgeschlossen wäre, es sei denn, dass der Mitarbeiter oder das Organmitglied auf das Ergebnis der Prüfung Einfluss nehmen kann.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12039180","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40109065","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Durchführung der Revision**
 § 4. (1) Der Revisor hat das Recht, die Bücher und Schriften der Genossenschaft sowie die Vermögensgegenstände und Schulden zu prüfen; zu diesem Zweck sind ihm alle Aufklärungen und Nachweise zu geben, die er für eine sorgfältige Revision benötigt. Er kann insbesondere alle Geschäfts- und Betriebsräume der Genossenschaft betreten und sämtliche Bestände prüfen, alle Unterlagen einschließlich Datenträger einsehen und Ablichtungen herstellen, von Mitgliedern des Vorstands und Aufsichtsrats, Beschäftigten sowie sonstigen Beauftragten der Genossenschaft Aufklärungen, in Einzelfällen von Mitgliedern, Gläubigern oder Schuldnern Auskünfte mündlich oder schriftlich einholen und zur Feststellung wichtiger Umstände jederzeit ein Protokoll aufnehmen. Soweit es für eine sorgfältige Revision erforderlich ist, hat der Revisor diese Rechte auch gegenüber Unternehmen im Sinn des § 1 Abs. 2.
 (2) Der Revisor hat dem Vorstand der Genossenschaft den Beginn der Revision spätestens mit deren Beginn anzuzeigen. Der Vorstand hat den Vorsitzenden des Aufsichtsrats, wenn ein solcher besteht, vom Beginn der Revision unverzüglich zu unterrichten und auf dessen Verlangen oder auf Verlangen des Revisors den Aufsichtsrat der Revision zuzuziehen.
-(3) Stellt der Revisor bei Wahrnehmung seiner Aufgaben Tatsachen fest, die den Bestand der geprüften Genossenschaft oder eines Unternehmens im Sinn des § 1 Abs. 2 gefährden oder ihre Entwicklung wesentlich beeinträchtigen können oder die schwerwiegende Verstöße des Vorstands oder des Aufsichtsrats gegen Gesetz oder Genossenschaftsvertrag erkennen lassen, so hat er darüber unverzüglich dem Vorstand und dem Aufsichtsrat, wenn ein solcher besteht, zu berichten. Er hat auch unverzüglich zu berichten, wenn er die Voraussetzungen für die Vermutung eines Reorganisationsbedarfs (§ 22 Abs. 1 Z 1 URG) feststellt; im Bericht sind die Eigenmittelquote (§ 23 URG) und die fiktive Schuldentilgungsdauer (§ 24 URG) anzugeben. Der Revisor hat den gesetzlichen Vertretern eines Tochterunternehmens im Sinn des § 1 Abs. 2 mitzuteilen, daß er den Organen der geprüften Genossenschaft von der Bestandsgefährdung oder Entwicklungsbeeinträchtigung des Unternehmens berichtet hat. Der Vorstand der geprüften Genossenschaft hat bei Vorliegen einer Bestandsgefährdung oder wesentlichen Entwicklungsbeeinträchtigung unverzüglich eine Generalversammlung zur Beschlußfassung über die festgestellten Tatsachen einzuberufen, es sei denn, daß die festgestellten Tatsachen ein Unternehmen im Sinn des § 1 Abs. 2 betreffen und eine Gefahr für die Genossenschaft nicht besteht. Wenn der Revisionsbericht nicht rechtzeitig vor der Generalversammlung fertiggestellt werden kann, hat der Revisor einen schriftlichen Zwischenbericht über die festgestellten Tatsachen zu erstellen; für den Zwischenbericht gelten § 5 Abs. 2, § 6 Abs. 3 und 4 sinngemäß.
+(3) Stellt der Revisor bei Wahrnehmung seiner Aufgaben Tatsachen fest, die den Bestand der geprüften Genossenschaft oder eines Unternehmens im Sinn des § 1 Abs. 2 gefährden oder ihre Entwicklung wesentlich beeinträchtigen können oder die schwerwiegende Verstöße des Vorstands oder des Aufsichtsrats gegen Gesetz oder Genossenschaftsvertrag erkennen lassen, so hat er darüber unverzüglich dem Vorstand und dem Aufsichtsrat, wenn ein solcher besteht, zu berichten. Er hat auch unverzüglich zu berichten, wenn er die Voraussetzungen für die Vermutung eines Reorganisationsbedarfs (§ 22 Abs. 1 Z 1 URG) feststellt; im Bericht sind die Eigenmittelquote (§ 23 URG) und die fiktive Schuldentilgungsdauer (§ 24 URG) anzugeben. Der Revisor hat den gesetzlichen Vertretern eines Tochterunternehmens im Sinn des § 1 Abs. 2 mitzuteilen, daß er den Organen der geprüften Genossenschaft von der Bestandsgefährdung oder Entwicklungsbeeinträchtigung des Unternehmens berichtet hat. Der Vorstand der geprüften Genossenschaft hat bei Vorliegen einer Bestandsgefährdung unverzüglich eine Generalversammlung einzuberufen und dieser davon Anzeige zu machen, es sei denn, dass die Bestandsgefährdung ein Unternehmen im Sinn des § 1 Abs. 2 betrifft und eine Gefahr für die Genossenschaft nicht besteht. Wenn der Revisionsbericht nicht rechtzeitig vor der Generalversammlung fertiggestellt werden kann, hat der Revisor einen schriftlichen Zwischenbericht über die festgestellten Tatsachen zu erstellen; für den Zwischenbericht gelten § 5 Abs. 2, § 6 Abs. 3 und 4 sinngemäß.
 (4) Vor Abschluß der Revision hat der Revisor dem Vorstand der Genossenschaft über das voraussichtliche Ergebnis der Revision mündlich zu berichten (Prüfungsabschlußsitzung). Der Vorstand hat den Vorsitzenden des Aufsichtsrats, wenn ein solcher besteht, von der Prüfungsabschlußsitzung unverzüglich zu unterrichten und auf dessen Verlangen oder auf Verlangen des Revisors den Aufsichtsrat der Sitzung zuzuziehen. Von der Prüfungsabschlußsitzung kann abgesehen werden, wenn keine Mängel von Belang festgestellt wurden.
 
 ## Art. 1 § 5
@@ -68,10 +68,10 @@ language_status: "official"
 (4) In der Generalversammlung sind die Kurzfassung des Revisionsberichts und die Stellungnahme des Revisionsverbands zu verlesen. Im Anschluß daran hat sich der Aufsichtsrat oder, wenn ein solcher nicht besteht, der Vorstand über das Ergebnis der Revision zu erklären.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12039183","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40109066","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Einberufung einer außerordentlichen Generalversammlung durch den Revisor**
-§ 7. (1) Wenn die Beschlußfassung über den Revisionsbericht verzögert wird, die Generalversammlung bei der Beschlußfassung unzulänglich über wesentliche Feststellungen oder Beanstandungen im Revisionsbericht unterrichtet war oder der Vorstand nicht unverzüglich eine Generalversammlung zur Beschlußfassung über festgestellte Mängel im Sinn des § 4 Abs. 3 einberuft, so hat das Gericht auf Antrag des Revisors oder des Revisonsverbands den Revisor zu ermächtigen, eine außerordentliche Generalversammlung der Genossenschaft auf deren Kosten einzuberufen, und zu bestimmen, über welche Gegenstände zwecks Beseitigung festgestellter Mängel verhandelt und beschlossen werden soll. Zugleich hat das Gericht den Vorsitzenden der Versammlung zu bestimmen. Auf die Ermächtigung muß bei der Einberufung hingewiesen werden.
+§ 7. Wenn die Beschlußfassung über den Revisionsbericht verzögert wird, die Generalversammlung bei der Beschlußfassung unzulänglich über wesentliche Feststellungen oder Beanstandungen im Revisionsbericht unterrichtet war oder der Vorstand nicht unverzüglich eine Generalversammlung zur Anzeige einer festgestellten Bestandsgefährdung (§ 4 Abs. 3 vierter Satz) einberuft, so hat das Gericht auf Antrag des Revisors oder des Revisonsverbands den Revisor zu ermächtigen, eine außerordentliche Generalversammlung der Genossenschaft auf deren Kosten einzuberufen, und zu bestimmen, über welche Gegenstände zwecks Beseitigung festgestellter Mängel verhandelt und beschlossen werden soll. Zugleich hat das Gericht den Vorsitzenden der Versammlung zu bestimmen. Auf die Ermächtigung muß bei der Einberufung hingewiesen werden.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12039184","since":"1998-01-01"} -->
@@ -82,11 +82,11 @@ language_status: "official"
 (3) Der Revisor oder, wenn der Revisor durch einen Revisionsverband bestellt wurde, der Revisionsverband hat überdies dem Gericht binnen der Nachfrist nicht abgestellte Mängel anzuzeigen, die ein Einschreiten des Gerichts gemäß den §§ 87 bis 89 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften begründen könnten.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12039185","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR40109067","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Revisionskosten**
 § 9. (1) Ist die geprüfte Genossenschaft Mitglied eines Revisionsverbands, so hat sie die auf Grundlage des Verbandsstatuts festgesetzten Revisionskosten zu bezahlen. Die Revisionskosten müssen angemessen sein.
-(2) Der vom Gericht bestellte Revisor hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit. Diese von der geprüften Genossenschaft zu entrichtenden Beträge bestimmt das Gericht unter Bedachtnahme auf die Honorarempfehlungen der Kammer der Wirtschaftstreuhänder (§ 17 Abs. 2 des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948).
+(2) Der vom Gericht bestellte Revisor hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit. Diese von der geprüften Genossenschaft zu entrichtenden Beträge bestimmt das Gericht.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR40070320","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -375,7 +375,7 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40098249","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40109068","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
@@ -387,6 +387,7 @@ language_status: "official"
 (7) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 anhängigen Verfahren auf Zulassung als Revisor sind nach der bis zum 31. Mai 2008 geltenden Rechtslage zu Ende zu führen.
 (8) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 eingetragene Revisoren bleiben weiterhin zugelassen. Die Zulassung ist nur bei Wegfall einer allgemeinen Voraussetzung gemäß § 13 zu widerrufen.
 (9) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 bestehenden Prüfungsausschüsse, die nach der bis zum 31. Mai 2008 geltenden Rechtslage bestellt worden sind, bleiben für die vorgesehene Funktionsdauer bestehen.
+(10) § 4 Abs. 3 und § 7 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -487,3 +488,11 @@ language_status: "official"
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 3, 13 19 und 23, BGBl. I Nr. 127/1997)**
 § 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
+
+## Art. 11 § 2
+<!-- {"label":"Art. 11 § 2","id":"NOR40109069","since":"2009-08-01"} -->
+
+**Artikel 11**
+**Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 71/2009, zu den §§ 4, 7 und 9, BGBl. I Nr. 127/1997)**
+§ 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
