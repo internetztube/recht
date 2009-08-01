@@ -213,7 +213,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 11. Die Dienstgeber (§ 13) haben jeden von ihnen beschäftigten, in der Kranken- oder Unfallversicherung Versicherten binnen einer Woche nach Beginn der Versicherung bei der Versicherungsanstalt anzumelden und binnen einer Woche nach dem Ende der Versicherung bei dieser abzumelden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12095473","since":"1971-01-01","amended_by":"BGBl. Nr. 388/1970"} -->
+<!-- {"label":"§ 12","id":"NOR40110469","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Meldung von Änderungen**
 § 12. (1) Die Dienstgeber (§ 13) haben während des Bestandes der Versicherung jede für diese bedeutsame Änderung im Dienstverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Gehaltsanspruches, Antritt und Dauer eines Urlaubes gegen Einstellung der Bezüge, binnen einer Woche der Versicherungsanstalt zu melden.
@@ -340,7 +340,7 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40080839","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 20b","id":"NOR40110470","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -756,7 +756,7 @@ gewährt werden.
 Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft werden auch die notwendigen Reise(Fahrt)- und Transportkosten (§§ 82 und 83) gewährt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12117801","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 53","id":"NOR40110472","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Eintritt des Versicherungsfalles**
 § 53. (1) Der Versicherungsfall gilt als eingetreten:
@@ -775,7 +775,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40094919","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 55","id":"NOR40110473","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Anspruchsberechtigung während der Versicherung und nach dem Ausscheiden aus der Versicherung**
 § 55. (1) Versicherte und deren Angehörige (§ 56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
@@ -794,7 +794,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40088226","since":"2007-07-01","amended_by":"BGBl. I Nr. 32/2007"} -->
+<!-- {"label":"§ 56","id":"NOR40110474","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -1027,7 +1027,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 § 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege gebührt ein Pflegekostenzuschuss. Dieser ist für Versicherte, die in einer Krankenanstalt nach § 149 Abs. 3 erster Satz ASVG, mit der kein Vertrag besteht, aufgenommen wurden, vom Fonds nach § 149 Abs. 3 zweiter Satz ASVG im Namen der Sozialversicherung in der Höhe zu leisten, die sich aus der Anwendung des § 149 Abs. 3 vorletzter Satz ASVG ergibt. In allen übrigen Fällen ist der Pflegekostenzuschuss in der Satzung der Versicherungsanstalt in dem Ausmaß festzusetzen, der dem Durchschnitt der vom Fonds pro Verpflegstag aufzuwendenden Mittel entspricht.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40071327","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 69","id":"NOR40110475","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 69. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht.
@@ -1679,7 +1679,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (6) Bedienstete eines Sozialversicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40034093","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
+<!-- {"label":"§ 133","id":"NOR40110476","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Entsendung der Versicherungsvertreter**
 § 133. (1) Die Versicherungsvertreter aus der Gruppe der Dienstnehmer sind für Landesstellenausschüsse vom zuständigen Landeshauptmann, für die übrigen Verwaltungskörper vom Bundesminister für Arbeit und Soziales zu entsenden. Die entsendeberechtigten Stellen haben hiezu Vorschläge des Österreichischen Gewerkschaftsbundes einzuholen, welche dieser im Einvernehmen mit der in Betracht kommenden Gewerkschaft zu erstatten hat. Die Versicherungsvertreter aus der Gruppe der Dienstgeber sind für Landesstellenausschüsse vom zuständigen Landeshauptmann im Einvernehmen mit der zuständigen Finanzlandesbehörde, für die übrigen Verwaltungskörper vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu entsenden. Kommt ein Einvernehmen zwischen dem Landeshauptmann und der Finanzlandesbehörde nicht zustande, so entsendet auf Antrag einer dieser beiden Stellen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen die Dienstgebervertreter. Bei der Entsendung ist auf die fachliche Eignung Bedacht zu nehmen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung der Versicherungsanstalt ist unzulässig.
@@ -1794,11 +1794,11 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (2) Über die im Abs. 1 Z 2 und 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12095633","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 145","id":"NOR40110467","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Aufgaben des Vorstandes und Vertretung der Versicherungsanstalt**
 § 145. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch das Gesetz der Generalversammlung oder einem Landesstellenausschuß zugewiesen ist, sowie die Vertretung der Versicherungsanstalt. Er kann unbeschadet seiner eigenen Verantwortlichkeit Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen sowie einem Landesstellenausschuß einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann bzw. dem Vorsitzenden eines Landesstellenausschusses und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Versicherungsanstalt übertragen.
-(2) In jenen Fällen, in denen der Vorstand die Vertretung der Versicherungsanstalt übertragen hat, genügt zum Nachweis der Vertretungsbefugnis eine Bescheinigung der Aufsichtsbehörde.
+(2) Die Vertretungsbefugnis natürlicher Personen wird durch eine Bescheinigung der Aufsichtsbehörde oder einen Auszug aus dem die sonstigen Betroffenen erfassenden Teil des Ergänzungsregisters (§ 6 Abs. 4 in Verbindung mit § 2 Z 7 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004) nachgewiesen.
 (3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
 
 ## § 146
