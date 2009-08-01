@@ -18,13 +18,13 @@ language_status: "official"
 § 1. Bei Erhöhung des Grundkapitals von Aktiengesellschaften oder des Stammkapitals von Gesellschaften mit beschränkter Haftung aus Gesellschaftsmitteln sind die Vorschriften des Aktiengesetzes 1965, BGBl. Nr. 98, und des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung nach der Maßgabe der folgenden Bestimmungen anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40021757","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40109027","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 § 2. (1) Über die Kapitalerhöhung aus Gesellschaftsmitteln beschließt die Hauptversammlung (Generalversammlung) mit der Mehrheit, die für die Beschlußfassung über eine Kapitalerhöhung (Erhöhung des Stammkapitals) nach Gesetz oder Satzung (Gesellschaftsvertrag) erforderlich ist. Für die einzelnen Aktiengattungen bedarf es des im § 149 Abs. 2 des Aktiengesetzes 1965 vorgesehenen Beschlusses der Aktionäre der einzelnen Gattungen auch dann nicht, wenn dies in der Satzung vorgesehen ist.
 (2) Die Kapitalerhöhung aus Gesellschaftsmitteln kann nur mit Rückwirkung zum Beginn eines Geschäftsjahres in einer solchen Hauptversammlung (Generalversammlung) beschlossen werden, der der vorausgehende festgestellte Jahresabschluß vorliegt oder die über diesen beschlossen hat. Bei Aktiengesellschaften muß der Jahresabschluß mit einem uneingeschränkten Bestätigungsvermerk der Abschlußprüfer versehen sein; ein eingeschränkter Bestätigungsvermerk hindert jedoch dann nicht die Kapitalerhöhung aus Gesellschaftsmitteln, wenn dies im Prüfungsbericht (Abs. 5) ausdrücklich erklärt wird. Die Gewinnbeteiligung der neuen Anteilsrechte beginnt, falls nicht andersbeschlossen wird, mit dem Beginn des Geschäftsjahres, in dem die Kapitalerhöhung aus Gesellschaftsmitteln beschlossen worden ist.
 (3) Nur in dem im Abs. 2 bezeichneten Jahresabschluß ausgewiesene offene Rücklagen einschließlich eines Gewinnvortrages können umgewandelt werden, soweit ihnen nicht ein Verlust einschließlich eines Verlustvortrages gegenübersteht. Für bestimmte Zwecke gebildete Rücklagen können nur umgewandelt werden, soweit dies mit ihrer Zweckbestimmung vereinbar ist. Die gebundenen Rücklagen können nur umgewandelt werden, soweit sie den zehnten oder den in der Satzung bestimmten höheren Teil des Grundkapitals nach der Umwandlung übersteigen.
 (4) Der der Kapitalerhöhung aus Gesellschaftsmitteln zugrunde gelegte Jahresabschluß muß zu einem Stichtag aufgestellt sein, der nicht mehr als neun Monate vor der Anmeldung des Beschlusses über diese Kapitalerhöhung zur Eintragung in das Firmenbuch liegt.
-(5) Wird eine Kapitalerhöhung aus Gesellschaftsmitteln einer Aktiengesellschaft beantragt, so hat der Vorstand einen Bericht aufzustellen und der Hauptversammlung vorzulegen, in dem die Vorschläge für diese Kapitalerhöhung zu machen und die wesentlichen Umstände darzulegen sind, die für die Vorschläge maßgebend sind. Auf den Bericht ist im übrigen § 243 HGB sinngemäß anzuwenden. Dieser Bericht ist durch den oder die zur Prüfung des Jahresabschlusses (Abs. 2) bestellten Abschlußprüfer gesondert zu prüfen; die Prüfung hat sich darauf zu erstrecken, ob der Vorschlag für die Kapitalerhöhung aus Gesellschaftsmitteln den gesetzlichen Bestimmungen entspricht. Der Prüfungsbericht ist dem Vorstand, dem Aufsichtsrat und der Hauptversammlung vorzulegen. Werden in dieser Gegenvorschläge gemacht, so hat (haben) der (die) Abschlußprüfer über sie vor der Beschlußfassung der Hauptversammlung zu berichten; wird dieser Bericht mündlich erstattet, so ist er in der Niederschrift über die Hauptversammlung (§ 111 Aktiengesetz 1965) anzuführen.
+(5) Wird eine Kapitalerhöhung aus Gesellschaftsmitteln einer Aktiengesellschaft beantragt, so hat der Vorstand einen Bericht aufzustellen und der Hauptversammlung vorzulegen, in dem die Vorschläge für diese Kapitalerhöhung zu machen und die wesentlichen Umstände darzulegen sind, die für die Vorschläge maßgebend sind. Auf den Bericht ist im übrigen § 243 UGB sinngemäß anzuwenden. Dieser Bericht ist durch den oder die zur Prüfung des Jahresabschlusses (Abs. 2) bestellten Abschlußprüfer gesondert zu prüfen; die Prüfung hat sich darauf zu erstrecken, ob der Vorschlag für die Kapitalerhöhung aus Gesellschaftsmitteln den gesetzlichen Bestimmungen entspricht. Der Prüfungsbericht ist dem Vorstand, dem Aufsichtsrat und der Hauptversammlung vorzulegen. Werden in dieser Gegenvorschläge gemacht, so hat (haben) der (die) Abschlußprüfer über sie vor der Beschlußfassung der Hauptversammlung zu berichten; wird dieser Bericht mündlich erstattet, so ist er in der Niederschrift über die Hauptversammlung (§ 120 AktG) anzuführen.
 (6) Der Abschlußprüfung (Abs. 2) und der Prüfung gemäß Abs. 5 steht die aufsichtsbehördliche Prüfung (§ 259 Abs. 2 Aktiengesetz 1965) gleich.
 
 ## § 3
@@ -62,6 +62,11 @@ language_status: "official"
 
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 6 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR40109028","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+
+§ 8. § 2 Abs. 5 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, tritt mit 1. August 2009 in Kraft und ist auf Kapitalerhöhungen aus Gesellschaftsmitteln anzuwenden, bei denen die Hauptversammlung nach dem 31. Juli 2009 einberufen wird. Auf Kapitalerhöhungen, bei denen die Hauptversammlung vor diesem Zeitpunkt einberufen wurde, ist § 2 Abs. 5 in der bisher geltenden Fassung weiter anzuwenden.
+
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12160262","since":"1990-08-01"} -->
 
@@ -80,3 +85,11 @@ Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist
 (Anm.: Abs. 2 betrifft das Handelsgesetzbuch, RGBl. S 219/1897)
 (Anm.: Abs. 3 Außerkrafttretensbestimmung)
 (Anm.: Abs. 4 Vollziehungsklausel)
+
+## Art. 11 § 2
+<!-- {"label":"Art. 11 § 2","id":"NOR40109029","since":"2009-08-01"} -->
+
+**Artikel 11**
+**Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 71/2009, zu § 2, BGBl. Nr. 171/1967)**
+§ 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
