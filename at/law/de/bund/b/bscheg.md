@@ -185,7 +185,7 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 (4) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007 tritt mit 1. Juni 2007, § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2007 tritt mit 1. Jänner 2007 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40088243","since":"2007-01-01","amended_by":"BGBl. I Nr. 35/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40108858","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Übergangsbestimmungen**
-§ 20. In den Jahren 2007 bis 2009 ist zur Deckung des Aufwandes ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik in der Höhe von jeweils 2,5 Mio. € zu leisten. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
+§ 20. In den Jahren 2007 bis 2011 ist zur Deckung des Aufwandes ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik in der Höhe von jeweils 2,5 Mio. € zu leisten. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
