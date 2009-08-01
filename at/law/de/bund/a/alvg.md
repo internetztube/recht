@@ -88,7 +88,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40059651","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40108761","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **ARTIKEL II**
 **Leistungen**
@@ -104,7 +104,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - 1. Krankenversicherung für Bezieher der Leistungen nach Abs. 1 Z 1 bis 4 sowie 6 und 7;
 - 2. Unfallversicherung für Bezieher der Leistungen nach Abs. 1 Z 1, 2 und 4 nach Maßgabe des § 40a;
 - 3. Pensionsversicherung für Bezieher der Leistungen nach Abs. 1 Z 1, 2, 4, 6 und 7;
-- 4. Pensionsversicherung für Personen, die ausschließlich wegen Anrechnung des Einkommens des Partners oder der Partnerin keine Notstandshilfe erhalten.
+- 4. Krankenversicherung und Pensionsversicherung für Personen, die ausschließlich wegen Anrechnung des Einkommens des Partners oder der Partnerin keine Notstandshilfe erhalten.
 (3) Als Versicherungen aus Mitteln der Arbeitslosenversicherung werden gewährt:
 - 1. Krankenversicherung, Unfallversicherung und Pensionsversicherung für Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes nach dem Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994;
 - 2. Krankenversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
@@ -518,7 +518,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 103/2001)
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR40059660","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR40120685","since":"2009-08-01","amended_by":"BGBl. I Nr. 63/2010"} -->
 
 **Pensionsversicherungsanspruch**
 § 34. Wer ausschließlich wegen der Berücksichtigung des Einkommens des Ehepartners (der Ehepartnerin, des Lebensgefährten, der Lebensgefährtin) mangels Notlage keinen Anspruch auf Notstandshilfe hat, hat für die Dauer der Erfüllung der übrigen Voraussetzungen für den Bezug von Notstandshilfe Anspruch auf Pensionsversicherung wie während des Bezuges von Notstandshilfe. Auf den Anspruch auf Pensionsversicherung sind insbesondere § 7, mit Ausnahme des Abs. 1 Z 2 und 3, sowie die §§ 8 bis 13, 16, 17, 22, 24, 46, 47, 49 und 50 mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes der Pensionsversicherungsanspruch tritt. Bei der Beurteilung, ob die Voraussetzungen für den Fortbezug von Notstandshilfe gemäß § 37 erfüllt sind, sind Zeiträume mit Anspruch auf Pensionsversicherung Zeiträumen des Bezuges von Notstandshilfe gleich zu stellen. Die Pensionsversicherung ist jeweils für einen bestimmten, jedoch 52 Wochen nicht übersteigenden Zeitraum zu gewähren.
@@ -612,16 +612,29 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (5) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld nach Altersteilzeit getroffen wurden, sind die für das Arbeitslosengeld getroffenen Regelungen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld nach Altersteilzeit anzuwenden.
 
 ## Art. 2 § 39a
-<!-- {"label":"Art. 2 § 39a","id":"NOR40053743","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"Art. 2 § 39a","id":"NOR40108766","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Übergangsgeld**
-§ 39a. (1) Personen, die das frühestmögliche Anfallsalter für die vorzeitige Alterspension gemäß § 253a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 in den Jahren 2004 bis 2006 erfüllen, haben bis zur Erfüllung der Voraussetzungen für eine Alterspension, längstens jedoch bis zum Ablauf des Kalendermonates, in dem das Regelpensionsalter erreicht wird, Anspruch auf ein Übergangsgeld, wenn sie in den letzten fünfzehn Monaten mindestens 52 Wochen arbeitslos im Sinne des § 12 (allenfalls mit Ausnahme des Abs. 3 lit. f) sind und trotz intensiver Bemühungen keine neue Beschäftigung antreten können. Der Zeitraum von 52 Wochen verlängert sich um Zeiträume gemäß § 15 Abs. 3 Z 1. Wenn keine Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit besteht, kann die regionale Geschäftsstelle im Rahmen der Richtlinie des Arbeitsmarktservice (§ 38b AMSG) nach Anhörung des Regionalbeirates festlegen, dass solche Personen sich für eine bestimmte Zeit nicht ständig zur Aufnahme und Ausübung einer Beschäftigung bereithalten (§ 7 Abs. 3 Z 1) müssen. Während dieser Zeit sind § 49 (Kontrollmeldungen) und § 16 Abs. 1 lit. g (Ruhen bei Auslandsaufenthalt) nicht anzuwenden. Die regionale Geschäftsstelle hat für diese Personen nach Anhörung des Regionalbeirates festzulegen, dass sie der Arbeitsvermittlung wieder ständig zur Verfügung stehen müssen, wenn begründete Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt besteht.
+§ 39a. (1) Personen, die das frühestmögliche Anfallsalter für die vorzeitige Alterspension gemäß § 253a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 in den Jahren 2004 bis 2010 erfüllen, haben bis zur Erfüllung der Voraussetzungen für eine Alterspension, längstens jedoch bis zum Ablauf des Kalendermonates, in dem das Regelpensionsalter erreicht wird, Anspruch auf ein Übergangsgeld, wenn sie in den letzten fünfzehn Monaten mindestens 52 Wochen arbeitslos im Sinne des § 12 (allenfalls mit Ausnahme des Abs. 3 lit. f) sind und trotz intensiver Bemühungen keine neue Beschäftigung antreten können. Der Zeitraum von 52 Wochen verlängert sich um Zeiträume gemäß § 15 Abs. 3 Z 1. Wenn keine Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit besteht, kann die regionale Geschäftsstelle im Rahmen der Richtlinie des Arbeitsmarktservice (§ 38b AMSG) nach Anhörung des Regionalbeirates festlegen, dass solche Personen sich für eine bestimmte Zeit nicht ständig zur Aufnahme und Ausübung einer Beschäftigung bereithalten (§ 7 Abs. 3 Z 1) müssen. Während dieser Zeit sind § 49 (Kontrollmeldungen) und § 16 Abs. 1 lit. g (Ruhen bei Auslandsaufenthalt) nicht anzuwenden. Die regionale Geschäftsstelle hat für diese Personen nach Anhörung des Regionalbeirates festzulegen, dass sie der Arbeitsvermittlung wieder ständig zur Verfügung stehen müssen, wenn begründete Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt besteht.
 (2) Das Übergangsgeld gebührt in der Höhe des um 25 vH erhöhten Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Familienzuschläge, mindestens jedoch in der Höhe des Arbeitslosengeldes, wenn dieses auf Grund eines Ergänzungsbetrages höher ist.
 (3) Bei der Ermittlung der Anwartschaft für den Anspruch auf Arbeitslosengeld bereits herangezogene Zeiten können für den einem weiteren Anspruch auf Arbeitslosengeld gleich gestellten Anspruch auf Übergangsgeld neuerlich berücksichtigt werden. Die Anwartschaft erfüllt auch, wer in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt war, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres erstreckt wird.
 (4) § 23 (Bevorschussung von Leistungen aus der Pensionsversicherung) ist mit Ausnahme des Abs. 7 mit der Maßgabe anzuwenden, dass das Übergangsgeld an die Stelle des Arbeitslosengeldes tritt.
 (5) Für den Fortbezug von Übergangsgeld gilt § 19 Abs. 1 mit der Maßgabe, dass an die Stelle des Arbeitslosengeldes das Übergangsgeld tritt. Im Übrigen gelten für das Übergangsgeld die für das Arbeitslosengeld festgelegten Bestimmungen.
 (6) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld getroffen wurden, sind die für das Arbeitslosengeld getroffenen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld anzuwenden.
-(7) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung auch Personen den Zugang zum Übergangsgeld ermöglichen, die das gemäß Abs. 1 maßgebliche Anfallsalter erst nach Ablauf des Jahres 2006, jedoch vor Ablauf des Jahres 2009 erreichen. Voraussetzung dafür ist, dass auf Grund der Lage und Entwicklung des Arbeitsmarktes im betreffenden Jahr oder in den betreffenden Jahren noch ungünstige Beschäftigungsaussichten bestehen.
+(7) Für Personen, die das frühestmögliche Anfallsalter für die vorzeitige Alterspension gemäß § 253a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 erst nach 2010 erfüllen, gelten die Abs. 1 bis 6 ab Erreichung folgenden Mindestalters
+- 1. im Jänner bis April 2011 für Frauen 56 Jahre 9 Monate und für Männer 61 Jahre 9 Monate,
+- 2. im Mai bis August 2011 für Frauen 57 Jahre und für Männer 62 Jahre,
+- 3. im September bis Dezember 2011 für Frauen 57 Jahre 3 Monate und für Männer 62 Jahre 3 Monate,
+- 4. im Jänner bis April 2012 für Frauen 57 Jahre 6 Monate und für Männer 62 Jahre 6 Monate,
+- 5. im Mai bis August 2012 für Frauen 57 Jahre 9 Monate und für Männer 62 Jahre 9 Monate,
+- 6. im September bis Dezember 2012 für Frauen 58 Jahre und für Männer 63 Jahre,
+- 7. im Jänner bis April 2013 für Frauen 58 Jahre 3 Monate und für Männer 63 Jahre 3 Monate,
+- 8. im Mai bis August 2013 für Frauen 58 Jahre 6 Monate und für Männer 63 Jahre 6 Monate,
+- 9. im September bis Dezember 2013 für Frauen 58 Jahre 9 Monate und für Männer 63 Jahre 9 Monate,
+- 10. im Jänner bis April 2014 für Frauen 59 Jahre und für Männer 64 Jahre,
+- 11. im Mai bis August 2014 für Frauen 59 Jahre 3 Monate und für Männer 64 Jahre 3 Monate,
+- 12. im September bis Dezember 2014 für Frauen 59 Jahre 6 Monate und für Männer 64 Jahre 6 Monate,
+- 13. im Jänner bis April 2015 für Frauen 59 Jahre 9 Monate und für Männer 64 Jahre 9 Monate.
 
 ## Art. 2 § 40
 <!-- {"label":"Art. 2 § 40","id":"NOR40080846","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
@@ -639,32 +652,31 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß. Die vorstehenden Bestimmungen gelten für Bezieher von Weiterbildungsgeld gemäß § 26 Abs. 1 Z 1 mit der Maßgabe, daß als Beitragsgrundlage das bezogene Weiterbildungsgeld gilt.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40095446","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40108767","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 § 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges einer Leistung nach dem KBGG, diesem Bundesgesetz oder dem Karenzgeldgesetz die jeweils bezogene Leistung als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
 (3) Leistungsbeziehern, die während des Bezuges von Leistungen nach diesem Bundesgesetz erkranken oder sich in Anstaltspflege befinden, gebührt in den ersten drei Tagen der Erkrankung oder Anstaltspflege die bisher bezogene Leistung.
-(4) Leistungen der Krankenversicherung werden direkt getragen, wenn
-- 1. einem Antragsteller auf Leistungen nach diesem Bundesgesetz von der regionalen Geschäftsstelle nach der Abgabe des Antrages zur Bearbeitung ein Krankenschein ausgestellt wurde,
-- 2. der Antragsteller Leistungen der Krankenversicherung in Anspruch genommen hat,
-- 3. der Antrag aber abgelehnt wird,
-- 4. kein Krankenversicherungsschutz auf Grund sonstiger gesetzlicher Bestimmungen besteht und
-- 5. der Antragsteller vom Krankenversicherungsträger oder einem Spital bzw. Spitalserhalter zum Ersatz der Kosten in Anspruch genommen wird.
-Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antragsberechtigt ist der Arbeitslose oder der Krankenversicherungsträger. Die Zahlung erfolgt an die Stelle, welche den Kostenersatz begehrt.
+(4) Leistungen der Krankenversicherung werden auf Antrag der Arbeitslosen, der Krankenversicherungsträger oder der Spitalserhalter nach Entscheidung der zuständigen Landesgeschäftsstelle direkt getragen und ein entsprechender Kostenersatz geleistet, wenn
+- 1. Arbeitslosen auf Grund eines Versehens des Arbeitsmarktservice unberechtigt ein Leistungsbezug oder ein Versicherungsschutz nach diesem Bundesgesetz zuerkannt und später widerrufen wurde,
+- 2. Leistungen der Krankenversicherung in Anspruch genommen wurden,
+- 3. kein Krankenversicherungsschutz auf Grund sonstiger gesetzlicher Bestimmungen besteht und
+- 4. ein Krankenversicherungsträger, ein Spital oder ein Spitalserhalter den Ersatz der Kosten begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40100365","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40108768","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,45 vH der bezogenen Leistung abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
 (5) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH der bezogenen Leistung.
+(6) Die Aufwendungen der Träger der Krankenversicherung für an gemäß § 34 in der Krankenversicherung versicherte Personen zu erbringende Leistungen sind mit der Maßgabe, dass an die Stelle der im § 43a Abs. 1 Z 1 genannten Tage die Tage der Krankenversicherung gemäß § 34 treten, gemäß § 43a Abs. 1 abzugelten.
 
 ## Art. 2 § 43
-<!-- {"label":"Art. 2 § 43","id":"NOR12112134","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 43","id":"NOR40108769","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
-§ 43. Die Bestimmungen über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Leistungsbezieher, die aus dem Bezug von Leistungen nach diesem Bundesgesetz ausscheiden, anzuwenden.
+§ 43. Die Bestimmungen über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Leistungsbezieher und gemäß § 34 in der Krankenversicherung versicherte Personen, die aus dem Bezug von Leistungen nach diesem Bundesgesetz oder aus der Krankenversicherung gemäß § 34 ausscheiden, anzuwenden.
 
 ## Art. 2 § 43a
 <!-- {"label":"Art. 2 § 43a","id":"NOR40059665","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
