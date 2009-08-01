@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Kapitalgesellschaften können nach Maßgabe der folgenden Bestimmungen unter Ausschluß der Abwicklung durch Übertragung des Unternehmens im Weg der Gesamtrechtsnachfolge auf einen Gesellschafter oder in eine offene Gesellschaft oder Kommanditgesellschaft (Nachfolgerechtsträger) umgewandelt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40091671","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40109013","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Umwandlung durch Übertragung des Unternehmens auf den Hauptgesellschafter**
 § 2. (1) Die Hauptversammlung (Generalversammlung) der Kapitalgesellschaft kann die Umwandlung durch Übertragung des Unternehmens auf den Hauptgesellschafter beschließen, wenn ihm Anteilsrechte an mindestens neun Zehnteln des Grundkapitals (Stammkapitals) gehören und er für die Umwandlung stimmt, es sei denn, dass der Hauptgesellschafter eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder sonst eine Kapitalgesellschaft im Sinn des § 1 Abs. 2 EU-Verschmelzungsgesetz mit Sitz in einem Mitgliedstaat im Sinn des § 1 Abs. 3 EU-Verschmelzungsgesetz ist. Hiebei werden eigene Aktien der Kapitalgesellschaft den Gesellschaftern nach dem Verhältnis ihrer Anteilsrechte zugerechnet.
@@ -29,28 +29,29 @@ language_status: "official"
 - 3. Der Hauptgesellschafter hat den anderen Gesellschaftern und den Berechtigten aus von der Gesellschaft eingeräumten Rechten zum Bezug von Anteilen (Umtausch-, Bezugs-, Optionsrechte oder ähnliche Rechte) eine angemessene Barabfindung zu gewähren. Der Tag der Beschlussfassung durch die Gesellschafterversammlung gilt als Stichtag für die Feststellung der Angemessenheit. Werden Sonderrechte entzogen, so ist dies bei der Festlegung der Abfindung zu berücksichtigen. Die Barabfindung ist zwei Monate nach dem Tag fällig, an dem die Eintragung der Umwandlung gemäß § 10 UGB als bekannt gemacht gilt; der Anspruch verjährt innerhalb von drei Jahren. Die Barabfindung ist ab dem der Beschlussfassung durch die Gesellschafterversammlung folgenden Tag bis zur Fälligkeit mit jährlich zwei Prozentpunkten über dem jeweils geltenden Basiszinssatz zu verzinsen. Die Kosten der Durchführung des Ausschlusses, insbesondere der Auszahlung der Barabfindung trägt der Hauptgesellschafter.
 - 4. Der Mangel der notariellen Beurkundung des Umwandlungsbeschlusses wird durch die Eintragung in das Firmenbuch geheilt.
 (3) Im Übrigen sind auf die übertragende Kapitalgesellschaft, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, die Vorschriften über die Verschmelzung durch Aufnahme (§§ 220 bis 221a, § 225a Abs. 2, §§ 225b bis 225m AktG – ausgenommen § 225c Abs. 3 und 4, § 225e Abs. 3 zweiter Satz und § 225j –, §§ 226 bis 232 AktG, §§ 97, 98 und 100 GmbHG) nach Maßgabe der folgenden Bestimmungen sinngemäß anzuwenden:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 72/2007)
+(Anm.: Z 1 ufgehoben durch BGBl. I Nr. 72/2007)
 - 2. An die Stelle des Verschmelzungsvertrags tritt der Umwandlungsvertrag, der zwischen der Kapitalgesellschaft und dem Hauptgesellschafter abzuschließen ist, an die Stelle des Verschmelzungsberichts der Umwandlungsbericht, den der Vorstand (die Geschäftsführung) der umzuwandelnden Kapitalgesellschaft gemeinsam mit dem Hauptgesellschafter aufzustellen hat, an die Stelle des Umtauschverhältnisses die Höhe der baren Abfindung für die Anteilsrechte.
 - 3. Im Umwandlungsbericht ist insbesondere die Angemessenheit der Barabfindung zu erläutern und zu begründen; auf besondere Schwierigkeiten bei der Bewertung des Unternehmens ist hinzuweisen. Es ist weiters darauf hinzuweisen, dass jedem Minderheitsgesellschafter ein Anspruch auf eine angemessene Abfindung gemäß Abs. 2 Z 3 zusteht, weiters darauf, dass die Gesellschafter, auch wenn sie dem Beschluss zustimmen, bei dem Gericht, in dessen Sprengel die Kapitalgesellschaft ihren Sitz hat, innerhalb einer Frist von einem Monat nach dem Tag, an dem die Eintragung des Beschlusses gemäß § 10 UGB als bekannt gemacht gilt, einen Antrag auf Überprüfung der Barabfindung stellen können.
 - 4. Der Umwandlungsprüfer (§ 220b AktG) wird auf gemeinsamen Antrag des Aufsichtsrats der Kapitalgesellschaft und des Hauptgesellschafters vom Gericht ausgewählt und bestellt. Er hat insbesondere die Angemessenheit der Barabfindung zu überprüfen. Das Auskunftsrecht des Prüfers besteht auch gegenüber dem Hauptgesellschafter.
-- 5. Neben den Unterlagen gemäß § 221a Abs. 2 AktG sind auch allfällige Gutachten, auf denen die Beurteilung der Angemessenheit beruht, vorzulegen; § 112 Abs. 3 erster Satz AktG ist sinngemäß anzuwenden.
-- 6. Jedem Gesellschafter ist auf Verlangen in der Gesellschafterversammlung auch über alle für den Ausschluss wesentlichen Angelegenheiten des Hauptgesellschafters Auskunft zu geben. § 112 Abs. 3 erster Satz AktG ist sinngemäß anzuwenden. Bei der GmbH besteht dieses Recht auch außerhalb der Gesellschafterversammlung; in der Einberufung ist auf dieses Recht ausdrücklich hinzuweisen.
+- 5. Neben den Unterlagen gemäß § 221a Abs. 2 AktG sind auch allfällige Gutachten, auf denen die Beurteilung der Angemessenheit beruht, vorzulegen; § 118 Abs. 3 AktG ist sinngemäß anzuwenden.
+- 6. Jedem Gesellschafter ist auf Verlangen in der Gesellschafterversammlung auch über alle für den Ausschluss wesentlichen Angelegenheiten des Hauptgesellschafters Auskunft zu geben. § 118 Abs. 3 AktG ist sinngemäß anzuwenden. Bei der GmbH besteht dieses Recht auch außerhalb der Gesellschafterversammlung; in der Einberufung ist auf dieses Recht ausdrücklich hinzuweisen.
 - 7. Der Hauptgesellschafter hat einen Treuhänder zu bestellen; § 2 Abs. 3 und § 3 Abs. 10 GesAusG gelten sinngemäß.
 (4) Der Umwandlungsbeschluß ist notariell zu beurkunden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078504","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40109014","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Anmeldung und Eintragung der Umwandlung**
 § 3. (1) Der Vorstand (die Geschäftsführung) der Kapitalgesellschaft und der Hauptgesellschafter haben die Umwandlung zur Eintragung in das Firmenbuch beim Gericht, in dessen Sprengel die Kapitalgesellschaft ihren Sitz hat, anzumelden. Der Anmeldung sind in Urschrift, Ausfertigung oder beglaubigter Abschrift beizufügen:
 - 1. der Umwandlungsvertrag;
 - 2. die Niederschrift des Umwandlungsbeschlusses;
 - 3. wenn die Umwandlung einer behördlichen Genehmigung bedarf, die Genehmigungsurkunde;
-- 4. die Umwandlungsberichte;
-- 5. die Prüfungsberichte;
-- 6. die Schlußbilanz der umzuwandelnden Kapitalgesellschaft;
-- 7. Erklärungen des Vorstands der umzuwandelnden Kapitalgesellschaft und des Vertretungsorgans des Hauptgesellschafters, daß eine Klage auf Anfechtung oder Feststellung der Nichtigkeit des Umwandlungsbeschlusses (der Umwandlungsbeschlüsse) innerhalb eines Monats nach der Beschlußfassung nicht erhoben oder zurückgenommen worden ist oder daß alle Anteilsinhaber durch notariell beurkundete Erklärung auf eine solche Klage verzichtet haben. Können diese Erklärungen nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG vorzugehen. Verzichtet der Hauptgesellschafter gemäß § 231 Abs. 1 AktG auf die Einholung der Zustimmung seiner Anteilsinhaber, so hat er überdies eine Erklärung abzugeben, daß seine Anteilsinhaber von ihrem Recht gemäß § 231 Abs. 3 AktG nicht Gebrauch machen;
+- 4. der Umwandlungsbericht;
+- 5. der Prüfungsbericht;
+- 6. die Schlussbilanz der umzuwandelnden Kapitalgesellschaft;
+- 7. die Erklärung des Vorstands der umzuwandelnden Kapitalgesellschaft, dass eine Klage auf Anfechtung oder Feststellung der Nichtigkeit des Umwandlungsbeschlusses innerhalb eines Monats nach der Beschlussfassung nicht erhoben oder zurückgenommen wurde oder dass alle Anteilsinhaber durch notariell beurkundete Erklärung auf eine solche Klage verzichtet haben;
 - 8. eine Erklärung des Treuhänders, dass er im Besitz der Gesamtsumme der Barabfindungen oder einer entsprechenden Bankgarantie für den voraussichtlichen Zeitpunkt der Auszahlung ist (§ 2 Abs. 3 Z 7).
+Kann die Erklärung gemäß Z 7 nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG vorzugehen.
 (2) Ist der Hauptgesellschafter nicht im Firmenbuch eingetragen, aber als Nachfolgerechtsträger hiezu verpflichtet, so sind der Anmeldung der Umwandlung alle hiefür erforderlichen Unterlagen anzuschließen. Wenn die umzuwandelnde Kapitalgesellschaft und der Nachfolgerechtsträger ihren Sitz nicht im selben Gerichtssprengel haben, hat das Gericht, in dessen Sprengel die umzuwandelnde Kapitalgesellschaft ihren Sitz hat, gleichzeitig mit der Umwandlung und der Eintragung des Nachfolgerechtsträgers die Beendigung seiner Zuständigkeit auszusprechen und dies dem Gericht, in dessen Sprengel der Nachfolgerechtsträger seinen Sitz hat, mitzuteilen. Weiters hat es diesem Gericht die bei ihm aufbewahrten Urkunden und sonstigen Schriftstücke zu übersenden.
 
 ## § 4
@@ -70,12 +71,21 @@ language_status: "official"
 (5) Die §§ 2 bis 4 sind sinngemäß anzuwenden. Die Personengesellschaft entsteht mit der Eintragung des Umwandlungsbeschlusses im Firmenbuch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40091672","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40109015","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **In-Kraft-Treten**
 § 6. (1) § 1, § 2, § 4 und § 5 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 4 ist in dieser Fassung auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2006 zur Eintragung in das Firmenbuch angemeldet werden.
 (2) § 2 Abs. 2 und 3, § 3 Abs. 1 sowie § 5 Abs. 1, 2 und 5 (Anm.: § 5 Abs. 5 von Novelle nicht betroffen) in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach diesem Zeitpunkt gefasst wurde. Auf Umwandlungen, bei denen der Umwandlungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Umwandlungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
 (3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 ist auf Umwandlungen anzuwenden, die nach dem 1. Dezember 2007 zum Firmenbuch angemeldet werden.
+(4) § 2 Abs. 3 und § 3 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 2 Abs. 3 ist auf Umwandlungen anzuwenden, bei denen die Gesellschafterversammlung nach dem 31. Juli 2009 einberufen wird. Auf Umwandlungen, bei denen die Gesellschafterversammlung vor diesem Zeitpunkt einberufen wurde, ist § 2 Abs. 3 in der bisher geltenden Fassung weiter anzuwenden. § 3 Abs. 1 ist auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 31. Juli 2009 gefasst wird. Auf vor diesem Zeitpunkt beschlossene Umwandlungen ist § 3 Abs. 1 in der bisher geltenden Fassung weiter anzuwenden.
+
+## Art. 11 § 2
+<!-- {"label":"Art. 11 § 2","id":"NOR40109016","since":"2009-08-01"} -->
+
+**Artikel 11**
+**Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 71/2009 zu den §§ 2 und 3, BGBl. Nr. 304/1996)**
+§ 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR12038595","since":"1996-07-01"} -->
