@@ -462,13 +462,13 @@ Tarifpost
 § 14a. Der Bundesminister für Finanzen wird ermächtigt, zur Abgeltung der Inflation die festen Gebührensätze des § 14 einmal jährlich im Verordnungsweg zu erhöhen. Der Vergleichsstichtag für die erste Inflationsanpassung ist der 31. Dezember 2005. Die Verordnung ist bis spätestens 30. Juni eines jeden Kalenderjahres im Bundesgesetzblatt kundzumachen und gilt für die jeweiligen Gebühren ab 1. Juli des Jahres der Kundmachung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12051943","since":"1992-12-09","amended_by":"BGBl. Nr. 780/1992"} -->
+<!-- {"label":"§ 15","id":"NOR40105812","since":"2009-08-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **III. Abschnitt.**
 **Gebühren für Rechtsgeschäfte.**
 § 15. (1) Rechtsgeschäfte sind nur dann gebührenpflichtig, wenn über sie eine Urkunde errichtet wird, es sei denn, daß in diesem Bundesgesetz etwas Abweichendes bestimmt ist.
 (2) Als Urkunden gelten auch bei schriftlicher Annahme eines Vertragsanbotes das Annahmeschreiben. Wird die mündliche Annahme eines Vertragsanbotes beurkundet, so gilt diese Schrift als Annahmeschreiben.
-(3) Rechtsgeschäfte, die unter das Erbschafts- und Schenkungssteuergesetz, Grunderwerbsteuergesetz, Kapitalverkehrsteuergesetz (I. Teil Gesellschaftsteuer und II. Teil Wertpapiersteuer), Versicherungssteuergesetz oder Beförderungssteuergesetz fallen, sind von der Gebührenpflicht ausgenommen.
+(3) Rechtsgeschäfte, die unter das Erbschafts- und Schenkungssteuergesetz, Grunderwerbsteuergesetz, Kapitalverkehrsteuergesetz (I. Teil Gesellschaftsteuer und II. Teil Wertpapiersteuer) oder Versicherungssteuergesetz fallen, sind von der Gebührenpflicht ausgenommen; dies gilt auch für Rechtsgeschäfte, sofern und insoweit diese unter das Stiftungseingangssteuergesetz fallen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40025098","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
