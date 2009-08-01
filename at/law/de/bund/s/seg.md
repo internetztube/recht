@@ -61,7 +61,7 @@ beizufügen.
 § 6. Der Verlegungsplan hat neben den in Art. 8 Abs. 2 der Verordnung bezeichneten Angaben die Bedingungen der Barabfindung zu enthalten, die einem der Verlegung widersprechenden Aktionär von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40098269","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40108898","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Prüfung der Angemessenheit der Barabfindung**
 § 7. (1) Die Angemessenheit der Bedingungen der Barabfindung, die einem der Verlegung widersprechenden Aktionär von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird, ist zu prüfen.
@@ -72,21 +72,21 @@ beizufügen.
 - 3. welches Ergebnis sich bei der Anwendung verschiedener Methoden, sofern mehrere angewendet worden sind, jeweils ergeben würde;
 - 4. zugleich ist dazu Stellung zu nehmen, welche Gewichtung diesen Methoden beigemessen wurde, und darauf hinzuweisen, ob und welche besonderen Schwierigkeiten bei der Bewertung aufgetreten sind.
 Der Prüfer hat den Prüfungsbericht dem Vorstand und den Mitgliedern des Aufsichtsrats vorzulegen.
-(4) Besteht in sinngemäßer Anwendung von § 121 Abs. 3 zweiter Satz AktG ein Geheimhaltungsinteresse, so hat der Prüfer auch eine darauf Bedacht nehmende Fassung vorzulegen, die zur Einsicht der Aktionäre bestimmt ist.
+(4) Besteht in sinngemäßer Anwendung von § 133 Abs. 3 zweiter Satz AktG ein Geheimhaltungsinteresse, so hat der Prüfer auch eine darauf Bedacht nehmende Fassung vorzulegen, die zur Einsicht der Aktionäre bestimmt ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40053048","since":"2004-10-08"} -->
+<!-- {"label":"§ 8","id":"NOR40108899","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Prüfung der Sitzverlegung durch den Aufsichtsrat**
-§ 8. Der Aufsichtsrat der Europäischen Gesellschaft (SE) hat die beabsichtigte Verlegung ihres Sitzes in einen anderen Mitgliedstaat auf der Grundlage des Berichts des Vorstands (Art. 8 Abs. 3 der Verordnung) zu prüfen und darüber einen schriftlichen Bericht zu erstatten; § 112 Abs. 3 erster Satz AktG ist sinngemäß anzuwenden.
+§ 8. Der Aufsichtsrat der Europäischen Gesellschaft (SE) hat die beabsichtigte Verlegung ihres Sitzes in einen anderen Mitgliedstaat auf der Grundlage des Berichts des Vorstands (Art. 8 Abs. 3 der Verordnung) zu prüfen und darüber einen schriftlichen Bericht zu erstatten; § 118 Abs. 3 AktG ist sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40053049","since":"2004-10-08"} -->
+<!-- {"label":"§ 9","id":"NOR40108900","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Offenlegung des Verlegungsplans**
-§ 9. (1) Der Vorstand hat mindestens zwei Monate vor dem Tag der Hauptversammlung, die über die Verlegung des Sitzes der Europäischen Gesellschaft (SE) in einen anderen Mitgliedstaat beschließen soll, den Verlegungsplan bei dem Gericht einzureichen und einen Hinweis auf diese Einreichung in den Bekanntmachungsblättern der Gesellschaft zu veröffentlichen. In dieser Veröffentlichung sind die Aktionäre auf ihre Rechte gemäß Abs. 2 und 3 sowie gemäß § 12 und die Gläubiger auf ihre Rechte gemäß Abs. 2 und 3 sowie gemäß § 14 hinzuweisen.
-(2) Am Sitz der Gesellschaft sind mindestens während eines Monats vor dem Tag der Hauptversammlung, die über die Verlegung beschließen soll, der Verlegungsplan, der Bericht des Vorstands, der Prüfungsbericht gemäß § 7 und der Prüfungsbericht des Aufsichtsrats sowie der Jahresabschluss und der Lagebericht, die zuletzt erstellt wurden oder nach den gesetzlichen Vorschriften zuletzt zu erstellen waren, zur Einsicht der Aktionäre und der Gläubiger aufzulegen.
-(3) Auf Verlangen ist jedem Aktionär und jedem Gläubiger unverzüglich und kostenlos eine Abschrift der in Abs. 2 bezeichneten Unterlagen zu erteilen.
+§ 9. (1) Der Vorstand hat mindestens zwei Monate vor dem Tag der Hauptversammlung, die über die Verlegung des Sitzes der Europäischen Gesellschaft (SE) in einen anderen Mitgliedstaat beschließen soll, den Verlegungsplan bei dem Gericht einzureichen und einen Hinweis auf diese Einreichung gemäß § 18 AktG zu veröffentlichen. In dieser Veröffentlichung sind die Aktionäre auf ihre Rechte gemäß Abs. 2 und 3 sowie gemäß § 12 und die Gläubiger auf ihre Rechte gemäß Abs. 2 und 3 sowie gemäß § 14 hinzuweisen.
+(2) Mindestens einen Monat vor dem Tag der Hauptversammlung, die über die Verlegung beschließen soll, sind der Verlegungsplan, der Bericht des Vorstands, der Prüfungsbericht gemäß § 7 und der Prüfungsbericht des Aufsichtsrats sowie der Jahresabschluss und der Lagebericht, die zuletzt erstellt wurden oder nach den gesetzlichen Vorschriften zuletzt zu erstellen waren, gemäß § 108 Abs. 3 bis 5 AktG für Aktionäre und Gläubiger bereit zu stellen.
+(3) Werden die in Abs. 2 bezeichneten Unterlagen nicht auf der Internetseite der Gesellschaft für Aktionäre oder Gläubiger zugänglich gemacht, so ist jedem Aktionär oder jedem Gläubiger auf Verlangen unverzüglich und kostenlos eine Abschrift zu erteilen.
 (4) In der Hauptversammlung sind die in Abs. 2 bezeichneten Unterlagen aufzulegen. Der Vorstand hat den Verlegungsplan zu Beginn der Verhandlung mündlich zu erläutern. Der Vorstand hat die Aktionäre vor der Beschlussfassung über jede wesentliche Veränderung der Vermögens- oder Ertragslage der Gesellschaft, die zwischen der Aufstellung des Verlegungsplans und dem Zeitpunkt der Beschlussfassung eingetreten ist, zu unterrichten.
 
 ## § 10
@@ -110,11 +110,11 @@ Der Prüfer hat den Prüfungsbericht dem Vorstand und den Mitgliedern des Aufsic
 (3) Einer anderweitigen Veräußerung des Anteils durch den Aktionär stehen nach Fassung des Verlegungsbeschlusses bis zum Ablauf der Frist für die Geltendmachung der Barabfindung satzungsgemäße Verfügungsbeschränkungen nicht entgegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40053053","since":"2004-10-08"} -->
+<!-- {"label":"§ 13","id":"NOR40108901","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Gerichtliche Überprüfung der Barabfindung**
 § 13. (1) Die Anfechtung des Verlegungsbeschlusses kann nicht darauf gestützt werden, dass das Angebot auf Barabfindung nicht angemessen bemessen, oder dass die im Verlegungsplan, im Verlegungsbericht (Art. 8 Abs. 3 der Verordnung), im Prüfungsbericht gemäß § 7 oder im Prüfungsbericht des Aufsichtsrats gemäß § 8 enthaltenen Erläuterungen des Barabfindungsangebots den gesetzlichen Bestimmungen nicht entsprechen.
-(2) Aktionäre, die gegen den Verlegungsbeschluss Widerspruch zur Niederschrift erklärt haben, können binnen eines Monats nach dem Verlegungsbeschluss bei Gericht den Antrag stellen, dass die Barabfindung überprüft und eine höhere Barabfindung festgelegt wird. Das Gericht hat den Antrag in den Bekanntmachungsblättern der Gesellschaft bekannt zu machen. Aktionäre, die die Voraussetzungen gemäß § 225c Abs. 3 Z 1 AktG erfüllen, können binnen eines weiteren Monats nach dieser Bekanntmachung eigene Anträge stellen. Nach Ablauf dieser Frist sind Anträge weiterer Aktionäre unzulässig; darauf ist in der Bekanntmachung hinzuweisen. Im Übrigen gelten für das Verfahren auf gerichtliche Überprüfung § 225c Abs. 3 und 4, §§ 225d bis 225m, ausgenommen § 225e Abs. 2 erster Satz und Abs. 3 und § 225j Abs. 2 AktG, sinngemäß.
+(2) Aktionäre, die gegen den Verlegungsbeschluss Widerspruch zur Niederschrift erklärt haben, können binnen eines Monats nach dem Verlegungsbeschluss bei Gericht den Antrag stellen, dass die Barabfindung überprüft und eine höhere Barabfindung festgelegt wird. Das Gericht hat den Antrag in den Bekanntmachungsblättern der Gesellschaft (§ 18 AktG) bekannt zu machen. Aktionäre, die die Voraussetzungen gemäß § 225c Abs. 3 Z 1 AktG erfüllen, können binnen eines weiteren Monats nach dieser Bekanntmachung eigene Anträge stellen. Nach Ablauf dieser Frist sind Anträge weiterer Aktionäre unzulässig; darauf ist in der Bekanntmachung hinzuweisen. Im Übrigen gelten für das Verfahren auf gerichtliche Überprüfung § 225c Abs. 3 und 4, §§ 225d bis 225m, ausgenommen § 225e Abs. 2 erster Satz und Abs. 3 und § 225j Abs. 2 AktG, sinngemäß.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40053054","since":"2004-10-08"} -->
@@ -305,12 +305,12 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 30. Für die Prüfung, ob die Gesellschaft über Nettovermögenswerte in Höhe ihres Kapitals und der gebundenen Rücklagen verfügt (Art. 37 Abs. 6 der Verordnung), gelten die Bestimmungen über die Sacheinlagenprüfung (§ 25 Abs. 3 bis 5 sowie §§ 26, 27, 42 und 44 AktG) sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40053071","since":"2004-10-08"} -->
+<!-- {"label":"§ 31","id":"NOR40108902","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Offenlegung des Umwandlungsplans**
-§ 31. (1) Der Vorstand hat mindestens einen Monat vor dem Tag der Hauptversammlung, die über die Zustimmung zur Umwandlung beschließen soll, den Umwandlungsplan bei dem Gericht einzureichen und einen Hinweis auf diese Einreichung in den Bekanntmachungsblättern der Gesellschaft zu veröffentlichen. In dieser Veröffentlichung sind die Aktionäre auf ihre Rechte gemäß Abs. 2 und 3 hinzuweisen.
-(2) Am Sitz der Gesellschaft sind mindestens während eines Monats vor dem Tag der Hauptversammlung, die über die Zustimmung zur Umwandlung beschließen soll, der Umwandlungsplan, der Umwandlungsbericht des Vorstands, der Bericht über die Umwandlungsprüfung sowie der Jahresabschluss und der Lagebericht, die zuletzt erstellt wurden oder nach den gesetzlichen Vorschriften zuletzt zu erstellen waren, zur Einsicht der Aktionäre aufzulegen.
-(3) Auf Verlangen ist jedem Aktionär unverzüglich und kostenlos eine Abschrift der in Abs. 2 bezeichneten Unterlagen zu erteilen.
+§ 31. (1) Der Vorstand hat mindestens einen Monat vor dem Tag der Hauptversammlung, die über die Zustimmung zur Umwandlung beschließen soll, den Umwandlungsplan bei dem Gericht einzureichen und einen Hinweis auf diese Einreichung gemäß § 18 AktG zu veröffentlichen. In dieser Veröffentlichung sind die Aktionäre auf ihre Rechte gemäß Abs. 2 und 3 hinzuweisen.
+(2) Mindestens einen Monat vor dem Tag der Hauptversammlung, die über die Zustimmung zur Umwandlung beschließen soll, sind der Umwandlungsplan, der Umwandlungsbericht des Vorstands, der Bericht über die Umwandlungsprüfung sowie der Jahresabschluss und der Lagebericht, die zuletzt erstellt wurden oder nach den gesetzlichen Vorschriften zuletzt zu erstellen waren, gemäß § 108 Abs. 3 bis 5 AktG bereit zu stellen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2009)
 (4) In der Hauptversammlung sind die in Abs. 2 bezeichneten Unterlagen aufzulegen. Der Vorstand hat den Umwandlungsplan zu Beginn der Verhandlung mündlich zu erläutern. Der Vorstand hat die Aktionäre vor der Beschlussfassung über jede wesentliche Veränderung der Vermögens- oder Ertragslage der Gesellschaft, die zwischen der Aufstellung des Umwandlungsplans und dem Zeitpunkt der Beschlussfassung eingetreten ist, zu unterrichten.
 
 ## § 32
@@ -358,10 +358,10 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 36. Jedes Mitglied des Aufsichtsrats kann vom Vorstand jegliche Information nach Art. 41 Abs. 3 erster Satz der Verordnung, jedoch nur an den Aufsichtsrat, verlangen. Lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne die Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40098270","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40108903","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Festlegung zustimmungspflichtiger Geschäfte durch den Aufsichtsrat**
-§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis Z 13 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
+§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis 14 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40053078","since":"2004-10-08"} -->
@@ -384,27 +384,21 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (5) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 AktG fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so haben die geschäftsführenden Direktoren spätestens zwei Wochen vor Zustandekommen des Verwaltungsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 AktG zu veröffentlichen. Sollen solche Optionen den geschäftsführenden Direktoren der Gesellschaft oder eines verbundenen Unternehmens, dem Verwaltungsrat oder Vorstand eines verbundenen Unternehmens eingeräumt werden, so trifft diese Verpflichtung den Verwaltungsrat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40098272","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 40","id":"NOR40108904","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Geschäftsführung**
 § 40. (1) Die Mitglieder des Verwaltungsrats sind gemeinschaftlich zur Geschäftsführung befugt, soweit diese nicht den geschäftsführenden Direktoren übertragen ist.
-(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis Z 13 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
+(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis 14 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40065373","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 41","id":"NOR40108905","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Jahresabschluss**
-§ 41. (1) Die geschäftsführenden Direktoren haben in den ersten fünf Monaten des Geschäftsjahres für das vergangene Geschäftsjahr den um den Anhang erweiterten Jahresabschluss und einen allfälligen Konzernabschluss sowie einen Lagebericht und einen allfälligen Konzernlagebericht aufzustellen und den Mitgliedern des Verwaltungsrats vorzulegen.
-(2) Der Verwaltungsrat hat den Jahresabschluss und den Konzernabschluss, den Vorschlag für die Gewinnverteilung sowie den Lagebericht und den Konzernlagebericht zu prüfen und sich innerhalb von zwei Monaten nach Vorlegung durch die geschäftsführenden Direktoren darüber zu erklären. Der Verwaltungsrat hat der Hauptversammlung darüber zu berichten.
+§ 41. (1) Die geschäftsführenden Direktoren haben in den ersten fünf Monaten des Geschäftsjahres für das vergangene Geschäftsjahr die Unterlagen gemäß §§ 222 Abs. 1 und gegebenenfalls 244 Abs. 1 UGB aufzustellen und sie den Mitgliedern des Verwaltungsrats vorzulegen. Wenn der Jahresabschluss einen Bilanzgewinn ausweist, haben die geschäftsführenden Direktoren auch einen Vorschlag für die Gewinnverwendung vorzulegen.
+(2) Der Verwaltungsrat hat die Unterlagen gemäß Abs. 1 zu prüfen und sich innerhalb von zwei Monaten nach Vorlegung durch die geschäftsführenden Direktoren darüber zu erklären. Der Verwaltungsrat hat der Hauptversammlung darüber zu berichten.
 (3) In dem Bericht hat der Verwaltungsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluss (Konzernabschluss) und den Lagebericht (Konzernlagebericht) geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
 (4) Billigt der Verwaltungsrat den von den geschäftsführenden Direktoren vorgelegten Jahresabschluss, so ist dieser festgestellt.
-(5) Entscheidet sich der Verwaltungsrat für die Feststellung durch die Hauptversammlung oder billigt er den Jahresabschluss nicht, so hat er unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen. § 125 Abs. 4 bis 6 AktG gilt sinngemäß.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR40065374","since":"2006-01-01"} -->
-
-**Gewinnverteilung und Aufstellen des Lageberichts**
-§ 42. § 126 und § 127 AktG sind mit der Maßgabe sinngemäß anzuwenden, dass die nach diesen Bestimmungen den Vorstand treffenden Pflichten von den geschäftsführenden Direktoren zu erfüllen sind.
+(5) Entscheidet sich der Verwaltungsrat für die Feststellung durch die Hauptversammlung oder billigt er den Jahresabschluss nicht, so hat er unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40053083","since":"2004-10-08"} -->
@@ -431,12 +425,12 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 59/2005)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40065376","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40108907","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Bestellung von Verwaltungsratsmitgliedern**
 § 46. (1) Die Mitglieder des Verwaltungsrats werden für einen in der Satzung festgelegten Zeitraum von der Hauptversammlung bestellt. Eine wiederholte Bestellung ist zulässig.
 (2) Für jedes Mitglied kann ein Ersatzmitglied bestellt werden, das Mitglied des Verwaltungsrats wird, wenn das Mitglied vor Ablauf seiner Amtszeit sein Amt verliert.
-(3) § 87 Abs. 1 zweiter bis vierter Satz, § 87 Abs. 1a und Abs. 5 sowie § 88 AktG gelten sinngemäß.
+(3) § 87 Abs. 1 zweiter Satz, Abs. 2 bis 4 und Abs. 10 AktG sowie §§ 88 und 108 Abs. 2 AktG gelten sinngemäß.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40053087","since":"2004-10-08"} -->
@@ -565,12 +559,15 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 61. Die §§ 100 und 101 AktG sind sinngemäß auf die Mitglieder des Verwaltungsrats und die geschäftsführenden Direktoren anzuwenden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40053102","since":"2004-10-08"} -->
+<!-- {"label":"§ 62","id":"NOR40108908","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **5. Abschnitt**
 **Hauptversammlung**
-Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
-§ 62. Für die Einberufung und die Ergänzung der Tagesordnung der Hauptversammlung gilt § 106 Abs. 2 bis 5 AktG sinngemäß.
+§ 62. (1) Für die Einberufung der Hauptversammlung und die Ergänzung der Tagesordnung durch einen oder mehrere Aktionäre genügt ein Anteil von fünf vom Hundert des gezeichneten Kapitals.
+(2) § 104 AktG gilt nach Maßgabe folgender Bestimmungen:
+- 1. An die Stelle der Frist von acht Monaten tritt eine Frist von sechs Monaten.
+- 2. Die Hauptversammlung stellt den Jahresabschluss fest, wenn der Verwaltungsrat den von den geschäftsführenden Direktoren vorgelegten Jahresabschluss nicht gebilligt hat oder eine Feststellung durch die Hauptversammlung beschlossen hat.
+- 3. Bei der Beschlussfassung über die Verwendung des Bilanzgewinns ist die Hauptversammlung an den vom Verwaltungsrat festgestellten Jahresabschluss gebunden. Sie kann jedoch den Bilanzgewinn ganz oder teilweise von der Verteilung ausschließen, soweit sie auf Grund der Satzung hiezu ermächtigt ist. Die Änderungen des Jahresabschlusses, die hierdurch nötig werden, haben die geschäftsführenden Direktoren vorzunehmen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40065379","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -597,10 +594,10 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40070328","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 65","id":"NOR40108909","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **Zwangsstrafen**
-§ 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 5, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 UGB ist sinngemäß anzuwenden.
+§ 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 5, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 283 Abs. 2 UGB ist sinngemäß anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 AktG sowie den §§ 15 Abs. 1, 16 Abs. 1, 24 Abs. 1, 27 Abs. 1, 28 Abs. 1 und 32 dieses Bundesgesetzes werden nicht erzwungen.
 
 ## § 66
@@ -612,13 +609,14 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40098274","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 67","id":"NOR40108910","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
 (2) § 37, § 40 Abs. 2, § 41 Abs. 1 bis 3, § 42, § 45, § 46 Abs. 1 und 3, § 51 Abs. 3, 3a und 4, § 52 Abs. 1, § 63 Abs. 2 und § 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft.
 (3) § 3, § 7 Abs. 2, § 25 Abs. 2, § 64 Abs. 1 Z 4 und § 65 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 (4) Die §§ 7, 37, 40 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 7 Abs. 2 ist anzuwenden, wenn die Bestellung zum Prüfer nach dem 31. Mai 2008 erfolgt. Die §§ 37 und 40 sind auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden. § 51 Abs. 3a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 51 Abs. 3a in der bisher geltenden Fassung anzuwenden.
+(5) § 7 Abs. 4, § 8, § 9 Abs. 1 bis 3, § 13 Abs. 2, § 31 Abs. 1 und 2, § 41 Abs. 1, 2 und 5, § 46 Abs. 3, § 62 und § 65 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 31 Abs. 3 und § 42 treten mit Ablauf des 31. Juli 2009 außer Kraft. Abweichend davon sind auf Hauptversammlungen, die vor dem 1. August 2009 einberufen werden, nicht § 7 Abs. 4, § 8, § 9 Abs. 1 bis 3, § 31 Abs. 1 und 2, § 41 Abs. 1, 2 und 5, § 46 Abs. 3, § 62 und § 65 Abs. 1, sondern die bisher für Hauptversammlungen geltenden Bestimmungen weiter anzuwenden. § 37 und § 40 Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft, wobei die Anpassung der Satzung mit der ersten Satzungsänderung nach Inkrafttreten, längstens jedoch bis 31. Dezember 2012 zu erfolgen hat.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
@@ -633,3 +631,11 @@ Einberufung und Ergänzung der Tagesordnung der Hauptversammlung
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 7, 37, 40 und 51, BGBl. I Nr. 67/2004)**
 § 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
+
+## Art. 11 § 2
+<!-- {"label":"Art. 11 § 2","id":"NOR40108911","since":"2009-08-01"} -->
+
+**Artikel 11**
+**Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 71/2009, zu den §§ 7, 8, 9, 13, 31, 37, 40, 41, 46, 62 und 65, BGBl. I Nr. 67/2004)**
+§ 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
