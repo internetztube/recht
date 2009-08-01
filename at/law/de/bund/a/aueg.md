@@ -175,10 +175,10 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (6) Der Beschäftiger von aus dem Europäischen Wirtschaftsraum überlassenen Arbeitskräften hat Aufzeichnungen gemäß Abs. 2 Z 1 und 3 zu führen, diese Aufzeichnungen sowie Ausfertigungen der schriftlichen Bestätigungen gemäß § 12 Abs. 1 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren und die Verpflichtungen gemäß Abs. 4 Z 1 und 3, geordnet nach Staaten, zu erfüllen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40099716","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40108431","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Bürgschaft**
-§ 14. (1) Der Beschäftiger haftet für die gesamten der überlassenen Arbeitskraft für die Beschäftigung in seinem Betrieb zustehenden Entgeltansprüche und die entsprechenden Dienstgeber- und Dienstnehmerbeiträge zur Sozialversicherung als Bürge (§ 1355 des ABGB).
+§ 14. (1) Der Beschäftiger haftet für die gesamten der überlassenen Arbeitskraft für die Beschäftigung in seinem Betrieb zustehenden Entgeltansprüche und die entsprechenden Dienstgeber- und Dienstnehmerbeiträge zur Sozialversicherung sowie für die Lohnzuschläge nach dem BUAG als Bürge (§ 1355 des ABGB).
 (2) Hat der Beschäftiger seine Verpflichtungen aus der Überlassung bereits dem Überlasser nachweislich erfüllt, haftet er nur als Ausfallsbürge (§ 1356 des ABGB).
 (3) Bei Insolvenz des Überlassers entfällt die Haftung des Beschäftigers als Bürge, wenn die überlassene Arbeitskraft Anspruch auf Insolvenz-Entgelt nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, hat, soweit dadurch die Befriedigung der in Abs. 1 erwähnten Ansprüche tatsächlich gewährleistet ist.
 
@@ -301,7 +301,7 @@ Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, 
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40099717","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40108432","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Abschnitt V**
 **Schlussbestimmungen**
@@ -317,6 +317,7 @@ Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, 
 (9) § 10 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 treten mit 1. August 2005 in Kraft.
 (10) § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 tritt mit 1. September 2005 in Kraft.
 (11) § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
+(12) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2009 tritt mit 1. August 2009 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
