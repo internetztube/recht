@@ -47,7 +47,7 @@ language_status: "official"
 - 2. der Leiter der regionalen Geschäftsstelle.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108598","since":"1994-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40108797","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **2. HAUPTSTÜCK**
 **Bundesorganisation**
@@ -67,6 +67,7 @@ language_status: "official"
 - 6. die Koordination und Sicherung eines bundesweit abgestimmten Vorgehens der verschiedenen Organe und Einrichtungen des Arbeitsmarktservice und
 - 7. die Kontrolle der Geschäftsführung auf allen Ebenen hinsichtlich einer ordnungsgemäßen und den arbeitsmarktpolitischen und sonstigen Vorgaben entsprechenden Durchführung der übertragenen Aufgaben
 (3) Die von der Bundesorganisation nach Anhörung der Landesorganisationen erlassenen Richtlinien für die Erfüllung der Aufgaben des Arbeitsmarktservice sind für alle Organe und Einrichtungen des Arbeitsmarktservice verbindlich.
+(4) Richtlinien, deren Erlassung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, vorgesehen ist, sind im Internet kundzumachen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12108600","since":"1995-07-01"} -->
@@ -495,7 +496,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (3) Soweit das Arbeitsmarktservice Aufgaben gemäß Abs. 2 nicht selbst besorgen kann oder deren Besorgung unzweckmäßig oder unwirtschaftlich wäre, hat es dafür Vorsorge zu treffen, daß diese Aufgaben auf Grund vertraglicher Vereinbarungen, zB durch Übertragung an geeignete Einrichtungen oder Beteiligung an solchen, besorgt werden. Durch eine solche vertragliche Vereinbarung dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 des Datenschutzgesetzes nicht verletzt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40099555","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40108798","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Grundsätze bei der Aufgabenerfüllung**
 § 31. (1) Die Leistungen des Arbeitsmarktservice, die nicht im behördlichen Verfahren erbracht werden, kann jedermann bei allen Geschäftsstellen und Einrichtungen des Arbeitsmarktservice in Anspruch nehmen, die diese Leistungen anbieten, sofern dem die in Abs. 5 genannten Grundsätze nicht entgegenstehen.
@@ -509,6 +510,8 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind, soweit nicht ausdrücklich etwas anderes bestimmt ist, durch die regionalen Organisationen zu erbringen.
 (5) Bei allen Tätigkeiten hat das Arbeitsmarktservice auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit unter dem Gesichtspunkt der bestmöglichen Erreichung des in § 29 genannten Zieles Bedacht zu nehmen. Zur Bewertung der Effizienz der Tätigkeit des Arbeitsmarktservice ist ein internes Controlling einzurichten.
 (6) Das Arbeitsmarktservice hat insbesondere bei Vorhaben betreffend die Sicherstellung von beruflichen Ausbildungsmöglichkeiten für Jugendliche gemäß § 29 Abs. 3 auf unterschiedliche Bedürfnisse in den einzelnen Bundesländern Bedacht zu nehmen und zur bestmöglichen Erfüllung der Aufgaben die Mitwirkung und angemessene finanzielle Beteiligung des jeweiligen Bundeslandes anzustreben.
+(7) Bei der Maßnahmenplanung hat das Arbeitsmarktservice darauf zu achten, dass für Personengruppen, die besonders von Arbeitslosigkeit bedroht sind, geeignete Unterstützungsleistungen angeboten werden.
+(8) Die Maßnahmen sollen insbesondere die Erhaltung und den Ausbau marktfähiger Qualifikationen der Arbeitnehmer fördern. Das Arbeitsmarktservice kann sich an Maßnahmen anderer Rechtsträger zur Verbesserung der Rahmenbedingungen zur langfristigen Aufrechterhaltung der Gesundheit beteiligen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40066208","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -596,14 +599,16 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 § 37. Die pfändbaren Ansprüche auf Beihilfen zur Deckung des Lebensunterhaltes können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten rechtswirksam übertragen und verpfändet werden; § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, ist anzuwenden. Die Exekutionsordnung regelt, inwieweit Ansprüche auf Beihilfen zur Deckung des Lebensunterhaltes pfändbar sind.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40104457","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 37a","id":"NOR40108799","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **3. Abschnitt**
 **Besondere Vorschriften für Beihilfen zur Beschäftigungssicherung**
 **Beihilfen zum Solidaritätsprämienmodell**
 § 37a. (1) Ist Zweck der Beihilfe an den Arbeitgeber, die (Wieder)eingliederung in den Arbeitsmarkt (§ 34 Abs. 2 Z 3) oder die Aufrechterhaltung einer Beschäftigung (§ 34 Abs. 2 Z 4) durch eine Vereinbarung im Sinne des § 13 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, oder gleichartiger bundes- oder landesgesetzlicher Regelungen zu ermöglichen, ist sicherzustellen, daß
 - 1. der Arbeitgeber einen Lohnausgleich im Ausmaß der Hälfte des entfallenden Entgelts gewährt und die Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit entrichtet,
-- 2. als Ersatzarbeitskräfte Personen eingestellt werden, die vor der Einstellung Arbeitslosengeld oder Notstandshilfe bezogen haben, und
+- 2. als Ersatzarbeitskräfte Personen eingestellt werden, die
+  - a) vor der Einstellung Arbeitslosengeld oder Notstandshilfe bezogen haben oder
+  - b) aus einer überbetrieblichen Lehrausbildung in ein betriebliches Lehrverhältnis übernommen werden und
 - 3. auch bei einer Herabsetzung der Normalarbeitszeit für zwei Jahre oder länger der Berechnung einer zustehenden Abfertigung die frühere Arbeitszeit vor der Herabsetzung der Normalarbeitszeit zugrunde gelegt wird.
 (2) In den Richtlinien gemäß § 34 Abs. 7 ist insbesondere auch festzulegen
 - 1. in welchem Durchrechnungszeitraum und in welchem Ausmaß das Gesamtarbeitszeitvolumen der vom Solidaritätsprämienmodell erfaßten Arbeitnehmer einschließlich der eingestellten Ersatzarbeitskräfte mit dem Gesamtarbeitszeitvolumen der bereits bisher beschäftigten Arbeitnehmer vor Herabsetzung der Normalarbeitszeit übereinstimmen muß,
@@ -658,10 +663,10 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 § 38a. Die regionale Geschäftsstelle hat darauf zu achten, dass zu einer nachhaltigen und dauerhaften Beschäftigung erforderliche Qualifizierungs- oder sonstige beschäftigungsfördernde Maßnahmen angeboten werden. Die regionale Geschäftsstelle hat insbesondere dafür zu sorgen, dass Personen, deren Eingliederung in den Arbeitsmarkt erschwert ist, binnen vier Wochen eine zumutbare Beschäftigung angeboten oder, falls dies nicht möglich ist, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird. Dies gilt insbesondere für Personen, die während des Bezuges von Kinderbetreuungsgeld oder nach einer Zeit der Kinderbetreuung eine Beschäftigung anstreben. Die regionale Geschäftsstelle hat weiters dafür zu sorgen, dass arbeitslosen Personen, die das 25. Lebensjahr noch nicht oder das 50. Lebensjahr bereits vollendet haben, wenn ihnen nicht binnen drei Monaten eine zumutbare Beschäftigung angeboten werden kann, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird.
 
 ## § 38b
-<!-- {"label":"§ 38b","id":"NOR40043994","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 38b","id":"NOR40108802","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Beurteilung der Arbeitsmarktchancen älterer Personen**
-§ 38b. Der Vorstand hat eine Richtlinie zur Beurteilung der Arbeitsmarktchancen älterer Personen zu erlassen. In dieser Richtlinie ist insbesondere auch zu regeln, unter welchen Umständen einzelne oder bestimmte Gruppen von Personen, die Übergangsgeld nach Altersteilzeit oder Übergangsgeld beziehen, mangels Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit von der Verpflichtung, sich ständig zur Aufnahme und Ausübung einer Beschäftigung bereitzuhalten, befreit werden können.
+§ 38b. Der Vorstand hat eine Richtlinie zur Beurteilung der Arbeitsmarktchancen älterer Personen zu erlassen. In dieser Richtlinie ist insbesondere auch zu regeln, unter welchen Umständen einzelne oder bestimmte Gruppen von Personen, die Übergangsgeld nach Altersteilzeit oder Übergangsgeld oder Sonderunterstützung beziehen, mangels Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit von der Verpflichtung, sich ständig zur Aufnahme und Ausübung einer Beschäftigung bereitzuhalten, befreit werden können.
 
 ## § 38c
 <!-- {"label":"§ 38c","id":"NOR40053753","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
