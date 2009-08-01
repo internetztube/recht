@@ -1172,6 +1172,13 @@ gewährt werden.
 - 2. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung.
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 611/1987)
 
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR40114663","since":"2009-08-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Organspende**
+§ 76a. (1) Einer Krankheit im Sinne des § 76 Z 1 ist gleichzuhalten, wenn ein Versicherter/eine Versicherte (Angehöriger/Angehörige) in nicht auf Gewinn gerichteter Absicht einen Teil seines/ihres Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
+(2) In grenzüberschreitenden Fällen, in denen weder nach dem Gemeinschaftsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40110713","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
