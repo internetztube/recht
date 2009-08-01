@@ -774,6 +774,13 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit (§ 84) mit dem Beginn der durch eine Krankheit im Sinne der Z 1 herbeigeführten Arbeitsunfähigkeit;
 - 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem Karenzgeldgesetz (KGG) sowie bei Versicherten gemäß § 43 Abs. 2 KGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem diese auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
 
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40114682","since":"2009-08-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Organspende**
+§ 53a. (1) Einer Krankheit im Sinne des § 53 Z 1 ist gleichzuhalten, wenn ein Versicherter/eine Versicherte (Angehöriger/Angehörige) in nicht auf Gewinn gerichteter Absicht einen Teil seines/ihres Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
+(2) In grenzüberschreitenden Fällen, in denen weder nach dem Gemeinschaftsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12095525","since":"1967-07-01"} -->
 
