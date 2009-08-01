@@ -726,55 +726,45 @@ bleiben außer Betracht.
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40088998","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 22","id":"NOR40109484","since":"2009-08-01","amended_by":"BGBl. I Nr. 76/2009"} -->
 
 **Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
 (1a) Der Pensionsbeitrag beträgt für Beamte der in der folgenden Tabelle angeführten Geburtsjahrgänge den sich aus der folgenden Tabelle ergebenden Prozentsatz der Bemessungsgrundlage:
-anstelle des für sie im anstelle des für sie im
-Jahr 2004 für den Jahr 2004 für den
-Monatsbezug maßgeblichen Monatsbezug maßgeblichen
-Beitragssatzes von 12,55% Beitragssatzes von 11,05%
-Der für für für für
-Beitragssatz Bezugsteile Bezugsteile Bezugsteile Bezugsteile
-beträgt für bis zur über der bis zur über der
-Beamte der monatlichen monatlichen monatlichen monatlichen
-Geburtsjahr- Höchstbei- Höchstbei- Höchstbei- Höchstbei-
-gänge tragsgrund- tragsgrund- tragsgrund- tragsgrund-
-lage nach lage nach lage nach lage nach
-§ 45 ASVG § 45 ASVG § 45 ASVG § 45 ASVG
-ab 1986 - - 10,25% 0,00%
-1985 - - 10,25% 0,00%
-1984 - - 10,25% 0,00%
-1983 - - 10,32% 0,98%
-1982 - - 10,34% 1,23%
-1981 - - 10,36% 1,47%
-1980 - - 10,37% 1,72%
-1979 - - 10,39% 1,96%
-1978 - - 10,41% 2,21%
-1977 - - 10,43% 2,46%
-1976 - - 10,45% 2,70%
-1975 - - 10,68% 5,90%
-1974 - - 10,69% 6,12%
-1973 - - 10,71% 6,35%
-1972 - - 10,73% 6,57%
-1971 - - 10,74% 6,79%
-1970 - - 10,76% 7,01%
-1969 - - 10,77% 7,23%
-1968 - - 10,79% 7,45%
-1967 - - 10,81% 7,67%
-1966 - - 10,82% 7,89%
-1965 - - 10,84% 8,11%
-1964 - - 10,85% 8,33%
-1963 - - 10,87% 8,56%
-1962 - - 10,89% 8,78%
-1961 - - 10,90% 9,00%
-1960 - - 10,92% 9,22%
-1959 12,21% 10,72% 10,93% 9,44%
-1958 12,26% 10,79% 10,95% 9,66%
-1957 12,31% 11,22% 10,97% 9,88%
-1956 12,35% 11,47% 10,98% 10,10%
-1955 12,40% 11,73% 11,00% 10,32%
+| anstelle des für sie im Jahr 2004 für den Monatsbezug maßgeblichen Beitragssatzes von 12,55% | anstelle des für sie im Jahr 2004 für den Monatsbezug maßgeblichen Beitragssatzes von 11,05% |
+| Der Beitragssatz beträgt für Beamte der Geburtsjahr-gänge | für Bezugsteile bis zur monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile über der monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile bis zur monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile über der monatlichen Höchstbeitrags-grundlage nach § 45 ASVG |
+| ab 1986 | - | - | 10,25% | 0,00% |
+| 1985 | - | - | 10,25% | 0,00% |
+| 1984 | - | - | 10,25% | 0,00% |
+| 1983 | - | - | 10,32% | 0,98% |
+| 1982 | - | - | 10,34% | 1,23% |
+| 1981 | - | - | 10,36% | 1,47% |
+| 1980 | - | - | 10,37% | 1,72% |
+| 1979 | - | - | 10,39% | 1,96% |
+| 1978 | - | - | 10,41% | 2,21% |
+| 1977 | - | - | 10,43% | 2,46% |
+| 1976 | - | - | 10,45% | 2,70% |
+| 1975 | - | - | 10,68% | 5,90% |
+| 1974 | - | - | 10,69% | 6,12% |
+| 1973 | - | - | 10,71% | 6,35% |
+| 1972 | - | - | 10,73% | 6,57% |
+| 1971 | - | - | 10,74% | 6,79% |
+| 1970 | - | - | 10,76% | 7,01% |
+| 1969 | - | - | 10,77% | 7,23% |
+| 1968 | - | - | 10,79% | 7,45% |
+| 1967 | - | - | 10,81% | 7,67% |
+| 1966 | - | - | 10,82% | 7,89% |
+| 1965 | - | - | 10,84% | 8,11% |
+| 1964 | - | - | 10,85% | 8,33% |
+| 1963 | - | - | 10,87% | 8,56% |
+| 1962 | - | - | 10,89% | 8,78% |
+| 1961 | - | - | 10,90% | 9,00% |
+| 1960 | - | - | 10,92% | 9,22% |
+| 1959 | 12,21% | 10,72% | 10,93% | 9,44% |
+| 1958 | 12,26% | 10,79% | 10,95% | 9,66% |
+| 1957 | 12,31% | 11,22% | 10,97% | 9,88% |
+| 1956 | 12,35% | 11,47% | 10,98% | 10,10% |
+| 1955 | 12,40% | 11,73% | 11,00% | 10,32% |
 Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißigfache der täglichen Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG.
 (2) Die Bemessungsgrundlage besteht aus
   - 1. a) dem Gehalt und
@@ -805,7 +795,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistun
 - 1. Karenz nach dem MSchG oder dem VKG oder Karenzurlaub nach § 75c BDG 1979 oder
 - 2. gänzlicher Dienstfreistellung nach § 78d Abs. 1 Z 3 BDG 1979 oder 3. Präsenz- oder Ausbildungsdienst nach dem Wehrgesetz 2001 oder
 Zivildienst nach dem Zivildienstgesetz 1986
-keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
+keinen Anspruch auf Bezüge hat, entfällt die Verpflichtung zur Leistung des Pensionsbeitrages. Für die Zeit eines Karenzurlaubes zur Pflege eines behinderten Kindes nach § 75c Abs. 1 Z 1 BDG 1979 ist der Pensionsbeitrag vom Ausgleichsfonds für Familienbeihilfen zu tragen und an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
 (12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 in der bis zum 31. August 2007 geltenden Fassung bzw. § 78e BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 12g Abs. 1 und 2 ergibt.
 (13) Die Zeit der Außerdienststellung gemäß Art. 147 Abs. 2 vierter Satz B-VG ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nur dann zu berücksichtigen, wenn der Beamte dies innerhalb des ersten Jahres der Außerdienststellung beantragt. In diesem Fall hat er Pensionsbeiträge von den durch die Außerdienststellung entfallenden Monatsbezügen und Sonderzahlungen zu entrichten.
