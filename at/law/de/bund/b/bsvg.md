@@ -35,7 +35,7 @@ language_status: "official"
 § 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40022042","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40120859","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -80,7 +80,7 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 (2) Sind beide Ehegatten als Kind bzw. Schwiegerkind im selben land(forst)wirtschaftlichen Betrieb hauptberuflich beschäftigt, so sind beide nach § 2 Abs. 1 Z 2 in der Krankenversicherung pflichtversichert.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40022043","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40120860","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Pflichtversicherung in der Unfallversicherung**
 § 3. (1) In der Unfallversicherung sind auf Grund dieses Bundesgesetzes, soweit es sich um natürliche Personen handelt, pflichtversichert:
@@ -95,13 +95,13 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 (3) Die im Zeitpunkt des Todes eines im Abs. 1 Z. 1 bezeichneten Betriebsführers in der Unfallversicherung pflichtversicherten Angehörigen gelten für die Dauer des Verlassenschaftsverfahrens weiter als nach dieser Bestimmung pflichtversichert; dies gilt auch für Personen, bei denen die Voraussetzungen für die Pflichtversicherung erst während des Verlassenschaftsverfahrens eintreten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40023059","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40110642","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Teilversicherung in der Krankenversicherung**
-§ 4. In der Krankenversicherung sind überdies auf Grund dieses Bundesgesetzes pflichtversichert:
-- 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 156, wenn sie nicht gemäß § 2 Abs. 6 dieses Bundesgesetzes oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 3 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
-- 2. die im § 2 Abs. 1 Z 2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß § 5 gegeben war;
-- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der Bauern zuständig ist.
+§4. In der Krankenversicherung sind überdies auf Grund dieses Bundesgesetzes pflichtversichert:
+- 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß §156, wenn sie nicht gemäß §2 Abs.6 dieses Bundesgesetzes oder gemäß §4 Abs.1 Z8 des Allgemeinen Sozialversicherungsgesetzes oder gemäß §3 Abs.2 des Gewerblichen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
+- 2. die im §2 Abs.1 Z2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes2001, BGBl.I Nr.146, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß §5 gegeben war;
+- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl.I Nr.103/2001, wenn nach §28 KBGG die Sozialversicherungsanstalt der Bauern zuständig ist.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40120828","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -169,7 +169,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 (4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40006018","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40110644","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **2. Unterabschnitt**
 **Freiwillige Versicherung**
@@ -177,7 +177,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 § 8. (1) Personen, die aus der Pflichtversicherung nach diesem Bundesgesetz ausscheiden, können sich, solange sie ihren Wohnsitz im Inland haben und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, weiterversichern, wenn sie in den vorangegangenen zwölf Monaten mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen nach diesem oder einem anderen Bundesgesetz krankenversichert waren. Die Frist von zwölf Monaten verlängert sich um die Zeiten, während derer der Versicherte
 - a) auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht ist,
 - b) Anspruch auf Pflegegebührenersatz einem Versicherungsträger gegenüber hat,
-- c) Präsenz- oder Ausbildungsdienst auf Grund der Bestimmungen des Wehrgesetzes 1990 leistet, sofern infolge dieser Zeiten nicht schon Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz besteht.
+- c) Präsenz- oder Ausbildungsdienst auf Grund des Wehrgesetzes 2001 leistet, sofern infolge dieser Zeiten nicht schon Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz besteht.
 (2) Das Recht auf Weiterversicherung ist binnen sechs Monaten nach dem Ausscheiden aus der Pflichtversicherung geltend zu machen. Die Frist beginnt jedoch,
 - a) wenn das Ausscheiden aus der Pflichtversicherung in eine der im Abs. 1 lit. a bis c genannten Zeiten fällt, mit dem Ende der in Betracht kommenden Zeit,
 - b) in den Fällen, in denen gemäß § 182 ein Bescheid zu erlassen ist, mit dem rechtskräftigen Abschluß des Verfahrens.
@@ -195,7 +195,7 @@ solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland h
 - 2. wenn die Beiträge für zwei Kalendermonate ganz oder teilweise rückständig sind, mit dem Ende des zweiten Kalendermonates, frühestens jedoch mit dem Ablauf des ersten vollen Kalendermonates, nach dem der Antrag auf Weiterversicherung gestellt wurde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40006019","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40110645","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Weiterversicherung in der Pensionsversicherung**
 § 9. (1) Personen, die
@@ -207,7 +207,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (4) Der im Abs. 1 genannte Zeitraum, in dem mindestens zwölf Versicherungsmonate erworben sein müssen, und die im Abs. 3 genannte Frist von sechs Monaten verlängern sich
 - a) um Zeiten eines Pensionsbezuges wegen Erwerbsunfähigkeit oder geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung,
 - b) um die Dauer eines Pensionsfeststellungsverfahrens bis zur Zustellung des Feststellungsbescheides bzw. bis zur rechtskräftigen Entscheidung im Leistungsstreitverfahren,
-- c) um Zeiten des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990,
+- c) um Zeiten des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001,
 - d) um Zeiten des ordentlichen oder außerordentlichen Zivildienstes auf Grund der Bestimmungen des Zivildienstgesetzes, BGBl. Nr. 187/1974.
 (5) Personen, die in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz 60 Versicherungsmonate – ausgenommen Zeiten der Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes – erworben haben, können das Recht auf Weiterversicherung jederzeit geltend machen oder eine beendete Weiterversicherung erneuern.
 (6) Die Weiterversicherung beginnt, unbeschadet der Bestimmungen des § 106 Abs. 1 Z. 3 und 4 mit dem Monatsersten, den der Versicherte wählt, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt. Dem Versicherten steht es frei, in der Folge die Monate zu bestimmen, die er durch Beitragsentrichtung als Monate der Weiterversicherung erwerben will.
@@ -288,12 +288,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40060101","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40110646","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
 **Meldungen der Pflichtversicherten**
-§ 16. (1) Die im § 2 Abs. 1 Z. 1 genannten Personen haben für sich selbst und für die im § 2 Abs. 1 Z 2 bis 4 bezeichneten Personen binnen einem Monat nach Eintritt der Voraussetzungen für die Pflichtversicherung beim Versicherungsträger eine Anmeldung zu erstatten und die angemeldeten Personen binnen einem Monat nach dem Ende der Pflichtversicherung abzumelden.
+§ 16. (1) Die im § 2 Abs. 1 Z 1 und 1a genannten Personen haben für sich selbst und für die im § 2 Abs. 1 Z 2 bis 4 bezeichneten Personen binnen einem Monat nach Eintritt der Voraussetzungen für die Pflichtversicherung beim Versicherungsträger eine Anmeldung zu erstatten und die angemeldeten Personen binnen einem Monat nach dem Ende der Pflichtversicherung abzumelden.
 (2) Die Meldepflichtigen haben während des Bestandes der Pflichtversicherung – ungeachtet einer Beitragsgrundlagenoption – jede für diese Versicherung bedeutsame Änderung innerhalb der im Abs. 1 festgesetzten Frist dem Versicherungsträger zu melden.
 (3) Die Meldepflichtigen können die Erfüllung der ihnen gemäß den Abs. 1 und 2 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem Versicherungsträger bekanntzugeben.
 (4) Die Meldepflichten für die im § 2 Abs. 6 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
@@ -326,18 +326,22 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Meldepflichtigen zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Meldepflichtigen ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40034930","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40110647","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
-**Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfänger**
-§ 20. (1) Die im § 2 Abs. 1 Z 1 genannten Personen sowie die Leistungsempfänger bzw. Zahlungsempfänger (§ 71), im Falle einer Bevollmächtigung gemäß § 16 Abs. 3 die Bevollmächtigten, haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 178 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung der Beiträge erforderlichen Auskünfte zu erteilen und die darauf bezüglichen Bescheide der Finanzbehörde und sonstige Einkommensnachweise zur Einsicht vorzulegen.
-(2) Ist zur Ermittlung der Beitragsgrundlage nicht oder nicht ausschließlich der Versicherungswert maßgeblich, so haben die im § 2 Abs. 1 Z 1 genannten Personen,
+**Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfängerInnen sowie sonstiger Personen**
+§ 20. (1) Die im § 2 Abs. 1 Z 1 und 1a genannten Personen sowie die Leistungsempfänger bzw. Zahlungsempfänger (§ 71), im Falle einer Bevollmächtigung gemäß § 16 Abs. 3 die Bevollmächtigten, haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 178 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen zur Einsicht vorzulegen oder den gehörig ausgewiesenen Bediensteten des Versicherungsträgers während dessen Amtsstunden Einsicht in alle Geschäftsbücher, Belege und sonstige Aufzeichnungen an ihrem Betriebssitz oder an einem gemeinsam vereinbarten Ort zu gewähren, sofern diese Unterlagen für das Versicherungsverhältnis von Bedeutung sind. Insbesondere haben sie alle für die Feststellung der Beiträge erforderlichen Auskünfte zu erteilen und die darauf bezüglichen Bescheide der Finanzbehörde und sonstige Einkommensnachweise zur Einsicht vorzulegen.
+(2) Ist zur Ermittlung der Beitragsgrundlage nicht oder nicht ausschließlich der Versicherungswert maßgeblich, so haben die im § 2 Abs. 1 Z 1 und 1a genannten Personen,
 - 1. deren Beitragsgrundlage gemäß § 23 Abs. 4 zu bilden ist, dem Versicherungsträger den letzten rechtskräftigen Einkommensteuerbescheid unverzüglich zur Einsicht vorzulegen,
-- 2. deren Beitragsgrundlage nach § 23 Abs. 4b bis 4e zu bilden ist, die Einnahmen, die sich aus den Aufzeichnungen nach § 20a ergeben, bis spätestens 31. März des dem Beitragsjahr folgenden Kalenderjahres bekannt zu geben.
-(3) Kommt eine im Abs. 1 und 2 genannte Person ihrer Verpflichtung zur Vorlage des Einkommensteuerbescheides und der sonstigen Einkommensnachweise oder einer Aufforderung zur Vorlage von sonstigen Bescheiden der Finanzbehörden nicht rechtzeitig nach, so hat sie, solange sie dieser Pflicht nicht nachkommt, unbeschadet der Bestimmungen des Abs. 4 einen von der Höchstbeitragsgrundlage (§ 23 Abs. 9) zu bemessenden Beitrag zu leisten. Die Höhe der Beitragsgrundlage gemäß § 23 wird hiedurch nicht berührt.
+- 2. deren Beitragsgrundlage nach § 23 Abs. 4b bis 4e zu bilden ist, die Einnahmen, die sich aus den Aufzeichnungen nach § 20a ergeben, bis spätestens 30. April des dem Beitragsjahr folgenden Kalenderjahres bekannt zu geben.
+(3) Kommt eine im Abs. 1 und 2 genannte Person ihrer Verpflichtung zur Vorlage des Einkommensteuerbescheides und der sonstigen Einkommensnachweise oder einer Aufforderung zur Vorlage von sonstigen Bescheiden der Finanzbehörden nicht rechtzeitig nach oder vereitelt sie die Prüfung von Unterlagen durch Bedienstete des Versicherungsträgers an ihrem Betriebssitz oder an einem gemeinsam vereinbarten Ort, so hat sie, solange sie dieser Pflicht nicht nachkommt, unbeschadet der Bestimmungen des Abs. 4 einen von der Höchstbeitragsgrundlage (§ 23 Abs. 9) zu bemessenden Beitrag zu leisten. Die Höhe der Beitragsgrundlage gemäß § 23 wird hiedurch nicht berührt.
 (4) Bei nachträglicher Erfüllung der Vorlage- und Auskunftspflicht ermäßigt sich der Beitrag gemäß Abs. 3 auf jenen Betrag, der bei rechtzeitiger Erfüllung der Vorlage- und Auskunftspflicht zu leisten gewesen wäre.
 (5) Fehlen die Unterlagen, sind sie unvollständig oder wird ihre Vorlage verweigert, so ist der Versicherungsträger berechtigt, die für das Versicherungsverhältnis maßgebenden Umstände auf Grund anderer Ermittlungen oder unter Heranziehung der Daten gleichgelagerter oder ähnlicher Betriebe (Versicherungsverhältnisse) festzustellen.
 (6) Der Versicherungsträger ist berechtigt, die zuständigen Behörden zu verständigen, wenn er im Rahmen seiner Tätigkeit zu dem begründeten Verdacht gelangt, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 (7) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 24b) maßgebenden Umstände Auskunft zu erteilen.
+(8) EigentümerInnen eines land(forst)wirtschaftlichen Betriebes oder einer land(forst)wirtschaftlichen Fläche im Sinne des Landarbeitsgesetzes 1984 haben auf Anfrage des Versicherungsträgers binnen zwei Wochen hinsichtlich dieser Betriebs- oder Flächenbewirtschaftung Folgendes mitzuteilen:
+- 1. das jeweilige Flächenausmaß und die jeweilige Kulturart;
+- 2. ob Eigenbewirtschaftung oder eine Überlassung an dritte Personen vorliegt;
+- 3. im Fall einer Überlassung nach Z 2 den Namen und die Anschrift der bewirtschaftenden Person sowie den Rechtstitel für die jeweilige Bewirtschaftung.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40055180","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
@@ -377,7 +381,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40071165","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40120861","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -473,15 +477,15 @@ für 2008: 644,05 €
 für 2009: 660,15 €)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40102008","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 23a","id":"NOR40110649","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
-§ 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 350 € (Anm. 1), Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des Betrages von 1 350 € tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
-(_______________
+§ 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 350 € (Anm. 1), Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
+(_________________
 Anm. 1: K, BGBl. II Nr. 346/2008: Für das Kalenderjahr 2009 werden die mit der Aufwertungszahl zu vervielfachenden festen Beträge nach dem BSVG auf Grund des § 47 BSVG wie folgt festgestellt: im § 23a statt 1 456,62 € mit 1 493,04 €)
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40071167","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 23b","id":"NOR40120830","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Zurechnung von Beitragsgrundlagenteilen**
 §23b. (1) Werden Einkünfte auf Grund von betrieblichen Tätigkeiten nach §2 Abs.1 Z1 letzter Satz erzielt, so kann eine betriebsführende Person (§2 Abs.1 Z1) beantragen, dass der auf die Nebentätigkeit entfallende Beitragsgrundlagenteil nach Maßgabe des Abs.2 - für mindestens ein Beitragsjahr - der Beitragsgrundlage einer der in §23 Abs.6 genannten Personen zugerechnet wird. Der Antrag ist bis zum 31.März des dem Beitragsjahr folgenden Jahres zu stellen, ab dem die Zurechnung wirksam werden soll. Der Widerruf eines solchen Antrages ist bis zum 31.März des dem Beitragsjahr folgenden Jahres vorzunehmen, ab dem er wirksam werden soll. Führen mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, so bedürfen sowohl der Antrag als auch der Widerruf der Zustimmung aller betriebsführenden Personen.
@@ -517,7 +521,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40110709","since":"2007-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 24b","id":"NOR40110710","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 24b. (1) Für Angehörige (§ 78) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -553,12 +557,12 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - 2. für Teilversicherte nach § 4a Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40006038","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 25","id":"NOR40110650","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Beiträge zur Krankenversicherung während der Leistung des Präsenz- oder Ausbildungsdienstes**
-§ 25. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten.
-(2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 78 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
-(3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 hat der Versicherte keine Beiträge zu einer von ihm eingegangenen Weiterversicherung zu entrichten. In diesem Fall ist Abs. 2 entsprechend anzuwenden.
+§25. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes2001 ruht die Beitragspflicht des Versicherten.
+(2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß §78 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß §56a Abs.2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
+(3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes2001 hat der Versicherte keine Beiträge zu einer von ihm eingegangenen Weiterversicherung zu entrichten. In diesem Fall ist Abs.2 entsprechend anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40094904","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
@@ -595,7 +599,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (3) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach §10a besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach §10a abweichend von Abs.1 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§48 GSVG) nicht übersteigt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40088287","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40110651","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Beiträge zur Weiterversicherung in der Pensionsversicherung**
 § 28. (1) Beitragsgrundlage für die Weiterversicherung in der Pensionsversicherung ist ein Zwölftel der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung. Sind hiebei vorläufige Beitragsgrundlagen anzuwenden, so gelten diese im Sinne des § 23 Abs. 12 dieses Bundesgesetzes und des § 25 Abs. 7 GSVG als endgültige. Die Beitragsgrundlage darf die Höchstbeitragsgrundlage (§ 48 GSVG) nicht übersteigen; sie ist mit dem sich nach § 33 Abs. 2 GSVG ergebenden Faktor zu vervielfachen.
@@ -603,11 +607,8 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (3) § 27 Abs. 3 gilt entsprechend.
 (4) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem sich gemäß § 33 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen. Der vervielfachte Betrag ist auf Cent zu runden.
 (5) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit in Abs. 6 nicht anderes bestimmt wird.
-(6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
-(7) Abweichend von Abs. 6 trägt der Bund für insgesamt längstens 48 Kalendermonate je Pflegefall
-- 1. auch 50 % des auf die versicherte Person entfallenden Beitragsteiles, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird, oder
-- 2. die Beiträge zur Gänze, wenn ein naher Angehöriger (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 5 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze gepflegt wird.
-Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles des Anspruches auf Pflegegeld zumindest in Höhe der Stufe 4 gehemmt.
+(6) Für Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Landespflegegeldgesetzen unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, sind die Beiträge zur Gänze aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40006042","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
@@ -623,7 +624,7 @@ Der Lauf der im ersten Satz genannten Frist wird für die Dauer des Wegfalles de
 § 29a. Von jeder nach diesem Bundesgesetz zur Auszahlung gelangenden Pension und Pensionssonderzahlung ist ein Betrag von 0,5% einzubehalten. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40055184","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
+<!-- {"label":"§ 30","id":"NOR40120862","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Beiträge zur Unfallversicherung**
 § 30. (1) Die Beitragsgrundlage für den Betriebsbeitrag gemäß § 22 Abs. 2 lit. a ist in entsprechender Anwendung der für die Pensionsversicherung geltenden Bestimmungen des § 23 mit der Maßgabe festzustellen, dass im Falle der Option nach § 23 Abs. 1a die Mindestbeitragsgrundlage in der Krankenversicherung nach § 23 Abs. 10 lit. a erster Satz zweiter Halbsatz heranzuziehen ist. Die gemäß § 3 Abs. 1 Z 1 pflichtversicherten Betriebsführer haben als Beitrag 1,9 vH der Beitragsgrundlage zu leisten. Der Beitrag ist auf Cent zu runden. Wenn mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen, ist der Betriebsbeitrag nur von einer Person zu leisten, jedoch haften alle Beteiligten für den Betriebsbeitrag zur ungeteilten Hand.
@@ -667,7 +668,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40034948","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 33","id":"NOR40120832","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge**
 § 33. (1) Die Beiträge der gemäß § 2 Abs. 1 Z. 1 und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 bis 4 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz sind am Ende des Kalendermonates, in dem die Vorschreibung erfolgt, fällig. Die Vorschreibung der Beiträge hat spätestens mit der dritten Quartalsvorschreibung in dem dem jeweiligen Beitragsjahr folgenden Jahr zu erfolgen.
@@ -776,11 +777,11 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40071173","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 39a","id":"NOR40110653","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Nachentrichtung verjährter Beiträge zur Pensionsversicherung**
 § 39a. (1) Beiträge zur Pensionsversicherung, die nach § 39 bereits verjährt sind, können auf Antrag der versicherten Person von dieser nachentrichtet werden, von Pflichtversicherten nach § 2 Abs. 1 Z 1 jedoch nur soweit nicht Beiträge im Sinne des § 33 rückständig sind. Der Antrag ist bis längstens zum Stichtag (§ 104 Abs. 2) beim Versicherungsträger zu stellen, der das Vorliegen der Zeiten der Pflichtversicherung festzustellen und die nachzuentrichtenden Beiträge vorzuschreiben hat. BeitragsschuldnerIn ist die versicherte Person.
-(2) Die nach Abs. 2 vorzuschreibenden Beiträge sind mit dem Produkt der Aufwertungszahlen nach dem APG für den Zeitraum ab der ursprünglichen Fälligkeit bis zur Vorschreibung zu vervielfachen.
+(2) Die nach Abs. 1 vorzuschreibenden Beiträge sind für den Zeitraum ab der ursprünglichen Fälligkeit bis zur Vorschreibung zu vervielfachen, und zwar mit dem Produkt der Aufwertungszahlen nach Anlage 2 zum APG; ab dem Jahr 2006 ist die Reihe dieser Aufwertungszahlen um die Aufwertungszahlen nach § 45 zu ergänzen.
 (3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
 
 ## § 40
@@ -942,10 +943,10 @@ mit dem Anpassungsfaktor (§45) zu vervielfachen. Lit.b ist nicht anzuwenden, we
 (6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 53 Abs. 3 gilt entsprechend.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40006074","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 55","id":"NOR40110654","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Ruhen der Leistungsansprüche bei Leistung des Präsenz- oder Ausbildungsdienstes**
-§ 55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
+§55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40071174","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
@@ -1148,7 +1149,7 @@ gewährt werden.
 (5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40022596","since":"2001-07-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 75","id":"NOR40110711","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Leistungen**
 § 75. Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
@@ -1163,7 +1164,7 @@ gewährt werden.
 § 75a. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 148c und 148d) oder um eine Berufskrankheit (§ 148e) handelt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40006098","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+<!-- {"label":"§ 76","id":"NOR40110712","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Eintritt des Versicherungsfalles**
 § 76. (1) Der Versicherungsfall gilt als eingetreten:
@@ -1173,14 +1174,14 @@ gewährt werden.
 (2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40094906","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 77","id":"NOR40110713","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Anspruchsberechtigung**
 § 77. (1) Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
 (2) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40088289","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 78","id":"NOR40110714","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1231,7 +1232,7 @@ Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40071629","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 80","id":"NOR40110715","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1302,7 +1303,7 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 8,08 €)
 (4) Für Angehörige (§ 78), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40094907","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 84","id":"NOR40110716","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Dauer der Krankenbehandlung**
 § 84. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
@@ -1353,7 +1354,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Hauptverbandes gemäß § 31 Abs. 5 Z 16 ASVG vorgesehenen Obergrenze abzusehen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40061341","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
+<!-- {"label":"§ 87","id":"NOR40110717","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Heilbehelfe**
 § 87. (1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sind über ärztliche Verordnung in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
@@ -1611,7 +1612,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Witwen (Witwer), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) während der Dauer des Verlassenschaftsverfahrens fortführen, können für die Zeit dieser Fortführung wirksame Beiträge zur Pflichtversicherung entrichten, sofern nicht schon auf Grund dieser Fortführung Pflichtversicherung bestanden hat. Für die Bemessung dieser Beiträge, die innerhalb von zwei Jahren nach dem Ende des Verlassenschaftsverfahrens einzuzahlen sind, ist § 23 entsprechend anzuwenden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40071177","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 107","id":"NOR40110655","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Ersatzzeiten vor dem 1. Jänner 2005**
 § 107. (1) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -1624,7 +1625,7 @@ an Ersatzzeit als erworben; ein Rest von weniger als 12 Kalendermonaten der Aus�
   - a) während des ersten oder zweiten Weltkrieges Kriegsdienst oder einen nach den jeweils in Geltung gestandenen Vorschriften dem Kriegsdienst für die Berücksichtigung in der Rentenversicherung gleichgehaltenen Not- oder Luftschutzdienst geleistet oder sich in Kriegsgefangenschaft befunden hat;
   - b) sich in Anstaltspflege befunden hat, die unmittelbar an eine Zeit im Sinne der lit. a anschließt und die im ursächlichen Zusammenhang mit dem Kriegsdienst oder der Kriegsgefangenschaft steht, wenn der Versicherte einen bescheidmäßig zuerkannten Anspruch auf eine Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957 aufgrund einer Minderung der Erwerbsfähigkeit von mindestens 70 vH hat;
   - c) sonst eine Wehr- oder Arbeitsdienstpflicht nach den jeweils in Geltung gestandenen Vorschriften erfüllt hat;
-- 3. Zeiten, in denen der Versicherte auf Grund der Bestimmungen des Wehrgesetzes 1990 Präsenz- oder Ausbildungsdienst – ausgenommen Zeiten der Pflichtversicherung gemäß § 8 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes – oder auf Grund der Bestimmungen des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst geleistet hat;
+- 3. Zeiten, in denen der Versicherte auf Grund des Wehrgesetzes 2001 Präsenz- oder Ausbildungsdienst – ausgenommen Zeiten der Pflichtversicherung gemäß § 8 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes – oder auf Grund der Bestimmungen des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst geleistet hat;
 - 4. Zeiten, in denen der Versicherte aus politischen oder religiösen Gründen oder aus Gründen der Abstammung, auch wegen Auswanderung aus den angeführten Gründen, daran gehindert war, seine selbständige Erwerbstätigkeit oder Beschäftigung im Sinne der Z. 1 fortzusetzen;
 - 5. Zeiten, während derer der Versicherte Übergangsgeld aus der gesetzlichen Unfall- oder Pensionsversicherung bezog.
 - 6. die vor dem 1. Jänner 1973 gelegenen Zeiten einer unentgeltlichen beruflichen Ausbildung eines Beschädigten im Sinne des § 21 des Kriegsopferversorgungsgesetzes 1957 bzw. nach Maßgabe der jeweiligen Vorschriften über die Versorgung der Kriegsopfer;
@@ -1928,7 +1929,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40034973","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 120","id":"NOR40110662","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 120. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Bauern-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Gewerblichen Selbständigen-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -1937,16 +1938,15 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (4) Für die Anwendung der Abs. 1 bis 3
 - a) zählen Kalendermonate, während derer ein Anspruch auf eine laufende Leistung aus einer der im Abs. 1 genannten Pensionsversicherungen gegeben war, als Ersatzmonate jener Pensionsversicherung, in der der Anspruch auf die Leistung (Gesamtleistung) bescheidmäßig festgestellt worden war; war der Leistungsanspruch aus der knappschaftlichen Pensionsversicherung gegeben, gelten die vollen Kalendermonate dieses Leistungsanspruches wie Beitragsmonate der Pflichtversicherung in der knappschaftlichen Pensionsversicherung;
 - b) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragsmonat der Pflichtversicherung und Beitragsmonat nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes,
-leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß § 107a oder § 107b,
-Beitragsmonat der freiwilligen Versicherung,
-Ersatzmonat gemäß § 107a oder § 107b,
-leistungsunwirksamer Ersatzmonat;
+  - – Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit und Beitragsmonat nach § 115 Abs. 1 Z 2 GSVG,
+  - – leistungswirksamer Ersatzmonat – mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b – sowie Monat der Pflichtversicherung nach § 4a,
+  - – Beitragsmonat der freiwilligen Versicherung,
+  - – Ersatzmonat nach den §§ 107a und 107b,
+  - – leistungsunwirksamer Ersatzmonat;
 bei Versicherungsmonaten gleicher Art gilt nachstehende Reihenfolge:
-Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz,
-Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz,
-Pensionsversicherung nach diesem Bundesgesetz.
-(Anm.: lit. c aufgehoben durch BGBl. Nr. 337/1993)
+  - – Pensionsversicherung nach dem ASVG,
+  - – Pensionsversicherung nach dem GSVG,
+  - – Pensionsversicherung nach diesem Bundesgesetz.
 (5) Ein Versicherter, der von der Pensionsversicherung nach diesem Bundesgesetz in die Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in die Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder aus der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz in die Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz übergetreten war, ist für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit (der geminderten Arbeitsfähigkeit) oder des Todes, wenn der Versicherungsfall durch einen Arbeitsunfall (§§ 175 und 176 des Allgemeinen Sozialversicherungsgesetzes) oder eine Berufskrankheit (§ 177 des Allgemeinen Sozialversicherungsgesetzes) herbeigeführt worden ist, der (die) nach dem Übertritt eingetreten ist, jedenfalls der Pensionsversicherung zugehörig, in der er bei Eintritt des Versicherungsfalles für die Unfallversicherung versichert war.
 (6) Für Maßnahmen der Rehabilitation und der Gesundheitsvorsorge (Abschnitt V) sind
 - a) Versicherte jener Pensionsversicherung zugehörig, in der sie zuletzt versichert waren; war ein Versicherter zuletzt in mehreren Pensionsversicherungen versichert, dann gilt für die Feststellung der Zugehörigkeit die Reihenfolge des Abs. 4 lit. b;
@@ -2115,10 +2115,10 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 133. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 107a oder § 107b handelt.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40043387","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 134","id":"NOR40110663","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
-§ 134. (1) Wird neben dem Bezug einer Alterspension eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem GSVG begründende Erwerbstätigkeit ausgeübt, so gebührt dem (der) Versicherten ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist.
+§ 134. (1) Wird neben dem Bezug einer Alterspension ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem GSVG begründende Erwerbstätigkeit ausgeübt, so gebührt dem (der) Versicherten ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (2) Für die Bemessung des besonderen Höherversicherungsbetrages sind die auf Grund einer Pflichtversicherung nach Abs. 1 nach dem 31. Dezember 2003 geleisteten Beiträge zur Pensionsversicherung, die auf den (die) Versicherte(n) entfallen, mit einem Faktor zu vervielfachen. Dieser Faktor ist durch Verordnung des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz nach versicherungsmathematischen Grundsätzen unter Berücksichtigung des Lebensalters bei geschlechtsneutraler Bewertung des Einkommens festzusetzen.
 (3) Der besondere Höherversicherungsbetrag gebührt ab jenem Kalenderjahr, das dem Kalenderjahr der Aufnahme der Erwerbstätigkeit folgt; für jedes weitere Kalenderjahr der Erwerbstätigkeit wird der besondere Höherversicherungsbetrag neu festgesetzt. Die aus der besonderen Höherversicherung zustehende Leistung gebührt ab dem der erstmaligen Festsetzung des besonderen Höherversicherungsbetrages folgenden Kalenderjahr; sie ändert sich entsprechend der jeweiligen Neufestsetzung des besonderen Höherversicherungsbetrages.
 
@@ -2289,7 +2289,7 @@ Anm. 5: für 2009: 504,84 €
 Anm. 6: für 2009: 80,95 €)
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40027151","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 142","id":"NOR40110665","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 142. (1) Bei Anwendung des § 140 sind Unterhaltsansprüche des Pensionsberechtigten gegen
@@ -2299,7 +2299,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
 (3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
 (4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 140 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes anzunehmen.
-(5) Eine Anrechnung nach Abs. 1 erfolgt nicht, wenn die Ehe aus dem Verschulden des anderen Ehegatten geschieden wurde, eine Unterhaltsleistung aus dieser Scheidung auf Grund eines Unterhaltsverzichtes nicht erbracht wird und dieser Verzicht spätestens 10 Jahre vor dem Stichtag abgegeben wurde.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR40006194","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
@@ -2957,13 +2957,13 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 155. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40066252","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 156","id":"NOR40110666","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Übergangsgeld**
 § 156. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 153 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der neunten Woche ab Gewährung dieser Maßnahmen. Werden in den Fällen des § 182 Z 3 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
 (2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 45 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
-(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Arbeitslosengeld nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
+(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Geldleistungen nach dem AlVG, ausgenommen die Notstandshilfe, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 153 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 151) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 (6) Der Versicherungsträger kann für die Dauer der Gewährung der im § 150a Abs. 2 bezeichneten medizinischen Maßnahmen der Rehabilitation an Angehörige (§ 151) dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen gewähren, wenn der Versicherte im Zusammenhang mit der Inanspruchnahme der Rehabilitation durch den Angehörigen in dieser Zeit eine erhebliche finanzielle Mehrbelastung zu tragen hat.
 
@@ -3305,7 +3305,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40088314","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 186","id":"NOR40110685","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Bestellung der VersicherungsvertreterInnen**
 § 186. (1) Die VersicherungsvertreterInnen sind nach den Abs. 2 und 2a in die Verwaltungskörper des Versicherungsträgers zu entsenden, und zwar unter Bedachtnahme auf ihre fachliche Eignung und auf das Erreichen der Geschlechterparität in den Verwaltungskörpern durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Amtsdauer (§ 190) vorangegangenen Kalenderjahres.
@@ -3314,9 +3314,9 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 2. für die Entsendebereiche Salzburg, Tirol, Vorarlberg, Burgenland und Kärnten je zwei Mitglieder für die Generalversammlung und je ein Mitglied sowohl für die Generalversammlung als auch für den Vorstand.
 (2a) Die Landwirtschaftskammer Österreich hat 30 VersicherungsvertreterInnen in die Generalversammlung, sechs VersicherungsvertreterInnen in den Vorstand sowie die Mitglieder der Kontrollversammlung zu entsenden. Die Entsendung ist auf Vorschlag der jeweils wahlwerbenden Gruppen so vorzunehmen, dass diese im jeweiligen Verwaltungskörper insgesamt nach dem System d’Hondt vertreten sind. Dabei ist die Summe der auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen bei den Wahlen zu den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten zugrunde zu legen. § 191 Abs. 2 ist zu beachten. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf einen Versicherungsvertreter/eine Versicherungsvertreterin, so entscheidet das Los. Auf die zweitstärkste wahlwerbende Gruppe hat jedenfalls ein Mandat in der Kontrollversammlung zu entfallen. Die gleichzeitige Entsendung ein und derselben Person als VersicherungsvertreterIn sowohl in die Kontrollversammlung als auch in die Generalversammlung ist unzulässig.
 (Anm.: Abs. 2b tritt mit 1.1.2011 in Kraft)
-(3) Die Bundesministerin für Gesundheit und Frauen hat die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Im Falle der Säumigkeit einer entsendeberechtigten Stelle hat die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach dem System d’Hondt unter Zugrundelegung der Mandatsergebnisse der Wahl zum jeweils satzungsgebenden Organ unter Anwendung von Abs. 2 zweiter und dritter Satz zu bestellen, ohne an einen Vorschlag gebunden zu sein.
+(3) Die Bundesministerin für Gesundheit und Frauen hat die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Im Falle der Säumigkeit einer entsendeberechtigten Stelle hat die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach dem System d’Hondt unter Zugrundelegung der Mandatsergebnisse der Wahl zum jeweils satzungsgebenden Organ unter Anwendung von Abs. 2a fünfter und sechster Satz zu bestellen, ohne an einen Vorschlag gebunden zu sein.
 (4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
-(5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 5 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 188) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
+(5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 4 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 188) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR40006289","since":"1994-01-01"} -->
@@ -3399,7 +3399,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Über die im Abs. 1 Z 2 und 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40088319","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 195","id":"NOR40110704","since":"2009-08-01"} -->
 
 **Aufgaben des Vorstandes und Vertretung des Versicherungsträgers**
 § 195. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz der Generalversammlung zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er hat für die Bundesländer Niederösterreich und Wien einen gemeinsamen, für jedes weitere Bundesland einen eigenen regionalen Leistungsausschuss aus Mitgliedern der Generalversammlung mit Sitz am jeweiligen Regionalbüro einzurichten. Die Zahl der Versicherungsvertreter beträgt in den Ausschüssen der Bundesländer Niederösterreich/Wien, Oberösterreich und Steiermark jeweils fünf, in den übrigen jeweils drei. Darüber hinaus kann er unbeschadet seiner eigenen Verantwortlichkeit weitere Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
@@ -3582,7 +3582,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 § 206a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 13 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 41 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40080825","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 207","id":"NOR40110705","since":"2009-08-01"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 207. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
@@ -3683,7 +3683,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40034985","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 217","id":"NOR40110706","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
@@ -3694,7 +3694,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten;
 - 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen.
-Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
+Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a oder 1b zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a oder 1b ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
 (2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln. Weiters hat der Versicherungsträger unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes jene Fälle zu übermitteln, in denen die Beitragsgrundlage nach § 23 Abs. 4e länger als drei Beitragsjahre zur Anwendung gelangt.
 (3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 und 2a genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
@@ -3711,14 +3711,14 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 217b
-<!-- {"label":"§ 217b","id":"NOR40055187","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
+<!-- {"label":"§ 217b","id":"NOR40110707","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 217b. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs. 3 dem Versicherungsträger auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
 - 1. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) der Witwe (des Witwers) in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
-- 2. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) des (der) Verstorbenen in den letzten zwei Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
+- 2. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) des (der) Verstorbenen in den letzten vier Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension nach diesem Bundesgesetz verwendet werden.
-(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten zu bestimmen.
+(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 (4) Jene Stellen, die zur Durchführung der im § 136 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 171.
 
 ## § 218
@@ -5425,7 +5425,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | XX | 2 550 | 2 731 | 2 937 | 3 200 | 3 531 | 3 897 | 4 343 | 5 143 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40060124","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Anl. 2","id":"NOR40110721","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Anlage 2**
 **Beitragsrechtliche Zuordnung gemäß § 23 von Einkommen aus land- und forstwirtschaftlichen Unternehmertätigkeiten gemäß § 2 Abs. 1 Z 1**
@@ -5435,7 +5435,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 2.2 | Gewerbliche Pflanzenproduktion (Obst-Wein-Gemüse-Gartenbau) (§ 21 Abs. 1 Z 1 EStG 1988 in Verbindung mit § 30 Abs. 9 bis 11 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
-| 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
+| 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank und Tätigkeiten nach § 2 Abs. 4 Z 10 GewO 1994 (Almausschank) unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
 | 3.2 | persönliche Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer/in im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant/in | § 23 Abs. 1 Z 3 |
 | 3.3 | Kommunaldienstleistungen gemäß § 2 Abs. 4 Z 4 lit. a bis c GewO 1994 | § 23 Abs. 1 Z 3 |
 | 3.4 | Fuhrwerksdienste sowie das Vermieten und Einstellen von Reittieren (§ 2 Abs. 4 Z 5 und 6 GewO 1994) | § 23 Abs. 1 Z 3 |
@@ -5462,3 +5462,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | c) gemäß § 2 Abs. 1 Z 9 GewO 1994, wie sie üblicherweise in einem land(forst)wirtschaftlichen Betriebshaushalt anfallen, wenn dieser dem Betrieb wesentlich dient, auch wenn sie für dritte Personen erbracht werden (§ 148c Abs. 2 Z 10 lit.b), |
 | sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdrücklichen Auftrag durch im Betrieb hauptberuflich beschäftigte Personen erfolgen, die Erträge aus der Tätigkeit als Betriebseinkommen dem land(forst)wirtschaftlichen Betrieb zufließen und die Ausübung kein Dienstverhältnis begründet |
 | 9. | Tätigkeit als land- und forstwirtschaftlicher Sachverständiger beispielsweise nach dem Anerben-, Landpacht- oder Liegenschaftsbewertungsgesetz bei gleichzeitiger Betriebsführung | § 23 Abs. 1 Z 3 |
+| 10. | Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984 | § 23 Abs. 1 Z 3 |
+| 11. | Verarbeitung von Wein zu Sekt (Obstschaumwein), wenn dies durch eine/n gewerblich befugte/n SchaumweinerzeugerIn im Lohnverfahren erfolgt (§ 2 Abs. 4 Z 2 GewO 1994) | § 23 Abs. 1 Z 3 |
+| 12. | Abbau der eigenen Bodensubstanz (§ 2 Abs. 4 Z 3 GewO 1994) | § 23 Abs. 1 Z 3 |
+| 13. | Betrieb von Anlagen zur Erzeugung und Lieferung von Wärme aus Biomasse mit einer Brennstoffwärmeleistung bis einschließlich 4 Megawatt unter den Voraussetzungen des § 2 Abs. 4 Z 9 GewO 1994 | § 23 Abs. 1 Z 3 |
