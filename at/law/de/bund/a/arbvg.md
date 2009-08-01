@@ -193,10 +193,10 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch Art. I Z 6, BGBl. Nr. 563/1986)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12112275","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40108597","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
 
 **Kundmachung und Veröffentlichung der Satzung**
-§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Kundmachungskosten hat der Bund zu tragen. Die Satzung ist einem Kataster einzuverleiben.
+§21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist im Bundesgesetzblatt II kundzumachen. Die Satzung ist einem Kataster einzuverleiben.
 (2) Das Bundeseinigungsamt hat dem Bundesministerium für soziale Verwaltung und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung“ und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekanntzugeben.
 
 ## § 22
@@ -248,11 +248,11 @@ language_status: "official"
 (3) Bei Festsetzung der Höhe der Lehrlingsentschädigung ist auf die für gleiche, verwandte oder ähnliche Lehrberufe geltenden Regelungen, sofern solche nicht bestehen, auf den Ortsgebrauch Bedacht zu nehmen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12096995","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 27","id":"NOR40108598","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
 
 **Verfahren**
 § 27. (1) Das Verfahren zur Festsetzung einer Lehrlingsentschädigung wird auf Antrag eines gemäß § 26 Abs. 1 Berechtigten eingeleitet. Der Antrag ist schriftlich einzubringen und hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe der festzusetzenden Lehrlingsentschädigung zu enthalten. § 25 Abs. 4 ist sinngemäß anzuwenden.
-(2) Die Festsetzung der Lehrlingsentschädigung ist durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ im vollen Wortlaut kundzumachen. Die Kosten der Kundmachung trägt der Bund. Die Festsetzung der Lehrlingsentschädigung ist einem Kataster einzuverleiben.
+(2) Die Festsetzung der Lehrlingsentschädigung ist im Bundesgesetzblatt II kundzumachen. Die Festsetzung der Lehrlingsentschädigung ist einem Kataster einzuverleiben.
 (3) Abs. 1 und 2 sind auf das Verfahren wegen Abänderung oder Aufhebung der festgesetzten Lehrlingsentschädigung sinngemäß anzuwenden.
 (4) § 21 Abs. 2 ist sinngemäß anzuwenden.
 
