@@ -113,11 +113,11 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 § 8. Für die Anpassung der Leistungen nach diesem Bundesgesetz gelten die entsprechenden Bestimmungen des ASVG.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40080770","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40110393","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Wegfall der Alterspension**
-§ 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht. Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt.
-(2) Bei Erreichung des Regelpensionsalters ist die Leistung von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen.
+§ 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor dem Monatsersten nach der Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht. Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(2) Zum Monatsersten nach der Erreichung des Regelpensionsalters ist die Leistung von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40060234","since":"2005-01-01"} -->
@@ -264,11 +264,17 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (3) § 15 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auch auf Korridorpensionen mit Stichtag vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40080772","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **Anlage 2**
-| Jahr | Auf-wertungs-zahl | Bewertung der Zeiten für Kindererziehung sowie Präsenz- bzw. Zivildienst | Konto-prozent-satz | Bewertung der Studien- und Schulzeiten |
+| Jahr | Auf-wertungs-zahl | Bewertung der Zeiten für Kindererziehung sowie Präsenz- und Ausbildungsdienst bzw. Zivildienst | Konto-prozent-satz | Bewertung der Studien- und Schulzeiten |
 | monatlich | täglich | Studienzeiten | Schulzeiten |
+| 1950 | 1,146 | 44,33 | 1,48 | 1,78 | 79,47 | 39,73 |
+| 1951 | 1,275 | 56,52 | 1,88 | 1,78 | 101,33 | 50,65 |
+| 1952 | 1,136 | 64,21 | 2,14 | 1,78 | 115,11 | 57,54 |
+| 1953 | 0,993 | 63,76 | 2,13 | 1,78 | 114,30 | 57,14 |
+| 1954 | 1,026 | 65,42 | 2,18 | 1,78 | 117,27 | 58,63 |
+| 1955 | 1,025 | 67,06 | 2,24 | 1,78 | 120,20 | 60,10 |
 | 1956 | 1,063 | 71,28 € | 2,38 € | 1,78 | 127,77 € | 63,89 € |
 | 1957 | 1,033 | 73,63 € | 2,45 € | 1,78 | 131,99 € | 65,99 € |
 | 1958 | 1,047 | 77,09 € | 2,57 € | 1,78 | 138,19 € | 69,09 € |
