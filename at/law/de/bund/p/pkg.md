@@ -1091,7 +1091,7 @@ Die Quartalsausweise haben erstmals zum 31. Dezember 2005 der durch Verordnung d
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40094590","since":"2007-12-29","amended_by":"BGBl. I Nr. 107/2007"} -->
+<!-- {"label":"§ 51","id":"NOR40108496","since":"2009-08-04","amended_by":"BGBl. I Nr. 73/2009"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (2) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -1123,6 +1123,7 @@ Die Quartalsausweise haben erstmals zum 31. Dezember 2005 der durch Verordnung d
 3. der Anlage 2 zu Artikel I, § 30 Formblatt A – Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft, Aktiva, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 24. September 2005 in Kraft.
 (28) § 23 Abs. 1 Z 3a lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 (29) § 20 Abs. 3a bis 3d in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2007 tritt mit 1. Jänner 2008 in Kraft.
+(30) § 1 Abs. 6 und § 3 Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40094591","since":"2007-12-29"} -->
