@@ -60,8 +60,9 @@ beschränkt.
 - 2. im Übrigen der Bundesminister für Finanzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40026598","since":"2002-01-05","amended_by":"BGBl. I Nr. 9/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40108493","since":"2009-08-04","amended_by":"BGBl. I Nr. 73/2009"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz tritt am 1. August 1999 in Kraft.
 (2) § 1 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
+(3) § 1 Abs. 3 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
