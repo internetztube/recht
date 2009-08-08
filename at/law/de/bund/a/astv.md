@@ -895,7 +895,7 @@ language_status: "official"
 (8) Bescheide, durch die weitergehende Maßnahmen zum Schutz der Arbeitnehmer/innen gemäß § 94 Abs. 3 oder 4 ASchG vorgeschrieben wurden, bleiben unberührt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12115170","since":"1999-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40109330","since":"2009-08-08","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Schlußbestimmungen**
 § 48. (1) § 1 Abs. 4 der Bauarbeiterschutzverordnung - BauV, BGBl. Nr. 340/1994, zuletzt geändert durch BGBl. II Nr. 121/1998, tritt außer Kraft.
@@ -917,4 +917,4 @@ language_status: "official"
 - 1. § 6 in Abs. 4 der erste und zweite Satz und Abs. 5; § 7 Abs. 4; § 14 Abs. 2 und Abs. 3; § 22 Abs. 5; § 26 Abs. 10; § 28 Abs. 2 bis 5; § 18 in Abs. 6 der erste Satz; § 64 in Abs. 1 der dritte Satz, in Abs. 4 der zweite Satz, in Abs. 5 der zweite und dritte Satz, Abs. 6 und in Abs. 8 der zweite und dritte Satz;
 - 2. § 74; § 75; § 76 Abs. 6 und Abs. 8; § 81 in Abs. 2 der letzte Satz; § 81 Abs. 8;
 - 3. § 84 in Abs. 4 der zweite Satz; § 86 Abs. 6; § 87 in Abs. 1 der letzte Satz.
-(6) Diese Verordnung tritt am 1. Jänner 1999 in Kraft.
+(6) Diese Verordnung tritt am 1. Jänner 1999 in Kraft. § 40 und § 44a in der Fassung der Verordnung BGBl. II Nr. 256/2009 treten am 1.Jänner 2010 in Kraft.
