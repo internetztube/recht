@@ -1814,9 +1814,10 @@ nicht gefährdet werden.
 § 163. Gemäß § 33 Abs. 4 ANSchG wird festgestellt, daß die Verordnung vom 10. November 1954, BGBl. Nr. 267, über Vorschriften zum Schutz des Lebens und der Gesundheit von Dienstnehmern bei Ausführung von Bauarbeiten, Bauneben- und Bauhilfsarbeiten, in der Fassung der Verordnung BGBl. Nr. 501/1973 und BGBl. Nr. 39/1974, mit Ablauf des 31. Dezember 1994 außer Kraft tritt.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40086300","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 164","id":"NOR40109047","since":"2009-08-08","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Inkrafttreten**
-§ 164. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
-(2) § 157 in der Fassung BGBl. II Nr. 121/1998 tritt mit 1. Mai 1998 in Kraft.
-(3) § 2 Abs. 2, § 4 Abs. 3, § 5 Abs. 6 Z 2 sowie § 154 Abs. 6, jeweils in der Fassung BGBl. II Nr. 13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft. § 4 Abs. 2 tritt mit dem der Kundmachung folgenden Monatsletzten außer Kraft.
+§164. (1) Diese Verordnung tritt mit 1.Jänner 1995 in Kraft.
+(2) §157 in der Fassung BGBl.II Nr.121/1998 tritt mit 1.Mai 1998 in Kraft.
+(3) §2 Abs.2, §4 Abs.3, §5 Abs.6 Z2 sowie §154 Abs.6, jeweils in der Fassung BGBl.II Nr.13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft. §4 Abs.2 tritt mit dem der Kundmachung folgenden Monatsletzten außer Kraft.
+(4) Das Inhaltsverzeichnis, §2 Abs. 3, §3a, §4 Abs.6 und 7, §6 Abs.6 und 9, §17 Abs.5, §21 Abs.3, §31 Abs.4 bis 6a, §45 Abs.1, §96 Abs.1 Z2, §96 Abs.8 und §159 Abs.3 in der Fassung der Verordnung BGBl.II Nr.256/2009 treten am 1. Jänner 2010 in Kraft und tritt §162 Abs.1 außer Kraft.
