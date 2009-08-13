@@ -501,7 +501,7 @@ Lit. b findet keine Anwendung bei Veranstaltungen, die der Ergänzung des fachth
 (4) Schüler, die aus dem Grunde des Abs. 3 lit. b an einer Schulveranstaltung nicht teilnehmen, sind vom Schulleiter nach Möglichkeit einer anderen Klasse zu einem ersatzweisen Schulbesuch zuzuweisen. Die Beurteilung der Erreichung des Lehrzieles der betreffenden Schulstufe hat ohne Rücksicht auf die Nichtteilnahme an der Schulveranstaltung zu erfolgen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12002847","since":"1985-07-30"} -->
+<!-- {"label":"§ 34","id":"LBG40009422","since":"2009-08-13","amended_by":"LGBl. Nr. 65/2009"} -->
 
 **§ 34**
 **Unterrichtsmittel, Eignungserklärung**
@@ -514,6 +514,7 @@ Lit. b findet keine Anwendung bei Veranstaltungen, die der Ergänzung des fachth
 (7) Mit welchen Lesestoffen und Arbeitsmitteln die Schüler auszustatten sind, hat der Lehrer nach den Erfordernissen für die Erfüllung des Lehrplanes festzulegen, wobei er aus unterrichtskundlichen Gründen oder zum Zweck der Arbeitsvereinbarung auch Richtlinien hinsichtlich der Art, Größe und Ausstattung von Arbeitsmitteln geben kann.
 (8) Bevor die Schulbehörde ein Unterrichtsmittel als für den Unterrichtsgebrauch geeignet erklärt (Abs. 5), hat sie ein Fachgutachten über das Vorliegen der Voraussetzungen nach Abs. 2 einzuholen.
 (9) Die Landesregierung wird ermächtigt, durch Vereinbarung mit anderen Bundesländern eine gemeinsame Gutachterkommission einzurichten. Die Landesregierung hat in diesem Fall vor der Eignungserklärung (Abs. 5) ein Fachgutachten dieser Kommission einzuholen und dasselbe bei ihrer Entscheidung zu berücksichtigen.
+(10) Einer Eignungserklärung nach Abs. 5 ist eine Eignungserklärung einer Schulbehörde für land- und forstwirtschaftliche Berufs- und Fachschulen eines anderen Landes gleichzuhalten, wenn diese Eignungserklärung auf einem Fachgutachten der Kommission nach Abs. 9 beruht.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG12002848","since":"1985-07-30"} -->
