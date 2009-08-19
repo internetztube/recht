@@ -2614,6 +2614,14 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 1. mit 1. August 2009 § 145 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009;
 - 2. rückwirkend mit 1. Oktober 2008 die §§ 1 Abs. 1 Z 18, 22 und 23 sowie Abs. 2 Z 2, 5 Abs. 1 Z 4, 6 Abs. 1 Z 3, 13 Abs. 2 Z 3 und 4, 19 Abs. 1 Z 7 und 8, 26 Abs. 1 Z 5 und 6, 30a, 84 Abs. 1 sowie die Überschriften zu Abschnitt VI des Ersten Teiles und zum 3. Unterabschnitt des Abschnittes II des Zweiten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009.
 
+## § 221
+<!-- {"label":"§ 221","id":"NOR40110478","since":"2009-08-19","amended_by":"BGBl. I Nr. 84/2009"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 84/2009 (36. Novelle)**
+§ 221. (1) Die §§ 12 Abs. 3 und 4, 15a samt Überschrift, 20b Abs. 3 Z 1 und 3, 53 Abs. 1, 53a samt Überschrift, 55 Abs. 1a, 56 Abs. 6a, 6b und 10, 69 Abs. 3 sowie 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 treten mit 1. August 2009 in Kraft.
+(2) Die §§ 20b Abs. 3 Z 4 und 53 Abs. 2 treten mit Ablauf des 31. Juli 2009 außer Kraft.
+(3) Der Ausschluss nach § 56 Abs. 10 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
+
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40106827","since":"2009-07-16","amended_by":"BGBl. I Nr. 61/2009"} -->
 
