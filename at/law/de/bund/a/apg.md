@@ -263,6 +263,12 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (2) § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Schwerarbeitspensionen mit Stichtag ab dem 1. Jänner 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (3) § 15 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auch auf Korridorpensionen mit Stichtag vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40110394","since":"2009-08-19","amended_by":"BGBl. I Nr. 83/2009"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 83/2009 (5. Novelle)**
+§ 21. § 9 Abs. 1 und 2 sowie die Anlage 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 treten mit 1. August 2009 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
