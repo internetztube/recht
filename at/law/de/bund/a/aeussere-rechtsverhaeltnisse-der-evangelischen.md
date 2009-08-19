@@ -162,14 +162,14 @@ Alle Organe des Bundes, der Länder und Gemeinden einschließlich der durch die 
 (2) Soweit eine eigene evangelische Gefangenenseelsorge eingerichtet wird, können als Gefangenenseelsorger nur geistliche Amtsträger bestellt werden, die von der Evangelischen Kirchenleitung hiezu schriftlich ermächtigt sind. Gefangenenseelsorger, denen die Evangelische Kirchenleitung diese Ermächtigung schriftlich entzieht, sind unverzüglich ihres Amtes als Gefangenenseelsorger zu entheben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12118340","since":"1996-01-01","amended_by":"BGBl. Nr. 318/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40110102","since":"2009-08-19","amended_by":"BGBl. I Nr. 92/2009"} -->
 
 **§ 20. Wiederkehrende Zuschüsse aus Mitteln des Bundes.**
-(1) Im Hinblick auf den Wegfall der Leistungen, die der Evangelischen Kirche aus dem kaiserlichen Patent vom 8. April 1861, RGBl. Nr. 41, zustanden, hat der Bund der Evangelischen Kirche beginnend mit dem Jahre 1996, alljährlich folgende Leistungen zu erbringen:
-- a) einen Betrag von 12 351 600 S,
+(1) Im Hinblick auf den Wegfall der Leistungen, die der Evangelischen Kirche aus dem kaiserlichen Patent vom 8. April 1861, RGBl. Nr. 41, zustanden, hat der Bund der Evangelischen Kirche, beginnend mit dem Jahre 2008, alljährlich folgende Leistungen zu erbringen:
+- a) einen Betrag von 1 113 000 Euro,
 - b) den Gegenwert der jeweiligen Bezüge von 81 Kirchenbediensteten unter Zugrundelegung eines Durchschnittsbezuges; als solcher wird der jeweilige Gehalt eines Bundesbeamten der Verwendungsgruppe A, Dienstklasse IV, 4. Gehaltsstufe zuzüglich Sonderzahlungen und Teuerungszuschlägen angenommen.
 (2) Die Zahlung ist jeweils in vier gleichen Teilbeträgen bis längstens 31. Mai, 31. Juli, 30. September und 30. November eines jeden Jahres zu Handen der Evangelischen Kirchenleitung zu leisten.
-(3) Die Zahlung der nach Abs. 2 für das Jahr 1961 bereits fälligen Teilbeträge ist innerhalb eines Monates nach Inkrafttreten dieses Bundesgesetzes zu leisten.
+(3) Die Differenz der Zahlung der für das Jahr 2008 fälligen Teilbeträge zu den für das Jahr 2008 bereits geleisteten Teilbeträgen ist innerhalb von zwei Monaten nach Inkrafttreten dieses Bundesgesetzes zu leisten.
 (4) Der Gesamtbetrag nach Abs. 1 wird von der Evangelischen Kirche aufgeteilt.
 
 ## § 21
