@@ -664,7 +664,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40103910","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40110392","since":"2009-08-19","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -742,6 +742,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 - 1. § 18g Abs. 2 Z 5 rückwirkend mit 1. Jänner 2005,
 - 2. § 5b Abs. 2a mit 1. Juli 2007.
 (32) § 5a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 tritt am 1. Jänner 2005 in Kraft. Bei der Anpassung der Ruhe- und Versorgungsbezüge für das Jahr 2009 tritt anstelle des in § 11 Abs. 1 genannten 1. Jänner des betreffenden Jahres jeweils der 1. November 2008.
+(33) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 tritt rückwirkend mit 1. Jänner 2005 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
