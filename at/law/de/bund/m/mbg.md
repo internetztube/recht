@@ -860,7 +860,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 § 60. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt ist, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40096139","since":"2008-01-10","amended_by":"BGBl. I Nr. 18/2008"} -->
+<!-- {"label":"§ 61","id":"NOR40109912","since":"2009-08-19","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **In- und Außerkrafttreten**
 § 61. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 61 Abs. 4, mit 1. Juli 2001 in Kraft.
@@ -871,12 +871,15 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (1e) § 11 Abs. 7, § 25 Abs. 1a und § 50 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2005, treten mit 1. Juli 2005 in Kraft.
 (1f) § 22 Abs. 4, 5 und 8, § 54 Abs. 2, § 57 Abs. 1 und 3 bis 7 sowie § 62 Abs. 3a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2006, sind mit 25. Juli 2006 in Kraft getreten.
 (1g) § 11 Abs. 1 und 5, § 25 Abs. 1a, § 35 Abs. 1 sowie § 57 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2008, treten mit 1. Jänner 2008 in Kraft.
+(1h) § 1 Abs. 2, § 9 Abs. 1, § 10 Abs. 1, § 22a Abs. 1 und 2, § 24 Abs. 1, § 25 Abs. 1 bis 6, § 26 Abs. 4, § 31 Abs. 2, § 33 Abs. 3, § 48 Abs. 2 und 3, § 54 Abs. 2 und 6, § 56, § 57 Abs. 1 bis 3 und 5 sowie § 63, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
+(1i) (Verfassungsbestimmung) § 22 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009 tritt mit 1. September 2009 in Kraft.
 (2) Mit Ablauf des 30. Juni 2001 treten außer Kraft:
 - 1. das Militärleistungsgesetz, BGBl. Nr. 174/1968, und
 - 2. der Art. I Z 8 des III. Hauptstückes des Militärstrafgesetzes.
 (3) Mit Ablauf des 31. Dezember 2001 tritt § 62 Abs. 4 außer Kraft.
 (3a) § 22 Abs. 9 tritt mit Ablauf des 30. September 2002 außer Kraft.
 (3b) § 62 Abs. 1 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
+(3c) Die §§ 1 Abs. 10 und 62 Abs. 3a treten mit Ablauf des 31. August 2009 außer Kraft.
 (4) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 62
