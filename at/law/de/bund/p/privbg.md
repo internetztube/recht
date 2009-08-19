@@ -23,11 +23,10 @@ language_status: "official"
 § 2. Dieses Bundesgesetz ist auf Ausgaben zur Abgeltung gemeinwirtschaftlicher Leistungen durch die Einräumung besonderer Tarife bei der Erbringung von Eisenbahnverkehrsleistungen auf Privatbahnen (§ 3) und zur Gewährung von Finanzierungsbeiträgen zur Schieneninfrastruktur von Privatbahnen (§ 4) anzuwenden, soweit hiefür nicht gesonderte bundesgesetzliche Regelungen bestehen. Die im jeweiligen Bundesfinanzgesetz für diese Ausgaben vorgesehenen Beträge sind nach Maßgabe der folgenden Bestimmungen zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40051541","since":"2004-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40110022","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 § 3. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen im öffentlichen Interesse, aus Sicht der Verkehrspolitik, um insbesondere unter Berücksichtigung sozialer, umweltpolitischer und landesplanerischer Faktoren eine ausreichende Verkehrsbedienung sicherzustellen oder um Sondertarife für bestimmte Gruppen von Reisenden anzubieten, die Erbringung von Eisenbahnverkehrsleistungen zu betriebswirtschaftlich nicht gerechtfertigten Tarifen bestellen. Bei der Bestellung sind auch das Ausmaß der anzuwendenden Tarifermäßigungen und die Abgeltung der daraus entstehenden Einnahmenausfälle zu vereinbaren.
-(2) Für die Bestellung von gemeinwirtschaftlichen Leistungen nach Abs. 1 hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen einen mehrjährigen Bestellrahmen festzulegen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat in dem gemäß Bundesbahngesetz alljährlich dem Nationalrat vorzulegenden Bericht über die von ihm bestellten gemeinwirtschaftlichen Leistungen und die eingetretenen Veränderungen auch über die gemeinwirtschaftlichen Leistungen nach Abs. 1 zu berichten.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat in dem gemäß Bundesbahngesetz alljährlich dem Nationalrat vorzulegenden Bericht über die von ihm bestellten gemeinwirtschaftlichen Leistungen und die eingetretenen Veränderungen auch über die gemeinwirtschaftlichen Leistungen nach Abs. 1 zu berichten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40051542","since":"2004-01-01"} -->
