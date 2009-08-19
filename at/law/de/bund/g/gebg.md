@@ -109,17 +109,13 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40105810","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40109075","since":"2009-08-19","amended_by":"BGBl. I Nr. 79/2009"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
 1 Abschriften
-(1) 1. Amtliche Abschriften, wenn sie von anderen Behörden als
-Gerichten ausgestellt und beglaubigt werden, von jedem Bogen feste
-Gebühr ................................................. 13,20 Euro,
-2. nichtamtliche Abschriften, von den Parteien selbst verfasste,
-wenn sie von anderen Behörden als Gerichten beglaubigt werden,
-von jedem Bogen feste Gebühr ........................... 6,60 Euro.
+(1) 1. Amtliche Abschriften, wenn sie von anderen Behörden als Gerichten ausgestellt und beglaubigt werden, von jedem Bogen feste Gebühr .................................................................. 13,20 Euro,
+2. nichtamtliche Abschriften, von den Parteien selbst verfasste, wenn sie von anderen Behörden als Gerichten beglaubigt werden, von jedem Bogen feste Gebühr .................................................. 6,60 Euro.
 (2) Werden auf einem Bogen die Abschriften mehrerer Urkunden (Schriften) und deren Beilagen vereint und beglaubigt, so ist die Gebühr für jede Abschrift gesondert zu entrichten.
 (3) Wird vom Patentamt zur Geltendmachung von Prioritätsrechten in anderen Ländern gleichzeitig die Herstellung mehrerer Abschriften von Patentanmeldungen oder Gebrauchsmusteranmeldungen begehrt, so ist die Gebühr nur für eine Abschrift zu entrichten; auf der zweiten und jeder weiteren Abschrift ist vom Patentamt ein Vermerk über die Gebührenfreiheit nach dieser Bestimmung anzubringen.
 (4) (anm.: aufgehoben durch BGBl. I Nr. 130/1997)
@@ -309,25 +305,22 @@ Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gem
 (6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 und die Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a sind von den Verwaltungsabgaben des Bundes befreit.
 (7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 20 Euro, im Falle des Abs. 5 Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
-9 Reisedokumente
+- 9 Reisedokumente
 (1) Reisepässe
-1. gewöhnlicher Reisepass, Fremdenpass,
-Konventionsreisepass ............................. 69,90 Euro
-2. Reisepass gemäß § 17 Abs. 2 Passgesetz
-(Expresspass) .................................... 100 Euro
-3. Reisepass ohne Datenträger gemäß § 8 Abs. 5
-Passgesetz ....................................... 26,30 Euro
-4. Reisepass ohne Datenträger gemäß § 17 Abs. 2
-Passgesetz (Expresspass) ......................... 38 Euro
-5. Erweiterung des Geltungsbereiches ................ 60,80 Euro
-6. nachträgliche Miteintragung von Kindern .......... 26,30 Euro
-7. sonstige über Antrag erfolgte Änderungen oder
-Ergänzungen, ohne Rücksicht auf deren
-Anzahl............................................ 26,30 Euro
-8. Ausstellung eines Identitätsausweises ............ 56,70 Euro
+- 1. gewöhnlicher Reisepass, Fremdenpass, Konventionsreisepass ................................... 69,90 Euro
+- 2. Reisepass gemäß § 17 Abs. 2 erster Satz Passgesetz 100 Euro
+- 2a. Reisepass gemäß § 17 Abs. 2 zweiter Satz Passgesetz 220 Euro
+- 3. Reisepass gemäß § 8 Abs. 5 Passgesetz 30 Euro
+- 4. Reisepass gemäß § 8 Abs. 5 in Verbindung mit § 17 Abs. 2 erster Satz Passgesetz 45 Euro
+- 4a. Reisepass gemäß § 8 Abs. 5 in Verbindung mit § 17 Abs. 2 zweiter Satz Passgesetz 165 Euro
+- 5. Erweiterung des Geltungsbereiches ................ 60,80 Euro
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 79/2009)
+- 7. sonstige über Antrag erfolgte Änderungen oder Ergänzungen, ohne
+Rücksicht auf deren Anzahl ......................................................................................... 26,30 Euro
+- 8. Ausstellung eines Identitätsausweises ......................................................................... 56,70 Euro
 (2) Passersätze
-1. Personalausweis ................................... 56,70 Euro,
-1a. Personalausweis gemäß § 19 Abs. 3 Passgesetz 1992 ..26,30 Euro
+- 1. Personalausweis ............................................................................................................. 56,70 Euro,
+- 1a. Personalausweis für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 26,30 Euro
 2. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
 a) Bewilligung zum einmaligen Grenzübertritt ...... 1 Euro,
 b) Bewilligung zum mehrmaligen Grenzübertritt
@@ -341,16 +334,14 @@ Ausflugsverkehr für mehrere Personen
 (3) Die Ausstellung der in den Abs. 1 und 2 angeführten Schriften und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Reisedokumentes durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse das Reisedokument ausgestellt wird. Der Gebührenschuldner hat bei Überreichung des Antrages auf Ausstellung des Reisedokumentes eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht.
 § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Reisedokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
-(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde
-eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft
-je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
-- des Abs. 1 Z 1 .................... 53,03 Euro
-- des Abs. 1 Z 2 ....................... 79 Euro
-- des Abs. 1 Z 5 ....................... 34,50 Euro
-- des Abs. 1 Z 6 ....................... 13 Euro
-- des Abs. 1 Z 8 ....................... 30,50 Euro
-- des Abs. 2 Z 1 ....................... 35 Euro
-In den Fällen des Abs. 1 Z 3 und 4 sowie des Abs. 2 Z 1a und 2 steht der Gebietskörperschaft der gesamte Betrag zu.
+(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
+- - des Abs. 1 Z 1 53,03 Euro
+- - des Abs. 1 Z 2 79 Euro
+- - des Abs. 1 Z 2a 199 Euro
+- - des Abs. 1 Z 5 34,50 Euro
+- - des Abs. 1 Z 8 30,50 Euro
+- - des Abs. 2 Z 1 35 Euro
+In den Fällen des Abs. 1 Z 3, 4 und 4a sowie des Abs. 2 Z 1a und 2 steht der Gebietskörperschaft der gesamte Betrag zu.
 Tarifpost
 10 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost
@@ -834,7 +825,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40094353","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 35","id":"NOR40109076","since":"2009-08-19","amended_by":"BGBl. I Nr. 79/2009"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
@@ -847,10 +838,10 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
   - a) im Falle der Z 1 der Antrag auf Ausstellung der Schrift innerhalb eines Jahres ab Schadenseintritt bei der die Schrift ausstellenden Stelle einlangt und dieser ein entsprechender Nachweis des Schadens vorgelegt wird,
   - b) im Falle der Z 2 die Rechtsgeschäfte innerhalb von zwei Jahren ab Schadenseintritt abgeschlossen werden und der Eintritt sowie die Höhe des Schadens bei Selbstberechnung dem gemäß § 3 Abs. 4 und 4a zur Selbstberechnung Befugten, bei Selbstberechnung gemäß § 33 TP 5 Abs. 5 Z 1 und 5 dem zur Selbstberechnung Verpflichteten und im Übrigen den für die Erhebung der Gebühren zuständigen Finanzämtern nachgewiesen wird.
 - 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk “Gebührenfrei gemäß § 35 Abs. 5 GebG 1957” anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
-(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 nicht anzuwenden.
+(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40105814","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40109078","since":"2009-08-19","amended_by":"BGBl. I Nr. 79/2009"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -875,10 +866,11 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (20) § 35 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 2007 verwirklicht werden.
 (21) § 14 Tarifpost 9 Abs. 2 Z 1a und Abs. 5, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2009, tritt gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz 1992 geändert wird, BGBl. I Nr. 6/2009, in Kraft.
 (22) § 14 Tarifpost 4 Abs. 4, Tarifpost 5 Abs. 3 Z 3 bezüglich Schriften und Druckwerke, die einem Ansuchen um Verleihung der österreichischen Staatsbürgerschaft beigelegt werden, Tarifpost 6 Abs. 3 lit. b, Tarifpost 7 Abs. 3 und Tarifpost 14 Abs. 2 Z 28, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, treten mit 1. September 2009 in Kraft und sind auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. August 2009 entsteht.
-§ 11 Abs. 1 Z 1, Tarifpost 5 Abs. 3 Z 3 bezüglich Schriften und Druckwerke, die einem Ansuchen um Erteilung eines Aufenthaltstitels beigelegt werden, Tarifpost 6 Abs. 3 lit. a sowie Abs. 5 Z 24, § 14 Tarifpost 8 Abs. 5 und 7 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Juli 2009 in Kraft und sind auf alle Sachverhalte anzuwenden, für die das Ansuchen um Erteilung eines Aufenthaltstitels nach dem 30. Juni 2009 gestellt wird.
+§ 11 Abs. 1 Z 1, § 14 Tarifpost 5 Abs. 3 Z 3 bezüglich Schriften und Druckwerke, die einem Ansuchen um Erteilung eines Aufenthaltstitels beigelegt werden, Tarifpost 6 Abs. 3 lit. a sowie Abs. 5 Z 24, Tarifpost 8 Abs. 5 und 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009, treten mit 1. Juli 2009 in Kraft und sind auf alle Sachverhalte anzuwenden, für die das Ansuchen um Erteilung eines Aufenthaltstitels nach dem 30. Juni 2009 gestellt wird.
 § 14 Tarifpost 6 Abs. 5 Z 24 sowie Tarifpost 8 Abs. 5 und 7, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 52/2009, sind letztmalig auf Sachverhalte anzuwenden, für die das Ansuchen um Erteilung eines Aufenthaltstitels vor dem 1. Juli 2009 gestellt wird.
 § 14 Tarifpost 6 Abs. 2 Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 52/2009 ist letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. September 2009 entsteht.
 § 15 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit 1. August 2008 in Kraft und ist auf alle Sachverhalte anzuwenden, die nach dem 31. Juli 2008 verwirklicht werden.
+(23) § 14 Tarifpost 9 Abs. 1 Z 2, 2a, 3, 4, 4a, Abs. 2 Z 1a und Abs. 5 sowie § 35 Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009, treten mit 15. Juli 2009 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 14. Juli 2009 entsteht. § 35 Abs. 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 79/2009 ist letztmalig auf Sachverhalte anzuwenden, die vor dem 15. Juli 2009 verwirklicht werden. § 14 Tarifpost 9 Abs. 1 Z 6 tritt mit 15. Juli 2009 außer Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
