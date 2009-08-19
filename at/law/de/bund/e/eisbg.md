@@ -1294,7 +1294,7 @@ zu gewährleisten.
 (2) Die Anforderungen gemäß Abs. 1 dürfen eine Finanzgarantie nur in angemessener Höhe im Verhältnis zum geplanten Umfang der Tätigkeit des Zugangsberechtigten sowie einen Nachweis der Fähigkeit zur Abgabe entsprechender Begehren auf Zuweisung von Zugtrassen vorsehen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40079016","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 58","id":"NOR40110014","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **Sonstige Leistungen**
 § 58. (1) Das Eisenbahninfrastrukturunternehmen hat unter Ausschluss jeglicher Diskriminierung Zugangsberechtigten zwecks Zuganges zur Schieneninfrastruktur über diesen Zugang hinaus folgende Leistungen als Mindestzugangspaket zur Verfügung zu stellen:
@@ -1305,7 +1305,7 @@ zu gewährleisten.
 - 1. die Mitbenützung ihrer Ausbildungseinrichtungen für Eisenbahnbedienstete, die für die Sicherheit des Betriebes von Schienenfahrzeugen auf Eisenbahnen und des Verkehrs auf Eisenbahnen verantwortlich sind und deren Ausbildung für die Ausübung des Zugangsrechtes erforderlich ist;
 - 2. die Mitbenützung von Personenbahnhöfen einschließlich zugehöriger Gebäude und Einrichtungen, von Güterterminals, von Häfen, von Verschubbahnhöfen, von Zugbildungseinrichtungen, von Abstellgleisen, von Wartungseinrichtungen und anderen technischen Einrichtungen;
 - 3. die Nutzung von Versorgungseinrichtungen für Traktionsstrom und von Einrichtungen für die Brennstoffaufnahme.
-(3) Bietet ein Eisenbahninfrastrukturunternehmen nachstehende Zusatzleistungen an, so hat es diese Zusatzleistungen sämtlichen Zugangsberechtigten, die dies begehren, zwecks Zuganges zur Schieneninfrastruktur unter Ausschluss jeglicher Diskriminierung zur Verfügung zu stellen:
+(3) Bietet ein Eisenbahninfrastrukturunternehmen die im Folgenden aufgezählten Zusatzleistungen an und bietet ein Eisenbahnverkehrsunternehmen die Zusatzleistung Durchführung von Verschubbetrieb an, so sind diese Zusatzleistungen sämtlichen Zugangsberechtigten, die dies begehren, zwecks Zuganges zur Schieneninfrastruktur unter Ausschluss jeglicher Diskriminierung zur Verfügung zu stellen:
 - 1. das Vorheizen von Personenzügen;
 - 2. die Bereitstellung von Traktionsstrom und von Brennstoffen;
 - 3. die Durchführung von Verschubbetrieb sowie aller weiteren Leistungen, die in Personenbahnhöfen, Güterterminals, Verschubbahnhöfen, Zugbildungseinrichtungen, Abstelleinrichtungen und Wartungseinrichtungen erbracht werden;
@@ -1314,7 +1314,7 @@ zu gewährleisten.
 - 1. einen über Abs. 1 Z 3 hinausgehenden Zugang zum Telekommunikationsnetz;
 - 2. Bereitstellung zusätzlicher Informationen;
 - 3. die technische Inspektion rollenden Materials.
-(5) Ein Eisenbahninfrastrukturunternehmen hat Zugangsberechtigten für den Zugang zur Schieneninfrastruktur die benötigten sonstigen Leistungen und ein Eisenbahnverkehrsunternehmen Zugangsberechtigten für den Zugang zur Schieneninfrastruktur die benötigten Serviceleistungen transparent, angemessen, wirtschaftlich realistisch und ausreichend entbündelt anzubieten, sodass Zugangsberechtigte nicht für Leistungen zu zahlen brauchen, die sie für die Ausübung des Zugangsrechtes nicht benötigen.
+(5) Ein Eisenbahninfrastrukturunternehmen hat Zugangsberechtigten für den Zugang zur Schieneninfrastruktur die benötigten sonstigen Leistungen und ein Eisenbahnverkehrsunternehmen Zugangsberechtigten für den Zugang zur Schieneninfrastruktur die benötigten Serviceleistungen und die Zusatzleistung Durchführung von Verschubbetrieb transparent, angemessen, wirtschaftlich realistisch und ausreichend entbündelt anzubieten, sodass Zugangsberechtigte nicht für Leistungen zu zahlen brauchen, die sie für die Ausübung des Zugangsrechtes nicht benötigen.
 (6) Insoweit sonstige Leistungen zur Verfügung zu stellen sind, sind sie von dem jeweiligen Eisenbahnunternehmen auch dann zur Verfügung zu stellen, wenn es diese sonstigen Leistungen zwar nicht mehr selbst unmittelbar zur Verfügung stellen kann, aber mittelbar, etwa im Vertragsweg mit Dritten.
 
 ## § 59
@@ -1342,10 +1342,10 @@ Zusätzlich ist im Einzelnen anzugeben, welche Maßnahmen getroffen wurden, um e
 (2) Die Eisenbahninfrastrukturunternehmen haben die Schienennetz-Nutzungsbedingungen sowie deren Änderungen mindestens vier Monate vor Ablauf der Frist (§ 65 Abs. 3) für die Einbringung von Begehren auf Zuweisung von Zugtrassen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH innerhalb eines Monats ab Erstellung oder Änderung derselben vorzulegen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40051652","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 59a","id":"NOR40110015","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **Allgemeine Geschäftsbedingungen**
-§ 59a. (1) Für die Zurverfügungstellung von Serviceleistungen haben Eisenbahnverkehrsunternehmen allgemeine Geschäftsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diese Serviceleistungen zur Verfügung stellen. Diese allgemeinen Geschäftsbedingungen haben alle wesentlichen administrativen, technischen und finanziellen Modalitäten zu enthalten.
+§ 59a. (1) Für die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb haben Eisenbahnverkehrsunternehmen allgemeine Geschäftsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diese Serviceleistungen zur Verfügung stellen. Diese allgemeinen Geschäftsbedingungen haben alle wesentlichen administrativen, technischen und finanziellen Modalitäten zu enthalten.
 (2) Die Eisenbahnverkehrsunternehmen haben die allgemeinen Geschäftsbedingungen sowie deren Änderungen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH innerhalb eines Monats ab Erstellung oder Änderung derselben vorzulegen.
 
 ## § 59b
@@ -1510,22 +1510,22 @@ Güterverkehrsleistungen, insbesondere grenzüberschreitenden Güterverkehrsleis
 (3) Entgelte für von einem Eisenbahnverkehrsunternehmen zur Verfügung zu stellende Serviceleistungen sind von diesem Unternehmen mit dem Zugangsberechtigten zu vereinbaren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40051713","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 70a","id":"NOR40110016","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **4. Abschnitt**
 **Behandlung von Begehren, Beschwerde, Wettbewerbsaufsicht**
 **Rechtsform**
 § 70a. (1) Die Zuweisung von Zugtrassen und die Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens hat, ausgenommen im Falle des Abs. 2, in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit dem Zugang zur Schieneninfrastruktur und der Zurverfügungstellung sonstiger Leistungen zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat. Sofern ein Eisenbahninfrastrukturunternehmen nicht selbst die Funktion einer Zuweisungsstelle ausübt, haben die Zuweisungsstellen Verträge mit den Zugangsberechtigten im Namen und auf Rechnung des Eisenbahninfrastrukturunternehmens abzuschließen.
 (2) Die Zuweisung von Zugtrassen an ein integriertes Eisenbahnunternehmen zur Ausübung von Zugangsrechten auf seiner Schieneninfrastruktur und die Zurverfügungstellung sonstiger Leistungen, die das integrierte Eisenbahnunternehmen hiefür erbringt, hat in Form einer von der Zuweisungsstelle und dem integrierten Eisenbahnunternehmen unterfertigten Urkunde zu erfolgen, welche sämtliche mit dem Zugang zur Schieneninfrastruktur und der Zurverfügungstellung sonstiger Leistungen zusammenhängenden Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
-(3) Die Zurverfügungstellung von Serviceleistungen durch ein Eisenbahnverkehrsunternehmen hat in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit der Zurverfügungstellung der Serviceleistungen zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
+(3) Die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb durch ein Eisenbahnverkehrsunternehmen hat in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit der Zurverfügungstellung der Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40079021","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 71","id":"NOR40110017","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **Behandlung von Zuweisungs- und Leistungsbegehren**
-§ 71. (1) Jede Zuweisungsstelle hat ein Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen oder auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens, welches in der in den Schienennetz-Nutzungsbedingungen angeführten Form eingebracht wird, zu prüfen und Verhandlungen zu führen; ist die Zuweisungsstelle nicht mit dem Eisenbahninfrastrukturunternehmen ident, ist letzteres in die Verhandlungen einzubinden. Das gleiche gilt sinngemäß für Eisenbahnverkehrsunternehmen im Hinblick auf an dieses gerichtete schriftliche Begehren auf Zurverfügungstellung von Serviceleistungen.
+§71. (1) Jede Zuweisungsstelle hat ein Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen oder auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens, welches in der in den Schienennetz-Nutzungsbedingungen angeführten Form eingebracht wird, zu prüfen und Verhandlungen zu führen; ist die Zuweisungsstelle nicht mit dem Eisenbahninfrastrukturunternehmen ident, ist letzteres in die Verhandlungen einzubinden. Das gleiche gilt sinngemäß für Eisenbahnverkehrsunternehmen im Hinblick auf an dieses gerichtete schriftliche Begehren auf Zurverfügungstellung von Serviceleistungen.
 (2) Richtet sich ein Begehren auf die Zuweisung von Zugtrassen auf Schieneninfrastruktur mehrerer Eisenbahninfrastrukturunternehmen, ist dieses vom Zugangsberechtigten bei einer Zuweisungsstelle seiner Wahl einzubringen. Diese Zuweisungsstelle ist verpflichtet, bei den anderen betroffenen Zuweisungsstellen im Auftrag des Zugangsberechtigten die Zuweisung der notwendigen Zugtrassen zu begehren.
-(3) Die Zuweisungsstelle hat über ein Begehren auf Zuweisung von Zugtrassen, das bei der Netzfahrplanerstellung berücksichtigt werden soll, in Abstimmung mit den anderen betroffenen Zuweisungsstellen ohne unnötigen Aufschub, spätestens aber einen Monat nach Ablauf der Begehrenseinbringungsfrist, im Falle der Durchführung eines Koordinierungsverfahrens spätestens einen Monat nach Abschluss eines solchen Verfahrens zu entscheiden. Alle anderen Begehren auf Zuweisung von Zugtrassen sind innerhalb von fünf Arbeitstagen ab Einlangen des schriftlichen Begehrens zu entscheiden. Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens sind von der Zuweisungsstelle und an Eisenbahnverkehrsunternehmen gerichtete Begehren auf Zurverfügungstellung von Serviceleistungen sind vom Eisenbahnverkehrsunternehmen spätestens einen Monat nach Einlangen des schriftlichen Begehrens zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im § 70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
+(3) Die Zuweisungsstelle hat über ein Begehren auf Zuweisung von Zugtrassen, das bei der Netzfahrplanerstellung berücksichtigt werden soll, in Abstimmung mit den anderen betroffenen Zuweisungsstellen ohne unnötigen Aufschub, spätestens aber einen Monat nach Ablauf der Begehrenseinbringungsfrist, im Falle der Durchführung eines Koordinierungsverfahrens spätestens einen Monat nach Abschluss eines solchen Verfahrens zu entscheiden. Alle anderen Begehren auf Zuweisung von Zugtrassen sind innerhalb von fünf Arbeitstagen ab Einlangen des schriftlichen Begehrens zu entscheiden. Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens sind von der Zuweisungsstelle und an Eisenbahnverkehrsunternehmen gerichtete Begehren auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb sind vom Eisenbahnverkehrsunternehmen spätestens einen Monat nach Einlangen des schriftlichen Begehrens zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im §70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40051715","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
@@ -1545,30 +1545,30 @@ zu enthalten.
 (8) Ein gemäß Abs. 5 und 6 erlassener Bescheid steht einem zeitlich späteren Abschluss eines schriftlichen Vertrages oder einer zeitlich späteren Erstellung einer Urkunde über die Zuweisung von Zugtrassen einschließlich der Zurverfügungstellung sonstiger Leistungen zwischen dem beschwerdeführenden Zugangsberechtigten und der Zuweisungsstelle nicht entgegen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40051716","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 73","id":"NOR40110018","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **Beschwerde gegen ein Eisenbahnverkehrsunternehmen**
-§ 73. (1) Wird das an ein Eisenbahnverkehrsunternehmen gerichtete Begehren von Zugangsberechtigten auf Zurverfügungstellung von Serviceleistungen abgelehnt oder kommt eine Einigung zwischen dem Eisenbahnverkehrsunternehmen und dem Zugangsberechtigten längstens binnen einem Monat ab Einlangen des Begehrens beim Eisenbahnverkehrsunternehmen nicht zustande, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Zurverfügungstellung von Serviceleistungen samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
+§ 73. (1) Wird das an ein Eisenbahnverkehrsunternehmen gerichtete Begehren von Zugangsberechtigten auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb abgelehnt oder kommt eine Einigung zwischen dem Eisenbahnverkehrsunternehmen und dem Zugangsberechtigten längstens binnen einem Monat ab Einlangen des Begehrens beim Eisenbahnverkehrsunternehmen nicht zustande, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
 (2) Das Eisenbahnverkehrsunternehmen, an das das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Unterlagen binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
 (3) Die Schienen-Control Kommission darf die in den Unterlagen gemäß Abs. 2 enthaltenen Angaben nur für die Entscheidung über die Beschwerde verwenden.
 (4) Die Schienen-Control Kommission hat nach Anhörung des Eisenbahnverkehrsunternehmens und des Zugangsberechtigten innerhalb einer Frist von zwei Monaten nach Einlangen der Beschwerde mit Bescheid zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung die Beschwerde als eingelangt gilt.
-(5) Der Beschwerde, mit der die Zurverfügungstellung von Serviceleistungen begehrt wird, ist bei Vorliegen der gesetzlichen Voraussetzungen für die Zurverfügungstellung von Serviceleistungen stattzugeben; in diesem Fall hat die Zurverfügungstellung der vom beschwerdeführenden Zugangsberechtigten begehrten Serviceleistungen durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages über die Zurverfügungstellung von Serviceleistungen ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
-(6) Ein gemäß Abs. 5 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages über die Zurverfügungstellung von Serviceleistungen zwischen dem beschwerdeführenden Zugangsberechtigten und dem Eisenbahnverkehrsunternehmen nicht entgegen.
+(5) Der Beschwerde, mit der die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb begehrt wird, ist bei Vorliegen der gesetzlichen Voraussetzungen für die Zurverfügungstellung von SServiceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb stattzugeben; in diesem Fall hat die Zurverfügungstellung der vom beschwerdeführenden Zugangsberechtigten begehrten Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages über die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
+(6) Ein gemäß Abs. 5 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages über die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb zwischen dem beschwerdeführenden Zugangsberechtigten und dem Eisenbahnverkehrsunternehmen nicht entgegen.
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR40079022","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 73a","id":"NOR40110019","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **Vorlage von Verträgen und Urkunden**
 § 73a. (1) Die Zuweisungsstelle ist verpflichtet, abgeschlossene Verträge oder erstellte Urkunden über die Zuweisung von Zugtrassen und abgeschlossene Verträge oder erstellte Urkunden über die Zurverfügungstellung sonstiger Leistungen innerhalb eines Monats nach Vertragsabschluss oder Urkundenerstellung der Schienen-Control GmbH vorzulegen. Die abgeschlossenen Verträge über die Zuweisung von Zugtrassen und abgeschlossene Verträge über die Zurverfügungstellung sonstiger Leistungen sind im Falle des § 62 Abs. 3 auch dem Eisenbahninfrastrukturunternehmen unverzüglich von der Zuweisungsstelle vorzulegen.
-(2) Abs. 1 erster Satz gilt auch für Eisenbahnverkehrsunternehmen im Hinblick auf Verträge über die Zurverfügungstellung von Serviceleistungen.
+(2) Abs. 1 erster Satz gilt auch für Eisenbahnverkehrsunternehmen im Hinblick auf Verträge über die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40051719","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 74","id":"NOR40110020","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
 **Wettbewerbsaufsicht**
 § 74. (1) Die Schienen-Control Kommission hat von Amts wegen
 - 1. einer Zuweisungsstelle hinsichtlich des Zuganges zur Schieneninfrastruktur einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa das Benützungsentgelt und hinsichtlich der Zurverfügungstellung sonstiger Leistungen einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa angemessener Kostenersatz und branchenübliches Entgelt ein nichtdiskriminierendes Verhalten aufzuerlegen oder das diskriminierende Verhalten zu untersagen oder
-- 2. einem Eisenbahnverkehrsunternehmen hinsichtlich der Zurverfügungstellung von Serviceleistungen einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa angemessener Kostenersatz und branchenübliches Entgelt ein nichtdiskriminierendes Verhalten aufzuerlegen oder das diskriminierende Verhalten zu untersagen oder
+- 2. einem Eisenbahnverkehrsunternehmen hinsichtlich der Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa angemessener Kostenersatz und branchenübliches Entgelt ein nichtdiskriminierendes Verhalten aufzuerlegen oder das diskriminierende Verhalten zu untersagen oder
 - 3. diskriminierende Schienennetz-Nutzungsbedingungen, diskriminierende allgemeine Geschäftsbedingungen, diskriminierende Verträge oder diskriminierende Urkunden ganz oder teilweise für unwirksam zu erklären.
 (2) Die Zuständigkeiten des Kartellgerichtes bleiben unberührt.
 
@@ -2158,33 +2158,33 @@ B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zu
 - 17. entgegen §38 ohne Sicherheitsgenehmigung Hauptbahnen oder vernetzte Nebenbahnen betreibt oder zum Betrieb solcher Eisenbahnen Schienenfahrzeuge betreibt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40079060","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 126","id":"NOR40110021","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
 
-§ 126. (1) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen, sonstiges Eisenbahnunternehmen oder Zuweisungsstelle
-- 1. gegen die im § 74a vorgesehene Verpflichtung zur Auskunft, Einschau, Vorlage oder Unterrichtung verstößt oder
-- 2. einem Bescheid der Schienen-Control GmbH nach § 77 Abs. 3 nicht Folge leistet.
-(2) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen oder sonstiges Eisenbahnunternehmen der Vorlagepflicht nach § 53c Abs. 2 oder der nach § 53d nicht nachkommt.
-(3) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als integriertes Eisenbahnunternehmen die Bestimmungen über das Rechnungswesen im § 55 Abs. 2 nicht beachtet.
-(4) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen
-- 1. entgegen § 59 Abs. 1 der Verpflichtung zur Erstellung von Schienennetz-Nutzungsbedingungen nicht nachkommt,
-- 2. entgegen § 59 Abs. 2 die Schienennetz-Nutzungsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder die Schienennetz-Nutzungsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
-- 5. entgegen § 62 Abs. 3 die Funktion einer Zuweisungsstelle ausübt oder überträgt,
-- 6. entgegen § 65c Abs. 2 die Kapazitätsanalyse nicht durchführt, oder
-- 7. entgegen § 65e Abs. 1 dem Bundesminister für Verkehr, Innovation und Technologie keinen Plan zur Erhöhung der Fahrwegkapazität zur Kenntnisnahme vorlegt.
-(5) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahnverkehrsunternehmen
-- 1. entgegen § 59a Abs. 2 die allgemeinen Geschäftsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder allgemeinen Geschäftsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
-- 2. entgegen § 63 Abs. 2 zugewiesene Zugtrassen überträgt oder auf einer zugewiesenen Zugtrasse eine andere Art von Eisenbahnverkehrsleistung erbringt als die, für die ihm von der Zuweisungsstelle diese Zugtrasse zugewiesen worden ist, oder
-- 3. der Vorlagepflicht nach § 73a Abs. 2 nicht nachkommt.
-(6) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Zuweisungsstelle
-- 1. der Vorlagepflicht nach § 64 Abs. 5 nicht nachkommt,
-- 2. entgegen § 68a Verhandlungen über die Höhe des zu entrichtenden Benützungsentgeltes nicht unter Aufsicht der Schienen-Control GmbH führt, oder
-- 3. entgegen § 73a Abs. 1 der Vorlagepflicht nicht nachkommt.
-(7) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 36 000 Euro zu bestrafen, wer
-- 1. als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen oder sonstiges Eisenbahnunternehmen, trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 53c Abs. 5 faktisch den Anschluss oder die Mitbenützung verhindert,
-- 2. als Eisenbahninfrastrukturunternehmen trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 72 Abs. 5 und 6 faktisch den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen verhindert, oder
-- 3. als Eisenbahnverkehrsunternehmen trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 73 Abs. 5 faktisch die Zurverfügungstellung von Serviceleistungen verhindert.
+§126. (1) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7000Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen, sonstiges Eisenbahnunternehmen oder Zuweisungsstelle
+- 1. gegen die im §74a vorgesehene Verpflichtung zur Auskunft, Einschau, Vorlage oder Unterrichtung verstößt oder
+- 2. einem Bescheid der Schienen-Control GmbH nach §77 Abs.3 nicht Folge leistet.
+(2) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7000Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen oder sonstiges Eisenbahnunternehmen der Vorlagepflicht nach §53c Abs.2 oder der nach §53d nicht nachkommt.
+(3) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7000Euro zu bestrafen, wer als integriertes Eisenbahnunternehmen die Bestimmungen über das Rechnungswesen im §55 Abs.2 nicht beachtet.
+(4) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7000Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen
+- 1. entgegen §59 Abs.1 der Verpflichtung zur Erstellung von Schienennetz-Nutzungsbedingungen nicht nachkommt,
+- 2. entgegen §59 Abs.2 die Schienennetz-Nutzungsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder die Schienennetz-Nutzungsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
+- 3. (Anm.: aufgehoben durch BGBl.I Nr.125/2006)
+- 4. (Anm.: aufgehoben durch BGBl.I Nr.125/2006)
+- 5. entgegen §62 Abs.3 die Funktion einer Zuweisungsstelle ausübt oder überträgt,
+- 6. entgegen §65c Abs.2 die Kapazitätsanalyse nicht durchführt, oder
+- 7. entgegen §65e Abs.1 dem Bundesminister für Verkehr, Innovation und Technologie keinen Plan zur Erhöhung der Fahrwegkapazität zur Kenntnisnahme vorlegt.
+(5) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7000Euro zu bestrafen, wer als Eisenbahnverkehrsunternehmen
+- 1. entgegen §59a Abs.2 die allgemeinen Geschäftsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder allgemeinen Geschäftsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
+- 2. entgegen §63 Abs.2 zugewiesene Zugtrassen überträgt oder auf einer zugewiesenen Zugtrasse eine andere Art von Eisenbahnverkehrsleistung erbringt als die, für die ihm von der Zuweisungsstelle diese Zugtrasse zugewiesen worden ist, oder
+- 3. der Vorlagepflicht nach §73a Abs.2 nicht nachkommt.
+(6) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7000Euro zu bestrafen, wer als Zuweisungsstelle
+- 1. der Vorlagepflicht nach §64 Abs.5 nicht nachkommt,
+- 2. entgegen §68a Verhandlungen über die Höhe des zu entrichtenden Benützungsentgeltes nicht unter Aufsicht der Schienen-Control GmbH führt, oder
+- 3. entgegen §73a Abs.1 der Vorlagepflicht nicht nachkommt.
+(7) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 36000Euro zu bestrafen, wer
+- 1. als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen oder sonstiges Eisenbahnunternehmen, trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach §53c Abs.5 faktisch den Anschluss oder die Mitbenützung verhindert,
+- 2. als Eisenbahninfrastrukturunternehmen trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach §72 Abs.5 und 6 faktisch den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen verhindert, oder
+- 3. als Eisenbahnverkehrsunternehmen trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach §73 Abs.5 faktisch die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb verhindert.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40079061","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
