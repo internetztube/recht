@@ -4246,7 +4246,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40106023","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 514","id":"NOR40110152","since":"2009-08-19","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4256,6 +4256,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (3) Die Bestimmungen der §§ 19 Abs. 1 Z 3, 20a, 28a und 100a in der Fassung des Bundesgesetzes, BGBl. I Nr. 109/2007 treten mit 1. Jänner 2009 in Kraft, wobei die Regelungen über die Zuständigkeit der KStA für die Verfolgung von strafbaren Handlungen gemäß § 20a Abs. 1 gelten, die nach diesem Zeitpunkt begangen werden.
 (4) Die Bestimmungen der §§ 26 Abs. 2, 28a Abs. 1, 32 Abs. 3, 43 Abs. 2, 45 Abs. 1, 47 Abs. 3, 77 Abs. 2, 183 Abs. 2 und 3, 197, 221 Abs. 4, 410 Abs. 1, 435, 437, 439 Abs. 1, 441 Abs. 1, 485, 498 Abs. 2 und 516 in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten mit 1. Juni 2009, die Bestimmungen des § 128 Abs. 2 und 2a in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 jedoch erst mit 1. Oktober 2009 in Kraft.
 (5) Die Bestimmungen der §§ 20a Abs. 2, 25 Abs. 3, 28, 29 Abs. 2, 31 Abs. 1, 2 und 5, 32 Abs. 1 und 3, 33 Abs. 1 Z 3, 38, 41 Abs. 1, 43 Abs. 2, 49 Z 10, 52 Abs. 1 und 3, 53 Abs. 1, 66 Abs. 1 Z 4 und 6 und Abs. 2, 75 Abs. 1, 82 Abs. 2, 105 Abs. 1, 111 Abs. 4, 112, 113 Abs. 3, 114 Abs. 1, 115 Abs. 2, 126 Abs. 3, 127 Abs. 2, 133 Abs. 1 und 2, 147 Abs. 1 Z 2, 176 Abs. 2, 182 Abs. 3a, 194 bis 196, 221 Abs. 1, 247a Abs. 1, 260 Abs. 3, 270 Abs. 4, 271 Abs. 1a, 343 Abs. 1, 357 Abs. 2, 377, 381 Abs. 3, 445a Abs. 2, 458 und 488 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Juni 2009 in Kraft. Die Bestimmungen der §§ 83 Abs. 5 und 115a bis 115d in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten jedoch mit 1. Jänner 2010 in Kraft. Die durch dieses Bundesgesetz geänderten Bestimmungen sind in Strafverfahren nicht anzuwenden, in denen vor seinem Inkrafttreten das Urteil gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen. Die Bestimmungen der §§ 115a bis 115d in der Fassung dieses Bundesgesetzes sind auch auf Verfahren anzuwenden, die vor ihrem Inkrafttreten abgebrochen wurden. Die Bestimmungen der §§ 194 bis 196 in der Fassung dieses Bundesgesetzes sind auch auf vor dem Inkrafttreten eingebrachte Anträge auf Fortführung anzuwenden, soweit sie von der Oberstaatsanwaltschaft noch nicht dem Oberlandesgericht vorgelegt wurden. Die Oberstaatsanwaltschaft hat in diesen Fällen in sinngemäßer Anwendung der Bestimmung des § 195 Abs. 3 in der Fassung dieses Bundesgesetzes vorzugehen.
+(6) Die Bestimmungen der §§ 20a Abs. 1, 28a Abs. 1 und 3, 30 Abs. 1, 36 Abs. 2 und 100a Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 98/2009 treten mit 1. September 2009 in Kraft. Die Bestimmungen der §§ 20a Abs. 2, 282 Abs. 1 und 465 Abs. 1 in der Fassung dieses Bundesgesetzes treten jedoch erst mit 1. Jänner 2010 in Kraft. Soweit die KStA nicht gemäß § 28a Abs. 2 vorgeht, bleibt sie für alle Verfahren zuständig, in denen eine Zuständigkeit auf Grund der Bestimmungen der §§ 20a und 28a in der Fassung des Bundesgesetzes, BGBl. I Nr. 109/2007 begründet war, sofern diese mit Inkrafttreten dieses Bundesgesetzes noch nicht beendet wurden. Nach Aufhebung der verfahrensbeendenden Entscheidung ist jedoch nach den neuen Bestimmungen vorzugehen.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4283,22 +4284,13 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 517. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160287","since":"1994-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40110153","since":"2009-08-19"} -->
 
-**Artikel IV**
-**Inkrafttreten und Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 526/1993, zu BGBl. Nr. 631/1975, insbesondere zu den §§ 8, 9, 41, 181, 193, 194, 270, 285, 294, 364, 451, 454, 455, 467)**
-(1) Dieses Bundesgesetz tritt mit 1. Jänner 1994 in Kraft, soweit im folgenden nichts anderes bestimmt wird.
-(2) Änderungen der Voraussetzungen für die Erhebung von Rechtsmitteln und Rechtsbehelfen sowie der Zuständigkeit und des Verfahrens zur Entscheidung hierüber haben keinen Einfluß, wenn die betroffene Entscheidung des Gerichts vor dem 1. Jänner 1994 ergangen ist. Entscheidungen der Ratskammer und des Gerichtshofes zweiter Instanz auf Fortsetzung der Untersuchungshaft, die nach dem 31. Dezember 1993 auf Grund der vor dem 1. Jänner 1994 geltenden Rechtslage ergehen, lösen eine Haftfrist von zwei Monaten aus.
-(3) Der neu gefaßte § 181 StPO (Haftfristen) ist auf Beschlüsse, mit denen vor dem 1. Jänner 1994 die Untersuchungshaft verhängt oder aufrechterhalten wurde, sofern sich der Beschuldigte an diesem Tag noch in Haft befindet, mit der Maßgabe anzuwenden, daß
-- 1. das Inkrafttreten dieses Bundesgesetzes am 1. Jänner 1994 eine Haftfrist von 2 Monaten auslöst, die somit am 28. Februar 1994 endet;
-- 2. ein Verzicht des Beschuldigten auf die Durchführung einer bevorstehenden Haftverhandlung jedenfalls zulässig ist, in welchem Fall der Beschluß über die Aufhebung oder Fortsetzung der Untersuchungshaft schriftlich ergehen kann.
-(4) Bei Personen, die sich am 1. Jänner 1994 in Untersuchungshaft befinden, ist im Hinblick auf die Bestellung eines Verteidigers ohne Verzug im Sinne des neu gefaßten § 41 Abs. 3 und 4 StPO vorzugehen.
-(5) Die neu gefaßten §§ 194 StPO und 35 Abs. 3 JGG (Höchstdauer der Untersuchungshaft) sind auch in Fällen anzuwenden, in denen die Untersuchungshaft vor dem 1. Jänner 1994 verhängt wurde. Beschlüsse des Gerichtshofes zweiter Instanz über eine Verlängerung der Höchstdauer der Untersuchungshaft nach den bisherigen §§ 193 Abs. 4 StPO und 35 Abs. 3 JGG verlieren ihre Wirksamkeit.
-(6) Die neu gefaßten §§ 270 Abs. 1, 285 Abs. 1, 294 Abs. 2 und 467 Abs. 1 StPO (Fristen für die Ausfertigung des Urteils sowie die Ausführung der Nichtigkeitsbeschwerde und der Berufung) sind anzuwenden, wenn das betroffene Urteil nach dem 31. Dezember 1993 verkündet wird.
-(7) Der neu gefaßte § 364 StPO (Wiedereinsetzung) ist anzuwenden, wenn die Versäumung nach dem 31. Dezember 1993 eingetreten ist.
-(8) Die neu gefaßten §§ 8 Abs. 3 erster Satz, 9 Abs. 1 Z 1, 451, 454 und 455 StPO (Änderungen der sachlichen Zuständigkeit der Gerichte und des Strafantrags beim Bezirksgericht) treten mit 1. Oktober 1993, die neu gefaßten §§ 451 und 454 StPO (schriftlicher Strafantrag beim Bezirksgericht) treten jedoch in Strafverfahren wegen Vergehen, für die keine Freiheitsstrafe angedroht ist, deren Höchstmaß sechs Monate übersteigt, erst mit 1. April 1994 in Kraft. Die Änderungen der sachlichen Zuständigkeit haben auf vor dem 1. Oktober 1993 anhängige Strafverfahren keinen Einfluß. Ist jedoch vor dem 1. Oktober 1993 ein Strafantrag noch nicht eingebracht worden, so ist dieser beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach dem 30. September 1993 ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder infolge eines Einspruches aufgehoben wird.
-(9) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+**Artikel 4**
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 98/2009, zu den §§ 20a, 28a, 30, 36, 100a, 282 und 465, BGBl. Nr. 631/1975)**
+(1) (Anm.: Inkrafttretensbestimmung zu Art. 1)
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40093926","since":"2007-12-05"} -->

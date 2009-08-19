@@ -3202,15 +3202,13 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung haben zur Aufklärung der in Abs. 1 erwähnten Straftaten nur im Umfang einer darauf gerichteten Anordnung der Staatsanwaltschaft tätig zu werden oder soweit im Rahmen einer Maßnahme gemäß §§ 86, 89 EStG auf Grund bestimmter Tatsachen anzunehmen ist, der Beschuldigte habe eine solche Straftat begangen. In diesem Umfang werden sie im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG) tätig und haben die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse unter sinngemäßer Geltung des § 196 Abs. 4 FinStrG wahrzunehmen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40017156","since":"2001-03-07"} -->
+<!-- {"label":"Art. 4","id":"NOR40110135","since":"2009-08-19"} -->
 
-**Artikel IV**
-**In-Kraft-Treten und Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 19/2001, zu den §§ 1 und 61, BGBl. Nr. 60/1974)**
-(1) Die durch Art. II Z 3 (§ 41 Abs. 3 StGB) und 7 bis 12 (§§ 197, 232 Abs. 3, 233 Abs. 1, 237, 239, 241 StGB) geänderten Bestimmungen treten mit dem der Kundmachung folgenden Tag, die übrigen durch Art. I und II dieses Bundesgesetzes geänderten Bestimmungen mit 1. Juli 2001 in Kraft.
-(2) Die durch dieses Bundesgesetz geänderten Bestimmungen über Strafdrohungen und die Strafbemessung sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-(3) Für Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG in der Fassung des Art. I Z 9 dieses Bundesgesetzes), die vor dem 1. Juli 2001 anhängig geworden sind, bleibt das bisher zuständige Gericht auch nach dem 30. Juni 2001 weiterhin zuständig. Dies gilt auch für Verfahrenshandlungen, Entscheidungen und Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren vorzunehmen sind oder vorgenommen werden, nicht aber für den Fall der Erneuerung des Strafverfahrens (§§ 292, 359, 362, 363a StPO). § 28 JGG ist in diesen Strafsachen nicht anzuwenden.
-(4) Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können organisatorische und personelle Maßnahmen im Zusammenhang mit den sich aus Art. I Z 9 (§ 46a Abs. 1 JGG) und Art. III Z 1 und 2 (§§ 26 Abs. 7 und 32 Abs. 6 des Gerichtsorganisationsgesetzes) ergebenden Änderungen der Zuständigkeit und der Geschäftsverteilung getroffen werden.
+**Artikel 4**
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 98/2009, zu den §§ 48, 64, 74, 117, 153b, 153d, 153e, 161, 168c, 304, 305, 306, 307, 307a bis 307c und 308, BGBl. Nr. 60/1974)**
+(1) Artikel 1 tritt mit Ausnahme der Z 4 (§ 117 Abs. 5 StGB), die mit 1. Jänner 2010 in Kraft tritt, mit 1. September 2009 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160370","since":"1998-10-01"} -->
