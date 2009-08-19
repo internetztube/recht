@@ -2577,7 +2577,7 @@ in der Gehaltsstufe 16 .................... 54,5€.
 <!-- {"label":"§ 206","id":"NOR40109070","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
 
 **Ergänzende Bestimmungen**
-§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
+§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40103855","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
