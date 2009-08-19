@@ -156,7 +156,7 @@ gebührt ab diesem Monatsersten anstelle des Sonderruhegeldes die Alterspension 
 Wird für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung unterliegen, ein Kollektivvertrag über einen Zusatzurlaub im Sinne des Art. I geschlossen und ist darin die Abwicklung dieses Anspruches über die Bauarbeiter-Urlaubs- und Abfertigungskasse vorgesehen, so kann im Kollektivvertrag der Arbeitgeber zur Leistung von Zuschlägen an die Bauarbeiter-Urlaubs- und Abfertigungskasse verpflichtet werden, die der Deckung dieses Aufwandes dienen. Für die Entrichtung solcher Zuschläge gelten die §§ 25 ff BUAG.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR40069463","since":"2005-10-28","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"Art. 13","id":"NOR40108861","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **ARTIKEL XIII**
 **Übergangsbestimmungen**
@@ -175,7 +175,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (9) Die erstmalige Meldung von Personen, die am 1. Jänner 1993 als Versicherte gemeldet sind und Tätigkeiten im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 ausüben, die durch Art. I des Bundesgesetzes BGBl. Nr. 473/1992 neu einbezogen wurden, ist bis 30. April 1993 zu erstatten.
 (10) Verordnungen auf Grund der Änderungen durch das Bundesgesetz BGBl. Nr. 473/1992 können vor Inkrafttreten dieses Bundesgesetzes erlassen werden. Sie treten jedoch erst mit Inkrafttreten dieses Bundesgesetzes in Kraft.
 (11) Werden Arbeiten nach Art. VII Abs. 6 durch Kollektivvertrag der Nachtschwerarbeit gleichgestellt, so sind zur Begründung des Anspruches auf Sonderruhegeld und zur Bemessung dieser Leistung auch vor dem In-Kraft-Treten des Kollektivvertrages liegende Beitragsmonate im Sinne der §§ 225 und 226 des Allgemeinen Sozialversicherungsgesetzes heranzuziehen, in denen solche Arbeiten im Ausmaß nach Art. XI Abs. 6 geleistet wurden, soweit für diese Monate der Nachtschwerarbeits-Beitrag spätestens bis zum Zeitpunkt der Antragstellung auf Sonderruhegeld, längstens aber 10 Jahre nach Abschluss des Kollektivvertrages, freiwillig geleistet wurde.
-(12) Art. XI Abs. 5 ist in den Kalenderjahren 1997 bis 2006 nicht anzuwenden.
+(12) Art. XI Abs. 5 ist in den Kalenderjahren 1997 bis 2012 nicht anzuwenden.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40014736","since":"2001-01-10","amended_by":"BGBl. I Nr. 7/2001"} -->
