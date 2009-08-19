@@ -468,13 +468,20 @@ Diese Mittel sind auf die gemäß Abs.1 erster Satz zur Verfügung zu stellenden
 (3) Der Zuschlag gemäß § 12 Abs. 1 Z 4 ist für freie Dienstnehmer ab dem Beitragsjahr 2008 zu entrichten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40099649","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40108854","since":"2009-08-19"} -->
 
-**Inkrafttreten und Übergangsbestimmungen zur Novelle**
-**BGBl. I Nr. 82/2008**
+**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 82/2008**
 § 21. (1) § 6 Abs. 2 und § 13e in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft.
 (2) § 12, § 13 Abs. 2 und Abs. 8 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft und sind erstmalig im Zusammenhang mit der Festsetzung des Zuschlages gemäß § 12 Abs. 1 Z 4 ab 2009 anzuwenden.
-(3) Die Ersetzung der Bezeichnungen in § 1 Abs. 1, 3, 4a, 5 und 6, § 1a Abs. 1, Abs. 2 und Abs. 3 Z 2, in der Überschrift vor § 1b, im § 1b Abs. 1 bis 4, in der Überschrift vor § 3, § 3 Abs. 1 bis 3, § 3a Abs. 1 bis 5, § 3b, § 3c, § 3d Abs. 1 Z 1 und 2 und Abs. 2, § 4, § 5 Abs. 4 und 5, § 6 Abs. 1 und 7, § 7 Abs. 2, 6, 6a, 7 und 8, § 8 Abs. 1 und 2, § 9 Abs. 1, § 10, § 11, § 12 Abs. 1 Einleitungssatz, Z 1 und Z 4, Abs. 2 und Abs. 4, in der Überschrift vor § 13, im § 13 Abs. 1, Abs. 4, Abs. 4a und Abs. 8 Z 5, § 13a Abs. 2, § 13c Abs. 1, § 14 Abs. 1, 3, 4 und 5, § 14a, § 16 Abs. 3 und § 19 Abs. 4 (Anm.: von Novelle nicht betroffen) sowie die Anfügung des § 14 Abs. 6 durch das Bundesgesetz BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
+(3) Die Ersetzung der Bezeichnungen in § 1 Abs. 1, 3, 4a, 5 und 6, § 1a Abs. 1, Abs. 2 und Abs. 3 Z 2, in der Überschrift vor § 1b, im § 1b Abs. 1 bis 4, in der Überschrift vor § 3, § 3 Abs. 1 bis 3, § 3a Abs. 1 bis 5, § 3b, § 3c, § 3d Abs. 1 Z 1 und 2 und Abs. 2, § 4, § 5 Abs. 4 und 5, § 6 Abs. 1 und 7, § 7 Abs. 2, 6, 6a, 7 und 8, § 8 Abs. 1 und 2, § 9 Abs. 1, § 10, § 11, § 12 Abs. 1 Einleitungssatz, Z 1 und Z 4, Abs. 2 und Abs. 4, in der Überschrift vor § 13, im § 13 Abs. 1, Abs. 4, Abs. 4a und Abs. 8 Z 5, § 13a Abs. 2, § 13b Abs. 1, § 13c Abs. 1, § 14 Abs. 1, 3, 4 und 5, § 14a, § 16 Abs. 3 und § 19 Abs. 4 sowie die Anfügung des § 14 Abs. 6 durch das Bundesgesetz BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40108855","since":"2009-08-19"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 90/2009**
+§ 22. (1) § 13e Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt rückwirkend mit 1. Juni 2009 in Kraft.
+(2) § 6 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft.
+(3) Die Bezeichnungsänderungen im § 12 Abs. 5, § 13a Abs. 1 und § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. Juli 2008 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40108434","since":"2009-08-01"} -->
