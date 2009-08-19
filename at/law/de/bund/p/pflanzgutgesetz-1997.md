@@ -203,15 +203,16 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat weiters mit Verordnung die vom Versorger routinemäßig zu kontrollierenden kritischen Punkte im Erzeugungsverfahren, den Inhalt und den Umfang der Aufzeichnungen sowie den Umfang und die Methoden der Probenahme festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40033511","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40109970","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Befugnisse und Pflichten der Behörden**
-§ 11. (1) Die Organe der jeweils zuständigen Behörden sind befugt, während der Betriebszeiten alle für die Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes maßgeblichen Nachforschungen anzustellen, die entsprechenden Betriebsräume, Lager- und Erzeugungsstätten zu betreten und Proben - insbesondere auch im Hinblick auf Gemeinschaftsprüfungen und -tests - zu entnehmen. Versorger und Labors sind von der jeweils zuständigen Behörde regelmäßig - insbesondere im Hinblick auf die Einhaltung der Pflichten gemäß § 10 - zu überwachen.
+§ 11. (1) Die Organe der jeweils zuständigen Behörden sind befugt, während der Betriebszeiten alle für die Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes maßgeblichen Nachforschungen anzustellen, die entsprechenden Betriebsräume, Lager- und Erzeugungsstätten zu betreten und Proben einschließlich solcher für Gemeinschaftsprüfungen und -tests unentgeltlich im für die Probenahme unbedingt erforderlichen Ausmaß zu entnehmen. Versorger und Labors sind von der jeweils zuständigen Behörde regelmäßig - insbesondere im Hinblick auf die Einhaltung der Pflichten gemäß § 10 - zu überwachen. Anlässlich der Probenahme ist vom Kontrollorgan eine Niederschrift anzufertigen und der für die Untersuchung und Begutachtung gezogenen Probe beizulegen. Eine Ausfertigung der Niederschrift ist dem Betrieb auszufolgen.
 (2) Die Überwachung hat nach Möglichkeit im Zusammenhang mit den Überprüfungen nach dem Pflanzenschutzgesetz 1995 zu erfolgen. Die Probenahme zum Zwecke von Gemeinschaftsprüfungen und -tests kann auch von Organen des Bundesamtes für Ernährungssicherheit durchgeführt werden.
 (3) Die Organe der Behörden haben einen Ausweis mit sich zu führen, der beweist, daß sie im Auftrag der Behörden tätig sind, und diesen auf Verlangen des Betriebsinhabers vorzuweisen. Sie genießen in Ausübung ihres Dienstes den Schutz, der Beamten (§ 74 Z 4 StGB) gewährt wird.
 (4) Betriebsinhaber sind verpflichtet, den Überwachungsorganen auf deren Verlangen das Betreten zu gestatten, in die Aufzeichnungen Einsicht zu gewähren, alle zur Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes notwendigen Auskünfte zu erteilen sowie ihren Anordnungen bezüglich der überprüften Waren Folge zu leisten. Die Organe des öffentlichen Sicherheitsdienstes haben den Überwachungsorganen über deren Ersuchen zur Sicherung der Ausübung der angeführten Aufgaben im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (5) Der Landeshauptmann hat Pflanzgut stichprobenweise auf die Einhaltung der Vorschriften dieses Bundesgesetzes hin zu überprüfen.
 (6) Die Behörden können natürlichen und juristischen Personen des öffentlichen oder privaten Rechts Aufgaben gemäß diesem Bundesgesetz, die unter ihrer Aufsicht und Kontrolle zu erfüllen sind, übertragen, sofern diese Personen und ihre Mitglieder am Ergebnis der von ihnen getroffenen Maßnahmen kein persönliches Interesse haben.
+(7) Einzelheiten über die Methodik der Diagnose bei Probenahme und Untersuchung von Proben sind vom Bundesamt für Ernährungssicherheit festzulegen und in den „Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit“ kundzumachen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40033512","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -296,7 +297,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 18. Soweit dies in Rechtsvorschriften der Europäischen Gemeinschaft vorgesehen ist, können Sachverständige der Kommission der Europäischen Gemeinschaft die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen dieses Bundesgesetzes begleiten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40009079","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40109972","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Bezugnahme auf Richtlinien**
 § 19. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
@@ -312,10 +313,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. die Richtlinie 93/64/EWG der Kommission mit Durchführungsvorschriften für die Überwachung und Überprüfung von Versorgern und Einrichtungen gemäß der Richtlinie 92/34/EWG des Rates über das Inverkehrbringen von Vermehrungsmaterial und Pflanzen von Obstarten zur Fruchterzeugung (ABl. Nr. L 250 vom 7. 10. 1993, S 33);
 - 11. die Richtlinie 93/79/EWG der Kommission mit zusätzlichen Durchführungsbestimmungen für die von den Versorgern gemäß der Richtlinie 92/34/EWG des Rates geführten Sortenlisten von Vermehrungsmaterial und Pflanzen von Obstarten zur Fruchterzeugung (ABl. Nr. L 256 vom 14. 10. 1993, S 25);
 - 12. die Richtlinie 98/56/EG über das Inverkehrbringen von Vermehrungsmaterial von Zierpflanzen (ABl. Nr. L 226 vom 13. August 1998 S 16);
-- 13. die Richtlinie 1999/69/EG zur Aufhebung der Richtlinie 93/63/EWG mit Durchführungsvorschriften für die Überwachung und Überprüfung von Versorgern und Einrichtungen gemäß der Richtlinie 91/682/EWG (ABl. Nr. L 172 vom 8. Juli 1999 S 44).
+- 13. die Richtlinie 1999/69/EG zur Aufhebung der Richtlinie 93/63/EWG mit Durchführungsvorschriften für die Überwachung und Überprüfung von Versorgern und Einrichtungen gemäß der Richtlinie 91/682/EWG (ABl. Nr. L 172 vom 8. Juli 1999 S 44);
+- 14. die Richtlinie 2008/90/EG über das Inverkehrbringen von Vermehrungsmaterial und Pflanzen von Obstarten zur Fruchterzeugung (ABl. Nr. L 267 vom 8.10.2008 S 1).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40022886","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40109973","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Dezember 1997 in Kraft.
@@ -323,6 +325,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Obstbaumschulen und Ziergehölzbaumschulen können als Markenbaumschulen anerkannt werden, wenn die hiefür von der Landwirtschaftskammer festgelegten Qualitätsanforderungen erfüllt werden und im Zulassungsverfahren gemäß § 8 eine diesbezügliche Bestätigung vorgelegt wird.
 (4) Obstbaumschulen, die im Sinne des Bundesgesetzes über den Verkehr mit Obstpflanzgut, BGBl. Nr. 243/1958, in der Fassung BGBl. Nr. 504/1974 als Markenbaumschulen anerkannt sind, gelten bis zur Erlassung eines Bescheids gemäß Abs. 3 - spätestens jedoch bis 1. Dezember 1998 - als anerkannte Markenbaumschulen im Sinne dieses Bundesgesetzes.
 (5) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
+(6) Die §§ 1, 2 Abs. 1, 2 Abs. 2, 3, 4 Abs. 3, 6, 8 samt Überschrift, 9 samt Überschrift, 11 Abs. 5, 12 samt Überschrift und 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2009 treten mit 30. September 2012 in Kraft. Nach dem Pflanzgutgesetz 1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2002 zugelassene Versorger gelten als registrierte Versorger nach dem Pflanzgutgesetz 1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2009.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40009080","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
