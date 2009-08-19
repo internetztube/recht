@@ -978,8 +978,8 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 ## § 29n
 <!-- {"label":"§ 29n","id":"NOR40109009","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
 
-**Kontrollmaßnahmen**
-§ 29n. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
+**IKT-Nutzung und Kontrollmaßnahmen**
+§ 29n. Die §§ 79c bis 79i BDG 1979 sind anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40047676","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
