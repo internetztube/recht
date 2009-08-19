@@ -1040,7 +1040,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40104460","since":"2009-03-10","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 78","id":"NOR40108803","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -1065,13 +1065,16 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (20) § 25 und § 69 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 treten mit 1. Jänner 2008 in Kraft.
 (21) § 29 Abs. 3, § 31 Abs. 6, § 34 Abs. 8, § 34a, § 38d und § 38e in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft.
 (22) Das Inhaltsverzeichnis, die Überschriften und die §§ 37b und 37c in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 treten mit 1. Februar 2009 in Kraft. Bis zum Inkrafttreten der Richtlinie gemäß § 37b gilt die auf Grundlage der §§ 29 bis 33 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008, erlassene Richtlinie weiter.
+(23) Die §§ 37b Abs. 3, 4 und 5 sowie 37c Abs. 4, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. Juli 2009 in Kraft.
+(24) Die §§ 4 Abs. 4, 31 Abs. 7 und 8, 37a Abs. 1 Z 2 sowie 38b in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. August 2009 in Kraft.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40047277","since":"2003-12-31","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"§ 79","id":"NOR40108804","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Außerkrafttreten**
 § 79. (1) § 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Dezember 2001 außer Kraft; er ist jedoch auf vor diesem Zeitpunkt erworbene Berechtigungen und Verpflichtungen weiter anzuwenden.
 (2) Die Verordnung des Bundesministers für Arbeit und Soziales über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung für Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes, BGBl. Nr. 432/1994, tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
+(3) § 37b Abs. 3 letzter Satz und § 37c Abs. 4 letzter Satz sowie § 37b Abs. 4 fünfter Satz und § 37c Abs. 6 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit Ablauf des 31. Dezember 2012 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12112688","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
