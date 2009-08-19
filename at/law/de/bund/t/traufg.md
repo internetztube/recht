@@ -81,10 +81,11 @@ language_status: "official"
 § 6. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40018710","since":"2001-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40109939","since":"2009-08-19","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **In-Kraft-Treten**
-§ 7. Dieses Bundesgesetz tritt mit 1. Juli 2001 in Kraft.
+§ 7. (1) Dieses Bundesgesetz tritt mit 1. Juli 2001 in Kraft.
+(2) § 2 Abs. 1 und 6, § 4 sowie § 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40018711","since":"2001-07-01"} -->
