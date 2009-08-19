@@ -272,24 +272,25 @@ language_status: "official"
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40106028","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40110142","since":"2009-08-19","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Inkrafttreten**
-§ 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
-(2) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, in Kraft:
-- 1. Die §§ 6a, 40 und 41 mit 1. Juli 1994,
-- 2. die §§ 13 und 21 Abs. 4 mit 1. Jänner 1995 und
-- 3. § 39 mit 1. Jänner 1996.
-(3) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
-(4) § 5 Abs. 1 bis 5, § 6 Abs. 1 und 2, § 12 und § 13 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
-(5) § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, tritt mit 1. Jänner 2005 in Kraft.
-(6) Die §§ 13 Abs. 2, 34a und 34b in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2005 treten mit 1. Jänner 2006 in Kraft. § 13 Abs. 2 tritt mit 31. Dezember 2007 wieder außer Kraft.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
-(8) § 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007, § 42 Abs. 6 letzter Satz, der Entfall des § 42 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 und der Abschnitte IV und IX jeweils samt Überschrift treten mit 1. Jänner 2008 in Kraft.
-(9) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
-(10) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
-(11) Die Bestimmungen der §§ 34 Abs. 1 und 34c in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten am 1. Juni 2009 in Kraft.
-(12) Die Bestimmung des § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt am XX.XXXX 2009 in Kraft.
+§42. (1) Dieses Bundesgesetz tritt mit 1.Juli 1986 in Kraft.
+(2) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr.507/1994, in Kraft:
+- 1. Die §§6a, 40 und 41 mit 1.Juli 1994,
+- 2. die §§13 und 21 Abs.4 mit 1.Jänner 1995 und
+- 3. §39 mit 1.Jänner 1996.
+(3) §22 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.30/1998 tritt mit 1.Jänner 1998 in Kraft.
+(4) §5 Abs.1 bis 5, §6 Abs.1 und 2, §12 und §13 Abs.1 und 2 in der Fassung des Bundesgesetzes BGBl.I Nr.5/1999 treten mit 1.Jänner 1999 in Kraft.
+(5) §35 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.164/2004, tritt mit 1.Jänner 2005 in Kraft.
+(6) Die §§13 Abs.2, 34a und 34b in der Fassung des Bundesgesetzes BGBl.I Nr.119/2005 treten mit 1.Jänner 2006 in Kraft. §13 Abs.2 tritt mit 31.Dezember 2007 wieder außer Kraft.
+(7) (Anm.: aufgehoben durch BGBl.I Nr.96/2007)
+(8) §3, in der Fassung des Bundesgesetzes BGBl.I Nr.96/2007, §42 Abs.6 letzter Satz, der Entfall des §42 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 und der Abschnitte IV und IX jeweils samt Überschrift treten mit 1.Jänner 2008 in Kraft.
+(9) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§1 bis 2, 3 bis 8a, 10 Abs.2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§10 Abs.1 und 11 in der Fassung des Bundesgesetzes BGBl.I Nr.112/2007, treten mit 1.Jänner 2008 in Kraft.
+(10) Die Bestimmungen des §2a in der Fassung des Bundesgesetzes BGBl.I Nr.112/2007, treten mit 1.Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
+(11) Die Bestimmungen der §§34 Abs.1 und 34c in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Juni 2009 in Kraft.
+(12) Die Bestimmung des §34 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.52/2009 tritt am XX.XXXX 2009 in Kraft.
+(13) Die Bestimmungen der §§ 2a Abs. 1, Abs. 2 und Abs. 4, 5 Abs. 4 und Abs. 5, 8 Abs. 1, Abs. 3 und Abs. 4, 8a Abs. 1 und Abs. 3, 10a Abs. 1 sowie § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2009 treten mit 1. September 2009 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -297,3 +298,12 @@ language_status: "official"
 **Vollziehung**
 § 43. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 (2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über die innere Einrichtung und die Geschäftsführung der staatsanwaltschaftlichen Behörden, über die Geschäftsführung der Personalkommissionen sowie über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte, durch Verordnung zu erlassen.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40110143","since":"2009-08-19"} -->
+
+**Artikel 4**
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 98/2009, zu den §§ 2a, 5, 8, 8a, 10a und 34, BGBl. Nr. 164/1986)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung zu Art. 1)
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
