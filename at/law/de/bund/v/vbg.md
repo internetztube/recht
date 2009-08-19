@@ -855,10 +855,13 @@ gewährt worden ist: insgesamt höchstens fünf Jahre;
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche des Vertragsbediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
 
 ## § 29e
-<!-- {"label":"§ 29e","id":"NOR40089029","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 29e","id":"NOR40109007","since":"2009-08-19","amended_by":"BGBl. I Nr. 76/2009"} -->
 
-**Karenzurlaub zur Pflege eines behinderten Kindes**
-§ 29e. (1) Dem Vertragsbediensteten ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), solange er während dieses Zeitraumes seinen Wohnsitz im Inland hat, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+**Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen**
+§ 29e. (1) Einer oder einem Vertragsbediensteten ist auf ihr oder sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn sie oder er sich der Pflege
+- 1. eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und ihre oder seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, oder
+- 2. einer oder eines nahen Angehörigen mit Anspruch auf Pflegegeld zumindest der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Landespflegegeldgesetzen unter gänzlicher Beanspruchung ihrer oder seiner Arbeitskraft in häuslicher Umgebung widmet.
+Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 (2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht entweder vom Besuch der Schule befreit ist (§ 15 des Schulpflichtgesetzes 1985) oder ständiger persönlicher Hilfe und Pflege bedarf,
@@ -973,7 +976,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 § 29m. Sicherheitsvertrauenspersonen und Vertragsbedienstete, die als Sicherheitsfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden.
 
 ## § 29n
-<!-- {"label":"§ 29n","id":"NOR40031225","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 29n","id":"NOR40109009","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
 
 **Kontrollmaßnahmen**
 § 29n. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
