@@ -1012,7 +1012,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40104577","since":"2009-03-26","amended_by":"BGBl. I Nr. 15/2009"} -->
+<!-- {"label":"§ 62","id":"NOR40110375","since":"2009-08-19","amended_by":"BGBl. I Nr. 83/2009"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1058,6 +1058,7 @@ der Vollpension nicht überschreiten.
 - 2. § 60 Abs. 6 Z 3 und Abs. 11a mit 1. November 2008.
 (19) Bei der Anpassung der Ruhe- und Versorgungsbezüge für das Jahr 2009 tritt anstelle des in § 37 Abs. 2 genannten 1. Jänner des betreffenden Jahres jeweils der 1. November 2008.
 (20) § 14b und § 60 Abs. 6 in der Fassung des BGBl. I Nr. 15/2009 treten rückwirkend mit 1. November 2008 in Kraft.
+(21) § 67 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 tritt rückwirkend mit 1. Jänner 2005 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
