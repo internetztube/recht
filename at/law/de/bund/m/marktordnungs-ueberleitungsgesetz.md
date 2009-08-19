@@ -13,7 +13,7 @@ language_status: "official"
 # Marktordnungs-Überleitungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40098792","since":"2008-06-05","amended_by":"BGBl. I Nr. 72/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40109946","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Weitergeltung von Verordnungen**
 § 1. (1) Soweit nicht im Nachstehenden angeführte, auf Grund des Abschnitts F des MOG (Marktordnungsgesetz 1985 – MOG, BGBl. Nr. 210) erlassene Verordnungen als Bundesgesetz in Geltung bleiben, werden alle auf Grund des Abschnitts F des MOG erlassenen Verordnungen aufgehoben.
@@ -37,7 +37,7 @@ language_status: "official"
 - 17. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
 - 18. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
 - 19. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 20. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über eine auf ein geographisches Informationssystem gestützte Flächenidentifizierung (INVEKOS-GIS-Verordnung), BGBl. II Nr. 335/2004,
+- 20. (Anm.: aufgehoben durch BGBl. I Nr. 86/2009)
 - 21. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
 - 22. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
 - 23. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer Beihilfe für die Erzeugung von Trockenfutter (Trockenfutterbeihilfe-Verordnung 2005), BGBl. II Nr. 127,
@@ -83,10 +83,7 @@ Diese Bestimmungen sind weiterhin auf jene in Betracht kommenden Maßnahmen anwe
 - 8. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Einfuhr von Hanf aus Drittstaaten, BGBl. II Nr. 179/2002 und
 - 9. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Durchführung der Intervention von Getreide (Getreide-Interventionsverordnung 2004), BGBl. II Nr. 412, in der Fassung BGBl. II Nr. 50/2006.
 Diese Bestimmungen sind weiterhin auf Sachverhalte anwendbar, die sich bis zum 31. August 2008 verwirklicht haben.
-(8) Bis zur Erlassung von ihren Gegenstand regelnden, auf Grund des Vermarktungsnormengesetzes erlassenen Verordnungen bleiben als Bundesgesetz in Geltung:
-- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Kontrolle von Vermarktungsnormen für Fischereierzeugnisse und zulässige Mindestgrößen für Fische, BGBl. II Nr. 113/2000 in der Fassung BGBl. II Nr. 177/2002,
-- 2. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Kontrolle der Verbraucherinformationen bei Erzeugnissen der Fischerei und Aquakultur, BGBl. II Nr. 153/2002 und
-- 3. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über besondere Vermarktungsvorschriften für Olivenöl, BGBl. II Nr. 467/2002 in der Fassung BGBl. II Nr. 531/2003.
+(8) Die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über eine auf ein geographisches Informationssystem gestützte Flächenidentifizierung (INVEKOS-GIS-Verordnung), BGBl. II Nr. 335/2004, bleibt bis 31. Juli 2009 als Bundesgesetz in Geltung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40089442","since":"2007-07-01"} -->
