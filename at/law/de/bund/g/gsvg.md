@@ -4758,6 +4758,17 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 2. im § 145 Abs. 6 in der am 30. September 2000 in Geltung gestandenen Fassung der Ausdruck „1 412,41 €“ jeweils durch den Ausdruck „1 415,14 €“.
 (2) Die in Abs. 1 Z 1 und 2 jeweils zweitgenannten Beträge sind erstmals ab 1. Jänner 2010 mit dem Anpassungsfaktor (§ 47) zu vervielfachen.
 
+## § 326
+<!-- {"label":"§ 326","id":"NOR40110433","since":"2009-08-19","amended_by":"BGBl. I Nr. 83/2009"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 83/2009 (34. Novelle)**
+§ 326. (1) Es treten in Kraft:
+- 1. mit 1. August 2009 die §§ 4 Abs. 1 Z 7 und 8, 8 Abs. 1 lit. c, 12 Abs. 4 lit. c, 26a, 28 Abs. 1, 33 Abs. 9, 35 Abs. 3, 40a Abs. 2, 44 Abs. 2 Z 2, 59, 116 Abs. 1 Z 3, 129 Abs. 4 lit. b, 143 Abs. 1, 164 Abs 4, 207 Abs. 2, 219 Abs. 2a, 229a Abs. 1 sowie 229d Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009;
+- 2. rückwirkend mit 1. Jänner 2009 § 149 Abs. 4 lit. o und p in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009;
+- 3. rückwirkend mit 18. April 2008 § 127b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009;
+- 4. rückwirkend mit 1. Jänner 2005 § 3 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009.
+(2) Die §§ 33 Abs. 10 und 151 Abs. 5 treten mit Ablauf des 31. Juli 2009 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
