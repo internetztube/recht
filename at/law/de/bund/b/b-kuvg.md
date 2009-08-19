@@ -2606,6 +2606,14 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 
 § 219. Die Anpassung der Bemessungsgrundlage für das Jahr 2009 ist rückwirkend mit 1. November 2008 vorzunehmen.
 
+## § 220
+<!-- {"label":"§ 220","id":"NOR40110468","since":"2009-08-19","amended_by":"BGBl. I Nr. 83/2009"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 83/2009 (35. Novelle)**
+§ 220. Es treten in Kraft:
+- 1. mit 1. August 2009 § 145 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009;
+- 2. rückwirkend mit 1. Oktober 2008 die §§ 1 Abs. 1 Z 18, 22 und 23 sowie Abs. 2 Z 2, 5 Abs. 1 Z 4, 6 Abs. 1 Z 3, 13 Abs. 2 Z 3 und 4, 19 Abs. 1 Z 7 und 8, 26 Abs. 1 Z 5 und 6, 30a, 84 Abs. 1 sowie die Überschriften zu Abschnitt VI des Ersten Teiles und zum 3. Unterabschnitt des Abschnittes II des Zweiten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009.
+
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40106827","since":"2009-07-16","amended_by":"BGBl. I Nr. 61/2009"} -->
 
