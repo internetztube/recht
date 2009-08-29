@@ -220,7 +220,7 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 <!-- {"label":"§ 4","id":"NOR40109659","since":"2009-08-29","amended_by":"BGBl. II Nr. 274/2009"} -->
 
 **Kostenbeitrag**
-§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C oder D oder die Unterklasse C1 gemäß § 20 Abs. 4 oder § 21 Abs. 2 hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 10 Euro an die Behörde zu leisten.
+§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C oder D oder die Unterklasse C1 gemäß § 20 Abs. 4 oder § 21 Abs. 2 hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 11 Euro an die Behörde zu leisten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40075652","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
