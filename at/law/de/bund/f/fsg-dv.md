@@ -217,7 +217,7 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40075651","since":"2006-03-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40109659","since":"2009-08-29","amended_by":"BGBl. II Nr. 274/2009"} -->
 
 **Kostenbeitrag**
 § 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C oder D oder die Unterklasse C1 gemäß § 20 Abs. 4 oder § 21 Abs. 2 hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 10 Euro an die Behörde zu leisten.
@@ -519,12 +519,12 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 - 4. bei Delikten gemäß § 30a Abs. 2 Z 8 FSG eine Nachschulung gemäß § 4a FSG-NV.
 (2) Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in unterschiedlichen Ziffern gemäß Abs. 1 enthalten sind, so hat die Behörde die besondere Maßnahme nach dem Delikt anzuordnen, welches in Abs. 1 unter der niedrigeren Ziffer genannt ist. Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in derselben Ziffer gemäß Abs. 1 enthalten sind und jeweils unterschiedliche Maßnahmen nach sich ziehen würden, so richtet sich die Maßnahme nach dem später begangenen Delikt.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40101699","since":"2008-09-19","amended_by":"BGBl. II Nr. 325/2008"} -->
+## § 16
+<!-- {"label":"§ 16","id":"NOR40109663","since":"2009-08-29","amended_by":"BGBl. II Nr. 274/2009"} -->
 
-**7. Abschnitt**
+**VIII. Abschnitt**
 **Inkrafttreten**
-§ 14. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
+§ 16. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten die §§ 28b, 29 und 35a einschließlich der Anlagen 6 und 6a der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
 (3) Formblätter gemäß Anlage 2, die nicht der Fassung BGBl. II Nr. 88/2000 entsprechen, dürfen bis 30. Juni 2000 weiter verwendet werden.
 (4) §§ 13a bis 13d treten mit 1. Jänner 2003 in Kraft.
@@ -534,6 +534,7 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 - 2. § 8 Abs. 4, § 9 Abs. 2 in der Fassung BGBl. II Nr. 66/2006 mit 1. Oktober 2006.
 Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BGBl. II Nr. 66/2006 entsprechen, sind weiterhin gültig.
 (7) § 2 Abs. 4, § 13a Abs. 1, 2, 2a und 3 in der Fassung BGBl. II Nr. 325/2008 treten mit 1. November 2008 in Kraft.
+(8) § 13e Abs. 4 und 5, § 13f Abs. 1 und die §§ 14 und 15 in der Fassung BGBl. II Nr. 274/2009 treten mit 1. September 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40075659","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
