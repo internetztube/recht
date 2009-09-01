@@ -169,15 +169,23 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40093928","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 20a","id":"NOR40110144","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Korruptionsstaatsanwaltschaft (KStA)**
-§ 20a. (1) Die KStA ist bundesweit für die Leitung des Ermittlungsverfahren, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie zur Erhebung der öffentlichen Anklage und deren Vertretung im Hauptverfahren sowie im Verfahren vor dem Oberlandesgericht wegen folgender, nicht der Zuständigkeit des Bezirksgerichts (§ 30) unterliegenden strafbaren Handlungen zuständig:
-- 1. Strafbare Verletzungen der Amtspflicht und verwandte strafbare Handlungen gemäß dem 22. Abschnitt des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974,
-- 2. Untreue unter Ausnützung einer Amtsstellung (§ 313 StGB), Geschenkannahme durch Machthaber sowie Förderungsmissbrauch gemäß §§ 153 bis 153b StGB,
-- 3. Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren gemäß § 168b StGB,
-- 4. Geschenkannahme durch Bedienstete oder Beauftragte gemäß § 168c Abs. 2 StGB,
-- 5. Geldwäscherei gemäß § 165 StGB, soweit die Vermögensbestandteile aus einem in Z 1, Z 2 oder Z 4 genannten Verbrechen oder Vergehen herrühren, kriminelle Vereinigung oder kriminelle Organisation gemäß §§ 278 und 278a StGB, soweit die Vereinigung oder Organisation auf die Begehung der in Z 1, Z 2 oder Z 4 genannten Verbrechen oder Vergehen ausgerichtet ist.
+§ 20a. (1) Der KStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
+- 1. Missbrauch der Amtsgewalt (§ 302 StGB),
+- 2. Bestechlichkeit (§ 304 StGB),
+- 3. Vorteilsannahme (§ 305 StGB),
+- 4. Vorbereitung der Bestechlichkeit (§ 306 StGB),
+- 5. Bestechung (§ 307 StGB),
+- 6. Vorteilszuwendung (§ 307a StGB),
+- 7. Vorbereitung der Bestechung oder der Vorteilsannahme (§ 307b StGB),
+- 8. Verbotene Intervention (§ 308 StGB),
+- 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 2 zweiter Fall, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
+- 10. Geschenkannahme durch Machthaber (§ 153a StGB),
+- 11. Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und Schwerer Betrug (§ 147 StGB) sowie Gewerbsmäßiger Betrug (§ 148 StGB) auf Grund einer solchen Absprache,
+- 12. Geschenkannahme durch Bedienstete oder Beauftragte (§ 168c Abs. 2 StGB),
+- 13. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einem in Z 1 bis Z 9, Z 11 zweiter und dritter Fall und Z 12 genannten Vergehen oder Verbrechen herrühren, Kriminelle Vereinigung oder Kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung der in Z 1 bis Z 9 und Z 11 zweiter und dritter Fall genannten Vergehen oder Verbrechen ausgerichtet ist.
 (2) § 313 StGB begründet nur dann eine Zuständigkeit der KStA, wenn durch dessen Anwendung die Zuständigkeit des Landesgerichts als Geschworenen- oder Schöffengericht begründet wäre.
 (3) Die KStA ist auch für das Verfahren wegen Rechtshilfe oder strafrechtlicher Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie mit den Justizbehörden der Mitgliedstaaten der Europäischen Union in den im Abs. 1 genannten Fällen zuständig. Sie ist zentrale nationale Verbindungsstelle gegenüber OLAF und Eurojust, soweit Verfahren wegen der in Abs. 1 genannten Straftaten betroffen sind.
 
@@ -238,12 +246,12 @@ language_status: "official"
 § 28. Die Oberstaatsanwaltschaft kann von Amts wegen oder auf Antrag aus Gründen der öffentlichen Sicherheit oder aus anderen wichtigen Gründen ein Verfahren der zuständigen Staatsanwaltschaft abnehmen und innerhalb ihres Sprengels einer anderen Staatsanwaltschaft übertragen. Ein solcher wichtiger Grund kann auch dann vorliegen, wenn das Verfahren erster Instanz gegen ein Organ derselben Staatsanwaltschaft oder gegen einen Richter eines Gerichts, in dessen Sprengel die Staatsanwaltschaft ihren Sitz hat, oder gegen ein Organ der Sicherheitsbehörde oder Sicherheitsdienststelle im örtlichen Zuständigkeitsbereich der Staatsanwaltschaft zu führen ist. Unterstehen die Staatsanwaltschaften verschiedenen Oberstaatsanwaltschaften, so kommt diese Befugnis der Generalprokuratur zu. Gleiches gilt für den Fall eines Zuständigkeitskonflikts. § 39 Abs. 2 gilt sinngemäß.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40105148","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 28a","id":"NOR40110146","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Zusammenhang und Zuständigkeitskonflikt bei Verfahren der KStA**
-§ 28a. (1) Die KStA hat in den Fällen des Zusammenhangs gemäß den §§ 26 und 27 vorzugehen. Die Zuständigkeit einer anderen Staatsanwaltschaft für das Ermittlungsverfahren auf Grund eines Zusammenhangs mit einer Straftat, für die das Landesgericht als Geschworenen- oder Schöffengericht im Hauptverfahren zuständig wäre (§ 26 Abs. 2), wird auch im Fall eines Verdachts einer im § 20a Abs. 1 erwähnten Tat nicht durchbrochen. Im Übrigen hat die Staatsanwaltschaft, die zuerst von einer Straftat im Sinne des § 20a Abs. 1 Kenntnis erlangt, die keinen Aufschub duldenden Anordnungen zu treffen und das Verfahren an die KStA abzutreten.
+§ 28a. (1) Die KStA hat in den Fällen des Zusammenhangs gemäß den §§ 26 und 27 vorzugehen. Wäre nach der in § 26 Abs. 2 enthaltenen Rangfolge eine andere Staatsanwaltschaft zuständig, so kann die KStA das Verfahren gegen die Beschuldigten oder wegen der Straftaten, für die im Hauptverfahren ein Gericht höherer Ordnung zuständig wäre, trennen und der danach zuständigen Staatsanwaltschaft abtreten; darüber hinaus kann die KStA auf diese Weise vorgehen, wenn das Verfahren wegen die Zuständigkeit der KStA begründenden Straftaten beendet wird. Im Übrigen hat die Staatsanwaltschaft, die zuerst von einer Straftat im Sinne des § 20a Abs. 1 Kenntnis erlangt, die keinen Aufschub duldenden Anordnungen zu treffen und das Verfahren an die KStA abzutreten.
 (2) Die KStA kann das Verfahren an die sonst nach den Bestimmungen der §§ 25 und 26 zuständige Staatsanwaltschaft übertragen, wenn an der Strafverfolgung ein besonderes öffentliches Interesse wegen der Bedeutung der Straftat oder der Person des Angeklagten nicht besteht. Die Staatsanwaltschaft, an die das Verfahren übertragen wird, kann ihre Zuständigkeit nicht ablehnen, es sei denn, dass einer der in §§ 25 Abs. 5 und 6 oder 26 geregelten Fälle hervorkommt. Die Staatsanwaltschaft, an die das Verfahren übertragen wurde, hat der KStA auf deren Ersuchen über den Ausgang des Strafverfahrens zu berichten.
-(3) Die Generalprokuratur hat für den Fall eines Zuständigkeitskonflikts zwischen KStA und anderen Staatsanwaltschaften gemäß § 28 zu entscheiden, welchen von ihnen nach den vorstehenden Absätzen die Zuständigkeit zukommt.
+(3) Die Generalprokuratur hat für den Fall eines Zuständigkeitskonflikts zwischen KStA und anderen Staatsanwaltschaften gemäß § 28 zu entscheiden, welchen von ihnen nach den vorstehenden Absätzen die Zuständigkeit zukommt. Gleiches gilt für den Fall, dass die KStA als zuständige Staatsanwaltschaft bestimmt oder ihr ein Verfahren abgenommen werden soll.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40105970","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -258,19 +266,20 @@ language_status: "official"
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40092917","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40110147","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
 - 1. des Vergehens der Nötigung (§ 105 StGB),
 - 2. des Vergehens der gefährlichen Drohung (§ 107 StGB),
 - 3. des Vergehens der beharrlichen Verfolgung (§ 107a StGB),
+- 3a. des Vergehens der Geschenkannahme durch Machthaber (§ 153a StGB),
 - 4. des Vergehens der grob fahrlässigen Beeinträchtigung von Gläubigerinteressen (§ 159 StGB),
 - 5. des Vergehens des fahrlässigen unerlaubten Umganges mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen (§ 177c StGB),
 - 6. des Vergehens der fahrlässigen Beeinträchtigung der Umwelt (§ 181 StGB),
 - 7. des Vergehens des fahrlässigen umweltgefährdenden Behandelns von Abfällen (§ 181c StGB),
 - 8. des Vergehens des grob fahrlässigen umweltgefährdenden Betreibens von Anlagen (§ 181e StGB),
-- 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall StGB) und
+- 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB) und
 - 10. der Vergehen, für die auf Grund besonderer Bestimmungen das Landesgericht zuständig ist.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
@@ -356,11 +365,11 @@ language_status: "official"
 (2) Im Übrigen entscheiden die Gerichte mit Beschluss (§ 86), soweit sie nicht bloß eine auf den Fortgang des Verfahrens oder die Bekanntmachung einer gerichtlichen Entscheidung gerichtete Verfügung erlassen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40050495","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40110148","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Örtliche Zuständigkeit**
 § 36. (1) Im Ermittlungsverfahren obliegen gerichtliche Entscheidungen und Beweisaufnahmen dem Landesgericht, an dessen Sitz sich die Staatsanwaltschaft befindet, die das Verfahren führt.
-(2) Im Falle der Abtretung eines Verfahrens hat über offene Anträge, Einsprüche und Beschwerden das vor der Abtretung zuständige Gericht, über einen Antrag auf Fortführung (§ 195) das Oberlandesgericht zu entscheiden, in dessen Sprengel sich die Staatsanwaltschaft befindet, die das Verfahren eingestellt hat.
+(2) Im Fall der Abtretung eines Verfahrens hat über offene Anträge, Einsprüche und Beschwerden das vor der Abtretung zuständige Gericht zu entscheiden.
 (3) Für das Hauptverfahren ist das Gericht zuständig, in dessen Sprengel die Straftat ausgeführt wurde oder ausgeführt werden sollte. Liegt dieser Ort im Ausland oder kann er nicht festgestellt werden, so ist der Ort maßgebend, an dem der Erfolg eingetreten ist oder eintreten hätte sollen, fehlt es an einem solchen, der Ort, an dem der Beschuldigte seinen Wohnsitz oder Aufenthalt hat oder zuletzt hatte, in Ermangelung eines solchen der Ort, an dem er betreten wurde. Kann auch dadurch eine örtliche Zuständigkeit nicht bestimmt werden, so ist das Gericht zuständig, an dessen Sitz sich die Staatsanwaltschaft befindet, die Anklage einbringt. Sonderzuständigkeiten bleiben unberührt.
 (4) Ein Gericht bleibt auch dann für das Hauptverfahren örtlich zuständig, wenn es ein Verfahren gegen einen Angeklagten oder wegen einer Straftat ausscheidet, es sei denn, dass ein Gericht mit Sonderzuständigkeit ein Verfahren wegen einer allgemeinen strafbaren Handlung oder ein Landesgericht eine Strafsache ausscheidet, für deren Verhandlung und Entscheidung das Bezirksgericht zuständig ist.
 (5) Wenn sich zum Zeitpunkt der Einbringung der Anklage ein Angeklagter in Untersuchungshaft befindet und die Verhandlung und Entscheidung der Strafsache dem Bezirksgericht zusteht, ist das Bezirksgericht örtlich zuständig, an dessen Sitz sich die Staatsanwaltschaft befindet, die nach den §§ 25 bis 28 für das Ermittlungsverfahren zuständig war. Wird der Angeklagte nach diesem Zeitpunkt freigelassen, so ändert dies die Zuständigkeit nicht.
@@ -1007,11 +1016,11 @@ language_status: "official"
 (4) Mit jedem Bericht sind der Staatsanwaltschaft, soweit dies noch nicht geschehen ist, alle für die Beurteilung der Sach- und Rechtslage erforderlichen kriminalpolizeilichen Akten zu übermitteln oder auf elektronischem Weg zugänglich zu machen.
 
 ## § 100a
-<!-- {"label":"§ 100a","id":"NOR40093933","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 100a","id":"NOR40110149","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Berichte an die Korruptionsstaatsanwaltschaft**
 § 100a. (1) Die Kriminalpolizei hat der KStA über jeden Verdacht einer im § 20a Abs. 1 erwähnten Straftat gemäß § 100 Abs. 2 Z 1 zu berichten.
-(2) Die KStA kann aus Zweckmäßigkeitsgründen und zur Vermeidung von Verzögerungen andere Staatsanwaltschaften um Durchführung einzelner Ermittlungs- oder sonstiger Amtshandlungen ersuchen. Diese sind verpflichtet, die KStA in vollem Umfang zu unterstützen und Hilfe bei der Strafverfolgung zu leisten.
+(2) Die KStA kann aus Zweckmäßigkeitsgründen und zur Vermeidung von Verzögerungen andere Staatsanwaltschaften um Durchführung einzelner Ermittlungs- oder sonstiger Amtshandlungen ersuchen. Diese haben solchen Ersuchen der KStA zu entsprechen und im Übrigen die KStA in vollem Umfang, insbesondere auch durch Zuweisung entsprechend ausgestatteter Arbeitsplätze und des notwendigen Kanzlei- und Schreibdienstes für die Dauer vor Ort erforderlicher Amtshandlungen zu unterstützen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40050560","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

@@ -464,10 +464,10 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 (4) Die Entscheidung, daß die Überstellung des Rechtsbrechers in die Anstalt für gefährliche Rückfallstäter nicht mehr notwendig ist (§ 24 Abs. 2), steht einer bedingten Entlassung aus der Anstalt für gefährliche Rückfallstäter gleich.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40105129","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 48","id":"NOR40110118","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Probezeiten**
-§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Erweist sich die Fortsetzung einer Behandlung im Sinne von § 51 Abs. 3, zu der sich der Verurteilte bereit erklärt hat, als notwendig, um eine bedingte Entlassung rechtfertigen zu können (§ 46 Abs. 4), so ist die Probezeit mit mindestens einem und höchstens fünf Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre oder erfolgt die bedingte Entlassung aus einer Freiheitsstrafe wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung von mehr als einem Jahr, so beträgt die Probezeit fünf Jahre.
+§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Erweist sich die Fortsetzung einer Behandlung im Sinne von § 51 Abs. 3, zu der sich der Verurteilte bereit erklärt hat, als notwendig, um eine bedingte Entlassung rechtfertigen zu können (§ 46 Abs. 4), so ist die Probezeit mit mindestens einem und höchstens fünf Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre oder erfolgt die bedingte Entlassung aus einer Freiheitsstrafe wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung von mehr als einem Jahr, so beträgt die Probezeit fünf Jahre. Bei der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe beträgt die Probezeit 10 Jahre.
 (2) Die Probezeit bei der Entlassung aus einer Anstalt für geistig abnorme Rechtsbrecher und aus einer Anstalt für gefährliche Rückfallstäter beträgt zehn Jahre, ist die der Unterbringung zugrunde liegende strafbare Handlung aber mit keiner strengeren Strafe als einer Freiheitsstrafe von zehn Jahren bedroht, nur fünf Jahre. Bei der Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist die Probezeit mindestens mit einem und höchstens mit fünf Jahren zu bestimmen.
 (3) Wird die bedingte Nachsicht des Strafrestes oder die bedingte Entlassung aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nicht widerrufen, so ist sie für endgültig zu erklären. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt oder die vorbeugende Maßnahme vollzogen ist, sind in einem solchen Fall ab der bedingten Entlassung aus der Strafe oder aus der vorbeugenden Maßnahme zu berechnen.
 
@@ -648,36 +648,35 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40093643","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 64","id":"NOR40110119","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-**Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze**
-**des Tatorts bestraft werden**
-§ 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
-- 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
-- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
-- 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), grenzüberschreitender Prostitutionshandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. schwerer sexueller Mißbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen nach § 207b Abs. 2 und 3 und Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
-- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
-- 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
+**Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
+§64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
+- 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§124), Hochverrat (§242), Vorbereitung eines Hochverrats (§244), staatsfeindliche Verbindungen (§246), Angriffe auf oberste Staatsorgane (§§249 bis 251), Landesverrat (§§252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§259 und 260);
+- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Abs. 1 Z 4) oder österreichischen Amtsträger (§ 74 Abs. 1 Z 4a) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter oder österreichischer Amtsträger begeht.
+- 3. falsche Beweisaussage (§288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
+- 4. erpresserische Entführung (§102), Überlieferung an eine ausländische Macht (§103), Sklavenhandel (§104), Menschenhandel (§104a), grenzüberschreitender Prostitutionshandel (§217), Geldfälschung (§232), die nach §232 strafbare Fälschung besonders geschützter Wertpapiere (§237), kriminelle Organisation (§278a) und die nach den §§28a, 31a sowie 32 Abs.3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4a. schwerer sexueller Mißbrauch von Unmündigen (§206), sexueller Missbrauch von Unmündigen (§207), pornographische Darstellungen Minderjähriger nach §207a Abs.1 und 2, sexueller Missbrauch von Jugendlichen nach §207b Abs.2 und 3 und Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§215a), wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
+- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr.258/1970, die Atomwaffenstaat ist, begangen worden ist;
+- 5. Luftpiraterie (§185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§186), wenn
   - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
   - b) das Luftfahrzeug in Österreich landet und der Täter sich noch an Bord befindet,
   - c) das Luftfahrzeug ohne Besatzung an jemanden vermietet ist, der seinen Geschäftssitz oder in Ermangelung eines solchen Sitzes seinen ständigen Aufenthalt in Österreich hat, oder
   - d) sich der Täter in Österreich aufhält und nicht ausgeliefert werden kann;
 - 6. sonstige strafbare Handlungen, zu deren Verfolgung Österreich, auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
-- 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§ 165) in bezug auf eine im Inland begangene Tat;
-- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, wenn
+- 8. Beteiligung (§12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§164) und Geldwäscherei (§165) in bezug auf eine im Inland begangene Tat;
+- 9. terroristische Vereinigung (§278b) und terroristische Straftaten (§278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§128 bis 131, 144 und 145 sowie 223 und 224, wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt,
   - b) der Täter seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,
   - c) die Tat zugunsten einer juristischen Person mit Sitz in Österreich begangen wurde,
   - d) die Tat gegen den Nationalrat, den Bundesrat, die Bundesversammlung, die Bundesregierung, einen Landtag, eine Landesregierung, den Verfassungsgerichtshof, den Verwaltungsgerichtshof, den Obersten Gerichtshof, sonst ein Gericht oder eine Behörde oder gegen die Bevölkerung der Republik Österreich begangen wurde,
   - e) die Tat gegen ein Organ der Europäischen Union oder eine gemäß den Verträgen zur Gründung der Europäischen Gemeinschaften oder dem Vertrag über die Europäische Union geschaffene Einrichtung mit Sitz in der Republik Österreich begangen wurde oder
   - f) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
-- 10. Terrorismusfinanzierung (§ 278d), wenn
+- 10. Terrorismusfinanzierung (§278d), wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt oder
   - b) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann.
-(2) Können die im Abs. 1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
+(2) Können die im Abs.1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12029608","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -754,7 +753,7 @@ in allen übrigen Fällen.
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40093644","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 74","id":"NOR40110120","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Andere Begriffsbestimmungen**
 § 74. (1) Im Sinn dieses Bundesgesetzes ist
@@ -762,7 +761,11 @@ in allen übrigen Fällen.
 - 2. (Anm.: aufgehoben durch BGBl. I Nr. 19/2001)
 - 3. minderjährig: wer das achtzehnte Lebensjahr noch nicht vollendet hat;
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist; als Beamter gilt auch, wer nach einem anderen Bundesgesetz oder auf Grund einer zwischenstaatlichen Vereinbarung bei einem Einsatz im Inland einem österreichischen Beamten gleichgestellt ist;
-- 4a. Amtsträger: jeder, der für Österreich, für einen anderen Staat oder für eine internationale Organisation ein Amt in der Gesetzgebung, Verwaltung oder Justiz innehat oder sonst mit öffentlichen Aufgaben, einschließlich in öffentlichen Untenehmen, betraut ist mit Ausnahme von Mitgliedern inländischer verfassungsmäßiger Vertretungskörper;
+- 4a. Amtsträger: jeder, der
+  - a. Mitglied eines inländischen verfassungsmäßigen Vertretungskörpers ist, soweit er in einer Wahl oder Abstimmung seine Stimme abgibt oder sonst in Ausübung der in den Vorschriften über dessen Geschäftsordnung festgelegten Pflichten eine Handlung vornimmt oder unterlässt,
+  - b. für den Bund, ein Bundesland, einen Gemeindeverband, eine Gemeinde, für einen Sozialversicherungsträger oder deren Hauptverband, für einen anderen Staat oder für eine internationale Organisation Aufgaben der Gesetzgebung, Verwaltung oder Justiz als deren Organ oder Dienstnehmer wahrnimmt, mit Ausnahme der in lit. a genannten Amtsträger in Erfüllung ihrer Aufgaben,
+  - c. sonst im Namen der in lit. b genannten Körperschaften befugt ist, in Vollziehung der Gesetze Amtsgeschäfte vorzunehmen, oder
+  - d. als Organ eines Rechtsträgers oder aufgrund eines Dienstverhältnisses zu einem Rechtsträger tätig ist, der der Kontrolle durch den Rechnungshof, dem Rechnungshof gleichartige Einrichtungen der Länder oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt und weit überwiegend Leistungen für die Verwaltung der in lit. b genannten Körperschaften erbringt.
 - 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Europäischen Parlaments, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
 - 4c. Schiedsrichter: jeder Entscheidungsträger eines Schiedsgerichtes im Sinne der §§ 577 ff ZPO mit Sitz im Inland oder noch nicht bestimmtem Sitz (österreichischer Schiedsrichter) oder mit Sitz im Ausland;
 - 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
@@ -772,6 +775,7 @@ in allen übrigen Fällen.
 - 9. Prostitution: die Vornahme geschlechtlicher Handlungen oder die Duldung geschlechtlicher Handlungen am eigenen Körper gegen Entgelt in der Absicht, sich oder einem Dritten durch die wiederkehrende Vornahme oder Duldung eine fortlaufende Einnahme zu verschaffen;
 - 10. unbares Zahlungsmittel: jedes personengebundene oder übertragbare körperliche Zahlungsmittel, das den Aussteller erkennen lässt, durch Codierung, Ausgestaltung oder Unterschrift gegen Fälschung oder missbräuchliche Verwendung geschützt ist und im Rechtsverkehr bargeldvertretende Funktion hat oder der Ausgabe von Bargeld dient.
 (2) Im Sinne dieses Bundesgesetzes sind Daten sowohl personenbezogene und nicht personenbezogene Daten als auch Programme.
+(3) Unter leitenden Angestellten sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluss zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12029618","since":"1975-01-01"} -->
@@ -1510,11 +1514,11 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 § 153a. Wer für die Ausübung der ihm durch Gesetz, behördlichen Auftrag oder Rechtsgeschäft eingeräumten Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, einen nicht bloß geringfügigen Vermögensvorteil angenommen hat und pflichtwidrig nicht abführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 153b
-<!-- {"label":"§ 153b","id":"NOR40093650","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 153b","id":"NOR40110122","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Förderungsmißbrauch**
 § 153b. (1) Wer eine ihm gewährte Förderung mißbräuchlich zu anderen Zwecken als zu jenen verwendet, zu denen sie gewährt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Nach Abs. 1 ist auch zu bestrafen, wer die Tat als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, der die Förderung gewährt wurde, oder zwar ohne Einverständnis mit demjenigen, dem die Förderung gewährt wurde, aber als dessen leitender Angestellter (§ 306a) begeht.
+(2) Nach Abs. 1 ist auch zu bestrafen, wer die Tat als leitender Angestellter (§ 74 Abs. 3) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, der die Förderung gewährt wurde, oder zwar ohne Einverständnis mit demjenigen, dem die Förderung gewährt wurde, aber als dessen leitender Angestellter (§ 74 Abs. 3) begeht.
 (3) Wer die Tat in bezug auf einen 3 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (4) Wer die Tat in bezug auf einen 50 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (5) Eine Förderung ist eine Zuwendung, die zur Verfolgung öffentlicher Interessen aus öffentlichen Haushalten gewährt wird und für die keine angemessene geldwerte Gegenleistung erbracht wird; ausgenommen sind Zuwendungen mit Sozialleistungscharakter und Zuschüsse nach § 12 des Finanz-Verfassungsgesetzes 1948. Öffentliche Haushalte sind die Haushalte der Gebietskörperschaften, anderer Personen des öffentlichen Rechts, mit Ausnahme der Kirchen und Religionsgesellschaften, sowie der Gesamthaushaltsplan der Europäischen Gemeinschaften und die Haushalte, die von den Europäischen Gemeinschaften oder in deren Auftrag verwaltet werden.
@@ -1531,15 +1535,15 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Strafbarkeit lebt wieder auf, wenn der Täter seine nach Abs. 3 Z 2 eingegangene Verpflichtung nicht einhält.
 
 ## § 153d
-<!-- {"label":"§ 153d","id":"NOR40093651","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 153d","id":"NOR40110123","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Betrügerisches Vorenthalten von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz**
 § 153d. (1) Wer als Dienstgeber Beiträge zur Sozialversicherung dem berechtigten Versicherungsträger oder Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz der Bauarbeiter-Urlaubs- und Abfertigungskasse betrügerisch vorenthält, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Betrügerisch handelt, wer schon die Anmeldung zur Sozialversicherung oder die Meldung bei der Bauarbeiter-Urlaubs- und Abfertigungskasse mit dem Vorsatz vorgenommen hat, keine ausreichenden Beiträge oder Zuschläge zu leisten.
 (2) Wer Beiträge oder Zuschläge in einem 50 000 Euro übersteigenden Ausmaß vorenthält, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(3) Nach Abs. 1 und 2 ist gleich einem Dienstgeber zu bestrafen, wer die Tat als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, oder zwar ohne Einverständnis mit dem Dienstgeber, aber als dessen leitender Angestellter (§ 306a) begeht.
+(3) Nach Abs. 1 und 2 ist gleich einem Dienstgeber zu bestrafen, wer die Tat als leitender Angestellter (§ 74 Abs. 3) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, oder zwar ohne Einverständnis mit dem Dienstgeber, aber als dessen leitender Angestellter (§ 74 Abs. 3) begeht.
 
 ## § 153e
-<!-- {"label":"§ 153e","id":"NOR40093652","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 153e","id":"NOR40110124","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Organisierte Schwarzarbeit**
 § 153e. (1) Wer gewerbsmäßig
@@ -1547,7 +1551,7 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 - 2. eine größere Zahl illegal erwerbstätiger Personen (Z 1) beschäftigt oder mit der selbstständigen Durchführung von Arbeiten beauftragt oder
 - 3. in einer Verbindung einer größeren Zahl illegal erwerbstätiger Personen (Z 1) führend tätig ist,
 ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Nach Abs. 1 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 306a StGB) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht.
+(2) Nach Abs. 1 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 74 Abs. 3) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12029700","since":"1975-01-01"} -->
@@ -1615,12 +1619,11 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso sind eine zur Geschäftsaufsicht bestellte Person, der Ausgleichsverwalter, ein Mitglied des Beirats im Ausgleichsverfahren, der Masseverwalter und ein Mitglied des Gläubigerausschusses im Konkurs zu bestrafen, die für sich oder einen Dritten zum Nachteil der Gläubiger einen ihnen nicht gebührenden Vermögensvorteil annehmen oder sich versprechen lassen.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40093653","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 161","id":"NOR40110125","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-**Gemeinsame Bestimmungen über die Verantwortlichkeit leitender**
-**Angestellter**
-§ 161. (1) Nach den §§ 156, 158, 159 und 162 ist gleich einem Schuldner, nach § 160 gleich einem Gläubiger zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht. Ebenso ist nach den genannten Bestimmungen zu bestrafen, wer zwar ohne Einverständnis mit dem Schuldner oder Gläubiger, aber als dessen leitender Angestellter (§ 306a) handelt.
-(2) Nach § 160 Abs. 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 306a) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht, der eine der dort bezeichneten Aufgaben übertragen worden ist.
+**Gemeinsame Bestimmungen über die Verantwortlichkeit leitender Angestellter**
+§ 161. (1) Nach den §§ 156, 158, 159 und 162 ist gleich einem Schuldner, nach § 160 gleich einem Gläubiger zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 74 Abs. 3) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht. Ebenso ist nach den genannten Bestimmungen zu bestrafen, wer zwar ohne Einverständnis mit dem Schuldner oder Gläubiger, aber als dessen leitender Angestellter (§ 74 Abs. 3) handelt.
+(2) Nach § 160 Abs. 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 74 Abs. 3) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht, der eine der dort bezeichneten Aufgaben übertragen worden ist.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR40059233","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -1706,12 +1709,12 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig verhindert, dass der Auftraggeber das Angebot annimmt oder dieser seine Leistung erbringt. Wird ohne Zutun des Täters das Angebot nicht angenommen oder die Leistung des Auftraggebers nicht erbracht, so wird er straflos, wenn er sich freiwillig und ernsthaft bemüht, die Annahme des Angebots oder das Erbringen der Leistung zu verhindern.
 
 ## § 168c
-<!-- {"label":"§ 168c","id":"NOR40093655","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 168c","id":"NOR40110126","since":"2009-09-01"} -->
 
 **Geschenkannahme durch Bedienstete oder Beauftragte**
 § 168c. (1) Ein Bediensteter oder Beauftragter eines Unternehmens, der im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Übersteigt der Wert des Vorteils 5 000 Euro, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(3) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen lässt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, dass die Tat gewerbsmäßig begangen wird.
+(2) Übersteigt der Wert des Vorteils 3.000 Euro, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2009)
 
 ## § 168d
 <!-- {"label":"§ 168d","id":"NOR40093656","since":"2008-01-01"} -->
@@ -2998,54 +3001,61 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 § 303. Ein Beamter, der fahrlässig durch eine gesetzwidrige Beeinträchtigung oder Entziehung der persönlichen Freiheit oder durch eine gesetzwidrige Hausdurchsuchung einen anderen an seinen Rechten schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR40093660","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 304","id":"NOR40110127","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-**Geschenkannahme durch Amtsträger oder Schiedsrichter**
-§ 304. (1) Ein Amtsträger oder Schiedsrichter, der für eine Handlung oder Unterlassung im Zusammenhang mit seiner Amtsführung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ein österreichischer Amtsträger oder Schiedsrichter, ein Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder ein Gemeinschaftsbeamter, der außer dem Fall des Abs. 1 im Hinblick auf seine Amtsführung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(3) Übersteigt der Wert des Vorteils 3 000 Euro, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe bis zu fünf Jahren und im Fall des Abs. 2 mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(4) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 2 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
+**Bestechlichkeit**
+§ 304. (1) Ein Amtsträger oder Schiedsrichter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer als von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger für die Erstattung eines unrichtigen Befundes oder Gutachtens einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt.
+(2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
-## § 304a
-<!-- {"label":"§ 304a","id":"NOR40093661","since":"2008-01-01"} -->
+## § 305
+<!-- {"label":"§ 305","id":"NOR40110131","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-**Abgeordnetenbestechung**
-§ 304a. Wer es unternimmt, für eine Wahl oder Abstimmung im Nationalrat, Bundesrat, in der Bundesversammlung, in einem Landtag oder Gemeinderat eine Stimme zu kaufen oder zu verkaufen, wird mit Freiheitsstrafe bis zu drei Jahren bestraft.
+**Vorteilsannahme**
+§ 305. (1) Ein Amtsträger nach § 74 Abs. 1 Z 4a lit. b bis d oder Schiedsrichter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts entgegen einem dienst- oder organisationsrechtlichen Verbot einen Vorteil für sich oder einen Dritten annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist ein solcher Amtsträger oder Schiedsrichter zu bestrafen, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts für sich oder einen Dritten einen Vorteil fordert, es sei denn, dies wäre nach einer dienst- oder organisationsrechtlichen Vorschrift oder einer dienstrechtlichen Genehmigung ausdrücklich erlaubt.
+(3) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR12040603","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 306","id":"NOR40110128","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-**Geschenkannahme durch Sachverständige**
-§ 306. Ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger, der für die Erstattung eines unrichtigen Befundes oder Gutachtens von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-
-## § 306a
-<!-- {"label":"§ 306a","id":"NOR40093662","since":"2008-01-01"} -->
-
-**Geschenkannahme durch Mitarbeiter und sachverständige Berater**
-§ 306a. (1) Wer als Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens die Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen regelmäßig beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer als gegen Entgelt tätiger sachverständiger Berater einen Beamten oder einen leitenden Angestellten eines öffentlichen Unternehmens bei der Führung der Amtsgeschäfte oder bei der Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen maßgebend beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes durch den Beamten oder einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt.
-(3) Als öffentliches Unternehmen gilt jedes Unternehmen, das von einer oder mehreren Gebietskörperschaften selbst betrieben wird oder an dem eine oder mehrere Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, jedenfalls aber jedes Unternehmen, dessen Gebarung der Überprüfung durch den Rechnungshof unterliegt.
-(4) Unter leitenden Angestellten sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluss zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
+**Vorbereitung der Bestechlichkeit oder der Vorteilsannahme**
+§ 306. (1) Ein österreichischer Amtsträger oder Schiedsrichter, ein Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder ein Gemeinschaftsbeamter, der mit dem Vorsatz, die pflichtwidrige Vornahme oder Unterlassung eines künftigen Amtsgeschäfts anzubahnen, einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist ein Amtsträger nach § 74 Abs. 1 Z 4a lit. b bis d oder Schiedsrichter zu bestrafen, der mit dem Vorsatz, die pflichtgemäße Vornahme oder Unterlassung eines künftigen Amtsgeschäfts anzubahnen, einen Vorteil für sich oder einen Dritten fordert, es sei denn, dies wäre nach einer dienst- oder organisationsrechtlichen Vorschrift oder einer dienstrechtlichen Genehmigung ausdrücklich erlaubt.
+(3) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR40093663","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 307","id":"NOR40110129","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Bestechung**
-§ 307. (1) Wer
-- 1. einem Amtsträger oder Schiedsrichter für eine Handlung oder Unterlassung im Zusammenhang mit dessen Amtsführung (§ 304 Abs. 1),
-- 2. einem Sachverständigen für die Erstattung eines unrichtigen Befundes oder Gutachtens (§ 306),
-- 3. einem Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 1) oder
-- 4. einem gegen Entgelt tätigen sachverständigen Berater für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes oder einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 2)
-für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Wer einem österreichischen Amtsträger oder Schiedsrichter, einem Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder einem Gemeinschaftsbeamten außer dem Fall des Abs. 1 im Hinblick auf dessen Amtsführung für ihn oder einen Dritten einen nicht bloß geringfügigen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 307. (1) Wer einem Amtsträger oder Schiedsrichter für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer einem Sachverständigen (§ 304 Abs. 1) für die Erstattung eines unrichtigen Befundes oder Gutachtens einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt.
+(2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 307a
+<!-- {"label":"§ 307a","id":"NOR40110132","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+
+**Vorteilszuwendung**
+§ 307a. (1) Wer einem Amtsträger nach § 74 Abs. 1 Z 4a lit. b bis d oder Schiedsrichter für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts entgegen einem den Vorteilsempfänger treffenden dienst- oder organisationsrechtlichen Verbot einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 307b
+<!-- {"label":"§ 307b","id":"NOR40110133","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+
+**Vorbereitung der Bestechung**
+§ 307b. (1) Wer einem österreichischen Amtsträger oder Schiedsrichter, einem Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder einem Gemeinschaftsbeamten zur Anbahnung der pflichtwidrigen Vornahme oder Unterlassung eines künftigen Amtsgeschäfts für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 307c
+<!-- {"label":"§ 307c","id":"NOR40110134","since":"2009-09-01"} -->
+
+**Tätige Reue**
+§ 307c. (1) Wegen der in den §§ 304 bis 307b mit Strafe bedrohten Handlungen ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die Ausführung aufgibt, oder diese, falls mehrere an dem Vorhaben beteiligt sind, verhindert oder den Erfolg abwendet und jedenfalls einen angenommenen Vorteil oder einen Geldbetrag, der dem Wert dieses Vorteils entspricht, im Zug der Selbstanzeige bei der Behörde erlegt.
+(2) Unter den in Abs. 1 genannten Voraussetzungen ist der Täter auch dann nicht zu bestrafen, wenn die Ausführung oder der Erfolg ohne sein Zutun unterbleibt, er sich jedoch in Unkenntnis dessen freiwillig und ernstlich bemüht, die Ausführung zu verhindern oder den Erfolg abzuwenden.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40093664","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 308","id":"NOR40110130","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Verbotene Intervention**
-§ 308. (1) Wer wissentlich unmittelbar oder mittelbar darauf Einfluss nimmt, dass ein Amtsträger, ein Mitglied eines inländischen verfassungsmäßigen Vertretungskörpers oder ein Schiedsrichter eine in seinen Aufgabenbereich fallende Dienstverrichtung parteilich vornehme oder unterlasse und für diese Einflussnahme für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
-(3) Nach Abs. 1 ist nicht zu bestrafen, wer im Rahmen seiner Befugnisse zu entgeltlicher Vertretung handelt.
+§ 308. Wer wissentlich unmittelbar oder mittelbar darauf Einfluss nimmt, dass ein Amtsträger oder ein Schiedsrichter eine in seinen Aufgabenbereich fallende Dienstverrichtung pflichtwidrig vornehme oder unterlasse und für diese Einflussnahme für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen. Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR12040607","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
