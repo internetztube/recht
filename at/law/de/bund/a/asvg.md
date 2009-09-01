@@ -9553,8 +9553,8 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (11) Für jeden beim Versicherungsträger beschäftigten Lehrling ist ein Pauschalbetrag in der Höhe von 1 750 € monatlich zu berücksichtigen.
 (12) Als träger- bzw. versicherungsspezifische Abzugsposten kommen in Betracht:
 - 1. für längstens fünf Jahre die Kosten der Auflösung und Umgestaltung von Organisationseinheiten (insbesondere jener der elektronischen Datenverarbeitung), soweit diese auf Grund der Zusammenführung von gemeinsamen Aufgaben oder der Zusammenführung von Versicherungsträgern bzw. der Schaffung von Einrichtungen im Sinne des § 81 Abs. 2 entstehen (Fusionskosten);
-- 2. der Aufwand für die Administration der Entgeltfortzahlung im Bereich der Unfallversicherung.
-- 3. (Anm.: Tritt mit 1.9.2009 in Kraft.)
+- 2. der Aufwand für die Administration der Entgeltfortzahlung im Bereich der Unfallversicherung;
+- 3. der Aufwand des Dienstleistungszentrums nach § 67c und der Krankenversicherungsträger für die Vollziehung der §§ 67a bis 67d über die Haftung bei Beauftragung zur Erbringung von Bauleistungen;
 - 4. 5 % des Aufwandes für Bedienstete,
   - a) denen die Sachverhaltsfeststellung in Melde-, Versicherungs- und Beitragsangelegenheiten sowie in Leistungssachen überwiegend durch Erhebungen an Ort und Stelle, z. B. in Betrieben der DienstgeberInnen, übertragen ist;
   - b) denen die Überprüfung der Einhaltung der Melde- und Beitragspflicht nach § 42 Abs. 1 eigenverantwortlich obliegt;
