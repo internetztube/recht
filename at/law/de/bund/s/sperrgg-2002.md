@@ -13,7 +13,7 @@ language_status: "official"
 # Sperrgebietsgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033205","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40109913","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 § 1. (1) Ein Gebiet, das dem Bundesheer zur Verfügung steht,
 - 1. ständig
@@ -22,25 +22,25 @@ language_status: "official"
 - 2. vorübergehend zur Durchführung militärischer Übungen mit scharfem Schuss,
 kann nach Maßgabe militärischer Erfordernisse durch Verordnung zum Sperrgebiet erklärt werden.
 (2) Der Zeitraum, für den ein Gebiet nach Abs. 1 Z 2 zum Sperrgebiet erklärt wird, darf über den Zeitraum nicht hinausgehen, für den dieses Gebiet dem Bundesheer zur Verfügung steht.
-(3) Die Erklärung eines Gebietes zum Sperrgebiet obliegt dem Bundesminister für Landesverteidigung.
+(3) Die Erklärung eines Gebietes zum Sperrgebiet obliegt dem Bundesminister für Landesverteidigung und Sport.
 (4) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
 (5) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40027945","since":"2002-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40109914","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 § 2. (1) Eine Verordnung, mit der ein Gebiet nach § 1 Abs. 1 Z 1 zum Sperrgebiet erklärt wird, ist unverzüglich nach ihrer Kundmachung im Bundesgesetzblatt für die Dauer von sechs Monaten anzuschlagen an den Amtstafeln der Ämter der Landesregierungen und der Gemeinden, deren Gebiet jeweils durch die Erklärung zum Sperrgebiet berührt wird.
 (2) Eine Verordnung, mit der ein Gebiet nach § 1 Abs. 1 Z 2 zum Sperrgebiet erklärt wird, ist für die Geltungsdauer dieser Erklärung anzuschlagen
-- 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und
+- 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und Sport und
 - 2. an den Amtstafeln der Ämter der Landesregierungen und der Gemeinden, deren Gebiet jeweils durch die Erklärung zum Sperrgebiet berührt wird.
-Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Amtstafel des Bundesministeriums für Landesverteidigung angeschlagen wird. Dieser Tag ist auf dem Anschlag zu vermerken. Einer Kundmachung im Bundesgesetzblatt bedarf es nicht.
+Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Amtstafel des Bundesministeriums für Landesverteidigung und Sport angeschlagen wird. Dieser Tag ist auf dem Anschlag zu vermerken. Einer Kundmachung im Bundesgesetzblatt bedarf es nicht.
 (3) In einer Verordnung nach § 1 sind die Gemeinden anzuführen, in denen ein Sperrgebiet liegt. Hinsichtlich der Abgrenzung des jeweiligen Sperrgebietes ist auf Planunterlagen zu verweisen, sofern der Grenzverlauf nicht auf andere Weise einfacher dargestellt werden kann. Diese Planunterlagen sind zur Einsicht aufzulegen
-- 1. beim Bundesministerium für Landesverteidigung und
+- 1. beim Bundesministerium für Landesverteidigung und Sport und
 - 2. bei den Ämtern der Landesregierungen und den Gemeinden, deren Gebiet jeweils durch die Erklärung zum Sperrgebiet berührt wird.
 (4) Ein Sperrgebiet ist in der Natur deutlich als solches zu kennzeichnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078614","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40109915","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 § 3. (1) Das Betreten und Befahren eines Sperrgebietes ist verboten.
 (2) Das Verbot nach Abs. 1 gilt nicht
@@ -52,7 +52,7 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 - 1. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. a das Kommando des Truppenübungsplatzes,
 - 2. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. b das Militärkommando, in dessen Zuständigkeitsbereich das Gebiet zur Gänze oder überwiegend gelegen ist, und
 - 3. für ein Gebiet nach § 1 Abs. 1 Z 2 das Kommando der übenden Truppe.
-Über Berufungen gegen Entscheidungen nach Abs. 4 hat der Bundesminister für Landesverteidigung zu entscheiden.
+Über Berufungen gegen Entscheidungen nach Abs. 4 hat der Bundesminister für Landesverteidigung und Sport zu entscheiden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40078615","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
@@ -98,6 +98,6 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 8. Verordnungen und Bescheide auf Grund des Bundesgesetzes über militärische Sperrgebiete, BGBl. Nr. 204/1963, des Sperrgebietsgesetzes, BGBl. Nr. 387/1993, und des Sperrgebietsgesetzes 1995, BGBl. Nr. 260, gelten als auf Grund dieses Bundesgesetzes erlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40027952","since":"2002-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40109916","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Landesverteidigung betraut.
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Landesverteidigung und Sport betraut.
