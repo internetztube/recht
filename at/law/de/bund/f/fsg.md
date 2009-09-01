@@ -13,7 +13,7 @@ language_status: "official"
 # Führerscheingesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40063406","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40108935","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -36,10 +36,8 @@ diese Fahrzeuge unterliegen jedoch den Bestimmungen der Abs. 5 und 6 sowie § 37
 - 3. Invalidenkraftfahrzeugen.
 (6) Das Lenken von Kraftfahrzeugen gemäß Abs. 5 ist jedoch nur zulässig, wenn:
 - 1. der Lenker eines in Abs. 5 Z 1 genannten Kraftfahrzeuges das 16. Lebensjahr vollendet hat;
-- 2. der Lenker eines Motorfahrrades das 16. Lebensjahr – bei Vorliegen der Voraussetzungen des § 31 Abs. 3 das 15. Lebensjahr – vollendet hat; bis zum vollendeten 24. Lebensjahr muss der Lenker jedoch einen Mopedausweis (§ 31) besitzen;
-- 3. der Lenker eines vierrädrigen Leichtkraftfahrzeuges das 16. Lebensjahr – bei Vorliegen der Voraussetzungen des § 31 Abs. 3 das 15. Lebensjahr – vollendet hat und einen Mopedausweis mit der Eintragung “vierrädriges Leichtkraftfahrzeug” (§ 31 Abs. 3a) besitzt;
-- 4. der Lenker eines Invalidenkraftfahrzeuges mit einer Bauartgeschwindigkeit von mehr als 10 km/h das 16. Lebensjahr vollendet hat und bis zum vollendeten 24. Lebensjahr einen Mopedausweis (§ 31) besitzt.
-Ein Mopedausweis gemäß § 31 Abs. 3a berechtigt auch zum Lenken von in Z 2 und 4 genannten Kraftfahrzeugen. Der Besitz eines Mopedausweises zum Lenken von in Z 2 bis 4 genannten Kraftfahrzeugen ist nicht erforderlich, wenn der Lenker im Besitz einer Lenkberechtigung ist.
+- 2. der Lenker eines der in Abs. 5 Z 2 und 3 genannten Fahrzeuge das 15. Lebensjahr vollendet hat; der Lenker muss jedoch einen Mopedausweis (§ 31) besitzen, der zum Lenken des jeweiligen Fahrzeuges berechtigt.
+Der Besitz eines Mopedausweises zum Lenken von in Z 2 genannten Kraftfahrzeugen ist nicht erforderlich, wenn der Lenker im Besitz einer Lenkberechtigung ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40096146","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
@@ -119,7 +117,7 @@ Anhänger bis 3 500 kg höchste zulässige Gesamtmasse.
 - 2. den Nachweis darüber.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40108936","since":"2009-08-19","amended_by":"BGBl. I Nr. 93/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40108950","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **Lenkberechtigung für Anfänger (Probeführerschein)**
 § 4. (1) Lenkberechtigungen für die Klassen A, B, C und D oder die Unterklasse C1, die Personen erteilt werden, die vorher keine in- oder ausländische Lenkberechtigung für eine dieser Klassen besessen haben, unterliegen einer Probezeit von zwei Jahren. Diese Probezeit ist in den Führerschein nicht einzutragen.
@@ -192,11 +190,11 @@ Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb de
 - 5. die Höhe des in § 4a Abs. 6 genannten Aufwandersatzes.
 
 ## § 4c
-<!-- {"label":"§ 4c","id":"NOR40096148","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
+<!-- {"label":"§ 4c","id":"NOR40108937","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **Zweite Ausbildungsphase - Verfahren**
 § 4c. (1) Die jeweils durchführende Stelle hat die Absolvierung der einzelnen in § 4b genannten Stufen der zweiten Ausbildungsphase im Führerscheinregister einzutragen und dem Teilnehmer eine Bestätigung über die Absolvierung der jeweiligen Stufe auszustellen, wobei das Fahrsicherheitstraining und das verkehrspsychologische Gruppengespräch als Einheit anzusehen sind und von der das Fahrsicherheitstraining durchführenden Stelle einzutragen und zu bestätigen sind. Zu diesem Zweck ist von der Bundesrechenzentrum GmbH die Anbindung der Fahrschulen und der in § 4a Abs. 6 Z 1 genannten Vereine an das Führerscheinregister zu ermöglichen.
-(2) Werden eine oder mehrere der in § 4b genannten Stufen unbeschadet der Bestimmungen des Abs. 3 nicht innerhalb von zwölf Monaten (neun Monaten im Fall der Klasse A) nach Erteilung der Lenkberechtigung absolviert, ist der Führerscheinbesitzer zwölf Monate (neun Monate im Fall der Klasse A) nach Erteilung der Lenkberechtigung darüber zu verständigen. In diesem Schreiben ist auf die Verlängerung der Probezeit hinzuweisen, wenn die Absolvierung der fehlenden Stufe(n) nicht innerhalb von vier Monaten nachgewiesen wird, sowie auf die Entziehung der Lenkberechtigung, wenn die Absolvierung der fehlenden Stufe(n) nicht innerhalb einer weiteren Frist von vier Monaten nachgewiesen wird. Werden die fehlenden Stufe(n) nicht innerhalb von vier Monaten nach Ablauf der im ersten Satz genannten Fristen absolviert, hat die Behörde dem Betreffenden ausschließlich die Absolvierung dieser Stufe(n) anzuordnen. Mit der Anordnung der Absolvierung der fehlenden Stufe(n) verlängert sich die Probezeit unter sinngemäßer Anwendung der Bestimmungen des § 4 Abs. 3 zweiter bis vierter Satz. Kommt der Besitzer der Lenkberechtigung der Anordnung der Absolvierung der fehlenden Stufe(n) nicht innerhalb von weiteren vier Monaten nach, ist gemäß § 24 Abs. 3 siebenter Satz vorzugehen. Die Behörde kann auf Antrag für eine angemessene Zeit von der Entziehung der Lenkberechtigung absehen, wenn die betreffende Person besonders berücksichtigungswürdige Gründe nachweist aus denen hervorgeht, dass sie innerhalb der festgesetzten Frist den oder die fehlenden Teil(e) nicht absolvieren konnte. Hat der Betreffende in der Zwischenzeit seinen Hauptwohnsitz verlegt, hat die Behörde gegebenenfalls das Verfahren an die nunmehr zuständige Behörde abzutreten.
+(2) Werden eine oder mehrere der in § 4b genannten Stufen unbeschadet der Bestimmungen des Abs. 3 nicht innerhalb von zwölf Monaten (neun Monaten im Fall der Klasse A) nach Erteilung der Lenkberechtigung absolviert, ist der Führerscheinbesitzer zwölf Monate (neun Monate im Fall der Klasse A) nach Erteilung der Lenkberechtigung darüber zu verständigen. In diesem Schreiben ist auf die Verlängerung der Probezeit hinzuweisen, wenn die Absolvierung der fehlenden Stufe(n) nicht innerhalb von vier Monaten nachgewiesen wird, sowie auf die Entziehung der Lenkberechtigung, wenn die Absolvierung der fehlenden Stufe(n) nicht innerhalb einer weiteren Frist von vier Monaten nachgewiesen wird. Werden die fehlenden Stufe(n) nicht innerhalb von vier Monaten nach Ablauf der im ersten Satz genannten Fristen absolviert, hat die Behörde dem Betreffenden ausschließlich die Absolvierung dieser Stufe(n) anzuordnen. Mit der Anordnung der Absolvierung der fehlenden Stufe(n) verlängert sich die Probezeit unter sinngemäßer Anwendung der Bestimmungen des § 4 Abs. 3 zweiter bis vierter Satz. Kommt der Besitzer der Lenkberechtigung der Anordnung der Absolvierung der fehlenden Stufe(n) nicht innerhalb von weiteren vier Monaten nach, ist gemäß § 24 Abs. 3 achter Satz vorzugehen. Die Behörde kann auf Antrag für eine angemessene Zeit von der Entziehung der Lenkberechtigung absehen, wenn die betreffende Person besonders berücksichtigungswürdige Gründe nachweist aus denen hervorgeht, dass sie innerhalb der festgesetzten Frist den oder die fehlenden Teil(e) nicht absolvieren konnte. Hat der Betreffende in der Zwischenzeit seinen Hauptwohnsitz verlegt, hat die Behörde gegebenenfalls das Verfahren an die nunmehr zuständige Behörde abzutreten.
 (3) Wurde die Lenkberechtigung auf mehr als 18 Monate entzogen, so ist die zweite Ausbildungsphase nach einer eventuellen Wiedererteilung der Lenkberechtigung zu durchlaufen, sofern sie nicht bereits im Rahmen der Ersterteilung der Lenkberechtigung absolviert wurde.
 
 ## § 5
@@ -701,7 +699,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (6) Als Nachweis für die Lenkberechtigung muss der entsprechende nationale Führerschein vorliegen. Wenn dieser nicht auch in deutscher Sprache abgefasst ist und auch nicht dem Muster des Anhangs 9 zum Genfer Abkommen oder den Inhalten des Anhangs 1 oder 1a der Richtlinie 91/439/EWG, ABl. Nr. 237 vom 24. August 1991 in der Fassung 97/26/EWG, entspricht und auch nicht die Anforderungen des Anhangs 6 zum Wiener Übereinkommen erfüllt, muss der Führerschein zugleich mit einem internationalen Führerschein nach einer der in Abs. 5 angeführten Vereinbarungen oder mit einer von einem gemäß § 36 Abs. 2 Z 3 ermächtigten Verein oder einer ausländischen Vertretungsbehörde des Ausstellungsstaates verfassten Übersetzung vorgewiesen werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40096175","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40108942","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **5. Abschnitt**
 **Entziehung, Einschränkung und Erlöschen der Lenkberechtigung**
@@ -709,13 +707,16 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 § 24. (1) Besitzern einer Lenkberechtigung, bei denen die Voraussetzungen für die Erteilung der Lenkberechtigung (§ 3 Abs. 1 Z 2 bis 4) nicht mehr gegeben sind, ist von der Behörde entsprechend den Erfordernissen der Verkehrssicherheit
 - 1. die Lenkberechtigung zu entziehen oder
 - 2. die Gültigkeit der Lenkberechtigung durch Auflagen, Befristungen oder zeitliche, örtliche oder sachliche Beschränkungen einzuschränken. Diesfalls ist gemäß § 13 Abs. 5 ein neuer Führerschein auszustellen.
+Für den Zeitraum einer Entziehung der Lenkberechtigung für die Klassen A, B oder F ist auch das Lenken von vierrädrigen Leichtkraftfahrzeugen unzulässig, es sei denn es handelt sich
+- 1. um eine Entziehung gemäß § 24 Abs. 3 achter Satz oder
+- 2. um eine Entziehung der Klasse A mangels gesundheitlicher Eignung, die ausschließlich mit dem Lenken von einspurigen Kraftfahrzeugen zusammenhängt.
 (2) Die Entziehung oder Einschränkung der Lenkberechtigung kann auch nur hinsichtlich bestimmter Klassen ausgesprochen werden, wenn der Grund für die Entziehung oder Einschränkung nur mit der Eigenart des Lenkens dieser bestimmten Klasse zusammenhängt. Die Entziehung bestimmter Klassen ist, wenn zumindest noch eine weitere Lenkberechtigung aufrecht bleibt, in den Führerschein einzutragen. Eine Entziehung der Lenkberechtigung für die Klasse B zieht jedenfalls eine Entziehung für die Klassen C (C1) und D nach sich, eine Entziehung einer der Klassen C (C1) oder D zieht die Entziehung der jeweils anderen Klasse nach sich.
 (3) Bei der Entziehung oder Einschränkung der Lenkberechtigung kann die Behörde begleitende Maßnahmen (Nachschulung und dgl.) oder die Beibringung eines amtsärztlichen Gutachtens über die gesundheitliche Eignung anordnen. Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a eine Nachschulung anzuordnen:
 - 1. wenn die Entziehung in der Probezeit (§ 4) erfolgt,
 - 2. wegen einer zweiten in § 7 Abs. 3 Z 4 genannten Übertretung innerhalb von zwei Jahren oder
 - 3. wegen einer Übertretung gemäß § 99 Abs. 1 oder 1a StVO 1960.
-Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder die Mitarbeit bei dieser unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde dabei die Mitarbeit unterlassen, so ist die Lenkberechtigung jener Klasse, für die die angeordnete(n) Stufe(n) nicht absolviert wurde(n), bis zur Befolgung der Anordnung zu entziehen. Eine diesbezügliche Entziehung der Klasse B zieht jedenfalls eine Entziehung der Klassen C, C+E, D, D+E oder der Unterklasse C1 und C1+E nach sich. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
-(3a) Stellt sich im Laufe des gemäß Abs. 3 zweiter und vierter Satz durchgeführten Entziehungsverfahrens heraus, dass der Betreffende von Alkohol abhängig ist, ist von einer Anordnung oder Absolvierung der noch nicht durchgeführten Untersuchungen oder Maßnahmen abzusehen.
+Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a und sofern es sich nicht um einen Probeführerscheinbesitzer handelt, bei der erstmaligen Übertretung gemäß § 99 Abs. 1b StVO 1960 ein Verkehrscoaching zur Bewusstmachung der besonderen Gefahren des Lenkens von Kraftfahrzeugen unter Alkoholeinfluss und dessen Folgen, bei Begehung einer Übertretung gemäß § 99 Abs. 1b StVO 1960 innerhalb von fünf Jahren ab der Begehung einer Übertretung gemäß § 99 Abs. 1 bis 1b StVO 1960 jedoch eine Nachschulung anzuordnen. Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder die Mitarbeit bei dieser unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde dabei die Mitarbeit unterlassen, so ist die Lenkberechtigung jener Klasse, für die die angeordnete(n) Stufe(n) nicht absolviert wurde(n), bis zur Befolgung der Anordnung zu entziehen. Eine diesbezügliche Entziehung der Klasse B zieht jedenfalls eine Entziehung der Klassen C, C+E, D, D+E oder der Unterklasse C1 und C1+E nach sich. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen. Die Behörde hat eine angemessene Frist zu setzen, innerhalb derer das Verkehrscoaching zu absolvieren ist. Wird das Verkehrscoaching nicht innerhalb dieser Frist absolviert, hat die Behörde die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
+(3a) Stellt sich im Laufe des gemäß Abs. 3 zweiter und fünfter Satz durchgeführten Entziehungsverfahrens heraus, dass der Betreffende von Alkohol abhängig ist, ist von einer Anordnung oder Absolvierung der noch nicht durchgeführten Untersuchungen oder Maßnahmen abzusehen.
 (4) Bestehen Bedenken, ob die Voraussetzungen der gesundheitlichen Eignung noch gegeben sind, ist ein von einem Amtsarzt erstelltes Gutachten gemäß § 8 einzuholen und gegebenenfalls die Lenkberechtigung einzuschränken oder zu entziehen. Bei Bedenken hinsichtlich der fachlichen Befähigung ist ein Gutachten gemäß § 10 einzuholen und gegebenenfalls die Lenkberechtigung zu entziehen. Leistet der Besitzer der Lenkberechtigung innerhalb der festgesetzten Frist einem rechtskräftigen Bescheid, mit der Aufforderung, sich amtsärztlich untersuchen zu lassen, die zur Erstattung des amtsärztlichen Gutachtens erforderlichen Befunde zu erbringen oder die Fahrprüfung neuerlich abzulegen, keine Folge, ist ihm die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
 (5) Die Nachschulungen dürfen nur von gemäß § 36 hiezu ermächtigten Einrichtungen durchgeführt werden. Der Bundesminister für Verkehr, Innovation und Technologie hat, dem Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
 - 1. die Voraussetzungen räumlicher und personeller Art für die Ermächtigung zur Durchführung von Nachschulungen,
@@ -725,6 +726,10 @@ Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen
 - 5. Maßnahmen zur Qualitätssicherung der Nachschulungen und
 - 6. die Zusammensetzung und Aufgaben des verkehrspsychologischen Koordinationsausschusses,
 - 7. die Kosten der Nachschulung.
+(6) Wird das Verkehrscoaching nicht vorschriftsgemäß durchgeführt oder sind dabei Missstände aufgetreten, so hat die Behörde der in ihrem Sprengel tätigen Stelle - nachdem eine Aufforderung zur Behebung dieser Unzulänglichkeiten erfolglos geblieben ist - die Durchführung des Verkehrscoachings bis zur Behebung dieser Unzulänglichkeiten, mindestens aber ein Monat, zu untersagen. Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die näheren Bestimmungen festzusetzen über
+- 1. den Inhalt und zeitlichen Umfang des Verkehrscoachings
+- 2. den Kreis der zur Durchführung des Verkehrscoachings Berechtigten und
+- 3. die Kosten des Verkehrscoachings.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40063414","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
@@ -735,7 +740,7 @@ Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens 3 Monaten festzusetzen. Sind für die Person, der die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit zu entziehen ist, zum Zeitpunkt der Entziehung im Vormerksystem (§ 30a) Delikte vorgemerkt, so ist für jede dieser im Zeitpunkt der Entziehung bereits eingetragenen Vormerkungen die Entziehungsdauer um zwei Wochen zu verlängern; davon ausgenommen sind Entziehungen auf Grund des § 7 Abs. 3 Z 14 und 15.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40063415","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40108943","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **Sonderfälle der Entziehung**
 § 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gem. § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen.
@@ -743,7 +748,14 @@ Wenn jedoch
 - 1. auch eine der in § 7 Abs. 3 Z 3 bis 6 genannten Übertretungen vorliegt, oder
 - 2. der Lenker bei Begehung dieser Übertretung einen Verkehrsunfall verschuldet hat,
 so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zweiter Satz ist in allen Fällen sinngemäß anzuwenden.
-(2) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges eine Übertretung gem. § 99 Abs. 1 StVO 1960 begangen, so ist die Lenkberechtigung für die Dauer von mindestens vier Monaten zu entziehen; § 25 Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
+(2) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges
+- 1. erstmalig ein Delikt gemäß § 99 Abs. 1 StVO 1960 begangen, so ist die Lenkberechtigung auf die Dauer von mindestens sechs Monaten zu entziehen,
+- 2. ein Delikt gemäß § 99 Abs. 1 StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1 StVO 1960 begangen, ist die Lenkberechtigung auf mindestens zwölf Monate zu entziehen,
+- 3. ein Delikt gemäß § 99 Abs. 1a oder 1b StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1 StVO 1960 begangen, ist die Lenkberechtigung auf mindestens acht Monate zu entziehen,
+- 4. erstmalig ein Delikt gemäß § 99 Abs. 1a StVO 1960 begangen, so ist die Lenkberechtigung auf die Dauer von mindestens vier Monaten zu entziehen,
+- 5. ein Delikt gemäß § 99 Abs. 1 StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens zehn Monate zu entziehen,
+- 6. ein Delikt gemäß § 99 Abs. 1a StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens acht Monate zu entziehen,
+- 7. ein Delikt gemäß § 99 Abs. 1b StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens sechs Monate zu entziehen. § 25 Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
 (3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung - sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1 oder 2 vorliegt - hat die Entziehungsdauer zwei Wochen, bei der zweiten Begehung einer derartigen Übertretung innerhalb von zwei Jahren ab der ersten Begehung sechs Wochen zu betragen.
 (4) Eine Entziehung gemäß Abs. 3 darf erst ausgesprochen werden, wenn das Strafverfahren in erster Instanz durch Strafbescheid abgeschlossen ist. Bei erstmaligen Entziehungen gemäß Abs. 3 darf die Behörde keine begleitenden Maßnahmen anordnen, es sei denn, die Übertretung erfolgte durch einen Probeführerscheinbesitzer.
 (5) Eine Übertretung gemäß Abs. 1 gilt als erstmalig, wenn eine vorher begangene Übertretung der gleichen Art zum Zeitpunkt der Begehung der neuerlichen Übertretung getilgt ist.
@@ -815,7 +827,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zwe
 (5) Wenn sich ergibt, dass eine Vormerkung gemäß Abs. 1 zu Unrecht erfolgte, so ist diese Eintragung unverzüglich zu löschen.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR40063417","since":"2005-07-01","amended_by":"BGBl. I Nr. 15/2005"} -->
+<!-- {"label":"§ 30b","id":"NOR40108944","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **Besondere Maßnahmen**
 § 30b. (1) Unbeschadet einer etwaigen Entziehung der Lenkberechtigung ist eine besondere Maßnahme gemäß Abs. 3 anzuordnen:
@@ -826,11 +838,12 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zwe
 - 2. eine Nachschulung gemäß § 4 Abs. 3 angeordnet wird oder
 - 3. eine begleitende Maßnahme gemäß § 24 Abs. 3 angeordnet wird.
 (3) Als besondere Maßnahmen kommen die Teilnahme an
-- 1. Nachschulungen gemäß der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über verkehrspsychologische Nachschulungen (Nachschulungsverordnung - FSG-NV), BGBl. II Nr. 357/2002,
-- 2. Perfektionsfahrten gemäß § 13a der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung - FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004,
-- 3. das Fahrsicherheitstraining gemäß § 13b der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung - FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004,
-- 4. Vorträgen oder Seminaren über geeignete Ladungssicherungsmaßnahmen oder
-- 5. Unterweisungen in lebensrettenden Sofortmaßnahmen gemäß § 6 der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung - FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004
+- 1. Nachschulungen gemäß der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über verkehrspsychologische Nachschulungen (Nachschulungsverordnung – FSG-NV), BGBl. II Nr. 357/2002,
+- 2. Perfektionsfahrten gemäß § 13a der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung – FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004,
+- 3. das Fahrsicherheitstraining gemäß § 13b der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung – FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004,
+- 4. Vorträgen oder Seminaren über geeignete Ladungssicherungsmaßnahmen,
+- 5. Unterweisungen in lebensrettenden Sofortmaßnahmen gemäß § 6 der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Durchführung des Führerscheingesetzes (Führerscheingesetz-Durchführungsverordnung – FSG-DV), BGBl. II Nr. 320 idF BGBl. II Nr. 223/2004 oder
+- 6. Kurse über geeignete Maßnahmen zur Kindersicherung
 in Betracht. Die zu absolvierende Maßnahme ist von der Behörde festzusetzen, wobei darauf Bedacht zu nehmen ist, dass die Maßnahme geeignet ist, im Wesentlichen den Unrechtsgehalt der gesetzten Delikte aufzuarbeiten. Es ist jene Maßnahme zu wählen, die für den Betroffenen am besten geeignet ist, sich mit seinem Fehlverhalten auseinanderzusetzen, sich die Gefahren im Straßenverkehr bewusst zu machen und durch entsprechende Bewusstseinsbildung, auch im Hinblick auf die Notwendigkeit einer unfallvermeidenden defensiven Fahrweise und die fahrphysikalischen Grenzen beim Betrieb eines Kraftfahrzeuges, einen Rückfall in weitere Verkehrsverstöße zu vermeiden.
 (4) Der von der Anordnung der besonderen Maßnahme Betroffene hat der Behörde eine Bestätigung jener Einrichtung, bei der die besondere Maßnahme absolviert wurde, über die Teilnahme und seine Mitarbeit vorzulegen.
 (5) Wurde die Anordnung der Teilnahme an besonderen Maßnahmen gemäß Abs. 1 innerhalb der von der Behörde festgesetzten Frist nicht befolgt oder bei diesen Maßnahmen die Mitarbeit unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
@@ -841,32 +854,28 @@ in Betracht. Die zu absolvierende Maßnahme ist von der Behörde festzusetzen, w
 - 4. die Kosten der Maßnahme.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40096178","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40108945","since":"2009-09-01"} -->
 
 **7. Abschnitt**
 **Andere Dokumente**
 **Mopedausweis**
-§ 31. (1) Der Mopedausweis ist von der ermächtigten Einrichtung auszustellen, wenn der Antragsteller
-- 1. das 16. Lebensjahr vollendet hat,
-- 2. acht Unterrichtseinheiten theoretische Schulung absolviert hat,
+§ 31. (1) Der Mopedausweis ist unter Berücksichtigung von Abs. 2 von der ermächtigten Einrichtung auszustellen, wenn der Antragsteller
+- 1. das 15. Lebensjahr vollendet hat,
+- 2. sechs Unterrichtseinheiten theoretische Schulung absolviert hat,
 - 3. ausreichende theoretische Kenntnisse nachgewiesen hat,
-- 4. noch keinen Mopedausweis besitzt und weiters
-- 5. kein Lenkverbot besteht.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 15/2005)
-(3) Ab der Vollendung des 15. Lebensjahres hat die Fahrschule oder der zur Ausstellung von Mopedausweisen ermächtigte Verein von Kraftfahrzeugbesitzern unter den Voraussetzungen des Abs. 1 den Mopedausweis auszustellen, wenn
-- 1. der Antragsteller die Absolvierung einer praktischen Schulung unter der Leitung eines besonders geeigneten Instruktors gemäß § 4a Abs. 6 erster Satz oder eines Fahrlehrers für die Klasse A im Ausmaß von sechs Unterrichtseinheiten nachweist,
-- 2. die ausreichende Fahrzeugbeherrschung gegenüber dem Instruktor oder dem Fahrlehrer nachgewiesen wurde und
-- 3. eine Einwilligungserklärung der Erziehungsberechtigten vorliegt.
-Die Fahrschule ist berechtigt, die praktische Schulung auch außerhalb eines abgeschlossenen Übungsgeländes auf Straßen mit öffentlichem Verkehr durchzuführen.
-(3a) Für das Lenken von vierrädrigen Leichtkraftfahrzeugen ist, sofern der Lenker nicht über eine Lenkberechtigung verfügt, erforderlich:
-- 1. der Nachweis der Absolvierung einer theoretischen Schulung im Ausmaß von acht Unterrichtseinheiten in einer gemäß § 36 Abs. 1 Z 1 lit. b ermächtigten Einrichtung;
-- 2. eine praktische Schulung im Ausmaß von sechs Unterrichtseinheiten in einer gemäß § 36 Abs. 1 Z 1 lit. b ermächtigten Einrichtung auf einem derartigen Kraftfahrzeug sowie
-- 3. die Eintragung der Bestätigung der Absolvierung dieser Schulung auf Seite 1 des Mopedausweises durch den Vermerk “vierrädriges Leichtkraftfahrzeug”.
-Bei Personen, die das 24. Lebensjahr vollendet haben, entfällt der Nachweis der theoretischen Kenntnisse gemäß Abs. 1 Z 3.
-(4) Liegen die Voraussetzungen des § 15 Abs. 2 vor, hat der Besitzer des Mopedausweises gegebenenfalls die Ausstellung eines neuen Mopedausweises (Duplikat) unverzüglich bei der ermächtigten Einrichtung zu beantragen. Mit der Ausstellung des neuen Mopedausweises verliert der Mopedausweis seine Gültigkeit und ist, sofern dies möglich ist, der ermächtigten Einrichtung unverzüglich abzuliefern.
+- 4. sechs Unterrichtseinheiten praktische Schulung am Übungsplatz absolviert hat,
+- 5. zwei Unterrichtseinheiten praktische Schulung im öffentlichen Verkehr als Lenker absolviert hat,
+- 6. die ausreichende Fahrzeugbeherrschung gegenüber dem Instruktor oder dem Fahrlehrer nachgewiesen hat,
+- 7. eine Einwilligungserklärung eines Erziehungsberechtigten vorlegt, sofern er das 16. Lebensjahr noch nicht vollendet hat,
+- 8. noch keinen Mopedausweis besitzt und
+- 9. schriftlich gegenüber der ermächtigten Einrichtung bestätigt hat, dass über ihn kein aufrechtes Lenkverbot verhängt wurde.
+Eine Unterrichtseinheit hat 50 Minuten zu betragen. Die in Z 4 genannte praktische Schulung kann zugunsten der in Z 5 genannten Schulung verkürzt werden, sofern die Dauer der gesamten praktischen Schulung pro Kandidat nicht weniger als acht Unterrichtseinheiten beträgt.
+(2) Die in Abs. 1 Z 4 und 5 genannte praktische Schulung darf der Antragsteller auf einem Fahrzeug der Fahrzeugkategorie (Motorfahrrad, vierrädriges Leichtkraftfahrzeug, Invalidenkraftfahrzeug) seiner Wahl absolvieren. Der Berechtigungsumfang des Mopedausweises ist dementsprechend auf das Lenken von Fahrzeugen dieser Fahrzeugkategorie einzuschränken. Wird die Berechtigung für mehrere der genannten Fahrzeugkategorien beantragt, so ist die in Abs. 1 Z 4 genannte praktische Ausbildung auf Fahrzeugen der jeweiligen Kategorie zu absolvieren. Das gilt auch, wenn nach Erwerb des Mopedausweises eine Ausdehnung auf weitere Fahrzeugkategorien beantragt wird. Für den Erwerb der Berechtigung zum Lenken eines einspurigen Kraftfahrzeuges ist jedenfalls eine Schulung nach Abs. 1 Z 5 zu absolvieren. Auf der ersten Seite des Mopedausweises ist der jeweilige Berechtigungsumfang mittels Stempel oder sonstigem Aufdruck ersichtlich zu machen. Werden die Berechtigungen für mehrere Fahrzeugkategorien erworben, so sind diese in einem Mopedausweisdokument zusammenzufassen.
+(3) Zur Durchführung der praktischen Schulung gemäß Abs. 1 Z 4 und 5 sind Fahrschulen und Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, berechtigt. Die praktische Schulung ist unter der Leitung eines Fahrlehrers oder eines besonders geeigneten Instruktors gemäß § 4a Abs. 6 durchzuführen. Die Instruktoren müssen zur Durchführung der praktischen Schulung gemäß Abs. 1 Z 5 entsprechende Kenntnisse für Schulfahrten im öffentlichen Verkehr haben und eine diesbezügliche Ergänzungsausbildung in einer berechtigten Ausbildungsstätte gemäß § 116 Abs. 6a KFG oder beim Fachverband der Fahrschulen nachweisen. Bei der praktischen Schulung gemäß Abs. 1 Z 5 für Motorfahrräder darf ein Fahrlehrer oder Instruktor höchstens zwei Kandidaten gleichzeitig begleiten.
+(4) Liegen die Voraussetzungen des § 15 Abs. 2 vor, hat der Besitzer des Mopedausweises gegebenenfalls die Ausstellung eines neuen Mopedausweises (Duplikat) im gleichen Berechtigungsumfang unverzüglich bei der ermächtigten Einrichtung zu beantragen. Mit der Ausstellung des neuen Mopedausweises verliert der bisherige Mopedausweis seine Gültigkeit und ist, sofern dies möglich ist, der ermächtigten Einrichtung unverzüglich abzuliefern.
 (5) Vor Vollendung des 20. Lebensjahres darf ein Motorfahrrad, ein vierrädriges Leichtkraftfahrzeug und ein Invalidenkraftfahrzeug nur in Betrieb genommen und gelenkt werden, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (6) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrssicherheit, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
-- 1. den Inhalt, den Umfang, die Art und den Nachweis der Kenntnisse gemäß Abs. 1 und Abs. 3a,
+- 1. den Inhalt, den Umfang, die Art und den Nachweis der Kenntnisse gemäß Abs. 1 Z 3,
 - 2. die fachlichen und räumlichen Voraussetzungen, unter denen eine Ermächtigung gemäß § 36 Abs. 1 zu erteilen ist und
 - 3. die Form und den Inhalt des Ausweises.
 
@@ -993,9 +1002,9 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (8) Die eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Sie sind für die Vollziehung dieses Bundesgesetzes zu verwenden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40030488","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 37a","id":"NOR40108946","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
-§ 37a. Wer entgegen der Bestimmung des § 14 Abs. 8 ein Kraftfahrzeug in Betrieb nimmt oder lenkt, begeht eine Verwaltungsübertretung und ist, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt, mit einer Geldstrafe von 218 Euro bis 3 633 Euro, im Falle ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei der Strafbemessung sind auch der Grad der Alkoholisierung und die Häufigkeit der Verstöße zu berücksichtigen.
+§ 37a. Wer entgegen der Bestimmung des § 14 Abs. 8 ein Kraftfahrzeug in Betrieb nimmt oder lenkt, begeht eine Verwaltungsübertretung und ist, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt, mit einer Geldstrafe von 300 Euro bis 3700 Euro, im Falle ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei der Strafbemessung sind auch der Grad der Alkoholisierung und die Häufigkeit der Verstöße zu berücksichtigen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40071569","since":"2006-10-01","amended_by":"BGBl. I Nr. 152/2005"} -->
@@ -1041,7 +1050,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 93/2009)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40071574","since":"2006-03-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 41","id":"NOR40108948","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
@@ -1053,6 +1062,14 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (6) Die Bestimmung des § 1 Abs. 6 Z 2 gilt nicht für Personen, die vor dem 1. Juli 1991 das 16. Lebensjahr vollendet haben.
 (7) Besitzern einer noch nicht abgelaufenen Bestätigung gemäß § 79 Abs. 3 KFG 1967 in der Fassung BGBl. I Nr. 103/1997 ist auf Antrag eine Lenkberechtigung im gleichen Berechtigungsumfang zu erteilen, wobei § 64 Abs. 6 KFG 1967 sinngemäß gilt.
 (8) Die mit 1. März 2006 anhängigen Verfahren sind nach der zu diesem Zeitpunkt geltenden Rechtslage fortzuführen. Die mit 1. Oktober 2006 anhängigen Verfahren sind nach der zu diesem Zeitpunkt geltenden Rechtslage fortzuführen.
+(9) Im Hinblick auf die Änderungen durch BGBl. I Nr. 93/2009 gelten folgende Übergangsvorschriften:
+- 1. Personen, die
+  - a. bereits im Besitz eines Mopedausweises für Motorfahrräder oder Invalidenkraftfahrzeuge nach den bis 1. September 2009 geltenden Bestimmungen sind, haben für den Erwerb eines Mopedausweises für vierrädrige Leichtkraftfahrzeuge nur die praktische Ausbildung gemäß § 31 Abs. 1 Z 4 auf einem solchen Fahrzeug zu absolvieren,
+  - b. bereits im Besitz eines Mopedausweises für vierrädrige Leichtkraftfahrzeuge nach den bis 1. September 2009 geltenden Bestimmungen sind, können bis zum 1. September 2011 bei einer ermächtigten Einrichtung die Ausstellung eines Mopedausweises für Motorfahrräder und/oder Invalidenkraftfahrzeuge ohne zusätzliche praktische Ausbildung beantragen; nach diesem Zeitpunkt ist die Ausbildung gemäß § 31 Abs. 1 Z 4 auf einem Fahrzeug der betreffenden Kategorie zu absolvieren,
+  - c. glaubhaft machen, dass sie vor dem 1. September 2009 zulässigerweise ein Motorfahrrad gelenkt haben ohne im Besitz eines Mopedausweises zu sein, ist von einer ermächtigten Einrichtung auf Antrag bis zum 1. September 2011 ein Mopedausweis für Motorfahrräder und/oder Invalidenkraftfahrzeuge auszustellen.
+Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Mopedausweisen ist zulässig, sofern diese gemäß § 14 Abs. 4 zweiter Satz gültig sind.
+- 2. Bewerbern um einen Mopedausweis, die mit 1. September 2009 das 15. Lebensjahr vollendet haben oder es spätestens am 1. März 2010 vollenden und die mit der Ausbildung zum Erwerb eines Mopedausweises bereits begonnen haben, darf der Mopedausweis bis zum 1. März 2010 unter Anwendung der bisher geltenden Bestimmungen ausgestellt werden. Dabei ist Bewerbern um einen Mopedausweis für vierrädrige Leichtkraftfahrzeuge auf Antrag auch ein Mopedausweis für Motorfahrräder und/oder Invalidenkraftfahrzeuge auszustellen.
+- 3. Jene Verfahren zur Entziehung einer Lenkberechtigung, die mit 31. August 2009 anhängig waren, sind nach der bisher geltenden Rechtslage fortzuführen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
