@@ -28,13 +28,13 @@ language_status: "official"
 (2) Den Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur steht ein Leiter vor. Dieser vertritt die Behörde nach außen, beaufsichtigt die Tätigkeiten der ihm unterstehenden Organe und erteilt ihnen erforderlichenfalls Weisungen. Er ist im Einzelfall befugt, die Amtsverrichtungen aller ihm untergeordneten Organe selbst zu übernehmen oder mit der Wahrnehmung staatsanwaltschaftlicher Aufgaben aus schwerwiegenden Gründen einen anderen als den nach der Geschäftsverteilung zuständigen Staatsanwalt zu betrauen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40105175","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 2a","id":"NOR40110136","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Korruptionsstaatsanwaltschaft**
-§ 2a. (1) Zur Durchführung einer wirksamen bundesweiten Verfolgung von Korruption, gerichtlich strafbaren Verletzungen der Amtspflicht und verwandten Straftaten sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz des Oberlandesgerichts Wien für das gesamte Bundesgebiet unter der Bezeichnung „Korruptionsstaatsanwaltschaft“ (KStA) eine zentrale Staatsanwaltschaft.
-(2) Der Wirkungsbereich der KStA erstreckt sich auf das gesamte Bundesgebiet. Außenstellen der KStA sind am Sitz der Oberstaatsanwaltschaften Linz, Innsbruck und Graz einzurichten. Die personelle Ausstattung der KStA und ihrer Außenstellen hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnissen, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen im Tätigkeitsbereich Bedacht zu nehmen.
+§ 2a. (1) Zur Durchführung einer wirksamen bundesweiten Verfolgung von Korruption, (§ 20a Abs. 1 StPO) sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz der Oberstaatsanwaltschaft Wien für das gesamte Bundesgebiet unter der Bezeichnung „Korruptionsstaatsanwaltschaft“ (KStA) eine zentrale Staatsanwaltschaft.
+(2) Der Wirkungsbereich der KStA erstreckt sich auf das gesamte Bundesgebiet. Die personelle Ausstattung der KStA hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen im Tätigkeitsbereich Bedacht zu nehmen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 40/2009)
-(4) Für die KStA sind im Übrigen die für die Staatsanwaltschaften geltenden Bestimmungen dieses Bundesgesetzes sinngemäß mit der Maßgabe anzuwenden, dass sie in den Fällen des § 8 Abs. 1 der Oberstaatsanwaltschaft Wien gemäß § 8 Abs. 3 zweiter Satz zu berichten hat. Die Oberstaatsanwaltschaft Wien hat sodann gemäß § 8a vorzugehen.
+(4) In den im Gesetz vorgesehenen Fällen hat die KStA der Oberstaatsanwaltschaft Wien zu berichten. § 8 Abs. 1 erster Satz gilt sinngemäß mit der Maßgabe, dass die KStA vor einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. bis 12. Hauptstücks der StPO zu berichten hat.
 (5) Die KStA hat dem Bundesminister für Justiz bis Ende April eines jeden Jahres über die im abgelaufenen Kalenderjahr erledigten und über die noch anhängigen Strafsachen zu berichten. In diesen Bericht hat die KStA ihre Wahrnehmungen über Zustand und Gang der Korruptionsbekämpfung sowie über Mängel der Gesetzgebung oder des Geschäftsganges aufzunehmen und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 
 ## § 3
@@ -57,7 +57,7 @@ language_status: "official"
 (4) Die Staatsanwälte und die Bezirksanwälte sind berechtigt, zur Durchführung ihrer dienstlichen Verrichtungen bei den Bezirksgerichten deren Geschäftsstellen in Anspruch zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40093875","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40110137","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Abschnitt III**
 **Innere Einrichtung der Staatsanwaltschaften. Berichte**
@@ -65,8 +65,8 @@ language_status: "official"
 § 5. (1) Die einer Staatsanwaltschaft nach den gesetzlich festgelegten Zuständigkeiten obliegenden Aufgaben sind auf Referate aufzuteilen, die mit der erforderlichen Anzahl von Staatsanwälten zu besetzen sind.
 (2) Referate dürfen nur nach Maßgabe der systemisierten Staatsanwaltsplanstellen (abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung) eröffnet werden. Weder für die Sprengelstaatsanwälte noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Staatsanwälte dürfen eigene Referate eröffnet werden.
 (3) Bei Staatsanwaltschaften mit vier oder mehr systemisierten Staatsanwaltsplanstellen sind die Referate zu Gruppen zusammenzufassen, die vom Behördenleiter oder von einem Ersten Stellvertreter oder von einem allfälligen Gruppenleiter geleitet werden. Jedes Referat darf nur einer Gruppe zugeordnet werden. Die Zahl der Gruppen darf die Zahl der bei der Staatsanwaltschaft systemisierten Planstellen für den Leiter, für den (die) Ersten Stellvertreter und für den (die) Gruppenleiter nicht übersteigen.
-(4) Dem Leiter einer staatsanwaltlichen Gruppe obliegt im Rahmen der Aufsicht über die unterstellten Staatsanwälte insbesondere auch die Revision ihrer Erledigungen. Der Leiter einer Staatsanwaltschaft kann Staatsanwälten, die über die entsprechende Eignung verfügen und mindestens ein Jahr als Staatsanwalt oder als Richter tätig waren, die Leitung des Ermittlungsverfahrens mit Ausnahme der Beendigung oder Fortführung nach dem 10. und 11. Hauptstück der StPO sowie der Erhebung der Anklage zur selbständigen Behandlung übertragen. Staatsanwälten, die insgesamt fünf Jahre als Staatsanwalt oder als Richter tätig waren, kann der Leiter nach Maßgabe ihrer persönlichen und fachlichen Eignung darüber hinaus bestimmte allgemein umschriebene Aufgaben und Befugnisse zur gänzlich selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung dieser Aufgaben und Befugnisse Bedacht zu nehmen.
-(5) Die Einstellung des Verfahrens wegen einer Straftat, für die das Landesgericht als Geschworenen- oder Schöffengericht im Hauptverfahren zuständig wäre, und die Behandlung darauf gerichteter Anträge (§ 108 StPO), die Behandlung eines Einspruchs wegen Rechtsverletzung (§ 106 StPO) oder eines Antrags auf Fortführung des Verfahrens (§ 195) sowie eine Fortführung des Verfahrens gemäß § 193 Abs. 2 Z 2 StPO ist jedenfalls einer Revision vorzubehalten.
+(4) Dem Leiter einer staatsanwaltlichen Gruppe obliegt im Rahmen der Aufsicht über die unterstellten Staatsanwälte insbesondere auch die Revision ihrer Erledigungen. Der Leiter einer Staatsanwaltschaft kann Staatsanwälten, die über die entsprechende Eignung verfügen und mindestens ein Jahr als Staatsanwalt oder als Richter tätig waren, die Leitung des Ermittlungsverfahrens mit Ausnahme der Einbringung der Anklage beim Landesgericht als Schöffen- oder Geschworenengericht zur selbständigen Behandlung übertragen. Staatsanwälten, die insgesamt fünf Jahre als Staatsanwalt oder als Richter tätig waren, kann der Leiter nach Maßgabe ihrer persönlichen und fachlichen Eignung darüber hinaus bestimmte allgemein umschriebene Aufgaben und Befugnisse zur gänzlich selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung dieser Aufgaben und Befugnisse Bedacht zu nehmen.
+(5) Die Einstellung des Verfahrens wegen einer Straftat, für die das Landesgericht als Geschworenen- oder Schöffengericht im Hauptverfahren zuständig wäre, und die Behandlung darauf gerichteter Anträge (§ 108 StPO) oder eines Antrags auf Fortführung des Verfahrens wegen solcher Straftaten ist jedenfalls einer Revision vorzubehalten.
 (6) Die Zusammenfassung von Referaten in Gruppen und die Übertragung bestimmter Geschäfte zur selbständigen Behandlung entbinden den Behördenleiter nicht von seinen Aufsichtspflichten.
 
 ## § 6
@@ -95,21 +95,21 @@ language_status: "official"
 § 7. Bei den Staatsanwaltschaften wird eine Geschäftsstelle eingerichtet, die mit der erforderlichen Anzahl von Beamten oder Vertragsbediensteten zu besetzen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40093879","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40110138","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Berichte der Staatsanwaltschaften**
-§ 8. (1) Die Staatsanwaltschaften haben über Strafverfahren, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Person des Tatverdächtigen ein besonderes öffentliches Interesse besteht, oder in denen noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung zu beurteilen sind, von sich aus der jeweils übergeordneten Oberstaatsanwaltschaft unter Mitteilung der etwa schon getroffenen Anordnungen zu berichten und in diesen Berichten zum beabsichtigten weiteren Vorgehen Stellung zu nehmen. Über Strafanzeigen gegen Mitglieder eines allgemeinen Vertretungskörpers ist jedenfalls zu berichten, wenn ein Zusammenhang mit der politischen Tätigkeit des Mitglieds nicht auszuschließen ist.
+§ 8. (1) Die Staatsanwaltschaften haben über Strafverfahren, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Person des Tatverdächtigen ein besonderes öffentliches Interesse besteht, oder in denen noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung zu beurteilen sind, von sich aus der jeweils übergeordneten Oberstaatsanwaltschaft unter Mitteilung der etwa schon getroffenen Anordnungen zu berichten und in diesen Berichten zum beabsichtigten weiteren Vorgehen Stellung zu nehmen. Über Strafverfahren gegen Mitglieder eines allgemeinen Vertretungskörpers ist jedenfalls zu berichten, es sei denn, dass ein Zusammenhang mit der politischen Tätigkeit des Mitglieds auszuschließen ist.
 (2) Die Oberstaatsanwaltschaften können in Wahrnehmung ihrer Aufsichts- und Weisungsbefugnisse, insbesondere auch zur Förderung einer einheitlichen Rechtsanwendung, schriftlich anordnen, dass ihnen über bestimmte Gruppen von Strafsachen Bericht erstattet werde; sie können auch in Einzelfällen Berichte anfordern.
-(3) Berichte nach Abs. 1 sind anlässlich der ersten Anordnung zu erstatten, in zweifelhaften Fällen schon davor (Anfallsbericht). Über den Fortgang des Verfahrens ist jedenfalls vor einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. bis 12. Hauptstückes der StPO und im Hauptverfahren, jedenfalls vor dem Rücktritt von der Anklage und vor Abgabe eines Verzichts auf die Rechtsmittel der Nichtigkeitsbeschwerde oder Berufung zu berichten.
-(4) Im Übrigen richtet sich Zeitpunkt und Art der Berichterstattung nach den besonderen Anordnungen der Oberstaatsanwaltschaften. Der Pflicht zur Berichterstattung über eine beabsichtige Verfügung oder Erledigung stehen Anordnungen und Anträge, die wegen Gefahr im Verzug sofort gestellt werden müssen, nicht entgegen.
+(3) Berichte nach Abs. 1 sind anlässlich der ersten Anordnung zu erstatten, in zweifelhaften Fällen schon davor (Anfallsbericht). Im Übrigen richten sich Zeitpunkt und Art der Berichterstattung über den Fortgang des Verfahrens nach den besonderen Anordnungen der Oberstaatsanwaltschaften.
+(4) Der Pflicht zur Berichterstattung über eine beabsichtige Verfügung oder Erledigung stehen Anordnungen und Anträge, die wegen Gefahr im Verzug sofort gestellt werden müssen, nicht entgegen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40093880","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 8a","id":"NOR40110139","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Erlässe und Berichte der Oberstaatsanwaltschaften**
-§ 8a. (1) Die Oberstaatsanwaltschaften haben Berichte gemäß § 8 zu prüfen und das Ergebnis der Prüfung samt den gegebenenfalls erforderlichen Anordnungen der berichtenden Staatsanwaltschaft mitzuteilen.
+§ 8a. (1) Die Oberstaatsanwaltschaften haben Berichte gemäß § 8 zu prüfen und gegebenenfalls die erforderlichen Anordnungen zu erteilen.
 (2) Soweit nicht bloß Strafsachen mit räumlich begrenzter Bedeutung betroffen sind, haben die Oberstaatsanwaltschaften Berichte gemäß § 8 Abs. 1 mit einer Stellungnahme, ob gegen das beabsichtigte Vorgehen oder die Art der zur Genehmigung vorgelegten Erledigung ein Einwand besteht, dem Bundesminister für Justiz vorzulegen, der sodann gegenüber der berichtenden Oberstaatsanwaltschaft gemäß Abs. 1 vorzugehen hat.
-(3) Zur Förderung einer einheitlichen Rechtsanwendung sowie zur Berichterstattung gegenüber gesetzgebenden Körperschaften, ihren Organen und internationalen Organisationen kann der Bundesminister für Justiz gemäß § 8 Abs. 2 vorgehen. Er kann in diesen Fällen von den Oberstaatsanwaltschaften auch Berichte über die Sachbehandlung in einzelnen Verfahren anfordern. Dies ist im Tagebuch und im Ermittlungsakt ersichtlich zu machen.
+(3) In Wahrnehmung seiner Aufsichts- und Weisungsbefugnisse (§ 29a), zur Förderung einer einheitlichen Rechtsanwendung sowie zur Berichterstattung gegenüber gesetzgebenden Körperschaften, ihren Organen und internationalen Organisationen kann der Bundesminister für Justiz gemäß § 8 Abs. 2 vorgehen. Er kann in diesen Fällen von den Oberstaatsanwaltschaften auch Berichte über die Sachbehandlung in einzelnen Verfahren anfordern. Dies ist im Tagebuch ersichtlich zu machen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12011465","since":"1986-07-01"} -->
@@ -128,10 +128,10 @@ language_status: "official"
 (5) Die Staatsanwaltschaften und die Oberstaatsanwaltschaften haben unbeschadet der Verpflichtung nach Abs. 2 an Statistiken und automationsunterstützten Informationssystemen im Justizbereich durch Beistellung von Daten und Unterlagen mitzuwirken. Auch die Generalprokuratur hat gegebenenfalls einen Beitrag zu Statistiken und Informationssystemen zu leisten.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40093882","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 10a","id":"NOR40110140","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Berichte über besondere Ermittlungsmaßnahmen**
-§ 10a. (1) Über beabsichtigte Anordnungen einer optischen oder akustischen Überwachung von Personen nach § 136 Abs. 1 Z 2 und 3 StPO oder eines automationsunterstützten Datenabgleichs nach § 141 Abs. 2 und Abs. 3 StPO haben die Staatsanwaltschaften den Oberstaatsanwaltschaften zu berichten; § 8 Abs. 4 letzter Satz gilt entsprechend.
+§ 10a. (1) Über beabsichtigte Anordnungen einer optischen oder akustischen Überwachung von Personen nach § 136 Abs. 1 Z 2 und 3 StPO oder eines automationsunterstützten Datenabgleichs nach § 141 Abs. 2 und Abs. 3 StPO haben die Staatsanwaltschaften den Oberstaatsanwaltschaften zu berichten; § 8 Abs. 4 gilt entsprechend.
 (2) Über Strafsachen, in denen eine optische oder akustische Überwachung von Personen nach § 136 StPO oder ein automationsunterstützter Datenabgleich nach § 141 StPO angeordnet wurde, haben die Staatsanwaltschaften den Oberstaatsanwaltschaften alljährlich gesonderte Berichte vorzulegen und in den Fällen des Abs. 1 Ausfertigungen der entsprechenden Anordnungen samt gerichtlicher Bewilligung anzuschließen. Die Berichte haben insbesondere zu enthalten:
 - 1. die Anzahl der Fälle, in denen die optische oder akustische Überwachung von Personen oder ein automationsunterstützter Datenabgleich angeordnet wurde, sowie die Anzahl der von einer Überwachung betroffenen und der durch einen Datenabgleich ausgeforschten Personen,
 - 2. den Zeitraum der einzelnen Überwachungsmaßnahmen,
@@ -188,10 +188,10 @@ language_status: "official"
 § 33. Alle staatsanwaltschaftlichen Behörden sind berechtigt, zur Wahrnehmung ihrer Aufgaben in die gerichtlichen Akten Einsicht zu nehmen und Auskünfte über deren Inhalt einzuholen. In Beratungsprotokolle darf jedoch nur dann Einsicht genommen werden, wenn dies zur Prüfung einer behaupteten Gesetzesverletzung erforderlich ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40106027","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40110141","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Tagebuch**
-§ 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften ab Einbringen der Anklage nach Maßgabe des § 34a ein Tagebuch geführt werden.
+§ 34. (1) Für jede Strafsache soll bei den Staatsanwaltschaften ab Einbringen der Anklage nach Maßgabe des § 34a ein Tagebuch geführt werden. Der Leiter kann jedoch für bestimmte Fälle anordnen, dass Tagebücher auch für das Ermittlungsverfahren zu führen sind.
 (2) Die Gründe für die Einstellung, Abbrechung und Fortführung des Ermittlungsverfahrens, für eine diversionelle Erledigung, die Zurückziehung eines Strafantrags, einer Anklage sowie eines Antrags auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher sind in das Tagebuch einzutragen.
 (3) Von Strafanträgen, Anklageschriften, Anträgen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und Rechtsmittelschriften ist die Urschrift, von Berichten und Anordnungen von Zwangsmaßnahmen eine Ausfertigung dem Tagebuch anzuschließen. Die Ergebnisse der Hauptverhandlung sowie allfällige Rechtsmittelerklärungen sind im Tagebuch festzuhalten.
 (4) Bei Einbringung eines Strafantrages sind Umstände, die für die Anklageerhebung, die Beweisführung und die Strafzumessung wichtig sind, stichwortartig zu vermerken.
