@@ -283,12 +283,12 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 - 5. vor Erlassung von Richtlinien des Insolvenz-Entgelt-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach §11 übergegangene Forderungen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40108851","since":"2009-07-01","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"§ 13a","id":"NOR40118110","since":"2009-09-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung**
 § 13a. (1) Der Anspruch des Arbeitnehmers auf Insolvenz-Entgelt umfaßt auch die auf den Dienstnehmer entfallenden Beitragsanteile zur gesetzlichen Sozialversicherung.
 (2) Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung, die für gesicherte Ansprüche fällig werden und Dienstnehmerbeitragsanteile, soweit diese bis längstens zwei Jahre vor der Konkurseröffnung bzw. vor jenen Zeitpunkten, welche dieser gemäß § 1 Abs. 1 gleichgestellt sind, rückständig sind, schuldet der Insolvenz-Entgelt-Fonds dem zur Beitragseinhebung zuständigen Sozialversicherungsträger. Die Verrechnung hat zwischen diesem Sozialversicherungsträger und dem Fonds nach Maßgabe der folgenden Bestimmungen im direkten Wege zu erfolgen.
-(3) Die von den Sozialversicherungsträgern im beantragten oder durchgeführten Insolvenzverfahren oder durch die Verwertung von Absonderungs- und diesen gleichgestellten Rechten sowie von Aussonderungsrechten nicht hereinbringbaren Dienstnehmerbeitragsanteile für die in Abs. 2 genannten Zeiträume sind vom zuständigen Sozialversicherungsträger für alle im laufenden Kalenderjahr im nachstehenden Sinne beendeten Insolvenzfälle dem Fonds bis Ende April des Folgejahres bekanntzugeben. Als Beendigung der Insolvenz gelten:
+(3) Die von den Sozialversicherungsträgern im beantragten oder durchgeführten Insolvenzverfahren oder durch die Verwertung von Absonderungs- und diesen gleichgestellten Rechten sowie von Aussonderungsrechten nicht hereinbringbaren Dienstnehmerbeitragsanteile für die in Abs. 2 genannten Zeiträume sind vom zuständigen Sozialversicherungsträger für alle im laufenden Kalenderjahr im nachstehenden Sinne beendeten Insolvenzfälle dem Fonds bis Ende April des Folgejahres bekanntzugeben. Auch hinsichtlich der Dienstnehmerbeitragsanteile, die nach § 67a Abs. 2 und Abs. 13 ASVG nicht einbringlich gemacht werden konnten, hat der zur Beitragseinhebung zuständige Sozialversicherungsträger zuerst nach dem ersten Satz vorzugehen. Als Beendigung der Insolvenz gelten:
 - 1. die Aufhebung des Konkursverfahrens, im Falle eines Zwangsausgleiches dessen Erfüllung;
 - 2. die Erfüllung des Ausgleiches;
 - 3. das Erlöschen oder die Aufhebung der Geschäftsaufsicht;
