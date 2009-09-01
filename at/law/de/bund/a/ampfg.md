@@ -42,7 +42,7 @@ language_status: "official"
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40104474","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40108790","since":"2009-09-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Arbeitslosenversicherungsbeitrag**
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
@@ -55,7 +55,7 @@ language_status: "official"
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
 (7) Für Lehrlinge, die in einer Ausbildungseinrichtung gemäß § 8b Abs. 14, § 30 oder § 30b BAG oder § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 198/1990, ausgebildet werden, ist der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
-(8) Für Personen, die der Pflichtversicherung unterliegen und das 57. Lebensjahr vollendet haben oder das 56. Lebensjahr vor dem 1. Juli 2008 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
+(8) Für Personen, die der Pflichtversicherung unterliegen und das 58. Lebensjahr vollendet haben oder das 57. Lebensjahr vor dem 1. September 2009 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40099661","since":"2008-07-01","amended_by":"BGBl. I Nr. 84/2008"} -->
@@ -94,46 +94,6 @@ language_status: "official"
 (2) Die Sozialversicherungsträger haben die Beiträge an die vom Bundesminister für Wirtschaft und Arbeit bestimmte Stelle abzuführen. Die näheren Bestimmungen über das Verfahren bei Verrechnung, Abfuhr und Aufrechnung der Beiträge werden durch Verordnung des Bundesministers für Wirtschaft und Arbeit getroffen.
 (3) Soweit die Sozialversicherungsträger, ausgenommen die Betriebskrankenkassen, an der Einhebung des Arbeitslosenversicherungsbeitrages und des Zuschlages gemäß §12 Abs.1 Z4 des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr.324/1977, mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung. Der Bundesminister für Wirtschaft und Arbeit hat die Höhe der Vergütung und die Zahlungsweise nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger unter Berücksichtigung der bisher geleisteten Einhebungsvergütung und der zu erwartenden Kostenentwicklung nach den Grundsätzen der Einfachheit, Zweckmäßigkeit und Sparsamkeit durch Verordnung festzusetzen.
 (4) Der Bundesminister für Wirtschaft und Arbeit kann durch Beauftragte bei den Sozialversicherungsträgern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
-
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR40053755","since":"2004-08-01"} -->
-
-**Arbeitslosenversicherungsbeitrag bei Einstellung Älterer**
-§ 5a. (1) Stellt ein Dienstgeber eine Person, die das 50. Lebensjahr vollendet oder überschritten hat, ein, so entfällt für diese Person der Dienstgeberbeitrag zur Arbeitslosenversicherung (§ 2 Abs. 1 bis 3).
-(2) Ein Entfall gemäß Abs. 1 tritt nicht ein, wenn
-- 1. die eingestellte Person bereits vor Vollendung des 50. Lebensjahres beim selben Dienstgeber beschäftigt war, es sei denn, der Zeitpunkt der Beendigung des vorangegangenen Dienstverhältnisses im Sinne des § 11 ASVG liegt mehr als drei Jahre vor der Einstellung zurück, oder
-- 2. die eingestellte Person innerhalb eines Konzerns (§ 15 Aktiengesetz 1965, BGBl. Nr. 98, § 115 GmbH-Gesetz, RGBl. Nr. 58/1906) oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) von einem Unternehmen zu einem anderen Unternehmen wechselt oder
-- 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder die eingestellte Person nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt wird.
-
-## § 5b
-<!-- {"label":"§ 5b","id":"NOR40059366","since":"2005-01-01"} -->
-
-**Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer**
-§ 5b. (1) Wird das Dienstverhältnis einer Person, die zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, aufgelöst, so hat der Dienstgeber einen Beitrag zu entrichten, wenn das Dienstverhältnis mindestens zehn Jahre gedauert hat. Bei der Berechnung der Dauer des Dienstverhältnisses werden Unterbrechungen der Beschäftigung bis zu einem Jahr sowie die Zeit der Beschäftigung in einem anderen Unternehmen innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) eingerechnet.
-(2) Die Beitragspflicht besteht nicht, wenn
-- 1. die Dienstnehmerin oder der Dienstnehmer
-  - a) gekündigt hat oder
-  - b) ohne wichtigen Grund vorzeitig ausgetreten ist oder
-  - c) aus gesundheitlichen Gründen vorzeitig ausgetreten ist oder
-  - d) im Zeitpunkt der Auflösung des Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
-  - e) zum Zeitpunkt der Auflösung des Dienstverhältnisses die Anspruchsvoraussetzungen für eine andere (vorzeitige) Alterspension als die Korridorpension gemäß § 4 Abs. 2 des Allgemeinen Pensionsgesetzes (APG), BGBl. I Nr. 142/2004, erfüllt oder
-  - f) im Zeitpunkt der Auflösung des Dienstverhältnisses die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt oder
-- 2. die Entlassung gerechtfertigt ist oder
-- 3. innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) im unmittelbaren Anschluss an das beendete Dienstverhältnis ein neues Dienstverhältnis begründet wird oder
-- 4. ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt oder
-- 5. der Betrieb stillgelegt wird oder
-- 6. ein Teilbetrieb stillgelegt wird und keine Beschäftigungsmöglichkeit in einem anderen Teilbetrieb besteht.
-(3) Der Beitrag ist in einem Betrag zu entrichten und ist wie folgt zu bemessen:
-- 1. Beitragsgrundlage ist die letzte volle Beitragsgrundlage einschließlich anteiliger Sonderzahlungen des gelösten Dienstverhältnisses.
-- 2. Ab Vollendung des 50. Lebensjahres der Dienstnehmerin oder des Dienstnehmers beträgt der Beitrag 20 vH der Beitragsgrundlage und erhöht sich mit jedem weiteren vollendeten Vierteljahr um jeweils 15 vH bis zum Höchstausmaß von 260 vH. Ab Vollendung des 56. Lebensjahres vermindert sich der Grundbetrag von 260 vH mit jedem weiteren vollendeten Vierteljahr um jeweils 15 vH bis auf ein Mindestausmaß von 80 vH.
-- 3. Der so errechnete Beitrag erhöht sich bei einer Dauer des Dienstverhältnisses von mehr als zehn Jahren für jedes weitere vollendete Jahr um jeweils 2 vH, jedoch um nicht mehr als 30 vH.
-
-## § 5c
-<!-- {"label":"§ 5c","id":"NOR12112110","since":"1996-07-01"} -->
-
-**Zuständigkeit, Verfahren**
-§ 5c. (1) Die Vorschreibung, Einhebung der Beiträge und Feststellung der Beitragspflicht gemäß § 5b obliegt dem örtlich zuständigen Krankenversicherungsträger nach dem für die Feststellung der Versicherungspflicht und für die Abfuhr der Dienstgeberbeiträge zur Krankenversicherung maßgebenden Verfahren. Im Einspruchsverfahren entscheidet der Landeshauptmann endgültig. § 5 Abs. 3 (Einhebungsvergütung) ist anzuwenden.
-(2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40104475","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
