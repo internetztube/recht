@@ -49,7 +49,7 @@ als nach Abs.2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenz
 (6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach §45 Abs.1 und 2 WG2001.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40065398","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40109890","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **Besoldung**
 § 4. (1) Auf Soldaten, die Auslandseinsatzpräsenzdienst leisten, sind ausschließlich folgende Bestimmungen des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31/2001, anzuwenden:
@@ -62,14 +62,14 @@ als nach Abs.2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenz
 (2) Soldaten, die Auslandseinsatzpräsenzdienst leisten, gebührt für die Dauer dieses Präsenzdienstes eine Geldleistung, die gebildet wird aus
 - 1. dem Grundbetrag und
 - 2. der Auslandseinsatzzulage.
-(3) Der Bundesminister für Landesverteidigung hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade in Hundertsätzen des Gehaltes vergleichbarer Militärpersonen nach dem Gehaltsgesetz 1956 (GehG), BGBl. Nr. 54, nach den jeweiligen militärischen Erfordernissen durch Verordnung festzusetzen.
-(4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und -hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
+(3) Der Bundesminister für Landesverteidigung und Sport hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade in Hundertsätzen des Gehaltes vergleichbarer Militärpersonen nach dem Gehaltsgesetz 1956 (GehG), BGBl. Nr. 54, nach den jeweiligen militärischen Erfordernissen durch Verordnung festzusetzen.
+(4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40080133","since":"2006-07-25","amended_by":"BGBl. I Nr. 116/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40109891","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **Gemeinsame Bestimmungen über die Besoldung**
-§ 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
+§ 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung und Sport hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
 (1a) Gilt ein Soldat aus dem Ausbildungsdienst als nach § 3 Abs. 2 vorzeitig entlassen, so entfällt die Verpflichtung zur Leistung eines Erstattungsbetrages nach § 6 Abs. 4 HGG 2001.
 (2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag der verhältnismäßige Teil dieser Geldleistung.
 (3) Beträge nach diesem Bundesgesetz sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
@@ -88,12 +88,12 @@ als nach Abs.2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenz
 - 4. Die Geldbuße und die Ersatzgeldstrafe sind bei Bedarf auch durch Abzug vom Grundbetrag und der Auslandseinsatzzulage zu vollstrecken. Beim Grundbetrag darf dabei der Abzug 15 vH des für den jeweiligen Kalendermonat gebührenden Betrages nicht übersteigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40047440","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40109892","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **Zuständigkeit**
 § 7. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz sowie nach dem Wehrgesetz 2001 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, obliegt
 - 1. in erster Instanz dem Heerespersonalamt und
-- 2. in zweiter Instanz dem Bundesminister für Landesverteidigung.
+- 2. in zweiter Instanz dem Bundesminister für Landesverteidigung und Sport.
 (2) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
 
 ## § 8
@@ -142,7 +142,7 @@ als nach Abs.2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenz
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40065401","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40109893","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **Übergangsbestimmungen**
 § 12. (1) Wird ein Wehrdienst als Zeitsoldat durch einen Auslandseinsatzpräsenzdienst unterbrochen, so hat die Zeit des Auslandseinsatzpräsenzdienstes außer Betracht zu bleiben bei der Bemessung des maßgeblichen Zeitraumes für den Anspruch auf
@@ -154,14 +154,14 @@ Der Auslandseinsatzpräsenzdienst gilt jedoch hinsichtlich des Anspruches auf be
 (4) (Anm.: Tritt mit Ablauf des 31. 12. 2001 außer Kraft)
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 58/2005)
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 58/2005)
-(7) Auf Verfahren nach diesem Bundesgesetz sowie nach dem Wehrgesetz 2001 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, die vor Ablauf des 30. November 2002 noch nicht rechtskräftig abgeschlossen wurden, ist § 7 Abs. 1 in der bis zum Ablauf des 30. November 2002 geltenden Fassung anzuwenden.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 85/2009)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40018678","since":"2001-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40109894","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
 
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 8,
   - a) soweit sich dieser auf Stempel- und Rechtsgebühren sowie auf Bundesverwaltungsabgaben bezieht, der Bundesminister für Finanzen,
   - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
-- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung.
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung und Sport.
