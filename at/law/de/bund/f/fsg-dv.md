@@ -348,10 +348,10 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeiten (§ 11 Abs. 3) verfügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12157979","since":"1997-11-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40109660","since":"2009-09-01"} -->
 
 **Verständigungspflichten**
-§ 13. Den für den Wohnsitz des Ausweisinhabers örtlich zuständigen Behörden erster Instanz sind innerhalb einer Woche jene Personen bekanntzugeben, denen ein Mopedausweis ausgestellt wurde. Der Landeshauptmann kann im Ermächtigungsbescheid dem Ermächtigten auch das Recht zur Ausstellung von Duplikaten (§ 31 Abs. 4 FSG) der von ihm ausgestellten Mopedausweise übertragen. In diesem Fall ist auch die Ausstellung von Duplikaten der Behörde bekanntzugeben.
+§ 13. Der für den Wohnsitz des Ausweisinhabers örtlich zuständigen Behörde erster Instanz sind innerhalb einer Woche jene Personen bekannt zu geben, denen ein Mopedausweis ausgestellt wurde, sofern nicht von der ermächtigten Einrichtung selbst eine Speicherung dieser Personen im Führerscheinregister vorzunehmen ist.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40101698","since":"2008-11-01","amended_by":"BGBl. II Nr. 325/2008"} -->
@@ -485,7 +485,7 @@ Die Psychologen haben die Kommission gemäß § 4a Abs. 6 FSG von der Absolvieru
 | 2. | von der jeweiligen durchführenden Stelle für den jeweiligen Instruktor für die Überprüfung des Vorliegens der persönlichen Voraussetzungen bei einem Instruktor gemäß § 13b Abs. 4 ... | 80 €. |
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40066479","since":"2005-07-21","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 13e","id":"NOR40109661","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
 
 **6. Abschnitt**
 **Besondere Maßnahmen des Vormerksystems**
@@ -509,15 +509,50 @@ Der praktische Teil hat mindestens zwei Unterrichtseinheiten zu umfassen und hat
 Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entsprechendes Lehrmaterial zu verfügen.
 
 ## § 13f
-<!-- {"label":"§ 13f","id":"NOR40066480","since":"2005-07-21","amended_by":"BGBl. II Nr. 221/2005"} -->
+<!-- {"label":"§ 13f","id":"NOR40109662","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
 
 **Anordnung besonderer Maßnahmen**
 § 13f. (1) Für die in § 30a Abs. 2 FSG genannten Delikte sind von der Behörde besondere Maßnahmen wie folgt anzuordnen:
 - 1. bei Delikten gemäß § 30a Abs. 2 Z 1, 2, 3 und 5 FSG eine Nachschulung gemäß § 4a FSG-NV;
-- 2. bei Delikten gemäß § 30a Abs. 2 Z 4, 6, 7 und 11 FSG eine Perfektionsfahrt gemäß § 13a, bei Delikten gemäß § 30a Abs. 2 Z 13 FSG ein Fahrsicherheitstraining gemäß § 13b, bei Delikten gemäß § 30a Abs. 2 Z 4, 6 und 7 FSG kann anstelle der Perfektionsfahrt ein Fahrsicherheitstraining angeordnet werden, wenn die Deliktsbegehung auf mangelnde Fahrzeugbeherrschung zurückzuführen ist;
+- 1a. bei Delikten gemäß § 30a Abs. 2 Z 13 FSG einen Kurs über geeignete Maßnahmen zur Kindersicherung;
+- 2. bei Delikten gemäß § 30a Abs. 2 Z 4, 6, 7 und 11 FSG eine Perfektionsfahrt gemäß § 13a, bei Delikten gemäß § 30a Abs. 2 Z 4, 6 und 7 FSG kann anstelle der Perfektionsfahrt ein Fahrsicherheitstraining angeordnet werden, wenn die Deliktsbegehung auf mangelnde Fahrzeugbeherrschung zurückzuführen ist;
 - 3. bei Delikten gemäß § 30a Abs. 2 Z 9, 10 und 12 FSG, bei letzterem sofern ein Kraftfahrzeug mit nicht entsprechend gesicherter Beladung gelenkt wurde, einen Vortrag oder ein Seminar über geeignete Ladungssicherung gemäß § 13e Abs. 2, bei Delikten gemäß § 30a Abs. 2 Z 12 FSG, sofern ein Kraftfahrzeug gelenkt wurde, dessen technischer Zustand eine Gefährdung der Verkehrssicherheit darstellt, ein Fahrsicherheitstraining gemäß § 13b oder, wenn vor Fahrtantritt keine Fahrzeugkontrolle durchgeführt worden ist, eine Perfektionsfahrt gemäß § 13a;
 - 4. bei Delikten gemäß § 30a Abs. 2 Z 8 FSG eine Nachschulung gemäß § 4a FSG-NV.
 (2) Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in unterschiedlichen Ziffern gemäß Abs. 1 enthalten sind, so hat die Behörde die besondere Maßnahme nach dem Delikt anzuordnen, welches in Abs. 1 unter der niedrigeren Ziffer genannt ist. Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in derselben Ziffer gemäß Abs. 1 enthalten sind und jeweils unterschiedliche Maßnahmen nach sich ziehen würden, so richtet sich die Maßnahme nach dem später begangenen Delikt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40109664","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+
+**VII. Abschnitt**
+**Verkehrscoaching**
+**Inhalt und Umfang**
+§ 14. (1) Im Rahmen des Verkehrscoachings sollen dem Kursteilnehmer die Folgen des Lenkens von Kraftfahrzeugen in alkoholisiertem Zustand vor Augen geführt werden sowie durch eine Auseinandersetzung mit dem eigenen Fehlverhalten auf eine künftige Änderung des Verhaltens hingewirkt werden.
+(2) Im ersten Teil des Verkehrscoachings soll dem Kursteilnehmer durch Erfahrungsberichte des Kursleiters veranschaulicht werden, welche Unfallfolgen das Lenken von Kraftfahrzeugen in einem durch Alkohol beeinträchtigten Zustand nach sich ziehen kann. Dadurch soll das Bewusstsein für die Notwendigkeit von verantwortungsvollem Handeln im Straßenverkehr geschaffen werden. Außerdem sind die Auswirkungen von Alkoholkonsum auf den menschlichen Körper darzustellen.
+(3) Ziel des zweiten Teils des Verkehrscoachings ist es, bei den Kursteilnehmern nachhaltig eine Verhaltensänderung im Hinblick auf das Lenken von Kraftfahrzeugen in einem durch Alkohol beeinträchtigten Zustand zu erreichen, indem auf die individuelle Persönlichkeit jedes Kursteilnehmers eingegangen wird. Aufgrund der Erfahrungen aus dem ersten Teil des Verkehrscoachings soll eine reflexive Auseinandersetzung mit dem eigenen Verhalten erfolgen um Alkoholkonsum und das Lenken von Kraftfahrzeugen künftig zuverlässig zu trennen. Dies soll auch durch die gemeinsame Erarbeitung von geeigneten Verhaltensmustern und Handlungsalternativen erreicht werden.
+(4) Die Dauer des Verkehrscoachings beträgt insgesamt mindestens vier Kurseinheiten, die in gleichen Teilen auf die beiden Teile gemäß Abs. 2 und 3 aufzuteilen sind. Eine Kurseinheit beträgt 50 Minuten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40109665","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+
+**Ablauf und Durchführung**
+§ 15. (1) Das Verkehrscoaching ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern im Rahmen einer halbtägigen Veranstaltung abzuhalten. In begründeten Einzelfällen, insbesondere wenn die Gruppenfähigkeit nicht gegeben ist, bei individuellen Belastungen oder bei Sprach- und Kommunikationsschwierigkeiten kann das Verkehrscoaching in Form eines Einzelkurses absolviert werden. Die Dauer dieser Form des Verkehrscoachings hat mindestens zwei Unterrichtseinheiten zu betragen, die auf die zwei in § 14 Abs. 2 und 3 genannten Teile gleichmäßig aufzuteilen ist.
+(2) Zur Organisation und Durchführung des Verkehrscoachings sind die in § 23 Abs. 1 Z 1 bis 4 des SanG genannten Institutionen berechtigt. Das Verkehrscoaching ist in geeigneten Räumlichkeiten abzuhalten.
+(3) Zur Durchführung des ersten Teils des Verkehrscoachings (§ 14 Abs. 2) hat die jeweilige Institution Ärzte oder Notfallsanitäter heranzuziehen. Zur Durchführung des zweiten Teils des Verkehrscoachings sind Psychologen gemäß § 1 Psychologengesetz, BGBl Nr. 360/1990 in der geltenden Fassung, heranzuziehen. Das Vorliegen der geforderten Qualifikationen ist von der Institution, von der das Verkehrscoaching organisiert wird, zu überprüfen und nachweislich zu dokumentieren sowie auf Verlangen der Behörde vorzulegen.
+(4) Die das Verkehrscoaching organisierende Institution hat
+- 1. für das Vorhandensein der geeigneten Räumlichkeiten (Abs. 2) Sorge zu tragen,
+- 2. für das Vorhandensein des geeigneten Personals (Abs. 3) Sorge zu tragen,
+- 3. an die Teilnehmer eine Kursbesuchsbestätigung auszustellen,
+- 4. die abgehaltenen Verkehrscoachings, insbesondere die Namen der Vortragenden und der Teilnehmer, zu dokumentieren und
+- 5. diese Dokumentation zweimal jährlich der Behörde, in deren Sprengel die jeweilige Organisation tätig ist, zu übermitteln.
+(5) Eine Kursbesuchsbestätigung gemäß § 15 Abs. 4 Z 3 ist auszustellen, wenn
+- 1. der Teilnehmer während der gesamten Kursdauer anwesend war,
+- 2. im Kurs ausreichend mitgearbeitet hat und
+- 3. die gesamte Kursgebühr entrichtet hat.
+Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoachings, die Bezeichnung der durchführenden Organisation sowie die Unterschrift aller Kursleiter zu enthalten.
+(6) Die Gebühr für die Teilnahme an einem Verkehrscoaching beträgt
+- 1. für eine Gruppensitzung pro Kurseinheit und Teilnehmer 25 Euro,
+- 2. für einen Einzelkurs pro Kurseinheit 50 Euro.
+In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40109663","since":"2009-08-29","amended_by":"BGBl. II Nr. 274/2009"} -->
