@@ -24,82 +24,27 @@ Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bi
 § 2. Die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer und Nächtigung ist im Ausmaß von 4,33 Stunden der Lehrverpflichtungsgruppe III für die Woche, in der die jeweilige Schulveranstaltung endet, in die Lehrverpflichtung einzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40091573","since":"2007-10-01","amended_by":"BGBl. II Nr. 294/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40111369","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
 
 § 3. (1) Die Verwaltung folgender auftragsgemäß erbrachter Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Tourismus sowie an den Fachschulen für Sozialberufe werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
-- 1. Die Leitung der Betriebsküchen,
-in denen lehrplanmäßig
-Betriebsküchenunterricht
-erteilt wird, je Schule:
-2 Wochenstunden der
-Lehrverpflichtungsgruppe II
-bis 3 Klassen, in denen
-lehrplanmäßig
-Betriebsküchenunterricht
-erteilt wird,
-4 Wochenstunden der
-Lehrverpflichtungsgruppe II
-ab 4 Klassen, in denen
-lehrplanmäßig
-Betriebsküchenunterricht
-erteilt wird und dieser
-Unterricht in der
-Betriebsküche 6 Halbtage je
-Woche nicht überschreitet,
-6 Wochenstunden der
-Lehrverpflichtungsgruppe II
-ab 4 Klassen, in denen
-lehrplanmäßig
-Betriebsküchenunterricht
-erteilt wird und dieser
-Unterricht in der
-Betriebsküche 6 Halbtage je
-Woche überschreitet.
-2. Die Erziehungsleitung an
-Bundesschulen mit Lehrhaushalt
-mit angeschlossenem Internat:
-2 Wochenstunden der
-Lehrverpflichtungsgruppe
-III bis
-50 Internatsschüler,
-3 Wochenstunden der
-Lehrverpflichtungsgruppe
-III bis
-100 Internatsschüler,
-4 Wochenstunden der
-Lehrverpflichtungsgruppe
-III bis
-150 Internatsschüler,
-5 Wochenstunden der
-Lehrverpflichtungsgruppe
-III ab 151
-Internatsschülern.
-3. Die Praktikumsbetreuung an
-Fachschulen für Sozialberufe, bei
-der der Lehrer in jeder Woche der
-Praxis Schüler auswärts betreut,
-für Gruppen mit höchstens
-18 Schülern. Eine
-Unterschreitung dieser Zahl ist
-nur insoweit zulässig, als es
-unbedingt erforderlich ist, um
-Gruppen mit mehr als 18 Schülern
-zu vermeiden:
-1 Wochenstunde der
-Lehrverpflichtungsgruppe II
-je Gruppe bei einem
-Halbtagspraktikum,
-1,25 Wochenstunden der
-Lehrverpflichtungsgruppe
-II je Gruppe bei einem
-Ganztagspraktikum.
+| 1. Die Leitung der Betriebsküchen, in denen lehrplanmäßig Betriebsküchenunterricht erteilt wird, je Schule: |
+| 2 Wochenstunden der Lehrverpflichtungsgruppe II bis 3 Klassen, in denen lehrplanmäßig Betriebsküchenunterricht erteilt wird, 4 Wochenstunden der Lehrverpflichtungsgruppe II ab 4 Klassen, in denen lehrplanmäßig Betriebsküchenunterricht erteilt wird und dieser Unterricht in der Betriebsküche 6 Halbtage je Woche nicht überschreitet, |
+| 6 Wochenstunden der Lehrverpflichtungsgruppe II ab 4 Klassen, in denen lehrplanmäßig Betriebsküchenunterricht erteilt wird und dieser Unterricht in der Betriebsküche 6 Halbtage je Woche überschreitet. |
+| 2. Die Erziehungsleitung an Bundesschulen mit Lehrhaushalt mit angeschlossenem Internat: |
+| 2 Wochenstunden der Lehrverpflichtungsgruppe III bis 50 Internatsschüler, 3 Wochenstunden der Lehrverpflichtungsgruppe III bis 100 Internatsschüler, 4 Wochenstunden der Lehrverpflichtungsgruppe III bis 150 Internatsschüler, 5 Wochenstunden der Lehrverpflichtungsgruppe III ab 151 Internatsschülern. |
+| 3. Die Praktikumsbetreuung an Fachschulen für Sozialberufe, bei der die Lehrkraft in jeder Woche der Praxis Schüler auswärts betreut: |
+| 0,25 Werteinheiten je Schüler. |
 (2) Sind an einer Schule jeweils mehrere Lehrer mit der Wahrnehmung der in Z 1 bis 3 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059421","since":"2004-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40111373","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
 
-§ 4. (1) Für allgemein bildende höhere und berufsbildende höhere Schulen gemäß § 37 Abs. 1 Z 2, § 73 Abs. 1 lit. a und § 75 Abs. 1 lit. a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 77/2001, sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen handelt, denen der Bund Subventionen zum Personalaufwand gemäß Abschnitt IV des Privatschulgesetzes, BGBl. Nr. 244/1962, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 75/2001, gewährt, Studienkoordinatoren zu bestellen, wenn für diese Schulen keine andragogischen Berater, Fernstudien- oder Fachkoordinatoren oder Abteilungsvorstände für Berufstätigen-Abteilungen bestehen.
-(2) Die Tätigkeit eines Lehrers als Studienkoordinator gemäß § 52 des Bundesgesetzes, mit dem die Unterrichtsordnung für Schulen für Berufstätige erlassen wird (Schulunterrichtsgesetz für Berufstätige - SchUG-B), BGBl. I Nr. 33/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/1999, an einer Schule im Sinne des Abs. 1 ist im folgenden Ausmaß in die Lehrverpflichtung einzurechnen:
+§ 4. (1) Für
+- 1. Gymnasien für Berufstätige, Realgymnasien für Berufstätige und Wirtschaftskundliche Realgymnasien für Berufstätige,
+- 2. Höhere technische und gewerbliche Lehranstalten für Berufstätige und
+- 3. Handelsakademien für Berufstätige
+sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen handelt, denen der Bund Subventionen zum Personalaufwand gemäß Abschnitt IV des Privatschulgesetzes, BGBl. Nr. 244/1962, gewährt, Studienkoordinatoren zu bestellen, wenn für diese Schulen keine andragogischen Berater, Fernstudien- oder Fachkoordinatoren oder Abteilungsvorstände für Berufstätigen-Abteilungen bestehen.
+(2) Die Tätigkeit eines Lehrers als Studienkoordinator gemäß § 52 des Bundesgesetzes, mit dem die Unterrichtsordnung für Schulen für Berufstätige erlassen wird (Schulunterrichtsgesetz für Berufstätige – SchUG-B), BGBl. I Nr. 33/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/1999, an einer Schule im Sinne des Abs. 1 ist im folgenden Ausmaß in die Lehrverpflichtung einzurechnen:
 - 1. Bei einer Anzahl von 60 bis einschließlich 100 Schülern im Ausmaß von 0,5 Werteinheiten,
 - 2. bei einer Anzahl von 101 bis einschließlich 200 Schülern im Ausmaß von 1 Werteinheit,
 - 3. bei einer Anzahl von 201 bis einschließlich 300 Schülern im Ausmaß von 1,5 Werteinheiten,
@@ -123,42 +68,49 @@ Ganztagspraktikum.
 (4) Jede Fachrichtung einer Höheren technischen oder gewerblichen Lehranstalt eingegliederten technischen oder gewerblichen Fachschule ist als eine Fachrichtung im Sinne des Abs. 1 Z 6 zu werten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40059423","since":"2004-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40111374","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
 
-§ 6. (1) Die pädagogisch-fachliche Betreuung von Informationstechnologie-Arbeitsplätzen (ITArbeitsplätzen) an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
-- 1. die anwendungsnahe Hard- und Softwareunterstützung einschließlich Internetanbindung und Anwenderprogramme,
-- 2. unterrichtsorganisatorische Arbeiten,
-- 3. die Betreuung der Lehrer und der Schüler im IT-Betrieb der Schule,
-- 4. Mitwirkung am facheinschlägigen Beschaffungswesen,
-- 5. die Führung der Fachbibliothek und
-- 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen des Fachgebietes.
+§ 6. (1) Die pädagogisch-fachliche Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen, an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
+- 1. die anwendungsnahe Hard- und Softwareunterstützung im Server/Clientbetrieb einschließlich Internetanbindung und Anwenderprogramme,
+- 2. den Einsatz von IT-Entwicklungsumgebungen und IT-Werkzeugen in den Unterrichtsgegenständen, die IT-Support brauchen,
+- 3. die Betreuung der Lehrkräfte und der Schüler im Web- und IT-Betrieb der Schule unter besonderer Beachtung von Sicherheitsmaßnahmen inventarisierter IT-Arbeitsplätze,
+- 4. die Mitwirkung am facheinschlägigen Beschaffungswesen,
+- 5. die Führung der Fachbibliothek und von elektronischen webgestützten Fachglossaren und
+- 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen sowie von Web 2.0 -Anwendungen des Fachgebietes.
 (2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt für
-10 bis 20 IT-Arbeitsplätze 2 Wochenstunden,
-21 bis 40 IT-Arbeitsplätze 3 Wochenstunden,
-41 bis 60 IT-Arbeitsplätze 4 Wochenstunden,
-61 bis 80 IT-Arbeitsplätze 5 Wochenstunden,
-81 bis 100 IT-Arbeitsplätze 6 Wochenstunden
-der Lehrverpflichtungsgruppe II und für jede weitere begonnene Einheit von 20 IT-Arbeitsplätzen je eine weitere Wochenstunde der Lehrverpflichtungsgruppe II. Diese Einrechnung gebührt jedoch nur in folgendem Höchstausmaß:
-Bis zu 150 Schülern je Schulstandort 2 Wochenstunden
-von 151 bis 500 Schülern je Schulstandort 4 Wochenstunden
-von 501 bis 900 Schülern je Schulstandort 6 Wochenstunden
-von 901 bis 1 300 Schülern je Schulstandort 8 Wochenstunden
-von 1 301 bis 1 700 Schülern je Schulstandort 10 Wochenstunden
-von 1 701 bis 2 100 Schülern je Schulstandort 12 Wochenstunden
-von 2 101 bis 3 000 Schülern je Schulstandort 14 Wochenstunden
-mehr als 3 000 Schüler je Schulstandort 16 Wochenstunden
+| bis zu 20 IT-Arbeitsplätze | 3 Wochenstunden sowie |
+| für jeden weiteren IT-Arbeitsplatz | je 0,05 Wochenstunden |
+der Lehrverpflichtungsgruppe II. Diese Einrechnung gebührt jedoch nur in folgendem Höchstausmaß:
+| Gesamtzahl der Schüler und Lehrkräfte je Schulstandort | Wochenstunden |
+| bis 150 | 3 |
+| 151 bis 300 | 4 |
+| 301 bis 500 | 5 |
+| 501 bis 800 | 6 |
+| 801 bis 1 100 | 8 |
+| 1 101 bis 1 500 | 10 |
+| 1 501 bis 1 900 | 12 |
+| 1 901 bis 2 300 | 14 |
+| 2 301 bis 2 700 | 16 |
+| 2 701 bis 3 100 | 17 |
+| mehr als 3 100 | 18 |
 der Lehrverpflichtungsgruppe II.
-(3) Unter IT-Arbeitsplätzen im Sinne der voranstehenden Absätze sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht verwendet werden. Die Anzahl der IT-Arbeitsplätze sowie die Anzahl der Schüler gemäß Abs. 2 bemisst sich für das jeweilige Schuljahr auf Grund des Stichtags der österreichischen Schulstatistik für die jeweilige Schulart.
+(3) Unter IT-Arbeitsplätzen im Sinne der voranstehenden Absätze sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, sofern sie dauernd für den Unterricht verwendet werden. Als IT-Arbeitsplätze zählen unter den Voraussetzungen, dass alle Schüler der betreffenden Klasse einen NotebookPC oder NetbookPC im Unterricht verwenden und das Unterrichtsprogramm dieser Klasse in der Mehrzahl der Unterrichtsgegenstände auf diese Unterrichtstechnologie abgestimmt ist, weiters schulnetzexterne PC-analoge mobile Endgeräte wie NotebookPCs oder NetbookPCs der Schüler. Die Anzahl der Schüler gemäß Abs. 2 bemisst sich für das jeweilige Schuljahr auf Grund der Schülerzahl zum Stichtag der österreichischen Schulstatistik zum vorangegangenen Schuljahr für die betreffende Schulart. Die Anzahl der Lehrkräfte bemisst sich an der Zahl der jeweils am 1. Oktober des vorangegangenen Schuljahres am betreffenden Schulstandort unterrichtenden Lehrkräfte und die Anzahl der IT-Arbeitsplätze bestimmt sich nach den für den betreffenden Schulstandort im vorangegangenen Schuljahr inventarisierten IT-Arbeitsplätzen. Die Anzahl der zu berücksichtigenden NotebookPCs oder NetbookPCs der Schüler richtet sich nach der Anzahl der von allen Schülern der betreffenden Klasse im vorangegangenen Schuljahr im Unterricht verwendeten NotebookPCs oder NetbookPCs, sofern das Unterrichtsprogramm dieser Klasse in der Mehrzahl der Unterrichtsgegenstände auf diese Unterrichtstechnologie abgestimmt war.
+(4) Für die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an einem Schulstandort mit einer IT-Fachrichtung oder einem IT-Ausbildungsschwerpunkt oder mit einem im Rahmen eines Schulversuches gemäß § 7 des Schulorganisationsgesetzes genehmigten IT-Schwerpunkt gebührt eine Einrechnung in die Lehrverpflichtung von einer Wochenstunde der Lehrverpflichtungsgruppe II.
+(5) Für die pädagogisch-fachliche Betreuung von im Unterricht verwendeten Lernplattformen (LMS-Systemen) wie beispielsweise Moodle oder dotLRN, wenn mindestens die Hälfte der Schüler und der Lehrkräfte eines Schulstandortes mit LMS-Systemen verwaltet werden, gebührt eine Einrechnung in die Lehrverpflichtung von einer Wochenstunde der Lehrverpflichtungsgruppe II.
+(6) Zur Ausübung der IT-Betreuung ist eine entsprechende fachliche Eignung durch einen facheinschlägigen Studienabschluss, durch den Nachweis einer mindestens dreijährigen facheinschlägigen Tätigkeit in der Schule oder Wirtschaft oder entsprechende IT-Zertifikate, die sich auf eine Betreuung von komplexen IT-Anlagen beziehen, nachzuweisen. Überdies ist je Schuljahr eine facheinschlägige Weiterbildung im Ausmaß von 15 Stunden zu absolvieren.
+(7) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 4 und 5 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Einrechnungen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40059424","since":"2004-12-01"} -->
+<!-- {"label":"§ 7","id":"NOR40111375","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
 
-§ 7. Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an Handelsakademien, Handelsschulen, deren Sonderformen sowie an Lehranstalten für Tourismus (nicht jedoch dem Vorbereitungslehrgang für Tourismus), an Lehranstalten für wirtschaftliche Berufe und an Lehranstalten für Mode und Bekleidungstechnik und für künstlerische Gestaltung erforderlichen betriebswirtschaftlichen Praxisprogramme einschließlich der laufend zu aktualisierenden Datenbestände für das computerunterstützte Rechnungswesen (zB Finanzbuchführung, Anlagenbuchführung, Fakturierung, Kostenrechnung und Personalverrechnung) sowie der für die Ausbildungsschwerpunkte notwendigen facheinschlägigen praxisrelevanten Anwendersoftware ist zusätzlich zu der gemäß § 6 Abs. 2 gebührenden Einrechnung wie folgt in die Lehrverpflichtung einzurechnen:
-Bis zu 150 Schülern je Schulstandort 0,5 Wochenstunden,
-von 151 bis 500 Schülern je Schulstandort 1 Wochenstunde,
-von 501 bis 1 000 Schülern je Schulstandort 1,5 Wochenstunden,
-mehr als 1 000 Schüler je Schulstandort 2 Wochenstunden
-der Lehrverpflichtungsgruppe II. § 6 Abs. 3 ist sinngemäß anzuwenden.
+§ 7. Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an Handelsakademien, Handelsschulen, deren Sonderformen sowie an Lehranstalten für Tourismus (nicht jedoch dem Vorbereitungslehrgang für Tourismus), an Lehranstalten für wirtschaftliche Berufe und an Lehranstalten für Mode und Bekleidungstechnik und für künstlerische Gestaltung erforderlichen facheinschlägigen betriebswirtschaftlichen und im Rechnungswesen eingesetzten serverunterstützten Software und webbasierten Arbeitsumgebungen wie mySAP, einschließlich der laufend zu aktualisierenden Programme und Datenbestände (beispielsweise im computerunterstützten Rechnungswesen: Finanzbuchführung, Anlagenbuchführung, Fakturierung, Kostenrechnung und Personalverrechnung) sowie der für die Ausbildungsschwerpunkte notwendigen facheinschlägigen praxisrelevanten Anwendersoftware wie Kundenbetreuungs-, Buchungs-, Rezeptionsprogrammen und eCommerce-Plattformen, ist zusätzlich zu den gemäß § 6 gebührenden Einrechnungen wie folgt in die Lehrverpflichtung einzurechnen:
+| Anzahl der Schüler je Schulstandort | Wochenstunden |
+| bis 150 | 1 |
+| 151 bis 300 | 1,5 |
+| 301 bis 500 | 2 |
+| 501 bis 800 | 2,5 |
+| mehr als 800 | 3 |
+der Lehrverpflichtungsgruppe II. § 6 Abs. 3 dritter Satz findet sinngemäß Anwendung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40091575","since":"2007-10-01","amended_by":"BGBl. II Nr. 294/2007"} -->
@@ -181,9 +133,9 @@ der Lehrverpflichtungsgruppe II. § 6 Abs. 3 ist sinngemäß anzuwenden.
 § 9. Sind an einer Schule mehrere Lehrer mit der Betreuung von IT-Arbeitsplätzen befasst, so sind die nach den §§ 6 bis 8 bestimmten Einrechnungen auf diese Lehrer unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40059427","since":"2004-12-01"} -->
+<!-- {"label":"§ 10","id":"NOR40111376","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
 
-§ 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Falle der §§ 6 und 7 die Schüler der betreffenden Schulen zusammenzuzählen sind.
+§ 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Falle der §§ 6 und 7 die Schüler und Lehrkräfte der betreffenden Schulen zusammenzuzählen sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40091576","since":"2007-10-01"} -->
