@@ -104,13 +104,13 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 mit wöchentlich unterschiedlichem Beschäftigungsausmaß mit der Maßgabe anzuwenden, dass die Gesamtzahl der Jahresstunden jener eines vergleichbaren Lehrers in den von Z 1 bis 3 nicht erfassten Fällen entspricht. Als nicht ganzjährig geführte Schulen und Klassen gelten insbesondere Schulen und Klassen, deren Unterrichtsjahr auf Grund schulzeitrechtlicher Vorschriften verkürzt wird, sowie Klassen, bei denen wegen einer abschließenden Prüfung (zB Reifeprüfung, Reife- und Diplomprüfung oder Abschlussprüfung) für Schüler das Unterrichtsjahr gemäß § 2 Abs. 2 Z 1 lit. c des Schulzeitgesetzes 1985, BGBl. Nr. 77, mit dem Tag vor dem Beginn der Klausurprüfung endet. Bei einem nicht im Ausmaß seiner vollen Lehrverpflichtung verwendeten Lehrer ist in den Fällen der Z 1 bis 3 eine unterschiedliche Verwendung in der Höhe des sich ergebenden Mittelwertes abzugelten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12111461","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5","id":"NOR40106216","since":"2009-09-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 5. Bei Unterrichtserteilung an
-- 1. allgemeinbildenden höheren Schulen für Berufstätige,
-- 2. berufsbildenden mittleren und höheren Schulen für Berufstätige und an
+- 1. allgemein bildenden höheren Schulen für Berufstätige,
+- 2. berufsbildenden mittleren und höheren Schulen für Berufstätige und
 - 3. als Schulen für Berufstätige geführten Lehrgängen und Kollegs an Bildungsanstalten
-sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese Umrechnung gilt nicht für an Samstag-Vormittagen gehaltene Unterrichtsstunden.
+sind Unterrichtsstunden, die stundenplanmäßig um oder nach 18.45 Uhr beginnen, mit 4/3 des in § 2 Abs. 1 vorgesehenen Ausmaßes zu werten.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40103870","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
