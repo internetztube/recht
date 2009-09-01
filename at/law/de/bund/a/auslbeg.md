@@ -544,14 +544,15 @@ Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung
   - 3. das Ausstellungsdatum der “Niederlassungsbewilligung - unbeschränkt” oder des Aufenthaltstitels “Daueraufenthalt-EG”.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40091883","since":"2008-01-01","amended_by":"BGBl. I Nr. 78/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40110098","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2009"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
 - 1. wer,
   - a) entgegen § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§§ 4 und 4c) oder Zulassung als Schlüsselkraft (§ 12) erteilt noch eine Anzeigebestätigung (§ 3 Abs. 5) oder eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§§ 15 und 4c) oder eine “Niederlassungsbewilligung - unbeschränkt” (§ 8 Abs. 2 Z 3 NAG) oder ein Aufenthaltstitel “Daueraufenthalt-EG” (§ 45 NAG) oder ein Niederlassungsnachweis (§ 24 FrG 1997) ausgestellt wurde, oder
   - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne dass für den Ausländer eine Beschäftigungsbewilligung oder Entsendebewilligung oder Anzeigebestätigung erteilt wurde, oder
-  - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
+  - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt, oder
+  - d) entgegen der Untersagung gemäß § 32a Abs. 7a einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§ 4) erteilt noch eine Anzeigebestätigung (§ 3 Abs. 5) oder eine Arbeitserlaubnis (§ 14a) oder eine Freizügigkeitsbestätigung (§ 32a Abs. 2 oder 3) ausgestellt wurde,
 bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 1 000 Euro bis zu 10 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 2 000 Euro bis zu 20 000 Euro, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 2 000 Euro bis zu 20 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 4 000 Euro bis zu 50 000 Euro;
 - 2. wer,
   - a) entgegen § 3 Abs. 4 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen,
@@ -648,7 +649,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 (9) § 1 Abs. 2 lit. l und § 18 Abs. 12 bis 16 gelten ab dem 1. Juni 2004 sinngemäß auch für Staatsangehörige der Schweizerischen Eidgenossenschaft und für Arbeitgeber mit Betriebssitz in der Schweizerischen Eidgenossenschaft.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40078599","since":"2007-01-01","amended_by":"BGBl. I Nr. 85/2006"} -->
+<!-- {"label":"§ 32a","id":"NOR40110099","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2009"} -->
 
 **Übergangsbestimmungen zur EU-Erweiterung**
 § 32a. (1) § 1 Abs. 2 lit. l und m gilt - mit Ausnahme der Staatsangehörigen der Republik Malta und der Republik Zypern - nicht für Staatsangehörige jener Mitgliedstaaten der Europäischen Union, die am 1. Mai 2004 aufgrund des Vertrages über den Beitritt der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik zur Europäischen Union (Beitrittsvertrag), Amtsblatt der Europäischen Union Nr. L 236 vom 23. September 2003, Seite 17 und Nr. C 227 E vom 23. September 2003, der Europäischen Union beigetreten sind, es sei denn, sie sind Ehegatten, Kinder, Eltern oder Schwiegereltern eines freizügigkeitsberechtigten Staatsangehörigen eines anderen Mitgliedstaates des Europäischen Wirtschaftsraumes (EWR), der bereits vor In-Kraft-Treten des Beitrittsvertrages dem EWR angehörte, oder sie sind Ehegatten oder Kinder eines österreichischen Staatsbürgers oder eines Staatsangehörigen eines anderen EWR-Mitgliedstaates, der sein Recht auf Freizügigkeit nicht in Anspruch nimmt.
@@ -661,6 +662,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 (5) Alle auf Grund einer Beschäftigungsbewilligung, einer Arbeitserlaubnis, eines Befreiungsscheines, eines Niederlassungsnachweises oder einer Bestätigung gemäß Abs. 2 oder 3 beschäftigten und alle arbeitslos vorgemerkten EU-Bürger gemäß Abs. 1 sind auf die Bundeshöchstzahl (§ 12a) und auf die Landeshöchstzahlen (§ 13) anzurechnen. Gleiches gilt für deren Ehegatten und Kinder.
 (6) Für die Beschäftigung von EU-Bürgern gemäß Abs. 1 oder von Drittstaatsangehörigen, die von einem Arbeitgeber mit Betriebssitz in der Tschechischen Republik, in der Republik Estland, in der Republik Lettland, in der Republik Litauen, in der Republik Ungarn, in der Republik Polen, in der Republik Slowenien oder in der Slowakischen Republik zur vorübergehenden Erbringung von Dienstleistungen in einem Dienstleistungssektor, für den nach Nr. 13 des Übergangsarrangements zum Kapitel Freizügigkeit im Beitrittsvertrag (Liste nach Art. 24 der Beitrittsakte in den Anhängen V und VI, VIII bis X sowie XII bis XIV) Einschränkungen der Dienstleistungsfreiheit gemäß Art. 49 EGV zulässig sind, in das Bundesgebiet entsandt werden, ist § 18 Abs. 1 bis 11 anzuwenden. In einem Dienstleistungssektor, in dem Einschränkungen nicht zulässig sind, ist § 18 Abs. 12 anzuwenden.
 (7) Für die Beschäftigung von EU-Bürgern gemäß Abs. 1, die von einem Arbeitgeber mit Betriebssitz in einem nicht in Abs. 6 genannten EWR-Mitgliedstaat zur vorübergehenden Erbringung von Dienstleistungen in das Bundesgebiet entsandt werden, ist § 18 Abs. 12 anzuwenden.
+(7a) Die gesetzliche Vermutung und die Verpflichtung zur Einholung eines Feststellungsbescheides gemäß § 2 Abs. 4 gelten nicht für Gesellschafter, die Staatsangehörige eines in den Abs. 1 und 10 genannten Mitgliedstaates der Europäischen Union sind. Die Firmenbuchgerichte haben jedoch die Eintragung solcher Gesellschafter in das Firmenbuch der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zu melden, sofern sie Grund zur Annahme haben, dass die Gesellschafter Arbeitsleistungen im Sinne des § 2 Abs. 4 für die Gesellschaft erbringen. Die regionale Geschäftsstelle hat die Tätigkeit des Gesellschafters nach ihrem wahren wirtschaftlichen Gehalt zu prüfen. Die Gesellschafter haben an der Ermittlung des Sachverhaltes mitzuwirken. Stellt die regionale Geschäftsstelle fest, dass die Tätigkeit der Bewilligungspflicht nach diesem Bundesgesetz unterliegt, oder wirkt der Gesellschafter trotz schriftlicher Aufforderung nicht binnen angemessener Frist an der Ermittlung des Sachverhaltes mit, hat sie – sofern keine entsprechende Bewilligung vorliegt – die Beschäftigung zu untersagen und das für die Kontrolle der Einhaltung der Bestimmungen dieses Bundesgesetzes zuständige Finanzamt zu verständigen.
 (8) Arbeitgebern, die EU-Bürger gemäß Abs. 1 als Schlüsselkräfte beschäftigen wollen, ist auf Antrag eine Beschäftigungsbewilligung zu erteilen, wenn die Voraussetzungen der §§ 2 Abs. 5, 4 Abs. 1 und 3 (mit Ausnahme der Z 7) und 4b vorliegen.
 (9) EU-Bürgern gemäß Abs. 1 sowie deren Ehegatten und Kindern erteilte Berechtigungen zur Arbeitsaufnahme bleiben – unbeschadet der Abs. 2 bis 4 – bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
 (10) Die Abs. 1 bis 9 sind auf Staatsangehörige der Republik Bulgarien und Rumäniens und auf Arbeitgeber mit Betriebssitz in diesen Staaten ab dem jeweiligen Beitritt dieser Staaten zur Europäischen Union sinngemäß anzuwenden. Die Wartefrist von 18 Monaten gemäß Abs. 3 entfällt zwei Jahre nach dem jeweiligen Beitritt.
@@ -727,7 +729,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40067791","since":"2006-01-01","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40110100","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2009"} -->
 
 **Vollziehung**
 § 35. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -735,7 +737,8 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 - 2. hinsichtlich des § 27 Abs. 3 der Bundesminister für Inneres;
 - 3. hinsichtlich der §§ 3, 26, 27, 27a, 28a, 28b, 30 und 30a soweit Abgabenbehörden oder deren Organe betroffen sind, der Bundesminister für Finanzen, sonst der Bundesminister für Wirtschaft und Arbeit;
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit;
-- 5. hinsichtlich des § 12, soweit der Landeshauptmann betroffen ist, und hinsichtlich des § 27a Abs. 3 der Bundesminister für Inneres.
+- 5. hinsichtlich des § 12, soweit der Landeshauptmann betroffen ist, und hinsichtlich des § 27a Abs. 3 der Bundesminister für Inneres;
+- 6. hinsichtlich des § 32a Abs. 7a, soweit die Firmenbuchgerichte betroffen sind, die Bundesministerin für Justiz.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161252","since":"1988-07-01"} -->
