@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40109075","since":"2009-08-19","amended_by":"BGBl. I Nr. 79/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40109074","since":"2009-09-01","amended_by":"BGBl. I Nr. 79/2009"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -159,10 +159,7 @@ Speicherbewilligung oder Genehmigung der
 Rechtsgeschäft unter Lebenden .................... 734,40 Euro,
 10. Bewilligung zur Änderung des Familiennamens oder
 des Vornamens ......................................... 352,50 Euro.
-(2) Wird die unter Z 10 genannte Bewilligung mittels eines Bescheides gleichzeitig einer Mehrheit von
-Personen erteilt, für die sie nicht schon kraft
-gesetzlicher Bestimmung gilt, so ist die Gebühr so
-oftmals zu entrichten, als die Anzahl dieser Personen beträgt. Die Gebührenentrichtung obliegt allen Personen zur ungeteilten Hand, denen die Bewilligung erteilt wurde oder für die sie kraft gesetzlicher Bestimmung wirkt.
+(2) Wird die unter Z 10 genannte Bewilligung mittels eines Bescheides gleichzeitig einer Mehrheit von Personen erteilt, für die sie nicht schon kraft gesetzlicher Bestimmung gilt, so ist die Gebühr so oftmals zu entrichten, als die Anzahl dieser Personen beträgt. Die Gebührenentrichtung obliegt allen Personen zur ungeteilten Hand, denen die Bewilligung erteilt wurde oder für die sie kraft gesetzlicher Bestimmung wirkt.
 (3) (Anm.: Aufgehoben durch Art. III B. Z 2 BG, BGBl. Nr. 170/1983)
 Tarifpost
 3 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
@@ -174,6 +171,7 @@ verwahrten Privatschriften im allgemeinen wie amtliche Abschriften;
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 (2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle in einer Ausfertigung bestätigt, so ist die Gebühr von 6,60 Euro so oft zu entrichten, als Fälle bestätigt werden.
 (3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
+(4) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden, sind gebührenfrei; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden.
 Tarifpost
 5 Beilagen
 (1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ................................................ 3,60 Euro, jedoch nicht mehr als 21,80 Euro je Beilage.
@@ -199,7 +197,7 @@ anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschlie�
 - 6. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr
 - a) von 80 Euro, bei Minderjährigen von 50 Euro, unterliegen Ansuchen um Erteilung eines Aufenthaltstitels. § 14 Tarifpost 8 Abs. 4 gilt sinngemäß mit der Maßgabe, dass dieser Gebietskörperschaft je Ansuchen ein Betrag von 15 Euro zusteht;
-- b) (Anm.: tritt mit 1.9.2009 in Kraft)
+- b) von 110 Euro unterliegen Ansuchen um Verleihung der österreichischen Staatsbürgerschaft.
 (4) Werden Eingaben in mehrfacher Ausfertigung
 überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
@@ -260,6 +258,9 @@ die ausschließlich die Anpassung der Satzungen oder der
 Gesellschaftsverträge an die Bestimmungen des
 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998, zum Gegenstand
 haben, sind gebührenfrei.
+(3) Protokolle und Niederschriften, die für Zwecke der Verleihung
+der österreichischen Staatsbürgerschaft errichtet werden, sind
+gebührenfrei.
 Tarifpost
 8 Einreise- und Aufenthaltstitel
 (1) Erteilung eines Einreisetitels (Visum)
@@ -303,23 +304,25 @@ die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19
 Abs. 4 NAG).............................................. 10 Euro.
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
 (6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 und die Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a sind von den Verwaltungsabgaben des Bundes befreit.
-(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 20 Euro, im Falle des Abs. 5 Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 20 Euro, im Falle des Abs. 5 Z 2 35 je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
-- 9 Reisedokumente
+9 Reisedokumente
 (1) Reisepässe
-- 1. gewöhnlicher Reisepass, Fremdenpass, Konventionsreisepass ................................... 69,90 Euro
+1. gewöhnlicher Reisepass, Fremdenpass,
+Konventionsreisepass ............................. 69,90 Euro
 - 2. Reisepass gemäß § 17 Abs. 2 erster Satz Passgesetz 100 Euro
 - 2a. Reisepass gemäß § 17 Abs. 2 zweiter Satz Passgesetz 220 Euro
 - 3. Reisepass gemäß § 8 Abs. 5 Passgesetz 30 Euro
 - 4. Reisepass gemäß § 8 Abs. 5 in Verbindung mit § 17 Abs. 2 erster Satz Passgesetz 45 Euro
 - 4a. Reisepass gemäß § 8 Abs. 5 in Verbindung mit § 17 Abs. 2 zweiter Satz Passgesetz 165 Euro
-- 5. Erweiterung des Geltungsbereiches ................ 60,80 Euro
-- 6. (Anm.: aufgehoben durch BGBl. I Nr. 79/2009)
-- 7. sonstige über Antrag erfolgte Änderungen oder Ergänzungen, ohne
-Rücksicht auf deren Anzahl ......................................................................................... 26,30 Euro
-- 8. Ausstellung eines Identitätsausweises ......................................................................... 56,70 Euro
+5. Erweiterung des Geltungsbereiches ................ 60,80 Euro
+6. (Anm.: aufgehoben durch BGBl. I Nr. 79/2009)
+7. sonstige über Antrag erfolgte Änderungen oder
+Ergänzungen, ohne Rücksicht auf deren
+Anzahl............................................ 26,30 Euro
+8. Ausstellung eines Identitätsausweises ............ 56,70 Euro
 (2) Passersätze
-- 1. Personalausweis ............................................................................................................. 56,70 Euro,
+1. Personalausweis ................................... 56,70 Euro,
 - 1a. Personalausweis für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 26,30 Euro
 2. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
 a) Bewilligung zum einmaligen Grenzübertritt ...... 1 Euro,
@@ -397,7 +400,7 @@ Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden
 - 25. Zeugnisse über Dienstleistungen;
 - 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
 - 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen;
-- 28. (Anm.: tritt mit 1.9.2009 in Kraft)
+- 28. Zeugnisse, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
 - 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können.
 (Anm.: Tarifpost 15)
 - 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
@@ -437,7 +440,7 @@ einem Führerschein, ohne Rücksicht auf ihre
 Anzahl ........................................ 33,10 Euro,
 2. Wiederausfolgung des Führerscheines nach
 Ablauf der Entziehungsdauer ................... 36,50 Euro.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
+(3) (Anm.: aufgehoben durch BGBL. I Nr. 52/2009)
 (4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
