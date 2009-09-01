@@ -666,7 +666,7 @@ des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, solange es 
 (2) Dem Beamten, der aus zwingenden Gründen am ausländischen Dienstort eine vorübergehende Unterkunft benützen muss, gebührt auf die hierfür unbedingt notwendige Dauer ein Wohnkostenzuschuss zu den entstandenen Kosten für die angemessene Unterbringung des Beamten und seiner Familienangehörigen, für die er Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40072497","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 21d","id":"NOR40114977","since":"2009-09-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Zuschüsse für Familienangehörige
 §21d. Dem Beamten gebührt
@@ -3827,6 +3827,14 @@ Die Lehrverpflichtung richtet sich nach der tatsächlichen Verwendung.
 
 **Lehrer an Akademien für Sozialarbeit**
 § 116c. Auf Lehrer der Verwendungsgruppe L PA sind die für Lehrer der Verwendungsgruppe L PH geltenden Gehaltsansätze anzuwenden.
+
+## § 116d
+<!-- {"label":"§ 116d","id":"NOR40106017","since":"2009-09-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Übergangsbestimmungen zum Budgetbegleitgesetz2009**
+§116d. (1) Die für die Besorgung von zusätzlichen Tätigkeiten im Rahmen der Schulpartnerschaft an Schulen gemäß §19 GehG (in Verbindung mit §22 VBG) zuerkannte Belohnung entfällt mit Ablauf des 31.August 2009.
+(2) Die unter der Bezeichnung Bildungszulage gemäß §20 Abs.1 GehG (in Verbindung mit §22 VBG) zuerkannte Aufwandsentschädigung entfällt mit Ablauf des 31.August 2009.
+(3) Auf Antrag des Lehrers umfasst die Bemessungsgrundlage für den Pensionsbeitrag auch die durch die Herabsetzung entfallenen Bezüge und Sonderzahlungen. Die Maßnahme kann nur für ein ganzes Schuljahr wirksam werden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12111228","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
