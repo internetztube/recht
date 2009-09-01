@@ -25,7 +25,7 @@ language_status: "official"
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103820","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40103821","since":"2009-09-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Aufnahmeerfordernisse
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
@@ -39,13 +39,32 @@ und
 - 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von neun Monaten.
 (2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR12103631","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40093720","since":"2009-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
 
-Aufnahmeverfahren
+**Studium des österreichischen Rechts**
+§2a. (1) Das zur Aufnahme in den richterlichen Vorbereitungsdienst erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§54 ff Universitätsgesetz2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§51 Abs.2 Z26 Universitätsgesetz2002) zu betragen.
+(2) Im Rahmen des Studiums nach Abs.1 sind nachweislich angemessene Kenntnisse über folgende Wissensgebiete zu erwerben:
+- 1. österreichisches bürgerliches Recht und österreichisches Zivilverfahrensrecht,
+- 2. österreichisches Straf- und Strafprozessrecht,
+- 3. österreichisches Verfassungsrecht einschließlich der Grund- und Menschenrechte und österreichisches Verwaltungsrecht einschließlich des Verwaltungsverfahrensrechts,
+- 4. österreichisches Unternehmensrecht, österreichisches Arbeits- und Sozialrecht und österreichisches Steuerrecht,
+- 5. Europarecht; allgemeines Völkerrecht,
+- 6. erforderlichenfalls sonstige rechtswissenschaftliche Wissensgebiete und
+- 7. Grundlagen des Rechts; wirtschaftswissenschaftliche Wissensgebiete; sonstige Wissensgebiete mit Bezug zum Recht.
+Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Richters erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest
+150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs.4 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
+(3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs.2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
+(4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs.1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs.2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40093722","since":"2009-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+
+**Aufnahmeverfahren**
 § 3. (1) Der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen. Der Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung des Aufnahmewerbers beauftragt gewesenen Richter und der Leiter der Übungskurse für Rechtspraktikanten zugrunde zu legen. Hat der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die hierüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richter in einem Gespräch mit dem Aufnahmewerber von dessen Eignung zu vergewissern und sich einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
 (2) Der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen dem Bundesminister für Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
 (3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist.
+(4) Ist fraglich, ob das vom Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 2a entspricht, kann der Präsident des Oberlandesgerichtes als oder im Wege des Präses der gemäß § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetz ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094556","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
