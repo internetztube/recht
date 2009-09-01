@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Verantwortung von Familie und Gesellschaft füreinander soll gestärkt werden. Jene Bevölkerungsgruppen im Burgenland, die Sorgepflichten für unversorgte Kinder zu tragen haben, sollen bei der Betreuung und Erziehung ihrer Kinder unterstützt und gefördert werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007751","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 2","id":"LBG40009312","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
 
 **§ 2**
 **Gegenstand**
@@ -32,7 +32,7 @@ language_status: "official"
 - 2. einer Schulstarthilfe,
 - 3. einer Familienförderung für Mehrlingsgeburten,
 - 4. eines Kostenzuschusses für ein Familienauto sowie
-- 5. eines Kinderbetreuungszuschusses
+- 5. einer Kinderbetreuungsförderung
 gefördert.
 (2) Auf die Gewährung von Förderungsmitteln im Sinne des Abs. 1 besteht kein Rechtsanspruch.
 
@@ -66,33 +66,34 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (3) Über die Förderung nach diesem Gesetz kann weder durch Abtretung, Anweisung oder Verpfändung, noch auf irgendeine andere Weise unter Lebenden verfügt werden. Die Förderung darf von Dritten nicht gepfändet und nicht in das pfändbare Einkommen eingerechnet werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40007753","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 6","id":"LBG40009313","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
 
 **§ 6**
 **Förderungswerberin, Förderungswerber**
-Förderungen nach diesem Gesetz können einer Person gewährt werden, die
+Förderungen gemäß § 2 Abs. 1 Z 1 bis 4 können einer Person gewährt werden, die
 - 1. in einer Ehe oder in einer Lebensgemeinschaft mit einer Partnerin oder einem Partner zusammenlebt und mindestens ein unversorgtes Kind im gemeinsamen Haushalt versorgt, oder
 - 2. als Alleinerzieherin oder Alleinerzieher ein im gemeinsamen Haushalt lebendes unversorgtes Kind versorgt,
 sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz BGBl. I Nr. 3/2006, hat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40007754","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 7","id":"LBG40009314","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen über die Förderung**
 **§ 7**
 **Förderungsvoraussetzungen**
-(1) Eine Förderung gemäß § 2 Abs. 1 Z 1 bis 3 und 5 darf nur gewährt werden, wenn
+(1) Eine Förderung gemäß § 2 Abs. 1 Z 1 bis 3 darf nur gewährt werden, wenn
 - 1. das im gemeinsamen Haushalt lebende Kind die österreichische Staatsbürgerschaft besitzt,
-- 2. die Förderungswerberin oder der Förderungswerber und das im gemeinsamen Haushalt lebende Kind ihren Hauptwohnsitz seit mindestens einem Jahr im Burgenland haben und
-- 3. bei Förderungen gemäß § 2 Abs. 1 Z 1, 2 und 5 das gewichtete Pro-Kopf-Einkommen die oberste Einkommensgrenze gemäß § 8 Abs. 2 nicht übersteigt.
+- 2. die Förderungswerberin oder der Förderungswerber und das im gemeinsamen Haushalt lebende Kind ihren Hauptwohnsitz im Burgenland haben und
+- 3. bei Förderungen gemäß § 2 Abs. 1 Z 1 und 2 das gewichtete Pro-Kopf-Einkommen die oberste Einkommensgrenze gemäß § 8 Abs. 2 nicht übersteigt.
 (2) Eine Förderung gemäß § 2 Abs. 1 Z 4 darf nur gewährt werden, wenn das gewichtete Pro-Kopf-Einkommen die oberste Einkommensgrenze gemäß § 8 Abs. 2 nicht übersteigt.
-(3) Österreichischen Staatsbürgerinnen und Staatsbürgern sind folgende Personen gleichgestellt:
+(3) Eine Förderung gemäß § 2 Abs. 1 Z 5 darf nur gewährt werden, wenn die Förderungsvoraussetzung gemäß Abs. 1 Z 2 hinsichtlich des Kindes, für das die Förderung gemäß § 2 Abs. 1 Z 5 beantragt wird, erfüllt ist.
+(4) Österreichischen Staatsbürgerinnen und Staatsbürgern sind folgende Personen gleichgestellt:
 - 1. Unionsbürgerinnen und Unionsbürger und deren Familienangehörige, soweit es sich aus dem Recht der Europäischen Gemeinschaften ergibt,
 - 2. Begünstigte aufgrund des Abkommens zur Schaffung des Europäischen Wirtschaftsraums (EWR), soweit es sich aus diesem Abkommen ergibt,
 - 3. Drittstaatsangehörige, die aufgrund der Richtlinie 2003/109/EG das Recht auf langfristigen Aufenthalt innerhalb der Europäischen Gemeinschaft haben und
 - 4. Personen, für die sich eine Gleichstellung aus Staatsverträgen ergibt.
-(4) In besonderen Härtefällen kann von einzelnen Förderungsvoraussetzungen abgesehen sowie über eine geringfügige Überschreitung der Einkommensgrenzen hinweggesehen werden.
+(5) In besonderen Härtefällen kann von einzelnen Förderungsvoraussetzungen abgesehen sowie über eine geringfügige Überschreitung der Einkommensgrenzen hinweggesehen werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40007755","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
@@ -142,21 +143,25 @@ und erhöht sich für jedes weitere Mehrlingskind um 300 Euro.
 - 5. ab dem Zeitpunkt der Erstzulassung nicht mehr als fünf Jahre vergangen sind.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"LBG40007770","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 8d","id":"LBG40009315","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
 
 **§ 8d**
-**Kinderbetreuungszuschuss**
-(1) Zur Abdeckung des Mehraufwands, der sich aus der Unterbringung eines Kindes in einer Kinderkrippe oder der Betreuung eines Kindes durch eine Tagesmutter im Verhältnis zu den Kosten der Unterbringung in einem Kindergarten ergibt, wird ein Kinderbetreuungszuschuss für die Zeit vom 30. bis zum 36. Lebensmonat des Kindes gewährt.
-(2) Voraussetzung für die Gewährung ist, dass
-- 1. für das Kind kein Kinderbetreuungsgeld mehr bezogen wird,
-- 2. die Unterbringung bzw. Betreuung des Kindes aus Anlass einer Berufstätigkeit der oder des Erziehungsberechtigten erfolgt und
-- 3. die Aufnahme in einem Kindergarten nachweislich noch nicht möglich ist.
-(3) Die Förderung besteht in der Übernahme von 50 % der nachgewiesenen monatlichen Unterbringungs- oder Betreuungskosten, jedoch nicht mehr als 100 Euro monatlich.
-(4) Die Förderung wird für höchstens sechs Monate gewährt und rückwirkend in einem ausbezahlt.
-(5) Ein Antrag auf Förderung kann vom 31. bis zum 42. Lebensmonat des Kindes gestellt werden.
+**Kinderbetreuungsförderung**
+(1) Für Kinder, die
+- 1. Kinderbetreuungseinrichtungen im Sinne des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, in der jeweils geltenden Fassung, besuchen und
+- 2. das Pflichtschulalter noch nicht erreicht haben, wird der oder dem Erziehungsberechtigten unabhängig vom Familieneinkommen auf Antrag eine Kinderbetreuungsförderung gewährt.
+(2) Die Kinderbetreuungsförderung beläuft sich auf die Höhe jenes Tarifs, der jeweils zu Beginn des Arbeitsjahres im Sinne des § 16 Abs. 1 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, vom Rechtsträger der Kinderbetreuungseinrichtung für den Besuch der Kinderbetreuungseinrichtung festgesetzt ist (Elternbeitrag), höchstens jedoch auf den sich aus der folgenden Staffelung ergebenden Betrag:
+| Anmeldung für Wochenstunden | Förderungsbetrag pro Monat |
+| 20 bis 30 | 30 Euro |
+| 30 bis 40 | 40 Euro |
+| über 40 | 45 Euro |
+(3) Im Fall des Besuchs einer Kinderkrippengruppe im Sinne des § 2 Abs. 1 Z 2 des Burgenländischen Kinderbildungs- und - betreuungsgesetzes 2009, LGBl. Nr. 4, erhöhen sich die sich aus Abs. 2 ergebenden Höchstbeträge pro Monat für Kinder bis zum vollendeten 36. Lebensmonat auf den jeweils doppelten Betrag.
+(4) Die Förderungsbeträge gemäß Abs. 2 können für jeden Monat, für den das Kind in einer Kinderbetreuungseinrichtung im Sinne des Abs. 1 angemeldet ist und für den ein Elternbeitrag zu leisten ist, jedoch maximal für 11 Monate pro Arbeitsjahr im Sinne des Abs. 2 gewährt werden.
+(5) Die Kinderbetreuungsförderung kann nur für das jeweils laufende Arbeitsjahr im Sinne des Abs. 2 beantragt werden. Die Antragstellung hat während des jeweils laufenden Arbeitsjahres zu erfolgen.
+(6) Die Kinderbetreuungsförderung wird in zwei Teilbeträgen pro Arbeitsjahr im Sinne des Abs. 2 - jeweils für die Zeiträume September bis Jänner sowie Februar bis August - ausbezahlt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40007758","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 9","id":"LBG40009316","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
 
 **§ 9**
 **Anrechenbares Familieneinkommen**
@@ -164,8 +169,9 @@ und erhöht sich für jedes weitere Mehrlingskind um 300 Euro.
 (2) Als Einkommen gilt bei den Beziehern sonstiger Einkommen das gemäß § 2 Abs. 4 EStG 1988 zu ermittelnde Einkommen laut Einkommensteuerbescheid - abzüglich der ausgewiesenen Einkommensteuer - des der Antragstellung vorangegangenen Kalenderjahres.
 (3) Als Einkommen sind bei nicht buchführungspflichtigen Land- und Forstwirten 4,16 % des Einheitswertes monatlich, zuzüglich des Monatsanteils von außerlandwirtschaftlichen Einkommen, anzunehmen.
 (4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Wochengeld, das Kinderbetreuungsgeld, ferner Teilzeitbeihilfen, Pflegegeld für Pflegekinder und eine gerichtlich oder vertraglich festgesetzte, in Geld bezogene Unterhaltsleistung einzubeziehen. Unter gleichen Voraussetzungen ist eine solche Unterhaltsleistung bei Zahlungspflichtigen einkommensmindernd zu berücksichtigen. In besonders berücksichtigungswürdigen Fällen kann von einer Heranziehung der Unterhaltsleistung abgesehen werden. Bei inzwischen eingetretener Einkommensminderung ist unbeschadet des Abs. 2 das Einkommen der letzten drei Monate vor Antragstellung zu Grunde zu legen.
-(5) Für eine Förderung gemäß § 8a gilt der Durchschnitt der Nettoeinkommen der Familie in den letzten drei Monaten vor Antragstellung als Einkommen. Für eine Förderung gemäß § 8d gilt der Durchschnitt der Nettoeinkommen der Familie in den Monaten der Unterbringung des Kindes in einer Kinderkrippe oder der Betreuung durch eine Tagesmutter als Einkommen.
-(6) Die Landesregierung wird ermächtigt, im Verordnungsweg unter Bedachtnahme auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel eine Anpassung der Förderungsbeträge gemäß den §§ 8 und 8a bis 8d vorzunehmen.
+(5) Für eine Förderung gemäß § 8a gilt der Durchschnitt der Nettoeinkommen der Familie in den letzten drei Monaten vor Antragstellung als Einkommen.
+(6) Die Landesregierung wird ermächtigt, im Verordnungsweg unter Bedachtnahme auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel eine Anpassung der Förderungsbeträge gemäß den §§ 8 und 8a bis 8c vorzunehmen.
+(7) Die Landesregierung wird ermächtigt, im Verordnungsweg unter Bedachtnahme auf die zur Verfügung stehenden Mittel eine jährliche Anpassung der Förderungsbeträge gemäß § 8d jeweils zum 1. September in dem Maß vorzunehmen, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex oder des an seine Stelle tretenden Index im vorhergehenden Kalenderjahr ergibt.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40007759","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
@@ -283,7 +289,7 @@ zu beraten.
 (3) Jedem Mitglied und Ersatzmitglied des Familienbeirats ist eine Ausfertigung des Sitzungsprotokolls zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40007767","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 20","id":"LBG40009317","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
 
 **4. Abschnitt**
 **Schlußbestimmungen**
@@ -293,6 +299,7 @@ zu beraten.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 (3) Die Neufassung der § 2 Abs. 1, § 3 Z 2, §§ 6 bis 8, § 8a Abs. 2, § 8b Abs. 2, §§ 8c und 8d, § 9 Abs. 1 und 4 bis 6, §§ 10 bis 12, § 14 und §§ 16 bis 19, § 20 Abs. 3 und 4, § 21 sowie der Entfall von § 3 Z 3 und der Anlage zu § 8 in der Fassung des Gesetzes LGBl. Nr. 29/2007 treten am Tag nach der Kundmachung im Landesgesetzblatt in Kraft. Die Novelle gilt nicht für Förderungen gemäß § 8, die vor dem Inkrafttreten bewilligt wurden.
 (4) Im Schuljahr 2006/2007 können Anträge auf Förderungen gemäß § 8a bis spätestens 30. Juni 2007 gestellt werden.
+(5) Die Neufassung des § 2 Abs. 1 Z 5, der §§ 6, 7, 8d, 9 Abs. 5 bis 7 und des § 20 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 44/2009 tritt am 1. September 2009 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007768","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
