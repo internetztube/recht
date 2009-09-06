@@ -18,9 +18,9 @@ language_status: "official"
 §1. Der Antrag auf Zulassung einer Arzneispezialität zur Anwendung im oder am Menschen hat alle Daten und Angaben gemäß dem Anhang I der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel (ABl. Nr.L311 vom 28.November 2001,S 67) in der Fassung der Richtlinie 2003/63/EG (ABl. Nr.L159 vom 27.Juni 2003,S 46) zu enthalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40045519","since":"2003-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40105579","since":"2009-09-06"} -->
 
-§ 2. Der Antrag auf Zulassung einer Arzneispezialität zur Anwendung im oder am Tier hat alle Daten und Angaben gemäß Anhang I der Richtlinie 2001/82/EG zur Schaffung eines Gemeinschaftskodex für Tierarzneimittel (ABl. Nr. L 311 vom 28. November 2001, S 1) zu enthalten.
+§ 2. Der Antrag auf Zulassung einer Arzneispezialität zur Anwendung im oder am Tier hat alle Daten und Angaben gemäß Anhang I der Richtlinie 2001/82/EG zur Schaffung eines Gemeinschaftskodex für Tierarzneimittel (ABl. Nr. L 311 vom 28. November 2001, S 1) in der Fassung der Richtlinie 2009/9/EG (ABl. Nr. L 44 vom 14. Februar 2009, S 10) zu enthalten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40105580","since":"2009-05-14","amended_by":"BGBl. II Nr. 146/2009"} -->
