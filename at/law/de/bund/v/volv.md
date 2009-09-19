@@ -210,7 +210,7 @@ die repräsentative Exposition ergibt sich aus dem höheren der beiden Werte, wo
 - 2. Richtlinie 2002/44/EG über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (Vibrationen), ABl. Nr. L 177 vom 06.07.2002 S. 13.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40075169","since":"2006-01-26"} -->
+<!-- {"label":"§ 17","id":"NOR40110596","since":"2009-09-19","amended_by":"BGBl. II Nr. 302/2009"} -->
 
 Übergangs- und Schlussbestimmungen
 § 17. (1) Gemäß § 114 Abs. 1 und 2 ASchG wird festgestellt, dass § 65 Abs. 2 bis 4 ASchG gleichzeitig mit dieser Verordnung in Kraft tritt.
@@ -222,6 +222,7 @@ die repräsentative Exposition ergibt sich aus dem höheren der beiden Werte, wo
 (7) § 10 Abs. 2 gilt nicht für im Zeitpunkt des In-Kraft-Tretens dieser Verordnung bereits bestehende Arbeitsstätten.
 (8) Bei In-Kraft-Treten dieser Verordnung bereits bestehende Arbeitsstätten, Baustellen und auswärtige Arbeitsstellen müssen, sofern die in Abs. 2 und 3 genannten Bestimmungen eingehalten werden, den Bestimmungen dieser Verordnung hinsichtlich Lärm erst ab 15. Februar 2006 entsprechen.
 (9) Für Arbeitsstätten und auswärtige Arbeitsstellen im Musik- oder Unterhaltungssektor (einschließlich Musikdarbietungen im Gastgewerbe) tritt diese Verordnung erst am 15. Februar 2008 in Kraft. Bis dahin sind insoweit die in Abs. 2 genannten Bestimmungen weiter anzuwenden.
+(10) § 4, § 10 Abs. 1 und Abs. 2 Z 1, § 17 Abs. 5 sowie in Anhang B der Abschnitt „Ganzkörper-Vibrationen“ in der Fassung der Verordnung BGBl. II Nr. 302/2009 treten mit 1. Oktober 2009 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40111363","since":"2006-01-26"} -->
