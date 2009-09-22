@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40105551","since":"2009-05-07","amended_by":"BGBl. II Nr. 133/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40110597","since":"2009-09-22","amended_by":"BGBl. II Nr. 304/2009"} -->
 
 **Anlage**
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -47,12 +47,12 @@ I. Urproduktion
     - aa) bei Friedhöfen während der Öffnungszeiten und bei Krankenanstalten während der Besuchszeiten;
     - bb) an sechs Sonn- oder Feiertagen im Jahr und an Samstagen, die vor folgenden Festtagen liegen, bis 17 Uhr: Neujahr, Valentinstag, Ostern, Muttertag, Pfingsten, Allerheiligen (zwei Samstage vorher), Adventsonntage, Weihnachten.
 - 3. Klenganstalten
-Dörren, Ausnehmen der gedörrten Zapfen, Absieben des Samens aus den Zapfen. 1. Oktober bis 30. April.
+Dörren, Ausnehmen der gedörrten Zapfen, Absieben des Samens aus den Zapfen. 1.Oktober bis 30.April.
 - 4. Hopfendarren und Hopfenschwefeleien
 Übernahme des Grünhopfens;
 Darren des Grünhopfens; Schwefeln des Hopfens; Schütten des
 getrockneten und geschwefelten Hopfens.
-1. August bis 30. November.
+1.August bis 30.November.
 - 5. Anbau von Feldfrüchten in landwirtschaftlichen Betrieben Anbau von Feldfrüchten in der Anbauzeit an Samstagen bis 18 Uhr.
 - 6. Erntearbeiten
 Ernten sowie die Einbringung und Lagerung der Ernte, wenn dies mit Rücksicht auf die Verderblichkeit der Produkte und die Witterung erforderlich ist.
@@ -109,7 +109,7 @@ Zufuhr des festen oder flüssigen Einsatzes zu den Schmelzöfen, die Bedienung d
   - e) Elektroschlackenumschmelzanlagen
 Einbau der Kokillen und Elektroden, Vorschmelzen der Schlacke, Schmelzen des Blockes, Ausbauen und Ausheben des Blockes von der Anlage; Warmtransport an die Verformungsbetriebe;
   - f) Walzwerke oder Schmieden (einschließlich ihrer Adjustagen und Scherenstraßen), die auf Grund der vorgeschalteten Stahlwerk- oder Walzwerkanlagen eine unbedingt notwendige Kontinuität im Stofffluß erreichen müssen oder die bei der Edelstahlerzeugung eine vollkontinuierlich betriebene Wärmebehandlung beliefern Übernahme der Blöcke und Strangguß-Produkte vom Stahlwerk, Einsatz in Tief-, Stoß- und Herdwagenöfen und ähnlichen Erwärmungseinrichtungen; Aufheizen auf Verarbeitungstemperatur für die nachgeschalteten Verformungseinrichtungen; Betrieb von Walzstraßen einschließlich ihrer Entzunderungseinrichtungen, Betrieb von Schmiedepressen und Hämmern, Anlieferung in den Adjustagen und Betrieb der Adjustageneinrichtungen wie Scherenstraßen, Besäumeeinrichtungen, Richtmaschinen, Brenn-, Flämm- und Schneideeinrichtungen, Übergabe und Übernahme der in den vorstehend angeführten Anlagen erzeugten Produkte an die nachgeschalteten Lager, Vorbereitungen für das Walzplattieren von Blechen, deren metallurgische Zusammensetzung ein Schweißen im warmen Zustand erfordert;
-  - g) Glüh- und Warmbehandlungsöfen (in der Edelstahlerzeugung einschließlich ihrer Adjustagen mit deren Einrichtungen wie Richtaggregaten, Schneid- und Zerspanungseinrichtungen, Prüfanlagen und der zur Betreibung der Anlagen erforderlichen Infrastruktur), wenn der Erzeugungsprozeß technologisch eine Warmbehandlung in unmittelbarem Anschluß an die vorgeschalteten Warmverformungsbetriebe im Sinne der vorstehenden lit. b bis e oder eine Ofenverweildauer von mehr als 24 Stunden erfordert
+  - g) Glüh- und Warmbehandlungsöfen (in der Edelstahlerzeugung einschließlich ihrer Adjustagen mit deren Einrichtungen wie Richtaggregaten, Schneid- und Zerspanungseinrichtungen, Prüfanlagen und der zur Betreibung der Anlagen erforderlichen Infrastruktur), wenn der Erzeugungsprozeß technologisch eine Warmbehandlung in unmittelbarem Anschluß an die vorgeschalteten Warmverformungsbetriebe im Sinne der vorstehenden lit.b bis e oder eine Ofenverweildauer von mehr als 24 Stunden erfordert
 Beschicken und Bedienen der Glüh- und Warmbehandlungsöfen;
   - h) Glüheinrichtungen, bei denen der Abkühl- und Anfahrvorgang wegen Explosionsgefahr eine dauernde Aufsicht erfordert Betreiben dieser Anlage;
   - i) Schweiß- und Schneidearbeiten
@@ -160,7 +160,7 @@ Beschicken und Entleeren von Trocken- und Härteöfen für die Präparationsmass
 Einsetzen von Vormaterialspulen, Anschweißen, Patentieren und Vermessingen, Drahtziehen, Verseilen, Umspulen und der mit dem jeweiligen Produktionsvorgang verbundene Spulenwechsel sowie Verpacken.
 - 13. Gemüse- und Obstkonservendosenerzeugung
 Sofern der Vorrat an gebrauchsfähigem Lagergut wegen des starken Anfalls von verderblichen Produkten nicht ausreicht:
-Bedienung der Dosenfertigungsanlage, die unmittelbar anschließende Verpackung des fertigen Produktes und der Abtransport ins Zwischenlager, Auslieferung des Produktes zum Konservenabfüller: 1. Juni bis 31. Oktober und an zwei Samstagen im November.
+Bedienung der Dosenfertigungsanlage, die unmittelbar anschließende Verpackung des fertigen Produktes und der Abtransport ins Zwischenlager, Auslieferung des Produktes zum Konservenabfüller: 1.Juni bis 31.Oktober und an zwei Samstagen im November.
 - 14. Fertigung von Antriebselementen und Zahnrädern Arbeiten an Antriebselementen und Zahnrädern - Endverzahnung, Schlichtspan, Schleifen des Zahnrades, Härtevorgang -, sofern diese aus technologischen Gründen vollkontinuierlich durchgeführt werden müssen.
 - 15. Integrierte Schaltungen
 Die Fertigung von integrierten Schaltungen, soweit diese aus technologischen Gründen vollkontinuierlich durchgeführt werden muß.
@@ -197,14 +197,14 @@ Ausführung von Vermessungsarbeiten, bei denen nur während der Ruhezeiten einwa
   - d) bei Stollen und Tunnels,
   - e) bei Wasserbauten,
 sofern alle diese Arbeiten aus Gründen der Sicherheit der Allgemeinheit bzw. der Beschäftigten oder aus bautechnischen Gründen während der Wochenend- oder Feiertagsruhezeit nicht unterbrochen oder nur in diesen Zeiten durchgeführt werden können;
-  - f) Einbauten und Montagen auf Baustellen von Kraftwerken, die nur während der Durchführung der Bauarbeiten im Sinne der lit. c bis e durchgeführt werden können.
+  - f) Einbauten und Montagen auf Baustellen von Kraftwerken, die nur während der Durchführung der Bauarbeiten im Sinne der lit.c bis e durchgeführt werden können.
 - 3. Transportbeton
 Belieferung von während der Wochenend- und Feiertagsruhe durchgeführten gesetzlich erlaubten öffentlichen Bauvorhaben, der Betrieb der Mischanlage und das Abfüllen in die Fahrmischer.
 VI. Leder und Textil
 - 1. Gerberei
   - a) Chrom- und pflanzliche Gerberei; Weiß- und Sämischgerberei
 An Vormittagen bis 12.00 Uhr:
-    - aa) Übernahme, Aufsalzen oder Einweichen der am Vortag eingelieferten frischen Häute 1. Mai bis 30. September;
+    - aa) Übernahme, Aufsalzen oder Einweichen der am Vortag eingelieferten frischen Häute 1.Mai bis 30.September;
     - bb) Wechseln des Weichwassers, Aufschlagen und Bewegen der Häute, Einäschern der Häute, Entnahme der Häute aus den Gerbfässern, Umhängen oder Abnehmen der Leder im Trockenraum; in der Chrom- und Weißgerberei auch Schwöden und Enthaaren der Felle, die am Vortag geschwödet worden sind.
   - b) Herstellung chromfreier Leder auf Wet-White-Basis
     - aa) Entnahme der Häute aus den Gerbfässern, Bedienen der Reckmaschine, Nassstutzen der Wet-White im Rahmen des Trocknungsprozesses, Befüllung und Bedienung der Vakuumierungs- und Konditionierungsanlage, Regelung der Betriebstemperatur und des Trocknungsprozesses sowie Durchführung der Qualitätskontrolle;
@@ -260,7 +260,7 @@ Einbringen, Verflüssigen und Verzuckern der Stärke mittels Säure oder Enzymen
 - 6. Kartoffeldauerprodukte in Stücken, in Flocken-, Grieß- oder Pulverform
 Während der Zeit der Industriekartoffelkampagne die Entnahme der Kartoffeln aus den Lagern, Sortieren, Waschen, Schälen, Auslesen, Reiben oder Schneiden, Blanchieren, Kochen und Trocknen, Vermahlen, Mischen und Sichten der Produkte und Nebenprodukte und deren Lagerung; bei Püree und Kartoffelteig auch die Abfüllung in Kleinpackungen.
 - 7. Chips und Minifrittes
-Übernahme der Frühkartoffeln, Waschen, Schälen, Ausstechen, Schneiden, Sortieren, Rösten und Würzen, Verpacken und Lagern. 1. Juni bis 31. Juli.
+Übernahme der Frühkartoffeln, Waschen, Schälen, Ausstechen, Schneiden, Sortieren, Rösten und Würzen, Verpacken und Lagern. 1.Juni bis 31.Juli.
 - 8. Frittaten und Backerbsen
 Überwachung der Erzeugung von Frittaten und Backerbsen an jedem zweiten Wochenende.
 - 9. Zuckererzeugung
@@ -296,49 +296,49 @@ Verarbeitung einschließlich des Einlegens in das Garbad.
 Lagern und Wenden der Ware, Überwachung und Steuerung des Trocknungsprozesses.
 - 13. Tiefgefrierwaren (Gemüse und Obst)
 Übernahme der frisch geernteten Ware, die erforderliche Verarbeitung einschließlich Abfüllen und Einlagern in das Tiefkühllager
-  - a) Kochsalat - 1. Juni bis 15. August
-  - b) Erdbeeren - 1. Juni bis 15. Juli
-  - c) Erbsen - 1. Juni bis 31. Juli
-  - d) grüne und gelbe Bohnen - 4 Wochenenden während der Erntezeit und am 15. August
-  - e) Blattspinat - 10. April bis 15. Juni, 16. August bis 15. November
+  - a) Kochsalat - 1.Juni bis 15.August
+  - b) Erdbeeren - 1.Juni bis 15.Juli
+  - c) Erbsen - 1.Juni bis 31.Juli
+  - d) grüne und gelbe Bohnen - 4 Wochenenden während der Erntezeit und am 15.August
+  - e) Blattspinat - 10.April bis 15.Juni, 16.August bis 15.November
   - f) Tomatenmark - 1 Wochenende und 1 Feiertag im August
   - g) sonstige Tiefgefrierwaren - insgesamt 5 Wochenenden und 1 Feiertag während der Erntezeit
 - 14. Gemüse- und Obstkonserven
     - a) aa) Erbsen
-1. Juni bis 31. Juli;
+1.Juni bis 31.Juli;
     - bb) grüne und gelbe Bohnen
-vier Wochenenden während der Erntezeit und am 15. August;
+vier Wochenenden während der Erntezeit und am 15.August;
     - cc) Tomatenmark
-15. August bis 30. September;
+15.August bis 30.September;
     - dd) Gurken
-10. Juli bis 10. September;
+10.Juli bis 10.September;
     - ee) Zuckermais
-15. August bis 30. September;
+15.August bis 30.September;
     - ff) Kirschen
-15. Juni bis 30. Juli;
+15.Juni bis 30.Juli;
     - gg) Pflaumen
-1. September bis 30. September;
+1.September bis 30.September;
 Übernahme der Ware, die erforderliche Verarbeitung der frisch geernteten Ware einschließlich Abfüllen und Verpacken, wenn dies im kontinuierlichen Stofffluß erfolgt sowie Lagern.
     - b) aa) Sauerprodukte
 Überwachung des Gär- oder Säuerungsvorganges;
     - bb) Erdbeeren
-Übernahme der geernteten Ware; Reinigen, Sortieren (Verlesen), Vermarken oder Pulpen in Großgebinde, 1. Juni bis 15. Juli;
+Übernahme der geernteten Ware; Reinigen, Sortieren (Verlesen), Vermarken oder Pulpen in Großgebinde, 1.Juni bis 15.Juli;
     - cc) Marillen
-Übernahme der geernteten Ware; Reinigen, Sortieren (Verlesen), Vermarken oder Pulpen in Großgebinde, 15. Juli bis 15. August;
+Übernahme der geernteten Ware; Reinigen, Sortieren (Verlesen), Vermarken oder Pulpen in Großgebinde, 15.Juli bis 15.August;
     - dd) Waldpilze
-Übernahme der Ware, Blanchieren, Bereitstellen der Hüllgüter und des Packmediums, Verpacken, Verschließen, Sterilisieren, Verpacken und Etikettieren, wenn dies im kontinuierlichen Stofffluß erfolgt, Lagern, 1. Juli bis 30. September;
+Übernahme der Ware, Blanchieren, Bereitstellen der Hüllgüter und des Packmediums, Verpacken, Verschließen, Sterilisieren, Verpacken und Etikettieren, wenn dies im kontinuierlichen Stofffluß erfolgt, Lagern, 1.Juli bis 30.September;
     - ee) sonstiges leicht verderbliches Obst und Gemüse Übernahme und Lagern,
-15. Mai bis 31. Oktober.
+15.Mai bis 31.Oktober.
 - 15. Verarbeitung von Beeren-, Stein- und Kernobst sowie Gemüse zu Säften und anderen Produkten der gärungslosen Obst- und Gemüseverwertung
 Übernahme, Sortieren, Waschen, Zerkleinern, Pressen (oder Dämpfen, Passieren, Homogenisieren); Klären, Konzentrieren, Haltbarmachen, Abfüllen und Lagern.
-  - 1. juni bis 15. Dezember.
+  - 1. juni bis 15.Dezember.
 - 16. Kaffeemittel- und Instantkaffee-Erzeugung
   - a) Darren
     - aa) Zichorie
 Übernahme der Zichorienwurzeln, Waschen, Zerkleinern, Darren und Kühlen, Verladen, Lagern,
-1. September bis 15. Dezember;
+1.September bis 15.Dezember;
     - bb) Rohfeigen
-Übernahme, Ausleeren und Aufschütten auf die Darranlage, Darren und Kühlen, Verpacken und Lagern, 1. November bis 30. Juni;
+Übernahme, Ausleeren und Aufschütten auf die Darranlage, Darren und Kühlen, Verpacken und Lagern, 1.November bis 30.Juni;
   - b) Extrahieren und Sprühtrocknen von Bohnenkaffee und Kaffeemittelextrakten
 Mischen, Füllen der Extraktionsanlage, Extrahieren und Kühlen, Sprühtrocknen des Extraktes, Verpacken und Zwischenlagern des Extraktes.
 - 17. Mälzerei
@@ -346,14 +346,14 @@ Einweichen, Überwachung des Weichprozesses, Ausweichen, Überwachung des Keim- 
 - 18. Bierbrauerei
   - a) Führung der Haupt- und Nachgärung;
   - b) Brauen im Sudhaus am Sonntag ab 20 Uhr;
-  - c) Zulieferung des Bieres in Ausflugsgebiete und zu Bädern vom 15. Mai bis 31. August und zu behördlich genehmigten Veranstaltungen.
+  - c) Zulieferung des Bieres in Ausflugsgebiete und zu Bädern vom 15.Mai bis 31.August und zu behördlich genehmigten Veranstaltungen.
 - 19. Zustelldienst von alkoholfreien Getränken
-Zulieferung alkoholfreier Getränke in Ausflugsgebiete und zu Bädern vom 15. Mai bis 31. August und zu behördlich genehmigten Veranstaltungen.
+Zulieferung alkoholfreier Getränke in Ausflugsgebiete und zu Bädern vom 15.Mai bis 31.August und zu behördlich genehmigten Veranstaltungen.
 - 20. Zustelldienst von Speiseeis
-Zulieferung von Speiseeis in Ausflugsgebiete und zu Bädern vom 1. Mai bis 30. September, während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes 1985, BGBl. Nr. 77, sowie zu behördlich genehmigten Veranstaltungen.
+Zulieferung von Speiseeis in Ausflugsgebiete und zu Bädern vom 1.Mai bis 30.September, während der gesetzlichen Schulferien nach §2 des Schulzeitgesetzes1985, BGBl. Nr.77, sowie zu behördlich genehmigten Veranstaltungen.
 - 21. Zustelldienst von Tiefkühlkost
   - a) Zulieferung von Tiefkühlkost zu behördlich genehmigten Veranstaltungen;
-  - b) Zulieferung von Tiefkühlkost zur Versorgung der Fremdenverkehrsbetriebe am Samstagnachmittag vom 1. Mai bis 30. September und während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes 1985, BGBl. Nr. 77.
+  - b) Zulieferung von Tiefkühlkost zur Versorgung der Fremdenverkehrsbetriebe am Samstagnachmittag vom 1.Mai bis 30.September und während der gesetzlichen Schulferien nach §2 des Schulzeitgesetzes1985, BGBl. Nr.77.
 - 22. Äthylalkoholerzeugung
   - a) Auf Basis von Melasse und Liefergrünsirup
     - aa) Übernahme der Melasse und des Liefergrünsirups während der Kampagne;
@@ -371,8 +371,8 @@ Einstoßen der Essigmaische in die Essigbildner, Überwachung des Gärprozesses 
   - b) Abpressen der Trauben und der Weinmaische einschließlich der Einlagerung;
   - c) Überwachung des Gärprozesses.
 - 26. Gewinnung von Quellwässern
-Transport der Flaschen zur Quelle (Brunnen), Füllen und Verschließen, Transport zum Lager. 15. Mai bis 31. August.
-- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 40 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
+Transport der Flaschen zur Quelle (Brunnen), Füllen und Verschließen, Transport zum Lager. 15.Mai bis 31.August.
+- 27. Konditoren (Zuckerbäcker) im Sinne des §94 Z40 GewO1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
 - 28. Bandtabak
 Bedienung der Stoffaufbereitungsanlagen, der Bandtabakformer und der Trocknungs- und Zerkleinerungsanlagen, soweit alle diese Tätigkeiten im kontinuierlichen Stofffluß erforderlich sind.
 - 29. Industrielle Gewinnung von Pflanzenrohölen.
@@ -440,7 +440,7 @@ Betrieb der Elektrolysen, der Hydrier-, Oxydations-, Extraktions-, Destillations
   - a) Sauerstoff, Stickstoff, Edelgase
 Bedienen der Kompressoren, der Gasverflüssigungs- und Gastrennungsanlagen, Abfüllen und Einlagern der Produkte;
   - b) Kohlensäure
-Tätigkeiten im Sinne der lit. a, jedoch nur vom 15. Mai bis einschließlich 15. August;
+Tätigkeiten im Sinne der lit.a, jedoch nur vom 15.Mai bis einschließlich 15.August;
   - c) Wasserstoff
 Bedienen der Anlagen zur Elektrolyse bzw. zur oxydativen Spaltung; Konvertierung und CO-Wäsche, Komprimieren, Abfüllen und Lagern;
   - d) Stickoxydul aus Ammonnitrat
@@ -466,7 +466,7 @@ Zuckerauflösung und Hydrolyse, fraktionierte Kristallisation von Fructose und G
 Bedienen der Reinigungs-, Kompressions- und Hochdrucksyntheseanlagen sowie der Anlagen zur Aufarbeitung des Syntheseproduktes, Abfüllen, Lagern und Verladen;
   - b) Harnstoffderivate
 Bedienen der Umsetzungs-, Abscheidungs-, Umkristallisations-, Trocknungs- und Aufarbeitungsanlagen, Abfüllen und Lagern.
-- 27. Düngemittel auf Torfbasis Witterungsabhängige Arbeiten bei der Rohtorfgewinnung in der Zeit vom 1. April bis 31. Oktober an maximal fünf Sonn- bzw. Feiertagen im Jahr.
+- 27. Düngemittel auf Torfbasis Witterungsabhängige Arbeiten bei der Rohtorfgewinnung in der Zeit vom 1.April bis 31.Oktober an maximal fünf Sonn- bzw. Feiertagen im Jahr.
 - 28. Pflanzenschutz- und Schädlingsbekämpfungsmittel Bedienen der in mehreren Stufen im kontinuierlichen Fluß gekoppelten Syntheseanlagen, Wartung der Salz- bzw. Säurefällungsapparate sowie der Apparate zur Veresterung und Formulierung, Überwachung der Trocknungseinrichtungen, Verpacken und Lagern.
 - 29. Pharmazeutische Produkte
 Bedienen der Anlagen zur Synthese von Wirkstoffen; Aufarbeitung unmittelbar vor dem Ruhetag angefallener tierischer Organe; Tierbehandlung zur Serum- und Impfstoffgewinnung; Betreuung von Arzneipflanzenkulturen; Bedienen der Anlagen zur Herstellung mikrobiologischer Produkte einschließlich der Vorbereitung der Nährlösungen, Extraktion, Aufarbeitung, Destillation der Lösemittel und Verarbeitung der Abfallprodukte.
@@ -530,7 +530,7 @@ Bedienen der Anlagen zur Erzeugung der vorvernetzten Mischungen, die selbst oder
 Bedienen und Überwachen von automatischen Produktionsanlagen zum Abdichten von Printrelais unter Anwendung von unter UV-Licht polymerisierenden Kunstharzen, deren sekundäre oxygene Aushärtungskomponente einen kontinuierlichen Stofffluß erfordert.
 - 54. Herstellung von Papiermaschinensieben
 Einziehen und Einknüpfen am Webstuhl, Bedienen der Webmaschine.
-- 55. Erzeugung von Fettsäure-Methylester und der dabei anfallenden Zwischenprodukte:
+- 55. Erzeugung von Fettsäure-Methylester sowie Bioethanol und der dabei anfallenden Zwischenprodukte:
 Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses einschließlich allenfalls erforderlicher Ein- und Auslagerungstätigkeiten.
 - 56. Herstellung von Waschmitteln und Waschmittelkonzentraten im Dampftrocknungsverfahren
 Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage durch überhitzten Wasserdampf erzeugten Produkte.
@@ -549,12 +549,12 @@ Müllabfuhr, sofern diese Tätigkeit während der Wochenend- und Feiertagsruhe d
 - 4. Kläranlagen, Kanalräumung
 Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen der Kanalsysteme, Bedienen und Überwachen von Kläranlagen.
 XI. Verkehr
-  - 1. a) Eisenbahnen im Sinne des Eisenbahngesetzes 1957:
+  - 1. a) Eisenbahnen im Sinne des Eisenbahngesetzes1957:
 Haupt- und Nebenbahnen, Straßenbahnen, Oberleitungsomnibusse
-  - b) Unternehmungen im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62
-  - c) Unternehmungen im Sinne des Luftfahrtgesetzes 1957, BGBl. Nr. 253, und des Flughafen-Bodenabfertigungsgesetzes, BGBl. I Nr. 97/1998
-  - d) Kraftfahrlinienbetriebe im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999
-  - e) Seilbahnen im Sinne des Seilbahngesetzes 2003, BGBl. I Nr. 103:
+  - b) Unternehmungen im Sinne des Schifffahrtsgesetzes1997, BGBl.I Nr.62
+  - c) Unternehmungen im Sinne des Luftfahrtgesetzes1957, BGBl. Nr.253, und des Flughafen-Bodenabfertigungsgesetzes, BGBl.I Nr.97/1998
+  - d) Kraftfahrlinienbetriebe im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl.I Nr.203/1999
+  - e) Seilbahnen im Sinne des Seilbahngesetzes2003, BGBl.I Nr.103:
 Haupt- und Kleinseilbahnen, Schlepplifte
   - f) Schlaf-(Liege)Wagen- und Speisewagenbetriebe
   - g) Ausflugswagen-(Stadtrundfahrten)Gewerbe, Mietwagengewerbe mit Omnibussen
@@ -580,17 +580,17 @@ Unbedingt erforderliche Tätigkeiten zur Aufrechterhaltung des Straßenbetriebes
   - d) Beförderung von Expreßgut, Reisegepäck und leicht verderblichen Gütern (Sachen und Tieren), soweit es sich um die Zu- und Abfuhr zu und von den Abgabestellen der öffentlichen Verkehrsmittel handelt und sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
   - e) Alle Tätigkeiten im Zusammenhang mit dem Transport nicht lagerfähiger oder zur kurzfristigen Verwendung bestimmter radioaktiver Arzneimittel;
   - f) Übersiedlungen, sofern diese während der Wochenend- und Feiertagsruhe infolge des Betriebsablaufes oder der Funktion des Auftraggebers durchgeführt werden müssen;
-  - g) im Rahmen des kombinierten Verkehrs (§ 2 Z 40 Kraftfahrgesetz, BGBl. Nr. 267/1967)
-    - aa) Fahrten mit Lastkraftwagen, Lastkraftwagen mit Anhängern und Sattelkraftfahrzeugen innerhalb eines Umkreises von 65 km zu und von den durch Verordnung gemäß § 42 Abs. 2b der Straßenverkehrsordnung, BGBl. Nr. 159/1960, festgelegten Be- und Entladebahnhöfen,
+  - g) im Rahmen des kombinierten Verkehrs (§2 Z40 Kraftfahrgesetz, BGBl. Nr.267/1967)
+    - aa) Fahrten mit Lastkraftwagen, Lastkraftwagen mit Anhängern und Sattelkraftfahrzeugen innerhalb eines Umkreises von 65 km zu und von den durch Verordnung gemäß §42 Abs.2b der Straßenverkehrsordnung, BGBl. Nr.159/1960, festgelegten Be- und Entladebahnhöfen,
     - bb) Be- und Entladetätigkeiten im unbedingt erforderlichen Ausmaß.
 - 5. Spedition
   - a) Speditionstätigkeit im Zusammenhang mit der Beförderung und Lagerung von Schlacht-, Stech- und Lebendvieh oder von leicht verderblichen Lebensmitteln sowie von landwirtschaftlichen Produkten, sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
   - b) Speditionstätigkeit im Zusammenhang mit der Beförderung und Lagerung von Expreßgut, Luftfracht, Reisegepäck und leicht verderblichen Gütern (Sachen und Tieren), sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
-  - c) speditionelle Transitabfertigung, wenn in der Güterbeförderung Verzögerungen im Sinne der Z 4 lit. b eingetreten sind und diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen.
+  - c) speditionelle Transitabfertigung, wenn in der Güterbeförderung Verzögerungen im Sinne der Z4 lit.b eingetreten sind und diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen.
 - 6. Kraftfahrschulen
 Erteilung des Fahrunterrichtes an Samstagen bis 16 Uhr.
-- 7. Schiffsführerschulen (Motorbootfahrschulen und Segelschulen) im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62 Alle Tätigkeiten zur privaten Ausbildung an Samstagen bis 18 Uhr, an Sonn- und Feiertagen in der Zeit vom 1. April bis 30. September bis 12 Uhr.
-- 8. Privatkraftwagenführer im Sinne des Privatkraftwagenführergesetzes, BGBl. Nr. 359/1928 Alle vertragsmäßig vereinbarten Tätigkeiten, soweit sie während der Sonn- und Feiertagsruhe erforderlich sind.
+- 7. Schiffsführerschulen (Motorbootfahrschulen und Segelschulen) im Sinne des Schifffahrtsgesetzes1997, BGBl.I Nr.62 Alle Tätigkeiten zur privaten Ausbildung an Samstagen bis 18 Uhr, an Sonn- und Feiertagen in der Zeit vom 1.April bis 30.September bis 12 Uhr.
+- 8. Privatkraftwagenführer im Sinne des Privatkraftwagenführergesetzes, BGBl. Nr.359/1928 Alle vertragsmäßig vereinbarten Tätigkeiten, soweit sie während der Sonn- und Feiertagsruhe erforderlich sind.
 - 9. Zustelldienste der Mineralölwirtschaft
   - a) Vor Feiertagen, die auf einen Montag fallen, darf am vorhergehenden Samstag eine zweite Schicht gefahren werden, die spätestens um 22 Uhr zu enden hat;
   - b) bei Doppelfeiertagen ist die ausschließliche Belieferung von Tankstellen am ersten Feiertag zulässig;
@@ -635,7 +635,7 @@ Bregenz,
 Feldkirch;
   - c) auf folgenden Grenzübergängen:
 Burgenland: Bonisdorf, Deutschkreutz, Heiligenkreuz, Klingenbach, Nickelsdorf, Rattersdorf, Schachendorf;
-Kärnten: Loibltunnel, Naßfeld/Sonnalpe, Plöckenpaß (Saison), Rosenbach (nach Eröffnung des Karawankentunnels), Thörl-Maglern, Wurzenpaß; Niederösterreich: Berg, Drasenhofen, Gmünd, Kleinhaugsdorf, Laa an der Thaya, Neunagelberg; Oberösterreich: Achleiten, Obernberg, Simbach-Innbrücke, Suben-Autobahnzollamt, Wullowitz; Salzburg: Großgmain, Hangendenstein, Saalbrücke, Steinpaß-Unken, Walserberg-Autobahn, Walserberg-Bundesstraße; Steiermark: Langegg (1. Mai bis 30. September), Radkersburg, Radlpaß, Spielfeld-Bahn, Spielfeld-Bundesstraße; Tirol: Achenwald, Arnbach, Brenner-Autobahn, Brenner-Bundesstraße, Eben-Hinterriß, Ehrwald-Schanz, Kiefersfelden-Autobahn, Kufstein-Staatsgrenze, Nauders, Schalklhof (Kajetansbrücke), Scharnitz-Straße, Stallerstraße (Saison), Timmelsjoch (Saison); Vorarlberg: Bregenz-Hafen, Feldkirch-Bundesstraße (nach Eröffnung), Höchst-Autobahn, Lustenau, Oberhochsteg, Tisis, Unterhochsteg;
+Kärnten: Loibltunnel, Naßfeld/Sonnalpe, Plöckenpaß (Saison), Rosenbach (nach Eröffnung des Karawankentunnels), Thörl-Maglern, Wurzenpaß; Niederösterreich: Berg, Drasenhofen, Gmünd, Kleinhaugsdorf, Laa an der Thaya, Neunagelberg; Oberösterreich: Achleiten, Obernberg, Simbach-Innbrücke, Suben-Autobahnzollamt, Wullowitz; Salzburg: Großgmain, Hangendenstein, Saalbrücke, Steinpaß-Unken, Walserberg-Autobahn, Walserberg-Bundesstraße; Steiermark: Langegg (1.Mai bis 30.September), Radkersburg, Radlpaß, Spielfeld-Bahn, Spielfeld-Bundesstraße; Tirol: Achenwald, Arnbach, Brenner-Autobahn, Brenner-Bundesstraße, Eben-Hinterriß, Ehrwald-Schanz, Kiefersfelden-Autobahn, Kufstein-Staatsgrenze, Nauders, Schalklhof (Kajetansbrücke), Scharnitz-Straße, Stallerstraße (Saison), Timmelsjoch (Saison); Vorarlberg: Bregenz-Hafen, Feldkirch-Bundesstraße (nach Eröffnung), Höchst-Autobahn, Lustenau, Oberhochsteg, Tisis, Unterhochsteg;
   - d) in folgenden Autobahnraststätten und Mautstellen:
 Eben/Pongau, Golling,
 Großglockner-Hochalpenstraße-Mautstellen, Mondsee, Parkplatz Europabrücke, Schönberg, Tauernalm, Wien-Auhof;
@@ -651,7 +651,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen
 - 9. Öffentliche Schaustellungen, Belustigungen, Darbietungen, sportliche Veranstaltungen, Vergnügungsunternehmungen pratermäßiger Art Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Gäste unbedingt erforderlich sind.
 - 10. Spielbanken, Buchmacher
 Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden oder Gäste unbedingt erforderlich sind.
-- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
+- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§6 bis 12b GSpG, BGBl. Nr.620/1989, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
 - 12. Kongresse, kongreßähnliche Veranstaltungen, Konferenzen, Seminare und Tagungen
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Teilnehmer unbedingt erforderlich sind.
 XIV. Kunst, Kultur, Wissenschaft, Bildung
@@ -674,13 +674,13 @@ Alle Tätigkeiten, die zur Betreuung der Teilnehmer dieser Studiengänge unbedin
 XV. Gesundheitswesen und Sanitärdienste
 - 1. Heil- und Pflegeanstalten (Krankenanstalten), Kuranstalten Alle Tätigkeiten in Gesundheitsberufen und sonstige Tätigkeiten, die aus medizinischen Gründen zur Fortführung der Therapien und zur Aufrechterhaltung des Betriebes unbedingt erforderlich sind.
 - 2. Apotheken
-Alle Aufgaben im Zusammenhang mit der ordnungsgemäßen Arzneimittelversorgung (§ 2 Pharmazeutische Fachkräfteverordnung, BGBl. Nr. 40/1930).
+Alle Aufgaben im Zusammenhang mit der ordnungsgemäßen Arzneimittelversorgung (§2 Pharmazeutische Fachkräfteverordnung, BGBl. Nr.40/1930).
 - 3. Blutspendedienste
 Die für das Sammeln von Spenderblut durch mobile Blutabnahmeteams für die Aufrechterhaltung der Blutversorgung unbedingt erforderlichen Tätigkeiten.
 - 4. Zahntechniker
 Dringend erforderliche Reparaturen von Zahnprothesen und Zahnersatzstücken.
 - 5. Wäschereien für den Gesundheitsdienst
-Anlieferung in den Betriebsraum, Sortieren, Waschen, Zentrifugieren, Trocknen, Bügeln oder Pressen, Reparieren (Nähen), Expedieren, Verpacken und Verladen: Christi Himmelfahrt und Fronleichnam; 15. August, 26. Oktober und 8. Dezember, wenn diese Feiertage auf einen Donnerstag fallen. Stehen der 25. und 26. Dezember mit einem Sonntag in unmittelbarer Verbindung, gilt an einem dieser Tage die Ausnahme betreffend die vorgenannten Tätigkeiten.
+Anlieferung in den Betriebsraum, Sortieren, Waschen, Zentrifugieren, Trocknen, Bügeln oder Pressen, Reparieren (Nähen), Expedieren, Verpacken und Verladen: Christi Himmelfahrt und Fronleichnam; 15.August, 26.Oktober und 8.Dezember, wenn diese Feiertage auf einen Donnerstag fallen. Stehen der 25. und 26.Dezember mit einem Sonntag in unmittelbarer Verbindung, gilt an einem dieser Tage die Ausnahme betreffend die vorgenannten Tätigkeiten.
 - 6. Bestatter
 Unaufschiebbare Arbeiten, die zur Erfüllung der Tätigkeiten der Bestatter notwendig sind.
 - 7. Tierkörperverwertung
@@ -689,7 +689,7 @@ Einsammeln, Transport und Verarbeitung von verendeten Tieren, Tierkörperteilen,
 Unaufschiebbare Arbeiten, die zur Erfüllung der sanitätspolizeilichen Vorschriften notwendig sind.
 - 9. Schädlingsbekämpfung (Desinfektion)
 Die Schädlingsbekämpfung (Desinfektion), soweit sich diese Arbeiten während des regelmäßigen Arbeitsablaufes des Auftraggeberbetriebes oder einer öffentlichen Stelle nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen und infolge ihres Umfanges nicht bis spätestens Samstag 15 Uhr abgeschlossen werden können.
-- 10. Ärzte für Allgemeinmedizin, Zahnärzte und Dentisten Alle Tätigkeiten in der Ordination bzw. Betriebsstätte, die zur Aufrechterhaltung von im Rahmen der gesetzlichen Interessenvertretungen für dringende Fälle organisierten Wochenend- und Feiertagsbereitschaftsdiensten unbedingt erforderlich sind, durch Arbeitnehmer gemäß § 22 Abs. 2 und 3 des Ärztegesetzes 1984, BGBl. Nr. 373, bzw. §§ 8 und 9 des Dentistengesetzes, BGBl. Nr. 90/1949.
+- 10. Ärzte für Allgemeinmedizin, Zahnärzte und Dentisten Alle Tätigkeiten in der Ordination bzw. Betriebsstätte, die zur Aufrechterhaltung von im Rahmen der gesetzlichen Interessenvertretungen für dringende Fälle organisierten Wochenend- und Feiertagsbereitschaftsdiensten unbedingt erforderlich sind, durch Arbeitnehmer gemäß §22 Abs.2 und 3 des Ärztegesetzes1984, BGBl. Nr.373, bzw. §§8 und 9 des Dentistengesetzes, BGBl. Nr.90/1949.
 - 11. Aufbereitung von Medizinprodukten für den Operationsbereich Anlieferung in die Betriebsräumlichkeiten, Warenannahme, manuelle und maschinelle Reinigung, Freigabe, Kontrolle und Pflege sowie Reparaturaustausch, Packen, Chargenzusammenstellung, Sterilisieren, Freigeben, Kommissionieren und Ausliefern zu den Kunden (Instrumentenkreislauf).
 XVI. Dienstleistungen
 - 1. Pastorale Dienste in Einrichtungen der gesetzlich anerkannten Religionsgesellschaften
@@ -716,7 +716,7 @@ Innsbruck,
 Bregenz,
 Feldkirch
 an Samstagen bis 20 Uhr, an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten.
-- 7. Immobilientreuhänder (§ 117 GewO 1994)
+- 7. Immobilientreuhänder (§117 GewO1994)
   - a) Die Vermietung von Appartements, die dem Fremdenverkehr dienen;
   - b) die Durchführung von Mieter- und Wohnungseigentümerversammlungen;
   - c) an Samstagen bis 19 Uhr und an 15 Sonn- bzw. Feiertagen im Jahr alle Tätigkeiten, die zur Herstellung des Konsenses bei Vermittlung von Bestandverträgen über Wohnungen und Geschäftsräume sowie bei Vermittlung des Kaufes, Verkaufes und Tausches von bebauten und unbebauten Grundstücken notwendig sind.
@@ -745,7 +745,7 @@ Unaufschiebbare Arbeiten zur Behebung von Störungen oder Gebrechen an landwirts
 - 11. Reinigung, Schneeräumung
 Reinigungsarbeiten und Schneeräumung auf Verkehrsflächen und notwendige Arbeiten an Fassaden, soweit diese Arbeiten aus Gründen der Sicherheit oder aus verkehrstechnischen Gründen nicht außerhalb der Wochenend- oder Feiertagsruhe durchgeführt werden können.
 - 12. Umstellung öffentlicher Uhren
-Das Umstellen der öffentlichen Uhren zu Beginn und Ende der Sommerzeit auf Grund des Zeitzählungsgesetzes, BGBl. Nr. 78/1976, an den in der jeweiligen Verordnung der Bundesregierung festgesetzten Samstagen oder Sonntagen.
+Das Umstellen der öffentlichen Uhren zu Beginn und Ende der Sommerzeit auf Grund des Zeitzählungsgesetzes, BGBl. Nr.78/1976, an den in der jeweiligen Verordnung der Bundesregierung festgesetzten Samstagen oder Sonntagen.
 - 13. Weihnachtsbeleuchtung
 Alle Tätigkeiten, die auf öffentlichen Verkehrsflächen auf Grund einer behördlichen Bewilligung
   - a) zur Montage der Weihnachtsbeleuchtung erforderlich sind, an den Samstagen und an zwei Sonntagen
@@ -761,18 +761,18 @@ Forschungs- und Erprobungsarbeiten durch die Oesterreichische Nationalbank zweck
 zu gesetzgebenden Körperschaften, Bundespräsidenten- und Gemeinderatswahlen, Wahlen zu gesetzlichen Interessenvertretungen, Volksabstimmungen, Volksbegehren
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabstimmungen und Volksbegehren unbedingt notwendig sind.
 - 17. Überwachungstätigkeiten der gesetzlichen Interessenvertretungen Überwachung der Einhaltung der arbeitsrechtlichen und gewerberechtlichen Bestimmungen durch die gesetzlichen Interessenvertretungen, soweit dies zu deren gesetzlichen Aufgaben gehört.
-- 18. Kreditunternehmungen und deren Rechenzentren Unaufschiebbare Rechnungs- und Postarbeiten zur Erstellung des Jahresabschlusses in den hiefür zuständigen organisatorischen Einheiten am 1. und 6. Jänner.
+- 18. Kreditunternehmungen und deren Rechenzentren Unaufschiebbare Rechnungs- und Postarbeiten zur Erstellung des Jahresabschlusses in den hiefür zuständigen organisatorischen Einheiten am 1. und 6.Jänner.
 - 19. Banken im Internationalen Zentrum Wien
-Bankgeschäfte im Sinne des § 1 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/1993, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
+Bankgeschäfte im Sinne des §1 Abs.2 des Bankwesengesetzes, BGBl. Nr.532/1993, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
 - 20. Kreditkartenunternehmen
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
-- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes 2006, BGBl. I Nr. 9 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
-- 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß § 130 Abs. 2 Z II Z 6 Kraftfahrgesetz 1967 im Kraftfahrbeirat vertreten sind
+- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes2006, BGBl.I Nr.9 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
+- 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß §130 Abs.2 ZII Z6 Kraftfahrgesetz1967 im Kraftfahrbeirat vertreten sind
 Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feiertagen, an denen auf Grund der bisherigen Erfahrungen ein erhöhtes Verkaufsaufkommen zu erwarten ist, insbesondere zu Ostern, Pfingsten und Weihnachten.
 - 23. Betrieb eines Call Centers
 Entgegennahme und Weiterleitung telefonischer Notrufe, Aufträge, Anfragen, Informationen und entsprechendes Telefonservice für alle gesetzlich erlaubten Tätigkeiten.
 - 24. Bank- und Börsegeschäfte
-Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können, an allen Feiertagen, die in den Zeitraum von Montag bis Freitag fallen, mit Ausnahme des 1. Jänner und des 25. Dezember:
+Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können, an allen Feiertagen, die in den Zeitraum von Montag bis Freitag fallen, mit Ausnahme des 1.Jänner und des 25.Dezember:
   - a) Eilzahlungsverkehr im internationalen Konnex;
   - b) Großbetragszahlungsverkehr;
   - c) nicht schaltermäßiger Geld- und Devisenhandel;
@@ -781,11 +781,11 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
 - 25. Betrieb eines Call-Shops
 Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
 - 26. Fußpfleger, Kosmetiker und Masseure
-Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, in Hotels sowie in Wellnessbetrieben, soweit sie nicht bereits durch Abschnitt XIII Z 6 erfasst werden (Fitnessstudios, Solarien, Sonnenbäder und vergleichbare Freizeit- und Fremdenverkehrseinrichtungen).
+Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, in Hotels sowie in Wellnessbetrieben, soweit sie nicht bereits durch Abschnitt XIII Z6 erfasst werden (Fitnessstudios, Solarien, Sonnenbäder und vergleichbare Freizeit- und Fremdenverkehrseinrichtungen).
 - 27. Betrieb eines Wetterdienstes
 Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zur Beschaffung (Aufbringung), Verarbeitung, Analyse und Freigabe von Wetter- und Umweltdaten.
 XVII. Handel
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
+- 1. (Anm.: aufgehoben durch BGBl.I Nr.5/1997)
 - 1a. Inventurarbeiten an Samstagen
 Arbeiten zur Erstellung und Überprüfung von
   - a) Inventuren zum Ende eines Kalender(Wirtschafts)jahres
@@ -807,12 +807,12 @@ Kabaretts und Zirkussen (XIV/1a);
   - i) bei Seilbahnen (XI/1e);
   - j) in Verkaufsstellen für Devotionalien in Wallfahrtsorten;
   - k) in Andenkenläden, Verkaufsstellen für Süßwaren;
-  - l) in Trafiken, soweit im Zeitpunkt des Inkrafttretens des Arbeitsruhegesetzes, BGBl. Nr. 144/1983, von der Monopolverwaltungsstelle Verschleißzeiten in Zeiten der Arbeitsruhe festgelegt sind;
-  - m) das Feilbieten im Umherziehen gemäß den §§ 53 Abs. 1 und 53a GewO 1994
+  - l) in Trafiken, soweit im Zeitpunkt des Inkrafttretens des Arbeitsruhegesetzes, BGBl. Nr.144/1983, von der Monopolverwaltungsstelle Verschleißzeiten in Zeiten der Arbeitsruhe festgelegt sind;
+  - m) das Feilbieten im Umherziehen gemäß den §§53 Abs.1 und 53a GewO1994
 - 3. Blumengroßhandel
-Die unbedingt notwendigen Tätigkeiten im erforderlichen Zeitausmaß zur Verhütung der Gefahr des Verderbens von Blumen einschließlich der Zustellung an Betriebe im Sinne des Abschnittes I Z 2 lit. c.
+Die unbedingt notwendigen Tätigkeiten im erforderlichen Zeitausmaß zur Verhütung der Gefahr des Verderbens von Blumen einschließlich der Zustellung an Betriebe im Sinne des Abschnittes I Z2 lit.c.
 - 4. Christbaumverkauf
-An Sonntagen in der Zeit vom 12. bis 24. Dezember zwischen 8 und 20 Uhr und den vorhergehenden Samstagen bis 20 Uhr.
+An Sonntagen in der Zeit vom 12. bis 24.Dezember zwischen 8 und 20 Uhr und den vorhergehenden Samstagen bis 20 Uhr.
 - 5. Lebensmittelhandel
   - a) Ein- und Ausladen, Befördern, Manipulieren, Kommissionieren und Magazinieren von Obst und Gemüse;
   - b) die unbedingt notwendigen Tätigkeiten zur Verhütung des Verderbens oder der Wertminderung von sonstigen rasch verderblichen Lebensmitteln und landwirtschaftlichen Produkten im erforderlichen Zeitausmaß.
@@ -822,4 +822,4 @@ An Sonntagen in der Zeit vom 12. bis 24. Dezember zwischen 8 und 20 Uhr und den 
 Alle Tätigkeiten, die im Zusammenhang mit der Ausnahme für Zustelldienste der Mineralölwirtschaft (XI/9) unbedingt erforderlich sind.
 - 8. Antiquitätenmessen
 Verkauf von Antiquitäten im Rahmen von Antiquitätenmessen.
-- 9. Vorführung von Großmaschinen und Fertigungsstraßen Vorführung schwer transportierbarer Großmaschinen und Fertigungsstraßen auf dem Werksgelände des Ausstellers bzw. des Erzeugers im Zusammenhang mit Messen im Sinne des § 17 ARG.
+- 9. Vorführung von Großmaschinen und Fertigungsstraßen Vorführung schwer transportierbarer Großmaschinen und Fertigungsstraßen auf dem Werksgelände des Ausstellers bzw. des Erzeugers im Zusammenhang mit Messen im Sinne des §17 ARG.
