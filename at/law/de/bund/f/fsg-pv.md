@@ -296,14 +296,15 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C, C+E, D, D+E oder die Unterklassen C1 oder C1+E an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse (n) C, C+E, D, D+E oder die Unterklassen C1 oder C1+E.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40110608","since":"2009-09-25","amended_by":"BGBl. II Nr. 307/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40110610","since":"2009-10-01","amended_by":"BGBl. II Nr. 307/2009"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
-| 1. | für theoretische Fahrprüfung je Antritt | 7,20 Euro |
-| 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse | 32,70 Euro |
+| 1. | für theoretische Fahrprüfung je Antritt | 8,20 Euro |
+| 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, und F je Klasse | 32,70 Euro |
 | 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E gemäß § 11 Abs. 4 Z 3 FSG je Klasse oder Unterklasse | 50,80 Euro |
 | 4. | für die praktische Fahrprüfung für die Klassen C (C1) und D gemäß § 11 Abs. 4a FSG | 100 Euro |
+(1a) Von der in Abs. 1 Z 1 genannten Prüfungsgebühr gebühren 0,80 Euro dem Bundesministerium für Verkehr, Innovation und Technologie, die für die Bereitstellung des Prüfprogrammes zu verwenden sind. Die Beträge sind von der Behörde gesammelt zweimal jährlich an das Bundesministerium für Verkehr, Innovation und Technologie abzuführen.
 (2) Sagt ein Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht bis zwölf Uhr des der anberaumten praktischen Fahrprüfung vorangegangenen Tages, bei der Fahrschule, bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 10 genannten Gründen erfolgt ist. Die Gebühr gemäß Abs. 1 Z 4 reduziert sich auf 75 Euro, wenn der Kandidat im Zuge der Prüfung gemäß § 11 Abs. 4a FSG den Teil zum Erwerb der Lenkberechtigungsklasse C (C1) oder D nicht besteht.
 (3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
 - 1. Für die Gutachtertätigkeit:
