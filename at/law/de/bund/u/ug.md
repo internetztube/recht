@@ -66,10 +66,10 @@ language_status: "official"
 § 4. Die Universitäten sind juristische Personen des öffentlichen Rechts.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40033899","since":"2002-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40109699","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Weisungsfreiheit und Satzungsfreiheit**
-§ 5. Die Universitäten erfüllen ihre Aufgaben gemäß § 3 im Rahmen der Gesetze und Verordnungen nach Maßgabe des § 2 Abs. 2 des Bundesgesetzes über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805/1993, oder des § 2 Abs. 2 des Bundesgesetzes über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, weisungsfrei und geben sich ihre Satzung im Rahmen der Gesetze (§ 7 Abs. 1 UOG 1993 und § 8 Abs. 1 KUOG).
+§ 5. Die Universitäten erfüllen ihre Aufgaben gemäß § 3 im Rahmen der Gesetze und Verordnungen weisungsfrei und geben sich ihre Satzung im Rahmen der Gesetze nach Maßgabe des Art. 81c Abs. 1 des Bundes-Verfassungsgesetzes (B-VG), BGBl. Nr. 1/1930, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40033900","since":"2002-10-01"} -->
@@ -113,60 +113,76 @@ language_status: "official"
 § 8. Die Bundesregierung kann auf Vorschlag der Bundesministerin oder des Bundesministers einer Universität oder mehreren Universitäten durch Verordnung die Einrichtung eines Studiums auftragen, wenn dies aus übergeordneten bildungspolitischen oder wissenschaftspolitischen Gründen erforderlich ist und keine diesbezügliche Einigung im Rahmen einer Leistungsvereinbarung erfolgt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40033903","since":"2002-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40109700","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Rechtsaufsicht**
-§ 9. Die Universitäten unterliegen der Aufsicht des Bundes. Diese umfasst die Aufsicht über die Einhaltung der Gesetze und Verordnungen einschließlich der Satzung (Rechtsaufsicht).
+§ 9. Die Universitäten, die von ihnen gemäß § 10 gegründeten Gesellschaften, Stiftungen und Vereine sowie jene Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, unterliegen der Aufsicht des Bundes. Diese umfasst die Aufsicht über die Einhaltung der Gesetze und Verordnungen einschließlich der Satzung (Rechtsaufsicht).
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40033904","since":"2002-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40109701","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Gesellschaften, Stiftungen, Vereine**
-§ 10. Jede Universität ist berechtigt, Gesellschaften, Stiftungen und Vereine zu gründen und sich daran zu beteiligen, sofern diese Gründung oder Beteiligung der Erfüllung der Aufgaben der Universität dient und insbesondere die Forschung (Entwicklung oder Erschließung der Künste) und die Lehre dadurch nicht beeinträchtigt werden.
+§ 10. Jede Universität ist berechtigt, Gesellschaften, Stiftungen und Vereine zu gründen sowie sich an Gesellschaften zu beteiligen und Mitglied in Vereinen zu sein, sofern diese Gründung, Beteiligung oder Mitgliedschaft der Erfüllung der Aufgaben der Universität dient und insbesondere die Forschung (Entwicklung und Erschließung der Künste) und die Lehre dadurch nicht beeinträchtigt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40033905","since":"2002-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40109702","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Universitätsbericht**
-§ 11. Die Bundesministerin oder der Bundesminister hat dem Nationalrat ab dem Jahr 2005 auf der Grundlage der Leistungsberichte der Universitäten mindestens alle drei Jahre einen Bericht über die bisherige Entwicklung und die künftige Ausrichtung der Universitäten vorzulegen. Dabei ist auch auf die Nachwuchsförderung, auf die Entwicklung der Personalstruktur der Universitäten und auf die Lage der Studierenden einzugehen.
+§ 11. Die Bundesministerin oder der Bundesminister hat dem Nationalrat ab dem Jahr 2005 auf der Grundlage der Wissensbilanzen der Universitäten mindestens alle drei Jahre einen Bericht über die bisherige Entwicklung und die künftige Ausrichtung der Universitäten vorzulegen. Dabei ist unter anderem auch auf die Nachwuchsförderung, auf die Entwicklung der Personalstruktur der Universitäten und auf die Lage der Studierenden einzugehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40033906","since":"2002-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40109671","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **2. Unterabschnitt**
 **Finanzierung, Leistungsvereinbarung und Qualitätssicherung**
 **Universitätsfinanzierung aus Bundesmitteln**
 § 12. (1) Die Universitäten sind vom Bund zu finanzieren. Dabei sind die finanziellen Leistungsmöglichkeiten des Bundes, seine Anforderungen an die Universitäten und die Aufgabenerfüllung der Universitäten zu berücksichtigen.
 (2) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 den für die nächste Leistungsvereinbarungsperiode zur Finanzierung der Universitäten zur Verfügung stehenden Gesamtbetrag festzusetzen und darüber das Einvernehmen gemäß § 45 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, herzustellen.
-(3) Der Betrag gemäß Abs. 2 erhöht sich um die in den einzelnen Jahren der jeweiligen Leistungsvereinbarungsperiode anfallenden Aufwendungen der Universitäten aus den allgemeinen Bezugserhöhungen für das am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an den Universitäten vorhandene Bundespersonal, soweit es in diesem Zeitraum in einem Arbeitsverhältnis zur Universität oder in einem Bundesdienstverhältnis, in einem besonderen öffentlich-rechtlichen Rechtsverhältnis oder Ausbildungsverhältnis zum Bund steht und der Universität zugewiesen ist. Die Erhöhung darf jenen Hundertsatz nicht überschreiten, um den die veranschlagten Personalausgaben des Bundes gegenüber dem Bundesvoranschlag für das vorhergehende Kalenderjahr gestiegen sind.
-(4) Die Erhöhung gemäß Abs. 3 ist mit jenem Betrag begrenzt, der erforderlich wäre, wenn das von dieser Bestimmung erfasste Universitätspersonal noch in einem Dienst-, Ausbildungs- oder besonderen öffentlich-rechtlichen Rechtsverhältnis zum Bund stünde.
-(5) Die Bundesministerin oder der Bundesminister kann bis zu 1 vH des jährlichen Betrags gemäß Abs. 2 und 3 für besondere Finanzierungserfordernisse zur Ergänzung von Leistungsvereinbarungen gemäß § 13 einbehalten.
+(3) Der Betrag gemäß Abs. 2 erhöht sich um die in den einzelnen Jahren der jeweiligen Leistungsvereinbarungsperiode anfallenden Aufwendungen der Universitäten aus den allgemeinen Bezugserhöhungen für das am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an den Universitäten vorhandene Bundespersonal, soweit es in diesem Zeitraum in einem Arbeitsverhältnis zur Universität oder in einem Bundesdienstverhältnis, in einem besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche (künstlerische) Mitarbeiterin oder als wissenschaftlicher (künstlerischer) Mitarbeiter (in Ausbildung) (§ 132) steht und der Universität zugewiesen ist. Die Erhöhung darf jenen Hundertsatz nicht überschreiten, um den die veranschlagten Personalausgaben des Bundes gegenüber dem Bundesvoranschlag für das vorhergehende Kalenderjahr gestiegen sind.
+(4) Die Erhöhung gemäß Abs. 3 ist mit jenem Betrag begrenzt, der erforderlich wäre, wenn das von dieser Bestimmung erfasste Universitätspersonal noch in einem Dienst- oder besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche (künstlerische) Mitarbeiterin oder als wissenschaftlicher (künstlerischer) Mitarbeiter (in Ausbildung) (§ 132) zum Bund stünde.
+(5) Die Bundesministerin oder der Bundesminister kann 2 vH des jährlichen Betrags gemäß Abs. 2 und 3 für besondere Finanzierungserfordernisse, zur Ergänzung von Leistungsvereinbarungen gemäß § 13 sowie für Gestaltungsvereinbarungen gemäß Abs. 12 einbehalten. Die zurückbehaltenen Mittel müssen den Universitäten in voller Höhe zur Verfügung gestellt werden.
 (6) Der gemäß Abs. 2 und 3 zur Verfügung stehende Gesamtbetrag wird auf einen Teilbetrag für die Grundbudgets gemäß § 13 und einen Teilbetrag für die formelgebundenen Budgets gemäß Abs. 8 aufgeteilt.
 (7) Die Universitäten erhalten jeweils ein Globalbudget, das für die dreijährige Periode im Voraus festgelegt wird. Es setzt sich aus dem jeweiligen Grundbudget und dem jeweiligen formelgebundenen Budget zusammen. Die Universitäten können im Rahmen ihrer Aufgaben und der Leistungsvereinbarungen frei über den Einsatz der Globalbudgets verfügen. Eine allfällige Reduktion des Globalbudgets einer Universität beträgt im ersten Jahr der dreijährigen Periode höchstens 2 vH, im zweiten Jahr höchstens 4 vH und im dritten Jahr höchstens 6 vH eines Drittels des für die vorangegangene dreijährige Periode festgesetzten Globalbudgets.
 (8) Der Teilbetrag für die formelgebundenen Budgets beträgt 20 vH des gemäß Abs. 2 und 3 zur Verfügung stehenden Gesamtbetrags. Die auf die einzelnen Universitäten entfallenden Anteile werden anhand von qualitäts- und quantitätsbezogenen Indikatoren bemessen. Diese beziehen sich auf die Bereiche Lehre, Forschung oder Entwicklung und Erschließung der Künste sowie gesellschaftliche Zielsetzungen.
 (9) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen nach Anhörung der Universitäten die Indikatoren gemäß Abs. 8 und die Art der Berechnung der formelgebundenen Budgets bis 31. Dezember 2005 durch Verordnung festzusetzen.
 (10) Einnahmen aus Drittmitteln und Erträge, die Universitäten aus Veranlagungen erzielen, sind auszuweisen. Sie verbleiben in der Verfügung der Universitäten und reduzieren nicht die Höhe der staatlichen Zuweisungen.
 (11) Die Zuteilungen der Mittel erfolgen monatlich aliquot. Die monatlichen Zuweisungen können entsprechend den universitären Erfordernissen im Rahmen der zur Verfügung stehenden Globalbudgets verändert werden.
+(12) Für besondere Finanzierungserfordernisse, zB für bestimmte Vorhaben zur Schaffung oder Unterstützung eines nationalen Hochschulraumes, kann die Bundesministerin oder der Bundesminister nach Möglichkeit zu Beginn des jeweiligen Jahres mit den einzelnen Universitäten jährliche Gestaltungsvereinbarungen abschließen. Bei Erreichung der in der jeweiligen Gestaltungsvereinbarung festgelegten Ziele stehen der Universität die in der Gestaltungsvereinbarung in Aussicht gestellten finanziellen Mittel zur Verfügung. Die Erreichung der Ziele wird anhand von festgelegten Kenngrößen bewertet. Die Gestaltungsvereinbarung ist im Mitteilungsblatt zu veröffentlichen.
+(13) Die Bundesministerin oder der Bundesminister kann im Falle der drohenden oder eingetretenen Zahlungsunfähigkeit der Universität ein Sanierungskonzept als verbindlichen Rahmen für ihre Wirtschaftsführung vorgeben, welches dem Ziel dient, im Rahmen einer geordneten Gebarung die künftige, dauerhafte Leistungsfähigkeit der Universität zu erreichen. Das Sanierungskonzept kann die Bestellung einer Universitätskuratorin, eines Universitätskurators oder von mehreren Universitätskuratorinnen oder Universitätskuratoren beinhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40054376","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40109703","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Leistungsvereinbarung**
 § 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
 (2) Inhalt der Leistungsvereinbarung ist insbesondere:
 - 1. die von der Universität zu erbringenden Leistungen, die entsprechend den Zielen, leitenden Grundsätzen und Aufgaben der Universität in folgenden Bereichen festzulegen sind:
   - a) strategische Ziele, Profilbildung, Universitäts- und Personalentwicklung:
-Die langfristigen und die innerhalb der Leistungsvereinbarungsperiode zu erreichenden Ziele sind festzulegen. Die Universität hat ihre besonderen Schwerpunkte und Stärken und den daraus abgeleiteten und zur Zielerreichung vorgesehenen Ressourceneinsatz bekannt zu geben. Es ist anzugeben, welche Fördermaßnahmen und Anreize zur Erreichung der Ziele in der Personalentwicklung erforderlich sind und welche Beiträge die Angehörigen der Universität leisten sollen.
+Die langfristigen und die innerhalb der Leistungsvereinbarungsperiode zu erreichenden Ziele sind festzulegen. Die Universität hat ihre besonderen Schwerpunkte und Stärken und den daraus abgeleiteten und zur Zielerreichung vorgesehenen Ressourceneinsatz bekannt zu geben. Es ist anzugeben, welche Fördermaßnahmen und Anreize zur Erreichung der Ziele in der Personalentwicklung erforderlich sind und welche Beiträge die Angehörigen der Universität leisten sollen. Im Rahmen der Personalentwicklung sind jedenfalls Maßnahmen zur Verbesserung der Vereinbarkeit von Kinderbetreuung und wissenschaftlicher Karriere zu berücksichtigen.
   - b) Forschung sowie Entwicklung und Erschließung der Künste:
 Die Universität hat insbesondere die geplanten und die weiterzuführenden Forschungsprojekte und Forschungsprogramme sowie die Vorhaben zur Entwicklung und Erschließung der Künste bekannt zu geben.
   - c) Studien und Weiterbildung:
 Die Angaben zum Studienbetrieb und zu den Weiterbildungsaktivitäten sind durch entsprechende Statistiken über die quantitative Entwicklung in diesen Bereichen und mittels der Ergebnisse der Auswertung der Lehrveranstaltungsbeurteilungen nach Studien zu belegen. Auf dieser Basis sind die Vorhaben im Studien- und Weiterbildungsbereich sowie bei der Heranbildung von besonders qualifizierten Doktoranden und Postgraduierten zu bezeichnen und allfällige Änderungen der Lehr- und Lernorganisation zu definieren, mit denen den anzustrebenden Qualifikationsprofilen der Studierenden und der Forscherinnen und Forscher entsprochen werden soll.
-  - d) gesellschaftliche Zielsetzungen:
-Die Universität hat ihren Beitrag zur Entwicklung der Gesellschaft zu formulieren. Dazu zählen unter anderem Maßnahmen zur Erhöhung des Frauenanteils in leitenden Funktionen der Universität, Angebote für berufstätige Studierende, der Ausbau von gesellschaftlich relevanten Kunst-, Kultur- und Forschungsbereichen sowie der Wissens- und Technologietransfer.
-  - e) Erhöhung der Internationalität und Mobilität:
+  - d) Maßnahmen zur Verringerung der Zahl der Studienabbrecherinnen und Studienabbrecher:
+Die Universität hat Erhebungen über die Ursachen von Studienabbrüchen vorzunehmen und Aktivitäten zur Verbesserung der Abschlussquoten bekanntzugeben. Weiters hat die Universität Maßnahmen zum Ausbau der Studierendenberatung, zum Coaching und Mentoring in der Studieneingangs- und Orientierungsphase sowie zum Ausbau der Betreuungsangebote für Studierende mit Kindern zu entwickeln.
+- e) Verbesserung der Betreuungsrelationen:
+Es ist insbesondere unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches eine Verbesserung der Betreuungsrelation mit dem Ziel anzustreben, internationale Standards in der Betreuung von Studierenden zu erreichen.
+  - f) Angebote für berufstätige Studierende:
+Dazu zählt jedenfalls die Schaffung von berufsbegleitend organisierten Studienangeboten sowie von Teilzeitstudienangeboten auch unter Berücksichtigung von blended learning.
+  - g) gesellschaftliche Zielsetzungen:
+Die Universität hat ihren Beitrag zur Entwicklung der Gesellschaft zu formulieren. Dazu zählen jedenfalls Maßnahmen zur besseren sozialen Durchlässigkeit, zur Erhöhung des Frauenanteils in leitenden Funktionen der Universität sowie zur gezielten Förderung von Nachwuchsforscherinnen, der Ausbau von gesellschaftlich relevanten Kunst-, Kultur- und Forschungsbereichen sowie der Wissens- und Technologietransfer.
+  - h) Erhöhung der Internationalität und Mobilität:
 Aktivitäten und Vorhaben in diesem Bereich beziehen sich insbesondere auf mehrjährige internationale Kooperationen mit Universitäten, mit anderen Forschungseinrichtungen und Institutionen aus dem Kunst- und Kulturbereich, auf gemeinsame Studien- und Austauschprogramme für Studierende, für das wissenschaftliche und künstlerische Personal sowie auf die Erhöhung des Anteils der ausländischen Studierenden und Postgraduierten.
-  - f) interuniversitäre Kooperationen:
+  - i) interuniversitäre Kooperationen:
 Die Universität hat ihre Aktivitäten zur gemeinsamen Nutzung von Organisationseinheiten und Leistungsangeboten mit anderen Universitäten zu bestimmen. Dabei sind Informationen über die Bereiche, das Ausmaß und die Auswirkungen der Kooperationen mit anderen österreichischen Universitäten zu liefern.
+  - j) Festlegung von Indikatoren:
+Es sind Indikatoren festzulegen, anhand derer die Erreichung von bestimmten Leistungsvereinbarungszielen gemessen werden kann; die betreffenden Indikatoren sind in die Wissensbilanz der Universität aufzunehmen.
+  - k) an den Medizinischen Universitäten:
+In den Studien Humanmedizin und Zahnmedizin die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass unter Wahrung der in § 124b Abs. 5 geregelten Schutzinteressen sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 2.000 Studienanfängerinnen und -anfängern die Aufnahme des Studiums möglich ist; bei der Aufteilung der Studierenden zwischen den Universitäten sind die bisherigen Studierendenzahlen zu berücksichtigen. Die Aufteilung der Studierenden auf die Studien Humanmedizin und Zahnmedizin ist zu regeln.
+  - l) an der Veterinärmedizinischen Universität Wien:
+Im Diplomstudium Veterinärmedizin die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 250 Studienanfängerinnen und -anfängern die Aufnahme des Studiums möglich ist.
+  - m) an den Universitäten Wien, Salzburg, Graz, Innsbruck und Klagenfurt:
+Im Studium Psychologie die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 2.300 Studienanfängerinnen und -anfängern die Aufnahme des Studiums möglich ist; bei der Aufteilung der Studierenden zwischen den Universitäten sind die bisherigen Studierendenzahlen zu berücksichtigen.
 - 2. die Leistungsverpflichtung des Bundes: Zuteilung des Grundbudgets, unter Berücksichtigung der Kriterien für das Grundbudget;
 - 3. Inhalt, Ausmaß und Umfang der Ziele sowie Zeitpunkt der Zielerreichung;
 - 4. Aufteilung der Zuweisung des Grundbudgets auf das Budgetjahr;
@@ -179,13 +195,12 @@ Die Universität hat ihre Aktivitäten zur gemeinsamen Nutzung von Organisations
 - c) Leistung,
 - d) gesellschaftliche Zielsetzungen.
 Die vier Kriterien sind unter Bedachtnahme auf die §§ 2 und 3 in der Leistungsvereinbarung zu konkretisieren.
-(5) Die Universität hat der Bundesministerin oder dem Bundesminister bis 30. April jeden Jahres einen auf der Basis der Leistungsvereinbarung zu erstellenden Leistungsbericht vorzulegen. Nach dem zweiten Budgetjahr hat der Leistungsbericht überdies eine Prognose über die zu erwartenden Leistungsergebnisse und die finanzielle Situation der Universität für das dritte Jahr zu beinhalten.
-(6) Jede Universität hat der Bundesministerin oder dem Bundesminister im Wege des Universitätsrats jeweils bis 30. April eine Wissensbilanz über das abgelaufene Kalenderjahr vorzulegen.
-Gesondert darzustellen sind zumindest:
+(5) (Anm.: aufgehoben BGBl. I Nr. 81/2009)
+(6) Das Rektorat hat dem Universitätsrat bis 30. April jeden Jahres eine Wissensbilanz über das abgelaufene Kalenderjahr vorzulegen. Der Universitätsrat hat die Wissensbilanz innerhalb von vier Wochen zu genehmigen und an die Bundesministerin oder den Bundesminister weiterzuleiten. Erfolgt bis zu diesem Zeitpunkt keine Genehmigung, ist die Wissensbilanz mit einer entsprechenden Stellungnahme dennoch weiterzuleiten. In der Wissensbilanz sind zumindest gesondert darzustellen:
 - 1. der Wirkungsbereich, gesellschaftliche Zielsetzungen sowie selbst definierte Ziele und Strategien;
 - 2. das intellektuelle Vermögen, differenziert in Human-, Struktur- und Beziehungskapital;
 - 3. die in der Leistungsvereinbarung definierten Leistungsprozesse mit ihren Outputgrößen und Wirkungen.
-Die Bundesministerin oder der Bundesminister hat durch Verordnung Richtlinien für den Aufbau und die Gestaltung der Wissensbilanz zu erlassen.
+Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Leistungsvereinbarung zu erstellen ist. Nach dem zweiten Budgetjahr ist überdies eine Prognose über die zu erwartenden Leistungsergebnisse aufzunehmen. Die Bundesministerin oder der Bundesminister hat durch Verordnung Richtlinien für den Aufbau und die Gestaltung der Wissensbilanz einschließlich des durch das Bundesministerium für Wissenschaft und Forschung durchzuführenden Datenclearingprozesses zu erlassen.
 (7) Im dritten Jahr einer Leistungsperiode hat die Universität der Bundesministerin oder dem Bundesminister bis 30. April einen Entwurf für die nächste Leistungsvereinbarung vorzulegen. Die Bundesministerin oder der Bundesminister hat bis 31. August dazu Stellung zu nehmen. Die Verhandlungen über die Leistungsvereinbarung sind bis 31. Dezember abzuschließen.
 (8) Kommt eine Leistungsvereinbarung nicht rechtzeitig zustande, bestimmt die Schlichtungskommission (§ 13a) auf Antrag der Bundesministerin oder des Bundesministers oder der betreffenden Universität im Rahmen der Bestimmungen dieses Bundesgesetzes unter Abwägung der wechselseitigen Interessen und auf der Grundlage des bisherigen Verhandlungsstandes den Inhalt der Leistungsvereinbarung durch Bescheid. Bis zur Rechtskraft dieses Bescheides gilt die Leistungsvereinbarung der vorhergehenden Leistungsperiode provisorisch weiter. Der Bescheid der Schlichtungskommission ersetzt die zu treffende Vereinbarung. Er steht dem späteren einvernehmlichen Abschluss einer Leistungsvereinbarung nach Abs. 1 nicht entgegen und tritt mit dem Abschluss einer solchen Vereinbarung außer Kraft.
 (9) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag jener Universität, die Vertragspartner einer Leistungsvereinbarung nach Abs. 1 ist, durch Bescheid die Gültigkeit oder allfällige Ungültigkeit dieser Leistungsvereinbarung fest. Dies gilt nicht für jene Leistungsvereinbarungen, die durch Bescheid der Schlichtungskommission errichtet wurden. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
@@ -221,7 +236,7 @@ durchzuführen.
 (9) Der Aufwand für von der Bundesministerin oder vom Bundesminister veranlasste Evaluierungen ist vom Bund zu tragen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40087601","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40109704","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **3. Unterabschnitt**
 **Gebarung und Rechnungswesen**
@@ -231,18 +246,18 @@ durchzuführen.
 (3) Die Gebarung der Universitäten erfolgt im eigenen Namen und auf eigene Rechnung.
 (4) Die Begründung von Verbindlichkeiten, die über die laufende Geschäftstätigkeit der Universität hinausgehen, bedarf der Zustimmung des Universitätsrats. Dieser kann das Rektorat ermächtigen, Verbindlichkeiten bis zu einer bestimmten Höhe ohne seine vorherige Zustimmung einzugehen.
 (5) Für Verbindlichkeiten der Universitäten trifft den Bund keine Haftung, sofern gesetzlich nicht anderes bestimmt ist.
-(6) Die Gebarung der Universitäten unterliegt der Prüfung durch den Rechnungshof.
+(6) Die Gebarung der Universitäten, der von ihnen gemäß § 10 gegründeten Gesellschaften, Stiftungen und Vereine sowie die Gebarung jener Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, unterliegt der Prüfung durch den Rechnungshof.
 (7) Die Universitäten unterliegen dem Beteiligungs- und Finanzcontrolling gemäß § 15b des Bundeshaushaltsgesetzes – BHG, BGBl. Nr. 213/1986.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40033910","since":"2002-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR40109705","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Rechnungswesen und Berichte**
 § 16. (1) An jeder Universität ist unter der Verantwortung und Leitung des Rektorats ein Rechnungswesen, einschließlich einer Kosten- und Leistungsrechnung, sowie ein Berichtswesen einzurichten, die den Aufgaben der Universität entsprechen. Für das Rechnungswesen ist der erste Abschnitt des dritten Buches des Handelsgesetzbuches sinngemäß anzuwenden.
-(2) Jede Universität kann darüber hinaus weitere Abschnitte des dritten Buches des Handelsgesetzbuches anwenden, um damit ihrer Verpflichtung zur Rechnungslegung bei Wahrung der Vergleichbarkeit mit den anderen Universitäten nachzukommen. Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung die erforderlichen Regelungen, Anpassungen und Ergänzungen für die Gliederung des Rechnungsabschlusses, bestehend aus Bilanz sowie Gewinn- und Verlustrechnung, für die Bewertung der Vermögensgegenstände und Schulden, für die Anwendung von Bewertungsvereinfachungsverfahren, für die Prüfung des Rechnungsabschlusses, für die Aufnahme entsprechender Erläuterungen und für eine einheitliche Anwendung dieser Grundsätze festzulegen.
+(2) Jede Universität kann darüber hinaus weitere Abschnitte des dritten Buches des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch – UGB), dRGBl. S 219/1897, zuletzt geändert durch das Unternehmensrechts-Änderungsgesetz 2008 – URÄG 2008, BGBl. I Nr. 70/2008, anwenden, um damit ihrer Verpflichtung zur Rechnungslegung bei Wahrung der Vergleichbarkeit mit den anderen Universitäten nachzukommen. Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung die erforderlichen Regelungen, Anpassungen und Ergänzungen für die Gliederung des Rechnungsabschlusses, bestehend aus Bilanz sowie Gewinn- und Verlustrechnung, für die Bewertung der Vermögensgegenstände und Schulden, für die Anwendung von Bewertungsvereinfachungsverfahren, für die Prüfung des Rechnungsabschlusses, für die Aufnahme entsprechender Erläuterungen und für eine einheitliche Anwendung dieser Grundsätze festzulegen.
 (3) Das Rechnungsjahr der Universitäten entspricht dem Kalenderjahr, soweit nicht in der Verordnung gemäß Abs. 2 etwas anderes angeordnet wird.
-(4) Das Rektorat hat dem Universitätsrat bis 30. April einen Leistungsbericht und einen Rechnungsabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers vorzulegen. Die Abschlussprüferin oder der Abschlussprüfer ist vom Universitätsrat längstens sechs Monate vor Ablauf des Rechnungsjahres mit der Prüfung des Rechnungswesens und des Rechnungsabschlusses zu beauftragen. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der Universität unabhängige beeidete Wirtschaftsprüferin und Steuerberaterin oder ein von der Universität unabhängiger beeideter Wirtschaftsprüfer und Steuerberater, eine beeidete Buchprüferin und Steuerberaterin oder ein beeideter Buchprüfer und Steuerberater, eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft oder Buchprüfungs- und Steuerberatungsgesellschaft sein.
-(5) Der Universitätsrat hat den vom Rektorat vorgelegten Leistungsbericht und den Rechnungsabschluss innerhalb von vier Wochen zu genehmigen und an die Bundesministerin oder den Bundesminister weiterzuleiten. Erfolgt bis zu diesem Zeitpunkt keine Genehmigung, sind der Leistungsbericht und der Rechnungsabschluss mit einer entsprechenden Stellungnahme dennoch weiterzuleiten.
+(4) Das Rektorat hat dem Universitätsrat bis 30. April einen Rechnungsabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers vorzulegen. Die Abschlussprüferin oder der Abschlussprüfer ist vom Universitätsrat längstens sechs Monate vor Ablauf des Rechnungsjahres mit der Prüfung des Rechnungswesens und des Rechnungsabschlusses zu beauftragen. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der Universität unabhängige beeidete Wirtschaftsprüferin und Steuerberaterin oder ein von der Universität unabhängiger beeideter Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sein.
+(5) Der Universitätsrat hat den vom Rektorat vorgelegten Rechnungsabschluss innerhalb von vier Wochen zu genehmigen und an die Bundesministerin oder den Bundesminister weiterzuleiten. Erfolgt bis zu diesem Zeitpunkt keine Genehmigung, sind der Leistungsbericht und der Rechnungsabschluss mit einer entsprechenden Stellungnahme dennoch weiterzuleiten.
 (6) Die Bundesministerin oder der Bundesminister kann durch Verordnung festlegen, dass die Universitäten ihr oder ihm laufend automationsunterstützt und in technisch geeigneter Form den Zugang zu den für die Planung, die Steuerung und die Statistik benötigten standardisierten Daten, insbesondere für die Berechnung der Indikatoren gemäß § 12 Abs. 8, ermöglichen.
 
 ## § 17
@@ -260,40 +275,41 @@ durchzuführen.
 (2) Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf die Universitäten Anwendung, soweit diese in Erfüllung ihrer gesetzlichen Aufgaben tätig werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40033913","since":"2002-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR40109706","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **2. Abschnitt**
 **Leitung und innerer Aufbau der Universität**
 **1. Unterabschnitt**
 **Bestimmungen für alle Universitäten**
 **Satzung**
-§ 19. (1) Jede Universität erlässt durch Verordnung (Satzung) die erforderlichen Ordnungsvorschriften im Rahmen der Gesetze und Verordnungen selbst. Die Satzung ist vom Senat auf Vorschlag des Rektorats mit einfacher Mehrheit zu beschließen.
+§ 19. (1) Jede Universität erlässt durch Verordnung (Satzung) die erforderlichen Ordnungsvorschriften im Rahmen der Gesetze und Verordnungen selbst. Die Satzung ist vom Senat auf Vorschlag des Rektorats mit einfacher Mehrheit zu beschließen und zu ändern.
 (2) In der Satzung sind insbesondere folgende Angelegenheiten zu regeln:
-- 1. Wahlordnung für die Wahl der Mitglieder des Universitätsrats, des Rektorats, des Senats und anderer Organe;
+- 1. Wahlordnung für die Wahl der Mitglieder des Universitätsrats, des Senats und anderer Organe;
 - 2. Einrichtung eines für die Vollziehung der studienrechtlichen Bestimmungen in erster Instanz zuständigen monokratischen Organs;
 - 3. generelle Richtlinien für die Durchführung, Veröffentlichung und Umsetzung von Evaluierungen;
 - 4. studienrechtliche Bestimmungen nach Maßgabe des II. Teils dieses Bundesgesetzes;
 - 5. Zusammensetzung des Arbeitskreises für Gleichbehandlungsfragen (§ 42 Abs. 2);
-- 6. Erlassung eines Frauenförderungsplans;
+- 6. Frauenförderungsplan; das Recht auf Vorschlag des Frauenförderungsplanes an das Rektorat sowie auf Vorschlag einer Änderung des Frauenförderungsplanes an das Rektorat steht dem Arbeitskreis für Gleichbehandlungsfragen zu (§ 44);
 - 7. Einrichtung einer Organisationseinheit zur Koordination der Aufgaben der Gleichstellung, der Frauenförderung sowie der Geschlechterforschung;
 - 8. Richtlinien für akademische Ehrungen;
 - 9. Art und Ausmaß der Einbindung der Absolventinnen und Absolventen der Universität.
 (3) Wahlen sind geheim durchzuführen, das Wahlrecht ist persönlich und unmittelbar auszuüben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40033914","since":"2002-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40109707","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Leitung und innere Organisation**
 § 20. (1) Die obersten Organe der Universität sind der Universitätsrat, das Rektorat, die Rektorin
 oder der Rektor und der Senat.
 (2) Die Mitgliedschaft in mehr als einem der obersten Organe der Universität ist unzulässig.
-(3) Die Mitglieder von Kollegialorganen sind bei der Ausübung dieser Funktion an keine Weisungen oder Aufträge gebunden (§ 13 Abs. 2 UOG 1993 und § 14 Abs. 2 KUOG). Sie haben mit einfacher Stimmenmehrheit eine Vorsitzende oder einen Vorsitzenden zu wählen. Kommt eine zur Wahl, Entsendung oder Nominierung von Vertreterinnen und Vertretern in ein Kollegialorgan der Universität berufene Personengruppe dieser Verpflichtung nicht zeitgerecht nach, hat der Universitätsrat dieser Personengruppe eine einmalige Nachfrist zur Nachholung der Wahl, Entsendung oder Nominierung zu setzen. Kommt der Senat seiner Verpflichtung zur Wahl der Mitglieder des Universitätsrats gemäß § 21 Abs. 6 Z 1 oder Abs. 7 nicht zeitgerecht nach, hat die Bundesministerin oder der Bundesminister dem Senat eine einmalige Nachfrist zur Nachholung der Wahl zu setzen. Verstreicht diese Frist ergebnislos, gilt das Kollegialorgan auch ohne Vertreterinnen und Vertreter dieser Personengruppe als gesetzmäßig zusammengesetzt.
+(3) Die Mitglieder von Kollegialorganen sind bei der Ausübung dieser Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c Abs. 1 B-VG). Sie haben mit einfacher Stimmenmehrheit eine Vorsitzende oder einen Vorsitzenden zu wählen. Kommt eine zur Wahl, Entsendung oder Nominierung von Vertreterinnen und Vertretern in ein Kollegialorgan der Universität berufene Personengruppe dieser Verpflichtung nicht zeitgerecht nach, hat der Universitätsrat dieser Personengruppe eine einmalige Nachfrist zur Nachholung der Wahl, Entsendung oder Nominierung zu setzen. Kommt der Senat seiner Verpflichtung zur Wahl der Mitglieder des Universitätsrats gemäß § 21 Abs. 6 Z 1 oder Abs. 7 nicht zeitgerecht nach, hat die Bundesministerin oder der Bundesminister dem Senat eine einmalige Nachfrist zur Nachholung der Wahl zu setzen. Verstreicht diese Frist ergebnislos, gilt das Kollegialorgan auch ohne Vertreterinnen und Vertreter dieser Personengruppe als gesetzmäßig zusammengesetzt.
 (4) Das Rektorat hat nach Stellungnahme des Senats einen Organisationsplan zu erstellen, der der Genehmigung des Universitätsrats bedarf. Bei der Einrichtung von Organisationseinheiten (Departments, Fakultäten, Institute oder andere Organisationseinheiten) ist auf eine zweckmäßige Zusammenfassung nach den Gesichtspunkten von Forschung, Entwicklung und Erschließung der Künste, Lehre und Lernen sowie Verwaltung zu achten. Das Rektorat hat sicherzustellen, dass den Organisationseinheiten die zur Erfüllung ihrer Aufgaben erforderlichen Ressourcen zugewiesen werden.
-(5) Zur Leiterin oder zum Leiter einer Organisationseinheit mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst ist vom Rektorat auf Vorschlag der Universitätsprofessorinnen und Universitätsprofessoren der betreffenden Organisationseinheit eine Universitätsprofessorin oder ein Universitätsprofessor zu bestellen. Diese Leiterinnen und Leiter haben mit den der betreffenden Organisationseinheit zugeordneten Angehörigen der Universität Zielvereinbarungen über die Leistungen in Forschung oder Entwicklung und Erschließung der Künste sowie in der Lehre abzuschließen, die von diesen Angehörigen zu erbringen sind. Dabei ist auf die Freiheit der Wissenschaft und der Künste und auf einen entsprechenden Freiraum der einzelnen Wissenschafterinnen und Wissenschafter sowie Künstlerinnen und Künstler in der Forschung oder bei der Entwicklung und Erschließung der Künste sowie in der Lehre Bedacht zu nehmen. Nähere Bestimmungen sind in der Satzung festzulegen.
+(5) Zur Leiterin oder zum Leiter einer Organisationseinheit mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst ist vom Rektorat auf Vorschlag der Universitätsprofessorinnen und Universitätsprofessoren der betreffenden Organisationseinheit eine entsprechend qualifizierte Person mit einem aufrechten Dienst- oder Arbeitsverhältnis zur Universität zu bestellen. Diese Leiterinnen und Leiter haben mit den der betreffenden Organisationseinheit zugeordneten Angehörigen der Universität Zielvereinbarungen über die Leistungen in Forschung oder Entwicklung und Erschließung der Künste sowie in der Lehre abzuschließen, die von diesen Angehörigen zu erbringen sind. Dabei ist auf die Freiheit der Wissenschaft und der Künste und auf einen entsprechenden Freiraum der einzelnen Wissenschafterinnen und Wissenschafter sowie Künstlerinnen und Künstler in der Forschung oder bei der Entwicklung und Erschließung der Künste sowie in der Lehre Bedacht zu nehmen. Nähere Bestimmungen sind in der Satzung festzulegen.
+(5a) Die Leiterin oder der Leiter einer Organisationseinheit mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst kann vom Rektorat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder gesundheitlicher Eignung oder wegen eines begründeten Vertrauensverlustes von ihrer oder seiner Funktion abberufen werden.
 (6) Jede Universität hat ein Mitteilungsblatt herauszugeben und im Internet auf der Homepage der Universität öffentlich zugänglich zu machen. Im Mitteilungsblatt sind insbesondere kundzumachen:
 - 1. Satzung, Entwicklungsplan und Organisationsplan einschließlich der Personalzuordnung;
 - 2. Eröffnungsbilanz;
-- 3. Leistungsvereinbarung, Rechnungsabschluss, Leistungsbericht, Wissensbilanz;
+- 3. Leistungsvereinbarung unverzüglich nach deren Abschluss, Rechnungsabschluss und Wissensbilanz unverzüglich nach deren Weiterleitung an die Bundesministerin oder den Bundesminister;
 - 4. Verordnungen und Geschäftsordnungen von Organen;
 - 5. Richtlinien der Leitungsorgane;
 - 6. Curricula;
@@ -304,122 +320,156 @@ oder der Rektor und der Senat.
 - 11. Mitglieder der Leitungsorgane;
 - 12. Verleihung von Lehrbefugnissen;
 - 13. Berechtigungen und erteilte Bevollmächtigungen;
-- 14. Verwendung der Studienbeiträge.
+- 14. Verwendung der Studienbeiträge;
+- 15. Gestaltungsvereinbarung unverzüglich nach deren Abschluss;
+- 16. Vergütung für die Mitglieder des Universitätsrats.
+(7) Personen ohne österreichische Staatsbürgerschaft können – unbeschadet anderer in diesem Bundesgesetz geregelter Voraussetzungen – Organfunktionen im Rahmen von monokratischen und kollegialen Universitätsorganen übernehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40033915","since":"2002-10-01"} -->
+<!-- {"label":"§ 21","id":"NOR40109708","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Universitätsrat**
 § 21. (1) Der Universitätsrat hat folgende Aufgaben:
-- 1. Genehmigung des Entwicklungsplans, des Organisationsplans und des Entwurfs der Leistungsvereinbarung der Universität sowie der Geschäftsordnung des Rektorats;
-- 2. Stellungnahme zur Ausschreibung der Funktion der Rektorin oder des Rektors durch den Senat;
-- 3. Wahl der Rektorin oder des Rektors aus dem Dreiervorschlag des Senats sowie Wahl der Vizerektorinnen und Vizerektoren auf Grund eines Vorschlags der Rektorin oder des Rektors und nach Stellungnahme des Senats;
-- 4. Abschluss des Arbeitsvertrages und der Zielvereinbarung mit der Rektorin oder dem Rektor;
-- 5. Abberufung der Rektorin oder des Rektors und der Vizerektorinnen und Vizerektoren;
-- 6. Nominierung eines weiblichen und eines männlichen Mitglieds für die Schiedskommission;
-- 7. Stellungnahme zu den Curricula und zu den Studienangeboten außerhalb der Leistungsvereinbarung;
-- 8. Genehmigung der Gründung von Gesellschaften und Stiftungen;
-- 9. Genehmigung der Richtlinien für die Gebarung sowie Genehmigung des Rechnungsabschlusses, des Leistungsberichts des Rektorats und der Wissensbilanz und Weiterleitung an die Bundesministerin oder den Bundesminister;
-- 10. Bestellung einer Abschlussprüferin oder eines Abschlussprüfers zur Prüfung des Rechnungsabschlusses der Universität;
-- 11. Zustimmung zur Begründung von Verbindlichkeiten, die über die laufende Geschäftstätigkeit der Universität hinausgehen, sowie Ermächtigung des Rektorats, solche Verbindlichkeiten bis zu einer bestimmten Höhe ohne vorherige Einholung der Zustimmung des Universitätsrats einzugehen;
-- 12. Berichtspflicht an die Bundesministerin oder den Bundesminister bei schwerwiegenden Rechtsverstößen von Universitätsorganen sowie bei Gefahr eines schweren wirtschaftlichen Schadens;
-- 13. Genehmigung von Richtlinien des Rektorats für die Bevollmächtigung von Arbeitnehmerinnen und Arbeitnehmern gemäß § 28 Abs. 1.
-(2) Der Universitätsrat ist berechtigt, sich über alle Angelegenheiten der Universität zu informieren. Die Universitätsorgane sind verpflichtet, dem Universitätsrat alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Universitätsrat bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
-(3) Der Universitätsrat besteht aus fünf, sieben oder neun Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Wissenschaft, Kultur oder Wirtschaft, tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Universität leisten können. Die Größe des ersten Universitätsrats legt der Gründungskonvent fest (§ 121 Abs. 4). Über eine Änderung der Größe des Universitätsrats entscheidet der Senat mit Zweidrittelmehrheit.
+- 1. Genehmigung des Entwicklungsplans, des Organisationsplans, des Entwurfs der Leistungsvereinbarung und der Gestaltungsvereinbarung sowie der Geschäftsordnung des Rektorats;
+- 2. Ausschreibung der Funktion der Rektorin oder des Rektors spätestens acht Monate vor dem voraussichtlichen Freiwerden dieser Funktion bzw. innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Rücktritts;
+- 3. Erlassung der Bestimmungen für die Wahl der Rektorin oder des Rektors nach Einholung einer Stellungnahme des Senates, die dieser innerhalb von vier Wochen nach Vorlage abzugeben hat;
+- 4. Wahl der Rektorin oder des Rektors aus dem Dreiervorschlag des Senats innerhalb von vier Wochen ab Vorlage des Vorschlags;
+- 5. Wahl der Vizerektorinnen und Vizerektoren auf Grund eines Vorschlags der Rektorin oder des Rektors und nach Stellungnahme des Senats;
+- 6. Abschluss der Zielvereinbarungen mit der Rektorin oder dem Rektor und dem Rektorat;
+- 6a. Abschluss der Arbeitsverträge mit der Rektorin oder dem Rektor und den Vizerektorinnen und Vizerektoren;
+- 7. Abberufung der Rektorin oder des Rektors und der Vizerektorinnen und Vizerektoren;
+- 8. Nominierung eines weiblichen und eines männlichen Mitglieds für die Schiedskommission;
+- 9. Genehmigung der Gründung von Gesellschaften und Stiftungen sowie der Beteiligung an Gesellschaften;
+- 10. Genehmigung der Richtlinien für die Gebarung sowie Genehmigung des Rechnungsabschlusses und der Wissensbilanz des Rektorats und Weiterleitung an die Bundesministerin oder den Bundesminister;
+- 11. Bestellung einer Abschlussprüferin oder eines Abschlussprüfers zur Prüfung des Rechnungsabschlusses der Universität;
+- 12. Zustimmung zur Begründung von Verbindlichkeiten, die über die laufende Geschäftstätigkeit der Universität hinausgehen, sowie Ermächtigung des Rektorats, solche Verbindlichkeiten bis zu einer bestimmten Höhe ohne vorherige Einholung der Zustimmung des Universitätsrats einzugehen;
+- 13. Jährliche Berichtspflicht sowie unverzügliche Berichtspflicht bei schwerwiegenden Rechtsverstößen von Universitätsorganen sowie bei Gefahr eines schweren wirtschaftlichen Schadens an die Bundesministerin oder den Bundesminister; der jährliche Bericht hat einen Bericht über die Maßnahmen des Arbeitskreises für Gleichbehandlungsfragen im Zusammenhang mit der geschlechtergerechten Zusammensetzung der universitären Kollegialorgane (sinngemäße Anwendung des § 11 Abs. 2 Z 3 des Bundes-Gleichbehandlungsgesetzes – B-GlBG, BGBl. Nr. 100/1993), gegebenenfalls eine Begründung über das Nichteinhalten dieser Bestimmung sowie einen Bericht darüber zu enthalten, welche Maßnahmen die Universität zur Umsetzung dieser Bestimmung plant;
+- 14. Zustimmung zum Budgetvoranschlag innerhalb von vier Wochen ab Vorlage durch das Rektorat; verweigert der Universitätsrat innerhalb von vier Wochen ab Vorlage die Zustimmung, hat das Rektorat unverzüglich einen neuen Budgetvoranschlag vorzulegen; stimmt der Universitätsrat nicht fristgerecht zu, gilt der Budgetvoranschlag als genehmigt;
+- 15. Stellungnahme zur Leistungsvereinbarung vor Abschluss durch die Rektorin oder den Rektor innerhalb von drei Wochen;
+- 16. Erlassung der Geschäftsordnung des Universitätsrats.
+(2) Der Universitätsrat oder jeweils mindestens zwei Mitglieder des Universitätsrats gemeinsam sind berechtigt, sich über alle Angelegenheiten der Universität zu informieren. Die Stellungnahme hat an den Universitätsrat zu ergehen und ist in der nächstfolgenden Sitzung des Universitätsrats zu behandeln. Die Universitätsorgane sind verpflichtet, dem Universitätsrat alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Universitätsrat bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(3) Der Universitätsrat besteht aus fünf, sieben oder neun Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Wissenschaft, Kultur oder Wirtschaft, tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Universität leisten können. Über eine Änderung der Größe des Universitätsrats entscheidet der Senat mit Zweidrittelmehrheit.
 (4) Dem Universitätsrat dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
-(5) Die Mitglieder des Universitätsrats dürfen keine Universitätsangehörigen gemäß §§ 125, 132 und 133, keine Arbeitnehmerinnen und Arbeitnehmer der Universität und keine Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Universitäten zuständigen Bundesministeriums sein. Die Mitgliedschaft in mehr als einem Universitätsrat ist unzulässig.
+(5) Die Mitglieder des Universitätsrats dürfen keine Universitätsangehörigen gemäß §§ 125, 132 und 133, keine Arbeitnehmerinnen und Arbeitnehmer der Universität und keine Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Universitäten zuständigen Bundesministeriums sein. Die Mitgliedschaft in mehr als einem Universitätsrat ist unzulässig. Geschäftsbeziehungen zwischen einem Mitglied des Universitätsrats und der Universität bedürfen der Genehmigung durch den Universitätsrat, die nur dann erteilt werden darf, wenn keine Befangenheit vorliegt. Mögliche Interessenskonflikte haben die Mitglieder dem Universitätsrat unverzüglich zu melden.
 (6) Dem Universitätsrat gehören nach Maßgabe des Abs. 3 folgende fünf, sieben oder neun Mitglieder an:
 - 1. zwei, drei oder vier Mitglieder, die vom Senat gewählt werden;
 - 2. zwei, drei oder vier Mitglieder, die von der Bundesregierung auf Vorschlag der Bundesministerin oder des Bundesministers bestellt werden;
 - 3. ein weiteres Mitglied, das von den unter Z 1 und 2 genannten Mitgliedern einvernehmlich bestellt wird.
 Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, die Bestellung der Mitglieder gemäß Z 2 hat nach der Wahl der Mitglieder gemäß Z 1 zu erfolgen.
-(7) Kommt es innerhalb von drei Monaten nach der Bestellung der Mitglieder gemäß Abs. 6 Z 1 und 2 zu keiner einvernehmlichen Bestellung des weiteren Mitglieds gemäß Abs. 6 Z 3, hat die Bundesministerin oder der Bundesminister eine angemessene Nachfrist zu setzen. Verstreicht diese ergebnislos, ist dieses Mitglied des Universitätsrats vom Senat aus einem Dreiervorschlag der Akademie der Wissenschaften auszuwählen.
-(8) Die Funktionsperiode der Mitglieder beträgt fünf Jahre. Eine Wiederwahl oder Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Universitätsrats ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu wählen oder zu bestellen.
+(6a) Sowohl der Senat als auch die Bundesregierung haben bei der Wahl bzw. Bestellung der Mitglieder des Universitätsrats § 11 Abs. 2 Z 3 des Bundes-Gleichbehandlungsgesetzes sinngemäß anzuwenden. Dem Universitätsrat haben daher mindestens 40 vH Frauen anzugehören. Bei Nichteinhaltung der erforderlichen Frauenquote kann der Arbeitskreis für Gleichbehandlungsfragen bis zum 31. März des betreffenden Jahres die Einrede der unrichtigen Zusammensetzung erheben.
+(7) Kommt es bis zum 30. April des betreffenden Jahres zu keiner einvernehmlichen Bestellung des weiteren Mitglieds gemäß Abs. 6 Z 3, hat die Bundesministerin oder der Bundesminister eine angemessene Nachfrist zu setzen. Verstreicht diese ergebnislos, ist dieses Mitglied des Universitätsrats vom Senat aus einem Dreiervorschlag des Präsidiums der Österreichischen Akademie der Wissenschaften auszuwählen. Das Präsidium der Österreichischen Akademie der Wissenschaften hat den Dreiervorschlag binnen einem Monat nach Befassung durch die Bundesministerin oder den Bundesminister vorzulegen.
+(8) Die Funktionsperiode der Mitglieder beträgt fünf Jahre und beginnt mit dem 1. März des betreffenden Jahres. Die Einladung zur ersten Sitzung des Universitätsrats erfolgt durch die Vorsitzende oder den Vorsitzenden der vorhergegangenen Funktionsperiode, allenfalls durch die Rektorin oder den Rektor. Der Universitätsrat hat sich unverzüglich zu konstituieren und längstens bis 30. April des betreffenden Jahres das weitere Mitglied (Abs. 6 Z 3) zu bestellen. Die Wahl der oder des Vorsitzenden hat bis zum 30. April des betreffenden Jahres zu erfolgen. Eine Wiederwahl oder Wiederbestellung eines Mitgliedes ist zulässig, sofern nicht insgesamt eine Amtszeit von zehn Jahren überschritten wird. Bei vorzeitigem Ausscheiden eines Mitglieds des Universitätsrats ist für den Rest der Funktionsperiode ein neues Mitglied auf dieselbe Art wie das ausgeschiedene Mitglied zu wählen oder zu bestellen.
 (9) Die oder der Vorsitzende des Universitätsrats wird vom Universitätsrat aus dem Kreis der Mitglieder mit einfacher Mehrheit gewählt.
 (10) Die Mitglieder des Universitätsrats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet.
-(11) Die Mitglieder des Universitätsrats erhalten für ihre Tätigkeit eine Vergütung, die vom Universitätsrat festzusetzen ist.
-(12) Der Universitätsrat ist beschlussfähig, wenn wenigstens die Hälfte der Mitglieder persönlich anwesend ist. Stimmübertragungen sind unzulässig. Der Universitätsrat entscheidet mit Stimmenmehrheit, sofern in diesem Bundesgesetz nicht anderes bestimmt ist.
+(11) Die Mitglieder des Universitätsrats erhalten für ihre Tätigkeit eine Vergütung, die vom Universitätsrat festzusetzen ist. Die Vergütung ist im Mitteilungsblatt zu veröffentlichen.
+(12) Der Universitätsrat ist beschlussfähig, wenn wenigstens die Hälfte der gemäß Abs. 3 festgelegten Anzahl der Mitglieder persönlich anwesend ist. Stimmübertragungen sind unzulässig. Der Universitätsrat entscheidet mit Stimmenmehrheit, sofern in diesem Bundesgesetz nicht anderes bestimmt ist. Dies gilt auch, wenn ein Mitglied oder mehrere Mitglieder vorzeitig aus dem Universitätsrat ausscheiden oder das neue Mitglied oder die neuen Mitglieder noch nicht gewählt oder bestellt wurden oder das zusätzliche Mitglied noch nicht bestellt worden ist.
 (13) Die Mitgliedschaft im Universitätsrat endet
 - 1. durch Ablauf der Funktionsperiode;
 - 2. durch Verzicht;
 - 3. durch Abberufung;
-- 4. durch Tod.
-(14) Die Bundesministerin oder der Bundesminister kann ein Mitglied des Universitätsrats wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder körperlicher oder geistiger Eignung mit Bescheid von seiner Funktion abberufen. Eine Abberufung setzt übereinstimmende Beschlüsse des Senats und des Rektorats voraus, die beide einer Zweidrittelmehrheit bedürfen.
-(15) Das Rektorat, die Vorsitzende oder der Vorsitzende des Senats, die oder der Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und die oder der Vorsitzende der Hochschülerschaft an der betreffenden Universität haben das Recht, in den Sitzungen des Universitätsrats zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen. Die Vorsitzenden der Betriebsräte sind zu allen Sitzungen des Universitätsrats einzuladen und sind im Rahmen der ihnen nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, zukommenden Aufgaben anzuhören.
+- 4. durch Tod;
+- 5. durch Ablauf der zehnjährigen Amtszeit.
+(14) Die Bundesministerin oder der Bundesminister kann ein Mitglied des Universitätsrats wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen. Eine Abberufung setzt übereinstimmende Beschlüsse des Senats und des Rektorats voraus, die beide einer Zweidrittelmehrheit bedürfen.
+(15) Das Rektorat, die oder der Vorsitzende des Senats, die oder der Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und die oder der Vorsitzende der Hochschülerinnen- und Hochschülerschaft an der betreffenden Universität haben das Recht, in den Sitzungen des Universitätsrats zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen. Die Vorsitzenden der beiden Betriebsräte gemäß § 135 Abs. 3 sind einzuladen und haben jeweils das Recht, an den Sitzungen teilzunehmen, Anträge zu allen Tagesordnungspunkten zu stellen sowie zusätzliche Punkte auf die Tagesordnung setzen zu lassen, die mit der Ausübung ihrer Funktion als Betriebsrat im Rahmen ihrer innerbetrieblichen Interessenwahrnehmungskompetenz nach dem Arbeitsverfassungsgesetz (ArbVG), BGBl. Nr. 22/1974, unmittelbar in Zusammenhang stehen und in die Zuständigkeit des Universitätsrats fallen. Sie sind bei diesen Punkten stimmberechtigt, wobei diesbezügliche Beschlüsse der Zweidrittelmehrheit der Anwesenden bedürfen. Den Vorsitzenden der beiden Betriebsräte ist unverzüglich jeweils eine Abschrift der Protokolle der Sitzungen des Universitätsrats zu übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40087602","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 22","id":"NOR40109709","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Rektorat**
 § 22. (1) Das Rektorat leitet die Universität und vertritt diese nach außen. Es hat alle Aufgaben wahrzunehmen, die durch dieses Bundesgesetz nicht einem anderen Organ zugewiesen sind. Zu seinen Aufgaben zählen insbesondere:
-- 1. Erstellung eines Entwurfs der Satzung zur Vorlage an den Senat;
+- 1. Erstellung eines Entwurfs der Satzung sowie von Entwürfen von Satzungsänderungen zur Vorlage an den Senat;
 - 2. Erstellung eines Entwicklungsplans der Universität zur Vorlage an den Senat und an den Universitätsrat;
 - 3. Erstellung eines Organisationsplans der Universität zur Vorlage an den Senat und an den Universitätsrat;
-- 4. Erstellung eines Entwurfs der Leistungsvereinbarung zur Vorlage an den Universitätsrat;
-- 5. Bestellung der Leiterinnen und Leiter von Organisationseinheiten;
+- 4. Erstellung eines Entwurfs der Leistungsvereinbarung und der Gestaltungsvereinbarung zur Vorlage an den Universitätsrat;
+- 5. Bestellung und Abberufung der Leiterinnen und Leiter von Organisationseinheiten;
 - 6. Abschluss von Zielvereinbarungen mit den Leiterinnen und Leitern der Organisationseinheiten;
 - 7. Zuordnung der Universitätsangehörigen (§ 94 Abs. 1 Z 2 bis 6) zu den einzelnen Organisationseinheiten;
 - 8. Aufnahme der Studierenden;
 - 9. Einhebung der Studienbeiträge in der gesetzlich festgelegten Höhe;
+- 9a. Festlegung der Lehrgangsbeiträge gemäß § 91 Abs. 7;
 - 10. Veranlassung von Evaluierungen und der Veröffentlichung von Evaluierungsergebnissen;
 - 11. Erteilung der Lehrbefugnis (venia docendi);
-- 12. Stellungnahme zu den Curricula;
+- 12. Einrichtung und Auflassung von Studien, Stellungnahme zu den Curricula, Untersagung von Curricula oder deren Änderungen, wenn diese dem Entwicklungsplan widersprechen oder wenn diese nicht bedeckbar sind, oder, wenn ein vom Rektorat in Auftrag gegebenes nach international anerkannten wissenschaftlichen Kriterien erstelltes Gutachten zu dem Schluss kommt, dass der Inhalt des Curriculums in Hinblick auf die wissenschaftliche und künstlerische Berufsvorbildung und die Qualifizierung für berufliche Tätigkeiten, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern, nicht ausreichend ist; bei der Auflassung eines Studiums oder Untersagung eines Curriculums oder dessen Änderung sowie der Beauftragung eines Gutachtens ist nach Möglichkeit das Einvernehmen mit dem Senat herzustellen;
 - 13. Einrichtung eines Rechnungs- und Berichtswesens;
-- 14. Budgetzuteilung;
-- 15. Erstellung des jährlichen Leistungsberichts, des Rechnungsabschlusses und der Wissensbilanz;
+- 14. Erstellung des Budgetvoranschlages zur Vorlage an den Universitätsrat und Budgetzuteilung;
+- 14a. Übermittlung des Budgetvoranschlages an den Senat zur Information;
+- 15. Erstellung des Rechnungsabschlusses und der Wissensbilanz;
 - 16. Erlassung von Richtlinien für die Bevollmächtigung von Arbeitnehmerinnen und Arbeitnehmern der Universität gemäß § 28 Abs. 1;
 - 17. die Errichtung eines Planungs- und Berichterstattungssystems, das die Erfüllung der Berichterstattungspflichten durch die Universitäten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrolling gewährleistet.
 (2) Dem Rektorat unterstehen alle Einrichtungen der Universität. Das Rektorat kann Entscheidungen anderer Organe mit Ausnahme der Beschlüsse des Universitätsrats zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Universitätsrat ist in schwerwiegenden Fällen zu informieren.
 (3) Das Rektorat besteht aus der Rektorin oder dem Rektor und bis zu vier Vizerektorinnen oder Vizerektoren. Bei der Zusammensetzung des Rektorats ist sicherzustellen, dass dieses über entsprechende Kompetenzen im Bereich der Wissenschaft sowie Management- und Verwaltungsführungskompetenzen verfügt.
+(3a) Sowohl die Rektorin oder der Rektor als auch der Universitätsrat hat beim Vorschlag für bzw. bei der Wahl der Vizerektorinnen und Vizerektoren § 11 Abs. 2 Z 3 des Bundes-Gleichbehandlungsgesetzes sinngemäß anzuwenden. Dem Rektorat haben daher mindestens 40 vH Frauen anzugehören. Bei Nichteinhaltung der erforderlichen Frauenquote kann der Arbeitskreis für Gleichbehandlungsfragen die Einrede der unrichtigen Zusammensetzung erheben.
 (4) Die Rektorin oder der Rektor ist Vorsitzende oder Vorsitzender des Rektorats und dessen Sprecherin oder Sprecher.
 (5) Das Rektorat entscheidet mit Stimmenmehrheit, sofern in der Geschäftsordnung nicht anderes bestimmt ist. Bei Stimmengleichheit gibt die Stimme der Rektorin oder des Rektors den Ausschlag.
 (6) Das Rektorat hat eine Geschäftsordnung zu erlassen, die der Genehmigung des Universitätsrats bedarf und im Mitteilungsblatt zu verlautbaren ist. In der Geschäftsordnung ist festzulegen, welche Agenden gemäß Abs. 1 den einzelnen Mitgliedern des Rektorats allein zukommen, welche Agenden von zwei Mitgliedern des Rektorats und welche von allen Mitgliedern gemeinsam wahrzunehmen sind. Entscheidungen in wirtschaftlichen Angelegenheiten sind jedenfalls von mindestens zwei Mitgliedern des Rektorats zu treffen. In der Geschäftsordnung ist auch die Vertretungsbefugnis festzulegen.
-(7) Die Mitglieder des Rektorats sind in dieser Funktion an keine Weisungen oder Aufträge gebunden (§ 13 Abs. 2 UOG 1993 und § 14 Abs. 2 KUOG); die Vizerektorinnen und Vizerektoren sind in dieser Funktion auch an keine Weisungen oder Aufträge der Rektorin oder des Rektors gebunden. Die Mitglieder des Rektorats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet.
+(7) Die Mitglieder des Rektorats sind in dieser Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c Abs. 1 B-VG); die Vizerektorinnen und Vizerektoren sind in dieser Funktion auch an keine Weisungen oder Aufträge der Rektorin oder des Rektors gebunden. Die Mitglieder des Rektorats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40033917","since":"2002-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40109710","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Rektorin oder Rektor**
 § 23. (1) Die Rektorin oder der Rektor hat folgende Aufgaben:
 - 1. Vorsitzende oder Vorsitzender sowie Sprecherin oder Sprecher des Rektorats;
 - 2. Erstellung eines Vorschlags für die Wahl der Vizerektorinnen und Vizerektoren;
 - 3. Leitung des Amts der Universität;
-- 4. Verhandlung und Abschluss der Leistungsvereinbarungen mit der Bundesministerin oder dem Bundesminister;
+- 4. Verhandlung und Abschluss der Leistungsvereinbarungen und der Gestaltungsvereinbarungen mit der Bundesministerin oder dem Bundesminister und unverzügliche Information über das Ergebnis an den Universitätsrat;
 - 5. Ausübung der Funktion der oder des obersten Vorgesetzten des gesamten Universitätspersonals;
-- 6. Abschluss des Arbeitsvertrages mit den Vizerektorinnen und Vizerektoren;
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 81/2009)
 - 7. Auswahlentscheidung aus Besetzungsvorschlägen der Berufungskommissionen für Universitätsprofessorinnen und Universitätsprofessoren;
 - 8. Führung von Berufungsverhandlungen;
 - 9. Abschluss von Arbeits- und Werkverträgen;
 - 10. Erteilung von Vollmachten gemäß § 28 Abs. 1.
-(2) Die Funktion der Rektorin oder des Rektors ist vom Senat nach Einholung einer Stellungnahme des Universitätsrats öffentlich auszuschreiben. Zur Rektorin oder zum Rektor kann nur eine Person mit internationaler Erfahrung und der Fähigkeit zur organisatorischen und wirtschaftlichen Leitung einer Universität gewählt werden.
-(3) Die Rektorin oder der Rektor ist vom Universitätsrat aus einem Dreiervorschlag des Senats für eine Funktionsperiode von vier Jahren zu wählen. Eine Wiederwahl ist zulässig.
+(2) Die Funktion der Rektorin oder des Rektors ist vom Universitätsrat nach Zustimmung des Senats, spätestens acht Monate vor dem voraussichtlichen Freiwerden der Funktion bzw. innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Rücktritts, öffentlich auszuschreiben. Zur Rektorin oder zum Rektor kann nur eine Person mit internationaler Erfahrung und der Fähigkeit zur organisatorischen und wirtschaftlichen Leitung einer Universität gewählt werden.
+(3) Die Rektorin oder der Rektor ist vom Universitätsrat aus einem Dreiervorschlag des Senats für eine Funktionsperiode von vier Jahren zu wählen. Die Wiederwahl ist zulässig.
 (4) Der Arbeitsvertrag und die Zielvereinbarung mit der Rektorin oder dem Rektor wird vom Universitätsrat abgeschlossen.
-(5) Die Rektorin oder der Rektor kann vom Universitätsrat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder körperlicher oder geistiger Eignung oder wegen eines begründeten Vertrauensverlusts von der Funktion abberufen werden. Die Abberufung kann auf Antrag des Senats oder von Amts wegen durch den Universitätsrat erfolgen. Im ersten Fall ist in beiden Organen jeweils die einfache Mehrheit aller Mitglieder erforderlich; im zweiten Fall bedarf der Beschluss im Universitätsrat der Zweidrittelmehrheit aller Mitglieder, der Senat ist anzuhören. Mit der Wirksamkeit der Abberufung endet das Arbeitsverhältnis der Rektorin oder des Rektors zur Universität.
+(5) Die Rektorin oder der Rektor kann vom Universitätsrat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder gesundheitlicher Eignung oder wegen eines begründeten Vertrauensverlusts von der Funktion abberufen werden. Die Abberufung kann auf Antrag des Senats oder von Amts wegen durch den Universitätsrat erfolgen. Im ersten Fall ist in beiden Organen jeweils die einfache Mehrheit aller Mitglieder erforderlich; im zweiten Fall bedarf der Beschluss im Universitätsrat der Zweidrittelmehrheit aller Mitglieder, der Senat ist anzuhören. Mit der Wirksamkeit der Abberufung endet das Arbeitsverhältnis der Rektorin oder des Rektors zur Universität.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40109744","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+
+**Findungskommission**
+§ 23a. (1) Zur Wahl der Rektorin oder des Rektors ist spätestens vier Wochen nach der Ausschreibung eine Findungskommission einzurichten. Der Findungskommission gehören die oder der Vorsitzende des Universitätsrats und die oder der Vorsitzende des Senates an.
+(2) Aufgaben der Findungskommission sind:
+- 1. Überprüfung der eingelangten Bewerbungen für die Funktion der Rektorin oder des Rektors;
+- 2. Aktive Suche nach Kandidatinnen und Kandidaten für die Funktion der Rektorin oder des Rektors;
+- 3. Erstellung eines Vorschlages für die Wahl der Rektorin oder des Rektors an den Senat innerhalb von längstens vier Monaten ab der Ausschreibung. Der Vorschlag hat die drei für die Besetzung der Funktion am besten geeigneten Kandidatinnen und Kandidaten zu enthalten; die Findungskommission ist berechtigt, auch Kandidatinnen und Kandidaten, die sich nicht beworben haben, mit deren Zustimmung in den Vorschlag aufzunehmen.
+(3) Der von der Findungskommission erstellte Dreiervorschlag ist nicht bindend.
+(4) Bei der Erstellung des Vorschlages gemäß Abs. 2 Z 3 ist das Diskriminierungsverbot gemäß dem Bundes-Gleichbehandlungsgesetz zu beachten.
+(5) Die Findungskommission entscheidet einstimmig.
+(6) Ist die Findungskommission im Sinne des Abs. 2 Z 3 säumig, hat der Universitätsrat innerhalb von vier Wochen die Ersatzvornahme vorzunehmen. Der vom Universitätsrat im Rahmen der Ersatzvornahme erstellte Dreiervorschlag ist nicht bindend.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40109745","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+
+**Wiederwahl der Rektorin oder des Rektors**
+§ 23b. (1) Wenn die amtierende Rektorin oder der amtierende Rektor vor der Ausschreibung der Funktion ihr oder sein Interesse an der Wiederwahl bekannt gibt, so kann die Wiederwahl ohne Ausschreibung erfolgen, wenn der Senat und der Universitätsrat mit jeweils Zweidrittelmehrheit zustimmen.
+(2) Bewirbt sich die amtierende Rektorin oder der amtierende Rektor um die ausgeschriebene Funktion, so ist sie oder er jedenfalls in den Vorschlag der Findungskommission aufzunehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40033918","since":"2002-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR40109711","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Vizerektorinnen und Vizerektoren**
 § 24. (1) Die Rektorin oder der Rektor bestimmt die Zahl und das Beschäftigungsausmaß der Vizerektorinnen und Vizerektoren. Dem Senat kommt ein Recht zur Stellungnahme zu.
-(2) Die Vizerektorinnen und Vizerektoren sind vom Universitätsrat auf Vorschlag der Rektorin oder des Rektors und nach Anhörung des Senats für eine Funktionsperiode zu wählen, die jener der Rektorin oder des Rektors entspricht. Eine Wiederwahl ist zulässig.
-(3) Scheidet die Rektorin oder der Rektor vor Ablauf der Funktionsperiode aus dem Amt aus, endet die Funktion der Vizerektorinnen und Vizerektoren mit dem Zeitpunkt des Amtsantritts der auf Vorschlag der neuen Rektorin oder des neuen Rektors gewählten Vizerektorinnen und Vizerektoren.
-(4) Eine Vizerektorin oder ein Vizerektor kann vom Universitätsrat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder körperlicher oder geistiger Eignung oder wegen eines begründeten Vertrauensverlusts von der Funktion abberufen werden. Die Rektorin oder der Rektor kann die Abberufung einer Vizerektorin oder eines Vizerektors beim Universitätsrat anregen. Die Abberufung bedarf der Zweidrittelmehrheit aller Mitglieder des Universitätsrats, der Senat ist anzuhören. Mit der Wirksamkeit der Abberufung endet das Arbeitsverhältnis der Vizerektorin oder des Vizerektors zur Universität.
+(2) Die Vizerektorinnen und Vizerektoren sind vom Universitätsrat auf Vorschlag der Rektorin oder des Rektors und nach Anhörung des Senats für eine Funktionsperiode zu wählen, die jener der Rektorin oder des Rektors entspricht. Die Wiederwahl ist zulässig.
+(3) Scheidet die Rektorin oder der Rektor vor Ablauf der Funktionsperiode aus dem Amt aus oder ist zum Zeitpunkt des Ablaufes der Funktionsperiode noch keine neue Rektorin oder kein neuer Rektor gewählt, endet die Funktion der Vizerektorinnen und Vizerektoren mit dem Zeitpunkt des Amtsantritts der auf Vorschlag der neuen Rektorin oder des neuen Rektors gewählten Vizerektorinnen und Vizerektoren.
+(4) Eine Vizerektorin oder ein Vizerektor kann vom Universitätsrat wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung, wegen mangelnder gesundheitlicher Eignung oder wegen eines begründeten Vertrauensverlusts von der Funktion abberufen werden. Die Rektorin oder der Rektor kann die Abberufung einer Vizerektorin oder eines Vizerektors beim Universitätsrat anregen. Die Abberufung bedarf der Zweidrittelmehrheit aller Mitglieder des Universitätsrats, der Senat ist anzuhören. Mit der Wirksamkeit der Abberufung endet das Arbeitsverhältnis der Vizerektorin oder des Vizerektors zur Universität.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40033919","since":"2002-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40109712","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Senat**
 § 25. (1) Der Senat hat folgende Aufgaben:
-- 1. Erlassung und Änderung der Satzung;
+- 1. Erlassung und Änderung der Satzung auf Vorschlag des Rektorates;
 - 2. Zustimmung zu dem vom Rektorat erstellten Entwurf des Entwicklungsplans innerhalb von zwei Monaten; stimmt der Senat nicht fristgerecht zu, ist der Entwicklungsplan dennoch an den Universitätsrat weiterzuleiten;
 - 3. Zustimmung zu dem vom Rektorat beschlossenen Entwurf des Organisationsplans innerhalb von zwei Monaten; stimmt der Senat nicht fristgerecht zu, ist der Organisationsplan dennoch an den Universitätsrat weiterzuleiten;
-- 4. Änderung der Größe des Universitätsrats und Wahl von Mitgliedern des Universitätsrats (§ 21 Abs. 6 Z 1 und Abs. 7);
-- 5. Ausschreibung der Funktion der Rektorin oder des Rektors und Erstellung eines Dreiervorschlags für die Wahl der Rektorin oder des Rektors an den Universitätsrat;
+- 4. Änderung der Größe des Universitätsrats und Wahl von Mitgliedern des Universitätsrats (§ 21 Abs. 6 Z 1, Abs. 6a und Abs. 7);
+- 5. Zustimmung zur Ausschreibung für die Funktion der Rektorin oder des Rektors innerhalb von zwei Wochen ab Vorlage durch den Universitätsrat; verweigert der Senat innerhalb von zwei Wochen die Zustimmung, hat der Universitätsrat unverzüglich einen neuen Ausschreibungstext vorzulegen; stimmt der Senat neuerlich fristgerecht nicht zu, so geht die Zuständigkeit zur Ausschreibung auf die Bundesministerin oder den Bundesminister über. Trifft der Senat innerhalb von zwei Wochen keine Entscheidung, ist die Ausschreibung dennoch durchzuführen;
+- 5a. Erstellung eines Dreiervorschlages an den Universitätsrat für die Wahl der Rektorin oder des Rektors unter Berücksichtigung des Vorschlages der Findungskommission innerhalb von längstens vier Wochen ab Vorlage des Vorschlages. Weicht der Senat vom Vorschlag der Findungskommission ab, hat er dem Dreiervorschlag an den Universitätsrat eine schriftliche Begründung für seine Entscheidung anzuschließen. Bei der Erstellung des Dreiervorschlages ist das Diskriminierungsverbot gemäß dem Bundes-Gleichbehandlungsgesetz zu beachten;
 - 6. Stellungnahme zu den Vorschlägen der Rektorin oder des Rektors bezüglich der Vizerektorinnen und Vizerektoren (Anzahl, Beschäftigungsausmaß und Wahlvorschlag);
 - 7. Mitwirkung bei der Abberufung von Mitgliedern des Universitätsrats, der Rektorin oder des Rektors sowie von Vizerektorinnen und Vizerektoren;
 - 8. Mitwirkung an Habilitationsverfahren;
 - 9. Mitwirkung an Berufungsverfahren;
-- 10. Erlassung der Curricula für ordentliche Studien und Lehrgänge (§§ 56 und 57);
+- 10. Erlassung und Änderung der Curricula für ordentliche Studien und Lehrgänge (§§ 56 und 57) nach Maßgabe des § 22 Abs. 1 Z 12 und § 54 Abs. 10;
 - 11. Festlegung von akademischen Graden und Bezeichnungen für die Absolventinnen und Absolventen von Universitätslehrgängen;
 - 12. Entscheidungen in zweiter Instanz in Studienangelegenheiten;
 - 13. Festlegung der Kategorien für die Zweckwidmung der Studienbeiträge durch die Studierenden;
@@ -428,22 +478,36 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 - 16. Genehmigung der Durchführung von Beschlüssen der entscheidungsbefugten Kollegialorgane;
 - 17. Stellungnahme an das Rektorat vor der Zuordnung von Personen zu den einzelnen Organisationseinheiten durch das Rektorat;
 - 18. Einrichtung eines Arbeitskreises für Gleichbehandlungsfragen;
-- 19. Nominierung eines weiblichen und eines männlichen Mitglieds für die Schiedskommission;
-- 20. Entsendung eines Mitglieds für die Schlichtungskommission.
-(2) Der Senat besteht aus zwölf bis vierundzwanzig Mitgliedern. Die Anzahl der Mitglieder des ersten Senats ist vom Gründungskonvent (§ 120) festzulegen. Über eine Änderung der Größe des Senats entscheidet der Senat mit Zweidrittelmehrheit.
-(3) Dem Senat gehören Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren, der im § 94 Abs. 2 Z 2 genannten Gruppe, des allgemeinen Universitätspersonals und der Studierenden an. Die Anzahl der Vertreterinnen und Vertreter dieser Gruppen wird vom Universitätsrat bestimmt, wobei jedenfalls die in Abs. 4 Z 1 genannten Vertreterinnen und Vertreter die absolute Mehrheit haben und die in Abs. 4 Z 4 genannten Vertreterinnen und Vertreter 25 vH der Mitglieder des Senats stellen müssen.
+- 19. Nominierung eines weiblichen und eines männlichen Mitglieds für die Schiedskommission.
+- 20. (Anm.: aufgehoben durch BGBl. I Nr. 81/2009)
+(2) Der Senat besteht aus achtzehn oder sechsundzwanzig Mitgliedern. Über eine Änderung der Größe des Senats entscheidet der Senat mit Zweidrittelmehrheit.
+(3) Dem Senat gehören Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren einschließlich der Leiterinnen und Leiter von Organisationseinheiten mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst, die keine Universitätsprofessorinnen und Universitätsprofessoren sind, der im § 94 Abs. 2 Z 2 genannten Gruppe einschließlich der Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 3 Z 6, des allgemeinen Universitätspersonals und der Studierenden an.
+(3a) Die Anzahl der Vertreterinnen und Vertreter dieser Gruppen ist folgendermaßen festgelegt:
+- 1. gehören dem Senat achtzehn Mitglieder an:
+- - Neun Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren einschließlich der Leiterinnen und Leiter von Organisationseinheiten mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst, die keine Universitätsprofessorinnen und Universitätsprofessoren sind;
+- - Vier Vertreterinnen und Vertreter der Gruppe der Universitätsdozentinnen und Universitätsdozenten sowie der wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb einschließlich der Ärztinnen und Ärzte in Facharztausbildung;
+- - Vier Vertreterinnen und Vertreter der Studierenden;
+- - Eine Vertreterin oder ein Vertreter des allgemeinen Universitätspersonals.
+- 2. gehören dem Senat sechsundzwanzig Mitglieder an:
+- - Dreizehn Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren einschließlich der Leiterinnen und Leiter von Organisationseinheiten mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst, die keine Universitätsprofessorinnen und Universitätsprofessoren sind;
+- - Sechs Vertreterinnen und Vertreter der Gruppe der Universitätsdozentinnen und Universitätsdozenten sowie der wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb einschließlich der Ärztinnen und Ärzte in Facharztausbildung;
+- - Sechs Vertreterinnen und Vertreter der Studierenden;
+- - Eine Vertreterin oder ein Vertreter des allgemeinen Universitätspersonals.
 (4) Die Mitglieder und Ersatzmitglieder des Senats sind folgendermaßen zu bestellen:
-- 1. Die Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren sind von allen Universitätsprofessorinnen und Universitätsprofessoren (§ 97) zu wählen.
-- 2. Die Vertreterinnen und Vertreter der in § 94 Abs. 2 Z 2 genannten Gruppe sind von allen Universitätsdozentinnen und Universitätsdozenten (§ 122 Abs. 3) sowie den wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeitern im Forschungs-, Kunst- und Lehrbetrieb zu wählen. An den Universitäten gemäß § 6 Z 1 bis 15 muss den Gewählten zumindest eine Person mit Lehrbefugnis (venia docendi) angehören.
-- 3. Die Vertreterinnen und Vertreter des allgemeinen Universitätspersonals sind von allen Angehörigen des allgemeinen Universitätspersonals zu wählen.
-- 4. Die Vertreterinnen und Vertreter der Studierenden sind zu wählen.
-(5) Die Funktionsperiode des Senats beträgt drei Jahre.
+- 1. Die Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren sind von allen Universitätsprofessorinnen und Universitätsprofessoren (§ 97) und den Leiterinnen und Leitern von Organisationseinheiten mit Forschungs- und Lehraufgaben oder Aufgaben der Entwicklung und Erschließung der Künste und der Lehre der Kunst, die keine Universitätsprofessorinnen und Universitätsprofessoren sind, zu wählen.
+- 2. Die Vertreterinnen und Vertreter der im § 94 Abs. 2 Z 2 genannten Gruppe einschließlich der Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 3 Z 6 sind von allen Universitätsdozentinnen und Universitätsdozenten (§ 122 Abs. 3) sowie den wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeitern im Forschungs-, Kunst- und Lehrbetrieb einschließlich der Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 3 Z 6 zu wählen. An den Universitäten gemäß § 6 Z 1 bis 15 muss den Gewählten zumindest eine Person mit Lehrbefugnis (venia docendi) angehören.
+- 3. Die Vertreterinnen und Vertreter des allgemeinen Universitätspersonals sind von allen Angehörigen des allgemeinen Universitätspersonals mit Ausnahme der Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 3 Z 6 zu wählen.
+- 4. Die Vertreterinnen und Vertreter der Studierenden sind zu entsenden (§ 23 Abs. 1 des Hochschülerinnen- und Hochschülerschaftsgesetzes 1998 – HSG 1998, BGBl. I Nr. 22/1999).
+(4a) Bei der Erstellung der Wahlvorschläge für die zu wählenden Vertreterinnen und Vertreter der Gruppen gemäß Abs. 4 Z 1, 2 und 3 ist § 11 Abs. 2 Z 3 des Bundes-Gleichbehandlungsgesetzes sinngemäß anzuwenden. In die Wahlvorschläge für die zu wählenden Vertreterinnen und Vertreter der Gruppen gemäß Abs. 4 Z 1, 2 und 3 sind daher pro Gruppe mindestens 40 vH Frauen aufzunehmen. Sämtliche von der Wahlkommission zugelassenen Wahlvorschläge sind dem Arbeitskreis für Gleichbehandlungsfragen vorzulegen. Dieser hat binnen einer Woche zu entscheiden, ob der Wahlvorschlag einen ausreichenden Frauenanteil vorsieht. Entscheidet der Arbeitskreis für Gleichbehandlungsfragen, dass nicht ausreichend Frauen auf dem Wahlvorschlag enthalten sind, hat er die Einrede der Mangelhaftigkeit des Wahlvorschlages an die Schiedskommission zu erheben. Entscheidet die Schiedskommission, dass die Einrede zu Recht erhoben wurde, hat die Wahlkommission den Wahlvorschlag an die wahlwerbende Gruppe zur Verbesserung zurückzuweisen.
+(5) Die Funktionsperiode des Senats beträgt drei Jahre und beginnt mit dem 1. Oktober des betreffenden Jahres.
 (6) Der Senat ist beschlussfähig, wenn wenigstens die Hälfte der Mitglieder anwesend ist. Er entscheidet mit Stimmenmehrheit, sofern in diesem Bundesgesetz nicht anderes bestimmt ist.
 (7) Vom Senat können zur Beratung oder Entscheidung einzelner seiner Aufgaben Kollegialorgane eingerichtet werden.
+(7a) Bei der Zusammensetzung der vom Senat eingerichteten Kollegialorgane ist § 11 Abs. 2 Z 3 des Bundes-Gleichbehandlungsgesetzes sinngemäß anzuwenden. Den vom Senat eingerichteten Kollegialorganen haben daher mindestens 40 vH Frauen anzugehören. Bei Nichteinhaltung der erforderlichen Frauenquote kann der Arbeitskreis für Gleichbehandlungsfragen die Einrede der unrichtigen Zusammensetzung erheben.
 (8) Für folgende Angelegenheiten sind entscheidungsbefugte Kollegialorgane einzusetzen:
 - 1. Habilitationsverfahren (§ 103),
 - 2. Berufungsverfahren (§ 98),
 - 3. Studienangelegenheiten gemäß § 25 Abs. 1 Z 10.
+Für die Beschlussfassung über die Einsetzung eines Kollegialorgans gemäß Z 1 und 2 ist neben den sonstigen Beschusserfordernissen eine Mehrheit der anwesenden Mitglieder der Gruppe gemäß Abs. 4 Z 1 einschließlich der sonstigen Mitglieder des Senats mit venia docendi erforderlich.
 (9) Die Zahl der Mitglieder der Kollegialorgane gemäß Abs. 8 darf die Hälfte der Zahl der Senatsmitglieder nicht überschreiten. In den Kollegialorganen gemäß Abs. 8 Z 3 stellen die Studierenden mindestens ein Viertel der Mitglieder. Die Kollegialorgane gemäß Abs. 7 haben in ihrer Zusammensetzung der Relation der Vertreterinnen und Vertreter der einzelnen Gruppen im Senat zu entsprechen.
 (10) Die Kollegialorgane gemäß Abs. 7 und Abs. 8 Z 3 sind längstens für die Dauer der Funktionsperiode des Senats einzurichten. Diese Kollegialorgane sind an die Richtlinien des Senats gebunden und entscheiden in dessen Namen. Der Senat kann eine gemäß Abs. 7 erteilte Entscheidungsvollmacht jederzeit widerrufen. Die Beschlüsse der Kollegialorgane gemäß Abs. 7 und Abs. 8 Z 3 bedürfen der Genehmigung des Senats.
 (11) Bei der Festlegung der Kategorien für die Zweckwidmung der Studienbeiträge durch die Studierenden gemäß Abs. 1 Z 13 hat der Senat jedenfalls eine von den Vertreterinnen und Vertretern der Studierenden im Senat bestimmte Kategorie zu berücksichtigen.
@@ -488,20 +552,19 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (2) § 27 Abs. 4 und 5 gelten sinngemäß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40033923","since":"2002-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR40109746","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen für die Klinischen Bereiche der Medizinischen**
-**Universitäten**
+**Sonderbestimmungen für die Klinischen Bereiche der Medizinischen Universitäten**
 **Organisation**
 § 29. (1) Die Medizinischen Universitäten gemäß § 6 Z 4 bis 6 erfüllen ihre Forschungs- und Lehraufgaben im Klinischen Bereich auch im Zusammenwirken mit öffentlichen Krankenanstalten.
 (2) Die organisatorische Gliederung des Klinischen Bereichs der Medizinischen Universität und der Krankenanstalt sind aufeinander abzustimmen. Dabei sind auch jene Einrichtungen der Medizinischen Universität festzulegen, die zur Unterstützung der Lehr- und Forschungsaufgaben des Klinischen Bereichs erforderlich sind. Vor der Erstellung des Organisationsplans für den Klinischen Bereich hat das Rektorat daher das Einvernehmen mit dem Träger der Krankenanstalt herzustellen. Der Organisationsplan für den Klinischen Bereich bedarf der Zustimmung der Bundesministerin oder des Bundesministers.
 (3) Die Medizinische Universität ist berechtigt, sich an einer Gesellschaft zur Führung des Betriebs der Krankenanstalt zu beteiligen.
 (4) Die Medizinische Universität hat folgende Verpflichtungen:
 - 1. Sie hat ihre in ärztlicher oder zahnärztlicher Verwendung stehenden Arbeitnehmerinnen und Arbeitnehmer mit der Mitwirkung an der Erfüllung der Aufgaben der Organisationseinheiten des Klinischen Bereichs als Einrichtungen der Krankenanstalt zu beauftragen. Diese Mitwirkung ist dem Rechtsträger dieser Krankenanstalt und nicht der Universität zuzurechnen. Ein Arbeitsverhältnis zum Rechtsträger der Krankenanstalt wird dadurch nicht begründet.
-- 2. Sie hat die notwendigen Daten und Informationen aller Organisationseinheiten über die Erfordernisse von Forschung und Lehre zur Ermittlung und Abwicklung des Klinischen Mehraufwandes nach betriebswirtschaftlichen Kriterien zu erheben, zu dokumentieren und zu bewerten. Die Medizinische Universität hat ab 1. Jänner 2007 das Ergebnis ihrer Ermittlung der Leistung des Kostenersatzes gemäß § 55 des Krankenanstaltengesetzes zu Grunde zu legen, sofern nicht in einer Verordnung gemäß § 56 des Krankenanstaltengesetzes oder in einer Vereinbarung gemäß Abs. 5 eine andere Regelung getroffen wird.
-- 3. Sie hat eine mittelfristige Planung für sämtliche Anlagen zu erstellen, die ganz oder teilweise dem Bedarf von Forschung und Lehre dienen und zu Mehrkosten im Sinne des § 55 Krankenanstaltengesetz führen. Diese Planung sowie Neuanschaffungen sind nach Maßgabe des Bedarfs für Forschung und Lehre unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie in Abstimmung mit den sonstigen Einrichtungen und Anschaffungen der Krankenanstalt vorzunehmen.
-(5) Die Medizinische Universität hat mit dem Rechtsträger der Krankenanstalt nach Zustimmung der Bundesministerin oder des Bundesministers unter Bedachtnahme auf die Leistungsvereinbarung gemäß § 13 eine Vereinbarung über die Zusammenarbeit beim Betrieb der einzelnen zum Klinischen Bereich der Medizinischen Universität gehörenden und gleichzeitig einen Teil der öffentlichen Krankenanstalt bildenden Organisationseinheiten zu treffen, die auch die wechselseitigen Leistungen und deren Bewertung enthält.
+- 2. Sie hat die notwendigen Daten und Informationen aller Organisationseinheiten über die Erfordernisse von Forschung und Lehre zur Ermittlung und Abwicklung des Klinischen Mehraufwandes nach betriebswirtschaftlichen Kriterien zu erheben, zu dokumentieren und zu bewerten. Die Medizinische Universität hat ab 1. Jänner 2007 das Ergebnis ihrer Ermittlung der Leistung des Kostenersatzes gemäß § 55 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zu Grunde zu legen, sofern nicht in einer Verordnung gemäß § 56 KAKuG oder in einer Vereinbarung gemäß Abs. 5 eine andere Regelung getroffen wird.
+- 3. Sie hat eine mittelfristige Planung für sämtliche Anlagen zu erstellen, die ganz oder teilweise dem Bedarf von Forschung und Lehre dienen und zu Mehrkosten im Sinne des § 55 KAKuG führen. Diese Planung sowie Neuanschaffungen sind nach Maßgabe des Bedarfs für Forschung und Lehre unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie in Abstimmung mit den sonstigen Einrichtungen und Anschaffungen der Krankenanstalt vorzunehmen.
+(5) Die Medizinische Universität hat mit dem Rechtsträger der Krankenanstalt nach Zustimmung der Bundesministerin oder des Bundesministers unter Bedachtnahme auf die Leistungsvereinbarung gemäß § 13 eine Vereinbarung über die Zusammenarbeit beim Betrieb der einzelnen zum Klinischen Bereich der Medizinischen Universität gehörenden und gleichzeitig einen Teil der öffentlichen Krankenanstalt bildenden Organisationseinheiten zu treffen, die auch die wechselseitigen Leistungen und deren Bewertung enthält. In dieser Vereinbarung über die Zusammenarbeit ist auch festzulegen, dass Universitätsangehörige gemäß § 94 Abs. 1 Z 4 in ärztlicher oder zahnärztlicher Verwendung, die mit der Mitwirkung an der Erfüllung der Aufgaben der Organisationseinheiten des Klinischen Bereichs als Einrichtungen der Krankenanstalt beauftragt sind, in einem Durchrechnungszeitraum von 26 Wochen mindestens 30 vH der Normalarbeitszeit dieser Universitätsangehörigen, bezogen auf die jeweilige Organisationseinheit, für universitäre Lehre und Forschung verwenden.
 (6) Den Organisationseinheiten einer Medizinischen Universität können gegen Ersatz der Kosten auch Aufgaben des öffentlichen Gesundheitswesens übertragen werden.
 (7) Die Leiterin oder der Leiter der Universitätsklinik für Zahn-, Mund- und Kieferheilkunde der Medizinischen Universität Wien ist berechtigt, im Namen der Medizinischen Universität Wien Verträge über die Erbringung zahnärztlicher Leistungen abzuschließen.
 (8) Die Wahrnehmung der Aufgaben im Rahmen einer öffentlichen Krankenanstalt und der allfälligen Aufgaben im Rahmen des Gesundheitswesens ist von der autonomen Besorgung durch die Universität ausgenommen (§ 61 Abs. 3 UOG 1993).
@@ -523,13 +586,6 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (2) Die Organisationseinheiten einer Medizinischen Universität, in denen im Rahmen einer Krankenanstalt neben Forschungs- und Lehraufgaben auch ärztliche oder zahnärztliche Leistungen unmittelbar am Menschen erbracht werden, führen die Bezeichnung “Universitätsklinik”.
 (3) Die Organisationseinheiten einer Medizinischen Universität, in denen im Rahmen einer Krankenanstalt neben Forschungs- und Lehraufgaben auch ärztliche Leistungen mittelbar für den Menschen erbracht werden, führen die Bezeichnung “Klinisches Institut”.
 (4) Die Universitätskliniken und Klinischen Institute können in “Klinische Abteilungen” gegliedert werden. In diesem Fall obliegt der Leiterin oder dem Leiter der Klinischen Abteilung die Verantwortung für die zu erfüllenden ärztlichen Aufgaben gemäß § 7a Abs. 1 KAKuG.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40054379","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
-
-**Leitungsfunktionen im Klinischen Bereich**
-§ 32. (1) Zur Leiterin oder zum Leiter einer Organisationseinheit oder einer Klinischen Abteilung einer Medizinischen Universität, die gleichzeitig die Funktion einer Krankenabteilung oder einer gleichzuwertenden Einrichtung einer öffentlichen Krankenanstalt (§ 7 Abs. 4 und § 7a Krankenanstaltengesetz) hat, darf nur eine Universitätsprofessorin oder ein Universitätsprofessor mit einschlägiger Facharzt- oder Zahnarztqualifikation bestellt werden. Zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters darf nur eine Universitätsangehörige oder ein Universitätsangehöriger mit entsprechender Qualifikation als Fachärztin oder Facharzt oder als Zahnärztin oder Zahnarzt bestellt werden. Vor der Bestellung ist dem Rechtsträger der Krankenanstalt Gelegenheit zur Stellungnahme zu geben.
-(2) Die Bestellung zur Leiterin oder zum Leiter sowie zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters einer im Abs. 1 genannten Organisationseinheit oder einer Klinischen Abteilung hat zunächst zeitlich befristet zu erfolgen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40109717","since":"2009-08-19","amended_by":"BGBl. I Nr. 81/2009"} -->
@@ -612,39 +668,50 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 41. Alle Organe der Universität haben darauf hinzuwirken, dass in allen universitären Arbeitsbereichen ein ausgewogenes Zahlenverhältnis zwischen den an der Universität tätigen Frauen und Männern erreicht wird. Die Erreichung dieses Ziels ist durch geeignete Maßnahmen, insbesondere durch die Erlassung und Umsetzung eines Frauenförderungsplans, anzustreben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40033936","since":"2002-10-01"} -->
+<!-- {"label":"§ 42","id":"NOR40109718","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Arbeitskreis für Gleichbehandlungsfragen**
-§ 42. (1) An jeder Universität ist vom Senat ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Universitätsorgane auf Grund des Geschlechts entgegenzuwirken und die Angehörigen und Organe der Universität in Fragen der Gleichstellung von Frauen und Männern sowie der Frauenförderung zu beraten und zu unterstützen.
+§ 42. (1) An jeder Universität ist vom Senat ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Universitätsorgane auf Grund des Geschlechts sowie auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung entgegenzuwirken und die Angehörigen und Organe der Universität in diesen Angelegenheiten zu beraten und zu unterstützen.
 (2) Die Anzahl der Mitglieder des Arbeitskreises für Gleichbehandlungsfragen sowie deren Funktionsdauer ist in der Satzung festzulegen. Die im Senat vertretenen Gruppen von Universitätsangehörigen sind berechtigt, Mitglieder in einem in der Satzung festgelegten Verhältnis in den Arbeitskreis zu entsenden. Aus dem Kreis der Mitglieder des Arbeitskreises ist eine Vorsitzende oder ein Vorsitzender zu wählen.
-(3) Die Mitglieder des Arbeitskreises für Gleichbehandlungsfragen sind bei der Ausübung ihrer Funktion an keine Weisungen oder Aufträge gebunden (§ 13 Abs. 2 UOG 1993 in Verbindung mit § 40 Abs. 7 UOG 1993, § 14 Abs. 2 in Verbindung mit § 40 Abs. 7 KUOG). Sie dürfen bei der Ausübung ihrer Befugnisse nicht behindert und wegen dieser Tätigkeit in ihrem beruflichen Fortkommen nicht benachteiligt werden.
+(3) Die Mitglieder des Arbeitskreises für Gleichbehandlungsfragen sind bei der Ausübung ihrer Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c B-VG). Sie dürfen bei der Ausübung ihrer Befugnisse nicht behindert und wegen dieser Tätigkeit in ihrem beruflichen Fortkommen nicht benachteiligt werden.
 (4) Den Mitgliedern des Arbeitskreises ist vom Rektorat in allen inneruniversitären Angelegenheiten Auskunft zu erteilen sowie Einsicht in die Geschäftsstücke, Unterlagen und in die automationsunterstützt aufgezeichneten Daten über das Personal der Universität zu geben, deren Kenntnis zur Erfüllung der Aufgaben des Arbeitskreises erforderlich ist. Auf Verlangen ist die Herstellung von Fotokopien dieser Unterlagen zu gestatten. Einsicht in die Personalakten ist nur mit Genehmigung der Betroffenen zulässig.
 (5) Werden vom Arbeitskreis für Gleichbehandlungsfragen zur Vorbereitung seiner Beschlüsse Gutachten und Stellungnahmen facheinschlägiger Expertinnen oder Experten sowie Auskünfte eingeholt, dürfen diesen Expertinnen oder Experten die dafür erforderlichen Unterlagen zur Verfügung gestellt werden. Diese Expertinnen oder Experten sind zur Verschwiegenheit verpflichtet.
 (6) Dem Arbeitskreis für Gleichbehandlungsfragen sind insbesondere unverzüglich zur Kenntnis zu bringen:
-- 1. alle Ausschreibungstexte für die Besetzung von Stellen und Funktionen;
+- 1. alle Ausschreibungstexte für die Besetzung von Stellen und Funktionen vor erfolgter Ausschreibung. Der Arbeitskreis hat das Recht, innerhalb von zwei Wochen ab Zustellung zur Ausschreibung Stellung zu nehmen;
 - 2. die Liste der eingelangten Bewerbungen;
 - 3. die Liste der zu Aufnahmegesprächen eingeladenen Bewerberinnen und Bewerber.
 (7) Das Rektorat hat gleichzeitig mit der Information des zuständigen Betriebsrats den Arbeitskreis für Gleichbehandlungsfragen darüber in Kenntnis zu setzen, mit welcher Bewerberin oder mit welchem Bewerber ein Arbeitsvertrag abgeschlossen werden soll. Arbeitsverträge, die ohne vorherige Verständigung des Arbeitskreises oder vor Ablauf der Frist gemäß Abs. 8 abgeschlossen werden, sind unwirksam.
-(8) Hat der Arbeitskreis für Gleichbehandlungsfragen Grund zur Annahme, dass die Entscheidung eines Universitätsorgans eine Diskriminierung von Personen auf Grund ihres Geschlechts darstellt, ist er berechtigt, innerhalb von zwei Wochen die Schiedskommission anzurufen.
-(9) Betrifft die Beschwerde des Arbeitskreises für Gleichbehandlungsfragen eine Entscheidung über die Begründung, eine wesentliche Veränderung oder die Beendigung eines Arbeits- oder Ausbildungsverhältnisses, ist die Vollziehung der Entscheidung des Universitätsorgans bis zur Entscheidung der Schiedskommission unzulässig.
+(8) Hat der Arbeitskreis für Gleichbehandlungsfragen Grund zur Annahme, dass die Entscheidung eines Universitätsorgans eine Diskriminierung von Personen auf Grund ihres Geschlechts oder auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung darstellt, ist er berechtigt, innerhalb von drei Wochen die Schiedskommission anzurufen.
+(8a) Das jeweilige Kollegialorgan hat den Arbeitskreis für Gleichbehandlungsfragen unverzüglich über seine Zusammensetzung zu informieren. Ist der Frauenanteil von mindestens 40 vH im Kollegialorgan nicht ausreichend gewahrt, so kann der Arbeitskreis für Gleichbehandlungsfragen binnen vier Wochen die Einrede der unrichtigen Zusammensetzung an die Schiedskommission erheben. Ist das Kollegialorgan unrichtig zusammengesetzt, sind dessen Beschlüsse ab dem Zeitpunkt der Einrede nichtig. Erhebt der Arbeitskreis für Gleichbehandlungsfragen nicht fristgerecht die Einrede der unrichtigen Zusammensetzung des Kollegialorgans, ist das Kollegialorgan insofern richtig zusammengesetzt.
+(8b) Die Findungskommission und der Senat haben dem Arbeitskreis für Gleichbehandlungsfragen ihren jeweiligen Vorschlag für die Bestellung der Rektorin oder des Rektors vorzulegen. Liegt der Verdacht der Diskriminierung auf Grund des Geschlechts einer Bewerberin vor, so hat der Arbeitskreis für Gleichbehandlungsfragen binnen einer Woche Beschwerde an die Schiedskommission zu erheben.
+(8c) Die Wahlkommission für die Wahl des Senates hat dem Arbeitskreis für Gleichbehandlungsfragen sämtliche zugelassenen Wahlvorschläge vorzulegen. Entscheidet der Arbeitskreis für Gleichbehandlungsfragen, dass der Frauenanteil von mindestens 40 vH auf dem Wahlvorschlag nicht ausreichend gewahrt ist, hat er die Einrede der Mangelhaftigkeit des Wahlvorschlages an die Schiedskommission zu erheben. Entscheidet die Schiedskommission, dass die Einrede zu Recht erhoben wurde, hat die Wahlkommission den Wahlvorschlag an die wahlwerbende Gruppe zur Verbesserung zurückzuweisen.
+(8d) Der Arbeitskreis für Gleichbehandlungsfragen hat unverzüglich an die Bundesministerin oder den Bundesminister zu berichten, wenn er
+- 1. Einrede wegen unrichtiger Zusammensetzung eines Kollegialorgans an die Schiedskommission gemäß Abs. 8a erhebt oder
+- 2. Beschwerde an die Schiedskommission wegen Diskriminierung im Zusammenhang mit der Wahl der Rektorin oder des Rektors gemäß Abs. 8b erhebt oder
+- 3. Einrede wegen Mangelhaftigkeit des Wahlvorschlages an die Schiedskommission gemäß Abs. 8c erhebt.
+(8e) Der Universitätsrat hat in seinen jährlichen Bericht gemäß § 21 Abs. 2 Z 13 einen Bericht über die Maßnahmen des Arbeitskreises für Gleichbehandlungsfragen im Zusammenhang mit der geschlechtergerechten Zusammensetzung der universitären Kollegialorgane (sinngemäße Anwendung des § 11 Abs. 2 Z 3 des Bundes-Gleichbehandlungsgesetzes), sowie gegebenenfalls über die Maßnahmen der Universität zur Umsetzung dieser Bestimmung aufzunehmen.
+(8f) Die Bundesministerin oder der Bundesminister hat in geeigneter Form auf der Homepage des Bundesministeriums für Wissenschaft und Forschung eine auf Grund der Berichte der Universitätsräte erstellte Darstellung der Umsetzung der geschlechtergerechten Zusammensetzung von Kollegialorganen an allen Universitäten zu veröffentlichen.
+(9) Erhebt der Arbeitskreis für Gleichbehandlungsfragen Beschwerde an die Schiedskommission, ist die Vollziehung der Entscheidung des Universitätsorgans bis zur Entscheidung der Schiedskommission unzulässig.
 (10) Dem Universitätsrat und dem Rektorat ist jährlich ein Tätigkeitsbericht des Arbeitskreises zu übermitteln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40033937","since":"2002-10-01"} -->
+<!-- {"label":"§ 43","id":"NOR40109719","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Schiedskommission**
 § 43. (1) An jeder Universität ist eine Schiedskommission einzurichten. Zu ihren Aufgaben zählen:
 - 1. die Vermittlung in Streitfällen von Angehörigen der Universität;
-- 2. die Entscheidung über Beschwerden des Arbeitskreises für Gleichbehandlungsfragen wegen einer Diskriminierung auf Grund des Geschlechts durch die Entscheidung eines Universitätsorgans.
+- 2. die Entscheidung über Beschwerden des Arbeitskreises für Gleichbehandlungsfragen wegen einer Diskriminierung auf Grund des Geschlechts oder auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung durch die Entscheidung eines Universitätsorgans;
+- 3. Entscheidung über Einreden der unrichtigen Zusammensetzung des Arbeitskreises für Gleichbehandlungsfragen binnen vier Wochen;
+- 4. Entscheidung über Einreden der Mangelhaftigkeit des Wahlvorschlages des Arbeitskreises für Gleichbehandlungsfragen binnen 14 Tagen.
 (2) Angelegenheiten, die einem Rechtszug unterliegen, und Leistungsbeurteilungen sind von der Prüfung durch die Schiedskommission ausgenommen.
-(3) Die Schiedskommission hat bei der Erfüllung ihrer Aufgaben auf ein Einvernehmen zwischen den Beteiligten hinzuwirken.
+(3) Die Schiedskommission soll bei der Erfüllung ihrer Aufgaben möglichst auf ein Einvernehmen zwischen den Beteiligten hinwirken.
 (4) Alle Organe und Angehörigen der Universität sind verpflichtet, den Mitgliedern der Schiedskommission Auskünfte in der Sache zu erteilen und an Kontaktgesprächen teilzunehmen.
-(5) Kann kein Einvernehmen erzielt werden, hat die Schiedskommission in den Angelegenheiten gemäß Abs. 1 Z 2, welche die Entscheidung über die Begründung, eine wesentliche Veränderung oder die Beendigung eines Arbeits- oder Ausbildungsverhältnisses betreffen, innerhalb von vier Wochen mit Bescheid darüber abzusprechen, ob durch die beabsichtigte Entscheidung des Universitätsorgans eine Diskriminierung auf Grund des Geschlechts vorliegt.
-(6) Bejaht die Schiedskommission in den Fällen des Abs. 1 Z 2 das Vorliegen einer Diskriminierung auf Grund des Geschlechts, hat das Universitätsorgan eine neue Personalentscheidung unter Beachtung der Rechtsauffassung der Schiedskommission zu treffen.
+(5) Die Schiedskommission hat in den Angelegenheiten gemäß Abs. 1 Z 2 innerhalb von drei Monaten mit Bescheid darüber abzusprechen, ob durch die Entscheidung des Universitätsorgans eine Diskriminierung auf Grund des Geschlechts, auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung vorliegt. Betrifft die Beschwerde den Vorschlag der Findungskommission oder den Vorschlag des Senates zur Bestellung der Rektorin oder des Rektors, so hat die Schiedskommission binnen 14 Tagen zu entscheiden.
+(6) Bejaht die Schiedskommission in den Fällen des Abs. 1 Z 2 das Vorliegen einer Diskriminierung auf Grund des Geschlechts, auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, hat das Universitätsorgan eine neue Personalentscheidung unter Beachtung der Rechtsauffassung der Schiedskommission zu treffen. Betrifft die Diskriminierung den Vorschlag der Findungskommission oder des Senates zur Bestellung der Rektorin oder des Rektors, ist der Vorschlag an die Findungskommission oder den Senat zurückzustellen. Die Findungskommission und der Senat sind in diesem Fall verpflichtet, den der Rechtsanschauung der Schiedskommission entsprechenden Rechtszustand unverzüglich herzustellen.
 (7) Gegen den Bescheid der Schiedskommission ist kein ordentliches Rechtsmittel zulässig. Der Arbeitskreis für Gleichbehandlungsfragen und das betroffene Universitätsorgan haben das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
 (8) Arbeitsverträge, die von der Rektorin oder vom Rektor während eines anhängigen Verfahrens vor der Schiedskommission oder trotz eines negativen Bescheids der Schiedskommission abgeschlossen werden, sind unwirksam.
-(9) Die Schiedskommission besteht aus sechs Mitgliedern, die keine Angehörigen der betreffenden Universität sein müssen. Je ein männliches und ein weibliches Mitglied sind vom Senat, vom Universitätsrat und vom Arbeitskreis für Gleichbehandlungsfragen für eine Funktionsperiode von zwei Jahren zu nominieren. Zwei der Mitglieder müssen rechtskundig sein.
-(10) Die Mitglieder der Schiedskommission sind bei der Ausübung dieser Funktion an keine Weisungen oder Aufträge gebunden (§ 13 Abs. 2 UOG 1993 und § 14 Abs. 2 KUOG).
+(9) Die Schiedskommission besteht aus sechs Mitgliedern, die keine Angehörigen der betreffenden Universität sein müssen. Je ein männliches und ein weibliches Mitglied sind vom Senat, vom Universitätsrat und vom Arbeitskreis für Gleichbehandlungsfragen für eine Funktionsperiode von zwei Jahren zu nominieren. Zwei der Mitglieder müssen rechtskundig sein. Vom Senat, vom Universitätsrat und vom Arbeitskreis für Gleichbehandlungsfragen ist jeweils ein Ersatzmitglied zu nominieren.
+(10) Die Mitglieder der Schiedskommission sind bei der Ausübung dieser Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c B-VG).
 (11) Die Schiedskommission entscheidet mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
 (12) Dem Universitätsrat und dem Rektorat ist jährlich ein Tätigkeitsbericht der Schiedskommission zu übermitteln.
 
@@ -655,24 +722,24 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 44. Auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis zur Universität oder um Aufnahme als Studierende ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, mit Ausnahme des vierten und fünften Abschnitts des dritten Teils und des § 50 mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2 B-GBG) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß § 10 Abs. 1 B-GBG trifft. Das Recht zur Erstellung eines Vorschlags für den Frauenförderungsplan (§ 41 Abs. 1 B-GBG) steht dem Arbeitskreis für Gleichbehandlungsfragen zu.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40033939","since":"2002-10-01"} -->
+<!-- {"label":"§ 45","id":"NOR40109720","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **4. Abschnitt**
 **Verfahren**
 **Aufsicht**
-§ 45. (1) Die Universitäten unterliegen der Aufsicht des Bundes. Diese umfasst die Einhaltung der Gesetze und Verordnungen einschließlich der Satzung (Rechtsaufsicht).
+§ 45. (1) Die Universitäten, die von ihnen gemäß § 10 gegründeten Gesellschaften, Stiftungen und Vereine sowie jene Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, unterliegen der Aufsicht des Bundes. Diese umfasst die Einhaltung der Gesetze und Verordnungen einschließlich der Satzung (Rechtsaufsicht).
 (2) Die zuständigen Organe der Universität haben der Bundesministerin oder dem Bundesminister im Wege des Universitätsrats auf Verlangen unverzüglich alle zur Erfüllung ihrer oder seiner Aufgaben erforderlichen Auskünfte zu erteilen und alle erforderlichen Unterlagen zu übermitteln.
-(3) Die Bundesministerin oder der Bundesminister hat mit Bescheid Entscheidungen von Universitätsorganen aufzuheben, wenn die betreffende Entscheidung im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung steht. Im Falle einer Verletzung von Verfahrensvorschriften hat eine Aufhebung nur dann zu erfolgen, wenn das Organ bei deren Einhaltung zu einem anderen Ergebnis hätte kommen können.
+(3) Die Bundesministerin oder der Bundesminister hat mit Verordnung Verordnungen und mit Bescheid Entscheidungen von Universitätsorganen aufzuheben, wenn die betreffende Verordnung oder Entscheidung im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung stehen. Im Falle einer Verletzung von Verfahrensvorschriften hat eine Aufhebung nur dann zu erfolgen, wenn das Organ bei deren Einhaltung zu einem anderen Ergebnis hätte kommen können.
 (4) Die Bundesministerin oder der Bundesminister hat mit Bescheid Wahlen, die im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung stehen, aufzuheben.
-(5) Ab der formellen Einleitung eines aufsichtsbehördlichen Verfahrens durch das aufsichtsführende Organ ist die Durchführung der diesem Verfahren zu Grunde liegenden Beschlüsse bis zum Abschluss des Verfahrens unzulässig. Ein in diesem Zeitraum oder nach der aufsichtsbehördlichen Aufhebung des betreffenden Beschlusses dennoch ergangener Bescheid leidet an einem gemäß § 68 Abs. 4 Z 4 AVG mit Nichtigkeit bedrohten Fehler.
+(5) Ab der formellen Einleitung eines aufsichtsbehördlichen Verfahrens durch das aufsichtsführende Organ ist die Durchführung der diesem Verfahren zu Grunde liegenden Beschlüsse bis zum Abschluss des Verfahrens unzulässig. Ein in diesem Zeitraum oder nach der aufsichtsbehördlichen Aufhebung des betreffenden Beschlusses dennoch ergangener Bescheid leidet an einem gemäß § 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, mit Nichtigkeit bedrohten Fehler. Hebt die Bundesministerin oder der Bundesminister eine Entscheidung eines Universitätsorganes mit Bescheid auf, so enden Arbeitsverhältnisse, die auf der aufgehobenen Entscheidung beruhen, mit Eintritt der Rechtskraft des Bescheides.
 (6) Die Universitätsorgane sind im Fall der Abs. 3 und 4 verpflichtet, den der Rechtsanschauung der Bundesministerin oder des Bundesministers entsprechenden Rechtszustand unverzüglich herzustellen.
 (7) Im aufsichtsbehördlichen Verfahren haben die Universitätsorgane Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40033940","since":"2002-10-01"} -->
+<!-- {"label":"§ 46","id":"NOR40109721","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Verfahren in behördlichen Angelegenheiten**
-§ 46. (1) Die Universitätsorgane haben in allen behördlichen Angelegenheiten das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, anzuwenden.
+§ 46. (1) Die Universitätsorgane haben in allen behördlichen Angelegenheiten das AVG anzuwenden. § 73 Abs. 2 AVG gilt mit der Maßgabe, dass die Bundesministerin oder der Bundesminister nicht sachlich in Betracht kommende Oberbehörde ist.
 (2) In Studienangelegenheiten endet der administrative Instanzenzug in behördlichen Verfahren beim Senat.
 (3) In Studienangelegenheiten sind auch die Organe der gesetzlichen Vertretung der Studierenden zur Einbringung von Rechtsmitteln berechtigt, sofern die betroffenen Studierenden nicht ausdrücklich die Zustimmung verweigern.
 
@@ -691,10 +758,10 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 48. Die Mitglieder von Kollegialorganen und andere Universitätsorgane sind zur Amtsverschwiegenheit verpflichtet (Art. 20 Abs. 3 B-VG).
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40033943","since":"2002-10-01"} -->
+<!-- {"label":"§ 49","id":"NOR40109722","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Haftung**
-§ 49. (1) Die Universität kann für sich Rechte und Pflichten begründen. Für Verbindlichkeiten, die daraus entstehen, trifft den Bund keine Haftung.
+§ 49. (1) Die Universität kann für sich Rechte und Pflichten begründen. Für Verbindlichkeiten, die daraus entstehen, trifft den Bund keine Haftung. Die Rechte und Pflichten für die Obsorge für die ordnungsgemäße Instandhaltung, Instandsetzung und Abwendung von Schäden ergeben sich aus den einschlägigen gesetzlichen Bestimmungen, sofern im Mietvertrag nichts anderes geregelt ist. Insbesondere ist hier auf §§ 1319 und 1319a des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, zu verweisen.
 (2) Für den von Organen oder Arbeitnehmerinnen oder Arbeitnehmern der Universität oder von anderen Personen im Auftrag der Universität auf Grund dieses Bundesgesetzes in Wahrnehmung der hoheitlichen Aufgaben wem immer schuldhaft zugefügten Schaden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes, BGBl. Nr. 20/1949. Der Bund hat in diesem Fall derjenigen oder demjenigen, die oder den sie für den Rückersatzanspruch für haftbar erachtet, den Streit zu verkünden (§ 21 Zivilprozessordnung, RGBl. Nr. 113/1895). Diese oder dieser kann dem Rechtsstreit als Nebenintervenientin oder Nebenintervenient beitreten (§ 17 Zivilprozessordnung). Die Universität und diejenige oder derjenige, die oder der den Schaden zugefügt hat, haften der oder dem Geschädigten nicht.
 (3) Hat der Bund der oder dem Geschädigten gemäß Abs. 2 den Schaden ersetzt, ist er berechtigt, nach Maßgabe der §§ 3, 5 und 6 Abs. 2 des Amtshaftungsgesetzes von derjenigen oder demjenigen, die oder den sie für den Rückersatzanspruch für haftbar erachtet, Rückersatz zu fordern. In diesem Verfahren sind die zum Rückersatz herangezogenen Personen von der Verschwiegenheitspflicht befreit.
 (4) Für die von Organen oder Arbeitnehmerinnen oder Arbeitnehmern der Universität oder von anderen Personen im Auftrag der Universität in Wahrnehmung der hoheitlichen Aufgaben dem Bund schuldhaft unmittelbar zugefügten Schäden haften diese Organe dem Bund nach den Bestimmungen des Organhaftpflichtgesetzes, BGBl. Nr. 181/1967, mit der Maßgabe, dass die zur Haftung herangezogenen Personen von der Verschwiegenheitspflicht befreit sind.
@@ -706,7 +773,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 50. Die Universität sowie Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, sind berechtigt, sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40078053","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 51","id":"NOR40109723","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **II. Teil**
 **Studienrecht**
@@ -717,18 +784,16 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (2) Im Geltungsbereich dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
 - 1. Anerkannte postsekundäre Bildungseinrichtungen sind die Bildungseinrichtungen, die Studien im Ausmaß von mindestens sechs Semestern durchführen, bei denen die Zulassung die allgemeine Universitätsreife im Sinne dieses Bundesgesetzes oder bei künstlerischen Studien den Nachweis der künstlerischen Eignung voraussetzt und die auf Grund der Rechtsvorschriften des Staates, in dem sie ihren Sitz haben, als Bildungseinrichtungen im Sinne dieser Begriffsbestimmung anerkannt sind.
 - 2. Ordentliche Studien sind die Diplomstudien, die Bachelorstudien, die Masterstudien und die Doktoratsstudien.
-- 3. Diplomstudien sind die ordentlichen Studien, die sowohl der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern, als auch deren Vertiefung und Ergänzung dienen. Diese Studien erfüllen die Anforderungen der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen, Amtsblatt Nr. L 019 vom 24. Jänner 1989.
-- 4. Bachelorstudien sind die ordentlichen Studien, die der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten dienen, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern. Diese Studien erfüllen die Anforderungen der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen.
-- 5. Masterstudien sind die ordentlichen Studien, die der Vertiefung und Ergänzung der wissenschaftlichen und künstlerischen Berufsvorbildung auf der Grundlage von Bachelorstudien dienen.
+- 3. Diplomstudien sind die ordentlichen Studien, die sowohl der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern, als auch deren Vertiefung und Ergänzung dienen. Diese Studien erfüllen die Anforderungen des Art. 11 lit. e der Richtlinie über die Anerkennung von Berufsqualifikationen, 2005/36/EG.
+- 4. Bachelorstudien sind die ordentlichen Studien, die der wissenschaftlichen und künstlerischen Berufsvorbildung und der Qualifizierung für berufliche Tätigkeiten dienen, welche die Anwendung wissenschaftlicher und künstlerischer Erkenntnisse und Methoden erfordern. Diese Studien erfüllen die Anforderungen des Art. 11 lit. d der Richtlinie über die Anerkennung von Berufsqualifikationen, 2005/36/EG. Sie sind nicht in Studienabschnitte gegliedert.
+- 5. Masterstudien sind die ordentlichen Studien, die der Vertiefung und Ergänzung der wissenschaftlichen und künstlerischen Berufsvorbildung auf der Grundlage von Bachelorstudien dienen. Diese Studien erfüllen die Anforderungen des Art. 11 lit. e der Richtlinie über die Anerkennung von Berufsqualifikationen, 2005/36/EG. Sie sind nicht in Studienabschnitte gegliedert.
 - 6. Studieneingangsphase ist das Angebot von Lehrveranstaltungen aus den das jeweilige Diplom- oder Bachelorstudium besonders kennzeichnenden Fächern, das der Information und der Orientierung der Studienanfängerinnen und Studienanfänger dient.
 - 7. Bachelorarbeiten sind die im Bachelorstudium anzufertigenden eigenständigen schriftlichen Arbeiten, die im Rahmen von Lehrveranstaltungen abzufassen sind.
 - 8. Diplom- und Masterarbeiten sind die wissenschaftlichen Arbeiten in den Diplom- und Masterstudien, die dem Nachweis der Befähigung dienen, wissenschaftliche Themen selbstständig sowie inhaltlich und methodisch vertretbar zu bearbeiten.
 - 9. Künstlerische Diplom- und Masterarbeiten sind künstlerische Arbeiten, die dem Nachweis der Befähigung dienen, im Hinblick auf das Studienziel des Studiums selbstständig und wissenschaftlich fundiert künstlerisch arbeiten zu können.
-- 10. Bachelorgrade sind die akademischen Grade, die nach dem Abschluss der Bachelorstudien verliehen werden. Sie lauten „Bachelor ...“, abgekürzt „B ...“, mit einem im Curriculum festzulegenden Zusatz.
-- 11. Mastergrade sind die akademischen Grade, die nach dem Abschluss der Masterstudien verliehen werden. Sie lauten:
-„Master…“ mit einem im Curriculum festzulegenden Zusatz, wobei auch eine Abkürzung festzulegen ist, oder Diplom-Ingenieurin/Diplom-Ingenieur, abgekürzt „Dipl.-Ing.“
-oder „DI“.
-- 12. Doktoratsstudien sind die ordentlichen Studien, die der Weiterentwicklung der Befähigung zu selbstständiger wissenschaftlicher Arbeit sowie der Heranbildung und Förderung des wissenschaftlichen Nachwuchses auf der Grundlage von Diplom- und Masterstudien dienen.
+- 10. Bachelorgrade sind die akademischen Grade, die nach dem Abschluss der Bachelorstudien verliehen werden. Sie lauten ‚Bachelor’ mit einem im Curriculum festzulegenden Zusatz, wobei auch eine Abkürzung festzulegen ist. Für den Abschluss des Human- oder Zahnmedizinischen Bachelorstudiums ist kein akademischer Grad zu verleihen.
+- 11. Mastergrade sind die akademischen Grade, die nach dem Abschluss der Masterstudien verliehen werden. Sie lauten: „Master…“ mit einem im Curriculum festzulegenden Zusatz, wobei auch eine Abkürzung festzulegen ist, oder „Diplom-Ingenieurin/Diplom-Ingenieur“, abgekürzt „Dipl.-Ing.“ oder „DI“; für den Abschluss des Humanmedizinischen Masterstudiums kann der Mastergrad „Doctor medicinae universae“, abgekürzt „Dr. med. univ.“, für den Abschluss des Zahnmedizinischen Masterstudiums kann der Mastergrad „Doctor medicinae dentalis“, abgekürzt „Dr. med. dent.“ verliehen werden.
+- 12. Doktoratsstudien sind die ordentlichen Studien, die der Weiterentwicklung der Befähigung zu selbstständiger wissenschaftlicher Arbeit sowie der Heranbildung und Förderung des wissenschaftlichen Nachwuchses auf der Grundlage von Diplom- und Masterstudien dienen. Sie sind nicht in Studienabschnitte gegliedert.
 - 13. Dissertationen sind die wissenschaftlichen Arbeiten, die anders als die Diplom- und Masterarbeiten dem Nachweis der Befähigung zur selbstständigen Bewältigung wissenschaftlicher Fragestellungen dienen.
 - 14. Doktorgrade sind die akademischen Grade, die nach dem Abschluss der Doktoratsstudien verliehen werden. Sie lauten “Doktorin ...” oder “Doktor ...”, abgekürzt “Dr. ...”, mit einem im Curriculum festzulegenden Zusatz, oder „Doctor of Philosophy“, abgekürzt „PhD“.
 - 15. Ordentliche Studierende sind die Studierenden, die zu den ordentlichen Studien zugelassen sind.
@@ -743,10 +808,11 @@ oder „DI“.
 - 24. Curriculum ist die Verordnung, mit der das Qualifikationsprofil, der Inhalt und der Aufbau eines Studiums und die Prüfungsordnung festgelegt werden.
 - 25. Prüfungsordnung ist der Teil des Curriculums, der die Arten der Prüfungen, die Festlegung der Prüfungsmethode und nähere Bestimmungen für das Prüfungsverfahren enthält.
 - 26. Der Umfang der Studien mit Ausnahme der Doktoratsstudien ist im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. Februar 2000) in ECTS-Anrechnungspunkten anzugeben. Mit diesen Anrechnungspunkten ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Anrechnungspunkte zugeteilt werden.
-- 27. Doppeldiplom-Programme sind ordentliche Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten und einer oder mehreren ausländischen anerkannten postsekundären Bildungseinrichtungen gemeinsam durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Institutionen zu erbringen haben.
+- 27. Gemeinsame Studienprogramme sind ordentliche Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Erhaltern von Fachhochschul-Studiengängen, Privatuniversitäten oder Pädagogischen Hochschulen sowie ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Institutionen zu erbringen haben.
 - 28. Nostrifizierung ist die Anerkennung eines ausländischen Studienabschlusses als Abschluss eines inländischen ordentlichen Studiums.
+- 29. Qualifikationsprofil ist jener Teil des Curriculums, der beschreibt, welche wissenschaftlichen und beruflichen Qualifikationen die Studierenden durch die Absolvierung des betreffenden Studiums erwerben.
 (3) Studierende sind die nach den Bestimmungen dieses Bundesgesetzes durch das Rektorat zum Studium an der Universität zugelassenen Personen.
-(4) Das Recht, als Vertreterin oder als Vertreter der Studierenden in Kollegialorganen tätig zu werden, richtet sich nach dem Hochschülerschaftsgesetz 1998, BGBl. I Nr. 22/1999.
+(4) Das Recht, als Vertreterin oder als Vertreter der Studierenden in Kollegialorganen tätig zu werden, richtet sich nach dem Hochschülerinnen- und Hochschülerschaftsgesetz 1998, BGBl. I Nr. 22/1999.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40033946","since":"2004-01-01"} -->
@@ -762,7 +828,7 @@ oder „DI“.
 (2) Die Aufgliederung der vorgesehenen Unterrichtseinheiten auf unterrichtliche Betreuung und Selbststudium, das Lehrangebot und die vorgesehenen Lernmaterialien sind den Studierenden vor Beginn der Fernstudieneinheit in geeigneter Weise bekannt zu machen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40078057","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 54","id":"NOR40109724","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **2. Abschnitt**
 **Studien**
@@ -778,17 +844,19 @@ oder „DI“.
 - 8. Theologische Studien;
 - 9. Medizinische Studien;
 - 10. Lehramtsstudien.
-(2) Neu einzurichtende Studien dürfen grundsätzlich nur als Bachelor- und Masterstudien eingerichtet werden. Die am 31. Dezember 2003 in der Anlage 1 zum Universitäts-Studiengesetz
-(UniStG), BGBl. I Nr. 48/1997, genannten Studien dürfen als Diplomstudien neu eingerichtet werden. Lehramtsstudien und Humanmedizinische Studien sowie Zahnmedizinische Studien dürfen nur in Form von Diplomstudien angeboten werden. Für die Diplomstudien sind jeweils die in der Anlage 1 zum UniStG genannten akademischen Grade festzulegen.
-(3) Der Arbeitsaufwand für Bachelorstudien hat
-180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen.
+(2) Neu einzurichtende Studien dürfen grundsätzlich nur als Bachelor- und Masterstudien eingerichtet werden. Die am 31. Dezember 2003 in der Anlage 1 zum Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997, genannten Studien dürfen als Diplomstudien neu eingerichtet werden. Lehramtsstudien und Humanmedizinische Studien sowie Zahnmedizinische Studien dürfen nur in Form von Diplomstudien angeboten werden. Für die Diplomstudien sind jeweils die in der Anlage 1 zum UniStG genannten akademischen Grade festzulegen.
+(3) Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Bachelorstudium kann in Ausnahmefällen, wenn dies zur Erlangung der Beschäftigungsfähigkeit zwingend erforderlich ist und diese Studiendauer international vergleichbar ist, bis zu 240 ECTS-Anrechnungspunkte betragen. Zur Beschäftigungsfähigkeit ist die Vorlage eines nach international anerkannten wissenschaftlichen Kriterien erstellten Gutachtens erforderlich. In den Humanmedizinischen und Zahnmedizinischen Studien kann der Arbeitsaufwand für das Bachelor- und das Masterstudium insgesamt 360 ECTS-Anrechnungspunkte betragen. Die Berufsberechtigung für den Beruf der Ärztin oder des Arztes und der Zahnärztin oder des Zahnarztes bzw. für sonstige Gesundheitsberufe richtet sich ausschließlich nach den jeweiligen berufsrechtlichen Regelungen, insbesondere nach der Richtlinie des Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen vom 7. September 2005, 2005/36/EG.
+(3a) Die Curricula für Bachelorstudien haben ein Qualifikationsprofil (§ 51 Abs. 2 Z 29) zu enthalten. Bei der Gestaltung der Curricula für Bachelorstudien ist überdies sicherzustellen, dass Auslandsstudien ohne Verlust von Studienzeiten möglich sind.
 (4) Die Dauer von Doktoratsstudien beträgt mindestens drei Jahre. Das Studium darf als „Doctor of Philosophy“-Doktoratsstudium bezeichnet und der akademische Grad „Doctor of Philosophy“, abgekürzt „PhD“, verliehen werden.
-(5) Curricula sind vor der Beschlussfassung dem Rektorat und dem Universitätsrat, Curricula theologischer Studien auch den zuständigen kirchlichen Stellen zur Stellungnahme zuzuleiten.
+(5) Curricula und deren Änderungen sind vor der Beschlussfassung dem Rektorat und dem Universitätsrat, Curricula theologischer Studien auch den zuständigen kirchlichen Stellen zur Stellungnahme zuzuleiten. Curricula und deren Änderungen treten bei Veröffentlichung im Mitteilungsblatt vor dem 1. Juli mit dem 1. Oktober desselben Jahres in Kraft; bei Veröffentlichung nach dem 30. Juni treten sie mit 1. Oktober des nächsten Jahres in Kraft.
 (6) Für die pädagogische und fachdidaktische Ausbildung in Lehramtsstudien sind in den Curricula unbeschadet der schulpraktischen Ausbildung 20 bis 25 vH des gesamten Arbeitspensums für das jeweilige Unterrichtsfach vorzusehen.
 (7) Im Curriculum darf als Voraussetzung für die Anmeldung zu Lehrveranstaltungen, deren Verständnis besondere Vorkenntnisse erfordert, der Nachweis dieser Vorkenntnisse durch die positive Beurteilung bei einer oder mehreren Prüfungen oder in anderer zweckmäßiger Form festgelegt werden. Diese Festlegungen gelten auch für Studierende, die sich zu der betreffenden Lehrveranstaltung im Rahmen der Nutzung des Lehrangebotes oder eines individuellen Studiums anmelden.
 (8) Im Curriculum ist für Lehrveranstaltungen mit einer beschränkten Zahl von Teilnehmerinnen und Teilnehmern die Anzahl der möglichen Teilnehmerinnen und Teilnehmer sowie das Verfahren zur Vergabe der Plätze festzulegen. Dabei ist zu beachten, dass den bei einer Anmeldung zurückgestellten Studierenden daraus keine Verlängerung der Studienzeit erwächst. Im Bedarfsfall sind überdies Parallellehrveranstaltungen, allenfalls auch während der sonst lehrveranstaltungsfreien Zeit, anzubieten.
-(9) Studien dürfen auch gemeinsam mit anderen Universitäten durchgeführt werden.
-(10) Die Universitäten sind auch berechtigt, Doppeldiplom-Programme durchzuführen.
+(9) Studien dürfen auch gemeinsam mit anderen Universitäten sowie mit Privatuniversitäten gemäß § 3 des Universitäts-Akkreditierungsgesetzes, BGBl. I Nr. 168/1999, Erhaltern von Fachhochschul-Studiengängen gemäß § 2 des Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993, und Pädagogischen Hochschulen gemäß § 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durchgeführt werden. Bei Beteiligung von anderen als den in § 6 genannten Bildungseinrichtungen haben die beteiligten Bildungseinrichtungen eine Vereinbarung über die Durchführung, insbesondere die Zuständigkeiten (Zulassung, Ausstellung von Zeugnissen, Anerkennung von Prüfungen etc.) zu schließen. In dem von den beteiligten Bildungseinrichtungen gleichlautend zu erlassenden Curriculum ist die Zuordnung der Fächer oder Lehrveranstaltungen zu der jeweiligen Bildungseinrichtung ersichtlich zu machen. Gesetzliche Zuständigkeiten bleiben von dieser Bestimmung unberührt.
+(9a) Wenn die beteiligten Bildungseinrichtungen beschließen, ein Studium nicht mehr gemeinsam durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden des betroffenen Studiums der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
+(10) Die Universitäten sind auch berechtigt, gemeinsame Studienprogramme durchzuführen. Bei Vorliegen einer Vereinbarung gemäß § 51 Abs. 2 Z 27 hat der Senat im Sinne des § 25 Abs. 1 Z 10 binnen angemessener Frist ein entsprechendes Curriculum zu erlassen.
+(11) Curricula von Bachelor- und Masterstudien sind so zu gestalten, dass Auslandsstudien möglich sind.
+(12) Die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen, bei der Abfassung von wissenschaftlichen Arbeiten, bei der Festlegung von Bezeichnungen für die Absolventinnen und Absolventen von Universitätslehrgängen sowie bei der Abfassung von Urkunden über die Verleihung akademischer Grade und bei der Ausstellung von Zeugnissen und Abgangsbescheinigungen kann im studienrechtlichen Teil der Satzung vorgesehen werden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40078058","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
@@ -804,10 +872,10 @@ oder „DI“.
 (4) Absolventinnen und Absolventen individueller Bachelorstudien ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ jener Universität, an welcher der Schwerpunkt des Studiums gelegen ist, der akademische Grad „Bachelor“, abgekürzt „BA“, Absolventinnen und Absolventen individueller Diplomstudien ist der akademische Grad „Magistra“ bzw. „Magister“, abgekürzt jeweils „Mag.“ zu verleihen, Absolventinnen und Absolventen individueller Masterstudien ist der akademische Grad „Master“, abgekürzt „MA“ zu verleihen. Überwiegen in einem individuellen Diplom- oder Masterstudium die Fächer aus ingenieurwissenschaftlichen Studien, ist den Absolventinnen und Absolventen der akademische Grad „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ zu verleihen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40033950","since":"2004-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40109725","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Universitätslehrgänge**
-§ 56. Die Universitäten sind berechtigt, Universitätslehrgänge einzurichten. Die Universitätslehrgänge dürfen auch während der sonst lehrveranstaltungsfreien Zeit sowie zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit anderen Rechtsträgern durchgeführt werden.
+§ 56. Die Universitäten sind berechtigt, Universitätslehrgänge einzurichten. Diese dürfen auch von mehreren Universitäten gemeinsam sowie gemeinsam mit Privatuniversitäten gemäß § 3 des Universitäts-Akkreditierungsgesetzes, Erhaltern von Fachhochschul-Studiengängen gemäß § 2 des Bundesgesetzes über Fachhochschul-Studiengänge und Pädagogischen Hochschulen gemäß § 1 des Hochschulgesetzes 2005 durchgeführt werden. Bei Beteiligung von anderen als den in § 6 genannten Bildungseinrichtungen haben die beteiligten Bildungseinrichtungen eine Vereinbarung über die Durchführung, insbesondere die Zuständigkeiten (Zulassung, Ausstellung von Zeugnissen, Anerkennung von Prüfungen etc.) zu schließen. In dem von den beteiligten Bildungseinrichtungen gleichlautend zu erlassenden Curriculum ist die Zuordnung der Fächer oder Lehrveranstaltungen zu der jeweiligen Bildungseinrichtung ersichtlich zu machen. Gesetzliche Zuständigkeiten bleiben von dieser Bestimmung unberührt. Die Universitätslehrgänge dürfen auch während der sonst lehrveranstaltungsfreien Zeit sowie zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit außeruniversitären Rechtsträgern durchgeführt werden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40078059","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
@@ -824,7 +892,7 @@ oder „DI“.
 (3) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung der Universität und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40078060","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 59","id":"NOR40109726","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **3. Abschnitt**
 **Studierende**
@@ -854,12 +922,14 @@ oder „DI“.
 (4) Die berufstätigen Studierenden und die Studierenden mit Kinderbetreuungspflichten oder anderen gleichartigen Betreuungspflichten, die somit nicht Vollzeit studieren, sondern nur einen Teil ihrer Zeit dem Studium widmen können, sind berechtigt zu melden, zu welchen Tageszeiten sie einen besonderen Bedarf nach Lehr- und Prüfungsangeboten haben. Die Universitäten haben diesen besonderen Bedarf auf Grund der Meldeergebnisse bei der Gestaltung ihres Lehr- und Prüfungsangebotes nach Möglichkeit zu berücksichtigen. Bereits anlässlich der Zulassung zu einem Studium hat die Antragstellerin oder der Antragsteller das Recht, diesen Bedarf zu melden.
 (5) Als Information über den Titel, die Art, die Zeit und den Ort der Abhaltung der Lehrveranstaltungen jedes Semesters ist ein Verzeichnis der Lehrveranstaltungen mindestens einmal im Studienjahr zu veröffentlichen.
 (6) Die Leiterinnen und Leiter der Lehrveranstaltungen haben vor Beginn jedes Semesters die Studierenden in geeigneter Weise über die Ziele, die Inhalte und die Methoden ihrer Lehrveranstaltungen sowie über die Inhalte, die Methoden, die Beurteilungskriterien und die Beurteilungsmaßstäbe der Lehrveranstaltungsprüfungen zu informieren.
+(7) Den Studierenden sollen nach Maßgabe der budgetären Möglichkeiten ausreichend zusätzliche Studienangebote oder Lehrveranstaltungen im selben oder spätestens im nächstfolgenden Semester angeboten werden, wenn der oder dem Studierenden eine Verlängerung der Studienzeit zu erwachsen droht, deren Ursache alleine oder überwiegend der Universität zuzurechnen ist, insbesondere im Zusammenhang mit zu geringen Lehrveranstaltungsangeboten der Universität. Der Universität zurechenbar ist eine Verlängerung der Studienzeit insbesondere dann, wenn diese durch Rückstellung bei der Anmeldung zu einer Lehrveranstaltung erfolgt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40033954","since":"2004-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40109727","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Verfahren der Zulassung zum Studium**
 § 60. (1) Das Rektorat hat Personen, welche die Zulassungsvoraussetzungen erfüllen, auf Grund ihres Antrages mit Bescheid zum jeweiligen Studium an dieser Universität zuzulassen.
+(1a) Für Studien, für die die künstlerische Eignung oder die körperlich-motorische Eignung gemäß § 63 Abs. 1 Z 4 und 5 nachzuweisen ist, können Bescheide über eine bedingte Zulassung erlassen werden.
 (2) Soweit zur Beurteilung der Erfüllung der Zulassungsvoraussetzungen fremdsprachige Urkunden vorgelegt werden, hat die Antragstellerin oder der Antragsteller autorisierte Übersetzungen anfertigen zu lassen.
 (3) Das Rektorat ist berechtigt, die Verpflichtung zur Vorlage einzelner Unterlagen nachzusehen, wenn glaubhaft gemacht wird, dass deren Beibringung innerhalb einer angemessenen Frist unmöglich oder mit übergroßen Schwierigkeiten verbunden ist, und die vorgelegten Unterlagen für eine Entscheidung ausreichen.
 (4) Mit der Zulassung wird die Antragstellerin oder der Antragsteller als ordentliche oder außerordentliche Studierende oder ordentlicher oder außerordentlicher Studierender Angehörige oder Angehöriger dieser Universität. Dies ist durch die Ausstellung eines Ausweises zu beurkunden, der als Lichtbildausweis ausgestaltet sein kann. Der Ausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten.
@@ -867,7 +937,7 @@ oder „DI“.
 (6) Universitäten gemäß § 6 Z 1 bis 15 stellen ausländischen Antragstellerinnen und Antragstellern, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zu. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Antragstellerinnen und Antragsteller auf Zulassung zum Studium zur Weiterleitung an die zuständige Universität ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der Antragstellerin oder dem Antragsteller Gelegeheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40102134","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 61","id":"NOR40109728","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Zulassungsfristen**
 § 61. (1) Das Rektorat hat nach Anhörung des Senates für jedes Semester die allgemeine Zulassungsfrist festzulegen. Dies ist der Zeitraum, in dem die in Abs. 3 bezeichneten Personen ihre Anträge auf Zulassung einzubringen und Studierende gemäß § 91 Abs. 2 weiters den Studienbeitrag zu entrichten haben. Die allgemeine Zulassungsfrist hat mindestens vier Wochen zu betragen und spätestens vier Wochen nach Beginn des Semesters zu enden.
@@ -875,11 +945,11 @@ oder „DI“.
 (3) Die allgemeine Zulassungsfrist gilt für:
 - 1. österreichische Staatsangehörige;
 - 2. Staatsangehörige einer anderen Vertragspartei des EU-Beitrittsvertrages, BGBl. Nr. 45/1995, oder einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, BGBl. Nr. 909/1993;
-- 3. andere ausländische Staatsangehörige und Staatenlose, die eine auf höchstens zwei Semester befristete Zulassung zum Studium in Österreich entweder auf Grund transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich Doppeldiplom-Programme, oder nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bachelorstudium entsprechenden Umfang anstreben;
+- 3. andere ausländische Staatsangehörige und Staatenlose, die eine auf höchstens zwei Semester befristete Zulassung zum Studium in Österreich entweder auf Grund transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich gemeinsamer Studienprogramme, oder nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bachelorstudium entsprechenden Umfang anstreben;
 - 4. Personengruppen, welche die Bundesministerin oder der Bundesminister auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich durch Verordnung festlegt;
 - 5. alle Antragstellerinnen und Antragsteller auf Zulassung zu einem Studium an den Universitäten gemäß § 6 Z 16 bis 21.
 (4) Für alle anderen ausländischen Staatsangehörigen und Staatenlosen gilt die besondere Zulassungsfrist. Sie endet bei Antragstellung für das Wintersemester am 1. September, bei Antragstellung für das Sommersemester am 1. Februar jedes Kalenderjahres. Die Anträge müssen vor dem Ende dieser Frist vollständig in der gewählten Universität einlangen.
-(5) Das Rektorat ist unter Berücksichtigung der Dauer und des Durchführungszeitraumes berechtigt, für die Zulassung zu Universitätslehrgängen und für die Zulassung zu ordentlichen Studien im Rahmen transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich Doppeldiplom-Programme, eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
+(5) Das Rektorat ist unter Berücksichtigung der Dauer und des Durchführungszeitraumes berechtigt, für die Zulassung zu Universitätslehrgängen und für die Zulassung zu ordentlichen Studien im Rahmen transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich gemeinsamer Studienprogramme, eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40033956","since":"2004-01-01"} -->
@@ -893,7 +963,7 @@ oder „DI“.
 (4) Über die Meldung der Fortsetzung des Studiums hat die Universität den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40078062","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 63","id":"NOR40109729","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -910,13 +980,13 @@ oder „DI“.
 - 4. Personengruppen, welche die Bundesministerin oder der Bundesminister auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich durch Verordnung festlegt.
 (4) Der Senat ist berechtigt, auf Grund der Verhältniszahl zwischen Lehrenden und Studierenden in einem Studium Studienbedingungen festzustellen, die durch die weitere Zulassung von ausländischen Staatsangehörigen und Staatenlosen gemäß Abs. 3 Z 3 unvertretbar würden. In diesem Fall hat der Senat festzulegen, wie viele dieser Personen jedes Semester zugelassen werden können, ohne dass unvertretbare Studienbedingungen entstehen, und nach welchen Kriterien die allenfalls zahlenmäßig beschränkte Zulassung erfolgt. Es ist dabei zulässig, eine bevorzugte Zulassung von Antragstellerinnen oder Antragstellern aus Entwicklungsländern zu beschließen. Diese Festlegungen sind im Mitteilungsblatt der Universität zu verlautbaren.
 (5) Bei Nachweis der allgemeinen und der besonderen Universitätsreife sind ohne Berücksichtigung allfälliger Beschlüsse gemäß Abs. 4 befristet zuzulassen:
-- 1. Personen, die an universitären Mobilitätsprogrammen, einschließlich Doppeldiplom-Programmen, teilnehmen, für die Dauer der bewilligten Programmteilnahme;
+- 1. Personen, die an universitären Mobilitätsprogrammen, einschließlich gemeinsamer Studienprogramme, teilnehmen, für die Dauer der bewilligten Programmteilnahme;
 - 2. Personen, die ausschließlich Fernstudienangebote auf der Grundlage von Kooperationsverträgen nützen wollen, für höchstens zwei Semester;
 - 3. ausländische Staatsangehörige und Staatenlose gemäß Abs. 3 Z 3, die nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bachelorstudium entsprechenden Umfang eine Zulassung zum Studium in Österreich anstreben, für höchstens zwei Semester.
 Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (6) Die befristete Zulassung gemäß Abs. 5 Z 1 und 2 setzt voraus, dass ein Kooperationsvertrag zwischen den beteiligten Universitäten besteht, der die Bedingungen für die Zusammenarbeit, den Austausch der Studierenden und die Durchführung näher regelt. Mit der Nominierung durch die Partneruniversität gelten die allgemeine und die besondere Universitätsreife als nachgewiesen.
 (7) Nach dem Erlöschen der Zulassung wegen der negativen Beurteilung bei der letzten zulässigen Wiederholung einer Prüfung ist die neuerliche Zulassung für dieses Studium an der Universität, an der die letzte zulässige Wiederholung der Prüfung nicht bestanden wurde, ausgeschlossen.
-(8) Die gleichzeitige Zulassung für dasselbe Studium an mehr als einer Universität in Österreich ist unzulässig. Weitere Zulassungen für dasselbe Studium an anderen Universitäten leiden im Sinne des § 68 Abs. 4 Z 4 AVG an einem mit Nichtigkeit bedrohten Fehler und sind von der Bundesministerin oder dem Bundesminister von Amts wegen für nichtig zu erklären.
+(8) Die gleichzeitige Zulassung für dasselbe Studium an mehr als einer Universität in Österreich ist unzulässig. Weitere Zulassungen für dasselbe Studium an anderen Universitäten leiden im Sinne des § 68 Abs. 4 Z 4 AVG an einem mit Nichtigkeit bedrohten Fehler und sind vom Rektorat von Amts wegen für nichtig zu erklären.
 (9) Die Ablegung von Prüfungen für ein Studium an einer anderen als der Universität der Zulassung ist nur zulässig, wenn
 - 1. das Curriculum eines gemeinsam mit einer anderen Universität eingerichteten Studiums dies vorsieht;
 - 2. das für die studienrechtlichen Angelegenheiten zuständige Organ die Ablegung der Prüfung an der anderen Universität im Voraus genehmigt, weil die Ablegung der betreffenden Prüfung an der Universität, an der die oder der Studierende für dieses Studium zugelassen ist, nicht möglich ist, oder
@@ -925,7 +995,7 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (11) Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. In den künstlerischen Studien kann im Curriculum festgelegt werden, dass die Ablegung der Ergänzungsprüfung spätestens vor der Meldung der Fortsetzung des Studiums für das dritte Semester nachzuweisen ist.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40102135","since":"2008-10-21","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 64","id":"NOR40109730","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Allgemeine Universitätsreife**
 § 64. (1) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
@@ -937,34 +1007,37 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 - 6. Urkunde über den Abschluss eines mindestens dreijährigen Lehrganges universitären Charakters.
 (2) Ist die Gleichwertigkeit ausländischer Zeugnisse im Hinblick auf die Inhalte und die Anforderungen einer österreichischen Reifeprüfung nicht gegeben, so sind vom Rektorat die Ergänzungsprüfungen vorzuschreiben, die für die Herstellung der Gleichwertigkeit mit einer inländischen Reifeprüfung erforderlich und vor der Zulassung abzulegen sind.
 (3) Für die in Österreich ausgestellten Reifezeugnisse ist die Ablegung jener Zusatzprüfungen zur Reifeprüfung vorzuschreiben, die gemäß UBVO 1998 im Verlaufe des Studiums nachzuweisen sind.
-(4) Der Nachweis der allgemeinen Universitätsreife für die Zulassung zu Doktoratsstudien gilt jedenfalls durch den Nachweis des Abschlusses eines fachlich in Frage kommenden Diplomstudiums oder Masterstudiums, eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung als erbracht. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist das Rektorat berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Doktoratsstudiums abzulegen sind.
-(5) Die Zulassung zu einem Masterstudium setzt den Abschluss eines fachlich in Frage kommenden Bachelorstudiums oder eines fachlich in Frage kommenden Fachhochschul-Bakkalaureatsstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung voraus. Der Nachweis der allgemeinen Universitätsreife gilt durch den Nachweis dieser Zulassungsvoraussetzung jedenfalls als erbracht.
+(4) Der Nachweis der allgemeinen Universitätsreife für die Zulassung zu Doktoratsstudien gilt jedenfalls durch den Nachweis des Abschlusses eines fachlich in Frage kommenden Diplomstudiums oder Masterstudiums, eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Masterstudienganges gemäß § 5 Abs. 3 Fachhochschul-Studiengesetz, oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung als erbracht. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist das Rektorat berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Doktoratsstudiums abzulegen sind. Für eine Zulassung zu einem „PhD“-Doktoratsstudium können im Curriculum qualitative Bedingungen vorgeschrieben werden.
+(4a) Der Nachweis der allgemeinen Universitätsreife für die Zulassung zu einem Doktoratsstudium kann auch durch den Abschluss eines Bachelorstudiums erbracht werden, wenn das Bachelorstudium innerhalb der vorgesehenen Studienzeit und mit besonderem Studienerfolg abgeschlossen wurde. Nähere Regelungen hat das Rektorat zu erlassen.
+(5) Die Zulassung zu einem Masterstudium setzt den Abschluss eines fachlich in Frage kommenden Bachelorstudiums oder eines fachlich in Frage kommenden Fachhochschul-Bachelorstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung voraus. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist das Rektorat berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Masterstudiums abzulegen sind. Der Nachweis der allgemeinen Universitätsreife gilt durch den Nachweis dieser Zulassungsvoraussetzung jedenfalls als erbracht. Weiters können im Curriculum qualitative Zulassungsbedingungen vorgeschrieben werden, die im Zusammenhang mit der erforderlichen Kenntnis jener Fächer, auf denen das jeweilige Masterstudium aufbaut, stehen müssen. Es ist sicher zu stellen, dass die Absolvierung eines Bachelorstudiums an der jeweiligen Universität jedenfalls ohne weitere Voraussetzungen zur Zulassung zu mindestens einem facheinschlägigen Masterstudium an dieser Universität berechtigt.
 (6) Für Master- und PhD Studien, die ausschließlich in einer Fremdsprache angeboten werden, kann das Rektorat die Zahl der Studierenden festlegen und die Zulassung durch ein Aufnahmeverfahren regeln. Vor dieser Festlegung ist dem Senat Gelegenheit zur Stellungnahme binnen zwei Monaten zu geben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40033959","since":"2004-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40109731","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Besondere Universitätsreife**
 § 65. (1) Zusätzlich zur allgemeinen Universitätsreife ist die Erfüllung der studienspezifischen Zulassungsvoraussetzungen einschließlich des Rechts zur unmittelbaren Zulassung zum Studium nachzuweisen, die im Ausstellungsstaat der Urkunde, mit der die allgemeine Universitätsreife nachgewiesen wird, bestehen. Der Nachweis eines Studienplatzes ist nicht zu fordern.
 (2) Für die in Österreich ausgestellten Reifezeugnisse handelt es sich um jene Zusatzprüfungen zur Reifeprüfung, deren Ablegung auf Grund der UBVO 1998 vor der Zulassung zum Studium vorgeschrieben ist.
 (3) Ist das in Österreich angestrebte Studium im Ausstellungsstaat der Urkunde nicht eingerichtet, sind die studienspezifischen Zulassungsvoraussetzungen in Bezug auf ein im Ausstellungsstaat der Urkunde eingerichtetes, mit dem in Österreich angestrebten Studium fachlich am nächsten verwandtes Studium zu erfüllen.
 (4) Die Bundesministerin oder der Bundesminister ist berechtigt, durch Verordnung Personengruppen festzulegen, deren Reifezeugnis auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich für die Ermittlung des Vorliegens der besonderen Universitätsreife als in Österreich ausgestellt gilt.
-(5) Auf Grund der für den Nachweis der allgemeinen Universitätsreife vorgelegten Urkunde ist das Vorliegen der besonderen Universitätsreife im Hinblick auf das gewählte Studium zu prüfen.
+(5) Abs. 1 und 3 sind auf Bewerberinnen und Bewerber mit der Staatsangehörigkeit eines Mitgliedstaats der EU nicht anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40078064","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 66","id":"NOR40109732","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
-**Studieneingangsphase**
-§ 66. (1) In den Diplom- und Bachelorstudien ist im Curriculum eine Studieneingangsphase für die Studienanfängerinnen und Studienanfänger zu gestalten, in die Lehrveranstaltungen aus den einführenden und das Studium besonders kennzeichnenden Fächern einzubeziehen sind.
-(2) Zur studienvorbereitenden Beratung ist für die Abhaltung von Orientierungsveranstaltungen zu sorgen.
+**Studieneingangs- und Orientierungsphase**
+§ 66. (1) Die Studieneingangs- und Orientierungsphase ist als Teil der Diplom- und Bachelorstudien, zu deren Zulassung keine besonderen gesetzlichen Regelungen bestehen, so zu gestalten, dass sie der oder dem Studierenden einen Überblick über die wesentlichen Inhalte des jeweiligen Studiums und dessen weiteren Verlauf vermittelt und eine sachliche Entscheidungsgrundlage für die persönliche Beurteilung ihrer oder seiner Studienwahl schafft. Die Lehrveranstaltungen der Studieneingangs- und Orientierungsphase haben sich über mindestens ein halbes Semester, die gesamte Studieneingangs- und Orientierungsphase über mindestens ein Semester, höchstens jedoch über zwei Semester zu erstrecken. Auf den Bedarf berufstätiger Studierender ist nach Möglichkeit Bedacht zu nehmen.
+(1a) § 59 sowie die §§ 72 bis 79 gelten auch für die Studieneingangs- und Orientierungsphase. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt jedenfalls zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelor- oder Diplomarbeiten.
+(2) Zur studienvorbereitenden Beratung und für eine laufende Studienberatung ist für die Abhaltung von Orientierungslehrveranstaltungen zu sorgen.
 (3) Anlässlich der Zulassung zum Diplom- oder Bachelorstudium sind die Studierenden in geeigneter Form über die wesentlichen Bestimmungen des Universitätsrechts und des Studienförderungsrechts, die studentische Mitbestimmung in den Organen der Universität, die Rechtsgrundlagen der Frauenförderung und den gesetzlichen Diskriminierungsschutz, das Curriculum, das Qualifikationsprofil der Absolventinnen und der Absolventen, die Studieneingangsphase, das empfohlene Lehrangebot in den ersten beiden Semestern sowie insbesondere über die Zahl der Studierenden im Studium, die durchschnittliche Studiendauer, die Studienerfolgsstatistik und die Beschäftigungsstatistik zu informieren.
 (4) Zur studienbegleitenden Beratung sind Anfängerinnen- und Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen und von den Studierenden besucht werden können. Es ist zulässig, diese Anfängerinnen- und Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerschaft zu veranstalten.
+(5) Die Studieneingangs- und Orientierungsphase dient der Orientierung über die wesentlichen Studieninhalte und nicht als quantitative Zugangsbeschränkung.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40078066","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 67","id":"NOR40109733","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Beurlaubung**
-§ 67. (1) Die Universitäten haben festzulegen, dass Studierende auf Antrag für höchstens zwei Semester je Anlassfall, insbesondere wegen Ableistung eines Präsenz- oder Zivildienstes, wegen Schwangerschaft oder wegen Betreuung eigener Kinder, bescheidmäßig zu beurlauben sind. Näheres ist in der Satzung festzulegen.
+§ 67. (1) Die Universitäten haben festzulegen, dass Studierende auf Antrag für höchstens zwei Semester je Anlassfall, insbesondere wegen Ableistung eines Präsenz- oder Zivildienstes, wegen länger dauernder Erkrankung, wegen Schwangerschaft oder wegen Betreuung eigener Kinder, bescheidmäßig zu beurlauben sind. Näheres ist in der Satzung festzulegen.
 (2) Während der Beurlaubung bleibt die Zulassung zum Studium aufrecht. Die Teilnahme an Lehrveranstaltungen, die Ablegung von Prüfungen sowie die Einreichung und Beurteilung wissenschaftlicher Arbeiten sowie künstlerischer Master- und Diplomarbeiten ist unzulässig.
 
 ## § 68
@@ -1072,10 +1145,10 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Die Zulassungsprüfung für den Nachweis der künstlerischen Eignung sowie die Ergänzungsprüfung für den Nachweis der körperlich-motorischen Eignung sind unbeschränkt wiederholbar.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40033972","since":"2004-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40109734","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Anerkennung von Prüfungen**
-§ 78. (1) Positiv beurteilte Prüfungen, die ordentliche Studierende an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung, einer berufsbildenden höheren Schule, einer Höheren Anstalt für Lehrer- und Erzieherbildung, in Studien an anerkannten inländischen Bildungseinrichtungen, deren Zugang die allgemeine Universitätsreife erfordert, oder in einem Lehrgang universitären Charakters abgelegt haben, sind auf Antrag der oder des ordentlichen Studierenden vom für die studienrechtlichen Angelegenheiten zuständigen Organ bescheidmäßig anzuerkennen, soweit sie den im Curriculum vorgeschriebenen Prüfungen gleichwertig sind. Die an einer inländischen Universität oder an einer Universität der Europäischen Union oder des Europäischen Wirtschaftsraumes für ein Fach abgelegten Prüfungen sind für das gleiche Fach im weiteren Studium desselben Studiums an einer anderen inländischen Universität jedenfalls anzuerkennen, wenn die ECTS-Anrechnungspunkte gleich sind oder nur geringfügig abweichen. Solche Anerkennungen können im Curriculum generell festgelegt werden. Die Anerkennung von Prüfungen, die entgegen der Bestimmungen des § 63 Abs. 8 und 9 an einer anderen Universität abgelegt wurden, ist ausgeschlossen.
+§ 78. (1) Positiv beurteilte Prüfungen, die ordentliche Studierende an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung, einer berufsbildenden höheren Schule, einer Höheren Anstalt für Lehrer- und Erzieherbildung, in Studien an anerkannten inländischen Bildungseinrichtungen, deren Zugang die allgemeine Universitätsreife erfordert, oder in einem Lehrgang universitären Charakters abgelegt haben, sowie positiv beurteilte Prüfungen aus künstlerischen und künstlerisch-wissenschaftlichen Fächern, die von ordentlichen Studierenden an Musikgymnasien bzw. an Musischen Gymnasien abgelegt wurden, sind auf Antrag der oder des ordentlichen Studierenden vom für die studienrechtlichen Angelegenheiten zuständigen Organ bescheidmäßig anzuerkennen, soweit sie den im Curriculum vorgeschriebenen Prüfungen gleichwertig sind. Die an einer inländischen Universität oder an einer Universität der Europäischen Union oder des Europäischen Wirtschaftsraumes für ein Fach abgelegten Prüfungen sind für das gleiche Fach im weiteren Studium desselben Studiums an einer anderen inländischen Universität jedenfalls anzuerkennen, wenn die ECTS-Anrechnungspunkte gleich sind oder nur geringfügig abweichen. Solche Anerkennungen können im Curriculum generell festgelegt werden. Die Anerkennung von Prüfungen, die entgegen der Bestimmungen des § 63 Abs. 8 und 9 an einer anderen Universität abgelegt wurden, ist ausgeschlossen.
 (2) Die an österreichischen Konservatorien mit Öffentlichkeitsrecht abgelegten Prüfungen sind auf Antrag der oder des ordentlichen Studierenden bescheidmäßig anzuerkennen, soweit sie den im Curriculum vorgeschriebenen Prüfungen gleichwertig sind. Solche Anerkennungen können im Curriculum generell festgelegt werden.
 (3) Die wissenschaftliche Tätigkeit in Betrieben oder außeruniversitären Forschungseinrichtungen, die eine wissenschaftliche Berufsvorbildung vermitteln können, sind entsprechend der Art der Forschungstätigkeit und der Forschungsprojekte der betreffenden Einrichtung sowie nach Art und Umfang der Mitwirkung oder Tätigkeit der oder des Studierenden nach Maßgabe der Gleichwertigkeit auf Antrag der oder des ordentlichen Studierenden bescheidmäßig als Prüfung anzuerkennen.
 (4) Die künstlerische Tätigkeit an Institutionen außerhalb der Universität, die eine künstlerische Berufsvorbildung vermitteln können, kann entsprechend der Art der künstlerischen Tätigkeit sowie nach Art und Umfang der Mitwirkung oder Tätigkeit der oder des Studierenden nach Maßgabe der Gleichwertigkeit auf Antrag der oder des ordentlichen Studierenden bescheidmäßig als Prüfung anerkannt werden.
@@ -1085,14 +1158,14 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (8) Über Anerkennungsanträge in erster Instanz ist abweichend von § 73 AVG spätestens zwei Monate nach Einlangen des Antrages bescheidmäßig zu entscheiden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40033973","since":"2004-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40109735","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Rechtsschutz bei Prüfungen**
 § 79. (1) Die Berufung gegen die Beurteilung einer Prüfung ist unzulässig. Wenn die Durchführung einer negativ beurteilten Prüfung einen schweren Mangel aufweist, hat das für die studienrechtlichen Angelegenheiten zuständige Organ diese Prüfung auf Antrag der oder des Studierenden mit Bescheid aufzuheben. Die oder der Studierende hat den Antrag innerhalb von zwei Wochen ab der Bekanntgabe der Beurteilung einzubringen und den schweren Mangel glaubhaft zu machen. Der Antritt zu der Prüfung, die aufgehoben wurde, ist nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
 (2) Mündliche Prüfungen sind öffentlich. Es ist zulässig, den Zutritt erforderlichenfalls auf eine den räumlichen Verhältnissen entsprechende Anzahl von Personen zu beschränken. Bei kommissionellen mündlichen Prüfungen hat jedes Mitglied des Prüfungssenates während der gesamten Prüfungszeit anwesend zu sein. Das Ergebnis einer mündlichen Prüfung ist unmittelbar nach der Prüfung der oder dem Studierenden bekannt zu geben. Wurde die Prüfung negativ beurteilt, sind die Gründe dafür der oder dem Studierenden zu erläutern.
 (3) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
 (4) Die Prüferin oder der Prüfer oder die oder der Vorsitzende des Prüfungssenats hat für den geordneten Ablauf der Prüfung zu sorgen und das Prüfungsprotokoll zu führen. In das Protokoll sind der Prüfungsgegenstand, der Ort und die Zeit der Prüfung, die Namen der Prüferin oder des Prüfers oder die Namen der Mitglieder des Prüfungssenats, die Namen der oder des Studierenden, die gestellten Fragen, die erteilten Beurteilungen, die Gründe für die negative Beurteilung sowie allfällige besondere Vorkommnisse aufzunehmen. Die Gründe für die negative Beurteilung sind der oder dem Studierenden auf Antrag schriftlich mitzuteilen. Das Prüfungsprotokoll ist mindestens ein Jahr ab der Bekanntgabe der Beurteilung aufzubewahren.
-(5) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung verlangt. Die oder der Studierende ist berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
+(5) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung verlangt. Die Beurteilungsunterlagen umfassen auch die bei der betreffenden Prüfung gestellten Prüfungsfragen. Die oder der Studierende ist berechtigt, von diesen Unterlagen Fotokopien anzufertigen. Vom Recht auf das Anfertigen von Fotokopien ausgenommen sind Multiple Choice-Fragen inklusive der jeweiligen Antwort-Items.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40078072","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
@@ -1135,21 +1208,25 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (2) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung beantragt. Die oder der Studierende ist berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40078131","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 85","id":"NOR40109736","since":"2009-10-01"} -->
 
-**Anerkennung von Diplom- und Masterarbeiten sowie künstlerischen**
-**Diplom- und Masterarbeiten**
-§ 85. Diplom- oder Masterarbeiten oder künstlerische Diplom- oder Masterarbeiten, die an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung positiv beurteilt wurden, sind von dem für die studienrechtlichen Angelegenheiten zuständigen Organ auf Antrag anzuerkennen, wenn sie den Anforderungen einer Diplom- oder Masterarbeit oder künstlerischen Diplom- oder Masterarbeit entsprechen.
+**Zentrale Datenbank für wissenschaftliche und künstlerische Arbeiten**
+§ 85. (1) Die Österreichische Bibliothekenverbund und Service GmbH hat zum Zwecke der Koordinierung bei der Erstellung und Beurteilung von wissenschaftlichen und künstlerischen Arbeiten eine zentrale Datenbank für wissenschaftliche und künstlerische Arbeiten der Studierenden einzurichten, welche zumindest folgende Angaben zu enthalten hat:
+- 1. Autorin oder Autor,
+- 2. Titel und an welcher Universität die Arbeit abgefasst wurde,
+- 3. Zusammenfassung des Inhalts.
+Nach Möglichkeit soll auch eine Volltexterfassung erfolgen. Universitätsangehörigen ist auf deren Antrag Auskunft über die erfassten Arbeiten zu erteilen.
+(2) Zur Dokumentation der wissenschaftlichen Leistungen an österreichischen Universitäten ist eine zentrale Datenbank für wissenschaftliche Veröffentlichungen von Angehörigen der Universität (digitales Repositorium) einzurichten, die zumindest die in Abs. 1 angeführten Angaben zu enthalten hat.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40078132","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 86","id":"NOR40109737","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Veröffentlichungspflicht**
-§ 86. (1) Die Absolventin oder der Absolvent hat die positiv beurteilte Diplom- oder Masterarbeit, Dissertation oder künstlerische Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit durch Übergabe an die Bibliothek der Universität, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Masterarbeit, Dissertation oder künstlerischen Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit abzuliefern. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Die positiv beurteilte Dissertation ist überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen.
-(2) Anlässlich der Ablieferung einer wissenschaftlichen oder künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
+§ 86. (1) Die Absolventin oder der Absolvent hat die positiv beurteilte Diplom- oder Masterarbeit, Dissertation oder künstlerische Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit durch Übergabe an die Bibliothek der Universität, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Masterarbeit, Dissertation oder künstlerischen Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit abzuliefern. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Die positiv beurteilte Dissertation ist überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen. Sofern vorhanden, kann diese Übergabe auch in elektronischer Form erfolgen. Mit der Übergabe hat auch eine Aufnahme im nationalen Repositorium zu erfolgen. Die jeweilige Universitätsbibliothek hat die positiv beurteilte Diplom- oder Masterarbeit und Dissertation der zentralen Datenbank gemäß § 85 zur Verfügung zu stellen.
+(2) Anlässlich der Ablieferung einer wissenschaftlichen oder künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind. In einem solchen Fall sind der zentralen Datenbank gemäß § 85 zunächst lediglich Autorin oder Autor sowie Titel der wissenschaftlichen oder künstlerischen Arbeit zu übermitteln.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40078133","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 87","id":"NOR40109738","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **6. Abschnitt**
 **Akademische Grade**
@@ -1162,7 +1239,7 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 - 3. das abgeschlossene Studium;
 - 4. den verliehenen akademischen Grad.
 (4) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
-(5) Wird ein ordentliches Studium auf Grund eines Doppeldiplom-Programms abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Anrechnungspunkten jeweils mindestens 30 ECTS-Anrechnungspunkte, bei einer Studiendauer von mehr als 120 ECTS-Anrechnungspunkten jeweils mindestens 60 ECTS-Anrechnungspunkte unter der Verantwortung einer ausländischen Partnerinstitution erbracht wurden, ist es zulässig, die Verleihung des akademischen Grades durch eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen vorzunehmen.
+(5) Wird ein ordentliches Studium auf Grund eines gemeinsamen Studienprogrammes abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Anrechnungspunkten jeweils mindestens 30 ECTS-Anrechnungspunkte, bei einer Studiendauer von mehr als 120 ECTS-Anrechnungspunkten jeweils mindestens 60 ECTS-Anrechnungspunkte unter der Verantwortung einer ausländischen Partnerinstitution erbracht wurden, ist es zulässig, die Verleihung des akademischen Grades durch eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen vorzunehmen.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40109739","since":"2009-08-19","amended_by":"BGBl. I Nr. 81/2009"} -->
@@ -1190,27 +1267,26 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40102136","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 91","id":"NOR40109740","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **8. Abschnitt**
 **Studienbeitrag**
 § 91. (1) Studierende, welche die österreichische Staatsbürgerschaft besitzen, EU Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages (wie zB der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955) dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, haben, wenn sie die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als zwei Semester überschreiten, keinen Studienbeitrag zu entrichten. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden. Zeiten des Präsenz- und Zivildienstes, der während der Studienzeit absolviert wird, werden auf die vorgesehene Studienzeit nicht angerechnet.
 (2) Studierende, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben jedes Semester einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
 (3) Studierende, die zu mehreren Studien, auch an mehreren Universitäten, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten.
-(4) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Zur Sicherstellung der Einhebung des Studienbeitrages sind der Bundesministerin oder dem Bundesminister von den Universitäten folgende Daten der Studierenden zu übermitteln:
+(4) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Zur Sicherstellung der Einhebung des Studienbeitrages hat die Bundesrechenzentrum GmbH einen Datenverbund der Universitäten zu betreiben, der folgende Daten der Studierenden zum Zweck der Sicherstellung der Einhebung des Studienbeitrags zu enthalten hat:
 - 1. die Matrikelnummer;
 - 2. die Namen einschließlich allfälliger akademischer Grade und das Geschlecht;
 - 3. die Staatsangehörigkeit;
 - 4. der Beitragsstatus;
 - 5. die Anschrift am Studienort und am Heimatort.
-Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesministerin oder den Bundesminister durch Verordnung festzulegen.
-(5) Die Studienbeiträge verbleiben der jeweiligen Universität.
-(6) Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien an verschiedenen Universitäten zugelassen sind, ist unter den beteiligten Universitäten aufzuteilen.
-(7) Für den Besuch von Universitätslehrgängen haben die Teilnehmerinnen und Teilnehmer einen Lehrgangsbeitrag zu entrichten. Er ist unter Berücksichtigung der tatsächlichen Kosten des Universitätslehrgangs festzusetzen. Ordentlichen Studierenden, die eine Studienbeihilfe beziehen, ist auf Antrag unter Bedachtnahme auf ihre Leistungsfähigkeit eine Ermäßigung des Lehrgangsbeitrags zu gewähren. Der Lehrgangsbeitrag ist vom Senat festzusetzen. Außerordentliche Studierende, die ausschließlich zum Studium eines Universitätslehrganges zugelassen sind, haben den Lehrgangsbeitrag und keinen Studienbeitrag zu entrichten. Für Vorbereitungslehrgänge ist kein Lehrgangsbeitrag und kein Studienbeitrag einzuheben.
+(5) Die Studienbeiträge verbleiben der jeweiligen Universität. Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Universitäten zugelassen sind, ist unter den beteiligten Universitäten aufzuteilen.
+(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch Verordnung der Bundesministerin oder des Bundesministers festzulegen.
+(7) Für den Besuch von Universitätslehrgängen haben die Teilnehmerinnen und Teilnehmer einen Lehrgangsbeitrag zu entrichten. Er ist unter Berücksichtigung der tatsächlichen Kosten des Universitätslehrgangs vom Rektorat festzusetzen. Ordentlichen Studierenden, die eine Studienbeihilfe beziehen, ist auf Antrag unter Bedachtnahme auf ihre Leistungsfähigkeit eine Ermäßigung des Lehrgangsbeitrags zu gewähren. Außerordentliche Studierende, die ausschließlich zum Studium eines Universitätslehrganges zugelassen sind, haben den Lehrgangsbeitrag und keinen Studienbeitrag zu entrichten. Für Vorbereitungslehrgänge ist kein Lehrgangsbeitrag und kein Studienbeitrag einzuheben.
 (8) Anlässlich der Entrichtung des Studienbeitrages sind die Studierenden berechtigt, zwischen den vom Senat gemäß § 25 Abs. 1 Z 13 festgelegten Möglichkeiten der Zweckwidmung der Studienbeiträge zu wählen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40102137","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 92","id":"NOR40109741","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 92. (1) Der Studienbeitrag ist insbesondere zu erlassen
@@ -1218,8 +1294,9 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 - 2. Studierenden für die Semester, in denen sie auf Grund verpflichtender Bestimmungen im Curriculum Studien im Ausland absolvieren werden;
 - 3. ordentlichen ausländischen Studierenden gemäß § 91 Abs. 2, deren dort zuletzt besuchte Universität mit der österreichischen Universität bzw. mit österreichischen Universitäten ein universitäres Partnerschaftsabkommen abgeschlossen hat, welches auch den gegenseitigen Erlass des Studienbeitrages vorsieht, sowie ordentlichen ausländischen Studierenden gemäß § 91 Abs. 2 aus den am wenigsten entwickelten Ländern, wobei diese Länder durch Verordnung der Bundesministerin oder des Bundesministers festzulegen sind;
 - 4. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes für Semester, in denen sie nachweislich mehr als 2 Monate durch Krankheit oder Schwangerschaft am Studium gehindert waren oder sich überwiegend der Betreuung von Kindern bis zum 7. Geburtstag oder einem allfälligen späteren Schuleintritt gewidmet haben.
-- 5. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn sie im Kalenderjahr vor dem jeweiligen Semesterbeginn durch eine Erwerbstätigkeit in Anspruch genommen waren, durch die sie ein Jahreseinkommen zumindest in der Höhe des 14-fachen Betrages gem. § 5 Abs. 2 ASVG in der jeweils geltenden Fassung erzielt haben. Die §§ 8 bis 11 Studienförderungsgesetz sind bei der Einkommensberechnung anzuwenden.
+- 5. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn sie im Kalenderjahr vor dem jeweiligen Semesterbeginn durch eine Erwerbstätigkeit in Anspruch genommen waren, durch die sie ein Jahreseinkommen zumindest in der Höhe des 14-fachen Betrages gem. § 5 Abs. 2 ASVG in der jeweils geltenden Fassung erzielt haben. Die Träger der Sozialversicherung haben zu diesem Zweck den Universitäten auf Anfrage die für das Kalenderjahr vor dem jeweiligen Semesterbeginn vorliegenden Daten der betroffenen Studierenden über die Erwerbstätigkeit und die Beitragsgrundlagen im automationsunterstützten Datenverkehr über den Hauptverband (§ 31 ASVG) zu übermitteln.
 - 6. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn eine Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50 % festgestellt ist.
+- 7. Studierenden, wenn sie im vergangenen Semester Studienbeihilfe gemäß dem Studienförderungsgesetz 1992, BGBl. Nr. 305/1992, bezogen haben oder im laufenden Semester beziehen.
 (2) Über den Antrag auf Erlass des Studienbeitrages entscheidet das Rektorat.
 (3) Dem Antrag sind die für den Erlass des Studienbeitrages erforderlichen Nachweise beizufügen.
 (4) Die Entscheidung der Universität ist in geeigneter Form zu dokumentieren.
@@ -1298,14 +1375,14 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 (3) Universitätsprofessorinnen und Universitätsprofessoren werden von der Rektorin oder vom Rektor nach Durchführung eines Berufungsverfahrens gemäß § 98 oder § 99 bestellt.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40033992","since":"2002-10-01"} -->
+<!-- {"label":"§ 98","id":"NOR40109742","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Berufungsverfahren für Universitätsprofessorinnen und Universitätsprofessoren**
 § 98. (1) Die fachliche Widmung einer unbefristet oder länger als drei Jahre befristet zu besetzenden Stelle einer Universitätsprofessorin oder eines Universitätsprofessors ist im Entwicklungsplan festzulegen.
 (2) Jede Stelle ist vom Rektorat im In- und Ausland öffentlich auszuschreiben. In das Berufungsverfahren können mit ihrer Zustimmung auch Wissenschafterinnen und Wissenschafter oder Künstlerinnen und Künstler, die sich nicht beworben haben, als Kandidatinnen und Kandidaten einbezogen werden.
-(3) Die im Senat vertretenen Universitätsprofessorinnen und Universitätsprofessoren haben auf Vorschlag der Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs vier - davon zwei externe - Gutachterinnen oder Gutachter zu bestellen. Sie können diese Aufgabe aber auch an die Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs und des fachlich nahe stehenden Bereichs übertragen.
-(4) Der Senat hat eine entscheidungsbevollmächtigte Berufungskommission einzusetzen. Die Universitätsprofessorinnen und Universitätsprofessoren stellen mehr als die Hälfte der Mitglieder und die Studierenden mindestens ein Mitglied. Die Gutachterinnen und Gutachter gemäß Abs. 3 sind im selben Verfahren von der Mitgliedschaft in der Berufungskommission ausgeschlossen.
-(5) Die vier Gutachterinnen und Gutachter haben die Eignung der Bewerberinnen und Bewerber für die ausgeschriebene Professorenstelle zu beurteilen.
+(3) Die im Senat vertretenen Universitätsprofessorinnen und Universitätsprofessoren haben auf Vorschlag der Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs mindestens zwei – davon mindestens eine externe oder einen externen – Gutachterinnen oder Gutachter zu bestellen. Sie können diese Aufgabe aber auch an die Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs und des fachlich nahe stehenden Bereichs übertragen. Die Rektorin oder der Rektor hat das Recht, eine weitere Gutachterin oder einen weiteren Gutachter zu bestellen.
+(4) Der Senat hat eine entscheidungsbevollmächtigte Berufungskommission einzusetzen. Die Universitätsprofessorinnen und Universitätsprofessoren stellen mehr als die Hälfte der Mitglieder und die Studierenden mindestens ein Mitglied.
+(5) Die Berufungskommission hat zu überprüfen, ob die vorliegenden Bewerbungen die Ausschreibungskriterien erfüllen und jene Bewerbungen, die die Ausschreibungskriterien offensichtlich nicht erfüllen, auszuscheiden. Die übrigen Bewerbungen sind den Gutachterinnen und Gutachtern zu übermitteln, welche die Eignung der Bewerberinnen und Bewerber für die ausgeschriebene Stelle einer Universitätsprofessorin oder eines Universitätsprofessors zu beurteilen haben.
 (6) Die Rektorin oder der Rektor hat allen geeigneten Kandidatinnen und Kandidaten Gelegenheit zu geben, sich in angemessener Weise zumindest dem Fachbereich und dem fachlich nahe stehenden Bereich zu präsentieren.
 (7) Die Berufungskommission erstellt auf Grund der Gutachten und Stellungnahmen einen begründeten Besetzungsvorschlag, der die drei für die Besetzung der ausgeschriebenen Stelle am besten geeigneten Kandidatinnen und Kandidaten zu enthalten hat. Ein Vorschlag mit weniger als drei Kandidatinnen und Kandidaten ist besonders zu begründen.
 (8) Die Rektorin oder der Rektor hat die Auswahlentscheidung aus dem Besetzungsvorschlag zu treffen oder den Besetzungsvorschlag an die Berufungskommission zurückzuverweisen, wenn dieser nicht die am besten geeigneten Kandidatinnen und Kandidaten enthält.
@@ -1316,19 +1393,26 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 (13) Die Lehrbefugnis (venia docendi) einer Universitätsprofessorin oder eines Universitätsprofessors in einem zeitlich befristeten Arbeitsverhältnis erlischt mit dem Ende des Arbeitsverhältnisses.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40033993","since":"2002-10-01"} -->
+<!-- {"label":"§ 99","id":"NOR40109743","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
-Abgekürztes Berufungsverfahren für Universitätsprofessorinnen und Universitätsprofessoren
-§ 99. (1) Soll eine Universitätsprofessorin oder ein Universitätsprofessor für einen Zeitraum bis zu zwei Jahren aufgenommen werden, ist § 98 Abs. 1 und 3 bis 8 nicht anzuwenden. Eine Verlängerung der Bestellung ist nur nach Durchführung eines Berufungsverfahrens gemäß § 98 zulässig.
+**Abgekürztes Berufungsverfahren für Universitätsprofessorinnen und Universitätsprofessoren**
+§ 99. (1) Soll eine Universitätsprofessorin oder ein Universitätsprofessor für einen Zeitraum bis zu fünf Jahren aufgenommen werden, ist § 98 Abs. 1 und 3 bis 8 nicht anzuwenden. Eine Verlängerung der Bestellung ist nur nach Durchführung eines Berufungsverfahrens gemäß § 98 zulässig.
 (2) Die Rektorin oder der Rektor hat die Kandidatin oder den Kandidaten für die zu besetzende Stelle auf Vorschlag oder nach Anhörung der Universitätsprofessorinnen und Universitätsprofessoren des fachlichen Bereichs der Universität auszuwählen, dem die Stelle zugeordnet ist.
+(3) Durch Verordnung des Rektorates, die der Genehmigung des Universitätsrats bedarf, kann einmalig eine Anzahl von Stellen für Universitätsprofessorinnen oder Universitätsprofessoren festgelegt werden, die für einen Zeitraum von bis zu sechs Jahren gewidmet sind und nur für Universitätsdozentinnen und Universitätsdozenten gemäß § 94 Abs. 2 Z 2 vorgesehen sind. Die Anzahl darf bis zu 20 vH der Stellen gemäß § 122 Abs. 2 Z 4 umfassen. § 98 Abs. 1 bis 8 sind nicht anzuwenden. Die Stellen sind im Mitteilungsblatt der Universität auszuschreiben. Die Rektorin oder der Rektor hat die Stellen nach Durchführung eines Auswahlverfahrens, das internationalen kompetitiven Standards entspricht, zu besetzen. Eine unbefristete Verlängerung der Bestellung durch die Rektorin oder den Rektor ist nur nach Durchführung einer Qualifikationsprüfung zulässig. Inhalt der Qualifikationsprüfung ist die Qualität der wissenschaftlichen Leistungen sowie der Leistungen in der Lehre der letzten fünf Jahre. Die Durchführung der Qualifikationsprüfung hat internationalen kompetitiven Standards zu entsprechen. Der Antrag auf unbefristete Verlängerung kann nach dem vollendeten fünften Jahr gestellt werden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40033994","since":"2002-10-01"} -->
+<!-- {"label":"§ 100","id":"NOR40110376","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
-Wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter
-im Forschungs-, Kunst- und Lehrbetrieb
+**Wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb**
 § 100. (1) Die wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb müssen eine für die vorgesehene Verwendung in Betracht kommende angemessene Qualifikation aufweisen. Sie haben in ihrem Fach an der Erfüllung der Aufgaben der Universität in der Forschung oder bei der Entwicklung und Erschließung der Künste und in der Lehre mitzuarbeiten. Sie stehen in einem Arbeitsverhältnis zur Universität und sind Vollzeit- oder Teilzeitbeschäftigte.
 (2) Die Universität hat die berufliche Weiterbildung der Mitarbeiterinnen und Mitarbeiter gemäß Abs. 1 zu fördern.
+(3) Das wissenschaftliche und künstlerische Personal im Forschungs-, Kunst- und Lehrbetrieb besteht aus hauptberuflich und aus nebenberuflich tätigen Personen.
+(4) Nebenberuflich tätige Personen sind Personen, die
+- 1. ausschließlich in der Lehre tätig sind und
+- 2. nicht mehr als vier Semesterstunden lehren und
+- 3. nachweislich einer anderen vollen Sozialversicherungspflicht auf Grund von Einkünften im Ausmaß von mindestens 60 vH der Höchstbeitragsgrundlage gemäß § 108 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, unterliegen.
+(5) Nebenberufliches Lehrpersonal steht in einem freien Dienstverhältnis zur Universität; es kann sich ohne vorherige Zustimmung der Universität von anderen geeigneten Personen vertreten lassen.
+(6) § 98 ArbVG (personelles Informationsrecht) gilt auch für die Gruppe der nebenberuflich tätigen Personen, selbst wenn ein freies Dienstverhältnis oder eine selbständige Tätigkeit vorliegt.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40033995","since":"2002-10-01"} -->
@@ -1348,20 +1432,20 @@ im Forschungs-, Kunst- und Lehrbetrieb
 § 102. Privatdozentinnen und Privatdozenten sind Personen, denen auf Grund ihrer wissenschaftlichen oder künstlerischen Qualifikation von der Universität die Lehrbefugnis (venia docendi) für ein wissenschaftliches oder künstlerisches Fach verliehen wurde. Sie stehen in dieser Funktion in keinem Arbeitsverhältnis zur Universität.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40033997","since":"2002-10-01"} -->
+<!-- {"label":"§ 103","id":"NOR40110377","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Habilitation**
-§ 103. (1) Das Rektorat hat das Recht, auf Antrag die Lehrbefugnis (venia docendi) für ein ganzes wissenschaftliches oder künstlerisches Fach zu erteilen. Die beantragte Lehrbefugnis muss in den Wirkungsbereich der Universität fallen oder diesen sinnvoll ergänzen. Mit der Erteilung der Lehrbefugnis ist das Recht verbunden, die wissenschaftliche oder künstlerische Lehre an dieser Universität mittels deren Einrichtungen frei auszuüben sowie wissenschaftliche oder künstlerische Arbeiten (§§ 81 bis 83, § 124) zu betreuen und zu beurteilen.
-(2) Voraussetzung für die Erteilung der Lehrbefugnis ist der Nachweis einer hervorragenden wissenschaftlichen oder künstlerischen Qualifikation sowie der didaktischen Fähigkeiten der Bewerberin oder des Bewerbers.
+§ 103. (1) Das Rektorat hat das Recht, auf Antrag die Lehrbefugnis (venia docendi) für ein ganzes wissenschaftliches oder künstlerisches Fach zu erteilen. Die beantragte Lehrbefugnis muss in den Wirkungsbereich der Universität fallen. Mit der Erteilung der Lehrbefugnis ist das Recht verbunden, die wissenschaftliche oder künstlerische Lehre an dieser Universität mittels deren Einrichtungen frei auszuüben sowie wissenschaftliche oder künstlerische Arbeiten (§§ 81 bis 83, § 124) zu betreuen und zu beurteilen.
+(2) Voraussetzung für die Erteilung der Lehrbefugnis ist der Nachweis einer hervorragenden wissenschaftlichen oder künstlerischen Qualifikation und der mehrmaligen Lehrtätigkeit an anerkannten postsekundären Bildungseinrichtungen zum Nachweis der didaktischen Fähigkeiten der Bewerberin oder des Bewerbers.
 (3) Die vorgelegten schriftlichen Arbeiten müssen
 - 1. methodisch einwandfrei durchgeführt sein,
 - 2. neue wissenschaftliche Ergebnisse enthalten und
 - 3. die wissenschaftliche Beherrschung des Habilitationsfaches und die Fähigkeit zu seiner Förderung beweisen.
 Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung des künstlerischen Faches im Umfang der beantragten Lehrbefugnis beweisen.
 (4) Der Antrag auf Erteilung der Lehrbefugnis ist an das Rektorat zu richten. Dieses hat den Antrag, sofern er nicht mangels Zuständigkeit der Universität zurückzuweisen ist, an den Senat weiterzuleiten.
-(5) Die Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren im Senat haben auf Vorschlag der Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs vier Vertreterinnen oder Vertreter des angestrebten Habilitationsfaches, darunter zwei externe, als Gutachterinnen oder Gutachter über die vorgelegten wissenschaftlichen oder künstlerischen Arbeiten zu bestellen. Sie können diese Aufgabe aber auch an die Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs und des fachlich nahe stehenden Bereichs übertragen.
+(5) Die Vertreterinnen und Vertreter der Universitätsprofessorinnen und Universitätsprofessoren im Senat haben auf Vorschlag der Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs mindestens zwei Vertreterinnen oder Vertreter des angestrebten Habilitationsfaches, darunter mindestens eine externe oder einen externen, als Gutachterinnen oder Gutachter über die vorgelegten wissenschaftlichen oder künstlerischen Arbeiten zu bestellen. Sie können diese Aufgabe aber auch an die Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs und des fachlich nahe stehenden Bereichs übertragen.
 (6) Die Universitätsprofessorinnen und Universitätsprofessoren des Fachbereichs und des fachlich nahe stehenden Bereichs haben das Recht, Stellungnahmen zu den Gutachten abzugeben.
-(7) Der Senat hat eine entscheidungsbevollmächtigte Habilitationskommission einzusetzen. Die Universitätsprofessorinnen und Universitätsprofessoren stellen mehr als die Hälfte der Mitglieder der Habilitationskommission, die Studierenden mindestens ein Mitglied. Die Gutachterinnen und Gutachter gemäß Abs. 5 sind im selben Verfahren von der Mitgliedschaft in der Habilitationskommission ausgeschlossen.
+(7) Der Senat hat eine entscheidungsbevollmächtigte Habilitationskommission einzusetzen. Die Universitätsprofessorinnen und Universitätsprofessoren stellen mehr als die Hälfte der Mitglieder der Habilitationskommission, die Studierenden mindestens ein Mitglied.
 (8) Die Habilitationskommission entscheidet auf Grund der Gutachten und Stellungnahmen.
 (9) Das Rektorat erlässt auf Grund des Beschlusses der Habilitationskommission den Bescheid über den Antrag auf Erteilung der Lehrbefugnis. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 (10) Das Rektorat hat einen Beschluss der Habilitationskommission zurückzuverweisen, wenn wesentliche Grundsätze des Verfahrens verletzt wurden.
@@ -1391,12 +1475,12 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 (3) Jede Diensterfindung ist dem Rektorat unverzüglich zur Kenntnis zu bringen. Will die Universität die Diensterfindung zur Gänze oder ein Benützungsrecht daran für sich in Anspruch nehmen, hat das Rektorat dies der Erfinderin oder dem Erfinder innerhalb von drei Monaten mitzuteilen. Andernfalls steht dieses Recht der Erfinderin oder dem Erfinder zu.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40034001","since":"2002-10-01"} -->
+<!-- {"label":"§ 107","id":"NOR40110378","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **IV. Teil**
 **Personalrecht**
 **Ausschreibung und Aufnahme**
-§ 107. (1) Alle zur Besetzung offen stehenden Stellen sind vom Rektorat öffentlich auszuschreiben. Die Ausschreibungsfrist hat zumindest drei Wochen zu betragen.
+§ 107. (1) Alle zur Besetzung offen stehenden Stellen sind vom Rektorat öffentlich auszuschreiben. Stellen für das wissenschaftliche und künstlerische Personal gemäß § 94 Abs. 1 Z 4 sind international, zumindest EU-weit auszuschreiben. Die Ausschreibungsfrist hat zumindest drei Wochen zu betragen.
 (2) In folgenden Fällen kann von einer Ausschreibung abgesehen werden:
 - 1. bei der Besetzung von Stellen, die ausschließlich für Aufgaben in der Lehre und mit geringem Stundenausmaß (Lehrauftrag) vorgesehen sind, und
 - 2. bei Stellen für zeitlich befristete Drittmittelprojekte, denen ein qualifiziertes Auswahlverfahren vorausgegangen ist, wenn die Bestimmungen des Geldgebers dem nicht entgegenstehen.
@@ -1414,12 +1498,18 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 (4) Der Kollektivvertragsfähigkeit des Dachverbandes kommt im Verhältnis zur Kollektivvertragsfähigkeit anderer Interessenvertretungen oder Berufsvereinigungen der Arbeitgeberinnen und Arbeitgeber Vorrang zu.
 (5) Zum Zweck der eindeutigen Identifikation in dienstlichen Belangen darf eine aus der ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) durch bereichsspezifische Verschlüsselung abgeleitete Personenkennzeichnung des Universitätspersonals verwendet werden.
 
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40110387","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+
+**Gesetzliche Sonderregelung für Angehörige von Einrichtungen für Gerichtliche Medizin**
+§ 108a. Arbeitnehmerinnen und Arbeitnehmer, die einer Einrichtung für Gerichtliche Medizin zugeordnet sind, haben im Rahmen ihrer Aufgaben an der Erstellung von Gutachten und Befunden im gerichtlichen Verfahren mitzuwirken. Auftraggeberin für die Gutachten und Befunde ist die jeweils zuständige Ermittlungs- oder Justizbehörde.
+
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40034003","since":"2002-10-01"} -->
+<!-- {"label":"§ 109","id":"NOR40110379","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Dauer der Arbeitsverhältnisse**
 § 109. (1) Arbeitsverhältnisse können auf unbestimmte oder bestimmte Zeit abgeschlossen werden. Arbeitsverhältnisse auf bestimmte Zeit sind bei sonstiger Rechtsunwirksamkeit des Arbeitsvertrags auf höchstens sechs Jahre zu befristen, sofern in diesem Bundesgesetz nicht anderes bestimmt ist.
-(2) Eine mehrmalige unmittelbar aufeinanderfolgende Befristung ist nur bei Arbeitnehmerinnen und Arbeitnehmern, die im Rahmen von Drittmittelprojekten oder Forschungsprojekten beschäftigt werden, bei ausschließlich in der Lehre verwendetem Personal sowie bei Ersatzkräften zulässig. Die Gesamtdauer solcher unmittelbar aufeinanderfolgender Arbeitsverhältnisse einer Arbeitnehmerin oder eines Arbeitnehmers darf sechs Jahre, im Fall der Teilzeitbeschäftigung acht Jahre nicht überschreiten.
+(2) Eine mehrmalige unmittelbar aufeinanderfolgende Befristung ist nur bei Arbeitnehmerinnen und Arbeitnehmern, die im Rahmen von Drittmittelprojekten oder Forschungsprojekten beschäftigt werden, bei ausschließlich in der Lehre verwendetem Personal sowie bei Ersatzkräften zulässig. Die Gesamtdauer solcher unmittelbar aufeinanderfolgender Arbeitsverhältnisse einer Arbeitnehmerin oder eines Arbeitnehmers darf sechs Jahre, im Fall der Teilzeitbeschäftigung acht Jahre nicht überschreiten. Eine darüber hinausgehende einmalige Verlängerung bis zu insgesamt zehn Jahren, im Fall der Teilzeitbeschäftigung bis zu insgesamt zwölf Jahren, ist bei sachlicher Rechtfertigung, insbesondere für die Fortführung oder Fertigstellung von Forschungsprojekten und Publikationen zulässig.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40034004","since":"2002-10-01"} -->
@@ -1510,7 +1600,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 118. Von der BIG oder von anderen Dritten angemietete Liegenschaften, Bauwerke und Räumlichkeiten, die kurzfristig nicht zu universitären Zwecken benötigt werden, dürfen an Dritte weitergegeben werden, soweit dies auf Grund des Mietvertrags und des Mietrechtsgesetzes zulässig ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40034013","since":"2002-10-01"} -->
+<!-- {"label":"§ 119","id":"NOR40110380","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **VII. Teil**
 **Wissenschaftsrat**
@@ -1520,20 +1610,20 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 2. Beobachtung und Analyse des österreichischen Universitäts- und Wissenschaftssystems unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu dessen Weiterentwicklung.
 (3) Die Beschlüsse, Stellungnahmen und Empfehlungen des Wissenschaftsrats sind zu veröffentlichen.
 (4) Der Wissenschaftsrat hat dem Nationalrat ab 2004 zumindest alle drei Jahre im Wege der Bundesminsterin oder des Bundesministers einen Tätigkeitsbericht vorzulegen. Dieser Bericht hat auch Empfehlungen über die Grundausrichtung der Leistungsvereinbarungen mit den Universitäten unter Bedachtnahme auf die Standortentwicklung zu enthalten.
-(5) Der Wissenschaftsrat besteht aus zwölf Mitgliedern aus unterschiedlichen Bereichen der Gesellschaft, insbesondere der Wissenschaft und der Kunst, die von der Bundesregierung auf Vorschlag der Bundesministerin oder des Bundesministers bestellt werden. Dabei sind Frauen in entsprechender Anzahl zu berücksichtigen.
+(5) Der Wissenschaftsrat besteht aus zwölf Mitgliedern aus unterschiedlichen Bereichen der Gesellschaft, insbesondere der Wissenschaft und der Kunst, die von der Bundesregierung auf Vorschlag der Bundesministerin oder des Bundesministers bestellt werden. Der Wissenschaftsrat erstattet der Bundesministerin oder dem Bundesminister Vorschläge für die Nominierung der Mitglieder. Dabei sind Frauen in entsprechender Anzahl zu berücksichtigen.
 (6) Von der Mitgliedschaft im Wissenschaftsrat ausgeschlossen sind:
 - 1. akademische Funktionärinnen und Funktionäre der Universitäten gemäß § 6 sowie der in Österreich gemäß Universitäts-Akkreditierungsgesetz, BGBl. I Nr. 168/1999, akkreditierten Privatuniversitäten;
 - 2. Mitarbeiterinnen und Mitarbeiter des für die Universitäten zuständigen Bundesministeriums sowie
 - 3. Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder sonst eines allgemeinen Vertretungskörpers, Funktionäre einer politischen Partei sowie Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
-(7) Die Bundesregierung hat zunächst vier Personen zu Mitgliedern des Wissenschaftsrats zu bestellen. Diese erstatten der Bundesministerin oder dem Bundesminister Vorschläge für die Nominierung der acht weiteren Mitglieder.
-(8) Die Funktionsperiode der Mitglieder des Wissenschaftsrats ist von der Bundesregierung mit drei oder sechs Jahren festzusetzen und beginnt mit der konstituierenden Sitzung des Wissenschaftsrats. Eine einmalige Wiederbestellung ist zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Wissenschaftsrats ist für den Rest der Funktionsperiode des ausgeschiedenen Mitglieds ein neues Mitglied zu bestellen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 81/2009)
+(8) Die Funktionsperiode der Mitglieder des Wissenschaftsrats ist von der Bundesregierung anlässlich der Bestellung mit drei oder sechs Jahren festzusetzen und beginnt mit der Bestellung. Eine einmalige Wiederbestellung ist zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Wissenschaftsrats ist für den Rest der Funktionsperiode des ausgeschiedenen Mitglieds ein neues Mitglied zu bestellen.
 (9) Die Mitgliedschaft im Wissenschaftsrat endet
 - 1. durch Ablauf der Funktionsperiode,
 - 2. durch Verzicht,
 - 3. durch Abberufung,
 - 4. durch Tod.
 (10) Die Bundesministerin oder der Bundesminister beruft die konstituierende Sitzung des Wissenschaftsrats ein. Die oder der Vorsitzende wird aus dem Kreis der Mitglieder mit Stimmenmehrheit gewählt. Der Wissenschaftsrat gibt sich eine Geschäftsordnung.
-(11) Die Bundesregierung kann ein Mitglied des Wissenschaftsrats auf Antrag der Bundesministerin oder des Bundesministers oder auf Antrag der Mehrheit der Mitglieder des Wissenschaftsrats wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder körperlicher oder geistiger Eignung mit Bescheid von seiner Funktion abberufen.
+(11) Die Bundesregierung kann ein Mitglied des Wissenschaftsrats auf Antrag der Bundesministerin oder des Bundesministers oder auf Antrag der Mehrheit der Mitglieder des Wissenschaftsrats wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen.
 (12) Der Wissenschaftsrat ist beschlussfähig, wenn wenigstens die Hälfte der Mitglieder persönlich anwesend ist. Stimmübertragungen sind unzulässig.
 (13) Der Wissenschaftsrat ist berechtigt, in- und ausländische Expertinnen und Experten zu den Sitzungen einzuladen und Arbeitsgruppen einzurichten.
 (14) Die Mitglieder des Wissenschaftsrats erhalten für ihre Tätigkeit eine Vergütung, die von der Bundesministerin oder vom Bundesminister festzusetzen ist.
@@ -1638,28 +1728,27 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 § 123. Berufungskommissionen, Habilitationskommissionen und besondere Habilitationskommissionen, die vor dem vollen Wirksamwerden dieses Bundesgesetzes an der betreffenden Universität oder Universität der Künste konstituiert wurden und ihre Tätigkeit bereits aufgenommen haben, haben das Verfahren in ihrer bisherigen Zusammensetzung und nach den bisherigen Bestimmungen durchzuführen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40078134","since":"2006-06-10","amended_by":"BGBl. I Nr. 74/2006"} -->
+<!-- {"label":"§ 124","id":"NOR40110381","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **3. Abschnitt**
 **Studienrecht**
-§ 124. (1) Die an den Universitäten am 1. Oktober 2003 eingerichteten Diplom-, Bakkalaureats-, Magister- und Doktoratsstudien bleiben an diesen Universitäten, solange keine entgegenstehenden Entscheidungen gemäß § 54 dieses Bundesgesetzes getroffen werden, weiterhin eingerichtet. Auf diese Studien sind die jeweiligen Studienpläne in der am 1. Oktober 2003 geltenden Fassung weiterhin anzuwenden und diese Studienpläne dürfen gemäß § 25 Abs. 1 Z 10 auch abgeändert werden. An Absolventinnen und Absolventen dieser Diplomstudien sowie dieser Bakkalaureats- oder Magisterstudien sind jeweils jene akademischen Grade zu verleihen, die am 1. Oktober 2003 für die jeweiligen Studien vorgesehen sind.
-§ 80 bis § 80b UniStG sind sinngemäß anzuwenden. Werden an Stelle bestehender Studien gemäß § 54 Abs. 1 Bakkalaureats-, Magister- oder Doktoratsstudien eingerichtet, so sind in den Curricula den § 80 Abs. 2 und § 80a Abs. 2 UniStG entsprechende Übergangsbestimmungen vorzusehen.
+§ 124. (1) Die an den Universitäten am 1. Oktober 2003 eingerichteten Diplom-, Bakkalaureats-, Magister- und Doktoratsstudien bleiben an diesen Universitäten, solange keine entgegenstehenden Entscheidungen gemäß § 54 dieses Bundesgesetzes getroffen werden, weiterhin eingerichtet. Auf diese Studien sind die jeweiligen Studienpläne in der am 1. Oktober 2003 geltenden Fassung weiterhin anzuwenden und diese Studienpläne dürfen gemäß § 25 Abs. 1 Z 10 auch abgeändert werden. An Absolventinnen und Absolventen dieser Diplomstudien sowie dieser Bakkalaureats- oder Magisterstudien sind jeweils jene akademischen Grade zu verleihen, die am 1. Oktober 2003 für die jeweiligen Studien vorgesehen sind. § 80 bis § 80b UniStG sind sinngemäß anzuwenden. Werden an Stelle bestehender Studien gemäß § 54 Abs. 1 Bakkalaureats-, Magister- oder Doktoratsstudien eingerichtet, so sind in den Curricula den § 80 Abs. 2 und § 80a Abs. 2 UniStG entsprechende Übergangsbestimmungen vorzusehen.
+(1a) Für angebotene Diplomstudien sind die in Anlage 1 zum UniStG vorgesehenen akademischen Grade zu verleihen. Der Umfang dieser Diplomstudien richtet sich ebenfalls nach Anlage 1 zum UniStG.
 (2) Die Studienkommissionen haben bis zum 1. Juli 2003 allen gemäß UniStG erlassenen Studienplänen ECTS-Anrechnungspunkte im Sinne des § 13 Abs. 4 Z 9 und § 19 Abs. 4 UniStG zuzuteilen.
 (3) Die an den Universitäten am 31. Dezember 2003 gemäß UniStG eingerichteten Universitätslehrgänge und Vorbereitungslehrgänge bleiben an den Universitäten weiterhin eingerichtet. Auf diese Studien sind die jeweiligen Studienpläne in der am 31. Dezember 2003 geltenden Fassung weiterhin anzuwenden.
 (4) § 77 ist ab dem 1. Oktober 2003 anzuwenden. Für die Wiederholung von Prüfungen, die vor dem 1. Oktober 2003 negativ beurteilt wurden, ist statt § 77 dieses Bundesgesetzes der § 58 Abs. 1 bis Abs. 6 UniStG, in der zuletzt geltenden Fassung, anzuwenden.
 (5) Wird zu einem gemäß Abs. 1 eingerichteten Diplomstudium dieses Studium auch als Bakkalaureats- und Magisterstudien eingerichtet, so darf eine Zulassung zum Diplomstudium nicht mehr erfolgen. Die Übergangsbestimmungen dürfen für das Weiterstudium auf Grund der alten Vorschriften eine Übergangsfrist vorsehen, die höchstens der durchschnittlichen Studiendauer für dieses Diplomstudium entspricht.
 (6) Auf Anträge gemäß den §§ 27 und 28 UniStG, die vor dem 1. Jänner 2004 anhängig gemacht wurden, sind die §§ 27 und 28 UniStG, in der zuletzt geltenden Fassung, anzuwenden.
+(6a) Außeruniversitäre Bildungseinrichtungen, auf die zum Zeitpunkt des Inkrafttretens der Änderung des Universitätsgesetzes 2002 durch das Bundesgesetz BGBl. I Nr. 81/2009 eine Verordnung gemäß §§ 27 und 28 UniStG anzuwenden ist und die im Jahr 2009 diesen Lehrgang anbieten, haben bis zum 30. Juni 2010 das Recht auf Antragstellung um Verlängerung der Gültigkeitsdauer dieser Verordnung. Die Verordnungen sind bis längstens 31. Dezember 2012 zu befristen.
 (7) Auf jene Nostrifizierungsverfahren, die an den Universitäten gemäß § 6 Z 16 bis 21 vor dem 1. August 1998 anhängig gemacht wurden, ist statt § 90 dieses Bundesgesetzes § 49 KHStG anzuwenden. Auf jene Nostrifizierungsverfahren, die an den Universitäten gemäß § 6 Z 1 bis 15 vor dem 1. August 1997 anhängig gemacht wurden, ist statt § 90 dieses Bundesgesetzes § 40 AHStG anzuwenden. Auf jene Nostrifizierungsverfahren, die an den Universitäten bis zum 31. Dezember 2003 anhängig gemacht werden, sind statt § 90 dieses Bundesgesetzes die §§ 70 bis 73 UniStG anzuwenden.
 (8) Auf ordentliche Studierende, die an den Universitäten vor dem 1. Jänner 2004 zu einem individuellen Diplomstudium zugelassen wurden, ist § 17 UniStG weiterhin anzuwenden.
 (9) § 64 Abs. 1 Z 6 und § 78 Abs. 1 sind nur für jene Lehrgänge universitären Charakters anzuwenden, denen die Berechtigung zur Bezeichnung nach dem 1. September 2001 verliehen wurde.
 (10) Bisherige Bakkalaureatsstudien und Magisterstudien gelten als Bachelorstudien und Masterstudien gemäß § 51 Abs. 2 Z 4 und 5, bisherige Bakkalaureatsarbeiten und Magisterarbeiten gelten als Bachelorarbeiten und Masterarbeiten gemäß § 51 Abs. 2 Z 7 bis 8.
 (11) Bis zur Änderung der akademischen Grade aufgrund des § 51 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 in den betreffenden Curricula sind die bisherigen akademischen Grade weiter zu verleihen.
 (12) Absolventinnen und Absolventen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 74/2006 das Studium begonnen haben, sind jene akademischen Grade zu verleihen, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 74/2006 für dieses Studium vorgesehen sind. Über Antrag sind anstelle dieser akademischen Grade die akademischen Grade „Bachelor ...“, oder „Master ...“, jeweils mit dem im Curriculum festgelegten Zusatz zu verleihen, wenn diese akademischen Grade in den Curricula festgelegt sind.
-(13) Absolventinnen und Absolventen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 74/2006 aufgrund eines abgeschlossenen Bakkalaureats- oder Magisterstudiums das Recht zur Führung eines akademischen Grades „Bakkalaurea/Bakkalaureus
-...“, oder „Magistra/Magister ...“, jeweils mit einem Zusatz, sowie „Diplom-Ingenieurin/Diplom-Ingenieur“, erworben haben, sind berechtigt, anstelle dieser akademischen Grade die akademischen Grade „Bachelor …“ oder „Master …“, jeweils mit dem im Curriculum festgelegten Zusatz zu führen, wenn diese akademischen Grade in den Curricula festgelegt sind. Auf Antrag hat die Universität, die den akademischen Grad verliehen hat, darüber eine Bestätigung auszustellen.
+(13) Absolventinnen und Absolventen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 74/2006 aufgrund eines abgeschlossenen Bakkalaureats- oder Magisterstudiums das Recht zur Führung eines akademischen Grades „Bakkalaurea/Bakkalaureus ...“, oder „Magistra/Magister ...“, jeweils mit einem Zusatz, sowie „Diplom-Ingenieurin/Diplom-Ingenieur“, erworben haben, sind berechtigt, anstelle dieser akademischen Grade die akademischen Grade „Bachelor …“ oder „Master …“, jeweils mit dem im Curriculum festgelegten Zusatz zu führen, wenn diese akademischen Grade in den Curricula festgelegt sind. Auf Antrag hat die Universität, die den akademischen Grad verliehen hat, darüber eine Bestätigung auszustellen.
 (14) Auf Anträge auf Anerkennung von Dissertationen gemäß § 85, die vor dem In-Kraft-Treten des § 85 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 anhängig gemacht wurden, ist § 85 in der bis dahin geltenden Fassung anzuwenden.
-(15) Ordentliche Studierende, die Doktoratsstudien betreiben, welche mit einem Arbeitsaufwand von mindestens
-120 ECTS-Anrechnungspunkten vor dem In-Kraft-Treten des § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 eingerichtet wurden, sind berechtigt, diese Studien bis längstens 30. September 2017 nach diesen Vorschriften abzuschließen. Ab dem Studienjahr 2009/10 darf eine Zulassung zu einem Doktoratsstudium, dessen Mindeststudiendauer weniger als drei Jahre beträgt, nicht mehr erfolgen.
+(15) Ordentliche Studierende, die Doktoratsstudien betreiben, welche mit einem Arbeitsaufwand von mindestens 120 ECTS-Anrechnungspunkten vor dem In-Kraft-Treten des § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 eingerichtet wurden, sind berechtigt, diese Studien bis längstens 30. September 2017 nach diesen Vorschriften abzuschließen. Ab dem Studienjahr 2009/10 darf eine Zulassung zu einem Doktoratsstudium, dessen Mindeststudiendauer weniger als drei Jahre beträgt, nicht mehr erfolgen.
 
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40066268","since":"2005-07-29"} -->
@@ -1679,7 +1768,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (6) Die Bundesregierung kann auf Vorschlag der Bundesministerin oder des Bundesministers in einem Studium, das von einem am 1. Oktober 2009 bestehenden deutschen Numerus-Clausus-Studium betroffen ist, auf Antrag aller Universitäten, an denen das betreffende Studium angeboten wird, durch Verordnung eine Zahl an Studienplätzen für Studienanfängerinnen und Studienanfänger festsetzen und die Rektorate ermächtigen, ein qualitatives Aufnahmeverfahren festzulegen, wenn durch die erhöhte Nachfrage ausländischer Staatsangehöriger die Studienbedingungen in diesen Studien unvertretbar sind. Vor dem Antrag des Rektorates der jeweiligen Universität ist dem Senat Gelegenheit zu einer Stellungnahme zu geben, die innerhalb einer Frist von zwei Wochen erstattet werden muss. Die Mindestzahl an Studienplätzen darf die durchschnittliche Anzahl der Studierenden dieses Studiums der drei Jahre vor der Festsetzung nicht unterschreiten.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40034019","since":"2002-10-01"} -->
+<!-- {"label":"§ 125","id":"NOR40110383","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **4. Abschnitt**
 **Überleitung des Personals**
@@ -1698,6 +1787,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (11) Eine Beamtin oder ein Beamter, die oder der in ein Arbeitsverhältnis zur Universität übertritt, hat keinen Anspruch auf Abfertigung gemäß § 26 und § 54 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Wird eine Beamtin oder ein Beamter, die oder der gemäß § 21 BDG 1979 in Verbindung mit § 26 Abs. 3 Gehaltsgesetz 1956 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Arbeitsverhältnis zur Universität aufgenommen, hat sie oder er der Universität die anlässlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 Gehaltsgesetz 1956 erhaltene Abfertigung zu erstatten.
 (12) Für dem “Amt der Universität ...” zugewiesene Beamtinnen und Beamten hat die Universität dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwands zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamtinnen und Beamten einzubehaltenden Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamtinnen und Bundesbeamten gemäß § 22 Gehaltsgesetz 1956 ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Ab 1. Jänner 2004 geleistete besondere Pensionsbeiträge und Überweisungsbeträge sind umgehend und in voller Höhe an den Bund zu überweisen. Die sonstigen Zahlungen an den Bund sind jeweils am 10. des betreffenden Monats fällig.
 (13) Für Beamtinnen und Beamte an den Universitäten gilt das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994.
+(14) Beamtinnen und Beamte, die einer Einrichtung für Gerichtliche Medizin zugeordnet sind, haben im Rahmen ihrer Dienstpflichten an der Erstellung von Gutachten und Befunden in gerichtlichen Verfahren mitzuwirken. Auftraggeberin ist die jeweils zuständige Ermittlungs- oder Justizbehörde.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40034020","since":"2002-10-01"} -->
@@ -1719,10 +1809,10 @@ entscheidet die Bundesministerin oder der Bundesminister.
 § 127. Hinsichtlich der Rechtsstellung der Lehrlinge des Bundes, die am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an der Universität in einem Ausbildungsverhältnis gemäß Berufsausbildungsgesetz, BGBl. Nr. 142/1969, stehen, tritt nach dem Stichtag keine Änderung ein. Die Universität tritt in die Ausbildungsverpflichtung des Bundes ein.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40034022","since":"2002-10-01"} -->
+<!-- {"label":"§ 128","id":"NOR40110384","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **Neuaufnahmen**
-§ 128. Für ab dem Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes an der Universität neu aufgenommene Arbeitnehmerinnen und Arbeitnehmer gilt bis zum In-Kraft-Treten eines Kollektivvertrags gemäß § 108 Abs. 3 das Vertragsbedienstetengesetz 1948 mit Ausnahme der §§ 4, 32 und 34 als Inhalt des Arbeitsvertrags mit der Universität.
+§ 128. Für ab dem Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes an der Universität neu aufgenommene Arbeitnehmerinnen und Arbeitnehmer gilt bis zum In-Kraft-Treten eines Kollektivvertrags gemäß § 108 Abs. 3 das Vertragsbedienstetengesetz 1948 mit Ausnahme der §§ 4, 32 und 34 als Inhalt des Arbeitsvertrags mit der Universität. § 108a ist anzuwenden.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40034023","since":"2002-10-01"} -->
@@ -1833,7 +1923,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (4) Die Universitäten haben dafür zu sorgen, dass bestehenden Auflagen, Bedingungen und Widmungen bestmöglich entsprochen wird. Eine interne personenbezogene Drittmittel-Zuweisung des damit verbundenen Vermögenswertes ist dadurch nicht ausgeschlossen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40102139","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 141","id":"NOR40110385","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **6. Abschnitt**
 **Budget**
@@ -1847,15 +1937,18 @@ entscheidet die Bundesministerin oder der Bundesminister.
   - c) Universität Graz, Institutsgebäude Merangasse, bis einschließlich 2004;
   - d) Universität für Bodenkultur Wien, Institutsgebäude Muthgasse II, bis einschließlich 2006;
   - e) Universität für Bodenkultur Wien, Peter-Jordanstraße 65, bis einschließlich 2011;
-  - f) Universitätszentrum Althanstraße: Verpflichtungen aus dem bestehenden Mietvertrag mit der Universitätszentrum Althanstraße Erweiterungsgesellschaft mbH bis einschließlich 2011 bzw. im Fall des Erwerbs der Liegenschaft durch die BIG die Mietaufwendungen ab 2004;
+  - f) Universitätszentrum Althanstraße: Verpflichtungen aus dem bestehenden Mietvertrag mit der Universitätszentrum Althanstraße Erweiterungsgesellschaft mbH bis einschließlich 2013 bzw. im Fall des Erwerbs der Liegenschaft durch die BIG die Mietaufwendungen ab 2004;
 - 4. den Kostenersätzen des Bundes gemäß § 55 Z 2 und 3 des Krankenanstaltengesetzes, die den Universitäten gemäß § 6 Z 4 bis 6 zusätzlich zum jährlichen Globalbetrag für die Jahre 2004 bis 2006 zur Verfügung zu stellen sind.
 (3) Für die erste Leistungsvereinbarungsperiode (§ 121 Abs. 17) gilt § 12 Abs. 7 mit der Maßgabe, dass der auf die Universität entfallende Anteil des Globalbetrags gemäß § 141 Abs. 1 und 2 an die Stelle eines Drittels des Globalbudgets tritt.
 (4) Zusätzlich zu den Leistungen des Bundes gemäß Abs. 1 und 2 wird den Universitäten für das Jahr 2004 einmalig ein Betrag von 11 000 000 Euro und ab diesem Jahr ein jährlicher Betrag von 4 000 000 Euro zur Finanzierung der durch die Implementierung dieses Bundesgesetzes verursachten Aufwendungen zur Verfügung gestellt.
 (5) Zur Finanzierung von Anreizen für die erfolgreiche Umstrukturierung der Organisation und des Studienbereichs der Universitäten im Sinne der Profilentwicklung werden von der Bundesministerin oder vom Bundesminister vom Globalbudget jeder Universität für das Jahr 2005 0,4 vH und für das Jahr 2006 0,8 vH einbehalten.
 (6) Den Universitäten sind mit dem Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes die jeweils bestehenden Rücklagen gemäß § 53 Abs. 2 des Bundeshaushaltsgesetzes zur Verfügung zu stellen. Dies gilt auch für veranlagte Mittel.
 (7) Für die erste Leistungsperiode (§ 121 Abs. 17) ist § 13 Abs. 8 mit der Maßgabe anzuwenden, dass der auf die Universität entfallende Anteil des Globalbetrages gemäß § 141 Abs. 1 und 2 abzüglich des Teilbetrags für das formelgebundene Budget bis zur Rechtskraft des Bescheides als provisorisches Grundbudget der Universität gilt.
-(8) Die Universitäten haben einen Anspruch gegenüber dem Bund auf jenen Betrag, welcher der jeweiligen Universität bei Geltung des § 91 Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002 zufließen würde (Studienbeitragsersatz, der sich mit der Anzahl der Studierenden entwickelt), zusätzlich zur Universitätsfinanzierung aus Bundesmitteln gemäß § 12. Weiters haben die Universitäten gegenüber dem Bund einen Anspruch auf jenen Betrag, der jenen Studierenden erlassen wird, die die Kriterien des § 92 Abs. 1 Ziffer 4 bis 6 erfüllen.
-(9) Die den Universitäten durch BGBl. I Nr. 134/2008 entstehenden nachgewiesenen Mehrkosten sind den Universitäten zur Gänze und dauerhaft aus dem Bundeshaushalt zusätzlich zur Universitätsfinanzierung aus Bundesmitteln gemäß § 12 zu ersetzen. Bei der Festlegung der Höhe des Ersatzes ist auf international übliche Betreuungsverhältnisse Bedacht zu nehmen.
+(8) Die Universitäten erhalten von 2009 bis einschließlich 2013 jährlich einen Gesamtbetrag von 157 Mio. € als Ersatz für den Entfall von Studienbeiträgen. Die Aufteilung dieses Betrages erfolgt nach folgenden Regeln:
+- 1. als Sockelbetrag erhält jede Universität jährlich den zweifachen Betrag der tatsächlichen Einnahmen aus den Studienbeiträgen im Wintersemester 2008/09 abzüglich des zweifachen Betrages der tatsächlichen Einnahmen aus den Studienbeiträgen im Sommersemester 2009;
+- 2. die Differenz zwischen 157 Mio. € und dem Betrag gemäß Z 1 wird entsprechend dem Anteil der jeweiligen Universität an der Gesamtzahl jener ordentlichen Studierenden des dem Kalenderjahr vorangegangenen Studienjahres aufgeteilt, die im betreffenden Studienjahr im Rahmen eines Diplom-, Bachelor- oder Masterstudiums mindestens 8 ECTS-Punkte erworben bzw. Prüfungen über mindestens 4 Semesterstunden erfolgreich abgelegt haben oder im betreffenden Studienjahr im Rahmen eines Doktoratsstudiums zumindest in einem Semester zugelassen waren und die vorgesehene Studiendauer um nicht mehr als zwei Semester überschritten haben.
+(9) Die Universitäten haben gegenüber dem Bund Anspruch auf die durch die Änderung der Rechtslage durch BGBl. I Nr. 134/2008 entstehenden nachgewiesenen Mehrkosten bezüglich der Studienbeiträge sowie auf die nachgewiesenen Mehrkosten für die gemäß § 13 zu vereinbarenden zusätzlichen Studienplätze.
+(10) Ab Beginn des Jahres 2014 hat die Bundesministerin oder der Bundesminister den als Ersatz für den Entfall der Studienbeiträge jährlich zur Verfügung stehenden Betrag einvernehmlich mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 festzusetzen. Die Festsetzung dieses Betrages erfolgt unter Berücksichtigung der in der jeweils vorangegangenen Leistungsvereinbarungsperiode eingetretenen Veränderung der Studierendenzahlen. Die Aufteilung dieses Betrages erfolgt unter sinngemäßer Anwendung des Abs. 8.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034036","since":"2002-10-01"} -->
