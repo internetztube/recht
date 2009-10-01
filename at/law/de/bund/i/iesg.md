@@ -301,11 +301,11 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (5) Auf die Jahresabrechnung nach Abs. 3 hat der Fonds dem Sozialversicherungsträger monatlich Abschlagszahlungen im Ausmaß von je einem Zwölftel der Summe der Vorjahresabrechnungen zu gewähren.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40099632","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 13b","id":"NOR40108433","since":"2009-10-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz**
-§ 13b. (1) Vom Arbeitgeber zu leistende Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, schuldet der Insolvenz-Entgelt-Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse, soweit diese längstens zwei Jahre vor der Konkurseröffnung oder einem gemäß § 1 Abs. 1 gleichgestellten Beschluss rückständig sind. Die Verrechnung hat zwischen der Bauarbeiter-Urlaubs- und Abfertigungskasse und dem Fonds nach Maßgabe der folgenden Bestimmungen im direkten Wege zu erfolgen.
-(2) § 13a Abs. 3 und 4 gelten mit der Maßgabe, dass an die Stelle der Sozialversicherungsträger und der Dienstnehmerbeitragsanteile die Bauarbeiter-Urlaubs- und Abfertigungskasse und die Zuschläge treten. Auf die Jahresabrechnungen nach § 13a Abs. 3 hat der Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse vierteljährliche Abschlagszahlungen im Ausmaß von je einem Viertel der Summe der Vorjahresabrechnungen zu gewähren.
+§13b. (1) Vom Arbeitgeber zu leistende Zuschläge nach dem BUAG schuldet der Insolvenz-Entgelt-Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse, soweit diese längstens zwei Jahre vor der Konkurseröffnung oder einem gemäß §1 Abs.1 gleichgestellten Beschluss rückständig sind und nicht Beschäftigungszeiten betreffen, für die der Arbeitnehmer keinen Anspruch gegenüber der Bauarbeiter-Urlaubs- und Abfertigungskasse (§§4a und8 sowie §§13c Abs.1 und 13j Abs.1 Z5 BUAG) erwirbt. Die Verrechnung hat zwischen der Bauarbeiter-Urlaubs- und Abfertigungskasse und dem Fonds nach Maßgabe der folgenden Bestimmungen im direkten Wege zu erfolgen.
+(2) §13a Abs.3 und 4 gelten mit der Maßgabe, dass an die Stelle der Sozialversicherungsträger und der Dienstnehmerbeitragsanteile die Bauarbeiter-Urlaubs- und Abfertigungskasse und die Zuschläge treten. Auf die Jahresabrechnungen nach §13a Abs.3 hat der Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse vierteljährliche Abschlagszahlungen im Ausmaß von je einem Viertel der Summe der Vorjahresabrechnungen zu gewähren.
 
 ## § 13c
 <!-- {"label":"§ 13c","id":"NOR40099634","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
