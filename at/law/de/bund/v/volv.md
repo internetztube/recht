@@ -48,13 +48,13 @@ language_status: "official"
 - 3. die Schutz- und Vorbeugemaßnahmen entsprechend anpassen, um ein erneutes Überschreiten des Grenzwertes zu verhindern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40075156","since":"2006-01-26"} -->
+<!-- {"label":"§ 4","id":"NOR40110592","since":"2009-10-01","amended_by":"BGBl. II Nr. 302/2009"} -->
 
 **Auslösewert**
-§ 4. (1) Die Exposition der Arbeitnehmer/innen sollte, soweit dies nach dem Stand der Technik möglich ist, keinen der folgenden Auslösewerte überschreiten. Wenn die Exposition der Arbeitnehmer/innen einen der folgenden Auslösewerte für Vibrationen überschreitet, sind §§ 6 bis 9 anzuwenden. Wenn die Exposition der Arbeitnehmer/innen einen der folgenden Auslösewerte für Lärm überschreitet, sind §§ 8 Abs. 1 und 14 Abs. 1 anzuwenden. Die individuelle Wirkung von persönlicher Schutzausrüstung ist hierbei nicht zu berücksichtigen. Die Auslösewerte betragen:
-- 1. Für Hand-Arm-Vibrationen: a tief hw,8h = 2,5 m/s2;
-- 2. Für Ganzkörper-Vibrationen: a tief w,8h = 0,5 m/s2;
-- 3. Für gehörgefährdenden Lärm: L tief A,EX,8h = 80 dB bzw. p tief peak = 112 Pa (entspricht: L tief C,peak = 135 dB).
+§ 4. Die Exposition der Arbeitnehmer/innen sollte, soweit dies nach dem Stand der Technik möglich ist, keinen der folgenden Auslösewerte überschreiten. Wenn die Exposition der Arbeitnehmer/innen einen der folgenden Auslösewerte für Vibrationen überschreitet, sind § 8 Abs. 1 und § 9 Abs. 3 anzuwenden. Wenn die Exposition der Arbeitnehmer/innen einen der folgenden Auslösewerte für Lärm überschreitet, sind §§ 8 Abs. 1 und 14 Abs. 1 anzuwenden. Die individuelle Wirkung von persönlicher Schutzausrüstung ist hierbei nicht zu berücksichtigen. Die Auslösewerte betragen:
+- 1. Für Hand-Arm-Vibrationen: ahw,8h = 2,5 m/s2;
+- 2. Für Ganzkörper-Vibrationen: aw,8h = 0,5 m/s2;
+- 3. Für gehörgefährdenden Lärm: LA,EX,8h = 80 dB bzw. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40075157","since":"2006-01-26"} -->
@@ -136,12 +136,12 @@ die repräsentative Exposition ergibt sich aus dem höheren der beiden Werte, wo
 - 3. Grenzwerte für bestimmte Räume.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40075162","since":"2006-01-26"} -->
+<!-- {"label":"§ 10","id":"NOR40110593","since":"2009-10-01","amended_by":"BGBl. II Nr. 302/2009"} -->
 
 **Bauliche und raumakustische Maßnahmen**
-§ 10. (1) Im Maßnahmenprogramm nach § 9 sind bauliche Maßnahmen zur Vermeidung oder Verringerung der Exposition, wie die Gestaltung und Auslegung der Räume und Arbeitsplätze festzulegen. Bei Lärm sind nach Möglichkeit raumakustische Maßnahmen mit einem mittleren Schallabsorptionsgrad von Alpha tief m,B = 0,25 (leerer Raum, Planungswert) oder Alpha tief m = 0,3 (eingerichteter Raum) für die Oktavbandmittenfrequenzen von 500, 1000 und 2000 Hz zu setzen.
+§ 10. (1) Im Maßnahmenprogramm nach § 9 sind bauliche Maßnahmen zur Vermeidung oder Verringerung der Exposition, wie die Gestaltung und Auslegung der Räume und Arbeitsplätze festzulegen. Bei Lärm sind nach Möglichkeit raumakustische Maßnahmen mit einem mittleren Schallabsorptionsgrad von mindestens αm,B = 0,25 (leerer Raum, Planungswert) oder mindestens αm = 0,3 (eingerichteter Raum) für die Oktavbandmittenfrequenzen von 500, 1000 und 2000 Hz zu setzen.
 (2) Raumakustische Maßnahmen im Sinne des Abs. 1 müssen jedenfalls gesetzt werden, wenn damit unterschritten werden kann
-- 1. die jeweilige Expositionsgrenze für bestimmte Räume (§ 5),
+- 1. der jeweilige Grenzwert für bestimmte Räume (§ 5),
 - 2. bei gehörgefährdendem Lärm der Expositionsgrenzwert.
 
 ## § 11
@@ -210,7 +210,7 @@ die repräsentative Exposition ergibt sich aus dem höheren der beiden Werte, wo
 - 2. Richtlinie 2002/44/EG über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (Vibrationen), ABl. Nr. L 177 vom 06.07.2002 S. 13.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40110596","since":"2009-09-19","amended_by":"BGBl. II Nr. 302/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40110594","since":"2009-10-01","amended_by":"BGBl. II Nr. 302/2009"} -->
 
 Übergangs- und Schlussbestimmungen
 § 17. (1) Gemäß § 114 Abs. 1 und 2 ASchG wird festgestellt, dass § 65 Abs. 2 bis 4 ASchG gleichzeitig mit dieser Verordnung in Kraft tritt.
@@ -250,34 +250,35 @@ als die i-te Teilexpositionsdauer von n und mit
 als i-ter Teildauerschallpegel von n.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40075171","since":"2006-01-26"} -->
+<!-- {"label":"Anl. 2","id":"NOR40110595","since":"2009-10-01","amended_by":"BGBl. II Nr. 302/2009"} -->
 
-ANHANG B
-Definition und Bewertung: Vibrationsgrößen
-Hand-Arm-Vibrationen:
-Die Bewertung des Ausmaßes der Exposition gegenüber Hand-Arm-Vibrationen erfolgt anhand der Berechnung des auf einen Bezugszeitraum von 8 Stunden normierten Tagesexpositionswertes a tief hw,8h; dieser wird ausgedrückt als die Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der bewerteten Beschleunigung in den drei orthogonalen Richtungen a tief hwx, a tief hwy, a tief hwz gemäß Kapitel 4 und 5 sowie Anhang A ÖNORM EN ISO 5349-1:2001.
-a tief hw = Wurzel a 2 tief hwx + a 2 tief hwy + a 2
-tief hwz und a tief hw,8h = a tief hw,Te . Wurzel T tief e/T tief o
-mit T tief e als tatsächlicher Expositionsdauer
-zum Beurteilungszeitraum T tief o von 8 h.
-Zusammengesetzte Exposition bei Hand-Arm-Vibrationen:
-Setzt sich Ausmaß und Dauer der Einwirkung von Hand-Arm-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt-Expositionszeitraum T tief e aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
-n
-a tief hw, T tief e = Wurzel(1/T tief e) . Sigma a 2
-i=1
-n
-tief hw, T tief e,i . T tief e,i mit T tief e = Sigma T tief e,i
-i=1
-als gesamte Expositionsdauer, T tief e,i als i-te Teilexpositionsdauer von n und mit a tief hw,Te,i als i-te Teilexposition von n.
-Ganzkörper-Vibrationen:
-Die Bewertung des Ausmaßes der Exposition gegenüber Ganzkörper-Vibrationen erfolgt anhand der Berechnung der Tagesexposition a tief w,8h; diese wird ausgedrückt als die äquivalente Dauerbeschleunigung für einen Zeitraum von 8 Stunden, berechnet als der höchste Wert der Effektivwerte der bewerteten Beschleunigungen in den drei orthogonalen Richtungen (1,4 a tief wx, 1,4 a tief wy, a tief wz) für eine/n sitzende/n oder stehende/n Arbeitnehmer/in gemäß Abschnitt 5, 6 und 7 sowie Anhängen A und B ISO 2631-1:1997.
-a tief w = Wurzel 1,4 2 . a 2 tief wx + 1,4 2 . a 2 tief wy + a 2 tief wz und a tief w,8h = a tief w,Te . Wurzel T tief e/T tief o mit T tief e als tatsächlicher Expositionsdauer zum Beurteilungszeitraum T tief o von 8 h.
-Zusammengesetzte Exposition bei Ganzkörper-Vibrationen:
-Setzt sich Ausmaß und Dauer der Einwirkung von Ganzkörper-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt - Expositionszeitraum T tief e aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
-n
-a tief w,Te = Wurzel(1/T tief e) . Sigma a 2 tief w,Te,i .
-i=1
-n
-T tief e,i mit T tief e = Sigma T tief e,i als gesamte
-i=1
-Expositionsdauer, T tief e,i als i-te Teilexpositionsdauer von n und mit a tief w,Te,i als i-te Teilexposition von n.
+**ANHANG B**
+**Definition und Bewertung: Vibrationsgrößen**
+**Hand-Arm-Vibrationen:**
+Die Bewertung des Ausmaßes der Exposition gegenüber Hand-Arm-Vibrationen erfolgt anhand der Berechnung des auf einen Bezugszeitraum von 8 Stunden normierten Tagesexpositionswertes ahw,8h; dieser wird ausgedrückt als die Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der bewerteten Beschleunigung in den drei orthogonalen Richtungen ahwx, ahwy, ahwz gemäß Kapitel 4 und 5 sowie Anhang A ÖNORM EN ISO 5349-1:2001.
+/Dokumente/Bundesnormen/NOR40110595/image001.png
+und
+/Dokumente/Bundesnormen/NOR40110595/image002.png
+mit Te als tatsächlicher Expositionsdauer zum Beurteilungszeitraum To von 8 h.
+**Zusammengesetzte Exposition bei Hand-Arm-Vibrationen:**
+Setzt sich Ausmaß und Dauer der Einwirkung von Hand-Arm-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt-Expositionszeitraum Te aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
+/Dokumente/Bundesnormen/NOR40110595/image003.png
+mit
+/Dokumente/Bundesnormen/NOR40110595/image004.png
+als gesamte Expositionsdauer, Te,i als i-te Teilexpositionsdauer von n und mit
+/Dokumente/Bundesnormen/NOR40110595/image005.png
+als i-te Teilexposition von n.
+**Ganzkörper-Vibrationen:**
+Die Bewertung des Ausmaßes der Exposition gegenüber Ganzkörper-Vibrationen erfolgt anhand der Berechnung des auf den Bezugszeitraum von 8 Stunden normierten Tagesexpositionswertes aw,8h; dieser wird ausgedrückt als Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der bewerteten Beschleunigung in den drei orthogonalen Richtungen 1,4.awx, 1,4.awy, awz, gemäß Abschnitt 5, 6 und 7 sowie Anhängen A und B der ÖNORM ISO 2631-1:2005 mit der Maßgabe, dass für sitzende oder stehende Arbeitnehmer/innen die Vektorsumme heranzuziehen ist:
+/Dokumente/Bundesnormen/NOR40110595/image006.png
+und
+/Dokumente/Bundesnormen/NOR40110595/image007.png
+mit Te als tatsächlicher Expositionsdauer zum Beurteilungszeitraum To von 8 h.
+**Zusammengesetzte Exposition bei Ganzkörper-Vibrationen:**
+Setzt sich Ausmaß und Dauer der Einwirkung von Ganzkörper-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt – Expositionszeitraum Te aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
+/Dokumente/Bundesnormen/NOR40110595/image008.png
+mit
+/Dokumente/Bundesnormen/NOR40110595/image004.png
+als gesamte Expositionsdauer, Te,i als i-te Teilexpositionsdauer von n und mit
+/Dokumente/Bundesnormen/NOR40110595/image009.png
+als i-te Teilexposition von n.
