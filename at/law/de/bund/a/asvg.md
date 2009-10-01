@@ -6594,7 +6594,7 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlußfassung dem jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2) anzuzeigen.
 
 ## § 447a
-<!-- {"label":"§ 447a","id":"NOR40095005","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 447a","id":"NOR40105961","since":"2009-10-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Ausgleichsfonds der Gebietskrankenkassen**
 § 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen zu gewährleisten und nach Maßgabe der vorhandenen Mittel entsprechend den nachfolgend angeführten Bestimmungen Zahlungen an die Gebietskrankenkassen zu leisten.
@@ -6606,7 +6606,7 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 - 4. die Einnahmen nach § 447f Abs. 9;
 - 5. sonstige Einnahmen.
 (4) Die Gebietskrankenkassen haben einen Beitrag im Ausmaß von 2,0 % ihrer Beitragseinnahmen zu entrichten. Dieser Beitrag ist von der Summe der für das vorhergehende Kalenderjahr fällig gewordenen Beiträge zu ermitteln; er ist in zwei gleichen Teilbeträgen jeweils am 1. April und am 1. Oktober eines jeden Kalenerjahres dem Hauptverband zu überweisen. Der Betrag nach Abs. 3 Z 2 ist monatlich bis zum 25. des Folgemonates vom Bundesminister für Finanzen an den Ausgleichsfonds der Gebietskrankenkassen zu überweisen.
-(5) Von den Jahreseinnahmen (Abs. 3 Z 1 bis 4) sind 10 % zur Bildung einer Rücklage zu verwenden, die nur zur Deckung eines außerordentlichen Aufwandes herangezogen werden darf. Erreicht diese Rücklage die Höhe von 0,5 % der Summe der Beitragseinnahmen aller am Fonds beteiligten Gebietskrankenkassen im vorangegangenen Kalenderjahr, dann ist sie nicht weiter zu erhöhen. Die Rücklage ist zinsbringend im Sinne des § 446 anzulegen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 52/2009)
 (6) Die Einnahmen des Fonds nach Abs. 3 Z 1 bis 4, einschließlich allfälliger Vermögenserträgnisse, sind für die Bereiche
 - 1. Ausgleich unterschiedlicher Strukturen,
 - 2. Ausgleich unterschiedlicher Liquidität,
