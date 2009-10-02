@@ -50,15 +50,12 @@ language_status: "official"
 (3) Der Beihilfeempfänger ist verpflichtet, soweit ihm eine Umsatzsteuer-Identifikationsnummer (UID-Nummer) erteilt wurde, der AMA das Finanzamt, bei dem er zur Umsatzsteuer erfasst ist, die diesbezügliche Steuernummer sowie die UID-Nummer bekanntzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40101468","since":"2009-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40110979","since":"2009-10-02","amended_by":"BGBl. II Nr. 319/2009"} -->
 
 **3. Abschnitt**
 **Verwendung von Kasein und Kaseinat**
 **Genehmigung**
-§ 5. Der Antrag auf Erteilung der gemäß den in § 1 genannten Rechtsakten erforderlichen Genehmigung für eine Verwendung von Kasein und Kaseinat
-- 1. bei der Herstellung von Schmelzkäse im Sinne des Codes 0406 30 der Kombinierten Nomenklatur (KN), von Schmelzkäse gerieben des KN-Codes ex 0406 20 oder Schmelzkäse in Pulverform des KN-Codes ex 0406 20 (im Folgenden Schmelzkäse genannt)
-- 2. bei der Beimischung zu Erzeugnissen des KN-Codes 0406, soweit diese nicht in Z 1 genannt werden,
-ist bei der AMA zu stellen.
+§ 5. Der Antrag auf Erteilung der gemäß den in § 1 genannten Rechtsakten erforderlichen Genehmigung für eine Verwendung von Kasein und Kaseinat bei der Beimischung zu Erzeugnissen des KN-Codes 0406 der Kombinierten Nomenklatur ist bei der AMA zu stellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40101461","since":"2008-09-01"} -->
@@ -93,10 +90,10 @@ ist bei der AMA zu stellen.
 (5) Im Falle automationsunterstützter Buchführung oder Führung anderer Unterlagen sind auf seine Kosten den Prüforganen auf Verlangen Ausdrucke mit den erforderlichen Angaben zu erstellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40101464","since":"2008-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40110980","since":"2009-10-02","amended_by":"BGBl. II Nr. 319/2009"} -->
 
 **Kosten**
-§ 9. Soweit bei Kontrollen auf Grund von in § 1 genannten Rechtsakten Proben entnommen oder Warenuntersuchungen veranlasst werden, sind der AMA die entsprechenden Auslagen für die Verpackung und die Beförderung der Proben sowie für die Warenuntersuchungen zu erstatten. Kostenschuldner ist, wer den Antrag auf Beihilfe gestellt hat oder das Unternehmen, das Käse herstellt.
+§ 9. Soweit Probenentnahmen oder Warenuntersuchungen auf Verlangen von Antragstellern bzw. Antragstellerinnen vorgenommen werden, sind die entsprechenden Kosten von den Antragstellern bzw. Antragstellerinnen zu tragen. Andernfalls besteht keine Kostentragungspflicht.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40101465","since":"2008-09-01"} -->
