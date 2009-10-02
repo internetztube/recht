@@ -97,10 +97,10 @@ Auf Verlangen der AMA hat der Antragsteller bzw. die Antragstellerin das Vorlieg
 (7) Der Beihilfeempfänger bzw. die Beihilfeempfängerin ist verpflichtet, soweit ihm bzw. ihr eine Umsatzsteuer-Identifikationsnummer (UID-Nummer) erteilt wurde, der AMA das Finanzamt, bei dem er bzw. sie zur Umsatzsteuer erfasst ist, die diesbezügliche Steuernummer und die UID-Nummer bekanntzugeben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40102931","since":"2008-12-04"} -->
+<!-- {"label":"§ 11","id":"NOR40110982","since":"2009-10-02","amended_by":"BGBl. II Nr. 319/2009"} -->
 
 **Kosten**
-§ 11. Soweit bei Kontrollen auf Grund von in § 1 genannten Rechtsakten Proben entnommen oder Warenuntersuchungen veranlasst werden, sind der AMA die entsprechenden Auslagen für die Verpackung und die Beförderung der Proben sowie für die Warenuntersuchungen nach den Kriterien des Anhangs I der Verordnung (EG) Nr. 2799/1999 und der Anlage zu erstatten. Kostenschuldner bzw. Kostenschuldnerin ist, wer den Antrag auf Beihilfe gestellt hat.
+§ 11. Soweit Probenentnahmen oder Warenuntersuchungen auf Verlangen von Antragstellern bzw. Antragstellerinnen vorgenommen werden, sind die entsprechenden Kosten von den Antragstellern bzw. Antragstellerinnen zu tragen. Andernfalls besteht keine Kostentragungspflicht.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40102932","since":"2008-12-04"} -->
