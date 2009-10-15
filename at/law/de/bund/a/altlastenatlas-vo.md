@@ -83,7 +83,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40105017","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40111023","since":"2009-10-15","amended_by":"BGBl. II Nr. 325/2009"} -->
 
 **Anhang 2**
 **Kärnten**
@@ -114,15 +114,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 5.9.1990 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 28.6.1991 |
-| ALTLAST K4: Flatschacherstraße-Lastenstraße |
-| Bezirk: | Klagenfurt |
-| Gemeinde: | Klagenfurt |
-| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
-| Grundstücksnummern: | 558/2, 879, 947 |
+| ALTLAST K4: Flatschacherstraße/Lastenstraße |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Klagenfurt St. Ruprecht bei Klagenfurt (72175) 879, 886, .947 |
 | Art der Altlast: | Altstandort |
-| Datum der Altlastausweisung: 5.9.1990 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| Datum der Altlastausweisung: | 5.9.1990 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 | ALTLAST K5: Donau Chemie Brückl |
 | Bezirk: | St. Veit an der Glan |
 | Gemeinde: | Brückl |
@@ -335,7 +332,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40105018","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
+<!-- {"label":"Anl. 3","id":"NOR40111025","since":"2009-10-15","amended_by":"BGBl. II Nr. 325/2009"} -->
 
 **Anhang 3**
 **Niederösterreich**
@@ -630,14 +627,11 @@ language_status: "official"
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 31.7.2000 |
 | ALTLAST N33: Werft Korneuburg |
-| Bezirk: | Korneuburg |
-| Gemeinde: | Korneuburg |
-| Katastralgemeinde: | Korneuburg (11006) |
-| Grundstücksnummern: | 533/10, 533/15, 533/17, 533/24, 533/49, 533/50, 533/56, 533/57, 916/1, 916/2, .1325, .1326, .1327, .1328, 1334/2, 1334/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Korneuburg Korneuburg (11006) 533/17, 533/49, 533/57, 533/62, 533/63, 533/64, 533/65, 533/66, 533/67, 533/68, 533/69, 533/70, 533/71, 533/72, 533/73, 533/74, 533/75, 533/76, 533/77, .768, .769, 916/1, 916/2, 917, 1264/1, 1264/2, 1334/2, 1334/4, 1334/5, 1334/6 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 6.7.1999 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 | ALTLAST N34: Neunkirchner Schraubenwerke |
 | Bezirk: | Neunkirchen |
 | Gemeinde: | Neunkirchen |
@@ -909,9 +903,21 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.10.2008 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| ALTLAST N64: Industriegelände Moosbierbaum – Teilfläche Nord |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Tulln Zwentendorf an der Donau Erpersdorf (20121) 502/2 Dürnrohr (20115) 414/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.10.2009 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| ALTLAST N65: Deponie OMV – Zwölfaxing |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Zwölfaxing Zwölfaxing (05224) 641/3, 646/5 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.10.2009 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40105019","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
+<!-- {"label":"Anl. 4","id":"NOR40111026","since":"2009-10-15","amended_by":"BGBl. II Nr. 325/2009"} -->
 
 **Anhang 4**
 **Oberösterreich**
@@ -1590,6 +1596,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 10.4.2009 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST O76: Kokerei Linz |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz St. Peter (45208) 146/12, 147/4, 179/1, 324/4, 366, 1063/3, 1063/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.10.2009 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40101774","since":"2008-10-15","amended_by":"BGBl. II Nr. 348/2008"} -->
@@ -1682,7 +1694,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40105020","since":"2009-04-10","amended_by":"BGBl. II Nr. 86/2009"} -->
+<!-- {"label":"Anl. 6","id":"NOR40111027","since":"2009-10-15","amended_by":"BGBl. II Nr. 325/2009"} -->
 
 **Anhang 6**
 **Steiermark**
@@ -1690,7 +1702,7 @@ language_status: "official"
 | Bezirk: | Leibnitz |
 | Gemeinde: | Stocking |
 | Katastralgemeinde: | Sukdull (66428) |
-| Grundstücksnummern: | 37/1, 812/4, 812/11 |
+| Grundstücksnummern: | .37/1, 812/4, 812/11 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 25.7.1990 |
 | Prioritätenklasse: | 2 |
@@ -1741,14 +1753,11 @@ language_status: "official"
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
 | ALTLAST ST7: Gärtnerei Thianich |
-| Bezirk: | Graz-Umgebung |
-| Gemeinde: | Zettling |
-| Katastralgemeinde: | Zettling (63294) |
-| Grundstücksnummern: | 51/5 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Zettling Zettling (63294) 51/5 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 26.8.1992 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 6.11.1992 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 | ALTLAST ST8: Bildröhrenwerk Lebring |
 | Bezirk: | Leibnitz |
 | Gemeinde: | Lebring-Sankt Margarethen |
@@ -1812,7 +1821,7 @@ language_status: "official"
 | Bezirk: | Deutschlandsberg |
 | Gemeinde: | Eibiswald |
 | Katastralgemeinde: | Eibiswald (61112) |
-| Grundstücksnummern: | 70, 923/3 |
+| Grundstücksnummern: | .70, 923/3 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.9.1993 |
 | Prioritätenklasse: | 2 |
@@ -1875,7 +1884,7 @@ language_status: "official"
 | Bezirk: | Judenburg |
 | Gemeinde: | Judenburg |
 | Katastralgemeinde: | Judenburg (65013) |
-| Grundstücksnummern: | 58/1, .949 |
+| Grundstücksnummern: | .58/1, .949 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 26.3.2001 |
 | Prioritätenklasse: | - |
