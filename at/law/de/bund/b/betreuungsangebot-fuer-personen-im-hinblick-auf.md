@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40108333","since":"2009-07-07","amended_by":"BGBl. II Nr. 213/2009"} -->
+<!-- {"label":"Art. 1","id":"NOR40111150","since":"2009-10-21","amended_by":"BGBl. II Nr. 340/2009"} -->
 
 - 1. im Burgenland:
 Ambulantes Betreuungsangebot
@@ -65,70 +65,74 @@ Wienerstraße 40
 | Nikolaigasse 43 |
 | 9500 Villach |
 | Oikos |
-| Verein für Suchtkranke „Haus 90“ |
-| Wörthersee Süduferstraße 90 |
-| 9027 Klagenfurt-Viktring |
+| Verein für Suchtkranke „Haus 10“ |
+| Ludwiggasse 10 |
+| 9020 Klagenfurt |
 - 3. in Niederösterreich:
-Ambulantes Betreuungsangebot
-Niederösterreichische Suchtberatung
-Marienplatz 1 (Salvatorianerkloster)
-2130 Mistelbach
-Psychosoziale Zentren GmbH
-Suchtberatung Gänserndorf
-Bahnstraße 51
-2230 Gänserndorf
-Psychosoziale Zentren GmbH
-Suchtberatung Tulln
-Königstetterstraße 1
-3430 Tulln
-Psychosoziale Zentren GmbH
-Suchtberatung Bruck/Leitha
-Leithagürtel 17
-2460 Bruck/Leitha
-Suchtberatung Baden des Anton-Proksch-Instituts
-Helenenstraße 40/4/41
-2500 Baden
-Suchtberatung Wiener Neustadt des Anton-Proksch-Instituts
-Lange Gasse 18
-2700 Wiener Neustadt
-Suchtberatung der Caritas
-Psychosozialer Dienst Amstetten
-Hauptplatz 37
-3300 Amstetten
-Suchtberatung der Caritas
-Psychosozialer Dienst Krems
-Bahnzeile 1
-3500 Krems
-Suchtberatung der Caritas
-Psychosozialer Dienst Melk
-Stadtgraben 10
-3390 Melk
-Suchtberatung der Caritas
-Psychosozialer Dienst St. Pölten
-Dr. Karl Renner Promenade 12
-3100 St. Pölten
-Suchtberatung der Caritas
-Psychosozialer Dienst Zwettl
-Landstraße 29
-3910 Zwettl
-Stationäres Betreuungsangebot
-Anton-Proksch-Institut
-Langzeittherapiestation Mödling
-Husarentempelgasse 3
-2340 Mödling
-Landesklinikum Mostviertel Amstetten/Mauer
-Drogenstation Pavillon 9
-Hausmeningerstraße 221
-3362 Mauer/Amstetten
-Verein Grüner Kreis
-2872 Mönichkirchen Nr. 25
-Zukunftsschmiede Voggeneder GmbH
-Therapeutische Einrichtung zur Rehabilitation
-und Integration ehemaliger drogen-, alkohol- und
-medikamentenabhängiger Personen
-Rauchengern Nr. 8
-3021 Pressbaum
-Verwaltung: 1130 Wien, Bergenstammgasse 9b/8
+| Ambulantes Betreuungsangebot |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Bruck/Leitha |
+| Leithagürtel 17 |
+| 2460 Bruck/Leitha |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Gänserndorf |
+| Bahnstraße 51 |
+| 2230 Gänserndorf |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Schwechat |
+| Wienerstraße 1/Top 6 |
+| 2320 Schwechat |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Tulln |
+| Königstetterstraße 1 |
+| 3430 Tulln |
+| Suchtberatung Baden des Anton-Proksch-Instituts |
+| Helenenstraße 40/4/41 |
+| 2500 Baden |
+| Suchtberatung Neunkirchen des Anton-Proksch-Instituts |
+| Eltzgasse 9 |
+| 2620 Neunkirchen |
+| Suchtberatung Wiener Neustadt des Anton-Proksch-Instituts |
+| Lange Gasse 18 |
+| 2700 Wiener Neustadt |
+| Suchtberatung der Caritas |
+| Psychosozialer Dienst Amstetten |
+| Hauptplatz 37 |
+| 3300 Amstetten |
+| Suchtberatung der Caritas |
+| Psychosozialer Dienst Krems |
+| Bahnzeile 1 |
+| 3500 Krems |
+| Suchtberatung der Caritas |
+| Psychosozialer Dienst Melk |
+| Stadtgraben 10 |
+| 3390 Melk |
+| Suchtberatung der Caritas |
+| Psychosozialer Dienst St. Pölten |
+| Dr. Karl Renner Promenade 12 |
+| 3100 St. Pölten |
+| Suchtberatung der Caritas |
+| Psychosozialer Dienst Zwettl |
+| Landstraße 29 |
+| 3910 Zwettl |
+| Stationäres Betreuungsangebot |
+| Anton-Proksch-Institut |
+| Langzeittherapiestation Mödling |
+| Husarentempelgasse 3 |
+| 2340 Mödling |
+| Landesklinikum Mostviertel Amstetten/Mauer |
+| Drogenstation Pavillon 9 |
+| Hausmeningerstraße 221 |
+| 3362 Mauer/Amstetten |
+| Verein Grüner Kreis |
+| 2872 Mönichkirchen Nr.25 |
+| Zukunftsschmiede Voggeneder GmbH |
+| Therapeutische Einrichtung zur Rehabilitation |
+| und Integration ehemaliger drogen-, alkohol- und |
+| medikamentenabhängiger Personen |
+| Rauchengern Nr.8 |
+| 3021 Pressbaum |
+| Verwaltung: 1130 Wien, Bergenstammgasse 9b/8 |
 - 4. in Oberösterreich:
 Ambulantes Betreuungsangebot
 Circle Jugend- und Drogenberatungsstelle Richard-Wagner-Straße 3
@@ -161,84 +165,87 @@ Oberösterreichische Landesnervenklinik Wagner-Jauregg
 Wagner-Jauregg-Weg 15
 4020 Linz
 - 5. in Salzburg:
-Ambulantes Betreuungsangebot
-Christian-Doppler-Klinik Salzburg Universitätsklinik für Psychiatrie und Psychotherapie II/Suchtmedizin -
-Drogenambulanz
-Ignaz-Harrer-Straße 79
-5020 Salzburg
-Landesverband für Psychohygiene
-Drogenberatung Salzburg
-St. Julien-Straße 9a
-5020 Salzburg
-Landesverband für Psychohygiene
-Substitutionsstelle für Opiatabhängige
-Auerspergstraße 46
-5020 Salzburg
-Sozialmedizinischer Dienst – Drogenberatung des Amtes der Salzburger Landesregierung Fanny-von-Lehnert-Strasse 1
-5020 Salzburg
+| Ambulantes Betreuungsangebot |
+| Christian-Doppler-Klinik Salzburg |
+| Universitätsklinik für Psychiatrie und Psychotherapie II |
+| Drogenambulanz |
+| Ignaz-Harrer-Straße 79 |
+| 5020 Salzburg |
+| Landesverband für Psychohygiene |
+| Drogenberatung Salzburg |
+| St. Julien-Straße 9a |
+| 5020 Salzburg |
+| Landesverband für Psychohygiene |
+| Substitutionsstelle für Opiatabhängige |
+| Auerspergstraße 46 |
+| 5020 Salzburg |
+| Sozialmedizinischer Dienst – Drogenberatung des |
+| Amtes der Salzburger Landesregierung |
+| Fanny-von-Lehnert-Strasse 1 |
+| 5020 Salzburg |
 - 6. in der Steiermark:
-Ambulantes Betreuungsangebot
-BAS – Betrifft Alkohol und Sucht
-Steirischer Verein für Suchtkrankenhilfe
-Dreihackengasse 1
-8020 Graz
-BAS – Betrifft Alkohol und Sucht
-Beratungsstelle Hartberg
-Rotkreuzplatz 1
-8230 Hartberg
-BAS – Betrifft Alkohol und Sucht
-Beratungsstelle Mürzzuschlag
-Wienerstraße 3/3
-8680 Mürzzuschlag
-BIZ - Obersteiermark
-Hauptplatz 6, 2. Stock
-8700 Leoben
-Drogenberatungsstelle des Landes
-Amt der Steiermärkischen Landesregierung
-Leonhardstraße 84/II
-8010 Graz
-Hilfswerk Steiermark GmbH
-Psychosozialer Dienst
-Hauptplatz 22
-8490 Bad Radkersburg
-Hilfswerk Steiermark GmbH
-Psychosozialer Dienst
-Ödterstraße 3
-8330 Feldbach
-Hilfswerk Steiermark GmbH
-Psychosozialer Dienst
-Burgenlandstraße 1
-8280 Fürstenfeld
-Hilfswerk Steiermark GmbH
-Drogenberatungsstelle
-Psychosoziales Zentrum Graz Umgebung Süd
-Marktplatz 2-4
-8071 Hausmannstätten
-Landeskrankenhaus – Univ. Klinikum Graz
-Univ. Klinik für Psychiatrie
-Auenbruggerplatz 31
-8036 Graz
-Landesnervenklinik Sigmund Freud
-Abteilung für Abhängigkeitserkrankungen
-Wagner Jauregg-Platz 13
-8053 Graz
-Sozialmedizinisches Zentrum Liebenau
-Verein für praktische Sozialmedizin
-Liebenauer Hauptstraße 102 - 104a
-8041 Graz
-Verein für psychische und soziale Lebensberatung
-Drogenberatung
-Liechtensteingasse 1
-8750 Judenburg
-Verein für psychische und soziale Lebensberatung
-Drogenberatung
-Bahnstraße 4
-8720 Knittelfeld
-Stationäres Betreuungsangebot
-Landesnervenklinik Sigmund Freud
-Abteilung für Abhängigkeitserkrankungen
-Wagner Jauregg-Platz 13
-8053 Graz
+| Ambulantes Betreuungsangebot |
+| BAS – Betrifft Alkohol und Sucht |
+| Steirischer Verein für Suchtkrankenhilfe |
+| Dreihackengasse 1 |
+| 8020 Graz |
+| BAS – Betrifft Alkohol und Sucht |
+| Beratungsstelle Hartberg |
+| Rotkreuzplatz 1 |
+| 8230 Hartberg |
+| BAS – Betrifft Alkohol und Sucht |
+| Beratungsstelle Mürzzuschlag |
+| Wienerstraße 3/3 |
+| 8680 Mürzzuschlag |
+| BIZ - Obersteiermark |
+| Hauptplatz 6, 2. Stock |
+| 8700 Leoben |
+| Drogenberatungsstelle des Landes |
+| Amt der Steiermärkischen Landesregierung |
+| Leonhardstraße 84/II |
+| 8010 Graz |
+| Hilfswerk Steiermark GmbH |
+| Psychosozialer Dienst |
+| Hauptplatz 22 |
+| 8490 Bad Radkersburg |
+| Hilfswerk Steiermark GmbH |
+| Psychosozialer Dienst |
+| Ödterstraße 3 |
+| 8330 Feldbach |
+| Hilfswerk Steiermark GmbH |
+| Psychosozialer Dienst |
+| Burgenlandstraße 1 |
+| 8280 Fürstenfeld |
+| Hilfswerk Steiermark GmbH |
+| Drogenberatungsstelle |
+| Psychosoziales Zentrum Graz Umgebung Süd |
+| Marktplatz 2-4 |
+| 8071 Hausmannstätten |
+| Landesnervenklinik Sigmund Freud |
+| Abteilung für Abhängigkeitserkrankungen |
+| Wagner Jauregg-Platz 13 |
+| 8053 Graz |
+| Sozialmedizinisches Zentrum Liebenau |
+| Verein für praktische Sozialmedizin |
+| Liebenauer Hauptstraße 102 - 104a |
+| 8041 Graz |
+| Verein für psychische und soziale Lebensberatung |
+| Drogenberatung |
+| Liechtensteingasse 1 |
+| 8750 Judenburg |
+| Verein für psychische und soziale Lebensberatung |
+| Drogenberatung |
+| Bahnstraße 4 |
+| 8720 Knittelfeld |
+| Verein für psychische und soziale Lebensberatung |
+| Drogen- und Suchtberatungsstelle Murau |
+| Anna Neumanngasse 16 |
+| 8850 Murau |
+| Stationäres Betreuungsangebot |
+| Landesnervenklinik Sigmund Freud |
+| Abteilung für Abhängigkeitserkrankungen |
+| Wagner Jauregg-Platz 13 |
+| 8053 Graz |
 - 7. in Tirol:
 | Ambulantes Betreuungsangebot |
 | Ambulante Suchtpräventionsstelle der |
@@ -247,7 +254,7 @@ Wagner Jauregg-Platz 13
 | Ing.-Etzel-Straße 5/3. St. |
 | 6020 Innsbruck |
 | Drogenberatungsstelle des |
-| Jugendzentrums Z 6 |
+| Jugendzentrums Z6 |
 | Dreiheiligenstraße 9 |
 | 6020 Innsbruck |
 | Universitätsklinik für Psychiatrie Innsbruck |
@@ -262,7 +269,7 @@ Wagner Jauregg-Platz 13
 | Stationäres Betreuungsangebot |
 | Haus am Seespitz |
 | Kurzzeittherapie für Drogenabhängige |
-| 6212 Maurach Nr. 124 |
+| 6212 Maurach Nr.124 |
 | Psychiatrisches Krankenhaus des Landes Tirol |
 | Drogenentzugsstation B3 |
 | Thurnfeldgasse 14 |
@@ -373,4 +380,4 @@ Herrengasse 41
 | Evangelisches Haus Hadersdorf - WOBES |
 | Mauerbachstraße 34 |
 | 1140 Wien |
-Diese Kundmachung ersetzt die Kundmachung BGBl. II Nr. 379/1997, zuletzt geändert durch BGBl. II Nr. 344/2007.
+Diese Kundmachung ersetzt die Kundmachung BGBl.II Nr.379/1997, zuletzt geändert durch BGBl.II Nr.344/2007.
