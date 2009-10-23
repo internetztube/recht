@@ -43,3 +43,8 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR40086092","since":"2006-12-29"} -->
 
 § 4. Die Verordnung des Bundesministers für soziale Sicherheit und Generationen über empfohlene Impfungen vom 17. April 2003, BGBl. II Nr. 223/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 400/2003, tritt mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40111152","since":"2009-10-23","amended_by":"BGBl. II Nr. 341/2009"} -->
+
+§ 5. § 3a tritt mit 27. Oktober 2009 in Kraft.
