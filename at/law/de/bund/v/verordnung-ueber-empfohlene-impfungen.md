@@ -39,6 +39,11 @@ language_status: "official"
 
 § 3. Eine Impfung zur Vorbeugung vor Gefahren durch eine aktuelle bioterroristische Bedrohung und eine Impfung im Zusammenhang mit bioterroristischen Angriffen oder kriegerischen Auseinandersetzungen stellt eine Impfung im Sinne des § 1b Abs. 2 des Impfschadengesetzes dar.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40111151","since":"2009-10-27","amended_by":"BGBl. II Nr. 341/2009"} -->
+
+§ 3a. Eine Impfung im Sinne des § 1b Abs. 2 des Impfschadengesetzes ist eine Impfung gegen Neue Influenza A(H1N1), sofern diese mit einem für Österreich zugelassenen Impfstoff erfolgt und wenn und solange die Weltgesundheitsorganisation (WHO) eine Influenzapandemie ausgerufen hat.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40086092","since":"2006-12-29"} -->
 
