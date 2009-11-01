@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094654","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40107510","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -24,7 +24,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 - 3. der Abschluß von Geldkreditverträgen und die Gewährung von Gelddarlehen (Kreditgeschäft);
 - 4. der Kauf von Schecks und Wechseln, insbesondere die Diskontierung von Wechseln (Diskontgeschäft);
 - 5. die Verwahrung und Verwaltung von Wertpapieren für andere (Depotgeschäft);
-- 6. die Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks;
+- 6. die Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten, Bankschecks und Reiseschecks, wobei die Laufzeit der Kreditierung bei Kreditkarten nicht beschränkt ist;
 - 7. der Handel auf eigene oder fremde Rechnung mit
   - a) ausländischen Zahlungsmitteln (Devisen- und Valutengeschäft);
   - b) Geldmarktinstrumenten;
@@ -54,15 +54,16 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 20. die Ausgabe von elektronischem Geld (E-Geldgeschäft)
 - 21. die Hereinnahme und Veranlagung von Abfertigungsbeiträgen und Selbständigenvorsorgebeiträgen (Betriebliches Vorsorgekassengeschäft);
 - 22. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten sowie von Reiseschecks (Wechselstubengeschäft);
-- 23. der räumliche Transfer von Vermögenswerten, ausgenommen physische Transporte, durch Annahme von Geld oder sonstigen Zahlungsmitteln vom Auftraggeber und Auszahlung einer entsprechenden Summe in Geld oder sonstigen Zahlungsmitteln an den Empfänger durch unbare Übertragung, Kommunikation, Überweisung oder sonstige Verwendung eines Zahlungs- oder Abrechnungssystems (Finanztransfergeschäft).
+- 23. (anm.: aufgehoben durch BGBl. I Nr. 66/2009)
 (2) Ein Finanzinstitut ist, wer kein Kreditinstitut im Sinne des Abs. 1 ist und berechtigt ist, eine oder mehrere der folgenden Tätigkeiten gewerbsmäßig durchzuführen, sofern er diese als Haupttätigkeit betreibt:
 - 1. Der Abschluß von Leasingverträgen (Leasinggeschäft);
 - 2. (Anm.: aufgehoben durch BGBl. I Nr. 35/2003)
 - 3. die Beratung von Unternehmen über die Kapitalstruktur, die industrielle Strategie und in damit verbundenen Fragen sowie die Beratung und die Erbringung von Dienstleistungen auf dem Gebiet der Zusammenschlüsse und Übernahme von Unternehmen;
 - 4. (Anm.: aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
-- 6. die Erbringung von Schließfachverwaltungsdiensten.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Durchführung der in § 3 Abs. 2 Z 1 bis 3 WAG 2007 genannten Tätigkeiten berechtigt.
+- 6. die Erbringung von Schließfachverwaltungsdiensten;
+- 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 5 ZaDiG genannten Finanztransfergeschäftes sowie zu den in § 5 Abs. 2 Z 2 ZaDiG genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Durchführung der in § 3 Abs. 2 Z 1 bis 3 WAG 2007 genannten Tätigkeiten berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
@@ -262,7 +263,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
     - cc) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40094656","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40107512","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -274,7 +275,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 6. Unternehmen, die Förderungsgesellschaften sind, keine Gelder vom Publikum aufnehmen und zu mindestens 51 vH im Eigentum von öffentlich-rechtlichen Körperschaften stehen, hinsichtlich des Kapitalfinanzierungsgeschäftes;
 - 7. die Oesterreichische Kontrollbank Aktiengesellschaft in Bezug auf Rechtsgeschäfte im Rahmen der Ausfuhrförderung gemäß dem Ausfuhrförderungsgesetz 1981 und dem Ausfuhrfinanzierungsförderungsgesetz 1981 hinsichtlich der §§ 22 bis 22q und 25 bis 27;
 - 8. den Fonds zur Förderung der wissenschaftlichen Forschung gemäß § 2 Forschungs- und Technologieförderungsgesetz – FTFG, BGBl. Nr. 434/1982, sowie die Österreichische Forschungsförderungsgesellschaft mbH hinsichtlich der vom Fonds bzw. der Gesellschaft vergebenen Förderdarlehen;
-- 9. den Betrieb des Wechselstubengeschäfts (§ 1 Abs. 1 Z 22) und des Finanztransfergeschäfts (§ 1 Abs. 1 Z 23) hinsichtlich § 1 Abs. 3, § 5 Abs. 1 Z 5, 12 und 13, §§ 22 bis 23, § 24, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 25 bis 29, § 30, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 31 bis 34, §§ 36, 37 und 39a, §§ 42 bis 65, soweit nicht die Mitwirkung an der Erstellung des Konzernabschlusses des übergeordneten Kreditinstitutes erforderlich ist, §§ 66 bis 68, § 73 Abs. 1 Z 1, §§ 74 bis 76, § 78 Abs. 1 bis 7 und des XIX. Abschnitts;
+- 9. den Betrieb des Wechselstubengeschäfts (§ 1 Abs. 1 Z 22) und des Finanztransfergeschäfts (§ 103j Abs. 2 in Verbindung mit § 1 Abs. 2 Z 5 ZaDiG) hinsichtlich § 1 Abs. 3, § 5 Abs. 1 Z 5, 12 und 13, §§ 22 bis 23, § 24, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 25 bis 29, § 30, soweit es sich um ein übergeordnetes Kreditinstitut handeln würde, §§ 31 bis 34, §§ 36, 37 und 39a, §§ 42 bis 65, soweit nicht die Mitwirkung an der Erstellung des Konzernabschlusses des übergeordneten Kreditinstitutes erforderlich ist, §§ 66 bis 68, § 73 Abs. 1 Z 1, §§ 74 bis 76, § 78 Abs. 1 bis 7 und des XIX. Abschnitts; wobei die Ausnahme für den Betrieb des Finanztransfergeschäftes gemäß § 103j Abs. 2 in Verbindung mit § 1 Abs. 2 Z 5 ZaDiG bis 30. April 2011 befristet ist und nur auf Kreditinstitute anwendbar ist, die ihre Konzession bereits vor dem 25. Dezember 2007 erhalten haben; diese Kreditinstitute haben § 17 ZaDiG anzuwenden;
 - 10. Kreditinstitute im Sinne des § 5 Z 3 KStG 1988 hinsichtlich der §§ 22i, 26, 26a, 39a und 74.
 (2) Die Bestimmungen des § 25 Abs. 3 bis 14 und des § 74 Abs. 3 Z 3 finden keine Anwendung auf
 - 1. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Geldmarkt-, Konsortial-, Treuhand- oder Auftragsgeschäfte, insbesondere für den Bund oder andere Gebietskörperschaften und die Finanzierung von Ausfuhrgeschäften betreiben;
@@ -404,7 +405,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (6) Die Abwickler haben die Gläubiger jährlich durch Veröffentlichung in den Bekanntmachungsblättern gemäß Abs. 3 über den Stand der Abwicklung zu unterrichten. Bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, sind einzeln zu unterrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40089784","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40107515","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -416,8 +417,8 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (4) Nach der Mitteilung gemäß Abs. 3, spätestens aber nach Ablauf einer zweimonatigen Frist, darf das Kreditinstitut gemäß Abs. 1 die Zweigstelle errichten und den Geschäftsbetrieb aufnehmen.
 (5) Das Kreditinstitut gemäß Abs. 1 hat der FMA jede Änderung der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Die FMA kann sich hierzu gemäß Abs. 3 Z 1 oder 2 äußern.
 (6) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftsmitgliedstaates an die FMA, welche der Tätigkeiten nach Anhang I der Richtlinie 2006/48/EG ausgeübt werden sollen.
-(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74, 75, 93 Abs. 8 und 8a, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 36, 38 bis 59, 61 bis 66 und 69 bis 71 WAG 2007 und die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
-(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 93 Abs. 8 und 8a, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 25, 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74, 75, 93 Abs. 8 und 8a, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 36, 38 bis 59, 61 bis 66 und 69 bis 71 WAG 2007 die §§ 4 und 26 bis 48 ZaDiG und die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 93 Abs. 8 und 8a, 94 und 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die übrigen in § 69 genannten Bundesgesetze die §§ 4 und 26 bis 48 ZaDiG und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40089785","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
@@ -1323,7 +1324,7 @@ Soweit in Anhang V der Richtlinie 2006/49/EG eine Wahlmöglichkeit vorgesehen is
 (3) Überschreitet ein Kreditinstitut an zwölf aufeinander folgenden Meldestichtagen in der Meldung gemäß § 74 Abs. 2 eine der in Abs. 1 Z 1 oder 2 oder einmalig eine der in Abs. 1 Z 3 oder 4 genannten Grenzen, so hat es ab dem nächstfolgenden Geschäftsjahr das Mindesteigenmittelerfordernis für das Handelsbuch gemäß § 22o Abs. 1 zu ermitteln und dies der FMA und der Oesterreichischen Nationalbank unverzüglich anzuzeigen. Von dieser Ermittlung des Mindesteigenmittelerfordernisses kann nach Ablauf von zwei Geschäftsjahren abgegangen werden, sofern in diesem Zeitraum die Grenzen des Abs. 1 Z 1 und 2 nie überschritten wurden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40104864","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40107516","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **5. Unterabschnitt: Eigenmittel**
 **Eigenmittel**
@@ -1392,8 +1393,8 @@ Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung
 (13) Von den Eigenmitteln sind nach Maßgabe des Abs. 14 abzuziehen:
 - 1. Immaterielle Anlagewerte gemäß Position 9 der Aktiva der Anlage 2 zu § 43, Teil 1; an deren Stelle langfristige immaterielle Vermögenswerte einschließlich des Firmenwerts, wenn das Wahlrecht gemäß § 29a zur Ermittlung der Ordnungsnormen nach internationalen Rechnungslegungsstandards in Anspruch genommen wurde;
 - 2. der Bilanzverlust sowie materielle negative Ergebnisse im laufenden Geschäftsjahr;
-- 3. mittelbar und unmittelbar gehaltene Anteilsrechte, nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen Kreditinstituten oder in Finanzinstituten besitzt, an deren Kapital es mittelbar oder unmittelbar zu mehr als 10 vH beteiligt ist;
-- 4. mittelbar und unmittelbar gehaltene Anteilsrechte an anderen Kredit- oder Finanzinstituten bis zu 10 vH des Kapitals dieser Institute sowie nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen als den in Z 3 genannten Kreditinstituten oder Finanzinstituten besitzt, in Höhe des Gesamtbetrages dieser Anteilsrechte, nachrangigen Forderungen, Partizipationskapital, Ergänzungskapital sowie der sonstigen Kapitalbestandteile, der 10 vH der vor Abzug der unter den Z 3 und 4 angeführten Bestandteile berechneten Eigenmittel des Kreditinstitutes übersteigt;
+- 3. mittelbar und unmittelbar gehaltene Anteilsrechte, nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen Kreditinstituten oder in Finanzinstituten oder Zahlungsinstituten (§ 3 Z 4 ZaDiG) besitzt, an deren Kapital es mittelbar oder unmittelbar zu mehr als 10 vH beteiligt ist;
+- 4. mittelbar und unmittelbar gehaltene Anteilsrechte an anderen Kredit- oder Finanzinstituten oder Zahlungsinstituten bis zu 10 vH des Kapitals dieser Institute sowie nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen als den in Z 3 genannten Kreditinstituten oder Finanzinstituten besitzt, in Höhe des Gesamtbetrages dieser Anteilsrechte, nachrangigen Forderungen, Partizipationskapital, Ergänzungskapital sowie der sonstigen Kapitalbestandteile, der 10 vH der vor Abzug der unter den Z 3 und 4 angeführten Bestandteile berechneten Eigenmittel des Kreditinstitutes übersteigt;
 - 4a. Beteiligungen und Kapitalbestandteile in Bezug auf diese Beteiligungen gemäß § 73b VAG des Kreditinstituts an Versicherungsunternehmen, Rückversicherungsunternehmen und Versicherungs-Holdinggesellschaften;
 - 4b. mit Zustimmung der FMA kann das Kreditinstitut an Stelle des Abzugs gemäß Abs. 4a eine der in § 6 Abs. 2 FKG angeführten Methoden entsprechend anwenden; die Zustimmung zur Anwendung der in § 6 Abs. 2 Z 1 FKG genannten Methode darf nur erteilt werden, wenn Umfang und Niveau des integrierten Managements und der internen Kontrollen in Bezug auf die in den Konsolidierungskreis einbezogenen Unternehmen zufrieden stellend sind; die gewählte Methode ist auf Dauer anzuwenden;
 - 4c. bei Kreditinstituten, die den auf internen Ratings basierenden Ansatz gemäß § 22b anwenden, der Überhang der erwarteten Verlustbeträge gemäß § 22b Abs. 6 über die Wertberichtigungen und Rückstellungen;
@@ -1922,17 +1923,14 @@ Hiebei ist:
 (10) Bei im Rahmen der Ausgabe und Verwaltung von Zahlungsmitteln im Sinne § 1 Abs. 1 Z 6 gewährten Krediten an Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG hat das kreditgewährende Kreditinstitut dem Verbraucher bei Vertragsabschluß den fiktiven Jahreszinssatz gemäß § 33 Abs. 5 mitzuteilen. Für die Änderung dieses Zinssatzes gilt Abs. 6.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12052402","since":"1994-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40107517","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **Verbrauchergirokontoverträge**
 § 34. (1) Verbrauchergirokonten sind Konten von Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG.
-(2) Für den Abschluß eines Vertrages zur Führung eines Kontos nach Abs. 1 gilt § 33 Abs. 2 erster bis dritter Satz. Der Verbrauchergirokontovertrag hat zumindest folgende Angaben zu enthalten:
-- 1. Die Entgelte, die für die Kontoführung und die Dienstleistungen im Zusammenhang mit Konten gemäß Abs. 1 verlangt werden,
-- 2. den Jahreszinssatz für Guthaben,
-- 3. die Modalitäten für eine Beendigung des Vertragsverhältnisses und
-- 4. einen Hinweis auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d.
-(3) Nach Abschluß eines Verbrauchergirokontovertrages hat das Kreditinstitut die Angaben nach Abs. 2 Z 1 dem Verbraucher zumindest einmal jährlich, die Änderung der Angaben nach Abs. 2 Z 1 bis 3 vor Inkrafttreten der Änderung bekanntzugeben. Hiefür genügt die Information mit einem Kontoauszug.
-(4) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben und bei länger als drei Monate andauernder Kontoüberziehung auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d hinzuweisen.
+(2) Der Verbrauchergirokontovertrag hat zusätzlich zu den Informationen gemäß ZaDiG zumindest folgende Angaben zu enthalten.
+- 1. den Jahreszinssatz für Guthaben, sofern diese Information nicht bereits im Rahmen der gemäß § 28 ZaDiG erteilen Informationen gegeben wird, und
+- 2. einen Hinweis auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d.
+(3) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben und bei länger als drei Monate andauernder Kontoüberziehung auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d hinzuweisen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40041819","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
@@ -1961,6 +1959,18 @@ sowie
 - 2. der Geldbezug von Jugendlichen durch Geldausgabeautomaten ist auf wöchentlich 400 Euro zu begrenzen;
 - 3. Z 1 und 2 gelten nicht für Karten, die lediglich zur Abhebung beim ausgebenden Kreditinstitut dienen, sofern dieses die Möglichkeit hat, im Einzelfall über die Berechtigung zur Abhebung zu entscheiden, wenn dadurch eine Kontoüberziehung erfolgen würde;
 - 4. vor der Ausgabe von Scheckformularen an Jugendliche hat das Kreditinstitut die Ordnungsgemäßheit der bisherigen Kontogestion, insbesondere den gegenwärtigen Kontostand, zu prüfen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40107518","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+
+**Wertstellung**
+§ 37. (1) Kreditinstitute haben im Geldverkehr mit Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG Beträge taggleich, spätestens jedoch
+- 1. am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder
+- 2. am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten.
+(2) Die Verfügbarkeit tritt sofort ein bei Erhalt
+- 1. des Betrages oder
+- 2. des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge.
+(3) Abweichend von Abs. 1 und 2 gelten im Anwendungsbereich gemäß § 1 Abs. 4 ZaDiG hinsichtlich der Überweisungsfrist § 42 ZaDiG und hinsichtlich der Wertstellung und Verfügbarkeit von Beträgen § 43 ZaDiG.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40094662","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
@@ -2016,6 +2026,47 @@ sowie
 (3) Das übergeordnete Kreditinstitut kommt der Verpflichtung nach Abs. 1 ausschließlich auf konsolidierter Basis nach. Ist der Kreditinstitutsgruppe eine Finanz-Holdinggesellschaft mit Sitz im Inland übergeordnet, so ist die konsolidierte Finanzlage der Finanz-Holdinggesellschaft maßgeblich.
 (4) Nachgeordnete Kreditinstitute im Sinn von § 30 Abs. 1 und 2, deren übergeordnetes Kreditinstitut den Anforderungen gemäß Abs. 1 und 2 auf Grundlage der konsolidierten Finanzlage nachkommt, müssen Abs. 1 und 2 nicht anwenden.
 (5) Abweichend von Abs. 3 und 4 haben nachgeordnete Kreditinstitute Abs. 1 und 2 ausschließlich auf teilkonsolidierter Ebene nachzukommen, wenn diese als Tochterunternehmen Kredit- oder Finanzinstitute oder Vermögensverwaltungsgesellschaften im Sinne von Art. 2 Nummer 5 der Richtlinie 2002/87/EG mit Sitz in einem Drittland haben.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40107519","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+
+**Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
+§ 40. (1) Die Kredit- und Finanzinstitute haben die Identität eines Kunden festzustellen und zu überprüfen:
+- 1. vor Begründung einer dauernden Geschäftsbeziehung;
+Spareinlagengeschäfte nach § 31 Abs. 1 dieses Bundesgesetzes und Geschäfte nach § 12 Depotgesetz gelten stets als dauernde Geschäftsbeziehung;
+- 2. vor Durchführung von allen nicht in den Rahmen einer dauernden Geschäftsbeziehung fallenden Transaktionen, deren Betrag sich auf mindestens 15 000 Euro oder Euro-Gegenwert beläuft, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag vor Beginn der Transaktion nicht bekannt, so ist die Identität dann festzustellen, sobald der Betrag bekannt ist und festgestellt wird, dass er mindestens 15 000 Euro oder Euro-Gegenwert beträgt;
+- 3. wenn der Verdacht oder der berechtigte Grund zu der Annahme besteht, dass der Kunde einer terroristischen Vereinigung (§ 278b StGB) angehört oder dass der Kunde objektiv an Transaktionen mitwirkt, die der Geldwäscherei (§ 165 StGB – unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren) oder der Terrorismusfinanzierung (§ 278d StGB) dienen;
+- 4. nach dem 31. Oktober 2000 bei jeder Einzahlung auf Spareinlagen und nach dem 30. Juni 2002 auch bei jeder Auszahlung von Spareinlagen, wenn der ein- oder auszuzahlende Betrag mindestens 15 000 Euro oder Euro-Gegenwert beträgt;
+- 5. bei Zweifeln an der Echtheit oder der Angemessenheit zuvor erhaltener Kundenidentifikationsdaten.
+Die Identität eines Kunden ist durch persönliche Vorlage seines amtlichen Lichtbildausweises festzustellen. Als amtlicher Lichtbildausweis in diesem Sinn gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren erkennbaren Kopfbild der betreffenden Person versehen sind, und den Namen, das Geburtsdatum und die Unterschrift der Person sowie die ausstellende Behörde enthalten; bei Reisedokumenten von Fremden muss das vollständige Geburtsdatum dann nicht im Reisedokument enthalten sein, wenn dies dem Recht des ausstellenden Staates entspricht. Bei juristischen Personen und bei nicht eigenberechtigten natürlichen Personen ist die Identität der vertretungsbefugten natürlichen Person durch Vorlage ihres amtlichen Lichtbildausweises festzustellen und die Vertretungsbefugnis anhand geeigneter Bescheinigungen zu überprüfen. Die Feststellung der Identität der juristischen Person hat anhand von beweiskräftigen Urkunden zu erfolgen, die gemäß dem am Sitz der juristischen Personen landesüblichen Rechtsstandard verfügbar sind. Von den vorstehenden Bestimmungen darf nur in den Fällen gemäß Abs. 8 und § 40a abgewichen werden. Von den Kriterien des amtlichen Lichtbildausweises können einzelne Kriterien entfallen, wenn auf Grund des technischen Fortschritts andere gleichwertige Kriterien eingeführt werden, wie beispielsweise biometrische Daten, die den entfallenen Kriterien in ihrer Legitimationswirkung zumindest gleichwertig sind. Das Kriterium der Ausstellung durch eine staatliche Behörde muss jedoch immer gegeben sein.
+(2) Die Kredit- und Finanzinstitute haben den Kunden aufzufordern, bekannt zu geben, ob er die Geschäftsbeziehung (Abs. 1 Z 1) oder die Transaktion (Abs. 1 Z 2) auf eigene oder fremde Rechnung bzw. im fremden Auftrag betreiben will; dieser hat der Aufforderung zu entsprechen. Gibt der Kunde bekannt, dass er die Geschäftsbeziehung (Abs. 1 Z 1) oder die Transaktion (Abs. 1 Z 2) auf fremde Rechnung bzw. im fremden Auftrag betreiben will, so hat er dem Kredit- oder Finanzinstitut auch die Identität des Treugebers nachzuweisen. Die Identität des Treuhänders ist gemäß Abs. 1 und zwar ausschließlich bei physischer Anwesenheit des Treuhänders festzustellen. Eine Identifizierung des Treuhänders durch Dritte ist ebenfalls ausgeschlossen. Der Nachweis der Identität des Treugebers hat bei natürlichen Personen durch Vorlage des Originals oder einer Kopie des amtlichen Lichtbildausweises (Abs. 1) des Treugebers zu erfolgen, bei juristischen Personen durch beweiskräftige Urkunden gemäß Abs. 1. Der Treuhänder hat weiters eine schriftliche Erklärung gegenüber dem Kredit- oder Finanzinstitut abzugeben, dass er sich persönlich oder durch verlässliche Gewährspersonen von der Identität des Treugebers überzeugt hat. Verlässliche Gewährspersonen in diesem Sinn sind Gerichte und sonstige staatliche Behörden, Notare, Rechtsanwälte und Dritte im Sinne des Abs. 8. Bei besonderen Anderkonten von befugten Immobilienverwaltern für Eigentümergemeinschaften von Immobilien gilt als Treugeberidentitätsnachweis von Miteigentümern, die natürliche Personen sind, die Vorlage des Grundbuchsauszuges.
+(2a) Kredit- und Finanzinstitute haben weiters
+- 1. den Kunden aufzufordern die Identität des wirtschaftlichen Eigentümers des Kunden bekannt zu geben und dieser hat dieser Aufforderung zu entsprechen sowie haben sie risikobasierte und angemessene Maßnahmen zur Überprüfung von dessen Identität zu ergreifen, sodass sie davon überzeugt sind zu wissen, wer der wirtschaftliche Eigentümer ist; im Falle von juristischen Personen oder von Trusts schließt dies risikobasierte und angemessene Maßnahmen ein, um die Eigentums- und die Kontrollstruktur des Kunden zu verstehen,
+- 2. risikobasierte und angemessene Maßnahmen zu ergreifen, um Informationen über Zweck und Art der angestrebten Geschäftsbeziehung einzuholen,
+- 3. risikobasierte und angemessene Maßnahmen zu ergreifen, um eine kontinuierliche Überwachung der Geschäftsbeziehung, einschließlich einer Überprüfung der im Verlauf der Geschäftsbeziehung abgewickelten Transaktionen, durchzuführen, um sicherzustellen, dass diese mit den Kenntnissen der Institute über den Kunden, seine Geschäftstätigkeit und sein Risikoprofil, einschließlich erforderlichenfalls der Herkunft der Geld- oder Finanzmittel, kohärent sind, und Gewähr zu leisten, dass die jeweiligen Dokumente, Daten oder Informationen stets aktualisiert werden.
+(2b) Die Kredit- und Finanzinstitute haben ihr Geschäft anhand geeigneter Kriterien (insbesondere Produkte, Kunden, Komplexität der Transaktionen, Geschäft der Kunden, Geographie) einer Risikoanalyse betreffend ihres Risikos, für Zwecke der Geldwäscherei und Terrorismusfinanzierung missbraucht zu werden, zu unterziehen. Die Kredit- und Finanzinstitute müssen gegenüber der FMA nachweisen können, dass der Umfang der auf Grund der Analyse gesetzten Maßnahmen im Hinblick auf die Risiken der Geldwäscherei und der Terrorismusfinanzierung als angemessen anzusehen ist.
+(2c) Abweichend von den Abs. 1, 2 und 2a ist die Eröffnung eines Bankkontos unter der Bedingung zulässig, dass ausreichend sichergestellt ist, dass Transaktionen von dem Kunden oder für den Kunden erst vorgenommen werden, nachdem eine vollständige Übereinstimmung mit Abs. 1, 2 und 2a zur Kundenidentifizierung und Erlangung der sonstigen erforderlichen Informationen über die Geschäftsbeziehung erreicht worden ist.
+(2d) Für den Fall, dass die Kredit- und Finanzinstitute nicht in der Lage sind, die Abs. 1, 2 und 2a zur Kundenidentifizierung und Erlangung der sonstigen erforderlichen Informationen über die Geschäftsbeziehung einzuhalten, dürfen sie keine Transaktion abwickeln, keine Geschäftsbeziehung begründen oder sie müssen die Geschäftsbeziehung beenden; überdies ist eine Meldung über den Kunden an die Behörde (§ 6 SPG) in Übereinstimmung mit § 41 Abs. 1 in Erwägung zu ziehen.
+(2e) Die Kredit- und Finanzinstitute haben die Sorgfaltspflichten gemäß §§ 40 ff zur Feststellung und Überprüfung der Kundenidentität nicht nur auf alle neuen Kunden, sondern zu geeigneter Zeit auch auf die bestehende Kundschaft auf risikoorientierter Grundlage anzuwenden.
+(3) Die Kredit- und Finanzinstitute haben aufzubewahren:
+- 1. Unterlagen, die einer Identifizierung nach Abs. 1, 2, 2a und 2e dienen, bis mindestens fünf Jahre nach Beendigung der Geschäftsbeziehung mit diesem Kunden;
+- 2. von sämtlichen Transaktionen Belege und Aufzeichnungen bis mindestens fünf Jahre nach deren Durchführung.
+(4) Die Kredit- und Finanzinstitute haben
+- 1. zu veranlassen, dass in ihren Zweigstellen und den Tochterunternehmen in Drittländern Maßnahmen angewendet werden, die zumindest denen entsprechen, die in diesem Bundesgesetz im Hinblick auf die Sorgfaltspflichten gegenüber Kunden und die Aufbewahrung von Aufzeichnungen festgelegt sind;
+- 2. die FMA hiervon zu informieren, wenn die Anwendung der Maßnahmen gemäß Z 1 nach den Rechtsvorschriften des betreffenden Drittlands nicht zulässig ist, und außerdem andere Maßnahmen zu ergreifen, um dem Risiko der Geldwäsche oder der Terrorismusfinanzierung wirkungsvoll zu begegnen.
+Die FMA hat die zuständigen Behörden der anderen Mitgliedstaaten und die Europäische Kommission über Fälle zu unterrichten, in denen die Anwendung der nach Z 1 erforderlichen Maßnahmen nach den Rechtsvorschriften eines Drittlands nicht zulässig ist und eine Lösung im Rahmen eines abgestimmten Vorgehens angestrebt werden könnte.
+(5) Die Entgegennahme und der Erwerb von Wertpapieren für
+- 1. Wertpapierkonten (§ 11 Depotgesetz) und
+- 2. Geschäftsbeziehungen gemäß § 12 Depotgesetz,
+die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann zulässig, wenn die Identität des Kunden zuvor festgehalten und Abs. 2 und 2a entsprochen wurde. Die Veräußerung von Wertpapieren und die Auszahlung von Guthaben und Erträgen von Wertpapierkonten (§ 11 DepotG) und aus Geschäftsbeziehungen gemäß § 12 DepotG darf nach dem 30. Juni 2002 nur dann erfolgen, wenn zuvor die Identität des Kunden festgehalten und Abs. 2 und Abs. 2a entsprochen wurde.
+(6) Auf bestehende Sparkonten gemäß § 31 dürfen, sofern noch keine Identitätsfeststellung gemäß Abs. 1 erfolgt ist, weder Einzahlungen geleistet noch entgegengenommen werden. Ebenso dürfen keine Beträge aus Überweisungen auf solche Sparkonten, sofern noch keine Identitätsfeststellung gemäß Abs. 1 erfolgt ist, gutgeschrieben werden.
+(7) Nach dem 30. Juni 2002 sind Sparkonten, für die noch keine Identitätsfeststellung gemäß Abs. 1 erfolgt ist, als besonders gekennzeichnete Konten zu führen. Ein- und Auszahlungen auf und von diesen Konten dürfen erst durchgeführt und Überweisungen erst gutgeschrieben werden, wenn die Identitätsfeststellung gemäß Abs. 1 erfolgt ist.
+(8) Die Kredit- und Finanzinstitute dürfen zur Erfüllung der Pflichten nach § 40 Abs. 1, 2 und 2a Z 1 und 2 auf Dritte zurückgreifen. Die endgültige Verantwortung für die Erfüllung dieser Pflichten verbleibt jedoch bei den Kredit- oder Finanzinstituten, die auf Dritte zurückgreifen. Als Dritte im Sinne dieses Absatzes gelten, sofern sie nicht ausschließlich über eine Berechtigung für die Durchführung des Wechselstubengeschäfts (§ 1 Abs. 1 Z 22) verfügen,
+- 1. die in Art. 3 Z 1 und 2 der Richtlinie 2005/60/EG genannten Kredit- und Finanzinstitute sowie die in § 3 Z 4 ZaDiG genannten Zahlungsinstitute,
+- 2. die in Art. 3 Z 1 und 2 der Richtlinie 2005/60/EG genannten Kredit- und Finanzinstitute sowie die in § 3 Z 4 ZaDiG genannten Zahlungsinstitute in einem Drittland und
+- 3. die in Art. 2 Abs. 1 Z 3 lit. a und b der Richtlinie 2005/60/EG genannten Personen,
+je unter der Voraussetzung, dass sie einer gesetzlich anerkannten obligatorischen Registrierung hinsichtlich ihres Berufs unterliegen und sie Sorgfaltspflichten gegenüber Kunden und Pflichten zur Aufbewahrung von Unterlagen anwenden müssen, die den §§ 40 ff entsprechen bzw. in der Richtlinie 2005/60/EG festgelegt sind oder diesen entsprechen, und sie einer Aufsicht gemäß Kapitel V Abschnitt 2 dieser Richtlinie unterliegen, was die Einhaltung der Anforderungen dieser Richtlinie betrifft, oder sie in einem Drittland ansässig sind, das Anforderungen vorschreibt, die denen in dieser Richtlinie entsprechen. Die FMA unterrichtet die zuständigen Behörden der anderen Mitgliedstaaten und die Europäische Kommission über Fälle, in denen ein Drittland ihres Erachtens die vorgenannten Bedingungen erfüllt. Wenn die Europäische Kommission eine Entscheidung nach Art. 40 Abs. 4 der Richtlinie 2005/60/EG trifft, untersagt die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates durch Verordnung den Kredit- und Finanzinstituten, zur Erfüllung der Pflichten nach Abs. 1, 2 und 2a Z 1 und 2 auf Dritte aus dem betreffenden Drittland zurückzugreifen. Die Kredit- und Finanzinstitute haben zu veranlassen, dass die Dritten ihnen die zur Erfüllung der Pflichten nach Abs. 1, 2 und Abs. 2a Z 1 und 2 bzw. nach Art. 8 Abs. 1 lit. a bis c der Richtlinie 2005/60/EG erforderlichen Informationen unverzüglich zur Verfügung stellen. Weiters haben die Kredit- und Finanzinstitute zu veranlassen, dass die maßgeblichen Kopien der Daten hinsichtlich der Feststellung und Überprüfung der Identität des Kunden sowie andere maßgebliche Unterlagen über die Identität des Kunden oder des wirtschaftlichen Eigentümers von dem Dritten ihnen auf ihr Ersuchen unverzüglich weitergeleitet werden. Dieser Absatz gilt nicht für „Outsourcing“- oder Vertretungsverhältnisse, bei denen auf der Grundlage eines Vertrages der „Outsourcing“-Dienstleister oder Vertreter als Teil des zur Erfüllung der Pflichten nach Abs. 1, 2 und 2a Z 1 und 2 verpflichteten Kredit- oder Finanzinstituts anzusehen ist.
+(9) (Anm.: aufgehoben durch BGBl. I Nr. 108/2007)
 
 ## § 40a
 <!-- {"label":"§ 40a","id":"NOR40094665","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
@@ -2541,7 +2592,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (3) Die Aufsichtstätigkeit der FMA hat auch die Begrenzung des Zinsänderungsrisikos zu umfassen, dem die Kreditinstitute bei nicht unter das Handelsbuch fallenden Geschäften ausgesetzt sind. Bei Kreditinstituten, deren wirtschaftlicher Wert bei einer plötzlichen und unerwarteten Zinsänderung, deren Höhe von der FMA festzulegen ist und die nicht von Kreditinstitut zu Kreditinstitut variieren darf, um mehr als 20 vH ihrer Eigenmittel absinkt, hat die FMA Maßnahmen zu ergreifen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40081147","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 69a","id":"NOR40107612","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 § 69a. (1) Die Zuordnung der Kosten der Bankenaufsicht innerhalb des Rechnungskreises 1 gemäß § 19 Abs. 1 Z 1 FMABG zu den kostenpflichtigen Kreditinstituten hat nach den Abs. 2 und 3 zu erfolgen. Kostenpflichtig sind:
 - 1. Kreditinstitute gemäß § 1 Abs. 1;
@@ -2555,7 +2606,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
 (6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 0,8 vT seiner Kostenzahl (Abs. 2), so ist dem Kreditinstitut ein Betrag von 0,8 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
-(8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und 23 genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
+(8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und § 103j Abs. 2 dieses Bundesgesetzes in Verbindung mit § 1 Abs. 2 Z 5 ZaDiG genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
 - 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind,
 - 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
@@ -3178,10 +3229,10 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 § 93c. Die §§ 93 bis 93b gelten bei Kreditinstituten gemäß § 1 Abs. 1 und § 9 und Wertpapierfirmen gemäß § 12 WAG 2007, denen die Konzession oder Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen entzogen wurde oder deren diesbezügliche Konzession oder Berechtigung erloschen ist, für alle Einlagen und Forderungen, die bis zum Zeitpunkt des Entzugs oder des Erlöschens dieser Konzession oder Berechtigung entgegengenommen wurden oder entstanden sind, auch dann, wenn der Sicherungsfall gemäß § 93 Abs. 3 Z 1 bis 4 nach dem Entzug oder Erlöschen dieser Konzession oder Berechtigung eingetreten ist. Solche Institute haben alle in den §§ 93 bis 93b genannten Verpflichtungen gegenüber der Sicherungseinrichtung ungeachtet des Entzugs oder Erlöschens der Konzession oder Berechtigung zu erfüllen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40089795","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 94","id":"NOR40107617","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **XX. Bezeichnungsschutz**
-§ 94. (1) Die Bezeichnungen „Geldinstitut“, „Kreditinstitut“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen. Unternehmen, die ausschließlich zur Erbringung des Finanztransfergeschäftes gemäß § 1 Abs. 1 Z 23 berechtigt sind, dürfen jedoch die im ersten Satz genannten Bezeichnungen nicht führen. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich nur als Wechselstuben bezeichnen.
+§ 94. (1) Die Bezeichnungen „Geldinstitut“, „Kreditinstitut“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen. Unternehmen, die ausschließlich zur Erbringung des Finanztransfergeschäftes berechtigt sind, dürfen jedoch die im ersten Satz genannten Bezeichnungen nicht führen. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich nur als Wechselstuben bezeichnen.
 (2) Die Bezeichnung “Sparkasse” oder eine Bezeichnung, in der das Wort “Sparkasse” enthalten ist, bleiben ausschließlich den Kreditinstituten, für die das Sparkassengesetz gilt, sowie der Österreichischen Postsparkasse Aktiengesellschaft vorbehalten; Sparkassen, die ihr Unternehmen oder ihren bankgeschäftlichen Teilbetrieb gemäß § 92 in eine Aktiengesellschaft eingebracht haben, dürfen die Bezeichnung “Sparkasse” nur in Verbindung mit einem auf die Ausgliederung des Bankgeschäfts hinweisenden Zusatz führen. Sparkassen dürfen die Bezeichnung “Sparkasse” auch mit einem Zusatz führen, der auf die Art der Sparkasse, ihren Haftungsträger, ihren Sitz oder ihr Geschäftsgebiet sowie allenfalls auf den Zeitpunkt oder die besonderen Umstände ihrer Gründung hinweist.
 (3) Die Bezeichnung “Finanzinstitut”, “Finanz-Holdinggesellschaft”, “Wertpapierfirma” oder eine Bezeichnung, in der eines dieser Worte enthalten ist, bleibt ausschließlich jeweils Finanzinstituten, Finanz-Holdinggesellschaften und Wertpapierfirmen im Sinne dieses Bundesgesetzes vorbehalten.
 (4) Die Bezeichnung “Volksbank” oder eine Bezeichnung in der dieses Wort enthalten ist, bleibt ausschließlich den Instituten dieses Sektors vorbehalten.
@@ -3223,7 +3274,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40104871","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 98","id":"NOR40107618","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 § 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
@@ -3254,7 +3305,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 11. die Bereitschaft zur Kreditgewährung im Sinne des § 35 Abs. 2 ohne Angabe des effektiven bzw. des fiktiven Jahreszinssatzes bewirbt;
 - 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 3 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 99
@@ -3494,7 +3545,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Eine Einbeziehung von Aktivposten gemäß § 25 Abs. 11 Z 4 in die flüssigen Mittel zweiten Grades eines Kreditinstitutes darf vom 31. August bis zum 31. Dezember 2001 insoweit erfolgen, als das Kreditinstitut in diesem Zeitraum Wertpapiere zur Besicherung des Euro-Bargeldbestandes bei der Oesterreichischen Nationalbank hinterlegt hat.
 
 ## § 103e
-<!-- {"label":"§ 103e","id":"NOR40087262","since":"2007-04-26","amended_by":"BGBl. I Nr. 19/2007"} -->
+<!-- {"label":"§ 103e","id":"NOR40107619","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 § 103e. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 gelten folgende Übergangsbestimmungen:
 - 1. (zu §§ 21a, 21c bis 21g):
@@ -3504,7 +3555,7 @@ Stellt ein Kreditinstitut oder ein übergeordnetes Kreditinstitut für die Kredi
   - a) Das Kreditinstitut bestätigt im Wege einer Selbsteinschätzung, dass die Anforderungen des § 21a Abs. 1 Z 1 bis 9 erfüllt sind;
   - b) es liegt ein positives Kurzgutachten der Oesterreichischen Nationalbank vor, wonach die Anforderungen gemäß § 21a Abs. 1 Z 2 erfüllt sind;
   - c) es liegt gegebenenfalls ein positives Gutachten der Oesterreichischen Nationalbank vor, wonach die Anforderungen gemäß § 21a Abs. 8 erfüllt sind.
-Die vorläufige Zustimmung erlischt mit rechtskräftig erteilter Bewilligung gemäß § 21a, spätestens mit Ablauf des 31. Dezember 2009.
+Die vorläufige Zustimmung erlischt mit rechtskräftig erteilter Bewilligung gemäß § 21a, spätestens mit Ablauf des 31. Dezember 2011.
 - 3. (zu § 21a Abs. 1 Z 3):
 Bei Kreditinstituten oder bei Kreditinstitutsgruppen, die den auf internen Ratings basierenden Ansatz anwenden und den Antrag zur Anwendung dieses Ansatzes gemäß § 21a bis zum 31. Dezember 2009 stellen, ist ein Nachweis der Verwendung eigener Ratingsysteme von einem Jahr ausreichend. Dabei müssen die Anforderungen nach § 21a Abs. 1 im Wesentlichen erfüllt sein.
 - 4. (zu § 21a Abs. 1 Z 4):
@@ -3599,6 +3650,12 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 
 § 103i. §§ 20 bis 20b in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 sind erstmals auf Beteiligungsanzeigen gemäß § 20 anzuwenden, die am 1. April 2009 gemäß § 20 Abs. 1 dieses Bundesgesetzes an die FMA übermittelt werden.
 
+## § 103j
+<!-- {"label":"§ 103j","id":"NOR40107624","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+
+§ 103j. (1) Berechtigungen zur Erbringung des Geschäftes der Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks gemäß § 1 Abs. 1 Z 6 BWG, BGBl. Nr. 532/1993 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] bereits bestehen, bleiben aufrecht und berechtigen auch zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste.
+(2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] gemäß dem BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, bestehende Berechtigungen zur Erbringung des Finanztransfergeschäftes werden in der Weise übergeleitet, dass § 1 Abs. 1 Z 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008 der Berechtigung gemäß § 1 Abs. 2 Z 5 ZaDiG entspricht.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3606,7 +3663,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40104874","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 105","id":"NOR40107620","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3614,9 +3671,10 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit die FMA bei der Erlassung von Verordnungen Wahlrechte im Sinne der Richtlinien 2006/48/EG und 2006/49/EG ausübt, hat sie hierbei auf das volkswirtschaftliche Interesse an der Stabilität des Bankensystems Bedacht zu nehmen.
 (5) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/48/EG oder die Richtlinie 2006/49/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, jeweils die folgende Fassung anzuwenden:
-- 1. Richtlinie 2006/48/EG über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) in der Fassung der Richtlinie 2007/44/EG zur Änderung der Richtlinie 92/49/EWG sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09. 2007, S. 1) und
+- 1. Richtlinie 2006/48/EG über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) in der Fassung der Richtlinie 2007/64/EG über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG (ABl. Nr. L 319 vom 05.12. 2007, S. 1) und
 - 2. Richtlinie 2006/49/EG über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2004/39/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2007/44/EG zur Änderung der Richtlinie 92/49/EWG sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09. 2007, S. 1) anzuwenden.
+(7) Soweit in diesem Bundesgesetz auf die Richtlinie 2005/60/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 309 vom 25.11.2005, S. 15, in der Fassung der Richtlinie 2007/64/EG über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG, ABl. Nr. L 319 vom 05.12. 2007, S. 1, anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40095330","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
