@@ -463,7 +463,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit Scheck oder Kreditkarte zu entrichten. Wird der Strafbetrag mit Kreditkarte entrichtet, so ist der mit dem Kreditkartenunternehmen vereinbarte Abschlag von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40024052","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40103055","since":"2009-11-01","amended_by":"BGBl. I Nr. 142/2008"} -->
 
 **5. Abschnitt: Rechtsschutz durch unabhängige Verwaltungssenate**
 **Berufung**
@@ -473,7 +473,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (4) Der Beschuldigte kann während einer Anhaltung einen Berufungsverzicht (§ 63 Abs. 4 AVG) nicht wirksam abgeben.
 (5) Hat der Beschuldigte innerhalb der Berufungsfrist die Beigebung eines Verteidigers beantragt, so beginnt für ihn die Berufungsfrist mit dem Zeitpunkt zu laufen, in dem der Bescheid über die Bestellung des Rechtsanwalts zum Verteidiger und der anzufechtende Bescheid diesem zugestellt sind. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Verteidigers abgewiesen, so beginnt die Berufungsfrist mit der Zustellung des abweisenden Bescheides an den Beschuldigten zu laufen.
 (6) Auf Grund einer vom Beschuldigten oder auf Grund einer zu seinen Gunsten erhobenen Berufung darf in einer Berufungsentscheidung oder Berufungsvorentscheidung keine höhere Strafe verhängt werden als im angefochtenen Bescheid.
-(7) Sind in einem Verfahren, in dem nur dem Beschuldigten das Recht der Berufung zusteht, seit dem Einlangen der Berufung gegen ein Straferkenntnis 15 Monate vergangen, so tritt das Straferkenntnis von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist in diese Frist nicht einzurechnen.
+(7) Sind in einem Verfahren seit dem Einlangen der Berufung gegen ein Straferkenntnis 15 Monate vergangen, so tritt das Straferkenntnis von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist in diese Frist nicht einzurechnen.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40104722","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
