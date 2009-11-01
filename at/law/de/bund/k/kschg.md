@@ -585,11 +585,11 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40090162","since":"2007-11-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 28a","id":"NOR40107630","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
-§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen oder im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr oder Wertpapierdienstleistungen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
-(1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
-(2) § 28 Abs. 2 ist anzuwenden.
+§28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen oder im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr oder im Zusammenhang mit Wertpapierdienstleistungen oder Zahlungsdiensten gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des §29 Abs.1 auf Unterlassung geklagt werden.
+(1a) Abs.1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
+(2) §28 Abs.2 ist anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12041214","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
@@ -644,12 +644,6 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 - 2. Abschluß und Verlängerung von Alleinvermittlungsaufträgen (§ 14 MaklerG);
 - 3. besondere Vereinbarungen für Fälle fehlenden Vermittlungserfolgs (§ 15 MaklerG).
 (2) Von den Bestimmungen der §§ 30a bis 31 Abs. 1 sowie von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 sowie § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
-
-## § 31a
-<!-- {"label":"§ 31a","id":"NOR40052487","since":"2004-10-01"} -->
-
-**Mißbrauch von Zahlungskarten im Fernabsatz**
-§ 31a. Wenn bei einem Vertragsabschluß im Fernabsatz (§ 5a oder § 1 des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004) eine Zahlungskarte oder deren Daten mißbräuchlich verwendet werden, so kann der berechtigte Karteninhaber vom Aussteller der Karte verlangen, daß eine Buchung oder Zahlung rückgängig gemacht bzw. erstattet wird. Von dieser Bestimmung kann zum Nachteil eines Verbrauchers nicht abgewichen werden.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR12036654","since":"1994-05-01"} -->
