@@ -13,9 +13,9 @@ language_status: "official"
 # Textilpflegekennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080704","since":"2006-09-01","amended_by":"BGBl. II Nr. 294/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40111082","since":"2009-11-01","amended_by":"BGBl. II Nr. 337/2009"} -->
 
-§ 1. (1) Zur Abgabe an Letztverbraucher bestimmte Textilerzeugnisse, deren wiederholte Verwendung eine pflegliche Behandlung durch Waschen, Bleichen, Trocknen, Bügeln oder professionelle Textilpflege voraussetzt, müssen, wenn sie im Inland gewerbsmäßig verkauft, feilgehalten oder sonst in Verkehr gesetzt werden, unabhängig davon, ob sie inländischer oder ausländischer Herkunft sind, mit den Textilpflegekennzeichnungssymbolen in der in Anlage 1 vorgesehenen Reihenfolge versehen sein. Wird an diesen Textilerzeugnissen zusätzlich zur Eignung zur Chemischreinigung (Poder F-Reinigung) ihre Eignung zur Nassreinigung ersichtlich gemacht, so sind sie in einer zweiten Zeile unterhalb des Symbols für Chemischreinigung mit diesem Pflegekennzeichnungssymbol samt dem Buchstaben W gemäß Anlage 1 zu versehen.
+§ 1. (1) Zur Abgabe an Letztverbraucher bestimmte Textilerzeugnisse, deren wiederholte Verwendung eine pflegliche Behandlung durch Waschen, Bleichen, Trocknen, Bügeln oder professionelle Textilpflege voraussetzt, müssen, wenn sie im Inland gewerbsmäßig verkauft, feilgehalten oder sonst in Verkehr gesetzt werden, unabhängig davon, ob sie inländischer oder ausländischer Herkunft sind, mit den Textilpflegekennzeichnungssymbolen in der in Anlage 1 vorgesehenen Reihenfolge versehen sein. Wird an diesen Textilerzeugnissen zusätzlich zur Eignung zur Chemischreinigung (Poder F-Reinigung) ihre Eignung zur Nassreinigung ersichtlich gemacht, so sind sie mit diesem Pflegekennzeichnungssymbol samt dem Buchstaben W gemäß Anlage 1 zu versehen.
 (2) Textilerzeugnisse im Sinne des Abs. 1 sind Erzeugnisse mit einem Gewichtsanteil von mindestens 80% an textilen Rohstoffen. Der Gewichtsanteil ist unter Anwendung der in der Anlage 2 vorgesehenen Feuchtigkeitszuschläge auf die Trockenmasse der Fasern zu berechnen.
 (3) Textile Rohstoffe sind Fasern, die sich verspinnen oder zu textilen Flächengebilden verarbeiten lassen.
 (4) Ausgenommen von den Bestimmungen dieser Verordnung sind die in der Anlage 3 angeführten Textilerzeugnisse.
@@ -35,12 +35,16 @@ language_status: "official"
 § 3. Für die Richtigkeit und Vollständigkeit der Kennzeichnungsangaben auf Grund dieser Verordnung ist der Unternehmer, in dessen Betrieb oder in dessen Auftrag die Kennzeichnung erfolgt ist, bei Importware der Importeur verantwortlich.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40080707","since":"2006-09-01","amended_by":"BGBl. II Nr. 294/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40111084","since":"2009-11-01","amended_by":"BGBl. II Nr. 337/2009"} -->
 
 **Anlage 1**
-Textilpflegekennzeichnungssymbole
-(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-BGBl. II Nr. 294/2006
+| /Dokumente/Bundesnormen/NOR40111084/image001.jpg | Das Waschsymbol hat mindestens die Angabe der Waschtemperatur, die nicht überschritten werden soll, in Grad C zu enthalten. Bei Handwäsche tritt an die Stelle der Temperaturangabe eine in den Waschbottich eingetauchte Hand ( /Dokumente/Bundesnormen/NOR40111084/image002.jpg ). | /Dokumente/Bundesnormen/NOR40111084/image003.jpg | Die Pflegekennzeichnungen für: „nicht waschen“, „nicht im Elektro-Wäschetrockner trocknen“, „nicht bügeln“ und „keine professionelle Textilpflege möglich“ haben durch das Durchkreuzen des betreffenden Symbols mit dem Zeichen X (siehe anliegende Spalte) zu erfolgen. |
+| /Dokumente/Bundesnormen/NOR40111084/image004.jpg | Das Bleichsymbol ist für die folgenden Informationen alternativ wie folgt darzustellen: - für die Chlor- und Sauerstoffbleiche oder die - Sauerstoffbleiche, nicht aber Chlorbleiche | /Dokumente/Bundesnormen/NOR40111084/image005.jpg | Das Symbol für „nicht bleichen“ ist als Dreieck und mit dem Zeichen X durchkreuzt darzustellen. Dieses Symbol kann auch als durchkreuztes schwarz ausgefülltes Dreieck dargestellt werden. |
+| /Dokumente/Bundesnormen/NOR40111084/image006.jpg | Das Symbol für alle Trocknungsme- thoden ist ein Quadrat. Darin ist für eine Trocknung im Elektro- Wäschetrockner ein innen anliegender Kreis anzuführen und die Trocknungsstufe durch Punkte anzugeben. Hierbei bedeutet ein Punkt „schonende Trocknung bei niedriger Temperatur“ und bedeuten zwei Punkte „normale Trocknung ohne Ein- | /Dokumente/Bundesnormen/NOR40111084/image007.jpg | Weitere Hinweise für empfohlene alternative Trocknungsarten können unter Verwendung marktüblicher Symbole im quadratischen Trocknungssymbol zusätzlich zum Elektro-Wäschetrocknersymbol angefügt werden. |
+| schränkung im Elektro-Wäsche |
+| trockner möglich“. |
+| /Dokumente/Bundesnormen/NOR40111084/image008.jpg | Im Bügelsymbol ist die Temperaturstufe, die beim Bügeln nicht überschritten werden soll, durch Punkte anzugeben. Hierbei bedeuten drei Punkte „heiß“, zwei Punkte „mäßig heiß“ und ein Punkt „nicht heiß“. | /Dokumente/Bundesnormen/NOR40111084/image009.jpg |
+| /Dokumente/Bundesnormen/NOR40111084/image010.jpg | Im Symbol für die „professionelle Textilpflege“ sind die Reinigungsverfahren zumindest mit folgenden großen Anfangsbuchstaben zu bezeichnen: P [Perchlorethylen- oder Schwerbenzin (KWL)-Reinigung] F [Schwerbenzin (KWL)-Reinigung] W [Nassreinigung] | /Dokumente/Bundesnormen/NOR40111084/image011.jpg /Dokumente/Bundesnormen/NOR40111084/image012.jpg | Das Symbol für „keine Nassreinigung möglich“ ist als schwarz ausgefüllter Kreis und mit dem Zeichen X durchkreuzt darzustellen. |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12030072","since":"1975-07-01"} -->
