@@ -1560,18 +1560,18 @@ C. Steuermeßbeträge.
 (4) Die Abs. 1 und 2 gelten sinngemäß für Bescheide, mit denen festgestellt wird, daß eine Veranlagung unterbleibt, oder die aussprechen, daß eine Abgabe nicht festgesetzt wird.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40072306","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 201","id":"NOR40104667","since":"2009-11-01","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-§201. (1) Ordnen die Abgabenvorschriften die Selbstberechnung einer Abgabe durch den Abgabepflichtigen an oder gestatten sie dies, so kann nach Maßgabe des Abs.2 und muss nach Maßgabe des Abs.3 auf Antrag des Abgabepflichtigen oder von Amts wegen eine erstmalige Festsetzung der Abgabe mit Abgabenbescheid erfolgen, wenn der Abgabepflichtige, obwohl er dazu verpflichtet ist, keinen selbst berechneten Betrag der Abgabenbehörde bekannt gibt oder wenn sich die bekanntgegebene Selbstberechnung als nicht richtig erweist.
+§ 201. (1) Ordnen die Abgabenvorschriften die Selbstberechnung einer Abgabe durch den Abgabepflichtigen an oder gestatten sie dies, so kann nach Maßgabe des Abs. 2 und muss nach Maßgabe des Abs. 3 auf Antrag des Abgabepflichtigen oder von Amts wegen eine erstmalige Festsetzung der Abgabe mit Abgabenbescheid erfolgen, wenn der Abgabepflichtige, obwohl er dazu verpflichtet ist, keinen selbst berechneten Betrag der Abgabenbehörde bekannt gibt oder wenn sich die bekanntgegebene Selbstberechnung als nicht richtig erweist.
 (2) Die Festsetzung kann erfolgen,
 - 1. von Amts wegen innerhalb eines Jahres ab Bekanntgabe des selbstberechneten Betrages,
 - 2. wenn der Antrag auf Festsetzung spätestens ein Jahr ab Bekanntgabe des selbstberechneten Betrages eingebracht ist,
-- 3. wenn kein selbstberechneter Betrag bekannt gegeben wird oder wenn bei sinngemäßer Anwendung des §303 Abs.4 die Voraussetzungen für eine Wiederaufnahme des Verfahrens von Amts wegen vorliegen würden,
-- 4. wenn sich die Selbstberechnung wegen Widerspruches mit zwischenstaatlichen abgabenrechtlichen Vereinbarungen oder mit Gemeinschaftsrecht der Europäischen Union als nicht richtig erweist, oder
-- 5. wenn bei sinngemäßer Anwendung des §293b oder des §295a die Voraussetzungen für eine Abänderung vorliegen würden.
+- 3. wenn kein selbstberechneter Betrag bekannt gegeben wird oder wenn bei sinngemäßer Anwendung des § 303 Abs. 4 die Voraussetzungen für eine Wiederaufnahme des Verfahrens von Amts wegen vorliegen würden,
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
+- 5. wenn bei sinngemäßer Anwendung des § 293b oder des § 295a die Voraussetzungen für eine Abänderung vorliegen würden.
 (3) Die Festsetzung hat zu erfolgen,
 - 1. wenn der Antrag auf Festsetzung binnen einer Frist von einem Monat ab Bekanntgabe des selbst berechneten Betrages eingebracht ist, oder
-- 2. wenn bei sinngemäßer Anwendung der §§303 bis 304 die Voraussetzungen für eine Wiederaufnahme des Verfahrens auf Antrag der Partei vorliegen würden.
+- 2. wenn bei sinngemäßer Anwendung der §§ 303 bis 304 die Voraussetzungen für eine Wiederaufnahme des Verfahrens auf Antrag der Partei vorliegen würden.
 (4) Innerhalb derselben Abgabenart kann die Festsetzung mehrerer Abgaben desselben Kalenderjahres (Wirtschaftsjahres) in einem Bescheid zusammengefasst erfolgen.
 
 ## § 201a
@@ -2432,14 +2432,14 @@ Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besonder
 (3) Durch die Aufhebung eines Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung des aufgehobenen Bescheides befunden hat.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40032048","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 302","id":"NOR40104694","since":"2009-11-01","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-§302. (1) Abänderungen, Zurücknahmen und Aufhebungen von Bescheiden sind, soweit nicht anderes bestimmt ist, bis zum Ablauf der Verjährungsfrist, Aufhebungen gemäß §299 jedoch bis zum Ablauf eines Jahres nach Bekanntgabe (§97) des Bescheides zulässig.
+§ 302. (1) Abänderungen, Zurücknahmen und Aufhebungen von Bescheiden sind, soweit nicht anderes bestimmt ist, bis zum Ablauf der Verjährungsfrist, Aufhebungen gemäß § 299 jedoch bis zum Ablauf eines Jahres nach Bekanntgabe (§ 97) des Bescheides zulässig.
 (2) Darüber hinaus sind zulässig:
-- a) Berichtigungen nach §293 innerhalb eines Jahres ab Rechtskraft des zu berichtigenden Bescheides oder wenn der Antrag auf Berichtigung innerhalb dieses Jahres eingebracht ist, auch nach Ablauf dieses Jahres;
-- b) Aufhebungen nach §299 auch dann, wenn der Antrag auf Aufhebung vor Ablauf der sich aus Abs.1 ergebenden Jahresfrist eingebracht ist;
-- c) Aufhebungen nach §299, die wegen Widerspruches mit zwischenstaatlichen abgabenrechtlichen Vereinbarungen oder mit Gemeinschaftsrecht der Europäischen Union erfolgen, bis zum Ablauf der Verjährungsfrist oder wenn der Antrag auf Aufhebung innerhalb dieser Frist eingebracht ist, auch nach Ablauf dieser Frist;
-- d) Aufhebungen nach §300 bis zum Ablauf von fünf Jahren ab Rechtskraft des angefochtenen Bescheides.
+- a) Berichtigungen nach § 293 innerhalb eines Jahres ab Rechtskraft des zu berichtigenden Bescheides oder wenn der Antrag auf Berichtigung innerhalb dieses Jahres eingebracht ist, auch nach Ablauf dieses Jahres;
+- b) Aufhebungen nach § 299 auch dann, wenn der Antrag auf Aufhebung vor Ablauf der sich aus Abs. 1 ergebenden Jahresfrist eingebracht ist;
+- c) (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
+- d) Aufhebungen nach § 300 bis zum Ablauf von fünf Jahren ab Rechtskraft des angefochtenen Bescheides.
 
 ## § 303
 <!-- {"label":"§ 303","id":"NOR40032049","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
