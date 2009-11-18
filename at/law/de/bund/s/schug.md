@@ -1361,7 +1361,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40100900","since":"2008-08-09","amended_by":"BGBl. I Nr. 117/2008"} -->
+<!-- {"label":"§ 82","id":"NOR40111520","since":"2009-11-18","amended_by":"BGBl. I Nr. 112/2009"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1421,6 +1421,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 3. § 12 Abs. 1 vorletzter Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (5m) § 3 Abs. 3 sowie § 23 Abs. 1a und 1c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2008 treten mit 1. Jänner 2008 in Kraft.
 (5n) § 17 Abs. 1a, § 19 Abs. 2a und § 42 Abs. 6 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 2b tritt mit Ablauf des 31. August 2008 außer Kraft.
+(5o) § 22 Abs. 8, § 23 Abs. 1a, die Überschrift des 8. Abschnitts und Abschnitt 8a (§§ 42a bis 42j) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2009 treten mit 1. September 2013 in Kraft und finden (mit Ausnahme des § 23 Abs. 1a) auf Reifeprüfungen ab dem Haupttermin 2014 Anwendung. § 11 Abs. 3a, § 36 Abs. 3, § 37 Abs. 2, § 64 Abs. 2 Z 1 lit. m, § 71 Abs. 2 lit. f und § 78b samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. September 2009 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
