@@ -247,40 +247,36 @@ language_status: "official"
 - 2. ob und welche Schritte zur Verwertung von im Effektengiro übertragbaren Wertpapieren nach Eintritt des Verwertungs- oder Beendigungsfalls (§ 3 Abs. 1 Z 12 FinSG) erforderlich sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12031320","since":"1979-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40111404","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
 **ABSCHNITT 6**
 **IMMATERIALGÜTERRECHTE**
 § 34. (1) Das Entstehen, der Inhalt und das Erlöschen von Immaterialgüterrechten sind nach dem Recht des Staates zu beurteilen, in dem eine Benützungs- oder Verletzungshandlung gesetzt wird.
-(2) Für Immaterialgüterrechte, die mit der Tätigkeit eines Arbeitnehmers im Rahmen seines Arbeitsverhältnisses zusammenhängen, ist für das Verhältnis zwischen dem Arbeitgeber und dem Arbeitnehmer die für das Arbeitsverhältnis geltende Verweisungsnorm (§ 44) maßgebend.
+(2) Für Immaterialgüterrechte, die mit der Tätigkeit eines Arbeitnehmers im Rahmen seines Arbeitsverhältnisses zusammenhängen, ist für das Verhältnis zwischen dem Arbeitgeber und dem Arbeitnehmer die für das Arbeitsverhältnis geltende Verweisungsnorm maßgebend.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12040151","since":"1998-12-01","amended_by":"BGBl. I Nr. 119/1998"} -->
+<!-- {"label":"§ 35","id":"NOR40111405","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
 **ABSCHNITT 7**
 **SCHULDRECHT**
-**Allgemeine Regeln**
-§ 35. (1) Schuldverhältnisse, die nicht in den Anwendungsbereich des Übereinkommens vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht fallen, sind nach dem Recht zu beurteilen, das die Parteien ausdrücklich oder schlüssig bestimmen (§ 11).
-(2) Soweit für diese Schuldverhältnisse eine Rechtswahl nicht getroffen oder nach diesem Bundesgesetz unbeachtlich ist, sind die §§ 46 bis 49 maßgebend.
+**Vertragliche Schuldverhältnisse**
+§ 35. (1) Vertragliche Schuldverhältnisse, die nicht in den Anwendungsbereich der Verordnung (EG) Nr. 593/2008 über das auf vertragliche Schuldverhältnisse anzuwendende Recht (Rom I), ABl. Nr. L 177 vom 4. Juli 2008, S. 6, fallen, sind nach dem Recht zu beurteilen, das die Parteien ausdrücklich oder schlüssig bestimmen (§ 11).
+(2) Ist für ein solches Schuldverhältnis eine Rechtswahl nicht wirksam getroffen, so ist es nach dem Recht des Staates zu beurteilen, in dem diejenige Partei ihren gewöhnlichen Aufenthalt hat, die die für den Vertrag charakteristische Leistung zu erbringen hat. Schließt diese Partei den Vertrag als Unternehmer, so ist statt des gewöhnlichen Aufenthalts die Niederlassung maßgebend, in deren Rahmen der Vertrag geschlossen wird.
+(3) Ergibt sich aus der Gesamtheit der Umstände, dass das vertragliche Schuldverhältnis eine offensichtlich engere Verbindung zu einem anderen als dem nach Abs. 2 bestimmten Staat aufweist, so ist das Recht dieses anderen Staates anzuwenden.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR12031332","since":"1979-01-01"} -->
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40111409","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
-**Bereicherung**
-§ 46. Bereicherungsansprüche sind nach dem Recht des Staates zu beurteilen, in dem die Bereicherung eingetreten ist. Beruht die Bereicherung jedoch auf einer Leistung, die auf der Grundlage eines Rechtsverhältnisses erbracht worden ist, so sind die Sachnormen des Staates maßgebend, dessen Sachnormen auf das Rechtsverhältnis anzuwenden sind; dies gilt sinngemäß für den Anspruch auf Ersatz eines Aufwandes, den ein anderer hätte machen müssen.
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR12031333","since":"1979-01-01"} -->
-
-**Geschäftsführung ohne Auftrag**
-§ 47. Eine Geschäftsführung ohne Auftrag ist nach dem Recht des Staates zu beurteilen, in dem sie besorgt worden ist; steht sie jedoch mit einem anderen Rechtsverhältnis in innerem Zusammenhang, so gilt der § 45 sinngemäß.
+**Erweiterte Rechtswahl für bestimmte Versicherungsverträge**
+§ 35a. (1) Die Parteien eines Versicherungsvertrages, für den Art. 7 Abs. 3 der Verordnung (EG) Nr. 593/2008 Rechtswahlmöglichkeiten eröffnet, können in den Fällen des Art. 7 Abs. 3 lit. a, b und e der Verordnung jedes andere Recht ausdrücklich oder schlüssig bestimmen.
+(2) Übt der Versicherer seine Tätigkeit in dem Staat aus, in dem der Versicherungsnehmer seinen gewöhnlichen Aufenthalt hat, oder richtet er seine Tätigkeit auf irgend eine Weise auf diesen Staat oder auf mehrere Staaten einschließlich dieses Staates aus, so darf die Rechtswahl nach Abs. 1 nicht dazu führen, dass dem Versicherungsnehmer der Schutz entzogen wird, der ihm durch diejenigen Bestimmungen gewährt wird, von denen nach dem Recht, das mangels Rechtswahl anzuwenden wäre, nicht durch Vereinbarung abgewichen werden darf.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12031334","since":"1979-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40111406","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
 **Außervertragliche Schadenersatzansprüche**
-§ 48. (1) Außervertragliche Schadenersatzansprüche sind nach dem Recht des Staates zu beurteilen, in dem das den Schaden verursachende Verhalten gesetzt worden ist. Besteht jedoch für die Beteiligten eine stärkere Beziehung zum Recht ein und desselben anderen Staates, so ist dieses Recht maßgebend.
-(2) Schadenersatz- und andere Ansprüche aus unlauterem Wettbewerb sind nach dem Recht des Staates zu beurteilen, auf dessen Markt sich der Wettbewerb auswirkt.
+§ 48. (1) Außervertragliche Schadenersatzansprüche, die nicht in den Anwendungsbereich der Verordnung (EG) Nr. 864/2007 über das auf außervertragliche Schuldverhältnisse anzuwendende Recht (Rom II), ABl. Nr. L 199 vom 31. Juli 2007, S. 40, fallen, sind nach dem Recht zu beurteilen, das die Parteien ausdrücklich oder schlüssig bestimmen (§ 11).
+(2) Ist für ein solches Schuldverhältnis eine Rechtswahl nicht wirksam getroffen, so ist es nach dem Recht des Staates zu beurteilen, in dem das den Schaden verursachende Verhalten gesetzt worden ist. Besteht für die Beteiligten jedoch eine stärkere Beziehung zum Recht ein und desselben Staates, so ist dieses Recht maßgebend.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12031335","since":"1979-01-01"} -->
@@ -291,13 +287,14 @@ language_status: "official"
 (3) Versagt auch die im Abs. 2 vorgesehene Anknüpfung, so ist das Recht des Staates maßgebend, in dem der Stellvertreter tätig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40046933","since":"2003-12-17","amended_by":"BGBl. I Nr. 117/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40111407","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
 **ABSCHNITT 8**
 **SCHLUSSBESTIMMUNGEN**
-§ 50. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1979 in Kraft.
-(2) Die Neufassung des § 35, die Aufhebung der §§ 36 bis 45 sowie der § 53 Abs. 2 treten mit 1. Dezember 1998 in Kraft und sind auf vertragliche Schuldverhältnisse anzuwenden, die nach dem 30. November 1998 geschlossen worden sind.
-(3) § 33a in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2003 tritt mit 1. Dezember 2003 in Kraft.
+§50. (1) Dieses Bundesgesetz tritt mit 1.Jänner 1979 in Kraft.
+(2) §35 und §53 Abs.2 in der Fassung des Bundesgesetzes BGBl. I Nr.119/1998 sowie die Aufhebung der §§36 bis45 durch dieses Bundesgesetz treten mit 1.Dezember1998 in Kraft und sind auf Schuldverhältnisse anzuwenden, die nach dem 30.November1998 entstanden sind.
+(3) §33a in der Fassung des Bundesgesetzes BGBl.I Nr.117/2003 tritt mit 1.Dezember 2003 in Kraft.
+(4) Auf außervertragliche Schadenersatzansprüche aus einem Ereignis, das nach dem 11.Jänner 2009 eingetreten ist, ist §48 in der Fassung des Bundesgesetzes BGBl. I Nr.109/2009 anzuwenden; §48 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr.109/1978 ist auf solche Schadenersatzansprüche nicht mehr anzuwenden. Die §§46 und 47 sind nicht anzuwenden, wenn das Ereignis, welches das außervertragliche Schuldverhältnis begründet, nach dem 11.Jänner2009 eingetreten ist. Auf Verträge, die nach dem 17.Dezember2009 geschlossen werden, ist §35 in der Fassung des Bundesgesetzes BGBl. I Nr.109/2009 anzuwenden; §53 Abs.2 ist auf solche Verträge nicht mehr anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12031337","since":"1979-01-01"} -->
@@ -330,10 +327,9 @@ language_status: "official"
 - 6. der § 34 des Schiffahrtsanlagengesetzes.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12040687","since":"1998-12-01","amended_by":"BGBl. I Nr. 18/1999"} -->
+<!-- {"label":"§ 53","id":"NOR40111408","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
-§ 53. (1) Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
-(2) Die Bestimmungen des am 19. Juni 1980 in Rom zur Unterzeichnung aufgelegten Übereinkommens über das auf vertragliche Schuldverhältnisse anzuwendende Recht sowie des am 19. Dezember unterzeichneten Ersten Protokolls betreffend die Auslegung des Übereinkommens durch den Gerichtshof der Europäischen Gemeinschaften und des am 19. Dezember 1988 unterzeichneten Zweiten Protokolls zur Übertragung bestimmter Zuständigkeiten für die Auslegung des Übereinkommens auf den Gerichtshof der Europäischen Gemeinschaften sind unmittelbar anzuwenden.
+§ 53. Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12031340","since":"1979-01-01"} -->
