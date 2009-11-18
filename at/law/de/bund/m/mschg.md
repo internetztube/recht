@@ -233,24 +233,24 @@ nicht beschäftigt werden, wenn das Arbeitsinspektorat auf Antrag der Dienstnehm
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40057690","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40111596","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Abschnitt 5**
 **Karenz**
 **Anspruch auf Karenz**
 § 15. (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 5 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 5 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
 (1a) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 15a Abs. 2 nicht zulässig.
-(2) Die Karenz muss mindestens drei Monate betragen.
-(3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 5 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
+(2) Die Karenz muss mindestens zwei Monate betragen.
+(3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 5 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende ihrer Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 10 und 12 bis zum Ablauf von vier Wochen nach Beendigung der Karenz.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40022138","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15a","id":"NOR40111597","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Teilung der Karenz zwischen Mutter und Vater**
-§ 15a. (1) Die Karenz kann zweimal mit dem Vater geteilt werden. Jeder Teil der Karenz der Dienstnehmerin muss mindestens drei Monate betragen. Er ist in dem in § 15 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des Vaters anzutreten.
+§ 15a. (1) Die Karenz kann zweimal mit dem Vater geteilt werden. Jeder Teil der Karenz der Dienstnehmerin muss mindestens zwei Monate betragen. Er ist in dem in § 15 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des Vaters anzutreten.
 (2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann die Mutter gleichzeitig mit dem Vater Karenz in der Dauer von einem Monat in Anspruch nehmen, wobei der Anspruch auf Karenz ein Monat vor dem in § 15 Abs. 1 bzw. § 15b Abs. 1 genannten Zeitpunkt endet.
-(3) Nimmt die Dienstnehmerin ihre Karenz im Anschluss an eine Karenz des Vaters, hat sie spätestens drei Monate vor Ende der Karenz des Vaters ihrem Dienstgeber Beginn und Dauer der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Frist kann Karenz nach Abs. 1 vereinbart werden.
+(3) Nimmt die Dienstnehmerin ihre Karenz im Anschluss an eine Karenz des Vaters, hat sie spätestens drei Monate vor Ende der Karenz des Vaters ihrem Dienstgeber Beginn und Dauer der Karenz bekannt zu geben. Beträgt die Karenz des Vaters im Anschluss an das Beschäftigungsverbot gemäß § 5 Abs. 1 jedoch weniger als drei Monate, so hat die Dienstnehmerin Beginn und Dauer ihrer Karenz spätestens zum Ende der Frist gemäß § 5 Abs. 1 zu melden. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (4) Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 beginnt im Falle des Abs. 3 mit der Bekanntgabe, frühestens jedoch vier Monate vor Antritt des Karenzteiles.
 (5) Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 endet vier Wochen nach dem Ende ihres jeweiligen Karenzteiles.
 
@@ -345,15 +345,15 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstge
 § 15i. Die Dienstnehmerin, die keinen Anspruch auf Teilzeitbeschäftigung nach § 15h Abs. 1 oder 4 hat, kann mit dem Dienstgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren.
 
 ## § 15j
-<!-- {"label":"§ 15j","id":"NOR40052561","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15j","id":"NOR40111598","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Gemeinsame Bestimmungen zur Teilzeitbeschäftigung**
 § 15j. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 15h und 15i ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
-(2) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens drei Monate dauern.
+(2) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
 (3) Die Teilzeitbeschäftigung kann frühestens im Anschluss an die Frist gemäß § 5 Abs. 1 und 2, einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) angetreten werden. In diesem Fall hat die Dienstnehmerin dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 5 Abs. 1 bekannt zu geben.
 (4) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß § 5 Abs. 1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 5 Abs. 1 bekannt zu geben.
-(5) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
-(6) Der Dienstgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies der Dienstnehmerin schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(5) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(6) Der Dienstgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies der Dienstnehmerin schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
 (7) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (8) Der Dienstgeber ist verpflichtet, der Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Die Dienstnehmerin hat diese Bestätigung mit zu unterfertigen.
 (9) Die Teilzeitbeschäftigung der Dienstnehmerin endet vorzeitig mit der Inanspruchnahme einer Karenz oder Teilzeitbeschäftigung nach diesem Bundesgesetz für ein weiteres Kind.
@@ -416,15 +416,16 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstge
 (2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 15r
-<!-- {"label":"§ 15r","id":"NOR40052569","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15r","id":"NOR40111599","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Abschnitt 7**
-Sonstige Bestimmungen
-Austritt aus Anlass der Geburt eines Kindes
+**Sonstige Bestimmungen**
+**Austritt aus Anlass der Geburt eines Kindes**
 § 15r. Die Dienstnehmerin kann
 - 1. nach der Geburt eines lebenden Kindes während der Schutzfrist nach § 5 Abs. 1,
 - 2. nach der Annahme eines Kindes, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15c Abs. 1 Z 1) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2) innerhalb von acht Wochen,
-- 3. bei Inanspruchnahme einer Karenz nach §§ 15, 15a, 15c, 15d oder 15q bis spätestens drei Monate vor Ende der Karenz
+- 3. bei Inanspruchnahme einer Karenz nach §§ 15, 15a, 15c, 15d oder 15q bis spätestens drei Monate vor Ende der Karenz,
+- 4. bei Inanspruchnahme einer Karenz von weniger als drei Monaten bis spätestens zwei Monate vor dem Ende der Karenz
 ihren vorzeitigen Austritt aus dem Dienstverhältnis erklären.
 
 ## § 16
