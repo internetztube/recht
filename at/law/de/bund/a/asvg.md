@@ -9801,6 +9801,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (3) Der Hauptverband hat bis zum 1. Juli 2010 eine kompilierte Fassung aller zu diesem Zeitpunkt geltenden Gesamtverträge sowie allfälliger Änderungen und Zusatzvereinbarungen im Internet zu veröffentlichen.
 (4) Der Ausschluss nach § 123 Abs. 10 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
 
+## § 646
+<!-- {"label":"§ 646","id":"NOR40111617","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+
+**Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 116/2009**
+§ 646. § 162 Abs. 3a Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
