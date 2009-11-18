@@ -171,11 +171,12 @@ verursacht wurden.
 § 18. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 11 Abs. 3 der Bundesminister für Finanzen, hinsichtlich des § 12 der Bundesminister für Inneres und im Übrigen der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40088453","since":"2007-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40111419","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
 
 **In-Kraft-Treten**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Juli 2007 in Kraft. Es ist auf Schadensfälle anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Bundesgesetz über den erweiterten Schutz der Verkehrsopfer, BGBl. Nr. 322/1977, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 33/2003, außer Kraft. Es ist auf Schadensfälle, die sich vor dem 1. Juli 2007 ereignet haben, weiterhin anzuwenden.
+(3) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2009 tritt mit 17. Dezember 2009 in Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40088455","since":"2007-06-30"} -->
