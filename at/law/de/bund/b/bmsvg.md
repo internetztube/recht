@@ -866,7 +866,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40104480","since":"2009-03-10","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40111601","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -879,6 +879,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (8) Der 4., 5. und 6. Teil dieses Bundesgesetzes (ausgenommen die §§ 49 und 62 Abs. 1 und 5) in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 treten mit 1. Jänner 2008 in Kraft. Der 4. und 5. Teil gelten für Beitragszeiträume ab dem Inkrafttreten dieses Bundesgesetzes. Abweichend von § 52 Abs. 2 sind die Beiträge für die Monate Jänner bis einschließlich September 2008 gemeinsam mit den Beiträgen zur Pflichtversicherung in der Krankenversicherung nach dem GSVG gemäß § 35 GSVG vorzuschreiben. Abweichend von § 64 Abs. 4 bis 6 sind für Selbständige im Sinne des § 62 Abs. 1 Z 1 bis 4 die Beiträge für die Monate Jänner bis einschließlich September 2008 zusammen mit den Beiträgen für das 4. Quartal 2008 vorzuschreiben. Die auf Grund dieser Vorschreibungen eingelangten Beiträge für die Monate Jänner bis einschließlich Dezember 2008 samt Zinsen sind bis längstens 10. Februar 2009 an die BV-Kassen zu überweisen. Vorzeitige Überweisungen der eingezahlten Beiträge an die BV-Kassen durch die Sozialversicherungsträger sind zulässig. Abweichend von den §§ 50 Abs. 3 und 62 Abs. 2 haben die jeweiligen Sozialversicherungsträger die in diesen Bestimmungen und im § 27 Abs. 4 und 5 genannten Daten der bei ihr pensions- oder krankenversicherten Personen bis längstens 30. November 2008 den jeweils betroffenen BV-Kassen in automationsunterstützter Form im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger gegen Ersatz der Kosten zur Verfügung zu stellen. Diese Beiträge sind bis zur Weiterleitung an die BV-Kasse entsprechend § 218 GSVG, § 206 BSVG oder § 78 NVG zu veranlagen.
 (9) (Verfassungsbestimmung) Die §§ 49 und 62 Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 treten mit 1. Jänner 2008 in Kraft.
 (10) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 tritt mit 1. Februar 2009 in Kraft. Auf eine vor dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes vereinbarte Kurzarbeit nach § 27 Abs. 1 lit. b des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, findet § 6 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 12/2009 weiter Anwendung.
+(11) § 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40080985","since":"2006-08-12"} -->
