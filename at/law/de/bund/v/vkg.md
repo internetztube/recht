@@ -27,7 +27,7 @@ language_status: "official"
 - 2. Dienstverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde, soweit sie nicht gesetzlich vom Bund zu regeln sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40057691","since":"2004-11-16","amended_by":"BGBl. I Nr. 124/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40111592","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Abschnitt 2**
 **Karenz**
@@ -35,19 +35,19 @@ language_status: "official"
 § 2. (1) Dem Arbeitnehmer ist auf sein Verlangen Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt; eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 3 Abs. 2 nicht zulässig.
 (2) Hat die Mutter einen Anspruch auf Karenz, beginnt die Karenz des Arbeitnehmers frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gleichartige österreichische Rechtsvorschriften oder gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
 (3) Hat die Mutter keinen Anspruch auf Karenz, beginnt die Karenz des Arbeitnehmers frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
-(4) Die Karenz muss mindestens drei Monate betragen.
-(5) Nimmt der Arbeitnehmer Karenz zum frühest möglichen Zeitpunkt (Abs. 2 oder 3) in Anspruch, hat er seinem Arbeitgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben. Der Arbeitnehmer kann seinem Arbeitgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass er die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
+(4) Die Karenz muss mindestens zwei Monate betragen.
+(5) Nimmt der Arbeitnehmer Karenz zum frühest möglichen Zeitpunkt (Abs. 2 oder 3) in Anspruch, hat er seinem Arbeitgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben. Der Arbeitnehmer kann seinem Arbeitgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende seiner Karenz, bekannt geben, dass er die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (6) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen jeweils eine Bestätigung über Beginn und Dauer der Karenz auszustellen. Die Bestätigung ist vom Arbeitnehmer mit zu unterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (7) Der Arbeitnehmer hat seinem Arbeitgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind unverzüglich bekannt zu geben und über Verlangen des Arbeitgebers seinen Dienst wieder anzutreten.
 (8) Die Karenz endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben wird und der Arbeitgeber den vorzeitigen Antritt des Dienstes begehrt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40052585","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40111593","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Teilung der Karenz zwischen Vater und Mutter**
-§ 3. (1) Die Karenz nach § 2 kann zweimal geteilt und abwechselnd mit der Mutter in Anspruch genommen werden. Ein Karenzteil muss mindestens drei Monate betragen und beginnt zu dem in § 2 Abs. 2 oder 3 vorgesehenen Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz der Mutter.
+§ 3. (1) Die Karenz nach § 2 kann zweimal geteilt und abwechselnd mit der Mutter in Anspruch genommen werden. Ein Karenzteil muss mindestens zwei Monate betragen und beginnt zu dem in § 2 Abs. 2 oder 3 vorgesehenen Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz der Mutter.
 (2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann der Arbeitnehmer gleichzeitig mit der Mutter Karenz in der Dauer von einem Monat in Anspruch nehmen, wobei der Anspruch auf Karenz ein Monat vor dem im § 2 Abs. 1 oder § 4 Abs. 1 dritter Satz vorgesehenen Zeitpunkt endet.
-(3) Nimmt der Arbeitnehmer Karenz im Anschluss an eine Karenz der Mutter in Anspruch, hat er spätestens drei Monate vor Ende der Karenz der Mutter seinem Arbeitgeber Beginn und Dauer seiner Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Frist kann Karenz nach Abs. 1 vereinbart werden.
+(3) Nimmt der Arbeitnehmer Karenz im Anschluss an eine Karenz der Mutter in Anspruch, hat er spätestens drei Monate vor Ende der Karenz der Mutter seinem Arbeitgeber Beginn und Dauer seiner Karenz bekannt zu geben. Beträgt die Karenz der Mutter im Anschluss an das Beschäftigungsverbot gemäß § 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes jedoch weniger als drei Monate, so hat der Arbeitnehmer Beginn und Dauer seiner Karenz spätestens zum Ende der Frist gemäß § 2 Abs. 2 zu melden. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (4) Im Übrigen gilt § 2 Abs. 6 bis 8.
 
 ## § 4
@@ -140,18 +140,18 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Arbeitge
 § 8a. Der Arbeitnehmer, der keinen Anspruch auf Teilzeitbeschäftigung nach § 8 Abs. 1 oder 4 hat, kann mit dem Arbeitgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40052590","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 8b","id":"NOR40111594","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Gemeinsame Bestimmungen zur Teilzeitbeschäftigung**
 § 8b. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 8 und 8a ist, dass der Arbeitnehmer mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich die Mutter nicht gleichzeitig in Karenz befindet.
-(2) Der Arbeitnehmer kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens drei Monate dauern.
+(2) Der Arbeitnehmer kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
 (3) Die Teilzeitbeschäftigung kann frühestens
 - 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach der Geburt eines Kindes (§ 5 Abs. 1 MSchG oder gleichartige österreichische Rechtsvorschriften, gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes) oder
 - 2. mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn die Mutter nicht Arbeitnehmerin ist (Fälle des § 2 Abs. 1 Z 2),
 angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens acht Wochen nach der Geburt des Kindes bekannt zu geben. § 2 Abs. 3 zweiter Satz ist anzuwenden.
 (4) Beabsichtigt der Arbeitnehmer den Antritt der Teilzeitbeschäftigung zu einem späteren Zeitpunkt, hat er dies dem Arbeitgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß Abs. 3 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat der Arbeitnehmer die Teilzeitbeschäftigung schriftlich spätestens acht Wochen nach der Geburt des Kindes bekannt zu geben.
-(5) Der Arbeitnehmer kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitgeber schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
-(6) Der Arbeitgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitnehmer schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(5) Der Arbeitnehmer kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(6) Der Arbeitgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitnehmer schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
 (7) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren dem Arbeitnehmer sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (8) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Diese Bestätigung ist vom Arbeitnehmer mit zu unterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (9) Die Teilzeitbeschäftigung des Arbeitnehmers endet vorzeitig mit der Inanspruchnahme einer Karenz oder Teilzeitbeschäftigung nach diesem Bundesgesetz für ein weiteres Kind.
@@ -216,10 +216,10 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 (2) Der Arbeitnehmer hat Beginn und Dauer der Karenz unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40033113","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 9a","id":"NOR40111595","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Austritt aus Anlass der Geburt eines Kindes**
-§ 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären.
+§ 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40089052","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
