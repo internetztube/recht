@@ -13,51 +13,71 @@ language_status: "official"
 # Kunstrückgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12127642","since":"1998-12-05"} -->
+<!-- {"label":"§ 1","id":"NOR40111545","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
-§ 1. Der Bundesminister für Finanzen wird ermächtigt, jene Kunstgegenstände aus den österreichischen Bundesmuseen und Sammlungen, wozu auch die Sammlungen der Bundesmobilienverwaltung zählen, unentgeltlich an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen zu übereignen, welche
-- 1. Gegenstand von Rückstellungen an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen waren und nach dem 8. Mai 1945 im Zuge eines daraus folgenden Verfahrens nach den Bestimmungen des Bundesgesetzes über das Verbot der Ausfuhr von Gegenständen von geschichtlicher, künstlerischer oder kultureller Bedeutung, StGBl. Nr. 90/1918, unentgeltlich in das Eigentum des Bundes übergegangen sind und sich noch im Eigentum des Bundes befinden;
-- 2. zwar rechtmäßig in das Eigentum des Bundes übergegangen sind, jedoch zuvor Gegenstand eines Rechtsgeschäftes gemäß § 1 des Bundesgesetzes vom 15. Mai 1946 über die Nichtigerklärung von Rechtsgeschäften und sonstigen Rechtshandlungen, die während der deutschen Besetzung Österreichs erfolgt sind, in das Eigentum der Republik Österreich gelangt sind, BGBl. Nr. 106/1946, waren und sich noch im Eigentum des Bundes befinden;
-- 3. nach Abschluß von Rückstellungsverfahren nicht an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen zurückgegeben werden konnten, als herrenloses Gut unentgeltlich in das Eigentum des Bundes übergegangen sind und sich noch im Eigentum des Bundes befinden.
+**Rückgabefähige Gegenstände**
+§ 1. (1) Die Bundesministerin / Der Bundesminister für Finanzen wird ermächtigt, jene Kunstgegenstände und sonstiges bewegliches Kulturgut aus den österreichischen Bundesmuseen und Sammlungen, wozu auch die Sammlungen der Bundesmobilienverwaltung zählen, und aus dem sonstigen unmittelbaren Bundeseigentum unentgeltlich an die ursprünglichen Eigentümer oder an deren Rechtsnachfolger von Todes wegen zu übereignen, welche
+- 1. Gegenstand von Rückstellungen an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen waren oder nach den damaligen Bestimmungen zu restituieren gewesen wären und nach dem 8. Mai 1945 im engen Zusammenhang mit einem daraus folgenden Verfahren nach den Bestimmungen des Bundesgesetzes über das Verbot der Ausfuhr von Gegenständen von geschichtlicher, künstlerischer oder kultureller Bedeutung, StGBl. Nr. 90/1918, in das Eigentum des Bundes übergegangen sind und sich noch im Eigentum des Bundes befinden;
+- 2. zwar rechtmäßig in das Eigentum des Bundes übergegangen sind, jedoch zuvor Gegenstand eines Rechtsgeschäftes oder einer Rechtshandlung gemäß § 1 des Bundesgesetzes über die Nichtigerklärung von Rechtsgeschäften und sonstigen Rechtshandlungen, die während der deutschen Besetzung Österreichs erfolgt sind, BGBl. Nr. 106/1946, waren, und sich noch im Eigentum des Bundes befinden;
+- 2a. zwar rechtmäßig in das Eigentum des Bundes übergegangen sind, jedoch zwischen dem 30. Jänner 1933 und dem 8. Mai 1945 in einem Herrschaftsgebiet des Deutschen Reiches außerhalb des Gebietes der heutigen Republik Österreich Gegenstand eines Rechtsgeschäftes oder einer Rechtshandlung waren, die Rechtsgeschäften oder Rechtshandlungen gemäß § 1 des Bundesgesetzes über die Nichtigerklärung von Rechtsgeschäften und sonstigen Rechtshandlungen, die während der deutschen Besetzung Österreichs erfolgt sind, BGBl. Nr. 106/1946, vergleichbar sind und sich noch im Eigentum des Bundes befinden;
+- 3. nach Abschluss von Rückstellungsverfahren nicht an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen zurückgegeben werden konnten, als herrenloses Gut unentgeltlich in das Eigentum des Bundes übergegangen sind und sich noch im Eigentum des Bundes befinden.
+(2) Hat der Bund für den Eigentumsübergang gemäß Abs. 1 Z 1 eine Gegenleistung erbracht, so ist diese oder ihr Wert im Zeitpunkt der Rückgabe dem Bund von den ursprünglichen Eigentümern oder deren Rechtsnachfolgern von Todes wegen vor der Rückgabe zurückzuerstatten. Ein erhaltener Geldbetrag ist nach den von der Bundesanstalt Statistik Österreich verlautbarten Indizes der Verbraucherpreise zu valorisieren. Zahlungen gemäß § 2b des Bundesgesetzes über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995 in der jeweils geltenden Fassung, sind nicht zurückzuerstatten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12127643","since":"1998-12-05"} -->
+<!-- {"label":"§ 2","id":"NOR40111546","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
-§ 2. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten, der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Landesverteidigung werden ermächtigt,
-- 1. die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen festzustellen und die Kunstwerke an diese zu übereignen;
-- 2. jene Kunstgegenstände gemäß § 1, welche nicht an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen rückübereignet werden können, weil diese nicht festgestellt werden können, an den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus zur Verwertung zu übereignen, der den Verwertungserlös für die in § 2a des Bundesgesetzes über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995, genannten Zwecke zu verwenden hat.
-(2) Die genannten Bundesminister haben vor der Übereignung den nach § 3 eingerichteten Beirat anzuhören. Durch die Bestimmungen dieses Bundesgesetzes wird keinerlei Anspruch auf Übereignung begründet.
-(3) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat den Nationalrat über die erfolgte Übereignung von Kunstgegenständen in einem Bericht jährlich zu informieren.
+**Übereignung der Gegenstände**
+§ 2. (1) Die Bundesministerin / Der Bundesminister für Unterricht, Kunst und Kultur, die Bundesministerin / der Bundesminister für Wirtschaft, Familie und Jugend und die Bundesministerin / der Bundesminister für Landesverteidigung und Sport bzw. das sonst zuständige Mitglied der Bundesregierung werden ermächtigt,
+- 1. die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen festzustellen und die Gegenstände gemäß § 1 an diese zu übereignen;
+- 2. jene Gegenstände gemäß § 1, welche nicht an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen rückübereignet werden können, weil diese nicht festgestellt werden können, an den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus zur Verwertung zu übereignen, der den Verwertungserlös für die in § 2a des Bundesgesetzes über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995, genannten Zwecke zu verwenden hat.
+(2) Die genannten Bundesministerinnen / Bundesminister haben vor der Übereignung den nach § 3 eingerichteten Beirat anzuhören. Durch die Bestimmungen dieses Bundesgesetzes wird keinerlei Anspruch auf Übereignung begründet.
+(3) Die Bundesministerin / Der Bundesminister für Unterricht, Kunst und Kultur hat den Nationalrat über die erfolgte Übereignung von Gegenständen gemäß § 1 in einem Bericht jährlich zu informieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12127644","since":"1998-12-05"} -->
+<!-- {"label":"§ 3","id":"NOR40111547","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
-§ 3. (1) Beim Bundesministerium für Unterricht und kulturelle Angelegenheiten wird ein Beirat eingerichtet, der die in § 2 genannten Bundesminister bei der Feststellung jener Personen, denen Kunstgegenstände zu übereignen sind, zu beraten hat.
+**Beirat**
+§ 3. (1) Beim Bundesministerium für Unterricht, Kunst und Kultur wird ein Beirat eingerichtet, der die in § 2 genannten Bundesministerinnen / Bundesminister bei der Feststellung jener Personen, denen Gegenstände gemäß § 1 zu übereignen sind, zu beraten hat.
 (2) Mitglieder des Beirates sind:
-- 1. je ein Vertreter des Bundesministeriums für wirtschaftliche Angelegenheiten, des Bundesministeriums für Justiz, des Bundesministeriums für Unterricht und kulturelle Angelegenheiten sowie des Bundesministeriums für Landesverteidigung;
-- 2. ein Vertreter der Finanzprokuratur;
-- 3. je ein von der Rektorenkonferenz zu nominierender Experte auf dem Gebiet der Geschichte sowie der Kunstgeschichte.
+- 1. je eine Vertreterin / ein Vertreter des Bundesministeriums für Finanzen, des Bundesministeriums für Wirtschaft, Familie und Jugend, des Bundesministeriums für Justiz, des Bundesministeriums für Unterricht, Kunst und Kultur sowie des Bundesministeriums für Landesverteidigung und Sport;
+- 2. eine Vertreterin / ein Vertreter der Finanzprokuratur mit beratender Stimme;
+- 3. je eine / ein von der Universitätenkonferenz zu nominierende Expertin / zu nominierender Experte auf dem Gebiet der Geschichte sowie der Kunstgeschichte;
+- 4. sofern der Beirat über die Rückgabe eines Gegenstandes berät, welcher nicht in die Zuständigkeit eines der in Z 1 genannten Bundesministerien fällt, eine Vertreterin / ein Vertreter des zuständigen Bundesministeriums.
 (3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
-(4) Der Beirat kann weiters Sachverständige und geeignete Auskunftspersonen beiziehen.
-(5) Die Bestellung und Abberufung des Vorsitzenden und dessen Stellvertreter aus dem Kreise der in Abs. 2 genannten Mitglieder sowie die Bestellung und Abberufung der weiteren in Abs. 2 genannten Mitglieder des Beirates obliegt dem Bundesminister für Unterricht und kulturelle Angelegenheiten. Die Bestellung erfolgt jeweils auf ein Jahr. Neuerliche Bestellungen sind zulässig.
-(6) Der Bundesminister für Unterricht und kulturelle Angelegenheiten oder der Vorsitzende berufen den Beirat zu Sitzungen ein.
+(4) Der Beirat fasst seine Empfehlungen auf Grund von Berichten der Kommission für Provenienzforschung des Bundesministeriums für Unterricht, Kunst und Kultur. Der Beirat kann weiters andere Sachverständige und geeignete Auskunftspersonen beiziehen.
+(5) Die Bestellung und Abberufung des Vorsitzenden / der Vorsitzenden und dessen / deren Stellvertreter / Stellvertreterin aus dem Kreise der in Abs. 2 genannten Mitglieder (Ersatzmitglieder) sowie die Bestellung und Abberufung der weiteren in Abs. 2 genannten Mitglieder (Ersatzmitglieder) des Beirates obliegt der Bundesministerin / dem Bundesminister für Unterricht, Kunst und Kultur. Die Bestellung erfolgt jeweils auf drei Jahre. Neuerliche Bestellungen sind zulässig. Ein Mitglied (Ersatzmitglied) kann von der Bundesministerin / dem Bundesminister für Unterricht, Kunst und Kultur nur auf eigenen Wunsch oder wenn es aus körperlichen, geistigen oder sonstigen schwerwiegenden Gründen nicht mehr in der Lage ist, seine Aufgaben gewissenhaft und unparteiisch zu erfüllen, nach Anhörung der entsendenden Stelle abberufen werden.
+(6) Die Bundesministerin / Der Bundesminister für Unterricht, Kunst und Kultur oder der / die Vorsitzende berufen den Beirat zu Sitzungen ein.
 (7) Zu einem Beschluß des Beirates ist die Anwesenheit von mindestens der Hälfte der Mitglieder und die Mehrheit der abgegebenen Stimmen erforderlich.
-(8) Der Beirat beschließt seine Geschäftsordnung, die vom Bundesminister für Unterricht und kulturelle Angelegenheiten zu genehmigen ist, mit einfacher Mehrheit. Die Geschäftsordnung hat unter Bedachtnahme auf Abs. 1 die Tätigkeit des Beirates möglichst zweckmäßig zu regeln. Die Geschäftsordnung ist zu genehmigen, wenn sie dieser Voraussetzung entspricht.
+(8) Der Beirat beschließt seine Geschäftsordnung, die von der Bundesministerin / vom Bundesminister für Unterricht, Kunst und Kultur zu genehmigen ist, mit einfacher Mehrheit. Die Geschäftsordnung hat unter Bedachtnahme auf Abs. 1 die Tätigkeit des Beirates möglichst zweckmäßig zu regeln. Die Geschäftsordnung ist zu genehmigen, wenn sie dieser Voraussetzung entspricht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12127645","since":"1998-12-05"} -->
+<!-- {"label":"§ 4","id":"NOR40111548","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
-§ 4. Die Bestimmungen des Denkmalschutzgesetzes, BGBl. Nr. 533/1923, in der Fassung des Bundesgesetzes BGBl. Nr. 473/1990 über die freiwillige Veräußerung von Denkmalen, die sich im alleinigen Eigentum des Bundes befinden, sowie die Bestimmungen des Bundesgesetzes über das Verbot der Ausfuhr von Gegenständen von geschichtlicher, künstlerischer oder kultureller Bedeutung, StGBl. Nr. 90/1918, in der Fassung des Bundesgesetzes BGBl. Nr. 605/1987 finden auf die Übereignung sowie die Ausfuhr von Gegenständen, die nach den Bestimmungen dieses Bundesgesetzes ausgefolgt werden, auf die Dauer von 25 Jahren nach Inkrafttreten dieses Bundesgesetzes keine Anwendung.
+**Ausnahmen vom Denkmalschutzgesetz**
+§ 4. (1) Die Bestimmungen des Denkmalschutzgesetzes, BGBl. Nr. 533/1923 in der jeweils geltenden Fassung, über die freiwillige Veräußerung und die Verbringung ins Ausland finden auf Gegenstände, die nach den Bestimmungen dieses Bundesgesetzes übereignet werden, auf die Dauer von 25 Jahren nach Übereignung keine Anwendung.
+(2) Bewegliches Kulturgut, das auf Grund eines Landesgesetzes oder auf Grund eines sonstigen Beschlusses eines Organs einer Gebietskörperschaft unter diesem Bundesgesetz gleichzuhaltenden Voraussetzungen übereignet wird, fällt unter die Ausnahmen vom Denkmalschutzgesetz gemäß Abs. 1, wenn das zur Übereignung zuständige Organ der Gebietskörperschaft die Übereignung dem Bundesdenkmalamt anzeigt und dieses nicht binnen sechs Wochen nach Einlangen der Anzeige durch Bescheid die Bewilligungen der freiwilligen Veräußerung gemäß § 6 Denkmalschutzgesetz, BGBl. Nr. 533/1923 in der jeweils geltenden Fassung, und der Ausfuhr gemäß § 17 Denkmalschutzgesetz, BGBl. Nr. 533/1923 in der jeweils geltenden Fassung, verweigert.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40111551","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
+
+**Kommission für Provenienzforschung**
+§ 4a. Die Kommission für Provenienzforschung ist beim Bundesministerium für Unterricht, Kunst und Kultur eingerichtet. Sie wird ausschließlich im Auftrag der Bundesministerin / des Bundesministers für Unterricht, Kunst und Kultur tätig. Ihre Aufgaben umfassen insbesondere:
+- 1. Die Darstellung der Provenienzen von Gegenständen gemäß § 1, soweit diese Grundlagen von Empfehlungen des Beirates gemäß § 3 bilden können.
+- 2. Die Forschung im Bereich geschichtlicher Sachverhalte, soweit diese von Bedeutung für die Feststellung der Provenienzen und Empfehlungen des Beirates gemäß § 3 sein können.
+- 3. Die Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse dieser Forschungstätigkeit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12127646","since":"1998-12-05"} -->
+<!-- {"label":"§ 5","id":"NOR40111549","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
+**Abgabenbefreiung**
 § 5. Die durch dieses Bundesgesetz unmittelbar veranlaßten Zuwendungen sind von allen Abgaben befreit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12127647","since":"1998-12-05"} -->
+<!-- {"label":"§ 6","id":"NOR40111550","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
+**Vollziehungsklausel**
 § 6. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 1 und 5 der Bundesminister für Finanzen;
-- 2. hinsichtlich der §§ 2 und 3 der Bundesminister für Unterricht und kulturelle Angelegenheiten, der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Landesverteidigung, soweit ihr Wirkungsbereich betroffen ist;
-- 3. hinsichtlich des § 4 der Bundesminister für Unterricht und kulturelle Angelegenheiten.
+- 1. hinsichtlich der §§ 1 und 5 die Bundesministerin / der Bundesminister für Finanzen;
+- 2. hinsichtlich des § 2 die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur, die Bundesministerin / der Bundesminister für Wirtschaft, Familie und Jugend und die Bundesministerin / der Bundesminister für Landesverteidigung und Sport bzw. das sonst zuständige Mitglied der Bundesregierung soweit sein Wirkungsbereich betroffen ist;
+- 3. hinsichtlich des § 3 die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur, die Bundesministerin / der Bundesminister für Finanzen, die Bundesministerin / der Bundesminister für Wirtschaft, Familie und Jugend, die Bundesministerin / der Bundesminister für Justiz und die Bundesministerin / der Bundesminister für Landesverteidigung und Sport bzw. das sonst zuständige Mitglied der Bundesregierung soweit sein Wirkungsbereich betroffen ist;
+- 4. hinsichtlich der §§ 4 und 4a die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur.
