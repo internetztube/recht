@@ -13,33 +13,35 @@ language_status: "official"
 # Rindertuberkuloseverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40101590","since":"2008-09-16"} -->
+<!-- {"label":"§ 1","id":"NOR40111891","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
 
 **Allgemeine Bestimmungen und Geltungsbereich**
-§1. (1) Die Bestimmungen dieser Verordnung sind anzuwenden auf Rinder und Ziegen, die gemeinsam mit Rindern gehalten werden.
-(2) Österreich ist gemäß Entscheidung der Kommission 2003/467/EG vom 23.Juni 2003 zur Feststellung des amtlich anerkannten tuberkulose-, brucellose- und rinderleukosefreien Status bestimmter Mitgliedstaaten und Regionen von Mitgliedstaaten in Bezug auf die Rinderbestände (ABl. Nr.L156 vom 25.Juni 2003) amtlich anerkannt frei von Rindertuberkulose. Bestände sind daher amtlich anerkannt tuberkulosefrei, wenn sie nicht seuchenverdächtige Bestände gemäß §4 sind, oder die amtliche Anerkennung der Tuberkulosefreiheit nach den Bestimmungen dieser Verordnung ausgesetzt oder entzogen ist.
-(3) Alle gefallenen und nicht zum Zwecke der Fleischgewinnung getöteten Rinder ab einem Alter von zwei Jahren sind vom örtlich zuständigen Amtstierarzt oder von einem entsprechend geschulten und amtlich beauftragten Tierarzt zum frühest möglichen Zeitpunkt an der jeweils örtlich zuständigen Sammelstelle bzw. im Zwischenbehandlungsbetrieb, bei direkter Ablieferung an einen nach §3 Tiermaterialiengesetz, BGBl.I Nr.141/2003, zugelassenen Verarbeitungsbetrieb in diesem, auf pathologisch-anatomische Anzeichen von Tuberkulose im Sinne des Anhangs 4 zu untersuchen, wenn das Rind aus einem Gebiet gemäß Anhang 1 stammt.
-(4) In den Beständen der in Anhang 2 genannten Gebiete sind im dort genannten Zeitraum alle Tiere einer behördlichen Untersuchung mittels Tbc-Test zu unterziehen.
+§ 1. (1) Die Bestimmungen dieser Verordnung sind anzuwenden auf Rinder und Ziegen, die gemeinsam mit Rindern gehalten werden.
+(2) Österreich ist gemäß Entscheidung der Kommission 2003/467/EG vom 23. Juni 2003 zur Feststellung des amtlich anerkannten tuberkulose-, brucellose- und rinderleukosefreien Status bestimmter Mitgliedstaaten und Regionen von Mitgliedstaaten in Bezug auf die Rinderbestände (ABl. Nr. L 156 vom 25. Juni 2003) amtlich anerkannt frei von Rindertuberkulose. Bestände sind daher amtlich anerkannt tuberkulosefrei, wenn sie nicht seuchenverdächtige Bestände gemäß § 4 sind, oder die amtliche Anerkennung der Tuberkulosefreiheit nach den Bestimmungen dieser Verordnung ausgesetzt oder entzogen ist.
+(3) Gefallene und nicht zum Zwecke der Fleischgewinnung getötete Rinder ab einem Alter von zwei Jahren sind - nach einem vom Bundesminister für Gesundheit vorgegebenen risikobasierten Stichprobenplan, welcher in den „Amtlichen Veterinärnachrichten kundgemacht wurde - vom örtlich zuständigen Amtstierarzt oder von einem entsprechend geschulten und amtlich beauftragten Tierarzt zum frühest möglichen Zeitpunkt an der jeweils örtlich zuständigen Sammelstelle bzw. im Zwischenbehandlungsbetrieb, bei direkter Ablieferung an einen nach § 3 des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, zugelassenen Verarbeitungsbetrieb in diesem, auf pathologisch-anatomische Anzeichen von Tuberkulose im Sinne des Anhangs 4 zu untersuchen.
+(4) Bestimmt der Bundesminister für Gesundheit auf Grund der epidemiologischen Situation ein Gebiet durch Kundmachung in den „Amtlichen Veterinärnachrichten“ für einen bestimmten Zeitraum zum „Tbc-Sonderuntersuchungsgebiet“, so sind in den Beständen des genannten Gebietes in dem in der Kundmachung festgelegten Zeitraum alle Tiere einer behördlichen Untersuchung mittels Tbc-Test zu unterziehen.
+(5) Bestimmt der Bundesminister für Gesundheit auf Grund der epidemiologischen Situation ein Gebiet durch Kundmachung in den „Amtlichen Veterinärnachrichten“ für einen bestimmten Zeitraum zum „Tbc-Sonderüberwachungsgebiet“ so sind alle Tiere, welche im genannten Gebiet im dort genannten Zeitraum gehalten wurden, bis zu einem in der Kundmachung festgelegten Zeitraum einem Tbc-Test zu unterziehen. Weiters sind in Beständen, in welche solche Tiere in dem in der Kundmachung genannten Zeitraum eingebracht wurden, alle laktierenden Tiere - gleichzeitig mit der Untersuchung der eingebrachten Tiere - einer behördlichen Untersuchung mittels Tbc-Test zu unterziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40101591","since":"2008-09-16"} -->
+<!-- {"label":"§ 2","id":"NOR40111892","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
 
 **Begriffsbestimmungen**
-§2. Im Sinne dieser Verordnung bedeuten:
+§ 2. Im Sinne dieser Verordnung bedeuten:
 - 1. Tuberkulose: Infektionen mit Mykobakterien des Mycobacterium tuberculosis-Komplex (Mycobacterium bovis, tuberculosis, caprae, microti, africanum, canetti, bovis BCG, pinnipedii und Dassie bacillus).
-- 2. Tiere: Rinder (ausgenommen im Bestand geborene weniger als sechs Wochen alte Kälber) sowie Ziegen im Alter von sechs Monaten und darüber, welche im Sinne der Z5 zusammen mit Rindern gehalten werden.
-- 3. Tbc-Test: Intrakutanprobe mittels Simultantest (gleichzeitige Applikation von Rinder- und Geflügeltuberkulin) nach Anhang 3 sowie Untersuchung mittels Gamma-Interferon-Assay (Bluttest) im nationalen Referenzlabor gemäß OIE Handbuch mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen, aktuelle Ausgabe.
+- 2. Tiere: Rinder (ausgenommen im Bestand geborene weniger als sechs Wochen alte Kälber) sowie Ziegen im Alter von sechs Monaten und darüber, welche im Sinne der Z 5 zusammen mit Rindern gehalten werden.
+- 3. Tbc-Test: Intrakutanprobe mittels Simultantest (gleichzeitige Applikation von Rinder- und Geflügeltuberkulin) oder Untersuchung mittels Gamma-Interferon-Assay (Bluttest) sowie - ausschließlich im Falle von Nachuntersuchungen im Sinne der gegenständlichen Verordnung - auch Intrakutanprobe mittels Monotest nach Anhang 3, im nationalen Referenzlabor gemäß OIE Handbuch mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen, aktuelle Ausgabe.
 - 4. Tbc-verdächtiger Schlachtbefund: anlässlich der Fleischuntersuchung festgestellte pathologisch- anatomische Veränderungen eines Rindes oder einer Ziege, die das Vorhandensein eines tuberkulösen Prozesses vermuten lassen und bei denen die PCR-Untersuchung auf Mycobacterium tuberculosis-Komplex im nationalen Referenzlabor nicht negativ ist.
 - 5. Bestand: Gesamtheit der Rinder und mit Rindern gemeinsam gehaltene Ziegen eines Tierhaltungsbetriebes, die eine von der Behörde festgestellte epidemiologische Einheit darstellt.
 - 6. Diagnostische Tötung: behördlich angeordnete Tötung mit nachfolgender Untersuchung, die zur Abklärung des Vorliegens einer Tuberkuloseinfektion eines Tieres erfolgt.
-- 7. Kontaktbestand: Bestand, der während des letzten Jahres mit Tieren eines Bestandes, bei dem die Seuche festgestellt wurde, Kontakt hatte.
+- 7. Kontaktbestand: Bestand, der während des letzten Jahres mit Tieren eines Bestandes, bei dem die Seuche festgestellt wurde, Kontakt hatte, sofern der Kontakt nicht ausschließlich mit Tieren des Seuchenbestandes erfolgte, bei denen zum Zeitpunkt des Kontakts eine Infektion mit Tbc gemäß den Untersuchungsergebnissen des Amtstierarztes im Seuchenbestand und dem Ergebnis der epidemiologischen Erhebungen des Amtstierarztes im mutmaßlichen Kontaktbestand ausgeschlossen werden kann.
 - 8. Nationales Referenzlabor: nationales Referenzlabor für Tuberkulose, Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES), Institut für veterinärmedizinische Untersuchungen Mödling.
 - 9. Offene Form der Tuberkulose: Vorliegen pathologisch-anatomischer Veränderungen auf Grund einer Tuberkuloseinfektion, bei denen eine Ausscheidung des Erregers in die Umgebung möglich ist.
-- 10. Isolierung und Differenzierung sowie Typisierung von Mykobakterien: Isolierung und Differenzierung von Mykobakterien nach den Verfahren gemäß OIE Handbuch mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen, aktuelle Ausgabe sowie die Typisierung des Erregers.
+- 10. Isolierung und Differenzierung sowie Typisierung von Mykobakterien: Isolierung im Kulturversuch und Differenzierung von Mykobakterien nach den Verfahren gemäß OIE Handbuch mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen, aktuelle Ausgabe sowie die Typisierung des Erregers.
 - 11. Reagent: jedes Tier, das im Tbc-Test nicht negativ - das heißt entweder positiv oder zweifelhaft - reagiert hat.
-- 12. PCR-Untersuchung: Untersuchung mittels Polymerase-Kettenreaktion, enzymabhängiges Verfahren zur Vervielfältigung bestimmter Gensequenzen innerhalb einer vorliegenden DNA-Kette.
+- 12. PCR-Untersuchung: Untersuchung zur Feststellung des Mycobacterium tuberculosis-Komplex mittels Polymerase-Kettenreaktion, enzymabhängiges Verfahren zur Vervielfältigung bestimmter Gensequenzen innerhalb einer vorliegenden DNA-Kette.
 - 13. Direkte Verbringung zur Schlachtung: Transport von Tieren vom betroffenen Betrieb ohne Zwischenstation direkt zum Schlachthof.
 - 14. AGES: die Institute für veterinärmedizinische Untersuchungen der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH.
+- 15. Direkte Verbringung zum Schlachthof: Verbringung zum Schlachthof bei der sichergestellt ist, dass die Tiere weder während des Transports noch am Schlachthof Kontakt mit Tieren aus Beständen mit anderem Gesundheitsstatus haben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40101592","since":"2008-09-16"} -->
@@ -101,14 +103,17 @@ Im Falle der Z 2 und 3 obliegt die Anzeige dem amtlichen Schlachttier- oder Flei
 - 10. Verläuft die Isolierung positiv und werden Mykobakterien des Mycobacterium-tuberculosis-Komplexes nachgewiesen, ist die Seuche festgestellt (der Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde zu entziehen).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40101596","since":"2008-09-16"} -->
+<!-- {"label":"§ 7","id":"NOR40111893","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
 
-Abklärung eines pathologisch-anatomisch verdächtigen Befundes
-§7. Zur Abklärung eines Verdachtes gemäß §4 Z3 (tbcverdächtiger Schlachtbefund, tbc-verdächtiger Befund anlässlich der Untersuchung eines gefallenen oder getöteten Tieres) sind folgende Maßnahmen zu treffen:
-- 1. Der Amtstierarzt - im Falle von Untersuchungen gemäß §1 Abs.3 gegebenenfalls ein entsprechend geschulter und amtlich beauftragter Tierarzt - hat Proben von allen Organen, deren Veränderungen im Sinne des Anhangs 4 für das Vorliegen von Tbc sprechen, jedenfalls aber Teile der Lunge, des Darmes, der Leber, der Milz und der Niere sowie der zugehörigen Lymphknoten (jedenfalls Lnn. retropharyngeales, bronchales, mediastinales, supramammarii, mandibulares und Lnn. mesenterici), wobei die Euterlymphknoten (Lnn. supramammarii) jedenfalls extra zu verpacken und zu kennzeichnen sind, zu entnehmen und unverzüglich und gekühlt an das nationale Referenzlabor einzusenden. Im Zuge der Probennahme ist insbesonders auf das Vorliegen von Läsionen zu achten, welche für eine offene Form der Tuberkulose sprechen. Abweichend davon sind bei gefallenen oder nicht zur Schlachtung getöteten Rindern gemäß §1 Abs.3 jedenfalls Proben von Organen, deren Veränderungen für das Vorliegen von Tbc sprechen, sowie die zugehörigen Lymphknoten zu entnehmen. Weitere Proben sind in diesem Fall nur zu entnehmen, wenn dies im Hinblick auf den Erhaltungszustand möglich ist.
+**Abklärung eines pathologisch-anatomisch verdächtigen Befundes**
+§ 7. Zur Abklärung eines Verdachtes gemäß § 4 Z 3 (tbcverdächtiger Schlachtbefund, tbc-verdächtiger Befund anlässlich der Untersuchung eines gefallenen oder getöteten Tieres) sind folgende Maßnahmen zu treffen:
+- 1. Der Amtstierarzt im Falle von Untersuchungen gemäß § 1 Abs. 3 gegebenenfalls ein entsprechend geschulter und amtlich beauftragter Tierarzt hat Proben von allen Organen, deren Veränderungen im Sinne des Anhangs 4 für das Vorliegen von Tbc sprechen, jedenfalls aber Teile der Lunge, des Darmes, der Leber, der Milz und der Niere sowie der zugehörigen Lymphknoten (jedenfalls Lnn. retropharyngeales, bronchales, mediastinales, supramammarii, mandibulares und Lnn. mesenterici), wobei die Euterlymphknoten (Lnn. supramammarii) jedenfalls extra zu verpacken und zu kennzeichnen sind, zu entnehmen und unverzüglich und gekühlt an das nationale Referenzlabor einzusenden. Im Zuge der Probennahme ist insbesonders auf das Vorliegen von Läsionen zu achten, welche für eine offene Form der Tuberkulose sprechen. Abweichend davon sind bei gefallenen oder nicht zur Schlachtung getöteten Rindern gemäß § 1 Abs. 3 jedenfalls Proben von Organen, deren Veränderungen für das Vorliegen von Tbc sprechen, sowie die zugehörigen Lymphknoten zu entnehmen. Weitere Proben sind in diesem Fall nur zu entnehmen, wenn dies im Hinblick auf den Erhaltungszustand möglich ist.
 - 2. Im seuchenverdächtigen Herkunftsbestand sind alle Tiere unverzüglich von einem Amtstierarzt klinisch zu untersuchen und einem Tbc-Test zu unterziehen.
-- 3. Die Proben gemäß Z1 sind vom nationalen Referenzlabor unverzüglich mittels PCR auf Tuberkulose zu untersuchen. Für diese Untersuchung sind insbesondere alle Teile von Proben zu verwenden, bei denen pathologisch-anatomische Hinweise auf das Vorliegen von Tbc im Sinne des Anhangs 4 vorhanden sind.
-- 4. Ist die Untersuchung von Proben eines pathologisch-anatomisch verdächtigen Tieres mittels PCR negativ, so ist der Tierkörper von Tieren gemäß §3 Abs.1 Z3 nach dem allgemeinen Befund zu beurteilen. Ist auch der Tbc-Test für alle Tiere des seuchenverdächtigen Herkunftsbestandes negativ, so ist der Tbc-Verdacht im Bestand beseitigt (die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
+- 2a. Ist der seuchenverdächtige Bestand ein Mastbestand oder ein Bestand, in dem Masttiere und Milchkühe gemeinsam gehalten werden, so sind die klinische Untersuchung sowie der Tbc-Test bei Masttieren spätestens dann durchzuführen, wenn die Isolierung gemäß Z 8 positiv verläuft. Bei gemeinsamer Haltung von Milchkühen und Masttieren ist diese Vorgangsweise nur zulässig, wenn dies der Amtstierarzt, auf Grund der Möglichkeiten zur Trennung beider Nutzungsgruppen, mit Bescheid unter Vorschreibung der entsprechenden räumlichen und betreuungsmäßigen Trennung der Nutzungsgruppen genehmigt. Milchkühe sind jedenfalls unverzüglich vom Amtstierarzt klinisch auf Anzeichen von Tbc zu untersuchen und einem Tbc-Test zu unterziehen. Bis zum Vorliegen des Ergebnisses des Tbc-Tests für alle Tiere des Bestandes, ist der Bestand jedenfalls für den Tierverkehr zu sperren und es dürfen Tiere nur nach amtstierärztlicher Genehmigung direkt zur Schlachtung verbracht werden. Solche Tiere sind gemäß § 3 Abs. 1 der Fleischuntersuchungsverordnung 2006, BGBl. II Nr. 109/2006, idgF, zu schlachten (Sonderschlachtung), wobei gegebenenfalls die Einsendung von Probenmaterial gemäß § 7 Z 1 (pathologisch-anatomisch verdächtiger Befund) zu veranlassen ist. Der Bestand ist wieder amtlich anerkannt frei, wenn
+  - a) die Isolierung gemäß Z 8 ein negatives Ergebnis ergibt, oder
+  - b) alle Tiere des Bestandes einer Sonderschlachtung zugeführt wurden und die Betriebsanlagen und das Betriebsgelände nach Entfernung des letzten Tieres unter amtlicher Leitung einer Reinigung und Desinfektion unterzogen und die ordnungsgemäße Durchführung der Reinigung und Desinfektion amtlich kontrolliert wurde.
+- 3. Die Proben gemäß Z 1 sind vom nationalen Referenzlabor unverzüglich mittels PCR auf Tuberkulose zu untersuchen. Für diese Untersuchung sind insbesondere alle Teile von Proben zu verwenden, bei denen pathologisch-anatomische Hinweise auf das Vorliegen von Tbc im Sinne des Anhangs 4 vorhanden sind.
+- 4. Ist die Untersuchung von Proben eines pathologisch-anatomisch verdächtigen Tieres mittels PCR negativ, so ist der Tierkörper von Tieren gemäß § 3 Abs. 1 Z 3 nach dem allgemeinen Befund zu beurteilen. Ist auch der Tbc-Test für alle Tiere des seuchenverdächtigen Herkunftsbestandes negativ, so ist der Tbc-Verdacht im Bestand beseitigt (die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
 - 5. Zeigen Proben des pathologisch-anatomisch verdächtigen Tieres in der PCR-Untersuchung ein nicht negatives Ergebnis, ist vom nationalen Referenzlabor die bakteriologische Isolierung von Mykobakterien sowie deren Differenzierung und Typisierung unverzüglich einzuleiten. Weiters ist zur Beantwortung der Frage, ob Erreger des Mycobacterium tuberculosis-Komplex vorhanden sind, seitens des nationalen Referenzlabors die Verwendung aller entsprechend validierter und wissenschaftlich anerkannter Untersuchungsmethoden, die von der EU oder dem OIE vorgesehen sind, zulässig.
 - 6. Alle Tiere des Herkunftsbestandes sind frühestens 60 Tage nach Abgang des pathologisch-anatomisch verdächtigen und in der PCR-Untersuchung nicht negativen Tieres oder allenfalls des letzten Reagenten mittels Tbc-Test behördlich zu untersuchen (Nachuntersuchung).
 - 7. Ist der Tbc-Test für alle Tiere des Bestandes negativ und ergibt die Isolierung ein negatives Ergebnis, ist der Verdacht beseitigt (die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
@@ -133,36 +138,40 @@ Abklärung eines pathologisch-anatomisch verdächtigen Befundes
   - d) verläuft die Isolierung positiv und werden Mykobakterien des Mycobacterium-tuberculosis-Komplexes nachgewiesen, ist die Seuche festgestellt (der Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde zu entziehen).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40101598","since":"2008-09-16"} -->
+<!-- {"label":"§ 9","id":"NOR40111894","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
 
-**Abklärung bei Verstößen gegen Verbringungsverbote, fehlender**
-**Fleischuntersuchung oder bei Auftreten von Tbc bei Personen, die Tiere betreuen**
-§9. (1) Zur Abklärung eines Verdachtes gemäß §4 Z5 (unerlaubtes Einbringen) sind folgende Maßnahmen zu treffen:
+**Abklärung bei Verstößen gegen Verbringungsverbote, fehlender Fleischuntersuchung oder bei Auftreten von Tbc bei Personen, die Tiere betreuen**
+§ 9. (1) Zur Abklärung eines Verdachtes gemäß § 4 Z 5 (unerlaubtes Einbringen) sind folgende Maßnahmen zu treffen:
 - 1. Im seuchenverdächtigen Bestand sind alle Tiere unverzüglich von einem Amtstierarzt klinisch zu untersuchen und frühestens 42 Tage nach der unerlaubten Einbringung einem Tbc-Test zu unterziehen.
-- 2. Ist der Tbc-Test für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt (die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
-(2) Zur Abklärung eines Verdachtes gemäß §4 Z6 (fehlende Schlachttier- oder Fleischuntersuchung) oder gemäß §4 Z8 (Tbc beim Tierhalter oder Personen, die mit diesem im selben Haushalt leben) sind folgende Maßnahmen zu treffen:
+- 2. Werden keine klinisch verdächtigen Tiere gefunden und ist der Tbc-Test für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt; die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben.
+(2) Zur Abklärung eines Verdachtes gemäß § 4 Z 6 (fehlende Schlachttier- oder Fleischuntersuchung) oder gemäß § 4 Z 8 (Tbc beim Tierhalter oder Personen, die mit diesem im selben Haushalt leben) sind folgende Maßnahmen zu treffen:
 - 1. Im seuchenverdächtigen Bestand sind alle Tiere unverzüglich von einem Amtstierarzt klinisch zu untersuchen und einem Tbc-Test zu unterziehen.
-- 2. Ist der Tbc-Test für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt (die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
+- 2. Werden keine klinisch verdächtigen Tiere gefunden und ist der Tbc-Test für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt; die Aussetzung des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40101599","since":"2008-09-16"} -->
+<!-- {"label":"§ 10","id":"NOR40111895","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
 
 **Abklärung im Kontaktbestand**
-§10. Zur Abklärung eines Verdachtes gemäß §4 Z7 (Kontaktbestand) sind folgende Maßnahmen zu treffen:
-- 1. Im Kontaktbestand (seuchenverdächtigen Bestand) sind alle Tiere von einem Amtstierarzt unverzüglich klinisch zu untersuchen und einem Tbc-Test zu unterziehen.
-- 2. Ist der Tbc-Test für alle Tiere des Bestandes negativ, sind alle Tiere des Bestandes einer weiteren behördlichen Untersuchung mittels Tbc-Test zu unterziehen, welcher frühestens vier Monate jedoch nicht später als zwölf Monate nach der Untersuchung gemäß Z1 durchzuführen ist (Nachuntersuchung).
-- 3. Verlaufen die Untersuchungen gemäß Z2 für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt (der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
-- 4. Im Fall des Auffindens eines Reagenten ist gemäß §8 Z1 bis 5 vorzugehen.
+§ 10. Zur Abklärung eines Verdachtes gemäß § 4 Z 7 (Kontaktbestand) sind folgende Maßnahmen zu treffen:
+- 1. Im Kontaktbestand ist folgendermaßen vorzugehen:
+  - a) Im Kontaktbestand (seuchenverdächtiger Bestand) sind alle Tiere von einem Amtstierarzt unverzüglich klinisch zu untersuchen und einem Tbc-Test zu unterziehen.
+  - b) Wurde der Bestand vor weniger als 60 Tagen nach letztem Kontakt mit dem positiven Bestand amtlich mittels Tbc-Tests untersucht, sind alle Tiere des Bestandes mindestens 60 Tage nach letztem Kontakt mit dem positiven Bestand erneut von einem Amtstierarzt klinisch zu untersuchen und einem Tbc-Test zu unterziehen. Die Milch von Tieren solcher Bestände ist bis zum Vorliegen des Ergebnisses der neuerlichen Tbc-Untersuchung nachweislich einer Behandlung gemäß den Vorgaben des Anhangs III Abschnitt IX Kapitel I Z 3 lit. a der Verordnung (EG) Nr. 853/2004 zu unterziehen.
+  - c) Falls eine Tbc-Untersuchung aller Tiere des Bestandes im Sinne von lit. a mehr als 60 Tage und weniger als vier Monate nach dem letzten Kontakt mit dem positiven Bestand erfolgte und die Untersuchung für alle Tiere des Bestandes negativ verlief gilt der Bestand als gemäß lit. a untersucht.
+  - d) Falls eine Tbc-Untersuchung aller Tiere des Bestandes im Sinne von lit. a mehr als sechs Monate nach dem letzten Kontakt mit dem positiven Bestand erfolgt und die Untersuchung für alle Tiere des Bestandes negativ verläuft, ist der Tbc-Verdacht beseitigt; der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben .
+  - e) Wurden im positiven Bestand, mit welchem der Bestand Kontakt hatte, bei einer pathologisch-anatomischen Untersuchung in einer Untersuchungsstelle der AGES, der Landesanstalt Klagenfurt oder einem Schlachthof keine Hinweise auf Vorliegen einer offenen Form der Tuberkulose gefunden und wird eine Tbc- Untersuchung aller Tiere des Bestandes im Sinne von lit. a mehr als vier Monate nach dem letzten Kontakt mit dem positiven Bestand durchgeführt und verläuft die Untersuchung für alle Tiere des Bestandes negativ, ist der Tbc-Verdacht beseitigt; der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben.
+- 2. Ist der Tbc-Test gemäß Z 1 lit. a, b oder c für alle Tiere des Bestandes negativ, sind alle Tiere des Bestandes einer weiteren behördlichen Untersuchung mittels Tbc-Test zu unterziehen, welche frühestens sechs Monate nach dem letzten Kontakt mit dem positiven Bestand, jedoch nicht später als 12 Monate nach der Untersuchung gemäß Z 1 durchzuführen ist (Nachuntersuchung). Wurden im positiven Bestand, mit welchem der Bestand Kontakt hatte, bei einer pathologisch-anatomischen Untersuchung in einer Untersuchungsstelle der AGES, der Landesanstalt Klagenfurt oder einem Schlachthof keine Hinweise auf Vorliegen einer offenen Form der Tuberkulose gefunden, ist diese Nachuntersuchung frühestens zwei Monate, jedoch nicht später als vier Monate nach der Untersuchung gemäß Z 1 durchzuführen.
+- 3. Verlaufen die Untersuchungen gemäß Z 2 für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt (der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
+- 4. Im Fall des Auffindens eines Reagenten ist gemäß § 8 Z 1 bis 5 vorzugehen.
 - 5. Ergibt die PCR-Untersuchung von Proben eines diagnostisch getöteten Tieres ein negatives Ergebnis, ist folgendermaßen vorzugehen:
   - a) Alle Tiere des Bestandes sind frühestens 60 Tage nach Beseitigung des letzten Reagenten mittels Tbc-Test behördlich zu untersuchen (Nachuntersuchung).
-  - b) Verlaufen die Untersuchungen gemäß lit.a für alle Tiere des Bestandes negativ, so sind alle Tiere des Bestandes einer weiteren behördlichen Untersuchung mittels Tbc-Test zu unterziehen, welcher frühestens vier Monate, jedoch nicht später als zwölf Monate, nach der Beseitigung des letzten Reagenten durchzuführen ist (zweite Nachuntersuchung).
-  - c) Verlaufen die Untersuchungen gemäß lit.b für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt (der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
+  - b) Verlaufen die Untersuchungen gemäß lit. a für alle Tiere des Bestandes negativ, so sind alle Tiere des Bestandes einer weiteren behördlichen Untersuchung mittels Tbc-Test zu unterziehen, welcher frühestens vier Monate, jedoch nicht später als zwölf Monate, nach der Beseitigung des letzten Reagenten durchzuführen ist (zweite Nachuntersuchung).
+  - c) Verlaufen die Untersuchungen gemäß lit. b für alle Tiere des Bestandes negativ, so ist der Tbc-Verdacht beseitigt (der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
 - 6. Ergibt die PCR-Untersuchung von Proben eines diagnostisch getöteten Tieres ein nicht negatives Ergebnis, ist folgendermaßen vorzugehen:
   - a) Das nationale Referenzlabor hat die Isolierung, Differenzierung und Typisierung von Mykobakterien einzuleiten. Dabei ist zur Beantwortung der Frage, ob Erreger des Mycobacterium tuberculosis-Komplex vorhanden sind, seitens des nationalen Referenzlabors die Verwendung aller entsprechend validierter und wissenschaftlich anerkannter Untersuchungsmethoden, die von der EU oder dem OIE vorgesehen sind, zulässig.
   - b) Alle Tiere des Bestandes sind frühestens 60 Tage nach Beseitigung des letzten Reagenten mittels Tbc-Test behördlich zu untersuchen (Nachuntersuchung).
-  - c) Sind alle Untersuchungen gemäß lit.b negativ und ergibt die Isolierung ein negatives Ergebnis, sind alle Tiere des Bestandes einer weiteren behördlichen Untersuchung mittels Tbc-Test zu unterziehen, welcher frühestens vier Monate, jedoch nicht später als zwölf Monate, nach der Beseitigung des letzten Reagenten durchzuführen ist (zweite Nachuntersuchung).
-  - d) Sind alle Untersuchungen gemäß lit.c negativ, ist der Verdacht beseitigt (der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
-  - e) Verläuft die Isolierung gemäß lit.a positiv und werden Mykobakterien des Mycobacterium-tuberculosis-Komplexes nachgewiesen, ist die Seuche festgestellt.
+  - c) Sind alle Untersuchungen gemäß lit. b negativ und ergibt die Isolierung ein negatives Ergebnis, sind alle Tiere des Bestandes einer weiteren behördlichen Untersuchung mittels Tbc-Test zu unterziehen, welcher frühestens vier Monate, jedoch nicht später als zwölf Monate, nach der Beseitigung des letzten Reagenten durchzuführen ist (zweite Nachuntersuchung).
+  - d) Sind alle Untersuchungen gemäß lit. c negativ, ist der Verdacht beseitigt (der Entzug des Status der amtlich anerkannten Tuberkulosefreiheit ist von der Behörde aufzuheben).
+  - e) Verläuft die Isolierung gemäß lit. a positiv und werden Mykobakterien des Mycobacterium-tuberculosis-Komplexes nachgewiesen, ist die Seuche festgestellt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40101600","since":"2008-09-16"} -->
@@ -221,39 +230,32 @@ Danach ist der Bestand wieder amtlich anerkannt tuberkulosefrei.
 **Inkrafttreten**
 § 16. Diese Verordnung tritt mit 1. September 2008, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40101606","since":"2008-09-16"} -->
-
-**Anhang 1**
-Gebiete, in denen gefallene und nicht zum Zweck der Fleischgewinnung
-getötete Rinder zu untersuchen sind
-Derzeit keine Gebiete.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40102282","since":"2008-10-31"} -->
-
-**Anhang 2**
-Gebiete, in denen innerhalb des genannten Zeitraums auf Grund der
-epidemiologischen Situation Tbc-Tests durchzuführen sind
-Bezirke Innsbruck Land, Imst, Reutte und Landeck bis zum 31.März 2009.
-
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40101608","since":"2008-09-16"} -->
+<!-- {"label":"Anl. 3","id":"NOR40111896","since":"2009-11-26","amended_by":"BGBl. II Nr. 381/2009"} -->
 
 **Anhang 3**
-**Intrakutan-Simultantest**
-(gleichzeitige Applikation von Rinder- und Geflügeltuberkulin)
+**Intrakutan-Simultantest (gleichzeitige Applikation von Rinder- und Geflügeltuberkulin) und Intracutan-Monotest**
 Durchführung des Simultantests:
-Es sind nur Tuberkuline, die aufgrund des Arzneimittelgesetzes (BGBl. Nr.185/1983) zugelassen worden sind, zu verwenden.
+Es sind nur Tuberkuline, die aufgrund des Arzneimittelgesetzes (BGBl. Nr. 185/1983) zugelassen worden sind, zu verwenden.
 Tuberkulinproben werden durchgeführt durch Einspritzen von Tuberkulin in die Haut. Die Injektionsstellen liegen seitlich am Hals im Übergang zwischen dem ersten und mittleren Halsdrittel. 0,1 ml des Tuberkulins sind zu injizieren in einer Dosierung von mindestens 2000 I.E. für Rindertuberkulin, bzw. 2000 I.E. für Geflügeltuberkulin. Es wird gleichzeitig Rinder- und Geflügeltuberkulin injiziert, wobei die Injektionsstelle für Geflügeltuberkulin auf der anderen (gegenüberliegenden) Halsseite liegt. Bei Jungtieren wird das Tuberkulin beidseitig an identischen Stellen im Zentrum des mittleren Halsdrittels eingespritzt.
 Die Haare sind an den Injektionsstellen vor der Injektion zur Wiedererkennung der Injektionsstellen mittels Scherenschlag zu entfernen, die Injektionsstellen sind zu reinigen. Innerhalb des geschorenen Bereichs wird eine Hautfalte zwischen Zeigefinger und Daumen aufgezogen und mit einem Greifzirkel (Kutimeter) die Hautfaltendicke gemessen. Die Hautfaltendicke ist aufzuzeichnen. Die Haut wird dann tangential mit einer kurzen sterilen Kanüle (abgeschrägte Seite nach außen) angestochen und 0,1 ml Tuberkulin injiziert. Bei richtigem Sitz der Nadel ist während der Injektion ein starker Widerstand zu spüren, und an der Injektionsstelle muss sofort eine kleine, derbe, linsengroße Quaddel entstehen. Die Tuberkulindosis ist so einspritzen, dass gewährleistet ist, dass das Tuberkulin intrakutan deponiert wird. Die Hautfaltendicke ist an jeder Injektionsstelle 72 (+/- 4 Stunden) nach der Injektion zu messen und aufzuzeichnen.
 Auswertung der amtlichen Intrakutanprobe (Simultantest):
-- a) Negative Reaktion
+a) Negative Reaktion
 Eine negative Reaktion liegt vor, wenn keine klinischen Veränderungen (wie verbreitete oder ausgedehnte Ödeme, seröse Ausschwitzungen, Schorf, Schmerzempfindlichkeit oder Entzündungen der Lymphgefäße in der Umgebung der Injektionsstelle oder der Lymphknoten) festzustellen sind und das Rindertuberkulin eine negative Reaktion zur Folge hat oder eine zweifelhafte oder positive Reaktion mit einer Zunahme der Hautfaltendicke hervorruft, die gleich oder kleiner ist als eine zweifelhafte oder positive Reaktion des Geflügeltuberkulins.
-- b) Zweifelhafte Reaktion
-Eine zweifelhafte Reaktion liegt vor, wenn keine klinischen Veränderungen im Sinne von lit.a festzustellen sind und das Rindertuberkulin eine zweifelhafte oder positive Reaktion hervorruft, bei der die Hautfaltendicke um 1 bis 4 mm dicker ist als bei der Reaktion des Geflügeltuberkulins.
-- c) Positive Reaktion
-Eine positive Reaktion liegt vor, wenn klinische Veränderungen im Sinne von lit.a an der Injektionsstelle des Rindertuberkulins festzustellen sind oder das Rindertuberkulin eine Reaktion hervorruft, bei der die Hautfaltendicke um mehr als 4 mm dicker ist als bei der Reaktion des Geflügeltuberkulins.
+b) Zweifelhafte Reaktion
+Eine zweifelhafte Reaktion liegt vor, wenn keine klinischen Veränderungen im Sinne von lit. a festzustellen sind und das Rindertuberkulin eine zweifelhafte oder positive Reaktion hervorruft, bei der die Hautfaltendicke um 1 bis 4 mm dicker ist als bei der Reaktion des Geflügeltuberkulins.
+c) Positive Reaktion
+Eine positive Reaktion liegt vor, wenn klinische Veränderungen im Sinne von lit. a an der Injektionsstelle des Rindertuberkulins festzustellen sind oder das Rindertuberkulin eine Reaktion hervorruft, bei der die Hautfaltendicke um mehr als 4 mm dicker ist als bei der Reaktion des Geflügeltuberkulins.
+**Durchführung des Intracutan-Monotests:**
+Es ist, ausgenommen die Bestimmungen betreffend die Verabreichung des Geflügeltuberkulins, wie bei der Durchführung des Simultantests vorzugehen.
+**Auswertung des amtlichen Intracutan-Monotests:**
+a) Negative Reaktion
+Eine negative Reaktion des Intracutan-Monotests liegt vor, wenn nur ein begrenztes Anschwellen der Hautfaltendicke um nicht mehr als 2 mm und keine klinischen Veränderungen wie verbreitete oder ausgedehnte Ödeme, seröse Ausschwitzung, Schorf, Schmerzempfindlichkeit oder Entzündung der Lymphgefäße in der Umgebung der Injektionsstelle oder der Lymphknoten festzustellen sind.
+b) Zweifelhafte Reaktion
+Eine zweifelhafte Reaktion liegt vor, wenn ein Anschwellen der Hautfaltendicke um 2 bis 4 mm und keine klinischen Veränderungen festzustellen sind.
+c) Positive Reaktion
+Eine positive Reaktion liegt vor, wenn klinische Veränderungen im Sinne von lit. a oder ein Anschwellen der Hautfaltendicke an der Injektionsstelle um mehr als 4 mm festzustellen sind.
+Eine neuerliche Testung von Tieren mittels Intracutan-Simultantest oder mittels Intracutan-Monotest darf frühestens nach 42 Tage erfolgen.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40101694","since":"2008-09-16"} -->
