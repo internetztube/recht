@@ -53,9 +53,9 @@ language_status: "official"
 (3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12027815","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 3","id":"NOR40105184","since":"2009-12-01","amended_by":"BGBl. I Nr. 40/2009"} -->
 
-Strafkarten
+**Strafkarten**
 § 3. (1) Die Verurteilungen durch inländische Strafgerichte sind nach Eintritt der Rechtskraft von den Gerichten, die in erster Instanz erkannt haben, der Bundespolizeidirektion Wien durch Übersendung von Strafkarten mitzuteilen.
 (2) Die Strafkarten haben folgende Angaben zu enthalten:
 - 1. die Bezeichnung und das Aktenzeichen des Strafgerichtes (erster Instanz);
@@ -67,8 +67,9 @@ Strafkarten
 alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen, im Falle des Ausspruches der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher einschließlich der Angabe, ob die Unterbringung nach § 21 Abs. 1 oder 2 StGB angeordnet worden ist; die Feststellung, daß wegen einer Vorsatztat eine Freiheitsstrafe von mehr als einem Jahr verhängt worden ist; die Angabe, daß die Rechtsfolgen bedingt nachgesehen worden sind; die Angabe, daß ein Bewährungshelfer bestellt worden ist; bei einer in Tagessätzen festgesetzten Geldstrafe sind die Anzahl der Tagessätze und deren Höhe und bei bedingt nachgesehenen Strafen oder vorbeugenden Maßnahmen auch die Dauer der Probezeit, bei befristeten Strafen der Endtag der Frist anzuführen;
 - 7. ob der Täter eine der Taten unter Einwirkung eines berauschenden Mittels oder eines Suchtmittels begangen hat;
 - 8. ob eine der Taten ein Verkehrsdelikt war;
-- 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z. 2 und 39 StGB).
-(3) Wurde bei der Verurteilung nach § 31 StGB auf eine frühere Verurteilung Bedacht genommen, so ist unter Hinweis auf § 31 StGB auch die frühere Verurteilung anzugeben (Abs. 2 Z. 1 und 4).
+- 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z 2 und 39 StGB).
+(2a) Die Bundespolizeidirektion Wien hat bei gekennzeichneten Verurteilungen gemäß § 2 Abs. 1a die vom Gericht gemäß Abs. 2 Z 2 mitgeteilten Daten über Wohnort und Anschrift alle 6 Monate ab Rechtskraft oder nach Verständigung über die Entlassung durch automationsunterstützte Abfrage im zentralen Melderegister zu überprüfen und erforderlichenfalls zu aktualisieren. Die Änderung der Wohnanschrift ist jener Sicherheitsbehörde, in deren Sprengel der Entlassene zuletzt Unterkunft genommen hat, und gemeinsam mit den Daten nach § 9a jener, in deren Sprengel er gegenwärtig Unterkunft nimmt, bekanntzugeben.
+(3) Wurde bei der Verurteilung nach § 31 StGB auf eine frühere Verurteilung Bedacht genommen, so ist unter Hinweis auf § 31 StGB auch die frühere Verurteilung anzugeben (Abs. 2 Z 1 und 4).
 (4) Wurde jemand wegen einer Tat verurteilt, derentwegen er bereits im Ausland verurteilt worden ist, so ist unter Hinweis auf diese Tatsache auch die ausländische Verurteilung anzugeben.
 (5) Die näheren Vorschriften über die Form der Strafkarten sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
 
@@ -120,6 +121,19 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 - 1. allen inländischen Behörden, den Dienststellen der Bundespolizei sowie hinsichtlich der Angehörigen des Bundesheeres auch den militärischen Kommanden,
 - 2. allen ausländischen Behörden, sofern Gegenseitigkeit besteht.
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40105187","since":"2009-12-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+
+**Sonderauskünfte zu Sexualstraftätern**
+§ 9a. (1) Die Bundespolizeidirektion Wien hat kostenfrei und wenn möglich im Wege des Datenfernverkehrs
+- 1. Gerichten in Strafverfahren, Verfahren nach dem Strafvollzugsgesetz, in Verfahren über die Annahme an Kindes statt und über die Regelung der Obsorge und des persönlichen Verkehrs zwischen Eltern und minderjährigen Kindern, über die Sachwalterschaft sowie in Unterbringungsverfahren,
+- 2. Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Strafverfolgung und der Überwachung der gerichtlichen Aufsicht und der Überprüfung von Tätigkeitsverboten,
+- 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs und
+- 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe
+Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
+(2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Bundespolizeidirektion Wien den Jugendwohlfahrtsträgern, Schulbehörden sowie Dienstbehörden und Personalstellen der Gebietskörperschaften im Zusammenhang mit der Anstellung von Personen an Einrichtungen zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
+(3) Für Auskünfte gemäß Abs. 1 und 2 gelten die Auskunftsbeschränkungen des § 6 Tilgungsgesetz nicht.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40105188","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
