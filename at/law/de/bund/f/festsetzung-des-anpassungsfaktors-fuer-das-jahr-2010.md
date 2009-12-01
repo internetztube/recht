@@ -1,0 +1,18 @@
+---
+title: "Festsetzung des Anpassungsfaktors für das Jahr 2010"
+short: "Festsetzung des Anpassungsfaktors für das Jahr 2010"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 385/2009"
+source_id: "20006549"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Festsetzung des Anpassungsfaktors für das Jahr 2010
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40111927","since":"2009-12-01"} -->
+
+Unter Bedachtnahme auf den Richtwert nach § 108e Abs. 9 Z 1 ASVG wird der Anpassungsfaktor für das Jahr 2010 mit 1,015 festgesetzt.
