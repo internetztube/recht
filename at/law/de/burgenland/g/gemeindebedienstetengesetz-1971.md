@@ -534,7 +534,7 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 9. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2005.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40008891","since":"2008-11-29","amended_by":"LGBl. Nr. 88/2008"} -->
+<!-- {"label":"§ 47","id":"LBG40009723","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 47**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -544,6 +544,7 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 (2) Hinsichtlich des In-Kraft-Tretens des Gesetzes LGBl. Nr. 88/2008 wird Folgendes festgelegt:
 - 1. § 18 Abs. 1 Z 2, § 18 Abs. 3, § 22 Abs. 2 lit. a bis c und Abs. 3 sowie § 36 Abs. 1 und 2 treten mit 1. Jänner 2007 in Kraft,
 - 2. § 46 Z 7 und 8 tritt mit 1. Jänner 2009 in Kraft; gleichzeitig tritt § 4 Abs. 4 außer Kraft.
+(3) Die Änderungen von § 33 Abs. 2, § 35 Abs. 2 und § 37 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->

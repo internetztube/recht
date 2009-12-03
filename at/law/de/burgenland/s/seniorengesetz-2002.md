@@ -51,12 +51,12 @@ Burgenländische Seniorinnen und Senioren sind jene österreichischen Staatsbür
 - 3. ihr mindestens 5 % der Seniorinnen oder Senioren (§ 2) als Mitglieder angehören.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40003082","since":"2002-08-08"} -->
+<!-- {"label":"§ 4","id":"LBG40009717","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 4**
 **Allgemeine Seniorenförderung**
-(1) Das Land hat für jede der in § 2 genannten Personen jährlich einen Förderungsbeitrag von 1 Euro zur Unterstützung der Beratung, Information und Betreuung von Seniorinnen und Senioren durch Seniorenvereinigungen bereitzustellen (Allgemeine Seniorenförderung). Bei der Feststellung der Anzahl der im ersten Satz genannten Personen ist vom Ergebnis der letzten Ordentlichen Volkszählung auszugehen.
-(2) Der in Abs. 1 genannte Betrag vermindert oder erhöht sich in den folgenden Jahren in jenem Ausmaß, in dem sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex oder der an seine Stelle tretende Index ändert. Als Bezugsgröße für die Verminderung oder Erhöhung dient dabei der Jahresdurchschnittswert des der Auszahlung vorangegangenen Kalenderjahres.
+(1) Das Land hat für jede der in § 2 genannten Personen jährlich einen Förderungsbeitrag von 1 Euro zur Unterstützung der Beratung, Information und Betreuung von Seniorinnen und Senioren durch Seniorenvereinigungen bereitzustellen (Allgemeine Seniorenförderung). Bei der Feststellung der Anzahl der im ersten Satz genannten Personen ist vom Ergebnis der letzten Volkszählung auszugehen.
+(2) Der in Abs. 1 genannte Betrag vermindert oder erhöht sich in den folgenden Jahren in jenem Ausmaß, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex oder der an seine Stelle tretende Index ändert. Als Bezugsgröße für die Verminderung oder Erhöhung dient dabei der Jahresdurchschnittswert des der Auszahlung vorangegangenen Kalenderjahres.
 (3) Ein Förderungsbeitrag im Rahmen der Allgemeinen Seniorenförderung darf nur Seniorenvereinigungen gewährt werden, die
 - 1. nach den maßgeblichen Organisationsvorschriften die in § 3 Abs. 1 Z 2 genannten Aufgaben wahrzunehmen haben und auch tatsächlich wahrnehmen;
 - 2. die Voraussetzungen gemäß § 3 Abs. 1 und Abs. 2 erfüllen sowie

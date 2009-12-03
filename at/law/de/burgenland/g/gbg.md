@@ -214,10 +214,11 @@ Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sof
 Nach mehr als zweimonatiger Verhinderung der Organe ruhen für die Dauer der weiteren Verhinderung die Bezüge und allfällige Reisepauschalien. In diesem Fall gebühren für die Dauer der Vertretung dem Stellvertreter des Bürgermeisters anstelle seiner Bezüge und Reisepauschalien jene des Bürgermeisters.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12007002","since":"1998-07-01"} -->
+<!-- {"label":"§ 25","id":"LBG40009716","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
 
-Ermittlung der Einwohnerzahlen
-§ 25. Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils letzten Volkszählung vom Österreichischen Statistischen Zentralamt veröffentlichten Wohnbevölkerung.
+**§ 25**
+**Ermittlung der Einwohnerzahlen**
+Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils letzten Volkszählung kundgemachte Volkszahl.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"LBG40003989","since":"2004-07-01","amended_by":"LGBl. Nr. 17/2004"} -->

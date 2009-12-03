@@ -100,8 +100,9 @@ Die Landesregierung hat zur hinreichenden Versorgung der Bevölkerung mit Leistu
 Die Aufgaben, die Gemeinden nach diesem Gesetz zukommen, sind solche des eigenen Wirkungsbereiches der Gemeinde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12004608","since":"1993-02-01"} -->
+<!-- {"label":"§ 9","id":"LBG40009710","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 9**
 **Inkrafttreten**
-Dieses Gesetz tritt mit 1. Februar 1993 in Kraft.
+(1) Dieses Gesetz tritt mit 1. Februar 1993 in Kraft.
+(2) § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 76/2009 tritt mit 1. Jänner 2009 in Kraft.

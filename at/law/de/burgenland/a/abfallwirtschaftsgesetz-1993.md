@@ -542,13 +542,13 @@ Die nach diesem Gesetz an Eigentümer von Grundstücken oder Baulichkeiten erlas
 (2) Zu einem gültigen Beschluß der Verbandsversammlung, des Verbandsvorstandes und der Berufungskommission ist eine Mehrheit von zwei Dritteln der in beschlußfähiger Anzahl anwesenden Stimmberechtigten erforderlich. Die Geschäftsführung dieser Organe ist ansonsten unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 42, 44 Abs. 1 bis 7 und 8, 45 und 48 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Verbandsvorstand bzw. die Berufungskommission und an die Stelle des Bürgermeisters der Verbandsobmann.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG12004983","since":"1994-01-01"} -->
+<!-- {"label":"§ 44","id":"LBG40009724","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
 
 **§ 44**
 **Verbandsversammlung**
 (1) Die Verbandsversammlung besteht aus den Gemeindevertretern aller verbandsangehörigen Gemeinden sowie je zwei von den Interessenvertretungen der Gemeinden entsendeten Vertretern. Jede verbandsangehörige Gemeinde ist durch den Bürgermeister als Mitglied der Verbandsversammlung vertreten.
 (2) Im Falle der Verhinderung werden die Mitglieder der Verbandsversammlung durch Ersatzmitglieder vertreten. Das vom Bürgermeister zu entsendende Ersatzmitglied muß Mitglied des Gemeinderates sein. Im Falle der Amtsenthebung des Bürgermeisters (§ 28 Burgenländische Gemeindeordnung) wird die Gemeinde bis zur Angelobung des neugewählten Bürgermeisters durch den ersten Vizebürgermeister als Mitglied der Verbandsversammlung vertreten.
-(3) Das von den Mitgliedern auszuübende Stimmrecht richtet sich nach der Einwohnerzahl der entsendenden Gemeinde in der Form, daß Gemeinden mit höchstens 1000 Einwohnern mit einer Stimme vertreten sind und für je weitere begonnene 1000 Einwohner je eine weitere Stimme hinzukommt. Die Einwohnerzahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung bestimmten Ergebnis.
+(3) Das von den Mitgliedern auszuübende Stimmrecht richtet sich nach der Einwohnerzahl der entsendenden Gemeinde in der Form, daß Gemeinden mit höchstens 1000 Einwohnern mit einer Stimme vertreten sind und für je weitere begonnene 1000 Einwohner je eine weitere Stimme hinzukommt. Die Einwohnerzahl bestimmt sich nach dem auf Grund der letzten Volkszählung bestimmten Ergebnis.
 (4) Die Mitglieder der Verbandsversammlung sind binnen vier Wochen nach Ablauf der Funktionsperiode der Verbandsversammlung durch den bisherigen Verbandsobmann zur konstituierenden Sitzung und zur Wahl des Verbandsvorstandes einzuberufen.
 (5) Das Amt eines Mitgliedes der Verbandsversammlung ist ein Ehrenamt. Den Mitgliedern der Verbandsversammlung gebührt aus den Mitteln des Verbandes eine pauschalierte Vergütung als Ersatz der mit der Ausübung ihres Amtes verbundenen baren Auslagen und des entgangenen Arbeitsverdienstes.
 
