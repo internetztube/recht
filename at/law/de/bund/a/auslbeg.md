@@ -687,7 +687,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40110101","since":"2009-08-19","amended_by":"BGBl. I Nr. 91/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40112250","since":"2009-12-05","amended_by":"BGBl. I Nr. 120/2009"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -725,6 +725,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 (33) § 28a Abs. 1 und Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2006 tritt mit 1. Jänner 2007 in Kraft.
 (34) Die §§ 1 Abs. 2 lit. a, e, f und i, 2 Abs. 3 lit. d und Abs. 11, 4 Abs. 3 Z 7 und Abs. 8, 5 Abs. 3, 3a, 4 und 5, 13 Abs. 2, 15 Abs. 3, 18 Abs. 12, 26 Abs. 5, 27 Abs. 4, § 28 Abs. 1 Z 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 treten mit 1. Jänner 2008 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen. Die §§ 4 Abs. 3 Z 15, 14d und 28 Abs. 1 Z 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (35) Die §§ 28 Abs. 1 Z 1 lit. c und d, 32a Abs. 7a und 35 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2009 treten mit 1. September 2009 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2009 ereignen.
+(36) § 4 Abs. 3 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2009 tritt mit 1. Jänner 2010 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
