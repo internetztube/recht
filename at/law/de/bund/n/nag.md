@@ -610,7 +610,7 @@ und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung
 (4) Ein einem bereits rechtskräftig erledigten Antrag nachfolgender weiterer Antrag gemäß §§43 Abs.2 und 44 Abs.3 (Folgeantrag) ist als unzulässig zurückzuweisen, wenn aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung des Privat- und Familienlebens gemäß §11 Abs.3 ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40095943","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 45","id":"NOR40112598","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Aufenthaltstitel “Daueraufenthalt - EG”**
 §45. (1) Drittstaatsangehörigen, die in den letzten fünf Jahren ununterbrochen zur Niederlassung berechtigt waren, kann ein Aufenthaltstitel “Daueraufenthalt - EG” erteilt werden, wenn sie
@@ -619,7 +619,7 @@ und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung
 (2) Die Fünfjahresfrist gemäß Abs.1 wird durchbrochen, wenn sich der Drittstaatsangehörige innerhalb dieser Frist insgesamt länger als zehn Monate, oder durchgehend mehr als sechs Monate außerhalb des Bundesgebietes aufgehalten hat. In diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen.
 (3) Aus besonders berücksichtigungswürdigen Gründen, wie einer schwerwiegenden Erkrankung, der Erfüllung einer sozialen Verpflichtung oder der Leistung eines der allgemeinen Wehrpflicht vergleichbaren Dienstes, kann sich der Drittstaatsangehörige innerhalb der Fünfjahresfrist bis zu 24 Monate außerhalb des Bundesgebietes aufhalten, ohne sie zu unterbrechen, wenn er dies der Behörde nachweislich mitgeteilt hat.
 (4) Weiters wird die Fünfjahresfrist nicht unterbrochen, wenn sich der Drittstaatsangehörige im Rahmen seiner beruflichen Tätigkeit, insbesondere zur grenzüberschreitenden Erbringung von Dienstleistungen, außerhalb des Bundesgebietes aufhält.
-(5) Liegt eine Verständigung des Bundesasylamtes oder des Asylgerichtshofes gemäß §7 Abs.2 AsylG2005 vor, ist dem betreffenden Fremden ein Aufenthaltstitel “Daueraufenthalt - EG” von Amts wegen zu erteilen, es sei denn, es liegt ein Fall des §§47 oder 48 vor; in diesem Fall ist ihm ein Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” (§48) von Amts wegen zu erteilen. Diese Amtshandlungen unterliegen nicht der Gebührenpflicht. Das Bundesasylamt oder der Asylgerichtshof ist von der rechtskräftigen Erteilung des Aufenthaltstitels zu verständigen.
+(5) Liegt eine Verständigung des Bundesasylamtes oder des Asylgerichtshofes gemäß §7 Abs.3 AsylG2005 vor, ist dem betreffenden Fremden ein Aufenthaltstitel “Daueraufenthalt - EG” von Amts wegen zu erteilen, es sei denn, es liegt ein Fall des §§47 oder 48 vor; in diesem Fall ist ihm ein Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” (§48) von Amts wegen zu erteilen. Diese Amtshandlungen unterliegen nicht der Gebührenpflicht. Das Bundesasylamt oder der Asylgerichtshof ist von der rechtskräftigen Erteilung des Aufenthaltstitels zu verständigen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40104966","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
@@ -1052,7 +1052,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (12) Beim Bundesminister für Inneres bei Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 anhängige Verfahren zur Zustimmung gemäß §75 in der Fassung vor dem Bundesgesetz BGBl.I Nr.29/2009 sind ohne weitere Behandlung der Behörde (§3 Abs.1) zu übermitteln. Abs.11 gilt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40105315","since":"2009-04-08","amended_by":"BGBl. I Nr. 38/2009"} -->
+<!-- {"label":"§ 82","id":"NOR40112617","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **In-Kraft-Treten**
 §82. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2006 in Kraft.
@@ -1066,6 +1066,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (9) Die §§1 Abs.2 Z1, 2 Abs.1 Z15 bis 18, 3 Abs.2 und 5, 8 Abs.1 Z5, 11 Abs.1 und 3, 19 Abs.7 bis 10, 20 Abs.2, 21 Abs.3 bis 6, 23 Abs.2, 24 Abs.1 und 2, 28 Abs.1, 43, 44 Abs.3 und 4, 44a und 44b samt Überschrift, 46 Abs.6, 50 Abs.2, die Überschrift des 7. Hauptstückes des 2. Teiles, §§73 bis 75 samt Überschriften, §§76 Abs.1 und 5, 77 Abs.1 und Abs.2 Z2, 81 Abs.8 bis 12 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.I Nr.29/2009 treten mit 1.April 2009 in Kraft. Der §72 samt Überschrift tritt mit Ablauf des 31.März 2009 außer Kraft.
 (10) §69a samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.29/2009 tritt mit 1.April 2009 in Kraft und mit Ablauf des 31.Mai 2009 außer Kraft.
 (11) §69a in der Fassung des Bundesgesetzes BGBl.I Nr.38/2009 tritt mit 1.Juni 2009 in Kraft.
+(12) Die §§1 Abs.1 und Abs.2 Z1, 2 Abs.1 Z6, 9, 14, 15, 18 bis 20, Abs.6 und 7, §§3 Abs.3, 5 Abs.1 und 2, 7, 8 Abs.1 Z5 und Abs.4 und 5, 9 samt Überschrift, 10 samt Überschrift, 11 Abs.1 Z3 und 5 und Abs.5, 13 Abs.2 Z1, 14 Abs.1 und 9, 18 Abs.2 Z1, 19 Abs.1, 4, 5, 7 und 11, 20 Abs.3 bis 5, 21 Abs.2 Z1 bis 3 und Abs.6, 22 Abs.2, die Überschrift des §23, §§23 Abs.1 und 2, 24 Abs.4, 25 Abs.1, 27 samt Überschrift, die Überschrift des §28, §§28 Abs.5, 29 Abs.4, 30 Abs.3, 30a samt Überschrift, 35 Abs.1, 37 Abs.4 und 6, 38 Abs.4, 41 Abs.2 Z1, 43 Abs.4 bis 7, 44 Abs.1, 4 und 5, §§44b Abs.3, 45 Abs.1a und Abs.6 bis 8, 46 Abs.3, 4a und 5, 47 Abs.1 und 5, 48 Abs.1a und Abs.3 bis 5, die Überschrift des 4.Hauptstücks, §§51 bis 57 samt Überschriften, 58 Z2, 63 Abs.1 und 3, 66 Abs.2, 67 Abs.1, die Überschrift des §69, §§69 Abs.1, 69a Abs.1 Z1 bis 4 und Abs.2 und 6, 77, 81 Abs.7 und 13 bis 15, 83 Z2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.I Nr.122/2009 treten mit 1.Jänner2010 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40068014","since":"2006-01-01"} -->
