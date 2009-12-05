@@ -116,7 +116,7 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (3) Auf Verurteilungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den durch § 9 Abs. 2 Z 1 aufgehobenen bundesgesetzlichen Bestimmungen tilgbar sind, sind die dort genannten Bestimmungen weiterhin anzuwenden, falls im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ein Tilgungsantrag gestellt war oder ein solcher Antrag binnen einem Jahr nach diesem Zeitpunkt gestellt wird und die Verurteilung nach diesem Bundesgesetz noch nicht getilgt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40105174","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40112648","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Inkrafttreten und Aufhebung von Rechtsvorschriften**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1974 in Kraft.
@@ -127,6 +127,8 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (1e) § 6 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2006 tritt mit 1. Jänner 2006 in Kraft.
 (1f) Die Bestimmung des § 4 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
 (1g) Die Bestimmungen der §§ 4, 4a, 5 und 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2009 treten mit 1. Juni 2009 in Kraft. §§ 4, 4a und 5 Abs. 2 gelten für alle Verurteilungen, die nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 40/2009 ausgesprochen werden.
+(1h) § 6 Abs. 1 Z 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 tritt mit 1. Jänner 2010 in Kraft.
+(1i) Der § 6 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 tritt mit 1. Jänner 2010 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1973 verlieren die folgenden bundesgesetzlichen Bestimmungen ihre Wirksamkeit:
 - 1. nach Maßgabe der Bestimmungen des § 8 das Tilgungsgesetz 1951, BGBl. Nr. 155, sowie alle Bestimmungen über die Tilgung von Verurteilungen durch Richterspruch in anderen Bundesgesetzen,
 - 2. der letzte Satz im § 45 Abs. 6 und § 48 des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278.
