@@ -431,10 +431,10 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (4) Erwirbt ein im Bundesgebiet aufhältiger Fremder die Staatsbürgerschaft anders als durch Abstammung, so hat die Behörde (§ 39) hievon die nach dem Fremdenpolizeigesetz 2005 zuständige Fremdenpolizeibehörde und die nach dem Niederlassungs- und Aufenthaltsgesetz zuständige Aufenthaltsbehörde in Kenntnis zu setzen (§ 105 Abs. 4 FPG und § 37 Abs. 2 NAG). Die Behörde hat hiebei den Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse und bisherige Staatsangehörigkeit des Betroffenen anzuführen und das Datum des Erwerbs der Staatsbürgerschaft mitzuteilen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12061390","since":"1985-07-31"} -->
+<!-- {"label":"§ 42","id":"NOR40112638","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
-§42. (1) Außer den in den §§25 Abs.3, 38 und 58c besonders geregelten Fällen ist ein Feststellungsbescheid in Angelegenheiten der Staatsbürgerschaft zu erlassen, wenn der Antragsteller ein rechtliches Interesse an der Feststellung hat. (BGBl. Nr.202/1985, Art.I Z22)
-(2) Ein Feststellungsbescheid ist weiters zu erlassen, wenn dies der Bundesminister für Inneres beantragt. In diesem Fall hat der Bundesminister für Inneres im Verfahren Parteistellung. (BGBl. Nr.170/1983, Art.I Z33)
+§ 42. (1) Außer den in den §§ 38 und 58c besonders geregelten Fällen ist ein Feststellungsbescheid in Angelegenheiten der Staatsbürgerschaft zu erlassen, wenn der Antragsteller ein rechtliches Interesse an der Feststellung hat. (BGBl. Nr. 202/1985, Art. I Z 22)
+(2) Ein Feststellungsbescheid ist weiters zu erlassen, wenn dies der Bundesminister für Inneres beantragt. In diesem Fall hat der Bundesminister für Inneres im Verfahren Parteistellung. (BGBl. Nr. 170/1983, Art. I Z 33)
 (3) Ein Feststellungsbescheid kann von Amts wegen erlassen werden, wenn ein öffentliches Interesse an der Feststellung besteht.
 
 ## § 43
@@ -604,7 +604,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (BGBl. Nr.703/1974, Art.I Z8)
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40095984","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 64a","id":"NOR40112641","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -613,6 +613,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (4) Verfahren auf Grund eines vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 37/2006 erlassenen Zusicherungsbescheides nach § 20 Abs. 1 sind nach den Bestimmungen dieses Bundesgesetzes in der vor der durch das Bundesgesetz BGBl. I Nr. 37/2006 geänderten Fassung zu Ende zu führen.
 (5) Für Staatsbürgerschaftswerber, die vor dem 1. Jänner 2006 die Integrationsvereinbarung nach § 50a FrG 1997 eingegangen sind und diese entsprechend § 50c Abs. 1 FrG 1997, in der am 31. Dezember 2005 geltenden Fassung erfüllt haben, gilt der Nachweis nach § 10a Abs. 1 Z 1 als erbracht.
 (6) § 11a Abs. 4 Z 1, § 16 Abs. 1 Z 2 lit. c, § 16 Abs. 2 und § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
+(7) Die §§ 5, 6 Z 5, 9, 10 Abs. 5, 10a Abs. 2 Z 1, Abs. 4a und 5, §§ 11, 11a Abs. 1 Z 2 und Abs. 2, 12 Z 3, 17 Abs. 4, 19, 21, 39a, 46 Abs. 1, 59, 63c samt Überschrift, 64 samt Überschrift, 64a Abs. 8 und 9 sowie 66 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 1. Jänner 2010 in Kraft. Die §§ 6 Z 3 und 4 sowie 25 samt Überschrift treten mit Ablauf des 31. Dezember 2009 außer Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12066963","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
