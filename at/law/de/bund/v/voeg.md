@@ -32,7 +32,7 @@ language_status: "official"
 § 3. Anspruch auf Leistungen nach diesem Bundesgesetz haben ausschließlich Personen, die in einem Entschädigungsfall nach diesem Bundesgesetz einen Personen- oder Sachschaden erlitten haben, sowie die Hinterbliebenen der in einem solchen Entschädigungsfall getöteten Personen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088423","since":"2007-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40111418","since":"2009-12-17","amended_by":"BGBl. I Nr. 109/2009"} -->
 
 **2. Abschnitt**
 **Entschädigungsfälle**
@@ -44,7 +44,7 @@ language_status: "official"
 - 4. der Haftpflichtversicherer nicht zur Deckung verpflichtet ist, weil der Schädiger den Eintritt der Tatsache, für die er schadenersatzpflichtig ist, vorsätzlich und rechtswidrig herbeiführte, oder
 - 5. über das Vermögen des Haftpflichtversicherers ein Insolvenzverfahren eröffnet wurde oder die Eröffnung eines solchen Verfahrens mangels hinreichenden Vermögens abgelehnt wurde.
 (2) Der Fachverband hat Leistungen nach Abs. 1 so zu erbringen, als ob ihnen ein Schadenersatzanspruch des Verkehrsopfers und das Bestehen einer Kraftfahrzeug-Haftpflichtversicherung im Rahmen der in den kraftfahrrechtlichen Bestimmungen festgesetzten Versicherungspflicht zugrunde lägen. Der Fachverband kann gegen einen Entschädigungsanspruch nicht einwenden, dass ein Haftpflichtiger Ersatz zu leisten habe, oder dass ein Haftpflichtversicherer einzutreten habe, wenn dieser seine Deckungspflicht bestreitet.
-(3) Der Fachverband hat im Fall des Abs. 1 Z 1 auch dann Entschädigung zu leisten, wenn mit einem Fahrzeug Schäden nicht im Inland verursacht wurden, das Risiko aber als im Inland belegen gilt (§ 2 Z 2 lit. a sublit. bb zweiter Halbsatz des Bundesgesetzes über internationales Versicherungsvertragsrecht für den Europäischen Wirtschaftsraum, BGBl. Nr. 89/1993).
+(3) Der Fachverband hat im Fall des Abs. 1 Z 1 auch dann Entschädigung zu leisten, wenn mit einem Fahrzeug Schäden nicht im Inland verursacht wurden, das Risiko aber als im Inland belegen gilt (§ 14 Abs. 2 Z 1 lit. b Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978).
 (4) Der Fachverband hat im Fall des Abs. 1 Z 2 auch dann Entschädigung zu leisten, wenn nicht ermittelt werden kann, ob das Fahrzeug, das den Schaden verursachte, nach den kraftfahrrechtlichen Bestimmungen versicherungspflichtig war.
 (5) Personen, die im Zeitpunkt des Schadensereignisses mit ihrem Willen in einem Fahrzeug befördert wurden, sind nicht zu entschädigen, wenn sie wussten, dass auf das Fahrzeug die Voraussetzungen des Abs. 1 Z 1 oder 3 zutrafen.
 
