@@ -79,11 +79,11 @@ language_status: "official"
 (6) Von der Stammzahlenregisterbehörde sind mathematische Verfahren zur Bildung der Stammzahl bei natürlichen Personen zu verwenden, die die Stammzahl stark verschlüsseln. Diese Verfahren sind durch die Stammzahlenregisterbehörde festzulegen und mit Ausnahme der verwendeten kryptographischen Schlüssel im Internet zu veröffentlichen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40095883","since":"2008-01-01","amended_by":"BGBl. I Nr. 7/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40112781","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Stammzahlenregisterbehörde**
 § 7. (1) Stammzahlenregisterbehörde ist die Datenschutzkommission, die diese Aufgabe im Wege des Datenverarbeitungsregisters wahrnimmt.
-(2) Die Stammzahlenregisterbehörde kann sich bei der Führung des Ergänzungsregisters sowie bei der Errechnung von Stammzahlen und bei der Durchführung der in den §§ 4, 9 und 10 geregelten Verfahren des Bundesministeriums für Inneres als Dienstleister, soweit natürliche Personen Betroffene sind, und des Bundesministeriums für Finanzen hinsichtlich aller anderen Betroffenen bedienen. Die näheren Regelungen über die sich daraus ergebende Aufgabenverteilung zwischen der Datenschutzkommission als Registerbehörde und dem Bundesministerium für Inneres bzw. dem Bundesministerium für Finanzen als Dienstleister werden durch Verordnung des Bundeskanzlers nach Anhörung der Datenschutzkommission im Einvernehmen mit dem Bundesminister für Inneres bzw. dem Bundesminister für Finanzen geregelt. Die Stammzahlenregisterbehörde hat stichprobenartig die ordnungsgemäße Erfüllung der Aufgaben der Dienstleister zu prüfen.
+(2) Die Stammzahlenregisterbehörde kann sich bei der Führung des Ergänzungsregisters sowie bei der Errechnung von Stammzahlen und bei der Durchführung der in den §§ 4, 9 und 10 geregelten Verfahren des Bundesministeriums für Inneres als Dienstleister, soweit natürliche Personen Betroffene sind, und des Bundesministeriums für Finanzen oder der Bundesanstalt Statistik Österreich hinsichtlich aller anderen Betroffenen bedienen. Die näheren Regelungen über die sich daraus ergebende Aufgabenverteilung zwischen der Datenschutzkommission als Registerbehörde und dem Bundesministerium für Inneres bzw. dem Bundesministerium für Finanzen oder der Bundesanstalt Statistik Österreich als Dienstleister werden durch Verordnung des Bundeskanzlers nach Anhörung der Datenschutzkommission im Einvernehmen mit dem Bundesminister für Inneres bzw. dem Bundesminister für Finanzen geregelt. Die Stammzahlenregisterbehörde hat stichprobenartig die ordnungsgemäße Erfüllung der Aufgaben der Dienstleister zu prüfen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40095884","since":"2008-01-01","amended_by":"BGBl. I Nr. 7/2008"} -->
@@ -127,11 +127,11 @@ language_status: "official"
 - 2. ohne Mitwirkung des Betroffenen durch die Stammzahlenregisterbehörde nach den näheren Bestimmungen der §§ 10 und 13 Abs. 2.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40095889","since":"2008-01-01","amended_by":"BGBl. I Nr. 7/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40112782","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Weitere Garantien zum Schutz von bPK**
 § 13. (1) bPK sind durch nicht-umkehrbare Ableitungen aus der Stammzahl zu bilden. Dies gilt im Interesse der Nachvollziehbarkeit staatlichen Handelns nicht für bPK, die ausschließlich im Zusammenhang mit der Tätigkeit einer Person als Organwalter verwendet werden.
-(2) Ist es zum Zweck der eindeutigen Identifikation eines Betroffenen gemäß § 10 Abs. 2 zulässig, von der Stammzahlenregisterbehörde ein bPK anzufordern, ist dieses, sofern es sich um ein bPK aus einem Bereich, in dem der Anfordernde nicht zur Vollziehung berufen ist, von der Stammzahlenregisterbehörde nur verschlüsselt zur Verfügung zu stellen. Die Verschlüsselung ist so zu gestalten, dass
+(2) Ist es zum Zweck der eindeutigen Identifikation eines Betroffenen gemäß § 10 Abs. 2 zulässig, von der Stammzahlenregisterbehörde ein bPK anzufordern, ist dieses, sofern es sich um ein bPK aus einem Bereich handelt, in dem der Anfordernde nicht zur Vollziehung berufen ist, von der Stammzahlenregisterbehörde nur verschlüsselt zur Verfügung zu stellen. Die Verschlüsselung ist so zu gestalten, dass
 - 1. nur derjenige entschlüsseln kann, in dessen Datenanwendung das bPK in entschlüsselter Form zulässigerweise verwendet werden darf (Abs. 3), und
 - 2. durch Einbeziehung von zusätzlichen, dem Anfordernden nicht bekannten variablen Angaben in die Verschlüsselungsbasis das bPK auch in verschlüsselter Form keinen personenbezogenen Hinweis liefert.
 (3) bPK dürfen unverschlüsselt in einer Datenanwendung nur dann gespeichert werden, wenn zur Bildung des bPK die Kennung jenes Bereichs verwendet wurde, der die Datenanwendung in Übereinstimmung mit der gemäß § 9 Abs. 2 erlassenen Verordnung zuzurechnen ist.
