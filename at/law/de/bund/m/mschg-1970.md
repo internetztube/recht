@@ -761,11 +761,13 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (8) § 60 Abs. 4 und § 68h Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 treten mit 1. Jänner 2006 in Kraft.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"NOR40092093","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 81a","id":"NOR40113525","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§81a. (1) §24 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.131/2005 tritt mit 1.Jänner 2006 in Kraft.
-(2) §§55a, 56, 59 Abs.2, §68g Abs.1, §§69b und 83 in der Fassung des Bundesgesetzes BGBl.I Nr.96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
-(3) §61 Abs.4, die Überschrift des VII. Abschnittes, §68 Abs.1 und 2, die §§68a bis 68d, §68f Abs.1 und §80 in der Fassung des Bundesgesetzes BGBl.I Nr.81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+§ 81a. (1) § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
+(2) §§ 55a, 56, 59 Abs. 2, § 68g Abs. 1, §§ 69b und 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(3) § 61 Abs. 4, die Überschrift des VII. Abschnittes, § 68 Abs. 1 und 2, die §§ 68a bis 68d, § 68f Abs. 1 und § 80 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(4) §§ 22, 36 und 77b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2010 in Kraft. Gleichzeitig tritt § 20 Abs. 2 letzter Satz außer Kraft.
+(5) § 29 Abs. 1, §§ 29a bis 29c, 41 Abs. 2 und 3, § 42 Abs. 1 und § 77b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Juli 2010 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
