@@ -92,7 +92,7 @@ language_status: "official"
 (3) Der Verlust des gemäß Abs. 1 ausgestellten Ausweises ist vom Patentanwalt unverzüglich der Patentanwaltskammer und von dieser dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40095995","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40113614","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 7. (1) Die Berechtigung zur Ausübung des Patentanwaltsberufs erlischt
 - a) bei Verlust der gemäß § 2 Abs. 1 lit. a oder § 2 Abs. 2 erforderlichen Staatsbürgerschaft oder Staatsangehörigkeit;
@@ -103,7 +103,7 @@ language_status: "official"
 - f) bei Verzicht des Patentanwalts.
 (2) Der Patentanwalt ist in den Fällen des Abs. 1 sowie im Falle seines Todes aus der Liste der Patentanwälte zu streichen. Bei einer Disziplinarstrafe gemäß § 48 Abs. 1 lit. c hat die Streichung für die Dauer des Strafausmaßes zu erfolgen.
 (3) Ein gemäß Abs. 1 aus der Liste der Patentanwälte gestrichener Patentanwalt ist auf Antrag jederzeit neuerlich in die Liste der Patentanwälte einzutragen, wenn der Umstand, der die Streichung veranlaßt hat, weggefallen ist. In diesem Fall haben die Bestimmungen der §§ 4 bis 6 Anwendung zu finden.
-(4) Die Patentanwaltskammer hat die Streichung in der Liste der Patentanwälte dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Eintragung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+(4) Die Patentanwaltskammer hat die Streichung in der Liste der Patentanwälte dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Streichung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 (5) Bei Erlöschen der Berechtigung zur Ausübung des Patentanwaltsberufes ist der gemäß § 6 Abs. 1 ausgestellte Lichtbildausweis von der Patentanwaltskammer einzuziehen.
 
 ## § 7a
@@ -166,9 +166,9 @@ language_status: "official"
 § 15. Bei Nichtbestehen der Prüfung kann sie nach einer Frist, die die Kommission unter Berücksichtigung der bei der Prüfung zutage getretenen Wissenslücken festzusetzen hat und die nicht weniger als drei Monate, jedoch nicht mehr als ein Jahr betragen darf, wiederholt werden. Eine zweite Wiederholung der Prüfung ist frühestens nach einem Jahr seit der letzten Prüfung möglich. Eine weitere Wiederholung ist nicht zulässig.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40022650","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 15a","id":"NOR40113615","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§ 15a. Auf die Eignungsprüfung gemäß § 2 Abs. 2 sind die §§ 8 bis 10 und 12 bis 15 mit der Maßgabe anzuwenden, dass die Zulassung zur Prüfung zu erfolgen hat, wenn die im § 1c und § 2 Abs. 1 lit. a und b vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind.
+§ 15a. Auf die Eignungsprüfung gemäß § 2 Abs. 3 sind die §§ 8 bis 10 und 12 bis 15 mit der Maßgabe anzuwenden, dass die Zulassung zur Prüfung zu erfolgen hat, wenn die im § 16a Abs. 1 und § 2 Abs. 1 lit. a und b sowie § 2 Abs. 2 vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR40022651","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
@@ -187,7 +187,7 @@ language_status: "official"
 (4) Der Patentanwalt ist zur berufsmäßigen Erstellung von Gutachten und zur Tätigkeit als Sachverständiger auf den im Abs. 1 genannten Gebieten berechtigt.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40096001","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 16a","id":"NOR40113616","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 16a. (1) Staatsangehörige eines EWR-Staates oder der Schweizer Eidgenossenschaft, die in einem solchen Staat ansässig sind und die in der Richtlinie 2005/36/EG vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255/22, angeführten Voraussetzungen für die Ausübung der Dienstleistungsfreiheit hinsichtlich des patentanwaltlichen Berufs erfüllen, dürfen, soweit sie Dienstleistungen im Sinne des Art. 50 EGV und der Richtlinie 2006/123/EG vom 12. Dezember 2006 über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376/36, erbringen, in Österreich vorübergehend patentanwaltliche Tätigkeiten wie ein in die Liste der Patentanwälte eingetragener Patentanwalt erbringen (dienstleistender Patentanwalt). Hierbei haben sie die sich aus den §§ 16a bis 16c ergebenden Rechte und Pflichten.
 (2) Will ein dienstleistender Patentanwalt in Ausübung des freien Dienstleistungsverkehrs patentanwaltliche Dienstleistungen in Österreich erbringen, hat er vor der erstmaligen Erbringung seiner Dienstleistungen der Patentanwaltskammer schriftlich Meldung zu erstatten. Diese Meldung ist einmal jährlich formlos zu erneuern, wenn er beabsichtigt, während des betreffenden Jahres vorübergehend und gelegentlich Dienstleistungen zu erbringen.
@@ -197,7 +197,7 @@ language_status: "official"
 - 3. eine Bescheinigung darüber, dass er in einem der in Abs. 1 genannten Staaten rechtmäßig zur Ausübung eines dem österreichischen Patentanwaltsberuf gleichartigen Berufs niedergelassen ist und ihm die Ausübung dieses Berufs zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist.
 Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpflichtversicherung abschließen oder eine aufgrund ihrer Zweckbestimmung im Wesentlichen vergleichbare Sicherheit oder gleichwertige Vorkehrung vorsehen und der erstmaligen Meldung eine Information über das Vorliegen einer solchen Versicherung und deren Deckungsumfang beilegen.
 (4) Sind die Erfordernisse gemäß Abs. 1 und 3 erfüllt, ist der dienstleistende Patentanwalt umgehend und kostenfrei in ein öffentliches, von der Patentanwaltskammer zu führendes elektronisches Meldeverzeichnis aufzunehmen. Unterbleibt die jährliche Erneuerung der Meldung, ist er aus dem Meldeverzeichnis zu streichen.
-(5) Schreitet ein dienstleistender Patentanwalt vor einem Gericht oder einer Verwaltungsbehörde ein, ohne eine ordnungsgemäße Meldung erstattet zu haben, sind die von ihm vorgenommenen Verfahrenshandlungen nur unter der Bedingung wirksam, dass er innerhalb der ihm von dem Gericht oder der Verwaltungsbehörde gesetzten angemessenen Frist eine ordnungsgemäße Meldung an die Patentanwaltskammer erstattet.
+(5) Schreitet ein dienstleistender Patentanwalt vor einem Gericht oder einer Verwaltungsbehörde ein, ohne eine ordnungsgemäße Meldung erstattet zu haben, sind die von ihm vorgenommenen Verfahrenshandlungen nur unter der Bedingung wirksam, dass er innerhalb der ihm von dem Gericht oder der Verwaltungsbehörde gesetzten angemessenen Frist eine ordnungsgemäße Meldung an die Patentanwaltskammer erstattet. Bei Erbringung seiner Dienstleistungen muss er weder über eine inländische Abgabestelle verfügen, noch einen Zustellungsbevollmächtigten namhaft machen.
 (6) In Ausübung des freien Dienstleistungsverkehrs nach Abs. 1 sind dienstleistende Patentanwälte weder in die Listen der Patentanwaltskammer (§ 1 Abs. 3) noch in die öffentlichen Register des Patentamts einzutragen.
 
 ## § 16b
@@ -287,12 +287,12 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 § 25. Die Wahl und Änderung des Kanzleisitzes steht dem Patentanwalt frei. Er hat jedoch die eingetretene Änderung des Sitzes binnen drei Tagen der Patentanwaltskammer anzuzeigen. Diese hat hiervon dem Patentamt und dem Obersten Patent- und Markensenat unverzüglich Mitteilung zu machen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Sitzverlegung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40096008","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 25a","id":"NOR40113618","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 25a. (1) Patentanwälte sind berechtigt, auch außerhalb ihres Kanzleisitzes Kanzleiniederlassungen einzurichten, wenn die Leitung jeder dieser Niederlassungen einem Patentanwalt übertragen wird, der seinen Kanzleisitz an der Adresse der Niederlassung hat.
 (2) Die Errichtung einer Kanzleiniederlassung bedarf der Genehmigung der Patentanwaltskammer. Die Bewilligung ist zu erteilen, wenn die im Abs. 1 genannte Voraussetzung erfüllt ist.
 § 25 gilt sinngemäß.
-(3) Sowohl die Kanzlei als auch die Niederlassungen sind Abgabestellen im Sinn des § 2 Z 5 des Zustellgesetzes, BGBl. Nr. 200/1982.
+(3) Sowohl die Kanzlei als auch die Niederlassungen sind Abgabestellen im Sinn des § 2 Z 4 des Zustellgesetzes, BGBl. Nr. 200/1982.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12027647","since":"1967-07-07"} -->
@@ -737,13 +737,15 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 § 79. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40096018","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 80","id":"NOR40113622","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 80. (1) § 1 Abs. 1 und 3, §§ 2, 3 Abs. 1 bis 3 und 5, § 7 Abs. 1 lit. a bis c, die Überschrift des II. Abschnitts, §§ 8, 11, 15a, 15b, 16a, 27 Abs. 1 und 7, § 35 Abs. 2 lit. a und c, § 76 Abs. 1, §§ 83a und 85 in der Fassung des Bundesgesetzes BGBl. Nr. 772/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 (2) Die §§ 1, 1a, 1b, 1c, 2, 3, 6 Abs. 2, § 7 Abs. 1 und 4, §§ 8, 9 Abs. 2 und 4, §§ 11, 15a, 15b, 16, 16a, 16b, 16c, 16d, 21a, 22, 23 Abs. 3, § 24 Abs. 2, §§ 25, 25a, 27 Abs. 7, §§ 29a, 29b, 29c, 29d, 30 Abs. 3, § 34 Abs. 4, § 35 Abs. 2 lit. a bis d, § 35 Abs. 4, § 37 Abs. 4, § 43 Abs. 3, § 44 Abs. 2, § 48 Abs. 4, §§ 49, 51 Abs. 2, §§ 60, 62 Abs. 3, § 74, der VI. Abschnitt, § 77 und der VIII. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2001 treten am Tag nach ihrer Kundmachung in Kraft.
 (3) § 30 Abs. 3 und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (4) § 16 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
 (5) § 1 Abs. 1 und 3, § 1a Abs. 1, 2 und 5 bis 7, § 1b Abs. 1, §§ 2, 3, 4 Abs. 2, § 6 Abs. 2, § 7 Abs. 1 und 4, §§ 7a, 8 Abs. 2, § 12 Abs. 3, §§ 16a, 16b, 16c, 22 Abs. 2 letzter Satz, § 23 Abs. 7, § 24 Abs. 2 und 3, §§ 25, 25a Abs. 3, § 27 Abs. 1, 6 und 7, § 29a Z 10, § 31, § 34 Abs. 1, 4 und 6, § 35 Abs. 2 lit. a bis c, n und o, § 48 Abs. 1 lit. b und c, Abs. 4 und 5, § 51 Abs. 1 lit. a und d, § 60 Abs. 1 und 3 sowie § 76 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2008 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft. Zugleich treten die §§ 1c, 9 Abs. 4, §§ 13 und 16d in der bisher geltenden Fassung außer Kraft.
+(6) § 7 Abs. 4, § 15a, § 16a Abs. 5 letzter Satz sowie § 25a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(7) §§ 52 und 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40022786","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
