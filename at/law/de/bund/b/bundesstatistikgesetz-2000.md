@@ -229,10 +229,10 @@ erhoben wurden.
 § 18. Soweit auf Grund von staatsvertraglichen Verpflichtungen Ergebnisse von statistischen Erhebungen an internationale Einrichtungen weiterzuleiten sind, hat die Übermittlung im Wege der Bundesanstalt „Statistik Österreich“ zu erfolgen, sofern durch Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 oder durch Staatsvertrag nichts anderes geregelt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12067251","since":"2000-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40112757","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Veröffentlichung von Statistiken**
-§19. (1) Die Organe der Bundesstatistik sind verpflichtet, die Statistiken und deren Konzepte, Definitionen und Erläuterungen unverzüglich der Öffentlichkeit auf geeignete Weise zugänglich zu machen, sofern durch Bundesgesetz oder Rechtsakt gemäß §4 Abs.1 Z1 oder Staatsvertrag nichts anderes bestimmt ist. Die Bundesregierung kann Ausnahmen von der Veröffentlichung verfügen, sofern dies aus Gründen der Staatssicherheit notwendig ist.
+§ 19. (1) Die Organe der Bundesstatistik sind verpflichtet, angeordnete (§ 4 Abs. 1) und alle anderen Statistiken sowie deren Konzepte, Definitionen und Erläuterungen unverzüglich der Öffentlichkeit auf geeignete Weise zugänglich zu machen, sofern durch Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 oder Staatsvertrag nichts anderes bestimmt ist. Die Bundesregierung kann Ausnahmen von der Veröffentlichung verfügen, sofern dies aus Gründen der Staatssicherheit notwendig ist.
 (2) Die Statistiken sind in solcher Weise zu veröffentlichen, daß ein Rückschluß auf Angaben über bestimmte oder bestimmbare Betroffene ausgeschlossen werden kann, es sei denn, daß der Betroffene an der Geheimhaltung der Angaben kein schutzwürdiges Interesse hat. Kann ein Rückschluß nicht ausgeschlossen werden, so darf nach vorheriger ausdrücklicher schriftlicher Zustimmung des Betroffenen die Veröffentlichung vorgenommen werden.
 (3) Bei der Veröffentlichung sind insbesondere konkrete Hinweise der Betroffenen über die Möglichkeit von Rückschlüssen auf Angaben, an deren Geheimhaltung ein schutzwürdiges Interesse des Betroffenen besteht, zu berücksichtigen.
 (4) Die Organe der Bundesstatistik sind verpflichtet, ihre Tätigkeitsberichte und Arbeitsprogramme im Bereich der Bundesstatistik unverzüglich der Bundesanstalt „Statistik Österreich“ zur Kenntnis zu bringen.
@@ -378,11 +378,11 @@ erhoben wurden.
 (5) Bei den Veröffentlichungen gemäß Abs.1 bis 4 ist §19 Abs.2 und 3 zu beachten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12067263","since":"2000-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40112763","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Zugang der Wissenschaft zu Statistikdaten**
-§31. (1) Die Bundesanstalt „Statistik Österreich“ kann fachlich geeigneten Personen und wissenschaftlichen Einrichtungen für wissenschaftliche Zwecke nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes Zugang zu den nicht personenbezogenen statistischen Daten, die gemäß §30 Abs.2 nicht veröffentlicht sind, einräumen.
-(2) Die Bundesanstalt hat jedoch bei der Einräumung des Zugangs gemäß Abs.1 durch Datensicherheitsmaßnahmen Vorsorge zu treffen, daß eine Ermittlung von personenbezogenen Daten und eine Abspeicherung der statistischen Daten auf externe Datenträger nicht möglich ist.
+§ 31. (1) Die Bundesanstalt „Statistik Österreich“ kann fachlich geeigneten Personen und wissenschaftlichen Einrichtungen für wissenschaftliche Zwecke nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes Zugang zu den nicht personenbezogenen statistischen Daten, die gemäß § 30 Abs. 2 nicht veröffentlicht sind, einräumen.
+(2) Die Bundesanstalt hat jedoch bei der Einräumung des Zugangs gemäß Abs. 1 durch Datensicherheitsmaßnahmen Vorsorge zu treffen, daß eine Ermittlung von personenbezogenen Daten mit Mitteln, die vernünftiger Weise angewendet werden können, und eine Abspeicherung von personenbezogenen statistischen Daten auf externe Datenträger nicht möglich ist.
 (3) Die Verwendung von personenbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
 
 ## § 32
@@ -842,7 +842,7 @@ ersetzt.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40092599","since":"2007-12-05","amended_by":"BGBl. I Nr. 92/2007"} -->
+<!-- {"label":"§ 73","id":"NOR40112770","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 §73. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2000 in Kraft.
@@ -851,6 +851,13 @@ ersetzt.
 (4) §32 Abs.5 und Abs.6 Z3 sowie §66 Abs.1 in der Fassung BGBl.I Nr.136/2001 treten mit 1.Jänner 2002 in Kraft.
 (5) §5 Abs.2, §8 Abs.2, §32 Abs.3 bis 5, 7 und 8, §73 Abs.3, 7 und 9, §74 Z9 sowie die Anlage II in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 treten mit 1.Jänner 2003 in Kraft. Mit 31.März 2004 tritt das Bundesgesetz über den Beirat für die Statistik des Außenhandels beim Österreichischen Statistischen Zentralamt, BGBl. Nr.11/1947, außer Kraft. Die zum 31.März 2004 dem Beirat für die Statistik des Außenhandels angehörenden Mitglieder werden zu Mitgliedern der Wirtschaftskurie.
 (6) Die Funktion des gemäß §44 Abs.2 Z2 in der Fassung BGBl.I Nr.92/2007 erstmals von der Bundesministerin/vom Bundesminister für Gesundheit, Familie und Jugend in den Statistikrat zu entsendende Mitglied ist abweichend von §44 Abs.3 bis zum Ende der laufenden Funktionsperiode des Statistikrates befristet.
+(7) §3 Z20, §§4, 5, 10, 15, 16, 21, 25, 25a, 26, 28, 30, 32, 39 und 47 sowie das 3.Hauptstück in der Fassung BGBl.INr.125/2009 treten mit 1.Jänner 2010 in Kraft. In diesem Zusammenhang gilt weiters Folgendes:
+- 1. Für Zwecke der Erstbefüllung der Register gemäß §§25 und 25a dürfen auch die in der Bundesanstalt bestehenden Register über statistische Einheiten und die Unternehmensdaten der Finanzbehörden des Bundes, die diese der Bundesanstalt auf deren Verlangen unverzüglich zu übermitteln haben, herangezogen werden;
+- 2. Die Bundesanstalt hat dem Betreiber des Unternehmensserviceportals zum 1.Jänner 2010 den Online-Zugriff gemäß §25 Abs.6 einzuräumen;
+- 3. Die Inhaber der Verwaltungsdaten gemäß §25 Abs.2 und §25a Abs.2 haben bis spätestens 31.Dezember 2010 die technischen Voraussetzungen für die Übermittlung der Daten im Wege der von der Bundesanstalt definierten Schnittstelle oder bereit gestellten Online-Applikation zu schaffen;
+- 4. Die Bundesanstalt hat bis spätestens 1.Jänner 2011 allgemein den Online-Zugriff gemäß §25 Abs.6 zur Verfügung zu stellen;
+- 5. Die Verordnung über die Statistische Zentralkommission und Fachbeiräte, BGBl.Nr. 31/1966, gilt im Bezug auf die Fachbeiräte gemäß §65 Abs.2 weiter;
+- 6. Die derzeit bestellten Mitglieder der Fachbeiräte und der Wirtschaftskurie gelten als gemäß §63 Abs.3 bestellt.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40042670","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
