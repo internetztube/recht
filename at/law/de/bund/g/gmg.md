@@ -36,21 +36,21 @@ language_status: "official"
 - 3. Pflanzen, Tiere und biologisches Material sowie Verfahren zu deren Züchtung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40092060","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40114117","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 **Neuheit**
-§3. (1) Eine Erfindung gilt als neu, wenn sie nicht zum Stand der Technik gehört. Den Stand der Technik bildet alles, was der Öffentlichkeit vor dem Prioritätstag der Anmeldung durch schriftliche oder mündliche Beschreibung, durch Benützung oder in sonstiger Weise zugänglich gemacht worden ist.
+§ 3. (1) Eine Erfindung gilt als neu, wenn sie nicht zum Stand der Technik gehört. Den Stand der Technik bildet alles, was der Öffentlichkeit vor dem Prioritätstag der Anmeldung durch schriftliche oder mündliche Beschreibung, durch Benützung oder in sonstiger Weise zugänglich gemacht worden ist.
 (2) Als Stand der Technik gilt auch der Inhalt prioritätsälterer
 - 1. Gebrauchsmusteranmeldungen auf Grund dieses Bundesgesetzes,
-- 2. Patentanmeldungen auf Grund des Patentgesetzes1970, BGBl. Nr.259,
-- 3. internationaler Anmeldungen im Sinne des §1 Z6 des Patentverträge-Einführungsgesetzes, BGBl. Nr.52/1979, wenn die Voraussetzungen gemäß §16 Abs.2 des Patentverträge-Einführungsgesetzes erfüllt sind,
-- 4. europäischer Patentanmeldungen im Sinne des §1 Z4 des Patentverträge-Einführungsgesetzes, und
-- 5. europäischer Patentanmeldungen im Sinne des §1 Z4 des Patentverträge-Einführungsgesetzes, wenn die europäische Patentanmeldung aus einer internationalen Anmeldung hervorgegangen ist, aber nur sofern die Voraussetzungen des Artikels 153 Abs.5 des Europäischen Patentübereinkommens, BGBl. Nr.350/1979, erfüllt sind,
-in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag der jüngeren Anmeldung oder danach amtlich veröffentlicht worden ist. Bei der Beurteilung der Frage, ob sich die Erfindung auf einem erfinderischen Schritt beruht, werden solche prioritätsälteren Anmeldungen nicht in Betracht gezogen.
-(3) Die Schutzfähigkeit von Stoffen oder Stoffgemischen, die zum Stand der Technik gehören, wird durch die Abs.1 und 2 nicht ausgeschlossen, sofern sie zur Anwendung in einem Verfahren nach §2 Z2 oder in einem derartigen Verfahren für Tiere bestimmt sind und ihre Anwendung in einem dieser Verfahren nicht zum Stand der Technik gehört. Ebenso wenig wird die Schutzfähigkeit der genannten Stoffe oder Stoffgemische zur spezifischen Anwendung in einem der genannten Verfahren durch die Abs.1 und 2 ausgeschlossen, wenn diese Anwendung nicht zum Stand der Technik gehört.
-(4) Für die Anwendung des Abs.1 bleibt eine Offenbarung der Erfindung außer Betracht, die nicht früher als sechs Monate vor dem Anmeldetag erfolgt ist und unmittelbar oder mittelbar zurückgeht:
+- 2. Patentanmeldungen auf Grund des Patentgesetzes 1970, BGBl. Nr. 259,
+- 3. internationaler Anmeldungen im Sinne des § 1 Z 6 des Patentverträge-Einführungsgesetzes, BGBl. Nr. 52/1979, wenn die Voraussetzungen gemäß § 16 Abs. 2 des Patentverträge-Einführungsgesetzes erfüllt sind,
+- 4. europäischer Patentanmeldungen im Sinne des § 1 Z 4 des Patentverträge-Einführungsgesetzes, und
+- 5. europäischer Patentanmeldungen im Sinne des § 1 Z 4 des Patentverträge-Einführungsgesetzes, wenn die europäische Patentanmeldung aus einer internationalen Anmeldung hervorgegangen ist, aber nur sofern die Voraussetzungen des Artikels 153 Abs. 5 des Europäischen Patentübereinkommens, BGBl. Nr. 350/1979, erfüllt sind,
+in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag der jüngeren Anmeldung oder danach amtlich veröffentlicht worden ist. Bei der Beurteilung der Frage, ob die Erfindung auf einem erfinderischen Schritt beruht, werden solche prioritätsälteren Anmeldungen nicht in Betracht gezogen.
+(3) Die Schutzfähigkeit von Stoffen oder Stoffgemischen, die zum Stand der Technik gehören, wird durch die Abs. 1 und 2 nicht ausgeschlossen, sofern sie zur Anwendung in einem Verfahren nach § 2 Z 2 oder in einem derartigen Verfahren für Tiere bestimmt sind und ihre Anwendung in einem dieser Verfahren nicht zum Stand der Technik gehört. Ebenso wenig wird die Schutzfähigkeit der genannten Stoffe oder Stoffgemische zur spezifischen Anwendung in einem der genannten Verfahren durch die Abs. 1 und 2 ausgeschlossen, wenn diese Anwendung nicht zum Stand der Technik gehört.
+(4) Für die Anwendung der Abs. 1 und 2 bleibt eine Offenbarung der Erfindung außer Betracht, die nicht früher als sechs Monate vor dem Anmeldetag erfolgt ist und unmittelbar oder mittelbar zurückgeht:
 - 1. auf den Anmelder oder seinen Rechtsvorgänger oder
-- 2. auf einen offensichtlichen Mißbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers.
+- 2. auf einen offensichtlichen Missbrauch zum Nachteil des Anmelders oder seines Rechtsvorgängers.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40092061","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
@@ -209,14 +209,14 @@ eine Gebrauchsmusteranmeldung einreichen und als Anmeldetag der Gebrauchsmustera
 (5) Werden geänderte Anmeldeunterlagen vorgelegt, so wird im Anmeldeverfahren nicht geprüft, ob dadurch über den Inhalt der Anmeldung in ihrer ursprünglichen Fassung hinausgegangen wird.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40059628","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40113517","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 **Recherchenbericht**
-§19. (1) Bestehen gegen die Veröffentlichung und Registrierung des Gebrauchsmusters keine Bedenken, erstellt das Patentamt den Recherchenbericht, in dem die vom Patentamt zum Zeitpunkt der Erstellung des Berichtes ermittelten Schriftstücke genannt werden, die zur Beurteilung der Neuheit und des erfinderischen Schritts in Betracht gezogen werden können.
-(2) Dem Recherchenbericht sind die Ansprüche zugrunde zu legen. §4 Abs.2 Satz 2 und 3 ist sinngemäß anzuwenden. Der Recherchenbericht ist möglichst binnen sechs Monaten ab dem Anmeldetag zu erstellen.
-(3) Stellt der Anmelder keinen Antrag auf beschleunigte Veröffentlichung und Registrierung (§27), so ist der Recherchenbericht dem Anmelder mit der Aufforderung zuzustellen, innerhalb einer Frist von zwei Monaten ab Zustellung des Berichtes die Veröffentlichungsgebühr zu zahlen und die Zahlung ordnungsgemäß nachzuweisen. Die Frist ist auf begründeten Antrag zu verlängern.
-(4) Der Anmelder kann innerhalb der im Abs.3 vorgesehenen Frist die Ansprüche ändern, wobei er eine neue Fassung aller aufrechterhaltenen Ansprüche in zwei Ausfertigungen vorzulegen hat. Eine Ergänzung oder Änderung des Recherchenberichtes erfolgt in einem solchen Fall nicht. Es wird nicht geprüft, oh die geänderten Ansprüche einheitlich (§13 Abs.3) sind. §18 Abs.5 ist anzuwenden.
-(5) Ist die Zahlung der Veröffentlichungsgebühr nicht ordnungsgemäß nachgewiesen worden (Abs.3) oder sind die geänderten Ansprüche (Abs.4) mangelhaft, ist dem Anmelder zur Behebung der Mängel eine einmonatige Frist zu setzen. Werden die Mängel nicht innerhalb dieser Frist behoben, ist die Anmeldung zurückzuweisen.
+§ 19. (1) Bestehen gegen die Veröffentlichung und Registrierung des Gebrauchsmusters keine Bedenken, erstellt das Patentamt den Recherchenbericht, in dem die vom Patentamt zum Zeitpunkt der Erstellung des Berichtes ermittelten Schriftstücke genannt werden, die zur Beurteilung der Neuheit und des erfinderischen Schritts in Betracht gezogen werden können.
+(2) Dem Recherchenbericht sind die Ansprüche zugrunde zu legen. § 4 Abs. 2 Satz 2 und 3 ist sinngemäß anzuwenden. Der Recherchenbericht ist möglichst binnen sechs Monaten ab dem Anmeldetag zu erstellen.
+(3) Stellt der Anmelder keinen Antrag auf beschleunigte Veröffentlichung und Registrierung (§ 27), so ist der Recherchenbericht dem Anmelder mit der Aufforderung zuzustellen, innerhalb einer Frist von zwei Monaten ab Zustellung des Berichtes die Veröffentlichungsgebühr zu zahlen und die Zahlung ordnungsgemäß nachzuweisen. Die Frist ist auf begründeten Antrag zu verlängern.
+(4) Der Anmelder kann innerhalb der im Abs. 3 vorgesehenen Frist die Ansprüche ändern, wobei er eine neue Fassung aller aufrechterhaltenen Ansprüche in zwei Ausfertigungen vorzulegen hat. Eine Ergänzung oder Änderung des Recherchenberichtes erfolgt in einem solchen Fall nicht. § 18 Abs. 3 und 5 ist sinngemäß anzuwenden.
+(5) Ist die Zahlung der Veröffentlichungsgebühr nicht ordnungsgemäß nachgewiesen worden (Abs. 3) oder sind die geänderten Ansprüche (Abs. 4) mangelhaft, ist dem Anmelder zur Behebung der Mängel eine einmonatige Frist zu setzen. Werden die Mängel nicht innerhalb dieser Frist behoben, ist die Anmeldung zurückzuweisen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40059629","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -510,12 +510,13 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40092064","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 53a","id":"NOR40113518","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§53a. (1) §4 Abs.1 und §33 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
-(2) Die §§15 und 17 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.130/2005 treten mit 1.Jänner 2006 in Kraft.
-(3) §1 Abs.1, §3 Abs.2 und 3, §4 Abs.2 und §51a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.81/2007 treten mit dem In-Kraft-Treten der revidierten Fassung des Europäischen Patentübereinkommens in Kraft.
-(4) §39 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.81/2007 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+§ 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
+(3) § 1 Abs. 1, § 3 Abs. 2 und 3, § 4 Abs. 2 und § 51a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit dem In-Kraft-Treten der revidierten Fassung des Europäischen Patentübereinkommens in Kraft.
+(4) § 39 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(5) § 3 Abs. 2 letzter Satz und Abs. 4 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40059648","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
