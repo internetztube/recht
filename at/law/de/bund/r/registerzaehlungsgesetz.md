@@ -13,13 +13,13 @@ language_status: "official"
 # Registerzählungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40075432","since":"2006-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40112696","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **1. Abschnitt**
 **Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung**
 **Anordnung zur Durchführung von Zählungen**
-§ 1. (1) Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat an der Wende eines jeden Jahrzehnts zum Stichtag 31. Oktober, erstmals zum Stichtag 31. Oktober 2010, eine Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung durchzuführen.
-(2) Die Bundesregierung ist ermächtigt, in der Mitte eines Jahrzehnts, erstmals zum Stichtag 31. Oktober 2015, eine Zwischenzählung nach diesem Gesetz mittels Verordnung anzuordnen, wenn aufgrund der Ergebnisse der Wanderungsstatistik gemäß § 16b Abs. 7 des Meldegesetzes 1991 (MeldeG), BGBl. Nr. 9/1992, und der Ergebnisse der natürlichen Bevölkerungsbewegung über die Zahl der Geborenen und Gestorbenen anzunehmen ist, dass Veränderungen in der Wohnbevölkerung seit der letzten Volkszählung Auswirkungen auf die Entsendung von Mitgliedern in den Bundesrat gemäß Art. 34 Abs. 2 B-VG haben.
+§ 1. (1) Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat an der Wende eines jeden Jahrzehnts zum Stichtag 31. Oktober, erstmals zum Stichtag 31. Oktober 2011, eine Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung durchzuführen.
+(2) Die Bundesregierung ist ermächtigt, jeweils nach Ablauf von fünf Jahren nach einer Zählung gemäß Abs. 1, erstmals zum Stichtag 31. Oktober 2016, eine Zwischenzählung nach diesem Gesetz mittels Verordnung anzuordnen, wenn aufgrund der Ergebnisse der Wanderungsstatistik gemäß § 16b Abs. 7 des Meldegesetzes 1991 (MeldeG), BGBl. Nr. 9/1992, und der Ergebnisse der natürlichen Bevölkerungsbewegung über die Zahl der Geborenen und Gestorbenen anzunehmen ist, dass Veränderungen in der Wohnbevölkerung seit der letzten Volkszählung Auswirkungen auf die Entsendung von Mitgliedern in den Bundesrat gemäß Art. 34 Abs. 2 B-VG haben.
 (3) Der zuständige Bundesminister kann durch Verordnung die personenbezogene Vollerhebung der Umgangssprache in der Form der Befragung der Bürger, die zum Stichtag in Österreich einen Hauptwohnsitz gemäß § 1 Abs. 7 MeldeG haben, und eine nicht personenbezogene Erhebung des Religionsbekenntnisses anordnen, wenn es zur Erfüllung von Bundesaufgaben unbedingt erforderlich ist. Sind lediglich Teilergebnisse für die Wahrnehmung von Bundesaufgaben notwendig, kann die Erhebung auch nur in Teilen des Bundesgebietes durchgeführt werden. Bei der Erlassung der Verordnungen ist § 4 Abs. 3 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, anzuwenden.
 
 ## § 2
@@ -44,138 +44,75 @@ language_status: "official"
 (3) Gegenstand der Gebäude- und Wohnungszählung sind Gebäude und Wohnungen gemäß § 2 Z 1 und 2 GWR-Gesetz. Es sind die in der Z 3 der Anlage angeführten Merkmale zu erheben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40075435","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40112697","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Erhebungsart**
 § 4. (1) Die Erhebungsmerkmale sind unter Verwendung bereichsspezifischer Personenkennzeichen (bPK) gemäß § 9 des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, ohne Namen der Betroffenen auf folgende Arten zu erheben:
 - 1. Die Merkmale gemäß Z 1.1 bis 1.9 der Anlage durch Beschaffung von Verwaltungsdaten (§ 3 Z 17 des Bundesstatistikgesetzes 2000, BGBl I Nr. 163/1999) von den Meldebehörden;
-- 2. Die Merkmale gemäß Z 1.10, 1.11, 1.13.1, 1.13.3.1, 1.13.4, 1.13.5 bis 1.13.7 und 1.13.12 der Anlage durch Beschaffung von Verwaltungsdaten
+- 2. Die Merkmale gemäß Z 1.10, 1.11, 1.13.1, 1.13.2, 1.13.3.1, 1.13.4, 1.13.5 bis 1.13.7 und 1.13.12 der Anlage durch Beschaffung von Verwaltungsdaten
   - a. der dem Hauptverband der österreichischen Sozialversicherungsträger angehörenden Sozialversicherungsträger,
   - b. der Krankenfürsorgeanstalten der Länder und Gemeinden (§ 2 Abs. 1 Z 2 B-KUVG) und
   - c. der Kammern der freien Berufe für Personen, die nach § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, auf Antrag dieser Kammern von der Pflichtversicherung ausgenommen sind oder waren;
 - 3. Die Merkmale gemäß Z 1.12, 1.13.10 und 1.13.11 der Anlage durch Heranziehung von Daten der Schul- und Hochschulstatistik und des Bildungsstandregisters (§§ 9 und 10 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002) der Bundesanstalt;
-- 4. Die Merkmale gemäß Z 1.13.2, 1.13.3.2, 1.13.3.3, 1.13.8 und 1.13.13 der Anlage durch Beschaffung von Verwaltungsdaten des Steuerregisters der Abgabenbehörden des Bundes (§ 114 Abs. 2 BAO);
+- 4. Die Merkmale gemäß Z 1.13.3.2, 1.13.3.3, 1.13.8 und 1.13.13 der Anlage durch Beschaffung von Verwaltungsdaten des Steuerregisters der Abgabenbehörden des Bundes (§ 114 Abs. 2 BAO);
 - 5. Die Merkmale gemäß Z 1.13.9 der Anlage durch Beschaffung von Verwaltungsdaten vom „Arbeitsmarktservice Österreich“ (§ 1 Abs. 3 des Arbeitsmarktservicegesetzes);
 - 6. Die Merkmale gemäß Z 1.14 und Z 2 der Anlage durch Heranziehung von Daten des Unternehmensregisters (§ 25 des Bundesstatistikgesetzes 2000);
 - 7. Die Merkmale gemäß Z 3 der Anlage durch Heranziehung von Daten des Gebäude- und Wohnungsregisters (§ 1 Abs. 1 GWR-Gesetz).
 (2) Zur Erhebung des Merkmals gemäß Z 1.10 der Anlage haben die Inhaber von Verwaltungsdaten gemäß Abs. 1 Z 2 die verschlüsselten bPK „Amtliche Statistik“ (bPK-AS) der Eltern, der Kinder und der/des Partnerin/Partners des jeweils Betroffenen der Bundesanstalt zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40075436","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40112698","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Qualitätssicherung**
-§ 5. (1) Die Bundesanstalt hat zur Qualitätssicherung der Basisdaten diese mit folgenden jeweils entsprechenden Vergleichsdaten auf Vollständigkeit und Übereinstimmung zu vergleichen:
-____________________________________________________________________
-Basisdaten gemäß § 4 Vergleichsdaten
-____________________________________________________________________
-1. Wohnadresse des der in § 4 Abs. 1 Z 2, 4, 5 und 7
-Hauptwohnsitzes, angeführten Dateninhaber;
-Geburtsdatum, der zentralen Zulassungsevidenz
-Geschlecht, (§ 47 des Kraftfahrgesetzes 1967);
-Staatsangehörigkeit des Familienbeihilfenregisters
-(Z 1.1, 1.5 bis 1.7 (§ 46a des
-der Anlage). Familienlastenausgleichsgesetzes
-1967);
-des Zentralen Fremdenregisters
-(§ 101 des Fremdenpolizeigesetzes
-2005);
-der Dienstbehörden und der die
-Dienstgeberfunktion wahrnehmenden
-Verwaltungsstellen des Bundes und
-der Länder.
-____________________________________________________________________
-2. Adresse der weiteren der in § 4 Abs. 1 Z 2, 4, 5 und 7
-Wohnsitze, angeführten Dateninhaber;
-Adresse der früheren der zentralen Zulassungsevidenz;
-Hauptwohnsitze, des Zentralen Fremdenregisters;
-Adresse der späteren der Dienstbehörden und der die
-Hauptwohnsitze, Dienstgeberfunktion wahrnehmenden
-Adresse der Kontaktstelle Verwaltungsstellen des Bundes und
-der Obdachlosen der Länder.
-(Z 1.2 bis 1.4 der Anlage).
-____________________________________________________________________
-3. Staat des Geburtsortes der in § 4 Abs. 1 Z 2 und 4
-(Z 1.8 der Anlage). angeführten Dateninhaber;
-des Zentralen Fremdenregisters;
-der Dienstbehörden und der die
-Dienstgeberfunktion wahrnehmenden
-Verwaltungsstellen des Bundes und
-der Länder.
-____________________________________________________________________
-4. Familienstand (Z 1.9 der der in § 4 Abs. 1 Z 2, 4 und 5
-Anlage). angeführten Dateninhaber;
-des Familienbeihilfenregisters;
-des Zentralen Fremdenregisters;
-der Sozialhilfeträger der Länder;
-der Dienstbehörden und der die
-Dienstgeberfunktion wahrnehmenden
-Verwaltungsstellen des Bundes und
-der Länder.
-____________________________________________________________________
-5. Stellung in der Familie gemäß § 4 Abs. 2 der in § 4 Abs. 1
-(Z 1.10 der Anlage). Z 4 genannten Dateninhaber;
-des Familienbeihilfenregisters.
-____________________________________________________________________
-6. Erwerbstätig, der in § 4 Abs. 1 Z 4 angeführten
-nicht erwerbstätig Dateninhaber;
-(Z 1.13.1 der Anlage). des Unternehmensregisters (§ 25 des
-Bundesstatistikgesetzes 2000);
-der Dienstbehörden und der die
-Dienstgeberfunktion wahrnehmenden
-Verwaltungsstellen des Bundes und
-der Länder.
-____________________________________________________________________
-7. Stellung im Beruf, der in § 4 Abs. 1 Z 2 angeführten
-Vollzeit beschäftigt, Dateninhaber;
-Teilzeit beschäftigt, der Dienstbehörden und der die
-Pensionist/Pensionistin Dienstgeberfunktion wahrnehmenden
-(Z 1.13.2, 1.13.3.2, Verwaltungsstellen des Bundes und
-1.13.3.3, 1.13.13 der der Länder.
-Anlage).
-____________________________________________________________________
-8. In Elternkarenz während der Dienstbehörden und der die
-aufrechtem Dienstverhältnis, Dienstgeberfunktion wahrnehmenden
-Arbeitsstätte Verwaltungsstellen des Bundes und
-(Z 1.13.4, 1.13.6 der der Länder.
-Anlage).
-____________________________________________________________________
-9. Im Präsenz- oder des Familienbeihilfenregisters;
-Zivildienst des Bundesministeriums für
-(Z 1.13.12 der Anlage) Landesverteidigung;
-des Bundesministeriums für Inneres.
-____________________________________________________________________
-(2) Sind die Basisdaten aufgrund des Vergleichs gemäß Abs. 1 wahrscheinlich unvollständig, hat die Bundesanstalt nach Abklärung mit den betroffenen Inhabern von Verwaltungsdaten sowie allfälliger Befragung der Betroffenen gemäß Abs. 5 die Basisdaten für die Zählung zu ergänzen, soweit nach den Ermittlungen das Fehlen von Basisdaten auf rechtliche Gründe oder lückenhafte Datenerfassung zurückzuführen ist.
+§ 5. (1) Die Bundesanstalt hat zur Qualitätssicherung die Basisdaten mit folgenden jeweils entsprechenden Vergleichsdaten auf Vollständigkeit und Übereinstimmung zu vergleichen:
+| Basisdaten gemäß § 4 | Vergleichsdaten |
+| 1. | Wohnadresse des Hauptwohnsitzes, Adresse der Kontaktstelle der Obdachlosen, Geburtsdatum, Geschlecht, Staatsangehörigkeit (Z 1.1, 1.4 bis 1.7 der Anlage) | der in § 4 Abs. 1 Z 2 bis 5 und 7 angeführten Dateninhaber; der zentralen Zulassungsevidenz (§ 47 des Kraftfahrgesetzes 1967); des Familienbeihilfenregisters (§ 46a des Familienlastenausgleichsgesetzes 1967); des Zentralen Fremdenregisters (§ 101 des Fremdenpolizeigesetzes 2005); des Betreuungsinformationssystems (§ 8 des Grundversorgungsgesetzes); des Asylwerberinformationssystems (§ 54 des Asylgesetzes 2005); der Sozialhilfeträger der Länder; der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes und der Länder. |
+| 2. | Adresse der weiteren Wohnsitze, Adresse der früheren Hauptwohnsitze, Adresse der späteren Hauptwohnsitze (Z 1.2 und 1.3 der Anlage). | der in § 4 Abs. 1 Z 2, 4, 5 und 7 angeführten Dateninhaber. |
+| 3. | Staat des Geburtsortes (Z 1.8 der Anlage). | der in § 4 Abs. 1 Z 2 und 4 angeführten Dateninhaber; des Zentralen Fremdenregisters; der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes und der Länder. |
+| 4. | Familienstand (Z 1.9 der Anlage). | der in § 4 Abs. 1 Z 2, 4 und 5 angeführten Dateninhaber; des Familienbeihilfenregisters; des Zentralen Fremdenregisters; der Sozialhilfeträger der Länder; der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes und der Länder. |
+| 5. | Stellung in der Familie (Z 1.10 der Anlage). | gemäß § 4 Abs. 2 der in § 4 Abs. 1 Z 4 genannten Dateninhaber; des Familienbeihilfenregisters. |
+| 6. | Erwerbstätig, nicht erwerbstätig (Z 1.13.1 der Anlage). | der in § 4 Abs. 1 Z 4 angeführten Dateninhaber; des Unternehmensregisters (§ 25 des Bundesstatistikgesetzes 2000); der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes und der Länder. |
+| 7. | Beruf, Stellung im Beruf, Vollzeit beschäftigt, Teilzeit beschäftigt, Pensionist/Pensionistin (Z 1.13.2, 1.13.3.2, 1.13.3.3, 1.13.13 der Anlage). | der in § 4 Abs. 1 Z 2, 4 und 5 angeführten Dateninhaber; der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes und der Länder. |
+| 8. | In Elternkarenz während aufrechtem Dienstverhältnis, Arbeitsstätte (Z 1.13.4, 1.13.6 der Anlage). | der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes und der Länder. |
+| 9. | Im Präsenz- oder Zivildienst (Z 1.13.12 der Anlage). | des Familienbeihilfenregisters; des Bundesministeriums für Landesverteidigung; des Bundesministeriums für Inneres. |
+(2) Scheinen die Basisdaten aufgrund des Vergleichs gemäß Abs. 1 unvollständig, hat die Bundesanstalt nach Abklärung mit den betroffenen Inhabern von Verwaltungsdaten sowie allfälliger Befragung der Betroffenen gemäß Abs. 5 die Basisdaten für die Zählung zu ergänzen, soweit nach den Ermittlungen das Fehlen von Basisdaten auf rechtliche Gründe oder lückenhafte Datenerfassung zurückzuführen ist, wobei sich die Bundesanstalt zu diesem Zweck auch geeigneter Schätzverfahren nach anerkannten statistischen Methoden bedienen kann. Zur Verbesserung dieser Schätzverfahren hat die Bundesanstalt die mittels bPK-AS verknüpften Daten der Erwerbs- und Wohnungsstatistik heranzuziehen.
 (3) Sind die Basisdaten im Verhältnis zu den Vergleichsdaten widersprüchlich, hat die Bundesanstalt nach Abklärung mit den Inhabern der widersprüchlichen Verwaltungsdaten und allfälliger Befragung der Betroffenen gemäß Abs. 5 die Basisdaten für die Zählung zu berichtigen, wenn aufgrund der Sachverhalte, die den Vergleichsdaten zugrunde liegen, anzunehmen ist, dass die Vergleichsdaten richtig sind.
-(4) Ist auf Grund des Vergleichs gemäß Abs. 2 und 3 zweifelhaft, ob zum Stichtag ein Wohnsitz im Bundesgebiet noch aufrecht ist, hat die Bundesanstalt zum Zweck der Wohnsitzanalyse bei den Inhabern der Verwaltungsdaten gemäß Abs. 1 und § 4 das Kalenderdatum und die Art der letzten Änderung oder Ergänzung des elektronischen Datenbestandes der Betroffenen zu erheben. Ist infolge der Zeitspanne und der Art der letzten Änderung oder Ergänzung in Verbindung mit dem Lebensalter der Betroffenen anzunehmen, dass sie nicht unter den Personenkreis gemäß § 3 Abs. 1 fallen, sind sie von der Zählung auszuschließen.
+(4) Ist aufgrund des Vergleichs gemäß Abs. 2 und 3 zweifelhaft, ob zum Stichtag ein Wohnsitz im Bundesgebiet noch aufrecht ist, hat die Bundesanstalt zum Zweck der Wohnsitzanalyse bei den Inhabern der Verwaltungsdaten gemäß Abs. 1 und § 4 das Kalenderdatum und die Art der letzten Änderung oder Ergänzung des elektronischen Datenbestandes der Betroffenen, allfällige Daten mit Auslandsbezug und bei Fremden den aufenthalts- oder asylrechtlichen Status bei den zuständigen Behörden zu erheben. Ist aufgrund
+- 1. der Zeitspanne und der Art der letzten Änderung oder Ergänzung in Verbindung mit dem Lebensalter der Betroffenen,
+- 2. des Auslandsbezugs oder fremdenrechtlichen Status der Betroffenen oder
+- 3. der Befragung der Betroffenen gemäß Abs. 5
+anzunehmen, dass sie nicht unter den Personenkreis gemäß § 3 Abs. 1 fallen, sind sie von der Zählung auszuschließen.
 (5) Ist zur Ergänzung und Berichtigung der Basisdaten oder zur Analyse gemäß Abs. 4 eine Befragung der Betroffenen erforderlich, so haben auf Verlangen der Bundesanstalt die Inhaber der Verwaltungsdaten den Namen und die Adresse der Betroffenen der Bundesanstalt binnen 14 Tagen bekannt zu geben. Die Betroffenen sind der Bundesanstalt zur zweckdienlichen Auskunftserteilung verpflichtet.
-(6) Die Bundesanstalt hat den Gemeinden mit Begründung jene Personen bekanntzugeben, die zwar mit Hauptwohnsitz (§ 1 Abs. 7 MeldeG) in der Gemeinde gemeldet sind, aber aufgrund der Qualitätssicherung gemäß Abs. 1 bis 5 oder aufgrund § 7 Abs. 2 und 3 in einer anderen Gemeinde mit Hauptwohnsitz oder überhaupt nicht gezählt werden.
+(6) Die Bundesanstalt hat den Gemeinden mit Begründung jene Personen bekanntzugeben, die zwar mit Hauptwohnsitz (§ 1 Abs. 7 MeldeG) in der Gemeinde gemeldet sind, aber aufgrund der Qualitätssicherung gemäß Abs. 1 bis 5 oder aufgrund § 7 Abs. 2 und 3 in einer anderen Gemeinde mit Hauptwohnsitz oder überhaupt nicht gezählt werden. Die Gemeinden können dagegen innerhalb von drei Monaten einen begründeten schriftlichen Einspruch erheben. Dem Einspruch kann eine schriftliche Erklärung des Betroffenen, in der betreffenden Gemeinde seinen Hauptwohnsitz begründet zu haben, angeschlossen werden. Die Bundesanstalt hat ihre Entscheidung zu berichtigen, wenn der Einspruch schlüssig ist. Mit dem Einspruch vorgelegte rechtskräftige bescheidmäßige Entscheidungen der zuständigen Personenstandsbehörde über die Geburt und das Ableben von Personen und der zuständigen Meldebehörde über den Hauptwohnsitz zum Erhebungsstichtag sind jedoch für die Bundesanstalt bindend. Sie hat die Entscheidung über den Einspruch den Gemeinden schriftlich mitzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40075437","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40112699","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Durchführung der Erhebung**
 § 6. (1) Die Inhaber von Verwaltungsdaten gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1 haben auf Verlangen der Bundesanstalt bei der Stammzahlenregisterbehörde (§ 7 E-GovG) unverzüglich für jene Personen, über die nach diesem Bundesgesetz Daten an die Bundesanstalt übermittelt werden sollen, für den betroffenen staatlichen Tätigkeitsbereich die Erzeugung der bPK sowie die Erzeugung der bPK-AS als „Fremd-bPK“ zu beantragen, soweit derartige bPK noch nicht zur Verfügung stehen. Die Inhaber von Verwaltungsdaten haben die verschlüsselten bPK-AS für Zählungen nach diesem Bundesgesetz sowie für andere statistische Erhebungen gemäß § 4 Abs. 1 des Bundesstatistikgesetzes 2000 aufzubewahren.
 (2) Die Datenübermittlungen gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1 sowie die allenfalls für Abklärungen und Befragungen gemäß § 5 Abs. 2 bis 5 notwendigen Datenübermittlungen haben jeweils verknüpft mit dem verschlüsselten bPK des betroffenen staatlichen Tätigkeitsbereiches und dem verschlüsselten bPK-AS des jeweiligen Betroffenen zu erfolgen. Die Bundesanstalt hat die bPK-AS und die verschlüsselten bPK des betroffenen Tätigkeitsbereiches für Zählungen nach diesem Bundesgesetz sowie für andere statistische Erhebungen gemäß § 4 Abs. 1 des Bundesstatistikgesetzes 2000 aufzubewahren.
-(3) Die Bundesanstalt hat das Verlangen gemäß Abs. 1 und auf Datenübermittlung gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1 so rechtzeitig zu stellen, dass die Datenübermittlung innerhalb der von dem nach dem Erhebungsgegenstand zuständigen Bundesminister mittels Verordnung festgelegten Frist erfolgen kann. Diese Frist ist unter Berücksichtigung der Aktualität der Daten und des Zeitaufwandes für die Datenaufbringung, längstens jedoch mit acht Monaten nach dem Stichtag gemäß § 1 festzulegen.
-(4) Die Datenübermittlung gemäß § 5 Abs. 4 hat innerhalb eines Monats nach Verlangen durch die Bundesanstalt zu erfolgen, wobei die Übermittlung der Art der letzten Änderung oder Ergänzung des elektronischen Datenbestandes nur auf eine Weise erfolgen darf, dass kein Rückschluss auf ein sensibles Datum (§ 4 Z 2 DSG 2000) des Betroffenen durch die Bundesanstalt möglich ist.
-(5) Die Inhaber der Verwaltungsdaten haben bei der Abklärung gemäß § 5 Abs. 2 und 3 ohne Verzug mitzuwirken.
-(6) Bei der Heranziehung von Daten der Schul- und Hochschulstatistik sowie des Bildungsstandregisters gemäß § 4 Abs. 1 Z 3 gilt § 9 Abs. 2, 2. Satz. Zu diesem Zweck darf die Bundesanstalt die gemäß § 10 Abs. 5 des Bildungsdokumentationsgesetzes verschlüsselten Sozialversicherungsnummern entschlüsseln.
-(7) Die Datenübermittlung gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1, die Mitwirkung nach Abs. 1 sowie § 5 Abs. 2 bis 5
+(3) Verfügt der Inhaber der Verwaltungsdaten nicht über die technischen Voraussetzungen zur Erzeugung von bPK durch die Stammzahlenregisterbehörde gemäß § 10 Abs. 2 E-GovG, jedoch über die Sozialversicherungsnummer zu den zu übermittelnden Verwaltungsdaten, so hat er vom Hauptverband der österreichischen Sozialversicherungsträger zu den einzelnen Sozialversicherungsnummern die verschlüsselten bPK-AS anzufordern. Der Hauptverband hat einer solchen Anforderung unverzüglich nachzukommen. Der Inhaber der Verwaltungsdaten hat in der Folge die Daten verknüpft mit dem verschlüsselten bPK-AS der Bundesanstalt zu übermitteln.
+(4) Die Bundesanstalt hat das Verlangen gemäß Abs. 1 und auf Datenübermittlung gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1 so rechtzeitig zu stellen, dass die Datenübermittlung innerhalb der von dem nach dem Erhebungsgegenstand zuständigen Bundesminister mittels Verordnung festgelegten Frist erfolgen kann. Diese Frist ist unter Berücksichtigung der Aktualität der Daten und des Zeitaufwandes für die Datenaufbringung, längstens jedoch mit acht Monaten nach dem Stichtag gemäß § 1 festzulegen.
+(5) Die Datenübermittlung gemäß § 5 Abs. 4 hat innerhalb eines Monats nach Verlangen durch die Bundesanstalt zu erfolgen, wobei die Übermittlung der Art der letzten Änderung oder Ergänzung des elektronischen Datenbestandes nur auf eine Weise erfolgen darf, dass kein Rückschluss auf ein sensibles Datum (§ 4 Z 2 DSG 2000) des Betroffenen durch die Bundesanstalt möglich ist.
+(6) Die Inhaber der Verwaltungsdaten haben bei der Abklärung gemäß § 5 Abs. 2 und 3 ohne Verzug mitzuwirken.
+(7) Bei der Heranziehung von Daten der Schul- und Hochschulstatistik sowie des Bildungsstandregisters gemäß § 4 Abs. 1 Z 3 gilt § 9 Abs. 2, 2. Satz. Zu diesem Zweck darf die Bundesanstalt die gemäß § 10 Abs. 5 des Bildungsdokumentationsgesetzes verschlüsselten Sozialversicherungsnummern entschlüsseln.
+(8) Die Datenübermittlung gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1, die Mitwirkung nach Abs. 1 sowie § 5 Abs. 2 bis 5
 - 1. der Meldebehörden erfolgt durch das Zentrale Melderegister (§ 16 MeldeG),
 - 2. der in § 4 Abs. 1 Z 2 angeführten Dateninhaber erfolgt durch den Hauptverband der österreichischen Sozialversicherungsträger,
 - 3. der Abgabenbehörden des Bundes erfolgt durch die Bundesrechenzentrum GmbH (§ 1 BRZ-GmbH) und
 - 4. der Dienstbehörden und der die Dienstgeberfunktion wahrnehmenden Verwaltungsstellen des Bundes erfolgt durch den Bundeskanzler, soweit die zentralen Personalverwaltungssysteme über die Bundesrechenzentrum GmbH oder einen anderen zentralen Dienstleister abgewickelt werden.
-Zu diesem Zweck haben diese Dateninhaber die für die Erlangung der bPK notwendigen Daten sowie die der Bundesanstalt zu übermittelnden Daten dem Zentralen Melderegister, dem Hauptverband der österreichischen Sozialversicherungsträger, der Bundesrechenzentrum GmbH und dem Bundeskanzler zu überlassen (§ 4 Z 11 DSG 2000). Ist es zur Abklärung von Lücken und Widersprüchen in den Daten und zur Wohnsitzanalyse (§ 5 Abs. 4) erforderlich, hat die Bundesanstalt die Abklärung zusätzlich unmittelbar mit den Inhabern der betreffenden Verwaltungsdaten vorzunehmen.
-(8) Die Daten gemäß Abs. 1 bis 4 sind auf elektronischem Wege zu übermitteln. Die Datenübermittlungen und die Mitwirkungen bei der Registerzählung haben unentgeltlich zu erfolgen.
+Zu diesem Zweck haben diese Dateninhaber die für die Erlangung der bPK notwendigen Daten sowie die der Bundesanstalt zu übermittelnden Daten dem Zentralen Melderegister, dem Hauptverband der österreichischen Sozialversicherungsträger, der Bundesrechenzentrum GmbH und dem Bundeskanzler zu überlassen (§ 4 Z 11 DSG 2000). Ist es zur Abklärung von Lücken und Widersprüchen in den Daten und zur Wohnsitzanalyse (§ 5 Abs. 4) erforderlich, hat die Bundesanstalt die Abklärung zusätzlich unmittelbar mit den Inhabern der betreffenden Verwaltungsdaten vorzunehmen. Die Datenübermittlung gemäß § 4 Abs. 1 Z 2 lit. b und c kann abweichend von Z 2 auch unmittelbar an die Bundesanstalt erfolgen.
+(9) Die Daten gemäß Abs. 1 bis 4 sind auf elektronischem Wege zu übermitteln. Die Datenübermittlungen und die Mitwirkungen bei der Registerzählung haben unentgeltlich zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40075438","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40112700","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Feststellung der Zahl der österreichischen Staatsbürger und der Wohnbevölkerung**
 § 7. (1) Die Bundesanstalt hat innerhalb eines Jahres nach der letzten Datenlieferung gemäß § 4 Abs. 1 Z 1, 2, 4 und 5, § 4 Abs. 2 sowie § 5 Abs. 1 die Zahl der zum Stichtag mit Hauptwohnsitz in Österreich, in den Ländern, Regionalwahlkreisen (§ 3 NRWO), politischen Bezirken, Gemeinden und Wiener Gemeindebezirken lebenden österreichischen und nicht österreichischen Staatsbürger unter Berücksichtigung der Ergebnisse der Qualitätssicherungsmaßnahmen gemäß § 5 festzustellen.
 (2) Personen, die vor dem Stichtag ihren Hauptwohnsitz in Österreich von einer Gemeinde in eine andere verlegt haben und diesen nach dem Stichtag wieder in die frühere Gemeinde verlegen, sind der früheren Gemeinde zuzurechnen, wenn sie ihren Hauptwohnsitz nicht mindestens über 180 aufeinander folgende Tage, welche den Stichtag einschließen, in der Stichtagsgemeinde hatten.
 (3) Personen, die aus dem Ausland nach Österreich mit Hauptwohnsitz zugezogen sind, sind nur dann bei der Feststellung gemäß Abs. 1 zu berücksichtigen, wenn sie mindestens über 90 aufeinander folgende Tage, welche den Stichtag einschließen, ihren Hauptwohnsitz im Inland hatten.
-(4) Der Bundesminister für Inneres hat unverzüglich nach Feststellung des Ergebnisses der Volkszählung durch die Bundesanstalt die Zahl der österreichischen Staatsbürger (Bürgerzahl) und die Gesamtzahl der mit Hauptwohnsitz in Österreich lebenden Personen in der Gliederung nach Abs. 1 im Bundesgesetzblatt kundzumachen.
+(4) Personen, die am Stichtag im Inland keinen Hauptwohnsitz haben, sind bei der Feststellung gemäß Abs. 1 zu berücksichtigen, wenn sie vor und nach dem Stichtag in Österreich jeweils mindestens 90 aufeinander folgende Tage einen Hauptwohnsitz hatten und zwischen der Aufgabe und der Begründung dieser Hauptwohnsitze weniger als 90 Tage liegen. Diese Personen sind jener Gemeinde zuzuordnen, bei der das Datum der Begründung bzw. Aufgabe des Hauptwohnsitzes näher zum Stichtag liegt; bei gleich langem Abstand jener, bei der die Begründung des Hauptwohnsitzes nach dem Stichtag erfolgte.
+(5) Der Bundesminister für Inneres hat unverzüglich nach Feststellung des Ergebnisses der Volkszählung durch die Bundesanstalt die Zahl der österreichischen Staatsbürger (Bürgerzahl) und die Gesamtzahl der mit Hauptwohnsitz in Österreich lebenden Personen in der Gliederung nach Abs. 1 im Bundesgesetzblatt kundzumachen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40075439","since":"2006-01-01"} -->
@@ -241,95 +178,79 @@ Zu diesem Zweck haben diese Dateninhaber die für die Erlangung der bPK notwendi
 - 10. hinsichtlich der übrigen Bestimmungen, soweit sie sich auf die Volkszählung beziehen, der Bundesminister für Inneres und, soweit sie sich auf die Gebäude- und Wohnungszählung sowie Arbeitsstättenzählung beziehen, der Bundesminister für Wirtschaft und Arbeit.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40075446","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40112749","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
 
-ANLAGE
-1. Erhebungsmerkmale der Volkszählung (§ 3 Abs. 1):
-1.1. Wohnadresse des Hauptwohnsitzes (§ 1 Abs. 7 MeldeG);
-1.2. Wohnadresse allfälliger weiterer Wohnsitze;
-1.3. Wohnadressen des Hauptwohnsitzes im Zeitraum ein Jahr vor
-und sechs Monate nach dem Stichtag inklusive der Anmelde-
-und Abmeldedaten;
-1.4. Adresse der Kontaktstelle der Obdachlosen (§ 19a Abs. 1
-Z 2 MeldeG);
-1.5. Geburtsdatum;
-1.6. Geschlecht;
-1.7. Staatsangehörigkeit;
-1.8. Staat des Geburtsortes;
-1.9. Familienstand;
-1.10. Stellung in der Familie;
-1.11. Zahl und Geburtsdaten der lebend geborenen Kinder;
-1.12. Höchste abgeschlossene Ausbildung.
-1.13. Erwerbsstatus:
-1.13.1. erwerbstätig (Haupterwerbstätigkeit und allfällige
-weitere Erwerbstätigkeiten), nicht erwerbstätig;
-1.13.2. Stellung im Beruf.
-1.13.3. zeitliches Ausmaß der unselbständigen Erwerbstätigkeit
-(Vollzeit, Teilzeit, geringfügig beschäftigt):
-1.13.3.1. geringfügig beschäftigt;
-1.13.3.2. Vollzeit beschäftigt;
-1.13.3.3. Teilzeit beschäftigt.
-1.13.4. in Elternkarenz während aufrechtem Dienstverhältnis;
-1.13.5. im Betrieb eines Familienangehörigen pflichtversichert
-mithelfend;
-1.13.6. Arbeitsstätte (Wirtschaftszweig und Adresse der
-Arbeitsstätte);
-1.13.7. Dienstgeber- und Beitragskontonummer bei der gesetzlichen
-Sozialversicherung;
-1.13.8. Steuernummer und Subjektidentifikationsnummer im
-Steuerregister für Selbständige;
-1.13.9. arbeitslos, arbeitssuchend, lehrstellensuchend, in
-Schulungsmaßnahmen befindlich.
-1.13.10. Schüler/Schülerin:
-1.13.10.1. Ausbildungsart, -form und –fachrichtung;
-1.13.10.2. Adresse der Bildungseinrichtung.
-1.13.11. Student/Studentin:
-1.13.11.1. Ausbildungsart, -form und –fachrichtung;
-1.13.11.2. Adresse der Bildungseinrichtung.
-1.13.12. im Präsenz- oder Zivildienst.
-1.13.13. Pensionist/Pensionistin.
-1.14. Privathaushalt/Anstaltshaushalt.
-2. Erhebungsmerkmale der Arbeitsstättenzählung (§ 3 Abs. 2):
-2.1. Erhebungsmerkmale der Unternehmen:
-2.1.1. Bezeichnung;
-2.1.2. Adresse;
-2.1.3. Wirtschaftliche Haupttätigkeit – ÖNACE;
-2.1.4. Rechtsform;
-2.1.5. Anzahl der selbständig Beschäftigten gegliedert nach dem
-Geschlecht;
-2.1.6. Anzahl der unselbständig Beschäftigten gegliedert nach
-dem Geschlecht.
-2.2. Erhebungsmerkmale der Arbeitsstätten:
-2.2.1. Bezeichnung;
-2.2.2. Adresse;
-2.2.3. Wirtschaftliche Haupttätigkeit – ÖNACE;
-2.2.4. Organisatorische Zuordnung zu Unternehmen;
-2.2.5. Anzahl der selbständig Beschäftigten gegliedert nach dem
-Geschlecht;
-2.2.6. Anzahl der unselbständig Beschäftigten gegliedert nach
-dem Geschlecht.
-3. Erhebungsmerkmale der Gebäude- und Wohnungszählung (§ 3
-Abs. 3):
-3.1. Erhebungsmerkmale der Gebäude:
-3.1.1. Adresse;
-3.1.2. Gesamtnutzfläche des Gebäudes sowie die verschiedenen
-Zwecken dienenden Flächen im Gebäude;
-3.1.3. Gebäudekategorie;
-3.1.4. Gebäudeeigentümertyp;
-3.1.5. Bauperiode;
-3.1.6. Gebäudestatus;
-3.1.7. Geschoßanzahl;
-3.1.8. Nutzflächen nach Nutzungszweck;
-3.1.9. Anschluss ans Wasserleitungsnetz;
-3.1.10. Anschluss ans Kanalnetz;
-3.1.11. Anschluss ans Gasnetz;
-3.1.12. Art der Beheizung.
-3.2. Erhebungsmerkmale der Wohnungen:
-3.2.1. Adresse;
-3.2.2. Verwendung als Hauptwohnsitz oder weiteren Wohnsitz;
-3.2.3. Nutzfläche der Wohnung;
-3.2.4. Zahl der Wohnräume der Wohnung;
-3.2.5. Nutzungsart;
-3.2.6. Ausstattung der Wohnung;
-3.2.7. Art der Beheizung;
-3.2.8. Rechtsverhältnistyp an der Wohnung.
+| ANLAGE |
+| 1. | Erhebungsmerkmale der Volkszählung (§ 3 Abs. 1): |
+| 1.1. | Wohnadresse des Hauptwohnsitzes (§ 1 Abs. 7 MeldeG); |
+| 1.2. | Wohnadresse allfälliger weiterer Wohnsitze; |
+| 1.3. | Wohnadressen des Hauptwohnsitzes im Zeitraum ein Jahr vor und sechs Monate nach dem Stichtag inklusive der Anmelde- und Abmeldedaten; |
+| 1.4. | Adresse der Kontaktstelle der Obdachlosen (§ 19a Abs. 1 Z 2 MeldeG); |
+| 1.5. | Geburtsdatum; |
+| 1.6. | Geschlecht; |
+| 1.7. | Staatsangehörigkeit; |
+| 1.8. | Staat des Geburtsortes; |
+| 1.9. | Familienstand; |
+| 1.10. | Stellung in der Familie; |
+| 1.11. | Zahl und Geburtsdaten der lebend geborenen Kinder; |
+| 1.12. | Höchste abgeschlossene Ausbildung. |
+| 1.13. | Erwerbsstatus: |
+| 1.13.1. | Erwerbstätig (Haupterwerbstätigkeit und allfällige weitere Erwerbstätigkeiten), nicht erwerbstätig in der Woche und innerhalb der letzten fünf Jahre vor dem Stichtag; |
+| 1.13.2. | Beruf, Stellung im Beruf; |
+| 1.13.3. | zeitliches Ausmaß der unselbständigen Erwerbstätigkeit (Vollzeit, Teilzeit, geringfügig beschäftigt): |
+| 1.13.3.1. | geringfügig beschäftigt; |
+| 1.13.3.2. | Vollzeit beschäftigt; |
+| 1.13.3.3. | Teilzeit beschäftigt. |
+| 1.13.4. | in Elternkarenz während aufrechtem Dienstverhältnis; |
+| 1.13.5. | im Betrieb eines Familienangehörigen pflichtversichert mithelfend; |
+| 1.13.6. | Arbeitsstätte (Wirtschaftszweig und Adresse der Arbeitsstätte); |
+| 1.13.7. | Dienstgeber- und Beitragskontonummer bei der gesetzlichen Sozialversicherung; |
+| 1.13.8. | Steuernummer und Subjektidentifikationsnummer im Steuerregister für Selbständige; |
+| 1.13.9. | arbeitslos, arbeitsuchend, lehrstellensuchend, sonstiger Vormerkstatus, Verfügbarkeit, Einstellungszusage, Art/Dauer der gesuchten Stelle, in Schulungsmaßnahmen befindlich, Art/Dauer der Schulung, mit/ohne Leistungsbezug, Ausschlussfrist gemäß § 10 des Arbeitslosenversicherungsgesetzes 1977 -ALVG, BGBl. Nr. 609/1977, Dauer der Arbeitslosigkeit. |
+| 1.13.10. | Schüler/Schülerin: |
+| 1.13.10.1. | Ausbildungsart, -form und –fachrichtung; |
+| 1.13.10.2. | Adresse der Bildungseinrichtung. |
+| 1.13.11. | Student/Studentin: |
+| 1.13.11.1. | Ausbildungsart, -form und –fachrichtung; |
+| 1.13.11.2. | Adresse der Bildungseinrichtung. |
+| 1.13.12. | im Präsenz- oder Zivildienst. |
+| 1.13.13. | Pensionist/Pensionistin. |
+| 1.14. | Privathaushalt/Anstaltshaushalt. |
+| 2. | Erhebungsmerkmale der Arbeitsstättenzählung (§ 3 Abs. 2): |
+| 2.1. | Erhebungsmerkmale der Unternehmen: |
+| 2.1.1. | Bezeichnung; |
+| 2.1.2. | Adresse; |
+| 2.1.3. | Wirtschaftliche Haupttätigkeit – ÖNACE; |
+| 2.1.4. | Rechtsform; |
+| 2.1.5. | Anzahl der selbständig Beschäftigten gegliedert nach dem Geschlecht; |
+| 2.1.6. | Anzahl der unselbständig Beschäftigten gegliedert nach dem Geschlecht. |
+| 2.2. | Erhebungsmerkmale der Arbeitsstätten: |
+| 2.2.1. | Bezeichnung; |
+| 2.2.2. | Adresse; |
+| 2.2.3. | Wirtschaftliche Haupttätigkeit – ÖNACE; |
+| 2.2.4. | Organisatorische Zuordnung zu Unternehmen; |
+| 2.2.5. | Anzahl der selbständig Beschäftigten gegliedert nach dem Geschlecht; |
+| 2.2.6. | Anzahl der unselbständig Beschäftigten gegliedert nach dem Geschlecht. |
+| 3. | Erhebungsmerkmale der Gebäude- und Wohnungszählung (§ 3 Abs. 3): |
+| 3.1. | Erhebungsmerkmale der Gebäude: |
+| 3.1.1. | Adresse; |
+| 3.1.2. | Gesamtnutzfläche des Gebäudes sowie die verschiedenen Zwecken dienenden Flächen im Gebäude; |
+| 3.1.3. | Gebäudekategorie; |
+| 3.1.4. | Gebäudeeigentümertyp; |
+| 3.1.5. | Bauperiode; |
+| 3.1.6. | Gebäudestatus; |
+| 3.1.7. | Geschoßanzahl; |
+| 3.1.8. | Nutzflächen nach Nutzungszweck; |
+| 3.1.9. | Anschluss ans Wasserleitungsnetz; |
+| 3.1.10. | Anschluss ans Kanalnetz; |
+| 3.1.11. | Anschluss ans Gasnetz; |
+| 3.1.12. | Art der Beheizung. |
+| 3.2. | Erhebungsmerkmale der Wohnungen: |
+| 3.2.1. | Adresse; |
+| 3.2.2. | Verwendung als Hauptwohnsitz oder weiteren Wohnsitz; |
+| 3.2.3. | Nutzfläche der Wohnung; |
+| 3.2.4. | Zahl der Wohnräume der Wohnung; |
+| 3.2.5. | Nutzungsart; |
+| 3.2.6. | Ausstattung der Wohnung; |
+| 3.2.7. | Art der Beheizung; |
+| 3.2.8. | Rechtsverhältnistyp an der Wohnung. |
