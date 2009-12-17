@@ -430,13 +430,17 @@ Erneuerungsgebühren
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40092105","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40113655","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 131/2005 folgenden Tages außer Kraft.
 (4) § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
 (5) Der 6. und 11. Abschnitt des 2. Hauptstückes des Inhaltsverzeichnisses, die Überschrift des § 17, §§ 17, 18 Abs. 1 und 3, die Überschrift des § 26 und § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(6) Der 1., 5. und 9. Abschnitt des 2. Hauptstückes des Inhaltsverzeichnisses, § 2 Z 11, § 3 samt Überschrift, § 6 Abs. 1 und 2, § 7 Abs. 1, § 9 Abs. 1 und 2, § 10 Z 1, §§ 11, 12 Z 1, § 13, § 15 samt Überschrift, § 16 Abs. 1, 2, 4 und 5, § 22 samt Überschrift, § 27 Abs. 3, §§ 31, 35 und 36 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2010 in Kraft. Zugleich treten § 23 samt Überschrift und § 31 Abs. 1 in der bisher geltenden Fassung außer Kraft.
+(7) Der neue § 23 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 tritt am 1. Juli 2010 in Kraft.
+(8) §§ 8 und 36 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente in Kraft.
+(9) §§ 14 und 41 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2011 in Kraft. Solange keine Verordnung des Präsidenten aufgrund des § 14 in der genannten Fassung in Kraft tritt, ist § 14 in der bisher geltenden Fassung anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40059748","since":"2005-07-01"} -->
