@@ -23,24 +23,46 @@ language_status: "official"
 (2) Durch dieses Gesetz werden sonstige Vorschriften des Landes über die Abwehr und Bekämpfung von Katastrophen und über die Katastrophenvorsorge nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12003000","since":"1986-04-01"} -->
+<!-- {"label":"§ 2","id":"LBG40009840","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
-(1) Als Katastrophe gilt ein durch elementare, technische oder sonstige Vorgänge ausgelöstes Ereignis, durch das im großen Umfang Menschen gefährdet, verletzt oder getötet bzw. Sachen beschädigt oder vernichtet werden.
+(1) Eine Katastrophe im Sinne dieses Gesetzes liegt vor, wenn durch ein Naturereignis oder ein sonstiges Ereignis dem Umfang nach eine außergewöhnliche Schädigung von Menschen oder Sachen eingetreten ist oder unmittelbar bevorsteht.
 (2) Die Katastrophenhilfe umfaßt Rettungs- und Hilfsmaßnahmen mit dem Ziel, den drohenden Eintritt einer Katastrophe zu verhindern (Katastrophenabwehr) sowie die mit einer bereits eingetretenen Katastrophe verbundenen Personen- oder Sachschäden möglichst hintanzuhalten, einzudämmen oder vorläufig zu beseitigen (Katastrophenbekämpfung).
 (3) Die Katastrophenvorsorge umfaßt alle Maßnahmen, die zur Vorbereitung der Abwehr einer Katastrophe dienen (II. Abschnitt).
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12003001","since":"1986-04-01"} -->
+<!-- {"label":"§ 3","id":"LBG40009841","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 3**
 **Pflichten der Gemeinden, Gemeindeverbände und des Landes**
 (1) Die Gemeinden und Gemeindeverbände sind über Aufforderung des Einsatzleiters (§ 19) bzw. der Einsatzleitung der Landesregierung (§ 21 Abs. 1) verpflichtet, ihre Einrichtungen, insbesondere jene nach § 1 des Gesetzes betreffend die Organisation der Feuerwehren im Burgenland, LGBl. Nr. 47/1935, Schulliegenschaften und sonstige für die Katastrophenhilfe geeignete öffentliche Gebäude, Räumlichkeiten, Liegenschaften oder Geräte, vorbehaltlich der in den §§ 14 Abs. 2 und 30 vorgesehenen Kostenbeteiligung des Landes kostenlos zur Verfügung zu stellen.
 (2) Das Land hat seine Einrichtungen, die für die Erfüllung der Aufgaben der Katastrophenhilfe geeignet sind, und erforderlichenfalls das in seinen Diensten stehende Personal dem Einsatzleiter (§ 19) bzw. der Einsatzleitung der Landesregierung (§ 21 Abs. 1) über deren Aufforderung kostenlos zur Verfügung zu stellen.
+(3) In Vollziehung dieses Gesetzes sind die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden ermächtigt, die für die Abwehr und Bekämpfung einer Katastrophe erforderlichen Daten automationsunterstützt zu erfassen und zu verarbeiten. Die Gemeinden und Gemeindeverbände, die Bezirksverwaltungsbehörden, das Land sowie die Katastrophenhilfsdienste des Landesfeuerwehrverbandes, der Rettungsdienste und die sonstigen Katastrophenhilfsdienste sind verpflichtet, diese Daten auf elektronischem Weg in die zentrale Datenbank einzubringen. Die Daten sind von der erfassenden Stelle laufend, zumindest jedoch einmal jährlich, auf ihre Vollständigkeit und Richtigkeit zu überprüfen und erforderlichenfalls zu ergänzen bzw. zu berichtigen.
+(4) In der Datenbank gemäß Abs. 3 sind insbesondere folgende Daten zu erfassen:
+- 1. Objektsbezeichnung, Kapazität, Adresse und Telefonnummer von Objekten von denen eine Katastrophe ausgelöst werden kann oder die die Auswirkungen einer Katastrophe vergrößern können,
+- 2. Objektsbezeichnung, Kapazität, Adresse und Telefonnummer von Objekten, bei denen im Fall einer Katastrophe besondere Vorkehrungen erforderlich sind,
+- 3. Objektsbezeichnung, Kapazität, Adresse und Telefonnummer von Objekten, die für die Abwehr und Bekämpfung von Katastrophen benötigt werden,
+- 4. Objektsbezeichnung, Kapazität, Adresse und Telefonnummer von Objekten, in denen Materialien lagern, die für die Abwehr und Bekämpfung einer Katastrophe benötigt werden,
+- 5. Name, Adresse, Telefonnummer und Funktion von Personen, die im Fall einer Katastrophe mit bestimmten Aufgaben betraut sind,
+- 6. Name, Adresse, Telefonnummer und der erwarteten Hilfeleistung von Personen, die im Fall einer Katastrophe besondere Hilfeleistungen erbringen können,
+- 7. Name, Adresse und Telefonnummer von Personen, die über die in Z 1 bis 4 genannten Objekte verfügungsberechtigt sind oder die einen ungehinderten Zugang zu diesen Objekten ermöglichen können, und
+- 8. Ausrüstungsstand der Katastrophenhilfsdienste.
+Nähere Bestimmungen über Umfang und Qualität der Daten hat die Landesregierung durch Verordnung festzulegen.
+(5) Andere, als die in Abs. 4 Z 1 bis 8 genannten Daten dürfen in der Datenbank nur dann erfasst und verarbeitet werden, wenn sie nicht personenbezogen sind.
+(6) Die Verwendung dieser Daten kann in Form eines Informationsverbundsystems im Sinne des § 50 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 2/2008, erfolgen. Teilnehmerinnen an diesem Informationsverbundsystem - und zugleich auch dessen Auftraggeberinnen - sind die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden im Rahmen ihrer Zuständigkeit als Katastrophenhilfebehörden.
+(7) Daten aus dem Informationsverbundsystem dürfen nach Maßgabe des § 7 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 2/2008, nur zur Abwehr und Bekämpfung von Katastrophen sowie im Rahmen von Einsatzübungen gemäß § 15 Abs. 2 verwendet und an Katastrophenhilfsdienste übermittelt werden. Die Übermittlung von Daten aus dem Informationsverbundsystem ist zu dokumentieren.
+(8) Die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der Betroffenen im Sinne des § 1 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 2/2008, garantieren. Als Vorkehrungen sind insbesondere der Schutz der Daten vor unbefugtem Zugriff und die Verschlüsselung der Daten bei deren Übermittlung in öffentlichen Netzen vorzusehen.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"LBG40009850","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
+
+**§ 3a**
+**Übertragung von Aufgaben**
+Das Land kann die Landessicherheitszentrale Burgenland GmbH mit bestimmten Leistungen bei der Abwehr und Bekämpfung von Katastrophen und beim vorbeugenden Katastrophenschutz, insbesondere mit der Alarmierung der Katastrophenhilfsdienste und der Behörden, sowie dem Treffen von unaufschiebbaren Maßnahmen bis zur Aufnahme der behördlichen Tätigkeit, beauftragen. In diesem Fall haben sich die Gemeinden, die Gemeindeverbände und die Bezirksverwaltungsbehörden sowie die Katastrophenhilfsdienste des Landesfeuerwehrverbandes, der Rettungsorganisationen und die sonstigen Katastrophenhilfsdienste bei der Erfüllung ihrer Aufgaben der Landessicherheitszentrale Burgenland GmbH zu bedienen. Die Landesregierung ist berechtigt jederzeit in die diesbezüglichen Unterlagen der Landessicherheitszentrale Burgenland GmbH Einsicht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12003002","since":"1986-04-01"} -->
+<!-- {"label":"§ 4","id":"LBG40009842","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **II. Abschnitt**
 **1. Teil**
@@ -49,7 +71,7 @@ language_status: "official"
 **Allgemeine Bestimmungen**
 (1) Die Aufgaben der Katastrophenhilfe werden für jeden politischen Bezirk durch den Katastrophenhilfsdienst besorgt.
 (2) Der Katastrophenhilfsdienst des politischen Bezirkes ist die Gesamtheit der innerhalb eines politischen Bezirkes zur einheitlichen Organisation zusammengeschlossenen Einrichtungen für die Katastrophenhilfe.
-(3) Der Katastrophenhilfsdienst des politischen Bezirkes gliedert sich nach der Aufgabenstellung und der auf Grund der Ausbildung und Ausrüstung gegebenen besonderen Eignung der Mitglieder zur Katastrophenhilfe in einzelne Hilfsdienste, die Leitern zu unterstellen sind. Diese Leiter sind in erster Linie aus den im politischen Bezirk bestehenden Einrichtungen für Katastrophenhilfe zu entnehmen, wobei auf deren Organisation und Aufgabenstellung Bedacht zu nehmen ist; soweit dies nicht möglich erscheint sind die Leiter den übrigen im Lande befindlichen Einrichtungen für Katastrophenhilfe zu entnehmen. Die Einteilung des Katastrophenhilfsdienstes eines politischen Bezirkes, ausgenommen des Katastrophenhilfsdienstes der Freiwilligen Feuerwehren (§ 5) und des Katastrophenhilfsdienstes des Österreichischen Roten Kreuzes (§ 7), in die einzelnen Hilfsdienste und die Bestellung deren Leiter obliegt dem Leiter der Bezirksverwaltungsbehörde.
+(3) Der Katastrophenhilfsdienst des politischen Bezirkes gliedert sich nach der Aufgabenstellung und der auf Grund der Ausbildung und Ausrüstung gegebenen besonderen Eignung der Mitglieder zur Katastrophenhilfe in einzelne Hilfsdienste, die Leitern zu unterstellen sind. Diese Leiter sind in erster Linie aus den im politischen Bezirk bestehenden Einrichtungen für Katastrophenhilfe zu entnehmen, wobei auf deren Organisation und Aufgabenstellung Bedacht zu nehmen ist; soweit dies nicht möglich erscheint sind die Leiter den übrigen im Lande befindlichen Einrichtungen für Katastrophenhilfe zu entnehmen. Die Einteilung des Katastrophenhilfsdienstes eines politischen Bezirkes, ausgenommen des Katastrophenhilfsdienstes der Freiwilligen Feuerwehren (§ 5) und des Katastrophenhilfsdienstes der Rettungsorganisationen (§ 7), in die einzelnen Hilfsdienste und die Bestellung deren Leiter obliegt dem Leiter der Bezirksverwaltungsbehörde.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12003003","since":"1986-04-01"} -->
@@ -70,12 +92,12 @@ language_status: "official"
 (4) Im Bedarfsfall sind die nach § 5 Abs. 1 verpflichteten Feuerwehren durch den Landesfeuerwehrkommandanten unter Bedachtnahme auf einen Auftrag nach § 5 Abs. 2 als Verstärkung der Einrichtung nach Abs. 1 einzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12003005","since":"1986-04-01"} -->
+<!-- {"label":"§ 7","id":"LBG40009843","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 7**
-**Katastrophenhilfsdienst des Österreichischen Roten Kreuzes**
-(1) Die Einheiten und Einrichtungen des Österreichischen Roten Kreuzes des politischen Bezirkes sind Teile des Katastrophenhilfsdienstes (§ 4 Abs. 2).
-(2) Der Auftrag zum Einsatz an das Österreichische Rote Kreuz erfolgt durch den Einsatzleiter (§ 19). Dieser hat bei der Erteilung des Einsatzauftrages auf die dem Österreichischen Roten Kreuz sonst obliegenden Aufgaben und Verpflichtungen Bedacht zu nehmen. Die im Katastrophengebiet eingesetzten Einheiten des Österreichischen Roten Kreuzes sind dem örtlich zuständigen Bezirksstellenleiter des Österreichischen Roten Kreuzes unterstellt.
+**Katastrophenhilfsdienst der Rettungsorganisationen**
+(1) Die Einheiten und Einrichtungen der Rettungsorganisationen des politischen Bezirks sind Teile des Katastrophenhilfsdienstes (§ 4 Abs. 2).
+(2) Der Auftrag zum Einsatz an die Rettungsorganisationen erfolgt durch die Einsatzleiterin oder den Einsatzleiter (§ 19). Diese oder dieser hat bei der Erteilung des Einsatzauftrags auf die den Rettungsdiensten sonst obliegenden Aufgaben und Verpflichtungen Bedacht zu nehmen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12003006","since":"1986-04-01"} -->
@@ -84,8 +106,24 @@ language_status: "official"
 **Sonstiger Katastrophenhilfsdienst**
 Juristische Personen, deren Zielsetzung einer der Aufgaben der Katastrophenhilfe entspricht, können durch Bescheid der Landesregierung verpflichtet werden, an bestimmten Aufgaben im Rahmen des Katastrophenhilfsdienstes mitzuwirken.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40009851","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
+
+**§ 8a**
+**Anerkannte Katastrophenhilfsdienste**
+(1) Eine juristische Person ist von der Landesregierung auf ihren Antrag als Katastrophenhilfsdienst anzuerkennen, wenn
+- 1. ihr statutengemäßer Zweck zumindest auch die Erbringung von Leistungen im Sinne des § 2 Abs. 2 darstellt,
+- 2. sie statutengemäß gemeinnützig, das heißt ohne Absicht, einen Ertrag oder sonstigen wirtschaftlichen Erfolg zu erzielen, tätig ist und ihre Aufgaben weitgehend mit ehrenamtlich tätigen Personen besorgt,
+- 3. sie zu keinen Bedenken über die Verlässlichkeit der für sie handelnden Personen Anlass gibt,
+- 4. sie über genügend Personal, das für die Aufgaben des Katastrophenhilfsdienstes ausgebildet ist und über geeignete Transportmittel in ausreichender Anzahl samt dem hiefür erforderlichen sachkundigen Personal verfügt,
+- 5. sie über eine ständig mittels Funk oder Telefon erreichbare Einsatzstelle sowie die erforderlichen Einrichtungen für die administrative Bewältigung und die sofortige und ständige Hilfeleistung verfügt und
+- 6. sie eine ordnungsgemäße Erfüllung der Aufgaben des Katastrophenhilfsdienstes zumindest in einem politischen Bezirk erwarten lässt, wobei das Gebiet der Freistädte Eisenstadt und Rust dem politischen Bezirk Eisenstadt-Umgebung zuzurechnen ist.
+(2) Die Anerkennung kann bei Vorliegen der Voraussetzungen des Abs. 1 für das gesamte Burgenland oder bestimmte Teile des Landes (Abs. 1 Z 6) mit Bescheid ausgesprochen werden. Die Tatsache der Anerkennung ist mit Datum und Geschäftszahl des Bescheides im Landesamtsblatt für das Burgenland zu verlautbaren.
+(3) Die Anerkennung kann unter den für die ordnungsgemäße Erfüllung der Aufgaben des Katastrophenhilfsdienstes (§ 2 Abs. 2) erforderlichen Bedingungen und Auflagen erteilt werden.
+(4) Die Anerkennung ist mit Bescheid von der Landesregierung zu widerrufen, wenn eine Voraussetzung für ihre Erteilung weggefallen ist oder der Katastrophenhilfsdienst gegenüber der Landesregierung schriftlich auf die Anerkennung verzichtet. Die Anerkennung ist ferner zu widerrufen, wenn der Katastrophenhilfsdienst wiederholt Bedingungen oder Auflagen des Bescheides oder behördliche Aufträge nicht erfüllt hat. Die Tatsache des Widerrufs ist mit Datum und Geschäftszahl des Bescheides im Landesamtsblatt für das Burgenland zu verlautbaren.
+
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40005601","since":"2005-07-01","amended_by":"LGBl. Nr. 61/2005"} -->
+<!-- {"label":"§ 9","id":"LBG40009844","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **2. Teil**
 **Katastrophenschutzpläne**
@@ -102,16 +140,16 @@ stehenden Mitteln;
 - d) Alarmpläne (Verständigungslisten, Reihung der Maßnahmen nach ihrer Dringlichkeit usw.);
 - e) zur Katastrophenabwehr und -bekämpfung wichtige Anlagen, Einrichtungen, Einsatz- und Hilfsmittel im Bezirk, insbesondere geeignete Objekte und Standorte für Sanitätssammelstellen und die Unterbringung von Flüchtlingen;
 - f) Hinweise auf Maßnahmen, die im Katastrophenfall nach sonstigen gesetzlichen Vorschriften durchzuführen sind bzw. durchgeführt werden können.
-(5) Die Bezirksverwaltungsbehörde hat den Katastrophenschutzplan der Landesregierung und den Gemeinden ihres Zuständigkeitsbereiches zu übermitteln.
-(6) Der Katastrophenschutzplan ist zumindest einmal jährlich auf seine Vollständigkeit und Richtigkeit hin zu überprüfen. Änderungen und Ergänzungen des Planes sind den im Abs. 5 genannten Stellen bekanntzugeben.
+(5) Die Bezirksverwaltungsbehörde hat den Katastrophenschutzplan der Landesregierung und den Gemeinden ihres Zuständigkeitsbereichs nach Maßgabe der jeweils vorhandenen technischen Möglichkeiten auf elektronischem und schriftlichem Weg zu übermitteln.
+(6) Der Katastrophenschutzplan ist von der Bezirksverwaltungsbehörde zumindest einmal jährlich auf seine Vollständigkeit und Richtigkeit zu überprüfen. Änderungen und Ergänzungen des Plans sind den im Abs. 5 genannten Stellen auf elektronischem und schriftlichem Weg bekannt zu geben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12003008","since":"1986-04-01"} -->
+<!-- {"label":"§ 10","id":"LBG40009845","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 10**
 **Gemeinde-Katastrophenschutzplan**
 (1) Den Gemeinden obliegt die Aufstellung von Katastrophenschutzplänen für Katastrophen, welche nach den örtlichen Gegebenheiten lediglich das Gebiet einer Gemeinde treffen können und sich in ihren Auswirkungen im wesentlichen hierauf beschränken.
-(2) Der Gemeinde-Katastrophenschutzplan ist in sinngemäßer Anwendung der für den Bezirks-Katastrophenschutzplan geltenden Bestimmungen zu erstellen und am Laufenden zu halten. Er ist der Bezirksverwaltungsbehörde in doppelter Ausfertigung zu übermitteln. Diese hat ihn in den Bezirks-Katastrophenschutzplan als dessen Bestandteil aufzunehmen. In gleicher Weise sind Änderungen und Ergänzungen, die sich bei der Evidenthaltung des Gemeinde-Katastrophenschutzplanes durch die Gemeinde ergeben, zu übernehmen.
+(2) Der Gemeinde-Katastrophenschutzplan ist in sinngemäßer Anwendung der für den Bezirks-Katastrophenschutzplan geltenden Bestimmungen zu erstellen und am Laufenden zu halten. Er ist der Bezirksverwaltungsbehörde nach Maßgabe der jeweils vorhandenen technischen Möglichkeiten auf elektronischem und schriftlichem Weg zu übermitteln. Diese hat ihn in den Bezirks-Katastrophenschutzplan als dessen Bestandteil aufzunehmen. In gleicher Weise sind Änderungen und Ergänzungen, die sich bei der Evidenthaltung des Gemeinde-Katastrophenschutzplanes durch die Gemeinde ergeben, zu übernehmen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12003009","since":"1986-04-01"} -->
@@ -174,10 +212,10 @@ Die Betreiberinnen und Betreiber von Betrieben oder Anlagen und, falls erforderl
 (2) Vor Erlassung einer Verordnung nach Abs. 1 sind die Sicherheitsdirektion für das Burgenland, das Militärkommando Burgenland, die Interessenvertretungen der Gemeinden, die Kammer der gewerblichen Wirtschaft für das Burgenland, die Burgenländische Landwirtschaftskammer, die Kammer für Arbeiter und Angestellte für das Burgenland, die im Burgenland dem Hilfs- und Rettungswesen dienenden Organisationen und Einrichtungen sowie der Burgenländische Landesverband des Österreichischen Zivilschutzverbandes zu hören.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12003012","since":"1986-04-01"} -->
+<!-- {"label":"§ 14","id":"LBG40009847","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **3. Teil**
-**Alarmeinrichtungen und Ausbildung**
+**Alarmeinrichtungen, vorbereitende Maßnahmen und Einsatzleistungen**
 **§ 14**
 **Alarmeinrichtungen**
 (1) Die Gemeinden haben Vorsorge zu treffen, daß die Gemeindebewohner durch entsprechende akustische Zeichen geeigneter Signalanlagen vor drohenden Katastrophen gewarnt und bei Eintritt einer Katastrophe alarmiert werden können.
@@ -186,14 +224,17 @@ Die Betreiberinnen und Betreiber von Betrieben oder Anlagen und, falls erforderl
 (4) Die Landesregierung hat durch Verordnung die nach Abs. 1 in Betracht kommenden akustischen Zeichen sowie die nach Abs. 2 in Betracht kommenden akustischen und optischen Zeichen unter Bedachtnahme auf ihre deutliche Unterscheidbarkeit einheitlich festzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12003013","since":"1986-04-01"} -->
+<!-- {"label":"§ 15","id":"LBG40009846","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 15**
-**Ausbildung**
-Für die Ausbildung in den Aufgaben des Katastrophenhilfsdienstes hat, soferne dies nicht durch bestehende Organisationen erfolgt, das Land zu sorgen. Die Durchführung von Einsatzübungen des Katastrophenhilfsdienstes hat die Bezirksverwaltungsbehörde anzuordnen. Geplante Einsatzübungen sind der Landesregierung und der Sicherheitsdirektion für das Burgenland anzukündigen.
+**Aus- und Fortbildung sowie Einsatzübungen**
+(1) Für die Aus- und Fortbildung in den Aufgaben des Katastrophenhilfsdienstes hat, sofern dies nicht durch bestehende Organisationen erfolgt, das Land zu sorgen.
+(2) Die Landesregierung und die Bezirksverwaltungsbehörden haben in angemessenem Umfang Einsatzübungen des Katastrophenhilfsdienstes anzuordnen. Geplante Übungen sind der Landesregierung und der Sicherheitsdirektion für das Burgenland sowie den betroffenen Einrichtungen des Katastrophenhilfsdienstes mitzuteilen.
+(3) Die Katastrophenhilfsdienste sind mit Zustimmung der Landesregierung berechtigt, außerhalb des Bundeslandes an Übungen und Leistungsbewerben teilzunehmen sowie über Anforderung Hilfe zu leisten.
+(4) Nähere Bestimmungen über die Maßnahmen gemäß Abs. 1 bis 3 sind durch Verordnung der Landesregierung zu treffen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12003014","since":"1986-04-01"} -->
+<!-- {"label":"§ 16","id":"LBG40009848","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 16**
 **Kennzeichnung des Katastrophenhilfsdienstes**
@@ -227,17 +268,20 @@ Für die Ausbildung in den Aufgaben des Katastrophenhilfsdienstes hat, soferne d
 (3) Die im 2. Teil dieses Abschnittes enthaltenen Maßnahmen - ausgenommen die Meldepflicht nach § 22 - haben zur Voraussetzung, daß eine Kundmachung im Sinne des Abs. 1 erfolgt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12003017","since":"1986-04-01"} -->
+<!-- {"label":"§ 19","id":"LBG40009849","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
 
 **§ 19**
 **Einsatzleiter**
 (1) Die Leitung der Abwehr und der Bekämpfung der Katastrophe obliegt, unbeschadet der Bestimmungen der §§ 20 und 21, dem Leiter der Bezirksverwaltungsbehörde als Einsatzleiter. Diesem obliegen insbesondere die rechtzeitige und wirksame Alarmierung der Bevölkerung des betreffenden Gebietes, die Anordnung des Einsatzes des Katastrophenhilfsdienstes oder bestimmter Teile hievon und die Koordinierung aller Einsatzmaßnahmen.
 (2) Die Einheiten der Katastrophenhilfsdienste haben die zur Abwehr einer unmittelbaren Gefahr für das Leben und die Gesundheit von Menschen erforderlichen unaufschiebbaren Maßnahmen der Katastrophenhilfe selbständig zu treffen, insoweit Weisungen des Einsatzleiters nicht oder nicht rechtzeitig eingeholt werden können.
 (3) Die Gemeinden haben an der Vorbereitung und Durchführung der Abwehr und der Bekämpfung von Katastrophen durch die Bezirksverwaltungsbehörde mitzuwirken. Hiebei ist der Bürgermeister als Gemeinde-Einsatzleiter an die Weisungen des Einsatzleiters bei der Bezirksverwaltungsbehörde gebunden. Solange Weisungen nicht ergehen, hat der Bürgermeister alle unaufschiebbaren Maßnahmen zur Abwehr und Bekämpfung von Katastrophen im Gemeindegebiet selbständig zu treffen, jedoch nur insoweit, als sie nicht im Sinne des Abs. 1 vom Bezirkseinsatzleiter unmittelbar getroffen werden.
-(4) Dem Einsatzleiter überdies unterstellt und an seine Weisungen gebunden sind:
-- 1. Der Bezirksfeuerwehrkommandant (§ 5 Abs. 2)
-- 2. Der Bezirksstellenleiter des Österreichischen Roten Kreuzes (§ 7 Abs. 2)
-- 3. Die Leiter der sonstigen Hilfsdienste (§ 8).
+(4) Der Einsatzleiterin oder dem Einsatzleiter überdies unterstellt und an seine Weisungen gebunden sind:
+- 1. Die Bezirksfeuerwehrkommandantin oder der Bezirksfeuerwehrkommandant (§ 5 Abs. 2),
+- 2. die Leiterinnen oder der Leiter der Rettungsdienste (§ 7 Abs. 2) und
+- 3. die Leiterinnen oder Leiter der sonstigen Hilfsdienste (§§ 8 und 8a).
+(5) Die Einsatzleiterin oder der Einsatzleiter kann aus Personen, die wegen ihrer Kenntnisse und Erfahrungen in besonderem Maße befähigt sind, auf dem Gebiet des Katastrophenschutzes tätig zu sein, einen Führungsstab bilden.
+(6) Dem Führungsstab obliegt die Beratung und Unterstützung der Einsatzleiterin oder des Einsatzleiters bei der Vorbereitung und Durchführung des Katastrophenschutzes.
+(7) Die Landesregierung kann durch Verordnung nähere Bestimmungen über Gliederung, Aufgaben und Ausstattung des Führungsstabs treffen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG12003018","since":"1986-04-01"} -->
