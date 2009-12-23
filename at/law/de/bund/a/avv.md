@@ -13,29 +13,29 @@ language_status: "official"
 # Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40103114","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40113665","since":"2009-12-23","amended_by":"BGBl. II Nr. 478/2009"} -->
 
-§1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß §21g Abs.4 Z1 GehG in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 64,76€.
+§1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß §21g Abs.4 Z1 GehG in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 65,34€.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103117","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40113666","since":"2009-12-23","amended_by":"BGBl. II Nr. 478/2009"} -->
 
 **Auslandsverwendungszulage**
 §2. (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
 (3) Der Funktionszuschlag beträgt für Beamte an österreichischen Vertretungsbehörden
-- 1. 1 304,97€ bei einer dauernden dienstlichen Verwendung als
+- 1. 1316,71€ bei einer dauernden dienstlichen Verwendung als
   - a) Leiter einer Botschaft;
   - b) Leiter einer Ständigen Vertretung bei internationalen Organisationen;
   - c) Leiter der Militärvertretung in Brüssel;
-- 2. 1 149,49€ bei einer dauernden dienstlichen Verwendung als
+- 2. 1159,84€ bei einer dauernden dienstlichen Verwendung als
   - a) Leiter eines Generalkonsulates;
   - b) Leiter des Kulturforums in Budapest, Istanbul, London, New York, Rom oder Warschau;
   - c) Geschäftsträger e. p.;
-- 3. 1 099,30€ bei einer dauernden dienstlichen Verwendung als
+- 3. 1109,19€ bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an der Botschaft in Berlin, London, Moskau, Paris oder Washington;
   - b) Erstzugeteilter an der Ständigen Vertretung bei der EU in Brüssel oder bei den Vereinten Nationen in New York oder Genf;
-- 4. 904,47€ bei einer dauernden dienstlichen Verwendung als
+- 4. 912,61€ bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an einer anderen als in Z3 lit.a genannten Botschaft;
   - b) Erstzugeteilter an einer anderen als in Z3 lit.b genannten Ständigen Vertretung bei internationalen Organisationen;
   - c) Erstzugeteilter an einem Generalkonsulat;
@@ -43,7 +43,7 @@ language_status: "official"
   - e) Chef des Stabes und Stellvertreter des Leiters der Militärvertretung in Brüssel;
   - f) Militärberater in der Verwendungsgruppe M BO 1, Militärattaché oder leitender Planungsoffizier an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - g) Leiter der Rüstungsabteilung an der Militärvertretung in Brüssel;
-- 5. 789,51€ bei einer dauernden dienstlichen Verwendung als
+- 5. 796,62€ bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler mit der Funktion des Erstzugeteilten an einer Botschaft;
   - b) Spezialattaché in der Verwendungsgruppe A 1 an einer Botschaft, einer Ständigen Vertretung bei internationalen Organisationen oder einem Generalkonsulat;
   - c) Erstzugeteilter am Kulturforum in London, New York oder Rom;
@@ -55,26 +55,26 @@ language_status: "official"
   - i) Leiter der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - j) beigeordneter Verteidigungsattaché an einem anderen als in lit.d genannten Dienstort;
   - k) Planungsoffizier in der Verwendungsgruppe M BO 1 oder Referatsleiter in der Verwendungsgruppe M BO 1 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
-- 6. 668,06€ bei einer dauernden dienstlichen Verwendung als
+- 6. 674,07€ bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 1 an einer Vertretungsbehörde oder einem Kulturforum;
   - b) Planungsoffizier in der Verwendungsgruppe M BO 2 oder Referatsleiter in der Verwendungsgruppe M BO 2 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - c) zugeteilter Offizier in der Verwendungsgruppe M BO 1;
-- 7. 620,52€ bei einer dauernden dienstlichen Verwendung als
+- 7. 626,10€ bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler;
   - b) Leiter einer Konsularabteilung;
   - c) Spezialattaché in der Verwendungsgruppe A 2;
   - d) Stellvertreter des Leiters der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - e) Leiter der Verwaltung der Militärvertretung in Brüssel;
   - f) Diplom-Dolmetscher, Diplom-Übersetzer oder selbstständiger Bibliothekar;
-- 8. 528,54€ bei einer dauernden dienstlichen Verwendung als
+- 8. 533,30€ bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 2;
   - b) zugeteilter Offizier in der Verwendungsgruppe M BO 2;
   - c) Beamter in der Verwendungsgruppe A 3, A 4 oder A 5 mit besonderen Anforderungen im fremdenrechtlichen Bereich im Rahmen der konsularischen Tätigkeit in Abuja, Amman, Ankara, Bangkok, Belgrad, Bern, Bogotá, Bukarest, Islamabad, Istanbul, Jakarta, Kairo, Kiew, Moskau, New Delhi, Peking, Pretoria, Riyadh, Sarajewo, Shanghai, Skopje, Taipei, Teheran, Tirana, Washington oder Zürich;
-- 9. 451,65€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
-- 10. 407,52€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder
+- 9. 455,71€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
+- 10. 411,19€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder
 A 5;
-- 11. 193,87€ bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
-- 12. 165,90€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
+- 11. 195,61€ bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
+- 12. 167,39€ bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
 Für weitere besondere Verwendungen an österreichischen Vertretungsbehörden oder an anderen Dienststellen im Ausland kann ein Funktionszuschlag mit Bedacht auf die in Z1 bis 12 angeführten Verwendungen im Einzelfall festgesetzt werden.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in
 - 1. Agram, Budapest, Laibach oder Prag: 1 WE;
@@ -85,7 +85,7 @@ Skopje, Sofia, Tirana oder Wilna: 3 WE;
 - 4. Athen, Barcelona, Helsinki, Istanbul, London, Oslo, Riga,
 Stockholm, Tallinn, Tunis oder Valletta: 4 WE;
 - 5. Algier, Ankara, Dublin, Madrid, Moskau oder Tripolis: 5 WE;
-- 6. Abu Dhabi, Abuja, Amman, Astana, Bagdad, Beirut, Casablanca, Damaskus, Jeddah, Kairo, Kuwait, Lissabon, Nikosia, Rabat,
+- 6. Abu Dhabi, Abuja, Amman, Astana, Bagdad, Baku, Beirut, Casablanca, Damaskus, Jeddah, Kairo, Kuwait, Lissabon, Nikosia, Rabat,
 Riyadh, Teheran oder Tel Aviv: 6 WE;
 - 7. Addis Abeba, Dakar, Islamabad, Maskat, Montreal, Nairobi,
 New Delhi, New York, Ottawa oder Toronto: 7 WE;
@@ -95,7 +95,7 @@ Shanghai, Taipei, Tokio oder Washington: 8 WE;
 Santiago de Chile, Sao Paulo, Singapur oder Sydney: 9 WE.
 Für in Z1 bis 9 nicht angeführte Dienstorte ist, sofern die Anspruchsvoraussetzungen des §21a Z3 GehG zutreffen, der Zonenzuschlag im Einzelfall festzusetzen.
 (5) Der Klimazuschlag beträgt bei einer Verwendung in
-- 1. Ankara, Buenos Aires, Bukarest, Guatemala, Helsinki, Lima, Madrid, Montreal, Peking, Riga, Rom, Santiago de Chile, Seoul, Shanghai, Shkodra, Skopje, Tallinn, Tirana, Tripolis, Valletta,
+- 1. Ankara, Baku, Buenos Aires, Bukarest, Guatemala, Helsinki, Lima, Madrid, Montreal, Peking, Riga, Rom, Santiago de Chile, Seoul, Shanghai, Shkodra, Skopje, Tallinn, Tirana, Tripolis, Valletta,
 Washington oder Wilna: 1 WE;
 - 2. Athen, Beirut, Moskau, Ottawa, Rio de Janeiro, Tel Aviv oder
 Tunis: 2 WE;
@@ -129,7 +129,7 @@ Erhöhte Kosten für eine möblierte Wohnung oder für eine Möbelmiete sind nur
 (3) Die Angemessenheit der Wohnung und die Höhe des Wohnkostenzuschusses gemäß § 21c Abs. 1 GehG sind anhand des in der Anlage dargestellten Verfahrens festzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40063672","since":"2005-04-22"} -->
+<!-- {"label":"§ 5","id":"NOR40113667","since":"2009-12-23","amended_by":"BGBl. II Nr. 478/2009"} -->
 
 **Zuschüsse für Familienangehörige**
 §5. (1) Der Ausbildungskostenzuschuss ist in allen Fällen anhand der notwendigerweise entstandenen und nachgewiesenen besonderen Kosten im Einzelfall zu bemessen.
@@ -147,6 +147,7 @@ zwingend erforderlich ist;
 - 8. Kosten für von der Schule zwingend vorgeschriebene Schutzimpfungen (Schulimpfungen), soweit hierfür keine Leistungen des Sozialversicherungsträgers gebühren;
 - 9. Kosten für den Besuch einer Vorschule in jenem Schuljahr, das dem Beginn der Schulpflicht nach österreichischem Schulrecht vorangeht, wenn die Vorschule für den Eintritt in die erste Schulstufe von der Schule vorgeschrieben wird;
 - 10. Kosten für einen privaten Unterricht oder Zusatzunterricht, der aus Anlass der Versetzung des Beamten für die Ein- oder Umschulung seines Kindes im neuen ausländischen Dienst- und Wohnort zwingend erforderlich ist, im Ausmaß von bis zu vier Unterrichtsstunden pro Woche für die Dauer eines Schuljahres.
+Die Z1, 2 und 6 bis 8 sind auf Kosten für die frühe Förderung in institutionellen Kinderbetreuungseinrichtungen sinngemäß anzuwenden.
 (3) Der Beamte hat bei der Schulwahl für sein Kind darauf zu achten, dass einerseits im Falle seiner Rückversetzung ins Inland das Kind möglichst reibungslos in das österreichische Schulsystem eingegliedert werden kann, und dass andererseits im Falle seiner Weiterversetzung an einen anderen ausländischen Dienstort eine kontinuierliche Ausbildung des Kindes gewährleistet ist. Für die Schulwahl gelten daher folgende Grundsätze:
 - 1. Für den erstmaligen Schuleintritt des Kindes im ausländischen Dienst- und Wohnort des Beamten ist im Hinblick auf die Unterrichtssprache und die dadurch wesentlich leichtere spätere Eingliederung oder Wiedereingliederung des Kindes in das österreichische Schulsystem eine deutschsprachige Schule zu wählen.
 - 2. Besteht im ausländischen Dienst- und Wohnort des Beamten keine deutschsprachige Schule, ist eine Schule zu wählen, die hinsichtlich der Unterrichtssprache und des Lehrplanes universell verbreitet ist. In der Regel handelt es sich dabei um eine englisch- oder französischsprachige Schule. Soweit es die örtlichen Verhältnisse zulassen, ist dabei öffentlichen Schulen der Vorzug zu geben. Stehen mehrere gleich geeignete Schulen zur Auswahl, ist unter diesen die kostengünstigste Schule zu wählen.
@@ -172,11 +173,11 @@ zwingend erforderlich ist;
 § 7. Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40103119","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40113668","since":"2009-12-23","amended_by":"BGBl. II Nr. 478/2009"} -->
 
 §8. Der Zuschuss zur Vorbeugung vor Tropenkrankheiten beträgt für jeden Familienangehörigen bei einer Verwendung des Beamten in
-- 1. Abu Dhabi, Abuja, Bagdad, Bangkok, Dakar, Guatemala, Hanoi, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Manila, Maskat, New Delhi, Riyadh, Shanghai oder Taipei monatlich 25,90€;
-- 2. Addis Abeba, Algier, Amman, Beirut, Bogota, Brasilia, Caracas, Damaskus, Harare, Havanna, Kairo, Kuwait, Lima, Mexiko City, Nairobi, Rabat, Rio de Janeiro, Teheran, Tripolis oder Tunis monatlich 14,68€.
+- 1. Abu Dhabi, Abuja, Bagdad, Bangkok, Dakar, Guatemala, Hanoi, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Manila, Maskat, New Delhi, Riyadh, Shanghai oder Taipei monatlich 26,13€;
+- 2. Addis Abeba, Algier, Amman, Beirut, Bogota, Brasilia, Caracas, Damaskus, Harare, Havanna, Kairo, Kuwait, Lima, Mexiko City, Nairobi, Rabat, Rio de Janeiro, Teheran, Tripolis oder Tunis monatlich 14,81€.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40103120","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
@@ -206,133 +207,93 @@ des sich nach Abs. 1 ergebenden Ausmaßes.
 Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulveranstaltungen, Verpflegung, Versicherungen, Überweisungsgebühren) stellen keinen anspruchsbegründenden Aufwand dar.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40103122","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40113669","since":"2009-12-23","amended_by":"BGBl. II Nr. 478/2009"} -->
 
 **Anlage**
-**zu §4**
+| zu §4 |
 **Verfahren zur Feststellung**
-der Angemessenheit einer Wohnung und der Höhe des Wohnkostenzuschusses
+**der Angemessenheit einer Wohnung und der Höhe des Wohnkostenzuschusses**
 Die Beurteilung der Angemessenheit einer Wohnung in Bezug auf ihre Art, Lage, Größe und Ausstattung erfolgt anhand des folgenden Bewertungsverfahrens, welches zur Gewährleistung einer größtmöglichen Objektivität und weltweiten Gleichbehandlung aller im Ausland verwendeten Beamten als reines Rechenverfahren ausgelegt ist. Um neben der Wohnfläche auch alle anderen Gesichtspunkte, die für eine umfassende Bewertung einer Wohnung maßgebend sind, auf einen gemeinsamen Nenner bringen zu können, gilt als Recheneinheit 1 Punkt. Dieser entspricht, soweit es sich um Wohnräume handelt, 1 m² Wohnfläche; in Relation dazu sind je nach ihrer Bedeutung auch alle übrigen Bewertungsaspekte in Punkten ausgedrückt:
-- 1. Feststellung des objektivierten Wohnbedarfes (Vorgabepunkte)
+**1. Feststellung des objektivierten Wohnbedarfes (Vorgabepunkte)**
 Der objektivierte Wohnbedarf beträgt
-60 Punkte für den Beamten,
-21 Punkte für seinen Ehegatten, für den er Anspruch auf
-Ehegattenzuschlag gemäß §21a Z7 GehG
-hat, und
-12 Punkte für jedes Kind, für das er Anspruch auf Kinderzuschlag
-gemäß §21a Z8 GehG hat.
+| 60 Punkte | für den Beamten, |
+| 21 Punkte | für seinen Ehegatten, für den er Anspruch auf Ehegattenzuschlag gemäß §21a Z7 GehG hat, und |
+| 12 Punkte | für jedes Kind, für das er Anspruch auf Kinderzuschlag gemäß §21a Z8 GehG hat. |
 Hinzu treten auf Grund der besonderen Lebens- und Wohnverhältnisse am ausländischen Dienstort
-30 Punkte (Ortsklasse I) bei einer Verwendung in allen Orten, die
-nicht ausdrücklich einer höheren Ortsklasse zugeordnet sind;
-70 Punkte (Ortsklasse II) bei einer Verwendung in Ankara, Astana,
-Bangkok, Bogotá, Brasilia, Buenos Aires, Bukarest, Caracas, Dakar, Guatemala, Hanoi, Havanna, Istanbul, Kairo, Kiew, Lima, Mexiko, Moskau, Nikosia, Peking, Rio de Janeiro, Santiago de Chile, Seoul, Shanghai, Shkodra, Sofia, Taipei, Tel Aviv, Tirana oder Tunis;
-120 Punkte (Ortsklasse III) bei einer Verwendung in Abu Dhabi,
-Abuja, Addis Abeba, Algier, Amman, Bagdad, Beirut, Damaskus, Harare, Islamabad, Jakarta, Kapstadt, Kuala Lumpur, Kuwait, Manila, Maskat, Nairobi, New Delhi, Pretoria, Rabat, Riyadh, Teheran oder Tripolis.
+| 30 Punkte | (Ortsklasse I) bei einer Verwendung in allen Orten, die nicht ausdrücklich einer höheren Ortsklasse zugeordnet sind; |
+| 70 Punkte | (Ortsklasse II) bei einer Verwendung in Ankara, Astana, Bangkok, Bogotá, Brasilia, Buenos Aires, Bukarest, Caracas, Dakar, Guatemala, Hanoi, Havanna, Istanbul, Kairo, Kiew, Lima, Mexiko, Moskau, Nikosia, Peking, Rio de Janeiro, Santiago de Chile, Seoul, Shanghai, Shkodra, Sofia, Taipei, Tel Aviv, Tirana oder Tunis; |
+| 120 Punkte | (Ortsklasse III) bei einer Verwendung in Abu Dhabi, Abuja, Addis Abeba, Algier, Amman, Bagdad, Beirut, Damaskus, Harare, Islamabad, Jakarta, Kapstadt, Kuala Lumpur, Kuwait, Manila, Maskat, Nairobi, New Delhi, Pretoria, Rabat, Riyadh, Teheran oder Tripolis. |
 Die Zuordnung neu auftretender Dienstorte in die Ortsklasse kann nach Maßgabe der jeweiligen besonderen Lebens- und Wohnverhältnisse im Einzelfall erfolgen.
-Der objektivierte Wohnbedarf erhöht sich bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG
-weiters um
-90 Punkte für Verwendungen gemäß §2 Abs.3 Z1 und 2;
-45 Punkte für Verwendungen gemäß §2 Abs.3 Z3 und 4;
-40 Punkte für Verwendungen gemäß §2 Abs.3 Z5 lit.a bis e;
-25 Punkte für Verwendungen gemäß §2 Abs.3 Z5 lit.f bis k;
-20 Punkte für Verwendungen gemäß §2 Abs.3 Z6 und 7 lit.a bis d. Im Falle einer anderen als im §2 Abs.3 Z1 bis 12 aufgezählten Verwendung kann bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG ein allenfalls erforderlicher erweiterter Raumbedarf mit Bedacht auf die aufgezählten Verwendungen im Einzelfall festgesetzt werden.
-____________________________________________________________________
-Objektivierter Wohnbedarf Vorgabe
-____________________________________________________________________
-Beamter 60 Punkte
-Ehegatte (21 Punkte) ___ Punkte
-Kind(er) (Anzahl: ___ x 12 Punkte) ___ Punkte
-____________________________________________________________________
-Ortsklasse I, II oder III (30, 70 oder 120 Punkte) ___ Punkte
-____________________________________________________________________
-allfälliger Raumbedarf gemäß §21c
-Abs.1 Z3 GehG (90, 45, 40, 25, 20
-oder 0 Punkte) ___ Punkte
-____________________________________________________________________
-___ Punkte
-_____________
-- 2. Beschreibung der Wohnung (Bewertungspunkte)
+Der objektivierte Wohnbedarf erhöht sich bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG weiters um
+| 90 Punkte | für Verwendungen gemäß §2 Abs.3 Z1 und 2; |
+| 45 Punkte | für Verwendungen gemäß §2 Abs.3 Z3 und 4; |
+| 40 Punkte | für Verwendungen gemäß §2 Abs.3 Z5 lit.a bis e; |
+| 25 Punkte | für Verwendungen gemäß §2 Abs.3 Z5 lit.f bis k; |
+| 20 Punkte | für Verwendungen gemäß §2 Abs.3 Z6 und 7 lit.a bis d. |
+Im Falle einer anderen als im §2 Abs.3 Z1 bis 12 aufgezählten Verwendung kann bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG ein allenfalls erforderlicher erweiterter Raumbedarf mit Bedacht auf die aufgezählten Verwendungen im Einzelfall festgesetzt werden.
+| Objektivierter Wohnbedarf | Vorgabe |
+| Beamter | 60 Punkte |
+| Ehegatte | (21 Punkte) | ___ Punkte |
+| Kind(er) | (Anzahl: ___ x 12 Punkte) | ___ Punkte |
+| Ortsklasse I, II oder III | (30, 70 oder 120 Punkte) | ___ Punkte |
+| allfälliger Raumbedarf gemäß §21c Abs.1 Z3 GehG | (90, 45, 40, 25, 20 oder 0 Punkte) | ___ Punkte |
+| ___ Punkte |
+**2. Beschreibung der Wohnung (Bewertungspunkte)**
 Die Höhe der Mietkosten für eine Wohnung hängt im Wesentlichen von deren Art, Lage, Umfeld, Größe und Ausstattung, von dazu gehörenden PKW-Einstellmöglichkeiten, anderem zusätzlichen Komfort und von bestehenden Sicherheitseinrichtungen ab. All diese Kriterien sind somit für die Bemessung des Wohnkostenzuschusses relevant, bei der Beschreibung der Wohnung auszuweisen und wie folgt zu bewerten:
-____________________________________________________________________
-Beschreibung Bewertung
-____________________________________________________________________
-Art Einfamilienhaus/Penthouse 10 Punkte
-Reihenhaus/Zweifamilienhaus 5 Punkte ___ Punkte
-Wohnung/Mehrfamilienhaus 0 Punkte
-____________________________________________________________________
-Lage und gehobene Wohngegend in
-Umfeld Grün- oder Ruhelage 20 Punkte
-gehobene Wohngegend 10 Punkte ___ Punkte
-übriges Umfeld 0 Punkte
-____________________________________________________________________
-Wohnräume Wohnzimmer Anzahl: ___ ___ m²
-Speisezimmer Anzahl: ___ ___ m²
-Schlafzimmer Anzahl: ___ ___ m²
-Kinderzimmer Anzahl: ___ ___ m²
-___________zimmer Anzahl: ___ _ _ m²
-Küche Anzahl: ___ ___ m²
-Bad/Dusche/WC Anzahl: ___ ___ m²
-Vorraum/Gang Anzahl: ___ ___ m²
-Hobby-/Bastelraum Anzahl: ___ ___ m²
-___________raum Anzahl: ___ __ _ m²
-je m² 1 Punkt, für insgesamt m² Punkte
-____________________________________________________________________
-Zusatzräume Balkon Anzahl: ___ ___ m²
-Terrasse Anzahl: ___ m²
-Stiegenhaus im
-Wohnbereich Anzahl: __ ___ m²
-Dachboden Anzahl: ___ ___ m²
-Keller Anzahl: ___ ___ m²
-Waschküche Anzahl: ___ ___ m²
-Trockenraum Anzahl: ___ ___ m²
-Heizungraum Anzahl: ___ ___ m²
-__________________ Anzahl: ___ _ __ m²
-je volle 5 m² 1 Punkt, für
-insgesamt ___ m² ___ Punkte
-Abstellraum
-(insgesamt m²) Anzahl: je 1 Punkt Punkte
-____________________________________________________________________
-Ausstattung gehoben nach lokalem
-und Standard 20 Punkte
-Innenausbau gut nach lokalem Standard 10 Punkte ___ Punkte
-ortsüblicher lokaler Standard 0 Punkte
-____________________________________________________________________
-PKW-
-Einstellung für den zweiten und jeden weiteren mit
-der Wohnung untrennbar verbundenen
-Garageneinstellplatz,
-geheizt Anzahl: __ x 20 Punkte ___ Punkte
-Garageneinstellplatz,
-ungeheizt Anzahl: __ x 16 Punkte ___ Punkte
-PKW-Abstellplatz,
-überdacht Anzahl: __ x 10 Punkte ___ Punkte
-PKW-Abstellplatz,
-nicht überdacht Anzahl: __ x 8 Punkte ___ Punkte
-____________________________________________________________________
-zusätzlicher
-Komfort (bei bloßem Mitbenützungsrecht nur zu
-25% zu bewerten)
-Garten ___ m² je volle 50 m² 1 Punkt ___ Punkte
-Schwimmbad ___ m² je volle 3 m² 1 Punkt ___ Punkte
-Sauna 5 Punkte___ Punkte
-Fitnessraum 5 Punkte___ Punkte
-Tennisplatz 10 Punkte___ Punkte
-____________________________________________________________________
-Sicher- Loge 5 Punkte___ Punkte
-heits- Alarmanlage 5 Punkte___ Punkte
-ein- Bewachungsdienst/Wächter 10 Punkte Punkte
-richtungen
-____________________________________________________________________
-___ Punkte
-____________
-3. Mietpreis
-Weiters hat die Höhe des Mietpreises für eine Wohnung dem Mietpreisniveau am ausländischen Dienstund
-Wohnort des Beamten angemessen zu sein. Diese preisliche Angemessenheit hat der Beamte
+| Beschreibung | Bewertung |
+| Art | Einfamilienhaus/Penthouse | 10 Punkte | __ Punkte |
+| Reihenhaus/Zweifamilienhaus | 5 Punkte |
+| Wohnung/Mehrfamilienhaus | 0 Punkte |
+| Lage und Umfeld | gehobene Wohngegend in Grün- oder Ruhelage | 20 Punkte |
+| gehobene Wohngegend | 10 Punkte | ___ Punkte |
+| übriges Umfeld | 0 Punkte |
+| Wohnräume | Wohnzimmer | Anzahl: ___ | ___ m² |
+| Speisezimmer | Anzahl: ___ | ___ m² |
+| Schlafzimmer | Anzahl: ___ | ___ m² |
+| Kinderzimmer | Anzahl: ___ | ___ m² |
+| ___________zimmer | Anzahl: ___ | _ | _ m² |
+| Küche | Anzahl: ___ | ___ m² |
+| Bad/Dusche/WC | Anzahl: ___ | ___ m² |
+| Vorraum/Gang | Anzahl: ___ | ___ m² |
+| Hobby-/Bastelraum | Anzahl: ___ | ___ m² |
+| ___________raum | Anzahl: ___ | __ | _ m² |
+| je m² 1 Punkt, für insgesamt | m² | ___ Punkte |
+| Zusatzräume | Balkon | Anzahl: ___ | ___ m² |
+| Terrasse | Anzahl: ___ | m² |
+| Stiegenhaus im Wohnbereich | Anzahl: __ | ___ m² |
+| Dachboden | Anzahl: ___ | ___ m² |
+| Keller | Anzahl: ___ | ___ m² |
+| Waschküche | Anzahl: ___ | ___ m² |
+| Trockenraum | Anzahl: ___ | ___ m² |
+| Heizungraum | Anzahl: ___ | ___ m² |
+| __________________ | Anzahl: ___ | _ | __ m² |
+| je volle 5 m² 1 Punkt, für insgesamt | ___ m² | ___ Punkte |
+| Abstellraum (insgesamt m²) | Anzahl: | je 1 Punkt | ___ Punkte |
+| Ausstattung und Innenausbau | gehoben nach lokalem Standard | 20 Punkte |
+| gut nach lokalem Standard | 10 Punkte | ___ Punkte |
+| ortsüblicher lokaler Standard | 0 Punkte |
+| PKW-Einstellung | für den zweiten und jeden weiteren mit der Wohnung untrennbar verbundenen |
+| Garageneinstellplatz, geheizt | Anzahl: __ | x 20 Punkte | ___ Punkte |
+| Garageneinstellplatz, ungeheizt | Anzahl: __ | x 16 Punkte | ___ Punkte |
+| PKW-Abstellplatz, überdacht | Anzahl: __ | x 10 Punkte | ___ Punkte |
+| PKW-Abstellplatz, nicht überdacht | Anzahl: __ | x 8 Punkte | ___ Punkte |
+| zusätzlicher Komfort | (bei bloßem Mitbenützungsrecht nur zu 25% zu bewerten) |
+| Garten | ___ m² | je volle 50 m² | 1 Punkt | ___ Punkte |
+| Schwimmbad | ___ m² | je volle 3 m² | 1 Punkt | ___ Punkte |
+| Sauna | 5 Punkte | ___ Punkte |
+| Fitnessraum | 5 Punkte | ___ Punkte |
+| Tennisplatz | 10 Punkte | ___ Punkte |
+| Sicherheits-einrichtungen | Loge | 5 Punkte | ___ Punkte |
+| Alarmanlage | 5 Punkte | ___ Punkte |
+| Bewachungsdienst/Wächter | 10 Punkte | ___ Punkte |
+| ___ Punkte |
+**3. Mietpreis**
+Weiters hat die Höhe des Mietpreises für eine Wohnung dem Mietpreisniveau am ausländischen Dienst- und Wohnort des Beamten angemessen zu sein. Diese preisliche Angemessenheit hat der Beamte
 - - vor Ort von der für seinen ausländischen Wohnort zuständigen österreichischen Vertretungsbehörde bescheinigen zu lassen oder
-- - durch Vorlage detaillierter Angaben über zumindest drei weitere besichtigte, gleich geeignete Vergleichswohungen glaubhaft zu machen.
-Soweit die Dienstbehörde über ausreichende und verlässliche Daten über den Wohnungsmarkt am jeweiligen ausländischen Dienstort des Beamten verfügt, welche sie in die Lage versetzen, die preisliche Angemessenheit einer Wohnung selbst zu beurteilen, kann im Einzelfall von der Beibringung von Angaben über Vergleichswohungen abgesehen werden.
+- - durch Vorlage detaillierter Angaben über zumindest drei weitere besichtigte, gleich geeignete Vergleichswohnungen glaubhaft zu machen.
+Soweit die Dienstbehörde über ausreichende und verlässliche Daten über den Wohnungsmarkt am jeweiligen ausländischen Dienstort des Beamten verfügt, welche sie in die Lage versetzen, die preisliche Angemessenheit einer Wohnung selbst zu beurteilen, kann im Einzelfall von der Beibringung von Angaben über Vergleichswohnungen abgesehen werden.
 Erweisen sich Mietkosten als überhöht, sind diese bei der Bemessung des Wohnkostenzuschusses nur in jener Höhe als anspruchsbegründende Kosten zu berücksichtigen, in der sie im Falle der Anmietung einer gleich geeigneten, jedoch preisangemessenen Vergleichswohnung entstanden wären.
-  - 4. Bemessung des Wohnkostenzuschusses
+**4. Bemessung des Wohnkostenzuschusses**
 Die Bewertungspunktesumme ist der Vorgabepunktesumme gegenüberzustellen.
 Liegt die Bewertungspunktesumme innerhalb der Vorgabepunktesumme, ist der Wohnkostenzuschuss in voller Höhe der anspruchsbegründenden Wohnkosten zu bemessen.
 Andernfalls ist der Wohnkostenzuschuss nur in jener verhältnismäßig reduzierten Höhe zu bemessen, die dem Verhältnis entspricht, um das die Bewertungspunktesumme die Vorgabepunktesumme überschreitet.
