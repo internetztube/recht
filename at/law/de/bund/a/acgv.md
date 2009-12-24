@@ -42,7 +42,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40095260","since":"2008-01-30","amended_by":"BGBl. II Nr. 35/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40114127","since":"2009-12-24","amended_by":"BGBl. II Nr. 489/2009"} -->
 
 **Schlußbestimmungen**
 § 6. (1) Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
@@ -51,6 +51,7 @@ language_status: "official"
 (4) Die Tarifposten 2 lit. b, 4, 5a, 8 lit. c und d, 9 lit. c, 16, 26, 26a, 28 lit. m, 29 lit. m, 30, 30a, 44, 45, 48 und 50, jeweils in der Fassung der Verordnung BGBl. II Nr. 46/2004, treten mit 1. Februar 2004 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 46/2004 anzuwenden.
 (5) Die Tarifposten 1 und 14 treten mit Ablauf des 31. Jänner 2004 außer Kraft.
 (6) § 3 Abs. 2, § 4 und der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 35/2008 treten mit dem der Kundmachung folgenden Tag in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 35/2008 anzuwenden.
+(7) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 489/2009 tritt mit 1. Jänner 2010 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 489/2009 anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12082070","since":"1994-01-01"} -->
