@@ -23,27 +23,27 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 480/2008)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103141","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40113810","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb, Besitz und Abgabe**
-§2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtgift ist, sofern die §§6, 7 oder 10a nicht anderes bestimmen, und unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen, nur nach Maßgabe einer Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend und nur in der von dieser bewilligten Höchstmenge gestattet.
-(2) Bewilligungen gemäß Abs.1 dürfen, soweit Abs.3 nicht anderes bestimmt, nur Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß §94 Z32 der Gewerbeordnung1994, und jeweils nur im notwendigen Umfang unter Festsetzung einer Höchstmenge, erteilt werden. Zum Großhandel mit Arzneimitteln Berechtigten darf eine solche Bewilligung nur erteilt werden, wenn sie ein Detailgeschäft überhaupt nicht oder doch räumlich vollkommen getrennt führen.
-(3) Bewilligungen zur Erzeugung, Verarbeitung, zum Erwerb und Besitz von Suchtgiften des Anhanges IV dieser Verordnung können unbeschadet des Abs.2 auch Personen erteilt werden, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind, sofern hiefür ein solches Suchtgift benötigt wird (§6 Abs.5 Suchtmittelgesetz).
-(4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs.2 oder 3 ist beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis 30.September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
+§ 2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtgift ist, sofern die §§ 6, 7 oder 10a nicht anderes bestimmen, und unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen, nur nach Maßgabe einer Bewilligung des Bundesministers für Gesundheit und nur in der von dieser bewilligten Höchstmenge gestattet.
+(2) Bewilligungen gemäß Abs. 1 dürfen, soweit Abs. 3 nicht anderes bestimmt, nur Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994, und jeweils nur im notwendigen Umfang unter Festsetzung einer Höchstmenge, erteilt werden. Zum Großhandel mit Arzneimitteln Berechtigten darf eine solche Bewilligung nur erteilt werden, wenn sie ein Detailgeschäft überhaupt nicht oder doch räumlich vollkommen getrennt führen.
+(3) Bewilligungen zur Erzeugung, Verarbeitung, zum Erwerb und Besitz von Suchtgiften des Anhanges IV dieser Verordnung können unbeschadet des Abs. 2 auch Personen erteilt werden, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind, sofern hiefür ein solches Suchtgift benötigt wird (§ 6 Abs. 5 Suchtmittelgesetz).
+(4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs. 2 oder 3 ist beim Bundesministerium für Gesundheit mit dem hiefür aufgelegten Formblatt bis 30. September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
 - 1. die Firma sowie die Anschrift des Antragstellers;
 - 2. den Nachweis der gewerberechtlichen Berechtigung, auf Grund derer der Antragsteller seine Tätigkeit ausübt;
-- 2a. bei Anträgen gemäß Abs.2 den Nachweis einer gültigen Bewilligung gemäß §63 Abs.1 des Arzneimittelgesetzes (BGBl. Nr.185/1983);
-- 2b. jenes Suchtgift bzw. eine Auflistung jener Suchtgifte, für das bzw. die um Bewilligung eingekommen wird, einschließlich der voraussichtlich im betreffenden Kalenderjahr jeweils benötigten Höchstmenge sowie des Zwecks (der Zwecke) gemäß Abs.2 oder 3, für den (die) das Suchtgift benötigt wird;
-- 3. die Benennung eines Verantwortlichen im Sinne des §9 Verwaltungsstrafgesetz1991;
+- 2a. bei Anträgen gemäß Abs. 2 den Nachweis einer gültigen Bewilligung gemäß § 63 Abs. 1 des Arzneimittelgesetzes (BGBl. Nr. 185/1983), sofern Arzneimittel hergestellt, kontrolliert oder in Verkehr gebracht werden;
+- 2b. jenes Suchtgift bzw. eine Auflistung jener Suchtgifte, für das bzw. die um Bewilligung eingekommen wird, einschließlich der voraussichtlich im betreffenden Kalenderjahr jeweils benötigten Höchstmenge sowie des Zwecks (der Zwecke) gemäß Abs. 2 oder 3, für den (die) das Suchtgift benötigt wird;
+- 3. die Benennung eines Verantwortlichen im Sinne des § 9 Verwaltungsstrafgesetz 1991;
 - 4. die Art und den Verwendungszweck der Suchtgifte sowie eine schätzungsweise Zusammenstellung jener Suchtgifte, deren Einfuhr oder Erzeugung im folgenden Kalenderjahr beabsichtigt ist;
 - 5. bei Erzeugung, Verarbeitung oder Umwandlung von Suchtgift eine kurze Beschreibung der Arbeitsvorgänge und die Nennung der Ausgangsstoffe und Endprodukte;
 - 6. eine Beschreibung des Standortes des Betriebes und der Lagerstätte(n) einschließlich der Sicherungsmaßnahmen gegen unbefugte Entnahme von Suchtgift.
-(5) Der Vorrat an Rohstoffen darf in der Regel die für die Erzeugung im folgenden Halbjahr erforderliche Menge nicht übersteigen. Der Bundesminister für Arbeit, Gesundheit und Soziales kann erforderlichenfalls die Einschränkung der Erzeugung verfügen. Der Unternehmer hat die Einstellung der Erzeugung, Verarbeitung oder Umwandlung von Suchtgift dem Bundesministerium für Arbeit, Gesundheit und Soziales unverzüglich anzuzeigen.
+(5) Der Vorrat an Rohstoffen darf in der Regel die für die Erzeugung im folgenden Halbjahr erforderliche Menge nicht übersteigen. Der Bundesminister für Gesundheit kann erforderlichenfalls die Einschränkung der Erzeugung verfügen. Der Unternehmer hat die Einstellung der Erzeugung, Verarbeitung oder Umwandlung von Suchtgift dem Bundesministerium für Gesundheit unverzüglich anzuzeigen.
 (6) Die Bewilligung wird jeweils bis zum Ende des nächstfolgenden Kalenderjahres erteilt.
 (7) Die Bewilligung ist zu versagen, wenn
 - 1. kein Bedarf für ein Suchtgift gegeben ist,
-- 2. ein Verantwortlicher (Abs.4 Z3) nicht benannt ist oder
-- 3. Tatsachen vorliegen, aus denen sich begründete Bedenken ergeben, daß der Verantwortliche seine Aufabe (Anm.: richtig: Aufgabe) nicht uneingeschränkt erfüllen kann, oder
+- 2. ein Verantwortlicher (Abs. 4 Z 3) nicht benannt ist oder
+- 3. Tatsachen vorliegen, aus denen sich begründete Bedenken ergeben, dass der Verantwortliche seine Aufgabe nicht uneingeschränkt erfüllen kann, oder
 - 4. Tatsachen vorliegen, aus denen sich sonstige erhebliche Bedenken hinsichtlich der Zuverlässigkeit des Verantwortlichen, des Antragstellers, seines gesetzlichen Vertreters oder bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten ergeben, oder
 - 5. keine ausreichenden Sicherungen gegen unbefugte Entnahmen von Suchtgiften vorhanden sind oder
 - 6. die Sicherheit oder Kontrolle des Verkehrs oder der Gebarung mit Suchtgift aus anderen als den in den Ziffern 1 bis 5 genannten Gründen nicht gewährleistet ist.
@@ -59,9 +59,9 @@ erteilt werden.
 (2) Die Bewilligung ist jedenfalls zu widerrufen, wenn die Voraussetzungen für ihre Erteilung schon ursprünglich nicht vorgelegen oder weggefallen sind oder wenn die hinsichtlich des Verkehrs und der Gebarung mit Suchtgift bestehenden Vorschriften nicht befolgt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12141420","since":"1998-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40113811","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§4. Personen, denen eine Bewilligung gemäß §2 erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales jede Änderung der im §2 Abs.4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der Suchtgifte, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person oder in der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
+§ 4. Personen, denen eine Bewilligung gemäß § 2 erteilt worden ist, haben dem Bundesministerium für Gesundheit jede Änderung der im § 2 Abs. 4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der Suchtgifte, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person oder in der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40103142","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -70,28 +70,28 @@ erteilt werden.
 (2) Den im § 2 Abs. 3 Genannten ist die Inverkehrsetzung von Suchtgift oder der unter Verwendung von Suchtgift hergestellten Erzeugnisse, sofern eine Rückgewinnung von Suchtgift durch leicht anwendbare Mittel möglich ist, nicht gestattet (§ 6 Abs. 7 Suchtmittelgesetz).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141422","since":"1998-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40113812","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§6. (1) Wissenschaftlichen Instituten oder öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalten ist die Erzeugung und Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtgift gestattet, sofern sie über eine Bestätigung der Aufsichtsbehörde verfügen, daß sie das Suchtgift zur Erfüllung ihrer Aufgabe benötigen; eine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales ist nicht erforderlich.
-(2) Die Abgabe von Suchtgift an solche Institute oder Anstalten darf nur gegen Vorweisung der im Abs.1 genannten aufsichtsbehördlichen Bestätigung erfolgen. Die Bestätigung ist bei Universitätsinstituten vom Rektor, bei sonstigen öffentlichen wissenschaftlichen Instituten oder bei öffentlichen Anstalten von der mit der Aufsicht hierüber betrauten Behörde auszustellen. Über die Ausstellung oder Versagung der Bestätigung an private wissenschaftliche Institute entscheidet die Bezirksverwaltungsbehörde.
-(3) Die im Abs.2 vorgesehenen Bestätigungen werden einem wissenschaftlichen Institut oder einer öffentlichen Anstalt für den fortlaufenden Bezug auf unbestimmte Dauer dahingehend ausgestellt, daß es (sie) bestimmter oder sämtlicher Suchtgifte zur Erfüllung seiner (ihrer) Aufgaben bedarf. Die Bestätigung ist von der Behörde, die sie ausgestellt hat, einzuziehen, wenn das Institut aufgelassen wird oder die Notwendigkeit des Bezuges entfällt.
+§ 6. (1) Wissenschaftlichen Instituten oder öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalten ist die Erzeugung und Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtgift gestattet, sofern sie über eine Bestätigung der Aufsichtsbehörde verfügen, daß sie das Suchtgift zur Erfüllung ihrer Aufgabe benötigen; eine Bewilligung des Bundesministers für Gesundheit ist nicht erforderlich.
+(2) Die Abgabe von Suchtgift an solche Institute oder Anstalten darf nur gegen Vorweisung der im Abs. 1 genannten aufsichtsbehördlichen Bestätigung erfolgen. Die Bestätigung ist bei Universitätsinstituten vom Rektor, bei sonstigen öffentlichen wissenschaftlichen Instituten oder bei öffentlichen Anstalten von der mit der Aufsicht hierüber betrauten Behörde auszustellen. Über die Ausstellung oder Versagung der Bestätigung an private wissenschaftliche Institute entscheidet die Bezirksverwaltungsbehörde.
+(3) Die im Abs. 2 vorgesehenen Bestätigungen werden einem wissenschaftlichen Institut oder einer öffentlichen Anstalt für den fortlaufenden Bezug auf unbestimmte Dauer dahingehend ausgestellt, daß es (sie) bestimmter oder sämtlicher Suchtgifte zur Erfüllung seiner (ihrer) Aufgaben bedarf. Die Bestätigung ist von der Behörde, die sie ausgestellt hat, einzuziehen, wenn das Institut aufgelassen wird oder die Notwendigkeit des Bezuges entfällt.
 (4) In der Bestätigung ist die zum Empfang des Suchtgiftes bevollmächtigte Person, das ist der Leiter oder ein von ihm beauftragter Angestellter des Institutes, zu bezeichnen. Der Bevollmächtigte hat der abgebenden Unternehmung mittels Empfangsbestätigung (Gegenschein) die Abgabe des bezogenen Suchtgiftes jeweils zu bestätigen. Bedient sich der Bevollmächtigte zur Abholung oder Übernahme einer Mittelsperson, so ist das Suchtgift nur auf Grund eines vom Bevollmächtigten unterfertigten Bestellscheines auszufolgen, der von der Mittelsperson an Stelle der Empfangsbestätigung abzugeben ist. Die Zusendung von Suchtgift im Bahn-, Post-, Schiffahrts- und Luftverkehr hat an das Institut oder die Anstalt zu Handen des Bevollmächtigten zu erfolgen; in diesem Falle ersetzen die Belege über die Absendung die Empfangsbestätigung.
-(5) Die für die Ausstellung der Bestätigung gemäß Abs.2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit Suchtgift zu überwachen und dem Bundesministerium für Arbeit, Gesundheit und Soziales auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Arbeit, Gesundheit und Soziales von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs.1 in Kenntnis zu setzen.
+(5) Die für die Ausstellung der Bestätigung gemäß Abs. 2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit Suchtgift zu überwachen und dem Bundesministerium für Gesundheit auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Gesundheit von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs. 1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40103144","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40113813","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie dieses für Schulungs- und Ausbildungszwecke benötigen oder ihnen Suchtgift in Vollziehung des Suchtmittelgesetzes zukommt.
-(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie dieses für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
-(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie dieses für die notärztliche Tätigkeit benötigen.
-(3) Die Apotheken benötigen für die Verarbeitung von Suchtgift zu Arzneimitteln keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales.
-(4) Auf den Erwerb und Besitz von Suchtgift durch Ärzte, Zahnärzte, Tierärzte, Dentisten, Krankenanstalten, sonstige Einrichtungen, die über ein Arzneimitteldepot verfügen (§9 Abs.1 Suchtmittelgesetz) sowie Personen, an die es von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden ist, ist §2 Abs.1 nicht anzuwenden.
+§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für Schulungs- und Ausbildungszwecke benötigen oder ihnen Suchtgift in Vollziehung des Suchtmittelgesetzes zukommt.
+(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
+(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für die notärztliche Tätigkeit benötigen.
+(3) Die Apotheken benötigen für die Verarbeitung von Suchtgift zu Arzneimitteln keine Bewilligung des Bundesministers für Gesundheit.
+(4) Auf den Erwerb und Besitz von Suchtgift durch Ärzte, Zahnärzte, Tierärzte, Dentisten, Krankenanstalten, sonstige Einrichtungen, die über ein Arzneimitteldepot verfügen (§ 9 Abs. 1 Suchtmittelgesetz) sowie Personen, an die es von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden ist, ist § 2 Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40103146","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40113814","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Dokumentation**
-§8. (1) Erzeuger von Suchtgift einschließlich Zubereitungen aus Suchtgift sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich der Zubereitungen zu führen. Diese haben zu umfassen
+§ 8. (1) Erzeuger von Suchtgift einschließlich Zubereitungen aus Suchtgift sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich der Zubereitungen zu führen. Diese haben zu umfassen
 - 1. den Lagerbestand zu Beginn jedes Jahres,
 - 2. jeden Bezug und jede Abgabe im Inland samt Datum sowie Bezugsquelle und Abnehmer,
 - 3. jeden Bezug aus dem Ausland und jede Abgabe an das Ausland samt Datum sowie Bezugsquelle und Abnehmer,
@@ -99,13 +99,13 @@ erteilt werden.
 - 5. Angaben über Schwund oder Verarbeitungsverluste,
 - 6. die Art und Menge entsorgten Suchtgiftes,
 - 7. den Lagerbestand zum Ende jedes Jahres.
-(2) Arzneimittelgroßhändler sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich Zubereitungen aus Suchtgift zu führen. Diese haben alle Angaben gemäß Abs.1 Z1 bis 3 und 5 bis 7 zu umfassen.
-(3) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, unter Verwendung von Suchtgift berechtigt sind (§2 Abs.3), sind verpflichtet, hinsichtlich Suchtgift einschließlich Zubereitungen aus Suchtgift gesonderte Vormerkungen zu führen. Diese haben zu umfassen
-- 1. alle Angaben gemäß Abs.1 Z1 und 4 bis 7,
+(2) Arzneimittelgroßhändler sind verpflichtet, gesonderte Vormerkungen über Suchtgift einschließlich Zubereitungen aus Suchtgift zu führen. Diese haben alle Angaben gemäß Abs. 1 Z 1 bis 3 und 5 bis 7 zu umfassen.
+(3) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, unter Verwendung von Suchtgift berechtigt sind (§ 2 Abs. 3), sind verpflichtet, hinsichtlich Suchtgift einschließlich Zubereitungen aus Suchtgift gesonderte Vormerkungen zu führen. Diese haben zu umfassen
+- 1. alle Angaben gemäß Abs. 1 Z 1 und 4 bis 7,
 - 2. jeden Bezug im Inland samt Datum sowie Bezugsquelle,
 - 3. jeden Bezug aus dem Ausland samt Datum sowie Bezugsquelle.
-(4) Über die Eignung der jeweiligen Vormerkungen gemäß Abs.1 bis 3 entscheidet die Bundesministerin für Gesundheit, Familie und Jugend. Kopien der Belege über abgegebene Suchtgiftmengen sind auf Verlangen dem Bundesministerium für Gesundheit, Familie und Jugend zu übersenden.
-(5) Ärzte, Zahnärzte, Dentisten und Tierärzte, die Suchtgift bei der Ausübung ihres Berufes benötigen, die Krankenanstalten und die veterinärmedizinischen Kliniken und Anstalten, ferner die im §6 Abs.1 genannten Institute und Anstalten sowie die organisierten Notarztdienste haben über Bezug und Verwendung von Suchtgift der Anhänge I, II, IV und V dieser Verordnung derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen Auskünfte hierüber erteilen können.
+(4) Über die Eignung der jeweiligen Vormerkungen gemäß Abs. 1 bis 3 entscheidet die Bundesministerium für Gesundheit. Kopien der Belege über abgegebene Suchtgiftmengen sind auf Verlangen dem Bundesministerium für Gesundheit, Familie und Jugend zu übersenden.
+(5) Ärzte, Zahnärzte, Dentisten und Tierärzte, die Suchtgift bei der Ausübung ihres Berufes benötigen, die Krankenanstalten und die veterinärmedizinischen Kliniken und Anstalten, ferner die im § 6 Abs. 1 genannten Institute und Anstalten sowie die organisierten Notarztdienste haben über Bezug und Verwendung von Suchtgift der Anhänge I, II, IV und V dieser Verordnung derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen Auskünfte hierüber erteilen können.
 (6) Die Vormerkungen, die auch automationsunterstützt geführt werden können, sind samt Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
 
 ## § 9
@@ -115,18 +115,18 @@ erteilt werden.
 (2) Das Vormerkbuch, welches auch automationsunterstützt geführt werden kann, ist drei Jahre, gerechnet von der letzten Eintragung, aufzubewahren. Belege hiezu sind drei Jahre ab deren Eintragung aufzubewahren. § 8 Abs. 6 zweiter und dritter Satz ist sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40103149","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40113815","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Nachweisungen**
-§10. (1) Die im §2 Abs.2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31.Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen. Die im §2 Abs.3 Genannten haben bis zum 31.Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Bezug von Suchtgift sowie die Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen.
-(2) Nachweisungen gemäß Abs.1 haben folgende Angaben zu enthalten:
+§ 10. (1) Die im § 2 Abs. 2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31. Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen. Die im § 2 Abs. 3 Genannten haben bis zum 31. Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Bezug von Suchtgift sowie die Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen.
+(2) Nachweisungen gemäß Abs. 1 haben folgende Angaben zu enthalten:
 - 1. den Namen oder die Firma und den Standort;
 - 2. den Bestand an Suchtgiften;
 - 3. die Verwendung von Suchtgiften;
 - 4. Suchtgiftzugänge einschließlich der Einfuhren von Suchtgift nach Österreich und
-- 5. bei Erzeugern und Arzneimittelgroßhändlern (§2 Abs.2) auch die Suchtgiftabgänge einschließlich der Ausfuhr von Suchtgift aus Österreich.
-(3) Für die Nachweisungen sind die hiefür vom Bundesministerium für Arbeit, Gesundheit und Soziales aufgelegten Formblätter zu verwenden.
-(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit und Frauen bis längstens 10.Juni jeden Jahres die zur Berichterstattung über Suchtgifte an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
+- 5. bei Erzeugern und Arzneimittelgroßhändlern (§ 2 Abs. 2) auch die Suchtgiftabgänge einschließlich der Ausfuhr von Suchtgift aus Österreich.
+(3) Für die Nachweisungen sind die hiefür vom Bundesministerium für Gesundheit aufgelegten Formblätter zu verwenden.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über Suchtgifte an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40103151","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -227,11 +227,11 @@ erteilt werden.
 (2) Jede ärztliche, zahnärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankensanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden; von der Kennzeichnung als Suchtgiftverschreibung durch Aufkleben der Suchtgiftvignette (§ 22 Abs. 1 Z 1) kann abgesehen werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40103157","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40113816","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§21) und soweit der Arzt oder Zahnarzt zur Verordnung von Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung oder Krankenfürsorgeanstalt zu verschreiben. Andere Ärzte oder Zahnärzte sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. In jedem Fall hat der Arzt, Zahnarzt oder Tierarzt durch Aufkleben der Suchtgiftvignette (§22 Abs.1 Z1) auf der Vorderseite des Rezeptes dieses als Suchtgiftverschreibung zu kennzeichnen.
-(2) Nur im Notfall (bei Gefahr für das Leben des Patienten) ist die Verschreibung von Suchtgift ausnahmsweise auch ohne Aufkleben der Suchtgiftvignette oder, im Falle von Ärzten oder Zahnärzten mit Berechtigung zur Verordnung mit Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt, auf anderen als den im Abs.1 erster Satz genannten Rezeptformularen zulässig. Die Verschreibung ist in diesen Fällen durch den Vermerk „Notfall“ zu kennzeichnen. Die Abgabe in Notfällen darf nur in der kleinsten im Handel erhältlichen Packung erfolgen. Die Apotheke hat den verschreibenden Arzt, Zahnarzt oder Tierarzt unverzüglich nach Vorlage der Notfallverschreibung, und möglichst vor der Abgabe des Suchtgiftes, über die Abgabe zu informieren. Dieser ist verpflichtet, unverzüglich die Verschreibung auf einer mit einer Suchtgiftvignette versehenen Suchtgift-Einzelverschreibung der Apotheke nachzureichen, die die Abgabe vorgenommen hat. Eine Ablichtung der Notfallverschreibung ist, sofern es sich um eine Substitutionsverschreibung handelt, von der abgebenden Apotheke unmittelbar nach Abgabe des Arzneimittels, längstens jedoch vor Ablauf des der Abgabe folgenden Werktages, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden; als Übersendung gilt auch die Übermittlung in elektronischer Form, wenn sichergestellt ist, dass die übermittelte Notfallverschreibung ausschließlich auf einem Empfangsgerät der betreffenden Behörde einlangt. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des §9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist stattdessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
-(3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt, Zahnarzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Alphanummerierung der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im §19 Abs.1 Z1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
+§ 18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§ 21) und soweit der Arzt oder Zahnarzt zur Verordnung von Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung oder Krankenfürsorgeanstalt zu verschreiben. Andere Ärzte oder Zahnärzte sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. In jedem Fall hat der Arzt, Zahnarzt oder Tierarzt durch Aufkleben der Suchtgiftvignette (§ 22 Abs. 1 Z 1) auf der Vorderseite des Rezeptes dieses als Suchtgiftverschreibung zu kennzeichnen.
+(2) Nur im Notfall (bei Gefahr für das Leben des Patienten) ist die Verschreibung von Suchtgift ausnahmsweise auch ohne Aufkleben der Suchtgiftvignette oder, im Falle von Ärzten oder Zahnärzten mit Berechtigung zur Verordnung von Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt, auf anderen als den im Abs. 1 erster Satz genannten Rezeptformularen zulässig. Die Verschreibung ist in diesen Fällen durch den Vermerk „Notfall“ zu kennzeichnen. Die Abgabe in Notfällen darf nur in der kleinsten im Handel erhältlichen Packung erfolgen. Eine Ablichtung der Notfallverschreibung ist, sofern es sich um eine Substitutionsverschreibung handelt, von der abgebenden Apotheke unmittelbar nach Abgabe des Arzneimittels, längstens jedoch vor Ablauf des der Abgabe folgenden Werktages, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden; als Übersendung gilt auch die Übermittlung in elektronischer Form, wenn sichergestellt ist, dass die übermittelte Notfallverschreibung ausschließlich auf einem Empfangsgerät der betreffenden Behörde einlangt. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des § 9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist stattdessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
+(3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt, Zahnarzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Alphanummerierung der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40103158","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -268,53 +268,53 @@ so darf der Apotheker diese nach eingeholter Weisung des Arztes oder, in den Fä
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40098449","since":"2008-05-21","amended_by":"BGBl. II Nr. 166/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40113817","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im §14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem Formblatt für die Substitutionsverschreibung (§22 Abs.1 Z2) zu erfolgen, das durch
+§ 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem Formblatt für die Substitutionsverschreibung (§ 22 Abs. 1 Z 2) zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
 - 2. Aufkleben der Suchtgiftvignette auf der Vorderseite des Formblattes
 als Substitutions-Dauerverschreibung zu kennzeichnen ist. Der Arzt hat den Beginn der Geltungsdauer, für den ein vor Ablauf des nächstfolgenden Monats liegender Tag vorzusehen ist, auf der Substitutions-Dauerverschreibung zu vermerken.
-(2) Die Verschreibungsvorschriften des §19 gelten auch für die Substitutions-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
+(2) Die Verschreibungsvorschriften des § 19 gelten auch für die Substitutions-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
 (3) Die Substitutions-Dauerverschreibung ist bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Nach Ablauf der Geltungsdauer ist die Verschreibung vom Apotheker oder hausapothekenführenden Arzt einzubehalten, soweit dies zu Verrechnungszwecken mit der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt erforderlich ist.
-(4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen nur in begründeten Ausnahmefällen ausgestellt werden. Die Verschreibung hat, soweit Abs.5 nicht anderes bestimmt, auf dem Formblatt für die Substitutionsverschreibung (§22 Abs.1 Z2) zu erfolgen, das durch
+(4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen nur in begründeten Ausnahmefällen ausgestellt werden. Die Verschreibung hat, soweit Abs. 5 nicht anderes bestimmt, auf dem Formblatt für die Substitutionsverschreibung (§ 22 Abs. 1 Z 2) zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Einzelverschreibung“ sowie
 - 2. Aufkleben der Suchtgiftvignette auf der Vorderseite des Formblattes
 als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (5) Wahlweise kann von Ärzten, die zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers oder einer Krankenfürsorgeanstalt berechtigt sind, für Einzelverschreibungen im Rahmen der Substitutionsbehandlung an Stelle des Formblattes für die Substitutionsverschreibung auch das Rezeptformular der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt verwendet werden. In diesem Fall hat die Verschreibung als Überschrift die Kennzeichnung „zur Substitutionsbehandlung“ zu enthalten; sie ist ferner durch Aufbringen der Suchtgiftvignette auf der Vorderseite des Formblattes als Suchtgiftverschreibung zu kennzeichnen.
-(6) Der Arzt hat auf der Substitutions-Einzelverschreibung (Abs.4 und 5) eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung anzubringen. Er darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen.
-(7) Eine Ablichtung der Substitutions-Einzelverschreibung ist von der Apotheke unmittelbar nach Abgabe des Substitutionsmittels, längstens am darauf folgenden Werktag, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden. Stellt der Amtsarzt fest, dass die Einzelverschreibung mit den Verschreibungsvorschriften des Abs.6 nicht im Einklang steht, so hat er eine Ablichtung dieser Verschreibung dem Bundesministerium für Gesundheit und Frauen zu übersenden.
-(8) Die Verordnung des Substitutionsmittels ist vom verschreibenden Arzt, die Vidierung der Substitutions-Dauerverschreibung vom Amtsarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im §19 Abs.1 Z1 bis 6 angeführten Angaben und den Abgabemodus zu enthalten. Bei Substitutions-Dauerverschreibungen ist ferner der Beginn und das Ende der Geltungsdauer zu dokumentieren, bei Substitutions-Einzelverschreibungen die die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung sowie die Anzahl der Tage, für die das Substitutionsmittel verordnet wurde. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
+(6) Der Arzt hat auf der Substitutions-Einzelverschreibung (Abs. 4 und 5) eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung anzubringen. Er darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen.
+(7) Eine Ablichtung der Substitutions-Einzelverschreibung ist von der Apotheke unmittelbar nach Abgabe des Substitutionsmittels, längstens am darauf folgenden Werktag, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden. Stellt der Amtsarzt fest, dass die Einzelverschreibung mit den Verschreibungsvorschriften des Abs. 6 nicht im Einklang steht, so hat er eine Ablichtung dieser Verschreibung dem Bundesministerium für Gesundheit zu übersenden.
+(8) Die Verordnung des Substitutionsmittels ist vom verschreibenden Arzt, die Vidierung der Substitutions-Dauerverschreibung vom Amtsarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben und den Abgabemodus zu enthalten. Bei Substitutions-Dauerverschreibungen ist ferner der Beginn und das Ende der Geltungsdauer zu dokumentieren, bei Substitutions-Einzelverschreibungen die die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung sowie die Anzahl der Tage, für die das Substitutionsmittel verordnet wurde. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40103159","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40113818","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§22. (1) Das Bundesministerium für Gesundheit, Familie und Jugend hat für Zwecke der Verschreibung von Suchtgift in der Österreichischen Staatsdruckerei
+§ 22. (1) Das Bundesministerium für Gesundheit hat für Zwecke der Verschreibung von Suchtgift in der Österreichischen Staatsdruckerei
 - 1. Suchtgiftvignetten sowie
 - 2. Formblätter für die Substitutionsverschreibung
 aufzulegen. Die Suchtgiftvignetten sind jeweils in fortlaufender Alphanummerierung aufzulegen und mit einem die fortlaufende Alphanummerierung wiedergebenden Strichcode zu versehen.
-(2) Die im Abs.1 genannten Vignetten und Formblätter sind, außer in Fällen begründeten Verdachts des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte, Zahnärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung als Einschreibsendung zuzusenden. Die örtliche Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort des Arztes, Zahnarztes oder Tierarztes bzw. dem Sitz der Krankenanstalt, bei Wohnsitzärzten und Wohnsitzzahnärzten nach ihrem Wohnsitz.
-(3) Die Suchgiftvignetten sind diebstahlsicher aufzubewahren. Ein etwaiger Verlust oder Diebstahl von Suchgiftvignetten ist unbeschadet einer Anzeige bei der Sicherheitsbehörde vom Arzt, Zahnarzt oder Tierarzt oder von der Krankenanstalt unter Anführung der betreffenden Alphanummernfolge dem Bundesministerium für Gesundheit, Familie und Jugend unverzüglich bekannt zu geben. Eine Kopie der bei der Sicherheitsbehörde erstatteten Anzeige ist der Bekanntgabe anzuschließen.
+(2) Die im Abs. 1 genannten Vignetten und Formblätter sind, außer in Fällen begründeten Verdachts des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte, Zahnärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung als Einschreibsendung zuzusenden. Die örtliche Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort des Arztes, Zahnarztes oder Tierarztes bzw. dem Sitz der Krankenanstalt, bei Wohnsitzärzten und Wohnsitzzahnärzten nach ihrem Wohnsitz.
+(3) Die Suchgiftvignetten sind diebstahlsicher aufzubewahren. Ein etwaiger Verlust oder Diebstahl von Suchgiftvignetten ist unbeschadet einer Anzeige bei der Sicherheitsbehörde vom Arzt, Zahnarzt oder Tierarzt oder von der Krankenanstalt unter Anführung der betreffenden Alphanummernfolge dem Bundesministerium für Gesundheit unverzüglich bekannt zu geben. Eine Kopie der bei der Sicherheitsbehörde erstatteten Anzeige ist der Bekanntgabe anzuschließen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12141439","since":"1998-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40113819","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§23. (1) Die Abgabe eines suchtgifthaltigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften der §§18 bis 22 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
-(2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von Suchtgift unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales mitzuteilen.
+§ 23. (1) Die Abgabe eines suchtgifthaltigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften der §§ 18 bis 22 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
+(2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von Suchtgift unverzüglich dem Bundesministerium für Gesundheit mitzuteilen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40085083","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23a","id":"NOR40113820","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Substitutionsbehandlung**
-§23a. (1) Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung von opioidabhängigen Personen mit oral zu verabreichenden opioidhaltigen Arzneimitteln als Ersatz für missbräuchlich zugeführte Opioide mit dem Ziel,
+§ 23a. (1) Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung von opioidabhängigen Personen mit oral zu verabreichenden opioidhaltigen Arzneimitteln als Ersatz für missbräuchlich zugeführte Opioide mit dem Ziel,
 - 1. das Risikoverhalten des Abhängigen zu reduzieren und sein Leben in gesundheitlicher und sozialer Hinsicht zu stabilisieren und zu bessern,
 - 2. die Abstinenz von Suchtmitteln schrittweise wiederherzustellen,
 - 3. die Behandlung einer neben der Opioidabhängigkeit bestehenden schweren Erkrankung zu unterstützen oder
 - 4. die Risiken einer Opioidabhängigkeit während einer Schwangerschaft oder unmittelbar nach der Geburt zu verringern.
 (2) Die Substitutionsbehandlung kann als Überbrückungs-, Reduktions- oder Erhaltungstherapie zum Einsatz kommen.
-(3) Wenn es aus Gründen der Qualitätssicherung der Behandlung oder der Behandlungssicherheit erforderlich ist, hat die Bundesministerin für Gesundheit und Frauen unter Bedachtnahme auf den Stand der medizinischen Wissenschaft und ärztlichen Erfahrung nähere Leitlinien zur Durchführung der Substitutionsbehandlung zu erlassen.
+(3) Wenn es aus Gründen der Qualitätssicherung der Behandlung oder der Behandlungssicherheit erforderlich ist, hat der Bundesminister für Gesundheit unter Bedachtnahme auf den Stand der medizinischen Wissenschaft und ärztlichen Erfahrung nähere Leitlinien zur Durchführung der Substitutionsbehandlung zu erlassen.
 (4) Die Beurteilung des Vorliegens einer Indikation zur Substitutionsbehandlung ist auf Grundlage umfassender diagnostischer Abklärung nach Maßgabe der medizinischen Wissenschaft und Erfahrung sowie unter Bedachtnahme auf das Behandlungsziel, auf allfällige unmittelbar abstinenzorientierte Behandlungsalternativen sowie auf allfällige im konkreten Einzelfall mit der Verschreibung suchtgifthaltiger Arzneimittel verbundene Sicherheitsrisiken vorzunehmen.
-(5) Bei kürzer als zwei Jahre bestehender Opioidabhängigkeit sowie bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist die Indikation zur Substitutionsbehandlung in der für diese Altersgruppe besonders gebotenen Sorgfalt zu stellen und die Indikation für eine Abstinenzbehandlung besonders sorgfältig zu prüfen. Bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist vom Arzt, wenn ihm dies zur Abklärung allfälliger Behandlungsalternativen geboten erscheint, bei Indikationsstellung die Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution, BGBl.II Nr.449/2006, zur Durchführung der Substitutionsbehandlung qualifizierten Facharztes für Psychiatrie einzuholen. Soweit dies nicht möglich ist, ist der Patient dem Arzt einer geeigneten Einrichtung oder Vereinigung gemäß §15 des Suchtmittelgesetzes zuzuführen; dieser hat auf die Einholung der psychiatrischen Fachmeinung hinzuwirken.
-(6) Bei Personen, die das 18. Lebensjahr noch nicht vollendet haben, ist in jedem Fall bei Indikationsstellung die Einholung der Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution zur Durchführung der Substitutionsbehandlung qualifizierten Facharztes für Psychiatrie einzuholen. Bei dieser Altersgruppe dürfen Arzneispezialitäten, die retardiertes Morphin enthalten, nur verordnet werden, sofern nur dadurch weitere abhängigkeitsbedingte Schäden hintan gehalten werden können.
+(5) Bei kürzer als zwei Jahre bestehender Opioidabhängigkeit sowie bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist die Indikation zur Substitutionsbehandlung in der für diese Altersgruppe besonders gebotenen Sorgfalt zu stellen und die Indikation für eine Abstinenzbehandlung besonders sorgfältig zu prüfen. Bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist vom Arzt, wenn ihm dies zur Abklärung allfälliger Behandlungsalternativen geboten erscheint, im Verlauf der diagnostischen Abklärung die Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution, BGBl. II Nr. 449/2006, zur Indikationsstellung und Einstellung von Patienten auf ein Substitutionsmittel qualifizierten, auf dem Gebiet der Kinder- und Jugend(neuro)psychiatrie oder Psychiatrie berechtigten Facharztes einzuholen. Soweit dies nicht möglich ist, ist der Patient dem Arzt einer geeigneten Einrichtung oder Vereinigung gemäß § 15 des Suchtmittelgesetzes zuzuführen; dieser hat auf die Einholung der psychiatrischen Fachmeinung hinzuwirken.
+(6) Bei Personen, die das 18. Lebensjahr noch nicht vollendet haben, ist in jedem Fall im Verlauf der Indikationsstellung die Einholung der Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution, BGBl. II Nr. 449/2006, zur Indikationsstellung und Einstellung von Patienten auf ein Substitutionsmittel qualifizierten, auf dem Gebiet der Kinder- und Jugend(neuro)psychiatrie oder Psychiatrie berechtigten Facharztes einzuholen. Bei dieser Altersgruppe dürfen Morphinpräparate in Retardform nur verordnet werden, sofern nur dadurch weitere abhängigkeitsbedingte Schäden hintan gehalten werden können.
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40103161","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -353,39 +353,32 @@ aufzulegen. Die Suchtgiftvignetten sind jeweils in fortlaufender Alphanummerieru
 (3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 
 ## § 23e
-<!-- {"label":"§ 23e","id":"NOR40085087","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23e","id":"NOR40113821","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§23e. (1) Bei Ausstellung der Substitutionsverschreibung (§21) hat der Arzt, außer im Fall der Verschreibung von Buprenorphin, einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei sind dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag auszufolgen.
-(2) Unbeschadet des Abs.1 sind weitere Ausnahmen von der täglich kontrollierten Einnahme nur zulässig, wenn im Einzelfall keine Hinweise auf eine nicht bestimmungsgemäße Verwendung des Substitutionsmittels oder einen Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder den Gesundheitszustand des Patienten gefährden, vorliegen. Die Mitgabe des Substitutionsmittels zur eigenverantwortlichen Einnahme ist nur zulässig, wenn dem Patienten nachweislich
+§ 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden. Bei Buprenorphin kann von der täglichen kontrollierten Einnahme abgesehen werden, es dürfen dem Patienten bis zu sieben Tagesdosen auf einmal ausgefolgt werden.
+(2) Unbeschadet des Abs. 1 sind weitere Ausnahmen von der täglich kontrollierten Einnahme nur zulässig, wenn im Einzelfall keine Hinweise auf eine nicht bestimmungsgemäße Verwendung des Substitutionsmittels oder einen Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder den Gesundheitszustand des Patienten gefährden, vorliegen. Die Mitgabe des Substitutionsmittels zur eigenverantwortlichen Einnahme ist nur zulässig, wenn dem Patienten nachweislich
 - 1. auf Grund des zeitlichen Umfanges einer beruflichen Tätigkeit oder einer vom Arbeitsmarktservice geförderten Aus- oder Weiterbildungsmaßnahme oder
 - 2. aus anderen zeitlich begrenzten (wie insbesondere vorübergehende Erkrankung, Urlaub, vorübergehender Aufenthaltswechsel) oder zeitlich unbegrenzten, besonders berücksichtigungswürdigen Gründen
-die tägliche Einnahme an der Abgabestelle nicht möglich ist oder dem Patienten nicht zugemutet werden kann. Sofern es sich bei dem Substitutionsmittel um eine Arzneispezialität handelt, die retardiertes Morphin enthält, ist die Mitgabe nur zulässig, wenn keine andere, die kontrollierte Einnahme sicherstellende, Versorgung des Patienten mit dem Substitutionsmittel möglich ist.
-(3) Im Fall des Abs.2 Z1 dürfen nicht mehr als sieben Tagesdosen ausgefolgt werden; Voraussetzung für die Mitgabe des Substitutionsmittels ist überdies, dass der Patient sich bereits über einen Zeitraum von zumindest zwölf Wochen oder, sofern es sich bei dem Substitutionsmittel um eine Arzneispezialität handelt, die retardiertes Morphin enthält, über einen Zeitraum von zumindest sechs Monaten bei demselben Arzt einer Substitutionsbehandlung unterzieht.
-(4) Im Fall eines vorübergehenden Aufenthaltswechsels (Abs.2 Z2), insbesondere zu Urlaubszwecken, ist die Mitgabe des Substitutionsmittels nur zulässig, wenn keine andere, die kontrollierte Einnahme sicherstellende Versorgung des Patienten mit dem Substitutionsmittel möglich ist. Voraussetzung für die Mitgabe zu Urlaubszwecken ist, dass der Patient
-- 1. einer beruflichen Tätigkeit oder Maßnahme gemäß Abs.2 Z1 nachgeht und sich bereits über einen Zeitraum von zumindest sechs Monaten bei dem selben Arzt einer Substitutionsbehandlung unterzieht oder,
-- 2. sofern er keiner beruflichen Tätigkeit oder Maßnahme gemäß Abs.2 Z1 nachgeht, sich über einen Zeitraum von zumindest sechs Monaten bei dem selben Arzt einer Substitutionsbehandlung unterzieht.
-Im Falle der Z1 dürfen dem Patienten nicht mehr als 28 Tagesdosen, im Falle der Z2 nicht mehr als 14 Tagesdosen des Substitutionsmittels ausgefolgt werden.
-(5) Abweichend von den Absätzen 3 oder 4 sind Ausnahmen von der täglich kontrollierten Einnahme (Abs.1) nur zulässig, wenn dies im Einzelfall aus besonders berücksichtigungswürdigen Gründen, die zu dokumentieren sind, geboten ist und hierüber das Einvernehmen zwischen dem behandelnden Arzt und dem Amtarzt hergestellt wurde.
-(6) Im Falle einer Ausnahme von der täglich kontrollierten Einnahme ist die Anordnung der Mitgabe des Substitutionsmittels samt Begründung auf der Substitutionsverschreibung zu vermerken. Das Vorliegen der die Anordnung der Ausnahme von der täglich kontrollierten Einnahme rechtfertigenden Gründe (Abs.2) und Voraussetzungen (Abs.3, 4, 5) ist vom Amtsarzt zu prüfen. Der Amtsarzt hat bei Vidierung der Substitutions-Dauerverschreibung sicherzustellen, dass die zulässige Dauer der Mitgabe des Substitutionsmittels nicht überschritten wird.
+die tägliche Einnahme an der Abgabestelle nicht möglich ist oder dem Patienten nicht zugemutet werden kann. Sofern es sich bei dem Substitutionsmittel um ein Morphinpräparat in Retardform handelt, ist die Mitgabe nur zulässig, wenn keine andere, die kontrollierte Einnahme sicherstellende Versorgung des Patienten mit dem Substitutionsmittel möglich ist.
+(3) Im Fall einer beruflichen Tätigkeit oder Maßnahme gemäß Abs. 2 Z 1 dürfen dem Patienten nicht mehr als sieben Tagesdosen ausgefolgt werden. Voraussetzung für die Mitgabe des Substitutionsmittels ist überdies, dass sich der Arzt davon überzeugt hat, dass der Patient sich bereits über einen Zeitraum von zumindest zwölf Wochen, sofern es sich um ein Morphinpräparat in Retardform handelt, über einen Zeitraum von zumindest sechs Monaten bei einem gemäß § 1 Abs. 1 Z 1 oder 2 der Weiterbildungsverordnung orale Substitution zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten qualifizierten Arzt in Behandlung befindet und während zumindest dieser Zeit die Voraussetzungen gemäß Abs. 2 erster Satz erfüllt hat.
+(4) Im Fall eines vorübergehenden Aufenthaltswechsels (Abs. 2 Z 2), insbesondere zu Urlaubszwecken, ist die Mitgabe des Substitutionsmittels nur zulässig, wenn glaubhaft gemacht wird, dass keine andere, die kontrollierte Einnahme sicherstellende Versorgung des Patienten mit dem Substitutionsmittel möglich ist. Voraussetzung ist überdies, dass sich der Arzt davon überzeugt hat, dass der Patient sich bereits über einen Zeitraum von zumindest sechs Monaten bei einem gemäß § 1 Abs. 1 Z 1 oder 2 der Weiterbildungsverordnung orale Substitution zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten qualifizierten Arzt in Behandlung befindet und während zumindest dieser Zeit die Voraussetzungen gemäß Abs. 2 erster Satz erfüllt hat. Die Mitgabe darf pro Kalenderjahr 35 Tagesdosen nicht überschreiten. Als Tagesdosis gilt die Dosis für einen Kalendertag, unabhängig davon, ob es sich um einen Werktag, Sonntag oder Feiertag handelt.
+(5) Andere Ausnahmen von der täglich kontrollierten Einnahme sind nur zulässig, wenn dies im Einzelfall aus besonders berücksichtigungswürdigen, insbesondere auch aus therapeutischen Gründen, geboten ist und hierüber das Einvernehmen zwischen dem behandelnden Arzt und dem Amtsarzt hergestellt worden ist. Der besonders berücksichtigungswürdige Grund und das hergestellte Einvernehmen sind zu dokumentieren. Der besonders berücksichtigungswürdige Grund ist durch einen Vermerk auf der Verschreibung kenntlich zu machen.
+(6) Im Falle einer Ausnahme von der täglich kontrollierten Einnahme ist die Anordnung der Mitgabe des Substitutionsmittels samt Begründung auf der Substitutionsverschreibung zu vermerken. Das Vorliegen der die Anordnung der Ausnahme von der täglich kontrollierten Einnahme rechtfertigenden Gründe (Abs. 2) und Voraussetzungen (Abs. 3, 4, 5) ist vom Amtsarzt zu prüfen. Der Amtsarzt hat bei Vidierung der Substitutions-Dauerverschreibung sicherzustellen, dass die zulässige Dauer der Mitgabe des Substitutionsmittels nicht überschritten wird.
 (7) Die Änderung des auf einer bereits vidierten Suchtgift-Dauerverschreibung verordneten Abgabemodus ist nur dann zulässig, wenn dies kurzfristig aus unvorhersehbaren Gründen (zB Erkrankung des Patienten, unvorhergesehener Reisebedarf) unerlässlich ist; sie bedarf der schriftlichen Begründung und Fertigung des behandelnden Arztes sowie der Vidierung durch den zuständigen Amtsarzt. In allen anderen Fällen hat der Arzt die bereits gültige Dauerverschreibung nachweislich zu stornieren und durch eine neue Dauerverschreibung mit dem geänderten Abgabemodus zu ersetzen.
-(8) Ist der Patient aus zwingenden Gründen (zB Erkrankung) an der auf der Verschreibung vermerkten täglich kontrollierten Einnahme gehindert, so hat der behandelnde Arzt durch geeignete Vorkehrungen, wie zB Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person, welche sich durch einen amtlichen Lichtbildausweis auszuweisen hat, vorzusorgen. Der Arzt hat die abgebende Stelle (§23e Abs.1), sofern er das Substitutionsmittel nicht selbst abgibt, rechtzeitig von der getroffenen Regelung in Kenntnis zu setzen. Die Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person ist von der abgebenden Stelle zu dokumentieren.
+(8) Ist der Patient aus zwingenden Gründen (zB Erkrankung) an der auf der Verschreibung vermerkten täglich kontrollierten Einnahme gehindert, so hat der behandelnde Arzt durch geeignete Vorkehrungen, wie zB Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person, welche sich durch einen amtlichen Lichtbildausweis auszuweisen hat, vorzusorgen. Der Arzt hat die abgebende Stelle (§ 23e Abs. 1), sofern er das Substitutionsmittel nicht selbst abgibt, rechtzeitig von der getroffenen Regelung in Kenntnis zu setzen. Die Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person ist von der abgebenden Stelle zu dokumentieren.
 (9) Im Fall, dass die Laufzeit der Dauerverschreibung während einer urlaubsbedingten oder sonstigen vorhersehbaren Abwesenheit des verschreibenden Arztes endet, hat dieser seinen Vertreter hievon zeitgerecht in Kenntnis zu setzen.
 
 ## § 23f
-<!-- {"label":"§ 23f","id":"NOR40103163","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 23f","id":"NOR40113822","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§23f. (1) Jeder weiterbehandelnde Arzt hat den Substitutionsnachweis des Patienten (§23d Abs.1) zu kontrollieren. Er hat
+§ 23f. (1) Jeder weiterbehandelnde Arzt hat den Substitutionsnachweis des Patienten (§ 23d Abs. 1) zu kontrollieren. Er hat
 - 1. den Beginn seiner Behandlung, seinen Namen samt Berufsbezeichnung und Anschrift (Telefonnummer) zu vermerken,
 - 2. bestehende Einträge bei Änderung zu aktualisieren, und
 - 3. seine Einträge mit Datum und seiner Unterschrift zu fertigen.
-Soweit kein Substitutionsnachweis ausgestellt wird (§23d Abs.3), ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
+Soweit kein Substitutionsnachweis ausgestellt wird (§ 23d Abs. 3), ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 (2) Während der Behandlung hat der Arzt, insbesondere im Hinblick auf medizinisch indizierte Dosisanpassungen, regelmäßige, anfänglich häufigere Behandlungskontrollen durchzuführen. Zur Überprüfung, ob neben dem Substitutionsmittel noch andere, vom behandelnden Arzt nicht verordnete Suchtmittel missbräuchlich verwendet werden, sind ferner verlässliche Harnkontrollen zu veranlassen.
 (3) Bei Umstellung des Patienten von Methadon oder Buprenorphin auf ein anderes Substitutionsmittel sowie bei Änderung der Dosis oder Signatur ist vom behandelnden Arzt, soweit dies möglich und tunlich ist, mit dem einstellenden Arzt bzw. dem Arzt, der bisher die Substitutionsbehandlung durchgeführt hat, Rücksprache zu halten.
-(4) Im Falle der Behandlung mit einer Zubereitung, die retardiertes Morphin enthält, hat der weiterbehandelnde Arzt im Bedarfsfall unverzüglich die Meinung eines zweiten, nach Maßgabe der Weiterbildungsverordnung orale Substitution zur Durchführung der Substitutionsbehandlung qualifizierten Arztes einzuholen, sofern
-- 1. der Patient das 20. Lebensjahr noch nicht vollendet hat oder
-- 2. bei der Patientin eine Schwangerschaft vorliegt.
-Im Falle der Z2 ist eine zweite Fachmeinung jedenfalls zu Beginn der Schwangerschaft einzuholen. Soweit dies nach den Umständen möglich und tunlich ist, sind hiefür die suchtspezifischen, im Bereich der Substitutionsbehandlung tätigen Einrichtungen der Krankenanstalten heranzuziehen.
-(5) Die Einrichtung, bei der der Patient gegebenenfalls eine psychosoziale Begleitbetreuung wahrnimmt, ist von Rückfällen des Patienten in den Suchtgiftmissbrauch, insbesondere auch von positiven Harnbefunden, nach Maßgabe des §8a Abs.2 des Suchtmittelgesetzes in Kenntnis zu setzen, damit sie den Rückfall mit dem Patienten bearbeiten kann.
+(4) Die Einrichtung, bei der der Patient gegebenenfalls eine psychosoziale Begleitbetreuung wahrnimmt, ist von Rückfällen des Patienten in den Suchtgiftmissbrauch, insbesondere auch von positiven Harnbefunden, nach Maßgabe des § 8a Abs. 2 des Suchtmittelgesetzes in Kenntnis zu setzen, damit sie den Rückfall mit dem Patienten bearbeiten kann.
 
 ## § 23g
 <!-- {"label":"§ 23g","id":"NOR40085089","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
@@ -406,12 +399,12 @@ Im Falle der Z2 ist eine zweite Fachmeinung jedenfalls zu Beginn der Schwangersc
 (4) Im Falle, dass der Patient auf Grund einer Erkrankung an der kontrollierten Einnahme oder Abholung des Substitutionsmittels verhindert ist, darf die Apotheke dieses an eine vertrauenswürdige Person ausfolgen. Diese Person hat sich durch einen amtlichen Lichtbildausweis auszuweisen und die Erkrankung mittels ärztlicher Bestätigung nachzuweisen. Die Ausfolgung des Substitutionsmittels ist von der Apotheke zu dokumentieren. An Minderjährige darf das Substitutionsmittel nicht ausgefolgt werden.
 
 ## § 23i
-<!-- {"label":"§ 23i","id":"NOR40085091","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23i","id":"NOR40113823","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§23i. (1) Der Landeshauptmann hat für die Einrichtung einer Sachverständigenkommission zur regionalen Koordination der Substitutionsbehandlung Sorge zu tragen.
-(2) Der Kommission gemäß Abs.1 sind der Drogen- oder Suchtkoordinator, Vertreter der Ärztekammer, der Landesgeschäftsstelle der Österreichischen Apothekerkammer sowie der weiteren in die Substitutionsbehandlung eingebundenen Berufsgruppen beizuziehen. Der Kommission können ferner sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten beigezogen werden.
+§ 23i. (1) Der Landeshauptmann hat für die Einrichtung einer Sachverständigenkommission zur regionalen Koordination der Substitutionsbehandlung Sorge zu tragen.
+(2) Der Kommission gemäß Abs. 1 sind der Drogen- oder Suchtkoordinator, Vertreter der Ärztekammer, der Landesgeschäftsstelle der Österreichischen Apothekerkammer sowie der weiteren in die Substitutionsbehandlung eingebundenen Berufsgruppen beizuziehen. Der Kommission können ferner sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten beigezogen werden.
 (3) Die Kommission kann zur Klärung von im Rahmen einer Substitutionsbehandlung auftretenden Konflikten sowie zur Beratung in allen Aspekten und Problemen der Substitutionsbehandlung, insbesondere von substituierenden Ärzten, Amtsärzten, Patienten oder Kostenträgern angerufen werden. Die Ermittlung und Verwendung personenbezogener Patientendaten zur Klärung von Konfliktfällen ist der Kommission nur mit ausdrücklicher Zustimmung des Patienten gestattet. Die Konfliktparteien haben die Kommission bei der Klärung des Konfliktfalles zu unterstützen und dabei mitzuwirken. Beschlüsse der Kommission haben empfehlenden Charakter und sind dem Landeshauptmann zur Kenntnis zu bringen.
-(4) In grundsätzlichen Fragen der Substitutionsbehandlung kann erforderlichenfalls der Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung (§23k) befasst werden.
+(4) In grundsätzlichen Fragen der Substitutionsbehandlung können erforderlichenfalls der Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung (§ 23k) oder das Bundesdrogenforum befasst werden.
 
 ## § 23j
 <!-- {"label":"§ 23j","id":"NOR40103162","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
@@ -419,33 +412,32 @@ Im Falle der Z2 ist eine zweite Fachmeinung jedenfalls zu Beginn der Schwangersc
 § 23j. Ärzte haben für Meldungen und Mitteilungen gemäß § 8a Abs. 1 des Suchtmittelgesetzes das dafür vorgesehene Meldeblatt (Anhang VIII) zu verwenden.
 
 ## § 23k
-<!-- {"label":"§ 23k","id":"NOR40085093","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23k","id":"NOR40113824","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§23k. (1) Zur Beratung der Bundesministerin für Gesundheit und Frauen in Angelegenheiten der Substitutionsbehandlung und der Qualifikation der in diese Behandlung eingebundenen Ärzte und Amtsärzte ist im Bundesministerium für Gesundheit und Frauen ein Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung einzurichten, dem sachkundige Vertreter der Ämter der Landesregierungen, der Drogen- oder Suchtkoordinationen der Bundesländer, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, des Hauptverbandes der österreichischen Sozialversicherung, der Medizinischen Universitäten sowie der in die Substitutionsbehandlung eingebundenen Berufsgruppen und Einrichtungen beizuziehen sind. Dem Ausschuss können ferner Vertreter maßgeblicher Einrichtungen der Suchtforschung sowie sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten beigezogen werden. Die Mitglieder des Ausschusses üben ihre Tätigkeit im Rahmen des Ausschusses ehrenamtlich aus.
+§ 23k. Zur Beratung des Bundesministers für Gesundheit in Angelegenheiten der Substitutionsbehandlung und der Qualifikation der in diese Behandlung eingebundenen Ärzte und Amtsärzte ist im Bundesministerium für Gesundheit ein Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung einzurichten, dem die Drogen- oder Suchtkoordinatoren aller Bundesländer sowie je ein sachkundiger Vertreter, entsendet vom Amt der Landesregierung jedes Bundeslandes, von der Österreichischen Ärztekammer, von der Österreichischen Apothekerkammer, vom Hauptverband der österreichischen Sozialversicherungsträger, von den Medizinischen Universitäten, sowie je ein Vertreter der in die begleitende psychosoziale Betreuung eingebundenen sonstigen Berufsgruppen und Einrichtungen beizuziehen sind. Dem Ausschuss können weitere Personen, insbesondere Vertreter maßgeblicher Einrichtungen der Suchtforschung sowie sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten, beigezogen werden. Die Mitglieder üben ihre Tätigkeit im Rahmen des Ausschusses ehrenamtlich aus.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40103164","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40113825","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-**Bescheinigung gemäß Artikel75 des Schengener**
+**Bescheinigung gemäß Artikel 75 des Schengener**
 **Durchführungsübereinkommens**
-§24. (1) Suchtgifthaltige Arzneimittel dürfen von Personen, denen sie ärztlich oder zahnärztlich verordnet worden sind, in einer dem Absatz 3 entsprechenden Menge im Reiseverkehr in das Bundesgebiet eingeführt und im Bundesgebiet mitgeführt werden, sofern sie im Besitz einer vom verschreibenden Arzt oder Zahnarzt oder von der im Herkunftsstaat zuständigen Behörde beglaubigten Bescheinigung im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens sind.
+§ 24. (1) Suchtgifthaltige Arzneimittel dürfen von Personen, denen sie ärztlich oder zahnärztlich verordnet worden sind, in einer dem Absatz 3 entsprechenden Menge im Reiseverkehr in das Bundesgebiet eingeführt und im Bundesgebiet mitgeführt werden, sofern sie im Besitz einer vom verschreibenden Arzt oder Zahnarzt oder von der im Herkunftsstaat zuständigen Behörde beglaubigten Bescheinigung im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens sind.
 (2) Für Zwecke des Reiseverkehrs, insbesondere in die übrigen Vertragsparteien des Schengener Übereinkommens, hat der Arzt oder Zahnarzt, der ein Arzneimittel verschreibt, das ein in den Anhängen I, II, oder IV oder – sofern es zur Substitutionsbehandlung verordnet wird – im Anhang III angeführtes Suchtgift enthält, oder die Bezirksverwaltungsbehörde, eine Bescheinigung im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens auszustellen, wenn die Person das Suchtgift während der Reise benötigt. Die Bezirksverwaltungsbehörde hat die Bescheinigung zu beglaubigen. Für jedes suchtgifthaltige Arzneimittel ist eine gesonderte Bescheinigung auszustellen und zu beglaubigen. Eine Kopie der Bescheinigung verbleibt bei der beglaubigenden Behörde.
 (3) Der Arzt oder Zahnarzt darf für Zwecke des Reiseverkehrs suchtgifthaltige Arzneimittel für den persönlichen Bedarf für die Dauer von längstens 30 Tagen verschreiben.
-(4) Die Gültigkeitsdauer der Bescheinigung gemäß Abs.2 beträgt längstens 30 Tage.
-(5) Das Bundesministerium für Gesundheit, Familie und Jugend ist die zentrale Bundesdienststelle für Fragen im Zusammenhang mit
-Artikel75 des Schengener Durchführungsübereinkommens. Vordrucke der Bescheinigung gemäß Abs.2 werden von der Bundesministerin für Gesundheit, Familie und Jugend aufgelegt und den Bezirksverwaltungsbehörden unentgeltlich ausgefolgt. Ärzten, Zahnärzten oder von ihnen ermächtigten Personen sind Vordrucke von der Bezirksverwaltungsbehörde unentgeltlich auszufolgen. Für Zwecke gemäß Abs.2 dürfen Ablichtungen der Vordrucke einschließlich der Rückseiten hergestellt und verwendet werden.
+(4) Die Gültigkeitsdauer der Bescheinigung gemäß Abs. 2 beträgt längstens 30 Tage.
+(5) Das Bundesministerium für Gesundheit ist die zentrale Bundesdienststelle für Fragen im Zusammenhang mit Artikel 75 des Schengener Durchführungsübereinkommens. Vordrucke der Bescheinigung gemäß Abs. 2 werden vom Bundesminister für Gesundheit aufgelegt und den Bezirksverwaltungsbehörden unentgeltlich ausgefolgt. Ärzten, Zahnärzten oder von ihnen ermächtigten Personen sind Vordrucke von der Bezirksverwaltungsbehörde unentgeltlich auszufolgen. Für Zwecke gemäß Abs. 2 dürfen Ablichtungen der Vordrucke einschließlich der Rückseiten hergestellt und verwendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40071780","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40113826","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Ein-, Aus- und Durchfuhr**
-§25. (1) Die Ein- und Ausfuhr von Suchtgift ist, außer in den Fällen der §§24, 27 Abs.6 und 31a, verboten, sofern der Bundesminister für Gesundheit und Frauen hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von Suchtgift ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im §2 Abs.3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß §2 Abs.3 erteilten Bewilligung erteilt werden.
-(2) Die Bewilligung zur Ein- oder Ausfuhr von Suchtgiften ist beim Bundesministerium für Arbeit, Gesundheit und Soziales unter Verwendung der hiefür aufgelegten Formblätter oder von Ablichtungen dieser Formblätter zu beantragen.
+§ 25. (1) Die Ein- und Ausfuhr von Suchtgift ist, außer in den Fällen der §§ 24, 27 Abs. 6 und 31a, verboten, sofern der Bundesminister für Gesundheit hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von Suchtgift ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im § 2 Abs. 3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß § 2 Abs. 3 erteilten Bewilligung erteilt werden.
+(2) Die Bewilligung zur Ein- oder Ausfuhr von Suchtgiften ist beim Bundesministerium für Gesundheit unter Verwendung der hiefür aufgelegten Formblätter oder von Ablichtungen dieser Formblätter zu beantragen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40071781","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40113827","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§26. (1) Im Einfuhrantrag ist anzugeben:
+§ 26. (1) Im Einfuhrantrag ist anzugeben:
 - 1. der Name und die Anschrift des Importeurs;
 - 2. der Name und die Anschrift des Exporteurs;
 - 3. das Ausfuhrland;
@@ -454,16 +446,16 @@ Artikel75 des Schengener Durchführungsübereinkommens. Vordrucke der Bescheinig
 bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Suchtgiftgehalt pro 1 Milliliter in Milligramm;
 - 5. der Verwendungszweck;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
-(2) Eine Einfuhrbewilligung ist nur nach Maßgabe des Bedarfes zu erteilen. Das Bundesministerium für Arbeit, Gesundheit und Soziales übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie zwei weitere Ausfertigungen der Einfuhrbewilligung an den Importeur. Dieser übermittelt eine Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die andere Ausfertigung dient der zollamtlichen Abfertigung.
-(3) Sofern Beginn und Ende der Geltungsdauer der Einfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Einfuhr bis zum 20.Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Einfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
+(2) Eine Einfuhrbewilligung ist nur nach Maßgabe des Bedarfes zu erteilen. Das Bundesministerium für Gesundheit übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie zwei weitere Ausfertigungen der Einfuhrbewilligung an den Importeur. Dieser übermittelt eine Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die andere Ausfertigung dient der zollamtlichen Abfertigung.
+(3) Sofern Beginn und Ende der Geltungsdauer der Einfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Einfuhr bis zum 20. Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Einfuhr dem Bundesministerium für Gesundheit anzuzeigen.
 (4) Die wiederholte Verwendung einer Einfuhrbewilligung zu Teilbezügen ist nicht zulässig.
-(5) Die Einfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Nicht benützte Einfuhrbewilligungen sind spätestens nach Ablauf der Geltungsdauer an das Bundesministerium für Arbeit, Gesundheit und Soziales zurückzusenden.
-(6) Der Eingang der eingeführten Sendung beim Empfänger im Inland ist von diesem unter Angabe von Art und Menge des eingeführten Stoffes unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales mit dem von diesem hiefür aufgelegten Formblatt bekanntzugeben.
+(5) Die Einfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Nicht benützte Einfuhrbewilligungen sind spätestens nach Ablauf der Geltungsdauer an das Bundesministerium für Gesundheit zurückzusenden.
+(6) Der Eingang der eingeführten Sendung beim Empfänger im Inland ist von diesem unter Angabe von Art und Menge des eingeführten Stoffes unverzüglich dem Bundesministerium für Gesundheit mit dem von diesem hiefür aufgelegten Formblatt bekanntzugeben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40071782","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+<!-- {"label":"§ 27","id":"NOR40113828","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§27. (1) Im Ausfuhrantrag sind anzugeben:
+§ 27. (1) Im Ausfuhrantrag sind anzugeben:
 - 1. der Name und die Anschrift des Exporteurs;
 - 2. der Name und die Anschrift des ausländischen Importeurs;
 - 3. das Bestimmungsland samt Bezeichnung und Anschrift der im Bestimmungsland für die Einfuhr zuständigen Behörde;
@@ -473,13 +465,13 @@ bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflasch
 bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Suchtgiftgehalt pro 1 Milliliter in Milligramm;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
 (2) Bei Ausfuhr nach Ländern, die keine Einfuhrbewilligung ausstellen, ist zu dem Ausfuhrantrag eine Bestätigung der zuständigen Behörde des Bestimmungslandes darüber einzubringen, daß der Empfänger zur Einfuhr der im Antrag bezeichneten Stoffe berechtigt ist.
-(3) Sofern Beginn und Ende der Geltungsdauer der Ausfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Ausfuhr bis zum 20.Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Ausfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales bewilligt die Ausfuhr unter Bedachtnahme auf die vom Exporteur beizubringende Einfuhrbewilligung oder Einfuhrbestätigung (Abs.1 Z4, Abs.2) auf dem hiezu aufgelegten Formblatt in dreifacher Ausfertigung.
-(5) Das Bundesministerium für Arbeit, Gesundheit und Soziales übersendet eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Die beiden weiteren Ausfertigungen übersendet das Bundesministerium für Arbeit, Gesundheit und Soziales an den Exporteur; eine Ausfertigung dient zur zollamtlichen Abfertigung, die andere ist der Suchtgiftsendung anzuschließen.
+(3) Sofern Beginn und Ende der Geltungsdauer der Ausfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Ausfuhr bis zum 20. Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Ausfuhr dem Bundesministerium für Gesundheit anzuzeigen.
+(4) Der Bundesminister für Gesundheit bewilligt die Ausfuhr unter Bedachtnahme auf die vom Exporteur beizubringende Einfuhrbewilligung oder Einfuhrbestätigung (Abs. 1 Z 4, Abs. 2) auf dem hiezu aufgelegten Formblatt in dreifacher Ausfertigung.
+(5) Das Bundesministerium für Gesundheit übersendet eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Die beiden weiteren Ausfertigungen übersendet das Bundesministerium für Gesundheit an den Exporteur; eine Ausfertigung dient zur zollamtlichen Abfertigung, die andere ist der Suchtgiftsendung anzuschließen.
 (6) Die Ausfuhr von Zubereitungen des Anhanges III dieser Verordnung ist auch ohne Erteilung einer Ausfuhrbewilligung gestattet.
 (7) Die Ausfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Endet die Geltungsdauer der ausländischen Einfuhrbewilligung zu einem früheren Zeitpunkt, so endet gleichzeitig auch die Geltungsdauer der Ausfuhrbewilligung.
-(8) Die erfolgte Ausfuhr ist vom Absender unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales unter Verwendung des hiefür aufgelegten Formblattes anzuzeigen.
-(9) Spätestens nach Ablauf der Geltungsdauer sind nicht benützte Ausfuhrbewilligungen an das Bundesministerium für Arbeit, Gesundheit und Soziales zurückzusenden.
+(8) Die erfolgte Ausfuhr ist vom Absender unverzüglich dem Bundesministerium für Gesundheit unter Verwendung des hiefür aufgelegten Formblattes anzuzeigen.
+(9) Spätestens nach Ablauf der Geltungsdauer sind nicht benützte Ausfuhrbewilligungen an das Bundesministerium für Gesundheit zurückzusenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12141444","since":"1998-01-01"} -->
@@ -490,10 +482,10 @@ bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflasch
 - 2. die Ein- oder Ausfuhr von Suchtgift unter der Anschrift eines Postfaches oder einer Bank für Rechnung eines Dritten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12141445","since":"1998-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40113829","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-§29. (1) Die Durchfuhr von Suchtgiften ist verboten, sofern den Begleitpapieren nicht eine Ausfuhrbewilligung des Versandlandes angeschlossen ist; solche Sendungen sind von den Zollorganen der Bezirksverwaltungsbehörde anzuzeigen.
-(2) Soll eine zur Durchfuhr bestimmte Sendung in ein anderes als das in der Ausfuhrbewilligung des Versandlandes bezeichnete Bestimmungsland weitergeleitet werden, so ist gemäß §27 beim Bundesministerium für Arbeit, Gesundheit und Soziales um die Bewilligung der Ausfuhr dieser Sendung anzusuchen. Die erteilte Ausfuhrbewilligung ist im weiteren Zollverfahren entsprechend §27 Abs.4 und 5 zu behandeln.
+§ 29. (1) Die Durchfuhr von Suchtgiften ist verboten, sofern den Begleitpapieren nicht eine Ausfuhrbewilligung des Versandlandes angeschlossen ist; solche Sendungen sind von den Zollorganen der Bezirksverwaltungsbehörde anzuzeigen.
+(2) Soll eine zur Durchfuhr bestimmte Sendung in ein anderes als das in der Ausfuhrbewilligung des Versandlandes bezeichnete Bestimmungsland weitergeleitet werden, so ist gemäß § 27 beim Bundesministerium für Gesundheit um die Bewilligung der Ausfuhr dieser Sendung anzusuchen. Die erteilte Ausfuhrbewilligung ist im weiteren Zollverfahren entsprechend § 27 Abs. 4 und 5 zu behandeln.
 (3) Durchfuhrsendungen dürfen auch im Fall einer Zwischenlagerung im Inland keiner ihre Natur verändernden Behandlung unterzogen werden.
 
 ## § 30
@@ -503,27 +495,25 @@ bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflasch
 (2) Mohnstroh darf nur für floristische Zwecke und nur mit einem Zertifikat der Behörde des Ausfuhrlandes nach Österreich eingeführt werden, welches bestätigt, daß die Morphin-Alkaloide entzogen wurden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40071783","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40113830","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Suchtstofflabor der Vereinten Nationen**
-§31. (1) Für die Ein- oder Ausfuhr von Suchtgift durch das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann, unbeschadet der §§25 Abs.2, 26 und 27, das in den Abs.2 bis 5 festgelegte vereinfachte Verfahren angewendet werden.
-(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit und Frauen den Vor- und Zunamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von Suchtgiften verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit und Frauen unverzüglich schriftlich anzuzeigen.
-(3) Das Bundesministerium für Gesundheit und Frauen stellt dem Suchtstofflabor der Vereinten Nationen die zur Erteilung der Ein- und Ausfuhrbewilligung für Suchtgifte verwendeten Formulare zur Verfügung. Im Falle einer beabsichtigten Ein- oder Ausfuhr befüllt das Suchtstofflabor der Vereinten Nationen ein entsprechendes Formular mit den gemäß §§26 Abs.1 Z1 bis 5 oder 27 Abs.1 Z1 bis 5 erforderlichen Angaben und legt das soweit ausgefüllte Formular dem Bundesministerium für Gesundheit und Frauen zur Erteilung der Bewilligung vor.
-(4) Nach erteilter Einfuhrbewilligung übermittelt das Bundesministerium für Gesundheit und Frauen die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie eine weitere Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die verbleibende dritte Ausfertigung dient der zollamtlichen Abfertigung.
-(5) Nach erteilter Ausfuhrbewilligung übermittelt das Bundesministerium für Gesundheit und Frauen die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Von den verbleibenden beiden Ausfertigungen dient eine zur zollamtlichen Abfertigung, die andere ist der Suchtgiftsendung anzuschließen.
-(6) Die Vereinten Nationen legen dem Bundesministerium für Gesundheit und Frauen bis zum 31.Jänner jedes Jahres für das jeweils vorangegangene Kalenderjahr eine Gesamtaufstellung der getätigten Ein- und Ausfuhren, geordnet nach Substanzen sowie nach Ein- und Ausfuhrstaaten, vor. Diese Gesamtaufstellung ist von der gemäß Abs.2 benannten verantwortlichen Person zu zeichnen.
-(7) §26 Abs.2 erster Satz, 4 und 5 erster Satz sowie §27 Abs.2, 4, 6 und 7 gelten auch für vereinfachte Verfahren gemäß Abs.2 bis 5.
+§ 31. (1) Für die Ein- oder Ausfuhr von Suchtgift durch das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann, unbeschadet der §§ 25 Abs. 2, 26 und 27, das in den Abs. 2 bis 5 festgelegte vereinfachte Verfahren angewendet werden.
+(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit den Vor- und Zunamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von Suchtgiften verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit unverzüglich schriftlich anzuzeigen.
+(3) Das Bundesministerium für Gesundheit stellt dem Suchtstofflabor der Vereinten Nationen die zur Erteilung der Ein- und Ausfuhrbewilligung für Suchtgifte verwendeten Formulare zur Verfügung. Im Falle einer beabsichtigten Ein- oder Ausfuhr befüllt das Suchtstofflabor der Vereinten Nationen ein entsprechendes Formular mit den gemäß §§ 26 Abs. 1 Z 1 bis 5 oder 27 Abs. 1 Z 1 bis 5 erforderlichen Angaben und legt das soweit ausgefüllte Formular dem Bundesministerium für Gesundheit zur Erteilung der Bewilligung vor.
+(4) Nach erteilter Einfuhrbewilligung übermittelt das Bundesministerium für Gesundheit die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie eine weitere Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die verbleibende dritte Ausfertigung dient der zollamtlichen Abfertigung.
+(5) Nach erteilter Ausfuhrbewilligung übermittelt das Bundesministerium für Gesundheit die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Von den verbleibenden beiden Ausfertigungen dient eine zur zollamtlichen Abfertigung, die andere ist der Suchtgiftsendung anzuschließen.
+(6) Die Vereinten Nationen legen dem Bundesministerium für Gesundheit bis zum 31. Jänner jedes Jahres für das jeweils vorangegangene Kalenderjahr eine Gesamtaufstellung der getätigten Ein- und Ausfuhren, geordnet nach Substanzen sowie nach Ein- und Ausfuhrstaaten, vor. Diese Gesamtaufstellung ist von der gemäß Abs. 2 benannten verantwortlichen Person zu zeichnen.
+(7) § 26 Abs. 2 erster Satz, 4 und 5 erster Satz sowie § 27 Abs. 2, 4, 6 und 7 gelten auch für vereinfachte Verfahren gemäß Abs. 2 bis 5.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40071784","since":"2005-12-14","amended_by":"BGBl. II Nr. 410/2005"} -->
+<!-- {"label":"§ 31a","id":"NOR40113831","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
-Übermittlung von Proben sichergestellter Suchtgifte zwischen den nationalen Kontaktstellen der Mitgliedstaaten der Europäischen
-Union für Zwecke der Strafverfolgung, der Justiz oder der
-kriminaltechnischen Analyse
-§31a. (1) Das Bundesministerium für Inneres – Bundeskriminalamt ist nationale Kontaktstelle Österreichs gemäß Artikel3 Abs.1 des Beschlusses 2001/419/JI des Rates der Europäischen Union vom 28.Mai 2001 über die Übermittlung von Proben kontrollierter Stoffe, ABl. Nr.L150/1 vom 6.Juni 2001.
-(2) Das Bundesministerium für Inneres – Bundeskriminalamt kann Proben sichergestellter Suchtgifte nach dem Verfahren der Abs.3 bis 9 an die im Amtsblatt der Europäischen Union veröffentlichten nationalen Kontaktstellen anderer Mitgliedstaaten übermitteln sowie von diesen Kontaktstellen übermittelte Suchtgifte in Empfang nehmen.
+**Übermittlung von Proben sichergestellter Suchtgifte zwischen den nationalen Kontaktstellen der Mitgliedstaaten der Europäischen Union für Zwecke der Strafverfolgung, der Justiz oder der kriminaltechnischen Analyse**
+§ 31a. (1) Das Bundesministerium für Inneres – Bundeskriminalamt ist nationale Kontaktstelle Österreichs gemäß Artikel 3 Abs. 1 des Beschlusses 2001/419/JI des Rates der Europäischen Union vom 28. Mai 2001 über die Übermittlung von Proben kontrollierter Stoffe, ABl. Nr. L 150/1 vom 6. Juni 2001.
+(2) Das Bundesministerium für Inneres – Bundeskriminalamt kann Proben sichergestellter Suchtgifte nach dem Verfahren der Abs. 3 bis 9 an die im Amtsblatt der Europäischen Union veröffentlichten nationalen Kontaktstellen anderer Mitgliedstaaten übermitteln sowie von diesen Kontaktstellen übermittelte Suchtgifte in Empfang nehmen.
 (3) Das Bundesministerium für Inneres – Bundeskriminalamt vereinbart mit jener nationalen Kontaktstelle des Mitgliedstaates,
-- 1. an die es eine Probe eines Suchtgiftes gemäß Abs.2 zu übermitteln beabsichtigt oder
+- 1. an die es eine Probe eines Suchtgiftes gemäß Abs. 2 zu übermitteln beabsichtigt oder
 - 2. von der es eine derartige Probe übermittelt erhalten soll,
 vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe. Für die Übermittlung ist das im Beschluss 2001/19/JI vorgesehene Begleitformular zu verwenden. Dieses vollständig und ordnungsgemäß ausgefüllte Begleitformular wird der Probe für die gesamte Beförderungsdauer angeschlossen.
 (4) Das Bundesministerium für Inneres – Bundeskriminalamt trifft mit der Kontaktstelle des übermittelnden Staates bzw. des empfangenden Mitgliedstaates vor Übermittlung eine Vereinbarung über die Verwendung der Probe. Die Probe kann zur Aufklärung und Verfolgung von Straftaten oder zur kriminaltechnischen Analyse der Probe verwendet werden. Die übermittelte Probe darf nur jene Menge umfassen, die für die Zwecke der Strafverfolgung, der Justiz oder für die kriminaltechnische Analyse der Probe erforderlich ist.
@@ -532,11 +522,11 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 - 2. Beförderung durch einen Boten,
 - 3. Beförderung über Diplomatenpost,
 - 4. Beförderung als (Express)-Einschreiben.
-(6) Macht die Übermittlung einer Probe die Beförderung durch das Hoheitsgebiet eines anderen Mitgliedstaats (Transit-Mitgliedstaat) erforderlich, so hat das Bundesministerium für Inneres - Bundeskriminalamt die nationale Kontaktstelle des Transit-Mitgliedstaats, durch dessen Hoheitsgebiet die Probe befördert wird, mittels einer Kopie des vollständig ausgefüllten Begleitformulars in Kenntnis zu setzen.
-(7) Wird die Beförderungsart gemäß Abs.5 Z1 gewählt, so darf der Beamte keine Uniform tragen. Er darf ferner im Zusammenhang mit der Beförderung keine anderen operativen Aufgaben wahrnehmen, es sei denn, dass dies mit den sonstigen Rechtsvorschriften vereinbar ist und zwischen dem die Probe übermittelnden und dem empfangenden Mitgliedstaat sowie einem allfälligen Transitstaat vereinbart wurde. Für Flugreisen im Rahmen der Beförderung einer Probe sind nur in einem Mitgliedstaat registrierte Fluggesellschaften in Anspruch zu nehmen.
-(8) Das Bundesministerium für Inneres - Bundeskriminalamt bestätigt dem übermittelnden Mitgliedstaat den Empfang der Probe unverzüglich nach deren Einlangen.
-(9) Das Bundesministerium für Inneres - Bundeskriminalamt hat das Bundesministerium für Gesundheit und Frauen mittels einer Kopie des Begleitformulars über eine bevorstehende Übermittlung bzw. den bevorstehenden Empfang einer Probe in Kenntnis zu setzen. Das Bundesministerium für Inneres - Bundeskriminalamt hat dem Bundesministerium für Gesundheit und Frauen ferner bis zum 31.Jänner jedes Jahres eine Gesamtaufstellung über alle im vorangegangenen Kalenderjahr übermittelten bzw. empfangenen Proben vorzulegen.
-(10) Die Bestimmungen der §§25 bis 30 über die Ein-, Aus- und Durchfuhr gelten für das in den Abs.1 bis 9 geregelte Verfahren nicht.
+(6) Macht die Übermittlung einer Probe die Beförderung durch das Hoheitsgebiet eines anderen Mitgliedstaats (Transit-Mitgliedstaat) erforderlich, so hat das Bundesministerium für Inneres – Bundeskriminalamt die nationale Kontaktstelle des Transit-Mitgliedstaats, durch dessen Hoheitsgebiet die Probe befördert wird, mittels einer Kopie des vollständig ausgefüllten Begleitformulars in Kenntnis zu setzen.
+(7) Wird die Beförderungsart gemäß Abs. 5 Z 1 gewählt, so darf der Beamte keine Uniform tragen. Er darf ferner im Zusammenhang mit der Beförderung keine anderen operativen Aufgaben wahrnehmen, es sei denn, dass dies mit den sonstigen Rechtsvorschriften vereinbar ist und zwischen dem die Probe übermittelnden und dem empfangenden Mitgliedstaat sowie einem allfälligen Transitstaat vereinbart wurde. Für Flugreisen im Rahmen der Beförderung einer Probe sind nur in einem Mitgliedstaat registrierte Fluggesellschaften in Anspruch zu nehmen.
+(8) Das Bundesministerium für Inneres – Bundeskriminalamt bestätigt dem übermittelnden Mitgliedstaat den Empfang der Probe unverzüglich nach deren Einlangen.
+(9) Das Bundesministerium für Inneres – Bundeskriminalamt hat das Bundesministerium für Gesundheit mittels einer Kopie des Begleitformulars über eine bevorstehende Übermittlung bzw. den bevorstehenden Empfang einer Probe in Kenntnis zu setzen. Das Bundesministerium für Inneres – Bundeskriminalamt hat dem Bundesministerium für Gesundheit ferner bis zum 31. Jänner jedes Jahres eine Gesamtaufstellung über alle im vorangegangenen Kalenderjahr übermittelten bzw. empfangenen Proben vorzulegen.
+(10) Die Bestimmungen der §§ 25 bis 30 über die Ein-, Aus- und Durchfuhr gelten für das in den Abs. 1 bis 9 geregelte Verfahren nicht.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12141448","since":"1998-01-01"} -->
@@ -569,28 +559,27 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (8) Die vom Bundesministerium für Gesundheit, Familie und Jugend gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 314/2005 in fortlaufender Nummerierung aufgelegten Vignetten für die Suchtgift-Einzelverschreibung und für die Suchtgift-Dauerverschreibung behalten auch nach Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 166/2008 bis zum Ablauf des 30. Juni 2009 ihre Gültigkeit und können unterschiedslos zur Kennzeichnung eines Rezepts als Suchtgift-Einzelverschreibung oder Suchtgift-Dauerverschreibung verwendet werden. Restbestände der nicht zur Verwendung gelangenden Vignetten sind bis zum Ablauf des 15. Juli 2009 zu vernichten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40105912","since":"2009-06-16","amended_by":"BGBl. II Nr. 173/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40113832","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
 
 **Anhang I**
-I.1. Stoffe und Zubereitungen gemäß §2 Abs.1 Suchtmittelgesetz:
-I.1.a. Folgende Drogen und daraus hergestellte Extrakte, Tinkturen und andere Zubereitungen:
+**I.1. Stoffe und Zubereitungen gemäß §2 Abs.1 Suchtmittelgesetz:**
+**I.1.a. Folgende Drogen und daraus hergestellte Extrakte, Tinkturen und andere Zubereitungen:**
 Cannabis (Marihuana)
-Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen das Harz nicht entzogen worden ist ausgenommen sind
+- Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen das Harz nicht entzogen worden ist ausgenommen sind
 - - jene der Verwendung für gewerbliche Zwecke dienenden Blüten- und Fruchtstände jener Hanfsorten, die
   - 1. im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten gemäß Artikel18 der Richtlinie 70/457/EWG des Rates vom 29.September 1970, ABl. Nr.L225S 1, in der geltenden Fassung oder
   - 2. in der geltenden Fassung des Anhangs B zu Artikel3 Abs.1 der Verordnung (EWG) Nr.1164/1989 der Kommission vom 28.April 1989, ABl. Nr.L121S 4, oder
-  - 3. in der Sortenliste gemäß §65 Saatgutgesetz1997, BGBl.I Nr.72/1997, in der geltenden Fassung,
-angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Mißbrauch als Suchtgift ausgeschlossen ist, sowie
-- - die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
+  - 3. in der Sortenliste gemäß §65 Saatgutgesetz1997, BGBl.I Nr.72/1997, in der geltenden Fassung, angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Mißbrauch als Suchtgift ausgeschlossen ist, sowie
+  - - die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
 Cannabisharz (Haschisch)
-das abgesonderte Harz der zur Gattung Cannabis gehörenden Pflanzen Cocablätter; ausgenommen sind jene zur Aromatisierung von Lebensmitteln dienenden Extrakte aus Cocablättern, denen das Cocain, Ecgonin und alle anderen Ecgonin-Alkaloide entzogen worden sind (decocainierte Extrakte). Als decocainiert gilt ein Extrakt, dessen Gehalt an Cocain, Ecgonin oder anderen Ecgonin-Alkaloiden in Summe 1,25 ppm oder 1,25 Milligramm pro Liter oder Kilogramm nicht übersteigt. Ausgenommen sind ferner die mit einem decocainierten Extrakt aromatisierten Lebensmittel, wenn der Gehalt an Cocain, Ecgonin oder anderen Ecgonin-Alkaloiden in Summe 1,25 ppm oder 1,25 Milligramm pro Liter oder Kilogramm des Lebensmittels nicht übersteigt
+- das abgesonderte Harz der zur Gattung Cannabis gehörenden Pflanzen
+Cocablätter; ausgenommen sind jene zur Aromatisierung von Lebensmitteln dienenden Extrakte aus Cocablättern, denen das Cocain, Ecgonin und alle anderen Ecgonin-Alkaloide entzogen worden sind (decocainierte Extrakte). Als decocainiert gilt ein Extrakt, dessen Gehalt an Cocain, Ecgonin oder anderen Ecgonin-Alkaloiden in Summe 1,25 ppm oder 1,25 Milligramm pro Liter oder Kilogramm nicht übersteigt. Ausgenommen sind ferner die mit einem decocainierten Extrakt aromatisierten Lebensmittel, wenn der Gehalt an Cocain, Ecgonin oder anderen Ecgonin-Alkaloiden in Summe 1,25 ppm oder 1,25 Milligramm pro Liter oder Kilogramm des Lebensmittels nicht übersteigt
 Hanf siehe Cannabis
 Mohnstrohkonzentrat
-das Produkt, das bei der Behandlung von Mohnstroh zum Zwecke der Konzentration seiner Alkaloide erhalten wurde
+- das Produkt, das bei der Behandlung von Mohnstroh zum Zwecke der Konzentration seiner Alkaloide erhalten wurde
 Opium, Rohopium
-der geronnene Saft der zur Art Papaver somniferum gehörenden
-Pflanzen
-I.1.b. Folgende Stoffe:
+der geronnene Saft der zur Art Papaver somniferum gehörenden Pflanzen
+**I.1.b. Folgende Stoffe:**
 Acetorphin
 Acetyl-alpha-methylfentanyl
 Acetylmethadol
@@ -698,16 +687,16 @@ Thebain
 Thiofentanyl
 Tilidin
 Trimeperidin
-I.1.c. Weiters:
+**I.1.c. Weiters:**
 die Isomere der unter I.1.b. angeführten Suchtgifte die Ester, Äther und Molekülverbindungen der unter I.1.b. angeführten Suchtgifte
 die Salze der unter I.1.b. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der unter I.1.b. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
-I.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach I.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§2 Abs.3 Suchtmittelgesetz):
+**I.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach I.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§2 Abs.3 Suchtmittelgesetz):**
 Levacetylmethadol
+Monoacetylmorphin, 6-Acetyl-Morphin
 Remifentanil
 die Isomere der unter I.2. angeführten Suchtgifte
-die Ester, Äther und Molekülverbindungen der unter I.2. angeführten
-Suchtgifte
+die Ester, Äther und Molekülverbindungen der unter I.2. angeführten Suchtgifte
 die Salze der unter I.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der unter I.2. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
 
@@ -836,40 +825,32 @@ die Salze der unter V.2. angeführten Suchtgifte einschließlich der möglichen 
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40085095","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"Anl. 6","id":"NOR40113833","since":"2009-12-24"} -->
 
 **Anhang VI**
 BEHANDLUNGSVERTRAG SUBSTITUTION
-Name des Patienten/der Patientin ..........................
-Geburtsdatum ..............................................
-Anschrift .................................................
-Hiermit nehme ich die folgenden Bedingungen für meine
-Substitutionsbehandlung zur Kenntnis und erkläre mich bereit, diese
-einzuhalten.
-1. Art der Substitutionsbehandlung: Dauer-, Reduktions-,
-Überbrückungsbehandlung.
-2. Ich erhalte mittels Substitutions-Dauerverschreibung meine
-tägliche Dosis in der Höhe von ................... mg des
-Substitutionsmittels ............................... in der Apotheke
-oder an der Abgabestelle ..........................................,
-wo ich es unter Sicht oral einnehme.
+Name des Patienten/der Patientin ……………………………………………….........................
+Geburtsdatum ……………………………………………………................................................
+Anschrift …………………………………………………………...............................................
+Hiermit nehme ich die folgenden Bedingungen für meine Substitutionsbehandlung zur Kenntnis und erkläre mich bereit, diese einzuhalten.
+1. Art der Substitutionsbehandlung: Dauer-, Reduktions-, Überbrückungsbehandlung.
+2. Ich erhalte mittels Substitutions-Dauerverschreibung meine tägliche Dosis in der Höhe von ...................................... mg des Substitutionsmittels .......................................................................... in der Apotheke oder an der Abgabestelle .............................................................................................................., wo ich es unter Sicht oral einnehme.
 Verlorene Rationen werden, außer in medizinisch begründeten Fällen, nicht ersetzt: Ich wurde darüber aufgeklärt, dass das Substitutionsmittel Abhängigkeit verursacht und dass beim Absetzen Entzugssymptome auftreten.
-- 3. Ich werde mich den angeordneten Harnkontrollen unterziehen (Harnabgabe unter Sicht) und nehme zur Kenntnis, dass ein Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder meinen Gesundheitszustand gefährden, zum Ausschluss aus der Substitutionsbehandlung führen kann. Zum Abbruch der Substitutionsbehandlung kann ferner führen:
+3. Ich werde mich den angeordneten Harnkontrollen unterziehen (Harnabgabe unter Sicht) und nehme zur Kenntnis, dass ein Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder meinen Gesundheitszustand gefährden, zum Ausschluss aus der Substitutionsbehandlung führen kann. Zum Abbruch der Substitutionsbehandlung kann ferner führen:
 3.1. die Weitergabe oder i.v.-Anwendung des Substitutionsmittels,
 3.2. widerrechtlicher Handel mit Suchtgiften oder suchtmittelhaltigen Arzneimitteln,
 3.3. missbräuchliche Verwendung von Rezepten,
 3.4. unentschuldigtes Fernbleiben zu den vereinbarten Terminen beim Arzt oder bei der Ärztin bzw. beim Betreuer oder der Betreuerin,
 3.5. Gewaltausübung bzw. –androhung.
-- 4. Ich wurde darüber informiert, dass die Weitergabe des Substitutionsmittels nach dem Suchtmittelgesetz gerichtlich strafbar ist.
-- 5. Ich verpflichte mich, mich den notwendigen medizinischen Untersuchungen und Behandlungen zu unterziehen und erforderlichenfalls regelmäßig an den mit der Beratungsstelle vereinbarten Einzel- und/oder Gruppensitzungen aktiv teilzunehmen.
-- 6. Ich bestätige, dass ich über die mit der Substitutionstherapie verbundenen Risiken, insbesondere im Hinblick auf die Gefährdung, die durch eine zusätzliche Einnahme von Drogen, Medikamenten und/oder Alkohol für mich bzw. durch illegale Weitergabe des Substitutionsmittels für Dritte entstehen kann, informiert wurde.
-- 7. Ich wurde davon in Kenntnis gesetzt, dass der Beginn und die Beendigung meiner Substitutionsbehandlung der Bezirksverwaltungsbehörde (Amtsarzt/Amtsärztin) gemeldet werden. Meine Behandlung wird ferner dem Amtsarzt/der Amtsärztin im Wege der Vidierung der Dauerverschreibung oder Vorlage der Einzelverschreibung bekannt gegeben. Weiters wird die Einstellung auf das Substitutionsmittel, der Beginn und die Beendigung der Behandlung zur Registrierung dem Bundesministerium für Gesundheit und Frauen gemeldet. Es ist ein Ausschlussgrund für die Behandlung, wenn ich bereits von einem anderen Arzt substituiert werde. Mehrfachsubstitution ist über das im Bundesministerium für Gesundheit und Frauen geführte Substitutionsregister zu erkennen.
-- 8. Ich wurde darauf aufmerksam gemacht, dass mir nach Maßgabe der einschlägigen Bestimmungen der Suchtgiftverordnung nur in besonders begründeten Ausnahmefällen mehrere Tagesdosen ausgefolgt werden dürfen und dass ich mit nach Hause genommene Substitutionsmittel für Kinder unerreichbar aufzubewahren habe.
-- 9. Ich nehme zur Kenntnis und bin einverstanden, dass ich den/die behandelnde/n Arzt/Ärztin im Interesse der notwendigen Gesamtkoordination der Behandlung von der ärztlichen Verschwiegenheitspflicht gegenüber allen anderen in die Substitutionsbehandlung eingebundenen Stellen, die im Rahmen der Behandlung gesundheitsbezogene Maßnahmen (§11 Abs.2 Suchtmittelgesetz) durchführen, entbinde.
-Zusätzliche Vereinbarungen:
-Ort: Datum:
-Unterschrift des Patienten/der Unterschrift des Arztes/der
-Patientin: Ärztin:
+4. Ich wurde darüber informiert, dass die Weitergabe des Substitutionsmittels nach dem Suchtmittelgesetz gerichtlich strafbar ist.
+5. Ich verpflichte mich, mich den notwendigen medizinischen Untersuchungen und Behandlungen zu unterziehen und erforderlichenfalls regelmäßig an den mit der Beratungsstelle vereinbarten Einzel- und/oder Gruppensitzungen aktiv teilzunehmen.
+6. Ich bestätige, dass ich über die mit der Substitutionstherapie verbundenen Risiken, insbesondere im Hinblick auf die Gefährdung, die durch eine zusätzliche Einnahme von Drogen, Medikamenten und/oder Alkohol für mich bzw. durch illegale Weitergabe des Substitutionsmittels für Dritte entstehen kann, informiert wurde.
+7. Ich wurde davon in Kenntnis gesetzt, dass der Beginn und die Beendigung meiner Substitutionsbehandlung der Bezirksverwaltungsbehörde (Amtsarzt/Amtsärztin) gemeldet werden. Meine Behandlung wird ferner dem Amtsarzt/der Amtsärztin im Wege der Vidierung der Dauerverschreibung oder Vorlage der Einzelverschreibung bekannt gegeben. Weiters wird die Einstellung auf das Substitutionsmittel, der Beginn und die Beendigung der Behandlung zur Registrierung dem Bundesministerium für Gesundheit gemeldet. Es ist ein Ausschlussgrund für die Behandlung, wenn ich bereits von einem anderen Arzt substituiert werde. Mehrfachsubstitution ist über das im Bundesministerium für Gesundheit geführte Substitutionsregister zu erkennen.
+8. Ich wurde darauf aufmerksam gemacht, dass mir nach Maßgabe der einschlägigen Bestimmungen der Suchtgiftverordnung nur in besonders begründeten Ausnahmefällen mehrere Tagesdosen ausgefolgt werden dürfen und dass ich mit nach Hause genommene Substitutionsmittel für Kinder unerreichbar aufzubewahren habe.
+(Anm.: 9 aufgehoben durch BGBl. II Nr. 485/2009)
+| Zusätzliche Vereinbarungen: |
+| Ort: | Datum: |
+| Unterschrift des Patienten/der Patientin: | Unterschrift des Arztes/der Ärztin: |
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40085096","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
