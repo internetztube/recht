@@ -20,26 +20,26 @@ language_status: "official"
 (2) Dieser Verordnung unterliegen die im Anhang dieser Verordnung erfaßten Stoffe in Substanz sowie, soweit nicht auf psychotrope Stoffe in Substanz Bezug genommen wird, Zubereitungen, die psychotrope Stoffe enthalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103166","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40113836","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-Erzeugung, Verarbeitung, Umwandlung, Erwerb, Besitz und Abgabe
-§2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen ist, außer in den im §30 Abs.3 Z1 Suchtmittelgesetz angeführten Fällen des Erwerbes und Besitzes und, sofern die §§6 und 7 nicht anderes bestimmen, unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen nur nach Maßgabe einer Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend gestattet.
-(2) Bewilligungen gemäß Abs.1 dürfen, soweit Abs.3 nicht anderes bestimmt, nur Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß §94 Z32 der Gewerbeordnung und jeweils nur im notwendigen Umfang erteilt werden.
-(3) Bewilligungen zur Erzeugung, Verarbeitung, zum Erwerb und Besitz von psychotropen Stoffen können unbeschadet des Abs.2 auch Personen erteilt werden, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind, sofern hiefür ein psychotroper Stoff benötigt wird (§6 Abs.5 Suchtmittelgesetz).
-(4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs.2 oder 3 ist beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis 30.September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
+**Erzeugung, Verarbeitung, Umwandlung, Erwerb, Besitz und Abgabe**
+§ 2. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen ist, außer in den im § 30 Abs. 3 Z 1 Suchtmittelgesetz angeführten Fällen des Erwerbes und Besitzes und, sofern die §§ 6 und 7 nicht anderes bestimmen, unbeschadet allfälliger nach anderen Rechtsvorschriften erforderlicher Bewilligungen nur nach Maßgabe einer Bewilligung des Bundesministers für Gesundheit gestattet.
+(2) Bewilligungen gemäß Abs. 1 dürfen, soweit Abs. 3 nicht anderes bestimmt, nur Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung und jeweils nur im notwendigen Umfang erteilt werden.
+(3) Bewilligungen zur Erzeugung, Verarbeitung, zum Erwerb und Besitz von psychotropen Stoffen können unbeschadet des Abs. 2 auch Personen erteilt werden, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind, sofern hiefür ein psychotroper Stoff benötigt wird (§ 6 Abs. 5 Suchtmittelgesetz).
+(4) Der Antrag auf Erteilung einer Bewilligung gemäß Abs. 2 oder 3 ist beim Bundesministerium für Gesundheit mit dem hiefür aufgelegten Formblatt bis 30. September jeden Jahres zu stellen. Der Antrag hat zumindest nachstehende Angaben und Nachweise zu enthalten:
 - 1. die Firma sowie die Anschrift des Antragstellers,
 - 2. den Nachweis der gewerberechtlichen Berechtigung, auf Grund derer der Antragsteller seine Tätigkeit ausübt,
-- 2a. bei Anträgen gemäß Abs.2 den Nachweis einer gültigen Bewilligung gemäß §63 Abs.1 des Arzneimittelgesetzes (BGBl. Nr.185/1983);
-- 2b. jener psychotrope Stoff bzw. eine Auflistung jener psychotropen Stoffe, für den bzw. die um Bewilligung eingekommen wird, einschließlich des Zwecks (der Zwecke) gemäß Abs.2 oder 3, für den (die) der psychotrope Stoff benötigt wird;
-- 3. die Benennung eines Verantwortlichen im Sinne des §9 Verwaltungsstrafgesetz1991,
+- 2a. bei Anträgen gemäß Abs. 2 den Nachweis einer gültigen Bewilligung gemäß § 63 Abs. 1 des Arzneimittelgesetzes (BGBl. Nr. 185/1983), sofern Arzneimittel hergestellt, kontrolliert oder in Verkehr gebracht werden;
+- 2b. jener psychotrope Stoff bzw. eine Auflistung jener psychotropen Stoffe, für den bzw. die um Bewilligung eingekommen wird, einschließlich des Zwecks (der Zwecke) gemäß Abs. 2 oder 3, für den (die) der psychotrope Stoff benötigt wird;
+- 3. die Benennung eines Verantwortlichen im Sinne des § 9 Verwaltungsstrafgesetz 1991,
 - 4. die Art und den Verwendungszweck der psychotropen Stoffe sowie eine schätzungsweise Zusammenstellung jener psychotropen Stoffe, deren Einfuhr oder Erzeugung im folgenden Kalenderjahr beabsichtigt ist,
 - 5. bei Erzeugung, Verarbeitung oder Umwandlung von psychotropen Stoffen eine kurze Beschreibung der Arbeitsvorgänge und die Nennung der Ausgangsstoffe und Endprodukte,
 - 6. eine Beschreibung des Standortes des Betriebes und der Lagerstätte(n) einschließlich der Sicherungsmaßnahmen gegen unbefugte Entnahme der psychotropen Stoffe.
 (5) Die Bewilligung wird jeweils bis zum Ende des nächstfolgenden Kalenderjahres erteilt.
 (6) Die Bewilligung ist zu versagen, wenn
 - 1. kein Bedarf für einen psychotropen Stoff gegeben ist,
-- 2. ein Verantwortlicher (Abs.4 Z3) nicht benannt ist oder
-- 3. Tatsachen vorliegen, aus denen sich begründete Bedenken ergeben, daß der Verantwortliche seine Aufabe (Anm.: richtig: Aufgabe) nicht uneingeschränkt erfüllen kann, oder
+- 2. ein Verantwortlicher (Abs. 4 Z 3) nicht benannt ist oder
+- 3. Tatsachen vorliegen, aus denen sich begründete Bedenken ergeben, dass der Verantwortliche seine Aufgabe nicht uneingeschränkt erfüllen kann, oder
 - 4. Tatsachen vorliegen, aus denen sich sonstige erhebliche Bedenken hinsichtlich der Zuverlässigkeit des Verantwortlichen, des Antragstellers, seines gesetzlichen Vertreters oder bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten ergeben, oder
 - 5. keine ausreichenden Sicherungen gegen unbefugte Entnahmen von psychotropen Stoffen vorhanden sind oder
 - 6. die Sicherheit oder Kontrolle des Verkehrs oder der Gebarung mit psychotropen Stoffen aus anderen als den in den Ziffern 1 bis 5 genannten Gründen nicht gewährleistet ist.
@@ -55,9 +55,9 @@ erteilt werden.
 (2) Die Bewilligung ist jedenfalls zu widerrufen, wenn die Voraussetzungen für ihre Erteilung schon ursprünglich nicht vorgelegen oder weggefallen sind oder wenn die hinsichtlich des Verkehrs und der Gebarung mit psychotropen Stoffen bestehenden Vorschriften nicht befolgt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12141460","since":"1998-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40113837","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-§4. Personen, denen eine Bewilligung gemäß §2 erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales jede Änderung der im §2 Abs.4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der psychotropen Stoffe, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person oder in der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
+§ 4. Personen, denen eine Bewilligung gemäß § 2 erteilt worden ist, haben dem Bundesministerium für Gesundheit jede Änderung der im § 2 Abs. 4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der psychotropen Stoffe, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person oder in der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40103168","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
@@ -66,45 +66,45 @@ erteilt werden.
 (2) Den im § 2 Abs. 3 Genannten ist die Inverkehrsetzung von psychotropen Stoffen oder der unter Verwendung eines psychotropen Stoffes hergestellten Erzeugnisse, sofern eine Rückgewinnung von psychotropen Stoffen durch leicht anwendbare Mittel möglich ist, nicht gestattet (§ 6 Abs. 7 Suchtmittelgesetz).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141462","since":"1998-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40113838","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-§6. (1) Wissenschaftlichen Instituten oder öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalten ist die Erzeugung und Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen gestattet, sofern sie über eine Bestätigung der Aufsichtsbehörde verfügen, daß sie den psychotropen Stoff zur Erfüllung ihrer Aufgabe benötigen; eine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales ist nicht erforderlich.
-(2) Die Abgabe von psychotropen Stoffen an solche Institute oder Anstalten darf nur gegen Vorweisung der im Abs.1 genannten aufsichtsbehördlichen Bestätigung erfolgen. Die Bestätigung ist bei Universitätsinstituten vom Rektor, bei sonstigen öffentlichen wissenschaftlichen Instituten oder bei öffentlichen Anstalten von der mit der Aufsicht hierüber betrauten Behörde auszustellen. Über die Ausstellung oder Versagung der Bestätigung an private wissenschaftliche Institute entscheidet die Bezirksverwaltungsbehörde.
-(3) Die im Abs.2 vorgesehenen Bestätigungen werden einem wissenschaftlichen Institut oder einer öffentlichen Anstalt für den fortlaufenden Bezug auf unbestimmte Dauer dahingehend ausgestellt, daß es/sie bestimmter oder sämtlicher psychotroper Stoffe zur Erfüllung seiner/ihrer Aufgaben bedarf. Die Bestätigung ist von der Behörde, die sie ausgestellt hat, einzuziehen, wenn das Institut aufgelassen wird oder die Notwendigkeit des Bezuges entfällt.
+§ 6. (1) Wissenschaftlichen Instituten oder öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalten ist die Erzeugung und Verarbeitung, Umwandlung, der Erwerb und Besitz von psychotropen Stoffen gestattet, sofern sie über eine Bestätigung der Aufsichtsbehörde verfügen, daß sie den psychotropen Stoff zur Erfüllung ihrer Aufgabe benötigen; eine Bewilligung des Bundesminister für Gesundheit ist nicht erforderlich.
+(2) Die Abgabe von psychotropen Stoffen an solche Institute oder Anstalten darf nur gegen Vorweisung der im Abs. 1 genannten aufsichtsbehördlichen Bestätigung erfolgen. Die Bestätigung ist bei Universitätsinstituten vom Rektor, bei sonstigen öffentlichen wissenschaftlichen Instituten oder bei öffentlichen Anstalten von der mit der Aufsicht hierüber betrauten Behörde auszustellen. Über die Ausstellung oder Versagung der Bestätigung an private wissenschaftliche Institute entscheidet die Bezirksverwaltungsbehörde.
+(3) Die im Abs. 2 vorgesehenen Bestätigungen werden einem wissenschaftlichen Institut oder einer öffentlichen Anstalt für den fortlaufenden Bezug auf unbestimmte Dauer dahingehend ausgestellt, daß es/sie bestimmter oder sämtlicher psychotroper Stoffe zur Erfüllung seiner/ihrer Aufgaben bedarf. Die Bestätigung ist von der Behörde, die sie ausgestellt hat, einzuziehen, wenn das Institut aufgelassen wird oder die Notwendigkeit des Bezuges entfällt.
 (4) In der Bestätigung ist die zum Empfang des psychotropen Stoffes bevollmächtigte Person, das ist der Leiter oder ein von ihm beauftragter Angestellter des Institutes, zu bezeichnen. Der Bevollmächtigte hat der abgebenden Unternehmung mittels Empfangsbestätigung (Gegenschein) die Abgabe des bezogenen psychotropen Stoffes jeweils zu bestätigen. Bedient sich der Bevollmächtigte zur Abholung oder Übernahme einer Mittelsperson, so ist der psychotrope Stoff nur auf Grund eines vom Bevollmächtigten unterfertigten Bestellscheines auszufolgen, der von der Mittelsperson an Stelle der Empfangsbestätigung abzugeben ist. Die Zusendung von psychotropen Stoffen im Bahn-, Post-, Schiffahrts- und Luftverkehr hat an das Institut oder die Anstalt zu Handen des Bevollmächtigten zu erfolgen; in diesem Falle ersetzen die Belege über die Absendung die Empfangsbestätigung.
-(5) Die für die Ausstellung der Bestätigung gemäß Abs.2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit psychotropen Stoffen zu überwachen und dem Bundesministerium für Arbeit, Gesundheit und Soziales auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Arbeit, Gesundheit und Soziales von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs.1 in Kenntnis zu setzen.
+(5) Die für die Ausstellung der Bestätigung gemäß Abs. 2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit psychotropen Stoffen zu überwachen und dem Bundesministerium für Gesundheit auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Gesundheit von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs. 1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40103170","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40113839","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-§7. (1) Die Organe des öffentlichen Sicherheitsdienstes der Bundesgendarmerie, der Bundespolizeidirektionen, des Bundesministeriums für Inneres, die Organe der Zollwache sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
-(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
-(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend, als sie diese für die notärztliche Tätigkeit benötigen.
-(3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesministers für Arbeit, Gesundheit und Soziales.
-(4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Zahnärzte, Dentisten, Tierärzte, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden sind, ist §2 Abs.1 nicht anzuwenden.
+§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes der Bundesgendarmerie, der Bundespolizeidirektionen, des Bundesministeriums für Inneres, die Organe der Zollwache sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesminister für Gesundheit, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
+(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
+(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die notärztliche Tätigkeit benötigen.
+(3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesminister für Gesundheit.
+(4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Zahnärzte, Dentisten, Tierärzte, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden sind, ist § 2 Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40103171","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40113840","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
 **Dokumentation**
-§8. (1) Erzeuger pharmazeutischer Zubereitungen und Arzneimittelgroßhändler sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen Bezug und Abgabe einschließlich Bezugsquelle und Abnehmer ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
-(2) Die im §2 Abs.3 Genannten sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen der Bezug einschließlich der Bezugsquelle ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
-(3) Die Vormerkungen nach den Abs.1 und 2, die auch automationsunterstützt geführt werden können, sind samt den dazu gehörenden Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Über die Eignung der jeweiligen Vormerkungen entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
-(4) Die öffentlichen Apotheken und Anstaltsapotheken, die ärztlichen und tierärztlichen Hausapotheken, die Krankenanstalten, die organisierten Notarztdienste und die Kliniken der veterinärmedizinischen Universität, ferner die in §6 genannten Institute und Anstalten haben über den Bezug von psychotropen Stoffen in Substanz für den Zeitraum von drei Jahren derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen hierüber Auskünfte erteilen können. Abs.3 zweiter bis vierter Satz ist anzuwenden.
+§ 8. (1) Erzeuger pharmazeutischer Zubereitungen und Arzneimittelgroßhändler sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen Bezug und Abgabe einschließlich Bezugsquelle und Abnehmer ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
+(2) Die im § 2 Abs. 3 Genannten sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen der Bezug einschließlich der Bezugsquelle ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
+(3) Die Vormerkungen nach den Abs. 1 und 2, die auch automationsunterstützt geführt werden können, sind samt den dazu gehörenden Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Über die Eignung der jeweiligen Vormerkungen entscheidet der Bundesminister für Gesundheit. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
+(4) Die öffentlichen Apotheken und Anstaltsapotheken, die ärztlichen und tierärztlichen Hausapotheken, die Krankenanstalten, die organisierten Notarztdienste und die Kliniken der veterinärmedizinischen Universität, ferner die in § 6 genannten Institute und Anstalten haben über den Bezug von psychotropen Stoffen in Substanz für den Zeitraum von drei Jahren derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen hierüber Auskünfte erteilen können. Abs. 3 zweiter bis vierter Satz ist anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40103173","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40113841","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
 **Nachweisungen**
-§9. (1) Die im §2 Abs.2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31.Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Verkehr mit psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung im abgelaufenen Kalenderjahr vorzulegen. Die im §2 Abs.3 Genannten haben bis zum 31.Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Bezug von psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen.
-(2) Die Nachweisungen gemäß Abs.1 haben folgende Angaben zu enthalten:
+§ 9. (1) Die im § 2 Abs. 2 genannten Erzeuger und Arzneimittelgroßhändler haben bis zum 31. Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Verkehr mit psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung im abgelaufenen Kalenderjahr vorzulegen. Die im § 2 Abs. 3 Genannten haben bis zum 31. Jänner jeden Jahres dem Bundesamt für Sicherheit im Gesundheitswesen in zweifacher Ausfertigung Nachweisungen über den Bezug von psychotropen Stoffen sowie deren Erzeugung, Verarbeitung und Umwandlung von Suchtgift im abgelaufenen Kalenderjahr vorzulegen.
+(2) Die Nachweisungen gemäß Abs. 1 haben folgende Angaben zu enthalten:
 - 1. den Namen oder die Firma und den Standort,
 - 2. den Bestand an psychotropen Stoffen,
 - 3. die Verwendung der psychotropen Stoffe,
 - 4. den Bezug von psychotropen Stoffen einschließlich der Einfuhren nach Österreich sowie
-- 5. bei Erzeugern und Arzneimittelgroßhändlern (§2 Abs.2) auch die Abgänge an psychotropen Stoffen einschließlich der Ausfuhr aus Österreich.
-(3) Für die Nachweisungen sind die hiefür vom Bundesministerium für Arbeit, Gesundheit und Soziales aufgelegten Formblätter zu verwenden.
-(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesministerium für Gesundheit, Familie und Jugend bis längstens 10.Juni jeden Jahres die zur Berichterstattung über psychotrope Stoffe an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
+- 5. bei Erzeugern und Arzneimittelgroßhändlern (§ 2 Abs. 2) auch die Abgänge an psychotropen Stoffen einschließlich der Ausfuhr aus Österreich.
+(3) Für die Nachweisungen sind die hiefür vom Bundesministerium für Gesundheit aufgelegten Formblätter zu verwenden.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesminister für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über psychotrope Stoffe an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40103174","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
@@ -114,54 +114,54 @@ erteilt werden.
 (2) Der Arzt oder Zahnarzt darf pro Verschreibung höchstens den sich aus der Fachinformation ergebenden Bedarf für zwei Monate, den der Patient hinsichtlich eines Arzneimittels, das einen psychotropen Stoffe enthält, hat, in der hiefür in Betracht kommenden Packungsgröße verschreiben. Erweisen sich diese Mengen für einen Patienten als unzureichend, so ist die Verschreibung vom Arzt oder Zahnarzt durch den Vermerk „necesse est“ zu kennzeichnen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12141467","since":"1998-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40113842","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
 **Abgabe durch Apotheken**
-§11. (1) Unbeschadet der arzneimittelrechtlichen Bestimmungen ist den Apotheken die Abgabe von Arzneimitteln, die psychotrope Stoffe enthalten, verboten, soweit das Rezept nicht den Vorschriften des §10 Abs.2 entspricht.
-(2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von psychotropen Stoffen unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales mitzuteilen.
+§ 11. (1) Unbeschadet der arzneimittelrechtlichen Bestimmungen ist den Apotheken die Abgabe von Arzneimitteln, die psychotrope Stoffe enthalten, verboten, soweit das Rezept nicht den Vorschriften des § 10 Abs. 2 entspricht.
+(2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von psychotropen Stoffen unverzüglich dem Bundesministerium für Gesundheit mitzuteilen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40071774","since":"2005-12-14","amended_by":"BGBl. II Nr. 409/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40113843","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
 **Ein-, Aus- und Durchfuhr**
-§12. (1) Die Ein- und Ausfuhr von psychotropen Stoffen ist, außer in den im §17a dieser Verordnung oder §30 Abs.2 Z1 Suchtmittelgesetz genannten Fällen der Ein- oder Ausfuhr, verboten, sofern der Bundesminister für Gesundheit und Frauen hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von psychotropen Stoffen ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im §2 Abs.3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß §2 Abs.3 erteilten Bewilligung erteilt werden.
-(2) Die Bewilligung zur Ein- oder Ausfuhr von psychotropen Stoffen ist beim Bundesministerium für Arbeit, Gesundheit und Soziales unter Verwendung der hiefür aufgelegten Formblätter oder von Ablichtungen dieser Formblätter zu beantragen.
+§ 12. (1) Die Ein- und Ausfuhr von psychotropen Stoffen ist, außer in den im § 17a dieser Verordnung oder § 30 Abs. 2 Z 1 Suchtmittelgesetz genannten Fällen der Ein- oder Ausfuhr, verboten, sofern der Bundesminister für Gesundheit hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von psychotropen Stoffen ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im § 2 Abs. 3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß § 2 Abs. 3 erteilten Bewilligung erteilt werden.
+(2) Die Bewilligung zur Ein- oder Ausfuhr von psychotropen Stoffen ist beim Bundesministerium für Gesundheit unter Verwendung der hiefür aufgelegten Formblätter oder von Ablichtungen dieser Formblätter zu beantragen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40071775","since":"2005-12-14","amended_by":"BGBl. II Nr. 409/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40113844","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-§13. (1) Im Einfuhrantrag ist anzugeben:
+§ 13. (1) Im Einfuhrantrag ist anzugeben:
 - 1. der Name und die Anschrift des Importeurs;
 - 2. der Name und die Anschrift des Exporteurs;
 - 3. das Ausfuhrland;
-  - 4. a) die Art und Menge der psychotropen Stoffe und das Gewicht der darin enthaltenen Base in Gramm;
+- 4. a) die Art und Menge der psychotropen Stoffe und das Gewicht der darin enthaltenen Base in Gramm;
   - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Gehalt an psychotropen Stoffen pro Stück in Milligramm; bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Gehalt an psychotropen Stoffen pro 1 Milliliter in Milligramm;
 - 5. der Verwendungszweck;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
-(2) Eine Einfuhrbewilligung ist nur nach Maßgabe des Bedarfes zu erteilen. Das Bundesministerium für Arbeit, Gesundheit und Soziales übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie zwei Ausfertigungen der Einfuhrbewilligung an den Importeur. Dieser übermittelt eine Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die andere Ausfertigung dient der zollamtlichen Abfertigung.
-(3) Sofern Beginn und Ende der Geltungsdauer der Einfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Einfuhr bis zum 20.Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Einfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
+(2) Eine Einfuhrbewilligung ist nur nach Maßgabe des Bedarfes zu erteilen. Das Bundesministerium für Gesundheit übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie zwei Ausfertigungen der Einfuhrbewilligung an den Importeur. Dieser übermittelt eine Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die andere Ausfertigung dient der zollamtlichen Abfertigung.
+(3) Sofern Beginn und Ende der Geltungsdauer der Einfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Einfuhr bis zum 20. Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Einfuhr dem Bundesministerium für Gesundheit anzuzeigen.
 (4) Die wiederholte Verwendung einer Einfuhrbewilligung zu Teilbezügen ist nicht zulässig.
-(5) Die Einfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Nicht benützte Einfuhrbewilligungen sind spätestens nach Ablauf der Geltungsdauer an das Bundesministerium für Arbeit, Gesundheit und Soziales zurückzusenden.
-(6) Der Eingang der eingeführten Sendung beim Empfänger im Inland ist von diesem unter Angabe von Art und Menge des eingeführten Stoffes unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales mit dem von diesem hiefür aufgelegten Formblatt bekanntzugeben.
+(5) Die Einfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Nicht benützte Einfuhrbewilligungen sind spätestens nach Ablauf der Geltungsdauer an das Bundesministerium für Gesundheit zurückzusenden.
+(6) Der Eingang der eingeführten Sendung beim Empfänger im Inland ist von diesem unter Angabe von Art und Menge des eingeführten Stoffes unverzüglich dem Bundesministerium für Gesundheit mit dem von diesem hiefür aufgelegten Formblatt bekanntzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40071776","since":"2005-12-14","amended_by":"BGBl. II Nr. 409/2005"} -->
+<!-- {"label":"§ 14","id":"NOR40113845","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-§14. (1) Im Ausfuhrantrag sind anzugeben:
+§ 14. (1) Im Ausfuhrantrag sind anzugeben:
 - 1. der Name und die Anschrift des Exporteurs;
 - 2. der Name und die Anschrift des ausländischen Importeurs;
 - 3. das Bestimmungsland samt Bezeichnung und Anschrift der im Bestimmungsland für die Einfuhr zuständigen Behörde;
 - 4. die Einfuhrbewilligung der Behörde des Bestimmungslandes samt Geschäftszahl und Datum;
-  - 5. a) die Art und Menge der psychotropen Stoffe und das Gewicht der darin enthaltenen Base in Gramm;
+- 5. a) die Art und Menge der psychotropen Stoffe und das Gewicht der darin enthaltenen Base in Gramm;
   - b) bei Zubereitungen die Zulassungsnummer, die Anzahl der Packungen, die Packungsgröße oder Stückzahl; bei Bulkware das Nettogewicht, der Gehalt an psychotropen Stoffen pro Stück in Milligramm; bei unaufgeteilten Zubereitungen wie insbesondere Ampullen oder Durchstichflaschen die nominelle Füllmenge pro Stück, der Gehalt an psychotropen Stoffen pro 1 Milliliter in Milligramm;
 - 6. Ort und Datum des Antrags sowie die Unterschrift des Zeichnungsberechtigten.
 (2) Bei Ausfuhr nach Ländern, die keine Einfuhrbewilligung ausstellen, ist zu dem Ausfuhrantrag eine Bestätigung der zuständigen Behörde des Bestimmungslandes darüber einzubringen, daß der Empfänger zur Einfuhr der im Antrag bezeichneten Stoffe berechtigt ist.
-(3) Sofern Beginn und Ende der Geltungsdauer der Ausfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Ausfuhr bis zum 20.Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Ausfuhr dem Bundesministerium für Arbeit, Gesundheit und Soziales anzuzeigen.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales bewilligt die Ausfuhr unter Bedachtnahme auf die vom Exporteur beizubringende Einfuhrbewilligung oder Einfuhrbestätigung (Abs.1 Z4, Abs.2) auf dem hiezu aufgelegten Formblatt in dreifacher Ausfertigung.
-(5) Das Bundesministerium für Arbeit, Gesundheit und Soziales übersendet eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Die beiden weiteren Ausfertigungen übersendet das Bundesministerium für Arbeit, Gesundheit und Soziales an den Exporteur; eine Ausfertigung dient zur zollamtlichen Abfertigung, die andere ist der Sendung anzuschließen.
+(3) Sofern Beginn und Ende der Geltungsdauer der Ausfuhrbewilligung nicht in dasselbe Kalenderjahr fallen, hat der Antragsteller, wenn die Ausfuhr bis zum 20. Dezember des Jahres, in dem der Beginn der Geltungsdauer liegt, erfolgt, die bis dahin erfolgte Ausfuhr dem Bundesministerium für Gesundheit anzuzeigen.
+(4) Der Bundesminister für Gesundheit bewilligt die Ausfuhr unter Bedachtnahme auf die vom Exporteur beizubringende Einfuhrbewilligung oder Einfuhrbestätigung (Abs. 1 Z 4, Abs. 2) auf dem hiezu aufgelegten Formblatt in dreifacher Ausfertigung.
+(5) Das Bundesministerium für Gesundheit übersendet eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Die beiden weiteren Ausfertigungen übersendet das Bundesministerium für Gesundheit an den Exporteur; eine Ausfertigung dient zur zollamtlichen Abfertigung, die andere ist der Sendung anzuschließen.
 (6) Die Ausfuhrbewilligung ist nicht übertragbar und gilt für die Dauer von sechs Monaten, vom Tag der Ausstellung an gerechnet. Endet die Geltungsdauer der ausländischen Einfuhrbewilligung zu einem früheren Zeitpunkt, so endet gleichzeitig auch die Geltungsdauer der Ausfuhrbewilligung.
-(7) Die erfolgte Ausfuhr ist vom Absender unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales unter Verwendung des hiefür aufgelegten Formblattes anzuzeigen.
-(8) Spätestens nach Ablauf der Geltungsdauer sind nicht benützte Ausfuhrbewilligungen an das Bundesministerium für Arbeit, Gesundheit und Soziales zurückzusenden.
+(7) Die erfolgte Ausfuhr ist vom Absender unverzüglich dem Bundesministerium für Gesundheit unter Verwendung des hiefür aufgelegten Formblattes anzuzeigen.
+(8) Spätestens nach Ablauf der Geltungsdauer sind nicht benützte Ausfuhrbewilligungen an das Bundesministerium für Gesundheit zurückzusenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12141471","since":"1998-01-01"} -->
@@ -169,35 +169,32 @@ erteilt werden.
 § 15. Die Ein- oder Ausfuhr von psychotropen Stoffen unter der Anschrift eines Postfaches oder einer Bank für Rechnung eines Dritten ist verboten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12141472","since":"1998-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40113846","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-§16. (1) Die Durchfuhr von psychotropen Stoffen ist verboten, sofern den Begleitpapieren nicht eine Ausfuhrbewilligung des Versandlandes angeschlossen ist; solche Sendungen sind von den Zollorganen der Bezirksverwaltungsbehörde anzuzeigen.
-(2) Soll eine zur Durchfuhr bestimmte Sendung in ein anderes als das in der Ausfuhrbewilligung des Versandlandes bezeichnete Bestimmungsland weitergeleitet werden, so ist gemäß §14 beim Bundesministerium für Arbeit, Gesundheit und Soziales um die Bewilligung der Ausfuhr dieser Sendung anzusuchen. Die erteilte Ausfuhrbewilligung ist im weiteren Zollverfahren entsprechend §14 Abs.4 und 5 zu behandeln.
+§ 16. (1) Die Durchfuhr von psychotropen Stoffen ist verboten, sofern den Begleitpapieren nicht eine Ausfuhrbewilligung des Versandlandes angeschlossen ist; solche Sendungen sind von den Zollorganen der Bezirksverwaltungsbehörde anzuzeigen.
+(2) Soll eine zur Durchfuhr bestimmte Sendung in ein anderes als das in der Ausfuhrbewilligung des Versandlandes bezeichnete Bestimmungsland weitergeleitet werden, so ist gemäß § 14 beim Bundesministerium für Gesundheit um die Bewilligung der Ausfuhr dieser Sendung anzusuchen. Die erteilte Ausfuhrbewilligung ist im weiteren Zollverfahren entsprechend § 14 Abs. 4 und 5 zu behandeln.
 (3) Durchfuhrsendungen dürfen auch im Fall einer Zwischenlagerung im Inland keiner ihre Natur verändernden Behandlung unterzogen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40071777","since":"2005-12-14","amended_by":"BGBl. II Nr. 409/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40113847","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
 **Suchtstofflabor der Vereinten Nationen**
-§17. (1) Für die Ein- oder Ausfuhr von psychotropen Stoffen durch das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann, unbeschadet der §§12 Abs.2, 13 und 14, das in den Abs.2 bis 5 festgelegte vereinfachte Verfahren angewendet werden.
-(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit und Frauen den Vor- und Zunamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von psychotropen Stoffen verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit und Frauen unverzüglich schriftlich anzuzeigen.
-(3) Das Bundesministerium für Gesundheit und Frauen stellt dem Suchtstofflabor der Vereinten Nationen die zur Erteilung der Ein- und Ausfuhrbewilligung für psychotrope Stoffe verwendeten Formulare zur Verfügung. Im Falle einer beabsichtigten Ein- oder Ausfuhr befüllt das Suchtstofflabor der Vereinten Nationen ein entsprechendes Formular mit den gemäß §§13 Abs.1 Z1 bis 5 oder 14 Abs.1 Z1 bis 5 erforderlichen Angaben und legt das soweit ausgefüllte Formular dem Bundesministerium für Gesundheit und Frauen zur Erteilung der Bewilligung vor.
-(4) Nach erteilter Einfuhrbewilligung übermittelt das Bundesministerium für Gesundheit und Frauen die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie eine weitere Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die verbleibende dritte Ausfertigung dient der zollamtlichen Abfertigung.
-(5) Nach erteilter Ausfuhrbewilligung übermittelt das Bundesministerium für Gesundheit und Frauen die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Von den verbleibenden beiden Ausfertigungen dient eine zur zollamtlichen Abfertigung, die andere ist der Sendung anzuschließen.
-(6) Die Vereinten Nationen legen dem Bundesministerium für Gesundheit und Frauen bis zum 31.Jänner jedes Jahres für das jeweils vorangegangene Kalenderjahr eine Gesamtaufstellung der getätigten Ein- und Ausfuhren, geordnet nach psychotropen Stoffen sowie nach Ein- und Ausfuhrstaaten, vor. Diese Gesamtaufstellung ist von der gemäß Abs.2 benannten verantwortlichen Person zu zeichnen.
-(7) §13 Abs.2 erster Satz, 4 und 5 erster Satz sowie §14 Abs.2 und 4 und 6 gelten auch für vereinfachte Verfahren gemäß Abs.2 bis 5.
+§ 17. (1) Für die Ein- oder Ausfuhr von psychotropen Stoffen durch das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann, unbeschadet der §§ 12 Abs. 2, 13 und 14, das in den Abs. 2 bis 5 festgelegte vereinfachte Verfahren angewendet werden.
+(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit den Vor- und Zunamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von psychotropen Stoffen verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit unverzüglich schriftlich anzuzeigen.
+(3) Das Bundesministerium für Gesundheit stellt dem Suchtstofflabor der Vereinten Nationen die zur Erteilung der Ein- und Ausfuhrbewilligung für psychotrope Stoffe verwendeten Formulare zur Verfügung. Im Falle einer beabsichtigten Ein- oder Ausfuhr befüllt das Suchtstofflabor der Vereinten Nationen ein entsprechendes Formular mit den gemäß §§ 13 Abs. 1 Z 1 bis 5 oder 14 Abs. 1 Z 1 bis 5 erforderlichen Angaben und legt das soweit ausgefüllte Formular dem Bundesministerium für Gesundheit zur Erteilung der Bewilligung vor.
+(4) Nach erteilter Einfuhrbewilligung übermittelt das Bundesministerium für Gesundheit die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie eine weitere Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die verbleibende dritte Ausfertigung dient der zollamtlichen Abfertigung.
+(5) Nach erteilter Ausfuhrbewilligung übermittelt das Bundesministerium für Gesundheit die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Von den verbleibenden beiden Ausfertigungen dient eine zur zollamtlichen Abfertigung, die andere ist der Sendung anzuschließen.
+(6) Die Vereinten Nationen legen dem Bundesministerium für Gesundheit bis zum 31. Jänner jedes Jahres für das jeweils vorangegangene Kalenderjahr eine Gesamtaufstellung der getätigten Ein- und Ausfuhren, geordnet nach psychotropen Stoffen sowie nach Ein- und Ausfuhrstaaten, vor. Diese Gesamtaufstellung ist von der gemäß Abs. 2 benannten verantwortlichen Person zu zeichnen.
+(7) § 13 Abs. 2 erster Satz, 4 und 5 erster Satz sowie § 14 Abs. 2 und 4 und 6 gelten auch für vereinfachte Verfahren gemäß Abs. 2 bis 5.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40071778","since":"2005-12-14","amended_by":"BGBl. II Nr. 409/2005"} -->
+<!-- {"label":"§ 17a","id":"NOR40113848","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
 
-**Übermittlung von Proben sichergestellter psychotroper Stoffe**
-zwischen den nationalen Kontaktstellen der Mitgliedstaaten der
-Europäischen Union für Zwecke der Strafverfolgung, der Justiz oder
-der kriminaltechnischen Analyse
-§17a. (1) Das Bundesministerium für Inneres – Bundeskriminalamt ist nationale Kontaktstelle Österreichs gemäß Artikel3 Abs.1 des Beschlusses 2001/419/JI des Rates der Europäischen Union vom 28.Mai 2001 über die Übermittlung von Proben kontrollierter Stoffe, ABl. Nr.L150/1 vom 6.Juni 2001.
-(2) Das Bundesministerium für Inneres – Bundeskriminalamt kann Proben sichergestellter psychotroper Stoffe nach dem Verfahren der Abs.3 bis 9 an die im Amtsblatt der Europäischen Union veröffentlichten nationalen Kontaktstellen übermitteln sowie von diesen Kontaktstellen übermittelte psychotrope Stoffe in Empfang nehmen.
+**Übermittlung von Proben sichergestellter psychotroper Stoffe zwischen den nationalen Kontaktstellen der Mitgliedstaaten der Europäischen Union für Zwecke der Strafverfolgung, der Justiz oder der kriminaltechnischen Analyse**
+§ 17a. (1) Das Bundesministerium für Inneres – Bundeskriminalamt ist nationale Kontaktstelle Österreichs gemäß Artikel 3 Abs. 1 des Beschlusses 2001/419/JI des Rates der Europäischen Union vom 28. Mai 2001 über die Übermittlung von Proben kontrollierter Stoffe, ABl. Nr. L 150/1 vom 6. Juni 2001.
+(2) Das Bundesministerium für Inneres – Bundeskriminalamt kann Proben sichergestellter psychotroper Stoffe nach dem Verfahren der Abs. 3 bis 9 an die im Amtsblatt der Europäischen Union veröffentlichten nationalen Kontaktstellen übermitteln sowie von diesen Kontaktstellen übermittelte psychotrope Stoffe in Empfang nehmen.
 (3) Das Bundesministerium für Inneres – Bundeskriminalamt vereinbart mit jener nationalen Kontaktstelle des Mitgliedstaates,
-- 1. an die es eine Probe eines psychotropen Stoffes gemäß Abs.2 zu übermitteln beabsichtigt oder
+- 1. an die es eine Probe eines psychotropen Stoffes gemäß Abs. 2 zu übermitteln beabsichtigt oder
 - 2. von der es eine derartige Probe übermittelt erhalten soll,
 vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe. Für die Übermittlung ist das im Beschluss 2001/19/JI vorgesehene Begleitformular zu verwenden. Dieses vollständig und ordnungsgemäß ausgefüllte Begleitformular wird der Probe für die gesamte Beförderungsdauer angeschlossen.
 (4) Das Bundesministerium für Inneres – Bundeskriminalamt trifft mit der Kontaktstelle des übermittelnden Mitgliedstaates bzw. des empfangenden Mitgliedstaates vor Übermittlung eine Vereinbarung über die Verwendung der Probe. Die Probe kann zur Aufklärung und Verfolgung von Straftaten oder zur kriminaltechnischen Analyse der Probe verwendet werden. Die übermittelte Probe darf nur jene Menge umfassen, die für die Zwecke der Strafverfolgung, der Justiz oder für die kriminaltechnische Analyse der Probe erforderlich ist.
@@ -206,11 +203,11 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 - 2. Beförderung durch einen Boten,
 - 3. Beförderung über Diplomatenpost,
 - 4. Beförderung als (Express)-Einschreiben.
-(6) Macht die Übermittlung einer Probe die Beförderung durch das Hoheitsgebiet eines anderen Mitgliedstaats (Transit-Mitgliedstaat) erforderlich, so hat das Bundesministerium für Inneres - Bundeskriminalamt die nationale Kontaktstelle des Transit-Mitgliedstaats, durch dessen Hoheitsgebiet die Probe befördert wird, mittels einer Kopie des vollständig ausgefüllten Begleitformulars in Kenntnis zu setzen.
-(7) Wird die Beförderungsart gemäß Abs.5 Z1 gewählt, so darf der Beamte keine Uniform tragen. Er darf ferner im Zusammenhang mit der Beförderung keine anderen operativen Aufgaben wahrnehmen, es sei denn, dass dies mit den sonstigen Rechtsvorschriften vereinbar ist und zwischen dem die Probe übermittelnden und dem empfangenden Mitgliedstaat sowie einem allfälligen Transitstaat vereinbart wurde. Für Flugreisen im Rahmen der Beförderung einer Probe sind nur in einem Mitgliedstaat registrierte Fluggesellschaften in Anspruch zu nehmen.
-(8) Das Bundesministerium für Inneres - Bundeskriminalamt bestätigt dem übermittelnden Mitgliedstaat den Empfang der Probe unmittelbar nach deren Einlagen.
-(9) Das Bundesministerium für Inneres - Bundeskriminalamt hat das Bundesministerium für Gesundheit und Frauen mittels einer Kopie des Begleitformulars über eine bevorstehende Übermittlung bzw. den bevorstehenden Empfang einer Probe in Kenntnis zu setzen. Das Bundesministerium für Inneres - Bundeskriminalamt hat dem Bundesministerium für Gesundheit und Frauen ferner bis zum 31.Jänner jedes Jahres eine Gesamtaufstellung über alle im vorangegangenen Kalenderjahr übermittelten bzw. empfangenen Proben vorzulegen.
-(10) Die Bestimmungen der §§13 bis 16 über die Ein-, Aus- und Durchfuhr gelten für das in den Abs.1 bis 9 geregelte Verfahren nicht.
+(6) Macht die Übermittlung einer Probe die Beförderung durch das Hoheitsgebiet eines anderen Mitgliedstaats (Transit-Mitgliedstaat) erforderlich, so hat das Bundesministerium für Inneres – Bundeskriminalamt die nationale Kontaktstelle des Transit-Mitgliedstaats, durch dessen Hoheitsgebiet die Probe befördert wird, mittels einer Kopie des vollständig ausgefüllten Begleitformulars in Kenntnis zu setzen.
+(7) Wird die Beförderungsart gemäß Abs. 5 Z 1 gewählt, so darf der Beamte keine Uniform tragen. Er darf ferner im Zusammenhang mit der Beförderung keine anderen operativen Aufgaben wahrnehmen, es sei denn, dass dies mit den sonstigen Rechtsvorschriften vereinbar ist und zwischen dem die Probe übermittelnden und dem empfangenden Mitgliedstaat sowie einem allfälligen Transitstaat vereinbart wurde. Für Flugreisen im Rahmen der Beförderung einer Probe sind nur in einem Mitgliedstaat registrierte Fluggesellschaften in Anspruch zu nehmen.
+(8) Das Bundesministerium für Inneres – Bundeskriminalamt bestätigt dem übermittelnden Mitgliedstaat den Empfang der Probe unmittelbar nach deren Einlagen.
+(9) Das Bundesministerium für Inneres – Bundeskriminalamt hat das Bundesministerium für Gesundheit mittels einer Kopie des Begleitformulars über eine bevorstehende Übermittlung bzw. den bevorstehenden Empfang einer Probe in Kenntnis zu setzen. Das Bundesministerium für Inneres – Bundeskriminalamt hat dem Bundesministerium für Gesundheit ferner bis zum 31. Jänner jedes Jahres eine Gesamtaufstellung über alle im vorangegangenen Kalenderjahr übermittelten bzw. empfangenen Proben vorzulegen.
+(10) Die Bestimmungen der §§ 13 bis 16 über die Ein-, Aus- und Durchfuhr gelten für das in den Abs. 1 bis 9 geregelte Verfahren nicht.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12141474","since":"1998-01-01"} -->
