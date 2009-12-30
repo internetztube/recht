@@ -61,18 +61,7 @@ zu beantworten.
 § 6. Die Verordnung des Bundesministers für Finanzen über den bankaufsichtlichen Prüfungsbericht, BGBl. Nr. 119/1994, zuletzt geändert durch BGBl. II Nr. 410/2004, tritt mit 30. September 2005 außer Kraft; sie ist aber auf Geschäftsjahre, die vor dem 30. September 2005 enden, weiterhin anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40101497","since":"2008-12-30","amended_by":"BGBl. II Nr. 310/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40111081","since":"2009-12-30","amended_by":"BGBl. II Nr. 336/2009"} -->
 
-Anlage gemäß § 63 Abs. 5 und 7 BWG zum Prüfungsbericht
-Als Bankprüfer der (des) ................................................................................................. (Firma des
-Kreditinstituts) .............................................................................................. übermittle(n) ich (wir) über
-das Geschäftsjahr des Kreditinstituts/der Zweigstelle eines Kreditinstituts gemäß § 9 BWG/der Zweigstelle eines Finanzinstituts gemäß § 11 BWG/gemäß § 13 BWG vom xx. xx. xxxx bis zum xx. xx. xxxx sowie über dessen Jahresabschluss/deren Angaben gemäß § 44 Abs. 4 BWG zum xx. xx. xxxx die nachstehende Anlage zum Prüfungsbericht.
-Name, Telefonnummer und e-mail Adresse des Sachbearbeiters:
-Zur Prüfung nach § 63 Abs. 4 und 6 des Bankwesengesetzes habe(n) ich (wir) folgende besondere Prüfungshandlungen gesetzt:
-Prüfungsdauer (in Personentagen): ................................
-Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbesondere zu Geschäftsentwicklung, Risikolage, Ertrags- und Vermögenslage):
-Ich (wir) habe(n) diese Anlage auf Grund meiner (unserer) pflichtgemäßen Prüfung unter Beachtung der anerkannten Grundsätze über den Prüfungsumfang erstellt, die Angaben in Teil I bis VI der Anlage geben das Prüfungsergebnis wieder.
-(Datum)
-(Bankprüfer)
-(Anm.: Tabelle (Querformat) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
-BGBl. II Nr. 310/2008
+**Anlage**
+(Anm.: Anlage ist als PDF dokumentiert.)
