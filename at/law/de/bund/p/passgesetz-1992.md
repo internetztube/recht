@@ -364,7 +364,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40105908","since":"2009-06-16","amended_by":"BGBl. I Nr. 48/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40113337","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -381,6 +381,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (11) Die §§ 3 Abs. 2, 5 und 5a, 4a Abs. 1 Z 3 und 4, 8 Abs. 1, 9 Abs. 5 Z 1, 14 Abs. 1 Z 1 und Abs. 4, 15 Abs. 2 Z 1, Abs. 2a und 3, 16 Abs. 1, 2, 3 und 5, 17 Abs. 1, 19 Abs. 3 und 5, 22a Abs. 1, 3 und 5a, 22b Abs. 1, 22d samt Überschrift und 26 treten mit dem gemäß § 3 Abs. 8 festzulegenden Zeitpunkt in Kraft, gleichzeitig treten § 11 Abs. 3 und § 19 Abs. 7 und 8 außer Kraft. Mit Kundmachung dieses Bundesgesetzes in der Fassung BGBl. I Nr. 6/2009 darf ein Testbetrieb durchgeführt werden; die allein für den Testbetrieb verwendeten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes.
 (12) § 8 Abs. 5, die Überschrift des § 9 und § 17 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2009 treten mit 15. Juni 2009 in Kraft; gleichzeitig tritt § 9 Abs. 1 bis 4 außer Kraft.
 (13) In § 15a entfallen mit Ablauf des 14. Juni 2012 in Abs. 1 die Z 2 und in Abs. 2 Z 2 der erste Halbsatz; zu diesem Zeitpunkt bestehende Miteintragungen werden ungültig.
+(14) Die §§ 5 Abs. 1 Z 4 und 5, 6 Abs. 1 Z 7 und 8 sowie 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009, treten mit 1. Jänner 2010 in Kraft.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
@@ -406,3 +407,14 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, soweit es sich um Diplomatenpässe handelt, der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des § 23 die Bundesregierung betraut.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113333","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: Zu den §§ 5, 6 und 17, BGBl. Nr. 839/1992)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
