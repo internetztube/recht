@@ -2091,6 +2091,54 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 § 4. (Anm.: Abs. 1 und 2 betreffen andere Rechtsvorschrifent)
 (3) Artikel VI ist auf alle Erklärungen anzuwenden, die nach dem 30. Juni 2007 beim Notar oder Rechtsanwalt bzw. bei der Österreichischen Notariatskammer einlangen.
 
+## Art. 11 § 5
+<!-- {"label":"Art. 11 § 5","id":"NOR40114752","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 14, RGBl. Nr. 75/1871)**
+§ 5. § 14 Abs. 1 und 2 NO (Art. 2) ist anzuwenden, wenn die Ernennung zum Notar nach dem 31. Dezember 2009 erfolgt.
+
+## Art. 11 § 6
+<!-- {"label":"Art. 11 § 6","id":"NOR40114753","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 62a, RGBl. Nr. 75/1871)**
+§ 6. § 62a NO (Art. 2) ist auf Notariatsakte und notarielle Protokolle anzuwenden, die nach dem 31. Dezember 2009 errichtet werden.
+
+## Art. 11 § 7
+<!-- {"label":"Art. 11 § 7","id":"NOR40114754","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 69, RGBl. Nr. 75/1871)**
+§ 7. § 69 Abs. 3 NO (Art. 2) ist auf Notariatsakte anzuwenden, die nach dem 31. Dezember 2009 errichtet werden.
+
+## Art. 11 § 8
+<!-- {"label":"Art. 11 § 8","id":"NOR40114755","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 138, 141f, 167 und 168, RGBl. Nr. 75/1871)**
+§ 8. §§ 138 Abs. 1, 141f Abs. 1 bis 3, 167 Abs. 1 und 168 NO (Art. 2) sind auf Verfahren anzuwenden, in denen die angefochtenen Bescheide (Entscheidungen und Verfügungen) nach dem 31. Dezember 2009 ergangen sind.
+
+## Art. 11 § 9
+<!-- {"label":"Art. 11 § 9","id":"NOR40114756","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 158, RGBl. Nr. 75/1871)**
+§ 9. § 158 NO (Art. 2) ist auf Disziplinarvergehen und Ordnungswidrigkeiten anzuwenden, die nach dem 31. Dezember 2009 begangen werden.
+
+## Art. 11 § 10
+<!-- {"label":"Art. 11 § 10","id":"NOR40114757","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 164 und 169, RGBl. Nr. 75/1871)**
+§ 10. §§ 164 Abs. 1 bis 3 und 169 Abs. 1 NO (Art. 2) sind anzuwenden, wenn das erstinstanzliche Verfahren oder das Berufungsverfahren nach dem 31. Dezember 2009 eingeleitet werden.
+
+## Art. 11 § 11
+<!-- {"label":"Art. 11 § 11","id":"NOR40114758","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 183, RGBl. Nr. 75/1871)**
+§ 11. § 183 Abs. 1 und 1a NO (Art. 2) ist auf Verfahren zur Prüfung der bleibenden Unfähigkeit zur Amtsführung anzuwenden, die nach dem 31. Dezember 2009 eingeleitet werden.
+
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115414","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 10, 14, 16, 36a, 60, 61, 62a, 69, 93, 109a, 112, 115, 123 – 125a, 134, 137, 138, 140 – 140c, 140j, 141b, 141e, 141f, 141i, 154, 158, 161, 162, 164, 165, 167 – 171, 180, 181 und 183, RGBl. Nr. 75/1871)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 12 § 1
 <!-- {"label":"Art. 12 § 1","id":"NOR40097931","since":"2008-07-01"} -->
 
