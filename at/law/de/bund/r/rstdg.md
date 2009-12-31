@@ -870,7 +870,7 @@ Wien .......................................... 1 060,2€,
 <!-- {"label":"§ 69","id":"NOR40115613","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Personalverzeichnis**
-§69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1.Jänner ein Personalverzeichnis anzulegen.
+§ 69. (1) Für die Richterinnen und Richter im Bereich einer Dienstbehörde erster Instanz ist ein Personalverzeichnis zu führen und den Richterinnen und Richtern, den Mitgliedern der Personalsenate sowie den ständig mit Personalangelegenheiten der Richter befassten Bediensteten möglichst in elektronischer Form zur Einsicht zur Verfügung zu stellen.
 (2) Die Richter sind nach Planstellen getrennt anzuführen. Folgende Personaldaten sind anzugeben:
 - 1. Name und Geburtsdatum,
 - 2. Vorrückungsstichtag,
@@ -879,7 +879,7 @@ Wien .......................................... 1 060,2€,
 - 5. Wirksamkeitstermin der Ernennung auf die Planstelle,
 - 6. Dauer der Gerichtspraxis und Vordienstzeiten im Bundesdienst, für die ein abgeschlossenes Universitätsstudium Voraussetzung war,
 - 7. Ehrenzeichen und Berufstitel, die vom Bundespräsidenten verliehen worden sind.
-(3) Jeder Richter ist berechtigt, das für den Bereich seiner Dienstbehörde angelegte Verzeichnis einzusehen. Auf sein Verlangen ist ihm eine Ausfertigung des Personalverzeichnisses gegen Kostenersatz zu überlassen. Den Mitgliedern der Personalsenate und den ständig mit Personalangelegenheiten der Richter befaßten Bediensteten ist das Personalverzeichnis unentgeltlich beizustellen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 153/2009)
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40048387","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1340,17 +1340,17 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 <!-- {"label":"§ 100","id":"NOR40115687","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Auflösung des Dienstverhältnisses**
-§100. (1) Das Dienstverhältnis wird aufgelöst durch
+§ 100. (1) Das Dienstverhältnis wird aufgelöst durch
 - 1. Austritt,
 - 2. Verlust der österreichischen Staatsbürgerschaft,
 - 3. Rechtskraft der Disziplinarstrafe der Dienstentlassung,
-- 4. Amtsverlust gemäß §27 Abs.1 des Strafgesetzbuches, BGBl. Nr.60/1974,
+- 4. Amtsverlust gemäß § 27 Abs. 1 des Strafgesetzbuches, BGBl. Nr. 60/1974,
 - 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates,
-- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach §2 Abs.2 letzter Satz des EU-Beamten-Sozialversicherungsgesetzes (EUB-SVG) oder an die Pensionsversicherung für das Staatspersonal nach §2 Abs.2 letzter Satz des Bundesgesetzes über die Leistung eines besonderen Erstattungsbetrages anlässlich der Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein als Richter oder Staatsanwalt, BGBl.I Nr.71/2003.
+- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach § 2 Abs. 2 des EU-Beamten-Sozialversicherungsgesetzes (EUB-SVG) oder an die Pensionsversicherung für das Staatspersonal nach § 2 Abs. 2 des Bundesgesetzes über die Leistung eines besonderen Erstattungsbetrages anlässlich der Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein als Richter oder Staatsanwalt, BGBl. I Nr. 71/2003.
 (2) Den Austritt aus dem Dienstverhältnis kann der Richter nur schriftlich erklären. Die Erklärung wird frühestens mit Ablauf des auf die Einbringung nächstfolgenden Kalendermonates, ansonsten mit Ablauf des in der Erklärung angegebenen Kalendermonates wirksam.
 (3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im ,Amtsblatt zur Wiener Zeitung` zur Besetzung ausgeschrieben worden ist.
-(4) Abs.1 Z1, 5 und 6, und die Abs.2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
-- 1. Disziplinarstrafe nach §159 lit.c,
+(4) Abs. 1 Z 1, 5 und 6, und die Abs. 2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
+- 1. Disziplinarstrafe nach § 159 lit. c,
 - 2. Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe, wenn
   - a) die verhängte Freiheitsstrafe ein Jahr übersteigt oder
   - b) die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt.
@@ -2709,10 +2709,13 @@ mit 1. Jänner 2002.
 - 1. § 63 Abs. 7, § 75c Abs. 1 Z 1 und 2 und § 75c Abs. 4 Z 2 mit 1. Juli 2007 und
 - 2. § 32 Abs. 7 und § 49 Abs. 8 und 9 mit 1. Jänner 2008.
 (47) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
-- 1. Die Änderung des Titels, Artikel I Abs. 1, Artikel IIa samt Überschrift, § 16 Abs. 4, § 54 Abs. 1, § 57 Abs. 1, § 72 Abs. 8, die Bezeichnungsänderung des 3. Teils, die übrigen Bestimmungen des 4. Teils (§§ 173 bis 206), die Bezeichnungsänderung des bisherigen 4. Teils und der Bisherigen §§ 173 und 174 sowie die Aufhebung des § 16 Abs. 6 mit 1. Jänner 2008. § 16 Abs. 4 und Abs. 6 bleiben jedoch auf jene Fälle weiterhin anwendbar, in denen ein Ansuchen auf Zulassung zur Richteramtsprüfung (§ 21 Abs. 1) bis zum 31. März 2008 gestellt wird. § 203 ist mit der Maßgabe anzuwenden, dass als Ernennung im Sinne dieser Bestimmungen nur Ernennungen mit Wirksamkeit ab 1. Jänner 2008 gelten. Zum 31. Dezember 2007 anhängige Disziplinarverfahren gegen Staatsanwälte auf Grund der Bestimmungen des BDG 1979 sind nach diesen Bestimmungen zu Ende zu führen.
+- 1. Die Änderung des Titels, Artikel I Abs. 1, Artikel IIa samt Überschrift, § 16 Abs. 4, § 54 Abs. 1, § 57 Abs. 1, § 72 Abs. 8, die Bezeichnungsänderung des 3. Teils, die übrigen Bestimmungen des 4. Teils (§§ 173 bis 206), die Bezeichnungsänderung des bisherigen 4. Teils und der bisherigen §§ 173 und 174 sowie die Aufhebung des § 16 Abs. 6 mit 1. Jänner 2008. § 16 Abs. 4 und Abs. 6 bleiben jedoch auf jene Fälle weiterhin anwendbar, in denen ein Ansuchen auf Zulassung zur Richteramtsprüfung (§ 21 Abs. 1) bis zum 31. März 2008 gestellt wird. § 203 ist mit der Maßgabe anzuwenden, dass als Ernennung im Sinne dieser Bestimmungen nur Ernennungen mit Wirksamkeit ab 1. Jänner 2008 gelten. Zum 31. Dezember 2007 anhängige Disziplinarverfahren gegen Staatsanwälte auf Grund der Bestimmungen des BDG 1979 sind nach diesen Bestimmungen zu Ende zu führen.
 - 2. Die Änderung des § 2 Abs. 1 Z 4 lit. a, § 2a und § 3 Abs. 4 mit 1. September 2009. Diese Bestimmungen sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31. August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnenen Fristenlauf hat.
 (48) Art. IIa, § 2 Abs. 1 Z 3, § 9 Abs. 2, § 9 Abs. 4 erster Satz, § 14 Abs. 2 und 3, § 16 Abs. 4 Z 8 und 9, § 54 Abs. 1 Z 4 und 6, § 57, § 66 Abs. 1, § 67, § 68, § 72b Abs. 5, § 73, § 75a Abs. 2 Z 2, § 75c Abs. 6 und § 108a samt Überschrift, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 175 Abs. 1, § 181 Abs. 1, § 190, § 192, § 197, § 198, § 200 Abs. 1, § 204a samt Überschrift, die Überschrift zu § 206 und § 206 zweiter Satz sowie der Entfall des § 72 Abs. 8 und des § 173 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 treten mit 1. Jänner 2009 in Kraft. Die fünfjährige Amtsperiode für die Mitglieder der Personalkommission beim Bundesministerium für Justiz gilt erstmals für die mit Wirkung vom 1. Juli 2010 erfolgenden Entsendungen.
 (49) § 75a Abs. 2 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 ist auf Karenzurlaube anzuwenden, die am 1. Jänner 2009 bestehen oder danach angetreten werden. Die gemäß § 75a Abs. 2 lit. b in der bis zum Ablauf des 31. Dezember 2008 geltenden Fassung verfügte Berücksichtigung der Zeit eines Karenzurlaubes für zeitabhängige Rechte gilt bei diesen Karenzurlauben auch für die nach der jeweiligen Verfügung nicht mehr für zeitabhängige Rechte zu berücksichtigende Zeit des Karenzurlaubes.
+(50) Art. IV Abs. 4, § 75c Abs. 7 und § 75e Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(51) Art. IIa Abs. 2, § 57a samt Überschrift, § 66 Abs. 1, § 67, § 68, § 73 zweiter und dritter Satz, § 75c Abs. 3 und 4, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 190Abs. 1. § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten mit 1. Jänner 2010 in Kraft.
+(52) § 72 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2010 in Kraft. Auf Richterinnen und Richter, die bis zum 31. Dezember 2009 Urlaubsansprüche nach § 72 Abs. 1 Z 4 in der bis zum 31. Dezember 2009 gültigen Fassung erworben haben, ist § 72 Abs. 1 Z 4 in der bis zum 31. Dezember 2009 gültigen Fassung weiterhin anzuwenden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40093743","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
