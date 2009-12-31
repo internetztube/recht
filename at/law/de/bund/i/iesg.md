@@ -488,6 +488,12 @@ Diese Mittel sind auf die gemäß Abs. 1 erster Satz zur Verfügung zu stellende
 **Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 70/2009**
 § 23. § 13b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2009 tritt mit 1. Oktober 2010 in Kraft.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR40114421","since":"2009-12-31"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 148/2009**
+§ 24. § 13e Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2009 tritt rückwirkend mit 15. Dezember 2009 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
 
