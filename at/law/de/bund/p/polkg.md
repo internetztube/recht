@@ -205,13 +205,14 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 § 19. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40093364","since":"2007-12-29","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40113850","since":"2009-12-31","amended_by":"BGBl. I Nr. 132/2009"} -->
 
 **Inkrafttreten**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft. Das Verwenden personenbezogener Daten ist jedoch schon ab dem auf die Kundmachung folgenden Tag zulässig, soweit dies für die Vorbereitung der Inkraftsetzung des Übereinkommens vom 28. April 1995 über den Beitritt der Republik Österreich zum Schengener Durchführungsübereinkommen, BGBl. III Nr. 90/1997, erforderlich ist.
 (2) Verordnungen können auf Grund dieses Bundesgesetzes bereits nach seiner Kundmachung erlassen werden, dürfen jedoch nicht vor diesem in Kraft treten.
 (3) § 5 Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
 (4) §§ 7 Abs. 5 und 8 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2007 treten mit 1. Jänner 2008 in Kraft.
+(5) § 8 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12066139","since":"1997-10-01"} -->
