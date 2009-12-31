@@ -296,6 +296,18 @@ ab 1.5.2023: 9,50 Euro)
 **(Anm.: aus BGBl. I Nr. 8/2006, zu § 23a, BGBl. Nr. 189/1969)**
 § 2. Die Artikel 4 und 5 sind auf Eingaben anzuwenden, die nach dem 31. Dezember 2006 bei Gericht eingebracht werden.
 
+## Art. 11 § 13
+<!-- {"label":"Art. 11 § 13","id":"NOR40114651","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu Anl 1, BGBl. Nr. 189/1969)**
+§ 13. Tarifpost 4 Abschnitt I Z 4 lit. d RATG (Art. 9) ist auf Verfahren über Kostenbeschwerden anzuwenden, in denen die Kostenbeschwerde nach dem 31. Dezember 2009 bei Gericht eingebracht wurde.
+
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115353","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 16 und Anl 1, BGBl. Nr. 189/1969)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40095127","since":"2007-12-29"} -->
 
