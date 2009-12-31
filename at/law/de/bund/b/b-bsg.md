@@ -141,7 +141,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Der Bund ist verpflichtet, sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 58 Abs. 4 bis 7 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, oder vergleichbarer Bedienstetenschutzvorschriften der Länder, wenn der überlassene Arbeitnehmer ein Landes- oder Gemeindebediensteter ist, sind von den Überlassern zu erfüllen. Der Bund hat ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40048788","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40115509","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
 § 10. (1) Der Dienstgeber hat nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Bediensteten festzulegen.
@@ -151,12 +151,14 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Die Bestellung von Sicherheitsvertrauenspersonen hat auf die Dauer von vier Jahren zu erfolgen. Eine vorzeitige Abberufung einer Sicherheitsvertrauensperson darf nur auf Verlangen des für die Dienststelle zuständigen Personalvertretungsorganes erfolgen. Die Funktion erlischt weiters, wenn
 - 1. der Bedienstete die Funktion als Sicherheitsvertrauensperson zurücklegt,
 - 2. der Bedienstete auf die Planstelle einer Dienststelle, die außerhalb des Wirkungsbereiches jener Dienststelle liegt, für die der Bedienstete als Sicherheitsvertrauensperson bestellt wurde, ernannt oder zu einer solchen Dienststelle versetzt wird,
-- 3. das Dienstverhältnis der Sicherheitsvertrauensperson beendet wird oder
-- 4. die Sicherheitsvertrauensperson mehr als acht Wochen lang an der Ausübung ihrer Aufgaben verhindert ist.
+- 3. das Dienstverhältnis der Sicherheitsvertrauensperson beendet wird,
+- 4. die Sicherheitsvertrauensperson mehr als acht Wochen lang an der Ausübung ihrer Aufgaben verhindert ist,
+- 5. eine Disziplinarstrafe rechtskräftig über die Sicherheitsvertrauensperson verhängt wird.
 (6) Als Sicherheitsvertrauenspersonen dürfen nur Bedienstete bestellt werden, die die für ihre Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen erfüllen. Den Sicherheitsvertrauenspersonen ist unter Bedachtnahme auf die dienstlichen Belange Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen näheren Fachkenntnisse zu erwerben und zu erweitern.
 (7) Der Dienstgeber hat sicherzustellen, daß den Sicherheitsvertrauenspersonen die zur Erfüllung ihrer Aufgaben erforderliche Zeit unter Anrechnung auf ihre Dienstzeit zur Verfügung steht. Den Sicherheitsvertrauenspersonen sind die für die Erfüllung ihrer Aufgaben erforderlichen Behelfe und Mittel zur Verfügung zu stellen. Die Sicherheitsvertrauenspersonen sind angemessen zu unterweisen.
 (8) Der Dienstgeber ist verpflichtet, die Namen der Sicherheitsvertrauenspersonen dem Arbeitsinspektorat schriftlich mitzuteilen.
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Dienstgebers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Sicherheitsvertrauenspersonen kann diese Verantwortlichkeit nicht rechtswirksam übertragen werden. § 15 gilt auch für Sicherheitsvertrauenspersonen.
+(10) „Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Sicherheitsvertrauenspersonen zu unterrichten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40094198","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -1067,12 +1069,12 @@ Stunden.
 (4) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss (§ 84) und findet eine Sitzung des Ausschusses während der Beschäftigung sonstiger Fachleute innerhalb der Präventionszeit statt, sind sie der Sitzung beizuziehen und hat die Tagesordnung dieser Sitzung die Behandlung ihrer Berichte vorzusehen. Für diese gilt § 80 Abs. 2 zweiter Satz.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40089112","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 79","id":"NOR40115510","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Gemeinsame Bestimmungen**
-§ 79. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte und Arbeitsmediziner gleichermaßen. Sicherheitsfachkräfte und Arbeitsmediziner werden im folgenden als Präventivfachkräfte bezeichnet.
+§ 79. (1) Die nachstehenden Bestimmungen gelten für Sicherheitsfachkräfte, Arbeitsmedizinerinnen oder Arbeitsmediziner und sonstige Fachleute gleichermaßen. Sicherheitsfachkräfte, Arbeitsmedizinerinnen oder Arbeitsmediziner und sonstige Fachleute werden im folgenden als Präventivfachkräfte bezeichnet.
 (2) Wenn ein Arbeitsschutzausschuß besteht, ist er vor der Bestellung von Präventivfachkräften anzuhören.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 131/2003)
 (4) Die Bestellung von Präventivfachkräften hat jeweils für eine Dienststelle zu erfolgen. Bei zentralen Beschaffungsvorgängen, die durch die Zentralstellen für den Bereich der nachgeordneten Dienststellen durchgeführt werden, sind bei Maßnahmen, die eine Hinzuziehung der Präventivfachkräfte erforderlich machen, Präventivfachkräfte aus dem Kreis der für diese Dienststellen bestellten Präventivfachkräfte heranzuziehen.
 (5) Werden für eine Dienststelle mehrere Sicherheitsfachkräfte gemäß § 73 Abs. 1 Z 1 bestellt, ist einer von ihnen die Leitung zu übertragen. Sicherheitsfachkräfte gemäß § 73 Abs. 1 Z 1 und deren Leitung sind unmittelbar einem Dienststellenleiter zu unterstellen. Bei Bestellung mehrerer Präventivfachkräfte und bei Inanspruchnahme eines Zentrums neben eigenen oder externen Präventivfachkräften für eine Dienststelle ist für deren Zusammenarbeit und Koordination zu sorgen.
 (6) Der Dienstgeber hat den eigenen Sicherheitsfachkräften Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen Fachkenntnisse zu erweitern.
@@ -1107,13 +1109,15 @@ Stunden.
 (3) Wenn kein Arbeitsschutzausschuß besteht, haben Präventivfachkräfte das Recht, sich an das Arbeitsinspektorat zu wenden, wenn sie der Auffassung sind, daß die getroffenen Maßnahmen und bereitgestellten Mittel nicht ausreichen, um die Sicherheit und den Gesundheitsschutz am Arbeitsplatz sicherzustellen, nachdem sie erfolglos vom Dienststellenleiter eine Beseitigung dieser Mißstände verlangt haben.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12117117","since":"1999-06-01"} -->
+<!-- {"label":"§ 83","id":"NOR40115511","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-**Abberufung**
+**Abberufung, Endigung und Aufsicht**
 § 83. (1) Wenn ein Arbeitsschutzausschuß besteht, darf der Dienstgeber eine Präventivfachkraft nur nach vorheriger Befassung des Arbeitsschutzausschusses abberufen.
 (2) Wenn nach Auffassung des Arbeitsinspektorates eine Präventivfachkraft die ihr nach diesem Bundesgesetz übertragenen Aufgaben nicht ordnungsgemäß erfüllt, hat das Arbeitsinspektorat diese Beanstandungen dem Dienstgeber schriftlich mitzuteilen.
 (3) Wenn ein Arbeitsschutzausschuß besteht, ist der Dienstgeber im Falle einer Mitteilung gemäß Abs. 2 verpflichtet, unverzüglich den Arbeitsschutzausschuß einzuberufen. Im Arbeitsschutzausschuß sind unter Beteiligung des Arbeitsinspektorates die geltend gemachten Mängel bei der Aufgabenerfüllung zu behandeln.
 (4) Wenn kein Arbeitsschutzausschuß besteht, hat der Dienstgeber im Falle einer Mitteilung nach Abs. 2 gegenüber dem Arbeitsinspektorat binnen vier Wochen zu den Beanstandungen schriftlich Stellung zu nehmen.
+(5) Die Funktion als Präventivfachkraft endet weiters mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland sowie mit dem Ausscheiden aus dem Dienststand.
+(6) Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Präventivfachkräfte zu unterrichten.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40089113","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1219,26 +1223,26 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (7) Die Erzeuger, Vertreiber und akkreditierten Stellen sind verpflichtet, den Verlangen im Sinne des Abs. 6 zu entsprechen. Für die Ablichtung und Übermittlung der Unterlagen gebührt kein Ersatz der Aufwendungen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40010819","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 90","id":"NOR40115512","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Sofortmaßnahmen bei offenbar gefährdenden Mißständen**
-§ 90. (1) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Bediensteten hat das Arbeitsinspektorat den Dienststellenleiter oder dessen Bevollmächtigten aufzufordern, unverzüglich die Herstellung des Zustandes zu veranlassen, der den Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen entspricht und erforderlichenfalls die Unterlassung der Beschäftigung von Bediensteten oder die gänzliche oder teilweise Schließung der Dienststelle, Arbeitsstätte oder auswärtigen Arbeitsstelle, die Stillegung von Maschinen oder sonstige Sicherheitsmaßnahmen zu verlangen. Fällt die Beseitigung des Mißstandes in den Aufgabenbereich des staatlichen Hochbaues, so ist diese Aufforderung (dieses Verlangen) auch an die für diese Aufgabe zuständige nachgeordnete Dienststelle des Bundesministeriums für Wirtschaft und Arbeit zu richten.
-(2) Wird dieser Aufforderung (diesem Verlangen) nicht entsprochen, so hat das Arbeitsinspektorat den Mißstand jener Dienststelle, die der überprüften Dienststelle unmittelbar übergeordnet ist, und dem zuständigen Leiter der Zentralstelle schriftlich bekanntzugeben. Eine Ausfertigung dieser Bekanntgabe ist dem bei der überprüften Dienststelle eingerichteten zuständigen Organ der Personalvertretung und - sofern es sich um Mißstände handelt, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fällt - dem Bundesministerium für Wirtschaft und Arbeit zu übermitteln.
+§ 90. (1) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Bediensteten hat das Arbeitsinspektorat den Dienststellenleiter oder dessen Bevollmächtigten aufzufordern, unverzüglich die Herstellung des Zustandes zu veranlassen, der den Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen entspricht und erforderlichenfalls die Unterlassung der Beschäftigung von Bediensteten oder die gänzliche oder teilweise Schließung der Dienststelle, Arbeitsstätte oder auswärtigen Arbeitsstelle, die Stillegung von Maschinen oder sonstige Sicherheitsmaßnahmen zu verlangen. Fällt die Beseitigung des Mißstandes in den Aufgabenbereich des staatlichen Hochbaues, so ist diese Aufforderung (dieses Verlangen) auch an die für diese Aufgabe zuständige nachgeordnete Dienststelle des Bundesministeriums für Wirtschaft, Familie und Jugend zu richten.
+(2) Wird dieser Aufforderung (diesem Verlangen) nicht entsprochen, so hat das Arbeitsinspektorat den Mißstand jener Dienststelle, die der überprüften Dienststelle unmittelbar übergeordnet ist, und dem zuständigen Leiter der Zentralstelle schriftlich bekanntzugeben. Eine Ausfertigung dieser Bekanntgabe ist dem bei der überprüften Dienststelle eingerichteten zuständigen Organ der Personalvertretung und – sofern es sich um Mißstände handelt, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft, Familie und Jugend fällt – dem Bundesministerium für Wirtschaft, Familie und Jugend zu übermitteln.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40010820","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 91","id":"NOR40115513","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Bekanntgabe von Beanstandungen und Maßnahmen, Empfehlungen**
 § 91. (1) Stellt die Arbeitsinspektion eine Verletzung der Bestimmungen dieses Bundesgesetzes oder einer der dazu erlassenen Verordnung fest, so ist der Dienststellenleiter oder sein Bevollmächtigter nach Möglichkeit im erforderlichen Umfang mit dem Ziel einer möglichst wirksamen Umsetzung des Bundesbedienstetenschutzes zu beraten und hat das Arbeitsinspektorat den Dienststellenleiter schriftlich aufzufordern, innerhalb einer angemessenen Frist den den Rechtsvorschriften und den empfohlenen Maßnahmen entsprechenden Zustand herzustellen. Eine Ablichtung der Aufforderung ist dem zuständigen Organ der Personalvertretung zur Kenntnis zu übermitteln. Den Sicherheitsvertrauenspersonen sowie den Sicherheitsfachkräften und den Arbeitsmedizinern ist eine Ablichtung der Aufforderung zur Kenntnis zu übermitteln, soweit deren Aufgabenbereich berührt ist.
 (2) Wird der Aufforderung nach Abs. 1 innerhalb der festgelegten Frist nicht entsprochen, so hat das Arbeitsinspektorat die Beanstandungen und die empfohlenen Maßnahmen dem zuständigen Leiter der Zentralstelle bekanntzugeben und hierüber den Leiter der überprüften Dienststelle, das zuständige Organ der Personalvertretung und, soweit deren Aufgabenbereich berührt ist, die Sicherheitsvertrauenspersonen, die Sicherheitsfachkräfte und die Arbeitsmediziner zu verständigen.
 (3) Der zuständige Leiter der Zentralstelle hat zu den mitgeteilten Beanstandungen und empfohlenen Maßnahmen ehestmöglich unter Bekanntgabe der allenfalls bereits getroffenen Maßnahmen Stellung zu nehmen.
-(4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Wirtschaft und Arbeit einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
+(4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft, Familie und Jugend fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Wirtschaft, Familie und Jugend einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40010283","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 92","id":"NOR40115514","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Berichte**
-§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn dem Bundesminister für Wirtschaft und Arbeit Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind vom Bundesminister für Wirtschaft und Arbeit in zusammenfassender Darstellung im Wege der Bundesregierung dem Nationalrat vorzulegen. Den Berichten ist eine Dringlichkeitsreihung der auf Grund der Beanstandungen zu treffenden Maßnahmen anzuschließen.
+§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind von der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung im Wege der Bundesregierung dem Nationalrat vorzulegen. Den Berichten ist eine Dringlichkeitsreihung der auf Grund der Beanstandungen zu treffenden Maßnahmen anzuschließen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12117127","since":"1999-06-01"} -->
@@ -1399,8 +1403,8 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (7) Das Inhaltsverzeichnis zum 7. Abschnitt, § 4 Abs. 6, § 11 Abs. 5 und 6, § 15 Abs. 2, § 25 Abs. 4, § 26 Abs. 3, § 73 Abs. 1, § 76 Abs. 2 bis 8, die Überschriften der §§ 77 und 78, § 77 Abs. 1 bis 4, § 78 Abs. 1 und 4, § 79 Abs. 1, § 84 Abs. 3 Z 4, § 85 samt Überschrift und § 102 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. September 2007 in Kraft.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40010285","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 108","id":"NOR40115515","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vollziehung**
 § 108. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministeriums betreffen, dieser Bundesminister betraut.
-(2) Mit der Vollziehung der die Tätigkeit der Organe der Arbeitsinspektion regelnden Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
+(2) Mit der Vollziehung der die Tätigkeit der Organe der Arbeitsinspektion regelnden Bestimmungen dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
