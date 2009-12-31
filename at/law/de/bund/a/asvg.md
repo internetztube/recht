@@ -2375,6 +2375,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit.b ist nicht anzuwenden, wenn der 
 sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist. Unbeschadet der §§ 20 und 21 des Verwaltungsstrafgesetzes 1991 kann die Bezirksverwaltungsbehörde bei erstmaligem ordnungswidrigen Handeln nach Abs. 1 die Geldstrafe bis auf 365 € herabsetzen, wenn das Verschulden geringfügig und die Folgen unbedeutend sind.
 (3) Die Verjährungsfrist bei Verwaltungsübertretungen nach Abs. 2 beträgt ein Jahr.
 (4) Die Versicherungsträger und die Abgabenbehörden des Bundes, deren Prüforgane Personen betreten haben, sind verpflichtet, alle ihnen auf Grund der Betretung zur Kenntnis gelangenden Ordnungswidrigkeiten nach Abs. 1 bei der Bezirksverwaltungsbehörde anzuzeigen.
+(5) Die Verwaltungsübertretung gilt als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Sitz des Betriebes des Dienstgebers liegt.
 
 ## § 111a
 <!-- {"label":"§ 111a","id":"NOR40088158","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
