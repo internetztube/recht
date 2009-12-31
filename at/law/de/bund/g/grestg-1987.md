@@ -43,7 +43,7 @@ language_status: "official"
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105820","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40112941","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -69,19 +69,19 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
 I. Abschnitt, und im Wege eines Flurbereinigungsverfahrens im Sinne des II. Hauptstückes des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103, in der jeweils geltenden Fassung,
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
 - 6. der Erwerb eines Grundstückes durch einen fremden Staat für Zwecke seiner ausländischen Vertretungsbehörden, soweit Gegenseitigkeit gewährleistet ist.
-- 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte mit höchstens 150 m2 Wohnnutzfläche zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,
+- 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten oder eingetragenen Partner unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte mit höchstens 150 m² Wohnnutzfläche zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten oder eingetragenen Partner, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung oder der gemeinsamen Wohnung der eingetragenen Partner innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,
 - 8. der Übergang von Grundstücken auf Grund eines Vorganges, der unter das Stiftungseingangssteuergesetz fällt,
 - 9. Zuwendungen öffentlich rechtlicher Körperschaften, wenn die Steuer nach § 4 Abs. 2 Z 1 zu berechnen ist.
 (2) Wird ein Grundstück, das mehreren Miteigentümern gehört, von diesen der Fläche nach geteilt, so wird die Steuer nicht erhoben, soweit der Wert des Teilgrundstückes, das der einzelne Erwerber erhält, dem Bruchteil entspricht, mit dem er am gesamten zu verteilenden Grundstück beteiligt ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099512","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40112942","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Art der Berechnung**
-§4. (1) Die Steuer ist vom Wert der Gegenleistung zu berechnen.
+§ 4. (1) Die Steuer ist vom Wert der Gegenleistung zu berechnen.
 (2) Die Steuer ist vom Wert des Grundstückes zu berechnen,
 - 1. wenn eine Gegenleistung nicht vorhanden oder nicht zu ermitteln ist oder die Gegenleistung geringer ist als der Wert des Grundstückes,
-- 2. wenn ein land- und forstwirtschaftliches Grundstück an den Ehegatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers zur weiteren Bewirtschaftung gegen Sicherung des Lebensunterhaltes des Übergebers überlassen wird,
+- 2. wenn ein land- und forstwirtschaftliches Grundstück an den Ehegatten, den eingetragenen Partner, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers zur weiteren Bewirtschaftung gegen Sicherung des Lebensunterhaltes des Übergebers überlassen wird,
 - 3. wenn alle Anteile einer Gesellschaft vereinigt werden oder alle Anteile einer Gesellschaft übergehen. Das gleiche gilt bei den entsprechenden schuldrechtlichen Geschäften.
 - 4. beim Erwerb durch Erbanfall, durch Vermächtnis oder in Erfüllung eines Pflichtteilsanspruches, wenn die Leistung an Erfüllungs Statt vor Beendigung des Abhandlungsverfahrens vereinbart wird.
 (3) Bei einem Tauschvertrag, der für jeden Vertragsteil den Anspruch auf Übereignung eines Grundstückes begründet, ist die Steuer sowohl vom Werte der Leistung des einen als auch vom Werte der Leistung des anderen Vertragsteiles zu berechnen.
@@ -122,19 +122,15 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen zu ermitteln, in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt. Wird ein besonderer Einheitswert festgestellt, ist - abgesehen vom Fall des § 4 Abs. 2 Z 2 - das Dreifache des besonderen Einheitswertes (Teilbetrages des besonderen Einheitswertes) anzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40099513","since":"2008-07-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40112943","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Steuersatz**
-§7. Die Steuer beträgt beim Erwerb von Grundstücken:
-1. durch den Ehegatten, einen Elternteil, ein Kind, ein
-Enkelkind, ein Stiefkind, ein Wahlkind oder ein
-Schwiegerkind des Übergebers ....................... 2vH,
-2. durch einen Ehegatten von dem anderen Ehegatten bei
-Aufteilung ehelichen Gebrauchsvermögens und
-ehelicher Ersparnisse anläßlich der Scheidung,
-Aufhebung oder Nichtigerklärung der Ehe ............ 2vH,
-3. durch andere Personen .............................. 3,5vH.
-Beim Erwerb von land- und forstwirtschaftlichen Grundstücken, wenn die Steuer nach §4 Abs.2 Z1 oder Z4 zu berechnen ist, ermäßigt sich diese um höchstens 110 Euro. Diese Ermäßigung steht innerhalb von zehn Jahren einmalig zu, wenn zwischen denselben Personen mehrere derartige Erwerbe von land- und forstwirtschaftlichen Grundstücken erfolgen.
+§ 7. Die Steuer beträgt beim Erwerb von Grundstücken:
+- 1. durch den Ehegatten, den eingetragenen Partner, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers 2 v.H.,
+- 2. a) durch einen Ehegatten von dem anderen Ehegatten bei Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse anlässlich der Scheidung, Aufhebung oder Nichtigerklärung der Ehe 2 v.H.,
+  - b) durch einen eingetragenen Partner von dem anderen eingetragenen Partner bei Aufteilung partnerschaftlichen Gebrauchsvermögens und partnerschaftlicher Ersparnisse anlässlich der Auflösung oder Nichtigerklärung der eingetragenen Partnerschaft 2 v.H.
+- 3. durch andere Personen 3,5 vH.
+Beim Erwerb von land- und forstwirtschaftlichen Grundstücken, wenn die Steuer nach § 4 Abs. 2 Z 1 oder Z 4 zu berechnen ist, ermäßigt sich diese um höchstens 110 Euro. Diese Ermäßigung steht innerhalb von zehn Jahren einmalig zu, wenn zwischen denselben Personen mehrere derartige Erwerbe von land- und forstwirtschaftlichen Grundstücken erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40099514","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
@@ -253,3 +249,12 @@ Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unen
 Das Grunderwerbsteuergesetz 1987, BGBl. Nr. 309/1987, wird wie folgt geändert:
 (Anm.: Z 1 bis 5 betreffen die Änderungen des Grunderwerbsteuergesetzes 1987)
 - 6. Art I Z 1, 2, 4 und 5 ist auf Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1995 verwirklicht worden sind. Art I Z 3 ist anzuwenden, wenn das Ereignis, das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründet, nach dem 31. Dezember 1993 eingetreten ist.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40112944","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 3, 4 und 7, BGBl. Nr. 309/1987)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
