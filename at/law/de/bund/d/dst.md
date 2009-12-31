@@ -600,6 +600,18 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut
 3. hinsichtlich des Art. II Z 5, 16 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz,
 4. hinsichtlich des Art. II Z 5, 17 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und mit dem Bundesminister für Finanzen.
 
+## Art. 11 § 3
+<!-- {"label":"Art. 11 § 3","id":"NOR40114660","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 7, 9, 59 und 62, BGBl. Nr. 474/1990)**
+§ 3. §§ 24, 24a, 24b, 25 Abs. 1 und 4, 26 Abs. 1a und 39 RAO (Art. 1) und §§ 7 Abs. 1, 9 Abs. 2, 59 Abs. 2 und 62 Abs. 1 DSt (Art. 5) sind anzuwenden, wenn die darin vorgesehenen Wahlen nach dem 31. Dezember 2009 durchgeführt werden; die Amtsdauer der vor dem Inkrafttreten dieses Bundesgesetzes gewählten Organe bleibt unberührt. Wahlen zu Mitgliedern des Ausschusses aus dem Kreis der Rechtsanwaltsanwärter (§ 24 Abs. 1 Z 3 RAO) und zu Mitgliedern des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter (§ 7 Abs. 1 DSt) sind spätestens in der ersten Plenarversammlung nach dem Inkrafttreten dieses Bundesgesetzes durchzuführen.
+
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115343","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 5, 7, 9, 13, 15, 59, 62 und 78, BGBl. Nr. 474/1990)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40094901","since":"2007-12-29"} -->
 
