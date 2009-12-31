@@ -472,7 +472,7 @@ der Grundvergütung.
 (9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendervierteljahres im Durchschnitt nicht überschritten wird.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40047520","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 16a","id":"NOR40114973","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Pauschalvergütung für verlängerten Dienstplan**
 §16a. (1) Beamten, für die ein Dienstplan gemäß §48 Abs.6 des Beamten-Dienstrechtsgesetz1979 gilt, gebührt für die über die im §48 Abs.2 des Beamten-Dienstrechtsgesetzes1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
@@ -3214,7 +3214,7 @@ entsprechen. Die Worte „der Dienstklasse III“ im § 123 Abs. 2 Z 3 lit. a un
 (3) §40b Abs.3 bis 5 ist auf die im Abs.1 angeführten Militärpersonen anzuwenden.
 
 ## § 101a
-<!-- {"label":"§ 101a","id":"NOR40103690","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 101a","id":"NOR40115382","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vergütung für Kräfte für internationale Operationen**
 §101a. (1) Der Bundesminister für Landesverteidigung hat Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen festzulegen.
@@ -3695,7 +3695,7 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
 
 ## § 113h
-<!-- {"label":"§ 113h","id":"NOR40106014","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 113h","id":"NOR40115387","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich
 des Bundesministeriums für Inneres
@@ -5409,7 +5409,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40109485","since":"2009-08-19","amended_by":"BGBl. I Nr. 76/2009"} -->
+<!-- {"label":"§ 175","id":"NOR40115432","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Inkrafttreten**
 §175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5763,7 +5763,7 @@ Die Aufhebung des §53 tritt mit 1.März 2002 in Kraft. §121 Abs.8 tritt mit Ab
 (7) Entschädigungen nach den Abs. 1 bis 6 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40103740","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"Art. 4","id":"NOR40115437","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **ArtikelIV**
 (Anm.: Zu §48 Abs.1 des Gehaltsgesetzes1956, BGBl. Nr.54/1956)
@@ -5891,6 +5891,17 @@ Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen
 (Anm.: Abs. 8 betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
 (Anm.: Abs. 9 Inkrafttretensbestimmung)
 (Anm.: Abs. 10 und 11 Vollziehungsklausel)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40114951","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 4 und 5, BGBl. Nr. 54/1956)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40060436","since":"2004-12-31"} -->
