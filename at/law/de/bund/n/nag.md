@@ -1052,7 +1052,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (12) Beim Bundesminister für Inneres bei Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 anhängige Verfahren zur Zustimmung gemäß §75 in der Fassung vor dem Bundesgesetz BGBl.I Nr.29/2009 sind ohne weitere Behandlung der Behörde (§3 Abs.1) zu übermitteln. Abs.11 gilt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40112617","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 82","id":"NOR40113011","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **In-Kraft-Treten**
 §82. (1) Dieses Bundesgesetz tritt mit 1.Jänner 2006 in Kraft.
@@ -1067,6 +1067,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 (10) §69a samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.29/2009 tritt mit 1.April 2009 in Kraft und mit Ablauf des 31.Mai 2009 außer Kraft.
 (11) §69a in der Fassung des Bundesgesetzes BGBl.I Nr.38/2009 tritt mit 1.Juni 2009 in Kraft.
 (12) Die §§1 Abs.1 und Abs.2 Z1, 2 Abs.1 Z6, 9, 14, 15, 18 bis 20, Abs.6 und 7, §§3 Abs.3, 5 Abs.1 und 2, 7, 8 Abs.1 Z5 und Abs.4 und 5, 9 samt Überschrift, 10 samt Überschrift, 11 Abs.1 Z3 und 5 und Abs.5, 13 Abs.2 Z1, 14 Abs.1 und 9, 18 Abs.2 Z1, 19 Abs.1, 4, 5, 7 und 11, 20 Abs.3 bis 5, 21 Abs.2 Z1 bis 3 und Abs.6, 22 Abs.2, die Überschrift des §23, §§23 Abs.1 und 2, 24 Abs.4, 25 Abs.1, 27 samt Überschrift, die Überschrift des §28, §§28 Abs.5, 29 Abs.4, 30 Abs.3, 30a samt Überschrift, 35 Abs.1, 37 Abs.4 und 6, 38 Abs.4, 41 Abs.2 Z1, 43 Abs.4 bis 7, 44 Abs.1, 4 und 5, §§44b Abs.3, 45 Abs.1a und Abs.6 bis 8, 46 Abs.3, 4a und 5, 47 Abs.1 und 5, 48 Abs.1a und Abs.3 bis 5, die Überschrift des 4.Hauptstücks, §§51 bis 57 samt Überschriften, 58 Z2, 63 Abs.1 und 3, 66 Abs.2, 67 Abs.1, die Überschrift des §69, §§69 Abs.1, 69a Abs.1 Z1 bis 4 und Abs.2 und 6, 77, 81 Abs.7 und 13 bis 15, 83 Z2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.I Nr.122/2009 treten mit 1.Jänner2010 in Kraft.
+(13) Die §§2 Abs.1 Z9, 8 Abs.4, 11 Abs.1 Z4, 20 Abs.5 Z1 und 2, 27, die Überschrift des §30, §§30 Abs.1, 30a samt Überschrift, 37 Abs.4, 47 Abs.3 Z1, 48 Abs.1 Z3, 50 Abs.1 Z2, 52 Abs.1 Z1 bis 3 und Abs.2, 53 Abs.2 Z4 und 5, 53a Abs.3 und 5 Z3, 54 Abs.2 Z1 und 2 und Abs.5 bis 7, 69a Abs.1 Z4 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.INr.135/2009 treten mit 1.Jänner 2010 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40068014","since":"2006-01-01"} -->
@@ -1078,3 +1079,12 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 500 Euro, im
 - 3. des §15 Abs.4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen und
 - 4. der übrigen Bestimmungen der Bundesminister für Inneres
 betraut.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113012","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 2, 8, 11, 20, 27, 30, 30a, 37, 47, 48, 50, 52, 53, 53a, 54 und 69a, BGBl. I Nr. 100/2005)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
