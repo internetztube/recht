@@ -1004,7 +1004,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40093848","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 93","id":"NOR40113173","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **8. ABSCHNITT**
 **Inkrafttreten**
@@ -1025,6 +1025,7 @@ Dienstverhinderungen anzuwenden, die nach dem 31.Dezember 2004 eingetreten sind.
 (11) §48 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.165/2005 tritt mit 1.Jänner 2007 in Kraft.
 (12) §18 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 tritt mit 1.März 2007 in Kraft.
 (13) §4 Abs.2 Z11, §7a Abs.1 und 2, §7a Abs.4a bis 4f, §7a Abs.9, §14 Abs.4, §29 Abs.1, §36b samt Überschrift, §37 Abs.2 bis 5, §37a samt Überschrift, §38 samt Überschrift, §39 Abs.1 und Abs.3 Z4, §39 Abs.4, §40 Abs.1, §41, §42 Abs.1, §42 Abs.3 Z3, §42 Abs.4 Z3, §42a Abs.1, §42b samt Überschrift und §60 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.96/2007 treten mit 1.Jänner 2008 in Kraft.
+(14) §1 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.135/2009 tritt mit 1.Jänner2010 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40061725","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -1072,3 +1073,14 @@ Kollektivverträge, Arbeits- oder Dienstordnungen, Betriebsvereinbarungen und Ei
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
 (Anm.: Abs. 16 Außerkrafttretensbestimmung zur Exekutionsordnung)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113171","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu § 1, BGBl. Nr. 280/1980)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
