@@ -68,15 +68,15 @@ language_status: "official"
 § 4. Der Arbeitnehmer, der nach der für ihn geltenden Arbeitszeiteinteilung während der Zeit der Wochenendruhe beschäftigt wird, hat in jeder Kalenderwoche an Stelle der Wochenendruhe Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden (Wochenruhe). Die Wochenruhe hat einen ganzen Wochentag einzuschließen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022360","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40115230","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Abweichende Regelung der wöchentlichen Ruhezeit**
-§5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§3 und 4 geregelt werden.
-(2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs.1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
-(3) Der Bundesminister für Arbeit, Gesundheit und Soziales kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs.2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat Ausnahmen gemäß Abs.3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs.3 nicht mehr vorliegen.
-(5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs.2 dritter Satz gilt sinngemäß.
-(6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs.2 dritter Satz gilt sinngemäß.
+§ 5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden.
+(2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs. 1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
+(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
+(5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
+(6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099993","since":"1984-07-01"} -->
@@ -181,15 +181,17 @@ language_status: "official"
 (2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat der Kollektivvertrag die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40042424","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40115231","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Ausnahmen durch Verordnung des Landeshauptmannes**
-§13. (1) Der Landeshauptmann kann neben den gemäß §12 Abs.1 und 2 zulässigen Ausnahmen nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung weitere Ausnahmen zulassen, wenn
-- 1. nicht bereits eine Ausnahme im Sinne dieses Bundesgesetzes, insbesondere durch den Ausnahmenkatalog gemäß §12 Abs.1, für den zu regelnden Bereich besteht und
+§ 13. (1) Der Landeshauptmann kann neben den gemäß § 12 Abs. 1 und 2 zulässigen Ausnahmen nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung weitere Ausnahmen zulassen, wenn
+- 1. nicht bereits eine Ausnahme im Sinne dieses Bundesgesetzes, insbesondere durch den Ausnahmenkatalog gemäß § 12 Abs. 1, für den zu regelnden Bereich besteht und
 - 2. ein außergewöhnlicher regionaler Bedarf für Versorgungsleistungen gegeben ist.
-(2) Verordnungen im Sinne des Abs.1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs.1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
-(3) Verordnungen gemäß Abs.1 sind dem Bundesminister für Arbeit, Gesundheit und Soziales jeweils zur Kenntnis zu bringen.
-(4) Abs.1 bis 3 gelten nicht für Verkaufstätigkeiten nach dem Öffnungszeitengesetz2003, BGBl.I Nr.48/2003.
+(2) Verordnungen im Sinne des Abs. 1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
+(3) Verordnungen gemäß Abs. 1 sind dem Bundesminister für Arbeit, Soziales und Konsumentenschutz (Anm. 1) jeweils zur Kenntnis zu bringen.
+(4) Abs. 1 bis 3 gelten nicht für Verkaufstätigkeiten nach dem Öffnungszeitengesetz 2003, BGBl. I Nr. 48/2003.
+(________________
+Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40042425","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
@@ -204,11 +206,11 @@ language_status: "official"
 § 14. Durch Verordnung sind Ausnahmen von der Wochenend- oder Feiertagsruhe für die Arbeitnehmer bestimmter Betriebe zuzulassen, wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12113686","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40115232","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Ausnahmen in Einzelfällen**
-§15. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im §12 Abs.1 Z4, 6 und 7 genannten Gründen erforderlich ist.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
+§ 15. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im § 12 Abs. 1 Z 4, 6 und 7 genannten Gründen erforderlich ist.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
 - 1. infolge der Neuerrichtung oder Änderung einer Bergbauanlage oder der Einführung eines neuen Verfahrens aus technologischen Gründen,
 - 2. infolge von Betriebsunterbrechungen durch außergewöhnliche Ereignisse,
 - 3. durch besondere Witterungseinflüsse bis zum Ausgleich entstandener Folgen,
@@ -406,13 +408,13 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (2) An Bord von Schiffen, die unter das Seeschifffahrtsgesetz fallen, sind die Unterlagen gemäß Abs. 1 überdies in den Arbeitssprachen und in Englisch anzubringen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40022365","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40115233","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
-§26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales.
-(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Gesundheit und Soziales wahrzunehmen.
-(4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+§ 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz wahrzunehmen.
+(4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40101188","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
@@ -505,7 +507,7 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18.Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr.L195 vom 27.07.2005,S. 15).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40101190","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40115236","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Inkrafttreten**
 §33. (1) Dieses Bundesgesetz tritt mit 1.Juli 1984 in Kraft.
@@ -523,16 +525,17 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (1l) Die §§22a, 22c bis 22f, 27, 32b Z1 und 6 sowie 34 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.138/2006 treten mit 11.April 2007 in Kraft.
 (1m) §3 Abs.2a und §27 Abs.1, 2 und 2a in der Fassung des Bundesgesetzes BGBl.I Nr.61/2007 treten mit 1.Jänner 2008 in Kraft.
 (1n) §19 Abs.3a und 4, §19a sowie §32b in der Fassung des Bundesgesetzes BGBl.I Nr.124/2008 treten am 16.Juli 2008 in Kraft. §27 Abs.2a und 2b tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1o)§2 Abs.3, §27 Abs.2, 2b und2c sowie §32b Z7 und8, in der Fassung des Bundesgesetzes BGBl.I Nr.149/2009, treten mit 1.Jänner 2010 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs.1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40081028","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 34","id":"NOR40115237","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Vollziehung**
-§34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
-- 3. der Bundesminister für Finanzen hinsichtlich des §26 Abs.4;
-- 4. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 5. der Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich aller anderen Arbeitnehmer.
-(2) Die in Abs.1 Z1, 2 und 5 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr.561/2006 und der Verordnung (EWG) Nr.3821/85 betraut.
+§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
+- 3. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
+- 4. im übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
+(2) Die in Abs. 1 Z 1, 2 und 5 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.

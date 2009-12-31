@@ -310,16 +310,16 @@ und das nicht unter eine Ausnahme gemäß Art. 3 der Verordnung (EG) Nr. 561/200
 (4) Der Arbeitgeber hat den Lenker bei Begründung des Arbeitsverhältnisses bzw. vor dem erstmaligen Einsatz als Lenker schriftlich aufzufordern, ihm schriftliche Aufzeichnungen über all jene bei einem anderen Arbeitgeber geleisteten Arbeitszeiten vorzulegen, die ihm nicht ohnehin aufgrund des Herunterladens von der Fahrerkarte gemäß § 17a Abs. 2 bekannt sind.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40080993","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 13c","id":"NOR40114802","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Ruhepausen**
-§13c. (1) Abweichend von §11 Abs.1 ist die Tagesarbeitszeit
+§ 13c. (1) Abweichend von § 11 Abs. 1 ist die Tagesarbeitszeit
 - 1. bei einer Gesamtdauer zwischen sechs und neun Stunden durch eine Ruhepause von mindestens 30 Minuten,
 - 2. bei einer Gesamtdauer von mehr als neun Stunden durch eine Ruhepause von mindestens 45 Minuten,
 zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Die Ruhepause kann in mehrere Teile von mindestens 15 Minuten aufgeteilt werden.
-(3) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km kann durch Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, durch Betriebsvereinbarung, auch zugelassen werden, dass die Ruhepause in einen Teil von mindestens 20 Minuten und einen bzw. mehrere Teile von mindestens zehn Minuten geteilt wird.
-(4) Bei Teilung der Ruhepause nach Abs.2 oder 3 ist der erste Teil nach spätestens sechs Stunden einzuhalten.
+(3) Für den regionalen Kraftfahrlinienverkehr kann durch Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, durch Betriebsvereinbarung, auch zugelassen werden, dass die Ruhepause in einen Teil von mindestens 20 Minuten und einen bzw. mehrere Teile von mindestens zehn Minuten geteilt wird.
+(4) Bei Teilung der Ruhepause nach Abs. 2 oder 3 ist der erste Teil nach spätestens sechs Stunden einzuhalten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40080994","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -353,18 +353,18 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (3) Lenkpausen dürfen nicht auf die tägliche Ruhezeit angerechnet werden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40080997","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 15a","id":"NOR40114803","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Lenker im regionalen Kraftfahrlinienverkehr**
-§15a. (1) Für Lenker im Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km gelten die Abweichungen gemäß Abs.2 bis 5.
-(2) Abweichend von §12 Abs.1 kann durch Kollektivvertrag zugelassen werden, dass an Tagen, an denen eine tägliche Ruhezeit von mindestens zwölf Stunden eingehalten wird, diese Ruhezeit in zwei oder drei Abschnitten genommen werden kann, wobei ein Teil mindestens acht zusammenhängende Stunden, die übrigen Teile jeweils mindestens eine Stunde betragen müssen. In diesen Fällen beginnt abweichend von §13b Abs.1 zweiter Satz eine neue Tagesarbeitszeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit.
-(3) Durch Kollektivvertrag kann abweichend von §12 Abs.2 zugelassen werden, dass die tägliche Ruhezeit dreimal wöchentlich auf mindestens neun zusammenhängende Stunden verkürzt wird. Wird die tägliche Ruhezeit verkürzt, ist dem Lenker bis zum Ende der folgenden Woche eine zusätzliche Ruhezeit im Ausmaß der Verkürzung zu gewähren. Diese als Ausgleich zustehende Ruhezeit ist zusammen mit einer anderen mindestens achtstündigen Ruhezeit zu gewähren.
-(4) Abweichend von §15 Abs.1 ist nach einer Lenkzeit von höchstens viereinhalb Stunden eine Lenkpause von mindestens 45 Minuten einzulegen. Durch Kollektivvertrag kann zugelassen werden, dass diese Lenkpause ersetzt wird durch
+§ 15a. (1) Für Lenker im regionalen Kraftfahrlinienverkehr gelten die Abweichungen gemäß Abs. 2 bis 5.
+(2) Abweichend von § 12 Abs. 1 kann durch Kollektivvertrag zugelassen werden, dass an Tagen, an denen eine tägliche Ruhezeit von mindestens zwölf Stunden eingehalten wird, diese Ruhezeit in zwei oder drei Abschnitten genommen werden kann, wobei ein Teil mindestens acht zusammenhängende Stunden, die übrigen Teile jeweils mindestens eine Stunde betragen müssen. In diesen Fällen beginnt abweichend von § 13b Abs. 1 zweiter Satz eine neue Tagesarbeitszeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit.
+(3) Durch Kollektivvertrag kann abweichend von § 12 Abs. 2 zugelassen werden, dass die tägliche Ruhezeit dreimal wöchentlich auf mindestens neun zusammenhängende Stunden verkürzt wird. Wird die tägliche Ruhezeit verkürzt, ist dem Lenker bis zum Ende der folgenden Woche eine zusätzliche Ruhezeit im Ausmaß der Verkürzung zu gewähren. Diese als Ausgleich zustehende Ruhezeit ist zusammen mit einer anderen mindestens achtstündigen Ruhezeit zu gewähren.
+(4) Abweichend von § 15 Abs. 1 ist nach einer Lenkzeit von höchstens viereinhalb Stunden eine Lenkpause von mindestens 45 Minuten einzulegen. Durch Kollektivvertrag kann zugelassen werden, dass diese Lenkpause ersetzt wird durch
 - 1. mehrere Lenkpausen von mindestens 15 Minuten, die in die Lenkzeit oder unmittelbar nach dieser so einzufügen sind, dass bei Beginn des letzten Teiles der Lenkpause die Lenkzeit von viereinhalb Stunden noch nicht überschritten sein darf, oder
 - 2. eine Lenkpause von mindestens 15 Minuten und eine Lenkpause von mindestens 30 Minuten, wobei bei Beginn der zweiten Lenkpause die Lenkzeit von viereinhalb Stunden noch nicht überschritten sein darf, oder
 - 3. mehrere Lenkpausen von mindestens je zehn Minuten, wenn die Gesamtdauer der Lenkpausen mindestens ein Sechstel der fahrplanmäßigen Lenkzeit beträgt, oder
 - 4. eine Lenkpause von mindestens 30 Minuten nach einer ununterbrochenen Lenkzeit von höchstens viereinhalb Stunden.
-(5) Für Betriebe, für die kein Kollektivvertrag wirksam ist, kann die Betriebsvereinbarung Abweichungen nach Abs.2 bis 4 zulassen.
+(5) Für Betriebe, für die kein Kollektivvertrag wirksam ist, kann die Betriebsvereinbarung Abweichungen nach Abs. 2 bis 4 zulassen.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR40080998","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -416,17 +416,17 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schadenshöhe keinen Einfluss haben konnten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40081003","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40114805","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Einsatzzeit**
-§16. (1) Die Einsatzzeit von Lenkern umfasst die zwischen zwei Ruhezeiten anfallende Arbeitszeit und die Arbeitszeitunterbrechungen. Bei Teilung der täglichen Ruhezeit oder bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung beginnt eine neue Einsatzzeit nach Ablauf der gesamten Ruhezeit, bei Teilung der täglichen Ruhezeit im Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit.
+§ 16. (1) Die Einsatzzeit von Lenkern umfasst die zwischen zwei Ruhezeiten anfallende Arbeitszeit und die Arbeitszeitunterbrechungen. Bei Teilung der täglichen Ruhezeit oder bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung beginnt eine neue Einsatzzeit nach Ablauf der gesamten Ruhezeit, bei Teilung der täglichen Ruhezeit im regionalen Kraftfahrlinienverkehr nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit.
 (2) Die Einsatzzeit darf zwölf Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
 (3) Für Lenker von Kraftfahrzeugen, die
 - 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt oder
 - 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
 kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung eine Verlängerung der Einsatzzeit soweit zulassen, daß die vorgeschriebene tägliche Ruhezeit eingehalten wird.
 (4) Für Lenker der übrigen Kraftfahrzeuge kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, eine Verlängerung der Einsatzzeit bis auf 14 Stunden zulassen.
-(5) Abs.2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
+(5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40081004","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -819,13 +819,13 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (8) Ist wegen Fehlens von Aufzeichnungen über die geleisteten Arbeitsstunden die Feststellung der tatsächlich geleisteten Arbeitszeit unzumutbar, werden Verfallsfristen gehemmt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40022272","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40114807","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
-§27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+§ 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide nach den Bestimmungen dieses Bundesgesetzes sind zu widerrufen, wenn die entsprechenden Voraussetzungen weggefallen sind.
-(3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales.
-(4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(4) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40101173","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
@@ -977,7 +977,7 @@ S. 415/1944.
 (6) Als kollektivvertragliche Regelungen im Sinne des §18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des §18j entsprechen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40101185","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40114811","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -1003,13 +1003,13 @@ S. 415/1944.
 (1t) Die §§ 13 Abs. 2 und 3, 13a Abs. 2 und 3, 14a, 15 bis 15f, 16 Abs. 1, 17 Abs. 6, 24 Z 3, 28 Abs. 1a bis 4 sowie § 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 treten mit 11. April 2007 in Kraft. Mit diesem Zeitpunkt tritt § 13 Abs. 5 außer Kraft.
 (1u) § 1a, § 4, § 4a Abs. 2 und 4, § 4b Abs. 4, § 5a Abs. 4, § 6 Abs. 1a, § 7 Abs. 4, 4a, 6 und 6a, § 9 Abs. 2, § 15f Z 3, § 18 Abs. 5, § 19d Abs. 1, 2, 3a bis 3f und 8, § 19f, § 26 Abs. 8 sowie § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft. § 26 Abs. 8 ist nur auf Verfallsfristen anzuwenden, die ab diesem Zeitpunkt zu laufen beginnen würden.
 (1v) § 18 Abs. 1 Z 1, § 18a samt Überschrift, § 18e, Unterabschnitt 5a, § 20, § 23, § 24, § 32 sowie § 32c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2008 treten am 16. Juli 2008 in Kraft. § 28 Abs. 1 Z 3, Abs. 2 und Abs. 7 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1w) § 2 Abs. 3, § 13 Abs. 1 Z 2 und 6 und Abs. 2 bis 4, § 15e Abs. 1, § 17, § 28 Abs. 3a und 4 bis 6, § 32 Z 7 und 8 sowie § 32c Abs. 7, in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2009, treten mit 1. Jänner 2010 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 46/1997)
-(4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- a) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales;
-- b) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Gesundheit und Soziales;
+(3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- a) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;
+- b) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - c) hinsichtlich § 26 Abs. 7 und § 27 Abs. 4 der Bundesminister für Finanzen;
-- d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Gesundheit und Soziales;
+- d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - e) hinsichtlich des § 15f der Bundesminister für Justiz;
 - f) hinsichtlich des § 15e Abs. 2 die Bundesregierung.
-(5) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
+(4) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
