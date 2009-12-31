@@ -4778,6 +4778,32 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (3) Im Falle von Personen, die gemäß Art. II Abs. 11 der 10. Novelle zum GSVG, BGBl. Nr. 112/1986, zum 31. Juli 2009 von der Pflichtversicherung in der Krankenversicherung nach dem GSVG ausgenommen sind, endet die Selbstversicherung in der Krankenversicherung nach § 16 ASVG weder bei Eintritt einer Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Verlegung des Wohnsitzes in das Ausland, noch bei Zahlungsverzug (§ 16 Abs. 6 Z 2 ASVG); ein Austritt ist nicht möglich.
 (4) Der Ausschluss nach § 83 Abs. 7 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
 
+## § 328
+<!-- {"label":"§ 328","id":"NOR40114585","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmungen zu Art. 2 Teil 1 des Bundesgesetzes BGBl. I Nr. 147/2009**
+§ 328. (1) Die §§ 98 Abs. 2, 218 Abs. 1 und 4, 220 Abs. 2 sowie 221 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+(2) § 80a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt rückwirkend mit 1. August 2009 in Kraft.
+
+## § 329
+<!-- {"label":"§ 329","id":"NOR40114586","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmungen zu Art. 2 Teil 2 des Bundesgesetzes BGBl. I Nr. 147/2009**
+§ 329. (1) Die §§ 25a Abs. 5, 35 Abs. 3, 72 Abs. 5, 149 Abs. 13 und 155 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+(2) § 35 Abs. 7 tritt mit Ablauf des 31. Dezember 2009 außer Kraft.
+(3) § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 ist nur auf jene Bemessungen der endgültigen Beitragsgrundlage nach § 25 Abs. 6 anzuwenden, die ab dem 1. Jänner 2010 durchgeführt werden.
+
+## § 330
+<!-- {"label":"§ 330","id":"NOR40114587","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Einmalzahlung**
+§ 330. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2009 Anspruch auf eine oder mehrere Pensionen haben, gebührt eine Einmalzahlung. Beträgt das Gesamtpensionseinkommen einer Person
+- 1. bis zu 1 200 €, so beläuft sich die Einmalzahlung auf 4,2 % des Gesamtpensionseinkommens;
+- 2. mehr als 1 200 € bis zu 1 300 €, so beläuft sich die Einmalzahlung auf eine Höhe, die zwischen den genannten Werten von 4,2 % auf 0 % des Gesamtpensionseinkommens linear absinkt.
+Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Dezember 2009 Anspruch hat.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung für Dezember 2009 zum 1. Jänner 2010 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 331
 <!-- {"label":"§ 331","id":"NOR40114560","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
