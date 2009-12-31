@@ -154,6 +154,12 @@ language_status: "official"
 (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des Art. I § 6 Abs. 2 letzter Satz im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115377","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 2, 4, 5, 8 und 13, 523/1987)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40094943","since":"2007-12-29"} -->
 
