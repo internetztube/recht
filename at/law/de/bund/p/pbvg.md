@@ -856,7 +856,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40091867","since":"2007-11-14","amended_by":"BGBl. I Nr. 77/2007"} -->
+<!-- {"label":"§ 81","id":"NOR40112831","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Inkrafttreten**
 § 81. (1) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft.
@@ -869,6 +869,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (8) § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 tritt mit 8. Oktober 2004 in Kraft.
 (9) §§ 26 Abs. 1 und 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 treten mit 1. Juli 2006 in Kraft; § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006 tritt mit 18. August 2006 in Kraft.
 (10) § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2007 tritt mit 15. Dezember 2007 in Kraft.
+(11) § 26 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12112270","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
@@ -882,3 +883,14 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 - 5. die Wahl der Rechnungsprüfer und ihre Geschäftsführung.
 (2) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat im Einvernehmen mit dem Bundesminister für Arbeit und Soziales die Berufung der Mitglieder, die Zusammensetzung und die Geschäftsführung der Staatlichen Wirtschaftskommission beim Bundesministerium für Wissenschaft, Verkehr und Kunst durch Verordnung näher zu regeln.
 (3) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Arbeit und Soziales betraut.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113049","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu § 26, BGBl. Nr. 326/1996)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
