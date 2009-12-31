@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesbahn-Pensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40055197","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40115917","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Artikel 12**
 **Bundesgesetz über die Pensionsversorgung der Beamten der Österreichischen Bundesbahnen – Bundesbahn-Pensionsgesetz (BB-PG)**
@@ -92,7 +92,7 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (2) § 2 Abs. 1 letzter Satz ist anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40020559","since":"2000-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40115918","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Anwartschaft**
 § 3. (1) Der Beamte erwirbt vom Wirksamkeitsbeginn seiner Anstellung als Beamter an Anwartschaft auf Pensionsversorgung für sich und seine Angehörigen, es sei denn, dass er vorher auf die Pensionsversorgung verzichtet hat.
@@ -190,7 +190,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (4) Disziplinarrechtliche Maßnahmen sind bei der Bemessung des Ruhegenusses zu beachten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40020571","since":"2000-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40115919","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verlust des Anspruches auf Ruhegenuss**
 § 11. Der Anspruch auf Ruhegenuss erlischt durch
@@ -1012,7 +1012,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40110375","since":"2009-08-19","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 62","id":"NOR40115920","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1129,7 +1129,7 @@ der Vollpension nicht überschreiten.
 (6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40115922","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40115923","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Anwendung des APG**
 § 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des APG eingerichtet und geführt.
@@ -1140,7 +1140,7 @@ der Vollpension nicht überschreiten.
 - 3. § 11 Z 3 APG ist nicht anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40058625","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40115924","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezember 2004
 § 68. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden Daten sind von der ÖBB Dienstleistungs GmbH zu erheben und dem Beamten schriftlich mitzuteilen.
@@ -1148,7 +1148,7 @@ Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezemb
 (3) Die Erhebung nach Abs. 1 hat so zeitgerecht zu erfolgen, dass die Richtigkeit und Vollständigkeit der Kontomitteilung nach § 69 gewährleistet ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40085960","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 69","id":"NOR40115925","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Kontomitteilung**
 § 69. (1) Die ÖBB Dienstleistungs GmbH informiert ab dem Jahr 2008 den Beamten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
@@ -1175,3 +1175,14 @@ Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezemb
 § 71. (1) Auf Antrag des Beamten sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 47 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 49 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Beamten begonnen hat, bis zum Tag der Antragstellung erhöht hat.
 (2) Wurden Versicherungszeiten durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so kann der Beamte für die Berücksichtigung dieser entfertigten Monate als Versicherungszeit im Sinne des § 3 APG den seinerzeit empfangenen Erstattungsbetrag als besonderen Pensionsbeitrag an den Bund leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
 (3) Die nach Abs. 1 und 2 angerechneten Zeiten sind für die Voraussetzungen des Anspruchs auf Versetzung in den Ruhestand (der Ruhestandsversetzung von Dienstes wegen) nach § 2 und § 2a nicht zu berücksichtigen.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40115889","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 1 und 1b, BGBl. I Nr. 86/2001)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
