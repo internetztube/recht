@@ -384,7 +384,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40087600","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40113331","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
@@ -407,6 +407,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 1. §2 Abs.5, §13, §18 Abs.4 sowie §25 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. §4 Abs.4, §9 Abs.1a, §10 Abs.1a, §11 Abs.2, §11a Abs.1, §12 Abs.2 bis 10 sowie §20a treten mit 1.September 2007 in Kraft,
 - 3. §11 Abs.1 Z2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(11) §3 Abs.1 und6, §12 Abs.5,8 und9, §10 Abs.1a, §12 Abs.2,9 und10 sowie §17 Abs.1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1.Jänner2010 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
@@ -423,3 +424,12 @@ Die Berechnung zumutbarer Unterhaltsleistungen auf Grund von Schätzungen des zu
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 373/1989, zu den §§ 3, 4, 5, 6 und 12, BGBl. Nr. 455/1983)**
 Für die Beurteilung der Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1989 gelten die §§ 4, 5, 6 und 12 Abs. 10 des Schülerbeihilfengesetzes 1983 in der vor Wirksamwerden des Artikels I Z 3, 5, 6 und 17 geltenden Fassung des Schülerbeihilfengesetzes 1983 weiterhin.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113332","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 3, 10, 12 und 17, BGBl. Nr. 455/1983)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
