@@ -475,11 +475,11 @@ der Grundvergütung.
 <!-- {"label":"§ 16a","id":"NOR40114973","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Pauschalvergütung für verlängerten Dienstplan**
-§16a. (1) Beamten, für die ein Dienstplan gemäß §48 Abs.6 des Beamten-Dienstrechtsgesetz1979 gilt, gebührt für die über die im §48 Abs.2 des Beamten-Dienstrechtsgesetzes1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
+§ 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
 (2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
 (3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundeskanzlers.
-(4) Auf die Pauschalvergütung ist §15 Abs.2 letzter Satz und Abs.3 bis 6 anzuwenden.
-(5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Pauschalvergütung. In diesem Fall gilt §15 Abs.6 zweiter Satz nicht.
+(4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
+(5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung und Sport innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40093423","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -3217,7 +3217,7 @@ entsprechen. Die Worte „der Dienstklasse III“ im § 123 Abs. 2 Z 3 lit. a un
 <!-- {"label":"§ 101a","id":"NOR40115382","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vergütung für Kräfte für internationale Operationen**
-§101a. (1) Der Bundesminister für Landesverteidigung hat Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen festzulegen.
+§101a. (1) Die Bundesministerin oder der Bundesminister für Landesverteidigung und Sport hat Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen festzulegen.
 (2) Militärpersonen, die
 - 1. durch eine freiwillige schriftliche Meldung ihre Bereitschaft erklären, innerhalb eines Zeitraumes von drei Jahren an Auslandseinsätzen in der Dauer von insgesamt mindestens sechs Monaten teilzunehmen (Auslandseinsatzbereitschaft) und
 - 2. in Organisationseinheiten gemäß Abs.1 verwendet werden,
@@ -3697,24 +3697,22 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 ## § 113h
 <!-- {"label":"§ 113h","id":"NOR40115387","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich
-des Bundesministeriums für Inneres
-und die Bundesheerreform 2010
-§113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß §38 BDG1979 versetzt oder gemäß §40 Abs.2 BDG1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des §113e Abs.2 an Stelle der Zulagen nach §36 und §77 eine ruhegenussfähige Ergänzungszulage.
-(1a) Wird in Folge der Bundesheerreform 2010 im Bereich des Bundesministeriums für Landesverteidigung ein Beamter des Militärischen Dienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes gemäß §38 BDG1979 versetzt oder gemäß §40 Abs.2 BDG1979 einer Verwendungsänderung unterzogen, oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm
+**Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich des Bundesministeriums für Inneres und die Bundesheerreform 2010**
+§ 113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des § 113e Abs. 2 an Stelle der Zulagen nach § 36 und § 77 eine ruhegenussfähige Ergänzungszulage.
+(1a) Wird in Folge der Bundesheerreform 2010 im Bereich des Bundesministeriums für Landesverteidigung und Sport ein Beamter des Militärischen Dienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen, oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm
 - 1. ein Differenzausgleich und
-- 2. wenn der Beamte des Militärischen Dienstes nicht mehr in einem Bereich, der der Einsatzorganisation zugeordnet ist, tätig ist, an Stelle der Zulage nach §98 für die Dauer von 6 Jahren eine ruhegenussfähige Ergänzungszulage.
-§113e ist mit der Maßgabe anzuwenden, dass abweichend von §113e Abs.2 der Zeitraum des möglichen Fortbezuges der bisherigen Funktionszulage spätestens nach sechs Jahren endet.
-(2) Die Höhe der Ergänzungszulage nach Abs.1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
-(3) Die Höhe des Differenzausgleiches nach Abs.1 und 1a Z1 ergibt sich aus dem Unterschied zwischen
-- 1. der Summe der Nebengebühren gemäß den §§18, 19a, 19b, 82, 82a, 83 und Art.XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
-- 2. der Summe der Nebengebühren gemäß den §§18, 19a, 19b, 82, 82a, 83 und Art.XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
-solange die in Z1 angeführte Summe die in Z2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
-(4) Auf den nach Abs.3 gebührenden Differenzausgleich sind anzuwenden:
-- 1. §15 Abs.4 und 5 und
-- 2. §15a Abs.2.
-(5) Die Abs.1, 2, 3 und 4 sind nur auf jene Beamten des Bundesministeriums für Inneres anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31.März 2006 erfolgt ist.
-(6) Die Abs.1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung und Sport anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1.Jänner 2011 erfolgt.
+- 2. wenn der Beamte des Militärischen Dienstes nicht mehr in einem Bereich, der der Einsatzorganisation zugeordnet ist, tätig ist, an Stelle der Zulage nach § 98 für die Dauer von 6 Jahren eine ruhegenussfähige Ergänzungszulage.
+§ 113e ist mit der Maßgabe anzuwenden, dass abweichend von § 113e Abs. 2 der Zeitraum des möglichen Fortbezuges der bisherigen Funktionszulage spätestens nach sechs Jahren endet.
+(2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
+(3) Die Höhe des Differenzausgleiches nach Abs. 1 und 1a Z 1 ergibt sich aus dem Unterschied zwischen
+- 1. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
+- 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
+solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
+(4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind anzuwenden:
+- 1. § 15 Abs. 4 und 5 und
+- 2. § 15a Abs. 2.
+(5) Die Abs. 1, 2, 3 und 4 sind nur auf jene Beamten des Bundesministeriums für Inneres anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31. März 2006 erfolgt ist.
+(6) Die Abs. 1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung und Sport anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1. Jänner 2011 erfolgt.
 
 ## § 113i
 <!-- {"label":"§ 113i","id":"NOR40103696","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
@@ -5723,11 +5721,21 @@ Die Aufhebung des §53 tritt mit 1.März 2002 in Kraft. §121 Abs.8 tritt mit Ab
 (59) In der Fassung des Bundesgesetzes BGBl.I Nr.147/2008 treten in Kraft:
 - 1. §83c mit 1.Juni 2008,
 - 2. §20b Abs.4, §28 Abs.1, §30 Abs.1, §31 Abs.2, §40a Abs.1, §40b Abs.2, §40c Abs.1, §42 Abs.1 (Anm.: von Novelle nicht betroffen), §44 (Anm.: von Novelle nicht betroffen), §48 Abs.1, §48a Abs.1, §50 Abs.4, §52 Abs.1, §53b Abs.1, §55 Abs.1, §57 Abs.2, §58 Abs.2, 4 und 6, §59 Abs.2, §59a, §59a Abs.4 Z1 und Abs.5, §59b, §60 Abs.1, 3 und 4, §60a Abs.2, §61 Abs.8, §61a Abs.1, §61b Abs.1, §61c Abs.1, §61d Abs.1, §61e Abs.1 und 2, §62 Abs.2, §63b Abs.1 und 5, §65 Abs.1, §72 Abs.1, §74 Abs.1, §74a Abs.1, §81 Abs.2, §83 Abs.1, §85 Abs.1, §87 Abs.2, §89 Abs.1, §91 Abs.1, §98 Abs.2, §101 Abs.2, §101a Abs.5, §109 Abs.1, §111 Abs.2, §112 Abs.1, §113i Abs.4 und 5, §114 Abs.2 und 3, §115 Abs.1, §117a Abs.2, §117c Abs.1 und 3, §118 Abs.3, 4 und 5, §120 Abs.1, §123 Abs.2, §124 Abs.2, §130, §131 Abs.1 und 2, §140 Abs.1 und 3, §141, §142 Abs.1, §143 Abs.1, §150, §151 Abs.1, §152 Abs.1, §153 Abs.2, §165 Abs.1, 3 und 4 mit 1.Jänner 2009.
-(59) In der Fassung des Bundesgesetzes BGBl.I Nr.52/2009 treten in Kraft:
-- 1. §61 Abs.2, 5, 6, 8 und 9 und §116d samt Überschrift mit 1.September 2009,
-- 2. §63b Abs.1 und 5 mit 1.Jänner 2010.
 (60) §22a Abs.2 und Abs. 4 bis 4b in der Fassung des Bundesgesetzes BGBl.I Nr.73/2009 treten mit 1.Jänner 2009 in Kraft.
 (61) §22 Abs.10 in der Fassung des Bundesgesetzes BGBl.I Nr.76/2009 tritt mit 1.August 2009 in Kraft.
+(61) §§4 und 5 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.135/2009 treten mit 1.Jänner2010 in Kraft.
+(62) In der Fassung des Bundesgesetzes BGBl.I Nr.52/2009 treten in Kraft:
+- 1. §61 Abs.2, 5, 6, 8 und 9 und §116d samt Überschrift mit 1.September 2009,
+- 2. §63b Abs.1 und 5 mit 1.Jänner 2010.
+(63) In der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 treten in Kraft:
+- 1. §27 Abs.2a mit 1.Jänner 2005,
+- 2. §37 Abs.10 Z2, §38 Abs.9, §78 Abs.9 Z2, §79 Abs.9, §95 Abs.11 Z2 und §96 Abs.9 mit 1.Juli 2005,
+- 3. §116b Abs.1 und 2 mit 1.Oktober 2007,
+- 4. §22a Abs.4a Z2 mit 1.Jänner 2009,
+- 5. §21d Z1 mit 1.September 2009,
+- 6. §12 Abs. 2 Z1 lit.b sublit.cc, §12 Abs.2 Z8, §12 Abs.2a, §12 Abs.2e, §12 Abs.11, §28 Abs.1, §30 Abs.1, §31 Abs.2, §40a Abs.1, §40b Abs.2, §40c Abs.1, §48 Abs.1, §48a Abs.1, §50 Abs.4, §52 Abs.1, §53b Abs.1, §55 Abs.1, §57 Abs.2, §58 Abs.2, 4 und 6, §59 Abs.2, §59a, §59b, §60 Abs.1, 3 und 4, §60a Abs.2, §61 Abs.8, §61a Abs.1, §61b Abs.1, §61c Abs. 1, §61d Abs. 1, §61e Abs. 1 und2, §62 Abs.2, §65 Abs.1, §72 Abs.1, §74 Abs.1, §74a Abs.1, §81 Abs.2, §83 Abs.1, §85 Abs.1, §87 Abs.2, §89 Abs.1, §91 Abs.1, §98 Abs.2, §101 Abs.2, §101a Abs.5 und 7, §109 Abs.1, §111 Abs.2, §112 Abs.1, §114 Abs.2 und3, §115 Abs.1, §117a Abs.2, §117c Abs.1 und3, §118 Abs.3,4 und5, §120 Abs.1, §123 Abs.2, §124 Abs.2, §130, §131 Abs.1 und 2, §140 Abs.1 und 3, §141, §142 Abs.1, §143 Abs.1, §150, §151 Abs.1, §152 Abs.1, §153 Abs.2, §165 Abs.1,3 und4 und der Entfall des §12 Abs.2 Z9 mit 1.Jänner 2010 und
+- 7. §59a Abs.1 mit 1.September 2010.“
+„(64) §30 Abs.4a und 4b, §74 Abs.4a und 4b und §91 Abs.4a und 4b in der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 treten mit 1. Jänner 2010 in Kraft und mit Ablauf des 31.Dezember 2011 außer Kraft. Erklärungen für das Kalenderjahr 2010 können abweichend von §30 Abs.4a, §74 Abs.4a und §91 Abs.4a bis zum 31.März 2010 abgegeben werden.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5766,32 +5774,29 @@ Die Aufhebung des §53 tritt mit 1.März 2002 in Kraft. §121 Abs.8 tritt mit Ab
 <!-- {"label":"Art. 4","id":"NOR40115437","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **ArtikelIV**
-(Anm.: Zu §48 Abs.1 des Gehaltsgesetzes1956, BGBl. Nr.54/1956)
+**(Anm.: Zu §48 Abs.1 des Gehaltsgesetzes1956, BGBl. Nr.54/1956)**
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1.Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß §48 Abs.1 des Gehaltsgesetzes1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs.3.
 (2) Einem Universitäts(Hochschul)assistenten, der vor dem 1.Jänner 1978 im Bezug einer Verwendungszulage gemäß §30a Abs.1 Z2 des Gehaltsgesetzes1956 im Zusammenhang mit §48 Abs.8 des Gehaltsgesetzes1956 in der bis zum 31.Dezember 1977 geltenden Fassung stand, gebührt ab 1.Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs.1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß §48 Abs.2 des Gehaltsgesetzes1956 und der ihm vor dem 1.Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1.Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs.3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
-______________________________
-| Gehalt
-Gehaltsstufe | Euro
-__________________|___________
-2 | 2 014,5
-3 | 2 014,5
-4 | 2 014,5
-5 | 2 014,5
-6 | 2 153,6
-7 | 2 428,5
-8 | 2 566,3
-9 | 2 703,7
-10 | 2 840,7
-11 | 2 978,5
-12 | 3 115,7
-13 | 3 253,2
-14 | 3 390,6
-15 | 3 527,8
-16 | 3 588,2
-17 | 3 647,5
-18 1. und 2. Jahr | 3 706,9
-18 ab 3. Jahr | 3 766,7
+| Gehaltsstufe | Gehalt Euro |
+| 2 | 2 014,5 |
+| 3 | 2 014,5 |
+| 4 | 2 014,5 |
+| 5 | 2 014,5 |
+| 6 | 2 153,6 |
+| 7 | 2 428,5 |
+| 8 | 2 566,3 |
+| 9 | 2 703,7 |
+| 10 | 2 840,7 |
+| 11 | 2 978,5 |
+| 12 | 3 115,7 |
+| 13 | 3 253,2 |
+| 14 | 3 390,6 |
+| 15 | 3 527,8 |
+| 16 | 3 588,2 |
+| 17 | 3 647,5 |
+| 18 1. und 2. Jahr | 706,9 |
+| 18 ab 3. Jahr | 766,7 |
 (4) Abs.3 in der Fassung des Bundesgesetzes BGBl. Nr.873/1992 tritt mit 1.Jänner 1993 in Kraft.
 (5) Abs.3 in der Fassung des Bundesgesetzes BGBl. Nr.16/1994 tritt mit 1.Jänner 1994 in Kraft.
 (6) Abs.3 in der Fassung des Bundesgesetzes BGBl. Nr.43/1995 tritt mit 1.Jänner 1995 in Kraft.
@@ -5808,6 +5813,7 @@ __________________|___________
 (17) Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.166/2006 tritt mit 1.Jänner 2007 in Kraft.
 (18) Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.96/2007 tritt mit 1.Jänner 2008 in Kraft.
 (19) Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.147/2008 tritt mit 1.Jänner 2009 in Kraft.
+(20) Abs.3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1.Jänner 2010 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
