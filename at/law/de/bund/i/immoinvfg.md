@@ -428,13 +428,14 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40097992","since":"2008-05-08","amended_by":"BGBl. I Nr. 69/2008"} -->
+<!-- {"label":"§ 44","id":"NOR40115445","since":"2009-12-31","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
 (2) § 1 Abs. 3, § 13 Abs. 3 und § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 treten mit 1. Juli 2005 in Kraft.
 (3) § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2006 tritt mit 1. Juli 2007 in Kraft. Die Anlage C in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2006 tritt mit 1. Jänner 2007 in Kraft.
 (4) § 7 Abs. 1, § 13 Abs. 3, § 14 Abs. 3, § 15 Abs. 2, § 19, § 22 Abs. 4, § 23 Abs. 3 (Anm.: richtig: § 23 Abs. 2), § 36 Abs. 1, § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2008 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 34 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 tritt mit 1. Jänner 2010 in Kraft. Die Anzeigen gemäß § 34 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 können bis zum 30. Juni 2010 auch gemäß Immobilien-Investmentfondsgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2008 rechtsgültig erfüllt werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40097993","since":"2008-05-08"} -->
