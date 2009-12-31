@@ -39,9 +39,7 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (8) Dieses Bundesgesetz ist auch auf Personen anzuwenden, die im § 1 der Bundesbahn-Pensionsüberleitungsverordnung, BGBl. Nr. 267/1949, angeführt und nicht schon durch die Bestimmung des Abs. 2 erfasst sind, sowie auf deren Hinterbliebene und Angehörige.
 (9) Ob und inwieweit dieses Bundesgesetz auf andere als in den Abs. 1 bis 8 genannte Bedienstete, auf ihre Hinterbliebenen und Angehörigen anzuwenden ist, wird jeweils im Dienstvertrag bestimmt.
 (10) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke wie zB “Beamter” umfassen Frauen und Männer gleichermaßen.
-(11) Unter “Österreichischen Bundesbahnen” im Sinne dieses Gesetzes sind zu verstehen:
-- 1. die Österreichischen Bundesbahnen und die in Art. I des Bundesbahnstrukturgesetzes 2003 angeführten Gesellschaften, deren Rechtsnachfolger und Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind, sowie
-- 2. Unternehmen, auf die die Dienstverhältnisse der am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Bediensteten infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind.
+(11) Unter „Österreichischen Bundesbahnen“ im Sinne dieses Gesetzes sind die in § 52 Abs. 1 des Bundesbahngesetzes, BGBl. Nr. 825/1992, angeführten Unternehmen und Gesellschaften zu verstehen.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40058607","since":"2004-12-10","amended_by":"BGBl. I Nr. 134/2004"} -->
@@ -97,7 +95,7 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 **Anwartschaft**
 § 3. (1) Der Beamte erwirbt vom Wirksamkeitsbeginn seiner Anstellung als Beamter an Anwartschaft auf Pensionsversorgung für sich und seine Angehörigen, es sei denn, dass er vorher auf die Pensionsversorgung verzichtet hat.
 (2) Die Anwartschaft erlischt durch
-- a) Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit im Sinne des § 20 Abs. 1 Z 5 des Beamten Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333,
+- a) Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit eines vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes oder die österreichische Staatsbürgerschaft gegeben ist,
 - b) Verzicht,
 - c) Austritt,
 - d) Kündigung,
@@ -194,7 +192,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 
 **Verlust des Anspruches auf Ruhegenuss**
 § 11. Der Anspruch auf Ruhegenuss erlischt durch
-- a) Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit im Sinne des § 20 Abs. 1 Z 5 BDG 1979,
+- a) Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit eines vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes oder die österreichische Staatsbürgerschaft gegeben ist,
 - b) Verzicht,
 - c) Austritt,
 - d) Ablösung.
@@ -1059,6 +1057,8 @@ der Vollpension nicht überschreiten.
 (19) Bei der Anpassung der Ruhe- und Versorgungsbezüge für das Jahr 2009 tritt anstelle des in § 37 Abs. 2 genannten 1. Jänner des betreffenden Jahres jeweils der 1. November 2008.
 (20) § 14b und § 60 Abs. 6 in der Fassung des BGBl. I Nr. 15/2009 treten rückwirkend mit 1. November 2008 in Kraft.
 (21) § 67 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 tritt rückwirkend mit 1. Jänner 2005 in Kraft.
+(22) § 1 Abs. 3, 4 und 6 sowie § 1b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(23) § 67 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1142,16 +1142,16 @@ der Vollpension nicht überschreiten.
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40115924","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezember 2004
-§ 68. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden Daten sind von der ÖBB Dienstleistungs GmbH zu erheben und dem Beamten schriftlich mitzuteilen.
-(2) Der vor der Anstellung jeweils zuletzt zuständige Pensionsversicherungsträger stellt der ÖBB Dienstleistungs GmbH auf Anfrage die für die Führung des Pensionskontos maßgebenden Daten für die Zeit vor der Anstellung zur Verfügung.
+**Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezember 2004**
+§ 68. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden Daten sind von der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung zu erheben und dem Beamten schriftlich mitzuteilen.
+(2) Der vor der Anstellung jeweils zuletzt zuständige Pensionsversicherungsträger stellt der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung auf Anfrage die für die Führung des Pensionskontos maßgebenden Daten für die Zeit vor der Anstellung zur Verfügung.
 (3) Die Erhebung nach Abs. 1 hat so zeitgerecht zu erfolgen, dass die Richtigkeit und Vollständigkeit der Kontomitteilung nach § 69 gewährleistet ist.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40115925","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Kontomitteilung**
-§ 69. (1) Die ÖBB Dienstleistungs GmbH informiert ab dem Jahr 2008 den Beamten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+§ 69. (1) Die gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung informiert ab dem Jahr 2008 den Beamten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
 (2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Beamte darüber zu informieren.
 
