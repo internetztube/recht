@@ -132,7 +132,7 @@ language_status: "official"
 § 9. Jede unmittelbare oder mittelbare Diskriminierung auf Grund des Geschlechtes nach den §§ 4 und 5 bis 8a durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40100110","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40115738","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vertretung von Frauen in Kommissionen**
 §10. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, Senaten, Kollegialorganen und Beiräten, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, hat von den vom Dienstgeber zu bestellenden Mitgliedern mindestens ein Mitglied weiblich und ein Mitglied männlich zu sein. Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte Bedienstete oder ein von ihr oder ihm namhaft gemachter Bediensteter hat das Recht, an den Sitzungen der Kommission oder des betreffenden Senates, des Kollegialorgans oder Beirates mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
@@ -389,7 +389,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 (6) Ansprüche nach §§17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40066914","since":"2004-07-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 20a","id":"NOR40115748","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Beweislast**
 §20a. Insoweit sich eine betroffene Person vor Gericht auf einen Diskriminierungstatbestand im Sinne der §§4, 8, 8a, 13 Abs.1 oder 16 beruft, hat sie diesen glaubhaft zu machen. Der oder dem Beklagten obliegt es bei Berufung auf §4 oder §13 Abs.1 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes von der oder dem Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§4a Abs.2, 13a Abs.2 oder 13b vorliegt. Bei Berufung auf §8, §8a oder §16 obliegt es der oder dem Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von der oder dem Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
@@ -506,7 +506,7 @@ behauptet,
 (10) Der befasste Senat hat Gutachten im Sinne des Abs.1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40100122","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40115751","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 §24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
@@ -796,7 +796,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40100127","since":"2008-07-03","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 47","id":"NOR40115757","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Inkrafttreten**
 §47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, §21 mit 1.März 1993 in Kraft.
@@ -833,3 +833,14 @@ tritt.
 - 1. hinsichtlich des § 40 die Länder,
 - 2. hinsichtlich der Angelegenheiten, die nur den Wirkungsbereich einer Bundesministerin oder eines Bundesministers betreffen, diese Bundesministerin oder dieser Bundesminister,
 - 3. hinsichtlich der übrigen Angelegenheiten die Bundesregierung.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40115736","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu § 1, BGBl. Nr. 100/1993)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.

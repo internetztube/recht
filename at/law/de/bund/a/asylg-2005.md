@@ -980,7 +980,7 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
   - b) hinsichtlich der §§ 60 Abs. 6 letzter Satz und 66 Abs. 4 im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40112495","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40112965","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -990,6 +990,7 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 (5) § 2 Abs. 1 Z 24, § 4 Abs. 5, § 5 Abs. 1 letzter Satz und 3, § 7 Abs. 2, § 14 Abs. 1 und 4, § 15, § 17 Abs. 6 bis 8, § 18 Abs. 1, § 19 Abs. 5 und 6, § 20 Abs. 2 bis 4, § 22, § 23 Abs. 3, § 24 Abs. 1 und Abs. 3, § 25 Abs. 2, § 26 Abs. 3 Z 2, § 27, § 28 Abs. 3, § 29 Abs. 3 und 4, § 32 Abs. 3, § 33, § 34 Abs. 3 und 5, die Überschrift zum 5. Abschnitt des 4. Hauptstücks, § 36 samt Überschrift, § 37 samt Überschrift, § 38 samt Überschrift, § 39, die Überschrift zum 6. Abschnitt des 4. Hauptstücks, § 40 samt Überschrift, § 41 samt Überschrift, § 42 samt Überschrift, § 47 Abs. 1, § 54, § 55 Abs. 6, § 56 Abs. 1 und 2, § 57 Abs. 6 und 8, die Überschrift zum 1. Abschnitt des 8. Hauptstücks, § 58 Abs. 1, § 60 Abs. 3 und 5, § 61 samt Überschrift, § 62 samt Überschrift, § 72 samt Überschrift und § 75 Abs. 1 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
 (6) Die §§ 10 Abs. 2 Z 2 und Abs. 5, 14 Abs. 1 und 2, 16 Abs. 2, 17 Abs. 8, 22 Abs. 9, 25 Abs. 2, 33 Abs. 3 und 4, 34 Abs. 1, 36 Abs. 1, 41 Abs. 4 und 6, 57 Abs. 6, 60 Abs. 3 und 4, 63 Abs. 2 Z 2 sowie 75 Abs. 1 erster Satz und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 treten mit 1. April 2009 in Kraft.
 (7) Die §§ 2 Abs. 1 Z 24 und 25 und Abs. 3, 7 Abs. 2 bis 4, 8 Abs. 3a und 4, 9 Abs. 2 bis 4, 10 Abs. 1, 5 und 6, 12, 12a samt Überschrift, 14 Abs. 1a, die Überschrift des 2. Abschnitts des 3. Hauptstücks, §§ 15 Abs. 1 Z 4 bis 6, 15a samt Überschrift, 16 Abs. 3 bis 5, 18 Abs. 2 und 3, 19 Abs. 1, 2 und 5, 22 Abs. 3 und 10 bis 12, 23 Abs. 1, 2, 6, 8 und 9, 25 Abs. 1 Z 1, 27 Abs. 3 bis 5, 28 Abs. 2, 29 Abs. 3 Z 4 bis 6 und Abs. 4 und 5, 31 Abs. 4, 34 Abs. 2 bis 4 und Abs. 6, die Überschrift des § 35, §§ 35 Abs. 1, 3 und 4, 39 Abs. 1 Z 1 bis 26 und Abs. 4 Z 7, 41a samt Überschrift, 45 Abs. 2, 57 Abs. 1 Z 3, Abs. 2 Z 6, Abs. 10 und 11 Z 2, die Überschrift des 8. Hauptstücks, §§ 60 Abs. 3, 4 und 6 Z 4, 61 Abs. 1 und 3a, 62 Abs. 3, 64 Abs. 1 bis 4, §§ 65 samt Überschrift, 66 samt Überschrift, 67 Abs. 2, 75 Abs. 1, 5, 6 und 8 bis 14 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 1. Jänner 2010 in Kraft. § 23 Abs. 7 tritt rückwirkend mit 1. Juli 2008 in Kraft. § 39 Abs. 4 Z 8 und 9 tritt mit Ablauf des 31. Dezember 2009 außer Kraft.
+(8) Die §§ 2 Abs. 1 Z 22, 4 Abs. 4 Z 2 und 3, 17 Abs. 3, 34 Abs. 6 Z 2 und 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
@@ -1012,3 +1013,12 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 - 2. Verfahren gegen abweisende Bescheide, in denen eine mündliche Verhandlung noch nicht stattgefunden hat, sind von dem nach der ersten Geschäftsverteilung des Asylgerichtshofes zuständigen Senat weiterzuführen.
 - 3. Verfahren gegen abweisende Bescheide, die von nicht zu Richtern des Asylgerichtshofes ernannten Mitgliedern des unabhängigen Bundesasylsenates geführt wurden, sind nach Maßgabe der ersten Geschäftsverteilung des Asylgerichtshofes vom zuständigen Senat weiterzuführen.
 (8) Auf Verfahren nach diesem Bundesgesetz, die vom Bundesasylamt vor dem 1. April 2009 entschieden worden sind, ist § 10 in der Fassung des BGBl. I Nr. 4/2008 anzuwenden, es sei denn, dass nach dem 1. April 2009 abermals eine Zuständigkeit des Bundesasylamtes für die Entscheidung über den Antrag entsteht.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40112966","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 2, 4, 17, 34 und 57, BGBl. I Nr. 100/2005)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
