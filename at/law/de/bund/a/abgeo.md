@@ -704,7 +704,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40104702","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 90a","id":"NOR40115185","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
@@ -715,6 +715,8 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (7) § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist anzuwenden, wenn die Zustellung des Zahlungsverbotes nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 161/2005 erfolgt.
 (8) § 26 Abs. 1 in der Fassung BGBl. I Nr. 99/2007 ist anzuwenden, wenn die gebührenpflichtige Amtshandlung nach dem 31. Dezember 2007 vorgenommen worden ist.
 (9) § 2 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
+(10) Die §§ 26 Abs. 3, 37 Abs. 4 und 5, 38, 39, 42, 43, 43a, 43b, 43c, 43d, 44, 45, 46 Abs. 1, 46a, 46b, 46c, 47, 48, 48a, 49, 51, 51a, 51b, 51c, 70 Abs. 3 und 4 und 77 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 treten mit 1. Jänner 2010 in Kraft.
+Vor dem 1. Jänner 2010 eingeleitete Verkaufsverfahren sind nach den vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 151/2009 maßgeblichen Bestimmungen zu beenden. § 70 Abs. 3 idF BGBl. I Nr. 151/2009 ist anzuwenden, wenn das Rechtsverhältnis nach dem 31. Dezember 2009 beendet wird.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
