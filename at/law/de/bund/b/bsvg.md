@@ -5204,6 +5204,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Die §§ 24b Abs. 3 Z 4, 75 Z 4 und 76 Abs. 2 treten mit Ablauf des 31. Juli 2009 außer Kraft.
 (3) Der Ausschluss nach § 78 Abs. 8 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
 
+## § 322
+<!-- {"label":"§ 322","id":"NOR40114635","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Schlussbestimmung zu Art. 24 des Bundesgesetzes BGBl. I Nr. 135/2009**
+§ 322. Die §§ 2 Abs. 1 Z 3 sowie Abs. 2, 2a Überschrift sowie Abs. 1 und 2, 2b Überschrift sowie Abs. 1 und 2, 3 Abs. 1 Z 2, 8 Abs. 3, 9 Abs. 8a, 11 Abs. 1 Z 2, 23 Abs. 3a, 6 und 10, 27 Abs. 2 und 3, 38 Abs. 5 Z 1, 54 Abs. 5, 64 Abs. 1 lit. b, 68 Abs. 5, 71 Abs. 4 und 7 bis 9, 73 Abs. 1, 78 Abs. 2 Z 1 sowie Abs. 6a und 6b, 80 Abs. 2, 106 Abs. 4a, 125 Abs. 3, 128 samt Überschrift, 139a Abs. 1 Z 1 und Abs. 3, 140 Abs. 2, 3 und 7, 141 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 142 Abs. 4, 144 Abs. 4, 149n Abs. 3 und 5, 149q, 149t samt Überschrift, 151 Abs. 1 und 2, 156 Abs. 2 und 182 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
@@ -5393,6 +5399,17 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 (13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40114661","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 2, 2a, 2b, 3, 8, 9, 11, 23, 27, 38, 54, 64, 68, 71, 73, 78, 80, 106, 125, 128, 139a, 140, 141, 142, 144, 149n, 149q, 149t, 151, 156 und 182, BGBl. Nr. 559/1978)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40006389","since":"1979-01-01"} -->
