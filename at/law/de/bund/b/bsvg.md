@@ -5204,6 +5204,30 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Die §§ 24b Abs. 3 Z 4, 75 Z 4 und 76 Abs. 2 treten mit Ablauf des 31. Juli 2009 außer Kraft.
 (3) Der Ausschluss nach § 78 Abs. 8 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
 
+## § 319
+<!-- {"label":"§ 319","id":"NOR40114670","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmungen zu Art. 3 Teil 1 des Bundesgesetzes BGBl. I Nr. 147/2009**
+§ 319. (1) Die §§ 92 Abs. 2, 206 Abs. 1 und 4, 208 Abs. 2 sowie 209 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+(2) § 76a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt rückwirkend mit 1. August 2009 in Kraft.
+
+## § 320
+<!-- {"label":"§ 320","id":"NOR40114671","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmung zu Art. 3 Teil 2 des Bundesgesetzes BGBl. I Nr. 147/2009**
+§ 320. Die §§ 68 Abs. 6, 140 Abs. 13 und 146 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+
+## § 321
+<!-- {"label":"§ 321","id":"NOR40114672","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Einmalzahlung**
+§ 321. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2009 Anspruch auf eine oder mehrere Pensionen haben, gebührt eine Einmalzahlung. Beträgt das Gesamtpensionseinkommen einer Person
+- 1. bis zu 1 200 €, so beläuft sich die Einmalzahlung auf 4,2 % des Gesamtpensionseinkommens;
+- 2. mehr als 1 200 € bis zu 1 300 €, so beläuft sich die Einmalzahlung auf eine Höhe, die zwischen den genannten Werten von 4,2 % auf 0 % des Gesamtpensionseinkommens linear absinkt.
+Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Dezember 2009 Anspruch hat.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung für Dezember 2009 zum 1. Jänner 2010 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 322
 <!-- {"label":"§ 322","id":"NOR40114635","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
