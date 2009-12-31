@@ -1028,7 +1028,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40093634","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 100","id":"NOR40114699","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -1046,6 +1046,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (11) § 37 Abs. 2 und § 98 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (12) Die §§ 45 Abs. 1 und 92 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 (13) §§ 10 Abs. 1 Z 7, 17a Abs. 2 und 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2007 treten mit 1. Jänner 2008 in Kraft.
+(14) § 61 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
