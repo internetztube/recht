@@ -540,14 +540,14 @@ III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 (4) Der Österreichische Rechtsanwaltskammertag kann den Rechtsanwälten Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Rechtsanwälte, die der Erfüllung der dem Österreichischen Rechtsanwaltskammertag übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach §107 TKG.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40094757","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40103542","since":"2009-12-31","amended_by":"BGBl. I Nr. 1/2009"} -->
 
 § 37. (1) Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
 - 1. zur Ausübung des Rechtsanwaltsberufs;
 - 1a. für die Ausstellung und die Ausgabe der Ausweiskarten mit elektronischer Anwaltssignatur sowie die Überwachung ihrer Verwendung einschließlich der Höhe und der Art der notwendigen Gebühren;
 - 2. zur Überwachung der Pflichten des Rechtsanwalts;
 - 2a. für die Ausübung der Tätigkeit eines mittlerweiligen Stellvertreters, insbesondere über seine Rechte und Pflichten dem Rechtsanwalt, dem ehemaligen Rechtsanwalt oder dessen Rechtsnachfolger gegenüber sowie über seine Entlohnung, zur Wahrung der Interessen der betroffenen Parteien und über die Führung der Kanzlei;
-- 2b. für die Festlegung von Pflichten im Zusammenhang mit der Übernahme und Durchführung von Treuhandschaften, insbesondere von Melde-, Auskunfts- und Versicherungspflichten, sowie für die Schaffung und Führung von verbindlichen Einrichtungen, die der Sicherung und Überwachung der Erfüllung dieser Pflichten dienen und die auch mittels automationsunterstütztem Datenverkehr geführt werden können;
+- 2b. (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 1/2009)
 - 3. für die Ausbildung von Rechtsanwaltsanwärtern, im besonderen über Art, Umfang und Gegenstand von Ausbildungsveranstaltungen, die den Erfordernissen des RAPG zu entsprechen, auf die Ausübung des Rechtsanwaltsberufs vorzubereiten haben und an denen der Rechtsanwaltsanwärter als Voraussetzung für die Zulassung zur Rechtsanwaltsprüfung teilzunehmen hat, sowie für die Anrechenbarkeit ihrer praktischen Verwendung; in den Richtlinien kann den Rechtsanwaltsanwärtern auch die Möglichkeit eingeräumt werden, an einem Teil der Ausbildungsveranstaltungen erst nach Ablegung der Rechtsanwaltsprüfung und vor Eintragung in die Liste der Rechtsanwälte teilzunehmen;
 - 4. zu den Kriterien für die Ermittlung des angemessenen Honorars;
 - 5. für die Vergabe von Standesauszeichnungen;
@@ -886,7 +886,7 @@ Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
 Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs. 2 RAO) dieses Bundesgesetzes im Verein mit dem geltenden § 23 RAO und dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) sowie durch Art. V (§§ 36a, 36b, 36c, 37 Abs. 4 und 5, 37a, 49 Abs. 3 und 4 sowie 117 Abs. 1 NO) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen des X. Hauptstücks der NO wird die Richtlinie 91/308/EWG des Rates, ABl. Nr. L 166 vom 28. Juni 1991, in der Fassung der Richtlinie 2001/97/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, ABl. Nr. L 344 vom 28. Dezember 2001, für den Bereich der Notare und Rechtsanwälte umgesetzt.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40030081","since":"2003-01-01"} -->
+<!-- {"label":"Art. 10","id":"NOR40114113","since":"2009-12-31"} -->
 
 **Artikel X**
 **Justizverwaltungsmaßnahmen**
