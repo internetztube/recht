@@ -944,7 +944,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40108770","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40112813","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1050,6 +1050,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (101) § 6 Abs. 2 Z 4, § 34 samt Überschrift, § 39a, § 41 Abs. 4, § 42 Abs. 6 und § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. August 2009 in Kraft.
 (102) § 21 Abs. 1 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. September 2009 in Kraft.
 (103) § 27 Abs. 2, 4 und 5 sowie § 82 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. September 2009 in Kraft und gelten für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. August 2009 beginnt. Für Ansprüche auf Altersteilzeitgeld, die auf Grund von Vereinbarungen, deren Laufzeit vor dem 1. September 2009 begonnen hat, vor dem Ablauf des 31. August 2009 geltend gemacht wurden, gilt § 27 mit Ausnahme des Abs. 3 in der bisher anzuwendenden Fassung weiter, hinsichtlich der Zahlungsweise und der Anpassung an Lohnerhöhungen jedoch mit der Maßgabe, dass diese ab 1. Jänner 2010 entsprechend den im § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 vorgesehenen Regelungen zu erfolgen hat.
+(105) § 12 Abs. 3 lit. d und Abs. 6 lit. d, § 20 Abs. 5, § 34 sowie § 36 Abs. 2 und Abs. 3 lit. B in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
@@ -1142,3 +1143,14 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (12) Art. XXI Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
 (13) Art. XXI tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 (14) Für die bis 31. Dezember 1997 eingebrachten Anträge ist Art. XXI in der Fassung der Bundesgesetze BGBl. Nr. 408/1990 und 201/1996 mit der Maßgabe weiterhin anzuwenden, daß Anträge auf Beihilfen spätestens innerhalb von fünf Monaten nach der erfolgten Wiedereinstellung bei der nach dem Standort des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen sind.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40112862","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 12, 20, 34 und 36, BGBl. Nr. 609/1977)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
