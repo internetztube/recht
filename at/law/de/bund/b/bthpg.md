@@ -130,7 +130,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 <!-- {"label":"§ 3","id":"NOR40115935","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Ruhegenuß.**
-§ 3. (1) Den im § 1 Abs. 1 bis 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand anrechenbare Dienstzeiten von insgesamt mindestens 15 Jahren aufweisen. Der Anspruch auf Ruhegenuß erlischt durch Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit im Sinne des § 20 Abs. 1 Z 5 BDG 1979, BGBl. Nr. 333.
+§ 3. (1) Den im § 1 Abs. 1 bis 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand anrechenbare Dienstzeiten von insgesamt mindestens 15 Jahren aufweisen. Der Anspruch auf Ruhegenuss erlischt durch den Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit eines vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes oder die österreichische Staatsbürgerschaft gegeben ist.
 (2) Unter anrechenbaren Dienstzeiten im Sinne dieses Bundesgesetzes sind die der Ruhegenußbemessung zugrunde zu legenden Dienstzeiten (§ 7) zu verstehen.
 (3) Im Falle der Auflösung des Dienstverhältnisses wegen groben Verschuldens des Bundestheaterbediensteten gebührt kein Ruhegenuß.
 
@@ -456,9 +456,9 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 
 **Übergangsbestimmungen zur Novelle BGBl.I Nr.86/2001**
 **Versetzung in den Ruhestand**
-§18g. (1) §2b Abs.1 ist auf Bundestheaterbedienstete, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem der Bundestheaterbedienstete sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-bis einschließlich 31.Dezember 1953 60.
-1.Jänner 1954 bis 31.Dezember 1954 64.
+§18g. (1) §2b Abs.1 und 2 Z3 ist auf Bundestheaterbedienstete, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem der Bundestheaterbedienstete sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
+bis einschließlich 31.Dezember 1953 …………………………………………………………………..60.
+1.Jänner 1954 bis 31.Dezember 1954…………………………………………………….….…………64.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs.1 zählen
 - 1. die anrechenbare Dienstzeit nach §7 Abs.1 Z1 und Abs.2 bis 6,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach §308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr.189/1955, nach §172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr.560/1978, oder nach §164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr.559/1978, in Höhe von 7% der Berechnungsgrundlage nach §308 Abs.6 ASVG, §172 Abs.6 GSVG oder §164 Abs.6 BSVG zu leisten war oder ist oder für die der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
@@ -743,6 +743,8 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 - 2. § 5b Abs. 2a mit 1. Juli 2007.
 (32) § 5a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 tritt am 1. Jänner 2005 in Kraft. Bei der Anpassung der Ruhe- und Versorgungsbezüge für das Jahr 2009 tritt anstelle des in § 11 Abs. 1 genannten 1. Jänner des betreffenden Jahres jeweils der 1. November 2008.
 (33) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 tritt rückwirkend mit 1. Jänner 2005 in Kraft.
+(34) § 1 Abs. 4 und § 1b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(35) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
