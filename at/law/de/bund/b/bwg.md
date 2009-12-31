@@ -3706,7 +3706,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40107621","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 107","id":"NOR40115470","since":"2009-12-31","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3777,6 +3777,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (62) Die Anlage 2 zu Artikel I § 43, Teil 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2009 tritt am 1. Mai 2009 in Kraft.
 (63) § 93 Abs. 3d, § 93 Abs. 4, 4a, 5 und 8 und § 93a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. Juli 2009 in Kraft. § 93 Abs. 3, § 93a Abs. 10 und § 103k in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. Jänner 2011 in Kraft.
 (64) § 1 Abs. 1 Z 6, § 1 Abs. 2 Z 7, § 1 Abs. 3, § 3 Abs. 1 Z 9, § 4 Abs. 7 und 8, § 9 Abs. 7 und 8, § 23 Abs. 13 Z 3 und 4, § 34, § 37 Abs. 3, § 40 Abs. 8 (Einleitungsteil), § 40 Abs. 8 Z 1 und 2, § 69a Abs. 8, § 70 Abs. 7, § 73 Abs. 1 Z 4, § 94 Abs. 1, § 98 Abs. 3, § 103e, § 103j, § 105 Abs. 5 Z 1 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten am 1. November 2009 in Kraft; § 1 Abs. 1 Z 23 tritt mit Ablauf des 31. Oktober 2009 außer Kraft. § 2 Abs. 3, § 4 Abs. 7 und 8 und § 70 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(65) § 21h samt Überschrift, § 23 Abs. 7 Z 2, § 25 Abs. 11 Z 6, § 73a, § 79 Abs. 2, § 102a Abs. 1, § 102a Abs. 2, § 102a Abs. 7, § 103e Z 6 und § 103l in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 treten mit 1. Jänner 2010 in Kraft. Anlage 2 zu Artikel I § 43, Teil 2, Position III. in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 tritt mit 31. Dezember 2009 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -4009,27 +4010,25 @@ erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4
 - 7. Hybrides Kapital gemäß § 24 Abs. 2 Z 5 und 6
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40104980","since":"2009-05-01","amended_by":"BGBl. I Nr. 39/2009"} -->
+<!-- {"label":"Anl. 6","id":"NOR40115476","since":"2009-12-31","amended_by":"BGBl. I Nr. 152/2009"} -->
 
-Anlage 2
--------------------------
-zu ArtikelI §43, Teil 2
+**Anlage 2**
+**zu Artikel I § 43, Teil 2**
 Gliederung der Gewinn- und Verlustrechnung
-1. Zinsen und ähnliche Erträge
+- 1. Zinsen und ähnliche Erträge
 darunter:
 aus festverzinslichen Wertpapieren
-2. Zinsen und ähnliche Aufwendungen
+- 2. Zinsen und ähnliche Aufwendungen
 ---------------------------------------------------------------------
 I. NETTOZINSERTRAG
-3. Erträge aus Wertpapieren und Beteiligungen
-a) Erträge aus Aktien, anderen Anteilsrechten und nicht
-festverzinslichen Wertpapieren
-b) Erträge aus Beteiligungen
-c) Erträge aus Anteilen an verbundenen Unternehmen
-4. Provisionserträge
-5. Provisionsaufwendungen
-6. Erträge/Aufwendungen aus Finanzgeschäften
-7. Sonstige betriebliche Erträge
+- 3. Erträge aus Wertpapieren und Beteiligungen
+- a) Erträge aus Aktien, anderen Anteilsrechten und nicht festverzinslichen Wertpapieren
+  - b) Erträge aus Beteiligungen
+  - c) Erträge aus Anteilen an verbundenen Unternehmen
+- 4. Provisionserträge
+- 5. Provisionsaufwendungen
+- 6. Erträge/Aufwendungen aus Finanzgeschäften
+- 7. Sonstige betriebliche Erträge
 ---------------------------------------------------------------------
 II. BETRIEBSERTRÄGE
 - 8. Allgemeine Verwaltungsaufwendungen
@@ -4046,7 +4045,6 @@ darunter:
 - 10. Sonstige betriebliche Aufwendungen
 ---------------------------------------------------------------------
 III. BETRIEBSAUFWENDUNGEN
-darunter: fixe Gemeinkosten
 IV. BETRIEBSERGEBNIS
 - 11. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
 - 12. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
