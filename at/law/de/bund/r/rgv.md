@@ -1054,8 +1054,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40115774","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-**Inkrafttreten von Änderungen dieses**
-**Bundesgesetzes**
+**Inkrafttreten von Änderungen dieses Bundesgesetzes**
 §77. (1) §21 Abs.1 und §25c Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.256/1993 treten mit 1.Juli 1993 in Kraft.
 (2) §13 Abs.8 in der Fassung des Bundesgesetzes BGBl. Nr.518/1993 tritt mit 1.Juli 1993 in Kraft.
 (3) §7 Abs.2, §10 Abs.8, §22 Abs.6, §27 Abs.2 und 4, die §§43 und 44 samt Überschrift, §69 samt Überschrift, §72 Abs.1 und §74 Satz 1 in der Fassung des Bundesgesetzes BGBl. Nr.550/1994 treten mit 1.Jänner 1995 in Kraft.
@@ -1113,8 +1112,10 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 - 1. §3 Abs.1 Z2 lit.h sublit.aa und bb, §3 Abs.1 Z3 lit.h sublit.aa und bb und §3 Abs.1 Z4 lit.g sublit.aa bis cc mit 1.Jänner 2006 und
 - 2. §49a Abs.1 Z2 und Abs.2 Z2 mit 1.Oktober 2007.
 (27) §3 Abs.1 und §74 Z2 in der Fassung des Bundesgesetzes BGBl.I Nr.96/2007 treten mit 1.Oktober 2007 in Kraft.
-(28) §10 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.86/2008 tritt mit 1.Juli 2008 in Kraft und mit Ablauf des 31.Dezember 2009 außer Kraft. Mit 1.Jänner 2010 tritt §10 Abs.3 und 4 in der bis zum Ablauf des 30.Juni 2008 geltenden Fassung wieder in Kraft.
+(28) §10 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.86/2008 tritt mit 1.Juli 2008 in Kraft und mit Ablauf des 31.Dezember 2010 außer Kraft. Mit 1.Jänner 2011 tritt §10 Abs.3 und 4 in der bis zum Ablauf des 30.Juni 2008 geltenden Fassung wieder in Kraft.
 (29) §44a in der Fassung des Bundesgesetzes BGBl.I Nr.147/2008 tritt mit 1.Jänner 2009 in Kraft.
+(30) § 30 Abs. 3, §35b Abs.1 lit.b, §35d Abs.3, §42 sowie das IIIa.Hauptstück mit §74a samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.135/2009 treten mit 1.Jänner 2010 in Kraft.
+(31) §35d Abs.1, §39 Abs.1 bis 3, §43 Z1 und der Entfall des §44 in der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 treten mit 1.Jänner 2010 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
