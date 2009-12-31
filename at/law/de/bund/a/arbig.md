@@ -136,21 +136,21 @@ language_status: "official"
 (3) Dem Arbeitsinspektorat steht das Recht der Berufung gegen Bescheide sowie des Einspruches gegen Strafverfügungen zu.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12113077","since":"1997-07-01","amended_by":"BGBl. I Nr. 63/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40115080","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Beteiligung der Arbeitsinspektion an Verwaltungsverfahren**
 § 12. (1) In Verwaltungsverfahren in Angelegenheiten, die den Arbeitnehmerschutz berühren, ist das zuständige Arbeitsinspektorat (§ 15 Abs. 7) Partei.
 (2) Findet eine mündliche Verhandlung statt, so ist das Arbeitsinspektorat zu laden und sind ihm die zur Beurteilung der Sachlage notwendigen Unterlagen mindestens zwei Wochen vor dem Verhandlungstag zu übersenden. Hat das Arbeitsinspektorat an der Verhandlung nicht teilgenommen, so sind ihm auf Verlangen Kopien der Verhandlungsakten vor Erlassung des Bescheides zur Stellungnahme zu übersenden. Das Verlangen auf Übersendung ist binnen drei Tagen ab dem Verhandlungstag zu stellen. Das Arbeitsinspektorat hat seine Stellungnahme ohne Verzug, längstens jedoch binnen zwei Wochen, abzugeben.
 (3) Abs. 2 zweiter bis letzter Satz gilt nicht für das Verfahren der unabhängigen Verwaltungssenate.
 (4) Dem Arbeitsinspektorat steht das Recht der Berufung zu.
-(5) In Berufungsverfahren ist auch dem Bundesminister für Arbeit und Soziales vor Erlassung des Bescheides Gelegenheit zur Stellungnahme zu geben, wenn Berufungsbehörde ein Bundesminister ist.
+(5) In Berufungsverfahren ist auch dem Bundesminister für Arbeit, Soziales und Konsumentenschutz vor Erlassung des Bescheides Gelegenheit zur Stellungnahme zu geben, wenn Berufungsbehörde ein Bundesminister ist.
 (6) Für die Entsendung von Organen der Arbeitsinspektion zu mündlichen Verhandlungen in Verfahren gemäß Abs. 1 gebühren Kommissionsgebühren gemäß § 77 Abs. 5 AVG. Soweit für die die Amtshandlung führende Behörde Bauschbeträge gemäß § 77 Abs. 3 AVG gelten, sind die Kommissionsgebühren der Arbeitsinspektion gemäß § 77 Abs. 5 AVG nach diesen Bauschbeträgen zu berechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12106835","since":"1993-04-01"} -->
+<!-- {"label":"§ 13","id":"NOR40115081","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Beschwerde an den Verwaltungsgerichtshof**
-§13. Der Bundesminister für Arbeit und Soziales ist bei Verfahren gemäß §§11 und 12 berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, sowie gegen Entscheidungen der unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben.
+§ 13. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist bei Verfahren gemäß §§ 11 und 12 berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, sowie gegen Entscheidungen der unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12106836","since":"1993-04-01"} -->
@@ -179,11 +179,11 @@ language_status: "official"
 (9) In einer Verordnung gemäß § 14 Abs. 4, mit der besondere Arbeitsinspektorate errichtet oder Aufgaben an allgemeine Arbeitsinspektorate übertragen werden, sind auch die im Hinblick auf den sachlichen und örtlichen Wirkungsbereich notwendigen Abweichungen von Abs. 1 bis 8 zu regeln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12106838","since":"1993-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40115082","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Zentral-Arbeitsinspektorat**
-§16. (1) Die Arbeitsinspektorate unterstehen unmittelbar dem Zentral-Arbeitsinspektorat, dem die oberste Leitung und zusammenfassende Behandlung der Angelegenheiten der Arbeitsinspektion sowie die Aufsicht über die Tätigkeit der Arbeitsinspektorate obliegt. Der Leiter/die Leiterin des Zentral-Arbeitsinspektorates (der Zentral-Arbeitsinspektor/die Zentral-Arbeitsinspektorin) untersteht direkt dem Bundesminister für Arbeit und Soziales.
-(2) Auf die Organe des Zentral-Arbeitsinspektorates sind die für Arbeitsinspektionsorgane gemäß §§3 Abs.4 sowie 4 bis 8 geltenden Regelungen anzuwenden, soweit dies für die Wahrnehmung der Aufgaben nach Abs.1 erforderlich ist. §§18 und 20 Abs.4 und 5 gelten auch für Organe des Zentral-Arbeitsinspektorates.
+§ 16. (1) Die Arbeitsinspektorate unterstehen unmittelbar dem Zentral-Arbeitsinspektorat, dem die oberste Leitung und zusammenfassende Behandlung der Angelegenheiten der Arbeitsinspektion sowie die Aufsicht über die Tätigkeit der Arbeitsinspektorate obliegt. Der Leiter/die Leiterin des Zentral-Arbeitsinspektorates (der Zentral-Arbeitsinspektor/die Zentral-Arbeitsinspektorin) untersteht direkt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(2) Auf die Organe des Zentral-Arbeitsinspektorates sind die für Arbeitsinspektionsorgane gemäß §§ 3 Abs. 4 sowie 4 bis 8 geltenden Regelungen anzuwenden, soweit dies für die Wahrnehmung der Aufgaben nach Abs. 1 erforderlich ist. §§ 18 und 20 Abs. 4 und 5 gelten auch für Organe des Zentral-Arbeitsinspektorates.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12106839","since":"1993-04-01"} -->
@@ -195,13 +195,13 @@ language_status: "official"
 (4) Zur besonderen Überwachung der Schutzvorschriften für Frauen ist bei jedem Arbeitsinspektorat, ausgenommen die Arbeitsinspektorate für besondere Aufgaben, mindestens eine Arbeitsinspektorin für Frauenarbeit und Mutterschutz zu bestellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40026107","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40115083","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Besondere Pflichten der Arbeitsinspektionsorgane und Ankündigung von Amtshandlungen**
 § 18. (1) Die Arbeitsinspektionsorgane haben die Quelle jeder Beschwerde über bestehende Mängel oder die Verletzung von Arbeitnehmerschutzvorschriften als unbedingt vertraulich zu behandeln. Sie dürfen weder dem Arbeitgeber/der Arbeitgeberin noch sonstigen Personen gegenüber andeuten, daß eine Amtshandlung durch eine Beschwerde veranlaßt worden ist.
 (2) Ob Amtshandlungen gemäß §§ 4 und 5 angekündigt werden, steht im Ermessen der Arbeitsinspektionsorgane. Dabei ist auf Erfolg und Zweck der Amtshandlung sowie nach Möglichkeit auch auf betriebliche Erfordernisse Bedacht zu nehmen. Unangemeldet müssen Kontrollen jedoch jedenfalls dann erfolgen, wenn Verdacht auf Gefahr für Leben oder Gesundheit der Arbeitnehmer/innen oder auf schwerwiegende Übertretungen vorliegt. § 4 Abs. 1 bleibt unberührt.
 (3) Arbeitsinspektionsorgane dürfen an der Leitung und Verwaltung von Unternehmen und Betrieben, die gemäß § 1 der Aufsicht der Arbeitsinspektion unterliegen, nicht beteiligt sein. Arbeitsinspektionsorgane dürfen nicht in einem Arbeitsverhältnis stehen, das gemäß § 1 in den Wirkungsbereich der Arbeitsinspektion fällt.
-(4) Der Bundesminister für Arbeit und Soziales kann im Interesse der Wahrnehmung des Arbeitnehmerschutzes unter Bedachtnahme auf dienstrechtliche Vorschriften im Einzelfall eine Ausnahme von den Vorschriften des Abs. 3 bewilligen.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann im Interesse der Wahrnehmung des Arbeitnehmerschutzes unter Bedachtnahme auf dienstrechtliche Vorschriften im Einzelfall eine Ausnahme von den Vorschriften des Abs. 3 bewilligen.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40026108","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -210,11 +210,11 @@ language_status: "official"
 § 18a. Das Arbeitsinspektorat hat der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber Gelegenheit zu geben, an Besichtigungen teilzunehmen, die gemäß § 5 Abs. 1 Z 1 des Arbeiterkammergesetzes 1992 – AKG, BGBl. Nr. 626/1991, mit der zuständigen Arbeiterkammer durchgeführt werden. Erfolgt auf Grund einer Besichtigung nach § 5 Abs. 1 Z 1 AKG, an der auch die zuständige gesetzliche Interessenvertretung der Arbeitgeber teilgenommen hat, eine Strafanzeige nach § 9 Abs. 2 oder 3, hat das Arbeitsinspektorat eine Ablichtung dieser Strafanzeige auch der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber zu übermitteln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12106841","since":"1993-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR40115084","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Berichte und Gutachten**
-§19. (1) Die Arbeitsinspektorate haben über jedes Kalenderjahr dem Bundesministerium für Arbeit und Soziales Bericht über ihre Tätigkeit und ihre Wahrnehmungen zu erstatten. Diese Berichte sind vom Bundesminister für Arbeit und Soziales in zusammenfassender Darstellung dem Nationalrat vorzulegen und zu veröffentlichen.
-(2) Die Arbeitsinspektorate können vom Bundesministerium für Arbeit und Soziales zur Erstattung von Gutachten und Vorschlägen in Angelegenheiten des Arbeitnehmerschutzes herangezogen werden. Solche Gutachten und Vorschläge können die Arbeitsinspektorate auch ohne besondere Aufforderung erstatten.
+§ 19. (1) Die Arbeitsinspektorate haben über jedes Kalenderjahr dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen zu erstatten. Diese Berichte sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung dem Nationalrat vorzulegen und zu veröffentlichen.
+(2) Die Arbeitsinspektorate können vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz zur Erstattung von Gutachten und Vorschlägen in Angelegenheiten des Arbeitnehmerschutzes herangezogen werden. Solche Gutachten und Vorschläge können die Arbeitsinspektorate auch ohne besondere Aufforderung erstatten.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40026110","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -237,10 +237,10 @@ language_status: "official"
 (4) Die Träger der Sozialversicherung können bei den Arbeitsinspektoraten die Vornahme von Besichtigungen beantragen, wenn nach ihrer Ansicht in einer Betriebsstätte oder auf einer Arbeitsstelle Maßnahmen im Interesse eines wirksamen Schutzes von Leben und Gesundheit der Arbeitnehmer/innen erforderlich erscheinen. Solchen Besichtigungen haben die Arbeitsinspektorate fachliche Organe des antragstellenden Trägers der Sozialversicherung beizuziehen. Die Arbeitsinspektorate haben innerhalb von zwei Wochen nach Einlangen des Antrages des Sozialversicherungsträgers den Zeitpunkt der Besichtigung festzulegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12106844","since":"1993-04-01"} -->
+<!-- {"label":"§ 22","id":"NOR40115087","since":"2009-12-31"} -->
 
 **Behördenzuständigkeit**
-§22. Über Berufungen gegen Bescheide der Arbeitsinspektorate gemäß §5 Abs.5 entscheidet der Bundesminister für Arbeit und Soziales.
+§ 22. Über Berufungen gegen Bescheide der Arbeitsinspektorate gemäß § 5 Abs. 5 entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12106845","since":"1993-04-01"} -->
@@ -279,7 +279,7 @@ language_status: "official"
 (4) Wurden Verwaltungsübertretungen nach Abs. 1, 2 und 3 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40026115","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40115088","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Inkrafttreten**
 §25. (1) Dieses Bundesgesetz tritt mit 1.April 1993 in Kraft.
@@ -288,6 +288,7 @@ language_status: "official"
 (4) Es treten
 - 1. mit Ablauf des 31.Dezember 2001 außer Kraft: §§5 Abs.6, 7 Abs.3, 15 Abs.3 und 24 Abs.1 Z2 lit.b in der Fassung BGBl.I Nr.38/1999,
 - 2. mit 1.Jänner 2002 in Kraft: §§4 Abs.6 und 7, 7 Abs.4, 9 Abs.2, 3a und 4, 10 Abs.1 und 7, die Überschrift von §18 sowie §§18 Abs.2, 18a, 20 Abs.4 und 5 sowie 24 Abs.1 Z1 lit.c und Abs.4 in der Fassung BGBl.I Nr.159/2001.
+(5) Die §§ 2 Abs. 2, 20 Abs. 7 und 21 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12106848","since":"1993-04-01"} -->
@@ -301,10 +302,10 @@ language_status: "official"
 (6) Gemäß § 3 ArbIG 1974 ausgestellte Dienstausweise gelten als Dienstausweis gemäß § 4 dieses Bundesgesetzes.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40026116","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40115089","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Vollziehung**
 § 27. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 159/2001)
-- 2. hinsichtlich des § 20 Abs. 3 und 6 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
-- 3. im übrigen der Bundesminister für Wirtschaft und Arbeit.
+- 2. hinsichtlich des § 20 Abs. 3 und 6 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;
+- 3. im übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
