@@ -195,7 +195,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 § 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40031559","since":"2002-06-26","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40112817","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Inkrafttreten**
 § 19. (1) § 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -207,6 +207,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 (7) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Oktober 2000 in Kraft. Bis zum 30. September 2000 entstandene Erstattungsansprüche nach § 16 Abs. 2 letzter Satz richten sich nach den Bestimmungen des Abschnittes 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/ 1974, in der Fassung BGBl. I Nr. 44/2000.
 (8) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
 (9) Die §§ 4 Abs. 5 letzter Satz, 10 Abs. 4 und 16 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
+(10) § 16 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12097996","since":"1976-08-04"} -->
@@ -239,3 +240,14 @@ Durch Kollektivvertrag kann vorgesehen werden, dass ein Arbeitsverhältnis, welc
 (1b) Artikel IX in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2001 tritt mit 1. Jänner 2001 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
 (3) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113052","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.. aus BGBl. I Nr. 135/2009, zu § 16, BGBl. Nr. 390/1976)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.

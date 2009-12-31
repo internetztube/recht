@@ -742,7 +742,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40095504","since":"2008-01-05","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 66b","id":"NOR40112957","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -759,6 +759,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (12) Die §§ 4 Abs. 2, 47, 49a Abs. 1 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 treten mit 1. August 2002 in Kraft. Zugleich tritt § 52b letzter Satz außer Kraft.
 (13) § 2 Abs. 3, § 9 Abs. 1 und 7, § 15 Z 2, § 26 Abs. 2, § 29a, § 51g Abs. 3 Z 1, § 52a Abs. 2, § 53 Abs. 1, § 53c Abs. 6 und § 54 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2008 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Das VStG-Übergangsrecht 1991, Anlage 2 zur Kundmachung BGBl. Nr. 52/1991, tritt mit diesem Zeitpunkt außer Kraft.
 (14) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2008 tritt mit 1. Jänner 2008 in Kraft.
+(15) § 26 Abs. 1, § 36 Abs. 3 erster Satz und Abs. 4 erster Satz, die Überschrift vor § 38 und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->

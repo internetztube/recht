@@ -2359,7 +2359,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit.b ist nicht anzuwenden, wenn der 
 (4) Das Disziplinarverfahren gegen Bedienstete der Versicherungsträger und des Hauptverbandes ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40088157","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 111","id":"NOR40114538","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **ABSCHNITT VIII.**
 **Strafbestimmungen.**
@@ -9807,6 +9807,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 116/2009**
 § 646. § 162 Abs. 3a Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft.
 
+## § 650
+<!-- {"label":"§ 650","id":"NOR40114506","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Schlussbestimmung zu Art. 22 des Bundesgesetzes BGBl. I Nr. 135/2009**
+§ 650. Die §§ 19 Abs. 1 Z 2, 49 Abs. 3 Z 11, 67 Abs. 7 Z 1, 76 Abs. 2 und 3, 89 Abs. 5, 100 Abs. 1 lit. b, 107a Abs. 1, 121 Abs. 4 Z 7 lit. c und d, 123 Abs. 2 Z 1 sowie Abs. 7, 7a und 7b, 124 Abs. 1, 197 Abs. 2, 213 Abs. 1, 216 samt Überschrift, 217, 259 samt Überschrift, 269 Abs. 1 Z 1 und Abs. 3, 281 Abs. 2, 292 Abs. 2, 3 und 8, 293 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 294 Abs. 4, 296 Abs. 4, 306 Abs. 2, 311 Abs. 3 lit. b, 360 Abs. 5 Z 3 und 408 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
@@ -10028,6 +10034,17 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 (13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40114509","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 19, 49, 67, 76, 89, 100, 107a, 121, 123, 124, 197, 213, 216, 217, 259, 269, 281, 292, 293, 294, 296, 306, 311, 360 und 408, BGBl. Nr. 189/1955)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40080765","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->

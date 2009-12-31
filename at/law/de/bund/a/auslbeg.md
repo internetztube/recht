@@ -687,7 +687,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40112250","since":"2009-12-05","amended_by":"BGBl. I Nr. 120/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40112815","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -726,6 +726,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 (34) Die §§ 1 Abs. 2 lit. a, e, f und i, 2 Abs. 3 lit. d und Abs. 11, 4 Abs. 3 Z 7 und Abs. 8, 5 Abs. 3, 3a, 4 und 5, 13 Abs. 2, 15 Abs. 3, 18 Abs. 12, 26 Abs. 5, 27 Abs. 4, § 28 Abs. 1 Z 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 treten mit 1. Jänner 2008 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen. Die §§ 4 Abs. 3 Z 15, 14d und 28 Abs. 1 Z 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (35) Die §§ 28 Abs. 1 Z 1 lit. c und d, 32a Abs. 7a und 35 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2009 treten mit 1. September 2009 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2009 ereignen.
 (36) § 4 Abs. 3 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2009 tritt mit 1. Jänner 2010 in Kraft.
+(36) § 2 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
@@ -754,3 +755,14 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 § 15 Abs. 4 gilt sinngemäß.
 (2) Nach Vollendung des 19. Lebensjahres des Ausländers ist Abs. 1 weiterhin anzuwenden, wenn der Ausländer bereits vorher die Voraussetzungen des Abs. 1 erfüllt hat und sich mit Ausnahme von jeweils höchstens drei Monaten im Kalenderjahr ununterbrochen rechtmäßig im Bundesgebiet aufhält. § 15 Abs. 5 gilt sinngemäß.
 (3) Anträge auf Ausstellung eines Befreiungsscheines, die in der Zeit zwischen der Verlautbarung im Bundesgesetzblatt und dem Inkrafttreten dieses Bundesgesetzes gestellt werden, gelten als im Zeitpunkt des Inkrafttretens eingebracht, es sei denn, es besteht nach der bis dahin geltenden Rechtslage ein Anspruch auf Ausstellung eines Befreiungsscheines.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40112883","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu § 2, BGBl. Nr. 218/1975)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.

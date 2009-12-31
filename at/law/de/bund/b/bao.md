@@ -2787,3 +2787,12 @@ Die Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch BGBl. Nr. 
 - 21. § 212a Abs. 9 in der Fassung der Z 12 ist, soweit hievon Zeiträume nach dem 31. Dezember 1993 betroffen sind, anzuwenden.
 - 22. § 221 Abs. 2 in der Fassung der Z 13 ist auf Fälle anzuwenden, in denen die Abgabenschuldigkeit, hinsichtlich derer die Verpflichtung der Entrichtung des Säumniszuschlages eintritt, nach dem 20. Februar 1994 fällig wird.
 - 23. § 260 Abs. 2 lit. d in der Fassung der Z 14 ist auf Berufungen, die Zeiträume nach dem 31. Dezember 1993 betreffen, anzuwenden.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40112946","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu § 25, BGBl. Nr. 194/1961)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.

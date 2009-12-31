@@ -4256,7 +4256,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40110152","since":"2009-08-19","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 514","id":"NOR40114310","since":"2009-12-31","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4364,3 +4364,14 @@ Anmerkung 9 zu Tarifpost 1, Anmerkung 6 zu Tarifpost 2, Anmerkung 6 zu Tarifpost
 (2) § 31a GGG ist für die mit Art. 7 dieses Bundesgesetzes sowie mit dem Bundesgesetz BGBl. I Nr. 106/1999 jeweils zahlenmäßig geänderten Gerichtsgebührenbeträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der geänderten Gebührenbeträge die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt veröffentlichten Verbraucherpreisindex 1986 ist.
 (3) Art. 7 Z 1 bis 3 und 5 bis 13 sind auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich deren der Anspruch auf die Gebühr nach dem 31. Mai 2000 begründet wird.
 (4) Mit Ablauf des 31. Dezember 2000 werden die Einbringungsstellen bei den Oberlandesgerichten Linz, Graz und Innsbruck aufgelassen. Die Einbringungsstelle beim Oberlandesgericht Wien erhält mit Wirkung vom 1. Jänner 2001 die Bezeichnung „Einbringungsstelle“ und ist mit diesem Tag auch für die Aufgaben der aufgelassenen Einbringungsstellen bei den anderen Oberlandesgerichten zuständig. Eintreibungen sowie Stundungs- und Nachlassverfahren, die im Zeitpunkt des Inkrafttretens des Art. 8 bei den Einbringungsstellen bei den Oberlandesgerichten Linz, Graz und Innsbruck anhängig sind, sind ab diesem Zeitpunkt von der Einbringungsstelle weiter zu führen.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40114306","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 65, 69 und 156, BGBl. Nr. 631/1975)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
