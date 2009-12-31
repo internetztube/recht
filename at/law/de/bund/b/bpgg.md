@@ -642,7 +642,7 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (4) Die Bestimmungen der Abs. 1 und 3 gelten auch für gerichtliche Verfahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40102043","since":"2008-10-21","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 49","id":"NOR40114760","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -661,6 +661,7 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (12) § 21b Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2007 tritt mit 1. Juli 2007 in Kraft.
 (13) § 4 Abs. 3 bis 7, § 5, § 13 Abs. 1, § 21a Abs. 1 Z 1, § 44 Abs. 6, § 47 Abs. 1 und 5 und § 48a in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2008 treten mit 1. Jänner 2009 in Kraft.
 (14) (Verfassungsbestimmung) § 22 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2008 tritt mit 1. Jänner 2009 in Kraft.
+(15) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
