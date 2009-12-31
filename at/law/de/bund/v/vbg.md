@@ -143,7 +143,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (5) Die Abs. 1 bis 4 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12116804","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40115535","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
 §5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. §45a, §45b, §46 Abs.1 bis 4, §47, §53, §54 Abs.1 und 2 und die §§55 bis 59 BDG1979, BGBl. Nr.333, sind anzuwenden. Bei der Anwendung des §56 Abs.4 Z3 BDG1979 tritt an die Stelle eines Karenzurlaubes nach §75c BDG ein Karenzurlaub nach §29e.
@@ -217,7 +217,7 @@ Bei der Versetzung an einen anderen Dienstort sind die persönlichen, familiäre
 (6) In Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, ist eine Dienstzuteilung ohne die Einschränkungen der Abs. 2 bis 5 zulässig.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR12116809","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 6b","id":"NOR40115536","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 §6b. (1) §39a BDG1979 ist auf Vertragsbedienstete anzuwenden.
 (2) Abs.1 ist abweichend vom §1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
@@ -533,7 +533,7 @@ tritt.
 § 23. Auf die Vertragsbediensteten sind die §§ 60 und 80 BDG 1979 und die §§ 24 bis 24c des Gehaltsgesetzes 1956 samt den dazu ergangenen Übergangsbestimmungen mit der Maßgabe anzuwenden, daß dem Ausscheiden des Beamten aus dem Dienststand ohne gleichzeitige Auflösung des Dienstverhältnisses (§ 80 Abs. 5 Z 1 BDG 1979) das Enden des Dienstverhältnisses des Vertragsbediensteten gleichzuhalten ist, wenn aus diesem Anlaß eine Pensionsleistung nach dem ASVG gebührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12110779","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 24","id":"NOR40115541","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Ansprüche bei Dienstverhinderung**
 §24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
@@ -2748,7 +2748,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40115585","since":"2009-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 78a","id":"NOR40115586","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Pensionskassenvorsorge**
 §78a. (1) Der Bund hat allen
@@ -3015,7 +3015,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40047769","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 87","id":"NOR40115587","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vertragsbedienstete in Unteroffiziersfunktion**
 **in einer Verwendung des Krankenpflegedienstes**
@@ -3285,7 +3285,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40108491","since":"2009-08-04","amended_by":"BGBl. I Nr. 73/2009"} -->
+<!-- {"label":"§ 100","id":"NOR40115589","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 §100. (1) Es treten in Kraft:
@@ -3598,8 +3598,19 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 (10) (Anm.: Vollziehungsklausel)
 (11) (Anm.: Vollziehungsklausel)
 
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40115521","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 1b, 29f und 29k, BGBl. Nr. 86/1948)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40010817","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40115590","since":"2009-12-31"} -->
 
 **Anlage**
 zu §26 Abs.2a Z3 des Vertragsbedienstetengesetzes1948
