@@ -5559,7 +5559,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40109010","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 906","id":"NOR40114068","since":"2009-12-31","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Inkrafttreten**
 §906. (1) §17 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.158/1998 tritt mit 1.Jänner 1999 in Kraft.
@@ -5581,6 +5581,8 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (17) §§221, 243a, 245, 246, 267 und 906 Abs.12 in der Fassung des Bundesgesetzes BGBl.I Nr.72/2007 treten am 15.Dezember 2007 in Kraft.
 (18) Die §§38, 221, 222, 237, 242, 243a, 243b, 245a, 246, 266, 267, 268, 269, 269a, 270, 271, 271a, 271b, 271c, 273, 274, 275, 277 und 451 in der Fassung des Bundesgesetzes BGBl.I Nr.70/2008 treten mit 1.Juni 2008 in Kraft. §38 Abs.5a ist auf Unternehmensübergänge aufgrund eines nach dem 31.Mai 2008 vereinbarten oder beendeten Pacht-, Leih-, Fruchtnießungsvertrags und Vertrags über das Recht des Gebrauchs anzuwenden. Auf davor aufgrund des Abschlusses oder der Beendigung eines Pacht-, Leih-, Fruchtnießungsvertrags und Vertrags über das Recht des Gebrauchs erfolgte Unternehmensübergänge sind die bisher geltenden Bestimmungen weiter anzuwenden. §§221 Abs.1 und 2 sowie 246 Abs.1 sind auf Geschäftsjahre anzuwenden, die nach dem 31.Dezember 2007 beginnen. Für den Eintritt der Rechtsfolgen der §§221 Abs.1 und 2, sowie 246 Abs.1 sind die geänderten Größenmerkmale auch für Beobachtungszeiträume nach §§221 Abs.4 und 246 Abs.2 anzuwenden, die vor diesem Zeitpunkt liegen. Die §§222, 237, 242, 243a, 243b, 245a, 266, 267 und 277 sind auf Geschäftsjahre anzuwenden, die nach dem 31.Dezember 2008 beginnen. Die §§268, 269, 269a, 270, 271, 271a, 271b, 273, 274 und 275 sind auf die Bestellung zur Prüfung und auf die Prüfung von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2008 beginnen; § 271 Abs. 2 Z 3 und Abs. 4 letzter Satz ist abweichend davon auf Abschlussprüfer, die sich nach § 4 Abs. 2 A-QSG in einem Abstand von jeweils sechs Jahren einer externen Qualitätsprüfung unterziehen müssen, für die Bestellung zum Abschlussprüfer für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2011 beginnen; dies gilt auch dann, wenn solche Abschlussprüfer erstmals zum Abschlussprüfer eines Unternehmens im Sinn von § 4 Abs. 1 Z 1 A-QSG bestellt werden. Die §§271c und 451 sind auf nach dem 31.Mai 2008 geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (19) Die §§229 Abs.4 bis 7, 243b Abs. 2, 244 Abs. 1 und 275 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. §243b Abs. 2 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen.
+(20) § 189 Abs. 1 Z 2 und Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2009 treten mit 1. Jänner 2010 in Kraft und sind in dieser Fassung auf Jahresabschlüsse für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen. Für den Eintritt und den Entfall der Rechtsfolgen des § 189 Abs. 1 Z 2 sind die geänderten Werte auch für Beobachtungszeiträume nach §189 Abs. 2 anzuwenden, die vor diesem Zeitpunkt liegen.
+(21) Die §§ 198 Abs.3, 203 Abs. 5, 207, 210, 226 Abs. 1 und 2, 231 Abs. 2 Z 7 lit. a, 249 Abs. 2 und 261 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2009 treten mit 1. Jänner 2010 in Kraft und sind auf Jahresabschlüsse (Konzernabschlüsse) für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen. Für Aktivposten nach § 198 Abs. 3, die in Geschäftsjahren, die vor dem 1.Jänner 2010 begonnen haben, ausgewiesen worden sind, sind die §§ 198 Abs. 3, 210, 226 Abs. 1 und 2 und 231 Abs. 2 Z 7 lit. a in der bis dahin geltenden Fassung weiter anzuwenden.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -5619,6 +5621,14 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 
 **Vollziehungsklausel**
 § 908. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40114069","since":"2009-12-31"} -->
+
+**Artikel II**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 140/2009, zu den §§ 189, 198, 203, 207, 210, 226, 231, 249 und 261, dRGBl. S 219/1897)**
+Durch dieses Bundesgesetz (Art. I Z 10 [§ 249 Abs. 2 UGB]) wird die Richtlinie 2009/49/EG zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG im Hinblick auf bestimmte Angabepflichten mittlerer Gesellschaften sowie die Pflicht zur Erstellung eines konsolidierten Abschlusses, ABl. Nr. L 164 vom 26.06.2009 S. 42-44, in Ansehung von Art. 2 dieser Richtlinie umgesetzt.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR40046953","since":"2003-12-17"} -->
