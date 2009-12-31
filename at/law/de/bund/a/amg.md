@@ -596,7 +596,7 @@ Die Angaben nach Abs. 2 Z 5 lit. c entfallen.
 <!-- {"label":"§ 16","id":"NOR40114389","since":"2009-12-31","amended_by":"BGBl. I Nr. 146/2009"} -->
 
 **Gebrauchsinformation**
-§16. (1) Arzneispezialitäten, die gemäß §7 der Zulassung oder gemäß §11a der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn die Handelspackung eine in Übereinstimmung mit der Zusammenfassung der Produkteigenschaften erstellte Gebrauchsinformation in deutscher Sprache enthält.
+§ 16. (1) Arzneispezialitäten, die gemäß § 7 der Zulassung oder gemäß § 11a der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn die Handelspackung eine in Übereinstimmung mit der Zusammenfassung der Produkteigenschaften erstellte Gebrauchsinformation in deutscher Sprache enthält.
 (2) Die Gebrauchsinformation für Humanarzneispezialitäten hat folgende Angaben in der nachstehenden Reihenfolge in allgemein verständlicher Form zu enthalten:
 - 1. den Namen der Arzneispezialität, gefolgt von der Stärke und der Darreichungsform; gegebenenfalls den Hinweis, ob sie zur Anwendung für Säuglinge, Kinder oder Erwachsene bestimmt ist; der gebräuchliche Name muss angeführt werden, wenn die Arzneispezialität nur einen Wirkstoff enthält und ihr Name ein Phantasiename ist,
 - 2. die pharmazeutisch-therapeutische Klasse oder Wirkungsweise in einer für den Patienten leicht verständlichen Form,
@@ -628,7 +628,7 @@ Die Angaben nach Abs. 2 Z 5 lit. c entfallen.
 - 17. Packungsgrößen der Arzneispezialität,
 - 18. Zulassungsnummer.
 Weitere Angaben sind zulässig, soweit sie mit der Verabreichung der Arzneispezialität in Zusammenhang stehen, für den Anwender oder Verbraucher wichtig sind und den Angaben der Fachinformation nicht widersprechen.
-(3) Die Gebrauchsinformation für traditionelle pflanzliche Arzneispezialitäten hat zusätzlich zu den Angaben gemäß Abs.2 bei den Angaben zu Z3 den Hinweis zu enthalten, dass das Produkt eine traditionelle pflanzliche Arzneispezialität ist, die ausschließlich auf Grund langjähriger Verwendung für das Anwendungsgebiet registriert ist, sowie den Hinweis, dass der Verbraucher einen Arzt, gegebenenfalls Zahnarzt, konsultieren sollte, wenn die Symptome bei Anwendung der Arzneispezialität weiter bestehen oder andere als in der Gebrauchsinformation erwähnte Nebenwirkungen auftreten; sofern das Bundesamt für Sicherheit im Gesundheitswesen dies bei der Registrierung verlangt, ist auch die Art der betreffenden Tradition anzugeben.
+(3) Die Gebrauchsinformation für traditionelle pflanzliche Arzneispezialitäten hat zusätzlich zu den Angaben gemäß Abs. 2 bei den Angaben zu Z 3 den Hinweis zu enthalten, dass das Produkt eine traditionelle pflanzliche Arzneispezialität ist, die ausschließlich auf Grund langjähriger Verwendung für das Anwendungsgebiet registriert ist, sowie den Hinweis, dass der Verbraucher einen Arzt, gegebenenfalls Zahnarzt, konsultieren sollte, wenn die Symptome bei Anwendung der Arzneispezialität weiter bestehen oder andere als in der Gebrauchsinformation erwähnte Nebenwirkungen auftreten; sofern das Bundesamt für Sicherheit im Gesundheitswesen dies bei der Registrierung verlangt, ist auch die Art der betreffenden Tradition anzugeben.
 (4) Die Gebrauchsinformation für Tierarzneispezialitäten hat folgende Angaben in der nachstehenden Reihenfolge in allgemein verständlicher Form zu enthalten:
 - 1. Name und Anschrift des Zulassungsinhabers,
 - 2. Name und Anschrift des Herstellers,
@@ -647,11 +647,12 @@ Weitere Angaben sind zulässig, soweit sie mit der Verabreichung der Arzneispezi
 - 15. Packungsgrößen der Arzneispezialität,
 - 16. Zulassungsnummer.
 Weitere Angaben sind zulässig, soweit sie mit der Verabreichung der Arzneispezialität in Zusammenhang stehen, für den Anwender oder Tierhalter wichtig sind und den Angaben der Fachinformation nicht widersprechen.
-(5) Zusätzlich zu den Angaben gemäß Abs.2 und 4 hat die Gebrauchsinformation zu enthalten bei
+(5) Zusätzlich zu den Angaben gemäß Abs. 2 und 4 hat die Gebrauchsinformation zu enthalten bei
 - 1. Arzneispezialitäten, die Fütterungsarzneimittel sind, die Kennzeichnung gemäß dem Futtermittelgesetz, einen Hinweis darauf, dass es sich um ein Fütterungsarzneimittel handelt, und eine Fütterungsanweisung,
 - 2. Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, die Kennzeichnung gemäß dem Futtermittelgesetz, Angaben über Art und Menge der im Futtermittelanteil enthaltenen Bestandteile, einen Hinweis darauf, dass es sich um eine Fütterungsarzneimittel-Vormischung handelt, die Mischanweisung und die Fütterungsanweisung für das aus der Vormischung hergestellte Fütterungsarzneimittel,
-- 3. radioaktiven Arzneispezialitäten, Generatoren, Kits oder Vorstufen radioaktiver Arzneispezialitäten Vorsichtsmaßnahmen, die der Verwender und der Patient während der Zubereitung und Verabreichung des Erzeugnisses zu ergreifen haben, sowie besondere Vorsichtsmaßnahmen für die Entsorgung des Transportbehälters und seines nicht verwendeten Inhalts.
-(6) Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Gesundheit und Frauen durch Verordnung nähere Bestimmungen über Inhalt, Art, Form, Größe und Beschaffenheit der in Abs.2 bis 5 genannten Angaben zu erlassen.
+- 3. radioaktiven Arzneispezialitäten, Generatoren, Kits oder Vorstufen radioaktiver Arzneispezialitäten Vorsichtsmaßnahmen, die der Verwender und der Patient während der Zubereitung und Verabreichung des Erzeugnisses zu ergreifen haben, sowie besondere Vorsichtsmaßnahmen für die Entsorgung des Transportbehälters und seines nicht verwendeten Inhalts,
+- 4. Arzneispezialitäten, die verbotene Wirkstoffe gemäß § 1 Abs. 2 des Anti-Doping-Bundesgesetzes 2007, BGBl. I Nr. 30, enthalten, folgenden Hinweis: „Die Anwendung des Arzneimittels [Bezeichnung des Arzneimittels einsetzen] kann bei Dopingkontrollen zu positiven Ergebnissen führen.“. Kann aus dem Fehlgebrauch der Arzneispezialität zu Dopingzwecken eine Gesundheitsgefährdung folgen, ist dies zusätzlich anzugeben. Diese Verpflichtungen gelten nicht für Arzneispezialitäten gemäß § 9b.
+(6) Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Gesundheit und Frauen durch Verordnung nähere Bestimmungen über Inhalt, Art, Form, Größe und Beschaffenheit der in Abs. 2 bis 5 genannten Angaben zu erlassen.
 
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR40071225","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
@@ -2291,6 +2292,11 @@ abgegeben werden und
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr.63/2009 anhängige Anträge auf Zulassung als apothekeneigene Arzneispezialität gelten als Anmeldungen zur Registrierung als apothekeneigene Arzneispezialitäten.
 (3) Die Änderung der Gebrauchsinformation und Kennzeichnung apothekeneigener Arzneispezialitäten, die gemäß § 9d in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2009 zugelassen wurden, und die sich aus der Umstellung auf eine Registrierung ergeben, haben bis zum Ablauf des 31. Dezember 2014 zu erfolgen.
 (4) Arzneispezialitäten, die gemäß § 16b in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2009 ohne Gebrauchsinformation in Verkehr gebracht werden durften, haben dem Erfordernis einer Gebrauchsinformation bis zum Ablauf des 31. Dezember 2014 zu entsprechen. Auf begründeten Antrag kann das Bundesamt für Sicherheit im Gesundheitswesen diese Frist verlängern.
+
+## § 94g
+<!-- {"label":"§ 94g","id":"NOR40114390","since":"2009-12-31","amended_by":"BGBl. I Nr. 146/2009"} -->
+
+§ 94g. Die Änderung der Gebrauchsinformation von Arzneispezialitäten, die vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2009 zugelassen oder registriert wurden, und die der Anpassung an § 16 Abs. 5 Z 4 dient, hat spätestens bis zum Ablauf des 31. Dezember 2010 zu erfolgen. Diese Änderung gilt als meldepflichtige Änderung gemäß § 24 Abs. 6.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40107478","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
