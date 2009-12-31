@@ -9807,6 +9807,32 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 116/2009**
 § 646. § 162 Abs. 3a Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft.
 
+## § 647
+<!-- {"label":"§ 647","id":"NOR40114534","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmungen zu Art. 1 Teil 1 des Bundesgesetzes BGBl. I Nr. 147/2009 (71. Novelle)**
+§ 647. (1) Die §§ 31 Abs. 5 Z 10 und 13, 148 Z 6, 149 Abs. 2, 340a, 342 Abs. 1 Z 1, 1a, 3, 4, 9 und 10, Abs. 2 und 2a, 343 Abs. 1a und 1b, Abs. 2 Z 6 und 7 sowie Abs. 2 vorletzter Satz, 345a Abs. 2, 348g, 349 Abs. 2b und 3, 349a, 446 Abs. 1, 3 Z 1 und Abs. 4, 448 Abs. 3 in der Fassung der Z 27 und 449 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+(2) Die §§ 442 Abs. 5, 448 Abs. 1 und 4, 448 Abs. 3 in der Fassung der Z 28, 449 Abs. 2 und 4, 450 Abs. 1 und 451 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. März 2010 in Kraft.
+(3) § 448 Abs. 2 und 5 tritt mit Ablauf des 28. Februar 2010 außer Kraft.
+(4) § 342 Abs. 1 Z 10 ist auf Einzelverträge von Vertrags(zahn)ärztinnen und –(zahn)ärzten (Vertrags-Gruppenpraxen) und Dentisten/Dentistinnen anzuwenden, die ab dem 1. Jänner 2010 geschlossen werden. Für vor diesem Zeitpunkt geschlossene Einzelverträge sind in den Gesamtverträgen stufenweise Übergangsregelungen unter Berücksichtigung von Lebensalter und Vertrauensschutz vorzusehen. Kommt bis zum Ablauf des 31. Dezember 2010 im jeweiligen Gesamtvertrag keine Einigung über eine Altersgrenze zustande, so gilt das vollendete 70. Lebensjahr als Altersgrenze.
+
+## § 648
+<!-- {"label":"§ 648","id":"NOR40114536","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmung zu Art. 1 Teil 2 des Bundesgesetzes BGBl. I Nr. 147/2009 (71. Novelle)**
+§ 648. Die §§ 31 Abs. 4 Z 2 bis 4 und Abs. 5 Z 23, 49 Abs. 3 Z 28, 104 Abs. 6, 108a Abs. 1, 292 Abs. 14, 298 Abs. 2 sowie 625 Abs. 12 Z 4 und 5 und Abs. 15 sowie Abschnitt VIIIb des Achten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+
+## § 649
+<!-- {"label":"§ 649","id":"NOR40114537","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Einmalzahlung**
+§ 649. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2009 Anspruch auf eine oder mehrere Pensionen haben, gebührt eine Einmalzahlung. Beträgt das Gesamtpensionseinkommen einer Person
+- 1. bis zu 1 200 €, so beläuft sich die Einmalzahlung auf 4,2 % des Gesamtpensionseinkommens;
+- 2. mehr als 1 200 € bis zu 1 300 €, so beläuft sich die Einmalzahlung auf eine Höhe, die zwischen den genannten Werten von 4,2 % auf 0 % des Gesamtpensionseinkommens linear absinkt.
+Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung, auf die eine Person im Dezember 2009 Anspruch hat.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung für Dezember 2009 zum 1. Jänner 2010 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 650
 <!-- {"label":"§ 650","id":"NOR40114506","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
