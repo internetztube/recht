@@ -1718,11 +1718,27 @@ Beglaubigung von Übersetzungen
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 40/2009**
 § 207d. §§ 7, 10a und § 35 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft.
 
+## § 207f
+<!-- {"label":"§ 207f","id":"NOR40114071","since":"2009-12-31","amended_by":"BGBl. I Nr. 137/2009"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 137/2009**
+§ 207f. § 104a in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2009 tritt mit 1. Juli 2010 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
 **Vollziehung**
 § 208. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40114601","since":"2009-12-31"} -->
+
+**Artikel 5**
+**Schlussbestimmungen, Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 137/2009, zu BGBl. I Nr. 111/2003)**
+- 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+(Anm.: Z 2 betrifft andere Rechtsvorschrift)
+(Anm.: Z 3 Vollziehungsklausel)
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40079152","since":"2007-07-01"} -->
