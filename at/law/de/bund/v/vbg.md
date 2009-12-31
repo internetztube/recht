@@ -142,11 +142,26 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (4) Übersteigt die gesamte Dienstzeit der mit einem Vertragsbediensteten zu Vertretungszwecken aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
 (5) Die Abs. 1 bis 4 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40115539","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+
+**Personalverzeichnis**
+§ 4b. (1) Jede Personalstelle hat über alle ihr angehörenden Vertragsbediensteten ein aktuelles Personalverzeichnis zu führen, welches mit dem Personalverzeichnis für Beamtinnen und Beamte zusammengefasst und den der Personalstelle angehörenden Vertragsbediensteten möglichst in elektronischer Form zur Einsicht zur Verfügung zu stellen ist. Aus Gründen der Übersichtlichkeit können für Teilbereiche getrennte Personalverzeichnisse geführt werden.
+(2) Die Vertragsbediensteten sind im Personalverzeichnis getrennt nach Entlohnungsgruppen und, soweit dies in Betracht kommt, innerhalb der Entlohnungsgruppen nach Bewertungsgruppen, anzuführen.
+(3) Im Personalverzeichnis sind folgende Personaldaten anzuführen:
+- 1. Name und Geburtsdatum,
+- 2. Vorrückungsstichtag,
+- 3. Dienstantrittstag,
+- 4. Tag der Wirksamkeit der Aufnahme in die Entlohnungsgruppe (oder, sofern dies in Betracht kommt, die Bewertungsgruppe), der die oder der Vertragsbedienstete angehört,
+- 5. Entlohnungsstufe und Tag der Vorrückung in die nächsthöhere Entlohnungsstufe,
+- 6. Dienststelle der oder des Vertragsbediensteten.
+Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport nicht anzuwenden, durch deren Anführung im Personalverzeichnis militärische Geheimnisse verletzt werden könnten.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40115535","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
-§5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. §45a, §45b, §46 Abs.1 bis 4, §47, §53, §54 Abs.1 und 2 und die §§55 bis 59 BDG1979, BGBl. Nr.333, sind anzuwenden. Bei der Anwendung des §56 Abs.4 Z3 BDG1979 tritt an die Stelle eines Karenzurlaubes nach §75c BDG ein Karenzurlaub nach §29e.
+§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4, § 47, § 53, § 54 Abs. 1 und 2 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 Z 3 BDG 1979 tritt an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
 (2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
 (3) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
@@ -219,8 +234,8 @@ Bei der Versetzung an einen anderen Dienstort sind die persönlichen, familiäre
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40115536","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-§6b. (1) §39a BDG1979 ist auf Vertragsbedienstete anzuwenden.
-(2) Abs.1 ist abweichend vom §1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+§ 6b. (1) § 39a und § 39b BDG 1979 ist auf Vertragsbedienstete anzuwenden.
+(2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 6c
 <!-- {"label":"§ 6c","id":"NOR12116810","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -536,16 +551,16 @@ tritt.
 <!-- {"label":"§ 24","id":"NOR40115541","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Ansprüche bei Dienstverhinderung**
-§24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
-(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz1957, BGBl. Nr.152, oder dem Opferfürsorgegesetz, BGBl. Nr.183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Kinderzulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs.1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs.1 angeführten Zeiträume angerechnet wird.
-(3) Dauert die Dienstverhinderung über die in den Abs.1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Kinderzulage.
-(4) Die in den Abs.1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs.6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
+§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
+(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Kinderzulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
+(3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Kinderzulage.
+(4) Die in den Abs. 1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs. 6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
-(6) Bei einer Dienstverhinderung infolge eines Unfalles im Dienst, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs.1 und 3 über die in den Abs.1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
+(6) Bei einer Dienstverhinderung infolge eines Dienstunfalls, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs. 1 und 3 über die in den Abs. 1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
 (7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt und die Kinderzulage für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
-(8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach §3 Abs.1 bis 3 und §5 Abs.1 des Mutterschutzgesetzes1979, BGBl. Nr.221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs.1.
-(9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs.7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat den Vertragsbediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses gemäß Satz 1 zu verständigen. Erfolgt die nachweisliche Verständigung später, so endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern der Vertragsbedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes, BGBl. Nr.200/1982, über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine vom Vertragsbediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
-(10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs.1 und 7 zuzurechnen.
+(8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 1.
+(9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat den Vertragsbediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses gemäß Satz 1 zu verständigen. Erfolgt die nachweisliche Verständigung später, so endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern der Vertragsbedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes, BGBl. Nr. 200/1982, über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine vom Vertragsbediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
+(10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR12109794","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -3017,25 +3032,23 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40115587","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-**Vertragsbedienstete in Unteroffiziersfunktion**
-**in einer Verwendung des Krankenpflegedienstes**
-§87. (1) Einem Vertragsbediensteten, der
-- 1. nach §61 Abs.15 WG2001 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
-- 2. außerdem die Erfordernisse des §59 Abs.1 Z1 und 2 erfüllt,
-gebühren für die Dauer einer im Abs.3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs.4 und 5 und eine Vergütung nach den Abs.6 und 7.
-(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des §59 Abs.1 Z1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für Gesundheit und Frauen als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
-Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
-(3) Anspruchsbegründende Tätigkeiten im Sinne des Abs.1 sind:
+**Vertragsbedienstete in Unteroffiziersfunktion in einer Verwendung des Krankenpflegedienstes**
+§ 87. (1) Einem Vertragsbediensteten, der
+- 1. nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
+- 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
+gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
+(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die von der Bundesministerin oder vom Bundesminister für Gesundheit als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen: Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
+(3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
 - 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
   - a) in einem Gesundheits- und Krankenpflegeberuf nach dem GuKG oder
   - b) als Sanitäts-, Stations- oder Prosektursgehilfe.
-(4) Ist das jeweilige Monatsentgelt (einschließlich der im Abs.5 Z1 angeführten Zulagen) eines im Abs.1 angeführten Vertragsbediensteten niedriger als das Monatsentgelt (einschließlich der im Abs.5 Z2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt (einschließlich der im Abs.5 Z2 angeführten Zulagen).
+(4) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Vertragsbediensteten niedriger als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen).
 (5) Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
-- 1. beim jeweiligen Monatsentgelt des im Abs.1 angeführten Vertragsbediensteten: Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage und allfällige Teuerungszulagen,
+- 1. beim jeweiligen Monatsentgelt des im Abs. 1 angeführten Vertragsbediensteten: Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage und allfällige Teuerungszulagen,
 - 2. beim Monatsentgelt eines Vertragsbediensteten des Entlohnungsschemas K: Pflegedienst-Chargenzulage und allfällige Teuerungszulagen.
-(6) Dem im Abs.1 angeführten Vertragsbediensteten gebührt ferner die Vergütung nach §63.
-(7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs.5 Z1 angeführten Zulagen) des im Abs.1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs.5 Z2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs.6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
+(6) Dem im Abs. 1 angeführten Vertragsbediensteten gebührt ferner die Vergütung nach § 63.
+(7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 87a
 <!-- {"label":"§ 87a","id":"NOR40047771","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -3481,6 +3494,12 @@ mit 30.September 2001,
 - 2. §11 Abs.1, §14 Abs.1, §22 Abs.2, §27g Abs.6, §29 Abs.7, §29c Abs.4 Z2, §29f Abs.8, §35 samt Überschrift, §37a Abs.1 (Anm.: von Novelle nicht betroffen), §41 Abs.1, §44, §44a, §44b, §44c Abs.1, §47 Abs.2, §49q Abs.1 und 1a, §49v Abs.1, §54, §54e Abs.1, §56, §56e Abs.1, §61 Abs.1, §71 Abs.1 und Abs.2, §72 Abs.1 und 2, §73 Abs.2, §74 Abs.2, §92c Abs.3, §95 Abs.1 sowie der Entfall des §27a Abs.10 mit 1.Jänner 2009.
 (50) §29c Abs.4 Z2 lit.c in der Fassung des Bundesgesetzes BGBl.I Nr.147/2008 ist auf Karenzurlaube anzuwenden, die am 1.Jänner 2009 bestehen oder danach angetreten werden. Die gemäß §29c Abs.2 lit.b in der bis zum Ablauf des 31.Dezember 2008 geltenden Fassung verfügte Berücksichtigung der Zeit eines Karenzurlaubes für zeitabhängige Rechte gilt bei diesen Karenzurlauben auch für die nach der jeweiligen Verfügung nicht mehr für zeitabhängige Rechte zu berücksichtigende Zeit des Karenzurlaubes.
 (51) §78a Abs.2 und Abs.5 bis 7 in der Fassung des Bundesgesetzes BGBl.I Nr.73/2009 treten mit 1.Jänner 2009 in Kraft.
+(52) Die den §1b betreffende Zeile des Inhaltsverzeichnisses sowie §1b, § 29f Abs. 9 und § 29k Abs.7 samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr.135/2009 treten mit 1.Jänner2010 in Kraft.
+(53) In der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 treten in Kraft:
+- 1. §78a Abs.5 erster Halbsatz und §78a Abs.6 Z2 mit 1. Jänner 2009,
+- 2. §3 Abs.1 Z1 lit.b, §11 Abs.1, §14 Abs.1, §22 Abs.1 und 2, §26 Abs. 2 Z1 lit.b sublit.cc, §26 Abs.2 Z8, §26 Abs.2a, §26 Abs.2e, §26 Abs.11, §27h, §41 Abs.1, §44, §44a, §44b, §44c Abs.1, §49q Abs.1 und1a, §49v Abs.1, §54, §54e Abs.1, §56, §56e Abs.1, §61 Abs.1, §71 Abs.1 und 2, §72 Abs.1 und2, §73 Abs.2, §74 Abs.2, §95 Abs.1 und1a und der Entfall des §26 Abs.2 Z9 mit 1.Jänner 2010,
+- 3. §39 Abs.3 mit 1.September 2010.
+(54) §73 Abs.3a und 3b in der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 tritt mit 1.Jänner 2010 in Kraft und mit Ablauf des 31.Dezember 2011 außer Kraft. Erklärungen für das Kalenderjahr 2010 können abweichend von §73 Abs.3a bis zum 31.März 2010 abgegeben werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
