@@ -334,7 +334,7 @@ begründet ist.
 <!-- {"label":"§ 19","id":"NOR40115095","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Inkrafttreten und Vollziehung**
-§ 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+§ 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
 - 1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: In der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
 - 2. § 7 Abs. 2, 4 und 5 und § 7a dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. Nr. 895/1995, treten mit 1. Jänner 1996 in Kraft.
 - 3. § 5 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
@@ -358,14 +358,17 @@ begründet ist.
 - 20. § 7b Abs. 4 Z 4, 9 und 10 und Abs. 5 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen.
 - 21. § 11 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und gilt für nach dem 31. Dezember 2007 vereinbarte Bildungskarenzen. Arbeitnehmer und Arbeitgeber, die bereits vor dem Inkrafttreten dieses Bundesgesetzes eine Bildungskarenz vereinbart haben, können eine neuerliche Bildungskarenz frühestens drei Jahre nach der Rückkehr aus dieser Bildungskarenz vereinbaren.
 - 22. § 11 Abs. 1 erster und dritter Satz und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft und gilt für nach dem 31. Juli 2009 bis längstens 31. Dezember 2011 vereinbarte Bildungskarenzen. Für ab dem 1. Jänner 2012 vereinbarte Bildungskarenzen gelten diese Bestimmungen in der Fassung vor diesem Bundesgesetz.
+- 23. (Anm.: wurde nicht vergeben)
+- 24. §§ 14a und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+- 24. § 7b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 tritt mit 1. Jänner 2010 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
   - a) für Dienstverhältnisse zum Bund der Bundeskanzler,
   - b) für die übrigen Arbeitsverhältnisse der Bundesminister für Arbeit und Soziales.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+__________________________________________________________
+1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062847","since":"2005-02-16"} -->
