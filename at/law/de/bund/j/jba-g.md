@@ -313,13 +313,24 @@ language_status: "official"
 § 29. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40099827","since":"2009-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40114075","since":"2009-12-31","amended_by":"BGBl. I Nr. 137/2009"} -->
 
 **Inkrafttreten**
-§ 30. Dieses Bundesgesetz tritt mit 1. Jänner 2009 in Kraft.
+§ 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2009 in Kraft.
+(2) § 2 Abs. 5, 5a und 7 sowie § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2009 treten mit 1. Jänner 2010 in Kraft. § 2 Abs. 5b tritt mit 1. Jänner 2014 in Kraft; zu diesem Zeitpunkt bereits bestehende Verträge bleiben aufrecht.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099828","since":"2009-01-01"} -->
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40114636","since":"2009-12-31"} -->
+
+**Artikel 5**
+**Schlussbestimmungen, Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 137/2009, zu BGBl. I Nr. 101/2008)**
+- 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+- 2. (Anm.: betrifft andere Rechtsvorschrift)
+- 3. (Anm.: Vollziehungsklausel)
