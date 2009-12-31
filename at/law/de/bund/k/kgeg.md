@@ -197,7 +197,7 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 § 22. Die Vollziehung dieses Bundesgesetzes obliegt der Bundesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40078382","since":"2006-06-24","amended_by":"BGBl. I Nr. 89/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40114762","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Inkrafttreten**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -206,3 +206,4 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (4) § 11 Abs. 1 Z 5, § 12 Abs. 2 Z 3 und § 13 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit dem Zeitpunkt, mit dem die ÖBB-Dienstleistungs Gesellschaft mbH ihre Tätigkeit aufnimmt, in Kraft.
 (5) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2005 tritt mit 1. Juli 2005 in Kraft.
 (6) § 11 Abs. 1 Z 2 und § 12 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2006 treten mit 1. Jänner 2007 in Kraft.
+(7) § 19 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
