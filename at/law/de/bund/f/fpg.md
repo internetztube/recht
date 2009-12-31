@@ -1477,7 +1477,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (11) Vor dem Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 gemäß §24 Abs.1 erteilte Aufenthalts-Reisevisa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40112565","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 126","id":"NOR40112988","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1487,9 +1487,19 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (5) Die §§ 50 Abs. 5, 51 Abs. 1, 80 Abs. 5, 101 Abs. 1, 102 Abs. 1, 103 Abs. 1 und 2, 104 Abs. 2 sowie 119 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
 (6) Die §§ 5 Abs. 4, 21 Abs. 9, 24 Abs. 1, 66 Abs. 2 und 3, 105 Abs. 7 sowie 125 Abs. 10 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 treten mit 1. April 2009 in Kraft.
 (7) Die §§ 2 Abs. 1 und 4 Z 11, 15 und 17 bis 21, 5 Abs. 4, 6 Abs. 4 und 4a, §§ 7 Z 3, 8 Abs. 1, 9 Abs. 2, 12 Abs. 4, 12a samt Überschrift, 15 Abs. 2, 16 Abs. 1, 17 Abs. 3, 21 Abs. 8, 24 Abs. 3 und 4, 26 Abs. 1, 28 Abs. 2, 30 Abs. 1 und 3, 31 Abs. 1 Z 3, Abs. 1a und 2, § 39 Abs. 5, die Überschrift des 6. Hauptstücks, §§ 46 Abs. 3, 46a samt Überschrift, 50, 51, 53 Abs. 2, 54 Abs. 5, 60 Abs. 2 Z 9 bis 11, 62 Abs. 4, 66 Abs. 3, 67 Abs. 3 bis 5, 73, 74 Abs. 2 Z 2 bis 4, 76 Abs. 2a, 83 Abs. 1, die Überschrift des 10. Hauptstücks, §§ 84, 85, 86 Abs. 1 und 2, die Überschrift des § 87, §§ 88, 94 Abs. 5, 94a samt Überschrift, 95, 98 Abs. 2, 105 Abs. 2, 8 und 9, 110, 111 Abs. 1 bis 3, 112 Abs. 1, 114, 115 samt Überschrift, 117 Abs. 1 bis 4, 118 Abs. 1 bis 4, 119 samt Überschrift, 120 samt Überschrift, 121 samt Überschrift, 125 Abs. 12 und 13, 127 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 1. Jänner 2010 in Kraft. Die §§ 5 Abs. 2 und 3, 6 Abs. 3 und 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 5. April 2010 in Kraft.
+(8) Die §§ 2 Abs. 4 Z 11 und 12, 55 Abs. 3 Z 1, 56 Abs. 2 Z 1, 60 Abs. 2 Z 9, die Überschrift des 13. Hauptstücks, die §§ 109 und 110, § 117 samt Überschrift, § 120 Abs. 9 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40067931","since":"2006-01-01"} -->
 
 **Vollziehung**
 §127. Mit der Vollziehung der §§17 Abs.1 und 2, 19 Abs.4, 30 Abs.3, 49 Abs.1 und 2, sowie 108 ist die Bundesregierung, mit der Vollziehung der §§16 Abs.1, 17 Abs.3, 25 Abs.1, 28 Abs.2 und 30 Abs.4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung des §23 ist der Bundesminister für Gesundheit und Frauen, mit der Vollziehung der §§5 Abs.4 2. Halbsatz, 8 Abs.1 2. Satz und 95 ist der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der §§114, 115, 116, 117, 118 und 119 ist der Bundesminister für Justiz, und mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Inneres betraut.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40112989","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 2, 55, 56, 60, 109, 110, 117 und 120, BGBl. I Nr. 100/2005)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
