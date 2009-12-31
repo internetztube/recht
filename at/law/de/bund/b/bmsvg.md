@@ -880,6 +880,8 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (9) (Verfassungsbestimmung) Die §§ 49 und 62 Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 treten mit 1. Jänner 2008 in Kraft.
 (10) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 tritt mit 1. Februar 2009 in Kraft. Auf eine vor dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes vereinbarte Kurzarbeit nach § 27 Abs. 1 lit. b des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, findet § 6 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 12/2009 weiter Anwendung.
 (11) § 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft.
+(12) Das Inhaltsverzeichnis sowie § 71a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+(13) § 14 Abs. 5 und § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40080985","since":"2006-08-12"} -->
