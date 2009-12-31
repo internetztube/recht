@@ -569,6 +569,14 @@ gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 **(Anm.: aus BGBl. I Nr. 8/2006, zu § 21, BGBl. Nr. 576/1973)**
 § 2. Die Artikel 4 und 5 sind auf Eingaben anzuwenden, die nach dem 31. Dezember 2006 bei Gericht eingebracht werden.
 
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115376","since":"2009-12-31"} -->
+
+**Artikel 11**
+**Inkrafttreten, Übergangsbestimmungen, Vollziehung und personenbezogene Ausdrücke**
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 20a und 21, BGBl. Nr. 576/1973)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 12 § 1
 <!-- {"label":"Art. 12 § 1","id":"NOR40098438","since":"2008-07-01"} -->
 

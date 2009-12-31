@@ -182,6 +182,18 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40114188","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 3, BGBl. 343/1970)**
+§ 12. § 3 Gerichtskommissärsgesetz (Art. 6) ist auf nach dem 31. Dezember 2009 eingeleitete Verlassenschaftsverfahren anzuwenden.
+
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115375","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 3 und 5, BGBl. 343/1970)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 12 § 1
 <!-- {"label":"Art. 12 § 1","id":"NOR40098425","since":"2008-07-01"} -->
 
