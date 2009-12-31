@@ -947,6 +947,12 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (9) Art. IV (§ 6 GOG) ist auf bereits vor dem 31. Dezember 2002 übernommene Waffen mit der Maßgabe anzuwenden, dass die sechsmonatige Ausfolgefrist erst mit 1. Jänner 2003 beginnt.
 (Anm: Abs. 10 betrifft andere Rechtsvorschrift)
 
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115370","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu § 91b, RGBl. Nr. 217/1896)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 13 § 14
 <!-- {"label":"Art. 13 § 14","id":"NOR40072341","since":"2005-12-31"} -->
 
