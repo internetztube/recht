@@ -173,7 +173,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9, 9a und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40105192","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40114235","since":"2009-12-31","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Schlußbestimmungen**
 §14. (1) Dieses Bundesgesetz tritt mit 1.Oktober 1968 in Kraft.
@@ -186,6 +186,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (4) §2 Abs.3 in der Fassung des Bundesgesetzes, BGBl.I Nr.112/2007 tritt am 1.Jänner 2008 in Kraft.
 (5) Die §§2 Abs.1 Z6 bis 8, 2 Abs.1a, 4 Abs.5, 9 Abs.1, 10 Abs.1, 11 Abs.1 und 2, 12, 13a und 14a in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Juni 2009 in Kraft.
 (6) Die §§3 Abs.2a und 9a in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Dezember 2009 in Kraft.
+(7) § 2 Abs. 4 (Anm.: richtig § 2 Abs. 1 Z 4) in der Fassung des Bundesgesetzes, BGBl. I Nr. 142/2009 tritt am 1. Jänner 2010 in Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40105193","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
