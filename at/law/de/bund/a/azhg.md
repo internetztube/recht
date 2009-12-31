@@ -36,7 +36,8 @@ nicht anzuwenden.
 (5) Erhält der Bedienstete für die Tätigkeit selbst, zu der er entsandt worden ist, oder im Zusammenhang mit ihr Zuwendungen von dritter Seite, so hat er diese Zuwendungen dem Bund abzuführen.
 (6) Abs. 5 ist nicht anzuwenden, wenn
 - 1. die Zuwendung lediglich zur Bestreitung der notwendigen Unterkunft und Verpflegung dient oder
-- 2. der Bedienstete auf alle nach dem 1. Abschnitt des 1. Teiles dieses Bundesgesetzes gebührenden Leistungen schriftlich verzichtet, wobei ein teilweiser Verzicht unzulässig ist. Ein Verzicht ist rechtsunwirksam, wenn ihm eine Bedingung beigefügt ist.
+- 2. die Zuwendung durch die Vereinten Nationen in Höhe von maximal einer Werteinheit als mission subsistence allowance erfolgt oder
+- 3. der Bedienstete auf alle nach dem 1. Abschnitt des 1. Teiles dieses Bundesgesetzes gebührenden Leistungen schriftlich verzichtet, wobei ein teilweiser Verzicht unzulässig ist. Ein Verzicht ist rechtsunwirksam, wenn ihm eine Bedingung beigefügt ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12017510","since":"1999-04-01"} -->
@@ -375,8 +376,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (2) § 12 Abs. 4 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
 (4) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
-(5) § 1 Abs. 1 Z 2, § 7 Abs. 1 Z 1, § 9, § 14
-und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. April 2001 in Kraft.
+(5) § 1 Abs. 1 Z 2, § 7 Abs. 1 Z 1, § 9, § 14 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. April 2001 in Kraft.
 (6) Der Titel, die Überschriften vor § 1, die §§ 16 bis 24 samt Überschriften, die §§ 25 bis 29 sowie die Überschrift des 3. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Juli 2002 in Kraft.
 (7) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
 - 1. § 11 mit 1. Mai 2003,
@@ -386,6 +386,10 @@ und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. Ap
 (8) § 16 Abs. 3 und § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. Jänner 2005 in Kraft.
 (9) § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. Juli 2005 in Kraft.
 (10) § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 tritt mit 1. Juli 2007 in Kraft.
+(11) § 16 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
+(12) In der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten in Kraft:
+- 1. § 9 Abs. 1 Z 1 mit 1. Dezember 2009 und
+- 2. § 1 Abs. 6 Z 1, § 12 Abs. 5 und § 28 Abs. 2 mit 1. Jänner 2010.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
