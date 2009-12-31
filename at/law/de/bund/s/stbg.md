@@ -604,7 +604,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (BGBl. Nr.703/1974, Art.I Z8)
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40112641","since":"2009-12-05","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 64a","id":"NOR40113360","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -614,6 +614,9 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (5) Für Staatsbürgerschaftswerber, die vor dem 1. Jänner 2006 die Integrationsvereinbarung nach § 50a FrG 1997 eingegangen sind und diese entsprechend § 50c Abs. 1 FrG 1997, in der am 31. Dezember 2005 geltenden Fassung erfüllt haben, gilt der Nachweis nach § 10a Abs. 1 Z 1 als erbracht.
 (6) § 11a Abs. 4 Z 1, § 16 Abs. 1 Z 2 lit. c, § 16 Abs. 2 und § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
 (7) Die §§ 5, 6 Z 5, 9, 10 Abs. 5, 10a Abs. 2 Z 1, Abs. 4a und 5, §§ 11, 11a Abs. 1 Z 2 und Abs. 2, 12 Z 3, 17 Abs. 4, 19, 21, 39a, 46 Abs. 1, 59, 63c samt Überschrift, 64 samt Überschrift, 64a Abs. 8 und 9 sowie 66 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 1. Jänner 2010 in Kraft. Die §§ 6 Z 3 und 4 sowie 25 samt Überschrift treten mit Ablauf des 31. Dezember 2009 außer Kraft.
+(8) § 64 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 gilt für strafbare Handlungen, die vor dem 1. Jänner 2010 begangen wurden, weiter.
+(9) Verfahren auf Grund eines vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 122/2009 erlassenen Zusicherungsbescheides nach § 20 Abs. 1 sind nach den Bestimmungen dieses Bundesgesetzes in der am 31. Dezember 2009 gültigen Fassung zu Ende zu führen.
+(10) Die §§ 16 Abs. 1 Z 3 und 60 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12066963","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
@@ -628,3 +631,12 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
   - e) des §58c Abs.4 der Bundesminister für Finanzen;
   - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
 - 2. soweit die Vollziehung dem Land zukommt, die Landesregierung.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113362","since":"2009-12-31"} -->
+
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 16 und 60, BGBl. 311/1985)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
