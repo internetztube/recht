@@ -31,18 +31,19 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40097123","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 2a","id":"NOR40113495","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
-Umsetzung von Gemeinschaftsrecht
+**Umsetzung von Gemeinschaftsrecht**
 § 2a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
 in österreichisches Recht umgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40097124","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40113496","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Geltungsbereich**
 § 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
@@ -56,6 +57,7 @@ in österreichisches Recht umgesetzt.
 - 6. Medizinischer Masseur- und Heilmasseurgesetz - MMHmG, BGBl. I Nr. 169/2002,
 - 7. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 8. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 8a. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
 - 9. Psychologengesetz, BGBl. Nr. 360/1990,
 - 10. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 11. Sanitätergesetz - SanG, BGBl. I Nr. 30/2002,
@@ -63,7 +65,7 @@ nicht berührt.
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40097125","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 3a","id":"NOR40113497","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Sozialbetreuungsberufe – Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -71,6 +73,16 @@ nicht berührt.
 - 2. das Ausbildungsmodul gemäß Anlage 2 Punkt 2 der Vereinbarung über Sozialbetreuungsberufe absolviert haben,
 sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gemäß Anlage 2 Punkt 3 der Vereinbarung über Sozialbetreuungsberufe berechtigt.
 (2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die Durchführung des Ausbildungsmoduls gemäß Abs. 1 Z 2, insbesondere über Lehrkräfte, Prüfungen und Zeugnisse, festzulegen.
+(3) Darüber hinaus sind Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, in einer Gruppe von höchstens zwölf behinderten Menschen betreuen, nach Maßgabe der Abs. 4 bis 6 zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung an den von ihnen betreuten Personen berechtigt.
+(4) Personen gemäß Abs. 3 dürfen die unterstützenden Tätigkeiten bei der Basisversorgung nur durchführen, sofern sie
+- 1. das Ausbildungsmodul gemäß Abs. 1 Z 2 absolviert haben,
+- 2. diese Tätigkeiten nicht überwiegend durchführen,
+- 3. nicht im Rahmen der Personenbetreuung gemäß § 3b oder der Persönlichen Assistenz gemäß § 3c tätig sind und
+- 4. zur Ausübung dieser Tätigkeiten nicht ohnehin als Angehörige eines Gesundheits- und Krankenpflegeberufs oder eines Sozialbetreuungsberufs berechtigt sind.
+(5) Personen gemäß Abs. 3 dürfen die unterstützenden Tätigkeiten bei der Basisversorgung nur nach schriftlicher Anordnung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder eines Arztes durchführen.
+(6) Personen gemäß Abs. 3 sind verpflichtet,
+- 1. die Durchführung der angeordneten Tätigkeiten ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person pflegen und behandeln, zugänglich zu machen, sowie
+- 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung oder Beendigung der Betreuungstätigkeit.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40097126","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -237,7 +249,7 @@ Tätigkeiten.
 (2) Der Tätigkeitsbereich kann nach Absolvierung einer Sonderausbildung gemäß §§ 66 bis 72 oder einer speziellen Grundausbildung gemäß §§ 75 und 78 erweitert oder spezialisiert werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40097129","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40113498","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Eigenverantwortlicher Tätigkeitsbereich**
 § 14. (1) Die Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege umfaßt die eigenverantwortliche Diagnostik, Planung, Organisation, Durchführung und Kontrolle aller pflegerischen Maßnahmen im intra- und extramuralen Bereich (Pflegeprozeß), die Gesundheitsförderung und -beratung im Rahmen der Pflege, die Pflegeforschung sowie die Durchführung administrativer Aufgaben im Rahmen der Pflege.
@@ -251,18 +263,19 @@ Tätigkeiten.
 - 7. psychosoziale Betreuung,
 - 8. Dokumentation des Pflegeprozesses,
 - 9. Organisation der Pflege,
-- 10. Anleitung und Überwachung des Hilfspersonals sowie Anleitung, Unterweisung und begleitende Kontrolle von Personen gemäß §§ 3b und 3c,
+- 10. Anleitung und Überwachung des Hilfspersonals sowie Anleitung, Unterweisung und begleitende Kontrolle von Personen gemäß §§ 3a bis 3c,
 - 11. Anleitung und Begleitung der Schüler im Rahmen der Ausbildung und
 - 12. Mitwirkung an der Pflegeforschung.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40049955","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 14a","id":"NOR40113499","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Lebensrettende Sofortmaßnahmen**
 § 14a. (1) Die Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege umfasst die eigenverantwortliche Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht. Die Verständigung eines Arztes ist unverzüglich zu veranlassen.
 (2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 sind insbesondere
-- 1. die Durchführung der Defibrillation mit halbautomatischen Geräten und
-- 2. die Verabreichung von Sauerstoff.
+- 1. die manuelle Herzdruckmassage und die Beatmung mit einfachen Beatmungshilfen,
+- 2. die Durchführung der Defibrillation mit halbautomatischen Geräten und
+- 3. die Verabreichung von Sauerstoff.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40097130","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -468,7 +481,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40097131","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40113500","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Qualifikationsnachweis - Inland**
 § 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
@@ -481,7 +494,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 2. der Verordnung gemäß Abs. 3 entspricht.
 (3) Der Bundesminister für Gesundheit, Familie und Jugend hat für Ausbildungen gemäß Abs. 2 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen. Vor Erlassung der Verordnung ist die gesetzliche Interessenvertretung der Dienstnehmer aus dem Bereich der Gesundheits- und Krankenpflege zu hören.
 (4) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, Änderung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zwei vom Bundesminister für Gesundheit, Familie und Jugend nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 einzuholen,
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, Änderung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zwei vom Bundesminister für Gesundheit, Familie und Jugend nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 heranzuziehen,
 - 2. bei der Entscheidung über Anträge auf Akkreditierung, Änderung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege das Einvernehmen des Bundesministers für Gesundheit, Familie und Jugend einzuholen,
 - 3. eine Abschrift der Entscheidung über die Akkreditierung, Änderung, Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege dem Bundesminister für Gesundheit, Familie und Jugend zu übermitteln und
 - 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem Bundesminister für Gesundheit, Familie und Jugend zu erstatten.
@@ -492,7 +505,7 @@ Bei Änderungen von Fachhochschul-Bachelorstudiengängen, die die Anforderungen 
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40097133","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 28a","id":"NOR40113501","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **EWR-Berufszulassung**
 § 28a. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -500,8 +513,9 @@ zu enthalten.
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege im Hoheitsgebiet dieses Staates ausgeübt hat.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
+- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen, oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß §§ 29 oder 30 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege zu erteilen.
 (5) Der Antragsteller hat
@@ -515,10 +529,11 @@ vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter a
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(7) In Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30) und im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt wurden, die die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
+(7) In Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30) und im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt wurden, die die Vorschreibung von Ausgleichsmaßnahmen (Anpassungslehrgang oder Eignungsprüfung) erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 5 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 5 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
+(8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Berufszulassungsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40097135","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -1019,7 +1034,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12140635","since":"1997-09-01"} -->
+<!-- {"label":"§ 64","id":"NOR40113502","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Weiterbildungen**
 § 64. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind berechtigt, Weiterbildungen zur Erweiterung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten zu absolvieren. Diese haben mindestens vier Wochen zu umfassen.
@@ -1027,10 +1042,10 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (3) Die Abhaltung von Weiterbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung der den Berufserfordernissen entsprechenden Kenntnisse und Fertigkeiten gewährleistet sind.
 (4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 3 ist eine Berufung nicht zulässig.
 (5) Nach Abschluß einer Weiterbildung gemäß Abs. 1 ist eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
-(6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
+(6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 4.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40066082","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 65","id":"NOR40113503","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Sonderausbildungen**
 § 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
@@ -1041,14 +1056,14 @@ erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu verm
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 69/2005)
 (4) Sonderausbildungen haben unter der Leitung eines diplomierten Gesundheits- und Krankenpflegers zu stehen, der zur Ausübung von Lehraufgaben berechtigt ist. Bei Sonderausbildungen gemäß Abs. 1 Z 1 und 3 ist zusätzlich die Berechtigung zur Ausübung von Führungsaufgaben oder der entsprechenden Spezialaufgaben erforderlich.
-(5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für Spezial-, Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. Gegen diese Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
+(5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für Spezial-, Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. § 50 Abs. 3 ist anzuwenden. Gegen diese Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
 (6) Prüfungen und Praktika, die im Rahmen
 - 1. eines Universitäts- oder Fachhochschulstudiums,
 - 2. einer Sonderausbildung oder Weiterbildung nach den Bestimmungen dieses Bundesgesetzes oder
 - 3. einer sonstigen höheren Ausbildung
 erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Praktika einer Sonderausbildung durch den Leiter der Sonderausbildung insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
 (7) Nach Abschluß einer Sonderausbildung gemäß Abs. 1 ist eine kommissionelle Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Diplom auszustellen.
-(8) Die erfolgreiche Absolvierung einer Sonderausbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
+(8) Die erfolgreiche Absolvierung einer Sonderausbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 4.
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
@@ -1070,14 +1085,14 @@ der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65
 innerhalb von vier Wochen nach deren In-Kraft-Treten zur Kenntnis zu bringen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40097148","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 65b","id":"NOR40113504","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Individuelle Gleichhaltung**
 § 65b. (1) Personen, die zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind und eine oder mehrere
-- 1. Ausbildungen gemäß UniStG, Universitätsgesetz 2002, DUK-Gesetz, DUK-Gesetz 2004, FHStG oder UniAkkG, die nicht gemäß § 65a gleichgehalten sind,
+- 1. Ausbildungen gemäß UniStG, Universitätsgesetz 2002, DUK-Gesetz, DUK-Gesetz 2004, FHStG oder UniAkkG, die nicht gemäß § 65a gleichgehalten sind, oder
 - 2. Ausbildungen gemäß Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, Hochschulgesetz 2005, BGBl. I Nr. 30/2006, oder dem Abschnitt IV des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung vor der Novelle BGBl. I Nr. 91/2005,
-- 3. Sonderausbildungen gemäß § 65 dieses Bundesgesetzes oder § 57b Krankenpflegegesetz oder
-- 4. eine Weiterbildung für basales und mittleres Pflegemanagement gemäß § 64 dieses Bundesgesetzes
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 130/2009)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 130/2009)
 erfolgreich absolviert haben, sind berechtigt, die Gleichhaltung der von ihnen absolvierten Ausbildungen mit einer Sonderausbildung für Lehraufgaben oder für Führungsaufgaben beim Bundesminister für Gesundheit, Familie und Jugend zu beantragen.
 (2) Der Antragsteller hat folgende Unterlagen im Original oder in beglaubigter Abschrift vorzulegen:
 - 1. Qualifikationsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege,
@@ -1087,7 +1102,7 @@ erfolgreich absolviert haben, sind berechtigt, die Gleichhaltung der von ihnen a
 - 1. ob die absolvierte Ausbildung mit der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichwertig ist oder
 - 2. ob und welche wesentlichen Unterschiede zur Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 vorliegen.
 (3a) Im Rahmen des Gutachtens gemäß Abs. 3 sind
-- 1. Prüfungen und Praktika, die im Rahmen einer Ausbildung gemäß Abs. 1 erfolgreich absolviert wurden, sowie
+- 1. Prüfungen und Praktika, die im Rahmen einer Ausbildung gemäß Abs. 1 oder einer Sonderausbildung gemäß § 65 dieses Bundesgesetzes oder § 57b Krankenpflegegesetz oder einer Weiterbildung für basales und mittleres Pflegemanagement gemäß § 64 dieses Bundesgesetzes erfolgreich absolviert wurden, sowie
 - 2. im Rahmen der Berufserfahrung erworbene Kenntnisse und Fertigkeiten, sofern durch diese die für die Ausübung der Lehraufgaben oder Führungsaufgaben erforderlichen Kompetenzen erlangt wurden,
 zu berücksichtigen.
 (4) Sofern die Gleichwertigkeit festgestellt wurde, hat der Bundesminister für Gesundheit und Frauen die absolvierte Ausbildung der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 bescheidmäßig gleichzuhalten.
@@ -1337,7 +1352,7 @@ festzulegen.
 ist verboten.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40049981","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 84","id":"NOR40113505","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Tätigkeitsbereich**
 § 84. (1) Der Tätigkeitsbereich der Pflegehilfe umfaßt
@@ -1360,13 +1375,21 @@ einschließlich der sozialen Betreuung der Patienten oder Klienten und der Durch
 - 4. Durchführung von Sondenernährung bei liegenden Magensonden,
 - 5. Maßnahmen der Krankenbeobachtung aus medizinischer Indikation, wie Messen von Blutdruck, Puls, Temperatur, Gewicht und Ausscheidungen sowie Beobachtung der Bewußtseinslage und der Atmung und
 - 6. einfache Wärme- und Lichtanwendungen.
-Nach Maßgabe des § 15 Abs. 6 Z 1 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege
-erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist zulässig,
-sofern die Dokumentation gewährleistet ist.
-(5) Tätigkeiten gemäß Abs. 1 dürfen in einzelnen Ausnahmefällen und zeitlich begrenzt auch ohne Aufsicht durchgeführt werden, sofern
-- 1. der Gesundheitszustand des pflegebedürftigen Menschen diese Tätigkeiten zuläßt und
-- 2. die Anordnung schriftlich erfolgt ist.
-In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu kontrollieren.
+Nach Maßgabe des § 15 Abs. 6 Z 1 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist zulässig, sofern die Dokumentation gewährleistet ist.
+(5) Im Einzelfall kann die Aufsicht gemäß Abs. 2 und 4 in Form einer begleitenden in regelmäßigen Intervallen auszuübenden Kontrolle erfolgen, sofern
+- 1. der Gesundheitszustand des jeweiligen pflegebedürftigen Menschen dies zulässt,
+- 2. die Anordnung durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. den Arzt schriftlich erfolgt und deren Dokumentation gewährleistet ist,
+- 3. die Möglichkeit der Rückfrage bei einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. Arzt gewährleistet ist und
+- 4. die Kontrollintervalle nach Maßgabe pflegerischer und ärztlicher einschließlich qualitätssichernder Notwendigkeiten durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. durch den Arzt schriftlich festgelegt sind.
+
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR40113507","since":"2009-12-31"} -->
+
+§ 84a. (1) Die Ausübung der Pflegehilfe umfasst auch die Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht. Die Verständigung eines Arztes ist unverzüglich zu veranlassen.
+(2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 sind insbesondere
+- 1. die manuelle Herzdruckmassage und die Beatmung mit einfachen Beatmungshilfen,
+- 2. die Durchführung der Defibrillation mit halbautomatischen Geräten und
+- 3. die Verabreichung von Sauerstoff.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40078469","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
@@ -1389,7 +1412,7 @@ In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu k
 - 2. eines Lehrganges für die Ausbildung von Pflegehelfern nach den Bestimmungen des Krankenpflegegesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40097152","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 87","id":"NOR40113506","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Qualifikationsnachweis - EWR**
 § 87. (1) Qualifikationsnachweise in der Pflegehilfe, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
@@ -1402,7 +1425,10 @@ In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu k
 (4) Ein Anpassungslehrgang gemäß Abs. 3 ist die Ausübung der Pflegehilfe in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (5) Eine Eignungsprüfung gemäß Abs. 3 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich die Pflegehilfe auszuüben, beurteilt wird.
 (6) § 28a Abs. 2, 3 und 5 bis 7 ist anzuwenden.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 57/2008)
+(7) In Fällen, in denen gemäß Abs. 3 die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft ist, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme
+- 1. in Fällen des Abs. 2 vom Bundesminister für Gesundheit und
+- 2. in Fällen des Abs. 2a vom Landeshauptmann
+im Berufszulassungsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
 ## § 88
@@ -1632,10 +1658,10 @@ Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person
 festzulegen.
 
 ## § 104a
-<!-- {"label":"§ 104a","id":"NOR40049990","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 104a","id":"NOR40113509","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **4. Abschnitt**
-**Weiterbildungen**
+**Fort- und Weiterbildungen**
 § 104a. (1) Pflegehelfer sind berechtigt, Weiterbildungen zur Erweiterung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten zu absolvieren. Diese haben mindestens vier Wochen zu umfassen.
 (2) Weiterbildungen gemäß Abs. 1 können im Rahmen eines Dienstverhältnisses erfolgen.
 (3) Die Abhaltung von Weiterbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung der den Berufserfordernissen entsprechenden Kenntnisse und Fertigkeiten gewährleistet sind.
@@ -1653,6 +1679,16 @@ festzulegen.
 - 3. die Form und den Inhalt der auszustellenden Zeugnisse und
 - 4. einheitliche Zusatzbezeichnungen gemäß § 83 Abs. 1a
 zu erlassen.
+
+## § 104c
+<!-- {"label":"§ 104c","id":"NOR40113512","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+
+**Fortbildung**
+§ 104c. (1) Angehörige der Pflegehilfe sind verpflichtet, zur
+- 1. Information über die neuesten Entwicklungen und Erkenntnisse der Gesundheits- und Krankenpflege sowie
+- 2. Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten
+innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen.
+(2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40097155","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -1733,11 +1769,11 @@ sind berechtigt, Lehr- oder Führungsaufgaben auszuüben.
 ihren Beruf nicht tatsächlich ausübten, Lehr- und Führungsaufgaben aber vor diesem Zeitpunkt tatsächlich ausgeübt haben.
 
 ## § 109a
-<!-- {"label":"§ 109a","id":"NOR12143573","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 109a","id":"NOR40113510","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 § 109a. Personen, die auf Grund
 - 1. des § 108 Abs. 2 und 3 zur Ausübung von Spezialaufgaben oder
-- 2. des § 109 Abs. 1 zur Ausübung von Lehr- und Führungsaufgaben berechtigt sind, dürfen die entsprechenden Zusatzbezeichnungen zur Berufsbezeichnung gemäß § 12 Abs. 2 führen.
+- 2. des § 109 Abs. 1 zur Ausübung von Lehr- und Führungsaufgaben berechtigt sind, dürfen die entsprechenden Zusatzbezeichnungen zur Berufsbezeichnung gemäß § 12 Abs. 4 führen.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12140681","since":"1997-09-01"} -->
@@ -1800,7 +1836,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 § 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40099831","since":"2008-07-04","amended_by":"BGBl. I Nr. 101/2008"} -->
+<!-- {"label":"§ 117","id":"NOR40113511","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1818,6 +1854,7 @@ in Kraft.
 - 1. das Inhaltsverzeichnis sowie §§ 28a bis 30 samt Überschriften, §§ 31 und 32 Abs. 6, § 39 samt Überschrift, §§ 40 Abs. 2 Z 1, 68a Abs. 5, 87 und 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. § 32a samt Überschrift außer Kraft.
 (10) Die §§ 35 Abs. 1 Z 5 bis 7 und 90 Abs. 1 Z 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 treten mit 1. Jänner 2009 in Kraft.
+(11) § 28a Abs. 8 und § 87 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2009 sind auf Bescheide anzuwenden, die nach dem 31. Dezember 2009 erlassen werden.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
