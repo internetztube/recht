@@ -146,17 +146,18 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (6) Die Gesellschaft kann sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40094361","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 14a","id":"NOR40115336","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
 
-§ 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritätsfonds zur Erbringung von Leistungen an in wirtschaftliche Schwierigkeiten geratene Tabaktrafikanten eingerichtet.
-(2) Der Solidaritätsfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 während des Zeitraumes vom 1. Jänner 2008 bis zum 31. Dezember 2010 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritätsfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
-(3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritätsfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
+§ 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritäts- und Strukturfonds zur Erbringung von Leistungen an in wirtschaftliche Schwierigkeiten geratene Tabaktrafikanten und zur Restrukturierung des Einzelhandels mit Tabakerzeugnissen in Österreich eingerichtet.
+(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 während des Zeitraumes vom 1. Jänner 2008 bis zum 31. Dezember 2009 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
+(3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritäts- und Strukturfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
 - 1. des Bundesministeriums für Finanzen, der rechtskundig sein muss,
 - 2. der Monopolverwaltung GmbH und
 - 3. des Bundesgremiums der Tabaktrafikanten
 an.
 Den Vorsitz führt das vom Bundesministerium für Finanzen namhaft gemachte Mitglied.
-(4) Die Monopolverwaltung GmbH dient als Geschäftsstelle des Solidaritätsfonds. Sie hat für ihre Leistungen als Geschäftsstelle Entgelte zu erhalten. Die Bestimmungen des § 16 Abs. 1 und 2 sind sinngemäß anzuwenden.
+(4) Zu den Sitzungen des Beirats können nach entsprechender Beschlussfassung Experten des Bundesministeriums für Finanzen, der Monopolverwaltung GmbH, des Bundesgremiums der Tabaktrafikanten, des Tabakwarengroßhandels und der Tabakwarenindustrie beigezogen werden.
+(5) Die Monopolverwaltung GmbH dient als Geschäftsstelle des Solidaritäts- und Strukturfonds. Sie hat für ihre Leistungen als Geschäftsstelle Entgelte zu erhalten. Die Bestimmungen des § 16 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12054696","since":"1996-01-01"} -->
@@ -202,12 +203,12 @@ zu leisten.
 an.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12054701","since":"1996-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40115337","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Besetzungskommission**
 § 20. (1) Die Monopolverwaltung GmbH hat für die Mitwirkung bei der Bestellung von Tabaktrafikanten für jedes Bundesland eine Besetzungskommission zu bilden.
 (2) Dieser Besetzungskommission gehören je ein Vertreter
-- 1. der Finanzlandesdirektion, der rechtskundig sein muß,
+- 1. des zuständigen Zollamtes, der rechtskundig sein muß,
 - 2. der Monopolverwaltung GmbH,
 - 3. des Bundessozialamtes,
 - 4. des Landesgremiums der Tabaktrafikanten und
@@ -229,13 +230,13 @@ an.
 - 5. einer im § 20 Abs. 1 Z 5 bezeichneten Organisation an.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12054703","since":"1996-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40115338","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Gemeinsame Bestimmungen für Neuerrichtungsbeirat, Besetzungskommission und Besetzungsoberkommission**
 § 22. (1) Die Stellen, die zur Namhaftmachung von Mitgliedern des Neuerrichtungsbeirates, der Besetzungskommission und der Besetzungsoberkommission berufen sind, haben der Monopolverwaltung GmbH die ständigen Mitglieder und Ersatzmitglieder bekanntzugeben.
 (2) Die Mitglieder sind zur Verschwiegenheit über die Beratungen und Abstimmungen sowie über alle Umstände verpflichtet, die ihnen bei Ausübung ihrer Funktion zur Kenntnis gelangen und deren Geheimhaltung im Monopolinteresse oder im Interesse eines Bewerbers um eine Tabaktrafik oder eines Tabaktrafikanten gelegen ist. Der Vorsitzende kann einem Mitglied, das die Verschwiegenheitspflicht verletzt, das Stimmrecht aberkennen.
 (3) Die Sitzungen finden nach Bedarf statt. Sie sind nicht öffentlich. Die Monopolverwaltung GmbH hat die Sitzungen anzuberaumen und die ihr namhaft gemachten, in Betracht kommenden ständigen Mitglieder mindestens acht Tage vor jeder Sitzung unter Bekanntgabe der Tagesordnung schriftlich zu verständigen.
-(4) Den Vorsitz führt im Neuerrichtungsbeirat der Vertreter der Monopolverwaltung GmbH, in der Besetzungskommission das von der Finanzlandesdirektion und in der Besetzungsoberkommission das vom Bundesministerium für Finanzen namhaft gemachte Mitglied. Beschlußfähigkeit ist gegeben, wenn mindestens der Vorsitzende und ein weiteres Mitglied anwesend sind. Die Beschlüsse werden mit Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet der Vorsitzende.
+(4) Den Vorsitz führt im Neuerrichtungsbeirat der Vertreter der Monopolverwaltung GmbH, in der Besetzungskommission das vom zuständigen Zollamt und in der Besetzungsoberkommission das vom Bundesministerium für Finanzen namhaft gemachte Mitglied. Beschlußfähigkeit ist gegeben, wenn mindestens der Vorsitzende und ein weiteres Mitglied anwesend sind. Die Beschlüsse werden mit Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet der Vorsitzende.
 (5) Über jede Sitzung der Besetzungskommission und der Besetzungsoberkommission ist eine Niederschrift aufzunehmen. Hiezu kann als Schriftführer ein Mitarbeiter der Monopolverwaltung GmbH beigezogen werden. Für ihn gilt die Verschwiegenheitspflicht gemäß Abs. 2. Die Niederschrift hat jedenfalls die Namen der Teilnehmer, die Beratungsgegenstände, die Beschlüsse und Abstimmungsergebnisse sowie die wesentlichen Beschlußgründe zu enthalten. Sie ist vom Vorsitzenden und vom Schriftführer zu unterfertigen und bei der Monopolverwaltung GmbH aufzubewahren.
 (6) Personen, die Mitglieder der Besetzungskommission sind, dürfen der Besetzungsoberkommission nicht angehören. Dies gilt auch in Fällen, in denen eine Person als Mitglied der Besetzungskommission an einer Entscheidung mitgewirkt hat.
 (7) Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus. Ein Aufwandsersatz gebührt nur nach Maßgabe der Vorschriften, die das Rechtsverhältnis zwischen dem Mitglied und der Stelle, von der es namhaft gemacht wurde, regeln. Die Mitglieder sind in ihrer Tätigkeit weisungsfrei.
@@ -492,12 +493,12 @@ des Nettopreises.
 (7) Abweichend von Abs. 5 darf die Handelsspanne bei Zigaretten ab dem 1. September 2005 nicht niedriger sein als jene Spanne, die sich bei einem Preis von 0,1650 Euro je Stück ergibt.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40094363","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 38a","id":"NOR40115340","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
 
-§ 38a. (1) Für Tabakwareneinkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2008 bis zum 31. Dezember 2010 hat der Großhändler einen Zuschlag, der 10% der auf diese Einkäufe entfallenden Handelsspannen gemäß § 38 entspricht, spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, abzuführen. Dieser Zuschlag ist dem Solidaritätsfonds für Tabaktrafikanten (§ 14a) gewidmet und an diesen abzuführen.
-(2) Die Einhebung, die Verwaltung und die Ausschüttung des Solidaritätszuschlags sowie die Aufgaben des Beirats gemäß § 14a Abs. 3 sind in einer vom Solidaritätsfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritätsfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritätsfondsordnung und jede Änderung sind vom Solidaritätsfonds im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin sind auch die für den Großhändler verbindlichen Bestimmungen über die Form der Abfuhr des Solidaritätszuschlags zu regeln.
-(3) Auf Zuwendungen aus dem Solidaritätsfonds besteht kein Rechtsanspruch.
-(4) Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen des Solidaritätsfonds die erforderlichen Auskünfte zu erteilen.
+§ 38a. (1) Für Tabakwareneinkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2008 bis zum 31. Dezember 2009 hat der Großhändler einen Zuschlag, der 10% der auf diese Einkäufe entfallenden Handelsspannen gemäß § 38 entspricht, spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, abzuführen. Dieser Zuschlag ist dem Solidaritäts- und Strukturfonds für Tabaktrafikanten (§ 14a) gewidmet und an diesen abzuführen.
+(2) Die Einhebung, die Verwaltung und die Ausschüttung des Solidaritätszuschlags sowie die Aufgaben des Beirats gemäß § 14a Abs. 3 sind in einer vom Solidaritäts- und Strukturfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritäts- und Strukturfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritäts- und Strukturfondsordnung und jede Änderung sind vom Solidaritäts- und Strukturfonds im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin sind auch die für den Großhändler verbindlichen Bestimmungen über die Form der Abfuhr des Solidaritäts- und Strukturfondszuschlags zu regeln.
+(3) Auf Zuwendungen aus dem Solidaritäts- und Strukturfonds besteht kein Rechtsanspruch.
+(4) Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen des Solidaritäts- und Strukturfonds die erforderlichen Auskünfte zu erteilen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12054719","since":"1996-01-01"} -->
@@ -581,3 +582,8 @@ des Nettopreises.
 <!-- {"label":"§ 47c","id":"NOR40094364","since":"2007-12-29","amended_by":"BGBl. I Nr. 105/2007"} -->
 
 § 47c. § 8 Abs. 5, zweiter Satz, § 14a, § 36 Abs. 10 und § 38a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2007, treten mit 1. Jänner 2008 in Kraft.
+
+## § 47d
+<!-- {"label":"§ 47d","id":"NOR40115341","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+
+§ 47d. § 38 Abs. 3 Z 1 und Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 treten mit 1. Jänner 2010 in Kraft.
