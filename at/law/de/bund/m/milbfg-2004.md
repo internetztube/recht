@@ -126,10 +126,11 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 § 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40047252","since":"2004-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40115621","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **In- und Außer-Kraft-Treten**
-§ 14. Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Militärberufsförderungsgesetz (MilBFG), BGBl. Nr. 524/1994, zuletzt geändert durch BGBl. I Nr. 127/1999, außer Kraft.
+§ 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Militärberufsförderungsgesetz (MilBFG), BGBl. Nr. 524/1994, zuletzt geändert durch BGBl. I Nr. 127/1999, außer Kraft.
+(2) § 3 Abs. 2 1. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40047253","since":"2004-01-01"} -->
