@@ -867,7 +867,7 @@ Wien .......................................... 1 060,2€,
 - 2. alle übrigen Richter 45,1 Euro.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40060470","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 69","id":"NOR40115613","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Personalverzeichnis**
 §69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1.Jänner ein Personalverzeichnis anzulegen.
@@ -1337,7 +1337,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40048406","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 100","id":"NOR40115687","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Auflösung des Dienstverhältnisses**
 §100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -2599,7 +2599,7 @@ in der Gehaltsstufe 16 .................... 54,5€.
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40103855","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 207","id":"NOR40115704","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **5. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2791,6 +2791,17 @@ Bei der Besetzung von Planstellen ist § 3 des Beamten-Dienstrechtsgesetzes 1979
 **Artikel IX**
 **(Anm.: aus BGBl. Nr. 136/1979, zu BGBl. Nr. 305/1961)**
 Soweit in gesetzlichen Vorschriften auf den Dienstrang der Richter Bezug genommen wird, ist, sofern in diesen gesetzlichen Vorschriften nicht anderes bestimmt ist, der Zeitpunkt der Ernennung als stimmführendes Mitglied des Gerichtes maßgebend, bei welchem der Richter tätig ist.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40115598","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 75c, 75e und Art. IV, BGBl. Nr. 305/1961)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12094736","since":"1962-05-01"} -->
