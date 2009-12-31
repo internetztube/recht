@@ -4778,6 +4778,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (3) Im Falle von Personen, die gemäß Art. II Abs. 11 der 10. Novelle zum GSVG, BGBl. Nr. 112/1986, zum 31. Juli 2009 von der Pflichtversicherung in der Krankenversicherung nach dem GSVG ausgenommen sind, endet die Selbstversicherung in der Krankenversicherung nach § 16 ASVG weder bei Eintritt einer Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Verlegung des Wohnsitzes in das Ausland, noch bei Zahlungsverzug (§ 16 Abs. 6 Z 2 ASVG); ein Austritt ist nicht möglich.
 (4) Der Ausschluss nach § 83 Abs. 7 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
 
+## § 331
+<!-- {"label":"§ 331","id":"NOR40114560","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Schlussbestimmung zu Art. 23 des Bundesgesetzes BGBl. I Nr. 135/2009**
+§ 331. Die §§ 8 Abs. 3 Z 2 und Abs. 3, 10 Abs. 1 Z 3, 11a samt Überschrift, 12 Abs. 8a, 27 Abs. 4a, 30 Abs. 2, 58 Abs. 5, 68 Abs. 1 lit. b, 72 Abs. 4, 77 Abs. 1, 83 Abs. 2 Z 1 sowie Abs. 8 und 8a, 115 Abs. 4a, 134 Abs. 3, 137 samt Überschrift, 148a Abs. 1 Z 1 und Abs. 3, 149 Abs. 2, 3 und 7, 150 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 151 Abs. 4, 153 Abs. 4, 159 Abs. 1 und 2 sowie 164 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
@@ -4931,3 +4937,14 @@ Die Bestimmungen des § 128 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes 
 (13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40114561","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009 zu den §§ 8, 10, 11a, 12, 27, 30, 58, 68, 72, 77, 83, 115, 134, 137, 148a, 149, 150, 151, 153, 159 und 164, BGBl. Nr. 560/1978)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
