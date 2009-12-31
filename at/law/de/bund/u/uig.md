@@ -137,6 +137,35 @@ oder
 - 2. Auskunftspersonen oder Informationsstellen benennen,
 - 3. Listen und Verzeichnisse betreffend in ihrem Besitz befindliche Umweltinformationen führen.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40113753","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
+
+**Nationales Schadstofffreisetzungs- und verbringungsregister (nationales PRTR)**
+§ 9a. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend ein der Öffentlichkeit frei und unentgeltlich zugängliches, internetgestütztes Schadstofffreisetzungs- und –verbringungsregister (nationales PRTR) einzurichten und zu führen. Er bedient sich der Umweltbundesamt GmbH (im Folgenden: Umweltbundesamt) als Dienstleister. Die Form der Übermittlung und die Aktualisierung der Informationen werden durch Verordnung geregelt.
+(2) Das nationale PRTR enthält:
+- 1. Informationen über die Freisetzungen der in Artikel 5 Abs. 1 Buchstabe a der Verordnung (EG) Nr. 166/2006 über die Schaffung eines Europäischen Schadstofffreisetzungs- und verbringungsregisters und zur Änderung der Richtlinien 91/689/EWG und 96/61/EG, ABl. Nr. L 33 vom 04.02.2006 S. 1 (im Folgenden als „EG-PRTR-V“ bezeichnet) genannten Schadstoffe, die von Betriebseinrichtungen (Art. 2 Z 4 EG-PRTR-V) mitgeteilt werden müssen, in denen eine oder mehrere der in Anhang I EG-PRTR-V genannten Tätigkeiten ausgeübt werden,
+- 2. Informationen über die Verbringung außerhalb des Standortes von in Artikel 5 Abs. 1 Buchstabe b EG-PRTR-V genannten Abfällen und von in Artikel 5 Abs. 1 Buchstabe c EG-PRTR-V genannten Schadstoffen in Abwasser, die von Betriebseinrichtungen mitgeteilt werden müssen, in denen eine oder mehrere der in Anhang I EG-PRTR-V genannten Tätigkeiten ausgeübt werden,
+- 3. den Namen des Eigentümers oder Betreibers der Betriebseinrichtung und gegebenenfalls der Muttergesellschaft, zu der Informationen nach den Z 1 und 2 in das nationale PRTR eingestellt werden und
+- 4. Informationen über die Freisetzungen von Schadstoffen aus diffusen Quellen, die in angemessener räumlicher Detaillierung beim Umweltbundesamt vorhanden sind oder dem Umweltbundesamt von den zuständigen Behörden für das nationale PRTR zur Verfügung gestellt werden und deren Aufnahme in das Register ohne aufwändige Aufbereitung möglich ist.
+(3) Das Umweltbundesamt stellt Informationen in aggregierter und nicht aggregierter Form in das nationale PRTR ein, so dass Freisetzungen und Verbringungen nach dem Kalenderjahr und weiteren Merkmalen gesucht werden können, insbesondere nach
+- 1. der Bezeichnung der Betriebseinrichtung,
+- 2. dem geographischen Standort der Betriebseinrichtung und dem Flusseinzugsgebiet,
+- 3. der Tätigkeit, die in der Betriebseinrichtung ausgeübt wird,
+- 4. dem Eigentümer oder Betreiber der Betriebseinrichtung und gegebenenfalls der Muttergesellschaft,
+- 5. dem Schadstoff oder Abfall,
+- 6. dem Umweltmedium, in das der Schadstoff freigesetzt wird,
+- 7. der Verbringung außerhalb des Standortes von Abfällen sowie gegebenenfalls dem Bestimmungsort der Verbringung der Abfälle,
+- 8. der Verbringung außerhalb des Standortes von Schadstoffen im Abwasser sowie
+- 9. der Freisetzung von Schadstoffen aus diffusen Quellen im Sinne von Abs. 2 Z 4.
+(4) Zehn Jahre nach der erstmaligen Einstellung der Informationen in das nationale PRTR hat das Umweltbundesamt ihre Löschung vorzunehmen.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40113754","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
+
+**Informantenschutz**
+§ 9b. (1) Der Betreiber einer Betriebseinrichtung (Art. 2 Z 4 EG-PRTR-V) darf einen Betriebsangehörigen nicht bestrafen, verfolgen oder belästigen, weil der Betriebsangehörige der zuständigen Behörde konkrete Anhaltspunkte für einen Verstoß gegen die Verordnung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über begleitende Regelungen im Zusammenhang mit der Schaffung eines Europäischen Schadstofffreisetzungs- und verbringungsregisters (E-PRTR-Begleitverordnung, E-PRTR-BV), BGBl. II Nr. 380/2007, oder gegen die EG-PRTR-V anzeigt.
+(2) Eine Behörde darf bei der Ausübung ihrer Zuständigkeiten niemanden wegen einer Anzeige, mit welcher ihr konkrete Anhaltspunkte für einen Verstoß gegen die E-PRTR-Begleitverordnung oder die EG-PRTR-V mitgeteilt werden, bestrafen, verfolgen oder belästigen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40062562","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
 
@@ -185,14 +214,16 @@ oder
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes durch Verordnung die informationspflichtigen Anlagen gemäß Abs. 2 sowie Art und Weise der Information über die Gefahr von Störfällen einschließlich der Mitwirkung der über die Gefahr von Störfällen zu informierenden Behörden (Abs. 1) näher zu bestimmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40022797","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40113751","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
 
 **Strafbestimmung**
-§ 15. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
-- a) mit Geldstrafe bis zu 3 630 Euro, im Wiederholungsfall bis zu 7 270 Euro, wer
-  - 1. der Meldepflicht entgegen einer gemäß § 12 erlassenen Verordnung oder
-  - 2. der Pflicht zur Bekanntmachung von Emissionsdaten gemäß § 13 nicht nachkommt, oder
-- b) mit Geldstrafe bis zu 7 270 Euro, im Wiederholungsfall bis zu 14 530 Euro, wer der Informationspflicht über die Gefahr von Störfällen gemäß § 14 nicht nachkommt.
+§ 15. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
+- 1. mit Geldstrafe bis zu 1 815 € wer als Betreiber einer Betriebseinrichtung (Art. 2 Z 4 EG-PRTR-V) einen Betriebsangehörigen nachweislich bestraft, verfolgt oder belästigt, weil er der Behörde konkrete Anhaltspunkte für einen Verstoß gegen die in § 9b Abs. 1 genannten Bestimmungen angezeigt hat, bzw.
+- 2. mit Geldstrafe bis zu 3 630€, im Wiederholungsfall bis zu 7 270€, wer
+- a) der Meldepflicht entgegen einer gemäß § 12 erlassenen Verordnung oder
+- b) der Pflicht zur Bekanntmachung von Emissionsdaten gemäß § 13 nicht nachkommt, bzw.
+- 3. mit Geldstrafe bis zu 7 270 €, im Wiederholungsfall bis zu 14 530 €, wer der Informationspflicht über die Gefahr von Störfällen gemäß § 14 nicht nachkommt.
+(2) Stellt die Bezirksverwaltungsbehörde einen Verstoß gegen § 9b Abs. 1 fest, so hat sie den Betreiber der Betriebseinrichtung zu beraten und formlos schriftlich aufzufordern, den der Rechtsordnung entsprechenden Zustand binnen angemessener Frist herzustellen. Kommt der Betreiber dieser Aufforderung in der von der Behörde vorgegebenen Frist nach, so hat die Behörde von der Verhängung einer Strafe abzusehen. § 21 VStG bleibt unberührt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40062565","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
@@ -201,14 +232,15 @@ oder
 § 16. Begehren auf Mitteilung und Mitteilungen von Umweltinformationen nach diesem Bundesgesetz unterliegen nicht der Pflicht zur Entrichtung von Stempelgebühren des Bundes und von Bundesverwaltungsabgaben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40062566","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40113752","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
 
 **Vollziehung**
-§ 17. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, hinsichtlich der gemäß § 12 und § 14 Abs. 5 zu erlassenden Verordnungen im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister.
+§ 17. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, hinsichtlich der gemäß § 9a Abs. 1, § 12 und § 14 Abs. 5 zu erlassenden Verordnungen im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister.
 (2) Hinsichtlich der gemäß § 5 Abs. 5 zu erlassenden Verordnung ist die Bundesregierung zuständig.
-(3) Mit der Vollziehung des § 16 ist hinsichtlich der Stempelgebühren der Bundesminister für Finanzen betraut.
-(4) Die Vollziehung dieses Bundesgesetzes obliegt insoweit den Landesregierungen, als es sich auf die Mitteilung von Umweltinformationen bezieht, in denen die Vollziehung Landessache ist. Dies gilt nicht für die Erlassung von Durchführungsverordnungen.
-(5) Die Mitteilung von Umweltinformationen nach diesem Bundesgesetz ist soweit im eigenen Wirkungsbereich der Gemeinden und anderer Einrichtungen der Selbstverwaltung zu besorgen, als diese im Rahmen im eigenen Wirkungsbereich zu besorgender Angelegenheiten bundesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes wahrnehmen.
+(3) Mit der Vollziehung des § 9a Abs. 1 ist hinsichtlich des nationalen PRTR der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend betraut.
+(4) Mit der Vollziehung des § 16 ist hinsichtlich der Stempelgebühren der Bundesminister für Finanzen betraut.
+(5) Die Vollziehung dieses Bundesgesetzes obliegt insoweit den Landesregierungen, als es sich auf die Mitteilung von Umweltinformationen bezieht, in denen die Vollziehung Landessache ist. Dies gilt nicht für die Erlassung von Durchführungsverordnungen.
+(6) Die Mitteilung von Umweltinformationen nach diesem Bundesgesetz ist soweit im eigenen Wirkungsbereich der Gemeinden und anderer Einrichtungen der Selbstverwaltung zu besorgen, als diese im Rahmen im eigenen Wirkungsbereich zu besorgender Angelegenheiten bundesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes wahrnehmen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40062567","since":"2005-02-09","amended_by":"BGBl. I Nr. 6/2005"} -->
