@@ -1031,7 +1031,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40093907","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 90","id":"NOR40115496","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Inkrafttreten**
 § 90. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1078,13 +1078,18 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
   - a) § 3 Z 2, 4, 10, 11, 12, 13 und § 83 Abs. 1 Z 3 mit 1. März 2007,
   - b) § 3 Z 8, § 5 Abs. 2 in der Fassung der Z 8, § 7 Abs. 2 (nicht für den Militärischen Dienst), § 8 Z 2, § 10 in der Fassung der Z 12, § 12 Abs. 1a, § 15 Abs. 4, § 30 Abs. 1 erster Satz und § 35 Abs. 1a mit 1. Jänner 2008,
   - c) § 7 Abs. 2 für den Militärischen Dienst mit 1. Jänner 2009,
-  - d) § 5 Abs. 2 in der Fassung der Z 9 und § 10 in der Fassung der Z 13 mit 1. Jänner 2010.
+  - d) § 5 Abs. 2 in der Fassung der Z 9 und § 10 in der Fassung der Z 13 mit 1. Jänner 2010,
+- 28. in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 § 1 Abs. 2, § 3 Z 3, 4, 8, 13, § 5 Abs. 2, 8, § 7 Abs. 7, 8, § 10 Abs. 1 Z 2, § 12 Abs. 1a, § 12 Abs. 5, § 18 Abs. 5, 6, § 20 Abs. 1, § 23 Abs. 1, 2, 3, § 25 Z 5, § 26 Abs. 2, § 27 Abs. 1, 2, § 29 Abs. 4, § 34 Abs. 4a, § 64 Z 3, § 72 Abs. 1, § 74 Abs. 1 und 2, § 79 Abs. 3, § 83 Abs. 3, die Bezeichnungen der Unterabschnitte F und G des Abschnitts VII sowie der Entfall des § 64 Z 4, § 83 Abs. 3 Z 3, Abs. 6 mit 1. Jänner 2010.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
 - 2. ist die Verpflichtung zur Ausschreibung in der Wiener Zeitung, die im § 21 Abs. 1 in der bis zum Ablauf des 31. August 1991 geltenden Fassung enthalten ist, bereits im Juli 1991 nicht mehr anzuwenden.
 (5) § 3 Z 5 lit. a tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 (6) Für am 1. Jänner 2008 anhängige Verfahren sind auf die Zusammensetzung der Kommissionen § 7 Abs. 2 und § 30 Abs. 1, jeweils in der bis zum Ablauf des 31. Dezember 2007 geltenden Fassung, anzuwenden. Zur Herstellung der ab 1. Jänner 2008 geltenden Zusammensetzung gemäß § 7 Abs. 1 Z 2 in Verbindung mit Abs. 2 und § 29 in Verbindung mit § 30 Abs. 1 sind die Kommissionsmitglieder und Ersatzmitglieder bei Bedarf entsprechend neu zu bestellen. Für den Militärischen Dienst gelten diese Regelungen jeweils um ein Jahr später.
+(7) In der bis zum Ablauf des 31. Dezember 2009 geltenden Fassung sind anzuwenden:
+- 1. § 72 auf die Aufnahme von Personen, mit welchen bis zum 31. Dezember 2009 ein Ausbildungsverhältnis als Verwaltungspraktikantin oder Verwaltungspraktikant nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 begründet wurde;
+- 2. § 74 auf Personen, die bis zum 31. Dezember 2009 als Ersatzkraft aufgenommen wurden;
+- 3. § 79 Abs. 3 auf Personen, die bis zum 31. Dezember 2009 als Bedienstete nach § 25 Z 1 bis 3 aufgenommen wurden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
