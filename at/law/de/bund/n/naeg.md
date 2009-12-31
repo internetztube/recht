@@ -119,13 +119,12 @@ language_status: "official"
 (3) Zwischenstaatliche Übereinkommen auf dem Gebiet des Namensrechts werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12065062","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+<!-- {"label":"§ 11","id":"NOR40113324","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§11. (1) Dieses Bundesgesetz tritt am 1.Juli 1988 in Kraft.
-(2) Ferner treten in Kraft:
-der §1 Abs.1, die §§2, 3 Abs.1 Z3 bis 8 und Abs.2, die §§4 bis 6, 8, 9, 10 Abs.2a, die §§11 und 12 in der Fassung des Bundesgesetzes BGBl. Nr.25/1995 mit 1.Mai 1995.
-(3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit diesem Bundesgesetz in Kraft.
-(4) Verordnungen zur Durchführung des Bundesgesetzes BGBl. Nr.25/1995 können von dem der Kundmachung des genannten Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit 1.Mai 1995 in Kraft.
+§ 11. (1) Dieses Bundesgesetz tritt am 1. Juli 1988 in Kraft.
+(2) Ferner treten in Kraft:der § 1 Abs. 1, die §§ 2, 3 Abs. 1 Z 3 bis 8 und Abs. 2, die §§ 4 bis 6, 8, 9, 10 Abs. 2a, die §§ 11 und 12 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1995 mit 1. Mai 1995.
+(2a) Die §§ 2 Abs. 1 Z 7a, 3 Abs. 2 Z 1 lit. c sowie 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.(3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit diesem Bundesgesetz in Kraft.
+(4) Verordnungen zur Durchführung des Bundesgesetzes BGBl. Nr. 25/1995 können von dem der Kundmachung des genannten Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit 1. Mai 1995 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12065063","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
@@ -134,3 +133,14 @@ der §1 Abs.1, die §§2, 3 Abs.1 Z3 bis 8 und Abs.2, die §§4 bis 6, 8, 9, 10 
 - 1. hinsichtlich der §§ 5, 9 Z 2 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 2. hinsichtlich des § 6, soweit er die Befreiung von den Verwaltungsabgaben des Bundes betrifft, die Bundesregierung, im übrigen der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Inneres;
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Inneres.
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113326","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 2, 3 und 9a, BGBl. Nr. 195/1988)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
