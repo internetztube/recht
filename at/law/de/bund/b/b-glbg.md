@@ -139,6 +139,7 @@ language_status: "official"
 (2) Von jeder Interessensvertretung soll bei der Nominierung von Mitgliedern derartiger Kommissionen und ihrer Senate auf dieses zahlenmäßige Verhältnis gemäß Abs.1 Bedacht genommen werden.
 (3) Abs.1 und 2 sind nur auf die Neubestellung von Kommissions- und Senatsmitgliedern anzuwenden.
 (4) Abs.1 und 2 gelten nicht für Kommissionen und ihre Senate, deren Zuständigkeitsbereich sich auf zwei oder mehrere Ressorts erstreckt.
+(5) Abweichend von Abs.1 und 2 ist bei der Erstattung von Besetzungsvorschlägen für Richterplanstellen nach §32 des Richter- und Staatsanwaltschaftdienstgesetzes (RStDG), BGBl.I Nr.305/1961, §32b RStDG anzuwenden. Dies gilt auch bei der Erstattung von Vorschlägen für Staatsanwaltschaftsplanstellen nach §180 RStDG mit der Maßgabe, dass anstelle des Personalsenates die Personalkommission tritt.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40100111","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
@@ -392,7 +393,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 <!-- {"label":"§ 20a","id":"NOR40115748","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Beweislast**
-§20a. Insoweit sich eine betroffene Person vor Gericht auf einen Diskriminierungstatbestand im Sinne der §§4, 8, 8a, 13 Abs.1 oder 16 beruft, hat sie diesen glaubhaft zu machen. Der oder dem Beklagten obliegt es bei Berufung auf §4 oder §13 Abs.1 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes von der oder dem Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§4a Abs.2, 13a Abs.2 oder 13b vorliegt. Bei Berufung auf §8, §8a oder §16 obliegt es der oder dem Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von der oder dem Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+§ 20a. Insoweit sich eine betroffene Person vor Gericht auf einen Diskriminierungstatbestand im Sinne der §§ 4, 8, 8a, 13 Abs. 1 oder 16 beruft, hat sie diesen glaubhaft zu machen. Der oder dem Beklagten obliegt es bei Berufung auf § 4 oder § 13 Abs. 1 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes von der oder dem Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§ 4a Abs. 3, 13a Abs. 2 oder 13b vorliegt. Bei Berufung auf § 8, § 8a oder § 16 obliegt es der oder dem Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von der oder dem Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR40052849","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -515,6 +516,9 @@ behauptet,
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
 (4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
 (5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+(5a) Die Bundesregierung hat ein Mitglied der Kommission abzuberufen, wenn es
+- 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
+- 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 (6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
@@ -824,6 +828,8 @@ tritt.
 (17) In der Fassung des Bundesgesetzes BGBl.I Nr.97/2008 treten in Kraft:
 - 1. Die die §§10a, 12, 16b, 19a und 45a betreffenden Zeilen des Inhaltsverzeichnisses, §8 Abs.2, §8a Abs.2, §10 Abs.1 (nicht für den Militärischen Dienst), §10a samt Überschrift, §12 samt Überschrift, §16 Abs.2, §16b samt Überschrift, §18c, §19a samt Überschrift, §20 Abs.1 bis 3, §22 Abs.4 und 5, §22b Abs.3, §23a Abs.1, 4 und 9, §24 Abs.4a und 6, §25 Abs.4 und 5, §30 Abs.2, §32 Abs.4, §36 Abs.1 und §45a mit 1.September 2008,
 - 2. §10 Abs.1 für den Militärischen Dienst mit 1.September 2009.
+(18) §1 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.135/2009 tritt mit 1.Jänner2010 in Kraft.
+(19) §4a, §10Abs.1 und 2, §11 Abs.2, §11a Abs.2 ersterSatz, §11b Abs.1, §11c, §18c Abs.1, §20, §21, §23a Abs.5 2.Satz, §24 Abs.5, §27Abs.3, §37, §38 Abs.1 und §41 Abs.3 in der Fassung des Bundesgesetzes BGBl.INr. 153/2009 treten mit 1.Jänner2010 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
