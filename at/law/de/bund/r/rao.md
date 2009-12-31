@@ -888,10 +888,29 @@ Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40114113","since":"2009-12-31"} -->
 
-**Artikel X**
-**Justizverwaltungsmaßnahmen**
-**(Anm.: aus BGBl. I Nr. 76/2002, zu § 59, RGBl. Nr. 96/1868)**
-Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+**Artikel 10**
+**Vollziehungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 1 – 1b, 5a, 8a, 8b, 10a, 21c, 22 – 29, 33, 35 – 37, 39, 41, 44, 48 – 50, 52 und 53, RGBl. Nr. 96/1868)**
+§ 1. Soweit auf Grund dieses Bundesgesetzes Verordnungen (Richtlinien, Satzungen und Ordnungen) des Österreichischen Rechtsanwaltskammertags oder der zuständigen Rechtsanwaltskammer sowie der Österreichischen Notariatskammer, des zuständigen Notariatskollegiums oder der zuständigen Notariatskammer neu zu erlassen oder zu ändern sind, können diese bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
+§ 2. Soweit die Plenarversammlung der zuständigen Rechtsanwaltskammer zwischen der Kundmachung und dem Inkrafttreten dieses Bundesgesetzes nicht zusammentritt, können Richtlinien nach § 27 Abs. 1 lit. g RAO in der Fassung dieses Bundesgesetzes ausnahmsweise auch durch den Ausschuss der Rechtsanwaltskammer beschlossen werden. Diesfalls hat spätestens in der ersten Plenarversammlung nach dem Inkrafttreten dieses Bundesgesetzes eine Beschlussfassung der Plenarversammlung nach § 27 Abs. 1 lit. g RAO in der Fassung dieses Bundesgesetzes mit der Wirkung zu erfolgen, dass damit gleichzeitig der Beschluss des Ausschusses außer Kraft tritt.
+
+## Art. 11 § 3
+<!-- {"label":"Art. 11 § 3","id":"NOR40114114","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 24, 24a, 25, 26 und 39, RGBl. Nr. 96/1868)**
+§ 3. §§ 24, 24a, 24b, 25 Abs. 1 und 4, 26 Abs. 1a und 39 RAO (Art. 1) und §§ 7 Abs. 1, 9 Abs. 2, 59 Abs. 2 und 62 Abs. 1 DSt (Art. 5) sind anzuwenden, wenn die darin vorgesehenen Wahlen nach dem 31. Dezember 2009 durchgeführt werden; die Amtsdauer der vor dem Inkrafttreten dieses Bundesgesetzes gewählten Organe bleibt unberührt. Wahlen zu Mitgliedern des Ausschusses aus dem Kreis der Rechtsanwaltsanwärter (§ 24 Abs. 1 Z 3 RAO) und zu Mitgliedern des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter (§ 7 Abs. 1 DSt) sind spätestens in der ersten Plenarversammlung nach dem Inkrafttreten dieses Bundesgesetzes durchzuführen.
+
+## Art. 11 § 4
+<!-- {"label":"Art. 11 § 4","id":"NOR40114115","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den § 27, RGBl. Nr. 96/1868)**
+§ 4. § 27 Abs. 2 RAO (Art. 1) ist mit der Maßgabe anzuwenden, dass eine Festsetzung von Beiträgen der Kammermitglieder aus dem Kreis der Rechtsanwaltsanwärter nach § 27 Abs. 1 lit. d RAO erst für die Zeit nach dem 31. Dezember 2010 zu erfolgen hat.
+
+## Art. 11 § 15
+<!-- {"label":"Art. 11 § 15","id":"NOR40115359","since":"2009-12-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 1 – 1b, 5a, 8a, 8b, 10a, 21c, 22 – 29, 33, 35 – 37, 39, 41, 44, 48 – 50, 52 und 53, RGBl. Nr. 96/1868)**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 13 § 9
 <!-- {"label":"Art. 13 § 9","id":"NOR40072094","since":"2005-12-31"} -->
