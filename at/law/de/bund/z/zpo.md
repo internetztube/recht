@@ -4670,6 +4670,16 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 **Arbeitsrechtssachen**
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 7 sinngemäß.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40114602","since":"2009-12-31"} -->
+
+**Artikel 5**
+**Schlussbestimmungen, Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 137/2009, zu RGBl. Nr. 113/1895)**
+- 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+- 2. Art. 2 (Änderung der Zivilprozessordnung) tritt mit 1. Juli 2010 in Kraft.
+- 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
+
 ## Art. 5 § 2
 <!-- {"label":"Art. 5 § 2","id":"NOR12160249","since":"1987-01-01"} -->
 
