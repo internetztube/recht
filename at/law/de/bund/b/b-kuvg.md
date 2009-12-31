@@ -2623,11 +2623,10 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (3) Der Ausschluss nach § 56 Abs. 10 aufgrund eines Pensionsbezuges gilt nicht für Personen, die am 31. Juli 2009 als Angehörige anspruchsberechtigt sind, solange sich der maßgebliche Sachverhalt nicht ändert.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40106827","since":"2009-07-16","amended_by":"BGBl. I Nr. 61/2009"} -->
+<!-- {"label":"§ 222","id":"NOR40114680","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Schlussbestimmungen zu Art. II des Bundesgesetzes BGBl. I Nr. 61/2009**
-§ 222. (1) § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2009 tritt mit 14. Juli 2009 in Kraft.
-(2) Für Mitglieder des Europäischen Parlaments im Sinne des § 23 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, gilt § 24 in der bis zum Ablauf des 13. Juli 2009 geltenden Fassung.
+**Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 135/2009**
+§ 222. Die §§ 41, 45 Abs. 4, 50 Abs. 1, 56 Abs. 2 Z 1, 56 Abs. 6 sowie 6a, 6b und 7, 111 Abs. 4, 114 und 114a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
@@ -2676,3 +2675,14 @@ Von den im Kalenderjahr 1968 fällig werdenden Sonderzahlungen (§ 21 des Beamte
 (13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40114681","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 41, 45, 50, 56, 111, 114 und 114a, BGBl. Nr. 200/1967)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
