@@ -2628,6 +2628,13 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 135/2009**
 § 222. Die §§ 41, 45 Abs. 4, 50 Abs. 1, 56 Abs. 2 Z 1, 56 Abs. 6 sowie 6a, 6b und 7, 111 Abs. 4, 114 und 114a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
+## § 223
+<!-- {"label":"§ 223","id":"NOR40114686","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 147/2009**
+§ 223. (1) Die §§ 68 Abs. 2, 152 Abs. 1 und 4 sowie 155 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
+(2) § 53a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt rückwirkend mit 1. August 2009 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
