@@ -315,7 +315,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40105182","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40112835","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -330,6 +330,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 - 3. § 9a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 tritt mit 1. Jänner 2006 in Kraft.
 (9) § 15d in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 tritt mit 1. November 2008 in Kraft.
 (10) Die §§ 2 Z 9 und 10, 6a samt Überschrift und 10 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2009 treten mit 1. Juni 2009 in Kraft. § 6a ist auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die nach dem 31. Mai 2009 begangen wurden.
+(11) § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096414","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
@@ -354,3 +355,14 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (Anm.: Abs. 1 bis 8 betreffen andere Rechtsvorschriften)
 (9) Über Ansuchen um Gewährung von Hilfeleistungen gemäß § 2 des Verbrechensopfergesetzes, die am 31. Dezember 1991 anhängig sind, entscheidet ab 1. Jänner 1992 das örtlich zuständige Bundesamt für Soziales und Behindertenwesen. Gleiches gilt für bereits bewilligte Hilfeleistungen.
 (Anm.: Abs. 10 bis 11 betreffen andere Rechtsvorschriften)
+
+## Art. 79
+<!-- {"label":"Art. 79","id":"NOR40113047","since":"2009-12-31"} -->
+
+**7. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Artikel 79**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: Zu § 15a, BGBl. Nr. 288/1972)**
+(1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
