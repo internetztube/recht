@@ -469,20 +469,20 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40064427","since":"2005-06-10","amended_by":"BGBl. I Nr. 39/2005"} -->
+<!-- {"label":"§ 38","id":"NOR40115339","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
 (2) Berechnungsbasis der Nettohandelsspannen (ohne Umsatzsteuer) ist der Kleinverkaufspreis der gelieferten Tabakerzeugnisse abzüglich der Tabaksteuer und der Umsatzsteuer (Nettopreis). Die Berechnung der Handelsspannen hat je Liefereinheit zu erfolgen.
 (3) Die Handelsspanne für Inhaber von Tabakfachgeschäften beträgt für
-- 1. Zigaretten 52,7%,
+- 1. Zigaretten 53%,
 - 2. Zigarren 45%,
 - 3. Feinschnitt 55%,
 - 4. Pfeifentabak 50%,
 - 5. andere Tabakerzeugnisse 37%
 des Nettopreises.
 (4) Die Handelsspanne für Inhaber von Tabakverkaufsstellen beträgt für
-- 1. Zigaretten 28,6%,
+- 1. Zigaretten 28,75%,
 - 2. Zigarren 27%,
 - 3. Feinschnitt 33%,
 - 4. Pfeifentabak 30%,
