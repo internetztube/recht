@@ -20,9 +20,9 @@ language_status: "official"
 § 1. Die Bestimmungen dieses Bundesgesetzes gelten in Angelegenheiten der von den Abgabenbehörden des Bundes zu erhebenden Abgaben im Sinne des § 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, sind die Bestimmungen der Bundesabgabenordnung auch im Vollstreckungsverfahren anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12042238","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+<!-- {"label":"§ 2","id":"NOR40104701","since":"2010-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-§ 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten nach Maßgabe des Abs. 2 sinngemäß auch in Angelegenheiten der von den Abgabenbehörden der Länder, der Gemeindeverbände und der Gemeinden zu erhebenden öffentlichen Abgaben, Beiträge und Nebenansprüche. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, sind die landesgesetzlichen Abgabenverfahrensvorschriften auch im Vollstreckungsverfahren anzuwenden.
+§ 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten nach Maßgabe des Abs. 2 sinngemäß auch in Angelegenheiten der von den Abgabenbehörden der Länder, der Gemeindeverbände und der Gemeinden zu erhebenden öffentlichen Abgaben, Beiträge und Nebenansprüche. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, sind die Bestimmungen der Bundesabgabenordnung auch im Vollstreckungsverfahren anzuwenden.
 (2) Im Verfahren nach diesem Bundesgesetz bei den im Abs. 1 genannten Behörden gelten nachstehende Abweichungen:
 - a) Betreibender Gläubiger ist die abgabenberechtigte Körperschaft.
 - b) Vollstreckungsbehörde ist die nach den besonderen Vorschriften mit der Vollstreckung betraute Behörde. Sie kann die Bezirksverwaltungsbehörde um die Durchführung der Vollstreckung ersuchen.
@@ -214,7 +214,7 @@ language_status: "official"
 (2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40093331","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40115170","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Gebühren und Auslagenersätze.**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
@@ -315,7 +315,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 36. Hat die Republik Österreich eine bewegliche körperliche Sache des Abgabenschuldners in ihrer Gewahrsame, an der ihr ein Pfandrecht oder ein Zurückbehaltungsrecht für die zu vollstreckende Abgabenforderung zusteht, so kann der Abgabenschuldner, soweit diese Forderung durch die Sache gedeckt ist, beim Finanzamt die Einschränkung der Pfändung auf diese Sache beantragen. Besteht das Pfand- oder Zurückbehaltungsrecht zugleich für eine andere Forderung, so ist dem Antrag nur stattzugeben, wenn auch diese Forderung durch die Sache gedeckt ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12042273","since":"1950-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40115171","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Verkauf.**
 §37. (1) Die gepfändeten Sachen sind zu verkaufen.
@@ -323,7 +323,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (3) Wird der Verkauf zugunsten weiterer vollstreckbarer Abgaben in Ansehung der gleichen Sachen angeordnet, so wird das Verkaufsverfahren für diese so geführt, wie wenn es zu ihren Gunsten eingeleitet worden wäre.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12055181","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
+<!-- {"label":"§ 38","id":"NOR40115172","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 § 38. (1) Gepfändete Wertpapiere, welche einen Börsenpreis haben, sind durch Vermittlung eines Handelsmaklers mit möglichster Bedachtnahme auf den jeweiligen Börsenpreis aus freier Hand zu verkaufen.
 (2) Andere Gegenstände, die an dem Orte, wo sie sich befinden, einen Börsen- oder Marktpreis haben, sind mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis durch die Vermittlung eines Handelsmaklers oder in Ermanglung eines solchen durch einen zu Versteigerungen befugten Beamten oder durch den Vollstrecker aus freier Hand zu verkaufen.
@@ -334,7 +334,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (7) Die Bestimmung des § 367 a. b. G. B. über den Eigentumserwerb an Sachen, die in einer öffentlichen Versteigerung zur Veräußerung gegebracht wurden, gilt auch in Ansehung des durch einen Handelsmakler, durch einen zu Versteigerungen befugten Beamten oder durch den Vollstrecker aus freier Hand vorgenommenen Verkaufes sowie in Ansehung der Übertragung des Eigentums.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12042275","since":"1950-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40115173","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §39. (1) Alle übrigen gepfändeten Gegenstände sind, sofern sie dem Verkaufe überhaupt unterliegen, öffentlich zu versteigern.
 (2) Auch Gegenstände, deren Verkauf aus freier Hand gemäß §38 angeordnet wurde, sind im Wege öffentlicher Versteigerung zu verkaufen, wenn sie innerhalb drei Wochen nach Erteilung des Verkaufsauftrages aus freier Hand nicht verkauft werden.
@@ -352,19 +352,19 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 41. Zwischen der Pfändung und Versteigerung muß eine Frist von mindestens drei Wochen liegen. Vor Ablauf dieser Frist darf nur dann zum Verkaufe geschritten werden, wenn Sachen gepfändet wurden, die ihrer Beschaffenheit nach bei längerer Aufbewahrung dem Verderben unterliegen, wenn die gepfändeten Sachen bei Aufschub des Verkaufes beträchtlich an Wert verlieren würden, oder wenn die längere Aufbewahrung des Pfandstückes unverhältnismäßige Kosten verursachen würde.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12042278","since":"1950-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40115174","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §42. (1) Den Versteigerungstermin bestimmt, sofern nicht das Finanzamt etwas anderes verfügt, der Vollstrecker. Die Bekanntmachung der Versteigerung hat mittels Ediktes zu geschehen. Im Edikt sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können.
 (2) Von der Anberaumung des Versteigerungstermins ist der Abgabenschuldner durch Zustellung einer Ausfertigung des Ediktes zu verständigen. Die Verständigung kann unterbleiben, soweit dem Abgabenschuldner der Versteigerungstermin bereits bei der Vornahme der Pfändung bekanntgegeben wurde; die Kenntnisnahme ist zu bestätigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12042279","since":"1950-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40115175","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §43. (1) Die Versteigerung erfolgt an dem Orte, an welchem sich die gepfändeten Sachen befinden, wenn nicht das Finanzamt von Amts wegen oder auf Antrag des Abgabenschuldners anordnet, daß die Gegenstände an einen anderen Ort zur Versteigerung versendet werden. Letzteres ist namentlich bei Gegenständen von großem Werte, bei Gold- und Silbersachen oder anderen Kostbarkeiten, bei Kunstobjekten, Sammlungen, u. dgl. zulässig.
 (2) Durch Verordnung können besondere Einrichtungen behufs Vornahme von Versteigerungen in öffentlichen Versteigerungsanstalten getroffen werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12042280","since":"1950-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40115176","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §44. (1) Die Versteigerung wird durch den Vollstrecker vollzogen. Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
 (2) Kostbarkeiten, Warenlager und andere Gegenstände, deren Schätzung bei der Versteigerung selbst untunlich ist, hat der Vollstrecker schon vor der Versteigerung durch einen Sachverständigen abschätzen zu lassen.
@@ -372,7 +372,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (4) Die Person des Sachverständigen wird vom Finanzamt bestimmt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12042281","since":"1950-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40115177","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §45. (1) Bei der Versteigerung sind die Pfandstücke einzeln oder, wenn größere Mengen gleichartiger Gegenstände zum Verkaufe gelangen, auch partienweise unter Angabe des Schätzungswertes (Ausrufspreis) auszubieten.
 (2) Die Zuziehung eines Ausrufers kann unterbleiben.
@@ -382,13 +382,13 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (6) Der Vollstrecker, der die Versteigerung leitet, hat den Ausrufspreis und bei Gold- und Silbersachen überdies den Metallwert bekanntzugeben.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12042282","since":"1950-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40115178","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §46. (1) Der Abgabenschuldner ist vom Bieten im eigenen und im fremden Namen ausgeschlossen. Vertreter des Abgabenschuldners sind zum Bieten nicht zugelassen. Gleiches gilt von dem den Termin leitenden Vollstrecker.
 (2) Jeder Bieter, dessen Anbot zugelassen wurde, bleibt an dasselbe gebunden, bis ein höheres Anbot abgegeben wird. Durch Einstellung des Verfahrens wird der Bieter von seiner Verpflichtung frei.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12042283","since":"1950-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40115179","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §47. (1) Die Versteigerung beginnt mit dem Aufruf der Sache. Hierauf wird zum Bieten aufgefordert.
 (2) Die Aufforderung zum Bieten darf erst nach Ablauf einer halben Stunde seit der als Beginn des Termines festgesetzten Zeit erfolgen.
@@ -396,7 +396,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (4) Der den Termin leitende Vollstrecker hat das letzte Anbot noch einmal vernehmlich bekannt zu machen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12042284","since":"1950-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40115180","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 § 48. (1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird.
 (2) Die zu versteigernden Gegenstände werden nur gegen Barzahlung verkauft und müssen vom Meistbietenden sofort übernommen werden. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
@@ -404,7 +404,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (4) Der Schluß der Versteigerung ist zu verkünden. Die Versteigerung wird auch geschlossen, sobald der erzielte Erlös zur Befriedigung hinreicht.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12042285","since":"1950-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40115181","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 §49. Über den Versteigerungstermin ist ein Protokoll aufzunehmen; es hat insbesondere den Namen des Vollstreckers sowie die Zeit des Beginnes des Termines, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung zu enthalten. Außerdem sind nebst den Ausrufspreisen die erzielten Meistbote und die Käufer anzugeben.
 
@@ -418,7 +418,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (5) Das Finanzamt kann auf Antrag oder von Amts wegen verfügen, daß Pfandgegenstände geringeren Wertes ohne vorausgegangene besondere Bekanntmachung ihrer Versteigerung bei einer gegen einen anderen Abgabenschuldner anberaumten und bekanntgemachten Versteigerung versteigert werden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12042287","since":"1950-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40115182","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Verwendung des Verkaufserlöses.**
 §51. (1) Aus dem bei der Versteigerung erzielten Erlöse, einschließlich der gemäß §40 oder §50 verfallenen Sicherheit, hat der Vollstrecker den nach Abzug der Versteigerungs- und Schätzungskosten erübrigenden Betrag dem Finanzamt zu übergeben.
@@ -515,7 +515,7 @@ Anm. 1: Die Novellierungsanweisung des Z 14 erster Halbsatz, BGBl. Nr. 457/1992 
 (4) Die Verpfändung einer Forderung steht der Begründung eines finanzbehördlichen Pfandrechtes nicht entgegen. Die Abs. 2 und 3 über die Rangordnung der Pfandrechte sind sinngemäß anzuwenden. Bei einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erfasst das vertragliche Pfandrecht nur die Bezüge, die fällig werden, sobald der Anspruch gerichtlich geltend gemacht oder ein Anspruch auf Verwertung besteht und die gerichtliche Geltendmachung bzw. der Verwertungsanspruch dem Drittschuldner angezeigt wurde. Der Drittschuldner hat Zahlungen auf Grund des vertraglichen Pfandrechts erst vorzunehmen, sobald dessen Gläubiger einen Anspruch auf Verwertung hat und dies dem Drittschuldner angezeigt wurde. Die Bestimmungen des § 72 gelten sinngemäß.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12051716","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
+<!-- {"label":"§ 70","id":"NOR40115183","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 § 70. (1) Das Finanzamt kann dem Drittschuldner auftragen, sich binnen vier Wochen darüber zu erklären
 - 1. ob und inwieweit er die gepfändete Forderung als begründet anerkenne und Zahlung zu leisten bereit sei;
@@ -581,7 +581,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (4) § 72 gilt auch in bezug auf Ansprüche auf Herausgabe und Leistung beweglicher körperlicher Sachen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12042312","since":"1950-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40115184","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 **Ausschluß von Rechtsmitteln.**
 § 77. (1) Ein Rechtsmittel ist unstatthaft gegen Bescheide, welche
