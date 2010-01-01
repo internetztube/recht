@@ -13,17 +13,17 @@ language_status: "official"
 # Ausschreibungsgesetz 1989
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40061685","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40115477","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Abschnitt I
-Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplätze
-§1. (1) Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern (Inländern) offen.
-(2) Den im Abs.1 genannten Inländern sind die Staatsangehörigen eines Landes gleichzuhalten, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern.
-(3) Abs.2 gilt nicht für Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann. Solche Verwendungen sind insbesondere jene, die
+**Abschnitt I**
+**Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplätze**
+§ 1. (1) Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern (Inländern) offen.
+(2) Den im Abs. 1 genannten Inländerinnen und Inländern sind die Staatsangehörigen eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgerinnen und Staatsbürgern (Inländerinnen und Inländern), sowie als Flüchtlinge anerkannte Personen und Personen mit subsidiärem Schutzstatus nach der Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304/2004 S. 12, gleichzuhalten.
+(3) Abs. 2 gilt nicht für Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann. Solche Verwendungen sind insbesondere jene, die
 - 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
 - 2. die Wahrnehmung allgemeiner Belange des Staates
 beinhalten.
-(4) Den in diesem Bundesgesetz angeführten Arbeitsplätzen, bei denen auf die für Beamte geltenden Bewertungs- und Zuordnungsbestimmungen des BDG1979 abgestellt wird, sind Arbeitsplätze von Vertragsbediensteten gleichzuhalten.
+(4) Den in diesem Bundesgesetz angeführten Arbeitsplätzen, bei denen auf die für Beamte geltenden Bewertungs- und Zuordnungsbestimmungen des BDG 1979 abgestellt wird, sind Arbeitsplätze von Vertragsbediensteten gleichzuhalten.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12113957","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -42,21 +42,21 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40089054","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40115478","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Leitung von nachgeordneten Dienststellen**
-§3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
+§ 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes: Österreichisches Staatsarchiv,
 - 2. im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten: Kulturforen,
-- 3. im Bereich des Bundesministeriums für Wirtschaft und Arbeit:
+- 3. im Bereich des Bundesministeriums für Wirtschaft, Familie und Jugend:
   - a) Bundesamt für Eich- und Vermessungswesen,
-  - b) Burghauptmannschaft,
-  - c) Arbeitsinspektorate,
-- 4. im Bereich des Bundesministeriums für Soziales und Konsumentenschutz:
+  - b) Burghauptmannschaft Österreich,
+- 4. im Bereich des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz:
   - a) Bundessozialamt,
   - b) Landesstellen des Bundessozialamtes,
+  - c) Arbeitsinspektorate,
 - 5. im Bereich des Bundesministeriums für Finanzen:
-  - a) (Anm.: aufgehoben durch BGBl.I Nr.89/2006)
+  - a) (Anm.: aufgehoben durch BGBl. I Nr. 89/2006)
   - b) Finanzprokuratur,
   - c) Unabhängiger Finanzsenat,
 - 6. im Bereich des Bundesministeriums für Inneres:
@@ -66,9 +66,9 @@ beinhalten.
   - d) Bildungszentrum Traiskirchen,
   - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
-  - a) Vollzugsdirektion nach §12 des Strafvollzugsgesetzes,
+  - a) Vollzugsdirektion nach § 12 des Strafvollzugsgesetzes,
   - b) Justizanstalten;
-- 8. im Bereich des Bundesministeriums für Landesverteidigung:
+- 8. im Bereich des Bundesministeriums für Landesverteidigung und Sport:
   - a) Streitkräfteführungskommando,
   - b) Kommando Einsatzunterstützung,
   - c) Brigadekommanden,
@@ -85,7 +85,7 @@ beinhalten.
   - a) Österreichisches Patentamt,
   - b) Bundesanstalt für Verkehr,
 - 13. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des §82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40078376","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -108,14 +108,14 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40093852","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40115479","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Abschnitt III
-Ausschreibung und Bewerbung
-Ausschreibung
+**Abschnitt III**
+**Ausschreibung und Bewerbung**
+**Ausschreibung**
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
 (1a) Abweichend von Abs. 1 erster Satz sind Funktionen nach § 3 Z 7 lit. b vom Leiter der nachgeordneten Dienstbehörde auszuschreiben.
-(2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. In der Ausschreibung ist anzuführen, mit welcher Gewichtung die besonderen Kenntnisse und Fähigkeiten bei der Beurteilung der Eignung jeweils berücksichtigt werden. Im Bundesministerium für europäische und internationale Angelegenheiten ist zusätzlich anzuführen, dass bei Beurteilung der Eignung (§ 10) neben den besonderen Kenntnissen und Fähigkeiten die in § 15 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes (Statut), BGBl. I Nr. 129/1999, normierten Prinzipien der Mobilität und der Rotation zu berücksichtigen sind. Die Ausschreibung hat darüber hinaus über die Aufgaben der Inhaberin oder des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluss zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländerinnen und Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
+(2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. In der Ausschreibung ist anzuführen, mit welcher Gewichtung die besonderen Kenntnisse und Fähigkeiten bei der Beurteilung der Eignung jeweils berücksichtigt werden; dabei kann eine systematische Zusammenfassung von einzelnen Kompetenzen zu Kompetenzbereichen erfolgen. Im Bundesministerium für europäische und internationale Angelegenheiten ist zusätzlich anzuführen, dass bei Beurteilung der Eignung (§ 10) neben den besonderen Kenntnissen und Fähigkeiten die in § 15 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes (Statut), BGBl. I Nr. 129/1999, normierten Prinzipien der Mobilität und der Rotation zu berücksichtigen sind. Die Ausschreibung hat darüber hinaus über die Aufgaben der Inhaberin oder des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluss zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländerinnen und Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (2a) Für Bewerbungen um Funktionen oder Arbeitsplätze der Funktionsgruppe 5 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe hat die Ausschreibung den Hinweis zu enthalten, daß auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika im Gesamtausmaß von mindestens sechs Monaten in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll (zB in Wirtschaftsunternehmen), erwünscht sind. Als qualifizierte Tätigkeiten oder Praktika kommen auch solche bei einer Einrichtung der Europäischen Gemeinschaften oder bei einer sonstigen zwischenstaatlichen Einrichtung in Betracht.
 (2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
@@ -123,7 +123,7 @@ Ausschreibung
 (5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung” aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
 (6) Abweichend von den Abs. 4 und 5 sind in Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, jene Arbeitsplätze, die den im § 4 Abs. 1 Z 1 umschriebenen und gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätzen zugeordnet sind, nur behördenintern auf geeignete Weise auszuschreiben.
 (7) Die im § 4 Abs. 1 Z 2 genannten und die diesen nach § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
-(8) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
+(8) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf. Als Tag der Bewerbung gilt der Tag, an dem die Bewerbung (schriftlich, Telefax, E-Mail) bei der in der Ausschreibung genannten Stelle einlangt. Für das fristgerechte Einlangen gilt § 33 Abs. 1 und 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12113961","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -134,22 +134,26 @@ Ausschreibung
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40103869","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40115480","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
 **Gemeinsame Bestimmungen**
-§7. (1) Bei den für die Ausschreibung zuständigen Stellen (§5 Abs.1 und Abs.1a) sind Begutachtungskommissionen, und zwar
-- 1. für Ausschreibungen gemäß den §§2 und 3 Begutachtungskommissionen im Einzelfall und
-- 2. für Ausschreibungen gemäß §4 ständige Begutachtungskommissionen,
+§ 7. (1) Bei den für die Ausschreibung zuständigen Stellen (§ 5 Abs. 1 und Abs. 1a) sind Begutachtungskommissionen, und zwar
+- 1. für Ausschreibungen gemäß den §§ 2 und 3 Begutachtungskommissionen im Einzelfall und
+- 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
 einzurichten.
-(1a) Für Ausschreibungen gemäß §2 Abs.1 Z3 ist im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten die gemäß Abs.1 Z2 eingerichtete ständige Begutachtungskommission zuständig.
+(1a) Für Ausschreibungen gemäß § 2 Abs. 1 Z 3 ist im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten die gemäß Abs. 1 Z 2 eingerichtete ständige Begutachtungskommission zuständig.
 (2) Die Begutachtungskommissionen haben aus vier Mitgliedern zu bestehen. Die Leiterin/der Leiter der zuständigen Zentralstelle hat ein weibliches und ein männliches Mitglied zu bestellen. Die Gewerkschaft Öffentlicher Dienst und der zuständige Zentralausschuss haben je ein Mitglied zu entsenden.
-(2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs.2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
+(2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs. 2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
 (3) Jeder Bundesbedienstete hat einer Bestellung zum Mitglied einer Begutachtungskommission Folge zu leisten.
 (4) Der Leiter der zuständigen Zentralstelle hat eines der von ihm bestellten Mitglieder mit dem Vorsitz der Begutachtungskommission zu betrauen.
 (5) Bedienstete, die außer Dienst gestellt wurden, und Bedienstete, gegen die ein Disziplinarverfahren eingeleitet wurde, dürfen einer Begutachtungskommission nicht angehören.
 (6) Die Mitglieder der Begutachtungskommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
+(7) Die Leiterin oder der Leiter der Zentralstelle hat ein Mitglied einer Begutachtungskommission abzuberufen, wenn es
+- 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
+- 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
+(8) Die Leiterin oder der Leiter der Zentralstelle hat das Recht, sich über alle Gegenstände der Geschäftsführung einer im Bereich ihres oder seines Ressorts eingerichteten Begutachtungskommission zu unterrichten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40089058","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -176,12 +180,12 @@ einzurichten.
 (4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht auf Grund der bisher erbrachten Leistungen festzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40093854","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40115481","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Gutachten
+**Gutachten**
 § 10. (1) Die Begutachtungskommission hat nach den erforderlichen Erhebungen und unter Berücksichtigung ihrer Ergebnisse der ausschreibenden Stelle ein begründetes Gutachten zu erstatten. Das Gutachten hat zu enthalten:
 - 1. die Angabe, welche der Bewerberinnen und Bewerber als nicht geeignet und welche Bewerberinnen und Bewerber als geeignet anzusehen sind und
-- 2. welche von den geeigneten Bewerberinnen und Bewerbern bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten und der gemäß § 5 Abs. 2 zu berücksichtigenden Prinzipien der Mobilität und Rotation in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind.
+- 2. welche von den geeigneten Bewerberinnen und Bewerbern bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten und die gemäß § 5 Abs. 2 bei Ausschreibungen des Bundesministeriums für europäische und internationale Angelegenheiten weiters zu berücksichtigenden Prinzipien der Mobilität und Rotation in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind.
 (2) Die Begutachtungskommission hat auf der Internethomepage der Zentralstelle, in deren (Ressort)Bereich sie eingerichtet ist, zu veröffentlichen:
 - 1. geschlechterweise aufgeschlüsselt die Anzahl der in ihrem Gutachten für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber gegliedert nach dem Ausmaß ihrer Eignung nach Abs. 1 Z 2,
 - 2. die Namen der Mitglieder der Begutachtungskommission.
@@ -194,15 +198,15 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 § 11. Auf das Verfahren der Begutachtungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40089061","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40115482","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Sitzungen der Begutachtungskommission**
-§12. (1) Die Sitzungen der Begutachtungskommission sind vom Vorsitzenden vorzubereiten und einzuberufen.
-(1a) Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte weibliche Bedienstete hat das Recht, an den Sitzungen der Begutachtungskommission mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
-(2) Zur Beschlußfähigkeit der Begutachtungskommission ist die Anwesenheit sämtlicher gemäß §7 Abs.2 entsendeter und gegebenenfalls gemäß §8 Z2 in Betracht kommender Mitglieder erforderlich. Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei Wochen eine neuerliche Sitzung einzuberufen. Sind auch zu dieser Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei weiteren Wochen eine dritte Sitzung einzuberufen. Auf dieser und auf den folgenden Sitzungen ist die Begutachtungskommission auch dann beschlußfähig, wenn außer dem Vorsitzenden mindestens ein weiteres Mitglied anwesend ist.
+§ 12. (1) Die Sitzungen der Begutachtungskommission sind vom Vorsitzenden vorzubereiten und einzuberufen.
+(1a) Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine/ein von ihr oder ihm namhaft gemachte/r Bedienstete/Bediensteter hat das Recht, an den Sitzungen der Begutachtungskommission mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
+(2) Zur Beschlußfähigkeit der Begutachtungskommission ist die Anwesenheit sämtlicher gemäß § 7 Abs. 2 entsendeter und gegebenenfalls gemäß § 8 Z 2 in Betracht kommender Mitglieder erforderlich. Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei Wochen eine neuerliche Sitzung einzuberufen. Sind auch zu dieser Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei weiteren Wochen eine dritte Sitzung einzuberufen. Auf dieser und auf den folgenden Sitzungen ist die Begutachtungskommission auch dann beschlußfähig, wenn außer dem Vorsitzenden mindestens ein weiteres Mitglied anwesend ist.
 (3) Die Begutachtungskommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (4) Bei der Abstimmung hat der Vorsitzende seine Stimme als letzter abzugeben.
-(5) Die Begutachtungskommission hat ihr Gutachten gemäß §10 innerhalb von drei Monaten ab dem Ablauf der Bewerbungsfrist (§5 Abs.8) der ausschreibenden Stelle zu erstatten. Das Gutachten hat auch die Meinung jener Kommissionsmitglieder zu enthalten, die bei der Abstimmung in der Minderheit geblieben sind.
+(5) Die Begutachtungskommission hat ihr Gutachten gemäß § 10 innerhalb von drei Monaten ab dem Ablauf der Bewerbungsfrist (§ 5 Abs. 8) der ausschreibenden Stelle zu erstatten. Das Gutachten hat auch die Meinung jener Kommissionsmitglieder zu enthalten, die bei der Abstimmung in der Minderheit geblieben sind. Auf Wunsch der oder des Vorsitzenden der Arbeitsgruppe für Gleichbehandlungsfragen bzw. der oder dem von ihr oder ihm namhaft gemachten Bediensteten ist deren oder dessen Stellungnahme dem Gutachten unter Verschluss anzuschließen.
 (6) Hat jedoch bei der Abstimmung wegen Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gegeben, so können die bei der Abstimmung in der Minderheit gebliebenen Kommissionsmitglieder stattdessen beschließen, der ausschreibenden Stelle gemeinsam ein eigenes Gutachten vorzulegen.
 
 ## § 13
@@ -282,15 +286,19 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Stellt der Bedienstete einen Antrag nach Abs. 1, hat der Leiter der zuständigen Zentralstelle dafür zu sorgen, daß für den Anlaßfall innerhalb von vier Wochen bei der Zentralstelle eine Weiterbestellungskommission eingerichtet wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40093905","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40115483","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Weiterbestellungskommission**
-§18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist §7 Abs.2 bis 5 anzuwenden.
+§ 18. (1) Auf die Zusammensetzung der Weiterbestellungskommission ist § 7 Abs. 2 bis 5 anzuwenden.
 (2) Die Mitglieder der Weiterbestellungskommission sind unter Bedachtnahme auf ihre Fähigkeit zur Beurteilung der Bewährung des Antragstellers in der Funktion sowie seiner Eignung zu deren weiteren Ausübung und insbesondere hinsichtlich der fachlichen Qualifikation, der Fähigkeit zur Menschenführung und der organisatorischen Fähigkeiten auszuwählen. Sie müssen nicht dem Personalstand des Ressorts des zu beurteilenden Funktionsträgers angehören.
 (3) Die Mitglieder der Weiterbestellungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-(4) Auf die Tätigkeit der Weiterbestellungskommission und die Rechtsstellung des Antragstellers sind die §§9 bis 15 mit folgenden Abweichungen anzuwenden:
+(4) Auf die Tätigkeit der Weiterbestellungskommission und die Rechtsstellung des Antragstellers sind die §§ 9 bis 15 mit folgenden Abweichungen anzuwenden:
 - 1. Gegenstand des Verfahrens ist der vom Inhaber der Funktion gestellte Antrag.
 - 2. Die Weiterbestellungskommission hat ihr Gutachten innerhalb von zehn Wochen ab der Antragstellung zu erstatten.
+(5) Die Leiterin oder der Leiter der Zentralstelle hat ein Mitglied einer Weiterbestellungskommission abzuberufen, wenn es
+- 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
+- 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
+(6) Die Leiterin oder der Leiter der Zentralstelle hat das Recht, sich über alle Gegenstände der Geschäftsführung einer im Bereich ihres oder seines Ressorts eingerichteten Weiterbestellungskommission zu unterrichten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12113973","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -300,15 +308,15 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40048700","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40115484","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
 **Unterabschnitt A**
 **Allgemeine Bestimmungen**
 **Bekanntmachung und Ausschreibungspflicht**
-§20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die zur Besetzung gelangende Planstelle ressortintern in geeigneter Weise und durch Mitteilung an das Bundeskanzleramt bekanntzugeben.
-(2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs.1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
+§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig in der Jobbörse des Bundes beim Bundeskanzleramt bekannt zu machen. Diese Bekanntmachung in der Jobbörse des Bundes (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank der Jobbörse des Bundes erfolgt.
+(2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12105043","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -337,12 +345,12 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40048701","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40115485","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verlautbarung**
-§23. (1) Die Ausschreibung ist an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle anzuschlagen.
-(2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
-(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
+§ 23. (1) Die Ausschreibung ist in der Jobbörse des Bundes beim Bundeskanzleramt zu veröffentlichen.
+(2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden (zum Beispiel an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle).
+(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40048703","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -359,15 +367,15 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 - 6. bei Verwendungen in einer Organisationseinheit des Bundesheeres mit hohem Bereitschaftsgrad im Sinne des § 101a des Gehaltsgesetzes 1956, BGBl. Nr. 54.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40048704","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40115486","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Fälle, in denen eine Ausschreibung nicht einzuleiten ist
-§25. Eine Ausschreibung ist nicht einzuleiten:
-- 1. für Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§5, 6 oder 8 Abs.1 des Bezügegesetzes, BGBl. Nr.273/1972, angeführten obersten Organs,
+**Fälle, in denen eine Ausschreibung nicht einzuleiten ist**
+§ 25. Eine Ausschreibung ist nicht einzuleiten:
+- 1. für Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organs,
 - 2. für Bedienstete des Büros eines (Amtsführenden) Präsidenten des Landesschulrates oder des Stadtschulrates für Wien,
-- 3. für Bedienstete nach Art.30 Abs.5 B-VG,
+- 3. für Bedienstete nach Art. 30 Abs. 5 B-VG,
 - 4. bei Besetzung einer Planstelle mit einem oder einer geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes,
-- 5. bei Besetzung einer Planstelle mit einem Teilnehmer oder einer Teilnehmerin am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes1948, BGBl. Nr.86,
+- 5. bei Besetzung einer Planstelle mit einem Teilnehmer oder einer Teilnehmerin am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86 oder mit einer Person, die ihre Lehre beim Bund erfolgreich absolviert hat (ausgebildeter Lehrling) und sich im Zeitraum der Weiterverwendung gemäß § 18 des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969 befindet,
 - 6. bei Besetzung einer Planstelle mit einer Person, die sich bereits erfolgreich einem Ausschreibungs- oder Überprüfungsverfahren nach diesem Abschnitt für einen zumindest gleichwertigen Arbeitsplatz unterzogen hat und deren letzte Verwendung im Bundesdienst nicht länger als ein Jahr zurückliegt,
 - 7. bei Besetzung einer Planstelle mit einer Person, deren Bundesdienstverhältnis deswegen beendet wurde, weil die Einrichtung, an der sie tätig war, aus dem Bund ausgegliedert wurde.
 - 8. bei Besetzung einer Planstelle mit einer Person, die eine dreijährige erfolgreiche Verwendungsdauer im Bundesdienst auf einem zumindest gleichwertigen Arbeitsplatz (auf zumindest gleichwertigen Arbeitsplätzen) aufweist und
@@ -375,22 +383,22 @@ Fälle, in denen eine Ausschreibung nicht einzuleiten ist
   - b) die wegen der Betreuung eines Kindes aus dem Bundesdienst ausgeschieden ist und spätestens mit Beginn der Schulpflicht dieses Kindes oder eines weiteren von ihr zu betreuenden Kindes wieder in den Bundesdienst aufgenommen werden will.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40048705","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40115487","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-**Bestimmungen für die Fälle der §§24 und 25**
-§26. (1) Die Bestimmungen dieses Abschnittes über die Aufnahmeverfahren sind nicht anzuwenden:
-- 1. in den Fällen des §24, wenn von einer Ausschreibung abgesehen wurde, und
-- 2. in den Fällen des §25.
-(2) Werden Ersatzkräfte nach §24 Z1 ohne Ausschreibung in den Bundesdienst aufgenommen, ist die Dauer ihres Dienstverhältnisses mit höchstens acht Monaten zu begrenzen. Streben diese Bediensteten eine Verlängerung ihres Dienstverhältnisses an, ist ihr Verwendungserfolg nach §75 zu überprüfen.
-(3) Werden die im §24 Z2 bis 6 angeführten Bediensteten ohne Ausschreibung in den Bundesdienst aufgenommen und streben sie eine Verwendung an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
-(4) Streben die im §25 Z1 bis 3 angeführten Bediensteten eine Verwendung an, die nicht in den §§24 oder 25 angeführt ist, haben sie sich einem Überprüfungsverfahren nach §79 zu unterziehen.
+**Bestimmungen für die Fälle der §§ 24 und 25**
+§ 26. (1) Die Bestimmungen dieses Abschnittes über die Aufnahmeverfahren sind nicht anzuwenden:
+- 1. in den Fällen des § 24, wenn von einer Ausschreibung abgesehen wurde, und
+- 2. in den Fällen des § 25.
+(2) Werden Ersatzkräfte nach § 24 Z 1 ohne Ausschreibung in den Bundesdienst aufgenommen, ist die Dauer ihres Dienstverhältnisses mit höchstens acht Monaten zu begrenzen. Streben diese Bediensteten eine Verlängerung ihres Dienstverhältnisses an, ist ihr Verwendungserfolg nach den §§ 74 und 75 zu überprüfen.
+(3) Werden die im § 24 Z 2 bis 6 angeführten Bediensteten ohne Ausschreibung in den Bundesdienst aufgenommen und streben sie eine Verwendung an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
+(4) Streben die im § 25 Z 1 bis 3 angeführten Bediensteten eine Verwendung an, die nicht in den §§ 24 oder 25 angeführt ist, haben sie sich einem Überprüfungsverfahren nach § 79 zu unterziehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12105049","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 27","id":"NOR40115488","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Bewerbung**
-§27. (1) Die Bewerbungsgesuche sind schriftlich bei der in der Ausschreibung angeführten Dienststelle einzubringen.
-(2) Als Tag der Bewerbung gilt der Tag, an dem die Bewerbung bei der in der Ausschreibung angeführten Stelle einlangt. Wird das Bewerbungsgesuch im Postwege im Inland eingebracht, so gilt jedoch als Tag der Bewerbung das Datum des Poststempels.
+§ 27. (1) Die Bewerbungsgesuche sind schriftlich bei der in der Ausschreibung angeführten Stelle einzubringen. Es ist eine Bewerbungsfrist vorzusehen, die nicht weniger als zwei Wochen betragen darf.
+(2) Als Tag der Bewerbung gilt der Tag, an dem die Bewerbung (schriftlich, Telefax, E-Mail) bei der in der Ausschreibung angeführten Stelle einlangt. Die in der Ausschreibung angeführte Stelle kann die ausschließliche Online-Bewerbung vorsehen und den Zeitpunkt, bis zu dem die Bewerbung einlangen muss, festlegen. Der Einsatz der Bürgerkarte im Zuge der Bewerbung kann vorgesehen werden. Für das fristgerechte Einlangen gilt § 33 Abs. 1 und 2 AVG.
 (3) Die Bewerbung von Personen, die sich bereits in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem Gemeindeverband befinden, ist zulässig.
 
 ## § 28
@@ -410,12 +418,13 @@ entspricht.
 (6) Bewerber und Bewerberinnen, die die Erfordernisse des Abs. 3 nicht erfüllen, sind hievon formlos zu verständigen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12105051","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 29","id":"NOR40115489","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Aufnahmekommission**
-§29. (1) Für die Mitwirkung am Aufnahmeverfahren sind bei den das Aufnahmeverfahren durchführenden Dienststellen Aufnahmekommissionen einzurichten. Ihre Funktionsdauer beträgt fünf Jahre.
+§ 29. (1) Für die Mitwirkung am Aufnahmeverfahren sind bei den das Aufnahmeverfahren durchführenden Dienststellen Aufnahmekommissionen einzurichten. Ihre Funktionsdauer beträgt fünf Jahre.
 (2) Jede Aufnahmekommission hat aus vier Mitgliedern zu bestehen.
 (3) Für die Sacherfordernisse und die Besorgung der Verwaltungsgeschäfte, die mit der Tätigkeit einer Aufnahmekommission verbunden sind, hat die das Aufnahmeverfahren durchführende Dienststelle vorzusorgen.
+(4) Die Leiterin oder der Leiter der Zentralstelle hat das Recht, sich über alle Gegenstände der Geschäftsführung einer im Bereich ihres oder seines Ressorts eingerichteten Aufnahmekommission zu unterrichten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40089063","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -452,10 +461,10 @@ entspricht.
 - 3. gegen wen ein Disziplinarverfahren eingeleitet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40093906","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 34","id":"NOR40115490","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Mitgliedschaft zur Aufnahmekommission**
-§34. (1) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+§ 34. (1) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 (2) Die Mitgliedschaft zur Aufnahmekommission ruht
 - 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß und
 - 2. während der Zeit
@@ -469,8 +478,11 @@ entspricht.
 - 3. mit der Versetzung ins Ausland,
 - 4. mit dem Wechsel der Dienstbehörde,
 - 5. mit dem Ausscheiden des Mitgliedes aus dem Dienststand oder aus dem Personalstand des Ressorts,
-- 6. sobald die Wählergruppe, die das betreffende Mitglied entsendet hat, nicht mehr zu den zwei stimmenstärksten Wählergruppen nach §30 Abs.3 oder 5 zählt.
+- 6. sobald die Wählergruppe, die das betreffende Mitglied entsendet hat, nicht mehr zu den zwei stimmenstärksten Wählergruppen nach § 30 Abs. 3 oder 5 zählt.
 (4) Die Wählergruppe kann ein von ihr bestelltes Mitglied der Aufnahmekommission jederzeit abberufen und ersetzen.
+(4a) Die Leiterin oder der Leiter der Zentralstelle hat ein Mitglied einer Aufnahmekommission abzuberufen, wenn es
+- 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
+- 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 (5) Bei Bedarf ist die Aufnahmekommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 35
@@ -775,16 +787,16 @@ ab dem Tag der Befassung zu übermitteln.
 § 63. Widerspricht die nach § 62 Abs. 1 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12111926","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 64","id":"NOR40115491","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Unterabschnitt E**
 **Aufnahmeverfahren mit Überprüfung im Dienstverhältnis**
 **Anwendungsbereich**
-§64. Dieser Unterabschnitt ist auf folgende Verwendungen anzuwenden:
+§ 64. Dieser Unterabschnitt ist auf folgende Verwendungen anzuwenden:
 - 1. Hilfsdienst (Verwendungen der Verwendungsgruppen A 7 oder E oder diesen gleichwertige Verwendungen),
 - 2. Reinigungskräfte, ungelernte oder angelernte Arbeiter oder ungelernte oder angelernte Arbeiterinnen (Verwendungen der Verwendungsgruppen A 7, A 6, P 5 und P 4 oder diesen gleichwertige Verwendungen),
-- 3. Facharbeiter oder Facharbeiterinnen (Verwendungen der Verwendungsgruppe A 4, A 5, P 3 oder diesen gleichwertige Verwendungen),
-- 4. Lehrlinge.
+- 3. Facharbeiter oder Facharbeiterinnen (Verwendungen der Verwendungsgruppe A 4, A 5, P 3 oder diesen gleichwertige Verwendungen).
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 153/2009)
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12105087","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -853,14 +865,15 @@ ab dem Tag der Befassung zu übermitteln.
 § 71. Widerspricht die nach § 70 Abs. 1 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40048710","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 72","id":"NOR40115492","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Unterabschnitt F**
-**Aufnahmeverfahren für Teilnehmer und Teilnehmerinnen am**
-**Verwaltungspraktikum**
+**Aufnahmeverfahren für Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum und ausgebildete Lehrlinge des Bundes**
 **Anwendungsbereich**
-§72. (1) Dieser Unterabschnitt ist auf die Aufnahme von Personen anzuwenden, die sich seit mindestens sechs Monaten in einem Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes1948 befinden.
-(2) Die §§20 bis 23, 27 und 28 sind nicht anzuwenden.
+§ 72. (1) Dieser Unterabschnitt ist auf die Aufnahme von Personen anzuwenden, die
+- 1. sich seit mindestens sechs Monaten in einem Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 befinden oder ihre Lehre beim Bund erfolgreich absolviert haben (ausgebildete Lehrlinge) und sich im Zeitraum der Weiterverwendung gemäß § 18 BAG befinden und
+- 2. sich aufgrund einer öffentlichen Bekanntmachung für das jeweilige Ausbildungsverhältnis beworben haben.
+(2) Die §§ 20 bis 23, 27 und 28 sind nicht anzuwenden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40048711","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -874,14 +887,16 @@ ab dem Tag der Befassung zu übermitteln.
 (4) Die Aufnahmekommission hat der für die Aufnahme zuständigen Dienststelle ein begründetes Gutachten zu übermitteln. Das Gutachten hat zu enthalten, ob der vorgeschlagene Bewerber oder die vorgeschlagene Bewerberin auf die Planstelle aufgenommen werden soll oder nicht. Im Gutachten kann gegebenenfalls auch angeführt werden, daß eine im Abs. 3 Z 2 angeführte Person für die Aufnahme auf die vorgesehene Planstelle besser geeignet ist.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12105096","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 74","id":"NOR40115493","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Unterabschnitt G**
-**Überprüfungsverfahren für Ersatzkräfte nach §24 Z1**
+**Überprüfungsverfahren für Ersatzkräfte**
 **Anwendungsbereich**
-§74. Dieser Unterabschnitt ist auf Ersatzkräfte nach §24 Z1 anzuwenden, die
-- 1. ohne Ausschreibung in den Bundesdienst aufgenommen worden sind und
-- 2. eine Verlängerung ihres Dienstverhältnisses über die Dauer von acht Monaten hinaus anstreben.
+§ 74. (1) Dieser Unterabschnitt ist auf Ersatzkräfte anzuwenden, die
+- 1. im Zuge einer öffentlichen Bekanntmachung für Ersatzkräfte in den Bundesdienst aufgenommen wurden,
+- 2. im Hinblick auf diese Aufnahme erfolgreich einem Eignungsscreening unterzogen wurden und
+- 3. eine Verlängerung ihres Dienstverhältnisses über die Dauer von acht Monaten hinaus anstreben.
+(2) Beim Eignungsscreening sind die Kenntnisse und Fähigkeiten, die für die Verwendung im Bundesdienst von grundsätzlicher Bedeutung und am vorgesehenen Arbeitsplatz erforderlich sind, zu überprüfen. § 39 ist sinngemäß anzuwenden.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12105097","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -919,12 +934,12 @@ ab dem Tag der Befassung zu übermitteln.
 - 2. kein anderes gültiges Aussschreibungs- und Aufnahmeverfahren absolviert haben.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12106622","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 79","id":"NOR40115494","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Überprüfungsverfahren**
-§79. (1) Streben ein im §78 angeführter Bediensteter oder eine im §78 angeführte Bedienstete eine Verwendungsänderung nach §78 Z1 an, so haben sie dies der für die Aufnahme zuständigen Dienststelle mitzuteilen.
+§ 79. (1) Streben ein im § 78 angeführter Bediensteter oder eine im § 78 angeführte Bedienstete eine Verwendungsänderung nach § 78 Z 1 an, so haben sie dies der für die Aufnahme zuständigen Dienststelle mitzuteilen.
 (2) Der oder die Fachvorgesetzte hat den Verwendungserfolg dieses oder dieser Bediensteter zu überprüfen und das Ergebnis in einem Bericht zusammenzufassen. Der Bericht ist spätestens zwei Wochen nach der Mitteilung des oder der betreffenden Bediensteten der für die Aufnahme zuständigen Dienststelle zu übermitteln.
-(3) Die für die Aufnahme zuständige Dienststelle hat diesen Bericht zu überprüfen und erforderlichenfalls zu ändern. Sie hat in diesem Bericht auch festzustellen, ob der Verwendungserfolg die beabsichtigte Verwendungsänderung rechtfertigt. Der Bericht ist spätestens einen Monat nach der Mitteilung des oder der betreffenden Bediensteten der Aufnahmekommission zu übermitteln.
+(3) Die für die Aufnahme zuständige Dienststelle hat diesen Bericht zu überprüfen und erforderlichenfalls zu ändern. Sie hat in diesem Bericht auch festzustellen, ob der Verwendungserfolg die beabsichtigte Verwendungsänderung rechtfertigt. Ergänzend ist von der zuständigen Dienststelle ein Eignungsscreening im Sinne von § 74 Abs. 2 durchzuführen und dessen Ergebnis in den Bericht aufzunehmen. Der Bericht ist spätestens einen Monat nach der Mitteilung der oder des betreffenden Bediensteten der Aufnahmekommission zu übermitteln.
 (4) Die Aufnahmekommission hat zu prüfen, ob die Feststellung der für die Aufnahme zuständigen Dienststelle mit Rücksicht auf den Verwendungserfolg gerechtfertigt ist, und hierüber ein schriftliches Gutachten abzugeben. Sie kann hiefür geeignete Erhebungen pflegen und insbesondere auch den Fachvorgesetzten oder die Fachvorgesetzte des oder der betreffenden Bediensteten befragen.
 (5) Gibt die Aufnahmekommission innerhalb von zwei Wochen ab der Befassung durch die für die Aufnahme zuständige Dienststelle kein Gutachten ab, gilt dies als Zustimmung zu ihrer Feststellung.
 
@@ -952,33 +967,31 @@ ab dem Tag der Befassung zu übermitteln.
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40093855","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 83","id":"NOR40115495","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Ausnahmen von der Anwendung des Abschnittes VII**
-§83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
+§ 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
 - 1. Funktionen, die dem Abschnitt II unterliegen,
 - 2. Höherer und Gehobener Dienst im Verwaltungsgerichtshof, im Rechnungshof und in der Volksanwaltschaft,
 - 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für europäische und internationale Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
 - 4. Seelsorger,
-- 5. Tätigkeiten im Sinne des §3 Abs.1 und 2 des Ärztegesetzes1998, BGBl.I Nr.169 und
+- 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169 und
 - 6. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
 (2) Abschnitt VII ist ferner nicht anzuwenden
-- 1. auf die Besetzung von Planstellen, die vom Ressort ausschließlich für begünstigte Behinderte im Sinne des §2 Abs.1 des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970, vorgesehen sind, und
-- 2. bei der Aufnahme von Lehrlingen zur integrativen Berufsausbildung gemäß §8b des Berufsausbildungsgesetzes1969.
+- 1. auf die Besetzung von Planstellen, die vom Ressort ausschließlich für begünstigte Behinderte im Sinne des § 2 Abs. 1 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, vorgesehen sind, und
+- 2. bei der Aufnahme von Lehrlingen zur integrativen Berufsausbildung gemäß § 8b des Berufsausbildungsgesetzes 1969.
 (3) Unter den nachstehend angeführten Voraussetzungen ist außerdem die Besetzung von Planstellen für folgende Verwendungen von der Anwendung des Abschnittes VII ausgenommen:
 - 1. Militärpersonen (mit Ausnahme der Verwendungsgruppen M BO 1 und M ZO 1),
   - a) deren letzte Verwendung im Bundesdienst oder
   - b) deren Präsenz- oder Ausbildungsdienst in der Mindestdauer von 12 Monaten nicht länger als drei Jahre zurückliegt,
 - 2. Verwendung als Zivilbediensteter in einer handwerklichen Tätigkeit oder in einer technischen Tätigkeit des mittleren Dienstes oder des Fachdienstes
-  - a) in einer Anstalt oder einem Lager des Heeres-Materialamtes oder
-  - b) bei einer Fliegerwerft,
-wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs.5 zutreffen, und
-- 3. Lehrlinge, wenn für sie spezifische Aufnahmetests vorgesehen sind.
-(4) Streben die im Abs.3 Z1 angeführten Bediensteten, die ohne Ausschreibung in den Bundesdienst aufgenommen wurden, innerhalb ihres Ressorts eine Verwendung der Verwendungsgruppe A 1 oder eine Verwendung in einem anderen Ressort an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
-(5) Für die Anwendung des Abs.3 Z2 kommen nur Personen in Betracht, die
-- 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder - ausgehend vom Tag der Aufnahme - vor nicht mehr als drei Monaten geendet hat, und
+  - a) in einer Anstalt oder einem Lager des Kommandos Einsatzunterstützung oder
+  - b) bei einer Fliegerwerft, wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs. 5 zutreffen.
+(4) Streben die im Abs. 3 Z 1 angeführten Bediensteten, die ohne Ausschreibung in den Bundesdienst aufgenommen wurden, innerhalb ihres Ressorts eine Verwendung der Verwendungsgruppe A 1 oder eine Verwendung in einem anderen Ressort an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
+(5) Für die Anwendung des Abs. 3 Z 2 kommen nur Personen in Betracht, die
+- 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder ausgehend vom Tag der Aufnahme vor nicht mehr als drei Monaten geendet hat, und
 - 2. die für die vorgesehene Tätigkeit erforderliche Ausbildung aufweisen.
-(6) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs.3 Z3 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§21 und 23 sind auf diese Bekanntmachungen anzuwenden.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 153/2009)
 
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR12116662","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
