@@ -403,7 +403,7 @@ sowie in jeder Sparte
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40078079","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Erweitertes Präsidium
+**Erweitertes Präsidium**
 § 36. (1) Das Erweiterte Präsidium der Bundeskammer besteht aus den
 - 1. Mitgliedern des Präsidiums der Bundeskammer,
 - 2. Präsidenten der Landeskammern,
@@ -423,7 +423,9 @@ Erweitertes Präsidium
 - 10. Erlassung der Gebührenordnung,
 - 11. Erlassung der Schiedsgerichtsordnung,
 - 12. Errichtung eines Schiedsgerichts gemäß § 139 Abs. 2,
-(4) Die Beschlüsse des Erweiterten Präsidiums bedürfen der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen. In Angelegenheiten der Abs. 2 und 3 Z 1 bis 7 und Z 8 hinsichtlich des Anteils der Landeskammern an der Umlage gemäß § 122 Abs. 1 und 2 ist zudem die Zustimmung von zwei Drittel der Präsidenten der Landeskammern erforderlich.
+- 13. Beschlussfassung über Kriterien für die Errichtung von Fachverbänden und von Fachgruppen als Körperschaften öffentlichen Rechts gemäß § 15 Abs. 2 und
+- 14. Beschlussfassung über die Höchstgrenzen des Anteils der Landeskammern an den Grundumlagen gemäß § 123 Abs. 4.
+(4) Die Beschlüsse des Erweiterten Präsidiums bedürfen der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen. In Angelegenheiten der Abs. 2, 3 Z 1 bis 7 und Z 8 hinsichtlich des Anteils der Landeskammern an der Umlage gemäß § 122 Abs. 1 und 2 sowie des Abs. 3 Z 13 und 14 ist zudem die Zustimmung von zwei Drittel der Präsidenten der Landeskammern erforderlich.
 (5) In Ausübung des Aufsichtsrechtes der Bundeskammer obliegt dem Erweiterten Präsidium die Aufhebung von rechtswidrigen Beschlüssen von Landeskammern, Bundessparten und Fachverbänden.
 
 ## § 37
@@ -562,12 +564,20 @@ Erweitertes Präsidium
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40078083","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Organe
+**Organe**
 § 48. (1) Organe des Fachverbandes sind:
 - 1. der Obmann und
 - 2. der Ausschuss.
 (2) Für den Obmann gilt die Bestimmung des § 22 sinngemäß.
 (3) Dem Fachverbandsausschuss gehören jedenfalls die Obmänner der entsprechenden Fachgruppen (die Vorsitzenden der Fachvertreter) an.
+(4) Dem Ausschuss obliegt die Beschlussfassung in allen Angelegenheiten, die nicht in die Zuständigkeit des Obmannes fallen.
+Hiezu gehören insbesondere:
+- 1. grundsätzliche Angelegenheiten des eigenen Wirkungsbereiches des Fachverbandes,
+- 2. Erlassung der Geschäftsordnung nach Maßgabe des § 58 Abs. 3,
+- 3. Beschlussfassung über die Grundumlage gemäß § 123 Abs. 5,
+- 4. Beschlussfassung über Gebühren für Sonderleistungen,
+- 5. Beschlussfassung über den Voranschlag und Rechnungsabschluss und
+- 6. Angelegenheiten, die eine über den Voranschlag hinausgehende Belastung des Haushalts nach sich ziehen, sofern hiefür nicht der Obmann zuständig ist.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12090070","since":"1999-01-01"} -->
