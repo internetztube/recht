@@ -80,7 +80,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 (5) Welche Leistungen als Entgelt im Sinne der Abs. 1 bis 4 anzusehen sind, bestimmt sich nach § 49 ASVG unter Außerachtlassung der Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG und der Höchstbeitragsgrundlage nach § 108 Abs. 3 ASVG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40094089","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40111600","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Beitragsleistung in besonderen Fällen**
 § 7. (1) Der Arbeitnehmer hat für die Dauer des jeweiligen Präsenz- oder Ausbildungsdienstes nach den §§ 19, 37 bis 39 des Wehrgesetzes 2001 – WG 2001, BGBl. I Nr. 146, bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I
@@ -92,7 +92,7 @@ Nr. 103/2001. Dies gilt nicht für den zwölf Monate übersteigenden Teil eines 
 - 2. nach einer Beschäftigung im selben Arbeitsverhältnis zwischen einer Karenz und dem neuerlichen Beschäftigungsverbot nach dem MSchG, die kürzer als drei Kalendermonate dauert,
 - 3. nach einer Beschäftigung in einem Arbeitsverhältnis, das nach der Beendigung des karenzierten Arbeitsverhältnisses und vor dem neuerlichen Beschäftigungsverbot begründet worden ist, die kürzer als drei Kalendermonate dauert,
 ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsverbot, das dieser Karenz unmittelbar vorangegangen ist, gebührende Monatsentgelt (berechnet nach dem ersten Satz), im Fall der Z 3 das für den letzten Kalendermonat vor dem Eintritt des neuerlichen Beschäftigungsverbotes gebührende volle Monatsentgelt heranzuziehen.
-(5) Für Zeiten des Kinderbetreuungsgeldbezuges hat der Arbeitnehmer oder der ehemalige Arbeitnehmer, wenn der Zeitraum zwischen dem Beginn des Kinderbetreuungsgeldbezuges und dem Ende des letzten diesem Bundesgesetz (oder gleichartigen österreichischen bundesgesetzlichen Rechtsvorschriften) unterliegenden Arbeitsverhältnis nicht mehr als drei Jahre beträgt, Anspruch auf eine Beitragsleistung zu Lasten des FLAF in Höhe von 1,53 vH des jeweils nach § 3 Abs. 1 KBGG, nach § 5a Abs. 1 KBGG oder nach § 5b Abs. 1 KBGG bezogenen Kinderbetreuungsgeldes.
+(5) Für Zeiten des Kinderbetreuungsgeldbezuges hat der Arbeitnehmer oder der ehemalige Arbeitnehmer, wenn der Zeitraum zwischen dem Beginn des Kinderbetreuungsgeldbezuges und dem Ende des letzten diesem Bundesgesetz (oder gleichartigen österreichischen bundesgesetzlichen Rechtsvorschriften) unterliegenden Arbeitsverhältnis nicht mehr als drei Jahre beträgt, Anspruch auf eine Beitragsleistung zu Lasten des FLAF in Höhe von 1,53 vH des jeweils nach den §§ 3 Abs. 1, 5a Abs. 1, 5b Abs. 1, 5c Abs. 1 oder 24a Abs. 1 KBGG bezogenen Kinderbetreuungsgeldes.
 (6) Für die Dauer einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung seiner Normalarbeitszeit nach den §§ 14a oder 14b AVRAG hat der Arbeitnehmer Anspruch auf eine Beitragsleistung zu Lasten des FLAF in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG.
 (6a) Für die Dauer einer Bildungskarenz nach § 11 AVRAG hat der Arbeitnehmer Anspruch auf eine Beitragsleistung zu Lasten der Mittel aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes – AMPFG, BGBl. Nr. 315/1994) in Höhe von 1,53 vH der Bemessungsgrundlage in Höhe des vom Arbeitnehmer bezogenen Weiterbildungsgeldes gemäß § 26 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977. Das Arbeitsmarktservice (AMS) hat dem zuständigen Träger der Krankenversicherung die für die Beitragsleistung nach dem 1. Satz notwendigen Daten in automationsunterstützter Form zur Verfügung zu stellen.
 (7) Der jeweils zuständige Träger der Krankenversicherung hat die Beiträge nach Abs. 5, 6 und 6a ohne gesonderten Antrag des Arbeitnehmers oder des ehemaligen Arbeitnehmers an die BV-Kasse, bei einem ehemaligen Arbeitnehmer an die BV-Kasse seines letzten Arbeitgebers zu leisten. Bei einer Rückforderung von Kinderbetreuungsgeld nach dem KBGG sind für denselben Zeitraum auch die nach Abs. 5 geleisteten Beiträge vom Arbeitnehmer oder vom ehemaligen Arbeitnehmer zurückzufordern und an den FLAF zu überweisen.
@@ -157,7 +157,7 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 § 13. Die Arbeitgeber sowie die Anwartschaftsberechtigten sind verpflichtet, den BV-Kassen über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft sowie für die Prüfung von Auszahlungsansprüchen maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40094095","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40114700","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **4. Abschnitt**
 **Leistungsrecht**
@@ -653,7 +653,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 54. Der Anwartschaftsberechtigte ist verpflichtet, der BV-Kasse über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40094136","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 55","id":"NOR40114701","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **3. Abschnitt**
 **Leistungsrecht**
@@ -855,7 +855,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 § 71. Die BV-Kasse hat die Veranlagung der Beiträge nach dem 5. Teil im Rahmen der nach § 28 bereits eingerichteten Veranlagungsgemeinschaft vorzunehmen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40094153","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 72","id":"NOR40116307","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **6. Teil**
 **Schlussbestimmungen**
