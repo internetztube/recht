@@ -67,8 +67,12 @@ language_status: "official"
 
 **Begriffsbestimmungen**
 §4a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
-(2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einem Geschlecht angehören, in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
-(3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
+(2) Eine unmittelbare Diskriminierung aufgrund des Geschlechtes im Sinne des Abs.1 liegt jedenfalls dann vor, wenn eine Person im Zusammenhang mit
+- 1. ihrer Schwangerschaft oder
+- 2. einem Beschäftigungsverbot nach §3 Abs.1 und 3 sowie §5Abs.1 und 2 des Mutterschutzgesetzes 1979 (MSchG), BGBl.Nr.221,
+eine weniger günstige Behandlung erfährt.
+(3) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einem Geschlecht angehören, in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
+(4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40052817","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -163,7 +167,7 @@ hinzuwirken (Frauenförderungsgebot).
 - 1. dauernd Beschäftigten in der betreffenden Besoldungsgruppe, im betreffenden Entlohnungsschema oder in der betreffenden Verwendungs- oder Entlohnungsgruppe oder
 - 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht – dauernd Beschäftigten in der betreffenden Gruppe oder
 - 3. sonstigen hervorgehobenen Verwendungen (Funktionen), welche auf die dauernd Beschäftigten in der betreffenden, keine Unterteilung in Gruppen aufweisende Kategorie nach Z 1 entfallen,
-im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 40% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich mit einzubeziehen. Arbeitsplätze der Entlohnungsschemata v und h sind dabei der ihrer Bewertung im Beamtenrecht entsprechenden Verwendungsgruppe und Funktionsgruppe (einschließlich Grundlaufbahn) zuzuordnen.
+im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 45% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich mit einzubeziehen. Arbeitsplätze der Entlohnungsschemata v und h sind dabei der ihrer Bewertung im Beamtenrecht entsprechenden Verwendungsgruppe und Funktionsgruppe (einschließlich Grundlaufbahn) zuzuordnen.
 (3) Die Abs. 1 und 2 sind nicht auf die in § 1 Abs. 2 genannten Verwendungen anzuwenden.
 
 ## § 11a
@@ -171,10 +175,10 @@ im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 40% beträgt. Steht
 
 **Frauenförderungspläne**
 § 11a. (1) Nach Einholung eines Vorschlages der Arbeitsgruppe für Gleichbehandlungsfragen haben die Leiterin oder der Leiter der Zentralstelle einen Frauenförderungsplan für das Ressort zu erlassen, der im Bundesgesetzblatt II zu verlautbaren ist.
-(2) Der Frauenförderungsplan ist auf der Grundlage des zum 1. Juli jedes zweiten Jahres zu ermittelnden Anteiles der Frauen an der Gesamtzahl der dauernd Beschäftigten sowie der zu erwartenden Fluktuation für einen Zeitraum von sechs Jahren zu erstellen und fortzuschreiben. Nach jeweils zwei Jahren ist er an die aktuelle Entwicklung anzupassen.
+(2) Der Frauenförderungsplan ist auf der Grundlage des zum 31. Dezember jedes zweiten Jahres zu ermittelnden Anteiles der Frauen an der Gesamtzahl der dauernd Beschäftigten sowie der zu erwartenden Fluktuation für einen Zeitraum von sechs Jahren zu erstellen und fortzuschreiben. Nach jeweils zwei Jahren ist er an die aktuelle Entwicklung anzupassen.
 (3) Im Frauenförderungsplan ist jedenfalls festzulegen, in welcher Zeit und mit welchen personellen, organisatorischen sowie aus- und weiterbildenden Maßnahmen in welchen Verwendungen eine bestehende Unterrepräsentation sowie bestehende Benachteiligungen von Frauen beseitigt werden können. Dabei sind jeweils für zwei Jahre verbindliche Vorgaben zur Erhöhung des Frauenanteils in
 - 1. jeder Besoldungsgruppe, in jedem Entlohnungsschema oder in jeder Verwendungs- oder Entlohnungsgruppe oder
-- 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht – in der betreffenden Gruppe oder
+- 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht in der betreffenden Gruppe oder
 - 3. in den betreffenden hervorgehobenen Verwendungen (Funktionen), welche auf die betreffende nicht in Gruppen unterteilte Kategorie nach § 11 Abs. 2 Z 1 entfallen,
 im Wirkungsbereich jeder Dienstbehörde festzulegen. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese mit der Verwendungsgruppe gemeinsam zu behandeln.
 
@@ -185,17 +189,17 @@ im Wirkungsbereich jeder Dienstbehörde festzulegen. Steht einer Verwendungsgrup
 § 11b. (1) Bewerberinnen, die für die angestrebte Planstelle gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig aufzunehmen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
 - 1. in der betreffenden Besoldungsgruppe, im betreffenden Entlohnungsschema oder in der betreffenden Verwendungs- oder Entlohnungsgruppe oder
 - 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht – in der betreffenden Gruppe
-im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 40% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich miteinzubeziehen. Verwendungen gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
+im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 45% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich miteinzubeziehen. Verwendungen gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
 (2) Die in der Person eines Mitbewerbers liegenden Gründe gemäß Abs. 1 dürfen gegenüber Bewerberinnen keine unmittelbar oder mittelbar diskriminierende Wirkung haben.
 
 ## § 11c
 <!-- {"label":"§ 11c","id":"NOR40115743","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vorrang beim beruflichen Aufstieg**
-§11c. Bewerberinnen, die für die angestrebte hervorgehobene Verwendung (Funktion) gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig zu bestellen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
+§ 11c. Bewerberinnen, die für die angestrebte hervorgehobene Verwendung (Funktion) gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig zu bestellen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
 - 1. in der betreffenden Funktionsgruppe (einschließlich Grundlaufbahn), Gehaltsgruppe oder Bewertungsgruppe oder
-- 2. in den sonstigen hervorgehobenen Verwendungen (Funktionen), welche auf die betreffende, nicht unterteilte Kategorie nach §11 Abs.2 Z1 entfallen,
-im Wirkungsbereich der jeweiligen Dienstbehörde 40% beträgt. §11 Abs.2 zweiter und dritter Satz und §11b Abs.2 sind anzuwenden. Verwendungen (Funktionen) gemäß §1 Abs.2 sind dabei nicht zu berücksichtigen.
+- 2. in den sonstigen hervorgehobenen Verwendungen (Funktionen), welche auf die betreffende, nicht unterteilte Kategorie nach § 11 Abs. 2 Z 1 entfallen,
+im Wirkungsbereich der jeweiligen Dienstbehörde 45% beträgt. § 11 Abs. 2 zweiter und dritter Satz und § 11b Abs. 2 sind anzuwenden. Verwendungen (Funktionen) gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
 
 ## § 11d
 <!-- {"label":"§ 11d","id":"NOR40052828","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -359,8 +363,8 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 ## § 18c
 <!-- {"label":"§ 18c","id":"NOR40115744","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-§18c. (1) Ist das Dienst- oder Ausbildungsverhältnis oder ein Probedienstverhältnis der Dienstnehmerin oder des Dienstnehmers wegen eines im §4 oder §13 Abs.1 genannten Grundes gekündigt, vorzeitig beendet oder aufgelöst worden (§4 Z7 oder §13 Abs.1 Z7), so ist die Kündigung, Entlassung oder Auflösung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären.
-(2) Ist ein befristetes, auf Umwandlung in ein unbefristetes Dienstverhältnis angelegtes, Dienstverhältnis wegen eines im §4 oder §13 Abs.1 genannten Grundes durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Dienstverhältnisses geklagt werden.
+§ 18c. (1) Ist das Dienst- oder Ausbildungsverhältnis oder ein Probedienstverhältnis der Dienstnehmerin oder des Dienstnehmers wegen eines im § 4 oder § 13 Abs. 1 genannten Grundes gekündigt, vorzeitig beendet oder aufgelöst worden (§ 4 Z 7 oder § 13 Abs. 1 Z 7), so ist die Kündigung, Entlassung oder Auflösung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären und eine Entschädigung für die erlittene persönliche Beeinträchtigung zuzusprechen.
+(2) Ist ein befristetes, auf Umwandlung in ein unbefristetes Dienstverhältnis angelegtes, Dienstverhältnis wegen eines im § 4 oder § 13 Abs. 1 genannten Grundes durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Dienstverhältnisses geklagt werden.
 (3) Lässt die Dienstnehmerin oder der Dienstnehmer die Beendigung gegen sich gelten, so hat sie oder er Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## § 19
@@ -383,12 +387,13 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 **2. Abschnitt**
 **Geltendmachung von Ansprüchen**
 **Fristen**
-§20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach §17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach §18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach §19 infolge Belästigung nach §§8, 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Eine Anfechtung einer Kündigung, Entlassung oder Auflösung eines Probedienstverhältnisses der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers gemäß §18c Abs.1 oder §20b, sowie die Einbringung einer Feststellungsklage nach §18c Abs.2 oder §20b hat binnen 14 Tagen ab ihrem Zugang bei Gericht zu erfolgen. Ansprüche von vertraglichen Dienstnehmerinnen oder vertraglichen Dienstnehmern nach §18c Abs.3 sind binnen sechs Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses oder der Beendigung eines Dienstverhältnisses durch Zeitablauf gerichtlich geltend zu machen. Für Ansprüche nach §§17a bis 17c und 18b gilt die dreijährige Verjährungsfrist gemäß §1486 des Allgemeinen Bürgerlichen Gesetzbuches.
-(2) Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach §18a sind binnen sechs Monaten, Ansprüche nach §19 infolge Belästigung nach §§8, 8a und 16 binnen eines Jahres mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach §19 infolge Belästigung nach §§8, 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach §18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
-(3) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß §18c Abs.1 oder §20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß §18c Abs.3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
-(4) Das Dienstrechtsverfahrensgesetz1984, BGBl. Nr.29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
-(5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs.1 bis 3.
-(6) Ansprüche nach §§17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970.
+§ 20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge Belästigung nach §§ 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Eine Anfechtung einer Kündigung, Entlassung oder Auflösung eines Probedienstverhältnisses der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers gemäß § 18c Abs. 1 oder § 20b, sowie die Einbringung einer Feststellungsklage nach § 18c Abs. 2 oder § 20b hat binnen 14 Tagen ab ihrem Zugang bei Gericht zu erfolgen. Ansprüche von vertraglichen Dienstnehmerinnen oder vertraglichen Dienstnehmern nach § 18c Abs. 3 sind binnen sechs Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses oder der Beendigung eines Dienstverhältnisses durch Zeitablauf gerichtlich geltend zu machen. Für Ansprüche nach §§ 17a bis 17c und 18b gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+(2) Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge sexueller Belästigung nach § 8 sind binnen drei Jahren gerichtlich geltend zu machen. Ansprüche von Beamtinnen oder Beamten nach § 19 infolge sexueller Belästigung nach § 8 sind binnen drei Jahren mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge Belästigung nach § 8 sind binnen drei Jahren gerichtlich geltend zu machen.
+(3) Ansprüche von Beamtinnen und Beamten nach § 19 infolge Belästigung nach den §§ 8a und 16 sind binnen eines Jahres mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge Belästigung nach den §§ 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach § 18a sind binnen sechs Monaten mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach § 18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
+(4) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 1 oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
+(5) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
+(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4.
+(7) Ansprüche nach den §§ 17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40115748","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -410,12 +415,13 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 **1. Hauptstück**
 **Institutionen**
 **Einteilung**
-§21. Personen und Institutionen, die sich mit der Gleichbehandlung und Frauenförderung im Sinne dieses Bundesgesetzes besonders zu befassen haben, sind:
+§ 21. Personen und Institutionen, die sich mit der Gleichbehandlung und Frauenförderung im Sinne dieses Bundesgesetzes besonders zu befassen haben, sind:
 - 1. die Gleichbehandlungskommission des Bundes,
 - 2. die Gleichbehandlungsbeauftragten,
 - 3. die Arbeitsgruppen für Gleichbehandlungsfragen,
-- 4. die Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen und
-- 5. die Kontaktfrauen (Frauenbeauftragten).
+- 4. die Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen,
+- 5. die Kontaktfrauen (Frauenbeauftragten) und
+- 6. Arbeitskreise für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40100118","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
@@ -477,21 +483,21 @@ Wiederbestellungen sind zulässig.
 <!-- {"label":"§ 23a","id":"NOR40115750","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Gutachten**
-§23a. (1) Auf Antrag einer der in Abs.2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
-- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§4 und 5 bis 8a, 13 und 14 bis 16 oder
-- 2. ob eine Verletzung des Frauenförderungsgebotes nach den §§11 und 11b bis 11d vorliegt.
+§ 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
+- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16 oder
+- 2. ob eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d vorliegt.
 (2) Zur Antragstellung an die Kommission sind berechtigt:
 - 1. jede Bewerberin und jeder Bewerber um Aufnahme in ein Dienst- oder Ausbildungsverhältnis, und
 - 2. jede Dienstnehmerin und jeder Dienstnehmer, die oder der
-  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§4 und 5 bis 8a, 13 und 14 bis 16,
-  - b) eine Benachteiligung nach §20b oder
-  - c) eine Verletzung des Frauenförderungsgebotes nach den §§11 und 11b bis 11d
+  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16,
+  - b) eine Benachteiligung nach § 20b oder
+  - c) eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d
 behauptet,
 - 3. jede Arbeitsgruppe für Gleichbehandlungsfragen für ihren Ressortbereich,
 - 4. jede und jeder Gleichbehandlungsbeauftragte für ihren oder seinen Vertretungsbereich.
-(3) Betrifft ein Antrag gemäß Abs.2 Z3 oder 4 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
-(4) Die Antragstellerin oder der Antragsteller nach Abs.2 Z1 oder 2 hat das Recht, sich durch eine Person ihres oder seines Vertrauens, insbesondere durch eine Vertreterin oder einen Vertreter einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag der von der Diskriminierung betroffenen Person eine Vertreterin oder einen Vertreter einer von dieser Person namhaft gemachten Nichtregierungsorganisation als Auskunftsperson gemäß §24 Abs.4a beizuziehen.
-(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach §§8 und 8a binnen eines Jahres zulässig.
+(3) Betrifft ein Antrag gemäß Abs. 2 Z 3 oder 4 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
+(4) Die Antragstellerin oder der Antragsteller nach Abs. 2 Z 1 oder 2 hat das Recht, sich durch eine Person ihres oder seines Vertrauens, insbesondere durch eine Vertreterin oder einen Vertreter einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag der von der Diskriminierung betroffenen Person eine Vertreterin oder einen Vertreter einer von dieser Person namhaft gemachten Nichtregierungsorganisation als Auskunftsperson gemäß § 24 Abs. 4a beizuziehen.
+(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach § 8 binnen drei Jahren und nach den §§ 8a und 16 binnen eines Jahres zulässig.
 (6) Sobald ein Verfahren bei der Kommission anhängig ist, hat die oder der Vorsitzende des befassten Senates hievon binnen zwei Wochen zu benachrichtigen:
 - 1. die Antragstellerin oder den Antragsteller,
 - 2. die Vertreterin oder den Vertreter des Dienstgebers, die oder der der Diskriminierung beschuldigt wird.
@@ -503,9 +509,9 @@ behauptet,
 - 2. sie oder ihn aufzufordern,
   - a) die Diskriminierung zu beenden und
   - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
-(9) Betreffen die Vorschläge nach Abs.8 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
-1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach §12a aufzunehmen.
-(10) Der befasste Senat hat Gutachten im Sinne des Abs.1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
+(9) Betreffen die Vorschläge nach Abs. 8 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
+1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 12a aufzunehmen.
+(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40115752","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -558,11 +564,11 @@ behauptet,
 <!-- {"label":"§ 27","id":"NOR40115753","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Aufgaben der Gleichbehandlungsbeauftragten**
-§27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
+§ 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Die Gleichbehandlungsbeauftragten haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Bediensteter ihres Vertretungsbereiches zu Fragen der Gleichbehandlung entgegenzunehmen, zu beantworten oder der Arbeitsgruppe für Gleichbehandlungfragen, der sie angehören, weiterzugeben. Über Wünsche Beschwerden, Anzeigen und Anregungen zur Gleichbehandlung haben sie dieser jedenfalls zu berichten, sofern dies von einer oder einem Bediensteten verlangt wird.
-(3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches abzuhalten.
-(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§4 und 5 bis 8a, 13 Abs.1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
-(5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs.4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
+(3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches und – im Bereich der Pädagogischen Hochschulen - mit jeweils einem Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 abzuhalten.
+(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4 und 5 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
+(5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs. 4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
 (6) Gleichbehandlungsbeauftragte sind berechtigt, in Angelegenheiten, die ihren Vertretungsbereich betreffen, an den Sitzungen der Gleichbehandlungskommission mit beratender Stimme teilzunehmen.
 
 ## § 28
@@ -660,25 +666,27 @@ behauptet,
 **2. Hauptstück**
 **Verfahren**
 **Rechtsstellung**
-§ 37. (1) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) sind in Ausübung ihrer Tätigkeit selbständig und unabhängig.
-(2) Die Tätigkeit als Kontaktfrau (Frauenbeauftragte) ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
-(3) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
-(4) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.
-(5) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
+§37. (1) Die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 sind in Ausübung ihrer Tätigkeit selbständig und unabhängig. Die Leiterin oder der Leiter der Zentralstelle ist berechtigt, sich über alle Gegenstände der Geschäftsführung der Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 zu unterrichten.
+(2) Die Leiterin oder der Leiter der Zentralstelle hat eine Gleichbehandlungsbeauftragte, eine Kontaktfrau (Frauenbeauftragte) oder ein Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 abzuberufen, wenn sie oder er oder das Mitglied
+- 1. aufgrund ihrer oder seiner gesundheitlichen Verfassung die mit ihrer oder seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
+- 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
+(3) Die Tätigkeit als Kontaktfrau (Frauenbeauftragte) und als Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
+(4) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
+(5) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.
+(6) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitgliedern des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
 - 1. Gleichbehandlungsrecht und Frauenförderung,
 - 2. Menschenrechte,
 - 3. Dienst- und Besoldungsrecht (einschließlich Dienstrechtsverfahren),
 - 4. Organisationsrecht und
 - 5. Reden und Verhandeln.
-(Anm.: Abs. 6 bis 9 aufgehoben durch BGBl. I Nr. 65/2004)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40115755","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verschwiegenheitspflicht**
-§38. (1) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu bewahren.
-(2) Die in Abs.1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
-(3) Die Verpflichtung zur Verschwiegenheit nach den Abs.1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau (Frauenbeauftragte) fort.
+§ 38. (1) Die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu bewahren.
+(2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Dienstnehmerinnen oder Dienstnehmern gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der Dienstnehmerinnen oder Dienstnehmer vertraulich zu behandeln sind.
+(3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau (Frauenbeauftragte) fort.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40159872","since":"2007-07-01","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -735,7 +743,7 @@ behauptet,
 (2) Das Recht, sich mit der Gleichbehandlung und Frauenförderung im Bereich der Universitäten im Sinne dieses Bundesgesetzes besonders zu befassen (§27) steht dem gemäß §42 des Universitätsgesetzes2002 an jeder Universität einzurichtenden Arbeitskreis für Gleichbehandlungsfragen zu. Ihm obliegt insbesondere
 - 1. die Erstellung eines Vorschlags für den Frauenförderungsplan (§11a Abs.1) und
 - 2. die Antragstellung auf Erstattung eines Gutachtens an den jeweiligen Senat der Kommission (§23a).
-(3) Auf die Mitglieder der Arbeitskreise ist §37 Abs.3 und 5 anzuwenden. Die Mitglieder der Arbeitskreise haben einmal jährlich Anspruch auf Ersatz der mit der Teilnahme an einer universitätsübergreifenden Veranstaltung aller Arbeitskreise zur Beratung grundsätzlicher Angelegenheiten der Gleichbehandlung und Frauenförderung an den Universitäten verbundenen Reise(Fahrt) auslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
+(3) Auf die Mitglieder der Arbeitskreise ist §37 Abs.4 und 6 anzuwenden. Die Mitglieder der Arbeitskreise haben einmal jährlich Anspruch auf Ersatz der mit der Teilnahme an einer universitätsübergreifenden Veranstaltung aller Arbeitskreise zur Beratung grundsätzlicher Angelegenheiten der Gleichbehandlung und Frauenförderung an den Universitäten verbundenen Reise(Fahrt) auslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
 (4) Hat die Universität die Absicht, ein in einem zeitlich befristeten Dienst-, Arbeits- oder anderen Rechtsverhältnis zum Bund oder zur Universität stehendes Mitglied eines Arbeitskreises nicht mehr weiter zu beschäftigen, obwohl eine Weiterverwendung rechtlich zulässig wäre, hat der Rektor diese Absicht dem Arbeitskreis spätestens zwei Wochen vor dem Zeitablauf des Dienst-, Arbeits- oder Rechtsverhältnisses unter Angabe der Gründe schriftlich mitzuteilen.
 
 ## § 42
