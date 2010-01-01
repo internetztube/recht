@@ -105,7 +105,7 @@ in österreichisches Recht umgesetzt.
   - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Facharzt für ein in Österreich bestehendes Sonderfach entsprechenden Bescheinigung gemäß Artikel 23 oder Artikel 27 Abs. 1 oder 2 der Richtlinie 2005/36/EG.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40106837","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 5a","id":"NOR40114432","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Nicht automatische Anerkennung von EWR-Berufsqualifikationen und Drittlanddiplomen**
 § 5a. (1) Nachfolgende Berufsqualifikationen, die einem Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft sowie Personen gemäß § 5b ausgestellt und erforderlichenfalls durch den Nachweis der erfolgreich absolvierten Eignungsprüfung gemäß Abs. 2 ergänzt worden sind, sind nach den Bestimmungen der Richtlinie 2005/36/EG als ärztliche Berufsqualifikationen für die Erlangung der Berufsberechtigung als approbierter Arzt, Arzt für Allgemeinmedizin, Facharzt oder Turnusarzt anzuerkennen:
@@ -148,7 +148,7 @@ sind Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidge
 zu erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40106839","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40114433","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ausbildung zum Arzt für Allgemeinmedizin**
 § 7. (1) Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, sich einer selbständigen ärztlichen Betätigung als Arzt für Allgemeinmedizin zuzuwenden, haben sich
@@ -162,7 +162,7 @@ zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 (6) Nach Maßgabe zwischenstaatlicher Übereinkommen können sich auch Personen, die nicht die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum besitzen, aber die im § 4 Abs. 2 Z 2 bis 5 und Abs. 3 Z 1 angeführten Erfordernisse erfüllen, der Ausbildung zum Arzt für Allgemeinmedizin unterziehen. Sie bedürfen hiefür keiner Bewilligung gemäß § 35.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40106840","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40114434","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ausbildung zum Facharzt**
 § 8. (1) Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, sich einem Teilgebiet der Medizin als Sonderfach zur selbständigen Betätigung als Facharzt zuzuwenden, haben sich
@@ -297,13 +297,13 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 (9) Eine rückwirkende Anerkennung von Lehrambulatorien oder Festsetzung von Ausbildungsstellen ist nur auf Antrag und nur für einen Zeitraum zulässig, in dem die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sind. Die Anerkennung als Lehrambulatorium oder Festsetzung einer Ausbildungsstelle ist von der Österreichischen Ärztekammer zurückzunehmen, wenn sich die für die Anerkennung als Lehrambulatorium oder für die Festsetzung einer Ausbildungsstelle maßgeblichen Umstände geändert haben oder nachträglich hervorkommt, dass eine hiefür erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40029479","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 13a","id":"NOR40114435","since":"2010-01-01"} -->
 
 **Rechtsmittelverfahren**
 § 13a. Bescheide der Österreichischen Ärztekammer in den Angelegenheiten der §§ 9, 10, 11, 12, 12a und 13 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Anerkennung der Ausbildungseinrichtung beabsichtigt ist, angefochten werden.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40106848","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 13b","id":"NOR40114436","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
@@ -313,7 +313,7 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40106850","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40114437","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Anrechnung von Zeiten ärztlicher Aus- oder Weiterbildung, Tätigkeiten und Prüfungen**
 § 14. (1) Sofern § 5a nicht zur Anwendung kommt, sind unter der Voraussetzung der Gleichwertigkeit
@@ -335,7 +335,7 @@ auf die jeweils für die Ausbildung zum approbierten Arzt, Arzt für Allgemeinme
 (7) Gegen Bescheide der Österreichischen Ärztekammer gemäß Abs. 6 steht die Berufung an den Landeshauptmann offen, in dessen Bereich der Hauptwohnsitz oder, wenn der Antragsteller keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Antragstellers in Österreich gelegen ist. Sofern auch ein solcher nicht bestanden hat, steht die Berufung an den Landeshauptmann jenes Bundeslandes offen, in dem der Antragsteller den Antrag im Wege der betreffenden Landesärztekammer eingebracht hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40106851","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40114438","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Diplome und Bescheinigungen**
 § 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 erfüllen, auf Antrag ein Diplom über die erfolgreiche Absolvierung einer
@@ -394,7 +394,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40106856","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40114439","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -438,7 +438,7 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (12) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40106857","since":"2007-10-20"} -->
+<!-- {"label":"§ 28","id":"NOR40179655","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 § 28. Gegen Bescheide der Österreichischen Ärztekammer gemäß § 27 Abs. 10 und 11 steht die Berufung an den Landeshauptmann offen, in dessen Bereich der Hauptwohnsitz oder, wenn der Arzt keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Arztes in Österreich oder, sofern auch ein solcher nicht besteht, der in Aussicht genommene Wohnsitz, Berufssitz oder Dienstort gelegen ist.
 
@@ -604,7 +604,7 @@ sind, jedoch nicht gemäß § 4 zur ärztlichen Berufsausübung berechtigt sind 
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40106868","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40114440","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die den ärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs in Österreich unter der entsprechenden Berufsbezeichnung gemäß § 43 Abs. 2 ärztlich tätig werden. Die Erbringung einer Dienstleistung im Sinne der folgenden Absätze liegt vor, wenn die ärztliche Tätigkeit vorübergehend und gelegentlich erfolgt, was im Einzelfall, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Tätigkeit, zu beurteilen ist.
@@ -644,7 +644,7 @@ aufgenommen werden.
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Anerkennung eines Ausbildungslehrganges auszusprechen, wenn dieser der nach Abs. 3 erlassenen Verordnung entspricht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40029489","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 39","id":"NOR40114441","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 § 39. (1) Ein vor dem 1. Jänner 1984 am Österreichischen Bundesinstitut für Gesundheitswesen erfolgreich zurückgelegter vierwöchiger Lehrgang auf dem Gebiet der Arbeitsmedizin gilt als mit Erfolg absolvierter Ausbildungslehrgang im Sinne des § 38.
 (2) Eine außerhalb Österreichs absolvierte Ausbildung auf dem Gebiet der Arbeitsmedizin ist von der Österreichischen Ärztekammer als einer Ausbildung gemäß § 38 gleichwertig anzuerkennen, wenn die Ausbildung die für die betriebsärztliche Betreuung der Arbeitnehmer erforderlichen Kenntnisse vermittelt hat. Die Anerkennung kann an Bedingungen und Auflagen, insbesondere hinsichtlich eines Nachweises von Kenntnissen über die maßgeblichen Arbeitnehmerschutzvorschriften, geknüpft werden.
@@ -909,7 +909,7 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (3) § 31 Abs. 3 Apothekengesetz ist anzuwenden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12142696","since":"1998-11-11"} -->
+<!-- {"label":"§ 58","id":"NOR40114442","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Vergütung ärztlicher Leistungen**
 § 58. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales kann auf Vorschlag der Österreichischen Ärztekammer durch Verordnung Richtlinien für die Vergütung ärztlicher Leistungen erlassen.
@@ -923,7 +923,7 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (2) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40107184","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 59","id":"NOR40114443","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Erlöschen und Ruhen der Berechtigung zur Berufsausübung, Streichung aus der Ärzteliste**
 § 59. (1) Die Berechtigung zur Ausübung des ärztlichen Berufes erlischt:
@@ -993,7 +993,7 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt
 (3) Den Kurienversammlungen (§ 84) kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 84 Abs. 3 und 4) in eigenem Namen wahrzunehmen. Die Kurienversammlungen sind berechtigt, in diesen Angelegenheiten die Bezeichnung „Ärztekammer für“ in Verbindung mit einem auf das jeweilige Bundesland hinweisenden sowie einen die jeweilige Kurienversammlung bezeichnenden Zusatz zu führen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40080326","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 66","id":"NOR40114444","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Wirkungskreis**
 § 66. (1) Die Ärztekammern sind berufen, die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der Ärzte, einschließlich Berufsgruppen von Ärzten und von Gruppenpraxen (§ 52a) wahrzunehmen und zu fördern sowie für die Wahrung des Berufsansehens und der Berufspflichten der Ärzte zu sorgen.
@@ -1022,7 +1022,7 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt
 (8) Von den Ärztekammern an mehr als 50 Kammermitglieder gerichtete Zusendungen einer elektronischen Post, die zur Erfüllung der den Ärztekammern übertragenen Aufgaben gemäß den Abs. 1 und 2 erfolgen, bedürfen keiner vorherigen Einwilligung der Empfänger.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40106903","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40114445","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 § 67. (1) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches den Ärztekammern auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und die Ärztekammern in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten sind die Ärztekammern gegenüber den vorgenannten Behörden und gesetzlichen beruflichen Vertretungen sowie den Trägern der Sozialversicherung verpflichtet.
 (2) Die Staatsanwaltschaften sind verpflichtet, die zuständige Ärztekammer von der Einleitung und Beendigung eines Ermittlungsverfahrens sowie von der Verhängung und Aufhebung der Untersuchungshaft über einen Angehörigen einer Ärztekammer zu verständigen. Die Strafgerichte sind verpflichtet, die zuständige Ärztekammer von der Beendigung des Hauptverfahrens zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils zu übersenden. Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der ärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die zuständige Ärztekammer von der Einleitung und Beendigung eines Strafverfahrens gegen einen Angehörigen einer Ärztekammer zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Ärztekammer ist verpflichtet, unverzüglich die Österreichische Ärztekammer sowie den zuständigen Disziplinaranwalt zu informieren.
@@ -1054,7 +1054,7 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 (2) Ist ein Amtsarzt ordentlicher Angehöriger einer Ärztekammer, kann er nur insoweit verhalten werden, Anordnungen und Weisungen der Kammer und ihrer Organe Folge zu leisten, als solche Anordnungen oder Weisungen nicht im Widerspruch mit seinen Pflichten als Amtsarzt oder den ihm von seiner vorgesetzten Dienstbehörde erteilten Anordnungen und Weisungen stehen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12142708","since":"1998-11-11"} -->
+<!-- {"label":"§ 70","id":"NOR40114446","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 § 70. (1) Die ordentlichen Kammerangehörigen sind berechtigt, nach Maßgabe dieses Bundesgesetzes die Mitglieder der Vollversammlung (Kammerräte) zu wählen.
 (2) Die ordentlichen Kammerangehörigen können nach Maßgabe dieses Bundesgesetzes zu Mitgliedern der Vollversammlung (Kammerräten) gewählt werden.
@@ -1201,7 +1201,7 @@ Erhält im ersten Wahlgang keiner der Kandidaten die notwendigen Stimmenmehrheit
 (2) Für die Erweiterte Vollversammlung sind die Bestimmungen dieses Bundesgesetzes über die Vollversammlung anzuwenden.
 
 ## § 80b
-<!-- {"label":"§ 80b","id":"NOR40071989","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 80b","id":"NOR40114447","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 Aufgaben der Erweiterten Vollversammlung
 § 80b. Der Erweiterten Vollversammlung obliegt
@@ -1217,7 +1217,7 @@ Aufgaben der Erweiterten Vollversammlung
 § 80c. Änderungen der Satzung des Wohlfahrtsfonds sowie der Wohlfahrtsfondsbeitragsordnung sind unter Berücksichtigung wohlerworbener Rechte und unter Wahrung des Vertrauensschutzes vorzunehmen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40080328","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 81","id":"NOR40114448","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Kammervorstand**
 § 81. (1) Der Kammervorstand besteht aus
@@ -1242,7 +1242,7 @@ Der Kammervorstand kann einer Kurienversammlung einzelne Angelegenheiten mit ein
 (10) Auf die Protokollführung bei den Sitzungen des Kammervorstandes ist § 79 Abs. 7 sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40071992","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 82","id":"NOR40114449","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ausschüsse**
 § 82. (1) Der Vorstand und die Kurienversammlungen können beratende Ausschüsse für bestimmte Angelegenheiten einrichten.
@@ -1273,7 +1273,7 @@ festzulegen, wobei jedenfalls der Vorsitzende und zumindest die Hälfte der Anza
 (11) Der Präsident kann an allen Sitzungen der Kurienversammlungen teilnehmen. Er kann Anträge stellen, hat jedoch nur Stimmrecht in der Kurienversammlung, der er angehört. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Kurienversammlungen setzen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40071994","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 84","id":"NOR40114450","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Kurienversammlungen**
 § 84. (1) Die von den Mitgliedern einer Kurie gewählten Kammerräte bilden die Kurienversammlung. Diese wird erstmals in der Funktionsperiode vom bisherigen Präsidenten einberufen.
@@ -1363,7 +1363,7 @@ Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimm
 § 89. Die Organe und Referenten sowie das gesamte Personal der Ärztekammer sind, soweit sie nicht schon nach anderen gesetzlichen Vorschriften zur Verschwiegenheit verpflichtet sind, zur Verschwiegenheit über alle ihnen aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Kammer, einer Gebietskörperschaft oder der Parteien geboten ist; dies gilt insbesondere für Schriftstücke, die für vertraulich erklärt wurden. Von dieser Verpflichtung hat die Aufsichtsbehörde auf Verlangen eines Gerichtes oder einer Verwaltungsbehörde den zur Verschwiegenheit Verpflichteten zu entbinden, wenn dies im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt. Eine Entbindung kann auch auf Verlangen des zur Verschwiegenheit Verpflichteten erfolgen, wenn sich aus der Ladung erkennen lässt, dass der Gegenstand der Aussage vor Gericht oder einer Verwaltungsbehörde der Verschwiegenheitspflicht unterliegen könnte und die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40022915","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 90","id":"NOR40114451","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Deckung der Kosten**
 § 90. (1) Der Kammervorstand hat alljährlich der Vollversammlung
@@ -1442,7 +1442,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Die mit dem Betrieb des Wohlfahrtsfonds verbundenen Verwaltungskosten sind aus den Mitteln des Wohlfahrtsfonds aufzubringen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40080330","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 98","id":"NOR40114424","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 98. (1) Aus den Mitteln des Wohlfahrtsfonds sind im einzelnen folgende Versorgungsleistungen zu gewähren:
 - 1. Altersversorgung,
@@ -1450,7 +1450,8 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 - 3. Kinderunterstützung,
 - 4. Hinterbliebenenversorgung:
   - a) Witwen- und Witwerversorgung,
-  - b) Waisenversorgung.
+  - b) Waisenversorgung sowie
+  - c) die Versorgung des hinterbliebenen eingetragenen Partners.
 (1a) Aus den Mitteln des Wohlfahrtsfonds können folgende zusätzliche Versorgungsleistungen gewährt werden:
 - 1. Bestattungsbeihilfe,
 - 2. Hinterbliebenenunterstützung.
@@ -1476,33 +1477,36 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (3) Der Leistungsfall der vorübergehenden Berufsunfähigkeit liegt jedenfalls nicht vor, wenn diese weniger als drei Monate andauert. Die näheren Voraussetzungen für den Bezug der Invaliditätsversorgung sind in der Satzung zu regeln.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40080331","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 101","id":"NOR40114425","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 101. (1) Kindern von Empfängern einer Alters- oder Invaliditätsversorgung ist bis zur Erlangung der Volljährigkeit eine Kinderunterstützung zu gewähren.
 (2) Über die Volljährigkeit hinaus ist eine Kinderunterstützung zu gewähren, wenn die betreffende Person
 - 1. das 27. Lebensjahr noch nicht vollendet hat, solange sie sich in einer Schul- oder Berufsausbildung befindet;
-- 2. wegen körperlicher oder psychischer Krankheiten oder Störungen erwerbsunfähig ist, wenn dieser Zustand seit Erlangung der Volljährigkeit oder im unmittelbaren Anschluss an die Berufs- oder Schulausbildung besteht, solange dieser Zustand andauert.”
+- 2. wegen körperlicher oder psychischer Krankheiten oder Störungen erwerbsunfähig ist, wenn dieser Zustand seit Erlangung der Volljährigkeit oder im unmittelbaren Anschluss an die Berufs- oder Schulausbildung besteht, solange dieser Zustand andauert.“
 (3) Ein Anspruch auf Kinderunterstützung besteht nicht
-- 1. für Volljährige, die selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, - ausgenommen die durch das Gesetz als einkommensteuerfrei erklärten Einkünfte und Entschädigungen aus einem gesetzlich anerkannten Lehrverhältnis - beziehen, sofern diese den im § 5 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, jeweils festgesetzten Betrag übersteigen;
-- 2. bei Verehelichung.
+- 1. für Volljährige, die selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, ausgenommen die durch das Gesetz als einkommensteuerfrei erklärten Einkünfte und Entschädigungen aus einem gesetzlich anerkannten Lehrverhältnis beziehen, sofern diese den im § 5 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, jeweils festgesetzten Betrag übersteigen;
+- 2. bei Verehelichung oder bei Begründung einer eingetragenen Partnerschaft.
 (4) Das Ausmaß der Kinderunterstützung ist unter Bedachtnahme auf § 108a Abs. 1 in der Satzung festzusetzen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40080333","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 102","id":"NOR40114426","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§ 102. (1) Nach dem Tod eines (einer) Kammerangehörigen oder Empfängers (Empfängerin) einer Alters- oder Invaliditätsversorgung ist seiner Witwe (ihrem Witwer), die (der) mit ihm (ihr) im Zeitpunkt des Todes in aufrechter Ehe gelebt hat, die Witwen(Witwer)versorgung zu gewähren.
-(2) Die Witwen(Witwer)versorgung wird nicht gewährt, wenn die Ehe erst nach Vollendung des 65. Lebensjahres des Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung geschlossen und zum Zeitpunkt des Todes des Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung weniger als drei Jahre lang bestanden hat. Dies gilt nicht, wenn der Tod des Ehegatten durch Unfall oder eine Berufskrankheit eingetreten ist, aus der Ehe ein Kind hervorgegangen ist oder hervorgeht, durch die Eheschließung ein Kind legitimiert worden ist, oder im Zeitpunkt des Todes des Ehegatten dem Haushalt der Witwe ein Kind des Verstorbenen angehört hat, das Anspruch auf Waisenversorgung hat.
-(3) Witwen(Witwer)versorgung gebührt, sofern nicht ein Ausschließungsgrund nach Abs. 2 vorliegt, auf Antrag auch dem Gatten, dessen Ehe mit dem Kammerangehörigen für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihm der Kammerangehörige zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteils, eines gerichtlichen Vergleiches oder einer durch Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte. Hat der frühere Ehegatte gegen den verstorbenen Kammerangehörigen nur einen befristeten Anspruch auf Unterhaltsleistungen gehabt, so besteht der Anspruch auf Witwen(Witwer)versorgung längstens bis zum Ablauf der Frist. Die Witwen(Witwer)versorgung darf die Unterhaltsleistung nicht übersteigen, auf die der frühere Ehegatte gegen den verstorbenen Kammerangehörigen an seinem Sterbetag Anspruch gehabt hat, es sei denn
+§ 102. (1) Nach dem Tod eines (einer) Kammerangehörigen oder Empfängers (Empfängerin) einer Alters- oder Invaliditätsversorgung ist seiner Witwe (ihrem Witwer) oder seinem hinterbliebenen eingetragenen Partner, die (der) mit ihm (ihr) im Zeitpunkt des Todes in aufrechter Ehe oder eingetragenen Partnerschaft gelebt hat, die Witwen(Witwer)versorgung oder die Versorgung des hinterbliebenen eingetragenen Partners zu gewähren.
+(2) Die Witwen(Witwer)versorgung oder die Versorgung des hinterbliebenen eingetragenen Partners wird nicht gewährt, wenn die Ehe oder die eingetragene Partnerschaft erst nach Vollendung des 65. Lebensjahres des Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung geschlossen und zum Zeitpunkt des Todes des Kammerangehörigen oder Empfängers einer Alters- oder Invaliditätsversorgung weniger als drei Jahre lang bestanden hat. Dies gilt nicht, wenn
+- 1. der Tod des Ehegatten oder des eingetragenen Partners durch Unfall oder eine Berufskrankheit eingetreten ist, oder
+- 2. aus der Ehe ein Kind hervorgegangen ist oder hervorgeht, durch die Eheschließung ein Kind legitimiert worden ist, oder
+- 3. im Zeitpunkt des Todes des Ehegatten oder des eingetragenen Partners dem Haushalt der Witwe (des Witwers) oder des eingetragenen Partners ein Kind des Verstorbenen angehört hat, das Anspruch auf Waisenversorgung hat.
+(3) Witwen(Witwer)versorgung oder die Versorgung des hinterbliebenen eingetragenen Partners gebührt, sofern nicht ein Ausschließungsgrund nach Abs. 2 vorliegt, auf Antrag auch dem Gatten oder eingetragenen Partner, dessen Ehe oder eingetragene Partnerschaft mit dem Kammerangehörigen für nichtig erklärt, aufgehoben oder geschieden bzw. aufgelöst worden ist, wenn ihm der Kammerangehörige zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteils, eines gerichtlichen Vergleiches oder einer durch Auflösung (Nichtigerklärung) der Ehe oder eingetragenen Partnerschaft eingegangenen vertraglichen Verpflichtung zu leisten hatte. Hat der frühere Ehegatte oder der frühere eingetragene Partner gegen den verstorbenen Kammerangehörigen nur einen befristeten Anspruch auf Unterhaltsleistungen gehabt, so besteht der Anspruch auf Witwen(Witwer)versorgung oder auf die Versorgung des hinterbliebenen eingetragenen Partners längstens bis zum Ablauf der Frist. Die Versorgung des hinterbliebenen eingetragenen Partners darf die Unterhaltsleistung nicht übersteigen, auf die der frühere eingetragene Partner gegen den verstorbenen Kammerangehörigen an seinem Sterbetag Anspruch gehabt hat. Die Witwen(Witwer)versorgung darf die Unterhaltsleistung nicht übersteigen, auf die der frühere Ehegatte gegen den verstorbenen Kammerangehörigen an seinem Sterbetag Anspruch gehabt hat, es sei denn
 - 1. das auf Scheidung lautende Urteil enthält den Ausspruch nach § 61 Abs. 3 Ehegesetz, dRGBl. 1938 I S 807,
 - 2. die Ehe hat mindestens 15 Jahre gedauert und
 - 3. der frühere Ehegatte hat im Zeitpunkt des Eintritts der Rechtskraft des Scheidungsurteils das 40. Lebensjahr vollendet.
 (4) Die Voraussetzung nach Abs. 3 Z 3 entfällt, wenn
 - 1. der frühere Ehegatte seit dem Zeitpunkt des Eintritts der Rechtskraft des Scheidungsurteils erwerbsunfähig ist oder
 - 2. aus der geschiedenen Ehe ein Kind hervorgegangen oder durch diese Ehe legitimiert worden ist oder die Ehegatten ein gemeinsames Wahlkind angenommen haben und das Kind am Sterbetag des Kammerangehörigen dem Haushalt des früheren Ehegatten angehört und Anspruch auf Waisenversorgungsgenuß hat; das Erfordernis der Haushaltszugehörigkeit entfällt bei nachgeborenen Kindern.
-(5) Die Witwen(Witwer)versorgung und die Versorgung des früheren Ehegatten dürfen zusammen jenen Betrag nicht übersteigen, auf den der verstorbene Kammerangehörige Anspruch gehabt hat. Die Versorgung des früheren Ehegatten ist erforderlichenfalls entsprechend zu kürzen. Die Witwen(Witwer-)versorgung mehrerer früherer Ehegatten ist im gleichen Verhältnis zu kürzen. Ist kein(e) anspruchsberechtigte(r) Witwe(r) vorhanden, dann ist die Versorgung des früheren Ehegatten so zu bemessen, als ob der Kammerangehörige eine(n) anspruchsberechtigte(n) Witwe(r) hinterlassen hätte. Die Satzung kann davon abweichend den nach Abs. 7 für die Witwen(Witwer)versorgung vorgesehenen Betrag als Höchstgrenze bestimmen. Die Satzung kann trotzdem die Überschreitung der Höchstgrenze nach Abs. 7 vorsehen, wenn Kammerangehörige, die sich nach einer Scheidung wieder verehelichen, einen in der Satzung vorgesehenen Zusatzbeitrag tatsächlich geleistet haben. Das Ausmaß der Anteile und der allenfalls erforderlichen Kürzung des Anspruchs der Witwe (des Witwers) und des (der) früheren Ehegatten ist in der Satzung festzulegen.
-(6) Im Falle der Wiederverehelichung erlischt der Anspruch auf Witwen(Witwer)versorgung.
-(7) Die Witwen(Witwer)versorgung beträgt 60 vH der Alters- oder Invaliditätsversorgung, die dem Verstorbenen im Zeitpunkt seines Ablebens gebührt hat oder gebührt hätte. Je nach der gemäß § 108a festzustellenden finanziellen Sicherstellung der Leistungen kann diese bis 75 vH erhöht werden.
-(8) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 24/2005)
+(5) Die Witwen(Witwer)versorgung oder die Versorgung des hinterbliebenen eingetragenen Partners und die Versorgung des früheren Ehegatten oder des früheren eingetragenen Partners dürfen zusammen jenen Betrag nicht übersteigen, auf den der verstorbene Kammerangehörige Anspruch gehabt hat. Die Versorgung des früheren Ehegatten oder des früheren eingetragenen Partners ist erforderlichenfalls entsprechend zu kürzen. Die Witwen(Witwer-)versorgung mehrerer früherer Ehegatten und die mehreren früheren eingetragenen Partnern gebührende Versorgung hinterbliebener eingetragener Partner ist im gleichen Verhältnis zu kürzen. Ist kein(e) anspruchsberechtigte(r) Witwe(r) und kein hinterbliebener eingetragener Partner vorhanden, dann ist die Versorgung des früheren Ehegatten oder des früheren eingetragenen Partners so zu bemessen, als ob der Kammerangehörige eine(n) anspruchsberechtigte(n) Witwe(r) oder einen hinterbliebenen eingetragenen Partner hinterlassen hätte. Die Satzung kann davon abweichend den nach Abs. 7 für die Witwen(Witwer)versorgung und für die Versorgung des hinterbliebenen eingetragenen Partners vorgesehenen Betrag als Höchstgrenze bestimmen. Die Satzung kann trotzdem die Überschreitung der Höchstgrenze nach Abs. 7 vorsehen, wenn Kammerangehörige, die sich nach einer Scheidung der Ehe oder Auflösung der eingetragenen Partnerschaft verehelichen oder eine eingetragene Partnerschaft begründen, einen in der Satzung vorgesehenen Zusatzbeitrag tatsächlich geleistet haben. Das Ausmaß der Anteile und der allenfalls erforderlichen Kürzung des Anspruchs der Witwe (des Witwers) oder des (der) früheren Ehegatten oder des hinterbliebenen eingetragenen Partners und des früheren eingetragenen Partners ist in der Satzung festzulegen.
+(6) Im Falle der Verehelichung oder der Begründung einer eingetragenen Partnerschaft erlischt der Anspruch auf Witwen(Witwer)versorgung oder Versorgung des hinterbliebenen eingetragenen Partners.
+(7) Die Witwen(Witwer)versorgung oder Versorgung des hinterbliebenen eingetragenen Partners beträgt 60 vH der Alters- oder Invaliditätsversorgung, die dem Verstorbenen im Zeitpunkt seines Ablebens gebührt hat oder gebührt hätte. Je nach der gemäß § 108a festzustellenden finanziellen Sicherstellung der Leistungen kann diese bis 75 vH erhöht werden.
+(Anm.: Abs. 8 aufgehoben durch VfGH, BGBl. I Nr. 24/2005)
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR40022930","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -1515,7 +1519,7 @@ der Alters- oder Invaliditätsversorgung, die dem Verstorbenen im Zeitpunkt sein
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 110/2001)
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40072009","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 104","id":"NOR40114427","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 104. (1) Beim Tod eines Kammerangehörigen oder eines Empfängers einer Alters- oder Invaliditätsversorgung kann die Satzung des Wohlfahrtsfonds unter Berücksichtigung des Beitragsaufkommens für alle oder einzelne Gruppen von Hinterbliebenen von Kammerangehörigen oder Empfängern einer Alters- oder Invaliditätsversorgung die Gewährung
 - 1. einer Bestattungsbeihilfe,
@@ -1523,7 +1527,7 @@ der Alters- oder Invaliditätsversorgung, die dem Verstorbenen im Zeitpunkt sein
 vorsehen.
 (2) Das Ausmaß von Leistungen gemäß Abs. 1 ist in der Satzung des Wohlfahrtsfonds festzulegen und kann hinsichtlich der Hinterbliebenenunterstützung je nach Berufsausübung für Kammerangehörige und Empfänger einer Alters- oder Invaliditätsversorgung unterschiedlich sein.
 (3) Auf die Bestattungsbeihilfe und die Hinterbliebenenunterstützung haben, sofern der verstorbene Kammerangehörige oder Empfänger einer Alters- oder Invaliditätsversorgung nicht einen anderen Zahlungsempfänger namhaft gemacht und hierüber eine schriftliche, eigenhändig unterschriebene Erklärung beim Wohlfahrtsfonds hinterlegt hat, nacheinander Anspruch:
-- 1. die Witwe (der Witwer),
+- 1. die Witwe (der Witwer) oder der eingetragene Partner,
 - 2. die Waisen und
 - 3. sonstige gesetzliche Erben.
 (4) Sind mehrere Anspruchsberechtigte gemäß Abs. 3 Z 2 oder 3 vorhanden, ist diesen die Leistung zur ungeteilten Hand auszubezahlen.
@@ -1536,7 +1540,7 @@ vorsehen.
 § 105. Aus dem Wohlfahrtsfonds sind neben den im § 98 Abs. 1 angeführten Versorgungsleistungen Krankenunterstützung und sonstige Unterstützungsleistungen zu gewähren.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40072010","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 106","id":"NOR40114428","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 106. (1) Kammerangehörigen, die durch Krankheit oder Unfall unfähig sind, den ärztlichen oder zahnärztlichen Beruf auszuüben, wird eine Krankenunterstützung, die sich nach der Dauer der Krankheit richtet, gewährt.
 (2) Die Höhe der Krankenunterstützung und die Anspruchsvoraussetzungen sind in der Satzung festzusetzen.
@@ -1544,14 +1548,14 @@ vorsehen.
 (4) Die Ärztekammern können zur Versorgung der Kammerangehörigen und deren Angehörigen für den Fall der Krankheit Vereinbarungen mit privaten Versicherungsunternehmen abschließen.
 Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, erfüllen, sind zulässig.
 (5) Bei weiblichen Kammerangehörigen, die den ärztlichen oder zahnärztlichen Beruf nicht in einem Anstellungsverhältnis ausüben (§ 45 Abs. 2 und § 47 Abs. 1), ist die Zeit des Beschäftigungsverbotes gemäß den §§ 3 und 5 des Mutterschutzgesetzes bis zur Höchstdauer von 20 Wochen einer Berufsunfähigkeit im Sinne des Abs. 1 gleichzuhalten.
-(6) Bei Erkrankung des Ehegatten oder eines Kindes, die mit einer Behandlung in einer Krankenanstalt verbunden ist, erhält der Kammerangehörige, sofern dies in der Satzung vorgesehen wird, einen Kostenbeitrag bis zur Höhe der Krankenunterstützung.
+(6) Bei Erkrankung des Ehegatten oder des eingetragenen Partners oder eines Kindes, die mit einer Behandlung in einer Krankenanstalt verbunden ist, erhält der Kammerangehörige, sofern dies in der Satzung vorgesehen wird, einen Kostenbeitrag bis zur Höhe der Krankenunterstützung.
 (7) In der Satzung kann der volle oder teilweise Ersatz der mit einer Erkrankung verbundenen Kosten, und zwar der notwendigen ärztlichen oder zahnärztlichen Behandlung und Geburtshilfe, der Heilmittel und Heilbehelfe, des Krankenhaustransportes sowie eines Kuraufenthaltes vorgesehen werden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40072011","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 107","id":"NOR40114429","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 107. (1) Aus dem Wohlfahrtsfonds können ferner einmalige oder wiederkehrende Leistungen für die Erziehung, Ausbildung oder Fortbildung der Kinder von Kammerangehörigen und von Empfängern einer Alters- oder Invaliditätsversorgung und Waisen unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse nach Maßgabe der in der Satzung zu erlassenden Richtlinien gewährt werden.
-(2) Aus dem Wohlfahrtsfonds können weiters im Falle eines wirtschaftlich bedingten Notstandes Kammerangehörigen, ehemaligen Kammerangehörigen oder Hinterbliebenen nach Ärzten oder Zahnärzten, die mit diesen in Hausgemeinschaft gelebt haben, sowie dem geschiedenen Ehegatten (der geschiedenen Ehegattin) einmalige oder wiederkehrende Leistungen gewährt werden. Das Gleiche gilt für Ärzte und Zahnärzte, die aus dem Wohlfahrtsfonds eine Alters- oder Invaliditätsversorgung beziehen.
+(2) Aus dem Wohlfahrtsfonds können weiters im Falle eines wirtschaftlich bedingten Notstandes Kammerangehörigen, ehemaligen Kammerangehörigen oder Hinterbliebenen nach Ärzten oder Zahnärzten, die mit diesen in Hausgemeinschaft gelebt haben, sowie dem geschiedenen Ehegatten (der geschiedenen Ehegattin) oder dem eingetragenen Partner nach der Auflösung gemäß §§ 14 bzw. 15 EPG einmalige oder wiederkehrende Leistungen gewährt werden. Das Gleiche gilt für Ärzte und Zahnärzte, die aus dem Wohlfahrtsfonds eine Alters- oder Invaliditätsversorgung beziehen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40072012","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -1611,7 +1615,7 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (6) Die Beitragsordnung hat zu regeln, wie die nach Maßgabe der Bestimmungen des § 115 nicht rückerstatteten Beiträge verwendet werden, wenn die Kammerangehörigkeit oder Beitragspflicht wieder entsteht. Bei Zuständigkeit und Leistungsverpflichtung einer anderen Ärztekammer gelten die Überweisungsbestimmungen des § 115 sinngemäß.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40072017","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 113","id":"NOR40114452","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Verwaltung des Wohlfahrtsfonds**
 § 113. (1) Die Verwaltung des Wohlfahrtsfonds ist von der Verwaltung des übrigen Kammervermögens getrennt zu führen und obliegt einem Verwaltungsausschuß, der sich zur administrativen Vorbereitung und Durchführung seiner Rechtsakte eines Dritten bedienen darf. Die Betrauung eines Dritten ist in der Satzung des Wohlfahrtsfonds zu regeln.
@@ -1663,7 +1667,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (4) Den Bundeskurien kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 126 Abs. 3 bis 5) in eigenem Namen wahrzunehmen. Die Bundeskurien sind berechtigt, in diesen Angelegenheiten das Bundeswappen mit der Überschrift „Österreichische Ärztekammer“ in Verbindung mit dem die jeweilige Bundeskurie bezeichnenden Zusatz zu führen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40106962","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 118","id":"NOR40114453","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Wirkungskreis**
 § 118. (1) In den Wirkungskreis der Österreichischen Ärztekammer fallen alle Angelegenheiten, die die gemeinsamen beruflichen, sozialen und wirtschaftlichen Interessen der Kammerangehörigen von zwei oder mehr Ärztekammern berühren.
@@ -1708,7 +1712,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (9) Die Österreichische Ärztekammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Verordnungen, Richtlinien oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40072024","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 118a","id":"NOR40114454","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Gesellschaft für Qualitätssicherung**
 § 118a. (1) Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz - GmbHG), RGBl. Nr. 58/1906, zu führen ist.
@@ -1732,7 +1736,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (4) Der Vorsitzende des wissenschaftlichen Beirats ist den Sitzungen der Generalversammlung der Gesellschaft beizuziehen. Dabei kommt ihm ein Antragsrecht aber kein Stimmrecht zu.
 
 ## § 118c
-<!-- {"label":"§ 118c","id":"NOR40072026","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 118c","id":"NOR40114455","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Verordnung zur Qualitätssicherung der ärztlichen Versorgung**
 § 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung sowie der Bundeskurie der niedergelassenen Ärzte die zu evaluierenden Kriterien (§ 118a Abs. 2 Z 1), die Kontrolle der Evaluierungsergebnisse, die Kriterien für die diesbezügliche elektronische Datenübermittlung sowie das von der Gesellschaft zu führende Qualitätsregister durch Verordnung jeweils für eine Geltungsdauer von fünf Jahren zu regeln. Diese Verordnung ist im Sinne des § 49 laufend weiter zu entwickeln. Die Verordnung ist bis spätestens 1. Jänner 2005 erstmals zur Genehmigung vorzulegen und in der Folge regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die genannten Erfordernisse anzupassen.
@@ -1780,7 +1784,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40072030","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 122","id":"NOR40114456","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 § 122. Der Vollversammlung obliegt
 - 1. die Wahl des Präsidenten, des ersten Vizepräsidenten, des Finanzreferenten und des stellvertretenden Finanzreferenten, jeweils aus dem Kreis der Präsidenten der Ärztekammern,
@@ -1792,7 +1796,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 - 7. die Beschlussfassung in allen Angelegenheiten, die in die Zuständigkeit des Vorstandes gemäß § 123 Abs. 3 fallen und deren Entscheidung sich die Vollversammlung vorbehalten hat, oder die der Kammervorstand der Vollversammlung auf Grund ihrer besonderen Wichtigkeit vorlegt.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40072031","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 123","id":"NOR40114457","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Vorstand**
 § 123. (1) Der Vorstand der Österreichischen Ärztekammer besteht aus den Präsidenten der Ärztekammern sowie den Bundeskurienobmännern und deren beiden Stellvertretern. Im Falle seiner Verhinderung ist der Präsident einer Ärztekammer berechtigt, aus dem Kreis seiner Vizepräsidenten einen Stellvertreter namhaft zu machen.
@@ -1811,7 +1815,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt und deren Fortbildung zusammenhängenden Fragen ist jedenfalls vom Vorstand ein Bildungsausschuß einzurichten. Mitglieder dieses Ausschusses können nur ordentliche Mitglieder einer Ärztekammer sein. Die Festsetzung der Zahl der Ausschußmitglieder erfolgt durch den Vorstand. Nähere Vorschriften über die Struktur und Aufgaben des Bildungsausschusses sind durch die Satzung festzulegen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40106972","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 125","id":"NOR40114458","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Präsident und Vizepräsidenten**
 § 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer.
@@ -1837,7 +1841,7 @@ Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Rec
 (14) Der Präsident beruft die Sitzungen der Vollversammlung, des Vorstandes und des Präsidiums ein und führt den Vorsitz.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40072045","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 126","id":"NOR40114459","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Bundeskurien**
 § 126. (1) Die Obmänner und Obmannstellvertreter der Kurienversammlungen der Ärztekammern bilden jeweils die Bundeskurie der angestellten Ärzte und der niedergelassenen Ärzte. Die Bundeskurien werden erstmals in der Funktionsperiode vom Präsidenten einberufen. Jede Bundeskurie wählt in der Eröffnungssitzung für die Dauer der Funktionsperiode der Vollversammlung aus ihrer Mitte in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen einen Bundeskurienobmann sowie zwei Stellvertreter. In der Bundeskurie der angestellten Ärzte ist im Falle der Wahl eines den ärztlichen Beruf ausschließlich selbständig ausübenden Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Turnusärzte zu wählen und umgekehrt. Sofern nicht bereits der Bundeskurienobmann oder der erste Stellvertreter ein Arzt mit Leitungsfunktion in einer Krankenanstalt ist, ist jedenfalls ein solcher Arzt, sofern ein solcher zur Verfügung steht, zum zweiten Stellvertreter zu wählen. Steht nur ein einziger Arzt mit Leitungsfunktion in einer Krankenanstalt hiefür zur Verfügung, so gilt dieser als zweiter Stellvertreter gewählt, sofern er auf diese Funktion nicht verzichtet. In der Bundeskurie der niedergelassenen Ärzte ist im Falle der Wahl eines Arztes für Allgemeinmedizin oder approbierten Arztes zum Bundeskurienobmann der erste Stellvertreter aus dem Kreis der Fachärzte zu wählen und umgekehrt. Wird bei der ersten Wahl des Bundeskurienobmannes oder seiner Stellvertreter keine absolute Mehrheit der abgegebenen gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
@@ -1895,7 +1899,7 @@ _____________
 Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40106976","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 128a","id":"NOR40114460","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ausbildungskommission**
 § 128a. (1) Die Ausbildungskommission besteht aus den Vorsitzenden der in den Ärztekammern in den Bundesländern eingerichteten Ausbildungskommissionen (§ 82 Abs. 2) sowie aus zwei vom Vorstand der Österreichischen Ärztekammer aus seiner Mitte nominierten Mitgliedern. Die Ausbildungskommission wählt für die Dauer der Funktionsperiode der Vollversammlung aus der Mitte der Vorsitzenden der Ausbildungskommissionen der Ärztekammern in den Bundesländern in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen den Vorsitzenden und seinen Stellvertreter.
@@ -2371,7 +2375,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (2) Die Österreichische Ärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrates und des Disziplinarsenates in Rechtssatzform regelmäßig in der Österreichischen Ärztezeitung zu veröffentlichen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12142824","since":"1998-11-11"} -->
+<!-- {"label":"§ 186","id":"NOR40114461","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **10. Abschnitt**
 **Vollzug der Entscheidungen**
@@ -2452,7 +2456,7 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des dritten Haupt
 § 194. Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist (§ 172 Abs. 1) und außer im Falle des § 139 Abs. 10, untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40093984","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 195","id":"NOR40114462","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **4. Hauptstück**
 **Aufsichtsrecht**
@@ -2713,7 +2717,7 @@ in Kraft.
 § 227. Verweise auf die §§ 4, 5, oder 5a in den §§ 207, 210 Abs. 7 sowie 223 beziehen sich, soweit nicht anders angegeben, auf das Ärztegesetz 1998, in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 62/2009.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR40107079","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 228","id":"NOR40114463","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 § 228. Mit 20. Oktober 2007 treten, sofern Abs. 2 nicht anderes bestimmt, § 3a samt Überschrift, § 4 samt Überschrift, § 5 samt Überschrift, § 5a samt Überschrift, § 5b samt Überschrift, § 7 Abs. 1, § 8 Abs. 1 erster Satz, § 8 Abs. 4, § 8 Abs. 5 erster Satz, der Entfall des § 14, die Umbenennung des § 14a in § 14, die Überschrift sowie Abs. 1, Abs. 3 Z 1 und Abs. 4 Z 1 des § 14 (neu), § 15 samt Überschrift, § 24 Abs. 1, § 27 samt Überschrift, § 28, § 30 samt Überschrift, § 32 Abs. 1 und 5, § 33 Abs. 1 und 5, § 35 Abs. 1 und 8, § 36 Abs. 1, § 36a Abs. 1, § 37 samt Überschrift, § 43 Abs. 2, § 44, § 59 Abs. 5, § 63, § 67 Abs. 4, § 68 Abs. 1 Z 1, § 118 Abs. 2 Z 14 und Abs. 3 Z 4, der Entfall des § 118 Abs. 3 Z 5 und 6, § 118 Abs. 9, § 128 Abs. 1 Z 1 und 2, der Entfall des § 214 Abs. 4, § 226 und § 227 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2009 in Kraft.
 
