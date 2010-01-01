@@ -25,10 +25,10 @@ language_status: "official"
 (3) Als entwicklungsfähige Zellen sind befruchtete Eizellen und daraus entwickelte Zellen anzusehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40059099","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40112797","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Zulässigkeit**
-§ 2. (1) Eine medizinisch unterstützte Fortpflanzung ist nur in einer Ehe oder eheähnlichen Lebensgemeinschaft zulässig.
+§ 2. (1) Eine medizinisch unterstützte Fortpflanzung ist nur in einer Ehe oder Lebensgemeinschaft von Personen verschiedenen Geschlechts zulässig.
 (2) Sie ist ferner nur zulässig, wenn nach dem Stand der Wissenschaft und Erfahrung alle anderen möglichen und zumutbaren Behandlungen zur Herbeiführung einer Schwangerschaft durch Geschlechtsverkehr erfolglos gewesen oder aussichtslos sind oder ein Geschlechtsverkehr zur Herbeiführung einer Schwangerschaft den Ehegatten oder Lebensgefährten wegen der ernsten Gefahr der Übertragung einer schweren Infektionskrankheit auf Dauer nicht zumutbar ist.
 (3) Samen, Eizellen, Hoden- oder Eierstockgewebe dürfen auch für eine künftige medizinisch unterstützte Fortpflanzung entnommen und aufbewahrt werden, wenn ein körperliches Leiden oder dessen dem Stand der Wissenschaft entsprechende Behandlung eine ernste Gefahr bewirkt, dass eine Schwangerschaft nicht mehr durch Geschlechtsverkehr herbeigeführt werden kann.
 
