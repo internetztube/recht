@@ -1528,6 +1528,12 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 114. (1) Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß durch die Ehe ein Kind legitimiert wurde.
 (2) Die hinterbliebene eingetragene Partnerin (der hinterbliebene eingetragene Partner) hat keinen Anspruch auf Rente, wenn die eingetragene Partnerschaft erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der eingetragenen Partnerschaft eingetreten ist.
 
+## § 114a
+<!-- {"label":"§ 114a","id":"NOR40120576","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Rente für hinterbliebene eingetragene Partner/Partnerinnen**
+§ 114a. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 112, 113 und 116 sind auf hinterbliebene eingetragene Partner/Partnerinnen mit Ausnahme des § 113 Abs. 7 lit. d sublit. bb sinngemäß anzuwenden.
+
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12095601","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
 
