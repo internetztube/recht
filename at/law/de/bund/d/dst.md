@@ -46,17 +46,13 @@ language_status: "official"
 § 4. Die Bestimmungen dieses Bundesgesetzes sind auch auf die in die Liste der Rechtsanwaltsanwärter eingetragenen Rechtsanwaltsanwärter anzuwenden, soweit im folgenden nichts anderes bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12035246","since":"1991-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40114652","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **Zweiter Abschnitt**
 **Disziplinarrat und Kammeranwalt**
 § 5. (1) Am Sitz jeder Rechtsanwaltskammer ist ein Disziplinarrat zu errichten.
-(2) Der Disziplinarrat besteht einschließlich des Präsidenten aus acht Mitgliedern, wenn in die Liste
-der Rechtsanwälte am 31. Dezember des der Wahl des Disziplinarrats vorangegangenen Kalenderjahrs nicht mehr als 50 Rechtsanwälte
-eingetragen sind, aus elf Mitgliedern, wenn 51 bis 100 Rechtsanwälte
-eingetragen sind, aus 14 Mitgliedern, wenn 101 bis 200 Rechtsanwälte
-eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetragen sind, und aus 35 Mitgliedern, wenn mehr als 800 Rechtsanwälte eingetragen sind.
-(3) Beim Disziplinarrat sind ein Kammeranwalt und ein Stellvertreter desselben zu bestellen. Bei einem Disziplinarrat mit 21 Mitgliedern sind neben dem Kammeranwalt zwei Stellvertreter, bei einem Disziplinarrat mit 35 Mitgliedern fünf Stellvertreter zu bestellen.
+(2) Der Disziplinarrat besteht einschließlich des Präsidenten aus acht Mitgliedern aus dem Kreis der Rechtsanwälte, wenn in die Liste der Rechtsanwälte am 31. Dezember des der Wahl des Disziplinarrats vorangegangenen Kalenderjahrs nicht mehr als 50 Rechtsanwälte eingetragen sind, aus elf Mitgliedern, wenn 51 bis 100 Rechtsanwälte eingetragen sind, aus 14 Mitgliedern, wenn 101 bis 200 Rechtsanwälte eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetragen sind, und aus 35 Mitgliedern, wenn mehr als 800 Rechtsanwälte eingetragen sind. Zusätzlich gehören dem Disziplinarrat zwei Mitglieder aus dem Kreis der Rechtsanwaltsanwärter an.
+(3) Beim Disziplinarrat sind ein Kammeranwalt und ein Stellvertreter desselben aus dem Kreis der in die Liste der Rechtsanwälte eingetragenen Kammermitglieder zu bestellen. Bei einem Disziplinarrat mit 21 Mitgliedern sind neben dem Kammeranwalt zwei Stellvertreter, bei einem Disziplinarrat mit 35 Mitgliedern fünf Stellvertreter jeweils aus dem Kreis der Rechtsanwälte zu bestellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12035247","since":"1991-01-01"} -->
@@ -66,12 +62,12 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40094891","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40114653","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§ 7. (1) Der Präsident und die übrigen Mitglieder des Disziplinarrats sowie der Kammeranwalt und dessen Stellvertreter werden von der Vollversammlung auf dieselbe Art wie der Ausschuß (§ 24 der Rechtsanwaltsordnung) auf drei Jahre gewählt. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
-(2) Ein Rechtsanwalt, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
+§ 7. (1) Der Präsident und die übrigen Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte sowie der Kammeranwalt und dessen Stellvertreter werden von der Vollversammlung auf dieselbe Art wie die Mitglieder des Ausschusses aus dem Kreis der Rechtsanwälte auf vier Jahre, die Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter auf zwei Jahre gewählt (§ 24 RAO). Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
+(2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
-(4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei und bei 35 Mitgliedern vier Vizepräsidenten zu wählen.
+(4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei und bei 35 Mitgliedern vier Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
 (5) Das Ergebnis der Wahlen ist binnen einem Monat dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 8
@@ -80,10 +76,10 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 § 8. Bei Verhinderung des Präsidenten üben dessen Amt die Vizepräsidenten in der Reihenfolge ihrer Amtsdauer aus, bei deren Verhinderung das Mitglied des Disziplinarrats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12035250","since":"1991-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40114654","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§ 9. (1) Zur Festsetzung einer Geschäftsordnung des Disziplinarrats ist die Vollversammlung der Rechtsanwaltskammer zuständig. Die Bestimmungen des § 27 Abs. 4 zweiter Satz und Abs. 5 der Rechtsanwaltsordnung sind sinngemäß anzuwenden.
-(2) Die Geschäftsordnung kann bestimmen, daß im Fall der Neuwahl des gesamten Disziplinarrats die Vizepräsidenten und ein Teil der Mitglieder des Disziplinarrats, der im Jahr nicht mehr als ein Drittel betragen darf und durch Los zu bestimmen ist, schon vor Ablauf der Amtsdauer von drei Jahren ausscheiden, um eine möglichst gleichmäßige Führung der Geschäfte des Disziplinarrats zu gewährleisten.
+§ 9. (1) Zur Festsetzung einer Geschäftsordnung des Disziplinarrats ist die Vollversammlung der Rechtsanwaltskammer zuständig. Die Bestimmungen des § 27 Abs. 4 zweiter Satz, Abs. 5 und 6 RAO sind sinngemäß anzuwenden.
+(2) Die Geschäftsordnung kann bestimmen, dass im Fall der Neuwahl des gesamten Disziplinarrats die Vizepräsidenten und ein Teil der Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte, der im Jahr nicht mehr als ein Drittel betragen darf und durch Los zu bestimmen ist, schon vor Ablauf der Amtsdauer von vier Jahren ausscheiden, um eine möglichst gleichmäßige Führung der Geschäfte des Disziplinarrats zu gewährleisten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12035251","since":"1991-01-01"} -->
@@ -102,9 +98,9 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 § 12. Mitglieder des Disziplinarrats, Kammeranwälte und deren Stellvertreter, gegen die ein Strafverfahren nach der StPO oder ein Disziplinarverfahren anhängig ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Kammeranwalts und des Betroffenen unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, daß der Betroffene sein Amt weiter ausüben kann, solange im Disziplinarverfahren ein Einleitungsbeschluß nicht gefaßt wird. Gegen einen solchen Beschluß ist ein Rechtsmittel nicht zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12035254","since":"1991-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40114655","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§ 13. Das Amt der Mitglieder des Disziplinarrats sowie des Kammeranwalts und dessen Stellvertreter erlischt mit dem Ablauf ihrer Amtsdauer, mit Zurücklegung des Amtes nach § 11 Abs. 1, mit dem Eintritt der Rechtskraft des Erkenntnisses, mit dem über den Betroffenen eine Disziplinarstrafe verhängt wird, sowie mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft. Das Amt ist durch Neuwahl in der nächsten Vollversammlung neu zu besetzen.
+§ 13. Das Amt der Mitglieder des Disziplinarrats sowie des Kammeranwalts und dessen Stellvertreter erlischt mit dem Ablauf ihrer Amtsdauer, mit Zurücklegung des Amtes nach § 11 Abs. 1, mit dem Eintritt der Rechtskraft des Erkenntnisses, mit dem über den Betroffenen eine Disziplinarstrafe verhängt wird, mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft oder mit der Streichung aus der Liste der Rechtsanwaltsanwärter. Das Amt ist durch Neuwahl in der nächsten Vollversammlung neu zu besetzen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12035255","since":"1991-01-01"} -->
@@ -113,9 +109,9 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 (2) Die Mitglieder des Disziplinarrats, der Kammeranwalt und dessen Stellvertreter üben ihre Tätigkeit als Ehrenamt aus. Barauslagen sind ihnen nach Maßgabe der Geschäftsordnung aus der Kammerkasse zu ersetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12035256","since":"1991-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40114656","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und, außer im Fall des § 29, aus vier weiteren Mitgliedern bestehen. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
+§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und, außer im Fall des § 29, aus vier weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass Beschuldigter ein Rechtsanwaltsanwärter ist. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
 (2) Der Präsident des Disziplinarrats hat die Senate, die über einstweilige Maßnahmen beschließen (§ 19), sowie die erkennenden Senate (§ 30) jährlich nach der Vollversammlung der Rechtsanwaltskammer zu bilden und die Geschäfte unter ihnen im vorhinein zu verteilen. Gleichzeitig ist die Reihenfolge zu bestimmen, in der die weiteren Mitglieder des Disziplinarrats bei Verhinderung eines Senatsmitglieds in die Senate eintreten. Die Geschäftsverteilung ist durch Anschlag in der Rechtsanwaltskammer bekanntzugeben. Die Zusammensetzung der Senate darf nur im Fall unbedingten Bedarfs abgeändert werden.
 (3) Alle anderen zu bildenden Senate hat der Präsident des Disziplinarrats unter Bedachtnahme auf eine möglichst gleichmäßige Belastung der einzelnen Mitglieder sowie auf mögliche Ausschließungs- und Befangenheitsgründe zusammenzusetzen.
 (4) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn mindestens vier Senatsmitglieder dafür stimmen.
@@ -433,12 +429,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 58. Gegen prozeßleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40094898","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 59","id":"NOR40114657","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **Siebenter Abschnitt**
 **Oberste Berufungs- und Disziplinarkommission**
 § 59. (1) Die Oberste Berufungs- und Disziplinarkommission besteht einschließlich des Präsidenten und des Vizepräsidenten aus mindestens 8 und höchstens 16 Richtern des Obersten Gerichtshofs und aus 32 Rechtsanwälten (Anwaltsrichtern). Sie hat ihren Sitz in Wien.
-(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von fünf Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für fünf Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
+(2) Die Richter werden vom Bundesminister für Justiz nach Anhörung des Präsidenten des Obersten Gerichtshofs und des Präsidenten der Obersten Berufungs- und Disziplinarkommission jeweils zum 1. Jänner auf die Dauer von sechs Jahren ernannt. Die Anwaltsrichter werden von den Rechtsanwaltskammern für sechs Kalenderjahre gewählt. Eine neuerliche Ernennung oder Wiederwahl ist zulässig. Die Rechtsanwaltskammern haben das Ergebnis der Wahl dem Österreichischen Rechtsanwaltskammertag und dem Präsidenten der Obersten Berufungs- und Disziplinarkommission mitzuteilen und im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 (3) Wählbar sind nur Rechtsanwälte, die seit wenigstens zehn Jahren in die Liste der Rechtsanwälte einer Rechtsanwaltskammer eingetragen sind. Ein Mitglied der Obersten Berufungs- und Disziplinarkommission darf nicht zugleich Mitglied des Ausschusses oder Disziplinarrats, Kammeranwalt oder Stellvertreter des Kammeranwalts einer Rechtsanwaltskammer sein.
 (4) Im übrigen gelten für die Wählbarkeit der Anwaltsrichter, für den Wahlvorgang und für die Ablehnung, Rücklegung sowie das Erlöschen des Amtes sinngemäß die Bestimmungen für den Disziplinarrat (§§ 7, 11 und 13). Über die Ablehnung und Rücklegung des Amtes durch ein Mitglied der Obersten Berufungs- und Disziplinarkommission entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Das Amt eines Mitglieds aus dem Kreis der Richter erlischt jedenfalls, wenn der Richter aus dem Personalstand des Obersten Gerichtshofs ausscheidet.
 (5) Scheidet ein Mitglied während der Amtsdauer aus, so ist für den Rest der Amtsdauer ein neues Mitglied nach Abs. 2 zu ernennen beziehungsweise in der nächsten Plenarversammlung zu wählen.
@@ -454,9 +450,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 61. Die Rechtsanwaltskammer Wien wählt zwölf, die Rechtsanwaltskammern für Steiermark und Oberösterreich wählen je vier, die übrigen Rechtsanwaltskammern je zwei Anwaltsrichter der Obersten Berufungs- und Disziplinarkommission. Die Kammern können auch Anwaltsrichter wählen, die einer anderen Kammer angehören.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40097944","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 62","id":"NOR40114658","since":"2010-01-01"} -->
 
-§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von fünf Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen erhält, wobei für die Wahl zum Präsidenten zusätzlich die Mehrheit der Stimmen der Mitglieder aus dem Kreis der Richter und für die Wahl zum Vizepräsidenten zusätzlich die Mehrheit der Stimmen aus dem Kreis der Rechtsanwälte erforderlich ist.
+§ 62. (1) Die Vollversammlung der Mitglieder der Obersten Berufungs- und Disziplinarkommission wählt aus ihren Mitgliedern in geheimer Wahl mittels Stimmzettel auf die Dauer von sechs Jahren den Präsidenten aus dem Kreis der Richter und den Vizepräsidenten aus dem Kreis der Rechtsanwälte. Als gewählt gilt jeweils diejenige Person, die die meisten abgegebenen Stimmen erhält, wobei für die Wahl zum Präsidenten zusätzlich die Mehrheit der Stimmen der Mitglieder aus dem Kreis der Richter und für die Wahl zum Vizepräsidenten zusätzlich die Mehrheit der Stimmen aus dem Kreis der Rechtsanwälte erforderlich ist.
 (2) Bei der Wahl ist die Vertretung durch ein anderes, schriftlich hiezu bevollmächtigtes Mitglied zulässig.
 (3) Der Präsident hat das Ergebnis der Wahl dem Bundesminister für Justiz und dem Österreichischen Rechtsanwaltskammertag mitzuteilen.
 (4) Bei Verhinderung des Präsidenten übt dessen Amt der Vizepräsident aus, bei dessen Verhinderung das Mitglied der Obersten Berufungs- und Disziplinarkommission aus dem Kreis der Richter mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.
@@ -564,13 +560,13 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Im übrigen sind die Bestimmungen der Strafprozeßordnung im Disziplinarverfahren auch insoweit sinngemäß anzuwenden, als sich aus diesem Bundesgesetz nichts anderes ergibt und die Anwendung der Bestimmungen der Strafprozeßordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12035319","since":"1991-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40114659","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **Elfter Abschnitt**
 **Aufsichtsrecht des Bundesministers für Justiz**
-§ 78. (1) Das Aufsichtsrecht des Bundesministers für Justiz umfaßt die Sorge für die gesetzmäßige Führung der Geschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist der Bundesminister für Justiz berechtigt, sich jederzeit von der Geschäftsführung des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission sowie vom Stand der anhängigen Disziplinarverfahren zu unterrichten und die Beseitigung diesbezüglicher Mißstände zu verlangen.
+§ 78. (1) Die dem Disziplinarrat gesetzlich übertragenen Aufgaben sind von diesem im eigenen Wirkungsbereich zu besorgen. Das Aufsichtsrecht des Bundesministers für Justiz umfaßt die Sorge für die gesetzmäßige Führung der Geschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist der Bundesminister für Justiz berechtigt, sich jederzeit von der Geschäftsführung des Disziplinarrats und der Obersten Berufungs- und Disziplinarkommission sowie vom Stand der anhängigen Disziplinarverfahren zu unterrichten und die Beseitigung diesbezüglicher Mißstände zu verlangen. Im Rahmen der Aufsicht kommt dem Bundesminister für Justiz nach § 6 auch das Recht zu, über einvernehmlichen Antrag von Rechtsanwaltskammern desselben Oberlandesgerichtssprengels, bei Vorliegen der Voraussetzungen des § 6 Abs. 2 auch ohne einen solchen, durch Verordnung einen gemeinsamen Disziplinarrat am Sitz einer dieser Kammern zu errichten.
 (2) Werden die Mißstände nicht beseitigt, so ist der Bundesminister für Justiz berechtigt, den Disziplinarrat aufzulösen, wenn die gesetzmäßige Führung der Geschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren nicht anders gewährleistet werden kann. In diesem Fall ist eine Neuwahl durchzuführen.
-(3) Der Ausschuß der Rechtsanwaltskammer hat zum Ende eines jeden Jahres dem Bundesminister für Justiz ein Verzeichnis der eingegangenen Anzeigen sowie der erledigten und der noch anhängigen Disziplinarverfahren vorzulegen.
+(3) Der Ausschuß der Rechtsanwaltskammer hat zum Ende eines jeden Jahres dem Bundesminister für Justiz ein Verzeichnis der eingegangenen Anzeigen sowie der erledigten und der noch anhängigen Disziplinarverfahren vorzulegen. Dabei sind Verfahren, die einen Verstoß gegen die Bestimmungen zum Inhalt haben, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, gesondert auszuweisen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12035320","since":"1991-01-01"} -->
