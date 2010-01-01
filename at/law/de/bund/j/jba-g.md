@@ -27,7 +27,7 @@ language_status: "official"
 (7) Eine Außenstelle ist nicht als Zweigniederlassung im Firmenbuch einzutragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099799","since":"2009-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40114073","since":"2010-01-01","amended_by":"BGBl. I Nr. 137/2009"} -->
 
 **2. Abschnitt**
 **Aufgaben und Grundsätze**
@@ -47,9 +47,10 @@ language_status: "official"
 - 11. die sozialarbeiterische Betreuung der Insassen von Justizanstalten.
 (3) Die Leitungsfunktionen des Betreuungsbereichs der Justizanstalten und die im Zusammenhang mit der Besorgung von Betreuungsaufgaben stehenden exekutiven Aufgaben werden von Beamten und Vertragsbediensteten des Bundes wahrgenommen. Die Wahrnehmung der Dienst- und Fachaufsicht über das von der Justizbetreuungsagentur zur Verfügung gestellte Betreuungspersonal obliegt den Leitungen der Justizanstalten.
 (4) Für die Aufgabe gemäß Abs. 1 besteht Betriebspflicht. Die Justizbetreuungsagentur ist zur Annahme von Aufträgen gemäß Abs. 1 verpflichtet und hat diese in vertretbarem Zeitraum auszuführen. Die Bundesministerin für Justiz schließt mit der Justizbetreuungsagentur eine Rahmenvereinbarung ab, in der Art und Weise der Erfüllung dieser Aufgabe näher bestimmt und Grundsätze für das zu leistende Entgelt und dessen Verrechnung festgelegt werden. Vor Abschluss dieser Rahmenvereinbarung ist die Personalvertretung anzuhören.
-(5) Die Justizbetreuungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung ihrer Aufgaben notwendig und nützlich sind.
+(5) Die Justizbetreuungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung ihrer Aufgaben notwendig und nützlich sind. Die Justizbetreuungsagentur ist auch berechtigt, Verträge über die Bereitstellung von Kinderbeiständen abzuschließen. Für die Erfüllung der Pflichten aus diesen Verträgen besteht Betriebspflicht.
+(5a) Die Justizbetreuungsagentur ist überdies berechtigt, Verträge über die Bereitstellung von Experten abzuschließen, deren spezifische Fachkenntnis innerhalb der Justiz nicht verfügbar, aber für die Bearbeitung komplexer oder besonders umfangreicher Ermittlungsverfahren oder gerichtlicher Verfahren zweckmäßig ist, abzuschließen. Für die Erfüllung der Pflichten aus diesen Verträgen besteht Betriebspflicht.
 (6) Die Justizbetreuungsagentur ist verpflichtet, für die erforderliche strafvollzugsspezifische Aus- und Fortbildung des eingesetzten Personals zu sorgen. Zu diesem Zweck können Veranstaltungen der Strafvollzugsakademie in Anspruch genommen werden.
-(7) Auf Personal, das Justizanstalten von der Justizbetreuungsagentur überlassen wird, finden § 35 Abs. 2 Z 1 und § 90 Abs. 2 Z 1 Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, sowie sich aus einer nach § 15 Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, erlassenen Verordnung ergebende Einschränkungen keine Anwendung.
+(7) Auf Personal, das Justizanstalten von der Justizbetreuungsagentur überlassen wird, finden § 35 Abs. 2 Z 1 und § 90 Abs. 2 Z 1 Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, der 3. Abschnitt (§§ 10 bis 14) des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr.196/1988, sowie sich aus einer nach § 15 Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, erlassenen Verordnung ergebende Einschränkungen keine Anwendung.
 (8) Die Justizbetreuungsagentur ist nicht Mitglied der Wirtschaftskammern und Fachorganisationen im Sinne des § 2 Wirtschaftskammergesetz 1998, BGBl. I Nr. 103/1998.
 
 ## § 3
@@ -67,10 +68,10 @@ language_status: "official"
 § 4. Die Justizbetreuungsagentur hat dafür Sorge zu tragen, dass das für die Betreuung der Insassen in Justizanstalten zur Verfügung gestellte Personal die anerkannten Methoden insbesondere der Psychiatrie, Psychotherapie, (klinischen) Psychologie, Medizin, Zahnmedizin, Physiotherapie, Ergotherapie, Logopädie, Pflege, Pädagogik und Sozialarbeit beachtet und die Erreichung der Vollzugszwecke nach dem Strafvollzugsgesetz sowie die Aufrechterhaltung der Sicherheit und Ordnung in den Justizanstalten unterstützt, soweit dies im Zusammenhang mit der Erfüllung von Betreuungsaufgaben steht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40099802","since":"2009-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40114074","since":"2010-01-01","amended_by":"BGBl. I Nr. 137/2009"} -->
 
 **Verschwiegenheitspflicht**
-§ 5. (1) Die von der Justizbetreuungsagentur zur Erfüllung ihrer Aufgaben gemäß § 2 eingesetzten Personen sind hinsichtlich der von ihnen betreuten oder behandelten Personen gegenüber den Vollzugsbehörden und den Vollzugsgerichten zur Auskunft über die Diagnose, die Behandlungsmethode, die voraussichtliche Dauer der Behandlung sowie allfällige Verstärkungen oder Abschwächungen des Krankheitsbildes und über Zustände des Behandelten oder Betreuten mit besonderer Krisenhaftigkeit oder Gefährlichkeit, unabhängig davon, ob sich die Krisenhaftigkeit oder Gefährlichkeit gegen den Betroffenen selbst oder dritte Personen richtet, verpflichtet.
+§ 5. (1) Die von der Justizbetreuungsagentur zur Erfüllung ihrer Aufgaben gemäß § 2 Abs. 2 eingesetzten Personen sind hinsichtlich der von ihnen betreuten oder behandelten Personen gegenüber den Vollzugsbehörden und den Vollzugsgerichten zur Auskunft über die Diagnose, die Behandlungsmethode, die voraussichtliche Dauer der Behandlung sowie allfällige Verstärkungen oder Abschwächungen des Krankheitsbildes und über Zustände des Behandelten oder Betreuten mit besonderer Krisenhaftigkeit oder Gefährlichkeit, unabhängig davon, ob sich die Krisenhaftigkeit oder Gefährlichkeit gegen den Betroffenen selbst oder dritte Personen richtet, verpflichtet.
 (2) Im Übrigen sind die von der Justizbetreuungsagentur zur Erfüllung ihrer Aufgaben gemäß § 2 eingesetzten Personen über alle ihnen aus ihrer dienstlichen Tätigkeit bekannt gewordenen Tatsachen einschließlich automationsunterstützt verarbeiteter Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, gegenüber jedermann zur Verschwiegenheit verpflichtet, soweit nicht berufsrechtlich anderes bestimmt ist.
 
 ## § 6
