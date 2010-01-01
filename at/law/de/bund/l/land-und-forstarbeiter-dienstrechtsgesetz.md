@@ -13,13 +13,14 @@ language_status: "official"
 # Land- und Forstarbeiter-Dienstrechtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12114051","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40113172","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **1. ABSCHNITT**
 **Geltungsbereich**
-§1. (1) Dieses Bundesgesetz ist auf die Land- und Forstarbeiter des Bundes, ausgenommen die ständig bei der Verwaltung der Bundesgärten verwendeten Arbeiter, anzuwenden.
+§ 1. (1) Dieses Bundesgesetz ist auf die Land- und Forstarbeiter des Bundes, ausgenommen die ständig bei der Verwaltung der Bundesgärten verwendeten Arbeiter, anzuwenden.
 (2) Land- und Forstarbeiter im Sinne dieses Bundesgesetzes sind jene Personen, die vertragsmäßig Dienstleistungen in land- und forstwirtschaftlichen Betrieben des Bundes gegen Entgelt verrichten und nicht vorwiegend zur Leistung höherer oder kaufmännischer Dienste oder zu Kanzleiarbeiten angestellt sind.
 (3) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+(4) Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Land- und Forstarbeiterinnen oder Land- und Forstarbeitern nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 15 Abs. 3 und § 23 Abs. 2 Z 2, 3 und 4.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12099415","since":"1980-07-01"} -->
