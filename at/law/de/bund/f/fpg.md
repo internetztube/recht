@@ -22,7 +22,7 @@ language_status: "official"
 (2) Auf Asylwerber (§ 2 Z 14 des Bundesgesetzes über die Gewährung von Asyl - AsylG 2005, BGBl. I Nr. 100) sind die §§ 41 bis 43, 53, 58, 68, 69, 72 und 76 Abs. 1 nicht anzuwenden. Ein vor Stellung des Antrages auf internationalen Schutz eingeleitetes Aufenthaltsverbotsverfahren ist nach Stellung eines solchen Antrages als Verfahren zur Erlassung eines Rückkehrverbotes weiterzuführen. Es ist nur über das Rückkehrverbot abzusprechen. Auf Fremde, denen der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt, sind darüber hinaus die §§ 39, 60 und 76 nicht anzuwenden. Die Durchsetzung einer Ausweisung oder eines Aufenthaltsverbotes gegen einen Asylwerber ist erst zulässig, wenn die Ausweisung nach § 10 AsylG 2005 durchgesetzt werden kann. Ein Rückkehrverbot kann gegen einen Fremden, dem der Status des subsidiär Schutzberechtigten zuerkannt wurde, erlassen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40071677","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40112980","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begriffsbestimmungen**
 §2. (1) Einreisetitel sind Visa (§20), Bewilligungen zur Wiedereinreise während der Gültigkeitsdauer eines Aufenthaltsverbotes (§72) und besondere Bewilligungen während zwölf Monaten nach einer Zurückweisung, einer Zurückschiebung oder einer Ausweisung (§73).
@@ -80,7 +80,7 @@ language_status: "official"
 Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40104944","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40112510","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sachliche Zuständigkeit im Inland**
 §5. (1) Den Fremdenpolizeibehörden erster Instanz obliegt
@@ -91,18 +91,22 @@ Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
 - 5. die Vorschreibung von Kosten nach §113.
 (2) Der Bundesminister für Inneres kann, wenn dies der Erleichterung des Reiseverkehrs dient oder im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist, durch Verordnung die Fremdenpolizeibehörden erster Instanz ermächtigen, bei bestimmten Grenzübergangsstellen Visa zu erteilen.
 (3) Die Erteilung von Visa mit Ausnahme von Flugtransitvisa obliegt ausschließlich jenen Fremdenpolizeibehörden erster Instanz, auf die sich eine Ermächtigung gemäß Abs.2 bezieht. Die Fremdenpolizeibehörden erster Instanz sind ermächtigt, Visa B und C sowie von Österreich erteilte Visa D und D+C an Grenzübergangsstellen für ungültig zu erklären.
-(4) Die Erteilung oder die Ungültigerklärung von Dienstvisa und Visa gemäß §21 Abs.9 obliegt dem Bundesminister für Inneres, jene von Diplomatenvisa dem Bundesminister für auswärtige Angelegenheiten.
+(4) Die Erteilung oder die Ungültigerklärung von Dienstvisa und Visa gemäß §21 Abs.8 obliegt dem Bundesminister für Inneres, jene von Diplomatenvisa dem Bundesminister für europäische und internationale Angelegenheiten.
 (5) Durch zwischenstaatliche Vereinbarungen, die Erleichterungen des Reiseverkehrs für Fremde in grenznahen Gebieten der Republik Österreich vorsehen (§17 Abs.2), können auch andere als die Fremdenpolizeibehörden erster Instanz zur Ausstellung sowie Gegenzeichnung der im Rahmen einer solchen Vereinbarung für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente bestimmt werden.
 (6) Enthält eine der in Abs.5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Fremdenpolizeibehörden erster Instanz. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40067810","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40112511","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Örtliche Zuständigkeit im Inland**
 §6. (1) Die örtliche Zuständigkeit im Inland richtet sich nach dem Hauptwohnsitz im Sinn des §1 Abs.7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes1991 - MeldeG), BGBl. Nr.9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
 (2) Hat der Fremde keinen Wohnsitz im Bundesgebiet, richtet sich die Zuständigkeit nach seinem Aufenthalt zum Zeitpunkt des ersten behördlichen Einschreitens nach diesem Bundesgesetz.
 (3) Die örtliche Zuständigkeit zur Erteilung eines Visums bei einer Grenzübergangsstelle richtet sich nach dem Aufenthalt; ihr steht ein Wohnsitz im Inland nicht entgegen.
-(4) Die örtliche Zuständigkeit zur Ungültigerklärung eines Visums, zur Erlassung und zum Widerruf eines Abschiebungsaufschubes, zum Widerruf einer Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Aufenthaltsverbotes und einer besondere Bewilligung während zwölf Monaten nach einer Zurückweisung, einer Zurückschiebung oder einer Ausweisung sowie zur Verhängung der Schubhaft und zur Abschiebung richtet sich nach dem Aufenthalt.
+(4) Die örtliche Zuständigkeit zur Ungültigerklärung eines Visums, zum Widerruf einer Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Aufenthaltsverbotes und zum Widerruf einer besonderen Bewilligung während achtzehn Monaten nach einer Zurückweisung, einer Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung sowie zur Verhängung der Schubhaft und zur Abschiebung richtet sich nach dem Aufenthalt.
+(4a) Die Zuständigkeit zur weiteren Besorgung der Fremdenpolizei (§2 Abs.2) verbleibt bei jener Behörde, welche die Abschiebung veranlasst hat. Diese Zuständigkeit endet
+- 1. mit der Ausreise des Fremden;
+- 2. zwei Monate nach der ursprünglichen Veranlassung der Abschiebung gemäß §46 oder
+- 3. mit dem Ende der Schubhaft oder des gelinderen Mittels, sofern diese Maßnahme über den Zeitraum gemäß Z2 hinaus andauert.
 (5) Die Aufhebung eines Aufenthaltsverbotes obliegt der Fremdenpolizeibehörde, die das Aufenthaltsverbot in erster Instanz erlassen hat.
 (6) Für keinen Aufschub duldende Maßnahmen und Maßnahmen zur Kontrolle der Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise ist die Fremdenpolizeibehörde zuständig, in deren Sprengel sich der Fremde aufhält oder über deren Sprengel der Fremde nach Österreich ein- oder ausreisen will.
 (7) Wird der Fremde in einem öffentlichen Beförderungsmittel während einer Reisebewegung gemäß §39 festgenommen, richtet sich die örtliche Zuständigkeit für alle Maßnahmen, die aufgrund der Festnahme zu setzen sind, nach der nächstgelegenen Ausstiegsstelle, an der das Verlassen des Beförderungsmittels gemäß dem Fahrplan des Beförderungsunternehmers möglich ist.
@@ -110,32 +114,32 @@ Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
 (9) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsstrafverfahren richtet sich in jenen Fällen des Abs.7, in denen diese nach der Ausstiegsstelle bestimmt wird, nach dieser; in allen anderen Fällen nach dem Verwaltungsstrafgesetz1991 - VStG, BGBl. Nr.52.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40067811","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40112512","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
-Sachliche Zuständigkeit im Ausland
-§7. Im Ausland obliegt
-- 1. die Erteilung, die Versagung und die Ungültigerklärung von Visa, die Erteilung von humanitären Visa (§22) nur mit Zustimmung des Bundesministers für Inneres;
-- 2. die Erteilung, die Versagung und der Widerruf von Wiedereinreisebewilligungen (§72) nur mit Zustimmung des Bundesministers für Inneres;
-- 3. die Erteilung, die Versagung und die Ungültigerklärung von besonderen Bewilligungen während zwölf Monaten nach einer Zurückweisung einer Zurückschiebung oder einer Ausweisung,
+**Sachliche Zuständigkeit im Ausland**
+§ 7. Im Ausland obliegt
+- 1. die Erteilung, die Versagung und die Ungültigerklärung von Visa, die Erteilung von humanitären Visa (§ 22) nur mit Zustimmung des Bundesministers für Inneres;
+- 2. die Erteilung, die Versagung und der Widerruf von Wiedereinreisebewilligungen (§ 72) nur mit Zustimmung des Bundesministers für Inneres;
+- 3. die Erteilung, die Versagung und die Ungültigerklärung von besonderen Bewilligungen während achtzehn Monaten nach einer Zurückweisung einer Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung,
 - 4. die Ausstellung, die Einschränkung des Geltungsbereiches, die Versagung und die Entziehung von Fremdenpässen und Konventionsreisepässen, ausgenommen die Erstausstellung, sowie
 - 5. die Ausstellung von Rückkehrausweisen für Staatsbürger eines Mitgliedstaates der Europäischen Union
 den Vertretungsbehörden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40067812","since":"2006-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40112513","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Örtliche Zuständigkeit im Ausland**
-§8. (1) Die örtliche Zuständigkeit zur Vornahme von Amtshandlungen nach diesem Bundesgesetz richtet sich im Ausland, sofern nichts anderes bestimmt ist, nach dem Wohnsitz des Fremden. Auf Weisung des Bundesministers für auswärtige Angelegenheiten kann jede Berufsvertretungsbehörde tätig werden.
+§ 8. (1) Die örtliche Zuständigkeit zur Vornahme von Amtshandlungen nach diesem Bundesgesetz richtet sich im Ausland, sofern nichts anderes bestimmt ist, nach dem Wohnsitz des Fremden. Auf Weisung des Bundesministers für europäische und internationale Angelegenheiten kann jede Berufsvertretungsbehörde tätig werden.
 (2) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40071678","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40112514","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Berufungen**
 § 9. (1) (Verfassungsbestimmung) Über Berufungen gegen Entscheidungen nach diesem Bundesgesetz entscheiden, sofern nicht anderes bestimmt ist,
 - 1. im Fall von EWR-Bürgern, Schweizer Bürgern und begünstigten Drittstaatsangehörigen die unabhängigen Verwaltungssenate in den Ländern und
 - 2. in allen anderen Fällen die Sicherheitsdirektionen in letzter Instanz.
-(2) Gegen die Versagung, die Bewilligung und den Widerruf eines Durchsetzungsaufschubes ist eine Berufung nicht zulässig. Gegen die Versagung, die Bewilligung und den Widerruf eines Abschiebungsaufschubes sowie gegen die Anordnung der Schubhaft ist weder eine Vorstellung noch eine Berufung zulässig. Gegen die Versagung der Ausstellung einer Unbedenklichkeitsbescheinigung ist eine Berufung nicht zulässig.
+(2) Gegen die Versagung, die Bewilligung und den Widerruf eines Durchsetzungsaufschubes ist eine Berufung nicht zulässig. Gegen die Anordnung der Schubhaft ist weder eine Vorstellung noch eine Berufung zulässig. Gegen die Versagung der Ausstellung einer Unbedenklichkeitsbescheinigung, einer Karte für Geduldete und einer Identitätskarte für Fremde sowie gegen den Entzug einer Karte für Geduldete und einer Identitätskarte für Fremde ist eine Berufung nicht zulässig.
 (3) Gegen Entscheidungen über Anträge auf Erteilung von Einreisetiteln (§ 2 Abs. 1) an andere als begünstigte Drittstaatsangehörige (Abs. 4) ist eine Berufung nicht zulässig.
 (4) Über Berufungen gegen Entscheidungen über Anträge auf Erteilung von Einreisetiteln an begünstigte Drittstaatsangehörige durch Behörden gemäß § 8 ist jener unabhängige Verwaltungssenat zuständig, in dessen Sprengel sich der Wohnsitz oder beabsichtige Wohnsitz des Fremden befindet. Steht dieser Wohnsitz nicht fest, entscheidet der unabhängige Verwaltungssenat des Landes Wien.
 (5) Über Berufungen gegen sonstige Entscheidungen durch Behörden gemäß § 8 entscheidet der Bundesminister für Inneres. Dieser ist für diesen Bereich sachlich in Betracht kommende Oberbehörde.
@@ -162,15 +166,21 @@ den Vertretungsbehörden.
 (6) Kann dem Antrag auf Erteilung eines Einreisetitels auf Grund zwingender außenpolitischer Rücksichten oder aus Gründen der nationalen Sicherheit nicht stattgegeben werden, so ist die Vertretungsbehörde, in den Fällen des Abs. 5 der Bundesminister für Inneres, ermächtigt, sich auf den Hinweis des Vorliegens zwingender Versagungsgründe zu beschränken. Der maßgebliche Sachverhalt muss auch in diesen Fällen im Akt nachvollziehbar sein.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40067816","since":"2006-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40112515","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sonderbestimmungen für Minderjährige**
-§12. (1) Minderjährige Fremde, die das 16. Lebensjahr vollendet haben, sind in Verfahren nach den Hauptstücken 2 bis 10 handlungsfähig. Sie können zu einer mündlichen Verhandlung einen gesetzlichen Vertreter und eine an der Sache nicht beteiligte Person ihres Vertrauens beiziehen.
-(2) Der gesetzliche Vertreter eines Fremden nach Abs.1 hat das Recht,
+§ 12. (1) Minderjährige Fremde, die das 16. Lebensjahr vollendet haben, sind in Verfahren nach den Hauptstücken 2 bis 10 handlungsfähig. Sie können zu einer mündlichen Verhandlung einen gesetzlichen Vertreter und eine an der Sache nicht beteiligte Person ihres Vertrauens beiziehen.
+(2) Der gesetzliche Vertreter eines Fremden nach Abs. 1 hat das Recht,
 - 1. auch gegen den Willen des Minderjährigen Akteneinsicht zu nehmen und zu dessen Gunsten Beweisanträge zu stellen und
 - 2. innerhalb der einer Partei offen stehenden Frist Rechtsmittel einzulegen, Beschwerden einzubringen und Anträge auf Wiedereinsetzung in den vorigen Stand oder auf Wiederaufnahme des Verfahrens zu stellen.
 (3) Minderjährige Fremde, die das 16. Lebensjahr noch nicht vollendet haben und deren Interessen von ihrem gesetzlichen Vertreter nicht wahrgenommen werden können, können im eigenen Namen nur Verfahrenshandlungen zu ihrem Vorteil setzen. Gesetzlicher Vertreter wird mit Einleitung eines solchen Verfahrens der Jugendwohlfahrtsträger der Hauptstadt des Bundeslandes, in dem sich der Minderjährige aufhält. Wäre dieselbe Behörde für das fremdenpolizeiliche Verfahren und die Vertretung zuständig, so wird der örtlich nächstgelegene Jugendwohlfahrtsträger gesetzlicher Vertreter.
-(4) Die Feststellung des Alters eines Fremden obliegt der Fremdenpolizeibehörde im Rahmen des Ermittlungsverfahrens. Zur Klärung des Sachverhaltes kann insbesondere auch ein Amtsarzt hinzugezogen werden. Behauptet ein Fremder, ein bestimmtes Lebensjahr noch nicht vollendet zu haben und daher minderjährig zu sein, so ist - außer im Fall offenkundiger Unrichtigkeit - unverzüglich mit dem zuständigen Jugendwohlfahrtsträger Kontakt aufzunehmen und dieser zu hören. Die Weigerung des Fremden, an der Klärung des Sachverhaltes mitzuwirken, ist von der Fremdenpolizeibehörde im Rahmen der Beweiswürdigung zu berücksichtigen.
+(4) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann die Behörde im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 25 AsylG 2005) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen. Behauptet ein Fremder, ein bestimmtes Lebensjahr noch nicht vollendet zu haben und daher minderjährig zu sein, so ist – außer im Fall offenkundiger Unrichtigkeit – unverzüglich mit dem zuständigen Jugendwohlfahrtsträger Kontakt aufzunehmen und dieser zu hören.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40112549","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+
+**Nachweis eines Verwandtschaftsverhältnisses**
+§ 12a. Gelingt es einem Fremden nicht, ein behauptetes Verwandtschaftsverhältnis, auf das er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, so hat ihm die Behörde auf sein Verlangen und auf seine Kosten die Vornahme einer DNA-Analyse zu ermöglichen. Der Fremde ist über diese Möglichkeit zu belehren. Das mangelnde Verlangen des Fremden auf Vornahme einer DNA-Analyse ist keine Weigerung des Fremden, an der Klärung des Sachverhaltes mitzuwirken. Im weiteren Verfahren darf nur die Information über das Verwandtschaftsverhältnis verarbeitet werden; allenfalls darüber hinaus gehende Daten sind zu löschen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40067817","since":"2006-01-01"} -->
@@ -192,40 +202,39 @@ den Vertretungsbehörden.
 (2) Organe, die dem Bundesminister für Inneres oder dem Sicherheitsdirektor beigegeben, unterstellt oder zugeteilt sind, haben die Behörde zu verständigen, der sie beigegeben, unterstellt oder zugeteilt sind. Für diese Organe gilt darüber hinaus Abs. 1 insoweit, als sie im Rahmen der Zuständigkeit einer Fremdenpolizeibehörde erster Instanz tätig werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40067819","since":"2006-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40112516","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **4. Hauptstück**
-**Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise**
-Fremder
+**Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise Fremder**
 **1. Abschnitt**
 **Rechtmäßigkeit der Einreise, Passpflicht und Sichtvermerkspflicht**
-Voraussetzung für die rechtmäßige Einreise in das Bundesgebiet
-§15. (1) Fremde brauchen, soweit durch Bundesgesetz oder durch zwischenstaatliche Vereinbarung nicht anderes bestimmt ist oder nicht anderes internationalen Gepflogenheiten entspricht, zur rechtmäßigen Einreise in das Bundesgebiet ein gültiges Reisedokument (Passpflicht).
-(2) Passpflichtige Fremde brauchen, soweit dies nicht durch Bundesgesetz, durch zwischenstaatliche Vereinbarungen oder durch unmittelbar anwendbare Rechtsakte der Europäischen Union anders bestimmt ist, zur rechtmäßigen Einreise in das Bundesgebiet ein Visum (Sichtvermerkspflicht). Fremde, die eine gültige Aufenthaltsberechtigung, eine besondere Bewilligung während zwölf Monaten nach einer Zurückweisung, Zurückschiebung oder Ausweisung oder eine Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Aufenthaltsverbotes innehaben, entsprechen der Sichtvermerkspflicht.
-(3) Reist der Fremde über eine Außengrenze oder eine Binnengrenze, wenn deren Überschreiten im Sinn des §10 Abs.2 des Bundesgesetzes über die Durchführung von Personenkontrollen aus Anlass des Grenzübertrittes (Grenzkontrollgesetzes - GrekoG), BGBl. Nr.435/1996, nur an Grenzübergangsstellen vorgesehen ist, in das Bundesgebiet ein, so ist die Einreise rechtmäßig, wenn dies ohne Umgehung der Grenzkontrolle erfolgt.
+**Voraussetzung für die rechtmäßige Einreise in das Bundesgebiet**
+§ 15. (1) Fremde brauchen, soweit durch Bundesgesetz oder durch zwischenstaatliche Vereinbarung nicht anderes bestimmt ist oder nicht anderes internationalen Gepflogenheiten entspricht, zur rechtmäßigen Einreise in das Bundesgebiet ein gültiges Reisedokument (Passpflicht).
+(2) Passpflichtige Fremde brauchen, soweit dies nicht durch Bundesgesetz, durch zwischenstaatliche Vereinbarungen oder durch unmittelbar anwendbare Rechtsakte der Europäischen Union anders bestimmt ist, zur rechtmäßigen Einreise in das Bundesgebiet ein Visum (Sichtvermerkspflicht). Fremde, die eine gültige Aufenthaltsberechtigung, eine besondere Bewilligung während achtzehn Monaten nach einer Zurückweisung, Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung oder eine Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Aufenthaltsverbotes innehaben, entsprechen der Sichtvermerkspflicht.
+(3) Reist der Fremde über eine Außengrenze oder eine Binnengrenze, wenn deren Überschreiten im Sinn des § 10 Abs. 2 des Bundesgesetzes über die Durchführung von Personenkontrollen aus Anlass des Grenzübertrittes (Grenzkontrollgesetzes - GrekoG), BGBl. Nr. 435/1996, nur an Grenzübergangsstellen vorgesehen ist, in das Bundesgebiet ein, so ist die Einreise rechtmäßig, wenn dies ohne Umgehung der Grenzkontrolle erfolgt.
 (4) Die Einreise eines Fremden ist ferner dann rechtmäßig,
 - 1. wenn kein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat;
 - 2. wenn der Fremde, obwohl ein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat, einen Aufenthaltstitel eines Vertragsstaates oder einen Einreisetitel Österreichs besitzt;
 - 3. wenn die Einreise an der allenfalls zur Benützung vorgeschriebenen Grenzübergangsstelle erfolgt oder
-- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§19 Abs.4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§48 Abs.1) oder auf Grund einer Durchlieferungsbewilligung gemäß §67 des Bundesgesetzes vom 4.Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes - ARHG), BGBl. Nr.529, eingereist ist.
+- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 48 Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes - ARHG), BGBl. Nr. 529, eingereist ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40067820","since":"2006-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40112517","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **2. Abschnitt**
 **Bestimmungen zur Passpflicht**
 **Allgemeine Bestimmungen**
-§16. (1) Sofern öffentliche, insbesondere pass- und fremdenpolizeiliche sowie außenpolitische Interessen dies erfordern, ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten ermächtigt, mit Verordnung bestimmte Arten von Reisedokumenten, die von anderen als Vertragsstaaten ausgestellt werden, als nicht für die Erfüllung der Passpflicht geeignete Reisedokumente zu bezeichnen.
+§ 16. (1) Sofern öffentliche, insbesondere pass- und fremdenpolizeiliche sowie außenpolitische Interessen dies erfordern, ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten ermächtigt, mit Verordnung bestimmte Arten von Reisedokumenten, die von anderen als Vertragsstaaten ausgestellt werden, als nicht für die Erfüllung der Passpflicht geeignete Reisedokumente zu bezeichnen.
 (2) Miteingetragene Fremde dürfen nur in Begleitung der Person, in deren Reisedokument sie miteingetragen sind, ein- oder ausreisen. Dies gilt nicht für Maßnahmen zur Beendigung des Aufenthalts oder zur Beförderung ins Ausland nach dem 5. bis 10. Hauptstück.
 (3) Fremde, denen ein Sammelreisepass ausgestellt wurde, genügen der Passpflicht, dürfen aber nur gemeinsam ein- und ausreisen. Hiebei braucht jeder Reiseteilnehmer einen von einer Behörde ausgestellten Ausweis, aus dem seine Identität zu erkennen ist. Dies gilt nicht für Maßnahmen zur Beendigung des Aufenthalts oder zur Beförderung ins Ausland nach dem 5. bis 10. Hauptstück.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40067821","since":"2006-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40112518","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Einschränkung der Passpflicht**
-§17. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art.66 Abs.2 B-VG ermächtigt ist, kann sie unter der Voraussetzung der Gegenseitigkeit vereinbaren, dass passpflichtige Fremde berechtigt sind, auch auf Grund anderer als der in §§15 Abs.1 und 16 Abs.3 erwähnten Reisedokumente einzureisen, sich im Bundesgebiet aufzuhalten und auszureisen. Diese Fremden genügen der Passpflicht.
-(2) In Vereinbarungen gemäß Abs.1, die der Erleichterung des Reiseverkehrs in grenznahe Gebiete der Republik Österreich dienen, kann festgelegt werden, dass Fremde, die auf Grund eines solchen Reisedokuments eingereist sind, sich in grenznahen Gebieten der Republik Österreich aufhalten dürfen. In einem solchen Fall kann in der zwischenstaatlichen Vereinbarung überdies festgelegt werden, dass das für die Einreise, den Aufenthalt und die Ausreise vorgesehene Dokument der Gegenzeichnung durch eine österreichische Behörde bedarf.
-(3) Wenn dies im öffentlichen Interesse liegt, ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten ermächtigt, mit Verordnung festzulegen, dass bestimmte passpflichtige Fremde auf Grund anderer Dokumente einreisen, sich im Bundesgebiet aufhalten und ausreisen dürfen. Diese Fremden genügen der Passpflicht.
+§ 17. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung der Gegenseitigkeit vereinbaren, dass passpflichtige Fremde berechtigt sind, auch auf Grund anderer als der in §§ 15 Abs. 1 und 16 Abs. 3 erwähnten Reisedokumente einzureisen, sich im Bundesgebiet aufzuhalten und auszureisen. Diese Fremden genügen der Passpflicht.
+(2) In Vereinbarungen gemäß Abs. 1, die der Erleichterung des Reiseverkehrs in grenznahe Gebiete der Republik Österreich dienen, kann festgelegt werden, dass Fremde, die auf Grund eines solchen Reisedokuments eingereist sind, sich in grenznahen Gebieten der Republik Österreich aufhalten dürfen. In einem solchen Fall kann in der zwischenstaatlichen Vereinbarung überdies festgelegt werden, dass das für die Einreise, den Aufenthalt und die Ausreise vorgesehene Dokument der Gegenzeichnung durch eine österreichische Behörde bedarf.
+(3) Wenn dies im öffentlichen Interesse liegt, ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten ermächtigt, mit Verordnung festzulegen, dass bestimmte passpflichtige Fremde auf Grund anderer Dokumente einreisen, sich im Bundesgebiet aufhalten und ausreisen dürfen. Diese Fremden genügen der Passpflicht.
 (4) EWR-Bürger und Schweizer Bürger erfüllen die Passpflicht auch mit einem Personalausweis und dürfen auf Grund eines solchen Reisedokumentes einreisen, sich im Bundesgebiet aufhalten und ausreisen.
 
 ## § 18
@@ -268,7 +277,7 @@ erteilt.
 (7) Die äußere Form der Visa wird durch Verordnung des Bundesministers für Inneres kundgemacht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40104945","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40112519","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Erteilung von Visa**
 §21. (1) Visa dürfen einem Fremden auf Antrag erteilt werden, wenn
@@ -299,8 +308,7 @@ Bedacht zu nehmen.
 - 3. insoweit dies geboten ist, weil für ein Flugtransit-, Reise- oder Durchreisevisum ein Reisedokument vorgelegt wird, das nicht alle Vertragsstaaten anerkennen;
 - 4. insoweit ein Reisevisum in Verbindung mit einem bereits abgelaufenen Reisevisum einen drei Monate übersteigenden Aufenthalt innerhalb des der ersten Einreise folgenden Halbjahres ermöglichen würde oder
 - 5. wenn der Fremde im Verfahren zur Erteilung eines Visums über seine wahre Identität, seiner Staatsangehörigkeit oder die Echtheit seiner Dokumente zu täuschen versucht hat.
-(8) Drittstaatsangehörige, die auf Grund eines Staatsvertrages, eines Bundesgesetzes oder eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union zwar Niederlassungsfreiheit aber nicht Sichtvermerksfreiheit genießen, haben nach Maßgabe dieses Staatsvertrages, Bundesgesetzes oder Rechtsaktes Anspruch auf Erteilung eines Visums.
-(9) Fremden kann, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts, ein Visum erteilt werden, wenn dies zur medizinischen Weiterbehandlung aus gesundheitlichen Gründen zwingend erforderlich ist.
+(8) Fremden kann, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts, ein Visum erteilt werden, wenn dies zur medizinischen Weiterbehandlung aus gesundheitlichen Gründen zwingend erforderlich ist.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40067826","since":"2006-01-01"} -->
@@ -323,16 +331,17 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 (3) Die Verordnung hat die Krankheit zu bezeichnen, für die die Voraussetzungen nach Abs. 1 gegeben sind, sowie den Inhalt und die Gültigkeitsdauer des Gesundheitszeugnisses festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40104946","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40112520","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zu Erwerbszwecken**
-§24. (1) Die Aufnahme
-- 1. einer bloß vorübergehenden selbständigen Erwerbstätigkeit (§2 Abs.4 Z16);
-- 2. einer bloß vorübergehenden unselbständigen Tätigkeit (§2 Abs.4 Z17) oder
-- 3. einer Tätigkeit, zu deren Ausübung eine Beschäftigungsbewilligung nach §5 AuslBG Voraussetzung ist,
-im Bundesgebiet ist nur nach Erteilung eines Aufenthaltsvisums möglich. In diesem Fall ist dem Fremden unter Berücksichtigung des §21 Abs.1 und im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes bei Vorliegen einer Sicherungsbescheinigung nach §11 AuslBG ein Aufenthaltsvisum bis zu sechsmonatiger Gültigkeitsdauer zu erteilen.
-(2) Abs.1 findet auf Fremde, die zur sichtvermerksfreien Einreise berechtigt sind, zur Aufnahme einer Tätigkeit gemäß Abs.1 Z3 keine Anwendung.
-(3) Teilt eine Behörde nach dem Niederlassungs- und Aufenthaltsgesetz der zuständigen Vertretungsbehörde im Ausland mit, dass einem Fremden, der der Sichtvermerkspflicht unterliegt, ein Aufenthaltstitel erteilt werden wird, so ist ihm unter Berücksichtigung des §21 Abs.1 Z1, 3 und 4 ein Aufenthaltsvisum mit viermonatiger Gültigkeitsdauer zu erteilen.
+§ 24. (1) Die Aufnahme
+- 1. einer bloß vorübergehenden selbständigen Erwerbstätigkeit (§ 2 Abs. 4 Z 16);
+- 2. einer bloß vorübergehenden unselbständigen Tätigkeit (§ 2 Abs. 4 Z 17) oder
+- 3. einer Tätigkeit, zu deren Ausübung eine Beschäftigungsbewilligung nach § 5 AuslBG Voraussetzung ist,
+im Bundesgebiet ist nur nach Erteilung eines Aufenthaltsvisums möglich. In diesem Fall ist dem Fremden unter Berücksichtigung des § 21 Abs. 1 und im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes bei Vorliegen einer Sicherungsbescheinigung nach § 11 AuslBG ein Aufenthaltsvisum bis zu sechsmonatiger Gültigkeitsdauer zu erteilen.
+(2) Abs. 1 findet auf Fremde, die zur sichtvermerksfreien Einreise berechtigt sind, zur Aufnahme einer Tätigkeit gemäß Abs. 1 Z 3 keine Anwendung.
+(3) Teilt die Niederlassungs- und Aufenthaltsbehörde der zuständigen Vertretungsbehörde im Ausland mit, dass einem Fremden, der der Sichtvermerkspflicht unterliegt, ein Aufenthaltstitel zu erteilen wäre (§ 23 Abs. 2 NAG), ist dem Fremden unter Berücksichtigung des § 21 Abs. 1 Z 1, 3 und 4 ein Aufenthaltsvisum mit viermonatiger Gültigkeitsdauer zu erteilen. Die Versagung des Aufenthaltsvisums gemäß § 21 Abs. 1 Z 3 aus den Gründen des § 21 Abs. 5 Z 1 bis 3 und 6 ist nicht zulässig. Wird das Aufenthaltsvisum nicht erteilt, hat dies die zuständige Vertretungsbehörde der Niederlassungs- und Aufenthaltsbehörde unter Angabe der Gründe mitzuteilen.
+(4) Teilt das Bundesasylamt gemäß § 35 Abs. 4 AsylG 2005 mit, dass die Stattgebung eines Antrages auf internationalen Schutz durch Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten wahrscheinlich ist, ist dem Fremden ohne weiteres ein Aufenthaltsvisum mit viermonatiger Gültigkeitsdauer zu erteilen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40067829","since":"2006-01-01"} -->
@@ -349,10 +358,13 @@ im Bundesgebiet ist nur nach Erteilung eines Aufenthaltsvisums möglich. In dies
 (7) Wird einer Aufforderung zur Durchführung einer erkennungsdienstlichen Behandlung (§ 99 Abs. 1 Z 6) nicht Folge geleistet, ist der Antrag auf Erteilung eines Visums zurückzuweisen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40067830","since":"2006-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40112521","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Ungültigerklärung von Visa**
-§26. (1) Ein Visum ist für ungültig zu erklären, wenn nachträglich Tatsachen bekannt werden oder eintreten, die eine Nichterteilung rechtfertigen würden (§21 Abs.1).
+§ 26. (1) Ein Visum ist für ungültig zu erklären, wenn nachträglich
+- 1. Tatsachen bekannt werden (Annullierung) oder
+- 2. Tatsachen eintreten (Aufhebung),
+die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (2) Soll ein Visum bei einer Grenzübergangsstelle für ungültig erklärt werden, so hat die Fremdenpolizeibehörde nach Feststellung des maßgeblichen Sachverhalts dem Betroffenen Gelegenheit zur Stellungnahme zu geben. Wird das Visum für ungültig erklärt, ist die Ungültigkeit im Reisedokument kenntlich zu machen. Der maßgebliche Sachverhalt ist nachvollziehbar festzuhalten.
 
 ## § 27
@@ -367,13 +379,13 @@ im Bundesgebiet ist nur nach Erteilung eines Aufenthaltsvisums möglich. In dies
 (3) Die Ungültigkeit oder Gegenstandslosigkeit des im Reisedokument eines Fremden ersichtlich gemachten Visums ist in diesem Reisedokument kenntlich zu machen. Hiezu ist jede Fremdenpolizeibehörde ermächtigt, der ein Reisedokument anlässlich einer Amtshandlung nach diesem Bundesgesetz vorliegt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40067832","since":"2006-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40112522","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **4. Abschnitt**
 **Ausnahmen von der Sichtvermerkspflicht**
 **Transitreisende**
-§28. (1) Fremde, die während einer Zwischenlandung auf einem österreichischem Flugplatz dessen Transitraum oder das Luftfahrzeug nicht verlassen (Transitreisende), unterliegen nicht der Sichtvermerkspflicht.
-(2) Sofern öffentliche Interessen, insbesondere die Bekämpfung der internationalen bandenmäßigen oder organisierten Kriminalität oder des Terrorismus, der Schutz vor Umgehung der Sichtvermerkspflicht oder die Beziehungen der Republik Österreich zu anderen Staaten, dies erfordern, kann der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten durch Verordnung festlegen, dass Angehörige bestimmter Staaten, Inhaber bestimmter Reisedokumente oder Reisende auf bestimmten Reiserouten für den Transit ein Flugtransitvisum brauchen. Solchen Fremden kann auf Antrag ein Flugtransitvisum erteilt werden, sofern ein gültiges Reisedokument vorliegt und die genannten öffentlichen Interessen dem nicht entgegenstehen.
+§ 28. (1) Fremde, die während einer Zwischenlandung auf einem österreichischem Flugplatz dessen Transitraum oder das Luftfahrzeug nicht verlassen (Transitreisende), unterliegen nicht der Sichtvermerkspflicht.
+(2) Sofern öffentliche Interessen, insbesondere die Bekämpfung der internationalen bandenmäßigen oder organisierten Kriminalität oder des Terrorismus, der Schutz vor Umgehung der Sichtvermerkspflicht oder die Beziehungen der Republik Österreich zu anderen Staaten, dies erfordern, kann der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten durch Verordnung festlegen, dass Angehörige bestimmter Staaten, Inhaber bestimmter Reisedokumente oder Reisende auf bestimmten Reiserouten für den Transit ein Flugtransitvisum brauchen. Solchen Fremden kann auf Antrag ein Flugtransitvisum erteilt werden, sofern ein gültiges Reisedokument vorliegt und die genannten öffentlichen Interessen dem nicht entgegenstehen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40067833","since":"2006-01-01"} -->
@@ -382,35 +394,38 @@ im Bundesgebiet ist nur nach Erteilung eines Aufenthaltsvisums möglich. In dies
 § 29. Fremde, denen ein Lichtbildausweis gemäß § 95 ausgestellt worden ist, benötigen während der Gültigkeitsdauer dieses Lichtbildausweises zum Aufenthalt im Bundesgebiet und zur Wiedereinreise in dieses kein Visum.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40067834","since":"2006-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40112523","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sonstige Ausnahmen von der Sichtvermerkspflicht**
-§30. (1) Fremde, die auf Grund allgemein anerkannter Regeln des Völkerrechts, eines Staatsvertrages, eines Bundesgesetzes oder eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union in Österreich Sichtvermerks- und Niederlassungsfreiheit genießen, benötigen zur Einreise in das Bundesgebiet kein Visum.
-(2) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art.66 Abs.2 B-VG ermächtigt ist, kann sie zur Erleichterung des Reiseverkehrs unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Fremde berechtigt sind, ohne Visum in das Bundesgebiet einzureisen und sich in diesem aufzuhalten.
-(3) Wenn es im öffentlichen Interesse zur Erleichterung des Reiseverkehrs liegt, ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten ermächtigt, für bestimmte Fremde durch Verordnung Ausnahmen von der Sichtvermerkspflicht zu gewähren. Sofern in einer solchen Verordnung nicht eine kürzere Zeit bestimmt wird, sind solche Fremde berechtigt, sich nach der Einreise drei Monate im Bundesgebiet aufzuhalten.
+§ 30. (1) Fremde, die auf Grund allgemein anerkannter Regeln des Völkerrechts, eines Staatsvertrages, eines Bundesgesetzes oder eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union in Österreich Sichtvermerksfreiheit genießen, benötigen zur Einreise in das Bundesgebiet kein Visum.
+(2) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zur Erleichterung des Reiseverkehrs unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Fremde berechtigt sind, ohne Visum in das Bundesgebiet einzureisen und sich in diesem aufzuhalten.
+(3) Wenn es im öffentlichen Interesse zur Erleichterung des Reiseverkehrs liegt, ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten ermächtigt, für bestimmte Fremde durch Verordnung Ausnahmen von der Sichtvermerkspflicht zu gewähren. Sofern in einer solchen Verordnung nicht eine kürzere Zeit bestimmt wird, sind solche Fremde berechtigt, sich nach der Einreise drei Monate im Bundesgebiet aufzuhalten.
 (4) Kinder, die nicht die österreichische Staatsbürgerschaft besitzen, sind während ihrer ersten sechs Lebensmonate von der Sichtvermerkspflicht befreit, sofern die Mutter oder ein anderer Fremder, dem Pflege und Erziehung des Kindes zukommt, rechtmäßig im Bundesgebiet niedergelassen ist; dies gilt, solange der Betreffende rechtmäßig niedergelassen bleibt, bei Ableitung vom Vater überdies nur, wenn diesem das Recht zur Pflege und Erziehung allein zukommt. Außerdem besteht für solche Kinder Sichtvermerksfreiheit während der ersten sechs Lebensmonate, sofern und solange deren Pflege und Erziehung einem österreichischen Staatsbürger mit Hauptwohnsitz im Bundesgebiet allein zukommt.
 (5) Fremde, denen in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt, benötigen für die Rechtmäßigkeit der Einreise kein Visum.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40071680","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40112524","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **5. Abschnitt**
-Voraussetzung für den rechtmäßigen Aufenthalt und die rechtmäßige
-Ausreise
-Voraussetzung für den rechtmäßigen Aufenthalt im Bundesgebiet
-§31. (1) Fremde halten sich rechtmäßig im Bundesgebiet auf,
+**Voraussetzung für den rechtmäßigen Aufenthalt und die rechtmäßige Ausreise**
+**Voraussetzung für den rechtmäßigen Aufenthalt im Bundesgebiet**
+§ 31. (1) Fremde halten sich rechtmäßig im Bundesgebiet auf,
 - 1. wenn sie rechtmäßig eingereist sind und während des Aufenthalts im Bundesgebiet die Befristungen oder Bedingungen des Einreisetitels oder die durch zwischenstaatliche Vereinbarungen, Bundesgesetz oder Verordnung bestimmte Aufenthaltsdauer nicht überschritten haben;
 - 2. wenn sie auf Grund einer Aufenthaltsberechtigung oder einer Dokumentation des Aufenthaltsrechtes nach dem Niederlassungs- und Aufenthaltsgesetz zur Niederlassung oder zum Aufenthalt oder auf Grund einer Verordnung für Vertriebene zum Aufenthalt berechtigt sind;
-- 3. wenn sie Inhaber eines von einem Vertragsstaat ausgestellten Aufenthaltstitels sind;
+- 3. wenn sie Inhaber eines von einem Vertragsstaat ausgestellten Aufenthaltstitels sind, sofern sie während ihres Aufenthalts im Bundesgebiet keiner unerlaubten Erwerbstätigkeit nachgehen;
 - 4. solange ihnen ein Aufenthaltsrecht nach asylrechtlichen Bestimmungen zukommt;
-- 5. soweit sie nicht auf Grund eines Rückübernahmeabkommens (§19 Abs.4) oder internationaler Gepflogenheiten rückgenommen werden mussten oder nicht auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§48 Abs.1) oder aufgrund einer Durchlieferungsbewilligung gemäß §67 ARHG eingereist sind;
-- 6. wenn sie eine Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz mit einer Gültigkeitsdauer bis zu sechs Monaten, eine Entsendebewilligung, eine EU-Entsendebestätigung, eine Anzeigebestätigung gemäß §3 Abs.5 AuslBG oder eine Anzeigebestätigung gemäß §18 Abs.3 AuslBG mit einer Gültigkeitsdauer bis zu sechs Monaten, innehaben oder
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 122/2009)
+- 6. wenn sie eine Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz mit einer Gültigkeitsdauer bis zu sechs Monaten, eine Entsendebewilligung, eine EU-Entsendebestätigung, eine Anzeigebestätigung gemäß § 3 Abs. 5 AuslBG oder eine Anzeigebestätigung gemäß § 18 Abs. 3 AuslBG mit einer Gültigkeitsdauer bis zu sechs Monaten, innehaben oder
 - 7. soweit sich dies aus anderen bundesgesetzlichen Vorschriften ergibt.
-(2) Beabsichtigt ein Arbeitgeber einen Fremden, der zur sichtvermerksfreien Einreise berechtigt ist und dem kein gemeinschaftsrechtliches Aufenthalts- und Niederlassungsrecht zukommt, gemäß §5 AuslBG zu beschäftigen, so ist ihm auf Antrag mit Zustimmung des Fremden eine Unbedenklichkeitsbescheinigung auszustellen, wenn keine fremdenpolizeilichen Einwände gegen den Aufenthalt des Fremden bestehen. Die Unbedenklichkeitsbescheinigung ist vier Wochen gültig. Im Fall der Versagung der Ausstellung der Unbedenklichkeitsbescheinigung ist gemäß §57 AVG vorzugehen.
-(3) Fremdenpolizeiliche Einwände im Sinne des Abs.2 liegen vor, wenn
-- 1. gegen ihn ein aufrechtes Aufenthaltsverbot gemäß §60 besteht;
+(1a) Liegt kein Fall des Abs. 1 vor, halten sich Fremde nicht rechtmäßig im Bundesgebiet auf; dies insbesondere, wenn sie
+- 1. auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden mussten,
+- 2. auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§ 48 Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 47 ARHG oder § 35 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, eingereist sind oder
+- 3. geduldet sind (§ 46a).
+(2) Beabsichtigt ein Arbeitgeber einen Fremden, der zur sichtvermerksfreien Einreise berechtigt ist und dem kein gemeinschaftsrechtliches Aufenthaltsrecht zukommt, gemäß § 5 AuslBG zu beschäftigen, so ist ihm auf Antrag mit Zustimmung des Fremden eine Unbedenklichkeitsbescheinigung auszustellen, wenn keine fremdenpolizeilichen Einwände gegen den Aufenthalt des Fremden bestehen. Die Unbedenklichkeitsbescheinigung ist vier Wochen gültig. Im Fall der Versagung der Ausstellung der Unbedenklichkeitsbescheinigung ist gemäß § 57 AVG vorzugehen.
+(3) Fremdenpolizeiliche Einwände im Sinne des Abs. 2 liegen vor, wenn
+- 1. gegen ihn ein aufrechtes Aufenthaltsverbot gemäß § 60 besteht;
 - 2. ein Vertragsstaat einen Zurückweisungsgrund mitgeteilt hat;
-- 3. gegen ihn in den letzten zwölf Monaten eine Ausweisung gemäß §54 oder §10 AsylG2005 rechtskräftig erlassen wurde;
+- 3. gegen ihn in den letzten zwölf Monaten eine Ausweisung gemäß § 54 oder § 10 AsylG 2005 rechtskräftig erlassen wurde;
 - 4. der Aufenthalt des Fremden die öffentliche Ordnung oder Sicherheit gefährden würde oder
 - 5. er in den letzten zwölf Monaten wegen Umgehung der Grenzkontrolle oder nicht rechtmäßiger Einreise in das Bundesgebiet rechtskräftig bestraft wurde.
 
@@ -486,24 +501,24 @@ Auskunft erteilen.
 (3) Über die Sicherstellung von Beweismitteln ist dem Betroffenen eine schriftliche Bestätigung auszufolgen; die Beweismittel sind der Fremdenpolizeibehörde zu übergeben und von dieser, sobald sie nicht mehr für Verfahren oder für eine Abschiebung, Durchbeförderung, Zurückschiebung oder Zurückweisung nach diesem Bundesgesetz benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40067843","since":"2006-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40112525","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Festnahme**
-§39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zwecke einer für die Sicherung des Verfahrens unerlässlichen Vorführung vor die Behörde festzunehmen, wenn
-- 1. sie ihn bei Begehung einer Verwaltungsübertretung nach §120 auf frischer Tat betreten oder
-- 2. er seiner Verpflichtung nach §32 Abs.1 nicht nachkommt.
+§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zwecke einer für die Sicherung des Verfahrens unerlässlichen Vorführung vor die Behörde festzunehmen, wenn
+- 1. sie ihn bei Begehung einer Verwaltungsübertretung nach § 120 auf frischer Tat betreten oder
+- 2. er seiner Verpflichtung nach § 32 Abs. 1 nicht nachkommt.
 (2) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden festzunehmen,
-- 1. gegen den ein Festnahmeauftrag (§74 Abs.1 oder 2) besteht, um ihn der Behörde vorzuführen;
+- 1. gegen den ein Festnahmeauftrag (§ 74 Abs. 1 oder 2) besteht, um ihn der Behörde vorzuführen;
 - 2. der innerhalb von sieben Tagen nach der Einreise bei nicht rechtmäßigem Aufenthalt betreten wird oder
-- 3. der auf Grund einer Übernahmserklärung (§19) eingereist ist.
+- 3. der auf Grund einer Übernahmserklärung (§ 19) eingereist ist.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Asylwerber und Fremde, die einen Antrag auf internationalen Schutz gestellt haben, zum Zwecke der Vorführung vor die Behörde festzunehmen, wenn
-- 1. gegen diesen eine durchsetzbare - wenn auch nicht rechtskräftige - Ausweisung (§10 AsylG2005) erlassen wurde;
-- 2. gegen diesen nach §27 AsylG2005 ein Ausweisungsverfahren eingeleitet wurde;
-- 3. gegen diesen vor Stellung des Antrages auf internationalen Schutz eine durchsetzbare Ausweisung (§§53 oder 54), oder ein durchsetzbares Aufenthaltsverbot (§60) verhängt worden ist oder
+- 1. gegen diesen eine durchsetzbare - wenn auch nicht rechtskräftige - Ausweisung (§ 10 AsylG 2005) erlassen wurde;
+- 2. gegen diesen nach § 27 AsylG 2005 ein Ausweisungsverfahren eingeleitet wurde;
+- 3. gegen diesen vor Stellung des Antrages auf internationalen Schutz eine durchsetzbare Ausweisung (§§ 53 oder 54), oder ein durchsetzbares Aufenthaltsverbot (§ 60) verhängt worden ist oder
 - 4. auf Grund des Ergebnisses der Befragung, der Durchsuchung und der erkennungsdienstlichen Behandlung anzunehmen ist, dass der Antrag des Fremden auf internationalen Schutz mangels Zuständigkeit Österreichs zur Prüfung zurückgewiesen werden wird.
-(4) In den Fällen der Abs.1 Z1, Abs.2 Z2 und Abs.3 kann die Festnahme unterbleiben, wenn gewährleistet ist, dass der Fremde das Bundesgebiet unverzüglich über eine Außengrenze verlässt.
-(5) Die zuständige Fremdenpolizeibehörde ist ohne unnötigen Aufschub über die erfolgte Festnahme zu verständigen. Die Anhaltung eines Fremden ist in den Fällen des Abs.1 bis zu 24 Stunden und in den Fällen der Abs.2 und 3 bis zu 48 Stunden zulässig; darüber hinaus ist Freiheitsentziehung nur in Schubhaft möglich. Dem festgenommenen Fremden ist die Vornahme der Festnahme über sein Verlangen schriftlich zu bestätigen.
-(6) Fremde, für die ein Übernahmeauftrag zwecks Durchbeförderung (§74 Abs.3) erlassen worden ist, sind von Organen des öffentlichen Sicherheitsdienstes nach der Einreise in Anhaltung zu übernehmen; die Anhaltung ist bis zu 72 Stunden zulässig. Kann die Durchbeförderung während dieser Zeit nicht abgeschlossen werden, so ist eine weitere Freiheitsentziehung nur zulässig, wenn die Behörde die Schubhaft anordnet. Eine Verständigung der Behörde von der Übernahme eines solchen Fremden ist nicht erforderlich.
+(4) In den Fällen der Abs. 1 Z 1, Abs. 2 Z 2 und Abs. 3 kann die Festnahme unterbleiben, wenn gewährleistet ist, dass der Fremde das Bundesgebiet unverzüglich über eine Außengrenze verlässt.
+(5) Die zuständige Fremdenpolizeibehörde ist ohne unnötigen Aufschub über die erfolgte Festnahme zu verständigen. Die Anhaltung eines Fremden ist in den Fällen des Abs. 1 bis zu 24 Stunden und in den Fällen der Abs. 2 und 3 bis zu 48 Stunden zulässig; darüber hinaus ist Freiheitsentziehung nur gemäß Abs. 6, § 77 Abs. 5 oder in Schubhaft möglich. Dem festgenommenen Fremden ist die Vornahme der Festnahme über sein Verlangen schriftlich zu bestätigen.
+(6) Fremde, für die ein Übernahmeauftrag zwecks Durchbeförderung (§ 74 Abs. 3) erlassen worden ist, sind von Organen des öffentlichen Sicherheitsdienstes nach der Einreise in Anhaltung zu übernehmen; die Anhaltung ist bis zu 72 Stunden zulässig. Kann die Durchbeförderung während dieser Zeit nicht abgeschlossen werden, so ist eine weitere Freiheitsentziehung nur zulässig, wenn die Behörde die Schubhaft anordnet. Eine Verständigung der Behörde von der Übernahme eines solchen Fremden ist nicht erforderlich.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40067844","since":"2006-01-01"} -->
@@ -565,21 +580,38 @@ Auskunft erteilen.
 (3) Die Zurückschiebung ist im Reisedokument des Fremden ersichtlich zu machen. Diese Eintragung ist auf Antrag des Betroffenen zu streichen, sofern deren Rechtswidrigkeit durch den unabhängigen Verwaltungssenat festgestellt worden ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40071681","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40112526","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **6. Hauptstück**
-**Abschiebung, Gebietsbeschränkung und Durchbeförderung**
+**Abschiebung, Duldung, Gebietsbeschränkung und Durchbeförderung**
 **Abschiebung**
-§46. (1) Fremde, gegen die ein Aufenthaltsverbot oder eine Ausweisung (§§53, 54 und §10 AsylG2005) durchsetzbar ist, können von
+§ 46. (1) Fremde, gegen die ein Aufenthaltsverbot oder eine Ausweisung (§§ 53, 54 und § 10 AsylG 2005) durchsetzbar ist, können von
 den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Ausreise verhalten werden (Abschiebung), wenn
 - 1. die Überwachung ihrer Ausreise aus Gründen der Aufrechterhaltung der öffentlichen Ordnung oder Sicherheit notwendig scheint oder
-- 2. sie ihrer Verpflichtung zur Ausreise (§67, §10 AsylG2005) nicht zeitgerecht nachgekommen sind oder
+- 2. sie ihrer Verpflichtung zur Ausreise (§ 67, § 10 AsylG 2005) nicht zeitgerecht nachgekommen sind oder
 - 3. auf Grund bestimmter Tatsachen zu befürchten ist, sie würden ihrer Ausreiseverpflichtung nicht nachkommen oder
 - 4. sie dem Aufenthaltsverbot zuwider in das Bundesgebiet zurückgekehrt sind.
-(2) Verfügt der Fremde über kein Reisedokument und kann die Abschiebung nicht ohne ein solches durchgeführt werden, hat die Behörde bei der für ihn zuständigen Vertretungsbehörde ein Ersatzreisedokument für die Abschiebung einzuholen oder ein Reisedokument für die Rückführung von Drittstaatsangehörigen auszustellen. §97 Abs.1 gilt.
-(3) Die Abschiebung eines Fremden ist auf Antrag oder von Amts wegen auf bestimmte, jeweils ein Jahr nicht übersteigende Zeit aufzuschieben (Abschiebungsaufschub), wenn sie unzulässig ist (§50) oder aus tatsächlichen Gründen unmöglich scheint. Für den Widerruf gilt §69.
-(4) Liegen bei Angehörigen (§72 StGB) die Voraussetzungen für die Abschiebung gleichzeitig vor, so hat die Behörde bei der Erteilung des Auftrages zur Abschiebung Maßnahmen anzuordnen, die im Rahmen der Durchführung sicherstellen, dass die Auswirkung auf das Familienleben dieser Fremden so gering wie möglich bleibt.
+(2) Verfügt der Fremde über kein Reisedokument und kann die Abschiebung nicht ohne ein solches durchgeführt werden, hat die Behörde bei der für ihn zuständigen Vertretungsbehörde ein Ersatzreisedokument für die Abschiebung einzuholen oder ein Reisedokument für die Rückführung von Drittstaatsangehörigen auszustellen. § 97 Abs. 1 gilt.
+(3) Die Behörde hat alle zur Durchführung der Abschiebung erforderlichen Veranlassungen unter Berücksichtigung der Umstände des Einzelfalles (insbesondere Abs. 2 und 4) ehestmöglich zu treffen. Amtshandlungen betreffend Fremde, deren faktischer Abschiebeschutz gemäß § 12a Abs. 2 AsylG 2005 aufgehoben wurde, sind prioritär zu führen.
+(4) Liegen bei Angehörigen (§ 72 StGB) die Voraussetzungen für die Abschiebung gleichzeitig vor, so hat die Behörde bei der Erteilung des Auftrages zur Abschiebung Maßnahmen anzuordnen, die im Rahmen der Durchführung sicherstellen, dass die Auswirkung auf das Familienleben dieser Fremden so gering wie möglich bleibt.
 (5) Die Abschiebung ist im Reisedokument des Fremden ersichtlich zu machen, sofern dadurch die Abschiebung nicht unzulässig oder unmöglich gemacht wird. Diese Eintragung ist auf Antrag des Betroffenen zu streichen, sofern deren Rechtswidrigkeit durch den unabhängigen Verwaltungssenat festgestellt worden ist.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40112551","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+
+**Duldung**
+§ 46a. (1) Der Aufenthalt von Fremden im Bundesgebiet ist geduldet, solange deren Abschiebung gemäß
+- 1. §§ 50 und 51 oder
+- 2. §§ 8 Abs. 3a und 9 Abs. 2 AsylG 2005 unzulässig ist oder
+- 3. aus tatsächlichen, vom Fremden nicht zu vertretenden Gründen unmöglich scheint,
+es sei denn, dass nach einer zurückweisenden Entscheidung gemäß § 5 AsylG 2005 eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt.
+(2) Die Behörde kann Fremden, deren Aufenthalt im Bundesgebiet geduldet ist, eine Karte für Geduldete ausstellen. Die Karte dient dem Nachweis der Identität des Fremden und hat insbesondere die Bezeichnungen „Republik Österreich“ und „Karte für Geduldete“, weiters Namen, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Lichtbild und Unterschrift des Geduldeten sowie die Bezeichnung der Behörde, Datum der Ausstellung und Namen des Genehmigenden zu enthalten. Die nähere Gestaltung der Karte legt der Bundesminister für Inneres durch Verordnung fest.
+(3) Die Karte für Geduldete gilt ein Jahr und wird im Falle des weiteren Vorliegens der Voraussetzungen nach Abs. 1 über Antrag des Fremden für jeweils ein weiteres Jahr verlängert. Die Karte ist zu entziehen, wenn
+- 1. deren Gültigkeitsdauer abgelaufen ist;
+- 2. eine Duldung im Sinne des Abs. 1 nicht oder nicht mehr vorliegt;
+- 3. das Lichtbild auf der Karte den Inhaber nicht mehr zweifelsfrei erkennen lässt oder
+- 4. andere amtliche Eintragungen auf der Karte unlesbar geworden sind.
+Der Fremde hat die Karte unverzüglich der Behörde vorzulegen, wenn die Karte entzogen wurde oder Umstände vorliegen, die eine Entziehung rechtfertigen würden. Wurde die Karte entzogen oder ist diese vorzulegen, sind die Organe des öffentlichen Sicherheitsdienstes und die Behörde ermächtigt, die Karte abzunehmen. Abgenommene Karten sind unverzüglich der Behörde vorzulegen, in deren örtlichen Wirkungsbereich das Organ eingeschritten ist. Diese hat die Karte an die zuständige Behörde weiterzuleiten.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40067851","since":"2006-01-01"} -->
@@ -608,30 +640,26 @@ den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Au
 - 3. die Durchbeförderung abgelehnt werden kann, wenn der Fremde wegen einer strafbaren Handlung verfolgt werden müsste.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40095927","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 50","id":"NOR40112527","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **7. Hauptstück**
 **Refoulementverbot**
 **Verbot der Abschiebung, Zurückschiebung und Zurückweisung**
-§50. (1) Die Zurückweisung, die Hinderung an der Einreise, Zurückschiebung oder Abschiebung Fremder in einen Staat ist unzulässig, wenn dadurch Art.2 oder 3 der Europäischen Menschenrechtskonvention (EMRK), BGBl. Nr.210/1958, oder das Protokoll Nr.6 oder Nr.13 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe verletzt würde oder für sie als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konflikts verbunden wäre.
-(2) Die Zurückweisung oder Zurückschiebung Fremder in einen Staat oder die Hinderung an der Einreise aus einem Staat ist unzulässig, wenn stichhaltige Gründe für die Annahme bestehen, dass dort ihr Leben oder ihre Freiheit aus Gründen ihrer Rasse, ihrer Religion, ihrer Nationalität, ihrer Zugehörigkeit zu einer bestimmten sozialen Gruppe oder ihrer politischen Ansichten bedroht wäre (Art.33 Z1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr.55/1955, in der Fassung des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr.78/1974), es sei denn, es bestehe eine innerstaatliche Fluchtalternative (§11 AsylG2005).
-(3) Fremde, die sich auf eine der in Abs.1 oder 2 genannten Gefahren berufen, dürfen erst zurückgewiesen oder zurückgeschoben werden, nachdem sie Gelegenheit hatten, entgegenstehende Gründe darzulegen. Die Fremdenpolizeibehörde ist in diesen Fällen vor der Zurückweisung vom Sachverhalt in Kenntnis zu setzen und hat dann über die Zurückweisung zu entscheiden.
-(4) Die Abschiebung Fremder in einen Staat, in dem sie zwar im Sinn des Abs.2 jedoch nicht im Sinn des Abs.1 bedroht sind, ist nur zulässig, wenn sie aus gewichtigen Gründen eine Gefahr für die Sicherheit der Republik darstellen oder wenn sie von einem inländischen Gericht wegen eines besonders schweren Verbrechens rechtskräftig verurteilt worden sind und wegen dieses strafbaren Verhaltens eine Gefahr für die Gemeinschaft bedeuten (Art.33 Z2 der Konvention über die Rechtsstellung der Flüchtlinge).
-(5) Das Vorliegen der Voraussetzungen gemäß Abs.4 ist mit Bescheid festzustellen. Dies obliegt in jenen Fällen, in denen ein Antrag auf internationalen Schutz abgewiesen wird oder in denen Asyl aberkannt wird, dem Bundesasylamt oder dem Asylgerichtshof, sonst der Sicherheitsdirektion.
-(6) Die Abschiebung in einen Staat ist unzulässig, solange der Abschiebung die Empfehlung einer vorläufigen Maßnahme durch den Europäischen Gerichtshof für Menschenrechte entgegensteht.
-(7) Erweist sich die Zurückweisung, die Zurückschiebung oder Abschiebung Fremder, deren Antrag auf internationalen Schutz nach dem Asylgesetz2005 wegen der Unzuständigkeit Österreichs zurückgewiesen worden ist, in den Drittstaat als nicht möglich, so ist hievon das Bundesasylamt unverzüglich in Kenntnis zu setzen.
-(8) §51 Abs.3, 1. Satz, gilt.
+§ 50. (1) Die Zurückweisung, die Hinderung an der Einreise, Zurückschiebung oder Abschiebung Fremder in einen Staat ist unzulässig, wenn dadurch Art. 2 oder 3 der Europäischen Menschenrechtskonvention (EMRK), BGBl. Nr. 210/1958, oder das Protokoll Nr. 6 oder Nr. 13 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe verletzt würde oder für sie als Zivilperson eine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konflikts verbunden wäre.
+(2) Die Zurückweisung oder Zurückschiebung Fremder in einen Staat oder die Hinderung an der Einreise aus einem Staat ist unzulässig, wenn stichhaltige Gründe für die Annahme bestehen, dass dort ihr Leben oder ihre Freiheit aus Gründen ihrer Rasse, ihrer Religion, ihrer Nationalität, ihrer Zugehörigkeit zu einer bestimmten sozialen Gruppe oder ihrer politischen Ansichten bedroht wäre (Art. 33 Z 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, in der Fassung des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974), es sei denn, es bestehe eine innerstaatliche Fluchtalternative (§ 11 AsylG 2005).
+(3) Die Abschiebung in einen Staat ist unzulässig, solange der Abschiebung die Empfehlung einer vorläufigen Maßnahme durch den Europäischen Gerichtshof für Menschenrechte entgegensteht.
+(4) Erweist sich die Zurückweisung, die Zurückschiebung oder Abschiebung Fremder, deren Antrag auf internationalen Schutz nach dem Asylgesetz 2005 wegen der Unzuständigkeit Österreichs zurückgewiesen worden ist, in den Drittstaat als nicht möglich, so ist hievon das Bundesasylamt unverzüglich in Kenntnis zu setzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40095928","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 51","id":"NOR40112528","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
-Feststellung der Unzulässigkeit der Abschiebung in einen bestimmten
-Staat
-§51. (1) Auf Antrag eines Fremden hat die Fremdenpolizeibehörde mit Bescheid festzustellen, ob stichhaltige Gründe für die Annahme bestehen, dass dieser Fremde in einem von ihm bezeichneten Staat gemäß §50 Abs.1 oder 2 bedroht ist. Dies gilt nicht, insoweit über die Frage der Unzulässigkeit der Abschiebung in einen bestimmten Staat die Entscheidung des Bundesasylamtes oder des Asylgerichtshofes vorliegt oder diese festgestellt hat, dass für den Fremden in einem Drittstaat Schutz vor Verfolgung besteht.
-(2) Der Antrag kann nur während des Verfahrens zur Erlassung einer Ausweisung oder eines Aufenthaltsverbotes eingebracht werden; hierüber ist der Fremde rechtzeitig in Kenntnis zu setzen.
-(3) Die Fremdenpolizeibehörde kann in Fällen, in denen die Ermittlung des maßgeblichen Sachverhaltes auf besondere Schwierigkeiten stößt, eine Äußerung des Bundesasylamtes zum Vorliegen einer Bedrohung einholen. Über Berufungen gegen Bescheide, mit denen die Zulässigkeit der Abschiebung in einen bestimmten Staat festgestellt wurde, ist binnen Wochenfrist zu entscheiden, es sei denn, die Anhaltung hätte vorher geendet.
-(4) Bis zur rechtskräftigen Entscheidung über den Antrag darf der Fremde in diesen Staat nicht abgeschoben werden, es sei denn, der Antrag wäre nach Abs.1 oder 2 zurückzuweisen. Nach Abschiebung des Fremden in einen anderen Staat ist das Feststellungsverfahren als gegenstandslos einzustellen.
-(5) Der Bescheid, mit dem über einen Antrag gemäß Abs.1 rechtskräftig entschieden wurde, ist auf Antrag oder von Amts wegen abzuändern, wenn sich der maßgebliche Sachverhalt wesentlich geändert hat, so dass die Entscheidung hinsichtlich dieses Landes anders zu lauten hätte. Bis zur rechtskräftigen Entscheidung über einen derartigen Antrag darf der Fremde in den betroffenen Staat nur abgeschoben werden, wenn der Antrag offensichtlich wegen entschiedener Sache zurückzuweisen ist.
+**Feststellung der Unzulässigkeit der Abschiebung in einen bestimmten Staat**
+§ 51. (1) Während eines Verfahrens zur Erlassung einer Ausweisung oder eines Aufenthaltsverbots, worüber der Fremde zu verständigen ist, ist auf Antrag des Fremden festzustellen, ob die Abschiebung in einen von ihm bezeichneten Staat, der nicht sein Herkunftsstaat ist, gemäß § 50 unzulässig ist.
+(2) Bezieht sich ein Antrag gemäß Abs. 1 auf den Herkunftsstaat des Fremden, gilt dieser Antrag als Antrag auf internationalen Schutz. Diesfalls ist gemäß den Bestimmungen des Asylgesetzes 2005 vorzugehen.
+(3) Bis zur rechtskräftigen Entscheidung über den Antrag darf der Fremde in den Staat gemäß Abs. 1 nicht abgeschoben werden, es sei denn, der Antrag wäre gemäß § 68 Abs. 1 AVG zurückzuweisen. Nach Abschiebung des Fremden in einen anderen Staat ist das Verfahren als gegenstandslos einzustellen.
+(4) Die Fremdenpolizeibehörde kann in Fällen, in denen die Ermittlung des maßgeblichen Sachverhaltes auf besondere Schwierigkeiten stößt, eine Äußerung des Bundesasylamtes zum Vorliegen einer Bedrohung einholen. Über Berufungen gegen Bescheide, mit denen die Zulässigkeit der Abschiebung in einen bestimmten Staat festgestellt wurde, ist binnen Wochenfrist zu entscheiden, es sei denn, die Anhaltung hätte vorher geendet.
+(5) Der Bescheid, mit dem über einen Antrag gemäß Abs. 1 rechtskräftig entschieden wurde, ist auf Antrag oder von Amts wegen abzuändern, wenn sich der maßgebliche Sachverhalt wesentlich geändert hat, so dass die Entscheidung hinsichtlich dieses Landes anders zu lauten hätte. Bis zur rechtskräftigen Entscheidung über einen derartigen Antrag darf der Fremde in den betroffenen Staat nur abgeschoben werden, wenn der Antrag gemäß § 68 Abs. 1 AVG wegen entschiedener Sache zurückzuweisen ist.
+(6) Fremde, die sich auf eine der in § 50 genannten Gefahren berufen, dürfen erst zurückgewiesen oder zurückgeschoben werden, nachdem sie Gelegenheit hatten, entgegenstehende Gründe darzulegen. Die Fremdenpolizeibehörde ist in diesen Fällen vor der Zurückweisung vom Sachverhalt in Kenntnis zu setzen und hat dann über die Zurückweisung zu entscheiden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40067856","since":"2006-01-01"} -->
@@ -649,36 +677,34 @@ wenn dies aus öffentlichen Interessen, insbesondere aus Gründen der Sicherheit
 (2) Den Fremdenpolizeibehörden obliegt die Verhinderung oder die sofortige Beendigung von strafbaren Handlungen nach diesem Bundesgesetz. Eine rechtswidrige Ausreise über eine Außengrenze ist zu dulden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40078606","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 53","id":"NOR40112529","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **2. Abschnitt**
 **Ausweisung**
 **Ausweisung Fremder ohne Aufenthaltstitel**
-§53. (1) Fremde können mit Bescheid ausgewiesen werden, wenn sie sich nicht rechtmäßig im Bundesgebiet aufhalten.
-(2) Fremde, die weder über einen Aufenthaltstitel verfügen, noch Sichtvermerks- und Niederlassungsfreiheit (§§21 Abs.8 und 30 Abs.1) genießen, sind, sofern nicht die Voraussetzungen zur Verhängung eines Aufenthaltsverbots vorliegen, mit Bescheid auszuweisen, wenn sie
+§ 53. (1) Fremde können mit Bescheid ausgewiesen werden, wenn sie sich nicht rechtmäßig im Bundesgebiet aufhalten.
+(2) Fremde, die weder über einen Aufenthaltstitel verfügen, noch Sichtvermerksfreiheit genießen und kein gemeinschaftsrechtliches Aufenthaltsrecht besitzen, sind, sofern nicht die Voraussetzungen zur Verhängung eines Aufenthaltsverbots vorliegen, mit Bescheid auszuweisen, wenn sie
 - 1. von einem Strafgericht wegen einer innerhalb von drei Monaten nach der Einreise begangenen Vorsatztat, wenn auch nicht rechtskräftig, verurteilt wurden;
-- 2. innerhalb von drei Monaten nach der Einreise bei der Begehung einer Vorsatztat auf frischer Tat betreten oder unmittelbar nach Begehung der Vorsatztat glaubwürdig der Täterschaft beschuldigt wurden, wenn überdies die strafbare Handlung mit beträchtlicher Strafe bedroht ist und eine Erklärung des zuständigen Staatsanwaltes vorliegt, dem Bundesminister für Justiz gemäß §74 ARHG berichten zu wollen;
+- 2. innerhalb von drei Monaten nach der Einreise bei der Begehung einer Vorsatztat auf frischer Tat betreten oder unmittelbar nach Begehung der Vorsatztat glaubwürdig der Täterschaft beschuldigt wurden, wenn überdies die strafbare Handlung mit beträchtlicher Strafe bedroht ist und eine Erklärung des zuständigen Staatsanwaltes vorliegt, dem Bundesminister für Justiz gemäß § 74 ARHG berichten zu wollen;
 - 3. innerhalb von drei Monaten nach der Einreise gegen die Vorschriften, mit denen die Prostitution geregelt ist, verstoßen haben;
 - 4. innerhalb von drei Monaten nach der Einreise den Besitz der Mittel zu ihrem Unterhalt nicht nachzuweisen vermögen oder
-- 5. innerhalb von drei Monaten nach der Einreise von einem Organ der Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes - AVOG, BGBl. Nr.18/1975, der regionalen Geschäftsstellen oder der Landesgeschäftsstellen des Arbeitsmarktservice bei einer Beschäftigung betreten werden, die sie nach dem Ausländerbeschäftigungsgesetz nicht ausüben hätten dürfen.
-(3) Einer Betretung gemäß Abs.2 Z5 kommt die Mitteilung einer Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG oder einer Geschäftsstelle des Arbeitsmarktservice über die Unzulässigkeit der Beschäftigung nach dem Ausländerbeschäftigungsgesetz gleich, sofern der Fremde bei dieser Beschäftigung von einem Organ des öffentlichen Sicherheitsdienstes betreten worden ist.
+- 5. innerhalb von drei Monaten nach der Einreise von einem Organ der Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes - AVOG, BGBl. Nr. 18/1975, der regionalen Geschäftsstellen oder der Landesgeschäftsstellen des Arbeitsmarktservice bei einer Beschäftigung betreten werden, die sie nach dem Ausländerbeschäftigungsgesetz nicht ausüben hätten dürfen.
+(3) Einer Betretung gemäß Abs. 2 Z 5 kommt die Mitteilung einer Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG oder einer Geschäftsstelle des Arbeitsmarktservice über die Unzulässigkeit der Beschäftigung nach dem Ausländerbeschäftigungsgesetz gleich, sofern der Fremde bei dieser Beschäftigung von einem Organ des öffentlichen Sicherheitsdienstes betreten worden ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40067858","since":"2006-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40112530","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Ausweisung Fremder mit Aufenthaltstitel**
-§54. (1) Fremde, die sich auf Grund eines Aufenthaltstitels oder während eines Verlängerungsverfahrens im Bundesgebiet aufhalten, können mit Bescheid ausgewiesen werden, wenn
+§ 54. (1) Fremde, die sich auf Grund eines Aufenthaltstitels oder während eines Verlängerungsverfahrens im Bundesgebiet aufhalten, können mit Bescheid ausgewiesen werden, wenn
 - 1. nachträglich ein Versagungsgrund eintritt oder bekannt wird, der der Erteilung des zuletzt erteilten Aufenthaltstitels entgegengestanden wäre oder
 - 2. der Erteilung eines weiteren Aufenthaltstitels ein Versagungsgrund entgegensteht.
 (2) Weiters sind Fremde, die sich auf Grund eines Aufenthaltstitels oder während eines Verlängerungsverfahrens im Bundesgebiet aufhalten, mit Bescheid auszuweisen, wenn ihnen eine Niederlassungsbewilligung erteilt wurde, sie der Arbeitsvermittlung zur Verfügung stehen und im ersten Jahr ihrer Niederlassung mehr als vier Monate keiner erlaubten unselbständigen Erwerbstätigkeit nachgegangen sind.
-(3) Fremde sind mit Bescheid auszuweisen, wenn sie die Integrationsvereinbarung innerhalb von fünf Jahren nach Erteilung des ersten Aufenthaltstitels aus Gründen, die ausschließlich von ihnen zu vertreten sind, nicht erfüllt haben und Tatsachen die Annahme rechtfertigen, dass sie nicht bereit sind, die Befähigung zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu erwerben; der Schutz des Privat- und Familienlebens (§66) ist zu berücksichtigen.
-(4) Darüber hinaus sind Fremde mit Bescheid auszuweisen, wenn sie die Erfüllung der Integrationsvereinbarung aus Gründen, die ausschließlich von ihnen zu vertreten sind, nicht innerhalb von drei Jahren nach Erteilung der Erstniederlassungsbewilligung begonnen haben und Tatsachen die Annahme rechtfertigen, dass sie nicht bereit sind, die Befähigung zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu erwerben; der Schutz des Privat- und Familienlebens (§66) ist zu berücksichtigen.
-(5) Schließlich können Fremde, die sich auf Grund eines Aufenthaltstitels oder während eines Verlängerungsverfahrens im Bundesgebiet aufhalten, mit Bescheid ausgewiesen werden, wenn ihnen
-- 1. eine Niederlassungsbewilligung erteilt wurde, um den Familiennachzug zu gewährleisten und die Voraussetzungen hiefür vor Ablauf von fünf Jahren nach Niederlassung des Angehörigen weggefallen sind oder
-- 2. eine Niederlassungsbewilligung erteilt wurde, sie länger als ein Jahr aber kürzer als fünf Jahre im Bundesgebiet niedergelassen sind und während der Dauer eines Jahres nahezu ununterbrochen keiner erlaubten Erwerbstätigkeit nachgegangen sind.
+(3) Fremde sind mit Bescheid auszuweisen, wenn sie die Integrationsvereinbarung innerhalb von fünf Jahren nach Erteilung des ersten Aufenthaltstitels aus Gründen, die ausschließlich von ihnen zu vertreten sind, nicht erfüllt haben und Tatsachen die Annahme rechtfertigen, dass sie nicht bereit sind, die Befähigung zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu erwerben; der Schutz des Privat- und Familienlebens (§ 66) ist zu berücksichtigen.
+(4) Darüber hinaus sind Fremde mit Bescheid auszuweisen, wenn sie die Erfüllung der Integrationsvereinbarung aus Gründen, die ausschließlich von ihnen zu vertreten sind, nicht innerhalb von drei Jahren nach Erteilung der Erstniederlassungsbewilligung begonnen haben und Tatsachen die Annahme rechtfertigen, dass sie nicht bereit sind, die Befähigung zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu erwerben; der Schutz des Privat- und Familienlebens (§ 66) ist zu berücksichtigen.
+(5) Schließlich können Fremde, die sich auf Grund eines Aufenthaltstitels oder während eines Verlängerungsverfahrens im Bundesgebiet aufhalten, mit Bescheid ausgewiesen werden, wenn ihnen eine Niederlassungsbewilligung erteilt wurde, sie länger als ein Jahr aber kürzer als fünf Jahre im Bundesgebiet niedergelassen sind und während der Dauer eines Jahres nahezu ununterbrochen keiner erlaubten Erwerbstätigkeit nachgegangen sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40067859","since":"2006-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40112981","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Aufenthaltsverfestigung bei Fremden mit Niederlassungsbewilligung**
 §55. (1) Fremde, die vor Verwirklichung des maßgeblichen Sachverhaltes bereits fünf Jahre, aber noch nicht acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen waren, dürfen mangels eigener Mittel zu ihrem Unterhalt, mangels ausreichenden Krankenversicherungsschutzes, mangels eigener Unterkunft oder wegen der Möglichkeit der finanziellen Belastung einer Gebietskörperschaft nicht ausgewiesen werden. Dies gilt allerdings nur, wenn und solange erkennbar ist, dass der Fremde bestrebt ist, die Mittel zu seinem Unterhalt durch Einsatz eigener Kräfte zu sichern, und dies nicht aussichtslos scheint.
@@ -691,7 +717,7 @@ rechtskräftig verurteilt worden.
 (5) Den in Abs.2 und 3 genannten Verurteilungen sind Verurteilungen ausländischer Strafgerichte dann gleichzuhalten, wenn sie den Voraussetzungen des §73 StGB entsprechen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40071682","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 56","id":"NOR40112982","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Aufenthaltsverfestigung bei Fremden mit einem Aufenthaltstitel**
 **“Daueraufenthalt - EG” oder mit**
@@ -723,7 +749,7 @@ rechtskräftig verurteilt worden ist.
 (2) Eine Ausweisung wird ferner gegenstandslos, wenn dem Betroffenen ein Aufenthaltstitel nach dem Niederlassungs- und Aufenthaltsgesetz erteilt wird.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40078607","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40112983","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **3. Abschnitt**
 **Aufenthaltsverbot und Rückkehrverbot**
@@ -762,17 +788,17 @@ rechtskräftig verurteilt worden ist.
 - 4. der Fremde von klein auf im Inland aufgewachsen und hier langjährig rechtmäßig niedergelassen ist, es sei denn, der Fremde wäre wegen einer gerichtlich strafbaren Handlung rechtskräftig zu mehr als einer unbedingten zweijährigen Freiheitsstrafe verurteilt worden oder würde einen der in § 60 Abs. 2 Z 12 bis 14 bezeichneten Tatbestände verwirklichen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40071683","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 62","id":"NOR40112532","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Voraussetzungen für das Rückkehrverbot**
-§62. (1) Gegen einen Asylwerber kann ein Rückkehrverbot erlassen werden, wenn auf Grund bestimmter Tatsachen die Annahme gerechtfertigt ist, dass sein Aufenthalt
+§ 62. (1) Gegen einen Asylwerber kann ein Rückkehrverbot erlassen werden, wenn auf Grund bestimmter Tatsachen die Annahme gerechtfertigt ist, dass sein Aufenthalt
 - 1. die öffentliche Ordnung und Sicherheit gefährdet oder
-- 2. anderen im Art.8 Abs.2 EMRK genannten öffentlichen Interessen zuwiderläuft.
-Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
-(2) Bestimmte Tatsachen im Sinne des Abs.1 sind insbesondere jene des §60 Abs.2 Z1 bis 5, 8 bis 10 und 12 bis 14.
-(3) Die §§60 Abs.3 bis 5 und 66 gelten.
-(4) Ein rechtskräftig durchgesetztes Rückkehrverbot gilt als Aufenthaltsverbot.
-(5) Wenn es aus Gründen der öffentlichen Ordnung und Sicherheit notwendig ist, kann mit Erlassung des Rückkehrverbotes der Aufenthalt des Asylwerbers auf einen bestimmten Bereich des Bundesgebietes beschränkt werden; dieser Bereich umfasst jedenfalls den Sprengel einer Bezirksverwaltungsbehörde. Des Weiteren können, wenn es aus denselben Gründen notwendig ist, dem Asylwerber Aufträge, insbesondere sich in periodischen Abständen bei einem Polizeikommando zu melden, erteilt werden. Die Auflagen sind im Reisedokument oder in der Karte nach dem Asylgesetz2005 des Fremden ersichtlich zu machen.
+- 2. anderen im Art. 8 Abs. 2 EMRK genannten öffentlichen Interessen zuwiderläuft.
+Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. § 13 AsylG 2005 gilt.
+(2) Bestimmte Tatsachen im Sinne des Abs. 1 sind insbesondere jene des § 60 Abs. 2 Z 1 bis 5, 8 bis 10 und 12 bis 14.
+(3) Die §§ 60 Abs. 3 bis 5 und 66 gelten.
+(4) Wird eine Ausweisung durchsetzbar, gilt das Rückkehrverbot als Aufenthaltsverbot. § 12 AsylG 2005 gilt.
+(5) Wenn es aus Gründen der öffentlichen Ordnung und Sicherheit notwendig ist, kann mit Erlassung des Rückkehrverbotes der Aufenthalt des Asylwerbers auf einen bestimmten Bereich des Bundesgebietes beschränkt werden; dieser Bereich umfasst jedenfalls den Sprengel einer Bezirksverwaltungsbehörde. Des Weiteren können, wenn es aus denselben Gründen notwendig ist, dem Asylwerber Aufträge, insbesondere sich in periodischen Abständen bei einem Polizeikommando zu melden, erteilt werden. Die Auflagen sind im Reisedokument oder in der Karte nach dem Asylgesetz 2005 des Fremden ersichtlich zu machen.
 (6) Wird der Aufenthalt des Asylwerbers auf einen bestimmten Bereich des Bundesgebietes beschränkt, sind diesem die Grenzen dieses Gebietes unter Ausfolgung eines Planes nachweislich zur Kenntnis zu bringen.
 
 ## § 63
@@ -798,13 +824,13 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 (4) Wird der Status des subsidiär Schutzberechtigten aberkannt und wird eine Ausweisung durchsetzbar, gilt das Rückkehrverbot im Fall der Ausweisung als Aufenthaltsverbot.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40104947","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 66","id":"NOR40112533","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **4. Abschnitt**
 **Gemeinsame Verfahrensbestimmungen**
 **Schutz des Privat- und Familienlebens**
-§66. (1) Würde durch eine Ausweisung in das Privat- oder Familienleben des Fremden eingegriffen, so ist die Ausweisung zulässig, wenn dies zur Erreichung der im Art.8 Abs.2 EMRK genannten Ziele dringend geboten ist.
-(2) Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art.8 EMRK sind insbesondere zu berücksichtigen:
+§ 66. (1) Würde durch eine Ausweisung in das Privat- oder Familienleben des Fremden eingegriffen, so ist die Ausweisung zulässig, wenn dies zur Erreichung der im Art. 8 Abs. 2 EMRK genannten Ziele dringend geboten ist.
+(2) Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
 - 1. die Art und Dauer des bisherigen Aufenthalts und die Frage, ob der bisherige Aufenthalt des Fremden rechtswidrig war;
 - 2. das tatsächliche Bestehen eines Familienlebens;
 - 3. die Schutzwürdigkeit des Privatlebens;
@@ -813,14 +839,17 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 - 6. die strafgerichtliche Unbescholtenheit;
 - 7. Verstöße gegen die öffentliche Ordnung, insbesondere im Bereich des Asyl-, Fremdenpolizei- und Einwanderungsrechts;
 - 8. die Frage, ob das Privat- und Familienleben des Fremden in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren.
-(3) Über die Zulässigkeit der Ausweisung ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs.1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Ausweisung ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Ausweisung schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein gemeinschaftsrechtliches oder unbefristetes Niederlassungsrecht (§§45 und 48 oder §§51 ff NAG) verfügen, unzulässig wäre.
+(3) Über die Zulässigkeit der Ausweisung ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs. 1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Ausweisung ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Ausweisung schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein gemeinschaftsrechtliches Aufenthaltsrecht oder ein unbefristetes Niederlassungsrecht (§§ 45 und 48 oder §§ 51 ff NAG) verfügen, unzulässig wäre.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40067871","since":"2006-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR40112534","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Ausreiseverpflichtung und Durchsetzungsaufschub**
-§67. (1) Die Ausweisung Fremder gemäß §§53 oder 54 und das Aufenthaltsverbot werden mit Eintritt der Rechtskraft durchsetzbar; der Fremde hat dann unverzüglich auszureisen. Der Eintritt der Durchsetzbarkeit ist für die Dauer eines Freiheitsentzuges aufgeschoben, auf den wegen einer mit Strafe bedrohten Handlung erkannt wurde. Die Behörde kann auf Antrag während des Verfahrens zur Erlassung einer Ausweisung Fremder gemäß §53 Abs.1 oder §54 oder eines Aufenthaltsverbotes den Eintritt der Durchsetzbarkeit auf höchstens drei Monate hinausschieben (Durchsetzungsaufschub); hiefür sind die öffentlichen Interessen an einer sofortigen Ausreise gegen jene Umstände abzuwägen, die der Fremde bei der Regelung seiner persönlichen Verhältnisse zu berücksichtigen hat.
-(2) Hat die Behörde die aufschiebende Wirkung einer Berufung gegen eine Ausweisung Fremder gemäß §53 oder gegen das Aufenthaltsverbot (§§58 und 64) ausgeschlossen, so werden diese mit dem Ausspruch durchsetzbar; der Fremde hat dann unverzüglich auszureisen.
+§ 67. (1) Die Ausweisung Fremder gemäß §§ 53 oder 54 und das Aufenthaltsverbot werden mit Eintritt der Rechtskraft durchsetzbar; der Fremde hat dann unverzüglich auszureisen. Der Eintritt der Durchsetzbarkeit ist für die Dauer eines Freiheitsentzuges aufgeschoben, auf den wegen einer mit Strafe bedrohten Handlung erkannt wurde. Die Behörde kann auf Antrag während des Verfahrens zur Erlassung einer Ausweisung Fremder gemäß § 53 Abs. 1 oder § 54 oder eines Aufenthaltsverbotes den Eintritt der Durchsetzbarkeit auf höchstens drei Monate hinausschieben (Durchsetzungsaufschub); hiefür sind die öffentlichen Interessen an einer sofortigen Ausreise gegen jene Umstände abzuwägen, die der Fremde bei der Regelung seiner persönlichen Verhältnisse zu berücksichtigen hat.
+(2) Hat die Behörde die aufschiebende Wirkung einer Berufung gegen eine Ausweisung Fremder gemäß § 53 oder gegen das Aufenthaltsverbot (§§ 58 und 64) ausgeschlossen, so werden diese mit dem Ausspruch durchsetzbar; der Fremde hat dann unverzüglich auszureisen.
+(3) Die Behörde hat Fremde, gegen die eine durchsetzbare Ausweisung gemäß § 10 AsylG 2005 erlassen wurde, über ihre Pflicht zur unverzüglichen Ausreise zu informieren. Dabei ist insbesondere auf die Möglichkeit der freiwilligen Rückkehr und der Rückkehrhilfe (§ 67 AsylG 2005) und auf fremdenpolizeiliche Maßnahmen zur Durchsetzung der Ausreiseverpflichtung (§ 46) hinzuweisen.
+(4) Darüber hinaus hat die Behörde Fremde, gegen die eine durchsetzbare Ausweisung gemäß § 10 AsylG 2005 erlassen wurde, ehestmöglich ab Vorliegen der dafür erforderlichen tatsächlichen und rechtlichen Voraussetzungen nachweislich über den bereits festgelegten Abschiebetermin zu informieren und davon auch das Bundesasylamt in Kenntnis zu setzen.
+(5) Die Informationen gemäß Abs. 3 und 4 können auf jede geeignete Art und Weise, insbesondere auch mit Formblättern erfolgen. Die nähere Form und Gestaltung dieser Formblätter kann der Bundesminister für Inneres mit Verordnung festlegen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40067872","since":"2006-01-01"} -->
@@ -877,28 +906,29 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 (6) Die Bewilligung wird durch Ungültigerklärung im Reisedokument widerrufen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40067877","since":"2006-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR40112535","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Besondere Bewilligung nach Zurückweisung, Zurückschiebung und Ausweisung**
-§73. (1) Fremde, die berechtigt sind, ohne Visum in das Bundesgebiet einzureisen und sich in diesem aufzuhalten, bedürfen mit Ausnahme der Fälle der §§21 Abs.8 und 30 Abs.1 für den Zeitraum eines Jahres nach einer Zurückweisung gemäß §41 Abs.2 Z4 und 6, nach einer Zurückschiebung oder nach einer Ausweisung zur Einreise in das Bundesgebiet und zum Aufenthalt in diesem einer besonderen Bewilligung.
-(2) Die Bewilligung zu einem drei Monate nicht übersteigenden Aufenthalt wird in Form eines Visums erteilt. §72 Abs.3, 5 und 6 gelten.
+§ 73. (1) Fremde, die berechtigt sind, ohne Visum in das Bundesgebiet einzureisen und sich in diesem aufzuhalten, bedürfen mit Ausnahme der Fälle der §§ 84 und 85 für den Zeitraum von achtzehn Monaten nach einer Zurückweisung gemäß § 41 Abs. 2 Z 4 und 6, nach einer Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung zur Einreise in das Bundesgebiet und zum Aufenthalt in diesem einer besonderen Bewilligung.
+(2) Die besondere Bewilligung kann dem Fremden auf Antrag erteilt werden, wenn die Gründe, die zur Zurückweisung, Zurückschiebung oder Ausweisung geführt haben, nicht mehr vorliegen und auch kein Visumsversagungsgrund gegeben ist. Die Bewilligung zu einem drei Monate nicht übersteigenden Aufenthalt wird in Form eines Visums erteilt. § 72 Abs. 3, 5 und 6 gelten.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40071685","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 74","id":"NOR40112536","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **7. Abschnitt**
 **Festnahme-, Übernahme- und Durchsuchungsauftrag**
 **Festnahmeauftrag und Übernahmeauftrag**
-§74. (1) Die Behörde kann die Festnahme eines Fremden auch ohne Erlassung eines Schubhaftbescheides anordnen (Festnahmeauftrag), wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass die Voraussetzungen für die Erlassung einer Ausweisung oder eines Aufenthaltsverbotes vorliegen und
+§ 74. (1) Die Behörde kann die Festnahme eines Fremden auch ohne Erlassung eines Schubhaftbescheides anordnen (Festnahmeauftrag), wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass die Voraussetzungen für die Erlassung einer Ausweisung oder eines Aufenthaltsverbotes vorliegen und
 - 1. der Fremde ohne ausreichende Entschuldigung einer ihm zu eigenen Handen zugestellten Ladung, in der dieses Zwangsmittel angedroht war, nicht Folge geleistet hat oder
 - 2. der Aufenthalt des Fremden nicht festgestellt werden konnte, sein letzter bekannter Aufenthalt jedoch im Sprengel der Behörde liegt.
 (2) Ein Festnahmeauftrag kann gegen einen Fremden auch dann erlassen werden,
-- 1. wenn die Voraussetzungen zur Verhängung der Schubhaft nach §76 Abs.1 vorliegen und nicht aus anderen Gründen die Vorführung vor die Fremdenpolizeibehörde erfolgt;
-- 2. wenn er seiner Verpflichtung zur Ausreise (§67, §10 AsylG2005) nicht nachgekommen ist oder
-- 3. wenn gegen den Fremden ein Auftrag zur Abschiebung (§46) erlassen werden soll.
-(3) Für einen Fremden, der durchbefördert (§48) werden soll, ist ein Übernahmeauftrag zu erlassen.
+- 1. wenn die Voraussetzungen zur Verhängung der Schubhaft nach § 76 Abs. 1 vorliegen und nicht aus anderen Gründen die Vorführung vor die Fremdenpolizeibehörde erfolgt;
+- 2. wenn er seiner Verpflichtung zur Ausreise (§ 67, § 10 AsylG 2005) nicht nachgekommen ist;
+- 3. wenn gegen den Fremden ein Auftrag zur Abschiebung (§ 46) erlassen werden soll oder
+- 4. wenn er, ohne ausreichende Entschuldigung, einer ihm zu eigenen Handen zugestellten Ladung, in der dieses Zwangsmittel angedroht war, zur Befragung zur Klärung seiner Identität und Herkunft, insbesondere zum Zweck der Erlangung eines Heimreisezertifikates seitens ausländischer Behörden, nicht Folge geleistet hat.
+(3) Für einen Fremden, der durchbefördert (§ 48) werden soll, ist ein Übernahmeauftrag zu erlassen.
 (4) Festnahme- und Übernahmeauftrag ergehen in Ausübung verwaltungsbehördlicher Befehlsgewalt; sie sind aktenkundig zu machen.
-(5) In den Fällen des Abs.1 und 2 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Durchschrift des Festnahmeauftrages zuzustellen.
+(5) In den Fällen des Abs. 1 und 2 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Durchschrift des Festnahmeauftrages zuzustellen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40067879","since":"2006-01-01"} -->
@@ -908,22 +938,29 @@ Das Rückkehrverbot gilt als Entzug des Aufenthaltsrechtes. §13 AsylG2005 gilt.
 (2) Der Auftrag gemäß Abs. 1 ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt. Die erfolgte Durchsuchung ist vom einschreitenden Organ des öffentlichen Sicherheitsdienstes dem Betroffenen auf Verlangen so bald wie möglich, jedenfalls binnen 24 Stunden, schriftlich zu bestätigen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40067880","since":"2006-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR40112537","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **8. Abschnitt**
 **Schubhaft und gelinderes Mittel**
 **Schubhaft**
-§76. (1) Fremde können festgenommen und angehalten werden (Schubhaft), sofern dies notwendig ist, um das Verfahren zur Erlassung eines Aufenthaltsverbotes oder einer Ausweisung bis zum Eintritt ihrer Durchsetzbarkeit oder um die Abschiebung, die Zurückschiebung oder die Durchbeförderung zu sichern. Über Fremde, die sich rechtmäßig im Bundesgebiet aufhalten, darf Schubhaft verhängt werden, wenn auf Grund bestimmter Tatsachen anzunehmen ist, sie würden sich dem Verfahren entziehen.
-(2) Die örtlich zuständige Fremdenpolizeibehörde kann über einen Asylwerber oder einen Fremden, der einen Antrag auf internationalen Schutz gestellt hat, Schubhaft zum Zwecke der Sicherung des Verfahrens zur Erlassung einer Ausweisung gemäß §10 AsylG2005 oder zur Sicherung der Abschiebung anordnen, wenn
-- 1. gegen ihn eine durchsetzbare - wenn auch nicht rechtskräftige - Ausweisung (§10 AsylG2005) erlassen wurde;
-- 2. gegen ihn nach den Bestimmungen des Asylgesetzes2005 ein Ausweisungsverfahren eingeleitet wurde;
-- 3. gegen ihn vor Stellung des Antrages auf internationalen Schutz eine durchsetzbare Ausweisung (§§53 oder 54) oder ein durchsetzbares Aufenthaltsverbot (§60) verhängt worden ist oder
+§ 76. (1) Fremde können festgenommen und angehalten werden (Schubhaft), sofern dies notwendig ist, um das Verfahren zur Erlassung eines Aufenthaltsverbotes oder einer Ausweisung bis zum Eintritt ihrer Durchsetzbarkeit oder um die Abschiebung, die Zurückschiebung oder die Durchbeförderung zu sichern. Über Fremde, die sich rechtmäßig im Bundesgebiet aufhalten, darf Schubhaft verhängt werden, wenn auf Grund bestimmter Tatsachen anzunehmen ist, sie würden sich dem Verfahren entziehen.
+(2) Die örtlich zuständige Fremdenpolizeibehörde kann über einen Asylwerber oder einen Fremden, der einen Antrag auf internationalen Schutz gestellt hat, Schubhaft zum Zwecke der Sicherung des Verfahrens zur Erlassung einer Ausweisung gemäß § 10 AsylG 2005 oder zur Sicherung der Abschiebung anordnen, wenn
+- 1. gegen ihn eine durchsetzbare - wenn auch nicht rechtskräftige - Ausweisung (§ 10 AsylG 2005) erlassen wurde;
+- 2. gegen ihn nach den Bestimmungen des Asylgesetzes 2005 ein Ausweisungsverfahren eingeleitet wurde;
+- 3. gegen ihn vor Stellung des Antrages auf internationalen Schutz eine durchsetzbare Ausweisung (§§ 53 oder 54) oder ein durchsetzbares Aufenthaltsverbot (§ 60) verhängt worden ist oder
 - 4. auf Grund des Ergebnisses der Befragung, der Durchsuchung und der erkennungsdienstlichen Behandlung anzunehmen ist, dass der Antrag des Fremden auf internationalen Schutz mangels Zuständigkeit Österreichs zur Prüfung zurückgewiesen werden wird.
-(3) Die Schubhaft ist mit Bescheid anzuordnen; dieser ist gemäß §57 AVG zu erlassen, es sei denn, der Fremde befände sich bei Einleitung des Verfahrens zu seiner Erlassung aus anderem Grund nicht bloß kurzfristig in Haft. Nicht vollstreckte Schubhaftbescheide gemäß §57 AVG gelten 14 Tage nach ihrer Erlassung als widerrufen.
+(2a) Die örtlich zuständige Fremdenpolizeibehörde hat über einen Asylwerber Schubhaft anzuordnen, wenn
+- 1. gegen den Asylwerber eine mit einer zurückweisenden Entscheidung gemäß § 5 AsylG 2005 verbundene durchsetzbare Ausweisung erlassen wurde oder ihm gemäß § 12a Abs. 1 AsylG 2005 ein faktischer Abschiebeschutz nicht zukommt;
+- 2. eine Mitteilung gemäß § 29 Abs. 3 Z 4 bis 6 AsylG 2005 erfolgt ist und der Asylwerber die Gebietsbeschränkung gemäß § 12 Abs. 2 AsylG 2005 verletzt hat;
+- 3. der Asylwerber die Meldeverpflichtung gemäß § 15a AsylG 2005 mehr als einmal verletzt hat;
+- 4. der Asylwerber, gegen den nach den Bestimmungen des Asylgesetzes 2005 ein Ausweisungsverfahren eingeleitet wurde, der Mitwirkungsverpflichtung gemäß § 15 Abs. 1 Z 4 vorletzter Satz AsylG 2005 nicht nachgekommen ist, oder
+- 5. der Asylwerber einen Folgeantrag (§ 2 Abs. 1 Z 23 AsylG 2005) gestellt hat und der faktische Abschiebeschutz gemäß § 12a Abs. 2 AsylG 2005 aufgehoben wurde,
+und die Schubhaft für die Sicherung des Verfahrens zur Erlassung einer Ausweisung gemäß § 10 AsylG 2005 oder zur Sicherung der Abschiebung notwendig ist, es sei denn, dass besondere Umstände in der Person des Asylwerbers der Schubhaft entgegenstehen.
+(3) Die Schubhaft ist mit Bescheid anzuordnen; dieser ist gemäß § 57 AVG zu erlassen, es sei denn, der Fremde befände sich bei Einleitung des Verfahrens zu seiner Erlassung aus anderem Grund nicht bloß kurzfristig in Haft. Nicht vollstreckte Schubhaftbescheide gemäß § 57 AVG gelten 14 Tage nach ihrer Erlassung als widerrufen.
 (4) Hat der Fremde einen Zustellungsbevollmächtigten, so gilt die Zustellung des Schubhaftbescheides auch in dem Zeitpunkt als vollzogen, in dem eine Ausfertigung dem Fremden tatsächlich zugekommen ist. Die Zustellung einer weiteren Ausfertigung an den Zustellungsbevollmächtigten ist in diesen Fällen unverzüglich zu veranlassen.
 (5) Wird ein Aufenthaltsverbot oder eine Ausweisung durchsetzbar und erscheint die Überwachung der Ausreise des Fremden notwendig, so gilt die zur Sicherung des Verfahrens angeordnete Schubhaft ab diesem Zeitpunkt als zur Sicherung der Abschiebung verhängt.
-(6) Stellt ein Fremder während der Anhaltung in Schubhaft einen Antrag auf internationalen Schutz, so kann diese aufrecht erhalten werden. Liegen die Voraussetzungen des Abs.2 vor, gilt die Schubhaft als nach Abs.2 verhängt. Das Vorliegen der Voraussetzungen für die Anordnung der Schubhaft gemäß Abs.2 ist mit Aktenvermerk festzuhalten.
-(7) Die Anordnung der Schubhaft kann mit Beschwerde gemäß §82 angefochten werden.
+(6) Stellt ein Fremder während der Anhaltung in Schubhaft einen Antrag auf internationalen Schutz, so kann diese aufrecht erhalten werden. Liegen die Voraussetzungen des Abs. 2 vor, gilt die Schubhaft als nach Abs. 2 verhängt. Das Vorliegen der Voraussetzungen für die Anordnung der Schubhaft gemäß Abs. 2 ist mit Aktenvermerk festzuhalten.
+(7) Die Anordnung der Schubhaft kann mit Beschwerde gemäß § 82 angefochten werden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40067881","since":"2006-01-01"} -->
@@ -998,7 +1035,7 @@ kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von z
 (4) Hat die Anhaltung des Fremden hingegen schon vor Ablauf der Frist des Abs. 3 geendet, ist die Behörde gemäß Abs. 2 verpflichtet, die Beschwerde dem unabhängigen Verwaltungssenat ohne unnötigen Aufschub vorzulegen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40067887","since":"2006-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40112538","since":"2010-01-01"} -->
 
 **Entscheidung durch den unabhängigen Verwaltungssenat**
 §83. (1) Zur Entscheidung über die Beschwerde ist der unabhängige Verwaltungssenat zuständig, in dessen Sprengel der Beschwerdeführer festgenommen wurde.
@@ -1009,7 +1046,7 @@ kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von z
 (4) Sofern die Anhaltung noch andauert, hat der unabhängige Verwaltungssenat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen. Im Übrigen hat er im Rahmen der geltend gemachten Beschwerdepunkte zu entscheiden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40067888","since":"2006-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40112539","since":"2010-01-01"} -->
 
 **10. Hauptstück**
 Sonderbestimmungen für freizügigkeitsberechtigte EWR-Bürger und Schweizer Bürger sowie für begünstigte Drittstaatsangehörige und Familienangehörige von nicht freizügigkeitsberechtigten
@@ -1018,14 +1055,14 @@ EWR-Bürgern, Schweizern und Österreichern
 §84. EWR-Bürger und Schweizer Bürger haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten; §30 Abs.1 gilt. Darüber hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40067889","since":"2006-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR40112540","since":"2010-01-01"} -->
 
 **Begünstigte Drittstaatsangehörige**
 §85. (1) Begünstigte Drittstaatsangehörige (§2 Abs.4 Z11) haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten, unterliegen aber der Sichtvermerkspflicht. §21 Abs.8 gilt. Darüber hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes. Inhaber von Daueraufenthaltskarten (§54 NAG) sind zur sichtvermerksfreien Einreise berechtigt.
 (2) Amtshandlungen im Zusammenhang mit der Erteilung von Visa an begünstigte Drittstaatsangehörige sind von den Stempelgebühren und den Verwaltungsabgaben befreit.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40067890","since":"2006-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR40112541","since":"2010-01-01"} -->
 
 **Sonderbestimmungen für den Entzug der Aufenthaltsberechtigung**
 **und für verfahrensfreie Maßnahmen**
@@ -1042,29 +1079,31 @@ EWR-Bürgern, Schweizern und Österreichern
 (6) Auf EWR-Bürger und Schweizer Bürger finden die §§39 Abs.2 Z2, 43 und 45 keine Anwendung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40067891","since":"2006-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR40112542","since":"2010-01-01"} -->
 
 **Familienangehörige von nicht freizügigkeitsberechtigten**
 **EWR-Bürgern, Schweizern und Österreichern**
 §87. Familienangehörige (§2 Abs.4 Z12) unterliegen der Sichtvermerkspflicht. Für sie gelten die Bestimmungen für begünstigte Drittstaatsangehörige nach den §§85 Abs.2 und 86.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40067892","since":"2006-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40112543","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **11. Hauptstück**
 **Österreichische Dokumente für Fremde**
 **1. Abschnitt**
 **Fremdenpässe und Konventionsreisepässe**
 **Ausstellung von Fremdenpässen**
-§88. (1) Fremdenpässe können, sofern dies im Hinblick auf die Person des Betroffenen im Interesse der Republik gelegen ist, auf Antrag ausgestellt werden für
+§ 88. (1) Fremdenpässe können, sofern dies im Hinblick auf die Person des Betroffenen im Interesse der Republik gelegen ist, auf Antrag ausgestellt werden für
 - 1. Staatenlose oder Personen ungeklärter Staatsangehörigkeit, die kein gültiges Reisedokument besitzen;
-- 2. ausländische Staatsangehörige, die zum unbefristeten Aufenthalt im Bundesgebiet berechtigt und nicht in der Lage sind, sich ein gültiges Reisedokument ihres Heimatstaates zu beschaffen;
-- 3. ausländische Staatsangehörige, die nicht in der Lage sind, sich ein gültiges Reisedokument ihres Heimatstaates zu beschaffen und bei denen im Übrigen die Voraussetzungen für die Erteilung eines unbefristeten Aufenthaltstitels gegeben sind;
-- 4. ausländische Staatsangehörige, die nicht in der Lage sind, sich das für die Auswanderung aus dem Bundesgebiet erforderliche Reisedokument ihres Heimatstaates zu beschaffen;
-- 5. ausländische Staatsangehörige, die seit mindestens vier Jahren ununterbrochen ihren Hauptwohnsitz im Bundesgebiet haben, sofern der zuständige Bundesminister oder die Landesregierung bestätigt, dass die Ausstellung des Fremdenpasses wegen der vom Fremden erbrachten oder zu erwartenden Leistungen im Interesse des Bundes oder des Landes liegt oder
-- 6. Fremde, denen der Status des subsidiär Schutzberechtigten zukommt, wenn humanitäre Gründe deren Anwesenheit in einem anderen Staat erfordern, es sei denn, dies wäre aus Gründen der öffentlichen Ordnung und Sicherheit nicht geboten.
-(2) Die Gestaltung der Fremdenpässe wird entsprechend den für solche Reisedokumente international üblichen Anforderungen durch Verordnung des Bundesministers für Inneres bestimmt. Im Übrigen hat die Verordnung den für Reisepässe geltenden Regelungen des Paßgesetzes1992, BGBl. Nr.839, zu entsprechen.
-(3) Hinsichtlich der weiteren Verfahrensbestimmungen über die Ausstellung eines Fremdenpasses, der Bestimmungen über die Verarbeitung und Löschung von personenbezogenen Daten und der weiteren Bestimmungen über den Dienstleister gelten die Bestimmungen des Paßgesetzes entsprechend.
+- 2. ausländische Staatsangehörige, die über ein unbefristetes Aufenthaltsrecht im Bundesgebiet verfügen und nicht in der Lage sind, sich ein gültiges Reisedokument ihres Heimatstaates zu beschaffen;
+- 3. ausländische Staatsangehörige, die nicht in der Lage sind, sich ein gültiges Reisedokument ihres Heimatstaates zu beschaffen und bei denen im Übrigen die Voraussetzungen für die Erteilung eines Aufenthaltstitels „Daueraufenthalt – EG“ (§ 45 NAG) oder „Daueraufenthalt – Familienangehöriger“ (§ 48 NAG) gegeben sind;
+- 4. ausländische Staatsangehörige, die nicht in der Lage sind, sich das für die Auswanderung aus dem Bundesgebiet erforderliche Reisedokument ihres Heimatstaates zu beschaffen oder
+- 5. ausländische Staatsangehörige, die seit mindestens vier Jahren ununterbrochen ihren Hauptwohnsitz im Bundesgebiet haben, sofern der zuständige Bundesminister oder die Landesregierung bestätigt, dass die Ausstellung des Fremdenpasses wegen der vom Fremden erbrachten oder zu erwartenden Leistungen im Interesse des Bundes oder des Landes liegt.
+(2) Fremdenpässe können auf Antrag weiters ausgestellt werden für
+- 1. Staatenlose, die sich rechtmäßig im Bundesgebiet aufhalten, oder Personen ungeklärter Staatsangehörigkeit, die kein gültiges Reisedokument besitzen und sich rechtmäßig im Bundesgebiet aufhalten oder
+- 2. Fremde, denen der Status des subsidiär Schutzberechtigten zukommt, wenn humanitäre Gründe deren Anwesenheit in einem anderen Staat erfordern, es sei denn, dies wäre aus Gründen der öffentlichen Ordnung und Sicherheit nicht geboten.
+(3) Die Gestaltung der Fremdenpässe wird entsprechend den für solche Reisedokumente international üblichen Anforderungen durch Verordnung des Bundesministers für Inneres bestimmt. Im Übrigen hat die Verordnung den für Reisepässe geltenden Regelungen des Paßgesetzes 1992, BGBl. Nr. 839, zu entsprechen.
+(4) Hinsichtlich der weiteren Verfahrensbestimmungen über die Ausstellung eines Fremdenpasses, der Bestimmungen über die Verarbeitung und Löschung von personenbezogenen Daten und der weiteren Bestimmungen über den Dienstleister gelten die Bestimmungen des Paßgesetzes entsprechend.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40067893","since":"2006-01-01"} -->
@@ -1119,22 +1158,40 @@ EWR-Bürgern, Schweizern und Österreichern
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen ihnen vorgelegten Fremdenpass abzunehmen, wenn dieser vollstreckbar entzogen worden ist. Der Fremdenpass ist unverzüglich der Behörde vorzulegen, in deren örtlichen Wirkungsbereich das Organ eingeschritten ist. Diese hat den Fremdenpass an jene Behörde weiterzuleiten, welche die Entziehung verfügt hat.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40078608","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 94","id":"NOR40112544","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Konventionsreisepässe**
-§94. (1) Konventionsreisepässe sind Fremden, denen in Österreich der Status des Asylberechtigten zukommt, auf Antrag auszustellen.
+§ 94. (1) Konventionsreisepässe sind Fremden, denen in Österreich der Status des Asylberechtigten zukommt, auf Antrag auszustellen.
 (2) Konventionsreisepässe können darüber hinaus Fremden, denen in einem anderen Staat der Status des Asylberechtigten gewährt wurde, auf Antrag ausgestellt werden, wenn sie kein gültiges Reisedokument besitzen und ohne Umgehung der Grenzkontrolle eingereist sind.
-(3) Die Behörde hat bei Ausübung des ihr in Abs.2 eingeräumten Ermessens einerseits auf die persönlichen Verhältnisse des Antragstellers, andererseits auf sicherheitspolizeiliche Belange sowie auf eine mögliche Beeinträchtigung der Beziehungen der Republik Österreich zu einem anderen Staat Bedacht zu nehmen.
+(3) Die Behörde hat bei Ausübung des ihr in Abs. 2 eingeräumten Ermessens einerseits auf die persönlichen Verhältnisse des Antragstellers, andererseits auf sicherheitspolizeiliche Belange sowie auf eine mögliche Beeinträchtigung der Beziehungen der Republik Österreich zu einem anderen Staat Bedacht zu nehmen.
 (4) Konventionsreisepässe werden nach dem Muster des Annexes zur Konvention über die Rechtsstellung der Flüchtlinge ausgestellt.
-(5) Für die Festsetzung der Gültigkeitsdauer und des Geltungsbereiches von Konventionsreisepässen sowie der Gültigkeitsdauer der Rückkehrberechtigung in Konventionsreisepässen gelten die Bestimmungen des Anhanges der Konvention über die Rechtsstellung der Flüchtlinge; im Übrigen gelten die §88 Abs.3 sowie §§89 bis 93.
+(5) Für die Festsetzung der Gültigkeitsdauer und des Geltungsbereiches von Konventionsreisepässen sowie der Gültigkeitsdauer der Rückkehrberechtigung in Konventionsreisepässen gelten die Bestimmungen des Anhanges der Konvention über die Rechtsstellung der Flüchtlinge; im Übrigen gelten die §§ 88 Abs. 4 sowie 89 bis 93.
 
-## § 95
-<!-- {"label":"§ 95","id":"NOR40067899","since":"2006-01-01"} -->
+## § 94a
+<!-- {"label":"§ 94a","id":"NOR40112552","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **2. Abschnitt**
 **Sonstige österreichische Ausweise für Fremde**
+**Identitätskarte für Fremde**
+§ 94a. (1) Die Behörde kann Fremden, denen die Ausstellung eines Konventionsreisepasses (§ 94 Abs. 1) gemäß § 94 Abs. 5 iVm § 92 versagt wurde oder denen ein Konventionsreisepass (§ 94 Abs. 1) gemäß § 94 Abs. 5 iVm § 93 entzogen wurde eine Identitätskarte ausstellen, wenn die Voraussetzungen zur neuerlichen Ausstellung eines Konventionsreisepasses nicht vorliegen.
+(2) Die Behörde kann Fremden, denen die Ausstellung eines Fremdenpasses gemäß § 92 versagt wurde oder denen ein Fremdenpass gemäß § 93 entzogen wurde eine Identitätskarte ausstellen, wenn die Voraussetzungen zur neuerlichen Ausstellung eines Fremdenpasses nicht vorliegen.
+(3) Die Identitätskarte hat jedenfalls die Bezeichnung „Republik Österreich“ und „Identitätskarte für Fremde“, Namen, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Lichtbild und Unterschrift des Fremden sowie Bezeichnung der Behörde, Datum der Ausstellung und Unterschrift des Genehmigenden zu enthalten. Die nähere Gestaltung der Identitätskarte legt der Bundesminister für Inneres durch Verordnung fest.
+(4) Die Identitätskarte dient ausschließlich dem Nachweis der Identität. Durch deren Ausstellung werden Rechte nach dem Niederlassungs- und Aufenthaltsgesetz, nach dem Asylgesetz 2005 und nach diesem Bundesgesetz weder dokumentiert noch begründet.
+(5) Die Identitätskarte kann mit einer Gültigkeitsdauer von fünf Jahren ausgestellt werden, es sei denn, dass
+- 1. eine kürzere Gültigkeitsdauer beantragt wird oder
+- 2. im Hinblick auf die für die Ausstellung der Identitätskarte maßgeblichen Voraussetzungen eine kürzere Gültigkeitsdauer geboten ist.
+Die Verlängerung der Gültigkeitsdauer einer Identitätskarte ist unzulässig.
+(6) Die Identitätskarte ist zu entziehen, wenn
+- 1. das Lichtbild fehlt oder sie die Identität des Inhabers nicht mehr zweifelsfrei erkennen lässt;
+- 2. eine Eintragung der Behörde unkenntlich geworden ist oder
+- 3. die Identitätskarte verfälscht, nicht mehr vollständig oder aus sonstigen Gründen unbrauchbar geworden ist.
+Entzogene Identitätskarten sind der Behörde unverzüglich vorzulegen. Sie stellen kein gültiges Dokument zum Nachweis der Identität dar.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR40112545","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+
 **Lichtbildausweis für Träger von Privilegien und Immunitäten**
-§95. Der Bundesminister für auswärtige Angelegenheiten kann durch Verordnung für Angehörige jener Personengruppen, die in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr.677/1977, Privilegien und Immunitäten genießen, zum Zwecke der Legitimation Lichtbildausweise vorsehen, aus denen die Identität, die Staatsangehörigkeit und die Funktion des Inhabers zu ersehen sind.
+§ 95. Der Bundesminister für europäische und internationale Angelegenheiten kann durch Verordnung für Angehörige jener Personengruppen, die in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Privilegien und Immunitäten genießen, zum Zwecke der Legitimation Lichtbildausweise vorsehen, aus denen die Identität, die Staatsangehörigkeit und die Funktion des Inhabers zu ersehen sind.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40067900","since":"2006-01-01"} -->
@@ -1155,13 +1212,13 @@ EWR-Bürgern, Schweizern und Österreichern
 (2) Das Reisedokument hat jedenfalls den Namen, das Geburtsdatum, die Größe und die Staatsangehörigkeit des Drittstaatsangehörigen sowie das Zielland der Reise zu enthalten. Die nähere Gestaltung des Reisedokumentes legt der Bundesminister für Inneres mit Verordnung fest.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40067902","since":"2006-01-01"} -->
+<!-- {"label":"§ 98","id":"NOR40112546","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **12. Hauptstück**
 **Erkennungs- und Ermittlungsdienst**
 **Verwenden personenbezogener Daten**
-§98. (1) Die Fremdenpolizeibehörden dürfen personenbezogene Daten nur verwenden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
-(2) Die Fremdenpolizeibehörden dürfen personenbezogene Daten Dritter nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünf Jahre nach Eintritt der Rechtskraft der Entscheidung.
+§ 98. (1) Die Fremdenpolizeibehörden dürfen personenbezogene Daten nur verwenden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
+(2) Die Fremdenpolizeibehörden dürfen personenbezogene Daten Dritter nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies gilt insofern nicht, als es für die Feststellung der Gesamtzahl der diesen Dritten betreffenden Datensätze erforderlich ist. Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünf Jahre nach Eintritt der Rechtskraft der Entscheidung.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40067903","since":"2006-01-01"} -->
@@ -1248,16 +1305,18 @@ eines Fremden im Fremdenregister (§ 101) gemeinsam verarbeiten und benützen.
 (4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 98 Abs. 2.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40104948","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 105","id":"NOR40112553","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Verständigungspflichten**
-§105. (1) Die Sicherheitsbehörden haben den Fremdenpolizeibehörden den Verdacht der Begehung einer gerichtlich strafbaren Handlung durch Fremde unter Mitteilung der relevanten Umstände mitzuteilen. Die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz obliegt der Fremdenpolizeibehörde.
-(2) Die Strafgerichte haben Erhebungen von Anklagen wegen vorsätzlich begangener strafbarer Handlungen, für deren Verfolgung die Gerichtshöfe erster Instanz zuständig sind, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft, die Strafvollzugsanstalten und die gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der Fremdenpolizeibehörde erster Instanz mitzuteilen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an die Fremdenpolizeibehörde zu erfolgen (§15b Abs.1 StVG). Der Fremdenpolizeibehörde obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz. Ist der Fremde Asylwerber, so ist die Information an das Bundesasylamt weiterzuleiten.
-(3) Der Bundesminister für Inneres ist verpflichtet, die Staatsbürgerschaftsbehörden über außer Kraft getretene Aufenthaltsverbote in Kenntnis zu setzen. Hiefür hat er ihnen aus Anlass der Sperre gemäß §103 Abs.1 den Grunddatensatz des Fremden und die Daten des außer Kraft getretenen Aufenthaltsverbotes zu übermitteln.
+§ 105. (1) Die Sicherheitsbehörden haben den Fremdenpolizeibehörden den Verdacht der Begehung einer gerichtlich strafbaren Handlung durch Fremde unter Mitteilung der relevanten Umstände mitzuteilen. Die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz obliegt der Fremdenpolizeibehörde.
+(2) Die Strafgerichte haben Erhebungen von Anklagen wegen vorsätzlich begangener strafbarer Handlungen, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft, die Strafvollzugsanstalten und die gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der Fremdenpolizeibehörde erster Instanz mitzuteilen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an die Fremdenpolizeibehörde zu erfolgen (§ 15b Abs. 1 StVG). Der Fremdenpolizeibehörde obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz. Ist der Fremde Asylwerber, so ist die Information an das Bundesasylamt weiterzuleiten.
+(3) Der Bundesminister für Inneres ist verpflichtet, die Staatsbürgerschaftsbehörden über außer Kraft getretene Aufenthaltsverbote in Kenntnis zu setzen. Hiefür hat er ihnen aus Anlass der Sperre gemäß § 103 Abs. 1 den Grunddatensatz des Fremden und die Daten des außer Kraft getretenen Aufenthaltsverbotes zu übermitteln.
 (4) Die Staatsbürgerschaftsbehörden haben der zuständigen Fremdenpolizeibehörde die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
 (5) Die Bezirksverwaltungsbehörden haben Anträge auf Namensänderung und die Zivilgerichte Anträge auf Adoptionen von Fremden der zuständigen Fremdenpolizeibehörde mitzuteilen. Ist der Fremde Asylwerber, ist von dieser die Information an das Bundesasylamt weiterzuleiten.
-(6) Angaben im Zusammenhang mit Ausweisungen nach §§53 und 54 und Aufenthaltsverboten nach §60 sind der zuständigen Behörde für die Durchführung des Verwaltungsstrafverfahrens nach dem Ausländerbeschäftigungsgesetz (§28 AuslBG) zur Verfügung zu stellen.
-(7) Ist eine Ausweisung aus den Gründen des §66 rechtskräftig auf Dauer für unzulässig erklärt worden, hat die Behörde der zuständigen Niederlassungs- und Aufenthaltsbehörde die Entscheidung zwecks Erteilung einer Niederlassungsbewilligung gemäß §44a NAG unverzüglich zu übermitteln.
+(6) Angaben im Zusammenhang mit Ausweisungen nach §§ 53 und 54 und Aufenthaltsverboten nach § 60 sind der zuständigen Behörde für die Durchführung des Verwaltungsstrafverfahrens nach dem Ausländerbeschäftigungsgesetz (§ 28 AuslBG) zur Verfügung zu stellen.
+(7) Ist eine Ausweisung aus den Gründen des § 66 rechtskräftig auf Dauer für unzulässig erklärt worden, hat die Behörde der zuständigen Niederlassungs- und Aufenthaltsbehörde die Entscheidung zwecks Erteilung einer Niederlassungsbewilligung gemäß § 44a NAG unverzüglich zu übermitteln.
+(8) Nach einer Mitteilung gemäß § 22 Abs. 11 Z 1 AsylG 2005 hat die Behörde das Bundesasylamt unverzüglich über den aktuellen Stand der fremdenpolizeilichen Maßnahmen, insbesondere im Hinblick auf das Vorliegen einer Information gemäß § 67 Abs. 4, zu informieren.
+(9) Die Behörde hat das Bundesasylamt und den Asylgerichtshof in den Fällen des § 12a Abs. 2 AsylG 2005 unverzüglich zu informieren, wenn eine Abschiebung des Fremden tatsächlich nicht möglich ist. Weiters hat die Behörde das Bundesasylamt unverzüglich über für ein Verfahren gemäß § 12a Abs. 3 AsylG 2005 relevante Änderungen des Abschiebetermins im Voraus zu informieren.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40067910","since":"2006-01-01"} -->
@@ -1285,7 +1344,7 @@ an bestimmte Empfänger abschließen. Hierbei ist vorzusehen, dass Gegenseitigke
 (3) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Informationssammlung verarbeitet werden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40067913","since":"2006-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR40112984","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **13. Hauptstück**
 **Bekämpfung der Aufenthaltsehe und Aufenthaltsadoption**
@@ -1293,38 +1352,38 @@ an bestimmte Empfänger abschließen. Hierbei ist vorzusehen, dass Gegenseitigke
 §109. Hat ein Gericht oder eine Verwaltungsbehörde bei Vornahme einer Entscheidung oder Amtshandlung begründeten Verdacht, dass eine Aufenthaltsehe oder Aufenthaltsadoption vorliege, hat sie dies der zuständigen Fremdenpolizeibehörde mitzuteilen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40067914","since":"2006-01-01"} -->
+<!-- {"label":"§ 110","id":"NOR40112985","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 Verständigungspflicht der Niederlassungs- und Aufenthaltsbehörden
 §110. Teilt die Niederlassungs- und Aufenthaltsbehörde der nach dem Wohnsitz des Fremden zuständigen Fremdenpolizeibehörde mit, dass in Bezug auf einen bestimmten Fremden ein begründeter Verdacht des Vorliegens einer Aufenthaltsehe oder Aufenthaltsadoption bestehe, hat die Fremdenpolizeibehörde diesen Umstand zu erheben und der Niederlassungs- und Aufenthaltsbehörde das Ergebnis der Erhebungen binnen einer Frist von drei Monaten mitzuteilen. Erfolgt keine Mitteilung in dieser Frist, hat die Niederlassungs- und Aufenthaltsbehörde davon auszugehen, dass die Erhebungen der Fremdenpolizeibehörde ergebnislos verlaufen sind.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40067915","since":"2006-01-01"} -->
+<!-- {"label":"§ 111","id":"NOR40112555","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **14. Hauptstück**
 **Beförderungsunternehmer**
 **Pflichten der Beförderungsunternehmer**
-§111. (1) Beförderungsunternehmer, die Fremde mit einem Luft- oder Wasserfahrzeug oder im Rahmen des internationalen Linienverkehrs mit einem Autobus über die Außengrenze nach Österreich bringen, sind verpflichtet, alle erforderlichen Maßnahmen zu treffen, um sich zu vergewissern, dass der Fremde über das für die Einreise in das Bundesgebiet erforderliche Reisedokument und erforderlichenfalls ein Visum verfügt.
-(2) Beförderungsunternehmer, die Fremde mit einem Luft- oder Wasserfahrzeug oder im Rahmen des internationalen Linienverkehrs mit einem Autobus nach Österreich bringen, sind weiters verpflichtet,
-- 1. die Identitätsdaten der von ihnen beförderten Fremden (vollständiger Name, Geburtsdatum, Geburtsort, Wohnort und Staatsangehörigkeit);
-- 2. die Daten der zu deren Einreise erforderlichen Dokumente (Art, Nummer, Gültigkeitsdauer, ausstellende Behörde und Ausstellungsdatum von Reisedokument und allenfalls erforderlichem Visum);
+§ 111. (1) Beförderungsunternehmer, die Personen mit einem Luft- oder Wasserfahrzeug oder im Rahmen des internationalen Linienverkehrs mit einem Autobus über die Außengrenze nach Österreich bringen, sind verpflichtet, alle erforderlichen Maßnahmen zu treffen, um sich zu vergewissern, dass der Person über das für die Einreise in das Bundesgebiet erforderliche Reisedokument und erforderlichenfalls eine Berechtigung zur Einreise verfügt.
+(2) Beförderungsunternehmer, die Personen mit einem Luft- oder Wasserfahrzeug oder im Rahmen des internationalen Linienverkehrs mit einem Autobus nach Österreich bringen, sind weiters verpflichtet,
+- 1. die Identitätsdaten der von ihnen beförderten Personen (vollständiger Name, Geburtsdatum und Staatsangehörigkeit);
+- 2. die Daten der zu deren Einreise erforderlichen Dokumente (Art, Nummer, Gültigkeitsdauer und ausstellender Staat von Reisedokument und allenfalls erforderlicher Berechtigung zur Einreise);
 - 3. den ursprünglichen Abreiseort;
 - 4. die Abreise- und Ankunftszeit;
 - 5. die Grenzübergangsstelle für die Einreise in das Bundesgebiet;
 - 6. die Gesamtzahl der mit der betreffenden Beförderung beförderten Personen und
 - 7. im Fall der Beförderung auf dem Luftweg die Beförderungs-Codenummer
 festzuhalten, während eines Zeitraumes von 48 Stunden nach Ankunft des Beförderungsmittels für eine Auskunft an die Grenzkontrollbehörde bereitzuhalten und dieser auf Anfrage unverzüglich kostenlos bekannt zu geben. Danach hat der Beförderungsunternehmer die Daten zu vernichten.
-(3) Beförderungsunternehmer, die Fremde mit einem Luft- oder Wasserfahrzeug nach Österreich bringen werden, sind verpflichtet, die Daten nach Abs.2 der Grenzkontrollbehörde auf Anfrage bereits bei Abschluss der passagierbezogenen Formalitäten vorab kostenlos zu übermitteln.
+(3) Beförderungsunternehmer, die Personen mit einem Luft- oder Wasserfahrzeug über die Außengrenze nach Österreich bringen werden, sind verpflichtet, die Daten nach Abs. 2 der Grenzkontrollbehörde auf Anfrage bereits bei Abschluss der passagierbezogenen Formalitäten vorab kostenlos zu übermitteln.
 (4) Wird ein Fremder, der mit einem Luft-, Land- oder Wasserfahrzeug eines Beförderungsunternehmers nach Österreich gebracht wurde, zurückgewiesen, ist der Beförderungsunternehmer verpflichtet, auf eigene Kosten dessen unverzügliche Abreise zu gewährleisten.
-(5) Ist der Beförderungsunternehmer nach Abs.4 nicht in der Lage, die unverzügliche Abreise des zurückgewiesenen Fremden durchzuführen, ist er verpflichtet, unverzüglich eine Rückbeförderungsmöglichkeit zu finden und die Kosten hiefür zu übernehmen oder, wenn die Rückbeförderung nicht unverzüglich erfolgen kann, die Kosten für den Aufenthalt und die Rückreise des Fremden zu tragen.
-(6) Die Verpflichtungen nach Abs.4 und 5 bestehen für den Beförderungsunternehmer auch dann, wenn einem Fremden der Aufenthalt im Transitraum verweigert wird (§43 Abs.1).
+(5) Ist der Beförderungsunternehmer nach Abs. 4 nicht in der Lage, die unverzügliche Abreise des zurückgewiesenen Fremden durchzuführen, ist er verpflichtet, unverzüglich eine Rückbeförderungsmöglichkeit zu finden und die Kosten hiefür zu übernehmen oder, wenn die Rückbeförderung nicht unverzüglich erfolgen kann, die Kosten für den Aufenthalt und die Rückreise des Fremden zu tragen.
+(6) Die Verpflichtungen nach Abs. 4 und 5 bestehen für den Beförderungsunternehmer auch dann, wenn einem Fremden der Aufenthalt im Transitraum verweigert wird (§ 43 Abs. 1).
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40071688","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 112","id":"NOR40112556","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sanktionen gegen Beförderungsunternehmer**
-§112. (1) Der Beförderungsunternehmer hat für jeden Fremden, den er ohne Reisedokument und ohne das erforderliche Visum nach Österreich gebracht hat (§111 Abs.1) oder für den er seinen Verpflichtungen nach §111 Abs.2 oder 3 nicht nachkommt, einen Geldbetrag von 3.000Euro zu entrichten.
-(2) Ein Bescheid nach Abs.1 ist nicht zu erlassen oder aufzuheben, wenn dem betreffenden Fremden Asyl oder subsidiärer Schutz nach dem Asylgesetz2005 gewährt oder festgestellt wird, dass die Zurückweisung oder Abschiebung des Fremden aus Gründen des §50 Abs.1 nicht zulässig ist.
+§ 112. (1) Der Beförderungsunternehmer hat für jede Person, die er ohne Reisedokument und ohne die erforderliche Berechtigung zur Einreise nach Österreich gebracht hat (§ 111 Abs. 1) oder für den er seinen Verpflichtungen nach § 111 Abs. 2 oder 3 nicht nachkommt, einen Geldbetrag von 3.000 Euro zu entrichten.
+(2) Ein Bescheid nach Abs. 1 ist nicht zu erlassen oder aufzuheben, wenn dem betreffenden Fremden Asyl oder subsidiärer Schutz nach dem Asylgesetz 2005 gewährt oder festgestellt wird, dass die Zurückweisung oder Abschiebung des Fremden aus Gründen des § 50 Abs. 1 nicht zulässig ist.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40067917","since":"2006-01-01"} -->
@@ -1343,29 +1402,30 @@ festzuhalten, während eines Zeitraumes von 48 Stunden nach Ankunft des Beförde
 (6) Die Kosten, deren Ersatz die Behörde mit Bescheid vorzuschreiben hat, sind von der Behörde, die die Amtshandlung vorgenommen hat, einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde oder der einschreitenden Organe des öffentlichen Sicherheitsdienstes zu tragen hat. § 79 AVG ist sinngemäß anzuwenden. Kosten der Vollziehung der Schubhaft trägt, einschließlich der Aufwendungen für den Einsatz gelinderer Mittel, soweit diese Kosten nicht gemäß Abs. 1, 2, 3 oder 4 eingebracht werden können, jene Gebietskörperschaft, die den Aufwand der Behörde trägt, die den Schubhaftbescheid erlassen hat. Sonstige uneinbringliche Kosten gemäß Abs. 1 trägt der Bund.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40067918","since":"2006-01-01"} -->
+<!-- {"label":"§ 114","id":"NOR40112557","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **2. Abschnitt**
 **Strafbestimmungen**
 **Schlepperei**
-§114. (1) Wer wissentlich die rechtswidrige Einreise oder Durchreise eines Fremden in oder durch einen Mitgliedstaat der Europäischen Union oder Nachbarstaat Österreichs fördert, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(2) Wer die rechtswidrige Einreise oder Durchreise eines Fremden in oder durch einen Mitgliedstaat der Europäischen Union oder Nachbarstaat Österreichs mit dem Vorsatz fördert, sich oder einen Dritten durch ein dafür geleistetes Entgelt unrechtmäßig zu bereichern, ist vom Gericht mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(3) Wer innerhalb der letzten fünf Jahre schon einmal wegen Schlepperei im Sinne des Abs.2 verurteilt worden ist, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Als eine Verurteilung gilt auch eine solche durch ein ausländisches Gericht in einem den Grundsätzen des Art.6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten entsprechenden Verfahren.
-(4) Wer die Tat nach Abs.2 gewerbsmäßig (§70 StGB) oder auf eine Art und Weise begeht, durch die der Fremde, insbesondere während der Beförderung, längere Zeit hindurch in einen qualvollen Zustand versetzt wird, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(5) Wer die Tat nach Abs.2 als Mitglied einer kriminellen Vereinigung oder auf eine Art und Weise begeht, dass dabei das Leben des Fremden, auf den sich die strafbare Handlung bezieht, gefährdet wird, ist vom Gericht mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
-(6) Fremde, deren rechtswidrige Einreise oder Durchreise durch die Tat gefördert wird, sind nicht als Beteiligte (§12 StGB) zu bestrafen. Mit ihrer Zurück- oder Abschiebung darf zugewartet werden, wenn und solange dies erforderlich ist, um sie zum Sachverhalt zu vernehmen.
-(7) Die Organe des öffentlichen Sicherheitsdienstes sind bei Gefahr im Verzug ermächtigt, Gegenstände, die der Täter mit sich führt, oder zur Tatbegehung verwendete Beförderungsmittel oder Behältnisse zur Sicherung der Abschöpfung der Bereicherung (§20 StGB), des Verfalls (§20b StGB) oder der Einziehung (§26 StGB) vorläufig sicherzustellen. Die Ladung des Beförderungsmittels kann dem Zulassungsbesitzer oder seinem Beauftragten ausgefolgt werden. Von den getroffenen Maßnahmen ist das Gericht unverzüglich zu verständigen.
-(8) Das Verfahren wegen der im Abs.1 bezeichneten Tat obliegt den Gerichtshöfen erster Instanz.
+§ 114. (1) Wer die rechtswidrige Einreise oder Durchreise eines Fremden in oder durch einen Mitgliedstaat der Europäischen Union oder Nachbarstaat Österreichs mit dem Vorsatz fördert, sich oder einen Dritten durch ein dafür geleistetes Entgelt unrechtmäßig zu bereichern, ist vom Gericht mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer innerhalb der letzten fünf Jahre schon einmal wegen Schlepperei im Sinne des Abs. 1 verurteilt worden ist, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Als eine Verurteilung gilt auch eine solche durch ein ausländisches Gericht in einem den Grundsätzen des Art. 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten entsprechenden Verfahren.
+(3) Wer die Tat nach Abs. 1
+- 1. gewerbsmäßig (§ 70 StGB),
+- 2. in Bezug auf eine größere Zahl von Fremden, oder
+- 3. auf eine Art und Weise, durch die der Fremde, insbesondere während der Beförderung, längere Zeit hindurch in einen qualvollen Zustand versetzt wird,
+begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(4) Wer die Tat nach Abs. 1 als Mitglied einer kriminellen Vereinigung oder auf eine Art und Weise begeht, dass dabei das Leben des Fremden, auf den sich die strafbare Handlung bezieht, gefährdet wird, ist vom Gericht mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(5) Fremde, deren rechtswidrige Einreise oder Durchreise durch die Tat gefördert wird, sind nicht als Beteiligte (§ 12 StGB) zu bestrafen. Mit ihrer Zurück- oder Abschiebung darf zugewartet werden, wenn und solange dies erforderlich ist, um sie zum Sachverhalt zu vernehmen.
+(6) Die Organe des öffentlichen Sicherheitsdienstes sind bei Gefahr im Verzug ermächtigt, Gegenstände, die der Täter mit sich führt, oder zur Tatbegehung verwendete Beförderungsmittel oder Behältnisse zur Sicherung der Abschöpfung der Bereicherung (§ 20 StGB), des Verfalls (§ 20b StGB) oder der Einziehung (§ 26 StGB) vorläufig sicherzustellen. Die Ladung des Beförderungsmittels kann dem Zulassungsbesitzer oder seinem Beauftragten ausgefolgt werden. Von den getroffenen Maßnahmen ist das Gericht unverzüglich zu verständigen.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40071689","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
+<!-- {"label":"§ 115","id":"NOR40112558","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
-**Beihilfe zu unbefugtem Aufenthalt**
-§115. (1) Wer mit dem Vorsatz, das Verfahren zur Erlassung oder die Durchsetzung aufenthaltsbeendender Maßnahmen hintanzuhalten, einem Fremden den unbefugten Aufenthalt im Hoheitsgebiet eines Mitgliedstaates der Europäischen Union erleichtert, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Jedenfalls nicht rechtswidrig handelt, wer ausschließlich Tätigkeiten im Rahmen seiner Berufspflichten als Rechtsanwalt ausübt. Gleiches gilt für andere in die Verteidigerliste eingetragene Personen.
-(2) Wer mit dem Vorsatz, sich oder einen Dritten durch ein dafür geleistetes, nicht bloß geringfügiges Entgelt unrechtmäßig zu bereichern, einem Fremden den unbefugten Aufenthalt im Hoheitsgebiet eines Mitgliedstaates der Europäischen Union erleichtert, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(3) Wer die Tat gewerbsmäßig begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(4) Der Fremde, dem die Beihilfe nach Abs.1 oder 2 zu Gute kam oder kommen sollte, ist nicht als Beteiligter zu bestrafen.
-(5) Das Verfahren wegen der im Abs.1 und 2 bezeichneten Taten obliegt den Gerichtshöfen erster Instanz.
+**Entgeltliche Beihilfe zum unbefugten Aufenthalt**
+§ 115. (1) Wer mit dem Vorsatz, sich oder einen Dritten durch ein dafür geleistetes, nicht bloß geringfügiges Entgelt unrechtmäßig zu bereichern, einem Fremden den unbefugten Aufenthalt im Hoheitsgebiet eines Mitgliedstaates der Europäischen Union erleichtert, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer die Tat gewerbsmäßig oder in Bezug auf eine größere Zahl von Fremden begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Der Fremde, dem die Beihilfe nach Abs. 1 zu Gute kam oder kommen sollte, ist nicht als Beteiligter zu bestrafen.
+(4) Das Verfahren wegen der im Abs. 1 bezeichneten Tat obliegt den Gerichtshöfen erster Instanz.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR40067920","since":"2006-01-01"} -->
@@ -1376,7 +1436,7 @@ festzuhalten, während eines Zeitraumes von 48 Stunden nach Ankunft des Beförde
 (3) Hat die Tat den Tod eines Fremden zur Folge, ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40067921","since":"2006-01-01"} -->
+<!-- {"label":"§ 117","id":"NOR40112986","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Eingehen und Vermittlung von Aufenthaltsehen**
 §117. (1) Ein Österreicher oder ein zur Niederlassung im Bundesgebiet berechtigter Fremder, der eine Ehe mit einem Fremden eingeht, ohne ein gemeinsames Familienleben im Sinn des Art.8 EMRK führen zu wollen und weiß oder wissen musste, dass sich der Fremde für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Ehe berufen will, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
@@ -1386,26 +1446,23 @@ festzuhalten, während eines Zeitraumes von 48 Stunden nach Ankunft des Beförde
 (5) Nach Abs.1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde von seinem Verschulden erfahren hat, an der Feststellung des Sachverhaltes mitwirkt.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40067922","since":"2006-01-01"} -->
+<!-- {"label":"§ 118","id":"NOR40112560","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
-**Aufenthaltsadoption und Vermittlung von Aufenthaltsadoptionen**
-**eigenberechtigter Fremder**
-§118. (1) Ein Österreicher oder ein zur Niederlassung im Bundesgebiet berechtigter Fremder, der einen eigenberechtigten Fremden an Kindes statt annimmt und einen Antrag zur Bewilligung der Annahme an Kindes statt beim Pflegschaftsgericht stellt, obwohl er weiß oder wissen musste, dass sich der Fremde für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Annahme an Kindes statt beruft, aber keine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung führen will, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Ein Österreicher oder ein zur Niederlassung im Bundesgebiet berechtigter Fremder, der mit dem Vorsatz, sich oder einen Dritten durch ein dafür geleistetes Entgelt unrechtmäßig zu bereichern, einen eigenberechtigten Fremden an Kindes statt annimmt, obwohl er weiß oder wissen musste, dass sich der Fremde für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Annahme an Kindes statt beruft, aber keine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung führen will, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(3) Wer gewerbsmäßig (§70 StGB) Adoptionen nach Abs.1 oder 2 vermittelt oder anbahnt, obwohl er weiß oder wissen musste, dass sich die Betroffenen für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Annahme an Kindes statt berufen, aber keine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung führen wollen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(4) Das Wahlkind ist nach Abs.1 als Beteiligter nicht zu bestrafen.
-(5) Nach Abs.1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde von seinem Verschulden erfahren hat, an der Feststellung des Sachverhaltes mitwirkt.
+**Aufenthaltsadoption und Vermittlung von Aufenthaltsadoptionen eigenberechtigter Fremder**
+§ 118. (1) Ein Österreicher oder ein zur Niederlassung im Bundesgebiet berechtigter Fremder, der einen eigenberechtigten Fremden an Kindes statt annimmt und einen Antrag zur Bewilligung der Annahme an Kindes statt beim Pflegschaftsgericht stellt, obwohl er weiß oder wissen musste, dass sich der Fremde für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb oder die Aufrechterhaltung eines gemeinschaftsrechtlichen Aufenthaltsrechts, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Annahme an Kindes statt beruft, aber keine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung führen will, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ein Österreicher oder ein zur Niederlassung im Bundesgebiet berechtigter Fremder, der mit dem Vorsatz, sich oder einen Dritten durch ein dafür geleistetes Entgelt unrechtmäßig zu bereichern, einen eigenberechtigten Fremden an Kindes statt annimmt, obwohl er weiß oder wissen musste, dass sich der Fremde für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb oder die Aufrechterhaltung eines gemeinschaftsrechtlichen Aufenthaltsrechts, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Annahme an Kindes statt beruft, aber keine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung führen will, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(3) Wer gewerbsmäßig (§ 70 StGB) Adoptionen nach Abs. 1 oder 2 vermittelt oder anbahnt, obwohl er weiß oder wissen musste, dass sich die Betroffenen für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb oder die Aufrechterhaltung eines gemeinschaftsrechtlichen Aufenthaltsrechts, für den Erwerb der österreichischen Staatsbürgerschaft oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Annahme an Kindes statt berufen, aber keine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung führen wollen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Das volljährige Wahlkind ist als Beteiligter zu bestrafen.
+(5) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde von seinem Verschulden erfahren hat, an der Feststellung des Sachverhaltes mitwirkt.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40095934","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 119","id":"NOR40112561","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
-**Erschleichung eines Einreise- oder Aufenthaltstitels**
-§119. (1) Wer in einem Verfahren zur Erteilung eines Einreisetitels oder eines Aufenthaltstitels vor der zur Ausstellung eines solchen Titels berufenen Behörde wissentlich falsche Angaben macht, um sich einen, wenn auch nur vorübergehenden, rechtmäßigen Aufenthalt im Bundesgebiet zu erschleichen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer in einem Asylverfahren vor dem Bundesasylamt oder dem Asylgerichtshof wissentlich falsche Angaben über seine Identität oder Herkunft macht, um die Duldung seiner Anwesenheit im Bundesgebiet oder einen, wenn auch nur vorübergehenden, rechtmäßigen Aufenthalt im Bundesgebiet zu erschleichen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(3) Eine Strafbarkeit nach §289 StGB schließt eine Strafbarkeit nach Abs.1 und 2 aus.
+**Unrechtmäßige Inanspruchnahme von sozialen Leistungen**
+§ 119. Wer sich unter Berufung auf ein gemäß § 120 Abs. 2 erschlichenes Recht, soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung, Leistungen aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgung nach Art. 15a B-VG, BGBl. I Nr. 80/2004 umsetzt, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40067924","since":"2006-01-01"} -->
+<!-- {"label":"§ 120","id":"NOR40112987","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unbefugter Aufenthalt**
 §120. (1) Wer als Fremder
@@ -1421,23 +1478,24 @@ festzuhalten, während eines Zeitraumes von 48 Stunden nach Ankunft des Beförde
 (5) Eine Verwaltungsübertretung nach Abs.1 liegt nicht vor, wenn der Fremde einen Antrag auf internationalen Schutz gestellt hat und ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten zuerkannt wurde. Während des Asylverfahrens ist das Verwaltungsstrafverfahren unterbrochen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40067925","since":"2006-01-01"} -->
+<!-- {"label":"§ 121","id":"NOR40112563","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sonstige Übertretungen**
-§121. (1) Wer sich als Fremder außerhalb des Bereiches aufhält, auf den sein Aufenthalt gemäß §47 Abs.1 oder §62 Abs.5 beschränkt wurde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2180 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Dies gilt nicht, wenn der Aufenthalt außerhalb dieses Bereiches, insbesondere aus Gründen der medizinischen Behandlung oder Erfüllung sonstiger gesetzlicher Verpflichtungen, erforderlich ist.
-(2) Wer
+§ 121. (1) Wer sich als Fremder außerhalb des Bereiches aufhält, auf den sein Aufenthalt gemäß § 47 Abs. 1 oder § 62 Abs. 5 beschränkt wurde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Dies gilt nicht, wenn der Aufenthalt außerhalb dieses Bereiches, insbesondere aus Gründen der medizinischen Behandlung oder Erfüllung sonstiger gesetzlicher Verpflichtungen, erforderlich ist.
+(2) Wer sich als Fremder außerhalb des Gebietes, in dem er gemäß § 12 Abs. 2 AsylG 2005 geduldet ist, aufhält, oder eine Meldeverpflichtung gemäß §§ 15 Abs. 1 Z 4 vorletzter Satz oder 15a AsylG 2005 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen.
+(3) Wer
 - 1. Auflagen, die ihm die Behörde
-  - a) bei Erteilung eines Durchsetzungsaufschubes;
-  - b) bei Erteilung eines Abschiebungsaufschubes oder
-  - c) bei Bewilligungen gemäß §§72 oder 73
+  - a) bei Erteilung eines Durchsetzungsaufschubes (§ 68) oder
+  - b) bei Bewilligungen gemäß §§ 72 oder 73
 erteilt hat, missachtet oder
-- 2. sein Reisedokument nicht mit sich führt oder gemäß §32 Abs.2 verwahrt;
+- 2. sein Reisedokument nicht mit sich führt oder gemäß § 32 Abs. 2 verwahrt;
 - 3. trotz Aufforderung durch ein Organ des öffentlichen Sicherheitsdienstes
   - a) diesem ein für seine Aufenthaltsberechtigung maßgebliches Dokument nicht aushändigt oder
   - b) sich nicht in dessen Begleitung an jene Stelle begibt, an der das Dokument verwahrt ist,
-begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen.
-(3) Wer Organen des öffentlichen Sicherheitsdienstes als Verantwortlicher nicht gemäß §36 Abs.1 Zutritt zu Grundstücken, Betriebsstellen, Arbeitsstellen, Räumen oder Fahrzeugen gewährt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 4 360 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
-(4) Nach Abs.1, 2 oder 3 oder §120 Abs.1 und 2 verhängte Strafen sind samt den erforderlichen personenbezogenen Daten in der Verwaltungsstrafevidenz der Sicherheitsdirektion (§60 SPG) zu verarbeiten. §60 Abs.2 und 3 SPG gilt.
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 250 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen.
+(4) Wer Organen des öffentlichen Sicherheitsdienstes als Verantwortlicher nicht gemäß § 36 Abs. 1 Zutritt zu Grundstücken, Betriebsstellen, Arbeitsstellen, Räumen oder Fahrzeugen gewährt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen.
+(5) Wer eine Tat nach Abs. 1, 2 oder 4 begeht, obwohl er wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 5 000 Euro bis zu 15 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(6) Nach Abs. 1, 2, 3, 4 oder 5 oder § 120 Abs. 1, 2, 3 oder 4 verhängte Strafen sind samt den erforderlichen personenbezogenen Daten in der Verwaltungsstrafevidenz der Sicherheitsdirektion (§ 60 SPG) zu verarbeiten. § 60 Abs. 2 und 3 SPG gilt.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40067926","since":"2006-01-01"} -->
@@ -1461,20 +1519,22 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40104949","since":"2009-04-01","amended_by":"BGBl. I Nr. 29/2009"} -->
+<!-- {"label":"§ 125","id":"NOR40112564","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Übergangsbestimmungen**
-§125. (1) Verfahren zur Erlassung eines Aufenthaltsverbotes oder einer Ausweisung, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach dessen Bestimmungen weiterzuführen.
-(2) Schubhaftbescheide nach dem Fremdengesetz1997 gelten ab 1.Jänner 2006 als nach diesem Bundesgesetz erlassen. Die Schubhaft eines Fremden, die vor dem 31.Dezember 2005 begonnen hat und ohne Unterbrechung danach fortgesetzt wird, darf insgesamt nicht länger aufrechterhalten werden, als nach diesem Bundesgesetz zulässig ist.
-(3) Aufenthaltsverbote, deren Gültigkeitsdauer bei In-Kraft-Treten dieses Bundesgesetzes noch nicht abgelaufen sind, gelten als nach diesem Bundesgesetz erlassene Aufenthaltsverbote mit derselben Gültigkeitsdauer. Besteht gegen einen Fremden, der am 1.Jänner 2006 Asylwerber ist, ein Aufenthaltsverbot, so gilt dieses Aufenthaltsverbot als Rückkehrverbot.
+§ 125. (1) Verfahren zur Erlassung eines Aufenthaltsverbotes oder einer Ausweisung, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach dessen Bestimmungen weiterzuführen.
+(2) Schubhaftbescheide nach dem Fremdengesetz 1997 gelten ab 1. Jänner 2006 als nach diesem Bundesgesetz erlassen. Die Schubhaft eines Fremden, die vor dem 31. Dezember 2005 begonnen hat und ohne Unterbrechung danach fortgesetzt wird, darf insgesamt nicht länger aufrechterhalten werden, als nach diesem Bundesgesetz zulässig ist.
+(3) Aufenthaltsverbote, deren Gültigkeitsdauer bei In-Kraft-Treten dieses Bundesgesetzes noch nicht abgelaufen sind, gelten als nach diesem Bundesgesetz erlassene Aufenthaltsverbote mit derselben Gültigkeitsdauer. Besteht gegen einen Fremden, der am 1. Jänner 2006 Asylwerber ist, ein Aufenthaltsverbot, so gilt dieses Aufenthaltsverbot als Rückkehrverbot.
 (4) Aufenthaltsverbote, die beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof angefochten sind, treten mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft, sofern der angefochtene Bescheid nicht auch in den Bestimmungen dieses Bundesgesetzes eine Grundlage fände. In diesen Fällen ist die Beschwerde als gegenstandslos zu erklären und das Verfahren ohne vorherige Anhörung des Beschwerdeführers einzustellen. Mit dem Beschluss über die Gegenstandslosigkeit der Beschwerde tritt in diesen Fällen auch der Bescheid erster Instanz außer Kraft. Solchen Aufenthaltsverboten darf für Entscheidungen, die nach In-Kraft-Treten dieses Bundesgesetzes getroffen werden sollen, keine nachteilige Wirkung zukommen.
-(5) Bescheide, mit denen nach dem Fremdengesetz1997 die Durchsetzung eines Aufenthaltsverbotes aufgeschoben wurde, behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
+(5) Bescheide, mit denen nach dem Fremdengesetz 1997 die Durchsetzung eines Aufenthaltsverbotes aufgeschoben wurde, behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (6) Die vor In-Kraft-Treten dieses Bundesgesetzes erteilten Visa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (7) Die vor In-Kraft-Treten dieses Bundesgesetzes ausgestellten Fremdenpässe, Konventionsreisepässe, Ausweise für Träger von Privilegien und Immunitäten, Lichtbildausweise für Fremde und Lichtbildausweise für EWR-Bürger behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
-(8) Am 1.Jänner 2006 bestehende Ermächtigungen gemäß §110 Abs.2 des Bundesgesetzes über die Einreise und den Aufenthalt und die Niederlassung von Fremden - FrG, BGBl.I Nr.75/1997 gelten als nach §4 Abs.1 erlassene Verordnungen und sind kundzumachen.
-(9) Für am 31.Dezember 2005 bei einer Sicherheitsdirektion anhängige Verfahren nach dem Fremdengesetz1997, für die mit 1.Jänner 2006 gemäß §9 die Zuständigkeit eines unabhängigen Verwaltungssenates begründet wird, beginnt die Frist gemäß §73 AVG am 1.Jänner 2006 neu zu laufen.
-(10) Soweit ein Fremder einen Asylantrag oder einen Antrag auf internationalen Schutz gestellt hat und das Bundesasylamt §8 Abs.2 AsylG1997, BGBl.I Nr.106/1998 in der Fassung BGBl.I Nr.101/2003, oder §10 AsylG2005, BGBl I. Nr.100/2005 anzuwenden hatte, ist §66 Abs.3 erster Satz nicht anzuwenden.
-(11) Vor dem Inkrafttreten des Bundesgesetzes BGBl.I Nr.29/2009 gemäß §24 Abs.1 erteilte Aufenthalts-Reisevisa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
+(8) Am 1. Jänner 2006 bestehende Ermächtigungen gemäß § 110 Abs. 2 des Bundesgesetzes über die Einreise und den Aufenthalt und die Niederlassung von Fremden - FrG, BGBl. I Nr. 75/1997 gelten als nach § 4 Abs. 1 erlassene Verordnungen und sind kundzumachen.
+(9) Für am 31. Dezember 2005 bei einer Sicherheitsdirektion anhängige Verfahren nach dem Fremdengesetz 1997, für die mit 1. Jänner 2006 gemäß § 9 die Zuständigkeit eines unabhängigen Verwaltungssenates begründet wird, beginnt die Frist gemäß § 73 AVG am 1. Jänner 2006 neu zu laufen.
+(10) Soweit ein Fremder einen Asylantrag oder einen Antrag auf internationalen Schutz gestellt hat und das Bundesasylamt § 8 Abs. 2 AsylG 1997, BGBl. I Nr. 106/1998 in der Fassung BGBl. I Nr. 101/2003, oder § 10 AsylG 2005, BGBl I. Nr. 100/2005 anzuwenden hatte, ist § 66 Abs. 3 erster Satz nicht anzuwenden.
+(11) Vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 29/2009 gemäß § 24 Abs. 1 erteilte Aufenthalts-Reisevisa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
+(12) Die §§ 114 bis 121 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 gelten für strafbare Handlungen, die vor dem 1. Jänner 2010 begangen wurden, weiter.
+(13) Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 122/2009 gemäß § 46 Abs. 3 ausgesprochene Abschiebungsaufschübe bleiben bis zum festgesetzten Zeitpunkt weiterhin gültig. Bis zu diesem Zeitpunkt liegt eine Verwaltungsübertretung gemäß § 120 Abs. 1 Z 2 nicht vor. § 69 sowie §§ 6 Abs. 4 und 9 Abs. 2 in der am 31. Dezember 2009 gültigen Fassung sind auf diese Fälle weiter anzuwenden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40112988","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -1490,10 +1550,10 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im F
 (8) Die §§ 2 Abs. 4 Z 11 und 12, 55 Abs. 3 Z 1, 56 Abs. 2 Z 1, 60 Abs. 2 Z 9, die Überschrift des 13. Hauptstücks, die §§ 109 und 110, § 117 samt Überschrift, § 120 Abs. 9 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40067931","since":"2006-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR40112566","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Vollziehung**
-§127. Mit der Vollziehung der §§17 Abs.1 und 2, 19 Abs.4, 30 Abs.3, 49 Abs.1 und 2, sowie 108 ist die Bundesregierung, mit der Vollziehung der §§16 Abs.1, 17 Abs.3, 25 Abs.1, 28 Abs.2 und 30 Abs.4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung des §23 ist der Bundesminister für Gesundheit und Frauen, mit der Vollziehung der §§5 Abs.4 2. Halbsatz, 8 Abs.1 2. Satz und 95 ist der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der §§114, 115, 116, 117, 118 und 119 ist der Bundesminister für Justiz, und mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Inneres betraut.
+§ 127. Mit der Vollziehung der §§ 17 Abs. 1 und 2, 19 Abs. 4, 30 Abs. 3, 49 Abs. 1 und 2, sowie 108 ist die Bundesregierung, mit der Vollziehung der §§ 16 Abs. 1, 17 Abs. 3, 25 Abs. 1, 28 Abs. 2 und 30 Abs. 4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, mit der Vollziehung des § 23 ist der Bundesminister für Gesundheit und Frauen, mit der Vollziehung der §§ 5 Abs. 4 2. Halbsatz, 8 Abs. 1 2. Satz und 95 ist der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der §§ 114, 115, 116, 117, 118 und 119 ist der Bundesminister für Justiz, und mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Inneres betraut.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112989","since":"2009-12-31"} -->
