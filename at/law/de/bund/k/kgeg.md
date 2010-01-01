@@ -169,10 +169,11 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (3) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 11 Abs. 1 Z 2, 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung der Leistung sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40013660","since":"2001-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40114761","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
-**Aufsicht des Bundes**
-§ 19. Die Aufsicht in Angelegenheiten nach diesem Bundesgesetz obliegt dem Bund. Dabei sind die in den Sozialversicherungsgesetzen festgelegten Grundsätze für die Aufsicht des Bundes zu beachten.
+**Übertragener Wirkungsbereich**
+§ 19. (1) Die Sozialversicherungsträger gemäß § 11 Abs. 1 Z 1 haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
+(2) Der Entscheidungsträger gemäß § 11 Abs. 1 Z 5 hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Finanzen zu vollziehen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40013661","since":"2001-01-01"} -->
