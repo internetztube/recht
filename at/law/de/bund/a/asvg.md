@@ -801,7 +801,7 @@ Der durch die Verwendung von Bestandteilen des ELSY für diese Zwecke entstehend
 (4a) Die Verwendung von Bestandteilen des ELSY durch Speichern und Auslesen von Daten der ecard zu Zwecken nach Abs. 4 Z 3 und 4 darf jeweils nur auf ausdrückliches Verlangen des Karteninhabers/der Karteninhaberin erfolgen. Es ist verboten, einen Anspruch des Karteninhabers/der Karteninhaberin von der Verwendung von Bestandteilen des ELSY zu Zwecken nach Abs. 4 Z 3 und 4 abhängig zu machen oder inhaltlich zu beeinflussen; Abs. 6 zweiter Satz ist anzuwenden.
 (5) Für Zwecke der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) können auf ausdrückliches Verlangen des (der) Betroffenen jene medizinischen Daten auf den innerhalb des ELSY zu verwendenden Chipkarten gespeichert werden, die für den (die) Betroffene(n) im medizinischen Notfall von entscheidender Bedeutung sind (Notfallsdaten). Zur Eintragung, Änderung und Löschung von Notfallsdaten auf den Chipkarten sind nur entsprechend geschulte Personen auf der Grundlage gesicherter medizinischer Daten berechtigt; das Auslesen der auf den Chipkarten gespeicherten Notfallsdaten ist nur unter denselben Sicherheitsbedingungen möglich, die für ELSY-Anwendungen vorgesehen sind. Das Nähere ist durch Verordnung des Bundesministers für soziale Sicherheit und Generationen zu regeln.
 (6) Das Erheben, Verlangen, Annehmen oder sonstige Verwerten von den auf den Chipkarten gespeicherten Notfallsdaten für andere Zwecke als jene der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) ist verboten. Wer gegen dieses Verbot verstößt, begeht – sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist – eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 18 890 € zu bestrafen.
-(7) Der Hauptverband hat nach Maßgabe der technischen Möglichkeiten den Krankenanstalten für deren Leistungserbringung und –verrechnung auf automationsunterstütztem Weg über das elektronische Verwaltungssystem (§ 31a) durch Verwendung der ecard Auskünfte zur Feststellung von Ansprüchen der Versicherten aus der Krankenversicherung zu erteilen. Die Krankenversicherungsträger haben die für diese Auskunftserteilung notwendigen Daten (Sozialversicherungsnummer, Vorname, Familienname, Titel, Geburtsdatum, Geschlecht, leistungszuständiger Sozialversicherungsträger, Versicherungsart, Geld- oder Sachleistungsberechtigung, Versichertenkategorie, Gebührenbefreiung) bereit zu stellen. Für Fälle, in denen in der Krankenanstalt keine ecard vorgelegt wird, ist ebenfalls eine gesicherte online-Prüfungsmöglichkeit von Versicherungsansprüchen mittels der Sozialversicherungsnummer, der Europäischen Krankenversicherungskarte oder eines gleichwertigen Anspruchsnachweises vorzusehen.
+(7) Der Hauptverband hat nach Maßgabe der technischen Möglichkeiten den Krankenanstalten für deren Leistungserbringung und –verrechnung auf automationsunterstütztem Weg über das elektronische Verwaltungssystem (§ 31a) durch Verwendung der ecard Auskünfte zur Feststellung von Ansprüchen der Versicherten aus der Krankenversicherung zu erteilen. Die Krankenversicherungsträger haben die für diese Auskunftserteilung notwendigen Daten (Sozialversicherungsnummer, Vorname, Familien- oder Nachname, Titel, Geburtsdatum, Geschlecht, leistungszuständiger Sozialversicherungsträger, Versicherungsart, Geld- oder Sachleistungsberechtigung, Versichertenkategorie, Gebührenbefreiung) bereit zu stellen. Für Fälle, in denen in der Krankenanstalt keine ecard vorgelegt wird, ist ebenfalls eine gesicherte online-Prüfungsmöglichkeit von Versicherungsansprüchen mittels der Sozialversicherungsnummer, der Europäischen Krankenversicherungskarte oder eines gleichwertigen Anspruchsnachweises vorzusehen.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR40110518","since":"2009-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
@@ -3705,7 +3705,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - a) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
   - b) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenrenten (§§ 257, 270),
+  - a) die Hinterbliebenenrenten (§§ 257, 259, 270),
   - b) die Abfindung (§§ 269, 270).
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 (2) In der knappschaftlichen Pensionsversicherung sind zu gewähren:
@@ -4377,7 +4377,7 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 <!-- {"label":"§ 257","id":"NOR40121031","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Hinterbliebenenpensionen**
-§ 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
+§ 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
 
 ## § 258
 <!-- {"label":"§ 258","id":"NOR12115916","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -5857,9 +5857,9 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 (5) Die Personenstandsbehörde hat der Gebietskrankenkasse ihres Zuständigkeitsbereiches – möglichst in automationsunterstützter Form – folgende Personenstandsfälle mitzuteilen:
 - 1. Geburten und Vermerke über Annahmen an Kindes statt,
 - 2. Vermerke über verwaltungsbehördliche Namensänderungen sowie Namensänderungen auf Grund zivilrechtlicher Vorgänge,
-- 3. Eheschließungen und Vermerke über Eheauflösungen,
+- 3. Eheschließungen oder Begründungen von eingetragenen Partnerschaften und Vermerke über Auflösungen von Ehen oder eingetragenen Partnerschaften,
 - 4. Todesfälle.
-(6) Die Sozialversicherungsträger und der Hauptverband haben zur Sicherung der Unverwechselbarkeit und Richtigkeit der von ihnen verwendeten Daten sowie zur Durchführung ihrer Verfahren das Recht, das Verfahren der Meldebehörden nach § 14 Abs. 2 des Meldegesetzes 1991 in Anspruch zu nehmen. Sie sind verpflichtet, bei Änderungen (Feststellung, Richtigstellung usw.) von Familiennamen, Vornamen, Geschlechtsangabe, Staatsbürgerschaft und Geburtsdaten sowie der ZMR-Zahl (§ 16 Meldegesetz 1991) mit dem Zentralen Melderegister beim Bundesminister für Inneres zum Zwecke der Führung der Gleichsetzungstabelle (§ 16b Meldegesetz 1991 in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001) zusammenzuarbeiten und dort geänderte Daten zu verwenden, soweit dies zur eindeutigen Identifizierung einer Person notwendig ist. Leistungsansprüche, Anwartschaften oder deren Veränderungen können aus solchen Änderungen nicht abgeleitet werden. Abfragen der Sozialversicherungsträger und des Hauptverbandes aus dem Zentralen Melderegister sind auch nach dem Auswahlkriterium der Anschrift (Wohnadresse) zulässig, und zwar zur Überprüfung von Angaben über das Vorliegen eines gemeinsamen Haushaltes, soweit dies für die Feststellung eines Leistungsanspruches notwendig ist. Die Ergebnisse solcher Abfragen stellen lediglich einen Anhaltspunkt bei der Ermittlung des Tatbestandes des gemeinsamen Haushaltes dar.
+(6) Die Sozialversicherungsträger und der Hauptverband haben zur Sicherung der Unverwechselbarkeit und Richtigkeit der von ihnen verwendeten Daten sowie zur Durchführung ihrer Verfahren das Recht, das Verfahren der Meldebehörden nach § 14 Abs. 2 des Meldegesetzes 1991 in Anspruch zu nehmen. Sie sind verpflichtet, bei Änderungen (Feststellung, Richtigstellung usw.) von Familien- oder Nachnamen, Vornamen, Geschlechtsangabe, Staatsbürgerschaft und Geburtsdaten sowie der ZMR-Zahl (§ 16 Meldegesetz 1991) mit dem Zentralen Melderegister beim Bundesminister für Inneres zum Zwecke der Führung der Gleichsetzungstabelle (§ 16b Meldegesetz 1991 in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001) zusammenzuarbeiten und dort geänderte Daten zu verwenden, soweit dies zur eindeutigen Identifizierung einer Person notwendig ist. Leistungsansprüche, Anwartschaften oder deren Veränderungen können aus solchen Änderungen nicht abgeleitet werden. Abfragen der Sozialversicherungsträger und des Hauptverbandes aus dem Zentralen Melderegister sind auch nach dem Auswahlkriterium der Anschrift (Wohnadresse) zulässig, und zwar zur Überprüfung von Angaben über das Vorliegen eines gemeinsamen Haushaltes, soweit dies für die Feststellung eines Leistungsanspruches notwendig ist. Die Ergebnisse solcher Abfragen stellen lediglich einen Anhaltspunkt bei der Ermittlung des Tatbestandes des gemeinsamen Haushaltes dar.
 (7) Die Abgabenbehörden und ihre Organe nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes – AVOG, BGBl. Nr. 18/1975, haben in ihrem Wirkungsbereich an der Vollziehung der sozialversicherungsrechtlichen Bestimmungen mitzuwirken. Soweit Organe der Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG Maßnahmen im Sinne des ersten Satzes setzen, ist ihr Handeln dem zuständigen Krankenversicherungsträger zuzurechnen.
 
 ## § 360a
@@ -6926,7 +6926,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 **Mitwirkung der Abgabenbehörden des Bundes**
 § 459a. (1) Die Abgabenbehörden des Bundes haben den Trägern der Pensionsversicherung nach Maßgabe des Abs. 3 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
 - 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
-- 2. Name (Familienname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 2. Name (Familien- oder Nachname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
 - 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten,
@@ -6939,7 +6939,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 459b. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
-Name (Familienname und Vorname), Versicherungsnummer und Anschrift
+Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 - 1. der Person, für die Anspruch auf Familienbeihilfe nach § 2 Abs. 1 lit. b, c und f sowie nach § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967 besteht, und
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
@@ -6948,13 +6948,13 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 ## § 459c
 <!-- {"label":"§ 459c","id":"NOR40121062","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
-**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
+**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension und der Pension nach § 259**
 § 459c. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs. 3 den Trägern der Pensionsversicherung auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
-- 1. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) der Witwe (des Witwers) in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
+- 1. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) der Witwe (des Witwers) oder des/der hinterbliebenen eingetragenen Partners/Partnerin in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
 - 2. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) des (der) Verstorbenen in den letzten vier Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
-(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension nach diesem Bundesgesetz verwendet werden.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-(4) Jene Stellen, die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
+(4) Jene Stellen, die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen als Versicherungsträger im Sinne des § 321.
 
 ## § 459d
 <!-- {"label":"§ 459d","id":"NOR40071040","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
@@ -7045,7 +7045,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 
 **ABSCHNITT X**
 **Elektronische Datenverarbeitung**
-§ 460d. Die Versicherungsnummer nach § 31 Abs. 4 Z 1 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden. Veränderungen oder Feststellungen der Versicherungsnummer sowie von Familiennamen, Vornamen, Geschlechtsangaben, Staatsbürgerschaft und Geburtsdaten, deren Notwendigkeit sich im Verfahren vor den Sozialversicherungsträgern ergeben hat, sind dem Bundesminister für Inneres zur Verwendung im Rahmen der Gleichsetzungstabelle (§ 16b des Meldegesetzes 1991 in der Fassung des Art. II des Bundesgesetzes BGBl. I Nr. 28/2001) zu übermitteln.
+§ 460d. Die Versicherungsnummer nach § 31 Abs. 4 Z 1 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden. Veränderungen oder Feststellungen der Versicherungsnummer sowie von Familien- oder Nachnamen, Vornamen, Geschlechtsangaben, Staatsbürgerschaft und Geburtsdaten, deren Notwendigkeit sich im Verfahren vor den Sozialversicherungsträgern ergeben hat, sind dem Bundesminister für Inneres zur Verwendung im Rahmen der Gleichsetzungstabelle (§ 16b des Meldegesetzes 1991 in der Fassung des Art. II des Bundesgesetzes BGBl. I Nr. 28/2001) zu übermitteln.
 
 ## § 460e
 <!-- {"label":"§ 460e","id":"NOR40121064","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
