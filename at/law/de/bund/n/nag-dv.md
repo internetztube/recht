@@ -13,12 +13,12 @@ language_status: "official"
 # Niederlassungs- und Aufenthaltsgesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073040","since":"2006-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40115148","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **1. Abschnitt**
-**Zu §8 Abs.3 NAG**
+**Zu § 8 Abs. 3 NAG**
 **Aussehen und Inhalt der Aufenthaltstitel**
-§1. Aufenthaltstitel (§8 Abs.1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr.1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr.L157 vom 15.06.2002S. 1, erteilt und sind nach dem Muster der Anlage A (Anm.: Anlage nicht darstellbar) auszustellen.
+§ 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40104996","since":"2009-04-02","amended_by":"BGBl. II Nr. 97/2009"} -->
@@ -52,58 +52,61 @@ language_status: "official"
 abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenführenden auch eine Information über den Zugang zum Arbeitsmarkt beizufügen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073042","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40115149","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **2. Abschnitt**
-**Zu §9 Abs.2 NAG**
-**Form und Inhalt der Anmeldebescheinigung**
-§3. Anmeldebescheinigungen für freizügigkeitsberechtigte EWR-Bürger und Schweizer Bürger (§§53 und 57 NAG) sind nach dem Muster der Anlage B (Anm.: Anlage nicht darstellbar) auszustellen.
+**Zu § 9 Abs. 3 NAG**
+**Form und Inhalt der Anmeldebescheinigung und der Bescheinigung des Daueraufenthalts**
+§ 3. (1) Anmeldebescheinigungen (§ 53 NAG) sind nach dem Muster der Anlage B auszustellen.
+(2) Bescheinigungen des Daueraufenthalts (§ 53a NAG) sind nach dem Muster der Anlage C auszustellen.
+(3) Für die Ausfertigung der in den Abs. 1 und 2 genannten Urkunden dürfen nur von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40073043","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40115150","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **Form und Inhalt des Lichtbildausweises für EWR-Bürger**
-§4. Lichtbildausweise für EWR-Bürger (§9 Abs.2 NAG) sind als Karten nach dem Muster der Anlage C (Anm.: Anlage nicht darstellbar) auszustellen.
+§ 4. Lichtbildausweise für EWR-Bürger (§ 9 Abs. 3 NAG) sind als Karten nach dem Muster der Anlage D auszustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40073044","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40115151","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
-**Form und Inhalt der Daueraufenthaltskarte**
-§5. Daueraufenthaltskarten (§54 NAG) sind als Karten nach dem Muster der Anlage D (Anm.: Anlage nicht darstellbar) auszustellen.
+**Form und Inhalt der Aufenthaltskarte und der Daueraufenthaltskarte**
+§ 5. (1) Aufenthaltskarten (§ 54 NAG) sind als Karten nach dem Muster der Anlage E auszustellen.
+(2) Daueraufenthaltskarten (§ 54a NAG) sind als Karten nach dem Muster der Anlage F auszustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40073045","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40115152","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **3. Abschnitt**
-**Zu §19 Abs.3 NAG**
-**Form der Urkunden und Nachweise**
-§6. (1) Die nach den §§7 bis 9 bei der Antragstellung erforderlichen Urkunden und Nachweise sind der Behörde oder Berufsvertretungsbehörde jeweils im Original und in Kopie vorzulegen.
+**Zu § 19 Abs. 3 NAG**
+**Form der Urkunden und Nachweise für Aufenthaltstitel**
+§ 6. (1) Die nach den §§ 7 bis 9 sowie nach § 56 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise sind der Behörde oder Berufsvertretungsbehörde jeweils im Original und in Kopie vorzulegen.
 (2) Die Behörde oder Berufsvertretungsbehörde prüft die vorgelegten, dem Antrag anzuschließenden Kopien auf ihre vollständige Übereinstimmung mit dem Original und bestätigt dies mit einem Vermerk auf der Kopie.
 (3) Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde oder Berufsvertretungsbehörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40104997","since":"2009-04-02","amended_by":"BGBl. II Nr. 97/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40115153","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **Urkunden und Nachweise für alle Aufenthaltstitel**
-§7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§8 und 9 – folgende Urkunden und Nachweise anzuschließen:
-- 1. Kopie des gültigen Reisedokuments (§2 Abs.1 Z2 und 3 NAG);
+§ 7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§ 8 und 9 – folgende Urkunden und Nachweise anzuschließen:
+- 1. gültiges Reisedokument (§ 2 Abs. 1 Z 2 und 3 NAG);
 - 2. Geburtsurkunde oder ein dieser gleichzuhaltendes Dokument (nur bei Erstanträgen);
 - 3. aktuelles Lichtbild des Antragstellers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
-- 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde;
+- 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Partnerschaftsurkunde, Urkunde über die Auflösung der eingetragenen Partnerschaft, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde;
 - 5. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandrechtliche Vorverträge oder Eigentumsnachweise;
-- 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§11 Abs.2 Z3 NAG);
+- 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§ 11 Abs. 2 Z 3 NAG);
 - 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung oder Patenschaftserklärung.
-(2) Beruft sich der Antragsteller betreffend Abs.1 Z5, 6 oder 7 auf Leistungen eines verpflichteten Dritten, so ist jeweils ein Nachweis dieser Leistung durch den Dritten anzuschließen.
-(3) Im Fall des erstmaligen Antrags eines Kindes nach §23 Abs.4 NAG binnen sechs Monaten nach der Geburt (§21 Abs.2 Z4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§2 Abs.1 Z2 und 3 NAG), das Erfordernis der Vorlage der Kopie des gültigen Reisedokuments (Abs.1 Z1).
+(2) Beruft sich der Antragsteller betreffend Abs. 1 Z 5, 6 oder 7 auf Leistungen oder die Leistungsfähigkeit eines verpflichteten Dritten, so ist darüber jeweils ein Nachweis anzuschließen.
+(3) Im Fall des erstmaligen Antrags eines Kindes nach § 23 Abs. 4 NAG binnen sechs Monaten nach der Geburt (§ 21 Abs. 2 Z 4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG), das Erfordernis der Vorlage der Kopie des gültigen Reisedokuments (Abs. 1 Z 1).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40073047","since":"2006-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40115154","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltsbewilligungen**
-§8. Zusätzlich zu den in §7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung weitere Urkunden und Nachweise anzuschließen:
+§ 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung weitere Urkunden und Nachweise anzuschließen:
 - 1. für eine „Aufenthaltsbewilligung – Rotationsarbeitskraft“:
-Sicherungsbescheinigung oder Beschäftigungsbewilligung als Rotationsarbeitskraft;
+Sicherungsbescheinigung oder Beschäftigungsbewilligung als Rotationsarbeitskraft oder Nachweis, dass ein Fall des § 18 Abs. 3 Z 2 Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975 idF BGBl. I Nr. 135/2009 vorliegt;
 - 2. für eine „Aufenthaltsbewilligung – Betriebsentsandter“:
 Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter;
 - 3. für eine „Aufenthaltsbewilligung – Selbständiger“:
@@ -119,10 +122,10 @@ Sicherungsbescheinigung oder Beschäftigungsbewilligung als Künstler;
 - 6. für eine „Aufenthaltsbewilligung – Schüler“:
   - a) schriftliche Bestätigung der Schule oder der nichtschulischen Bildungseinrichtung über die Aufnahme des Schülers, sofern der Schüler nicht eine Pflichtschule besucht;
   - b) bei minderjährigen Schülern ein Nachweis über die Pflege und Erziehung des Schülers durch eine volljährige, in Österreich wohnhafte natürliche Person;
-  - c) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Schule oder der nichtschulischen Bildungseinrichtung über den Schulerfolg im vorangegangenen Schuljahr;
+  - c) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Schule oder der nichtschulischen Bildungseinrichtung über den Schulerfolg im vorangegangenen Schuljahr und in den Fällen des § 63 Abs. 1 Z 5 NAG darüber hinaus über die Aufnahme als ordentlicher Schüler;
 - 7. für eine „Aufenthaltsbewilligung – Studierender“:
   - a) Aufnahmebestätigung der Universität, der Fachhochschule, der akkreditierten Privatuniversität oder des Universitätslehrganges;
-  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, Fachhochschule, akkreditierten Privatuniversität oder des Universitätslehrganges über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß §75 Abs.6 des Universitätsgesetzes2002, BGBl.I Nr.120;
+  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, Fachhochschule, akkreditierten Privatuniversität oder des Universitätslehrganges über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 75 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 81/2009 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG;
 - 8. für eine „Aufenthaltsbewilligung – Sozialdienstleistender“:
   - a) schriftliche Erklärung der Organisation über ihre Überparteilichkeit und Gemeinnützigkeit;
   - b) schriftliche Erklärung des Antragstellers, dass der zu erbringende Dienst nicht dem Ausländerbeschäftigungsgesetz unterliegt und bei einer überparteilichen und gemeinnützigen Organisation erbracht wird, die selbst keine Erwerbszwecke verfolgt;
@@ -130,8 +133,9 @@ Sicherungsbescheinigung oder Beschäftigungsbewilligung als Künstler;
   - d) Haftungserklärung der Organisation.
 - 9. für eine „Aufenthaltsbewilligung – Forscher“:
 Aufnahmevereinbarung der zertifizierten Forschungseinrichtung;
-- 10. für eine „Aufenthaltsbewilligung – Familiengemeinschaft“:
-Nachweis des Bestehens der Familiengemeinschaft im Herkunftsstaat.
+- 10. für eine „Aufenthaltsbewilligung – § 69a NAG“:
+  - a) in den Fällen des § 69a Abs. 1 Z 1 ein Nachweis über die Duldung;
+  - b) in den Fällen des § 69a Abs. 1 Z 4 lit. b NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40073048","since":"2006-01-01"} -->
@@ -157,12 +161,21 @@ Nachweis des Bestehens der Familiengemeinschaft im Herkunftsstaat.
   - f) im Fall des § 47 Abs. 3 Z 3 lit. c NAG: Nachweis der schwerwiegenden gesundheitlichen Gründe und schriftliche Erklärung des Zusammenführenden über die zwingende Erforderlichkeit der persönlichen Pflege durch den Zusammenführenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40073049","since":"2006-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40115155","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **4. Abschnitt**
-**Zu §24 Abs.1 NAG**
+**Zu § 24 Abs. 1 NAG**
 **Form und Inhalt der Bestätigung über die rechtzeitige Stellung eines Verlängerungsantrages**
-§10. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages sind nach dem Muster der Anlage E (Anm.: Anlage nicht darstellbar) in Form einer Vignette auszustellen.
+§ 10. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages sind nach dem Muster der Anlage G in Form einer Vignette auszustellen.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40115161","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+
+**4a. Abschnitt**
+**Zu §§ 51 bis 55 und 57 NAG**
+**Form der Urkunden und Nachweise für Dokumentationen**
+§ 10a. (1) Die nach den §§ 51 bis 55 und 57 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
+(2) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40073050","since":"2006-01-01"} -->
@@ -263,11 +276,19 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 § 12. Die §§ 6 bis 9 sind auf Verfahren, die vor dem In-Kraft-Treten dieser Verordnung bereits anhängig waren, aber noch nicht rechtskräftig entschieden worden sind, nicht anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40104998","since":"2009-04-02","amended_by":"BGBl. II Nr. 97/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40115156","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
-§13. (1) Diese Verordnung tritt am 1.Jänner 2006 in Kraft.
-(2) §2 Abs.4 und 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl.II Nr.385/2007, tritt mit 1.Jänner 2008 in Kraft.
-(3) Die §§2 Abs.1 Z11 sowie 7 Abs.1 Z7 in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl.II Nr.97/2009, treten mit Ablauf des Tages der Kundmachung in Kraft.
+§ 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
+(2) § 2 Abs. 4 und 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 385/2007, tritt mit 1. Jänner 2008 in Kraft.
+(3) Die §§ 2 Abs. 1 Z 11 sowie 7 Abs. 1 Z 7 in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 97/2009, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(4) Der § 1, die Überschrift des 2. Abschnitts, die §§ 3 bis 5, die Überschrift des § 6, §§ 6 Abs. 1, 7 Abs. 1 Z 1 und 4 und Abs. 2, 8 Z 1, 6, 7 und 10, § 10, die Überschrift des 4a. Abschnitts, §§ 10a samt Überschrift, 13 Abs. 5, 14 samt Überschrift, die Anlagen B, C, E und H sowie die Anlagenbezeichnungen D, F und G in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 498/2009, treten mit 1. Jänner 2010 in Kraft.
+(5) Von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier gemäß § 3 Abs. 3 (Anlage H) sind spätestens ab dem 1. April 2010 zu verwenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40115162","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 14. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073053","since":"2006-01-01"} -->
@@ -275,29 +296,41 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 /Dokumente/Bundesnormen/NOR40073053/image001.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40073054","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40115157","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **Anlage B**
-(Anm.: Anlage (Formular) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-BGBl. II Nr.451/2005
+/Dokumente/Bundesnormen/NOR40115157/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40073055","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40115163","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
-**Anlage C**
-(Anm.: Anlage (Muster) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-BGBl. II Nr.451/2005
+/Dokumente/Bundesnormen/NOR40115163/image001.png
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40073056","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40115158","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **Anlage D**
-(Anm.: Anlage (Muster) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-BGBl. II Nr.451/2005
+/Dokumente/Bundesnormen/NOR40115158/image001.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40073057","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40115164","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
 
 **Anlage E**
-(Anm.: Anlage (Muster) nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-BGBl. II Nr.451/2005
+/Dokumente/Bundesnormen/NOR40115164/image001.png
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40115159","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+
+**Anlage F**
+/Dokumente/Bundesnormen/NOR40115159/image001.png
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40115160","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+
+**Anlage G**
+/Dokumente/Bundesnormen/NOR40115160/image001.png
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40115165","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+
+/Dokumente/Bundesnormen/NOR40115165/image001.png
