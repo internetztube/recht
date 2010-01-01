@@ -292,13 +292,13 @@ unverzüglich dem Bundesministerium für auswärtige Angelegenheiten zu melden.
 § 29. Wenn und solange an einem Dienstort im Ausland eine ausreichende medizinische Versorgung der Bediensteten und ihrer Familienangehörigen nicht gewährleistet ist, ist Bediensteten des auswärtigen Dienstes eine Dienstbefreiung gemäß § 79 BDG 1979 oder § 24a des Vertragsbedienstetengesetzes 1948 für die Dauer der notwendigen medizinischen Versorgung am nächsten hierfür geeigneten Ort zu gewähren, wenn entweder der Bedienstete selbst schwer erkrankt oder verletzt ist oder als Begleitperson für einen schwer erkrankten oder verletzten Familienangehörigen auf einer gemäß § 35c Abs. 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, genehmigten medizinischen Versorgungsreise benötigt wird.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12017276","since":"1999-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40113397","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unterstützung der Familienangehörigen im Ausland**
 § 30. Auf Ersuchen eines zu einer Dienststelle im Ausland versetzten Bediensteten hat deren Leiter im Interesse des Familienzusammenhalts die
 - 1. Anmietung einer angemessenen Wohnung,
 - 2. Erlangung eines für die Kinder dieses Bediensteten geeigneten Kindergarten-, Schul- oder sonstigen Ausbildungsplatzes und
-- 3. Bemühungen des Ehegatten dieses Bediensteten um Aufnahme einer seinen Qualifikationen und der internationalen Übung entsprechenden Erwerbstätigkeit im Empfangsstaat
+- 3. Bemühungen des Ehegatten oder des eingetragenen Partners dieses Bediensteten um Aufnahme einer seinen Qualifikationen und der internationalen Übung entsprechenden Erwerbstätigkeit im Empfangsstaat
 im Rahmen seiner diesbezüglichen Möglichkeiten zu unterstützen.
 
 ## § 31
