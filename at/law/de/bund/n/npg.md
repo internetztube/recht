@@ -217,10 +217,10 @@ Durch dieses Bundesgesetz werden
 - 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7.September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr.L255 vom 30.9.2005,S. 22) in Art.III (ABAG) und Art.V (§§24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
 
 ## Art. 17 § 6
-<!-- {"label":"Art. 17 § 6","id":"NOR40095114","since":"2007-12-29"} -->
+<!-- {"label":"Art. 17 § 6","id":"NOR40114153","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **(Anm.: Zu §7, BGBl. Nr.522/1987)**
-§6. §§1 Abs.2, 2 Abs.4, 3, 5 Abs.1a, 15 Abs.2 und 30 Abs.1, 1a und 3 RAO (Art.I), §§6 Abs.1, 6a, 11 und 117a NO (Art.II), §7 Notariatsprüfungsgesetz (Art.X) sowie §2 Abs.1 und §7 Rechtsanwaltsprüfungsgesetz (Art.XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31.August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat.
+§6. §§1 Abs.2, 2 Abs.4, 3, 5 Abs.1a, 15 Abs.2 und 30 Abs.1, 1a und 3 RAO (Art.I), §§6 Abs.1, 6a, 11 und 117a NO (Art.II), §7 Notariatsprüfungsgesetz (Art.X) sowie §2 Abs.1 und §7 Rechtsanwaltsprüfungsgesetz (Art.XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31.August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat; liegen dem zur Ausübung der Rechtsanwaltschaft oder für die Ernennung zum Notar erforderlichen Studium des österreichischen Rechts (§§3 RAO, 6a NO) mehrere Studien zu Grunde (§54ff. Universitätsgesetz 2002), so ist die ab dem 1. September 2009 geltende Rechtslage auch bereits dann anzuwenden, wenn lediglich das abschließende rechtswissenschaftliche Studium, durch dessen Absolvierung die Voraussetzungen des §3 RAO bzw. §6a NO insgesamt erfüllt werden, nach dem 31.August 2009 begonnen wird.
 
 ## Art. 17 § 18
 <!-- {"label":"Art. 17 § 18","id":"NOR40095115","since":"2007-12-29"} -->
