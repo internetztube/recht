@@ -25,12 +25,12 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl.II Nr.368/1998)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40086296","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40109036","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Begriffsbestimmungen**
-§ 2. (1) Baustellen im Sinne dieser Verordnung sind jene Bereiche, in denen Arbeitnehmer Arbeiten nach § 1 Abs. 2 durchführen.
+§2. (1) Baustellen im Sinne dieser Verordnung sind jene Bereiche, in denen Arbeitnehmer Arbeiten nach §1 Abs.2 durchführen.
 (2) Fachkundige im Sinne dieser Verordnung sind Personen, die die erforderlichen fachlichen Kenntnisse und Berufserfahrungen besitzen und auch die Gewähr für eine gewissenhafte Durchführung der ihnen übertragenen Arbeiten bieten. Als fachkundige Personen im Sinne dieser Verordnung gelten fachkundige Organe von Anstalten des Bundes oder eines Bundeslandes, von staatlich autorisierten Anstalten, sowie Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse. Als fachkundige Personen können auch Betriebsangehörige eingesetzt werden.
-(3) Im übrigen gelten die Begriffsbestimmungen des § 1 Z 8 bis 16 und des § 2 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, in der jeweils geltenden Fassung.
+(3) Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40079303","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
@@ -54,15 +54,31 @@ language_status: "official"
 in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich länger als fünf Arbeitstage dauern.
 (6) Meldungen nach Abs. 1, 4 und 5 sind spätestens eine Woche vor Arbeitsbeginn zu erstatten. In Katastrophenfällen, bei unaufschiebbaren Arbeiten oder bei kurzfristig zu erledigenden Aufträgen ist die Meldung spätestens am Tage des Arbeitsbeginnes zu erstatten.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40109044","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
+
+**Anwendung der Grundsätze der Gefahrenverhütung auf Baustellen**
+§ 3a. Arbeitgeber/innen haben dafür zu sorgen, dass die in § 7 ASchG genannten Grundsätze der Gefahrenverhütung angewendet werden, insbesondere in Bezug auf
+- 1. die Aufrechterhaltung von Ordnung und Sauberkeit auf der Baustelle;
+- 2. die Wahl des Standorts der Arbeitsplätze unter Berücksichtigung der Zugangsbedingungen zu diesen Arbeitsplätzen und die Festlegung der Verkehrswege oder Verkehrszonen;
+- 3. die Bedingungen für die Handhabung der verschiedenen Materialien;
+- 4. die Instandhaltung, die Kontrolle vor Inbetriebnahme und die regelmäßige Kontrolle der Anlagen und Einrichtungen, um Mängel, die die Sicherheit und die Gesundheit der Arbeitnehmer/innen beeinträchtigen können, auszuschalten;
+- 5. die Abgrenzung und die Einrichtung von Lagerbereichen für die verschiedenen Materialien, insbesondere wenn es sich um gefährliche Materialien oder Stoffe handelt;
+- 6. die Bedingungen für die Entfernung von benutzten gefährlichen Materialien;
+- 7. die Lagerung und die Beseitigung bzw. den Abtransport von Abfällen und Schutt;
+- 8. die Anpassung der tatsächlichen Dauer für die verschiedenen Arbeiten oder Arbeitsabschnitte unter Berücksichtigung der Arbeiten auf der Baustelle,
+- 9. die Zusammenarbeit zwischen Arbeitgeber/innen und Selbständigen,
+- 10. die Wechselwirkungen zu betrieblichen Tätigkeiten auf dem Gelände, auf dem oder in dessen Nähe die Baustelle liegt.
+
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40086297","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40109037","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Aufsicht und Koordination**
 § 4. (1) Bauarbeiten dürfen nur unter Aufsicht einer geeigneten Aufsichtsperson, mit der erforderlichen Sorgfalt und nach fachmännischen Grundsätzen durchgeführt werden. Als Aufsichtsperson kann der Arbeitgeber oder eine von ihm bevollmächtigte, mit entsprechenden Befugnissen ausgestattete Person tätig sein. Als Aufsichtsperson ist nur geeignet, wer
 - 1. die für die auszuführenden Arbeiten erforderlichen theoretischen und praktischen Kenntnisse und Erfahrungen in allen Fragen besitzt, die mit den in Betracht kommenden Arbeiten vom Standpunkt der Sicherheit zusammenhängen,
 - 2. Kenntnisse über die in Betracht kommenden Arbeitnehmerschutzvorschriften besitzt und
 - 3. die Gewähr für eine gewissenhafte Durchführung der übertragenen Aufgaben bietet.
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 13/2007)
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 13/2007)
 (3) Die erforderlichen Kenntnisse gemäß Abs. 1 Z 2 sind in geeigneter Form nachzuweisen, zB. durch ein Zeugnis über die erfolgreiche Ablegung einer Meisterprüfung.
 (4) Wenn die Aufsichtsperson auf der Baustelle nicht ständig anwesend ist, ist ein auf der Baustelle beschäftigter geeigneter Arbeitnehmer zu bestellen, der in Abwesenheit der Aufsichtsperson auf die Durchführung und Einhaltung der zum Schutz der Arbeitnehmer notwendigen Maßnahmen zu achten hat. Es darf nur ein Arbeitnehmer bestellt werden, der
 - 1. die Gewähr für eine gewissenhafte Durchführung der übertragenen Aufgaben bietet,
@@ -70,8 +86,8 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 - 3. von der Aufsichtsperson über die bei den auszuführenden Arbeiten zum Schutz der Arbeitnehmer notwendigen Maßnahmen nachweislich besonders unterwiesen worden ist und
 - 4. seiner Bestellung nachweislich zugestimmt hat.
 (5) Zur Abwendung einer unmittelbar drohenden oder eingetretenen Gefährdung des Lebens oder der Gesundheit von Arbeitnehmern kann die Aufsichtsperson oder, wenn diese nicht ausreichend schnell herbeigerufen werden kann, der gemäß Abs. 4 bestellte Arbeitnehmer von den Bestimmungen dieser Verordnung abweichende Anordnungen treffen, soweit dies im Interesse des Schutzes der Arbeitnehmer geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen. Die bei der Durchführung dieser Anordnungen Beschäftigten sind besonders zu unterweisen und zu sichern.
-(6) Sind auf einer Baustelle Arbeitnehmer verschiedener Arbeitgeber tätig, so hat jeder Arbeitgeber dafür zu sorgen, daß die von ihm getroffenen Maßnahmen zum Schutz seiner Arbeitnehmer sich für die Arbeitnehmer anderer Arbeitgeber nicht nachteilig auswirken. Die einzelnen Arbeitgeber haben dafür zu sorgen, daß die Schutzmaßnahmen koordiniert werden.
-(7) Soweit durch das Betreten von Baustellen durch Unbefugte Gefahren für Leben und Gesundheit von Arbeitnehmern herbeigeführt werden können, sind Unbefugte durch geeignete Maßnahmen, wie Absperrungen oder Verweisen, von der Baustelle fernzuhalten und ist das Betreten der Baustelle durch Unbefugte durch Anschlag zu verbieten.
+(6) Sind auf einer Baustelle Arbeitnehmer verschiedener Arbeitgeber tätig, so hat jeder Arbeitgeber dafür zu sorgen, daß die von ihm getroffenen Maßnahmen zum Schutz seiner Arbeitnehmer sich für die Arbeitnehmer anderer Arbeitgeber nicht nachteilig auswirken. Die einzelnen Arbeitgeber haben dafür zu sorgen, daß die Schutzmaßnahmen koordiniert werden. Wenn es im Hinblick auf das Ausmaß der Gefahren und den Umfang der Baustelle erforderlich erscheint, ist eine angemessene Abstimmung zwischen den Arbeitnehmer/innen bzw. den Vertreter/innen der Arbeitnehmer/innen jener Arbeitgeber/innen, die auf der Baustelle tätig sind, vorzusehen.
+(7) Die unmittelbare Umgebung und die Grenze der Baustelle sind klar sichtbar und als solche erkennbar zu kennzeichnen und zu gestalten. Soweit durch das Betreten von Baustellen durch Unbefugte Gefahren für Leben und Gesundheit von Arbeitnehmern herbeigeführt werden können, sind Unbefugte durch geeignete Maßnahmen, wie Absperrungen oder Verweisen, von der Baustelle fernzuhalten und ist das Betreten der Baustelle durch Unbefugte durch Anschlag zu verbieten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40086298","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
@@ -99,28 +115,28 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (7) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40061922","since":"2005-01-22","amended_by":"BGBl. II Nr. 17/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40109038","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Arbeitsplätze und Verkehrswege**
-§ 6. (1) Arbeitsplätze und die Zugänge zu diesen sowie sonstige Verkehrswege im Bereich der Baustelle sind ordnungsgemäß anzulegen und in einem solchen Zustand zu erhalten. Arbeitsplätze und Verkehrswege sind von Hindernissen und Abfällen freizuhalten. Sie müssen gegen herabfallende Gegenstände geschützt sein. Lagerungen sind nur soweit zulässig, als dadurch der für die Ausführung der Arbeiten unter Bedachtnahme auf die Grundsätze der Ergonomie erforderliche Raum und die für den Verkehr erforderliche Breite der Verkehrswege nicht beeinträchtigt werden.
+§6. (1) Arbeitsplätze und die Zugänge zu diesen sowie sonstige Verkehrswege im Bereich der Baustelle sind ordnungsgemäß anzulegen und in einem solchen Zustand zu erhalten. Arbeitsplätze und Verkehrswege sind von Hindernissen und Abfällen freizuhalten. Sie müssen gegen herabfallende Gegenstände geschützt sein. Lagerungen sind nur soweit zulässig, als dadurch der für die Ausführung der Arbeiten unter Bedachtnahme auf die Grundsätze der Ergonomie erforderliche Raum und die für den Verkehr erforderliche Breite der Verkehrswege nicht beeinträchtigt werden.
 (2) Standflächen sind unter Berücksichtigung der Art der auszuführenden Arbeiten ausreichend groß und tragsicher zu gestalten. Bei vereisten Stand- und Verkehrsflächen müssen geeignete Vorkehrungen getroffen werden, durch die eine Gefährdung der Arbeitnehmer verhindert wird.
 (3) Bauarbeiten dürfen an übereinanderliegenden Stellen nicht gleichzeitig ausgeführt werden, sofern nicht die unten liegenden Arbeitsplätze und Verkehrswege gegen herabfallende, abgleitende oder abrollende Gegenstände und Massen geschützt sind.
 (4) Lotrechte Bewehrungsstäbe müssen an ihrem oberen Ende bügelförmig, zB mit Haken, ausgebildet sein. Ist aus arbeitstechnischen Gründen, wie bei Säulen mit engem Eisenabstand, diese bügelförmige Ausbildung nicht möglich, so sind geeignete Maßnahmen, wie Abdecken oder Umbiegen dieser Bewehrungsstäbe, zu treffen.
 (5) Während der in die Dunkelheit fallenden Arbeitsstunden oder bei nicht ausreichender natürlicher Belichtung müssen Arbeitsplätze und Verkehrswege ausreichend beleuchtet sein. Auf Arbeitsplätzen ohne natürliche Belichtung und auf Arbeitsplätzen, an denen während der Dunkelheit gearbeitet wird, muß für eine von der Beleuchtung unabhängige Notbeleuchtung, wie Akku-Handlampen, vorgesorgt sein. Die Notbeleuchtung muß die Umgebung zumindest so erhellen, daß die Arbeitnehmer die Arbeitsplätze und Verkehrswege sicher verlassen können.
-(6) Es ist dafür zu sorgen, daß alle Arbeitsplätze bei Gefahr schnell und sicher verlassen werden können. Fluchtwege und Ausgänge müssen in ausreichender Anzahl und in geeigneter Anordnung und Größe vorhanden sein. Fluchtwege und Notausgänge sind erforderlichenfalls entsprechend zu kennzeichnen.
+(6) Es ist dafür zu sorgen, daß alle Arbeitsplätze bei Gefahr schnell und sicher verlassen werden können. Fluchtwege und Ausgänge müssen in ausreichender Anzahl und in geeigneter Anordnung und Größe vorhanden sein. Fluchtwege und Notausgänge sind erforderlichenfalls entsprechend zu kennzeichnen. Türen von Notausgängen müssen in Fluchtrichtung aufschlagen. Schiebe- und Drehtüren sind als Notausgänge nicht zulässig.
 (7) Zum Erreichen von schwer zugänglichen Arbeitsplätzen und zur Durchführung von Arbeiten an diesen Plätzen müssen geeignete Einrichtungen verwendet werden, wie Arbeitskörbe, Hubarbeitsbühnen, mechanische Leitern oder Anlegeleitern. Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen dürfen nur angewendet werden, wenn die Ermittlung und Beurteilung der Gefahren ergeben hat, dass die Arbeit sicher durchgeführt werden kann und die Verwendung anderer Einrichtungen im Sinne des ersten Satzes nicht gerechtfertigt ist. Unter Berücksichtigung der Ergebnisse der Ermittlung und Beurteilung der Gefahren und insbesondere nach Maßgabe der Dauer der Arbeiten und der ergonomischen Beanspruchungen ist ein Arbeitssitz mit angemessenem Zubehör zur Verfügung zu stellen.
 (8) Bei Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen müssen folgende Bedingungen erfüllt sein:
 - 1. Das System muss mindestens zwei getrennt voneinander befestigte Seile umfassen, wobei eines als Zugangs-, Absenk- und Haltemittel (Arbeitsseil) und das andere als Sicherungsmittel (Sicherungsseil) dient. Wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass die Verwendung eines zweiten Seils wegen außergewöhnlicher Umstände eine größere Gefährdung bei den Arbeiten bewirken würde, ist abweichend davon die Verwendung eines einzigen Seils zulässig, sofern geeignete Maßnahmen zur Gewährleistung der Sicherheit der Arbeitnehmer getroffen worden sind.
-- 2. Zur Sicherung der Arbeitnehmer müssen geeignete Sicherheitsgeschirre verwendet werden. Diese Sicherheitsgeschirre müssen mit dem Sicherungsseil, oder auf Grund der gemäß Z 1, 2. Satz getroffenen Maßnahmen mit einer anderen Einrichtung, die einen Absturz verhindert, wie einem Höhensicherungsgerät, verbunden sein.
+- 2. Zur Sicherung der Arbeitnehmer müssen geeignete Sicherheitsgeschirre verwendet werden. Diese Sicherheitsgeschirre müssen mit dem Sicherungsseil, oder auf Grund der gemäß Z1, 2. Satz getroffenen Maßnahmen mit einer anderen Einrichtung, die einen Absturz verhindert, wie einem Höhensicherungsgerät, verbunden sein.
 - 3. Das Arbeitsseil muss mit sicheren Mitteln für das Aufseilen und Abseilen ausgerüstet sein; es muss ein selbstsicherndes System umfassen, das in den Fällen, in denen der Anwender die Kontrolle über seine Bewegungen verliert, einen Absturz verhindert. Das Sicherungsseil ist mit einer bewegungssynchron mitlaufenden beweglichen Absturzsicherung auszurüsten. Wenn die Ermittlung und Beurteilung der Gefahren dies rechtfertigt, ist es zulässig, die mit dem Sicherungsseil verbundene bewegliche Absturzsicherung nicht bewegungssynchron auszuführen.
 - 4. Arbeitssitze, die dazu bestimmt sind, auch entlang von Wänden bewegt zu werden, müssen so gestaltet sein, dass ein gefahrloses Bewegen möglich ist und Quetschstellen für die Beine vermieden werden.
 - 5. Werkzeug und anderes Zubehör, das von den Arbeitnehmern benutzt werden soll, sind am Sicherheitsgeschirr oder am Sitz oder unter Rückgriff auf andere angemessene Mittel zu befestigen.
 - 6. Durch sorgfältige Planung und Überwachung der Arbeiten ist sicher zu stellen, dass Arbeitnehmern bei Bedarf unmittelbar Hilfe geleistet werden kann.
 - 7. Die betreffenden Arbeitnehmer sind in den vorgesehenen Arbeitsverfahren, insbesondere in Bezug auf die Rettungsverfahren, besonders zu unterweisen.
-(9) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+(9) Arbeitsplätze an erhöhten oder tiefer liegenden Standorten müssen standsicher und stabil sein. Zu berücksichtigen sind dabei die Zahl der dort beschäftigten Arbeitnehmer/innen, die höchstmögliche Belastung und Verteilung der Lasten sowie etwaige äußere Einwirkungen. Wenn die tragenden und die sonstigen Teile dieser Arbeitsplätze selbst nicht standsicher sind, ist ihre Standsicherheit durch geeignete und sichere Befestigungsvorrichtungen zu gewährleisten, um jede zufällige bzw. ungewollte Ortsveränderung des gesamten bzw. eines Teils des Arbeitsplatzes zu verhindern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12108437","since":"1995-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40112423","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Absturzgefahr**
 §7. (1) Bei Absturzgefahr sind Absturzsicherungen (§8), Abgrenzungen (§9) oder Schutzeinrichtungen (§10) anzubringen.
@@ -137,7 +153,7 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arbeiten von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen. Abs.2 Z1 bleibt unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12108438","since":"1995-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40112424","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Absturzsicherungen**
 §8. (1) Geeignete Absturzsicherungen sind
@@ -228,7 +244,7 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40075287","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40109039","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **2. ABSCHNITT**
 **Arbeitsvorgänge und Arbeitsverfahren**
@@ -237,9 +253,10 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 (2) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß unter Berücksichtigung aller Umstände, insbesondere der technischen Möglichkeiten und der besonderen betrieblichen Verhältnisse, Arbeitsbedingungen gegeben sind, durch die bei umsichtiger Verrichtung der beruflichen Tätigkeit ein möglichst wirksamer Schutz des Lebens und der Gesundheit der Arbeitnehmer erreicht wird. Dementsprechend sind die hiefür notwendigen und geeigneten Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmittel mit den notwendigen Schutzvorrichtungen zur Verfügung zu stellen oder geeignete Schutzmaßnahmen anderer Art zu treffen.
 (3) Bei der Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren ist dem Stand der Technik und der Medizin entsprechend auch auf die arbeitshygienischen, arbeitsphysiologischen, arbeitspsychologischen und ergonomischen Erkenntnisse Bedacht zu nehmen.
 (4) Die vom Hersteller (Erzeuger) oder Vertreiber vorgeschriebenen Schutzmaßnahmen sind einzuhalten, dies gilt insbesondere für die Verwendung von Arbeitsstoffen, Betriebseinrichtungen und sonstigen mechanischen Einrichtungen.
+(5) In Bereichen, in denen hinsichtlich der Atemluft erhöhte Gefahr besteht, darf ein/e Arbeitnehmer/in allein nur dann beschäftigt werden, wenn er/sie ständig überwacht wird und alle geeigneten Vorkehrungen getroffen sind, um eine wirksame und sofortige Hilfeleistung zu ermöglichen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40079304","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40112425","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Allgemeine Bestimmungen über Arbeitsstoffe**
 §19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
@@ -263,12 +280,12 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 (Anm.: Abs. 8 aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40044995","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 21","id":"NOR40109040","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Gesundheitsgefährdende Arbeitsstoffe**
 § 21. (1) Arbeitsvorgänge und Arbeitsverfahren sind in einer solchen Weise und unter solchen Sicherheitsvorkehrungen vorzubereiten, zu gestalten und durchzuführen, daß eine Gefährdung der Arbeitnehmer durch Einwirkungen von gesundheitsgefährdenden Arbeitsstoffen möglichst vermieden wird. Bei der Lagerung von gesundheitsgefährdenden Arbeitsstoffen müssen die durch deren Eigenschaften bedingten Schutzmaßnahmen getroffen sein.
 (2) Bei Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen ist das Essen, Trinken, Rauchen und die Einnahme von Medikamenten verboten. Zu Arbeitsplätzen, an denen Arbeiten mit solchen Arbeitsstoffen vorgenommen werden, dürfen Getränke, Eß- und Rauchwaren nicht mitgebracht werden. Arbeitnehmer mit Erkrankungen oder Verletzungen der Haut, welche eine Aufnahme von gesundheitsgefährdenden Arbeitsstoffen durch die Haut begünstigen, dürfen zu Arbeiten mit solchen Arbeitsstoffen nicht herangezogen werden.
-(3) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß die Entwicklung von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration am Arbeitsplatz vermieden wird. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn die in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarten MAK-Werte oder TRK-Werte von Arbeitsstoffen überschritten werden. Dementsprechend müssen Gase, Dämpfe oder Schwebstoffe an der Entstehungs- oder Austrittsstelle entsprechend abgesaugt oder die jeweils erforderlichen anderen Schutzmaßnahmen, wie künstliche oder natürliche Raumlüftung bei Vorhandensein nur geringer Mengen von Gasen, Dämpfen oder Schwebstoffen, getroffen werden. Diese Maßnahmen sind derart zu treffen, daß die TRK-Werte stets möglichst weit unterschritten und die MAK-Werte nicht überschritten werden. Arbeitgeber haben überdies anzustreben, daß die MAK-Werte möglichst weit unterschritten werden.
+(3) Die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen und Arbeitsverfahren hat derart zu erfolgen, daß die Entwicklung von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe in einer gefährlichen oder in anderer Weise für die Gesundheit nachteiligen Konzentration am Arbeitsplatz vermieden wird. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn die in der Grenzwerteverordnung, in der jeweils geltenden Fassung verlautbarten MAK-Werte oder TRK-Werte von Arbeitsstoffen überschritten werden. Dementsprechend müssen Gase, Dämpfe oder Schwebstoffe an der Entstehungs- oder Austrittsstelle entsprechend abgesaugt oder die jeweils erforderlichen anderen Schutzmaßnahmen, wie künstliche oder natürliche Raumlüftung bei Vorhandensein nur geringer Mengen von Gasen, Dämpfen oder Schwebstoffen, getroffen werden. Diese Maßnahmen sind derart zu treffen, daß die TRK-Werte stets möglichst weit unterschritten und die MAK-Werte nicht überschritten werden. Arbeitgeber haben überdies anzustreben, daß die MAK-Werte möglichst weit unterschritten werden.
 (4) § 20 Abs. 4 bis 6 gilt auch für die Aufbewahrung, Lagerung und Verwendung von gesundheitsgefährdenden Arbeitsstoffen.
 (5) Benzol, Tetrachlorkohlenstoff, 1,1,2,2-Tetrachloräthan und Pentachloräthan sowie Arbeitsstoffe, die einen Volumenanteil von mehr als ein Prozent der genannten Stoffe enthalten, dürfen als Löse-, Verdünnungs-, Reinigungs- und Entfettungsmittel nicht verwendet werden. Schwefelkohlenstoff darf als Lösemittel nicht verwendet werden.
 (6) Das Auftragen von Holzschutzmitteln, die chlorierte Phenole enthalten, im Spritzverfahren, ausgenommen in geschlossenen Apparaten, ist nicht zulässig.
@@ -393,7 +410,7 @@ ist ein geeigneter Augenschutz, wie Schutzbrillen, Schutzschilder, Schutzhauben 
 (8) Bei Arbeiten an, über oder in Gewässern ist, sofern Ertrinkungsgefahr besteht, jedem Arbeitnehmer eine geeignete Schwimmweste oder eine gleichwertige Schutzausrüstung zur Verfügung zu stellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40061924","since":"2005-01-22","amended_by":"BGBl. II Nr. 17/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40112426","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **4. ABSCHNITT**
 **Erste-Hilfe-Leistung, sanitäre Vorkehrungen und sonstige Einrichtungen**
@@ -539,10 +556,10 @@ Waschgelegenheiten
 (2) Leicht entzündliche oder selbstentzündliche Abfälle, Rückstände, Putzmaterialien u. dgl. dürfen an Arbeitsplätzen nur in geringen Mengen vorhanden sein. Sie sind in dichten Behältern aus nicht brennbarem Material, die mit einem dicht schließenden Deckel ausgestattet und entsprechend gekennzeichnet sind, zu sammeln und sobald als möglich von der Baustelle zu entfernen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40034938","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40109042","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Feuerlöschmittel und Feuerlöschgeräte**
-§ 45. (1) Auf jeder Baustelle müssen unter Berücksichtigung der Art der Arbeitsvorgänge und Arbeitsverfahren, der Art der brandgefährlichen Arbeitsstoffe und explosionsgefährlichen Arbeitsstoffe, insbesondere der leicht brennbaren, leicht entzündlichen oder selbstentzündlichen Abfälle, Rückstände, Putzmaterialien u. dgl., sowie unter Berücksichtigung der Arbeitsweise, allfälliger Lagerungen sowie des Umfanges und der Lage der Baustelle die erforderlichen geeigneten Feuerlöschmittel und Feuerlöschgeräte, wie Löschwasser, Löschsand, Handfeuerlöscher oder fahrbare Feuerlöscher, bereitgehalten werden.
+§ 45. (1) Auf jeder Baustelle müssen unter Berücksichtigung der Art der Arbeitsvorgänge und Arbeitsverfahren, der Art der brandgefährlichen Arbeitsstoffe und explosionsgefährlichen Arbeitsstoffe, insbesondere der leicht brennbaren, leicht entzündlichen oder selbstentzündlichen Abfälle, Rückstände, Putzmaterialien u. dgl., sowie unter Berücksichtigung der Arbeitsweise, allfälliger Lagerungen sowie des Umfanges und der Lage der Baustelle und der höchstmöglichen Anzahl der anwesenden Personen die erforderlichen geeigneten Feuerlöschmittel und Feuerlöschgeräte, wie Löschwasser, Löschsand, Handfeuerlöscher oder fahrbare Feuerlöscher, bereitgehalten werden.
 (2) Diese Mittel und Geräte sind gebrauchsfähig zu halten und müssen erforderlichenfalls gegen Einfrieren geschützt sein. Feuerlöschmittel und Feuerlöschgeräte müssen gut sichtbar, auffallend gekennzeichnet und jederzeit leicht erreichbar sein. Orte, an denen Feuerlöschmittel und Feuerlöschgeräte bereitgestellt sind, müssen deutlich und dauerhaft gekennzeichnet sein.
 (3) Feuerlöschgeräte müssen den für sie geltenden Rechtsvorschriften, Handfeuerlöscher überdies den anerkannten Regeln der Technik entsprechen.
 (4) Zum Löschen von Feststoff-, Flüssigkeits-, Gas- oder Leichtmetallbränden dürfen nur die für die jeweilige Brandklasse geeigneten Feuerlöschmittel, zum Löschen von Bränden von unter Spannung stehenden elektrischen Anlagen und elektrischen Betriebsmitteln sowie in deren Nähe nur hiefür geeignete Löschgeräte verwendet werden.
@@ -552,7 +569,7 @@ Waschgelegenheiten
 (8) Feuerlöschgeräte und Feuerlöschanlagen sind mindestens alle zwei Jahre einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Werden Feuerlöschmittel, wie Wasser, Sand u. dgl., vorrätig gehalten, so ist deren Vorhandensein und Menge in geeigneten Zeitabständen, zumindest aber halbjährlich zu kontrollieren. Über die Prüfungen und Kontrollen sind Vormerke zu führen. Handfeuerlöscher müssen mit entsprechenden Prüfplaketten versehen sein.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12108476","since":"1995-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40112427","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Brandalarmeinrichtungen, Brandalarmplan, Brandschutzordnung**
 §46. (1) Wenn durch die Gegebenheiten der Baustelle im Falle eines Brandes besondere Gefahren auftreten können, hat die Behörde geeignete Brandalarmeinrichtungen, wie Alarmsirenen, vorzuschreiben, durch die alle Arbeitnehmer vom Ausbruch eines Brandes sofort und eindeutig in Kenntnis gesetzt werden können.
@@ -587,7 +604,7 @@ Waschgelegenheiten
 (7) Baugruben, Gräben oder Künetten dürfen nur betreten werden, wenn die Sicherungsmaßnahmen nach Abs. 2 durchgeführt sind.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40034940","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 49","id":"NOR40112428","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Arbeitsraumbreite**
 §49. (1) Baugruben, Gräben und Künetten dürfen nur betreten werden, wenn die erforderliche Arbeitsraumbreite nach Abs.2 bis 6 eingehalten wird.
@@ -666,7 +683,7 @@ hinter dem Aushub zurückbleiben.
 (4) Erd- und Felswände sind von der Aufsichtsperson jeweils vor Beginn der Arbeiten und fallweise während derselben auf das Vorhandensein loser Steine oder Massen zu prüfen. Dies gilt insbesondere nach längeren Arbeitsunterbrechungen oder Ereignissen, die die Standsicherheit beeinträchtigen können, wie starker Regen, Frost, festgestellte Erdrisse oder andere Naturereignisse. Mängel und Gefahrenzustände sind unverzüglich zu beseitigen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12108485","since":"1995-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40112429","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **7. ABSCHNITT**
 **Gerüste**
@@ -688,7 +705,7 @@ hinter dem Aushub zurückbleiben.
 (4) Werden Gerüste mit Netzen, Planen oder Schutzwänden verkleidet, muß von einer fachkundigen Person eine statische Berechnung erstellt werden, sofern die erhöhte Beanspruchung durch Wind zufolge dieser Verkleidung nicht bereits im statischen Nachweis nach Abs. 1 berücksichtigt wurde.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12108487","since":"1995-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40112430","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Gerüstlagen**
 §57. (1) Gerüstbelagteile müssen über die gesamte Gerüstbreite dicht aneinander und so verlegt sein, daß sie nicht herabfallen, kippen, sich verschieben oder zu stark durchbiegen können. Beläge müssen gesichert sein, wenn sie durch Wind oder sonstige Belastung abgehoben werden können. Um Bauwerksecken müssen Gerüstlagen in voller Breite herumgeführt werden.
@@ -696,7 +713,7 @@ hinter dem Aushub zurückbleiben.
 (3) Andere Gerüstbeläge, wie verleimte Belagsplatten aus Holz, Belagsplatten aus Metall, Metallrahmen mit Holzbelag, dürfen verwendet werden, wenn sie insbesondere hinsichtlich der Tragfähigkeit, Widerstandsfähigkeit und Durchbiegung den Pfostenbelägen mindestens gleichwertig sind.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12108488","since":"1995-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR40112431","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Arbeitsgerüste**
 §58. (1) Arbeitsgerüste sind Gerüste, von denen aus oder auf denen Arbeiten ausgeführt werden.
@@ -716,7 +733,7 @@ beträgt.
 (8) Werden als Aufstiege lotrechte Leitern verwendet, sind diese, sofern die Leiterlänge mehr als 5,00 m beträgt, ab einer Höhe von 3,00 m mit einem Rückenschutz gemäß §75 Abs.2 zu versehen. Durchlaufende lotrechte Leitern sind in Abständen von nicht mehr als 10,00 m durch Zwischenpodeste zu unterteilen, sofern in diesem Bereich keine Ausstiegsmöglichkeit auf eine Gerüstlage besteht. Zur Erleichterung des Ausstieges von der lotrechten Leiter auf eine Gerüstlage dürfen im Ausstiegsbereich (im Bereich des Leiterkorbes) Mittel- und Fußwehren entfallen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12108489","since":"1995-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40112432","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Schutzgerüste**
 §59. (1) Schutzgerüste sind Fanggerüste und Schutzdächer. Fanggerüste sind Gerüste, die Personen gegen einen tieferen Absturz sichern. Schutzdächer sind Gerüste, die Personen vor herabfallenden Gegenständen und Materialien schützen.
@@ -754,7 +771,7 @@ beträgt.
 (10) Abs. 3 ist nicht anzuwenden, wenn die von der zuständigen Verkehrsbehörde angeordneten Maßnahmen eingehalten werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40034942","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 61","id":"NOR40112433","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Prüfung von Gerüsten**
 §61. (1) Gerüste sind nach ihrer Fertigstellung einer Überprüfung durch eine fachkundige Person des Gerüstaufstellers zu unterziehen.
@@ -764,7 +781,7 @@ beträgt.
 (5) Über die Überprüfungen nach Abs.1 bis 3 sind Vormerke zu führen, wenn Absturzgefahr über mehr als 2,00 m besteht oder wenn die Gerüste über Gewässern oder Stoffen liegen, in denen man versinken kann.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40034943","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 62","id":"NOR40112434","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Benützung von Gerüsten**
 §62. (1) Gerüste dürfen erst benützt werden nach
@@ -793,7 +810,7 @@ beträgt.
 (6) Für Mauer-, Beton-, Steinmetz-, sowie für Versetz- und Montagearbeiten mit schweren Bauteilen dürfen die in den Abs. 2 bis 4 genannten Gerüste nur verwendet werden, wenn ein statischer Nachweis gemäß § 56 Abs. 3 erbracht wird.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12108494","since":"1995-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40112435","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Leitergerüste**
 §64. (1) Für Leitergerüste dürfen als Steher nur Gerüstleitern aus Holz verwendet werden. Der Abstand zwischen den einzelnen Gerüstleitern darf nicht mehr als 3,00 m betragen. In Ausnahmefällen, wie bei Hauseinfahrten oder Balkonen, darf der Abstand bis zu 3,45 m betragen, wenn als Gerüstbelag Pfosten mit einer Mindestbreite von 22 cm verwendet werden. Werden auf Standleitern Verlängerungsleitern aufgesetzt, müssen diese an den Standleitern sicher aufgehängt und überdies mit diesen in sicherer Weise verbunden werden.
@@ -811,7 +828,7 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 - 2. bei Verwendung in geschlossenen Räumen das Verhältnis von Höhe zur kleinsten Aufstandsbreite größer ist als 3 : 1 bei Gerüsthöhen bis 10,00 m, 2 : 1 bei Gerüsthöhen über 10,00 m.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12108495","since":"1995-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40112436","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Metallgerüste**
 §65. (1) Bei gekuppelten Metallrohrgerüsten müssen geeignete, entsprechend gekennzeichnete Kupplungen zur Verbindung der einzelnen Gerüstbauteile verwendet werden. Drehkupplungen dürfen nur verwendet werden, wenn Rohre nicht rechtwinkelig mit Normalkupplungen angeschlossen werden können. Beim Anschluß mehrerer Rohre in einem Knotenpunkt müssen die Kupplungen möglichst eng aneinander angeschlossen sein.
@@ -837,7 +854,7 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (6) § 65 Abs. 5 ist anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12108497","since":"1995-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR40112437","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Bockgerüste**
 §67. (1) Gerüste aus abgebundenen Holzböcken dürfen nicht höher als 1,00 m sein, Gerüste aus Böcken mit zwei Metallbeinen und einem hölzernen Querträger dürfen eine Höhe von 2,00 m nicht überschreiten. Bei Gerüsten aus Metallböcken darf der Gerüstbelag höchstens 2,80 m über der Aufstandsfläche liegen.
@@ -904,7 +921,7 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (9) Auf jedem fahrbaren oder verfahrbaren Hängegerüst muß leicht leserlich und dauerhaft die zulässige Höchstzahl der darauf Beschäftigten und die zulässige Belastung angegeben sein.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12108503","since":"1995-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR40112438","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Behelfsgerüste**
 §73. (1) Behelfsgerüste sind Gerüste, bei denen als Steher Stehleitern verwendet werden.
@@ -997,7 +1014,7 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 (6) Großflächige und lange Fertigteile sind mit Leitseilen zu führen, wenn diese Teile beim Hochziehen anstoßen oder hängenbleiben können.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40061926","since":"2005-01-22","amended_by":"BGBl. II Nr. 17/2005"} -->
+<!-- {"label":"§ 87","id":"NOR40112439","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **11. ABSCHNITT**
 **Arbeiten auf Dächern**
@@ -1124,7 +1141,7 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (8) Bei Vortrieben durch Sprengen sind Sprengstoffe einzusetzen, die in den Schwaden einen möglichst geringen Anteil von giftigen Gasen aufweisen, wie Emulsions-Slurrys.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40055052","since":"2004-10-01","amended_by":"BGBl. II Nr. 358/2004"} -->
+<!-- {"label":"§ 96","id":"NOR40112440","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Bewetterung**
 § 96. (1) Bei Untertagebauarbeiten ist für eine ausreichende, gleichmäßige und möglichst zugfreie Belüftung (Bewetterung) der Arbeitsplätze und Verkehrswege zu sorgen. Die Bewetterung ist als ausreichend anzusehen, wenn
@@ -1160,7 +1177,7 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (8) Die Verwendung von Leuchten mit offenem Licht, wie Karbidlampen, ist nicht zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40034953","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 98","id":"NOR40112441","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Betriebsmittel**
 §98. (1) Geräte und Fahrzeuge, die unter Tage eingesetzt werden, dürfen nicht mit Benzin oder Flüssiggas betrieben werden. Der Einsatz von Dieselmotoren ist auf das unbedingt notwendige Ausmaß einzuschränken. Bei Einsatz von dieselbetriebenen Fahrzeugen und Geräten dürfen nur schadstoffarme Dieselmotoren (Zweistufenverbrennung) in Verbindung mit Katalysatoren und Rußfiltern eingesetzt werden. Über das Vorliegen der Voraussetzungen nach dem dritten Satz ist ein Nachweis zu führen.
@@ -1233,7 +1250,7 @@ vorhanden sind.
 (3) In Schrägschächten müssen außerhalb des Verkehrsbereiches der Fördergeräte liegende Verkehrswege angelegt sein. Bei einer Neigung von 15 ° bis 35 ° muß der Verkehrsweg mit einem Handlauf versehen sein, bei einer Neigung von mehr als 35 ° müssen Stufen mit Handlauf oder Leitergänge angeordnet sein.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40034954","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 104","id":"NOR40112442","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Förderung in Schächten**
 §104. (1) In Schächten, die mittels fahrbarer Aufbruchbühne von unten nach oben vorgetrieben werden, muß die Aufbruchbühne während des Transportes von Personen und, soweit dies technisch möglich ist, auch während der Vortriebsarbeit mit einem Schutzdach ausgestattet sein. Zwischen Aufbruchfuß und Aufbruchkopf muß eine in jeder Richtung funktionsfähige Sprechverbindung vorhanden sein. Das Begehen dieser Schächte ist verboten. Ein Hinweis auf dieses Verbot ist beim Mundloch anzuschlagen.
@@ -1540,7 +1557,7 @@ vier Versandbehälter bis zu je 15 kg oder zwei Versandbehälter bis zu je 33 kg
 - 3. eine Aufstellung der Versandbehälter gemäß Abs. 2 aus arbeitstechnischen Gründen nicht möglich ist.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12108561","since":"1995-01-01"} -->
+<!-- {"label":"§ 131","id":"NOR40112443","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Brandschutz bei Verwendung von Flüssiggas**
 §131. (1) Bedienungspersonen von Flüssiggasanlagen müssen über allfällige Brandgefahren und über die im Brandfalle zu ergreifenden Maßnahmen unterwiesen sein.
@@ -1767,7 +1784,7 @@ nicht gefährdet werden.
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40079306","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 159","id":"NOR40109045","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **VI. HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1775,7 +1792,7 @@ nicht gefährdet werden.
 § 159. (1) Der Arbeitgeber hat auf Baustellen einen Abdruck dieser Verordnung sowie eine Abschrift der mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, wie im Aufenthaltsraum, aufzulegen, sofern er auf dieser Baustelle Arbeitnehmer mehr als fünf Arbeitstage beschäftigt.
 (2) Die in dieser Verordnung vorgeschriebenen Vormerke über Prüfungen müssen auf der Baustelle zur Einsichtnahme aufliegen.
 (3) Auf der Baustelle müssen weiters zur Einsichtnahme aufliegen:
-- 1. Vormerke über Übungen und Messungen gemäß §§ 19 Abs. 4 und 53 Abs. 3,
+- 1. Vormerke über Übungen und Messungen gemäß § 53 Abs. 3,
 - 2. Nachweise gemäß §§ 5 Abs. 5 und 98 Abs. 1, und
 - 3. Auskünfte gemäß § 11.
 (4) Sofern ein Arbeitgeber auf einer Baustelle Arbeitnehmer länger als fünf Arbeitstage beschäftigt, müssen auf der Baustelle weiters zur Einsichtnahme aufliegen:
@@ -1794,7 +1811,7 @@ nicht gefährdet werden.
 § 161. Übertretungen dieser Verordnung sind nach § 130 Abs. 5 Z 1 ASchG zu bestrafen.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12108592","since":"1995-01-01"} -->
+<!-- {"label":"§ 162","id":"NOR40112444","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Übergangsbestimmungen**
 § 162. (1) §§ 4 Abs. 2 und 5 Abs. 6 treten erst mit Inkrafttreten einer entsprechenden Verordnung über den Nachweis der Fachkenntnisse für Aufsichtspersonen und Fahrer von schweren Baumaschinen in Kraft.
