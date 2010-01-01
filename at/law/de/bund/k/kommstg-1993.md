@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Der Kommunalsteuer unterliegen die Arbeitslöhne, die jeweils in einem Kalendermonat an die Dienstnehmer einer im Inland (Bundesgebiet) gelegenen Betriebsstätte des Unternehmens gewährt worden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40025061","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40105890","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Dienstnehmer
 § 2. Dienstnehmer sind:
@@ -44,7 +44,7 @@ Dienstnehmer
 (2) Bei einem Schiffahrtsunternehmen gilt als im Inland gelegene Betriebsstätte auch der inländische Heimathafen oder der inländische Ort, an dem ein Schiff in einem Schiffsregister eingetragen ist. Gleiches gilt für auf solchen Schiffen befindliche Einrichtungen zur Ausübung einer unternehmerischen Tätigkeit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40025062","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40105891","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 Bemessungsgrundlage
 § 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind
@@ -100,14 +100,14 @@ noch erhebungsberechtigt.
 § 9. Die Steuer beträgt 3% der Bemessungsgrundlage. Übersteigt bei einem Unternehmen die Bemessungsgrundlage im Kalendermonat nicht 1 460 Euro, wird von ihr 1 095 Euro abgezogen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12052706","since":"1993-12-01"} -->
+<!-- {"label":"§ 10","id":"NOR40104704","since":"2010-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
 
-Zerlegung und Zuteilung der Bemessungsgrundlage
+**Zerlegung und Zuteilung der Bemessungsgrundlage**
 § 10. (1) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), ist die Bemessungsgrundlage vom Unternehmer auf die beteiligten Gemeinden zu zerlegen. Dabei sind die örtlichen Verhältnisse und die durch das Vorhandensein der Betriebsstätte erwachsenden Gemeindelasten zu berücksichtigen.
 (2) Bei Wanderunternehmen ist die Bemessungsgrundlage vom Unternehmer im Verhältnis der Betriebsdauer auf die Gemeinden zu zerlegen.
 (3) Einigen sich die Gemeinden mit dem Steuerschuldner über die Zerlegung, ist die Kommunalsteuer nach Maßgabe der Einigung zu erheben.
-(4) Auf Antrag einer beteiligten Gemeinde hat das Finanzamt die Zerlegung mit Zerlegungsbescheid durchzuführen, wenn ein berechtigtes Interesse an der Zerlegung dargetan wird. § 196 Abs. 2 bis Abs. 4 und § 297 Abs. 2 erster Satz der Bundesabgabenordnung sind sinngemäß anzuwenden. In der Zerlegung der Bemessungsgrundlage liegt auch die Feststellung der sachlichen und persönlichen Abgabepflicht. Der Antrag kann nur bis zum Ablauf von fünfzehn Jahren ab Entstehung der Steuerschuld (§ 11 Abs. 1) gestellt werden.
-(5) Auf Antrag des Steuerschuldners oder einer beteiligten Gemeinde hat das Finanzamt die Bemessungsgrundlage zuzuteilen, wenn zwei oder mehrere Gemeinden die auf einen Dienstnehmer entfallende Bemessungsgrundlage ganz oder teilweise für sich in Anspruch nehmen und ein berechtigtes Interesse an der Zuteilung dargetan wird. Der Antrag kann nur bis zum Ablauf von fünfzehn Jahren ab Entstehung der Steuerschuld (§ 11 Abs. 1) gestellt werden. Der Zuteilungsbescheid hat an den Steuerschuldner und die beteiligten Gemeinden zu ergehen. Auf die Zuteilung finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung.
+(4) Auf Antrag einer beteiligten Gemeinde hat das Finanzamt die Zerlegung mit Zerlegungsbescheid durchzuführen, wenn ein berechtigtes Interesse an der Zerlegung dargetan wird. § 196 Abs. 2 bis Abs. 4 und § 297 Abs. 2 erster Satz der Bundesabgabenordnung sind sinngemäß anzuwenden. In der Zerlegung der Bemessungsgrundlage liegt auch die Feststellung der sachlichen und persönlichen Abgabepflicht. Der Antrag kann nur bis zum Ablauf von zehn Jahren ab Entstehung der Steuerschuld (§ 11 Abs. 1) gestellt werden.
+(5) Auf Antrag des Steuerschuldners oder einer beteiligten Gemeinde hat das Finanzamt die Bemessungsgrundlage zuzuteilen, wenn zwei oder mehrere Gemeinden die auf einen Dienstnehmer entfallende Bemessungsgrundlage ganz oder teilweise für sich in Anspruch nehmen und ein berechtigtes Interesse an der Zuteilung dargetan wird. Der Antrag kann nur bis zum Ablauf von zehn Jahren ab Entstehung der Steuerschuld (§ 11 Abs. 1) gestellt werden. Der Zuteilungsbescheid hat an den Steuerschuldner und die beteiligten Gemeinden zu ergehen. Auf die Zuteilung finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung.
 (6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
 
 ## § 11
