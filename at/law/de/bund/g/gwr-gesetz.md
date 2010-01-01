@@ -13,52 +13,70 @@ language_status: "official"
 # Gebäude- und Wohnungsregister-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40050083","since":"2004-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40112772","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Einrichtung und Führung des Gebäude- und Wohnungsregisters**
-§ 1. (1) Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat für Zwecke der Bundesstatistik,
-Forschung und Planung ein Gebäude- und Wohnungsregister einzurichten und zu führen.
+§ 1. (1) Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat für Zwecke der Bundesstatistik, Forschung und Planung ein zentrales Gebäude- und Wohnungsregister einzurichten und zu führen.
 (2) Das Register ist so einzurichten, dass die in der Anlage angeführten Merkmale räumlich gegliedert für Zwecke gemäß Abs. 1 ausgewertet werden können.
+(3) Weiters hat die Bundesanstalt für die Gemeinden die Daten des Registers gemäß Abs. 1, die die jeweilige Gemeinde betreffen, als lokales Gebäude- und Wohnungsregister für Zwecke der Verwaltung, Forschung und Planung zu führen.
+(4) Die Bundesanstalt hat bei Bedarf als Dienstleister der Länder und Gemeinden im Gebäude- und Wohnungsregister eine gesonderte Datenbank (Energieausweisdatenbank) für die elektronische Registrierung von Energieausweisen unter Berücksichtigung folgender Anforderungen einzurichten:
+- 1. die Energieausweise können mit ihren Daten gemäß Abschnitt H der Anlage registriert werden;
+- 2. die Aussteller von Energieausweisen haben über die Online-Applikation gemäß § 5 für die Zwecke der Registrierung der Energieausweise unentgeltlich Zugang, wenn landesrechtliche Vorschriften eine Registrierung auf diese Art vorsehen;
+- 3. sehen landesrechtliche Vorschriften die Registrierung der Energieausweise in einer Landesdatenbank vor, muss die Registrierung automatisiert über die Online-Applikation gemäß § 5 auch in der Energieausweisdatenbank möglich sein;
+- 4. im Zuge der Registrierung und Dateneinbringung ist von der Online-Applikation die GWR-Zahl zu generieren und für die Eintragung in den Energieausweis als Energieausweisnummer den Ausstellern von Energieausweisen direkt über die Online-Applikation gemäß § 5 oder über die Datenbank des Landes gemäß Z 3 zur Verfügung zu stellen;
+- 5. die Aussteller haben Zugriff auf die Daten der von ihnen ausgestellten Energieausweise, soweit dies nach landesrechtlichen Vorschriften vorgesehen ist.
+(5) Der Bundesanstalt ist zur Abgeltung des Aufwandes für die Einrichtung und Wartung der Energieausweisdatenbank folgender pauschaler Kostenersatz zu leisten:
+- 1. vom Bundesminister für Wirtschaft, Familie und Jugend:
+  - a. im Kalenderjahr 2010: 75.572 Euro für die Einrichtung;
+  - b. im Kalenderjahr 2010 und folgenden Kalenderjahren: 34.856 Euro jährlich für die Wartung.
+- 2. jedes Land entsprechend seiner Volkszahl gemäß § 9 Abs. 9 des Finanzausgleichgesetzes 2008, BGBl. I Nr. 103/2007:
+  - a. im Kalenderjahr 2010 den anteiligen Betrag von 75.572 Euro für die Einrichtung;
+  - b. im Kalenderjahr 2010 und folgenden Kalenderjahren den anteiligen Betrag von 34.856 Euro jährlich für die Wartung.
+Die Jahrespauschalbeträge gemäß Z 1 lit. b und Z 2 lit. b unterliegen einer jährlichen Valorisierung nach dem von der Bundesanstalt veröffentlichten Verbraucherpreisindex 2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40050084","since":"2004-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40112773","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten:
-- 1. Gebäude: Freistehende oder – bei zusammenhängender Bauweise – klar gegeneinander abgegrenzte Baulichkeiten, deren verbaute Fläche mindestens 20 m² beträgt;
-- 2. Wohnung: Baulich abgeschlossener, nach der Verkehrsauffassung selbständiger Teil eines Gebäudes, der nach seiner Art und Größe geeignet ist, der Befriedigung eines individuellen Wohnbedürfnisses von Menschen zu dienen;
-- 3. Adresse: Bezeichnung einer Örtlichkeit eines Grundstückes (Anlage, Abschnitt A), eines Gebäudes (Anlage, Abschnitt B), einer Wohnung (Anlage, Abschnitt C).
+- 1. Bauwerk: Eine mit dem Boden in Verbindung stehende Anlage, zu dessen fachgerechter Herstellung bautechnische Kenntnisse erforderlich sind.
+- 2. Gebäude: Ein Bauwerk mit einem Dach und wenigstens zwei Wänden, welches von Menschen betreten werden kann und dazu bestimmt ist, Menschen, Tiere oder Sachen zu schützen und das von anderen solchen Bauwerken durch freistehende Bauweise und bei geschlossener Bauweise durch eine Brandschutzmauer vom Dach bis zum Keller abgegrenzt ist. Sind derartige Bauwerke durch eigene Erschließungssysteme (eigener Zugang und Treppenhaus) und Ver- und Entsorgungssysteme getrennt, ist jeder solcher Teil ein Gebäude (Wohnblocks, Doppel-, Gruppen- oder Reihenhäuser).
+- 3. Nebengebäude: Ein nicht für Wohnzwecke oder Einstellung von mehrspurigen Kraftfahrzeugen bestimmtes Gebäude, das aufgrund seiner Art, Größe und seines Verwendungszweckes einem anderen auf demselben Grundstück befindlichen Gebäude untergeordnet ist (Geräteschuppen, Gartenhäuschen udgl.).
+- 4. Wohnung: Ein baulich abgeschlossener, nach der Verkehrsauffassung selbständiger Teil eines Gebäudes, der nach seiner Art und Größe geeignet ist, der Befriedigung individueller Wohnbedürfnisse von Menschen zu dienen.
+- 5. Sonstige Nutzungseinheit: Ein selbständiger Verband von Räumlichkeiten in Gebäuden, der anderen Zwecken als der Befriedigung von Wohnbedürfnissen dient.
+- 6. Adresse: Bezeichnung einer Örtlichkeit eines Grundstückes (Abschnitt A der Anlage), eines Gebäudes (Abschnitt B der Anlage), einer Wohnung oder sonstigen Nutzungseinheit (Abschnitt C der Anlage).
+- 7. Bauvorhaben: Nach den baurechtlichen Vorschriften der Bundesländer relevante Maßnahmen zur Errichtung, Erweiterung, Änderung oder Abbruch von Gebäuden oder Bauwerken.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40050085","since":"2004-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR40112774","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Inhalt des Gebäude- und Wohnungsregisters**
 § 3. Das Register hat folgende Registereinheiten zu enthalten:
 - 1. Adressen der Grundstücke (Anlage, Abschnitt A);
 - 2. Adressen der Gebäude (Anlage, Abschnitt B);
-- 3. Adressen der Wohnungen (Anlage, Abschnitt C);
+- 3. Adressen der Wohnungen und sonstigen Nutzungseinheiten (Abschnitt C der Anlage);
 - 4. Beschreibungen der Gebäude (Anlage, Abschnitt D);
 - 5. Beschreibungen der Wohnungen (Anlage, Abschnitt E);
 - 6. Beschreibungen von Bauvorhaben (Anlage, Abschnitt F);
-- 7. Adressen von Nutzungseinheiten innerhalb von Gebäuden, die üblicherweise keinen Wohnbedürfnissen dienen;
+- 7. Beschreibung von sonstigen Nutzungseinheiten (Abschnitt G der Anlage);
 - 8. Adressen von Arbeitsstätten ohne Gebäude;
-- 9. Adressen von Bauwerken im Sinne des Vermessungsgesetzes, BGBl. Nr. 306/1968, und deren Beschreibungen.
+- 9. Adressen von Bauwerken im Sinne des Vermessungsgesetzes, BGBl. Nr. 306/1968, und deren Beschreibungen;
+- 10. Beschreibung von Energieausweisen für Gebäude, Wohnungen und sonstige Nutzungseinheiten (Abschnitt H der Anlage).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40050086","since":"2004-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40112775","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Art der Datenerhebung für das Gebäude- und Wohnungsregister**
 § 4. (1) Die Daten für das Register gemäß § 3 sind auf folgende Arten zu erheben:
-- 1. die Merkmale gemäß Anlage, Abschnitt A, B und C Z 1 durch Heranziehung der Daten des Adressregisters gemäß § 9a Vermessungsgesetz, BGBl. Nr. 306/1968;
-- 2. die Merkmale gemäß Anlage, Abschnitt C Z 2, Abschnitt D Z 2 bis 7 und 10, Abschnitt E Z 1, 2 und 6 und Abschnitt F durch Beschaffung von Verwaltungsdaten bei den Gemeinden und bei den Bezirkshauptmannschaften, soweit bei diesen in Wahrnehmung der gemäß Art. 118 Abs. 7 B-VG übertragenen Aufgaben der örtlichen Baupolizei derartige Daten angefallen sind;
-- 3. die Merkmale gemäß Anlage, Abschnitt D Z 11 und Abschnitt E Z 7 durch Heranziehung der Daten des Zentralen Melderegisters gemäß § 16 Meldegesetz 1991, BGBl. Nr. 9/1992;
-- 4. die Merkmale gemäß Anlage, Abschnitt D Z 1, 8 und 9 sowie Abschnitt E Z 3 bis 5 durch Heranziehung von Daten aus anderen statistischen Erhebungen oder durch freiwillige Bekanntgabe der Daten durch die Gemeinde;
-- 5. die Merkmale zu den Registereinheiten gemäß § 3 Z 7 und 8 durch Heranziehung von Daten anderer statistischer Erhebungen und aus Registern gemäß § 25 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, oder durch freiwillige Bekanntgabe der Daten durch die Gemeinde;
-- 6. die Merkmale gemäß Anlage, Abschnitt D Z 12 sowie die Merkmale zu den Registereinheiten gemäß § 3 Z 9 durch Beschaffung von Verwaltungsdaten beim Bundesamt für Eich- und Vermessungswesen.
-(2) Soweit Daten gemäß Abs. 1 Z 1 nicht im Adressregister zur Verfügung stehen, sind diese durch
-Beschaffung von Verwaltungsdaten bei den Gemeinden zu erheben.
-(3) Zur laufenden Ergänzung, Änderung und Berichtigung des Registers kann die Bundesanstalt Daten aus statistischen Erhebungen und aus Registern gemäß § 25 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, sowie Daten heranziehen, die von den Gemeinden zu diesem Zweck bekannt gegeben worden sind.
-(4) Für Zwecke gemäß Abs. 3 hat der Bundesminister für Inneres der Bundesanstalt auf deren Verlangen in regelmäßigen Abständen Meldedaten, ausgenommen Identitätsdaten, aus dem Zentralen Melderegister unentgeltlich zu übermitteln.
+- 1. die Merkmale gemäß Abschnitt A, B und C Z 1 der Anlage durch Heranziehung der Daten des Adressregisters gemäß § 9a Vermessungsgesetz, BGBl. Nr. 306/1968;
+- 2. die Merkmale gemäß Abschnitt C Z 2, Abschnitt D Z 2 bis 7 und 10, Abschnitt E Z 1, 2 und 6, Abschnitt F sowie Abschnitt G Z 1 und 5 der Anlage durch Beschaffung von Verwaltungsdaten bei den Gemeinden, Bezirkshauptmannschaften und Landesregierungen, soweit bei diesen in Wahrnehmung der gemäß Art. 118 Abs. 7 B-VG übertragenen Aufgaben der örtlichen Baupolizei derartige Daten anfallen;
+- 3. die Merkmale gemäß Abschnitt D Z 11 und Abschnitt E Z 7 der Anlage durch Heranziehung der Daten des Zentralen Melderegisters gemäß § 16 Meldegesetz 1991, BGBl. Nr. 9/1992;
+- 4. die Merkmale gemäß Abschnitt D Z 1, 8, 9 und 13 sowie Abschnitt E Z 3 bis 5 und 8 sowie Abschnitt G Z 2 bis 4 und 6 der Anlage durch Heranziehung von Verwaltungsdaten bei den Gemeinden;
+- 5. die Merkmale der Adressen von Arbeitsstätten ohne Gebäude (§ 3 Z 8) durch Heranziehung von Daten aus Registern gemäß § 25a des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, und durch Heranziehung von Verwaltungsdaten bei den Gemeinden;
+- 6. die Merkmale gemäß Abschnitt D Z 12 der Anlage sowie die Merkmale zu den Registereinheiten gemäß § 3 Z 9 durch Beschaffung von Verwaltungsdaten beim Bundesamt für Eich- und Vermessungswesen;
+- 7. die Merkmale gemäß Abschnitt H der Anlage durch Heranziehung der entsprechenden Daten der Energieausweisdatenbank (§ 1 Abs. 4), soweit landesrechtliche Vorschriften die entsprechenden Daten für den Energieausweis vorsehen.
+(2) Soweit Daten gemäß Abs. 1 Z 1 nicht im Adressregister zur Verfügung stehen, sind diese durch Beschaffung von Verwaltungsdaten bei den Gemeinden zu erheben.
+(3) Zur laufenden Ergänzung, Änderung und Berichtigung des Registers hat der Bundesminister für Inneres der Bundesanstalt auf deren Verlangen in regelmäßigen Abständen Meldedaten, ausgenommen Identitätsdaten, aus dem Zentralen Melderegister unentgeltlich zu übermitteln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40050087","since":"2004-03-01"} -->
@@ -67,31 +85,37 @@ Beschaffung von Verwaltungsdaten bei den Gemeinden zu erheben.
 § 5. Die Bundesanstalt hat den nach diesem Gesetz zur Übermittlung von Register- und Verwaltungsdaten verpflichteten Stellen unentgeltlich eine geeignete Online-Applikation (Adress-GWR-Online) für die Übermittlung der Daten zur Verfügung zu stellen. Die Online-Applikation ist so zu gestalten, dass sie die Erfordernisse einer gemeinsamen Meldeschiene für das Adressregister gemäß § 44 Abs. 3 Vermessungsgesetz, BGBl. Nr. 306/1968 und das Gebäude- und Wohnungsregister gemäß § 6 in umfassender und konsistenter Weise erfüllt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050088","since":"2004-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40112776","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Pflichten der Inhaber von Register- und Verwaltungsdaten**
 § 6. (1) Über die gemäß § 5 bereit gestellte Online-Applikation sind der Bundesanstalt auf elektronischem Wege unentgeltlich zu übermitteln:
 - 1. laufend die Daten gemäß § 4 Abs. 1 Z 1 gemeinsam mit den mit Hilfe der Online-Applikation gemäß § 5 vom Adressregister vergebenen Adresscodes für Grundstücke und vergebenen Adressnummern für Gebäude;
-- 2. laufend von den Gemeinden und Bezirkshauptmannschaften die Daten gemäß § 4 Abs. 1 Z 2 und Abs. 2;
+- 2. laufend von den Gemeinden, Bezirkshauptmannschaften und Landesregierungen die Daten gemäß § 4 Abs. 1 Z 2 und Abs. 2;
 - 3. in regelmäßigen Abständen, zumindest monatlich, vom Bundesminister für Inneres die Daten gemäß § 4 Abs. 1 Z 3 und Abs. 4;
 - 4. in regelmäßigen Abständen, zumindest monatlich, vom Bundesamt für Eich- und Vermessungswesen die Daten gemäß § 4 Abs. 1 Z 6.
-(2) Die freiwillige Datenübermittlung gemäß § 4 Abs. 1 Z 4 und Abs. 3 durch die Gemeinden hat ebenfalls über die Online-Applikation gemäß § 5 zu erfolgen.
+(2) Die Datenübermittlung gemäß § 4 Abs. 1 Z 4 und 5 durch die Gemeinden hat über die Online-Applikation gemäß § 5 zu erfolgen.
 (3) Die Datenübermittlung durch den Bundesminister für Inneres gemäß Abs. 1 Z 3 und durch das Bundesamt für Eich- und Vermessungswesen gemäß Abs. 1 Z 4 kann je nach Zweckmäßigkeit auch auf anderem elektronischen Wege erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40050089","since":"2004-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40112777","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Zugriffsrechte zum Register**
-§ 7. Die Bundesanstalt hat auf Verlangen den unentgeltlichen Online-Zugriff auf das Register zur Wahrnehmung der gesetzlich übertragenen Aufgaben einzuräumen:
-- 1. den jeweiligen Gemeinden auf alle Daten des Registers, die ihre Gemeinde betreffen;
-- 2. den jeweiligen Bezirkshauptmannschaften auf Daten des Registers, soweit dies zur Wahrnehmung der gemäß Art. 118 Abs. 7 B-VG übertragenen Aufgaben der örtlichen Baupolizei erforderlich ist;
-- 3. dem Zentralen Melderegister auf alle Daten des Registers gemäß Anlage, Abschnitt C.
+§ 7. (1) Die Bundesanstalt hat den jeweiligen Gemeinden einen unentgeltlichen Online-Zugriff auf alle Daten des betreffenden lokalen Gebäude- und Wohnungsregisters gemäß § 1 Abs. 3 zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben einzuräumen.
+(2) Weiters hat die Bundesanstalt auf Verlangen über die Online-Applikation gemäß § 5 einen unentgeltlichen Online-Zugriff zur Wahrnehmung gesetzlicher Aufgaben nicht kommerzieller Art auf folgende Daten der lokalen Gebäude- und Wohnungsregister einzuräumen:
+- 1. den Ländern auf die die Gemeinden des Landes betreffenden Daten gemäß Abschnitt A bis H der Anlage;
+- 2. dem Bundesminister für Wirtschaft, Familie und Jugend auf die Daten gemäß Abschnitt B Z 1 bis 3, 5 bis 7, Abschnitt C, Abschnitt D, Abschnitt E Z 1, 2, 4, 6 bis 8, Abschnitt F Z 1 bis 3, 6, 7 (eingeschränkt auf die Daten des Abschnittes D, des Abschnittes E Z 1, 2, 4, 6 bis 8 und des Abschnittes G Z 1, 3, 5 und 6 der Bauvorhaben) und Z 8, Abschnitt G Z 1, 3, 5 und 6 und Abschnitt H Z 1 bis 4, 6 bis 25 der Anlage;
+- 3. dem Bundesminister für Gesundheit auf die Daten gemäß Abschnitt A bis C, Abschnitt D Z 1 bis 3, 6, 10 und 12, Abschnitt E Z 1 und 6, Abschnitt F Z 1 bis 3, 6, 7 (eingeschränkt auf die Daten des Abschnittes D Z 1 bis 3, 6, 10 und 12, des Abschnittes E Z 1 und 6 sowie des Abschnittes G Z 1 und 5 der Bauvorhaben) sowie Abschnitt G Z 1 und 5 der Anlage und gemäß § 3 Z 8 und 9;
+- 4. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf die Daten gemäß Abschnitt A Z 1 bis 7 und 9, Abschnitt B Z 1 bis 3, 5 bis 7, Abschnitt C, Abschnitt D Z 1 bis 3, 5 bis 10, 12 und 13, Abschnitt E Z 6, Abschnitt F Z 1 bis 6 und 7 (eingeschränkt auf die Daten des Abschnittes D Z 1 bis 3, 5 bis 10, 12 und 13, des Abschnittes E Z 6 und des Abschnittes G Z 5 der Bauvorhaben) sowie Abschnitt G Z 5 der Anlage;
+- 5. dem Bundesminister für Finanzen und dem Hauptverband der Sozialversicherungsträger auf die Daten gemäß Abschnitt B Z 1, 3, 4, 6, 7, Abschnitt D Z 2, 3, 5 bis 7, 9 bis 11, 13, Abschnitt E Z 1, Abschnitt F Z 1 bis 6, 7 (eingeschränkt auf die Daten des Abschnittes D Z 2, 3, 5 bis 7, 9 bis 11, 13, des Abschnittes E Z 1 und des Abschnittes G Z 1 der Bauvorhaben), Z 8 und 9 sowie Abschnitt G Z 1 der Anlage;
+- 6. dem Zentralen Melderegister auf die Daten gemäß Abschnitt C der Anlage;
+- 7. den zur Ausstellung von Energieausweisen Berechtigten auf die Daten gemäß Abschnitt B Z 1, 3 und 7 und Abschnitt C der Anlage, soweit diese Daten – ungeachtet des Einleitungssatzes - für die Ausstellung von Energieausweisen erforderlich sind, wenn ein derartiger Online-Zugriff nach landesrechtlichen Vorschriften vorgesehen ist.
+(3) Fallen mit der Einrichtung des Online-Zugriffes gemäß Abs. 2 Z 1 bis Z 5 bei der Bundesanstalt nachweislich zusätzliche Implementierungskosten an, so sind diese von dem, für den der Zugriff eingerichtet werden soll, der Bundesanstalt zu ersetzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40050090","since":"2004-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR40112778","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Anonymisierung von personenbezogenen Daten**
-§ 8. Das Merkmal gemäß Anlage, Abschnitt F Z 4 ist unverzüglich nach Wegfall einer der Voraussetzungen gemäß § 15 Abs. 1 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, zu löschen.
+§ 8. Das Merkmal gemäß Abschnitt F Z 4 und Abschnitt H Z 5 der Anlage darf nach Eintritt der Voraussetzungen für die Beseitigung der Identitätsdaten gemäß § 15 Abs. 1 Bundesstatistikgesetz 2000 nur Bestandteil der lokalen Gebäude- und Wohnungsregister (§ 1 Abs. 3) sein. Die Daten der Gebäude, Wohnungen und sonstigen Nutzungseinheiten sind zu löschen, wenn diese untergegangen sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40050091","since":"2004-03-01"} -->
@@ -137,10 +161,10 @@ Beschaffung von Verwaltungsdaten bei den Gemeinden zu erheben.
 - 2. im übrigen der Bundesminister für Wirtschaft und Arbeit.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40050095","since":"2004-03-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40112780","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
 
 **Anlage**
-A. Merkmale von Adressen der Grundstücke:
+**A. Merkmale von Adressen der Grundstücke:**
 - 1. Bezeichnung der politischen Gemeinde;
 - 2. Bezeichnung der Ortschaft;
 - 3. Bezeichnung der am Grundstück angrenzenden Straße (wenn vorhanden);
@@ -150,7 +174,7 @@ A. Merkmale von Adressen der Grundstücke:
 - 7. Postleitzahl und sonstige Angaben zum leichteren Auffinden der Adresse wie Vulgo- und Hofnamen;
 - 8. Angabe, ob die Adresse für Wohnzwecke geeignet ist;
 - 9. weitere Adressen, die für das Grundstück vergeben wurden.
-B. Merkmale von Adressen der Gebäude:
+**B. Merkmale von Adressen der Gebäude:**
 - 1. Merkmale der Adresse des Grundstückes, auf dem sich das Gebäude befindet;
 - 2. die repräsentative Koordinate im System der Landesvermessung als räumliche Referenz des Gebäudes;
 - 3. weitere Adressen, die für das Gebäude vergeben wurden;
@@ -158,38 +182,72 @@ B. Merkmale von Adressen der Gebäude:
 - 5. Angabe über die Funktion des Gebäudes;
 - 6. Angaben der Gemeinde zu weiteren Nutzung des Gebäudes, wenn vorhanden;
 - 7. Bezeichnung des Gebäudes wie Haus, Stiege, Pavillon, Parzelle u. dgl.
-C. Merkmale von Adressen der Wohnungen:
-- 1. Merkmale der Adresse des Gebäudes, in dem sich die Wohnung befindet;
-- 2. die Tür- oder Top-Nummer oder ersatzweise eine sonstige nähere Lagebestimmung innerhalb des Gebäudes.
-D. Gebäudemerkmale:
+**C. Merkmale von Adressen der Wohnungen und sonstigen Nutzungseinheiten:**
+- 1. Merkmale der Adresse des Gebäudes, in dem sich die Wohnung oder die sonstige Nutzungseinheit befindet;
+- 2. die Tür- oder Topnummer entsprechend den landesrechtlichen Vorschriften oder die nähere Lagebestimmung innerhalb des Gebäudes.
+**D. Gebäudemerkmale:**
 - 1. Koordinate als räumliche Repräsentanz des Gebäudes, wenn das Gebäude weder im Adressregister noch im technischen Operat des Grenzkatasters (§ 9 Vermessungsgesetz, BGBl. Nr. 306/1968) enthalten ist;
 - 2. Fläche des Gebäudes nach den Feststellungen der Gemeinde;
 - 3. Gebäudekategorie;
 - 4. Gebäudeeigentümertyp;
 - 5. Bauperiode;
 - 6. Gebäudestatus;
-- 7. Geschossanzahl ohne Keller- und Dachgeschoss;
-- 8. Anschluss an Wasserleitungs- bzw. Kanalnetz und Gasnetz;
-- 9. Art der Beheizung und Energiekennzahl;
-- 10. die Gesamtnutzfläche des Gebäudes sowie die verschiedenen Zwecken dienenden Flächen im Gebäude in Quadratmetern;
+- 7. Geschoßanzahl und Vorhandensein eines Aufzuges;
+- 8. Art der Trinkwasser-, Elektrizitäts- und Gasversorgung; Abwasser-, Niederschlagswasser- und Abfallentsorgung;
+- 9. Art der Beheizung (Wärmebereitstellung, Wärmeabgabesystem, Art des Energieträgers), Art der Warmwasserbereitstellung, Art der Warmwasseraufbereitung, Art der Belüftung und Energiekennzahl;
+- 10. die überbaute Grundfläche des Gebäudes sowie die verschiedenen Zwecken dienenden Flächen im Gebäude in Quadratmetern;
 - 11. Anzahl der Hauptwohnsitze und der (weiteren) Wohnsitze;
-- 12. Koordinate als räumliche Repräsentanz des Gebäudes und Fläche des Gebäudes aus der Grundstücksdatenbank, soweit das Gebäude nicht im Adressregister aber im technischen Operat des Grenzkatasters enthalten ist.
-E. Wohnungsmerkmale:
-- 1. Nutzfläche der Wohnung;
-- 2. Zahl der Wohnräume der Wohnung;
+- 12. Koordinate als räumliche Repräsentanz des Gebäudes und Fläche des Gebäudes aus der Grundstücksdatenbank, soweit das Gebäude nicht im Adressregister aber im technischen Operat des Grenzkatasters enthalten ist;
+- 13. Flächenangaben je Geschoß, durchschnittliche Geschoßhöhe, Art der Bauweise je Geschoß und Gebäudehöhe.
+**E. Wohnungsmerkmale:**
+- 1. Nutzfläche der Wohnung je Geschoß;
+- 2. Zahl der Wohnräume der Wohnung je Geschoß;
 - 3. Ausstattung der Wohnung;
-- 4. Art der Beheizung der Wohnung;
+- 4. Art der Beheizung der Wohnung (Wärmebereitstellung, Wärmeabgabesystem, Energieträger), Art der Warmwasserbereitstellung, Art der Warmwasseraufbereitung und Art der Belüftung;
 - 5. Rechtsverhältnis an der Wohnung;
 - 6. Nutzungsart;
-- 7. Anzahl der Hauptwohnsitze und der (weiteren) Wohnsitze.
-F. Merkmale von Bauvorhaben:
-- 1. Merkmale der Adresse des Grundstückes, Gebäudes und/oder der Wohnung, wo das Bauvorhaben durchgeführt wird;
+- 7. Anzahl der Hauptwohnsitze und der (weiteren) Wohnsitze;
+- 8. durchschnittliche Raumhöhe der Wohnung je Geschoß.
+**F. Merkmale von Bauvorhaben:**
+- 1. Merkmale der Adresse des Grundstückes, Gebäudes und/oder der Wohnung bzw. der sonstigen Nutzungseinheit, wo das Bauvorhaben durchgeführt wird;
 - 2. Baubewilligungsdatum;
 - 3. Fertigstellungsdatum;
-- 4. Name und die Anschrift des Bauherrn;
+- 4. Name und die Anschrift des Bauherrn; Angabe, ob der Bauherr Eigentümer des Grundstückes ist;
 - 5. Rechtsnatur des Bauherrn;
-- 6. Baumaßnahme (Neu-, An- und Zubau);
-- 7. Daten gemäß Abschnitt D Z 1 bis 4, 7 und 10 sowie Abschnitt E
-Z 1, 2 und 6;
+- 6. Art der Baumaßnahme;
+- 7. Daten gemäß Abschnitt D, E und G;
 - 8. Anzahl der projektierten Wohnungen im Gebäude;
 - 9. Fläche einer gleichzeitig errichteten, frei stehenden Privatgarage.
+**G. Merkmale von sonstigen Nutzungseinheiten:**
+- 1. Nutzfläche der Nutzungseinheit je Geschoß;
+- 2. Ausstattung der Nutzungseinheit;
+- 3. Art der Beheizung (Wärmebereitstellung, Wärmeabgabesystem, Energieträger), Art der Warmwasserbereitstellung, Art der Warmwasseraufbereitung und Art der Belüftung;
+- 4. Rechtsverhältnis an der Nutzungseinheit;
+- 5. Nutzungsart;
+- 6. durchschnittliche Raumhöhe der Nutzungseinheit je Geschoß.
+**H. Daten des Energieausweises:**
+- 1. Merkmale der Adresse des Grundstückes, des Gebäudes und/oder der Nutzungseinheit, für die der Energieausweis erstellt wird;
+- 2. Gebäudeart;
+- 3. Gebäudezone;
+- 4. Errichtungsdatum;
+- 5. Organisation und Name des Ausweiserstellers;
+- 6. Ausstellungsdatum, Gültigkeitsdatum;
+- 7. GWR-Zahl (Energieausweisnummer);
+- 8. Brutto-Grundfläche, konditioniertes Bruttovolumen;
+- 9. charakteristische Länge (lc), mittlerer Wärmedurchgangskoeffizient der Gebäudehülle (mittlerer U-Wert);
+- 10. Klimadaten;
+- 11. spezifischer Heizwärmebedarf bezogen auf das Referenzklima und der Vergleich zum Labeling (Energieeffizienzklasse);
+- 12. spezifischer Heizwärmebedarf bezogen auf das Standortklima;
+- 13. Warmwasserwärmebedarf;
+- 14. spezifischer außenluftinduzierter Kühlbedarf;
+- 15. spezifischer Kühlbedarf bezogen auf das Standortklima;
+- 16. Heiztechnikenergiebedarf für die Raumheizung;
+- 17. Heiztechnikenergiebedarf für die Warmwasserbereitung;
+- 18. Energiebedarf für die Luftförderung;
+- 19. Energiebedarf für die Kühlung;
+- 20. Energiebedarf für die Beleuchtung;
+- 21. Endenergiebedarf;
+- 22. Primärenergiebedarf;
+- 23. Referenzwert für die Gesamtenergieeffizienz (Klasse);
+- 24. CO2-Emissionen;
+- 25. Art der Beheizung (Wärmebereitstellung, Wärmeabgabesystem, Energieträger), Art der Warmwasserbereitstellung, Art der Belüftung, Raumlufttechnik und Kühlung.
