@@ -148,16 +148,16 @@ Die Gesellschaft gilt diesfalls als Unternehmen im Sinne des § 1 Abs. 2 des Gen
 (3) Eine Bauvereinigung darf nicht unter dem überwiegenden Einfluß einer Privatstiftung stehen, die auf Grund der dem Stifter eingeräumten Rechte oder der Besetzung des Vorstandes oder Aufsichtsrates oder eines allfälligen Beirates unter dem überwiegenden Einfluß von Personen oder Personengesellschaften des Handelsrechtes steht, die gemäß Abs. 1 und Abs. 2 ausgeschlossen sind; dies gilt auch für Personen im Sinne des § 9a Abs. 4 und Arbeitnehmer von Unternehmen des Baugewerbes als Mitglieder von Organen einer Privatstiftung.
 
 ## Art. 1 § 9a
-<!-- {"label":"Art. 1 § 9a","id":"NOR12154525","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 9a","id":"NOR40113156","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unwirksame und genehmigungspflichtige Rechtsgeschäfte**
-§9a. (1) Rechtsgeschäfte einer Bauvereinigung im Rahmen der Vermögensverwaltung und gemäß §7 mit Personen im Sinne des §9 Abs.1, die dem Vorstand (Geschäftsführung) oder dem Aufsichtsrat der Bauvereinigung angehören, sind rechtsunwirksam.
-(2) Rechtsgeschäfte einer Bauvereinigung gemäß Abs.1
+§ 9a. (1) Rechtsgeschäfte einer Bauvereinigung im Rahmen der Vermögensverwaltung und gemäß § 7 mit Personen im Sinne des § 9 Abs. 1, die dem Vorstand (Geschäftsführung) oder dem Aufsichtsrat der Bauvereinigung angehören, sind rechtsunwirksam.
+(2) Rechtsgeschäfte einer Bauvereinigung gemäß Abs. 1
 - 1. mit anderen Mitgliedern ihres Vorstandes (Geschäftsführung) oder ihres Aufsichtsrates sowie
-- 2. mit Personen im Sinne des §9 Abs.1, die dem Vorstand (Geschäftsführung) oder dem Aufsichtsrat nicht angehören, aber an der Bauvereinigung mit Kapitaleinlagen beteiligt sind,
+- 2. mit Personen im Sinne des § 9 Abs. 1, die dem Vorstand (Geschäftsführung) oder dem Aufsichtsrat nicht angehören, aber an der Bauvereinigung mit Kapitaleinlagen beteiligt sind,
 dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der Aufsichtsrat dem Vertragsabschluß mit einer Mehrheit von mindestens drei Viertel der stimmberechtigten Mitglieder zugestimmt hat.
-(3) Mit gleicher Stimmenmehrheit kann der Aufsichtsrat den Vorstand oder die Geschäftsführung ermächtigen, innerhalb eines bestimmten Zeitraumes summenmäßig begrenzte Geschäfte nach Abs.2 abzuschließen. Der Beschluß ist nur so lange wirksam, als in den Aufsichtsrat kein neues Mitglied eintritt.
-(4) In Anwendung der vorstehenden Absätze sind einer natürlichen Person gemäß §9 Abs.1 ihr Ehegatte sowie mit ihr in gerader Linie oder im zweiten Grad der Seitenlinie Verwandte oder in gerader Linie Verschwägerte sowie Personen gleichzuhalten, die zu ihr im Verhältnis der Wahlkindschaft stehen oder mit ihr in einer in wirtschaftlicher Hinsicht gleich einer Ehe eingerichteten Haushaltsgemeinschaft leben.
+(3) Mit gleicher Stimmenmehrheit kann der Aufsichtsrat den Vorstand oder die Geschäftsführung ermächtigen, innerhalb eines bestimmten Zeitraumes summenmäßig begrenzte Geschäfte nach Abs. 2 abzuschließen. Der Beschluß ist nur so lange wirksam, als in den Aufsichtsrat kein neues Mitglied eintritt.
+(4) In Anwendung der vorstehenden Absätze sind einer natürlichen Person gemäß § 9 Abs. 1 ihr Ehegatte, ihr eingetragener Partner sowie mit ihr in gerader Linie oder im zweiten Grad der Seitenlinie Verwandte oder in gerader Linie Verschwägerte sowie Personen gleichzuhalten, die zu ihr im Verhältnis der Wahlkindschaft stehen oder mit ihr in einer in wirtschaftlicher Hinsicht gleich einer Ehe eingerichteten Haushaltsgemeinschaft leben.
 
 ## Art. 1 § 9b
 <!-- {"label":"Art. 1 § 9b","id":"NOR40013777","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
