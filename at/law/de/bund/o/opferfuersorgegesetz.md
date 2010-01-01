@@ -475,10 +475,11 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (5) Die Geschäftsordnung der Opferfürsorgekommission erläßt der Bundesminister für soziale Verwaltung.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12110617","since":"1995-01-01","amended_by":"BGBl. Nr. 433/1995"} -->
+<!-- {"label":"§ 17a","id":"NOR40114193","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Schluß- und Übergangsbestimmungen**
-§ 17a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 17a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Folgende für Ehegatten sowie Witwen/Witwer maßgebende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partner sowie hinterbliebene eingetragene Partner nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: §§ 1, 6, 11, 12a und 15.
 
 ## § 17b
 <!-- {"label":"§ 17b","id":"NOR40019750","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
