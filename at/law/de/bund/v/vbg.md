@@ -81,16 +81,16 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 <!-- {"label":"§ 3","id":"NOR40121112","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Aufnahme**
-§3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
-  - 1. a) bei Verwendungen gemäß §6c die österreichische Staatsbürgerschaft,
-  - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern),
+§ 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
+  - 1. a) bei Verwendungen gemäß § 6c die österreichische Staatsbürgerschaft,
+  - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft, die Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgerinnen und Staatsbürgern (Inländerinnen und Inländern), oder die Anerkennung als Flüchtling oder Person mit subsidiärem Schutzstatus nach der Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304/2004 S. 12,
 - 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
 - 4. ein Lebensalter von mindestens 15 Jahren.
-(1a) Die Voraussetzung der fachlichen Eignung gemäß Abs.1 Z3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
+(1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
-(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§19, 24, 26, 27a und 28b zu berücksichtigen.
-(4) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 19, 24, 26, 27a und 28b zu berücksichtigen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40033160","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -283,34 +283,30 @@ Entlohnungsgruppe e = Hilfsdienst.
 
 **Monatsentgelt des Entlohnungsschemas I**
 §11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
-__________________________________________________________________
-| in der Entlohnungsgruppe
-in der Ent- |_________________________________________________
-lohnungs- | a | b | c | d | e
-stufe |_________|_________|_________|_________|_________
-| Euro
-________________|_________________________________________________
-1 | 1922,3 | 1518,6 | 1345,0 | 1289,2 | 1233,7
-2 | 1969,6 | 1555,5 | 1377,0 | 1314,2 | 1247,7
-3 | 2017,3 | 1592,4 | 1408,8 | 1338,8 | 1261,5
-4 | 2065,1 | 1629,9 | 1440,5 | 1363,5 | 1275,5
-5 | 2112,8 | 1669,2 | 1472,3 | 1388,2 | 1289,2
-6 | 2160,7 | 1709,5 | 1504,0 | 1412,8 | 1303,5
-7 | 2241,3 | 1752,3 | 1536,0 | 1437,5 | 1317,3
-8 | 2322,4 | 1795,3 | 1567,6 | 1462,0 | 1331,3
-9 | 2403,0 | 1855,8 | 1599,3 | 1487,0 | 1345,2
-10 | 2483,1 | 1917,7 | 1631,4 | 1511,7 | 1359,3
-11 | 2563,8 | 1998,7 | 1665,5 | 1536,4 | 1373,2
-12 | 2643,8 | 2080,1 | 1700,2 | 1560,8 | 1387,3
-13 | 2724,5 | 2161,5 | 1736,2 | 1585,6 | 1401,0
-14 | 2805,2 | 2242,1 | 1773,0 | 1610,5 | 1415,0
-15 | 2885,4 | 2322,6 | 1810,0 | 1635,6 | 1428,8
-16 | 2990,4 | 2403,2 | 1847,2 | 1661,7 | 1443,0
-17 | 3095,5 | 2484,2 | 1884,8 | 1688,6 | 1456,9
-18 | 3200,5 | 2564,1 | 1922,3 | 1715,6 | 1470,9
-19 | 3305,6 | 2645,1 | 1959,8 | 1744,5 | 1484,9
-20 | 3410,9 | 2725,1 | 1997,2 | 1773,0 | 1498,8
-21 | -- | -- | 2034,7 | 1801,8 | 1512,7
+| in der Ent-lohnungs-stufe | in der Entlohnungsgruppe |
+| a | b | c | d | e |
+| Euro |
+| 1 | 1 943,6 | 1 536,3 | 1 361,1 | 1 304,8 | 1 248,8 |
+| 2 | 1 991,3 | 1 573,5 | 1 393,4 | 1 330,0 | 1 262,9 |
+| 3 | 2 039,5 | 1 610,7 | 1 425,5 | 1 354,8 | 1 276,9 |
+| 4 | 2 087,7 | 1 648,6 | 1 457,5 | 1 379,8 | 1 291,0 |
+| 5 | 2 135,8 | 1 688,2 | 1 489,6 | 1 404,7 | 1 304,8 |
+| 6 | 2 184,1 | 1 728,9 | 1 521,5 | 1 429,5 | 1 319,2 |
+| 7 | 2 265,5 | 1 772,1 | 1 553,8 | 1 454,4 | 1 333,2 |
+| 8 | 2 347,3 | 1 815,5 | 1 585,7 | 1 479,2 | 1 347,3 |
+| 9 | 2 428,6 | 1 876,5 | 1 617,7 | 1 504,4 | 1 361,3 |
+| 10 | 2 509,4 | 1 939,0 | 1 650,1 | 1 529,3 | 1 375,5 |
+| 11 | 2 590,9 | 2 020,7 | 1 684,5 | 1 554,2 | 1 389,6 |
+| 12 | 2 671,6 | 2 102,8 | 1 719,5 | 1 578,8 | 1 403,8 |
+| 13 | 2 753,0 | 2 185,0 | 1 755,8 | 1 603,9 | 1 417,6 |
+| 14 | 2 834,4 | 2 266,3 | 1 793,0 | 1 629,0 | 1 431,7 |
+| 15 | 2 915,4 | 2 347,5 | 1 830,3 | 1 654,3 | 1 445,7 |
+| 16 | 3 021,3 | 2 428,8 | 1 867,8 | 1 680,7 | 1 460,0 |
+| 17 | 3 127,4 | 2 510,6 | 1 905,8 | 1 707,8 | 1 474,0 |
+| 18 | 3 233,3 | 2 591,2 | 1 943,6 | 1 735,0 | 1 488,1 |
+| 19 | 3 339,4 | 2 672,9 | 1 981,4 | 1 764,2 | 1 502,3 |
+| 20 | 3 445,6 | 2 753,6 | 2 019,2 | 1 793,0 | 1 516,3 |
+| 21 | -- | -- | 2 057,0 | 1 822,0 | 1 530,3 |
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
@@ -336,34 +332,30 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 **Monatsentgelt des Entlohnungsschemas II**
 §14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
-______________________________________________________________
-| in der Entlohnungsgruppe
-in der Ent-|_________________________________________________
-lohnungs- | p 1 | p 2 | p 3 | p 4 | p 5
-stufe |_________|_________|_________|_________|_________
-| Euro
-____________|_________________________________________________
-1 | 1352,1 | 1324,0 | 1296,0 | 1267,9 | 1239,7
-2 | 1384,0 | 1351,6 | 1320,8 | 1287,3 | 1254,0
-3 | 1416,3 | 1379,2 | 1345,6 | 1306,9 | 1268,0
-4 | 1448,3 | 1406,6 | 1370,6 | 1326,3 | 1282,5
-5 | 1480,6 | 1434,1 | 1395,4 | 1345,6 | 1296,2
-6 | 1512,3 | 1461,6 | 1420,5 | 1365,1 | 1310,2
-7 | 1544,6 | 1489,4 | 1444,8 | 1384,4 | 1324,3
-8 | 1576,5 | 1516,3 | 1469,6 | 1403,8 | 1338,6
-9 | 1608,8 | 1543,9 | 1494,5 | 1423,2 | 1352,4
-10 | 1641,3 | 1571,8 | 1519,5 | 1443,0 | 1366,5
-11 | 1675,6 | 1599,1 | 1544,2 | 1462,2 | 1380,6
-12 | 1710,5 | 1626,7 | 1569,1 | 1481,8 | 1395,1
-13 | 1747,9 | 1655,6 | 1593,7 | 1501,2 | 1408,9
-14 | 1785,2 | 1685,8 | 1618,7 | 1520,5 | 1422,9
-15 | 1822,4 | 1715,6 | 1644,2 | 1540,4 | 1437,2
-16 | 1860,2 | 1747,7 | 1670,7 | 1559,9 | 1450,7
-17 | 1897,9 | 1779,7 | 1697,8 | 1579,1 | 1465,3
-18 | 1935,7 | 1811,5 | 1725,8 | 1598,7 | 1479,2
-19 | 1973,6 | 1843,7 | 1755,0 | 1618,1 | 1493,3
-20 | 2011,5 | 1875,9 | 1783,5 | 1637,9 | 1507,3
-21 | 2048,9 | 1908,6 | 1812,5 | 1658,8 | 1521,8
+| in der Ent-lohnungs-stufe | in der Entlohnungsgruppe |
+| p 1 | p 2 | p 3 | p 4 | p 5 |
+| Euro |
+| 1 | 1 368,3 | 1 339,9 | 1 311,7 | 1 283,3 | 1 254,9 |
+| 2 | 1 400,5 | 1 367,8 | 1 336,7 | 1 302,9 | 1 269,3 |
+| 3 | 1 433,0 | 1 395,6 | 1 361,7 | 1 322,7 | 1 283,4 |
+| 4 | 1 465,3 | 1 423,3 | 1 386,9 | 1 342,2 | 1 298,0 |
+| 5 | 1 497,9 | 1 451,0 | 1 412,0 | 1 361,7 | 1 311,9 |
+| 6 | 1 529,9 | 1 478,8 | 1 437,3 | 1 381,4 | 1 326,0 |
+| 7 | 1 562,5 | 1 506,8 | 1 461,8 | 1 400,9 | 1 340,2 |
+| 8 | 1 594,7 | 1 533,9 | 1 486,8 | 1 420,4 | 1 354,6 |
+| 9 | 1 627,3 | 1 561,8 | 1 512,0 | 1 440,0 | 1 368,6 |
+| 10 | 1 660,1 | 1 589,9 | 1 537,2 | 1 460,0 | 1 382,8 |
+| 11 | 1 694,7 | 1 617,5 | 1 562,1 | 1 479,4 | 1 397,0 |
+| 12 | 1 729,9 | 1 645,3 | 1 587,2 | 1 499,1 | 1 411,7 |
+| 13 | 1 767,6 | 1 674,5 | 1 612,0 | 1 518,7 | 1 425,6 |
+| 14 | 1 805,3 | 1 705,0 | 1 637,3 | 1 538,2 | 1 439,7 |
+| 15 | 1 842,8 | 1 735,0 | 1 663,0 | 1 558,3 | 1 454,1 |
+| 16 | 1 880,9 | 1 767,4 | 1 689,7 | 1 577,9 | 1 467,8 |
+| 17 | 1 919,0 | 1 799,7 | 1 717,1 | 1 597,3 | 1 482,5 |
+| 18 | 1 957,1 | 1 831,8 | 1 745,3 | 1 617,1 | 1 496,5 |
+| 19 | 1 995,4 | 1 864,3 | 1 774,8 | 1 636,7 | 1 510,7 |
+| 20 | 2 033,6 | 1 896,8 | 1 803,6 | 1 656,6 | 1 524,9 |
+| 21 | 2 071,3 | 1 929,8 | 1 832,8 | 1 677,7 | 1 539,5 |
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
@@ -608,7 +600,7 @@ worden ist.
   - b) im Lehrberuf
     - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
     - bb) an der Akademie der bildenden Künste oder
-    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule oder
+    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder
     - dd) an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien
 zurückgelegt worden ist;
 - 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 (WG 2001), BGBl. I Nr. 146, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
@@ -633,10 +625,10 @@ bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbil
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Vertragsbedienstete der Entlohnungsgruppe l 2a 2 oder l 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 für entsprechend eingestufte Beamte als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist,
   - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten in der Entlohnungsgruppe v1 oder in einer der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen Aufnahmeerfordernis gewesen ist;
-- 9. die Zeit eines abgeschlossenen Studiums an einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Vertragsbediensteten in der Entlohnungsgruppe v1 Aufnahmeerfordernis gewesen ist, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums.
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie oder einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Vertragsbediensteten in der Entlohnungsgruppe v1 oder in einer der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen Aufnahmeerfordernis gewesen ist;
+- 9. (Anm.: aufgehoben durch BGBl. I Nr. 153/2009)
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
-- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, anzuwenden ist, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
+- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, oder das Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993 anzuwenden sind, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
 - 2. bei Diplomstudien gemäß § 54 Abs. 2 des Universitätsgesetzes 2002, die in der Anlage 1 des Universitäts-Studiengesetzes (UniStG), BGBl. I Nr. 48/1997, für die betreffende Studienrichtung vorgesehene Studiendauer;
 - 3. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG) und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer;
 - 4. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer;
@@ -650,7 +642,7 @@ ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zum Hö
 für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2c) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG, noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
 (2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse für gleichartig eingestufte Beamte lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
-(2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
+(2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 7 und 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist, oder
@@ -680,7 +672,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (11) Vollendet ein Vertragsbediensteter der Entlohnungsgruppe v1 oder einer im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe
 - 1. das Studium, das für eine entsprechende Einstufung als Beamter als Ernennungserfordernis vorgeschrieben ist, oder
 - 2. das Doktoratsstudium zu einem solchen Studium
-erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder 9 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
+erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12108367","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -1909,22 +1901,18 @@ Arbeitsplatz besteht und
 
 **Entgelt**
 §49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
-______________________________
-in der
-Entlohnungs- Euro
-stufe
-______________________________
-1 | 2 259,6
-2 | 2 565,9
-3 | 2 653,2
-4 | 2 879,4
-5 | 3 106,0
-6 | 3 332,3
-7 | 3 532,8
-8 | 3 733,2
-9 | 3 863,8
-10 | 3 994,4
-11 | 4 081,5
+| in der Entlohnungs-stufe | Euro |
+| 1 | 2 283,9 |
+| 2 | 2 593,0 |
+| 3 | 2 681,1 |
+| 4 | 2 909,3 |
+| 5 | 3 138,0 |
+| 6 | 3 366,3 |
+| 7 | 3 568,6 |
+| 8 | 3 770,8 |
+| 9 | 3 902,6 |
+| 10 | 4 034,3 |
+| 11 | 4 122,2 |
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1. Die Entlohnungsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Entlohnungsstufen maßgebenden Dienstzeit. §19 ist mit der Maßgabe anzuwenden, dass Vertragsbedienstete nach einer Dienstzeit von sieben Jahren in die Entlohnungsstufe2 und sodann nach jeweils vier Jahren in die Entlohnungsstufen3 bis 11 vorrücken.
 (3) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten gemäß §27 des Universitätsgesetzes2002, soweit hiefür eine gesonderte Abgeltung (§49c Abs.4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 (4) Auf Staff Scientists, die als Oberärzte im Klinischen Bereich einer Medizinischen Universität verwendet werden, ist §40c des Gehaltsgesetzes1956 in Verbindung mit §78 dieses Bundesgesetzes anzuwenden.
@@ -2275,35 +2263,31 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 
 **Monatsentgelt des Entlohnungsschemas K**
 §61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
-____________________________________________________________________
-in der Ent- | in der Entlohnungsgruppe
-lohnungs- |_____________________________________________________
-stufe | k 6 | k 5 | k 4 | k 3 | k 2 | k 1
-|________|________|________|________|________|________
-| Euro
-______________|_____________________________________________________
-1 | 1541,3 | 1671,4 | 1717,2 | 1993,5 | 1819,1 | 2022,0
-2 | 1567,7 | 1712,8 | 1761,0 | 2045,8 | 1869,8 | 2078,9
-3 | 1594,4 | 1755,4 | 1805,1 | 2098,2 | 1920,6 | 2135,8
-4 | 1621,0 | 1797,8 | 1849,1 | 2150,5 | 1971,6 | 2192,7
-5 | 1648,4 | 1840,5 | 1893,6 | 2202,7 | 2022,3 | 2249,3
-6 | 1675,7 | 1883,7 | 1938,0 | 2254,7 | 2127,1 | 2365,9
-7 | 1703,6 | 1926,9 | 1982,8 | 2306,5 | 2232,1 | 2482,1
-8 | 1739,1 | 1982,6 | 2039,7 | 2373,0 | 2335,8 | 2598,7
-9 | 1775,2 | 2037,8 | 2097,1 | 2439,8 | 2439,8 | 2714,7
-10 | 1811,4 | 2093,6 | 2154,0 | 2506,1 | 2543,5 | 2831,1
-11 | 1847,5 | 2148,9 | 2211,3 | 2572,7 | 2647,4 | 2947,3
-12 | 1883,9 | 2204,2 | 2268,3 | 2639,2 | 2751,4 | 3063,6
-13 | 1920,6 | 2259,4 | 2324,6 | 2705,9 | 2855,2 | 3179,9
-14 | 1957,2 | 2328,0 | 2395,6 | 2789,0 | 2958,9 | 3284,3
-15 | 1993,5 | 2397,1 | 2466,3 | 2872,3 | 3062,8 | 3383,1
-16 | 2030,0 | 2465,6 | 2537,2 | 2955,3 | 3166,7 | 3482,0
-17 | 2067,0 | 2534,2 | 2608,0 | 3038,7 | 3262,2 | 3580,8
-18 | 2103,4 | 2602,9 | 2678,8 | 3121,9 | 3350,5 | 3680,0
-19 | 2139,8 | 2671,5 | 2749,6 | 3205,0 | 3438,8 | 3788,6
-20 | 2176,6 | 2740,2 | 2820,2 | 3277,5 | 3526,9 | 3902,0
-21 | 2213,2 | 2808,5 | 2890,9 | 3349,6 | 3615,4 | 4015,7
-22 | 2267,7 | 2911,6 | 2997,4 | 3458,4 | 3748,0 | 4185,9
+| in der Ent-lohnungs-stufe | in der Entlohnungsgruppe |
+| k 6 | k 5 | k 4 | k 3 | k 2 | k 1 |
+| Euro |
+| 1 | 1 559,2 | 1 690,4 | 1 736,7 | 2 015,4 | 1 839,5 | 2 044,2 |
+| 2 | 1 585,8 | 1 732,2 | 1 780,8 | 2 068,2 | 1 890,6 | 2 101,6 |
+| 3 | 1 612,7 | 1 775,2 | 1 825,3 | 2 121,1 | 1 941,9 | 2 159,0 |
+| 4 | 1 639,6 | 1 818,0 | 1 869,7 | 2 173,9 | 1 993,3 | 2 216,4 |
+| 5 | 1 667,2 | 1 861,1 | 1 914,6 | 2 226,5 | 2 044,5 | 2 273,5 |
+| 6 | 1 694,8 | 1 904,7 | 1 959,4 | 2 279,0 | 2 150,2 | 2 391,2 |
+| 7 | 1 722,9 | 1 948,2 | 2 004,6 | 2 331,3 | 2 256,2 | 2 508,4 |
+| 8 | 1 758,8 | 2 004,4 | 2 062,1 | 2 398,4 | 2 360,8 | 2 626,1 |
+| 9 | 1 795,2 | 2 060,1 | 2 120,0 | 2 465,8 | 2 465,8 | 2 743,1 |
+| 10 | 1 831,7 | 2 116,4 | 2 177,4 | 2 532,7 | 2 570,4 | 2 860,6 |
+| 11 | 1 868,1 | 2 172,2 | 2 235,2 | 2 599,9 | 2 675,2 | 2 977,8 |
+| 12 | 1 904,9 | 2 228,0 | 2 292,7 | 2 667,0 | 2 780,2 | 3 095,2 |
+| 13 | 1 941,9 | 2 283,7 | 2 349,5 | 2 734,3 | 2 884,9 | 3 212,5 |
+| 14 | 1 978,8 | 2 353,0 | 2 421,2 | 2 818,1 | 2 989,5 | 3 317,9 |
+| 15 | 2 015,4 | 2 422,7 | 2 492,5 | 2 902,2 | 3 094,4 | 3 417,5 |
+| 16 | 2 052,3 | 2 491,8 | 2 564,0 | 2 985,9 | 3 199,2 | 3 517,3 |
+| 17 | 2 089,6 | 2 561,0 | 2 635,5 | 3 070,0 | 3 295,6 | 3 617,0 |
+| 18 | 2 126,3 | 2 630,3 | 2 706,9 | 3 154,0 | 3 384,7 | 3 717,1 |
+| 19 | 2 163,1 | 2 699,5 | 2 778,3 | 3 237,8 | 3 473,7 | 3 826,7 |
+| 20 | 2 200,2 | 2 768,9 | 2 849,6 | 3 311,0 | 3 562,6 | 3 941,1 |
+| 21 | 2 237,1 | 2 837,8 | 2 920,9 | 3 383,7 | 3 651,9 | 4 055,8 |
+| 22 | 2 292,1 | 2 941,8 | 3 028,4 | 3 493,5 | 3 785,7 | 4 227,6 |
 (2) Das Monatsengelt beginnt mit der Entlohnungsstufe 1.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
@@ -2477,69 +2461,56 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 <!-- {"label":"§ 71","id":"NOR40121151","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
-§71. (1) Das Monatsentgelt des vollbeschäftigten
-Vertragsbediensteten des Entlohnungsschemas v wird durch die
-Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und
-beträgt
-______________________________________________________________
-| in der Entlohnungsgruppe
-in der Ent-|_________________________________________________
-lohnungs- | v1 | v2 | v3 | v4 | v5
-stufe |_________|_________|_________|_________|_________
-| Euro
-____________|_________________________________________________
-1 | 2259,6 | 1744,9 | 1561,6 | 1450,9 | 1380,8
-2 | 2259,6 | 1784,6 | 1579,2 | 1477,0 | 1396,7
-3 | 2259,6 | 1829,0 | 1623,5 | 1502,0 | 1412,2
-4 | 2383,6 | 1920,5 | 1654,5 | 1527,2 | 1428,0
-5 | 2512,5 | 2012,2 | 1685,4 | 1552,2 | 1443,8
-6 | 2684,7 | 2103,5 | 1716,3 | 1577,4 | 1459,6
-7 | 2820,5 | 2193,2 | 1747,9 | 1602,4 | 1475,0
-8 | 2965,6 | 2288,6 | 1779,4 | 1627,5 | 1490,9
-9 | 3117,0 | 2337,3 | 1811,0 | 1652,6 | 1503,6
-10 | 3210,5 | 2385,9 | 1842,8 | 1677,8 | 1516,5
-11 | 3296,5 | 2434,8 | 1874,8 | 1703,1 | 1529,2
-12 | 3345,3 | 2483,1 | 1906,7 | 1728,4 | 1542,1
-13 | 3394,5 | 2531,9 | 1938,8 | 1754,1 | 1555,0
-14 | 3443,2 | 2580,7 | 1970,9 | 1779,6 | 1567,6
-15 | 3492,3 | 2629,3 | 2002,8 | 1805,3 | 1580,5
-16 | 3541,1 | 2678,0 | 2034,8 | 1830,9 | 1593,3
-17 | 3590,0 | 2726,7 | 2067,0 | 1857,3 | 1606,3
-18 | 3639,1 | 2775,3 | 2098,9 | 1883,1 | 1619,1
-19 | 3688,0 | 2824,1 | 2131,1 | 1911,3 | 1631,6
-20 | 3737,1 | 2872,7 | 2163,1 | 1938,8 | 1644,6
-21 | 3785,7 | 2875,1 | 2195,2 | 1993,6 | 1657,4
-(2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten
-des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr
-durch die Entlohnungsstufe bestimmt und beträgt
-______________________________________________________________
-| in der Entlohnungsgruppe
-in der Ent-|_________________________________________________
-lohnungs- | h1 | h2 | h3 | h4 | h5
-stufe |_________|_________|_________|_________|_________
-| Euro
-____________|_________________________________________________
-1 | 1571,9 | 1496,3 | 1460,7 | 1425,2 | 1389,8
-2 | 1589,6 | 1522,1 | 1486,4 | 1446,0 | 1405,4
-3 | 1634,2 | 1547,3 | 1511,7 | 1466,7 | 1421,5
-4 | 1665,4 | 1572,7 | 1537,0 | 1487,1 | 1437,2
-5 | 1696,3 | 1598,0 | 1562,4 | 1507,6 | 1453,2
-6 | 1727,6 | 1623,0 | 1587,6 | 1528,3 | 1468,9
-7 | 1759,5 | 1648,6 | 1612,8 | 1548,9 | 1484,9
-8 | 1791,4 | 1673,7 | 1638,2 | 1569,3 | 1500,5
-9 | 1823,2 | 1699,0 | 1663,4 | 1588,4 | 1513,5
-10 | 1855,3 | 1724,7 | 1689,0 | 1607,6 | 1526,5
-11 | 1887,6 | 1750,5 | 1714,2 | 1626,7 | 1539,3
-12 | 1919,7 | 1776,4 | 1740,0 | 1645,8 | 1552,2
-13 | 1951,9 | 1801,9 | 1765,6 | 1664,9 | 1565,1
-14 | 1984,2 | 1831,9 | 1791,6 | 1684,0 | 1578,0
-15 | 2016,5 | 1862,9 | 1817,3 | 1703,2 | 1590,8
-16 | 2048,6 | 1895,1 | 1843,5 | 1722,3 | 1603,7
-17 | 2081,1 | 1927,8 | 1869,8 | 1741,8 | 1616,5
-18 | 2113,5 | 1960,0 | 1895,7 | 1761,3 | 1629,8
-19 | 2145,6 | 1992,4 | 1924,6 | 1781,8 | 1642,5
-20 | 2177,9 | 2024,9 | 1951,9 | 1802,1 | 1655,4
-21 | 2210,2 | 2057,5 | 2007,4 | 1835,9 | 1668,4
+§71. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v wird durch die Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und beträgt
+| in der Ent-lohnungs-stufe | in der Entlohnungsgruppe |
+| v1 | v2 | v3 | v4 | v5 |
+| Euro |
+| 1 | 2 283,9 | 1 764,6 | 1 579,7 | 1 468,0 | 1 397,2 |
+| 2 | 2 283,9 | 1 804,7 | 1 597,4 | 1 494,3 | 1 413,3 |
+| 3 | 2 283,9 | 1 849,5 | 1 642,1 | 1 519,5 | 1 428,9 |
+| 4 | 2 409,1 | 1 941,8 | 1 673,4 | 1 544,9 | 1 444,9 |
+| 5 | 2 539,1 | 2 034,3 | 1 704,6 | 1 570,2 | 1 460,8 |
+| 6 | 2 712,9 | 2 126,4 | 1 735,7 | 1 595,6 | 1 476,7 |
+| 7 | 2 849,9 | 2 216,9 | 1 767,6 | 1 620,8 | 1 492,3 |
+| 8 | 2 996,3 | 2 313,2 | 1 799,4 | 1 646,1 | 1 508,3 |
+| 9 | 3 149,1 | 2 362,3 | 1 831,3 | 1 671,5 | 1 521,1 |
+| 10 | 3 243,4 | 2 411,4 | 1 863,4 | 1 696,9 | 1 534,1 |
+| 11 | 3 330,2 | 2 460,7 | 1 895,7 | 1 722,4 | 1 547,0 |
+| 12 | 3 379,4 | 2 509,4 | 1 927,9 | 1 748,0 | 1 560,0 |
+| 13 | 3 429,1 | 2 558,7 | 1 960,2 | 1 773,9 | 1 573,0 |
+| 14 | 3 478,2 | 2 607,9 | 1 992,6 | 1 799,6 | 1 585,7 |
+| 15 | 3 527,7 | 2 657,0 | 2 024,8 | 1 825,5 | 1 598,7 |
+| 16 | 3 577,0 | 2 706,1 | 2 057,1 | 1 851,4 | 1 611,6 |
+| 17 | 3 626,3 | 2 755,2 | 2 089,6 | 1 878,0 | 1 624,8 |
+| 18 | 3 675,9 | 2 804,3 | 2 121,8 | 1 904,0 | 1 637,7 |
+| 19 | 3 725,2 | 2 853,5 | 2 154,3 | 1 932,5 | 1 650,3 |
+| 20 | 3 774,7 | 2 902,6 | 2 186,6 | 1 960,2 | 1 663,4 |
+| 21 | 3 823,8 | 2 905,0 | 2 219,0 | 2 015,5 | 1 676,3 |
+(2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und beträgt
+| in der Ent- | in der Entlohnungsgruppe |
+| lohnungs- | h1 | h2 | h3 | h4 | h5 |
+| stufe | Euro |
+| 1 | 1 590,0 | 1 513,8 | 1 477,8 | 1 442,0 | 1 406,3 |
+| 2 | 1 607,9 | 1 539,8 | 1 503,8 | 1 463,0 | 1 422,0 |
+| 3 | 1 652,9 | 1 565,2 | 1 529,3 | 1 483,9 | 1 438,3 |
+| 4 | 1 684,4 | 1 590,9 | 1 554,8 | 1 504,5 | 1 454,1 |
+| 5 | 1 715,6 | 1 616,4 | 1 580,5 | 1 525,2 | 1 470,3 |
+| 6 | 1 747,1 | 1 641,6 | 1 605,9 | 1 546,1 | 1 486,1 |
+| 7 | 1 779,3 | 1 667,4 | 1 631,3 | 1 566,8 | 1 502,3 |
+| 8 | 1 811,5 | 1 692,8 | 1 656,9 | 1 587,4 | 1 518,0 |
+| 9 | 1 843,6 | 1 718,3 | 1 682,4 | 1 606,7 | 1 531,1 |
+| 10 | 1 876,0 | 1 744,2 | 1 708,2 | 1 626,1 | 1 544,2 |
+| 11 | 1 908,6 | 1 770,3 | 1 733,6 | 1 645,3 | 1 557,2 |
+| 12 | 1 941,0 | 1 796,4 | 1 759,7 | 1 664,6 | 1 570,2 |
+| 13 | 1 973,5 | 1 822,1 | 1 785,5 | 1 683,9 | 1 583,2 |
+| 14 | 2 006,1 | 1 852,4 | 1 811,7 | 1 703,2 | 1 596,2 |
+| 15 | 2 038,6 | 1 883,7 | 1 837,7 | 1 722,5 | 1 609,1 |
+| 16 | 2 071,0 | 1 916,2 | 1 864,1 | 1 741,8 | 1 622,1 |
+| 17 | 2 103,8 | 1 949,2 | 1 890,6 | 1 761,5 | 1 635,0 |
+| 18 | 2 136,5 | 1 981,6 | 1 916,8 | 1 781,2 | 1 648,5 |
+| 19 | 2 168,9 | 2 014,3 | 1 945,9 | 1 801,8 | 1 661,3 |
+| 20 | 2 201,5 | 2 047,1 | 1 973,5 | 1 822,3 | 1 674,3 |
+| 21 | 2 234,1 | 2 080,0 | 2 029,5 | 1 856,4 | 1 687,4 |
 (3) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
