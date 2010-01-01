@@ -854,11 +854,17 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 **Veranlagungsgemeinschaft**
 § 71. Die BV-Kasse hat die Veranlagung der Beiträge nach dem 5. Teil im Rahmen der nach § 28 bereits eingerichteten Veranlagungsgemeinschaft vorzunehmen.
 
-## § 72
-<!-- {"label":"§ 72","id":"NOR40116307","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40114705","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **6. Teil**
 **Schlussbestimmungen**
+**Weisungsbindung**
+§ 71a. Die Versicherungsträger und der Hauptverband der österreichischen Sozialversicherungsträger haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen. In den Angelegenheiten des § 27 Abs. 4 bis 6 haben der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Finanzen hinsichtlich der Weisung das Einvernehmen herzustellen.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40116307","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+
 **Vollziehung**
 § 72. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich
 - 1. des 1. sowie des 3. Teiles (Übergangsrecht) der Bundesminister für Wirtschaft und Arbeit,
