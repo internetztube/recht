@@ -637,6 +637,12 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (3) Richter und Staatsanwälte haben sich im und außer Dienst so zu verhalten, dass das Vertrauen in die Rechtspflege sowie das Ansehen ihrer Berufsstände nicht gefährdet wird.
 (4) Auch im Ruhestand haben Richter und Staatsanwälte das Standesansehen angemessen zu wahren.
 
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40115610","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+
+**Achtungsvoller Umgang (Mobbingverbot)**
+§ 57a. Richterinnen, Richter, Staatsanwältinnen und Staatsanwälte haben als Vorgesetzte ihren Mitarbeiterinnen und Mitarbeitern und als Mitarbeiterinnen oder Mitarbeiter ihren Vorgesetzten sowie einander mit Achtung zu begegnen und zu einem guten Funktionieren der dienstlichen Zusammenarbeit beizutragen. Sie haben im Umgang mit ihren Kolleginnen und Kollegen sowie Mitarbeiterinnen und Mitarbeitern Verhaltensweisen oder das Schaffen von Arbeitsbedingungen zu unterlassen, die deren menschliche Würde verletzen oder dies bezwecken oder sonst diskriminierend sind.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12094610","since":"1988-01-01","amended_by":"BGBl. Nr. 641/1987"} -->
 
@@ -817,34 +823,26 @@ Ein festes Gehalt gebührt:
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40115608","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Gehalt des Richteramtsanwärters
+**Gehalt des Richteramtsanwärters**
 §67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 2 203,5€ und
-- 2. für Richteramtsanwärter mit Prüfung 2 263,7€. §66 Abs.3 erster Satz ist anzuwenden.
+- 1. für Richteramtsanwärter ohne Prüfung 2 227,3€ und
+- 2. für Richteramtsanwärter mit Prüfung 2 288,1€. §66 Abs.3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40115609","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dienstzulage**
 §68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
-1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind ........ 136,0€,
-2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind .... 199,4€,
-3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind .... 308,1€,
-4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ...... 362,6€,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 462,2€,
-6. Vizepräsident eines Gerichtshofes erster Instanz ... 308,1€,
-7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z8 angeführt ist ............ 851,8€,
-8. a) Präsident des Landesgerichtes für
-Zivilrechtssachen Wien,
-b) Präsident des Landesgerichtes für Strafsachen
-Wien .......................................... 1 060,2€,
-9. Vizepräsident eines Oberlandesgerichtes ............ 779,4€.
+- 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 137,2€,
+- 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 201,2€,
+- 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 310,9€,
+- 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 365,9€,
+- 5. Vorsteher des Bezirksgerichtes Innere Stadt Wien 466,4€,
+- 6. Vizepräsident eines Gerichtshofes erster Instanz 310,9€,
+- 7. Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z8 angeführt ist 859,5€,
+- 8. a) Präsident des Landesgerichtes für Zivilrechtssachen Wien,
+- b) Präsident des Landesgerichtes für Strafsachen Wien 1069,7€,
+- 9. Vizepräsident eines Oberlandesgerichtes 786,4€.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -930,7 +928,7 @@ Wien .......................................... 1 060,2€,
 - 1. 200 Stunden bei Richteramtsanwärtern,
 - 2. 200 Stunden bei einer Dienstzeit von weniger als 14 Jahren,
 - 3. 216 Stunden bei einer Dienstzeit von 14 oder mehr Jahren und
-- 4. 240 Stunden bei einer Dienstzeit von 21 oder mehr Jahren und für die Richter der Gehaltsgruppen R 3 und III sowie für die Richter mit festem Gehalt.
+- 4. 240 Stunden bei einer Dienstzeit von 21 oder mehr Jahren.
 (2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1.Juli.
 (3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1.Juli erreicht, wenn sie vor Ablauf des dem 1.Juli folgenden 30.September vollendet wird.
 (4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
@@ -972,7 +970,7 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 <!-- {"label":"§ 73","id":"NOR40115685","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verfall des Erholungsurlaubes**
-§73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
+§73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, einem der Gründe des §62 Abs.1 erster Satz oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40031349","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1045,16 +1043,17 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 <!-- {"label":"§ 75c","id":"NOR40115686","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Pflegefreistellung**
-§75c. (1) Der Richter hat - unbeschadet des §74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+§ 75c. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des §15d Abs.2 Z1 bis 4 MSchG für diese Pflege ausfällt.
-(2) Als nahe Angehörige im Sinne des Abs.1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
-(3) Die Pflegefreistellung nach Abs.1 darf im Kalenderjahr sechs Werktage nicht übersteigen.
-(4) Darüber hinaus besteht - unbeschadet des §74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von weiteren sechs Werktagen im Kalenderjahr, wenn der Richter
-- 1. den Anspruch auf Pflegefreistellung nach Abs.1 verbraucht hat und
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+(2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
+(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr eine Woche nicht übersteigen.
+(4) Darüber hinaus besteht - unbeschadet des § 74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von einer weiteren Woche im Kalenderjahr, wenn der Richter
+- 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
-(5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs.4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach §71 Abs.3 angetreten werden.
-(6) Die Dauer einer Urlaubsunterbrechung gemäß §72b Abs.5 ist auf das Ausmaß nach den Abs.3 und 4 anzurechnen.
+(5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
+(6) Die Dauer einer Urlaubsunterbrechung gemäß § 72b Abs. 5 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
+(7) Die Richterin oder der Richter hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 6 insoweit Anspruch auf Pflegefreistellung, als kein Elternteil für die Pflege oder Betreuung zur Verfügung steht.
 
 ## § 75d
 <!-- {"label":"§ 75d","id":"NOR40031350","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2057,7 +2056,7 @@ ____________|____________________________________
 
 **Begünstigungen für ehemals politisch Verfolgte**
 §168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs.1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 337,7€.
+(2) Einem Richter, der dem im Abs.1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 340,7€.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2091,26 +2090,26 @@ ____________|____________________________________
 <!-- {"label":"§ 169a","id":"NOR40115697","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dienstalterszulage der Richter der Gehaltsgruppen I bis III**
-§169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 371,3€. Die §§8 und 10 des Gehaltsgesetzes1956 und §66 Abs.5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 374,6€. Die §§8 und 10 des Gehaltsgesetzes1956 und §66 Abs.5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40115698","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 §170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
-1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 .............................. 113,2€,
-in der Gehaltsstufe 11 .............................. 104,3€,
-in der Gehaltsstufe 12 ............................... 95,2€,
-in der Gehaltsstufe 13 ............................... 86,3€,
-in der Gehaltsstufe 14 ............................... 77,2€,
-in der Gehaltsstufe 15 ............................... 68,0€,
-in der Gehaltsstufe 16 ............................... 58,8€,
-2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ............................... 81,6€,
-in der Gehaltsstufe 14 ............................... 72,7€,
-in der Gehaltsstufe 15 ............................... 63,5€,
-in der Gehaltsstufe 16 ............................... 54,5€.
+| 1. | den Richtern der Gehaltsgruppe I |
+| in der Gehaltsstufe 10 ………………………….. | 114,2€, |
+| in der Gehaltsstufe 11 ………………………….. | 105,2€, |
+| in der Gehaltsstufe 12 ………………………….. | 96,1€, |
+| in der Gehaltsstufe 13 ………………………….. | 87,1€, |
+| in der Gehaltsstufe 14 ………………………….. | 77,9€, |
+| in der Gehaltsstufe 15 ………………………….. | 68,6€, |
+| in der Gehaltsstufe 16 ……………………………. | 59,3€, |
+| 2. | den Richtern der Gehaltsgruppe II |
+| in der Gehaltsstufe 13 ………………………….. | 82,3€, |
+| in der Gehaltsstufe 14 ………………………….. | 73,4€, |
+| in der Gehaltsstufe 15 ………………………….. | 64,1€, |
+| in der Gehaltsstufe 16 ………………………….. | 55,0€. |
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2357,23 +2356,16 @@ von 10 603,8€.
 
 **Dienstzulage**
 §192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
-1. Leiter einer staatsanwaltschaftlichen
-Gruppe (Gruppenleiter) ............................... 244,7€,
-2. Erster Stellvertreter des Leiters einer
-Staatsanwaltschaft ................................... 308,1€,
-3. Leiter einer Staatsanwaltschaft, der nicht
-unter Z4 oder 5 angeführt ist, ...................... 643,4€,
-4. a) Leiter einer Staatsanwaltschaft am Sitz eines
-Oberlandesgerichtes, soweit er nicht unter Z5
-angeführt ist,
-b) Leiter der Staatsanwaltschaft Klagenfurt,
-c) Leiter der Staatsanwaltschaft Salzburg ............ 851,8€,
-5. Leiter der Staatsanwaltschaft Wien ................. 1 060,2€,
-6. Erster Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ............................... 779,4€,
-7. Leiter einer Oberstaatsanwaltschaft ................... 99,8€,
-8. Erster Stellvertreter des Leiters der
-Generalprokuratur .................................... 281,1€.
+| 1. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) ………. | 246,9€, |
+| 2. | Erster Stellvertreter des Leiters einer Staatsanwaltschaft …………… | 310,9€, |
+| 3. | Leiter einer Staatsanwaltschaft, der nicht unter Z4 oder 5 angeführt ist, ……………………………………………………………………. | 649,2€, |
+| 4. | a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes, soweit er nicht unter Z5 angeführt ist, |
+| b) Leiter der Staatsanwaltschaft Klagenfurt, |
+| c) Leiter der Staatsanwaltschaft Salzburg …………………………… | 859,5€, |
+| 5. | Leiter der Staatsanwaltschaft Wien ………………………………….. | 1069,7€, |
+| 6. | Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft ………. | 786,4€, |
+| 7. | Leiter einer Oberstaatsanwaltschaft …………………………………. | 100,7€, |
+| 8. | Erster Stellvertreter des Leiters der Generalprokuratur ……………… | 283,6€. |
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40093764","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2482,8 +2474,8 @@ ____________|____________________________________
 ## § 198
 <!-- {"label":"§ 198","id":"NOR40115702","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
-§198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 371,3€. Die §§8 und 10 GehG sind sinngemäß anzuwenden.
+**Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III**
+§198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 374,6€. Die §§8 und 10 GehG sind sinngemäß anzuwenden.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40093770","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2509,21 +2501,21 @@ Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
 ## § 200
 <!-- {"label":"§ 200","id":"NOR40115703","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II
+**Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 §200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
-1. den Staatsanwälten der Gehaltsgruppe I
-in den Gehaltsstufen 6 bis 10 ............ 113,2€,
-in der Gehaltsstufe 11 ................... 104,3€,
-in der Gehaltsstufe 12 .................... 95,2€,
-in der Gehaltsstufe 13 .................... 86,3€,
-in der Gehaltsstufe 14 .................... 77,2€,
-in der Gehaltsstufe 15 .................... 68,0€,
-in der Gehaltsstufe 16 .................... 58,8€,
-2. den Staatsanwälten der Gehaltsgruppe II
-in den Gehaltsstufen 10 bis 13 ............ 81,6€,
-in der Gehaltsstufe 14 .................... 72,7€,
-in der Gehaltsstufe 15 .................... 63,5€,
-in der Gehaltsstufe 16 .................... 54,5€.
+| 1. | den Staatsanwälten der Gehaltsgruppe I |
+| in den Gehaltsstufen 6 bis 10 ………………………………………. | 114,2€, |
+| in der Gehaltsstufe 11 ……………………………………………… | 105,2€, |
+| in der Gehaltsstufe 12 ………………………………………………. | 96,1€, |
+| in der Gehaltsstufe 13 ………………………………………………. | 87,1€, |
+| in der Gehaltsstufe 14 ………………………………………………. | 77,9€, |
+| in der Gehaltsstufe 15 ………………………………………………. | 68,6€, |
+| in der Gehaltsstufe 16 ………………………………………………. | 59,3€, |
+| 2. | den Staatsanwälten der Gehaltsgruppe II |
+| in den Gehaltsstufen 10 bis 13 ……………………………………... | 82,3€, |
+| in der Gehaltsstufe 14 ………………………………………………. | 73,4€, |
+| in der Gehaltsstufe 15 ………………………………………………. | 64,1€, |
+| in der Gehaltsstufe 16 ………………………………………………. | 55,0€. |
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
@@ -2741,10 +2733,10 @@ Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bu
 ## Art. 2a
 <!-- {"label":"Art. 2a","id":"NOR40115606","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-**ArtikelIIa**
+**Artikel IIa**
 **Staatsanwälte**
-(1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art.90a des Bundes-Verfassungsgesetzes genannten Organe.
-(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§26 und 32b, der IV. Abschnitt, §52, der VI. Abschnitt mit Ausnahme der §§57 und 58a, der VII. Abschnitt mit Ausnahme der §§68a, 72 und 76e bis 76g, der VIII. Abschnitt, §111 sowie der 3. Teil mit Ausnahme des §170b.
+(1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
+(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme der §§ 57, 57a und 58a, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76e bis 76g, der VIII. Abschnitt, § 111 sowie der 3. Teil mit Ausnahme des § 170b.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40048341","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
