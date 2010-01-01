@@ -297,9 +297,9 @@ Liegt eine der Voraussetzungen der Z 1 bis 3 nicht vor, ist gemäß Abs. 2 vorzu
 **Handlungsfähigkeit**
 § 16. (1) Für den Eintritt der Handlungsfähigkeit nach diesem Bundesgesetz ist ungeachtet der Staatsangehörigkeit des Fremden österreichisches Recht maßgeblich.
 (2) In Verfahren nach diesem Bundesgesetz ist jeder Elternteil für sich zur Vertretung des Kindes befugt. Widerstreiten die Erklärungen beider Elternteile bei ehelichen Kindern, ist die zeitlich frühere Erklärung relevant; ein Beschwerdeverzicht kann nicht gegen den erklärten Willen eines Elternteils abgegeben werden. Die Vertretung für das uneheliche Kind kommt bei widerstreitenden Erklärungen der Elternteile der Mutter zu, soweit nicht der Vater alleine mit der Obsorge betraut ist. Ein Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt Anträge auf internationalen Schutz zu stellen.
-(3) Ein mündiger Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt, Anträge zu stellen und einzubringen. Gesetzlicher Vertreter für Verfahren nach diesem Bundesgesetz ist mit Einbringung des Antrags auf internationalen Schutz (§ 17 Abs. 2) der Rechtsberater in der Erstaufnahmestelle, nach Zulassung des Verfahrens und nach Zuweisung an eine Betreuungsstelle der örtlich zuständige Jugendwohlfahrtsträger jenes Bundeslandes, in dem der Minderjährige einer Betreuungsstelle zugewiesen wurde. Widerspricht der Rechtsberater vor der ersten Einvernahme im Zulassungsverfahren einer erfolgten Befragung (§ 19 Abs. 1) eines mündigen Minderjährigen, ist diese in seinem Beisein zu wiederholen.
-(4) Entzieht sich der mündige Minderjährige dem Verfahren (§ 24 Abs. 1) oder lässt sich aus anderen Gründen nach Abs. 3 kein gesetzlicher Vertreter bestimmen, ist der Jugendwohlfahrtsträger, dem die gesetzliche Vertretung zuletzt zukam, gesetzlicher Vertreter bis nach Abs. 3 wieder ein gesetzlicher Vertreter bestimmt wurde. Hatte im bisherigen Verfahren nur der Rechtsberater die gesetzliche Vertretung inne, bleibt dieser gesetzlicher Vertreter, bis die gesetzliche Vertretung nach Abs. 3 erstmals einem Jugendwohlfahrtsträger zufällt.
-(5) Bei einem unmündigen Minderjährigen, dessen Interessen von seinen gesetzlichen Vertretern nicht wahrgenommen werden können, ist der Rechtsberater ab Ankunft in der Erstaufnahmestelle gesetzlicher Vertreter. Solche Fremde dürfen nur im Beisein des Rechtsberaters befragt (§ 19 Abs. 1) werden. Im Übrigen gelten die Abs. 3 und 4.
+(3) Ein mündiger Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt, Anträge zu stellen und einzubringen. Gesetzlicher Vertreter für Verfahren nach diesem Bundesgesetz ist mit Einbringung des Antrags auf internationalen Schutz (§ 17 Abs. 2) der Rechtsberater (§ 64) in der Erstaufnahmestelle, nach Zulassung des Verfahrens und nach Zuweisung an eine Betreuungsstelle der örtlich zuständige Jugendwohlfahrtsträger jenes Bundeslandes, in dem der Minderjährige einer Betreuungsstelle zugewiesen wurde. Widerspricht der Rechtsberater (§ 64) vor der ersten Einvernahme im Zulassungsverfahren einer erfolgten Befragung (§ 19 Abs. 1) eines mündigen Minderjährigen, ist diese in seinem Beisein zu wiederholen.
+(4) Entzieht sich der mündige Minderjährige dem Verfahren (§ 24 Abs. 1) oder lässt sich aus anderen Gründen nach Abs. 3 kein gesetzlicher Vertreter bestimmen, ist der Jugendwohlfahrtsträger, dem die gesetzliche Vertretung zuletzt zukam, gesetzlicher Vertreter bis nach Abs. 3 wieder ein gesetzlicher Vertreter bestimmt wurde. Hatte im bisherigen Verfahren nur der Rechtsberater (§ 64) die gesetzliche Vertretung inne, bleibt dieser gesetzlicher Vertreter, bis die gesetzliche Vertretung nach Abs. 3 erstmals einem Jugendwohlfahrtsträger zufällt.
+(5) Bei einem unmündigen Minderjährigen, dessen Interessen von seinen gesetzlichen Vertretern nicht wahrgenommen werden können, ist der Rechtsberater (§ 64) ab Ankunft in der Erstaufnahmestelle gesetzlicher Vertreter. Solche Fremde dürfen nur im Beisein des Rechtsberaters (§ 64) befragt (§ 19 Abs. 1) werden. Im Übrigen gelten die Abs. 3 und 4.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40112962","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -378,13 +378,15 @@ Liegt eine der Voraussetzungen der Z 1 bis 3 nicht vor, ist gemäß Abs. 2 vorzu
 <!-- {"label":"§ 23","id":"NOR40112499","since":"2010-01-01"} -->
 
 **Zustellungen**
-§ 23. (1) Die Erstaufnahmestelle, in der sich der Asylwerber befindet oder die Unterkunft, in der der Asylwerber versorgt wird, sind Abgabestelle für eine persönliche Zustellung nach dem Bundesgesetz über die Zustellung behördlicher Dokumente - ZustG, BGBl. Nr. 200/1982.
-(2) Ladungen im Zulassungsverfahren sind nur dem Asylwerber persönlich und - soweit eine Vertretung nach § 16 vorliegt oder es sich um Verfahrenshandlungen handelt, bei denen der Rechtsberater anwesend sein muss - einem Rechtsberater zuzustellen. Hat der Asylwerber auch einen gewillkürten Vertreter, ist dieser vom Rechtsberater über Ladungen und den Stand des Verfahrens schnellstmöglich zu verständigen, wenn der Asylwerber dies wünscht.
+§ 23. (1) Die Erstaufnahmestelle, in der sich der Asylwerber befindet oder die Unterkunft, in der der Asylwerber versorgt wird, sind Abgabestelle für eine persönliche Zustellung nach dem Bundesgesetz über die Zustellung behördlicher Dokumente - ZustG, BGBl. Nr. 200/1982. Eine Kontaktstelle gemäß § 19a Abs. 2 MeldeG ist in Verfahren nach diesem Bundesgesetz keine Abgabestelle im Sinne des ZustG.
+(2) Ladungen im Zulassungsverfahren sind nur dem Asylwerber persönlich und - soweit eine Vertretung nach § 16 vorliegt oder es sich um Verfahrenshandlungen handelt, bei denen der Rechtsberater (§ 64) anwesend sein muss - einem Rechtsberater (§ 64) zuzustellen. Hat der Asylwerber auch einen gewillkürten Vertreter, ist dieser vom Rechtsberater (§ 64) über Ladungen und den Stand des Verfahrens schnellstmöglich zu verständigen, wenn der Asylwerber dies wünscht.
 (3) Bei Zustellungen von zurück- oder abweisenden Entscheidungen, die mit einer durchsetzbaren Ausweisung (§ 10) verbunden sind, ist, soweit dem Asylwerber zum Zeitpunkt der Zustellung faktischer Abschiebeschutz (§ 12) oder ein Aufenthaltsrecht nach diesem Bundesgesetz (§ 13) zukommt, jedenfalls der Asylwerber als Empfänger zu bezeichnen. Wird diesfalls eine Zustellung an einer Abgabestelle (§ 2 Z 5 ZustG) vorgenommen, hat diese durch Organe des öffentlichen Sicherheitsdienstes zu erfolgen, soweit sie nicht durch eigene Organe des Bundesasylamtes oder des Asylgerichtshofes im Amt vorgenommen wird. Eine allenfalls notwendige Hinterlegung hat bei der nächsten Sicherheitsdienststelle zu erfolgen.
 (4) Hat der Asylwerber einen Zustellbevollmächtigten, ist in den Fällen des Abs. 3 auch an diesen zuzustellen. Von der Zustellung abhängige Fristen beginnen erst mit Zustellung an den Zustellbevollmächtigten zu laufen.
 (5) Die Abs. 2 bis 4 gelten nicht bei Anträgen von Asylwerbern, die zum Zeitpunkt der beabsichtigten Zustellung ein nicht auf dieses Bundesgesetz gegründetes Aufenthaltsrecht haben.
-(6) Ergeht eine Zustellung auf Grund der Angaben des Asylwerbers zu seinem Alter an einen Rechtsberater oder Jugendwohlfahrtsträger (§ 16) als gesetzlichen Vertreter, so ist diese auch wirksam bewirkt, wenn der Asylwerber zum Zeitpunkt der Zustellung volljährig ist.
+(6) Ergeht eine Zustellung auf Grund der Angaben des Asylwerbers zu seinem Alter an einen Rechtsberater (§ 64) oder Jugendwohlfahrtsträger (§ 16) als gesetzlichen Vertreter, so ist diese auch wirksam bewirkt, wenn der Asylwerber zum Zeitpunkt der Zustellung volljährig ist.
 (7) Für Zustellungen des Asylgerichtshofes gilt § 28 Abs. 2 ZustG nicht.
+(8) Zustellungen an Asylwerber, die lediglich über eine Hauptwohnsitzbestätigung gemäß § 19a MeldeG verfügen und daher einer Meldeverpflichtung gemäß § 15 Abs. 1 Z 4 vorletzter Satz unterliegen, können insbesondere auch durch Organe des öffentlichen Sicherheitsdienstes anlässlich der Erfüllung dieser Meldeverpflichtung erfolgen. Ebenso kann die Zustellung von Entscheidungen gemäß § 12a Abs. 4 durch Organe des öffentlichen Sicherheitsdienstes erfolgen.
+(9) Ein Fremder, dessen faktischer Abschiebeschutz aufgehoben wird (§ 12a Abs. 2) oder dem ein faktischer Abschiebeschutz nicht zukommt (§ 12a Abs. 1 oder 3) und gegen den eine aufrechte Ausweisungsentscheidung durchgesetzt wird, ist nachweislich darüber zu belehren, dass er sich für Zustellungen eines Zustellbevollmächtigten bedienen kann und dass er der Behörde auch im Ausland seinen Aufenthaltsort und seine Anschrift bekannt zu geben und Änderungen so rasch wie möglich zu melden hat (§ 15 Abs. 1 Z 4). Darüber hinaus ist ihm die Postanschrift des Bundesasylamtes und des Asylgerichtshofes mitzuteilen. Soweit möglich, ist ihm ein schriftliches Informationsblatt in einer ihm verständlichen Sprache auszufolgen. Zustellungen haben in diesen Fällen, soweit möglich, an der letzten dem Bundesasylamt oder dem Asylgerichtshof bekannten Zustelladresse zu erfolgen; liegt die Zustelladresse im Ausland, gilt die Zustellung mit Eintreffen der Entscheidung an dieser Adresse als bewirkt. § 24 gilt.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40095581","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -596,29 +598,31 @@ Bis zum Einlangen dieser Mitteilung ist die Frist gemäß § 11 Abs. 5 FPG gehem
 **Sichere Herkunftsstaaten**
 § 39. (1) Sichere Herkunftsstaaten im Sinne des § 38 Abs. 1 Z 1 sind
 - 1. Belgien;
-- 2. Dänemark;
-- 3. Deutschland;
-- 4. Estland;
-- 5. Finnland;
-- 6. Frankreich;
-- 7. Griechenland;
-- 8. Irland;
-- 9. Italien;
-- 10. Lettland;
-- 11. Litauen;
-- 12. Luxemburg;
-- 13. Malta;
-- 14. die Niederlande;
-- 15. Polen;
-- 16. Portugal;
-- 17. Schweden;
-- 18. die Slowakei;
-- 19. Slowenien;
-- 20. Spanien;
-- 21. die Tschechische Republik;
-- 22. Ungarn;
-- 23. das Vereinigte Königreich und
-- 24. Zypern.
+- 2. Bulgarien;
+- 3. Dänemark;
+- 4. Deutschland;
+- 5. Estland;
+- 6. Finnland;
+- 7. Frankreich;
+- 8. Griechenland;
+- 9. Irland;
+- 10. Italien;
+- 11. Lettland;
+- 12. Litauen;
+- 13. Luxemburg;
+- 14. Malta;
+- 15. die Niederlande;
+- 16. Polen;
+- 17. Portugal;
+- 18. Rumänien;
+- 19. Schweden;
+- 20. die Slowakei;
+- 21. Slowenien;
+- 22. Spanien;
+- 23. die Tschechische Republik;
+- 24. Ungarn;
+- 25. das Vereinigte Königreich und
+- 26. Zypern.
 (2) Wird über begründeten Vorschlag eines Drittels der Mitgliedstaaten, des Europäischen Parlaments oder der Kommission durch den Rat mit einer Mehrheit von vier Fünftel seiner Mitglieder festgestellt, dass die eindeutige Gefahr einer schwerwiegenden Verletzung von in Artikel 6 Abs. 1 EU-Vertrag genannten Grundsätzen durch einen Mitgliedstaat besteht (Art. 7 Abs. 1 EU-Vertrag), ist Beschwerden gegen Entscheidungen über Anträge von Asylwerbern aus diesem Herkunftsstaat die aufschiebende Wirkung nicht abzuerkennen.
 (3) Kommt es - nachdem ein Verfahren nach Art. 7 Abs. 1 EU-Vertrag eingeleitet worden ist - zu keiner Feststellung nach Art. 7 Abs. 2 EU-Vertrag oder werden alle in diesem Zusammenhang verhängten Maßnahmen (Art. 7 Abs. 3 EU-Vertrag) aufgehoben (Art. 7 Abs. 4 EU-Vertrag), kann Beschwerden gegen Anträge von Asylwerbern aus diesem Herkunftsstaat die aufschiebende Wirkung wieder aberkannt werden.
 (4) Weitere sichere Herkunftsstaaten sind
@@ -628,9 +632,9 @@ Bis zum Einlangen dieser Mitteilung ist die Frist gemäß § 11 Abs. 5 FPG gehem
 - 4. Liechtenstein;
 - 5. Neuseeland;
 - 6. Norwegen;
-- 7. die Schweiz;
-- 8. Bulgarien und
-- 9. Rumänien.
+- 7. die Schweiz.
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 122/2009)
+- 9. (Anm.: aufgehoben durch BGBl. I Nr. 122/2009)
 (5) Die Bundesregierung ist ermächtigt, mit Verordnung festzulegen, dass
 - 1. Beschwerden von Asylwerbern, die aus einem in Abs. 4 genannten Herkunftsstaat stammen, die aufschiebende Wirkung nicht mehr aberkannt werden kann und
 - 2. andere als in Abs. 4 genannte Staaten als sichere Herkunftsstaaten gelten.
@@ -667,6 +671,14 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
   - a) eine Verhandlung nicht durchgeführt oder fortgesetzt worden ist oder
   - b) das Erkenntnis oder der Beschluss nicht sogleich nach Schluss der mündlichen Verhandlung beschlossen werden kann und jedem die Einsichtnahme in das Erkenntnis oder den Beschluss gewährleistet ist.
 - 3. Den Parteien ist eine schriftliche Ausfertigung des Erkenntnisses oder des Beschlusses zuzustellen.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40112500","since":"2010-01-01"} -->
+
+**Überprüfung der Aufhebung des faktischen Abschiebeschutzes**
+§ 41a. (1) Eine Entscheidung des Bundesasylamtes, mit der der faktische Abschiebeschutz eines Fremden aufgehoben wurde (§ 12a Abs. 2), ist vom Asylgerichtshof unverzüglich einer Überprüfung zu unterziehen. Das Verfahren ist ohne Abhaltung einer mündlichen Verhandlung zu entscheiden. § 40 gilt sinngemäß. § 66 Abs. 2 AVG ist nicht anzuwenden.
+(2) Die Aufhebung des Abschiebeschutzes gemäß § 12a Abs. 2 und eine aufrechte Ausweisung sind mit der Erlassung der Entscheidung gemäß § 12a Abs. 2 durchsetzbar. Mit der Durchführung der die Ausweisung umsetzenden Abschiebung ist bis zum Ablauf des dritten Arbeitstages ab Einlangen der gemäß § 22 Abs. 10 zu übermittelnden Verwaltungsakten bei der zuständigen Gerichtsabteilung des Asylgerichtshofes zuzuwarten. Der Asylgerichtshof hat das Bundesasylamt unverzüglich vom Einlangen der Verwaltungsakten bei der zuständigen Gerichtsabteilung und von der im Rahmen der Überprüfung gemäß Abs. 1 getroffenen Entscheidung über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes zu verständigen.
+(3) Über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes im Rahmen der Überprüfung gemäß Abs. 1 hat der Asylgerichtshof binnen acht Wochen zu entscheiden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40095596","since":"2008-07-01"} -->
