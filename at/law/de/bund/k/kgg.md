@@ -302,7 +302,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (5) Die Abs. 1 bis 4 gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden, die von diesen Körperschaften verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen oder Fonds und für Körperschaften des öffentlichen Rechts.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12117744","since":"1999-07-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40114696","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Abschnitt 7**
 **Verfahren**
@@ -310,7 +310,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 § 34. (1) In Angelegenheiten des Karenzgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter und des Zuschusses zu diesen Leistungen sind die Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) zuständig. Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz, mangels eines solchen nach dem gewöhnlichen Aufenthaltsort oder nach dem letzten Beschäftigungsort der Antragstellerin (des Antragstellers). In den Fällen des § 9 Abs. 2 Z 1 ist die Wiener Gebietskrankenkasse zuständig. Änderungen in der örtlichen Zuständigkeit werden mit dem dem Tag der Meldung der Wohnsitzänderung folgenden Monatsersten wirksam.
 (2) Für den Anspruch auf Zuschuß zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG ist der für die Gewährung dieser Teilzeitbeihilfe zuständige Träger der Krankenversicherung zuständig.
 (3) In Angelegenheiten der Wiedereinstellungsbeihilfe ist die gemäß den §§ 26 und 30 ASVG zuständige Gebietskrankenkasse zuständig.
-(4) Die Gebietskrankenkassen haben die in den Absätzen 1 und 3 genannten Angelegenheiten im übertragenen Wirkungsbereich zu vollziehen.
+(4) Die Gebietskrankenkassen haben die in den Absätzen 1 und 3 genannten Angelegenheiten im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12113758","since":"1997-07-01"} -->
