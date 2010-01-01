@@ -447,11 +447,11 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 <!-- {"label":"§ 46","id":"NOR40114230","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Bedingte Entlassung aus einer Freiheitsstrafe**
-§46. (1) Hat ein Verurteilter die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe oder des nicht bedingt nachgesehenen Teils einer solchen Strafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, sobald unter Berücksichtigung der Wirkung von Maßnahmen gemäß §§50 bis 52 anzunehmen ist, dass der Verurteilte durch die bedingte Entlassung nicht weniger als durch die weitere Verbüßung der Strafe von der Begehung strafbarer Handlungen abgehalten wird.
-(2) Hat ein Verurteilter die Hälfte, aber noch nicht zwei Drittel einer Freiheitsstrafe verbüßt, so ist er trotz Vorliegens der Voraussetzungen nach Abs.1 solange nicht bedingt zu entlassen, als es im Hinblick auf die Schwere der Tat ausnahmsweise des weiteren Vollzuges der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
-(3) Ist die Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden, so beträgt die mindestens zu verbüßende Strafzeit (Abs.1) einen Monat.
-(4) Bei Entscheidungen nach Abs.1 ist auf den Umstand Bedacht zu nehmen, inwieweit durch den bisherigen Vollzug der Strafe, insbesondere auch durch eine während des Vollzugs begonnene freiwillige Behandlung im Sinne von §51 Abs.3, die der Verurteilte in Freiheit fortzusetzen bereit ist, eine Änderung der Verhältnisse, unter denen die Tat begangen wurde, eingetreten ist, oder durch Maßnahmen gemäß §§50 bis 52 erreicht werden kann.
-(5) Verbüßt ein Verurteilter mehrere Freiheitsstrafen, Strafteile oder Strafreste, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach spätestens fünfzehn Jahren ist jedoch in jedem Fall über die bedingte Entlassung zu entscheiden. Wurde auf eine Zusatzstrafe erkannt (§§31, 40), so sind auch bei unterbrochenem Vollzug alle Strafen maßgebend, auf die beim Ausspruch der Zusatzstrafe Bedacht zu nehmen war; wurde der Verurteilte aus einer dieser Strafen bedingt entlassen, so ist die tatsächlich in Haft zugebrachte Zeit maßgebend.
+§ 46. (1) Hat ein Verurteilter die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe oder des nicht bedingt nachgesehenen Teils einer solchen Strafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, sobald unter Berücksichtigung der Wirkung von Maßnahmen gemäß §§ 50 bis 52 anzunehmen ist, dass der Verurteilte durch die bedingte Entlassung nicht weniger als durch die weitere Verbüßung der Strafe von der Begehung strafbarer Handlungen abgehalten wird.
+(2) Hat ein Verurteilter die Hälfte, aber noch nicht zwei Drittel einer Freiheitsstrafe verbüßt, so ist er trotz Vorliegens der Voraussetzungen nach Abs. 1 solange nicht bedingt zu entlassen, als es im Hinblick auf die Schwere der Tat ausnahmsweise des weiteren Vollzuges der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+(3) Ist die Freiheitsstrafe wegen einer vor Vollendung des einundzwanzigsten Lebensjahres begangenen Tat verhängt worden, so beträgt die mindestens zu verbüßende Strafzeit (Abs. 1) einen Monat.
+(4) Bei Entscheidungen nach Abs. 1 ist auf den Umstand Bedacht zu nehmen, inwieweit durch den bisherigen Vollzug der Strafe, insbesondere auch durch eine während des Vollzugs begonnene freiwillige Behandlung im Sinne von § 51 Abs. 3, die der Verurteilte in Freiheit fortzusetzen bereit ist, eine Änderung der Verhältnisse, unter denen die Tat begangen wurde, eingetreten ist, oder durch Maßnahmen gemäß §§ 50 bis 52 erreicht werden kann.
+(5) Verbüßt ein Verurteilter mehrere Freiheitsstrafen, Strafteile oder Strafreste, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach spätestens fünfzehn Jahren ist jedoch in jedem Fall über die bedingte Entlassung zu entscheiden. Wurde auf eine Zusatzstrafe erkannt (§§ 31, 40), so sind auch bei unterbrochenem Vollzug alle Strafen maßgebend, auf die beim Ausspruch der Zusatzstrafe Bedacht zu nehmen war; wurde der Verurteilte aus einer dieser Strafen bedingt entlassen, so ist bei Berechnung des Stichtages (§ 46 Abs. 1 und 2) sowie der noch zu verbüßenden Strafzeit die tatsächlich in Haft zugebrachte Zeit in Abzug zu bringen. Eine frühere Strafe, zu der eine Zusatzstrafe verhängt wurde, hat jedoch außer Betracht zu bleiben, soweit der Verurteilte daraus vor Verbüßung der Hälfte der Strafzeit entlassen wurde.
 (6) Ein zu einer lebenslangen Freiheitsstrafe Verurteilter darf nur bedingt entlassen werden, wenn er mindestens fünfzehn Jahre verbüßt hat und anzunehmen ist, dass er keine weiteren strafbaren Handlungen begehen werde.
 
 ## § 47
@@ -589,14 +589,13 @@ oder nur mit Geldstrafe bedroht ist.
 <!-- {"label":"§ 58","id":"NOR40114231","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Verlängerung der Verjährungsfrist**
-§58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im §57 Abs.2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
+§ 58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im § 57 Abs. 2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
 (2) Begeht der Täter während der Verjährungsfrist neuerlich eine mit Strafe bedrohte Handlung, die auf der gleichen schädlichen Neigung beruht, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (3) In die Verjährungsfrist werden nicht eingerechnet:
-- 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz in der Fassung von 1929 und Abs.4 nichts anderes bestimmen;
-- 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter, der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter wegen der Tat (§§93 Abs.1, 105 Abs.1 StPO), der ersten staatsanwaltlichen Anordnung oder Antragstellung auf Durchführung oder Bewilligung von im
-- 8. Hauptstück der StPO geregelten Ermittlungsmaßnahmen und Beweisaufnahmen zur Aufklärung des gegen den Täter gerichteten Verdachts, der Anordnung der Fahndung oder Festnahme, des Antrags auf Verhängung der Untersuchungshaft oder der Einbringung der Anklage und der rechtskräftigen Beendigung des Verfahrens;
-- 3. die Zeit bis zur Erreichung des 28. Lebensjahres des Opfers einer strafbaren Handlung gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung, wenn das Opfer zur Zeit der Tatbegehung minderjährig war;
-- 4. die Probezeit nach §203 Abs.1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§200 Abs.2 und 3, 201 Abs.1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß §204 Abs.3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§204 Abs.4 StPO).
+- 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz in der Fassung von 1929 und Abs. 4 nichts anderes bestimmen;
+- 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter, der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter wegen der Tat (§§ 93 Abs. 1, 105 Abs. 1 StPO), der ersten staatsanwaltlichen Anordnung oder Antragstellung auf Durchführung oder Bewilligung von im 8. Hauptstück der StPO geregelten Ermittlungsmaßnahmen und Beweisaufnahmen zur Aufklärung des gegen den Täter gerichteten Verdachts, der Anordnung der Fahndung oder Festnahme, des Antrags auf Verhängung der Untersuchungshaft oder der Einbringung der Anklage und der rechtskräftigen Beendigung des Verfahrens;
+- 3. die Zeit bis zur Vollendung des 28. Lebensjahres des Opfers einer strafbaren Handlung gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung, wenn das Opfer zur Zeit der Tatbegehung minderjährig war;
+- 4. die Probezeit nach § 203 Abs. 1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß § 204 Abs. 3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§ 204 Abs. 4 StPO).
 (4) Wird die Tat nur auf Verlangen oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
@@ -1445,13 +1444,14 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 <!-- {"label":"§ 147","id":"NOR40114232","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Schwerer Betrug**
-§147. (1) Wer einen Betrug begeht, indem er zur Täuschung
+§ 147. (1) Wer einen Betrug begeht, indem er zur Täuschung
 - 1. eine falsche oder verfälschte Urkunde, ein falsches, verfälschtes oder entfremdetes unbares Zahlungsmittel, falsche oder verfälschte Daten, ein anderes solches Beweismittel oder ein unrichtiges Meßgerät benützt,
 - 2. ein zur Bezeichnung der Grenze oder des Wasserstands bestimmtes Zeichen unrichtig setzt, verrückt, beseitigt oder unkenntlich macht oder
 - 3. sich fälschlich für einen Beamten ausgibt,
 ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer einen Betrug mit einem 3000Euro übersteigenden Schaden begeht.
-(3) Wer durch die Tat einen 50000Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(1a) Ebenso ist zu bestrafen, wer einen Betrug mit mehr als geringem Schaden begeht, indem er über die Anwendung eines verbotenen Wirkstoffs oder einer verbotenen Methode nach der Anlage der Anti-Doping-Konvention, BGBl. Nr. 451/1991, zu Zwecken des Dopings im Sport täuscht.
+(2) Ebenso ist zu bestrafen, wer einen Betrug mit einem 3 000 Euro übersteigenden Schaden begeht.
+(3) Wer durch die Tat einen 50 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR12029692","since":"1975-01-01"} -->
@@ -2932,8 +2932,8 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 <!-- {"label":"§ 293","id":"NOR40114233","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Fälschung eines Beweismittels**
-§293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, wenn die Tat nicht nach den §§223, 224, 225 oder 230 mit Strafe bedroht ist.
-(2) Ebenso ist zu bestrafen, wer ein falsches oder verfälschtes Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren gebraucht.
+§ 293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, wenn die Tat nicht nach den §§ 223, 224, 225 oder 230 mit Strafe bedroht ist.
+(2) Ebenso ist zu bestrafen, wer ein falsches oder verfälschtes Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung gebraucht.
 
 ## § 294
 <!-- {"label":"§ 294","id":"NOR12029843","since":"1975-01-01"} -->
