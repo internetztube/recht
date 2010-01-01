@@ -300,7 +300,7 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 <!-- {"label":"§ 13a","id":"NOR40114435","since":"2010-01-01"} -->
 
 **Rechtsmittelverfahren**
-§ 13a. Bescheide der Österreichischen Ärztekammer in den Angelegenheiten der §§ 9, 10, 11, 12, 12a und 13 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Anerkennung der Ausbildungseinrichtung beabsichtigt ist, angefochten werden.
+§ 13a. Bescheide der Österreichischen Ärztekammer in den Angelegenheiten der §§ 9, 10, 11 und 13 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Anerkennung der Ausbildungseinrichtung beabsichtigt ist, angefochten werden.
 
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR40114436","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
