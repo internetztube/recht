@@ -99,7 +99,7 @@ language_status: "official"
 (5) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe durch das Verwenden von Daten, die von ausländischen Sicherheitsbehörden und Sicherheitsorganisationen in gemeinsam geführten Informationssammlungen verarbeitet werden, unmittelbar in Anspruch zu nehmen. Besondere Bestimmungen in völkerrechtlichen Verträgen bleiben davon unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40093363","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40113849","since":"2010-01-01","amended_by":"BGBl. I Nr. 132/2009"} -->
 
 **3. Abschnitt**
 **Gemeinsame Bestimmungen**
@@ -109,7 +109,7 @@ language_status: "official"
 - 1. hiedurch die öffentliche Ordnung oder andere wesentliche Interessen der Republik Österreich verletzt werden oder
 - 2. überwiegende schutzwürdige Interessen des Betroffenen oder Dritter verletzt werden, insbesondere jene Rechte, die im internationalen Pakt über bürgerliche und politische Rechte (BGBl. Nr. 591/1978) gewährt werden oder
 - 3. die ersuchende Sicherheitsbehörde oder -organisation nicht für den gebotenen Schutz des Privatlebens (Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, und § 1 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999) des Betroffenen Sorge tragen oder ausdrückliche datenschutzrechtliche Auflagen der ersuchten Behörde mißachten werde,
-hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterbleiben. Für Mitgliedstaaten des Schengener Durchführungsübereinkommens oder des Europol-Übereinkommens sowie bei internationalen Fahndungen über richterlichen Auftrag kommen für eine solche Annahme nur bestimmte Tatsachen des Einzelfalls in Betracht.
+hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterbleiben. Für im Anwendungsbereich des EU-Polizeikooperationsgesetzes (EU-PolKG) befindliche Staaten (Art. 24 Abs. 1 und 38 EUV) sowie bei internationalen Fahndungen über richterlichen Auftrag kommen für eine solche Annahme nur bestimmte Tatsachen des Einzelfalls in Betracht.
 (3) Die Übermittlung personenbezogener Daten an Sicherheitsorganisationen oder ausländische Sicherheitsbehörden ist nur zulässig, wenn ihnen auferlegt ist,
 - 1. die übermittelten Daten ohne Zustimmung der übermittelnden Behörde zu keinen anderen als den der Übermittlung zugrundeliegenden Zwecken zu verwenden,
 - 2. die übermittelten Daten zu löschen, sobald
@@ -117,6 +117,7 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
   - b) die übermittelnde Sicherheitsbehörde mitteilt, daß die übermittelten Daten rechtswidrig ermittelt oder übermittelt worden sind, oder
   - c) die Daten nicht mehr zur Erfüllung der für die Übermittlung maßgeblichen behördlichen Aufgabe benötigt werden, es sei denn, daß eine ausdrückliche Ermächtigung besteht, die übermittelten Daten zu anderen Zwecken zu verwenden, und
 - 3. im Falle eines Ersuchens einer Sicherheitsbehörde Auskunft über jegliche Verwendung zu geben; eine nachgeordnete Sicherheitsbehörde hat ein solches Ersuchen im Wege des Bundesministers für Inneres zu übermitteln.
+(4) Soweit die Zulässigkeit der Übermittlung von Daten von der Zustimmung oder Genehmigung eines Gerichtes oder einer Staatsanwaltschaft abhängig ist, hat die Amtshilfe leistende Sicherheitsbehörde vor der Übermittlung der Daten die Zustimmung oder Genehmigung einzuholen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12066127","since":"1997-10-01"} -->
