@@ -1570,7 +1570,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 - 1. aus dem Versicherungsfall des Alters die Alterspension;
 - 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§123);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenpensionen (§126),
+  - a) die Hinterbliebenenpensionen (§§126, 128),
   - b) die Abfindung (§139a).
 (2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§150a); er kann Maßnahmen der Gesundheitsvorsorge (§161) treffen.
 
@@ -2047,7 +2047,7 @@ für 2010: 2 074,40 €)
 <!-- {"label":"§ 126","id":"NOR40120842","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Hinterbliebenenpensionen**
-§ 126. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 111) und die besonderen Voraussetzungen gemäß den §§ 127 und 129 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
+§ 126. Als Hinterbliebenenpensionen werden Witwenpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 111) und die besonderen Voraussetzungen gemäß den §§ 127 und 129 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40006175","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -3699,13 +3699,13 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
 (2) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 4 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
 - 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
-- 2. Name (Familienname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 2. Name (Familien- oder Nachname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
 - 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten;
 - 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen.
 Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a oder 1b zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a oder 1b ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
-(2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln. Weiters hat der Versicherungsträger unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes jene Fälle zu übermitteln, in denen die Beitragsgrundlage nach § 23 Abs. 4e länger als drei Beitragsjahre zur Anwendung gelangt.
+(2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familien- oder Nachname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln. Weiters hat der Versicherungsträger unter Angabe des Namens (Familien- oder Nachname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes jene Fälle zu übermitteln, in denen die Beitragsgrundlage nach § 23 Abs. 4e länger als drei Beitragsjahre zur Anwendung gelangt.
 (3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 und 2a genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
@@ -3714,7 +3714,7 @@ Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkü
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 217a. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
-Name (Familienname und Vorname), Versicherungsnummer und Anschrift
+Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 - 1. der Person, für die Anspruch auf Familienbeihilfe nach § 2 Abs. 1 lit. b, c und f sowie nach § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967 besteht, und
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
@@ -3723,13 +3723,13 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 ## § 217b
 <!-- {"label":"§ 217b","id":"NOR40120850","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
-**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
+**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension und der Pension nach § 128**
 § 217b. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs. 3 dem Versicherungsträger auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
-- 1. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) der Witwe (des Witwers) in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
+- 1. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) der Witwe (des Witwers) oder des/der hinterbliebenen eingetragenen Partners/Partnerin in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
 - 2. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) des (der) Verstorbenen in den letzten vier Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
-(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension nach diesem Bundesgesetz verwendet werden.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-(4) Jene Stellen, die zur Durchführung der im § 136 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 171.
+(4) Jene Stellen, die zur Durchführung der im § 136 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen als Versicherungsträger im Sinne des § 171.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR40080826","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
