@@ -141,7 +141,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - b) im Lehrberuf
     - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
     - bb) an der Akademie der bildenden Künste oder
-    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule oder
+    - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder
     - dd) an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien
 zurückgelegt worden ist;
 - 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 (WG 2001), BGBl. I Nr. 146, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
@@ -169,12 +169,11 @@ bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grun
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Beamte der Verwendungsgruppe L 2a 2 oder L 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist,
   - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten in einer der Verwendungsgruppen A 1, A, L PH, L 1,
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie oder einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Beamten in einer der Verwendungsgruppen A 1, A, L PH, L 1,
 M BO 1, M ZO 1, H 1, PT 1 oder PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitätsassistenten Ernennungserfordernis gewesen ist;
-- 9. die Zeit eines abgeschlossenen Studiums an einer Fachhochschule
-(Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Beamten in der Verwendungsgruppe A1 Ernennungserfordernis gewesen ist, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums.
+- 9. (Anm.: aufgehoben durch BGBl. I Nr. 153/2009)
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
-- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, anzuwenden ist, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
+- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, oder das Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993 anzuwenden sind, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
 - 2. bei Diplomstudien gemäß § 54 Abs. 2 des Universitätsgesetzes 2002, die in der Anlage 1 des Universitäts-Studiengesetzes (UniStG), BGBl. I Nr. 48/1997, für die betreffende Studienrichtung vorgesehene Studiendauer;
 - 3. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG) und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer;
 - 4. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer;
@@ -188,7 +187,7 @@ ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zum Hö
 für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2c) Hat der Beamte nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
 (2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
-(2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
+(2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 7 und 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann
 zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist, oder
@@ -219,7 +218,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (11) Vollendet ein Beamter der Verwendungsgruppe A 1 oder einer anderen Verwendungsgruppe, für das eine der Verwendung entsprechende abgeschlossene Hochschulbildung Ernennungserfordernis ist,
 - 1. das Studium, mit dem er dieses Erfordernis erfüllt, oder
 - 2. das Doktoratsstudium zu einem solchen Studium
-erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder 9 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
+erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungsstichtag mit Wirkung vom Tag des Abschlusses des betreffenden Studiums insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 8 oder der Abs. 2a bis 2e, 6 oder 7 ein günstigerer Vorrückungsstichtag ergeben hätte, wenn dieses Studium bereits am Beginn des Dienstverhältnisses abgeschlossen gewesen wäre.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40093407","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -3074,12 +3073,13 @@ gebührt eine monatliche Vergütung.
 (3) Die freiwillige Meldung darf nicht an Bedingungen und Vorbehalte gebunden werden. Sie bedarf der Annahme. Dabei sind auch die Eignung der Militärperson zur Teilnahme an Auslandseinsätzen und der militärische Bedarf zu prüfen.
 (4) Die Auslandseinsatzbereitschaft kann durch freiwillige schriftliche Meldung auf ein weiteres Jahr oder das Vielfache eines Jahres verlängert werden. Abs.3 ist anzuwenden. Die Meldung der Weiterverpflichtung gilt als angenommen, wenn sie nicht binnen vier Wochen abgelehnt wird.
 (5) Die Vergütung beträgt in den Verwendungsgruppen
-- 1. M BO 1, M BO 2, M BUO 1 und M BUO 2 116,5€,
-- 2. M ZO 1, M ZO 2, M ZUO 1, M ZUO 2 und M ZCh 232,9€.
+- 1. M BO 1, M BO 2, M BUO 1 und M BUO 2 117,5€,
+- 2. M ZO 1, M ZO 2, M ZUO 1, M ZUO 2 und M ZCh 235,0€.
 (6) Die Vergütung ist am Ende der jeweiligen Auslandseinsatzbereitschaft auszuzahlen. Tritt während der Auslandseinsatzbereitschaft eine Änderung in der Höhe der Vergütung ein, so wird diese mit dem folgenden Monatsersten wirksam. Besteht der Anspruch auf die Vergütung nicht für einen vollen Kalendermonat, so ist der verhältnismäßige Teil abzuziehen.
 (7) Die Vergütung ist einzustellen für die Dauer
-- 1. des Bezuges der Auslandszulage gemäß Auslandszulagen- und -hilfeleistungsgesetz (AZHG), BGBl.I Nr.66/1999, oder
-- 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit (ausgenommen auf Grund eines Dienstunfalls).
+- 1. des Bezuges der Auslandszulage gemäß §1 Abs.1 Z1 des Auslandszulagen- und –hilfeleistungsgesetzes (AZHG), BGBl.I Nr.66/1999, oder
+- 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit, sofern diese nicht auf einen Dienstunfall zurück zu führen ist, oder
+- 3. des Entfalls der Bezüge.
 (8) Die Auslandseinsatzbereitschaft endet vorzeitig, wenn
 - 1. die Teilnahme an einem Auslandseinsatz von der zu entsendenden Militärperson abgelehnt wird oder
 - 2. die mangelnde Eignung der Militärperson zur Teilnahme an Auslandseinsätzen festgestellt wird oder
@@ -5493,25 +5493,7 @@ Die Aufhebung des §53 tritt mit 1.März 2002 in Kraft. §121 Abs.8 tritt mit Ab
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1.Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß §48 Abs.1 des Gehaltsgesetzes1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs.3.
 (2) Einem Universitäts(Hochschul)assistenten, der vor dem 1.Jänner 1978 im Bezug einer Verwendungszulage gemäß §30a Abs.1 Z2 des Gehaltsgesetzes1956 im Zusammenhang mit §48 Abs.8 des Gehaltsgesetzes1956 in der bis zum 31.Dezember 1977 geltenden Fassung stand, gebührt ab 1.Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs.1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß §48 Abs.2 des Gehaltsgesetzes1956 und der ihm vor dem 1.Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1.Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs.3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
-| Gehaltsstufe | Gehalt Euro |
-| 2 | 2 014,5 |
-| 3 | 2 014,5 |
-| 4 | 2 014,5 |
-| 5 | 2 014,5 |
-| 6 | 2 153,6 |
-| 7 | 2 428,5 |
-| 8 | 2 566,3 |
-| 9 | 2 703,7 |
-| 10 | 2 840,7 |
-| 11 | 2 978,5 |
-| 12 | 3 115,7 |
-| 13 | 3 253,2 |
-| 14 | 3 390,6 |
-| 15 | 3 527,8 |
-| 16 | 3 588,2 |
-| 17 | 3 647,5 |
-| 18 1. und 2. Jahr | 706,9 |
-| 18 ab 3. Jahr | 766,7 |
+/Dokumente/Bundesnormen/NOR40115438/image001.png
 (4) Abs.3 in der Fassung des Bundesgesetzes BGBl. Nr.873/1992 tritt mit 1.Jänner 1993 in Kraft.
 (5) Abs.3 in der Fassung des Bundesgesetzes BGBl. Nr.16/1994 tritt mit 1.Jänner 1994 in Kraft.
 (6) Abs.3 in der Fassung des Bundesgesetzes BGBl. Nr.43/1995 tritt mit 1.Jänner 1995 in Kraft.
