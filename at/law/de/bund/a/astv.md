@@ -734,14 +734,17 @@ language_status: "official"
 (5) In Arbeitsstätten mit besonderen Unfallgefahren sind Einrichtungen für den Transport von Verletzten in ausreichender Zahl bereitzustellen. Die Aufbewahrungsorte müssen leicht zugänglich und gekennzeichnet sein.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12115162","since":"1999-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40109329","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
 
 **Erst-Helfer/innen**
-§ 40. (1) Werden in einer Arbeitsstätte regelmäßig gleichzeitig mindestens fünf Arbeitnehmer/innen beschäftigt, ist dafür zu sorgen, daß mindestens folgende Personenzahl nachweislich für die Erste Hilfe Leistung ausgebildet ist (Erst-Helfer/innen):
-- 1. bei fünf bis 19 Arbeitnehmer/innen: eine Person; bei 20 bis 29 Arbeitnehmer/innen: zwei Personen; für je weitere zehn Arbeitnehmer/innen: eine zusätzliche Person;
-- 2. abweichend von Z 1 in Büros oder in Arbeitsstätten, in denen die Unfallgefahren mit Büros vergleichbar sind: bei fünf bis 29 Arbeitnehmer/innen: eine Person; bei 30 bis 49 Arbeitnehmer/innen: zwei Personen; für je weitere 20 Arbeitnehmer/innen: eine zusätzliche Person.
-(2) Bei der Ausbildung nach Abs. 1 muß es sich um eine mindestens 16stündige Ausbildung nach den vom Roten Kreuz ausgearbeiteten Lehrplänen, oder um eine andere, zumindest gleichwertige Ausbildung, wie die des Präsenz- oder Ausbildungsdienstes beim Bundesheer oder des Grundlehrganges für Zivildienstleistende, handeln. Die Ausbildung ist spätestens nach zehn Jahren zu wiederholen. In Abständen von höchstens fünf Jahren sind Übungen in Erster Hilfe abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der Ersten-Hilfe-Leistung zu berücksichtigen sind.
-(3) Durch organisatorische Maßnahmen ist sicherzustellen, daß während der betriebsüblichen Arbeitszeit eine im Hinblick auf die Anzahl der anwesenden Arbeitnehmer/innen ausreichende Anzahl an Erst-Helfer/innen anwesend ist.
+§ 40. (1) Es ist dafür zu sorgen, dass mindestens folgende Personenzahl nachweislich für die Erste Hilfe Leistung ausgebildet ist (Erst-Helfer/innen):
+- 1. Bei bis zu 19 regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen eine Person; bei 20 bis 29 regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen zwei Personen; bei je 10 weiteren regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen eine zusätzliche Person;
+- 2. abweichend von Z 1 in Büros oder in Arbeitsstätten, in denen die Unfallgefahren mit Büros vergleichbar sind: Bei bis zu 29 regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen eine Person; bei 30 bis 49 regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen zwei Personen; bei je 20 weiteren regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen eine zusätzliche Person.
+(2) Für die Ausbildung nach Abs. 1 gilt Folgendes:
+- 1. In Arbeitsstätten mit mindestens fünf regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen muss es sich bei der Ausbildung nach Abs. 1 um eine mindestens 16stündige Ausbildung nach den vom Österreichischen Roten Kreuz ausgearbeiteten Lehrplänen, oder eine andere, zumindest gleichwertige Ausbildung, wie die des Präsenz- oder Ausbildungsdienstes beim Bundesheer, handeln.
+- 2. In Arbeitsstätten mit weniger als fünf regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen ist es bis 1.1.2015 ausreichend, wenn der/die Erst-Helfer/in nach dem 1.1.1998 eine mindestens sechsstündige Unterweisung in lebensrettenden Sofortmaßnahmen (im Sinne des § 6 der Führerscheingesetz-Durchführungsverordnung, BGBl. II Nr. 320/1997) absolviert hat. Ab 1.1.2015 muss der/die Erst-Helfer/in eine ErsteHilfe-Auffrischung nach Abs. 3 absolvieren.
+(3) Es ist dafür zu sorgen, dass Erst-Helfer/innen in Abständen von höchstens vier Jahren eine mindestens achtstündige Erste-Hilfe-Auffrischung absolvieren. Diese kann auch geteilt werden, sodass in Abständen von höchstens zwei Jahren eine mindestens vierstündige ErsteHilfe-Auffrischung erfolgt. Die Erste-Hilfe-Auffrischung kann auch durch den/die Arbeitsmediziner/in ohne Einrechnung in die Präventionszeit durchgeführt werden.
+(4) Durch organisatorische Maßnahmen ist sicherzustellen, dass während der betriebsüblichen Arbeitszeit eine im Hinblick auf die Anzahl der anwesenden Arbeitnehmer/innen ausreichende Anzahl an ErstHelfer/innen anwesend ist. Erst-Helfer/in kann auch der/die Arbeitgeber/in selbst sein.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12115163","since":"1999-01-01"} -->
@@ -821,6 +824,15 @@ language_status: "official"
 - 1. der/die Arbeitgeber/in auf Grund landesgesetzlicher Vorschriften eine Betriebsfeuerwehr eingerichtet hat oder
 - 2. in der Arbeitsstätte eine freiwillige Betriebsfeuerwehr nach den Richtlinien der Feuerwehrverbände eingerichtet ist.
 (7) Abs. 4 erster Satz gilt nicht für Mitglieder und Ersatzmitglieder von Brandschutzgruppen, die bei Inkrafttreten dieser Verordnung bereits bestellt waren.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40109331","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
+
+§ 44a. (1) Wenn weder aufgrund landesgesetzlicher Vorschriften ein/e Brandschutzbeauftragte/r bestellt oder eine Betriebsfeuerwehr eingerichtet ist, noch eine freiwillige Betriebsfeuerwehr nach den Richtlinien der Landesfeuerwehrverbände eingerichtet ist, noch ein/e Brandschutzbeauftragte/r, ein/e Brandschutzwart/in oder eine Brandschutzgruppe nach dieser Verordnung vorgeschrieben ist, ist dafür zu sorgen, dass die gemäß § 25 Abs. 4 ASchG benannten Personen mit der Handhabung der Mittel der ersten Löschhilfe vertraut und in der Lage sind, folgende Veranlassungen treffen zu können:
+- 1. Im Brandfall erforderlichenfalls die Feuerwehr zu alarmieren,
+- 2. im Fall von Alarm nach Anweisung des Arbeitgebers/ der Arbeitgeberin zu kontrollieren, ob alle Arbeitnehmer/innen die Arbeitsstätte verlassen haben,
+- 3. die Mittel der ersten Löschhilfe im Brandfall anzuwenden, soweit dies zur Sicherung der Flucht von Arbeitnehmer/innen unbedingt notwendig ist.
+(2) Die Bestellung von Personen, die für Brandbekämpfung und Evakuierung der Arbeitnehmer/innen zuständig sind, befreit die Arbeitgeber/innen nicht von ihrer Verantwortung nach § 25 Abs. 1 bis 3 ASchG.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12115167","since":"1999-01-01"} -->
