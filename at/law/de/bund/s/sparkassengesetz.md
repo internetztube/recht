@@ -367,11 +367,12 @@ language_status: "official"
 (5) Der Vorstand jeder Privatstiftung hat die Verschmelzung zur Eintragung in das Firmenbuch des Sitzes seiner Privatstiftung anzumelden. Mit der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Privatstiftung geht das Vermögen der übertragenden Privatstiftung einschließlich der Schulden auf die übernehmende Privatstiftung über und erlischt die übertragende Privatstiftung. Für den Gläubigerschutz ist § 226 des Aktiengesetzes 1965 in der jeweils geltenden Fassung sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40020787","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40115451","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **Aufsichtsbehörden**
-§28. (1) Die Sparkassenaufsicht wird von der FMA, die im Finanzmarktaufsichtsgesetz - FMAG, BGBl.I Nr.97/2001 Art.I, geregelt ist, ausgeübt.
+§ 28. (1) Die Sparkassenaufsicht wird von der FMA, die im Finanzmarktaufsichtsgesetz FMAG, BGBl. I Nr. 97/2001 Art. I, geregelt ist, ausgeübt.
 (2) Die FMA kann von den Organen der Sparkasse Auskünfte über alle Angelegenheiten der Sparkasse fordern sowie in die Bücher, Schriftstücke und Datenträger der Sparkasse Einsicht nehmen.
+(3) Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass das Vorlegen, die Anzeigen, die Bekanntgabe sowie die Übermittlungen gemäß § 2 Abs. 1, § 5 Abs. 1 und 7, § 12 Abs. 5, § 13 Abs. 4, § 16 Abs. 10, § 18 Abs. 1, § 22 Abs. 4, § 26 Abs. 2, § 27a Abs. 3 und 6, § 39 Abs. 2 sowie § 11 SpG-Prüfungsordnung ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020788","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -439,12 +440,13 @@ language_status: "official"
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40094689","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 44","id":"NOR40115453","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **Übergangsbestimmungen**
-§44. (1) Die bei In-Kraft-Treten dieses Bundesgesetzes vom Landeshauptmann bestellten Staatskommissäre (Stellvertreter) bei Sparkassen gelten als vom Bundesminister für Finanzen im Sinne des ersten Satzes des §29 Abs.1 bestellt.
-(2) Stellvertreter von Staatskommissären gemäß §29 Abs.1, die bei Sparkassen bestellt sind, deren Bilanzsumme zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl.I Nr.108/2007 eine MilliardeEuro nicht übersteigt, sind zum 31.Dezember 2010 von ihrer Funktion abzuberufen, wenn die Bilanzsumme der betreffenden Sparkasse im Vermögens-, Erfolgs- und Risikoausweis gemäß §74 Abs.1 zum 30.September 2010 eine MilliardeEuro nicht übersteigt. Endet die bescheidmäßig festgesetzte Funktionsperiode eines Stellvertreters vor diesem Zeitpunkt, so verlängert sich die Funktionsperiode bis zum 31.Dezember 2010.
-(3) §17 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.108/2007 ist auf Vorsitzende eines Sparkassenrates, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl.I Nr.108/2007 diese Funktion ausüben, bis zum Ablauf ihrer Funktionsperiode, längstens jedoch bis zum Ablauf des 31.Dezember 2010, nicht anzuwenden.
+§ 44. (1) Die bei In-Kraft-Treten dieses Bundesgesetzes vom Landeshauptmann bestellten Staatskommissäre (Stellvertreter) bei Sparkassen gelten als vom Bundesminister für Finanzen im Sinne des ersten Satzes des § 29 Abs. 1 bestellt.
+(2) Stellvertreter von Staatskommissären gemäß § 29 Abs. 1, die bei Sparkassen bestellt sind, deren Bilanzsumme zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 108/2007 eine Milliarde Euro nicht übersteigt, sind zum 31. Dezember 2010 von ihrer Funktion abzuberufen, wenn die Bilanzsumme der betreffenden Sparkasse im Vermögens-, Erfolgs- und Risikoausweis gemäß § 74 Abs. 1 zum 30. September 2010 eine Milliarde Euro nicht übersteigt. Endet die bescheidmäßig festgesetzte Funktionsperiode eines Stellvertreters vor diesem Zeitpunkt, so verlängert sich die Funktionsperiode bis zum 31. Dezember 2010.
+(3) § 17 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 ist auf Vorsitzende eines Sparkassenrates, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 108/2007 diese Funktion ausüben, bis zum Ablauf ihrer Funktionsperiode, längstens jedoch bis zum Ablauf des 31. Dezember 2010, nicht anzuwenden.
+(4) Die Übermittlungspflichten gemäß § 28 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 können bis zum 30. Juni 2010 auch gemäß Sparkassengesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 rechtsgültig erfüllt werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12047038","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
