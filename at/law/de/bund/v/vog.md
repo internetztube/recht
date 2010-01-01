@@ -270,10 +270,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 15. Der aus diesem Bundesgesetz erwachsende Aufwand einschließlich des Verwaltungsaufwandes ist aus Bundesmitteln zu bestreiten.
 
 ## Art. 2 § 15a
-<!-- {"label":"Art. 2 § 15a","id":"NOR12096412","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+<!-- {"label":"Art. 2 § 15a","id":"NOR40112834","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Verweisungen auf andere Bundesgesetze**
-§ 15a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 15a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Folgende für Ehegatten sowie Witwen/Witwer maßgebende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partner sowie hinterbliebene eingetragene Partner nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: §§ 1 und 3 bis 5.
 
 ## Art. 2 § 15b
 <!-- {"label":"Art. 2 § 15b","id":"NOR40065015","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
