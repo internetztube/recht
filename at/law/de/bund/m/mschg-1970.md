@@ -161,11 +161,11 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 § 19. Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Zahlung einer Erneuerungsgebühr immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059553","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 20","id":"NOR40113519","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§20. (1) Jede Markenanmeldung ist auf Gesetzmäßigkeit zu prüfen.
-(2) Ergibt diese Prüfung, dass gegen die Zulässigkeit der Registrierung der Marke Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Registrierung festgestellt, so ist die Markenanmeldung mit Beschluss abzuweisen. Besteht kein Registrierungshindernis, so ist die Marke nach der Prüfung auf Ähnlichkeit (§21) und nach der Einzahlung der vorgeschriebenen Gebühren zu registrieren.
-(3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß §4 Abs.1 Z3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluß festzustellen, daß das angemeldete Zeichen nur unter den Voraussetzungen des §4 Abs.2 registrierbar ist; ein solcher Beschluß kann mit Beschwerde (§36) angefochten werden.
+§ 20. (1) Jede Markenanmeldung ist auf Gesetzmäßigkeit zu prüfen.
+(2) Ergibt diese Prüfung, dass gegen die Zulässigkeit der Registrierung der Marke Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Registrierung festgestellt, so ist die Markenanmeldung mit Beschluss abzuweisen.
+(3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß § 4 Abs. 1 Z 3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluß festzustellen, daß das angemeldete Zeichen nur unter den Voraussetzungen des § 4 Abs. 2 registrierbar ist; ein solcher Beschluß kann mit Beschwerde (§ 36) angefochten werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12041070","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -179,12 +179,11 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 § 21a. International registrierte Marken (§ 2 Abs. 2), für die Schutz in Österreich beansprucht wird, sind, sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, innerhalb der für die Mitteilung der Schutzverweigerung offenstehenden Frist auf Ähnlichkeit zu prüfen. § 21 ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40059554","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40113520","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§22. (1) Auf Antrag hat das Patentamt im Rahmen seiner Teilrechtsfähigkeit (§58a Abs.1 des Patentgesetzes1970, BGBl. Nr.259) jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt §21 Abs.2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfaßt diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Gemeinschaftsmarken und angemeldete Gemeinschaftsmarken.
-(2) Auf Antrag können Auskünfte gemäß Abs.1 einmalig oder laufend, und zwar für jedes halbe Jahr, für jedes Jahr oder für alle zwei Jahre beantragt werden. Laufende Mitteilungen werden jeweils im Jänner, halbjährlich auch im Juli versendet.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.149/2004)
-(4) (Anm.: aufgehoben durch BGBl.I Nr.149/2004)
+§ 22. (1) Auf Antrag hat das Patentamt im Rahmen seiner Teilrechtsfähigkeit (§ 58a Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259) jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt § 21 Abs. 2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfaßt diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Gemeinschaftsmarken und angemeldete Gemeinschaftsmarken.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 126/2009)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 149/2004)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12028543","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -325,9 +324,9 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (4) Die Beschlüsse der nach Abs. 3 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12028558","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 36","id":"NOR40113522","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§36. Die Beschlüsse der Rechtsabteilung können durch Beschwerde angefochten werden. Gegen die Entscheidung der Beschwerdeabteilung ist kein ordentliches Rechtsmittel zulässig.
+§ 36. Die Beschlüsse der Rechtsabteilung können durch Beschwerde angefochten werden. Der Partei, die sich durch eine Endentscheidung der Rechtsmittelabteilung beschwert erachtet, steht die Beschwerde an den Obersten Patent- und Markensenat offen. §§ 145a und 145b Patentgesetz 1970 sind sinngemäß anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12041086","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -725,6 +724,12 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (2) Für Anmeldungen, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, und für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden und als Anmeldungen zu behandeln sind, sind § 18 Abs. 1 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Schutzdauergebühren und Druckkostenbeiträge, zu deren Zahlung vor dem In-Kraft-Treten des genannten Bundesgesetzes aufgefordert wurde, sind § 18 Abs. 2 und 3 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung anzuwenden.
 (3) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, sind § 18 Abs. 4, § 22 Abs. 3 und 4, § 24 Abs. 3, § 28 Abs. 4, § 40 Abs. 1 und 2 erster Satz, § 68 Abs. 2 und 5 und § 69b Abs. 2 Z 1 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, sind § 132 Abs. 1 und 3 des Patentgesetzes 1970 und § 42 Abs. 1 letzter Halbsatz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (4) Für Marken, deren Schutzdauer vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 endet, sind § 19 Abs. 2 und 3 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Marken, deren Schutzdauer nach dem In-Kraft-Treten des genannten Bundesgesetzes endet, für die aber bereits vor dem In-Kraft-Treten des genannten Bundesgesetzes die Erneuerungsgebühr ordnungsgemäß gezahlt wird.
+
+## § 77b
+<!-- {"label":"§ 77b","id":"NOR40113529","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+
+§77b. (1) (Anm.: Tritt mit 1.7.2010 in Kraft.)
+(2) Auf bis zum 1. Jänner 2010 bei der Beschwerdeabteilung anhängige Beschwerden ist §36 in der bis zum 31. Dezember 2009 geltenden Fassung weiterhin anzuwenden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12041131","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
