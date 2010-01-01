@@ -68,19 +68,19 @@ language_status: "official"
 (2) In diesen Fällen darf bei Reisepässen mit einer Gültigkeitsdauer von nicht mehr als sechs Monaten die Beschriftung der maschinenlesbaren Zone entfallen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40076267","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40113334","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Dienstpässe**
 § 5. (1) Dienstpässe sind auszustellen für
 - 1. Mitglieder des Nationalrates, des Bundesrates und der Landtage,
 - 2. Mitglieder der Landesregierungen,
 - 3. Beamte und Vertragsbedienstete des Bundes und der Länder, wenn das für ihre Dienstrechtsangelegenheiten zuständige oberste Verwaltungsorgan bestätigt, daß die Ausstellung eines Dienstpasses aus dienstlichen Gründen geboten ist,
-- 4. Beamte, Vertragsbedienstete und andere Personen, die zur Besorgung von Angelegenheiten des Bundes, der Länder oder sonstiger öffentlich-rechtlicher Körperschaften bei österreichischen Berufsvertretungsbehörden in dienstlicher Verwendung stehen, sowie deren Ehegatten und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben, und
-- 5. die für die Republik Österreich tätigen Honorarkonsuln sowie deren Ehegatten und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben und keine Erwerbstätigkeit ausüben.
+- 4. Beamte, Vertragsbedienstete und andere Personen, die zur Besorgung von Angelegenheiten des Bundes, der Länder oder sonstiger öffentlich-rechtlicher Körperschaften bei österreichischen Berufsvertretungsbehörden in dienstlicher Verwendung stehen, sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben, und
+- 5. die für die Republik Österreich tätigen Honorarkonsuln sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben und keine Erwerbstätigkeit ausüben.
 (2) Für andere Personen sind Dienstpässe auszustellen, wenn sie zur Besorgung von Angelegenheiten des Bundes, der Länder oder sonstiger öffentlich-rechtlicher Körperschaften in das Ausland reisen und der nach dem Reisezweck zuständige Bundesminister, oder wenn die Reise in Angelegenheiten eines Landes unternommen wird, die Landesregierung bestätigt, daß die Ausstellung eines Dienstpasses geboten ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40076268","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40113335","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Diplomatenpässe**
 § 6. (1) Diplomatenpässe sind auszustellen für
@@ -90,8 +90,8 @@ language_status: "official"
 - 4. die Präsidenten und die Vizepräsidenten der Höchstgerichte,
 - 5. den Präsidenten des Rechnungshofes,
 - 6. die Mitglieder der Volksanwaltschaft,
-- 7. die Beamten des höheren auswärtigen Dienstes sowie deren Ehegatten und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben und
-- 8. Vertragsbedienstete des höheren auswärtigen Dienstes nach erfolgreich abgelegter Dienstprüfung sowie deren Ehegatten und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben.
+- 7. die Beamten des höheren auswärtigen Dienstes sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben und
+- 8. Vertragsbedienstete des höheren auswärtigen Dienstes nach erfolgreich abgelegter Dienstprüfung sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben.
 (2) Für andere Personen sind Diplomatenpässe auszustellen, wenn die Ausstellung eines solchen Passes den internationalen Gepflogenheiten entspricht.
 
 ## § 7
@@ -239,11 +239,12 @@ language_status: "official"
 (6) Die Bundesrechenzentrum GmbH hat bei der Führung von Datenanwendungen gemäß § 22a und § 22b gegen Entgelt mitzuwirken.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40105907","since":"2009-06-15","amended_by":"BGBl. I Nr. 48/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40113336","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Entscheidungspflicht**
 § 17. (1) Die Behörden haben über Anträge auf Ausstellung, Erweiterung des Geltungsbereiches und Änderung von gewöhnlichen Reisepässen binnen drei Monaten zu entscheiden, widrigenfalls gilt § 73 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51.
 (2) Bedient sich die Passbehörde bei der Einbringung der Daten in einen gewöhnlichen Reisepass eines Dienstleisters (§ 3 Abs. 6 und 7), kann der Antragssteller erklären, dass er eine beschleunigte Zustellung des Dokuments wünscht (Expresspass). Weiters kann der Antragssteller eine darüber hinaus beschleunigte Zustellung durch besondere Zustelldienste verlangen (Ein-Tages-Expresspass), sobald der Bundesminister für Inneres den Dienstleister dazu durch Verordnung ermächtigt. In diesen Fällen ist der Reisepass im Produktionsprozess vorrangig zu behandeln und beschleunigt auszustellen. Die beschleunigte Zustellung ist nur im Inland möglich.
+(3) Soweit der Bundesminister für europäische und internationale Angelegenheiten dies für bestimmte Staaten oder Vertretungsbehörden mit Verordnung vorsieht, kann ein Antragssteller erklären, dass er auch bei einem bei der Vertretungsbehörde im Ausland beantragten Reisepass eine beschleunigte Zustellung wünscht. Die näheren Bestimmungen zu den Voraussetzungen unter denen dies möglich ist, werden durch Verordnung des Bundesministers für europäische und internationale Angelegenheiten bestimmt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40076281","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
