@@ -122,7 +122,7 @@ unterscheidet und der wesentliche Unterschied gemäß Z 1 oder 2 nicht durch die
 - 3. wenn
   - a) das durch dieses Bundesgesetz und die Verordnung gemäß § 24 Abs. 1 festgelegte Berufsbild des Arztes für Allgemeinmedizin oder des Facharztes eine oder mehrere Tätigkeiten umfasst, die im Herkunftsstaat des Antragstellers nicht Bestandteil des entsprechenden Berufsbildes ist oder sind, und
   - b) wenn der Unterschied gemäß lit. a in einer besonderen Ausbildung besteht, die gemäß den Verordnungen gemäß § 24 Abs. 1 und 2 vorgeschrieben ist und sich auf Fächer bezieht, die sich wesentlich von denen unterscheiden, die vom Befähigungs- oder Ausbildungsnachweis abgedeckt werden, den der Antragsteller vorlegt.
-(4) Die Organisation und Durchführung der Eignungsprüfung im Rahmen des Verfahrens zur Eintragung in die Ärzteliste gemäß § 27 obliegen der Österreichischen Ärztekammer, die sich dazu eines Dritten bedienen darf.
+(4) Die Organisation und Durchführung der Eignungsprüfung im Rahmen des Verfahrens zur Eintragung in die Ärzteliste gemäß § 27 obliegen der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf.
 (5) Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Eignungsprüfung einschließlich eines für die Durchführung der Eignungsprüfung zu entrichtenden Prüfungsentgelts zu erlassen. Bei der Festsetzung des Prüfungsentgelts ist auf den mit der Organisation und Durchführung der Eignungsprüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 (6) Drittlanddiplome, die einem Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellt worden sind, sind unter Anwendung der Abs. 2 bis 5 als ärztliche Ausbildungsnachweise anzuerkennen, sofern dieser
 - 1. in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und
@@ -158,7 +158,7 @@ zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 (2) Der Turnus hat jedenfalls eine Ausbildung auf den Gebieten Allgemeinmedizin, Chirurgie, Frauenheilkunde und Geburtshilfe, Hals-, Nasen- und Ohrenkrankheiten, Haut- und Geschlechtskrankheiten, Innere Medizin, Kinder- und Jugendheilkunde sowie Neurologie oder Psychiatrie zu umfassen.
 (3) Der Turnus ist, soweit Abs. 4 nicht anderes bestimmt, in Krankenanstalten zu absolvieren, die als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannt sind.
 (4) Die sechsmonatige Ausbildung im Ausbildungsfach Allgemeinmedizin ist in Einrichtungen, die der medizinischen Erstversorgung dienen, insbesondere in anerkannten Lehrpraxen freiberuflich tätiger Ärzte für Allgemeinmedizin, in für die Ausbildung zum Arzt für Allgemeinmedizin anerkannten Lehrgruppenpraxen oder Lehrambulatorien, in geeigneten Ambulanzen von als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannten Krankenanstalten oder in vergleichbaren Einrichtungen zu absolvieren. Soweit es mit der Erreichung des Ausbildungszieles in den einzelnen Ausbildungsfächern vereinbar ist, können weitere sechs Monate in solchen Einrichtungen oder auch in anerkannten Lehrpraxen oder Lehrgruppenpraxen freiberuflich tätiger Fachärzte oder in für die Ausbildung zum Facharzt anerkannten Lehrambulatorien, die nicht der medizinischen Erstversorgung dienen, absolviert werden. Die anrechenbare Gesamtdauer der in Einrichtungen der medizinischen Erstversorgung oder vergleichbaren Einrichtungen absolvierten praktischen Ausbildung beträgt insgesamt höchstens zwölf Monate.
-(5) Die Durchführung und Organisation der Prüfung zum Arzt für Allgemeinmedizin obliegt der Österreichischen Ärztekammer, die sich dazu eines Dritten bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Prüfung zum Arzt für Allgemeinmedizin, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
+(5) Die Durchführung und Organisation der Prüfung zum Arzt für Allgemeinmedizin obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Prüfung zum Arzt für Allgemeinmedizin, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 (6) Nach Maßgabe zwischenstaatlicher Übereinkommen können sich auch Personen, die nicht die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum besitzen, aber die im § 4 Abs. 2 Z 2 bis 5 und Abs. 3 Z 1 angeführten Erfordernisse erfüllen, der Ausbildung zum Arzt für Allgemeinmedizin unterziehen. Sie bedürfen hiefür keiner Bewilligung gemäß § 35.
 
 ## § 8
@@ -166,11 +166,11 @@ zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 
 **Ausbildung zum Facharzt**
 § 8. (1) Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, sich einem Teilgebiet der Medizin als Sonderfach zur selbständigen Betätigung als Facharzt zuzuwenden, haben sich
-  - 1. sofern die Verordnung gemäß § 24 Abs. 1 nicht anderes bestimmt, einer mindestens sechsjährigen praktischen Ausbildung zum Facharzt (Turnus zum Facharzt) in anerkannten Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien im Rahmen von Arbeitsverhältnissen sowie
+- 1. sofern die Verordnung gemäß § 24 Abs. 1 nicht anderes bestimmt, einer mindestens sechsjährigen praktischen Ausbildung zum Facharzt (Turnus zum Facharzt) in anerkannten Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien im Rahmen von Arbeitsverhältnissen sowie
 - 2. der Facharztprüfung
 zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26). Die Ausbildung ist, soweit Abs. 2 nicht anderes bestimmt, in den für das jeweilige Sonderfach anerkannten Ausbildungsstätten und im Hauptfach auf einer genehmigten Ausbildungsstelle, insbesondere in Standardkrankenanstalten sowie in Schwerpunkt- oder Zentralkrankenanstalten, zu absolvieren. Darüber hinaus kann eine ergänzende spezielle Ausbildung auf einem Teilgebiet eines Sonderfaches in der Dauer von mindestens drei Jahren, die in den für das jeweilige Teilgebiet des betreffenden Sonderfaches anerkannten Ausbildungsstätten und im bezeichnungsrelevanten Teilgebiet des betreffenden Sonderfaches auf einer genehmigten Ausbildungsstelle zu erfolgen hat, absolviert werden. Bei einer ergänzenden speziellen Ausbildung auf dem Teilgebiet eines Sonderfaches handelt es sich um eine spezielle Ausbildung im Rahmen eines Sonderfaches (Additivfach).
 (2) Soweit es mit der Erreichung des Ausbildungszieles vereinbar ist, kann ein Teil der Facharztausbildung, insgesamt bis zur Höchstdauer von zwölf Monaten, in anerkannten Lehrpraxen freiberuflich tätiger Fachärzte, in für die Ausbildung zum Facharzt anerkannten Lehrgruppenpraxen oder anerkannten Lehrambulatorien absolviert werden.
-(3) Die Durchführung und Organisation der Facharztprüfung obliegt der Österreichischen Ärztekammer, die sich dazu eines Dritten bedienen darf, im Zusammenwirken mit inländischen Fachgesellschaften. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Facharztprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
+(3) Die Durchführung und Organisation der Facharztprüfung obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Facharztprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 (4) Nach Maßgabe zwischenstaatlicher Übereinkommen können sich auch Personen, die nicht
 - 1. die österreichische Staatsbürgerschaft oder
 - 2. die Staatsangehörigkeit eines der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft oder
@@ -308,7 +308,7 @@ Die nach Z 3 erforderliche Berufserfahrung hat die Lehrgruppenpraxis durch eine 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
 - 1. § 5a,
-- 2. §§ 9, 10 und 11 unter Berücksichtigung von § 66 Abs. 2 Z 12 sowie
+- 2. §§ 9, 10 und 11 unter Berücksichtigung von § 128a Abs. 5 Z 3 sowie
 - 3. §§ 12, 12a, 13, 14, 15 Abs. 2, 3 und 4, 27 Abs. 11, 30 Abs. 2, 32, 33, 35, 37, 39 Abs. 2 und 40 Abs. 7
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
@@ -316,14 +316,14 @@ durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich
 <!-- {"label":"§ 14","id":"NOR40114437","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Anrechnung von Zeiten ärztlicher Aus- oder Weiterbildung, Tätigkeiten und Prüfungen**
-§ 14. (1) Sofern § 5a nicht zur Anwendung kommt, sind unter der Voraussetzung der Gleichwertigkeit
+§ 14. (1) Sofern § 5a nicht zur Anwendung kommt, hat die Österreichische Ärztekammer unter der Voraussetzung der Gleichwertigkeit
 - 1. im Rahmen der Ausbildung zum Arzt für Allgemeinmedizin, Facharzt oder in einem Additivfach gemäß den §§ 7 bis 13 absolvierte Ausbildungszeiten,
 - 2. im Ausland gemäß den entsprechenden ausländischen Aus- oder Weiterbildungsvorschriften absolvierte ärztliche Aus- oder Weiterbildungszeiten,
 - 3. in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft unter Anleitung und Aufsicht absolvierte Zeiten ärztlicher Tätigkeiten zum Zweck des Erwerbs von auf die Erlangung der Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt gerichteten Kenntnissen, Erfahrungen und Fertigkeiten,
 - 4. Zeiten des Präsenz- oder Ausbildungsdienstes sowie
 - 5. des Zivildienstes
 auf die jeweils für die Ausbildung zum approbierten Arzt, Arzt für Allgemeinmedizin oder zum Facharzt oder für die Ausbildung in einem Additivfach vorgesehene Dauer anzurechnen.
-(2) Unter der Voraussetzung der Gleichwertigkeit sind im Ausland absolvierte Prüfungen auf die Prüfung zum Arzt für Allgemeinmedizin oder zum Facharzt anzurechnen.
+(2) Unter der Voraussetzung der Gleichwertigkeit hat die Österreichische Ärztekammer im Ausland absolvierte Prüfungen auf die Prüfung zum Arzt für Allgemeinmedizin oder zum Facharzt anzurechnen.
 (3) Bei Bedarf kann die Ausbildungskommission feststellen, dass bestimmte in einem der übrigen Mitgliedstaaten des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft unter Anleitung und Aufsicht absolvierte Zeiten ärztlicher Tätigkeiten zum Zweck des Erwerbs von auf die Erlangung der Berufsberechtigung als Arzt für Allgemeinmedizin gerichteten Kenntnissen, Erfahrungen und Fertigkeiten der durch dieses Bundesgesetz geregelten Ausbildung zum Arzt für Allgemeinmedizin gleichwertig sind, wenn
 - 1. diese Zeiten der gemäß der Richtlinie 2005/36/EG geregelten besonderen Ausbildung in der Allgemeinmedizin des betreffenden Mitgliedstaates des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft entsprechen, und
 - 2. durch die Absolvierung dieser Zeiten die in der Verordnung über die Ärzte-Ausbildung gemäß § 24 geregelten Ziele der Ausbildung zum Arzt für Allgemeinmedizin erreicht werden.
@@ -331,8 +331,8 @@ auf die jeweils für die Ausbildung zum approbierten Arzt, Arzt für Allgemeinme
 - 1. diese Zeiten der gemäß und der Richtlinie 2005/36/EG geregelten fachärztlichen Weiterbildung des betreffenden Mitgliedstaates des Europäischen Wirtschaftsraumes oder der Schweizerischen Eidgenossenschaft entsprechen, und
 - 2. durch die Absolvierung dieser Zeiten die in der Verordnung über die Ärzte-Ausbildung gemäß § 24 geregelten Ziele der Ausbildung zum Facharzt erreicht werden.
 (5) Ein Antrag gemäß Abs. 1 oder 2 ist im Wege der Landesärztekammer jenes Bundeslandes einzubringen, in dem der Hauptwohnsitz oder, wenn der Antragsteller keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Antragstellers in Österreich gelegen ist. Sofern auch ein solcher nicht bestanden hat, ist der Antrag im Wege einer vom Antragsteller zu wählenden Landesärztekammer einzubringen. Diese hat nach Prüfung der formellen Voraussetzungen den Antrag der Österreichischen Ärztekammer zu übermitteln. Bei einem Antrag gemäß Abs. 1 hat die Österreichische Ärztekammer den Antragsteller nach Beurteilung von Inhalt und Dauer der absolvierten Zeiten anhand der vorgelegten Unterlagen und unter Berücksichtigung seiner Berufserfahrung, Zusatzausbildung und sonstigen ärztlichen Aus- oder Weiterbildung über die anrechenbaren Ausbildungszeiten zu unterrichten. Bei einem Antrag gemäß Abs. 2 hat die Österreichische Ärztekammer den Antragsteller nach Beurteilung der vorgelegten Unterlagen über die anrechenbaren Prüfungsteile zu unterrichten.
-(6) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
-(7) Gegen Bescheide der Österreichischen Ärztekammer gemäß Abs. 6 steht die Berufung an den Landeshauptmann offen, in dessen Bereich der Hauptwohnsitz oder, wenn der Antragsteller keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Antragstellers in Österreich gelegen ist. Sofern auch ein solcher nicht bestanden hat, steht die Berufung an den Landeshauptmann jenes Bundeslandes offen, in dem der Antragsteller den Antrag im Wege der betreffenden Landesärztekammer eingebracht hat.
+(6) Die Ausbildungskommission der Österreichischen Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 144/2009)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40114438","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -356,8 +356,8 @@ auszustellen.
 - 1. der Untersagung der Berufsausübung (§§ 61, 62 oder 138) für die Dauer der Untersagung, sowie
 - 2. des Erlöschens der Berufsberechtigung (§ 59),
 hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die Bescheinigung gemäß Abs. 4 zur Einziehung unverzüglich zu übermitteln.
-(6) Liegen die entsprechenden Voraussetzungen des Abs. 1, 2, 3 oder 4 nicht vor, so hat die Österreichische Ärztekammer die Ausstellung des Diploms oder der Bescheinigung mit Bescheid zu versagen.
-(7) Gegen Bescheide der Österreichischen Ärztekammer gemäß Abs. 6 steht die Berufung an den Landeshauptmann offen. Zuständig ist jener Landeshauptmann, in dessen Bereich der Hauptwohnsitz des Berufungswerbers oder, wenn der Berufungswerber keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder schließlich der letzte Aufenthaltsort des Berufungswerbers in Österreich gelegen ist.
+(6) Liegen die entsprechenden Voraussetzungen des Abs. 1, 2, 3 oder 4 nicht vor, so hat der Präsident der Österreichischen Ärztekammer die Ausstellung des Diploms oder der Bescheinigung mit Bescheid zu versagen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 144/2009)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40073124","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -428,19 +428,14 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 - 2. ein disziplinarrechtliches, verwaltungsrechtliches, verwaltungsstrafrechtliches oder justizstrafrechtliches Verfahren anhängig ist, oder
 - 3. eine disziplinarrechtliche, verwaltungsrechtliche, verwaltungsstrafrechtliche oder justizstrafrechtliche Maßnahme verhängt worden ist.
 (7) Die Österreichische Ärztekammer hat im Wege der Ärztekammern in den Bundesländern innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen, und über die Anmeldung ohne unnötigen Aufschub,
-- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 5a), spätestens innerhalb von vier Monaten, und
+- 1.in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 5a), spätestens innerhalb von vier Monaten, und
 - 2. in allen anderen Fällen spätestens innerhalb von drei Monaten
 nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im Falle eines Ersuchens gemäß Abs. 6 bis zu jenem Zeitpunkt gehemmt, in dem die Auskünfte der ersuchten ausländischen Stelle einlangen. In diesem Fall hat die Österreichische Ärztekammer das Verfahren unverzüglich nach Einlangen der Auskünfte oder, sofern die Auskünfte nicht innerhalb von drei Monaten nach Übermittlung des Ersuchens gemäß Abs. 6 einlangen, unverzüglich nach Ablauf der drei Monate fortzusetzen.
 (8) Hat die Österreichische Ärztekammer berechtigte Zweifel hinsichtlich einer vom Eintragungswerber vorgelegten Urkunde, so hat sie erforderlichenfalls von den zuständigen Stellen des Heimat- oder Herkunftsstaates eine Bestätigung über die Authentizität der ausgestellten Urkunde sowie gegebenenfalls eine Bestätigung darüber zu verlangen, dass der Eintragungswerber die Mindestanforderungen an die entsprechende Ausbildung gemäß Artikel 24, 25 oder 28 der Richtlinie 2005/36/EG erfüllt.
 (9) Erfüllt der Eintragungswerber die für die Art der Berufsausübung vorgeschriebenen Erfordernisse, so hat ihn die Österreichische Ärztekammer in die Ärzteliste einzutragen und ihm einen mit seinem Lichtbild versehenen Ausweis (Ärzteausweis) auszustellen. Wenn die Erfüllung der ausländerbeschäftigungsrechtlichen Voraussetzungen für eine Beschäftigung zeitlich befristet ist, hat auch die Eintragung in die Ärzteliste entsprechend zeitlich befristet zu erfolgen. Dies ist der Person anlässlich der Eintragung in die Ärzteliste unter dem Hinweis, dass ihre ärztliche Berufsberechtigung nach Fristablauf von Gesetzes wegen erlischt, schriftlich mitzuteilen. In diesem Fall kann von der Erlassung eines Feststellungsbescheides gemäß § 59 Abs. 3 abgesehen werden.
-(10) Erfüllt der Eintragungswerber die Erfordernisse nicht, so hat die Österreichische Ärztekammer die Eintragung in die Ärzteliste mit Bescheid zu versagen.
-(11) Ist gemäß § 5a Abs. 2 die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung zu knüpfen, so ist der Antragsteller berechtigt, darüber einen Teilbescheid zu verlangen. Die Österreichische Ärztekammer hat das Verfahren vom Amts wegen zum Zweck der Absolvierung der Eignungsprüfung durch den Antragsteller auszusetzen. Das Verfahren ist auf seinen Antrag hin fortzusetzen. Wenn das Verfahren länger als sechs Monate ausgesetzt und danach auf Antrag fortgesetzt worden ist, hat der Antragsteller die Nachweise der Vertrauenswürdigkeit und der gesundheitlichen Eignung erneut vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, so darf die Österreichische Ärztekammer nach Ablauf eines Jahres ab dem Zeitpunkt der Aussetzung das Eintragungsverfahren von Amts wegen ohne weitere Verfahrensschritte formlos einstellen.
+(10) Erfüllt der Eintragungswerber die Erfordernisse nicht, so hat der Präsident der Österreichischen Ärztekammer die Eintragung in die Ärzteliste mit Bescheid zu versagen.
+(11) Ist gemäß § 5a Abs. 2 die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung zu knüpfen, so ist der Antragsteller berechtigt, darüber einen Teilbescheid des Präsidenten der Österreichischen Ärztekammer zu verlangen. Die Österreichische Ärztekammer hat das Verfahren vom Amts wegen zum Zweck der Absolvierung der Eignungsprüfung durch den Antragsteller auszusetzen. Das Verfahren ist auf seinen Antrag hin fortzusetzen. Wenn das Verfahren länger als sechs Monate ausgesetzt und danach auf Antrag fortgesetzt worden ist, hat der Antragsteller die Nachweise der Vertrauenswürdigkeit und der gesundheitlichen Eignung erneut vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, so darf die Österreichische Ärztekammer nach Ablauf eines Jahres ab dem Zeitpunkt der Aussetzung das Eintragungsverfahren von Amts wegen ohne weitere Verfahrensschritte formlos einstellen.
 (12) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR40179655","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
-
-§ 28. Gegen Bescheide der Österreichischen Ärztekammer gemäß § 27 Abs. 10 und 11 steht die Berufung an den Landeshauptmann offen, in dessen Bereich der Hauptwohnsitz oder, wenn der Arzt keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Arztes in Österreich oder, sofern auch ein solcher nicht besteht, der in Aussicht genommene Wohnsitz, Berufssitz oder Dienstort gelegen ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40049270","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
@@ -622,14 +617,14 @@ Die Urkunden sind im Original oder in beglaubigter Abschrift und fremdsprachige 
 - 1. über ihre Entscheidung, seine Qualifikation nicht nachzuprüfen, oder
 - 2. bei Vornahme der Nachprüfung über deren Ergebnis
 zu unterrichten. Wenn Schwierigkeiten, insbesondere inhaltliche oder formale Verfahrensfragen, auftreten, die zu einer Verzögerung führen könnten, hat die Österreichische Ärztekammer den Dienstleistungserbringer jedenfalls innerhalb eines Monats über die Gründe der Verzögerung sowie über den Zeitplan der Entscheidung zu unterrichten. Die Entscheidung über die Nachprüfung gemäß Abs. 4 hat jedenfalls spätestens innerhalb von zwei Monaten nach Vorlage der vollständigen Unterlagen zu erfolgen.
-(7) Wenn die Nachprüfung ergibt, dass ein wesentlicher Unterschied zwischen der ärztlichen Qualifikation des Dienstleistungserbringers und der entsprechenden österreichischen ärztlichen Ausbildung besteht und mit einer Gefährdung der Gesundheit des Dienstleistungsempfängers einhergeht, hat die Österreichische Ärztekammer dem Dienstleistungserbringer innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung nachzuweisen, dass er die fehlenden Kenntnisse, Erfahrungen und Fertigkeiten erworben hat. Wenn der Dienstleistungserbringer diesen Nachweis nicht erbringen kann, hat die Österreichische Ärztekammer ihm die Erbringung von Dienstleistungen mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(7) Wenn die Nachprüfung ergibt, dass ein wesentlicher Unterschied zwischen der ärztlichen Qualifikation des Dienstleistungserbringers und der entsprechenden österreichischen ärztlichen Ausbildung besteht und mit einer Gefährdung der Gesundheit des Dienstleistungsempfängers einhergeht, hat die Österreichische Ärztekammer dem Dienstleistungserbringer innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung nachzuweisen, dass er die fehlenden Kenntnisse, Erfahrungen und Fertigkeiten erworben hat. Wenn der Dienstleistungserbringer diesen Nachweis nicht erbringen kann, hat der Präsident der Österreichischen Ärztekammer ihm die Erbringung von Dienstleistungen mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
 (8) Die Erbringung der Dienstleistung darf
 - 1. in Fällen des Abs. 5 nach positiver Entscheidung der Österreichischen Ärztekammer oder, wenn keine Entscheidung erfolgt, nach Ablauf der in den Abs. 6 und 7 angeführten Fristen,
 - 2. ansonsten nach Meldung und Eingang der vollständigen und mangelfreien Unterlagen gemäß Abs. 3
 aufgenommen werden.
 (9) Die Österreichische Ärztekammer hat den Dienstleistungserbringer aufgrund seiner Meldung in die Ärzteliste mit dem Hinweis auf seine Eigenschaft als Dienstleistungserbringer einzutragen. Die Eintragung ist zu löschen, wenn eine Voraussetzung für die Dienstleistungserbringung weggefallen ist. Die Eintragung begründet keine Zugehörigkeit zu einer Ärztekammer. § 27 ist nicht anzuwenden.
 (10) Der Dienstleistungserbringer oder sein Dienstgeber haben erforderlichenfalls der Österreichischen Ärztekammer die Unterlagen vorzulegen, die für die Beurteilung, ob die vom Dienstleistungserbringer ausgeübte Tätigkeit den Anforderungen an die Erbringung einer Dienstleistung gemäß Abs. 1 entspricht. Wenn die Beurteilung ergibt, dass die Tätigkeit nicht nur vorübergehend und gelegentlich erfolgt, ist dieses Ergebnis dem Dienstleistungserbringer mitzuteilen und, sofern die Fortsetzung der ärztlichen Tätigkeit im selben Ausmaß angestrebt wird, auf das Erfordernis der Eintragung in die Ärzteliste im Rahmen der Niederlassung hinzuweisen. Wenn der Dienstleistungserbringer die Tätigkeit nicht auf das Ausmaß einer Dienstleistungserbringung gemäß Abs. 1 reduziert und zugleich die Eintragung in die Ärzteliste gemäß § 27 beantragt, hat die Österreichische Ärztekammer einen Feststellungsbescheid erlassen, wonach unter den gegebenen Bedingungen die Ausübung einer weiteren ärztlichen Tätigkeit in Österreich durch den Dienstleistungserbringer nicht zulässig ist. Ein ordentliches Rechtsmittel ist nicht zulässig.
-(11) Die Organisation und Durchführung der Eignungsprüfung gemäß Abs. 7 obliegt der Österreichischen Ärztekammer, die sich dazu eines Dritten bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Eignungsprüfung einschließlich eines für die Durchführung der Eignungsprüfung zu entrichtenden Prüfungsentgelts zu erlassen. Bei der Festsetzung des Prüfungsentgelts ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
+(11) Die Organisation und Durchführung der Eignungsprüfung gemäß Abs. 7 obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Eignungsprüfung einschließlich eines für die Durchführung der Eignungsprüfung zu entrichtenden Prüfungsentgelts zu erlassen. Bei der Festsetzung des Prüfungsentgelts ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12142676","since":"1998-11-11"} -->
@@ -648,7 +643,7 @@ aufgenommen werden.
 
 § 39. (1) Ein vor dem 1. Jänner 1984 am Österreichischen Bundesinstitut für Gesundheitswesen erfolgreich zurückgelegter vierwöchiger Lehrgang auf dem Gebiet der Arbeitsmedizin gilt als mit Erfolg absolvierter Ausbildungslehrgang im Sinne des § 38.
 (2) Eine außerhalb Österreichs absolvierte Ausbildung auf dem Gebiet der Arbeitsmedizin ist von der Österreichischen Ärztekammer als einer Ausbildung gemäß § 38 gleichwertig anzuerkennen, wenn die Ausbildung die für die betriebsärztliche Betreuung der Arbeitnehmer erforderlichen Kenntnisse vermittelt hat. Die Anerkennung kann an Bedingungen und Auflagen, insbesondere hinsichtlich eines Nachweises von Kenntnissen über die maßgeblichen Arbeitnehmerschutzvorschriften, geknüpft werden.
-(3) Bescheide der Österreichischen Ärztekammer gemäß Abs. 2 können durch Berufung unmittelbar beim unabhängigen Verwaltungssenat des Landes, in dessen Bereich die Ausübung der ärztlichen Tätigkeit beabsichtigt ist, angefochten werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 144/2009)
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40049274","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
@@ -912,8 +907,7 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 <!-- {"label":"§ 58","id":"NOR40114442","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Vergütung ärztlicher Leistungen**
-§ 58. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales kann auf Vorschlag der Österreichischen Ärztekammer durch Verordnung Richtlinien für die Vergütung ärztlicher Leistungen erlassen.
-(2) Die von Gerichten oder Behörden geforderten Gutachten über die Angemessenheit einer die Vergütung ärztlicher Leistungen betreffenden Forderung hat die nach dem Berufssitz des Arztes, dessen Forderung Gegenstand des Verfahrens ist, zuständige Ärztekammer zu erstatten.
+§ 58. Die von Gerichten oder Behörden geforderten Gutachten über die Angemessenheit einer die Vergütung ärztlicher Leistungen betreffenden Forderung hat die nach dem Berufssitz des Arztes, dessen Forderung Gegenstand des Verfahrens ist, zuständige Ärztekammer zu erstatten.
 
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR40022872","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -934,11 +928,11 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 - 5. auf Grund eines Disziplinarerkenntnisses, mit dem die Streichung aus der Ärzteliste ausgesprochen worden ist, oder
 - 6. auf Grund eines Verzichtes auf die Berufsausübung.
 (2) Die Gründe für das Erlöschen der Berechtigung nach Abs. 1 sind auch von Amts wegen wahrzunehmen. Die Mitwirkungspflicht der Partei in Verfahren betreffend das Erlöschen der Berufsberechtigung bezieht sich insbesondere auf die Befolgung von Anordnungen hinsichtlich fachlicher Begutachtungen der gesundheitlichen Eignung.
-(3) In den Fällen des Abs. 1 Z 1, 2 und 5 sowie im Fall der Z 4, wenn die Berufsausübung für eine Frist von mehr als drei Monaten untersagt worden ist, hat die Österreichische Ärztekammer die Streichung aus der Ärzteliste durchzuführen und mit Bescheid festzustellen, daß eine Berechtigung zur Ausübung des ärztlichen Berufes nicht besteht. In Fällen des Abs. 1 Z 3 und 6 hat die Österreichische Ärztekammer die Streichung aus der Ärzteliste durchzuführen und den Arzt von der Streichung zu verständigen. Wird der ursprünglich bestandene Mangel einer für die ärztliche Berufsausübung erforderlichen Voraussetzung nachträglich offenbar, ist mit Bescheid festzustellen, daß eine Berechtigung zur Ausübung des ärztlichen Berufes nicht bestanden hat. Gegen den Bescheid der Österreichischen Ärztekammer steht die Berufung an den Landeshauptmann offen, in dessen Bereich die ärztliche Tätigkeit ausgeübt worden ist.
+(3) In den Fällen des Abs. 1 Z 1, 2 und 5 sowie im Fall des Abs. 1 Z 4, wenn die Berufsausübung für eine Frist von mehr als drei Monaten untersagt worden ist, hat der Präsident der Österreichischen Ärztekammer die Streichung aus der Ärzteliste durchzuführen und mit Bescheid festzustellen, dass eine Berechtigung zur Ausübung des ärztlichen Berufes nicht besteht. In den Fällen des Abs. 1 Z 3 und 6 hat der Präsident der Österreichischen Ärztekammer die Streichung aus der Ärzteliste durchzuführen und den Arzt von der Streichung zu verständigen. Wird der ursprünglich bestandene Mangel einer für die ärztliche Berufsausübung erforderlichen Voraussetzung nachträglich offenbar, so hat der Präsident der Österreichischen Ärztekammer mit Bescheid festzustellen, dass eine Berechtigung zur Ausübung des ärztlichen Berufes nicht bestanden hat.
 (4) Sofern Verfahren gemäß Abs. 3 die Erfordernisse des Abs. 1 Z 1 und 2 betreffen, ist bei Ärzten für Allgemeinmedizin, approbierten Ärzten sowie Fachärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören.
 (5) Wer die Berechtigung zur Ausübung des ärztlichen Berufes nicht mehr besitzt, kann, sobald er die Erfordernisse gemäß § 4 neuerlich nachzuweisen in der Lage ist, die Wiederaufnahme der Berufsausübung unter Einhaltung des § 27 anmelden.
 (6) Das Erlöschen der Berechtigung zur Ausübung des ärztlichen Berufes hat auch das Erlöschen der Bewilligung zur Haltung einer ärztlichen Hausapotheke zur Folge.
-(7) In den Fällen des Abs. 1 Z 3 bis 6 bleibt der Arzt zur Ausübung der Medizin bezüglich seiner eigenen Person und seines Ehegatten oder Lebensgefährten, der Familienmitglieder in auf- und absteigender Linie samt ihren Ehegatten oder Lebensgefährten sowie der sonstigen Familienmitglieder samt deren Ehegatten oder Lebensgefährten, sofern sie im gemeinsamen Haushalt leben, befugt.
+(7) In den Fällen des Abs. 1 Z 3 bis 6 bleibt der Arzt zur Ausübung der Medizin bezüglich seiner eigenen Person und seines Ehegatten oder des eingetragenen Partners oder Lebensgefährten, der Familienmitglieder in auf- und absteigender Linie samt ihren Ehegatten oder eingetragenen Partnern oder Lebensgefährten sowie der sonstigen Familienmitglieder samt deren Ehegatten oder eingetragenen Partnern oder Lebensgefährten, sofern sie im gemeinsamen Haushalt leben, befugt.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12142698","since":"1998-11-11"} -->
@@ -996,37 +990,71 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt
 <!-- {"label":"§ 66","id":"NOR40114444","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Wirkungskreis**
-§ 66. (1) Die Ärztekammern sind berufen, die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der Ärzte, einschließlich Berufsgruppen von Ärzten und von Gruppenpraxen (§ 52a) wahrzunehmen und zu fördern sowie für die Wahrung des Berufsansehens und der Berufspflichten der Ärzte zu sorgen.
-(2) Die Ärztekammern sind, abgesehen von den in besonderen Vorschriften den Standesvertretungen übertragenen Aufgaben, insbesondere berufen:
-- 1. den Behörden Berichte, Gutachten und Vorschläge betreffend das Gesundheitswesen, insbesondere die Ausbildung und Fortbildung der Ärzte, sowie in allen sonstigen Angelegenheiten zu erstatten, die die Interessen der Ärzteschaft berühren;
-- 2. an Einrichtungen der Medizinischen Universitäten zur Fortbildung der Ärzte mitzuarbeiten, die Qualitätssicherung der ärztlichen Fortbildung und die Approbation von Fortbildungsveranstaltungen in Zusammenarbeit mit der Österreichischen Ärztekammer durchzuführen, die Organisation und Durchführung von fachlichen Fortbildungsveranstaltungen selbst zu betreiben, wobei sie sich dazu auch eines Dritten bedienen kann; im Rahmen der Fortbildung sind auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen;
-- 3. an den amtlichen Gesundheitsstatistiken mitzuwirken;
-- 4. auf Einladung Vertreter in andere Körperschaften und Stellen zu entsenden oder für solche Körperschaften und Stellen Besetzungsvorschläge zu erstatten, sofern dies durch entsprechende Rechtsvorschriften vorgesehen ist;
-- 5. in Streitigkeiten zwischen Kammerangehörigen zu vermitteln;
-- 6. wirtschaftliche Einrichtungen sowie einen Wohlfahrtsfonds zur Versorgung und Unterstützung der Kammerangehörigen und deren Hinterbliebenen zu errichten und zu betreiben;
-- 7. die für ärztliche Leistungen berechneten Vergütungen einschließlich der in Dienstverträgen - mit Ausnahme der Dienstverträge mit öffentlich-rechtlichen Körperschaften - vereinbarten Entgelte zu überprüfen, ferner den Gerichten oder Verwaltungsbehörden Gutachten über die Angemessenheit einer geforderten Vergütung zu erstatten sowie Richtlinien über die angemessene Honorierung ärztlicher Leistungen zu erlassen, soweit keine durch die Österreichische Ärztekammer erlassenen bundeseinheitlichen Richtlinien bestehen;
-- 8. Verträge zur Regelung der Beziehungen der Ärzte zu den Trägern der Sozialversicherung (Verbänden), der Fürsorge und der Krankenfürsorge usw. abzuschließen und zu lösen;
-- 9. die Meldungen von Staatsangehörigen der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum hinsichtlich der Erbringung vorübergehender ärztlicher Dienstleistungen im Sinne des Artikels 37 dieses Abkommens entgegenzunehmen und dafür Formblätter aufzulegen;
-- 10. nach Maßgabe der Beschlüsse der Österreichischen Ärztekammer Informationsstellen einzurichten für die Erteilung von Auskünften über die für die ärztliche Berufsausübung maßgeblichen gesundheits- und sozialrechtlichen Vorschriften;
-- 11. zum Abschluß von Kollektivverträgen als gesetzliche Interessenvertretung von Ärzten auf Arbeitgeberseite gegenüber nichtärztlichen Arbeitnehmern nach Maßgabe der § 83 Abs. 1 in Verbindung mit § 84 Abs. 4 Z 1 bzw. Abs. 5 Z 1;
-- 11a. zur Erstattung von Stellungnahmen gemäß § 20 Abs. 2 des AuslBG;
-- 12. die Überprüfung der Qualität der Ausbildung von Turnusärzten in anerkannten Ausbildungsstätten an Ort und Stelle (Visitation);
-- 13. zur Mitwirkung bei der Kontrolle von Qualitätssicherungsmaßnahmen.
-(3) Beschlüsse der Ärztekammern dürfen bestehenden Vorschriften nicht widersprechen.
-(4) Die Ärztekammern können alljährlich dem Bundesministerium für Arbeit, Gesundheit und Soziales, den Landesregierungen und der Österreichischen Ärztekammer einen Bericht sowie Vorschläge zur Behebung wahrgenommener Mängel erstatten.
-(5) Die Ärztekammern sind im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie zur Übermittlung von öffentlichen Daten der Ärzte (§ 27) ermächtigt.
-(6) Unbeschadet des Abs. 5 sind die Ärztekammern berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
-- 1. an die Sozialversicherungsträger und Krankenfürsorgeanstalten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Kassenhonorar notwendigen Daten,
-- 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen zur Durchführung der auf Grund der Sozialrechtsvorschriften vorgesehenen Maßnahmen.
-(7) Die Weitergabe von Daten durch Empfänger gemäß Abs. 6 ist untersagt.
-(8) Von den Ärztekammern an mehr als 50 Kammermitglieder gerichtete Zusendungen einer elektronischen Post, die zur Erfüllung der den Ärztekammern übertragenen Aufgaben gemäß den Abs. 1 und 2 erfolgen, bedürfen keiner vorherigen Einwilligung der Empfänger.
+§ 66. Die Ärztekammern in den Bundesländern sind berufen,
+- 1. die gemeinsamen beruflichen, sozialen und wirtschaftlichen Interessen der Ärzte einschließlich Gruppen von Ärzten sowie von Gruppenpraxen wahrzunehmen und zu fördern sowie
+- 2. für die Wahrung des ärztlichen Berufs- und Standesansehens und der ärztlichen Berufs- und Standespflichten zu sorgen.
+
+## § 66a
+<!-- {"label":"§ 66a","id":"NOR40114464","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Eigener Wirkungsbereich**
+§ 66a. (1) Die Ärztekammern in den Bundesländern sind berufen, insbesondere folgende Aufgaben im eigenen Wirkungsbereich wahrzunehmen:
+- 1. Abschluss und Auflösung von Verträgen zur Regelung der Beziehungen der Ärzte zu den Trägern der Sozialversicherung (Verbänden), der Fürsorge und der Krankenfürsorge,
+- 2. Abschluss von Kollektivverträgen als gesetzliche Interessenvertretung von Ärzten auf Arbeitgeberseite gegenüber nichtärztlichen Arbeitnehmern nach Maßgabe des § 83 Abs. 1 in Verbindung mit § 84 Abs. 4 Z 1,
+- 3. Überprüfung der für ärztliche Leistungen verrechneten Vergütungen einschließlich der in Dienstverträgen vereinbarten Entgelte sowie Erstattung von Gutachten über die Angemessenheit einer geforderten Vergütung für Gerichte oder Verwaltungsbehörden,
+- 4. Erteilung von Auskünften über die für die ärztliche Berufsausübung maßgeblichen gesundheits- und sozialrechtlichen Vorschriften,
+- 5. Errichtung von kollegialen Schlichtungsstellen sowie Durchführung von kollegialen Schlichtungsverfahren,
+- 6. Errichtung von Patientenschiedsstellen,
+- 7. Versorgung und Unterstützung der Kammerangehörigen der Ärztekammern in den Bundesländern und deren Hinterbliebenen durch Errichtung und Betreibung von Wohlfahrtsfonds,
+- 8. Errichtung und Betreibung von wirtschaftlichen Einrichtungen,
+- 9. Entsendung von Vertretern in und Erstattung von Besetzungsvorschlägen für andere Körperschaften und Stellen auf Einladung oder sofern dies durch entsprechende Vorschriften vorgesehen ist,
+- 10. Erstattung von Stellungnahmen gemäß § 20 Abs. 2 des AuslBG,
+- 11. Erstattung von Berichten, Gutachten und Vorschlägen an Behörden betreffend das Gesundheitswesen sowie in allen sonstigen Angelegenheiten, die die Interessen der Ärzteschaft berühren,
+- 12. Mitwirkung bei der Erstellung amtlicher Gesundheitsstatistiken,
+- 13. Mitwirkung an den Einrichtungen der österreichischen medizinischen Universitäten und sonstigen inländischen Hochschuleinrichtungen zur ärztlichen Aus- und Fortbildung,
+- 14. Begutachtung von Gesetzes- und Verordnungsentwürfen gemäß § 66c,
+- 15. Erstattung eines schriftlichen Jahresberichtes an die örtlich zuständige Landesregierung bis zum 31. März des auf das Berichtsjahr folgenden Kalenderjahres,
+- 16. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Information über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen, jedenfalls durch Errichtung und Betreibung einer Homepage im Internet, insbesondere zur allgemein zugänglichen Verlautbarung von Verordnungen,
+- 17. Qualitätssicherung der ärztlichen Fortbildung einschließlich der Unterstützung der Österreichischen Ärztekammer, insbesondere durch Organisation und Durchführung von Fortbildungsveranstaltungen, wobei auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen sind, sowie
+- 18. Qualitätssicherung der ärztlichen Berufsausübung durch Durchführung länderspezifischer qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Ärzte im jeweiligen Bundesland gelegen sind.
+(2) Im eigenen Wirkungsbereich obliegt den Ärztekammern in den Bundesländern die Erlassung insbesondere nachfolgender Verordnungen und sonstiger genereller Beschlüsse:
+- 1. Satzung,
+- 2. Satzung des Wohlfahrtsfonds,
+- 3. Geschäftsordnung,
+- 4. Umlagenordnung,
+- 5. Beitragsordnung des Wohlfahrtsfonds,
+- 6. Diäten-, Reisegebühren- und Aufwandsentschädigungsordnung,
+- 7. Empfehlung über die angemessene Honorierung privatärztlicher Leistungen, soweit keine entsprechende durch die Österreichische Ärztekammer erlassene bundeseinheitliche Empfehlung besteht,
+- 8. Jahresvoranschlag sowie
+- 9. Rechnungsabschluss.
+
+## § 66b
+<!-- {"label":"§ 66b","id":"NOR40114465","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Verfahrensrecht und Datenschutz**
+§ 66b. (1) Die Ärztekammern haben bei der Wahrnehmung behördlicher Aufgaben das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden.
+(2) Die Ärztekammern sind im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zur
+- 1. Ermittlung und Verarbeitung von persönlichen und persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
+- 2. Übermittlung von öffentlichen Daten aus der Ärzteliste und von Ärzten zur Veröffentlichung bekannt gegebenen Daten
+ermächtigt.
+(3) Unbeschadet des Abs. 2 sind die Ärztekammern berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
+- 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
+- 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
+(4) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
+(5) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003.
+
+## § 66c
+<!-- {"label":"§ 66c","id":"NOR40114466","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Begutachtungsrechte**
+§ 66c. Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung den Ärztekammern zukommen, sind diesen unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40114445","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 § 67. (1) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches den Ärztekammern auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und die Ärztekammern in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten sind die Ärztekammern gegenüber den vorgenannten Behörden und gesetzlichen beruflichen Vertretungen sowie den Trägern der Sozialversicherung verpflichtet.
 (2) Die Staatsanwaltschaften sind verpflichtet, die zuständige Ärztekammer von der Einleitung und Beendigung eines Ermittlungsverfahrens sowie von der Verhängung und Aufhebung der Untersuchungshaft über einen Angehörigen einer Ärztekammer zu verständigen. Die Strafgerichte sind verpflichtet, die zuständige Ärztekammer von der Beendigung des Hauptverfahrens zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils zu übersenden. Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der ärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die zuständige Ärztekammer von der Einleitung und Beendigung eines Strafverfahrens gegen einen Angehörigen einer Ärztekammer zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Ärztekammer ist verpflichtet, unverzüglich die Österreichische Ärztekammer sowie den zuständigen Disziplinaranwalt zu informieren.
-(3) Gesetzes- oder Verordnungsentwürfe, die Interessen berühren, deren Vertretung den Ärztekammern zukommt, sind den Ärztekammern unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 144/2009)
 (4) Die Ärztekammern sind im Rahmen der Verwaltungszusammenarbeit gemäß der Richtlinie 2005/36/EG ermächtigt, sämtliche Auskünfte, die für die Mitwirkung bei der Besorgung der nach diesem Bundesgesetz der Österreichischen Ärztekammern übertragenen Verwaltungsangelegenheiten erforderlich sind, einzuholen.
 
 ## § 68
@@ -1058,9 +1086,10 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 
 § 70. (1) Die ordentlichen Kammerangehörigen sind berechtigt, nach Maßgabe dieses Bundesgesetzes die Mitglieder der Vollversammlung (Kammerräte) zu wählen.
 (2) Die ordentlichen Kammerangehörigen können nach Maßgabe dieses Bundesgesetzes zu Mitgliedern der Vollversammlung (Kammerräten) gewählt werden.
-(3) Jeder Kammerangehörige hat Anspruch auf die Wahrung seiner beruflichen, sozialen und wirtschaftlichen Interessen durch die Kammer nach Maßgabe des § 66 und der anderen jeweils hiefür geltenden Vorschriften.
+(3) Jeder Kammerangehörige hat Anspruch auf die Wahrung seiner beruflichen, sozialen und wirtschaftlichen Interessen durch die Kammer nach Maßgabe der §§ 66 und 66a sowie der anderen jeweils hiefür geltenden Vorschriften.
 (4) Jeder Kammerangehörige ist berechtigt, nach Maßgabe dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Satzung die Leistungen aus dem Wohlfahrtsfonds und anderer Einrichtungen der Ärztekammer in Anspruch zu nehmen.
-(5) Jeder Kammerangehörige hat Anspruch auf Ausstellung eines Ärzteausweises. Die Ausstellung der Ärzteausweise für außerordentliche Kammerangehörige obliegt der nach dem Hauptwohnsitz des Kammerangehörigen zuständigen Ärztekammer.
+(5) Jeder Kammerangehörige hat Anspruch auf Ausstellung eines Ärzteausweises.
+(6) Jeder ordentliche Kammerangehörige ist berechtigt, im Wege seiner Landesärztekammer Einsicht in die von der Österreichischen Ärztekammer erlassene Satzung, Geschäftsordnung und Umlagen- und Beitragsordnung sowie in den von der Österreichischen Ärztekammer beschlossenen Jahresvoranschlag und Rechnungsabschluss zu nehmen oder gegen Kostenersatz Kopien zu erhalten.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40080327","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
@@ -1203,8 +1232,8 @@ Erhält im ersten Wahlgang keiner der Kandidaten die notwendigen Stimmenmehrheit
 ## § 80b
 <!-- {"label":"§ 80b","id":"NOR40114447","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
-Aufgaben der Erweiterten Vollversammlung
-§ 80b. Der Erweiterten Vollversammlung obliegt
+**Aufgaben der Erweiterten Vollversammlung**
+§ 80b. Der Erweiterten Vollversammlung obliegen im eigenen Wirkungsbereich
 - 1. die Erlassung einer Satzung des Wohlfahrtsfonds, deren Beschlussfassung und deren Änderung der Zweidrittelmehrheit bei Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder bedarf,
 - 2. die Erlassung einer Wohlfahrtsfondsbeitragsordnung,
 - 3. die Festlegung der Anzahl der weiteren Mitglieder des Verwaltungsausschusses und die Wahl des Vorsitzenden des Beschwerdeausschusses sowie
@@ -1231,7 +1260,7 @@ Die von der Vollversammlung vor jeder Wahl festzulegende gerade Anzahl der zu w�
 (3) Der Kammervorstand wählt weiters in seiner Eröffnungssitzung aus seiner Mitte den Finanzreferenten und dessen Stellvertreter in getrennten Wahlgängen. Als Finanzreferent nicht wählbar sind der Präsident und die Kurienobmänner.
 (4) Die Funktionsperiode des Kammervorstandes endet mit der Konstituierung des neu bestellten Kammervorstandes.
 (5) Der Kammervorstand wird vom Präsidenten, im Falle seiner Verhinderung vom geschäftsführenden Vizepräsidenten, mindestens einmal im Vierteljahr einberufen. Der Kammervorstand ist binnen zwei Wochen einzuberufen, wenn mindestens ein Viertel der Vorstandsmitglieder unter Bekanntgabe des Grundes beim Präsidenten schriftlich die Einberufung verlangen; in einem solchen Fall ist die Sitzung vom Präsidenten längstens innerhalb von drei Wochen nach Einlangen des Antrages abzuhalten.
-(6) Dem Kammervorstand obliegt die Durchführung aller der Ärztekammer gemäß § 66 dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind.
+(6) Dem Kammervorstand obliegt die Durchführung aller der Ärztekammer gemäß §§ 66 und 66a dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind.
 Dazu gehören auch:
 - 1. die Wahrnehmung der Interessen der Ärzteschaft im Zusammenhang mit Vereinbarungen gemäß Artikel 15a B-VG, die das Gesundheitswesen, im Speziellen die Organisation und Finanzierung, betreffen, insbesondere mit der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 73/2005, sowie
 - 2. die Erstattung von koordinierenden Empfehlungen gemäß § 83 Abs. 5.
@@ -1245,13 +1274,7 @@ Der Kammervorstand kann einer Kurienversammlung einzelne Angelegenheiten mit ein
 <!-- {"label":"§ 82","id":"NOR40114449","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ausschüsse**
-§ 82. (1) Der Vorstand und die Kurienversammlungen können beratende Ausschüsse für bestimmte Angelegenheiten einrichten.
-(2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt, in einem Additivfach oder zum Arbeitsmediziner gemäß § 38 zusammenhängenden Fragen ist vom Kammervorstand jedenfalls eine Ausbildungskommission einzurichten. Mitglieder der Ausbildungskommission können nur ordentliche Kammermitglieder sein. Durch Beschluss des Kammervorstandes sind auch
-- 1. die Anzahl der Mitglieder und
-- 2. die Verteilung der Mitglieder auf die Kurie der angestellten Ärzte und der Kurie der niedergelassenen Ärzte
-festzulegen, wobei jedenfalls der Vorsitzende und zumindest die Hälfte der Anzahl der Mitglieder der Kurie der angestellten Ärzte anzugehören haben und möglichst gleich viele Turnusärzte wie zur selbstständigen Berufsausübung berechtigte Ärzte zu wählen sind. Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimmen. In Angelegenheiten der §§ 12 und 12a ist das Einvernehmen mit den von der Kurienversammlung der niedergelassenen Ärzte entsendeten Mitgliedern herzustellen.
-(3) Mitgliedern der Ausbildungskommission gemäß Abs. 2 obliegt die Überprüfung der Qualität der Ausbildung von Ärzten in anerkannten Ausbildungsstätten und der Ausbildung zum Arbeitsmediziner gemäß § 38 in anerkannten Ausbildungslehrgängen an Ort und Stelle (Visitation). Zum Zweck der Visitation haben die zur Ausbildung von Ärzten und Arbeitsmedizinern gemäß § 38 berechtigten Einrichtungen und Personen Mitgliedern der Ausbildungskommissionen Zutritt zu gestatten, in alle Unterlagen, die die Ausbildung der Ärzte betreffen, Einsicht zu gewähren und alle erforderlichen Auskünfte zu erteilen.
-(4) Die Visitation ist nach einheitlichen Grundsätzen durchzuführen, die von der Österreichischen Ärztekammer festzusetzen sind.
+§ 82. Der Vorstand und die Kurienversammlungen können beratende Ausschüsse für bestimmte Angelegenheiten, der Vorstand insbesondere auch für länderspezifische Fragen der Aus-, Fort- und Weiterbildung sowie der Qualitätssicherung, einrichten.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40071993","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -1287,11 +1310,11 @@ festzulegen, wobei jedenfalls der Vorsitzende und zumindest die Hälfte der Anza
 - 6. die Bestellung von Referenten für bestimmte Kurienaufgaben sowie
 - 7. die Entscheidung in gemäß § 81 Abs. 6 übertragenen Angelegenheiten.“
 (4) Der Kurienversammlung der niedergelassenen Ärzte obliegen mit dem Ziel der Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der niedergelassenen Ärzte ausschließlich folgende Angelegenheiten:
-- 1. die Vertretung der Arbeitgeberinteressen der kurienangehörigen Ärzte durch den Abschluss von Kollektivverträgen (§ 66 Abs. 2 Z 11),
+- 1. die Vertretung der Arbeitgeberinteressen der kurienangehörigen Ärzte durch den Abschluss von Kollektivverträgen (§ 66a Abs. 1 Z 2),
 - 2. der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeanstalten einschließlich Vereinbarungen über die Zahl und Verteilung der Vertragsärzte (nicht aber Vereinbarungen über die Auswahl von Bewerbern um Kassenstellen),
 - 3. die Wahrnehmung von Angelegenheiten der hausapothekenführenden Ärzte, insbesondere der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeeinrichtungen,
 - 4. der Abschluss und die Lösung von Vereinbarungen über die Honorierung vorübergehender ärztlicher Leistungen in Krankenanstalten,
-- 5. die Erlassung von Honorarrichtlinien für privatärztliche Leistungen,
+- 5. Beschlussfassung über die Empfehlung über die angemessene Honorierung privatärztlicher Leistungen,
 - 6. die Durchführung von Ausbildungen und Schulungen des ärztlichen Hilfspersonals,
 - 7. die Einrichtung eines ärztlichen Not- und Bereitschaftsdienstes,
 - 8. die Wahrnehmung von Angelegenheiten der Wahlärzte,
@@ -1369,7 +1392,7 @@ Näheres, insbesondere über die Wahl der Mitglieder, hat die Satzung zu bestimm
 § 90. (1) Der Kammervorstand hat alljährlich der Vollversammlung
 - 1. bis längstens 15. Dezember den Jahresvoranschlag für das nächste Jahr und
 - 2. bis längstens 30. Juni den Rechnungsabschluß für das abgelaufene Rechnungsjahr
-vorzulegen. Zur administrativen Vorbereitung und Durchführung der Rechtsakte im Zusammenhang mit der Einhebung der Kammerumlage kann sich die Kammer eines Dritten bedienen. Die Betrauung eines Dritten ist in der Umlagenordnung zu regeln.
+vorzulegen. Zur Unterstützung im Zusammenhang mit der Einhebung der Kammerumlage kann sich die Kammer eines Dritten bedienen. Die Betrauung eines Dritten ist in der Umlagenordnung zu regeln.
 (2) Die Kurienversammlung kann hinsichtlich ihrer finanziellen Erfordernisse (§ 91 Abs. 2) alljährlich rechtzeitig vor der Vollversammlung einen Jahresvoranschlag für das nächste Jahr und den Rechnungsabschluss für das abgelaufene Rechnungsjahr beschließen. Der Kurienjahresvoranschlag und der Kurienrechnungsabschluss sind von der Vollversammlung ohne Beschlussfassung in den Kammerjahresvoranschlag und in den Kammerrechnungsabschluss einzubeziehen.
 (3) Beschließt die Vollversammlung vor Ablauf des Finanzjahres keinen Jahresvoranschlag für das folgende Finanzjahr, so sind die Einnahmen nach der bis herigen Rechtslage aufzubringen. Die Ausgaben sind,
 - 1. sofern der Kammervorstand der Vollversammlung bereits einen Jahresvoranschlag vorgelegt hat, bis zu dessen Inkrafttreten, längstens jedoch während der ersten vier Monate des folgenden Finanzjahres, gemäß dem Vorschlag des Kammervorstandes zu leisten;
@@ -1618,7 +1641,7 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 <!-- {"label":"§ 113","id":"NOR40114452","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Verwaltung des Wohlfahrtsfonds**
-§ 113. (1) Die Verwaltung des Wohlfahrtsfonds ist von der Verwaltung des übrigen Kammervermögens getrennt zu führen und obliegt einem Verwaltungsausschuß, der sich zur administrativen Vorbereitung und Durchführung seiner Rechtsakte eines Dritten bedienen darf. Die Betrauung eines Dritten ist in der Satzung des Wohlfahrtsfonds zu regeln.
+§ 113. (1) Die Verwaltung des Wohlfahrtsfonds ist von der Verwaltung des übrigen Kammervermögens getrennt zu führen und obliegt einem Verwaltungsausschuß, der sich zur Unterstützung eines Dritten bedienen darf. Die Betrauung eines Dritten ist in der Satzung des Wohlfahrtsfonds zu regeln.
 (2) Der Verwaltungsausschuss besteht aus dem Präsidenten und Finanzreferenten (stellvertretenden Finanzreferenten) der Ärztekammer, einem Mitglied des Landesvorstands der jeweiligen Landeszahnärztekammer sowie aus mindestens drei weiteren Mitgliedern der Erweiterten Vollversammlung, von denen mindestens einer ein Zahnarzt sein muss. Die Zahl der weiteren Mitglieder wird von der Erweiterten Vollversammlung festgesetzt. Die weiteren Mitglieder werden für die Dauer ihrer Funktionsperiode
 - 1. hinsichtlich der zahnärztlichen Vertreter von der zuständigen Landeszahnärztekammer nach den Bestimmungen des ZÄKG bestellt und
 - 2. hinsichtlich der übrigen Mitglieder von der Vollversammlung aus dem Kreis der Kammerräte der Ärztekammer nach den Grundsätzen des Verhältniswahlrechts gewählt.
@@ -1666,50 +1689,123 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (3) Die Österreichische Ärztekammer ist berechtigt, das Bundeswappen mit der Überschrift „Österreichische Ärztekammer“ zu führen.
 (4) Den Bundeskurien kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 126 Abs. 3 bis 5) in eigenem Namen wahrzunehmen. Die Bundeskurien sind berechtigt, in diesen Angelegenheiten das Bundeswappen mit der Überschrift „Österreichische Ärztekammer“ in Verbindung mit dem die jeweilige Bundeskurie bezeichnenden Zusatz zu führen.
 
+## § 117a
+<!-- {"label":"§ 117a","id":"NOR40114467","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Wirkungskreis**
+§ 117a. (1) Die Österreichische Ärztekammer ist berufen,
+- 1. alle Angelegenheiten, die die gemeinsamen beruflichen, sozialen und wirtschaftlichen Interessen der Kammerangehörigen von zwei oder mehr Ärztekammern berühren, zu besorgen,
+- 2. über den Wirkungsbereich der Ärztekammern in den Bundesländern hinausgehende gesetzlich vorgesehene Rechtsakte für Kammerangehörige der Ärztekammern in den Bundesländern zu setzen und
+- 3. für die Wahrung des ärztlichen Berufs- und Standesansehens und der ärztlichen Berufs- und Standespflichten zu sorgen.
+(2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
+
+## § 117b
+<!-- {"label":"§ 117b","id":"NOR40114468","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Eigener Wirkungsbereich**
+§ 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
+- 1. Abschluss und Auflösung von Verträgen zur Regelung der Beziehungen der Ärzte zu den Trägern der Sozialversicherung (Verbänden), der Fürsorge und der Krankenfürsorge, sofern hiedurch die Ärzte von zwei oder mehr Ärztekammern berührt werden,
+- 2. Abschluss von Kollektivverträgen als gesetzliche Interessenvertretung von Ärzten auf Arbeitgeberseite gegenüber nichtärztlichen Arbeitnehmern nach Maßgabe des § 125 Abs. 1 in Verbindung mit § 126 Abs. 4 Z 1,
+- 3. Überprüfung der für ärztliche Leistungen verrechneten Vergütungen einschließlich der in Dienstverträgen vereinbarten Entgelte und Erstattung von Gutachten über die Angemessenheit einer geforderten Vergütung für Gerichte oder Verwaltungsbehörden, sofern hiedurch die Ärzte von zwei oder mehr Ärztekammern berührt werden,
+- 4. Sicherstellung der Erteilung von Auskünften über die für die ärztliche Berufsausübung maßgeblichen gesundheits- und sozialrechtlichen Vorschriften,
+- 5. Koordinierung von allfällig bestehenden Patientenschiedsstellen,
+- 6. Errichtung und Betreibung von wirtschaftlichen Einrichtungen,
+- 7. Einrichtung eines Solidarfonds,
+- 8. Entsendung von Vertretern im Interesse der gesamten österreichischen Ärzteschaft in und Erstattung von Besetzungsvorschlägen für andere Körperschaften und Stellen auf Einladung oder sofern dies durch entsprechende Vorschriften vorgesehen ist,
+- 9. Vertretung der österreichischen Ärzteschaft gegenüber ausländischen ärztlichen Berufsorganisationen und Unternehmen sowie einschlägigen internationalen Gremien,
+- 10. Erstattung von Berichten, Gutachten und Vorschlägen an Behörden betreffend das Gesundheitswesen sowie in allen sonstigen Angelegenheiten, die die Interessen der österreichischen Ärzteschaft berühren,
+- 11. Mitwirkung bei der Erstellung amtlicher Gesundheitsstatistiken,
+- 12. Mitwirkung an den Einrichtungen der österreichischen medizinischen Universitäten und sonstigen inländischen Hochschuleinrichtungen zur ärztlichen Aus- und Fortbildung,
+- 13. Begutachtung von Gesetzes- und Verordnungsentwürfen gemäß § 117e,
+- 14. Erstattung eines schriftlichen Jahresberichtes an den Bundesminister für Gesundheit bis zum 31. März des auf das Berichtsjahr folgenden Kalenderjahres,
+- 15. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Information über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen, jedenfalls durch Errichtung und Betreibung einer Homepage im Internet, insbesondere zur allgemein zugänglichen Verlautbarung von Verordnungen,
+- 16. Führung der Ärzteliste hinsichtlich der Kammerangehörigen der Ärztekammern in den Bundesländern,
+- 17. Durchführung von Verfahren betreffend Lehrpraxen und Lehrgruppenpraxen gemäß §§ 12 und 12a,
+- 18. Durchführung von Verfahren zur Eintragung in die Ärzteliste und Austragung aus der Ärzteliste, mit Ausnahme von Verfahren gemäß §§ 32, 33 und 35, einschließlich der
+  - a) Ausstellung von damit im Zusammenhang stehenden Bestätigungen, insbesondere der Ärzteausweise und
+  - b) Besorgung von Verwaltungsangelegenheiten gemäß der Richtlinie 2005/36/EG, einschließlich der Einholung der hiezu erforderlichen Auskünfte im Rahmen der Verwaltungszusammenarbeit und Ausstellung der erforderlichen Bestätigungen,
+- 19. Durchführung von Verfahren zur Prüfung der Gleichwertigkeit der ärztlichen Qualifikation, ausgenommen im Zusammenhang mit Verfahren gemäß §§ 32 und 33,
+- 20. Ausstellung von Diplomen über die erfolgreiche Absolvierung einer praktischen Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt oder in einem Additivfach,
+- 21. Qualitätssicherung der ärztlichen Fort- und Weiterbildung, insbesondere durch
+  - a) Akkreditierung von Fortbildungsveranstaltern,
+  - b) Approbation von Fortbildungsveranstaltungen,
+  - c) Organisation und Durchführung von Fortbildungsveranstaltungen, wobei auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen sind, sowie
+  - d) Einrichtung, Organisation und Durchführung von strukturierten Weiterbildungen;
+hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Akademie der Ärzte bedienen,
+- 22. Qualitätssicherung der ärztlichen Berufsausübung durch Durchführung qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Ärzte gelegen sind (Evaluierung gemäß § 49 Abs. 2a) sowie
+- 23. disziplinäre Verfolgung von Verletzungen der ärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Ärzteschaft durch Ärzte einschließlich der Führung eines Disziplinarregisters, in das jede in Rechtskraft erwachsene Disziplinarstrafe unter Angabe der Personaldaten des betroffenen Arztes sowie der Daten des verurteilenden Erkenntnisses einzutragen sind.
+(2) Im eigenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung insbesondere nachfolgender Verordnungen und sonstiger genereller Beschlüsse:
+- 1. Satzung,
+- 2. Geschäftsordnung,
+- 3. Umlagen- und Beitragsordnung,
+- 4. Verordnung über den Solidarfonds (§ 118),
+- 5. Verordnung über die Eignungsprüfung gemäß § 5a,
+- 6. Verordnung über die Prüfung zum Arzt für Allgemeinmedizin (§ 7 Abs. 5) und die Facharztprüfung (§ 8 Abs. 3),
+- 7. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 12, 12a, 15 Abs. 2, 3 und 4, § 30 Abs. 2, § 39 Abs. 2 und § 40 Abs. 7 sowie für die Angelegenheiten gemäß §§ 14, 27 Abs. 11 und § 30 Abs. 2, jeweils jedoch nicht hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35,
+- 8. Ärzteliste-Verordnung (§ 29 Abs. 3), jedoch nicht hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35 und Dienstleistungserbringer gemäß § 37,
+- 9. Verordnung über die Ausgestaltung der ärztlichen Berufsausübung, insbesondere hinsichtlich der
+  - a) ärztlichen Fortbildung (§ 49) und Weiterbildung,
+  - b) Art und Form zulässiger ärztlicher Informationen in der Öffentlichkeit (§ 53 Abs. 4),
+  - c) hygienischen Anforderungen von Ordinationsstätten und Gruppenpraxen (§ 56 Abs. 1 Z 1), sofern nicht bundesrechtliche Vorschriften bestehen,
+  - d) Führung von ärztlichen Schildern (§ 56 Abs. 4),
+  - e) Lehr(gruppen)praxenführung und
+  - f) Zusammenarbeit mit der Pharma- und Medizinprodukteindustrie,
+- 10. Empfehlung über die angemessene Honorierung privatärztlicher Leistungen,
+- 11. Verordnung über Schlichtungen,
+- 12. Diäten-, Reisegebühren- und Aufwandsentschädigungsordnung,
+- 13. Jahresvoranschlag sowie
+- 14. Rechnungsabschluss.
+
+## § 117c
+<!-- {"label":"§ 117c","id":"NOR40114469","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Übertragener Wirkungsbereich**
+§ 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
+- 1. Durchführung von Verfahren betreffend ärztliche Ausbildungsstätten und Lehrambulatorien gemäß §§ 9, 10, 11, und 13,
+- 2. Durchführung von Verfahren gemäß §§ 32, 33 und 35 einschließlich der Verfahren zur Eintragung in die und Austragung aus der Ärzteliste, der diesbezüglichen Führung der Ärzteliste und der sonstigen damit im Zusammenhang stehenden Besorgung von Verwaltungsangelegenheiten,
+- 3. Durchführung von Verfahren zur Prüfung der Gleichwertigkeit der ärztlichen Qualifikation von Personen, die eine Bewilligung gemäß §§ 32 oder 33 anstreben,
+- 4. Besorgung von Verwaltungsangelegenheiten im Zusammenhang mit der Erbringung ärztlicher Dienstleistungen gemäß § 37 samt Eintragung in die Ärzteliste und Austragung aus der Ärzteliste gemäß § 37 Abs. 9,
+- 5. Qualitätssicherung der ärztlichen Berufsausübung im Hinblick auf überwiegende Interessen der Allgemeinheit, ausgenommen im Bereich der Fortbildung, insbesondere durch Errichtung einer Gesellschaft für Qualitätssicherung (Österreichische Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH) zur Erarbeitung und Durchführung qualitätssichernder Maßnahmen.
+(2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
+- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 9 bis 11, 13, 32, 33, 35 und 37 und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35,
+- 2. Verordnung über die für die Ausbildungsfächer in der Ausbildung zum Arzt für Allgemeinmedizin, für die Hauptfächer der Sonderfächer und für die Additivfächer erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten und über die nähere Ausgestaltung der Nebenfächer der Sonderfächer (§ 24 Abs. 2),
+- 3. Verordnung über den Lehr- und Lernzielkatalog (§ 25),
+- 4. Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26),
+- 5. Ärzteliste-Verordnung (§ 29 Abs. 3) hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35 und Dienstleistungserbringer gemäß § 37,
+- 6. Verordnung über die Eignungsprüfung gemäß § 37 Abs. 11,
+- 7. Verordnung über die Ausgestaltung der ärztlichen Berufspflichten, insbesondere der Aufklärungs- und Dokumentationspflicht,
+- 8. Verordnung über die ärztliche Qualitätssicherung (§ 118c) sowie
+- 9. Verordnung über die Visitationen (§ 128a Abs. 5 Z 3).
+
+## § 117d
+<!-- {"label":"§ 117d","id":"NOR40114470","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Verfahrensrecht und Datenschutz**
+§ 117d. (1) Die Österreichische Ärztekammer hat bei der Wahrnehmung behördlicher Aufgaben das AVG anzuwenden.
+(2) Die Österreichische Ärztekammer ist im Sinne des DSG 2000 zur
+- 1. Ermittlung und Verarbeitung von persönlichen und persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
+- 2. Übermittlung von öffentlichen Daten aus der Ärzteliste und von Ärzten zur Veröffentlichung bekannt gegebenen Daten
+ermächtigt.
+(3) Unbeschadet des Abs. 2 ist die Österreichische Ärztekammer berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
+- 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
+- 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
+(4) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
+(5) Die Österreichische Ärztekammer darf ihren Kammerangehörigen und den Kammerangehörigen der Ärztekammern in den Bundesländern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an diesen Personenkreis, die der Erfüllung der gesetzlichen Aufgaben der Österreichischen Ärztekammer dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 TKG 2003.
+
+## § 117e
+<!-- {"label":"§ 117e","id":"NOR40114471","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Begutachtungsrechte**
+§ 117e. (1) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, sind dieser unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
+(2) Die Österreichische Ärztekammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Verordnungen, Richtlinien oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
+
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40114453","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
-**Wirkungskreis**
-§ 118. (1) In den Wirkungskreis der Österreichischen Ärztekammer fallen alle Angelegenheiten, die die gemeinsamen beruflichen, sozialen und wirtschaftlichen Interessen der Kammerangehörigen von zwei oder mehr Ärztekammern berühren.
-(2) Zu den von der Österreichischen Ärztekammer zu behandelnden Angelegenheiten gehört insbesondere:
-- 1. den Behörden Berichte, Gutachten und Vorschläge betreffend das Gesundheitswesen, die Ausbildung und fachliche Weiterbildung der Ärzte sowie alle sonstigen Angelegenheiten zu erstatten, die die Interessen der gesamten österreichischen Ärzte berühren;
-- 2. die Mitwirkung bei den Einrichtungen der Medizinischen Universitäten zur fachlichen Fortbildung der Ärzte;
-- 3. die Qualitätssicherung der ärztlichen Fortbildung und die Approbation von Fortbildungsveranstaltungen in Zusammenarbeit mit den Landesärztekammern, die Akkreditierung von Fortbildungsveranstaltern, die Organisation und Durchführung von fachlicher Fortbildung der Ärzte, wobei sie sich dazu auch eines Dritten bedienen kann; im Rahmen der Fortbildung sind auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen;
-- 4. die Mitwirkung bei der Erstellung amtlicher Gesundheitsstatistiken;
-- 5. die disziplinäre Verfolgung von Verletzungen der ärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Ärzteschaft durch Ärzte;
-- 6. die Festsetzung einer Schlichtungsordnung;
-- 7. auf Aufforderung im Interesse der gesamten österreichischen Ärzteschaft Vertreter in andere Körperschaften zu entsenden oder für solche Körperschaften Besetzungsvorschläge zu erstatten, sofern dies in gesetzlichen Vorschriften vorgesehen ist;
-- 8. die Vertretung der österreichischen Ärzteschaft gegenüber ausländischen ärztlichen Berufsorganisationen auch hinsichtlich der Beratung von Berufsfragen;
-- 9. wirtschaftliche Einrichtungen sowie einen Wohlfahrtsfonds zur Versorgung und Unterstützung der Kammerangehörigen und deren Hinterbliebenen zu errichten und zu betreiben;
-- 10. Verträge zur Regelung der Beziehungen der Ärzte zu den Trägern der Sozialversicherung (Verbände) und der Krankenfürsorge abzuschließen und zu lösen, sofern hiedurch die Ärzte von zwei oder mehr Ärztekammern berührt werden;
-- 11. die Behandlung von Angelegenheiten, die die Ärztekammer eines Bundeslandes der Österreichischen Ärztekammer zur Entscheidung vorlegt;
-- 12. die Erstattung eines Jahresberichtes an das Bundesministerium für Arbeit, Gesundheit und Soziales;
-- 13. die Erlassung von Richtlinien für die Wertsicherung der Grundleistung der Wohlfahrtsfonds;
-- 13a. die Erlassung der Ärzteliste-Verordnung (§ 29 Abs. 3);
-- 13b. die Erlassung der Verordnung über die für die Ausbildungsfächer in der Ausbildung zum Arzt für Allgemeinmedizin, für die Hauptfächer der Sonderfächer und für die Additivfächer erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten und über die nähere Ausgestaltung der Nebenfächer der Sonderfächer (§ 24 Abs. 2) sowie die Erlassung der Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26);
-- 14. die Beschlussfassung über die Eignungsprüfung gemäß § 5a Abs. 5, die Prüfung zum Arzt für Allgemeinmedizin (§ 7 Abs. 5), die Facharztprüfung (§ 8 Abs. 3), den Lehr- und Lernzielkatalog (§ 25), die Eignungsprüfung gemäß § 37 Abs. 11, die Visitationen (§ 82 Abs. 3), die Art und Form zulässiger ärztlicher Informationen (§ 53 Abs. 4) sowie die Schilderordnung (§ 56 Abs. 4);
-- 14a. die Erlassung der Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b);
-- 15. die Erlassung von sonstigen näheren Vorschriften für die Berufsausübung der Ärzte, insbesondere über die Führung von ärztlichen Lehrpraxen (§ 12), über die ärztliche Dokumentation (§ 51) und über die Wahrung des Standesansehens,
-- 16. die Erlassung von Richtlinien über die angemessene Honorierung ärztlicher Leistungen,
-- 17. die Erlassung von Richtlinien über die laufende fachliche Fortbildung von Ärzten,
-- 18. der Abschluß von Kollektivverträgen als gesetzliche Interessenvertretung von Ärzten auf Arbeitgeberseite gegenüber nichtärztlichen Arbeitnehmern nach Maßgabe des § 125 Abs. 1 in Verbindung mit § 126 Abs. 4 Z 1,
-- 19. Maßnahmen zur umfassenden Qualitätssicherung; zur Erarbeitung und Durchführung solcher Maßnahmen hat die Österreichische Ärztekammer eine Gesellschaft für Qualitätssicherung zu errichten.
-(3) Darüber hinaus gehört zu den von der Österreichischen Ärztekammer zu behandelnden Angelegenheiten:
-- 1. die Entgegennahme der Anmeldungen für die Ausübung des ärztlichen Berufes und die Führung der Liste der zur Berufsausübung berechtigten Ärzte (§ 27 Abs. 1),
-- 2. die Ausstellung von Bestätigungen (Ärzteausweise) über die Eintragung in die Liste der zur Berufsausübung berechtigten Ärzte (§ 27 Abs. 7),
-- 3. die Ausstellung von Diplomen über die erfolgreiche Absolvierung einer praktischen Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt (§ 15 Abs. 1),
-- 4. die Besorgung sämtlicher Verwaltungsangelegenheiten im Zusammenhang mit der Berufszulassung von Ärzten, einschließlich der Einholung sämtlicher hiezu erforderlicher Auskünfte im Rahmen der Verwaltungszusammenarbeit, gemäß der Richtlinie 2005/36/EG,
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 62/2009)
-- 6. (Anm.: aufgehoben durch BGBl. I Nr. 62/2009)
-- 7. die Beschlußfassung über die Einrichtung einer angemessenen Zahl von Informationsstellen für die Erteilung von Auskünften über die für die ärztliche Berufsausübung maßgeblichen gesundheits- und sozialrechtlichen Vorschriften,
-- 8. die Durchführung aller Maßnahmen, die diese Aufgaben und die damit im Zusammenhang stehenden Angelegenheiten sowie insbesondere die Angelegenheiten gemäß §§ 9, 10, 11, 12, 12a, 13, 32, 33, 35 und 39 Abs. 2 und 3 betreffen, nach Maßgabe dieses Bundesgesetzes. Bei Besorgung dieser Angelegenheiten hat die Österreichische Ärztekammer das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
-(3a) Die Österreichische Ärztekammer hat zum Zweck der finanziellen Unterstützung und Entlastung von Patienten, die durch schuldhaftes widerrechtliches ärztliches Handeln durch freiberuflich tätige Ärzte einschließlich Gesellschafter von Gruppenpraxen einen Schaden erlitten haben und für die keine Aussicht besteht, in angemessener Zeit eine anderweitige angemessene Entschädigung, insbesondere aus der Berufshaftpflichtversicherung des Arztes, zu erhalten, einen Solidarfonds einzurichten. Hat die Österreichische Ärztekammer Leistungen aus dem Solidarfonds erbracht und stehen dem Patienten aufgrund des erlittenen Schadens Schadenersatzansprüche gegen einen Dritten zu, so gehen diese Ansprüche bis zur Höhe des der Österreichischen Ärztekammer erwachsenden Aufwands auf die Österreichische Ärztekammer über. Näheres hat die Österreichische Ärztekammer in der Satzung oder in einer gesonderten Verordnung zu regeln, in der auch festzulegen ist, dass für vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 122/2006 erlittene Schäden Leistungen aus dem Solidarfonds zu erbringen sind.
-(4) In der Schlichtungsordnung (Abs. 2 Z 6) sind die unter Bedachtnahme auf das Ansehen der österreichischen Ärzteschaft erforderlichen näheren Vorschriften über das Schlichtungsverfahren (§ 94), über die Aufgaben des Schlichtungsausschusses, seine Zusammensetzung und die Bestellung seiner Mitglieder, ferner über die Funktionsdauer und örtliche Zuständigkeit des Schlichtungsausschusses zu treffen.
-(5) Beschlüsse der Österreichischen Ärztekammer dürfen bestehenden Vorschriften nicht widersprechen.
-(6) Der Österreichischen Ärztekammer obliegt es ferner, ein Disziplinarregister zu führen, in das jede in Rechtskraft erwachsene Disziplinarstrafe unter Angabe der Personaldaten des Kammerangehörigen sowie der Daten des verurteilenden Erkenntnisses einzutragen ist.
-(7) Die Österreichische Ärztekammer ist im Sinne des DSG 2000 zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Ärzte sowie zur Übermittlung von öffentlichen Daten (§ 27) der Ärzte ermächtigt.
-(8) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, sind dieser unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
-(9) Die Österreichische Ärztekammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Verordnungen, Richtlinien oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
+**Solidarfonds**
+§ 118. (1) Die Österreichische Ärztekammer hat zum Zweck der finanziellen Unterstützung und Entlastung von Patienten, die durch schuldhaftes widerrechtliches ärztliches Handeln durch freiberuflich tätige Ärzte einschließlich Gesellschafter von Gruppenpraxen einen Schaden erlitten haben und für die keine Aussicht besteht, in angemessener Zeit eine anderweitige angemessene Entschädigung, insbesondere aus der Berufshaftpflichtversicherung des Arztes, zu erhalten, einen Solidarfonds einzurichten.
+(2) Hat die Österreichische Ärztekammer Leistungen aus dem Solidarfonds erbracht und stehen dem Patienten aufgrund des erlittenen Schadens Schadenersatzansprüche gegen einen Dritten zu, so gehen diese Ansprüche bis zur Höhe des der Österreichischen Ärztekammer erwachsenden Aufwands auf die Österreichische Ärztekammer über.
+(3) Näheres hat die Österreichische Ärztekammer in der Satzung oder in einer gesonderten Verordnung zu regeln, in der auch festzulegen ist, dass für vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 122/2006 erlittene Schäden Leistungen aus dem Solidarfonds zu erbringen sind.
 
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR40114454","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -1722,7 +1818,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 - 3. die Qualitätskontrolle sowie
 - 4. die Führung eines Qualitätsregisters.
 (3) Die Meldungen gemäß § 49 Abs. 2a sowie die Ergebnisse der Evaluierung und Kontrolle sind in ein Qualitätsregister aufzunehmen und zu anonymisieren.
-(4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Gesellschaft für Qualitätssicherung - erforderlichenfalls unter Setzung einer angemessenen Frist - den Arzt oder die Gruppenpraxis zur Behebung des Mangels aufzufordern. Die Landesärztekammern haben die Gesellschaft bei der anschließenden Kontrolle der Mängelbehebung zu unterstützen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Gesellschaft Disziplinaranzeige beim Disziplinaranwalt der Österreichischen Ärztekammer zu erstatten.
+(4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Gesellschaft für Qualitätssicherung - erforderlichenfalls unter Setzung einer angemessenen Frist - den Arzt oder die Gruppenpraxis zur Behebung des Mangels aufzufordern. Anschließend ist eine Kontrolle der Mängelbehebung durchzuführen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Gesellschaft Disziplinaranzeige beim Disziplinaranwalt der Österreichischen Ärztekammer zu erstatten.
 (5) Auf Anfrage eines gesetzlichen Krankenversicherungsträgers sowie einer Krankenfürsorgeeinrichtung sind die Ergebnisse der Evaluierung eines Vertragsarztes oder einer Vertragsgruppenpraxis dem anfragenden Vertragspartner bekannt zu geben. Von Kontrollen ärztlicher Ordinationsstätten oder Gruppenpraxen sind der anfragende gesetzliche Krankenversicherungsträger oder die anfragende Krankenfürsorgeeinrichtung zu informieren, wobei diesen das Recht zusteht, einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer anfragenden gesetzlichen Krankenversicherungsträger bzw. Krankenfürsorgeeinrichtungen steht diesen das Recht zu, gemeinsam einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen.
 (6) Die Ergebnisse der Evaluierung und Kontrolle sind dem Bundesminister für Gesundheit und Frauen anonymisiert zur Verfügung zu stellen.
 
@@ -1739,8 +1835,8 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 <!-- {"label":"§ 118c","id":"NOR40114455","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Verordnung zur Qualitätssicherung der ärztlichen Versorgung**
-§ 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung sowie der Bundeskurie der niedergelassenen Ärzte die zu evaluierenden Kriterien (§ 118a Abs. 2 Z 1), die Kontrolle der Evaluierungsergebnisse, die Kriterien für die diesbezügliche elektronische Datenübermittlung sowie das von der Gesellschaft zu führende Qualitätsregister durch Verordnung jeweils für eine Geltungsdauer von fünf Jahren zu regeln. Diese Verordnung ist im Sinne des § 49 laufend weiter zu entwickeln. Die Verordnung ist bis spätestens 1. Jänner 2005 erstmals zur Genehmigung vorzulegen und in der Folge regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die genannten Erfordernisse anzupassen.
-(2) Die Verordnung ist dem Bundesminister für Gesundheit und Frauen spätestens drei Monate vor Ablauf der fünfjährigen Geltungsdauer (Abs. 1) zur aufsichtsbehördlichen Genehmigung vorzulegen.
+§ 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung sowie der Bundeskurie der niedergelassenen Ärzte die zu evaluierenden Kriterien (§ 118a Abs. 2 Z 1), die Kontrolle der Evaluierungsergebnisse, die Kriterien für die diesbezügliche elektronische Datenübermittlung sowie das von der Gesellschaft zu führende Qualitätsregister durch Verordnung jeweils für eine Geltungsdauer von fünf Jahren zu regeln. Diese Verordnung ist im Sinne des § 49 laufend weiter zu entwickeln. Die Verordnung ist regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die genannten Erfordernisse anzupassen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 144/2009)
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12142757","since":"1998-11-11"} -->
@@ -1792,7 +1888,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 - 3. die Festsetzung einer Schlichtungsordnung,
 - 4. die Festsetzung der Satzung, einer Geschäftsordnung, einer Umlagenordnung sowie einer Dienstordnung für das Personal der Österreichischen Ärztekammer,
 - 5. die Festsetzung einer Diäten- und Reisegebührenordnung (Tag- und Nächtigungsgelder, Fahrtkostenersatz) einschließlich Gebühren (feste Aufwandsentschädigungen, Sitzungsgelder, Bearbeitungsgebühren) für Funktionäre, Referenten und sonstige Beauftragte der Österreichischen Ärztekammer sowie für die nach diesem Bundesgesetz bestellten Disziplinarorgane,
-- 6. die Erlassung von Vorschriften und Richtlinien gemäß § 118 Abs. 2 Z 13a bis 16 und 19 ausgenommen jener über den Lehr- und Lernzielkatalog,
+- 6. die Beschlussfassung über die Verordnungen gemäß § 117 Abs. 2 Z 4 bis 11 und § 117c Abs. 2 Z 1 bis 9,
 - 7. die Beschlussfassung in allen Angelegenheiten, die in die Zuständigkeit des Vorstandes gemäß § 123 Abs. 3 fallen und deren Entscheidung sich die Vollversammlung vorbehalten hat, oder die der Kammervorstand der Vollversammlung auf Grund ihrer besonderen Wichtigkeit vorlegt.
 
 ## § 123
@@ -1801,7 +1897,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 **Vorstand**
 § 123. (1) Der Vorstand der Österreichischen Ärztekammer besteht aus den Präsidenten der Ärztekammern sowie den Bundeskurienobmännern und deren beiden Stellvertretern. Im Falle seiner Verhinderung ist der Präsident einer Ärztekammer berechtigt, aus dem Kreis seiner Vizepräsidenten einen Stellvertreter namhaft zu machen.
 (2) Die Sitzungen des Vorstandes werden vom Präsidenten der Österreichischen Ärztekammer einberufen und geleitet. Der Vorstand ist beschlussfähig, wenn mindestens zwei Drittel seiner Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse des Vorstandes ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich.
-(3) Dem Vorstand obliegt die Durchführung aller der Österreichischen Ärztekammer gemäß § 118 dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind. Dazu gehören auch:
+(3) Dem Vorstand obliegt die Durchführung aller der Österreichischen Ärztekammer gemäß §§ 117b und 117c dieses Bundesgesetzes oder nach anderen Vorschriften übertragenen Aufgaben, soweit diese nach diesem Bundesgesetz nicht ausdrücklich anderen Organen zugewiesen sind. Dazu gehören auch:
 - 1. die Wahrnehmung der Interessen der Ärzteschaft im Zusammenhang mit Vereinbarungen gemäß Artikel 15a B-VG, die das Gesundheitswesen, im Speziellen die Organisation und Finanzierung, betreffen, insbesondere mit der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 73/2005, sowie
 - 2. die Erstattung von koordinierenden Empfehlungen gemäß § 125 Abs. 7.
 (4) Der Vorstand kann einer Kurienversammlung einzelne Angelegenheiten mit einer Mehrheit von Zweidrittel der abgegebenen gültigen Stimmen zur Entscheidung zuweisen.
@@ -1821,7 +1917,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 § 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer.
 (2) Der Präsident, ein Vizepräsident sowie der Finanzreferent und sein Stellvertreter werden von der Vollversammlung aus dem Kreis der Präsidenten der Ärztekammern in je einem Wahlgang für die Dauer von fünf Jahren gewählt. Hiebei sind der Präsident, ein Vizepräsident, der Finanzreferent und dessen Stellvertreter in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen zu wählen. Wird bei der ersten Wahl des Präsidenten, des zu wählenden Vizepräsidenten, des Finanzreferenten und dessen Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
 (3) Die Obmänner der Bundeskurien sind Vizepräsidenten.
-(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Er entscheidet über die Notwendigkeit von Eignungsprüfungen gemäß § 37 Abs. 7. Jede Ausfertigung von Geschäftsstücken der Österreichischen Ärztekammer, die eine finanzielle Angelegenheit betrifft, ist vom Finanzreferenten unter Beisetzung der Funktionsbezeichnung „Finanzreferent“ mitzuzeichnen. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
+(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Er entscheidet mit Bescheid als erste und letzte Instanz in den Verfahren gemäß § 15 Abs. 6, § 27 Abs. 10 und 11 sowie § 59 Abs. 3. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
 (5) Geschäftsstücke der Bundeskurien sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zu Grunde liegende Beschluss
 - 1. die Kurienkompetenzen übersteigt,
 - 2. rechtswidrig zustande gekommen ist oder
@@ -1854,11 +1950,11 @@ Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Rec
 - 5. die Bestellung von Referenten für bestimmte Kurienaufgaben sowie
 - 6. die Entscheidung in gemäß § 123 Abs. 4 übertragenen Angelegenheiten.
 (4) Der Bundeskurie der niedergelassenen Ärzte obliegen mit dem Ziel der Wahrnehmung und Förderung der beruflichen, wirtschaftlichen und sozialen Interessen der niedergelassenen Ärzte ausschließlich folgende Angelegenheiten:
-- 1. die Vertretung der Arbeitgeberinteressen der niedergelassenen Ärzte, insbesondere der Abschluss von Kollektivverträgen (§ 118 Abs. 2 Z 18),
+- 1. die Vertretung der Arbeitgeberinteressen der niedergelassenen Ärzte, insbesondere der Abschluss von Kollektivverträgen (§ 117b Abs. 1 Z 2),
 - 2. der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeanstalten einschließlich Vereinbarungen über die Zahl und Verteilung der Vertragsärzte (nicht aber Vereinbarungen über die Auswahl von Bewerbern um Kassenstellen),
 - 3. die Wahrnehmung von Angelegenheiten der hausapothekenführenden Ärzte, insbesondere der Abschluss und die Lösung von Gesamtverträgen und sonstigen Vereinbarungen mit den Trägern der Sozialversicherung und Krankenfürsorgeeinrichtungen,
 - 4. der Abschluss und die Lösung von Vereinbarungen über die Honorierung vorübergehender ärztlicher Leistungen in Krankenanstalten,
-- 5. die Erlassung von Honorarrichtlinien für privatärztliche Leistungen,
+- 5. Beschlussfassung über die Empfehlung über die angemessene Honorierung privatärztlicher Leistungen (§ 117b Abs. 2 Z 10),
 - 6. die Durchführung von Ausbildungen und Schulungen des ärztlichen Hilfspersonals,
 - 7. die Einrichtung eines ärztlichen Not- und Bereitschaftsdienstes,
 - 8. die Wahrnehmung von Angelegenheiten der Wahlärzte,
@@ -1902,17 +1998,21 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 <!-- {"label":"§ 128a","id":"NOR40114460","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
 **Ausbildungskommission**
-§ 128a. (1) Die Ausbildungskommission besteht aus den Vorsitzenden der in den Ärztekammern in den Bundesländern eingerichteten Ausbildungskommissionen (§ 82 Abs. 2) sowie aus zwei vom Vorstand der Österreichischen Ärztekammer aus seiner Mitte nominierten Mitgliedern. Die Ausbildungskommission wählt für die Dauer der Funktionsperiode der Vollversammlung aus der Mitte der Vorsitzenden der Ausbildungskommissionen der Ärztekammern in den Bundesländern in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen den Vorsitzenden und seinen Stellvertreter.
-(2) Der Vorsitzende beruft die Sitzungen der Ausbildungskommission ein, setzt die Tagesordnung fest und leitet die Sitzungen. Im Falle der Verhinderung des Vorsitzenden und des Stellvertreters tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Ausbildungskommission in die Funktion des Vorsitzenden ein.
+§ 128a. (1) Die Ausbildungskommission besteht aus elf vom Vorstand der Österreichischen Ärztekammer bestellten Mitgliedern, wobei zwei Mitglieder dem Vorstand der Österreichischen Ärztekammer und je ein Mitglied der in den Bundesländern eingerichteten Ärztekammern angehören müssen. Den Ärztekammern in den Bundesländern steht jeweils ein Vorschlagsrecht für die Bestellung eines Mitgliedes zu. Die Ausbildungskommission hat für die Dauer der Funktionsperiode der Vollversammlung in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen aus ihrer Mitte den Vorsitzenden und seinen Stellvertreter zu wählen. Näheres hat die Österreichische Ärztekammer in der Geschäftsordnung gemäß Abs. 7 festzulegen.
+(2) Der Vorsitzende hat die Sitzungen der Ausbildungskommission einzuberufen, die Tagesordnung festzusetzen und die Sitzungen zu leiten. Im Fall der Verhinderung des Vorsitzenden und des Stellvertreters tritt für die Dauer der Verhinderung das an Jahren älteste Mitglied der Ausbildungskommission in die Funktion des Vorsitzenden ein.
 (3) Der Präsident der Österreichischen Ärztekammer und der Vorsitzende des Bildungsausschusses sind berechtigt, an den Sitzungen der Ausbildungskommission teilzunehmen und Anträge zu stellen.
-(4) Der Ausbildungskommission obliegt
-- 1. die Entscheidung in Verfahren gemäß §§ 9 bis 13, 14, 15, 32, 33 und 35,
-- 2. die Feststellung der Gleichwertigkeit gemäß 39 Abs. 2 sowie die Feststellung der Eignungsprüfung gemäß § 5a Abs. 2 in Verbindung mit § 27 Abs. 11,
-- 3. die Beantwortung von individuellen an die Ausbildungskommission herangetragenen Anfragen, sofern sie über den Einzelfall hinausgehende Bedeutung haben, sowie
-- 4. die Erstattung von Berichten und Vorschlägen an andere Organe der Österreichischen Ärztekammer.
-(5) Die Ausbildungskommission ist beschlussfähig, wenn zumindest sieben Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme.
-(6) Für die Beschlüsse der Ausbildungskommission ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Über jeden Antrag ist gesondert abzustimmen.
-(7) Nähere Vorschriften über die Struktur und Aufgaben der Ausbildungskommission sind von der Österreichischen Ärztekammer durch Geschäftsordnung festzulegen.
+(4) Die Ausbildungskommission ist beschlussfähig, wenn zumindest sieben Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse der Ausbildungskommission ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Über jeden Antrag ist gesondert abzustimmen.
+(5) Der Ausbildungskommission obliegt
+- 1. die Entscheidung in Verfahren gemäß §§ 12, 12a, 14 und 39 Abs. 2 als erste und letzte Instanz,
+- 2. die Entscheidung in Verfahren gemäß §§ 9 bis 11, 13, 32 bis 35 als erste Instanz,
+- 3. die Überprüfung der Qualität der Ausbildung von Ärzten in anerkannten Ausbildungsstätten und der Ausbildung zum Arbeitsmediziner gemäß § 38 in anerkannten Ausbildungslehrgängen an Ort und Stelle (Visitation), gegebenenfalls mit Unterstützung der gemäß § 82 eingerichteten beratenden Ausschüsse und unter Beiziehung fachkundiger Personen,
+- 4. die Beantwortung von individuellen an die Ausbildungskommission herangetragenen Anfragen, sofern sie eine über den Einzelfall hinausgehende Bedeutung haben, sowie
+- 5. die Erstattung von Berichten und Vorschlägen an andere Organe der Österreichischen Ärztekammer sowie der Ärztekammern in den Bundesländern.
+(6) Zum Zweck der Visitation haben die zur Ausbildung von Ärzten und Arbeitsmedizinern gemäß § 38 berechtigten Einrichtungen und Personen den von der Österreichischen Ärztekammer beauftragten fachkundigen Personen
+- 1. Zutritt zu gestatten,
+- 2. in alle Unterlagen, die die Ausbildung der Ärzte betreffen, Einsicht zu gewähren und
+- 3. alle erforderlichen Auskünfte zu erteilen.
+(7) Die Österreichische Ärztekammer hat nähere Vorschriften über die Struktur und Aufgaben der Ausbildungskommission in der Geschäftsordnung festzulegen.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40072049","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -2379,7 +2479,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 
 **10. Abschnitt**
 **Vollzug der Entscheidungen**
-§ 186. Jede in Rechtskraft erwachsene Disziplinarstrafe ist in ein von der Österreichischen Ärztekammer zu führendes Disziplinarregister einzutragen (§ 118 Abs. 6). Den Präsidenten der Ärztekammern in den Bundesländern sind Abschriften der Eintragungen, die Kammerangehörige ihrer Kammern betreffen, zu übermitteln. Von der Disziplinarstrafe nach § 139 Abs. 1 Z 3 und 4 sind die zuständige Bezirksverwaltungsbehörde sowie das zuständige Amt der Landesregierung zu verständigen.
+§ 186. Jede in Rechtskraft erwachsene Disziplinarstrafe ist in ein von der Österreichischen Ärztekammer zu führendes Disziplinarregister einzutragen (§ 117b Abs. 1 Z 23). Den Präsidenten der Ärztekammern in den Bundesländern sind Abschriften der Eintragungen, die Kammerangehörige ihrer Kammern betreffen, zu übermitteln. Von der Disziplinarstrafe nach § 139 Abs. 1 Z 3 und 4 sind die zuständige Bezirksverwaltungsbehörde sowie das zuständige Amt der Landesregierung zu verständigen.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR40022965","since":"2002-01-01"} -->
@@ -2460,27 +2560,101 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des dritten Haupt
 
 **4. Hauptstück**
 **Aufsichtsrecht**
-§ 195. (1) Die Ärztekammern in den Bundesländern unterstehen der Aufsicht der örtlich zuständigen Landesregierung. Die Österreichische Ärztekammer untersteht der Aufsicht des Bundesministers für Arbeit, Gesundheit und Soziales.
-(2) Die von den Ärztekammern in den Bundesländern beschlossenen Kammersatzungen, Satzungen des Wohlfahrtsfonds, Geschäftsordnungen, Jahresvoranschläge, Rechnungsabschlüsse sowie die Umlagen- und Beitragsordnungen bedürfen für ihre Wirksamkeit der Genehmigung der örtlich zuständigen Landesregierung. Die Genehmigung ist zu erteilen, wenn die zu genehmigenden Akte diesem Bundesgesetz nicht widersprechen. Die Genehmigung hinsichtlich der Satzungen des Wohlfahrtsfonds, Jahresvoranschläge, Rechnungsabschlüsse sowie die Umlagen- und Beitragsordnungen gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von drei Monaten nach Einlangen des Beschlusses hierüber entscheidet; die Genehmigung hinsichtlich der Kammersatzungen und Geschäftsordnungen gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von sechs Monaten nach Einlangen des Beschlusses hierüber entscheidet. Die Hinweise auf die Beschlussfassung der Dienst-, Bezugs- und Pensionsordnungen, Kammersatzungen, Satzungen des Wohlfahrtsfonds, Geschäftsordnungen, Jahresvoranschläge, Rechnungsabschlüsse sowie die Umlagen- und Beitragsordnungen sind in den Mitteilungen der Ärztekammern kundzumachen. Gleichzeitig mit der Kundmachung in den Mitteilungen der Ärztekammern sind die Verordnungen durch die jeweilige Ärztekammer im Volltext einschließlich des Kundmachungszeitpunkts im Internet auf der Homepage der jeweiligen Ärztekammer allgemein zugänglich kundzumachen. Soweit die Verordnungen keinen späteren In-Kraft-Tretens-Zeitpunkt vorsehen und Abs. 4 oder 5 nicht zur Anwendung kommt, treten die Verordnungen nach Ablauf des Tages der Kundmachung im Internet in Kraft.
-(2a) Der Präsident kann einen in Aussicht genommenen genehmigungspflichtigen Beschluss vor der Beschlussfassung der Aufsichtsbehörde zur provisorischen Genehmigung übermitteln. Die Aufsichtsbehörde kann den in Aussicht genommenen genehmigungspflichtigen Beschluss provisorisch genehmigen. Wird eine provisorische Genehmigung erteilt und in der Folge der Beschluss mit dem der provisorischen Genehmigung zugrundeliegenden Wortlaut gefasst, so gilt die Genehmigung der Aufsichtsbehörde gemäß Abs. 2 mit dem Datum der Beschlussfassung als erteilt. Über derartige Beschlüsse ist die Aufsichtsbehörde binnen 14 Tagen zu informieren.
-(3) Die von der Österreichischen Ärztekammer beschlossene Satzung, Geschäftsordnung, Umlagen- und Beitragsordnung, ferner der Jahresvoranschlag sowie der Rechnungsabschluss bedürfen für ihre Wirksamkeit der Genehmigung des Bundesministers für soziale Sicherheit und Generationen. Die Genehmigung ist zu erteilen, wenn die zu genehmigenden Akte diesem Bundesgesetz nicht widersprechen. Die genehmigten Akte werden unbeschadet der Abs. 4 und 5 mit dem Datum der Genehmigung durch die Aufsichtsbehörde wirksam. Die Genehmigung gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von drei Monaten nach Einlangen des Beschlusses hierüber entscheidet. Abs. 2a ist auf genehmigungspflichtige Akte der Österreichischen Ärztekammer sinngemäß anzuwenden.
-(4) Als Zeitpunkt für die Wirksamkeit der von den Ärztekammern erlassenen Umlagenordnungen und der Festsetzung des Beitrages für einen gemeinsamen Wohlfahrtsfonds bei der Österreichischen Ärztekammer (§ 134) gilt ungeachtet des Zeitpunktes der Genehmigung durch die Aufsichtsbehörde jedenfalls der 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen bzw. der Beitrag festgesetzt wurde.
-(5) Bestimmungen der Beitragsordnung oder der Satzung des Wohlfahrtsfonds einer Ärztekammer in den Bundesländern oder der Österreichischen Ärztekammer treten ohne Rücksicht auf den Zeitpunkt der Genehmigung durch die Aufsichtsbehörde im Hinblick auf die damit verbundenen Beitrags- und Leistungsverpflichtungen mit dem von der Vollversammlung bestimmten Zeitpunkt, der jedoch nicht vor dem 1. Jänner des drittvorangegangenen Kalenderjahres liegen darf, in Kraft.
-(6) Die Beschlüsse gemäß § 118 Abs. 2 Z 14 und 15 sind dem Bundesminister für Gesundheit und Frauen innerhalb von vierzehn Tagen nach Beschlussfassung schriftlich zur Kenntnis zu bringen. Die Hinweise auf die Beschlüsse sind frühestens acht Wochen nach Einlangen des Beschlusses in der Österreichischen Ärztezeitung kundzumachen. Die Beschlüsse treten mit der Kundmachung in Kraft. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung sind die Beschlüsse durch die Österreichische Ärztekammer im Volltext einschließlich des Kundmachungszeitpunkts im Internet auf der Homepage der Österreichischen Ärztekammer allgemein zugänglich zu verlautbaren.
-(6a) Die Erlassung der Verordnung über die Einhebung einer Bearbeitungsgebühr gemäß § 13b (§ 118 Abs. 2 Z 14a) bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die Österreichische Ärztekammer zusätzlich eine detaillierte Kalkulation aller mit den Verfahren gemäß § 13b verbundenen Kosten zur Ermittlung einer kostendeckenden Gebühr vorlegt und die zu genehmigende Verordnung diesem Bundesgesetz nicht widerspricht. Die Genehmigung gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von drei Monaten nach Einlangen hierüber entscheidet. Der Hinweis auf die Beschlussfassung der Verordnung gemäß § 13b ist in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung ist die Verordnung durch die Österreichische Ärztekammer im Volltext einschließlich des Kundmachungszeitpunkts im Internet auf der Homepage der Österreichischen Ärztekammer allgemein zugänglich kundzumachen. Soweit die Verordnung keinen späteren In-Kraft-Tretens-Zeitpunkt vorsieht, tritt die Verordnung nach Ablauf des Tages der Kundmachung im Internet in Kraft.
-(6b) Die Erlassung der Verordnungen gemäß § 24 Abs. 2 (§ 118 Abs. 2 Z 13b) und gemäß § 26 Abs. 3 (§ 118 Abs. 2 Z 13b) bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die zu genehmigende Verordnung diesem Bundesgesetz und der Verordnung der Bundesministerin für Gesundheit und Frauen über die Ausbildung zur Ärztin für Allgemeinmedizin/zum Arzt für Allgemeinmedizin und zur Fachärztin/zum Facharzt (Ärztinnen-/Ärzte-Ausbildungsordnung 2006 – ÄAO 2006) gemäß § 24 Abs. 1 nicht widerspricht und dem aktuellen Stand der medizinischen Wissenschaft entspricht. Die Genehmigung gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von vier Monaten nach Einlangen hierüber entscheidet.
-(6c) Die Verordnungen gemäß § 24 Abs. 2 und § 26 Abs. 3 sind von der Österreichischen Ärztekammer nach Kundmachung der Verordnung gemäß § 24 Abs. 1 des Bundesministers für Gesundheit und Frauen gemäß Abs. 6d kundzumachen.
-(6d) Die Hinweise auf die Beschlussfassungen der Verordnungen gemäß § 24 Abs. 2 und § 26 Abs. 3 sind in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung sind die Verordnungen durch die Österreichische Ärztekammer im Volltext einschließlich des Kundmachungszeitpunkts im Internet auf der Homepage der Österreichischen Ärztekammer allgemein zugänglich kundzumachen. Die Verordnungen gemäß § 24 Abs. 2 und § 26 Abs. 3 treten zum Zeitpunkt des In-Kraft-Tretens der Verordnung gemäß § 24 Abs. 1 in Kraft. Änderungen dieser Verordnungen treten, sofern kein späteres In-Kraft-Treten vorgesehen wird, nach Ablauf des Tages der Kundmachung im Internet in Kraft.
-(6e) Die Erlassung der Ärzteliste-Verordnung gemäß § 29 Abs. 3 (§ 118 Abs. 2 Z 13a) bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die zu genehmigende Verordnung diesem Bundesgesetz nicht widerspricht. Die Genehmigung gilt als erteilt, wenn die Aufsichtsbehörde nicht innerhalb von drei Monaten nach Einlangen hierüber entscheidet. Der Hinweis auf die Beschlussfassung der Verordnung gemäß § 29 Abs. 3 ist in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung ist die Verordnung durch die Österreichische Ärztekammer im Volltext einschließlich des Kundmachungszeitpunkts im Internet auf der Homepage der Österreichischen Ärztekammer allgemein zugänglich kundzumachen. Soweit die Verordnung keinen späteren In-Kraft-Tretens-Zeitpunkt vorsieht, tritt die Verordnung nach Ablauf des Tages der Kundmachung im Internet in Kraft.
-(6f) Die Erlassung einer Verordnung gemäß § 118c bedarf der Genehmigung des Bundesministers für Gesundheit und Frauen. Die Genehmigung ist zu erteilen, wenn die zu genehmigende Verordnung diesem Bundesgesetz, insbesondere den in § 49 festgelegten Pflichten des Arztes, auch auf dem Gebiet der Qualitätssicherung, entspricht. Der Hinweis auf die Beschlussfassung der Verordnung gemäß § 118c ist in der Österreichischen Ärztezeitung kundzumachen. Gleichzeitig mit der Kundmachung in der Österreichischen Ärztezeitung ist die Verordnung durch die Österreichische Ärztekammer im Volltext einschließlich des Kundmachungszeitpunkts im Internet auf der Homepage der Österreichischen Ärztekammer allgemein zugänglich kundzumachen. Soweit die Verordnung keinen späteren In-Kraft-Tretens-Zeitpunkt vorsieht, tritt die Verordnung nach Ablauf des Tages der Kundmachung im Internet in Kraft.
-(7) Der Genehmigung des Bundesministers für Arbeit, Gesundheit und Soziales bedarf die Bestellung
-- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreter (§ 140 Abs. 3);
-- 2. des Disziplinaranwaltes und seiner Stellvertreter beim Disziplinarrat (§ 141);
+**Allgemeine Aufsicht über die Ärztekammern in den Bundesländern**
+§ 195. (1) Die Ärztekammern in den Bundesländern unterstehen der Aufsicht der örtlich zuständigen Landesregierung.
+(2) Die Ärztekammern in den Bundesländern sind verpflichtet, der Aufsichtsbehörde die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen.
+(3) Die Aufsichtsbehörde kann im Einzelfall von den Ärztekammern in den Bundesländern gefasste Beschlüsse zur Vorlage anfordern. Die Ärztekammern in den Bundesländern sind verpflichtet, diese Beschlüsse der Aufsichtsbehörde vorzulegen.
+(4) Die Aufsichtsbehörde hat die gemäß Abs. 3 vorgelegten Beschlüsse aufzuheben, sofern sie gegen bestehende Vorschriften verstoßen. Für die Aufhebung von Beschlüssen über Verordnungen ist § 195a anzuwenden.
+(5) Die Ärztekammern in den Bundesländern haben die Aufhebung gemäß Abs. 4 unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
+
+## § 195a
+<!-- {"label":"§ 195a","id":"NOR40114472","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Verordnungen der Ärztekammern in den Bundesländern**
+§ 195a. (1) Die Ärztekammern in den Bundesländern haben bei der Erlassung von Verordnungen im Hinblick auf die gebotene Rechtssprache, Rechtstechnik und formelle Gestaltung diesbezüglich bestehende Grundsätze der örtlich zuständigen Landesregierung zu berücksichtigen.
+(2) Die Ärztekammern in den Bundesländern haben Verordnungen unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
+(3) Verordnungen treten, sofern diese keinen anderen Inkrafttretens-Zeitpunkt vorsehen, mit Ablauf des Tages der Freigabe zur Abfrage im Internet in Kraft.
+(4) Die Umlagenordnung sowie Änderungen der Umlagenordnung dürfen von den Ärztekammern in den Bundesländern im Hinblick auf die damit verbundenen Beitrags- und Leistungsverpflichtungen bereits mit 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen worden ist, in Kraft gesetzt werden.
+(5) Die Beitragsordnung und die Satzung des Wohlfahrtsfonds sowie Änderungen dieser Verordnungen dürfen im Hinblick auf die damit verbundenen Beitrags- und Leistungsverpflichtungen rückwirkend in Kraft gesetzt werden, wobei der Zeitpunkt des Inkrafttretens nicht vor dem 1. Jänner des drittvorangegangenen Kalenderjahres liegen darf.
+(6) Die Ärztekammern in den Bundesländern haben sämtliche gefassten Beschlüsse über Verordnungen der Aufsichtsbehörde vorzulegen.
+(7) Die Aufsichtsbehörde hat die vorgelegte Verordnung aufzuheben, sofern sie gegen Bestimmungen dieses Bundesgesetzes oder sonstige gesetzliche Vorschriften verstößt.
+(8) Wenn nur einzelne Verordnungsbestimmungen gesetzwidrig sind und die Vollziehbarkeit der Verordnung trotz Fehlens dieser gesetzwidrigen Bestimmungen gewährleistet ist, kann die Aufsichtsbehörde anstelle der Aufhebung der Verordnung eine auf diese einzelnen gesetzwidrigen Verordnungsbestimmungen bezogene Teilaufhebung vornehmen.
+(9) Die Aufhebung der Verordnung bewirkt ein Außerkrafttreten der Verordnung zum Zeitpunkt ihrer Aufhebung. Die Aufhebung von Verordnungsbestimmungen bewirkt ein Außerkrafttreten dieser Verordnungsbestimmungen zum Zeitpunkt ihrer Aufhebung.
+(10) Die Ärztekammern in den Bundesländern haben die Aufhebung oder Teilaufhebung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
+
+## § 195b
+<!-- {"label":"§ 195b","id":"NOR40114473","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Amtsenthebung der Organe der Ärztekammern in den Bundesländern**
+§ 195b. (1) Wenn Organe der Ärztekammer
+- 1. Befugnisse überschreiten oder
+- 2. Aufgaben vernachlässigen oder
+- 3. beschlussunfähig werden
+und die Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, hat die örtlich zuständige Landesregierung diese Organe ihres Amtes zu entheben, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der örtlich zuständigen Landesregierung ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
+(2) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 1 Z 3 hat die örtlich zuständige Landesregierung für die Ärztekammer einen Regierungskommissär zu ernennen, der die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der Regierungskommissär ist aus dem Kreis der Bediensteten der örtlich zuständigen Landesregierung zu bestellen. Ihm ist ein zweigliedriger Beirat aus dem Kreis der Kammerangehörigen zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs einem Bundesland erwachsenden Kosten sind von der Ärztekammer zu tragen.
+
+## § 195c
+<!-- {"label":"§ 195c","id":"NOR40114474","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Allgemeine Aufsicht über die Österreichische Ärztekammer**
+§ 195c. (1) Die Österreichische Ärztekammer untersteht im eigenen Wirkungsbereich der Aufsicht des Bundesministers für Gesundheit.
+(2) Die Österreichische Ärztekammer ist verpflichtet, dem Bundesminister für Gesundheit die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen.
+(3) Der Bundesminister für Gesundheit kann im Einzelfall von der Österreichischen Ärztekammer gefasste Beschlüsse zur Vorlage anfordern. Die Österreichische Ärztekammer ist verpflichtet, diese Beschlüsse dem Bundesminister für Gesundheit vorzulegen.
+(4) Der Bundesminister für Gesundheit hat die gemäß Abs. 3 vorgelegten Beschlüsse aufzuheben, sofern sie gegen bestehende Vorschriften verstoßen. Für die Aufhebung von Beschlüssen über Verordnungen ist § 195d anzuwenden.
+
+## § 195d
+<!-- {"label":"§ 195d","id":"NOR40114475","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Verordnungen im eigenen Wirkungsbereich der Österreichischen Ärztekammer**
+§ 195d. (1) Die Österreichische Ärztekammer hat bei der Erlassung von Verordnungen im eigenen Wirkungsbereich im Hinblick auf die gebotene Rechtssprache, Rechtstechnik und formelle Gestaltung die Grundsätze des vom Bundeskanzleramt herausgegebenen Handbuchs der Rechtssetzungstechnik zu berücksichtigen.
+(2) Die Österreichische Ärztekammer hat Verordnungen unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
+(3) Verordnungen treten, sofern diese keinen anderen Inkrafttretens-Zeitpunkt vorsehen, mit Ablauf des Tages der Freigabe zur Abfrage im Internet in Kraft.
+(4) Die Umlagen- und Beitragsordnung sowie Änderungen der Umlagen- und Beitragsordnung dürfen von der Österreichischen Ärztekammer im Hinblick auf die damit verbundenen Beitrags- und Leistungsverpflichtungen bereits mit 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen worden ist, in Kraft gesetzt werden.
+(5) Die Österreichische Ärztekammer hat sämtliche gefassten Beschlüsse über Verordnungen dem Bundesminister für Gesundheit vorzulegen.
+(6) Der Bundesminister für Gesundheit hat die vorgelegte Verordnung aufzuheben, sofern sie gegen Bestimmungen dieses Bundesgesetzes oder sonstige gesetzliche Vorschriften verstößt.
+(7) Wenn nur einzelne Verordnungsbestimmungen gesetzwidrig sind und die Vollziehbarkeit der Verordnung trotz Fehlens dieser gesetzwidrigen Bestimmungen gewährleistet ist, kann der Bundesminister für Gesundheit anstelle der Aufhebung der Verordnung eine auf diese einzelnen gesetzwidrigen Verordnungsbestimmungen bezogene Teilaufhebung vornehmen.
+(8) Die Aufhebung der Verordnung bewirkt ein Außerkrafttreten der Verordnung zum Zeitpunkt ihrer Aufhebung. Die Aufhebung von Verordnungsbestimmungen bewirkt ein Außerkrafttreten dieser Verordnungsbestimmungen zum Zeitpunkt ihrer Aufhebung.
+(9) Die Österreichische Ärztekammer hat die Aufhebung oder Teilaufhebung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
+
+## § 195e
+<!-- {"label":"§ 195e","id":"NOR40114476","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Genehmigung von disziplinarrechtlichen Bestellungen**
+§ 195e. Der Genehmigung des Bundesministers für Gesundheit bedarf die Bestellung
+- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreter (§ 140 Abs. 3),
+- 2. des Disziplinaranwaltes und seiner Stellvertreter beim Disziplinarrat (§ 141) sowie
 - 3. der beiden weiteren Beisitzer aus dem Stand der Ärzte beim Disziplinarsenat und ihrer Stellvertreter (§ 180 Abs. 1).
-Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
-(8) Beschlüsse der Organe der Ärztekammern in den Bundesländern bzw. der Österreichischen Ärztekammer, die gegen bestehende Vorschriften verstoßen, sind von der zuständigen Aufsichtbehörde aufzuheben. Die Ärztekammern in den Bundesländern und die Österreichische Ärztekammer haben auf Verlangen der zuständigen Aufsichtsbehörde die von ihr bezeichneten Beschlüsse vorzulegen.
-(9) Die Organe der Ärztekammern in den Bundesländern sowie die Organe der Österreichischen Ärztekammer sind von der zuständigen Aufsichtsbehörde ihres Amtes zu entheben, wenn sie ihre Befugnisse überschreiten, ihre Aufgaben vernachlässigen oder wenn sie beschlußunfähig werden. Im letzteren Fall hat die Landesregierung für die Ärztekammer, der Bundesminister für Arbeit, Gesundheit und Soziales für die Österreichische Ärztekammer, einen Regierungskommissär zu ernennen, der die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der Regierungskommissär ist aus dem Kreis der Bediensteten der Aufsichtsbehörde zu bestellen. Ihm ist ein zweigliedriger Beirat aus dem Kreis der Kammerangehörigen zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs einem Bundesland bzw. dem Bund erwachsenden Kosten sind von der betreffenden Ärztekammer bzw. von der Österreichischen Ärztekammer zu tragen.
-(10) Jeder ordentliche Kammerangehörige ist berechtigt, im Wege seiner Landesärztekammer Einsicht in die im Abs. 3 genannten Akte zu nehmen oder gegen Kostenersatz Kopien zu erhalten.
+Der Bundesminister für Gesundheit hat die Genehmigung zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+
+## § 195f
+<!-- {"label":"§ 195f","id":"NOR40114477","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Weisungsrecht gegenüber der Österreichischen Ärztekammer**
+§ 195f. (1) Die Österreichische Ärztekammer sowie Dritte, derer sich die Österreichische Ärztekammer zur Aufgabenerfüllung bedient, sind im übertragenen Wirkungsbereich bei der Vollziehung der Angelegenheiten einschließlich der Erlassung von Verordnungen an die Weisungen des Bundesministers für Gesundheit gebunden.
+(2) Die Aufhebung weisungswidriger Beschlüsse obliegt dem Bundesminister für Gesundheit.
+
+## § 195g
+<!-- {"label":"§ 195g","id":"NOR40114478","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Verordnungen im übertragenen Wirkungsbereich der Österreichischen Ärztekammer**
+§ 195g. (1) Die Österreichische Ärztekammer hat bei der Erlassung von Verordnungen im übertragenen Wirkungsbereich im Hinblick auf die gebotene Rechtssprache, Rechtstechnik und formelle Gestaltung die Grundsätze des vom Bundeskanzleramt herausgegebenen Handbuchs der Rechtssetzungstechnik zu berücksichtigen.
+(2) Die Österreichische Ärztekammer hat erforderlichenfalls sämtliche Entwürfe von Verordnungen
+- 1. einem Begutachtungsverfahren zu unterziehen, wobei die entsprechenden Begutachtungsstellen vom Bundesminister für Gesundheit zu bestimmen sind,
+- 2. eine detaillierte Auswertung der Begutachtungsstellungnahmen im Rahmen einer Synopse vorzunehmen und
+- 3. gemeinsam mit der Auswertung gemäß Z 2 dem Bundesminister für Gesundheit so rechtzeitig vor Beschlussfassung vorzulegen, dass dieser die Entwürfe zur Verbesserung zurückstellen kann, insbesondere wenn sie gegen bestehende Vorschriften verstoßen.
+(3) Die Österreichische Ärztekammer hat Verordnungen unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren, solange nicht entsprechend einer Verordnung gemäß § 4 Abs. 3 Bundesgesetzblattgesetz (BGBlG), BGBl. I Nr. 100/2003, die Verlautbarung im Bundesgesetzblatt II zu veranlassen ist.
+(4) Der Bundesminister für Gesundheit kann für die Erlassung einer Verordnung gemäß Abs. 1 eine Frist bestimmen. Wird diese Frist von der Österreichischen Ärztekammer nicht eingehalten, so geht die Zuständigkeit zur Erlassung dieser Verordnung auf den Bundesminister für Gesundheit über. Sobald die Österreichische Ärzteammer die Verordnung erlassen hat, tritt die Verordnung des Bundesministers für Gesundheit außer Kraft.
+
+## § 195h
+<!-- {"label":"§ 195h","id":"NOR40114479","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Amtsenthebung der Organe der Österreichischen Ärztekammer**
+§ 195h. (1) Wenn Organe der Österreichischen Ärztekammer im eigenen oder übertragenen Wirkungsbereich
+- 1. Befugnisse überschreiten, insbesondere durch die beharrliche Nichtbefolgung von Weisungen im übertragenen Wirkungsbereich, oder
+- 2. Aufgaben vernachlässigen oder
+- 3. beschlussunfähig werden
+und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, hat der Bundesminister für Gesundheit diese Organe ihres Amtes zu entheben, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes vom Bundesminister für Gesundheit ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
+(2) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 1 Z 3 hat der Bundesminister für Gesundheit für die Österreichische Ärztekammer einen Regierungskommissär zu ernennen, der die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der Regierungskommissär ist aus dem Kreis der Bediensteten des Bundesministeriums für Gesundheit zu bestellen. Ihm ist ein zweigliedriger Beirat aus dem Kreis der Organwalter der Österreichischen Ärztekammer zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs dem Bund erwachsenden Kosten sind von der Österreichischen Ärztekammer zu tragen.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12142834","since":"1998-11-11"} -->
@@ -2719,7 +2893,19 @@ in Kraft.
 ## § 228
 <!-- {"label":"§ 228","id":"NOR40114463","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
 
-§ 228. Mit 20. Oktober 2007 treten, sofern Abs. 2 nicht anderes bestimmt, § 3a samt Überschrift, § 4 samt Überschrift, § 5 samt Überschrift, § 5a samt Überschrift, § 5b samt Überschrift, § 7 Abs. 1, § 8 Abs. 1 erster Satz, § 8 Abs. 4, § 8 Abs. 5 erster Satz, der Entfall des § 14, die Umbenennung des § 14a in § 14, die Überschrift sowie Abs. 1, Abs. 3 Z 1 und Abs. 4 Z 1 des § 14 (neu), § 15 samt Überschrift, § 24 Abs. 1, § 27 samt Überschrift, § 28, § 30 samt Überschrift, § 32 Abs. 1 und 5, § 33 Abs. 1 und 5, § 35 Abs. 1 und 8, § 36 Abs. 1, § 36a Abs. 1, § 37 samt Überschrift, § 43 Abs. 2, § 44, § 59 Abs. 5, § 63, § 67 Abs. 4, § 68 Abs. 1 Z 1, § 118 Abs. 2 Z 14 und Abs. 3 Z 4, der Entfall des § 118 Abs. 3 Z 5 und 6, § 118 Abs. 9, § 128 Abs. 1 Z 1 und 2, der Entfall des § 214 Abs. 4, § 226 und § 227 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2009 in Kraft.
+§ 228. Mit 20. Oktober 2007 treten, § 3a samt Überschrift, § 4 samt Überschrift, § 5 samt Überschrift, § 5a samt Überschrift, § 5b samt Überschrift, § 7 Abs. 1, § 8 Abs. 1 erster Satz, § 8 Abs. 4, § 8 Abs. 5 erster Satz, der Entfall des § 14, die Umbenennung des § 14a in § 14, die Überschrift sowie Abs. 1, Abs. 3 Z 1 und Abs. 4 Z 1 des § 14 (neu), § 15 samt Überschrift, § 24 Abs. 1, § 27 samt Überschrift, § 28, § 30 samt Überschrift, § 32 Abs. 1 und 5, § 33 Abs. 1 und 5, § 35 Abs. 1 und 8, § 36 Abs. 1, § 36a Abs. 1, § 37 samt Überschrift, § 43 Abs. 2, § 44, § 59 Abs. 5, § 63, § 67 Abs. 4, § 68 Abs. 1 Z 1, § 118 Abs. 2 Z 14 und Abs. 3 Z 4, der Entfall des § 118 Abs. 3 Z 5 und 6, § 118 Abs. 9, § 128 Abs. 1 Z 1 und 2, der Entfall des § 214 Abs. 4, § 226 und § 227 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2009 in Kraft.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR40114480","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+
+**Übergangs- und Inkrafttretens-Bestimmungen zur 13. Ärztegesetz-Novelle**
+§ 229. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft und ist, sofern in den Abs. 2 und 3 nicht anderes bestimmt wird, auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2009 ereignen.
+(2) Die Bestimmungen des Ärztegesetzes 1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2009 sind anzuwenden für
+- 1. Entscheidungen in erst- und zweitinstanzlichen Verfahren gemäß §§ 9 bis 13a, § 14 Abs. 6 und 7, § 15 Abs. 6 und 7, § 27 Abs. 10 und 11, §§ 28, 32 bis 35a, 39 Abs. 2 und 3 und § 59 Abs. 3, die mit Ablauf des 31. Dezember 2009 anhängig sind,
+- 2. Entscheidungen in zweitinstanzlichen Verfahren gegen erstinstanzliche Entscheidungen in Verfahren gemäß Z 1, die mit Ablauf des 31. Dezember 2009 anhängig sind,
+- 3. aufsichtsbehördliche Entscheidungen betreffend jene Beschlüsse der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer, die vor Ablauf des 31. Dezember 2009 gefasst werden.
+(3) Die gemäß § 82 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2009 eingerichteten Ausbildungskommissionen gelten bis zum Ablauf der zum 31.12.2009 bestehenden Funktionsperiode als beratende Ausschüsse gemäß § 82 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2009.
+(4) Die Österreichische Ärztekammer hat vor dem 1. Jänner 2010 erlassene Verordnungen bis längstens 31. Dezember 2014 neu zu erlassen.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
