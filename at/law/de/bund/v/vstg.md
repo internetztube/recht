@@ -196,10 +196,10 @@ erlitten hat.
 (2) Die der Entlastung des Beschuldigten dienlichen Umstände sind in gleicher Weise zu berücksichtigen wie die belastenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40095490","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 26","id":"NOR40112954","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Zuständigkeit**
-§ 26. (1) Den Bezirksverwaltungsbehörden steht in erster Instanz die Untersuchung und Bestrafung aller Übertretungen zu, deren Ahndung nicht anderen Verwaltungsbehörden oder den Gerichten zugewiesen ist.
+§ 26. (1) Den Bezirksverwaltungsbehörden steht in erster Instanz die Untersuchung und Bestrafung aller Übertretungen zu, deren Ahndung nicht anderen Verwaltungsbehörden zugewiesen ist.
 (2) Den Bundespolizeidirektionen kommt die Strafbefugnis in erster Instanz im Rahmen ihres Wirkungsbereiches zu.
 
 ## § 27
@@ -279,12 +279,12 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 - 3. der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12063120","since":"1991-02-01"} -->
+<!-- {"label":"§ 36","id":"NOR40112955","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Er ist ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Er darf keinesfalls länger als 24 Stunden angehalten werden.
 (2) Bei der Festnahme und Anhaltung ist unter Achtung der Menschenwürde und mit möglichster Schonung der Person vorzugehen. Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
-(3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, einen Angehörigen oder eine sonstige Person seines Vertrauens und einen Rechtsbeistand zu verständigen; über dieses Recht ist der Festgenommene zu belehren. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
-(4) Für Zwecke des Verwaltungsstrafverfahrens Angehaltene dürfen von ihren Angehörigen und Rechtsbeiständen sowie von den diplomatischen oder konsularischen Vertretern ihres Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
+(3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, eine in § 36a Abs. 1 AVG genannte Person oder eine sonstige Person seines Vertrauens und einen Rechtsbeistand zu verständigen; über dieses Recht ist der Festgenommene zu belehren. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
+(4) Der Angehaltene darf von in § 36a Abs. 1 AVG genannten Personen, von seinen Rechtsbeiständen sowie von den diplomatischen oder konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40024046","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
@@ -309,10 +309,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (5) Die vorläufige Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist oder wenn nicht binnen sechs Monaten gemäß § 37 Abs. 5 der Verfall ausgesprochen wird. § 37 Abs. 4 letzter Satz gilt sinngemäß.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12063123","since":"1991-02-01"} -->
+<!-- {"label":"§ 38","id":"NOR40112956","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Beweise**
-§ 38. Die Verwandten und Verschwägerten des Beschuldigten in auf- und absteigender Linie, seine Geschwisterkinder und Personen, die mit ihm noch näher verwandt sind oder im gleichen Grad verschwägert sind, sein Ehegatte, Wahl- und Pflegeeltern, Wahl- und Pflegekinder, sein Vormund und die Pflegebefohlenen sind von der Verbindlichkeit zur Ablegung eines Zeugnisses auch dann befreit, wenn die in § 49 Abs. 1 Z 1 AVG vorgesehenen Voraussetzungen nicht vorliegen.
+**Zeugen**
+§ 38. Die Angehörigen (§ 36a AVG) des Beschuldigten, die mit seiner Obsorge betrauten Personen, sein Sachwalter und seine Pflegebefohlenen sind von der Aussagepflicht befreit.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12063124","since":"1991-02-01"} -->

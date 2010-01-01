@@ -77,13 +77,13 @@ language_status: "official"
 § 9. Insoweit die persönliche Rechts- und Handlungsfähigkeit von Beteiligten in Frage kommt, ist sie von der Behörde, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, nach den Vorschriften des bürgerlichen Rechts zu beurteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40095815","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40112950","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Vertreter**
 § 10. (1) Die Beteiligten und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch eigenberechtigte natürliche Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen. Bevollmächtigte haben sich durch eine schriftliche, auf Namen oder Firma lautende Vollmacht auszuweisen. Vor der Behörde kann eine Vollmacht auch mündlich erteilt werden; zu ihrer Beurkundung genügt ein Aktenvermerk. Schreitet eine zur berufsmäßigen Parteienvertretung befugte Person ein, so ersetzt die Berufung auf die ihr erteilte Vollmacht deren urkundlichen Nachweis.
 (2) Inhalt und Umfang der Vertretungsbefugnis richten sich nach den Bestimmungen der Vollmacht; hierüber auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechts zu beurteilen. Die Behörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung des § 13 Abs. 3 von Amts wegen zu veranlassen.
 (3) Als Bevollmächtigte sind solche Personen nicht zuzulassen, die unbefugt die Vertretung anderer zu Erwerbszwecken betreiben.
-(4) Die Behörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Familienmitglieder, Haushaltsangehörige, Angestellte oder durch amtsbekannte Funktionäre von beruflichen oder anderen Organisationen handelt und Zweifel über Bestand und Umfang der Vertretungsbefugnis nicht obwalten.
+(4) Die Behörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Familienmitglieder, in § 36a Abs. 1 genannte Personen, Haushaltsangehörige, Angestellte oder durch amtsbekannte Funktionäre von beruflichen oder anderen Organisationen handelt und Zweifel über Bestand und Umfang der Vertretungsbefugnis nicht obwalten.
 (5) Die Beteiligten können sich eines Rechtsbeistandes bedienen und auch in seiner Begleitung vor der Behörde erscheinen.
 (6) Die Bestellung eines Bevollmächtigten schließt nicht aus, daß der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
 
@@ -280,7 +280,7 @@ language_status: "official"
 § 36. Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40104715","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 36a","id":"NOR40112951","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **7. Abschnitt: Begriffsbestimmungen**
 **Angehörige**
@@ -288,9 +288,11 @@ language_status: "official"
 - 1. der Ehegatte,
 - 2. die Verwandten in gerader Linie und die Verwandten zweiten, dritten und vierten Grades in der Seitenlinie,
 - 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie,
-- 4. die Wahleltern und Wahlkinder und die Pflegeeltern und Pflegekinder sowie
-- 5. Personen, die miteinander in Lebensgemeinschaft leben, sowie Kinder und Enkel einer dieser Personen im Verhältnis zur anderen Person.
+- 4. die Wahleltern und Wahlkinder und die Pflegeeltern und Pflegekinder,
+- 5. Personen, die miteinander in Lebensgemeinschaft leben, sowie Kinder und Enkel einer dieser Personen im Verhältnis zur anderen Person sowie
+- 6. der eingetragene Partner.
 (2) Die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe nicht mehr besteht.
+(3) Abs. 1 Z 3 gilt für eingetragene Partner sinngemäß. Die durch eine eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die eingetragene Partnerschaft nicht mehr besteht.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12066794","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->

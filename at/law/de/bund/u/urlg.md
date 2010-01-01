@@ -172,13 +172,13 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 - 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40031558","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40112816","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Pflegefreistellung**
 § 16. (1) Ist der Arbeitnehmer nach Antritt des Arbeitsverhältnisses an der Arbeitsleistung
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden, erkrankten, nahen Angehörigen oder
 - 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) infolge Ausfalles einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung,
-nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum Höchstausmaß seiner regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres. Als nahe Angehörige im Sinne dieses Bundesgesetzes sind der Ehegatte und Personen anzusehen, die mit dem Arbeitnehmer in gerader Linie verwandt sind, ferner Wahl- und Pflegekinder sowie die Person, mit der der Arbeitnehmer in Lebensgemeinschaft lebt.
+nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum Höchstausmaß seiner regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres. Als nahe Angehörige im Sinne dieses Bundesgesetzes sind der Ehegatte, der eingetragene Partner und Personen anzusehen, die mit dem Arbeitnehmer in gerader Linie verwandt sind, ferner Wahl- und Pflegekinder sowie die Person, mit der der Arbeitnehmer in Lebensgemeinschaft lebt.
 (2) Darüber hinaus besteht Anspruch auf Freistellung von der Arbeitsleistung bis zum Höchstausmaß einer weiteren regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres, wenn der Arbeitnehmer den Freistellungsanspruch gemäß Abs. 1 verbraucht hat, wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes), welches das zwölfte Lebensjahr noch nicht überschritten hat, an der Arbeitsleistung neuerlich verhindert ist, und ihm für diesen Zeitraum der Dienstverhinderung kein Anspruch auf Entgeltfortzahlung wegen Dienstverhinderung aus wichtigen in seiner Person gelegenen Gründen auf Grund anderer gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages zusteht.
 (3) Ist der Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung aus einem der in Abs. 1 und 2 genannten Dienstverhinderungsgründe erschöpft, kann zu einem in Abs. 2 genannten Zweck Urlaub ohne vorherige Vereinbarung mit dem Arbeitgeber angetreten werden.
 

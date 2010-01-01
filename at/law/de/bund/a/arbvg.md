@@ -507,7 +507,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§41 Abs.2 bis 4) erforderlich.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40073552","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
+<!-- {"label":"§ 53","id":"NOR40112828","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Passives Wahlrecht**
 § 53. (1) Wählbar sind alle Arbeitnehmer, die
@@ -516,8 +516,8 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992, in der jeweils geltenden Fassung).
 (2) Bei getrennten Wahlen sind auch Angehörige der anderen Arbeitnehmergruppe wählbar.
 (3) Nicht wählbar sind:
-- 1. Der Ehegatte des Betriebsinhabers und Personen, die mit dem Betriebsinhaber bis zum zweiten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Wahl- oder Pflegekind, Wahl- oder Pflegeeltern sowie Mündel oder Vormund stehen;
-- 2. in Betrieben einer juristischen Person die Ehegatten von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist, sowie Personen, die mit Mitgliedern eines solchen Vertretungsorgans im ersten Grad verwandt oder verschwägert sind;
+- 1. Der Ehegatte oder eingetragene Partner des Betriebsinhabers und Personen, die mit dem Betriebsinhaber bis zum zweiten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Wahl- oder Pflegekind, Wahl- oder Pflegeeltern sowie Mündel oder Vormund stehen;
+- 2. in Betrieben einer juristischen Person die Ehegatten oder eingetragenen Partner von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist, sowie Personen, die mit Mitgliedern eines solchen Vertretungsorgans im ersten Grad verwandt oder verschwägert sind;
 - 3. Heimarbeiter.
 (4) Sind mindestens vier Betriebsratsmitglieder zu wählen, sind auch Vorstandsmitglieder und Angestellte einer zuständigen freiwilligen Berufsvereinigung der Arbeitnehmer wählbar. Mindestens drei Viertel der Betriebsratsmitglieder müssen Arbeitnehmer des Betriebes sein. Ein Vorstandsmitglied oder Angestellter einer zuständigen freiwilligen Berufsvereinigung der Arbeitnehmer kann gleichzeitig nur einem Betriebsrat angehören.
 (5) In neuerrichteten Betrieben und in Saisonbetrieben sind auch Arbeitnehmer wählbar, die noch nicht sechs Monate im Betrieb oder Unternehmen beschäftigt sind.

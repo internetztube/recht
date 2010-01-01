@@ -202,16 +202,18 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 (2) Die Bestimmungen des Abs. 1 gelten auch für wirtschaftliche Einheiten im Sinn des Bewertungsgesetzes 1955, BGBl. Nr. 148.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40031992","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40112945","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **5. Angehörige.**
-§25. (1) Angehörige im Sinne der Abgabenvorschriften sind
+§ 25. (1) Angehörige im Sinn der Abgabenvorschriften sind
 - 1. der Ehegatte;
-- 2. die Verwandten in gerader Linie und die Verwandten zweiten, dritten und vierten Grades in der Seitenlinie, und zwar auch dann, wenn die Verwandtschaft auf einer unehelichen Geburt beruht;
-- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch in Fällen unehelicher Verwandtschaft;
-- 4. die Wahl-(Pflege)Eltern und die Wahl-(Pflege)Kinder;
-- 5. Personen, die miteinander in Lebensgemeinschaft leben, sowie Kinder und Enkel einer dieser Personen im Verhältnis zur anderen Person.
+- 2. die Verwandten in gerader Linie und die Verwandten zweiten, dritten und vierten Grades in der Seitenlinie;
+- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie;
+- 4. die Wahl-(Pflege-)Eltern und die Wahl-(Pflege-)Kinder;
+- 5. Personen, die miteinander in Lebensgemeinschaft leben, sowie Kinder und Enkel einer dieser Personen im Verhältnis zur anderen Person;
+- 6. der eingetragene Partner.
 (2) Die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe nicht mehr besteht.
+(3) Abs. 1 Z 3 gilt für eingetragene Partner sinngemäß. Die durch eine eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die eingetragene Partnerschaft nicht mehr besteht.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12043723","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->

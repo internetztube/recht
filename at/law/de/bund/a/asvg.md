@@ -110,7 +110,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40110505","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40113250","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -470,12 +470,12 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 (6) Die selbstversicherte Person ist dem Zweig der Pensionsversicherung nach diesem Bundesgesetz zugehörig, in dem sie zuletzt Versicherungszeiten erworben hat. Liegen keine Versicherungszeiten in der Pensionsversicherung nach diesem Bundesgesetz vor, so ist die selbstversicherte Person der Pensionsversicherung der Angestellten zugehörig.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12093457","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 19","id":"NOR40114481","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Selbstversicherung in der Unfallversicherung.**
 § 19. (1) In der Unfallversicherung können der Selbstversicherung hinsichtlich der nachstehend angeführten Tätigkeiten beitreten, soweit es sich nicht um im § 11 des Bauern-Sozialversicherungsgesetzes genannte Personen handelt:
 - 1. selbständig Erwerbstätige, wenn der Sitz ihres Betriebes im Inland ist,
-- 2. mit Zustimmung des selbständig Erwerbstätigen dessen Ehegatte, Kinder, Enkel, Wahl- und Stiefkinder, sowie die Eltern, Großeltern, Wahl- und Stiefeltern, wenn diese in seinem Betrieb tätig sind,
+- 2. mit Zustimmung der/des selbständig Erwerbstätigen deren/dessen Ehegatte/Ehegattin, deren/dessen eingetragene Partnerin/eingetragener Partner, Kinder, Enkel, Wahl- und Stiefkinder sowie die Eltern, Großeltern, Wahl- und Stiefeltern, wenn diese in ihrem/seinem Betrieb tätig sind,
 - 3. Lehrkräfte in Betriebsstätten, Lehrwerkstätten, Fachschulen, Berufsschulen, Schulungskursen und ähnlichen Einrichtungen,
 alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nicht schon in dieser Tätigkeit in der Unfallversicherung pflichtversichert sind,
 - 4. Personen, die auf Grund ihrer Tätigkeit im Rahmen organisierter Rettungsdienste, deren Zweckwidmung auf Einsätze zur Leistung erster ärztlicher Hilfe in Notfällen im Inland ausgerichtet ist, Bezüge erhalten; alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nicht schon in dieser Tätigkeit in der Unfallversicherung pflichtversichert sind.
@@ -674,7 +674,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146930","since":"2009-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146931","since":"2010-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -778,7 +778,7 @@ Die aus der Verlautbarung im Internet zusätzlich entstehenden Kosten sind von j
 (12) Der Hauptverband ist verpflichtet, eine Datenschutzverordnung für alle Sozialversicherungsträger zu erlassen und im Internet zu veröffentlichen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40094978","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 31a","id":"NOR40120997","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -1113,7 +1113,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40110522","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 44","id":"NOR40113276","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1186,7 +1186,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40110525","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40114511","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1416,7 +1416,7 @@ wenn eine entsprechende Vereinbarung mit dem den Beitrag einhebenden Versicherun
 (4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40110527","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 56a","id":"NOR40113251","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Beiträge während der Leistung des Präsenz- oder Ausbildungsdienstes**
 § 56a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht die Beitragspflicht des Versicherten und seines Dienstgebers in der Krankenversicherung.
@@ -1532,7 +1532,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 § 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40080745","since":"2007-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 67","id":"NOR40114483","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Haftung für Beitragsschuldigkeiten.**
 § 67. (1) Wenn mehrere Dienstgeber im Einvernehmen dieselbe Person, wenn auch gegen gesondertes Entgelt, in einer die Pflichtversicherung begründenden Weise beschäftigen, haften sie zur ungeteilten Hand für die Beiträge, denen das Gesamtentgelt zugrunde zu legen ist.
@@ -1545,7 +1545,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 - 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs. 8 oder
 - 3. eine Person mit wesentlichem Einfluß auf die Geschäftsführung des Betriebsvorgängers (zB Geschäftsführer, leitender Angestellter, Prokurist) über, so haftet dieser Betriebsnachfolger ohne Rücksicht auf das dem Betriebsübergang zugrunde liegende Rechtsgeschäft wie ein Erwerber gemäß Abs. 4, solange er nicht nachweist, daß er die Beitragsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb des Vorgängers nicht kennen konnte.
 (7) Angehörige gemäß Abs. 6 Z 1 sind:
-- 1. der Ehegatte;
+- 1. der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn;
 - 2. die Verwandten in gerader Linie und die Verwandten zweiten und dritten Grades in der Seitenlinie, und zwar auch dann, wenn die Verwandtschaft auf einer unehelichen Geburt beruht;
 - 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
 - 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
@@ -1710,7 +1710,7 @@ der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlung
 Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40101938","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 74","id":"NOR40113252","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Beiträge für Teilversicherte in der Unfallversicherung.**
 § 74. (1) Der Beitrag beläuft sich für den Kalendermonat
@@ -1743,32 +1743,33 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40101939","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 76","id":"NOR40114484","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **3. UNTERABSCHNITT.**
 **Beiträge zur freiwilligen Versicherung.**
 **Beitragsgrundlage für Selbstversicherte in der Krankenversicherung**
 § 76. (1) Die Beitragsgrundlage für den Kalendertag beläuft sich
-- 1. für alle mit Ausnahme der in Z 2 genannten Selbstversicherten auf 150,96 €;
-- 2. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2 angehören, auf 21,05 €; an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
+- 1. für alle mit Ausnahme der in Z 2 genannten Selbstversicherten auf 154,58 €;
+- 2. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2 angehören, auf 21,56 €; an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
   - a) ein Einkommen bezieht, das den im § 49 Abs. 3 des Studienförderungsgesetzes 1992 genannten Betrag übersteigt, oder
   - b) vor dem gegenwärtigen Studium das Studium im Sinne des § 17 des Studienförderungsgesetzes 1992 gewechselt hat oder die gesamte Anspruchsdauer auf Studienbeihilfe für die Studienrichtung im Sinne des § 18 Abs. 1 und 5 des Studienförderungsgesetzes 1992 ohne wichtige Gründe (§ 19 Abs. 2 bis 4 des Studienförderungsgesetzes 1992) um mehr als vier Semester überschritten hat oder
   - c) vor dem gegenwärtigen Studium schon ein Hochschulstudium im Sinne der §§ 13 bis 15 des Studienförderungsgesetzes 1992 absolviert hat;
 lit. c ist nicht anzuwenden für Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie sowie für Selbstversicherte, sofern sie während des Hochschulstudiums keine selbständige oder unselbständige Erwerbstätigkeit ausüben; eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt, bleibt hiebei unberücksichtigt. Die lit. a und b sind auf Bezieher eines Studienabschluss-Stipendiums nach § 52b des Studienförderungsgesetzes 1992 nicht anzuwenden.
 An die Stelle der in den Z 1 und 2 genannten Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (2) Für Selbstversicherte außerhalb der Personengruppe nach § 16 Abs. 2 sind die Beiträge unbeschadet des Abs. 3
-- a) auf Antrag des Versicherten,
-- b) in den Fällen, in denen das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält, auch auf Antrag des Ehegatten, der die Ehescheidungsklage eingebracht hat,
-von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemessen, sofern dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in den Fällen der lit. b nach den wirtschaftlichen Verhältnissen des Ehegatten, der die Ehescheidungsklage eingebracht hat, gerechtfertigt erscheint. Für Selbstversicherte, die Anspruch auf Hilfe zur Sicherung des Lebensbedarfes gegenüber einem Träger der Sozialhilfe oder die gegenüber einem Wohlfahrtsfonds auf Grund einer satzungsmäßigen oder vertraglichen Regelung ganz oder teilweise Anspruch auf Ersatz der Beiträge haben, gilt jedenfalls die nach Abs. 1 Z 1 in Betracht kommende Beitragsgrundlage. Die Beitragsgrundlage darf jedoch den Betrag nach Abs. 1 Z 2 nicht unterschreiten; in den Fällen der lit. b muss sie überdies mindestens so hoch sein wie der zu leistende Unterhaltsbetrag. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Selbstversicherung gestellt wird, ab dem Beginn der Selbstversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Selbstversicherung auf einer niedrigeren als der nach Abs. 1 Z 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 Z 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
-(3) Bei Prüfung der wirtschaftlichen Verhältnisse nach Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
-- a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
-- b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH des Dreißigfachen der Beitragsgrundlage nach Abs. 1 Z. 1 beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
+  - a) auf Antrag der/des Versicherten,
+  - b) in den Fällen, in denen das auf Scheidung der Ehe lautende Urteil den Ausspruch nach § 61 Abs. 3 des Ehegesetzes enthält, auch auf Antrag der/des Ehegattin/Ehegatten, die/der die Ehescheidungsklage eingebracht hat,
+  - c) in den Fällen, in denen das auf Auflösung der eingetragenen Partnerschaft lautende Urteil den Ausspruch nach § 18 Abs. 3 des Eingetragene Partnerschaft-Gesetzes (EPG), BGBl. I Nr. 135/2009, enthält, auch auf Antrag der/des eingetragenen Partnerin/Partners, die/der die Auflösungsklage eingebracht hat,
+von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemessen, sofern dies nach den wirtschaftlichen Verhältnissen der/des Versicherten oder in den Fällen der lit. b nach den wirtschaftlichen Verhältnissen der Ehegattin/des Ehegatten oder der/des eingetragenen Partnerin/Partners, die/der die Ehescheidungs- oder Auflösungsklage eingebracht hat, gerechtfertigt erscheint. Für Selbstversicherte, die Anspruch auf Hilfe zur Sicherung des Lebensbedarfes gegenüber einem Träger der Sozialhilfe oder die gegenüber einem Wohlfahrtsfonds auf Grund einer satzungsmäßigen oder vertraglichen Regelung ganz oder teilweise Anspruch auf Ersatz der Beiträge haben, gilt jedenfalls die nach Abs. 1 Z 1 in Betracht kommende Beitragsgrundlage. Die Beitragsgrundlage darf jedoch den Betrag nach Abs. 1 Z 2 nicht unterschreiten; in den Fällen der lit. b muss sie überdies mindestens so hoch sein wie der zu leistende Unterhaltsbetrag. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Selbstversicherung gestellt wird, ab dem Beginn der Selbstversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Selbstversicherung auf einer niedrigeren als der nach Abs. 1 Z 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 Z 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(3) Bei Prüfung der wirtschaftlichen Verhältnisse nach Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten oder eingetragenen Partnern/Partnerinnen, auch geschiedenen Ehegatten oder Personen, deren eingetragene Partnerschaft aufgelöst ist, gegenüber dem/der Versicherten zu berücksichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
+- a) während des Bestandes der Ehe oder eingetragenen Partnerschaft anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
+- b) nach Scheidung der Ehe oder Auflösung der eingetragenen Partnerschaft anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH des Dreißigfachen der Beitragsgrundlage nach Abs. 1 Z. 1 beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
 (4) Die Abs. 2 und 3 gelten nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach Abs. 1 Z 2 erster Halbsatz berechnet werden.
 (5) Abs. 2 dritter Satz und Abs. 3 zweiter bis vierter Satz gelten nicht für Personen, deren Antrag auf Notstandshilfe wegen Anrechnung von Unterhalt nach § 36 Abs. 3 lit. a AlVG bescheidmäßig abgewiesen worden ist, wenn und solange sie der Arbeitsvermittlung zur Verfügung stehen. Darüber hinaus kann von der Anwendung der zitierten Bestimmungen abgesehen werden, wenn die antragstellende Person nach Scheidung ihrer Ehe auf Grund ihrer geringen Einkommens- und Vermögensverhältnisse eines besonderen sozialen Schutzes bedarf.
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40101940","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 76a","id":"NOR40113254","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Beitragsgrundlage für Weiterversicherte in der Pensionsversicherung**
 § 76a. (1) Beitragsgrundlage für den Kalendertag für Weiterversicherte in der Pensionsversicherung ist der 360. Teil der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung, wenn die Pflichtversicherung das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist anstelle des 360. Teiles die Anzahl der Tage der Pflichtversicherung in diesem Kalenderjahr heranzuziehen. Hat der Versicherte Beitragszeiten der Pflichtversicherung nur im Beitragsjahr des Ausscheidens aus der Pflichtversicherung erworben, so ist dieses Beitragsjahr heranzuziehen. Die demnach in Betracht kommende Beitragsgrundlage ist mit dem sich gemäß Abs. 2 ergebenden Faktor zu vervielfachen. Hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 16a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 5; hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 18a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 4.
@@ -1780,7 +1781,7 @@ von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemes
 (7) Beitragszeitraum ist der Kalendermonat, er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40101941","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 76b","id":"NOR40113255","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 Beitragsgrundlage für Selbstversicherte
 § 76b. (1) Beitragsgrundlage für den Kalendertag ist für Selbstversicherte in der Unfallversicherung ein durch die Satzung des Versicherungsträgers festzusetzender Betrag, der sich mindestens auf 14,83 € belaufen muss und die Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreiten darf. An die Stelle des Betrages von 14,83 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
@@ -1796,7 +1797,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) des Kale
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40110529","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 77","id":"NOR40113256","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen sowie ein Ergänzungsbeitrag nach § 51e zu entrichten. Die §§ 51b Abs. 1 erster Satz und 51d sind anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
@@ -2006,7 +2007,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12093550","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 89","id":"NOR40114485","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 89. (1) Die Leistungsansprüche ruhen
@@ -2018,7 +2019,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 - 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
 - 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt.
 (4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland Angehörige (§ 123), so gebühren ihm die für diese Angehörigen vorgesehenen Leistungen.
-(5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente (Pension) gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Rente (Pension) gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister.
+(5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente (Pension) gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Rente (Pension) gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte/Ehegattin oder eingetragene PartnerIn, Kinder, Eltern, Geschwister.
 (6) Leistungen nach Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 88 Abs. 3 gilt entsprechend.
 
 ## § 89a
@@ -2107,12 +2108,12 @@ Die im §1 Z4 lit.c des Teilpensionsgesetzes, BGBl.I Nr.138/1997, in der am 31.D
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12093564","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 100","id":"NOR40114486","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Erlöschen von Leistungsansprüchen.**
 § 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
 - a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
-- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der renten(pensions)berechtigten Witwe [des renten(pensions)berechtigten Witwers], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
 - c) in der Pensionsversicherung überdies in den Fällen des § 310; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
 (2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz; § 275 Abs. 2 erster Satz und § 277 Abs. 3 erster Satz bleiben hievon unberührt. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
 
@@ -2143,7 +2144,7 @@ Die im §1 Z4 lit.c des Teilpensionsgesetzes, BGBl.I Nr.138/1997, in der am 31.D
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40027877","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 104","id":"NOR40121007","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Auszahlung der Leistungen.**
 § 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
@@ -2186,10 +2187,10 @@ Die im §1 Z4 lit.c des Teilpensionsgesetzes, BGBl.I Nr.138/1997, in der am 31.D
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 107a Abs. 1 bezeichneten Leistungen bezogen haben.
 
 ## § 107a
-<!-- {"label":"§ 107a","id":"NOR12093573","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 107a","id":"NOR40114487","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
-§ 107a. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung (Erstattung von Kosten an Stelle von Sachleistungen) noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+§ 107a. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung (Erstattung von Kosten an Stelle von Sachleistungen) noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
 (2) Der Anspruch auf Kostenersatz gemäß § 131 Abs. 1 und 3 sowie auf Pflegekostenzuschuß gemäß § 150 steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 108
@@ -2206,7 +2207,7 @@ Die im §1 Z4 lit.c des Teilpensionsgesetzes, BGBl.I Nr.138/1997, in der am 31.D
 (6) Anpassung und Aufwertung fester Beträge: Zur Vervielfachung mit der Aufwertungszahl oder mit dem Anpassungsfaktor ist der am 31. Dezember des vorangegangenen Jahres geltende feste Betrag heranzuziehen; wird jedoch der feste Betrag mit 1. Jänner eines Jahres in Geltung gesetzt, so ist dieser Betrag zur Vervielfachung heranzuziehen. Der vervielfachte Betrag ist auf Cent zu runden.
 
 ## § 108a
-<!-- {"label":"§ 108a","id":"NOR40060030","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 108a","id":"NOR40114513","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **2. Unterabschnitt: Durchführung**
 **Aufwertungszahl**
@@ -2473,7 +2474,7 @@ gewährt werden.
 (2) In grenzüberschreitenden Fällen, in denen weder nach dem Gemeinschaftsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12093600","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 121","id":"NOR40114488","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Art der Leistungen.**
 § 121. (1) Die Leistungen der Krankenversicherung werden gewährt als:
@@ -2495,12 +2496,13 @@ gewährt werden.
 - 7. bei Selbstversicherten nach § 16, sofern innerhalb von sechs Wochen
   - a) nach dem Tod des Versicherten von dessen Angehörigen (§ 123),
   - b) nach Nichtigerklärung, Aufhebung oder Scheidung der Ehe mit dem Versicherten vom früheren Ehegatten,
-  - c) nach dem Ausscheiden des Versicherten aus der Pflichtversicherung und Übernahme einer Erwerbstätigkeit im Ausland von dessen Angehörigen (§ 123)
+  - c) nach Nichtigerklärung oder Auflösung einer eingetragenen Partnerschaft vom/von der früheren eingetragenen Partnerin/Partner der/des Versicherten,
+  - d) nach dem Ausscheiden des Versicherten aus der Pflichtversicherung und Übernahme einer Erwerbstätigkeit im Ausland von dessen Angehörigen (§ 123)
 die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, die der Versicherte zurückgelegt hat.
 Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40110967","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 122","id":"NOR40113257","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
 § 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
@@ -2524,7 +2526,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40110968","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 123","id":"NOR40114489","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2532,7 +2534,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 - 2. wenn sie weder nach der Vorschrift dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und auch für sie seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 13/1962)
 (2) Als Angehörige gelten:
-- 1. der Ehegatte;
+- 1. der/die Ehegatte/Ehegattin oder eingetragene Partner/Partnerin;
 - 2. die ehelichen Kinder, die legitimierten Kinder und Wahlkinder;
 - 3. die unehelichen Kinder einer weiblichen Versicherten;
 - 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
@@ -2551,9 +2553,9 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (6) Kommt eine mehrfache Angehörigeneigenschaft in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
-(7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
-(7a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund (Abs. 7 und 7a) kann nur eine einzige Person sein.
-(7b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 7a.
+(7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebender/lebende arbeitsfähiger/arbeitsfähige Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+(7a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte oder eingetragene/r Partnerin/Partner nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund (Abs. 7 und 7a) kann nur eine einzige Person sein.
+(7b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene/r Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 7a.
 (8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass auch andere als die in den Abs. 2 und 4 bis 7 bezeichneten Verwandten und die Wahl- und Stiefeltern der versicherten Person als Angehörige gelten, wenn sie mit der versicherten Person in Hausgemeinschaft leben und von ihr ganz oder überwiegend erhalten werden.
 (9) Eine im Abs. 2 Z 1 sowie Abs. 7, 7a, 7b und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
@@ -2567,10 +2569,10 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - 2. ständig in Hausgemeinschaft leben.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40110969","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 124","id":"NOR40114490","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Sonderregelungen für Selbstversicherte und Rentner.**
-§ 124. (1) Bei den Selbstversicherten in der Krankenversicherung ist die Leistungspflicht allgemein, soweit nicht für einzelne Leistungen eine längere Wartezeit vorgesehen ist, von der Erfüllung einer Wartezeit von drei Monaten unmittelbar vor Eintritt des Versicherungsfalles abhängig. Dies gilt nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach § 76 Abs. 1 Z 2 erster Halbsatz berechnet werden. Durch die Satzung kann die Wartezeit auf sechs Monate unmittelbar vor Eintritt des Versicherungsfalles erweitert werden. Die Satzung kann ferner für Selbstversicherte auch den Kreis der Angehörigen, mit Ausnahme der Kinder (§ 123 Abs. 2 Z 2 bis 6 und Abs. 4) und der EhegattInnen, einschränken.
+§ 124. (1) Bei den Selbstversicherten in der Krankenversicherung ist die Leistungspflicht allgemein, soweit nicht für einzelne Leistungen eine längere Wartezeit vorgesehen ist, von der Erfüllung einer Wartezeit von drei Monaten unmittelbar vor Eintritt des Versicherungsfalles abhängig. Dies gilt nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach § 76 Abs. 1 Z 2 erster Halbsatz berechnet werden. Durch die Satzung kann die Wartezeit auf sechs Monate unmittelbar vor Eintritt des Versicherungsfalles erweitert werden. Die Satzung kann ferner für Selbstversicherte auch den Kreis der Angehörigen, mit Ausnahme der Kinder (§ 123 Abs. 2 Z 2 bis 6 und Abs. 4) und der EhegattInnen oder eingetragenen Partner/innen, einschränken.
 (2) Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn der Selbstversicherte in den unmittelbar vor Beginn der Selbstversicherung vorangegangenen zwölf Monaten mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen nach diesem oder einem anderen Bundesgesetz krankenversichert war oder für ihn eine Anspruchsberechtigung in einer solchen Krankenversicherung bestand; ist die Pflichtversicherung oder die darauf beruhende Anspruchsberechtigung infolge einer Aussperrung oder eines Streiks erloschen, entfällt ebenfalls das Erfordernis der Erfüllung der Wartezeit. Die Frist von zwölf Monaten verlängert sich um die Zeiten, während derer der aus der Pflichtversicherung ausgeschiedene Selbstversicherte
 - 1. auf Rechnung eines Versicherungsträgers Anstaltspflege erhielt oder auf Rechnung eines Versicherungsträgers in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht war oder Anspruch auf Pflegegebührenersatz gemäß § 131 oder auf Pflegekostenzuschuß gemäß § 150 einem Versicherungsträger gegenüber hatte oder
 - 2. Kranken- oder Wochengeld bezogen hat.
@@ -2741,7 +2743,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40101944","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 136","id":"NOR40113258","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
@@ -2804,7 +2806,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 § 140. Zeiten, für die der Anspruch auf Krankengeld gemäß § 89 oder gemäß § 143 Abs. 1 Z 1, Z 3 zweiter Halbsatz und Z 4 sowie Abs. 6 ruht, sind auf die Höchstdauer gemäß § 139 anzurechnen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40101945","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 141","id":"NOR40113259","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Höhe des Krankengeldes.**
 § 141. (1) Als gesetzliche Mindestleistung wird das Krankengeld im Ausmaß von 50 v. H. der Bemessungsgrundlage für den Kalendertag gewährt.
@@ -2871,7 +2873,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesgesundheitsfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt zeigt dem Versicherungsträger die Aufnahme binnen acht Tagen an.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40094994","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 148","id":"NOR40114514","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Beziehungen zu den Krankenanstalten, die über Landesgesundheitsfonds finanziert werden**
 § 148. (Grundsatzbestimmung) Die Beziehungen der Versicherungsträger zu den Rechtsträgern von Krankenanstalten, die über Landesgesundheitsfonds nach Art. 18 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens finanziert werden, sind nach Art. 12 Abs. 1 Z 1 B-VG nach folgenden Grundsätzen zu regeln:
@@ -2896,7 +2898,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 - 10. Die Beziehungen der Versicherungsträger zu den Krankenanstalten werden durch privatrechtliche Verträge geregelt. Ansprüche auf Zahlungen können durch diese Verträge nicht rechtsgültig begründet werden, sofern es sich nicht um Leistungen nach Z 3 zweiter Satz handelt. Die Verträge sind zwischen dem Hauptverband im Einvernehmen mit den in Betracht kommenden Versicherungsträgern einerseits und dem Rechtsträger der Krankenanstalt andererseits im Einvernehmen mit dem zuständigen Landesgesundheitsfonds abzuschließen. Diese Verträge sind nur dann gültig, wenn sie schriftlich abgeschlossen wurden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40094995","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 149","id":"NOR40114515","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
 § 149. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel des Versicherungsträgers keine Krankenanstalt im Sinne des § 148 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
@@ -2961,7 +2963,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154a
-<!-- {"label":"§ 154a","id":"NOR40101946","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 154a","id":"NOR40113260","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 154a. (1) Die Krankenversicherungsträger gewähren, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 133 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -2986,7 +2988,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (3) Der Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40101947","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 155","id":"NOR40113261","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **6. UNTERABSCHNITT.**
 **Maßnahmen zur Festigung der Gesundheit; Krankheitsverhütung**
@@ -3054,7 +3056,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40110972","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 162","id":"NOR40113262","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG, KGG oder KBGG sowie Versicherte nach § 43 Abs. 2 KGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3234,7 +3236,7 @@ und von der/dem Erziehungsberechtigten eine Zustimmung sowie die Bestätigung ü
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40104049","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 181","id":"NOR40113263","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Bemessungsgrundlage nach festen Beträgen.**
 § 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 17 148,45 € im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
@@ -3255,7 +3257,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (2) Abs. 1 gilt entsprechend für die Ermittlung der Bemessungsgrundlage in den Fällen des § 176, wenn der Verletzte oder Getötete zur Zeit des Eintrittes des Versicherungsfalles in der Unfallversicherung versichert war. Wenn der Versicherungsfall in Ausübung der den Mitgliedern der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen) obliegenden Pflichten eingetreten ist, gilt im Falle einer zu diesem Zeitpunkt bestehenden Zusatzversicherung gemäß § 22a als Bemessungsgrundlage das 1½-fache des sich nach § 181 Abs. 1 jeweils ergebenden Betrages, sofern sich nicht aus der Anwendung der §§ 178 bis 181 eine höhere Bemessungsgrundlage ergibt.
 
 ## § 181b
-<!-- {"label":"§ 181b","id":"NOR40104050","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 181b","id":"NOR40113264","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Bemessungsgrundlage in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i**
 § 181b. Für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
@@ -3408,11 +3410,11 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 196. Für die Dauer einer Unfallheilbehandlung (§ 191) oder einer Krankenbehandlung (§ 119) kann der Träger der Unfallversicherung dem Versehrten oder seinen Angehörigen in Berücksichtigung der Schwere der Verletzungsfolgen und der langen Dauer der Behandlung eine besondere Unterstützung gewähren; eine solche Unterstützung kann unter Bedachtnahme auf die Familienverhältnisse des Versehrten und die wirtschaftliche Lage desselben bzw. der unterhaltspflichtigen Angehörigen auch zu dem Zweck gewährt werden, die Kosten des Transportes des Versehrten vom Ort der Behandlung an den Ort des Wohnsitzes ganz oder teilweise zu ersetzen.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR12093689","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 197","id":"NOR40114491","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Versagung der Versehrtenrente und allfälliger Zuschüsse bei Zuwiderhandlung**
 § 197. (1) Befolgt der Versehrte eine die Unfallheilbehandlung oder die Krankenbehandlung (§ 119) betreffende Anordnung ohne triftigen Grund nicht und wird dadurch seine Erwerbsfähigkeit ungünstig beeinflußt, so können ihm die Versehrtenrente und allfällige Zuschüsse auf Zeit ganz oder teilweise versagt werden, wenn er vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
-(2) Für die Dauer der Versagung gebührt den im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten infolge des Arbeitsunfalles (der Berufskrankheit) Anspruch auf Hinterbliebenenrenten hätten, eine Rente in der Höhe der Hälfte der versagten Rente bzw. des versagten Teiles der Rente mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente gebühren allfällige Kinderzuschüsse in der Höhe der versagten Kinderzuschüsse bzw. des versagten Teiles dieser Zuschüsse. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
+(2) Für die Dauer der Versagung gebührt den im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten infolge des Arbeitsunfalles (der Berufskrankheit) Anspruch auf Hinterbliebenenrenten hätten, eine Rente in der Höhe der Hälfte der versagten Rente bzw. des versagten Teiles der Rente mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente gebühren allfällige Kinderzuschüsse in der Höhe der versagten Kinderzuschüsse bzw. des versagten Teiles dieser Zuschüsse. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin, Kinder, Eltern, Geschwister. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12093690","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -3430,7 +3432,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Bei der Durchführung der Maßnahmen der beruflichen Rehabilitation hat der Träger der Unfallversicherung, soweit er die Durchführung dieser Maßnahmen nicht nach § 200 überträgt, mit dem Arbeitsmarktservice zusammenzuarbeiten.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40021969","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 199","id":"NOR40121021","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Übergangsgeld**
 § 199. (1) Der Unfallversicherungsträger hat dem Versehrten für die Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten.
@@ -3558,7 +3560,7 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (3) In den Fällen des Abs. 1 können außerdem berufliche und soziale Maßnahmen der Rehabilitation gewährt werden. Die §§ 198 bis 201a sind entsprechend anzuwenden.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40104051","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 212","id":"NOR40113265","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Versehrtengeld aus der Unfallversicherung.**
 § 212. (1) Der Träger der Unfallversicherung kann bis zum Ablauf eines Jahres nach dem Eintritt des Versicherungsfalles an Stelle der Versehrtenrente Versehrtengeld gewähren, wenn zu erwarten ist, daß über diese Zeit hinaus eine Versehrtenrente nicht gebührt. Besteht kein Anspruch auf Versehrtenrente, kann der Träger der Unfallversicherung für die Dauer der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit Versehrtengeld gewähren, wenn und solange der Versehrte keinen Anspruch auf Krankengeld aus der Krankenversicherung hat und keinen Arbeitsverdienst oder keine Einkünfte aus der die Versicherung begründenden Beschäftigung bezieht.
@@ -3571,10 +3573,10 @@ und für je weitere 10 vH 597,36 €.
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1984, die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. Auf eine aus demselben Versicherungsfall anfallende Versehrtenrente ist das Versehrtengeld insoweit anzurechnen, als es den Betrag übersteigt, der bei früherem Anfall dieser Rente für die Zeit bis zu dem im § 204 Abs. 4 bestimmten Zeitpunkt gebührt hätte.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12093707","since":"1981-06-01","amended_by":"BGBl. Nr. 282/1981"} -->
+<!-- {"label":"§ 213","id":"NOR40114492","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Witwen(Witwer)beihilfe**
-§ 213. (1) Hat die Witwe (der Witwer) eines (einer) Schwerversehrten keinen Anspruch auf Witwen(Witwer)rente, weil der Tod des (der) Versehrten nicht Folge eines Arbeitsunfalles oder einer Berufskrankheit war, so erhält sie (er) als einmalige Witwen(Witwer)beihilfe 40 vH der Bemessungsgrundlage.
+§ 213. (1) Hat die Witwe (der Witwer) oder die hinterbliebene eingetragene Partnerin (der hinterbliebene eingetragene Partner) eines (einer) Schwerversehrten keinen Anspruch auf Witwen(Witwer)rente, weil der Tod des (der) Versehrten nicht Folge eines Arbeitsunfalles oder einer Berufskrankheit war, so erhält sie (er) als einmalige Witwen(Witwer)beihilfe 40 vH der Bemessungsgrundlage.
 (2) Die Witwen(Witwer)beihilfe wird, wenn der (die) Verstorbene zur Zeit seines (ihres) Todes mehrere Versehrtenrenten bezogen hat, von dem Unfallversicherungsträger ohne Anspruch auf Ersatz gegen die anderen Unfallversicherungsträger gewährt, der die Rente nach der höchsten Bemessungsgrundlage zu leisten hatte.
 (3) § 217 ist entsprechend anzuwenden.
 
@@ -3588,7 +3590,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Vorstand im Einvernehmen mit der Kontrollversammlung des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind im Internet zu verlautbaren.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12093709","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+<!-- {"label":"§ 214","id":"NOR40121026","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **2. UNTERABSCHNITT.**
 **Leistungen im Falle des Todes des Versicherten.**
@@ -3636,12 +3638,13 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)rente bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam; in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
+<!-- {"label":"§ 217","id":"NOR40114493","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles.**
-§ 217. Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
+§ 217. (1) Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
 - 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
+(2) Die hinterbliebene eingetragene Partnerin (der hinterbliebene eingetragene Partner) hat keinen Anspruch auf Rente, wenn die eingetragene Partnerschaft erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der eingetragenen Partnerschaft eingetreten ist.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12093714","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -3675,7 +3678,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40043184","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 222","id":"NOR40121028","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Leistungen der Pensionsversicherung.**
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
@@ -4300,7 +4303,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40104052","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 254","id":"NOR40113266","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
@@ -4353,7 +4356,7 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 (3) Gegen den Ausspruch, daß die Pension zeitlich befristet zuerkannt oder weitergewährt wird, darf eine Klage an das Landesgericht als Arbeits- und Sozialgericht bzw. das Arbeits- und Sozialgericht Wien nicht erhoben werden.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+<!-- {"label":"§ 257","id":"NOR40121031","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Hinterbliebenenpensionen**
 § 257. Als Hinterbliebenenpensionen gebühren Witwenpensionen, Witwerpensionen und Waisenpensionen, wenn die Wartezeit erfüllt ist (§ 236). Für diese Leistungen gilt die Wartezeit jedenfalls als erfüllt, wenn der Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung hatte.
@@ -4386,6 +4389,12 @@ deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben 
 - c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
 - d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
 sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR40114505","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Pension für hinterbliebene eingetragene PartnerInnen**
+§ 259. Die Bestimmungen über die Witwen(Witwer)pension nach § 258 mit Ausnahme des Abs. 3 Z 1, nach § 264 mit Ausnahme des Abs. 10 Z 3 lit. b und nach § 265 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -4420,7 +4429,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40105013","since":"2008-11-01","amended_by":"BGBl. I Nr. 14/2009"} -->
+<!-- {"label":"§ 264","id":"NOR40113267","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4493,14 +4502,14 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 266. Die Waisenpension beträgt für jedes einfach verwaiste Kind 40 vH, für jedes doppelt verwaiste Kind 60 vH einer nach dem verstorbenen Elternteil mit dem Hundertsatz 60 ermittelten Witwen(Witwer)pension nach § 264 Abs. 1.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR12093786","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 269","id":"NOR40114494","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Abfindung.**
 § 269. (1) Anspruch auf Abfindung haben im Falle des Todes des (der) Versicherten
-- 1. sofern Hinterbliebenenpensionen nur mangels Erfüllung der Wartezeit (§ 236) nicht gebühren, jedoch mindestens ein Beitragsmonat vorliegt, die Witwe (der Witwer) und zu gleichen Teilen die Kinder (§ 252);
+- 1. sofern Hinterbliebenenpensionen nur mangels Erfüllung der Wartezeit (§ 236) nicht gebühren, jedoch mindestens ein Beitragsmonat vorliegt, die Witwe (der Witwer) oder der/die hinterbliebene eingetragene PartnerIn und zu gleichen Teilen die Kinder (§ 252);
 - 2. wenn die Wartezeit für den Anspruch auf Hinterbliebenenpensionen erfüllt ist, aber anspruchsberechtigte Hinterbliebene nicht vorhanden sind, der Reihe nach die Kinder, die Mutter, der Vater, die Geschwister des oder der Versicherten, wenn sie mit dem (der) Versicherten zur Zeit seines (ihres) Todes ständig in Hausgemeinschaft gelebt haben, unversorgt sind und überwiegend von ihm (ihr) erhalten worden sind. Eine vorübergehende Unterbrechung der Hausgemeinschaft oder deren Unterbrechung wegen schulmäßiger (beruflicher) Ausbildung oder wegen Heilbehandlung bleibt außer Betracht. Kindern und Geschwistern gebührt die Abfindung zu gleichen Teilen.
 (2) Die Abfindung beträgt im Falle des Abs. 1 Z. 1 das Sechsfache der Bemessungsgrundlage (§ 238), wenn aber weniger als sechs Versicherungsmonate vorliegen, die Summe der Monatsbeitragsgrundlagen (§ 242 Abs. 1) in diesen Versicherungsmonaten. Im Falle des Abs. 1 Z. 2 beträgt die Abfindung das Dreifache der Bemessungsgrundlage (§ 238).
-(3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 265 Abs. 2 wieder auflebt.
+(3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 265 Abs. 2 oder ein Anspruch nach § 259 in Verbindung mit § 265 wieder auflebt.
 
 ## § 270
 <!-- {"label":"§ 270","id":"NOR40043198","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -4585,11 +4594,11 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 280. Als invalid gilt der Versicherte, der die im § 255 angeführten Voraussetzungen erfüllt.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR12093803","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+<!-- {"label":"§ 281","id":"NOR40114495","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Bergmannstreuegeld.**
 § 281. (1) Fällt eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters mit Ausnahme des Knappschaftssoldes an, so besteht auch Anspruch auf die einmalige Leistung des Bergmannstreuegeldes, wenn der Versicherte mindestens ein volles Jahr einer Gewinnungshauertätigkeit oder einer ihr gleichgestellten Tätigkeit (Abs. 3) aufweist und während dieses Jahres Knappschaftssold bezogen hat oder beziehen hätte können.
-(2) Sind im Zeitpunkte des Todes des Versicherten die Voraussetzungen für den Anspruch auf Bergmannstreuegeld gemäß Abs. 1, mit Ausnahme des Anfalles einer der dort bezeichneten Leistungen, gegeben, so steht dieser Anspruch den Angehörigen, die nach dem Versicherten Anspruch auf Hinterbliebenenrente aus der Pensionsversicherung haben, und zwar im Verhältnis der Höhe ihrer Renten zu. Sind solche Angehörige nicht vorhanden, gebührt das Bergmannstreuegeld der Reihe nach folgenden Angehörigen, wenn der Versicherte deren Unterhalt vorwiegend bestritten hat: dem Ehegatten, den übrigen Kindern, den Eltern, den Geschwistern; mehreren hienach anspruchsberechtigten Angehörigen gebührt das Bergmannstreuegeld zu gleichen Teilen.
+(2) Sind im Zeitpunkte des Todes des Versicherten die Voraussetzungen für den Anspruch auf Bergmannstreuegeld gemäß Abs. 1, mit Ausnahme des Anfalles einer der dort bezeichneten Leistungen, gegeben, so steht dieser Anspruch den Angehörigen, die nach dem Versicherten Anspruch auf Hinterbliebenenrente aus der Pensionsversicherung haben, und zwar im Verhältnis der Höhe ihrer Renten zu. Sind solche Angehörige nicht vorhanden, gebührt das Bergmannstreuegeld der Reihe nach folgenden Angehörigen, wenn der Versicherte deren Unterhalt vorwiegend bestritten hat: dem Ehegatten/der Ehegattin oder dem/der eingetragenen PartnerIn, den übrigen Kindern, den Eltern, den Geschwistern; mehreren hienach anspruchsberechtigten Angehörigen gebührt das Bergmannstreuegeld zu gleichen Teilen.
 (3) Als Gewinnungshauertätigkeit oder ihr gleichgestellte Tätigkeit gelten die in der Anlage 10 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten nicht als unterbrochen,
 - a) wenn er aus betrieblichen Gründen eine sonstige Tätigkeit nicht länger als drei Monate im Kalenderjahr ausübt, oder
 - b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
@@ -4601,7 +4610,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40104054","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 283","id":"NOR40113268","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Knappschaftssold, Ausmaß**
 §283. Der Knappschaftssold beträgt monatlich 91,42€. An die Stelle dieses Betrages tritt ab 1.Jänner eines jeden Jahres der unter Bedachtnahme auf §108 Abs.6 mit dem jeweiligen Anpassungsfaktor (§108f) vervielfachte Betrag.
@@ -4640,7 +4649,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40104055","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 288","id":"NOR40113269","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Bergmannstreuegeld, Ausmaß.**
 § 288. (1) Das Bergmannstreuegeld beträgt für jedes volle Jahr einer Gewinnungshauertätigkeit oder ihr gleichgestellten Tätigkeit (§ 281 Abs. 3), während dessen Knappschaftssold bezogen wurde oder hätte bezogen werden können, 1 371,52 €, insgesamt jedoch höchstens das 10fache dieses Betrages. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
@@ -4732,7 +4741,7 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 § 291j. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40121102","since":"2009-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 292","id":"NOR40121032","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -4770,27 +4779,27 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (13) In den Fällen des § 100 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 8, 10 und 11 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40104057","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 293","id":"NOR40114497","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Richtsätze**
+Richtsätze
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 158,08 €,
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 772,40 €,
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension 772,40 €,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 175,45 €,
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 783,99 €,
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 259 783,99 €,
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 284,10 €,
-falls beide Elternteile verstorben sind 426,57 €,
-  - bb) nach Vollendung des 24. Lebensjahres 504,84 €,
-falls beide Elternteile verstorben sind 772,40 €.
-Der Richtsatz nach lit. a erhöht sich um 80,95 € für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+  - aa) bis zur Vollendung des 24. Lebensjahres 288,36 €,
+falls beide Elternteile verstorben sind 432,97 €,
+  - bb) nach Vollendung des 24. Lebensjahres 512,41 €,
+falls beide Elternteile verstorben sind 783,99 €.
+Der Richtsatz nach lit. a erhöht sich um 82,16 € für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
-(4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
+(4) Haben beide Ehegatten oder eingetragenen PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 411/1996)
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR40110548","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 294","id":"NOR40114498","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 294. (1) Bei Anwendung des § 292 sind Unterhaltsansprüche des Pensionsberechtigten gegen
@@ -4800,7 +4809,7 @@ Der Richtsatz nach lit. a erhöht sich um 80,95 € für jedes Kind (§ 252), de
 gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 293 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der nach Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
 (3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
-(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 292 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe des Dreißigfachen der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) anzunehmen.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 292 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe des Dreißigfachen der Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) anzunehmen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 295
@@ -4811,13 +4820,13 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Bei Anwendung der §§ 90, 95 und 96 ist die Ausgleichszulage außer Betracht zu lassen.
 
 ## § 296
-<!-- {"label":"§ 296","id":"NOR12093821","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+<!-- {"label":"§ 296","id":"NOR40114499","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Höhe und Feststellung der Ausgleichszulage**
 § 296. (1) Die Ausgleichszulage gebührt in der Höhe des Unterschiedes zwischen der Summe aus Pension, Nettoeinkommen (§ 292) und den gemäß § 294 zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 293) andererseits.
 (2) Die Ausgleichszulage ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Tag, an dem die Voraussetzungen für den Anspruch erfüllt sind. Wird die Ausgleichszulage erst nach dem Zeitpunkt der Erfüllung der Voraussetzungen beantragt, so gebührt sie frühestens ab dem Beginn des vor dem Tag der Antragstellung liegenden vollen Kalendermonates. Der Anspruch auf Ausgleichszulage endet mit dem Ende des Monates, in dem die Voraussetzungen für den Anspruch wegfallen. Das gleiche gilt für die Erhöhung bzw. Herabsetzung der Ausgleichszulage. Ist die Herabsetzung der Ausgleichszulage in einer auf Grund gesetzlicher Vorschriften erfolgten Änderung des Ausmaßes der Pension oder des aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens (§ 292) begründet, so wird sie mit dem Ende des der Änderung vorangehenden Monates wirksam. Erhöhungen der Ausgleichszulage auf Grund der Bestimmungen der §§ 292 Abs. 4 lit. h und 293 Abs. 2 sind von Amts wegen festzustellen.
 (3) Bei einer Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage hat der Träger der Pensionsversicherung die Ausgleichszulage auf Antrag des Berechtigten oder von Amts wegen neu festzustellen.
-(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) ist.
+(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) oder eingetragene PartnerIn ist.
 (5) Hat der Pensionsberechtigte in einem Kalenderjahr sonstige monatliche Nettoeinkünfte weniger als 14mal jährlich oder in unterschiedlicher Höhe bezogen, kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres die Durchführung eines Jahresausgleiches beantragen. Der Jahresausgleich kann im Verlauf des folgenden Kalenderjahres auch von Amts wegen erfolgen.
 (6) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
 - 1. Der Berechnung ist die Summe der in einem Kalenderjahr gemäß § 293 jeweils in Betracht kommenden Richtsätze für die Pensionen und für die Pensionssonderzahlungen zugrunde zu legen. Richtsatz für die Pensionssonderzahlungen ist der für die Monate Mai bzw. Oktober geltende Richtsatz.
@@ -4832,7 +4841,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 297. Der Träger der Pensionsversicherung kann, wenn nicht schon unter Berücksichtigung des ihm bekannten Nettoeinkommens der anzuwendende Richtsatz überschritten wird, zur Feststellung der Ausgleichszulage die Verwaltungshilfe des zuständigen Trägers der Sozialhilfe in Anspruch nehmen. Insbesondere kann der zuständige Träger der Sozialhilfe um die Ermittlung von Sachbezügen ersucht werden.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR12093823","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+<!-- {"label":"§ 298","id":"NOR40114517","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Verpflichtung zur Anzeige von Änderungen des Nettoeinkommens und des in Betracht kommenden Richtsatzes**
 § 298. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Träger der Pensionsversicherung gemäß § 40 anzuzeigen.
@@ -4867,7 +4876,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen können die Pensionsversicherungsträger auch Angehörigen (§ 123) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 260), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 302 Abs. 1 Z. 1 und § 304 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40101951","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 302","id":"NOR40113272","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Medizinische Maßnahmen**
 § 302. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -4901,11 +4910,11 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 305. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40110549","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 306","id":"NOR40114500","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Übergangsgeld**
 § 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht. Werden in den Fällen des § 361 Abs. 1 letzter Satz medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
-(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 123) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 108 Abs. 6 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
+(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 123) zu erhöhen, und zwar für den Ehegatten/die Ehegattin oder den/die eingetragene PartnerIn um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 108 Abs. 6 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld nach Abs. 2 gebührt mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage; ist das sonst gebührende Krankengeld höher, gebührt das Übergangsgeld mindestens im Ausmaß dieses Betrages.
 (4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Geldleistungen nach dem AlVG, ausgenommen die Notstandshilfe, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 kann der Pensionsversicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 123) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
@@ -4946,7 +4955,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 8. Grundsätze für die Gewährung von Maßnahmen der Rehabilitation für die im § 300 Abs. 1 bezeichneten Pensionsbezieher.
 
 ## § 307d
-<!-- {"label":"§ 307d","id":"NOR40101952","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 307d","id":"NOR40113273","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Gesundheitsvorsorge der Pensionsversicherungsträger**
 §307d. (1) Die Pensionsversicherungsträger können unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -5021,7 +5030,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 310. Mit der Leistung des Überweisungsbetrages nach § 308 Abs. 1 dieses Bundesgesetzes oder nach § 172 Abs. 1 GSVG oder nach § 164 Abs. 1 BSVG bzw. mit der Erstattung der Beiträge nach § 308 Abs. 3 dieses Bundesgesetzes oder nach § 172 Abs. 3 GSVG oder nach § 164 Abs. 3 BSVG erlöschen unbeschadet des § 100 Abs. 1 lit. c alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erfließen, für die der Überweisungsbetrag geleistet oder die Beiträge erstattet wurden.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR40070993","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 311","id":"NOR40114501","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **2. UNTERABSCHNITT.**
 **Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis.**
@@ -5030,7 +5039,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 (2) Tritt der Dienstnehmer im unmittelbaren Anschluß an das Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis in ein anderes pensionsversicherungsfreies Dienstverhältnis über und sind die Voraussetzungen des § 308 Abs. 1 gegeben, so hat der Dienstgeber aus dem früheren Dienstverhältnis den Überweisungsbetrag unmittelbar an den Dienstgeber des neuen Dienstverhältnisses unter Anzeige an den Versicherungsträger zu leisten. Rechnet der Dienstgeber des neuen Dienstverhältnisses nach den von ihm anzuwendenden dienstrechtlichen Vorschriften dem Überweisungsbetrag zugrunde liegende Versicherungsmonate nicht an, so ist der auf diese Versicherungsmonate entfallende Teil des Überweisungsbetrages in sinngemäßer Anwendung des Abs. 5 an den Versicherungsträger zu leisten.
 (3) Die Verpflichtung des Dienstgebers nach Abs. 1 entfällt,
 - a) wenn beim Ausscheiden des Dienstnehmers durch Tod keine im Sinne der pensionsrechtlichen Bestimmungen des Dienstgebers versorgungsberechtigten Hinterbliebenen vorhanden sind oder
-- b) wenn ein Beamter (eine Beamtin) aus Gründen der Eheschließung oder der Kindererziehung freiwillig aus dem Dienstverhältnis austritt und ihm (ihr) aus diesem Anlaß eine Abfertigung gewährt wird, die mindestens um 20 vH höher ist als die Summe der vom Dienstgeber nach Abs. 5, nach § 175 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 167 Abs. 1 des Bauern-Sozialversicherungsgesetzes zu leistenden bzw. zurückzuzahlenden Überweisungsbeträge oder
+- b) wenn ein Beamter (eine Beamtin) aus Gründen der Eheschließung, der Begründung einer eingetragenen Partnerschaft oder der Kindererziehung freiwillig aus dem Dienstverhältnis austritt und ihm (ihr) aus diesem Anlaß eine Abfertigung gewährt wird, die mindestens um 20 vH höher ist als die Summe der vom Dienstgeber nach Abs. 5, nach § 175 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 167 Abs. 1 des Bauern-Sozialversicherungsgesetzes zu leistenden bzw. zurückzuzahlenden Überweisungsbeträge oder
 - c) wenn der Dienstnehmer beim Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis nach den Dienst- und Besoldungsvorschriften für seine laufenden Versorgungsansprüche entfertigt wurde.
 In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberechtigter Hinterbliebener innerhalb der im § 312 angegebenen Frist den Überweisungsbetrag in der in Abs. 5 angegebenen Höhe sowie den Überweisungsbetrag, den der Dienstnehmer aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis erhalten hat, an den Versicherungsträger leisten. Innerhalb der gleichen Frist kann auch ein Dienstnehmer, für den ein Überweisungsbetrag nach Abs. 1 geleistet wird, oder sein anspruchsberechtigter Hinterbliebener einen Überweisungsbetrag, den der Dienstnehmer aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis erhalten hat, an den Versicherungsträger zurückzahlen. Der vom Dienstnehmer erhaltene Überweisungsbetrag ist mit dem für das Jahr der Zahlung des Überweisungsbetrages geltenden Aufwertungsfaktor (§ 108c) aufzuwerten.
 (4) Wurde beim Ausscheiden eines Dienstnehmers aus dem pensions(renten)versicherungsfreien Dienstverhältnis ein widerruflicher oder befristeter außerordentlicher Ruhe(Versorgungs)genuß in der Höhe eines normalmäßigen Ruhe(Versorgungs)genusses gewährt, so besteht die Verpflichtung des Dienstgebers zur Leistung des Überweisungsbetrages nach Abs. 1 erst nach Wegfall dieses außerordentlichen Ruhe(Versorgungs)genusses.
@@ -5332,7 +5341,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (3) Die Aufgaben und die Tätigkeit des Bundes-Ärzteausschusses und der Landes-Ärzteausschüsse regeln Geschäftsordnungen, die zwischen der Österreichischen Ärztekammer und dem Hauptverband vereinbart werden.
 
 ## § 340a
-<!-- {"label":"§ 340a","id":"NOR40088186","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 340a","id":"NOR40114518","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Elektronische Abrechnung**
 §340a. Die Vertragsärzte sind verpflichtet, spätestens ab 1.Jänner 2003 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen.
@@ -5347,7 +5356,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten oder den Gruppenpraxen zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR40095000","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 342","id":"NOR40114519","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Inhalt der Gesamtverträge.**
 § 342. (1) Die zwischen dem Hauptverband und den Ärztekammern abzuschließenden Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
@@ -5366,7 +5375,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 2. sich eine Änderung hinsichtlich der medizinischen Fachgebiete, die von der Vertrags-Gruppenpraxis vertreten werden, ergibt.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40055105","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
+<!-- {"label":"§ 343","id":"NOR40114520","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
 § 343. (1) Die Auswahl der Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Zu diesem Zweck sind auf Vorschlag der Österreichischen Ärztekammer durch Verordnung des Bundesministers für soziale Sicherheit und Generationen verbindliche Kriterien für die Reihung der Bewerber (Bewerberinnen) um Einzelverträge festzulegen (Reihungskriterien). Dabei sind auch die fachliche Eignung der Bewerber (Bewerberinnen) und die zeitliche Reihenfolge der Bewerbungen um Einzelverträge zu berücksichtigen; die Reihungskriterien haben jedenfalls dem Gleichheitsgebot, der Erwerbsausübungs- und Niederlassungsfreiheit sowie den Bestimmungen der Europäischen Menschenrechtskonvention, BGBl. Nr. 210/1958, zu entsprechen. Vor Erlassung dieser Verordnung ist der Hauptverband anzuhören. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Sozialversicherungsanstalt der Bauern wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 44 Abs. 1 des Ärztegesetzes 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
@@ -5436,7 +5445,7 @@ In den Fällen der Z 4 bis 6 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (3) § 346 Abs. 3 bis 7 gelten sinngemäß auch für die Landesberufungskommission und deren Mitglieder.
 
 ## § 345a
-<!-- {"label":"§ 345a","id":"NOR12093886","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+<!-- {"label":"§ 345a","id":"NOR40114521","since":"2010-01-01"} -->
 
 **Landesschiedskommission**
 § 345a. (1) Für jedes Land ist auf Dauer eine Landesschiedskommission zu errichten. Diese besteht aus einem Richter des Ruhestandes als Vorsitzendem und vier Beisitzern. Der Vorsitzende soll durch längere Zeit hindurch in Arbeits- und Sozialrechtssachen tätig gewesen sein. Er ist vom Bundesminister für Justiz jeweils auf fünf Jahre zu bestellen. Je zwei Beisitzer werden im Einzelfall von der zuständigen Ärztekammer und dem Hauptverband entsendet.
@@ -5446,7 +5455,7 @@ In den Fällen der Z 4 bis 6 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (3) Gegen die Entscheidungen der Landesschiedskommission kann Berufung an die Bundesschiedskommission erhoben werden.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR12093887","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+<!-- {"label":"§ 346","id":"NOR40121048","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Bundesschiedskommission.**
 § 346. (1) Zur Entscheidung über Berufungen, die gemäß § 345a Abs. 3 erhoben werden, ist eine Bundesschiedskommission zu errichten.
@@ -5550,13 +5559,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Gegen Entscheidungen der Bundesschiedskommission oder im Fall ihrer Säumnis ist in Angelegenheiten gemäß § 348c, § 348d und § 348e Beschwerde an den Verwaltungsgerichtshof zulässig.
 
 ## § 348g
-<!-- {"label":"§ 348g","id":"NOR40088188","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 348g","id":"NOR40114522","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Elektronische Abrechnung**
 §348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1.Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40095002","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 349","id":"NOR40114523","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu anderen Vertragspartnern.**
@@ -5570,7 +5579,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (5) Bei den Vereinbarungen über die Vergütungen der Tätigkeiten sind die im Rahmen der Planung der Gesundheitsversorgungsstruktur beschlossenen Qualitätsvorgaben einzubeziehen.
 
 ## § 349a
-<!-- {"label":"§ 349a","id":"NOR40088192","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 349a","id":"NOR40114524","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Elektronische Abrechnung**
 §349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1.Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen.
@@ -5676,7 +5685,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Für die im Erstattungskodex angeführten Arzneispezialitäten, insbesondere für rezeptfreie Produkte, ist jegliche Werbung, die für die Verbraucher/innen bestimmt ist, zu unterlassen; ausgenommen von diesem Werbeverbot sind rezeptfreie Arzneispezialitäten, die vom Hauptverband von sich aus (§ 351c Abs. 5) gegen den Willen des vertriebsberechtigten Unternehmens in den Erstattungskodex aufgenommen wurden.
 
 ## § 351h
-<!-- {"label":"§ 351h","id":"NOR40088198","since":"2006-08-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 351h","id":"NOR40121053","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Einrichtung und Zusammensetzung der Unabhängigen Heilmittelkommission**
 § 351h. (1) Zur Überprüfung der Entscheidungen des Hauptverbandes über die Aufnahme von Arzneispezialitäten in den Erstattungskodex ist beim Bundesministerium für soziale Sicherheit und Generationen eine Unabhängige Heilmittelkommission einzurichten.
@@ -5806,7 +5815,7 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 (5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist das gegen Bescheide der Versicherungsträger in Verwaltungssachen vorgesehene Rechtsmittel zulässig.
 
 ## § 360
-<!-- {"label":"§ 360","id":"NOR40110550","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 360","id":"NOR40121055","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rechts- und Verwaltungshilfe.**
 § 360. (1) Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Versicherungsträger und des Hauptverbandes im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. In gleicher Weise haben die Versicherungsträger (der Hauptverband) den Verwaltungsbehörden und den Gerichten Verwaltungshilfe zu leisten.
@@ -5918,11 +5927,11 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 § 369. Im Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles steht den Versicherungsträgern ein Bescheidrecht nicht zu.
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR12093958","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 408","id":"NOR40114503","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **3. UNTERABSCHNITT**
 **Fortsetzung des Verfahrens durch die Angehörigen.**
-§ 408. Ist beim Tode des Anspruchswerbers oder Anspruchsberechtigten das Verfahren zur Feststellung eines Leistungsanspruches durch den Versicherungsträger noch nicht abgeschlossen, so sind zur Fortsetzung des Verfahrens nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister berechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht die Berechtigung mehreren Kindern, den Eltern oder mehreren Geschwistern des Anspruchsberechtigten zu, so sind sie nur bezüglich ihres Teiles zur Fortsetzung des Verfahrens berechtigt. Letztlich sind hiezu die Verlassenschaft nach dem Versicherten bzw. dessen Erben berechtigt.
+§ 408. Ist beim Tode des Anspruchswerbers oder Anspruchsberechtigten das Verfahren zur Feststellung eines Leistungsanspruches durch den Versicherungsträger noch nicht abgeschlossen, so sind zur Fortsetzung des Verfahrens nacheinander der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister berechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht die Berechtigung mehreren Kindern, den Eltern oder mehreren Geschwistern des Anspruchsberechtigten zu, so sind sie nur bezüglich ihres Teiles zur Fortsetzung des Verfahrens berechtigt. Letztlich sind hiezu die Verlassenschaft nach dem Versicherten bzw. dessen Erben berechtigt.
 
 ## § 409
 <!-- {"label":"§ 409","id":"NOR12093959","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -6557,7 +6566,7 @@ zu beschließen.
 - 5. Unbeschadet der Z 1 kann die Betriebskrankenkasse Sachkosten zur ordnungsgemäßen Verwaltung aus der ordentlichen Gebarung bestreiten, wenn die liquiden Mittel am Ende eines Geschäftsjahres zur Deckung von mindestens drei Monatsaufwendungen ausreichen; die so verwendeten Mittel dürfen pro Kalenderjahr nicht mehr als 3 vT der Beitragseinnahmen eines Geschäftsjahres betragen. Als liquide Mittel gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und der Bilanzwert der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
 
 ## § 446
-<!-- {"label":"§ 446","id":"NOR40043249","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 446","id":"NOR40114526","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Vermögensanlage.**
 § 446. (1) Die zur Anlage verfügbaren Mittel der Versicherungsträger (des Hauptverbandes) sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 447 nur angelegt werden:
@@ -6767,7 +6776,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 - 5. die Maßnahmen der Gesundheitsförderung, die in Koordination durch den Hauptverband (teil-)finanziert wurden.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR40080761","since":"2005-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 448","id":"NOR40114527","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **ABSCHNITT VI**
 **Aufsicht des Bundes**
@@ -6780,7 +6789,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (5) Wo in sozialversicherungsrechtlichen Vorschriften von der „Aufsichtsbehörde“ die Rede ist, ist hierunter die jeweilige unmittelbare Aufsichtsbehörde zu verstehen. Die oberste Aufsichtsbehörde ist jederzeit berechtigt, eine Aufgabe, die der jeweiligen unmittelbaren Aufsichtsbehörde zukommt, an sich zu ziehen.
 
 ## § 449
-<!-- {"label":"§ 449","id":"NOR40049870","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 449","id":"NOR40114528","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Aufgaben der Aufsicht**
 §449. (1) Die Aufsichtsbehörden haben die Gebarung der Versicherungsträger (des Hauptverbandes) zu überwachen und darauf hinzuwirken, daß im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie können ihre Aufsicht auf Fragen der Zweckmäßigkeit erstrecken; sie sollen sich in diesem Falle auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsträger (des Hauptverbandes) nicht unnötig eingreifen. Die Aufsichtsbehörden können in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -6879,7 +6888,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 § 459. Das Bundesministerium für soziale Verwaltung hat nach Anhörung des Hauptverbandes nähere Vorschriften über den Umfang, den Inhalt und die Form der von den Versicherungsträgern nach § 457 zu führenden Aufzeichnungen sowie über die Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung nach § 458 zu erlassen.
 
 ## § 459a
-<!-- {"label":"§ 459a","id":"NOR12094031","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 459a","id":"NOR40121060","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes**
 § 459a. (1) Die Abgabenbehörden des Bundes haben den Trägern der Pensionsversicherung nach Maßgabe des Abs. 3 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
@@ -6893,7 +6902,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 459b
-<!-- {"label":"§ 459b","id":"NOR40027965","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 459b","id":"NOR40121061","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 459b. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
@@ -6904,7 +6913,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 459c
-<!-- {"label":"§ 459c","id":"NOR40110556","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 459c","id":"NOR40121062","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 459c. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs. 3 den Trägern der Pensionsversicherung auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
@@ -6992,7 +7001,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 460c. Bezieher von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen einen Beitrag in der Höhe von 3,3% zu leisten. Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leisten.
 
 ## § 460d
-<!-- {"label":"§ 460d","id":"NOR40027966","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 460d","id":"NOR40121063","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT X**
 **Elektronische Datenverarbeitung**
@@ -7348,7 +7357,7 @@ Für die Berechnung der Zusatzbeiträge und des Ergänzungsbeitrages in der Kran
 (2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40110557","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 502","id":"NOR40113274","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Begünstigte Erwerbung von Anwartschaften und Ansprüchen.**
 § 502. (1) Zeiten einer aus den Gründen des § 500 veranlaßten Untersuchungshaft, Verbüßung einer Freiheitsstrafe, Anhaltung oder Arbeitslosigkeit, ferner Zeiten der Ausbürgerung (§ 501 Abs. 1) gelten für Personen, die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226, Ersatzzeiten gemäß §§ 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz, BGBl. Nr. 290/1961, erworben haben, als Pflichtbeitragszeiten mit der höchstzulässigen Beitragsgrundlage, und zwar in der Pensions(renten)versicherung, in der der Versicherte vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit oder Ausbürgerung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Pflichtbeitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Zeiten der Arbeitslosigkeit gelten auch Zeiten einer nachweisbaren Arbeitslosigkeit im Ausland bis zum ersten Antritt einer Beschäftigung im Ausland, soweit sie nicht das Ausmaß von zwei Jahren übersteigen. Solche als Pflichtbeitragszeiten geltende Zeiten sind beitragsfrei zu berücksichtigen. Amtlich bestätigte Zeiten des Militärdienstes in der bewaffneten Macht einer der alliierten Armeen in der Zeit vom 26. August 1939 bis 31. Dezember 1948 sind in sozialversicherungsrechtlicher Hinsicht geleistetem Wehrdienst gleichzustellen. § 228 Abs. 1 Z. 1 ist mit der Maßgabe anzuwenden, daß für begünstigte Personen (§ 500) das Erfordernis der österreichischen Staatsbürgerschaft entfällt. Zeiten der Auswanderung gemäß Abs. 4 bis 31. März 1959 gelten ab Vollendung des 15. Lebensjahres der in Betracht kommenden Person als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt, und zwar in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt.
@@ -7675,7 +7684,7 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
 ## § 522k
-<!-- {"label":"§ 522k","id":"NOR40104058","since":"2009-01-01","amended_by":"BGBl. II Nr. 7/2009"} -->
+<!-- {"label":"§ 522k","id":"NOR40113275","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Witwenrente aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Jänner 1939.**
 § 522k. (1) Anspruch auf Witwenrente aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Jänner 1939 verstorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenrente hat, wenn für den Verstorbenen Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 in der Mindestdauer von 60 Monaten nachgewiesen werden; hiebei sind die vor dem 1. Juli 1927 liegenden Zeiten mit der vollen zurückgelegten Dauer zu zählen.
@@ -9532,7 +9541,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (2) § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist auf Versicherungsfälle der Mutterschaft anzuwenden, die nach dem 30. Juni 2005 eintreten. § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist darüber hinaus dann anzuwenden, wenn eine Neuberechnung des Wochengeldes spätestens bis zum Ablauf des 31. Dezember 2005 beantragt wird.
 
 ## § 625
-<!-- {"label":"§ 625","id":"NOR40110560","since":"2009-09-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 625","id":"NOR40114531","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 132/2005 (65. Novelle)**
 § 625. (1) Es treten in Kraft:

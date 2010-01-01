@@ -734,10 +734,11 @@ language_status: "official"
 
 § 181. (1) Die Bewilligung darf nur erteilt werden, wenn folgende Personen der Annahme zustimmen:
 - 1. die Eltern des minderjährigen Wahlkindes;
-- 2. der Ehegatte des Annehmenden;
-- 3. der Ehegatte des Wahlkindes.
-(2) Das Zustimmungsrecht einer im Abs. 1 genannten Person entfällt, wenn sie als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat; ferner, wenn sie zu einer verständigen Äußerung nicht nur vorübergehend unfähig oder ihr Aufenthalt seit mindestens sechs Monaten unbekannt ist.
-(3) Das Gericht hat die verweigerte Zustimmung auf Antrag eines Vertragsteiles zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+- 2. der Ehegatte oder der eingetragene Partner des Annehmenden;
+- 3. der Ehegatte oder der eingetragene Partner des Wahlkindes;
+- 4. das Wahlkind ab Vollendung des 14. Lebensjahres.
+(2) Das Zustimmungsrecht nach Abs. 1 entfällt, wenn die zustimmungsberechtigte Person als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat, wenn sie zu einer verständigen Äußerung nicht nur vorübergehend unfähig ist oder wenn der Aufenthalt einer der in Abs. 1 Z 1 bis 3 genannten Personen seit mindestens sechs Monaten unbekannt ist.
+(3) Das Gericht hat die verweigerte Zustimmung einer der in Abs. 1 Z 1 bis 3 genannten Personen auf Antrag eines Vertragsteiles zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR12017900","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -1143,8 +1144,8 @@ language_status: "official"
 ## § 284c
 <!-- {"label":"§ 284c","id":"NOR40112784","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§284c. (1) Nächste Angehörige sind die Eltern, volljährige Kinder, der im gemeinsamen Haushalt mit der vertretenen Person lebende Ehegatte und der Lebensgefährte, wenn dieser mit der vertretenen Person seit mindestens drei Jahren im gemeinsamen Haushalt lebt.
-(2) Sind mehrere Angehörige vertretungsbefugt, so genügt die Erklärung einer Person. Liegen dem Erklärungsempfänger widerstreitende Erklärungen vor, so ist keine wirksam. Für die Vertretung in zivilgerichtlichen Verfahren gilt §154a sinngemäß.
+§ 284c. (1) Nächste Angehörige sind die Eltern, volljährige Kinder, der im gemeinsamen Haushalt mit der vertretenen Person lebende Ehegatte oder eingetragene Partner und der Lebensgefährte, wenn dieser mit der vertretenen Person seit mindestens drei Jahren im gemeinsamen Haushalt lebt.
+(2) Sind mehrere Angehörige vertretungsbefugt, so genügt die Erklärung einer Person. Liegen dem Erklärungsempfänger widerstreitende Erklärungen vor, so ist keine wirksam. Für die Vertretung in zivilgerichtlichen Verfahren gilt § 154a sinngemäß.
 
 ## § 284d
 <!-- {"label":"§ 284d","id":"NOR40079118","since":"2007-07-01"} -->
@@ -1670,7 +1671,7 @@ language_status: "official"
 ## § 364c
 <!-- {"label":"§ 364c","id":"NOR40112785","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§364c. Ein vertragsmäßiges oder letztwilliges Veräußerungs- oder Belastungsverbot hinsichtlich einer Sache oder eines dinglichen Rechtes verpflichtet nur den ersten Eigenthümer, nicht aber seine Erben oder sonstigen Rechtsnachfolger. Gegen Dritte wirkt es dann, wenn es zwischen Ehegatten, Eltern und Kindern, Wahl- oder Pflegekindern oder deren Ehegatten begründet und im öffentlichen Buche eingetragen wurde.
+§ 364c. Ein vertragsmäßiges oder letztwilliges Veräußerungs- oder Belastungsverbot hinsichtlich einer Sache oder eines dinglichen Rechtes verpflichtet nur den ersten Eigentümer, nicht aber seine Erben oder sonstigen Rechtsnachfolger. Gegen Dritte wirkt es dann, wenn es zwischen Ehegatten, eingetragenen Partnern, Eltern und Kindern, Wahl- oder Pflegekindern oder deren Ehegatten oder eingetragenen Partnern begründet und im öffentlichen Buche eingetragen wurde.
 
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12018093","since":"1812-01-01"} -->
@@ -6336,10 +6337,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 ## § 1217
 <!-- {"label":"§ 1217","id":"NOR40112787","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Acht und zwanzigstes Hauptstück.**
-Von den Ehe-Pacten.
-**Ehe-Pacte.**
-§1217. Ehe-Pacte heißen diejenigen Verträge, welche in Absicht auf die eheliche Verbindung über das Vermögen geschlossen werden, und haben vorzüglich das Heirathsgut; die Widerlage; Morgengabe; die Gütergemeinschaft; Verwaltung und Fruchtnießung des eigenen Vermögens; die Erbfolge, oder die auf den Todesfall bestimmte lebenslange Fruchtnießung des Vermögens, und den Witwengehalt zum Gegenstande.
+**Achtundzwanzigstes Hauptstück**
+**Von den Ehepakten und dem Anspruch auf Ausstattung**
+**Ehepakte**
+§ 1217. (1) Ehepakte heißen diejenigen Verträge, welche in der Absicht auf die eheliche Verbindung über das Vermögen geschlossen werden. Sie haben vorzüglich die Gütergemeinschaft und den Erbvertrag zum Gegenstand.
+(2) Die Bestimmungen dieses Hauptstücks sind auf eingetragene Partner sinngemäß anzuwenden.
 
 ## § 1220
 <!-- {"label":"§ 1220","id":"NOR40108829","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
@@ -7568,7 +7570,7 @@ Von den Ehe-Pacten.
 ## § 1458
 <!-- {"label":"§ 1458","id":"NOR40112788","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§1458. Die Rechte eines Ehegatten, der Eltern, eines Kindes und andere Personen-Rechte sind kein Gegenstand der Ersitzung. Doch kommt denjenigen, welche dergleichen Rechte redlicher Weise ausüben, die schuldlose Unwissenheit zur einstweiligen Behauptung und Ausübung ihrer vermeinten Rechte zu Statten.
+§ 1458. Die Rechte eines Ehegatten, eines eingetragenen Partners, der Eltern, eines Kindes und andere Personenrechte sind kein Gegenstand der Ersitzung. Doch kommt denjenigen, welche dergleichen Rechte redlicher Weise ausüben, die schuldlose Unwissenheit zur einstweiligen Behauptung und Ausübung ihrer vermeinten Rechte zustatten.
 
 ## § 1459
 <!-- {"label":"§ 1459","id":"NOR12019205","since":"1812-01-01"} -->
@@ -7765,7 +7767,7 @@ Von den Ehe-Pacten.
 ## § 1495
 <!-- {"label":"§ 1495","id":"NOR40112789","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§1495. Auch zwischen Ehegatten sowie zwischen Minderjährigen oder anderen Pflegebefohlenen und den mit der Obsorge betrauten Personen, Sachwaltern oder Kuratoren kann, solange die Ehe aufrecht ist oder die Obsorge, Sachwalterschaft oder Kuratel durch dieselbe Person andauert, die Ersitzung oder Verjährung weder angefangen, noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98); doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten ein gerichtliches Verfahren zur Entscheidung über einen Anspruch im Sinn des §100 anhängig ist und gehörig fortgesetzt wird.
+§ 1495. Auch zwischen Ehegatten oder eingetragenen Partnern sowie zwischen Minderjährigen oder anderen Pflegebefohlenen und den mit der Obsorge betrauten Personen, Sachwaltern oder Kuratoren kann, solange die Ehe oder eingetragene Partnerschaft aufrecht ist oder die Obsorge, Sachwalterschaft oder Kuratel durch dieselbe Person andauert, die Ersitzung oder Verjährung weder angefangen noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten oder eines eingetragenen Partners auf Abgeltung der Mitwirkung im Erwerb des anderen Teils, doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten oder eingetragenen Partnern ein gerichtliches Verfahren zur Entscheidung über einen Anspruch auf Abgeltung anhängig ist und gehörig fortgesetzt wird.
 
 ## § 1496
 <!-- {"label":"§ 1496","id":"NOR12019243","since":"1812-01-01"} -->

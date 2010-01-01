@@ -643,7 +643,7 @@ language_status: "official"
 § 65. Im Sinne dieses Gesetzes ist
 - 1. „Opfer“
   - a. jede Person, die durch eine vorsätzlich begangene Straftat Gewalt oder gefährlicher Drohung ausgesetzt oder in ihrer sexuellen Integrität beeinträchtigt worden sein könnte,
-  - b. der Ehegatte, der Lebensgefährte, die Verwandten in gerader Linie, der Bruder oder die Schwester einer Person, deren Tod durch eine Straftat herbeigeführt worden sein könnte, oder andere Angehörige, die Zeugen der Tat waren,
+  - b. der Ehegatte, der eingetragene Partner, der Lebensgefährte, die Verwandten in gerader Linie, der Bruder oder die Schwester einer Person, deren Tod durch eine Straftat herbeigeführt worden sein könnte, oder andere Angehörige, die Zeugen der Tat waren,
   - c. jede andere Person, die durch eine Straftat einen Schaden erlitten haben oder sonst in ihren strafrechtlich geschützten Rechtsgütern beeinträchtigt worden sein könnte,
 - 2. „Privatbeteiligter“ jedes Opfer, das erklärt, sich am Verfahren zu beteiligen, um Ersatz für den erlittenen Schaden oder die erlittene Beeinträchtigung zu begehren,
 - 3. „Privatankläger“ jede Person, die eine Anklage oder einen anderen Antrag auf Einleitung des Hauptverfahrens wegen einer nicht von Amts wegen zu verfolgenden Straftat bei Gericht einbringt (§ 71),
@@ -698,9 +698,9 @@ language_status: "official"
 <!-- {"label":"§ 69","id":"NOR40114303","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Privatrechtliche Ansprüche**
-§69. (1) Der Privatbeteiligte kann einen aus der Straftat abgeleiteten, auf Leistung, Feststellung oder Rechtsgestaltung gerichteten Anspruch gegen den Beschuldigten geltend machen. Die Gültigkeit einer Ehe kann im Strafverfahren jedoch immer nur als Vorfrage (§15) beurteilt werden.
+§ 69. (1) Der Privatbeteiligte kann einen aus der Straftat abgeleiteten, auf Leistung, Feststellung oder Rechtsgestaltung gerichteten Anspruch gegen den Beschuldigten geltend machen. Die Gültigkeit einer Ehe oder eingetragenen Partnerschaft kann im Strafverfahren jedoch immer nur als Vorfrage (§ 15) beurteilt werden.
 (2) Das Gericht hat im Hauptverfahren jederzeit einen Vergleich über privatrechtliche Ansprüche zu Protokoll zu nehmen. Es kann den Privatbeteiligten und den Beschuldigten auch auf Antrag oder von Amts wegen zu einem Vergleichsversuch laden und einen Vorschlag für einen Vergleich unterbreiten. Kommt ein Vergleich zustande, so sind dem Privatbeteiligten, der Staatsanwaltschaft und dem Beschuldigten Vergleichsausfertigungen auszufolgen.
-(3) Im Fall einer Sicherstellung nach §110 Abs.1 Z2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
+(3) Im Fall einer Sicherstellung nach § 110 Abs. 1 Z 2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40114309","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
@@ -1646,10 +1646,10 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 <!-- {"label":"§ 156","id":"NOR40114304","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Aussagebefreiung**
-§156. (1) Von der Pflicht zur Aussage sind befreit:
-- 1. Personen, die im Verfahren gegen einen Angehörigen aussagen sollen (§72 StGB), wobei die durch eine Ehe begründete Eigenschaft einer Person als Angehörige für die Beurteilung der Berechtigung zur Aussageverweigerung aufrecht bleibt, auch wenn die Ehe nicht mehr besteht,
-- 2. Personen, die durch die dem Beschuldigten zur Last gelegte Straftat verletzt worden sein könnten und zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht vollendet haben oder in ihrer Geschlechtssphäre verletzt worden sein könnten, wenn die Parteien Gelegenheit hatten, sich an einer vorausgegangenen kontradiktorischen Einvernahme zu beteiligen (§§165, 247).
-(2) Nach Abs.1 Z1 ist eine erwachsene Person, die als Privatbeteiligte am Verfahren mitwirkt (§67), von der Aussage nicht befreit.
+§ 156. (1) Von der Pflicht zur Aussage sind befreit:
+- 1. Personen, die im Verfahren gegen einen Angehörigen (§ 72 StGB) aussagen sollen, wobei die durch eine Ehe oder eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger für die Beurteilung der Berechtigung zur Aussageverweigerung aufrecht bleibt, auch wenn die Ehe oder eingetragene Partnerschaft nicht mehr besteht;
+- 2. Personen, die durch die dem Beschuldigten zur Last gelegte Straftat verletzt worden sein könnten und zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht vollendet haben oder in ihrer Geschlechtssphäre verletzt worden sein könnten, wenn die Parteien Gelegenheit hatten, sich an einer vorausgegangenen kontradiktorischen Einvernahme zu beteiligen (§§ 165, 247).
+(2) Nach Abs. 1 Z 1 ist eine erwachsene Person, die als Privatbeteiligte am Verfahren mitwirkt (§ 67), von der Aussage nicht befreit.
 (3) Besteht die Befreiung von der Aussage im Verfahren gegen mehrere Beschuldigte nur gegenüber einem von ihnen, so ist der Zeuge hinsichtlich der anderen nur dann befreit, wenn eine Trennung der Aussagen nicht möglich ist. Gleiches gilt, wenn sich der Befreiungsgrund nur auf einen von mehreren Sachverhalten bezieht.
 
 ## § 157

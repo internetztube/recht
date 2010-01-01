@@ -41,29 +41,29 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40112814","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begriffsbestimmungen**
-§2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
+§ 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
 (2) Als Beschäftigung gilt die Verwendung
 - a) in einem Arbeitsverhältnis,
 - b) in einem arbeitnehmerähnlichen Verhältnis,
-- c) in einem Ausbildungsverhältnis, einschließlich der Tätigkeiten nach §3 Abs.5,
-- d) nach den Bestimmungen des §18 oder
-- e) überlassener Arbeitskräfte im Sinne des §3 Abs.4 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr.196/1988.
+- c) in einem Ausbildungsverhältnis, einschließlich der Tätigkeiten nach § 3 Abs. 5,
+- d) nach den Bestimmungen des § 18 oder
+- e) überlassener Arbeitskräfte im Sinne des § 3 Abs. 4 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988.
 (3) Den Arbeitgebern gleichzuhalten sind
-- a) in den Fällen des Abs.2 lit.b die inländischen Vertragspartner jener Personen, für deren Verwendung eine Beschäftigungsbewilligung erforderlich ist,
-- b) in den Fällen des Abs.2 lit.c und d der Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, sofern nicht lit.d gilt, oder der Veranstalter,
-- c) in den Fällen des Abs.2 lit.e auch der Beschäftiger im Sinne des §3 Abs.3 des Arbeitskräfteüberlassungsgesetzes und
-- d) der ausländische Dienstleistungserbringer, dem eine EU-Entsendebestätigung nach Maßgabe des §18 Abs.12 auszustellen ist.
-(4) Für die Beurteilung, ob eine Beschäftigung im Sinne des Abs.2 vorliegt, ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Eine Beschäftigung im Sinne des Abs.2 liegt insbesondere auch dann vor, wenn
+- a) in den Fällen des Abs. 2 lit. b die inländischen Vertragspartner jener Personen, für deren Verwendung eine Beschäftigungsbewilligung erforderlich ist,
+- b) in den Fällen des Abs. 2 lit. c und d der Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, sofern nicht lit. d gilt, oder der Veranstalter,
+- c) in den Fällen des Abs. 2 lit. e auch der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes und
+- d) der ausländische Dienstleistungserbringer, dem eine EU-Entsendebestätigung nach Maßgabe des § 18 Abs. 12 auszustellen ist.
+(4) Für die Beurteilung, ob eine Beschäftigung im Sinne des Abs. 2 vorliegt, ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Eine Beschäftigung im Sinne des Abs. 2 liegt insbesondere auch dann vor, wenn
 - 1. ein Gesellschafter einer Personengesellschaft zur Erreichung des gemeinsamen Gesellschaftszweckes oder
 - 2. ein Gesellschafter einer Gesellschaft mit beschränkter Haftung mit einem Geschäftsanteil von weniger als 25%
 Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Arbeitsverhältnis geleistet werden, es sei denn, die regionale Geschäftsstelle des Arbeitsmarktservice stellt auf Antrag binnen drei Monaten fest, daß ein wesentlicher Einfluß auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird. Den Nachweis hiefür hat der Antragsteller zu erbringen. Nach Ablauf dieser Frist darf die Tätigkeit auch ohne den erforderlichen Feststellungsbescheid aufgenommen werden. Wird der Antrag nach Ablauf der Frist abgewiesen, ist die bereits begonnene Tätigkeit umgehend, spätestens jedoch binnen einer Woche nach Zustellung des Bescheides, zu beenden.
-(5) Als Schlüsselkräfte gelten Ausländer, die über eine besondere, am inländischen Arbeitsmarkt nachgefragte Ausbildung oder über spezielle Kenntnisse und Fertigkeiten mit entsprechender beruflicher Erfahrung verfügen und für die beabsichtigte Beschäftigung eine monatliche Bruttoentlohnung erhalten, die durchwegs mindestens 60vH der Höchstbeitragsgrundlage gemäß §108 Abs.3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen zu betragen hat. Überdies muss mindestens eine der folgenden Voraussetzungen erfüllt sein:
+(5) Als Schlüsselkräfte gelten Ausländer, die über eine besondere, am inländischen Arbeitsmarkt nachgefragte Ausbildung oder über spezielle Kenntnisse und Fertigkeiten mit entsprechender beruflicher Erfahrung verfügen und für die beabsichtigte Beschäftigung eine monatliche Bruttoentlohnung erhalten, die durchwegs mindestens 60 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen zu betragen hat. Überdies muss mindestens eine der folgenden Voraussetzungen erfüllt sein:
 - 1. die beabsichtigte Beschäftigung hat eine besondere, über das betriebsbezogene Interesse hinausgehende Bedeutung für die betroffene Region oder den betroffenen Teilarbeitsmarkt oder
 - 2. die beabsichtigte Beschäftigung trägt zur Schaffung neuer Arbeitsplätze oder zur Sicherung bestehender Arbeitsplätze bei oder
 - 3. der Ausländer übt einen maßgeblichen Einfluss auf die Führung des Betriebes (Führungskraft) aus oder
 - 4. die beabsichtigte Beschäftigung hat einen Transfer von Investitionskapital nach Österreich zur Folge oder
 - 5. der Ausländer verfügt über einen Abschluss einer Hochschul- oder Fachhochschulausbildung oder einer sonstigen fachlich besonders anerkannten Ausbildung.
-(5a) Als besondere Führungskräfte gelten Ausländer, die leitende Positionen auf der Vorstands- oder Geschäftsleitungsebene in international tätigen Konzernen oder Unternehmen innehaben oder international anerkannte Forscher sind und deren Beschäftigung der Erschließung oder dem Ausbau nachhaltiger Wirtschaftsbeziehungen oder der Schaffung oder Sicherung qualifizierter Arbeitsplätze im Bundesgebiet dient und die eine monatliche Bruttoentlohnung von durchwegs mindestens 120vH der Höchstbeitragsgrundlage gemäß §108 Abs.3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen erhalten.
+(5a) Als besondere Führungskräfte gelten Ausländer, die leitende Positionen auf der Vorstands- oder Geschäftsleitungsebene in international tätigen Konzernen oder Unternehmen innehaben oder international anerkannte Forscher sind und deren Beschäftigung der Erschließung oder dem Ausbau nachhaltiger Wirtschaftsbeziehungen oder der Schaffung oder Sicherung qualifizierter Arbeitsplätze im Bundesgebiet dient und die eine monatliche Bruttoentlohnung von durchwegs mindestens 120 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen erhalten.
 (6) EWR-Bürger sind Ausländer, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
 (7) Grenzgänger sind Ausländer, die ihren Wohnsitz in einem Nachbarstaat haben, in den sie täglich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in einem unmittelbar an diesen Staat grenzenden politischen Bezirk in Österreich oder in den Freistädten Eisenstadt oder Rust aufhalten.
 (8) Pendler sind Ausländer, die einen Wohnsitz in einem Nachbarstaat haben, dessen Staatsangehörigkeit sie besitzen, in den sie zumindest einmal wöchentlich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in Österreich aufhalten.
@@ -73,7 +73,8 @@ Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Ar
 - 2. als der Unternehmensleitung zugeteilte qualifizierte Mitarbeiter, die zur innerbetrieblichen Aus- oder Weiterbildung (Führungskräftenachwuchs) verpflichtet sind, oder
 - 3. als Vertreter repräsentativer ausländischer Interessenvertretungen
 ausweist und Rotationen im Hinblick auf den Dienstort vorsieht.
-(11) Für Kinder sind, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die jeweiligen Altersgrenzen gemäß §2 Abs.1 Z9 und Abs.4 NAG und §52 Z2 NAG heranzuziehen.
+(11) Für Kinder sind, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die jeweiligen Altersgrenzen gemäß § 2 Abs. 1 Z 9 und Abs. 4 NAG und § 52 Z 2 NAG heranzuziehen.
+(12) Die Bestimmungen dieses Bundesgesetzes, die sich auf Ehegatten beziehen, gelten für eingetragene Partner nach dem Eingetragene Partnerschaft-Gesetz – EPG, BGBl. I Nr. 135/2009, sinngemäß.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40078602","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->

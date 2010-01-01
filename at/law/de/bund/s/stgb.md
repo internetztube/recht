@@ -743,7 +743,7 @@ in allen übrigen Fällen.
 <!-- {"label":"§ 72","id":"NOR40114218","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Angehörige**
-§72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte und dessen Geschwister, ihre Geschwister und deren Ehegatten, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres unehelichen Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, ihr Vormund und ihre Mündel zu verstehen.
+§ 72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte oder eingetragener Partner und die Geschwister des Ehegatten oder eingetragenen Partners, ihre Geschwister und deren Ehegatten oder eingetragene Partner, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres unehelichen Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, sowie Personen, über die ihnen die Obsorge zusteht oder unter deren Obsorge sie stehen, zu verstehen.
 (2) Personen, die miteinander in Lebensgemeinschaft leben, werden wie Angehörige behandelt, Kinder und Enkel einer von ihnen werden wie Angehörige auch der anderen behandelt.
 
 ## § 73
@@ -883,7 +883,7 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 **Fahrlässige Körperverletzung**
 § 88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 (2) Trifft den Täter kein schweres Verschulden und ist entweder
-- 1. die verletzte Person mit dem Täter in auf- oder absteigender Linie verwandt oder verschwägert oder sein Ehegatte, sein Bruder oder seine Schwester oder nach § 72 Abs. 2 wie ein Angehöriger des Täters zu behandeln,
+- 1. die verletzte Person mit dem Täter in auf- oder absteigender Linie verwandt oder verschwägert oder sein Ehegatte, sein eingetragener Partner, sein Bruder oder seine Schwester oder nach § 72 Abs. 2 wie ein Angehöriger des Täters zu behandeln,
 - 2. der Täter ein Angehöriger eines gesetzlich geregelten Gesundheitsberufes, die Körperverletzung oder Gesundheitsschädigung in Ausübung seines Berufes zugefügt worden und aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit von mehr als vierzehntägiger Dauer erfolgt oder
 - 3. aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit einer anderen Person von mehr als dreitägiger Dauer erfolgt,
 so ist der Täter nach Abs. 1 nicht zu bestrafen.
@@ -1041,10 +1041,10 @@ mit dem Vorsatz, dass sie sexuell, durch Organentnahme oder in ihrer Arbeitskraf
 <!-- {"label":"§ 106","id":"NOR40114220","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Schwere Nötigung**
-§106. (1) Wer eine Nötigung begeht, indem er
+§ 106. (1) Wer eine Nötigung begeht, indem er
 - 1. mit dem Tod, mit einer erheblichen Verstümmelung oder einer auffallenden Verunstaltung, mit einer Entführung, mit einer Brandstiftung, mit einer Gefährdung durch Kernenergie, ionisierende Strahlen oder Sprengmittel oder mit der Vernichtung der wirtschaftlichen Existenz oder gesellschaftlichen Stellung droht,
 - 2. die genötigte oder eine andere Person, gegen die sich die Gewalt oder gefährliche Drohung richtet, durch diese Mittel längere Zeit hindurch in einen qualvollen Zustand versetzt oder
-- 3. die genötigte Person zur Eheschließung, zur Prostitution oder zur Mitwirkung an einer pornographischen Darbietung (§215a Abs.3) oder sonst zu einer Handlung, Duldung oder Unterlassung veranlasst, die besonders wichtige Interessen der genötigten oder einer dritten Person verletzt,
+- 3. die genötigte Person zur Eheschließung, zur Begründung einer eingetragenen Partnerschaft, zur Prostitution oder zur Mitwirkung an einer pornographischen Darbietung (§ 215a Abs. 3) oder sonst zu einer Handlung, Duldung oder Unterlassung veranlasst, die besonders wichtige Interessen der genötigten oder einer dritten Person verletzt,
 ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Hat die Tat den Selbstmord oder einen Selbstmordversuch der genötigten oder einer anderen Person, gegen die sich die Gewalt oder gefährliche Drohung richtet, zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (3) Ebenso ist zu bestrafen, wer eine Nötigung zur Prostitution oder zur Mitwirkung an einer pornographischen Darbietung gegen eine unmündige Person, im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat.
@@ -1359,10 +1359,10 @@ mit dem Vorsatz herstellt, einführt, vertreibt, veräußert, sonst zugänglich 
 <!-- {"label":"§ 136","id":"NOR40114221","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unbefugter Gebrauch von Fahrzeugen**
-§136. (1) Wer ein Fahrzeug, das zum Antrieb mit Maschinenkraft eingerichtet ist, ohne Einwilligung des Berechtigten in Gebrauch nimmt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer die Tat begeht, indem er sich die Gewalt über das Fahrzeug durch eine der in den §§129 bis 131 geschilderten Handlungen verschafft, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(3) Mit Freiheitsstrafe bis zu zwei Jahren ist der Täter zu bestrafen, wenn der durch die Tat verursachte Schaden am Fahrzeug, an der Ladung oder durch den Verbrauch von Betriebsmitteln insgesamt 3000Euro übersteigt; wenn jedoch der Schaden 50000Euro übersteigt, ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(4) Der Täter ist nicht zu bestrafen, wenn die Berechtigung, über das Fahrzeug zu verfügen, seinem Ehegatten, einem Verwandten in gerader Linie, seinem Bruder oder seiner Schwester oder einem anderen Angehörigen zusteht, sofern er mit diesem in Hausgemeinschaft lebt, oder wenn ihm das Fahrzeug von seinem dazu berechtigten Dienstgeber anvertraut war. Eine bloß vorübergehende Berechtigung kommt nicht in Betracht. An einer solchen Tat Beteiligte (§12) sind ebenfalls nicht zu bestrafen.
+§ 136. (1) Wer ein Fahrzeug, das zum Antrieb mit Maschinenkraft eingerichtet ist, ohne Einwilligung des Berechtigten in Gebrauch nimmt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer die Tat begeht, indem er sich die Gewalt über das Fahrzeug durch eine der in den §§ 129 bis 131 geschilderten Handlungen verschafft, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Mit Freiheitsstrafe bis zu zwei Jahren ist der Täter zu bestrafen, wenn der durch die Tat verursachte Schaden am Fahrzeug, an der Ladung oder durch den Verbrauch von Betriebsmitteln insgesamt 3 000 Euro übersteigt; wenn jedoch der Schaden 50 000 Euro übersteigt, ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Der Täter ist nicht zu bestrafen, wenn die Berechtigung, über das Fahrzeug zu verfügen, seinem Ehegatten, seinem eingetragenen Partner, einem Verwandten in gerader Linie, seinem Bruder oder seiner Schwester oder einem anderen Angehörigen zusteht, sofern er mit diesem in Hausgemeinschaft lebt, oder wenn ihm das Fahrzeug von seinem dazu berechtigten Dienstgeber anvertraut war. Eine bloß vorübergehende Berechtigung kommt nicht in Betracht. An einer solchen Tat Beteiligte (§ 12) sind ebenfalls nicht zu bestrafen.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12029681","since":"1975-01-01"} -->
@@ -1397,9 +1397,9 @@ begeht.
 <!-- {"label":"§ 141","id":"NOR40114222","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Entwendung**
-§141. (1) Wer aus Not, aus Unbesonnenheit oder zur Befriedigung eines Gelüstes eine Sache geringen Wertes einem anderen entzieht oder sich oder einem Dritten zueignet, ist, wenn die Tat sonst als Diebstahl, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernde Sachentziehung oder Eingriff in fremdes Jagdrecht oder Fischereirecht strafbar wäre und es sich nicht um einen der Fälle der §§129, 131, 138 Z2 und 3 und 140 handelt, mit Freiheitsstrafe bis zu einem Monat oder mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
+§ 141. (1) Wer aus Not, aus Unbesonnenheit oder zur Befriedigung eines Gelüstes eine Sache geringen Wertes einem anderen entzieht oder sich oder einem Dritten zueignet, ist, wenn die Tat sonst als Diebstahl, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernde Sachentziehung oder Eingriff in fremdes Jagdrecht oder Fischereirecht strafbar wäre und es sich nicht um einen der Fälle der §§ 129, 131, 138 Z 2 und 3 und 140 handelt, mit Freiheitsstrafe bis zu einem Monat oder mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
 (2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
-(3) Wer die Tat zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist nicht zu bestrafen.
+(3) Wer die Tat zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist nicht zu bestrafen.
 (4) Die rechtswidrige Aneignung von Bodenerzeugnissen oder Bodenbestandteilen (wie Baumfrüchte, Waldprodukte, Klaubholz) geringen Wertes ist gerichtlich nicht strafbar.
 
 ## § 142
@@ -1479,9 +1479,9 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 <!-- {"label":"§ 150","id":"NOR40114223","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Notbetrug**
-§150. (1) Wer einen Betrug mit nur geringem Schaden aus Not begeht, ist, wenn es sich nicht um einen der Fälle der §§147 und 148 handelt, mit Freiheitsstrafe bis zu einem Monat oder mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
+§ 150. (1) Wer einen Betrug mit nur geringem Schaden aus Not begeht, ist, wenn es sich nicht um einen der Fälle der §§ 147 und 148 handelt, mit Freiheitsstrafe bis zu einem Monat oder mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
 (2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
-(3) Wer die Tat zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen, sofern er mit diesem in Hausgemeinschaft lebt, begeht, ist nicht zu bestrafen.
+(3) Wer die Tat zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen, sofern er mit diesem in Hausgemeinschaft lebt, begeht, ist nicht zu bestrafen.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12029696","since":"1975-01-01"} -->
@@ -1668,8 +1668,8 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 <!-- {"label":"§ 166","id":"NOR40114224","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begehung im Familienkreis**
-§166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, eine Störung der Funktionsfähigkeit eines Computersystems, einen Diebstahl mit Ausnahme der in den §§129 Z4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§138 Z2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
-(2) Ebenso ist zu bestrafen, wer sich an der Tat bloß zum Vorteil eines anderen beteiligt (§12), der zum Verletzten in einer der genannten Beziehungen steht.
+§ 166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, eine Störung der Funktionsfähigkeit eines Computersystems, einen Diebstahl mit Ausnahme der in den §§ 129 Z 4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§ 138 Z 2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
+(2) Ebenso ist zu bestrafen, wer sich an der Tat bloß zum Vorteil eines anderen beteiligt (§ 12), der zum Verletzten in einer der genannten Beziehungen steht.
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 167
@@ -2002,8 +2002,8 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 
 **Neunter Abschnitt**
 **Strafbare Handlungen gegen Ehe und Familie**
-**Mehrfache Ehe**
-§192. Wer eine neue Ehe schließt, obwohl er verheiratet ist, oder wer mit einer verheirateten Person eine Ehe schließt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+**Mehrfache Ehe oder eingetragene Partnerschaft**
+§ 192. Wer eine neue Ehe schließt oder eine eingetragene Partnerschaft begründet, obwohl er verheiratet ist oder eine eingetragene Partnerschaft führt, oder wer mit einer verheirateten Person oder einer Person, die eine eingetragene Partnerschaft führt, eine Ehe schließt oder eine eingetragene Partnerschaft begründet, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40077310","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
@@ -2012,6 +2012,13 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 § 193. (1) Wer bei Eingehung einer Ehe dem anderen Teil eine Tatsache verschweigt, die die Ehe nichtig macht, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einen anderen durch Täuschung über Tatsachen, derentwegen die Aufhebung der Ehe begehrt werden kann, verleitet, mit ihm die Ehe zu schließen.
 (3) Der Täter ist nur dann zu bestrafen, wenn die Ehe wegen der verschwiegenen Tatsache für nichtig erklärt oder wegen der Täuschung aufgehoben worden ist. Auch ist er nur auf Verlangen des Verletzten zu verfolgen.
+
+## § 193a
+<!-- {"label":"§ 193a","id":"NOR40114227","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Partnerschaftstäuschung**
+§ 193a. (1) Wer einen anderen durch Täuschung über Tatsachen, derentwegen die Auflösung der eingetragenen Partnerschaft begehrt werden kann, verleitet, mit ihm eine eingetragene Partnerschaft zu begründen, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Der Täter ist nur dann zu bestrafen, wenn die eingetragene Partnerschaft wegen der Täuschung erfolgreich aufgelöst worden ist. Auch ist er nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR40050385","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
@@ -2893,7 +2900,7 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 - 2. den Befreiungsgrund nicht geoffenbart hat, um die schon aus der Offenbarung drohenden Folgen der bezeichneten Art abzuwenden, oder
 - 3. zur Ablegung der Aussage zu Unrecht verhalten worden ist.
 (1a) Der Täter ist nach § 288 Abs. 3 ferner nicht zu bestrafen, wenn sich die Untersuchung des Ausschusses gemäß Art. 53 B-VG gegen ihn gerichtet und er eine falsche Beweisaussage abgelegt hat, um die Gefahr strafrechtlicher Verfolgung von sich abzuwenden.
-(2) Die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe nicht mehr besteht.
+(2) Die durch eine Ehe oder eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe oder eingetragene Partnerschaft nicht mehr besteht.
 (3) Der Täter ist jedoch auch bei Vorliegen der Voraussetzungen des Abs. 1 zu bestrafen, wenn es ihm insbesondere im Hinblick auf den aus der falschen Aussage einem anderen drohenden Nachteil dennoch zuzumuten ist, wahrheitsgemäß auszusagen.
 
 ## § 291
