@@ -52,25 +52,25 @@ language_status: "official"
 Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12010665","since":"1983-11-26"} -->
+<!-- {"label":"§ 7","id":"NOR40113375","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§7. (1) Die Entwicklungshilfeorganisation ist verpflichtet, auf ihre Kosten die Fachkraft einschließlich allfällig mitreisender Ehegatten und Kinder (§8 Abs.5) für die Dauer ihres Einsatzes und ihrer Vorbereitung in einem Entwicklungsland entsprechend den besonderen Risken zusätzlich zur österreichischen gesetzlichen Sozialversicherung bei einem in Österreich zum Geschäftsbetrieb zugelassenen Versicherer zu versichern. Die Höhe der Versicherungssummen wird zwischen der Entwicklungshilfeorganisation und dem Versicherer jährlich neu vereinbart und ist dem Bundeskanzler zur Kenntnis zu bringen.
-(2) Die zusätzliche Versicherung gemäß Abs.1 hat insbesondere zu beinhalten:
-- 1. Für die Fachkraft: Heilkostenversicherung, Ablebens- und Invaliditätsversicherung, Haftpflichtversicherung für das Lenken von Kraftfahrzeugen, Privat- und Berufshaftpflichtversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs.1;
-- 2. für allfällig mitreisende Ehegatten: Heilkostenversicherung, Ablebensversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs.1;
-- 3. für allfällig mitreisende Kinder: Heilkostenversicherung bis zur Höhe der Versicherungssummen gemäß Abs.1.
+§ 7. (1) Die Entwicklungshilfeorganisation ist verpflichtet, auf ihre Kosten die Fachkraft einschließlich deren allfällig mitreisenden Ehegatten, Kindern und Stiefkindern sowie allfällig mitreisender eingetragener Partner für die Dauer ihres Einsatzes und ihrer Vorbereitung in einem Entwicklungsland entsprechend den besonderen Risken zusätzlich zur österreichischen gesetzlichen Sozialversicherung bei einem in Österreich zum Geschäftsbetrieb zugelassenen Versicherer zu versichern. Die Höhe der Versicherungssummen wird zwischen der Entwicklungshilfeorganisation und dem Versicherer jährlich neu vereinbart und ist dem Bundeskanzler zur Kenntnis zu bringen.
+(2) Die zusätzliche Versicherung gemäß Abs. 1 hat insbesondere zu beinhalten:
+- 1. Für die Fachkraft: Heilkostenversicherung, Ablebens- und Invaliditätsversicherung, Haftpflichtversicherung für das Lenken von Kraftfahrzeugen, Privat- und Berufshaftpflichtversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs. 1;
+- 2. für allfällig mitreisende Ehegatten oder eingetragene Partner: Heilkostenversicherung, Ablebensversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs. 1;
+- 3. für allfällig mitreisende Kinder: Heilkostenversicherung bis zur Höhe der Versicherungssummen gemäß Abs. 1.
 (3) Sollte die Rechtslage im Entwicklungsland den Abschluß bestimmter Versicherungsverträge in diesem Land vorschreiben, so sind diese Verträge auf Kosten der Entwicklungshilfeorganisation abzuschließen.
-(4) Kommt die Entwicklungshilfeorganisation der Verpflichtung zum Abschluß einer Versicherung gemäß Abs.1 und 2 bzw. gegebenenfalls auch der Verpflichtung zum Abschluß einer Versicherung gemäß Abs.3 nicht nach, so ist sie verpflichtet, unbeschadet sonstiger Ersatzansprüche die durch die Versicherung im Normalfall abgedeckten Risken für die Fachkraft einschließlich allfällig mitreisender Ehegatten und Kinder zu tragen.
+(4) Kommt die Entwicklungshilfeorganisation der Verpflichtung zum Abschluss einer Versicherung gemäß Abs. 1 und 2 bzw. gegebenenfalls auch der Verpflichtung zum Abschluss einer Versicherung gemäß Abs. 3 nicht nach, so ist sie verpflichtet, unbeschadet sonstiger Ersatzansprüche die durch die Versicherung im Normalfall abgedeckten Risken für die Fachkraft einschließlich deren allfällig mitreisenden Ehegatten, Kindern und Stiefkindern sowie allfällig mitreisender eingetragener Partner zu tragen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12010666","since":"1983-11-26"} -->
+<!-- {"label":"§ 8","id":"NOR40113376","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§8. (1) Die gemäß §4 Z5 zu erstattenden Reisekosten haben die Kosten aller Reisen zu umfassen, die die Fachkraft im Auftrag oder mit Zustimmung der Entwicklungshilfeorganisation unternimmt. Hält sich die Fachkraft schuldhaft nicht an die entsprechenden Anordnungen der Entwicklungshilfeorganisation, so entfällt der Ersatzanspruch.
-(2) Weiters haben die Reisekosten die Kosten der Reise des Ehegatten und der Kinder der Fachkraft vom Wohnsitz zum Einsatzort und zurück zu umfassen, falls der Ehegatte und die Kinder nicht selbst einen Einsatzvertrag als Fachkraft oder ein anderes bezahltes Arbeitsverhältnis im Entwicklungsland eingehen oder in Österreich bleiben.
-(3) Der Anspruch der Fachkraft auf Ersatz der Kosten gemäß Abs.1 und 2 besteht auch dann, wenn das Beschäftigungsverhältnis aus Verschulden der Fachkraft vorzeitig aufgelöst wurde.
-(4) Die Reisekosten für den Ehegatten und die Kinder sind nur dann zu ersetzen, wenn der Einsatz mindestens ein Jahr dauert bzw. im Falle der Verehelichung während des Einsatzes dieser Einsatz nach der Eheschließung noch mindestens ein halbes Jahr andauert.
+§ 8. (1) Die gemäß § 4 Z 5 zu erstattenden Reisekosten haben die Kosten aller Reisen zu umfassen, die die Fachkraft im Auftrag oder mit Zustimmung der Entwicklungshilfeorganisation unternimmt. Hält sich die Fachkraft schuldhaft nicht an die entsprechenden Anordnungen der Entwicklungshilfeorganisation, so entfällt der Ersatzanspruch.
+(2) Weiters haben die Reisekosten die Kosten der Reise für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner vom Wohnsitz zum Einsatzort und zurück zu umfassen, falls der Ehegatte oder der eingetragene Partner und die Kinder nicht selbst einen Einsatzvertrag als Fachkraft oder ein anderes bezahltes Arbeitsverhältnis im Entwicklungsland eingehen oder in Österreich bleiben.
+(3) Der Anspruch der Fachkraft auf Ersatz der Kosten gemäß Abs. 1 und 2 besteht auch dann, wenn das Beschäftigungsverhältnis aus Verschulden der Fachkraft vorzeitig aufgelöst wurde.
+(4) Die Reisekosten für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner sind nur dann zu ersetzen, wenn der Einsatz mindestens ein Jahr dauert bzw. im Falle der Verehelichung bzw. der Begründung einer eingetragenen Partnerschaft während des Einsatzes dieser Einsatz nach der Eheschließung bzw. der Begründung einer eingetragenen Partnerschaft noch mindestens ein halbes Jahr andauert.
 (5) Die Reisekosten und die Nebenkosten zu den Reisekosten für die Kinder sind nur dann zu ersetzen, wenn die Kinder mit der Fachkraft im gemeinsamen Haushalt leben und soweit für die Kinder außerdem Anspruch auf Familienbeihilfe besteht.
-(6) Die Nebenkosten zu den Reisekosten, die der Fachkraft und ihrem Ehegatten und den Kindern erwachsen, wie insbesondere die Kosten für die notwendigen Sichtvermerke sowie für die notwendigen und empfohlenen medizinischen Untersuchungen und Impfungen, sind der Fachkraft zu erstatten.
+(6) Die Nebenkosten zu den Reisekosten, die der Fachkraft, ihrem Ehegatten, ihren Kindern und Stiefkindern sowie ihrem eingetragenen Partner erwachsen, wie insbesondere die Kosten für die notwendigen Sichtvermerke sowie für die notwendigen und empfohlenen medizinischen Untersuchungen und Impfungen, sind der Fachkraft zu erstatten.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12010667","since":"1983-11-26"} -->
@@ -94,10 +94,10 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 § 12. Die der Fachkraft nach diesem Bundesgesetz zustehenden Rechte können durch Vertrag oder Normen der kollektiven Rechtsgestaltung zum Nachteil der Fachkraft nicht verändert werden. Für die Fachkraft günstigere bestehende oder abzuschließende Regelungen sind zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12010671","since":"1983-11-26"} -->
+<!-- {"label":"§ 13","id":"NOR40113377","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§13. (1) Fachkräfte, die die österreichische Staatsbürgerschaft besitzen, werden während der Dauer der Vorbereitung und des Einsatzes hinsichtlich des Anspruches auf Familienbeihilfe, Geburtenbeihilfe und den Abgeltungsbetrag gemäß §35 des Einkommensteuergesetzes1972, BGBl. Nr.440, in der jeweils geltenden Fassung so behandelt, als ob sie ausschließlich im Bundesgebiet ihren Wohnsitz hätten und sich im Einsatzland nicht ständig aufhielten. Das gleiche gilt für deren Ehegatten, sofern die Eheleute in dauernder Haushaltsgemeinschaft leben, und für die Kinder, die zu ihrem Haushalt gehören.
-(2) Die Fachkräfte unterliegen hinsichtlich ihrer Einkünfte aus dem Einsatzvertrag den Bestimmungen des §3 Z14a des Einkommensteuergesetzes1972, BGBl. Nr.440, in der jeweils geltenden Fassung.
+§ 13. (1) Fachkräfte, die die österreichische Staatsbürgerschaft besitzen, werden während der Dauer der Vorbereitung und des Einsatzes hinsichtlich des Anspruches auf Familienbeihilfe, Geburtenbeihilfe und den Abgeltungsbetrag gemäß § 35 des Einkommensteuergesetzes 1972, BGBl. Nr. 440, in der jeweils geltenden Fassung so behandelt, als ob sie ausschließlich im Bundesgebiet ihren Wohnsitz hätten und sich im Einsatzland nicht ständig aufhielten. Das gleiche gilt für deren Ehegatten oder eingetragene Partner, sofern sie mit diesen in dauernder Haushaltsgemeinschaft leben, sowie für die Kinder und Stiefkinder der Fachkraft, die zu ihrem Haushalt gehören.
+(2) Die Fachkräfte unterliegen hinsichtlich ihrer Einkünfte aus dem Einsatzvertrag den Bestimmungen des § 3 Z 14a des Einkommensteuergesetzes 1972, BGBl. Nr. 440, in der jeweils geltenden Fassung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12010672","since":"1983-11-26"} -->
