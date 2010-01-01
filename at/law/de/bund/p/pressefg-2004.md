@@ -42,10 +42,10 @@ language_status: "official"
 (7) Kopfblätter, Mutationen sowie andere Druckschriften, die von demselben Verleger unter dem gleichen Namen oder unter einem nur durch eine regionale Bezeichnung abweichenden Namen herausgebracht oder überwiegend von derselben Redaktion gestaltet werden, sind nicht gesondert zu fördern, sondern sind dem Stammblatt zuzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40048050","since":"2004-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40119176","since":"2010-01-01","amended_by":"BGBl. I Nr. 42/2010"} -->
 
 **Ansuchen um Förderung**
-§ 3. (1) Ansuchen um Zuteilung von Fördermitteln sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria einzubringen. Das Begehren hat die Erfüllung der Voraussetzungen für die Förderung darzulegen. Ihm sind die vom Gesetz geforderten Bescheinigungen anzuschließen. Die Bescheinigungen sind, sofern sie sich nicht auf die Förderung von Forschungsprojekten gemäß § 11 Abs. 3 beziehen, für das dem Förderungsansuchen vorausgegangene Jahr (Beobachtungszeitraum) zu erbringen.
+§ 3. (1) Ansuchen um Zuteilung von Fördermitteln sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria einzubringen. Das Begehren hat die Erfüllung der Voraussetzungen für die Förderung darzulegen. Ihm sind die vom Gesetz geforderten Bescheinigungen anzuschließen. Die Bescheinigungen sind, sofern sie sich nicht auf die Förderung von Forschungsprojekten gemäß § 11 Abs. 3 und die Förderung der Selbstkontrolle der Presse gemäß § 12a beziehen, für das dem Förderungsansuchen vorausgegangene Jahr (Beobachtungszeitraum) zu erbringen.
 (2) Die administrative Unterstützung der KommAustria in Angelegenheiten dieses Bundesgesetzes obliegt der RTR-GmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk.
 
 ## § 4
@@ -156,11 +156,11 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 § 12. Ansuchen um Zuteilung von Fördermitteln nach diesem Abschnitt sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria einzubringen. Das Ansuchen hat die Erfüllung der Voraussetzungen für die Förderung darzulegen und die notwendigen Bescheinigungen zu enthalten.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40105938","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 12a","id":"NOR40119177","since":"2010-01-01"} -->
 
 **Förderung der Selbstkontrolle der Presse**
-§ 12a. (1) Zur Förderung der Selbstkontrolle der österreichischen Presse sind der KommAustria jährlich 0,15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung “Fonds zur Förderung der Selbstkontrolle der Presse” nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
-(2) Die KommAustria hat einer repräsentativen Einrichtung der Selbstkontrolle im Bereich der österreichischen Presse im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der angefallenen Kosten jährlich einen Zuschuss im Ausmaß des in Abs. 1 genannten Betrages, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Das Ansuchen hat Nachweise über die in Erfüllung der Aufgaben angefallenen Kosten zu enthalten.
+§ 12a. (1) Zur Förderung der Selbstkontrolle der österreichischen Presse sind der KommAustria jährlich 0,15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung „Fonds zur Förderung der Selbstkontrolle der Presse“ nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
+(2) Die KommAustria hat einer repräsentativen Einrichtung der Selbstkontrolle im Bereich der österreichischen Presse im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der anfallenden Kosten jährlich einen Zuschuss im Ausmaß des in Abs. 1 genannten Betrages, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Das Ansuchen hat Aufstellungen über die in Erfüllung der Aufgaben anfallenden Kosten zu enthalten. Nicht widmungsgemäß verwendete Mittel sind zurückzuzahlen. Ungeachtet der sonstigen gesetzlichen Bestimmungen in diesem Bundesgesetz sind für das Jahr 2010 Ansuchen bis zum 1. August einzubringen.
 (3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 Rechnungshofgesetz.
 
