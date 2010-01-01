@@ -231,16 +231,16 @@ language_status: "official"
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40113359","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8, Abs.2 und 3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
+§ 16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
 - 1. sich dieser seit mindestens sechs Jahren rechtmäßig und ununterbrochen im Bundesgebiet aufhält;
 - 2. zum Zeitpunkt der Antragstellung
-  - a) dieser rechtmäßig niedergelassen war (§2 Abs.2 NAG) oder
+  - a) dieser rechtmäßig niedergelassen war (§ 2 Abs. 2 NAG) oder
   - b) ihm zum Zeitpunkt der Antragstellung der Status des Asylberechtigten zugekommen ist oder
-  - c) dieser Inhaber eines Lichtbildausweises für Träger von Privilegien und Immunitäten (§95 FPG) ist;
-- 3. die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist;
-- 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremder ist und
+  - c) dieser Inhaber eines Lichtbildausweises für Träger von Privilegien und Immunitäten (§ 95 FPG) ist;
+- 3. die eheliche Lebensgemeinschaft der Ehegatten nicht aufgehoben ist;
+- 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremder ist und
 - 5. die Ehe seit mindestens fünf Jahren aufrecht ist.
-(2) Das Fehlen der Voraussetzungen nach Abs.1 Z1, 2 und 5 und §10 Abs.3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.6 verliehen wird.
+(2) Das Fehlen der Voraussetzungen nach Abs. 1 Z 1, 2 und 5 und § 10 Abs. 3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach § 10 Abs. 6 verliehen wird.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40112633","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -585,6 +585,12 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (3) Bis zur Rechtskraft einer Entscheidung gemäß Abs. 1 oder 2 gilt der Aufenthalt des Fremden als rechtmäßige Niederlassung (§ 31 Abs. 1 Z 2 FPG). Liegt ein Fall des Abs. 2 vor, gelten die §§ 43 Abs. 7, 45 Abs. 7 und 48 Abs. 4 NAG.
 (4) Eine Anzeige gemäß Abs. 1 kann auch bei der örtlich zuständigen Vertretungsbehörde im Ausland (§ 41 Abs. 2) eingebracht werden. Diese hat die Anzeige an die zuständige Behörde weiterzuleiten.
 (5) Anzeigen gemäß Abs. 1, Bescheide gemäß Abs. 2 und im Verfahren beizubringende Dokumente, insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen, sind gebührenfrei.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40113361","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Eingetragene Partnerschaften**
+§ 60. Die §§ 7a Abs. 4, 11a Abs. 1 Z 1 und 2 und Abs. 2 und 3, 13, 16, 52 Abs. 1 lit. c, 53 Z 2 lit. b und Z 3 lit. b, sind auf eingetragene Partnerschaften und eingetragene Partner sinngemäß anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12061412","since":"1985-07-31"} -->
