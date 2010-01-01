@@ -624,9 +624,9 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (2) Für die Vervielfältigung, die Verbreitung und die öffentliche Zurverfügungstellung nach Abs. 1 Z 3 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Diese Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12024457","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
+<!-- {"label":"§ 55","id":"NOR40108951","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§ 55. (1) Von einem auf Bestellung geschaffenen Bildnis einer Person dürfen, wenn nichts anderes vereinbart ist, der Besteller und seine Erben sowie der Abgebildete und nach seinem Tode die mit ihm in gerader Linie Verwandten und sein überlebender Ehegatte einzelne Lichtbilder herstellen oder durch einen anderen, auch gegen Entgelt, herstellen lassen.
+§ 55. (1) Von einem auf Bestellung geschaffenen Bildnis einer Person dürfen, wenn nichts anderes vereinbart ist, der Besteller und seine Erben sowie der Abgebildete und nach seinem Tode die mit ihm in gerader Linie Verwandten und sein überlebender Ehegatte oder Lebensgefährte einzelne Lichtbilder herstellen oder durch einen anderen, auch gegen Entgelt, herstellen lassen.
 (2) Abs. 1 gilt jedoch für Bildnisse, die in einem Druckverfahren, in einem photographischen oder in einem der Photographie ähnlichen Verfahren hergestellt sind, nur, wenn sich die im Abs. 1 angeführten Personen weitere in diesen Verfahren hergestellte Werkstücke von dem Berechtigten überhaupt nicht oder nur mit unverhältnismäßig großen Schwierigkeiten beschaffen können.
 (3) Vervielfältigungsstücke, deren Herstellung nach den Absätzen 1 und 2 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
@@ -868,10 +868,10 @@ Dauer des Urheberrechtes.
 (7) Die §§ 5, 7 bis 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a, 17, 17a, 17b, 18 Abs. 3, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2 bis 6, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 36, 37, 41, 41a, 42, 42a, 42b, 42c, 54 Abs. 1 Z 3, 3a und 4 und Abs. 2, §§ 56, 56a, 56b, 57 Abs. 3a Z 1 und 2, 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a zweiter Satz Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12024481","since":"1936-07-01"} -->
+<!-- {"label":"§ 75","id":"NOR40108952","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Sondervorschriften für Lichtbildnisse von Personen.**
-§ 75. (1) Von einem auf Bestellung aufgenommenen Lichtbildnis einer Person dürfen, wenn nichts anderes vereinbart ist, der Besteller und seine Erben sowie der Abgebildete und nach seinem Tode die mit ihm in gerader Linie Verwandten und sein überlebender Ehegatte einzelne Vervielfältigungsstücke herstellen oder durch einen anderen, auch gegen Entgelt, herstellen lassen, in einem photographischen Verfahren aber nur dann, wenn sie sich in einem solchen Verfahren hergestellte Vervielfältigungsstücke von dem Berechtigten überhaupt nicht oder nur mit unverhältnismäßig großen Schwierigkeiten beschaffen können.
+§ 75. (1) Von einem auf Bestellung aufgenommenen Lichtbildnis einer Person dürfen, wenn nichts anderes vereinbart ist, der Besteller und seine Erben sowie der Abgebildete und nach seinem Tode die mit ihm in gerader Linie Verwandten und sein überlebender Ehegatte oder Lebensgefährte einzelne Vervielfältigungsstücke herstellen oder durch einen anderen, auch gegen Entgelt, herstellen lassen, in einem photographischen Verfahren aber nur dann, wenn sie sich in einem solchen Verfahren hergestellte Vervielfältigungsstücke von dem Berechtigten überhaupt nicht oder nur mit unverhältnismäßig großen Schwierigkeiten beschaffen können.
 (2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 76
@@ -930,13 +930,13 @@ Dauer des Urheberrechtes.
 § 76e. Eine vertragliche Vereinbarung, durch die sich der rechtmäßige Benutzer einer veröffentlichten Datenbank gegenüber dem Hersteller verpflichtet, die Vervielfältigung, Verbreitung, Rundfunksendung oder öffentliche Wiedergabe von nach Art und Umfang unwesentlichen Teilen der Datenbank zu unterlassen, ist insoweit unwirksam, als diese Handlungen weder der normalen Verwertung der Datenbank entgegenstehen noch die berechtigten Interessen des Datenbankherstellers unzumutbar beeinträchtigen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12024484","since":"1936-07-01"} -->
+<!-- {"label":"§ 77","id":"NOR40108953","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **III. Abschnitt.**
-Brief- und Bildnisschutz.
+**Brief- und Bildnisschutz.**
 **Briefschutz.**
 § 77. (1) Briefe, Tagebücher und ähnliche vertrauliche Aufzeichnungen dürfen weder öffentlich vorgelesen noch auf eine andere Art, wodurch sie der Öffentlichkeit zugänglich gemacht werden, verbreitet werden, wenn dadurch berechtigte Interessen des Verfassers oder, falls er gestorben ist, ohne die Veröffentlichung gestattet oder angeordnet zu haben, eines nahen Angehörigen verletzt würden.
-(2) Nahe Angehörige im Sinne des Absatzes 1 sind die Verwandten in auf- und absteigender Linie sowie der überlebende Ehegatte. Die mit dem Verfasser im ersten Grade Verwandten und der überlebende Ehegatte genießen diesen Schutz zeit ihres Lebens, andere Angehörige nur, wenn seit dem Ablauf des Todesjahres des Verfassers zehn Jahre noch nicht verstrichen sind.
+(2) Nahe Angehörige im Sinn des Abs. 1 sind die Verwandten in auf- und absteigender Linie sowie der überlebende Ehegatte oder Lebensgefährte. Die mit dem Verfasser im ersten Grade Verwandten und der überlebende Ehegatte oder Lebensgefährte genießen diesen Schutz Zeit ihres Lebens, andere Angehörige nur, wenn seit dem Ablauf des Todesjahres des Verfassers zehn Jahre noch nicht verstrichen sind.
 (3) Briefe dürfen auch dann nicht auf die im Absatz 1 bezeichnete Art verbreitet werden, wenn hiedurch berechtigte Interessen dessen, an den der Brief gerichtet ist, oder, falls er gestorben ist, ohne die Veröffentlichung gestattet oder angeordnet zu haben, eines nahen Angehörigen verletzt würden. Absatz 2 gilt entsprechend.
 (4) Die Absätze 1 bis 3 gelten ohne Rücksicht darauf, ob die im Absatz 1 bezeichneten Schriften den urheberrechtlichen Schutz dieses Gesetzes genießen oder nicht. Die Anwendung urheberrechtlicher Bestimmungen auf solche Schriften bleibt unberührt.
 (5) Die Absätze 1 bis 3 gelten nicht für Schriften, die, wenngleich nicht ausschließlich, zum amtlichen Gebrauch verfaßt worden sind.
@@ -1359,3 +1359,18 @@ Mit diesem Bundesgesetz wird das Urheberrechtsgesetz an die Richtlinie 2004/48/E
 (2) § 38 Abs. 1a in der Fassung dieses Bundesgesetzes gilt für gewerbsmäßig hergestellte Filmwerke und § 69 Abs. 1 in der Fassung dieses Bundesgesetzes für gewerbsmäßig hergestellte Filmwerke und andere kinematographische Erzeugnisse, mit deren Aufnahme jeweils nach dem 31. 12. 2005 begonnen worden ist.
 (3) § 38 Abs. 1a zweiter bis vierter Satz in der Fassung dieses Bundesgesetzes gilt sinngemäß auch für den Anspruch des Urhebers nach Art. VI Abs. 3 Urheberrechtsgesetz-Novelle 1996, BGBl. Nr. 151/1996.
 (4) § 38 Abs. 1 erster Satz UrhG und § 69 Abs. 1 erster Satz UrhG in der Fassung dieses Bundesgesetzes gelten auch für den Zeitraum der durch die Urheberrechtsgesetznovelle 1972, BGBl. Nr. 492/1972, und die Urheberrechtsgesetz-Novelle 1996, BGBl. Nr. 151/1996, bewirkte Verlängerung der Schutzfrist; dem Urheber und den in § 69 Abs. 1 UrhG genannten Personen steht hiefür kein Vergütungsanspruch im Sinn des Art. II Abs. 3 UrhGNov 1972 beziehungsweise Art. VIII Abs. 3 UrhG-Nov 1996 zu.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109645","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 55, 75 und 77, BGBl. Nr. 111/1936)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109646","since":"2010-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 55, 75 und 77, BGBl. Nr. 111/1936)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.

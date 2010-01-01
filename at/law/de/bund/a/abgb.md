@@ -229,10 +229,11 @@ language_status: "official"
 § 89. Die persönlichen Rechte und Pflichten der Ehegatten im Verhältnis zueinander sind, soweit in diesem Hauptstück nicht anderes bestimmt ist, gleich.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12041153","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 90","id":"NOR40108823","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 § 90. (1) Die Ehegatten sind einander zur umfassenden ehelichen Lebensgemeinschaft, besonders zum gemeinsamen Wohnen, sowie zur Treue, zur anständigen Begegnung und zum Beistand verpflichtet.
 (2) Im Erwerb des anderen hat ein Ehegatte mitzuwirken, soweit ihm dies zumutbar, es nach den Lebensverhältnissen der Ehegatten üblich und nicht anderes vereinbart ist.
+(3) Jeder Ehegatte hat dem anderen in der Ausübung der Obsorge für dessen Kinder in angemessener Weise beizustehen. Soweit es die Umstände erfordern, vertritt er ihn auch in den Obsorgeangelegenheiten des täglichen Lebens.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12041154","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
@@ -297,7 +298,7 @@ language_status: "official"
 § 100. Der § 98 berührt nicht vertragliche Ansprüche eines Ehegatten an den anderen aus einem Mit- oder Zusammenwirken im Erwerb. Solche Ansprüche schließen einen Anspruch nach § 98 aus; bei einem Dienstverhältnis bleibt dem Ehegatten jedoch der Anspruch nach § 98 gewahrt, soweit er seine Ansprüche aus dem Dienstverhältnis übersteigt.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12017826","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 137","id":"NOR40108824","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Drittes Hauptstück**
 **Von den Rechten zwischen Eltern und Kindern**
@@ -305,6 +306,7 @@ language_status: "official"
 § 137. (1) Die Eltern haben für die Erziehung ihrer minderjährigen Kinder zu sorgen und überhaupt ihr Wohl zu fördern.
 (2) Eltern und Kinder haben einander beizustehen, die Kinder ihren Eltern Achtung entgegenzubringen.
 (3) Die Rechte und Pflichten des Vaters und der Mutter sind, soweit in diesem Hauptstück nicht anderes bestimmt ist, gleich.
+(4) Eine mit einem Elternteil und dessen minderjährigem Kind nicht nur vorübergehend im gemeinsamen Haushalt lebende volljährige Person, die in einem familiären Verhältnis zum Elternteil steht, hat alles den Umständen nach Zumutbare zu tun, um das Kindeswohl zu schützen.
 
 ## § 137a
 <!-- {"label":"§ 137a","id":"NOR12017827","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -728,7 +730,7 @@ language_status: "official"
 (2) Die Bewilligung ist, außer bei Fehlen der Voraussetzungen des Abs. 1, zu versagen, wenn ein überwiegendes Anliegen eines leiblichen Kindes des Annehmenden entgegensteht, insbesondere dessen Unterhalt oder Erziehung gefährdet wäre; im übrigen sind wirtschaftliche Belange nicht zu beachten, außer der Annehmende handelt in der ausschließlichen oder überwiegenden Absicht, ein leibliches Kind zu schädigen.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR12017899","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 181","id":"NOR40112783","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 181. (1) Die Bewilligung darf nur erteilt werden, wenn folgende Personen der Annahme zustimmen:
 - 1. die Eltern des minderjährigen Wahlkindes;
@@ -755,9 +757,9 @@ language_status: "official"
 (2) Wird das Wahlkind durch Ehegatten als Wahleltern angenommen, so erlöschen mit den im § 182a bestimmten Ausnahmen die nicht bloß in der Verwandtschaft an sich (§ 40) bestehenden familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits mit diesem Zeitpunkt. Wird das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen, so erlöschen diese Beziehungen lediglich hinsichtlich des leiblichen Vaters (der leiblichen Mutter) und dessen (deren) Verwandten; insoweit danach diese Beziehungen aufrecht bleiben würden, hat das Gericht, wenn der in Frage kommende Elternteil darin eingewilligt hat, das Erlöschen diesem Elternteil gegenüber auszusprechen; das Erlöschen wirkt vom Zeitpunkt der Abgabe der Einwilligungserklärung, frühestens jedoch vom Zeitpunkt des Wirksamwerdens der Annahme.
 
 ## § 182a
-<!-- {"label":"§ 182a","id":"NOR12017901","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 182a","id":"NOR40108826","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§ 182a. (1) Die im Familienrecht begründeten Pflichten der leiblichen Eltern und deren Verwandten zur Leistung des Unterhaltes, des Heiratsgutes und der Ausstattung gegenüber dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen bleiben aufrecht.
+§ 182a. (1) Die im Familienrecht begründeten Pflichten der leiblichen Eltern und deren Verwandten zur Leistung des Unterhaltes und der Ausstattung gegenüber dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen bleiben aufrecht.
 (2) Das gleiche gilt für die Unterhaltspflicht des Wahlkindes gegenüber den leiblichen Eltern, sofern diese ihre Unterhaltspflicht gegenüber dem noch nicht vierzehn Jahre alten Kinde vor dessen Annahme an Kindesstatt nicht gröblich vernachlässigt haben.
 (3) Die nach den Abs. 1 und 2 aufrecht bleibenden Pflichten stehen jedoch den durch die Annahme begründeten gleichen Pflichten im Range nach.
 
@@ -1139,7 +1141,7 @@ language_status: "official"
 (3) Die Vertretungsbefugnis des nächsten Angehörigen umfasst auch die Zustimmung zu einer medizinischen Behandlung, sofern diese nicht gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist und der vertretenen Person die erforderliche Einsichts- und Urteilsfähigkeit fehlt.
 
 ## § 284c
-<!-- {"label":"§ 284c","id":"NOR40079117","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 284c","id":"NOR40112784","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §284c. (1) Nächste Angehörige sind die Eltern, volljährige Kinder, der im gemeinsamen Haushalt mit der vertretenen Person lebende Ehegatte und der Lebensgefährte, wenn dieser mit der vertretenen Person seit mindestens drei Jahren im gemeinsamen Haushalt lebt.
 (2) Sind mehrere Angehörige vertretungsbefugt, so genügt die Erklärung einer Person. Liegen dem Erklärungsempfänger widerstreitende Erklärungen vor, so ist keine wirksam. Für die Vertretung in zivilgerichtlichen Verfahren gilt §154a sinngemäß.
@@ -1666,7 +1668,7 @@ language_status: "official"
 § 364b. Ein Grundstück darf nicht in der Weise vertieft werden, daß der Boden oder das Gebäude des Nachbars die erforderliche Stütze verliert, es sei denn, daß der Besitzer des Grundstückes für eine genügende anderweitige Befestigung Vorsorge trifft.
 
 ## § 364c
-<!-- {"label":"§ 364c","id":"NOR12018092","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 364c","id":"NOR40112785","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §364c. Ein vertragsmäßiges oder letztwilliges Veräußerungs- oder Belastungsverbot hinsichtlich einer Sache oder eines dinglichen Rechtes verpflichtet nur den ersten Eigenthümer, nicht aber seine Erben oder sonstigen Rechtsnachfolger. Gegen Dritte wirkt es dann, wenn es zwischen Ehegatten, Eltern und Kindern, Wahl- oder Pflegekindern oder deren Ehegatten begründet und im öffentlichen Buche eingetragen wurde.
 
@@ -2788,11 +2790,6 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 
 § 542. Wer den Erblasser zur Erklärung des letzten Willens gezwungen, oder betrüglicher Weise verleitet, an der Erklärung, oder Abänderung des letzten Willens gehindert, oder einen von ihm bereits errichteten letzten Willen unterdrückt hat, ist von dem Erbrechte ausgeschlossen, und bleibt für allen einem Dritten dadurch zugefügten Schaden verantwortlich.
 
-## § 543
-<!-- {"label":"§ 543","id":"NOR12018270","since":"1812-01-01"} -->
-
-§ 543. Personen, welche des Ehebruches, oder der Blutschande gerichtlich geständig, oder überwiesen sind, werden unter sich von dem Erbrechte aus einer Erklärung des letzten Willens ausgeschlossen.
-
 ## § 544
 <!-- {"label":"§ 544","id":"NOR12018271","since":"1812-01-01"} -->
 
@@ -3288,22 +3285,6 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 <!-- {"label":"§ 668","id":"NOR12018393","since":"1812-01-01"} -->
 
 § 668. Unter dem Vermächtnisse aller ausstehenden Forderungen sind doch weder die Forderungen aus öffentlichen Credits-Papieren, noch auch die auf einem unbeweglichen Gute haftenden Capitalien, oder die aus einem dinglichen Rechte entstehenden Forderungen begriffen.
-
-## § 669
-<!-- {"label":"§ 669","id":"NOR12018394","since":"1812-01-01"} -->
-
-**e) des Heirathsgutes;**
-§669. Das Heirathsgut kann vermacht werden, entweder um den Gatten von der Zurückzahlung desselben zu befreyen; oder, um den Erben zu verpflichten, daß er der Gattinn die als Heirathsgut eingebrachte Summe oder Sache ohne Beweis, und ohne Abzug der darauf verwendeten Kosten abführe. Hier gelten die für andere vermachte Forderungen gegebenen Vorschriften.
-
-## § 670
-<!-- {"label":"§ 670","id":"NOR12018395","since":"1978-01-01"} -->
-
-§ 670. Vermacht der Erblasser einer dritten Person ein unbestimmtes Heiratsgut, so versteht man darunter, ohne Rücksicht auf ihr eigenes Vermögen, ein solches Heiratsgut, das die Eltern dieser Person zu geben schuldig wären, wenn sie ein ihren Lebensverhältnissen entsprechendes durchschnittliches Vermögen hätten.
-
-## § 671
-<!-- {"label":"§ 671","id":"NOR12018396","since":"1812-01-01"} -->
-
-§ 671. Vermachen Aeltern den Töchtern ein Heirathsgut; so wird dasselbe, wofern es nicht ausdrücklich als ein Vorausvermächtniß erkläret worden, in den gesetzlichen oder letztwilligen Erbtheil eingerechnet.
 
 ## § 672
 <!-- {"label":"§ 672","id":"NOR12018397","since":"1812-01-01"} -->
@@ -3913,9 +3894,9 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 (2) Wenn bei Bestimmung des Pflichtteiles Schenkungen in Anschlag zu bringen sind, muß sich jeder Noterbe auf die dadurch bewirkte Erhöhung seines Pflichtteiles die nach § 785 zum Nachlasse hinzuzurechnenden Geschenke anrechnen lassen, die er selbst vom Erblasser erhalten hat.
 
 ## § 788
-<!-- {"label":"§ 788","id":"NOR12018513","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 788","id":"NOR40108827","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§ 788. Was der Erblasser bey Lebzeiten seiner Tochter oder Enkelinn zum Heirathsgute; seinem Sohne oder Enkel zur Ausstattung, oder unmittelbar zum Antritte eines Amtes, oder was immer für eines Gewerbes gegeben; oder zur Bezahlung der Schulden eines volljährigen Kindes verwendet hat, wird in den Pflichttheil eingerechnet.
+§ 788. Was der Erblasser bei Lebzeiten einem Kind zur Ausstattung oder unmittelbar zum Antritt eines Amtes oder eines Gewerbes gegeben oder zur Bezahlung der Schulden eines volljährigen Kindes verwendet hat, wird in den Pflichtteil eingerechnet.
 
 ## § 789
 <!-- {"label":"§ 789","id":"NOR12018514","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -6353,100 +6334,39 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1216. Die in diesem Hauptstücke enthaltenen Anordnungen sind auch auf die Handlungsgesellschaften anzuwenden; in so fern hierüber nicht besondere Vorschriften bestehen.
 
 ## § 1217
-<!-- {"label":"§ 1217","id":"NOR12018959","since":"1812-01-01"} -->
+<!-- {"label":"§ 1217","id":"NOR40112787","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Acht und zwanzigstes Hauptstück.**
 Von den Ehe-Pacten.
 **Ehe-Pacte.**
 §1217. Ehe-Pacte heißen diejenigen Verträge, welche in Absicht auf die eheliche Verbindung über das Vermögen geschlossen werden, und haben vorzüglich das Heirathsgut; die Widerlage; Morgengabe; die Gütergemeinschaft; Verwaltung und Fruchtnießung des eigenen Vermögens; die Erbfolge, oder die auf den Todesfall bestimmte lebenslange Fruchtnießung des Vermögens, und den Witwengehalt zum Gegenstande.
 
-## § 1218
-<!-- {"label":"§ 1218","id":"NOR12018960","since":"1812-01-01"} -->
-
-**1) Heirathsgut.**
-§1218. Unter Heirathsgut versteht man dasjenige Vermögen, welches von der Ehegattin, oder für sie von einem Dritten dem Manne zur Erleichterung des mit der ehelichen Gesellschaft verbundenen Aufwandes übergeben oder zugesichert wird.
-
-## § 1219
-<!-- {"label":"§ 1219","id":"NOR12018961","since":"1978-01-01"} -->
-
-**Dessen Bestellung.**
-§1219. Wenn die Braut eigenes Vermögens besitzt, und volljährig ist; so hängt es von ihr und dem Bräutigame ab, wie sie sich wegen des Heirathsgutes, und wegen anderer wechselseitigen Gaben mit einander verstehen wollen. Ist aber die Braut noch minderjährig, so muß der Vertrag von ihrem gesetzlichen Vertreter geschlossen werden.
-
 ## § 1220
-<!-- {"label":"§ 1220","id":"NOR12018962","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 1220","id":"NOR40108829","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§1220. Besitzt die Braut kein eigenes, zu einem angemessenen Heiratsgut hinlängliches Vermögen, so sind Eltern oder Großeltern nach der Reihenfolge und nach den Grundsätzen, nach denen sie für den Unterhalt der Kinder zu sorgen haben, verpflichtet, den Töchtern oder Enkelinnen bei ihrer Verehelichung ein Heiratsgut zu geben oder dazu verhältnismäßig beizutragen.
+**Ausstattung**
+§ 1220. Besitzt ein Kind kein eigenes, zu einer angemessenen Ausstattung hinlängliches Vermögen, so sind Eltern oder Großeltern nach der Reihenfolge und nach den Grundsätzen, nach denen sie für den Unterhalt der Kinder zu sorgen haben, verpflichtet, den Kindern oder Enkelkindern bei ihrer Verehelichung eine Ausstattung zu geben oder dazu verhältnismäßig beizutragen.
 
 ## § 1221
-<!-- {"label":"§ 1221","id":"NOR12018963","since":"1812-01-01"} -->
+<!-- {"label":"§ 1221","id":"NOR40108830","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§1221. Berufen sich Aeltern oder Großältern auf ihr Unvermögen zur Bestellung eines anständigen Heirathsgutes; so soll auf Ansuchen der Brautpersonen das Gericht die Umstände, jedoch ohne strenge Erforschung des Vermögenstandes, untersuchen, und hiernach ein angemessenes Heirathsgut bestimmen, oder die Aeltern und Großältern davon freysprechen.
+§ 1221. Berufen sich Eltern oder Großeltern auf ihr Unvermögen zur Bestellung einer angemessenen Ausstattung, so hat das Gericht auf Antrag des Ausstattungsberechtigten, jedoch ohne strenge Untersuchung des Vermögensstands, darüber zu entscheiden.
 
 ## § 1222
-<!-- {"label":"§ 1222","id":"NOR12018964","since":"1812-01-01"} -->
+<!-- {"label":"§ 1222","id":"NOR40108831","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§1222. Wenn eine Tochter ohne Wissen, oder gegen den Willen ihrer Aeltern sich verehelichet hat, und das Gericht die Ursache der Mißbilligung gegründet findet; so sind die Aeltern selbst in dem Falle, daß sie in der Folge die Ehe genehmigen, nicht schuldig, ihr ein Heirathsgut zu geben.
+§ 1222. Wenn ein Kind ohne Wissen oder gegen den Willen seiner Eltern geheiratet hat und das Gericht die Ursache der Missbilligung begründet findet, sind die Eltern selbst in dem Falle, dass sie in der Folge die Ehe genehmigen, nicht schuldig, ihm eine Ausstattung zu geben.
 
 ## § 1223
-<!-- {"label":"§ 1223","id":"NOR12018965","since":"1812-01-01"} -->
+<!-- {"label":"§ 1223","id":"NOR40108832","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§1223. Hat eine Tochter ihr Heirathsgut schon erhalten, und es, obschon ohne ihr Verschulden, verloren; so ist sie nicht mehr, selbst nicht in dem Falle einer zweyten Ehe, berechtiget, ein neues zu fordern.
-
-## § 1224
-<!-- {"label":"§ 1224","id":"NOR12018966","since":"1812-01-01"} -->
-
-§1224. Im Zweifel, ob das Heirathsgut von dem Vermögen der Aeltern oder der Braut ausgesetzt worden sey, wird das Letztere angenommen. Haben aber Aeltern das Heirathsgut ihrer minderjährigen Tochter ohne obervormundschaftliche Genehmigung bereits ausgezahlt; so wird vermuthet, daß es die Aeltern aus eigenem Vermögen gethan haben.
-
-## § 1225
-<!-- {"label":"§ 1225","id":"NOR12018967","since":"1812-01-01"} -->
-
-**Uebergabe,**
-§1225. Hat sich der Ehemann vor geschlossener Ehe kein Heirathsgut bedungen; so ist er auch keines zu fordern berechtiget. Die Uebergabe des bedungenen Heirathsgutes kann, wenn keine andere Zeit festgesetzt worden ist, gleich nach geschlossener Ehe begehret werden.
-
-## § 1226
-<!-- {"label":"§ 1226","id":"NOR12018968","since":"1812-01-01"} -->
-
-**und Beweis derselben.**
-§1226. Wenn über das Vermögen des Ehemannes ein Concurs verhängt wird; so macht seine vor Ausbruch des Concurses geschehene schriftliche oder mündliche Bestätigung, daß er das Heirathsgut empfangen habe, gegen jedermann einen Beweis. Erfolgt aber die Bestätigung erst nach ausgebrochenem Concurse; so hat sie gegen die Gläubiger keine Beweiseskraft.
-
-## § 1227
-<!-- {"label":"§ 1227","id":"NOR12018969","since":"1812-01-01"} -->
-
-**Gegenstand des Heirathsgutes und Rechte des Ehemannes und der Ehefrau in Rücksicht desselben.**
-§1227. Alles, was sich veräußern und nutzen läßt, ist zum Heirathsgute geeignet. So lange die eheliche Gesellschaft fortgesetzt wird, gehört die Fruchtnießung des Heirathsgutes, und dessen, was demselben zuwächst, dem Manne. Besteht das Heirathsgut in barem Gelde, in abgetretenen Schuldforderungen oder verbrauchbaren Sachen; so gebührt ihm das vollständige Eigenthum.
-
-## § 1228
-<!-- {"label":"§ 1228","id":"NOR12018970","since":"1812-01-01"} -->
-
-§1228. Besteht das Heirathsgut in unbeweglichen Gütern, in Rechten oder Fahrnissen, welche mit Schonung der Substanz benutzt werden können; so wird die Ehegattin so lange als Eigenthümerinn und der Mann als Fruchtnießer desselben angesehen, bis bewiesen wird, daß der Ehemann das Heirathsgut für einen bestimmten Preis übernommen, und sich nur zur Zurückgabe dieses Geldbetrages verbunden hat.
-
-## § 1229
-<!-- {"label":"§ 1229","id":"NOR12018971","since":"1812-01-01"} -->
-
-§1229. Nach dem Gesetze fällt das Heirathsgut nach dem Tode des Mannes seiner Ehegattin, und wenn sie vor ihm stirbt, ihren Erben heim. Soll sie oder ihre Erben davon ausgeschlossen seyn; so muß dieses ausdrücklich bestimmt werden. Wer das Heirathsgut freywillig bestellet, kann sich ausbedingen, daß es nach dem Tode des Mannes auf ihn zurückfalle.
-
-## § 1230
-<!-- {"label":"§ 1230","id":"NOR12018972","since":"1812-01-01"} -->
-
-**2) Widerlage.**
-§1230. Was der Bräutigam oder ein Dritter der Braut zur Vermehrung der Heirathsgutes aussetzt, des heißt Widerlage. Hiervon gebührt zwar der Ehegattinn während der Ehe kein Genuß; allein wenn sie den Mann überlebt, gebührt ihr ohne besondere Uebereinkunft auch das freye Eigenthum, obgleich dem Manne auf den Fall seines Ueberlebens das Heirathsgut nicht verschrieben worden ist.
-
-## § 1231
-<!-- {"label":"§ 1231","id":"NOR12018973","since":"1812-01-01"} -->
-
-§1231. Weder der Bräutigam, noch seine Aeltern sind verbunden, eine Widerlage zu bestimmen. Doch in eben der Art, in welcher die Aeltern der Braut schuldig sind, ihr ein Heirathsgut auszusetzen, liegt auch den Aeltern des Bräutigams ob, ihm eine ihrem Vermögen angemessene Ausstattung zu geben (§§. 1220 - 1223).
-
-## § 1232
-<!-- {"label":"§ 1232","id":"NOR12018974","since":"1812-01-01"} -->
-
-**3) Morgengabe.**
-§1232. Das Geschenk, welches der Mann seiner Gattinn am ersten Morgen zu geben verspricht, heißt Morgengabe. Ist dieselbe versprochen worden; so wird im Zweifel vermuthet, daß sie binnen den ersten drey Jahren der Ehe schon überreicht worden sey.
+§ 1223. Hat ein Kind seine Ausstattung schon erhalten und sie, wenn auch ohne sein Verschulden, verloren, so ist es nicht mehr – selbst nicht bei Eingehung einer weiteren Ehe – berechtigt, eine neue zu fordern.
 
 ## § 1233
-<!-- {"label":"§ 1233","id":"NOR12018975","since":"1812-01-01"} -->
+<!-- {"label":"§ 1233","id":"NOR40108833","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-**4) Gütergemeinschaft.**
-§1233. Die eheliche Verbindung allein begründet noch keine Gemeinschaft der Güter zwischen den Eheleuten. Dazu wird ein besonderer Vertrag erfordert, dessen Umfang und rechtliche Form nach den §§. 1177 und 1178 des vorigen Hauptstückes beurtheilet wird.
+**Gütergemeinschaft**
+§ 1233. Die eheliche Verbindung allein begründet noch keine Gemeinschaft der Güter zwischen den Eheleuten. Dazu wird ein besonderer Vertrag erfordert, dessen Umfang und rechtliche Form nach den §§. 1177 und 1178 des vorigen Hauptstückes beurtheilet wird.
 
 ## § 1234
 <!-- {"label":"§ 1234","id":"NOR12018976","since":"1812-01-01"} -->
@@ -6464,27 +6384,10 @@ Von den Ehe-Pacten.
 § 1236. Besitzt ein Ehegatte ein unbewegliches Gut, und wird das Recht des andern Ehegatten zur Gemeinschaft in die öffentlichen Bücher eingetragen; so erhält dieser durch die Eintragung auf die Hälfte der Substanz des Gutes ein dingliches Recht, vermöge dessen der eine Ehegatte über diese Hälfte keine Anordnung machen kann; auf die Nutzungen aber während der Ehe erhält er durch die Einverleibung keinen Anspruch. Nach dem Tode des Ehegatten gebührt dem überlebenden Theile sogleich das freye Eigenthum seines Antheiles. Doch kann eine solche Einverleibung den auf das Gut früher eingetragenen Gläubigern nicht zum Nachtheile gereichen.
 
 ## § 1237
-<!-- {"label":"§ 1237","id":"NOR12018979","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 1237","id":"NOR40108834","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-**5. Gesetzlicher ehelicher Güterstand.**
-§1237. Haben Eheleute über die Verwendung ihres Vermögens keine besondere Uebereinkunft getroffen, so behält jeder Ehegatte sein voriges Eigenthumsrecht, und auf das, was ein jeder Theil während der Ehe erwirbt, und auf was immer für eine Art überkommt, hat der andere keinen Anspruch.
-
-## § 1242
-<!-- {"label":"§ 1242","id":"NOR12018984","since":"1812-01-01"} -->
-
-**6) Witwengehalt.**
-§1242. Das, was einer Gattinn auf den Fall des Witwenstandes zum Unterhalte bestimmt wird, heißt Witwengehalt. Dieser gebührt der Witwe gleich nach dem Tode des Mannes, und soll immer auf drey Monathe vorhinein entrichtet werden.
-
-## § 1244
-<!-- {"label":"§ 1244","id":"NOR12018986","since":"1812-01-01"} -->
-
-§1244. Wenn die Witwe sich verehelichet; so verliert sie das Recht auf den Witwengehalt.
-
-## § 1245
-<!-- {"label":"§ 1245","id":"NOR40013403","since":"2001-07-01"} -->
-
-**Sicherstellung des Heirathsgutes, der Widerlage und des Witwengehaltes;**
-§1245. Wer das Heirathsgut übergibt, ist berechtiget, bey der Uebergabe; oder wenn in der Folge Gefahr eintritt, von demjenigen, der es empfängt, eine angemessene Sicherstellung zu fordern.
+**Gesetzlicher ehelicher Güterstand**
+§ 1237. Haben Eheleute über die Verwendung ihres Vermögens keine besondere Uebereinkunft getroffen, so behält jeder Ehegatte sein voriges Eigenthumsrecht, und auf das, was ein jeder Theil während der Ehe erwirbt, und auf was immer für eine Art überkommt, hat der andere, solange die Ehe besteht, keinen Anspruch.
 
 ## § 1246
 <!-- {"label":"§ 1246","id":"NOR12018988","since":"1812-01-01"} -->
@@ -6537,73 +6440,22 @@ Von den Ehe-Pacten.
 **Erlöschung desselben.**
 § 1254. Der Erbvertrag kann zum Nachtheile des andern Gatten, mit dem er geschlossen worden ist, nicht widerrufen; sondern nur nach Vorschrift der Gesetze entkräftet werden. Den Notherben bleiben ihre Rechte, wie gegen eine andere letzte Anordnung vorbehalten.
 
-## § 1255
-<!-- {"label":"§ 1255","id":"NOR12018997","since":"1812-01-01"} -->
-
-**Fruchtnießung auf den Todesfall (Advitalitäts-Recht)**
-§1255. Wenn ein Ehegatte dem andern die Fruchtnießung seines Vermögens auf den Fall des Ueberlebens ertheilet; so wird er daduch in der freyen Verfügung durch Handlungen unter Lebenden nicht beschränkt; das Recht der Fruchtnießung (§§. 509 - 520) bezieht sich nur auf den Nachlaß des frey vererblichen Vermögens.
-
-## § 1256
-<!-- {"label":"§ 1256","id":"NOR12018998","since":"1812-01-01"} -->
-
-§1256. Wird aber die Fruchtnießung eines unbeweglichen Gutes mit Einwilligung des Verleihers den öffentlichen Büchern einverleibt; so kann dieselbe in Hinsicht dieses Gutes nicht mehr verkürzt werden.
-
-## § 1257
-<!-- {"label":"§ 1257","id":"NOR12018999","since":"1812-01-01"} -->
-
-§1257. In dem Falle, daß der überlebende Theil sich wieder verehelichet, oder die Fruchtnießung einem Andern abtreten will, haben die Kinder des verstorbenen Ehegatten das Recht zu verlangen, daß ihnen dieselbe gegen einen angemessenen jährlichen Betrag überlassen werde.
-
-## § 1258
-<!-- {"label":"§ 1258","id":"NOR12019000","since":"1812-01-01"} -->
-
-§1258. Ein Ehegatte, welcher auf die Fruchtnießung der ganzen Verlassenschaft des andern Ehegatten, oder eines Theiles derselben Anspruch macht, hat kein Recht, den ihm die den Fall der gesetzlichen Erbfolge von dem Gesetze ausgemessenen Antheil zu fordern (§§. 757 - 759).
-
-## § 1259
-<!-- {"label":"§ 1259","id":"NOR12019001","since":"1812-01-01"} -->
-
-**Einkindschaft.**
-§1259. Die Einkindschaft, das ist, ein Vertrag, wodurch Kinder aus verschiedenen Ehen in der Erbfolge einander gleich gehalten werden sollen, hat keine rechtliche Wirkung.
-
-## § 1260
-<!-- {"label":"§ 1260","id":"NOR12019002","since":"1812-01-01"} -->
-
-Absonderung des Vermögens in dem Falle:
-**1) eines Concurses;**
-§1260. Wenn über das Vermögen des Mannes bey seinen Lebzeiten ein Concurs eröffnet wird; so kann die Ehegattin zwar noch nicht die Zurückstellung des Heirathsgutes, und die Herausgabe der Widerlage, sondern nur die Sicherstellung für den Fall der Auflösung der Ehe gegen die Gläubiger verlangen. Sie ist überdieß berechtiget, von Zeit der Concurs-Eröffnung den Genuß des witiblichen Unterhaltes, und wenn keiner bedungen ist, den Genuß des Heirathsgutes anzusprechen. Dieser Anspruch auf den einen, oder den andern Genuß hat aber nicht Statt, wenn bewiesen wird, daß die Ehegattin an dem Verfalle der Vermögensumstände des Mannes Ursache sey.
-
-## § 1261
-<!-- {"label":"§ 1261","id":"NOR12019003","since":"1812-01-01"} -->
-
-§1261. Verfällt die Gattinn mit ihrem Vermögen in den Concurs; so bleiben die Ehe-Pacte unverändert.
-
 ## § 1262
 <!-- {"label":"§ 1262","id":"NOR12019004","since":"1812-01-01"} -->
 
 § 1262. Ist zwischen den Ehegatten eine Gemeinschaft der Güter bedungen; so hört dieselbe durch den Concurs des einen oder des andern Ehegatten auf, und das zwischen ihnen gemeinschaftliche Vermögen wird, wie bey dem Tode, getheilt.
 
-## § 1263
-<!-- {"label":"§ 1263","id":"NOR12019005","since":"1812-01-01"} -->
-
-**2) einer freywilligen;**
-§1263. Wenn Ehegatten übereinkommen, geschieden zu leben, so hängt es auch von ihrem Einverständnisse ab, welches immer zugleich zu treffen ist (§§. 103 - 105), ob sie ihre Ehe-Pacte fortdauern lassen, oder auf welche Art sie dieselben abändern wollen.
-
-## § 1264
-<!-- {"label":"§ 1264","id":"NOR12019006","since":"1812-01-01"} -->
-
-**oder 3) einer gerichtlichen Scheidung;**
-§1264. Ist aber auf die Scheidung durch richterliches Urtheil erkannt worden, und trägt kein Theil, oder jeder Theil Schuld an der Scheidung, so kann ein oder der andere Ehegatte verlangen, daß die Ehe-Pacte für aufgehoben erklärt werden; worüber von dem Gerichte stets ein Vergleich zu versuchen ist (§. 108). Ist ein Theil schuldlos, so steht demselben frey, die Fortsetzung oder Aufhebung der Ehe-Pacte, oder nach Umständen, den angemessenen Unterhalt zu verlangen.
-
 ## § 1265
-<!-- {"label":"§ 1265","id":"NOR12019007","since":"1812-01-01"} -->
+<!-- {"label":"§ 1265","id":"NOR40108838","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-**4) Nichtigerklärung;**
-§1265. Wird eine Ehe für ungültig erklärt; so zerfallen auch die Ehe-Pacte; das Vermögen kommt, in so fern es vorhanden ist, in den vorigen Stand zurück. Der schuldtragende Theil hat aber dem schuldlosen Theile Entschädigung zu leisten (§. 102).
+**Nichtigerklärung der Ehe**
+§ 1265. Wird eine Ehe für ungültig erklärt; so zerfallen auch die Ehe-Pacte; das Vermögen kommt, in so fern es vorhanden ist, in den vorigen Stand zurück. Der schuldtragende Theil hat aber den schuldlosen Theile Entschädigung zu leisten.
 
 ## § 1266
-<!-- {"label":"§ 1266","id":"NOR12019008","since":"1812-01-01"} -->
+<!-- {"label":"§ 1266","id":"NOR40108839","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-**5) Trennung der Ehe.**
-§1266. Wird die Trennung der Ehe (§§. 115 und 133) auf Verlangen beyder Ehegatten, ihrer unüberwindlichen Abneigung wegen, verwilliget; so sind die Ehe-Pacte, so weit darüber kein Vergleich getroffen wird (§. 117), für beyde Theile erloschen. Wird auf die Trennung der Ehe durch Urtheil erkannt, so gebührt dem schuldlosen Ehegatten nicht nur volle Genugthuung, sondern von dem Zeitpuncte der erkannten Trennung alles dasjenige, was ihm in den Ehe-Pacten auf den Fall des Ueberlebens bedungen worden ist. Das Vermögen, worüber eine Gütergemeinschaft bestanden hat, wird wie bey dem Tode getheilt, und das Recht aus einem Erbvertrage bleibt dem Schuldlosen auf den Todesfall vorbehalten. Die gesetzliche Erbfolge (§§. 757 - 759) kann ein getrennter, obgleich schuldloser Ehegatte nicht ansprechen.
+**Scheidung oder Aufhebung der Ehe**
+§ 1266. Im Fall einer Scheidung oder Aufhebung der Ehe mit gleichteiligem oder ohne Verschulden oder einer Scheidung im Einvernehmen sind die Ehepakte für beide Teile erloschen, sofern keine andere Vereinbarung getroffen wurde. Ansonsten gebührt dem schuldlosen oder minderschuldigen Ehegatten nicht nur volle Genugtuung, sondern ab dem Zeitpunkt der Scheidung alles dasjenige, was ihm in den Ehepakten auf den Fall des Überlebens bedungen worden ist. Das Vermögen, worüber eine Gütergemeinschaft bestanden hat, wird wie im Falle des Todes geteilt, und das Recht aus einem Erbvertrag bleibt dem Schuldlosen oder Minderschuldigen auf den Todesfall vorbehalten. Die gesetzliche Erbfolge (§§ 757 – 759) kann ein geschiedener, obgleich schuldloser oder minderschuldiger Ehegatte nicht ansprechen.
 
 ## § 1267
 <!-- {"label":"§ 1267","id":"NOR12019009","since":"1812-01-01"} -->
@@ -7714,7 +7566,7 @@ Absonderung des Vermögens in dem Falle:
 § 1457. Andere dem Staatsoberhaupte zukommende, doch nicht ausschließend vorbehaltene Rechte, z. B. auf Waldungen, Jagden, Fischereyen u. d.gl., können zwar überhaupt von andern Staatsbürgern, doch nur binnen einem längern als dem gewöhnlichen Zeitraume (§. 1472) ersessen werden.
 
 ## § 1458
-<!-- {"label":"§ 1458","id":"NOR12019204","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 1458","id":"NOR40112788","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §1458. Die Rechte eines Ehegatten, der Eltern, eines Kindes und andere Personen-Rechte sind kein Gegenstand der Ersitzung. Doch kommt denjenigen, welche dergleichen Rechte redlicher Weise ausüben, die schuldlose Unwissenheit zur einstweiligen Behauptung und Ausübung ihrer vermeinten Rechte zu Statten.
 
@@ -7850,16 +7702,17 @@ Absonderung des Vermögens in dem Falle:
 (2) Die allgemeine Regel, daß ein Recht wegen des Nichtgebrauches erst nach Verlauf von dreißig oder vierzig Jahren verloren gehe, ist nur auf diejenigen Fälle anwendbar, für welche das Gesetz nicht einen kürzeren Zeitraum ausgemessen hat (§ 1465).
 
 ## § 1486
-<!-- {"label":"§ 1486","id":"NOR12019232","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 1486","id":"NOR40108842","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Besondere Verjährungszeit**
-§1486. In drei Jahren sind verjährt: die Forderungen
+§ 1486. In drei Jahren sind verjährt: die Forderungen
 - 1. für Lieferung von Sachen oder Ausführung von Arbeiten oder sonstige Leistungen in einem gewerblichen, kaufmännischen oder sonstigen geschäftlichen Betriebe;
 - 2. für Lieferung land- und forstwirtschaftlicher Erzeugnisse in einem Betriebe der Land- und Forstwirtschaft;
 - 3. für die Übernahme zur Beköstigung, Pflege, Heilung, zur Erziehung oder zum Unterricht durch Personen, die sich damit befassen, oder in Anstalten, die diesem Zwecke dienen;
 - 4. von Miet- und Pachtzinsen;
 - 5. der Dienstnehmer wegen des Entgelts und des Auslagenersatzes aus den Dienstverträgen von Hilfsarbeitern, Taglöhnern, Dienstboten und allen Privatbediensteten, sowie der Dienstgeber wegen der auf solche Forderungen gewährten Vorschüsse;
-- 6. der Ärzte, Tierärzte, Hebammen, der Privatlehrer, der Rechtsanwälte, Notare, Patentanwälte und aller anderen zur Besorgung gewisser Angelegenheiten öffentlich bestellten Personen wegen Entlohnung ihrer Leistungen und Ersatzes ihrer Auslagen, sowie der Parteien wegen der Vorschüsse an diese Personen.
+- 6. der Ärzte, Tierärzte, Hebammen, der Privatlehrer, der Rechtsanwälte, Notare, Patentanwälte und aller anderen zur Besorgung gewisser Angelegenheiten öffentlich bestellten Personen wegen Entlohnung ihrer Leistungen und Ersatzes ihrer Auslagen, sowie der Parteien wegen der Vorschüsse an diese Personen;
+- 7. von Ausstattungen.
 
 ## § 1486a
 <!-- {"label":"§ 1486a","id":"NOR12041157","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
@@ -7910,7 +7763,7 @@ Absonderung des Vermögens in dem Falle:
 § 1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Minderjährige oder Personen, die den Gebrauch der Vernunft nicht haben, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
 
 ## § 1495
-<!-- {"label":"§ 1495","id":"NOR40013406","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 1495","id":"NOR40112789","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §1495. Auch zwischen Ehegatten sowie zwischen Minderjährigen oder anderen Pflegebefohlenen und den mit der Obsorge betrauten Personen, Sachwaltern oder Kuratoren kann, solange die Ehe aufrecht ist oder die Obsorge, Sachwalterschaft oder Kuratel durch dieselbe Person andauert, die Ersitzung oder Verjährung weder angefangen, noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98); doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten ein gerichtliches Verfahren zur Entscheidung über einen Anspruch im Sinn des §100 anhängig ist und gehörig fortgesetzt wird.
 
@@ -8174,6 +8027,15 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 (2) Art. 4 (§ 279 Abs. 5 ABGB) in der Fassung dieses Bundesgesetzes ist ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag anzuwenden. Zudem hat das Gericht in angemessenen Zeitabständen zu überprüfen, ob anstelle eines Sachwalters, der die Voraussetzungen des § 279 Abs. 5 ABGB nicht erfüllt, ein anderer Sachwalter in Betracht kommt. Bis zum 1. Juli 2012 sollen tunlichst alle Sachwalter diese Voraussetzungen erfüllen.
 (3) – (19) (Anm.: betrifft andere Rechtsvorschriften)
 
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109553","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 90, 137, 181, 182a, 788, 1217, 1220 – 1223, 1233, 1237, 1265, 1266 und 1486, JGS Nr. 946/1811)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
 ## Art. 18 § 2
 <!-- {"label":"Art. 18 § 2","id":"NOR40013555","since":"2001-07-01"} -->
 
@@ -8181,17 +8043,20 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 § 2. (Anm.: Art. XVIII) Mit dem Inkrafttreten dieses Bundesgesetzes sind Personen, die kraft Gesetzes oder kraft gerichtlicher Verfügung zu Vormündern oder Sachwaltern für Minderjährige bestellt sind, im Umfang ihrer Bestellung mit der Obsorge betraut. Die Bestellung eines Sachwalters für eine minderjährige Person nach § 273 ABGB hat, soweit der Wirkungsbereich des Sachwalters reicht, die Wirkungen eines Ausspruchs nach § 154b ABGB. Der Sachwalter ist kraft Gesetzes enthoben. Der Jugendwohlfahrtsträger als Sachwalter nach § 212 Abs. 2 und 3 ABGB in der geltenden Fassung wird neben dem sonstigen gesetzlichen Vertreter Vertreter des Kindes nach § 212 Abs. 2 und 3 in der Fassung dieses Bundesgesetzes.
 
 ## Art. 18 § 3
-<!-- {"label":"Art. 18 § 3","id":"NOR40013556","since":"2001-07-01"} -->
+<!-- {"label":"Art. 18 § 3","id":"NOR40108843","since":"2010-01-01"} -->
 
-**(Anm.: aus BGBl. I Nr. 135/2000, zu § 163e, JGS Nr. 946/1811)**
-§ 3. (Anm.: Art. XVIII) (1) § 163e Abs. 1 ABGB gilt auch für Anerkenntnisse, die vor dem Inkrafttreten dieses Bundesgesetzes dem Standesbeamten zugekommen sind.
-(2) § 163e Abs. 2 bis 4 ABGB gelten nur für Anerkenntnisse, die nach dem Inkrafttreten dieses Bundesgesetzes dem Standesbeamten zugekommen sind.
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 181, JGS Nr. 946/1811)**
+§ 3. § 181 ABGB, § 95 AußStrG, die §§ 82, 87, 97 und 98 EheG sowie § 460 ZPO sind in der Fassung dieses Bundesgesetzes anzuwenden, wenn der verfahrenseinleitende Antrag oder die Klage nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
 
 ## Art. 18 § 4
-<!-- {"label":"Art. 18 § 4","id":"NOR40013557","since":"2001-07-01"} -->
+<!-- {"label":"Art. 18 § 4","id":"NOR40109554","since":"2010-01-01"} -->
 
-**(Anm.: aus BGBl. I Nr. 135/2000, zu § 21, JGS Nr. 946/1811)**
-§ 4. (Anm.: Art. XVIII) Rechtskräftige Entscheidungen über die Verlängerung der Minderjährigkeit bleiben unberührt. Die Voraussetzungen und das Verfahren für die Verlängerung der Minderjährigkeit bestimmen sich nach dem bisher geltenden Recht, wenn das Verfahren vor Inkrafttreten dieses Bundesgesetzes eingeleitet wurde.
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 90, 137, 181, 182a, 788, 1217, 1220 – 1223, 1237, 1265, 1266 und 1486, JGS Nr. 946/1811)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 18 § 9
 <!-- {"label":"Art. 18 § 9","id":"NOR40013558","since":"2001-07-01"} -->

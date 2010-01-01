@@ -4130,13 +4130,13 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 759/1996)
 
 ## § 382a
-<!-- {"label":"§ 382a","id":"NOR12021335","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 382a","id":"NOR40108875","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§382a. (1) Ein Antrag eines Minderjährigen auf Gewährung vorläufigen Unterhalts durch einen Elternteil, in dessen Haushalt der Minderjährige nicht betreut wird, ist zu bewilligen, wenn der Elternteil dem Kind nicht bereits aus einem vollstreckbaren Unterhaltstitel zu Unterhalt verpflichtet ist und ein Verfahren zur Bemessung des Unterhalts des Minderjährigen gegen den Elternteil anhängig ist oder zugleich anhängig gemacht wird.
-(2) Vorläufiger Unterhalt gemäß Abs.1 kann höchstens bis zum Grundbetrag der Familienbeihilfe nach dem Familienlastenausgleichsgesetz bewilligt werden.
-(3) Großeltern können nach Abs.1 nicht zu vorläufigem Unterhalt verpflichtet werden, der Vater eines unehelichen Minderjährigen nur, wenn seine Vaterschaft festgestellt ist.
+§ 382a. (1) Ein Antrag eines Minderjährigen auf Gewährung vorläufigen Unterhalts durch einen Elternteil, in dessen Haushalt der Minderjährige nicht betreut wird, ist zu bewilligen, wenn der Elternteil dem Kind nicht bereits aus einem vollstreckbaren Unterhaltstitel zu Unterhalt verpflichtet ist und ein Verfahren zur Bemessung des Unterhalts des Minderjährigen gegen den Elternteil anhängig ist oder zugleich anhängig gemacht wird.
+(2) Vorläufiger Unterhalt gemäß Abs. 1 kann höchstens bis zum jeweiligen altersabhängig bestimmten Betrag der Familienbeihilfe nach dem Familienlastenausgleichsgesetz bewilligt werden.
+(3) Großeltern können nach Abs. 1 nicht zu vorläufigem Unterhalt verpflichtet werden, der Vater eines unehelichen Minderjährigen nur, wenn seine Vaterschaft festgestellt ist.
 (4) Das Vorbringen des Minderjährigen ist für bescheinigt zu halten, soweit sich aus den Pflegschaftsakten, die ihn betreffen, nichts anderes ergibt. Über den Antrag ist ohne Anhörung des Elternteils unverzüglich zu entscheiden.
-(5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach §382 Abs.1 Z8 lit.a bleibt unberührt.
+(5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach § 382 Abs. 1 Z 8 lit. a bleibt unberührt.
 
 ## § 382b
 <!-- {"label":"§ 382b","id":"NOR40105209","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -4493,6 +4493,12 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Inkrafttreten und Übergangsbestimmungen zum 2. Gewaltschutzgesetz**
 § 413. §§ 382b, 382e, 382g Abs. 2 und 3, § 387 Abs. 3 und 4, § 390 Abs. 4 und § 393 Abs. 2 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft und sind anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 31. Mai 2009 bei Gericht einlangt.
 
+## § 414
+<!-- {"label":"§ 414","id":"NOR40108876","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zum Familienrechts-Änderungsgesetz 2009**
+§ 414. § 382a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 tritt mit 1. Jänner 2010 in Kraft und ist in der Fassung dieses Bundesgesetzes anzuwenden, wenn der Antrag auf Gewährung vorläufigen Unterhalts nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 
@@ -4594,6 +4600,23 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 § 2. (Anm.: Abs. 1 bis 4 ÜR zu Rechtsvorschriften der Sammelnovelle BGBl. Nr. 135/1983)
 (5) Art. V Z 1 lit. c, 2 und 3 sind auf außergerichtliche Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (Anm.: Abs. 6 ÜR zu einer Rechtsvorschrift der Sammelnovelle BGBl. Nr. 135/1983)
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109627","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: Zu den §§ 382a und 414, RGBl. Nr. 79/1896)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109628","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: Zu den §§ 382a und 414, RGBl. Nr. 79/1896)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046917","since":"2005-01-01"} -->

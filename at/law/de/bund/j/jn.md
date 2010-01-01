@@ -161,7 +161,7 @@ Ein Richter kann in bürgerlichen Rechtssachen abgelehnt werden:
 - 2. weil ein zureichender Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40105032","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40112803","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §. 20.
 Richter sind von der Ausübung des Richteramtes in bürgerlichen Rechtssachen ausgeschlossen:
@@ -426,7 +426,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40057867","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 49","id":"NOR40112804","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Zweiter Theil.**
 **Von der Gerichtsbarkeit in Streitsachen.**
@@ -624,7 +624,7 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 (2) Hat für eines dieser Rechtssubjecte der Vertreter des Ärars oder eines Landes einzuschreiten oder untersteht dasselbe der Verwaltung einer Gemeinde, so ist der allgemeine Gerichtsstand nach den Bestimmungen des §. 74 zu beurtheilen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12020855","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+<!-- {"label":"§ 76","id":"NOR40112805","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Besondere Gerichtsstände.**
 **1. Ausschließliche.**
@@ -636,7 +636,7 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 - 3. der Kläger seinen gewöhnlichen Aufenthalt im Inland hat und entweder beide Ehegatten ihren letzten gemeinsamen gewöhnlichen Aufenthalt im Inland gehabt haben oder der Kläger staatenlos ist oder zur Zeit der Eheschließung österreichischer Staatsbürger gewesen ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40105034","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 76a","id":"NOR40112806","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §76a. Das Gericht, bei dem eine im §76 Abs.1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (§49 Abs.2 Z2 und 2b sowie Abs.3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
 
@@ -839,7 +839,7 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 (4) Für Streitigkeiten, welche sich auf Seeschiffe und Seefahrten beziehen, gilt der im Inlande gelegene Heimatshafen des betreffenden Seeschiffes als der Ort, an welchem sich das Vermögen befindet.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12020889","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+<!-- {"label":"§ 100","id":"NOR40112807","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Klagen aus dem Eheverhältnis.**
 §100. Das im §76 Abs.1 bezeichnete Gericht ist auch für andere Klagen wegen nicht rein vermögensrechtlicher Streitigkeiten aus dem Eheverhältnis zuständig.
@@ -988,7 +988,7 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 (3) Zur Entscheidung über sonstige aus dem Verhältnis zwischen Kindern und Eltern entspringende Ansprüche ist das Gericht zuständig, in dessen Sprengel das Kind seinen allgemeinen Gerichtsstand in Streitsachen hat, mangels eines solchen im Inland das Gericht, in dessen Sprengel der in Anspruch Genommene seinen allgemeinen Gerichtsstand in Streitsachen hat.
 
 ## § 114a
-<!-- {"label":"§ 114a","id":"NOR40013447","since":"2001-03-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 114a","id":"NOR40112808","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §114a. (1) Für die Zuständigkeit in Eheangelegenheiten gelten die §§76 Abs.1 und 104 sinngemäß. Für die Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe ist das Gericht ausschließlich zuständig, in dessen Sprengel der Antragsteller seinen gewöhnlichen Aufenthalt hat. Fehlt ein solcher im Inland, so ist das Gericht zuständig, in dessen Sprengel der gewöhnliche Aufenthalt des Antragsgegners liegt, sonst das Bezirksgericht Innere Stadt Wien.
 (2) Ist bei einem Gericht ein Antrag auf Feststellung der Rechtmäßigkeit des Verlangens auf Verlegung der gemeinsamen Wohnung, der Weigerung mitzuziehen oder der gesonderten Wohnungsnahme durch einen Ehegatten, ein Antrag auf angemessene Abgeltung der Mitwirkung im Erwerb des anderen Ehegatten oder auf Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder ein Antrag auf Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe anhängig und ist das Verfahren hierüber in erster Instanz noch nicht beendet, so ist dieses Gericht auch für jeden weiteren derartigen Antrag zuständig; dies schließt jedoch die Zulässigkeit einer Vereinbarung über die Zuständigkeit eines anderen Gerichtes nicht aus.
@@ -1125,6 +1125,23 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 - 13. Art. II Z 19, 20 und 46 sowie die durch diese Verschiebung der sachlichen Zuständigkeit bedingten Änderungen auf Eheverfahren, die nach dem 31. Dezember 1986 gerichtsanhängig werden; über Eheverfahren einschließlich der damit verbundenen vermögensrechtlichen Streitigkeiten aus dem Eheverhältnis, die vor diesem Zeitpunkt gerichtsanhängig werden, entscheidet ohne Rücksicht auf deren Wert der Einzelrichter des Gerichtshofs nach den hiefür geltenden Vorschriften.
 (2) Art. II Z 51 bis 53 und 54 lit. b sowie Art. IV Z 32 bis 35 sind nach dem 30. April 1983 auch auf Verfahren anzuwenden, die vorher anhängig geworden sind. Verfügungen, mit denen vor dem 1. Mai 1983 Sachen zu Ferialsachen erklärt worden sind, verlieren mit dem 1. Mai 1983 ihre Wirksamkeit.
 (Anm.: Abs. 3 bis Abs. 6 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983.)
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109631","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 20, RGBl. Nr. 111/1895)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109632","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 20, RGBl. Nr. 111/1895)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046897","since":"2005-01-01"} -->

@@ -2355,16 +2355,16 @@ Als Zeugen dürfen nicht vernommen werden:
 ## § 321
 <!-- {"label":"§ 321","id":"NOR40108954","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§. 321.
+**§. 321.**
 (1) Die Aussage darf von einem Zeugen verweigert werden:
-- 1. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten oder einer Person, mit welcher der Zeuge in gerader Linie oder in der Seitenlinie bis zum zweiten Grade verwandt oder verschwägert, oder mit welcher er durch Adoption verbunden ist, ferner seinen Pflegeeltern und Pflegekindern, sowie der mit der Obsorge für ihn betrauten Person, seinem Sachwalter oder seinem Pflegebefohlenen zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
+- 1. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten oder einer Person, mit welcher der Zeuge in gerader Linie oder in der Seitenlinie bis zum zweiten Grade verwandt oder verschwägert, oder mit welcher er durch Adoption verbunden ist, ferner seinen Pflegeeltern und Pflegekindern, sowie der mit der Obsorge für ihn betrauten Person, seinem Sachwalter oder seinem Pflegebefohlenen und seinem Lebensgefährten sowie dessen Verwandten in gerader Linie oder bis zum zweiten Grad der Seitenlinie zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
 - 2. über Fragen, deren Beantwortung dem Zeugen oder einer der in Z 1 bezeichneten Personen einen unmittelbaren vermögensrechtlichen Nachtheil zuziehen würde;
 - 3. in Bezug auf Thatsachen, über welche der Zeuge nicht würde aussagen können, ohne eine ihm obliegende staatlich anerkannte Pflicht zur Verschwiegenheit zu verletzen, insoferne er hievon nicht giltig entbunden wurde;
 - 4. in Ansehung desjenigen, was dem Zeugen in seiner Eigenschaft als Rechtsanwalt von seiner Partei anvertraut wurde;
 - 4a. in Ansehung dessen, was dem Zeugen in seiner Eigenschaft als Funktionär oder Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung von seiner Partei in einer Arbeits- oder Sozialrechtssache anvertraut wurde;
 - 5. über Fragen, welche der Zeuge nicht würde beantworten können, ohne ein Kunst- oder Geschäftsgeheimnis zu offenbaren;
 - 6. über die Frage, wie der Zeuge sein Wahlrecht oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
-(2) Die Aussage kann in den unter Z 1 und 2 angegebenen Fällen mit Rücksicht auf die daselbst bezeichneten Angehörigen auch dann verweigert werden, wenn das eheliche Verhältnis, welches die Angehörigkeit begründet, nicht mehr besteht.
+(2) Die Aussage kann in den unter Abs. 1 Z 1 und 2 angegebenen Fällen mit Rücksicht auf die dort bezeichneten Personen auch dann verweigert werden, wenn das Naheverhältnis zum Zeugen nicht mehr besteht.
 
 ## § 322
 <!-- {"label":"§ 322","id":"NOR12020458","since":"1898-01-01"} -->
@@ -3324,9 +3324,9 @@ Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses
 - 4. Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe hat das Gericht von Amts wegen dafür zu sorgen, daß alle für die Entscheidung maßgeblichen tatsächlichen Umstände aufgeklärt werden; der § 183 Abs. 2 gilt nicht. Das Gericht kann nicht erwiesene Tatsachenvorbringen unberücksichtigt lassen und von der Aufnahme von Beweisen Abstand nehmen, wenn solche Tatsachen der Beweise von einer Partei verspätet vorgebracht beziehungsweise angeboten werden und bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel besteht, dass damit das Verfahren verschleppt werden soll und die Zulassung des Vorbringens oder der Beweise die Erledigung des Verfahrens erheblich verzögern würde. § 179 gilt nicht.
 - 5. Erscheint der Kläger zur mündlichen Verhandlung nicht, so ist die Klage auf Antrag des Beklagten vom Gericht als ohne Verzicht auf den Anspruch zurückgenommen zu erklären.
 - 6. Im Protokoll sind auch die Geburtsdaten und die Religion der Parteien, Anzahl und Alter ihrer Kinder und der Zeitpunkt des Abschlusses ihrer Ehe festzuhalten sowie, ob Ehepakte errichtet worden sind.
-- 6a. Ist eine Partei nicht durch einen Rechtsanwalt vertreten, so hat sich das Gericht durch Befragung der Partei ein Bild von ihren Kenntnissen der gesamten Scheidungsfolgen einschließlich der sozialversicherungsrechtlichen Folgen zu machen und auf entsprechende Beratungsangebote hinzuweisen. Mangeln der Partei offenbar diese Kenntnisse, so ist auf ihren Antrag die Tagsatzung zu erstrecken, um der Partei Gelegenheit zur Einholung einer Beratung zu geben, es sei denn, daß bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel darüber besteht, daß durch den Antrag auf Erstreckung der Tagsatzung der Prozeß verschleppt werden soll.
+- 6a. Ist eine Partei nicht durch einen Rechtsanwalt vertreten und hat sie keine Beratung über die gesamten Scheidungsfolgen, einschließlich der sozialversicherungsrechtlichen Folgen und der Voraussetzungen eines Ausspruchs über die Haftung für Kredite, in Anspruch genommen, so hat das Gericht auf entsprechende Beratungsangebote und allgemein auf die Nachteile hinzuweisen, die durch ungenügende Kenntnisse über diese Folgen entstehen können. Die Tagsatzung ist zu erstrecken, um der Partei Gelegenheit zur Einholung einer Beratung zu geben, es sei denn, dass dadurch der Prozess unverhältnismäßig verzögert oder offensichtlich verschleppt werden soll. Eine neuerliche Erstreckung aus diesem Grund ist unzulässig. Das Gericht hat die nächste Verhandlung für einen Termin tunlichst innerhalb von sechs Wochen anzuberaumen.
 - 7. Im Verfahren wegen Scheidung der Ehe hat das Gericht am Beginn der mündlichen Streitverhandlung zunächst eine Versöhnung der Ehegatten anzustreben (Versöhnungsversuch) und überdies in jeder Lage des Verfahrens, soweit tunlich, auf eine Versöhnung hinzuwirken.
-- 7a. (Anm.: aufgehoben durch BGBl. I Nr. 29/2003)
+(Anm.: Z 7a aufgehoben durch BGBl. I Nr. 29/2003)
 - 8. Stirbt einer der Ehegatten vor der Rechtskraft des Urteils (§ 416 Abs. 1), so ist der Rechtsstreit in Ansehung der Hauptsache als erledigt anzusehen. Er kann nur mehr wegen der Verfahrenskosten fortgesetzt werden. Ein bereits ergangenes Urteil ist wirkungslos.
 - 8a. Auf ihr Verlangen ist den Ehegatten jederzeit auch eine Ausfertigung der Entscheidung über die Auflösung der Ehe auszustellen, die keine Entscheidungsgründe enthält.
 - 9. Urteile auf Grund eines Verzichtes oder eines Anerkenntnisses sowie Vergleiche sind unzulässig, der § 442 ist nicht anzuwenden.
@@ -4821,6 +4821,31 @@ Durch Art. II Z 3 bis 7 (§§ 64, 64a, 64b, 68, 70 und 71 ZPO) und Art. VII (Üb
 (5) Betrifft die EO, RGBl. Nr. 79/1896.
 Aufkündigungen, die am 1. Mai 1983 noch als Exekutionstitel wirksam sind, nicht anzuwenden.
 (6) Im übrigen ist dieses Bundesgesetz auf Verfahren anzuwenden, in denen die Klage beziehungsweise der Antrag auf Einleitung des Verfahrens nach dem 30. April 1983 bei Gerichte eingelangt ist.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109625","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 321 und 460, RGBl. Nr. 113/1895)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 3
+<!-- {"label":"Art. 18 § 3","id":"NOR40108956","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 460, RGBl. Nr. 113/1895)**
+§ 3. § 181 ABGB, § 95 AußStrG, die §§ 82, 87, 97 und 98 EheG sowie § 460 ZPO sind in der Fassung dieses Bundesgesetzes anzuwenden, wenn der verfahrenseinleitende Antrag oder die Klage nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109626","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 321 und 460, RGBl. Nr. 113/1895)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046911","since":"2005-01-01"} -->
