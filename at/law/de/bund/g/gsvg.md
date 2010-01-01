@@ -652,8 +652,8 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 <!-- {"label":"§ 32","id":"NOR40120883","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beiträge zur Familienversicherung in der Krankenversicherung**
-§ 32. (1) Versicherte, die gemäß § 10 eine Familienversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten (Familienbeitrag).
-(2) Der Beitrag gemäß Abs. 1 beträgt für Familienangehörige im Sinne des § 10 Abs. 1
+§ 32. (1) Versicherte, die nach § 10 eine Familienversicherung oder nach § 11a eine Versicherung eingetragener Partner/eingetragener Partnerinnen abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten (Familien- oder Partnerbeitrag).
+(2) Der Beitrag gemäß Abs. 1 beträgt für Familienangehörige im Sinne des § 10 Abs. 1 und für eingetragene Partner/eingetragene Partnerinnen im Sinne des § 11a
 - a) vor Vollendung des 18. Lebensjahres 25 vH,
 - b) nach Vollendung des 18. Lebensjahres 100 vH,
 des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind für pflichtversicherte Pensionisten (§ 3 Abs. 1) die für Pflichtversicherte nach den §§ 27 Abs. 1 Z 1, 27a und 27d geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
@@ -1292,8 +1292,8 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 (4a) Für eine als Krankenbehandlung erbrachte ambulante Tumorbehandlung durch eine punktförmige Bestrahlung des Tumors mit Protonen und/oder Kohlenstoffionen ist ein Kostenersatz festzusetzen. Die Höhe des Kostenersatzes hat sich am Ausmaß der durchschnittlichen Kostentragung von ausländischen gesetzlichen Versicherungsträgern mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für diese Behandlung zu orientieren, wenn diese Behandlung im betreffenden Staat ebenfalls ambulant erfolgt.
 (5) Ein Anspruch auf Sachleistungen im Sinne des Abs. 3 erster Satz steht jedenfalls den Versicherten zu,
 - 1. deren Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz ausschließlich auf der Ausübung einer diese Pflichtversicherung begründenden selbständigen Erwerbstätigkeit beruht und für die eine vorläufige Beitragsgrundlage gemäß § 25a Abs. 1 Z 1 festgestellt wird;
-- 2. die auf Grund der Bestimmung des § 27 Abs. 4 erster Satz monatlich einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten haben;
-- 3. deren Beitragsschuld gemäß § 35 Abs. 7 gestundet ist.
+- 2. die auf Grund der Bestimmung des § 27 Abs. 5 erster Satz monatlich einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten haben;
+- 3. deren Beitragsgrundlage nach § 25a Abs. 5 ermittelt wurde.
 
 ## § 85a
 <!-- {"label":"§ 85a","id":"NOR40034692","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
