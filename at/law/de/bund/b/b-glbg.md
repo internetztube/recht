@@ -13,20 +13,21 @@ language_status: "official"
 # Bundes-Gleichbehandlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40052812","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40115734","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **I. Teil**
 **Gleichbehandlung**
 **Geltungsbereich**
-§1. (1) Dieses Bundesgesetz gilt, soweit im Folgenden nicht anderes bestimmt wird, für
+§ 1. (1) Dieses Bundesgesetz gilt, soweit im Folgenden nicht anderes bestimmt wird, für
 - 1. Bedienstete, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zum Bund stehen,
 - 2. Personen mit einem freien Dienstvertrag zum Bund,
 - 3. Lehrlinge des Bundes,
-- 4. Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes1948, BGBl. Nr.86,
+- 4. Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
 - 5. Frauen im Ausbildungsdienst und
 - 6. Personen, die sich um Aufnahme in ein solches Dienst- oder Ausbildungsverhältnis zum Bund bewerben.
 (2) Das 1. bis 3. Hauptstück des I. Teiles dieses Bundesgesetzes sind auf die Besetzung von Planstellen für Verwendungen nicht anzuwenden, für die ein bestimmtes Geschlecht oder ein bestimmtes Merkmal unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit darstellt.
 (3) Der II. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 5. Abschnitt des II. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
+(4) § 5 Z 3 dieses Bundesgesetzes ist auf eingetragene Partnerinnen und Partner von Bewerberinnen oder Bewerbern nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40052813","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -62,7 +63,7 @@ language_status: "official"
 - 7. bei der Beendigung des Dienst- oder Ausbildungsverhältnisses.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40052816","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 4a","id":"NOR40115737","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Begriffsbestimmungen**
 §4a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
@@ -132,7 +133,7 @@ language_status: "official"
 § 9. Jede unmittelbare oder mittelbare Diskriminierung auf Grund des Geschlechtes nach den §§ 4 und 5 bis 8a durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40115738","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40115739","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vertretung von Frauen in Kommissionen**
 §10. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, Senaten, Kollegialorganen und Beiräten, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, hat von den vom Dienstgeber zu bestellenden Mitgliedern mindestens ein Mitglied weiblich und ein Mitglied männlich zu sein. Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte Bedienstete oder ein von ihr oder ihm namhaft gemachter Bediensteter hat das Recht, an den Sitzungen der Kommission oder des betreffenden Senates, des Kollegialorgans oder Beirates mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
@@ -149,7 +150,7 @@ language_status: "official"
 (2) Abs. 1 gilt nicht für Ausschreibungen, bei denen ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40052824","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40115740","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **2. Abschnitt**
 **Besondere Fördermaßnahmen für Frauen**
@@ -166,7 +167,7 @@ im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 40% beträgt. Steht
 (3) Die Abs. 1 und 2 sind nicht auf die in § 1 Abs. 2 genannten Verwendungen anzuwenden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40052825","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 11a","id":"NOR40115741","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Frauenförderungspläne**
 § 11a. (1) Nach Einholung eines Vorschlages der Arbeitsgruppe für Gleichbehandlungsfragen haben die Leiterin oder der Leiter der Zentralstelle einen Frauenförderungsplan für das Ressort zu erlassen, der im Bundesgesetzblatt II zu verlautbaren ist.
@@ -178,7 +179,7 @@ im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 40% beträgt. Steht
 im Wirkungsbereich jeder Dienstbehörde festzulegen. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese mit der Verwendungsgruppe gemeinsam zu behandeln.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR40052826","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 11b","id":"NOR40115742","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vorrangige Aufnahme in den Bundesdienst**
 § 11b. (1) Bewerberinnen, die für die angestrebte Planstelle gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig aufzunehmen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
@@ -188,7 +189,7 @@ im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 40% beträgt. Steht 
 (2) Die in der Person eines Mitbewerbers liegenden Gründe gemäß Abs. 1 dürfen gegenüber Bewerberinnen keine unmittelbar oder mittelbar diskriminierende Wirkung haben.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR40052827","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 11c","id":"NOR40115743","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vorrang beim beruflichen Aufstieg**
 §11c. Bewerberinnen, die für die angestrebte hervorgehobene Verwendung (Funktion) gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig zu bestellen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
@@ -356,7 +357,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 18b. Bei Verletzung des Gleichbehandlungsgebotes nach § 4 Z 6 oder § 13 Abs. 1 Z 6 hat die Dienstnehmerin oder der Dienstnehmer Anspruch auf die Gewährung der gleichen Arbeitsbedingungen wie eine Dienstnehmerin oder ein Dienstnehmer, bei der oder bei dem eine Diskriminierung wegen eines im § 4 oder § 13 genannten Grundes nicht erfolgt, oder auf Ersatz des Vermögensschadens und jeweils auf eine Entschädigung für die erlittenen persönliche Beeinträchtigung.
 
 ## § 18c
-<!-- {"label":"§ 18c","id":"NOR40100115","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 18c","id":"NOR40115744","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 §18c. (1) Ist das Dienst- oder Ausbildungsverhältnis oder ein Probedienstverhältnis der Dienstnehmerin oder des Dienstnehmers wegen eines im §4 oder §13 Abs.1 genannten Grundes gekündigt, vorzeitig beendet oder aufgelöst worden (§4 Z7 oder §13 Abs.1 Z7), so ist die Kündigung, Entlassung oder Auflösung auf Grund eines Antrages oder einer Klage der betroffenen Dienstnehmerin oder des betroffenen Dienstnehmers nach den für das betreffende Dienst- oder Ausbildungsverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären.
 (2) Ist ein befristetes, auf Umwandlung in ein unbefristetes Dienstverhältnis angelegtes, Dienstverhältnis wegen eines im §4 oder §13 Abs.1 genannten Grundes durch Zeitablauf beendet worden, so kann auf Feststellung des unbefristeten Bestehens des Dienstverhältnisses geklagt werden.
@@ -377,7 +378,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 19a. Liegt eine Mehrfachdiskriminierung aus in § 4 oder § 13 Abs. 1 genannten Gründen vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40100117","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40115745","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **2. Abschnitt**
 **Geltendmachung von Ansprüchen**
@@ -402,7 +403,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 20b. Die Dienstnehmerinnen oder die Dienstnehmer dürfen durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch eine andere Dienstnehmerin oder ein anderer Dienstnehmer, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer Dienstnehmerin oder eines Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 20a ist anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40089085","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40115749","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **II. Teil**
 **Institutionen und Verfahren**
@@ -473,7 +474,7 @@ Wiederbestellungen sind zulässig.
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40100121","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 23a","id":"NOR40115750","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Gutachten**
 §23a. (1) Auf Antrag einer der in Abs.2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
@@ -507,7 +508,7 @@ behauptet,
 (10) Der befasste Senat hat Gutachten im Sinne des Abs.1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40115751","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40115752","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 §24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
@@ -554,7 +555,7 @@ behauptet,
 - 2. der Vertretung weiblicher Bediensteter in Personalvertretungsorganen oder in Gremien der Gewerkschaft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40089092","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40115753","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Aufgaben der Gleichbehandlungsbeauftragten**
 §27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
@@ -654,7 +655,7 @@ behauptet,
 - 3. die Verfolgung von Pflichtverletzungen nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40100107","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40115754","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **2. Hauptstück**
 **Verfahren**
@@ -672,7 +673,7 @@ behauptet,
 (Anm.: Abs. 6 bis 9 aufgehoben durch BGBl. I Nr. 65/2004)
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40089098","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 38","id":"NOR40115755","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verschwiegenheitspflicht**
 §38. (1) Die Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekannt gewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu bewahren.
@@ -725,7 +726,7 @@ behauptet,
 - 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40052873","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40115756","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **2. Abschnitt**
 **Sonderbestimmungen für Angehörige von Universitäten**

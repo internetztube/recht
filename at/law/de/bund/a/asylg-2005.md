@@ -49,10 +49,15 @@ language_status: "official"
 - 19. ein EWR-Staat: jeder Staat, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ist;
 - 20. ein Drittstaat: jeder Staat, der nicht Mitgliedstaat der Europäischen Union ist;
 - 21. EWR-Bürger: jedermann, der Staatsangehöriger eines EWR-Staates (Z 19) ist;
-- 22. Familienangehöriger: wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung unverheiratetes minderjähriges Kind eines Asylwerbers oder eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Familieneigenschaft bei Ehegatten bereits im Herkunftsstaat bestanden hat;
+- 22. Familienangehöriger: wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Asylwerbers oder eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Ehe bei Ehegatten bereits im Herkunftsstaat bestanden hat; dies gilt weiters auch für eingetragene Partner, sofern die eingetragene Partnerschaft bereits im Herkunftsstaat bestanden hat.
 - 23. ein Folgeantrag: jeder einem bereits rechtskräftig erledigten Antrag nachfolgender weiterer Antrag;
-- 24. Zivilperson: jede Person, die Teil der Zivilbevölkerung im Sinne der Art. 50 Abs. 1 des Zusatzprotokolls vom 10. Dezember 1977, BGBl. Nr. 527/1982, zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte, BGBl. Nr. 155/1953, ist.
+- 24. Zivilperson: jede Person, die Teil der Zivilbevölkerung im Sinne der Art. 50 Abs. 1 des Zusatzprotokolls vom 10. Dezember 1977, BGBl. Nr. 527/1982, zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte, BGBl. Nr. 155/1953, ist;
+- 25. multifaktorielle Untersuchungsmethodik: ein auf drei individuellen medizinischen Untersuchungen (insbesondere körperliche, zahnärztliche und Röntgenuntersuchung) basierendes Modell zur Altersdiagnose nach dem Stand der Wissenschaft.
 (2) Im Sinne dieses Bundesgesetzes sind erkennungsdienstliche Daten: Lichtbilder, Papillarlinienabdrücke der Finger, äußerliche körperliche Merkmale und die Unterschrift.
+(3) Ein Fremder ist im Sinne dieses Bundesgesetzes straffällig geworden, wenn er
+- 1. wegen einer vorsätzlich begangenen gerichtlich strafbaren Handlung, die in die Zuständigkeit des Landesgerichtes fällt, oder
+- 2. mehr als einmal wegen einer sonstigen vorsätzlich begangenen gerichtlich strafbaren Handlung, die von Amts wegen zu verfolgen ist
+rechtskräftig verurteilt worden ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40067705","since":"2006-01-01"} -->
@@ -81,8 +86,8 @@ language_status: "official"
 (3) Die Voraussetzungen des Abs. 2 sind in einem Staat widerlegbar dann gegeben, wenn er die Genfer Flüchtlingskonvention ratifiziert und gesetzlich ein Asylverfahren eingerichtet hat, das die Grundsätze dieser Konvention, der EMRK und des Protokolls Nr. 6, Nr. 11 und Nr. 13 zur Konvention umgesetzt hat.
 (4) Trotz Schutz in einem sicheren Drittstaat ist der Antrag auf internationalen Schutz nicht als unzulässig zurückzuweisen, wenn eine mit der Zurückweisung verbundene Ausweisung zu einer Verletzung von Art. 8 EMRK führen würde. Die Zurückweisung wegen Schutzes in einem sicheren Drittstaat hat insbesondere zu unterbleiben, wenn
 - 1. der Asylwerber EWR-Bürger ist;
-- 2. einem Elternteil eines minderjährigen, unverheirateten Asylwerbers in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde oder
-- 3. dem Ehegatten oder einem minderjährigen, unverheirateten Kind des Asylwerbers in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde.
+- 2. einem Elternteil eines minderjährigen, ledigen Asylwerbers in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde oder
+- 3. dem Ehegatten, dem eingetragenen Partner oder einem minderjährigen ledigen Kind des Asylwerbers in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde.
 (5) Kann ein Fremder, dessen Antrag auf internationalen Schutz gemäß Abs. 1 als unzulässig zurückgewiesen wurde, aus faktischen Gründen, die nicht in seinem Verhalten begründet sind, nicht binnen drei Monaten nach Durchsetzbarkeit der Entscheidung zurückgeschoben oder abgeschoben werden, tritt die Entscheidung außer Kraft.
 
 ## § 5
@@ -302,7 +307,7 @@ Liegt eine der Voraussetzungen der Z 1 bis 3 nicht vor, ist gemäß Abs. 2 vorzu
 **Verfahrensablauf**
 § 17. (1) Ein Antrag auf internationalen Schutz ist gestellt, wenn ein Fremder in Österreich vor einem Organ des öffentlichen Sicherheitsdienstes, einer Sicherheitsbehörde oder bei einer Erstaufnahmestelle (§ 59) um Schutz vor Verfolgung ersucht.
 (2) Der Antrag auf internationalen Schutz ist eingebracht, wenn er vom Fremden persönlich - auch im Rahmen einer Vorführung (§ 43 Abs. 2) - bei der Erstaufnahmestelle (§ 59) gestellt wird.
-(3) Ein Antrag auf internationalen Schutz von einem in Österreich nachgeborenen Kind eines Asylwerbers oder Fremden, dem der Status des Asylberechtigten oder der Status des subsidiär Schutzberechtigten zukommt, kann auch bei einer Außenstelle des Bundesasylamtes eingebracht werden; diese Anträge können auch schriftlich gestellt und eingebracht werden. Das Familienverfahren (§ 34) eines minderjährigen, unverheirateten Kindes eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt oder dessen Verfahren zugelassen und noch nicht rechtskräftig entschieden wurde, ist mit Einbringen des Antrags zugelassen.
+(3) Ein Antrag auf internationalen Schutz von einem in Österreich nachgeborenen Kind eines Asylwerbers oder Fremden, dem der Status des Asylberechtigten oder der Status des subsidiär Schutzberechtigten zukommt, kann auch bei einer Außenstelle des Bundesasylamtes eingebracht werden; diese Anträge können auch schriftlich gestellt und eingebracht werden. Das Familienverfahren (§ 34) eines minderjährigen, ledigen Kindes eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt oder dessen Verfahren zugelassen und noch nicht rechtskräftig entschieden wurde, ist mit Einbringen des Antrags zugelassen.
 (4) Nach Einbringung des Antrages auf internationalen Schutz ist das Verfahren mit dem Zulassungsverfahren zu beginnen.
 (5) Ersucht ein Fremder vor einer Behörde im Inland, die nicht in Abs. 1 genannt ist, um internationalen Schutz, hat diese Behörde die örtlich zuständige Sicherheitsbehörde oder das nächste Organ des öffentlichen Sicherheitsdienstes zu verständigen.
 (6) Unterbleibt die Vorführung nach § 45 Abs. 1 und 2, gilt der Antrag auf internationalen Schutz nach Durchführung der Befragung und gegebenenfalls der Durchsuchung und der erkennungsdienstlichen Behandlung als eingebracht; dem Asylwerber ist binnen drei Tagen eine Verfahrenskarte auszustellen. Das Zulassungsverfahren eines Asylwerbers, dessen Vorführung gemäß § 45 Abs. 1 Z 2 unterblieb, kann auch durch eine Außenstelle des Bundesasylamtes geführt werden; es ist binnen angemessener Frist zu beginnen. Die Fristen nach dem
@@ -523,12 +528,20 @@ hat eine Mitteilung nach § 29 Abs. 3 Z 5 nicht zu erfolgen. Der Antrag ist im Z
 - 2. einem Fremden, dem der Status des subsidiär Schutzberechtigten (§ 8) zuerkannt worden ist oder
 - 3. einem Asylwerber
 einen Antrag auf internationalen Schutz, gilt dieser als Antrag auf Gewährung desselben Schutzes.
-(2) Die Behörde hat auf Grund eines Antrages eines Familienangehörigen eines Fremden, dem der Status des Asylberechtigten zuerkannt worden ist, dem Familienangehörigen mit Bescheid den Status eines Asylberechtigten zuzuerkennen, wenn die Fortsetzung eines bestehenden Familienlebens im Sinne des Art. 8 EMRK mit dem Familienangehörigen in einem anderen Staat nicht möglich ist.
-(3) Die Behörde hat auf Grund eines Antrages eines im Bundesgebiet befindlichen Familienangehörigen eines Fremden, dem der Status des subsidiär Schutzberechtigten zuerkannt worden ist, mit Bescheid den Status eines subsidiär Schutzberechtigten zuzuerkennen, es sei denn, dass
-- 1. die Fortsetzung eines bestehenden Familienlebens im Sinne des Art. 8 EMRK mit dem Angehörigen in einem anderen Staat möglich ist oder
-- 2. dem Asylwerber der Status des Asylberechtigten zuzuerkennen ist.
-(4) Die Behörde hat Anträge von Familienangehörigen eines Asylwerbers gesondert zu prüfen; die Verfahren sind unter einem zu führen, und es erhalten alle Familienangehörigen den gleichen Schutzumfang. Entweder ist der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuzuerkennen, wobei die Zuerkennung des Status des Asylberechtigten vorgeht, es sei denn, alle Anträge wären als unzulässig zurückzuweisen oder abzuweisen. Jeder Asylwerber erhält einen gesonderten Bescheid.
+(2) Die Behörde hat auf Grund eines Antrages eines Familienangehörigen eines Fremden, dem der Status des Asylberechtigten zuerkannt worden ist, dem Familienangehörigen mit Bescheid den Status eines Asylberechtigten zuzuerkennen, wenn
+- 1. dieser nicht straffällig geworden ist (§ 2 Abs. 3);
+- 2. die Fortsetzung eines bestehenden Familienlebens im Sinne des Art. 8 EMRK mit dem Fremden, dem der Status des Asylberechtigten zuerkannt wurde, in einem anderen Staat nicht möglich ist und
+- 3. gegen den Fremden, dem der Status des Asylberechtigten zuerkannt wurde, kein Verfahren zur Aberkennung dieses Status anhängig ist (§ 7).
+(3) Die Behörde hat auf Grund eines Antrages eines Familienangehörigen eines Fremden, dem der Status des subsidiär Schutzberechtigten zuerkannt worden ist, dem Familienangehörigen mit Bescheid den Status eines subsidiär Schutzberechtigten zuzuerkennen, wenn
+- 1. dieser nicht straffällig geworden ist (§ 2 Abs. 3);
+- 2. die Fortsetzung eines bestehenden Familienlebens im Sinne des Art. 8 EMRK mit dem Fremden, dem der Status des subsidiär Schutzberechtigten zuerkannt wurde, in einem anderen Staat nicht möglich ist;
+- 3. gegen den Fremden, dem der Status des subsidiär Schutzberechtigten zuerkannt wurde, kein Verfahren zur Aberkennung dieses Status anhängig ist (§ 9) und
+- 4. dem Familienangehörigen nicht der Status eines Asylberechtigten zuzuerkennen ist.
+(4) Die Behörde hat Anträge von Familienangehörigen eines Asylwerbers gesondert zu prüfen; die Verfahren sind unter einem zu führen; unter den Voraussetzungen der Abs. 2 und 3 erhalten alle Familienangehörigen den gleichen Schutzumfang. Entweder ist der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuzuerkennen, wobei die Zuerkennung des Status des Asylberechtigten vorgeht, es sei denn, alle Anträge wären als unzulässig zurückzuweisen oder abzuweisen. Jeder Asylwerber erhält einen gesonderten Bescheid. Ist einem Fremden der faktische Abschiebeschutz gemäß § 12a Abs. 4 zuzuerkennen, ist dieser auch seinen Familienangehörigen zuzuerkennen.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten sinngemäß für das Verfahren beim Asylgerichtshof.
+(6) Die Bestimmungen dieses Abschnitts sind nicht anzuwenden:
+- 1. auf Familienangehörige, die EWR-Bürger oder Schweizer Bürger sind;
+- 2. auf Familienangehörige eines Fremden, dem der Status des Asylberechtigten oder der Status des subsidiär Schutzberechtigten im Rahmen eines Verfahrens nach diesem Abschnitt zuerkannt wurde, es sei denn es handelt sich bei dem Familienangehörigen um ein minderjähriges lediges Kind.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40112483","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -836,7 +849,7 @@ erkennungsdienstlich zu behandeln.
 § 57. (1) Die gemäß § 102 Abs. 1 FPG sowie § 56 verarbeiteten Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. den Sicherheitsbehörden (§ 4 SPG);
 - 2. dem Amt des Hochkommissärs der Vereinten Nationen für Flüchtlinge in Österreich;
-- 3. den Rechtsberatern in der Erstaufnahmestelle;
+- 3. den Rechtsberatern (§ 64) in der Erstaufnahmestelle;
 - 4. den Vertragsparteien eines Abkommens zur Bestimmung des für die Prüfung eines Asylantrages oder eines Antrages auf internationalen Schutz zuständigen Staates oder den Behörden der Staaten, die die Dublin - Verordnung anzuwenden haben;
 - 5. den für die Vollziehung der Genfer Flüchtlingskonvention zuständigen ausländischen Behörden, wenn die Feststellung der Identität sowie die Asylgewährung ohne eine Übermittlung an diese Behörden nicht möglich und gewährleistet ist, dass solche Daten nicht Behörden jenes Staates zugänglich werden, in dem der Asylwerber oder der Flüchtling behauptet, Verfolgung befürchten zu müssen und
 - 6. den Jugendwohlfahrtsträgern.
@@ -846,22 +859,22 @@ erkennungsdienstlich zu behandeln.
 - 3. den Gebietskrankenkassen und dem Hauptverband der österreichischen Sozialversicherungsträger;
 - 4. den unabhängigen Verwaltungssenaten;
 - 5. den Zivil- und Strafgerichten und
-- 6. dem Bundesministerium für auswärtige Angelegenheiten.
+- 6. dem Bundesministerium für europäische und internationale Angelegenheiten.
 (3) Von den gemäß § 102 Abs. 1 FPG verarbeiteten Daten dürfen
 - 1. Z 1 bis 9 den Personenstandsbehörden;
 - 2. Z 1 bis 9 und 11 den Staatsbürgerschaftsbehörden;
 - 3. Z 1 bis 9 und 11 den Meldebehörden
 übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen.
 (4) Die Sicherheitsbehörden haben dem Bundesasylamt die bei ihnen erarbeiteten erkennungsdienstlichen Daten von Fremden zu übermitteln, von denen das Bundesasylamt im Rahmen einer erkennungsdienstlichen Behandlung gemäß § 55 unterschiedliche Daten derselben Art ermittelt hat.
-(5) Die Personenstandsbehörden haben Anträge auf Verehelichung von Asylwerbern und Fremden, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, dem Bundesasylamt mitzuteilen. Die Staatsbürgerschaftsbehörden haben dem Bundesasylamt die Verleihung der Staatsbürgerschaft an einen Asylwerber und an einen Fremden, dem der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, mitzuteilen.
+(5) Die Personenstandsbehörden haben Anträge auf Eheschließung oder auf Begründung einer eingetragenen Partnerschaft von Asylwerbern und Fremden, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, dem Bundesasylamt mitzuteilen. Die Staatsbürgerschaftsbehörden haben dem Bundesasylamt die Verleihung der Staatsbürgerschaft an einen Asylwerber und an einen Fremden, dem der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, mitzuteilen.
 (6) Eine Mitteilung gemäß § 105 Abs. 2 FPG hat das Bundesasylamt dem Asylgerichtshof zu übermitteln, soweit das Verfahren vor diesem anhängig ist. Die Sicherheitsbehörden haben dem Bundesasylamt und - soweit ein Beschwerdeverfahren anhängig ist - dem Asylgerichtshof den Verdacht der Begehung einer strafbaren Handlung durch Asylwerber unter Mitteilung der wesentlichen Umstände mitzuteilen.
 (7) Die Berufsvertretungsbehörden (§ 35 Abs. 1) haben dem Bundesasylamt alle Amtshandlungen in Bezug auf Personen mitzuteilen, über die sie Kenntnis von einem in Österreich anhängigen Verfahren wegen eines Antrags auf internationalen Schutz haben.
 (8) Bei einer dem Bundesasylamt und dem Asylgerichtshof nach dem Meldegesetz eröffneten Abfrage im zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden.
 (9) Sofern die Bundesregierung gemäß Art. 66 Abs. 2 B-VG zum Abschluss von Staatsverträgen ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird und ein mit Österreich vergleichbares Datenschutzniveau vorhanden ist, zwischenstaatliche Vereinbarungen über das Übermitteln von Daten gemäß Abs. 1, die für Zwecke gemäß Abs. 1 benötigt werden, abschließen. Hierbei ist die Übermittlung dieser Daten dem Bundesminister für Inneres vorzubehalten und vorzusehen, dass die Löschung übermittelter Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt und dass Staatsangehörige der Vertragsstaaten vom Geltungsbereich dieser Vereinbarungen ausgenommen sind.
-(10) Die Übermittlung personenbezogener Daten eines Asylwerbers an den Herkunftsstaat ist, unbeschadet Abs. 11, nicht zulässig. Daten, die erforderlich sind, um die zur Einreise notwendigen Bewilligungen zu beschaffen, dürfen jedoch übermittelt werden, wenn der Antrag - wenn auch nicht rechtskräftig - ab- oder zurückgewiesen worden ist und die Identität des Asylwerbers nicht geklärt ist.
+(10) Die Übermittlung personenbezogener Daten eines Asylwerbers an den Herkunftsstaat ist, unbeschadet Abs. 11, nicht zulässig. Daten, die erforderlich sind, um die zur Einreise notwendigen Bewilligungen zu beschaffen, dürfen jedoch übermittelt werden, wenn der Antrag - wenn auch nicht rechtskräftig - ab- oder zurückgewiesen worden ist oder dem Asylwerber ein faktischer Abschiebeschutz nicht zukommt und die Identität des Asylwerbers nicht geklärt ist. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 (11) Die Übermittlung personenbezogener Daten an den Herkunftsstaat für Zwecke der Sicherheitspolizei und der Strafrechtspflege ist jedoch zulässig, wenn
 - 1. dieser ein sicherer Herkunftsstaat ist (§ 39);
-- 2. bei Vorliegen der Voraussetzungen des § 27 Abs. 3 Z 2 oder 3 ein Ausweisungsverfahren eingeleitet wurde oder
+- 2. bei Vorliegen der Voraussetzungen des § 27 Abs. 3 Z 2 bis 4 ein Ausweisungsverfahren eingeleitet wurde oder
 - 3. in erster Instanz - wenn auch nicht rechtskräftig - der Antrag auf internationalen Schutz zurück- oder sowohl in Hinblick auf die Zuerkennung des Status des Asylberechtigten als auch den Status des subsidiär Schutzberechtigten abgewiesen wurde. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 
 ## § 58
