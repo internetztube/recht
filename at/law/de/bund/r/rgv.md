@@ -547,20 +547,19 @@ Wird eine Dienstzuteilung nach Z 1 auf die Dauer von insgesamt mindestens zwei J
 (2) Verheirateten Beamten gebührt, wenn kein Anspruch auf Trennungsgebühr entstanden ist, zum Reisekostenersatz ein Zuschuß in der Höhe einer Tagesgebühr nach Tarif I und einer Nächtigungsgebühr.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12108008","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 30","id":"NOR40115761","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§30. (1) Dem Beamten sind die Kosten für die Verbringung des Übersiedlungsgutes vom bisherigen Wohnort in den neuen Wohnort (Frachtkosten) zu ersetzen, soweit das Gewicht oder die Ladefläche des Übersiedlungsgutes
-in den bei ledigen bei verheirateten
-Geb.-St. Beamten Beamten
-1 400 kg 5000 kg
-oder oder
-6 Lademeter 10 Lademeter
-2a bis 3 800 kg 8000 kg
-oder oder
-6 Lademeter 16 Lademeter
+§ 30. (1) Dem Beamten sind die Kosten für die Verbringung des Übersiedlungsgutes vom bisherigen Wohnort in den neuen Wohnort (Frachtkosten) zu ersetzen, soweit das Gewicht oder die Ladefläche des Übersiedlungsgutes
+| in den Gebührenstufen | bei ledigen Beamten | bei verheirateten Beamten |
+| 1 | 400 kg | 5 000 kg |
+| oder | oder |
+| 6 Lademeter | 10 Lademeter |
+| 2a bis 3 | 800 kg | 8 000 kg |
+| Oder | oder |
+| 6 Lademeter | 16 Lademeter |
 nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Verpackung, einer angemessenen Versicherung des Übersiedlungsgutes und allfällige Zu- und Abstreifkosten.
-(2) Verwitwete und geschiedene Beamte, die mit eigener Wohnungseinrichtung übersiedeln, sind bei Anwendung des Abs.1 verheirateten Beamten gleichzuhalten. Für ledige Beamte, die mit eigener Wohnungseinrichtung übersiedeln, erhöhen sich die Höchstansätze des Gewichtes des Übersiedlungsgutes auf das Dreifache oder das Ausmaß der Ladefläche um 50vH.
-(3) Der Ersatz der Frachtkosten darf dadurch, daß die Familie des Beamten nicht zur gleichen Zeit übersiedelt wie der Beamte selbst, keine Erhöhung erfahren.
+(2) Verwitwete und geschiedene Beamte, die mit eigener Wohnungseinrichtung übersiedeln, sind bei Anwendung des Abs. 1 verheirateten Beamten gleichzuhalten. Für ledige Beamte, die mit eigener Wohnungseinrichtung übersiedeln, erhöhen sich die Höchstansätze des Gewichtes des Übersiedlungsgutes auf das Dreifache oder das Ausmaß der Ladefläche um 50 vH.
+(3) Der Ersatz der Frachtkosten darf dadurch, daß die Familie oder die eingetragene Partnerin oder der eingetragene Partner des Beamten nicht zur gleichen Zeit übersiedelt wie der Beamte selbst, keine Erhöhung erfahren.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12117518","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -621,12 +620,12 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 § 35a. Bei Versetzungen vom Inland in das Ausland, vom Ausland in das Inland oder im Ausland sind, soweit in diesem Abschnitt nicht etwas anderes bestimmt ist, die Bestimmungen des Abschnittes VII mit Ausnahme der §§ 33 bis 35 anzuwenden.
 
 ## § 35b
-<!-- {"label":"§ 35b","id":"NOR12110401","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 35b","id":"NOR40115762","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§35b. (1) Der Reisekostenersatz nach §29 Abs.1 Z2 gebührt außerdem
-- a) für ein Kind, für das der Beamte nicht mehr Anspruch auf eine Kinderzulage nach §4 des Gehaltsgesetzes1956 hat, vorausgesetzt, daß der Beamte anläßlich der Versetzung in den bisherigen Dienstort den Reisekostenersatz für dieses Kind erhalten hat und das Kind in den Dienstort (Wohnort) des Beamten übersiedelt;
-- b) für die Ehefrau auch dann, wenn sich der Beamte erst nach der Versetzung an seinen Dienstort verehelicht hat und die Ehefrau in den Dienstort des Beamten übersiedelt ist.
-(2) Der Zuschuß zum Reisekostenersatz gemäß §29 Abs.2 ist von der Reisezulage für das Land zu bemessen, in dem der künftige Dienstort des Beamten liegt.
+§ 35b. (1) Der Reisekostenersatz nach § 29 Abs. 1 Z 2 gebührt außerdem
+- a) für ein Kind, für das der Beamte nicht mehr Anspruch auf eine Kinderzulage nach § 4 des Gehaltsgesetzes 1956 hat, vorausgesetzt, daß der Beamte anläßlich der Versetzung in den bisherigen Dienstort den Reisekostenersatz für dieses Kind erhalten hat und das Kind in den Dienstort (Wohnort) des Beamten übersiedelt;
+- b) für die Ehegattin oder den Ehegatten auch dann, wenn sich der Beamte oder die Beamtin erst nach der Versetzung an seinen oder ihren Dienstort verehelicht hat und die Ehegattin oder der Ehegatte in den Dienstort des Beamten oder der Beamtin übersiedelt ist.
+(2) Der Zuschuß zum Reisekostenersatz gemäß § 29 Abs. 2 ist von der Reisezulage für das Land zu bemessen, in dem der künftige Dienstort des Beamten liegt.
 
 ## § 35c
 <!-- {"label":"§ 35c","id":"NOR12110402","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -636,7 +635,7 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 (3) Wenn und solange die medizinische Versorgung an einem ausländischen Dienstort nicht gewährleistet ist, können dem Beamten, dessen Ehegatten und den mit dem Beamten im gemeinsamen Haushalt lebenden Kindern, für die dem Beamten eine Kinderzulage nach § 4 des Gehaltsgesetzes 1956 gebührt, auf Antrag die Kosten für die Durchführung jener Reisen an den nächsten geeigneten Ort genehmigt werden, die für die medizinische Versorgung der betreffenden Person notwendig sind. Hiezu zählen auch die Reisekosten für eine allenfalls erforderliche Begleitperson. Soweit es die besonderen Lebensbedingungen erfordern, können dem Beamten auch aus anderen als medizinischen Gründen derartige Reisen genehmigt werden.
 
 ## § 35d
-<!-- {"label":"§ 35d","id":"NOR12099634","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
+<!-- {"label":"§ 35d","id":"NOR40125143","since":"2010-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 §35d. (1) Die in §30 Abs.1 und 2 vorgesehenen Höchstansätze des Gewichtes oder der Ladefläche des Übersiedlungsgutes können, wenn die Verhältnisse im neuen Dienstort es erfordern, bis zu 50vH erhöht werden.
 (2) Soweit es die Wohnungs-, Sicherheits- oder klimatischen Verhältnisse am neuen ausländischen Dienstort oder die dort geltende Rechtsordnung erfordern, kann auf vorherigen Antrag des Beamten abweichend vom §27 der Frachtkostenersatz auch für den Transport von Übersiedlungsgut, mit Ausnahme von Kraftfahrzeugen,
@@ -720,7 +719,7 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich. Bei geteilte
 § 38. Die anweisende Dienststelle hat die Reiserechnung zu überprüfen und die Auszahlung des dem Rechnungsleger gebührenden Betrages zu veranlassen. Wird von den Angaben des Beamten abgewichen, ist ihm dies mitzuteilen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40067160","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 39","id":"NOR40115770","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Organe des Wachkörpers Bundespolizei sowie**
 **rechtskundige Organe bei den Bundespolizeidirektionen**
@@ -746,12 +745,12 @@ durchführen ................................. 91,6 Euro,
 §41. Beamte des Wachkörpers Bundespolizei, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40067166","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 42","id":"NOR40115764","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Exekutivdienst an einem Bildungszentrum oder bei einem Landespolizeikommando gebührt einem nicht verheirateten Beamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluss des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort. Dies gilt nicht, wenn der Beamte Anspruch auf mindestens eine Kinderzulage hat.
+§ 42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Exekutivdienst an einem Bildungszentrum oder bei einem Landespolizeikommando gebührt einem nicht verheirateten und einem nicht in eingetragener Partnerschaft lebenden Beamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluss des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort. Dies gilt nicht, wenn der Beamte Anspruch auf mindestens eine Kinderzulage hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40067167","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 43","id":"NOR40115771","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 §43. Dienstverrichtungen im Dienstort begründen
 - 1. bei Beamten des Wachkörpers Bundespolizei, sowie
@@ -759,7 +758,7 @@ durchführen ................................. 91,6 Euro,
 keinen Anspruch auf Reisezulage.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40067169","since":"2005-07-01"} -->
+<!-- {"label":"§ 44","id":"NOR12093297","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
 §44. §39 ist auch auf Angehörige des Wachkörpers Bundespolizei in Polizeiinspektionen von Stadtpolizeikommanden, deren örtlicher Wirkungsbereich sich auf angrenzende politische Bezirke erstreckt und die in diesen Bezirken gelegen sind, anzuwenden.
 
@@ -1030,6 +1029,13 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
     - cc) der Bewertungsgruppen v1/2 bis v1/4 ab der Entlohnungsstufe 13 und der Bewertungsgruppen v1/5 bis v1/7,
   - b) Vertragsdozenten ab der Entlohnungsstufe 10,
   - c) Vertragsprofessoren, Professoren, Rektoren und Vizerektoren.
+
+## § 74a
+<!-- {"label":"§ 74a","id":"NOR40115765","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**IIIa. HAUPTSTÜCK**
+**Eingetragene Partnerschaft**
+§ 74a. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten oder Vertragsbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 22 Abs. 2 Z 2 lit. a sublit. aa und lit. b, § 24, § 25b Abs. 4, § 29 Abs. 1 Z 2 und Abs. 2, § 30 Abs. 1 und 2, § 32 Abs. 2, § 34 Abs. 1 und 2, § 35b Abs. 1 lit. b, § 35c Abs. 3, § 35d Abs. 3, § 35j Abs. 1 und § 72 Abs. 1 lit. b.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
