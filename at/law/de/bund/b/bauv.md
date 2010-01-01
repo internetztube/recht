@@ -142,7 +142,7 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 §7. (1) Bei Absturzgefahr sind Absturzsicherungen (§8), Abgrenzungen (§9) oder Schutzeinrichtungen (§10) anzubringen.
 (2) Absturzgefahr liegt vor:
 - 1. bei Öffnungen und Vertiefungen im Fuß- oder Erdboden, wie Schächten, Kanälen, Gruben, Gräben und Künetten, bei Öffnungen in Geschoßdecken, wie Installationsöffnungen, oder in Dächern, wie Lichtkuppel- oder Sheddachöffnungen,
-- 2. an Arbeitsplätzen, Standplätzen und Verkehrswegen über Gewässern oder anderen Stoffen, in denen man versinken kann,
+- 2. an Arbeitsplätzen, Standplätzen und Verkehrswegen an oder über Gewässern oder anderen Stoffen, wenn die Gefahr des Versinkens besteht,
 - 3. an Wandöffnungen, an Stiegenläufen und -podesten sowie an Standflächen zur Bedienung oder Wartung von stationären Maschinen bei mehr als 1,00 m Absturzhöhe,
 - 4. an sonstigen Arbeitsplätzen, Standplätzen und Verkehrswegen bei mehr als 2,00 m Absturzhöhe.
 (3) Müssen zur Durchführung von Bauarbeiten Absturzsicherungen (§8), Abgrenzungen (§9) oder Schutzeinrichtungen (§10) entfernt werden, sind geeignete andere Schutzmaßnahmen zu treffen, wie die Verwendung von persönlichen Schutzausrüstungen. Nach Beendigung oder Unterbrechung solcher Arbeiten ist unverzüglich dafür zu sorgen, daß diese Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen wieder angebracht oder andere gleichwertige Schutzmaßnahmen getroffen werden.
@@ -159,7 +159,10 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 §8. (1) Geeignete Absturzsicherungen sind
 - 1. tragsichere und unverschiebbare Abdeckungen von Öffnungen und Vertiefungen oder
 - 2. Umwehrungen (Geländer) an den Absturzkanten, die aus Brust-, Mittel- und Fußwehren bestehen. Bei Wandöffnungen, Stiegenpodesten und Standflächen zur Bedienung oder Wartung von Maschinen bis zu einer Absturzhöhe von 2,00 m und bei Stiegenläufen können die Fußwehren entfallen.
-(2) Brust-, Mittel- und Fußwehren müssen aus widerstandsfähigem Material hergestellt und so befestigt sein, daß sie nicht unbeabsichtigt gelöst werden können. Werden Wehren aufgesteckt oder mit Klammern oder Nägeln befestigt, müssen sie derart angebracht sein, daß sie bei Belastung gegen die Stützen gedrückt werden. Brustwehren müssen in mindestens 1,00 m Höhe über den Arbeitsplätzen oder Verkehrswegen angebracht und für eine waagrecht angreifende Kraft von 0,30 kN in ungünstigster Stellung bemessen sein. Fußwehren müssen mindestens 12 cm hoch sein. Mittelwehren müssen zwischen Brustwehren und Fußwehren derart angebracht werden, daß die lichten Abstände zwischen den Wehren nicht mehr als 47 cm betragen.
+(2) Brust-, Mittel- und Fußwehren müssen aus widerstandsfähigem Material hergestellt und so befestigt sein, dass sie nicht unbeabsichtigt gelöst werden können. Werden Wehren aufgesteckt oder mit Klammern oder Nägeln befestigt, müssen sie derart angebracht sein, dass sie bei Belastung gegen die Stützen gedrückt werden. Die Befestigungselemente für Wehren, wie Steher, müssen den einwirkenden Kräften durch belastete Brust-, Mittel- und Fußwehren sicher standhalten.
+(2a) Die Oberkante von Brustwehren muss in voller Länge mindestens 1,00 m über der Standfläche liegen. Brust- und Mittelwehren müssen für eine waagrecht oder senkrecht nach oben gerichtete Kraft von 0,30 kN sowie eine senkrecht nach unten gerichtete Kraft von mindestens 1,25 kN (dies als außerordentlicher Lastfall), ansetzend jeweils an der ungünstigsten Stelle, bemessen sein. Sofern Brust- und Mittelwehren aus Brettern verwendet werden, müssen diese einen Mindestquerschnitt von 15x2,4cm aufweisen.
+(2b) Die Oberkante von Fußwehren muss mindestens 15 cm über der Standfläche liegen. Die Unterkante muss möglichst dicht mit der Standfläche abschließen. Fußwehren müssen für eine waagrecht gerichtete Kraft von mindestens 0,15 kN, ansetzend an der ungünstigsten Stelle, bemessen sein.
+(2c) Mittelwehren müssen zwischen Brustwehren und Fußwehren derart angebracht werden, dass die lichten Abstände zwischen den Wehren nicht mehr als 47 cm betragen.
 (3) Ketten dürfen als Wehren nicht verwendet werden. Seile als Wehren sind nur im Stahlbau sowie im Turm- und Schornsteinbau zulässig. Werden dabei zur Augenausbildung Backenzahnklemmen verwendet, sind mindestens drei Backenzahnklemmen anzuordnen, wobei die Klemmbacken jeweils am auf Zug beanspruchten Teil des Seiles anzuordnen sind.
 (4) Abweichend von Abs.1 Z2 und Abs.2 gilt bei Fensteröffnungen ein Parapet mit einer Höhe von mindestens 85 cm als geeignete Absturzsicherung.
 
@@ -259,12 +262,12 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 <!-- {"label":"§ 19","id":"NOR40112425","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Allgemeine Bestimmungen über Arbeitsstoffe**
-§19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
-(2) Arbeitsstoffe, die als Stoffe, Zubereitungen oder Fertigwaren vom Geltungsbereich des Chemikaliengesetzes1996 - ChemG1996, BGBl.I Nr.53/1997 oder des Biozid-Produkte-Gesetzes - BiozidG, BGBl.I Nr.105/2000, in der jeweils geltenden Fassung, erfaßt werden und die wegen ihrer gefährlichen Eigenschaften nach den Bestimmungen dieser Gesetze und der darauf beruhenden Verordnungen zu kennzeichnen sind, dürfen auf der Baustelle nur verwendet werden
+§ 19. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 408/2009)
+(2) Arbeitsstoffe, die als Stoffe, Zubereitungen oder Fertigwaren vom Geltungsbereich des Chemikaliengesetzes 1996 – ChemG 1996, BGBl. I Nr. 53/1997 oder des Biozid-Produkte-Gesetzes – BiozidG, BGBl. I Nr. 105/2000, in der jeweils geltenden Fassung, erfaßt werden und die wegen ihrer gefährlichen Eigenschaften nach den Bestimmungen dieser Gesetze und der darauf beruhenden Verordnungen zu kennzeichnen sind, dürfen auf der Baustelle nur verwendet werden
 - 1. in gekennzeichneten Originalbehältnissen oder
 - 2. in sonstigen geeigneten Behältnissen, die nach den genannten Rechtsvorschriften gekennzeichnet sind.
 (3) Abgesaugte Gase, Dämpfe oder Stäube sind so abzuleiten, daß Arbeitnehmer nicht gefährdet sind. Absaugeanlagen sind nach Bedarf zu reinigen.
-(4) (Anm.: aufgehoben durch BGBl.II Nr.242/2006)
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 242/2006)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40054936","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
@@ -416,11 +419,15 @@ ist ein geeigneter Augenschutz, wie Schutzbrillen, Schutzschilder, Schutzhauben 
 **Erste-Hilfe-Leistung, sanitäre Vorkehrungen und sonstige Einrichtungen**
 **Erste-Hilfe-Leistung**
 § 31. (1) Auf jeder Baustelle muß bei Verletzungen oder plötzlichen Erkrankungen Erste Hilfe geleistet werden können. Nötigenfalls ist der Verletzte oder Erkrankte sofort einer ärztlichen Behandlung zuzuführen.
-(2) Für die Erste-Hilfe-Leistung müssen gemäß der ÖNORM Z 1020 „Verbandskästen für Betriebe und Einzelschutzräume” vom 1. Juli 2004 entsprechende Mittel in einer ausreichenden Zahl von staubdicht schließenden Behältern, jederzeit gebrauchsfertig und in hygienisch einwandfreiem Zustand bereitgestellt sein. Die Behälter müssen entsprechend gekennzeichnet sein. Die Kennzeichnung hat deutlich und dauerhaft zu erfolgen. Bei der Ausstattung der Behälter ist insbesondere auf die Art der Arbeitsvorgänge, Arbeitsverfahren und Arbeitsstoffe, auf die Arbeitsweise sowie auf die Zahl der Arbeitnehmer Bedacht zu nehmen. Erforderlichenfalls sind Mittel zur Ersten-Hilfe-Leistung für Augenverletzungen, Verbrennungen und Knochenbrüche zur Verfügung zu stellen.
+(2) Es ist eine den Regeln der Technik entsprechende Ausstattung an Mitteln für die Erste Hilfe bereitzustellen. Art und Umfang dieser Ausstattung müssen der Anzahl der auf der Baustelle beschäftigten Arbeitnehmer/innen sowie den im Hinblick auf die Art der Arbeitsvorgänge, der verwendeten Arbeitsmittel oder Arbeitsstoffe möglichen Verletzungsgefahren angemessen sein. Mittel der Ersten Hilfe sind in staubdicht schließenden Behältern, in hygienisch einwandfreiem, jederzeit gebrauchsfertigem Zustand aufzubewahren. Die Behälter müssen entsprechend gekennzeichnet sein. Die Kennzeichnung hat deutlich und dauerhaft zu erfolgen.
 (3) Eine ausführliche Anleitung zur Ersten-Hilfe-Leistung sowie für länger als 5 Tage dauernde Baustellen Vermerke mit den Namen der gemäß Abs. 5 für die Erste-Hilfe-Leistung ausgebildeten Personen sowie je nach den Erfordernissen Vermerke über Unfallmeldestelle, Krankentransportmittel, Ärzte und Krankenanstalten, müssen in jedem Behälter gemäß Abs. 2 enthalten oder neben diesem angebracht sein.
-(4) Auf Baustellen, auf denen von einem Arbeitgeber mindestens 20 Arbeitnehmer beschäftigt werden, müssen geeignete Einrichtungen für den Transport von Verletzten, wie Tragbahren, Krankentransport- oder Hängematten oder Bergetücher, in ausreichender Zahl bereitgestellt werden. Diese Einrichtungen müssen leicht zugänglich, der Aufbewahrungsort muß dauerhaft und deutlich gekennzeichnet sowie gegen Verunreinigung und Nässe geschützt sein.
-(5) Werden von einem Arbeitgeber auf einer Baustelle mindestens fünf Arbeitnehmer beschäftigt, soll eine Person für die Erste-Hilfe-Leistung nachweislich ausgebildet sein. Werden auf einer Baustelle von einem Arbeitgeber regelmäßig mehr als 19, aber nicht mehr als 29 Arbeitnehmer beschäftigt, müssen mindestens 2 Personen für die Erste-Hilfe-Leistung nachweislich ausgebildet sein. Für je weitere 10 regelmäßig auf der Baustelle beschäftigte Arbeitnehmer muß mindestens eine zusätzliche Person für die Erste-Hilfe-Leistung nachweislich ausgebildet sein.
-(6) Eine Ausbildung in Erster-Hilfe-Leistung gemäß Abs. 5 ist dann als ausreichend anzusehen, wenn sie mindestens 16 Stunden umfaßt und nach den vom Österreichischen Roten Kreuz hiefür ausgearbeiteten Lehrplänen erfolgt oder wenn es sich um eine andere zumindest gleichwertige Ausbildung handelt, wie eine solche im Rahmen des Präsenz- oder Ausbildungsdienstes beim Bundesheer. Die Ausbildung in Erster-Hilfe-Leistung ist spätestens nach jeweils zehn Jahren zu wiederholen. Übungen in Erster-Hilfe-Leistung sind in Abständen von längstens fünf Jahren abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der Ersten-Hilfe-Leistung zu berücksichtigen sind.
+(4) Es sind Maßnahmen zu treffen, um den Abtransport von Arbeitnehmer/innen, die von einem Unfall oder plötzlichem Unwohlsein betroffen sind, zur ärztlichen Behandlung sicherzustellen. Auf Baustellen, auf denen von einem Arbeitgeber mindestens 20 Arbeitnehmer beschäftigt werden, müssen geeignete Einrichtungen für den Transport von Verletzten, wie Tragbahren, Krankentransport- oder Hängematten oder Bergetücher, in ausreichender Zahl bereitgestellt werden. Diese Einrichtungen müssen leicht zugänglich, der Aufbewahrungsort muß dauerhaft und deutlich gekennzeichnet sowie gegen Verunreinigung und Nässe geschützt sein.
+(5) Es ist dafür zu sorgen, dass mindestens folgende Personenzahl nachweislich für die Erste Hilfe Leistung ausgebildet ist (Erst-Helfer/innen): Bei bis zu 19 von einem Arbeitgeber/ einer Arbeitgeberin auf einer Baustelle beschäftigten Arbeitnehmer/innen eine Person; bei 20 bis 29 regelmäßig von einem Arbeitgeber/ einer Arbeitgeberin auf einer Baustelle beschäftigten Arbeitnehmer/innen zwei Personen; bei je 10 weiteren regelmäßig von einem Arbeitgeber/einer Arbeitgeberin auf einer Baustelle beschäftigten Arbeitnehmer/innen eine zusätzliche Person.
+(5a) Für die nach Abs. 5 notwendige Anzahl an ausgebildeten Erst-Helfer/innen hat jede/r Arbeitgeber/in entsprechend der Anzahl der von ihm/ihr auf der Baustelle beschäftigten Arbeitnehmer/innen zu sorgen. Werden auf einer Baustelle gleichzeitig Arbeitnehmer/innen mehrerer Arbeitgeber/innen beschäftigt, ist es aber auch zulässig, dass mehrere Arbeitgeber/innen die nach Abs. 5 notwendige Anzahl an Erst-Helfer/innen gemeinsam erbringen, sofern die diesbezügliche Koordination und Festlegung in ihren Sicherheits- und Gesundheitsschutzdokumenten klar und nachvollziehbar dokumentiert ist. Erst-Helfer/in kann auch der/die Arbeitgeber/in selbst sein.
+(6) Für die Ausbildung nach Abs. 5 gilt Folgendes:
+- 1. Bei mindestens fünf von einem Arbeitgeber/ einer Arbeitgeberin auf einer Baustelle beschäftigten Arbeitnehmer/innen muss es sich bei der Ausbildung nach Abs. 5 um eine mindestens 16stündige Ausbildung nach den vom Österreichischen Roten Kreuz ausgearbeiteten Lehrplänen, oder eine andere, zumindest gleichwertige Ausbildung, wie die des Präsenz- oder Ausbildungsdienstes beim Bundesheer, handeln.
+- 2. Bei weniger als fünf von einem Arbeitgeber/ einer Arbeitgeberin auf einer Baustelle beschäftigten Arbeitnehmer/innen ist es bis 1.1.2015 ausreichend, wenn der/die Erst-Helfer/in nach dem 1.1.1998 eine mindestens sechsstündige Unterweisung in lebensrettenden Sofortmaßnahmen (im Sinne des § 6 der Führerscheingesetz-Durchführungsverordnung, BGBl. II Nr. 320/1997) absolviert hat. Ab 1.1.2015 muss der/die Ersthelfer/in eine ErsteHilfe-Auffrischung nach Abs. 6a absolvieren.
+(6a) Es ist dafür zu sorgen, dass Erst-Helfer/innen in Abständen von höchstens vier Jahren eine mindestens achtstündige Erste-Hilfe-Auffrischung absolvieren. Diese kann auch geteilt werden, sodass in Abständen von höchstens zwei Jahren eine mindestens vierstündige ErsteHilfe-Auffrischung erfolgt. Die Erste-Hilfe-Auffrischung kann auch durch den/die Arbeitsmediziner/in ohne Einrechnung in die Präventionszeit durchgeführt werden.
 (7) Auf Baustellen mit besonderen Gefahren hat die zuständige Behörde die Bereitstellung entsprechender Einrichtungen für die ärztliche Erstversorgung, wie Elektrokardiographen, Defibrillatoren oder Infusionsgeräte, sowie eine den Erfordernissen entsprechende bestimmte Ausbildung in Erster-Hilfe-Leistung vorzuschreiben. Ferner hat die zuständige Behörde entsprechende Maßnahmen aufzutragen, damit für einen möglichst raschen Transport Verletzter oder Erkrankter und für deren rasche Behandlung Vorsorge getroffen wird.
 (8) Auf Baustellen, auf denen giftige, ätzende oder infektiöse Arbeitsstoffe verwendet werden, muß zur raschen Beseitigung von Verunreinigungen der Haut oder Schleimhaut eine Waschgelegenheit und überdies ein betriebsbereiter Wasseranschluß mit Schlauch und Handbrause vorhanden sein. Beim Verwenden ätzender Arbeitsstoffe müssen ferner auch sofort einsatzbereite Augenduschen oder Augenspülflaschen bereitstehen.
 (9) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als einen Arbeitstag mit Arbeiten mit geringer Unfallgefahr beschäftigt, finden die Abs. 2, 3, 7 und 8 keine Anwendung. Der Arbeitgeber hat jedoch geeignetes Material für die Erstversorgung zur Verfügung zu stellen.
@@ -572,11 +579,11 @@ Waschgelegenheiten
 <!-- {"label":"§ 46","id":"NOR40112427","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Brandalarmeinrichtungen, Brandalarmplan, Brandschutzordnung**
-§46. (1) Wenn durch die Gegebenheiten der Baustelle im Falle eines Brandes besondere Gefahren auftreten können, hat die Behörde geeignete Brandalarmeinrichtungen, wie Alarmsirenen, vorzuschreiben, durch die alle Arbeitnehmer vom Ausbruch eines Brandes sofort und eindeutig in Kenntnis gesetzt werden können.
-(2) Für Baustellen nach Abs.1 hat die Behörde die Aufstellung eines Brandalarmplanes vorzuschreiben, in dem insbesondere zu regeln ist, wie und mit welchen Einrichtungen die Arbeitnehmer vom Ausbruch eines Brandes oder über andere Gefahrenzustände in Kenntnis gesetzt werden und wie sie sich in diesen Fällen zu verhalten haben.
-(3) Die Arbeitnehmer müssen über die Art des Brandalarmsignals und über das Verhalten im Falle eines Brandes unterwiesen werden. Entsprechende Anschläge, in denen auch die Erreichbarkeit der Feuerwehr angegeben sein muß, müssen an gut sichtbarer Stelle deutlich und dauerhaft angebracht sein. Mindestens einmal jährlich ist auf Baustellen, für die gemäß Abs.1 eine Brandalarmeinrichtung vorzuschreiben ist, eine Einsatzübung während der Arbeitszeit abzuhalten. Hierüber sind Aufzeichnungen zu führen.
-(4) Im Brandfall ist die Feuerwehr unverzüglich zu verständigen. Die Rufnummer der Feuerwehr muß bei den Fernsprechgeräten mit Anschluß an das öffentliche Fernsprechnetz angeschrieben sein.
-(5) Die Behörde hat für Baustellen nach Abs.1 die Aufstellung einer Brandschutzordnung vorzuschreiben. In dieser Brandschutzordnung ist insbesondere zu regeln, welche Vorkehrungen in technischer und organisatorischer Hinsicht zur Verhütung und Bekämpfung eines Brandes zu treffen sind.
+§ 46. (1) Wenn durch die Gegebenheiten der Baustelle im Falle eines Brandes besondere Gefahren auftreten können, hat die Behörde geeignete Brandalarmeinrichtungen, wie Alarmsirenen, vorzuschreiben, durch die alle Arbeitnehmer vom Ausbruch eines Brandes sofort und eindeutig in Kenntnis gesetzt werden können.
+(2) Für Baustellen nach Abs. 1 hat die Behörde die Aufstellung eines Brandalarmplanes vorzuschreiben, in dem insbesondere zu regeln ist, wie und mit welchen Einrichtungen die Arbeitnehmer vom Ausbruch eines Brandes oder über andere Gefahrenzustände in Kenntnis gesetzt werden und wie sie sich in diesen Fällen zu verhalten haben.
+(3) Die Arbeitnehmer müssen über die Art des Brandalarmsignals und über das Verhalten im Falle eines Brandes unterwiesen werden. Entsprechende Anschläge, in denen auch die Erreichbarkeit der Feuerwehr angegeben sein muß, müssen an gut sichtbarer Stelle deutlich und dauerhaft angebracht sein. Mindestens einmal jährlich ist auf Baustellen, für die gemäß Abs. 1 eine Brandalarmeinrichtung vorzuschreiben ist, eine Einsatzübung während der Arbeitszeit abzuhalten. Hierüber sind Aufzeichnungen zu führen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 408/2009)
+(5) Die Behörde hat für Baustellen nach Abs. 1 die Aufstellung einer Brandschutzordnung vorzuschreiben. In dieser Brandschutzordnung ist insbesondere zu regeln, welche Vorkehrungen in technischer und organisatorischer Hinsicht zur Verhütung und Bekämpfung eines Brandes zu treffen sind.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12108477","since":"1995-01-01"} -->
@@ -607,14 +614,14 @@ Waschgelegenheiten
 <!-- {"label":"§ 49","id":"NOR40112428","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Arbeitsraumbreite**
-§49. (1) Baugruben, Gräben und Künetten dürfen nur betreten werden, wenn die erforderliche Arbeitsraumbreite nach Abs.2 bis 6 eingehalten wird.
+§ 49. (1) Baugruben, Gräben und Künetten dürfen nur betreten werden, wenn die erforderliche Arbeitsraumbreite nach Abs. 2 bis 6 eingehalten wird.
 (2) Die Arbeitsraumbreite wird waagrecht gemessen
 - 1. bei nicht verbauten Gräben oder Künetten bei geböschten Erdwänden von Böschungsfuß zu Böschungsfuß, bei lotrechten Erdwänden von Erdwand zu Erdwand,
 - 2. bei verbauten Gräben oder Künetten von Innenseite zu Innenseite der Verbauwände,
 - 3. bei nicht verbauten Baugruben vom Böschungsfuß der Erdwand zu der Außenseite der Baukonstruktion,
 - 4. bei verbauten Baugruben im Regelfall von der Innenseite der Verbauwand zu der Außenseite der Baukonstruktion, bei Behinderungen durch die Aufsetzer des Verbaus von der Innenseite der Aufsetzer zu der Außenseite der Baukonstruktion.
 (3) Die Arbeitsraumbreite muß bei Baugruben
-- 1. mit nicht steiler als 80 Grad geböschten Wänden mindestens 40 cm,
+- 1. mit nicht steiler als 80 ° geböschten Wänden mindestens 40 cm,
 - 2. mit steiler geböschten oder mit lotrechten Wänden mindestens 60 cm
 betragen.
 (4) Die Arbeitsraumbreite muß bei Gräben oder Künetten mit lotrechten oder nahezu lotrechten Wänden
@@ -623,7 +630,7 @@ betragen.
 - 3. bei einer Aushubtiefe über 4,00 m mindestens 90 cm
 betragen.
 (5) Geringere Arbeitsraumbreiten als 60 cm sind nur bei Gräben oder Künetten mit einer Aushubtiefe bis zu 1,25 m zulässig, die zwar betreten werden, in denen jedoch keine Arbeiten in gebückter Haltung, wie das Verlegen oder Prüfen von Leitungen sowie das Spleißen von Kabeln, durchgeführt werden.
-(6) Werden in Gräben oder Künetten Rohrleitungen verlegt, muß eine Arbeitsraumbreite entsprechend der ÖNORM B 2205 „Erdarbeiten” vom 1.November 2000 eingehalten werden.
+(6) Werden in Gräben oder Künetten Rohrleitungen verlegt, muss die Arbeitsraumbreite entsprechend den Regeln der Technik so bemessen werden, dass neben den Rohren ausreichend Raum zur Verrichtung der erforderlichen Arbeiten vorhanden ist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12108480","since":"1995-01-01"} -->
@@ -688,8 +695,8 @@ hinter dem Aushub zurückbleiben.
 **7. ABSCHNITT**
 **Gerüste**
 **Allgemeines**
-§55. (1) Gerüste müssen in dem für die Ausführung der Arbeiten und dem Schutz der Arbeitnehmer notwendigen Umfang nach fachmännischen Grundsätzen errichtet werden. Gerüste müssen entsprechend den auftretenden Beanspruchungen unter Zugrundelegung ausreichender Sicherheit gemäß den anerkannten Regeln der Technik bemessen sein.
-(2) Für Gerüste dürfen nur einwandfreie, ausreichend tragfähige Gerüstbauteile verwendet werden. Gerüstbauteile aus Holz müssen aus gesundem, vollkommen entrindetem, im erforderlichen Mindestquerschnitt nicht geschwächtem Holz bestehen. Gerüstbauteile aus Metall dürfen keine Mängel aufweisen, durch die ihre Festigkeit beeinträchtigt wird. Sie müssen einen entsprechenden Korrosionsschutz haben. Gerüstbauteile, einschließlich der Verankerungsmittel, Kupplungen, Natur-, Kunstfaser- und Drahtseile, Rüstdrähte, Ketten oder Schraubverbindungen, müssen vor schädigenden Einwirkungen, wie Fäulnis oder Rost, derart geschützt sein, daß ihre Festigkeit nicht beeinträchtigt wird.
+§ 55. (1) Gerüste müssen in dem für die Ausführung der Arbeiten und dem Schutz der Arbeitnehmer notwendigen Umfang nach fachmännischen Grundsätzen errichtet werden. Gerüste müssen entsprechend den auftretenden Beanspruchungen unter Zugrundelegung ausreichender Sicherheit gemäß den anerkannten Regeln der Technik bemessen sein.
+(2) Für Gerüste dürfen nur einwandfreie, ausreichend tragfähige Gerüstbauteile verwendet werden. Gerüstbauteile aus Holz müssen aus gesundem, vollkommen entrindetem, im erforderlichen Mindestquerschnitt nicht geschwächtem Holz der entsprechenden Festigkeitsklasse bestehen. Gerüstbauteile aus Metall dürfen keine Mängel aufweisen, durch die ihre Festigkeit beeinträchtigt wird. Sie müssen einen entsprechenden Korrosionsschutz haben. Gerüstbauteile, einschließlich der Verankerungsmittel, Kupplungen, Natur-, Kunstfaser- und Drahtseile, Rüstdrähte, Ketten oder Schraubverbindungen, müssen vor schädigenden Einwirkungen, wie Fäulnis oder Rost, derart geschützt sein, daß ihre Festigkeit nicht beeinträchtigt wird.
 (3) Standgerüste sind ausreichend zu versteifen. Verstrebungen müssen in der Nähe der Kreuzungspunkte der für die Standsicherheit maßgeblichen waagrechten und lotrechten Konstruktionsglieder mit diesen fest verbunden sein sowie die auftretenden Kräfte aufnehmen und weiterleiten können. Versteifungen dürfen erst beim Abbau des Gerüstes und abgestimmt auf diesen entfernt werden.
 (4) Standgerüste müssen freistehend standsicher aufgestellt oder an dem einzurüstenden Objekt sicher, insbesondere zug- und druckfest, verankert sein. Der waagrechte und lotrechte Abstand der Verankerungen ist nach den statischen Erfordernissen festzulegen, insbesondere ist bei Verkleidung der Gerüste durch Netze, Planen oder Schutzwände die erhöhte Beanspruchung durch Wind zu berücksichtigen. Die Verankerungen sind in der Nähe der Gerüstknotenpunkte anzubringen. Es dürfen nur der Bauart des Gerüstes und der Art des eingerüsteten Objekts entsprechende und ausreichend tragfähige Verankerungen verwendet werden.
 (5) Verankerungen dürfen nur an standsicheren und für die Verankerung geeigneten Bauteilen befestigt werden. Die Befestigung an Schneefangrechen, Blitzableitern, Dachrinnen, Fallrohren, Fensterrahmen und nicht tragfähigen Fensterpfeilern ist unzulässig.
@@ -708,45 +715,60 @@ hinter dem Aushub zurückbleiben.
 <!-- {"label":"§ 57","id":"NOR40112430","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Gerüstlagen**
-§57. (1) Gerüstbelagteile müssen über die gesamte Gerüstbreite dicht aneinander und so verlegt sein, daß sie nicht herabfallen, kippen, sich verschieben oder zu stark durchbiegen können. Beläge müssen gesichert sein, wenn sie durch Wind oder sonstige Belastung abgehoben werden können. Um Bauwerksecken müssen Gerüstlagen in voller Breite herumgeführt werden.
-(2) Werden als Gerüstbelag Pfosten verwendet, müssen diese mindestens 20 cm breit, mindestens 5 cm dick und parallel besäumt sein. Die Verringerung der Dicke infolge Herstellungstoleranz, Abnützung und Schwinden darf höchstens 5 Prozent betragen. Die Pfosten müssen an den Auflagern einen Überstand von mindestens 20 cm aufweisen, an den Endauflagern darf der Überstand höchstens 30 cm betragen. Die Auflager der Pfosten dürfen bei Fanggerüsten nicht mehr als 1,50 m, bei Schutzdächern und bei Arbeitsgerüsten nicht mehr als 3,00 m voneinander entfernt sein.
-(3) Andere Gerüstbeläge, wie verleimte Belagsplatten aus Holz, Belagsplatten aus Metall, Metallrahmen mit Holzbelag, dürfen verwendet werden, wenn sie insbesondere hinsichtlich der Tragfähigkeit, Widerstandsfähigkeit und Durchbiegung den Pfostenbelägen mindestens gleichwertig sind.
+§ 57. (1) Gerüstbelagteile müssen über die gesamte Gerüstbreite dicht aneinander und so verlegt sein, dass sie nicht herabfallen, kippen oder sich verschieben können. Sie müssen ausreichend Sicherheit gegen Ausrutschen bieten. Beläge müssen gesichert sein, wenn sie durch Wind oder sonstige Belastung abgehoben werden können. Um Bauwerksecken müssen Gerüstlagen in voller Breite herumgeführt werden.
+(2) Werden als Gerüstbelag Pfosten aus Holz verwendet, müssen diese mindestens 20 cm breit, mindestens 5 cm dick und parallel besäumt sein. Die Verringerung der Dicke infolge Herstellungstoleranz, Abnützung und Schwinden darf höchstens 5 Prozent betragen. Die Pfosten müssen an den Auflagern einen Überstand von mindestens 20 cm aufweisen, an den Endauflagern darf der Überstand höchstens 30 cm betragen. Die Auflager der Pfosten dürfen bei Schutzdächern und bei Arbeitsgerüsten nicht mehr als 3,00 m voneinander entfernt sein.
+(3) Gerüstbeläge, wie Pfosten oder Belagplatten aus Holz oder aus Metall, müssen insbesondere hinsichtlich ihrer Tragfähigkeit und Durchbiegung ausreichend dimensioniert sein. Die größte Durchbiegungsdifferenz zwischen belasteten und unbelasteten Belagteilen darf nicht mehr als 25 mm betragen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40112431","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Arbeitsgerüste**
-§58. (1) Arbeitsgerüste sind Gerüste, von denen aus oder auf denen Arbeiten ausgeführt werden.
-(2) Die Gerüstlagen müssen für die auszuführenden Arbeiten und für den hiebei erforderlichen Verkehr genügend breit sein sowie die auftretenden Arbeits- und Verkehrslasten aufnehmen können. Gerüstlagen müssen mindestens 40 cm, bei Arbeiten gemäß §63 Abs.6 mindestens 60 cm breit sein.
-(3) Die Gerüstlagen müssen mit Wehren gemäß §8 versehen sein. Bretter mit einem Mindestquerschnitt von 12/2,4 cm dürfen als Brustwehren verwendet werden
-- 1. bei einem Steherabstand von nicht mehr als 2,00 m,
-- 2. bei einem Steherabstand von nicht mehr als 3,00 m, wenn die Bretter mit den Stehern verschraubt sind.
+§ 58. (1) Arbeitsgerüste sind Gerüste, von denen aus oder auf denen Arbeiten ausgeführt werden.
+(2) Die Gerüstlagen müssen für die auszuführenden Arbeiten und für den hiebei erforderlichen Verkehr genügend breit sein sowie die auftretenden Arbeits- und Verkehrslasten aufnehmen können.
+(2a) Gerüstlagen müssen mindestens 60 cm breit sein. Jede Gerüstlage, einschließlich der Eckausbildung, muss über die volle Länge die festgelegte Breite aufweisen. In Bereichen, in denen dies aus technischen Gründen nicht möglich ist, können die Gerüstlagen auf bis zu 40 cm Breite verschmälert werden, ausgenommen bei Arbeiten gemäß § 63 Abs. 6.
+(3) Bei Absturzgefahr nach § 7 Abs. 2 Z 2 oder 4 müssen die Gerüstlagen mit Wehren gemäß § 8 versehen sein. Abweichend davon kann bei bauartbedingter Notwendigkeit bei Systemgerüsten der Abstand von Belagoberfläche zu Brustwehrenoberkante auf 950 mm verringert werden.
 (4) Werden bei verankerten Gerüsten als Gerüstbelag Pfosten verwendet, dürfen an der Schmalseite die Fußwehren entfallen.
 (5) Der Abstand zwischen dem Gerüstbelag und dem eingerüsteten Objekt muß möglichst gering sein. Auf der dem eingerüsteten Objekt zugewandten Seite des Gerüstes sind Wehren anzubringen, wenn
-- 1. Absturzgefahr gemäß §7 Abs.2 Z2 oder 4 besteht und
+- 1. Absturzgefahr gemäß § 7 Abs. 2 Z 2 oder 4 besteht und
 - 2. der Abstand zwischen Gerüstbelag und eingerüstetem Objekt
   - a) bei reich gegliederten Fassaden sowie bei Vormauerungen und ähnlichen Arbeiten, bei denen mit dem Anbringen einer Wandverkleidung der Abstand zwischen Gerüstbelag und eingerüstetem Objekt um mindestens 10 cm verringert wird, mehr als 40 cm,
   - b) in allen sonstigen Fällen mehr als 30 cm
 beträgt.
 (6) Besteht bei Arbeitsgerüsten mit Gerüstlagen aus Pfosten eine besondere Gefährdung für die Arbeitnehmer im Falle eines Pfostenbruches, wie bei Gerüstlagen über Verkehrswegen des Schienen- und Straßenverkehrs, bei Gerüstlagen über Gewässern oder anderen Stoffen, in denen man versinken kann, sowie bei Gerüstlagen, die mehr als 5,00 m über dem Boden oder über der nächsttieferen Gerüstlage liegen, muß die Gerüstlage doppelt mit Pfosten belegt sein oder darf der Abstand der Auflager der Pfosten nicht mehr als 2,00 m betragen.
 (7) Für das gefahrlose Besteigen und Verlassen der Gerüstlagen sind sicher begehbare Aufstiege oder Zugänge, wie Leitergänge, Treppentürme, Außentreppen oder lotrechte, festverlegte Leitern, anzubringen. Die Aufstiege und Zugänge müssen mit dem Gerüst fest verbunden sein. Aufstiege und Zugänge müssen so angebracht sein, daß alle möglichen Arbeitsplätze auf einer Gerüstlage nicht mehr als 20 m von den Aufstiegen oder Zugängen entfernt sind.
-(8) Werden als Aufstiege lotrechte Leitern verwendet, sind diese, sofern die Leiterlänge mehr als 5,00 m beträgt, ab einer Höhe von 3,00 m mit einem Rückenschutz gemäß §75 Abs.2 zu versehen. Durchlaufende lotrechte Leitern sind in Abständen von nicht mehr als 10,00 m durch Zwischenpodeste zu unterteilen, sofern in diesem Bereich keine Ausstiegsmöglichkeit auf eine Gerüstlage besteht. Zur Erleichterung des Ausstieges von der lotrechten Leiter auf eine Gerüstlage dürfen im Ausstiegsbereich (im Bereich des Leiterkorbes) Mittel- und Fußwehren entfallen.
+(8) Werden als Aufstiege lotrechte Leitern verwendet, sind diese, sofern die Leiterlänge mehr als 5,00 m beträgt, ab einer Höhe von 3,00 m mit einem Rückenschutz gemäß § 35 AM-VO zu versehen. Durchlaufende lotrechte Leitern sind in Abständen von nicht mehr als 10,00 m durch Zwischenpodeste zu unterteilen, sofern in diesem Bereich keine Ausstiegsmöglichkeit auf eine Gerüstlage besteht. Zur Erleichterung des Ausstieges von der lotrechten Leiter auf eine Gerüstlage dürfen im Ausstiegsbereich (im Bereich des Leiterkorbes) Mittel- und Fußwehren entfallen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40112432","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Schutzgerüste**
-§59. (1) Schutzgerüste sind Fanggerüste und Schutzdächer. Fanggerüste sind Gerüste, die Personen gegen einen tieferen Absturz sichern. Schutzdächer sind Gerüste, die Personen vor herabfallenden Gegenständen und Materialien schützen.
-(2) Fanggerüste müssen möglichst nahe unter der Absturzkante angeordnet sein, die Gerüstlagen dürfen im Regelfall nicht tiefer als 3,00 m, in Ausnahmefällen nicht tiefer als 4,00 m unter der Absturzkante liegen. Die Gerüstlagen von Fanggerüsten, die mehr als 3,00 m unter der Absturzkante liegen, müssen doppelt mit Pfosten belegt sein oder es sind gleichwertige Schutzmaßnahmen zu treffen.
+§ 59. (1) Schutzgerüste sind Fanggerüste und Schutzdächer. Fanggerüste sind Gerüste, die Personen gegen einen tieferen Absturz sichern. Schutzdächer sind Gerüste, die Personen vor herabfallenden Gegenständen und Materialien schützen.
+(2) Fanggerüste müssen möglichst nahe unter der Absturzkante angeordnet sein, die Gerüstlagen dürfen im Regelfall nicht tiefer als 3,00 m, in Ausnahmefällen nicht tiefer als 4,00 m unter der Absturzkante liegen. Es dürfen nur solche Belagsteile verwendet werden, deren Widerstandsfähigkeit unter Berücksichtigung dynamischer Belastungen nachgewiesen ist. Dies gilt nicht für Gerüstbeläge aus lose verlegten Pfosten (Abs. 3a).
 (3) Fanggerüste müssen bei einem lotrechten Abstand des Belags zur Absturzkante
 - 1. bis zu 2,00 m mindestens 1,00 m,
 - 2. bis zu 3,00 m mindestens 1,30 m,
 - 3. bis zu 4,00 m mindestens 1,50 m
 über die am weitesten auskragenden Konstruktions- oder Bauteile hinausragen.
-(4) Die Gerüstlagen der Fanggerüste müssen an der Außenseite mit einer mindestens 50 cm hohen Blende versehen sein.
+(3a) Bei Fanggerüsten mit Gerüstbelägen aus lose verlegten Pfosten (Pfostenbelag) darf der Abstand der Unterstützungen höchstens die nachstehenden, in Z 1 bis 3 angeführten Werte betragen, wobei als Fallhöhe der lotrecht gemessene Abstand von der Absturzkante zur Belagoberfläche, bei mehr als 45 ° geneigten Flächen der lotrecht gemessene Abstand vom Arbeitsplatz zur Belagoberfläche gilt. Bei Fallhöhen über 3 m ist die Verwendung von Pfostenbelägen nicht gestattet.
+- 1. Abstand der Unterstützungen bei Verwendung von mindestens 20 cm breiten Pfosten
+  - a. 1,20 m bei einlagigen Gerüstpfosten und Fallhöhe nicht mehr als 2 m
+  - b. 1,10 m bei einlagigen Gerüstpfosten und Fallhöhe nicht mehr als 3 m
+  - c. 2,00 m bei zweilagigen Gerüstpfosten und Fallhöhe nicht mehr als 2 m
+  - d. 1,70 m bei zweilagigen Gerüstpfosten und Fallhöhe nicht mehr als 3 m
+- 2. Abstand der Unterstützungen bei Verwendung von mindestens 24 cm breiten Pfosten
+  - a. 1,30 m bei einlagigen Gerüstpfosten und Fallhöhe nicht mehr als 2 m
+  - b. 1,20 m bei einlagigen Gerüstpfosten und Fallhöhe nicht mehr als 3 m
+  - c. 2,20 m bei zweilagigen Gerüstpfosten und Fallhöhe nicht mehr als 2 m
+  - d. 1,90 m bei zweilagigen Gerüstpfosten und Fallhöhe nicht mehr als 3 m
+- 3. Abstand der Unterstützungen bei Verwendung von mindestens 28 cm breiten Pfosten
+  - a. 1,40 m bei einlagigen Gerüstpfosten und Fallhöhe nicht mehr als 2 m
+  - b. 1,30 m bei einlagigen Gerüstpfosten und Fallhöhe nicht mehr als 3 m
+  - c. 2,50 m bei zweilagigen Gerüstpfosten und Fallhöhe nicht mehr als 2 m
+  - d. 2,10 m bei zweilagigen Gerüstpfosten und Fallhöhe nicht mehr als 3 m
+(4) Die Gerüstlagen der Fanggerüste müssen an das bestehende Bauwerk möglichst dicht anschließen und an der Außenseite mit einer mindestens 50 cm hohen Blende versehen sein.
 (5) Die Gerüstlagen der Fanggerüste dürfen nur betreten werden, wenn sie zusätzlich zur Blende mit Brustwehren versehen sind. Nicht mit Brustwehren versehene Gerüstlagen dürfen nur bei der Aufstellung, Änderung und Abtragung des Gerüstes oder zur Bergung von Personen betreten werden.
 (6) Werden keine anderen ausreichenden Maßnahmen zum Schutz von Personen vor herabfallenden Gegenständen und Materialien getroffen, sind in einer Höhe von höchstens 3,00 m über den Arbeitsplätzen oder Verkehrswegen Schutzdächer anzubringen.
-(7) Der Belag von Schutzdächern muß aus Pfosten bestehen und fugendicht verlegt sein oder aus gleichwertigen und dichten Belägen bestehen. Bei Schutzdächern, die in Verbindung mit Fassadengerüsten errichtet werden, genügt ein aus mindestens 2,4 cm dicken Brettern bestehender Belag, sofern diese Bretter in der Querrichtung überlappt verlegt werden.
+(7) Der Belag von Schutzdächern muss dicht und so ausgebildet sein, dass er den zu erwartenden Belastungen durch herabstürzende Materialien und Gegenstände standhält.
 (8) Der Belag von Schutzdächern muß mit mindestens 50 cm hohen Blenden versehen sein. Schutzdächer müssen mindestens 1,50 m über die Absturzkante oder, wenn das Schutzdach in Verbindung mit einem Arbeitsgerüst errichtet wird, über den äußeren Rand des Gerüstes hinausragen. Bei geneigten Schutzdächern in Verbindung mit Arbeitsgerüsten muß die Vorderkante des Schutzdaches oder die Oberkante der Blende mindestens 50 cm über dem Ansatzpunkt der Schräge am Außensteher des Arbeitsgerüstes liegen.
 
 ## § 60
@@ -774,23 +796,23 @@ beträgt.
 <!-- {"label":"§ 61","id":"NOR40112433","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Prüfung von Gerüsten**
-§61. (1) Gerüste sind nach ihrer Fertigstellung einer Überprüfung durch eine fachkundige Person des Gerüstaufstellers zu unterziehen.
+§ 61. (1) Gerüste sind nach ihrer Fertigstellung einer Überprüfung durch eine fachkundige Person des Gerüstaufstellers zu unterziehen.
 (2) Gerüste sind vor ihrer erstmaligen Benützung von einer fachkundigen Person des Gerüstbenützers auf offensichtliche Mängel zu prüfen. Solche Prüfungen sind nach jeder längeren Arbeitsunterbrechung, nach Sturm, starkem Regen, Frost oder sonstigen Schlechtwetterperioden, bei Systemgerüsten mindestens einmal monatlich, bei sonstigen Gerüsten mindestens einmal wöchentlich, auf offensichtliche Mängel durchzuführen.
 (3) Bei Hängegerüsten ist zusätzlich täglich vor Beginn der Arbeiten durch eine fachkundige Person die Aufhängekonstruktion zu überprüfen.
-(4) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
-(5) Über die Überprüfungen nach Abs.1 bis 3 sind Vormerke zu führen, wenn Absturzgefahr über mehr als 2,00 m besteht oder wenn die Gerüste über Gewässern oder Stoffen liegen, in denen man versinken kann.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 313/2002)
+(5) Über die Überprüfungen nach Abs. 1 bis 3 sind Vormerke zu führen, wenn Absturzgefahr nach § 7 Abs. 2 Z 2 oder 4 besteht.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40112434","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Benützung von Gerüsten**
-§62. (1) Gerüste dürfen erst benützt werden nach
+§ 62. (1) Gerüste dürfen erst benützt werden nach
 - 1. ihrer Fertigstellung,
-- 2. den Prüfungen gemäß §61 Abs.1 bis 3 und
+- 2. den Prüfungen gemäß § 61 Abs. 1 bis 3 und
 - 3. Beseitigung der bei diesen Prüfungen festgestellten Mängel.
 (2) Jedes Gerüst ist in gutem, gebrauchsfähigem Zustand zu erhalten. Änderungen an den Gerüsten oder das Anbringen von Hebezeugen an Gerüsten dürfen nur vom Gerüstaufsteller oder im Einvernehmen mit dem Gerüstaufsteller vorgenommen werden.
 (3) Das Abspringen oder das Abwerfen von Gegenständen auf Gerüstlagen ist verboten.
-(4) Ein unvollständig errichtetes oder nur teilweise abgetragenes Gerüst, das den Anforderungen an Gerüste nicht voll entspricht, darf nicht benützt werden.
+(4) Ein Gerüst, das den Anforderungen an Gerüste nicht voll entspricht, darf nicht benützt werden.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40034946","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
@@ -813,9 +835,9 @@ beträgt.
 <!-- {"label":"§ 64","id":"NOR40112435","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Leitergerüste**
-§64. (1) Für Leitergerüste dürfen als Steher nur Gerüstleitern aus Holz verwendet werden. Der Abstand zwischen den einzelnen Gerüstleitern darf nicht mehr als 3,00 m betragen. In Ausnahmefällen, wie bei Hauseinfahrten oder Balkonen, darf der Abstand bis zu 3,45 m betragen, wenn als Gerüstbelag Pfosten mit einer Mindestbreite von 22 cm verwendet werden. Werden auf Standleitern Verlängerungsleitern aufgesetzt, müssen diese an den Standleitern sicher aufgehängt und überdies mit diesen in sicherer Weise verbunden werden.
+§ 64. (1) Für Leitergerüste dürfen als Steher nur Gerüstleitern aus Holz verwendet werden. Der Abstand zwischen den einzelnen Gerüstleitern darf nicht mehr als 3,00 m betragen. Die Verwendung von Verlängerungsleitern ist verboten.
 (2) An Bauwerksecken, Erkern und Balkonen müssen der Gerüstbelag und die Wehren durchlaufend angeordnet werden, die Gerüstleitern sind entsprechend aufzustellen.
-(3) Leitergerüste dürfen nur so hoch errichtet werden, daß sich die oberste Gerüstlage nicht mehr als 28 m über der Aufstandsfläche befindet. Bei Vorliegen eines von einer fachkundigen Person erstellten statischen Nachweises dürfen Leitergerüste bis zu einer Höhe von 32 m errichtet werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 408/2009)
 (4) Einfach gestellte Leitergerüste sind Leitergerüste, bei denen die Gerüstleitern in einer Reihe aufgestellt sind. Bei einfach gestellten Leitergerüsten müssen die einzelnen Gerüstleitern miteinander durch einen Horizontalverband, der gleichzeitig als Brustwehr dient, und durch einen Diagonalverband verbunden sein. Der Diagonalverband muß alle oberen Enden sowohl der Stand- als auch der Verlängerungsleitern erfassen. Die Brustwehren und die Verstrebungen sind mit jeder Leiter, die sie kreuzen, durch Schrauben zu verbinden.
 (5) Bei Leitergerüsten muß, mit Ausnahme von an ausspringenden rechtwinkeligen oder nahezu rechtwinkeligen Gebäudeecken aufgestellten Leitern, jede Gerüstleiter mindestens zweimal, jedenfalls aber in jedem Stockwerk einmal mit dem Bauwerk verankert sein, wobei der lotrechte Abstand zwischen den Verankerungen 4,00 m nicht überschreiten darf. Bei Leitergerüsten bis zu höchstens 8,00 m Höhe, deren oberste Gerüstlage nicht mehr als 6,00 m über der Aufstandsfläche liegt, genügt eine Verankerung. Verankerungen müssen von Mauerkanten mindestens 25 cm entfernt sein.
 (6) Doppelt gestellte Leitergerüste sind Leitergerüste, bei denen die Gerüstleitern in zwei Reihen aufgestellt sind. Bei doppelt gestellten Leitergerüsten muß der Gerüstbelag auf Querriegeln aufgelegt sein, die auf entsprechend starken Längsriegeln ruhen. Längsriegel müssen auf ausreichend bemessenen Stahlstäben aufgelegt und an den Leiterholmen sicher befestigt sein.
@@ -831,16 +853,16 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 <!-- {"label":"§ 65","id":"NOR40112436","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Metallgerüste**
-§65. (1) Bei gekuppelten Metallrohrgerüsten müssen geeignete, entsprechend gekennzeichnete Kupplungen zur Verbindung der einzelnen Gerüstbauteile verwendet werden. Drehkupplungen dürfen nur verwendet werden, wenn Rohre nicht rechtwinkelig mit Normalkupplungen angeschlossen werden können. Beim Anschluß mehrerer Rohre in einem Knotenpunkt müssen die Kupplungen möglichst eng aneinander angeschlossen sein.
+§ 65. (1) Bei gekuppelten Metallrohrgerüsten müssen geeignete, entsprechend gekennzeichnete Kupplungen zur Verbindung der einzelnen Gerüstbauteile verwendet werden. Beim Anschluß mehrerer Rohre in einem Knotenpunkt müssen die Kupplungen möglichst eng aneinander angeschlossen sein.
 (2) Die Steher müssen unverschiebbar und lotrecht auf eine Fußplatte gestellt sein. Rohrstöße müssen versetzt angeordnet und in die Nähe der Knotenpunkte gelegt sein, sie müssen einen Stoßbolzen erhalten.
 (3) Längsriegel müssen an jedem Steher, den sie kreuzen, angeschlossen sein. Stöße der Längsriegel müssen zug- und druckfest verbunden sein. Benachbarte Stöße müssen um ein Feld versetzt sein, sie dürfen nicht senkrecht übereinander oder waagrecht nebeneinander angeordnet sein.
 (4) Jeder Steher eines mehrreihigen, freistehend nicht standsicheren Metallgerüstes muß verankert sein. Die erste Verankerung darf nicht höher als 8,00 m, bei Randstehern nicht höher als 4,00 m über der Aufstandsfläche des Gerüstes liegen, sofern dies nach den örtlichen Verhältnissen möglich ist. Der lotrechte Abstand der Verankerungen darf bei Mittelstehern nicht mehr als 8,00 m, bei Randstehern nicht mehr als 4,00 m betragen, wobei die Verankerungen versetzt anzuordnen sind. Die oberste Verankerung darf bei Mittelstehern nicht mehr als 4,00 m, bei Randstehern nicht mehr als 2,00 m unter der obersten Gerüstlage angeordnet sein.
-(5) Bei nichtverankerten Gerüsten ist die Sicherheit gegen Kippen durch eine fachkundige Person nachzuweisen. Der Nachweis der Kippsicherheit ist nicht erforderlich, wenn
-- 1. Stahlrohrgerüstmaterial und Pfostenbelag oder andere, mindestens gleichschwere Materialien zur Verwendung gelangen,
-- 2. der Abstand der Aufstandsfläche zur obersten Gerüstlage nicht mehr als 6,00 m beträgt,
-- 3. die kleinste Aufstandsbreite bei Aufstellung des Gerüsts im Freien mindestens 2,00 m, bei Aufstellung in geschlossenen Räumen mindestens 1,50 m beträgt.
+(5) Bei nicht verankerten Gerüsten ist die Sicherheit gegen Kippen durch eine fachkundige Person nachzuweisen, sofern nicht entsprechende Herstellerangaben über die Kippsicherheit vorliegen. Der Nachweis der Kippsicherheit ist nicht erforderlich, wenn
+- 1. Stahlrohrgerüstmaterial und Pfostenbelag oder andere, in Bezug auf das spezifische Gewicht vergleichbare, Materialien zur Verwendung gelangen und
+- 2. der Abstand der Aufstandsfläche zur obersten Gerüstlage nicht mehr als 6,00 m beträgt und
+- 3. die kleinste Aufstandsbreite bei Aufstellung des Gerüsts im Freien mindestens 4,00 m, bei Aufstellung in geschlossenen Räumen mindestens 2,00 m beträgt.
 (6) Gerüstkonstruktionen aus vorgefertigten Elementen müssen fest miteinander verbunden sein, Steckverbindungen müssen zusätzlich gegen unbeabsichtigtes Lösen gesichert sein.
-(7) Bei einreihigen Metallrohrgerüsten, bei denen die den Gerüstbelag tragenden waagrechten Rohre nicht auf dem Bauwerk aufliegen, muß von einer in §56 Abs.2 genannten Person eine statische Berechnung des Gerüstes sowie eine darauf beruhende Aufstellanleitung erstellt werden. Das Gerüst muß gemäß dieser Aufstellanleitung errichtet sein.
+(7) Bei einreihigen Metallrohrgerüsten, bei denen die den Gerüstbelag tragenden waagrechten Rohre nicht auf dem Bauwerk aufliegen, muß von einer in § 56 Abs. 2 genannten Person eine statische Berechnung des Gerüstes sowie eine darauf beruhende Aufstellanleitung erstellt werden. Das Gerüst muß gemäß dieser Aufstellanleitung errichtet sein.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12108496","since":"1995-01-01"} -->
@@ -857,9 +879,9 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 <!-- {"label":"§ 67","id":"NOR40112437","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Bockgerüste**
-§67. (1) Gerüste aus abgebundenen Holzböcken dürfen nicht höher als 1,00 m sein, Gerüste aus Böcken mit zwei Metallbeinen und einem hölzernen Querträger dürfen eine Höhe von 2,00 m nicht überschreiten. Bei Gerüsten aus Metallböcken darf der Gerüstbelag höchstens 2,80 m über der Aufstandsfläche liegen.
+§ 67. (1) Gerüste aus abgebundenen Holzböcken dürfen nicht höher als 1,00 m sein, Gerüste aus Böcken mit zwei Metallbeinen und einem hölzernen Querträger dürfen eine Höhe von 2,00 m nicht überschreiten. Bei Gerüsten aus Metallböcken darf der Gerüstbelag höchstens 2,80 m über der Aufstandsfläche liegen.
 (2) Ausziehbare Böcke sind nur in Metallausführung zulässig, für das Feststellen des ausziehbaren Teils ist ein ausreichend starker Steckbolzen zu verwenden, der mit dem Bock unverlierbar verbunden sein muß.
-(3) Der Abstand der Böcke voneinander darf 3,00 m, bei ausgezogenen Böcken 2,00 m nicht überschreiten.
+(3) Der Abstand der Böcke voneinander darf 2,00 m nicht überschreiten.
 (4) Bockgerüste von mehr als 2,00 m Höhe müssen eine ausreichende Längs- und Querverstrebung haben. Bei höhenverstellbaren Metallböcken muß der ausgezogene Teil von der Längsverstrebung erfaßt sein. Eine Längsverstrebung ist nicht erforderlich, wenn die Standsicherheit des Bockgerüstes auf andere Weise gewährleistet ist.
 
 ## § 68
@@ -924,8 +946,8 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 <!-- {"label":"§ 73","id":"NOR40112438","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Behelfsgerüste**
-§73. (1) Behelfsgerüste sind Gerüste, bei denen als Steher Stehleitern verwendet werden.
-(2) Abweichend von §§57 Abs.2 und 3 und 58 Abs.2 darf als Gerüstbelag nur ein Pfosten verwendet werden, der mindestens 25 cm breit ist. Der Gerüstbelag darf nicht höher als 2,00 m über der Aufstandsfläche und nicht höher als auf der dritten Leitersprosse von oben liegen. Für die als Steher eingesetzten Stehleitern gilt §77 Abs.1.
+§ 73. (1) Behelfsgerüste sind Gerüste, bei denen als Steher Stehleitern verwendet werden.
+(2) Abweichend von §§ 57 Abs. 2 und 3 und 58 Abs. 2 darf als Gerüstbelag nur ein Pfosten verwendet werden, der mindestens 25 cm breit ist. Der Gerüstbelag darf nicht höher als 2,00 m über der Aufstandsfläche und nicht höher als auf der dritten Leitersprosse von oben liegen. Für die als Steher eingesetzten Stehleitern gilt § 37 Abs. 1 AMVO.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40193922","since":"2000-07-01"} -->
@@ -1019,21 +1041,20 @@ Gerüsthöhen bis 8,00 m, 1 : 1 bei Gerüsthöhen bis 12,00 m,
 **11. ABSCHNITT**
 **Arbeiten auf Dächern**
 **Allgemeines**
-§87. (1) Bei Arbeiten auf Dächern bis zu einer Absturzhöhe von 3,00 m dürfen Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen abweichend von §7 entfallen, wenn die Arbeiten bei günstigen Witterungsverhältnissen sowie von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen, ausgenommen bei Arbeiten am Dachsaum und bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad. §7 Abs.2 Z1 bleibt unberührt.
-(2) Bei Arbeiten auf Dächern mit einer Neigung bis zu 20 Grad und einer Absturzhöhe von mehr als 3,00 m müssen Absturzsicherungen oder Schutzeinrichtungen gemäß §§7 bis 10 vorhanden sein.
-(3) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 20 Grad und einer Absturzhöhe von mehr als 3,00 müssen geeignete Schutzeinrichtungen vorhanden sein, die den Absturz von Menschen, Materialien und Geräten in sicherer Weise verhindern. Bei besonderen Gegebenheiten, wie auf glatter, nasser oder vereister Dachhaut, die ein Ausgleiten begünstigen, müssen auch bei geringerer Neigung solche Schutzeinrichtungen vorhanden sein. Geeignete Schutzeinrichtungen sind Dachschutzblenden und Dachfanggerüste (§88).
+§ 87. (1) Bei Arbeiten auf Dächern bis zu einer Absturzhöhe von 3,00 m dürfen Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen abweichend von § 7 entfallen, wenn die Arbeiten bei günstigen Witterungsverhältnissen sowie von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen, ausgenommen bei Arbeiten am Dachsaum und bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad. § 7 Abs. 2 Z 1 bleibt unberührt.
+(2) Bei Arbeiten auf Dächern mit einer Neigung bis zu 20 Grad und einer Absturzhöhe von mehr als 3,00 m müssen Absturzsicherungen oder Schutzeinrichtungen gemäß §§ 7 bis 10 vorhanden sein.
+(3) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 20° und einer Absturzhöhe von mehr als 3,00 m müssen geeignete Schutzeinrichtungen vorhanden sein, die den Absturz von Menschen, Materialien und Geräten in sicherer Weise verhindern, wie insbesondere Dachfanggerüste (§ 88). Bei besonderen Gegebenheiten, wie auf glatter, nasser oder vereister Dachhaut, die ein Ausgleiten begünstigen, müssen auch bei geringerer Neigung solche Schutzeinrichtungen vorhanden sein. Wenn Arbeiten auf Dächern gleichzeitig oder aufeinanderfolgend sowohl an der Dachfläche als auch an der Traufe durchgeführt werden, müssen solche Schutzeinrichtungen verwendet werden, die sowohl für die Arbeiten an der Dachfläche als auch für die Arbeiten an der Traufe wirksam sind.
 (4) Die Absturzhöhe wird lotrecht gemessen bei:
 - 1. Dachneigungen bis einschließlich 45 Grad von der Traufenkante bis
 zur Auftrefffläche (Anm.: richtig: Auftreffläche),
 - 2. Dachneigungen von mehr als 45 Grad vom Arbeitsplatz auf dem Dach bis
 zur Auftreffläche.
-(5) Das Anbringen von Schutzeinrichtungen nach Abs.2 und 3 darf nur entfallen bei
-- 1. geringfügigen Arbeiten, wie Reparatur- oder Anstricharbeiten, die nicht länger als einen Tag dauern,
-- 2. Arbeiten am Dachsaum oder im Giebelbereich.
-In diesen Fällen müssen die Arbeitnehmer mittels Sicherheitsgeschirr angeseilt sein.
-(6) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad müssen die Arbeitnehmer zusätzlich zu den nach Abs.3 erforderlichen Schutzeinrichtungen angeseilt sein.
-(7) Bei Arbeiten, die von Dachdeckerfahrstühlen (fahrbaren Arbeitssitzen) aus durchgeführt werden, müssen keine Schutzeinrichtungen nach Abs.3 vorhanden sein.
-(8) Arbeiten auf Dächern, bei denen die Arbeitnehmer einer besonderen Gefährdung ausgesetzt sind, dürfen von einem Arbeitnehmer allein nicht ausgeführt werden. Es muß zumindest ein zweiter Arbeitnehmer zur Überwachung und Sicherung eingesetzt sein. Die Arbeiten müssen von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. Dies gilt insbesondere für Arbeiten nach Abs.5 und 7 sowie für Arbeiten auf Dächern mit einer Neigung von mehr als 60 Grad.
+(5) In folgenden Fällen darf bei Arbeiten auf Dächern das Anbringen von Schutzeinrichtungen nach Abs. 2 und 3 entfallen, sofern die Arbeitnehmer mittels Sicherheitsgeschirr angeseilt sind:
+- 1. bei geringfügigen Arbeiten, wie Reparatur oder Anstricharbeiten, die nicht länger als einen Tag dauern, oder
+- 2. bei Arbeiten am Dachsaum, wenn nicht gleichzeitig oder aufeinanderfolgend auch an der Dachfläche Arbeiten durchgeführt werden, sowie bei Arbeiten im Giebelbereich.
+(6) Bei Arbeiten auf Dächern mit einer Neigung von mehr als 45 Grad müssen die Arbeitnehmer zusätzlich zu den nach Abs. 3 erforderlichen Schutzeinrichtungen angeseilt sein.
+(7) Bei Arbeiten, die von Dachdeckerfahrstühlen (fahrbaren Arbeitssitzen) aus durchgeführt werden, müssen keine Schutzeinrichtungen nach Abs. 3 vorhanden sein.
+(8) Arbeiten auf Dächern, bei denen die Arbeitnehmer einer besonderen Gefährdung ausgesetzt sind, dürfen von einem Arbeitnehmer allein nicht ausgeführt werden. Es muß zumindest ein zweiter Arbeitnehmer zur Überwachung und Sicherung eingesetzt sein. Die Arbeiten müssen von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. Dies gilt insbesondere für Arbeiten nach Abs. 5 und 7 sowie für Arbeiten auf Dächern mit einer Neigung von mehr als 60 Grad.
 (9) Es ist sicherzustellen, daß Arbeitnehmer durch herabfallende Materialien, Werkzeuge u. dgl. nicht gefährdet werden können.
 
 ## § 88
@@ -1146,18 +1167,18 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 **Bewetterung**
 § 96. (1) Bei Untertagebauarbeiten ist für eine ausreichende, gleichmäßige und möglichst zugfreie Belüftung (Bewetterung) der Arbeitsplätze und Verkehrswege zu sorgen. Die Bewetterung ist als ausreichend anzusehen, wenn
 - 1. ein Volumenanteil des Sauerstoffes in der Atemluft von mehr als 19% vorhanden ist,
-- 2. eine gefährliche oder in anderer Weise für die Gesundheit nachteilige Konzentration gesundheitsgefährdender Stoffe, wie Kohlenmonoxid, Stickoxid, Schwefeldioxid oder lungengängiger Quarz- oder Silikatstaub, im Sinne des § 21 Abs. 3 vermieden wird,
+- 2. eine gefährliche oder in anderer Weise für die Gesundheit nachteilige Konzentration gesundheitsgefährdender Stoffe, wie Kohlenmonoxid, Stickoxid, Schwefeldioxid oder lungengängiger Quarz- oder Silikatstaub, im Sinne des § 21 Abs. 3 vermieden wird und
 - 3. (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 - 4. die in Brusthöhe gemessene Luftgeschwindigkeit mindestens 0,20 m/s beträgt.
 (2) Bei der Bemessung der Bewetterung nach Abs. 1 ist zusätzlich zu berücksichtigen, daß für jeden in Untertagebauten beschäftigten Arbeitnehmer eine Frischluftmenge von mindestens 2 m3/min und für jeden eingesetzten Verbrennungsmotor mindestens 4 m3/min pro kW Nennleistung zugeführt werden muß.
 (3) Die Behörde kann geringere Frischluftmengen als die in Abs. 2 genannten zulassen, wenn entsprechend einem von einer fachkundigen Person erstellten Nachweis sichergestellt ist, daß durch geeignete Maßnahmen, wie die Verwendung von schadstoffarmen Motoren und Sprengstoffen, dem zusätzlichen Einbau von Ventilatoren und Auslässen in den Luttenleitungen, sowie einem koordinierten Geräteeinsatz, die in Abs. 1 Z 1 und 2 angeführten Werte jederzeit eingehalten werden.
 (4) Luttenleitungen müssen möglichst nahe bis vor Ort herangeführt und nach Erfordernis, mindestens jedoch wöchentlich, auf Dichtheit geprüft werden.
-(5) Die Einhaltung der in den Abs. 1 Z 1 und 2 angeführten Werte, insbesondere für Sauerstoff, Kohlenmonoxid, Stickstoffdioxid, ist durch Messungen zu kontrollieren, die mindestens einmal täglich, bei Sprengvortrieb jedenfalls nach jedem Abschlag, durchzuführen sind. Die Einhaltung des im Abs. 1 Z 4 angeführten Wertes ist durch Messungen zu kontrollieren, die mindestens einmal wöchentlich durchzuführen sind. Die Einhaltung des in Abs. 1 Z 2 angeführten Wertes für Staub ist
+(5) Die Einhaltung der in den Abs. 1 Z 1 und 2 angeführten Werte, insbesondere für Sauerstoff, Kohlenmonoxid und Stickstoffdioxid, ist durch Messungen zu kontrollieren, die mindestens einmal täglich, bei Sprengvortrieb jedenfalls nach jedem Abschlag, durchzuführen sind. Die Einhaltung des im Abs. 1 Z 4 angeführten Wertes ist durch Messungen zu kontrollieren, die mindestens einmal wöchentlich durchzuführen sind. Die Einhaltung des in Abs. 1 Z 2 angeführten Wertes für Staub ist
 - 1. durch eine Erstmessung, die nach erfolgter Lüftungsinstallation, längstens aber bei einer Vortriebslänge des Tunnels oder Stollens von 70 m durchzuführen ist, und
 - 2. durch weitere Messungen, die in Abhängigkeit von den geologischen Verhältnissen und der vorangegangenen Messung, im Regelfall alle 2 Monate durchzuführen sind, zu kontrollieren. Über diese Messungen sind Aufzeichnungen zu führen.
 (6) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 (7) (Anm.: aufgehoben durch BGBl. II Nr. 358/2004)
-(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
+(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
 (9) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 97
@@ -1180,11 +1201,9 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 <!-- {"label":"§ 98","id":"NOR40112441","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Betriebsmittel**
-§98. (1) Geräte und Fahrzeuge, die unter Tage eingesetzt werden, dürfen nicht mit Benzin oder Flüssiggas betrieben werden. Der Einsatz von Dieselmotoren ist auf das unbedingt notwendige Ausmaß einzuschränken. Bei Einsatz von dieselbetriebenen Fahrzeugen und Geräten dürfen nur schadstoffarme Dieselmotoren (Zweistufenverbrennung) in Verbindung mit Katalysatoren und Rußfiltern eingesetzt werden. Über das Vorliegen der Voraussetzungen nach dem dritten Satz ist ein Nachweis zu führen.
-(2) Der gleichzeitige Einsatz von Geräten und Fahrzeugen nach Abs.1 ist auf das arbeitstechnisch notwendige Ausmaß zu beschränken.
-(3) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
-(4) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
-(5) (Anm.: aufgehoben durch BGBl.II Nr.313/2002)
+§ 98. (1) Geräte und Fahrzeuge, die unter Tage eingesetzt werden, dürfen nicht mit Benzin oder Flüssiggas betrieben werden. Der Einsatz von Dieselmotoren ist auf das unbedingt notwendige Ausmaß einzuschränken. Bei Einsatz von dieselbetriebenen Fahrzeugen und Geräten dürfen entsprechend dem Stand der Technik nur schadstoffarme Dieselmotoren mit Partikelreduktionssystemen eingesetzt werden. Über das Vorliegen der Voraussetzungen nach dem dritten Satz ist ein Nachweis zu führen.
+(2) Der gleichzeitige Einsatz von Geräten und Fahrzeugen nach Abs. 1 ist auf das arbeitstechnisch notwendige Ausmaß zu beschränken.
+(Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. II Nr. 313/2002)
 (6) Mechanische Vortriebsgeräte, wie Fräsen und Aufbruchgeräte, weiters Förderanlagen, wie Schachtbefahrungsanlagen und Schrägaufzüge sowie sonstige Geräte und Anlagen, auf denen Arbeitnehmer transportiert werden oder von denen aus Arbeiten ausgeführt werden, sind täglich vor Betriebsaufnahme von einer fachkundigen Person auf ihren betriebssicheren Zustand zu prüfen. Diese Anlagen dürfen erst nach der Behebung eventuell festgestellter Mängel in Betrieb genommen werden.
 (7) Motorisch betriebene Betriebsmittel, bei deren Wartung und Reinigung im Falle eines unbeabsichtigten Einschaltens eine Gefahr für Arbeitnehmer auftreten kann, wie Förderbänder, Mischmaschinen, Betonnachmischer und Fräsen, müssen gegen unbeabsichtigtes Einschalten durch geeignete Einrichtungen, wie Schlüsselschalter, gesichert sein.
 (8) Der beim Arbeiten mit Vortriebsmaschinen entstehende Staub ist durch geeignete Anlagen abzusaugen, sofern nicht Spritzdüsen im Bereich des Bohr- oder Schneidkopfes ein ausreichendes Niederschlagen des Staubes gewährleisten.
@@ -1253,13 +1272,13 @@ vorhanden sind.
 <!-- {"label":"§ 104","id":"NOR40112442","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Förderung in Schächten**
-§104. (1) In Schächten, die mittels fahrbarer Aufbruchbühne von unten nach oben vorgetrieben werden, muß die Aufbruchbühne während des Transportes von Personen und, soweit dies technisch möglich ist, auch während der Vortriebsarbeit mit einem Schutzdach ausgestattet sein. Zwischen Aufbruchfuß und Aufbruchkopf muß eine in jeder Richtung funktionsfähige Sprechverbindung vorhanden sein. Das Begehen dieser Schächte ist verboten. Ein Hinweis auf dieses Verbot ist beim Mundloch anzuschlagen.
+§ 104. (1) In Schächten, die mittels fahrbarer Aufbruchbühne von unten nach oben vorgetrieben werden, muß die Aufbruchbühne während des Transportes von Personen und, soweit dies technisch möglich ist, auch während der Vortriebsarbeit mit einem Schutzdach ausgestattet sein. Zwischen Aufbruchfuß und Aufbruchkopf muß eine in jeder Richtung funktionsfähige Sprechverbindung vorhanden sein. Das Begehen dieser Schächte ist verboten. Ein Hinweis auf dieses Verbot ist beim Mundloch anzuschlagen.
 (2) Bei Förderanlagen mit Fahrgeschwindigkeiten von mehr als 0,50 m/s dürfen in Schächten nur Fördergefäße mit geeigneten Führungen verwendet werden. Fördergefäße dürfen nur bis zu 10 cm unter ihrem Rand mit Aushubmaterial gefüllt werden.
 (3) Fördergefäße in Schächten dürfen für die Personenbeförderung verwendet werden, wenn sie mit seitlich bis über die Schulterhöhe geschützten Sitzplätzen mit Dächern ausgerüstet sind.
-(4) In engen Schächten, in denen es in Anbetracht des geringen Querschnitts nicht möglich ist, Leitern anzubringen, darf abweichend von Abs.3 ein Arbeitnehmer in einem leeren Fördergefäß mitfahren, wobei der Arbeitnehmer in geeigneter Weise zu sichern ist.
+(4) In engen Schächten, in denen es in Anbetracht des geringen Querschnitts nicht möglich ist, Leitern anzubringen, darf abweichend von Abs. 3 ein Arbeitnehmer in einem leeren Fördergefäß mitfahren, wobei der Arbeitnehmer in geeigneter Weise zu sichern ist.
 (5) Während der Förderung im Schacht darf sich unmittelbar unterhalb des Bereiches des Fördergerätes kein Arbeitnehmer aufhalten, sofern er nicht durch ein Schutzdach geschützt ist. Arbeiten zur Sicherung der Schachtwände und an den Förderanlagen dürfen erst vorgenommen werden, nachdem der Maschinenführer verständigt und die Last sowie die Förderanlage abgestellt und fixiert ist.
 (6) Besteht die Möglichkeit, daß sich das Fördergut oder die Last verhängen, müssen motorkraftbetriebene Winden mit Überlastsicherungen und Einrichtungen gegen Schlaffseilbildung ausgerüstet sein.
-(7) Förderanlagen, die für die Personenbeförderung verwendet werden, müssen zusätzlich zu den Prüfungen gemäß §98 Abs.3 Sicht- und Funktionsprüfungen durch eine fachkundige Person unterzogen werden. Für diese Prüfungen ist von einer in §7 Abs.3 AM-VO genannten Person ein Zeitplan festzulegen.
+(7) Förderanlagen, die für die Personenbeförderung verwendet werden, müssen zusätzlich zu den nach der Arbeitsmittelverordnung (AM-VO) erforderlichen Prüfungen Sicht- und Funktionsprüfungen durch eine fachkundige Person unterzogen werden. Für diese Prüfungen ist von einer in § 7 Abs. 3 AM-VO genannten Person ein Zeitplan festzulegen.
 (8) Förderanlagen, die für die Personenbeförderung verwendet werden, müssen bei Fahrgeschwindigkeiten von mehr als 0,50 m/s mit einer vom Standort des Maschinenführers aus gut sichtbaren Teufenanzeige sowie mit einem laut tönendem Warngerät ausgerüstet sein. Förderanlagen, die mit mehr als 1,50 m/s betrieben werden, müssen ferner mit einem Geschwindigkeitsmesser ausgestattet sein, auf dem die zulässigen Höchstgeschwindigkeiten bei Personentransport (Seilfahrt) und Materialtransport deutlich gekennzeichnet sind.
 
 ## § 105
@@ -1560,9 +1579,9 @@ vier Versandbehälter bis zu je 15 kg oder zwei Versandbehälter bis zu je 33 kg
 <!-- {"label":"§ 131","id":"NOR40112443","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Brandschutz bei Verwendung von Flüssiggas**
-§131. (1) Bedienungspersonen von Flüssiggasanlagen müssen über allfällige Brandgefahren und über die im Brandfalle zu ergreifenden Maßnahmen unterwiesen sein.
+§ 131. (1) Bedienungspersonen von Flüssiggasanlagen müssen über allfällige Brandgefahren und über die im Brandfalle zu ergreifenden Maßnahmen unterwiesen sein.
 (2) Geräte, in denen Flüssiggas verbrannt wird, dürfen nur auf Unterlagen aufgestellt werden, von denen aus eine Brandübertragung auf die Umgebung nicht möglich ist.
-(3) Für jeden Arbeitsplatz, an dem Flüssiggas verwendet wird, müssen Fluchtwege festgelegt sein und den Beschäftigten bekanntgegeben werden. Erforderlichenfalls müssen Fluchtwege gekennzeichnet sein.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 408/2009)
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40045003","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
@@ -1814,15 +1833,15 @@ nicht gefährdet werden.
 <!-- {"label":"§ 162","id":"NOR40112444","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
 
 **Übergangsbestimmungen**
-§ 162. (1) §§ 4 Abs. 2 und 5 Abs. 6 treten erst mit Inkrafttreten einer entsprechenden Verordnung über den Nachweis der Fachkenntnisse für Aufsichtspersonen und Fahrer von schweren Baumaschinen in Kraft.
+§ 162. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 256/2009)
 (2) Baustellenwagen, Container und andere Raumzellen, die bei Inkrafttreten dieser Verordnung bereits in Verwendung stehen, dürfen weiter verwendet werden, auch wenn sie § 34 Abs. 6 letzter Satz, § 36 Abs. 2 letzter Satz und § 36 Abs. 3 erster Satz, § 39 Abs. 04 dritter Satz und § 40 Abs. 2 zweiter und dritter Satz nicht entsprechen.
-(3) Bis 1. Jänner 2000 dürfen Stahlstützen, die bei Inkrafttreten dieser Verordnung bereits in Verwendung stehen, weiter verwendet werden, auch wenn sie § 83 Abs. 4 erster und zweiter Satz nicht entsprechen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 408/2009)
 (4) § 92 Abs. 4 erster Satz gilt nicht für Reinigungsarbeiten in Schornsteinen, die bei Inkrafttreten dieser Verordnung bereits errichtet sind.
-(5) Bis 1. Jänner 2000 dürfen Betriebsmittel, die bei Inkrafttreten dieser Verordnung bereits in Verwendung stehen, weiter verwendet werden, auch wenn sie § 98 Abs. 1 dritter Satz nicht entsprechen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 408/2009)
 (6) Vor Inkrafttreten dieser Verordnung in Verwendung befindliche Systemgerüste, bei denen Brust- und Mittelwehren abweichend von § 8 Abs. 2 letzter Satz einen lichten Abstand von höchstens 50 cm aufweisen, dürfen weiterverwendet werden.
-(7) Bis zum 1. Jänner 2000 dürfen verschließbare Abortzellen, die bei Inkrafttreten dieser Verordnung bereits in Verwendung stehen, weiter verwendet werden, auch wenn sie keine Wasserspülung oder eine gleichwertige Ausstattung gemäß § 35 Abs. 1 aufweisen.
-(8) Bis 1. Jänner 1998 dürfen abgebundene Holzböcke bis zu einer Höhe von 1,50 m, die bei Inkrafttreten dieser Verordnung bereits in Verwendung stehen, weiterverwendet werden, auch wenn sie § 67 Abs. 1 nicht entsprechen.
-(9) Bis 1. Jänner 1998 dürfen Anlegeleitern, die bei Inkrafttreten dieser Verordnung bereits in Verwendung stehen, bis zu einer maximalen Absturzhöhe von 7,00 m weiterverwendet werden, auch wenn sie § 76 Abs. 5 nicht entsprechen.
+(Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 408/2009)
+(10) Abweichend von § 8 Abs. 2b dürfen Fußwehren von Systemgerüsten, die vor dem 1.1.2010 in Verkehr gebracht wurden, weiterverwendet werden, wenn ihre Oberkante mindestens 12 cm hoch über der Standfläche liegt.
+(11) Die §§ 8 Abs. 2 bis 2c, 57, 58 Abs. 2a, 59 Abs. 2 und 3a, 64 und 87 Abs. 3 und 5, in der Fassung der Verordnung BGBl. II Nr. 408/2009, sind nur für Baustellen anwendbar, deren Beginn nach dem 1.1.2010 liegt.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12108593","since":"1995-01-01"} -->
