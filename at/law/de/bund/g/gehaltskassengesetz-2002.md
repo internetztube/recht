@@ -117,14 +117,14 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
 (6) Die Gehaltskassenumlage ist auch für jene Zeiten zu entrichten, während derer dem Dienstnehmer gemäß den Bestimmungen des Angestelltengesetzes, BGBl. Nr. 292/1921, eine Abfertigung gebührt und diese nach den Bestimmungen des § 33 Abs. 2 dieses Bundesgesetzes durch die Gehaltskasse auszuzahlen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40026024","since":"2002-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40113166","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Riskenausgleich**
-§10. (1) Die Nachkommen in gerader Linie und die Ehegatten eines Mitgliedes der Gehaltskasse in der Abteilung der Dienstgeber, die in dessen Apotheke als Aspirant oder Apotheker im Dienst stehen, können auf die Dauer dieses Dienstes auf die Besoldung durch die Gehaltskasse verzichten. Die Verzichtserklärung ist schriftlich aus Anlass der erstmaligen Anmeldung eines solchen Dienstes bei der Gehaltskasse abzugeben; sie ist unwiderruflich.
+§ 10. (1) Die Nachkommen in gerader Linie und die Ehegatten oder eingetragenen Partner eines Mitgliedes der Gehaltskasse in der Abteilung der Dienstgeber, die in dessen Apotheke als Aspirant oder Apotheker im Dienst stehen, können auf die Dauer dieses Dienstes auf die Besoldung durch die Gehaltskasse verzichten. Die Verzichtserklärung ist schriftlich aus Anlass der erstmaligen Anmeldung eines solchen Dienstes bei der Gehaltskasse abzugeben; sie ist unwiderruflich.
 (2) Die Vorfahren in gerader Linie eines Mitgliedes der Gehaltskasse in der Abteilung der Dienstgeber, die in dessen Apotheke als Aspirant oder Apotheker im Dienst stehen, werden für die Dauer dieses Dienstes durch die Gehaltskasse nicht besoldet.
-(3) Für jeden Aspirant oder Apotheker, der gemäß Abs.1 auf die Besoldung durch die Gehaltskasse verzichtet hat sowie für jeden der im Abs.2 angeführten Vorfahren hat das der Gehaltskasse in der Abteilung der Dienstgeber angehörende Mitglied statt der Gehaltskassenumlage monatlich einen Riskenausgleichsbeitrag zu entrichten.
-(4) Die Zahlung des Riskenausgleichsbeitrages für die in den Abs.1 und 2 genannten Personen entfällt, wenn die monatlichen Gehaltsbezüge, die ihnen bei Besoldung durch die Gehaltskasse nach diesem Bundesgesetz gebühren würden, die Höhe der Gehaltskassenumlage für einen Apotheker erreichen oder überschreiten.
-(5) Der Riskenausgleichsbeitrag beträgt für einen Apotheker 3vH der Umlage für einen Apotheker und für einen Aspiranten 3vH der Umlage für einen Aspiranten.
+(3) Für jeden Aspirant oder Apotheker, der gemäß Abs. 1 auf die Besoldung durch die Gehaltskasse verzichtet hat sowie für jeden der im Abs. 2 angeführten Vorfahren hat das der Gehaltskasse in der Abteilung der Dienstgeber angehörende Mitglied statt der Gehaltskassenumlage monatlich einen Riskenausgleichsbeitrag zu entrichten.
+(4) Die Zahlung des Riskenausgleichsbeitrages für die in den Abs. 1 und 2 genannten Personen entfällt, wenn die monatlichen Gehaltsbezüge, die ihnen bei Besoldung durch die Gehaltskasse nach diesem Bundesgesetz gebühren würden, die Höhe der Gehaltskassenumlage für einen Apotheker erreichen oder überschreiten.
+(5) Der Riskenausgleichsbeitrag beträgt für einen Apotheker 3 vH der Umlage für einen Apotheker und für einen Aspiranten 3 vH der Umlage für einen Aspiranten.
 (6) Die Gehaltskasse hat die Riskenausgleichsbeiträge bei jeder Änderung der Gehaltskassenumlagen neu zu berechnen und nach den Bestimmungen dieses Bundesgesetzes kundzumachen.
 
 ## § 11
@@ -282,13 +282,13 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Für jedes erheblich behinderte Kind im Sinne von § 8 Abs. 5 des Familienlastenausgleichsgesetzes 1967 gebührt die Kinderzulage in doppelter Höhe.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40026042","since":"2002-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40113167","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Haushaltszulage**
-§28. (1) Die Haushaltszulage gebührt
-- 1. verheirateten, von der Gehaltskasse besoldeten Dienstnehmern,
+§ 28. (1) Die Haushaltszulage gebührt
+- 1. von der Gehaltskasse besoldeten Dienstnehmern, die verheiratet sind oder eine eingetragene Partnerschaft führen,
 - 2. nicht verheirateten, von der Gehaltskasse besoldeten Dienstnehmern, deren Haushalt ein Kind angehört, für das die Kinderzulage gebührt, und
-- 3. von der Gehaltskasse besoldeten Dienstnehmern, deren Ehe geschieden, aufgehoben oder für nichtig erklärt worden ist, wenn sie verpflichtet sind, für den Unterhalt ihres früheren Ehegatten aufzukommen oder mit einem Betrag beizutragen, der höher als die Haushaltszulage ist.
+- 3. von der Gehaltskasse besoldeten Dienstnehmern, deren Ehe geschieden, aufgehoben oder für nichtig erklärt worden ist oder deren eingetragene Partnerschaft aufgelöst oder für nichtig erklärt worden ist, wenn sie verpflichtet sind, für den Unterhalt ihres früheren Ehegatten oder eingetragenen Partners aufzukommen oder mit einem Beitrag beizutragen, der höher als die Haushaltszulage ist.
 (2) Für einen Dienstnehmer gebührt die Haushaltszulage nur einmal.
 
 ## § 29
@@ -325,14 +325,14 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (4) Die Übertragung von Altabfertigungsanwartschaften gemäß § 47 Abs. 1 und 3 BMVG aus zum 31. Dezember 2002 bestehenden Dienstverhältnissen bedarf einer schriftlichen Vereinbarung zwischen Dienstgeber und Dienstnehmer. Den Überweisungsbetrag hat ausschließlich der Dienstgeber zu leisten. Bezüglich der Altabfertigungsanwartschaften erfolgt im Falle einer Übertragung an eine Mitarbeitervorsorgekasse (MV-Kasse) gemäß § 47 Abs. 3 BMVG keinerlei Abwicklung über die Gehaltskasse.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40026048","since":"2002-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40113168","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Todfallsbeitrag**
-§34. (1) Stirbt ein Dienstnehmer während des Bestandes eines Dienstverhältnisses, auf Grund dessen er durch die Gehaltskasse besoldet wird, oder innerhalb von zwei Wochen nach Beendigung eines solchen Dienstverhältnisses, so gebührt ein Todfallsbeitrag in der Höhe der dreifachen Monatsbezüge, die dem zuletzt gemeldeten Dienstausmaß entsprechen.
-(2) Auf den Todfallsbeitrag hat zunächst der überlebende Eheteil Anspruch, der mit dem Verstorbenen bis zum Ableben in Ehegemeinschaft gelebt hat.
-(3) Wenn kein anspruchsberechtigter Eheteil vorhanden ist, gebührt der Todfallsbeitrag den in der Obsorge des Verstorbenen gestandenen Nachkommen.
+§ 34. (1) Stirbt ein Dienstnehmer während des Bestandes eines Dienstverhältnisses, auf Grund dessen er durch die Gehaltskasse besoldet wird, oder innerhalb von zwei Wochen nach Beendigung eines solchen Dienstverhältnisses, so gebührt ein Todfallsbeitrag in der Höhe der dreifachen Monatsbezüge, die dem zuletzt gemeldeten Dienstausmaß entsprechen.
+(2) Auf den Todfallsbeitrag hat zunächst der überlebende Eheteil oder eingetragene Partner Anspruch, der mit dem Verstorbenen bis zum Ableben in Ehegemeinschaft oder eingetragener Partnerschaft gelebt hat.
+(3) Wenn kein anspruchsberechtigter Eheteil oder eingetragener Partner vorhanden ist, gebührt der Todfallsbeitrag den in der Obsorge des Verstorbenen gestandenen Nachkommen.
 (4) Sind auch solche Nachkommen nicht vorhanden, so ist der Todfallsbeitrag oder ein Teil davon jenen physischen Personen, die die Kosten des Begräbnisses aus eigenen Mitteln bestritten haben, zu gewähren.
-(5) Ein Todfallsbeitrag gemäß Abs.1 gebührt nicht, wenn der Dienstnehmer im Zeitpunkt seines Ablebens einen Pensionszuschuss aus dem Wohlfahrts- und Unterstützungsfonds der Gehaltskasse bezog.
+(5) Ein Todfallsbeitrag gemäß Abs. 1 gebührt nicht, wenn der Dienstnehmer im Zeitpunkt seines Ablebens einen Pensionszuschuss aus dem Wohlfahrts- und Unterstützungsfonds der Gehaltskasse bezog.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40026049","since":"2002-01-01"} -->
@@ -342,16 +342,16 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Eine weitergehende Begünstigung bei der Bewilligung von Vorschüssen kann auf Grund eines Beschlusses des Vorstandes der Gehaltskasse gewährt werden. Hiebei sind auch die Rückzahlungsbedingungen und etwa gebotene Sicherungsmaßnahmen festzusetzen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40026050","since":"2002-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40113169","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Anfall und Einstellung der Bezüge**
-§36. (1) Der Anspruch auf Gehalt entsteht mit Beginn des Dienstverhältnisses und erlischt mit Beendigung desselben.
+§ 36. (1) Der Anspruch auf Gehalt entsteht mit Beginn des Dienstverhältnisses und erlischt mit Beendigung desselben.
 (2) Bei Bezugsänderungen ist, sofern nicht anders festgelegt wird oder sich aus diesen Bestimmungen ergibt, der Tag des Wirksamwerdens der bezüglichen Maßnahme bestimmend.
 (3) Gebührt der Gehalt nur für einen Teil des Monats oder ändert sich im Laufe eines Monats die Höhe des Gehalts, so entfällt auf jeden Kalendertag ein Dreißigstel des entsprechenden Monatsgehalts.
-(4) Die Bestimmungen der Abs.1 und 3 gelten auch für die Familienzulagen.
-(5) Hat der von der Gehaltskasse besoldete Dienstnehmer die Meldung nach §30 rechtzeitig erstattet, so gebührt die Kinderzulage für ein Kind ab dem Monat der Geburt, die Haushaltszulage ab dem Monat der Verehelichung bzw. der Geburt des Kindes.
-(6) Hat der von der Gehaltskasse besoldete Dienstnehmer die Meldung nach §30 nicht rechtzeitig erstattet, so gebühren die Familienzulagen erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tage an.
-(7) Die Bestimmungen der Abs.1 und 3 bis 6 gelten für die Entlohnung der Aspiranten sinngemäß.
+(4) Die Bestimmungen der Abs. 1 und 3 gelten auch für die Familienzulagen.
+(5) Hat der von der Gehaltskasse besoldete Dienstnehmer die Meldung nach § 30 rechtzeitig erstattet, so gebührt die Kinderzulage und die Haushaltszulage für ein Kind ab dem Monat der Geburt, die Haushaltszulage für den Ehegatten oder den eingetragenen Partner ab dem Monat der Eheschließung oder der Begründung der eingetragenen Partnerschaft.
+(6) Hat der von der Gehaltskasse besoldete Dienstnehmer die Meldung nach § 30 nicht rechtzeitig erstattet, so gebühren die Familienzulagen erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tage an.
+(7) Die Bestimmungen der Abs. 1 und 3 bis 6 gelten für die Entlohnung der Aspiranten sinngemäß.
 (8) Der Anspruch auf Vorrückung aus einer Gehaltsstufe des Gehaltsschemas in die nächsthöhere gebührt ab dem Ersten des Monats, in dem die Voraussetzung für die Vorrückung erfüllt ist.
 
 ## § 37
@@ -398,17 +398,17 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (3) Die Delegiertenversammlung hat Richtlinien über die Gewährung freiwilliger Zuwendungen aus dem Wohlfahrts- und Unterstützungsfonds zu beschließen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40026055","since":"2002-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40113170","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Pflichtzuwendungen**
-§41. (1) Die Gehaltskasse hat aus dem Wohlfahrts- und Unterstützungsfonds Zuschüsse zur gesetzlichen Pension an Mitglieder, ehemalige Mitglieder sowie deren Hinterbliebene zu gewähren.
+§ 41. (1) Die Gehaltskasse hat aus dem Wohlfahrts- und Unterstützungsfonds Zuschüsse zur gesetzlichen Pension an Mitglieder, ehemalige Mitglieder sowie deren Hinterbliebene zu gewähren.
 (2) Mitglieder, ehemalige Mitglieder sowie deren Hinterbliebene haben bei Vorliegen der Anspruchsvoraussetzungen einen Rechtsanspruch auf Gewährung eines Pensionszuschusses durch die Gehaltskasse.
 (3) Die Anspruchsvoraussetzungen sind in Richtlinien durch die Delegiertenversammlung festzulegen. Hierbei sind folgende Grundsätze zu beachten:
-- 1. Anspruchsberechtigt sind alle (ehemaligen) Mitglieder der Gehaltskasse, die eine gesetzliche Pension beziehen, sofern sie zumindest fünf Jahre lang Mitgliedsbeiträge gemäß §8 Abs.3 Z1 oder 2 entrichtet haben, sowie deren Hinterbliebene.
+- 1. Anspruchsberechtigt sind alle (ehemaligen) Mitglieder der Gehaltskasse, die eine gesetzliche Pension beziehen, sofern sie zumindest fünf Jahre lang Mitgliedsbeiträge gemäß § 8 Abs. 3 Z 1 oder 2 entrichtet haben, sowie deren Hinterbliebene.
 - 2. Der Pensionszuschuss gebührt ab dem Zeitpunkt, ab dem eine gesetzliche Pension gebührt.
-- 3. Witwen/Witwer und Waisen erhalten jeweils die Hälfte des Zuschusses des Verstorbenen, insgesamt jedoch nicht mehr als der Verstorbene. Gegebenenfalls sind die Ansprüche der Waisen entsprechend zu kürzen. Als Witwen/Witwer gelten dabei auch geschiedene Ehegatten, sofern sie nach dem Verstorbenen eine gesetzliche Hinterbliebenenpension erhalten.
+- 3. Witwen/Witwer, zum Zeitpunkt des Ablebens eingetragene Partner und Waisen erhalten jeweils die Hälfte des Zuschusses des Verstorbenen, insgesamt jedoch nicht mehr als der Verstorbene. Gegebenenfalls sind die Ansprüche der Waisen entsprechend zu kürzen. Sofern sie nach dem Verstorbenen eine gesetzliche Hinterbliebenenpension erhalten, gelten als Witwen/Witwer auch geschiedene Ehegatten und als frühere eingetragene Partner auch Partner einer aufgelösten eingetragenen Partnerschaft,
 - 4. Berechnungsbasis für die Höhe des Pensionszuschusses ist grundsätzlich die Höhe der geleisteten Mitgliedsbeiträge.
-(4) Zusätzlich zu den auf dem Umlageverfahren beruhenden Pensionszuschüssen aus dem Wohlfahrts- und Unterstützungsfonds kann in den Richtlinien auch vorgesehen werden, dass mit einem Teil der Mitgliedsbeiträge eine nach dem Kapitaldeckungsverfahren errechnete Leistung gestaltet wird. Bei einer nach dem Kapitaldeckungsverfahren errechneten Leistung sind bei der Ausgestaltung die Grundsätze des Pensionskassengesetzes, BGBl. Nr.281/1990, sowie des Betriebspensionsgesetzes, BGBl. Nr.282/1990, zu beachten.
+(4) Zusätzlich zu den auf dem Umlageverfahren beruhenden Pensionszuschüssen aus dem Wohlfahrts- und Unterstützungsfonds kann in den Richtlinien auch vorgesehen werden, dass mit einem Teil der Mitgliedsbeiträge eine nach dem Kapitaldeckungsverfahren errechnete Leistung gestaltet wird. Bei einer nach dem Kapitaldeckungsverfahren errechneten Leistung sind bei der Ausgestaltung die Grundsätze des Pensionskassengesetzes, BGBl. Nr. 281/1990, sowie des Betriebspensionsgesetzes, BGBl. Nr. 282/1990, zu beachten.
 (5) Die von der Delegiertenversammlung zu beschließenden Richtlinien können vorsehen, dass die konkreten Berechnungsparameter, der Zeitpunkt und das Ausmaß allfälliger Valorisierungen sowie weitere Detailregelungen vom Vorstand der Gehaltskasse festgelegt werden.
 
 ## § 42

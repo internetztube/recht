@@ -247,7 +247,7 @@ beschäftigt sind.
 (2) Werden in einem Unternehmen mehrere Organe gemäß § 9 Abs. 1 Z 2 bis 4 gewählt, so ist für die Wahlberechtigung für die Wahl des Vertrauenspersonenausschusses (Personalausschusses, Zentralausschusses) erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung und am Tag der Wahl im jeweiligen Betrieb (Wirkungsbereich des Personalausschusses, Unternehmen) beschäftigt ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40078763","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40112830","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Passives Wahlrecht**
 § 26. (1) Wählbar sind alle Arbeitnehmer, die
@@ -255,7 +255,7 @@ beschäftigt sind.
 - 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
 - 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
 (2) Nicht wählbar sind
-- 1. in Betrieben oder Unternehmen einer juristischen Person die Ehegatten von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
+- 1. in Betrieben oder Unternehmen einer juristischen Person die Ehegatten oder eingetragenen Partner von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
 - 2. Personen, die mit Mitgliedern eines solchen Vertretungsorgans bis zum zweiten Grad verwandt oder verschwägert sind;
 - 3. leitende Angestellte, denen maßgebender Einfluß auf die Führung des Betriebs zusteht, sowie
 - 4. Arbeitnehmer, die nicht im Wirkungsbereich des Personalvertretungsorgans beschäftigt sind.
