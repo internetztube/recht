@@ -2764,6 +2764,12 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 
 § 537. Hat der Erbe den Erblasser überlebt; so geht das Erbrecht auch vor Uebernahme der Erbschaft, wie andere frey vererbliche Rechte, auf seine Erben über, wenn es anders durch Entsagung, oder auf eine andere Art noch nicht erloschen war.
 
+## § 537a
+<!-- {"label":"§ 537a","id":"NOR40112786","since":"2010-01-01"} -->
+
+**Eingetragene Partner im Erbrecht**
+§ 537a. Die für Ehegatten maßgebenden und auf das Eherecht Bezug nehmenden Bestimmungen dieses Hauptstücks sowie des Neunten bis Fünfzehnten Hauptstücks sind auf eingetragene Partner und eingetragene Partnerschaften sinngemäß anzuwenden.
+
 ## § 538
 <!-- {"label":"§ 538","id":"NOR12018265","since":"1812-01-01"} -->
 
