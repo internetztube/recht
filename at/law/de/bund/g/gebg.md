@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40109074","since":"2009-09-01","amended_by":"BGBl. I Nr. 79/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40112857","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -598,7 +598,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40105813","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 33","id":"NOR40112855","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -923,6 +923,21 @@ Das Gebührengesetz 1957, BGBl. Nr. 267, zuletzt geändert durch das Bundesgeset
 (6) Folgende Rechtsvorschriften treten am 1. September 1986 außer Kraft:
 - 1. das Sporttoto-Gesetz, BGBl. Nr. 55/1949, in der Fassung der Bundesgesetze BGBl. Nr. 52/1963, BGBl. Nr. 70/1966 und BGBl. Nr. 3/1970, samt der hiezu erlassenen Verordnungen;
 - 2. das Pferdetoto-Gesetz, BGBl. Nr. 129/1952.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109633","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 33 und 37, BGBl. Nr. 267/1957)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109634","since":"2010-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 33 und 37, BGBl. Nr. 267/1957)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112858","since":"2009-12-31"} -->
