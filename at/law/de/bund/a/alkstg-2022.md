@@ -892,7 +892,7 @@ Die Probebetriebe sind im Rahmen angemeldeter Brennverfahren vorzunehmen.
 (3) Der Antrag auf Durchführung eines Probebetriebes ist spätestens mit der Abfindungsanmeldung bei dem Zollamt, in dessen Bereich die Herstellung des Alkohols erfolgen soll, schriftlich einzubringen. Beim Probebetrieb ist Alkohol aus einer hinreichenden Menge des alkoholbildenden Stoffes von durchschnittlicher Beschaffenheit herzustellen. Das Zollamt hat für einen alkoholbildenden Stoff einen besonderen Ausbeutesatz oder eine besondere Formel für die Ermittlung der Brenndauer festzusetzen, wenn die bei einem Probebetrieb festgestellte Alkoholausbeute von der in der Verordnung festgesetzten um mehr als 20% abweicht oder die festgestellte Brenndauer, die nach der Verordnung vorgesehene, übersteigt. Die mit der Durchführung des Probebetriebs gemäß Abs. 1 Z 1 im Zusammenhang stehenden Kosten hat der Abfindungsberechtigte zu tragen. Das Ergebnis des Probebetriebs gilt für die weitere Verarbeitung alkoholbildender Stoffe einer Ernte.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12055421","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 70","id":"NOR40115120","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Hausbrand**
 § 70. (1) Von dem Alkohol, der im Rahmen eines land- und forstwirtschaftlichen Betriebes in einem Jahr unter Abfindung hergestellt wird, sind als Hausbrand für den abfindungsberechtigten Landwirt (Abs. 2), der am Sitz des land- und forstwirtschaftlichen Betriebes den Wohnsitz hat, der den Mittelpunkt seiner Lebensinteressen darstellt 15 l A, und für jeden Haushaltsangehörigen (Abs. 3), der zu Beginn des Kalenderjahres das 19. Lebensjahr vollendet hat,
@@ -901,7 +901,7 @@ Die Probebetriebe sind im Rahmen angemeldeter Brennverfahren vorzunehmen.
 bestimmt.
 (2) Landwirt im Sinne des Abs. 1 ist, wer einen land- und forstwirtschaftlichen Betrieb als selbständige Wirtschaftseinheit allein oder zusammen mit Haushaltsangehörigen bewirtschaftet und daraus seinen und den Lebensunterhalt seiner Familie zumindest zu einem erheblichen Teil bestreitet.
 (3) Haushaltsangehörige sind,
-- 1. andere Angehörige als Ehegatten, die die Voraussetzungen für Dienstnehmer erfüllen oder für deren Rechnung der land- und forstwirtschaftliche Betrieb auch geführt wird,
+- 1. andere Angehörige als Ehegatten oder eingetragene Partner, die die Voraussetzungen für Dienstnehmer erfüllen oder für deren Rechnung der land- und forstwirtschaftliche Betrieb auch geführt wird,
 - 2. Dienstnehmer, die ohne Unterbrechung mindestens sechs Monate im land- und forstwirtschaftlichen Betrieb hauptberuflich beschäftigt sind,
 - 3. Personen, denen der Abfindungsberechtigte auf Grund eines land- und forstwirtschaftlichen Ausgedingevertrages freie Verköstigung zu leisten hat,
 wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlichen Betriebes im gemeinsamen Haushalt leben und nicht zur Herstellung von Alkohol unter Abfindung zugelassen sind.
