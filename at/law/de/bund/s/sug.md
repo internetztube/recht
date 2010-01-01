@@ -38,10 +38,10 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 § 3. Der Bezug der Sonderunterstützung schließt den Bezug einer Leistung aus der Arbeitslosenversicherung aus.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059380","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40108835","since":"2010-01-01","amended_by":"BGBl. I Nr. 90/2009"} -->
 
 **Beginn und Dauer des Bezuges**
-§ 4. (1) Die Sonderunterstützung gebührt ab dem Tag der Antragstellung bis zum Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit - ausgenommen die Knappschaftspension - oder der dauernden Erwerbsunfähigkeit bzw. bis zur Erfüllung der Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters - ausgenommen den Knappschaftssold - nach den in Betracht kommenden Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes.
+§ 4. (1) Die Sonderunterstützung gebührt ab dem Tag der Antragstellung bis zum Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit – ausgenommen die Knappschaftspension – oder der dauernden Erwerbsunfähigkeit bzw. bis zur Erfüllung der Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters – ausgenommen den Knappschaftssold – nach den in Betracht kommenden Bestimmungen des Allgemeinen Pensionsgesetzes, des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes.
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Sonderunterstützung bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages nicht gemäß § 2 geruht, so gebührt die Sonderunterstützung rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Anspruch am darauffolgenden Werktag geltend gemacht worden ist.
 
 ## § 5
@@ -79,7 +79,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 (4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059392","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40114694","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Verfahren**
 § 8. Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau. Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
