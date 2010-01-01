@@ -817,11 +817,47 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 90. (1) Vor der Bewilligung der Annahme eines minderjährigen Kindes sind zu hören
 1. das minderjährige Kind unter sinngemäßer Anwendung des § 105 und 2. der Jugendwohlfahrtsträger.
 (2) Im Verfahren über die Annahme an Kindes statt ist ein Abänderungsantrag nicht zulässig und werden Kosten nicht ersetzt. § 104 ist sinngemäß anzuwenden.
+(3) Das Gericht hat auf geeignete Weise zu ermitteln, ob die Annahme dem Wohl des minderjährigen Wahlkindes entspricht. Zu diesem Zweck hat es auch eine Auskunft aus dem Strafregister über die Wahleltern und gegebenenfalls über Personen in deren engem familiären Umfeld einzuholen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40046719","since":"2005-01-01"} -->
 
 § 91. Bei der Aufhebung der Annahme an Kindes statt sind die §§ 88 und 90 Abs. 2 entsprechend anzuwenden.
+
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR40108860","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**2a. Abschnitt**
+**Anerkennung ausländischer Entscheidungen über die Annahme an Kindes statt**
+**Anerkennung und Verweigerungsgründe**
+§ 91a. (1) Eine ausländische Entscheidung über die Annahme an Kindes statt wird in Österreich anerkannt, wenn sie rechtskräftig ist und kein Grund zur Verweigerung der Anerkennung vorliegt. Die Anerkennung kann als Vorfrage selbständig beurteilt werden, ohne dass es eines besonderen Verfahrens bedarf.
+(2) Die Anerkennung der Entscheidung ist zu verweigern, wenn
+- 1. sie dem Kindeswohl oder anderen Grundwertungen der österreichischen Rechtsordnung (ordre public) offensichtlich widerspricht;
+- 2. das rechtliche Gehör einer der Parteien nicht gewahrt wurde, es sei denn, sie ist mit der Entscheidung offenkundig einverstanden;
+- 3. die Entscheidung mit einer österreichischen oder einer früheren, die Voraussetzungen für eine Anerkennung in Österreich erfüllenden Entscheidung unvereinbar ist;
+- 4. die erkennende Behörde bei Anwendung österreichischen Rechts international nicht zuständig gewesen wäre.
+(3) Die Anerkennung ist weiters jederzeit auf Antrag jeder Person zu verweigern, deren Zustimmungsrechte nach dem anzuwendenden Recht nicht gewahrt wurden, insbesondere weil sie keine Möglichkeit hatte, sich am Verfahren des Ursprungsstaats zu beteiligen.
+
+## § 91b
+<!-- {"label":"§ 91b","id":"NOR40108862","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**Verfahren der Anerkennung**
+§ 91b. (1) Die Anerkennung der Entscheidung in einem selbständigen Verfahren kann beantragen, wer ein rechtliches Interesse daran hat.
+(2) Dem Antrag sind eine Ausfertigung der Entscheidung und ein Nachweis ihrer Rechtskraft nach dem Recht des Ursprungsstaats anzuschließen. Wenn sich eine Partei, die die Anerkennung nicht beantragt hat, in das Verfahren des Ursprungsstaats nicht eingelassen hat, ist überdies der Nachweis der Zustellung des Schriftstücks, das ihrer Einbeziehung in das Verfahren diente, oder eine Urkunde vorzulegen, aus der sich ergibt, dass diese Partei mit der ausländischen Entscheidung offenkundig einverstanden ist.
+(3) Das Gericht hat die Wahleltern und das Wahlkind, nicht aber sonstige am ausländischen Verfahren über die Annahme an Kindes statt beteiligte Personen in das Verfahren einzubeziehen.
+(4) Richtet sich ein Rekurs gegen eine Entscheidung erster Instanz, so beträgt die Frist für Rekurs und Rekursbeantwortung einen Monat. Befindet sich der gewöhnliche Aufenthalt einer Partei, die die Anerkennung nicht beantragt hat, im Ausland, und stellt ein Rekurs oder eine Rekursbeantwortung ihre erste Möglichkeit dar, sich am Verfahren zu beteiligen, so beträgt die Frist für den Rekurs oder die Rekursbeantwortung für sie zwei Monate.
+
+## § 91c
+<!-- {"label":"§ 91c","id":"NOR40108863","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**Antrag auf Nichtanerkennung**
+§ 91c. Die §§ 91a und 91b sind auf Anträge, mit denen die Nichtanerkennung ausländischer Entscheidungen über eine Annahme an Kindes statt geltend gemacht wird, entsprechend anzuwenden.
+
+## § 91d
+<!-- {"label":"§ 91d","id":"NOR40108864","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**Vorrang des Völkerrechts**
+§ 91d. Die §§ 91a bis 91c sind nicht anzuwenden, soweit nach Völkerrecht Anderes bestimmt ist.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40046720","since":"2005-01-01"} -->
@@ -854,7 +890,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 <!-- {"label":"§ 95","id":"NOR40108865","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Regelung der Scheidungsfolgen**
-§ 95. (1) Ist eine Partei im Verfahren über die Scheidung im Einvernehmen nicht durch einen Rechtsanwalt vertreten, so hat sich das Gericht ein Bild von ihren Kenntnissen der Scheidungsfolgen einschließlich der sozialversicherungsrechtlichen Folgen und der Voraussetzungen eines Ausspruchs über die Haftung für Kredite zu machen, ihr darüber erforderlichenfalls weitere Aufklärung zu geben oder sie auf entsprechende Beratungsangebote hinzuweisen.
+§ 95. (1) Ist eine Partei im Verfahren über die Scheidung im Einvernehmen nicht durch einen Rechtsanwalt vertreten und hat sie keine Beratung über die gesamten Scheidungsfolgen, einschließlich der sozialversicherungsrechtlichen Folgen und der Voraussetzungen eines Ausspruchs über die Haftung für Kredite, in Anspruch genommen, so hat das Gericht auf entsprechende Beratungsangebote und allgemein auf die Nachteile hinzuweisen, die durch ungenügende Kenntnisse über diese Folgen entstehen können. Der Partei ist Gelegenheit zur Einholung einer Beratung zu geben. Eine neuerliche Erstreckung aus diesem Grund ist unzulässig. Das Gericht hat die nächste Verhandlung für einen Termin tunlichst innerhalb von sechs Wochen anzuberaumen.
 (2) Legen die Ehegatten keine Vereinbarung vor, mit der sie die Scheidungsfolgen regeln, so hat sie das Gericht zur Schließung einer solchen anzuleiten. Solange die Vereinbarung über die Scheidungsfolgen nicht schriftlich vorliegt, ist ein Verzicht auf die Zurücknahme des Scheidungsantrags oder auf Rechtsmittel gegen den Beschluss auf Ehescheidung wirkungslos.
 (3) Verliert ein Ehegatte durch die Scheidung offenbar den Schutz der gesetzlichen Krankenversicherung, so hat das Gericht, sofern dieser Ehegatte zustimmt und seine Sozialversicherungsnummer mitteilt, nach Rechtskraft des Beschlusses auf Scheidung den zuständigen Krankenversicherungsträger im Weg des Hauptverbandes der Österreichischen Sozialversicherungsträger automationsunterstützt zu verständigen. Die Verständigung hat Vor- und Familiennamen, Tag der Geburt, Anschrift sowie die Sozialversicherungsnummer des Ehegatten zu enthalten. Der Versicherungsträger hat dem Ehegatten Informationen über die sozialversicherungsrechtlichen Folgen der Eheauflösung und die Möglichkeit der Fortsetzung des Versicherungsschutzes zu übermitteln.
 
@@ -952,7 +988,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 <!-- {"label":"§ 106","id":"NOR40108866","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Befragung des Jugendwohlfahrtsträgers**
-§ 106. Der Jugendwohlfahrtsträger ist vor Verfügungen über Pflege und Erziehung oder über das Recht auf persönlichen Verkehr sowie vor der Genehmigung von Vereinbarungen über diese Angelegenheiten zu hören, es sei denn, dass durch einen damit verbundenen Aufschub der Verfügung das Wohl des Minderjährigen gefährdet wäre.
+§ 106. Der Jugendwohlfahrtsträger kann vor Verfügungen über Pflege und Erziehung oder über das Recht auf persönlichen Verkehr sowie vor der Genehmigung von Vereinbarungen über diese Angelegenheiten gehört werden.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40046735","since":"2005-01-01"} -->
@@ -991,6 +1027,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 
 **Besuchsbegleitung**
 § 111. Wenn es das Wohl des Minderjährigen verlangt, kann das Gericht eine geeignete und dazu bereite Person zur Unterstützung bei der Ausübung des Rechts auf persönlichen Verkehr heranziehen (Besuchsbegleitung). In einem Antrag auf Besuchsbegleitung ist eine geeignete Person oder Stelle (Besuchsbegleiter) namhaft zu machen. Die in Aussicht genommene Person oder Stelle ist am Verfahren zu beteiligen; ihre Aufgaben und Befugnisse hat das Gericht zumindest in den Grundzügen festzulegen. Zwangsmaßnahmen gegen den Besuchsbegleiter sind nicht zulässig.
+
+## § 111a
+<!-- {"label":"§ 111a","id":"NOR40108867","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**Verfahren nach dem Haager Kindesentführungsübereinkommen**
+§ 111a. Die Bestimmungen dieses Abschnitts sind sinngemäß auch auf Verfahren nach dem Haager Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung, BGBl. Nr. 512, anzuwenden.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40046740","since":"2005-01-01"} -->
@@ -1732,6 +1774,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 40/2009**
 § 207d. §§ 7, 10a und § 35 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft.
 
+## § 207e
+<!-- {"label":"§ 207e","id":"NOR40108868","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 75/2009**
+§ 207e. Die §§ 90, 91a bis 91d, 95, 106 und 111a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1. Jänner 2010 in Kraft. Die §§ 95 und 111a AußStrG sind in der Fassung dieses Bundesgesetzes anzuwenden, wenn der Antrag nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
+
 ## § 207f
 <!-- {"label":"§ 207f","id":"NOR40114071","since":"2009-12-31","amended_by":"BGBl. I Nr. 137/2009"} -->
 
@@ -1782,3 +1830,28 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 (4) Art. 5 Z 1 und 2 (§§ 62 und 63 AußStrG) und Art. 16 Z 17, 19, 20, 21 und 24 (§§ 500, 502, 505, 508 und § 528 ZPO) in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 30. Juni 2009 liegt.
 (5) Art. 5 Z 3 und 4 (§§ 101 und 162 AußStrG), Art. 12 Z 1, 2 und 3 (§§ 7a, 56 und § 60 JN), Art. 6 Z 1 (§ 54b EO) und Art. 15 Z 1, 2 und 9 (§§ 27, 29 und 244 ZPO) in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 30. Juni 2009 bei Gericht angebracht wurde.
 (Anm.: Abs. 6 bis Abs. 13 betrifft andere Rechtsvorschriften)
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109591","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 90, 91a – 91d, 95, 106, 11a und 207e, BGBl. I Nr. 111/2003)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 3
+<!-- {"label":"Art. 18 § 3","id":"NOR40108869","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 95, BGBl. I Nr. 111/2003)**
+§ 3. § 181 ABGB, § 95 AußStrG, die §§ 82, 87, 97 und 98 EheG sowie § 460 ZPO sind in der Fassung dieses Bundesgesetzes anzuwenden, wenn der verfahrenseinleitende Antrag oder die Klage nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109592","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 90, 91a – 91d, 95, 106, 11a und 207e, BGBl. I Nr. 111/2003)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
