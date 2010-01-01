@@ -107,7 +107,7 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 (2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn die Ehegatten nach der Eheschließung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu seinem Tode, jedoch mindestens drei Jahre, als Ehegatten miteinander gelebt haben, es sei denn, daß bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Ehegatten die Nichtigkeitsklage erhoben ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12024741","since":"1938-08-01"} -->
+<!-- {"label":"§ 24","id":"NOR40112790","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **§24**
 Doppelehe
@@ -127,7 +127,7 @@ Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung mit e
 Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe durch gerichtliches Urteil für nichtig erklärt worden ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12024749","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
+<!-- {"label":"§ 28","id":"NOR40112791","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **§28**
 Klagebefugnis
@@ -384,7 +384,7 @@ Die geschiedene Frau behält den Familiennamen des Mannes.
 § 66. Der allein oder überwiegend schuldige Ehegatte hat dem anderen, soweit dessen Einkünfte aus Vermögen und die Erträgnisse einer Erwerbstätigkeit, die von ihm den Umständen nach erwartet werden kann, nicht ausreichen, den nach den Lebensverhältnissen der Ehegatten angemessenen Unterhalt zu gewähren.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12024807","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 67","id":"NOR40112792","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §67
 (1) Würde der allein oder überwiegend schuldige Ehegatte durch Gewährung des im §66 bestimmten Unterhalts bei Berücksichtigung seiner sonstigen Verpflichtungen den eigenen angemessenen Unterhalt gefährden, so braucht er nur so viel zu leisten, als es mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten der Billigkeit entspricht. Hat der Verpflichtete einem minderjährigen unverheirateten Kinde oder bei Wiederverheiratung dem neuen Ehegatten Unterhalt zu gewähren, so sind auch die Bedürfnisse und die wirtschaftlichen Verhältnisse dieser Personen zu berücksichtigen.
@@ -405,7 +405,7 @@ Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegen
 (4) § 67 Abs. 1 findet entsprechende Anwendung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12024809","since":"1978-01-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 69","id":"NOR40112793","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 b) Unterhaltspflicht bei Scheidung aus anderen Gründen
 §69
@@ -463,7 +463,7 @@ Für die Vergangenheit kann der Berechtigte Erfüllung oder Schadenersatz wegen 
 Der Berechtigte verwirkt den Unterhaltsanspruch, wenn er sich nach der Scheidung einer schweren Verfehlung gegen den Verpflichteten schuldig macht oder gegen dessen Willen einen ehrlosen oder unsittlichen Lebenswandel führt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12024816","since":"1938-08-01"} -->
+<!-- {"label":"§ 75","id":"NOR40112794","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **§75**
 Wiederverheiratung des Berechtigten
@@ -518,14 +518,14 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 (3) Eheliche Ersparnisse sind Wertanlagen, gleich welcher Art, die die Ehegatten während aufrechter ehelicher Lebensgemeinschaft angesammelt haben und die ihrer Art nach üblicherweise für eine Verwertung bestimmt sind.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12041171","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 82","id":"NOR40108870","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 § 82. (1) Der Aufteilung unterliegen nicht Sachen (§ 81), die
 - 1. ein Ehegatte in die Ehe eingebracht, von Todes wegen erworben oder ihm ein Dritter geschenkt hat,
 - 2. dem persönlichen Gebrauch eines Ehegatten allein oder der Ausübung seines Berufes dienen,
 - 3. zu einem Unternehmen gehören oder
 - 4. Anteile an einem Unternehmen sind, außer es handelt sich um bloße Wertanlagen.
-(2) Die Ehewohnung, die ein Ehegatte in die Ehe eingebracht oder von Todes wegen erworben oder die ihm ein Dritter geschenkt hat, ist in die Aufteilung dann einzubeziehen, wenn der andere Ehegatte auf ihre Weiterbenützung zur Sicherung seiner Lebensbedürfnisse angewiesen ist oder wenn ein gemeinsames Kind an ihrer Weiterbenützung einen berücksichtigungswürdigen Bedarf hat. Gleiches gilt für den Hausrat, wenn der andere Ehegatte auf seine Weiterbenützung zur Sicherung seiner Lebensbedürfnisse angewiesen ist.
+(2) Die Ehewohnung, die ein Ehegatte in die Ehe eingebracht oder von Todes wegen erworben oder die ihm ein Dritter geschenkt hat, ist in die Aufteilung dann einzubeziehen, wenn dies vereinbart wurde, wenn der andere Ehegatte auf ihre Weiterbenützung zur Sicherung seiner Lebensbedürfnisse angewiesen ist oder wenn ein gemeinsames Kind an ihrer Weiterbenützung einen berücksichtigungswürdigen Bedarf hat. Gleiches gilt für den Hausrat, wenn der andere Ehegatte auf seine Weiterbenützung zur Sicherung seiner Lebensbedürfnisse angewiesen ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12024824","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -553,13 +553,13 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 (2) Steht eheliches Gebrauchsvermögen im Eigentum eines Dritten, so darf das Gericht die Übertragung von Rechten und Pflichten, die sich auf die Sache beziehen, nur mit Zustimmung des Eigentümers anordnen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12024828","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 87","id":"NOR40108871","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§ 87. (1) Für die Ehewohnung kann das Gericht, wenn sie kraft Eigentums oder eines anderen dinglichen Rechtes eines oder beider Ehegatten benützt wird, die Übertragung des Eigentums oder des dinglichen Rechtes von einem auf den anderen Ehegatten oder die Begründung eines schuldrechtlichen Rechtsverhältnisses zugunsten eines Ehegatten anordnen.
+§ 87. (1) Für die Ehewohnung kann das Gericht, wenn sie kraft Eigentums oder eines anderen dinglichen Rechtes eines oder beider Ehegatten benützt wird, die Übertragung des Eigentums oder des dinglichen Rechtes von einem auf den anderen Ehegatten oder die Begründung eines schuldrechtlichen Rechtsverhältnisses zugunsten eines Ehegatten anordnen. Die Übertragung des Eigentums oder eines dinglichen Rechts an einer Ehewohnung nach § 82 Abs. 2 können die Ehegatten durch Vereinbarung ausschließen.
 (2) Sonst kann das Gericht ohne Rücksicht auf eine Regelung durch Vertrag oder Satzung anordnen, daß ein Ehegatte an Stelle des anderen in das der Benützung der Ehewohnung zugrunde liegende Rechtsverhältnis eintritt oder das bisher gemeinsame Rechtsverhältnis allein fortsetzt.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12024829","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 88","id":"NOR40112795","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §88. (1) Wird die Ehewohnung auf Grund eines Dienstverhältnisses benützt oder das Rechtsverhältnis daran im Zusammenhang mit einem Dienstverhältnis begründet, so darf das Gericht eine Anordnung hinsichtlich der Benützung einer solchen Wohnung nur mit Zustimmung des Dienstgebers oder des für die Vergabe der Dienstwohnung zuständigen Rechtsträgers treffen, wenn
 - 1. die Zuweisung der Wohnung deswegen, weil sie überwiegend der Erfüllung der Dienstpflicht dient, wesentliche Interessen des Dienstgebers verletzen könnte oder
@@ -618,18 +618,21 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 § 96. Der Anspruch auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse ist vererblich, unter Lebenden oder von Todes wegen übertragbar und verpfändbar, soweit er durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht worden ist.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12024838","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 97","id":"NOR40108872","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Verträge**
-§ 97. (1) Auf den Anspruch auf Aufteilung ehelichen Gebrauchsvermögens nach den §§ 81 bis 96 kann im voraus rechtswirksam nicht verzichtet werden. Verträge, die die Aufteilung ehelicher Ersparnisse im voraus regeln, bedürfen zu ihrer Rechtswirksamkeit der Form eines Notariatsaktes.
-(2) Der Abs. 1 gilt nicht für Vereinbarungen, die die Ehegatten im Zusammenhang mit dem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse schließen.
+§ 97. (1) Vereinbarungen, die im Voraus die Aufteilung ehelicher Ersparnisse oder die Aufteilung der Ehewohnung regeln, bedürfen zu ihrer Rechtswirksamkeit der Form eines Notariatsaktes. Vereinbarungen, die im Voraus die Aufteilung des übrigen ehelichen Gebrauchsvermögens regeln, bedürfen der Schriftform.
+(2) Von einer im Voraus geschlossenen Vereinbarung über die Aufteilung der ehelichen Ersparnisse und des ehelichen Gebrauchsvermögens mit Ausnahme der Ehewohnung kann das Gericht bei der Aufteilung nur abweichen, soweit die Vereinbarung in einer Gesamtbetrachtung des in die Aufteilung einzubeziehenden Vermögens im Zeitpunkt der Aufteilungsentscheidung einen Teil unbillig benachteiligt, sodass ihm die Zuhaltung unzumutbar ist.
+(3) Von einer im Voraus geschlossenen Vereinbarung über die Nutzung der Ehewohnung durch einen Ehegatten kann das Gericht bei der Aufteilung nur abweichen, soweit der andere Ehegatte oder ein gemeinsames Kind seine Lebensbedürfnisse nicht hinreichend decken kann oder eine deutliche Verschlechterung seiner Lebensverhältnisse hinnehmen müsste.
+(4) Weicht das Gericht von einer im Voraus geschlossenen Vereinbarung ab, ist insbesondere auf die Gestaltung der ehelichen Lebensverhältnisse, die Dauer der Ehe sowie darauf Bedacht zu nehmen, inwieweit der Vereinbarung eine rechtliche Beratung vorangegangen ist und in welcher Form sie geschlossen wurde.
+(5) Die Abs. 1 bis 4 gelten nicht für solche Vereinbarungen, die die Ehegatten im Zusammenhang mit dem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe geschlossen haben.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12024839","since":"1986-01-01","amended_by":"BGBl. Nr. 481/1985"} -->
+<!-- {"label":"§ 98","id":"NOR40108873","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Haftung für Kredite**
-§ 98. (1) Entscheidet das Gericht (§ 92) oder vereinbaren die Ehegatten (§ 97 Abs. 2, gegebenenfalls § 55a Abs. 2), wer von beiden im Innenverhältnis zur Zahlung von Kreditverbindlichkeiten, für die beide haften, verpflichtet ist, so hat das Gericht auf Antrag mit Wirkung für den Gläubiger auszusprechen, daß derjenige Ehegatte, der im Innenverhältnis zur Zahlung verpflichtet ist, Hauptschuldner, der andere Ausfallsbürge wird. Dieser Antrag muß in der Frist nach § 95 gestellt werden.
-(2) Der Ausfallsbürge nach Abs. 1 kann - vorbehaltlich des § 1356 ABGB - nur wegen des Betrags belangt werden, der vom Hauptschuldner nicht in angemessener Frist hereingebracht werden kann, obwohl der Gläubiger gegen ihn nach Erwirkung eines Exekutionstitels
+§ 98. (1) Entscheidet das Gericht (§ 92) oder vereinbaren die Ehegatten (§ 97 Abs. 5, gegebenenfalls § 55a Abs. 2), wer von beiden im Innenverhältnis zur Zahlung von Kreditverbindlichkeiten, für die beide haften, verpflichtet ist, so hat das Gericht auf Antrag mit Wirkung für den Gläubiger auszusprechen, daß derjenige Ehegatte, der im Innenverhältnis zur Zahlung verpflichtet ist, Hauptschuldner, der andere Ausfallsbürge wird. Dieser Antrag muß in der Frist nach § 95 gestellt werden.
+(2) Der Ausfallsbürge nach Abs. 1 kann vorbehaltlich des § 1356 ABGB nur wegen des Betrags belangt werden, der vom Hauptschuldner nicht in angemessener Frist hereingebracht werden kann, obwohl der Gläubiger gegen ihn nach Erwirkung eines Exekutionstitels
 - 1. Fahrnis- oder Gehaltsexekution und
 - 2. Exekution auf eine dem Gläubiger bekannte Liegenschaft des Hauptschuldners, die offensichtlich für die Forderung Deckung bietet, geführt sowie
 - 3. Sicherheiten, die dem Gläubiger zur Verfügung stehen, verwertet hat.
@@ -861,6 +864,15 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 - 5. § 82 Abs. 2 und § 91 Ehegesetz sind in der Fassung dieses Bundesgesetzes auf Ansprüche auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse auf Grund von Scheidungen, bei denen die mündliche Streitverhandlung erster Instanz im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht geschlossen war, ansonsten aber in der bisher in Geltung gestandenen Fassung anzuwenden.
 - 6. § 382e Abs. 1, 2 und 4 EO ist in einem zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren über einen Antrag auf Erlassung einer einstweiligen Verfügung zur Sicherung des dringenden Wohnbedürfnisses eines Ehegatten anzuwenden, wenn die Entscheidung erster Instanz zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht ergangen ist. § 382e Abs. 3 EO ist auf vor dem Inkrafttreten dieses Bundesgesetzes eingeleitete Verfahren dieser Art nicht anzuwenden.
 
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109555","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 82, 87, 97 und 98, dRGBl. I S 807/1938)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
 ## Art. 18 § 2
 <!-- {"label":"Art. 18 § 2","id":"NOR12160195","since":"1978-01-01"} -->
 
@@ -868,6 +880,22 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 **Schluß- und Übergangsbestimmungen**
 **(Anm.: aus BGBl. Nr. 403/1977, zu den §§ 23 und 29, dRGBl. I S 807/1938)**
 § 2. Ist ein Kind vor dem Inkrafttreten dieses Bundesgesetzes geboren und die Ehe, aus der es stammt, nach den §§ 23 und 29 des Ehegesetzes für nichtig erklärt oder die Unehelichkeit des Kindes festgestellt worden, so ist seine Unehelichkeit nach den bisherigen Gesetzen zu beurteilen.
+
+## Art. 18 § 3
+<!-- {"label":"Art. 18 § 3","id":"NOR40108874","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 82, 87, 97 und 98, dRGBl. I S 807/1938)**
+§ 3. § 181 ABGB, § 95 AußStrG, die §§ 82, 87, 97 und 98 EheG sowie § 460 ZPO sind in der Fassung dieses Bundesgesetzes anzuwenden, wenn der verfahrenseinleitende Antrag oder die Klage nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109556","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 82, 87, 97 und 98, dRGBl. I S 807/1938)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 23 § 3
 <!-- {"label":"Art. 23 § 3","id":"NOR12160196","since":"1978-07-01"} -->
