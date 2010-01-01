@@ -772,7 +772,7 @@ ZPO;
 (5) Tritt durch die Klage ein Bescheid, mit dem der Versicherungsträger wegen einer wesentlichen Änderung der Verhältnisse die Leistung neu festgestellt hat, außer Kraft, so ist in dem über die Klage eingeleiteten Verfahren die Rechtskraft einer den selben Anspruch betreffenden früher gefällten gerichtlichen Entscheidung nicht zu berücksichtigen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12015050","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 72","id":"NOR40111618","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
 
 **Zurücknahme der Klage**
 § 72. Für die Zurücknahme der Klage gelten folgende Besonderheiten:
@@ -782,7 +782,7 @@ ZPO;
   - b) gilt sein Antrag soweit als zurückgezogen, als der darüber ergangene Bescheid durch die Klage außer Kraft getreten ist;
   - c) hat der Versicherungsträger binnen vier Wochen ab Kenntnis von der Klagsrücknahme mit Bescheid jene Leistung festzustellen, die er dem Versicherten auch nach dem Zeitpunkt der Zurücknahme der Klage nach dem § 71 Abs. 2 zu gewähren hätte, wenn die Klage nicht zurückgenommen worden wäre; auch sonst hat der Versicherungsträger in Rechtsstreitigkeiten, in denen das Vorliegen eines Arbeits(Dienst)unfalls strittig ist, einen Bescheid zu erlassen, der dem durch die Klage außer Kraft getretenen Bescheid entspricht;
   - d) darf er in einer Leistungssache nach § 65 Abs. 1 Z 1, 6 oder 8 eine Klage auf Leistung beziehungsweise Feststellung erheben, wenn der Versicherungsträger seiner Verpflichtung nach lit. c nicht nachkommt;
-- 3. in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 kann die Klage nicht zurückgenommen werden.
+- 3. in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 oder über die Pflicht zum Rückersatz einer zu Unrecht empfangenen Leistung nach § 65 Abs. 1 Z 8 2. und 3. Fall kann die Klage nicht zurückgenommen werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12011333","since":"1987-01-01"} -->
