@@ -19,17 +19,17 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009104","since":"2009-01-01","amended_by":"LGBl. Nr. 18/2009"} -->
+<!-- {"label":"§ 2","id":"LBG40010010","since":"2010-01-01","amended_by":"LGBl. Nr. 15/2010"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2009 mit 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2010 mit 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005283","since":"2005-01-01","amended_by":"LGBl. Nr. 40/2005"} -->
+<!-- {"label":"§ 3","id":"LBG40010011","since":"2010-01-01","amended_by":"LGBl. Nr. 15/2010"} -->
 
 **§ 3**
 (1) Die Landesumlage wird auf die Gemeinden im Verhältnis ihrer Finanzkraft aufgeteilt.
-(2) Die Finanzkraft wird nach § 11 Abs. 4 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004, ermittelt.
+(2) Die Finanzkraft wird nach § 11 Abs. 4 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007 ermittelt.
 (3) Eine rechnungsmäßig unter Null sinkende Finanzkraft ist gleich Null zu setzen.
 
 ## § 4
