@@ -59,10 +59,10 @@ Die sachliche und örtliche Zuständigkeit der zur Verwaltung der Verwaltungsabg
 (3) Der Ertrag der von der Behörde eines Gemeindeverbandes vorgeschriebenen Verwaltungsabgabe ist dem Gemeindeverband als Verwaltungskostenersatz für die Besorgung der ihm übertragenen Aufgaben zu überlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12001343","since":"1969-09-01"} -->
+<!-- {"label":"§ 7","id":"LBG40009949","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 7**
-Soweit die im § 4 genannten Behörden nach den den Abgabetatbeständen zugrundeliegenden Verwaltungsvorschriften für die Ausübung der Aufsicht sachlich als Oberbehörde in Betracht kommen, sind sie für die im § 220 Abs. 1 bis 3 der Landesabgabenordnung vorgesehenen Aufgaben auch Oberbehörden auf dem Gebiete der Verwaltungsabgaben.
+Soweit die im § 4 genannten Behörden nach den den Abgabetatbeständen zugrundeliegenden Verwaltungsvorschriften für die Ausübung der Aufsicht sachlich als Oberbehörde in Betracht kommen, sind sie für die im § 300 Abs. 1 Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, vorgesehenen Aufgaben auch Oberbehörden auf dem Gebiete der Verwaltungsabgaben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12001344","since":"1969-09-01"} -->
@@ -103,7 +103,8 @@ Die Art der Entrichtung der Verwaltungsabgaben ist durch Verordnung der Landesre
 Das Gesetz vom 3. Juli 1929, betreffend die Einhebung der Verwaltungsabgaben in den Angelegenheiten der Landes- und Gemeindeverwaltung (Landes-Verwaltungsabgabengesetz), LGBl. Nr. 60, in der Fassung des Gesetzes vom 11. Oktober 1947, LGBl. Nr. 8, wird aufgehoben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12001350","since":"1969-09-01"} -->
+<!-- {"label":"§ 14","id":"LBG40009950","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 14**
-Dieses Gesetz tritt mit dem dritten der Verlautbarung folgenden Monatsersten in Kraft.
+(1) Dieses Gesetz tritt mit dem dritten der Verlautbarung folgenden Monatsersten in Kraft.
+(2) Die Änderung des § 7, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.

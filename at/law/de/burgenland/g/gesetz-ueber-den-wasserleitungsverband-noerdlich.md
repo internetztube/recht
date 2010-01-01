@@ -337,13 +337,13 @@ Die Wasserabgabenordnung ist nach Beschlussfassung durch die Verbandsversammlung
 (5) Die nach diesem Gesetz erlassenen Bescheide mit Ausnahme jener nach § 34 haben dingliche Wirkung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40008029","since":"2007-12-01"} -->
+<!-- {"label":"§ 33","id":"LBG40009961","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 33**
 **Behörden und Verfahren**
 (1) Der Obfrau oder dem Obmann obliegt die Besorgung behördlicher Aufgaben in erster Instanz.
 (2) Dem Vorstand obliegt die Entscheidung über Berufungen gegen Bescheide erster Instanz.
-(3) Im Verfahren zur Bemessung, Vorschreibung und Einhebung der Abgaben sind die Bestimmungen der Burgenländischen Landesabgabenordnung - LAO in der jeweils geltenden Fassung anzuwenden.
+(3) Im Verfahren zur Bemessung, Vorschreibung und Einhebung der Abgaben sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, anzuwenden.
 (4) Verfahren zur Erlassung anderer Bescheide sind nach den Verwaltungsverfahrensgesetzen zu führen.
 (5) Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bereits anhängigen Verfahren sind nach den bisher geltenden Vorschriften zu Ende zu führen.
 
@@ -398,9 +398,10 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden und des Verbandes sind so
 Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes ist Gesamtrechtsnachfolger des mit Landesgesetz vom 12. 7. 1956, LGBl. 10/1956, gebildeten Verbandes.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40008036","since":"2007-12-01"} -->
+<!-- {"label":"§ 40","id":"LBG40009962","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 40**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. Dezember 2007 in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz vom 13. Juli 1956, über die Bildung eines Verbandes zur Errichtung und zum Betrieb einer öffentlichen Wasserleitung für die Gemeinden des nördlichen Burgenlandes, LGBl. 10/1956, außer Kraft.
+(3) Die Änderung des § 33 Abs. 3, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.

@@ -2227,7 +2227,7 @@ Die Ausübung des Eigenjagdrechtes (§ 62) und die Pachtung von Jagdeinschlüsse
 Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werden, stehen bei unverpachteten Eigenjagden der oder dem Eigenjagdberechtigten, im Falle der Verpachtung der Eigenjagd aber der Pächterin oder dem Pächter zu. Bei Genossenschaftsjagden stehen derartige Schadenersatzansprüche der Pächterin oder dem Pächter, wenn aber die Genossenschaftsjagd durch eine Genossenschaftsjagdverwalterin oder einen Genossenschaftsjagdverwalter ausgeübt wird, der Jagdgenossenschaft zu. Solche Ersatzansprüche können nur im ordentlichen Rechtsweg geltend gemacht werden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"LBG40008499","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 188","id":"LBG40009953","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **XV. Hauptstück**
 **Jagdabgabe**
@@ -2237,7 +2237,7 @@ Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werde
 (2) Die Jagdabgabe ist bei verpachteten Jagden (einschließlich Jagdeinschlüssen) von der Jagdpächterin oder dem Jagdpächter - im Falle der Unterverpachtung gemäß § 54 von der Pächterin oder dem Pächter -, bei nicht verpachteten Eigenjagdgebieten von der oder dem Eigenjagdberechtigten zu entrichten.
 (3) Die Jagdabgabe ist jährlich zu entrichten. Sie beträgt 2 v.H. des Jagdwertes (§ 189) des laufenden Jagdjahres.
 (4) Die Jagdabgabe ist vom Burgenländischen Landesjagdverband jährlich zum Fälligkeitstermin vorzuschreiben (§ 130 Abs. 3).
-(5) Auf das Verfahren zur Vorschreibung, Einhebung und Einbringung der Jagdabgabe sind die Bestimmungen der Landesabgabenordnung, LGBl. Nr. 2/1963 in der jeweils geltenden Fassung, sinngemäß anzuwenden.
+(5) Auf das Verfahren zur Vorschreibung, Einhebung und Einbringung der Jagdabgabe sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, anzuwenden.
 
 ## § 189
 <!-- {"label":"§ 189","id":"LBG40004914","since":"2005-02-01"} -->
@@ -2272,15 +2272,15 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 192
-<!-- {"label":"§ 192","id":"LBG40004917","since":"2005-02-01"} -->
+<!-- {"label":"§ 192","id":"LBG40009954","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
-XVI. Hauptstück
-Wirksamkeitsbeginn und außer Kraft
-tretende Vorschriften
-Bgld. Jagdgesetz 1988;
-Burgenländische Jagdverordnung
-§ 192. (1) Dieses Gesetz tritt am 1. Februar 2005 in Kraft.
+**XVI. Hauptstück**
+**Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
+**§ 192**
+**Inkrafttreten; Außerkrafttreten**
+(1) Dieses Gesetz tritt am 1. Februar 2005 in Kraft.
 (2) (Verfassungsbestimmung) Mit Inkrafttreten dieses Gesetzes tritt das Bgld. Jagdgesetz 1988, LGBl. Nr. 11/1989, zuletzt geändert mit Landesgesetz LGBl. Nr. 94/2002, außer Kraft.
+(3) Die Änderungen des Inhaltsverzeichnisses und des § 188 Abs. 5, in der Fassung des Gesetzes LGBl. Nr. 10/2010, treten mit 1. Jänner 2010 in Kraft.
 
 ## § 193
 <!-- {"label":"§ 193","id":"LBG40008500","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->

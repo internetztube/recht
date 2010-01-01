@@ -21,7 +21,7 @@ language_status: "official"
 Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gemeinde zu verstehen, durch welche die in der Gemeinde anfallenden Abwässer (Schmutzwässerung und Niederschlagswässer) gesammelt, abgeleitet und gereinigt werden. Diesem Zweck dienende Einrichtungen eines anderen Rechtsträgers, an denen die Gemeinde beteiligt ist, sind wie Teile der Kanalisationsanlage zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009583","since":"1990-03-31","amended_by":"LGBl. Nr. 37/1990"} -->
+<!-- {"label":"§ 2","id":"LBG40009955","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **2. Abschnitt**
 **Kanalisationsbeiträge**
@@ -34,7 +34,7 @@ Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gem
 (5) Für die Kanalisationsbeiträge haftet neben dem bisherigen Eigentümer der neue Eigentümer zur ungeteilten Hand.
 (6) Das Beitragsausmaß ergibt sich aus dem mit der Berechnungsfläche vervielfachten Beitragssatz.
 (7) Das Recht, die Kanalisationsbeiträge festzusetzen, verjährt binnen fünf Jahren.
-(8) § 161 der Landesabgabenordnung, LGBl. Nr. 2/1963, in der Fassung des Gesetzes LGBl. Nr. 24/1983 ist hinsichtlich der Kanalisationsbeiträge mit der Maßgabe anzuwenden, daß Zahlungserleichterungen bei Zutreffen der dort genannten Voraussetzungen zu gewähren sind. Für die Dauer des Bestehens von Zahlungserleichterungen ist die Verjährung des Rechtes, fällige Kanalisationsbeiträge einzuheben und zwangsweise einzubringen, gehemmt.
+(8) § 212 Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, ist hinsichtlich der Kanalisationsbeiträge mit der Maßgabe anzuwenden, daß Zahlungserleichterungen bei Zutreffen der dort genannten Voraussetzungen zu gewähren sind. Für die Dauer des Bestehens von Zahlungserleichterungen ist die Verjährung des Rechtes, fällige Kanalisationsbeiträge einzuheben und zwangsweise einzubringen, gehemmt.
 (9) Anschlußgrundflächen sind Flächen im Sinne des § 1 Abs. 4 Bgld. Kanalanschlußgesetz 1989.
 
 ## § 3
@@ -190,12 +190,13 @@ Die in diesem Gesetz den Gemeinden übertragenen Aufgaben sind solche des eigene
 (6) Soweit vor Inkrafttreten dieses Gesetzes die Entrichtung der (vorläufigen) Kanalanschlußgebühr bzw. Sondergebühr in Raten gewährt wurde, verjährt das Recht, diese Abgaben einzuheben und zwangsweise einzubringen binnen fünf Jahren nach Ablauf des Kalenderjahres, in dem die letzte Rate zu entrichten ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12002794","since":"1984-12-01"} -->
+<!-- {"label":"§ 16","id":"LBG40009956","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 16**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. Dezember 1984 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können von dem der Kundmachung dieses Gesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens mit diesem Gesetz in Kraft.
+(3) Die Änderung des § 2 Abs. 8, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG12002795","since":"1984-12-01"} -->

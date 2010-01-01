@@ -30,7 +30,7 @@ language_status: "official"
 (3) Wird der Antrag auf Grundsteuerbefreiung nicht fristgerecht eingebracht (§ 3 Abs. 2), so kann die Steuerbefreiung nur mit Wirksamkeit von dem auf die Einbringung des Antrages nächstfolgenden 1. Jänner für die restliche Dauer des Befreiungszeitraumes gemäß Abs.1 und 2 gewährt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007683","since":"2007-01-01","amended_by":"LGBl. Nr. 21/2007"} -->
+<!-- {"label":"§ 3","id":"LBG40009951","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 3**
 **Verfahren**
@@ -39,7 +39,7 @@ language_status: "official"
 (3) Dem Antrag gemäß Abs. 1 sind anzuschließen:
 - 1. im Falle der Zusicherung der Förderung gemäß § 1 Abs. 1 die Zweitschrift der Erklärung zur Feststellung des Einheitswertes (§ 80 Bewertungsgesetz 1955) und die Zusicherung der Wohnbauförderung;
 - 2. im Falle der beantragten Feststellung des Vorliegens der Voraussetzungen der Förderbarkeit nach § 1 Abs. 2 die Zweitschrift der Erklärung zur Feststellung des Einheitswerts (§ 80 Bewertungsgesetz 1955) und die Feststellung der Landesregierung über das Vorliegen der Voraussetzung der Förderbarkeit.
-(4) Für das Verfahren gilt die Landesabgabenordnung - LAO, LGBl. Nr. 2/1963 in der jeweils geltenden Fassung.
+(4) Für das Verfahren gilt die Bundesabgabenordnung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12005311","since":"1996-01-01"} -->
@@ -76,7 +76,7 @@ Die Entscheidung über die Grundsteuerbefreiung fällt in den eigenen Wirkungsbe
 (4) Werden Baulichkeiten, die nach dem Grundsteuerbefreiungsgesetz 1952, LBGl. Nr. 6/1953 in der Fassung der Gesetze LGBl. Nr. 8/1955, 12/1967, 19/1969, 4/1980 und der Kundmachung LGBl Nr. 48/1969, befreit sind, ihrer Zweckbestimmung als Wohnraum entzogen, so erlischt die Grundsteuerbefreiung mit Ablauf des Kalenderjahres der Entziehung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40007685","since":"2007-01-01","amended_by":"LGBl. Nr. 21/2007"} -->
+<!-- {"label":"§ 8","id":"LBG40009952","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 8**
 **Inkrafttreten**
@@ -85,3 +85,4 @@ Die Entscheidung über die Grundsteuerbefreiung fällt in den eigenen Wirkungsbe
 - 1. Grundsteuerbefreiungsgesetz 1950, LGBl. Nr. 6/1951 in der Fassung des Gesetzes LGBl. Nr. 14/1967 und der Kundmachung LGBl. Nr. 25/1967,
 - 2. Grundsteuerbefreiungsgesetz 1952, LGBl. Nr. 6/1953 in der Fassung der Gesetze LGBl. Nr. 8/1955, 12/1967, 19/1969, 4/1980 und der Kundmachung LGBl. Nr. 48/1969.
 (3) Die Bestimmungen des Gesetzes LGBl. Nr. 21/2007 treten mit 1. Jänner 2007 in Kraft.
+(4) Die Änderung des § 3 Abs. 4, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.

@@ -1253,13 +1253,13 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (3) Fällt der Befragungstag mit dem Tag der Wahl zusammen, gebühren den Gemeinden für die Befragung keine zusätzliche Entschädigung.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40005483","since":"2002-07-16"} -->
+<!-- {"label":"§ 109","id":"LBG40009957","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **4. Hauptstück**
 **Verfahrens-, Übergangs- und Schlussbestimmungen**
 **§ 109**
 **Allgemeine Verfahrensbestimmungen**
-(1) Für das Verfahren der Landwirtschaftskammer zur Vorschreibung der Kammerumlage gemäß § 25 Abs. 10 und zur Vorschreibung der Kammerbeiträge gemäß § 26 ist die Landesabgabenordnung, LGBl. Nr. 2/1963, in der jeweils geltenden Fassung, anzuwenden.
+(1) Für das Verfahren der Landwirtschaftskammer zur Vorschreibung der Kammerumlage gemäß § 25 Abs. 10 und zur Vorschreibung der Kammerbeiträge gemäß § 26 sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, anzuwenden.
 (2) Bei Besorgung sonstiger behördlicher Aufgaben ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001, anzuwenden.
 
 ## § 110
@@ -1274,11 +1274,12 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (5) Die gemäß § 26 Abs. 2 des Gesetzes über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, erlassenen Vorschriften über den Pensionsfonds gelten für jene Bediensteten weiter, deren Pensionsansprüche nach diesen Vorschriften bestehen, sofern mit ihnen nicht einvernehmlich andere Regelungen getroffen wurden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40005485","since":"2002-07-16"} -->
+<!-- {"label":"§ 111","id":"LBG40009958","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
-Mit dem Inkrafttreten dieses Gesetzes treten das Gesetz über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, und das Gesetz über die Wahlordnung für die Landwirtschaftskammer (Bauernkammer) für das Burgenland, LGBl. Nr. 72/1926, zuletzt geändert mit Gesetz LGBl. Nr. 10/1972, außer Kraft.
+(1) Mit dem Inkrafttreten dieses Gesetzes treten das Gesetz über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, und das Gesetz über die Wahlordnung für die Landwirtschaftskammer (Bauernkammer) für das Burgenland, LGBl. Nr. 72/1926, zuletzt geändert mit Gesetz LGBl. Nr. 10/1972, außer Kraft.
+(2) Die Änderung des § 109 Abs. 1, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->
