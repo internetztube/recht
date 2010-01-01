@@ -134,13 +134,18 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 (2) Wenn von der Errichtung oder Aufrechterhaltung einer Fachgruppe abgesehen wird, ist die Vertretung der einschlägigen fachlichen Interessen dem gleichartigen Fachverband übertragen, der sich in dem betreffenden Bundesland eigener Organe (Fachvertreter) zu bedienen hat. Diesen Organen stehen die gleichen Befugnisse zu, wie sie im § 45 Abs. 3 für den Fachgruppenausschuss festgelegt sind. Die Mitglieder des Fachverbandes in einem Bundesland, für die in diesem Bundesland keine Fachgruppe errichtet ist, bilden in ihrer Gesamtheit die Fachvertretung. Für die Fachvertretung gilt § 1 Abs. 2; ihr kommt jedoch keine Rechtspersönlichkeit zu. Die Zahl der Fachvertreter ist im Fachorganisations-Wahlkatalog festzusetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40025849","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40078073","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Fachorganisationsordnung
+**Fachorganisationsordnung**
 § 15. (1) Das Wirtschaftsparlament der Bundeskammer hat nach Anhörung der Landeskammern und der Bundessparten in der Fachorganisationsordnung die Errichtung der Fachverbände und Fachgruppen, insbesondere ihre Zahl und Bezeichnung sowie ihren Wirkungsbereich zu regeln. Hierbei ist insbesondere darauf Bedacht zu nehmen, dass wirtschaftlich verwandte Berufszweige zusammengefasst werden, eine wirksame Vertretung der Interessen der betreffenden Mitglieder möglich und die Bedeckung des Aufwandes gewährleistet ist.
-(2) Innerhalb eines Fachverbandes kann im Bereich einer, mehrerer oder sämtlicher Landeskammern mehr als eine Fachgruppe oder Fachvertretung vorgesehen werden, wenn dies für eine wirksame Interessenvertretung wegen der wirtschaftlichen Bedeutung oder der Mitgliederanzahl der in den Wirkungsbereich des Fachverbandes fallenden Berufszweige zweckmäßig ist.
-(3) In der Fachorganisationsordnung ist für den Fall, dass es die Mitgliederzahl oder die wirtschaftliche Lage einzelner Berufszweige erfordert, die Ermächtigung vorzusehen, dass im Bereich jeweils einer Landeskammer Fachvertretungen, die in den Wirkungsbereich mehrerer Fachverbände fallen, zusammengeschlossen werden können. Derartige Zusammenschlüsse können nur nach der Urwahl und innerhalb der gleichen Sparte erfolgen. Sie können ausschließlich zu Beginn einer Funktionsperiode für die Dauer derselben in Kraft treten. Zusammenschlüsse bedürfen übereinstimmender Beschlüsse der betroffenen Fachvertretungen. Nähere Bestimmungen kann die Fachorganisationsordnung treffen.
-(4) Die Fachverbände gelten mit dem In-Kraft-Treten der Fachorganisationsordnung als errichtet.
+(2) Das Erweiterte Präsidium der Bundeskammer hat die in Abs. 1 und § 43 Abs. 1 genannten Kriterien für die Errichtung von Fachverbänden und von Fachgruppen als Körperschaften öffentlichen Rechts sowie für den Widerruf von Errichtungsbeschlüssen unter Bedachtnahme auf die gegenwärtige und die zu erwartende Wirtschaftsstruktur näher auszuführen. Die Kriterien für insbesondere die Größe (Mitgliederzahl) der Fachorganisationen, die Fähigkeit, den Aufwand der Fachorganisationen nachhaltig zu bedecken, sowie für die wirtschaftliche Bedeutung und die Interessenlage der zu Fachorganisationen zusammengefassten Berufszweige sind im Interesse der Gewährleistung einer wirksamen und effizienten Vertretung der Interessen der betreffenden Mitglieder festzusetzen.
+(3) Sind die in Abs. 1 genannten und gemäß Abs. 2 näher ausgeführten Kriterien für die Errichtung eines Fachverbandes einschließlich der zugehörigen Fachgruppen nicht erfüllt, kann aufgrund eines Beschlusses des Erweiterten Präsidiums der Bundeskammer ein Fachverband dann errichtet werden, wenn im Bereich der Landeskammern vorbehaltlich Abs. 4 grundsätzlich keine Fachgruppen eingerichtet werden, die wirksame Vertretung der Interessen der betreffenden Mitglieder sowie deren gesamtwirtschaftliche Bedeutung die Errichtung eines Fachverbandes rechtfertigen und die Bedeckung des Aufwands des Fachverbandes gewährleistet ist.
+(4) In den Fällen des Abs. 3 kann im Bereich einer oder mehrerer Landeskammern eine Fachgruppe errichtet werden, wenn dies für eine wirksame Interessenvertretung wegen der besonderen regionalen Bedeutung der in den Wirkungsbereich des Fachverbandes fallenden Berufszweige notwendig ist und das Erweiterte Präsidium der Bundeskammer die Errichtung der Fachgruppe im Einzelfall genehmigt hat.
+(5) Jedem Fachverband hat im Bereich der Landeskammern jeweils eine Fachgruppe oder eine Fachvertretung zu entsprechen. Auf Antrag des Erweiterten Präsidiums der Bundeskammer kann innerhalb eines Fachverbandes im Bereich einer oder mehrerer Landeskammern mehr als eine Fachgruppe oder Fachvertretung vorgesehen werden, wenn dies für eine wirksame Interessenvertretung wegen der einzigartigen Interessenlage der in den Wirkungsbereich des Fachverbandes fallenden Berufszweige notwendig ist.
+(6) In der Fachorganisationsordnung ist für den Fall, dass es die Mitgliederzahl oder die wirtschaftliche Lage einzelner Berufszweige erfordert, die Ermächtigung vorzusehen, dass im Bereich jeweils einer Landeskammer Fachvertretungen, die in den Wirkungsbereich mehrerer Fachverbände fallen, zusammengeschlossen werden können. Derartige Zusammenschlüsse können nur nach der Urwahl und innerhalb der gleichen Sparte erfolgen. Sie können ausschließlich zu Beginn einer Funktionsperiode für die Dauer derselben in Kraft treten. Zusammenschlüsse bedürfen übereinstimmender Beschlüsse der betroffenen Fachvertretungen. Nähere Bestimmungen kann die Fachorganisationsordnung treffen.
+(7) Die Fachverbände gelten mit dem In-Kraft-Treten der Fachorganisationsordnung als errichtet.
+(8) Im dritten Kalenderjahr nach der Konstituierung des Wirtschaftsparlaments der Bundeskammer ist vom Erweiterten Präsidium der Bundeskammer nach vorheriger Prüfung zu entscheiden, ob die Fachverbände und Fachgruppen den gemäß Abs. 2 festgelegten Kriterien entsprechen.
+(9) Die gemäß Abs. 2 festgelegten Kriterien sind für die Wirtschaftskammern verbindlich und von diesen umzusetzen. Die Wirtschaftskammern haben die notwendigen Anpassungen vorzunehmen, wenn die Prüfung gemäß Abs. 8 ergibt, dass Fachverbände und Fachgruppen den gemäß Abs. 2 festgelegten Kriterien nicht mehr entsprechen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40025850","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -396,7 +401,7 @@ sowie in jeder Sparte
 (2) Das Präsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40078078","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40078079","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
 Erweitertes Präsidium
 § 36. (1) Das Erweiterte Präsidium der Bundeskammer besteht aus den
@@ -482,12 +487,12 @@ Erweitertes Präsidium
 (5) Der Generalsekretär und seine Stellvertreter sind berechtigt, im Interesse einer raschen und zweckmäßigen Geschäftsführung bestimmte Angelegenheiten ihres Wirkungsbereiches an Mitarbeiter zur Besorgung und Erledigung zu übertragen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40025902","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40078081","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-4. Abschnitt
-Fachgruppen
-Errichtung, Aufgaben und Mitglieder
-§ 43. (1) Die Landeskammern sind nach Maßgabe der Fachorganisationsordnung berechtigt, Fachgruppen zu errichten, wenn es die wirtschaftliche Bedeutung des Berufszweiges erfordert und die Bedeckung des Aufwandes gewährleistet ist. Der Beschluss über die Errichtung bedarf der Bestätigung durch das Erweiterte Präsidium der Bundeskammer. Dasselbe gilt für den Widerruf eines Beschlusses auf Errichtung einer Fachgruppe. Derartige Beschlüsse sind in einem Anhang zur Fachorganisationsordnung aufzunehmen.
+**4. Abschnitt**
+**Fachgruppen**
+**Errichtung, Aufgaben und Mitglieder**
+§ 43. (1) Die Landeskammern sind nach Maßgabe der Fachorganisationsordnung sowie der Beschlüsse des Erweiterten Präsidiums der Bundeskammer gemäß § 15 Abs. 2 berechtigt, Fachgruppen zu errichten, wenn es die wirtschaftliche Bedeutung und die Interessenlage des Berufszweiges erfordern sowie die Bedeckung des Aufwandes gewährleistet ist. Der Beschluss über die Errichtung bedarf der Bestätigung durch das Erweiterte Präsidium der Bundeskammer. Dasselbe gilt für den Widerruf eines Beschlusses auf Errichtung einer Fachgruppe. Derartige Beschlüsse sind in einem Anhang zur Fachorganisationsordnung aufzunehmen.
 (2) Wenn keine Fachgruppe errichtet wurde, ist die Vertretung der einschlägigen fachlichen Interessen dem gleichartigen Fachverband übertragen. Dieser hat sich in dem betreffenden Bundesland eigener Organe, der Fachvertreter, zu bedienen.
 (3) Die Fachgruppen haben im eigenen Wirkungsbereich die fachlichen Interessen ihrer Mitglieder zu vertreten. Als fachliche Angelegenheiten gelten insbesondere:
 - 1. die Förderung der wirtschaftlichen, sozialen und humanitären Angelegenheiten der Mitglieder, die Stärkung des Gemeinschaftsgeistes und des Ansehens in der Gesellschaft,
@@ -555,7 +560,7 @@ Errichtung, Aufgaben und Mitglieder
 (3) Die Fachverbände gelten mit dem In-Kraft-Treten der Fachorganisationsordnung als errichtet.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40078082","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 48","id":"NOR40078083","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
 Organe
 § 48. (1) Organe des Fachverbandes sind:
@@ -706,16 +711,17 @@ Organe
 (2) Die Präsidenten der Landeskammern und der Bundeskammer haben in Fällen der Dringlichkeit in Angelegenheiten, die in den Aufgabenbereich der jeweiligen Präsidien gemäß § 23 und § 35 fallen, gegen nachträgliche Kenntnisnahme durch das zuständige Organ tätig zu werden. Das gilt sinngemäß für die Obmänner von Fachgruppen und Fachverbänden und für die Spartenobmänner, wenn sie in Fällen der Dringlichkeit für den Ausschuss (das Spartenpräsidium) tätig werden müssen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40025920","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 65","id":"NOR40078086","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Delegierung
+**Delegierung**
 § 65. (1) Kollegialorgane können die Beschlussfassung in Angelegenheiten ihres Zuständigkeitsbereiches jedem engeren Organ der betreffenden Organisation übertragen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 (2) Die Kollegialorgane können darüber hinaus die Beschlussfassung in bestimmten Angelegenheiten auch an aus ihrer Mitte gebildete Ausschüsse, die Kollegialorgane der Fachorganisationen auch an Berufsgruppenausschüsse übertragen.
 (3) Delegierungsbeschlüsse gemäß Abs. 1 sind mit einer Mehrheit von mindestens zwei Drittel der abgegebenen gültigen Stimmen, Delegierungsbeschlüsse gemäß Abs. 2 nur einstimmig zu fassen.
-(4) Die Delegierung von Aufgaben der Fachgruppentagung an den Fachgruppenausschuss ist jeweils bis zur Dauer einer Funktionsperiode zulässig. Eine Delegierung der Beschlussfassung über die Grundumlage gemäß § 45 Abs. 5 Z 3 ist nicht zulässig.
-(5) Die Delegierung der Beschlussfassung über den Voranschlag und den Rechnungsabschluss an ein Einzelorgan ist nicht zulässig.
-(6) Engere Organe können, sofern nichts anderes bestimmt ist, die Beschlussfassung in bestimmten Angelegenheiten weiteren Organen der betreffenden Organisation übertragen, sofern dies im Hinblick auf die Bedeutung einer bestimmten Angelegenheit zweckmäßig erscheint.
-(7) Ein Delegierungsbeschluss kann vom delegierenden Organ jederzeit widerrufen werden.
+(4) Die Delegierung von Aufgaben der Fachgruppentagung an den Fachgruppenausschuss ist jeweils bis zur Dauer einer Funktionsperiode zulässig.
+(5) Eine Delegierung der Beschlussfassung über die Grundumlage gemäß § 45 Abs. 5 Z 3 sowie § 48 Abs. 4 Z 3 ist nicht zulässig.
+(6) Die Delegierung der Beschlussfassung über den Voranschlag und den Rechnungsabschluss an ein Einzelorgan ist nicht zulässig.
+(7) Engere Organe können, sofern nichts anderes bestimmt ist, die Beschlussfassung in bestimmten Angelegenheiten weiteren Organen der betreffenden Organisation übertragen, sofern dies im Hinblick auf die Bedeutung einer bestimmten Angelegenheit zweckmäßig erscheint.
+(8) Ein Delegierungsbeschluss kann vom delegierenden Organ jederzeit widerrufen werden.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40025921","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1448,29 +1454,29 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (8) Die Bundeskammer kann zur Bedeckung ihrer Aufwendungen eine Umlage nach Abs. 7 festlegen. Abs. 7 ist mit der Maßgabe anzuwenden, dass die Umlage 0,15 vH der dort angeführten Beitragsgrundlage nicht übersteigen darf.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40026000","since":"2004-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 123","id":"NOR40078108","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Grundumlagen
+**Grundumlagen**
 § 123. (1) Die Mitglieder der Fachgruppen (Fachverbände) haben eine Grundumlage zu entrichten, die
-- 1. zur Bedeckung der in den Voranschlägen vorgesehenen und durch sonstige Erträge nicht gedeckten Aufwendungen der Fachgruppen
-(im Falle des § 14 Abs. 2 zur Bedeckung des Aufwands der durch
-sonstige Erträge nicht gedeckten Kosten der Landeskammer, die ihr durch die Vertretung der Interessen der betreffenden Fachverbandsmitglieder erwachsen), ferner
-- 2. zur Bedeckung der in den Voranschlägen vorgesehenen und durch sonstige Erträge nicht gedeckten Aufwendungen der Fachverbände dient.
-(2) Zur Beratung der Höhe der Anteile der Fachverbände an den Grundumlagen sind bei den Fachverbänden Ausschüsse (Grundumlagenausschüsse) eingerichtet. Den einzelnen Ausschüssen gehören die Mitglieder des Ausschusses des jeweiligen Fachverbandes sowie die Obmänner der entsprechenden Fachgruppen und die Vorsitzenden der jeweiligen Fachvertreter an. Der Grundumlagenausschuss ist berechtigt, mit der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen Beschlüsse über die Höhe des Anteils des Fachverbandes an den Grundumlagen zu fassen. Dieser Beschluss gilt als Antrag an den zur Beschlussfassung gemäß Abs. 3 berufenen Fachverbandsausschuss. Die näheren Bestimmungen hat die Umlagenordnung zu treffen.
-(3) Die Höhe des zur Bedeckung der Aufwendungen der Fachverbände erforderlichen Anteils an den Grundumlagen ist von den Ausschüssen der Fachverbände unter Berücksichtigung der Anträge der Grundumlagenausschüsse gemäß Abs. 2 bis zum 15. September jeden Jahres für das folgende Jahr zu beschließen. Werden diese Beschlüsse nicht fristgerecht gefasst, hat ein Grundumlagenausschuss keinen Antrag gemäß Abs. 2 gestellt oder wird seinen Anträgen nicht entsprochen, entscheidet das Erweiterte Präsidium der Bundeskammer. Die auf die Fachverbände entfallenden Anteile an Grundumlagen sind nach Maßgabe der Eingänge vierteljährlich zu verrechnen und an die Bundeskammer abzuführen.
-(4) Die Grundumlage ist von der Fachgruppentagung (im Falle des § 14 Abs. 2 vom Präsidium der Landeskammer im Einvernehmen mit den jeweiligen Fachvertretern) unter Zugrundelegung des Anteils des Fachverbandes an der Grundumlage zu beschließen. Der Beschluss der Fachgruppentagung über die Grundumlage bedarf der Genehmigung des Präsidiums der Landeskammer. Die Genehmigung ist zu erteilen, wenn die rechtlichen Voraussetzungen erfüllt sind.
-(5) Die Grundumlage ist für jede Berechtigung nach § 2 zu entrichten. Dies gilt auch, wenn die Mitgliedschaft zu mehreren Fachgruppen (Fachverbänden) durch nur eine Berechtigung begründet ist. Der Erlangung einer Berechtigung nach § 2 ist die Begründung einer weiteren Betriebsstätte gleichzuhalten. Bei verpachteten Berechtigungen ist die Grundumlage nur vom Pächter zu entrichten.
-(6) Das Wirtschaftsparlament der Landeskammer hat nach Anhörung des betroffenen Spartenpräsidiums zu regeln, in welchen Fachgruppen oder Fachvertretungen die Inhaber von Berechtigungen für das fachlich unbeschränkte Handels- und Handelsagentengewerbe umlagepflichtig sind. Die Regelung hat insbesondere auf den Umfang des jeweiligen Warensortiments Bedacht zu nehmen.
-(7) Die Grundumlage ist unbeschadet der Bestimmung des letzten Satzes des Abs. 12 eine unteilbare Jahresumlage; sie ist auch für das Kalenderjahr zu entrichten, in dem die Berechtigung erworben wird oder erlischt.
-(8) Die Grundumlage kann festgesetzt werden:
+- 1. zur Bedeckung der in den Voranschlägen vorgesehenen und durch sonstige Erträge nicht gedeckten Aufwendungen der Fachgruppen,
+- 2. im Falle des § 14 Abs. 2 zur Bedeckung des Aufwands der durch sonstige Erträge nicht gedeckten Kosten der Landeskammer, die ihr durch die Vertretung der Interessen der betreffenden Fachverbandsmitglieder erwachsen, ferner
+- 3. zur Bedeckung der in den Voranschlägen vorgesehenen und durch sonstige Erträge nicht gedeckten Aufwendungen der Fachverbände dient.
+(2) Die Höhe des zur Bedeckung der Aufwendungen der Fachverbände erforderlichen Anteils an den Grundumlagen ist von den Ausschüssen der Fachverbände mit der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen bis zum 30. Juni jeden Jahres für das folgende Jahr zu beschließen. Werden diese Beschlüsse nicht fristgerecht gefasst, entscheidet das Erweiterte Präsidium der Bundeskammer.
+(3) Die Grundumlage ist nach Maßgabe des Abs. 5 von der Fachgruppentagung unter Zugrundelegung des Anteils des Fachverbandes an der Grundumlage zu beschließen. Der Beschluss der Fachgruppentagung über die Grundumlage bedarf der Genehmigung des Präsidiums der Landeskammer. Die Genehmigung ist zu erteilen, wenn die rechtlichen Voraussetzungen erfüllt sind.
+(4) In den Fällen des § 14 Abs. 2 ist der zur Bedeckung des Aufwands gemäß Abs. 1 Z 2 erforderliche Anteil der Landeskammer an der Grundumlage vom Präsidium der Landeskammer im Einvernehmen mit den jeweiligen Fachvertretern bis zum 15. April jeden Jahres für das folgende Jahr zu beschließen. Das Erweiterte Präsidium der Bundeskammer hat für den Anteil der Landeskammern an der Grundumlage nach Anhörung der Landeskammern und der Bundessparten Höchstgrenzen festzulegen. Nähere Bestimmungen können in der Umlagenordung getroffen werden.
+(5) In den Fällen des § 14 Abs. 2 ist die Grundumlage zur Bedeckung der Aufwendungen gemäß Abs. 1 Z 2 und 3 unter Zugrundelegung der Beschlüsse der Landeskammern gemäß Abs. 4 vom Fachverbandsausschuss mit der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen zu beschließen. Der Beschluss des Fachverbandsausschusses über die Grundumlage bedarf der Genehmigung des Erweiterten Präsidiums der Bundeskammer. Die Genehmigung ist zu erteilen, wenn die rechtlichen Voraussetzungen erfüllt sind.
+(6) In den Fällen des § 14 Abs. 2 können die Präsidien der Landeskammern zur Bedeckung von besonderen, durch die Anteile der Landeskammern an der Grundumlage gemäß Abs. 4 nicht gedeckten Aufwendungen der Fachvertretungen aufgrund eines Antrags der(s) Fachvertreter(s) eine Sondergrundumlage beschließen. Vor der Beantragung der Sondergrundumlage durch die Fachvertreter ist der Fachverband rechtzeitig vom Vorhaben in Kenntnis zu setzen und die Meinung der Mitglieder der jeweiligen Fachvertretung auf geeignete Weise zu erkunden.
+(7) Die Grundumlage ist für jede Berechtigung nach § 2 zu entrichten. Dies gilt auch, wenn die Mitgliedschaft zu mehreren Fachgruppen (Fachverbänden) durch nur eine Berechtigung begründet ist. Der Erlangung einer Berechtigung nach § 2 ist die Begründung einer weiteren Betriebsstätte gleichzuhalten. Bei verpachteten Berechtigungen ist die Grundumlage nur vom Pächter zu entrichten.
+(8) Das Wirtschaftsparlament der Landeskammer hat nach Anhörung des betroffenen Spartenpräsidiums zu regeln, in welchen Fachgruppen oder Fachvertretungen die Inhaber von Berechtigungen für das fachlich unbeschränkte Handels- und Handelsagentengewerbe umlagepflichtig sind. Die Regelung hat insbesondere auf den Umfang des jeweiligen Warensortiments Bedacht zu nehmen.
+(9) Die Grundumlage ist unbeschadet der Bestimmung des letzten Satzes des Abs. 14 eine unteilbare Jahresumlage; sie ist auch für das Kalenderjahr zu entrichten, in dem die Berechtigung erworben wird oder erlischt.
+(10) Die Grundumlage kann festgesetzt werden:
 - 1. ausgehend von einer allgemein leicht feststellbaren Bemessungsgrundlage (zum Beispiel Brutto-Lohn- und Gehaltssumme, Umsatzsumme, durchschnittliche Zahl der Beschäftigten oder von Betriebsmitteln, Rohstoffeinsatz, Sozialversicherungsbeiträge, Betriebsvermögen, Anzahl der Betriebsstätten oder der Berechtigungen) in einem Hundert- oder Tausendsatz der Bemessungsgrundlage oder mit festen Beträgen,
 - 2. in einem festen Betrag,
 - 3. in einer auch mehrfachen Kombination der Varianten nach Z 1 und Z 2.
-(8a) Die Bemessungsgrundlage(n) der Grundumlage je Fachverband und den ihm entsprechenden Fachgruppen oder Fachvertretungen ist (sind) einheitlich. Sie ist vom Fachverbandsausschuss im Einvernehmen mit den Fachgruppen und den Fachvertretern festzusetzen. Kann das Einvernehmen über (eine) einheitliche Bemessungsgrundlage(n) nicht hergestellt werden, entscheidet das Erweiterte Präsidium der Bundeskammer.
-(9) Wird die Grundumlage mit einem festen Betrag festgesetzt, so ist dieser von physischen Personen, offenen Handelsgesellschaften, Kommanditgesellschaften sowie von eingetragenen Erwerbsgesellschaften in einfacher Höhe (Normalsatz), von juristischen Personen in doppelter Höhe zu entrichten.
-(10) Wird die Grundumlage in einem Tausendsatz von der Brutto-Lohn- und Gehaltssumme oder in einem Tausendsatz von der Umsatzsumme festgesetzt, so darf sie nicht mehr als 10 vT der Brutto-Lohn- und Gehaltssumme bzw. nicht mehr als 4 vT der Summe der Gesamtumsätze betragen; bei allen anderen variablen Bemessungsgrundlagen und bei Kombination der Varianten nach Abs. 8 Z 1 und Z 2 darf die Grundumlage nicht mehr als 4 vT der Summe der Gesamtumsätze betragen; eine Überschreitung dieser Höchstgrenze ist nur in jenen Fällen zulässig, in denen die Grundumlage nicht mehr als 6 500 Euro beträgt. Wird die Grundumlage ausschließlich in einem festen Betrag festgesetzt (Abs. 8 Z 2), darf sie 6 500 Euro, und zwar auch in doppelter Höhe des Normalsatzes, nicht übersteigen. Die in diesem Absatz vorgesehenen Höchstsätze gelten für jede Berechtigung nach § 2.
-(11) Im Falle des § 14 Abs. 2 kommt der sonst der Fachgruppe zufließende Anteil an der Grundumlage der Landeskammer zu.
-(12) Für ruhende Berechtigungen ist, wenn diese Voraussetzung für das ganze Kalenderjahr zutrifft, die Grundumlage nur in halber Höhe festzusetzen. Besteht die Mitgliedschaft zu einer Fachgruppe nicht länger als die Hälfte eines Kalenderjahres, ist die Grundumlage für dieses Kalenderjahr nur in halber Höhe zu entrichten.
+(11) Die Bemessungsgrundlage(n) der Grundumlage je Fachverband und den ihm entsprechenden Fachgruppen oder Fachvertretungen ist (sind) einheitlich. Sie ist vom Fachverbandsausschuss im Einvernehmen mit den Fachgruppen und den Fachvertretern festzusetzen. Kann das Einvernehmen über (eine) einheitliche Bemessungsgrundlage(n) nicht hergestellt werden, entscheidet das Erweiterte Präsidium der Bundeskammer.
+(12) Wird die Grundumlage mit einem festen Betrag festgesetzt, so ist dieser von physischen Personen, offenen Handelsgesellschaften, Kommanditgesellschaften sowie von eingetragenen Erwerbsgesellschaften in einfacher Höhe (Normalsatz), von juristischen Personen in doppelter Höhe zu entrichten.
+(13) Wird die Grundumlage in einem Tausendsatz von der Brutto-Lohn- und Gehaltssumme oder in einem Tausendsatz von der Umsatzsumme festgesetzt, so darf sie nicht mehr als 10 vT der Brutto-Lohn- und Gehaltssumme bzw. nicht mehr als 4 vT der Summe der Gesamtumsätze betragen; bei allen anderen variablen Bemessungsgrundlagen und bei Kombination der Varianten nach Abs. 10 Z 1 und Z 2 darf die Grundumlage nicht mehr als 4 vT der Summe der Gesamtumsätze betragen; eine Überschreitung dieser Höchstgrenzen ist nur in jenen Fällen zulässig, in denen die Grundumlage nicht mehr als 6 500 Euro beträgt. Wird die Grundumlage ausschließlich in einem festen Betrag festgesetzt (Abs. 10 Z 2), darf sie 6 500 Euro, und zwar auch in doppelter Höhe des Normalsatzes, nicht übersteigen. Die in diesem Absatz vorgesehenen Höchstsätze gelten für jede Berechtigung nach § 2.
+(14) Für ruhende Berechtigungen ist, wenn diese Voraussetzung für das ganze Kalenderjahr zutrifft, die Grundumlage höchstens in halber Höhe festzusetzen. Besteht die Mitgliedschaft zu einer Fachgruppe nicht länger als die Hälfte eines Kalenderjahres, ist die Grundumlage für dieses Kalenderjahr nur in halber Höhe zu entrichten.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40026001","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1493,20 +1499,22 @@ sonstige Erträge nicht gedeckten Kosten der Landeskammer, die ihr durch die Ver
 (2) Kammerumlagen stellen Abgaben im Sinne der Bundesabgabenordnung dar, weshalb die entsprechenden Verfahrensvorschriften insoweit anzuwenden sind, als das Wirtschaftskammergesetz keine abweichenden Bestimmungen enthält. Insbesondere hat über Rechtsmittel, mit denen die Kammerumlagepflicht dem Grunde nach bestritten wird, der Präsident der Landeskammer zu entscheiden. Solche Rechtsmittel gelten als Berufungen nach § 128 Abs. 3; § 128 Abs. 3 und 5 sind sinngemäß anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40026002","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 127","id":"NOR40078110","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
 
-Vorschreibung und Einhebung der Grundumlage und der Gebühren für
-Sonderleistungen
-§ 127. (1) Die Grundumlage ist von der Direktion der Landeskammer vorzuschreiben und einzuheben. Für die Einhebung der Grundumlage kann in der Umlagenordnung eine Vergütung für die Landeskammern vorgesehen werden, deren Höhe drei Prozent der eingehobenen Beträge nicht überschreiten darf. Die Grundumlage wird einen Monat nach Vorschreibung fällig. Gebühren für Sonderleistungen werden mit der Erbringung der Sonderleistung, bei Vorschreibung zwei Wochen nach dieser fällig.
-(2) Für nicht rechtzeitig entrichtete Umlagen können in der Umlagenordnung angemessene Verzugszinsen vorgesehen werden.
-(3) Das Recht, eine fällige Umlage der in Abs. 1 bezeichneten Art (Grundumlage, Gebühr für Sonderleistung) einzuheben und zwangsweise einzubringen, verjährt in fünf Jahren ab dem Ende des Kalenderjahres, in welchem die Umlage fällig geworden ist.
-(4) Den zur Vorschreibung der in Abs. 1 angeführten Umlagen zuständigen Organisationen ist zur Einbringung nicht rechtzeitig entrichteter Umlagen die Einbringung im Verwaltungsweg gewährt (§ 1 Abs. 1 Z 3 und § 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53/1991). Zur Eintreibung nicht rechtzeitig entrichteter Umlagen ist ein Rückstandsausweis auszufertigen, der den Namen und die Anschrift des Umlagenschuldners, den rückständigen Betrag, die Art des Rückstandes sowie den Vermerk zu enthalten hat, dass der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist ein Exekutionstitel im Sinne des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
-(5) Vor Ausstellung eines Rückstandsausweises ist der rückständige Betrag schriftlich unter Vorschreibung einer Zahlungsfrist einzumahnen. Im Rückstandsausweis kann als Nebengebühr ein pauschalierter Kostenersatz für die durch das Mahnverfahren und die Eintreibung verursachten Verwaltungsauslagen sowie für die Verzugszinsen vorgeschrieben werden. Die Höhe des pauschalierten Kostenersatzes wird nach Maßgabe des durchschnittlichen Aufwandes einschlägiger Verfahren in den Umlagenordnungen der Landeskammern festgelegt.
-(6) Die in Abs. 1 angeführten Umlagen sind nach in der Umlagenordnung näher bestimmten Grundsätzen ganz oder teilweise nachzusehen, wenn ihre Einhebung nach Lage des Falles unbillig wäre. Über die Nachsicht entscheidet
-- 1. bei Grundumlagen der Fachgruppenobmann (bei Fachvertretungen der jeweilige Spartenobmann),
-- 2. bei Gebühren für Sonderleistungen das Einzelorgan der jeweiligen Körperschaft.
-(7) Gegen eine Entscheidung gemäß Abs. 6 ist kein ordentliches Rechtsmittel zulässig.
-(8) Die zur Entrichtung der in Abs. 1 angeführten Umlagen Verpflichteten haben auf Verlangen alle für die Errechnung der Umlage erforderlichen Angaben zu machen. Wenn dieser Verpflichtung nicht zeitgerecht und vollständig entsprochen wird, muss die Vorschreibung auf Grund einer Schätzung erfolgen. Diese ist unter Berücksichtigung der bedeutsamen Umstände vorzunehmen.
+**Vorschreibung und Einhebung der Grundumlage, der Sondergrundumlage und der Gebühren für Sonderleistungen**
+§ 127. (1) Die Grundumlage und die Sondergrundumlage gemäß § 123 Abs. 6 sind von der Direktion der Landeskammer vorzuschreiben und einzuheben. Für die Einhebung der Grundumlage kann in der Umlagenordnung eine Vergütung für die Landeskammern vorgesehen werden, deren Höhe drei Prozent der eingehobenen Beträge nicht überschreiten darf. Die Grundumlage und die Sondergrundumlage gemäß § 123 Abs. 6 werden einen Monat nach Vorschreibung fällig. Gebühren für Sonderleistungen werden mit der Erbringung der Sonderleistung, bei Vorschreibung zwei Wochen nach dieser fällig.
+(2) Die auf die Fachverbände entfallenden Anteile an Grundumlagen (im Falle des § 14 Abs. 2 die Grundumlage abzüglich der Anteile der Landeskammern an der Grundumlage gemäß § 123 Abs. 4) sind nach Maßgabe der Eingänge unverzüglich an die Bundeskammer zur Weiterleitung an die Fachverbände abzuführen. Die näheren Bestimmungen hat die Umlagenordnung zu treffen.
+(3) Für nicht rechtzeitig entrichtete Umlagen können in der Umlagenordnung angemessene Verzugszinsen vorgesehen werden.
+(4) Das Recht, eine fällige Umlage der in Abs. 1 bezeichneten Art (Grundumlage, Sondergrundumlage gemäß § 123 Abs. 6, Gebühr für Sonderleistung) einzuheben und zwangsweise einzubringen sowie der Anspruch auf Rückforderung zu Unrecht entrichteter Umlagen der in Abs. 1 bezeichneten Art, verjähren in fünf Jahren ab dem Ende des Kalenderjahres, in welchem die Umlage fällig geworden ist.
+(5) Den zur Vorschreibung der in Abs. 1 angeführten Umlagen zuständigen Organisationen ist zur Einbringung nicht rechtzeitig entrichteter Umlagen die Einbringung im Verwaltungsweg gewährt (§ 1 Abs. 1 Z 3 und § 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53/1991). Zur Eintreibung nicht rechtzeitig entrichteter Umlagen ist ein Rückstandsausweis auszufertigen, der den Namen und die Anschrift des Umlagenschuldners, den rückständigen Betrag, die Art des Rückstandes sowie den Vermerk zu enthalten hat, dass der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist ein Exekutionstitel im Sinne des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
+(6) Vor Ausstellung eines Rückstandsausweises ist der rückständige Betrag schriftlich unter Vorschreibung einer Zahlungsfrist einzumahnen. Im Rückstandsausweis kann als Nebengebühr ein pauschalierter Kostenersatz für die durch das Mahnverfahren und die Eintreibung verursachten Verwaltungsauslagen sowie für die Verzugszinsen vorgeschrieben werden. Die Höhe des pauschalierten Kostenersatzes wird nach Maßgabe des durchschnittlichen Aufwandes einschlägiger Verfahren in den Umlagenordnungen der Landeskammern festgelegt.
+(7) Die in Abs. 1 angeführten Umlagen sind nach in der Umlagenordnung näher bestimmten Grundsätzen ganz oder teilweise nachzusehen, wenn ihre Einhebung nach Lage des Falles unbillig wäre. Über die Nachsicht entscheidet
+- 1. bei Grundumlagen der Fachgruppenobmann,
+- 2. bei Gebühren für Sonderleistungen das Einzelorgan der jeweiligen Körperschaft,
+- 3. bei Sondergrundumlagen gemäß § 123 Abs. 6 der jeweilige Spartenobmann.
+(8) Gegen eine Entscheidung gemäß Abs. 7 ist kein ordentliches Rechtsmittel zulässig.
+(9) Beschließt der Fachverbandsausschuss gemäß § 123 Abs. 5 über die Grundumlage, gelten die Bestimmungen der Absätze 7 und 8 sinngemäß mit der Maßgabe, dass der jeweilige Landesspartenobmann im Einvernehmen mit dem Fachverbandsobmann über die Nachsicht zu entscheiden hat.
+(10) Die zur Entrichtung der in Abs. 1 angeführten Umlagen Verpflichteten haben auf Verlangen alle für die Errechnung der Umlage erforderlichen Angaben zu machen. Wenn dieser Verpflichtung nicht zeitgerecht und vollständig entsprochen wird, muss die Vorschreibung auf Grund einer Schätzung erfolgen. Diese ist unter Berücksichtigung der bedeutsamen Umstände vorzunehmen.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40026003","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
