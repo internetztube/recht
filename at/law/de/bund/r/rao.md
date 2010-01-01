@@ -13,45 +13,45 @@ language_status: "official"
 # Rechtsanwaltsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094705","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40114082","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-Rechtsanwaltsordnung.
+**Rechtsanwaltsordnung.**
 **I. Abschnitt.**
-Erfordernisse zur Ausübung der Rechtsanwaltschaft.
-§. 1. (1) Zur Ausübung der Rechtsanwaltschaft in (Anm.: jetzt: Republik Österreich) bedarf es keiner behördlichen Ernennung, sondern lediglich der Nachweisung der Erfüllung der nachfolgenden Erfordernisse und der Eintragung in die Liste der Rechtsanwälte. (§§5 und 5a)
+**Erfordernisse zur Ausübung der Rechtsanwaltschaft.**
+§ 1. (1) Zur Ausübung der Rechtsanwaltschaft in (Anm.: jetzt: Republik Österreich) bedarf es keiner behördlichen Ernennung, sondern lediglich der Nachweisung der Erfüllung der nachfolgenden Erfordernisse und der Eintragung in die Liste der Rechtsanwälte. (§§ 5 und 5a)
 (1a) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (2) Diese Erfordernisse sind:
 - a) (Anm.: jetzt: die österreichische Staatsbürgerschaft);
 - b) die Eigenberechtigung;
-- c) der Abschluss eines Studiums des österreichischen Rechts (§3);
+- c) der Abschluss eines Studiums des österreichischen Rechts (§ 3);
 - d) die praktische Verwendung in der gesetzlichen Art und Dauer;
 - e) die mit Erfolg zurückgelegte Rechtsanwaltsprüfung;
-- f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 42 Halbtagen, davon zwingend 6 Halbtage aus dem Bereich zivilgerichtliches Verfahren und außergerichtliche Streitbeilegung;
-- g) der Abschluß einer Haftpflichtversicherung nach §21a.
+- f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von höchstens 42 Halbtagen;
+- g) der Abschluß einer Haftpflichtversicherung nach § 21a.
 (3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
 (4) Der Rechtsanwalt kann sich nur dann in das Firmenbuch eintragen lassen, wenn er die Rechtsanwaltschaft in Form einer Rechtsanwaltschafts-Gesellschaft ausübt.
-(5) Die Eintragung der Berufsbezeichnung “Rechtsanwalt” in das Firmenbuch darf nur unter Nachweis der Zustimmung der Rechtsanwaltskammer erfolgen.
+(5) Die Eintragung der Berufsbezeichnung „Rechtsanwalt“ in das Firmenbuch darf nur unter Nachweis der Zustimmung der Rechtsanwaltskammer erfolgen.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40094706","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 1a","id":"NOR40114083","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§1a. (1) Die Ausübung der Rechtsanwaltschaft ist auch in der Rechtsform der Gesellschaft bürgerlichen Rechts, in der Rechtsform der offenen Gesellschaft oder der Kommanditgesellschaft (Rechtsanwalts-Partnerschaft) und der Gesellschaft mit beschränkter Haftung zulässig. Die Ausübung der Rechtsanwaltschaft darf nur im Einklang mit den berufsrechtlichen Vorschriften erfolgen. Sie bedarf der Eintragung in die Liste der Rechtsanwalts-Gesellschaften bei der Rechtsanwaltskammer, in deren Sprengel die Gesellschaft ihren Kanzleisitz hat. Für die Rechtsanwalts-Partnerschaft und die Gesellschaft mit beschränkter Haftung ist die Eintragung in das Firmenbuch Voraussetzung für die Eintragung in die Liste der Rechtsanwalts-Gesellschaften. Sie ist dem Ausschuss der zuständigen Rechtsanwaltskammer nachzuweisen.
+§ 1a. (1) Die Ausübung der Rechtsanwaltschaft ist auch in der Rechtsform der Gesellschaft bürgerlichen Rechts, in der Rechtsform der offenen Gesellschaft oder der Kommanditgesellschaft (Rechtsanwalts-Partnerschaft) und der Gesellschaft mit beschränkter Haftung zulässig. Die Ausübung der Rechtsanwaltschaft darf nur im Einklang mit den berufsrechtlichen Vorschriften erfolgen. Sie bedarf der Eintragung in die Liste der Rechtsanwalts-Gesellschaften bei der Rechtsanwaltskammer, in deren Sprengel die Gesellschaft ihren Kanzleisitz hat. Für die Rechtsanwalts-Partnerschaft und die Gesellschaft mit beschränkter Haftung ist die Eintragung in das Firmenbuch Voraussetzung für die Eintragung in die Liste der Rechtsanwalts-Gesellschaften. Sie ist dem Ausschuss der zuständigen Rechtsanwaltskammer nachzuweisen.
 (2) Die beabsichtigte Errichtung der Gesellschaft ist unter Verwendung eines vom Österreichischen Rechtsanwaltskammertag aufzulegenden Formblatts beim Ausschuß der zuständigen Rechtsanwaltskammer anzumelden. Die Anmeldung hat zu enthalten:
-- 1. die Art der Gesellschaft und die Gesellschaftsbezeichnung, die einen Hinweis auf die Ausübung der Rechtsanwaltschaft zu enthalten hat, bei einer Rechtsanwalts-Partnerschaft und einer Gesellschaft mit beschränkter Haftung die Firma (§19 Abs.1 Z4 UGB; §1b);
-- 2. Namen, Anschriften, Kanzleisitze und Berufsbezeichnungen der zur Vertretung und Geschäftsführung berechtigten Gesellschafter sowie Namen und Anschriften der übrigen Gesellschafter; §12 Abs.1 EuRAG, BGBl.I Nr.27/2000, gilt sinngemäß;
+- 1. die Art der Gesellschaft und die Gesellschaftsbezeichnung, die einen Hinweis auf die Ausübung der Rechtsanwaltschaft zu enthalten hat, bei einer Rechtsanwalts-Partnerschaft und einer Gesellschaft mit beschränkter Haftung die Firma (§ 19 Abs. 1 Z 4 UGB; § 1b);
+- 2. Namen, Anschriften, Kanzleisitze und Berufsbezeichnungen der zur Vertretung und Geschäftsführung berechtigten Gesellschafter sowie Namen und Anschriften der übrigen Gesellschafter; § 12 Abs. 1 EIRAG, BGBl. I Nr. 27/2000, gilt sinngemäß;
 - 3. den Kanzleisitz der Gesellschaft;
-- 4. alle weiteren Angaben, aus denen hervorgeht, daß die Erfordernisse der §§21a und 21c erfüllt sind;
+- 4. alle weiteren Angaben, aus denen hervorgeht, daß die Erfordernisse der §§ 21a und 21c erfüllt sind;
 - 5. die Erklärung aller Rechtsanwalts-Gesellschafter, daß sie in Kenntnis ihrer disziplinären Verantwortung die Richtigkeit der Anmeldung bestätigen.
-(3) Jede Änderung der nach Abs.2 in der Anmeldung anzuführenden Umstände ist unverzüglich unter Verwendung des Formblatts nach Abs.2 mit einer entsprechenden Erklärung nach Abs.2 Z5 beim Ausschuß der Rechtsanwaltskammer anzumelden.
-(4) Die Eintragung in die Liste ist vom Ausschuss zu verweigern oder zu streichen, wenn sich herausstellt, dass die Erfordernisse der §§21a oder 21c nicht oder nicht mehr vorliegen. §5 Abs.2 zweiter Satz und §5a sind sinngemäß anzuwenden. Soweit nicht Gefahr im Verzug vorliegt, kann der Ausschuss der Gesellschaft vor ihrer Streichung eine sechs Monate nicht übersteigende Frist einräumen, um einen dem Gesetz entsprechenden Zustand herzustellen. Von der Streichung der Eintragung ist das Firmenbuchgericht zu verständigen (§13 FBG).
-(5) Zur Eintragung einer Rechtsanwalts-Partnerschaft oder einer Rechtsanwalts-Gesellschaft in der Rechtsform einer Gesellschaft mit beschränkter Haftung sowie für jede weitere auf eine derartige Gesellschaft bezügliche Eintragung in das Firmenbuch bedarf es der Vorlage einer Erklärung der zuständigen Rechtsanwaltskammer, dass gegen diese Eintragung kein Einwand besteht. Bei Sprengel überschreitender Sitzverlegung der Gesellschaft ist jene Rechtsanwaltskammer zur Abgabe der Erklärung zuständig, in deren Sprengel der Sitz verlegt wird. Ein Einwand ist nur dann zu erheben, wenn die beabsichtigte Eintragung dem Gesetz widerspricht; §5 Abs.2 zweiter Satz und §5a sind sinngemäß anzuwenden.
+(3) Jede Änderung der nach Abs. 2 in der Anmeldung anzuführenden Umstände ist unverzüglich unter Verwendung des Formblatts nach Abs. 2 mit einer entsprechenden Erklärung nach Abs. 2 Z 5 beim Ausschuß der Rechtsanwaltskammer anzumelden.
+(4) Die Eintragung in die Liste ist vom Ausschuss zu verweigern oder zu streichen, wenn sich herausstellt, dass die Erfordernisse der §§ 21a oder 21c nicht oder nicht mehr vorliegen. § 5 Abs. 2 zweiter Satz und § 5a sind sinngemäß anzuwenden. Soweit nicht Gefahr im Verzug vorliegt, kann der Ausschuss der Gesellschaft vor ihrer Streichung eine sechs Monate nicht übersteigende Frist einräumen, um einen dem Gesetz entsprechenden Zustand herzustellen. Von der Streichung der Eintragung ist das Firmenbuchgericht zu verständigen (§ 13 FBG).
+(5) Zur Eintragung einer Rechtsanwalts-Partnerschaft oder einer Rechtsanwalts-Gesellschaft in der Rechtsform einer Gesellschaft mit beschränkter Haftung sowie für jede weitere auf eine derartige Gesellschaft bezügliche Eintragung in das Firmenbuch bedarf es der Vorlage einer Erklärung der zuständigen Rechtsanwaltskammer, dass gegen diese Eintragung kein Einwand besteht. Bei Sprengel überschreitender Sitzverlegung der Gesellschaft ist jene Rechtsanwaltskammer zur Abgabe der Erklärung zuständig, in deren Sprengel der Sitz verlegt wird. Ein Einwand ist nur dann zu erheben, wenn die beabsichtigte Eintragung dem Gesetz widerspricht; § 5 Abs. 2 zweiter Satz und § 5a sind sinngemäß anzuwenden.
 (6) Die Rechtsanwälte betreffenden Vorschriften gelten sinngemäß auch für Rechtsanwalts-Gesellschaften.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40072081","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 1b","id":"NOR40114084","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§1b. (1) Die Firma oder die Bezeichnung einer Rechtsanwalts-Gesellschaft darf nur die Namen eines oder mehrerer der folgenden Personen enthalten: eines Gesellschafters, der Rechtsanwalt im Sinn des §21c Z1 lit.a ist, oder eines ehemaligen Rechtsanwalts, der auf die Rechtsanwaltschaft verzichtet hat und im Zeitpunkt der Verzichtleistung Gesellschafter war oder dessen als Rechtsanwalts-Gesellschaft oder Einzelunternehmen geführte Kanzlei von der Gesellschaft fortgeführt wird. Die Namen anderer Personen dürfen in die Firma nicht aufgenommen werden. §12 Abs.1 EuRAG, BGBl.I Nr.27/2000, gilt sinngemäß. Als Sachbestandteil ist nur ein Hinweis auf die Ausübung der Rechtsanwaltschaft aufzunehmen. An die Stelle der Bezeichnung “offene Gesellschaft” kann die Bezeichnung “Partnerschaft” oder - sofern die Firma nicht die Namen aller Gesellschafter enthält - der Zusatz “und () Partner”, an die Stelle der Bezeichnung “Kommanditgesellschaft” kann die Bezeichnung “Kommandit-Partnerschaft” treten.
-(2) Die Bezeichnung des Rechtsanwaltsunternehmens, das in Form einer Rechtsanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgesetzt wird, darf - jedoch nur mit einem die neue Rechtsform andeutenden Zusatz - weitergeführt werden.
+§ 1b. (1) Die Firma oder die Bezeichnung einer Rechtsanwalts-Gesellschaft darf nur die Namen eines oder mehrerer der folgenden Personen enthalten: eines Gesellschafters, der Rechtsanwalt im Sinn des § 21c Z 1 lit. a ist, oder eines ehemaligen Rechtsanwalts, der auf die Rechtsanwaltschaft verzichtet hat und im Zeitpunkt der Verzichtleistung Gesellschafter war oder dessen als Rechtsanwalts-Gesellschaft oder Einzelunternehmen geführte Kanzlei von der Gesellschaft fortgeführt wird. Die Namen anderer Personen dürfen in die Firma nicht aufgenommen werden. § 12 Abs. 1 EIRAG, BGBl. I Nr. 27/2000, gilt sinngemäß. Als Sachbestandteil ist nur ein Hinweis auf die Ausübung der Rechtsanwaltschaft aufzunehmen. An die Stelle der Bezeichnung „offene Gesellschaft“ kann die Bezeichnung „Partnerschaft“ oder – sofern die Firma nicht die Namen aller Gesellschafter enthält – der Zusatz „und () Partner“, an die Stelle der Bezeichnung „Kommanditgesellschaft“ kann die Bezeichnung „Kommandit-Partnerschaft“ treten.
+(2) Die Bezeichnung des Rechtsanwaltsunternehmens, das in Form einer Rechtsanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgesetzt wird, darf – jedoch nur mit einem die neue Rechtsform andeutenden Zusatz – weitergeführt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40094707","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -97,10 +97,10 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (6) Wird die Eintragung wegen Vertrauensunwürdigkeit abgewiesen, so kann ein neuerliches Eintragungsansuchen bei keiner Rechtsanwaltskammer vor Ablauf von drei Jahren seit der rechtskräftigen Abweisung gestellt werden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40094711","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 5a","id":"NOR40114085","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§5a. (1) Wird die Eintragung (§5) vom Ausschuß verweigert, so steht dem Bewerber das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu.
-(2) Auf das Verfahren nach Abs.1 vor der Obersten Berufungs- und Disziplinarkommission sind die folgenden Vorschriften anzuwenden:
+§ 5a. (1) Wird die Eintragung (§ 5) vom Ausschuß verweigert, so steht dem Bewerber das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. Die Berufungsfrist beträgt 14 Tage.
+(2) Auf das Verfahren nach Abs. 1 vor der Obersten Berufungs- und Disziplinarkommission sind die folgenden Vorschriften anzuwenden:
 - 1. Die Oberste Berufungs- und Disziplinarkommission entscheidet mit Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 - 2. Die Entscheidung samt Gründen ist dem Ausschuß zu übersenden, dem die erforderlichen Zustellungen obliegen.
 - 3. Im übrigen sind die Vorschriften des AußStrG anzuwenden.
@@ -133,20 +133,20 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (5) Wird ein Rechtsanwalt als Mediator tätig oder führt er eine öffentliche Versteigerung nach § 87c NO durch, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40094719","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 8a","id":"NOR40114086","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§8a. (1) Der Rechtsanwalt ist verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, deren Art es besonders nahe legt, dass sie mit Geldwäscherei (§165 StGB) oder Terrorismusfinanzierung (§278d StGB) zusammenhängen könnten, und bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt, die Folgendes betreffen:
+§ 8a. (1) Der Rechtsanwalt ist im Hinblick auf die hier besonders hohe Gefahr der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt und die Folgendes betreffen:
 - 1. den Kauf oder den Verkauf von Immobilien oder Unternehmen,
 - 2. die Verwaltung von Geld, Wertpapieren oder sonstigen Vermögenswerten, die Eröffnung oder Verwaltung von Bank-, Spar- oder Wertpapierkonten oder
 - 3. die Gründung, den Betrieb oder die Verwaltung von Treuhandgesellschaften, Gesellschaften oder ähnlichen Strukturen, wie etwa Trusts oder Stiftungen, einschließlich der Beschaffung der zur Gründung, zum Betrieb oder zur Verwaltung von Gesellschaften erforderlichen Mittel.
-(2) Der Rechtsanwalt hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§165 StGB) und Terrorismusfinanzierung (§278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§165 StGB) oder Terrorismusfinanzierung (§278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
+(2) Der Rechtsanwalt hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40094720","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 8b","id":"NOR40114087","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 §8b. (1) Bei Vorliegen eines der in §8a Abs.1 angeführten Geschäfte ist der Rechtsanwalt verpflichtet, die Identität seiner Partei und jene des wirtschaftlichen Eigentümers (§8d) festzustellen und zu prüfen:
 - 1. bei Anknüpfung eines auf gewisse Dauer angelegten Auftragsverhältnisses (Geschäftsbeziehung) vor Annahme des Auftrags,
-- 2. bei allen sonstigen Geschäften, bei denen die Auftragssumme (die Bemessungsgrundlage nach den Autonomen Honorar-Kriterien für Rechtsanwälte im Verein mit dem RATG) mindestens 15000Euro beträgt, und zwar unabhängig davon, ob das Geschäft in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird, vor Durchführung des Geschäfts; ist die Auftragssumme (die Höhe der Bemessungsgrundlage) zunächst nicht bekannt, so ist die Identität festzustellen, sobald absehbar ist oder fest steht, dass die Auftragssumme (die Höhe der Bemessungsgrundlage) voraussichtlich mindestens 15000Euro beträgt,
+- 2. bei allen sonstigen Geschäften, bei denen die Auftragssumme (die Bemessungsgrundlage nach den Allgemeinen Honorar-Kriterien für Rechtsanwälte im Verein mit dem RATG) mindestens 15000Euro beträgt, und zwar unabhängig davon, ob das Geschäft in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird, vor Durchführung des Geschäfts; ist die Auftragssumme (die Höhe der Bemessungsgrundlage) zunächst nicht bekannt, so ist die Identität festzustellen, sobald absehbar ist oder fest steht, dass die Auftragssumme (die Höhe der Bemessungsgrundlage) voraussichtlich mindestens 15000Euro beträgt,
 - 3. wenn er weiß, den Verdacht oder berechtigten Grund zu der Annahme hat, dass das Geschäft der Geldwäscherei (§165 StGB) oder der Terrorismusfinanzierung (§278d StGB) dient oder
 - 4. wenn er Zweifel an der Echtheit oder Angemessenheit der erhaltenen Identitätsnachweise hat.
 (2) Die Identität der Partei ist durch persönliche Vorlage eines amtlichen Lichtbildausweises oder, wo dies nicht möglich und die Vornahme einer Transaktion zur Sicherung der Verteidigungsrechte oder des Rechts auf effektive Rechtsdurchsetzung im Sinn des Art.6 EMRK geboten ist, einen amtlich dokumentierten, in gleicher Weise beweiskräftigen Vorgang festzustellen. Als amtlicher Lichtbildausweis in diesem Sinne gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren, erkennbaren Kopfbild der betreffenden Person versehen sind und den Namen, die Unterschrift und, soweit dies nach dem Recht des ausstellenden Staates vorgesehen ist, auch das Geburtsdatum der Person sowie die ausstellende Behörde enthalten. Schreitet für die Partei ein Vertreter ein, so ist dessen Identität in gleicher Weise festzustellen. Die Vertretungsbefugnis ist anhand geeigneter Bescheinigungen zu überprüfen.
@@ -240,6 +240,17 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (4) Sieht das Gesetz vor, dass eine Urkunde vor einem Rechtsanwalt zu errichten ist, so hat der Rechtsanwalt die Identität der Partei an Hand eines amtlichen Lichtbildausweises zu überprüfen, die Partei umfassend über die mögliche Gestaltung der Urkunde und deren Rechtswirkungen zu belehren und sich zu vergewissern, dass die Partei die Tragweite und die Auswirkungen ihrer rechtsgeschäftlichen Verfügung verstanden hat. Zum Nachweis der Erfüllung dieser Pflicht ist die Urkunde auch vom Rechtsanwalt zu unterfertigen.
 (5) Dem Rechtsanwalt ist Werbung insoweit gestattet, als sie über seine berufliche Tätigkeit wahr und sachlich informiert und mit seinen Berufspflichten im Einklang steht.
 (6) Der Rechtsanwalt ist verpflichtet, sich fortzubilden. Dies gilt insbesondere für jene Wissensgebiete, welche Gegenstand des Studiums (§ 3) und der Rechtsanwaltsprüfung (§ 20 RAPG) sind.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40114105","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+
+§10a. (1) Eine von einem Rechtsanwalt übernommene Treuhandschaft muss von diesem eigenverantwortlich ausgeübt werden. Die Übernahme von Bürgschaften und die Darlehens- oder Kreditgewährung sind ihm in diesem Zusammenhang untersagt. Die vom Rechtsanwalt im Rahmen der Treuhandschaft zu besorgenden Aufgaben sind in dem schriftlich abzuschließenden Treuhandauftrag vollständig festzulegen. Der Rechtsanwalt hat die von ihm übernommenen Treuhandschaften in ein Verzeichnis mit fortlaufender Nummerierung einzutragen.
+(2) Übersteigt der Treuhanderlag einer Treuhandschaft den Betrag von 40000 Euro oder ist für die Treuhandschaft eine Absicherung in einer Treuhandeinrichtung der Rechtsanwaltskammer in einer anderen gesetzlichen Vorschrift angeordnet, so ist die Treuhandschaft jedenfalls über eine von der Rechtsanwaltskammer zu führende Treuhandeinrichtung abzuwickeln. Dies gilt nicht für Beträge, die der Rechtsanwalt im Rahmen einer Prozessführung oder Forderungsbetreibung, der Verwaltung von Vermögen oder der Tätigkeit als Ausgleichs- oder Masseverwalter entgegennimmt oder die der Entrichtung von Gerichtsgebühren, Steuern oder Abgaben gewidmet sind.
+(3) Die Verpflichtung des Rechtsanwalts nach Abs.2 entfällt, wenn die Partei, nachdem ihr nachweislich zur Kenntnis gebracht wurde, dass diesfalls eine Sicherung der Abwicklung der Treuhandschaft einschließlich eines Versicherungsschutzes entfällt, eine Abwicklung über die Treuhandeinrichtung gegenüber dem Rechtsanwalt schriftlich ausdrücklich ablehnt. Dies gilt nicht für Treuhandschaften, für die eine Absicherung in einer Treuhandeinrichtung der Rechtsanwaltskammer in einer anderen gesetzlichen Vorschrift angeordnet ist.
+(4) Liegt eine über eine Treuhandeinrichtung der Rechtsanwaltskammer zu sichernde Treuhandschaft vor, so hat der Rechtsanwalt die Treuhandschaft vor der ersten Verfügung über den Treuhanderlag der Treuhandeinrichtung zu melden. Eine entsprechende Meldung hat der Rechtsanwalt auch bei Beendigung der Treuhandschaft zu erstatten.
+(5) Der Rechtsanwalt hat der Treuhandeinrichtung eine Überprüfung der ordnungsgemäßen Abwicklung der von ihm übernommenen Treuhandschaften nach den Richtlinien gemäß §27 Abs.1 lit.g durch entsprechende Auskünfte und durch Einsichtnahme in alle die von ihm übernommenen Treuhandschaften betreffenden Unterlagen einschließlich des von ihm nach Abs.1 zu führenden Verzeichnisses zu ermöglichen. In diesem Umfang hat sich der Rechtsanwalt von seiner Partei von der Verpflichtung zur Verschwiegenheit entbinden zu lassen.
+(6) Liegen konkrete Anhaltspunkte dafür vor, dass der Rechtsanwalt der Verpflichtung zur Abwicklung von Treuhandschaften über die Treuhandeinrichtung nicht oder nicht hinreichend nachkommt, so kann bei ihm eine Überprüfung nach Abs.5 auch losgelöst von einer konkreten Treuhandschaft erfolgen. Diesfalls bezieht sich das Auskunfts- und Einsichtnahmerecht der Rechtsanwaltskammer auf alle vom Rechtsanwalt abzuwickelnden oder bereits abgewickelten Treuhandschaften im Sinn des Abs.2.
+(7) Der Rechtsanwalt ist verpflichtet, Beiträge zur Aufbringung der Prämien der von der Rechtsanwaltskammer zur Sicherung der Rechte der Treugeber abzuschließenden Versicherung (§23 Abs.4) zu leisten, wobei die Beiträge unabhängig von der Anzahl der vom einzelnen Rechtsanwalt über die Treuhandeinrichtung abgewickelten Treuhandschaften für alle Kammermitglieder aus dem Kreis der Rechtsanwälte gleich hoch zu bemessen sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40012441","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -345,23 +356,23 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (2) Der Rechtsanwalt hat den Rechtsanwaltsanwärter sowie die sonstigen bei ihm Beschäftigten durch geeignete Maßnahmen mit den Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, vertraut zu machen. Diese Maßnahmen schließen unter anderem die Teilnahme des Rechtsanwalts und des Rechtsanwaltsanwärters an besonderen Fortbildungsprogrammen (§ 28 Abs. 2) zur Erkennung mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängender Geschäfte und richtigem Verhalten in solchen Fällen ein.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40094748","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 21c","id":"NOR40114088","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§21c. Bei Gesellschaften zur Ausübung der Rechtsanwaltschaft müssen jederzeit folgende Erfordernisse erfüllt sein:
+§ 21c. Bei Gesellschaften zur Ausübung der Rechtsanwaltschaft müssen jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein
-  - a) inländische Rechtsanwälte und Rechtsanwälte im Sinn der Anlage zum EuRAG, BGBl.I Nr.27/2000,
+  - a) inländische Rechtsanwälte und Rechtsanwälte im Sinn der Anlage zum EIRAG, BGBl. I Nr. 27/2000,
   - b) Ehegatten und Kinder eines der Gesellschaft angehörenden Rechtsanwalts,
   - c) ehemalige Rechtsanwälte, die auf die Rechtsanwaltschaft verzichtet haben und die im Zeitpunkt der Verzichtleistung Gesellschafter waren oder deren Kanzlei von der Gesellschaft fortgeführt wird,
   - d) die Witwe (der Witwer) und Kinder eines verstorbenen Rechtsanwalts, wenn dieser bei seinem Ableben Gesellschafter war oder wenn die Witwe (der Witwer) oder die Kinder die Gesellschaft mit einem Rechtsanwalt zur Fortführung der Kanzlei eingehen,
-  - e) von einem oder mehreren Gesellschaftern errichtete österreichische Privatstiftungen, deren ausschließlicher Stiftungszweck die Unterstützung der in den lit.a bis d genannten Personen ist.
-- 2. Rechtsanwälte dürfen der Gesellschaft nur als persönlich haftende Gesellschafter oder bei Gesellschaften mit beschränkter Haftung als zur Vertretung und Geschäftsführung befugte Gesellschafter angehören. Rechtsanwälte, die die Rechtsanwaltschaft gemäß §20 lit.a vorübergehend nicht ausüben, sowie die in der Z1 lit.b bis e genannten Gesellschafter dürfen der Gesellschaft nur als Kommanditisten, als Gesellschafter ohne Vertretungs- und Geschäftsführungsbefugnis oder nach Art eines stillen Gesellschafters angehören. Andere Personen als Gesellschafter dürfen am Umsatz oder Gewinn der Gesellschaft nicht beteiligt sein.
+  - e) von einem oder mehreren Gesellschaftern errichtete österreichische Privatstiftungen, deren ausschließlicher Stiftungszweck die Unterstützung der in den lit. a bis d genannten Personen ist.
+- 2. Rechtsanwälte dürfen der Gesellschaft nur als persönlich haftende Gesellschafter oder bei Gesellschaften mit beschränkter Haftung als zur Vertretung und Geschäftsführung befugte Gesellschafter angehören. Rechtsanwälte, die die Rechtsanwaltschaft gemäß § 20 lit. a vorübergehend nicht ausüben, sowie die in der Z 1 lit. b bis e genannten Gesellschafter dürfen der Gesellschaft nur als Kommanditisten, als Gesellschafter ohne Vertretungs- und Geschäftsführungsbefugnis oder nach Art eines stillen Gesellschafters angehören. Andere Personen als Gesellschafter dürfen am Umsatz oder Gewinn der Gesellschaft nicht beteiligt sein.
 - 3. Die vorläufige Einstellung oder Untersagung der Ausübung der Rechtsanwaltschaft hindert nicht die Zugehörigkeit zur Gesellschaft, wohl aber die Vertretung und Geschäftsführung.
-- 4. Ehegatten (Z 1 lit.b) können der Gesellschaft nur für die Dauer der Ehe, Kinder (Z 1 lit.b und d) nur bis zur Vollendung des 35. Lebensjahres sowie darüber hinaus, solange sie sich auf die Erlangung der Rechtsanwaltschaft vorbereiten, angehören.
+- 4. Ehegatten (Z 1 lit. b) können der Gesellschaft nur für die Dauer der Ehe, Kinder (Z 1 lit. b und d) nur bis zur Vollendung des 35. Lebensjahres sowie darüber hinaus, solange sie sich auf die Erlangung der Rechtsanwaltschaft vorbereiten, angehören.
 - 5. Alle Gesellschafter müssen ihre Rechte im eigenen Namen und für eigene Rechnung innehaben; die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig.
 - 6. Die Tätigkeit der Gesellschaft muß auf die Ausübung der Rechtsanwaltschaft einschließlich der erforderlichen Hilfstätigkeiten und der Verwaltung des Gesellschaftsvermögens beschränkt sein.
-- 7. Am Sitz der Gesellschaft muß zumindest ein Rechtsanwalts-Gesellschafter seinen Kanzleisitz haben. Für die Errichtung von Zweigniederlassungen gilt §7a sinngemäß.
+- 7. Am Sitz der Gesellschaft muß zumindest ein Rechtsanwalts-Gesellschafter seinen Kanzleisitz haben. Für die Errichtung von Zweigniederlassungen gilt § 7a sinngemäß.
 - 8. Rechtsanwälte dürfen keinem weiteren beruflichen Zusammenschluss in Österreich angehören. Der Gesellschaftsvertrag kann jedoch vorsehen, dass ein Rechtsanwalt die Rechtsanwaltschaft auch außerhalb der Gesellschaft ausüben darf. Die Beteiligung von Rechtsanwalts-Gesellschaften an anderen Zusammenschlüssen zur gemeinschaftlichen Berufsausübung in Österreich ist unzulässig.
-- 9. Alle der Gesellschaft angehörenden Rechtsanwälte müssen allein zur Vertretung und zur Geschäftsführung befugt sein. Sie können die Vertretung und Geschäftsführung jedoch nur im Rahmen ihrer eigenen beruflichen Befugnisse ausüben. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein. Dies gilt sinngemäß auch im Fall der Liquidation. Als Liquidator kann nur ein Rechtsanwalt bestellt werden, solange die Ausübung der Rechtsanwaltschaft noch nicht abgeschlossen ist. Soweit §§117 und 140 UGB zur Anwendung gelangen, steht der Entscheidung eines Gerichts auch ein im Schiedsverfahren wirksam ergangener Schiedsspruch gleich.
+- 9. Alle der Gesellschaft angehörenden Rechtsanwälte müssen allein zur Vertretung und zur Geschäftsführung befugt sein. Sie können die Vertretung und Geschäftsführung jedoch nur im Rahmen ihrer eigenen beruflichen Befugnisse ausüben. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein. Dies gilt sinngemäß auch im Fall der Liquidation. Als Liquidator kann nur ein Rechtsanwalt bestellt werden, solange die Ausübung der Rechtsanwaltschaft noch nicht abgeschlossen ist. Soweit §§ 117 und 140 UGB zur Anwendung gelangen, steht der Entscheidung eines Gerichts auch ein im Schiedsverfahren wirksam ergangener Schiedsspruch gleich.
 - 9a. In einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung dürfen nur Rechtsanwalts-Gesellschafter zum Geschäftsführer bestellt werden. In einer Rechtsanwalts-Gesellschaft können Prokura und Handlungsvollmacht nicht wirksam erteilt werden.
 - 10. Am Kapital der Gesellschaft muss Rechtsanwälten die Mehrheit und bei der Willensbildung ein bestimmender Einfluss zukommen. Die Ausübung des Mandats durch den der Gesellschaft angehörenden Rechtsanwalt darf nicht an eine Weisung oder eine Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
 
@@ -387,86 +398,125 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 § 21g. Rechtsanwälte dürfen als Dienstnehmer ein Dienstverhältnis, dessen Gegenstand auch Tätigkeiten umfasst, die zu den befugten Aufgaben des Rechtsanwalts gehören, nur mit einem Rechtsanwalt oder einer Rechtsanwalts-Gesellschaft eingehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40072084","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40114089","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
-§. 22. (1) Die Rechtsanwaltskammern werden durch sämmtliche in die Liste eingetragene Rechtsanwälte, welche in dem derzeit bestehenden Sprengel jeder Kammer ihren Kanzleisitz haben, gebildet.
+**III. Abschnitt**
+**Die Rechtsanwaltskammer und deren Ausschuß.**
+§ 22. (1) (1) Die Rechtsanwaltskammern werden durch sämtliche in die Liste eingetragenen Rechtsanwälte, die in dem derzeit bestehenden Sprengel jeder Kammer ihren Kanzleisitz haben, sowie durch sämtliche bei diesen in praktischer Verwendung stehenden und in die Liste der Rechtsanwaltsanwärter eingetragenen Rechtsanwaltsanwärter gebildet.
 (2) Die Rechtsanwaltskammern sind Körperschaften des öffentlichen Rechtes; sie sind berechtigt, das Staatswappen zu führen. Das Amtssiegel einer Rechtsanwaltskammer hat das Staatswappen und als Umschrift die Bezeichnung der Rechtsanwaltskammer zu enthalten.
-(3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§19 Abs.3 E-GovG) und des Vermerks “als Präsident der Rechtsanwaltskammer” zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
+(3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Rechtsanwaltskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40072085","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40114090","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte, die in die Liste dieser Rechtsanwaltkammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
-(2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens, der Rechte und der Unabhängigkeit sowie die Überwachung der Pflichten des Rechtsanwaltsstandes.
-(3) Die Rechtsanwaltskammer kann den ihr angehörenden Rechtsanwälten Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammermitglieder, die der Erfüllung der der Rechtsanwaltskammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach §107 TKG.
+§ 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte und Rechtsanwaltsanwärter, die in die Listen dieser Rechtsanwaltskammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
+(2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte und Rechtsanwaltsanwärter wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens und der Unabhängigkeit des Rechtsanwaltsstandes sowie die Wahrung der Rechte und die Überwachung der Pflichten ihrer Mitglieder.
+(3) Die Rechtsanwaltskammer kann ihren Mitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammermitglieder, die der Erfüllung der der Rechtsanwaltskammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 TKG.
+(4) Die Rechtsanwaltskammer hat eine Treuhandeinrichtung, die dem Schutz der Abwicklung von Treuhandschaften nach § 10a Abs. 2 dient, zu errichten und zu führen sowie die Einhaltung der Pflichten der Rechtsanwälte nach § 10a und nach den Richtlinien gemäß § 27 Abs. 1 lit. g zu überprüfen. Ferner hat die Rechtsanwaltskammer eine Versicherung zur Sicherung der Rechte der Treugeber am Treuhanderlag abzuschließen, deren Treuhandschaften über die von der Rechtsanwaltskammer zu führende Treuhandeinrichtung abgewickelt werden. Jeder Treugeber ist berechtigt, von der Rechtsanwaltskammer darüber Auskunft zu verlangen, ob und auf welche Weise die ihn betreffende Treuhandschaft bei der Treuhandeinrichtung gesichert ist und in welcher Weise dafür Versicherungsschutz besteht.
+(5) Die Rechtsanwaltskammer hat die ihr gesetzlich übertragenen Aufgaben im eigenen Wirkungsbereich zu besorgen. Der Bundesminister für Justiz ist berechtigt, sich über die Rechtmäßigkeit der Verwaltungsführung zu unterrichten; auf sein Ersuchen hat die Rechtsanwaltskammer die erforderlichen Auskünfte zu erteilen. Im Rahmen der Aufsicht hat der Bundesminister für Justiz ferner das Recht auf
+- 1. die Versagung oder die Erteilung der Genehmigung der ihm innerhalb eines Monats nach der Beschlussfassung vorzulegenden Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie der Satzungen der Versorgungseinrichtungen nach § 27 Abs. 6,
+- 2. die Erlassung von Satzungen der Versorgungseinrichtungen nach § 49 Abs. 3 und
+- 3. die Einforderung der Vorlage der von der Rechtsanwaltskammer zu führenden Register über die Bestellungen im Sinn des § 45 nach § 56 Abs. 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40012463","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 24","id":"NOR40114091","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§. 24. (1) Der Präsident, die Präsidenten-Stellvertreter und die Mitglieder des Ausschusses werden in geheimer Wahl mittelst Stimmzettel aus der Mitte der Kammermitglieder in deren Plenarversammlung mit absoluter Stimmenmehrheit der Anwesenden gewählt.
-(2) Wird dieß weder bei dem ersten noch zweiten Wahlgange erzielt, so gelangen diejenigen, welche im zweiten Wahlgange die relativ meisten Stimmen erhielten, in die engere Wahl.
-(3) Die Zahl der in die engere Wahl zu bringenden Personen ist immer die doppelte der Anzahl der zu wählenden. Jede Stimme, die bei dieser Wahl auf eine nicht in die engere Wahl gebrachte Person fällt, ist ungültig.
+§ 24. (1) In der Plenarversammlung der Kammermitglieder werden
+- 1. der Präsident, die Präsidenten-Stellvertreter, die dem Rechtsanwaltsstand angehörigen Prüfungskommissäre zur Rechtsanwaltsprüfung und die Rechnungsprüfer durch alle Kammermitglieder,
+- 2. die übrigen Mitglieder des Ausschusses aus dem Kreis der Rechtsanwälte durch die in die Liste eingetragenen Rechtsanwälte,
+- 3. die Mitglieder des Ausschusses aus dem Kreis der Rechtsanwaltsanwärter durch die in die Liste eingetragenen Rechtsanwaltsanwärter und
+- 4. die Delegierten zur Vertreterversammlung (§ 39) aus dem Kreis der dem Rechtsanwaltsstand angehörenden Mitglieder des Ausschusses durch die in die Liste eingetragenen Rechtsanwälte
+gewählt.
+(2) In die in Abs. 1 Z 1 angeführten Funktionen können nur in die Liste der Rechtsanwälte eingetragene Kammermitglieder gewählt werden.
+(3) Die Wahlen nach Abs. 1 erfolgen in geheimer Wahl während der Plenarversammlung mittels Stimmzettel. Sofern das die Geschäftsordnung der Rechtsanwaltskammer vorsieht, kann das Wahlrecht auch im Weg der Briefwahl (§ 24a) ausgeübt werden. Bei den Wahlen nach Abs. 1 Z 1 sind die von Rechtsanwaltsanwärtern abgegebenen Stimmen so zu gewichten, dass jeweils zwei Stimmen von Rechtsanwaltsanwärtern der Stimme eines Rechtsanwalts entsprechen; Entsprechendes gilt bei einer im Rahmen einer Plenarversammlung vorgenommenen Abstimmung.
+(4) Die abgegebenen Stimmzettel sind getrennt nach den einzelnen Wahlen (Abs. 1) sowie getrennt nach Rechtsanwälten und Rechtsanwaltsanwärtern zu sammeln. Die Auszählung der Stimmen hat unter der Aufsicht des Vorsitzenden der Plenarversammlung zu erfolgen. Soweit sich dieser selbst einer Wahl stellt, ist hinsichtlich der Aufsicht über die Auszählung der Stimmen für diese Wahl § 27 Abs. 3 sinngemäß anzuwenden.
+(5) Für die Wahl zum Präsidenten und zum Präsidenten-Stellvertreter ist die absolute Mehrheit der Stimmen der an der Wahl teilnehmenden Kammermitglieder erforderlich. Wird diese im ersten Wahlgang nicht erzielt, so gelangen diejenigen Personen, die im ersten Wahlgang die relativ meisten Stimmen erhielten, in die engere Wahl. Die Anzahl der in die engere Wahl zu bringenden Personen ist immer die doppelte der Anzahl der zu wählenden. Jede Stimme, die bei dieser Wahl auf eine nicht in die engere Wahl gebrachte Person fällt, ist ungültig.
+(6) Für die Wahl zum Rechnungsprüfer und zum Prüfungskommissär zur Rechtsanwaltsprüfung sowie die Wahl in eine der in Abs. 1 Z 2 bis 4 angeführten Funktionen ist die einfache Mehrheit der Stimmen der an der Wahl teilnehmenden Kammermitglieder erforderlich, die hinsichtlich der betreffenden Funktion abgegeben wurden.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40114106","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+
+§ 24a. (1) Die Geschäftsordnung der Rechtsanwaltskammer kann vorsehen, dass die Wahlen nach § 24 Abs. 1 auch im Weg der Übermittlung eines verschlossenen Kuverts an die Rechtsanwaltskammer erfolgen können (Briefwahl). Beabsichtigt ein Kammermitglied, sein Wahlrecht im Weg der Briefwahl auszuüben, so hat es davon die Rechtsanwaltskammer bis spätestens zwei Wochen vor dem Tag der Plenarversammlung zu informieren. Diese hat an das Kammermitglied spätestens zehn Tage vor dem Wahltag den oder die Stimmzettel, ein verschließbares Wahlkuvert sowie ein mit der Anschrift der Rechtsanwaltskammer als Empfänger und dem Namen des betreffenden Kammermitglieds als Absender bedrucktes und verschließbares Rückkuvert zu übermitteln. Die Wahlkuverts für Rechtsanwälte und Rechtsanwaltsanwärter müssen verschiedenfarbig sein. Auf der Rückseite des Rückkuverts ist folgender Satz anzubringen: „Mit meiner Unterschrift erkläre ich eidesstattlich, dass ich den/die einliegenden Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt habe.“
+(2) Zur Ausübung seines Wahlrechts hat das Kammermitglied den oder die von ihm ausgefüllten Stimmzettel in das Wahlkuvert zu legen, dieses zu verschließen und in das Rückkuvert zu legen. Sodann hat es auf dem Rückkuvert durch Unterschrift eidesstattlich zu erklären, dass es den oder die Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat das Kammermitglied das Rückkuvert zu verschließen und dieses so rechtzeitig persönlich, durch einen Boten oder die Post an die Rechtsanwaltskammer zu übermitteln, dass es bei dieser spätestens einen Tag vor der Plenarversammlung, in deren Rahmen die Wahl stattfindet, einlangt.
+(3) Die bei der Rechtsanwaltskammer rechtzeitig eingelangten Rückkuverts sind zu sammeln sowie ungeöffnet und unter Verschluss bis zur Beendigung der Wahlvorgänge in der Plenarversammlung aufzubewahren.
+(4) Die Plenarversammlung hat vor den Wahlvorgängen zumindest zwei, erforderlichenfalls auch mehr Stimmenzähler zu wählen. Diese haben unter der Aufsicht des Vorsitzenden der Plenarversammlung, im Fall seiner Verhinderung unter der Aufsicht seines Vertreters (§ 24 Abs. 4 letzter Satz), unmittelbar nach Beendigung der Wahlvorgänge in der Plenarversammlung bei den rechtzeitig eingelangten Rückkuverts zu überprüfen, ob der darauf angeführte Absender in die Liste der Rechtsanwälte oder in die Liste der Rechtsanwaltsanwärter eingetragen ist und die erforderliche eidesstattliche Erklärung nach Abs. 2 abgegeben hat. Ist eines davon nicht der Fall, ist die Stimmabgabe im Weg der Briefwahl nichtig und das im Rückkuvert enthaltene Wahlkuvert von jeder weiteren Behandlung ausgeschlossen. Entsprechendes gilt, wenn sich ergibt, dass der betreffende Wahlberechtigte bei der Plenarversammlung persönlich anwesend ist oder war. Die betreffenden Wahlkuverts sind zu dem vom Vorsitzenden der Plenarversammlung zu führenden Wahlakt zu nehmen.
+(5) Die Stimmenzähler haben im Anschluss aus den weiter zu behandelnden Rückkuverts die Wahlkuverts zu entnehmen und diese sodann in ungeöffnetem Zustand in eine gesonderte Wahlurne einzuwerfen, wobei für Rechtsanwälte und Rechtsanwaltsanwärter getrennte Wahlurnen vorzusehen sind. Die leeren Rückkuverts sind zum Wahlakt zu nehmen.
+(6) Wurde ein anderes als das von der Rechtsanwaltskammer ausgesandte Wahlkuvert verwendet oder finden sich auf diesem Vermerke, Zeichen oder ähnliches, so ist die Stimmabgabe im Weg der Briefwahl nichtig und das betreffende Wahlkuvert von jeder weiteren Behandlung ausgeschlossen. Dieses ist zum Wahlakt zu nehmen. Entsprechendes gilt, wenn sich der Stimmzettel nicht im Wahlkuvert, sondern direkt im Rückkuvert befindet.
+(7) Im Rahmen der Auszählung der Stimmen sind die in der Plenarversammlung und die im Weg der Briefwahl abgegebenen Stimmzettel gemeinsam auszuzählen. Im Übrigen gilt § 24.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40114107","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+
+§ 24b. (1) Der Vorsitzende der Plenarversammlung stellt das Wahlergebnis der Wahlen nach § 24 Abs. 1 jeweils gesondert fest. Die Wahl kann von jedem Wahlberechtigten binnen einer Woche nach Veröffentlichung des Wahlergebnisses (§ 25 Abs. 5) angefochten werden, wenn eine Person zu Unrecht von der Wahl ausgeschlossen, zur Wahl zugelassen oder als gewählt erklärt worden ist.
+(2) Über die Anfechtung der Wahl entscheidet die Oberste Berufungs- und Disziplinarkommission. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, dass ohne den geltend gemachten Wahlanfechtungsgrund eine andere Person in die jeweilige Funktion gewählt worden wäre.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40094751","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40114092","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§25. (1) Der Präsident, die Präsidenten-Stellvertreter und die übrigen Mitglieder des Ausschusses sind für eine Amtsdauer von drei Jahren zu wählen; scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt §24 Abs.1 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Plenarversammlung erforderlich ist.
+§ 25. (1) Der Präsident, die Präsidenten-Stellvertreter und die übrigen Mitglieder des Ausschusses aus dem Kreis der Rechtsanwälte sowie die Delegierten zur Vertreterversammlung aus dem Kreis der Rechtsanwälte sind für eine Amtsdauer von vier Jahren, die Mitglieder des Ausschusses aus dem Kreis der Rechtsanwaltsanwärter und die Rechnungsprüfer für eine Amtsdauer von zwei Jahren zu wählen; scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 24 Abs. 1 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Plenarversammlung erforderlich ist.
 (2) Nach Ablauf der Amtsdauer haben die Gewählten ihre Amtstätigkeit bis zur Wahl ihrer Nachfolger weiter auszuüben.
 (3) Eine Wiederwahl ist zulässig, doch sind die Gewählten zur Annahme dieser Wiederwahl nicht verpflichtet.
-(4) Die Geschäftsordnung der Rechtsanwaltskammer kann bestimmen, daß im Fall der Neuwahl des gesamten Ausschusses die Präsidenten-Stellvertreter und ein Teil der Mitglieder des Ausschusses schon während der Amtsdauer von drei Jahren ausscheiden, um auf diese Weise eine möglichst gleichmäßige Führung der Geschäfte des Ausschusses zu gewährleisten.
+(4) Die Geschäftsordnung der Rechtsanwaltskammer kann bestimmen, daß im Fall der Neuwahl des gesamten Ausschusses die Präsidenten-Stellvertreter und ein Teil der Mitglieder des Ausschusses schon während der Amtsdauer von vier Jahren ausscheiden, um auf diese Weise eine möglichst gleichmäßige Führung der Geschäfte des Ausschusses zu gewährleisten.
 (5) Das Ergebnis jeder Wahl ist im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40058242","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40114093","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§. 26.
-(1) Der Ausschuß besteht in Rechtsanwaltskammern, in deren Liste am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs nicht mehr als 100 Rechtsanwälte eingetragen sind, aus 5 Mitgliedern, mit 101 bis 250 Rechtsanwälten aus 10 Mitgliedern, mit 251 bis 1 000 Rechtsanwälten aus 15 Mitgliedern und mit mehr als 1 000 Rechtsanwälten aus 30 Mitgliedern. Der Präsident und die Präsidenten-Stellvertreter sind Mitglieder des Ausschusses.
-(2) Besteht der Ausschuß aus mindestens 10 Mitgliedern, so sind die im § 28 Abs. 1 lit. b, d, f, g, h und i aufgezählten Aufgaben, ferner die Aufsicht über Rechtsanwälte und Rechtsanwaltsanwärter, die Bestellung von Rechtsanwälten nach den §§ 45 oder 45a und die Beschlußfassung nach § 16 Abs. 5 sowie die Zuerkennung von Leistungen aus der Versorgungseinrichtung in Abteilungen zu erledigen. Die Abteilungen bestehen aus 5 Ausschußmitgliedern. Der Ausschuß hat die Abteilungen zusammenzusetzen und die Geschäfte unter die Abteilungen zu verteilen.
-(3) Im Ausschuß und in den Abteilungen führen der Präsident, ein Präsidenten-Stellvertreter oder das an Lebensjahren älteste Mitglied den Vorsitz.
-(4) Der Ausschuß und die Abteilungen entscheiden mit einfacher Mehrheit. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht. Zur Beschlußfassung des Ausschusses und der Abteilungen ist jeweils die Anwesenheit von mindestens der Hälfte ihrer Mitglieder erforderlich. Zur Ausstellung von Beglaubigungsurkunden für Kanzleibeamte (§ 28 Abs. 1 lit. b) sowie, wenn eine sofortige beschlussfassung erforderlich ist, zur Bestellung von Rechtsanwälten nach § 28 Abs. 1 lit. h und nach den §§ 45 oder 45a ist das vom Ausschuß oder der Abteilung dazu bestimmte Mitglied namens des Ausschusses oder der Abteilung berufen. Wird nach der Geschäftsordnung der Kammer bei der Bestellung von Rechtsanwälten nach den §§ 45 oder 45a das in alphabetischer Reihenfolge nächste Kammermitglied herangezogen, so kann der betreffende Beschluß ohne gesonderte Beschlußfassung von der Kammerkanzlei im Namen des Ausschusses oder der Abteilung ausgefertigt werden.
+**§. 26.**
+(1) Der Ausschuß besteht in Rechtsanwaltskammern, in deren Liste der Rechtsanwälte am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs nicht mehr als 100 Rechtsanwälte eingetragen sind, aus 5 Mitgliedern, mit 101 bis 250 Rechtsanwälten aus 10 Mitgliedern, mit 251 bis 1 000 Rechtsanwälten aus 15 Mitgliedern und mit mehr als 1 000 Rechtsanwälten aus 30 Mitgliedern. Der Präsident und die Präsidenten-Stellvertreter sind Mitglieder des Ausschusses.
+(1a) Zusätzlich besteht der Ausschuss aus einem oder mehreren Mitgliedern aus dem Kreis der Rechtsanwaltsanwärter, wobei in Rechtsanwaltskammern, in deren Liste der Rechtsanwaltsanwärter am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs
+- 1. nicht mehr als 100 Rechtsanwaltsanwärter eingetragen sind, ein Rechtsanwaltsanwärter,
+- 2. zwischen 101 bis 1 000 Rechtsanwaltsanwärter eingetragen sind, zwei Rechtsanwaltsanwärter, und
+- 3. mehr als 1 000 Rechtsanwaltsanwärter eingetragen sind, drei Rechtsanwaltsanwärter
+in den Ausschuss zu wählen sind.
+(2) Besteht der Ausschuss aus mindestens zehn Mitgliedern, so sind die in § 28 Abs. 1 lit. b, d, f, g, h und i aufgezählten Aufgaben, ferner die Aufsicht über Rechtsanwälte und Rechtsanwaltsanwärter, die Beschlussfassung nach § 16 Abs. 5 sowie die Zuerkennung von Leistungen aus der Versorgungseinrichtung in Abteilungen zu erledigen. Die Abteilungen setzen sich aus zumindest drei Mitgliedern des Ausschusses zusammen; ferner sind jeweils zumindest zwei Mitglieder des Ausschusses als Ersatzmitglieder vorzusehen. Der Ausschuss hat die Abteilungen zusammenzusetzen und die Geschäfte unter die Abteilungen zu verteilen.
+(3) Im Ausschuss und in den Abteilungen führen der Präsident, ein Präsidenten-Stellvertreter oder das an Lebensjahren älteste Mitglied den Vorsitz; sind diese verhindert, kann die Vorsitzführung auch an ein vom Ausschuss gewähltes Mitglied des Ausschusses übertragen werden.
+(4) Der Ausschuss und die Abteilungen entscheiden mit einfacher Mehrheit. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht. Zur Beschlussfassung des Ausschusses und der Abteilungen ist jeweils die Anwesenheit von mindestens der Hälfte ihrer Mitglieder erforderlich. Für alle Entscheidungen im Zusammenhang mit den dem Ausschuss nach § 28 Abs. 1 lit. a zukommenden Aufgaben mit Ausnahme der Entscheidung über die Eintragung in die Liste der Rechtsanwälte oder deren Verweigerung sowie die Verweigerung der Eintragung oder die Streichung einer Gesellschaft, zur Ausstellung von Beglaubigungsurkunden für Kanzleibeamte (§ 28 Abs. 1 lit. b), zur Einbringung der Jahresbeiträge (§ 28 Abs. 1 lit. d), sowie, wenn eine sofortige Beschlussfassung erforderlich ist, zur Bestellung von Rechtsanwälten nach § 28 Abs. 1 lit. h und nach den §§ 45 oder 45a ist das vom Ausschuss oder der Abteilung dazu bestimmte Mitglied namens des Ausschusses oder der Abteilung berufen. Wird nach der Geschäftsordnung der Kammer bei der Bestellung von Rechtsanwälten nach den §§ 45 oder 45a das in alphabetischer Reihenfolge nächste Kammermitglied aus dem Kreis der Rechtsanwälte herangezogen, so kann der betreffende Beschluss ohne gesonderte Beschlussfassung von der Kammerkanzlei im Namen des Ausschusses oder der Abteilung ausgefertigt werden.
 (5) Gegen den Beschluß einer Abteilung kann binnen 14 Tagen nach Zustellung des Beschlusses Vorstellung erhoben werden; über diese entscheidet der Ausschuß.
+(6) In dringenden Fällen können Beschlüsse des Ausschusses oder der Abteilung auch schriftlich, mittels Telefax oder auf elektronischem Weg unter Verwendung der elektronischen Anwaltssignatur gefasst werden, ohne dass der Ausschuss oder die Abteilung zu einer Sitzung zusammentritt (Umlaufverfahren), wenn alle stimmberechtigten Mitglieder des Ausschusses oder der Abteilung der Beschlussfassung in dieser Form vorab zugestimmt haben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40094752","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40114094","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§27.
+**§ 27.**
 (1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
 - a) die Festsetzung ihrer Geschäftsordnung und der des Ausschusses sowie der Satzung der Versorgungseinrichtung;
-- b) die Wahl des Präsidenten, der Präsidenten-Stellvertreter und der Mitglieder des Ausschusses der Kammer sowie der dem Rechtsanwaltsstand angehörigen Prüfungskommissäre zur Rechtsanwaltsprüfung und der Rechnungsprüfer;
-- c) die Festsetzung der Ausgaben der Kammer für humanitäre Standeszwecke, soweit diese über die nach den §§49 und 50 vorgesehenen Leistungen aus der Versorgungseinrichtung hinausgehen, wobei auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen ist;
+- b) die Wahl des Präsidenten, der Präsidenten-Stellvertreter und der Mitglieder des Ausschusses der Kammer, der Delegierten zur Vertreterversammlung (§ 39) sowie der dem Rechtsanwaltsstand angehörigen Prüfungskommissäre zur Rechtsanwaltsprüfung und der Rechnungsprüfer;
+- c) die Festsetzung der Ausgaben der Kammer für humanitäre Standeszwecke, soweit diese über die nach den §§ 49 und 50 vorgesehenen Leistungen aus der Versorgungseinrichtung hinausgehen, wobei auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen ist;
 - d) die Festsetzung der Jahresbeiträge der Kammermitglieder zur Bestreitung der Verwaltungsauslagen der Kammer, der Aufwendungen für Maßnahmen im Interesse der Kammermitglieder, insbesondere für Versicherungen und die Standeswerbung, sowie der Beiträge der Kammermitglieder zur Deckung der Ausgaben im Sinn des Buchstaben c;
 - e) der Voranschlag der Einnahmen und Ausgaben sowie die Prüfung und Genehmigung der Rechnungen der Kammer;
 - f) die Anträge auf Änderung der Sprengel bestehender und Bildung neuer Rechtsanwaltskammern;
-- g) die Festsetzung einer angemessenen Vergütung für die Erstattung von Gutachten über die Angemessenheit des Honorars insbesondere in Gerichtsverfahren.
-(2) Die Beiträge nach Buchstabe d sind für alle Kammermitglieder gleich hoch zu bemessen. In Rechtsanwaltskammern, in denen es wegen besonders großer Unterschiede in der wirtschaftlichen Leistungsfähigkeit der einzelnen Kammermitglieder erforderlich ist, hat die Beitragsordnung zu bestimmen, daß die Höhe der Beiträge nach Maßgabe des personellen Umfanges oder der Ertragslage der Kanzlei abgestuft wird. Die Beiträge können durch den Ausschuß in berücksichtigungswürdigen Fällen gestundet oder nachgesehen werden.
+- g) die Erlassung von Richtlinien für die Errichtung und Führung der Treuhandeinrichtung, die dem Schutz der Abwicklung von Treuhandschaften nach § 10a Abs. 2 dient und die auch automationsunterstützt geführt werden kann, insbesondere über Gestaltung, Organisation und Form dieser Treuhandeinrichtung, über die Modalitäten und Vorgehensweisen bei der Überprüfung der ordnungsgemäßen Abwicklung der von einem Rechtsanwalt übernommenen Treuhandschaften einschließlich von Regelungen dazu, wo und in welcher Form der Rechtsanwalt seinen Mitwirkungspflichten bei der Überprüfung nachzukommen hat, über die Gestaltung, den Deckungsumfang und die Deckungssumme der zur Sicherung der Rechte der Treugeber abzuschließenden Versicherung und die Festsetzung der Beiträge der Rechtsanwälte zur Aufbringung der Prämien für diese Versicherung sowie über Form und Inhalt der den Treugebern zu erteilenden Informationen über die Sicherung der Treuhandschaft.
+(2) Die Beiträge nach Abs. 1 lit. d dürfen sich für Rechtsanwaltsanwärter höchstens auf die Hälfte der für Rechtsanwälte festgesetzten Beitragshöhe belaufen; im Übrigen sind die Beiträge grundsätzlich für alle Kammermitglieder gleich hoch zu bemessen. Die Plenarversammlung kann beschließen, dass die Beiträge der Rechtsanwaltsanwärter jeweils bei dem Rechtsanwalt einzuheben sind, bei dem sie in praktischer Verwendung stehen. In Rechtsanwaltskammern, in denen es wegen besonders großer Unterschiede in der wirtschaftlichen Leistungsfähigkeit der einzelnen Kammermitglieder erforderlich ist, hat die Beitragsordnung zu bestimmen, daß die Höhe der Beiträge nach Maßgabe des personellen Umfanges oder der Ertragslage der Kanzlei abgestuft wird. Die Beiträge können durch den Ausschuß in berücksichtigungswürdigen Fällen gestundet oder nachgesehen werden.
 (3) In der Plenarversammlung führen der Präsident und in seiner Verhinderung ein Präsidenten-Stellvertreter, bei deren Verhinderung das an Lebensjahren älteste anwesende Mitglied des Ausschusses den Vorsitz. Ist auch kein Mitglied des Ausschusses anwesend, führt das an Lebensjahren älteste anwesende Mitglied der Plenarversammlung den Vorsitz.
-(4) Die Plenarversammlung ist beschlußfähig, wenn mindestens ein Zehntel der Kammermitglieder anwesend ist; sie faßt ihre Beschlüsse mit einfacher Mehrheit. Zur Beschlußfassung über die Geschäftsordnungen der Rechtsanwaltskammer und des Ausschusses sowie über die Satzung der Versorgungseinrichtung ist jedoch die Anwesenheit von mindestens einem Fünftel der Kammermitglieder und eine Mehrheit von zwei Dritteln erforderlich. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht.
-(5) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
+(4) Die Plenarversammlung ist beschlußfähig, wenn mindestens ein Zehntel der Kammermitglieder an der Abstimmung teilnimmt; sie faßt ihre Beschlüsse mit einfacher Mehrheit. Zur Beschlußfassung über die Geschäftsordnungen der Rechtsanwaltskammer und des Ausschusses sowie über die Satzung der Versorgungseinrichtung ist jedoch die Teilnahme von mindestens einem Fünftel der Kammermitglieder und eine Mehrheit von zwei Dritteln erforderlich. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht.
+(5) Die Geschäftsordnung der Rechtsanwaltskammer kann vorsehen, dass Abstimmungen über die nach Abs. 1 der Plenarversammlung zugewiesenen Angelegenheiten auch im Weg der Übermittlung eines verschlossenen Kuverts an die Rechtsanwaltskammer (Briefabstimmung) erfolgen können. Diesfalls ist § 24a sinngemäß anzuwenden.
+(6) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40072086","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 28","id":"NOR40114095","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§. 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
-- a) die Führung der Rechtsanwaltsliste (§§1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur der Mitglieder (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
-- b) die Führung der Liste der Rechtsanwaltsanwärter, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§31 Abs.3 ZPO);
-- c) die Ausführung der Beschlüsse der Rechtsanwaltskammer;
-- d) die Besorgung der ökonomischen Geschäfte der Rechtsanwaltskammer und Einbringung der Jahresbeiträge;
-- e) der Verkehr mit den Behörden und den außerhalb der Kammer stehenden Personen;
-- f) die Erstattung von Gutachten über die Angemessenheit des Honorars und Vergütung für Dienstleistungen des Rechtsanwalts, sowie die angesuchte gütliche Beilegung des Streites über selbe (§. 19);
-- g) die Vermittlung entstandener Irrungen zwischen Mitgliedern der Kammer in dienstlicher Beziehung;
-- h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
-- i) die Bestellung eines Rechtsanwalts nach den §§45 oder 45a und die Entscheidung über Ansprüche nach §16 Abs.4;
-- k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
-- l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
-- m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien.
+§ 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
+  - a) die Führung der Rechtsanwaltsliste (§§ 1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
+  - b) die Führung der Liste der Rechtsanwaltsanwärter, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§ 31 Abs. 3 ZPO);
+  - c) die Ausführung der Beschlüsse der Rechtsanwaltskammer;
+  - d) die Besorgung der ökonomischen Geschäfte der Rechtsanwaltskammer und Einbringung der Jahresbeiträge;
+  - e) der Verkehr mit den Behörden und den außerhalb der Kammer stehenden Personen;
+  - f) die Erstattung von Gutachten über die Angemessenheit des Honorars und Vergütung für Dienstleistungen des Rechtsanwalts, sowie die angesuchte gütliche Beilegung des Streites über selbe (§. 19);
+  - g) die Vermittlung bei Meinungsverschiedenheiten im Rahmen der Berufsausübung zwischen Mitgliedern der Kammer;
+  - h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
+  - i) die Bestellung eines Rechtsanwalts nach den §§ 45 oder 45a und die Entscheidung über Ansprüche nach § 16 Abs. 4;
+  - k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
+  - l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
+  - m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien;
+  - n) die Festsetzung einer angemessenen Vergütung für die Erstattung von Gutachten über die Angemessenheit des Honorars insbesondere in Gerichtsverfahren.
 (2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
-(3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß für nötig findet oder wenn es ein Fünftel der Kammermitglieder verlangt.
+(3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß beschließt oder wenn es ein Zehntel der Kammermitglieder verlangt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40072087","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40114096","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§29. Auf Antrag und gegen Kostenersatz hat die Rechtsanwaltskammer ihren Mitgliedern Ausweiskarten auszustellen, die amtliche Lichtbildausweise im Sinn des §8b Abs.2 sein müssen und für die elektronische Anwaltssignatur zu verwenden sind.
+§ 29. Auf Antrag und gegen Kostenersatz hat die Rechtsanwaltskammer ihren Mitgliedern aus dem Kreis der Rechtsanwälte Ausweiskarten auszustellen, die amtliche Lichtbildausweise im Sinn des § 8b Abs. 2 sein müssen und für die elektronische Anwaltssignatur zu verwenden sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40094753","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -485,13 +535,13 @@ III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 § 31. Die zur Ausübung des im §. 15 gedachten Substitutionsrechtes erforderliche Legitimation wird über Einschreiten des Rechtsanwaltes, bei welchem der Candidat in Verwendung steht, ausgefertigt und verliert ihre Geltung, sobald diese Verwendung aufhört.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40012472","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 33","id":"NOR40114097","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§. 33. (1) Der Rechtsanwaltsstand ist von den Gerichten unabhängig.
+§ 33. (1) Der Rechtsanwaltsstand ist von den Gerichten unabhängig.
 (2) Die Handhabung der Disciplinargewalt über Rechtsanwälte und Rechtsanwaltsanwärter soll zunächst durch Organe des Rechtsanwaltsstandes geübt werden. Das Verfahren hiebei, sowie die Bestimmungen in Betreff der Art und des Maßes der Strafen, die Berufungsinstanz und der Rechtsmittel gegen die gefällten Entscheidungen werden durch ein Disciplinarstatut im Gesetzgebungswege geregelt.
 (3) Bis zur Erlassung dieses Statutes können Ordnungs- und Disciplinarstrafen nur von dem Oberlandesgerichte und von dem obersten Gerichtshofe nach den bisherigen gesetzlichen Bestimmungen verhängt werden.
 (4) Das Recht der Gerichte zur Aufrechterhaltung der Ordnung bei Gerichtsverhandlungen bleibt jedoch unberührt.
-(5) Das in den bestehenden Gesetzen über das Civil- und Strafverfahren begründete Recht zur Verhängung von Geldstrafen kann auch gegen Rechtsanwälte geübt werden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2009)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40094755","since":"2008-04-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -515,39 +565,39 @@ III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 (6) Abs.1 Z1 und Abs.5 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in §1 Abs.3 und §30 Abs.5 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in §1 Abs.3 und §30 Abs.5 genannten Staaten bleibt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40072089","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 35","id":"NOR40114098","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **V. ABSCHNITT**
 **Österreichischer Rechtsanwaltskammertag**
-§35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
-(2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift “Österreichischer Rechtsanwaltskammertag” zu enthalten.
-(3) Der Österreichische Rechtsanwaltskammertag ist, soweit die österreichische Rechtsanwaltschaft in ihrer Gesamtheit oder über den Wirkungsbereich einer einzelnen Rechtsanwaltskammer hinaus betroffen ist, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
-(4) Der Österreichische Rechtsanwaltskammertag hat bei der Einstellung von Urkunden in das anwaltliche Urkundenarchiv (§91c und §91d GOG) jene Rechtsanwälte als Organe im Sinn des §91d GOG heranzuziehen, an die eine Ausweiskarte mit elektronischer Anwaltssignatur ausgegeben worden ist.
+§ 35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
+(2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift „Österreichischer Rechtsanwaltskammertag“ zu enthalten.
+(3) Der Österreichische Rechtsanwaltskammertag ist, soweit die Mitglieder der Rechtsanwaltskammern in ihrer Gesamtheit oder über den Wirkungsbereich einer einzelnen Rechtsanwaltskammer hinaus betroffen sind, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen. Die ihm gesetzlich zukommenden Aufgaben hat der Österreichische Rechtsanwaltskammertag im eigenen Wirkungsbereich zu besorgen. Der Bundesminister für Justiz ist berechtigt, sich über die Rechtmäßigkeit der Verwaltungsführung zu unterrichten; auf sein Ersuchen hat der Österreichische Rechtsanwaltskammertag die erforderlichen Auskünfte zu erteilen.
+(4) Der Österreichische Rechtsanwaltskammertag hat bei der Einstellung von Urkunden in das anwaltliche Urkundenarchiv (§ 91c und § 91d GOG) jene Rechtsanwälte als Organe im Sinn des § 91d GOG heranzuziehen, an die eine Ausweiskarte mit elektronischer Anwaltssignatur ausgegeben worden ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40072090","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 36","id":"NOR40114099","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
+§ 36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
 - 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzesentwürfen sowie die Anzeige von Mängeln der Rechtspflege und Verwaltung bei der zuständigen Stelle und die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung;
 - 2. die Beschlussfassung über Maßnahmen zur Förderung der Ausübung des Rechtsanwaltsberufs, insbesondere
   - a) zur Erhaltung der Unabhängigkeit des Rechtsanwaltsstandes sowie
   - b) zur Aus- und Fortbildung;
-- 3. die Vertretung der österreichischen Rechtsanwaltschaft gegenüber anderen Berufsorganisationen des In- und Auslandes mit gleichem oder ähnlichem Aufgabenbereich;
-- 4. die Errichtung und Führung eines anwaltlichen Urkundenarchivs (§91c und §91d GOG) für die Speicherung von öffentlichen und privaten Urkunden sowie des zugehörigen Registers und die Regelung der Voraussetzungen für die Einstellung, den Zugang und die Löschung von Urkunden sowie der Dauer ihrer Aufbewahrung, ferner die Festlegung der zur Deckung des Aufwands für die Eintragung, die Gewährung des Zugangs und die Löschung notwendigen Gebühren;
+- 3. die Vertretung der Mitglieder der Rechtsanwaltskammern gegenüber anderen Berufsorganisationen des In- und Auslandes mit gleichem oder ähnlichem Aufgabenbereich;
+- 4. die Errichtung und Führung eines anwaltlichen Urkundenarchivs (§ 91c und § 91d GOG) für die Speicherung von öffentlichen und privaten Urkunden sowie des zugehörigen Registers und die Regelung der Voraussetzungen für die Einstellung, den Zugang und die Löschung von Urkunden sowie der Dauer ihrer Aufbewahrung, ferner die Festlegung der zur Deckung des Aufwands für die Eintragung, die Gewährung des Zugangs und die Löschung notwendigen Gebühren;
 - 5. die Führung eines elektronischen Verzeichnisses für die Anwaltssignaturen, das auch im Rahmen eines elektronischen Anwaltsverzeichnisses geführt werden kann, über die Homepage des Österreichischen Rechtsanwaltskammertags zugänglich sein muss und aus dem die Berechtigungen für die elektronischen Anwaltssignaturen ersichtlich sind.
 (2) Hierdurch werden Rechte der Rechtsanwaltskammern nicht berührt.
 (3) Jede Rechtsanwaltskammer kann dem Österreichischen Rechtsanwaltskammertag mit dessen Zustimmung in ihren Aufgabenbereich fallende Angelegenheiten zur Wahrnehmung übertragen, und zwar die Verwaltung der Versorgungseinrichtung der Rechtsanwaltskammer, die Durchführung und Anerkennung der für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen, die Verhandlung und den Abschluss von Versicherungsverträgen und die Führung von Treuhandbüchern.
-(4) Der Österreichische Rechtsanwaltskammertag kann den Rechtsanwälten Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Rechtsanwälte, die der Erfüllung der dem Österreichischen Rechtsanwaltskammertag übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach §107 TKG.
+(4) Der Österreichische Rechtsanwaltskammertag kann den Rechtsanwälten und Rechtsanwaltsanwärtern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Rechtsanwälte und Rechtsanwaltsanwärter, die der Erfüllung der dem Österreichischen Rechtsanwaltskammertag übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 TKG.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40103542","since":"2009-12-31","amended_by":"BGBl. I Nr. 1/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40114100","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 § 37. (1) Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
 - 1. zur Ausübung des Rechtsanwaltsberufs;
 - 1a. für die Ausstellung und die Ausgabe der Ausweiskarten mit elektronischer Anwaltssignatur sowie die Überwachung ihrer Verwendung einschließlich der Höhe und der Art der notwendigen Gebühren;
-- 2. zur Überwachung der Pflichten des Rechtsanwalts;
+- 2. zur Überwachung der Pflichten des Rechtsanwalts und des Rechtsanwaltsanwärters;
 - 2a. für die Ausübung der Tätigkeit eines mittlerweiligen Stellvertreters, insbesondere über seine Rechte und Pflichten dem Rechtsanwalt, dem ehemaligen Rechtsanwalt oder dessen Rechtsnachfolger gegenüber sowie über seine Entlohnung, zur Wahrung der Interessen der betroffenen Parteien und über die Führung der Kanzlei;
-- 2b. (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 1/2009)
+(Anm.: Z 2b aufgehoben durch VfGH, BGBl. I Nr. 1/2009)
 - 3. für die Ausbildung von Rechtsanwaltsanwärtern, im besonderen über Art, Umfang und Gegenstand von Ausbildungsveranstaltungen, die den Erfordernissen des RAPG zu entsprechen, auf die Ausübung des Rechtsanwaltsberufs vorzubereiten haben und an denen der Rechtsanwaltsanwärter als Voraussetzung für die Zulassung zur Rechtsanwaltsprüfung teilzunehmen hat, sowie für die Anrechenbarkeit ihrer praktischen Verwendung; in den Richtlinien kann den Rechtsanwaltsanwärtern auch die Möglichkeit eingeräumt werden, an einem Teil der Ausbildungsveranstaltungen erst nach Ablegung der Rechtsanwaltsprüfung und vor Eintragung in die Liste der Rechtsanwälte teilzunehmen;
 - 4. zu den Kriterien für die Ermittlung des angemessenen Honorars;
 - 5. für die Vergabe von Standesauszeichnungen;
@@ -561,11 +611,14 @@ III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 § 38. Die Organe des Österreichischen Rechtsanwaltskammertags sind die Vertreterversammlung, der Präsidentenrat und das Präsidium.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40012478","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 39","id":"NOR40114101","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§39. (1) Die Vertreterversammlung setzt sich aus Delegierten der einzelnen Rechtsanwaltskammern zusammen, wobei für je angefangene 100 Kammermitglieder ein Delegierter zusteht.
-(2) Zu den Delegierten gehören jedenfalls die Präsidenten der Rechtsanwaltskammern; die übrigen Delegierten sind jeweils von deren Ausschuß aus dem Kreis der Ausschußmitglieder zu entsenden.
-(3) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
+§ 39. (1) Delegierte der Vertreterversammlung sind
+- 1. die Präsidenten der Rechtsanwaltskammern,
+- 2. die weiteren, in der Plenarversammlung der jeweiligen Rechtsanwaltskammer aus dem Kreis der Ausschussmitglieder, die dem Rechtsanwaltsstand angehören, zu wählenden Delegierten aus dem Kreis der Rechtsanwälte, wobei für je angefangene 100 Kammermitglieder aus dem Kreis der Rechtsanwälte ein Delegierter zusteht, und
+- 3. die dem Ausschuss der Rechtsanwaltskammern angehörenden Rechtsanwaltsanwärter.
+Die Präsidenten der Rechtsanwaltskammern haben der Vertreterversammlung jedenfalls anzugehören; sie sind bei der Ermittlung der Anzahl der Delegierten nach Z 2 entsprechend zu berücksichtigen.
+(2) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40045412","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
@@ -582,10 +635,10 @@ III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 - 7. die Erlassung der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40045413","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 41","id":"NOR40114102","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§41. (1) Die Vertreterversammlung wählt unter den für Beschlüsse erforderlichen Voraussetzungen (§40 Abs.1 und 2) aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und drei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags. Der Präsident und die drei Präsidenten-Stellvertreter gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall - vorbehaltlich des §40 Abs.2 letzter Satz - kein Stimmrecht.
-(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Der §25 Abs.2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt §40 Abs.1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
+§ 41. (1) Die Vertreterversammlung wählt unter den für Beschlüsse erforderlichen Voraussetzungen (§ 40 Abs. 1 und 2) aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und drei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags, wobei in diese Funktionen sowie in die Funktion eines Rechnungsprüfers nur Rechtsanwälte gewählt werden können. Der Präsident und die drei Präsidenten-Stellvertreter gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall – vorbehaltlich des § 40 Abs. 2 letzter Satz – kein Stimmrecht.
+(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Der § 25 Abs. 2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 40 Abs. 1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
 (3) Der Präsident oder einer der Präsidenten-Stellvertreter führt den Vorsitz in der Vertreterversammlung.
 (4) Der Präsident hat die Vertreterversammlung nach Bedarf, mindestens jedoch einmal jährlich und überdies auf Verlangen von zwei Rechtsanwaltskammern oder von mindestens fünf Delegierten jederzeit einzuberufen. Zwischen Einberufung und Tagung hat ein Zeitraum von mindestens vierzehn Tagen zu liegen.
 
@@ -628,9 +681,9 @@ III. Abschnitt Die Rechtsanwaltskammer und deren Ausschuß.
 § 43. Der Österreichische Rechtsanwaltskammertag hat sich eine Geschäftsordnung zu geben. Sie hat nähere Bestimmungen besonders über die wirtschaftliche Gebarung, über die Geschäftsführung der einzelnen Organe und über die Führung der Kanzleigeschäfte zu enthalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40012483","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
+<!-- {"label":"§ 44","id":"NOR40114103","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-§44. Die Rechtsanwaltskammern haben im Verhältnis der Anzahl ihrer Mitglieder zueinander die Kosten des Österreichischen Rechtsanwaltskammertags zu tragen. Die Höhe dieser Kosten ist von der Vertreterversammlung jährlich festzustellen.
+§ 44. Die Rechtsanwaltskammern haben im Verhältnis der Anzahl ihrer Mitglieder aus dem Kreis der Rechtsanwälte zueinander die Kosten des Österreichischen Rechtsanwaltskammertags zu tragen. Die Höhe dieser Kosten ist von der Vertreterversammlung jährlich festzustellen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40058243","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
@@ -953,10 +1006,10 @@ Durch dieses Bundesgesetz werden
 § 5. § 1a Abs. 5 RAO (Art. I) ist auf Anträge anzuwenden, die nach dem 31. Dezember 2007 beim Firmenbuchgericht einlangen.
 
 ## Art. 17 § 6
-<!-- {"label":"Art. 17 § 6","id":"NOR40094778","since":"2007-12-29"} -->
+<!-- {"label":"Art. 17 § 6","id":"NOR40114081","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-**(Anm.: Zu den §§1, 2, 3, 5, 15 und 30, RGBl. Nr.96/1868)**
-§6. §§1 Abs.2, 2 Abs.4, 3, 5 Abs.1a, 15 Abs.2 und 30 Abs.1, 1a und 3 RAO (Art.I), §§6 Abs.1, 6a, 11 und 117a NO (Art.II), §7 Notariatsprüfungsgesetz (Art.X) sowie §2 Abs.1 und §7 Rechtsanwaltsprüfungsgesetz (Art.XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31.August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat.
+**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1, 2, 3, 5, 15 und 30, RGBl. Nr. 96/1868)**
+§ 6. §§ 1 Abs. 2, 2 Abs. 4, 3, 5 Abs. 1a, 15 Abs. 2 und 30 Abs. 1, 1a und 3 RAO (Art. I), §§ 6 Abs. 1, 6a, 11 und 117a NO (Art. II), § 7 Notariatsprüfungsgesetz (Art. X) sowie § 2 Abs. 1 und § 7 Rechtsanwaltsprüfungsgesetz (Art. XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31. August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat; liegen dem zur Ausübung der Rechtsanwaltschaft oder für die Ernennung zum Notar erforderlichen Studium des österreichischen Rechts (§§ 3 RAO, 6a NO) mehrere Studien zu Grunde (§ 54 ff. Universitätsgesetz 2002), so ist die ab dem 1. September 2009 geltende Rechtslage auch bereits dann anzuwenden, wenn lediglich das abschließende rechtswissenschaftliche Studium, durch dessen Absolvierung die Voraussetzungen des § 3 RAO bzw. § 6a NO insgesamt erfüllt werden, nach dem 31. August 2009 begonnen wird.
 
 ## Art. 17 § 7
 <!-- {"label":"Art. 17 § 7","id":"NOR40094779","since":"2007-12-29"} -->
