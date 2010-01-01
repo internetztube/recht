@@ -13,11 +13,12 @@ language_status: "official"
 # Asylgesetz-Durchführungsverordnung 2005
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073001","since":"2006-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40114134","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
 
-**Antrags- und Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden**
-§1. (1) Das Antrags- und Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden hat hinsichtlich Gestaltung und Text der Anlage A (Anm.: Anlage nicht darstellbar) zu entsprechen. Es ist jeweils zweisprachig, und zwar mit Ausfüllhilfe, Leittexten und Erklärungen in Deutsch und jedenfalls einer der in Abs.2 genannten Sprachen, aufzulegen.
-(2) Das Antrags- und Befragungsformular ist jedenfalls in Albanisch, Arabisch, Armenisch, Englisch, Farsi, Französisch, Georgisch, Kurdisch, Pashtu, Portugiesisch, Punjabi, Russisch, Serbisch, Somalisch, Spanisch, Türkisch und Urdu bereitzuhalten.
+**Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden**
+§ 1. (1) Das Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden hat hinsichtlich Gestaltung und Text der Anlage A zu entsprechen. Es ist jeweils zweisprachig, und zwar mit Ausfüllhilfe, Leittexten und Erklärungen in Deutsch und jedenfalls einer der in Abs. 2 genannten Sprachen, aufzulegen.
+(2) Das Befragungsformular ist jedenfalls in Albanisch, Arabisch, Armenisch, Englisch, Farsi, Französisch, Georgisch, Kurdisch, Pashtu, Portugiesisch, Punjabi, Russisch, Serbisch, Somalisch, Spanisch, Türkisch und Urdu bereitzuhalten.
+(3) Bezieht sich das Familienverfahren auf einen eingetragenen Partner (§ 2 Abs. 1 Z 22 AsylG 2005), ist das Befragungsformular gemäß Abs. 1 in den relevanten Textpassagen formlos anzupassen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40073002","since":"2006-01-01"} -->
@@ -51,26 +52,32 @@ language_status: "official"
 § 5. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40073006","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40114135","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
 
 **In-Kraft-Treten**
-§6. (1) Diese Verordnung tritt mit 1.Jänner 2006 in Kraft.
-(2) Die Verordnung des Bundesministers für Inneres zur Durchführung des Asylgesetzes2004 (Asylgesetz-Durchführungsverordnung2004 - AsylG-DV2004), BGBl.II Nr.162/2004, tritt mit Ablauf des 31.Dezember 2005 außer Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
+(2) Die Verordnung des Bundesministers für Inneres zur Durchführung des Asylgesetzes 2004 (Asylgesetz-Durchführungsverordnung 2004 - AsylG-DV 2004), BGBl. II Nr. 162/2004, tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+(3) § 1 samt Überschrift sowie die Anlagen A und B in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 496/2009, treten mit 1. Jänner 2010 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40073007","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40114216","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
 
 **Anlage A**
-(Anm.: Anlage wird nicht dargestellt, es wird auf die Kundmachung des BGBl.II Nr.448/2005 im RIS verwiesen.)
+(Anm.: Anlage A ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40073008","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40114217","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
 
 **Anlage B**
-Verfahrenskarte während des Zulassungsverfahrens
-/Dokumente/Bundesnormen/NOR40073008/image001.gif
-Verfahrenskarte nach Entzug des Aufenthaltsrechts gemäß § 62 FPG
-/Dokumente/Bundesnormen/NOR40073008/image002.gif
+**Verfahrenskarte während des Zulassungsverfahrens mit Gebietsbeschränkung**
+**Vorderseite und Rückseite**
+/Dokumente/Bundesnormen/NOR40114217/image001.png
+**Verfahrenskarte während des Zulassungsverfahrens ohne Gebietsbeschränkung**
+**Vorderseite und Rückseite**
+/Dokumente/Bundesnormen/NOR40114217/image002.png
+**Verfahrenskarte nach Entzug des Aufenthaltsrechts gemäß § 62 FPG**
+**Vorderseite und Rückseite**
+/Dokumente/Bundesnormen/NOR40114217/image003.png
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40073009","since":"2006-01-01"} -->
