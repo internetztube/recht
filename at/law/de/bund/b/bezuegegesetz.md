@@ -443,10 +443,10 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 | im April oder Mai oder Juni 2006 | 742. |
 
 ## Art. 4 § 28
-<!-- {"label":"Art. 4 § 28","id":"NOR12015082","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 4 § 28","id":"NOR40113175","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§28. (1) Den Hinterbliebenen eines Mitgliedes des Nationalrates oder des Bundesrates gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Auf die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge sind die §§14 Abs.2 bis 4, 17 Abs.1 bis 7, 18 Abs.2 bis 5 und 19 des Pensionsgesetzes1965 anzuwenden.
+§ 28. (1) Den Hinterbliebenen eines Mitgliedes des Nationalrates oder des Bundesrates gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Auf die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge sind die §§ 1 Abs. 3 bis 7, 1b, 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 5 und 19 des Pensionsgesetzes 1965 anzuwenden.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Nationalrates oder des Bundesrates folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 29
@@ -641,10 +641,10 @@ der Bemessungsgrundlage.
 (3) Abweichend von Abs. 1 gebührt dem Mitglied des Europäischen Parlaments auf Antrag der Ruhebezug von dem der Vollendung des 62. Lebensjahres folgenden Monatsersten an. § 27a ist anzuwenden
 
 ## Art. 6 § 44e
-<!-- {"label":"Art. 6 § 44e","id":"NOR12015336","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44e","id":"NOR40113176","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§44e. (1) Den Hinterbliebenen eines Mitgliedes des Europäischen Parlaments gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Europäischen Parlaments am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Auf die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge sind die §§14 Abs.2 bis 4, 17 Abs.1 bis 7, 18 Abs.2 bis 5 und 19 des Pensionsgesetzes1965 anzuwenden.
+§ 44e. (1) Den Hinterbliebenen eines Mitgliedes des Europäischen Parlaments gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Europäischen Parlaments am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Auf die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge sind die §§ 1 Abs. 3 bis 7, 1b, 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 5 und 19 des Pensionsgesetzes 1965 anzuwenden.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt ab dem dem Ableben des Mitgliedes des Europäischen Parlaments folgenden Monatsersten. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug ab dem der Einbringung des Antrages folgenden Monatsersten.
 
 ## Art. 6 § 44f
