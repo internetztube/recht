@@ -368,7 +368,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs.1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40108884","since":"2009-07-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40108886","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -953,6 +953,21 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 **(Anm.: aus BGBl. I Nr. 106/1999, zu § 10, BGBl. Nr. 501/1984)**
 - 1. Die Z 4, 5 und 11 des Art. XVII treten mit 1. Oktober 1999 in Kraft; im übrigen tritt Art. XVII mit 1. Jänner 2000 in Kraft.
 - 2. Auf die Pauschalgebühren in zivilgerichtlichen Verfahren und Exekutionsverfahren (Tarifposten 1 bis 4), auf die Eintragungsgebühren für bücherliche Eintragungen im Rahmen eines Exekutionsverfahrens (Tarifpost 9 lit. b in Verbindung mit Anmerkung 3 zur Tarifpost 4) sowie auf die Eintragungsgebühren für Vormerkungen von Pfandrechten gemäß § 38 lit. c GBG 1955 ist § 10 GGG, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift, der Exekutionsantrag oder das Grundbuchsgesuch nach dem 30. September 1999 bei Gericht angebracht wird, in der Fassung dieses Bundesgesetzes, ansonsten aber in der bisher in Geltung gestandenen Fassung anzuwenden.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109629","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 2, 32 und Art. 6, BGBl. Nr. 501/1984)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109630","since":"2010-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 2, 32 und Art. 6, BGBl. Nr. 501/1984)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 18 § 8
 <!-- {"label":"Art. 18 § 8","id":"NOR40013513","since":"2001-03-01"} -->
