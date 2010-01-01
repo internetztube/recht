@@ -52,6 +52,11 @@ Eine Ehe darf nicht geschlossen werden zwischen Blutsverwandten gerader Linie un
 **Doppelehe**
 Niemand darf eine Ehe eingehen, bevor seine frühere Ehe für nichtig erklärt oder aufgelöst worden ist.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40112796","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+§ 9. Eine Person darf keine Ehe eingehen, bevor ihre eingetragene Partnerschaft für nichtig erklärt oder aufgelöst worden ist.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12024713","since":"1938-08-01"} -->
 
@@ -109,9 +114,8 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40112790","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**§24**
-Doppelehe
-Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung mit einem Dritten in gültiger Ehe lebte.
+**Doppelehe**
+§ 24. Eine Ehe ist nichtig, wenn ein Teil zur Zeit ihrer Schließung mit einer dritten Person in gültiger Ehe oder eingetragener Partnerschaft lebte.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12024743","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
@@ -129,10 +133,10 @@ Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe d
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40112791","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**§28**
-Klagebefugnis
-(1) Ist eine Ehe auf Grund des §23 dieses Gesetzes nichtig, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
-(2) In allen übrigen Fällen der Nichtigkeit kann der Staatsanwalt und jeder der Ehegatten, im Falle des §24 auch der Ehegatte der früheren Ehe die Nichtigkeitsklage erheben. Ist die Ehe aufgelöst, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
+**§ 28**
+**Klagebefugnis**
+(1) Ist eine Ehe auf Grund des § 23 dieses Gesetzes nichtig, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
+(2) In allen übrigen Fällen der Nichtigkeit kann die Staatsanwaltschaft und jeder der Ehegatten, im Fall des § 24 auch der frühere Ehegatte oder eingetragene Partner die Nichtigkeitsklage erheben. Ist die Ehe aufgelöst, so kann nur die Staatsanwaltschaft die Nichtigkeitsklage erheben.
 (3) Sind beide Ehegatten verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
 
 ## § 29
@@ -386,9 +390,9 @@ Die geschiedene Frau behält den Familiennamen des Mannes.
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40112792","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§67
-(1) Würde der allein oder überwiegend schuldige Ehegatte durch Gewährung des im §66 bestimmten Unterhalts bei Berücksichtigung seiner sonstigen Verpflichtungen den eigenen angemessenen Unterhalt gefährden, so braucht er nur so viel zu leisten, als es mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten der Billigkeit entspricht. Hat der Verpflichtete einem minderjährigen unverheirateten Kinde oder bei Wiederverheiratung dem neuen Ehegatten Unterhalt zu gewähren, so sind auch die Bedürfnisse und die wirtschaftlichen Verhältnisse dieser Personen zu berücksichtigen.
-(2) Ein Ehegatte ist unter den Voraussetzungen des Abs.1 von der Unterhaltspflicht ganz befreit, wenn der andere den Unterhalt aus dem Stamm seines Vermögens bestreiten kann.
+**§ 67**
+(1) Würde der allein oder überwiegend schuldige Ehegatte durch Gewährung des im § 66 bestimmten Unterhalts bei Berücksichtigung seiner sonstigen Verpflichtungen den eigenen angemessenen Unterhalt gefährden, so braucht er nur so viel zu leisten, als es mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten der Billigkeit entspricht. Hat der Verpflichtete einem minderjährigen unverheirateten Kind oder einem neuen Ehegatten oder eingetragenen Partner Unterhalt zu gewähren, so sind auch die Bedürfnisse und die wirtschaftlichen Verhältnisse dieser Personen zu berücksichtigen.
+(2) Ein Ehegatte ist unter den Voraussetzungen des Abs. 1 von der Unterhaltspflicht ganz befreit, wenn der andere den Unterhalt aus dem Stamm seines Vermögens bestreiten kann.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12041167","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
@@ -407,11 +411,11 @@ Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegen
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40112793","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-b) Unterhaltspflicht bei Scheidung aus anderen Gründen
-§69
-(1) Ist die Ehe allein aus einem der in den §§50 bis 53 bezeichneten Gründe geschieden und enthält das Urteil einen Schuldausspruch, so finden die Vorschriften der §§66 und 67 entsprechende Anwendung.
-(2) Ist die Ehe nach §55 geschieden worden und enthält das Urteil den Ausspruch nach §61 Abs.3, so gilt für den Unterhaltsanspruch des beklagten Ehegatten auch nach der Scheidung der §94 ABGB. Der Unterhaltsanspruch umfaßt jedenfalls auch den Ersatz der Beiträge zur freiwilligen Versicherung des beklagten Ehegatten in der gesetzlichen Krankenversicherung. Bei der Bemessung des Unterhaltsanspruchs ist die Unterhaltspflicht des Verpflichteten für einen neuen Ehegatten nicht zu berücksichtigen, es sei denn, dies ist bei Abwägung aller Umstände, besonders des Lebensalters und der Gesundheit des geschiedenen und des neuen Ehegatten, der Dauer ihres gemeinsamen Haushalts mit dem Verpflichteten und des Wohles ihrer Kinder, aus Gründen der Billigkeit geboten.
-(3) Enthält das Urteil keinen Schuldausspruch, so hat der Ehegatte, der die Scheidung verlangt hat, dem anderen Unterhalt zu gewähren, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach §71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht. §67 Abs.1 Satz 2 und Abs.2 findet entsprechende Anwendung.
+**b) Unterhaltspflicht bei Scheidung aus anderen Gründen**
+**§ 69**
+(1) Ist die Ehe allein aus einem der in den §§ 50 bis 53 bezeichneten Gründe geschieden und enthält das Urteil einen Schuldausspruch, so finden die Vorschriften der §§ 66 und 67 entsprechende Anwendung.
+(2) Ist die Ehe nach § 55 geschieden worden und enthält das Urteil den Ausspruch nach § 61 Abs. 3, so gilt für den Unterhaltsanspruch des beklagten Ehegatten auch nach der Scheidung der § 94 ABGB. Der Unterhaltsanspruch umfaßt jedenfalls auch den Ersatz der Beiträge zur freiwilligen Versicherung des beklagten Ehegatten in der gesetzlichen Krankenversicherung. Bei der Bemessung des Unterhaltsanspruchs ist die Unterhaltspflicht des Verpflichteten für einen neuen Ehegatten oder eingetragenen Partner nicht zu berücksichtigen, es sei denn, dies ist bei Abwägung aller Umstände, besonders des Lebensalters und der Gesundheit des früheren und des neuen Ehegatten oder eingetragenen Partners, der Dauer ihres gemeinsamen Haushalts mit dem Verpflichteten und des Wohles ihrer Kinder, aus Gründen der Billigkeit geboten.
+(3) Enthält das Urteil keinen Schuldausspruch, so hat der Ehegatte, der die Scheidung verlangt hat, dem anderen Unterhalt zu gewähren, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht. § 67 Abs. 1 Satz 2 und Abs. 2 findet entsprechende Anwendung.
 
 ## § 69a
 <!-- {"label":"§ 69a","id":"NOR12041169","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
@@ -465,9 +469,8 @@ Der Berechtigte verwirkt den Unterhaltsanspruch, wenn er sich nach der Scheidung
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40112794","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**§75**
-Wiederverheiratung des Berechtigten
-Die Unterhaltspflicht erlischt mit der Wiederverheiratung des Berechtigten.
+**Wiederverheiratung oder Begründung einer eingetragenen Partnerschaft des Berechtigten**
+§ 75. Die Unterhaltspflicht erlischt mit der Wiederverheiratung oder Begründung einer eingetragenen Partnerschaft des Berechtigten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12024817","since":"1938-08-01"} -->
@@ -561,11 +564,11 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40112795","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§88. (1) Wird die Ehewohnung auf Grund eines Dienstverhältnisses benützt oder das Rechtsverhältnis daran im Zusammenhang mit einem Dienstverhältnis begründet, so darf das Gericht eine Anordnung hinsichtlich der Benützung einer solchen Wohnung nur mit Zustimmung des Dienstgebers oder des für die Vergabe der Dienstwohnung zuständigen Rechtsträgers treffen, wenn
+§ 88. (1) Wird die Ehewohnung auf Grund eines Dienstverhältnisses benützt oder das Rechtsverhältnis daran im Zusammenhang mit einem Dienstverhältnis begründet, so darf das Gericht eine Anordnung hinsichtlich der Benützung einer solchen Wohnung nur mit Zustimmung des Dienstgebers oder des für die Vergabe der Dienstwohnung zuständigen Rechtsträgers treffen, wenn
 - 1. die Zuweisung der Wohnung deswegen, weil sie überwiegend der Erfüllung der Dienstpflicht dient, wesentliche Interessen des Dienstgebers verletzen könnte oder
 - 2. die Wohnung unentgeltlich oder gegen ein bloß geringfügiges, wesentlich unter dem ortsüblichen Maß liegendes Entgelt benützt wird oder
 - 3. die Wohnung vom Dienstgeber als Teil des Entgelts für die geleisteten Dienste zur Verfügung gestellt wird.
-(2) Wird die Ehewohnung nach Abs.1 dem Ehegatten zugesprochen, der nicht der Dienstnehmer ist, so hat das Gericht ein angemessenes Benützungsentgelt festzusetzen. Das Wohnrecht dieses Ehegatten besteht nur so lange, als er sich nicht wieder verheiratet, und kann von ihm nicht auf andere Personen übergehen oder übertragen werden.
+(2) Wird die Ehewohnung nach Abs. 1 dem Ehegatten zugesprochen, der nicht der Dienstnehmer ist, so hat das Gericht ein angemessenes Benützungsentgelt festzusetzen. Das Wohnrecht dieses Ehegatten besteht nur so lange, als er sich nicht wieder verheiratet oder eine eingetragene Partnerschaft begründet, und kann von ihm nicht auf andere Personen übergehen oder übertragen werden.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12024830","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
