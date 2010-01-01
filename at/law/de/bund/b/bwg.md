@@ -310,7 +310,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - d) unabhängig von den Eigenmittelanforderungen gemäß Z 1 und § 20 BMSVG dürfen die Eigenmittel der Mitarbeitervorsorgekasse zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40107513","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40107514","since":"2010-01-01","amended_by":"BGBl. I Nr. 66/2009"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -1324,7 +1324,7 @@ Soweit in Anhang V der Richtlinie 2006/49/EG eine Wahlmöglichkeit vorgesehen is
 (3) Überschreitet ein Kreditinstitut an zwölf aufeinander folgenden Meldestichtagen in der Meldung gemäß § 74 Abs. 2 eine der in Abs. 1 Z 1 oder 2 oder einmalig eine der in Abs. 1 Z 3 oder 4 genannten Grenzen, so hat es ab dem nächstfolgenden Geschäftsjahr das Mindesteigenmittelerfordernis für das Handelsbuch gemäß § 22o Abs. 1 zu ermitteln und dies der FMA und der Oesterreichischen Nationalbank unverzüglich anzuzeigen. Von dieser Ermittlung des Mindesteigenmittelerfordernisses kann nach Ablauf von zwei Geschäftsjahren abgegangen werden, sofern in diesem Zeitraum die Grenzen des Abs. 1 Z 1 und 2 nie überschritten wurden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40107516","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40115465","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **5. Unterabschnitt: Eigenmittel**
 **Eigenmittel**
@@ -1365,7 +1365,7 @@ ist ein Kreditinstitut der Originator einer Verbriefung, dürfen die Nettogewinn
 (6) Die Kreditinstitute haben eine Haftrücklage zu bilden. Diese beträgt 1 vH der Bemessungsgrundlage gemäß § 22 Abs. 2; Kreditinstitute, die § 22o anwenden, haben der Bemessungsgrundlage das 12,5-fache des Eigenmittelerfordernisses für die Positionen des Handelsbuchs gemäß § 22o Abs. 2 Z 1, 3 und 6 hinzuzurechnen. Eine Auflösung der Haftrücklage darf nur insoweit erfolgen, als dies zur Erfüllung von Verpflichtungen gemäß § 93 oder zur Deckung sonst im Jahresabschluss auszuweisender Verluste erforderlich ist. Die Haftrücklage ist im Ausmaß des aufgelösten Betrages längstens innerhalb der folgenden fünf Geschäftsjahre wieder aufzufüllen. Die Zuweisung und Auflösung der Haftrücklage ist in der Gewinn- und Verlustrechnung gesondert auszuweisen.
 (7) Ergänzungskapital sind jene eingezahlten Eigenmittel,
 - 1. die vereinbarungsgemäß dem Kreditinstitut auf mindestens acht Jahre zur Verfügung gestellt werden und die seitens des Gläubigers nicht vor Ablauf dieser Frist gekündigt werden können; seitens des Kreditinstitutes ist eine vorzeitige Kündigung nur nach Maßgabe der Z 5 zulässig;
-- 2. für die Zinsen ausbezahlt werden dürfen, soweit sie im Jahresüberschuß (vor Rücklagenbewegung) gedeckt sind,
+- 2. für die Zinsen ausbezahlt werden dürfen, soweit sie in den ausschüttungsfähigen Gewinnen gedeckt sind;
 - 3. die vor Liquidation nur unter anteiligem Abzug der während ihrer Laufzeit angefallenen Nettoverluste zurückgezahlt werden dürfen,
 - 4. die nachrangig gemäß § 45 Abs. 4 sind,
 - 5. deren Restlaufzeit noch mindestens drei Jahre beträgt; das Kreditinstitut kann mit Wirksamkeit vor Ablauf der Restlaufzeit von drei Jahren ohne Kündigungsfrist kündigen, wenn dies vertraglich zulässig ist und das Kreditinstitut zuvor Kapital in gleicher Höhe und zumindest gleicher Eigenmittelqualität nachweislich beschafft hat; die Ersatzbeschaffung ist zu dokumentieren.
@@ -1486,7 +1486,7 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 - 6. das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Devisen- und Goldpositionen einzurichten, in die auch jene Institute einzubeziehen sind, deren Devisen- und Goldpositionen nicht konsolidiert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40094660","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40115466","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **7. Unterabschnitt: Liquidität**
 **Liquidität**
@@ -1559,11 +1559,9 @@ Folgende Hundertsätze sind anzuwenden:
 - 3. Aktivposten, die Dritten - ausgenommen der Oesterreichischen Nationalbank und der Europäischen Zentralbank - zur Sicherung hingegeben sind;
 - 4. Aktivposten, die der Oesterreichischen Nationalbank und der Europäischen Zentralbank zur Sicherung hingegeben sind, soweit nicht ein obligatorischer Rückgabeanspruch besteht;
 - 5. in Pension gegebene Wertpapiere, die gemäß § 50 Abs. 1 und 2 beim Pensionsgeber bilanziert werden;
-- 6. Wertpapiere, die in Pension genommen wurden;
+- 6. Wertpapiere, die gemäß § 50 Abs. 1 und 2 in Pension genommen wurden;
 - 7. Einlagen, die zur Refinanzierung von Krediten dienen, soweit diese bei der refinanzierten Bank von den Verpflichtungen gemäß Abs. 4 ausgenommen sind.
-(12) Flüssige Mittel zweiten Grades sind jeweils zum Monatsletzten zumindest im Ausmaß von 25 vH der Verpflichtungen gemäß Abs. 10 zum
-15. des gleichen Kalendermonats oder des letzten vorangegangenen
-Geschäftstages zu halten. Die FMA kann diesen Hundertsatz innerhalb einer Bandbreite von 10 vH bis 30 vH durch Verordnung ändern, wenn dies nach den währungs- und kreditpolitischen Verhältnissen zur Aufrechterhaltung der Zahlungsbereitschaft erforderlich ist. Für Verpflichtungen gemäß Abs. 4 vermindert sich der Hundertsatz um den gemäß Abs. 7 Z 2 festgelegten Satz für flüssige Mittel ersten Grades.
+(12) Flüssige Mittel zweiten Grades sind jeweils zum Monatsletzten zumindest im Ausmaß von 25 vH der Verpflichtungen gemäß Abs. 10 zum 15. des gleichen Kalendermonats oder des letzten vorangegangenen Geschäftstages zu halten. Die FMA kann diesen Hundertsatz innerhalb einer Bandbreite von 10 vH bis 30 vH durch Verordnung ändern, wenn dies nach den währungs- und kreditpolitischen Verhältnissen zur Aufrechterhaltung der Zahlungsbereitschaft erforderlich ist. Für Verpflichtungen gemäß Abs. 4 vermindert sich der Hundertsatz um den gemäß Abs. 7 Z 2 festgelegten Satz für flüssige Mittel ersten Grades.
 (13) Kreditinstitute, die einem Zentralinstitut angeschlossen sind, haben zur Sicherung der Finanzmarktstabilität an einem System des gemeinsamen Liquiditätsausgleichs teilzunehmen. Dazu haben sie bei ihrem Zentralinstitut oder bei einem anderen vertraglich oder statutarisch festgelegten Kreditinstitut mit Sitz in einem Mitgliedstaat eine Liquiditätsreserve im Ausmaß von 10 vH der Spareinlagen und 20 vH der sonstigen Euro-Einlagen, höchstens jedoch 14 vH der gesamten Euro-Einlagen zu halten. Das Kreditinstitut muss zur Entgegennahme von Einlagen berechtigt und auf Grund seiner Geschäftsstruktur geeignet sein, die sich aus Gewährleistung eines Liquiditätsverbundes ergebenden Anforderungen zu erfüllen. Insbesondere hat es eine ausreichende Bonität aufzuweisen und liquide Mittel wie auch Refinanzierungsmöglichkeiten haben dauerhaft zur Verfügung zu stehen, um im Bedarfsfall rasch Liquiditätsunterstützung gewähren zu können. Die Modalitäten der konkreten Leistungsbeziehung zwischen dem Zentralinstitut oder dem sonstigen Kreditinstitut, bei dem die Liquiditätsreserve gehalten wird, und den übrigen am Liquiditätsverbund teilnehmenden Kreditinstituten sind unter Bedachtnahme auf § 39 Abs. 1 vertraglich oder statutarisch zu regeln. Die vertraglichen oder statutarischen Regelungen haben insbesondere zu enthalten:
 - 1. Die Voraussetzungen für die Versorgung der angeschlossenen Kreditinstitute mit Liquidität im Bedarfsfall;
 - 2. die nähere Ausgestaltung der Leistungsverpflichtung des Zentralinstitutes oder sonstigen Kreditinstitutes, bei dem die liquiden Mittel gehalten werden, im Bedarfsfall;
@@ -2746,6 +2744,12 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 (Anm.: Abs. 6 aufgehoben durch Art. 2 Z 156, BGBl. I Nr. 141/2006)
 (7) Das übergeordnete Kreditinstitut nach § 30 Abs. 5 hat der FMA die vertragliche Verpflichtungsvereinbarung, die Satzung der Haftungsgesellschaft oder des Vereins, die nachgeordneten Kreditinstitute sowie jede Änderung der anzeigepflichtigen Sachverhalte unverzüglich schriftlich anzuzeigen.
 
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40115473","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
+
+**Elektronische Übermittlung**
+§ 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 21a Abs. 3, § 21b Abs. 3 Z 4, § 21c Abs. 3, § 21d Abs. 3, § 21e Abs. 4, § 21f Abs. 7, § 22o Abs. 4, § 22q Abs. 3, § 25 Abs. 10 Z 9, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 19, Abs. 2, Abs. 3, Abs. 4, Abs. 4a, Abs. 5 und Abs. 7, § 93a Abs. 8 und § 103e Z 8 iVm Z 15 sowie gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40081151","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
 
@@ -2911,11 +2915,11 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert beläuft, vom österreichischen Kredit- oder Finanzinstitut unverzüglich der Behörde (§ 6 SPG) zum melden; § 41 ist anzuwenden. Die Meldepflicht gilt unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag zu Beginn der Transaktion nicht bekannt, so ist die Meldung zu erstatten, sobald der Betrag bekannt ist und festgestellt wird, dass er mindestens 100 000 Euro oder Euro-Gegenwert beträgt.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40094679","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 79","id":"NOR40115467","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
-(2) Alle Anzeigen gemäß § 20 und § 73, Unterlagen gemäß § 44 Abs. 1 und 5 und Meldungen gemäß § 74 sind binnen der dort genannten Fristen auch der Oesterreichischen Nationalbank zu übermitteln.
+(2) Soweit die Übermittlung nicht gemäß § 73a erfolgt, sind alle Anzeigen gemäß § 20 und § 73, Unterlagen gemäß § 44 Abs. 1 und 5 und Meldungen gemäß § 74 binnen der dort genannten Fristen auch der Oesterreichischen Nationalbank zu übermitteln.
 (3) Die Oesterreichische Nationalbank hat eine gemeinsame Datenbank für bankaufsichtliche Analysen zu unterhalten und der FMA den jederzeitigen automationsunterstützten Zugriff auf folgende Daten zu ermöglichen:
 - 1. Daten gemäß Abs. 2;
 - 2. bankaufsichtsrelevante Daten auf Grund von Meldungen gemäß §§ 44 und 44a Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984;
@@ -3376,7 +3380,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (6) Bereits gefaßte Umwandlungsbeschlüsse der Hauptversammlung behalten auch nach Umstellung auf nennwertlose Stücke ihre Gültigkeit, wenn sich das Umtauschverhältnis nicht ändert.
 
 ## § 102a
-<!-- {"label":"§ 102a","id":"NOR40064523","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
+<!-- {"label":"§ 102a","id":"NOR40115468","since":"2010-01-01"} -->
 
 **Einziehung von Partizipationskapital**
 § 102a. (1) Partizipationskapital kann durch das Kreditinstitut nach Maßgabe der folgenden Absätze eingezogen werden. Die Einziehung hat das gesamte Partizipationskapital zu umfassen, wobei Partizipationskapital gemäß § 23 Abs. 1 Z 5 von dem gemäß § 23 Abs. 3 Z 8 getrennt behandelt werden kann.
@@ -3545,7 +3549,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Eine Einbeziehung von Aktivposten gemäß § 25 Abs. 11 Z 4 in die flüssigen Mittel zweiten Grades eines Kreditinstitutes darf vom 31. August bis zum 31. Dezember 2001 insoweit erfolgen, als das Kreditinstitut in diesem Zeitraum Wertpapiere zur Besicherung des Euro-Bargeldbestandes bei der Oesterreichischen Nationalbank hinterlegt hat.
 
 ## § 103e
-<!-- {"label":"§ 103e","id":"NOR40107619","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 103e","id":"NOR40115469","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 § 103e. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 gelten folgende Übergangsbestimmungen:
 - 1. (zu §§ 21a, 21c bis 21g):
@@ -3566,12 +3570,14 @@ Ab Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 kann die FMA das Bewillig
   - a) Wendet ein Kreditinstitut oder eine Kreditinstitutsgruppe den auf internen Ratings basierenden Ansatz gemäß § 22b an, so hat das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 folgende Prozentsätze des Betrages auszumachen, den das Kreditinstitut oder die Kreditinstitutsgruppe gemäß § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 als Mindesteigenmittelerfordernis halten müsste:
     - aa) vom 1. Jänner 2007 bis zum 31. Dezember 2007 mindestens 95 vH,
     - bb) vom 1. Jänner 2008 bis zum 31. Dezember 2008 mindestens 90 vH,
-    - cc) vom 1. Jänner 2009 bis zum 31. Dezember 2009 mindestens 80 vH,
-wobei die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 zum 31. Dezember 2007, 31. Dezember 2008 und 31. Dezember 2009 zu erfolgen hat;
+    - cc) vom 1. Jänner 2009 bis zum 31. Dezember 2011 mindestens 80 vH,
+wobei die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 zum 31. Dezember 2007, 31. Dezember 2008, 31. Dezember 2009, 31. Dezember 2010 und 31. Dezember 2011 zu erfolgen hat;
   - b) Wendet ein Kreditinstitut oder eine Kreditinstitutsgruppe den fortgeschrittenen Ansatz gemäß § 22l an, so hat das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 folgende Prozentsätze des Betrages auszumachen, den das Kreditinstitut oder die Kreditinstitutsgruppe gemäß § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 als Mindesteigenmittelerfordernis halten müsste:
     - aa) vom 1. Jänner 2008 bis zum 31. Dezember 2008 mindestens 90 vH,
-    - bb) vom 1. Jänner 2009 bis zum 31. Dezember 2009 mindestens 80 vH,
-wobei die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 zum 31. Dezember 2007, 31. Dezember 2008 und 31. Dezember 2009 zu erfolgen hat.
+    - bb) vom 1. Jänner 2009 bis zum 31. Dezember 2011 mindestens 80 vH,
+wobei die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 zum 31. Dezember 2007, 31. Dezember 2008, 31. Dezember 2009, 31. Dezember 2010 und 31. Dezember 2011 zu erfolgen hat;
+  - c) Für die Zwecke von lit. a können Kreditinstitute oder Kreditinstitutsgruppen, die den Ansatz gemäß § 22b erstmalig nach Ablauf des 31. Dezember 2009 anwenden, mit Bewilligung der FMA bis zum 31. Dezember 2011 für die Ermittlung des Mindesteigenmittelerfordernisses gemäß § 22 Abs. 1 jenen Betrag ansetzen, der mindestens 80 vH des Betrages auszumachen hat, den die Kreditinstitute oder Kreditinstitutsgruppen als Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 ohne Bewilligung des Ansatzes gemäß § 22b halten müssten, wobei in diesem Fall die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22 Abs. 2 zum 31. Dezember 2010 und 31. Dezember 2011 zu erfolgen hat;
+  - d) Für die Zwecke von lit. b können Kreditinstitute oder Kreditinstitutsgruppen, die den Ansatz gemäß § 22l erstmalig nach Ablauf des 31. Dezember 2009 anwenden, mit Bewilligung der FMA bis zum 31. Dezember 2011 für die Ermittlung des Mindesteigenmittelerfordernisses gemäß § 22 Abs. 1 jenen Betrag ansetzen, der mindestens 80 vH des Betrages auszumachen hat, den die Kreditinstitute oder Kreditinstitutsgruppen als Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 ohne Bewilligung des Ansatzes gemäß § 22l halten müssten, wobei in diesem Fall die Berechnung auf Basis der Bemessungsgrundlage gemäß § 22i zum 31. Dezember 2010 und 31. Dezember 2011 zu erfolgen hat.
 - 7. (zu § 22 Abs. 2):
 Kreditinstitute und Kreditinstitutsgruppen können bis zum 31. Dezember 2007 weiterhin § 22 Abs. 2 bis 6 und die §§ 22a bis 22p in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 anwenden, wobei
   - a) das Mindesteigenmittelerfordernis gemäß § 22 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 für das operationelle Risiko im Ausmaß jenes Hundertsatzes herabgesetzt wird, der dem Verhältnis zwischen dem Wert der Forderungen, für die gemäß § 22 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2006 gewichtete Forderungsbeträge ermittelt werden, und dem Gesamtwert seiner Forderungen entspricht;
@@ -3655,6 +3661,11 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 
 § 103j. (1) Berechtigungen zur Erbringung des Geschäftes der Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks gemäß § 1 Abs. 1 Z 6 BWG, BGBl. Nr. 532/1993 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] bereits bestehen, bleiben aufrecht und berechtigen auch zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste.
 (2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] gemäß dem BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, bestehende Berechtigungen zur Erbringung des Finanztransfergeschäftes werden in der Weise übergeleitet, dass § 1 Abs. 1 Z 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008 der Berechtigung gemäß § 1 Abs. 2 Z 5 ZaDiG entspricht.
+
+## § 103l
+<!-- {"label":"§ 103l","id":"NOR40115474","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
+
+§ 103l. § 23 Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 ist auf jenes Ergänzungskapital anzuwenden, das ab dem 1. Jänner 2010 begeben oder an diese Bestimmung vertraglich angepasst wird. Ergänzungskapital, das entsprechend den Anforderungen von § 23 Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 begeben und nicht angepasst wurde, ist längstens bis zum 31. Dezember 2024 anrechenbar. Die Übermittlungspflichten gemäß § 73a in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 können bis zum 30. Juni 2010 auch gemäß BWG in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 rechtsgültig erfüllt werden.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
