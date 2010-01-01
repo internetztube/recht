@@ -194,6 +194,37 @@ language_status: "official"
 § 27. (1) Die Voraussetzungen für die Anordnung und die Beendigung einer Vormundschaft oder Pflegschaft sowie deren Wirkungen sind nach dem Personalstatut des Pflegebefohlenen zu beurteilen.
 (2) Die sonstigen mit der Vormundschaft oder Pflegschaft verbundenen Fragen, soweit sie die Führung an sich betreffen, sind nach dem Recht des Staates zu beurteilen, dessen Behörden die Vormundschaft oder Pflegschaft führen.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40112799","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**D. Partnerschaftsrecht**
+**Voraussetzungen und Wirksamkeit der eingetragenen Partnerschaft**
+§ 27a. Die Voraussetzungen, die Nichtigkeit einer eingetragenen Partnerschaft und ihre Auflösung wegen Mängeln bei ihrer Begründung sind nach dem Recht des Staates zu beurteilen, in dem sie begründet wird.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR40112800","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Persönliche Rechtswirkungen der eingetragenen Partnerschaft**
+§ 27b. Die persönlichen Wirkungen der eingetragenen Partnerschaft sind zu beurteilen
+- 1. nach dem Recht des Staates, in dem die eingetragenen Partner ihren gemeinsamen gewöhnlichen Aufenthalt haben, mangels eines solchen nach dem Recht des Staates, in dem beide ihren letzten gewöhnlichen Aufenthalt gehabt haben, sofern ihn einer von ihnen beibehalten hat;
+- 2. nach dem gemeinsamen, mangels eines solchen nach dem letzten gemeinsamen Personalstatut der eingetragenen Partner, sofern es einer von ihnen beibehalten hat, wenn die Voraussetzungen für die Anwendung des in Z 1 bestimmten Rechts nicht vorliegen oder soweit dieses Recht die persönlichen Rechtswirkungen der eingetragenen Partnerschaft nicht regelt;
+- 3. sonst nach österreichischem Recht; dieses ist auch anzuwenden, soweit das nach Z 2 maßgebende Recht die persönlichen Rechtswirkungen der eingetragenen Partnerschaft nicht regelt.
+
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR40112801","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Güterrecht der eingetragenen Partnerschaft**
+§ 27c. Das Güterrecht der eingetragenen Partnerschaft ist nach dem Recht zu beurteilen, das die Parteien ausdrücklich bestimmen, mangels einer solchen Rechtswahl nach dem Recht des Staates, in dem die eingetragene Partnerschaft begründet worden ist.
+
+## § 27d
+<!-- {"label":"§ 27d","id":"NOR40112802","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Auflösung der eingetragenen Partnerschaft**
+§ 27d. (1) Die Voraussetzungen und die Wirkungen der Auflösung der eingetragenen Partnerschaft aus anderen als den in § 27a genannten Gründen sind zu beurteilen
+- 1. nach dem Recht des Staates, in dem die eingetragenen Partner im Zeitpunkt der Auflösung ihren gemeinsamen gewöhnlichen Aufenthalt haben, mangels eines solchen nach dem Recht des Staates, in dem beide davor ihren letzten gewöhnlichen Aufenthalt gehabt haben, sofern ihn einer von ihnen beibehalten hat;
+- 2. nach dem im Zeitpunkt der Auflösung gemeinsamen, mangels eines solchen nach dem davor letzten gemeinsamen Personalstatut der eingetragenen Partner, sofern es einer von ihnen beibehalten hat, wenn die Voraussetzungen für die Anwendung des in Z 1 bestimmten Rechts nicht vorliegen oder wenn die eingetragene Partnerschaft nach diesem Recht auf Grund der geltend gemachten Tatsachen nicht aufgelöst werden kann;
+- 3. sonst nach österreichischem Recht; dieses ist auch anzuwenden, wenn nach dem nach Z 2 maßgebenden Recht die eingetragene Partnerschaft auf Grund der geltend gemachten Tatsachen nicht aufgelöst werden kann.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12031314","since":"1979-01-01"} -->
 

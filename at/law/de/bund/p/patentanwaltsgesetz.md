@@ -279,7 +279,7 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 
 § 24. (1) Der Bund hat der Patentanwaltskammer eine Pauschalvergütung für die Beiordnung von Patentanwälten zur unentgeltlichen Vertretung von Parteien gemäß § 23 zu leisten.
 (2) Die Pauschalvergütung beträgt für jedes Kalenderjahr 7 500 €. Sie ist bis 30. April des darauf folgenden Jahres zu zahlen.
-(3) Die Patentanwaltskammer hat die vergüteten Beträge zur Unterstützung von erwerbsunfähigen oder unverschuldet in Not geratenen Patentanwälten, von Witwen und Waisen nach Patentanwälten oder für andere humanitäre Standeszwecke sowie für Aus- und Weiterbildungsmaßnahmen der Patentanwälte und Patentanwaltsanwärter zu verwenden.
+(3) Die Patentanwaltskammer hat die vergüteten Beträge zur Unterstützung von erwerbsunfähigen oder unverschuldet in Not geratenen Patentanwälten, von überlebenden Ehegatten oder eingetragenen Partnern und von Waisen nach Patentanwälten oder für andere humanitäre Standeszwecke sowie für Aus- und Weiterbildungsmaßnahmen der Patentanwälte und Patentanwaltsanwärter zu verwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40096007","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
@@ -334,13 +334,13 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 § 29a. Bei Gesellschaften zur Ausübung des Patentanwaltsberufs müssen jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein:
   - a) Patentanwälte,
-  - b) Ehegatten und Kinder eines der Gesellschaft angehörenden Patentanwalts,
+  - b) Ehegatten oder eingetragene Partner und Kinder eines der Gesellschaft angehörenden Patentanwalts,
   - c) ehemalige Patentanwälte, die auf die Ausübung des Patentanwaltsberufs verzichtet haben und die im Zeitpunkt des Verzichts Gesellschafter waren oder deren Kanzlei von der Gesellschaft fortgeführt wird,
-  - d) die Witwe (der Witwer) und Kinder eines verstorbenen Patentanwalts, wenn dieser bei seinem Ableben Gesellschafter war oder wenn die Witwe (der Witwer) oder die Kinder die Gesellschaft mit einem Patentanwalt zur Fortführung der Kanzlei eingehen,
+  - d) der überlebende Ehegatte oder eingetragene Partner und Kinder eines verstorbenen Patentanwalts, wenn dieser bei seinem Ableben Gesellschafter war oder wenn der überlebende Ehegatte oder eingetragene Partner oder die Kinder die Gesellschaft mit einem Patentanwalt zur Fortführung der Kanzlei eingehen,
   - e) von einem oder mehreren Gesellschaftern errichtete österreichische Privatstiftungen, deren ausschließlicher Stiftungszweck die Unterstützung der in den lit. a bis d genannten Personen ist.
 - 2. Patentanwälte dürfen der Gesellschaft nur als persönlich haftende Gesellschafter oder bei Gesellschaften mit beschränkter Haftung als zur Vertretung und Geschäftsführung befugte Gesellschafter angehören. Die in der Z 1 lit. b bis e genannten Gesellschafter dürfen der Gesellschaft nur als Kommanditisten, als Gesellschafter ohne Vertretungs- und Geschäftsführungsbefugnis oder nach Art eines stillen Gesellschafters angehören. Andere Personen als Gesellschafter dürfen am Umsatz oder Gewinn der Gesellschaft nicht beteiligt sein.
 - 3. Die Einstellung der Ausübung des Patentanwaltsberufs (§ 48 Abs. 1 lit. c) hindert nicht die Zugehörigkeit zur Gesellschaft, wohl aber die Vertretung und Geschäftsführung.
-- 4. Ehegatten (Z 1 lit. b) können der Gesellschaft nur für die Dauer der Ehe, Kinder (Z 1 lit. b und d) nur bis zur Vollendung des 35. Lebensjahres sowie darüber hinaus, solange sie sich auf die Erlangung des Patentanwaltsberufs vorbereiten, angehören.
+- 4. Ehegatten oder eingetragene Partner (Z 1 lit. b) können der Gesellschaft nur für die Dauer der Ehe oder der eingetragenen Partnerschaft, Kinder (Z 1 lit. b und d) nur bis zur Vollendung des 35. Lebensjahres sowie darüber hinaus, solange sie sich auf die Erlangung des Patentanwaltsberufs vorbereiten, angehören.
 - 5. Alle Gesellschafter müssen ihre Rechte im eigenen Namen und für eigene Rechnung innehaben; die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig.
 - 6. Die Tätigkeit der Gesellschaft muss auf die Ausübung des Patentanwaltsberufs einschließlich der erforderlichen Hilfstätigkeiten und der Verwaltung des Gesellschaftsvermögens beschränkt sein.
 - 7. Am Sitz der Gesellschaft muss zumindest ein Patentanwalts-Gesellschafter seinen Kanzleisitz haben. Für die Errichtung von Zweigniederlassungen gilt § 25a sinngemäß.
