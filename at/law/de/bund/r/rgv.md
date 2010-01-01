@@ -721,18 +721,22 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich. Bei geteilte
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40115770","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-**Organe des Wachkörpers Bundespolizei sowie**
-**rechtskundige Organe bei den Bundespolizeidirektionen**
-§39. (1) Angehörigen des Wachkörpers Bundespolizei der Bezirkspolizeikommanden, Polizeiinspektionen und deren Außenstellen, Fachinspektionen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden Dienstzuteilungen bis zu 24 Stunden und Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon, an Stelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
-(2) Die Pauschalvergütung nach Abs.1 beträgt
-1. für die Bezirkspolizeikommandanten und deren
-Referatsleiter, Beamten der Außenstellen der
-Verkehrsabteilungen und Beamte der
-Grenzdienststellen, die eine die Bundesgrenze
-überschreitende Grenzkontrolle in Zügen
-durchführen ................................. 91,6 Euro,
-2. für alle übrigen Beamten .................... 45,8 Euro.
-(3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
+**Organe des Wachkörpers Bundespolizei sowie rechtskundige Organe bei den Bundespolizeidirektionen**
+§39. (1) Angehörigen des Wachkörpers Bundespolizei der Bezirks- und Stadtpolizeikommanden, Polizeiinspektionen und deren Außenstellen, Fachinspektionen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden
+- 1. Dienstzuteilungen bis zu 24 Stunden oder
+- 2. Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon oder
+- 3. Dienstverrichtungen im Dienstort
+an Stelle der Tagesgebühren nach dem I.Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
+(1a) Abs.1 ist auf die Angehörigen des Wachkörpers Bundespolizei
+- 1. der Landespolizeikommanden,
+- 2. der Landesämter für Verfassungsschutz und Terrorismusbekämpfung,
+- 3. im Büro für besondere Ermittlungen und
+- 4. im Referat Kraftfahrwesen, Waffen, Ausrüstung des Büros für Budget, Logistik und Infrastruktur
+die innerhalb ihres Dienstortes überwiegend im mit dem Exekutivdienst im Zusammenhang stehenden Außendienst verwendet werden, anzuwenden.
+(2) Die Pauschalvergütung nach Abs.1 und Abs.1a beträgt
+| 1. für die Landes-, Bezirks- und Stadtpolizeikommandantinnen und -kommandanten und deren Referatsleiter, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen …………………………………………...… | 91,6 Euro, |
+| 2. für alle übrigen Beamten ………………………………………………………..…. | 45,8 Euro. |
+(3) Die Pauschalvergütung nach Abs.1 und Abs.1a entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 und §15a Abs.2 des Gehaltsgesetzes1956 anzuwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40067162","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -752,15 +756,10 @@ durchführen ................................. 91,6 Euro,
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40115771","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
-§43. Dienstverrichtungen im Dienstort begründen
-- 1. bei Beamten des Wachkörpers Bundespolizei, sowie
-- 2. bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Beamten gemäß Z1 eingesetzt werden,
+§ 43. Dienstverrichtungen im Dienstort begründen
+- 1. bei Beamtinnen und Beamten des Wachkörpers Bundespolizei, ausgenommen jene Beamtinnen und Beamten, die eine monatliche Pauschalvergütung gemäß § 39 erhalten, sowie
+- 2. bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Beamten gemäß Z 1 eingesetzt werden,
 keinen Anspruch auf Reisezulage.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12093297","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
-
-§44. §39 ist auch auf Angehörige des Wachkörpers Bundespolizei in Polizeiinspektionen von Stadtpolizeikommanden, deren örtlicher Wirkungsbereich sich auf angrenzende politische Bezirke erstreckt und die in diesen Bezirken gelegen sind, anzuwenden.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40103893","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
