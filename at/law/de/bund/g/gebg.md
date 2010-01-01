@@ -113,93 +113,69 @@ language_status: "official"
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
-1 Abschriften
-(1) 1. Amtliche Abschriften, wenn sie von anderen Behörden als Gerichten ausgestellt und beglaubigt werden, von jedem Bogen feste Gebühr .................................................................. 13,20 Euro,
-2. nichtamtliche Abschriften, von den Parteien selbst verfasste, wenn sie von anderen Behörden als Gerichten beglaubigt werden, von jedem Bogen feste Gebühr .................................................. 6,60 Euro.
+**1 Abschriften**
+(1)
+- 1. Amtliche Abschriften, wenn sie von anderen Behörden als Gerichten ausgestellt und beglaubigt werden, von jedem Bogen feste Gebühr 13,20 Euro,
+- 2. nichtamtliche Abschriften, von den Parteien selbst verfasste, wenn sie von anderen Behörden als Gerichten beglaubigt werden, von jedem Bogen feste Gebühr 6,60 Euro.
 (2) Werden auf einem Bogen die Abschriften mehrerer Urkunden (Schriften) und deren Beilagen vereint und beglaubigt, so ist die Gebühr für jede Abschrift gesondert zu entrichten.
 (3) Wird vom Patentamt zur Geltendmachung von Prioritätsrechten in anderen Ländern gleichzeitig die Herstellung mehrerer Abschriften von Patentanmeldungen oder Gebrauchsmusteranmeldungen begehrt, so ist die Gebühr nur für eine Abschrift zu entrichten; auf der zweiten und jeder weiteren Abschrift ist vom Patentamt ein Vermerk über die Gebührenfreiheit nach dieser Bestimmung anzubringen.
-(4) (anm.: aufgehoben durch BGBl. I Nr. 130/1997)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 130/1997)
 Tarifpost
-2 Amtliche Ausfertigungen
-vom ersten Bogen
-feste Gebühr
-(1) 1. Erteilung einer Befugnis oder Anerkennung
-einer Befähigung oder sonstigen gesetzlichen
-Voraussetzung zur Ausübung einer Erwerbstätigkeit,
-sofern nicht unten besonders angeführt ................ 77 Euro,
-2. Ernennung zum Notare, Handelsmakler, Zulassung als
-Steuerberater oder Wirtschaftsprüfer, Eintragung als
-Rechtsanwalt oder Patentanwalt ........................ 263,40 Euro,
-3. Verleihung der österreichischen Staatsbürgerschaft
-a) in den Fällen des § 10 StbG, soweit es sich
-nicht um solche des § 10 Abs. 4 StbG handelt, . 900 Euro,
-b) in den Fällen der §§ 10 Abs. 4, 11a Abs. 2,
-oder 25 Abs. 2 StbG .......:................... 200 Euro,
-c) in den Fällen der §§ 12 Z 3 und 17 ............ 200 Euro,
-d) in anderen als in lit. a bis c genannten
-Fällen ........................................ 700 Euro,
-4. Bergführerbücher ................................. 15,20 Euro,
-5. Trägerlegitimationen ............................. 13,20 Euro,
-6. Ausstellung eines Leichenpasses .................. 77 Euro,
-7. Bewilligung zur Enterdigung einer
-Leiche ................................................ 77 Euro,
-8. Erteilung einer bergrechtlichen Suchbewilligung
-oder Verlängerung von deren Geltungsdauer, Erteilung
-einer bergrechtlichen Bewilligung zum Suchen und
-Erforschen nichtkohlenwasserstofführender geologischer
-Strukturen ............................................ 352,50 Euro,
-9. a) Verleihung einer Bergwerksberechtigung für ein
-Grubenmaß oder eine Überschar, Genehmigung der
-Übertragung einer Bergwerksberechtigung durch
-Rechtsgeschäft unter Lebenden .................... 88,10 Euro,
-b) Anerkennung eines bergrechtlichen
-Gewinnungsfeldes, Erteilung einer bergrechtlichen
-Speicherbewilligung oder Genehmigung der
-Übertragung einer Speicherbewilligung durch
-Rechtsgeschäft unter Lebenden .................... 734,40 Euro,
-10. Bewilligung zur Änderung des Familiennamens oder
-des Vornamens ......................................... 352,50 Euro.
+**2 Amtliche Ausfertigungen**
+| vom ersten Bogen |
+| feste Gebühr |
+(1)
+- 1. Erteilung einer Befugnis oder Anerkennung einer Befähigung oder sonstigen gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit, sofern nicht unten besonders angeführt 77 Euro,
+- 2. Ernennung zum Notare, Handelsmakler, Zulassung als Steuerberater oder Wirtschaftsprüfer, Eintragung als Rechtsanwalt oder Patentanwalt 263,40 Euro,
+- 3. Verleihung der österreichischen Staatsbürgerschaft
+  - a) in den Fällen des § 10 StbG, soweit es sich nicht um solche des § 10 Abs. 4 StbG handelt, 900 Euro,
+  - b) in den Fällen der §§ 10 Abs. 4, 11a Abs. 2, oder 25 Abs. 2 StbG 200 Euro,
+  - c) in den Fällen der §§ 12 Z 3 und 17 200 Euro,
+  - d) in anderen als in lit. a bis c genannten Fällen 700 Euro,
+- 4. Bergführerbücher 15,20 Euro,
+- 5. Trägerlegitimationen 13,20 Euro,
+- 6. Ausstellung eines Leichenpasses 77 Euro,
+- 7. Bewilligung zur Enterdigung einer Leiche 77 Euro,
+- 8. Erteilung einer bergrechtlichen Suchbewilligung oder Verlängerung von deren Geltungsdauer, Erteilung einer bergrechtlichen Bewilligung zum Suchen und Erforschen nichtkohlenwasserstofführender geologischer Strukturen 352,50 Euro,
+  - 9. a) Verleihung einer Bergwerksberechtigung für ein Grubenmaß oder eine Überschar, Genehmigung der Übertragung einer Bergwerksberechtigung durch Rechtsgeschäft unter Lebenden 88,10 Euro,
+  - b) Anerkennung eines bergrechtlichen Gewinnungsfeldes, Erteilung einer bergrechtlichen Speicherbewilligung oder Genehmigung der Übertragung einer Speicherbewilligung durch Rechtsgeschäft unter Lebenden 734,40 Euro,
+- 10. Bewilligung zur Änderung des Familiennamens oder des Vornamens 352,50 Euro.
 (2) Wird die unter Z 10 genannte Bewilligung mittels eines Bescheides gleichzeitig einer Mehrheit von Personen erteilt, für die sie nicht schon kraft gesetzlicher Bestimmung gilt, so ist die Gebühr so oftmals zu entrichten, als die Anzahl dieser Personen beträgt. Die Gebührenentrichtung obliegt allen Personen zur ungeteilten Hand, denen die Bewilligung erteilt wurde oder für die sie kraft gesetzlicher Bestimmung wirkt.
 (3) (Anm.: Aufgehoben durch Art. III B. Z 2 BG, BGBl. Nr. 170/1983)
 Tarifpost
 3 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost
-4 Auszüge
-(1) 1. Auszüge aus Amtsschriften und amtlich
-verwahrten Privatschriften im allgemeinen wie amtliche Abschriften;
-- 2. Auszüge, Abschriften aus Personenstandsbüchern, Registern und Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen und Sterbefälle von jedem Bogen feste Gebühr ................... 6,60 Euro.
+**4 Auszüge**
+(1)
+- 1. Auszüge aus Amtsschriften und amtlich verwahrten Privatschriften im allgemeinen wie amtliche Abschriften;
+- 2. Auszüge, Abschriften aus Personenstandsbüchern, aus dem Partnerschaftsbuch, aus Registern, Matriken sowie Bescheinigungen über Geburten, Aufgebote, Trauungen, Eintragungen einer Partnerschaft und Sterbefälle von jedem Bogen feste Gebühr 6,60 Euro.
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-(2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle in einer Ausfertigung bestätigt, so ist die Gebühr von 6,60 Euro so oft zu entrichten, als Fälle bestätigt werden.
+(2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle oder Fälle der Eintragung einer Partnerschaft in einer Ausfertigung bestätigt, so ist die Gebühr von 6,60 Euro so oft zu entrichten, als Fälle bestätigt werden.
 (3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
-(4) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden, sind gebührenfrei; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden.
+(4) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der Verleihung oder der Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden, sind gebührenfrei; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden.
 Tarifpost
-5 Beilagen
-(1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ................................................ 3,60 Euro, jedoch nicht mehr als 21,80 Euro je Beilage.
+**5 Beilagen**
+(1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ……………… 3,60 Euro,
+jedoch nicht mehr als 21,80 Euro je Beilage.
 (2) Die Beilagengebühr entfällt, wenn eine Schrift bei einer früheren Verwendung als Beilage bereits vorschriftsmäßig gestempelt wurde oder für sie eine Gebühr nach einer anderen Bestimmung dieses Bundesgesetzes entrichtet wurde oder festzusetzen ist oder mit einem Vermerk gemäß § 13 Abs. 4 versehen ist.
 (3) Von der Beilagengebühr sind befreit
 - 1. Armutszeugnisse;
-- 2. die in- und ausländischen öffentlichen
-Kreditpapiere, deren Kupons und Talons und die
-geldvertretenden Papiere;
-- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung eines Aufenthaltstitels beigelegt werden.
+- 2. die in- und ausländischen öffentlichen Kreditpapiere, deren Kupons und Talons und die geldvertretenden Papiere;
+- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung eines Aufenthaltstitels beigelegt werden.
 Tarifpost
-6 Eingaben
-(1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste
-Gebühr ................................................ 13,20 Euro.
+**6 Eingaben**
+(1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste Gebühr ........................................................... 13,20 Euro.
 (2) Der erhöhten Eingabengebühr von 43,60 Euro unterliegen
-- 1. Ansuchen um Erteilung einer Befugnis oder die Anerkennung einer Befähigung oder sonstigen
-gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
+- 1. Ansuchen um Erteilung einer Befugnis oder die Anerkennung einer Befähigung oder sonstigen gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
 - 2. Ansuchen um Ernennung zum Notar, Handelsmakler, um Zulassung als Steuerberater oder Wirtschaftsprüfer, um Eintragung als Patentanwalt;
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
-- 4. Ansuchen um Bewilligung, ausländische Orden
-anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
+- 4. Ansuchen um Bewilligung, ausländische Orden anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
 - 5. Patent- und Gebrauchsmusteranmeldungen;
 - 6. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr
 - a) von 80 Euro, bei Minderjährigen von 50 Euro, unterliegen Ansuchen um Erteilung eines Aufenthaltstitels. § 14 Tarifpost 8 Abs. 4 gilt sinngemäß mit der Maßgabe, dass dieser Gebietskörperschaft je Ansuchen ein Betrag von 15 Euro zusteht;
-- b) von 110 Euro unterliegen Ansuchen um Verleihung der österreichischen Staatsbürgerschaft.
-(4) Werden Eingaben in mehrfacher Ausfertigung
-überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
+  - b) von 110 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 60 Euro.
+(4) Werden Eingaben in mehrfacher Ausfertigung überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
 - 1. Eingaben an die Gerichte; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
 - 2. Gesuche um Erteilung von Unterstützungen und
@@ -230,50 +206,28 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz.
-Tarifpost 7
-Protokolle (Niederschriften)
-(1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie
-vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist.
-2. Befunde und Vernehmungen anläßlich der Erteilung
-eines amtlichen Zeugnisses oder einer amtlichen
-Bewilligung auf Einschreiten von Privatpersonen von
-jedem Bogen feste Gebühr .............................. 13,20 Euro;
-3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-4. Protokolle (Niederschriften) über
-a) eine Hauptversammlung einer Aktiengesellschaft vom
-ersten Bogen feste Gebühr ........................ 263,40 Euro,
-b) eine Versammlung der Gesellschafter einer
-Gesellschaft mit beschränkter Haftung vom ersten
-Bogen feste Gebühr ............................... 131,70 Euro.
-c) (Anm.: Aufgehoben durch Art. I Z 15 BG, BGBl.
-Nr. 668/1976)
-5. Protokolle (Niederschriften) über Verlosungen oder
-Auslosungen von Wertpapieren vom ersten Bogen feste
-Gebühr ................................................ 99,30 Euro;
-6. Protokolle über die Aufnahme eines
-Wechsel(Scheck)protestes, wenn sie vom Notar
-aufgenommen werden .................................... 13,20 Euro.
-(2) Protokolle (Niederschriften) nach Abs. 1 Z 4 lit. a und b,
-die ausschließlich die Anpassung der Satzungen oder der
-Gesellschaftsverträge an die Bestimmungen des
-1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998, zum Gegenstand
-haben, sind gebührenfrei.
-(3) Protokolle und Niederschriften, die für Zwecke der Verleihung
-der österreichischen Staatsbürgerschaft errichtet werden, sind
-gebührenfrei.
 Tarifpost
-8 Einreise- und Aufenthaltstitel
+**7 Protokolle (Niederschriften)**
+(1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist.
+- 2. Befunde und Vernehmungen anläßlich der Erteilung eines amtlichen Zeugnisses oder einer amtlichen Bewilligung auf Einschreiten von Privatpersonen von jedem Bogen feste Gebühr 13,20 Euro;
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
+- 4. Protokolle (Niederschriften) über
+  - a) eine Hauptversammlung einer Aktiengesellschaft vom ersten Bogen feste Gebühr 263,40 Euro,
+  - b) eine Versammlung der Gesellschafter einer Gesellschaft mit beschränkter Haftung vom ersten Bogen feste Gebühr 131,70 Euro.
+  - c) (Anm.: Aufgehoben durch Art. I Z 15 BG, BGBl. Nr. 668/1976)
+- 5. Protokolle (Niederschriften) über Verlosungen oder Auslosungen von Wertpapieren vom ersten Bogen feste Gebühr 99,30 Euro;
+- 6. Protokolle über die Aufnahme eines Wechsel(Scheck)protestes, wenn sie vom Notar aufgenommen werden 13,20 Euro.
+(2) Protokolle (Niederschriften) nach Abs. 1 Z 4 lit. a und b, die ausschließlich die Anpassung der Satzungen oder der Gesellschaftsverträge an die Bestimmungen des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998, zum Gegenstand haben, sind gebührenfrei.
+(3) Protokolle und Niederschriften, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft errichtet werden, sind gebührenfrei.
+Tarifpost
+**8 Einreise- und Aufenthaltstitel**
 (1) Erteilung eines Einreisetitels (Visum)
-1. Durchreisevisum (Visum B) ................... 60 Euro.
-2. Reisevisum (Visum C) ........................ 60 Euro.
-3. Sammelvisum
-Durchreisevisum (Visum B) oder Reisevisum
-(Visum C) für 5 bis 50 Personen ............. 60 Euro
+- 1. Durchreisevisum (Visum B) 60 Euro.
+- 2. Reisevisum (Visum C) 60 Euro.
+- 3. Sammelvisum Durchreisevisum (Visum B) oder Reisevisum (Visum C) für 5 bis 50 Personen 60 Euro
 plus 1 Euro pro Person.
-4. Aufenthaltsvisum (Visum D) .................. 43,60 Euro.
-- 5. Aufenthaltsvisum, das gleichzeitig als Visum
-für den kurzfristigen Aufenthalt Gültigkeit
-besitzt (Visum D + C) ....................... 76 Euro.
+- 4. Aufenthaltsvisum (Visum D) 43,60 Euro.
+- 5. Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt (Visum D + C) 76 Euro.
 (1a) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen betreffend eine Änderung der Visumgebühren geschlossen hat, wird für die unter Abs. 1 Z 1 bis 3 genannten Visa durch diese Abkommen festgesetzt.
 (1b) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen – aufgrund eines Mandates des Rates, das vor dem 1. 1. 2007 erteilt wurde – verhandelt, beträgt bis zum Ende dieser Verhandlungen, längstens aber bis zum 1. 1. 2008 für die unter Abs. 1 Z 1 bis 3 genannten Visa 35 Euro.
 (2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sind von den Verwaltungsabgaben des Bundes befreit;
@@ -285,58 +239,48 @@ besitzt (Visum D + C) ....................... 76 Euro.
 - 3. Einreisetitel gemäß Abs. 1, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
 (3) Die Gebührenschuld für die Erteilung von Einreisetiteln gemäß Abs. 1 entsteht mit der Hinausgabe (Aushändigung) durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Einreisetitel ausgestellt wird. Die Behörde darf den Einreisetitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 2,10 Euro zu.
-(5) Erteilung und Ausfolgung eines Aufenthaltstitels durch eine
-Behörde mit dem Sitz im Inland
-1. befristeter Aufenthaltstitel
-(§ 8 Abs. 1 Z 1, 2 und 5 NAG) 20 Euro,
-bei Minderjährigen 50 Euro
-2. unbefristeter Aufenthaltstitel
-(§ 8 Abs. 1 Z 3 und 4 NAG) 70 Euro,
-bei Minderjährigen 100 Euro.
+(5) Erteilung und Ausfolgung eines Aufenthaltstitels durch eine Behörde mit dem Sitz im Inland
+- 1. auf Antrag
+  - a) befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1, 2 und 5 NAG) 20 Euro,
+  - bei Minderjährigen 50 Euro
+  - b) unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 3 und 4 NAG) 70 Euro,
+  - bei Minderjährigen 100 Euro
+- 2. von Amts wegen 100 Euro.
 (5a) Ausstellung
-1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) .... 15 Euro
-2. einer Daueraufenthaltskarte (§ 9 Abs. 1 Z 2
-NAG) ............................................... 56 Euro
-3. eines Lichtbildausweises für EWR-Bürger (§ 9
-Abs. 2 NAG) ........................................ 56 Euro.
-(5b) Abnahme der erkennungsdienstlichen Daten bei Antragstellung,
-die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19
-Abs. 4 NAG).............................................. 10 Euro.
+- 1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 15 Euro
+- 2. einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) 56 Euro
+(5b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen (§ 19 Abs. 4 und 10 NAG)…………………………………………10 Euro
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
-(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5 und die Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a sind von den Verwaltungsabgaben des Bundes befreit.
-(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5 und bei Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte gemäß Abs. 5a gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 20 Euro, im Falle des Abs. 5 Z 2 35 je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 2 Euro und im Falle des Abs. 5a Z 2 und 3 35 Euro je ausgestellter Dokumentation gemeinschaftsrechtlichen Aufenthalts- und Niederlassungsrechtes, beträgt. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5) und Dokumentationen gemeinschaftsrechtlicher Aufenthalts- und Niederlassungsrechte (Abs. 5a) nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(5c) Ausstellung einer
+- 1. Karte für Geduldete (§ 46a FPG) 26,30 Euro
+- 2. Identitätskarte für Fremde (§ 94a FPG) 56 Euro
+- 3. eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) 56 Euro.
+(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5, die Dokumentationen des gemeinschaftsrechtlichen Aufenthaltsrechts gemäß Abs. 5a und Schriften gemäß Abs. 5c sind von den Verwaltungsabgaben des Bundes befreit.
+(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5, bei Dokumentationen des gemeinschaftsrechtlichen Aufenthaltsrechts gemäß Abs. 5a sowie bei Schriften gemäß Abs. 5c gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 lit. a 20 Euro, im Falle des Abs. 5 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 3 Euro und im Falle des Abs. 5a Z 2 35 Euro je ausgestellter Dokumentation des gemeinschaftsrechtlichen Aufenthaltsrechts, beträgt. Im Falle des Abs. 5c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 5c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5), Dokumentationen des gemeinschaftsrechtlichen Aufenthaltsrechts (Abs. 5a) sowie Schriften gemäß Abs. 5c nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
-9 Reisedokumente
+**9 Reisedokumente**
 (1) Reisepässe
-1. gewöhnlicher Reisepass, Fremdenpass,
-Konventionsreisepass ............................. 69,90 Euro
+- 1. gewöhnlicher Reisepass, Fremdenpass, Konventionsreisepass 69,90 Euro
 - 2. Reisepass gemäß § 17 Abs. 2 erster Satz Passgesetz 100 Euro
 - 2a. Reisepass gemäß § 17 Abs. 2 zweiter Satz Passgesetz 220 Euro
 - 3. Reisepass gemäß § 8 Abs. 5 Passgesetz 30 Euro
 - 4. Reisepass gemäß § 8 Abs. 5 in Verbindung mit § 17 Abs. 2 erster Satz Passgesetz 45 Euro
 - 4a. Reisepass gemäß § 8 Abs. 5 in Verbindung mit § 17 Abs. 2 zweiter Satz Passgesetz 165 Euro
-5. Erweiterung des Geltungsbereiches ................ 60,80 Euro
-6. (Anm.: aufgehoben durch BGBl. I Nr. 79/2009)
-7. sonstige über Antrag erfolgte Änderungen oder
-Ergänzungen, ohne Rücksicht auf deren
-Anzahl............................................ 26,30 Euro
-8. Ausstellung eines Identitätsausweises ............ 56,70 Euro
+- 5. Erweiterung des Geltungsbereiches 60,80 Euro
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 79/2009)
+- 7. sonstige über Antrag erfolgte Änderungen oder Ergänzungen, ohne Rücksicht auf deren Anzahl 26,30 Euro
+- 8. Ausstellung eines Identitätsausweises 56,70 Euro
 (2) Passersätze
-1. Personalausweis ................................... 56,70 Euro,
+- 1. Personalausweis 56,70 Euro,
 - 1a. Personalausweis für eine Person, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet hat 26,30 Euro
-2. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
-a) Bewilligung zum einmaligen Grenzübertritt ...... 1 Euro,
-b) Bewilligung zum mehrmaligen Grenzübertritt
-- bei einer Gültigkeitsdauer bis zu einem
-halben Jahr .................................. 2,10 Euro,
-- bei einer Gültigkeitsdauer von mehr als
-einem halben Jahr ............................ 3,20 Euro,
-c) Bewilligung zum mehrmaligen Grenzübertritt im
-Ausflugsverkehr für mehrere Personen
-(Sammelausflugsschein) je Person ............... 1,80 Euro.
+- 2. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
+  - a) Bewilligung zum einmaligen Grenzübertritt 1 Euro,
+  - b) Bewilligung zum mehrmaligen Grenzübertritt
+    - - bei einer Gültigkeitsdauer bis zu einem halben Jahr 2,10 Euro,
+    - - bei einer Gültigkeitsdauer von mehr als einem halben Jahr 3,20 Euro,
+  - c) Bewilligung zum mehrmaligen Grenzübertritt im Ausflugsverkehr für mehrere Personen (Sammelausflugsschein) je Person 1,80 Euro.
 (3) Die Ausstellung der in den Abs. 1 und 2 angeführten Schriften und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
-(4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Reisedokumentes durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse das Reisedokument ausgestellt wird. Der Gebührenschuldner hat bei Überreichung des Antrages auf Ausstellung des Reisedokumentes eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht.
-§ 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Reisedokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Reisedokumentes durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse das Reisedokument ausgestellt wird. Der Gebührenschuldner hat bei Überreichung des Antrages auf Ausstellung des Reisedokumentes eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht. § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Reisedokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
 - - des Abs. 1 Z 1 53,03 Euro
 - - des Abs. 1 Z 2 79 Euro
@@ -352,26 +296,14 @@ Tarifpost
 Tarifpost
 12 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
-13 Unterschriftsbeglaubigungen
-Beurkundung der Echtheit von Unterschriften oder von
-Handzeichen durch Notare oder andere zur Beurkundung befugte
-Personen (Urkundspersonen) sowie durch vergleichbare
-ausländische Urkundspersonen, sofern die die Beglaubigung
-enthaltende Schrift geeignet ist, die Echtheit der
-Unterschriften oder Handzeichen nicht nur gegenüber einer
-bestimmten Behörde oder einem bestimmten Gericht zu bekunden,
-von jedem Bogen feste Gebühr ........................... 13,20 Euro.
+**13 Unterschriftsbeglaubigungen**
+Beurkundung der Echtheit von Unterschriften oder von Handzeichen durch Notare oder andere zur Beurkundung befugte Personen (Urkundspersonen) sowie durch vergleichbare ausländische Urkundspersonen, sofern die die Beglaubigung enthaltende Schrift geeignet ist, die Echtheit der Unterschriften oder Handzeichen nicht nur gegenüber einer bestimmten Behörde oder einem bestimmten Gericht zu bekunden, von jedem Bogen feste Gebühr ................................................................ 13,20 Euro.
 Tarifpost
-14 Zeugnisse
-(1) Amtliche Zeugnisse, das sind Schriften, die von Organen der
-Gebietskörperschaften oder von ausländischen Behörden oder Gerichten
-ausgestellt werden und durch die persönliche Eigenschaften oder
-Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem
-Bogen feste Gebühr ..................................... 13,20 Euro.
+**14 Zeugnisse**
+(1) Amtliche Zeugnisse, das sind Schriften, die von Organen der Gebietskörperschaften oder von ausländischen Behörden oder Gerichten ausgestellt werden und durch die persönliche Eigenschaften oder Fähigkeiten oder tatsächliche Umstände bekundet werden, von jedem Bogen feste Gebühr …13,20 Euro.
 (2) Der Gebühr unterliegen nicht
 - 1. Armutszeugnisse, auch als Beilagen stempelpflichtiger Eingaben und Protokolle;
-- 2. Zeugnisse, die im öffentlichen Fürsorgewesen
-beizubringen sind;
+- 2. Zeugnisse, die im öffentlichen Fürsorgewesen beizubringen sind;
 - 3. Impfzeugnisse;
 - 4. Zeugnisse in Unterrichtsangelegenheiten von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen, von Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme der Zeugnisse über Externistenprüfungen;
 - 5. Zeugnisse zur Rechtfertigung des Fernbleibens der Schüler vom Unterricht in diesen Schulen;
@@ -380,14 +312,11 @@ beizubringen sind;
 - 8. Zeugnisse, die aus Sanitätsrücksichten von einer öffentlichen Behörde oder einem Amte gefordert werden;
 - 9. Zeugnisse zum Nachweise der Voraussetzungen für den Bezug eines Unterhaltsbeitrages von einer Gebietskörperschaft, einer öffentlichen Anstalt, einem Privatpensionsinstitut, einer Versorgungsanstalt;
 - 10. Zeugnisse über die erfüllte Verbindlichkeit zur Lesung von Messen, behufs der Erfolglassung des darüber gewidmeten Betrages oder der dafür gestifteten Rente;
-- 11. Zeugnisse, durch die eine in öffentlichen
-Angelegenheiten zu legende Rechnung belegt werden muß;
+- 11. Zeugnisse, durch die eine in öffentlichen Angelegenheiten zu legende Rechnung belegt werden muß;
 - 12. Klauseln, die auf Grund besonderer Rechtsvorschriften einzelnen Urkunden der Kontrolle wegen oder zur Beglaubigung amtlich beigefügt werden müssen;
 - 13. Zeugnisse über vertragsmäßige Leistungen an Gebietskörperschaften oder öffentliche Anstalten über die Qualität dieser Leistungen oder die Einhaltung der Vertragsbedingungen, damit die Unternehmer zur Befriedigung ihrer Forderung gelangen können;
 - 14. Waagzettel, solange davon kein amtlicher Gebrauch durch Verwendung als Beilage gemacht wird;
-- 15. Auszüge aus Tauf-, Geburts-, Trauungs- und Sterberegistern, dann Zeugnisse über Geburts-,
-Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden entweder durch die
-österreichischen Gesandtschaften im Ausland oder durch die fremden, hierlands anwesenden Gesandten angesucht wird, bei reziprokem Verfahren, solange sie im Auslande verwendet werden;
+- 15. Auszüge aus Tauf-, Geburts-, Trauungs- und Sterberegistern und aus dem Partnerschaftsbuch, dann Zeugnisse über Geburts-, Trauungs-, Todesfälle und Fälle der Eintragung einer Partnerschaft um die im diplomatischen Wege von auswärtigen Behörden entweder durch die österreichischen Gesandtschaften im Ausland oder durch die fremden, hierlands anwesenden Gesandten angesucht wird, bei reziprokem Verfahren, solange sie im Ausland verwendet werden;
 - 16. Abstammungspapiere, die im Interesse der Landestierzucht für Zuchttiere zu erbringen sind;
 - 17. Zeugnisse der Reisenden in Bergführerbüchern und in Trägerlegitimationen;
 - 18. Ursprungszeugnisse sowie auf Handelsrechnungen angebrachte Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Eingangsabfertigung von Waren verlangt werden;
@@ -400,54 +329,39 @@ Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden
 - 25. Zeugnisse über Dienstleistungen;
 - 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
 - 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen;
-- 28. Zeugnisse, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
+- 28. Zeugnisse, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
 - 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können.
 (Anm.: Tarifpost 15)
-- 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
-(1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
-Nr. 267, in der jeweils geltenden Fassung, eingerichteten
-Zulassungsstelle
-a) aus Anlaß der Zulassung zum Verkehr über die
-erfolgte Zulassung ausgestellt werden
-(Zulassungsschein), feste Gebühr ................. 110,40 Euro,
-b) über die erteilte Bewilligung von
-Überstellungsfahrten ausgestellt werden
-(Überstellungsfahrtschein), feste Gebühr ......... 77 Euro.
+**15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
+(1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
+- a) aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr 110,40 Euro,
+- b) über die erteilte Bewilligung von Überstellungsfahrten ausgestellt werden (Überstellungsfahrtschein), feste Gebühr 77 Euro.
 (2) Die Gebührenschuld entsteht mit der Ausfertigung des Zulassungsscheines (Überstellungsfahrtscheines) durch die Zulassungsstelle. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Zulassungsschein (Überstellungsfahrtschein) ausgestellt wird. Die Gebühr ist bei der Zulassungsstelle einzuzahlen. § 241 Abs. 2 und Abs. 3 BAO gilt sinngemäß. Die Zulassungsstelle darf den Zulassungsschein (Überstellungsfahrtschein) nur nach erfolgter Zahlung der Gebühr aushändigen.
 (3) Der Rechtsträger der Zulassungsstelle haftet für die Gebühr. Er hat gesondert für jede von ihm eingerichtete Zulassungsstelle die Gebühr für die in einem Kalendermonat erteilten Zulassungen und bewilligten Überstellungsfahrten bis zum 15. des nächstfolgenden Monats (Fälligkeitstag) an das Finanzamt für Gebühren und Verkehrsteuern in Wien zu entrichten.
 (4) Die Gebührenpflicht gemäß TP 14 für Zulassungsscheine (Überstellungsfahrtscheine), die von Behörden des Bundes oder der Länder ausgestellt sind, bleibt unberührt.
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost
-16 Führerscheine
+**16 Führerscheine**
 (1) Führerscheine, ausgestellt
-1. auf Grund der Erteilung der Lenkberechtigung ...... 55,70 Euro,
-ausgenommen solche gemäß § 22 Abs. 1 FSG, BGBl. I
-Nr. 120/1997, in der jeweils geltenden Fassung,
-2. als Duplikat ...................................... 45,60 Euro,
-3. auf Grund der Umschreibung einer ausländischen
-Lenkberechtigung .................................. 55,70 Euro,
-4. auf Grund der Verlängerung einer befristeten
-Lenkberechtigung .................................. 45,60 Euro,
-ausgenommen solche gemäß §§ 20 Abs. 4 oder 21
-Abs. 2 FSG, BGBl. I Nr. 120/1997, in der jeweils
-geltenden Fassung,
-5. auf Grund der Ausdehnung der Lenkberechtigung auf
-weitere Klassen oder Unterklassen ................. 45,60 Euro,
-6. auf Grund von sonstigen Änderungen oder
-Ergänzungen, ohne Rücksicht auf ihre Anzahl ....... 45,60 Euro.
-(2) 1. Vornahme von Änderungen oder Ergänzungen in
-einem Führerschein, ohne Rücksicht auf ihre
-Anzahl ........................................ 33,10 Euro,
-2. Wiederausfolgung des Führerscheines nach
-Ablauf der Entziehungsdauer ................... 36,50 Euro.
-(3) (Anm.: aufgehoben durch BGBL. I Nr. 52/2009)
+- 1. auf Grund der Erteilung der Lenkberechtigung 55,70 Euro,
+ausgenommen solche gemäß § 22 Abs. 1 FSG, BGBl. I Nr. 120/1997, in der jeweils geltenden Fassung,
+- 2. als Duplikat 45,60 Euro,
+- 3. auf Grund der Umschreibung einer ausländischen Lenkberechtigung 55,70 Euro,
+- 4. auf Grund der Verlängerung einer befristeten Lenkberechtigung 45,60 Euro,
+ausgenommen solche gemäß §§ 20 Abs. 4 oder 21 Abs. 2 FSG, BGBl. I Nr. 120/1997, in der jeweils geltenden Fassung,
+- 5. auf Grund der Ausdehnung der Lenkberechtigung auf weitere Klassen oder Unterklassen 45,60 Euro,
+- 6. auf Grund von sonstigen Änderungen oder Ergänzungen, ohne Rücksicht auf ihre Anzahl 45,60 Euro.
+(2)
+- 1. Vornahme von Änderungen oder Ergänzungen in einem Führerschein, ohne Rücksicht auf ihre Anzahl 33,10 Euro,
+- 2. Wiederausfolgung des Führerscheines nach Ablauf der Entziehungsdauer 36,50 Euro.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
 (4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
-17 Katastralumschreibungen
+**17 Katastralumschreibungen**
 (Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
 Tarifpost
-18 Amtshandlungen nach dem Gesetz vom 23. Mai 1883, RGBl. Nr. 83, über die Evidenzhaltung des Grundsteuerkatasters in der Fassung des Bundesgesetzes, BGBl. Nr. 86/1921
+**18 Amtshandlungen nach dem Gesetz vom 23. Mai 1883, RGBl. Nr. 83, über die Evidenzhaltung des Grundsteuerkatasters in der Fassung des Bundesgesetzes, BGBl. Nr. 86/1921**
 (Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
 
 ## § 14a
@@ -602,32 +516,27 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
-1 Annahmeverträge
+**1 Annahmeverträge**
 (1) Annahmeverträge, das sind Verträge über die Annahme an Kindes statt, wenn der Wert des Vermögens des Annehmenden 22 000 Euro übersteigt, vom Wert des Vermögens 1 vH.
 (2) Gebührenfrei sind Annahmeverträge über die Annahme von Minderjährigen, von Stiefkindern und von eigenen unehelichen Kindern an Kindes statt.
 (3) Die Gebühr ermäßigt sich auf je 1/3 vH des Wertes des Vermögens bei Annahme einer zweiten und jeder weiteren Person an Kindes statt.
 Tarifpost 2
-Advitalitätsverträge
+**Advitalitätsverträge**
 (Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
 Tarifpost 3
-Alimentationsverträge
+**Alimentationsverträge**
 (Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
 Tarifpost 4
-Anweisungen
-(1) Anweisungen, wodurch von dem Anweisenden einem
-Dritten eine Leistung an eine andere Person aufgetragen
-wird, vom Werte der Leistung ............................ 2 v.H.
+**Anweisungen**
+(1) Anweisungen, wodurch von dem Anweisenden einem Dritten eine Leistung an eine andere Person aufgetragen wird, vom Werte der Leistung ............................................................................. 2 v.H.
 (2) Der Gebühr unterliegen nicht
-1. amtliche Anweisungen;
-2. Anweisungen von Unternehmern oder auf Unternehmer, unbeschadet
-der Bestimmungen der TP 22.
+- 1. amtliche Anweisungen;
+- 2. Anweisungen von Unternehmern oder auf Unternehmer, unbeschadet der Bestimmungen der TP 22.
 Tarifpost 5
-Bestandverträge
-(1) Bestandverträge (§§ 1090 ff. ABGB) und sonstige Verträge,
-wodurch jemand den Gebrauch einer unverbrauchbaren Sache auf eine
-gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
-1. im allgemeinen ..................................... 1 v.H.;
-2. beim Jagdpachtvertrag .............................. 2 v.H.
+**Bestandverträge**
+(1) Bestandverträge (§§ 1090 ff. ABGB) und sonstige Verträge, wodurch jemand den Gebrauch einer unverbrauchbaren Sache auf eine gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
+- 1. im allgemeinen 1 v.H.;
+- 2. beim Jagdpachtvertrag 2 v.H.
 (2) Einmalige oder wiederkehrende Leistungen, die für die Überlassung des Gebrauches vereinbart werden, zählen auch dann zum Wert, wenn sie unter vertraglich bestimmten Voraussetzungen auf andere Leistungen angerechnet werden können.
 (3) Bei unbestimmter Vertragsdauer sind die wiederkehrenden Leistungen mit dem Dreifachen des Jahreswertes zu bewerten, bei bestimmter Vertragsdauer mit dem dieser Vertragsdauer entsprechend vervielfachten Jahreswert, höchstens jedoch dem Achtzehnfachen des Jahreswertes. Ist die Vertragsdauer bestimmt, aber der Vorbehalt des Rechtes einer früheren Aufkündigung gemacht, so bleibt dieser Vorbehalt für die Gebührenermittlung außer Betracht. Abweichend vom ersten Satz sind bei Bestandverträgen über Gebäude oder Gebäudeteile, die überwiegend Wohnzwecken dienen, einschließlich sonstiger selbständiger Räume und anderer Teile der Liegenschaft (wie Keller- und Dachbodenräume, Abstellplätze und Hausgärten, die typischerweise Wohnräumen zugeordnet sind) die wiederkehrenden Leistungen höchstens mit dem Dreifachen des Jahreswertes anzusetzen.
 (4) Gebührenfrei sind
@@ -635,34 +544,24 @@ gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
 - 2. Urheberrechtliche und leistungsschutzrechtliche Nutzungsverträge sowie Patent-, Marken- und Musterlizenzverträge;
 - 3. Bestandverträge, bei denen der für die Gebührenbemessung maßgebliche Wert 150 Euro nicht übersteigt;
 - 4. Aufforderungsschreiben, mit denen die Entrichtung eines Erhaltungsbeitrages gemäß § 45 MRG begehrt wird.
-(5) 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich der Bestandgeber seinen (Haupt)Wohnsitz, seinen gewöhnlichen Aufenthalt, den Ort der Geschäftsleitung oder seinen Sitz hat oder sich die wirtschaftlich bedeutendste Betriebsstätte befindet.
+(5)
+- 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich der Bestandgeber seinen (Haupt)Wohnsitz, seinen gewöhnlichen Aufenthalt, den Ort der Geschäftsleitung oder seinen Sitz hat oder sich die wirtschaftlich bedeutendste Betriebsstätte befindet.
 - 2. Der Bundesminister für Finanzen kann mit Verordnung Ausnahmen von der Verpflichtung zur Selbstberechnung der Gebühr nach Z 1 für atypische oder gemischte Rechtsgeschäfte, für Rechtsgeschäfte, bei denen Leistungen von einem erst in Zukunft ermittelbaren Betrag abhängen, sowie für Bestandgeber, denen eine persönliche Befreiung von den Gebühren zukommt, bestimmen. Für Fälle, in denen die vom Bestandnehmer zu erbringenden Nebenleistungen in der über das Rechtsgeschäft errichteten Urkunde der Höhe nach nicht festgehalten sind, können weiters mit Verordnung des Bundesministers für Finanzen für Gruppen von Bestandobjekten Durchschnittssätze aufgestellt werden; diese sind auf Grund von Erfahrungen über die Höhe der bei der jeweiligen Gruppe von Bestandobjekten üblicherweise anfallenden Kosten festzusetzen.
 - 3. Der Bestandgeber hat dem Finanzamt eine Anmeldung über das Rechtsgeschäft unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält.
 - 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung, (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung, sind befugt, innerhalb der in der Z 1 angeführten Frist die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich sich die Geschäftsleitung oder der Sitz des Parteienvertreters oder der gemeinnützigen Bauvereinigung befindet. Im Übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
 - 5. Für Bestandgeber, zu deren Geschäftstätigkeit laufend der Abschluss von Rechtsgeschäften im Sinne dieser Tarifpost gehört, sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen und die Entrichtung der Hundertsatzgebühr sowie die Bestimmungen des Abs. 4b sinngemäß anzuwenden.
 Tarifpost 6
-Bodenzinsverträge
+**Bodenzinsverträge**
 (Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
 Tarifpost 7
-Bürgschaftserklärungen
-(1) Bürgschaftserklärungen; der
-Bürgschaftserklärung steht die Erklärung gleich, durch
-die jemand einer Verbindlichkeit als Mitschuldner
-beitritt (§ 1347 ABGB), nach dem Werte der verbürgten
-Verbindlichkeit ...................................... 1 vH.
+**Bürgschaftserklärungen**
+(1) Bürgschaftserklärungen; der Bürgschaftserklärung steht die Erklärung gleich, durch die jemand einer Verbindlichkeit als Mitschuldner beitritt (§ 1347 ABGB), nach dem Werte der verbürgten Verbindlichkeit ........................................................................................................................... 1 vH.
 (2) Der Gebühr unterliegen nicht
-1. Bürgschaftserklärungen, die im Strafverfahren
-und überhaupt zur Sicherung allgemeiner Interessen
-außer dem öffentlichen Dienst oder einem
-Vertragsverhältnisse gegeben werden müssen.
-2. Bürgschaftserklärungen von Kreditinstituten an
-Körperschaften des öffentlichen Rechtes sowie an
-Eisenbahnunternehmungen, die dem öffentlichen
-Verkehre dienen.
+- 1. Bürgschaftserklärungen, die im Strafverfahren und überhaupt zur Sicherung allgemeiner Interessen außer dem öffentlichen Dienst oder einem Vertragsverhältnisse gegeben werden müssen.
+- 2. Bürgschaftserklärungen von Kreditinstituten an Körperschaften des öffentlichen Rechtes sowie an Eisenbahnunternehmungen, die dem öffentlichen Verkehre dienen.
 Tarifpost 8
-Darlehensverträge
-(1) Darlehensverträge nach dem Werte der
-dargeliehenen Sache .................................... 0,8 v.H.
+**Darlehensverträge**
+(1) Darlehensverträge nach dem Werte der dargeliehenen Sache ....................................0,8 v.H.
 (2) Der Gebühr unterliegen nicht:
 - 1. Darlehensverträge gegen Verpfändung von Wertpapieren oder Waren mit statutenmäßig zu solchen Darlehensgeschäften berechtigten Kreditinstituten, soweit und solange Wertpapiere oder Waren verpfändet sind;
 - 2. Darlehensverträge gegen Faustpfand mit Pfandleihanstalten;
@@ -672,25 +571,18 @@ dargeliehenen Sache .................................... 0,8 v.H.
 (4) Wurde über das Darlehen eines Gesellschafters an seine Gesellschaft, die den Ort ihrer Geschäftsleitung oder ihren Sitz im Inland hat, keine Urkunde in einer für das Entstehen der Gebührenpflicht maßgeblichen Weise errichtet, so gelten die nach den abgabenrechtlichen Vorschriften zu führenden Bücher und Aufzeichnungen des Darlehensschuldners, in die das Darlehen aufgenommen wurde, als Urkunde. Der Darlehensschuldner hat die Gebühr selbst zu berechnen und innerhalb von drei Monaten nach dem Entstehen der Gebührenschuld bei dem Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Darlehensschuldners befindet, zu entrichten. Ein Auszug aus den Büchern oder Aufzeichnungen ist innerhalb derselben Frist an dieses Finanzamt zu übersenden. Die Übersendung gilt als Gebührenanzeige gemäß § 31.
 (5) Bei Umschuldungen von Darlehensverträgen ist § 33 Tarifpost 19 Abs. 5 sinngemäß anzuwenden.
 Tarifpost 9
-Dienstbarkeiten
-Dienstbarkeiten, wenn jemandem der Titel zur
-Erwerbung einer Dienstbarkeit entgeltlich
-eingeräumt oder die entgeltliche Erwerbung von
-dem Verpflichteten bestätigt wird, von dem
-Werte des bedungenen Entgeltes ........................... 2 v.H.
+**Dienstbarkeiten**
+Dienstbarkeiten, wenn jemandem der Titel zur Erwerbung einer Dienstbarkeit entgeltlich eingeräumt oder die entgeltliche Erwerbung von dem Verpflichteten bestätigt wird, von dem Werte des bedungenen Entgeltes .................................................................................................................................... 2 v.H.
 Tarifpost 10
 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost 11
-Ehepakte
-(1) Ehepakte, das sind Verträge, die in Absicht
-auf die eheliche Verbindung geschlossen werden,
-nach dem Wert ............................................ 1 v.H.
-(2) Als Wert ist das Heiratsgut oder das der Gütergemeinschaft bei Lebzeiten (§ 1233 ABGB.)
-unterzogene Vermögen anzunehmen. Wird durch einen solchen Vertrag das Eigentum (Miteigentum) einer unbeweglichen Sache übertragen, so finden die Bestimmungen des Grunderwerbsteuergesetzes Anwendung.
+**Ehepakte**
+(1) Ehepakte, das sind Verträge, die in Absicht auf die eheliche Verbindung geschlossen werden und diesen gleichzuhaltende Verträge eingetragener Partner, nach dem Wert……...1 v.H.
+(2) Als Wert ist das der Gütergemeinschaft bei Lebzeiten (§ 1233 ABGB.) unterzogene Vermögen anzunehmen. Wird durch einen solchen Vertrag das Eigentum (Miteigentum) einer unbeweglichen Sache übertragen, so finden die Bestimmungen des Grunderwerbsteuergesetzes Anwendung.
 Tarifpost 12
 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost 13
-Erbpachtverträge, Erbzinsverträge,
+**Erbpachtverträge, Erbzinsverträge,**
 (Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981.)
 Tarifpost 14
 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
@@ -699,74 +591,47 @@ Tarifpost 15
 Tarifpost 16
 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost 17
-Glücksverträge
-(1) Glücksverträge, wodurch die Hoffnung eines
-noch ungewissen Vorteiles versprochen und
-angenommen wird:
-1. Wetten (soweit nicht Z 6 oder Z 8 anzuwenden
-ist) vom Wettpreis und, wenn die Wettpreise verschieden
-sind, vom höheren Wettpreise ........................... 2 v.H.;
-2. Hoffnungskäufe beweglicher Sachen, vom Kaufpreise . 2 v.H.;
-3. Bodmereiverträge, von dem auf Bodmerei
-aufgenommenen oder dargeliehenen Betrag oder Geldwerte . 2 v.H.;
-4. Leibrentenverträge, die nicht von
-Versicherungsanstalten abgeschlossen werden,
-wenn gegen die Leibrente bewegliche Sachen
-überlassen werden, vom Werte der Leibrente,
-mindestens aber vom Werte der Sachen ................... 2 v.H.;
-5. (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-6. Im Inland abgeschlossene Wetten anlässlich sportlicher
-Veranstaltungen, außer im Rahmen des Totos
-vom Wert des bedungenen Entgelts .............. 2 vH.
-Eine Wette gilt auch dann als im Inland abgeschlossen, wenn
-sie vom Inland in das Ausland vermittelt (§ 28 Abs. 3) wird.
-7. Glücksspiele (§ 1 Abs. 1 GSpG), die von einem
-Veranstalter angeboten oder organisiert werden,
-und sonstige Veranstaltungen, die sich an die
-Öffentlichkeit wenden und bei denen den
-Teilnehmern durch Verlosung Gewinste zukommen
-sollen,
-a) wenn die Gewinste in Waren, in geldwerten
-Leistungen, in Waren und geldwerten
-Leistungen bestehen, vom Gesamtwert aller
-nach dem Spielplan bedungenen Einsätze ...... 12 vH,
-b) wenn die Gewinste in Geld bestehen, vom
-Gewinst ..................................... 25 vH,
-c) wenn die Gewinste in Geld und in Waren, in
-Geld und in geldwerten Leistungen, in Geld
-und in Waren und in geldwerten Leistungen
-bestehen, vom vierfachen Wert der als
-Gewinste bestimmten Waren und geldwerten
-Leistungen .................................. 12 vH,
-sowie von den in Geld bestehenden Gewinsten . 25 vH.
+**Glücksverträge**
+(1) Glücksverträge, wodurch die Hoffnung eines noch ungewissen Vorteiles versprochen und angenommen wird:
+- 1. Wetten (soweit nicht Z 6 oder Z 8 anzuwenden ist) vom Wettpreis und, wenn die Wettpreise verschieden sind, vom höheren Wettpreise 2 v.H.;
+- 2. Hoffnungskäufe beweglicher Sachen, vom Kaufpreise 2 v.H.;
+- 3. Bodmereiverträge, von dem auf Bodmerei aufgenommenen oder dargeliehenen Betrag oder Geldwerte 2 v.H.;
+- 4. Leibrentenverträge, die nicht von Versicherungsanstalten abgeschlossen werden, wenn gegen die Leibrente bewegliche Sachen überlassen werden, vom Werte der Leibrente, mindestens aber vom Werte der Sachen 2 v.H.;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 144/2001)
+- 6. Im Inland abgeschlossene Wetten anlässlich sportlicher Veranstaltungen, außer im Rahmen des Totos vom Wert des bedungenen Entgelts 2 vH.
+Eine Wette gilt auch dann als im Inland abgeschlossen, wenn sie vom Inland in das Ausland vermittelt (§ 28 Abs. 3) wird.
+- 7. Glücksspiele (§ 1 Abs. 1 GSpG), die von einem Veranstalter angeboten oder organisiert werden, und sonstige Veranstaltungen, die sich an die Öffentlichkeit wenden und bei denen den Teilnehmern durch Verlosung Gewinste zukommen sollen,
+  - a) wenn die Gewinste in Waren, in geldwerten Leistungen, in Waren und geldwerten Leistungen bestehen, vom Gesamtwert aller nach dem Spielplan bedungenen Einsätze 12 vH,
+  - b) wenn die Gewinste in Geld bestehen, vom Gewinst 25 vH,
+  - c) wenn die Gewinste in Geld und in Waren, in Geld und in geldwerten Leistungen, in Geld und in Waren und in geldwerten Leistungen bestehen, vom vierfachen Wert der als Gewinste bestimmten Waren und geldwerten Leistungen 12 vH,
+sowie von den in Geld bestehenden Gewinsten 25 vH.
 Von der Gebührenpflicht nach Z 7 sind ausgenommen:
-- - Ausspielungen gemäß Z 8,
-- - Glücksspiele, für die Abgaben gemäß § 28 GSpG zu entrichten sind,
-- - Ausspielungen mittels Glücksspielautomaten,
-- - Ausspielungen, die gemäß § 4 Abs. 3 und Abs. 5 GSpG nicht dem Glücksspielmonopol des Bundes unterliegen.
-  - 8. Ausspielungen, deren Durchführung nach den Bestimmungen des § 14 GSpG durch Erteilung einer Konzession übertragen wurden, 16 vH vom Einsatz, jedoch bei Ausspielungen gemäß § 12a GSpG in Verbindung mit § 14 GSpG von den Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne).
+  - – Ausspielungen gemäß Z 8,
+  - – Glücksspiele, für die Abgaben gemäß § 28 GSpG zu entrichten sind,
+  - – Ausspielungen mittels Glücksspielautomaten,
+  - – Ausspielungen, die gemäß § 4 Abs. 3 und Abs. 5 GSpG nicht dem Glücksspielmonopol des Bundes unterliegen.
+- 8. Ausspielungen, deren Durchführung nach den Bestimmungen des § 14 GSpG durch Erteilung einer Konzession übertragen wurden, 16 vH vom Einsatz, jedoch bei Ausspielungen gemäß § 12a GSpG in Verbindung mit § 14 GSpG von den Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne).
 (2) Die Gebühren nach Abs. 1 Z 6 bis 8 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 105/2005)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 105/2005)
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
 (5) Die Gebühr nach Abs. 1 Z 7 lit. a und die Gebühr von 12 vH nach Abs. 1 Z 7 lit. c ermäßigen sich auf 5 vH, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird. Die widmungsgemäße Verwendung des Reinerträgnisses ist dem nach dem Veranstaltungsort für die Erhebung der Gebühren zuständigen Finanzamt über dessen Aufforderung nachzuweisen.
 (6) Gebührenfrei sind
 - 1. Treffer der von inländischen Gebietskörperschaften begebenen Anleihen, die mit einer Verlosung verbunden sind,
 - 2. Differenzgeschäfte.
 Tarifpost 18
-Hypothekarverschreibungen
-(1) Hypothekarverschreibungen, wodurch zur Sicherstellung einer Verbindlichkeit eine Hypothek
-bestellt wird, nach dem Werte der Verbindlichkeit,
-für welche die Hypothek eingeräumt wird .................. 1 v.H.
+**Hypothekarverschreibungen**
+(1) Hypothekarverschreibungen, wodurch zur Sicherstellung einer Verbindlichkeit eine Hypothek bestellt wird, nach dem Werte der Verbindlichkeit, für welche die Hypothek eingeräumt wird ........ 1 v.H.
 (2) Ist die Verbindlichkeit, für welche die Hypothek eingeräumt wird, unbestimmt und kann deren Betrag auch nicht annähernd festgesetzt werden, so hat sich die Gebühr nach dem Werte der Hypothek, soweit dieser nicht durch vorhergehende Hypothekarsicherstellungen erschöpft ist, zu richten.
 Tarifpost 19
-Kreditverträge
+**Kreditverträge**
 (1) Kreditverträge, mit welchen den Kreditnehmern die Verfügung über einen bestimmten Geldbetrag eingeräumt wird, von der vereinbarten Kreditsumme,
-- 1. wenn der Kreditnehmer über die Kreditsumme nur einmal oder während einer bis zu fünf Jahren vereinbarten Dauer des Kreditvertrages mehrmals verfügen kann .................. 0,8 v.H.;
-- 2. im übrigen ......................................... 1,5 v.H.
+- 1. wenn der Kreditnehmer über die Kreditsumme nur einmal oder während einer bis zu fünf Jahren vereinbarten Dauer des Kreditvertrages mehrmals verfügen kann 0,8 v.H.;
+- 2. im übrigen 1,5 v.H.
 (2) Auf Kreditverträge von Gesellschaftern an ihre Gesellschaft sind die Bestimmungen des § 33 Tarifpost 8 Abs. 4 sinngemäß anzuwenden.
 (2a) Wird über einen Kreditvertrag eine Urkunde im Ausland errichtet, ist § 33 TP 8 Abs. 3a sinngemäß anzuwenden.
-(3) 1. Den Kreditverträgen stehen die im Rahmen des Factoringgeschäftes (§ 1 Abs. 1 Z 16 BWG) getroffenen Vereinbarungen über die Gewährung eines Rahmens für die Inanspruchnahme von Anzahlungen gleich.
-2. Urkunden über Kreditauftragsverträge, durch die der Auftragnehmer verpflichtet wird, einem Dritten im eigenen Namen und auf eigene Rechnung Kredit zu gewähren, gelten als Urkunden über den Kreditvertrag mit dem aus dem Kreditverhältnis Begünstigten.
+(3)
+- 1. Den Kreditverträgen stehen die im Rahmen des Factoringgeschäftes (§ 1 Abs. 1 Z 16 BWG) getroffenen Vereinbarungen über die Gewährung eines Rahmens für die Inanspruchnahme von Anzahlungen gleich.
+- 2. Urkunden über Kreditauftragsverträge, durch die der Auftragnehmer verpflichtet wird, einem Dritten im eigenen Namen und auf eigene Rechnung Kredit zu gewähren, gelten als Urkunden über den Kreditvertrag mit dem aus dem Kreditverhältnis Begünstigten.
 (4) Gebührenfrei sind:
 - 1. Prolongationen von Kreditverträgen, für die nach diesem Bundesgesetz eine Gebühr zu entrichten war, bis zu einer Dauer des Kreditverhältnisses von fünf Jahren; im übrigen bei wiederholten Prolongationen jene, mit denen nicht ein Vielfaches von fünf Jahren überschritten wird;
 - 2. Verträge über Kredite an Kreditinstituten, die zum Kreditgeschäft (§ 1 Abs. 1 Z 3 BWG) berechtigt sind oder gebührenpflichtige Kredite gemäß Abs. 3 gewähren, sowie Verträge über Kredite an die Oesterreichische Nationalbank und an Bausparkassen, ausgenommen Verträge über Kredite zur Schaffung von Ergänzungskapital im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung;
@@ -774,16 +639,15 @@ Kreditverträge
 - 4. Kreditverträge zur Finanzierung von Rechtsgeschäften oder Rechten, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Verträge über Kredite, die aus Mitteln der Exportfonds-Gesellschaft mit beschränkter Haftung refinanziert werden;
 - 6. Verträge über Kredite aus Mitteln des ERP-Fonds (Eigenblock, Nationalbankblock);
-- 7. (Anm.: aufgehoben durch BGBl. Nr. 818/1993)
+(Anm.: Z 7 aufgehoben durch BGBl. Nr. 818/1993)
 - 8. Verträge über Kredite von Bausparkassen an ihre Bausparer.
 - 9. Kreditverträge, die nach dem behördlich oder von einem Landeswohnbaufonds genehmigten Finanzierungsplan zur Finanzierung eines nach den landesgesetzlichen Vorschriften über die Förderung des Wohnbaues und der Wohnhaussanierung geförderten Bauvorhabens erforderlich sind, sofern die Nutzfläche im Sinne des Wohnbauförderungsgesetzes 1984, BGBl. Nr. 482, 150 m2 je Wohnung nicht überschreitet; Gebührenpflicht tritt jedoch ein, sobald die Voraussetzungen für die Befreiung nachträglich wegfallen.
 (5) Bei Umschuldungen, wodurch ein Kreditvertrag aufgehoben, die Kreditsumme zurückgezahlt und als Ersatz ein Kreditvertrag mit einem anderen Kreditgeber abgeschlossen wird, gilt der neue Kreditvertrag gebührenrechtlich als Nachtrag (Aufstockung, Prolongation) des ursprünglichen Kreditvertrages, wenn die Urkunde über den neuen Kreditvertrag einen Vermerk über die Umschuldung enthält und Aufhebung sowie Rückzahlung innerhalb eines Monats ab Beurkundung des neuen Kreditvertrages erfolgen. Der Kreditgeber hat auf Verlangen des Kreditnehmers bei Beendigung des Kreditvertrages dem neuen Kreditgeber alle für die gebührenrechtliche Beurteilung der Umschuldung maßgeblichen Umstände schriftlich mitzuteilen.
 Tarifpost 20
-Vergleiche (außergerichtliche)
+**Vergleiche (außergerichtliche)**
 (1) Vergleiche (außergerichtliche),
-a) wenn der Vergleich über anhängige
-Rechtsstreitigkeiten getroffen wird ............... 1 vH,
-b) sonst ............................................. 2 vH
+- a) wenn der Vergleich über anhängige Rechtsstreitigkeiten getroffen wird 1 vH,
+- b) sonst 2 vH
 vom Gesamtwert der von jeder Partei übernommenen Leistungen.
 (2) Gebührenfrei sind
 - 1. Vergleiche über Unterhaltsansprüche Minderjähriger;
@@ -791,8 +655,8 @@ vom Gesamtwert der von jeder Partei übernommenen Leistungen.
 - 3. Vergleiche, die mit einem Sozialhilfeträger über Ersatzansprüche abgeschlossen werden;
 - 4. Vergleiche mit dem Bundesminister für Finanzen namens des Bundes über Ansprüche aus Haftungen nach dem Ausfuhrförderungsgesetz 1981.
 Tarifpost 21
-Zessionen
-(1) Zessionen oder Abtretungen von Schuldforderungen oder anderen Rechten vom Entgelt .................... 0,8 v.H.
+**Zessionen**
+(1) Zessionen oder Abtretungen von Schuldforderungen oder anderen Rechten vom Entgelt . 0,8 v.H.
 (2) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
 - 2. Zessionen von Forderungen zwischen Kreditinstituten, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
@@ -802,7 +666,7 @@ Zessionen
 - 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter Haftung, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
 - 7. Zessionen an Verbriefungsspezialgesellschaften.
 Tarifpost 22
-Wechsel
+**Wechsel**
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
 (2) Alle Vervielfältigungen eines Wechsels (Secunda, Tertia usw.) sowie alle girierten Wechselkopien unterliegen derselben Gebühr wie das erste Exemplar. Ebenso unterliegt jede schriftliche Prolongation eines Wechsels der gleichen Gebühr wie der Wechsel.
 (3) Die einem Wechsel beigesetzte Hypothekarverschreibung unterliegt der in der Tarifpost 18 festgesetzten Gebühr. Alle sonstigen wechselrechtlichen Zusätze sind gebührenfrei.
