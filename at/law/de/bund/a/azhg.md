@@ -170,7 +170,7 @@ Funktionszuschlag
 - 1. der Unterkunfts- und Verpflegszuschlag gemäß § 11,
 - 2. 50% der nach Abzug von Z 1 verbleibenden Auslandszulage.
 (4) Auszahlungsbeträge oder einzelne Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
-(5) (Anm.: tritt mit Ablauf des 31. 12. 2001 außer Kraft)
+(5) Die Auslandszulage verringert sich bei einem Einsatz der Vereinten Nationen, bei dem eine mission subsistence allowance gemäß § 1 Abs. 6 Z 2 bezahlt wird, um 12,5 % einer Werteinheit.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048823","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -335,8 +335,9 @@ zu Tode kommt.
 - 1. mit dem der Annahme der schriftlichen Meldung nachfolgenden Tag oder
 - 2. im Fall der unmittelbaren Weiterverpflichtung mit Beginn des Weiterverpflichtungszeitraumes.
 (2) Die Bereitstellungsprämie ist einzustellen für die Dauer
-- 1. des Bezuges der Auslandszulage oder
-- 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit (ausgenommen Dienstunfall).
+- 1. des Bezuges der Auslandszulage gemäß § 1 Abs. 1 Z 1 oder
+- 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit, sofern diese nicht auf einen Dienstunfall zurück zu führen ist, oder
+- 3. des Entfalls der Bezüge.
 (3) Besteht der Anspruch auf Bereitstellungsprämie nicht für einen vollen Kalendermonat, so gebührt für jeden Kalendertag, für den ein Anspruch besteht, der verhältnismäßige Teil der entsprechenden Bereitstellungsprämie.
 (4) (Anm.: Tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
