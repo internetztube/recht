@@ -275,7 +275,7 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 (8) Die Beiordnung zur unentgeltlichen Vertretung endet mit der rechtskräftigen Beendigung des Verfahrens.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40096006","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40113617","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 24. (1) Der Bund hat der Patentanwaltskammer eine Pauschalvergütung für die Beiordnung von Patentanwälten zur unentgeltlichen Vertretung von Parteien gemäß § 23 zu leisten.
 (2) Die Pauschalvergütung beträgt für jedes Kalenderjahr 7 500 €. Sie ist bis 30. April des darauf folgenden Jahres zu zahlen.
@@ -329,7 +329,7 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 (3) Wurde einem Angestellten das Einschreiten als Vertreter seines Patentanwaltes gemäß Abs. 2 rechtskräftig untersagt, so hat die Patentanwaltskammer den Ausweis dieses Angestellten einzuziehen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40096010","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 29a","id":"NOR40113619","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 § 29a. Bei Gesellschaften zur Ausübung des Patentanwaltsberufs müssen jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein:
@@ -557,9 +557,10 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (4) Im Falle des Ausscheidens (§ 55), der Ausschließung oder Ablehnung (§ 56) des Vorsitzenden oder eines Beisitzers oder im Fall der Verhinderung an der Teilnahme am Disziplinarverfahren aus triftigen Gründen tritt an Stelle des Vorsitzenden dessen Stellvertreter und an Stelle eines Mitgliedes ein Ersatzmitglied mit gleicher Qualifikation (§ 50) in der Reihenfolge der Ernennung (Abs. 1 und 3).
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12027673","since":"1967-07-07"} -->
+<!-- {"label":"§ 52","id":"NOR40113620","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§ 52. Die Mitglieder des Disziplinarrates und des Disziplinarsenates sind in Ausübung dieses Amtes an keine Weisungen gebunden. Die Entscheidungen des Disziplinarsenates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
+§ 52. (1) Die Mitglieder des Disziplinarrates und des Disziplinarsenates sind in Ausübung dieses Amtes an keine Weisungen gebunden. Die Entscheidungen des Disziplinarsenates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat das Recht, sich über alle Gegenstände der Geschäftsführung des Disziplinarrates und des Disziplinarsenates zu unterrichten.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12027674","since":"1967-07-07"} -->
@@ -574,10 +575,13 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (3) Der Disziplinaranwalt ist an die Weisungen der Aufsichtsbehörde (§ 30 Abs. 3) gebunden und insbesondere verpflichtet, auf deren Weisung Disziplinaranzeigen zu erstatten, Anträge zu stellen und Rechtsmittel zu ergreifen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12027676","since":"1967-07-07"} -->
+<!-- {"label":"§ 55","id":"NOR40113621","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 55. (1) Die Mitglieder des Disziplinarrates und des Disziplinarsenates sowie der Disziplinaranwalt scheiden aus, wenn in ihrer dienstlichen oder beruflichen Stellung eine Veränderung eintritt, mit der die Voraussetzungen für ihre Ernennung entfallen.
 (2) Während der Dauer eines gegen ein Mitglied des Disziplinarrates oder des Disziplinarsenates oder gegen einen Disziplinaranwalt anhängigen strafgerichtlichen oder Disziplinarverfahrens ruht dessen Funktion. Sie erlischt, wenn das strafgerichtliche Verfahren mit einer Verurteilung oder das Disziplinarverfahren mit einer Disziplinarstrafe endet.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann ein Mitglied des Disziplinarrates abberufen, wenn es
+- 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben nicht mehr erfüllen kann oder
+- 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12027677","since":"1967-07-07"} -->
