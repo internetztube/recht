@@ -13,7 +13,7 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40105433","since":"2009-06-01","amended_by":"BGBl. II Nr. 113/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40110231","since":"2010-01-01","amended_by":"BGBl. II Nr. 288/2009"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
@@ -24,6 +24,7 @@ language_status: "official"
 - 4. §§ 12 Abs. 8, 18 Abs. 3, 24 Abs. 6, 27 Abs. 5 und § 31 Abs. 4 Tabaksteuergesetz 1995,
 - 5. §§ 23 Abs. 9, 31 Abs. 3, 38 Abs. 6, 41 Abs. 5 und § 46 Abs. 5 Mineralölsteuergesetz 1995
 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
+(4) Die elektronische Übermittlung der Anträge auf Erstattung von Vorsteuerbeträgen in einem anderen Mitgliedstaat gemäß § 21 Abs. 11 UStG 1994 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Entscheidung gemäß § 21 Abs. 11 letzter Satz UStG 1994 über die Weiterleitung des Antrages hat im Verfahren FinanzOnline zu erfolgen. Sollte im Zeitpunkt der Entscheidung die Teilnahme des Empfängers an FinanzOnline nicht gegeben sein, so ist die Entscheidung physisch zuzustellen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
@@ -31,11 +32,12 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 § 2. Dem Steuerpflichtigen bzw. der zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugten Person ist die elektronische Übermittlung der Steuererklärung unzumutbar, wenn er bzw. sie nicht über die dazu erforderlichen technischen Voraussetzungen verfügt. Der Steuerpflichtige bzw. die zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugte Person muss daher die Steuererklärung, die er bzw. sie selbst einreicht, nur dann elektronisch übermitteln, wenn er bzw. sie über einen Internet-Anschluss verfügt und er bzw. die Gesellschaft oder Gemeinschaft wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist. Reicht ein inländischer berufsmäßiger Parteienvertreter die Erklärung ein, so besteht die Verpflichtung zur elektronischen Übermittlung nur dann, wenn der Parteienvertreter über einen Internet-Anschluss verfügt und wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105434","since":"2009-04-21","amended_by":"BGBl. II Nr. 113/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40110232","since":"2010-01-01","amended_by":"BGBl. II Nr. 288/2009"} -->
 
 § 3. (1) Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2006.
 (2) Der Umfang der elektronisch zu übermittelnden Unterlagen im Sinn des § 1 Abs. 2 bestimmt sich nach § 1 Abs. 2 FOnV 2006. Die Übermittlung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 (3) Der Umfang der elektronisch zu übermittelnden Anmeldungen und Anträge im Sinn des § 1 Abs. 3 bestimmt sich nach § 1 Abs. 2 FOnV 2006. Die Übermittlung ist nicht zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
+(4) Der Umfang der elektronisch zu übermittelnden Anträge im Sinn des § 1 Abs. 4 bestimmt sich nach § 1 Abs. 2 FonV 2006.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40110233","since":"2009-09-11"} -->
