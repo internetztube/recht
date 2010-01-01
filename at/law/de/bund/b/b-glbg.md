@@ -140,11 +140,11 @@ eine weniger günstige Behandlung erfährt.
 <!-- {"label":"§ 10","id":"NOR40115739","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vertretung von Frauen in Kommissionen**
-§10. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, Senaten, Kollegialorganen und Beiräten, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, hat von den vom Dienstgeber zu bestellenden Mitgliedern mindestens ein Mitglied weiblich und ein Mitglied männlich zu sein. Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte Bedienstete oder ein von ihr oder ihm namhaft gemachter Bediensteter hat das Recht, an den Sitzungen der Kommission oder des betreffenden Senates, des Kollegialorgans oder Beirates mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
-(2) Von jeder Interessensvertretung soll bei der Nominierung von Mitgliedern derartiger Kommissionen und ihrer Senate auf dieses zahlenmäßige Verhältnis gemäß Abs.1 Bedacht genommen werden.
-(3) Abs.1 und 2 sind nur auf die Neubestellung von Kommissions- und Senatsmitgliedern anzuwenden.
-(4) Abs.1 und 2 gelten nicht für Kommissionen und ihre Senate, deren Zuständigkeitsbereich sich auf zwei oder mehrere Ressorts erstreckt.
-(5) Abweichend von Abs.1 und 2 ist bei der Erstattung von Besetzungsvorschlägen für Richterplanstellen nach §32 des Richter- und Staatsanwaltschaftdienstgesetzes (RStDG), BGBl.I Nr.305/1961, §32b RStDG anzuwenden. Dies gilt auch bei der Erstattung von Vorschlägen für Staatsanwaltschaftsplanstellen nach §180 RStDG mit der Maßgabe, dass anstelle des Personalsenates die Personalkommission tritt.
+§ 10. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, Senaten, Kollegialorganen und Beiräten, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, hat von den vom Dienstgeber zu bestellenden Mitgliedern mindestens ein Mitglied weiblich und ein Mitglied männlich zu sein. Die oder der Vorsitzende der Arbeitsgruppe für Gleichbehandlungsfragen oder eine von ihr oder ihm namhaft gemachte Bedienstete oder ein von ihr oder ihm namhaft gemachter Bediensteter hat das Recht, an allen Verhandlungen und Sitzungen der Kommission oder des betreffenden Senates, des Kollegialorgans oder Beirates – ausgenommen an den Sitzungen der Disziplinarkommissionen – mit beratender Stimme teilzunehmen. Die Bestimmungen über die Mitgliedschaft und Vertraulichkeit gelten auch für Bedienstete mit beratender Stimme.
+(2) Von jeder Interessenvertretung soll bei der Nominierung von Mitgliedern derartiger Kommissionen und ihrer Senate auf die Zusammensetzung nach Abs. 1 Bedacht genommen werden.
+(3) Abs. 1 und 2 sind nur auf die Neubestellung von Kommissions- und Senatsmitgliedern anzuwenden.
+(4) Abs. 1 und 2 gelten nicht für Kommissionen und ihre Senate, deren Zuständigkeitsbereich sich auf zwei oder mehrere Ressorts erstreckt.
+(5) Abweichend von Abs. 1 und 2 ist bei der Erstattung von Besetzungsvorschlägen für Richterplanstellen nach § 32 des Richter- und Staatsanwaltschaftdienstgesetzes (RStDG), BGBl. I Nr. 305/1961, § 32b RStDG anzuwenden. Dies gilt auch bei der Erstattung von Vorschlägen für Staatsanwaltschaftsplanstellen nach § 180 RStDG mit der Maßgabe, dass anstelle des Personalsenates die Personalkommission tritt.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40100111","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
@@ -522,7 +522,7 @@ behauptet,
 (3) Der Senat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
 (4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
-(5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+(5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig. Die Bundesregierung hat das Recht, sich über alle Gegenstände der Geschäftsführung der Kommission zu unterrichten.
 (5a) Die Bundesregierung hat ein Mitglied der Kommission abzuberufen, wenn es
 - 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
 - 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
