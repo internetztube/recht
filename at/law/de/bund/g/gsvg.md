@@ -184,7 +184,7 @@ Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40110401","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40114539","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **2. Unterabschnitt**
 **Freiwillige Versicherung in der Krankenversicherung**
@@ -198,9 +198,9 @@ Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 - 1. nach dem Tode des Versicherten
   - a) von einer überlebenden, gemäß § 83 als Angehörige geltenden Person oder
   - b) von einer überlebenden, gemäß § 10 als Familienangehörige geltenden Person;
-- 2. nach Nichtigerklärung, Aufhebung oder Scheidung der Ehe vom früheren Ehegatten und
+- 2. nach Nichtigerklärung, Aufhebung, Scheidung der Ehe und Nichtigerklärung oder Auflösung der eingetragenen Partnerschaft vom/von der früheren Ehegatten/Ehegattin oder eingetragenen Partner/Partnerin und
 - 3. nach dem Ausscheiden des Versicherten aus der Pflichtversicherung und Übernahme einer Erwerbstätigkeit im Ausland von den im Inland zurückbleibenden Angehörigen, die im Falle des Todes des Versicherten gemäß Z. 1 lit. a oder b zur Weiterversicherung berechtigt wären, oder von den im Inland zurückbleibenden Kindern, Enkeln, Wahl- oder Stiefkindern,
-solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland hat und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert ist. Für die Antragsfrist gilt Abs. 2 mit der Maßgabe, daß die Frist in den Fällen der Z. 1 mit dem auf den Tag des Todes des Versicherten folgenden Tag, nach dem Tode eines Pensionisten mit dem auf das Ende der Versicherung (§ 7 Abs. 1 Z. 6) folgenden Tag, in den Fällen der Z. 2 mit dem auf den Tag der Rechtskraft der gerichtlichen Entscheidung über die Nichtigerklärung, Aufhebung oder Scheidung der Ehe folgenden Tag, in den Fällen der Z. 3 mit dem Tag des Ausscheidens des Versicherten aus der Pflichtversicherung zu laufen beginnt. Diese Personen können innerhalb der gleichen Frist durch gesonderte Anmeldung die Familienversicherung bezüglich aller jener Familienangehörigen fortsetzen, auf welche die Voraussetzungen des § 10 gegenüber dem Weiterversicherten zutreffen.
+solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland hat und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert ist. Für die Antragsfrist gilt Abs. 2 mit der Maßgabe, daß die Frist in den Fällen der Z. 1 mit dem auf den Tag des Todes des Versicherten folgenden Tag, nach dem Tode eines Pensionisten mit dem auf das Ende der Versicherung (§ 7 Abs. 1 Z. 6) folgenden Tag, in den Fällen der Z. 2 mit dem auf den Tag der Rechtskraft der gerichtlichen Entscheidung über die Nichtigerklärung, Aufhebung oder Scheidung der Ehe oder die Nichtigerklärung oder Auflösung der eingetragenen Partnerschaft folgenden Tag, in den Fällen der Z. 3 mit dem Tag des Ausscheidens des Versicherten aus der Pflichtversicherung zu laufen beginnt. Diese Personen können innerhalb der gleichen Frist durch gesonderte Anmeldung die Familienversicherung bezüglich aller jener Familienangehörigen fortsetzen, auf welche die Voraussetzungen des § 10 gegenüber dem Weiterversicherten zutreffen.
 (4) In den Fällen des Abs. 3 können die dort genannten Personen, solange sie ihren Wohnsitz im Inland haben und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, auch eine Weiterversicherung in der Krankenversicherung fortsetzen.
 (5) Personen, die gemäß Abs. 1 oder 3 zur Weiterversicherung berechtigt waren, können dieses Recht, wenn die Ausstellung einer Bescheinigung gemäß § 6 Abs. 2 abgelehnt wurde, auch noch innerhalb von sechs Monaten nach Ablehnung des Antrages auf die Bescheinigung geltend machen. Das Recht auf Weiterversicherung steht auch Personen zu, deren vorläufige Krankenversicherung gemäß § 7 Abs. 1 Z. 6 endet, wenn sie dieses Recht innerhalb von sechs Monaten nach Zustellung des ablehnenden Pensionsbescheides geltend machen.
 (6) Die Weiterversicherung schließt zeitlich unmittelbar an das Ende der vorangegangenen Krankenversicherung an. In den Fällen des Abs. 3 Z. 1 bis 3 beginnt die Weiterversicherung mit dem Beginn der Antragsfrist, in den Fällen des Abs. 5 beginnt die Weiterversicherung mit dem auf den Tag der Zustellung des Bescheides über die Ablehnung der Bescheinigung bzw. des ablehnenden Pensionsbescheides folgenden Tag.
@@ -220,16 +220,16 @@ solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland h
 in allen Fällen jedoch spätestens mit dem Ausscheiden aus der Pflichtversicherung gemäß § 7 Abs. 1 Z. 1 bis 5 und 7.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40080784","since":"2006-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40114540","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Familienversicherung**
-§10. (1) Durch die Satzung kann bestimmt werden, daß Pflichtversicherte gemäß §2 und §3 Abs.1 und Weiterversicherte gemäß §8 unter den im Abs.2 vorgesehenen Voraussetzungen eine Familienversicherung abschließen können für
-- 1. den Ehegatten, soweit es sich um Personen handelt, die gemäß §83 Abs.6 oder Abs.7 nicht als Angehörige gelten;
-- 2. Verwandte in auf- und absteigender Linie, ausgenommen Kinder (§83 Abs.2), und in der Seitenlinie bis zum zweiten Grad oder mit dem (der) Versicherten verschwägerte Personen gleichen Grades;
-- 3. eine mit dem (der) Versicherten nicht verwandte bzw. nicht verschwägerte Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist.
-Eine Familienversicherung gemäß Z3 kann nur für eine einzige Person abgeschlossen werden.
-(2) Der Abschluß einer Familienversicherung gemäß Abs.1 ist nur für Personen zulässig, die ihren gewöhnlichen Aufenthalt im Inland haben und die weder nach den Vorschriften dieses Bundesgesetzes noch nach anderen gesetzlichen Vorschriften selbst krankenversichert sind und für die auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
-(3) Die Familienversicherung beginnt mit dem auf die Anmeldung nächstfolgenden Monatsersten. Wird jedoch eine Familienversicherung innerhalb von vier Wochen nach Zustellung der Verständigung des Versicherungsträgers über den Eintritt der Pflichtversicherung angemeldet, so beginnt die Familienversicherung, sofern dies ausdrücklich beantragt wird, mit dem Tag des Eintrittes der Pflichtversicherung. Für das Ende der Familienversicherung gilt §9 Abs.3 entsprechend. Wird die Familienversicherung für Personen abgeschlossen, die nach diesem oder einem anderen Bundesgesetz krankenversichert waren oder für die eine Anspruchsberechtigung in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz bestanden hat, so schließt die Familienversicherung zeitlich unmittelbar an das Ende der vorangegangenen Versicherung bzw. Anspruchsberechtigung an, wenn die Anmeldung zur Familienversicherung binnen sechs Wochen nach dem Ende der Versicherung bzw. Anspruchsberechtigung erfolgt und dies beantragt wird.
+§ 10. (1) Durch die Satzung kann bestimmt werden, daß Pflichtversicherte gemäß § 2 und § 3 Abs. 1 und Weiterversicherte gemäß § 8 unter den im Abs. 2 vorgesehenen Voraussetzungen eine Familienversicherung abschließen können für
+- 1. den Ehegatten, soweit es sich um Personen handelt, die gemäß § 83 Abs. 6 oder Abs. 7 nicht als Angehörige gelten;
+- 2. Verwandte in auf- und absteigender Linie, ausgenommen Kinder (§ 83 Abs. 2), und in der Seitenlinie bis zum zweiten Grad oder mit dem (der) Versicherten verschwägerte Personen gleichen Grades;
+- 3. eine mit dem (der) Versicherten nicht verwandte bzw. nicht verschwägerte Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte oder eingetragene/n Partner/Partnerin nicht vorhanden ist.
+Eine Familienversicherung gemäß Z 3 kann nur für eine einzige Person abgeschlossen werden.
+(2) Der Abschluß einer Familienversicherung gemäß Abs. 1 ist nur für Personen zulässig, die ihren gewöhnlichen Aufenthalt im Inland haben und die weder nach den Vorschriften dieses Bundesgesetzes noch nach anderen gesetzlichen Vorschriften selbst krankenversichert sind und für die auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
+(3) Die Familienversicherung beginnt mit dem auf die Anmeldung nächstfolgenden Monatsersten. Wird jedoch eine Familienversicherung innerhalb von vier Wochen nach Zustellung der Verständigung des Versicherungsträgers über den Eintritt der Pflichtversicherung angemeldet, so beginnt die Familienversicherung, sofern dies ausdrücklich beantragt wird, mit dem Tag des Eintrittes der Pflichtversicherung. Für das Ende der Familienversicherung gilt § 9 Abs. 3 entsprechend. Wird die Familienversicherung für Personen abgeschlossen, die nach diesem oder einem anderen Bundesgesetz krankenversichert waren oder für die eine Anspruchsberechtigung in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz bestanden hat, so schließt die Familienversicherung zeitlich unmittelbar an das Ende der vorangegangenen Versicherung bzw. Anspruchsberechtigung an, wenn die Anmeldung zur Familienversicherung binnen sechs Wochen nach dem Ende der Versicherung bzw. Anspruchsberechtigung erfolgt und dies beantragt wird.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12098478","since":"1979-01-01"} -->
@@ -238,8 +238,14 @@ Eine Familienversicherung gemäß Z3 kann nur für eine einzige Person abgeschlo
 § 11. (1) Die gemäß den §§ 8 bis 10 freiwillig versicherten Personen können vom Versicherungsträger aus der in Betracht kommenden freiwilligen Versicherung ausgeschlossen werden, wenn die hiezu zu entrichtenden Beiträge für mehr als drei aufeinanderfolgende Monate ganz oder teilweise rückständig sind, mit dem Ende des dritten Monates.
 (2) Die Satzung hat zu bestimmen, unter welchen Bedingungen eine Wiederaufnahme in die Weiterversicherung, Familienversicherung und Zusatzversicherung möglich ist.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40114559","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Versicherung eingetragener Partner**
+§ 11a. Durch die Satzung kann bestimmt werden, dass in § 10 Abs. 1 angeführte Berechtigten unter sinngemäßer Anwendung von § 10 Abs. 2 und 3 sowie § 11 eine Versicherung für eingetragene Partner, die nicht als Angehörige gemäß § 83 Abs. 6 oder Abs. 7 gelten, abschließen können.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40110402","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40114541","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **3. Unterabschnitt**
 **Freiwillige Versicherung in der Pensionsversicherung**
@@ -261,6 +267,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 - 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat;
 - 2. wenn Beiträge für mehr als sechs aufeinanderfolgende Monate nicht entrichtet sind, mit dem Ende des letzten durch Beitragsentrichtung erworbenen Versicherungsmonates.
 (8) Bei Witwen (Witwern), die den Betrieb des verstorbenen Ehegatten (der verstorbenen Ehegattin) mindestens drei Jahre fortgeführt haben, sind zur Erfüllung der Vorversicherungszeit gemäß Abs. 5 die Pflichtversicherungszeiten, die der verstorbene Ehegatte (die verstorbene Ehegattin) in der Pensionsversicherung nach diesem Bundesgesetz während des Bestandes der Ehe erworben hat oder bei früherem Wirksamkeitsbeginn dieses Bundesgesetzes erworben hätte, den aus der eigenen Pensionsversicherung der Witwe (des Witwers) erworbenen Versicherungzeiten hinzuzurechnen.
+(8a) Abs. 8 ist sinngemäß auch auf eingetragene PartnerInnen nach dem Eingetragene Partnerschaft-Gesetz (EPG), BGBl. I Nr. 135/2009, anzuwenden.
 (9) Bei der Ermittlung der Versicherungsmonate gemäß Abs. 1, 5 und 8 ist § 119 entsprechend anzuwenden. Soweit dabei Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz zu berücksichtigen sind, gilt dessen § 231, soweit dabei Versicherungszeiten nach dem Bauern-Sozialversicherungsgesetz zu berücksichtigen sind, gilt dessen § 110.
 
 ## § 13
@@ -445,7 +452,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40105967","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40120882","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -482,7 +489,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner 2006 die mit den für die Jah
 (10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40060134","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 25a","id":"NOR40114575","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Vorläufige Beitragsgrundlage**
 § 25a. (1) Die vorläufige monatliche Beitragsgrundlage ist, ausgenommen in den Fällen des Abs. 4,
@@ -524,12 +531,12 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 (7) Bezieht eine nach diesem Bundesgesetz pflichtversicherte Person auch eine Pension nach dem ASVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B-KUVG genannten Leistungen, so sind bei der Ermittlung der Beitragsgrundlage in der Krankenversicherung nach § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 lit. b nicht anzuwenden. Die Abs. 4 und 6 sind so anzuwenden, dass als Beitragsgrundlage nach dem ASVG die Pension nach § 73 ASVG und nach diesem Bundesgesetz die Pension nach § 29 heranzuziehen ist.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40110403","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 26a","id":"NOR40113237","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 § 26a. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 493,04 €, Beitragsgrundlage für die nach § 3 Abs. 3 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40094875","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40122799","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
@@ -564,6 +571,7 @@ der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirts
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (3) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
 (4) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
+(4a) Abs. 4 ist sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
 (5) Kommt der Pflichtversicherte seiner Auskunftspflicht gemäß § 22 nicht rechtzeitig nach, so hat er, solange er dieser Pflicht nicht nachkommt, einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten. Bei nachträglicher Erfüllung der Auskunftspflicht ändert sich der Beitrag auf jenen Betrag, der bei ihrer rechtzeitigen Erfüllung anzuwenden gewesen wäre.
 
 ## § 27a
@@ -618,14 +626,15 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 201% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40043295","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40114543","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Beiträge zur Weiterversicherung in der Krankenversicherung**
 § 30. (1) Beitragsgrundlage für Weiterversicherte in der Krankenversicherung ist die Höchstbeitragsgrundlage (§ 25 Abs. 5).
 (2) Die Weiterversicherung ist
-- 1. auf Antrag des Versicherten,
-- 2. in den Fällen, in denen das auf Scheidung lautende Urteil den Ausspruch im Sinne des § 61 Abs. 3 Ehegesetz enthält, auch auf Antrag des Ehegatten, der die Ehescheidungsklage eingebracht hat,
-soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in den Fällen der Z. 2 nach den wirtschaftlichen Verhältnissen des Ehegatten, der die Ehescheidungsklage eingebracht hat, gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter der Mindestbeitragsgrundlage (§ 25 Abs. 4) zuzulassen. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Weiterversicherung oder innerhalb der sechsmonatigen Frist des § 8 Abs. 2 bzw. Abs. 3 bzw. Abs. 5 gestellt wird, ab dem Beginn der Weiterversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+- 1. auf Antrag des/der Versicherten,
+- 2. in den Fällen, in denen das auf Scheidung der Ehe lautende Urteil den Ausspruch im Sinne des § 61 Abs. 3 des Ehegesetzes enthält, auch auf Antrag der/des Ehegattin/Ehegatten, der/die die Ehescheidungsklage eingebracht hat,
+- 3. in den Fällen, in denen das auf Auflösung der eingetragenen Partnerschaft lautende Urteil den Ausspruch im Sinne des § 18 Abs. 3 EPG enthält, auch auf Antrag der/des eingetragenen Partners, der/die die Auflösungsklage eingebracht hat,
+soweit dies nach den wirtschaftlichen Verhältnissen des/der Versicherten oder in den Fällen der Z 2 nach den wirtschaftlichen Verhältnissen der Ehegattin/des Ehegatten, die/der die Ehescheidungsklage eingebracht hat oder der eingetragenen Partnerin/des eingetragenen Partners, die/der die Auflösungsklage eingebracht hat, gerechtfertigt erscheint, auf einer niedrigeren als der nach Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter der Mindestbeitragsgrundlage (§ 25 Abs. 4), zuzulassen. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Weiterversicherung oder innerhalb der sechsmonatigen Frist des § 8 Abs. 2 bzw. Abs. 3 bzw. Abs. 5 gestellt wird, ab dem Beginn der Weiterversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
 (3) Bei Prüfung der wirtschaftlichen Verhältnisse gemäß Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
 - a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
 - b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der monatlichen Höchstbeitragsgrundlage gemäß § 25 Abs. 5 beträgt.
@@ -640,7 +649,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Der Beitrag gemäß Abs. 1 ist durch die Satzung festzusetzen. Er darf höchstens 100% des Beitrages der Versicherten zur Pflichtversicherung auf Grund der vorläufigen Beitragsgrundlage (§ 25a) betragen. Die Beiträge sind so festzusetzen, daß mit dem sich hieraus ergebenden Beitragsaufkommen der laufende Aufwand der Zusatzversicherung gedeckt und weiters die Ansammlung bzw. die Erhaltung einer gesonderten Barreserve in der Höhe des dreifachen durchschnittlichen Monatsaufwandes der Zusatzversicherung der letzten zwei Geschäftsjahre sichergestellt erscheint.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40043296","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40120883","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beiträge zur Familienversicherung in der Krankenversicherung**
 § 32. (1) Versicherte, die gemäß § 10 eine Familienversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten (Familienbeitrag).
@@ -697,7 +706,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40110406","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40114576","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
@@ -966,7 +975,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12098534","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 58","id":"NOR40114544","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 58. (1) Die Leistungsansprüche ruhen
@@ -979,7 +988,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 - 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt;
 - 3. wenn der Berechtigte in der Zeit vom 4. März 1933 bis 9. Mai 1945 aus politischen oder religiösen Gründen oder aus Gründen der Abstammung ausgewandert ist.
 (4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland mitversicherte Familienangehörige (§ 10) oder Angehörige gemäß § 83, so sind die für diese Angehörigen vorgesehenen Leistungen zu gewähren.
-(5) Hat ein Versicherter, dessen Leistungsanspruch in der Pensionsversicherung ruht, im Inland einen Ehegatten oder Kinder im Sinne des § 128, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten Anspruch auf Hinterbliebenenpension hätten, eine Pension in der Höhe der halben ruhenden Pension mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht dem Ehegatten vor den Kindern zu.
+(5) Hat ein Versicherter, dessen Leistungsanspruch in der Pensionsversicherung ruht, im Inland einen Ehegatten/eine Ehegattin oder einen eingetragenen Partner/eine eingetragene Partnerin oder Kinder im Sinne des § 128, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten Anspruch auf Hinterbliebenenpension hätten, eine Pension in der Höhe der halben ruhenden Pension mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht dem Ehegatten/der Ehegattin oder dem/der eingetragenen PartnerIn vor den Kindern zu.
 (6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 57 Abs. 4 gilt entsprechend.
 
 ## § 59
@@ -1060,12 +1069,12 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am
 (4) Die Entziehung einer Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension (§ 130) nicht mehr zulässig.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12098545","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 68","id":"NOR40114545","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Erlöschen von Leistungsansprüchen**
 § 68. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
 - a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
-- b) in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der pensionsberechtigten Witwe (des pensionsberechtigten Witwers), mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenpensionen und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Pension zuerkannt wurde; für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Pension, der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- b) in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der pensionsberechtigten Witwe oder hinterbliebenen eingetragenen Partnerin (des pensionsberechtigten Witwers oder hinterbliebenen eingetragenen Partners), mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenpensionen und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Pension zuerkannt wurde; für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Pension, der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
 - c) in der Pensionsversicherung überdies in den Fällen des § 174; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages gemäß § 172 Abs. 1 dieses Bundesgesetzes, gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
 (2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
 
@@ -1098,7 +1107,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 591/1983)
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40027108","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 72","id":"NOR40114577","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Auszahlung der Leistungen**
 § 72. (1) Die Geldleistungen aus der Krankenversicherung sowie einmalige Geldleistungen aus der Pensionsversicherung sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
@@ -1140,10 +1149,10 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 77 Abs. 1 bezeichneten Leistungen bezogen haben.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12098554","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 77","id":"NOR40114547","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
-§ 77. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+§ 77. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
 (2) Der Anspruch auf Kostenersatz gemäß § 85 Abs. 2 lit. b und c sowie auf Pflegekostenzuschuß gemäß § 98a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 78
@@ -1220,14 +1229,14 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (6) Über die Bestimmungen des Abs. 5 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung längstens jedoch durch 13 Wochen zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40110438","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 83","id":"NOR40114548","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
 - 1. wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und
 - 2. wenn sie weder nach der Vorschrift dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und auch für sie seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
 (2) Als Angehörige gelten:
-- 1. der Ehegatte,
+- 1. der/die Ehegatte/Ehegattin oder eingetragene Partner/Partnerin,
 - 2. die ehelichen Kinder, die legitimierten Kinder und die Wahlkinder,
 - 3. die unehelichen Kinder einer weiblichen Versicherten,
 - 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB),
@@ -1252,8 +1261,8 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
 (7) Eine im Abs. 2 Z 1, Abs. 4 Z 3, Abs. 8 und 8a genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
-(8) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin /Ehegatte nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund kann nur eine einzige Person sein.
-(8a) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 8.
+(8) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin /Ehegatte oder eingetragene Partnerin/eingetragener Partner nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund kann nur eine einzige Person sein.
+(8a) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 8.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
@@ -1266,7 +1275,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 84. Ist der Pensionist (§ 3 Abs. 1 Z 1), ein mitversicherter Familienangehöriger (§ 10) oder ein Angehöriger des Pensionisten (§ 83) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40110439","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 85","id":"NOR40120890","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Art der Leistungserbringung**
 § 85. (1) Die Leistungen der Krankenversicherung nach diesem Bundesgesetz sind Geldleistungen oder Sachleistungen.
@@ -1474,7 +1483,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 § 97. (Grundsatzbestimmung) Für die Regelung der Beziehungen des Versicherungsträgers zu den landesgesundheitsfondsfinanzierten Krankenanstalten ist § 148 ASVG anzuwenden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40015882","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40114579","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Beziehungen zu anderen als in § 97 genannten Krankenanstalten**
 § 98. (1) Der Erkrankte kann auch in eine andere als in § 97 genannte Krankenanstalt aufgenommen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 97 gleichzuhalten. § 149 Abs. 3, 3a, 3b, 4 und 6 ASVG sind anzuwenden.
@@ -1533,7 +1542,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40101979","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 100","id":"NOR40113240","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1674,7 +1683,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 111. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40043304","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 112","id":"NOR40120894","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Leistungen**
 §112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
@@ -1702,7 +1711,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 114. Unter Versicherungszeiten sind die in den §§ 115 und 117 angeführten Beitragszeiten und die in den §§ 116, 116a, 116b und 117 angeführten Ersatzzeiten zu verstehen.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40071088","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 115","id":"NOR40114549","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Beitragszeiten**
 § 115. (1) Als Beitragszeiten sind anzusehen:
@@ -1714,6 +1723,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) Die im Abs. 1 für die Entrichtung von Beiträgen gesetzten Fristen verlängern sich um die Zeit eines Verfahrens, das zur Entscheidung über die Versicherungspflicht oder über die Berechtigung zur Weiterversicherung für den Zeitraum, für den die Beiträge entrichtet werden, eingeleitet worden ist.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 132/2005)
 (4) Witwen (Witwer), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) fortführen, können für die Dauer des Verlassenschaftsverfahrens wirksam Beiträge zur Pflichtversicherung entrichten, sofern nicht schon auf Grund dieser Fortführung Pflichtversicherung bestanden hat. Für die Bemessung dieser Beiträge, die innerhalb von zwei Jahren nach dem Ende des Verlassenschaftsverfahrens einzuzahlen sind, ist § 25a entsprechend anzuwenden.
+(4a) Abs. 4 ist sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
 (5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
 ## § 116
@@ -2143,14 +2153,15 @@ wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner
 (3) Gegen den Ausspruch, daß die Pension zeitlich befristet zuerkannt oder weitergewährt wird, darf eine Klage an das Landesgericht als Arbeits- und Sozialgericht bzw. das Arbeits- und Sozialgericht Wien nicht erhoben werden.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12098629","since":"1993-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 134","id":"NOR40114550","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Hinzurechnung von Versicherungszeiten für Witwen (Witwer), die den Betrieb des versicherten Ehegatten nach dessen Tod fortgeführt haben**
 § 134. (1) Bei Witwen (Witwern), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) fortgeführt haben, sind für einen Anspruch auf eine Leistung aus einem Versicherungsfall des Alters oder aus dem Versicherungsfall der Erwerbsunfähigkeit die Versicherungszeiten im Sinne des § 114, die von diesem (dieser) während des Bestandes der Ehe erworben worden sind, den aus der eigenen Pensionsversicherung der Witwe (des Witwers) erworbenen Versicherungszeiten hinzuzurechnen, wenn die Witwe (der Witwer) den Betrieb mindestens drei Jahre fortgeführt hat. Wird die Witwen(Witwer)pension in Anspruch genommen, so ist eine Hinzurechnung der Versicherungszeiten des verstorbenen Ehegatten ausgeschlossen.
 (2) Überschneiden sich Zeiten der Kindererziehung (§§ 116a, 116b) der Witwe (des Witwers), die (der) den Betrieb des versicherten Ehegatten nach dessen Tod fortgeführt hat, mit Versicherungszeiten im Sinne des § 114, die der verstorbene Ehegatte während des Bestandes der Ehe erworben hat, ist § 123 Abs. 3 anzuwenden.
+(3) Die Abs. 1 und 2 sind sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12098630","since":"1981-06-01","amended_by":"BGBl. Nr. 283/1981"} -->
+<!-- {"label":"§ 135","id":"NOR40120896","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Hinterbliebenenpensionen**
 § 135. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 120) und die besonderen Voraussetzungen gemäß den §§ 136 und 138 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
@@ -2180,6 +2191,12 @@ deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben 
 - c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
 - d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
 sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR40114551","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Pension für hinterbliebene eingetragene PartnerInnen**
+§ 137. Die Bestimmungen über die Witwen(Witwer)pension nach § 136 mit Ausnahme dessen Abs. 3 Z 1, nach § 145 mit Ausnahme des Abs. 10 Z 3 lit. b, sowie nach § 146 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12098633","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -2316,17 +2333,17 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 § 147. Die Waisenpension beträgt für jedes einfach verwaiste Kind 40 vH, für jedes doppelt verwaiste Kind 60 vH einer nach dem verstorbenen Elternteil mit dem Hundertsatz 60 ermittelten Witwen(Witwer)pension nach § 145 Abs. 1.
 
 ## § 148a
-<!-- {"label":"§ 148a","id":"NOR12116065","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 148a","id":"NOR40114552","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Abfindung**
 § 148a. (1) Anspruch auf Abfindung haben im Falle des Todes des (der) Versicherten
-- 1. sofern Hinterbliebenenpensionen nur mangels Erfüllung der Wartezeit (§ 120) nicht gebühren, jedoch mindestens ein Beitragsmonat vorliegt, die Witwe (der Witwer) und zu gleichen Teilen die Kinder (§ 128);
+- 1. sofern Hinterbliebenenpensionen nur mangels Erfüllung der Wartezeit (§ 120) nicht gebühren, jedoch mindestens ein Beitragsmonat vorliegt, die Witwe (der Witwer) oder der/die hinterbliebene eingetragene PartnerIn und zu gleichen Teilen die Kinder (§ 128);
 - 2. wenn die Wartezeit für den Anspruch auf Hinterbliebenenpensionen erfüllt ist, aber anspruchsberechtigte Hinterbliebene nicht vorhanden sind, der Reihe nach die Kinder, die Mutter, der Vater, die Geschwister des oder der Versicherten, wenn sie mit dem (der) Versicherten zur Zeit seines (ihres) Todes ständig in Hausgemeinschaft gelebt haben, unversorgt sind und überwiegend von ihm (ihr) erhalten worden sind. Eine vorübergehende Unterbrechung der Hausgemeinschaft oder deren Unterbrechung wegen schulmäßiger (beruflicher) Ausbildung oder wegen Heilbehandlung bleibt außer Betracht. Kindern und Geschwistern gebührt die Abfindung zu gleichen Teilen.
 (2) Die Abfindung beträgt im Falle des Abs. 1 Z 1 das Sechsfache der Bemessungsgrundlage (§ 122), wenn aber weniger als sechs Versicherungsmonate vorliegen, die Summe der monatlichen Beitragsgrundlagen (§ 127c) in diesen Versicherungsmonaten. Im Falle des Abs. 1 Z 2 beträgt die Abfindung das Dreifache der Bemessungsgrundlage (§ 122).
-(3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 146 Abs. 2 wieder auflebt.
+(3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40120913","since":"2009-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 149","id":"NOR40120897","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2366,40 +2383,34 @@ Anm. 1: gemäß BGBl. II Nr. 7/2009 für 2009: 246,80 €
 Anm. 2: gemäß BGBl. II Nr. 346/2008 für 2009: 180,55 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40095333","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 150","id":"NOR40114554","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 1 091,14 € (Anm. 1),
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
   - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 726,00 € (Anm. 2),
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension 726,00 € (Anm. 2),
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 137 726,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 267,04 € (Anm. 3),
-falls beide Elternteile verstorben sind 400,94 € (Anm. 4),
-  - bb) nach Vollendung des 24. Lebensjahres 474,51 € (Anm. 5),
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
 falls beide Elternteile verstorben sind 726,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 76,09 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 78,29 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
-(4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
+(4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 1 120,00 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 1 158,08 €
-Anm. 2: für 2008: 747,00 €
-für 2009: 772,40 €
-Anm. 3: für 2008: 274,76 €
-für 2009: 284,10 €
-Anm. 4: für 2008: 412,54 €
-für 2009: 426,57 €
-Anm. 5: für 2008: 488,24 €
-für 2009: 504,54 €
-Anm. 6: für 2008: 78,29 €
-für 2009: 80,95 €)
+Anm. 1: gemäß BGBl. II Nr. 450/2009 für 2010: 1 175,45 €
+Anm. 2: für 2010: 783,99 €
+Anm. 3: für 2010: 288,36 €
+Anm. 4: für 2010: 432,97 €
+Anm. 5: für 2010: 512,41 €
+Anm. 6: für 2010: 82,16 €)
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40110427","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 151","id":"NOR40114555","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 151. (1) Bei Anwendung des § 149 sind Unterhaltsansprüche des Pensionsberechtigten gegen
@@ -2408,7 +2419,7 @@ für 2009: 80,95 €)
 gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 150 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
 (3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
-(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48 Abs. 3) anzunehmen.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48 Abs. 3) anzunehmen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 152
@@ -2419,13 +2430,13 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Bei Anwendung der Bestimmungen der §§ 61a, 62 und 63 ist die Ausgleichszulage außer Betracht zu lassen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12098650","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 153","id":"NOR40114556","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Höhe und Feststellung der Ausgleichszulage**
 § 153. (1) Die Ausgleichszulage gebührt in der Höhe des Unterschiedes zwischen der Summe aus Pension, Nettoeinkommen (§ 149) und den gemäß § 151 zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 150) andererseits.
 (2) Die Ausgleichszulage ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Tag, an dem die Voraussetzungen für den Anspruch erfüllt sind. Wird die Ausgleichszulage erst nach dem Zeitpunkt der Erfüllung der Voraussetzungen beantragt, so gebührt sie frühestens ab dem Beginn des vor dem Tag der Antragstellung liegenden vollen Kalendermonates. Der Anspruch auf Ausgleichszulage endet mit dem Ende des Monates, in dem die Voraussetzungen für den Anspruch wegfallen. Das gleiche gilt für die Erhöhung bzw. Herabsetzung der Ausgleichszulage. Ist die Herabsetzung der Ausgleichszulage in einer auf Grund gesetzlicher Vorschriften erfolgten Änderung des Ausmaßes der Pension oder des aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens (§ 149) begründet, so wird sie mit dem Ende des der Änderung vorangehenden Monates wirksam. Erhöhungen der Ausgleichszulage auf Grund der Bestimmungen der §§ 149 Abs. 4 lit. h und 150 Abs. 2 sind von Amts wegen festzustellen.
 (3) Bei einer Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage hat der Träger der Pensionsversicherung die Ausgleichszulage auf Antrag des Berechtigten oder von Amts wegen neu festzustellen.
-(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) ist.
+(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) oder eingetragene PartnerIn ist.
 (5) Hat der Pensionsberechtigte in einem Kalenderjahr sonstige monatliche Nettoeinkünfte weniger als 14mal jährlich oder in unterschiedlicher Höhe bezogen, kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres die Durchführung eines Jahresausgleiches beantragen. Der Jahresausgleich kann im Verlauf des folgenden Kalenderjahres auch von Amts wegen erfolgen.
 (6) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
 - 1. Der Berechnung ist die Summe der in einem Kalenderjahr gemäß § 150 jeweils in Betracht kommenden Richtsätze für die Pensionen und für die Pensionssonderzahlungen zugrunde zu legen. Richtsatz für die Pensionssonderzahlungen ist der für die Monate Mai bzw. Oktober geltende Richtsatz.
@@ -2440,7 +2451,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 154. Der Versicherungsträger kann, wenn nicht schon unter Berücksichtigung des ihm bekannten Nettoeinkommens der anzuwendende Richtsatz überschritten wird, zur Feststellung der Ausgleichszulage die Verwaltungshilfe des zuständigen Trägers der Sozialhilfe in Anspruch nehmen. Insbesondere kann der zuständige Träger der Sozialhilfe um die Ermittlung von Sachbezügen ersucht werden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12098652","since":"1979-01-01"} -->
+<!-- {"label":"§ 155","id":"NOR40114581","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Verpflichtung zur Anzeige von Änderungen des Nettoeinkommens und des in Betracht kommenden Richtsatzes**
 § 155. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger gemäß § 20 anzuzeigen.
@@ -2475,14 +2486,14 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 159) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 138), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 160 Abs. 1 Z. 1 und § 162 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12098656","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
+<!-- {"label":"§ 159","id":"NOR40114557","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Angehörige**
-§ 159. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 83.
-(2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+§ 159. (1) Als Angehörige gelten der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn und die Kinder im Sinne des § 83.
+(2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebender/lebende arbeitsfähiger/arbeitsfähige Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40101988","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 160","id":"NOR40113246","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2526,11 +2537,11 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 163. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40110428","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 164","id":"NOR40114558","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Übergangsgeld**
 § 164. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 161 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Werden in den Fällen des § 194 Abs. 1 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
-(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 83) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 51 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
+(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 83) zu erhöhen, und zwar für den Ehegatten/die Ehegattin oder den/die eingetragene/n PartnerIn um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 51 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
 (4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Geldleistungen nach dem AlVG, ausgenommen die Notstandshilfe, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 149 Abs. 5 und 6 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 161 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 159) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
@@ -2563,7 +2574,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40101995","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 169","id":"NOR40113247","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 169. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -3149,7 +3160,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 § 217. Unbeschadet der Bestimmungen des § 216 Abs. 2 hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Kranken- und Pensionsversicherung nach § 2 Abs. 1 Z 4 und § 3 Abs. 1 Z 2 pflichtversicherten Personen zu führen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40043340","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 218","id":"NOR40114582","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Vermögensanlage**
 §218. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs.3 und des §219 nur angelegt werden:
@@ -3184,7 +3195,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlussfassung der Bundesministerin für Gesundheit und Frauen anzuzeigen.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40061376","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 220","id":"NOR40114583","since":"2010-01-01"} -->
 
 **ABSCHNITT V**
 **Aufsicht des Bundes**
@@ -3195,7 +3206,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (3) Der Vertreter der Bundesministerin für Gesundheit und Frauen sowie der Vertreter des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz können gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, welche die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Diese hat die Entscheidung bei einem Einspruch in Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen. Bei einem Einspruch des Vertreters des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen sowie in Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40043347","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 221","id":"NOR40114584","since":"2010-01-01"} -->
 
 **Aufgaben der Aufsicht**
 §221. (1) Die Aufsichtsbehörde hat die Gebarung des Versicherungsträgers zu überwachen und darauf hinzuwirken, dass im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie kann ihre Aufsicht auf Fragen der Zweckmäßigkeit erstrecken; sie soll sich in diesem Falle auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung des Versicherungsträgers nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -3276,7 +3287,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 § 229. Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Durchführung der Pflichtversicherung und für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben.
 
 ## § 229a
-<!-- {"label":"§ 229a","id":"NOR40110431","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 229a","id":"NOR40120900","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes**
 § 229a. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger auf dessen Ersuchen im Einzelfall nach Maßgabe des Abs. 3 folgende, zur Bemessung der Beiträge nach diesem Bundesgesetz erforderlichen Daten zu übermitteln:
@@ -3293,7 +3304,7 @@ Als Einkünfte nach den Z 2 bis 4 gelten auch ausländische Einkünfte, die im I
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in den Abs. 1 und 2 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen. Für die Erfassung der pflichtversicherten Selbständigen sind die im Abs. 2 genannten Einkünfte (aus selbständiger Arbeit und aus Gewerbebetrieb) der Sozialversicherungsanstalt der gewerblichen Wirtschaft auch für Kalenderjahre zu übermitteln, die vor dem 1. Jänner 1998 liegen. Diese Kalenderjahre sowie das Verfahren zur Übermittlung der Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales zu bestimmen.
 
 ## § 229b
-<!-- {"label":"§ 229b","id":"NOR12113597","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 229b","id":"NOR40120901","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich land(forst)wirtschaftlicher Daten**
 § 229b. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
@@ -3307,7 +3318,7 @@ Als Einkünfte nach den Z 2 bis 4 gelten auch ausländische Einkünfte, die im I
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 229c
-<!-- {"label":"§ 229c","id":"NOR40027137","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 229c","id":"NOR40120902","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 229c. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
@@ -3318,7 +3329,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 229d
-<!-- {"label":"§ 229d","id":"NOR40110432","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 229d","id":"NOR40120903","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 §229d. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs.3 dem Versicherungsträger auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
