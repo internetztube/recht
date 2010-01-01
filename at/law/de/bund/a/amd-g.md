@@ -374,7 +374,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (6) Werden mehr als 50vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung beim Multiplex-Betreiber bestehen, an Dritte übertragen, hat der Multiplex-Betreiber diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Die Regulierungsbehörde hat die Zulassung zu widerrufen, wenn unter den geänderten Verhältnissen vom Multiplex-Betreiber die Voraussetzungen für eine Zulassung nach diesem Bundesgesetz nicht mehr erfüllt sind. Mehrere Übertragungen sind zusammenzurechnen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40089215","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
+<!-- {"label":"§ 25a","id":"NOR40089216","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2007"} -->
 
 **Multiplex-Plattform für mobilen terrestrischen Rundfunk**
 §25a. (1) Nach Maßgabe der technischen Entwicklung und Verfügbarkeit von Übertragungskapazitäten sowie des gemäß §21 erstellten Digitalisierungskonzeptes hat die Regulierungsbehörde die Planung, den technischen Ausbau und den Betrieb einer Multiplex-Plattform für mobilen terrestrischen Rundfunk auszuschreiben. Für die Ausschreibung der Zulassung gilt §23.
@@ -393,7 +393,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 - 3. dass die Vergabe der Datenrate gemäß Z1 und 2 durch den Multiplex-Betreiber in einem transparenten Verfahren und unter laufender Einbeziehung der betroffenen Rundfunkveranstalter und Programmaggregatoren sowie der Regulierungsbehörde erfolgt;
 - 4. dass ein überwiegender Teil der für digitale Signale zur Verfügung stehenden Datenrate für die Verbreitung digitaler Programme in einem Basispaket verwendet wird, wobei dieser Anteil bei erweislich fehlender Nachfrage auf bis zu 30vH herabgesetzt werden kann;
 - 5. dass ein meinungsvielfältiges Angebot an digitalen Programmen in einem Basispaket verbreitet wird;
-- 6. dass die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.52/2007 bundesweit terrestrisch ausgestrahlten Fernsehprogramme auf Nachfrage und gegen angemessenes Entgelt in das Basispaket aufgenommen werden, sofern diese Programme im jeweiligen Versorgungsgebiet noch nicht über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden;
+- 6. (Anm.: Tritt mit Ablauf des 31.12.2009 außer Kraft.)
 - 7. dass die bei der technischen Verbreitung der digitalen Programme und der Zusatzdienste anfallenden Kosten jeweils anteilsmäßig abhängig von der benötigten Datenrate vom Multiplex-Betreiber in Rechnung gestellt werden;
 - 8. dass alle im Basispaket enthaltenen digitalen Programme und Zusatzdienste in ihrer optischen Gestaltung, Auffindbarkeit und Übersichtlichkeit gleichberechtigt angeboten werden und ein unmittelbares Einschalten der einzelnen Programme und Zusatzdienste ermöglicht wird;
 - 9. dass die technische Qualität der Multiplex-Plattform europäischen Standards entspricht und ein kontinuierlicher technischer Ausbau der Plattform gewährleistet ist.
