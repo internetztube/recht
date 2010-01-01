@@ -44,16 +44,17 @@ Für diese Arbeitnehmer ist jedoch § 19 anzuwenden.
 - 2. für die betroffenen Arbeitnehmer mangels Bestehen einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12095917","since":"1970-01-05"} -->
+<!-- {"label":"§ 2","id":"NOR40114800","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
-**Abschnitt 2**
+**ABSCHNITT 2**
 **Arbeitszeit**
 **Begriff der Arbeitszeit**
-§2. (1) Im Sinne dieses Bundesgesetzes ist:
+§ 2. (1) Im Sinne dieses Bundesgesetzes ist:
 - 1. Arbeitszeit die Zeit vom Beginn bis zum Ende der Arbeit ohne die Ruhepausen;
 - 2. Tagesarbeitszeit die Arbeitszeit innerhalb eines ununterbrochenen Zeitraumes von vierundzwanzig Stunden;
 - 3. Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
-(2) Arbeitszeit im Sinne des Abs.1 Z1 ist auch die Zeit, während der ein im übrigen im Betrieb Beschäftigter in seiner eigenen Wohnung oder Werkstätte oder sonst außerhalb des Betriebes beschäftigt wird. Werden Arbeitnehmer von mehreren Arbeitgebern beschäftigt, so dürfen die einzelnen Beschäftigungen zusammen die gesetzliche Höchstgrenze der Arbeitszeit nicht überschreiten.
+(2) Arbeitszeit im Sinne des Abs. 1 Z 1 ist auch die Zeit, während der ein im übrigen im Betrieb Beschäftigter in seiner eigenen Wohnung oder Werkstätte oder sonst außerhalb des Betriebes beschäftigt wird. Werden Arbeitnehmer von mehreren Arbeitgebern beschäftigt, so dürfen die einzelnen Beschäftigungen zusammen die gesetzliche Höchstgrenze der Arbeitszeit nicht überschreiten.
+(3) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095918","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
@@ -271,7 +272,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40080989","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40114801","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
@@ -280,15 +281,17 @@ während der Nacht mindestens drei Stunden arbeiten.
 **Definitionen**
 § 13. (1) Im Sinne dieses Bundesgesetzes ist
 - 1. eine öffentliche Straße eine Straße mit öffentlichem Verkehr im Sinne des § 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
-- 2. ein VO-Fahrzeug ein Kraftfahrzeug das entweder
+- 2. ein VO-Fahrzeug ein Kraftfahrzeug, das entweder
   - a) zur Güterbeförderung dient und dessen zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
   - b) zur Personenbeförderung dient und nach seiner Bauart und Ausstattung geeignet und dazu bestimmt ist, mehr als neun Personen einschließlich des Fahrers zu befördern,
-und das nicht unter eine Ausnahme gemäß Art. 3 der Verordnung (EG) Nr. 561/2006 fällt;
+und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/2006 fällt noch aufgrund einer Verordnung gemäß § 15e Abs. 1 zur Gänze von der Anwendung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 561/2006 freigestellt ist;
 - 3. ein sonstiges Fahrzeug jedes Kraftfahrzeug, das nicht unter die Z 2 fällt;
 - 4. ein analoges Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85;
-- 5. ein digitales Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85.
-(2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 561/2006 verwiesen wird, ist dies ein Verweis auf die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1.
-(3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 561/2006.
+- 5. ein digitales Kontrollgerät ein Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85;
+- 6. ein regionaler Kraftfahrlinienverkehr ein Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km.
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 561/2006 verwiesen wird, ist dies ein Verweis auf die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1, in der jeweils geltenden Fassung.
+(3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der jeweils geltenden Fassung.
+(4) Soweit in diesem Bundesgesetz auf den Anhang III der Richtlinie 2006/22/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40080991","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -395,15 +398,15 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 15e
-<!-- {"label":"§ 15e","id":"NOR40081001","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 15e","id":"NOR40114804","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Unterabschnitt 4d**
 **Gemeinsame Bestimmungen**
 **Ausnahmen durch Verordnung**
-§15e. (1) Durch Verordnung können Abweichungen von den Bestimmungen der §§12 und 13b bis 15b oder der Verordnung (EG) Nr.561/2006 für die jeweils erfassten Fahrzeuge zugelassen werden. Solche Verordnungen dürfen nur für den innerstaatlichen Straßenverkehr und nur für die in Art.3 oder Art.13 der Verordnung (EG) Nr.561/2006 genannten Kraftfahrzeuge erlassen werden, wenn
+§ 15e. (1) Durch Verordnung können Abweichungen von den Bestimmungen der §§ 12, 13b bis 15b, 17 und 17a oder von den Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 561/2006 für die jeweils erfassten Fahrzeuge zugelassen werden. Solche Verordnungen dürfen nur für den innerstaatlichen Straßenverkehr und nur für die in Art. 3 oder Art. 13 der Verordnung (EG) Nr. 561/2006 genannten Kraftfahrzeuge erlassen werden, wenn
 - 1. diese Abweichungen wegen der Art der Beförderung notwendig sind, und
 - 2. die Erholung der Lenker nicht beeinträchtigt wird.
-(2) Soweit die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art.66 Abs.2 B-VG, ermächtigt ist, können auch für den grenzüberschreitenden Straßenverkehr Abweichungen gemäß Abs.1 zugelassen werden.
+(2) Soweit die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG, ermächtigt ist, können auch für den grenzüberschreitenden Straßenverkehr Abweichungen gemäß Abs. 1 zugelassen werden.
 
 ## § 15f
 <!-- {"label":"§ 15f","id":"NOR40090339","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
@@ -429,15 +432,18 @@ kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam
 (5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40081004","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40114806","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
-**Fahrtenbuch und Kontrollgerät**
-§17. (1) Lenker, die nicht im Kraftlinienverkehr eingesetzt sind, haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen, in welches laufend die Angaben über die Dauer der Lenkzeit, sonstiger Arbeitsleistungen, der Arbeitsbereitschaft, der Ruhepausen und der Ruhezeiten, nach Arbeitstagen getrennt, einzutragen sind. Das Fahrtenbuch ist den zur Kontrolle Berechtigten über deren Verlangen vorzuweisen.
-(2) Dem Arbeitgeber obliegt die Ausgabe der persönlichen Fahrtenbücher sowie die Führung des Verzeichnisses über die verwendeten persönlichen Fahrtenbücher. Das Verzeichnis muß den Namen und die Empfangsbestätigung des Lenkers, dem das Buch zugeteilt ist, sowie die Buchnummer, das Ausgabedatum und das Datum des letzten vom Lenker vor der endgültigen Rückgabe des Fahrtenbuches an den Arbeitgeber nach Gebrauch ausgefüllten Tageskontrollblattes enthalten. Der Arbeitgeber hat mindestens einmal monatlich zu überprüfen, ob die Angaben gemäß Abs.1 eingetragen wurden. Die persönlichen Fahrtenbücher sind nach deren Abschluß vom Arbeitgeber mindestens 24 Monate lang aufzubewahren; diese sowie das Verzeichnis sind den Kontrollorganen auf Verlangen auszuhändigen. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluß der persönlichen Fahrtenbücher mindestens 24 Monate lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
-(3) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches sowie deren Überprüfung durch den Arbeitgeber gemäß Abs.2 sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
-(4) Im Nahverkehr ist das Fahrtenbuch oder ein anderer geeigneter Nachweis zu führen. Nahverkehr ist die Beförderung von Gütern oder Personen bis zu Entfernungen von 65 km, gerechnet in der Luftlinie vom Standort der Betriebsstätte. Ein geeigneter Nachweis liegt vor, wenn er Angaben über Beginn und Ende der Arbeitszeit, der Lenkzeit sowie der Lenkpausen und Ruhepausen enthält. Im Nachweis sind die Eintragungen laufend vorzunehmen. Der Arbeitgeber hat die vorgesehenen Nachweise dem für die Betriebsstätte zuständigen Arbeitsinspektorat zu übermitteln. Die Verwendung der Nachweise ist zulässig, wenn das Arbeitsinspektorat nicht innerhalb von vier Wochen schriftlich Einwendung erhebt. Der Arbeitgeber kann bei Einwendungen des Arbeitsinspektorates einen Feststellungsbescheid beantragen.
-(5) Die Abs.1 bis 4 sind nicht anzuwenden, wenn das Kraftfahrzeug mit einem analogen oder digitalen Kontrollgerät ausgerüstet ist.
-(6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr.3821/85 ausgenommen ist, mit einem analogen oder digitalen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte Vorschriften nach Maßgabe des Art.6 Abs.5 der Verordnung (EG) Nr.561/2006, der Art.13 bis 16 der Verordnung (EWG) Nr.3821/85 sowie §17a.
+**Kontrollgerät und Fahrtenbuch**
+§ 17. (1) Ist ein Fahrzeug, das im regionalen Kraftfahrlinienverkehr eingesetzt wird, mit einem analogen oder digitalen Kontrollgerät ausgestattet, kommen die für VO-Fahrzeuge geltenden Vorschriften für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte nach Maßgabe des Art. 6 Abs. 5 der Verordnung (EG) Nr. 561/2006, der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85 sowie des § 17a zur Anwendung.
+(2) Für alle übrigen sonstigen Kraftfahrzeuge im Sinne des § 13 Abs. 1 Z 3, die mit einem analogen oder digitalen Kontrollgerät ausgerüstet sind, gelten für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte die im Abs. 1 genannten Vorschriften nur, soweit nicht anstelle der Verwendung des Kontrollgerätes ein Fahrtenbuch geführt wird.
+(3) Ist das Kraftfahrzeug
+- 1. weder mit einem analogen noch einem digitalen Kontrollgerät ausgerüstet, oder
+- 2. wird auf die Verwendung des Kontrollgerätes gemäß Abs. 2 verzichtet,
+haben die Lenkerinnen und Lenker ein Fahrtenbuch nach den Vorschriften der Abs. 4 bis 6 zu führen.
+(4) Lenkerinnen und Lenker gemäß Abs. 3 haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen. Das Fahrtenbuch ist den Kontrollorganen über deren Verlangen vorzuweisen.
+(5) Den Arbeitgeberinnen und Arbeitgebern obliegen die Ausgabe der persönlichen Fahrtenbücher sowie die Führung eines Verzeichnisses. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluss der persönlichen Fahrtenbücher mindestens 24 Monate lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
+(6) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches und des Verzeichnisses sowie deren Überprüfung durch die Arbeitgeberinnen und Arbeitgeber sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40081005","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -828,7 +834,7 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (4) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40101173","since":"2008-08-12","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40114808","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Strafbestimmungen**
 §28. (1) Arbeitgeber, die
@@ -858,23 +864,30 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 8. Lenker über die gemäß §16 Abs.2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
 - 9. die Pflichten betreffend das Fahrtenbuch gemäß §17 Abs.1 und 2 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 815 Euro, im Wiederholungsfall von 145Euro bis 1 815Euro zu bestrafen.
-(4) Arbeitgeber, die
-- 1. Lenker über die gemäß Art.6 Abs.1 bis 3 der Verordnung (EG) Nr.561/2006 zulässige Lenkzeit hinaus einsetzen;
-- 2. Lenkpausen gemäß Art.7 der Verordnung (EG) Nr.561/2006 nicht gewähren;
-- 3. die tägliche Ruhezeit gemäß Art.8 Abs.2, 4 oder 5 oder Art.9 der Verordnung (EG) Nr.561/2006 nicht gewähren;
-- 4. die Pflichten gemäß Art.6 Abs.5 oder Art.12 Satz 2 der Verordnung (EG) Nr.561/2006 verletzen;
-- 5. die Pflichten gemäß Art.10 Abs.2 der Verordnung (EG) Nr.561/2006 verletzen, soweit sie sich auf das Kapitel II dieser Verordnung beziehen;
-- 6. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art.16 Abs.2 und 3 der Verordnung (EG) Nr.561/2006 verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 815 Euro, im Wiederholungsfall von 145Euro bis 1 815Euro zu bestrafen.
-(5) Abweichend von Abs.2 bis 4 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218Euro bis 3 600Euro zu bestrafen, wenn
+(3a)Arbeitgeberinnen und Arbeitgeber, die
+- 1. die Pflichten betreffend das digitale Kontrollgerät gemäß §17a verletzen;
+- 2. die Aufzeichnungs- und Aufbewahrungspflichten gemäß §17b verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 145Euro bis 2180Euro, im Wiederholungsfall von 200Euro bis 3600Euro zu bestrafen.
+(4)Abweichend von Abs.2 und3 sind Arbeitgeberinnen und Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218Euro bis 3600Euro zu bestrafen, wenn
 - 1. die Höchstgrenze der täglichen oder wöchentlichen Arbeitszeit (Abs.2 Z1 oder Abs.3 Z1) um mehr als 20% überschritten wurde, oder
-- 2. die tägliche Ruhezeit (Abs.2 Z3, Abs.3 Z5 oder Abs.4 Z3) weniger als acht Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
-(6) Arbeitgeber, die
-- 1. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck gemäß Anhang I B oder die Fahrerkarte gemäß Art.3 Abs.1, Art.13, Art.14, Art.15 ausgenommen Abs.6 oder Art.16 der Verordnung (EWG) Nr.3821/85 verletzen;
-- 2. die Pflichten gemäß Art.10 Abs.2 der Verordnung (EG) Nr.561/2006 verletzen, soweit sie sich auf die Verordnung (EWG) Nr.3821/85 beziehen;
-- 3. die Pflichten betreffend das digitale Kontrollgerät gemäß §17a verletzen;
-- 4. die Aufzeichnungs- und Aufbewahrungspflichten gemäß §17b verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218Euro bis 2 180 Euro, im Wiederholungsfall von 360Euro bis 3 600Euro zu bestrafen.
+- 2. die tägliche Ruhezeit (Abs.2 Z3 oder Abs.3 Z5) weniger als acht Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
+(5)Arbeitgeberinnen und Arbeitgeber, die
+- 1. Lenker über die gemäß Art.6 Abs.1 bis3 der Verordnung (EG) Nr.561/2006 zulässige Lenkzeit hinaus einsetzen;
+- 2. Lenkpausen gemäß Art.7 der Verordnung (EG) Nr.561/2006 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß Art.8 Abs.2, 4 oder5 oder Art.9 der Verordnung (EG) Nr.561/2006 nicht gewähren;
+- 4. die Pflichten gemäß Art.6 Abs.5 oder Art.12 Satz2 der Verordnung (EG) Nr.561/2006 verletzen;
+- 5. die Pflichten gemäß Art.10 Abs.1 der Verordnung (EG) Nr.561/2006 verletzen;
+- 6. nicht gemäß Art.10 Abs.2 der Verordnung (EG) Nr.561/2006 dafür gesorgt haben, dass die Lenkerinnen und Lenker ihre Verpflichtungen gemäß der Verordnung (EWG) Nr.3821/85 sowie des KapitelsII der Verordnung (EG) Nr.561/2006 einhalten;
+- 7. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art.16 Abs.2 und3 der Verordnung (EG) Nr.561/2006 verletzen;
+- 8. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck gemäß AnhangIB oder die Fahrerkarte gemäß Art.3 Abs.1, Art.13, Art.14, Art.15 ausgenommen Abs.6 oder Art.16 der Verordnung (EWG) Nr.3821/85 verletzen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe gemäß Abs.6 zu bestrafen.
+(6)Sind Übertretungen gemäß Abs.5 nach AnhangIII der Richtlinie2006/22/EG als
+- 1. leichte Übertretungen eingestuft oder in diesem Anhang nicht erwähnt, sind die Arbeitgeberinnen und Arbeitgeber
+  - a) in den Fällen der Z1 bis7 mit einer Geldstrafe von 72Euro bis 1815Euro, im Wiederholungsfall von 145Euro bis 1815Euro,
+  - b) im Fall der Z8 mit einer Geldstrafe von 145Euro bis 2180Euro, im Wiederholungsfall von 200Euro bis 3600Euro;
+- 2. schwerwiegende Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 200Euro bis 2180Euro, im Wiederholungsfall von 250Euro bis 3600Euro;
+- 3. sehr schwerwiegende Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 300Euro bis 2180Euro, im Wiederholungsfall von 350Euro bis 3600Euro,
+zu bestrafen.
 (7) Arbeitgeber, die den Bestimmungen
 - 1. des §18e Abs.2,
 - 2. des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften, oder
@@ -937,17 +950,18 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40101174","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 32","id":"NOR40114809","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Bezugnahme auf Richtlinien**
-§32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
-- 1. Richtlinie 2003/88/EG des Rates vom 4.November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr.L299 vom 18.11.2003S. 9);
-- 2. Richtlinie 97/81/EG des Rates vom 15.Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr.L14 vom 20.01.1998S. 9);
-- 3. Richtlinie 1999/63/EG des Rates vom 21.Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr.L167 vom 02.07.1999S. 33);
-- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13.Dezember 1999 (ABl. Nr.L14 vom 20.01.2000S. 29);
-- 5. Richtlinie 2000/79/EG des Rates vom 27.November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr.L302 vom 01.12.2000S. 57);
-- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11.März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr.L80 vom 23.03.2002S. 35);
-- 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18.Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr.L195 vom 27.07.2005,S. 15).
+§ 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 2003/88/EG des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. Nr. L 299 vom 18.11.2003 S. 9);
+- 2. Richtlinie 97/81/EG des Rates vom 15. Dezember 1997 zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit (ABl. Nr. L 14 vom 20.01.1998 S. 9);
+- 3. Richtlinie 1999/63/EG des Rates vom 21. Juni 1999 zu der vom Verband der Reeder in der Europäischen Gemeinschaft (European Community Shipowners’ Association ECSA) und dem Verband der Verkehrsgewerkschaften in der Europäischen Union (Federation of Transport Workers’ Unions in the European Union FST) getroffenen Vereinbarung über die Regelung der Arbeitszeit von Seeleuten 2000 (ABl. Nr. L 167 vom 02.07.1999 S. 33);
+- 4. Richtlinie 1999/95/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Arbeitszeitregelung für Seeleute an Bord von Schiffen, die Gemeinschaftshäfen anlaufen, vom 13. Dezember 1999 (ABl. Nr. L 14 vom 20.01.2000 S. 29);
+- 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
+- 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
+- 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -961,20 +975,21 @@ S. 415/1944.
 § 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 5 Abs. 2 und 3, § 13b Abs. 2 und 3, § 13c Abs. 3, § 14 Abs. 4, § 14a Abs. 1 und 2, § 15a Abs. 5, § 16 Abs. 3 und 4 sowie § 18 Abs. 5.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40101175","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 32c","id":"NOR40114810","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
 
 **Übergangsbestimmungen**
-§32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art.II Abs.1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr.456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr.3821/85 ausgerüstet sind, ist §28 Abs.1b Z2 bis zum 31.Dezember 1994 nicht anzuwenden.
-(2) Für die am 1.Mai 1997 anhängigen Verwaltungsverfahren der Arbeitsinspektorate und für rechtskräftige Bescheide in Angelegenheiten, die nach den Änderungen durch das Bundesgesetz, BGBl.I Nr.46/1997, nicht mehr der Arbeitsinspektion zugewiesen sind, sowie Bescheide gemäß §17 Abs.4 gilt folgendes:
-- 1. Rechtskräftige Bescheide gemäß §§5 Abs.2, 7 Abs.5, 11 Abs.5, 12 Abs.2, 14 Abs.4 und 16 Abs.5 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl.I Nr.46/1997 bleiben unberührt.
-- 2. Anhängige Verwaltungsverfahren gemäß §7 Abs.5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§5 Abs.2, 8 Abs.4, 11 Abs.5, 12 Abs.2, 14 Abs.4 und 16 Abs.5 sind einzustellen.
-- 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß §17 Abs.4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl.I Nr.46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des §17 Abs.4. Eine Übermittlung an das Arbeitsinspektorat gemäß §17 Abs.4 vierter Satz kann entfallen.
-(3) Die Normen der kollektiven Rechtsgestaltung im Sinne des §12a Abs.5 sind längstens bis zum Ablauf des 31.Dezember 2002 zu erlassen oder anzupassen.
-(4) Sieht ein Kollektivvertrag oder eine Betriebsvereinbarung im Rahmen der Zulassung einer Arbeitszeitverlängerung nach §14 in der Fassung vor In-Kraft-Treten der Änderungen durch das Bundesgesetz BGBl.I Nr.138/2006 eine Regelung vor, die nach In-Kraft-Treten dieser Änderungen nicht mehr zulässig ist, gilt diese Regelung ab diesem Zeitpunkt auf das nach §13b Abs.2 und 3 in der Fassung des Bundesgesetzes BGBl.I Nr.138/2006 höchstzulässige Ausmaß eingeschränkt.
-(5) Bis zum In-Kraft-Treten der Änderungen des §28 Abs.1a durch das Bundesgesetz BGBl.I Nr.138/2006 sind Arbeitgeber und deren Bevollmächtigte nach §28 Abs.1a zu bestrafen, die
-- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß §2 Abs.2, §13b Abs.2 und 3 oder §14 Abs.2 hinaus einsetzen oder die Aufforderung nach §13b Abs.4 unterlassen;
-- 2. Ruhepausen gemäß §13c oder Ruhezeitverlängerungen gemäß §14 Abs.3 nicht gewähren.
-(6) Als kollektivvertragliche Regelungen im Sinne des §18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des §18j entsprechen.
+§ 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
+(2) Für die am 1. Mai 1997 anhängigen Verwaltungsverfahren der Arbeitsinspektorate und für rechtskräftige Bescheide in Angelegenheiten, die nach den Änderungen durch das Bundesgesetz, BGBl. I Nr. 46/1997, nicht mehr der Arbeitsinspektion zugewiesen sind, sowie Bescheide gemäß § 17 Abs. 4 gilt folgendes:
+- 1. Rechtskräftige Bescheide gemäß §§ 5 Abs. 2, 7 Abs. 5, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 bleiben unberührt.
+- 2. Anhängige Verwaltungsverfahren gemäß § 7 Abs. 5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§ 5 Abs. 2, 8 Abs. 4, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 sind einzustellen.
+- 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
+(3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
+(4) Sieht ein Kollektivvertrag oder eine Betriebsvereinbarung im Rahmen der Zulassung einer Arbeitszeitverlängerung nach § 14 in der Fassung vor In-Kraft-Treten der Änderungen durch das Bundesgesetz BGBl. I Nr. 138/2006 eine Regelung vor, die nach In-Kraft-Treten dieser Änderungen nicht mehr zulässig ist, gilt diese Regelung ab diesem Zeitpunkt auf das nach § 13b Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2006 höchstzulässige Ausmaß eingeschränkt.
+(5) Bis zum In-Kraft-Treten der Änderungen des § 28 Abs. 1a durch das Bundesgesetz BGBl. I Nr. 138/2006 sind Arbeitgeber und deren Bevollmächtigte nach § 28 Abs. 1a zu bestrafen, die
+- 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß § 2 Abs. 2, § 13b Abs. 2 und 3 oder § 14 Abs. 2 hinaus einsetzen oder die Aufforderung nach § 13b Abs. 4 unterlassen;
+- 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
+(6) Als kollektivvertragliche Regelungen im Sinne des § 18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des § 18j entsprechen.
+(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40114811","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
