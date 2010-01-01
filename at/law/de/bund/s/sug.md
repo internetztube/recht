@@ -82,7 +82,9 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 <!-- {"label":"§ 8","id":"NOR40114694","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Verfahren**
-§ 8. Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau. Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
+§ 8. (1) Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau.
+(2) Die Versicherungsanstalt für Eisenbahnen und Bergbau hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
+(3) Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40059393","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
