@@ -75,11 +75,11 @@ language_status: "official"
 (3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40027523","since":"2002-01-01","amended_by":"BGBl. I Nr. 22/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40108482","since":"2010-01-01","amended_by":"BGBl. I Nr. 72/2009"} -->
 
 **Bundesminister für Inneres**
-§ 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, bilden die Generaldirektion für die öffentliche Sicherheit. Die Einrichtung und Regelung der Organisation des Bundeskriminalamtes als Organisationseinheit der Generaldirektion für die öffentliche Sicherheit erfolgt durch besonderes Bundesgesetz.
-(2) Die der Generaldirektion für die öffentliche Sicherheit beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes versehen für den Bundesminister für Inneres Exekutivdienst.
+§ 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, bilden die Generaldirektion für die öffentliche Sicherheit. Die Einrichtung und Regelung der Organisation des Bundeskriminalamtes als Organisationseinheit der Generaldirektion für die öffentliche Sicherheit sowie des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung erfolgt durch besonderes Bundesgesetz.
+(2) Die dem Bundesminister für Inneres beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes versehen für den Bundesminister für Inneres Exekutivdienst.
 (3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung krimineller Verbindungen oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
 
 ## § 7
@@ -760,7 +760,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 § 53b. Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40071705","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
+<!-- {"label":"§ 54","id":"NOR40113670","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
 
 **Besondere Bestimmungen für die Ermittlung**
 §54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
@@ -905,7 +905,7 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 10. Abschnitt des Strafgesetzbuches sind auf jenen Personenkreis einzuschränken, der mit der Bearbeitung dieser strafbaren Handlungen befasst ist. Die Daten sind nach 18 Monaten zu löschen.
 
 ## § 58b
-<!-- {"label":"§ 58b","id":"NOR40095993","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 58b","id":"NOR40113672","since":"2010-01-01","amended_by":"BGBl. I Nr. 131/2009"} -->
 
 **Vollzugsverwaltung**
 §58b. (1) Die Sicherheitsbehörden sind ermächtigt, sich für die Administration des Vollzugs und die Evidenthaltung der in Hafträumen der Bundespolizeidirektionen oder Bezirksverwaltungsbehörden angehaltenen Menschen der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen die zuständigen Stellen auch Daten über angehaltene Menschen in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem automationsunterstützt verwenden, soweit sie sich auf strafbare Handlungen dieser Menschen oder auch für den Vollzug relevante Lebensumstände einschließlich ihres Gesundheitszustandes und ihrer ethnischen oder religiösen Zugehörigkeit beziehen.
@@ -1275,7 +1275,7 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 (3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## § 91c
-<!-- {"label":"§ 91c","id":"NOR40093249","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 91c","id":"NOR40113673","since":"2010-01-01","amended_by":"BGBl. I Nr. 131/2009"} -->
 
 **Befassung des Rechtsschutzbeauftragten**
 §91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§54 Abs.3), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§54 Abs.4), durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§53 Abs.5) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Für derartige Maßnahmen im Rahmen der erweiterten Gefahrenerforschung gilt Abs.3. Darüber hinaus ist der Rechtsschutzbeauftragte über Auskunftsverlangen (§53 Abs.3a Z2 und 3, Abs.3a zweiter Satz und 3b) sowie über den Einsatz von Kennzeichenerkennungsgeräten (§54 Abs.4b) zu informieren.
