@@ -99,7 +99,7 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 (6) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 9.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017143","since":"2001-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR40113807","since":"2010-01-01","amended_by":"BGBl. I Nr. 134/2009"} -->
 
 **Aufsicht**
 § 6. (1) Unbeschadet der Rechte der Generalversammlung gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH, soweit es sich um fachliche Angelegenheiten im Rundfunkbereich handelt, dem Bundeskanzler und soweit es sich um fachliche Angelegenheiten im Telekommunikationsbereich handelt dem Bundesminister für Verkehr, Innovation und Technologie. Das jeweilige oberste Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen in schriftlicher Form erteilen.
@@ -191,10 +191,10 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 § 9e. In den Richtlinien können für die einzelnen Verwendungszwecke besondere Voraussetzungen wie insbesondere bestimmte Nachweise über das Vorliegen besonderer Erfahrungen, Befugnisse oder Fähigkeiten für die Gewährung von Mitteln oder ein Mindestmaß für den Eigenanteil festgelegt werden.
 
 ## § 9f
-<!-- {"label":"§ 9f","id":"NOR40042843","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 9f","id":"NOR40105929","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Fernsehfilmförderungsfonds, Ziele, Aufbringung der Mittel**
-§ 9f. (1) Zur Unterstützung der Produktion von Fernsehfilmen, -serien und -dokumentationen sind der RTR-GmbH jährlich 7,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen.
+§ 9f. (1) Zur Unterstützung der Produktion von Fernsehfilmen, -serien und -dokumentationen sind der RTR-GmbH jährlich 13,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen.
 (2) Die Mittel gemäß Abs. 1 sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fernsehfilmförderungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk für die Förderung der Herstellung von Fernsehproduktionen nach Maßgabe der folgenden Bestimmungen zu verwenden.
 (3) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen der Abs. 1 und 2 und der §§ 9g sowie 9h in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den für die Zwecke der Fernsehproduktion zur Verfügung stehenden Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte nach den §§ 9f bis 9h zu bestreiten.
 
@@ -333,7 +333,7 @@ ist nicht zulässig.
 (14) Für die in der KommAustria tätigen Bediensteten hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche der Veranstaltung von Rundfunk zu berücksichtigen. Für die in der KommAustria tätigen Beamten ist dem Bund außerdem ein Beitrag zur Deckung des Pensionsaufwandes in Höhe von 31,8 vH des Aufwandes an Aktivbezügen zu leisten. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten gemäß § 22 des Gehaltsgesetzes 1956 ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Ausmaß. Die Bestimmungen der vorstehenden Sätze dieses Absatzes gelten nicht für die in Angelegenheiten der Vollziehung des PresseFG 2004, des Abschnittes II des PubFG 1984 und des VerwGesG 2005 tätigen Bediensteten der KommAustria.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40073976","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40113808","since":"2010-01-01","amended_by":"BGBl. I Nr. 134/2009"} -->
 
 **2. Abschnitt**
 **Bundeskommunikationssenat**
