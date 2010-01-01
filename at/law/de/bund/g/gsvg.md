@@ -462,24 +462,24 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf einen Sanierungsgewinn oder auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und bezüglich der Berücksichtigung von Veräußerungsgewinnen überdies nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn oder Sanierungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 in der Krankenversicherung mindestens 637,99 € und in der Pensionsversicherung mindestens 1 240,49 €. In der Krankenversicherung tritt in den ersten beiden Kalenderjahren einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3, sofern innerhalb der letzten 120 Kalendermonate vor Beginn dieser Pflichtversicherung keine solche in der Pensions- und/oder Krankenversicherung nach diesem Bundesgesetz bestanden hat, an die Stelle des Betrages von 637,99 € der in Z 2 lit. a genannte Betrag (Neuzugangsgrundlage in der Krankenversicherung). In der Pensionsversicherung tritt im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 und den darauf folgenden zwei Kalenderjahren an die Stelle des Betrages von 1 240,49 € der in Z 2 lit. a genannte Betrag. In der Krankenversicherung tritt im dritten Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 an die Stelle des Betrages von 637,99 € der in Z 2 lit. a genannte Betrag.
+- 1. für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 in der Krankenversicherung mindestens 653,30 € und in der Pensionsversicherung mindestens 1 270,26 €. In der Krankenversicherung tritt in den ersten beiden Kalenderjahren einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3, sofern innerhalb der letzten 120 Kalendermonate vor Beginn dieser Pflichtversicherung keine solche in der Pensions- und/oder Krankenversicherung nach diesem Bundesgesetz bestanden hat, an die Stelle des Betrages von 653,30 € der in Z 2 lit. a genannte Betrag (Neuzugangsgrundlage in der Krankenversicherung). In der Pensionsversicherung tritt im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 und den darauf folgenden zwei Kalenderjahren an die Stelle des Betrages von 1 270,26 € der in Z 2 lit. a genannte Betrag. In der Krankenversicherung tritt im dritten Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 an die Stelle des Betrages von 653,30 € der in Z 2 lit. a genannte Betrag.
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
   - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 537,78 €;
-  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 357,74 €;
+  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 366,33 €;
 - 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 537,78 €.
 Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (4a) Abweichend von Abs. 4 gelten für die Pflichtversicherten nach § 2 Abs. 1 Z 1 bis 3 ab 1. Jänner 2006 in der Pensionsversicherung folgende Beträge:
-- – ab 1. Jänner 2006 mindestens 1 152,20 €,
-- – ab 1. Jänner 2007 mindestens 1 063,94 €,
-- – ab 1. Jänner 2008 mindestens 975,67 €,
-- – ab 1. Jänner 2009 mindestens 887,38 €,
-- – ab 1. Jänner 2010 mindestens 799,12 €,
-- – ab 1. Jänner 2011 mindestens 710,85 €,
-- – ab 1. Jänner 2012 mindestens 622,59 €,
-- – ab 1. Jänner 2013 mindestens 534,31 €,
-- – ab 1. Jänner 2014 mindestens 446,04 €,
-- – ab 1. Jänner 2015 mindestens 357,74 €.
-An die Stelle dieser Beträge treten ab 1. Jänner 2006 die mit den für die Jahre 2005 und 2006 geltenden Aufwertungszahlen (§ 51) vervielfachten Beträge und ab 1. Jänner 2007 sowie ab 1. Jänner eines jeden späteren Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl vervielfachten Beträge. Für Pflichtversicherte nach § 2 Abs. 1 Z 4, die ausschließlich eine betriebliche Tätigkeit aus üben, gelten ab 1. Jänner 2013 in der Pensionsversicherung abweichend von Abs. 4 Z 2 lit. a die für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 geltenden Beträge.
+- – ab 1. Jänner 2006 mindestens 1 179,85 €,
+- – ab 1. Jänner 2007 mindestens 1 089,47 €,
+- – ab 1. Jänner 2008 mindestens 999,09 €,
+- – ab 1. Jänner 2009 mindestens 908,68 €,
+- – ab 1. Jänner 2010 mindestens 818,30 €,
+- – ab 1. Jänner 2011 mindestens 727,91 €,
+- – ab 1. Jänner 2012 mindestens 637,53 €,
+- – ab 1. Jänner 2013 mindestens 547,13 €,
+- – ab 1. Jänner 2014 mindestens 456,74 €,
+- – ab 1. Jänner 2015 mindestens 366,33 €.
+An die Stelle dieser Beträge treten ab 1. Jänner 2006 die mit den für die Jahre 2005 und 2006 geltenden Aufwertungszahlen (§ 51) vervielfachten Beträge und ab 1. Jänner 2007 sowie ab 1. Jänner eines jeden späteren Jahres – mit Ausnahme der Beträge vorangegangener Jahre – die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl vervielfachten Beträge. Für Pflichtversicherte nach § 2 Abs. 1 Z 4, die ausschließlich eine betriebliche Tätigkeit aus üben, gelten ab 1. Jänner 2013 in der Pensionsversicherung abweichend von Abs. 4 Z 2 lit. a die für Pflichtversicherte nach § 2 Abs. 1 Z 1 bis 3 geltenden Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
 (6) Die endgültige Beitragsgrundlage tritt an die Stelle der vorläufigen Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen.
 (6a) Auf Antrag sind die Beitragsgrundlagen in der Pensionsversicherung im Kalenderjahr des erstmaligen Eintrittes einer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 4 und den darauf folgenden zwei Kalenderjahren auf die für diese Kalenderjahre geltenden Höchstbeitragsgrundlagen zu erhöhen (Höchstbeitragsgrundlagen aus Anlass von Betriebsgründungsinvestitionen). Ein solcher Antrag ist vom/von der Versicherten bzw. Hinterbliebenen spätestens gleichzeitig mit dem Pensionsantrag bzw. innerhalb einer vom Versicherungsträger eingeräumten längeren Frist zu stellen, wobei eine der zeitlichen Lagerung der Beitragszahlung entsprechende Aufwertung (§ 108c ASVG) zu erfolgen hat.
@@ -1690,7 +1690,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 - 1. aus dem Versicherungsfall des Alters die Alterspension;
 - 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§132);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenpensionen (§135),
+  - a) die Hinterbliebenenpensionen (§§135, 137),
   - b) die Abfindung (§148a).
 (2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§158); er kann Maßnahmen der Gesundheitsvorsorge (§169) treffen.
 
@@ -2164,7 +2164,7 @@ wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner
 <!-- {"label":"§ 135","id":"NOR40120896","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Hinterbliebenenpensionen**
-§ 135. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 120) und die besonderen Voraussetzungen gemäß den §§ 136 und 138 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
+§ 135. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen, Pensionen für hinterbliebene eingetragene PartnerInnen und Waisenpensionen gewährt, wenn die Wartezeit (§ 120) und die besonderen Voraussetzungen gemäß den §§ 136 und 138 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR12116059","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -3292,7 +3292,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 
 **Mitwirkung der Abgabenbehörden des Bundes**
 § 229a. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger auf dessen Ersuchen im Einzelfall nach Maßgabe des Abs. 3 folgende, zur Bemessung der Beiträge nach diesem Bundesgesetz erforderlichen Daten zu übermitteln:
-- 1. Vorname, Familienname, Anschrift, Beitragsnummer, Steuernummer, Versicherungsnummer und Geburtsdatum des Versicherten;
+- 1. Vorname, Familien- oder Nachname, Anschrift, Beitragsnummer, Steuernummer, Versicherungsnummer und Geburtsdatum des Versicherten;
 - 2. Einkünfte aus Land- und Forstwirtschaft;
 - 3. Einkünfte aus selbständiger Arbeit;
 - 4. Einkünfte aus Gewerbebetrieb;
@@ -3310,7 +3310,7 @@ Als Einkünfte nach den Z 2 bis 4 gelten auch ausländische Einkünfte, die im I
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich land(forst)wirtschaftlicher Daten**
 § 229b. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
 - 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
-- 2. Name (Familienname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 2. Name (Familien- oder Nachname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
 - 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten,
@@ -3323,7 +3323,7 @@ Als Einkünfte nach den Z 2 bis 4 gelten auch ausländische Einkünfte, die im I
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 229c. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
-Name (Familienname und Vorname), Versicherungsnummer und Anschrift
+Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 - 1. der Person, für die Anspruch auf Familienbeihilfe nach § 2 Abs. 1 lit. b, c und f sowie nach § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967 besteht, und
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
@@ -3332,13 +3332,13 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 ## § 229d
 <!-- {"label":"§ 229d","id":"NOR40120903","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
-**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
-§229d. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs.3 dem Versicherungsträger auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
-- 1. die Bruttobezüge (§25 EStG1988) und die sonstigen Bezüge (§67 Abs.1 bis 8 EStG1988) der Witwe (des Witwers) in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
-- 2. die Bruttobezüge (§25 EStG1988) und die sonstigen Bezüge (§67 Abs.1 bis 8 EStG1988) des (der) Verstorbenen in den letzten vier Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
-(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension nach diesem Bundesgesetz verwendet werden.
+**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension und der Pension nach § 137**
+§ 229d. (1) Die Abgabenbehörden des Bundes haben nach Maßgabe des Abs. 3 dem Versicherungsträger auf Anfrage folgende Daten getrennt nach Dienstgebern zu übermitteln:
+- 1. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) der Witwe (des Witwers) oder des/der hinterbliebenen eingetragenen Partners/Partnerin in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten;
+- 2. die Bruttobezüge (§ 25 EStG 1988) und die sonstigen Bezüge (§ 67 Abs. 1 bis 8 EStG 1988) des (der) Verstorbenen in den letzten vier Kalenderjahren vor dem Zeitpunkt seines (ihres) Todes.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges einer Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-(4) Jene Stellen, die zur Durchführung der im §145 Abs.5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des §183.
+(4) Jene Stellen, die zur Durchführung der im § 145 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen als Versicherungsträger im Sinne des § 183.
 
 ## § 229e
 <!-- {"label":"§ 229e","id":"NOR12117784","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
