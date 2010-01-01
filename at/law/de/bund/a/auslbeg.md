@@ -38,7 +38,7 @@ language_status: "official"
 (5) Die Bundesregierung kann auf Vorschlag des Bundesministers für Wirtschaft und Arbeit durch Vereinbarungen mit Nachbarstaaten auf der Grundlage dieses Bundesgesetzes und auf Basis der Gegenseitigkeit Kontingente für die Beschäftigung von Schlüsselkräften (§ 2 Abs. 5) und Pendlern (§ 2 Abs. 8) festlegen. Sie hat dabei die Lage und Entwicklung des Arbeitsmarktes zu berücksichtigen und die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören. Die Bundesländer können Vorschläge zum Abschluss solcher Vereinbarungen erstatten. Die in der Niederlassungsverordnung (§ 13 NAG) festgelegte Anzahl von Quotenplätzen wird durch derartige Vereinbarungen nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40091875","since":"2008-01-01","amended_by":"BGBl. I Nr. 78/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40112814","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begriffsbestimmungen**
 §2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -105,49 +105,49 @@ beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Aus
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40091876","since":"2008-01-01","amended_by":"BGBl. I Nr. 78/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40112249","since":"2010-01-01","amended_by":"BGBl. I Nr. 120/2009"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
 **Voraussetzungen**
-§4. (1) Die Beschäftigungsbewilligung ist, soweit im folgenden nicht anderes bestimmt ist, zu erteilen, wenn die Lage und Entwicklung des Arbeitsmarktes die Beschäftigung zuläßt und wichtige öffentliche oder gesamtwirtschaftliche Interessen nicht entgegenstehen.
+§ 4. (1) Die Beschäftigungsbewilligung ist, soweit im folgenden nicht anderes bestimmt ist, zu erteilen, wenn die Lage und Entwicklung des Arbeitsmarktes die Beschäftigung zuläßt und wichtige öffentliche oder gesamtwirtschaftliche Interessen nicht entgegenstehen.
 (2) Die Beschäftigungsbewilligung für einen Lehrling ist zu erteilen, wenn die Lage auf dem Lehrstellenmarkt dies zuläßt und wichtige Gründe bezüglich der Lage und Entwicklung des übrigen Arbeitsmarktes nicht entgegenstehen.
 (3) Die Beschäftigungsbewilligung darf weiters nur erteilt werden, wenn
-- 1. der Arbeitgeber den Ausländer auf einem Arbeitsplatz seines Betriebes beschäftigen wird, wobei eine Zurverfügungstellung des Ausländers an Dritte unbeschadet des §6 Abs.2 nicht als Beschäftigung im eigenen Betrieb gilt;
-- 2. (Anm.: aufgehoben durch BGBl.I Nr.78/1997)
-- 3. (Anm.: aufgehoben durch BGBl.I Nr.78/1997)
+- 1. der Arbeitgeber den Ausländer auf einem Arbeitsplatz seines Betriebes beschäftigen wird, wobei eine Zurverfügungstellung des Ausländers an Dritte unbeschadet des § 6 Abs. 2 nicht als Beschäftigung im eigenen Betrieb gilt;
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
 - 4. die Gewähr gegeben erscheint, daß der Arbeitgeber die Lohn- und Arbeitsbedingungen einschließlich der sozialversicherungsrechtlichen Vorschriften einhält;
-- 5. (Anm.: aufgehoben durch BGBl.I Nr.78/1997)
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
 - 6. die Erklärung über die Verständigung des Betriebsrates oder der Personalvertretung von der beabsichtigten Einstellung des Ausländers vorliegt;
-- 7. der Ausländer über ein Aufenthaltsrecht nach dem NAG oder dem Fremdenpolizeigesetz2005 (FPG), BGBl.I Nr.100, verfügt, das die Ausübung einer Beschäftigung nicht ausschließt, oder einen Asylantrag eingebracht hat, über den seit drei Monaten nicht rechtskräftig abgesprochen wurde, und das Verfahren nicht eingestellt wurde (§24 AsylG2005) oder auf Grund einer Verordnung gemäß §76 NAG zum Aufenthalt im Bundesgebiet berechtigt ist oder Sichtvermerks- und Niederlassungsfreiheit genießt;
-- 8. bei grenzüberschreitend überlassenen Arbeitskräften die Bewilligung zur grenzüberschreitenden Überlassung gemäß §16 Abs.4 des Arbeitskräfteüberlassungsgesetzes vorliegt;
-- 9. die Vereinbarung über die beabsichtigte Beschäftigung (§2 Abs.2) nicht auf Grund einer gemäß dem Arbeitsmarktförderungsgesetz, BGBl. Nr.31/1969, unerlaubten Arbeitsvermittlung zustande gekommen ist und der Arbeitgeber dies wußte oder hätte wissen müssen;
+- 7. der Ausländer über ein Aufenthaltsrecht nach dem NAG oder dem Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100, verfügt, das die Ausübung einer Beschäftigung nicht ausschließt, oder seit drei Monaten zum Asylverfahren zugelassen ist und über einen faktischen Abschiebeschutz oder ein Aufenthaltsrecht nach §§ 12 oder 13 AsylG 2005 verfügt oder gemäß § 46a FPG geduldet ist und zuletzt gemäß § 1 Abs. 2 lit. a vom Anwendungsbereich dieses Bundesgesetzes ausgenommen war oder auf Grund einer Verordnung gemäß § 76 NAG zum Aufenthalt im Bundesgebiet berechtigt ist oder Sichtvermerks- und Niederlassungsfreiheit genießt;
+- 8. bei grenzüberschreitend überlassenen Arbeitskräften die Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes vorliegt;
+- 9. die Vereinbarung über die beabsichtigte Beschäftigung (§ 2 Abs. 2) nicht auf Grund einer gemäß dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, unerlaubten Arbeitsvermittlung zustande gekommen ist und der Arbeitgeber dies wußte oder hätte wissen müssen;
 - 10. keine wichtigen Gründe in der Person des Ausländers vorliegen, wie wiederholte Verstöße infolge Ausübung einer Beschäftigung ohne Beschäftigungsbewilligung während der letzten zwölf Monate;
 - 11. die Beschäftigung, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nicht bereits begonnen hat;
 - 12. der Arbeitgeber während der letzten zwölf Monate vor der Antragseinbringung nicht trotz Ablehnung eines Antrages oder ohne einen Antrag auf Beschäftigungsbewilligung eingebracht zu haben, wiederholt Ausländer beschäftigt hat;
-- 13. (Anm.: aufgehoben durch BGBl.I Nr.126/2002)
-- 14. (Anm.: aufgehoben durch BGBl.I Nr.78/1997)
-- 15. (Anm.: aufgehoben durch BGBl.I Nr.78/2007)
+- 13. (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
+- 14. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
+- 15. (Anm.: aufgehoben durch BGBl. I Nr. 78/2007)
 - 16. der Arbeitgeber nicht hinsichtlich dieses oder eines vergleichbaren Arbeitsplatzes innerhalb von sechs Monaten vor oder im Zuge der Antragstellung
   - a) die Kündigung des Arbeitsverhältnisses eines Arbeitnehmers, der das 50. Lebensjahr vollendet hat, ausgesprochen hat oder
   - b) die Einstellung eines für den konkreten Arbeitsplatz geeigneten Arbeitnehmers, der das 50. Lebensjahr vollendet hat, abgelehnt hat,
 es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ablehnung der Einstellung nicht aufgrund des Alters des Arbeitnehmers erfolgt ist.
-(4) (Anm.: aufgehoben durch BGBl.I Nr.78/1997)
-(5) (Anm.: aufgehoben durch BGBl.I Nr.126/2002)
-(6) Nach Überschreitung festgelegter Landeshöchstzahlen gemäß §13 dürfen weitere Beschäftigungsbewilligungen nur dann erteilt werden, wenn die Voraussetzungen der Abs.1 bis 3 vorliegen und
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 126/2002)
+(6) Nach Überschreitung festgelegter Landeshöchstzahlen gemäß § 13 dürfen weitere Beschäftigungsbewilligungen nur dann erteilt werden, wenn die Voraussetzungen der Abs. 1 bis 3 vorliegen und
 - 1. der Regionalbeirat die Erteilung der Beschäftigungsbewilligung einhellig befürwortet oder
 - 2. die Beschäftigung des Ausländers im Hinblick auf seine fortgeschrittene Integration geboten erscheint oder
-- 3. die Beschäftigung im Rahmen eines Kontingents gemäß §5 ausgeübt werden soll oder
-- 4. der Ausländer die Voraussetzungen des §2 Abs.5 erfüllt oder
+- 3. die Beschäftigung im Rahmen eines Kontingents gemäß § 5 ausgeübt werden soll oder
+- 4. der Ausländer die Voraussetzungen des § 2 Abs. 5 erfüllt oder
 - 4a. der Ausländer Ehegatte oder unverheiratetes minderjähriges Kind (einschließlich Stief- und Adoptivkind) eines auf Dauer rechtmäßig niedergelassenen und beschäftigten Ausländers ist oder
 - 5. die Beschäftigung auf Grund einer zwischenstaatlichen Vereinbarung ausgeübt werden soll oder
-- 6. der Ausländer einer Personengruppe angehört, die auch nach Überziehung der Bundeshöchstzahl zu einer Beschäftigung zugelassen werden darf (§12a Abs.2).
-(7) Sofern der Bundesminister für Wirtschaft und Arbeit keine Verordnung zur Überziehung der Bundeshöchstzahl erlassen hat (§12a Abs.2), dürfen nach Überziehung der Bundeshöchstzahl weitere Beschäftigungsbewilligungen nur mehr für Ausländer erteilt werden, die Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz1977 (AlVG), BGBl. Nr.609, haben oder auf Grund eines Bundesgesetzes, allgemein anerkannter Regeln des Völkerrechts oder sonstiger zwischenstaatlicher Vereinbarungen zu einer Beschäftigung in Österreich zuzulassen sind.
-(8) Die Arbeitsmarktprüfung gemäß Abs.1 und 2 entfällt
-- 1. bei Ausländern gemäß Abs.6 Z4a, sofern sie bereits zwölf Monate rechtmäßig im Bundesgebiet niedergelassen sind, und
-- 2. bei niedergelassenen Ehegatten und Kindern von Schlüsselkräften, sofern die Schlüsselkraft eine Tätigkeit gemäß §1 Abs.2 lit.i ausübt.
-(9) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß §16 Abs.4 des Arbeitskräfteüberlassungsgesetzes entfallen die Prüfung der Voraussetzungen nach Abs.1 und 6 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums.
-(10) Abs.3 Z4 ist hinsichtlich einer Beschäftigung im Sinne des §2 Abs.4 als erfüllt anzusehen, wenn die Beschäftigung keine Gefährdung der Lohn- und Arbeitsbedingungen der inländischen Arbeitnehmer mit sich bringt. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
+- 6. der Ausländer einer Personengruppe angehört, die auch nach Überziehung der Bundeshöchstzahl zu einer Beschäftigung zugelassen werden darf (§ 12a Abs. 2).
+(7) Sofern der Bundesminister für Wirtschaft und Arbeit keine Verordnung zur Überziehung der Bundeshöchstzahl erlassen hat (§ 12a Abs. 2), dürfen nach Überziehung der Bundeshöchstzahl weitere Beschäftigungsbewilligungen nur mehr für Ausländer erteilt werden, die Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, haben oder auf Grund eines Bundesgesetzes, allgemein anerkannter Regeln des Völkerrechts oder sonstiger zwischenstaatlicher Vereinbarungen zu einer Beschäftigung in Österreich zuzulassen sind.
+(8) Die Arbeitsmarktprüfung gemäß Abs. 1 und 2 entfällt
+- 1. bei Ausländern gemäß Abs. 6 Z 4a, sofern sie bereits zwölf Monate rechtmäßig im Bundesgebiet niedergelassen sind, und
+- 2. bei niedergelassenen Ehegatten und Kindern von Schlüsselkräften, sofern die Schlüsselkraft eine Tätigkeit gemäß § 1 Abs. 2 lit. i ausübt.
+(9) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes entfallen die Prüfung der Voraussetzungen nach Abs. 1 und 6 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums.
+(10) Abs. 3 Z 4 ist hinsichtlich einer Beschäftigung im Sinne des § 2 Abs. 4 als erfüllt anzusehen, wenn die Beschäftigung keine Gefährdung der Lohn- und Arbeitsbedingungen der inländischen Arbeitnehmer mit sich bringt. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 (11) Der Bundesminister für Arbeit und Soziales kann durch Verordnung für bestimmte Regionen oder fachliche Bereiche, in denen sich der Teilarbeitsmarkt abweichend vom gesamten Arbeitsmarkt entwickelt, festlegen, daß Beschäftigungsbewilligungen für Ausländer nur für jenen fachlichen Bereich erteilt werden dürfen, für welchen die letzte Beschäftigungsbewilligung erteilt wurde. Dabei kann der über eine Niederlassungsbewilligung für jeglichen Aufenthaltszweck verfügende Personenkreis ausgenommen werden für den Fall, daß die Beschäftigung vom Arbeitsmarktservice vermittelt wird.
 
 ## § 4a
