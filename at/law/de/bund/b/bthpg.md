@@ -13,7 +13,7 @@ language_status: "official"
 # Bundestheaterpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40031415","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40115932","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **ABSCHNITT I.**
 **Allgemeine Bestimmungen.**
@@ -48,7 +48,7 @@ language_status: "official"
   - cc) mit einem sonstigen Bühnendienstvertrag verpflichtetes Mitglied das 50. Lebensjahr oder als
   - dd) Angehöriger des technischen Personals das 38. Lebensjahr vollendet oder überschritten haben;
 - o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen werden, wenn diese wegen Karenzurlaubes, Karenz, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 127/1999)
+(4) Als Angehörige, Hinterbliebene, frühere Ehegattinnen und frühere Ehegatten und überlebende Ehegattinnen und überlebende Ehegatten sowie frühere eingetragene Partnerinnen oder frühere eingetragene Partner und überlebende eingetragene Partnerinnen oder überlebende eingetragene Partner gelten Angehörige, Hinterbliebene, frühere Ehegattinnen und frühere Ehegatten und überlebende Ehegattinnen und überlebende Ehegatten sowie frühere eingetragene Partnerinnen oder frühere eingetragene Partner und überlebende eingetragene Partnerinnen oder überlebende eingetragene Partner im Sinne des Pensionsgesetzes 1965, BGBl. Nr. 340.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40058653","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
@@ -60,6 +60,12 @@ language_status: "official"
 - 2. die Höhe des Erwerbseinkommens im Sinne des § 1 Z 4 des Teilpensionsgesetzes, BGBl. I Nr. 138/1997.
 (3) Die Übermittlung von Daten nach Abs. 1 hat nach Möglichkeit automatisationsunterstützt zu erfolgen.
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
+
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40115933","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Eingetragene Partnerschaften**
+§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Bundestheaterbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 6a Abs. 6, § 17a und § 18d.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40043463","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
