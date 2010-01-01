@@ -149,12 +149,12 @@ language_status: "official"
 (2) Die Stifter können weitere Organe zur Wahrung des Stiftungszwecks vorsehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40070517","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40108893","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Stiftungsvorstand**
 § 15. (1) Der Stiftungsvorstand muss aus wenigstens drei Mitgliedern bestehen; zwei Mitglieder müssen ihren gewöhnlichen Aufenthalt in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, haben.
 (2) Ein Begünstigter, dessen Ehegatte sowie Personen, die mit dem Begünstigten in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, sowie juristische Personen können nicht Mitglieder des Stiftungsvorstands sein.
-(3) Ist ein Begünstigter eine juristische Person, an der eine natürliche Person im Sinn des § 244 Abs. 2 UGB beteiligt ist, so können diese natürliche Person, deren Ehegatte sowie Personen, die mit der natürlichen Person in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, nicht Mitglieder des Stiftungsvorstands sein.
+(3) Ist ein Begünstigter eine juristische Person, an der eine natürliche Person im Sinn des § 244 Abs. 2 UGB beteiligt ist, so können diese natürliche Person, deren Ehegatte, deren Lebensgefährte sowie Personen, die mit der natürlichen Person in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, nicht Mitglieder des Stiftungsvorstandes sein.
 (4) Der erste Stiftungsvorstand wird vom Stifter oder vom Stiftungskurator (§ 8 Abs. 3 Z 1) bestellt.
 (5) Die jeweiligen Mitglieder des Stiftungsvorstands und ihre Vertretungsbefugnis sowie das Erlöschen oder eine Änderung ihrer Vertretungsbefugnis sind ohne Verzug zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in öffentlich beglaubigter Form beizufügen. Zugleich haben die Mitglieder des Stiftungsvorstands ihre öffentlich beglaubigte Musterzeichnung vorzulegen.
 
@@ -417,3 +417,18 @@ Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen w
 (1) Dieses Bundesgesetz tritt mit 1. September 1993 in Kraft, Art. V Z 10 jedoch bereits mit 1. Juli.
 (1a) § 1 Abs. 2 Z 3 und § 15 Abs. 3 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 (2) Mit der Vollziehung der Art. V bis VIII dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des Art. IX der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. IV der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. I § 38 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. I § 22 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. X die jeweils betroffenen Bundesminister und im übrigen der Bundesminister für Justiz betraut.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109641","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 15, BGBl. Nr. 694/1993)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109642","since":"2010-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 75/2009, zu § 15, BGBl. Nr. 694/1993)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
