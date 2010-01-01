@@ -1016,7 +1016,7 @@ Liquidation der Gesellschaft.
 (3) Die Vorschriften der Konkursordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40078388","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 189","id":"NOR40114059","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Drittes Buch**
 **Rechnungslegung**
@@ -1025,15 +1025,15 @@ Liquidation der Gesellschaft.
 **Erster Titel**
 **Buchführung, Inventarerrichtung**
 **Anwendungsbereich**
-§189. (1) Soweit in der Folge nichts anderes bestimmt wird, ist das Dritte Buch anzuwenden auf:
+§ 189. (1) Soweit in der Folge nichts anderes bestimmt wird, ist das Dritte Buch anzuwenden auf:
 - 1. Kapitalgesellschaften und unternehmerisch tätige Personengesellschaften, bei denen kein unbeschränkt haftender Gesellschafter eine natürliche Person ist,
-- 2. alle anderen mit Ausnahme der in Abs.4 genannten Unternehmer, die hinsichtlich der einzelnen einheitlichen Betriebe jeweils mehr als 400.000Euro Umsatzerlöse im Geschäftsjahr erzielen.
-(2) Die Rechtsfolgen des Schwellenwertes (Abs.1 Z2) treten ein:
+- 2. alle anderen mit Ausnahme der in Abs. 4 genannten Unternehmer, die hinsichtlich der einzelnen einheitlichen Betriebe jeweils mehr als 700 000 Euro Umsatzerlöse im Geschäftsjahr erzielen.
+(2) Die Rechtsfolgen des Schwellenwertes (Abs. 1 Z 2) treten ein:
 - 1. ab dem zweitfolgenden Geschäftsjahr, wenn der Schwellenwert in zwei aufeinanderfolgenden Geschäftsjahren überschritten wird;
 sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgenden Geschäftsjahren nicht mehr überschritten wird;
-- 2. jedoch schon ab dem folgenden Geschäftsjahr, wenn der Schwellenwert um mindestens die Hälfte überschritten wird oder wenn bei Gesamt- oder bei Einzelrechtsnachfolge in den Betrieb oder Teilbetrieb eines Unternehmens der Rechtsvorgänger zur Rechnungslegung verpflichtet war, es sei denn, dass der Schwellenwert für den übernommenen Betrieb oder Teilbetrieb in den letzten zwei aufeinanderfolgenden Geschäftsjahren nicht erreicht wurde; sie entfallen ab dem folgenden Geschäftsjahr, wenn er bei Aufgabe eines Teilbetriebs um mindestens die Hälfte unterschritten wird.
+- 2. jedoch schon ab dem folgenden Geschäftsjahr, wenn der Schwellenwert um mindestens 300 000 Euro überschritten wird oder wenn bei Gesamt- oder bei Einzelrechtsnachfolge in den Betrieb oder Teilbetrieb eines Unternehmens der Rechtsvorgänger zur Rechnungslegung verpflichtet war, es sei denn, dass der Schwellenwert für den übernommenen Betrieb oder Teilbetrieb in den letzten zwei aufeinanderfolgenden Geschäftsjahren nicht erreicht wurde; sie entfallen ab dem folgenden Geschäftsjahr, wenn er bei Aufgabe eines Teilbetriebs um mindestens die Hälfte unterschritten wird.
 (3) Rechnungslegungsrechtliche Sonderbestimmungen gehen der Anwendung dieses Gesetzes vor.
-(4) Das Dritte Buch ist nicht anzuwenden auf Angehörige der freien Berufe, Land- und Forstwirte sowie Unternehmer, deren Einkünfte im Sinne des §2 Abs.4 Z2 EStG1988 im Überschuss der Einnahmen über die Werbungskosten liegen, auch wenn ihre Tätigkeit im Rahmen einer eingetragenen Personengesellschaft ausgeübt wird, es sei denn, dass es sich um eine Personengesellschaft im Sinn des Abs.1 Z1 handelt.
+(4) Das Dritte Buch ist nicht anzuwenden auf Angehörige der freien Berufe, Land- und Forstwirte sowie Unternehmer, deren Einkünfte im Sinne des § 2 Abs. 4 Z 2 EStG 1988 im Überschuss der Einnahmen über die Werbungskosten liegen, auch wenn ihre Tätigkeit im Rahmen einer eingetragenen Personengesellschaft ausgeübt wird, es sei denn, dass es sich um eine Personengesellschaft im Sinn des Abs. 1 Z 1 handelt.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40069927","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -1101,12 +1101,12 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40069933","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 198","id":"NOR40114060","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Inhalt der Bilanz**
-§198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des §195 aufzugliedern.
+§ 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
 (2) Als Anlagevermögen sind die Gegenstände auszuweisen, die bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
-(3) Die Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes dürfen als Aktivposten ausgewiesen werden. Der Posten ist in der Bilanz vor dem Posten „Anlagevermögen” unter der Bezeichnung „Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes” auszuweisen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 140/2009)
 (4) Als Umlaufvermögen sind die Gegenstände auszuweisen, die nicht bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
 (5) Als Rechnungsabgrenzungsposten sind auf der Aktivseite Ausgaben vor dem Abschlußstichtag auszuweisen, soweit sie Aufwand für eine bestimmte Zeit nach diesem Tag sind.
 (6) Als Rechnungsabgrenzungsposten sind auf der Passivseite Einnahmen vor dem Abschlußstichtag auszuweisen, soweit sie Ertrag für eine bestimmte Zeit nach diesem Tag sind.
@@ -1120,7 +1120,7 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
   - b) laufende Pensionen und Anwartschaften auf Pensionen,
   - c) Kulanzen, nicht konsumierten Urlaub, Jubiläumsgelder, Heimfallasten und Produkthaftungsrisken,
   - d) auf Gesetz oder Verordnung beruhende Verpflichtungen zur Rücknahme und Verwertung von Erzeugnissen.
-(9) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu niedrig, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn niedriger als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so ist in Höhe der voraussichtlichen Steuerbelastung nachfolgender Geschäftsjahre eine Rückstellung zu bilden und in der Bilanz gesondert auszuweisen oder im Anhang gesondert anzugeben. Soweit eine unversteuerte Rücklage (§205) ausgewiesen ist, bedarf es einer solchen Rückstellung nicht. Die Rückstellung ist aufzulösen, sobald die höhere Steuerbelastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
+(9) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu niedrig, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn niedriger als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so ist in Höhe der voraussichtlichen Steuerbelastung nachfolgender Geschäftsjahre eine Rückstellung zu bilden und in der Bilanz gesondert auszuweisen oder im Anhang gesondert anzugeben. Soweit eine unversteuerte Rücklage (§ 205) ausgewiesen ist, bedarf es einer solchen Rückstellung nicht. Die Rückstellung ist aufzulösen, sobald die höhere Steuerbelastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
 (10) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu hoch, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn höher als das unternehmensrechtliche Ergebnis ist, und gleicht sich der zu hohe Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so darf in Höhe der voraussichtlichen Steuerentlastung nachfolgender Geschäftsjahre ein Abgrenzungsposten auf der Aktivseite der Bilanz gebildet werden, der gesondert auszuweisen ist. Der Betrag ist aufzulösen, sobald die Steuerentlastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
 
 ## § 199
@@ -1165,15 +1165,15 @@ Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände
 - 3. Jener Teil des Unterschiedsbetrags, der den Aktiven und Passiven des übertragenen Vermögens zugeordnet werden kann, ist als Umgründungsmehrwert gesondert auszuweisen; auf diesen Wert sind die für Vermögensgegenstände und Schulden geltenden Bestimmungen anzuwenden. Ein danach verbleibender Restbetrag darf als Firmenwert angesetzt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR12038625","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 203","id":"NOR40114061","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
-Wertansätze für Gegenstände des Anlagevermögens;
+**Wertansätze für Gegenstände des Anlagevermögens;**
 **Anschaffungs- und Herstellungskosten**
-§203. (1) Gegenstände des Anlagevermögens sind mit den Anschaffungs- oder Herstellungskosten, vermindert um Abschreibungen gemäß §204, anzusetzen.
+§ 203. (1) Gegenstände des Anlagevermögens sind mit den Anschaffungs- oder Herstellungskosten, vermindert um Abschreibungen gemäß § 204, anzusetzen.
 (2) Anschaffungskosten sind die Aufwendungen, die geleistet werden, um einen Vermögensgegenstand zu erwerben und ihn in einen betriebsbereiten Zustand zu versetzen, soweit sie dem Vermögensgegenstand einzeln zugeordnet werden können. Zu den Anschaffungskosten gehören auch die Nebenkosten sowie die nachträglichen Anschaffungskosten. Anschaffungspreisminderungen sind abzusetzen.
-(3) Herstellungskosten sind die Aufwendungen, die für die Herstellung eines Vermögensgegenstandes, seine Erweiterung oder für eine über seinen ursprünglichen Zustand hinausgehende wesentliche Verbesserung entstehen. Bei der Berechnung der Herstellungskosten dürfen auch angemessene Teile der Materialgemeinkosten und der Fertigungsgemeinkosten eingerechnet werden. Sind die Gemeinkosten durch offenbare Unterbeschäftigung überhöht, so dürfen nur die einer durchschnittlichen Beschäftigung entsprechenden Teile dieser Kosten eingerechnet werden. Aufwendungen für Sozialeinrichtungen des Betriebes, für freiwillige Sozialleistungen, für betriebliche Altersversorgung und Abfertigungen dürfen eingerechnet werden. Kosten der allgemeinen Verwaltung und des Vertriebes dürfen nicht in die Herstellungskosten einbezogen werden.
+(3) Herstellungskosten sind die Aufwendungen, die für die Herstellung eines Vermögensgegenstandes, seine Erweiterung oder für eine über seinen ursprünglichen Zustand hinausgehende wesentliche Verbesserung entstehen. Bei der Berechnung der Herstellungskosten dürfen auch angemessene Teile der Materialgemeinkosten und der Fertigungsgemeinkosten eingerechnet werden. Aufwendungen für Sozialeinrichtungen des Betriebes, für freiwillige Sozialleistungen, für betriebliche Altersversorgung und Abfertigungen dürfen eingerechnet werden. Kosten der allgemeinen Verwaltung und des Vertriebes dürfen nicht in die Herstellungskosten einbezogen werden.
 (4) Zinsen für Fremdkapital, das zur Finanzierung der Herstellung eines Vermögensgegenstands verwendet wird, dürfen im Rahmen der Herstellungskosten angesetzt werden, soweit sie auf den Zeitraum der Herstellung entfallen.
-(5) Als Geschäfts(Firmen)wert darf der Unterschiedsbetrag angesetzt werden, um den die Gegenleistung für die Übernahme eines Betriebes die Werte der einzelnen Vermögensgegenstände abzüglich der Schulden im Zeitpunkt der Übernahme übersteigt. Die Abschreibung des Geschäfts(Firmen)werts ist planmäßig längstens auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, zu verteilen.
+(5) Als Geschäfts(Firmen)wert ist der Unterschiedsbetrag anzusetzen, um den die Gegenleistung für die Übernahme eines Betriebes die Werte der einzelnen Vermögensgegenstände abzüglich der Schulden im Zeitpunkt der Übernahme übersteigt. Die Abschreibung des Geschäfts(Firmen)werts ist planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, zu verteilen.
 
 ## § 204
 <!-- {"label":"§ 204","id":"NOR12038626","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1199,12 +1199,10 @@ Wertansätze für Gegenstände des Anlagevermögens;
 (3) Bei Aufträgen, deren Ausführung sich über mehr als zwölf Monate erstreckt, dürfen angemessene Teile der Verwaltungs- und Vertriebskosten angesetzt werden, falls eine verläßliche Kostenrechnung vorliegt und soweit aus der weiteren Auftragsabwicklung keine Verluste drohen.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40069935","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 207","id":"NOR40114062","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Abschreibungen auf Gegenstände des Umlaufvermögens**
-§207. (1) Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um diese mit dem Wert anzusetzen, der sich aus einem niedrigeren Börsenkurs oder Marktpreis am Abschlußstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den Wert, der dem Vermögensgegenstand am Abschlußstichtag beizulegen ist, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
-(2) Außerdem dürfen Gegenstände des Umlaufvermögens abgeschrieben werden, soweit dies nach vernünftiger unternehmerischer Beurteilung notwendig ist, um zu verhindern, daß in der nächsten Zukunft der Wertansatz dieses Vermögensgegenstands auf Grund von Wertschwankungen geändert werden muß. Der Betrag dieser Abschreibungen ist in der Gewinn- und Verlustrechnung gesondert auszuweisen.
-(3) (Anm.: aufgehoben durch BGBl. Nr.304/1996)
+§ 207. Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um diese mit dem Wert anzusetzen, der sich aus einem niedrigeren Börsenkurs oder Marktpreis am Abschlußstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den Wert, der dem Vermögensgegenstand am Abschlußstichtag beizulegen ist, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12038628","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1220,12 +1218,6 @@ Wertansätze für Gegenstände des Anlagevermögens;
 **Bewertungsvereinfachungsverfahren**
 § 209. (1) Gegenstände des Sachanlagevermögens sowie Roh-, Hilfs- und Betriebsstoffe können, wenn sie regelmäßig ersetzt werden und ihr Gesamtwert von untergeordneter Bedeutung ist, mit einem gleichbleibenden Wert angesetzt werden, sofern ihr Bestand voraussichtlich in seiner Größe, seinem Wert und seiner Zusammensetzung nur geringen Veränderungen unterliegt. Jedoch ist mindestens alle fünf Jahre eine Bestandsaufnahme durchzuführen. Ergibt sich dabei eine wesentliche Änderung des mengenmäßigen Bestandes, so ist insoweit der Wert anzupassen.
 (2) Gleichartige Gegenstände des Finanzanlage- und des Vorratsvermögens, Wertpapiere (Wertrechte) sowie andere gleichartige oder annähernd gleichwertige bewegliche Vermögensgegenstände können jeweils zu einer Gruppe zusammengefaßt und mit dem gewogenen Durchschnittswert angesetzt werden. Soweit es den Grundsätzen ordnungsmäßiger Buchführung entspricht, kann für den Wertansatz gleichartiger Vermögensgegenstände des Vorratsvermögens unterstellt werden, daß die zuerst oder zuletzt angeschafften oder hergestellten Vermögensgegenstände zuerst oder in einer sonstigen bestimmten Folge verbraucht oder veräußert worden sind.
-
-## § 210
-<!-- {"label":"§ 210","id":"NOR12038629","since":"1996-07-01"} -->
-
-**Abschreibung der Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes**
-§210. Die für das Ingangsetzen und Erweitern eines Betriebes aktivierten Beträge sind für jedes Geschäftsjahr zu mindestens einem Fünftel abzuschreiben. Bei der Bemessung des Abschreibungszeitraums ist auf den Grundsatz der Vorsicht (§201 Abs.2 Z4) Bedacht zu nehmen.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR40069936","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -1404,11 +1396,11 @@ E. Rechnungsabgrenzungsposten.
 (7) Bei Grundstücken ist der Grundwert in der Bilanz anzumerken oder im Anhang anzugeben.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR12038635","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 226","id":"NOR40114064","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Entwicklung des Anlagevermögens, Pauschalwertberichtigung**
-§ 226. (1) In der Bilanz oder im Anhang ist die Entwicklung der einzelnen Posten des Anlagevermögens und des Postens „Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes“ (§ 210) darzustellen. Dabei sind, ausgehend von den gesamten Anschaffungs- und Herstellungskosten, die Zugänge, Abgänge, Umbuchungen und Zuschreibungen des Geschäftsjahrs sowie die Abschreibungen in ihrer gesamten Höhe gesondert aufzuführen. Die Abschreibungen des Geschäftsjahrs sind entweder in der Bilanz bei dem betreffenden Posten zu vermerken oder im Anhang in einer der Gliederung des Anlagevermögens entsprechenden Aufgliederung anzugeben.
-(2) Werden Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes in der Bilanz ausgewiesen, so sind diese im Anhang zu erläutern. Gewinne dürfen im Fall der Aktivierung von Aufwendungen für das Ingangsetzen und Erweitern eines Betriebs oder eines Abgrenzungspostens gemäß § 198 Abs. 10 nur ausgeschüttet werden, soweit die danach verbleibenden jederzeit auflösbaren Rücklagen zuzüglich eines Gewinnvortrags und abzüglich eines Verlustvortrags dem ausgewiesenen Betrag mindestens entsprechen.
+§ 226. (1) In der Bilanz oder im Anhang ist die Entwicklung der einzelnen Posten des Anlagevermögens darzustellen. Dabei sind, ausgehend von den gesamten Anschaffungs- und Herstellungskosten, die Zugänge, Abgänge, Umbuchungen und Zuschreibungen des Geschäftsjahrs sowie die Abschreibungen in ihrer gesamten Höhe gesondert aufzuführen. Die Abschreibungen des Geschäftsjahrs sind entweder in der Bilanz bei dem betreffenden Posten zu vermerken oder im Anhang in einer der Gliederung des Anlagevermögens entsprechenden Aufgliederung anzugeben.
+(2) Gewinne dürfen im Fall eines Abgrenzungspostens gemäß § 198 Abs. 10 nur ausgeschüttet werden, soweit die danach verbleibenden jederzeit auflösbaren Rücklagen zuzüglich eines Gewinnvortrags und abzüglich eines Verlustvortrags dem ausgewiesenen Betrag mindestens entsprechen.
 (3) Werden Vermögensgegenstände des Anlagevermögens im Hinblick auf ihre Geringwertigkeit im Jahre ihrer Anschaffung oder Herstellung vollständig abgeschrieben und ist gemäß § 205 Abs. 1 diesbezüglich kein Ausweis einer unversteuerten Rücklage notwendig, dann dürfen diese Vermögensgegenstände als Abgang behandelt werden.
 (4) Ein Geschäfts(Firmen)wert ist in die Darstellung der Entwicklung des Anlagevermögens aufzunehmen. Ein voll abgeschriebener Geschäfts(Firmen)wert ist als Abgang zu behandeln.
 (5) Der Betrag einer Pauschalwertberichtigung zu Forderungen ist für den entsprechenden Posten der Bilanz im Anhang anzugeben. Einzelwertberichtigungen zum Umlaufvermögen sind vom entsprechenden Aktivposten abzusetzen.
@@ -1453,12 +1445,12 @@ E. Rechnungsabgrenzungsposten.
 (2) In der Bilanz oder im Anhang sind die Zuweisung und die Auflösung entsprechend den Posten des Anlagevermögens gesondert anzuführen.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR40061601","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 231","id":"NOR40114065","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **VIERTER TITEL**
 **Gewinn- und Verlustrechnung**
 **Gliederung**
-§231. (1) Die Gewinn- und Verlustrechnung ist in Staffelform nach dem Gesamtkostenverfahren oder dem Umsatzkostenverfahren aufzustellen. In ihr sind unbeschadet einer weiteren Gliederung die nachstehend bezeichneten Posten in der angegebenen Reihenfolge gesondert auszuweisen, sofern nicht eine abweichende Gliederung vorgeschrieben ist.
+§ 231. (1) Die Gewinn- und Verlustrechnung ist in Staffelform nach dem Gesamtkostenverfahren oder dem Umsatzkostenverfahren aufzustellen. In ihr sind unbeschadet einer weiteren Gliederung die nachstehend bezeichneten Posten in der angegebenen Reihenfolge gesondert auszuweisen, sofern nicht eine abweichende Gliederung vorgeschrieben ist.
 (2) Bei Anwendung des Gesamtkostenverfahrens sind auszuweisen:
 - 1. Umsatzerlöse;
 - 2. Veränderung des Bestands an fertigen und unfertigen Erzeugnissen sowie an noch nicht abrechenbaren Leistungen;
@@ -1478,12 +1470,12 @@ E. Rechnungsabgrenzungsposten.
   - e) Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge,
   - f) sonstige Sozialaufwendungen;
 - 7. Abschreibungen:
-  - a) auf immaterielle Gegenstände des Anlagevermögens und Sachanlagen sowie auf aktivierte Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes,
+  - a) auf immaterielle Gegenstände des Anlagevermögens und Sachanlagen,
   - b) auf Gegenstände des Umlaufvermögens, soweit diese die im Unternehmen üblichen Abschreibungen überschreiten;
 - 8. sonstige betriebliche Aufwendungen:
-  - a) Steuern, soweit sie nicht unter Z21 fallen,
+  - a) Steuern, soweit sie nicht unter Z 21 fallen,
   - b) übrige;
-- 9. Zwischensumme aus Z1 bis 8;
+- 9. Zwischensumme aus Z 1 bis 8;
 - 10. Erträge aus Beteiligungen,
 davon aus verbundenen Unternehmen;
 - 11. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens,
@@ -1495,21 +1487,21 @@ davon aus verbundenen Unternehmen;
 davon sind gesondert auszuweisen:
   - a) Abschreibungen
   - b) Aufwendungen aus verbundenen Unternehmen;
-    - 15. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
-    - 16. Zwischensumme aus Z10 bis 15;
-    - 17. Ergebnis der gewöhnlichen Geschäftstätigkeit;
-    - 18. außerordentliche Erträge;
-    - 19. außerordentliche Aufwendungen;
-    - 20. außerordentliches Ergebnis;
-    - 21. Steuern vom Einkommen und vom Ertrag;
-    - 22. Jahresüberschuß/Jahresfehlbetrag;
-    - 23. Auflösung unversteuerter Rücklagen;
-    - 24. Auflösung von Kapitalrücklagen;
-    - 25. Auflösung von Gewinnrücklagen;
-    - 26. Zuweisung zu unversteuerten Rücklagen;
-    - 27. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z23 bis 27 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
-    - 28. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
-    - 29. Bilanzgewinn/Bilanzverlust.
+- 15. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
+- 16. Zwischensumme aus Z 10 bis 15;
+- 17. Ergebnis der gewöhnlichen Geschäftstätigkeit;
+- 18. außerordentliche Erträge;
+- 19. außerordentliche Aufwendungen;
+- 20. außerordentliches Ergebnis;
+- 21. Steuern vom Einkommen und vom Ertrag;
+- 22. Jahresüberschuß/Jahresfehlbetrag;
+- 23. Auflösung unversteuerter Rücklagen;
+- 24. Auflösung von Kapitalrücklagen;
+- 25. Auflösung von Gewinnrücklagen;
+- 26. Zuweisung zu unversteuerten Rücklagen;
+- 27. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z 23 bis 27 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
+- 28. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
+- 29. Bilanzgewinn/Bilanzverlust.
 (3) Bei Anwendung des Umsatzkostenverfahrens sind auszuweisen:
 - 1. Umsatzerlöse;
 - 2. Herstellungskosten der zur Erzielung der Umsatzerlöse erbrachten Leistungen;
@@ -1521,7 +1513,7 @@ davon sind gesondert auszuweisen:
 - 5. Vertriebskosten;
 - 6. Verwaltungskosten;
 - 7. sonstige betriebliche Aufwendungen;
-- 8. Zwischensumme aus Z1 bis 7;
+- 8. Zwischensumme aus Z 1 bis 7;
 - 9. Erträge aus Beteiligungen,
 davon aus verbundenen Unternehmen;
 - 10. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens,
@@ -1534,7 +1526,7 @@ davon sind gesondert auszuweisen:
   - a) Abschreibungen
   - b) Aufwendungen aus verbundenen Unternehmen;
 - 14. Zinsen und ähnliche Aufwendungen, davon betreffend verbundene Unternehmen;
-- 15. Zwischensumme aus Z9 bis 14;
+- 15. Zwischensumme aus Z 9 bis 14;
 - 16. Ergebnis der gewöhnlichen Geschäftstätigkeit;
 - 17. außerordentliche Erträge;
 - 18. außerordentliche Aufwendungen;
@@ -1545,7 +1537,7 @@ davon sind gesondert auszuweisen:
 - 23. Auflösung von Kapitalrücklagen;
 - 24. Auflösung von Gewinnrücklagen;
 - 25. Zuweisung zu unversteuerten Rücklagen;
-- 26. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z22 bis 26 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
+- 26. Zuweisung zu Gewinnrücklagen. Die Auflösungen und Zuweisungen gemäß Z 22 bis 26 sind entsprechend den in der Bilanz ausgewiesenen Unterposten aufzugliedern;
 - 27. Gewinnvortrag/Verlustvortrag aus dem Vorjahr;
 - 28. Bilanzgewinn/Bilanzverlust.
 
@@ -1817,14 +1809,14 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (3) Die Tochterunternehmen haben dem Mutterunternehmen ihre Jahresabschlüsse, Lageberichte, Konzernabschlüsse, Konzernlageberichte und, wenn eine Prüfung des Jahresabschlusses oder des Konzernabschlusses stattgefunden hat, die Prüfungsberichte sowie, wenn ein Zwischenabschluß aufzustellen ist, einen auf den Stichtag des Konzernabschlusses aufgestellten Abschluß unverzüglich einzureichen. Das Mutterunternehmen kann von jedem Tochterunternehmen alle Aufklärungen und Nachweise verlangen, welche die Aufstellung des Konzernabschlusses und des Konzernlageberichts erfordert.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12021969","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 249","id":"NOR40114066","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Verzicht auf die Einbeziehung**
-§249. (1) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn
+§ 249. (1) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn
 - 1. erhebliche und andauernde Beschränkungen die Ausübung der Rechte des Mutterunternehmens in bezug auf das Vermögen oder die Geschäftsführung dieses Unternehmens nachhaltig beeinträchtigen oder
 - 2. die für die Aufstellung des Konzernabschlusses erforderlichen Angaben nicht ohne unverhältnismäßige Verzögerungen oder ohne unverhältnismäßig hohe Kosten zu erhalten sind, wobei auf die Größe des Unternehmens Bedacht zu nehmen ist.
-(2) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn es für die Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, von untergeordneter Bedeutung ist. Entsprechen mehrere Tochterunternehmen diesen Voraussetzungen, so sind diese Unternehmen in den Konzernabschluß einzubeziehen, wenn sie zusammen nicht von untergeordneter Bedeutung sind.
-(3) Die Anwendung der Abs.1 und 2 ist im Konzernanhang, falls kein Konzernanhang aufzustellen ist, im Anhang des Jahresabschlusses der Muttergesellschaft anzugeben und zu begründen.
+(2) Ein Tochterunternehmen braucht in den Konzernabschluß nicht einbezogen zu werden, wenn es für die Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, von untergeordneter Bedeutung ist. Entsprechen mehrere Tochterunternehmen diesen Voraussetzungen, so sind diese Unternehmen in den Konzernabschluß einzubeziehen, wenn sie zusammen nicht von untergeordneter Bedeutung sind. Für ein Mutterunternehmen, das ausschließlich Tochterunternehmen hat, die für sich und zusammengenommen von untergeordneter Bedeutung sind, entfällt die Pflicht zur Aufstellung eines Konzernabschlusses und Konzernlageberichts.
+(3) Die Anwendung der Abs. 1 und 2 ist im Konzernanhang, falls kein Konzernanhang aufzustellen ist, im Anhang des Jahresabschlusses der Muttergesellschaft anzugeben und zu begründen.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40061608","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -1927,11 +1919,11 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 161/2004)
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12021981","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 261","id":"NOR40114067","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
 
 **Behandlung des Unterschiedsbetrags**
-§261. (1) Ein gemäß §254 Abs.3 auszuweisender Unterschiedsbetrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen. Der Unterschiedsbetrag darf auch offen mit jeder Kapital- oder Gewinnrücklage verrechnet werden. Die Abschreibung des Unterschiedsbetrags kann auch - soweit er einem erworbenen Geschäfts(Firmen)wert im Sinne des §203 entspricht - planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, verteilt werden.
-(2) Ein gemäß §254 Abs.3 auf der Passivseite auszuweisender Unterschiedsbetrag darf ergebniswirksam aufgelöst werden, soweit
+§ 261. (1) Ein gemäß § 254 Abs. 3 auszuweisender Unterschiedsbetrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen. Die Abschreibung des Unterschiedsbetrags kann auch soweit er einem erworbenen Geschäfts(Firmen)wert im Sinne des § 203 entspricht planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, verteilt werden.
+(2) Ein gemäß § 254 Abs. 3 auf der Passivseite auszuweisender Unterschiedsbetrag darf ergebniswirksam aufgelöst werden, soweit
 - 1. eine zum Zeitpunkt des Erwerbs der Anteile oder der erstmaligen Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Konsolidierung) erwartete ungünstige Entwicklung der künftigen Ertragslage des Unternehmens eingetreten ist oder zu diesem Zeitpunkt erwartete Aufwendungen zu berücksichtigen sind oder
 - 2. am Abschlußstichtag feststeht, daß er einem verwirklichten Gewinn entspricht; in diesem Fall darf der Unterschiedsbetrag auch in die Rücklagen eingestellt werden.
 
