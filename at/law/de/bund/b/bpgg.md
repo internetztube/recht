@@ -518,12 +518,12 @@ Solche Projekte sind insbesondere:
 (3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40047885","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 34","id":"NOR40114759","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **7. ABSCHNITT**
-**Aufsicht des Bundes**
-§ 34. (1) Die Bestimmungen der im § 3 dieses Bundesgesetzes genannten Sozialversicherungsgesetze betreffend die Aufsicht des Bundes über die Versicherungsträger und den Hauptverband samt ihren Anstalten und Einrichtungen sind anzuwenden.
-(2) In Angelegenheiten nach diesem Bundesgesetz obliegt die Aufsicht über die ÖBB-Dienstleistungs Gesellschaft mbH dem Bundesminister für Finanzen. Dabei sind die in den Sozialversicherungsgesetzen festgelegten Grundsätze für die Aufsicht des Bundes zu beachten.
+**Übertragener Wirkungsbereich**
+§ 34. (1) Die Sozialversicherungsträger gemäß § 22 Abs. 1 Z 1 und 2 haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
+(2) Der Entscheidungsträger gemäß § 22 Abs. 1 Z 7a hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Finanzen zu vollziehen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12107030","since":"1993-07-01"} -->
