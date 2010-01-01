@@ -21,9 +21,9 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40105890","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Dienstnehmer
+**Dienstnehmer**
 § 2. Dienstnehmer sind:
-- a) Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+- a) Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 - b) Personen, die nicht von einer inländischen Betriebsstätte (§ 4) eines Unternehmens zur Arbeitsleistung im Inland überlassen werden, insoweit beim Unternehmer, dem sie überlassen werden.
 - c) Personen, die seitens einer Körperschaft des öffentlichen Rechts zur Dienstleistung zugewiesen werden.
 
@@ -46,9 +46,9 @@ Dienstnehmer
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40105891","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Bemessungsgrundlage
+**Bemessungsgrundlage**
 § 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind
-- a) im Falle des § 2 lit. a Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988,
+- a) im Falle des § 2 lit. a Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 und an freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG,
 - b) im Falle des § 2 lit. b 70% des Gestellungsentgeltes,
 - c) im Falle des § 2 lit. c der Ersatz der Aktivbezüge.
 (2) Zur Bemessungsgrundlage gehören nicht:
