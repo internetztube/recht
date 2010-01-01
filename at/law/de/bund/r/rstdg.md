@@ -770,7 +770,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120915","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40120914","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Richters**
 §66. Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -815,7 +815,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40103829","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 67","id":"NOR40115608","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Gehalt des Richteramtsanwärters
 §67. Das Gehalt beträgt
@@ -823,7 +823,7 @@ Gehalt des Richteramtsanwärters
 - 2. für Richteramtsanwärter mit Prüfung 2 263,7€. §66 Abs.3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40103830","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 68","id":"NOR40115609","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dienstzulage**
 §68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
@@ -923,7 +923,7 @@ Wien .......................................... 1 060,2€,
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40103831","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 72","id":"NOR40115622","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Urlaubsausmaß**
 §72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -969,7 +969,7 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 (5) Die Abs. 1 und 2 gelten auch für die notwendige Pflege eines Angehörigen gemäß § 75c Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40103833","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 73","id":"NOR40115685","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verfall des Erholungsurlaubes**
 §73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
@@ -1042,7 +1042,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR40103835","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 75c","id":"NOR40115686","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Pflegefreistellung**
 §75c. (1) Der Richter hat - unbeschadet des §74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
@@ -1072,15 +1072,16 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40078868","since":"2006-07-01","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 75e","id":"NOR40115596","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Familienhospizfreistellung**
-§75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des §76b Abs.2 sowie eines Schwiegerkindes oder von Wahl- oder Pflegeeltern oder von Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
+§ 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes oder von Wahl- oder Pflegeeltern oder von Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
 - 1. Ermäßigung des regelmäßigen Dienstes auf die Hälfte (Herabsetzung der Auslastung) unter anteiliger Kürzung seiner Bezüge oder
 - 2. gänzliche Dienstfreistellung gegen Entfall der Bezüge
-zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist §76c Abs.1 bis 3 anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
+zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Richter hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen des Dienstgebers ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
-(3) Die Abs.1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt) des Richters anzuwenden. Abweichend von Abs.1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt) des Richters anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(4) Die Richterin oder der Richter hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 3 insoweit Anspruch auf Familienhospizfreistellung, als kein Elternteil für die Begleitung oder Betreuung zur Verfügung steht.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1992,7 +1993,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40120924","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 168","id":"NOR40120923","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 §168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2052,7 +2053,7 @@ ____________|____________________________________
 (8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40103841","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 168a","id":"NOR40115696","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Begünstigungen für ehemals politisch Verfolgte**
 §168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -2087,13 +2088,13 @@ ____________|____________________________________
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40103842","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 169a","id":"NOR40115697","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dienstalterszulage der Richter der Gehaltsgruppen I bis III**
 §169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 371,3€. Die §§8 und 10 des Gehaltsgesetzes1956 und §66 Abs.5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40103843","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 170","id":"NOR40115698","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 §170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
@@ -2300,7 +2301,7 @@ in der Gehaltsstufe 16 ............................... 54,5€.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40120931","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 190","id":"NOR40120930","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Staatsanwaltes**
 §190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -2352,7 +2353,7 @@ von 10 603,8€.
 (2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 3.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40103849","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 192","id":"NOR40115700","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dienstzulage**
 §192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
@@ -2405,7 +2406,7 @@ Generalprokuratur .................................... 281,1€.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40120934","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 197","id":"NOR40120933","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 §197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2479,7 +2480,7 @@ ____________|____________________________________
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40103851","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 198","id":"NOR40115702","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
 §198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 371,3€. Die §§8 und 10 GehG sind sinngemäß anzuwenden.
@@ -2506,7 +2507,7 @@ Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40103852","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 200","id":"NOR40115703","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II
 §200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
@@ -2738,7 +2739,7 @@ mit 1. Jänner 2002.
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40103818","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"Art. 2a","id":"NOR40115606","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **ArtikelIIa**
 **Staatsanwälte**
@@ -2755,13 +2756,14 @@ Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bu
 (3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12116581","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"Art. 4","id":"NOR40115594","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**ArtikelIV**
+**Artikel IV**
 **Gleichbehandlung**
 (1) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
-(2) Im Anwendungsbereich dieses Bundesgesetzes ist - unbeschadet von Sonderregelungen zur Gleichbehandlung in diesem Bundesgesetz - das Bundes-Gleichbehandlungsgesetz, BGBl. Nr.100/1993, auch bei der Erstattung von Besetzungsvorschlägen anzuwenden.
+(2) Im Anwendungsbereich dieses Bundesgesetzes ist - unbeschadet von Sonderregelungen zur Gleichbehandlung in diesem Bundesgesetz - das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, auch bei der Erstattung von Besetzungsvorschlägen anzuwenden.
 (3) Soweit das Bundes-Gleichbehandlungsgesetz auf Verwendungsgruppen abstellt, bilden Richter und Richteramtsanwärter je eine Verwendungsgruppe. Funktionen im Sinne des Bundes-Gleichbehandlungsgesetzes sind die Planstellen der Präsidenten und Vizepräsidenten der Gerichtshöfe, der Richter der Gehaltsgruppen R 2, R 3, II und III sowie der Vorsteher der Bezirksgerichte.
+(4) Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Richterinnen oder Richtern, Staatsanwältinnen oder Staatsanwälten oder Richteramtsanwärterinnen oder Richteramtsanwärtern nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 75c Abs. 2 und § 76b Abs. 2.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12107787","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
