@@ -46,6 +46,12 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 **Sprachliche Gleichbehandlung**
 § 1a. Die in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen, wie zB „Vertragsbediensteter“, „Vertragslehrer“, umfassen Frauen und Männer gleichermaßen, soweit nicht ausdrücklich anderes angeordnet ist.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40115519","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Eingetragene Partnerschaft**
+§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Vertragsbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 29f Abs. 2, § 84 Abs. 3 mit Ausnahme der Z 2 lit. b sowie § 84 Abs. 3a.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40093673","since":"2002-08-10","amended_by":"BGBl. I Nr. 96/2007"} -->
 
@@ -72,7 +78,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40121113","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40121112","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Aufnahme**
 §3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -273,7 +279,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40121115","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40121114","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Monatsentgelt des Entlohnungsschemas I**
 §11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -326,7 +332,7 @@ der Verwendungsgruppe P 4 die Entlohnungsgruppe p 4,
 der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40121122","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40121121","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Monatsentgelt des Entlohnungsschemas II**
 §14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -506,7 +512,7 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 (2) Abweichend vom Abs. 1 entfällt bei einem nicht vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v jener Teil der Funktionszulage oder des fixen Monatsentgelts, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Vertragsbedienstete in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40103744","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40115538","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
 §22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt bzw. der Versetzung in den Ruhestand im Sinne des §20c Abs.3 Z2 GehG ist das Enden des Dienstverhältnisses des Vertragsbediensteten gleichzuhalten, wenn aus diesem Anlass eine Pensionsleistung nach dem ASVG, ausgenommen die Berufsunfähigkeits- und die Invaliditätspension, gebührt. §15a, §16 und §17 Abs.6 des Gehaltsgesetzes1956 sind auf alle Fälle von Teilbeschäftigungen anzuwenden. §20c Abs.6 des Gehaltsgesetzes1956 ist auf Vertragsbedienstete nicht anzuwenden.
@@ -590,7 +596,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40121130","since":"2008-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40121129","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -752,7 +758,7 @@ bei einer Minderung der Erwerbsfähigkeit von mindestens
 (6) Die Abs. 1 bis 3 gelten auch für die notwendige Pflege eines Angehörigen gemäß § 29f Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes mit der Maßgabe, dass die in Abs. 2 geregelte Nachweiserbringung im Hinblick auf den Pflegebedarf des Angehörigen zu erfolgen hat.
 
 ## § 27h
-<!-- {"label":"§ 27h","id":"NOR40031211","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 27h","id":"NOR40115543","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Verfall des Erholungsurlaubes**
 §27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete Karenz nach dem Mutterschutzgesetz - MSchG1979, BGBl. Nr.221, oder nach dem Väter-Karenzgesetz - VKG, BGBl. Nr.651/1989 in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
@@ -890,21 +896,22 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40103750","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 29f","id":"NOR40115517","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Pflegefreistellung**
-§29f. (1) Der Vertragsbedienstete hat - unbeschadet des §29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+§ 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des §15d Abs.2 Z1 bis 4 MSchG für diese Pflege ausfällt.
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
-(3) Die Pflegefreistellung nach Abs.1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach §48 Abs.2 oder 6 BDG1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
-(4) Darüber hinaus besteht - unbeschadet des §29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs.3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
-- 1. den Anspruch auf Pflegefreistellung nach Abs.1 verbraucht hat und
+(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach § 48 Abs. 2 oder 6 BDG 1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
+(4) Darüber hinaus besteht - unbeschadet des § 29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
+- 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
 (5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichtet der Vertragsbedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
 (6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
-(7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs.4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
-(8) Die Dauer einer Urlaubsunterbrechung gemäß §27g Abs.6 ist auf das Ausmaß nach den Abs.3 und 4 anzurechnen.
+(7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
+(8) Die Dauer einer Urlaubsunterbrechung gemäß § 27g Abs. 6 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
+(9) Die oder der Vertragsbedienstete hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 8 insoweit Anspruch auf Pflegefreistellung, als kein Elternteil für die Pflege oder Betreuung zur Verfügung steht.
 
 ## § 29g
 <!-- {"label":"§ 29g","id":"NOR40066760","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -964,19 +971,20 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 (4) Der Ersatz hat den dem Ausmaß der Dienstfreistellung entsprechenden laufenden Aktivitätsaufwand samt Nebenkosten für den Vertragsbediensteten zu umfassen.
 
 ## § 29k
-<!-- {"label":"§ 29k","id":"NOR40080155","since":"2006-07-01","amended_by":"BGBl. I Nr. 117/2006"} -->
+<!-- {"label":"§ 29k","id":"NOR40115518","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Familienhospizfreistellung**
-§29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des §29f Abs.2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
+§ 29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 29f Abs. 2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
 - 1. Dienstplanerleichterung (zB Diensttausch, Einarbeitung),
 - 2. Herabsetzung der regelmäßigen Wochendienstzeit in dem von ihm beantragten prozentuellen Ausmaß unter anteiliger Kürzung seiner Bezüge oder
 - 3. gänzliche Dienstfreistellung gegen Entfall der Bezüge
-zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern, Schwiegerkindern und Wahl- und Pflegeeltern sowie von Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§50c und 50d Abs.1 und 2 BDG1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
+zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern, Schwiegerkindern und Wahl- und Pflegeeltern sowie von Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Vertragsbedienstete hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Personalstelle ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Die Personalstelle hat über die vom Vertragsbediensteten beantragte Maßnahme innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
-(4) Die Abs.1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt) des Vertragsbediensteten anzuwenden. Abweichend von Abs.1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
-(5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs.1 Z2 ist §12e Abs.1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs.1 Z3 sind §12c Abs.4 GehG und §29c Abs.2 anzuwenden.
-(6) Die Abs.1 bis 5 sind abweichend von §1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
+(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt) des Vertragsbediensteten anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs. 1 Z 2 ist § 12e Abs. 1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs. 1 Z 3 sind § 12c Abs. 4 GehG und § 29c Abs. 2 anzuwenden.
+(6) Die Abs. 1 bis 5 sind abweichend von § 1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
+(7) Die oder der Vertragsbedienstete hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 6 insoweit Anspruch auf Familienhospizfreistellung, als kein Elternteil für die Begleitung oder Betreuung zur Verfügung steht.
 
 ## § 29l
 <!-- {"label":"§ 29l","id":"NOR40031223","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1255,7 +1263,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40103752","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40115559","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 §41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
@@ -1420,7 +1428,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40103753","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 44","id":"NOR40115560","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Jahresentlohnung des Entlohnungsschemas II L**
 §44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1447,7 +1455,7 @@ l 2b 1 | 882,0
 l 3 | 805,2
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40103754","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 44a","id":"NOR40115561","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1479,7 +1487,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 73,0€ jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40103755","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 44b","id":"NOR40115562","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 §44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 679,8€, wenn sie in einer Schülergruppe oder Klasse,
@@ -1494,7 +1502,7 @@ leistungsdifferenzierten Unterricht erteilen.
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40103756","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 44c","id":"NOR40115563","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 §44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht §10 Abs.9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
 in der Entlohnungsgruppe l 1 ....................... 4 071,0€,
@@ -1851,7 +1859,7 @@ der Semesterstunde anzurechnen.
 (5) Die vom Assistenten erbrachten wissenschaftlichen (künstlerischen) Leistungen sind nach Maßgabe besonderer Rechtsvorschriften im Rahmen einer späteren Grundausbildung für eine andere Verwendung im Bundesdienst angemessen zu berücksichtigen. Hiebei ist auf Antrag des Assistenten die Stellungnahme eines von ihm namhaft gemachten Experten einzuholen.
 
 ## § 49q
-<!-- {"label":"§ 49q","id":"NOR40103761","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 49q","id":"NOR40115564","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Entgelt**
 §49q. (1) Das jährliche Bruttoentgelt bei Vollbeschäftigung beträgt
@@ -1928,7 +1936,7 @@ Arbeitsplatz besteht und
 (3) Die Aufgaben des Staff Scientist sind vom Leiter der Organisationseinheit, der der Staff Scientist zugeordnet ist, unter Berücksichtigung der Widmung des Arbeitsplatzes schriftlich festzulegen und bei Bedarf anzupassen. Der Staff Scientist und sein unmittelbarer Dienstvorgesetzter sind hiezu anzuhören. Der Staff Scientist hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität zu erfüllen.
 
 ## § 49v
-<!-- {"label":"§ 49v","id":"NOR40121138","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 49v","id":"NOR40121137","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Entgelt**
 §49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
@@ -2062,7 +2070,7 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 - 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40103763","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 54","id":"NOR40115566","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Monatsentgelt**
 §54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -2118,7 +2126,7 @@ gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzu
 § 54c. Auf die Abgeltung der Lehrtätigkeit ist § 52 des Gehaltsgesetzes 1956 anzuwenden. § 21 ist auf diese Geldleistungen nicht anzuwenden.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR40103765","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 54e","id":"NOR40115567","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen**
 **Krankenanstalt**
@@ -2158,7 +2166,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (2) Der Vertragsdozent führt die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor“.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40103767","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 56","id":"NOR40115568","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Monatsentgelt**
 §56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
@@ -2210,7 +2218,7 @@ _________________|____________
 § 56c. Dem Vertragsdozenten gebührt für jedes Semester, in dem er Lehrveranstaltungen abhält, eine Kollegiengeldabgeltung gemäß § 51 oder § 51a des Gehaltsgesetzes 1956 in dem für Universitätsdozenten vorgesehenen Ausmaß.
 
 ## § 56e
-<!-- {"label":"§ 56e","id":"NOR40103768","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 56e","id":"NOR40115572","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen**
 **Krankenanstalt**
@@ -2303,7 +2311,7 @@ der Verwendungsgruppe K 5 die Entlohnungsgruppe k 5,
 der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40121145","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 61","id":"NOR40121144","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Monatsentgelt des Entlohnungsschemas K**
 §61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -2506,7 +2514,7 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 (3) Steht ein Arbeitsplatz nach Abs. 1 nicht zur Verfügung, ist die Kündigung sofort zulässig. Steht ein Arbeitsplatz nach Abs. 1 zur Verfügung, ist der Vertragsbedienstete von diesem und den mit diesem Arbeitsplatz verbundenen Anforderungen in der künftigen Dienststelle mit dem Beifügen zu verständigen, daß bei Nichtannahme dieses Arbeitsplatzes innerhalb einer Frist von zwei Wochen ab Zustellung dieser Verständigung seine Kündigung in Aussicht genommen ist. Auf die nachweisliche Zustellung dieser Verständigung ist § 24 Abs. 9 anzuwenden. Nimmt der Vertragsbedienstete dieses Angebot nachweislich innerhalb einer Frist von zwei Wochen nach dessen nachweislicher Zustellung an, ist seine Kündigung unzulässig. Eine Ausschreibung des vom Vertragsbediensteten innerhalb dieser Frist angenommenen Arbeitsplatzes hat zu unterbleiben.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40121152","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 71","id":"NOR40121151","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
 §71. (1) Das Monatsentgelt des vollbeschäftigten
@@ -2576,7 +2584,7 @@ ____________|_________________________________________________
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40103774","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 72","id":"NOR40115571","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Höhe des Monatsentgelts während der Ausbildungsphase**
 §72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom §71 Abs.1 in folgender Höhe:
@@ -2641,7 +2649,7 @@ ______________|________________________________
 21 | 2 102,1 | 1 957,0 | 1 909,2
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40103775","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 73","id":"NOR40115573","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -2675,7 +2683,7 @@ v 4/3, h 2/3 | 86,3
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40103777","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 74","id":"NOR40115583","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Fixes Monatsentgelt**
 §74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs.2.
@@ -3231,7 +3239,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (5) Bei allfälligen Nachzahlungen wird der Zeitraum vom 8. Mai 2019 bis zum Ablauf des Tages der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, nicht in die Verjährungsfrist nach § 18a Abs. 1 eingerechnet.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40103781","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 95","id":"NOR40115588","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Abschnitt IX**
 **Schlußbestimmungen**
