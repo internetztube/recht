@@ -13,13 +13,13 @@ language_status: "official"
 # Notariatsaktsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095105","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40108891","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-§.1.
+**§.1.**
 Die Giltigkeit der nachbezeichneten Verträge und Rechtshandlungen ist durch die Aufnahme eines Notariatsactes über dieselben bedingt:
 - a) Ehepacten;
 - b) zwischen Ehegatten geschlossene Kauf-, Tausch-, Renten- und Darlehensverträge und Schuldbekenntnisse, welche von einem Ehegatten dem anderen abgegeben werden;
-- c) Bestätigungen über den Empfang des Heiratsgutes, auch wenn dieselben anderen Personen, als der Ehegattin, ausgestellt werden;
+- c) (Anm.: aufgehoben durch BGBl. I Nr. 75/2009)
 - d) Schenkungsverträge ohne wirkliche Uebergabe;
 - e) alle von Blinden in eigener Person errichteten Urkunden über Rechtsgeschäfte unter Lebenden.
 An den sonst bestehenden besonderen Bestimmungen, betreffend das Erforderniß der gerichtlichen oder notariellen Errichtung eines Rechtsgeschäftes, wird durch dieses Gesetz nichts geändert.
@@ -67,3 +67,17 @@ Durch dieses Bundesgesetz werden
 
 **(Anm.: Zu § 1, RGBl. Nr. 76/1871)**
 § 15. § 1 Notariatsaktsgesetz (Art. IX) ist auf alle nach dem 31. Dezember 2007 errichteten Urkunden und abgegebenen Erklärungen anzuwenden.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109637","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: Zu § 1, RGBl. Nr. 76/1871)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109638","since":"2010-01-01"} -->
+
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
