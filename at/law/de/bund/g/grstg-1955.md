@@ -324,6 +324,12 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 - b) solange die Entscheidung über eine Berufung gegen den Einheitswert- bzw. Grundsteuermeßbescheid oder Grundsteuerbescheid ausgesetzt ist.
 (6) Das Recht auf Festsetzung der Grundsteuer verjährt spätestens dann, wenn seit der Entstehung des Abgabenanspruches (§ 28 a) fünfzehn Jahre verstrichen sind.
 
+## § 28c
+<!-- {"label":"§ 28c","id":"NOR40104709","since":"2010-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
+
+**Grundsteuerbescheid**
+§ 28c. Ein Grundsteuerbescheid wirkt auch gegen den Rechtsnachfolger, auf den der Steuergegenstand nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz. In diesen Fällen gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40019024","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
