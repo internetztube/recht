@@ -811,7 +811,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 5. auf Antrag sonstige Angaben, die zur vollständigen Erfassung der Annahme an Kindes statt durch ausländische Personenstandsbehörden erforderlich sind.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40046718","since":"2005-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR40108859","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 90. (1) Vor der Bewilligung der Annahme eines minderjährigen Kindes sind zu hören
@@ -851,7 +851,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Den Antrag auf Scheidung im Einvernehmen kann jeder Ehegatte bis zum Eintritt der Rechtskraft des Scheidungsbeschlusses (§ 43) zurücknehmen. Die Zurücknahme des Antrags hat die Folge, dass ein schon ergangener Scheidungsbeschluss wirkungslos wird; dies hat das Gericht erster Instanz mit Beschluss festzustellen. Gleiches gilt, wenn ein Ehegatte vor Eintritt der Rechtskraft des Scheidungsbeschlusses stirbt.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40046723","since":"2005-01-01"} -->
+<!-- {"label":"§ 95","id":"NOR40108865","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Regelung der Scheidungsfolgen**
 § 95. (1) Ist eine Partei im Verfahren über die Scheidung im Einvernehmen nicht durch einen Rechtsanwalt vertreten, so hat sich das Gericht ein Bild von ihren Kenntnissen der Scheidungsfolgen einschließlich der sozialversicherungsrechtlichen Folgen und der Voraussetzungen eines Ausspruchs über die Haftung für Kredite zu machen, ihr darüber erforderlichenfalls weitere Aufklärung zu geben oder sie auf entsprechende Beratungsangebote hinzuweisen.
@@ -949,7 +949,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Die Befragung hat zu unterbleiben, soweit durch sie oder durch einen damit verbundenen Aufschub der Verfügung das Wohl des Minderjährigen gefährdet wäre oder im Hinblick auf die Verständnisfähigkeit des Minderjährigen offenbar eine überlegte Äußerung zum Verfahrensgegenstand nicht zu erwarten ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40046734","since":"2005-01-01"} -->
+<!-- {"label":"§ 106","id":"NOR40108866","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Befragung des Jugendwohlfahrtsträgers**
 § 106. Der Jugendwohlfahrtsträger ist vor Verfügungen über Pflege und Erziehung oder über das Recht auf persönlichen Verkehr sowie vor der Genehmigung von Vereinbarungen über diese Angelegenheiten zu hören, es sei denn, dass durch einen damit verbundenen Aufschub der Verfügung das Wohl des Minderjährigen gefährdet wäre.
@@ -1583,40 +1583,54 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Zeugnisse über den Wortlaut gesetzlicher Bestimmungen, die in der Republik Österreich in Geltung stehen oder gestanden sind, hat das Bundesministerium für Justiz Personen zu erteilen, die eines solchen Zeugnisses zur Verfolgung oder Verteidigung ihrer Rechte im Ausland bedürfen.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40046815","since":"2005-01-01"} -->
+<!-- {"label":"§ 187","id":"NOR40072367","since":"2010-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-Beglaubigung von Abschriften
-§ 187. (1) Auf Antrag ist die Übereinstimmung einer Abschrift oder sonstigen Kopie mit der vorgelegten, für das Gericht eindeutig lesbaren Urkunde zu bestätigen.
-(2) Im Beglaubigungsvermerk ist jedenfalls anzuführen
+**Beglaubigung von Abschriften und Ausdrucken**
+§ 187. (1) Auf Antrag ist die Übereinstimmung der vorgelegten, für das Gericht nach Maßgabe seiner technischen Ausstattung auch eindeutig lesbaren
+- 1. Papierurkunde mit deren elektronischer oder sonstiger Abschrift (Kopie) oder
+- 2. elektronischen Urkunde mit deren Papierausdruck
+durch einen Beglaubigungsvermerk zu bestätigen. Dieser ist entsprechend dem Antrag entweder auf der bei Gericht angefertigten oder genau geprüften Papierabschrift oder sonstigen Papierkopie der Papierurkunde beziehungsweise auf dem bei Gericht angefertigten Papierausdruck der elektronischen Urkunde anzubringen (beglaubigte Papierabschrift) oder nach Maßgabe der technischen und personellen Möglichkeiten der elektronischen Abschrift einer Papierurkunde beizufügen (beglaubigte elektronische Abschrift).
+(2) Im Beglaubigungsvermerk sind jedenfalls anzuführen
 - 1. Ort und Tag der Beglaubigung;
-- 2. ob die vorgewiesene Urkunde eine Urschrift, Ausfertigung oder Kopie ist;
-- 3. ob die Kopie die ganze Urkunde oder nur einen Teil davon wiedergibt.
-(3) Ergeben sich die folgenden Umstände nicht ohnehin eindeutig aus der Kopie, so ist weiters anzuführen,
-- 1. ob und mit welchen Sicherheitsmerkmalen oder Stampiglien die Urkunde versehen ist;
+- 2. ob die vorgewiesene Urkunde eine Papierurkunde oder elektronische Urkunde, eine Urschrift, Ausfertigung, Abschrift, eine sonstige Kopie oder ein Ausdruck ist;
+- 3. ob die Kopie, die Abschrift oder der Ausdruck die ganze Urkunde oder nur einen Teil davon wiedergibt.
+(3) Ergeben sich die folgenden Umstände nicht ohnehin eindeutig aus der Kopie, der Abschrift oder dem Ausdruck, so ist weiters anzuführen,
+- 1. ob und mit welchen Signaturen, Sicherheitsmerkmalen oder Stampiglien die Urkunde versehen ist;
 - 2. gegebenenfalls, dass sie zerrissen oder sonst nach ihrer äußeren Form auffallend bedenklich ist;
-- 3. gegebenenfalls, dass in ihr Stellen geändert, durchgestrichen, eingeschaltet oder am Rand hinzugesetzt sind.
+- 3. gegebenenfalls, dass in ihr Stellen erkennbar geändert, durchgestrichen, eingeschaltet oder am Rand hinzugesetzt sind.
+(4) Beglaubigte Abschriften sind mit Zustimmung der Partei in das Beglaubigungsarchiv der Justiz einzustellen. Die Berechtigung zur Einsicht in die in das Beglaubigungsarchiv der Justiz eingestellten beglaubigten elektronischen Abschriften kommt dem Antragsteller und den von ihm ermächtigten Personen zu. Diesen ist gemäß § 91b Abs. 2 GOG Zugang zu den Urkunden zu gewähren.
+(5) Im Übrigen sind die §§ 91b und 91d GOG anzuwenden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40046816","since":"2005-01-01"} -->
+<!-- {"label":"§ 188","id":"NOR40072368","since":"2010-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-Beglaubigung von Unterschriften
-§ 188. (1) Auf Antrag ist die Echtheit einer Unterschrift (firmenmäßigen Zeichnung) oder eines Handzeichens zu beglaubigen, wenn der Antragsteller
-- 1. seine Identität durch eines der im § 55 Notariatsordnung genannten Mittel ausweist und
-- 2. die Unterschrift oder das Handzeichen vor Gericht setzt oder ausdrücklich anerkennt, dass die Unterschrift oder das Handzeichen von ihm stammt.
-(2) Darüber ist ein Protokoll aufzunehmen, das auch den Gegenstand der Urkunde und den Ausweis mit Ausstellungsdatum und ausstellender Behörde zu bezeichnen hat. Das Protokoll ist vom Antragsteller zu unterschreiben oder unter Beiziehung zweier Zeugen, von denen einer den Namen des Unterzeichneten beisetzt, mit seinem Handzeichen zu versehen.
-(3) Der Beglaubigungsvermerk hat den Vor- und Familiennamen sowie die Anschrift des Antragstellers zu enthalten. Auf Verlangen des Antragstellers, in Grundbuchssachen auch von Amts wegen, ist der Tag - auf besonderen Wunsch auch der Ort - seiner Geburt in den Beglaubigungsvermerk aufzunehmen.
+**Beglaubigung von Unterschriften**
+§ 188. (1) Auf Antrag ist die Echtheit einer händischen Unterschrift (firmenmäßigen Zeichnung) oder eines Handzeichens auf einer Papierurkunde oder nach Maßgabe der technischen und personellen Möglichkeiten die Echtheit einer elektronischen Signatur (firmenmäßigen Zeichnung) auf einer elektronisch errichteten Urkunde durch einen Beglaubigungsvermerk zu bestätigen, wenn der Antragsteller
+- 1. seine Identität und gegebenenfalls auch sein Geburtsdatum durch eines der im § 55 Notariatsordnung genannten Mittel ausweist und
+- 2. im Falle der Verwendung einer elektronischen Signatur auch nachweist, dass die elektronische Signatur ihm zugeordnet ist, und
+- 3. er die Unterschrift oder das Handzeichen beziehungsweise die Signatur vor Gericht setzt oder ausdrücklich anerkennt, dass die Unterschrift oder das Handzeichen oder die Signatur von ihm stammt.
+Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurkunde (beglaubigte Papierurkunde) anzubringen oder der elektronischen Urkunde beizufügen (beglaubigte elektronische Urkunde). Im Falle elektronisch unterfertigter Urkunden hat die Beglaubigung der Unterschrift in elektronischer Form unter Verwendung der elektronischen Signatur der Justiz zu erfolgen. Die beglaubigten Urkunden sind mit Zustimmung der Partei in das Beglaubigungsarchiv der Justiz einzustellen. Falls der Antragsteller nicht anderes bestimmt, sind die Urkunden im Beglaubigungsarchiv der Justiz mindestens zehn Jahre aufzubewahren.
+(2) Sämtliche nach den Bestimmungen dieses Hauptstückes beglaubigten elektronischen Signaturen entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
+(3) Über die Beglaubigung ist ein gerichtliches Protokoll aufzunehmen, das den Ausweis mit Ausstellungsdatum und ausstellender Behörde und den Gegenstand der Urkunde zu bezeichnen hat. Das Protokoll ist vom Antragsteller zu unterschreiben. Kann der Antragsteller nicht schreiben, so hat er unter Beiziehung zweier Zeugen, von denen einer den Namen des Unterzeichneten beisetzt dem Protokoll sein Handzeichen beizufügen.
+(4) Der Beglaubigungsvermerk hat den Vor- und Familiennamen sowie die Anschrift des Antragstellers zu enthalten. Auf Verlangen des Antragstellers, in Grundbuchssachen auch von Amts wegen, ist der Tag auf besonderen Wunsch auch der Ort seiner Geburt in den Beglaubigungsvermerk aufzunehmen. Auf die Aufnahme in das Beglaubigungsarchiv der Justiz ist im Beglaubigungsvermerk hinzuweisen. Das Protokoll kann sich auf einen Hinweis über die Aufnahme in das Beglaubigungsarchiv beschränken, wenn auch der Identitätsnachweis des Antragstellers in elektronischer Form (insbesondere eingescannt) aufbewahrt werden kann.
+(5) Die Berechtigung zur Einsicht in die in das Beglaubigungsarchiv der Justiz eingestellten beglaubigten Urkunden kommt dem Antragsteller und den von ihm ermächtigten Personen zu. Diesen ist gemäß § 91b Abs. 2 GOG Zugang zu den Urkunden zu gewähren.
+(6) Im Übrigen sind die §§ 91b und 91d GOG anzuwenden.
+(7) Von den Gerichten ausgestellte öffentliche Urkunden, die den Namen des gerichtlichen Entscheidungsorgans enthalten, sind durch Beifügung der elektronischen Signatur der Justiz zu beglaubigen.
+(8) Der Bundesminister für Justiz wird ermächtigt, mit Verordnung nähere Regelungen festzulegen für
+- 1. die händische und die elektronische Beglaubigung von Unterschriften (Abs. 1 bis 5) und gerichtlichen Urkunden (Abs. 7), die Beglaubigung von Abschriften und Ausdrucken (§ 187) sowie die Überbeglaubigung (§ 189) jeweils durch Richter oder die hiezu bestimmten Beamten des Fachdienstes,
+- 2. die Form und Gestaltung der Beglaubigungsvermerke und der Registerführung.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40046817","since":"2005-01-01"} -->
+<!-- {"label":"§ 189","id":"NOR40072369","since":"2010-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-Überbeglaubigung
-§ 189. Auf Antrag hat der Präsident des Gerichtshofs erster Instanz öffentliche Urkunden, die Gerichte oder Notare seines Sprengels ausgestellt haben, durch die Bestätigung der Echtheit der Unterschrift und des Siegels des Ausstellers zu beglaubigen.
+**Überbeglaubigung**
+§ 189. Auf Antrag hat der Präsident des Landesgerichts öffentliche Urkunden, die Gerichte oder Notare seines Sprengels ausgestellt haben, durch Bestätigung der Echtheit der Unterschrift und gegebenenfalls des Siegels des Ausstellers zu beglaubigen. Die Bestätigung der Authentizität und Integrität der elektronischen Signatur der Justiz erfolgt durch die Beglaubigung im Wege der sicheren elektronischen Signatur. § 188 gilt sinngemäß.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40046818","since":"2005-01-01"} -->
+<!-- {"label":"§ 190","id":"NOR40072370","since":"2010-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
 
-Beglaubigung von Übersetzungen
-§ 190. (1) Die genaue Übereinstimmung einer Übersetzung mit dem Original ist von einem allgemein beeideten und gerichtlich zertifizierten Dolmetsch unter Beifügung des Datums der Übersetzung, der Unterschrift und des Siegels des Dolmetsches zu beglaubigen. Der Bundesminister für Justiz wird ermächtigt, mit Verordnung nähere Regelungen über Form und Gestaltung derartiger Übersetzungen sowie der Beglaubigungsvermerke zu erlassen.
+**Beglaubigung von Übersetzungen**
+§ 190. (1) Die genaue Übereinstimmung einer Übersetzung mit dem Original ist von einem allgemein beeideten und gerichtlich zertifizierten Dolmetsch unter Beifügung des Datums der Übersetzung, der Unterschrift und des Siegels des Dolmetsches (§§ 14, 8 Abs. 5 SDG) zu beglaubigen. Der Bundesminister für Justiz wird ermächtigt, mit Verordnung nähere Regelungen über Form und Gestaltung derartiger Übersetzungen sowie der Beglaubigungsvermerke zu erlassen.
 (2) Kann ein allgemein beeideter und gerichtlich zertifizierter Dolmetsch nicht beigezogen werden, so hat das Gericht eine dazu befähigte Person als Dolmetsch zu beeiden.
 
 ## § 199
