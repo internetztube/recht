@@ -444,7 +444,7 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 (4) Die bedingte Nachsicht anderer vorbeugender Maßnahmen ist unzulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40093637","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 46","id":"NOR40114230","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Bedingte Entlassung aus einer Freiheitsstrafe**
 §46. (1) Hat ein Verurteilter die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe oder des nicht bedingt nachgesehenen Teils einer solchen Strafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, sobald unter Berücksichtigung der Wirkung von Maßnahmen gemäß §§50 bis 52 anzunehmen ist, dass der Verurteilte durch die bedingte Entlassung nicht weniger als durch die weitere Verbüßung der Strafe von der Begehung strafbarer Handlungen abgehalten wird.
@@ -586,7 +586,7 @@ oder nur mit Geldstrafe bedroht ist.
 (4) Mit dem Eintritt der Verjährung werden auch die Abschöpfung der Bereicherung, der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40105135","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40114231","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Verlängerung der Verjährungsfrist**
 §58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im §57 Abs.2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
@@ -740,7 +740,7 @@ in allen übrigen Fällen.
 § 71. Auf der gleichen schädlichen Neigung beruhen mit Strafe bedrohte Handlungen, wenn sie gegen dasselbe Rechtsgut gerichtet oder auf gleichartige verwerfliche Beweggründe oder auf den gleichen Charaktermangel zurückzuführen sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12040593","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 72","id":"NOR40114218","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Angehörige**
 §72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte und dessen Geschwister, ihre Geschwister und deren Ehegatten, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres unehelichen Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, ihr Vormund und ihre Mündel zu verstehen.
@@ -878,7 +878,7 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Zieht die Tat eine schwere Dauerfolge (§ 85) nach sich, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von fünf bis zu zehn Jahren zu bestrafen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40077294","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 88","id":"NOR40114219","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Fahrlässige Körperverletzung**
 § 88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
@@ -1038,7 +1038,7 @@ mit dem Vorsatz, dass sie sexuell, durch Organentnahme oder in ihrer Arbeitskraf
 (2) Die Tat ist nicht rechtswidrig, wenn die Anwendung der Gewalt oder Drohung als Mittel zu dem angestrebten Zweck nicht den guten Sitten widerstreitet.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40077295","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 106","id":"NOR40114220","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Schwere Nötigung**
 §106. (1) Wer eine Nötigung begeht, indem er
@@ -1153,14 +1153,14 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 § 116. Handlungen nach dem § 111 oder dem § 115 sind auch strafbar, wenn sie gegen den Nationalrat, den Bundesrat, die Bundesversammlung oder einen Landtag, gegen das Bundesheer, eine selbständige Abteilung des Bundesheeres oder gegen eine Behörde gerichtet sind und öffentlich begangen werden. Die Bestimmungen der §§ 111 Abs. 3, 112 und 114 gelten auch für solche strafbare Handlungen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40093003","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 117","id":"NOR40110121","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Berechtigung zur Anklage**
 § 117. (1) Die strafbaren Handlungen gegen die Ehre sind nur auf Verlangen des in seiner Ehre Verletzten zu verfolgen. Sie sind jedoch von Amts wegen zu verfolgen, wenn sie gegen den Bundespräsidenten, gegen den Nationalrat, den Bundesrat, die Bundesversammlung oder einen Landtag, gegen das Bundesheer, eine selbständige Abteilung des Bundesheeres oder gegen eine Behörde gerichtet sind. Zur Verfolgung ist die Ermächtigung der beleidigten Person, des beleidigten Vertretungskörpers oder der beleidigten Behörde, zur Verfolgung wegen einer Beleidigung des Bundesheeres oder einer selbständigen Abteilung des Bundesheeres die Ermächtigung des Bundesministers für Landesverteidigung einzuholen.
 (2) Wird eine strafbare Handlung gegen die Ehre wider einen Beamten oder wider einen Seelsorger einer im Inland bestehenden Kirche oder Religionsgesellschaft während der Ausübung seines Amtes oder Dienstes begangen, so hat die Staatsanwaltschaft den Täter mit Ermächtigung des Verletzten und der diesem vorgesetzten Stelle innerhalb der sonst dem Verletzten für das Verlangen nach Verfolgung offenstehenden Frist zu verfolgen. Das gleiche gilt, wenn eine solche Handlung gegen eine der genannten Personen in Beziehung auf eine ihrer Berufshandlungen in einem Druckwerk, im Rundfunk oder sonst auf eine Weise begangen wird, daß sie einer breiten Öffentlichkeit zugänglich wird.
 (3) Der Täter ist wegen einer im § 115 mit Strafe bedrohten Handlung mit Ermächtigung des Verletzten von der Staatsanwaltschaft zu verfolgen, wenn sich die Tat gegen den Verletzten wegen seiner Zugehörigkeit zu einer der im § 283 Abs. 1 bezeichneten Gruppen richtet und entweder in einer Mißhandlung oder Bedrohung mit einer Mißhandlung oder in einer die Menschenwürde verletzenden Beschimpfung oder Verspottung besteht.
 (4) In den Fällen der Abs. 2 und 3 ist der Verletzte jederzeit berechtigt, sich der Anklage anzuschließen. Verfolgt die Staatsanwaltschaft eine solche strafbare Handlung nicht oder tritt er von der Verfolgung zurück, so ist der Verletzte selbst zur Anklage berechtigt.
-(5) Richtet sich eine der in den §§ 111, 113 und 115 mit Strafe bedrohten Handlungen gegen die Ehre eines Verstorbenen oder Verschollenen, so sind sein Ehegatte, seine Verwandten in gerader Linie und seine Geschwister berechtigt, die Verfolgung zu verlangen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 98/2009)
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40093004","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -1356,7 +1356,7 @@ mit dem Vorsatz herstellt, einführt, vertreibt, veräußert, sonst zugänglich 
 (2) Wer die Tat an einer der im § 126 Abs. 1 Z 1 bis 6 genannten Sachen oder an einer Sache begeht, deren Wert 3 000 Euro übersteigt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer die Tat an einer Sache begeht, deren Wert 50 000 Euro übersteigt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40059225","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 136","id":"NOR40114221","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Unbefugter Gebrauch von Fahrzeugen**
 §136. (1) Wer ein Fahrzeug, das zum Antrieb mit Maschinenkraft eingerichtet ist, ohne Einwilligung des Berechtigten in Gebrauch nimmt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
@@ -1394,7 +1394,7 @@ begeht.
 § 140. Wer, bei einem Eingriff in fremdes Jagd- oder Fischereirecht auf frischer Tat betreten, Gewalt gegen eine Person anwendet oder sie mit einer gegenwärtigen Gefahr für Leib oder Leben (§ 89) bedroht, um sich oder einem Dritten die Beute zu erhalten, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wenn die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85) oder den Tod eines Menschen zur Folge hat, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12029685","since":"1975-01-01"} -->
+<!-- {"label":"§ 141","id":"NOR40114222","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Entwendung**
 §141. (1) Wer aus Not, aus Unbesonnenheit oder zur Befriedigung eines Gelüstes eine Sache geringen Wertes einem anderen entzieht oder sich oder einem Dritten zueignet, ist, wenn die Tat sonst als Diebstahl, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernde Sachentziehung oder Eingriff in fremdes Jagdrecht oder Fischereirecht strafbar wäre und es sich nicht um einen der Fälle der §§129, 131, 138 Z2 und 3 und 140 handelt, mit Freiheitsstrafe bis zu einem Monat oder mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
@@ -1442,7 +1442,7 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 § 146. Wer mit dem Vorsatz, durch das Verhalten des Getäuschten sich oder einen Dritten unrechtmäßig zu bereichern, jemanden durch Täuschung über Tatsachen zu einer Handlung, Duldung oder Unterlassung verleitet, die diesen oder einen anderen am Vermögen schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40059227","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 147","id":"NOR40114232","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Schwerer Betrug**
 §147. (1) Wer einen Betrug begeht, indem er zur Täuschung
@@ -1476,7 +1476,7 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12029695","since":"1975-01-01"} -->
+<!-- {"label":"§ 150","id":"NOR40114223","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Notbetrug**
 §150. (1) Wer einen Betrug mit nur geringem Schaden aus Not begeht, ist, wenn es sich nicht um einen der Fälle der §§147 und 148 handelt, mit Freiheitsstrafe bis zu einem Monat oder mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
@@ -1665,7 +1665,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Wenn ohne Zutun des Täters wesentliche Vermögensbestandteile, auf die sich die Geldwäscherei bezogen hat, sichergestellt werden, ist der Täter nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich um die Sicherstellung bemüht hat.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40033818","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 166","id":"NOR40114224","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begehung im Familienkreis**
 §166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, eine Störung der Funktionsfähigkeit eines Computersystems, einen Diebstahl mit Ausnahme der in den §§129 Z4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§138 Z2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
@@ -1998,7 +1998,7 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 § 191. Wer wissentlich eine Bestattungsfeier durch einen Lärm, der geeignet ist, berechtigtes Ärgernis zu erregen, oder durch ein anderes solches Verhalten stört, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12029741","since":"1975-01-01"} -->
+<!-- {"label":"§ 192","id":"NOR40114225","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Neunter Abschnitt**
 **Strafbare Handlungen gegen Ehe und Familie**
@@ -2885,7 +2885,7 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 § 289. Wer außer in den Fällen des § 288 Abs. 3 und 4 vor einer Verwaltungsbehörde als Zeuge bei seiner förmlichen Vernehmung zur Sache falsch aussagt oder als Sachverständiger einen falschen Befund oder ein falsches Gutachten erstattet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR40093011","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 290","id":"NOR40114226","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Aussagenotstand**
 § 290. (1) Wer eine falsche Beweisaussage (§§ 288, 289) ablegt, um von sich oder einem Angehörigen Schande oder die Gefahr strafrechtlicher Verfolgung oder eines unmittelbaren und bedeutenden vermögensrechtlichen Nachteils abzuwenden, ist nicht zu bestrafen, wenn er von der Verbindlichkeit zur Ablegung eines Zeugnisses befreit war oder hätte befreit werden können und wenn er
@@ -2922,7 +2922,7 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 § 292b. Wegen falschen Vermögensverzeichnisses (§ 292a) ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die falschen Angaben richtigstellt oder die unvollständigen ergänzt, sofern nicht bereits die Befriedigung eines Gläubigers vereitelt oder geschmälert wurde.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40093013","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 293","id":"NOR40114233","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Fälschung eines Beweismittels**
 §293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, wenn die Tat nicht nach den §§223, 224, 225 oder 230 mit Strafe bedroht ist.

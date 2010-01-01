@@ -2751,7 +2751,7 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 ## § 282
 <!-- {"label":"§ 282","id":"NOR40110150","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-§ 282. (1) Zugunsten des Angeklagten kann die Nichtigkeitsbeschwerde sowohl von ihm selbst als auch von seinem Ehegatten, seinen Verwandten in auf- und absteigender Linie und seinem gesetzlichen Vertreter und vom Staatsanwalte, gegen seinen Willen aber nur im Falle der Minderjährigkeit von den Eltern und vom gesetzlichen Vertreter ergriffen werden. Soweit es sich um die Beurteilung der geltend gemachten Nichtigkeitsgründe handelt, ist die zugunsten des Angeklagten von anderen ergriffene Nichtigkeitsbeschwerde als von ihm selbst eingelegt anzusehen.
+§ 282. (1) Zugunsten des Angeklagten kann die Nichtigkeitsbeschwerde sowohl von ihm selbst als auch von seinem gesetzlichen Vertreter und von der Staatsanwaltschaft ergriffen werden. Soweit es sich um die Beurteilung der geltend gemachten Nichtigkeitsgründe handelt, ist die zugunsten des Angeklagten von anderen ergriffene Nichtigkeitsbeschwerde als von ihm selbst eingelegt anzusehen.
 (2) Zum Nachteile des Angeklagten kann die Nichtigkeitsbeschwerde nur vom Staatsanwalt oder vom Privatankläger sowie vom Privatbeteiligten, jedoch von diesem nur im Fall eines Freispruchs und aus dem Grund des § 281 Abs. 1 Z 4 ergriffen werden. Der Privatbeteiligte kann den zuvor angeführten Nichtigkeitsgrund überdies nur insoweit geltend machen, als er wegen des Freispruchs auf den Zivilrechtsweg verwiesen wurde und erkennbar ist, dass die Abweisung eines von ihm in der Hauptverhandlung gestellten Antrags einen auf die Geltendmachung seiner privatrechtlichen Ansprüche nachteiligen Einfluss zu üben vermochte.
 
 ## § 283
@@ -3971,7 +3971,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 ## § 465
 <!-- {"label":"§ 465","id":"NOR40110151","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
-§ 465. (1) Zugunsten des Angeklagten kann die Berufung sowohl von ihm selbst als auch von seinem Ehegatten, seinen Verwandten in auf- und absteigender Linie, seinem gesetzlichen Vertreter und im Falle der Minderjährigkeit des Angeklagten von seinen Eltern und seinem gesetzlichen Vertreter auch gegen seinen Willen ergriffen werden. Die Staatsanwaltschaft kann stets auch gegen den Willen des Angeklagten zu dessen Gunsten die Berufung ergreifen.
+§ 465. (1) Zugunsten des Angeklagten kann die Berufung sowohl von ihm selbst als auch von seinem gesetzlichen Vertreter ergriffen werden. Die Staatsanwaltschaft kann stets auch gegen den Willen des Angeklagten zu dessen Gunsten die Berufung ergreifen.
 (2) Erben des Angeklagten, die nicht in einem der erwähnten Verhältnisse zum Angeklagten standen, können die Berufung nur wegen der im Urteil allenfalls enthaltenen Entscheidung über privatrechtliche Ansprüche ergreifen oder fortsetzen.
 (3) Zum Nachteile des Angeklagten kann die Berufung nur vom Ankläger und vom Privatbeteiligten, von diesem aber nur wegen Nichtigkeit unter den in § 282 Abs. 2 geregelten Voraussetzungen und wegen seiner privatrechtlichen Ansprüche ergriffen werden.
 
