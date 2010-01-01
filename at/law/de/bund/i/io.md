@@ -318,14 +318,14 @@ Anfechtbar sind:
 - 4. die im letzten Jahre vor der Konkurseröffnung vom Gemeinschuldner eingegangenen Kauf-, Tausch- und Lieferungsverträge, sofern der andere Teil in dem Geschäfte eine die Gläubiger benachteiligende Vermögensverschleuderung erkannte oder erkennen mußte.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12023270","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 29","id":"NOR40108889","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
-Anfechtung unentgeltlicher und ihnen gleichgestellter Verfügungen.
-§29.
+**Anfechtung unentgeltlicher und ihnen gleichgestellter Verfügungen.**
+**§29.**
 Anfechtbar sind folgende, in den letzten zwei Jahren vor der Konkurseröffnung vorgenommene Rechtshandlungen:
 - 1. unentgeltliche Verfügungen des Gemeinschuldners, soweit es sich nicht um die Erfüllung einer gesetzlichen Verpflichtung, um gebräuchliche Gelegenheitsgeschenke oder um Verfügungen in angemessener Höhe handelt, die zu gemeinnützigen Zwecken gemacht wurden oder durch die einer sittlichen Pflicht oder Rücksichten des Anstandes entsprochen worden ist;
-- 2. der Erwerb von Sachen des Gemeinschuldners zufolge obrigkeitlicher Verfügung, wenn das Entgelt aus den Mitteln des Gemeinschuldners geleistet worden ist. Sind diese Sachen von nahen Angehörigen des Gemeinschuldners erworben worden, so wird vermutet, daß das Entgelt aus den Mitteln des Gemeinschuldners geleistet worden ist;
-- 3. die Sicherstellung oder Rückstellung des Heiratsgutes, soweit der Gemeinschuldner dazu weder durch einen bei Eingehung der Ehe oder bei Bestellung des Heiratsgutes geschlossenen Vertrag noch im Falle der Beendigung der ehelichen Gemeinschaft durch das Gesetz verpflichtet war, ferner die Sicherstellung oder Ausfolgung der Widerlage oder des Witwengehaltes.
+- 2. der Erwerb von Sachen des Gemeinschuldners zufolge obrigkeitlicher Verfügung, wenn das Entgelt aus den Mitteln des Gemeinschuldners geleistet worden ist. Sind diese Sachen von nahen Angehörigen des Gemeinschuldners erworben worden, so wird vermutet, daß das Entgelt aus den Mitteln des Gemeinschuldners geleistet worden ist.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 75/2009)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12023271","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -548,14 +548,6 @@ Innerhalb gleicher Gruppen sind die Masseforderungen verhältnismäßig zu befri
 **§54.**
 (1) Die bis zur Konkurseröffnung entstandenen Nebengebühren stehen mit den Forderungen im gleichen Range.
 (2) Forderungen auf Ersatz einer für den Gemeinschuldner bezahlten Schuld genießen den Rang der bezahlten Forderung.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12023296","since":"1983-01-01"} -->
-
-Forderungen der Ehegattin des Gemeinschuldners.
-§55.
-(1) Auf die Bestimmung des §1226 a. b. G. B. über den Beweis der Übergabe des Heiratsgutes kann sich die Ehegattin des Gemeinschuldners nur berufen, wenn die über den Empfang des Heiratsgutes in gesetzlicher Form errichtete Urkunde entweder zur Zeit der Empfangnahme oder spätestens zwei Jahre vor der Konkurseröffnung ausgestellt worden ist.
-(2) Das Datum einer Privaturkunde über den Empfang des Heiratsgutes stellt für sich allein diesen Beweis nicht her.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40070466","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -2747,7 +2739,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 §253. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40105074","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 254","id":"NOR40108890","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Inkrafttreten**
 §254. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
@@ -2757,6 +2749,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (5) §183 Abs.2 und §192 in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 treten mit 1.Jänner 2008 in Kraft.
 (6) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2008 tritt mit 1.Juli 2008 in Kraft.
 (7) §176 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.30/2009 tritt mit 1.April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31.März 2009 liegt.
+(8)Die Aufhebungen des §29 Z3 und des §55 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1.Jänner 2010 in Kraft; §29 Z 3 ist auf Rechtshandlungen weiterhin anzuwenden, die vor dem 1. Jänner 2010 vorgenommen werden, §55 auf davor gewährte Heiratsgüter.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
@@ -2879,6 +2872,23 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 (5) Art. I Z 44 und 51 (§§ 173a und 191 KO) treten mit 1. Jänner 2000 in Kraft. Bis zu diesem Zeitpunkt sind die in § 71b Abs. 1, § 74 Abs. 1, § 80 Abs. 1, § 91 Abs. 2, §§ 91a, 107 Abs. 2, § 114a Abs. 3, § 145 Abs. 2, § 148a Abs. 2, § 152 Abs. 2, § 157c Abs. 3, § 157d Abs. 5, § 157g Abs. 1, § 174 Abs. 2 und 3, § 211 Abs. 4, § 213 Abs. 6 und § 216 Abs. 4 KO sowie die in § 3 Abs. 2, § 4 Abs. 1, § 29 Abs. 1, § 60 Abs. 3, § 61 Abs. 5, § 64 Abs. 1 und § 65 Abs. 2 AO angeordneten öffentlichen Bekanntmachungen durch Anschlag an der Gerichtstafel des Gerichts, das den Beschluß faßte, sowie durch Veröffentlichungen im Amtsblatt zur Wiener Zeitung und, wenn es sich nicht um ein Schuldenregulierungsverfahren handelt, auch im Zentralblatt für die Eintragungen in das Firmenbuch in der Republik Österreich vorzunehmen, die bei geringfügigen Konkursen, sofern es sich nicht um die Eröffnung oder Aufhebung des Konkurses handelt, unterbleiben können; die nach § 121 Abs. 3, § 130 Abs. 1 und 4, § 200 Abs. 2 und 3, § 205 Abs. 2 KO und § 69 Abs. 3 AO angeordneten öffentlichen Bekanntmachungen durch Anschlag an der Gerichtstafel des Gerichtes, das den Beschluß faßte, vorzunehmen. Für das Eintreten der in § 2 KO und in den §§ 7 und 69 Abs. 3 AO sowie in § 85 BWG angeordneten Rechtswirkungen ist auf den Anschlag an der Gerichtstafel abzustellen.
 (6) Art. I bis III sind, soweit Abs. 2 bis 5, 9 und 10 nichts anderes bestimmen, auf Verfahren (Konkurs, Anschlußkonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. September 1997 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
 (Anm.: Abs. 7 bis 13 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109635","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 29 und 254, RGBl. Nr. 337/1914)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109636","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 29 und 254, RGBl. Nr. 337/1914)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160182","since":"1992-03-01"} -->
