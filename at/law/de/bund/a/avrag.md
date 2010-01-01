@@ -165,7 +165,7 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, der Instandhaltung, dem Umbau oder dem Abriß von Bauwerken dienen, insbesondere mit Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltung (Maler- und Reinigungsarbeiten), Sanierung, Reparaturen und Installationen an Anlagen in Kraftwerken beschäftigt sind, gelten die Abs. 1 und 3 jedenfalls ab dem ersten Tag der Beschäftigung in Österreich.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40091872","since":"2008-01-01","amended_by":"BGBl. I Nr. 78/2007"} -->
+<!-- {"label":"§ 7b","id":"NOR40115094","since":"2010-01-01","amended_by":"BGBl. I Nr. 150/2009"} -->
 
 **Ansprüche gegen ausländische Arbeitgeber mit Sitz in einem**
 **EWR-Mitgliedstaat**
@@ -273,7 +273,7 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (4) Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses kürzer als zwei Jahre gedauert, so ist bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung die frühere Arbeitszeit des Arbeitnehmers vor dem Wirksamwerden der Vereinbarung nach Abs. 2 zugrunde zu legen. Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses länger als zwei Jahre gedauert, so ist sofern keine andere Vereinbarung abgeschlossen wird bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung für die Ermittlung des Monatsentgeltes vom Durchschnitt der während der für die Abfertigung maßgeblichen Dienstjahre geleisteten Arbeitszeit auszugehen. Bei der Berechnung der Abfertigung nach dem BUAG ist bei der Berechnung der Stundenzahl nach § 13d Abs. 3 BUAG vorzugehen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40075984","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"§ 14a","id":"NOR40115090","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Sterbebegleitung**
 § 14a. (1) Der Arbeitnehmer kann schriftlich eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 16 Abs. 1 letzter Satz UrlG für einen bestimmten, drei Monate nicht übersteigenden Zeitraum unter Bekanntgabe von Beginn und Dauer verlangen, auch wenn kein gemeinsamer Haushalt mit dem nahen Angehörigen gegeben ist. Eine solche Maßnahme kann auch für die Sterbebegleitung von Geschwistern, Schwiegereltern, Schwiegerkindern, Wahl- und Pflegeeltern und von leiblichen Kindern des anderen Ehegatten oder Lebensgefährten verlangt werden. Der Arbeitnehmer kann eine Verlängerung der Maßnahme schriftlich verlangen, wobei die Gesamtdauer der Maßnahme sechs Monate nicht überschreiten darf.
@@ -283,12 +283,13 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (5) Fallen in das jeweilige Arbeitsjahr Zeiten einer Freistellung gegen Entfall des Arbeitsentgelts, so gebührt ein Urlaub, soweit dieser noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer der Freistellung von der Arbeitsleistung verkürzten Arbeitsjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
 (6) Der Arbeitnehmer behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 in den Kalenderjahren, in die Zeiten einer Freistellung gegen Entfall des Arbeitsentgelts fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für den Arbeitnehmer günstigere Regelungen werden dadurch nicht berührt.
 (7) Wird das Arbeitsverhältnis während der Inanspruchnahme der Maßnahme oder der Verlängerung beendet, ist bei der Berechnung einer gesetzlich zustehenden Abfertigung die frühere Arbeitszeit des Arbeitnehmers vor dem Wirksamwerden der Maßnahme zugrunde zu legen. Bei der Berechnung der Abfertigung nach dem BUAG ist bei der Berechnung der Stundenzahl nach § 13d Abs. 3 BUAG vorzugehen. Erfolgt die Beendigung des Arbeitsverhältnisses während einer Freistellung von der Arbeitsleistung, ist bei der Berechnung der Ersatzleistung gemäß § 10 UrlG das für den letzten Monat vor Antritt der Freistellung von der Arbeitsleistung gebührende Entgelt zugrunde zu legen.
+(8) Für Kinder seines eingetragenen Partners hat der Arbeitnehmer nach Maßgabe der Abs. 1 bis 7 insoweit Anspruch auf Sterbebegleitung, als diese aus wichtigen wirtschaftlichen oder persönlichen Gründen kein Elternteil übernehmen kann.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40075985","since":"2006-03-18","amended_by":"BGBl. I Nr. 36/2006"} -->
+<!-- {"label":"§ 14b","id":"NOR40115091","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begleitung von schwersterkrankten Kindern**
-§ 14b. § 14a ist auch bei der Begleitung von im gemeinsamen Haushalt lebenden, schwersterkrankten Kindern (Wahl-, Pflegekindern oder leiblichen Kindern des anderen Ehegatten oder Lebensgefährten) des Arbeitnehmers anzuwenden. Abweichend von § 14a Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum verlangt werden; bei einer Verlängerung der Maßnahme darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+§ 14b. § 14a ist auch bei der Begleitung von im gemeinsamen Haushalt lebenden, schwersterkrankten Kindern (Wahl-, Pflegekindern oder leiblichen Kindern des anderen Ehegatten, des eingetragenen Partners oder Lebensgefährten) des Arbeitnehmers anzuwenden. Abweichend von § 14a Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum verlangt werden; bei einer Verlängerung der Maßnahme darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40028942","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->

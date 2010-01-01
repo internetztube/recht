@@ -13,10 +13,8 @@ language_status: "official"
 # Bundesbahn-Pensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115917","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40115901","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Artikel 12**
-**Bundesgesetz über die Pensionsversorgung der Beamten der Österreichischen Bundesbahnen – Bundesbahn-Pensionsgesetz (BB-PG)**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt
 - 1. die Versetzung in den dauernden Ruhestand der Angestellten der Österreichischen Bundesbahnen, für die § 67 Abs. 3 der Allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB) gilt bzw. die gemäß § 67 Abs. 7 oder 8 AVB übergeleitet wurden, sowie der gemäß § 65 Abs. 3 Z 5 AVB gleichgestellten Bediensteten der Österreichischen Bundesbahnen,
@@ -26,15 +24,15 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (2) Bundesbahnbeamte i. R. im Sinne dieses Bundesgesetzes sind
 - 1. Beamte, die vor In-Kraft-Treten der AVB in den Ruhestand versetzt wurden und
 - 2. Angestellte der Österreichischen Bundesbahnen, auf die § 67 Abs. 3, 7 oder 8 AVB Anwendung findet und die nach In-Kraft Treten der AVB in den Ruhestand versetzt wurden.
-(3) Hinterbliebene sind der überlebende Ehegatte, die Kinder und der frühere Ehegatte des verstorbenen Beamten.
-(4) Überlebender Ehegatte (Witwe, Witwer) ist, wer im Zeitpunkt des Todes des Beamten mit diesem verheiratet gewesen ist.
+(3) Hinterbliebene sind die überlebende Ehegattin oder der überlebende Ehegatte oder der überlebende eingetragene Partner oder die überlebende eingetragene Partnerin, die Kinder und die frühere Ehegattin oder der frühere Ehegatte oder der frühere eingetragene Partner oder die frühere eingetragene Partnerin des verstorbenen Beamten oder der verstorbenen Beamtin.
+(4) Überlebender Ehegatte (Witwe, Witwer) ist, wer im Zeitpunkt des Todes des Beamten mit diesem verheiratet gewesen ist. Überlebende eingetragene Partnerin oder überlebender eingetragener Partner ist, wer im Zeitpunkt des Todes der Beamtin oder des Beamten mit dieser oder diesem in eingetragener Partnerschaft gelebt hat.
 (5) Kinder sind
 - a) die ehelichen Kinder,
 - b) die legitimierten Kinder,
 - c) die Wahlkinder,
 - d) die unehelichen Kinder und
 - e) die Stiefkinder.
-(6) Früherer Ehegatte ist, wessen Ehe mit dem Beamten für nichtig erklärt, aufgehoben oder geschieden worden ist.
+(6) Früherer Ehegatte ist, wessen Ehe mit dem Beamten für nichtig erklärt, aufgehoben oder geschieden worden ist. Frühere eingetragene Partnerin oder früherer eingetragener Partner ist, wessen eingetragene Partnerschaft mit der Beamtin oder dem Beamten für nichtig erklärt oder aufgelöst worden ist.
 (7) Angehörige sind die Personen, die im Fall des Todes des Beamten Hinterbliebene wären.
 (8) Dieses Bundesgesetz ist auch auf Personen anzuwenden, die im § 1 der Bundesbahn-Pensionsüberleitungsverordnung, BGBl. Nr. 267/1949, angeführt und nicht schon durch die Bestimmung des Abs. 2 erfasst sind, sowie auf deren Hinterbliebene und Angehörige.
 (9) Ob und inwieweit dieses Bundesgesetz auf andere als in den Abs. 1 bis 8 genannte Bedienstete, auf ihre Hinterbliebenen und Angehörigen anzuwenden ist, wird jeweils im Dienstvertrag bestimmt.
@@ -51,6 +49,12 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 - 2. die Höhe des Erwerbseinkommens nach § 55 Abs. 2 Z 4.
 (3) Die Übermittlung von Daten nach Abs. 1 hat nach Möglichkeit automationsunterstützt zu erfolgen.
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
+
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40115902","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Eingetragene Partnerschaften**
+§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten, auf eingetragene Partnerschaften und infolge deren Begründung und Auflösung nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: die §§ 13 bis 14e, § 18, § 20, § 22 hinsichtlich des überlebenden Ehegatten, § 24, § 42, § 49 und § 70 Abs. 2.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40078483","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
