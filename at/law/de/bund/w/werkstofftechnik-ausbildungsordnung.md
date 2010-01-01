@@ -247,6 +247,108 @@ ____________________________________________________________________
 der Vorgabezeitberechnung und Betriebsdatenerfassung
 ____________________________________________________________________
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40096631","since":"2010-01-01"} -->
+
+Lehrabschlussprüfung
+Gliederung
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik, Werkstofftechnik sowie Technologie.
+(3) Die theoretische Prüfung entfällt, wenn der Kandidat die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40096632","since":"2010-01-01"} -->
+
+Theoretische Prüfung
+Allgemeine Bestimmungen
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten anlässlich der Aufgabenstellung getrennt zu erläutern.
+(4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40096633","since":"2010-01-01"} -->
+
+Angewandte Mathematik
+§ 6. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Längenberechnung und Flächenberechnung,
+- 2. Volumenberechnung und Masseberechnung,
+- 3. Physikalische Berechnung aus Mechanik (Arbeitsberechnung, Leistungsberechnung und Wirkungsgradberechnung),
+- 4. Festigkeitsberechnung,
+- 5. Physikalische Berechnung aus Kalorik.
+(2) Das Verwenden von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40096634","since":"2010-01-01"} -->
+
+Werkstofftechnik
+§ 7. (1) Die Prüfung hat die stichwortartige Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Werkstoffkunde,
+- 2. Grundlagen der Werkstoffbestimmung,
+- 3. Grundlagen der Physik,
+- 4. Bearbeitungsverfahren.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40096635","since":"2010-01-01"} -->
+
+Technologie
+§ 8. (1) Die Prüfung hat die stichwortartige Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Probenahme,
+- 2. Messverfahren und Prüfverfahren,
+- 3. Messgeräte und Prüfgeräte (Aufbau und Arbeitsweise),
+- 4. Stoffkonstanten,
+- 5. Grundlagen der Wärmebehandlungstechnik.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40096636","since":"2010-01-01"} -->
+
+Praktische Prüfung
+Prüfarbeit
+§ 9. (1) Die Prüfarbeit basiert auf der Erledigung eines betrieblichen Arbeitsauftrages.
+(2) Der Arbeitsauftrag umfasst Kenntnisse und Fertigkeiten, die während der Ausbildung gemäß den im Lehrvertrag vereinbarten Modulen vermittelt wurden. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und des absolvierten Hauptmoduls eine Prüfarbeit zu stellen, die in der Regel in sechs Stunden durchgeführt werden kann. Sofern ein Spezialmodul vermittelt wurde, ist der Prüfarbeit eine Dauer von acht Stunden zu Grunde zu legen. Die verlängerte Prüfungszeit umfasst eine erweiterte Aufgabenstellung gemäß Abs. 4.
+(4) Die erweiterte Aufgabenstellung gemäß Abs. 3 während der verlängerten Prüfungszeit bei Absolvierung eines Spezialmoduls umfasst eine der folgenden Aufgaben:
+- 1. Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst, die während der Ausbildung im Spezialmodul vermittelt wurden. Dieser Arbeitsauftrag kann in den Arbeitsauftrag des Hauptmoduls integriert werden bzw. diesen ergänzen. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+- 2. Eine schriftliche Bearbeitung von Aufgabenstellungen welche Kenntnisse umfassen, die während der Ausbildung im Spezialmodul vermittelt wurden. Für die Bearbeitung der Aufgabenstellung erhält der Kandidat von der Prüfungskommission Unterlagen zur Verfügung gestellt. Auf Basis dieser Unterlagen hat er seine Aufgabenlösung zu entwickeln, die er schriftlich zu dokumentieren hat.
+(5) Die Prüfarbeit ist nach sieben Stunden, sofern ein Spezialmodul vermittelt wurde, nach neun Stunden zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40096637","since":"2010-01-01"} -->
+
+Fachgespräch
+§ 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Beim Fachgespräch hat die Prüfungskommission dem Kandidaten Themenstellungen aus der betrieblichen Praxis gemäß den im Lehrvertrag vereinbarten Modulen erworbenen Kenntnissen und Fertigkeiten vorzugeben. Der Kandidat hat geeignete Lösungsvorschläge zu entwickeln. Zur Unterstützung können dafür Materialproben, Werkzeuge und sonstige Demonstrationsobjekte herangezogen werden. Themenstellungen zu einschlägigen Sicherheitsvorschriften, Schutzmaßnahmen und Maßnahmen zur Unfallverhütung sind mit einzubeziehen.
+(3) Das Fachgespräch soll für jeden Kandidaten 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Kandidaten nicht möglich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40096638","since":"2010-01-01"} -->
+
+Wiederholungsprüfung
+§ 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
+(3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40096639","since":"2010-01-01"} -->
+
+Zusatzprüfung
+§ 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Hauptmodul des Lehrberufs Werkstofftechnik oder erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Werkstoffprüfer kann eine Zusatzprüfung gemäß § 27 Abs. 1 des Berufsausbildungsgesetzes im Spezialmodul des Lehrberufs Werkstofftechnik abgelegt werden. Die Zusatzprüfung im Spezialmodul hat sich auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für diese Zusatzprüfung gelten §§ 9, 10 und 11 sinngemäß.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40096640","since":"2010-01-01"} -->
+
+Übergangsbestimmungen
+§ 13. Personen, die die Lehrabschlussprüfung im Lehrberuf Werkstoffprüfer oder im Lehrberuf Wärmebehandlungstechnik abgelegt haben, sind auf Grund des § 24 Abs. 5 des Berufsausbildungsgesetzes unmittelbar zur Führung der Bezeichnung Werkstofftechnik berechtigt.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40096641","since":"2008-02-20"} -->
 
