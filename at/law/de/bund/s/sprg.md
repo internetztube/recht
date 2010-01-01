@@ -1,0 +1,610 @@
+---
+title: "Sprengmittelgesetz 2010"
+short: "SprG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 121/2009"
+source_id: "20006570"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Sprengmittelgesetz 2010
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40112185","since":"2010-01-01"} -->
+
+**1. TEIL**
+**ALLGEMEINER TEIL**
+**1. Hauptstück**
+**Geltungsbereich und Begriffsbestimmungen**
+**1. Abschnitt**
+**Geltungsbereich**
+**Geltungsbereich**
+§ 1. Dieses Bundesgesetz regelt die Herstellung, die Verarbeitung, den Handel, den Erwerb, den Besitz, die Verbringung, die Ein- und Durchfuhr, das Lagern, das Überlassen, das Entsorgen und das Vernichten von Schieß- und Sprengmitteln.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40112186","since":"2010-01-01"} -->
+
+**Ausnahmen vom Geltungsbereich**
+§ 2. (1) Dieses Bundesgesetz gilt nicht für Gegenstände, auf die das Pyrotechnikgesetz 1974, BGBl. Nr. 282, das Kriegsmaterialgesetz – KMG, BGBl. Nr. 540/1977, das Waffengesetz 1996 – WaffG, BGBl. I Nr. 12/1997 oder das Munitionslagergesetz 2003, BGBl. I Nr. 9 anzuwenden sind.
+(2) Diesem Bundesgesetz unterliegen nicht
+- 1. die Gebietskörperschaften,
+- 2. Personen, die auf Grund ihrer öffentlichen Amtstätigkeit oder öffentlichen Dienstverrichtung mit Schieß- und Sprengmitteln umgehen, und
+- 3. Personen, die auf Grund völkerrechtlicher Vereinbarungen oder anderer gesetzlicher Bestimmungen Schieß- und Sprengmittel besitzen dürfen.
+(3) Dieses Bundesgesetz gilt nicht für die Lagerung von Schieß- und Sprengmitteln, soweit das Lager unter das Mineralrohstoffgesetz - MinroG, BGBl. I Nr. 38/1999 oder das Munitionslagergesetz 2003, BGBl. I Nr. 9 fällt. Dieses Bundesgesetz gilt weiters nicht für Lager oder Anlagen zur Erzeugung oder Verarbeitung von Schieß- und Sprengmitteln, die in den Anwendungsbereich des § 2 Abs. 16 der Gewerbeordnung 1994 - GewO 1994, BGBl. Nr. 194, fallen.
+(4) Diesem Bundesgesetz unterliegen nicht Beschäftigte von Unternehmen hinsichtlich des Besitzes im Rahmen der Geschäftstätigkeit, soweit dieser Unternehmer die Schieß- und Sprengmittel besitzen darf.
+(5) Dieses Bundesgesetz gilt nicht für den Besitz im Rahmen eines Transportes von Schieß- und Sprengmitteln durch
+- 1. öffentliche Einrichtungen, denen die Beförderung oder Aufbewahrung von Gütern obliegt, und
+- 2. Personen, die nach den gewerberechtlichen Vorschriften zur Beförderung von Gütern befugt sind.
+(6) Für Personen und öffentliche Einrichtungen gemäß Abs. 5 aus einem anderen EU-Mitgliedstaat oder Drittstaat gilt die Ausnahmebestimmung gemäß Abs. 5, wenn sie auf Grund gemeinschaftsrechtlicher oder völkerrechtlicher Bestimmungen diese Tätigkeiten in Österreich durchführen dürfen.
+(7) Auf Mischladegeräte (§ 3 Abs. 1 Z 5) sind die Bestimmungen über die Kennzeichnung (§§ 11 und 12) nicht anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40112187","since":"2010-01-01"} -->
+
+**2. Abschnitt**
+**Begriffsbestimmungen**
+**Begriffsbestimmungen**
+§ 3. (1) Im Sinne dieses Bundesgesetzes ist
+- 1. Sprengmittel: ein Sprengstoff oder ein Zündmittel;
+- 2. Sprengstoff: ein Erzeugnis, das dem Wesen nach dazu bestimmt ist, bei willkürlich auslösbaren chemischen Zustandsänderungen Energie derart frei werden zu lassen, dass feste Körper gesprengt werden können;
+- 3. Zündmittel: ein Gegenstand, der seinem Wesen nach zur Zündung eines Sprengstoffes bestimmt ist und explosive Stoffe enthält;
+- 4. Schießmittel: jedes Treibmittel, das dem Wesen nach für den Antrieb von Geschoßen bestimmt ist, insbesondere Schwarzpulver oder ein-, zwei- und dreibasige Pulver wie Nitrozellulosepulver;
+- 5. Mischladegerät: eine Vorrichtung für das Mischen und Laden von chemischen Stoffen zur Herstellung von Sprengstoff an der Verwendungsstelle und zum unverzüglichen Sprengen;
+- 6. Besitz: auch die Innehabung.
+(2) Verbringung ist jedes tatsächliche Verbringen von Schieß- und Sprengmitteln über die Staatsgrenze
+- 1. unmittelbar aus einem anderen EU-Mitgliedstaat nach Österreich,
+- 2. aus einem anderen EU-Mitgliedstaat nach Österreich im Wege eines Drittstaates,
+- 3. aus einem Drittstaat nach Österreich im Wege eines anderen EU-Mitgliedstaates,
+- 4. aus einem anderen EU-Mitgliedstaat durch Österreich in einen anderen EU-Mitgliedstaat,
+- 5. aus einem anderen EU-Mitgliedstaat durch Österreich in einen Drittstaat oder
+- 6. aus einem Drittstaat durch Österreich in einen anderen EU-Mitgliedstaat.
+(3) Einfuhr ist jedes tatsächliche Verbringen von Schieß- und Sprengmitteln über die Staatsgrenze nach Österreich unmittelbar aus einem Drittstaat.
+(4) Durchfuhr ist das Verbringen von Schieß- und Sprengmitteln über die Staatsgrenzen auf dem Land- oder Wasserweg aus einem Drittstaat durch Österreich in einen Drittstaat ohne das Gebiet eines anderen EU-Mitgliedstaates zu berühren.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40112188","since":"2010-01-01"} -->
+
+**2. Hauptstück**
+**Allgemeine Bestimmungen**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Jugendliche**
+§ 4. (1) Erwerb und Besitz von Sprengmitteln sind Personen vor Vollendung des 21. Lebensjahres, Erwerb und Besitz von Schießmitteln sind Personen vor Vollendung des 18. Lebensjahres verboten.
+(2) Abs. 1 gilt nicht für die Innehabung von Schieß- und Sprengmitteln, wenn und insoweit Schieß- und Sprengmittel bei der beruflichen Ausbildung von Personen im Rahmen eines gesetzlich anerkannten Lehr- oder Ausbildungsverhältnisses oder im Rahmen eines Praktikums bei einer gesetzlich anerkannten Unterrichtsanstalt benötigt und die Auszubildenden bei ihrer Tätigkeit beaufsichtigt werden.
+(3) Abs. 1 gilt weiters nicht für die Innehabung von Sprengmitteln im Rahmen einer Ausbildung für den Nachweis der Fachkenntnisse gemäß § 62 des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994 bei einer hiefür in Betracht kommenden Unterrichtsanstalt oder einer anderen Einrichtung, die hiezu vom zuständigen Bundesminister gemäß § 63 ASchG ermächtigt wurde, wenn die Teilnehmer das 18. Lebensjahr vollendet haben.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40112189","since":"2010-01-01"} -->
+
+**Verlässlichkeit**
+§ 5. (1) Im Sinne dieses Bundesgesetzes ist ein Mensch verlässlich, wenn keine Tatsachen die Annahme rechtfertigen, dass er
+- 1. mit Schieß- und Sprengmitteln unsachgemäß umgehen wird,
+- 2. mit Schieß- und Sprengmitteln missbräuchlich oder leichtfertig umgehen wird oder
+- 3. Schieß- und Sprengmittel Menschen überlassen wird, die zum Besitz von solchen Stoffen nicht berechtigt sind.
+(2) Ein Mensch ist keinesfalls verlässlich, wenn er
+- 1. suchtkrank ist,
+- 2. psychisch krank oder geistig beeinträchtigt ist oder
+- 3. durch ein körperliches Gebrechen nicht in der Lage ist, mit Schieß- und Sprengmitteln sachgemäß umzugehen.
+(3) Als nicht verlässlich gilt ein Mensch im Falle einer Verurteilung
+- 1. wegen einer unter Anwendung oder Androhung von Gewalt begangenen oder mit Gemeingefahr verbundenen vorsätzlichen strafbaren Handlung, wegen eines Angriffes gegen den Staat oder den öffentlichen Frieden oder wegen Zuhälterei, Menschenhandels, Schlepperei oder Tierquälerei zu einer Freiheitsstrafe von mehr als zwei Monaten oder einer Geldstrafe von mehr als 120 Tagessätzen,
+- 2. wegen gewerbsmäßigen, bandenmäßigen oder bewaffneten Schmuggels,
+- 3. wegen einer durch vorsätzliche oder fahrlässige Gefährdung durch Schieß- und Sprengmittel erfolgten Verletzung oder Gefährdung von Menschen oder von fremdem Eigentum in großem Ausmaß oder
+- 4. wegen einer in Z 1 genannten strafbaren Handlung, sofern er bereits zweimal wegen einer solchen verurteilt worden ist.
+(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist.
+(5) Weiters gilt ein Mensch als nicht verlässlich, der öfter als zweimal wegen einer im Zustand der Berauschung begangenen schwerwiegenden Verwaltungsübertretung bestraft worden ist, sofern keine dieser Bestrafungen getilgt ist.
+(6) Schließlich gilt ein Mensch als nicht verlässlich, wenn aus Gründen, die in seiner Person liegen, die Feststellung des für die Verlässlichkeit maßgeblichen Sachverhaltes nicht möglich war.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40112190","since":"2010-01-01"} -->
+
+**Erlöschen der Bewilligungen durch Tod des Berechtigten**
+§ 6. (1) Befinden sich im Nachlass eines Verstorbenen Schieß- und Sprengmittel, hat derjenige, in dessen Obhut sich die Schieß- und Sprengmittel befinden, dies unverzüglich der Behörde anzuzeigen.
+(2) Die Behörde hat gegebenenfalls die zur Sicherung der Schieß- und Sprengmittel erforderlichen Anordnungen zu treffen.
+(3) Beantragt der Erbe oder Vermächtnisnehmer nicht innerhalb von vier Wochen ab Eigentumserwerb einen Schieß- und Sprengmittelschein oder überlässt er die Schieß- und Sprengmittel innerhalb dieser Frist nicht einem Berechtigten, hat die Behörde jedenfalls mit Sicherstellung vorzugehen.
+(4) Im Falle der rechtskräftigen Ab- oder Zurückweisung eines Antrags gemäß Abs. 3 hat der Betroffene innerhalb von vier Wochen ab Rechtskraft die in seinem Besitz befindlichen Schieß- und Sprengmittel einem Berechtigten zu überlassen, andernfalls ist mit Sicherstellung vorzugehen.
+(5) Das Eigentum an den sichergestellten Schieß- und Sprengmitteln geht mit dem Zeitpunkt der Sicherstellung auf den Bund über. Für die sichergestellten Schieß- und Sprengmittel gebührt eine angemessene Entschädigung, wenn binnen sechs Monaten ab Eigentumsübergang ein Antrag auf Entschädigung gestellt wird. Die angemessene Entschädigung berechnet sich nach dem Erlös der Verwertung durch die Behörde.
+(6) Der Besitz ist demjenigen erlaubt, in dessen Obhut sich die Schieß- und Sprengmittel bis zum Eigentumsübergang auf den Erben oder Vermächtnisnehmer befinden. Der Erbe oder Vermächtnisnehmer ist bis zu einer etwaigen Sicherstellung der Schieß- und Sprengmittel gemäß Abs. 3 und 4 zum Besitz berechtigt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40112191","since":"2010-01-01"} -->
+
+**Verlust**
+§ 7. Der Verlust oder Diebstahl von Schieß- und Sprengmitteln ist vom Besitzer unverzüglich der nächsten Sicherheitsdienststelle zu melden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40112192","since":"2010-01-01"} -->
+
+**Auffindung**
+§ 8. (1) Wer wahrnimmt, dass sich Schieß- und Sprengmittel offenbar in niemandes Gewahrsam befinden, hat unverzüglich die nächste Sicherheitsdienststelle zu verständigen, die die Sicherstellung durchzuführen hat. Die Behörde hat für die sichere Lagerung der sichergestellten Schieß- und Sprengmittel zu sorgen. Ist eine sichere Lagerung nicht möglich, sind die aufgefundenen Schieß- und Sprengmittel zu vernichten.
+(2) Können binnen sechs Monaten ab erfolgter Sicherstellung die Schieß- und Sprengmittel keinem Berechtigten ausgefolgt werden, gehen diese in das Eigentum des Bundes über.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40112193","since":"2010-01-01"} -->
+
+**Entsorgung und Vernichtung**
+§ 9. (1) Der Besitzer von unbrauchbar gewordenen, mangelhaften oder nicht mehr gebrauchten Schieß- und Sprengmitteln hat diese ohne unnötigen Aufschub ordnungs- und fachgemäß zu entsorgen oder zu vernichten.
+(2) Schieß- und Sprengmittel gemäß Abs. 1 müssen unter Berücksichtigung der Angaben der Hersteller oder Händler
+- 1. an die Hersteller oder Händler zurückgegeben werden,
+- 2. durch Mitsprengen vernichtet werden, wobei der beabsichtigte Sprengerfolg und die Sicherheit durch das mitgesprengte unbrauchbare Sprengmittel nicht beeinträchtigt werden dürfen, oder
+- 3. durch Wegsprengen mit ausreichend groß dimensionierten Beiladungen aus einwandfreiem Sprengstoff vernichtet werden.
+(3) Hersteller von Schieß- und Sprengmitteln dürfen unbrauchbare, mangelhafte oder an sie zurückgegebene Schieß- und Sprengmittel durch Verbrennen vernichten; außerdem dürfen Schießmittel in einzelnen Teilmengen bis zu 200 Gramm durch Verbrennen vernichtet werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40112194","since":"2010-01-01"} -->
+
+**2. Abschnitt**
+**Marktüberwachung und Kennzeichnung**
+**Marktüberwachung**
+§ 10. (1) Der Behörde obliegt die Marktüberwachung insbesondere hinsichtlich der Überprüfung der Lagerung (§ 34 Abs. 2) und Gebrauchsfähigkeit von Schieß- und Sprengmitteln. Die Behörde ist ermächtigt, durch Betreten der Lager, durch Ziehen von Stichproben sowie durch Einsichtnahme in die einschlägigen Geschäftsunterlagen und Verzeichnisse sicherzustellen, dass nur Schieß- und Sprengmittel hergestellt und überlassen werden, die die Gesundheit und Sicherheit von Menschen und fremdem Eigentum nicht gefährden. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991.
+(2) Stellt die Behörde fest, dass bei bestimmungsgemäßer Verwendung der Schieß- und Sprengmittel die Gesundheit und Sicherheit von Menschen oder fremdes Eigentum gefährdet werden kann, hat sie
+- 1. die Herstellung oder Überlassung dieser Schieß- und Sprengmittel bescheidmäßig zu untersagen,
+- 2. dem Hersteller, Importeur oder Händler vorzuschreiben, bereits an Dritte überlassene Schieß- und Sprengmittel zurückzurufen und vom Markt zu nehmen, oder
+- 3. bei Gefahr im Verzug eine Sicherstellung (§ 40) anzuordnen.
+(3) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, verbringen, ein- oder durchführen oder damit handeln, sind verpflichtet, der Behörde die für die Zwecke der Durchführung der Marktüberwachung erforderlichen Unterlagen, Informationen und Proben unentgeltlich zur Verfügung zu stellen.
+(4) Von den Maßnahmen gemäß Abs. 2 Z 1 und 3 können auch Produkte erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EGW) Nr. 339/93 des Rates ABl. Nr. L 218 vom 13.08.2008 S. 30, ausgesetzt worden ist. Die betreffenden Produkte sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 23 (Zollkodex), zu belassen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40112197","since":"2010-01-01"} -->
+
+**2.TEIL**
+**BESONDERER TEIL**
+**1. Hauptstück**
+**Herstellung und Verarbeitung**
+**Herstellung und Verarbeitung**
+§ 13. (1) Die Herstellung von Schieß- und Sprengmitteln ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird von der Behörde durch Ausstellung einer allgemeinen Herstellerbefugnis erteilt.
+(2) Die allgemeine Herstellerbefugnis berechtigt auch zur Verarbeitung von Schieß- und Sprengmitteln.
+(3) Für die Herstellung oder Verarbeitung eines bestimmten Schieß- und Sprengmittels ist überdies eine Erzeugungsgenehmigung erforderlich.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40112198","since":"2010-01-01"} -->
+
+**Allgemeine Herstellerbefugnis für natürliche Personen**
+§ 14. (1) Die allgemeine Herstellerbefugnis ist einer natürlichen Person auf Antrag auszustellen, die
+- 1. verlässlich ist,
+- 2. ihren Wohnsitz im Inland hat,
+- 3. Kenntnisse über den Inhalt dieses Bundesgesetzes glaubhaft macht,
+- 4. die Studienrichtung Chemie oder technische Chemie an einer Universität oder akkreditierten Privatuniversität erfolgreich absolviert hat und
+- 5. eine mindestens zweijährige fachliche Tätigkeit auf dem Gebiet der Erzeugung und Verarbeitung von Schieß- und Sprengmitteln nachweist.
+(2) Die Behörde hat die Voraussetzungen des Abs. 1 Z 1 und 2 zu überprüfen, wenn seit der Erteilung der allgemeinen Herstellerbefugnis gemäß Abs. 1 oder der letzten Überprüfung fünf Jahre vergangen sind. Die Behörde hat außerdem die Verlässlichkeit des Berechtigten zu überprüfen, wenn Anhaltspunkte dafür vorliegen, dass dieser nicht mehr verlässlich ist. Liegen die Voraussetzungen zur Bewilligung der allgemeinen Herstellerbefugnis nicht mehr vor, ist diese zu entziehen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40112199","since":"2010-01-01"} -->
+
+**Allgemeine Herstellerbefugnis für juristische Personen und eingetragene Personengesellschaften**
+§ 15. Die allgemeine Herstellerbefugnis ist einer juristischen Person oder eingetragenen Personengesellschaft auf Antrag auszustellen, wenn diese über einen Verantwortlichen für die Herstellung verfügt (§ 16).
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40112200","since":"2010-01-01"} -->
+
+**Verantwortlicher für die Herstellung**
+§ 16. (1) Juristische Personen und eingetragene Personengesellschaften, die Schieß- und Sprengmittel herstellen oder verarbeiten wollen, haben einen Verantwortlichen für die Herstellung und einen Stellvertreter zu bestellen und dies der Behörde anzuzeigen. Der Stellvertreter gilt als Verantwortlicher für die Herstellung im Sinne dieses Bundesgesetzes.
+(2) Die Behörde bewilligt die Bestellung nach Abs. 1 bei Vorliegen der Voraussetzungen gemäß Abs. 3 und 4 mit Bescheid.
+(3) Zum Verantwortlichen für die Herstellung kann nur eine natürliche Person bestellt werden, welche die Voraussetzungen gemäß § 14 Abs. 1 dieses Bundesgesetzes erfüllt und ihrer Bestellung nachweislich zustimmt.
+(4) Der Verantwortliche für die Herstellung muss außerdem
+- 1. dem zur gesetzlichen Vertretung berufenen Organ der juristischen Person oder eingetragenen Personengesellschaft angehören oder
+- 2. ein mindestens zur Hälfte der wöchentlichen Normalarbeitszeit im Betrieb beschäftigter, nach § 4 des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG), BGBl. Nr. 189/1955 der Vollversicherung unterliegender Arbeitnehmer sein, der über eine Abs. 6 entsprechende, selbstverantwortliche Anordnungsbefugnis verfügt.
+(5) Die Behörde hat die Voraussetzungen des § 14 Abs. 1 Z 1 und 2 zu überprüfen, wenn seit der Erteilung der Bewilligung gemäß Abs. 2 oder der letzten Überprüfung fünf Jahre vergangen sind. Die Behörde hat außerdem die Verlässlichkeit des Verantwortlichen für die Herstellung zu überprüfen, wenn Anhaltspunkte dafür vorliegen, dass dieser nicht mehr verlässlich ist. Liegen die Voraussetzungen zur Bewilligung der Bestellung des Verantwortlichen für die Herstellung nicht mehr vor, ist diese zu entziehen.
+(6) Der Verantwortliche für die Herstellung ist für die Einhaltung der schieß- und sprengmittelrechtlichen Vorschriften verantwortlich. Er gilt als verantwortlicher Beauftragter im Sinne des § 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991.
+(7) Scheidet der für die Herstellung Verantwortliche aus, hat die juristische Person oder eingetragene Personengesellschaft dies unverzüglich der Behörde zu melden, binnen vier Monaten einen neuen Verantwortlichen für die Herstellung zu bestellen und dies der Behörde anzuzeigen.
+(8) Erlangt die juristische Person oder eingetragene Personengesellschaft davon Kenntnis, dass der Verantwortliche für die Herstellung eine der Voraussetzungen für seine Bestellung nicht mehr erfüllt, hat sie dies unverzüglich der Behörde zu melden. Abs. 5 letzter Satz gilt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40112201","since":"2010-01-01"} -->
+
+**Erzeugungsgenehmigung**
+§ 17. Die Erzeugungsgenehmigung für ein bestimmtes Schieß- oder Sprengmittel ist einer natürlichen oder juristischen Person oder eingetragenen Personengesellschaft auf Antrag zu erteilen, wenn diese
+- 1. über eine allgemeine Herstellerbefugnis (§§ 14 und 15) verfügt und
+- 2. durch sicherheitstechnische Kennwerte, wie insbesondere Reibe-, Schlag- und thermische Empfindlichkeit, nachweisen kann, dass es bei der Handhabung des beantragten Schieß- und Sprengmittels zu keinen unabsehbaren chemischen Reaktionen kommen kann.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40112202","since":"2010-01-01"} -->
+
+**Forschung und Entwicklung**
+§ 18. (1) Für die Herstellung von Schieß- und Sprengmitteln in chemischen Laboratorien von Universitäten, akkreditierten Privatuniversitäten, Fachhochschul-Studiengängen und Höheren Technischen Lehranstalten zu wissenschaftlichen Zwecken oder Forschungszwecken ist keine allgemeine Herstellerbefugnis und keine Erzeugungsgenehmigung erforderlich.
+(2) Personen, die über eine allgemeine Herstellerbefugnis verfügen, dürfen in chemischen Laboratorien zu den in Abs. 1 genannten Zwecken auch weitere Schieß- und Sprengmittel ohne besondere Erzeugungsgenehmigung erzeugen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40112203","since":"2010-01-01"} -->
+
+**2. Hauptstück**
+**Handel**
+**Handel**
+§ 19. (1) Der Handel mit Schieß- und Sprengmitteln ist nur auf Grund einer besonderen behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung der Handelsbefugnis erteilt.
+(2) Die Handelsbefugnis berechtigt nur zum Handel mit in dieser ausdrücklich bezeichneten Schieß- und Sprengmitteln.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40112204","since":"2010-01-01"} -->
+
+**Handelsbefugnis**
+§ 20. (1) Die Handelsbefugnis ist einer natürlichen Person auf Antrag auszustellen, die
+- 1. das 21. Lebensjahr vollendet hat,
+- 2. verlässlich ist,
+- 3. ihren Wohnsitz im Inland hat,
+- 4. den Nachweis der Fachkenntnisse zur Durchführung von Sprengarbeiten gemäß §§ 62 f ASchG und der darauf beruhenden Verordnungen erbringt sowie Kenntnisse über den Inhalt dieses Bundesgesetzes glaubhaft macht,
+- 5. über eine Lehrabschlussprüfung im Lehrberuf Waffen- und Munitionshändler oder Büchsenmacher oder ein Reife- oder Diplomprüfungszeugnis einer Höheren Technischen Lehranstalt für Chemie, Chemieingenieurwesen, Berg- und Hüttenwesen oder Waffentechnik verfügt, oder die Studienrichtung Chemie oder technische Chemie an einer Universität oder akkreditierten Privatuniversität oder einen entsprechenden Fachhochschul-Studiengang erfolgreich absolviert hat und
+- 6. eine zumindest zweijährige Tätigkeit bei einem Erzeuger oder Händler für Schieß- und Sprengmittel nachweist.
+(2) Die Behörde hat die Voraussetzungen des Abs. 1 Z 2 und 3 zu überprüfen, wenn seit der Erteilung der Handelsbefugnis gemäß Abs. 1 oder der letzten Überprüfung fünf Jahre vergangen sind. Die Behörde hat außerdem die Verlässlichkeit des Berechtigten zu überprüfen, wenn Anhaltspunkte dafür vorliegen, dass dieser nicht mehr verlässlich ist. Liegen die Voraussetzungen zur Erteilung der Handelsbefugnis nicht mehr vor, ist diese zu entziehen.
+(3) Die Handelsbefugnis ist einer juristischen Person oder eingetragenen Personengesellschaft auf Antrag auszustellen, wenn diese über einen Verantwortlichen für den Handel verfügt (§ 21).
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40112205","since":"2010-01-01"} -->
+
+**Verantwortlicher für den Handel**
+§ 21. (1) Juristische Personen und eingetragene Personengesellschaften, die mit Schieß- und Sprengmitteln handeln wollen, haben einen Verantwortlichen für den Handel zu bestellen und dies der Behörde anzuzeigen.
+(2) Die Behörde bewilligt die Bestellung nach Abs. 1 bei Vorliegen der Voraussetzungen gemäß Abs. 3 und 4 mit Bescheid.
+(3) Zum Verantwortlichen für den Handel kann nur eine natürliche Person bestellt werden, welche die Voraussetzungen gemäß § 20 Abs. 1 dieses Bundesgesetzes erfüllt und ihrer Bestellung nachweislich zustimmt.
+(4) Der Verantwortliche für den Handel muss außerdem
+- 1. dem zur gesetzlichen Vertretung berufenen Organ der juristischen Person oder eingetragenen Personengesellschaft angehören oder
+- 2. ein mindestens zur Hälfte der wöchentlichen Normalarbeitszeit im Betrieb beschäftigter, nach § 4 ASVG der Vollversicherung unterliegender Arbeitnehmer sein, der über eine Abs. 6 entsprechende, selbstverantwortliche Anordnungsbefugnis verfügt.
+(5) Die Behörde hat die Voraussetzungen des § 20 Abs. 1 Z 2 und 3 zu überprüfen, wenn seit der Erteilung der Bewilligung gemäß Abs. 2 oder der letzten Überprüfung fünf Jahre vergangen sind. Die Behörde hat außerdem die Verlässlichkeit des Verantwortlichen für den Handel zu überprüfen, wenn Anhaltspunkte dafür vorliegen, dass dieser nicht mehr verlässlich ist. Liegen die Voraussetzungen zur Bewilligung der Bestellung des Verantwortlichen für den Handel nicht mehr vor, ist diese zu entziehen.
+(6) Der Verantwortliche für den Handel ist für die Einhaltung der schieß- und sprengmittelrechtlichen Vorschriften verantwortlich. Er gilt als verantwortlicher Beauftragter im Sinne des § 9 VStG.
+(7) Scheidet der für den Handel Verantwortliche aus, hat die juristische Person oder eingetragene Personengesellschaft dies unverzüglich der Behörde zu melden, binnen vier Monaten einen neuen Verantwortlichen für den Handel zu bestellen und dies der Behörde anzuzeigen.
+(8) Erlangt die juristische Person oder eingetragene Personengesellschaft davon Kenntnis, dass der Verantwortliche für den Handel eine der Voraussetzungen für seine Bestellung nicht mehr erfüllt, hat sie dies unverzüglich der Behörde zu melden. Abs. 5 letzter Satz gilt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40112206","since":"2010-01-01"} -->
+
+**3. Hauptstück**
+**Besitz und Erwerb**
+**Besitz und Erwerb von Sprengmitteln**
+§ 22. Besitz und Erwerb von Sprengmitteln sind nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Sprengmittelscheines durch die Behörde erteilt. Der Sprengmittelschein hat für natürliche Personen inhaltlich dem Muster der Anlage A, für juristische Personen und eingetragene Personengesellschaften inhaltlich dem Muster der Anlage B zu entsprechen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40112207","since":"2010-01-01"} -->
+
+**Besitz und Erwerb von Schießmitteln**
+§ 23. (1) Besitz und Erwerb von Schießmitteln sind grundsätzlich nur aufgrund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Schießmittelscheins durch die Behörde erteilt. Der Schießmittelschein hat für natürliche Personen inhaltlich dem Muster der Anlage C, für juristische Personen und eingetragene Personengesellschaften inhaltlich dem Muster der Anlage D zu entsprechen.
+(2) Eine Bewilligung gemäß Abs. 1 ist nicht erforderlich für
+- 1. den Besitz und Erwerb einer zehn Kilogramm Schießmittel nicht übersteigenden Menge,
+- 2. Inhaber eines Waffenpasses, einer Waffenbesitzkarte oder einer Jagdkarte,
+- 3. traditionelle Schützenvereinigungen und ihre Mitglieder,
+- 4. Sportschützenvereinigungen und ihre Mitglieder oder
+- 5. Inhaber einer Gewerbeberechtigung für das Waffengewerbe.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40112208","since":"2010-01-01"} -->
+
+**Schießmittelschein und Sprengmittelschein für natürliche Personen**
+§ 24. (1) Der Schießmittelschein ist für eine natürliche Person auf Antrag auszustellen, die
+- 1. verlässlich ist,
+- 2. ein sachlich berechtigtes Interesse an der Verwendung von Schießmitteln glaubhaft macht und
+- 3. für eine sichere Lagerung Vorsorge getroffen hat.
+(2) Der Sprengmittelschein ist einer natürlichen Person auf Antrag auszustellen, welche
+- 1. verlässlich ist,
+- 2. einen Nachweis der Fachkenntnisse zur Durchführung von Sprengarbeiten gemäß §§ 62 f. ASchG und der darauf beruhenden Verordnungen erbringt,
+- 3. ein sachlich berechtigtes Interesse an der Durchführung von Sprengarbeiten glaubhaft macht und
+- 4. für eine sichere Lagerung Vorsorge getroffen hat.
+(3) Im Schießmittelschein oder Sprengmittelschein ist unter Beachtung der dem Antragssteller für eine allfällig notwendige Lagerung zur Verfügung stehenden Lagermöglichkeiten die Höchstmenge festzulegen, die dieser – auch in Teilmengen – insgesamt erwerben und besitzen darf. Überdies ist die Gültigkeit des Schießmittelscheines und Sprengmittelscheines hinsichtlich des Erwerbs auf höchstens fünf Jahre zu befristen und kann insbesondere aus Gründen der öffentlichen Sicherheit unter Auflagen, etwa hinsichtlich des Transportmittels, des Transportweges und der Transportsicherheit, ausgestellt werden.
+(4) Der Sprengmittelschein ist bei jedem Transport im Original oder in Kopie mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40112209","since":"2010-01-01"} -->
+
+**Schießmittelschein und Sprengmittelschein für juristische Personen und eingetragene Personengesellschaften**
+§ 25. (1) Der Schießmittelschein oder Sprengmittelschein ist einer juristischen Person oder eingetragenen Personengesellschaft auf Antrag auszustellen, wenn diese für eine sichere Lagerung Vorsorge getroffen hat und, soweit sie nicht bereits Inhaberin einer Erzeugungsgenehmigung oder Handelsbefugnis ist,
+- 1. über einen Beauftragten für Schieß- und Sprengmittel (§ 26) verfügt und
+- 2. ein sachlich berechtigtes Interesse an der Durchführung von Sprengarbeiten glaubhaft macht.
+(2) Im Schießmittelschein oder Sprengmittelschein ist die Höchstmenge festzulegen, welche die juristische Person oder eingetragene Personengesellschaft besitzen darf. Der Schießmittelschein oder Sprengmittelschein kann insbesondere aus Gründen der öffentlichen Sicherheit unter Auflagen, etwa hinsichtlich des Transportmittels, des Transportweges und der Transportsicherheit, ausgestellt werden. § 24 Abs. 4 gilt.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40112210","since":"2010-01-01"} -->
+
+**Beauftragter für Schieß- und Sprengmittel**
+§ 26. (1) Juristische Personen und eingetragene Personengesellschaften, die Schieß- und Sprengmittel nach Österreich verbringen, einführen, erwerben, besitzen oder lagern wollen, haben einen Beauftragten für Schieß- und Sprengmittel zu bestellen und dies der Behörde anzuzeigen, soweit nicht bereits ein Verantwortlicher für die Herstellung oder den Handel bestellt ist.
+(2) Der Beauftragte für Schieß- und Sprengmittel ist für die Einhaltung der schieß- und sprengmittelrechtlichen Vorschriften verantwortlich. Er hat dazu regelmäßige Kontrollen, insbesondere hinsichtlich der ordnungsgemäßen Lagerung und der Einhaltung allfälliger Auflagen für die Lagerung, der vollständigen und richtigen Führung der Verzeichnisse sowie des sorgfältigen Umgangs der Mitarbeiter der juristischen Person oder eingetragenen Personengesellschaft mit Schieß- und Sprengmitteln durchzuführen. Er gilt als verantwortlicher Beauftragter im Sinne des § 9 VStG.
+(3) Zum Beauftragten für Schieß- und Sprengmittel kann nur eine natürliche Person bestellt werden, die
+- 1. verlässlich ist,
+- 2. über einen Nachweis der Fachkenntnisse zur Durchführung von Sprengarbeiten gemäß §§ 62 f. ASchG und der darauf beruhenden Verordnungen erbringt,
+- 3. im Betrieb dauernd beschäftigt ist oder dem zur gesetzlichen Vertretung berufenen Organ der juristischen Person oder eingetragenen Personengesellschaften angehört,
+- 4. das 21. Lebensjahr vollendet hat,
+- 5. ihrer Bestellung nachweislich zugestimmt hat und
+- 6. über eine dem Abs. 2 entsprechende, selbstverantwortliche Anordnungsbefugnis verfügt.
+(4) Die Behörde bewilligt bei Vorliegen der Voraussetzungen gemäß Abs. 3 die Bestellung des Beauftragten für Schieß- und Sprengmittel mit Bescheid.
+(5) Die Behörde hat die Voraussetzungen des Abs. 3 Z 1 bis 3 zu überprüfen, wenn seit der Erteilung der Bewilligung oder der letzten Überprüfung fünf Jahre vergangen sind. Die Behörde hat außerdem die Verlässlichkeit zu überprüfen, wenn Anhaltspunkte dafür vorliegen, dass dieser nicht mehr verlässlich ist. Liegen die Voraussetzungen zur Bewilligung der Bestellung des Beauftragten für Schieß- und Sprengmittel nicht mehr vor, ist diese zu entziehen.
+(6) Erlangt die juristische Person oder eingetragene Personengesellschaft davon Kenntnis, dass der Beauftragte für Schieß- und Sprengmittel eine der Voraussetzungen für seine Bestellung nicht mehr erfüllt, hat sie dies unverzüglich der Behörde zu melden. Abs. 5 letzter Satz gilt.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40112211","since":"2010-01-01"} -->
+
+**Ausscheiden des Beauftragten für Schieß- und Sprengmittel**
+§ 27. (1) Scheidet der bestellte Beauftragte für Schieß- und Sprengmittel aus, hat die juristische Person oder eingetragene Personengesellschaft dies unverzüglich der Behörde zu melden, binnen vier Monaten einen neuen Beauftragten für Schieß- und Sprengmittel zu bestellen und dies der Behörde anzuzeigen.
+(2) Ist dem Beauftragten für Schieß- und Sprengmittel der Nachweis der Fachkenntnisse gemäß §§ 62 f. ASchG entzogen worden und erlangt die juristische Person oder eingetragene Personengesellschaft davon Kenntnis, hat sie dies unverzüglich der Behörde zu melden. Die Behörde hat diesfalls gemäß § 26 Abs. 5 letzter Satz vorzugehen.
+(3) Ist für die juristische Person oder für die eingetragene Personengesellschaft zwischenzeitig kein Beauftragter für Schieß- und Sprengmittel tätig, hat die Behörde allenfalls erforderliche Anordnungen zur Sicherung der Schieß- und Sprengmittel zur Gefahrenminimierung zu treffen.
+(4) Beabsichtigt die juristische Person oder eingetragene Personengesellschaft die Auflösung oder Änderung ihres Sitzes, ist dies spätestens vier Wochen vor der tatsächlichen Auflösung oder Änderung der Behörde zu melden. Abs. 3 gilt.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40112212","since":"2010-01-01"} -->
+
+**Überlassen von Schieß- und Sprengmitteln**
+§ 28. (1) Schieß- und Sprengmittel dürfen nur Personen überlassen werden, die zu deren Besitz befugt sind.
+(2) Soweit Schieß- und Sprengmittel nur aufgrund eines Schießmittelscheines oder Sprengmittelscheines gemäß § 24 erworben werden dürfen, hat der Überlasser Namen (Firma), Art, Bezeichnung, Menge der überlassenen Schieß- und Sprengmittel und Datum der Überlassung auf dem Schießmittelschein oder Sprengmittelschein zu vermerken.
+(3) Soweit Schieß- und Sprengmittel durch Feuerwehren erworben werden, hat der Überlasser die in Abs. 2 genannten Daten zu vermerken sowie der Übernehmer die Übernahme der Schieß- und Sprengmittel durch Unterschrift auf dem Schießmittelschein oder Sprengmittelschein zu bestätigen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40112213","since":"2010-01-01"} -->
+
+**4. Hauptstück**
+**Verbringung, Einfuhr und Durchfuhr**
+**1. Abschnitt**
+**Verbringung**
+**Bewilligung der Verbringung nach Österreich**
+§ 29. (1) Die Verbringung von Schieß- und Sprengmitteln nach Österreich gemäß § 3 Abs. 2 Z 1 bis 3 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Begleitscheines erteilt. Der Begleitschein hat dem Muster der Anlage E zu entsprechen.
+(2) Im Begleitschein müssen jedenfalls der Empfänger, der Absender und der Transporteur ersichtlich sein. Die Verbringung darf nur von dem im Begleitschein genannten Transporteur erfolgen.
+(3) Der Begleitschein ist auf Antrag von der Behörde auszustellen, wenn der Empfänger mit Wohnsitz oder Sitz im Bundesgebiet zum Besitz der Schieß- und Sprengmittel berechtigt ist.
+(4) Der Begleitschein ist auf Antrag von der Behörde auszustellen, wenn der Empfänger ohne Wohnsitz oder Sitz im Bundesgebiet (Mitbringer)
+- 1. ein sachlich begründetes Interesse an der Durchführung von Sprengarbeiten oder an der Verwendung von Schießmitteln nachweist,
+- 2. im Herkunftsstaat nachweislich befugt ist, Schieß- und Sprengmittel zu besitzen und
+- 3. keine Tatsachen die Annahme rechtfertigen, dass der Mitbringer die öffentliche Ordnung, Ruhe und Sicherheit gefährden könnte.
+(5) Der Transporteur muss
+- 1. gewerberechtlich zum Transport in Österreich oder
+- 2. zum Besitz von Schieß- und Sprengmitteln in Österreich oder in seinem Herkunftsstaat
+berechtigt sein.
+(6) Der Begleitschein wird von der Behörde ausgestellt. Die örtliche Zuständigkeit richtet sich zunächst
+- 1. nach dem Hauptwohnsitz oder Sitz des Empfängers dann,
+- 2. nach dem Wohnsitz des Empfängers dann,
+- 3. nach dem beabsichtigten Ort der Verbringung.
+Der Begleitschein ist für eine Dauer von höchstens sechs Monaten zu befristen.
+(7) Der Begleitschein stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Der Begleitschein ist bei der Verbringung mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes oder den Zollbehörden und ihren Organen im Rahmen der diesen gemäß § 29 des Bundesgesetzes betreffend ergänzende Regelungen zur Durchführung des Zollrechts der Europäischen Gemeinschaften (Zollrechtsdurchführungsgesetz – ZollR-DG), BGBl. Nr. 659/1994 eingeräumten Befugnissen auszuhändigen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40112214","since":"2010-01-01"} -->
+
+**Bewilligung der Verbringung durch Österreich**
+§ 30. (1) Die Verbringung von Schieß- und Sprengmitteln durch Österreich gemäß § 3 Abs. 2 Z 4 bis 6 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Begleitscheines erteilt. Der Begleitschein hat dem Muster der Anlage E zu entsprechen.
+(2) Im Begleitschein müssen jedenfalls der Empfänger, der Absender und der Transporteur ersichtlich sein. Die Verbringung darf nur von dem im Begleitschein genannten Transporteur erfolgen.
+(3) Der Begleitschein ist auf Antrag auszustellen, wenn keine Tatsachen die Annahme rechtfertigen, dass die Schieß- und Sprengmittel nicht aus dem Bundesgebiet weitertransportiert werden.
+(4) Der Transporteur muss
+- 1. gewerberechtlich zum Transport in Österreich oder
+- 2. zum Besitz von Schieß- und Sprengmitteln in Österreich oder in seinem Herkunftsstaat
+berechtigt sein.
+(5) Der Begleitschein ist von der Behörde auszustellen. Die örtliche Zuständigkeit richtet sich nach dem Ort des beabsichtigten ersten Grenzübertritts. Der Begleitschein ist für eine Dauer von höchstens sechs Monaten zu befristen.
+(6) Der Begleitschein stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Der Begleitschein ist bei der Verbringung mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes oder den Zollbehörden und ihren Organen im Rahmen der diesen gemäß § 29 ZollR-DG eingeräumten Befugnisse auszuhändigen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40112215","since":"2010-01-01"} -->
+
+**2. Abschnitt**
+**Einfuhr und Durchfuhr**
+**Einfuhrgenehmigung für Drittstaaten**
+§ 31. (1) Die Einfuhr von Schieß- und Sprengmitteln gemäß § 3 Abs. 3 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung einer Einfuhrgenehmigung erteilt. Die Einfuhrgenehmigung hat inhaltlich dem Muster der Anlage F zu entsprechen.
+(2) Für die Erteilung der Einfuhrgenehmigung gelten die Bestimmungen des § 29 Abs. 2 bis 6 sinngemäß.
+(3) Die Einfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Einfuhr darf nur durch den in der Einfuhrgenehmigung genannten Transporteur erfolgen. Die Einfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 62 Abs. 2 des Zollkodex. Die Einfuhrgenehmigung ist bei der Einfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40112216","since":"2010-01-01"} -->
+
+**Durchfuhrgenehmigung für Drittstaaten**
+§ 32. (1) Die Durchfuhr von Schieß- und Sprengmitteln gemäß § 3 Abs. 4 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung einer Durchfuhrgenehmigung erteilt. Die Durchfuhrgenehmigung hat dem Muster der Anlage G zu entsprechen.
+(2) Für die Erteilung der Durchfuhrgenehmigung gelten die Bestimmungen des § 30 Abs. 2 bis 5 sinngemäß.
+(3) Die Durchfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Durchfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 62 Abs. 2 des Zollkodex. Die Durchfuhrgenehmigung ist bei der Durchfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40112217","since":"2010-01-01"} -->
+
+**5. Hauptstück**
+**Verzeichnisse und Lager**
+**Verzeichnisse**
+§ 33. (1) Besitzer von Schieß- und Sprengmitteln haben über Erwerb und Überlassung, Rückgabe, Verwendung oder Vernichtung vollständige und fortlaufende Verzeichnisse für jedes Lager getrennt nach Sprengstoffen, Schießmitteln und Zündmitteln zu führen. Diese Verzeichnisse haben inhaltlich dem Muster der Anlage H zu entsprechen.
+(2) Abs. 1 gilt nicht für Besitzer von Schießmitteln, wenn und soweit für die Lagerung keine Bewilligung erforderlich ist.
+(3) Werden Sprengstoffe an der Verwendungsstelle in Mischladegeräten (On-Site Mixing) hergestellt, ist über die Menge, die Art, ihre Zusammensetzung und den Ort der Verwendung ein gesondertes Verzeichnis zu führen.
+(4) Die Verzeichnisse sind mindestens zehn Jahre ab dem letzten Eintrag aufzubewahren. Sie sind im Falle von Gewerbebetrieben bei Endigung der Gewerbeberechtigung (§ 85 GewO 1994) zu schließen und unverzüglich der Behörde zu übergeben.
+(5) Werden die Verzeichnisse nicht entsprechend geführt, hat die Behörde dem Betroffenen die Ergänzung, Richtigstellung oder sonstige geeignete Maßnahmen zur Einhaltung der gesetzlichen Bestimmungen binnen angemessener Frist aufzutragen. Wird diesem Auftrag nicht entsprochen, hat die Behörde ein Verfahren zur Entziehung der entsprechenden Bewilligung einzuleiten.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40112218","since":"2010-01-01"} -->
+
+**Lagerung**
+§ 34. (1) Das Lagern von Schieß- und Sprengmitteln ist nur in bewilligten Lagern erlaubt.
+(2) Außerhalb von bewilligten Lagern dürfen Schieß- und Sprengmittel bis zu einer Höchstmenge von zehn Kilogramm (Kleinmengen) gelagert werden.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40112219","since":"2010-01-01"} -->
+
+**Lager**
+§ 35. (1) Lager dürfen, ungeachtet anderer gesetzlicher Vorschriften, nur mit Bewilligung der Behörde errichtet oder wesentlich geändert werden. Die örtliche Zuständigkeit richtet sich nach dem Ort des Lagers.
+(2) Die Bewilligung ist zu erteilen, wenn sichergestellt ist, dass ausreichender Schutz vor Einwirkungen von außen auf das Lager und nach außen auf Menschen, Umwelt und fremdes Eigentum gewährleistet wird. Die baulichen Voraussetzungen, wie die näheren Bestimmungen über die Bauweise oder die Beschaffenheit der Räume, sowie organisatorische Vorkehrungen, wie insbesondere Betriebsvorschriften unter Berücksichtigung des Standes der Technik werden durch Verordnung des Bundesministers für Inneres festgelegt.
+(3) Die näheren Bestimmungen für die sorgfältige Lagerung von Kleinmengen gemäß § 34 Abs. 2, wie insbesondere zulässige Behältnisse, Beschaffenheit der Räume oder Sicherheitseinrichtungen werden durch Verordnung des Bundesministers für Inneres festgelegt.
+(4) Die Höchstbelagsmenge von Schieß- und Sprengmitteln in einem Lager darf zehn Tonnen nicht erreichen.
+(5) Die Behörde hat die Einhaltung der gesetzlichen Bestimmungen und Auflagen einschließlich der Verzeichnisse (§ 33) bei Lagern mit einer Höchstbelagsmenge bis zu 500 Kilogramm Schieß- und Sprengmittel spätestens drei Jahre nach der letzten Überprüfung, bei allen anderen Lagern ein Jahr nach der letzten Überprüfung zu kontrollieren. Eine solche Überprüfung hat außerdem zu erfolgen, wenn Anhaltspunkte dafür vorliegen, dass die gesetzlichen Bestimmungen oder die Auflagen nicht eingehalten werden.
+(6) Wird bei einer Überprüfung gemäß Abs. 5 ein Mangel festgestellt, hat die Behörde dem Betroffenen die Herstellung des rechtmäßigen Zustandes binnen angemessener Frist aufzutragen. Wird diesem Auftrag nicht fristgerecht entsprochen, hat die Behörde ein Verfahren zur Entziehung der Lagerbewilligung einzuleiten. Darüber hinaus kann bei Gefahr im Verzug die Sicherstellung der Schieß- und Sprengmittel angeordnet werden, wenn die weitere Lagerung eine unverhältnismäßige Gefährdung der öffentlichen Sicherheit darstellt.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40112220","since":"2010-01-01"} -->
+
+**6. Hauptstück**
+**Besondere Bestimmungen für Mischladegeräte**
+**Herstellung von Sprengstoff mit Mischladegeräten**
+§ 36. (1) Die Herstellung von Sprengstoff mit Mischladegeräten ist nur auf Grund einer behördlichen Bewilligung erlaubt.
+(2) Die Bewilligung ist auf Antrag einer natürlichen oder juristischen Person oder eingetragenen Personengesellschaft zu erteilen, die
+- 1. über eine entsprechende Erzeugungsgenehmigung (§ 17) verfügt,
+- 2. nachweist, dass der in der Erzeugungsgenehmigung genannte Sprengstoff für die Erzeugung in diesem Mischladegerät geeignet ist,
+- 3. nachweist, dass das Trägerfahrzeug und das Mischladegerät den Vorschriften des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, entsprechen, soweit diese über öffentliche Verkehrswege transportiert werden, oder andernfalls glaubhaft macht, dass das Trägerfahrzeug und das Mischladegerät der Betriebs- und Verkehrssicherheit am Ort des Einsatzes entsprechen und
+- 4. im Antrag den Abstellplatz, den Standort und das in Aussicht genommene Einsatzgebiet genau bezeichnet.
+(3) Vor Erteilung der Bewilligung ist ein Ortsaugenschein durchzuführen. In der Bewilligung sind jene Auflagen vorzuschreiben, die für einen sicheren Betrieb des Mischladegerätes und aus Gründen der öffentlichen Sicherheit erforderlich sind.
+(4) Zur Erteilung einer Bewilligung gemäß Abs. 1 ist jene Behörde zuständig, in deren örtlichen Wirkungsbereich der in Aussicht genommene Einsatz erfolgen soll.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40112221","since":"2010-01-01"} -->
+
+**Bedienung von Mischladegeräten**
+§ 37. (1) Betreiber von Mischladegeräten dürfen nur Personen zur Bedienung eines Mischladegeräts heranziehen, die
+- 1. das 21. Lebensjahr vollendet haben,
+- 2. der deutschen Sprache mächtig sind,
+- 3. den Nachweis der Kenntnisse gemäß §§ 62 ff. ASchG erbringen und
+- 4. nachweislich in der Bedienung des Mischladegeräts unterwiesen wurden.
+(2) Mischladegeräte müssen im Zusammenwirken von zwei Personen gemäß Abs. 1 bedient werden. Die Bedienung durch eine Person ist zulässig bei Mischladegeräten, die mit einer automatischen Abschaltung des Ladevorgangs ausgerüstet sind.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40112222","since":"2010-01-01"} -->
+
+**7. Hauptstück**
+**Behörden, Verfahren und Befugnisse**
+**1. Abschnitt**
+**Behörden und Verfahren**
+**Behörden und Verfahren**
+§ 38. (1) Soweit es sich um Verfahren im Zusammenhang mit Schieß- und Sprengmittelscheinen (§§ 22 bis 28) handelt, ist die Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion diese, zuständig. In allen anderen Angelegenheiten ist die Sicherheitsdirektion in erster Instanz zuständig.
+(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Bundespolizeidirektionen hat die Sicherheitsdirektion in zweiter und letzter Instanz zu entscheiden. Über Berufungen gegen Bescheide der Sicherheitsdirektion als erste Instanz entscheidet der Unabhängige Verwaltungssenat in den Ländern in letzter Instanz.
+(3) Die örtliche Zuständigkeit richtet sich, sofern nicht anderes bestimmt ist, nach dem Hauptwohnsitz des Betroffenen, in Ermangelung eines Hauptwohnsitzes nach seinem Wohnsitz. Bei juristischen Personen und eingetragenen Personengesellschaften richtet sich die örtliche Zuständigkeit nach ihrem Sitz oder ihrer Niederlassung im Inland.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40112223","since":"2010-01-01"} -->
+
+**2. Abschnitt**
+**Befugnisse**
+**Durchsuchungsermächtigung**
+§ 39. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine Durchsuchung von Grundstücken, Räumen sowie Luft-, Land- und Wasserfahrzeugen, der Kleidung von Menschen und der von diesen mitgeführten Fahrzeuge und Behältnisse (Koffer, Taschen u. dgl.) vorzunehmen, wenn auf Grund eines konkreten Hinweises oder sonstiger bestimmter Tatsachen der dringende Verdacht besteht, dass diesem Bundesgesetz zuwidergehandelt wird. § 50 SPG und § 121 Abs. 3 der Strafprozessordnung 1975, BGBl. Nr. 631, gelten entsprechend.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40112224","since":"2010-01-01"} -->
+
+**Sicherstellung bei Gefahr im Verzug**
+§ 40. (1) Die Organe des öffentlichen Sicherheitsdienstes sind bei Gefahr im Verzug ermächtigt, die ausgestellten Bewilligungen nach diesem Bundesgesetz sowie Schieß- und Sprengmittel sicherzustellen, wenn sie Grund zur Annahme haben, dass der Bewilligungsinhaber durch missbräuchliche Verwendung von Schieß- und Sprengmitteln Leben, Gesundheit, Freiheit oder fremdes Eigentum gefährden könnte. § 50 SPG gilt. Die Organe haben dem Betroffenen über die Sicherstellung unverzüglich eine Bestätigung auszustellen.
+(2) Die für den Betroffenen zuständige Behörde hat ein Verfahren zur Entziehung der Bewilligung nach diesem Bundesgesetz einzuleiten. Wird die Bewilligung entzogen, hat die Behörde die sichergestellten Schieß- und Sprengmittel einem vom Betroffenen Benannten und zum Besitz Berechtigten, auszufolgen, wenn ein solcher binnen vier Wochen ab Rechtskraft des Entziehungsbescheides namhaft gemacht wird. Wird binnen dieser Frist kein Berechtigter namhaft gemacht, geht das Eigentum an den sichergestellten Schieß- und Sprengmitteln auf den Bund über. Diesfalls gilt § 42 Abs. 3.
+(3) Wird die Bewilligung nicht entzogen, hat die Behörde die sichergestellten Schieß- und Sprengmittel wieder auszufolgen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40112225","since":"2010-01-01"} -->
+
+**Verfall**
+§ 41. (1) Schieß- und Sprengmittel, die den Gegenstand einer nach dem § 44 als Verwaltungsübertretung strafbaren Handlung bilden, sind von der Behörde für verfallen zu erklären, wenn
+- 1. sie dem Täter oder einem Mitschuldigen gehören und die Verfallserklärung zur Abwehr von Gefahren, die mit dem rechtswidrigen Besitz von Schieß- und Sprengmitteln oder deren unsicherer Verwahrung verbunden sind, geboten erscheint, oder
+- 2. ihre Herkunft nicht feststellbar ist.
+(2) Die verfallenen Gegenstände gehen in das Eigentum des Bundes über.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40112226","since":"2010-01-01"} -->
+
+**Entziehung**
+§ 42. (1) Bewilligungen nach diesem Bundesgesetz sind durch Bescheid zu entziehen, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Bewilligung rechtfertigen.
+(2) Eine Person, der eine Bewilligung nach Abs. 1 entzogen wurde, hat alle in ihrem Besitz befindlichen Schieß- und Sprengmittel binnen vier Wochen ab Rechtskraft des Entziehungsbescheids einem zum Besitz Berechtigten zum Gebrauch zu überlassen. Die Schieß- und Sprengmittel sind sicherzustellen, wenn sie nicht innerhalb dieser Frist einem zum Besitz Berechtigten überlassen werden. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 SPG. Das Eigentum an den sichergestellten Schieß- und Sprengmitteln geht mit dem Zeitpunkt der Sicherstellung auf den Bund über.
+(3) Geht gemäß Abs. 2 das Eigentum auf den Bund über und stellt der bisherige Eigentümer binnen sechs Monaten ab Eigentumsübergang einen Antrag auf Entschädigung, gebührt diesem eine angemessene Entschädigung. Die angemessene Entschädigung berechnet sich nach dem Erlös der Verwertung durch die Behörde.
+(4) Hat der Betroffene den Umstand, der zur Entziehung der Berechtigung geführt hat, wenn auch nur fahrlässig, herbeigeführt, gilt dies als Verschulden im Sinne des § 76 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40112227","since":"2010-01-01"} -->
+
+**3. TEIL**
+**STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
+**1. Hauptstück**
+**Strafbestimmungen**
+**Gerichtlich strafbare Handlungen**
+§ 43. (1) Wer, wenn auch nur fahrlässig,
+- 1. ohne erforderliche Bewilligung Sprengmittel herstellt oder damit handelt;
+- 2. ohne erforderliche Bewilligung Sprengmittel besitzt oder
+- 3. Sprengmittel einer Person überlässt, die nicht zu deren Besitz befugt ist,
+ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde (§ 151 Abs. 3 des Strafgesetzbuchs – StGB, BGBl. Nr. 60/1974) von seinem Verschulden erfahren hat, die Schieß- und Sprengmittel der Behörde übergibt oder bekanntgibt, wo sich diese befinden.
+(3) Gemäß Abs. 2 übergebene oder auf Grund der Bekanntgabe sichergestellte Schieß- und Sprengmittel gelten als verfallen. § 42 Abs. 3 gilt mit der Maßgabe, dass keine Entschädigung gebührt, wenn sie demjenigen zustehen würde, der das tatbestandsmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40112228","since":"2010-01-01"} -->
+
+**Verwaltungsübertretungen**
+§ 44. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
+- 1. unbefugt Schießmittel besitzt oder überlässt,
+- 2. die Bestellung und Anzeige oder die Meldung des Ausscheidens eines Verantwortlichen für die Herstellung (§ 16), eines Verantwortlichen für den Handel (§ 21), eines Beauftragten für Schieß- und Sprengmittel (§ 27) nicht vornimmt,
+- 3. eine beabsichtigte Auflösung oder Änderung des Sitzes nicht fristgerecht meldet (§ 27 Abs. 4),
+- 4. nicht fristgerecht die Meldung gemäß § 6 Abs. 1 erstattet,
+- 5. ohne die erforderlichen Bewilligungen Schieß- und Sprengmittel verbringt, ein- oder durchführt,
+- 6. entgegen § 9 Schieß- und Sprengmittel nicht fachgemäß entsorgt oder vernichtet,
+- 7. nicht fristgerecht den Verlust oder Diebstahl von Schieß- und Sprengmitteln meldet,
+- 8. nicht fristgerecht die Auffindung von Schieß- und Sprengmitteln meldet,
+- 9. Schieß- und Sprengmittel nicht sorgfältig oder nicht in bewilligten Lagern lagert,
+- 10. eine Person zum Betrieb eines Mischladegerätes heranzieht, welche die Voraussetzungen des § 37 Abs. 1 nicht erfüllt,
+- 11. keine oder eine nicht den Bestimmungen dieses Bundesgesetzes entsprechende eindeutige Kennzeichnung an den Schieß- und Sprengmitteln anbringt,
+- 12. Unterlagen, Informationen und Proben zur Durchführung der Marktüberwachung nicht bereitstellt (§ 10 Abs. 3), oder
+- 13. entgegen den §§ 24 Abs. 4, 29 Abs. 7, 30 Abs. 6, 31 Abs. 3 und 32 Abs. 3 nicht die erforderlichen Bewilligungen mitführt oder diese nicht aushändigt
+und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion von dieser mit einer Geldstrafe bis 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(2) Der Versuch ist strafbar.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40112229","since":"2010-01-01"} -->
+
+**2. Hauptstück**
+**Schluss- und Übergangsbestimmungen**
+**Sprachliche Gleichbehandlung**
+§ 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40112230","since":"2010-01-01"} -->
+
+**Verweisungen**
+§ 46. (1) Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+(2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40112231","since":"2010-01-01"} -->
+
+**Inkrafttreten**
+§ 47. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft, die §§ 11 und 12 treten mit 5. April 2012 in Kraft.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40112232","since":"2010-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 48. (1) Die vor dem Inkrafttreten dieses Bundesgesetzes erteilten Bewilligungen gelten als Bewilligungen nach diesem Bundesgesetz.
+(2) Juristische Personen und eingetragene Personengesellschaften, die über eine Erzeugungsbefugnis, Verschleißbefugnis oder Erwerbsberechtigung nach dem Schieß- und Sprengmittelgesetz, BGBl. Nr. 196/1935, verfügen, haben der Behörde einen entsprechenden Verantwortlichen für die Herstellung, Verantwortlichen für den Handel oder Beauftragten für Schieß- und Sprengmittel bis spätestens 30. Juni 2010 anzuzeigen.
+(3) Aufzeichnungen über Eingänge, Ausgänge und den Lagerstand von Schieß-, Spreng- und Zündmitteln, die entsprechend dem Schieß- und Sprengmittelgesetz, BGBl. Nr. 196/1935, geführt wurden, gelten bis 30. Juni 2010 als Aufzeichnungen nach diesem Bundesgesetz. Diese Aufzeichnungen sind spätestens zu diesem Zeitpunkt zu schließen; § 33 Abs. 4 gilt. Der Lagerbestand ist auf die Verzeichnisse nach diesem Bundesgesetz zu übertragen.
+(4) Am 31. Dezember 2009 anhängige Verfahren, die vom Regelungsinhalt dieses Bundesgesetzes, BGBl. I Nr. 121/2009, umfasst sind, sind nach dem Schieß- und Sprengmittelgesetz, BGBl. Nr. 196/1935, zu Ende zu führen.
+(5) Bewilligungen für Lager, die vor dem Inkrafttreten dieses Bundesgesetzes erteilt wurden, dürfen nur geändert werden, wenn die Änderungen den in der Verordnung (§ 35 Abs. 2) des Bundesministers für Inneres festgelegten Sicherheitsstandards entsprechen.
+(6) Bis zum Inkrafttreten einer Verordnung des Bundesministers für Inneres gemäß des § 35 Abs. 2 und 3 sind die Regelungen der Schieß- und Sprengmittelmonopolsverordnung, BGBl. Nr. 204/1935, zuletzt geändert durch BGBl. I Nr. 113/2006, für die Bewilligungen neuer Lager und Änderungen bestehender Lager anzuwenden.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40112233","since":"2010-01-01"} -->
+
+**Vollziehung**
+§ 49. (1) Mit der Vollziehung des § 10 Abs. 4 ist der Bundesminister für Finanzen betraut; hinsichtlich der §§ 29 Abs. 7, 30 Abs. 6, 31 Abs. 3 und 32 Abs. 3 im Einvernehmen mit dem Bundesminister für Inneres.
+(2) Mit der Vollziehung des § 43 ist der Bundesminister für Justiz betraut.
+(3) Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40112234","since":"2010-01-01"} -->
+
+**Anlage A (Sprengmittelschein – natürliche Personen)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40112501","since":"2010-01-01"} -->
+
+**Anlage B (Sprengmittelschein für juristische Personen)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40112502","since":"2010-01-01"} -->
+
+**Anlage C (Schießmittelschein für natürliche Personen)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40112503","since":"2010-01-01"} -->
+
+**Anlage D (Schießmittelschein für juristische Personen)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40112504","since":"2010-01-01"} -->
+
+**Anlage E (Begleitschein)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40112505","since":"2010-01-01"} -->
+
+**Anlage F (Einfuhrgenehmigung)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40112506","since":"2010-01-01"} -->
+
+**Anlage G (Durchfuhrgenehmigung)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40112507","since":"2010-01-01"} -->
+
+**Anlage H (Verzeichnisse)**
+(Anm.: Die Anlage ist als PDF dokumentiert.)
