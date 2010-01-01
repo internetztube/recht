@@ -241,12 +241,12 @@ Wird der Betrieb einer öffentlichen konzessionierten Apotheke gegen die vorsteh
 (2) Die Verlegung einer öffentlichen Apotheke an einen anderen Standort ist von der Bezirksverwaltungsbehörde zu bewilligen, wenn die Voraussetzungen des § 10 zutreffen und überdies von dem neuen Standort aus der Bedarf des Gebietes besser befriedigt werden kann.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12128923","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 15","id":"NOR40113055","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-§ 15.
-Übergang von Apotheken.
+**§ 15.**
+**Übergang von Apotheken.**
 Wenn eine öffentliche Apotheke, welche auf Grund einer Konzession betrieben wird, durch Rechtsgeschäfte unter Lebenden oder im Erbwege auf einen anderen übergeht, so muß dieser, falls er die Apotheke betreiben will, eine neue Konzession erwirken.
-(2) Geht eine solche Apotheke nach dem Tode des Konzessionsinhabers durch gesetzliche Erbfolge oder durch Rechtsgeschäfte von Todes wegen auf den überlebenden Ehegatten oder auf Kinder (Wahlkinder) des Konzessionsinhabers über, so kann die Apotheke für Rechnung des überlebenden Ehegatten bis zu dessen Wiederverehelichung, längstens jedoch durch fünf Jahre nach dem Übergang der Apotheke, für Rechnung der Kinder (Wahlkinder) bis zur Vollendung des 24. Lebensjahres auf Grundlage der alten Konzession fortbetrieben werden.
+(2) Geht eine solche Apotheke nach dem Tode des Konzessionsinhabers durch gesetzliche Erbfolge oder durch Rechtsgeschäfte von Todes wegen auf den überlebenden Ehegatten oder den überlebenden eingetragenen Partner oder auf Kinder (Wahlkinder) des Konzessionsinhabers über, so kann die Apotheke für Rechnung des überlebenden Ehegatten oder des überlebenden eingetragenen Partners bis zu dessen Verehelichung oder Begründung einer eingetragenen Partnerschaft, längstens jedoch durch fünf Jahre nach dem Übergang der Apotheke, für Rechnung der Kinder (Wahlkinder) bis zur Vollendung des 24. Lebensjahres auf Grundlage der alten Konzession fortbetrieben werden.
 (3) Ist eines der Kinder (Wahlkinder), auf welche die Apotheke nach dem Tode des Konzessionsinhabers durch gesetzliche Erbfolge oder durch Rechtsgeschäfte von Todes wegen übergeht, ordentlicher Hörer der Studienrichtung Pharmazie oder pharmazeutische Fachkraft, so kann die Apotheke auf Grundlage der alten Konzession weiterbetrieben werden, bis dieses Kind (Wahlkind) die Eignung zum selbständigen Betriebe gemäß § 3 erlangt, jedoch längstens bis es das 35. Lebensjahr vollendet hat.
 Der Fortbetrieb der Apotheke während eines Konkursverfahrens für Rechnung der Konkursmasse sowie während einer exekutiven Zwangsverwaltung durch einen Dritten oder während einer exekutiven Zwangsverwaltung erfolgt auf Grundlage der Konzession des Schuldners.
 Während der Dauer einer Verlassenschaftsabhandlung bedarf es zur Fortführung einer öffentlichen Apotheke für Rechnung der Masse keiner neuen Konzession.
