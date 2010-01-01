@@ -13,7 +13,7 @@ language_status: "official"
 # Auslandszulagen- und -hilfeleistungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115950","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40115951","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **1. TEIL**
 AUSLANDSZULAGEN
@@ -161,7 +161,7 @@ Funktionszuschlag
 § 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler festzusetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40048746","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40115956","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Auszahlung der Auslandszulage**
 § 12. (1) Die Auslandszulage ist monatlich im nachhinein auszuzahlen.
@@ -217,7 +217,7 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 § 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40061726","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40115943","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **2. TEIL**
 BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
@@ -227,7 +227,7 @@ BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
 § 16. (1) Der zuständige Bundesminister hat den Bund durch Auslobung (§ 860 ABGB) zu verpflichten, nach diesem Bundesgesetz Hinterbliebenen nach entsendeten Personen eine besondere Hilfeleistung zu erbringen. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt II zu verlautbaren.
 (2) Zuständiger Bundesminister nach Abs. 1 ist der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister.
 (3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
-(4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegatten und Kinder, für die die entsendete Person zu sorgen hatte, wenn ihnen durch deren Tod der Unterhalt entgangen ist.
+(4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegattinnen, Ehegatten, eingetragene Partnerinnen, eingetragene Partner und Kinder, für die die entsendete Person zu sorgen hatte, wenn ihnen durch deren Tod der Unterhalt entgangen ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40031471","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -328,7 +328,7 @@ zu Tode kommt.
 (Anm.: Abs. 5 tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40048832","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 28","id":"NOR40115957","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Dauer des Anspruches**
 § 28. (1) Der Anspruch auf die Bereitstellungsprämie beginnt
