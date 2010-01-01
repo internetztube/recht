@@ -477,7 +477,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (8) Der Urlaubs- und Abfertigungskasse ist zur Eintreibung nicht rechtzeitig entrichteter Zuschläge die Einbringung im Verwaltungswege gewährt (§3 Abs.3 Verwaltungsvollstreckungsgesetz1950).
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40040293","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
+<!-- {"label":"§ 25a","id":"NOR40112832","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 §25a. (1) Wird ein Betrieb übereignet, so haftet der Erwerber für Zuschläge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach §1409 ABGB unter Bedachtnahme auf §1409a ABGB und der Haftung des Erwerbers nach §25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage bei der Urlaubs- und Abfertigungskasse haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist. Leistet der Betriebsnachfolger der Aufforderung der Urlaubs- und Abfertigungskasse, den Rückstand seines Vorgängers binnen 14 Tagen zu bezahlen, nicht Folge, so hat die Urlaubs- und Abfertigungskasse einen Rückstandsausweis auszufertigen. §25 Abs.3 bis 8 gilt sinngemäß.
 (2) Abs.1 gilt nicht bei einem Erwerb aus einer Konkursmasse oder im Zuge eines Vollstreckungsverfahrens.
@@ -528,6 +528,12 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (2) Hat der Arbeitgeber keine Meldung gemäß § 22 Abs. 1 erstattet, so verjährt das Recht der Urlaubs- und Abfertigungskasse binnen sieben Jahren, gerechnet vom Ende des Zuschlagszeitraumes.
 (3) Die Verjährung wird durch jede zum Zwecke der Feststellung oder Hereinbringung der Zuschläge getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Arbeitgeber hievon in Kenntnis gesetzt wird.
 
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40108459","since":"2010-01-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+
+**Bankkonten**
+§ 29a. Der Arbeitnehmer hat der Urlaubs- und Abfertigungskasse ein Bankkonto bekannt zu geben, auf das Auszahlungen der Urlaubs- und Abfertigungskasse zur Befriedigung der Ansprüche des Arbeitnehmers gegenüber der Urlaubs- und Abfertigungskasse zu tätigen sind.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40040298","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
@@ -538,7 +544,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40108445","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40108460","since":"2010-01-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Zusammenarbeit**
 § 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) zu übermitteln: Namen des Beschäftigten, Geburtsdatum, Sozialversicherungsnummer, Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter oder Beschäftigung als freier Dienstnehmer), bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Bezeichnung des Dienstgebers und dessen Wirtschaftsklassenzuordnung. Die Urlaubs- und Abfertigungskasse ist in diesem Zusammenhang berechtigt, die Übermittlung dieser Daten nicht nur bezogen auf einen oder mehrere bestimmte Arbeitnehmer zu verlangen, sondern auch bezogen auf einen Dienstgeber dahingehend, dass sämtliche von diesem Dienstgeber gemeldeten Beschäftigten und deren Daten im Sinne des ersten Satzes abgefragt werden können.
