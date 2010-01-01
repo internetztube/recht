@@ -13,39 +13,16 @@ language_status: "official"
 # Fremdenpolizeigesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073027","since":"2006-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40114136","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
 
-**Ermächtigung zur Erteilung von Visa bei bestimmten Grenzübergangsstellen**
-§1. Die jeweils örtlich zuständigen Behörden sind zur Erteilung von Visa bei folgenden Grenzübergangsstellen ermächtigt:
-- 1. Berg
-- 2. Deutschkreutz
-- 3. Drasenhofen
-- 4. Gmünd-Bahn
-- 5. Gmünd-Böhmzeil
-- 6. Gmünd-Nagelberg
-- 7. Flughafen Graz
-- 8. Heiligenkreuz im Lafnitztal
-- 9. Höchst
-- 10. Hohenau-Eisenbahn
-- 11. Flugfeld Hohenems-Dornbirn
-- 12. Flughafen Innsbruck
-- 13. Karawankentunnel
-- 14. Kittsee-Petrzalka
-- 15. Flughafen Klagenfurt
-- 16. Kleinhaugsdorf
-- 17. Klingenbach
-- 18. Flughafen Linz
-- 19. Loibltunnel
-- 20. Nickelsdorf-Autobahn
-- 21. Nickelsdorf-Eisenbahn
-- 22. Rosenbach-Bahn
-- 23. Flughafen Salzburg
-- 24. Spielfeld-Autobahn
-- 25. Spielfeld-Bahn
-- 26. Tisis
-- 27. Wien-Praterkai
-- 28. Flughafen Wien-Schwechat und
-- 29. Wullowitz
+**Ermächtigung zur Erteilung und Verlängerung von Visa bei bestimmten Grenzübergangsstellen**
+§ 1. Die jeweils örtlich zuständigen Behörden sind zur Erteilung und zur Verlängerung von Visa bei folgenden Grenzübergangsstellen ermächtigt:
+- 1. Flughafen Graz;
+- 2. Flughafen Innsbruck;
+- 3. Flughafen Klagenfurt;
+- 4. Flughafen Linz;
+- 5. Flughafen Salzburg;
+- 6. Flughafen Wien-Schwechat.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40073028","since":"2006-01-01"} -->
@@ -57,10 +34,10 @@ language_status: "official"
 - 3. die zuständige Behörde des betreffenden Mitgliedstaates bestätigt, dass der Schüler in diesem Staat wohnhaft und zur Wiedereinreise berechtigt ist, und versichert, dass das Dokument beglaubigt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40098971","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40114137","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
 
 **Äußere Form der Visa**
-§3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr.1683/95 über eine einheitliche Visagestaltung, ABl. Nr.L164 vom 14.07.1995S. 1, zuletzt geändert durch die Verordnung (EG) Nr.1791/2006, ABl. Nr.L363 vom 20.12.2006S. 1, erteilt.
+§ 3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung, ABl. Nr. L 164 vom 14.07.1995 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 856/2008, ABl. Nr. L 235 vom 20.07.2008 S. 1, erteilt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40073030","since":"2006-01-01"} -->
@@ -105,11 +82,23 @@ language_status: "official"
 - 4. Inhaber von türkischen Spezialpässen und
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40114140","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+
+**Äußere Form der Karte für Geduldete**
+§ 5a. Karten für Geduldete werden nach dem Muster der Anlage A ausgestellt.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40098973","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
 
 **Form und Inhalt von Fremdenpässen**
 § 6. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40114141","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+
+**Äußere Form der Identitätskarte für Fremde**
+§ 6a. Identitätskarten für Fremde werden nach dem Muster der Anlage B ausgestellt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40098974","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
@@ -124,11 +113,11 @@ language_status: "official"
 § 8. Reisedokumente für die Rückführung von Drittstaatsangehörigen werden nach dem Muster der Empfehlung des Rates vom 30. November 1994 bezüglich der Einführung eines Standardreisedokuments für die Rückführung von Staatsangehörigen dritter Länder, ABl. Nr. C 274 vom 19.9.1996 S. 18, ausgestellt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40073035","since":"2006-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40114138","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
 
 **Pflichten und Information der Beförderungsunternehmer**
-§9. (1) Die vom Beförderungsunternehmer bekannt zu gebenden Daten (§111 Abs.2 FPG) können in Form von Fotokopien der Dokumente oder unter Verwendung eines dem Beförderungsunternehmer zur Verfügung gestellten Formulars übermittelt werden.
-(2) Der Bundesminister für Inneres gibt einem Beförderungsunternehmer auf Anfrage jene Staaten bekannt, deren Staatsangehörige für die Einreise nach Österreich ein Visum benötigen.
+§ 9. (1) Die vom Beförderungsunternehmer bekannt zu gebenden Daten (§ 111 Abs. 2 FPG) können in Form von Fotokopien der Dokumente oder unter Verwendung eines dem Beförderungsunternehmer zur Verfügung gestellten Formulars übermittelt werden.
+(2) Der Bundesminister für Inneres gibt einem Beförderungsunternehmer auf Anfrage jene Staaten bekannt, deren Staatsangehörige für die Einreise nach Österreich eine Berechtigung benötigen.
 (3) Die Behörde hat über Verlangen des Beförderungsunternehmers über die Zurückweisung eines Fremden den internationalen Gepflogenheiten entsprechend ein Dokument auszustellen und dem Beförderungsunternehmer zu übergeben.
 
 ## § 10
@@ -150,13 +139,27 @@ language_status: "official"
 § 11. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40098975","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40114139","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
 
 **Schlussbestimmung**
-§12. (1) Diese Verordnung tritt mit 1.Jänner 2006 in Kraft.
-(2) Mit Ablauf des 31.Dezember 2005 treten
-- 1. die Verordnung des Bundesministers für Inneres zur Durchführung des Fremdengesetzes, BGBl.II Nr.418/1997, zuletzt geändert durch die Verordnung BGBl.II Nr.364/2002;
-- 2. die Verordnung des Bundesministers für Inneres über die Ausnahme von der Sichtvermerkspflicht, BGBl. Nr.827a/1995, und
-- 3. die Verordnung des Bundesministers für Inneres über eine Ausnahme von der Sichtvermerkspflicht, BGBl. Nr.409/1995,
+§ 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
+(2) Mit Ablauf des 31. Dezember 2005 treten
+- 1. die Verordnung des Bundesministers für Inneres zur Durchführung des Fremdengesetzes, BGBl. II Nr. 418/1997, zuletzt geändert durch die Verordnung BGBl. II Nr. 364/2002;
+- 2. die Verordnung des Bundesministers für Inneres über die Ausnahme von der Sichtvermerkspflicht, BGBl. Nr. 827a/1995, und
+- 3. die Verordnung des Bundesministers für Inneres über eine Ausnahme von der Sichtvermerkspflicht, BGBl. Nr. 409/1995,
 außer Kraft.
-(3) Die §§3, 5, 6, 7 und 12 sowie die Promulgationsklausel in der Fassung der Verordnung des Bundesministers für Inneres BGBl.II Nr.188/2008, treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt der bisherige §12 samt Überschrift außer Kraft.
+(3) Die §§ 3, 5, 6, 7 und 12 sowie die Promulgationsklausel in der Fassung der Verordnung des Bundesministers für Inneres BGBl. II Nr. 188/2008, treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt der bisherige § 12 samt Überschrift außer Kraft.
+(4) Die §§ 1 samt Überschrift, 3, 5a samt Überschrift, 6a samt Überschrift, 9 Abs. 2 und 12 Abs. 5 sowie die Anlagen A und B in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009, treten mit 1. Jänner 2010 in Kraft.
+(5) § 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009 ist im Hinblick auf die Verlängerung von Visa ab dem 5. April 2010 anzuwenden.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40114142","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+
+**Anlage A**
+/Dokumente/Bundesnormen/NOR40114142/image001.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40114143","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+
+**Anlage B**
+/Dokumente/Bundesnormen/NOR40114143/hauptdokument.img1is.png
