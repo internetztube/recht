@@ -164,10 +164,10 @@ eingeschränkt wird.
 jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40047121","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40114649","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **Auslagen**
-§16. Die Auslagen für Gerichtsgebühren, Postentgelte und andere Auslagen, einschließlich der Umsatzsteuer, sind, soweit §23 nicht anderes bestimmt, gesondert zu vergüten. Ebenso gesondert zu vergüten sind zusätzliche Auslagen, die einer Partei durch Beiziehung eines Einvernehmensrechtsanwalts nach §5 Abs.1 EuRAG entstehen, jedoch nicht mehr als 25vH der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
+§ 16. Die Auslagen für Gerichtsgebühren, Postentgelte und andere Auslagen, einschließlich der Umsatzsteuer, sind, soweit § 23 nicht anderes bestimmt, gesondert zu vergüten. Ebenso gesondert zu vergüten sind zusätzliche Auslagen, die einer Partei durch Beiziehung eines Einvernehmensrechtsanwalts nach § 5 Abs. 1 EIRAG entstehen, jedoch nicht mehr als 25 vH der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40016656","since":"1969-07-01"} -->
@@ -342,46 +342,46 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40095126","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40114650","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **Tarif**
 **Tarifpost 1**
 I. In allen Verfahren für folgende Schriftsätze:
-  - a) bloße Anzeigen, Urkundenvorlagen und Mitteilungen an das Gericht;
-  - b) Ansuchen bei Gericht und bei anderen Behörden um Erteilung von Auskünften, Bestätigungen, Zeugnissen, Abschriften oder Ausfertigungen, um Akteneinsicht oder um Rückstellung von Beilagen;
-  - c) Ansuchen und Erklärungen, die Fristen, Tagsatzungen, Zustellungen und ähnliche Vorgänge des Verfahrens betreffen;
-  - d) Anträge auf Kostenbestimmung;
-  - e) Widerruf oder Kündigung von Vollmachten;
-  - f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
-  - g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EuRAG;
+- a) bloße Anzeigen, Urkundenvorlagen und Mitteilungen an das Gericht;
+- b) Ansuchen bei Gericht und bei anderen Behörden um Erteilung von Auskünften, Bestätigungen, Zeugnissen, Abschriften oder Ausfertigungen, um Akteneinsicht oder um Rückstellung von Beilagen;
+- c) Ansuchen und Erklärungen, die Fristen, Tagsatzungen, Zustellungen und ähnliche Vorgänge des Verfahrens betreffen;
+- d) Anträge auf Kostenbestimmung;
+- e) Widerruf oder Kündigung von Vollmachten;
+- f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
+- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EIRAG;
 II. im Zivilprozeß:
-  - a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
-  - b) Beitrittserklärungen des Nebenintervenienten;
-  - c) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
-  - d) Zurücknahme von Klagen;
-  - e) Einsprüche gegen den Zahlungsbefehl, die sich bloß auf die Erhebung des Einspruchs beschränken;
-  - f) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens, Anträge auf Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung nach § 398 Abs. 2 der Zivilprozeßordnung;
-  - g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
-  - h) schriftliche Berufungsanmeldungen;
-  - i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
+- a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
+- b) Beitrittserklärungen des Nebenintervenienten;
+- c) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+- d) Zurücknahme von Klagen;
+- e) Einsprüche gegen den Zahlungsbefehl, die sich bloß auf die Erhebung des Einspruchs beschränken;
+- f) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens, Anträge auf Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung nach § 398 Abs. 2 der Zivilprozeßordnung;
+- g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
+- h) schriftliche Berufungsanmeldungen;
+- i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
 IIa. im außerstreitigen Verfahren:
-  - a) Anträge auf Bestellung eines Kurators;
-  - b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
-  - c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
-  - d) Anträge auf Berichtigung von Beschlüssen;
+- a) Anträge auf Bestellung eines Kurators;
+- b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+- c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
+- d) Anträge auf Berichtigung von Beschlüssen;
 III. im Exekutionsverfahren:
-  - a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
-  - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
-  - c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
-  - d) Angabe des Entschädigungsbetrags nach § 211 EO;
-  - e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
-  - f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
-  - g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
-  - h) Forderungsanmeldungen;
+- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
+- b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
+- c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
+- d) Angabe des Entschädigungsbetrags nach § 211 EO;
+- e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
+- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
+- g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
+- h) Forderungsanmeldungen;
 IV. im Konkurs- und Ausgleichsverfahren:
 Konkurseröffnungsanträge und Forderungsanmeldungen, sofern sie nicht unter Tarifpost 3 fallen:
 bei einer Bemessungsgrundlage
-bis einschließlich 40 Euro 2,70 Euro, (Anm. 1)
+bis einschließlich 40 Euro 2,70 Euro (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 3,80 Euro, (Anm. 2)
 über 70 Euro bis einschließlich 110 Euro 4,90 Euro, (Anm. 3)
 über 110 Euro bis einschließlich 180 Euro 5,50 Euro, (Anm. 4)
@@ -403,7 +403,7 @@ um 2,70 Euro (Anm. 1) mehr,
 über 363 360 Euro
 überdies vom Mehrbetrag
 über 363 360 Euro 0,05 vT,
-jedoch nie mehr als 208,20 Euro. (Anm. 13)
+jedoch nie mehr als 208,20 Euro (Anm. 13).
 Anmerkung zu Tarifpost 1:
 In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 (_____________
@@ -439,7 +439,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
   - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 - 4. im Konkurs- und Ausgleichsverfahren:
-für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 17,60 Euro, (Anm. 2)
@@ -454,7 +454,8 @@ bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 über 5 450 Euro bis einschließlich 7 270 Euro 86,80 Euro, (Anm. 11)
 über 7 270 Euro bis einschließlich 10 170 Euro 115,80 Euro, (Anm. 12)
 über 10 170 Euro bis einschließlich 34 820 Euro
-für je angefangene weitere 1 450 Euro um 11,90 Euro (Anm. 1) mehr,
+für je angefangene weitere 1 450 Euro
+um 11,90 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
 um 11,90 Euro (Anm. 1) mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
@@ -463,7 +464,7 @@ um 11,90 Euro (Anm. 1) mehr,
 über 363 360 Euro
 überdies vom Mehrbetrag
 über 363 360 Euro 0,25 vT,
-jedoch nie mehr als 1 039,70 Euro; (Anm. 13)
+jedoch nie mehr als 1 039,70 Euro (Anm. 13);
 II. für folgende Tagsatzungen:
 - 1. im Zivilprozeß:
 (Anm.: lit. a aufgehoben durch BGBl. I Nr. 93/2003)
@@ -482,7 +483,7 @@ II. für folgende Tagsatzungen:
 Tagsatzungen, bei denen der Rechtsanwalt als Vertreter des Gläubigers auftritt:
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 1 039,70 Euro (Anm. 13), für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 520 Euro (Anm. 14).
 Anmerkungen zu Tarifpost 2:
-(Anm.: Z 1 aufgehoben durch BGBl. Nr. 519/1995)
+(Anm.: Z 2 aufgehoben durch BGBl. Nr. 519/1995)
 - 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 6 Euro (Anm. 15) für die halbe Stunde.
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro (Anm. 1).
 (_____________
@@ -524,7 +525,7 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
   - a) Anträge auf Erlassung einstweiliger Verfügungen, Äußerungen des Gegners der gefährdeten Partei zu solchen Anträgen und Widersprüche gegen die bewilligte einstweilige Verfügung;
   - b) Kostenrekurse und Kostenrekursbeantwortungen:
 bei einer Bemessungsgrundlage
-bis einschließlich 40 Euro 23,30 Euro, (Anm. 1)
+bis einschließlich40 Euro 23,30 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 34,90 Euro, (Anm. 2)
 über 70 Euro bis einschließlich 110 Euro 46,40 Euro, (Anm. 3)
 über 110 Euro bis einschließlich 180 Euro 51,20 Euro, (Anm. 4)
@@ -596,7 +597,7 @@ um 29,10 Euro (Anm. 1) mehr,
 über 363 360 Euro
 überdies vom Mehrbetrag
 über 363 360 Euro 0,625 vT,
-jedoch nie mehr als 17 325,30 Euro (Anm. 13);
+jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
 Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in der Abschnitt I festgesetzten Entlohnung;
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
@@ -685,7 +686,7 @@ ein Zehntel der für Anklagen (Anträge nach Z 2) festgesetzten Entlohnung;
 die für Anklagen (Anträge nach Z 2) festgesetzte Entlohnung;
   - c) für Berufungsausführungen und für Nichtigkeitsbeschwerden sowie Gegenausführungen dazu:
 das Eineinhalbfache der für Anklagen (Anträge nach Z 2) festgesetzten Entlohnung;
-  - d) für Kostenbeschwerden:
+  - d) für Kostenbeschwerden und Gegenäußerungen dazu:
 die in Tarifpost 2 festgesetzte Entlohnung, jedoch nie mehr als die für Anklagen (Anträge nach Z 2) festgesetzte Entlohnung; der Wert des Gegenstandes ist nach § 11 zu berechnen;
 - 5. für Hauptverhandlungen (Verhandlungen nach dem Mediengesetz) oder für die Teilnahme an einem gerichtlichen Augenschein oder an einer sonstigen Beweisaufnahme außerhalb der Hauptverhandlung, ferner an einer gerichtlichen Beschlagnahme:
 für die erste halbe Stunde die für Anklagen (Anträge nach Z 2) festgesetzte Entlohnung, für jede weitere, wenn auch nur begonnene halbe Stunde die Hälfte dieser Entlohnung;
@@ -695,8 +696,8 @@ II.) für die Vertretung von Privatbeteiligten:
   - a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
 die Hälfte der im Abschnitt I Z 1 lit. a und Z 3 bis 6 festgesetzten Entlohnung;
   - b) bei anderen Vergehen und bei Verbrechen:
-die Hälfte der im Abschnitt I Z 1 lit. b und Z 3 bis 6 festgesetzten Entlohnung;
-für Kostenbeschwerden gilt Abschnitt I Z 4 lit. d sinngemäß.
+die Hälfte der im Abschnitt 1 Z 1 lit. b und Z 3 bis 6 festgesetzten Entlohnung;
+für Kostenbeschwerden gilt Abschnitt 1 Z 4 lit. d sinngemäß.
 Anmerkungen zu Tarifpost 4:
 - 1. Für die Zeit des Zuwartens zu einer Verhandlung oder zur Vornahme einer sonstigen Amtshandlung nach einer halben Stunde Wartezeit bis zum Beginn der Verhandlung oder der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 6 Euro (Anm. 3) und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 11,90 Euro; (Anm. 4) die Zeit der Beratung des Gerichtshofes ist in die Wartezeit einzurechnen.
 - 2. Ist der Rechtsanwalt zu einer Verhandlung oder sonstigen Amtshandlung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 11,90 Euro (Anm. 4) und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 23,30 Euro. (Anm. 5)
@@ -718,7 +719,7 @@ bis einschließlich 70 Euro 2,70 Euro, (Anm. 1)
 über 730 Euro bis einschließlich 1 820 Euro 6,00 Euro, (Anm. 5)
 über 1 820 Euro bis einschließlich 2 910 Euro 7,10 Euro, (Anm. 6)
 über 2 910 Euro
-für je angefangene weitere 1 450 Euro um 2,10Euro (Anm. 7) mehr,
+für je angefangene weitere 1 450 Euro um 2,10Euro (Anm. 7)mehr,
 jedoch nie mehr als 69,60 Euro. (Anm. 8)
 (_____________
 gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
@@ -755,9 +756,10 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 über 730 Euro bis einschließlich 1 820 Euro 34,90 Euro, (Anm. 5)
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
-über 20 670 Euro bis einschließlich 21 800 Euro um 7,30 Euro (Anm. 6) mehr,
+über 20 670 Euro bis einschließlich 21 800 Euro
+um 7,30 Euro (Anm. 6) mehr,
 über 21 800 Euro
-für je angefangene weitere 1 450 Euro um 3,80 Euro (Anm. 7)mehr,
+für je angefangene weitere 1 450 Euro um 3,80 Euro (Anm. 7) mehr,
 jedoch nie mehr als 462,30Euro (Anm. 8) für die halbe Stunde.
 (2) Für Besprechungen in der Dauer von weniger als zehn Minuten beträgt die Entlohnung vier Zehntel der Entlohnung nach Abs. 1, jedoch nie mehr als 185 Euro. (Anm. 9)
 Anmerkung zu Tarifpost 8:
