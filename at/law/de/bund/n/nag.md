@@ -30,36 +30,40 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40112995","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Begriffsbestimmungen**
-§2. (1) Im Sinne dieses Bundesgesetzes ist
+§ 2. (1) Im Sinne dieses Bundesgesetzes ist
 - 1. Fremder: wer die österreichische Staatsbürgerschaft nicht besitzt;
-- 2. Reisedokument: ein Reisepass, Passersatz oder ein sonstiges durch Bundesgesetz, Verordnung oder auf Grund zwischenstaatlicher Vereinbarungen für Reisen anerkanntes Dokument; ausländische Reisedokumente genießen den strafrechtlichen Schutz inländischer öffentlicher Urkunden nach §§224, 224a, 227 Abs.1 und 231 des Strafgesetzbuches (StGB), BGBl. Nr.60/1974;
+- 2. Reisedokument: ein Reisepass, Passersatz oder ein sonstiges durch Bundesgesetz, Verordnung oder auf Grund zwischenstaatlicher Vereinbarungen für Reisen anerkanntes Dokument; ausländische Reisedokumente genießen den strafrechtlichen Schutz inländischer öffentlicher Urkunden nach §§ 224, 224a, 227 Abs. 1 und 231 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974;
 - 3. ein Reisedokument gültig: wenn es von einem hiezu berechtigten Völkerrechtssubjekt ausgestellt wurde, die Identität des Inhabers zweifelsfrei wiedergibt, zeitlich gültig ist und sein Geltungsbereich die Republik Österreich umfasst; außer bei Konventionsreisepässen und Reisedokumenten, die für Staatenlose oder für Personen mit ungeklärter Staatsangehörigkeit ausgestellt werden, muss auch die Staatsangehörigkeit des Inhabers zweifelsfrei wiedergegeben werden; die Anbringung von Zusatzblättern im Reisedokument muss bescheinigt sein;
 - 4. EWR-Bürger: ein Fremder, der Staatsangehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ist;
-- 5. Mitgliedstaat: jeder Staat, der Vertragspartei des Vertrages über die Europäische Union in der Fassung BGBl.III Nr.85/1999, geändert durch BGBl.III Nr.4/2003 und BGBl.III Nr.54/2004, ist;
-- 6. Drittstaatsangehöriger: ein Fremder, der nicht EWR-Bürger ist;
-- 7. eine bloß vorübergehende selbständige Erwerbstätigkeit: eine solche, die innerhalb von zwölf Monaten nicht länger als sechs Monate ausgeübt wird, wenn ein Wohnsitz im Drittstaat aufrecht erhalten wird, der weiterhin den Mittelpunkt der Lebensinteressen bildet, und es sich um keinen Fall der Pflichtversicherung des §2 im Sinne des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr.560/1978, handelt;
-- 8. eine bloß vorübergehende unselbständige Erwerbstätigkeit: eine solche, bei der eine Berechtigung oder sonstige Bestätigung nach dem Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr.218/1975, mit einer sechs Monate nicht übersteigenden Gültigkeit vorhanden ist oder innerhalb von zwölf Monaten nicht länger als sechs Monate eine unselbständige Erwerbstätigkeit auf Grund einer Ausnahme nach §1 Abs.2 bis 4 AuslBG ausgeübt wird;
-- 9. Familienangehöriger: wer Ehegatte oder unverheiratetes minderjähriges Kind, einschließlich Adoptiv- oder Stiefkind, ist (Kernfamilie), wobei die Ehegatten, ausgenommen Ehegatten von Österreichern, EWR-Bürgern und Schweizer Bürgern, das 18. Lebensjahr bereits vollendet haben müssen; lebt im Fall einer Mehrfachehe bereits ein Ehegatte gemeinsam mit dem Zusammenführenden im Bundesgebiet, so sind die weiteren Ehegatten keine anspruchsberechtigten Familienangehörigen zur Erlangung eines Aufenthaltstitels;
+- 5. Mitgliedstaat: jeder Staat, der Vertragspartei des Vertrages über die Europäische Union in der Fassung BGBl. III Nr. 85/1999, geändert durch BGBl. III Nr. 4/2003 und BGBl. III Nr. 54/2004, ist;
+- 6. Drittstaatsangehöriger: ein Fremder, der nicht EWR-Bürger oder Schweizer Bürger ist;
+- 7. eine bloß vorübergehende selbständige Erwerbstätigkeit: eine solche, die innerhalb von zwölf Monaten nicht länger als sechs Monate ausgeübt wird, wenn ein Wohnsitz im Drittstaat aufrecht erhalten wird, der weiterhin den Mittelpunkt der Lebensinteressen bildet, und es sich um keinen Fall der Pflichtversicherung des § 2 im Sinne des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, handelt;
+- 8. eine bloß vorübergehende unselbständige Erwerbstätigkeit: eine solche, bei der eine Berechtigung oder sonstige Bestätigung nach dem Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975, mit einer sechs Monate nicht übersteigenden Gültigkeit vorhanden ist oder innerhalb von zwölf Monaten nicht länger als sechs Monate eine unselbständige Erwerbstätigkeit auf Grund einer Ausnahme nach § 1 Abs. 2 bis 4 AuslBG ausgeübt wird;
+- 9. Familienangehöriger: wer Ehegatte oder minderjähriges lediges Kind, einschließlich Adoptiv- oder Stiefkind, ist (Kernfamilie); dies gilt weiters auch für eingetragene Partner; Ehegatten und eingetragene Partner müssen das 21. Lebensjahr zum Zeitpunkt der Antragstellung bereits vollendet haben; lebt im Fall einer Mehrfachehe bereits ein Ehegatte gemeinsam mit dem Zusammenführenden im Bundesgebiet, so sind die weiteren Ehegatten keine anspruchsberechtigten Familienangehörigen zur Erlangung eines Aufenthaltstitels;
 - 10. Zusammenführender: ein Drittstaatsangehöriger, der sich rechtmäßig im Bundesgebiet aufhält oder von dem ein Recht im Sinne dieses Bundesgesetzes abgeleitet wird;
-- 11. Verlängerungsantrag: der Antrag auf Verlängerung des gleichen oder Erteilung eines anderen Aufenthaltstitels (§24);
-- 12. Zweckänderungsantrag: der Antrag auf Erteilung eines Aufenthaltstitels mit anderem Zweckumfang während der Geltung eines Aufenthaltstitels (§26);
+- 11. Verlängerungsantrag: der Antrag auf Verlängerung des gleichen oder Erteilung eines anderen Aufenthaltstitels (§ 24);
+- 12. Zweckänderungsantrag: der Antrag auf Erteilung eines Aufenthaltstitels mit anderem Zweckumfang während der Geltung eines Aufenthaltstitels (§ 26);
 - 13. Erstantrag: der Antrag, der nicht Verlängerungs- oder Zweckänderungsantrag (Z 11 und 12) ist;
-- 14. Recht auf Freizügigkeit: das gemeinschaftsrechtliche Recht eines EWR-Bürgers, sich in Österreich niederzulassen;
-- 15. Haftungserklärung: die von einem österreichischen Notar oder einem inländischen Gericht beglaubigte Erklärung Dritter mit mindestens fünfjähriger Gültigkeitsdauer, dass sie für die Erfordernisse einer alle Risken abdeckenden Krankenversicherung, einer Unterkunft und entsprechender Unterhaltsmittel aufkommen und für den Ersatz jener Kosten haften, die einer Gebietskörperschaft bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung, einer Zurückschiebung oder der Vollziehung der Schubhaft, einschließlich der Aufwendungen für den Ersatz gelinderer Mittel, sowie aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgungsvereinbarung nach Art.15a B-VG, BGBl.I Nr.80/2004, umsetzt, entstehen, und die Leistungsfähigkeit des Dritten zum Tragen der Kosten nachgewiesen wird;
+- 14. gemeinschaftsrechtliches Aufenthaltsrecht: das auf Grund der Freizügigkeitsrichtlinie gewährte Recht eines EWR-Bürgers und seiner Angehörigen sich im Bundesgebiet für mehr als drei Monate oder auf Dauer aufzuhalten;
+- 15. Haftungserklärung: die von einem österreichischen Notar oder einem inländischen Gericht beglaubigte Erklärung Dritter mit mindestens fünfjähriger Gültigkeitsdauer, dass sie für die Erfordernisse einer alle Risken abdeckenden Krankenversicherung, einer Unterkunft und entsprechender Unterhaltsmittel aufkommen und für den Ersatz jener Kosten haften, die einer Gebietskörperschaft bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung, einer Zurückschiebung oder der Vollziehung der Schubhaft, einschließlich der Aufwendungen für den Ersatz gelinderer Mittel, sowie aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgungsvereinbarung nach Art. 15a B-VG, BGBl. I Nr. 80/2004, umsetzt, entstehen, und die Leistungsfähigkeit des Dritten zum Tragen der Kosten zum Zeitpunkt der Erklärung nachgewiesen wird;
 - 16. Berufsvertretungsbehörde: eine mit konsularischen Aufgaben und der berufsmäßigen Vertretung Österreichs im Ausland betraute Behörde;
 - 17. unbegleiteter Minderjähriger: Ein minderjähriger Fremder, der sich nicht in Begleitung eines für ihn gesetzlich verantwortlichen Volljährigen befindet;
-- 18. Patenschaftserklärung: die von einem österreichischen Notar oder einem inländischen Gericht beglaubigte und für mindestens drei Jahre gültige Erklärung Dritter mit Wohnsitz oder Sitz im Inland, dass sie für die Erfordernisse einer alle Risken abdeckenden Krankenversicherung, einer Unterkunft und entsprechender Unterhaltsmittel aufkommen und für den Ersatz jener Kosten haften, die einer Gebietskörperschaft durch den Aufenthalt des Fremden im Bundesgebiet sowie bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung, einer Zurückschiebung oder der Vollziehung der Schubhaft, einschließlich der Aufwendungen für den Ersatz gelinderer Mittel, sowie aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgungsvereinbarung nach Art.15a B-VG, BGBl.I Nr.80/2004, umsetzt, entstehen; die die Leistungsfähigkeit des Dritten begründenden Mittel sind in der Patenschaftserklärung zu bezeichnen; deren Vorhandensein ist durch geeignete Nachweise zu belegen; Mittel der öffentlichen Hand sind jedenfalls keine tauglichen Mittel, um die Leistungsfähigkeit des Dritten zu begründen; Vereinbarungen im Zusammenhang mit der Patenschaftserklärung, wonach dem Dritten oder einem anderen eine Leistung oder ein sonstiger Vorteil versprochen oder verschafft werden soll, sind nichtig.
+- 18. Patenschaftserklärung: die von einem österreichischen Notar oder einem inländischen Gericht beglaubigte und für mindestens drei Jahre gültige Erklärung Dritter mit Wohnsitz oder Sitz im Inland, dass sie für die Erfordernisse einer alle Risken abdeckenden Krankenversicherung, einer Unterkunft und entsprechender Unterhaltsmittel aufkommen und für den Ersatz jener Kosten haften, die einer Gebietskörperschaft durch den Aufenthalt des Fremden im Bundesgebiet sowie bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung, einer Zurückschiebung oder der Vollziehung der Schubhaft, einschließlich der Aufwendungen für den Ersatz gelinderer Mittel, sowie aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgungsvereinbarung nach Art. 15a B-VG, BGBl. I Nr. 80/2004, umsetzt, entstehen; die die Leistungsfähigkeit des Dritten begründenden Mittel sind in der Patenschaftserklärung zu bezeichnen; deren Vorhandensein ist durch geeignete Nachweise zum Zeitpunkt der Erklärung zu belegen; Mittel der öffentlichen Hand sind jedenfalls keine tauglichen Mittel, um die Leistungsfähigkeit des Dritten zu begründen; Vereinbarungen im Zusammenhang mit der Patenschaftserklärung, wonach dem Dritten oder einem anderen eine Leistung oder ein sonstiger Vorteil versprochen oder verschafft werden soll, sind nichtig;
+- 19. Freizügigkeitsrichtlinie: die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77 in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 20. Freizügigkeitsabkommen EG-Schweiz: das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6 und BGBl. III Nr. 133/2002.
 (2) Niederlassung ist der tatsächliche oder zukünftig beabsichtigte Aufenthalt im Bundesgebiet zum Zweck
 - 1. der Begründung eines Wohnsitzes, der länger als sechs Monate im Jahr tatsächlich besteht;
 - 2. der Begründung eines Mittelpunktes der Lebensinteressen oder
 - 3. der Aufnahme einer nicht bloß vorübergehenden Erwerbstätigkeit.
-(3) Der rechtmäßige Aufenthalt eines Fremden auf Grund einer Aufenthaltsbewilligung (§8 Abs.1 Z5) gilt nicht als Niederlassung im Sinne des Abs.2.
+(3) Der rechtmäßige Aufenthalt eines Fremden auf Grund einer Aufenthaltsbewilligung (§ 8 Abs. 1 Z 5) gilt nicht als Niederlassung im Sinne des Abs. 2.
 (4) Im Sinne dieses Bundesgesetzes ist
-- 1. die Minderjährigkeit nach den Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr.946/1811;
+- 1. die Minderjährigkeit nach den Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811;
 - 2. die Annahme an Kindesstatt, in deren Folge eine Aufenthaltsberechtigung nach diesem Bundesgesetz erteilt werden soll, ausschließlich nach den Bestimmungen des österreichischen Rechts und
 - 3. ein Unterhaltsanspruch zum Nachweis der Unterhaltsmittel nicht nur nach dessen Rechtgrundlage, sondern auch nach der tatsächlichen Höhe und der tatsächlichen Leistung
 zu beurteilen.
 (5) Im Sinne dieses Bundesgesetzes sind erkennungsdienstliche Daten: Lichtbilder, Papillarlinienabdrücke der Finger, äußerliche körperliche Merkmale und die Unterschrift.
+(6) Für einen Antrag auf Erteilung oder Verlängerung eines Aufenthaltstitels ist die Vorlage nur jeweils einer Haftungserklärung (Abs. 2 Z 15) oder Patenschaftserklärung (Abs. 2 Z 18) zulässig. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
+(7) Kurzfristige Inlands- und Auslandsaufenthalte, insbesondere zu Besuchszwecken, unterbrechen nicht die anspruchsbegründende oder anspruchsbeendende Dauer eines Aufenthalts oder einer Niederlassung. Gleiches gilt für den Fall, dass der Fremde das Bundesgebiet in Folge einer nachträglich behobenen fremdenpolizeilichen Entscheidung verlassen hat.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40112570","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -113,22 +117,22 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 **3. Hauptstück**
 **Aufenthalts- und Niederlassungsberechtigungen**
 **Arten und Form der Aufenthaltstitel**
-§8. (1) Aufenthaltstitel werden erteilt als:
-- 1. “Niederlassungsbewilligung” für eine nicht bloß vorübergehende befristete Niederlassung im Bundesgebiet zu einem bestimmten Zweck (Abs.2) mit der Möglichkeit, anschließend einen Aufenthaltstitel “Daueraufenthalt - EG” (Z 3) zu erlangen;
+§ 8. (1) Aufenthaltstitel werden erteilt als:
+- 1. “Niederlassungsbewilligung” für eine nicht bloß vorübergehende befristete Niederlassung im Bundesgebiet zu einem bestimmten Zweck (Abs. 2) mit der Möglichkeit, anschließend einen Aufenthaltstitel “Daueraufenthalt - EG” (Z 3) zu erlangen;
 - 2. Aufenthaltstitel “Familienangehöriger” für die befristete Niederlassung mit der Möglichkeit, anschließend einen Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” (Z 4) zu erhalten;
 - 3. Aufenthaltstitel “Daueraufenthalt - EG” für die Dokumentation des unbefristeten Niederlassungsrechts, unbeschadet der Gültigkeitsdauer des Dokuments;
 - 4. Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” für die Dokumentation des unbefristeten Niederlassungsrechts, unbeschadet der Gültigkeitsdauer des Dokuments;
-- 5. “Aufenthaltsbewilligung” für einen vorübergehenden befristeten Aufenthalt im Bundesgebiet zu einem bestimmten Zweck (§§58 bis 69a) mit der Möglichkeit, anschließend eine Niederlassungsbewilligung zu erlangen, sofern dies in diesem Bundesgesetz vorgesehen ist.
-(2) Niederlassungsbewilligungen gemäß Abs.1 Z1 werden erteilt als:
-- 1. “Niederlassungsbewilligung - Schlüsselkraft”, die zur befristeten Niederlassung und zur Ausübung einer Erwerbstätigkeit, für die eine schriftliche Mitteilung oder ein Gutachten nach §§12 Abs.4 oder 24 AuslBG erstellt wurde, berechtigt;
+- 5. “Aufenthaltsbewilligung” für einen vorübergehenden befristeten Aufenthalt im Bundesgebiet zu einem bestimmten Zweck (§§ 58 bis 69a).
+(2) Niederlassungsbewilligungen gemäß Abs. 1 Z 1 werden erteilt als:
+- 1. “Niederlassungsbewilligung - Schlüsselkraft”, die zur befristeten Niederlassung und zur Ausübung einer Erwerbstätigkeit, für die eine schriftliche Mitteilung oder ein Gutachten nach §§ 12 Abs. 4 oder 24 AuslBG erstellt wurde, berechtigt;
 - 2. “Niederlassungsbewilligung - ausgenommen Erwerbstätigkeit”, die zur befristeten Niederlassung ohne Ausübung einer Erwerbstätigkeit berechtigt;
-- 3. “Niederlassungsbewilligung - unbeschränkt”, die zur befristeten Niederlassung und zur Ausübung einer selbständigen Erwerbstätigkeit und einer unselbständigen Erwerbstätigkeit gemäß §17 AuslBG berechtigt;
+- 3. “Niederlassungsbewilligung - unbeschränkt”, die zur befristeten Niederlassung und zur Ausübung einer selbständigen Erwerbstätigkeit und einer unselbständigen Erwerbstätigkeit gemäß § 17 AuslBG berechtigt;
 - 4. “Niederlassungsbewilligung - beschränkt”, die zur befristeten Niederlassung und zur Ausübung einer selbständigen und einer unselbständigen Erwerbstätigkeit, für die eine entsprechende Berechtigung nach dem Ausländerbeschäftigungsgesetz gilt, berechtigt;
 - 5. “Niederlassungsbewilligung - Angehöriger”, die zur befristeten Niederlassung ohne Ausübung einer Erwerbstätigkeit berechtigt;
 die Ausübung einer Erwerbstätigkeit ist nur auf Grund einer nachträglichen quotenpflichtigen Zweckänderung erlaubt.
-(3) Der Bundesminister für Inneres legt das Aussehen und den Inhalt der Aufenthaltstitel nach Abs.1 durch Verordnung fest. Die Aufenthaltstitel haben insbesondere Name, Vorname, Geburtsdatum, Lichtbild, ausstellende Behörde und Gültigkeitsdauer zu enthalten; sie gelten als Identitätsdokumente.
-(4) Die Aufenthaltsbewilligung (Abs.1 Z5) von Ehegatten und minderjährigen unverheirateten Kindern hängt während der Frist nach §27 Abs.1 vom Bestehen der Aufenthaltsbewilligung des Zusammenführenden ab (§69).
-(5) Inhaber einer Aufenthaltsbewilligung, ausgenommen Fälle von Sozialdienstleistenden (§66), dürfen während der Geltungsdauer dieser Bewilligung im Inland um eine Aufenthaltsbewilligung mit anderem Zweckumfang oder um eine Niederlassungsbewilligung ansuchen. Ein solcher Antrag schafft bis zur Zustellung der Entscheidung der Behörde erster Instanz ein über die Geltungsdauer der ursprünglichen Aufenthaltsbewilligung hinausgehendes Bleiberecht.
+(3) Der Bundesminister für Inneres legt das Aussehen und den Inhalt der Aufenthaltstitel nach Abs. 1 durch Verordnung fest. Die Aufenthaltstitel haben insbesondere Name, Vorname, Geburtsdatum, Lichtbild, ausstellende Behörde und Gültigkeitsdauer zu enthalten; sie gelten als Identitätsdokumente.
+(4) Die Aufenthaltsbewilligung (Abs. 1 Z 5) von Ehegatten, eingetragenen Partnern und minderjährigen ledigen Kindern hängt vom Bestehen der Aufenthaltsbewilligung des Zusammenführenden ab (§ 69).
+(5) Unbeschadet der §§ 32 und 33 ergibt sich der Berechtigungsumfang eines Aufenthaltstitels aus dem 2. Teil.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40112574","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -165,12 +169,12 @@ die Ausübung einer Erwerbstätigkeit ist nur auf Grund einer nachträglichen qu
 **4. Hauptstück**
 **Allgemeine Voraussetzungen**
 **Allgemeine Voraussetzungen für einen Aufenthaltstitel**
-§11. (1) Aufenthaltstitel dürfen einem Fremden nicht erteilt werden, wenn
-- 1. gegen ihn ein aufrechtes Aufenthaltsverbot oder Rückkehrverbot gemäß §§60 oder 62 FPG besteht;
+§ 11. (1) Aufenthaltstitel dürfen einem Fremden nicht erteilt werden, wenn
+- 1. gegen ihn ein aufrechtes Aufenthaltsverbot oder Rückkehrverbot gemäß §§ 60 oder 62 FPG besteht;
 - 2. gegen ihn ein Aufenthaltsverbot eines anderen EWR-Staates besteht;
-- 3. gegen ihn in den letzten zwölf Monaten eine Ausweisung gemäß §54 FPG oder §10 AsylG2005 rechtskräftig erlassen wurde, sofern er nicht einen Antrag gemäß §21 Abs.1 eingebracht hat, nachdem er seiner Ausreiseverpflichtung freiwillig nachgekommen ist;
-- 4. eine Aufenthaltsehe oder Aufenthaltsadoption (§30 Abs.1 oder 2) vorliegt;
-- 5. eine Überschreitung der Dauer des erlaubten sichtvermerksfreien Aufenthalts im Zusammenhang mit §21 Abs.6 vorliegt oder
+- 3. gegen ihn eine durchsetzbare Ausweisung erlassen wurde und seit seiner Ausreise nicht bereits achtzehn Monate vergangen sind, sofern er nicht einen Antrag gemäß § 21 Abs. 1 eingebracht hat, nachdem er seiner Ausreiseverpflichtung freiwillig nachgekommen ist;
+- 4. eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption (§ 30 Abs. 1 oder 2) vorliegt;
+- 5. eine Überschreitung der Dauer des erlaubten sichtvermerksfreien oder sichtvermerkspflichtigen Aufenthalts im Zusammenhang mit § 21 Abs. 6 vorliegt oder
 - 6. er in den letzten zwölf Monaten wegen Umgehung der Grenzkontrolle oder nicht rechtmäßiger Einreise in das Bundesgebiet rechtskräftig bestraft wurde.
 (2) Aufenthaltstitel dürfen einem Fremden nur erteilt werden, wenn
 - 1. der Aufenthalt des Fremden nicht öffentlichen Interessen widerstreitet;
@@ -178,8 +182,8 @@ die Ausübung einer Erwerbstätigkeit ist nur auf Grund einer nachträglichen qu
 - 3. der Fremde über einen alle Risken abdeckenden Krankenversicherungsschutz verfügt und diese Versicherung in Österreich auch leistungspflichtig ist;
 - 4. der Aufenthalt des Fremden zu keiner finanziellen Belastung einer Gebietskörperschaft führen könnte;
 - 5. durch die Erteilung eines Aufenthaltstitels die Beziehungen der Republik Österreich zu einem anderen Staat oder einem anderen Völkerrechtssubjekt nicht wesentlich beeinträchtigt werden, und
-- 6. der Fremde im Fall eines Verlängerungsantrages (§24) die Integrationsvereinbarung nach §14 oder ein einzelnes Modul bereits erfüllt hat, soweit er bereits ein Jahr niedergelassen war und ihm kein Aufschub gemäß §14 Abs.8 gewährt wurde.
-(3) Ein Aufenthaltstitel kann trotz Vorliegens eines Erteilungshindernisses gemäß Abs.1 Z3, 5 oder 6 sowie trotz Ermangelung einer Voraussetzung gemäß Abs.2 Z1 bis 6 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art.8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention – EMRK), BGBl. Nr.210/1958, geboten ist. Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art.8 EMRK sind insbesondere zu berücksichtigen:
+- 6. der Fremde im Fall eines Verlängerungsantrages (§ 24) die Integrationsvereinbarung nach § 14 oder ein einzelnes Modul bereits erfüllt hat, soweit er bereits ein Jahr niedergelassen war und ihm kein Aufschub gemäß § 14 Abs. 8 gewährt wurde.
+(3) Ein Aufenthaltstitel kann trotz Vorliegens eines Erteilungshindernisses gemäß Abs. 1 Z 3, 5 oder 6 sowie trotz Ermangelung einer Voraussetzung gemäß Abs. 2 Z 1 bis 6 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention – EMRK), BGBl. Nr. 210/1958, geboten ist. Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
 - 1. die Art und Dauer des bisherigen Aufenthalts und die Frage, ob der bisherige Aufenthalt des Drittstaatsangehörigen rechtswidrig war;
 - 2. das tatsächliche Bestehen eines Familienlebens;
 - 3. die Schutzwürdigkeit des Privatlebens;
@@ -188,12 +192,12 @@ die Ausübung einer Erwerbstätigkeit ist nur auf Grund einer nachträglichen qu
 - 6. die strafgerichtliche Unbescholtenheit;
 - 7. Verstöße gegen die öffentliche Ordnung, insbesondere im Bereich des Asyl-, Fremdenpolizei- und Einwanderungsrechts;
 - 8. die Frage, ob das Privat- und Familienleben des Drittstaatsangehörigen in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren.
-(4) Der Aufenthalt eines Fremden widerstreitet dem öffentlichen Interesse (Abs.2 Z1), wenn
+(4) Der Aufenthalt eines Fremden widerstreitet dem öffentlichen Interesse (Abs. 2 Z 1), wenn
 - 1. sein Aufenthalt die öffentliche Ordnung oder Sicherheit gefährden würde oder
 - 2. der Fremde ein Naheverhältnis zu einer extremistischen oder terroristischen Gruppierung hat und im Hinblick auf deren bestehende Strukturen oder auf zu gewärtigende Entwicklungen in deren Umfeld extremistische oder terroristische Aktivitäten derselben nicht ausgeschlossen werden können.
-(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs.2 Z4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des §293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr.189/1955, entsprechen. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§2 Abs.4 Z3) ist zur Berechnung der Leistungsfähigkeit des Verpflichteten dessen pfändungsfreies Existenzminimum gemäß §291a der Exekutionsordnung (EO), RGBl. Nr.79/1896, nicht zu berücksichtigen.
-(6) Die Zulässigkeit, den Nachweis einer oder mehrerer Voraussetzungen des Abs.2 Z2 bis 4 mit einer Haftungserklärung (§2 Abs.1 Z15) erbringen zu können, muss ausdrücklich beim jeweiligen Aufenthaltszweck angeführt sein.
-(7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§21 FPG) ein Gesundheitszeugnis gemäß §23 FPG benötigen würde.
+(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs. 2 Z 4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 zweiter Satz ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§ 2 Abs. 4 Z 3) oder durch eine Haftungserklärung oder Patenschaftserklärung (Abs. 2 Z 15 oder 18), ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen.
+(6) Die Zulässigkeit, den Nachweis einer oder mehrerer Voraussetzungen des Abs. 2 Z 2 bis 4 mit einer Haftungserklärung (§ 2 Abs. 1 Z 15) erbringen zu können, muss ausdrücklich beim jeweiligen Aufenthaltszweck angeführt sein.
+(7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§ 21 FPG) ein Gesundheitszeugnis gemäß § 23 FPG benötigen würde.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40078610","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
@@ -342,8 +346,12 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des erstinstanzlic
 **Gültigkeitsdauer von Aufenthaltstiteln**
 § 20. (1) Sofern nicht anderes bestimmt ist, sind befristete Aufenthaltstitel für die Dauer von zwölf Monaten beginnend mit dem Ausstellungsdatum auszustellen, es sei denn, es wurde eine kürzere Dauer der Aufenthaltstitel beantragt oder die Gültigkeitsdauer des Reisedokuments weist nicht die entsprechende Gültigkeitsdauer auf.
 (2) Die Gültigkeitsdauer eines Aufenthaltstitels beginnt mit dem Ausstellungsdatum, die Gültigkeitsdauer eines verlängerten Aufenthaltstitels mit dem auf den letzten Tag des letzten Aufenthaltstitels folgenden Tag, wenn seither nicht mehr als sechs Monate vergangen sind. Der rechtmäßige Aufenthalt im Bundesgebiet im Zeitraum zwischen Ablauf des letzten Aufenthaltstitels und Beginn der Gültigkeitsdauer des verlängerten Aufenthaltstitels ist gleichzeitig mit dessen Erteilung von Amts wegen gebührenfrei mit Bescheid festzustellen.
-(3) Inhaber eines Aufenthaltstitels „Daueraufenthalt – EG“ (§ 45) oder „Daueraufenthalt – Familienangehöriger“ (§ 48) sind in Österreich – unbeschadet der befristeten Gültigkeitsdauer des diesen Aufenthaltstiteln entsprechenden Dokuments – unbefristet niedergelassen. Dieses Dokument ist für einen Zeitraum von fünf Jahren auszustellen und, soweit keine Maßnahmen nach dem Fremdenpolizeigesetz 2005 durchsetzbar sind, nach Ablauf auf Antrag zu verlängern.
-(4) Ein Aufenthaltstitel nach Abs. 3 erlischt, wenn sich der Fremde länger als zwölf Monate außerhalb des Gebietes des EWR aufhält. Aus besonders berücksichtigungswürdigen Gründen, wie einer schwerwiegenden Erkrankung, der Erfüllung einer sozialen Verpflichtung oder der Leistung eines der allgemeinen Wehrpflicht oder dem Zivildienst vergleichbaren Dienstes, kann sich der Fremde bis zu 24 Monaten außerhalb des Gebietes des EWR aufhalten, wenn er dies der Behörde vorher mitgeteilt hat.
+(3) Inhaber eines Aufenthaltstitels „Daueraufenthalt – EG“ (§ 45) oder „Daueraufenthalt – Familienangehöriger“ (§ 48) sind in Österreich – unbeschadet der befristeten Gültigkeitsdauer des diesen Aufenthaltstiteln entsprechenden Dokuments – unbefristet niedergelassen. Dieses Dokument ist für einen Zeitraum von fünf Jahren auszustellen und, soweit keine Maßnahmen nach dem Fremdenpolizeigesetz 2005 durchsetzbar sind, abweichend von § 24 auch nach Ablauf auf Antrag zu verlängern.
+(4) Ein Aufenthaltstitel nach Abs. 3 erlischt, wenn sich der Fremde länger als zwölf aufeinander folgende Monate außerhalb des EWR-Gebietes aufhält. Aus besonders berücksichtigungswürdigen Gründen, wie einer schwerwiegenden Erkrankung, der Erfüllung einer sozialen Verpflichtung oder der Leistung eines der allgemeinen Wehrpflicht oder dem Zivildienst vergleichbaren Dienstes, kann sich der Fremde bis zu 24 Monate außerhalb des EWR-Gebietes aufhalten, wenn er dies der Behörde vorher mitgeteilt hat. Liegt ein berechtigtes Interesse des Fremden vor, hat die Behörde auf Antrag festzustellen, dass der Aufenthaltstitel nicht erloschen ist. Der Nachweis des Aufenthalts im EWR-Gebiet obliegt dem Fremden.
+(5) Abs. 4 gilt nicht für Inhaber eines Aufenthaltstitels „Daueraufenthalt – Familienangehöriger“ (§ 48), wenn
+- 1. sein Ehegatte, eingetragener Partner oder Elternteil Österreicher ist, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und dessen Dienstort im Ausland liegt, oder
+- 2. sein Ehegatte, eingetragener Partner oder Elternteil Österreicher ist, der in einem Dienstverhältnis zu einer inländischen Körperschaft öffentlichen Rechts steht und dessen Dienstort im Ausland liegt, soweit die Tätigkeit dieser Körperschaft im Ausland im Interesse der Republik liegt und
+er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – Familienangehöriger“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40112582","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -412,16 +420,17 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40112999","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Niederlassungs- und Bleiberecht von Familienangehörigen mit**
-**Niederlassungsbewilligungen**
-§27. (1) Familienangehörige mit einer Niederlassungsbewilligung haben bis zum Ablauf des fünften Jahres ein vom Zusammenführenden abgeleitetes Niederlassungsrecht. Das Recht, weiterhin niedergelassen zu sein, bleibt Familienangehörigen erhalten, wenn die Voraussetzungen für den Familiennachzug später als fünf Jahre nach Erteilung der ersten Niederlassungsbewilligung wegfallen. Mit Verlust der Niederlassungsbewilligung des Zusammenführenden in den ersten fünf Jahren geht das Niederlassungsrecht der Familienangehörigen von Gesetzes wegen unter.
-(2) Abs.1 gilt nicht, wenn der Familienangehörige aus eigenem in der Lage ist, die Erteilungsvoraussetzungen des §11 Abs.2 Z2 bis 4 zu erfüllen. Die Behörde hat in diesen Fällen eine Niederlassungsbewilligung auszustellen, deren Aufenthaltszweck jedenfalls dem Aufenthaltszweck entspricht, der ursprünglich vom Zusammenführenden abgeleitet oder mittlerweile innegehabt wurde.
-(3) Unbeschadet der Ableitung einer Niederlassungsbewilligung von Familienangehörigen innerhalb der Frist des Abs.1 verliert der Familienangehörige die Voraussetzungen für den Aufenthaltszweck seiner Niederlassungsbewilligung nicht:
-- 1. durch Tod des Ehegatten oder des Elternteils;
-- 2. durch Scheidung wegen überwiegenden Verschuldens des anderen Ehegatten oder
+**Niederlassungsrecht von Familienangehörigen mit Niederlassungsbewilligungen**
+§ 27. (1) Familienangehörige mit einer Niederlassungsbewilligung haben ein eigenständiges Niederlassungsrecht. Liegen die Voraussetzungen für den Familiennachzug nicht mehr vor, ist dem Familienangehörigen eine Niederlassungsbewilligung auszustellen, deren Aufenthaltszweck jedenfalls dem bisherigen Aufenthaltszweck entspricht, wenn kein Erteilungshindernis gemäß § 11 Abs. 1 vorliegt und er die Erteilungsvoraussetzungen des § 11 Abs. 2 erfüllt.
+(2) Dem Familienangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß § 11 Abs. 1 Z 3 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß § 11 Abs. 2 eine Niederlassungsbewilligung auszustellen, deren Aufenthaltszweck jedenfalls dem bisherigen Aufenthaltszweck entspricht,
+- 1. bei Tod des Ehegatten, eingetragenen Partners oder Elternteils;
+- 2. bei Scheidung der Ehe oder Auflösung der eingetragenen Partnerschaft wegen überwiegenden Verschuldens des anderen Ehegatten oder eingetragenen Partners oder
 - 3. aus besonders berücksichtigungswürdigen Gründen.
-(4) Besonders berücksichtigungswürdige Gründe im Sinne des Abs.3 Z3 liegen insbesondere vor, wenn der Familienangehörige Opfer von Gewalt in der Familie wurde und gegen den Zusammenführenden eine einstweilige Verfügung nach §382b EO erlassen wurde oder der Verlust der Niederlassungsbewilligung des Zusammenführenden die Folge einer fremdenpolizeilichen Maßnahme war, die auf Grund der rechtskräftigen Verurteilung des Zusammenführenden wegen vorsätzlicher Begehung einer gerichtlich strafbaren Handlung gesetzt wurde.
-(5) Zur Wahrung dieses Rechts hat er diese Umstände der Behörde unverzüglich bekannt zu geben. Die Behörde hat in diesen Fällen eine Niederlassungsbewilligung auszustellen, deren Aufenthaltszweck jedenfalls dem Aufenthaltszweck entspricht, der ursprünglich vom Zusammenführenden abgeleitet wurde oder mittlerweile innegehabt wurde.
+(3) Besonders berücksichtigungswürdige Gründe im Sinne des Abs. 2 Z 3 liegen insbesondere vor, wenn
+- 1. der Familienangehörige Opfer einer Zwangsehe oder Zwangspartnerschaft (§ 30a) ist;
+- 2. der Familienangehörige Opfer von Gewalt wurde und gegen den Zusammenführenden eine einstweilige Verfügung nach §§ 382b oder 382e EO erlassen wurde oder
+- 3. der Verlust der Niederlassungsbewilligung des Zusammenführenden die Folge einer fremdenpolizeilichen Maßnahme war, die auf Grund der rechtskräftigen Verurteilung des Zusammenführenden wegen einer vorsätzlich begangenen gerichtlich strafbaren Handlung gesetzt wurde.
+(4) Zur Wahrung dieser Rechte hat der Familienangehörige die Umstände nach Abs. 1 bis 3 der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben. § 24 Abs. 2 gilt sinngemäß.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40112588","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -448,9 +457,16 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40113000","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Aufenthaltsehe und Aufenthaltsadoption**
-§30. (1) Ehegatten, die ein gemeinsames Familienleben im Sinne des Art.8 EMRK nicht führen, dürfen sich für die Erteilung und Beibehaltung von Aufenthaltstiteln nicht auf die Ehe berufen.
+**Aufenthaltsehe, Aufenthaltspartnerschaft und Aufenthaltsadoption**
+§ 30. (1) Ehegatten oder eingetragene Partner, die ein gemeinsames Familienleben im Sinne des Art. 8 EMRK nicht führen, dürfen sich für die Erteilung und Beibehaltung von Aufenthaltstiteln nicht auf die Ehe eingetragene Partnerschaft berufen.
 (2) An Kindes statt angenommene Fremde dürfen sich bei der Erteilung und Beibehaltung von Aufenthaltstiteln nur dann auf diese Adoption berufen, wenn die Erlangung und Beibehaltung des Aufenthaltstitels nicht der ausschließliche oder vorwiegende Grund für die Annahme an Kindes statt war.
+(3) Die Abs. 1 und 2 gelten auch für den Erwerb und die Aufrechterhaltung eines gemeinschaftsrechtlichen Aufenthaltsrechts.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40113001","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Zwangsehe und Zwangspartnerschaft**
+§ 30a. Wurde eine Person gezwungen, gegen ihren Willen eine Ehe zu schließen oder eine eingetragene Partnerschaft zu begründen, kann sich keiner der Ehegatten oder eingetragenen Partner für die Erteilung und Beibehaltung eines Aufenthaltstitels oder den Erwerb und die Aufrechterhaltung eines gemeinschaftsrechtlichen Aufenthaltsrechts auf diese Ehe oder eingetragene Partnerschaft berufen. § 69a Abs. 1 Z 3 gilt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40067962","since":"2006-01-01"} -->
@@ -501,11 +517,12 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 <!-- {"label":"§ 37","id":"NOR40113002","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Mitteilungs- und Mitwirkungspflichten**
-§37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Fremdenpolizeibehörde die in §102 Abs.1 FPG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu überlassen, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
+§ 37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Fremdenpolizeibehörde die in § 102 Abs. 1 FPG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu überlassen, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
 (2) Die Staatsbürgerschaftsbehörden haben der nach diesem Bundesgesetz zuständigen Behörde die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
 (3) Die Strafgerichte haben Erhebungen von Anklagen wegen in die Zuständigkeit der Landesgerichte fallenden Vorsatztaten, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft und die Strafvollzugsanstalten und gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der nach diesem Bundesgesetz zuständigen Behörde erster Instanz mitzuteilen. Diese Mitteilungen hat die Behörde erster Instanz, soweit das Verfahren in 2. Instanz anhängig ist, der Berufungsbehörde zu übermitteln.
-(4) Hat die Behörde bei Vornahme einer Amtshandlung nach diesem Bundesgesetz den begründeten Verdacht, dass in Bezug auf einen bestimmten Fremden eine Aufenthaltsehe oder eine Aufenthaltsadoption besteht, so hat sie der zuständigen Fremdenpolizeibehörde diesen Verdacht mitzuteilen. Teilt die Fremdenpolizeibehörde mit, dass keine Aufenthaltsehe oder Aufenthaltadoption besteht, oder erfolgt die Mitteilung der Fremdenpolizeibehörde nicht binnen drei Monaten (§110 FPG), hat die Behörde vom Vorliegen einer Ehe oder Adoption auszugehen.
+(4) Hat die Behörde bei Vornahme einer Amtshandlung nach diesem Bundesgesetz den begründeten Verdacht, dass in Bezug auf einen bestimmten Fremden eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption besteht, hat sie die zuständige Fremdenpolizeibehörde von diesem Verdacht zu verständigen. Diese Verständigung hemmt den Ablauf der Frist gemäß § 73 Abs. 1 AVG bis zum Einlangen einer Mitteilung der Fremdenpolizeibehörde gemäß § 110 FPG bei der Behörde. Teilt die Fremdenpolizeibehörde mit, dass keine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption besteht, oder erfolgt die Mitteilung der Fremdenpolizeibehörde nicht binnen drei Monaten, hat die Behörde vom Vorliegen einer Ehe, eingetragenen Partnerschaft oder Adoption auszugehen, es sei denn die Fremdenpolizeibehörde gibt binnen dieser Frist begründet bekannt, dass die Erhebungen noch nicht abgeschlossen werden konnten. Diesfalls verlängert sich die Frist für die Mitteilung gemäß § 110 FPG einmalig um weitere zwei Monate.
 (5) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Behörde diese Daten zu übermitteln, sofern diese für ein Verfahren zur Erteilung eines Aufenthaltstitels benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+(6) Die Behörden nach diesem Bundesgesetz sind ermächtigt und auf Anfrage verpflichtet, den Behörden des Bundes, der Länder und Gemeinden, den Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Sozialversicherung, Daten zu übermitteln, sofern diese die Daten zur Erfüllung der ihnen durch Bundesgesetz übertragenen Aufgaben sowie zur Durchsetzung zivilrechtlicher Ansprüche benötigen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40112593","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -672,34 +689,37 @@ und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung
 <!-- {"label":"§ 47","id":"NOR40113003","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **2. Hauptstück**
-**Familienangehörige und andere Angehörige von dauernd in**
-**Österreich wohnhaften Zusammenführenden**
+**Familienangehörige und andere Angehörige von dauernd in Österreich wohnhaften Zusammenführenden**
 **Aufenthaltstitel “Familienangehöriger” und “Niederlassungsbewilligung - Angehöriger”**
-§47. (1) Zusammenführende im Sinne der Abs.2 bis 4 sind Österreicher oder EWR-Bürger oder Schweizer Bürger, die in Österreich dauernd wohnhaft sind und denen das Recht auf Freizügigkeit nicht zukommt.
-(2) Drittstaatsangehörigen, die Familienangehörige von Zusammenführenden im Sinne des Abs.1 sind, ist ein Aufenthaltstitel “Familienangehöriger” zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Dieser Aufenthaltstitel ist bei Vorliegen der Voraussetzungen des 1. Teiles einmal um den Zeitraum von zwölf Monaten, danach jeweils um 24 Monate zu verlängern.
-(3) Angehörigen von Zusammenführenden im Sinne des Abs.1 kann auf Antrag eine quotenfreie “Niederlassungsbewilligung - Angehöriger” erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen und
-- 1. Verwandte des Zusammenführenden oder seines Ehegatten in gerader aufsteigender Linie sind, sofern ihnen von diesen tatsächlich Unterhalt geleistet wird;
+§ 47. (1) Zusammenführende im Sinne der Abs. 2 bis 4 sind Österreicher oder EWR-Bürger oder Schweizer Bürger, die in Österreich dauernd wohnhaft sind und nicht ihr gemeinschaftsrechtliches oder das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in Anspruch genommen haben.
+(2) Drittstaatsangehörigen, die Familienangehörige von Zusammenführenden im Sinne des Abs. 1 sind, ist ein Aufenthaltstitel “Familienangehöriger” zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Dieser Aufenthaltstitel ist bei Vorliegen der Voraussetzungen des 1. Teiles einmal um den Zeitraum von zwölf Monaten, danach jeweils um 24 Monate zu verlängern.
+(3) Angehörigen von Zusammenführenden im Sinne des Abs. 1 kann auf Antrag eine quotenfreie “Niederlassungsbewilligung - Angehöriger” erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen und
+- 1. Verwandte des Zusammenführenden, seines Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie sind, sofern ihnen von diesen tatsächlich Unterhalt geleistet wird;
 - 2. Lebenspartner sind, die das Bestehen einer dauerhaften Beziehung im Herkunftsstaat nachweisen und ihnen tatsächlich Unterhalt geleistet wird; oder
 - 3. sonstige Angehörige des Zusammenführenden sind,
   - a) die vom Zusammenführenden bereits im Herkunftsstaat Unterhalt bezogen haben;
   - b) die mit dem Zusammenführenden bereits im Herkunftsstaat in häuslicher Gemeinschaft gelebt haben und Unterhalt bezogen haben oder
   - c) bei denen schwerwiegende gesundheitliche Gründe die persönliche Pflege durch den Zusammenführenden zwingend erforderlich machen.
 Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch eine Haftungserklärung abzugeben.
-(4) Angehörigen von Zusammenführenden im Sinne des Abs.1, die eine “Niederlassungsbewilligung - Angehöriger” besitzen (Abs.3), kann eine “Niederlassungsbewilligung - beschränkt” erteilt werden, wenn
+(4) Angehörigen von Zusammenführenden im Sinne des Abs. 1, die eine “Niederlassungsbewilligung - Angehöriger” besitzen (Abs. 3), kann eine “Niederlassungsbewilligung - beschränkt” erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen;
 - 2. ein Quotenplatz vorhanden ist und
 - 3. eine Berechtigung nach dem Ausländerbeschäftigungsgesetz vorliegt.
-(5) In den Fällen des §27 Abs.2 bis 4 kann, wenn die Voraussetzungen des 1. Teiles erfüllt sind, Drittstaatsangehörigen, die einen Aufenthaltstitel “Familienangehöriger” hatten, eine “Niederlassungsbewilligung - unbeschränkt” erteilt werden.
+(5) In den Fällen des § 27 kann, wenn die Voraussetzungen des 1. Teiles erfüllt sind, Drittstaatsangehörigen, die einen Aufenthaltstitel “Familienangehöriger” hatten, eine “Niederlassungsbewilligung - unbeschränkt” erteilt werden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40113004","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Aufenthaltstitel “Daueraufenthalt - Familienangehöriger”**
-§48. (1) Familienangehörigen von Zusammenführenden im Sinne des §47 Abs.1, die bereits fünf Jahre ununterbrochen zur Niederlassung berechtigt waren, ist ein Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” zu erteilen, wenn sie
+§ 48. (1) Familienangehörigen von Zusammenführenden im Sinne des § 47 Abs. 1, die bereits fünf Jahre ununterbrochen zur Niederlassung berechtigt waren, ist ein Aufenthaltstitel “Daueraufenthalt - Familienangehöriger” zu erteilen, wenn sie
 - 1. die Voraussetzungen des 1. Teiles erfüllen,
 - 2. die Integrationsvereinbarung erfüllt haben und
-- 3. im Fall des Ehegatten seit mindestens zwei Jahren mit dem Zusammenführenden verheiratet sind.
-(2) Hinsichtlich der Durchbrechung der Fünfjahresfrist gemäß Abs.1 gelten die §45 Abs.2 bis 4.
+- 3. im Fall des Ehegatten oder eingetragenen Partners seit mindestens zwei Jahren mit dem Zusammenführenden in aufrechter Ehe oder eingetragener Partnerschaft leben.
+(1a) Zur Niederlassung berechtigten Drittstaatsangehörigen ist die Zeit eines rechtmäßigen Aufenthalts im Bundesgebiet auf Grund einer Aufenthaltsbewilligung (§ 8 Abs. 1 Z 5) oder einer Aufenthaltsberechtigung als subsidiär Schutzberechtigter (§ 8 Abs. 4 AsylG 2005), zur Hälfte auf die Fünfjahresfrist gemäß Abs. 1 anzurechnen.
+(2) Hinsichtlich der Durchbrechung der Fünfjahresfrist gemäß Abs. 1 gelten die § 45 Abs. 2 bis 4.
+(3) Liegt ein Fall des § 43 Abs. 5 vor, verkürzt sich die Fünfjahresfrist gemäß Abs. 1 auf 30 Monate.
+(4) Im Bundesgebiet aufhältigen Drittstaatsangehörigen gemäß Abs. 1 ist auf Antrag ohne weiteres ein Aufenthaltstitel „Daueraufenthalt – Familienangehöriger“ zu erteilen, wenn ein Fall des § 59 Abs. 2 StbG vorliegt und sie in den letzten fünf Jahren zur Niederlassung berechtigt waren.
+(5) Abs. 1 gilt auch für Familienangehörige von Zusammenführenden im Sinne des § 47 Abs. 1, denen in den letzten fünf Jahren ununterbrochen das gemeinschaftsrechtliche Aufenthaltsrecht zugekommen ist, eine Aufenthaltsbeendigung trotz Verlusts dieses Aufenthaltsrechts jedoch unterblieben ist.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40067980","since":"2006-01-01"} -->
@@ -728,13 +748,12 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40113005","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Familienangehörige von Drittstaatsangehörigen mit einem**
-**Aufenthaltstitel “Daueraufenthalt - EG” eines anderen**
+**Familienangehörige von Drittstaatsangehörigen mit einem Aufenthaltstitel “Daueraufenthalt - EG” eines anderen**
 **Mitgliedstaates**
-§50. (1) Familienangehörigen von Drittstaatsangehörigen mit einem Aufenthaltstitel “Daueraufenthalt - EG” eines anderen Mitgliedstaates kann in den Fällen des §49 Abs.1 eine “Niederlassungsbewilligung - ausgenommen Erwerbstätigkeit” und in den Fällen des §49 Abs.2 oder 4 eine “Niederlassungsbewilligung - beschränkt” erteilt werden, wenn
+§ 50. (1) Familienangehörigen von Drittstaatsangehörigen mit einem Aufenthaltstitel “Daueraufenthalt - EG” eines anderen Mitgliedstaates kann in den Fällen des § 49 Abs. 1 eine “Niederlassungsbewilligung - ausgenommen Erwerbstätigkeit” und in den Fällen des § 49 Abs. 2 oder 4 eine “Niederlassungsbewilligung - beschränkt” erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
-- 2. im Fall des Ehegatten zum Zeitpunkt der Niederlassung eine aufrechte Ehe mit dem Drittstaatsangehörigen besteht.
-(2) In den Fällen des Abs.1 ist der Antrag binnen einer Frist von drei Monaten ab der Einreise zu stellen. Dieser Antrag berechtigt nicht zu einem länger als drei Monate dauernden Aufenthalt ab der Einreise in das Bundesgebiet. In solchen Fällen hat die Behörde binnen einer Frist von vier Monaten zu entscheiden.
+- 2. im Fall des Ehegatten oder eingetragenen Partners zum Zeitpunkt der Niederlassung eine aufrechte Ehe oder eingetragene Partnerschaft mit dem Drittstaatsangehörigen besteht.
+(2) In den Fällen des Abs. 1 ist der Antrag binnen einer Frist von drei Monaten ab der Einreise zu stellen. Dieser Antrag berechtigt nicht zu einem länger als drei Monate dauernden Aufenthalt ab der Einreise in das Bundesgebiet. In solchen Fällen hat die Behörde binnen einer Frist von vier Monaten zu entscheiden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40112602","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -756,42 +775,70 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40113006","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Niederlassungsrecht für Angehörige von EWR-Bürgern**
-§52. Angehörige von freizügigkeitsberechtigten EWR-Bürgern (§51), die selbst EWR-Bürger sind, sind zur Niederlassung berechtigt, wenn sie
-- 1. Ehegatte sind;
-- 2. Verwandter des EWR-Bürgers oder seines Ehegatten in gerader absteigender Linie bis zur Vollendung des 21. Lebensjahres und darüber hinaus sind, sofern ihnen von diesen Unterhalt tatsächlich gewährt wird;
-- 3. Verwandter des EWR-Bürgers oder seines Ehegatten in gerader aufsteigender Linie sind, sofern ihnen von diesen Unterhalt tatsächlich gewährt wird;
+**Aufenthaltsrecht für Angehörige von EWR-Bürgern**
+§ 52. (1) Auf Grund der Freizügigkeitsrichtlinie sind EWR-Bürger, die Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürgern (§§ 51 und 53a) sind, zum Aufenthalt für mehr als drei Monate berechtigt, wenn sie
+- 1. Ehegatte oder eingetragener Partner sind;
+- 2. Verwandter des EWR-Bürgers, seines Ehegatten oder eingetragenen Partners in gerader absteigender Linie bis zur Vollendung des 21. Lebensjahres und darüber hinaus sind, sofern ihnen von diesen Unterhalt tatsächlich gewährt wird;
+- 3. Verwandter des EWR-Bürgers, seines Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie sind, sofern ihnen von diesen Unterhalt tatsächlich gewährt wird;
 - 4. Lebenspartner sind, der das Bestehen einer dauerhaften Beziehung im Herkunftsstaat nachweist, oder
 - 5. sonstige Angehörige des EWR-Bürgers sind,
   - a) die vom EWR-Bürger bereits im Herkunftsstaat Unterhalt tatsächlich bezogen haben,
   - b) die mit dem EWR-Bürger bereits im Herkunftsstaat in häuslicher Gemeinschaft gelebt haben, oder
-  - c) bei denen schwerwiegende gesundheitliche Gründe die persönliche Pflege zwingend erforderlich machen,
-und diesen begleiten oder zu ihm nachziehen.
+  - c) bei denen schwerwiegende gesundheitliche Gründe die persönliche Pflege zwingend erforderlich machen.
+(2) Der Tod des zusammenführenden EWR-Bürgers, sein nicht bloß vorübergehender Wegzug aus dem Bundesgebiet, die Scheidung oder Aufhebung der Ehe sowie die Auflösung der eingetragenen Partnerschaft mit ihm berühren nicht das Aufenthaltsrecht seiner Angehörigen gemäß Abs. 1.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40113007","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Anmeldebescheinigung**
-§53. (1) EWR-Bürger, die ihr Recht auf Freizügigkeit in Anspruch nehmen, und deren Angehörige gemäß §52 haben, wenn sie sich länger als drei Monate im Bundesgebiet aufhalten, spätestens nach Ablauf von drei Monaten ab ihrer Niederlassung diese der Behörde anzuzeigen. Bei Vorliegen der Voraussetzungen (§§51 oder 52) ist von der Behörde auf Antrag eine Anmeldebescheinigung auszustellen. Diese gilt zugleich als Dokument zur Bescheinigung des Daueraufenthalts des EWR-Bürgers.
-(2) Zum Nachweis des Rechts sind ein gültiger Personalausweis oder Reisepass sowie
-- 1. nach §51 Z1 eine Bestätigung des Arbeitgebers oder ein Nachweis der Selbständigkeit;
-- 2. nach §51 Z2 Nachweise über eine ausreichende Krankenversicherung und über ausreichende Existenzmittel;
-- 3. nach §51 Z3 Nachweise über eine ausreichende Krankenversicherung und über die Zulassung zu einer Schule oder Bildungseinrichtung sowie eine Erklärung oder sonstige Dokumente über ausreichende Existenzmittel;
-- 4. nach §52 Z1 ein urkundlicher Nachweis des Bestehens der Ehe;
-- 5. nach §52 Z2 und 3 ein urkundlicher Nachweis über das Bestehen einer familiären Beziehung sowie bei Kindern ab Vollendung des 21. Lebensjahres und Verwandten des EWR-Bürgers oder seines Ehegatten in gerader aufsteigender Linie ein Nachweis über die tatsächliche Unterhaltsgewährung;
-- 6. nach §52 Z4 ein Nachweis des Bestehens einer dauerhaften Beziehung mit dem EWR-Bürger im Herkunftsstaat;
-- 7. nach §52 Z5 ein urkundlicher Nachweis einer zuständigen Behörde des Herkunftsstaates der Unterhaltsleistung des EWR-Bürgers oder des Lebens in häuslicher Gemeinschaft oder der Nachweis der schwerwiegenden gesundheitlichen Gründe, die die persönliche Pflege durch den EWR-Bürger zwingend erforderlich machen,
-vorzulegen.
+§ 53. (1) EWR-Bürger, denen das gemeinschaftsrechtliche Aufenthaltsrecht zukommt (§§ 51 und 52), haben, wenn sie sich länger als drei Monate im Bundesgebiet aufhalten, dies binnen vier Monaten ab Einreise der Behörde anzuzeigen. Bei Vorliegen der Voraussetzungen (§§ 51 oder 52) ist von der Behörde auf Antrag eine Anmeldebescheinigung auszustellen.
+(2) Zum Nachweis des gemeinschaftsrechtlichen Aufenthaltsrechts sind ein gültiger Personalausweis oder Reisepass sowie folgende Nachweise vorzulegen:
+- 1. nach § 51 Abs. 1 Z 1: eine Bestätigung des Arbeitgebers oder ein Nachweis der Selbständigkeit;
+- 2. nach § 51 Abs. 1 Z 2: Nachweise über ausreichende Existenzmittel und einen umfassenden Krankenversicherungsschutz;
+- 3. nach § 51 Abs. 1 Z 3: Nachweise über die Zulassung zu einer Schule oder Bildungseinrichtung und über einen umfassenden Krankenversicherungsschutz sowie eine Erklärung oder sonstige Nachweise über ausreichende Existenzmittel;
+- 4. nach § 52 Abs. 1 Z 1: ein urkundlicher Nachweis des Bestehens der Ehe oder eingetragenen Partnerschaft;
+- 5. nach § 52 Abs. 1 Z 2 und 3: ein urkundlicher Nachweis über das Bestehen einer familiären Beziehung sowie bei Kindern ab Vollendung des 21. Lebensjahres und Verwandten des EWR-Bürgers, seines Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie ein Nachweis über die tatsächliche Unterhaltsgewährung;
+- 6. nach § 52 Abs. 1 Z 4: ein Nachweis des Bestehens einer dauerhaften Beziehung mit dem EWR-Bürger im Herkunftsstaat;
+- 7. nach § 52 Abs. 1 Z 5: ein urkundlicher Nachweis einer zuständigen Behörde des Herkunftsstaates der Unterhaltsleistung des EWR-Bürgers oder des Lebens in häuslicher Gemeinschaft oder der Nachweis der schwerwiegenden gesundheitlichen Gründe, die die persönliche Pflege durch den EWR-Bürger zwingend erforderlich machen.
+
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40113008","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+
+**Bescheinigung des Daueraufenthalts von EWR-Bürgern**
+§ 53a. (1) EWR-Bürger, denen das gemeinschaftsrechtliche Aufenthaltsrecht zukommt (§§ 51 und 52), erwerben unabhängig vom weiteren Vorliegen der Voraussetzungen gemäß §§ 51 oder 52 nach fünf Jahren rechtmäßigem und ununterbrochenem Aufenthalt im Bundesgebiet das Recht auf Daueraufenthalt. Ihnen ist auf Antrag nach Überprüfung der Aufenthaltsdauer unverzüglich eine Bescheinigung ihres Daueraufenthaltes auszustellen.
+(2) Die Kontinuität des Aufenthalts im Bundesgebiet wird nicht unterbrochen von
+- 1. Abwesenheiten von bis zu insgesamt sechs Monaten im Jahr;
+- 2. Abwesenheiten zur Erfüllung militärischer Pflichten oder
+- 3. durch eine einmalige Abwesenheit von höchstens zwölf aufeinander folgenden Monaten aus wichtigen Gründen wie Schwangerschaft und Entbindung, schwerer Krankheit, eines Studiums, einer Berufsausbildung oder einer beruflichen Entsendung.
+(3) Abweichend von Abs. 1 erwerben EWR-Bürger gemäß § 51 Abs. 1 Z 1 vor Ablauf der Fünfjahresfrist das Recht auf Daueraufenthalt, wenn sie
+- 1. zum Zeitpunkt des Ausscheidens aus dem Erwerbsleben das Regelpensionsalter erreicht haben, oder Arbeitnehmer sind, die ihre Erwerbstätigkeit im Rahmen einer Vorruhestandsregelung beenden, sofern sie diese Erwerbstätigkeit im Bundesgebiet mindestens während der letzten zwölf Monate ausgeübt und sich seit mindestens drei Jahren ununterbrochen im Bundesgebiet aufgehalten haben;
+- 2. sich seit mindestens zwei Jahren ununterbrochen im Bundesgebiet aufgehalten haben und ihre Erwerbstätigkeit infolge einer dauernden Arbeitsunfähigkeit aufgeben, wobei die Voraussetzung der Aufenthaltsdauer entfällt, wenn die Arbeitsunfähigkeit durch einen Arbeitsunfall oder eine Berufskrankheit eingetreten ist, auf Grund derer ein Anspruch auf Pension besteht, die ganz oder teilweise zu Lasten eines österreichischen Pensionsversicherungsträgers geht, oder
+- 3. drei Jahre ununterbrochen im Bundesgebiet erwerbstätig und aufhältig waren und anschließend in einem anderen Mitgliedstaat der Europäischen Union erwerbstätig sind, ihren Wohnsitz im Bundesgebiet beibehalten und in der Regel mindestens einmal in der Woche dorthin zurückkehren;
+Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstätigkeit in einem anderen Mitgliedstaat der Europäischen Union als Zeiten der Erwerbstätigkeit im Bundesgebiet. Zeiten gemäß § 51 Abs. 2 sind bei der Berechnung der Fristen zu berücksichtigen. Soweit der Ehegatte oder eingetragene Partner des EWR-Bürgers die österreichische Staatsbürgerschaft besitzt oder diese nach Eheschließung oder Begründung der eingetragenen Partnerschaft mit dem EWR-Bürger verloren hat, entfallen die Voraussetzungen der Aufenthaltsdauer und der Dauer der Erwerbstätigkeit in Z 1 und 2.
+(4) EWR-Bürger, die Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürgern gemäß § 51 Abs. 1 Z 1 sind, erwerben ebenfalls das Daueraufenthaltsrecht, wenn der zusammenführende EWR-Bürger das Daueraufenthaltsrecht gemäß Abs. 3 vorzeitig erworben hat oder vor seinem Tod erworben hatte, sofern sie bereits bei Entstehung seines Daueraufenthaltsrechtes bei dem EWR-Bürger ihren ständigen Aufenthalt hatten.
+(5) Ist der EWR-Bürger gemäß § 51 Abs. 1 Z 1 im Laufe seines Erwerbslebens verstorben, bevor er gemäß Abs. 3 das Recht auf Daueraufenthalt erworben hat, so erwerben seine Angehörigen, die selbst EWR-Bürger sind und die zum Zeitpunkt seines Todes bei ihm ihren ständigen Aufenthalt hatten, das Daueraufenthaltsrecht, wenn
+- 1. sich der EWR-Bürger zum Zeitpunkt seines Todes seit mindestens zwei Jahren im Bundesgebiet ununterbrochen aufgehalten hat;
+- 2. der EWR-Bürger infolge eines Arbeitsunfalls oder einer Berufskrankheit verstorben ist, oder
+- 3. der überlebende Ehegatte oder eingetragene Partner die österreichische Staatsangehörigkeit nach Eheschließung oder Begründung der eingetragenen Partnerschaft mit dem EWR-Bürger verloren hat.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40113009","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
-**Daueraufenthaltskarten**
-§54. (1) Angehörige von freizügigkeitsberechtigten EWR-Bürgern (§51), die nicht EWR-Bürger sind und die die in §52 Z1 bis 3 genannten Voraussetzungen erfüllen, sind zur Niederlassung berechtigt. Ihnen ist auf Antrag eine Daueraufenthaltskarte für die Dauer von zehn Jahren auszustellen. Dieser Antrag ist spätestens nach Ablauf von drei Monaten ab ihrer Niederlassung zu stellen.
-(2) Zum Nachweis des Rechts sind ein gültiger Personalausweis oder Reisepass sowie
-- 1. nach §52 Z1 ein urkundlicher Nachweis des Bestehens der Ehe;
-- 2. nach §52 Z2 und 3 ein urkundlicher Nachweis über das Bestehen einer familiären Beziehung sowie bei Kindern über 21 Jahren und Verwandten des EWR-Bürgers oder seines Ehegatten in gerader aufsteigender Linie ein Nachweis über die tatsächliche Unterhaltsgewährung
-vorzulegen.
+**Aufenthaltskarten für Angehörige eines EWR-Bürgers**
+§ 54. (1) Drittstaatsangehörige, die Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürgern (§ 51) sind und die in § 52 Abs. 1 Z 1 bis 3 genannten Voraussetzungen erfüllen, sind zum Aufenthalt für mehr als drei Monate berechtigt. Ihnen ist auf Antrag eine Aufenthaltskarte für die Dauer von fünf Jahren oder für die geplante kürzere Aufenthaltsdauer auszustellen. Dieser Antrag ist innerhalb von vier Monaten ab Einreise zu stellen. § 1 Abs. 2 Z 1 gilt nicht.
+(2) Zum Nachweis des gemeinschaftsrechtlichen Aufenthaltsrechts sind ein gültiger Personalausweis oder Reisepass, die Anmeldebescheinigung oder die Bescheinigung des Daueraufenthalts des zusammenführenden EWR-Bürgers sowie folgende Nachweise vorzulegen:
+- 1. nach § 52 Abs. 1 Z 1: ein urkundlicher Nachweis des Bestehens der Ehe oder eingetragenen Partnerschaft;
+- 2. nach § 52 Abs. 1 Z 2 und 3: ein urkundlicher Nachweis über das Bestehen einer familiären Beziehung sowie bei Kindern über 21 Jahren und Verwandten des EWR-Bürgers, seines Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie ein Nachweis über die tatsächliche Unterhaltsgewährung.
+(3) Das Aufenthaltsrecht der Angehörigen gemäß Abs. 1 bleibt trotz Tod des EWR-Bürgers erhalten, wenn sie sich vor dem Tod des EWR-Bürgers mindestens ein Jahr als seine Angehörigen im Bundesgebiet aufgehalten haben und nachweisen, dass sie die Voraussetzungen des § 51 Abs. 1 Z 1 bis 2 erfüllen.
+(4) Das Aufenthaltsrecht von minderjährigen Kindern eines gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürgers, die Drittstaatsangehörige sind, bleibt auch nach dem Tod oder nicht bloß vorübergehenden Wegzug des EWR-Bürgers bis zum Abschluss der Schulausbildung an einer öffentlichen Schule oder einer rechtlich anerkannten Privatschule erhalten. Dies gilt auch für den Elternteil, der Drittstaatsangehöriger ist, sofern dieser die Obsorge für die minderjährigen Kinder tatsächlich wahrnimmt.
+(5) Das Aufenthaltsrecht der Ehegatten oder eingetragenen Partner, die Drittstaatsangehörige sind, bleibt bei Scheidung oder Aufhebung der Ehe oder Auflösung der eingetragenen Partnerschaft erhalten, wenn sie nachweisen, dass sie die für EWR-Bürger geltenden Voraussetzungen des § 51 Abs. 1 Z 1 und 2 erfüllen und
+- 1. die Ehe bis zur Einleitung des gerichtlichen Scheidungs- oder Aufhebungsverfahrens mindestens drei Jahre bestanden hat, davon mindestens ein Jahr im Bundesgebiet;
+- 2. die eingetragene Partnerschaft bis zur Einleitung des gerichtlichen Auflösungsverfahrens mindestens drei Jahre bestanden hat, davon mindestens ein Jahr im Bundesgebiet;
+- 3. ihnen die alleinige Obsorge für die Kinder des EWR-Bürgers übertragen wird;
+- 4. es zur Vermeidung einer besonderen Härte erforderlich ist, insbesondere weil dem Ehegatten oder eingetragenem Partner wegen der Beeinträchtigung seiner schutzwürdigen Interessen ein Festhalten an der Ehe oder eingetragenen Partnerschaft nicht zugemutet werden kann, oder
+- 5. ihnen das Recht auf persönlichen Umgang mit dem minderjährigen Kind zugesprochen wird, sofern das Pflegschaftsgericht zur Auffassung gelangt ist, dass der Umgang – solange er für nötig erachtet wird – ausschließlich im Bundesgebiet erfolgen darf.
+(6) Zur Wahrung seines Aufenthaltsrechts hat der Angehörige diese Umstände, wie insbesondere den Tod oder Wegzug des zusammenführenden EWR-Bürgers, die Scheidung der Ehe oder die Auflösung der eingetragenen Partnerschaft, der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben.
+(7) Liegt eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption (§ 30), eine Zwangsehe oder Zwangspartnerschaft (§ 30a) oder eine Vortäuschung eines Abstammungsverhältnisses oder einer familiären Beziehung zu einem gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürger vor, ist ein Antrag gemäß Abs. 1 zurückzuweisen und die Zurückweisung mit der Feststellung zu verbinden, dass der Antragsteller nicht in den Anwendungsbereich des gemeinschaftsrechtlichen Aufenthaltsrechts fällt.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40112622","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -950,14 +997,19 @@ Eine Haftungserklärung ist zulässig.
 <!-- {"label":"§ 69a","id":"NOR40113010","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Besonderer Schutz**
-§69a. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß §11 Abs.1 Z3 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß §11 Abs.2 von Amts wegen oder auf begründeten Antrag, der bei der örtlich zuständigen Behörde im Inland einzubringen ist, eine Aufenthaltsbewilligung für besonderen Schutz zu erteilen:
-- 1. wenn der Drittstaatsangehörige einer Gefahr gemäß §50 FPG ausgesetzt ist und ein Abschiebungsaufschub (§46 Abs.3 FPG) bereits mehr als ein Mal und insgesamt mindestens für ein Jahr gewährt wurde;
-- 2. zur Gewährleistung der Strafverfolgung von gerichtlich strafbaren Handlungen oder zur Geltendmachung und Durchsetzung von zivilrechtlichen Ansprüchen im Zusammenhang mit solchen strafbaren Handlungen, insbesondere an Zeugen oder Opfer von Menschenhandel oder grenzüberschreitendem Prostitutionshandel oder
-- 3. wenn der Drittstaatsangehörige, der im Bundesgebiet nicht rechtmäßig aufhältig oder nicht niedergelassen ist, Opfer von Gewalt wurde, eine einstweilige Verfügung nach §§382b oder 382e EO erlassen wurde oder erlassen hätte werden können und der Drittstaatsangehörige glaubhaft macht, dass die Erteilung der Aufenthaltsbewilligung zum Schutz vor weiterer Gewalt erforderlich ist.
-(2) Hinsichtlich des Vorliegens der Voraussetzungen nach Abs.1 hat die Behörde vor der Erteilung der Aufenthaltsbewilligung eine begründete Stellungnahme der der zuständigen Fremdenpolizeibehörde übergeordneten Sicherheitsdirektion einzuholen. Bis zum Einlangen dieser Stellungnahme bei der Behörde ist der Ablauf der Fristen gemäß Abs.3 und §73 AVG gehemmt. Anträge gemäß Abs.1 begründen kein Aufenthalts- oder Bleiberecht nach diesem Bundesgesetz. §25 Abs.2 gilt sinngemäß.
-(3) Ein Antrag gemäß Abs.1 Z2 ist als unzulässig zurückzuweisen, wenn ein Strafverfahren nicht begonnen wurde oder zivilrechtliche Ansprüche nicht geltend gemacht wurden. Eine Aufenthaltsbewilligung gemäß Abs.1 Z2 ist mindestens für sechs Monate zu erteilen; die Behörde hat binnen sechs Wochen zu entscheiden.
-(4) Ein Antrag gemäß Abs.1 Z3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§382b oder 382e EO nicht vorliegt oder nicht erlassen hätte werden können.
-(5) Ein einem bereits rechtskräftig erledigten Antrag gemäß Abs.1 nachfolgender weiterer Antrag (Folgeantrag) ist als unzulässig zurückzuweisen, wenn aus dem begründeten Antragsvorbringen ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
+§ 69a. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß § 11 Abs. 1 Z 3 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß § 11 Abs. 2 von Amts wegen oder auf begründeten Antrag, der bei der örtlich zuständigen Behörde im Inland einzubringen ist, eine Aufenthaltsbewilligung für besonderen Schutz zu erteilen:
+- 1. wenn der Aufenthalt des Fremden im Bundesgebiet gemäß § 46a Z 1 oder 3 FPG seit mindestens einem Jahr geduldet ist und die Voraussetzungen dafür weiterhin vorliegen, es sei denn der Fremde stellt eine Gefahr für die Allgemeinheit oder Sicherheit der Republik Österreich dar oder wurde von einem inländischen Gericht wegen eines Verbrechens (§ 17 StGB) rechtskräftig verurteilt. Einer Verurteilung durch ein inländisches Gericht ist eine Verurteilung durch ein ausländisches Gericht gleichzuhalten, die den Voraussetzungen des § 73 StGB, BGBl. Nr. 60/1974, entspricht;
+- 2. zur Gewährleistung der Strafverfolgung von gerichtlich strafbaren Handlungen oder zur Geltendmachung und Durchsetzung von zivilrechtlichen Ansprüchen im Zusammenhang mit solchen strafbaren Handlungen, insbesondere an Zeugen oder Opfer von Menschenhandel oder grenzüberschreitendem Prostitutionshandel;
+- 3. wenn der Drittstaatsangehörige, der im Bundesgebiet nicht rechtmäßig aufhältig oder nicht niedergelassen ist, Opfer von Gewalt wurde, eine einstweilige Verfügung nach §§ 382b oder 382e EO erlassen wurde oder erlassen hätte werden können und der Drittstaatsangehörige glaubhaft macht, dass die Erteilung der Aufenthaltsbewilligung zum Schutz vor weiterer Gewalt erforderlich ist oder
+- 4. wenn es sich
+  - a) um einen unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) handelt oder
+  - b) für einen Minderjährigen ein Aufenthaltsrecht nicht gemäß § 23 Abs. 4 abgeleitet werden kann
+und sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung der leiblichen Eltern mit dem Jugendwohlfahrtsträger zum Schutz des Kindeswohles nicht bloß vorübergehend in Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet. Die Pflegeeltern gelten diesfalls als gesetzliche Vertreter im Sinne des § 19.
+(2) Hinsichtlich des Vorliegens der Voraussetzungen nach Abs. 1 hat die Behörde vor der Erteilung der Aufenthaltsbewilligung eine begründete Stellungnahme der der zuständigen Fremdenpolizeibehörde übergeordneten Sicherheitsdirektion einzuholen. Bis zum Einlangen dieser Stellungnahme bei der Behörde ist der Ablauf der Fristen gemäß Abs. 3 und § 73 AVG gehemmt. Anträge gemäß Abs. 1 begründen kein Aufenthalts- oder Bleiberecht nach diesem Bundesgesetz. Ebenso stehen sie der Erlassung und Durchführung fremdenpolizeilicher Maßnahmen nicht entgegen und können daher in fremdenpolizeilichen Verfahren keine aufschiebende Wirkung entfalten. § 25 Abs. 2 gilt sinngemäß. Darüber hinaus gelten Verfahren gemäß Abs. 1 als eingestellt, wenn der Fremde das Bundesgebiet verlassen hat.
+(3) Ein Antrag gemäß Abs. 1 Z 2 ist als unzulässig zurückzuweisen, wenn ein Strafverfahren nicht begonnen wurde oder zivilrechtliche Ansprüche nicht geltend gemacht wurden. Eine Aufenthaltsbewilligung gemäß Abs. 1 Z 2 ist mindestens für sechs Monate zu erteilen; die Behörde hat binnen sechs Wochen zu entscheiden.
+(4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382e EO nicht vorliegt oder nicht erlassen hätte werden können.
+(5) Ein einem bereits rechtskräftig erledigten Antrag gemäß Abs. 1 nachfolgender weiterer Antrag (Folgeantrag) ist als unzulässig zurückzuweisen, wenn aus dem begründeten Antragsvorbringen ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
+(6) Eine Aufenthaltsbewilligung gemäß Abs. 1 Z 4 ist gebührenfrei zu erteilen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40068001","since":"2006-01-01"} -->
