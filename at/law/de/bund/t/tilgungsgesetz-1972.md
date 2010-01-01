@@ -75,7 +75,7 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40076236","since":"2006-01-01","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40112647","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Beschränkung der Auskunft**
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -153,6 +153,21 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
 (8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 18 § 1
+<!-- {"label":"Art. 18 § 1","id":"NOR40109643","since":"2010-01-01"} -->
+
+**Artikel 18**
+**Übergangs- und Schlussbestimmungen**
+**Personenbezogene Bezeichnungen**
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 6, BGBl. Nr. 68/1972)**
+§ 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40109644","since":"2010-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 6, BGBl. Nr. 68/1972)**
+§ 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095523","since":"2007-12-29"} -->
