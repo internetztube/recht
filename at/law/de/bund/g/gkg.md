@@ -53,11 +53,11 @@ language_status: "official"
 § 2c. Ein Notar, der gemäß § 35a FBG Anmeldungen zur Eintragung in das Firmenbuch an Stelle des Gerichts entgegennimmt und sie weiterleitet, ist hiebei als Gerichtskommissär tätig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40047056","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40114186","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
-Schriftsätze der Parteien an das Abhandlungsgericht.
+**Schriftsätze der Parteien an das Abhandlungsgericht.**
 **Bevollmächtigung**
-§ 3. (1) In Verlassenschaftsverfahren können die Parteien jederzeit die erforderlichen Erklärungen, Anträge oder Nachweise schriftlich verfassen und unmittelbar dem Gericht vorlegen. Sie können sich dazu eines Bevollmächtigten bedienen. Übersteigt der Wert der Aktiven der Verlassenschaft voraussichtlich 4 000 Euro, so können sie nur einen Rechtsanwalt oder Notar bevollmächtigen. Schreitet ein Vertreter ein, der weder Rechtsanwalt noch Notar ist, und stellt sich im Verfahren heraus, dass der Wert der Aktiven diesen Betrag übersteigt, so hat das Gericht dies den Parteien und deren Vertretern bekannt zu geben. Mit Zustellung dieser Bekanntgabe an den Vertreter erlischt seine Vertretungsmacht für das weitere Verfahren. Auf diese Rechtsfolge ist in der Bekanntgabe hinzuweisen.
+§ 3. (1) In Verlassenschaftsverfahren können die Parteien jederzeit die erforderlichen Erklärungen, Anträge oder Nachweise schriftlich verfassen und unmittelbar dem Gericht vorlegen. Sie können sich dazu eines Bevollmächtigten bedienen. Übersteigt der Wert der Aktiven der Verlassenschaft voraussichtlich 5 000 Euro, so können sie nur einen Rechtsanwalt oder Notar bevollmächtigen. Schreitet ein Vertreter ein, der weder Rechtsanwalt noch Notar ist, und stellt sich im Verfahren heraus, dass der Wert der Aktiven diesen Betrag übersteigt, so hat das Gericht dies den Parteien und deren Vertretern bekannt zu geben. Mit Zustellung dieser Bekanntgabe an den Vertreter erlischt seine Vertretungsmacht für das weitere Verfahren. Auf diese Rechtsfolge ist in der Bekanntgabe hinzuweisen.
 (2) Wird eine Partei trotz Setzung einer angemessenen Nachfrist mit ihren Schriftsätzen säumig oder eignen sich die Schriftsätze einer Partei oder eines Vertreters, der nicht Rechtsanwalt oder Notar ist, nicht zu einer zweckentsprechenden Erledigung und können sie nicht auf einfache Weise verbessert werden, so hat das Gericht auszusprechen, dass die von diesen Schriftsätzen betroffenen und, soweit erforderlich, auch alle weiteren Amtshandlungen in der Sache vor dem Gerichtskommissär abzuhandeln sind.
 (3) Der Gerichtskommissär hat die Parteien bei seiner ersten Amtshandlung auf die Möglichkeit der schriftlichen Abhandlungspflege aufmerksam zu machen.
 
@@ -74,10 +74,10 @@ Schriftsätze der Parteien an das Abhandlungsgericht.
 (4) Ändern sich nach dem Inkrafttreten dieses Bundesgesetzes die Sprengel von Bezirksgerichten, so ist die vor dieser Änderung geltende Verteilungsordnung zu berücksichtigen, soweit dies erforderlich ist, um den Umfang der bisherigen Heranziehung der Notare nicht erheblich zu beeinträchtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40072344","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40114187","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
 
 **Erlassung der Verteilungsordnung**
-§ 5. Die Verteilungsordnungen sind von den Präsidenten der sachlich in Betracht kommenden Landesgerichte für die unterstellten Bezirksgerichte am Ende eines jeden Kalenderjahres für das folgende Kalenderjahr aufzustellen. Soll ein Notar in mehr als einem Landesgerichtssprengel als Gerichtskommissär herangezogen werden, so sind die betroffenen Verteilungsordnungen von den Präsidenten dieser Landesgerichte im Einvernehmen zu erlassen. Ändern sich während des Kalenderjahres die Voraussetzungen, auf die sich die Verteilungsordnungen stützen, so sind diese unverzüglich für den Rest des Kalenderjahres neu zu erstellen. Vor der Erlassung jeder Verteilungsordnung ist die Notariatskammer zu hören. Die Verteilungsordnungen sind durch Anschlag an der Gerichtstafel des jeweiligen Landesgerichts und der betroffenen Bezirksgerichte kundzumachen und der Notariatskammer mitzuteilen.
+§ 5. Die Verteilungsordnungen sind von den Präsidenten der sachlich in Betracht kommenden Landesgerichte für die unterstellten Bezirksgerichte am Ende eines jeden Kalenderjahres für das folgende Kalenderjahr aufzustellen. Soll ein Notar in mehr als einem Landesgerichtssprengel als Gerichtskommissär herangezogen werden, so sind die betroffenen Verteilungsordnungen von den Präsidenten dieser Landesgerichte im Einvernehmen zu erlassen. Ändern sich während des Kalenderjahres die Voraussetzungen, auf die sich die Verteilungsordnungen stützen, so sind diese unverzüglich für den Rest des Kalenderjahres neu zu erstellen. Vor der Erlassung jeder Verteilungsordnung ist die Notariatskammer zu hören. Die Verteilungsordnungen sind durch Anschlag an der Gerichtstafel des jeweiligen Landesgerichts und der betroffenen Bezirksgerichte kundzumachen und der Notariatskammer mitzuteilen; ferner sind sie dem Bundesministerium für Justiz in elektronisch weiterverarbeitbarer Form zu übermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40047058","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
