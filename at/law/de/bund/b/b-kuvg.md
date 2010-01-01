@@ -332,7 +332,7 @@ Ab 1.1.2011 beträgt die Höchstbeitragsgrundlage 4 200,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40102018","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40113113","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Allgemeine Beiträge**
 §20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs.2 etwas anderes ergibt, 7,05% der Beitragsgrundlage (§19) zu leisten.
@@ -649,10 +649,10 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (3) Die Entziehung der Leistung wird mit Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12095511","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 41","id":"NOR40114673","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Erlöschen von Leistungsansprüchen**
-§ 41. Der Anspruch auf eine laufende Leistung aus der Unfallversicherung erlischt ohne weiteres Verfahren mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der (des) rentenberechtigten Witwe (Witwers), mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten und Kinderzuschüssen sowie nach Ablauf der Dauer, für die eine Rente zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente und des Kinderzuschusses, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt.
+§ 41. Der Anspruch auf eine laufende Leistung aus der Unfallversicherung erlischt ohne weiteres Verfahren mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der (des) rentenberechtigten Witwe (Witwers) oder mit der Begründung einer eingetragenen Partnerschaft der (des) rentenberechtigten hinterbliebenen eingetragenen Partnerin (Partners), mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten und Kinderzuschüssen sowie nach Ablauf der Dauer, für die eine Rente zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente und des Kinderzuschusses, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095512","since":"1967-07-01"} -->
@@ -680,13 +680,13 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40027198","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40114674","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Auszahlung von Leistungen**
 § 45. (1) Die Renten aus der Unfallversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder einen gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Rentenbezieher zur Verfügung stehen. Die Versicherungsanstalt kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen. Das Versehrtengeld ist wöchentlich im nachhinein auszuzahlen. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens zwei Wochen betragende Zeiträume im nachhinein vorgenommen wird.
 (2) Einmalige Geldleistungen sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 67/2001)
-(4) Auf Verlangen der Versicherungsanstalt haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
+(4) Auf Verlangen der Versicherungsanstalt haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schafts- oder Hinterbliebenenbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
 (5) Die Geldleistungen sind bargeldlos zu erbringen, wenn und so lange der (die) Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt. Gebühren für die Zustellung sind von der Versicherungsanstalt zu zahlen. Das gleiche gilt in der Krankenversicherung für die Zustellung der Geldleistungen (der an Stelle von Sachleistungen gewährten Erstattungsbeträge).
 
 ## § 46
@@ -721,10 +721,10 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 50 Abs. 1 bezeichneten Leistungen bezogen haben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12095520","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 50","id":"NOR40114675","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
-§ 50. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung (Erstattung von Kosten an Stelle von Sachleistungen) noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+§ 50. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung (Erstattung von Kosten an Stelle von Sachleistungen) noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der/die Ehegatte/Ehegattin oder der/die eingetragene Partner/Partnerin, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
 (2) Der Anspruch auf Kostenersatz gemäß § 59 Abs. 1 und 3 sowie gemäß § 69 Abs. 6 und auf Pflegekostenzuschüsse gemäß § 68a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 51
@@ -810,14 +810,14 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40110474","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 56","id":"NOR40114676","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
 - 1. im Zusammenhang mit einem auf einem Dienstauftrag beruhenden Auslandsaufenthalt des Versicherten im Ausland oder
 - 2. an dem in einem Grenzort (§ 1 Abs. 4) befindlichen Wohnsitz des Versicherten aufhält.
 (2) Als Angehörige gelten:
-- 1. der Ehegatte;
+- 1. der/die Ehegatte/Ehegattin oder eingetragene Partner/Partnerin;
 - 2. die ehelichen Kinder, die legitimierten Kinder und Wahlkinder;
 - 3. die unehelichen Kinder einer weiblichen Versicherten;
 - 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
@@ -835,10 +835,10 @@ Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Ki
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (4) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 3 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (5) Besteht für anspruchsberechtigte Angehörige nach diesem Bundesgesetz auch ein Leistungsanspruch gegen andere Träger einer gesetzlichen Krankenversicherung, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
-(6) Als Angehörige gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehöriger aus diesem Grunde kann nur eine einzige Person sein.
-(6a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund (Abs. 6 und 6a) kann nur eine einzige Person sein.
-(6b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 6a.
-(7) Als Angehörige gelten auch frühere Ehegatten des (der) Versicherten, wenn und solange ihnen dieser (diese) als Folge einer Nichtigerklärung, Aufhebung oder Scheidung der Ehe Unterhalt zu leisten hat und wenn die Voraussetzungen nach Abs. 1 erfüllt sind.
+(6) Als Angehörige gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebender/lebende arbeitsfähiger/arbeitsfähige Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehöriger aus diesem Grunde kann nur eine einzige Person sein.
+(6a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte oder eingetragene Partnerin/Partner nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund (Abs. 6 und 6a) kann nur eine einzige Person sein.
+(6b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 6a.
+(7) Als Angehörige gelten auch frühere Ehegatten oder eingetragene Partner/Partnerinnen des/der Versicherten, wenn und solange ihnen dieser/diese als Folge einer Nichtigerklärung, Aufhebung oder Scheidung der Ehe oder Nichtigerklärung oder Auflösung der eingetragenen Partnerschaft Unterhalt zu leisten hat und wenn die Voraussetzungen nach Abs. 1 erfüllt sind.
 (8) Als Angehörige gelten auch die Eltern (Wahl-, Stief- und Pflegeeltern) des (der) Versicherten, wenn sie mit ihm (ihr) in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden.
 (9) Eine im Abs. 2 Z 1 und Abs. 6 bis 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
@@ -986,7 +986,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40102021","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 65a","id":"NOR40113116","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1027,7 +1027,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 § 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40062259","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40114683","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesgesundheitsfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
@@ -1059,7 +1059,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40102022","since":"2009-01-01","amended_by":"BGBl. II Nr. 346/2008"} -->
+<!-- {"label":"§ 70a","id":"NOR40113117","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 §70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des §70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1479,13 +1479,13 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (3) § 114 ist entsprechend anzuwenden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12095597","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+<!-- {"label":"§ 111","id":"NOR40114677","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Teilersatz der Bestattungskosten**
 § 111. (1) Wurde durch einen Dienstunfall oder eine Berufskrankheit der Tod des Versehrten verursacht, gebührt ein Teilersatz der Bestattungskosten aus der Unfallversicherung.
 (2) Der Teilersatz der Bestattungskosten gebührt in der Höhe der Bemessungsgrundlage.
 (3) Der Betrag nach Abs. 2 wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 4 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß der Versicherungsanstalt.
-(4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem/der Ehegatten/Ehegattin oder dem/der eingetragenen Partner/Partnerin, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 (5) In den Fällen des Abs. 1 kann die Versicherungsanstalt unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
 
 ## § 112
@@ -1522,10 +1522,11 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 56 Abs. 2 Z 2 und Abs. 3 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 56 Abs. 2 Z 6) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12095600","since":"1981-06-01","amended_by":"BGBl. Nr. 285/1981"} -->
+<!-- {"label":"§ 114","id":"NOR40114678","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles**
-§ 114. Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß durch die Ehe ein Kind legitimiert wurde.
+§ 114. (1) Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß durch die Ehe ein Kind legitimiert wurde.
+(2) Die hinterbliebene eingetragene Partnerin (der hinterbliebene eingetragene Partner) hat keinen Anspruch auf Rente, wenn die eingetragene Partnerschaft erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der eingetragenen Partnerschaft eingetreten ist.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12095601","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
@@ -1970,7 +1971,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40043425","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 152","id":"NOR40114684","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Vermögensanlage**
 §152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs.3 und des §153 nur angelegt werden:
@@ -2015,7 +2016,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (3) Der Vertreter der Aufsichtsbehörde kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Diese hat die Entscheidung bei einem Einspruch in Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen. Bei einem Einspruch des Vertreters des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen sowie in Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12095652","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 155","id":"NOR40114685","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Aufgaben der Aufsicht**
 § 155. (1) Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde hat die Gebarung der Versicherungsanstalt zu überwachen und darauf hinzuwirken, daß im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Er kann seine Aufsicht auf Fragen der Zweckmäßigkeit erstrecken; er soll sich in diesem Falle auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsanstalt nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
