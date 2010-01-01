@@ -1042,36 +1042,35 @@ kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von z
 <!-- {"label":"§ 83","id":"NOR40112538","since":"2010-01-01"} -->
 
 **Entscheidung durch den unabhängigen Verwaltungssenat**
-§83. (1) Zur Entscheidung über die Beschwerde ist der unabhängige Verwaltungssenat zuständig, in dessen Sprengel der Beschwerdeführer festgenommen wurde.
-(2) Über die Beschwerde entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Im übrigen gelten die §§67c bis 67g sowie 79a AVG mit der Maßgabe, dass
+§ 83. (1) Zur Entscheidung über eine Beschwerde gemäß § 82 Abs. 1 Z 2 oder 3 ist der unabhängige Verwaltungssenat zuständig, in dessen Sprengel die Behörde ihren Sitz hat, welche die Anhaltung oder die Schubhaft angeordnet hat. In den Fällen des § 82 Abs. 1 Z 1 richtet sich die Zuständigkeit nach dem Ort der Festnahme.
+(2) Über die Beschwerde entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Im übrigen gelten die §§ 67c bis 67g sowie 79a AVG mit der Maßgabe, dass
 - 1. eine mündliche Verhandlung unterbleiben kann, wenn der Sachverhalt aus der Aktenlage in Verbindung mit der Beschwerde geklärt erscheint, und
 - 2. die Entscheidung des unabhängigen Verwaltungssenates über die Fortsetzung der Schubhaft binnen einer Woche zu ergehen hat, es sei denn, die Anhaltung des Fremden hätte vorher geendet.
-(3) Hat der unabhängige Verwaltungssenat dem Beschwerdeführer gemäß §13 Abs.3 AVG aufgetragen, innerhalb bestimmter Frist einen Mangel der Beschwerde zu beheben, wird der Lauf der Entscheidungsfrist des Abs.2 Z2 bis zur Behebung des Mangels oder bis zum fruchtlosen Ablauf der Frist gehemmt.
+(3) Hat der unabhängige Verwaltungssenat dem Beschwerdeführer gemäß § 13 Abs. 3 AVG aufgetragen, innerhalb bestimmter Frist einen Mangel der Beschwerde zu beheben, wird der Lauf der Entscheidungsfrist des Abs. 2 Z 2 bis zur Behebung des Mangels oder bis zum fruchtlosen Ablauf der Frist gehemmt.
 (4) Sofern die Anhaltung noch andauert, hat der unabhängige Verwaltungssenat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen. Im Übrigen hat er im Rahmen der geltend gemachten Beschwerdepunkte zu entscheiden.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40112539","since":"2010-01-01"} -->
 
 **10. Hauptstück**
-Sonderbestimmungen für freizügigkeitsberechtigte EWR-Bürger und Schweizer Bürger sowie für begünstigte Drittstaatsangehörige und Familienangehörige von nicht freizügigkeitsberechtigten
-EWR-Bürgern, Schweizern und Österreichern
+**Sonderbestimmungen für gemeinschaftsrechtlich aufenthaltsberechtigte EWR-Bürger und Schweizer Bürger sowie für begünstigte Drittstaatsangehörige und Familienangehörige von nicht gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürgern, Schweizern und Österreichern**
 **EWR-Bürger und Schweizer Bürger**
-§84. EWR-Bürger und Schweizer Bürger haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten; §30 Abs.1 gilt. Darüber hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes.
+§ 84. EWR-Bürger und Schweizer Bürger genießen Sichtvermerksfreiheit und haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten. Darüber hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40112540","since":"2010-01-01"} -->
 
 **Begünstigte Drittstaatsangehörige**
-§85. (1) Begünstigte Drittstaatsangehörige (§2 Abs.4 Z11) haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten, unterliegen aber der Sichtvermerkspflicht. §21 Abs.8 gilt. Darüber hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes. Inhaber von Daueraufenthaltskarten (§54 NAG) sind zur sichtvermerksfreien Einreise berechtigt.
-(2) Amtshandlungen im Zusammenhang mit der Erteilung von Visa an begünstigte Drittstaatsangehörige sind von den Stempelgebühren und den Verwaltungsabgaben befreit.
+§ 85. (1) Begünstigte Drittstaatsangehörige (§ 2 Abs. 4 Z 11) haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten, unterliegen aber der Sichtvermerkspflicht, sofern Anhang I zur Visumpflichtverordnung (§ 2 Abs. 4 Z 20) auf sie Anwendung findet. Sie haben Anspruch auf Erteilung eines Visums.
+(2) Amtshandlungen im Zusammenhang mit der Erteilung von Visa an begünstigte Drittstaatsangehörige sind prioritär zu führen und von Stempelgebühren und Verwaltungsabgaben befreit.
+(3) Über den dreimonatigen Zeitraum nach Abs. 1 hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes. Inhaber von Aufenthaltskarten und Daueraufenthaltskarten (§§ 54 und 54a NAG) sind zur sichtvermerksfreien Einreise berechtigt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40112541","since":"2010-01-01"} -->
 
-**Sonderbestimmungen für den Entzug der Aufenthaltsberechtigung**
-**und für verfahrensfreie Maßnahmen**
-§86. (1) Die Erlassung eines Aufenthaltsverbotes gegen freizügigkeitsberechtigte EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige ist zulässig, wenn auf Grund ihres persönlichen Verhaltens die öffentliche Ordnung oder Sicherheit gefährdet ist. Das persönliche Verhalten muss eine tatsächliche, gegenwärtige und erhebliche Gefahr darstellen, die ein Grundinteresse der Gesellschaft berührt. Strafrechtliche Verurteilungen allein können nicht ohne weiteres diese Maßnahmen begründen. Vom Einzelfall losgelöste oder auf Generalprävention verweisende Begründungen sind nicht zulässig. Die Erlassung eines Aufenthaltsverbotes gegen EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige, die vor Verwirklichung des maßgeblichen Sachverhaltes ihren Hauptwohnsitz ununterbrochen seit zehn Jahren im Bundesgebiet hatten, ist dann zulässig, wenn aufgrund des persönlichen Verhaltens des Fremden davon ausgegangen werden kann, dass die öffentliche Ordnung oder Sicherheit der Republik Österreich durch seinen Verbleib im Bundesgebiet nachhaltig und maßgeblich gefährdet würde. Dasselbe gilt für Minderjährige, es sei denn, das Aufenthaltsverbot wäre zum Wohl des Kindes notwendig, wie es im Übereinkommen der Vereinten Nationen vom 20.November 1989 über die Rechte des Kindes vorgesehen ist.
-(2) EWR-Bürger, Schweizer Bürger und begünstigte Drittstaatsangehörige sind dann auszuweisen, wenn ihnen aus den Gründen des §55 Abs.1 NAG das Niederlassungsrecht fehlt.
+**Sonderbestimmungen für den Entzug der Aufenthaltsberechtigung und für verfahrensfreie Maßnahmen**
+§ 86. (1) Die Erlassung eines Aufenthaltsverbotes gegen gemeinschaftsrechtlich aufenthaltsberechtigte EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige ist zulässig, wenn auf Grund ihres persönlichen Verhaltens die öffentliche Ordnung oder Sicherheit gefährdet ist. Das persönliche Verhalten muss eine tatsächliche, gegenwärtige und erhebliche Gefahr darstellen, die ein Grundinteresse der Gesellschaft berührt. Strafrechtliche Verurteilungen allein können nicht ohne weiteres diese Maßnahmen begründen. Vom Einzelfall losgelöste oder auf Generalprävention verweisende Begründungen sind nicht zulässig. Die Erlassung eines Aufenthaltsverbotes gegen EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige, die vor Verwirklichung des maßgeblichen Sachverhaltes ihren Aufenthalt ununterbrochen seit zehn Jahren im Bundesgebiet hatten, ist dann zulässig, wenn aufgrund des persönlichen Verhaltens des Fremden davon ausgegangen werden kann, dass die öffentliche Sicherheit der Republik Österreich durch seinen Verbleib im Bundesgebiet nachhaltig und maßgeblich gefährdet würde. Dasselbe gilt für Minderjährige, es sei denn, das Aufenthaltsverbot wäre zum Wohl des Kindes notwendig, wie es im Übereinkommen der Vereinten Nationen vom 20. November 1989 über die Rechte des Kindes vorgesehen ist.
+(2) EWR-Bürger, Schweizer Bürger und begünstigte Drittstaatsangehörige können ausgewiesen werden (§ 53 Abs. 1) , wenn ihnen aus den Gründen des § 55 Abs. 3 NAG das gemeinschaftsrechtliche Aufenthaltsrecht nicht oder nicht mehr zukommt, es sei denn, sie haben bereits das Daueraufenthaltsrecht erworben; diesfalls ist eine Ausweisung unter den Voraussetzungen des § 56 zulässig.
 (3) EWR-Bürgern, Schweizer Bürgern und begünstigten Drittstaatsangehörigen ist bei Erlassung einer Ausweisung oder eines Aufenthaltsverbotes von Amts wegen ein Durchsetzungsaufschub von einem Monat zu erteilen, es sei denn, die sofortige Ausreise des Fremden wäre im Interesse der öffentlichen Ordnung oder Sicherheit erforderlich.
 (4) Die Zurückweisung eines EWR-Bürgers, Schweizer Bürgers oder begünstigten Drittstaatsangehörigen ist zulässig, wenn
 - 1. Zweifel an ihrer Identität bestehen oder sie der Pass- und gegebenenfalls der Sichtvermerkspflicht nicht genügen;
@@ -1080,14 +1079,13 @@ EWR-Bürgern, Schweizern und Österreichern
 - 4. bestimmte Tatsachen die Annahme rechtfertigen, sie wollten den Aufenthalt im Bundesgebiet zur vorsätzlichen Begehung von Finanzvergehen, mit Ausnahme von Finanzordnungswidrigkeiten, oder zu vorsätzlichen Zuwiderhandlungen gegen devisenrechtliche Vorschriften benützen oder
 - 5. bestimmte Tatsachen die Annahme rechtfertigen, dass ihr Aufenthalt im Bundesgebiet die öffentliche Ordnung oder Sicherheit gefährdet.
 (5) Die Zurückweisung eines begünstigten Drittstaatsangehörigen ist ferner dann zulässig, wenn ein Vertragsstaat mitgeteilt hat, dass sein Aufenthalt im Gebiet der Vertragsstaaten die öffentliche Ordnung oder Sicherheit gefährden würde, es sei denn, er hätte einen Aufenthaltstitel eines Vertragsstaates oder einen von Österreich erteilten Einreisetitel.
-(6) Auf EWR-Bürger und Schweizer Bürger finden die §§39 Abs.2 Z2, 43 und 45 keine Anwendung.
+(6) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 2 Z 2, 43 und 45 keine Anwendung.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40112542","since":"2010-01-01"} -->
 
-**Familienangehörige von nicht freizügigkeitsberechtigten**
-**EWR-Bürgern, Schweizern und Österreichern**
-§87. Familienangehörige (§2 Abs.4 Z12) unterliegen der Sichtvermerkspflicht. Für sie gelten die Bestimmungen für begünstigte Drittstaatsangehörige nach den §§85 Abs.2 und 86.
+**Familienangehörige von nicht gemeinschaftsrechtlich aufenthaltsberechtigten EWR-Bürgern, Schweizern und Österreichern**
+§ 87. Familienangehörige (§ 2 Abs. 4 Z 12) unterliegen der Sichtvermerkspflicht. Für sie gelten die Bestimmungen für begünstigte Drittstaatsangehörige nach den §§ 85 Abs. 2 und 86.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40112543","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
