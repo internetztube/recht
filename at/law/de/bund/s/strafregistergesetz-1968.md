@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Führung des Strafregisters obliegt der Bundespolizeidirektion Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105183","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40114234","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Gegenstand der Aufnahme in das Strafregister**
 § 2. (1) In das Strafregister sind aufzunehmen:
@@ -41,6 +41,7 @@ language_status: "official"
   - k) die Aufhebung oder Änderung einer Verurteilung oder späteren Entscheidung;
   - l) das endgültige Absehen von der Verhängung einer Strafe;
   - m) die Tilgung einer Verurteilung;
+  - n) das vorläufige Absehen vom Strafvollzug (§ 133a Abs. 1 und Abs. 2 StVG) und den Vollzug der Reststrafe (§ 133a Abs. 5 StVG);
 - 5. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Mitteilungen darüber, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen worden sind oder nicht mehr vollzogen werden dürfen;
 - 6. alle sich auf in das Strafregister aufgenommene Verurteilungen durch ausländische Strafgerichte beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe, die den in Z 4 und 5 genannten Entschließungen, Entscheidungen und Mitteilungen gleichstehen;
 - 7. die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB sowie Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden;
