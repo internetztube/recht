@@ -169,7 +169,7 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40110144","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 20a","id":"NOR40110145","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 **Korruptionsstaatsanwaltschaft (KStA)**
 § 20a. (1) Der KStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -227,7 +227,7 @@ language_status: "official"
 (6) Eine örtlich unzuständige Staatsanwaltschaft hat bei ihr einlangende Anzeigen, Berichte und Rechtshilfeersuchen an die zuständige weiterzuleiten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40105147","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40114307","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Zusammenhang**
 § 26. (1) Das Ermittlungsverfahren ist von derselben Staatsanwaltschaft gemeinsam zu führen, wenn ein Beschuldigter der Begehung mehrerer strafbarer Handlungen verdächtig ist oder mehrere Personen an derselben strafbaren Handlung beteiligt sind (§ 12 StGB). Gleiches gilt, wenn mehrere Personen der Begehung strafbarer Handlungen verdächtig sind, die sonst in einem engen sachlichen Zusammenhang stehen.
@@ -246,7 +246,7 @@ language_status: "official"
 § 28. Die Oberstaatsanwaltschaft kann von Amts wegen oder auf Antrag aus Gründen der öffentlichen Sicherheit oder aus anderen wichtigen Gründen ein Verfahren der zuständigen Staatsanwaltschaft abnehmen und innerhalb ihres Sprengels einer anderen Staatsanwaltschaft übertragen. Ein solcher wichtiger Grund kann auch dann vorliegen, wenn das Verfahren erster Instanz gegen ein Organ derselben Staatsanwaltschaft oder gegen einen Richter eines Gerichts, in dessen Sprengel die Staatsanwaltschaft ihren Sitz hat, oder gegen ein Organ der Sicherheitsbehörde oder Sicherheitsdienststelle im örtlichen Zuständigkeitsbereich der Staatsanwaltschaft zu führen ist. Unterstehen die Staatsanwaltschaften verschiedenen Oberstaatsanwaltschaften, so kommt diese Befugnis der Generalprokuratur zu. Gleiches gilt für den Fall eines Zuständigkeitskonflikts. § 39 Abs. 2 gilt sinngemäß.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40110146","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 28a","id":"NOR40114308","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Zusammenhang und Zuständigkeitskonflikt bei Verfahren der KStA**
 § 28a. (1) Die KStA hat in den Fällen des Zusammenhangs gemäß den §§ 26 und 27 vorzugehen. Wäre nach der in § 26 Abs. 2 enthaltenen Rangfolge eine andere Staatsanwaltschaft zuständig, so kann die KStA das Verfahren gegen die Beschuldigten oder wegen der Straftaten, für die im Hauptverfahren ein Gericht höherer Ordnung zuständig wäre, trennen und der danach zuständigen Staatsanwaltschaft abtreten; darüber hinaus kann die KStA auf diese Weise vorgehen, wenn das Verfahren wegen die Zuständigkeit der KStA begründenden Straftaten beendet wird. Im Übrigen hat die Staatsanwaltschaft, die zuerst von einer Straftat im Sinne des § 20a Abs. 1 Kenntnis erlangt, die keinen Aufschub duldenden Anordnungen zu treffen und das Verfahren an die KStA abzutreten.
@@ -633,7 +633,7 @@ language_status: "official"
 (2) Haftungsbeteiligte können ihre Sache selbst führen oder sich vertreten lassen (§73).
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40050524","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 65","id":"NOR40114302","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **4. Hauptstück**
 **Opfer und ihre Rechte**
@@ -695,7 +695,7 @@ language_status: "official"
 (3) Das Verbot der Veröffentlichung nach § 54 gilt für Opfer, Privatbeteiligte und Privatankläger sinngemäß.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40050528","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 69","id":"NOR40114303","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Privatrechtliche Ansprüche**
 §69. (1) Der Privatbeteiligte kann einen aus der Straftat abgeleiteten, auf Leistung, Feststellung oder Rechtsgestaltung gerichteten Anspruch gegen den Beschuldigten geltend machen. Die Gültigkeit einer Ehe kann im Strafverfahren jedoch immer nur als Vorfrage (§15) beurteilt werden.
@@ -703,7 +703,7 @@ language_status: "official"
 (3) Im Fall einer Sicherstellung nach §110 Abs.1 Z2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40092921","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 70","id":"NOR40114309","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
 **Recht auf Information**
 § 70. (1) Sobald ein Ermittlungsverfahren gegen einen bestimmten Beschuldigten geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 und 67) zu informieren. Dies darf nur solange unterbleiben, als dadurch der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 lit. a oder b sind spätestens vor ihrer ersten Befragung über die Voraussetzungen der Prozessbegleitung zu informieren.
@@ -830,13 +830,14 @@ language_status: "official"
 (3) Zustellungen haben durch unmittelbare Übergabe oder durch Zustelldienste (§ 2 Zustellgesetz) zu erfolgen. Die Kriminalpolizei ist nur dann um eine Zustellung zu ersuchen, wenn dies im Interesse der Strafrechtspflege unbedingt erforderlich ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40093932","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 83","id":"NOR40105983","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **Arten der Zustellung**
 § 83. (1) Soweit im Einzelnen nichts anderes bestimmt wird, kann ohne Zustellnachweis zugestellt werden.
 (2) Eine Übermittlung durch Telefax oder im elektronischen Rechtsverkehr nach Maßgabe des § 89a GOG ist einer Zustellung mit Zustellnachweis gleichzuhalten. Durch Telefax übermittelte Dokumente gelten als zugestellt, sobald seine Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel sind die Tatsache und der Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt nicht als bewirkt, wenn sich ergibt, dass der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 ZustG wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 (3) Ladungen und Aufforderungen, deren Befolgung durch Beugemittel oder auf andere Weise durchgesetzt werden kann, Erledigungen, deren Zustellung die Frist zur Einbringung eines Rechtsmittels oder eines Rechtsbehelfs an das Gericht auslöst, sowie Ladungen von Privatbeteiligten, Privatanklägern und Subsidiaranklägern zur Hauptverhandlung sind zu eigenen Handen (§ 21 des Zustellgesetzes) zuzustellen. Verteidigern und Rechtsanwälten kann anstatt zu eigenen Handen immer auch mit Zustellnachweis (§§ 13 bis 20 des Zustellgesetzes) zugestellt werden.
 (4) Soweit der Beschuldigte oder ein anderer Beteiligter des Verfahrens durch einen Verteidiger oder eine andere Person vertreten wird, ist diesem Verteidiger oder Vertreter zuzustellen. Die Ladung zur Hauptverhandlung in erster Instanz, das Abwesenheitsurteil sowie Verständigungen und Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 1 und 4 sowie 203 Abs. 1 und 3 sind dem Angeklagten oder Beschuldigten jedoch immer selbst und zu eigenen Handen zuzustellen.
+(5) Opfern kann durch öffentliche Bekanntmachung zugestellt werden, soweit die Voraussetzungen des § 25 des Zustellgesetzes vorliegen oder schon deren Ausforschung oder die Aufforderung zur Namhaftmachung eines Zustellungsbevollmächtigten (§ 82 Abs. 2) einen dem Beschleunigungsgebot (§ 9) widerstreitenden Verfahrensaufwand bedeuten würde. Die Bekanntmachung ist in die Ediktsdatei (§ 89j Abs. 1 GOG) aufzunehmen, wodurch die Zustellung als bewirkt gilt.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40050543","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1182,6 +1183,40 @@ erforderlich scheint.
 (4) Für eine Beschlagnahme durch Drittverbot und Veräußerungs- oder Belastungsverbot (§109 Z2 lit.b) gelten, sofern in diesem Gesetz nichts anderes bestimmt wird, die Bestimmungen der Exekutionsordnung über einstweilige Verfügungen sinngemäß.
 (5) In einem Beschluss, mit dem eine Beschlagnahme zur Sicherung einer gerichtlichen Entscheidung auf Abschöpfung der Bereicherung (§20 StGB) oder auf Verfall (§20b StGB) bewilligt wird, ist ein Geldbetrag zu bestimmen, in dem die voraussichtliche Abschöpfung der Bereicherung oder der voraussichtliche Verfall Deckung findet.
 (6) Wenn und sobald die Voraussetzungen der Beschlagnahme nicht oder nicht mehr bestehen oder ein nach Abs.5 bestimmter Geldbetrag erlegt wird, hat die Staatsanwaltschaft, nach dem Einbringen der Anklage das Gericht, die Beschlagnahme aufzuheben.
+
+## § 115a
+<!-- {"label":"§ 115a","id":"NOR40105992","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+**Verwertung sichergestellter oder beschlagnahmter Vermögenswerte**
+§115a. (1) Geldbeträge, Geldforderungen und Wertpapiere, die gemäß §110 Abs.1 Z3 sichergestellt wurden oder deren Beschlagnahme gemäß §115 Abs.1 Z3 zulässig ist, sind einzuziehen oder zu veräußern (Verwertung), wenn
+- 1. über die Abschöpfung der Bereicherung oder den Verfall nicht in einem Strafurteil (§§443 bis 444a) oder in einem selbstständigen Verfahren (§§445 bis 446) entschieden werden kann, weil der Beschuldigte oder ein Haftungsbeteiligter nicht ausgeforscht werden oder nicht vor Gericht gestellt werden kann und das Verfahren aus diesem Grund gemäß §197 abzubrechen ist,
+- 2. seit der Sicherstellung oder Beschlagnahme mindestens zwei Jahre vergangen sind und das Edikt über die bevorstehende Verwertung (§115b) mindestens ein Jahr öffentlich bekannt gemacht war (§115b Abs.2).
+(2) Die Verwertung ist unzulässig, soweit und solange
+- 1. eine Person, die nicht im Verdacht steht, sich an der strafbaren Handlung beteiligt zu haben, ein Recht auf den Vermögenswert (Abs.1) glaubhaft gemacht hat, oder
+- 2. der Vermögenswert (Abs.1) gerichtlich gepfändet ist.
+(3) Über die Verwertung hat das Gericht auf Antrag der Staatsanwaltschaft, gegebenenfalls zugleich mit der Beschlagnahme zu entscheiden.
+
+## § 115b
+<!-- {"label":"§ 115b","id":"NOR40105993","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+§ 115b. (1) Eine Verwertung hat das Gericht durch Edikt anzukündigen, das zu enthalten hat:
+- 1. die Bezeichnung des Drittschuldners,
+- 2. eine Beschreibung oder Bezeichnung des Vermögenswerts (§ 115a Abs. 1) nach Art, Umfang und Höhe,
+- 3. die Mitteilung, dass der Vermögenswert (§ 115a Abs. 1) nach Ablauf eines Jahres verwertet werde, sofern nicht bis dahin die Aufhebung der Sicherstellung oder Beschlagnahme beantragt werde.
+(2) Das Edikt ist durch Aufnahme in die Ediktsdatei (§ 89j GOG) öffentlich bekannt zu machen. Eine schriftliche Ausfertigung ist der Staatsanwaltschaft, gegebenenfalls dem von der Anordnung Betroffenen sowie dem Drittschuldner zuzustellen, der zu verpflichten ist, alle Tatsachen, die einer Verwertung entgegenstehen könnten, dem Gericht unverzüglich mitzuteilen. Dabei entstehende angemessene und ortsübliche Kosten sind zu ersetzen (§ 111 Abs. 3).
+
+## § 115c
+<!-- {"label":"§ 115c","id":"NOR40105994","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+§ 115c. (1) Ein Beschluss auf Verwertung ist durch Aufnahme in die Ediktsdatei (§ 89j GOG) öffentlich bekannt zu machen. Die Zustellung gilt dadurch als bewirkt. Dieses Edikt hat zumindest dreißig Jahre lang in der Ediktsdatei abfragbar zu bleiben.
+(2) Eine rechtzeitig eingebrachte Beschwerde hat aufschiebende Wirkung.
+
+## § 115d
+<!-- {"label":"§ 115d","id":"NOR40105995","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+
+§115d. (1) Ein rechtskräftiger Beschluss auf Verwertung ist in sinngemäßer Anwendung des §408 zu vollstrecken. In der Aufforderung nach §408 Abs.1 ist dem betroffenen Schuldner aufzutragen, dem Gericht alle den Vermögenswert (§115a Abs.1) betreffenden Unterlagen vorzulegen.
+(2) Kann nach Rechtskraft des Beschlusses auf Verwertung über die Abschöpfung der Bereicherung oder den Verfall entschieden werden, so ist nach den §§443 bis 446 vorzugehen. Im Übrigen gilt §444 Abs.2 sinngemäß.
+(3) Ein Ersatz für zu Gunsten des Bundes verwertete Vermögenswerte (§115a Abs.1) ist nur in Geld zu leisten. Der Bund ist dabei wie ein redlicher Besitzer zu behandeln (§330 ABGB).
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR40050575","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1608,7 +1643,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (2) Eine Verpflichtung zur Verschwiegenheit nach Abs. 1 Z 2 besteht jedenfalls nicht, soweit der Zeuge im Dienste der Strafrechtspflege Wahrnehmungen zum Gegenstand des Verfahrens gemacht hat oder Anzeigepflicht (§ 78) besteht.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40050615","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 156","id":"NOR40114304","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
 
 **Aussagebefreiung**
 §156. (1) Von der Pflicht zur Aussage sind befreit:
@@ -2714,7 +2749,7 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 § 281a. Der Umstand, dass ein unzuständiges Oberlandesgericht die Rechtswirksamkeit der Anklageschrift festgestellt hat (§ 215), kann mit einer gegen das Urteil gerichteten Nichtigkeitsbeschwerde geltend gemacht werden.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40093272","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 282","id":"NOR40110150","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 § 282. (1) Zugunsten des Angeklagten kann die Nichtigkeitsbeschwerde sowohl von ihm selbst als auch von seinem Ehegatten, seinen Verwandten in auf- und absteigender Linie und seinem gesetzlichen Vertreter und vom Staatsanwalte, gegen seinen Willen aber nur im Falle der Minderjährigkeit von den Eltern und vom gesetzlichen Vertreter ergriffen werden. Soweit es sich um die Beurteilung der geltend gemachten Nichtigkeitsgründe handelt, ist die zugunsten des Angeklagten von anderen ergriffene Nichtigkeitsbeschwerde als von ihm selbst eingelegt anzusehen.
 (2) Zum Nachteile des Angeklagten kann die Nichtigkeitsbeschwerde nur vom Staatsanwalt oder vom Privatankläger sowie vom Privatbeteiligten, jedoch von diesem nur im Fall eines Freispruchs und aus dem Grund des § 281 Abs. 1 Z 4 ergriffen werden. Der Privatbeteiligte kann den zuvor angeführten Nichtigkeitsgrund überdies nur insoweit geltend machen, als er wegen des Freispruchs auf den Zivilrechtsweg verwiesen wurde und erkennbar ist, dass die Abweisung eines von ihm in der Hauptverhandlung gestellten Antrags einen auf die Geltendmachung seiner privatrechtlichen Ansprüche nachteiligen Einfluss zu üben vermochte.
@@ -3934,7 +3969,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 3. wegen des Ausspruches über die privatrechtlichen Ansprüche.
 
 ## § 465
-<!-- {"label":"§ 465","id":"NOR40093570","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 465","id":"NOR40110151","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
 
 § 465. (1) Zugunsten des Angeklagten kann die Berufung sowohl von ihm selbst als auch von seinem Ehegatten, seinen Verwandten in auf- und absteigender Linie, seinem gesetzlichen Vertreter und im Falle der Minderjährigkeit des Angeklagten von seinen Eltern und seinem gesetzlichen Vertreter auch gegen seinen Willen ergriffen werden. Die Staatsanwaltschaft kann stets auch gegen den Willen des Angeklagten zu dessen Gunsten die Berufung ergreifen.
 (2) Erben des Angeklagten, die nicht in einem der erwähnten Verhältnisse zum Angeklagten standen, können die Berufung nur wegen der im Urteil allenfalls enthaltenen Entscheidung über privatrechtliche Ansprüche ergreifen oder fortsetzen.

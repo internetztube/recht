@@ -749,10 +749,10 @@ Die Bestimmung der Zustellungsart obliegt dem Gerichte, dessen Urtheile, Beschl�
 Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Personen (Zustellungsorgane) zur Beschwerde Anlass gibt, so hat der Vorsitzende des Senates, der mit der Aufsicht über die Gerichtskanzlei betraute Richter oder der Gerichtsvorsteher, sobald er hievon Kenntnis erlangt, das Geeignete zu veranlassen, um Abhilfe zu gewähren. Der Beschwerdegrund kann mündlich angezeigt werden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40070447","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 93","id":"NOR40106057","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-§. 93.
-(1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen.
+**§. 93.**
+(1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen. Dies umfasst auch Ladungen der Partei zu ihrer Einvernahme.
 (2) In Rechtssachen, die sich auf den Betrieb des Unternehmens einer Person beziehen, kann die Zustellung für den Empfänger an den Prokuristen erfolgen.
 
 ## § 97
@@ -2353,7 +2353,7 @@ Als Zeugen dürfen nicht vernommen werden:
 - 4. eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, in Ansehung dessen, was ihnen im Rahmen der Mediation anvertraut oder sonst bekannt wurde.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR40013450","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 321","id":"NOR40108954","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 §. 321.
 (1) Die Aussage darf von einem Zeugen verweigert werden:
@@ -2718,12 +2718,11 @@ Ist eine Sache zu besichtigen, welche sich nach den Angaben des Beweisführers i
 (3) In dem Protokolle ist zu bemerken, ob die Parteien und welche derselben bei Vornahme des Augenscheines anwesend waren, sowie ob und welche Einwendungen von ihnen bei der Vornahme des Augenscheines oder gegen das Protokoll erhoben wurden.
 
 ## § 371
-<!-- {"label":"§ 371","id":"NOR40030251","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 371","id":"NOR40106065","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
-Siebenter Titel.
-Beweis durch Vernehmung der Parteien.
-§ 371. (1) Der Beweis über streitige, für die Entscheidung erhebliche Tatsachen kann auch durch die Vernehmung der Parteien geführt werden; die Anordnung dieser Beweisführung kann auf Antrag oder von Amts wegen erfolgen.
-(2) Kann einer Partei, die durch einen Rechtsanwalt vertreten ist, eine Ladung zu ihrer Einvernahme an der angegebenen Adresse nicht zugestellt werden, so können alle weiteren Ladungen zu Handen des Vertreters erfolgen.
+**Siebenter Titel.**
+**Beweis durch Vernehmung der Parteien.**
+§ 371. Der Beweis über streitige, für die Entscheidung erhebliche Tatsachen kann auch durch die Vernehmung der Parteien geführt werden; die Anordnung dieser Beweisführung kann auf Antrag oder von Amts wegen erfolgen.
 
 ## § 372
 <!-- {"label":"§ 372","id":"NOR12020508","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3315,7 +3314,7 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses (Endbeschluss) zu erfolgen und sich darauf zu beschränken, eine einstweilige Norm für den thatsächlichen Besitzstand aufzustellen oder provisorisch nach dem Gesetze (§§. 340 bis 343a. b. G. B.) eine Untersagung oder Sicherstellung auszusprechen. Die spätere gerichtliche Geltendmachung des Rechtes zum Besitze und der davon abhängigen Ansprüche wird dadurch nicht gehindert. In der Begründung des Beschlusses ist auch eine gedrängte Darstellung des Sachverhaltes zu geben. Die Frist zur Erfüllung der dem Verurtheilten auferlegten Verbindlichkeit hat der Richter nach den Umständen des einzelnen Falles zu bestimmen. Der § 417 a gilt sinngemäß.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40057887","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 460","id":"NOR40108955","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
 
 **Besondere Bestimmungen für das Verfahren in Ehesachen**
 § 460. In Ehesachen (§ 49 Abs. 2 Z 2a JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2b JN) gelten folgende besondere Bestimmungen:
