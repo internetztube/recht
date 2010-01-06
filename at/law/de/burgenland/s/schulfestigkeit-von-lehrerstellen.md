@@ -60,7 +60,7 @@ language_status: "official"
 | Hauptschule | Rust | 12 Stellen + 1 Stelle (Polyt.Lehrgang) |
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12003821","since":"1990-08-17"} -->
+<!-- {"label":"§ 4","id":"LBG40009871","since":"2010-01-06","amended_by":"LGBl. Nr. 2/2010"} -->
 
 **§ 4**
 **Bezirk Güssing**
@@ -78,7 +78,6 @@ language_status: "official"
 | St. Michael | 1 Stelle |
 | Stegersbach | 2 Stellen |
 | Stinatz | 1 Stelle |
-| Strem | 1 Stelle |
 | Hauptschule | Eberau | 5 Stellen |
 | Güssing | 15 Stellen |
 | Stegersbach | 16 Stellen |
