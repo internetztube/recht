@@ -944,7 +944,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40112813","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40115362","since":"2010-01-14","amended_by":"BGBl. I Nr. 5/2010"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1050,6 +1050,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (101) § 6 Abs. 2 Z 4, § 34 samt Überschrift, § 39a, § 41 Abs. 4, § 42 Abs. 6 und § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. August 2009 in Kraft.
 (102) § 21 Abs. 1 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. September 2009 in Kraft.
 (103) § 27 Abs. 2, 4 und 5 sowie § 82 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. September 2009 in Kraft und gelten für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. August 2009 beginnt. Für Ansprüche auf Altersteilzeitgeld, die auf Grund von Vereinbarungen, deren Laufzeit vor dem 1. September 2009 begonnen hat, vor dem Ablauf des 31. August 2009 geltend gemacht wurden, gilt § 27 mit Ausnahme des Abs. 3 in der bisher anzuwendenden Fassung weiter, hinsichtlich der Zahlungsweise und der Anpassung an Lohnerhöhungen jedoch mit der Maßgabe, dass diese ab 1. Jänner 2010 entsprechend den im § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 vorgesehenen Regelungen zu erfolgen hat.
+(104) § 17 und § 46 Abs. 1 und Abs. 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2010 treten mit 1. Juli 2010 in Kraft.
 (105) § 12 Abs. 3 lit. d und Abs. 6 lit. d, § 20 Abs. 5, § 34 sowie § 36 Abs. 2 und Abs. 3 lit. B in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## Art. 7 § 80
