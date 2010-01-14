@@ -209,14 +209,14 @@ Zum Begriff des Kapitalanteiles zählt bei vertraglicher Einbeziehung auch der a
 (4) Auf Einbringungen sind die §§ 13 bis 22 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40072167","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40115656","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Einbringungsstichtag**
 § 13. (1) Einbringungsstichtag ist der Tag, zu dem das Vermögen mit steuerlicher Wirkung auf die übernehmende Körperschaft übergehen soll. Der Stichtag kann auch auf einen Zeitpunkt vor Unterfertigung des Einbringungsvertrages rückbezogen werden. In jedem Fall ist innerhalb einer Frist von neun Monaten nach Ablauf des Einbringungsstichtages (§ 108 der Bundesabgabenordnung)
-- - die Anmeldung der Einbringung im Wege der Sachgründung bzw. einer Kapitalerhöhung zur Eintragung in das Firmenbuch und
-- - in den übrigen Fällen die Meldung der Einbringung bei dem gemäß § 58 der Bundesabgabenordnung für die übernehmende Körperschaft zuständigen Finanzamt
-vorzunehmen. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem gemäß § 58 der Bundesabgabenordnung für die übernehmende Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Erfolgt die Einbringung in eine im Ausland ansässige übernehmende Körperschaft, für die bis zur Einbringung kein inländisches Finanzamt zuständig ist, tritt an die Stelle der vorgenannten Behörden das für den Einbringenden zuständige Wohnsitz-, Sitz- oder Lagefinanzamt.
-(2) Einbringungsstichtag kann nur ein Tag sein, zu dem das einzubringende Vermögen dem Einbringenden zuzurechnen war. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten für die Frage der Zurechnung auch die Mitunternehmer als Einbringende. Erfolgt eine Einbringung auf einen Stichtag, zu dem das einzubringende Vermögen dem Einbringenden nicht zuzurechnen war, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem gemäß § 58 der Bundesabgabenordnung für die übernehmende Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Die vorstehenden Sätze kommen nicht zur Anwendung, wenn das Vermögen im Erbwege erworben wurde und eine Buchwerteinbringung (§§ 16 und 17) erfolgt.
+- – die Anmeldung der Einbringung im Wege der Sachgründung bzw. einer Kapitalerhöhung zur Eintragung in das Firmenbuch und
+- – in den übrigen Fällen die Meldung der Einbringung bei dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt
+vorzunehmen. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Erfolgt die Einbringung in eine im Ausland ansässige übernehmende Körperschaft, für die bis zur Einbringung kein inländisches Finanzamt zuständig ist, tritt an die Stelle der vorgenannten Behörden das für den Einbringenden zuständige Wohnsitz-, Sitz- oder Lagefinanzamt.
+(2) Einbringungsstichtag kann nur ein Tag sein, zu dem das einzubringende Vermögen dem Einbringenden zuzurechnen war. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten für die Frage der Zurechnung auch die Mitunternehmer als Einbringende. Erfolgt eine Einbringung auf einen Stichtag, zu dem das einzubringende Vermögen dem Einbringenden nicht zuzurechnen war, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Die vorstehenden Sätze kommen nicht zur Anwendung, wenn das Vermögen im Erbwege erworben wurde und eine Buchwerteinbringung (§§ 16 und 17) erfolgt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40072168","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
@@ -370,12 +370,12 @@ Vgl. BGBl. I Nr. 1/2020, kundgemacht am 2.1.2020.)
 (4) Auf Zusammenschlüsse sind die §§ 24 bis 26 anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40087669","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 24","id":"NOR40115657","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Übertragungsvorgang**
 § 24. (1) Für den Übertragenden gilt Folgendes:
 - 1. Hinsichtlich des Zusammenschlußstichtages, der Behandlung des Übertragenden und der zum Zwecke der Darstellung des Vermögens erstellten Zusammenschlußbilanz sind die §§ 13 bis 15 sowie § 16 Abs. 1 und 5 anzuwenden.
-- 2. § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die Sachgründung einer einzutragenden Personengesellschaft und auf den Eintritt neuer Gesellschafter in eingetragene Personengesellschaften bezieht und daß an die Stelle des gemäß § 58 der Bundesabgabenordnung zuständigen Finanzamtes die Meldung bei dem gemäß § 54 der Bundesabgabenordnung zuständigen Finanzamt tritt.
+- 2. § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die Sachgründung einer einzutragenden Personengesellschaft und auf den Eintritt neuer Gesellschafter in eingetragene Personengesellschaften bezieht und die Meldung bei dem für die Feststellung der Einkünfte der Personengesellschaft zuständigen Finanzamt zu erfolgen hat.
 - 3. Soweit im Rahmen des Zusammenschlusses zu einer ausländischen Personengesellschaft das Besteuerungsrecht der Republik Österreich hinsichtlich des Vermögens eingeschränkt wird, ist § 1 Abs. 2 sinngemäß anzuwenden.
 - 4. Für den Fall der Übertragung von ausländischen Betrieben, Teilbetrieben und Anteilen an ausländischen Mitunternehmerschaften in Personengesellschaften ist § 16 Abs. 3 mit der Maßgabe anzuwenden, dass an die Stelle des gemeinen Wertes die höheren Teilwerte einschließlich selbstgeschaffener unkörperlicher Wirtschaftsgüter treten.
 (2) Die Buchwertfortführung ist in Anwendung des § 16 Abs. 1 nur zulässig, wenn für die weitere Gewinnermittlung Vorsorge getroffen wird, daß es bei den am Zusammenschluß beteiligten Steuerpflichtigen durch den Vorgang der Übertragung zu keiner endgültigen Verschiebung der Steuerbelastung kommt. Ist nach dem vorstehenden Satz keine Buchwertfortführung zulässig, ist der Teilwert der Wirtschaftsgüter einschließlich selbstgeschaffener unkörperlicher Wirtschaftsgüter anzusetzen.
@@ -422,11 +422,10 @@ Vgl. BGBl. I Nr. 1/2020, kundgemacht am 2.1.2020.)
 (5) Auf Realteilungen sind die §§ 28 bis 31 anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12055783","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40115658","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Teilungsvorgang**
-§ 28. Hinsichtlich des Teilungsstichtages, der Behandlung der zu teilenden Personengesellschaft und der zum Zweck der Darstellung des Vermögens erstellten Teilungsbilanz sind die §§ 13 bis 15 anzuwenden.
-§ 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die teilungsbedingte Löschung einer eingetragenen Personengesellschaft und das teilungsbedingte Ausscheiden eines Gesellschafters aus einer solchen bezieht und daß an die Stelle des gemäß § 58 der Bundesabgabenordnung zuständigen Finanzamtes die Meldung bei dem gemäß den §§ 54 bis 56 oder 58 der Bundesabgabenordnung zuständigen Finanzamt tritt.
+§ 28. Hinsichtlich des Teilungsstichtages, der Behandlung der zu teilenden Personengesellschaft und der zum Zweck der Darstellung des Vermögens erstellten Teilungsbilanz sind die §§ 13 bis 15 anzuwenden. § 13 Abs. 1 ist mit der Maßgabe anzuwenden, daß sich die Firmenbuchzuständigkeit auf die teilungsbedingte Löschung einer eingetragenen Personengesellschaft und das teilungsbedingte Ausscheiden eines Gesellschafters aus einer solchen bezieht und die Meldung bei dem für die Feststellung der Einkünfte der zu teilenden Personengesellschaft zuständigen Finanzamt zu erfolgen hat.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40087671","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -568,12 +567,12 @@ Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere
 (5) Auf Spaltungen im Sinne des Abs. 1 sind die §§ 38b bis 38f anzuwenden.
 
 ## § 38b
-<!-- {"label":"§ 38b","id":"NOR40087675","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 38b","id":"NOR40115659","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Spaltungsvertrag**
 § 38b. (1) Der Spaltungsvertrag bedarf eines Beschlusses der Anteilsinhaber nach Maßgabe der Mehrheitsverhältnisse für Spaltungsbeschlüsse im Sinne des Bundesgesetzes über die Spaltung von Kapitalgesellschaften. Er hat die Art und Durchführung der geplanten Spaltung genau zu beschreiben. Dabei sind die wesentlichen Umstände anzugeben, die der Bewertung des einzubringenden Vermögens und der auszutauschenden Anteile einschließlich allfälliger Ausgleichszahlungen zugrunde gelegt werden.
 (2) Der Spaltungsvertrag hat vorzusehen, daß die zur Durchführung der Spaltung erforderlichen Tauschvorgänge innerhalb eines Monats nach dem Zeitpunkt durchgeführt werden, ab dem sie gesellschaftsrechtlich zulässig sind.
-(3) Der Spaltungsvertrag ist dem gemäß § 58 der Bundesabgabenordnung für die spaltende Körperschaft zuständigen Finanzamt innerhalb eines Monats vorzulegen.
+(3) Der Spaltungsvertrag ist dem für die Erhebung der Körperschaftsteuer der spaltenden Körperschaft zuständigen Finanzamt innerhalb eines Monats vorzulegen.
 
 ## § 38c
 <!-- {"label":"§ 38c","id":"NOR12055776","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -594,13 +593,13 @@ Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere
 (5) Gehören die erworbenen Anteile nicht zum Betriebsvermögen und ergibt sich die Möglichkeit der Besteuerung der stillen Reserven nicht schon nach den Bestimmungen des Einkommensteuergesetzes 1988, ist § 20 Abs. 5 anzuwenden. Im Falle einer Aufspaltung nach § 38a Abs. 2 tritt dabei an die Stelle des Einbringungsstichtages der in § 19 Abs. 5 des Körperschaftsteuergesetzes 1988 genannte Zeitpunkt.
 
 ## § 38e
-<!-- {"label":"§ 38e","id":"NOR12055778","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 38e","id":"NOR40115660","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Behandlung der Anteilsinhaber bei einer die Beteiligungsverhältnisse nicht wahrenden Spaltung**
 § 38e. (1) Bei einer nicht unter § 38d fallenden Spaltung gilt der spaltungsvertragsmäßige Tausch eines Anteils an der spaltenden Körperschaft gegen Anteile an übernehmenden Körperschaften ohne oder ohne wesentliche Ausgleichszahlung (Abs. 3) nicht als Veräußerung und Anschaffung. Dies gilt auch, wenn die Anteilsinhaber der spaltenden Körperschaft spaltungsvertragsmäßig nur Anteile an den übernehmenden Körperschaften tauschen. Neue Anteile treten für Zwecke der Anwendung der Fristen der §§ 30 und 31 des Einkommensteuergesetzes 1988 an die Stelle der alten Anteile.
 (2) Der Anteilsinhaber hat den Buchwert oder die Anschaffungskosten der bisherigen Anteile unter Beachtung des § 38d Abs. 2 fortzuführen und den nach der Spaltung bestehenden Anteilen zuzuordnen. § 38d Abs. 3 und 4 ist anzuwenden.
 (3) Ausgleichszahlungen von Anteilsinhabern sind nicht wesentlich, wenn sie ein Drittel des gemeinen Wertes der in Anteilen empfangenen Gegenleistung des Zahlungsempfängers nicht übersteigen. Abweichend von Abs. 2 gilt in diesem Fall die Zahlung beim Empfänger als Veräußerungsentgelt und beim Leistenden als Anschaffung.
-(4) Die Durchführung der im Spaltungsvertrag festgelegten Tauschvorgänge ist dem gemäß § 58 der Bundesabgabenordnung für die spaltende Körperschaft zuständigen Finanzamt innerhalb eines Monats anzuzeigen.
+(4) Die Durchführung der im Spaltungsvertrag festgelegten Tauschvorgänge ist dem für die Erhebung der Körperschaftsteuer der spaltenden Körperschaft zuständigen Finanzamt innerhalb eines Monats anzuzeigen.
 
 ## § 38f
 <!-- {"label":"§ 38f","id":"NOR12055779","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -689,7 +688,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40100454","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40115661","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -711,10 +710,10 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
   - b) Als Teilwertabschreibung im Sinne des § 4 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 gilt auch jener Betrag, um den sich die gewinnerhöhende Auflösung stiller Reserven im Sinne des § 3 Abs. 3 Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 vermindert.
   - c) § 7 Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist bereits auf Umwandlungen auf Grund des Bundesgesetzes über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 304/1996, anzuwenden, die vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 797/1996 im Firmenbuch eingetragen worden sind.
   - d) § 9 Abs. 3 und § 27 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf Umwandlungen und Realteilungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
-  - e) In § 10 Z 1 lit. a in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. a und c“ der Verweis „§ 4 Z 1“.
-  - f) In § 21 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. c“ der Verweis „§ 4 Z 1“.
+  - e) In § 10 Z 1 lit. a in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. a und c” der Verweis „§ 4 Z 1”.
+  - f) In § 21 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. c” der Verweis „§ 4 Z 1”.
   - g) Die §§ 32 bis 38 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind bereits auf Spaltungen auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, anzuwenden, die vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 797/1996 im Firmenbuch eingetragen worden sind. § 33 Abs. 6, § 34 Abs. 3 Z 1 und § 36 Abs. 4 Z 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, ist auf Spaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 zugrunde gelegt wird.
-  - h) Die §§ 32 bis 38 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 sind, soweit sie sich auf Spaltungen im Sinne des § 32 Abs. 2 und 3 beziehen, letztmalig auf Spaltungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1997 zugrunde liegt. Die §§ 38a bis 38f in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind auf Steuerspaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 und vor dem 1. Jänner 2010 zugrunde gelegt wird.
+  - h) Die §§ 32 bis 38 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 sind, soweit sie sich auf Spaltungen im Sinne des § 32 Abs. 2 und 3 beziehen, letztmalig auf Spaltungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1997 zugrunde liegt. Die §§ 38a bis 38f in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind auf Steuerspaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 und vor dem 1. Jänner 2012 zugrunde gelegt wird.
   - i) Bei Spaltungen im Sinne des § 32 Abs. 2 und Abs. 3 Z 1 in der Fassung vor dem Bundesgesetz, BGBl. Nr. 797/1996, und im Sinne des § 38a Abs. 2 und Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, bei denen der Spaltungsvertrag nach dem 31. Dezember 1996 abgeschlossen wird, unterbleibt abweichend von § 32 Abs. 2 Z 1 in der Fassung vor dem Bundesgesetz, BGBl. Nr. 797/1996, bzw § 38c in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 die Besteuerung nicht hinsichtlich stiller Reserven, die die spaltende Körperschaft nach § 12 des Einkommensteuergesetzes 1988 in der Fassung vor dem Strukturanpassungsgesetz 1996, BGBl. Nr. 201, innerhalb der letzten fünf Jahre vor dem Spaltungsstichtag beziehungsweise vor dem in § 19 Abs. 5 des Körperschaftsteuergesetzes 1988 genannten Zeitpunkt auf Anteile übertragen hat, die auf Anteilsinhaber der spaltenden Körperschaft übergehen. Der nachzuversteuernde Betrag vermindert sich insoweit, als auf Grund der Anwendung des § 12 des Einkommensteuergesetzes 1988 für die Anteile der Ansatz des niedrigeren Teilwertes zu unterbleiben hatte. Die Nachversteuerung hat in dem mit dem Einbringungsstichtag endenden oder dem der Auflösung vorangegangenen Wirtschaftsjahr zu erfolgen.
   - j) Die Aufzeichnungs- und Evidenzhaltungspflicht gemäß § 43 gilt ab 1. Jänner 1997 und erstreckt sich auch auf alle Buchwerte und Anschaffungskosten von Anteilen, die sich auf Grund einer Umgründung im Sinne dieses Bundesgesetzes ergeben haben oder zu übernehmen waren.
 - 7. § 9 Abs. 6 in der Fassung des Abgabenänderungsgesetzes 2001, BGBl. I Nr. 144/2001, ist auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 31. Dezember 2001 zur Eintragung in das Firmenbuch angemeldet wird.
