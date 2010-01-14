@@ -2230,7 +2230,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40099544","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40115727","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2246,6 +2246,7 @@ ARTIKEL III.
 (1k) § 232 sowie die Überschriften vor den §§ 220, 231 und 246 treten mit 1. Jänner 2008 in Kraft.
 (1l) § 176 Abs. 4 lit. a in der Fassung BGBl. I Nr. 99/2007 tritt mit 1. Jänner 2008 in Kraft.
 (1m) Die §§ 31 Abs. 2, § 49a und § 58 Abs. 1 lit. c jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2008 treten mit 1. August 2008 in Kraft.
+(1n) § 58 Abs. 1 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 tritt mit 1. Juli 2010 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
