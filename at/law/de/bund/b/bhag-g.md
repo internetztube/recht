@@ -110,10 +110,10 @@ language_status: "official"
 (6) Ein ehemaliger Geschäftsführer ist der Buchhaltungsagentur gegenüber für die Dauer von fünf Jahren nach Beendigung seiner Funktion verpflichtet, im Rahmen des Zumutbaren Auskunft über seine Geschäftsführung sowie die Geschäfte und Vermögenswerte der Buchhaltungsagentur zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40051482","since":"2004-05-01"} -->
+<!-- {"label":"§ 9","id":"NOR40115371","since":"2010-01-14","amended_by":"BGBl. I Nr. 7/2010"} -->
 
 **Budget**
-§ 9. (1) Der Geschäftsführer hat jährlich bis Ende März für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen vorzulegen.
+§ 9. (1) Der Geschäftsführer hat jährlich bis Ende Oktober für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen vorzulegen.
 (2) Die Jahresbudgets sind unter Beachtung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotentiale zu erstellen. Sie haben insbesondere die der Buchhaltungsagentur zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und für die Finanzierung zu enthalten.
 (3) Für das erste Geschäftsjahr hat der Bundesminister für Finanzen ein provisorisches Jahresbudget zu erstellen. Dieses gilt bis zur Genehmigung der Budgets gemäß § 8 Abs. 5.
 
@@ -198,7 +198,7 @@ language_status: "official"
 (4) Im Rundlaufverfahren kommt ein Beschluss zustande, wenn alle Aufsichtsratsmitglieder zur Stimmabgabe eingeladen wurden und innerhalb der vom Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter ihre Stimme abgegeben haben. Die Vertretung durch andere Aufsichtsratsmitglieder ist im Rundlaufverfahren nicht zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40054356","since":"2004-05-01","amended_by":"BGBl. I Nr. 93/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40115372","since":"2010-01-14","amended_by":"BGBl. I Nr. 7/2010"} -->
 
 **Aufgaben und Befugnisse des Aufsichtsrates**
 § 17. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Die Mitglieder des Aufsichtsrates sind der Buchhaltungsagentur gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Weisungs- und Aufsichtsbefugnisse des Bundesministers für Finanzen bleiben unberührt.
@@ -210,8 +210,8 @@ language_status: "official"
 - 2. Prüfung der Kalkulation der Entgelte für Leistungen gemäß § 2 Abs. 2 und Empfehlung bezüglich deren Festsetzung durch den Bundesminister für Finanzen;
 - 3. Erstattung von Vorschlägen an den Bundesminister für Finanzen zur Bestellung des Abschlussprüfers des Jahresabschlusses;
 - 4. Prüfung des Jahresabschlusses und des Lageberichtes der Buchhaltungsagentur und Berichterstattung darüber an den Bundesminister für Finanzen;
-- 5. Beschlussfassung über den Vorschlag an den Bundesminister für Finanzen zur Feststellung des Bilanzgewinnes oder -verlustes und zur Entlastung des Geschäftsführers;
-- 6. Vorschlag an den Bundesminister für Finanzen betreffend die Verwendung des Jahresergebnisses;
+- 5. Beschlussfassung über den Vorschlag an den Bundesminister für Finanzen zur Entlastung des Geschäftsführers;
+- 6. Vorschlag an den Bundesminister für Finanzen betreffend die Verwendung des Bilanzgewinnes oder –verlustes;
 - 7. Entgegennahme von Jahres-, Quartals- und Sonderberichten der Buchhaltungsagentur;
 - 8. Genehmigung der Kollektivverträge und von Betriebsvereinbarungen der Buchhaltungsagentur;
 - 9. Genehmigung einer Geschäftsordnung für den Geschäftsführer, in der neben den Erfordernissen gemäß § 8 Abs. 3 insbesondere Betragsgrenzen für Investitionen, die Gewährung von Darlehen, die Aufnahme von Krediten und Abschluss von Dienstverträgen und sonstigen Verträgen festzulegen sind, ab denen die Zustimmung des Aufsichtsrates einzuholen ist;
@@ -221,7 +221,7 @@ language_status: "official"
 - 13. Genehmigung der Gewährung von Erfolgsprämien für den Geschäftsführer und Genehmigung der Gewährung von Erfolgsprämien und Pensionszusagen an leitende Angestellte;
 - 14. Beschlussfassung über die Antragstellung an den Bundesminister für Finanzen auf Genehmigung der Geschäftsordnung des Aufsichtsrates;
 - 15. Vertretung der Buchhaltungsagentur beim Abschluss von Rechtsgeschäften mit dem Geschäftsführer;
-- 16. Vertretung der Buchhaltungsagentur in Rechtstreitigkeiten mit dem Geschäftsführer.
+- 16. Vertretung der Buchhaltungsagentur in Rechtsstreitigkeiten mit dem Geschäftsführer.
 (6) Im Bericht des Aufsichtsrates gemäß Abs. 5 Z 4 an den Bundesminister für Finanzen ist mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Buchhaltungsagentur während des Geschäftsjahres geprüft hat, und ob diese Prüfungen oder die Abschlussprüfung zu wesentlichen Beanstandungen Anlass gegeben haben.
 (7) Die Mitglieder des Aufsichtsrates gemäß § 14 Abs. 1 Z 1 und 2 sind gegenüber dem Bundesminister für Finanzen und gegenüber den sie entsendenden Organen über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
 
@@ -349,10 +349,12 @@ language_status: "official"
 § 30. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40054358","since":"2004-05-01","amended_by":"BGBl. I Nr. 93/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40115374","since":"2010-01-14","amended_by":"BGBl. I Nr. 7/2010"} -->
 
 **In-Kraft-Treten**
-§ 31. Dieses Bundesgesetz tritt mit 1. Mai 2004 in Kraft.
+§ 31. (1) Dieses Bundesgesetz tritt mit 1. Mai 2004 in Kraft.
+(2) Die §§ 9 Abs. 1 sowie 17 Abs. 5 Z 5, Z 6 und Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2010 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 26 Abs. 3 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40051505","since":"2004-05-01"} -->
