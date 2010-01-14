@@ -1050,7 +1050,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40106227","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 55","id":"NOR40115694","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1074,6 +1074,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (12) § 8 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2008 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf den September 2008 anzuwenden.
 (13) § 39j Abs. 6 in der Fassung des BGBl. I Nr. 33/2009 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2009 folgenden Tag in Kraft. § 39j Abs. 6a tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2009 folgenden Tag außer Kraft.
 (14) § 39g in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit dem der Kundma¬chung dieses Bundesgesetzes folgenden Tag in Kraft; gleichzeitig tritt § 39h außer Kraft. § 41 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit 1. Jänner 2010 in Kraft.
+(15) Die §§ 30f Abs. 6, 30h Abs. 2, 31c Abs. 2, 4, 5 und 6, 31d Abs. 4, 31e sowie 43 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 treten mit 1. Juli 2010 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
