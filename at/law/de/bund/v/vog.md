@@ -315,6 +315,14 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (2) Die Einmalzahlung ist mit den Leistungen für November 2008 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
 
+## Art. 2 § 15h
+<!-- {"label":"Art. 2 § 15h","id":"NOR40114184","since":"2010-01-14","amended_by":"BGBl. I Nr. 4/2010"} -->
+
+**Einmalzahlung für das Jahr 2010**
+§ 15h. (1) Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2009 Anspruch auf eine einkommensabhängige Leistung gemäß § 3a haben, gebührt für das Jahr 2010 eine Einmalzahlung in Höhe von 4,2 % der einkommensabhängigen Leistung.
+(2) Die Einmalzahlung ist mit den Leistungen bis Februar 2010 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
+
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40112835","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
 
