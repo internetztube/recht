@@ -149,22 +149,22 @@ language_status: "official"
 (5) Gestattet ein Werknutzungsberechtigter oder der nach § 38 Abs. 1 berechtigte Filmhersteller gegen Entgelt anderen das Vermieten oder Verleihen von Werkstücken, so hat der Urheber gegen den Werknutzungsberechtigten beziehungsweise den Filmhersteller einen unverzichtbaren Anspruch auf einen angemessenen Anteil an diesem Entgelt. Steht der Vergütungsanspruch für das Verleihen von Werkstücken nach dem Gesetz oder auf Grund eines Vertrages einem anderen zu, so hat der Urheber einen unverzichtbaren Anspruch auf einen angemessenen Anteil an der Vergütung.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40074742","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+<!-- {"label":"§ 16b","id":"NOR40115802","since":"2010-01-14","amended_by":"BGBl. I Nr. 2/2010"} -->
 
 **Folgerecht**
-§16b. (1) §16 Abs.3 gilt für die Weiterveräußerung des Originals eines Werkes der bildenden Künste nach der ersten Veräußerung durch den Urheber mit der Maßgabe, dass der Urheber gegen den Veräußerer einen Anspruch auf eine Vergütung in der Höhe des folgenden Anteils am Verkaufspreis ohne Steuern (Folgerechtsvergütung) hat:
-4% von den ersten 50.000 EUR,
-3% von den weiteren 150.000 EUR,
-1% von den weiteren 150.000 EUR,
-0,5% von den weiteren 150.000 EUR,
-0,25% von allen weiteren Beträgen;
+§ 16b. (1) § 16 Abs. 3 gilt für die Weiterveräußerung des Originals eines Werkes der bildenden Künste nach der ersten Veräußerung durch den Urheber mit der Maßgabe, dass der Urheber gegen den Veräußerer einen Anspruch auf eine Vergütung in der Höhe des folgenden Anteils am Verkaufspreis ohne Steuern (Folgerechtsvergütung) hat:
+| 4% | von den ersten | 50.000 EUR, |
+| 3% | von den weiteren | 150.000 EUR, |
+| 1% | von den weiteren | 150.000 EUR, |
+| 0,5% | von den weiteren | 150.000 EUR, |
+| 0,25% | von allen weiteren Beträgen; |
 die Vergütung beträgt insgesamt jedoch höchstens 12.500 EUR.
-(2) Der Anspruch auf Folgerechtsvergütung steht nur zu, wenn der Verkaufspreis mindestens 3.000EUR beträgt und an der Veräußerung ein Vertreter des Kunstmarkts – wie ein Auktionshaus, eine Kunstgalerie oder ein sonstiger Kunsthändler - als Verkäufer, Käufer oder Vermittler beteiligt ist; diese Personen haften als Bürge und Zahler, soweit sie nicht selbst zahlungspflichtig sind. Auf den Anspruch kann im Voraus nicht verzichtet werden. Der Anspruch kann auch durch Verwertungsgesellschaften geltend gemacht werden; im Übrigen ist der Anspruch unveräußerlich. §23 Abs.1 gilt sinngemäß.
-(3) Als Originale im Sinn des Abs.1 gelten Werkstücke,
+(2) Der Anspruch auf Folgerechtsvergütung steht nur zu, wenn der Verkaufspreis mindestens 2.500 EUR beträgt und an der Veräußerung ein Vertreter des Kunstmarkts – wie ein Auktionshaus, eine Kunstgalerie oder ein sonstiger Kunsthändler als Verkäufer, Käufer oder Vermittler beteiligt ist; diese Personen haften als Bürge und Zahler, soweit sie nicht selbst zahlungspflichtig sind. Auf den Anspruch kann im Voraus nicht verzichtet werden. Der Anspruch kann auch durch Verwertungsgesellschaften geltend gemacht werden; im Übrigen ist der Anspruch unveräußerlich. § 23 Abs. 1 gilt sinngemäß.
+(3) Als Originale im Sinn des Abs. 1 gelten Werkstücke,
 - 1. die vom Urheber selbst geschaffen worden sind,
 - 2. die vom Urheber selbst oder unter seiner Leitung in begrenzter Auflage hergestellt und in der Regel nummeriert sowie vom Urheber signiert oder auf andere geeignete Weise autorisiert worden sind,
 - 3. die sonst als Originale angesehen werden.
-(4) Ein Anspruch auf Folgerechtsvergütung steht nicht zu, wenn der Verkäufer das Werk vor weniger als drei Jahren vom Urheber erworben hat und der Verkaufspreis 10.000EUR nicht übersteigt.
+(4) Ein Anspruch auf Folgerechtsvergütung steht nicht zu, wenn der Verkäufer das Werk vor weniger als drei Jahren vom Urheber erworben hat und der Verkaufspreis 10.000 EUR nicht übersteigt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
