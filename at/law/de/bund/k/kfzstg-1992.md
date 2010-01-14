@@ -142,11 +142,11 @@ Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 j
 (5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt, wenn ein Zollamt nicht vorhanden ist, innerhalb von 24 Stunden nach Grenzübertritt einem anderen Zollamt bekanntzugeben. Das Zollamt hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollbehörde oder der Abgabenbehörde sowie dem Austrittszollamt auf Verlangen zur Überprüfung auszuhändigen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12053091","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
+<!-- {"label":"§ 7","id":"NOR40115682","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Zuständigkeit zur Erhebung**
-§7. (1) Für in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge ist für die Erhebung der Steuer nach diesem Bundesgesetz das Finanzamt örtlich zuständig, dem die Erhebung der Umsatzsteuer des Steuerschuldners obliegt. Fehlt ein derartiges Finanzamt, so hat das Wohnsitzfinanzamt beziehungsweise das Finanzamt, in dessen Bereich der Steuerschuldner seinen Sitz hat, in den Fällen des §55 Abs.4 BAO das für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständige Finanzamt die Steuer zu erheben.
-(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§1 Z3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt.
+§ 7. (1) Für in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge ist für die Erhebung der Steuer nach diesem Bundesgesetz das Wohnsitz- oder Betriebsfinanzamt des Steuerschuldners örtlich zuständig.
+(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§ 1 Z 3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt.
 (3) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen ist das Zollamt zuständig, das als erstes befaßt wird oder als erstes einschreitet.
 
 ## § 8
