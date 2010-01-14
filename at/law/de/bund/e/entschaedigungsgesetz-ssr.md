@@ -291,24 +291,24 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 (5) Ist ein Entschädigungswerber gestorben, nachdem er eine Anmeldung gemäß § 36 eingebracht hat, so gilt diese auch für Rechtsnachfolger.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12008407","since":"1975-09-09"} -->
+<!-- {"label":"§ 38","id":"NOR40115794","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§38. Die Anmeldungen sind nach dem Zeitpunkt ihres Einlangens bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland von dieser zu reihen; dabei sind Anmeldungen von Personen des Geburtsjahrganges 1910 und älter getrennt von den anderen Anmeldungen zu reihen und zeitlich bevorzugt zu behandeln.
+§ 38. Die Anmeldungen sind nach dem Zeitpunkt ihres Einlangens bei dem zuständigen Finanzamt von diesem zu reihen; dabei sind Anmeldungen von Personen des Geburtsjahrganges 1910 und älter getrennt von den anderen Anmeldungen zu reihen und zeitlich bevorzugt zu behandeln.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12008408","since":"1975-09-09"} -->
+<!-- {"label":"§ 39","id":"NOR40115795","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§39. (1) Die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland hat die Anmeldung zu prüfen und dem Entschädigungswerber, falls sie dessen Anspruch für begründet ansieht, einen Entschädigungsbetrag anzubieten.
+§ 39. (1) Das zuständige Finanzamt hat die Anmeldung zu prüfen und dem Entschädigungswerber, falls sie dessen Anspruch für begründet ansieht, einen Entschädigungsbetrag anzubieten.
 (2) Nimmt der Entschädigungswerber den ihm angebotenen Betrag als Abgeltung seiner ihm nach diesem Bundesgesetz zustehenden Ansprüche innerhalb einer Frist von drei Monaten nach Zustellung des Anbots schriftlich an, so ist durch die erfolgte Einigung der Anspruch auf Entschädigung vergleichsweise bereinigt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12008409","since":"1975-09-09"} -->
+<!-- {"label":"§ 40","id":"NOR40115796","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§40. (1) Wird von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland
-- 1. ein Entschädigungsbetrag angeboten und kommt innerhalb von drei Monaten nach Zustellung des Anbots keine schriftliche Einigung zustande, so ist die Finanzlandesdirektion nicht mehr an ihr Anbot gebunden und der Entschädigungswerber kann innerhalb einer weiteren Frist von drei Monaten seinen Anspruch bei der Bundesentschädigungskommission geltend machen;
+§ 40. (1) Wird von dem zuständigen Finanzamt
+- 1. ein Entschädigungsbetrag angeboten und kommt innerhalb von drei Monaten nach Zustellung des Anbots keine schriftliche Einigung zustande, so ist das Finanzamt nicht mehr an sein Anbot gebunden und der Entschädigungswerber kann innerhalb einer weiteren Frist von drei Monaten seinen Anspruch bei der Bundesentschädigungskommission geltend machen;
 - 2. die Zahlung einer Entschädigung ausdrücklich abgelehnt, so kann der Entschädigungswerber innerhalb einer Frist von drei Monaten nach Empfang der ablehnenden Erklärung seinen Anspruch bei der Bundesentschädigungskommission geltend machen;
 - 3. innerhalb eines Jahres nach Ablauf der Anmeldefrist weder ein Entschädigungsbetrag angeboten noch die Zahlung eines solchen ausdrücklich abgelehnt, so kann der Entschädigungswerber innerhalb einer weiteren Frist von drei Monaten seinen Anspruch bei der Bundesentschädigungskommission geltend machen.
-(2) Ansprüche, die nicht innerhalb der im Abs.1 Z1 und 2 genannten Fristen von drei Monaten bei der Bundesentschädigungskommission geltend gemacht werden, sind erloschen.
+(2) Ansprüche, die nicht innerhalb der im Abs. 1 Z 1 und 2 genannten Fristen von drei Monaten bei der Bundesentschädigungskommission geltend gemacht werden, sind erloschen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12008410","since":"1975-09-09"} -->
@@ -316,10 +316,10 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 § 41. Die Bundesentschädigungskommission kann zur Ergänzung des Sachverhalts der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland auftragen, Ermittlungen durchzuführen und zu den angemeldeten Ansprüchen Stellung zu nehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12008411","since":"1975-09-09"} -->
+<!-- {"label":"§ 42","id":"NOR40115797","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§42. (1) Der einem Entschädigungswerber von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland angebotene oder von der Bundesentschädigungskommission zuerkannte Entschädigungsbetrag ist auf volle 10 Schilling aufzurunden.
-(2) Die Leistungsfrist für Zahlungen beträgt vier Wochen. Sie beginnt mit dem Tag der Zustellung des Vergleichs (§39) oder der Entscheidung der Bundesentschädigungskommission (§35) an die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland.
+§ 42. (1) Der einem Entschädigungswerber von dem zuständigen Finanzamt angebotene oder von der Bundesentschädigungskommission zuerkannte Entschädigungsbetrag ist auf volle 10 Schilling aufzurunden.
+(2) Die Leistungsfrist für Zahlungen beträgt vier Wochen. Sie beginnt mit dem Tag der Zustellung des Vergleichs (§ 39) oder der Entscheidung der Bundesentschädigungskommission (§ 35) an das zuständige Finanzamt.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12016399","since":"1997-11-07","amended_by":"BGBl. I Nr. 125/1997"} -->
