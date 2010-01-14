@@ -73,15 +73,16 @@ language_status: "official"
 § 8. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40018869","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40115681","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Inkrafttreten**
 §9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1.April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr.57/1948, bewirkten Änderungen sind am 1.April 1948 wirksam geworden.
 (2) §6 in der Fassung des Bundesgesetzes BGBl. Nr.13/1993 ist ab dem 1.Jänner 1993 anzuwenden.
-(3) Die §§1 Abs.4 und 5 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+(3) Die §§1 Abs.4 und 5 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
 (4) §5 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.254/1993 tritt mit 1.Mai 1993 in Kraft.
 (5) §6 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.797/1996 tritt am 1.Jänner 1997 in Kraft.
 (6) §3 Abs.1 und §6 Abs.1 erster Satz in der Fassung vor dem Bundesgesetz BGBl.I Nr.130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1.Jänner 1998 vereinnahmt werden.
 (7) §5 Abs.4 in der Fassung vor dem Bundesgesetz BGBl.I Nr.59/2001 ist bis 31.Dezember 2001 anzuwenden.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(8) §6 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.9/2010 tritt mit 1.Juli 2010 in Kraft.
+______________________________________
+1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
