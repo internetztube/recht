@@ -3222,7 +3222,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40115589","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 100","id":"NOR40115593","since":"2010-01-14","amended_by":"BGBl. I Nr. 6/2010"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 §100. (1) Es treten in Kraft:
@@ -3424,6 +3424,7 @@ mit 30.September 2001,
 - 2. §3 Abs.1 Z1 lit.b, §11 Abs.1, §14 Abs.1, §22 Abs.1 und 2, §26 Abs. 2 Z1 lit.b sublit.cc, §26 Abs.2 Z8, §26 Abs.2a, §26 Abs.2e, §26 Abs.11, §27h, §41 Abs.1, §44, §44a, §44b, §44c Abs.1, §49q Abs.1 und1a, §49v Abs.1, §54, §54e Abs.1, §56, §56e Abs.1, §61 Abs.1, §71 Abs.1 und 2, §72 Abs.1 und2, §73 Abs.2, §74 Abs.2, §95 Abs.1 und1a und der Entfall des §26 Abs.2 Z9 mit 1.Jänner 2010,
 - 3. §39 Abs.3 mit 1.September 2010.
 (54) §73 Abs.3a und 3b in der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 tritt mit 1.Jänner 2010 in Kraft und mit Ablauf des 31.Dezember 2011 außer Kraft. Erklärungen für das Kalenderjahr 2010 können abweichend von §73 Abs.3a bis zum 31.März 2010 abgegeben werden.
+(55) §2e Abs.1 und §79a in der Fassung des Bundesgesetzes BGBl.I Nr.6/2010 treten mit 1.Jänner 2013 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
