@@ -13,12 +13,12 @@ language_status: "official"
 # Bundesabgabenordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40104621","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40115705","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich des Gesetzes**
-§1. (1) Die Bestimmungen dieses Bundesgesetzes gelten in Angelegenheiten der öffentlichen Abgaben (mit Ausnahme der Verwaltungsabgaben des Bundes, der Länder und der Gemeinden) sowie der auf Grund unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu erhebenden öffentlichen Abgaben, in Angelegenheiten der Eingangs- und Ausgangsabgaben jedoch nur insoweit, als in den zollrechtlichen Vorschriften nicht anderes bestimmt ist, soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes, der Länder oder der Gemeinden zu erheben sind.
+§ 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten in Angelegenheiten der öffentlichen Abgaben (mit Ausnahme der Verwaltungsabgaben des Bundes, der Länder und der Gemeinden) sowie der auf Grund unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu erhebenden öffentlichen Abgaben, in Angelegenheiten der Eingangs- und Ausgangsabgaben jedoch nur insoweit, als in den zollrechtlichen Vorschriften nicht anderes bestimmt ist, soweit diese Abgaben durch Abgabenbehörden des Bundes, der Länder oder der Gemeinden zu erheben sind.
 (2) Die Bestimmungen dieses Bundesgesetzes gelten überdies in Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes zu erheben sind.
 
 ## § 2
@@ -32,9 +32,10 @@ language_status: "official"
 - c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40104623","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40115706","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im §1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im §2 lit.a angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art. (2) Zu den Nebenansprüchen gehören insbesondere
+§3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im §1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im §2 lit.a und c angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art.
+(2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
 - b) der Verspätungszuschlag und die Anspruchszinsen,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs- und Ordnungs- und Mutwillensstrafen sowie die Kosten der Ersatzvornahme,
@@ -422,10 +423,9 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (2) Unter Erhebung im Sinn dieses Bundesgesetzes sind alle der Durchführung der Abgabenvorschriften dienenden abgabenbehördlichen Maßnahmen zu verstehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12043823","since":"1962-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40115707","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§50. (1) Die Abgabenbehörden haben ihre sachliche und örtliche Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, zu deren Behandlung sie nicht zuständig sind, so haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu weisen.
-(2) Sondervorschriften des Gebühren- und Verkehrsteuerrechtes über die Entgegennahme von Anzeigen durch Abgabenbehörden, die nicht zur Erhebung der Abgabe zuständig sind, und über die Weiterleitung der Anzeigen an die zuständigen Behörden bleiben unberührt.
+§ 50. Die Abgabenbehörden haben ihre sachliche und örtliche Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, zu deren Behandlung sie nicht zuständig sind, so haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu weisen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12043824","since":"1962-01-01"} -->
@@ -434,10 +434,10 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (2) Bei Gefahr im Verzug hat jede Abgabenbehörde in ihrem Amtsbereich die notwendigen Amtshandlungen unter gleichzeitiger Verständigung der anderen Behörde vorzunehmen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40031994","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40115708","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-**2. Sachliche Zuständigkeit und Amtsbereich.**
-§52. Unbeschadet anderer gesetzlicher Anordnungen sind für die sachliche Zuständigkeit und für den Amtsbereich der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes, BGBl. Nr.18/1975, und des Bundesgesetzes über den unabhängigen Finanzsenat (UFSG) maßgeblich.
+**2. Zuständigkeit der Abgabenbehörden des Bundes**
+§ 52. Soweit nicht anderes bestimmt wird, sind für die Zuständigkeit der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010 und des Bundesgesetzes über den unabhängigen Finanzsenat – UFSG maßgeblich.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40047390","since":"2003-12-20"} -->
@@ -549,13 +549,13 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 §68. Für die Erhebung der Verbrauchsteuern, soweit diese nicht anläßlich der Einfuhr zu erheben sind, ist, wenn nicht anderes bestimmt wird, das Zollamt örtlich zuständig, in dessen Bereich der Tatbestand verwirklicht wird, an den die Abgabepflicht geknüpft ist. Kann nicht festgestellt werden, wo dieser verwirklicht wurde, so ist jenes Zollamt örtlich zuständig, das zuerst vom abgabepflichtigen Tatbestand Kenntnis erlangt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12043843","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 70","id":"NOR40115709","since":"2010-01-14"} -->
 
-§70. Soweit über die örtliche Zuständigkeit der Abgabenbehörden nicht anderes bestimmt wird, richtet sich diese
+**3. Subsidiarzuständigkeit**
+§ 70. Soweit über die örtliche Zuständigkeit der Abgabenbehörden nicht anderes bestimmt wird, richtet sich diese
 - 1. in Sachen, die sich auf ein unbewegliches Gut beziehen: nach der Lage des Gutes;
 - 2. in Sachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen: nach dem Ort, von dem aus das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, worden ist oder werden soll;
 - 3. in sonstigen Sachen: zunächst nach dem Wohnsitz (Sitz) des Abgabepflichtigen, dann nach seinem Aufenthalt, schließlich nach seinem letzten Wohnsitz (Sitz) im Inland, wenn aber keiner dieser Zuständigkeitsgründe in Betracht kommen kann oder Gefahr im Verzug ist, nach dem Anlaß zum Einschreiten.
-Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sinngemäß anzuwenden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40043928","since":"2003-08-21"} -->
@@ -589,11 +589,11 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 §75. Der Übergang der örtlichen Zuständigkeit auf eine andere Abgabenbehörde erster Instanz berührt nicht die Zuständigkeit der bisher zuständig gewesenen Abgabenbehörde erster Instanz im Berufungsverfahren betreffend von ihr erlassene Bescheide.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40062314","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 76","id":"NOR40115710","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **4. Befangenheit von Organen der Abgabenbehörden.**
 §76. (1) Organe der Abgabenbehörden haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
-- a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§25), ihres Mündels oder Pflegebefohlenen handelt;
+- a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§25), ihrer mit der Obsorge betrauter Person, ihres Sachwalters oder einer ihrer Pflegebefohlenen handelt;
 - b) wenn sie als Vertreter einer Partei (§78) noch bestellt sind oder bestellt waren;
 - c) wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen;
 - d) im Rechtsmittelverfahren vor der Abgabenbehörde zweiter Instanz überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§276 Abs.1 und 5) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn eine der in lit.a genannten Personen dem Rechtsmittelverfahren beigetreten ist.
@@ -658,10 +658,10 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 (5) Die Bestellung eines Bevollmächtigten schließt nicht aus, daß sich die Abgabenbehörde unmittelbar an den Vollmachtgeber selbst wendet oder daß der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12043857","since":"1962-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40115711","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§84. (1) Die Abgabenbehörde hat solche Personen als Bevollmächtigte abzulehnen, die die Vertretung anderer geschäftsmäßig, wenn auch unentgeltlich betreiben, ohne hiezu befugt zu sein. Gleichzeitig ist der Vollmachtgeber von der Ablehnung in Kenntnis zu setzen.
-(2) Das von einer abgelehnten Person in Sachen des Vollmachtgebers nach der Ablehnung schriftlich oder mündlich Vorgebrachte ist ohne abgabenrechtliche Wirkung.
+§ 84. (1) Die Abgabenbehörde hat solche Personen (Personengesellschaften) als Bevollmächtigte abzulehnen, die die Vertretung anderer geschäftsmäßig, wenn auch unentgeltlich betreiben, ohne hiezu befugt zu sein. Gleichzeitig ist der Vollmachtgeber von der Ablehnung in Kenntnis zu setzen.
+(2) Das von einer abgelehnten Person (Personengesellschaft) in Sachen des Vollmachtgebers nach der Ablehnung schriftlich oder mündlich Vorgebrachte ist ohne abgabenrechtliche Wirkung.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40104644","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -939,12 +939,12 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Der Offenlegung dienen insbesondere die Abgabenerklärungen, Anmeldungen, Anzeigen, Abrechnungen und sonstige Anbringen des Abgabepflichtigen, welche die Grundlage für abgabenrechtliche Feststellungen, für die Festsetzung der Abgaben, für die Freistellung von diesen oder für Begünstigungen bilden oder die Berechnungsgrundlagen der nach einer Selbstberechnung des Abgabepflichtigen zu entrichtenden Abgaben bekanntgeben.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40104653","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 120","id":"NOR40115712","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **2. Anzeigepflicht.**
-§120. (1) Die Abgabepflichtigen haben ihrem zuständigen Finanzamt (§§55, 56 oder 58) alle Umstände anzuzeigen, die hinsichtlich einer Abgabe vom Einkommen, Vermögen, Ertrag oder Umsatz die persönliche Abgabepflicht begründen ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer Abgabe vom Einkommen, Vermögen oder Ertrag anzuzeigen.
-(2) Wer einen land- und forstwirtschaftlichen Betrieb, einen gewerblichen Betrieb (eine Betriebsstätte) oder eine sonstige selbständige Erwerbstätigkeit begründet oder aufgibt, hat dies dem für die Erhebung der Abgaben vom Umsatz zuständigen Finanzamt anzuzeigen.
-(3) Weiters ist die Beseitigung einer im vorläufigen Bescheid genannten Ungewissheit (§200 Abs.1) und ein Eintritt eines im Bescheid angeführten, in Betracht kommenden rückwirkenden Ereignisses (§295a) der für die Erhebung der betreffenden Abgabe zuständigen Abgabenbehörde erster Instanz anzuzeigen.
+§ 120. (1) Die Abgabepflichtigen haben dem Finanzamt alle Umstände anzuzeigen, die hinsichtlich der Einkommensteuer, der Körperschaftsteuer, der Umsatzsteuer oder Abgaben vom Vermögen die persönliche Abgabepflicht begründen, ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer solchen Abgabe anzuzeigen.
+(2) Wer einen land- und forstwirtschaftlichen Betrieb, einen gewerblichen Betrieb (eine Betriebsstätte) oder eine sonstige selbständige Erwerbstätigkeit begründet oder aufgibt, hat dies dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt anzuzeigen.
+(3) Weiters ist die Beseitigung einer im vorläufigen Bescheid genannten Ungewissheit (§ 200 Abs. 1) und ein Eintritt eines im Bescheid angeführten, in Betracht kommenden rückwirkenden Ereignisses (§ 295a) der für die Erhebung der betreffenden Abgabe zuständigen Abgabenbehörde erster Instanz anzuzeigen.
 
 ## § 120a
 <!-- {"label":"§ 120a","id":"NOR40104654","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -958,29 +958,28 @@ Die Abgabepflichtigen haben der Abgabenbehörde alle Umstände anzuzeigen, die i
 § 121. Die Anzeigen gemäß den §§ 120 und 120a sind binnen einem Monat, gerechnet vom Eintritt des anmeldungspflichtigen Ereignisses, zu erstatten.
 
 ## § 121a
-<!-- {"label":"§ 121a","id":"NOR40099519","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 121a","id":"NOR40115713","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§121a. (1) Schenkungen unter Lebenden (§3 Erbschafts- und Schenkungssteuergesetz1955) sowie Zweckzuwendungen unter Lebenden (§4 Z2 Erbschafts- und Schenkungssteuergesetz1955) sind nach Maßgabe der folgenden Bestimmungen dem Finanzamt (Abs.7) anzuzeigen,
+§ 121a. (1) Schenkungen unter Lebenden (§ 3 Erbschafts- und Schenkungssteuergesetz 1955) sowie Zweckzuwendungen unter Lebenden (§ 4 Z 2 Erbschafts- und Schenkungssteuergesetz 1955) sind nach Maßgabe der folgenden Bestimmungen dem Finanzamt (Abs. 7) anzuzeigen,
 - 1. wenn
-- a) Bargeld, Kapitalforderungen, Anteile an Kapitalgesellschaften und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, Beteiligungen als stiller Gesellschafter, oder
-- b) Betriebe (Teilbetriebe), die der Erzielung von Einkünften gemäß §2 Abs.3 Z1 bis 3 EStG1988 dienen, oder
-- c) bewegliches körperliches Vermögen und immaterielle Vermögensgegenstände
-  - erworben wurden und
+  - a) Bargeld, Kapitalforderungen, Anteile an Kapitalgesellschaften und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, Beteiligungen als stiller Gesellschafter, oder
+  - b) Betriebe (Teilbetriebe), die der Erzielung von Einkünften gemäß § 2 Abs. 3 Z 1 bis 3 EStG 1988 dienen, oder
+  - c) bewegliches körperliches Vermögen und immaterielle Vermögensgegenstände erworben wurden und
 - 2. der Erwerber, Geschenkgeber, Zuwendende bei freigebiger Zuwendung, Beschwerte bei Zweckzuwendung im Zeitpunkt des Erwerbes einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sitz oder die Geschäftsleitung im Inland hatte.
 (2) Von der Anzeigepflicht befreit sind:
-- a) Erwerbe im Sinn des Abs.1 Z1 zwischen Angehörigen (§25), wenn der gemeine Wert (§10 Bewertungsgesetz1955) 50000Euro nicht übersteigt. Innerhalb von einem Jahr von derselben Person anfallende Erwerbe sind nur dann von der Anzeigepflicht ausgenommen, wenn die Summe der gemeinen Werte dieser Erwerbe den Betrag von 50000Euro nicht übersteigt.
-- b) Erwerbe im Sinn des Abs.1 Z1 zwischen anderen Personen, wenn der gemeine Wert (§10 Bewertungsgesetz1955) 15000Euro nicht übersteigt. Innerhalb von fünf Jahren von derselben Person anfallende Erwerbe sind nur dann von der Anzeigepflicht ausgenommen, wenn die Summe der gemeinen Werte dieser Erwerbe den Betrag von 15000Euro nicht übersteigt.
-- c) Erwerbe im Sinn des §15 Abs.1 Z1 lit.c, Z2 sinngemäß, 6, 12, 14, 14a, 15, 20 und 21 Erbschafts- und Schenkungssteuergesetz1955.
+- a) Erwerbe im Sinn des Abs. 1 Z 1 zwischen Angehörigen (§ 25), wenn der gemeine Wert (§ 10 Bewertungsgesetz 1955) 50 000 Euro nicht übersteigt. Innerhalb von einem Jahr von derselben Person anfallende Erwerbe sind nur dann von der Anzeigepflicht ausgenommen, wenn die Summe der gemeinen Werte dieser Erwerbe den Betrag von 50 000 Euro nicht übersteigt.
+- b) Erwerbe im Sinn des Abs. 1 Z 1 zwischen anderen Personen, wenn der gemeine Wert (§ 10 Bewertungsgesetz 1955) 15 000 Euro nicht übersteigt. Innerhalb von fünf Jahren von derselben Person anfallende Erwerbe sind nur dann von der Anzeigepflicht ausgenommen, wenn die Summe der gemeinen Werte dieser Erwerbe den Betrag von 15 000 Euro nicht übersteigt.
+- c) Erwerbe im Sinn des § 15 Abs. 1 Z 1 lit. c, Z 2 sinngemäß, 6, 12, 14, 14a, 15, 20 und 21 Erbschafts- und Schenkungssteuergesetz 1955.
 - d) unter das Stiftungseingangssteuergesetz fallende Zuwendungen.
-- e) übliche Gelegenheitsgeschenke, soweit der gemeine Wert 1000Euro nicht übersteigt, und Hausrat einschließlich Wäsche und Kleidungsstücke.
-Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit.a oder b überschritten, so sind in der Anzeige alle von der Zusammenrechnung erfassten Erwerbe anzuführen.
+- e) übliche Gelegenheitsgeschenke, soweit der gemeine Wert 1 000 Euro nicht übersteigt, und Hausrat einschließlich Wäsche und Kleidungsstücke.
+Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b überschritten, so sind in der Anzeige alle von der Zusammenrechnung erfassten Erwerbe anzuführen.
 (3) Zur Anzeige verpflichtet sind zur ungeteilten Hand der Erwerber, Geschenkgeber, Zuwendende bei freigebiger Zuwendung, Beschwerte bei Zweckzuwendung sowie Rechtsanwälte und Notare, die beim Erwerb oder bei der Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben oder die zur Erstattung der Anzeige beauftragt sind.
-(4) Die Anzeige hat binnen dreier Monate ab Erwerb zu erfolgen. Wird die Anzeigepflicht durch Zusammenrechnung mehrerer Erwerbe ausgelöst, ist der Erwerb für die Anzeigefrist maßgeblich, mit dem die Betragsgrenze der lit.a oder b erstmals überschritten wird.
+(4) Die Anzeige hat binnen dreier Monate ab Erwerb zu erfolgen. Wird die Anzeigepflicht durch Zusammenrechnung mehrerer Erwerbe ausgelöst, ist der Erwerb für die Anzeigefrist maßgeblich, mit dem die Betragsgrenze der lit. a oder b erstmals überschritten wird.
 (5) Anzeigen sind auf elektronischem Weg zu übermitteln, es sei denn, dass die elektronische Übermittlung nicht zumutbar ist.
 (6) Der Bundesminister für Finanzen kann durch Verordnung Form und Inhalt der Anzeige sowie deren elektronische Übermittlung näher regeln.
-(7) Die Anzeige ist an ein Finanzamt mit allgemeinem Aufgabenkreis gemäß §3 Abs.1 Abgabenverwaltungsorganisationsgesetz zu übermitteln.
-(8) Wird im Zuge von Abgabeverfahren eine Schenkung behauptet, die entgegen Abs.1 bis 7 nicht angezeigt wurde, so trägt der Abgabepflichtige die Beweislast für das Vorliegen der Schenkung.
-(9) Verweise auf das Erbschafts- und Schenkungssteuergesetz1955 beziehen sich auf die Fassung dieses Bundesgesetzes vor dem Bundesgesetz BGBl.I Nr.85/2008.
+(7) Die Anzeige ist an ein Finanzamt mit allgemeinem Aufgabenkreis zu übermitteln.
+(8) Wird im Zuge von Abgabeverfahren eine Schenkung behauptet, die entgegen Abs. 1 bis 7 nicht angezeigt wurde, so trägt der Abgabepflichtige die Beweislast für das Vorliegen der Schenkung.
+(9) Verweise auf das Erbschafts- und Schenkungssteuergesetz 1955 beziehen sich auf die Fassung dieses Bundesgesetzes vor dem Bundesgesetz BGBl. I Nr. 85/2008.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12054060","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
@@ -1000,7 +999,7 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit.a oder b �
 § 124. Wer nach dem Unternehmensgesetzbuch oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40078653","since":"2006-06-27","amended_by":"BGBl. I Nr. 100/2006"} -->
+<!-- {"label":"§ 125","id":"NOR40115714","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 § 125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer für einen land- und forstwirtschaftlichen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§ 31),
 - a) dessen Umsatz in zwei aufeinander folgenden Kalenderjahren jeweils 400 000 Euro überstiegen hat, oder
@@ -1010,7 +1009,7 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 (3) Wird die Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres überschritten, so tritt die Verpflichtung nach Abs. 1, sofern sie nicht gemäß Abs. 4 aufgehoben wird, mit Beginn des darauf zweitfolgenden Kalenderjahres ein, wobei für die Wertermittlung im Sinn des Abs. 1 nur solche Bescheide maßgeblich sind, die vor dem genannten 1. Jänner ergangen sind. Dies gilt entsprechend bei Nichtüberschreiten der Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres für das Erlöschen der Verpflichtung nach Abs. 1 mit der Maßgabe, daß die Verpflichtung bereits mit Beginn dieses Kalenderjahres erlischt.
 (4) Macht der Unternehmer glaubhaft, daß die Grenzen des Abs. 1 lit. a oder lit. b nur vorübergehend und auf Grund besonderer Umstände überschritten worden sind, so hat das Finanzamt auf Antrag eine nach Abs. 2 oder 3 eingetretene Verpflichtung aufzuheben.
 (5) Bei einem land- und forstwirtschaftlichen Betrieb braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Dies gilt sowohl in Fällen einer steuerlichen Buchführungspflicht nach Abs. 1 und § 124 als auch im Fall einer freiwilligen Buchführung. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
-(6) Zuständig für Bescheide gemäß Abs. 1 letzter Satz und Abs. 4 ist das für die Erhebung der Abgaben vom Einkommen des Unternehmers oder in den Fällen der Feststellung der Einkünfte (§ 188) des Unternehmers das zur Feststellung berufene Finanzamt.
+(6) Zuständig für Bescheide gemäß Abs. 1 letzter Satz und Abs. 4 ist das Finanzamt, dem die Erhebung der Einkommensteuer oder Körperschaftsteuer oder die Feststellung der Einkünfte (§ 188) des Unternehmers obliegt.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12050427","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -1029,18 +1028,18 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 - c) die durch eine gesetzliche Vorschrift zur Führung von dem Wareneingangsbuch im wesentlichen entsprechenden Aufzeichnungen verpflichtet sind.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12050428","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 128","id":"NOR40115715","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§128. (1) In das Wareneingangsbuch (§127) sind alle Waren (einschließlich der Rohstoffe, Halberzeugnisse, Hilfsstoffe und Zutaten) einzutragen, die der Unternehmer zur gewerblichen Weiterveräußerung, sei es in derselben Beschaffenheit, sei es nach vorheriger Bearbeitung oder Verarbeitung, auf eigene oder auf fremde Rechnung erwirbt. Waren, die nach der Art des Betriebes üblicherweise zur gewerblichen Weiterveräußerung erworben werden, sind auch dann einzutragen, wenn sie für betriebsfremde Zwecke verwendet werden.
-(2) Das Wareneingangsbuch muß für die im Abs.1 bezeichneten Waren folgende Angaben enthalten:
+§ 128. (1) In das Wareneingangsbuch (§ 127) sind alle Waren (einschließlich der Rohstoffe, Halberzeugnisse, Hilfsstoffe und Zutaten) einzutragen, die der Unternehmer zur gewerblichen Weiterveräußerung, sei es in derselben Beschaffenheit, sei es nach vorheriger Bearbeitung oder Verarbeitung, auf eigene oder auf fremde Rechnung erwirbt. Waren, die nach der Art des Betriebes üblicherweise zur gewerblichen Weiterveräußerung erworben werden, sind auch dann einzutragen, wenn sie für betriebsfremde Zwecke verwendet werden.
+(2) Das Wareneingangsbuch muß für die im Abs. 1 bezeichneten Waren folgende Angaben enthalten:
 - a) fortlaufende Nummer der Eintragung;
 - b) Tag des Wareneinganges oder der Rechnungsausstellung;
 - c) Name (Firma) und Anschrift des Lieferanten;
 - d) Bezeichnung, wobei eine branchenübliche Sammelbezeichnung genügt;
 - e) Preis;
 - f) Hinweis auf die dazugehörigen Belege.
-(3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind zeitgerecht im Sinne des §131 Abs.1 Z2 zweiter Unterabsatz, bezogen auf den Zeitpunkt des Bekanntwerdens der eintragungspflichtigen Angaben, vorzunehmen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer, unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
-(4) Das Finanzamt kann unter Abweichung von den Bestimmungen des §127 und der Abs.1 bis 3 für einzelne Fälle Erleichterungen bewilligen, wenn die übrigen Bücher und Aufzeichnungen des gewerblichen Unternehmens die Gewähr für eine leichte Überprüfbarkeit des Wareneinganges bieten.
+(3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind zeitgerecht im Sinne des § 131 Abs. 1 Z 2 zweiter Unterabsatz, bezogen auf den Zeitpunkt des Bekanntwerdens der eintragungspflichtigen Angaben, vorzunehmen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer, unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
+(4) Das für die Erhebung der Umsatzsteuer zuständige Finanzamt kann unter Abweichung von den Bestimmungen des § 127 und der Abs. 1 bis 3 für einzelne Fälle Erleichterungen bewilligen, wenn die übrigen Bücher und Aufzeichnungen des gewerblichen Unternehmens die Gewähr für eine leichte Überprüfbarkeit des Wareneinganges bieten.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12043903","since":"1962-01-01"} -->
@@ -1255,12 +1254,12 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40099520","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 160","id":"NOR40115716","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer, Stiftungseingangssteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß §12 Grunderwerbsteuergesetz1987, §3 Abs.5 Stiftungseingangssteuergesetz oder §23a Abs.6 Erbschafts- und Schenkungssteuergesetz1955 vorliegt.
-(2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß §10a Abs.6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
-(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
-(4) Das Finanzamt hat die Bescheinigung gemäß Abs.1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
+§ 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13 und § 18 Abs. 1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer, Stiftungseingangssteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 Grunderwerbsteuergesetz 1987, § 3 Abs. 5 Stiftungseingangssteuergesetz oder § 23a Abs. 6 Erbschafts- und Schenkungssteuergesetz 1955 vorliegt.
+(2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß § 10a Abs. 6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
+(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Körperschaftsteuer zuständigen Finanzamtes vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
+(4) Das Finanzamt hat die Bescheinigung gemäß Abs. 1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12043935","since":"1962-01-01"} -->
@@ -1478,22 +1477,22 @@ wenn an den Einkünften mehrere Personen beteiligt sind.
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40104666","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 191","id":"NOR40115717","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§191. (1) Der Feststellungsbescheid ergeht
-- a) in den Fällen des §186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
-- b) in den Fällen des §187: an den Unternehmer;
-- c) in den Fällen des §188: an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, deren Gesellschaftern (Mitgliedern) gemeinschaftliche Einkünfte zugeflossen sind;
-- d) in den Fällen des §189: an die juristische Person, um deren Anteile, Genußscheine oder Partizipationsscheine es sich handelt, und wenn der Wert auf Antrag der Inhaber von Anteilen, Genußscheinen oder Partizipationsscheinen festgestellt wurde, auch an die Antragsteller;
+§ 191. (1) Der Feststellungsbescheid ergeht
+- a) in den Fällen des § 186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
+- b) in den Fällen des § 187: an den Unternehmer;
+- c) in den Fällen des § 188: an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, deren Gesellschaftern (Mitgliedern) gemeinschaftliche Einkünfte zugeflossen sind;
+- d) in den Fällen des § 189: an die juristische Person, um deren Anteile, Genußscheine oder Partizipationsscheine es sich handelt, und wenn der Wert auf Antrag der Inhaber von Anteilen, Genußscheinen oder Partizipationsscheinen festgestellt wurde, auch an die Antragsteller;
 - e) in allen übrigen Fällen: an die von der Feststellung Betroffenen.
-(2) Ist eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dem Zeitpunkt, in dem der Feststellungsbescheid ergehen soll, bereits beendigt, so hat der Bescheid an diejenigen zu ergehen, die in den Fällen des Abs.1 lit.a am Gegenstand der Feststellung beteiligt waren oder denen in den Fällen des Abs.1 lit.c gemeinschaftliche Einkünfte zugeflossen sind.
+(2) Ist eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dem Zeitpunkt, in dem der Feststellungsbescheid ergehen soll, bereits beendigt, so hat der Bescheid an diejenigen zu ergehen, die in den Fällen des Abs. 1 lit. a am Gegenstand der Feststellung beteiligt waren oder denen in den Fällen des Abs. 1 lit. c gemeinschaftliche Einkünfte zugeflossen sind.
 (3) Einheitliche Feststellungsbescheide wirken gegen alle,
-- a) die am Gegenstand der Feststellung beteiligt sind (§186);
-- b) (Anm.: aufgehoben durch BGBl.I Nr.20/2009)
-- c) denen Anteile, Genußscheine oder Partizipationsscheine gehören (§189).
-Feststellungsbescheide (§188) wirken gegen alle, denen Einkünfte zugerechnet werden.
-(4) Ein Feststellungsbescheid, der gemäß §186 über eine zum Grundbesitz zählende wirtschaftliche Einheit (Untereinheit) oder über eine Gewerbeberechtigung erlassen wird, wirkt auch gegen den Rechtsnachfolger, auf den der Gegenstand der Feststellung nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
-(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
+- a) die am Gegenstand der Feststellung beteiligt sind (§ 186);
+- b) (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
+- c) denen Anteile, Genußscheine oder Partizipationsscheine gehören (§ 189).
+Feststellungsbescheide (§ 188) wirken gegen alle, denen Einkünfte zugerechnet werden.
+(4) Ein Feststellungsbescheid, der gemäß § 186 über eine zum Grundbesitz zählende wirtschaftliche Einheit (Untereinheit) oder über eine Gewerbeberechtigung erlassen wird, wirkt auch gegen den Rechtsnachfolger, auf den der Gegenstand der Feststellung nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
+(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12043966","since":"1962-01-01"} -->
@@ -1643,9 +1642,9 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40104671","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 209","id":"NOR40115718","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§209. (1) Werden innerhalb der Verjährungsfrist (§207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist. Verfolgungshandlungen (§14 Abs.3 FinStrG, §32 Abs.3 VStG) gelten als solche Amtshandlungen.
+§209. (1) Werden innerhalb der Verjährungsfrist (§207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist. Verfolgungshandlungen (§14 Abs.3 FinStrG, §32 Abs.2 VStG) gelten als solche Amtshandlungen.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
 (3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens zehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens zehn Jahre nach dem Zeitpunkt der Anzeige.
 
@@ -1776,12 +1775,12 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (8) Eine sich aus einem Abgabenbescheid ergebende sonstige Gutschrift ist auf die den Gegenstand des Bescheides betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen; ein sodann noch verbleibender Teil der sonstigen Gutschrift ist für den Fall, daß der Abgabenbescheid die Festsetzung von Vorauszahlungen für einen kürzeren Zeitraum als ein Kalenderjahr zum Gegenstand hat, auf gleichartige, dasselbe Kalenderjahr betreffende ältere verbuchte Vorauszahlungsschuldigkeiten zu verrechnen. Wird ein Abgabenbescheid ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben oder wird durch Bescheid ausgesprochen, daß die Voraussetzungen für eine Abgabenfestsetzung nicht vorliegen, so ist eine sich daraus ergebende sonstige Gutschrift in gleicher Weise zu verrechnen.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40104676","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 215","id":"NOR40115719","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§215. (1) Ein sich aus der Gebarung gemäß §213 unter Außerachtlassung von Abgaben, deren Einhebung ausgesetzt ist, ergebendes Guthaben eines Abgabepflichtigen ist zur Tilgung fälliger Abgabenschuldigkeiten zu verwenden, die dieser Abgabepflichtige bei derselben Abgabenbehörde hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
-(2) Das nach einer gemäß Abs.1 erfolgten Tilgung von Schuldigkeiten bei einer Abgabenbehörde des Bundes verbleibende Guthaben ist zur Tilgung der dieser Behörde bekannten fälligen Abgabenschuldigkeiten zu verwenden, die der Abgabepflichtige bei einer anderen Abgabenbehörde des Bundes hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
-(3) Ist der Abgabepflichtige nach bürgerlichem Recht nicht rechtsfähig, so ist ein nach Anwendung der Abs.1 und 2 noch verbleibendes Guthaben unter sinngemäßer Anwendung dieser Bestimmungen zugunsten derjenigen zu verwenden, die nach den Vorschriften des bürgerlichen Rechtes im eigenen Namen über das Guthaben zu verfügen berechtigt sind.
-(4) Soweit Guthaben nicht gemäß Abs.1 bis 3 zu verwenden sind, sind sie nach Maßgabe der Bestimmungen des §239 zurückzuzahlen oder unter sinngemäßer Anwendung dieser Bestimmungen über Antrag des zur Verfügung über das Guthaben Berechtigten zugunsten eines anderen Abgabepflichtigen umzubuchen oder zu überrechnen.
+§ 215. (1) Ein sich aus der Gebarung (§ 213) unter Außerachtlassung von Abgaben, deren Einhebung ausgesetzt ist, ergebendes Guthaben eines Abgabepflichtigen ist zur Tilgung fälliger Abgabenschuldigkeiten zu verwenden, die dieser Abgabepflichtige bei derselben Abgabenbehörde hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
+(2) Das nach einer gemäß Abs. 1 erfolgten Tilgung von Schuldigkeiten bei einer Abgabenbehörde des Bundes verbleibende Guthaben ist zur Tilgung der dieser Behörde bekannten fälligen Abgabenschuldigkeiten zu verwenden, die der Abgabepflichtige bei einer anderen Abgabenbehörde des Bundes hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
+(3) Ist der Abgabepflichtige nach bürgerlichem Recht nicht rechtsfähig, so ist ein nach Anwendung der Abs. 1 und 2 noch verbleibendes Guthaben unter sinngemäßer Anwendung dieser Bestimmungen zugunsten derjenigen zu verwenden, die nach den Vorschriften des bürgerlichen Rechtes im eigenen Namen über das Guthaben zu verfügen berechtigt sind.
+(4) Soweit Guthaben nicht gemäß Abs. 1 bis 3 zu verwenden sind, sind sie nach Maßgabe der Bestimmungen des § 239 zurückzuzahlen oder unter sinngemäßer Anwendung dieser Bestimmungen über Antrag des zur Verfügung über das Guthaben Berechtigten zugunsten eines anderen Abgabepflichtigen umzubuchen oder zu überrechnen.
 
 ## § 216
 <!-- {"label":"§ 216","id":"NOR40062330","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -1789,25 +1788,25 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 § 216. Mit Bescheid (Abrechnungsbescheid) ist über die Richtigkeit der Verbuchung der Gebarung (§ 213) sowie darüber, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, auf Antrag des Abgabepflichtigen (§ 77) abzusprechen. Ein solcher Antrag ist nur innerhalb von fünf Jahren nach Ablauf des Jahres, in dem die betreffende Verbuchung erfolgt ist oder erfolgen hätte müssen, zulässig.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40043939","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 217","id":"NOR40115725","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **2. Säumniszuschläge**
-§217. (1) Wird eine Abgabe, ausgenommen Nebengebühren (§3 Abs.2 lit.d), nicht spätestens am Fälligkeitstag entrichtet, so sind nach Maßgabe der folgenden Bestimmungen Säumniszuschläge zu entrichten.
+§ 217. (1) Wird eine Abgabe, ausgenommen Nebengebühren (§ 3 Abs. 2 lit. d), nicht spätestens am Fälligkeitstag entrichtet, so sind nach Maßgabe der folgenden Bestimmungen Säumniszuschläge zu entrichten.
 (2) Der erste Säumniszuschlag beträgt 2% des nicht zeitgerecht entrichteten Abgabenbetrages.
-(3) Ein zweiter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt ihrer Vollstreckbarkeit (§226) entrichtet ist. Ein dritter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt der Verpflichtung zur Entrichtung des zweiten Säumniszuschlages entrichtet ist. Der Säumniszuschlag beträgt jeweils 1% des zum maßgebenden Stichtag nicht entrichteten Abgabenbetrages. Die Dreimonatsfristen werden insoweit unterbrochen, als nach Abs.4 Anbringen oder Amtshandlungen der Verpflichtung zur Entrichtung von Säumniszuschlägen entgegenstehen. Diese Fristen beginnen mit Ablauf der sich aus Abs.4 ergebenden Zeiträume neu zu laufen.
+(3) Ein zweiter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt ihrer Vollstreckbarkeit (§ 226) entrichtet ist. Ein dritter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt der Verpflichtung zur Entrichtung des zweiten Säumniszuschlages entrichtet ist. Der Säumniszuschlag beträgt jeweils 1% des zum maßgebenden Stichtag nicht entrichteten Abgabenbetrages. Die Dreimonatsfristen werden insoweit unterbrochen, als nach Abs. 4 Anbringen oder Amtshandlungen der Verpflichtung zur Entrichtung von Säumniszuschlägen entgegenstehen. Diese Fristen beginnen mit Ablauf der sich aus Abs. 4 ergebenden Zeiträume neu zu laufen.
 (4) Säumniszuschläge sind für Abgabenschuldigkeiten insoweit nicht zu entrichten, als
-- a) ihre Einhebung gemäß §212a ausgesetzt ist,
-- b) ihre Einbringung gemäß §230 Abs.2, 3, 5 oder 6 gehemmt ist,
-- c) ein Zahlungsaufschub im Sinn des §212 Abs.2 zweiter Satz nicht durch Ausstellung eines Rückstandsausweises (§229) als beendet gilt,
-- d) ihre Einbringung gemäß §231 ausgesetzt ist.
-(5) Die Verpflichtung zur Entrichtung eines Säumniszuschlages gemäß Abs.2 entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefasst verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen; sie beginnt in den Fällen des §211 Abs.2 und 3 erst mit dem Ablauf der dort genannten Frist.
-(6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§230 Abs.7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages gemäß Abs.2 erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch einen Monat nach Erlassung des Vollstreckungsbescheides ein und beginnt erst ab diesem Zeitpunkt die Dreimonatsfrist des Abs.3 erster Satz zu laufen.
+- a) ihre Einhebung gemäß § 212a ausgesetzt ist,
+- b) ihre Einbringung gemäß § 230 Abs. 2, 3, 5 oder 6 gehemmt ist,
+- c) ein Zahlungsaufschub im Sinn des § 212 Abs. 2 zweiter Satz nicht durch Ausstellung eines Rückstandsausweises (§ 229) als beendet gilt,
+- d) ihre Einbringung gemäß § 231 ausgesetzt ist.
+(5) Die Verpflichtung zur Entrichtung eines Säumniszuschlages gemäß Abs. 2 entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung (§ 213) mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefasst verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen; sie beginnt in den Fällen des § 211 Abs. 2 und 3 erst mit dem Ablauf der dort genannten Frist.
+(6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§ 230 Abs. 7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages gemäß Abs. 2 erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch einen Monat nach Erlassung des Vollstreckungsbescheides ein und beginnt erst ab diesem Zeitpunkt die Dreimonatsfrist des Abs. 3 erster Satz zu laufen.
 (7) Auf Antrag des Abgabepflichtigen sind Säumniszuschläge insoweit herabzusetzen bzw. nicht festzusetzen, als ihn an der Säumnis kein grobes Verschulden trifft, insbesondere insoweit bei nach Abgabenvorschriften selbst zu berechnenden Abgaben kein grobes Verschulden an der Unrichtigkeit der Selbstberechnung vorliegt.
 (8) Im Fall der nachträglichen Herabsetzung der Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen; dies gilt sinngemäß
 - a) für bei Veranlagung durch Anrechnung von Vorauszahlungen entstehende Gutschriften und
-- b) für Nachforderungszinsen (§205), soweit nachträglich dieselbe Abgabe betreffende Gutschriftszinsen festgesetzt werden.
+- b) für Nachforderungszinsen (§ 205), soweit nachträglich dieselbe Abgabe betreffende Gutschriftszinsen festgesetzt werden.
 (9) Im Fall der nachträglichen rückwirkenden Zuerkennung oder Verlängerung von Zahlungsfristen hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung der zuerkannten oder verlängerten Zahlungsfrist zu erfolgen.
-(10) Säumniszuschläge, die den Betrag von 50Euro nicht erreichen, sind nicht festzusetzen. Dies gilt für Abgaben, deren Selbstberechnung nach Abgabenvorschriften angeordnet oder gestattet ist, mit der Maßgabe, dass die Summe der Säumniszuschläge für Nachforderungen gleichartiger, jeweils mit einem Abgabenbescheid oder Haftungsbescheid geltend gemachter Abgaben maßgebend ist.
+(10) Säumniszuschläge, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Dies gilt für Abgaben, deren Selbstberechnung nach Abgabenvorschriften angeordnet oder gestattet ist, mit der Maßgabe, dass die Summe der Säumniszuschläge für Nachforderungen gleichartiger, jeweils mit einem Abgabenbescheid oder Haftungsbescheid geltend gemachter Abgaben maßgebend ist.
 
 ## § 217a
 <!-- {"label":"§ 217a","id":"NOR40104677","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -1888,14 +1887,14 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 § 229. Als Grundlage für die Einbringung ist über die vollstreckbar gewordenen Abgabenschuldigkeiten ein Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Abgabepflichtigen, den Betrag der Abgabenschuld, zergliedert nach Abgabenschuldigkeiten, und den Vermerk zu enthalten, daß die Abgabenschuld vollstreckbar geworden ist (Vollstreckbarkeitsklausel). Der Rückstandsausweis ist Exekutionstitel für das finanzbehördliche und gerichtliche Vollstreckungsverfahren.
 
 ## § 229a
-<!-- {"label":"§ 229a","id":"NOR40104681","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 229a","id":"NOR40115720","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§229a. (1) Das Finanzamt (Abs.3) hat auf Antrag des Abgabepflichtigen eine Bescheinigung über die Höhe des Rückstandes (Abs.2) auszustellen (Rückstandsbescheinigung).
+§ 229a. (1) Das Finanzamt (Abs. 3) hat auf Antrag des Abgabepflichtigen eine Bescheinigung über die Höhe des Rückstandes (Abs. 2) auszustellen (Rückstandsbescheinigung).
 (2) Die Bescheinigung hat zu enthalten:
 - a) den beim Finanzamt vollstreckbar aushaftenden Rückstand,
-- b) einschließlich jener Beträge, deren Einbringung gemäß §231 ausgesetzt ist,
-- c) ausschließlich jener Beträge, deren Einbringung, außer in den Fällen des §230 Abs.1, gehemmt ist.
-(3) Die Ausstellung der Bescheinigung obliegt dem Finanzamt, das für die Erhebung der Abgaben vom Einkommen des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, das für die Feststellung der Einkünfte (§188) zuständig ist.
+- b) einschließlich jener Beträge, deren Einbringung gemäß § 231 ausgesetzt ist,
+- c) ausschließlich jener Beträge, deren Einbringung, außer in den Fällen des § 230 Abs. 1, gehemmt ist.
+(3) Die Ausstellung der Bescheinigung obliegt dem Finanzamt, das für die Erhebung der Einkommensteuer oder Körperschaftsteuer des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, das für die Feststellung der Einkünfte (§ 188) zuständig ist.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40032008","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -1987,7 +1986,7 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen würde.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40097795","since":"2008-05-08","amended_by":"BGBl. I Nr. 65/2008"} -->
+<!-- {"label":"§ 240","id":"NOR40115721","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 §240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
 (2) Bei Wegzug des Schuldners der Kapitalertragsteuer oder Verlegung der kuponauszahlenden Stelle (§95 Abs.3 Z2 erster und zweiter Teilstrich des Einkommensteuergesetzes1988) in einen Staat der Europäischen Union oder einen Staat des Europäischen Wirtschaftsraumes, mit dem eine umfassende Amts- und Vollstreckungshilfe besteht, ist die Kapitalertragsteuer, die anlässlich des Wegzugs oder der Verlegung anfällt, von dem für die Erhebung der Einkommen- oder Körperschaftsteuer des Schuldners der Kapitalertragsteuer zuständigen Finanzamt auf Antrag zu erstatten.
@@ -1995,16 +1994,10 @@ wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen
 - a) eine Rückzahlung oder ein Ausgleich gemäß Abs.1 erfolgt ist,
 - b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
 - c) ein Ausgleich im Wege der Veranlagung zu erfolgen hat oder im Fall eines Antrages auf Veranlagung zu erfolgen hätte.
-Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Antragstellers obliegt.
+Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist die Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt. Betrifft der Antrag im Einkommensteuerrecht geregelte Abzugsteuern, so ist das Finanzamt für das Verfahren über die Rückzahlung örtlich zuständig, dem die Erhebung der Einkommensteuer oder Körperschaftsteuer des Antragstellers obliegt.
 (4) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
 (5) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
 (6) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
-
-## § 240a
-<!-- {"label":"§ 240a","id":"NOR40104684","since":"2009-03-26"} -->
-
-§240a. Für Landes- und Gemeindeabgaben gilt Folgendes:
-Für das Verfahren über die Rückzahlung nach §240 Abs.3 ist die Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12044017","since":"1962-01-01"} -->
@@ -2641,7 +2634,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40104699","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 323","id":"NOR40115723","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2673,16 +2666,17 @@ Die §§212 Abs.2 und 212a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.180
 (22) §121a und §160 Abs.1, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.85/2008, sind für Erwerbe nach dem 31.Juli 2008 anzuwenden. Bei der Zusammenrechnung nach §121a Abs.2 sind Erwerbe vor dem 1.August 2008 nicht zu berücksichtigen.
 (23) §188 Abs.4 lit.c in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 ist erstmals auf Feststellungen anzuwenden, die das Jahr 2008 betreffen. §214 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2009 entstanden ist. Die §§201 und 302, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 treten mit 1.November 2009 in Kraft. §239a in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben (§3 in der Fassung vor dem Bundesgesetz, BGBl.I
 Nr.20/2009) anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entstanden ist.
+(24) Die §§51, 52a bis 68 sowie die §§71 bis 75 treten mit 1.Juli2010 außer Kraft. §63 ist weiterhin für die Erhebung der Erbschafts- und Schenkungssteuer anzuwenden.
 
 ## § 323a
-<!-- {"label":"§ 323a","id":"NOR40104700","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 323a","id":"NOR40115724","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 §323a. (1) Für Landes- und Gemeindeabgaben gilt Folgendes:
 - 1. Die Bundesabgabenordnung in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 tritt, soweit sich aus den Z2 bis 7 und Abs.3 nicht anderes ergibt, mit 1.Jänner 2010 in Kraft. Verordnungen auf Grund des Bundesgesetzes BGBl.I Nr.20/2009 dürfen bereits von der Kundmachung des Bundesgesetzes BGBl.I Nr.20/2009 an erlassen werden. Sie dürfen jedoch nicht vor dem 1.Jänner 2010 in Kraft treten.
 - 2. Abgabenrechtliche Begünstigungen, Berechtigungen oder Befreiungen von Pflichten, welche am 1.Jänner 2010 nach bisherigem Recht zuerkannt waren, bleiben aufrecht, sofern sie nicht mangels Vorliegens der nach diesem Bundesgesetz erforderlichen Voraussetzungen durch Bescheid widerrufen werden.
 - 3. Abgesehen von Verjährungsfristen gelten die Fristen dieses Bundesgesetzes auch für jene Fälle, in denen die für Landes- und Gemeindeabgaben maßgeblichen Fristen des bisherigen Rechtes am 1.Jänner 2010 noch nicht abgelaufen waren.
 - 4. Vor dem 1.Jänner 2010 erlassene Zurückweisungsbescheide werden nicht dadurch rechtswidrig, dass sie nach den ab diesem Zeitpunkt geltenden Abgabenvorschriften nicht mehr erlassen werden dürften.
-- 5. Die §§207 und 209 sind ab 1.Jänner 2010 anzuwenden. Für Nachforderungen bzw. Gutschriften als Folge einer nach landesrechtlichen Vorschriften vorgenommenen Nachschau gilt §209 jedoch erst ab 1.Jänner 2011, wenn der Beginn der Amtshandlung vor dem 1.Jänner 2010 gelegen ist. §209 Abs.1 zweiter Satz gilt sinngemäß für im Jahr 2009 unternommene Amtshandlungen, die nach landesrechtlichen Vorschriften die Verjährungsfrist unterbrochen haben. §209a Abs.1 und 2 gilt für den Fall der Verkürzung von Verjährungsfristen durch das Inkrafttreten der §§209 Abs.1 und 3 sowie 304 für Landes- und Gemeindeabgaben sinngemäß. Wegen des Inkrafttretens des §209 Abs.3 dürfen Bescheide nicht gemäß §299 Abs.1 aufgehoben werden.
+- 5. Die §§207 und 209 sind ab 1.Jänner 2010 anzuwenden. Für Nachforderungen bzw. Gutschriften als Folge einer nach landesrechtlichen Vorschriften vorgenommenen Nachschau gelten die jeweiligen landesrechtlichen Verjährungsvorschriften noch im Jahr2010, wenn der Beginn der Amtshandlung vor dem 1.Jänner2010 gelegen ist; diesfalls gilt §209 erst ab 1.Jänner2011. §209 Abs.1 zweiter Satz gilt sinngemäß für im Jahr 2009 unternommene Amtshandlungen, die nach landesrechtlichen Vorschriften die Verjährungsfrist unterbrochen haben. §209a Abs.1 und 2 gilt für den Fall der Verkürzung von Verjährungsfristen durch das Inkrafttreten der §§209 Abs.1 und 3 sowie 304 für Landes- und Gemeindeabgaben sinngemäß. Wegen des Inkrafttretens des §209 Abs.3 dürfen Bescheide nicht gemäß §299 Abs.1 aufgehoben werden.
 - 6. Die §§111, 112, 112a, 212b Z1 erster Satz und Z3, 217a Z1 sowie 239a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2009 entsteht.
 - 7. Für Landes- und Gemeindeabgaben der Länder Burgenland, Tirol und Vorarlberg gilt §212a erstmals für nach dem 31.Dezember 2009 eingebrachte Anträge auf Aussetzung der Einhebung.
 (2) Zum Zweck der eindeutigen Identifikation von Verfahrensbeteiligten im elektronischen Verkehr mit der Behörde darf diese die ZMR-Zahl (§16 Abs.4 des Meldegesetzes1991) als Ausgangsbasis für eine verwaltungsspezifisch unterschiedliche, abgeleitete, verschlüsselte Personenbezeichnung verwenden.
@@ -2693,7 +2687,7 @@ Nr.20/2009) anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 e
 - 4. §186a Oberösterreichische Landesabgabenordnung1996,
 - 5. §182a Salzburger Landesabgabenordnung,
 - 6. §186 Steiermärkische Landesabgabenordnung,
-- 7. §§187a und 226a Abs.1 Tiroler Landesabgabenordnung,
+- 7. §187a Tiroler Landesabgabenordnung
 - 8. §106a Vorarlberger Abgabenverfahrensgesetz,
 - 9. §185 Abs.3 Wiener Abgabenordnung.
 
