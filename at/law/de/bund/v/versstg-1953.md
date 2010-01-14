@@ -97,7 +97,7 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40062778","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40115675","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -118,17 +118,18 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 - a) Krafträdern um 0,022 Euro je Kubikzentimeter Hubraum;
 - b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 0,55 Euro je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens um 5,50 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 60 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
-  - – halbjährlich zu entrichten ist, um 6%;
-  - – vierteljährlich zu entrichten ist, um 8%;
-  - – monatlich zu entrichten ist, um 10%.
-(Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
+  - - halbjährlich zu entrichten ist, um 6%;
+  - - vierteljährlich zu entrichten ist, um 8%;
+  - - monatlich zu entrichten ist, um 10%.
+- 2a. (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
-- 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt (§ 7 Abs. 1 Kraftfahrzeugsteuergesetz 1992, BGBl. Nr. 449) die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
+- 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom zuständigem Finanzamt die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
 - 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 33/2003)
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 33/2003)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 33/2003)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12056047","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
@@ -177,12 +178,12 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 § 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40062779","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40115677","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
-(3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
+- (3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
 - 2. Die §§ 4 Abs. 3; 5 Abs. 1, 5 und 6; 6 Abs. 3 bis 5; 7 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992, unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderung (§ 6 Abs. 3 Z 1 lit. b), sowie § 6 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993, sind hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
 - 3. § 4 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist auf alle Zahlungen des Versicherungsentgeltes anzuwenden, die nach dem 31. Dezember 1992 fällig werden.
 - 4. § 4 Abs. 3 Z 9 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die Versicherungszeiträume betreffen, die nach dem 30. April 1993 liegen. Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 4 Abs. 3 Z 9, wenn die Bescheinigung dem Versicherer überreicht wird.
@@ -197,23 +198,21 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
   - c) haftpflichtversicherte Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen der in § 59 Abs. 2 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung angeführten Fahrzeugbesitzer,
 die vor dem 1. Jänner 1997 fällig geworden sind, sind die Bestimmungen über die motorbezogene Versicherungssteuer in der am 1. Jänner 1997 geltenden Fassung auch dann und soweit anzuwenden, als die Zahlung des Versicherungsentgeltes Versicherungszeiträume betrifft, die nach dem 31. Dezember 1996 liegen. Der Versicherungsnehmer hat die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer bei Aufforderung an den Versicherer zu bezahlen. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Die Aufforderung hat so rechtzeitig zu ergehen, daß die Versicherungssteuer vom Versicherungsnehmer bis 25. März 1997 entrichtet werden kann. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 Versicherungsvertragsgesetz bestimmt hat.
 - 11. § 4 Abs. 1 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten für Versicherungsverträge anzuwenden, die vor dem 1. Jänner 1997 abgeschlossen wurden. § 6 Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Mai 1996 fällig wurden. § 6 Abs. 1a erster Satz ist auf Versicherungsverträge anzuwenden, die nach dem 31. Oktober 1996 abgeschlossen worden sind; § 6 Abs. 1a zweiter und dritter Satz ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Oktober 1996 erfolgen.
-- 12. § 8 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz
-BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden. § 8 Abs. 1a ist erstmalig auf Anmeldungszeiträume anzuwenden, die nach dem 31. Oktober 1999 beginnen.
+- 12. § 8 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden. § 8 Abs. 1a ist erstmalig auf Anmeldungszeiträume anzuwenden, die nach dem 31. Oktober 1999 beginnen.
 - 13. § 6 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist hinsichtlich der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 auf Versicherungsentgelte anzuwenden, die für Zeiträume nach dem 31. Dezember 1999 geleistet werden.
-- 14. § 4 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. I
-Nr. 26/2000 ist auf die motorbezogene Versicherungssteuer für Kraftfahrzeuge anzuwenden, deren Zulassungsschein und Kennzeichentafeln nach dem 31. Mai 2000 hinterlegt werden.
+- 14. § 4 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf die motorbezogene Versicherungssteuer für Kraftfahrzeuge anzuwenden, deren Zulassungsschein und Kennzeichentafeln nach dem 31. Mai 2000 hinterlegt werden.
 - 15. § 6 Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die
   - a) nach dem 31. Mai 2000 fällig werden und Versicherungszeiträume betreffen, die nach dem 31. Mai 2000 liegen;
   - b) vor dem 1. Juni 2000 fällig geworden sind, dann und unter Anrechnung der motorbezogenen Versicherungssteuer in der Fassung vor diesem Bundesgesetz insoweit, als die Zahlung des Versicherungsentgeltes Versicherungszeiträume betrifft, die nach dem 31. Mai 2000 liegen.
 Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
   - c) Versicherungsentgelte gemäß lit. a entfällt, die vor dem 1. Juli 2000 fällig werden und auf die § 6 Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 nicht angewendet wurde, im Ausmaß des Unterschiedsbetrages zwischen der Steuer in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 und der Steuer in der Fassung vor diesem Bundesgesetz,
   - d) Versicherungsentgelte gemäß lit. b entfällt, bei Aufforderung an den Versicherer zu entrichten. Die §§ 38 und 39 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Abweichend von § 8 Abs. 1 hat der Versicherer die motorbezogene Versicherungssteuer gemäß lit. c spätestens am 15. September 2000 (Fälligkeitstag) und die motorbezogene Versicherungssteuer gemäß lit. d spätestens am 15. November 2000 (Fälligkeitstag) zu entrichten. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 des Versicherungsvertragsgesetzes 1958 bestimmt hat. Bescheide über die Bewilligung auf Pauschalbesteuerung (§ 5 Abs. 4) der motorbezogenen Versicherungssteuer gelten mit der Maßgabe weiter, dass auf die Zahlung des Versicherungsentgeltes für Kraftfahrzeuge, die in das Pauschalverfahren einbezogen sind, lit. a und b entsprechend anzuwenden ist.
-- 16. § 5 Abs. 7 und § 6 Abs. 3 Z 2a, jeweils in der Fassung vor
-dem Bundesgesetz BGBl. I Nr. 59/2001, sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die vor dem 1. Jänner 2002 fällig werden.
-  - 16. (Anm.: richtig: 17.) § 3 Abs. 1 und § 6 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 22. September 2005 fällig werden.
-(4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+- 16. § 5 Abs. 7 und § 6 Abs. 3 Z 2a, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 59/2001, sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die vor dem 1. Jänner 2002 fällig werden.
+- 17. § 3 Abs. 1 und § 6 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 22. September 2005 fällig werden.
+- 18. § 8 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 tritt mit 1. Juli 2010 in Kraft.
+(4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
+______________________________________
+1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062788","since":"2005-02-16"} -->
