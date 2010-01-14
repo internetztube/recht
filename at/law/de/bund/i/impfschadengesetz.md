@@ -130,6 +130,14 @@ zu leisten.
 § 8f. (1) § 2 Abs. 1 lit. c Z 1 zweiter Satz ist auch auf jene Impfgeschädigte anzuwenden, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 48/2005 das 30. Lebensjahr schon vollendet haben.
 (2) Wenn auf Grund der Bestimmung des § 2 Abs. 1 lit. c Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 die für die Zeit vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 48/2005 zuerkannte und unter Berücksichtigung der jährlichen fiktiven Anpassungen erhöhte Leistung ab dem In-Kraft-Treten dieses Bundesgesetzes zu mindern wäre, ist der Unterschiedsbetrag als Ausgleich zu belassen. Dieser Ausgleich ist bei künftigen Erhöhungen der Leistung gemäß § 2 Abs. 1 lit. c Z 1 zweiter Satz entsprechend zu mindern. Tritt eine Änderung in der Sach- oder Rechtslage ein, die die Minderung oder Einstellung jener Leistung, an deren Stelle der Ausgleich gewährt wurde, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder einzustellen.
 
+## § 8g
+<!-- {"label":"§ 8g","id":"NOR40114185","since":"2010-01-14","amended_by":"BGBl. I Nr. 4/2010"} -->
+
+**Einmalzahlung für das Jahr 2010**
+§ 8g. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2009 Anspruch auf eine einkommensabhängige Rente nach diesem Bundesgesetz haben, gebührt für das Jahr 2010 eine Einmalzahlung in Höhe von 4,2 % der einkommensabhängigen Rente.
+(2) Die Einmalzahlung ist mit den Versorgungsansprüchen bis Februar 2010 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40094033","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
