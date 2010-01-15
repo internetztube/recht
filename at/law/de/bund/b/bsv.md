@@ -52,34 +52,26 @@ zu erfolgen.
 (6) Dem Spender sind vor der Befragung die in Anhang A genannten Informationen zu erteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099379","since":"2008-06-21","amended_by":"BGBl. II Nr. 217/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40114877","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
 
 **Eignungsuntersuchung**
-§4. (1) Im Rahmen einer Eignungsuntersuchung des Spenders sind insbesondere die in den Abs.2 bis 4 angeführten Untersuchungen vorzunehmen und deren Ergebnisse zu dokumentieren.
-(2) Die Gewinnung von Vollblut ist nur nach einer Beurteilung des Allgemein- und Ernährungszustandes des Spenders zulässig und sofern mindestens die unter Z1 und Z2 genannten Untersuchungen mit folgenden Ergebnissen durchgeführt wurden:
+§ 4. (1) Im Rahmen einer Eignungsuntersuchung des Spenders sind insbesondere die in den Abs. 2 bis 4 angeführten Untersuchungen vorzunehmen und deren Ergebnisse zu dokumentieren.
+(2) Die Gewinnung von Vollblut ist nur nach einer Beurteilung des Allgemein- und Ernährungszustandes des Spenders zulässig und sofern mindestens die unter Z 1 und Z 2 genannten Untersuchungen mit folgenden Ergebnissen durchgeführt wurden:
 - 1. vor der Spende:
   - a) Körpergewicht: mind. 50 kg,
   - b) Pulsfrequenz: 50 bis 100/min., rhythmisch,
   - c) Blutdruck: systolisch zwischen 13,3 und 24 kPa (100 und 180 mm Hg), diastolisch zwischen 6,67 und 13,3 kPa (50 und 100 mm Hg),
   - d) Körperkerntemperatur: für Männer: maximal 37,5 ºC, für Frauen: maximal 38 ºC,
-- 2. vor oder im Rahmen der Spende:
-Bestimmung von Hämoglobin oder Hämatokrit:
-Hämoglobin: für Männer mind. 13,5 g/100 ml,
-für Frauen mind. 12,5 g/100 ml
-oder
-Hämatokrit: für Männer mind. 40%,
-für Frauen mind. 38%.
-Anstelle einer Bestimmung des Körpergewichts sind die Angaben des Spenders ausreichend, wenn diese nach einer Gesamtbeurteilung zutreffend erscheinen.
-(3) Die Gewinnung von Plasma ist nur zulässig, wenn zusätzlich zu den gemäß Abs.2 Z1 erhobenen Befunden vor der Spende folgende Untersuchungen mit folgendem Ergebnis durchgeführt wurden:
-- 1. Bestimmung von Hämoglobin oder Hämatokrit: Hämoglobin:
-mindestens 12 g/100 ml, oder Hämatokrit: mindestens 38%,
+- 2. vor oder im Rahmen der Spende: Bestimmung von Hämoglobin: für Männer mindestens 13,5 g/100 ml und für Frauen mindestens 12,5 g/100 ml.Anstelle einer Bestimmung des Körpergewichts sind die Angaben des Spenders ausreichend, wenn diese nach einer Gesamtbeurteilung zutreffend erscheinen.
+(3) Die Gewinnung von Plasma ist nur zulässig, wenn zusätzlich zu den gemäß Abs. 2 Z 1 erhobenen Befunden vor oder im Rahmen der Spende folgende Untersuchungen mit folgendem Ergebnis durchgeführt wurden:
+- 1. Bestimmung von Hämoglobin: mindestens 12 g/100 ml,
 - 2. Gesamtprotein im Serum oder Plasma: o 6,0 g/dl bezogen auf Serum,
 - 3. IgG (Immunglobulin der Klasse G): kein pathologischer Befund,
 - 4. Leukozyten, Erythrozyten, MCV (Mittleres corpuskoläres Volumen): kein pathologischer Befund.
-(4) (Anm.: aufgehoben durch BGBl.II Nr.217/2008)
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 217/2008)
 (5) Eine Abnahme von Vollblut für Blutuntersuchungen, die über die in standardisierten Verfahren vorgesehene Vollblutmenge hinausgeht, ist zu dokumentieren.
 (6) Diese Eignungsuntersuchung ist durch einen zur selbständigen Berufsausübung in Österreich berechtigten und hiezu qualifizierten Arzt durchzuführen. Die Vornahme einzelner Tätigkeiten durch Turnusärzte oder Angehörige nichtärztlicher Gesundheitsberufe richtet sich nach den dafür bestehenden Vorschriften. Die Beurteilung der erhobenen Befunde und die Entscheidung zur Zulassung zur Spende obliegt einem hiezu qualifizierten Arzt.
-(7) In Ausnahmefällen können nach ärztlicher Beurteilung Spender, die den in den Abs.2 bis 4, §5 Abs.1 Z1 und 2 oder §6 Abs.1 genannten Kriterien nicht entsprechen, zur Spende herangezogen werden, soweit eine gesundheitliche Gefährdung des Spenders ausgeschlossen ist. Dies ist mit einer entsprechenden Begründung zu dokumentieren.
+(7) In Ausnahmefällen können nach ärztlicher Beurteilung Spender, die den in den Abs. 2 und 3, § 5 Abs. 1 Z 1 und 2 oder § 6 Abs. 1 genannten Kriterien nicht entsprechen, zur Spende herangezogen werden, soweit eine gesundheitliche Gefährdung des Spenders ausgeschlossen ist. Dies ist mit einer entsprechenden Begründung zu dokumentieren.
 (8) Zusätzliche Untersuchungen müssen durchgeführt werden, wenn dies nach ärztlicher Beurteilung zur Feststellung der gesundheitlichen Eignung des Spenders erforderlich ist.
 
 ## § 5
@@ -186,23 +178,22 @@ sind für einen nach ärztlicher Beurteilung näher zu bestimmenden Zeitraum von
 (6) Personen, die die im § 4 angeführten Werte nicht aufweisen und bei denen kein dauernder oder zeitlich begrenzter Ausschlussgrund vorliegt, sind für einen nach ärztlicher Beurteilung näher zu bestimmenden Zeitraum von einer Spende auszuschließen. Weiters sind Personen, bei denen ein Abfall der Hämoglobinwerte zwischen zwei Abnahmen von mehr als 2 g/100 ml festgestellt wird, für einen nach ärztlicher Beurteilung näher zu bestimmenden Zeitraum von der Spende auszuschließen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12143387","since":"1999-03-31"} -->
+<!-- {"label":"§ 7","id":"NOR40114878","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
 
 **Durchführung von Eignungsuntersuchungen**
-§7. (1) Die Eignungsuntersuchung im Sinne des §4 ist anläßlich der Erstgewinnung von Blut und Blutbestandteilen durchzuführen und bei der Gewinnung von
+§ 7. (1) Die Eignungsuntersuchung im Sinne des § 4 ist anläßlich der Erstgewinnung von Blut und Blutbestandteilen durchzuführen und bei der Gewinnung von
 - 1. Vollblut: jedesmal,
 - 2. Plasma: mindestens alle vier Monate,
 - 3. korpuskulären Bestandteilen mittels Auftrennung unmittelbar am Spender: nach jeder zehnten Gewinnung oder wenn die letzte Eignungsuntersuchung mehr als ein Jahr zurückliegt,
 zu wiederholen.
-(2) Ergeben die im Rahmen dieser Eignungsuntersuchung zu erhebenden Werte einen pathologischen Befund oder werden die unter §4 Abs.2 bis 4 angegebenen Werte über- oder unterschritten, so ist die diesen Befund betreffende Untersuchung bei einer nochmaligen Spende von Plasma oder korpuskulären Bestandteilen mittels Auftrennung unmittelbar am Spender jedenfalls zu wiederholen.
+(2) Ergeben die im Rahmen dieser Eignungsuntersuchung zu erhebenden Werte einen pathologischen Befund oder werden die unter § 4 Abs. 2 und 3 angegebenen Werte über- oder unterschritten, so ist die diesen Befund betreffende Untersuchung bei einer nochmaligen Spende von Plasma oder korpuskulären Bestandteilen mittels Auftrennung unmittelbar am Spender jedenfalls zu wiederholen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40065554","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40114879","since":"2010-01-15"} -->
 
-**Eingeschränkte Eignungsuntersuchung**
-**(Tauglichkeitsuntersuchung)**
-§8. (1) Unmittelbar vor jeder Gewinnung von Plasma sind Blutdruck, Pulsfrequenz und Körperkerntemperatur zu kontrollieren. Zusätzlich sind im Rahmen der Plasmaspende Hämoglobin oder Hämatokrit sowie das Gesamtprotein zu bestimmen.
-(2) Unmittelbar vor jeder Gewinnung von korpuskulären Bestandteilen mittels Auftrennung unmittelbar am Spender sind Blutdruck, Pulsfrequenz und Körperkerntemperatur zu kontrollieren. Zusätzlich sind im Rahmen jeder Gewinnung von korpuskulären Bestandteilen Hämoglobin- oder Hämatokrit und das Blutbild zu bestimmen sowie nach der Gewinnung die Thrombozyten- und Leukozytenanzahl zu ermitteln.
+**Eingeschränkte Eignungsuntersuchung (Tauglichkeitsuntersuchung)**
+§ 8. (1) Unmittelbar vor jeder Gewinnung von Plasma sind Blutdruck, Pulsfrequenz und Körperkerntemperatur zu kontrollieren. Zusätzlich sind im Rahmen der Plasmaspende Hämoglobin sowie das Gesamtprotein zu bestimmen.
+(2) Unmittelbar vor jeder Gewinnung von korpuskulären Bestandteilen mittels Auftrennung unmittelbar am Spender sind Blutdruck, Pulsfrequenz und Körperkerntemperatur zu kontrollieren. Zusätzlich sind im Rahmen jeder Gewinnung von korpuskulären Bestandteilen Hämoglobin- und das Blutbild zu bestimmen sowie nach der Gewinnung die Thrombozyten- und Leukozytenanzahl zu ermitteln.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40065555","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
@@ -266,21 +257,33 @@ zulässig.
 - 2. der gemäß Abs. 1 Z 8 ermittelte Befund eine Immunaktivierung anzeigt.
 (4) Ergibt die gemäß Abs. 1 Z 2 durchgeführte Untersuchung auf irreguläre erythrozytäre Antikörper ein positives Untersuchungsergebnis, so darf das Plasma zur Herstellung von Plasmaderivaten verwendet werden, die korpuskulären Bestandteile sind entsprechend zu kennzeichnen.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12143393","since":"1999-03-31"} -->
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40114882","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
 
-**Übergangs- und Schlußbestimmungen *1)**
-§13. (1) Die Verwendung von Formblättern und Vordrucken ist zulässig.
-(2) Formblätter und Vordrucke müssen ehestmöglich, spätestens jedoch am 1.Juli 1999 dieser Verordnung entsprechen.
----------------------------------------------------------------------
-*1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22.Juni 1998, Richtlinie, die das 83/189/EWG-Verfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission kodifiziert, unter Notifikationsnummer 98/536/A notifiziert.
+§12a. (1) Der Bundesminister für Gesundheit hat im Internet auf der Home-Page des Bundesministeriums für Gesundheit kundzumachen, wenn auf Grund der Pandemie mit Influenza A(H1N1) die ernsthafte Gefahr eines Versorgungsengpasses mit Blut oder Blutbestandteilen besteht oder ein solcher bereits eingetreten ist.
+(2) Wenn auf Grund der Pandemie mit Influenza A(H1N1) die ernsthafte Gefahr eines Versorgungsengpasses mit Blut oder Blutbestandteilen besteht oder ein solcher bereits eingetreten ist und dies gemäß Abs.1 kundgemacht wurde, können bis zu einer Kundmachung nach Abs.3
+- 1. abweichend von §4 Abs.2 Z2 Personen zur Spende herangezogen werden, wenn der Hämoglobinwert für Männer mindestens 13 g/100 ml und für Frauen mindestens 12 g/100 ml beträgt, und
+- 2. abweichend von §6 Abs.2 Z23 Personen zur Spende herangezogen werden, deren Symptome einer grippeähnlichen Erkrankung seit sieben Tagen abgeklungen sind.
+(3) Der Bundesminister für Gesundheit hat im Internet auf der Home-Page des Bundesministeriums für Gesundheit kundzumachen, wenn ein Versorgungsengpass nach Abs.1 nicht mehr besteht.
+(4) Der Bundesminister für Gesundheit informiert die Europäische Kommission über Kundmachungen nach Abs.1 unter Angabe einer Begründung, warum das Ausmaß eines bereits eingetretenen oder drohenden Versorgungsengpasses die Abweichungen nach Abs.2 erforderlich macht und nach welchen Kriterien diese bewertet wurden. Der Bundesminister für Gesundheit informiert die Europäische Kommission auch über den Wegfall eines Versorgungsengpasses.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40114880","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
+
+**Übergangs- und Schlußbestimmungen 1)**
+§ 13. (1) Die Verwendung von Formblättern und Vordrucken ist zulässig.
+(2) Formblätter und Vordrucke müssen ehestmöglich, spätestens jedoch am 1. Juli 1999 dieser Verordnung entsprechen.
+(3) § 12a tritt mit Ablauf des 30. Juni 2010 außer Kraft.
+________________________________________
+1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, Richtlinie, die das 83/189/EWG-Verfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission kodifiziert, unter Notifikationsnummer 98/536/A notifiziert.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40065557","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"§ 14","id":"NOR40114881","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
 
-§14. Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27.Jänner 2003 hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr.L033 vom 8.2.2002,S 0030-0040),
-- 2. Richtlinie 2004/33/EG der Kommission vom 22.März 2004 zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr.L091 vom 30.3.2004,S 0025-0039).
+§ 14. Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27. Jänner 2003 hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr. L 033 vom 8.2.2002, S 0030-0040),
+- 2. Richtlinie 2004/33/EG der Kommission vom 22. März 2004 zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr. L 091 vom 30.3.2004, S 0025-0039) und
+- 3. Richtlinie 2009/135/EG der Kommission vom 3. November 2009 mit vorübergehenden Ausnahmeregelungen für bestimmte Eignungskriterien für die Spender von Vollblut und Blutbestandteilen in Anhang III der Richtlinie 2004/33/EG im Zusammenhang mit der Gefahr eines durch die Influenza-A(H1N1)-Pandemie verursachten Versorgungsengpasses (ABl. Nr. L 288 vom 4.11.2009, S 0007-0009).
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40149134","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
