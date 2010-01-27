@@ -183,15 +183,6 @@ language_status: "official"
 **Vollziehung**
 § 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 3 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 5 und 13 Abs. 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR40104431","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
-
-**Inkrafttreten**
-§20. (1) Die §§7 Abs.4 und 12 Abs.10 in der Fassung des Bundesgesetzes BGBl.I Nr.98/2001, treten mit 1.Jänner 2002 in Kraft.
-(2) §1 Abs.1 und 2, §2, §4 Abs.4 und 5, §7 Abs.1 und 3, §12 Abs.2 und 4, §13 Abs.6 und §19 letzter Satz in der Fassung des Bundesgesetzes BGBl.I Nr.90/2003 treten mit 1.Jänner 2004 in Kraft.
-(3) Die §§1 Abs.2, 2, 4, 5, 12, 13 Abs.6 und 7, 15 Abs.2 und 3, 16 Abs.2, 19, die Anlage 1 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.I Nr.28/2007 treten mit 1.Juli 2007 in Kraft. §18 samt Überschrift tritt mit Ablauf des 30.Juni 2007 außer Kraft.
-(4) Die §§2 Abs.3 und 4, 4 Abs.1, 5 und 7, 5 Abs.1 und 5, 13 Abs.2, die Überschrift zu §20, die Anlage sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl.I Nr.11/2009 treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt die bisherige Anlage 2 außer Kraft.
-
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40104432","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
 
