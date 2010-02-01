@@ -62,60 +62,62 @@ language_status: "official"
 (4) Wenn für das sichere Verwenden, Einspannen oder Befestigen von Werkzeugen die Kenntnis besonderer Daten erforderlich ist, wie höchstzulässige Drehzahl, Abmessungen, Angaben über zu bearbeitende Werkstoffe oder Lager- und Ablauffristen, sind die ArbeitnehmerInnen über diese Daten zu informieren. Erforderlichenfalls sind diese Informationen den ArbeitnehmerInnen zur Verfügung zu stellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40008121","since":"2000-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40116543","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Unterweisung**
-§5. (1) Wenn die Verwendung eines Arbeitsmittels mit einer Gefahr für Sicherheit und Gesundheit von ArbeitnehmerInnen verbunden ist, müssen ArbeitgeberInnen dafür sorgen, dass alle ArbeitnehmerInnen, die diese Arbeitsmittel verwenden, eine angemessene Unterweisung im Sinne des §14 ASchG erhalten.
-(2) Die Unterweisung vor der erstmaligen Verwendung von Arbeitsmitteln im Sinne des §14 Abs.2 Z1 und Z3 ASchG muss zumindest beinhalten:
+§ 5. (1) Wenn die Verwendung eines Arbeitsmittels mit einer Gefahr für Sicherheit und Gesundheit von ArbeitnehmerInnen verbunden ist, müssen ArbeitgeberInnen dafür sorgen, dass alle ArbeitnehmerInnen, die diese Arbeitsmittel verwenden, eine angemessene Unterweisung im Sinne des § 14 ASchG erhalten.
+(2) Die Unterweisung vor der erstmaligen Verwendung von Arbeitsmitteln im Sinne des § 14 Abs. 2 Z 1 und Z 3 ASchG muss zumindest beinhalten:
 - 1. Inbetriebnahme, Verwendung,
 - 2. gegebenenfalls Auf- und Abbau,
 - 3. Beseitigen von Störungen im Arbeitsablauf der Arbeitsmittel,
 - 4. erforderlichenfalls Rüsten der Arbeitsmittel,
 - 5. für den jeweiligen Verwendungszweck vorgesehene Schutzeinrichtungen,
 - 6. notwendige Schutzmaßnahmen.
-(3) Die Unterweisung nach Abs.2 Z1 kann entfallen, soweit die zu unterweisenden ArbeitnehmerInnen im Rahmen ihrer Ausbildung oder ihrer bisherigen beruflichen Tätigkeit ausreichende Kenntnisse über die Arbeitsweise und Verwendung der jeweiligen Arbeitsmittel erworben haben.
-(4) Die wiederkehrende Unterweisung im Sinne des §14 Abs.2 ASchG muss zumindest beinhalten:
+(3) Die Unterweisung nach Abs. 2 Z 1 kann entfallen, soweit die zu unterweisenden ArbeitnehmerInnen im Rahmen ihrer Ausbildung oder ihrer bisherigen beruflichen Tätigkeit ausreichende Kenntnisse über die Arbeitsweise und Verwendung der jeweiligen Arbeitsmittel erworben haben.
+(4) Die wiederkehrende Unterweisung im Sinne des § 14 Abs. 2 ASchG muss zumindest beinhalten:
 - 1. für den jeweiligen Verwendungszweck vorgesehene Schutzeinrichtungen,
 - 2. notwendige Schutzmaßnahmen.
 (5) ArbeitgeberInnen müssen dafür sorgen, dass die mit Instandsetzungs-, Umbau-, Instandhaltungs- und Wartungsarbeiten betrauten ArbeitnehmerInnen eine angemessene besondere Unterweisung erhalten.
-(6) Bei den Unterweisungen sind Betriebsanleitungen der Hersteller und innerbetriebliche Betriebsanweisungen zu berücksichtigen. Diese Unterlagen sind den ArbeitnehmerInnen zur Verfügung zu stellen.
+(6) Bei den Unterweisungen sind Bedienungsanleitungen der Hersteller und innerbetriebliche Betriebsanweisungen zu berücksichtigen. Diese Unterlagen sind den ArbeitnehmerInnen zur Verfügung zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40008122","since":"2000-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40116544","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Prüfpflichten**
-§6. (1) Arbeitsmittel dürfen nur verwendet werden, wenn die für sie erforderlichen Prüfungen durchgeführt wurden. Dies gilt für
+§ 6. (1) Arbeitsmittel dürfen nur verwendet werden, wenn die für sie erforderlichen Prüfungen durchgeführt wurden. Dies gilt für
 - 1. Abnahmeprüfungen, wiederkehrende Prüfungen, Prüfungen nach außergewöhnlichen Ereignissen und Prüfungen nach Aufstellung im Sinne dieser Verordnung,
 - 2. Erstprüfungen bzw. Prüfungen für das rechtmäßige Inverkehrbringen und die erste Betriebsprüfung bei Druckgeräten,
 - 3. Periodische Kontrollen bzw. wiederkehrende Untersuchungen und Überprüfungen bei Druckgeräten (Dampfkesseln, Druckbehältern, Versandbehältern und Rohrleitungen),
-- 4. Abnahmeprüfungen und regelmäßige Überprüfungen bei Aufzügen.
+- 4. Abnahmeprüfungen und regelmäßige Überprüfungen bei überwachungspflichtigen Hebeanlagen, die unter die Hebeanlagen-Betriebsverordnung 2009, BGBl. II Nr. 210/2009, fallen.
 (2) Werden bei der Prüfung Mängel festgestellt, darf das Arbeitsmittel erst nach der Mängelbehebung benutzt werden.
-(3) Werden bei einer wiederkehrenden Prüfung Mängel des Arbeitsmittels festgestellt, darf das Arbeitsmittel abweichend von Abs.2 auch vor Mängelbehebung wieder benutzt werden, wenn
+(3) Werden bei einer wiederkehrenden Prüfung Mängel des Arbeitsmittels festgestellt, darf das Arbeitsmittel abweichend von Abs. 2 auch vor Mängelbehebung wieder benutzt werden, wenn
 - 1. die Person, die die Prüfung durchgeführt hat, im Prüfbefund schriftlich festhält, dass das Arbeitsmittel bereits vor Mängelbehebung wieder benutzt werden darf und
 - 2. die betroffenen ArbeitnehmerInnen über die Mängel des Arbeitsmittels informiert wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40035118","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40116545","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Abnahmeprüfung**
 § 7. (1) Folgende Arbeitsmittel sind vor der ersten Inbetriebnahme einer Abnahmeprüfung zu unterziehen:
-- 1. Krane einschließlich Ladekrane auf Fahrzeugen, ausgenommen schienengebundene und nicht schienengebundene Fahrzeugkrane (Mobilkrane),
+- 1. Krane einschließlich Ladekrane auf Fahrzeugen, ausgenommen
+  - a. schienengebundene und nicht schienengebundene Fahrzeugkrane (Mobilkrane),
+  - b. Turmdrehkrane,
 - 2. sonstige kraftbetriebene Arbeitsmittel zum Heben von Lasten, die vor der Verwendung eingebaut oder montiert werden müssen,
 - 3. durch mechanische oder elektronische Führungs- bzw. Leitsysteme geführte Regalbediengeräte,
 - 4. Fahrzeughebebühnen,
 - 5. auf Fahrzeugen aufgebaute Ladebordwände,
 - 6. kraftbetriebene Anpassrampen,
-- 7. fest montierte Hubtische mit einer Tragfähigkeit über 10 kN oder wenn eine Hubhöhe über 2 m erreicht werden kann,
+- 7. fest montierte Hubtische zur ausschließlichen Beförderung von Gütern mit einer Tragfähigkeit über 10 kN oder wenn eine Hubhöhe über 2 m erreicht werden kann,
 - 8. Arbeitskörbe für Krane, Hubstapler und mechanische Leitern, wenn die Verwendung vom Hersteller oder Inverkehrbringer des Kranes, Hubstaplers oder der mechanischen Leiter nicht vorgesehen ist,
 - 9. Arbeitsmittel, die vor der Verwendung am Einsatzort aus Einzelteilen zusammengebaut oder an Teilen der Umgebung, wie Gebäuden, montiert werden müssen, zum Heben von ArbeitnehmerInnen oder von Lasten und ArbeitnehmerInnen (zB Fassadenbefahrgeräte, Mastkletterbühnen, Bauaufzüge mit Personenbeförderung, Einrichtungen zur Beförderung von ArbeitnehmerInnen im Schornsteinbau),
-- 10. Fahrtreppen, Fahrsteige,
-- 11. kraftbetriebene Türen und Tore,
+(Anm.: Z 10 aufgehoben durch BGBl. II Nr. 21/2010)
+- 11. kraftbetriebene Türen und Tore, einschließlich solcher von Fahrzeugen,
 - 12. Tore, die sich nach oben öffnen, mit einer Torblattfläche über 10 m²,
-- 13. Materialseilbahnen, auf die das Eisenbahngesetz 1957, BGBl. Nr. 60, auf Grund des § 9 Eisenbahngesetz 1957 keine Anwendung findet,
+- 13. Materialseilbahnen, auf die das Seilbahngesetz 2003, BGBl. I Nr. 103/2003, aufgrund § 3 Z 2 und 3 SeilbG 2003 keine Anwendung findet,
 - 14. Bagger und Radlader zum Heben von Einzellasten, die vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind,
 - 15. fahrbare und verfahrbare Hängegerüste,
-- 16. Förderanlagen für Untertagebauarbeiten (zB Schachtbefahrungsanlagen, Schrägaufzüge),
-- 17. sonstige Geräte und Anlagen für Untertagebauarbeiten, auf denen ArbeitnehmerInnen transportiert oder von denen aus Arbeiten durchgeführt werden.
+- 16. Förderanlagen für Untertagebauarbeiten (zB Schachtbefahrungsanlagen, Schrägaufzüge).
+(Anm.: Z 17 aufgehoben durch BGBl. II Nr. 21/2010)
 (2) Die Abnahmeprüfung muss mindestens folgende Prüfinhalte umfassen:
 - 1. Prüfung des ordnungsgemäßen Zustandes, der korrekten Montage und der Stabilität,
 - 2. Prüfung der Steuer- und Kontrolleinrichtungen,
@@ -127,36 +129,37 @@ language_status: "official"
 (3) Für Abnahmeprüfungen sind heranzuziehen:
 - 1. ZiviltechnikerInnen einschlägiger Fachgebiete, insbesondere für Maschinenbau oder Elektrotechnik, oder
 - 2. zugelassene Prüfstellen gemäß § 71 Abs. 5 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194, im Rahmen ihrer Zuständigkeit, oder
-- 3. akkreditierte Prüf- und Überwachungsstellen nach dem Akkreditierungsgesetz (AkkG), BGBl. Nr. 468/1992, im Rahmen ihrer Befugnisse.
-(4) Für Abnahmeprüfungen nach Abs. 1 Z 2, 4, 5, 6, 7, 10, 11 und 12 dürfen auch Technische Büros einschlägiger Fachrichtung im Rahmen ihrer Befugnisse und AufzugsprüferInnen gemäß § 25 der Aufzüge-Sicherheitsverordnung 1996 (ASV 1996), BGBl. Nr. 780, herangezogen werden. Gleiches gilt für Krane mit einer Tragfähigkeit unter 50 kN, wenn das höchst zulässige Lastmoment unter 100 kNm liegt.
+- 3. akkreditierte Prüf- und Überwachungsstellen nach dem Akkreditierungsgesetz (AkkG), BGBl. Nr. 468/1992, im Rahmen ihrer Befugnisse oder
+- 4. Ingenieurbüros (Beratende Ingenieure) einschlägiger Fachrichtung im Rahmen ihrer Befugnisse.
+(4) Für Abnahmeprüfungen nach Abs. 1 Z 2, 4, 5, 6, 7, 10, 11 und 12 dürfen auch Inspektionsstellen für überwachungsbedürftige Hebeanlagen gemäß § 15 der Hebeanlagen-Betriebsverordnung 2009, BGBl. II Nr. 210/2009, herangezogen werden. Gleiches gilt für Krane mit einer Tragfähigkeit unter 50 kN, wenn das höchst zulässige Lastmoment unter 100 kNm liegt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40035119","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40116546","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Wiederkehrende Prüfung**
-§8. (1) Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen:
+§ 8. (1) Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen:
 - 1. Krane einschließlich Ladekrane auf Fahrzeugen, schienengebundene und nicht schienengebundene Fahrzeugkrane (Mobilkrane),
 - 2. sonstige kraftbetriebene Arbeitsmittel zum Heben von Lasten, Winden und Zuggeräte,
 - 3. durch mechanische oder elektronische Führungs- bzw. Leitsysteme geführte Regalbediengeräte,
-- 4. Hubtische,
+- 4. Hubtische zur ausschließlichen Beförderung von Gütern,
 - 5. Fahrzeughebebühnen,
 - 6. auf Fahrzeugen aufgebaute Ladebordwände,
 - 7. kraftbetriebene Anpassrampen,
-- 8. Fahrtreppen, Fahrsteige,
-- 9. kraftbetriebene Türen und Tore,
+(Anm.: Z 8 aufgehoben durch BGBl. II Nr. 21/2010)
+- 9. kraftbetriebene Türen und Tore, einschließlich solcher von Fahrzeugen,
 - 10. Tore, die sich nach oben öffnen, mit einer Torblattfläche über 10 m²,
-- 11. Materialseilbahnen, auf die das Eisenbahngesetz1957, BGBl. Nr.60, auf Grund des §9 Eisenbahngesetz1957 keine Anwendung findet,
+- 11. Materialseilbahnen, auf die das Seilbahngesetz 2003, BGBl. I Nr. 103/2003, aufgrund § 3 Z 2 und 3 SeilbG 2003 keine Anwendung findet,
 - 12. Bagger und Radlader zum Heben von Einzellasten,
 - 13. Lastaufnahmeeinrichtungen und Anschlagmittel für Lasten oder Arbeitskörbe,
-- 14. selbstfahrende Arbeitsmittel, ausgenommen Fahrzeuge, für die eine Prüfpflicht nach dem Kraftfahrgesetz1967 (KFG1967), BGBl. Nr.267, besteht,
+- 14. selbstfahrende Arbeitsmittel, ausgenommen Fahrzeuge, für die eine Prüfpflicht nach dem Kraftfahrgesetz 1967 (KFG 1967), BGBl. Nr. 267, besteht,
 - 15. Arbeitsmittel zum Heben von ArbeitnehmerInnen oder von Lasten und ArbeitnehmerInnen,
 - 16. Arbeitskörbe,
 - 17. Hubstapler mit hubbewegtem Fahrerplatz,
 - 18. Befahr- und Rettungseinrichtungen,
 - 19. mechanische Leitern,
 - 20. Stetigförderer, ausgenommen Förderbänder und Rollenbahnen unter 5 m Förderlänge,
-- 21. Feuerungsanlagen für flüssige oder gasförmige Brennstoffe,
-- 22. Pressen, Stanzen und Spritzgießmaschinen mit Handbeschickung oder Handentnahme,
+- 21. Feuerungsanlagen für flüssige oder gasförmige Brennstoffe mit mehr als 30 kW Nennwärmeleistung,
+- 22. kraftbetriebene Pressen, Stanzen und Spritzgießmaschinen mit Handbeschickung oder Handentnahme,
 - 23. Bolzensetzgeräte,
 - 24. fahrbare und verfahrbare Hängegerüste,
 - 25. Förderanlagen für Untertagebauarbeiten (zB Schachtbefahrungsanlagen, Schrägaufzüge),
@@ -168,14 +171,12 @@ language_status: "official"
 - 2. Einstellung von sicherheitsrelevanten Bauteilen und Sicherheitseinrichtungen wie Lastkontrolleinrichtungen, Bewegungsbegrenzungen,
 - 3. Funktionsprüfung sicherheitsrelevanter Bauteile wie Schalteinrichtungen, Notausschaltvorrichtungen, Lichtschranken, Bewegungssensoren, Kontaktleisten, Schaltmatten, Warn- und Signaleinrichtungen, Verriegelungen,
 - 4. bei Arbeitskörben auch die Eignung des Arbeitsmittels (Kran, Hubstapler oder mechanische Leiter), mit dem der Arbeitskorb gehoben wird.
-(3) Für wiederkehrende Prüfungen von Arbeitsmitteln sind Personen nach §7 Abs.3 oder nach §7 Abs.4 heranzuziehen. Für wiederkehrende Prüfungen nach Abs.1 Z1 bis 14 und Z19 bis 23 dürfen auch sonstige geeignete fachkundige Personen herangezogen werden.
-(4) Wenn wiederkehrende Prüfungen nach Abs.1 Z1, 2, 3, 5, 9, 12 und 19 durch fachkundige Betriebsangehörige durchgeführt werden, ist abweichend von Abs.3 mindestens jedes vierte Jahr
-- 1. eine Person nach §7 Abs.3 oder §7 Abs.4 heranzuziehen,
+(3) Für wiederkehrende Prüfungen von Arbeitsmitteln sind Personen nach § 7 Abs. 3 oder nach § 7 Abs. 4 heranzuziehen. Für wiederkehrende Prüfungen nach Abs. 1 Z 1 bis 14 und Z 19 bis 23 dürfen auch sonstige geeignete fachkundige Personen herangezogen werden. Für wiederkehrende Prüfungen nach Abs. 1 Z 26 und 27 dürfen auch sonstige geeignete fachkundige Personen, die vom Hersteller eingeschult wurden, herangezogen werden.
+(4) Wenn wiederkehrende Prüfungen nach Abs. 1 Z 1, 2, 3, 5, 9, 12 und 19 durch fachkundige Betriebsangehörige durchgeführt werden, ist abweichend von Abs. 3 mindestens jedes vierte Jahr
+- 1. eine Person nach § 7 Abs. 3 oder § 7 Abs. 4 heranzuziehen,
 - 2. dafür zu sorgen, dass die fachkundigen Betriebsangehörigen dieser Prüfung beigezogen werden oder durch die PrüferInnen über allfällige Neuerungen auf dem Gebiet der Prüfinhalte oder Methoden für die Durchführung dieser Prüfung (zB durch Weitergabe des Prüfbefundes) informiert werden.
-(5) Abweichend von Abs.3 und Abs.4 gilt auf Baustellen:
-- 1. Für die wiederkehrenden Prüfungen nach Abs.1 Z15, 24, 25, 26 und 27 sind Personen nach §7 Abs.3 heranzuziehen.
-- 2. Für die wiederkehrenden Prüfungen nach Abs.1 Z19 sind Personen nach §7 Abs.3 oder §7 Abs.4 heranzuziehen.
-(6) Eine Prüfung nach außergewöhnlichen Ereignissen nach §9 ersetzt eine wiederkehrende Prüfung, die sonst durchzuführen wäre.
+(5) Abs. 4 ist für wiederkehrende Prüfungen von Türen und Toren nach Abs. 1 Z 9 dann nicht anzuwenden, wenn die Tür bzw. das Tor sich in einem Fahrzeug befindet und die wiederkehrende Prüfung der Tür bzw. des Tors im Rahmen der wiederkehrenden Prüfung des Fahrzeugs erfolgt.
+(6) Eine Prüfung nach außergewöhnlichen Ereignissen nach § 9 ersetzt eine wiederkehrende Prüfung, die sonst durchzuführen wäre.
 (7) Werden Arbeitsmittel, die wiederkehrend zu prüfen sind, mehr als 15 Monate nicht verwendet, so ist die wiederkehrende Überprüfung vor der nächsten Verwendung durchzuführen.
 
 ## § 9
@@ -219,15 +220,15 @@ language_status: "official"
 (5) Eine wiederkehrende Prüfung nach § 8 ersetzt die sonst bei einer Prüfung nach Aufstellung durchzuführende Funktions- und Sichtkontrolle.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40035121","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40116547","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Prüfbefund, Prüfplan**
-§11. (1) Die Ergebnisse folgender Prüfungen sind in einem Prüfbefund festzuhalten:
+§ 11. (1) Die Ergebnisse folgender Prüfungen sind in einem Prüfbefund festzuhalten:
 - 1. Abnahmeprüfungen,
 - 2. wiederkehrende Prüfungen,
 - 3. Prüfungen nach außergewöhnlichen Ereignissen,
 - 4. Prüfung nach Aufstellung von Kranen, die vor der Verwendung am Einsatzort aus Einzelteilen zusammengebaut werden müssen, wie zB Turmdrehkrane, Fahrzeugkrane (Mobilkrane) mit getrennt angeliefertem Zusatzausleger, Fahrzeugkrane (Mobilkrane) mit zerlegt angeliefertem Gittermast,
-- 5. Prüfung nach Aufstellung von Kranen mit Arbeitskörben auf Baustellen, ausgenommen gleislose und gleisgebundene Fahrzeugkrane (Mobilkrane) und Ladekrane auf Fahrzeugen mit Arbeitskörben,
+- 5. Prüfung nach Aufstellung von Kranen mit Arbeitskörben auf Baustellen, ausgenommen schienengebundene und nicht schienengebundene Fahrzeugkrane (Mobilkrane) und Ladekrane auf Fahrzeugen mit Arbeitskörben,
 - 6. Prüfung nach Aufstellung von Arbeitsmitteln zum Heben von ArbeitnehmerInnen auf Baustellen, die vor der Verwendung am Einsatzort aus Einzelteilen zusammengebaut oder an Teilen der Umgebung, wie Gebäuden, montiert werden müssen (zB Fassadenbefahrgeräte, Mastkletterbühnen, Hängebühnen, Dachdeckerfahrstühle, Bauaufzüge mit Personenbeförderung),
 - 7. Prüfung nach Aufstellung von sonstigen kraftbetriebenen Arbeitsmitteln zum Heben von Lasten, Winden und Zuggeräten auf Baustellen, die vor der Verwendung am Einsatzort aus Einzelteilen zusammengebaut werden müssen,
 - 8. Prüfung nach Aufstellung von fahrbaren und verfahrbaren Hängegerüsten,
@@ -239,12 +240,12 @@ language_status: "official"
 - 4. Ergebnis der Prüfung,
 - 5. Angaben über die Prüfinhalte.
 (3) Die Prüfbefunde sind von den ArbeitgeberInnen bis zum Ausscheiden des Arbeitsmittels aufzubewahren. Am Einsatzort des Arbeitsmittels müssen Prüfbefunde oder Kopien über die letzte Abnahmeprüfung, über die wiederkehrenden Prüfungen und über die Prüfungen nach Aufstellung vorhanden sein.
-(3a) Abs.3 zweiter Satz gilt nicht, wenn lediglich für die wiederkehrenden Prüfungen eines Arbeitsmittels ein Prüfbefund erforderlich ist und am Arbeitsmittel eine Prüfplakette angebracht ist, die
+(3a) Abs. 3 zweiter Satz gilt nicht, wenn lediglich für die wiederkehrenden Prüfungen eines Arbeitsmittels ein Prüfbefund erforderlich ist und am Arbeitsmittel eine Prüfplakette angebracht ist, die
 - 1. das Datum der letzten wiederkehrenden Prüfung aufweist,
 - 2. eine eindeutige Zuordnung zum Prüfbefund des Arbeitsmittels aufweist,
 - 3. unverwischbar und gut lesbar beschriftet ist,
 - 4. an gut sichtbarer Stelle am Arbeitsmittel angebracht ist.
-(4) Für folgende Arbeitsmittel ist ein Prüfplan gemäß §37 Abs.5 ASchG zu erstellen:
+(4) Für folgende Arbeitsmittel ist ein Prüfplan gemäß § 37 Abs. 5 ASchG zu erstellen:
 - 1. Arbeitsmittel, die vor der Verwendung am Einsatzort aus Einzelteilen zusammengebaut werden müssen zum Heben von ArbeitnehmerInnen oder von Lasten und ArbeitnehmerInnen, wie insbesondere Fassadenbefahrgeräte, Mastkletterbühnen, Hängebühnen, Hängegerüste,
 - 2. Krane und mechanische Leitern mit Arbeitskörben auf Baustellen.
 
@@ -440,22 +441,22 @@ language_status: "official"
 - 3. Der Arbeitskorb, dessen Befestigung auf der Hubvorrichtung sowie der Hubstapler sind nach jeder neuerlichen Montage des Korbes durch eine geeignete fachkundige Person auf ordnungsgemäßen Zustand zu überprüfen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40035123","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40116548","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Selbstfahrende Arbeitsmittel, Ladevorrichtungen**
-§23. (1) Durch geeignete Maßnahmen ist für eine sichere Abwicklung des innerbetrieblichen Verkehrs mit selbstfahrenden Arbeitsmitteln zu sorgen. Insbesondere sind geeignete Maßnahmen festzulegen und durchzuführen, um eine Gefährdung der ArbeitnehmerInnen durch Umkippen, Überrollen, Wegrollen oder Anstoßen des Arbeitsmittels oder durch einen Zusammenstoß von Arbeitsmitteln und einen Gefahr bringenden Kontakt von ArbeitnehmerInnen mit dem Arbeitsmittel zu verhindern.
-(2) Für die Benutzung von selbstfahrenden Arbeitsmitteln sind unter Berücksichtigung der betrieblichen Gegebenheiten schriftliche Betriebsanweisungen zu erstellen. Für die Einhaltung der Betriebsanweisungen ist zu sorgen. Durch diese Betriebsanweisungen sind die notwendigen Maßnahmen im Sinne des Abs.1 festzulegen, insbesondere Sicherheits- und Verkehrsregeln
+§ 23. (1) Durch geeignete Maßnahmen ist für eine sichere Abwicklung des innerbetrieblichen Verkehrs mit selbstfahrenden Arbeitsmitteln zu sorgen. Insbesondere sind geeignete Maßnahmen festzulegen und durchzuführen, um eine Gefährdung der ArbeitnehmerInnen durch Umkippen, Überrollen, Wegrollen oder Anstoßen des Arbeitsmittels oder durch einen Zusammenstoß von Arbeitsmitteln und einen Gefahr bringenden Kontakt von ArbeitnehmerInnen mit dem Arbeitsmittel zu verhindern.
+(2) Für die Benutzung von selbstfahrenden Arbeitsmitteln sind unter Berücksichtigung der betrieblichen Gegebenheiten schriftliche Betriebsanweisungen zu erstellen. Für die Einhaltung der Betriebsanweisungen ist zu sorgen. Durch diese Betriebsanweisungen sind die notwendigen Maßnahmen im Sinne des Abs. 1 festzulegen, insbesondere Sicherheits- und Verkehrsregeln
 - 1. für das Aufnehmen, die Sicherung, den Transport und das Absetzen von Lasten,
 - 2. für das Be- und Entladen des Arbeitsmittels,
 - 3. gegebenenfalls für den Transport von Personen,
 - 4. gegen die Inbetriebnahme des Arbeitsmittels durch Unbefugte,
 - 5. für den Fahrbetrieb,
 - 6. für die In- und Außerbetriebnahme.
-(3) Wird ein selbstfahrendes Arbeitsmittel auch für das Heben von Lasten eingesetzt, so ist in der Betriebsanweisung nach Abs.2 auch auf die Anforderungen nach §18 Abs.2 bis 8 Bedacht zu nehmen.
-(4) Mit dem Lenken eines selbstfahrenden Arbeitsmittels dürfen nur ArbeitnehmerInnen beschäftigt werden, die über eine Fahrbewilligung im Sinne des §33 verfügen und die besonders unterwiesen wurden.
+(3) Wird ein selbstfahrendes Arbeitsmittel auch für das Heben von Lasten eingesetzt, so ist in der Betriebsanweisung nach Abs. 2 auch auf die Anforderungen nach § 18 Abs. 2 bis 8 Bedacht zu nehmen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 21/2010)
 (5) Der Sicherheit dienende Vorrichtungen von Fahrzeugen, wie Bremsen, Beleuchtung und Warneinrichtungen, sind täglich bei der erstmaligen Inbetriebnahme durch die LenkerInnen zu überprüfen.
 (6) ArbeitnehmerInnen dürfen nur auf sicheren und für diesen Zweck ausgerüsteten Plätzen befördert werden.
-(7) Soweit sich aus §35 Abs.1 Z2 ASchG in Verbindung mit der Bedienungsanleitung nicht etwas anderes ergibt, darf die Fahrgeschwindigkeit 2,5 m/s nicht überschreiten, wenn ArbeitnehmerInnen Arbeiten von selbstfahrenden Arbeitsmitteln aus durchführen müssen.
+(7) Soweit sich aus § 35 Abs. 1 Z 2 ASchG in Verbindung mit der Bedienungsanleitung nicht etwas anderes ergibt, darf die Fahrgeschwindigkeit 2,5 m/s nicht überschreiten, wenn ArbeitnehmerInnen Arbeiten von selbstfahrenden Arbeitsmitteln aus durchführen müssen.
 (8) Besteht die Gefahr eines Brandes durch selbstfahrende Arbeitsmittel oder Ladungen, sind die Arbeitsmittel mit entsprechenden Brandbekämpfungseinrichtungen auszurüsten. Dies gilt nicht, wenn am Einsatzort ausreichend nahe Brandbekämpfungseinrichtungen vorhanden sind.
 (9) Für die Verwendung von Ladevorrichtungen, wie Gleitschienen, Gleitpfosten oder Ladebrücken, gilt Folgendes:
 - 1. Sie dürfen nur verwendet werden, wenn sie genügend tragfähig sind.
@@ -506,10 +507,10 @@ language_status: "official"
 - 2. Verkleidungen oder Verdeckungen vorhanden sind, die ein Hineinlangen in den Stempelweg verhindern.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40035124","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40116549","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
-Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
-§26. (1) Durch geeignete Schutzmaßnahmen ist dafür zu sorgen, dass bei der Benutzung von Geräten für autogenes Schweißen, Schneiden und verwandte Verfahren durch ArbeitnehmerInnen Brand- und Explosionsgefahren verhindert werden.
+**Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren**
+§ 26. (1) Durch geeignete Schutzmaßnahmen ist dafür zu sorgen, dass bei der Benutzung von Geräten für autogenes Schweißen, Schneiden und verwandte Verfahren durch ArbeitnehmerInnen Brand- und Explosionsgefahren verhindert werden.
 (2) Bei Benutzung von Geräten für autogenes Schweißen, Schneiden und verwandte Verfahren gilt Folgendes:
 - 1. Die mit Sauerstoff in Berührung kommenden Armaturen sind fettfrei zu halten.
 - 2. Neue Schläuche sind vor ihrer Benutzung durch Ausblasen zu reinigen. Die Schläuche dürfen auf den Tüllen nur mit geeigneten Schlauchklemmen befestigt werden.
@@ -517,16 +518,17 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 - 4. Wird in engen Räumen autogen geschweißt oder geschnitten, so sind bei längerer Unterbrechung der Arbeiten die Brenner und ihre Zuleitungen aus den engen Bereichen zu entfernen.
 - 5. Ein Ableuchten der Apparate, Leitungen und Druckregler mit offener Flamme ist unzulässig.
 - 6. Druckgasflaschen sind gegen Umfallen und unzulässige Erwärmung zu sichern.
-(3) Bei Benutzung von Acetylen-Verbrauchsanlagen gilt zusätzlich zu Abs.2 Folgendes:
+(3) Bei Benutzung von Acetylen-Verbrauchsanlagen gilt zusätzlich zu Abs. 2 Folgendes:
 - 1. Während der Entnahme müssen bei handradlosen Flaschenventilen die Ventilschlüssel aufgesteckt bleiben.
 - 2. Im Bereich von Acetylen-Flaschen ist ein schwer entflammbarer Hitzeschutzhandschuh, bei mehr als drei parallel geschalteten Flaschen (Flaschenbatterien) überdies eine Löschdecke bereitzuhalten.
 - 3. Acetylen-Flaschen dürfen, sofern der Hersteller nicht etwas anderes vorgesehen hat, nur stehend transportiert, gelagert und verwendet werden. Eine liegende Verwendung von einzelnen Acetylen-Flaschen ist zulässig, wenn das Flaschenventil mindestens 40 cm höher liegt als der Flaschenfuß.
 - 4. Acetylen-Flaschen, in denen eine Acetylen-Zersetzung festgestellt oder vermutet wurde, sind, sofern dies gefahrlos möglich ist, zu kennzeichnen und von der weiteren Verwendung auszuschließen.
-(4) Für die Benutzung sind unter Berücksichtigung der betrieblichen Gegebenheiten und unter Beachtung der Abs.2 und 3 schriftliche Betriebsanweisungen zu erstellen. Für die Einhaltung der Betriebsanweisungen ist zu sorgen. Durch diese Betriebsanweisungen ist die sichere Verwendung der Anlagen zu regeln, insbesondere:
+(4) Die Unterweisung nach § 14 ASchG muss jährlich erfolgen und unter Berücksichtigung der betrieblichen Gegebenheiten, des Inhalts der Betriebsanleitungen der Hersteller und einschlägiger fachlicher Hinweise sowie unter Beachtung der Abs. 2 und 3 insbesondere umfassen:
 - 1. Anschließen der Druckregler,
 - 2. Einstellen und Betrieb der Anlage,
 - 3. Verhalten bei Störungen wie Flammenrückschlägen oder Flaschenbränden,
-- 4. Flaschenwechsel.
+- 4. Flaschenwechsel und Transport von Flaschen,
+- 5. Durchführung der Sichtkontrolle gemäß § 35 Abs. 3 Z 1 ASchG.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40008143","since":"2000-07-01"} -->
@@ -546,10 +548,10 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 (3) Es dürfen nur Handwerkzeuge verwendet werden, deren Griffe und Stiele den menschlichen Körpermaßen und Körperformen entsprechend gestaltet und mit dem übrigen Teil des Werkzeuges fest verbunden oder fest darin eingesetzt sind. Handmesser dürfen nur verwendet werden, wenn, soweit dies der Arbeitszweck zulässt, sie so gestaltet sind, dass die Hand nicht auf die Klinge abgleiten kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40008145","since":"2000-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40116550","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Bolzensetzgeräte**
-§29. (1) Für die Benutzung von Bolzensetzgeräten sind unter Berücksichtigung der betrieblichen Gegebenheiten schriftliche Betriebsanweisungen zu erstellen. Für die Einhaltung der Betriebsanweisungen ist zu sorgen. Durch die Betriebsanweisungen ist die sichere Benutzung der Bolzensetzgeräte zu regeln, insbesondere:
+§ 29. (1) Bei der Benutzung von Bolzensetzgeräten muss die Unterweisung nach § 14 ASchG jährlich erfolgen und unter Berücksichtigung der betrieblichen Gegebenheiten, des Inhalts der Betriebsanleitungen der Hersteller und einschlägiger fachlicher Hinweise insbesondere umfassen:
 - 1. Aufbewahrung von Bolzensetzgeräten, Bolzen und Treibladungen,
 - 2. Aufnehmen, Laden, Tragen, Zureichen und Entladen von Bolzensetzgeräten,
 - 3. Maßnahmen bei Ladehemmungen und zum Beseitigen von Kartuschenversagern,
@@ -582,13 +584,13 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 - 2. Offenes Feuer und Licht und sonstige Zündquellen dürfen beim Nachfüllen von flüssigem Kraftstoff nicht vorhanden sein. Kraftstoff mit einem Flammpunkt unter 55 ºC darf nur bei stillstehendem Motor nachgefüllt werden, soweit nicht durch besondere Maßnahmen eine Entzündungsgefahr ausgeschlossen ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40008149","since":"2000-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40116551","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Fahrbewilligung**
-§33. (1) Mit dem Führen von Kranen und mit dem Lenken eines selbstfahrenden Arbeitsmittels dürfen nur ArbeitnehmerInnen beschäftigt werden, die über eine Fahrbewilligung der ArbeitgeberInnen verfügen.
-(2) Die Fahrbewilligung darf erst nach einer auf das betreffende Arbeitsmittel abgestimmten besonderen Unterweisung der ArbeitnehmerInnen erteilt werden.
-(3) Werden in einer Arbeitsstätte betriebsfremde ArbeitnehmerInnen für Tätigkeiten nach Abs.1 mit betriebseigenen Arbeitsmitteln eingesetzt, ist zusätzlich zur Fahrbewilligung der ArbeitgeberInnen dieser ArbeitnehmerInnen eine Fahrbewilligung der für die Arbeitsstätte verantwortlichen ArbeitgeberInnen erforderlich.
-(4) Die Fahrbewilligung ist durch die ArbeitgeberInnen zu entziehen, wenn Umstände bekannt werden, die glaubhaft erscheinen lassen, dass ArbeitnehmerInnen für Tätigkeiten nach Abs.1 nicht geeignet sind.
+§ 33. (1) Mit dem Führen von Kranen und mit dem Lenken eines selbstfahrenden Arbeitsmittels in Arbeitsstätten, auf Baustellen und auf auswärtigen Arbeitsstellen, auf denen die StVO nicht gilt, dürfen nur ArbeitnehmerInnen beschäftigt werden, die über eine Fahrbewilligung der ArbeitgeberInnen verfügen.
+(2) Die Fahrbewilligung darf erst nach einer auf das betreffende Arbeitsmittel abgestimmten besonderen Unterweisung der ArbeitnehmerInnen über die Inhalte der schriftlichen Betriebsanweisung nach § 19 Abs. 1 bzw. nach § 23 Abs. 2 erteilt werden.
+(3) Werden in einer Arbeitsstätte betriebsfremde ArbeitnehmerInnen für Tätigkeiten nach Abs. 1 mit betriebseigenen Arbeitsmitteln eingesetzt, ist zusätzlich zur Fahrbewilligung der ArbeitgeberInnen dieser ArbeitnehmerInnen eine Fahrbewilligung der für die Arbeitsstätte verantwortlichen ArbeitgeberInnen erforderlich.
+(4) Die Fahrbewilligung ist durch die ArbeitgeberInnen zu entziehen, wenn Umstände bekannt werden, die glaubhaft erscheinen lassen, dass ArbeitnehmerInnen für Tätigkeiten nach Abs. 1 nicht geeignet sind.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40035125","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
@@ -615,30 +617,34 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 (3) Für Mehrzweckleitern gelten die nachstehenden Bestimmungen jener Leiterart, an deren Stelle sie verwendet werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40008151","since":"2000-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40116552","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Festverlegte Leitern**
-§35. (1) Für festverlegte Leitern gelten ergänzend zu §34 Abs.1 folgende Sicherheits- und Gesundheitsanforderungen im Sinne des §33 Abs.3 Z2 ASchG:
+§ 35. (1) Für festverlegte Leitern gelten ergänzend zu § 34 Abs. 1 folgende Sicherheits- und Gesundheitsanforderungen im Sinne des § 33 Abs. 3 Z 2 ASchG:
 - 1. Festverlegte Leitern müssen um mindestens 1 m über die Ein- oder Ausstiegsstelle hinausragen, wenn nicht eine andere Vorrichtung ausreichend Gelegenheit zum Anhalten bietet.
 - 2. Leitern von mehr als 5 m Länge, deren Lage von der Lotrechten um nicht mehr als 15 Grad abweicht, sind ab einer Höhe von 3 m mit einer durchlaufenden Rückensicherung zu versehen (Leiterkorb). Ist infolge der Lage der Leiter ein Absturz über einen Höhenunterschied von mehr als 5 m möglich, ist bereits ab 2 m Höhe eine Rückensicherung erforderlich.
 - 3. Besteht zwischen Rückensicherung und dem Geländer des Standplatzes die Möglichkeit, bei einem Sturz von der Leiter mehr als 5 m seitlich über das Geländer hinaus abzustürzen, ist eine Sicherung gegen Absturz anzubringen.
-- 4. Rückensicherungen müssen eine Schlupfweite von 60 cm bis 75 cm haben und zumindest aus einem Querring bei jeder fünften Sprosse und mindestens drei durchgehenden vertikal verlaufenden Stäben bestehen.
-- 5. Leitern sind in Abständen von höchstens 10 m durch Plattformen zu unterteilen.
-(2) Eine Rückensicherung nach Abs.1 kann entfallen, wenn andere geeignete Einrichtungen als Schutz gegen Absturz verwendet werden, insbesondere ein Steigschutz.
+- 4. Rückensicherungen müssen eine Schlupfweite von 60 cm bis 75 cm haben und zumindest aus einem Querring bei jeder fünften Sprosse und mindestens fünf durchgehenden vertikal verlaufenden Stäben bestehen. Abweichend davon dürfen Rückensicherungen, die aus nur drei statt fünf durchgehenden vertikal verlaufenden Stäben bestehen, weiter verwendet werden, wenn die Leiter bereits vor dem in § 65 Abs. 4 genannten Zeitpunkt verwendet wurde.
+- 5. Leitern sind in Abständen von höchstens 10 m durch Plattformen zu unterteilen. Abweichend davon dürfen Leitern bis zu 25 m Leiterlänge ohne Plattformen verwendet werden, wenn dafür nur besonders unterwiesene, erfahrene und körperlich geeignete ArbeitnehmerInnen herangezogen werden, die einen Steigschutz verwenden.
+(2) Eine Rückensicherung nach Abs. 1 kann entfallen, wenn andere geeignete Einrichtungen als Schutz gegen Absturz verwendet werden, insbesondere ein Steigschutz.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40008152","since":"2000-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40116553","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Anlegeleitern**
-§36. (1) Soweit sich aus §35 Abs.1 Z2 ASchG in Verbindung mit der Bedienungsanleitung nicht etwas anderes ergibt, gilt für die Verwendung von Anlegeleitern ergänzend zu §34 Abs.2 Folgendes:
+§ 36. (1) Soweit sich aus § 35 Abs. 1 Z 2 ASchG in Verbindung mit der Bedienungsanleitung nicht etwas anderes ergibt, gilt für die Verwendung von Anlegeleitern ergänzend zu § 34 Abs. 2 Folgendes:
 - 1. Die Schrägstellung von Anlegeleitern darf nicht flacher als 3 : 1 und nicht steiler als 4 : 1 sein.
-- 2. Einteilige Sprossenanlegeleitern dürfen nur bis zu einer Länge von 8 m verwendet werden. Einteilige Stufenanlegeleitern dürfen nur bis zu einer Länge von 4 m verwendet werden.
+- 2. Sprossenanlegeleitern dürfen nur bis zu einer Länge von 8 m verwendet werden, es sei denn, es sind besondere geeignete Maßnahmen zur Sicherung der Leiter gegen Umfallen getroffen, wie Standverbreiterungen (zB mit Querfuß oder breiterem Leiterfuß), seitliche Abstützung oder Befestigung der Leiter am oberen Leiterende.
+- 3. Einteilige Stufenanlegeleitern dürfen nur bis zu einer Länge von 4 m verwendet werden.
 (2) Leitern dürfen nicht an Stützpunkte angelehnt werden, die keine ausreichende Standsicherheit der Leitern gewährleisten.
 (3) Anlegeleitern müssen um mindestens 1 m über die Ein- oder Ausstiegsstelle hinausragen, wenn nicht eine andere Vorrichtung ausreichend Gelegenheit zum Anhalten bietet.
 (4) Anlegeleitern, die bei Gerüsten verwendet werden, sind an den Gerüsten gut zu befestigen und so aufzustellen, dass von der Austrittssprosse ein sicherer Standort leicht erreicht werden kann.
 (5) Leitergänge müssen derart gegeneinander versetzt angebracht sein, dass herabfallende Gegenstände den darunterliegenden Leitergang nicht treffen können. Befindet sich unter Leitergängen ein Durchgang oder ein Arbeitsplatz, muss eine ausreichende Sicherung gegen herabfallende Gegenstände angebracht sein.
 (6) Von Anlegeleitern aus dürfen nur kurzfristige Arbeiten im Greifraum durchgeführt werden, wie das Beheben von Putzschäden, einfache Montage- und Installationsarbeiten oder das Ausbessern von Anstrichen. Für diese Arbeiten dürfen nur unterwiesene, erfahrene und körperlich geeignete ArbeitnehmerInnen herangezogen werden. Im Freien dürfen die Arbeiten von der Leiter aus nur bei günstigen Witterungsverhältnissen durchgeführt werden.
-(7) Werden Anlegeleitern als Verkehrswege benützt und besteht die Gefahr eines Absturzes über mehr als 5 m, sind als Sicherungen Seitenwehren, eine Rückensicherung nach §35 Abs.1 oder eine andere Einrichtung nach §35 Abs.2 anzubringen.
+(7) Bei einer Absturzhöhe von mehr als 5 m darf von Anlegeleitern aus zudem nur gearbeitet werden, wenn
+- 1. die ArbeitnehmerInnen persönliche Schutzausrüstung gegen Absturz verwenden oder
+- 2. besondere geeignete Maßnahmen zur Sicherung der Leiter gegen Umfallen getroffen sind, wie Standverbreiterungen (zB mit Querfuß oder breiterem Leiterfuß), seitliche Abstützung oder Befestigung der Leiter am oberen Leiterende.
+(8) Werden Anlegeleitern als Verkehrswege benützt und besteht die Gefahr eines Absturzes über mehr als 5 m, sind als Sicherungen Seitenwehren, eine Rückensicherung nach § 35 Abs. 1 oder eine andere Einrichtung nach § 35 Abs. 2 anzubringen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40008153","since":"2000-07-01"} -->
@@ -688,160 +694,158 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 § 40. Für die Benutzung von Gerüsten außerhalb von Baustellen gelten die §§ 55 bis 73 der Bauarbeiterschutzverordnung (BauV), BGBl. Nr. 340/1994, zuletzt geändert durch BGBl. II Nr. 368/ 1998.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40008157","since":"2000-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40116554","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **4. Abschnitt**
 **Beschaffenheit von Arbeitsmitteln**
-**Allgemeine Beschaffenheitsanforderungen**
-§41. (1) Gefahrenstellen an Arbeitsmitteln müssen durch Schutzeinrichtungen so gesichert sein, dass ein möglichst wirksamer Schutz der Sicherheit und Gesundheit der ArbeitnehmerInnen erreicht wird. Schutzeinrichtungen müssen wie folgt beschaffen sein:
-- 1. Sie müssen stabil gebaut sein.
-- 2. Sie dürfen keine zusätzlichen Gefahren verursachen.
-- 3. Sie dürfen nicht auf einfache Weise umgangen oder unwirksam gemacht werden können.
-- 4. Sie dürfen Beobachtungs- und Überwachungsvorgänge wie zB von Arbeitsvorgängen nicht mehr als notwendig einschränken.
-- 5. Sie müssen die für den Einbau oder Austausch von Teilen sowie für Rüst- oder Wartungsarbeiten erforderlichen Eingriffe möglichst ohne Demontage der Schutzeinrichtungen zulassen, wobei der Zugang auf den für die Arbeit notwendigen Bereich beschränkt sein muss.
-(2) Bei der Gestaltung von Arbeitsmitteln, insbesondere der Bedienungseinrichtungen, Bedienungsplätze, Bedienungsstände und Schutzeinrichtungen, ist auf die arbeitsphysiologischen und ergonomischen Erkenntnisse soweit Bedacht zu nehmen, wie dies der Schutz der ArbeitnehmerInnen erfordert.
-(3) Teile von Arbeitsmitteln, die der Wartung bedürfen oder der Wartung dienen, wie Lager, Schmiereinrichtungen oder ähnliche Teile, sowie Bedienungseinrichtungen, wie Ein- und Ausschaltvorrichtungen oder Beschickungs- und Zuführungseinrichtungen, müssen leicht und gefahrlos zugänglich sein.
-(4) Das unbeabsichtigte Zufallen von beweglichen Teilen von Arbeitsmitteln muss durch geeignete Maßnahmen verhindert sein, wenn dadurch Gefahren für die ArbeitnehmerInnen entstehen können.
-(5) Wenn zum sicheren Betrieb von Arbeitsmitteln die Kenntnis bestimmter Daten, wie Stromart, Spannung, Schutzart, Drehrichtung oder bestimmter Grenzwerte wie Tragfähigkeit, Masse, Drehzahl, Füllmenge oder Druck, notwendig ist, müssen diese auf den Arbeitsmitteln deutlich erkennbar und in dauerhafter Weise angegeben sein. Soweit es zum sicheren Betrieb notwendig ist, müssen bei Arbeitsmitteln auch Hinweise über die bestimmungsgemäße Verwendung und auf mögliche Gefahren beim Umgang vorhanden sein. Daten und Hinweise müssen, sofern nicht Symbole verwendet werden, in deutscher Sprache abgefasst sein.
-(6) Steuersysteme von Arbeitsmitteln müssen so konstruiert sein, dass Fehler, die in der Steuerung auftreten können, keine Gefahr bringenden Bewegungen oder Wirkungen des Arbeitsmittels oder von Werkstücken oder Werkzeugen auslösen. Stromkreise elektrischer Steuersysteme müssen so isoliert sein, dass durch Fehlerströme keine Gefahr bringenden Bewegungen ausgelöst werden. Mehrere Arbeitsgänge dürfen nicht gleichzeitig oder in falscher Reihenfolge ablaufen können, wenn dadurch Gefahren für die Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen können.
-(7) Elektrisch betriebene Arbeitsmittel mit Überlastsicherung müssen so ausgeführt sein, dass beim Wiedereinschalten das Arbeitsmittel nicht selbsttätig inganggesetzt wird, sofern dadurch Gefahren für die Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen können.
-(8) Hydraulische und pneumatische Einrichtungen von Arbeitsmitteln müssen so gestaltet und beschaffen sein, dass Gefahren für Sicherheit und Gesundheit von ArbeitnehmerInnen, insbesondere durch Überschreiten des zulässigen Betriebsdruckes, der zulässigen Betriebstemperatur, durch Ausströmen von Druckmedien oder durch Verwechseln von Anschlüssen vermieden sind. Solche Einrichtungen einschließlich ihrer Leitungen und Verbindungen müssen gegen Gefahr bringende äußere Einflüsse soweit wie möglich geschützt sein. Hydraulisch oder pneumatisch betriebene Arbeitsmittel, durch die bei unbeabsichtigtem Ingangsetzen Gefahren für Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen können, müssen sicher wirkende Unterdrucksicherungen haben, die verhindern, dass die auf Grund einer Drucksenkung stehen gebliebenen Arbeitsmittel wieder anlaufen, wenn der Druck zunimmt.
-(9) Durch Störungen, wie Erschütterungen, Schwankungen in der Energiezufuhr oder Ausfall der Energie, sowie durch Wiederkehr der Energie dürfen keine Gefahren für Sicherheit und Gesundheit von ArbeitnehmerInnen, wie durch Ingangsetzen von Bewegungen, Herabfallen von festgehaltenen Gegenständen oder Lockern von Spannvorrichtungen, entstehen und insbesondere Schutzmaßnahmen nicht unwirksam werden. Maßnahmen hinsichtlich des Ingangsetzens von Gefahr bringenden Bewegungen sind bei elektrischen Arbeitsmitteln, die bei der Verwendung mit der Hand gehalten werden und bei denen die Stromzufuhr über Steckvorrichtungen erfolgt, nicht erforderlich.
-(10) Beleuchtungseinrichtungen an Arbeitsmitteln müssen so angeordnet und beschaffen sein, dass eine störende direkte Lichtwirkung auf die Augen der ArbeitnehmerInnen verhindert ist. Reflexblendung und stroboskopische Effekte müssen vermieden sein. Soweit erforderlich, müssen Beleuchtungseinrichtungen auch so beschaffen sein, dass keine Verfälschung von Farben auftreten kann.
-(11) Teile von Arbeitsmitteln, deren Oberfläche eine höhere Temperatur als 60 ºC oder eine niedrigere Temperatur als -20 ºC erreichen kann, und die sich innerhalb des auf den Menschen bezogenen Sicherheitsabstandes gemäß §42 befinden, müssen, soweit dies bei der bestimmungsgemäßen Verwendung möglich ist, gegen Berühren gesichert oder isolierend verkleidet sein.
-(12) Arbeitsmittel, die für die Bearbeitung von Stoffen bestimmt sind, bei denen Gefahren für Leben oder Gesundheit der ArbeitnehmerInnen durch die Entwicklung von Gasen, Dämpfen, Rauch oder Staub entstehen können, müssen Einrichtungen besitzen, die den Anschluss an eine Absauganlage ermöglichen.
-(13) An Arbeitsmitteln mit Verbrennungskraftmaschinen müssen Maßnahmen getroffen sein, dass Ausblaseöffnungen von Abgasleitungen nicht gegen ArbeitnehmerInnen gerichtet sind. Abgasleitungen von Verbrennungskraftmaschinen müssen druckfest ausgeführt sein.
-(14) Arbeitsmittel müssen für den Schutz der ArbeitnehmerInnen gegen Gefährdung durch Brand oder Erhitzung des Arbeitsmittels ausgelegt werden.
-(15) Arbeitsmittel müssen so ausgelegt werden, dass ArbeitnehmerInnen durch Freisetzung von Gas, Staub, Flüssigkeiten, Dampf oder anderen Stoffen, die in dem Arbeitsmittel erzeugt, verwendet, transportiert oder gelagert werden, nicht gefährdet werden.
-(16) Arbeitsmittel müssen für den Schutz gegen Gefährdung durch Explosionen des Arbeitsmittels oder von Stoffen, die in dem Arbeitsmittel erzeugt, verwendet oder gelagert werden, ausgelegt werden.
-(17) Warnvorrichtungen von Arbeitsmitteln müssen leicht wahrnehmbar und unmissverständlich sein.
-(18) Arbeitsmittel mit Lasereinrichtungen müssen folgenden Sicherheits- und Gesundheitsanforderungen entsprechen:
-- 1. Die Lasereinrichtungen müssen so beschaffen sein, dass unbeabsichtigtes Strahlen verhindert wird.
-- 2. Die Lasereinrichtungen müssen so abgeschirmt sein, dass weder durch die Nutzstrahlung noch durch reflektierte oder gestreute Strahlung und Sekundärstrahlung Gesundheitsgefahren auftreten, oder wenn dies aus technischen Gründen nicht möglich ist, andere Schutzmaßnahmen getroffen sind.
-- 3. Die optischen Einrichtungen zur Beobachtung oder Einstellung von Lasereinrichtungen müssen so beschaffen sein, dass durch die Laserstrahlung keine Gesundheitsgefährdung eintritt.
+**Ergonomie von Arbeitsmitteln**
+§ 41. (1) Bei der Gestaltung von Arbeitsmitteln, insbesondere der Bedienungseinrichtungen, Bedienungsplätze, Bedienungsstände und Schutzeinrichtungen, ist auf die arbeitsphysiologischen und ergonomischen Erkenntnisse soweit Bedacht zu nehmen, wie dies der Schutz der ArbeitnehmerInnen erfordert.
+(2) Bedienungseinrichtungen von Arbeitsmitteln (zB Ein- und Ausschaltvorrichtungen oder Beschickungs- und Zuführungseinrichtungen) müssen von den Arbeitsplätzen der die Arbeitsmittel bedienenden ArbeitnehmerInnen leicht und gefahrlos zu betätigen sein.
+(3) Teile von Arbeitsmitteln, die der Wartung bedürfen oder der Wartung dienen (zB Lager, Schmiereinrichtungen oder ähnliche Teile) müssen leicht und gefahrlos zugänglich sein.
+(4) Beleuchtungseinrichtungen an Arbeitsmitteln müssen so angeordnet und beschaffen sein, dass eine störende direkte Lichtwirkung auf die Augen verhindert ist. Reflexblendung und stroboskopische Effekte müssen vermieden sein. Soweit erforderlich, müssen Beleuchtungseinrichtungen auch so beschaffen sein, dass keine Verfälschung von Farben auftreten kann.
+(5) Warnvorrichtungen müssen leicht wahrnehmbar und unmissverständlich sein.
+(6) Wenn Bedienungseinrichtungen von Arbeitsmitteln Einfluss auf die Sicherheit haben, müssen sie deutlich sichtbar, als solche identifizierbar und erforderlichenfalls entsprechend gekennzeichnet sein.
+(7) Wenn zum sicheren Betrieb von Arbeitsmitteln die Kenntnis bestimmter Daten (wie Stromart, Spannung, Schutzart, Drehrichtung) oder bestimmter Grenzwerte (wie Tragfähigkeit, Masse, Drehzahl, Füllmenge oder Druck) notwendig ist, müssen diese auf den Arbeitsmitteln deutlich erkennbar und in dauerhafter Weise angegeben sein. Soweit es zum sicheren Betrieb notwendig ist, müssen bei Arbeitsmitteln auch Hinweise über die bestimmungsgemäße Verwendung und auf mögliche Gefahren beim Umgang vorhanden sein. Daten und Hinweise müssen, sofern nicht Symbole verwendet werden, in deutscher Sprache abgefasst sein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40008158","since":"2000-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40116555","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
-**Sicherheitsabstände, Schutzzonen**
-§42. (1) Bei der Sicherung von Gefahrenstellen nach den Bestimmungen dieser Verordnung, ausgenommen Gefahrenstellen durch bewegte Teile von Arbeitsmitteln, die der Bearbeitung, Verarbeitung, Herstellung oder Zuführung von Stoffen oder Werkstücken dienen, müssen die den Abs.2 bis 6 zugrundeliegenden, auf den Menschen bezogenen Sicherheitsabstände berücksichtigt sein. Diese Sicherheitsabstände ergeben sich aus der in Richtung Gefahrenstelle gemessenen Reichweite einer Person mit ihren Körperteilen ohne Zuhilfenahme von Gegenständen einschließlich eines Sicherheitszuschlages.
-(2) Beim Hinaufreichen mit gestrecktem Körper beträgt der Sicherheitsabstand von der Standflächenebene nach oben gemessen mindestens 2 500 mm. Standflächenebene sind sowohl der Fußboden als auch erhöhte, ortsfeste und von Personen üblicherweise betretene Standflächen.
-(3) Beim Hineinreichen in und Hindurchreichen durch längliche Öffnungen mit parallelen Seiten beträgt der Sicherheitsabstand bei Öffnungsweiten über 4 bis 8 mm mindestens 15 mm, bei Öffnungsweiten über 8 bis 20 mm mindestens 120 mm, bei Öffnungsweiten über 20 bis 30 mm mindestens 200 mm und bei Öffnungsweiten über 30 bis 135 mm mindestens 850 mm (Anhang 1) (Anm.: Anhang 1 nicht darstellbar).
-(4) Beim Hineinreichen in und Hindurchreichen durch quadratische oder kreisförmige Öffnungen beträgt der Sicherheitsabstand bei Öffnungsweiten über 4 bis 8 mm mindestens 15 mm, bei Öffnungsweiten über 8 bis 25 mm mindestens 120 mm, bei Öffnungsweiten über 25 bis 40 mm mindestens 200 mm und bei Öffnungsweiten über 40 bis 250 mm mindestens 850 mm. Bei Öffnungen anderer Art oder Form sind die vorstehenden Bestimmungen sinngemäß anzuwenden (Anhang 2) (Anm.: Anhang 2 nicht darstellbar).
-(5) Beim Herumreichen um beliebig gelegene Kanten beträgt der Sicherheitsabstand für die Hand von der Fingerwurzel bis zur Fingerspitze mindestens 120 mm, für die Hand von der Handwurzel bis zur Fingerspitze mindestens 230 mm, für den Arm von der Ellenbeuge bis zur Fingerspitze mindestens 550 mm und für den Arm von der Achsel bis zur Fingerspitze mindestens 850 mm. Diese Sicherheitsabstände gelten nur unter der Voraussetzung, dass das Gelenk des für ein Herumreichen in Betracht kommenden Körperteiles zwangsläufig an der Kante anliegt und ein weiteres Vor- oder Durchschieben dieses Körperteiles in Richtung Gefahrenstelle ausgeschlossen ist (Anhang 3) (Anm.: Anhang 3 nicht darstellbar).
-(6) Beim Hinüberreichen über Kanten an Arbeitsmitteln oder Schutzeinrichtungen wird der erforderliche Sicherheitsabstand erreicht, wenn bei gegebenem lotrechten Abstand der Gefahrenstelle von der Standflächenebene (Abs.2) und bei gegebenem lotrechten Abstand der Kante von dieser Ebene der in der nachstehenden Tabelle zugehörige Wert für den waagrechten Abstand dieser Kante von der Gefahrenstelle nicht unterschritten wird, sofern diese Kanten einen Abstand von der Standflächenebene von 1000 mm oder mehr haben (Anhang 4) (Anm.: Anhang 4 nicht darstellbar). Der Bereich zwischen Schutzeinrichtung und Gefahrenstelle darf nicht betretbar sein.
-(7) Sofern es aus Gründen des ArbeitnehmerInnenschutzes erforderlich ist, müssen unbeschadet der Abs.2 bis 6 auch Schutzabstände oder Schutzzonen eingehalten sein, deren Ausmaße sich nach den zu erwartenden Gefahren, wie Gefahren durch Brände, Explosionen, Strahlen, elektrischen Strom, Hitzeeinwirkungen, Funkenflug oder absplitternde Teile, richten müssen.
+**Steuersysteme von Arbeitsmitteln**
+§ 42. (1) Stromkreise elektrischer Steuersysteme müssen ausreichend isoliert und gegen Beschädigung geschützt verlegt sein.
+(2) Elektrisch betriebene Arbeitsmittel mit Überlastsicherung müssen so ausgeführt sein, dass beim Wiedereinschalten das Arbeitsmittel nicht selbsttätig in Gang gesetzt wird, sofern dadurch Gefahren für die Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen können.
+(3) Hydraulische und pneumatische Einrichtungen von Arbeitsmitteln müssen so gestaltet und beschaffen sein, dass Gefahren für Sicherheit und Gesundheit von ArbeitnehmerInnen, insbesondere durch Beschädigung, Überschreiten des zulässigen Betriebsdrucks, der zulässigen Betriebstemperatur, durch Ausströmen von Druckmedien oder durch Verwechseln von Anschlüssen vermieden sind.
+(4) Es ist dafür zu sorgen, dass im Fall von Störungen (zB durch Erschütterungen, Schwankungen in der Energiezufuhr, Ausfall der Energie oder Wiederkehr der Energie nach Störungen)
+- 1. Schutzmaßnahmen nicht unwirksam werden und
+- 2. auch sonst keine Gefahren für Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen (zB durch in Gang setzen von Bewegungen, Herabfallen von festgehaltenen Gegenständen, Lockern von Spannvorrichtungen).
+(5) Abweichend von Abs. 4 sind bei elektrischen Arbeitsmitteln, die bei der Verwendung mit der Hand gehalten werden und bei denen die Stromzufuhr über Steckvorrichtungen erfolgt, keine Maßnahmen hinsichtlich des in Gang setzens von Gefahr bringenden Bewegungen erforderlich.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40008159","since":"2000-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40116556","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
-**Gefahrenstellen durch Kraftübertragungseinrichtungen**
-§43. (1) Wellen, Kupplungen, Riemen- und Seilscheiben, Ketten-, Zahn-, Speichen-, Schnecken- und Schwungräder, Friktionsscheiben oder andere Kraftübertragungseinrichtungen müssen verkleidet oder verdeckt sein. Sofern das Verkleiden oder Verdecken von Kraftübertragungseinrichtungen im Hinblick auf ihre Größe nur schwer durchführbar ist, können solche Einrichtungen auch durch Umwehren gesichert sein. Zahn- und Kettenräder müssen auch außerhalb der im §42 Abs.2, 5 und 6 angeführten Sicherheitsabstände zumindest an den Eingriffsstellen verdeckt oder verkleidet sein. Verkleidungen von Gelenkwellen dürfen sich nicht mitdrehen.
-(2) Kraftübertragungseinrichtungen, wie Riemen-, Seil-, Ketten- oder Stahlbandtriebe oder deren Auflaufstellen, müssen verkleidet oder verdeckt sein; Abs.1 zweiter Satz ist anzuwenden. Bei Flachriemen bis 25 mm Breite, Rundriemen bis 10 mm Durchmesser sowie bei einfachen, nicht gekreuzten, glatten Keilriemen mit einem Querschnitt bis 100 mm2 genügt, soweit es sich nicht um Riementriebe in Kopfhöhe handelt, eine Sicherung der Riemenauflaufstelle. Riemenverbindungen müssen möglichst glatt und fest sein, nach Möglichkeit sind endlose Riemen zu verwenden.
-(3) Die Verkleidung muss ein Erreichen der Gefahrenstelle von allen Seiten, die Verdeckung ein unbeabsichtigtes Berühren der Gefahrenstelle von den zugänglichen Seiten und die Umwehrung ein unbeabsichtigtes Annähern an die Gefahrenstelle verhindern. Verkleidungen und Verdeckungen müssen unter Einhaltung der Sicherheitsabstände nach §42 unmittelbar vor der Gefahrenstelle angeordnet und, soweit dies möglich ist, in die Konstruktion der Betriebseinrichtungen, sonstiger mechanischer Einrichtungen und Betriebsmittel einbezogen sein. Umwehrungen müssen in einem solchen Abstand von der Gefahrenstelle angebracht sein, dass diese nicht erreicht werden kann.
-(4) Verkleidungen, Verdeckungen und Umwehrungen müssen aus genügend widerstandsfähigem Material gefertigt und sicher befestigt sein. Sie müssen so gestaltet und angeordnet sein, dass sie bei der Arbeit möglichst wenig behindern; sie dürfen ohne Hilfsmittel nicht abnehmbar sein. Diese Schutzeinrichtungen müssen ferner so gestaltet und angeordnet sein, dass Erschwernisse für die Wartung von Betriebseinrichtungen, sonstigen mechanischen Einrichtungen und Betriebsmitteln möglichst gering sind.
-(5) Schutzeinrichtungen mit Öffnungen müssen so angeordnet und beschaffen sein, dass die Sicherheitsabstände nach §42 berücksichtigt sind und ein Durchfallen von Gegenständen und Material, wodurch Gefahren verursacht werden können, verhindert ist.
-(6) Verkleidungen und Verdeckungen nach den Abs.1 und 2, die zur Durchführung von bestimmten Arbeiten, wie Nachstell-, Reinigungs- oder Instandhaltungsarbeiten, häufig geöffnet werden müssen, müssen beweglich ausgeführt sein. Diese Verkleidungen und Verdeckungen müssen so beschaffen sein, dass:
-- 1. sie sich entweder nur bei stillstehender Maschine öffnen lassen, oder
-- 2. das Öffnen der Verkleidung oder Verdeckung die Maschine bzw. den Teil der Maschine zwangsläufig stillsetzt, wobei ein eventueller gefahrbringender Nachlauf der Maschine verhindert sein muss.
-(7) Ein Ingangsetzen der Arbeitsmittel darf nur möglich sein, wenn die beweglichen Verkleidungen und Verdeckungen geschlossen sind. Verriegelungen für solche Verkleidungen und Verdeckungen müssen so gestaltet und angeordnet sein, dass sie nicht leicht unwirksam gemacht werden können. Arbeitsmittel dürfen mit Einrichtungen ausgestattet sein, mit denen bewegliche Verkleidungen und Verdeckungen entriegelt werden können, wenn dies zur Durchführung von bestimmten Arbeiten während des Betriebes unbedingt erforderlich ist; diese Einrichtungen müssen gegen unbefugtes Betätigen gesichert sein.
-(8) Bei abnehmbaren Verkleidungen und Verdeckungen nach den Abs.1 und 2 muss, soweit dies möglich ist, durch einen Farbanstrich erkennbar gemacht sein, dass diese Verdeckungen, Verkleidungen und Umwehrungen abgenommen sind.
-(9) Soweit es der Schutz, der mit Verkleidungen und Verdeckungen erzielt werden soll, zulässt, muss zwischen diesen Schutzeinrichtungen und der Standfläche der Betriebseinrichtungen ein Zwischenraum von mindestens 150 mm frei bleiben.
-(10) Schutzeinrichtungen nach den Abs.1 und 2 müssen auch dann vorhanden sein, wenn die Arbeitsmittel in allgemein nicht zugänglichen, versperrten Betriebsräumen, wie Aufzugstriebwerks- oder Transmissionsräume, aufgestellt sind, ausgenommen Arbeitsmittel, bei denen durch andere technische und organisatorische Maßnahmen sichergestellt ist, dass ArbeitnehmerInnen durch ein unbeabsichtigtes Einschalten der Arbeitsmittel nicht gefährdet werden.
+**Gefahrenstellen an Arbeitsmitteln**
+§ 43. (1) Gefahrenstellen im Sinne dieser Bestimmung sind alle Stellen an bewegten Teilen von Arbeitsmitteln, bei denen bei mechanischem Kontakt eine Verletzungsgefahr besteht. Gefahrenstellen im Sinne dieser Bestimmung sind insbesondere:
+- 1. bewegte Teile von Kraftübertragungseinrichtungen, die Quetsch-, Scher-, Schneid-, Stich-, Fang, Einzugs- oder andere Gefahrenstellen bilden,
+- 2. sonstige bewegte Teile von Arbeitsmitteln, die Quetsch-, Scher-, Schneid-, Stich-, Fang-, Einzugs- oder andere Gefahrenstellen, wie zB Bewegungsbahnen von Gegen- und Schwunggewichten, bilden,
+- 3. vorstehende Teile an bewegten Teilen von Arbeitsmitteln, wie Stellschrauben, Bolzen, Keile, Schmiereinrichtungen,
+- 4. rotierende Teile von Arbeitsmitteln,
+- 5. bewegte Teile eines Arbeitsmittels, die der Bearbeitung, Verarbeitung, Herstellung oder der Zuführung oder Abführung von Stoffen oder Werkstücken dienen (zB Werkzeuge), die Quetsch-, Scher-, Schneid-, Stich-, Fang-, Einzugs- oder andere Gefahrenstellen bilden,
+- 6. bewegte Werkstücke, die Quetsch-, Scher-, Schneid-, Stich-, Fang-, Einzugs- oder andere Gefahrenstellen bilden.
+(2) Keine Gefahrenstelle liegt vor, wenn
+- 1. die Leistung des Arbeitsmittels so gering ist, dass bei Berührung keine Verletzungsgefahr besteht,
+- 2. die an der Gefahrenstelle wirkende Kraft unter Berücksichtigung der Form der Gefahrenstelle so gering ist, dass bei Berührung keine Verletzungsgefahr besteht, oder
+- 3. die Einhaltung des nach Anhang C jeweils erforderlichen Sicherheitsabstands gewährleistet ist.
+(3) Gefahrenstellen sind durch Schutzeinrichtungen so zu sichern, dass ein möglichst wirksamer Schutz der Sicherheit und Gesundheit der ArbeitnehmerInnen erreicht wird. Primär sind Gefahrenstellen durch Verkleidungen, Verdeckungen oder Umwehrungen zu sichern, die das Berühren der Gefahrenstelle verhindern:
+- 1. Verkleidungen müssen das Erreichen der Gefahrenstelle von allen Seiten verhindern und die Einhaltung des nach Anhang C erforderlichen Sicherheitsabstands gewährleisten.
+- 2. Verdeckungen müssen das Berühren der Gefahrenstelle von jenen Seiten verhindern, die im Normalbetrieb von den vorgesehenen Standplätzen aus, von anderen Arbeitsplätzen aus oder von Verkehrswegen aus zugänglich sind. Verdeckungen müssen die Einhaltung des nach Anhang C erforderlichen Sicherheitsabstands gewährleisten.
+- 3. Umwehrungen müssen ein unbeabsichtigtes Annähern an die Gefahrenstelle verhindern und die Einhaltung des nach Anhang C erforderlichen Sicherheitsabstands gewährleisten.
+(4) Sofern sich Schutzeinrichtungen nach Abs. 3 ohne fremde Hilfsmittel öffnen oder abnehmen lassen, müssen sie so beschaffen sein, dass
+- 1. sie sich entweder nur aus der Schutzstellung bewegen lassen, wenn das Arbeitsmittel still steht oder das Öffnen der Schutzeinrichtung das Arbeitsmittel bzw. den Teil des Arbeitsmittels zwangsläufig still setzt, wobei ein Gefahr bringender Nachlauf verhindert sein muss,
+- 2. das in Gang setzen des Arbeitsmittels nur möglich ist, wenn sich die beweglichen Schutzeinrichtungen in der Schutzstellung befinden und
+- 3. die Verriegelungen der Schutzeinrichtungen so gestaltet und angeordnet sind, dass sie nicht leicht unwirksam gemacht werden können.
+(5) Ist eine Sicherung der Gefahrenstellen mit Schutzeinrichtungen nach Abs. 3 aufgrund der Arbeitsvorgänge nicht möglich, sind die Gefahrenstellen durch Schutzeinrichtungen zu sichern, die ein Gefahr bringendes in Gang setzen oder Berühren bewegter Teile verhindern oder deren Stillsetzen bewirken. Dazu gehören insbesondere Sicherungen mit Annäherungsreaktion (zB Lichtschranken), abweisende Einrichtungen, Schalteinrichtungen ohne Selbsthaltung oder ortsbindende Einrichtungen (wie zB Zweihandschaltungen).
+(6) Soweit aufgrund der Arbeitsvorgänge eine Sicherung der Gefahrenstellen auch nicht mit Schutzeinrichtungen nach Abs. 5 möglich ist, sind die ArbeitnehmerInnen über die Gefahrenstellen zu informieren und jährlich in der Vermeidung von Verletzungsgefahren zu unterweisen.
+(7) Schutzeinrichtungen müssen wie folgt beschaffen sein:
+- 1. Sie müssen stabil gebaut sein.
+- 2. Sie dürfen keine zusätzlichen Gefahren verursachen und bei der Arbeit möglichst wenig behindern.
+- 3. Sie dürfen nicht auf einfache Weise umgangen oder unwirksam gemacht werden können.
+- 4. Sie dürfen Beobachtungs- und Überwachungsvorgänge, wie zB von Arbeitsvorgängen, nicht mehr als notwendig einschränken.
+- 5. Sie müssen die für den Einbau oder Austausch von Teilen sowie für Rüst- oder Wartungsarbeiten erforderlichen Eingriffe möglichst ohne Demontage der Schutzeinrichtungen zulassen, wobei der Zugang auf den für die Arbeit notwendigen Bereich beschränkt sein muss.
+(8) Es ist dafür zu sorgen, dass Schutzeinrichtungen nach Abs. 3 auch dann vorhanden sind, wenn die Arbeitsmittel in allgemein nicht zugänglichen, versperrten Betriebsräumen, wie Aufzugstriebwerks- oder Transmissionsräumen, aufgestellt sind. Das gilt nicht, wenn durch andere technische und organisatorische Maßnahmen sichergestellt ist, dass ArbeitnehmerInnen durch ein unbeabsichtigtes Einschalten der Arbeitsmittel nicht gefährdet werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40008160","since":"2000-07-01"} -->
+<!-- {"label":"§ 44","id":"NOR40116557","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
-**Gefahrenstellen bestimmter bewegter Teile**
-§44. (1) Quetsch- und Scherstellen an Arbeitsmitteln müssen durch Verdeckungen, Verkleidungen und Umwehrungen oder durch sonstige Schutzeinrichtungen, wie Sicherungen mit Annäherungsreaktion oder Begrenzung der wirksamen Energie, gegen Gefahr bringendes Berühren gesichert sein.
-(2) Einzugsstellen von bewegten Teilen von Arbeitsmitteln, wie Einzugsstellen von Walzen oder Auflaufstellen von Förderbändern auf Trommeln, müssen über die gesamte Breite durch Schutzeinrichtungen gegen Gefahr bringendes Berühren gesichert sein; runde Einlaufsicherungen, wie Rohre, sind nicht zulässig.
-(3) An bewegten Teilen von Arbeitsmitteln müssen Stellschrauben, Bolzen, Keile, Schmiereinrichtungen oder ähnlich vorstehende Teile verkleidet oder verdeckt sein.
-(4) Vorstehende Wellenenden müssen verkleidet sein; dies ist nicht erforderlich bei Wellenenden, die glatt und abgerundet sind, wenn sie nicht länger als 50 mm sind oder nicht weiter als ein Viertel ihres Durchmessers vorstehen. Bohrungen an Wellenenden müssen ausgefüllt oder verdeckt sein; ausgenommen hiervon sind Hohlwellen von Arbeitsmaschinen, wie Drehmaschinen, die zum Durchstecken von Material oder Werkstücken oder zum Anbringen von Vorrichtungen dienen sowie Körner-Senkbohrungen zum Ansetzen von Drehzahlmessern.
-(5) Bewegungsbahnen von Gegen- und Schwunggewichten müssen verkleidet, verdeckt oder umwehrt sein; dies gilt auch für Fallbahnen von auf Seilen u. dgl. aufgehängten Gegengewichten. Bewegungs- und Fallbahnen von Gegen- und Schwunggewichten, die nicht in Schienen oder in ähnlicher Weise geführt sind und die bei Bruch des Tragmittels außerhalb des gesicherten Bereiches herabfallen können, müssen in ihrer gesamten Länge gesichert sein. Gegen- und Schwunggewichte müssen gegen Herabfallen gesichert sein; Klemmschrauben ohne zusätzliche Sicherungselemente genügen nicht als Sicherung. Die Verkleidung der Bewegungsbahnen von Gegengewichten von Handkonterzügen in bühnentechnischen Einrichtungen darf in den notwendigen Arbeitsbereichen der Züge bis zu einer Höhe von 2,30 m unterbrochen sein.
-(6) Rotierende Behälter, wie Scheuertrommeln oder Fässer, mit vorstehenden Teilen müssen durch Schutzeinrichtungen, wie abnehmbare Umwehrungen oder bewegliche Schutzgitter, gesichert sein. Solche Behälter dürfen erst in Bewegung gesetzt werden können, wenn die Schutzeinrichtung wirksam ist; die Schutzeinrichtung darf erst nach Stillstand solcher Behälter außer Wirksamkeit gesetzt werden.
-(7) Bei der Sicherung von Gefahrenstellen durch Schutzeinrichtungen ist §43 Abs.3 bis 6 anzuwenden.
-(8) Schutzeinrichtungen nach den Abs.1 bis 6 müssen auch dann vorhanden sein, wenn die Arbeitsmittel in allgemein nicht zugänglichen, versperrten Betriebsräumen, wie Aufzugstriebwerks- oder Transmissionsräume, aufgestellt sind, ausgenommen Arbeitsmittel, bei denen durch andere technische und organisatorische Maßnahmen sichergestellt ist, dass ArbeitnehmerInnen durch ein unbeabsichtigtes Einschalten der Arbeitsmittel nicht gefährdet werden.
-(9) Lassen sich bei bühnentechnischen Einrichtungen im Einzelfall aus zwingenden Gründen Gefahrenstellen nicht sichern, muss sichergestellt sein, dass
-- 1. zwischen festen und beweglichen Teilen ein ausreichender Sicherheitsabstand gemäß §42 vorhanden ist oder
-- 2. die Steuerstelle so angeordnet ist, dass zwischen ihr und den bewegten Teilen Sicht- oder Sprechverbindung gewährleistet ist.
+**Gefahren, die von Arbeitsmitteln ausgehen können**
+§ 44. (1) Arbeitsmittel müssen so ausgelegt werden, dass ArbeitnehmerInnen durch Freisetzung von Arbeitsstoffen (zB Gase, Dämpfe, Rauch, Staub, Flüssigkeiten), die in dem Arbeitsmittel verwendet werden, nicht gefährdet werden können. Erforderlichenfalls müssen die Arbeitsmittel mit Einrichtungen ausgestattet sein, die den Anschluss an eine Absauganlage ermöglichen. Abgasleitungen von Verbrennungskraftmaschinen müssen druckfest ausgeführt sein.
+(2) Können bei der Verwendung von Arbeitsmitteln Späne, Splitter oder ähnliche Teile wegfliegen und dadurch Gefahren für die ArbeitnehmerInnen entstehen, müssen
+- 1. die Arbeitsmittel mit Schutzeinrichtungen ausgestattet sein, die das Wegfliegen verhindern (zB Verdeckungen, Verkleidungen, Schutzhauben, Schutzfenster, Absauganlagen, Rückschlagsicherungen) oder, wenn dies aufgrund der Arbeitsvorgänge nicht möglich ist,
+- 2. Maßnahmen getroffen sein, die Gefährdung verhindern (zB Umwehrungen oder räumliche Trennung).
+(3) Arbeitsmittel müssen so ausgelegt werden, dass ArbeitnehmerInnen nicht gefährdet werden können durch
+- 1. Brand oder Erhitzung des Arbeitsmittels oder
+- 2. Explosionen des Arbeitsmittels oder von Stoffen, die in dem Arbeitsmittel erzeugt, verwendet oder gelagert werden.
+(4) Teile von Arbeitsmitteln, die eine Oberflächentemperatur von mehr als 60°C oder von weniger als 20°C erreichen können und sich innerhalb des Schutzabstands nach Anhang C befinden, sind so zu sichern, dass die ArbeitnehmerInnen sie nicht berühren oder ihnen gefährlich nahe kommen können. Das gilt nicht, wenn die Ermittlung und Beurteilung der Gefahren ergeben hat, dass aufgrund der konkreten Verhältnisse in Abhängigkeit von Temperatur, Wärmeleitfähigkeit und Eigenschaft der Oberfläche sowie von Art und Dauer der möglichen Berührung keine Gefährdung der ArbeitnehmerInnen besteht.
+(5) Soweit eine Sicherung nach Abs. 4 aufgrund der Arbeitsvorgänge nicht möglich ist, ist der Gefahrenbereich zu kennzeichnen und dafür zu sorgen, dass sich dem betreffenden Teil nur ArbeitnehmerInnen nähern können, die über die Gefahr besonders informiert wurden und geeignete persönliche Schutzausrüstung tragen.
+(6) Lasereinrichtungen müssen so beschaffen sein, dass unbeabsichtigtes Strahlen verhindert wird und so abgeschirmt sein, dass weder durch die Nutzstrahlung noch durch reflektierte oder gestreute Strahlung und Sekundärstrahlung Gesundheitsgefahren auftreten, oder, wenn dies aus technischen Gründen nicht möglich ist, andere Schutzmaßnahmen getroffen sind. Die optischen Einrichtungen zur Beobachtung oder Einstellung von Lasereinrichtungen müssen so beschaffen sein, dass durch die Laserstrahlung keine Gesundheitsgefährdung eintritt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40008161","since":"2000-07-01"} -->
-
-**Gefahrenstellen bewegter Werkzeuge oder Werkstücke**
-§45. (1) Bewegte Teile von Arbeitsmitteln, die der Bearbeitung, Verarbeitung, Herstellung oder Zuführung von Stoffen oder Werkstücken dienen, wie Werkzeuge, sowie bewegte Werkstücke, die Quetsch-, Scher-, Schneid-, Stich-, Fang-, Einzugs- oder andere Gefahrenstellen bilden, müssen durch Verdeckungen, Verkleidungen oder Umwehrungen gegen Gefahr bringendes Berühren gesichert sein, soweit dies der jeweilige Arbeitsvorgang zulässt. Dies gilt auch bei Einstell- und Nachstellarbeiten, die an in Gang befindlichen Betriebseinrichtungen durchgeführt werden müssen.
-(2) Sofern Gefahrenstellen nach Abs.1 nicht durch Verdeckungen, Verkleidungen und Umwehrungen gesichert sind, müssen sonstige Schutzeinrichtungen vorhanden sein, die ein Gefahr bringendes Ingangsetzen oder Berühren bewegter Teile verhindern oder deren Stillsetzen bewirken. Dazu gehören insbesondere Sicherungen mit Annäherungsreaktion wie Lichtschranken, abweisende Einrichtungen, Schalteinrichtungen ohne Selbsthaltung oder ortsbindende Einrichtungen wie Zweihandschaltungen.
-(3) Für die Sicherung des Sägeblattes bzw. des Zahnkranzes von Sägen gelten die Abs.1 und 2 nicht, wenn der zum Schneiden nicht benützte Teil des Sägeblattes bzw. des Zahnkranzes verdeckt ist.
-(4) Für die Sicherung des Band- bzw. Kreismessers von Schneidemaschinen gelten die Abs.1 und 2 nicht, wenn der zum Schneiden nicht benützte Teil des Band- bzw. Kreismessers verdeckt ist.
-(5) Für die Sicherung des Kreissägeblattes von Buschrodekreissägen gelten die Abs.1 und 2 nicht, wenn der zum Schneiden nicht benützte Teil des Kreissägeblattes verkleidet ist. Die Verkleidung des Kreissägeblattes von Buschrodekreissägen muss sich mindestens über den halben Umfang des Sägeblattes erstrecken.
-(6) Bewegliche Verdeckungen, Verkleidungen und Umwehrungen dürfen sich, sofern die Gefahrenstelle bei der Bearbeitung des Werkstückes durch dieses nicht gegen Gefahr bringendes Berühren gesichert ist, aus der Schutzstellung nur bewegen lassen, wenn das Arbeitsmittel stillsteht, oder wenn sie beim Bewegen dieser Schutzeinrichtung selbsttätig stillgesetzt werden; hierbei müssen auch die durch ein Nachlaufen bedingten Gefahren berücksichtigt sein. Verriegelungen für solche Verdeckungen, Verkleidungen und Umwehrungen müssen so gestaltet und angeordnet sein, dass sie nicht leicht unwirksam gemacht werden können. Ein Ingangsetzen darf nur möglich sein, wenn sich die beweglichen Verdeckungen, Verkleidungen und Umwehrungen in der Schutzstellung befinden. Arbeitsmittel dürfen mit Einrichtungen ausgestattet sein, mit denen bewegliche Verdeckungen, Verkleidungen und Umwehrungen entriegelt werden können, wenn dies zur Durchführung von bestimmten Arbeiten während des Betriebes unbedingt erforderlich ist; diese Einrichtungen müssen gegen unbefugtes Betätigen gesichert sein.
-(7) Bei Zentrifugen mit einer aufgenommenen Leistung des Antriebsmotors von höchstens 300 Watt und einem Beschickungsgewicht von höchstens 5 kg oder, soweit es sich um Wäschezentrifugen handelt, auch solche mit einem Gewicht des Beschickungsgutes in trockenem Zustand von höchstens 6 kg ist eine dem Abs.6 entsprechende Gestaltung der beweglichen Verdeckungen, Verkleidungen und Umwehrungen für die Lauftrommel der Zentrifuge (Deckel) nicht erforderlich.
-(8) Arbeitsmittel mit mehreren Werkzeugen müssen so eingerichtet sein, dass beim Betrieb der Einrichtungen nicht benützte Werkzeuge durch Verdeckungen, Verkleidungen und Umwehrungen gegen Gefahr bringendes Berühren gesichert oder durch andere Schutzeinrichtungen stillgesetzt sind; erforderlichenfalls müssen auch stillgesetzte Werkzeuge gegen Gefahr bringendes Berühren gesichert sein.
-(9) Rotierende Werkzeuge von Arbeitsmitteln müssen dem glatten, nicht unterbrochenen Rotationskörper soweit als möglich entsprechen. Werkzeugträger müssen aus zähem Werkstoff hergestellt sein. Bei zusammengesetzten Werkzeugen müssen deren Teile formschlüssig befestigt sein.
-(10) Können beim Betrieb von Arbeitsmitteln durch den Arbeitsvorgang entstehende Späne, Splitter oder ähnliche Teile wegfliegen und dadurch Gefahren für die ArbeitnehmerInnen entstehen, müssen die Arbeitsmittel soweit als möglich mit Verdeckungen, Verkleidungen und Umwehrungen oder sonstigen Schutzeinrichtungen, wie Schutzhauben, Schutzfenstern, Absaugeanlagen oder Rückschlagsicherungen, ausgestattet sein. Wenn bei der Bearbeitung von Werkstücken Teile weggeschleudert werden, die zu einer Gefährdung von ArbeitnehmerInnen führen können und Verdeckungen und Verkleidungen aus technischen Gründen nicht möglich sind, sind andere Maßnahmen wie Umwehrungen oder räumliche Trennung zu treffen.
-(11) Die obigen Bestimmungen gelten nicht für Milchseparatoren, Spinnzentrifugen, Zentrifugen mit geschlossenem Gehäuse zum Reinigen von Öl und ähnlichen Stoffen sowie für Laboratoriumszentrifugen mit einem lichten Trommeldurchmesser bis 300 mm und Becherzentrifugen mit einer aufgenommenen Leistung des Antriebsmotors von höchstens 500 Watt.
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR40008162","since":"2000-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40116558","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Ein- und Ausschaltvorrichtungen**
-§46. (1) Arbeitsmittel müssen für sich allein durch sicher wirkende Vorrichtungen ein- und auszuschalten sein. Bei Einzelantrieb durch einen Elektromotor gilt auch der Schalter für den Motor als Vorrichtung für das Ein- und Ausschalten; bei Antrieben anderer Art muss das Ein- und Ausschalten durch eine Kupplung oder andere geeignete Einrichtungen erfolgen. Für mehrere Arbeitsmittel, die zu einer gemeinsamen Anlage verbunden sind, gilt dies nur für die Gesamtanlage. Können Arbeitsmittel der Gesamtanlage auch einzeln betrieben werden, müssen sie überdies auch für sich allein ein- und auszuschalten sein.
-(2) Betätigungseinrichtungen von Vorrichtungen nach Abs.1 müssen vom Arbeitsplatz der die Arbeitsmittel bedienenden ArbeitnehmerInnen leicht und gefahrlos zu betätigen sein; sie müssen ferner so angeordnet und gestaltet sein oder gesichert werden, dass ein unbeabsichtigtes Betätigen vermieden ist.
-(3) Bei Arbeitsmitteln muss deutlich angegeben sein, in welcher Schaltstellung sie ein- oder ausgeschaltet bzw. mit welcher Vorrichtung sie ein- oder auszuschalten sind. Wenn nicht erkennbar ist, ob Arbeitsmittel ein- oder ausgeschaltet sind und dadurch Gefahren für die ArbeitnehmerInnen entstehen können, müssen Einrichtungen, wie Kontrolllampen, vorhanden sein, die den Schaltzustand anzeigen. Einschaltvorrichtungen und Ausschaltvorrichtungen müssen in ihrer Farbe wesentlich voneinander verschieden sein.
-(4) Notausschaltvorrichtungen müssen selbsthaltend, auffallend rot und gelb unterlegt gekennzeichnet und so gestaltet und angeordnet sein, dass sie leicht, schnell und gefahrlos betätigt werden können. Durch Entriegeln oder Zurückführen von Notausschaltvorrichtungen in die Ausgangsstellung darf ein Anlaufen des Arbeitsmittels nicht erfolgen. Not-Aus-Taster müssen pilzförmig gestaltet sein. Andere Schaltvorrichtungen müssen sich von Notausschaltvorrichtungen deutlich unterscheiden. Rote, pilzförmige Taster dürfen nur bei Notausschaltvorrichtungen verwendet werden.
-(5) Eine gemeinsame Ein- und Ausschaltvorrichtung für mehrere Arbeitsmittel ist zulässig, wenn die Durchführung von Arbeiten an diesen Arbeitsmitteln während des Betriebes nicht erforderlich ist und diese einen gemeinsamen Antrieb haben oder ineinander greifende Arbeitsvorgänge ausführen. Für solche Maschinen muss jedoch überdies in jedem Betriebsraum eine ausreichende Zahl von leicht erkennbaren und schnell erreichbaren Notausschaltvorrichtungen, wie Abschaltleinen oder Schaltleisten, vorhanden sein.
-(6) An größeren, unübersichtlichen oder programmgesteuerten Arbeitsmitteln muss eine ausreichende Zahl von Notausschaltvorrichtungen vorhanden sein. Besitzen solche Arbeitsmittel zentrale Stellen, von denen sie aus überblickt oder durch besondere Einrichtungen überwacht werden können, muss jedenfalls auch an diesen Stellen eine Notausschaltvorrichtung vorhanden sein. Wenn durch den Anlauf eines größeren, unübersichtlichen oder programmgesteuerten Arbeitsmittels eine Gefahr für Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen kann, ist eine optische oder akustische Warneinrichtung vorzusehen, um vor dem Anlauf des Arbeitsmittels zu warnen.
-(7) Arbeitsmittel, die für die Bedienung durch mehrere Personen eingerichtet sind, müssen von jedem Bedienungsplatz aus durch Notausschaltvorrichtungen auszuschalten sein. Das Einschalten solcher Arbeitsmittel von einer zentralen Stelle aus darf nur dann möglich sein, wenn von dieser Stelle die einzelnen Bedienungsplätze überblickt werden können bzw. wenn durch Signale von den Bedienungsplätzen angezeigt werden kann, dass ein Einschalten gefahrlos möglich ist.
-(8) Einschaltvorrichtungen von Arbeitsmitteln nach den Abs.5 bis 7 müssen so ausgebildet sein, dass ein Einschalten erst nach Entriegeln der betätigten Notausschaltvorrichtung möglich ist. Das Einschalten und erforderlichenfalls auch das Ausschalten dieser Arbeitsmittel muss durch ein akustisches Warnsignal, gegebenenfalls verbunden mit einem optischen Warnsignal, angekündigt werden können.
-(9) Durch das Betätigen von Notausschaltvorrichtungen dürfen Schutzeinrichtungen nicht unwirksam werden und Gefahr bringende Werkzeug- und Werkstückbewegungen nicht ausgelöst werden können.
-(10) Arbeitsmittel, die bei der Verwendung mit der Hand gehalten werden, müssen ohne Loslassen der Handgriffe ein- und ausgeschaltet werden können oder beim Loslassen der Handgriffe selbsttätig ausschalten.
-(11) Bewegungen von Arbeitsmitteln oder Teilen von Arbeitsmitteln, die betriebsmäßig durch selbsttätig wirkende Ausschaltvorrichtungen (Betriebsendschalter) stillgesetzt werden, müssen, wenn bei Ausfall dieser Vorrichtungen Gefahren für ArbeitnehmerInnen entstehen können, durch zusätzliche, selbsttätig wirkende Vorrichtungen (Notendschalter) ausgeschaltet und, wenn erforderlich, auch abgebremst werden. Ein Wiedereinschalten nach Ansprechen dieser zusätzlichen, selbsttätig wirkenden Vorrichtungen darf nur von Hand aus möglich sein.
+§ 45. (1) Arbeitsmittel müssen sicher wirkende Vorrichtungen zum Ein- und Ausschalten aufweisen. Die Schaltstellungen „Ein“ bzw. „Aus“ müssen gekennzeichnet sein. Wenn nicht erkennbar ist, ob das Arbeitsmittel in Betrieb ist und dadurch Gefahren für die ArbeitnehmerInnen entstehen können, müssen Einrichtungen, wie Kontrolllampen, vorhanden sein, die den Schaltzustand anzeigen.
+(2) Ein- und Ausschaltvorrichtungen müssen so angeordnet und gestaltet sein, dass ein unbeabsichtigtes Betätigen vermieden ist.
+(3) Arbeitsmittel, die bei der Verwendung mit der Hand gehalten werden, müssen ohne Loslassen der Handgriffe ein- und ausgeschaltet werden können oder beim Loslassen der Handgriffe selbsttätig ausschalten.
+(4) Wenn beim Einschalten eines größeren, unübersichtlichen oder programmgesteuerten Arbeitsmittels eine Gefahr für Sicherheit und Gesundheit von ArbeitnehmerInnen entstehen kann, ist eine optische oder akustische Warneinrichtung vorzusehen, um vor dem Anlauf des Arbeitsmittels zu warnen.
+(5) Arbeitsmittel müssen mit deutlich erkennbaren Vorrichtungen ausgestattet sein, mit denen sie von den Energiequellen getrennt werden können.
+(6) Selbsttätig wirkende Not-Ausschalter, wie Not-Endschalter, sind vorzusehen, wenn bei Ausfall von selbsttätigen Schalteinrichtungen, wie Betriebs-Endschalter, eine Gefahr für ArbeitnehmerInnen entstehen kann.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40116559","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
+
+**Not-Halt-Befehlsgeräte**
+§ 46. (1) Arbeitsmittel müssen gegebenenfalls entsprechend der von ihnen ausgehenden Gefährdung der ArbeitnehmerInnen und der normalerweise erforderlichen Stillsetzungszeit mit einem Not-Halt-Befehlsgerät (zB Not-Halt-Taster oder Reißleine) versehen sein.
+(2) Not-Halt-Befehlsgeräte müssen leicht, schnell und gefahrlos von jedem Bedienungsplatz der Maschine aus betätigt werden können. Sie müssen sich von anderen Schaltvorrichtungen deutlich unterscheiden.
+(3) Not-Halt-Taster müssen selbsthaltend, auffallend rot und gelb unterlegt gekennzeichnet und pilzförmig gestaltet sein.
+(4) Durch Entriegeln oder Zurückführen von Not-Halt-Befehlsgeräten in die Ausgangsstellung darf nicht ein Anlaufen des Arbeitsmittels erfolgen. Das Wiedereinschalten darf erst nach Entriegeln der betätigten Not-Halt-Befehlsgeräte möglich sein.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40008163","since":"2000-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40116560","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Standplätze, Aufstiege**
-§47. (1) An Arbeitsmitteln angebrachte Standplätze, bei denen ein Absturz aus mehr als 1 m Höhe möglich ist, müssen durch mindestens 1 m hohe, geeignete Vorrichtungen wie standfeste Geländer mit Mittelstange oder Brüstungen, wenn ein Absturz aus mehr als 2 m möglich ist auch durch Fußleisten gesichert sein. Dies gilt nicht für auf Fahrzeugen aufgebaute Ladebordwände.
-(2) An ortsfest aufgestellten Arbeitsmitteln darf die unterste Trittfläche eines Aufstieges nicht höher als 40 cm und an nicht ortsfest aufgestellten Arbeitsmitteln nicht höher als 60 cm über dem Boden liegen, ausgenommen Aufstiege zu Fahrerplätzen von selbstfahrenden Arbeitsmitteln, zu denen die unterste Trittfläche maximal 70 cm vom Boden entfernt sein darf. Der Abstand einzelner Trittflächen darf nicht mehr als 30 cm betragen.
-(3) Vorübergehend benötigte Standplätze sowie die Auf- oder Abstiege zu diesen müssen in zweckentsprechender Weise und fachgemäß hergestellt sein und verwendet werden; hierbei ist insbesondere auf genügende Festigkeit des verwendeten Materials, eine ausreichende Breite und einen unfallsicheren Belag der Standfläche sowie auf eine ausreichende Standfestigkeit und Kippsicherheit zu achten. Standplätze, die 1 m oder mehr über oder unter dem Fuß- oder Erdboden liegen, müssen gegen Absturz vom oder auf den Standplatz im Sinne des Abs.1 gesichert sein. Aufgeschichtete Ziegel, aufeinandergestellte Fässer, Kisten, Eimer und ähnliche Gegenstände dürfen für die Herstellung von Standplätzen sowie Auf- und Abstiegen zu diesen nicht verwendet werden.
+§ 47. (1) An Arbeitsmitteln angebrachte Standplätze, von denen ArbeitnehmerInnen abstürzen könnten, sind zu sichern
+- 1. bei einer Absturzhöhe von mehr als 1 m: durch mindestens 1 m hohe, geeignete Vorrichtungen, wie standfeste Geländer mit Mittelstange oder Brüstungen und
+- 2. bei einer Absturzhöhe von mehr als 2 m: zusätzlich durch Fußleisten.
+(2) Abs. 1 gilt nicht für auf Fahrzeugen aufgebaute Ladebordwände.
+(3) Bei Auf- oder Abstiegen auf oder zu Arbeitsmitteln darf der Abstand der einzelnen Trittflächen maximal 30 cm betragen. Die unterste Trittfläche hat zu liegen
+- 1. bei ortsfest aufgestellten Arbeitsmitteln maximal 40 cm über dem Boden,
+- 2. bei nicht ortsfest aufgestellten Arbeitsmitteln maximal 60 cm über dem Boden,
+- 3. bei Fahrerplätzen von selbstfahrenden Arbeitsmitteln maximal 70 cm über dem Boden.
+(4) Es ist dafür zu sorgen, dass Standplätze auf Arbeitsmitteln sowie Auf- und Abstiege
+- 1. aus ausreichend festem Material, in zweckentsprechender Weise und fachgemäß hergestellt sind,
+- 2. eine ausreichende Breite und eine unfallsichere Oberfläche aufweisen und
+- 3. eben, standfest, ausreichend tragfähig, sicher befestigt sowie tritt- und kippsicher sind.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40008164","since":"2000-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR40116561","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Feuerungsanlagen**
-§48. (1) Feuerungsanlagen müssen so eingerichtet sein und betrieben werden, dass Flammenrückschläge und Verpuffungen möglichst vermieden werden. Die Brennstoffzufuhr muss bei Flammenrückschlägen oder im Brandfall durch Brandschutzsicherungen, wie Brandschutzthermostate, gesperrt werden.
-(2) Bei Feuerungsanlagen nach Abs.1, die mit flüssigen oder gasförmigen Brennstoffen betrieben werden, müssen Flammenwächter eingebaut sein, die beim Nichtzünden des vom Brenner erzeugten Brennstoff-Luftgemisches die Brennstoffzufuhr sperren; eine Wiederinbetriebnahme des Brenners darf erst nach ausreichender Durchlüftung des Brennerraumes und der Abgasleitung erfolgen. Solche Feuerungsanlagen, insbesondere Anlagen, die mit flüssigen oder gasförmigen Brennstoffen zentral versorgt werden, müssen von einem leicht und sicher erreichbaren Ort durch deutlich und dauerhaft gekennzeichnete Vorrichtungen außer Betrieb gesetzt werden können.
-(3) In Abgasleitungen von Feuerungsanlagen nach Abs.1, müssen, sofern keine druckfeste Abgasleitung vorhanden ist, Überdrucksicherungen, wie Explosionsklappen, eingebaut sein; diese Sicherungen müssen so gelegen sein oder es sind solche Schutzmaßnahmen zu treffen, dass beim Ansprechen der Sicherungen ArbeitnehmerInnen nicht gefährdet werden. Überdrucksicherungen müssen ferner so ausgeführt und gelegen sein, dass sie durch Hitzeeinwirkung nicht unwirksam oder undicht werden können. Dies gilt nicht für Gas-Zentralheizungsanlagen.
-(4) Für die Zufuhr der erforderlichen Verbrennungsluft während des Betriebes von Feuerungsanlagen nach Abs.1 ist zu sorgen.
+§ 48. (1) Feuerungsanlagen müssen so eingerichtet sein und betrieben werden, dass Flammenrückschläge und Verpuffungen möglichst vermieden werden. Die Brennstoffzufuhr muss bei Flammenrückschlägen oder im Brandfall durch Brandschutzsicherungen, wie Brandschutzthermostate, gesperrt werden.
+(2) Bei Feuerungsanlagen nach Abs. 1, die mit flüssigen oder gasförmigen Brennstoffen betrieben werden, müssen Flammenwächter eingebaut sein, die beim Nichtzünden des vom Brenner erzeugten Brennstoff-Luftgemisches die Brennstoffzufuhr sperren. Eine Wiederinbetriebnahme des Brenners darf erst nach ausreichender Durchlüftung des Brennerraumes und der Abgasleitung erfolgen. Solche Feuerungsanlagen, insbesondere Anlagen, die mit flüssigen oder gasförmigen Brennstoffen zentral versorgt werden, müssen von einem leicht und sicher erreichbaren Ort durch deutlich und dauerhaft gekennzeichnete Vorrichtungen außer Betrieb gesetzt werden können.
+(3) In Abgasleitungen von Feuerungsanlagen nach Abs. 1, müssen, sofern keine druckfeste Abgasleitung vorhanden ist, Überdrucksicherungen, wie Explosionsklappen, eingebaut sein. Diese Sicherungen müssen so gelegen sein oder es sind solche Schutzmaßnahmen zu treffen, dass beim Ansprechen der Sicherungen ArbeitnehmerInnen nicht gefährdet werden. Überdrucksicherungen müssen ferner so ausgeführt und gelegen sein, dass sie durch Hitzeeinwirkung nicht unwirksam oder undicht werden können. Dies gilt nicht für Gas-Zentralheizungsanlagen.
+(4) Für die Zufuhr der erforderlichen Verbrennungsluft während des Betriebes von Feuerungsanlagen nach Abs. 1 ist zu sorgen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40035126","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 49","id":"NOR40116562","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Leitungen und Armaturen**
-§49. (1) Leitungen und Armaturen, bei deren Beschädigung oder Undichtheit erhöhte Gefahren auftreten können, müssen geschützt verlegt oder zweckentsprechend gesichert sein.
-(2) Leitungen, die in befahrbare Behälter einmünden, müssen verlässlich wirkende Absperrvorrichtungen besitzen oder durch Blindflansche absperrbar sein; in Ausnahmefällen, wie bei großen oder schweren Leitungen, können auch Steckscheiben verwendet werden. Blindflansche und Steckscheiben müssen von außen leicht erkennbar und gegen Einwirkungen der in den Leitungen enthaltenen Stoffe genügend widerstandsfähig sein; auf Steckscheiben muss der höchstzulässige Druck, für den sie geeignet sind, angegeben sein.
-(3) Rohrleitungen müssen, wenn durch Verwechseln von Rohrleitungen oder aus sonstigen Gründen eine Gefährdung von ArbeitnehmerInnen eintreten kann, bei den Füll-, Verteil- und Entnahmestellen sowie an sonst erforderlichen Stellen im Verlauf der Leitungen unverwechselbar gekennzeichnet sein; eine Kennzeichnung ist auch für einzeln verlegte Rohrleitungen erforderlich, wenn durch deren Inhalt eine Gefährdung von ArbeitnehmerInnen eintreten kann. Werden die Rohrleitungen mit Farben gekennzeichnet, müssen die in Rechtsvorschriften oder anerkannten Regeln der Technik für einzelne Gase, Dämpfe oder Flüssigkeiten bestimmten Kennfarben allgemein verwendet werden. Erforderlichenfalls müssen Rohrleitungen mit zusätzlichen Angaben, wie Druck oder Strömungsrichtung, versehen sein.
+§ 49. (1) Leitungen und Armaturen, bei deren Beschädigung oder Undichtheit erhöhte Gefahren auftreten können, müssen geschützt verlegt oder zweckentsprechend gesichert sein.
+(2) Leitungen, die in befahrbare Behälter einmünden, müssen verlässlich wirkende Absperrvorrichtungen besitzen oder durch Blindflansche absperrbar sein. In Ausnahmefällen, wie bei großen oder schweren Leitungen, können auch Steckscheiben verwendet werden. Blindflansche und Steckscheiben müssen von außen leicht erkennbar und gegen Einwirkungen der in den Leitungen enthaltenen Stoffe genügend widerstandsfähig sein. Auf Steckscheiben muss der höchstzulässige Druck, für den sie geeignet sind, angegeben sein.
+(3) Rohrleitungen müssen, wenn durch Verwechseln von Rohrleitungen oder aus sonstigen Gründen eine Gefährdung von ArbeitnehmerInnen eintreten kann, bei den Füll-, Verteil- und Entnahmestellen sowie an sonst erforderlichen Stellen im Verlauf der Leitungen unverwechselbar gekennzeichnet sein. Eine Kennzeichnung ist auch für einzeln verlegte Rohrleitungen erforderlich, wenn durch deren Inhalt eine Gefährdung von ArbeitnehmerInnen eintreten kann. Werden die Rohrleitungen mit Farben gekennzeichnet, müssen die in Rechtsvorschriften oder anerkannten Regeln der Technik für einzelne Gase, Dämpfe oder Flüssigkeiten bestimmten Kennfarben allgemein verwendet werden. Erforderlichenfalls müssen Rohrleitungen mit zusätzlichen Angaben, wie Druck oder Strömungsrichtung, versehen sein.
 (4) Abblasevorrichtungen und Ausflussöffnungen von Leitungen und Armaturen müssen so beschaffen und gelegen sein, dass ArbeitnehmerInnen durch austretende Stoffe nicht gefährdet werden.
 (5) Bei Absperrvorrichtungen, wie Hähnen, Ventilen oder Schiebern, muss erkennbar sein, ob sie geöffnet oder geschlossen sind, wenn durch eine falsche Stellung Gefahren entstehen können.
 (6) Bei Leitungen und Armaturen, bei denen die Möglichkeit einer elektrostatischen Aufladung, die zu gefährlichen Entladungsvorgängen führen kann, besteht, müssen Maßnahmen zur gefahrlosen Ableitung dieser Aufladung getroffen sein.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40035127","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 50","id":"NOR40116563","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Behälter**
-§50. (1) Behälter müssen gegen die zu erwartenden mechanischen, chemischen und physikalischen Einwirkungen genügend widerstandsfähig und dicht sein. Schadhafte Behälter sind von der Verwendung auszuschließen. Behälter müssen ausreichend große, erforderlichenfalls verschließbare Öffnungen zum Füllen und Entleeren haben; bei Bedarf müssen auch Öffnungen zum Belüften, Entlüften, Gasaustausch und Entwässern vorhanden sein, so dass Arbeiten mit und an den Behältern gefahrlos vorgenommen werden können.
-(2) Behälter müssen, wenn es die Sicherheit erfordert, mit den notwendigen Einstiegs-, Befahr- oder Besichtigungsöffnungen sowie mit Öffnungen zur Probenentnahme ausgestattet sein; die Öffnungen müssen gut zugänglich sein. Die lichte Weite der Einstiegsöffnungen von Behältern, in denen sich Gase, Dämpfe oder Schwebstoffe gesundheitsgefährdender oder brandgefährlicher Arbeitsstoffe ansammeln können, darf nicht weniger als 60 cm betragen, Befahröffnungen von Behältern, in denen sich die angeführten Gase, Dämpfe oder Schwebstoffe nicht ansammeln können, müssen eine lichte Weite von mindestens 45 cm aufweisen. Vor senkrechten Einstiegs- und Befahröffnungen muss ein freier Raum mit einer Mindesttiefe von 1 m, oberhalb waagrechter Einstiegs- und Befahröffnungen muss ein freier Raum mit einer Mindesthöhe von 1 m vorhanden sein; der freie Raum muss das ungehinderte Einsteigen, Aussteigen und Bergen von Personen, erforderlichenfalls auch mit angelegtem Atemschutzgerät, rasch und sicher ermöglichen. Öffnungen zur Probenentnahme und Schaulöcher müssen von einem festen Standplatz aus erreichbar sein. Als Kopf-, Hand- oder Schaulöcher ausgebildete Besichtigungsöffnungen müssen so angeordnet sein, dass besonders beanspruchte oder gefährdete Stellen im Inneren des Behälters überprüft werden können. Einbauten dürfen Arbeiten im Behälter sowie ein rasches und sicheres Bergen von Personen nicht behindern.
-(3) Behälter müssen, soweit es die Sicherheit erfordert, mit Kontrolleinrichtungen, wie Manometern, Thermometern, Schaugläsern oder Füllstandanzeigern, ausgerüstet sein oder Anschlussvorrichtungen für diese Einrichtungen besitzen.
-(4) Kontrolleinrichtungen nach Abs.3 müssen im Blickfeld der ArbeitnehmerInnen, die sie zu beobachten haben, liegen und ausreichend belichtet oder beleuchtbar sein. Diese Einrichtungen müssen leicht zugänglich sein sowie allenfalls auf ihre richtige Funktionsweise geprüft und leicht gereinigt werden können.
-(5) Bei ortsfesten Behältern, bei denen die Möglichkeit einer elektrostatischen Aufladung, die zu gefährlichen Entladungsvorgängen führen kann, besteht, müssen Maßnahmen zur gefahrlosen Ableitung dieser Aufladung getroffen sein.
-(6) Schutzumhüllungen von Behältern müssen aus einem Material bestehen, das mit dem Behälterinhalt nicht in gefährlicher Weise reagieren kann.
+§ 50. (1) Behälter müssen gegen die zu erwartenden mechanischen, chemischen und physikalischen Einwirkungen genügend widerstandsfähig und dicht sein. Schadhafte Behälter sind von der Verwendung auszuschließen. Behälter müssen ausreichend große, erforderlichenfalls verschließbare Öffnungen zum Füllen und Entleeren haben. Bei Bedarf müssen auch Öffnungen zum Belüften, Entlüften, Gasaustausch und Entwässern vorhanden sein, sodass Arbeiten mit und an den Behältern gefahrlos vorgenommen werden können.
+(2) Behälter müssen, wenn es die Sicherheit erfordert, mit den notwendigen Einstiegs-, Befahr- oder Besichtigungsöffnungen sowie mit Öffnungen zur Probenentnahme ausgestattet sein. Die Öffnungen müssen gut zugänglich sein.
+(3) Öffnungen zur Probenentnahme und Besichtigungsöffnungen müssen von einem festen Standplatz aus erreichbar sein. Einbauten dürfen Arbeiten im Behälter sowie ein rasches und sicheres Bergen von Personen nicht behindern.
+(4) Die lichte Weite der Einstiegs- oder Befahröffnungen von Behältern muss betragen:
+- 1. grundsätzlich mindestens 45 cm;
+- 2. jedoch mindestens 60 cm bei Behältern mit weniger als 0,5 bar Betriebsdruck, in denen sich Gase, Dämpfe oder Schwebstoffe gesundheitsgefährdender oder brandgefährlicher Arbeitsstoffe ansammeln können.
+(5) Vor senkrechten Einstiegs- oder Befahröffnungen muss ein freier Raum mit einer Mindesttiefe von 1 m vorhanden sein. Oberhalb waagrechter Einstiegs- oder Befahröffnungen muss ein freier Raum mit einer Mindesthöhe von 1 m vorhanden sein. Der freie Raum muss das ungehinderte Einsteigen, Aussteigen und Bergen von Personen, erforderlichenfalls auch mit angelegtem Atemschutzgerät, rasch und sicher ermöglichen.
+(6) Behälter müssen, soweit es die Sicherheit erfordert, mit Kontrolleinrichtungen, wie Manometern, Thermometern, Schaugläsern oder Füllstandanzeigern, ausgerüstet sein oder Anschlussvorrichtungen für diese Einrichtungen besitzen.
+(7) Kontrolleinrichtungen nach Abs. 6 müssen im Blickfeld der ArbeitnehmerInnen, die sie zu beobachten haben, liegen und ausreichend belichtet oder beleuchtbar sein. Diese Einrichtungen müssen leicht zugänglich sein sowie allenfalls auf ihre richtige Funktionsweise geprüft und leicht gereinigt werden können.
+(8) Bei ortsfesten Behältern, bei denen die Möglichkeit einer elektrostatischen Aufladung, die zu gefährlichen Entladungsvorgängen führen kann, besteht, müssen Maßnahmen zur gefahrlosen Ableitung dieser Aufladung getroffen sein.
+(9) Schutzumhüllungen von Behältern müssen aus einem Material bestehen, das mit dem Behälterinhalt nicht in gefährlicher Weise reagieren kann.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40054944","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
+<!-- {"label":"§ 51","id":"NOR40116564","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Silos und Bunker für Schüttgüter**
-§51. (1) Silos für Schüttgüter müssen unter Berücksichtigung der Eigenschaften des Schüttgutes so ausgeführt sowie die Füll- und Entleerungsöffnungen so angeordnet und bemessen sein, dass das Schüttgut störungsfrei ein- und auslaufen kann und das Fließen des Schüttgutes mit oder ohne Hilfsmittel gewährleistet ist; nach Möglichkeit sind Rundsilos zu verwenden. Innenliegende Verstrebungen und andere Einbauten, die das Fließen des Schüttgutes behindern, sind möglichst zu vermeiden.
-(2) Silos für brennbare Schüttgüter müssen in zumindest brandhemmender Bauweise (F30) hergestellt sein. Silos bis zu einem Füllvolumen von 2 m3 dürfen auch aus nicht brennbaren Materialien ohne nachgewiesenen Brandwiderstand hergestellt sein. Silos mit einem Füllvolumen über 2 m3 dürfen aus nicht brennbaren Materialien hergestellt sein, wenn:
+§ 51. (1) Silos für Schüttgüter müssen unter Berücksichtigung der Eigenschaften des Schüttgutes so ausgeführt sowie die Füll- und Entleerungsöffnungen so angeordnet und bemessen sein, dass das Schüttgut störungsfrei ein- und auslaufen kann und das Fließen des Schüttgutes mit oder ohne Hilfsmittel gewährleistet ist. Nach Möglichkeit sind Rundsilos zu verwenden. Innenliegende Verstrebungen und andere Einbauten, die das Fließen des Schüttgutes behindern, sind möglichst zu vermeiden.
+(2) Silos für brennbare Schüttgüter müssen in zumindest brandhemmender Bauweise (F 30 bzw. EI30) hergestellt sein. Silos bis zu einem Füllvolumen von 2 m3 dürfen auch aus nicht brennbaren Materialien ohne nachgewiesenen Brandwiderstand hergestellt sein. Silos mit einem Füllvolumen über 2 m3 dürfen aus nicht brennbaren Materialien hergestellt sein, wenn
 - 1. die Silos im Freien aufgestellt sind,
 - 2. die Betriebsgebäude im Brandfall rasch und sicher verlassen werden können und
 - 3. der Abstand des Silos von Gebäudeöffnungen und Fluchtwegen der halben Silohöhe entspricht, mindestens jedoch 5 m beträgt.
@@ -849,8 +853,7 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 (4) Silos für Schüttgüter, in denen durch die Art der Füllung oder Entleerung ein gefährlicher Über- oder Unterdruck entstehen kann, müssen mit geeigneten Einrichtungen zum Druckausgleich ausgestattet sein.
 (5) Einstiegs- und Befahröffnungen in Decken und Wänden von Silos für Schüttgüter müssen gegen unbeabsichtigtes und unbefugtes Öffnen gesichert sein.
 (6) Oben begehbare offene Silos für Schüttgüter müssen durch geeignete Schutzmaßnahmen, wie Abschrankungen oder Gitter, auch gegen Abstürzen von Personen in die Silos, insbesondere beim Beseitigen von Störungen, gesichert sein.
-(7) (Anm.: aufgehoben durch BGBl.II Nr.309/2004)
-(8) Die Abs.1 bis 6 gelten sinngemäß auch für Bunker für Schüttgüter. §50 Abs.1 und 3 und soweit wie möglich auch Abs.5 sind sinngemäß auf Silos und Bunker für Schüttgüter anzuwenden.
+(7) Die Abs. 1 bis 6 gelten sinngemäß auch für Bunker für Schüttgüter. § 50 Abs. 1 und 3 und soweit wie möglich auch Abs. 5 sind sinngemäß auf Silos und Bunker für Schüttgüter anzuwenden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40008168","since":"2000-07-01"} -->
@@ -883,48 +886,72 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 - 6. Der Kran muss eine zulässige Tragfähigkeit von mindestens dem 1,5-fachen des maximal zulässigen Gesamtgewichtes des Arbeitskorbes und eine mindestens zweifache Sicherheit gegen Kippen aufweisen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40035129","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 53","id":"NOR40116565","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Beschaffenheit von selbstfahrenden Arbeitsmitteln**
-§53. (1) Bei selbstfahrenden Arbeitsmitteln mit mitfahrenden ArbeitnehmerInnen sind unter tatsächlichen Einsatzbedingungen die Risiken aus einem Überrollen oder Kippen des Arbeitsmittels durch eine der folgenden Maßnahmen zu begrenzen:
+§ 53. (1) Selbstfahrende Arbeitsmittel müssen eine Sicherung gegen Inbetriebnahme durch Unbefugte besitzen.
+(2) Selbstfahrende Arbeitsmittel, die nicht den Kraftfahrvorschriften unterliegen, müssen mit folgenden Einrichtungen ausgestattet sein:
+- 1. feststellbare Bremseinrichtung,
+- 2. akustische Warnvorrichtung,
+- 3. geeignete Lenkvorrichtung, ausgenommen bei schienengebundenen Arbeitsmitteln,
+- 4. leicht zugängliche oder automatisch auslösende Not-Halt-Befehlsgeräte, sofern es die Sicherheit der ArbeitnehmerInnen erfordert,
+- 5. Einrichtung zur Ausleuchtung der Fahrbahn und Einrichtungen, die das Ausmaß der Fahrzeuge erkennen lassen, sofern das Arbeitsmittel in nicht ausreichend beleuchteten Bereichen verwendet wird,
+- 6. Hilfsvorrichtungen zur Verbesserung der Sicht, wenn die direkte Sicht des Fahrers/ der Fahrerin nicht ausreicht, um die Sicherheit von ArbeitnehmerInnen zu gewährleisten,
+- 7. Aufhängevorrichtung, wenn Kraftübertragungseinrichtungen auf dem Boden schleifen und dadurch verschmutzt oder beschädigt werden können,
+- 8. Einrichtungen, die ein Blockieren von Kraftübertragungseinrichtungen zwischen selbstfahrenden Arbeitsmitteln und ihren Zusatzausrüstungen oder Anhängern verhindern (zB Rutschkupplung), wenn durch plötzliches Blockieren der Kraftübertragungseinrichtungen (zB Kardanwellen), ArbeitnehmerInnen gefährdet werden können. Wenn dies aus technischen Gründen nicht möglich ist, sind andere geeignete Schutzeinrichtungen vorzusehen, um gefährliche Folgen für ArbeitnehmerInnen zu verhindern.
+(3) Schienengebundene selbstfahrende Arbeitsmittel müssen mit Vorrichtungen versehen sein, durch die die Folgen eines Zusammenstoßes bei gleichzeitiger Bewegung mehrerer schienengebundener Arbeitsmittel verringert werden, wie beispielsweise Puffer.
+(4) Ferngesteuerte selbstfahrende Arbeitsmittel müssen überdies ausgestattet sein mit:
+- 1. einer Einrichtung die gewährleistet, dass sie automatisch anhalten, wenn sie aus dem Kontrollbereich der Fernsteuerung herausfahren,
+- 2. entsprechenden Verdeckungen, Verkleidungen oder Umwehrungen, wenn sie unter normalen Einsatzbedingungen ArbeitnehmerInnen anfahren oder einklemmen können, und nicht mit einer Einrichtung ausgestattet sind, die gewährleistet, dass sie vor einem Hindernis selbsttätig anhalten, wie zB Überwachung des Fahrwegs des Fahrzeugs mit Sensoren.
+(5) Auf selbstfahrenden Arbeitsmitteln zum Heben und Transport von Lasten, wie Hubstaplern, muss die Tragfähigkeit, gegebenenfalls für verschiedene Lastschwerpunktabstände bzw. verschiedene Hubhöhen von Lasten, deutlich sichtbar angeschrieben sein.
+(6) Bei selbstfahrenden Arbeitsmitteln mit kraftbetriebener Hubvorrichtung wie Hubstaplern, muss die oberste und unterste Stellung der Hubvorrichtung durch zwangsläufig wirkende Einrichtungen begrenzt sein. Für die unterste Stellung ist eine solche Einrichtung nicht erforderlich, wenn das Senken ohne Kraftantrieb erfolgt. Besteht die Möglichkeit, dass LenkerInnen beim Stapelvorgang durch herabfallende Güter gefährdet werden, muss der Lenkerplatz entsprechend gesichert sein.
+(7) Bagger und Radlader zum Heben von Einzellasten müssen für das Heben von Einzellasten mindestens mit folgenden Einrichtungen ausgestattet sein:
+- 1. Schutzeinrichtung gegen unbeabsichtigtes Zurücklaufen der Last, wie Leitungsbruchsicherungen, Rückschlagventile oder eine Dimensionierung der Schläuche mit hoher Sicherheit gegen Platzen,
+- 2. Einrichtungen gegen die Gefahr von unkontrollierten Bewegungen der Last beim Hebevorgang,
+- 3. zur Gewährleistung der Standsicherheit Schutzeinrichtungen zur Begrenzung des Lastmoments oder Warneinrichtung vor Überschreiten des zulässigen Lastmoments und
+- 4. Sicherheitslasthaken oder vergleichbare Anschlagpunkte zum Anschlagen der Lasten.
+(8) Erdbaumaschinen und Förderzeuge müssen mit Aufbauten ausgerüstet sein, die den/die FahrerIn vor herab fallenden Gegenständen schützen.
+(9) Selbstfahrende Arbeitsmittel mit mitfahrenden ArbeitnehmerInnen müssen so ausgerüstet sein, dass die Gefahren für die ArbeitnehmerInnen während des Transports möglichst gering sind. Dies gilt insbesondere für die Risiken eines Kontakts der ArbeitnehmerInnen mit Rädern oder Ketten und eines Einklemmens durch diese. Fahrerstände und Fahrersitze müssen so angeordnet sein, dass die LenkerInnen bei Zusammenstößen geschützt sind. Standflächen von Fahrerständen müssen gleitsicher sein.
+
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40116568","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
+
+**Arbeitsplätze auf selbstfahrenden Arbeitsmitteln**
+§ 53a. (1) Lenkerplätze von selbstfahrenden Arbeitsmitteln, die ausschließlich oder vorwiegend für den Einsatz im Freien bestimmt sind, müssen sich in einem geschlossenen Lenkerhaus befinden, soweit dies aufgrund der Einsatzbedingungen oder Arbeitsweise erforderlich ist. Das Lenkerhaus muss mit Einrichtungen zum Beheizen und Belüften ausgerüstet sein.
+(2) Auf selbstfahrenden Arbeitsmitteln dürfen ArbeitnehmerInnen nur ständig mitfahren, wenn für sie geeignete Beifahrersitze vorhanden sind. Werden nur gelegentlich ArbeitnehmerInnen mitgenommen, müssen geeignete Standflächen und Anhaltevorrichtungen vorhanden sein.
+(3) Bei selbstfahrenden Arbeitsmitteln mit Lenkerstand muss bei Verlassen des Lenkerstands der Antrieb des Arbeitsmittels zwangsläufig unterbrochen werden und die Bremsanlage selbsttätig zur Wirkung kommen. Beim Wiederbetreten des Lenkerstands darf sich der Antrieb des Arbeitsmittels nicht selbstständig einschalten.
+
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40116569","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
+
+**Überroll- und Kippschutz bei selbstfahrenden Arbeitsmitteln**
+§ 53b. (1) Bei selbstfahrenden Arbeitsmitteln mit mitfahrenden ArbeitnehmerInnen sind unter tatsächlichen Einsatzbedingungen die Risiken aus einem Überrollen oder Kippen des Arbeitsmittels durch eine der folgenden Maßnahmen zu begrenzen:
 - 1. durch eine Schutzeinrichtung, die verhindert, dass das Arbeitsmittel um mehr als eine Vierteldrehung kippt, oder
-- 2. durch eine Einrichtung, die Gewähr leistet, dass ein ausreichender Freiraum um die mitfahrenden ArbeitnehmerInnen erhalten bleibt, sofern die Kippbewegung mehr als eine Vierteldrehung ausmachen kann, oder
+- 2. durch eine Einrichtung, die gewährleistet, dass ein ausreichender Freiraum um die mitfahrenden ArbeitnehmerInnen erhalten bleibt, sofern die Kippbewegung mehr als eine Vierteldrehung ausmachen kann, oder
 - 3. durch eine andere Einrichtung mit gleicher Schutzwirkung.
-(2) Schutzeinrichtungen nach Abs.1 können Bestandteil des Arbeitsmittels sein. Besteht die Gefahr, dass mitfahrende ArbeitnehmerInnen bei einem Überrollen oder Kippen zwischen den Teilen des Arbeitsmittels und dem Boden gequetscht werden, ist zusätzlich zu den Schutzeinrichtungen des Abs.1 ein Rückhaltesystem einzubauen. Schutzeinrichtungen nach Abs.1 sind nicht erforderlich, sofern das Arbeitsmittel während der Benutzung stabilisiert wird oder wenn ein Überrollen oder Kippen des Arbeitsmittels auf Grund der Bauart unmöglich ist.
-(3) Hubstapler mit aufsitzenden ArbeitnehmerInnen, sind mit einer der folgenden Schutzeinrichtungen gegen die Gefährdung der ArbeitnehmerInnen bei Überrollen oder Kippen des Hubstaplers auszustatten:
+(2) Schutzeinrichtungen nach Abs. 1 können Bestandteil des Arbeitsmittels sein. Schutzeinrichtungen nach Abs. 1 sind nicht erforderlich, wenn
+- 1. das Arbeitsmittel während der Benutzung stabilisiert wird oder
+- 2. ein Überrollen oder Kippen des Arbeitsmittels aufgrund der Bauart unmöglich ist.
+(3) Besteht die Gefahr, dass mitfahrende ArbeitnehmerInnen bei einem Überrollen oder Kippen zwischen den Teilen des Arbeitsmittels und dem Boden gequetscht werden, ist zusätzlich zu den Schutzeinrichtungen nach Abs. 1 ein Rückhaltesystem einzubauen.
+(4) Hubstapler mit aufsitzenden ArbeitnehmerInnen sind mit einer der folgenden Schutzeinrichtungen gegen die Gefährdung der ArbeitnehmerInnen bei Überrollen oder Kippen des Hubstaplers auszustatten:
 - 1. Verwendung einer geschlossenen Fahrerkabine oder
 - 2. Verwendung eines Überrollschutzes und eines Rückhaltesystems oder
-- 3. wenn der Hubstapler um nicht mehr als 90 Grad kippen kann, mit einem Rückhaltesystem.
-(3a) Abs.3 gilt nicht, wenn ein Überrollen oder Kippen konstruktionsbedingt oder auf Grund der tatsächlichen Einsatzbedingungen auszuschließen ist.
-(4) Selbstfahrende Arbeitsmittel mit mitfahrenden ArbeitnehmerInnen müssen so ausgerüstet sein, dass die Gefahren für die ArbeitnehmerInnen während des Transportes möglichst gering sind. Dies gilt insbesondere für die Risiken eines Kontaktes der ArbeitnehmerInnen mit Rädern oder Ketten und eines Einklemmens durch diese. Fahrerstände und Fahrersitze müssen so angeordnet sein, dass die LenkerInnen bei Zusammenstößen geschützt sind. Standflächen von Fahrerständen müssen gleitsicher sein.
-(5) Wenn die Gefahr besteht, dass LenkerInnen oder mitfahrende ArbeitnehmerInnen ein bei einem Überrollen oder Kippen zwischen Teilen des selbstfahrenden Arbeitsmittels und dem Boden gequetscht werden, so ist ein Rückhaltesystem für die LenkerInnen bzw. die mitfahrenden ArbeitnehmerInnen einzubauen.
-(6) Selbstfahrende Arbeitsmittel, bei denen die direkte Sicht des Fahrers nicht ausreicht, um die Sicherheit von ArbeitnehmerInnen zu gewährleisten, müssen mit Hilfsvorrichtungen zur Verbesserung der Sicht ausgestattet werden.
-(7) Lenkerplätze von selbstfahrenden Arbeitsmitteln, die ausschließlich oder vorwiegend für den Einsatz im Freien bestimmt sind, müssen sich, soweit dies auf Grund der Einsatzbedingungen oder Arbeitsweise erforderlich ist, in einem geschlossenen Lenkerhaus befinden. Das Lenkerhaus muss mit Einrichtungen zum Beheizen und Belüften ausgerüstet sein.
-(8) Selbstfahrende Arbeitsmittel, die nicht den Kraftfahrvorschriften unterliegen, müssen über eine feststellbare Bremseinrichtung sowie eine akustische Warnvorrichtung verfügen. Selbstfahrende Arbeitsmittel, ausgenommen schienengebundene selbstfahrende Arbeitsmittel, müssen über eine geeignete Lenkvorrichtung verfügen. Sofern es die Sicherheit der ArbeitnehmerInnen erfordert, sind sie überdies mit einer leicht zugänglichen oder automatisch auslösenden Not-Stopp-Vorrichtung auszustatten. Bei Verwendung in nicht ausreichend beleuchteten Bereichen müssen sie überdies über eine Einrichtung zur Ausleuchtung der Fahrbahn und über Einrichtungen verfügen, die das Ausmaß der Fahrzeuge erkennen lassen.
-(9) Auf selbstfahrenden Arbeitsmitteln dürfen ArbeitnehmerInnen nur ständig mitfahren, wenn für sie geeignete Beifahrersitze vorhanden sind. Werden nur gelegentlich ArbeitnehmerInnen mitgenommen, müssen geeignete Standflächen und Anhaltevorrichtungen vorhanden sein.
-(10) Bei selbstfahrenden Arbeitsmitteln mit Lenkerstand, muss bei Verlassen des Lenkerstandes der Antrieb des Arbeitsmittels zwangsläufig unterbrochen werden und die Bremsanlage selbsttätig zur Wirkung kommen. Beim Wiederbetreten des Lenkerstandes darf sich der Antrieb des Arbeitsmittels nicht selbstständig einschalten.
-(11) Selbstfahrende schienengebundene Arbeitsmittel müssen mit Vorrichtungen versehen sein, durch die die Folgen eines Zusammenstoßes bei gleichzeitiger Bewegung mehrerer schienengebundener Arbeitsmittel verringert werden, wie beispielsweise durch Puffer.
-(12) Wenn durch ein plötzliches Blockieren von Kraftübertragungseinrichtungen, wie beispielsweise Kardanwellen, zwischen selbstfahrenden Arbeitsmitteln und ihren Zusatzausrüstungen oder Anhängern ArbeitnehmerInnen gefährdet werden können, so sind diese Arbeitsmittel so auszurüsten oder umzugestalten (zB Rutschkupplung), dass ein Blockieren der Kraftübertragungseinrichtungen verhindert wird. Wenn dies aus technischen Gründen nicht möglich ist, sind andere geeignete Schutzeinrichtungen vorzusehen, um gefährliche Folgen für ArbeitnehmerInnen zu verhindern.
-(13) Wenn Kraftübertragungseinrichtungen auf dem Boden schleifen und dadurch verschmutzt oder beschädigt werden können, sind Aufhängevorrichtungen vorzusehen.
-(14) Auf selbstfahrenden Arbeitsmitteln zum Heben und Transport von Lasten, wie Hubstapler, muss die Tragfähigkeit, gegebenenfalls für verschiedene Lastschwerpunktsabstände bzw. verschiedenen Hubhöhen von Lasten, deutlich sichtbar angeschrieben sein.
-(15) Bei selbstfahrenden Arbeitsmitteln mit kraftbetriebener Hubvorrichtung wie Hubstapler, muss die oberste und unterste Stellung der Hubvorrichtung durch zwangsläufig wirkende Einrichtungen begrenzt sein. Für die unterste Stellung ist eine solche Einrichtung nicht erforderlich, wenn das Senken ohne Kraftantrieb erfolgt. Besteht die Möglichkeit, dass Lenker beim Stapelvorgang durch herabfallende Güter gefährdet werden, muss der Lenkerplatz entsprechend gesichert sein.
-(16) Ferngesteuerte selbstfahrende Arbeitsmittel müssen mit einer Einrichtung ausgestattet sein, die gewährleistet, dass sie automatisch anhalten, wenn sie aus dem Kontrollbereich der Fernsteuerung herausfahren. Wenn ferngesteuerte selbstfahrende Arbeitsmittel unter normalen Einsatzbedingungen mit ArbeitnehmerInnen zusammenstoßen oder diese einklemmen können, sind sie mit entsprechenden Verdeckungen, Verkleidungen und Umwehrungen auszurüsten, ausgenommen solche ferngesteuerte selbstfahrende Arbeitsmittel, die mit einer Einrichtung ausgestattet sind, die gewährleistet, dass sie vor einem Hindernis selbsttätig anhalten, wie zB Überwachung des Fahrweges des Fahrzeuges mit Sensoren.
-(17) Selbstfahrende Arbeitsmittel müssen eine Sicherung gegen Inbetriebnahme durch Unbefugte besitzen.
-(18) Für die Beschaffenheit von Baggern und Radladern zum Heben von Einzellasten gilt §145 Abs.1 bis 5 der Bauarbeiterschutzverordnung (BauV), BGBl. Nr.340/1994, zuletzt geändert durch BGBl.II Nr.368/1998.
+- 3. wenn der Hubstapler um nicht mehr als 90° kippen kann, mit einem Rückhaltesystem.
+(5) Abs. 4 gilt nicht, wenn ein Überrollen oder Kippen konstruktionsbedingt oder aufgrund der tatsächlichen Einsatzbedingungen auszuschließen ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40008170","since":"2000-07-01"} -->
+<!-- {"label":"§ 54","id":"NOR40116566","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Beschaffenheit von Türen und Toren**
-§54. (1) Für das Bewegen von Toren müssen außen und innen geeignete Einrichtungen angebracht sein. Bei Torblättern, die durch Windangriff oder sonstige Einflüsse bewegt werden können, muss eine unbeabsichtigte Schließbewegung durch eine Feststelleinrichtung verhindert sein. Torblätter, die nach oben öffnen, müssen mit Einrichtungen ausgerüstet sein, die verhindern, dass die Torblätter bei Riss oder Bruch eines Tragmittels sowie bei Störungen oder Schäden im Drucksystem von pneumatischen oder hydraulischen Antrieben herabfallen können.
-(2) Kraftbetriebene Türen und Tore müssen für Notbetrieb eingerichtet sein; bei Notbetrieb muss ein Gefahr bringendes Wirksamwerden des Kraftantriebes zwangsläufig verhindert sein. Betätigungseinrichtungen für den Kraftantrieb müssen als Tasten ohne Selbsthalteschaltung ausgebildet sein; sie müssen an einer Stelle liegen, von der aus der Verkehr durch die Türen und Tore überblickt werden kann. Tasten ohne Selbsthalteschaltung sind nicht erforderlich, wenn durch andere Schutzmaßnahmen, wie Lichtschranken, Fühlleisten oder Rutschkupplungen, die Bewegung des Tür- oder Torblattes bei Gefährdung von Personen zum Stillstand kommt oder wenn die Schließkraft so gering ist, dass sich dadurch keine Gefährdung von Personen ergibt.
+§ 54. (1) Für das Bewegen von Toren müssen außen und innen geeignete Einrichtungen angebracht sein. Bei Torblättern, die durch Windangriff oder sonstige Einflüsse bewegt werden können, muss eine unbeabsichtigte Schließbewegung durch eine Feststelleinrichtung verhindert sein. Torblätter, die nach oben öffnen, müssen mit Einrichtungen ausgerüstet sein, die verhindern, dass die Torblätter bei Riss oder Bruch eines Tragmittels sowie bei Störungen oder Schäden im Drucksystem von pneumatischen oder hydraulischen Antrieben herabfallen können.
+(2) Kraftbetriebene Türen und Tore müssen für Notbetrieb eingerichtet sein. Bei Notbetrieb muss ein Gefahr bringendes Wirksamwerden des Kraftantriebes zwangsläufig verhindert sein. Betätigungseinrichtungen für den Kraftantrieb müssen als Tasten ohne Selbsthalteschaltung ausgebildet sein. Sie müssen an einer Stelle liegen, von der aus der Verkehr durch die Türen und Tore überblickt werden kann. Tasten ohne Selbsthalteschaltung sind nicht erforderlich, wenn durch andere Schutzmaßnahmen, wie Lichtschranken, Fühlleisten oder Rutschkupplungen, die Bewegung des Tür- oder Torblattes bei Gefährdung von Personen zum Stillstand kommt oder wenn die Schließkraft so gering ist, dass sich dadurch keine Gefährdung von Personen ergibt.
 (3) Automatische Türen und Tore müssen durch Schutzmaßnahmen, wie Lichtschranken, Fühlleisten oder Bodenkontaktmatten, gesichert sein, durch die die Bewegung des Tür- oder Torblattes bei Gefährdung von Personen zum Stillstand kommt. Solche Maßnahmen sind nicht erforderlich, wenn die Geschwindigkeit des Tür- oder Torblattes und die Schließkraft so gering sind, dass sich dadurch keine Gefährdung von Personen ergibt. Automatische Türen müssen im Notfall selbsttätig öffnen oder von Hand aus leicht zu öffnen sein.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40035130","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"§ 55","id":"NOR40116567","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
 **Beschaffenheit von Fahrtreppen und Fahrsteigen**
-§55. (1) Fahrtreppen und Fahrsteige müssen so ausgebildet sein, dass keine Quetsch- oder Scherstellen auftreten. Sie müssen beidseitig Handläufe besitzen, die sich annähernd mit der gleichen Geschwindigkeit bewegen wie die Stufen und Steige. Bei Stromausfall sowie bei Auftreten von Gebrechen, wie Bruch eines Tragmittels, muss die Fahrbewegung selbsttätig zum Stillstand kommen. Fahrtreppen und Fahrsteige müssen unabhängig von der Fahrtrichtung bei Stromausfall durch eine Bremse selbsttätig zum Stillstand gebracht und festgehalten werden.
+§ 55. (1) Fahrtreppen und Fahrsteige müssen so ausgebildet sein, dass keine Quetsch- oder Scherstellen auftreten. Sie müssen beidseitig Handläufe besitzen, die sich annähernd mit der gleichen Geschwindigkeit bewegen wie die Stufen und Steige. Bei Stromausfall sowie bei Auftreten von Gebrechen, wie Bruch eines Tragmittels, muss die Fahrbewegung selbsttätig zum Stillstand kommen.
 (2) An jedem Ende von Fahrtreppen und Fahrsteigen muss eine leicht zugängliche und als solche bezeichnete Notausschaltvorrichtung angebracht sein, die gegen unbeabsichtigtes Betätigen geschützt sein muss.
 
 ## § 56
@@ -1033,25 +1060,26 @@ Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren
 (4) Das Inhaltsverzeichnis, § 5 Abs. 6, § 6 Abs. 1 Z 4, § 7 Abs. 1 Z 1, 7, 11, 13 und 16, Abs. 3 Z 3 und 4, Abs. 4, § 8 Abs. 1 Z 4, 9, 11, 21 und 22, Abs. 3, Abs. 5, § 11 Abs. 1 Z 5, § 26 Abs. 4, § 29 Abs. 1, § 33 Abs. 1 und 2, § 35 Abs. 1 Z 4 und 5, § 36 Abs. 1 Z 2 und 3, § 36 Abs. 7 und 8, §§ 41 bis 47, § 48 Abs. 2 und 3, § 49 Abs. 2 und 3, § 50 Abs. 1 bis 9, § 51 Abs. 1, 2 und 7, §§ 53, 53a und 53b, § 54 Abs. 2, § 55 Abs. 1, Anhang A sowie Anhang C in der Fassung BGBl. II Nr. 21/2010 treten mit dem ihrer Kundmachung folgenden Monatsersten in Kraft. Mit diesem Zeitpunkt treten § 7 Abs. 1 Z 10 und 17, § 8 Abs. 1 Z 8, § 23 Abs. 4 sowie die Anhänge 1 bis 4 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40035132","since":"2002-08-10","amended_by":"BGBl. II Nr. 313/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40116572","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
-ANHANG A
-(§3 Abs.1)
-Vorschriften über Sicherheits- und Gesundheitsanforderungen
-- Inverkehrbringen von Arbeitsmitteln
-- 1. Niederspannungsgeräte-Verordnung1993 - NspGV1993, BGBl. Nr.44/1994,
-- 2. Maschinen-Sicherheitsverordnung - MSV, BGBl. Nr.306/1994,
-- 3. Flurförderzeuge-Sicherheitsverordnung - FSV, BGBl. Nr.307/1994,
-- 4. Schutzaufbauten-Sicherheitsverordnung - SSV, BGBl. Nr.308/1994,
-- 5. Einfache Druckbehälter-Verordnung, BGBl. Nr.388/1994,
-- 6. Gasgeräte-Sicherheitsverordnung - GSV, BGBl. Nr.430/1994,
-- 7. Niederspannungsgeräte-Verordnung1995 - NspGV1995, BGBl. Nr.51/1995,
-- 8. II. Abschnitt der Aufzüge-Sicherheitsverordnung1996 - ASV1996, BGBl. Nr.780/1996,
-- 9. Versandbehälterverordnung1996, BGBl. Nr.368/1996
-- 10. Medizinproduktegesetz - MPG, BGBl. Nr.657/1996
-- 11. Druckgeräteverordnung - DGVO, BGBl.II Nr.426/1999
-- 12. Ortsbewegliche Druckgeräteverordnung (ODGVO), BGBl.II Nr.291/2001
-- 13. Versandbehälterverordnung2002 (VBV2002), BGBl.II Nr.202/2002
+**ANHANG A**
+**(§ 3 Abs. 1)**
+**Vorschriften über Sicherheits- und Gesundheitsanforderungen – Inverkehrbringen von Arbeitsmitteln**
+- 1. Niederspannungsgeräte-Verordnung 1993 – NspGV 1993, BGBl. Nr. 44/1994,
+- 2. Maschinen-Sicherheitsverordnung – MSV, BGBl. Nr. 306/1994,
+- 3. Flurförderzeuge-Sicherheitsverordnung – FSV, BGBl. Nr. 307/1994,
+- 4. Schutzaufbauten-Sicherheitsverordnung – SSV, BGBl. Nr. 308/1994,
+- 5. Einfache Druckbehälter-Verordnung, BGBl. Nr. 388/1994,
+- 6. Gasgeräte-Sicherheitsverordnung – GSV, BGBl. Nr. 430/1994,
+- 7. Niederspannungsgeräte-Verordnung 1995 – NspGV 1995, BGBl. Nr. 51/1995,
+- 8. II. Abschnitt der Aufzüge-Sicherheitsverordnung 1996 – ASV 1996, BGBl. Nr. 780/1996,
+- 9. Versandbehälterverordnung 1996, BGBl. Nr. 368/1996
+- 10. Medizinproduktegesetz – MPG, BGBl. Nr. 657/1996
+- 11. Druckgeräteverordnung – DGVO, BGBl. II Nr. 426/1999
+- 12. Ortsbewegliche Druckgeräteverordnung (ODGVO), BGBl. II Nr. 291/2001
+- 13. Versandbehälterverordnung 2002 (VBV 2002), BGBl. II Nr. 202/2002
+- 14. Aufzüge-Sicherheitsverordnung 2008 – ASV 2008, BGBl. II Nr. 274/2008
+- 15. Maschinen-Sicherheitsverordnung 2010 – MSV 2010, BGBl. II Nr. 282/2008
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40008183","since":"2000-07-01"} -->
@@ -1063,67 +1091,48 @@ Vorschriften über Sicherheits- und Gesundheitsanforderungen
 - 2. Druckbehälter-Aufstellungs-Verordnung – DBA-VO, BGBl. II Nr. 361/1998.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40008184","since":"2000-07-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40116573","since":"2010-02-01","amended_by":"BGBl. II Nr. 21/2010"} -->
 
-Anhang 1
-(§42 Abs.3)
-(Anm.: Skizzen nicht darstellbar)
-a = Öffnungsweite
-b = Sicherheitsabstand
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40008185","since":"2000-07-01"} -->
-
-Anhang 2
-(§42 Abs.4)
-(Anm.: Skizzen nicht darstellbar)
-a = Öffnungsweite
-b = Sicherheitsabstand
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40008186","since":"2000-07-01"} -->
-
-Anhang 3
-(§42 Abs.5)
-(Anm.: Skizzen nicht darstellbar)
-**r = Sicherheitsabstand**
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40035131","since":"2002-08-10"} -->
-
-Anhang 4
-(§42 Abs.6)
-Gefahrenstelle
-(Anm.: Skizze nicht darstellbar)
-____________________________________________________________________
-Lotrechter Abstand der Kante von der
-Lotrechter Standflächenebene b
-Abstand der ________________________________________________
-Kante von 2400 2200 2000 1800 1600 1400 1200 1000
-der Stand- ________________________________________________
-flächenebene a Waagrechter Abstand der Kante von der
-mm Gefahrenstelle c
-mm
-____________________________________________________________________
-2 400 100 100 100 100 100 100 100 100
-____________________________________________________________________
-2 200 - 250 350 400 500 500 600 600
-____________________________________________________________________
-2000 - - 350 500 600 700 900 1 100
-____________________________________________________________________
-1 800 - - - 600 900 900 1000 1 100
-____________________________________________________________________
-1 600 - - - 500 900 900 1000 1 300
-____________________________________________________________________
-1 400 - - - 100 800 900 1000 1 300
-____________________________________________________________________
-1 200 - - - - 500 900 1000 1 400
-____________________________________________________________________
-1000 - - - - 300 900 1000 1 400
-____________________________________________________________________
-800 - - - - - 600 900 1 300
-____________________________________________________________________
-600 - - - - - - 500 1 200
-____________________________________________________________________
-400 - - - - - - 300 1 200
-____________________________________________________________________
+**ANHANG C**
+**Sicherheitsabstände im Sinne des § 43**
+Der Sicherheitsabstand im Sinne des § 43 ergibt sich aus der in Richtung Gefahrenstelle gemessenen Reichweite einer Person mit ihren Körperteilen ohne Zuhilfenahme von Gegenständen einschließlich eines Sicherheitszuschlags.
+- 1. Beim Hinaufreichen mit gestrecktem Körper beträgt der Sicherheitsabstand von der Standflächenebene nach oben gemessen mindestens 2500 mm. Standflächenebene sind sowohl der Fußboden als auch erhöhte, ortsfeste und von Personen üblicherweise betretene Standflächen.
+- 2. Beim Hineinreichen in und Hindurchreichen durch längliche Öffnungen mit parallelen Seiten beträgt der Sicherheitsabstand:
+  - 2.1. bei Öffnungsweiten über 4 bis 8 mm mindestens 15 mm
+  - 2.2. bei Öffnungsweiten über 8 bis 20 mm mindestens 120 mm
+  - 2.3. bei Öffnungsweiten über 20 bis 30 mm mindestens 200 mm
+  - 2.4. bei Öffnungsweiten über 30 bis 135 mm mindestens 850 mm.
+/Dokumente/Bundesnormen/NOR40116573/image001.png
+a=Öffnungsweite; b=Sicherheitsabstand
+- 3. Beim Hineinreichen in und Hindurchreichen durch quadratische oder kreisförmige Öffnungen beträgt der Sicherheitsabstand:
+  - 3.1. bei Öffnungsweiten über 4 bis 8 mm mindestens 15 mm
+  - 3.2. bei Öffnungsweiten über 8 bis 25 mm mindestens 120 mm
+  - 3.3. bei Öffnungsweiten über 25 bis 40 mm mindestens 200 mm
+  - 3.4. bei Öffnungsweiten über 40 bis 250 mm mindestens 850 mm.
+- 4. Bei Öffnungen anderer Art oder Form sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
+/Dokumente/Bundesnormen/NOR40116573/image002.png
+a=Öffnungsweite; b=Sicherheitsabstand
+- 5. Beim Herumreichen um beliebig gelegene Kanten beträgt der Sicherheitsabstand:
+  - 5.1. für die Hand von der Fingerwurzel bis zur Fingerspitze mindestens 120 mm
+  - 5.2. für die Hand von der Handwurzel bis zur Fingerspitze mindestens 230 mm
+  - 5.3. für den Arm von der Ellenbeuge bis zur Fingerspitze mindestens 550 mm
+  - 5.4. für den Arm von der Achsel bis zur Fingerspitze mindestens 850 mm.
+Diese Sicherheitsabstände gelten nur unter der Voraussetzung, dass das Gelenk des für ein Herumreichen in Betracht kommenden Körperteils zwangsläufig an der Kante anliegt und ein weiteres Vor- oder Durchschieben dieses Körperteils in Richtung Gefahrenstelle ausgeschlossen ist.
+/Dokumente/Bundesnormen/NOR40116573/image003.png
+r =Sicherheitsabstand
+- 6. Beim Hinüberreichen über Kanten an Arbeitsmitteln oder Schutzeinrichtungen beträgt der Sicherheitsabstand – abhängig von der Höhe der Gefahrenstelle und von der Höhe der Kante mindestens den in der nachstehenden Tabelle angegebenen Wert. Diese Sicherheitsabstände gelten nur unter der Voraussetzung, dass die Kante mindestens 1 m hoch ist. Der Bereich zwischen Schutzeinrichtung und Gefahrenstelle darf nicht betretbar sein.
+| a Höhe der Gefahrenstelle | b Höhe der Kante (von der Standflächenebene aus) in mm |
+| 2400 | 2200 | 2000 | 1800 | 1600 | 1400 | 1200 | 1000 |
+| (von der Standflächenebene aus) in mm | c Sicherheitsabstand in mm |
+| 2400 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 2200 | - | 250 | 350 | 400 | 500 | 500 | 600 | 600 |
+| 2000 | - | - | 350 | 500 | 600 | 700 | 900 | 1100 |
+| 1800 | - | - | - | 600 | 900 | 900 | 1000 | 1100 |
+| 1600 | - | - | - | 500 | 900 | 900 | 1000 | 1300 |
+| 1400 | - | - | - | 100 | 800 | 900 | 1000 | 1300 |
+| 1200 | - | - | - | - | 500 | 900 | 1000 | 1400 |
+| 1000 | - | - | - | - | 300 | 900 | 1000 | 1400 |
+| 800 | - | - | - | - | - | 600 | 900 | 1300 |
+| 600 | - | - | - | - | - | - | 500 | 1200 |
+| 400 | - | - | - | - | - | - | 300 | 1200 |
+/Dokumente/Bundesnormen/NOR40116573/image004.png
