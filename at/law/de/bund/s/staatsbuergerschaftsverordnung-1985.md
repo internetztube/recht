@@ -551,3 +551,9 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 **Anlage 12**
 **zu § 32**
 /Dokumente/Bundesnormen/NOR12061542/image001.png
+
+## Anl. 13
+<!-- {"label":"Anl. 13","id":"NOR40116208","since":"2010-02-02","amended_by":"BGBl. II Nr. 38/2010"} -->
+
+**Anlage 13**
+(Anm.: Anlage 13 als PDF dokumentiert.)
