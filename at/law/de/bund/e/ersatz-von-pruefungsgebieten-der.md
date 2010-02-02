@@ -13,19 +13,32 @@ language_status: "official"
 # Ersatz von Prüfungsgebieten der Berufsreifeprüfung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40010919","since":"2000-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40115238","since":"2010-02-02","amended_by":"BGBl. II Nr. 39/2010"} -->
 
-§1. Die Prüfung gemäß §3 Abs.1 Z3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl.I Nr.68/1997, entfällt für Personen, die eine der folgenden Prüfungen erfolgreich abgelegt haben:
-- 1. Certificate in Advanced English (CAE),
-- 2. Certificate of Proficiency in English (CPE),
-- 3. Business English Certificate (BEC), Niveau 3,
-- 4. Certificate in English for International Business and Trade
-(CEIBT),
-- 5. Certificato di Conoscenza della Lingua Italiana, Niveau 5,
-- 6. Certificato della Italiano Dante Alighiere Professionale 3 (P3).
+§ 1. Die Prüfung gemäß § 3 Abs. 1 Z 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, entfällt für Personen, die eine der folgenden Prüfungen erfolgreich abgelegt haben:
+- 1. Bereich Englisch:
+  - a) Certificate in Advanced English (CAE),
+  - b) Certificate of Proficiency in English (CPE),
+  - c) Business English Certificate (BEC), Niveau 3,
+  - d) Certificate in English for International Business and Trade (CEIBT),
+  - e) Vantage-Business English Certificate (BEC),
+  - f) TELC English, die dem Niveau B2 entsprechen,
+  - g) SLP – Prüfungsbestätigung des Sprachinstitutes des Bundesheeres in der lebenden Fremdsprache Englisch mit dem Ergebnis von 2+/2+/2+/2+ bis zu 3/3/3/3,
+- 2. Bereich Französisch:
+  - a) Diplôme de Français Professionnel (DFP) Affaires B2,
+  - b) Diplôme de Français des Affaires (DFA 2) B2,
+  - c) Diplôme d’études en langue française (DELF) B2,
+- 3. Bereich Italienisch:
+  - a) Certificato di Conoscenza della Lingua Italiana, Niveau 5,
+  - b) Certificato della Lingua Italiana Dante Alighieri Professionale 3 (CLIDA P3),
+  - c) Certificato della Lingua Italiana Dante Alighieri Professionale 5 (CLIDA P5),
+  - d) Certificato della Lingua Italiana Dante Alighieri Turistico-Commerciale (CLIDA TC),
+  - e) Progetto Lingua Italiana Dante Alighieri (PLIDA B2),
+  - f) Certificato di Lingua Italiana – livello 3 (CELI 3),
+- 4. Bereich Spanisch: Diplomas de Espanol como Lengua Extranjera, Nivel Intermedio (DELE B2).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40071192","since":"2005-11-16","amended_by":"BGBl. II Nr. 371/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40115239","since":"2010-02-02","amended_by":"BGBl. II Nr. 39/2010"} -->
 
 § 2. Die Prüfung gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, entfällt für Personen, die eine der folgenden Prüfungen erfolgreich abgelegt haben:
 - 1. Abschlussprüfung an Werkmeisterschulen gemäß § 59 Abs. 2a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962,
@@ -33,21 +46,26 @@ language_status: "official"
 - 3. Diplomprüfung nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, gemäß der Ersten Krankenpflegeverordnung, BGBl. Nr. 634/1973, in der geltenden Fassung, und gemäß der Zweiten Krankenpflegeverordnung, BGBl. Nr. 73/1975, in der geltenden Fassung, sowie nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, gemäß der Gesundheits- und Krankenpflege-Ausbildungsverordnung, BGBl. II Nr. 179/1999, in der geltenden Fassung,
 - 4. Abschlussprüfung an einer nachstehend genannten Fachakademie, die bei einer Einrichtung einer Körperschaft des öffentlichen Rechtes im Mindestausmaß von 1 000 Unterrichtseinheiten geführt wird:
   - a) Fachakademie für Angewandte Informatik,
-  - b) Fachakademie für Automatisierungstechnik,
-  - c) Fachakademie für Fertigungstechnik,
-  - d) Fachakademie für Handel,
-  - e) Fachakademie für Hochbau,
-  - f) Fachakademie für Holzbau, Design, Technologie und Betriebsmanagement,
-  - g) Fachakademie für Holzwirtschaft und -technologie,
-  - h) Fachakademie für Innenausbau/Raumgestaltung,
-  - i) Fachakademie für Marketing,
-  - j) Fachakademie für Marketing Management,
-  - k) Fachakademie für Medieninformatik,
-  - l) Fachakademie für Rechnungswesen/Controlling,
-  - m) Fachakademie für Umweltschutz,
+  - b) Fachakademie für Angewandte Informatik – Schwerpunkt Software-Entwicklung,
+  - c) Fachakademie für Angewandte Informatik – Schwerpunkt System-Administration,
+  - d) Fachakademie für Automatisierungstechnik,
+  - e) Fachakademie für Fertigungstechnik,
+  - f) Fachakademie für Fertigungstechnik/Produktionsmanagement,
+  - g) Fachakademie für Handel,
+  - h) Fachakademie für Hochbau,
+  - i) Fachakademie für Holzbau, Design, Technologie und Betriebsmanagement,
+  - j) Fachakademie für Holzwirtschaft und -technologie,
+  - k) Fachakademie für Innenausbau/Raumgestaltung,
+  - l) Fachakademie für Konstruktion und Produktdesign,
+  - m) Fachakademie für Marketing,
+  - n) Fachakademie für Marketing Management,
+  - o) Fachakademie für Medieninformatik,
+  - p) Fachakademie für Medieninformatik und Mediendesign,
+  - q) Fachakademie für Rechnungswesen/Controlling,
+  - r) Fachakademie für Umweltschutz,
 - 5. erfolgreiche Abschlussprüfung von vierjährigen berufsbildenden mittleren Schulen, sofern im Rahmen der Prüfung eine Abschlussarbeit absolviert wurde,
-- 6. Lehrabschlussprüfung über einen vierjährigen Lehrberuf, sofern diese mit Auszeichnung beurteilt wurde und die Absolvierung der Prüfung auf höherem Niveau im Sinne des § 3 Abs. 1 Z 4 des Berufsreifeprüfungsgesetzes bescheinigt wurde,
-  - 7. a) Befähigungsprüfung für Kindergärtnerinnen bzw. Kindergärtnerinnen und Horterzieherinnen an einer Bildungsanstalt für Kindergärtnerinnen gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
+- 6. (Anm.: aufgehoben durch BGBl. II Nr. 39/2010)
+- 7. a) Befähigungsprüfung für Kindergärtnerinnen bzw. Kindergärtnerinnen und Horterzieherinnen an einer Bildungsanstalt für Kindergärtnerinnen gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
   - b) Befähigungsprüfung für Erzieher an einer Bildungsanstalt für Erzieher gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
   - c) Befähigungsprüfung für Arbeitslehrerinnen an einer Bildungsanstalt für Arbeitslehrerinnen gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
 - 8. gewerbliche Meisterprüfung,
@@ -262,11 +280,22 @@ language_status: "official"
 - 10. Fachprüfung “Steuerberater” gemäß BGBl. I Nr. 58/1999,
 - 11. Fachprüfung “Selbständiger Buchhalter” gemäß BGBl. I Nr. 58/1999,
 - 12. Fachprüfung “Wirtschaftsprüfer” gemäß BGBl. I Nr. 58/1999,
-- 13. Bilanzbuchhalterprüfung gemäß § 1 Z 1 der Buchhalter-Befähigungsnachweisverordnung, BGBl. II Nr. 399/1999, in der jeweils geltenden Fassung.
+- 13. Bilanzbuchhalterprüfung gemäß
+  - a) § 1 Z 1 der Buchhalter-Befähigungsnachweisverordnung, BGBl. II Nr. 399/1999, in der jeweils geltenden Fassung, oder
+  - b) §§ 1 bis 23 des Bilanzbuchhaltungsgesetzes, BGBl. I Nr. 161/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2008,
+- 14. Diplomprüfung an Schulen für Sozialbetreuungsberufe mit Öffentlichkeitsrecht, die gemäß dem mit GZ BMBWK-21.635/0003-III/3a/2006 erlassenen und im Verordnungsblatt für die Dienstbereiche der Bundesministerien für Unterricht, Kunst und Kultur und für Wissenschaft und Forschung im 5. Stück unter der Nr. 22/2007 kundgemachten Organisationsstatut geführt werden,
+- 15. nachstehende Zivilluftfahrt-Scheine gemäß § 1 der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über das Zivilluftfahrt-Personal (Zivilluftfahrt-Personalverordnung 2006 – ZLPV 2006), BGBl. II Nr. 205/2006 in der Fassung der Verordnung BGBl. II Nr. 71/2009:
+  - a) Berufspilotenlizenz (Flugzeug),
+  - b) Linienpilotenlizenz (Flugzeug),
+  - c) Berufspilotenlizenz (Hubschrauber),
+  - d) Linienpilotenlizenz (Hubschrauber),
+  - e) Luftfahrzeugwartschein I. Klasse,
+  - f) Teil-66 Lizenz für Freigabeberechtigtes Personal.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071193","since":"2005-11-16","amended_by":"BGBl. II Nr. 371/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40115240","since":"2010-02-02","amended_by":"BGBl. II Nr. 39/2010"} -->
 
-§3. (1) Diese Verordnung tritt mit 1.September 2000 in Kraft.
-(2) §2 Z3, 4, 8, 8a, 9, 9a, 12 und 13 sowie §3 Abs.3 dieser Verordnung in der Fassung der Verordnung BGBl.II Nr.371/2005 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(3) Prüfungskandidaten, die sich zur Berufsreifeprüfung bereits vor dem Zeitpunkt des In-Kraft-Tretens der Verordnung BGBl.II Nr.371/2005 angemeldet haben, sind berechtigt, die Prüfung gemäß dieser Verordnung in der zum Zeitpunkt der Anmeldung zur Berufsreifeprüfung geltenden Fassung abzulegen.
+§ 3. (1) Diese Verordnung tritt mit 1. September 2000 in Kraft.
+(2) § 2 Z 3, 4, 8, 8a, 9, 9a, 12 und 13 sowie § 3 Abs. 3 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 371/2005 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(3) Prüfungskandidaten, die sich zur Berufsreifeprüfung bereits vor dem Zeitpunkt des In-Kraft-Tretens der Verordnung BGBl. II Nr. 371/2005 angemeldet haben, sind berechtigt, die Prüfung gemäß dieser Verordnung in der zum Zeitpunkt der Anmeldung zur Berufsreifeprüfung geltenden Fassung abzulegen.
+(4) § 1 sowie § 2 Z 4, 13, 14 und 15 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 39/2010 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 2 Z 6 außer Kraft.
