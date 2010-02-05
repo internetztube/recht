@@ -25,10 +25,15 @@ language_status: "official"
 - 2. die Erfassung des Personenkreises, der berechtigt ist, an Volksbegehren, Volksabstimmungen, Volksbefragungen sowie an Bürgerinitiativen und Bürgerbegutachtungen nach dem Landes-Verfassungsgesetz über die Verfassung des Burgenlandes (L-VG), LGBl. Nr. 42/1981, in der jeweils geltenden Fassung, im Zusammenhalt mit dem Burgenländischen Volksbegehrensgesetz, LGBl. Nr. 43/1981, dem Burgenländischen Volksabstimmungsgesetz, LGBl. Nr. 44/1981, dem Burgenländischen Volksbefragungsgesetz, LGBl. Nr. 45/1981, dem Gesetz über die Bürgerinitiative und Bürgerbegutachtung, LGBl. Nr. 46/1981, sowie dem Burgenländischen Gemeindevolksrechtegesetz, LGBl. Nr. 55/1988, alle in der jeweils geltenden Fassung, teilzunehmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40005285","since":"2005-06-22","amended_by":"LGBl. Nr. 43/2005"} -->
+<!-- {"label":"§ 2","id":"LBG40010007","since":"2010-02-05","amended_by":"LGBl. Nr. 13/2010"} -->
 
-Landes-Wählerevidenz
-§ 2. (1) In die Landes-Wählerevidenz einer Gemeinde sind alle Frauen und Männer einzutragen, die die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Eintragung das 15. Lebensjahr vollendet haben, vom Wahlrecht zum Burgenländischen Landtag nicht ausgeschlossen sind und in der Gemeinde gemäß § 24 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, ihren Wohnsitz haben.
+**§ 2**
+**Landes-Wählerevidenz**
+(1) In die Landes-Wählerevidenz einer Gemeinde sind auf Grund der im Meldezettel (§ 9 des Meldegesetzes 1991, BGBl. Nr. 9/1992, zuletzt geändert durch das Gesetz BGBl. I Nr. 45/2006) enthaltenen Angaben alle Frauen und Männer einzutragen, die
+- 1. die österreichische Staatsbürgerschaft besitzen,
+- 2. vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben,
+- 3. vom Wahlrecht zum Burgenländischen Landtag nicht ausgeschlossen sind und
+- 4. in der Gemeinde gemäß § 24 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, ihren Wohnsitz haben.
 (2) In die Landes-Wählerevidenz sind jedenfalls jene Personen einzutragen, die in dieser Gemeinde in der Bundes-Wählerevidenz eingetragen sind. Dies gilt jedoch nicht für die im Ausland lebenden österreichischen Staatsbürger, die gemäß § 2 Abs. 3 und § 2a des Wählerevidenzgesetzes 1973 in der Bundes-Wählerevidenz eingetragen sind.
 (3) Aus der Landes-Wählerevidenz sind unverzüglich jene Personen zu streichen, bei denen die Voraussetzungen für die Eintragung weggefallen sind.
 (4) Eine Person darf in die Landes-Wählerevidenz nur einmal eingetragen sein. Hat eine Person in mehreren Gemeinden des Burgenlandes einen Wohnsitz und liegen die übrigen Voraussetzungen zur Aufnahme in die Landes-Wählerevidenz vor, so ist sie in die Landes-Wählerevidenz jener Gemeinde einzutragen, in der sie einen Wohnsitz hat und am 31. Dezember des Vorjahres tatsächlich gewohnt hat. Nach diesem Umstand bestimmt sich die Eintragung auch dann, wenn jemand - falls eine Gemeinde in Wahlsprengel eingeteilt ist - in mehreren Wahlsprengeln eine Wohnung hat.
@@ -36,10 +41,15 @@ Landes-Wählerevidenz
 (6) Ist eine Person, die über mehrere Wohnsitze im Burgenland verfügt, in die Landes-Wählerevidenz einer Gemeinde einzutragen, so hat diese Gemeinde die Gemeinden, in denen diese Person über weitere Wohnsitze verfügt, von der Eintragung unverzüglich und nachweislich in Kenntnis zu setzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005286","since":"2005-06-22","amended_by":"LGBl. Nr. 43/2005"} -->
+<!-- {"label":"§ 3","id":"LBG40010008","since":"2010-02-05","amended_by":"LGBl. Nr. 13/2010"} -->
 
-Gemeinde-Wählerevidenz
-§ 3. (1) In die Gemeinde-Wählerevidenz einer Gemeinde sind alle Frauen und Männer einzutragen, die die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Eintragung das 15. Lebensjahr vollendet haben, vom Wahlrecht zum Gemeinderat nicht ausgeschlossen sind und in der Gemeinde gemäß § 17 Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, ihren Wohnsitz haben. Bei Vorliegen der übrigen Voraussetzungen gemäß dem ersten Satz sind auf schriftlichen Antrag in die Gemeinde-Wählerevidenz auch diejenigen Angehörigen eines anderen Mitgliedsstaates der Europäischen Union einzutragen, die in der Gemeinde ihren Wohnsitz haben. Angehörige eines anderen Mitgliedsstaates der Europäischen Union, die auf Grund eines Antrags bereits in einer österreichischen Gemeinde in die dortige Gemeinde-Wählerevidenz eingetragen waren, sind im Falle der Begründung eines (neuen) Wohnsitzes im Burgenland - ohne das Erfordernis der Stellung eines neuerlichen Antrags - in die Gemeinde-Wählerevidenz der nunmehrigen Wohnsitzgemeinde einzutragen. Im Antrag, dem die zu seiner Begründung notwendigen Belege anzuschließen sind, sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse sowie die letzte Wohnadresse im Herkunftsmitgliedsstaat anzugeben. Im Antrag sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse anzugeben.
+**§ 3**
+**Gemeinde-Wählerevidenz**
+(1) In die Gemeinde-Wählerevidenz einer Gemeinde sind auf Grund der im Meldezettel (§ 9 des Meldegesetzes 1991, BGBl. Nr. 9/1992, zuletzt geändert durch das Gesetz BGBl. I Nr. 45/2006) enthaltenen Angaben alle Frauen und Männer einzutragen, die
+- 1. die österreichische Staatsbürgerschaft besitzen,
+- 2. vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben,
+- 3. vom Wahlrecht zum Gemeinderat nicht ausgeschlossen sind und
+- 4. in der Gemeinde gemäß § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, ihren Wohnsitz haben. Bei Vorliegen der übrigen Voraussetzungen gemäß dem ersten Satz sind auf schriftlichen Antrag in die Gemeinde-Wählerevidenz auch diejenigen Angehörigen eines anderen Mitgliedsstaates der Europäischen Union einzutragen, die in der Gemeinde ihren Wohnsitz haben. Angehörige eines anderen Mitgliedsstaates der Europäischen Union, die auf Grund eines Antrags bereits in einer österreichischen Gemeinde in die dortige Gemeinde-Wählerevidenz eingetragen waren, sind im Falle der Begründung eines (neuen) Wohnsitzes im Burgenland - ohne das Erfordernis der Stellung eines neuerlichen Antrags - in die Gemeinde-Wählerevidenz der nunmehrigen Wohnsitzgemeinde einzutragen. Im Antrag, dem die zu seiner Begründung notwendigen Belege anzuschließen sind, sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse sowie die letzte Wohnadresse im Herkunftsmitgliedsstaat anzugeben. Im Antrag sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse anzugeben.
 Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mit einem Lichtbild versehenen amtlichen Ausweis nachzuweisen.
 (2) Aus der Gemeinde-Wählerevidenz sind unverzüglich jene Personen zu streichen, bei denen die Voraussetzungen für die Eintragung weggefallen sind.
 (3) Die Eintragung einer Person in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz einer anderen Gemeinde schließt die Aufnahme in die Gemeinde-Wählerevidenz nicht aus.
@@ -84,12 +94,13 @@ In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österre
 (2) Über die Berufung hat die Bezirkswahlbehörde zu entscheiden. Eine weitere Berufung ist unzulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12005792","since":"1996-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40010009","since":"2010-02-05","amended_by":"LGBl. Nr. 13/2010"} -->
 
-Änderungen in der Landes-Wählerevidenz
-und der Gemeinde-Wählerevidenz
-§ 8. (1) Die Gemeinde hat alle Umstände, die geeignet sind, eine Änderung in den Eintragungen der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz zu bewirken, von Amts wegen wahrzunehmen und die erforderlichen Änderungen in diesen Evidenzen durchzuführen. Hiebei hat sie Umstände, die auch in den Evidenzen einer anderen Gemeinde des Landes zu berücksichtigen sind, dieser Gemeinde unverzüglich mitzuteilen.
+**§ 8**
+**Änderungen in der Landes-Wählerevidenz und der Gemeinde-Wählerevidenz und amtswegige Zustellung einer Wahlkarte oder einer Stimmkarte**
+(1) Die Gemeinde hat alle Umstände, die geeignet sind, eine Änderung in den Eintragungen der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz zu bewirken, von Amts wegen wahrzunehmen und die erforderlichen Änderungen in diesen Evidenzen durchzuführen. Hiebei hat sie Umstände, die auch in den Evidenzen einer anderen Gemeinde des Landes zu berücksichtigen sind, dieser Gemeinde unverzüglich mitzuteilen.
 (2) Wenn ein Wahl- und Stimmberechtigter aus der Landes-Wählerevidenz bzw. der Gemeinde-Wählerevidenz wegen Verlustes des Wahlrechtes, außer dem Fall der Wohnsitzverlegung, ausgeschieden wird, ist er davon innerhalb von zwei Wochen ab dem Tag der Ausscheidung zu verständigen.
+(3) Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportunfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen nicht möglich ist, erhalten eine Wahlkarte gemäß §§ 33 und 34 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, und §§ 30a und 30b der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, oder eine Stimmkarte gemäß § 10 Abs. 4 des Burgenländischen Volksabstimmungsgesetzes, LGBl. Nr. 44/1981, in der jeweils geltenden Fassung, und § 13 Abs. 2 des Burgenländischen Volksbegehrensgesetzes, LGBl. Nr. 43/1981, in der jeweils geltenden Fassung, sowie § 8 Abs. 4 des Burgenländischen Volksbefragungsgesetzes, LGBl. Nr. 45/1981, in der jeweils geltenden Fassung, amtswegig zugestellt, wenn sie dies bei der Gemeinde schriftlich beantragen. Hierbei haben sie nachweislich zur Kenntnis zu nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes oder der Zustelladresse auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte oder der Stimmkarte verlustig gehen könnten, wenn sie die Gemeinde in einem solchen Fall nicht entsprechend in Kenntnis setzen. Die amtswegige Zustellung endet mit der Streichung aus der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz, mit dem Wegfall der Voraussetzungen oder auf Verlangen der betreffenden Personen. Personen, die einen entsprechenden Antrag gestellt haben, haben die Gemeinde über den Wegfall der Voraussetzungen in Kenntnis zu setzen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12005793","since":"1996-01-01"} -->
