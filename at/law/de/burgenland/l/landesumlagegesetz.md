@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für das Jahr 2010 mit 7,6 % der ungekürzten re
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40009105","since":"2009-01-01","amended_by":"LGBl. Nr. 18/2009"} -->
+<!-- {"label":"§ 5","id":"LBG40010012","since":"2010-02-05","amended_by":"LGBl. Nr. 15/2010"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
@@ -48,3 +48,4 @@ Die Höhe der Landesumlage wird für das Jahr 2010 mit 7,6 % der ungekürzten re
 (3) § 2 in der Fassung der Novelle LGBl. Nr. 10/2007 tritt mit 1. Jänner 2007 in Kraft.
 (4) § 2 in der Fassung der Novelle LGBl. Nr. 38/2008 tritt mit 1. Jänner 2008 in Kraft.
 (5) § 2 in der Fassung der Novelle LGBl. Nr. 18/2009 tritt mit 1. Jänner 2009 in Kraft.
+(6) § 2 sowie § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 15/2010 treten mit 1. Jänner 2010 in Kraft.
