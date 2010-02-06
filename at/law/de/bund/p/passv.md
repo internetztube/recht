@@ -70,14 +70,6 @@ Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument e
 **Anlage A**
 (Anm.: Anlage A ist als PDF dokumentiert.)
 
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12065445","since":"1996-01-01"} -->
-
-**Anlage B**
-------------
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
-
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40079174","since":"2006-08-28","amended_by":"BGBl. II Nr. 222/2006"} -->
 
