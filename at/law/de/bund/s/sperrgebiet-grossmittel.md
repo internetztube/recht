@@ -39,8 +39,9 @@ language_status: "official"
 - 2. durch geeignete Kennzeichnung in der Natur.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40005470","since":"2000-03-18","amended_by":"BGBl. II Nr. 91/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40115169","since":"2010-02-06","amended_by":"BGBl. II Nr. 44/2010"} -->
 
-§4. (1) Diese Verordnung tritt mit 1.Jänner 1997 in Kraft.
-(1a) §1 Abs.2 in der Fassung der Verordnung BGBl.II Nr.91/2000 tritt mit 1.Mai 2000 in Kraft.
-(2) Mit Ablauf des 31.Dezember 1996 tritt die Verordnung des Bundesministers für Landesverteidigung vom 1.Dezember 1975 über das Sperrgebiet Großmittel, BGBl. Nr.620/1975, außer Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Jänner 1997 in Kraft.
+(1a) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 91/2000 tritt mit 1. Mai 2000 in Kraft.
+(1b) Der Titel, die Promulgationsklausel sowie § 1 Abs. 2, § 2 Abs. 1 und § 3 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 44/2010, treten mit 1. März 2010 in Kraft.
+(2) Mit Ablauf des 31. Dezember 1996 tritt die Verordnung des Bundesministers für Landesverteidigung vom 1. Dezember 1975 über das Sperrgebiet Großmittel, BGBl. Nr. 620/1975, außer Kraft.
