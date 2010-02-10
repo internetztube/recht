@@ -46,3 +46,8 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 <!-- {"label":"Art. 1 § 4","id":"NOR40008993","since":"1999-12-01"} -->
 
 § 4. Bruchteile von Journaldienststunden sind jedenfalls durch Freizeit auszugleichen.
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR40115579","since":"2010-02-10","amended_by":"BGBl. II Nr. 47/2010"} -->
+
+§ 5. Der Titel und § 3 in der Fassung der Verordnung BGBl. II Nr. 47/2010 treten mit 1. Jänner 2008 in Kraft.
