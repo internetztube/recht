@@ -183,6 +183,18 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 (4) Der Nationalrat sowie dessen Ausschüsse und deren Unterausschüsse können die Anwesenheit des Präsidenten des Rechnungshofes verlangen.
 (5) Für die Mitglieder der Volksanwaltschaft gelten Abs. 4 sowie bei den Verhandlungen über die Berichte der Volksanwaltschaft und die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes Abs. 1 bis 3 sinngemäß.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40115899","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
+
+§ 20a. (1) Die Vorsitzenden der Parlamentarischen Bundesheerkommission sind berechtigt, an den Verhandlungen über den Bericht gemäß § 4 Abs. 5 Wehrgesetz 2001 im zuständigen Ausschuss des Nationalrates teilzunehmen.
+(2) Die Vorsitzenden der Parlamentarischen Bundesheerkommission können in den Debatten gemäß Abs. 1 auch wiederholte Male, jedoch ohne Unterbrechung eines Redners, das Wort nehmen.
+(3) Der zuständige Ausschuss kann die Anwesenheit der Vorsitzenden der Parlamentarischen Bundesheerkommission bei Debatten gemäß Abs. 1 verlangen.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR40115900","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
+
+§ 20b. Die zuständigen Ausschüsse des Nationalrates sind befugt, die Anwesenheit des Leiters eines gemäß Art. 20 Abs. 2 B-VG weisungsfreien Organs in den Sitzungen der Ausschüsse zu verlangen und diesen zu allen Gegenständen der Geschäftsführung zu befragen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40105274","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
 
@@ -264,11 +276,11 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (11) Der Selbständige Antrag von Abgeordneten kann vom Antragsteller (von den Antragstellern) bis zum Beginn der Abstimmung im Ausschuß zurückgezogen werden. Der Präsident verfügt die Vervielfältigung des diesbezüglichen Schreibens sowie dessen Verteilung an die Abgeordneten. Überdies ist jede solche Zurückziehung eines Antrages in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12011644","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
+<!-- {"label":"§ 27","id":"NOR40115890","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
-§ 27
+**§ 27**
 (1) Jeder Ausschuß hat das Recht, Selbständige Anträge auf Erlassung von Gesetzen zu stellen, die mit dem im Ausschuß behandelten Gegenstand in inhaltlichem Zusammenhang stehen, und hierüber gemäß § 42 einen Bericht zu erstatten.
-(2) Bei Vorberatung eines Entwurfes des Bundesfinanzgesetzes sowie eines Einspruches des Bundesrates ist die Stellung eines Selbständigen Antrages im Sinne des Abs. 1 jedoch nicht zulässig.
+(2) Bei Vorberatung eines Entwurfes des Bundesfinanzrahmengesetzes und des Bundesfinanzgesetzes sowie eines Einspruches des Bundesrates ist die Stellung eines Selbständigen Antrages im Sinne des Abs. 1 jedoch nicht zulässig.
 (3) Ferner hat der Ausschuß das Recht, Selbständige Anträge auf Fassung von Beschlüssen zu stellen, die nicht die Erlassung von Gesetzen gemäß Abs. 1 betreffen, aber mit dem im Ausschuß behandelten Gegenstand in inhaltlichem Zusammenhang stehen. Handelt es sich hiebei um Entschließungsanträge oder um Anträge auf Durchführung einer Volksabstimmung gemäß Art. 43 B-VG, so werden diese dem Ausschußbericht über den Gegenstand unmittelbar angeschlossen.
 
 ## § 28
@@ -295,7 +307,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (5) Gemeinsam mit einem Verlangen gemäß Abs. 4 2. Satz kann der Klub auch verlangen, dass der betreffende Bericht im Rahmen der zwei auf das Verlangen nächstfolgenden Sitzungswochen im Sinne des § 13 Abs. 5 vom Nationalrat behandelt wird.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12016412","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
+<!-- {"label":"§ 29","id":"NOR40115891","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
 **VI. Bildung der Ausschüsse und Geschäftsbehandlung in deren Sitzungen**
 **§ 29**
@@ -308,7 +320,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 - e) Entgegennahme von Berichten der Bundesregierung oder eines Bundesministers, soweit dies durch Bundesgesetz gem. Art. 55 B-VG vorgesehen ist;
 - f) Erstattung eines Vorschlages für die Wahl des Präsidenten des Rechnungshofes gem. Art. 122 Abs. 4 B-VG;
 - g) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Volksanwaltschaft gem. Art. 148g Abs. 2 B-VG;
-- h) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Beschwerdekommission gem. § 6 Abs. 9 Wehrgesetz 1990, BGBl. Nr. 305.
+- h) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Parlamentarischen Bundesheerkommission gemäß § 4 Abs. 9 Wehrgesetz 2001.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12008326","since":"1975-10-01"} -->
@@ -340,7 +352,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (4) Berichte des zuständigen Bundesministers gem. Art. 23e Abs. 4 B-VG sind an alle Mitglieder des Nationalrates zu verteilen.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40063939","since":"2005-05-26","amended_by":"BGBl. I Nr. 29/2005"} -->
+<!-- {"label":"§ 31c","id":"NOR40115892","since":"2010-02-12","amended_by":"BGBl. I Nr. 12/2010"} -->
 
 § 31c. (1) Vorhaben der Europäischen Union gemäß Art. 23e und 23f B-VG (§ 29 Abs. 2 lit. b), über die die zuständigen Mitglieder der Bundesregierung den Nationalrat zu unterrichten haben, Berichte des zuständigen Mitgliedes der Bundesregierung gemäß Art. 23e Abs. 4, wenn eine Stellungnahme nach Art. 23e Abs. 2 abgegeben wurde, sowie alle von Organen der Europäischen Union den nationalen Parlamenten der Mitgliedstaaten der Europäischen Union direkt zugeleiteten Dokumente zu Vorhaben im Rahmen der Europäischen Union sind Gegenstand der Verhandlung des Hauptausschusses.
 (2) Abgesehen von § 34 Abs. 4 ist ein Vorhaben der Europäischen Union gem. Art. 23e und 23f B-VG bzw. ein Bericht gem. Art. 23e Abs. 4 B-VG auf die Tagesordnung eines Hauptausschusses zu setzen, wenn dies
@@ -384,10 +396,10 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (4) Ein verhindertes Ausschußmitglied kann statt durch ein Ersatzmitglied auch durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann des Ausschusses vertreten werden.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR12014639","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 32a","id":"NOR40115893","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
 § 32a
-(1) Dem insbesondere mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß obliegt auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG sowie die Vorberatung der Bundesrechnungsabschlüsse; er kann — bis auf Widerruf — bestimmte Aufgaben einem gemäß § 31 gewählten Ständigen Unterausschuß übertragen, dem auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art. 29 Abs. 1 B-VG aufgelöst wird.
+(1) Dem insbesondere mit der Vorberatung des Bundesfinanzrahmengesetzes sowie des Bundesfinanzgesetzes betrauten Ausschuss obliegt auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG sowie die Vorberatung der Bundesrechnungsabschlüsse; er kann — bis auf Widerruf — bestimmte Aufgaben einem gemäß § 31 gewählten Ständigen Unterausschuß übertragen, dem auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art. 29 Abs. 1 B-VG aufgelöst wird.
 (2) Die Verhandlungen des Ständigen Unterausschusses sind, soweit er nicht anderes beschließt, vertraulich.
 (3) Der Ausschuß beziehungsweise sein Ständiger Unterausschuß sind auch außerhalb der Tagungen des Nationalrates (§ 46) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
 (4) Vorlagen im Sinne des Art. 51b und 51c Abs. 2 B-VG hat der Präsident unmittelbar dem Ausschuß beziehungsweise dem Ständigen Unterausschuß zuzuweisen. Die Frist gemäß Art. 51b Abs. 2 letzter Satz B-VG beginnt mit der Zuweisung des Verhandlungsgegenstandes.
@@ -496,11 +508,11 @@ Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschu�
 (4) Ein Protokoll gilt als genehmigt, wenn gegen seine Fassung an dem der Ausschußsitzung folgenden Arbeitstag keine Einwendungen erhoben wurden. Über allfällige Einwendungen entscheidet der Obmann.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12012448","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 39","id":"NOR40115894","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
-§ 39
+**§ 39**
 (1) Der Präsident des Nationalrates veranlaßt die Verlautbarungen über die Tätigkeit der Ausschüsse. Die Ausschüsse können der Parlamentsdirektion jedoch auch vom Obmann und einem Schriftführer gefertigte Texte (Kommuniqués) zur Veröffentlichung übergeben.
-(2) Der Obmann eines Ausschusses kann bei Vorliegen besonderer Umstände den Präsidenten ersuchen, durch den Stenographendienst eine auszugsweise Darstellung der Verhandlungen abfassen zu lassen, die unmittelbar nach ihrer Übertragung in Maschinschrift dem Amtlichen Protokoll der Sitzung beizufügen ist. In eine solche Verhandlungsschrift sind insbesondere auch von Sitzungsteilnehmern schriftlich übergebene Erklärungen aufzunehmen.
+(2) Der Obmann eines Ausschusses kann bei Vorliegen besonderer Umstände den Präsidenten ersuchen, durch den Stenographendienst eine auszugsweise Darstellung der Verhandlungen abfassen zu lassen, die unmittelbar nach ihrer Fertigstellung dem Amtlichen Protokoll der Sitzung beizufügen ist. In eine solche Verhandlungsschrift sind insbesondere auch von Sitzungsteilnehmern schriftlich übergebene Erklärungen aufzunehmen.
 (3) Auf Beschluß des Ausschusses veranlaßt der Präsident die Veröffentlichung einer solchen Verhandlungsschrift.
 
 ## § 40
@@ -894,7 +906,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (7) Nach Beendigung der Debatte sind die Anträge abzustimmen. Der Präsident kann die Abstimmungen an den Beginn der nächsten Sitzung verlegen.
 
 ## § 74b
-<!-- {"label":"§ 74b","id":"NOR40063940","since":"2005-05-26","amended_by":"BGBl. I Nr. 29/2005"} -->
+<!-- {"label":"§ 74b","id":"NOR40115895","since":"2010-02-12","amended_by":"BGBl. I Nr. 12/2010"} -->
 
 **Xb. Besondere Bestimmungen für Sitzungen des Nationalrates zur ausschließlichen Erörterung von EU-Themen**
 § 74b. (1) Der Erörterung von EU-Themen werden eigene Sitzungen des Nationalrates gewidmet:
@@ -920,12 +932,13 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (4) Nimmt der Nationalrat den Bericht eines Untersuchungsausschusses zur Kenntnis, so ist damit die Tätigkeit dieses Untersuchungsausschusses beendet.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12008359","since":"1975-10-01"} -->
+<!-- {"label":"§ 76","id":"NOR40115896","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
 § 76
 (1) Vorlagen der Bundesregierung, die keine Gesetzesvorschläge enthalten, werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
 (2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
-(3) Anläßlich der Genehmigung des Abschlusses eines Staatsvertrages kann der Nationalrat beschließen, daß dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist (Art. 50 Abs. 2 B-VG). Weiters kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile desselben nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind (Art. 49 Abs. 2 B-VG).
+(3) Anlässlich der Genehmigung des Abschlusses eines Staatsvertrages gemäß Art. 50 Abs. 1 Z 1 B-VG kann der Nationalrat beschließen, in welchem Umfang dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist (Art. 50 Abs. 2 Z 3 B-VG). Weiters kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile desselben nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind (Art. 49 Abs. 2 B-VG).
+(4) Sieht ein Staatsvertrag seine vereinfachte Änderung (Art. 50 Abs. 2 Z 1 B-VG) vor, so kann sich der Nationalrat die Genehmigung dieser Änderungen vorbehalten. Anträge auf Fassung von Beschlüssen nach Abs. 3 bzw. Abs. 4 können auch im Zuge der Vorberatung gestellt werden. Ein Antrag auf Fassung eines diesbezüglichen Beschlusses des Nationalrates kann als Antrag eines Ausschusses gemäß § 27 Abs. 3 oder in Form eines Zusatzantrages im Rahmen der Debatte des Nationalrates gestellt werden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12011659","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
@@ -967,24 +980,25 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (3) Werden gegen die sofortige Durchführung der Debatte (Abs. 1) Einwendungen erhoben, entscheidet der Nationalrat. In diesem Fall darf die Debatte jedoch nicht später als am Ende der nächstfolgenden Sitzung — bei Außerachtlassung der Sitzungen gemäß § 94 Abs. 5 dritter und vierter Satz — stattfinden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40000143","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 82","id":"NOR40115897","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
 **XII. Beschlüsse und Wahlen**
 **§ 82**
 (1) Zu einem Beschluß des Nationalrates ist, soweit im folgenden nicht anderes bestimmt ist, die Anwesenheit von einem Drittel der Abgeordneten und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
 (2) Abweichende Beschlußerfordernisse gelten in folgenden Fällen:
-- 1. Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden; dies gilt auch bei Genehmigung des Abschlusses von Staatsverträgen, wenn durch diese Verfassungsrecht geändert oder ergänzt wird.
+- 1. Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+- 1a. Die Genehmigung des Abschlusses von Staatsverträgen, durch welche die vertraglichen Grundlagen der Europäischen Union geändert werden (Art. 50 Abs. 1 Z 2 B-VG), sowie von Beschlüssen des Europäischen Rates über eine gemeinsame Verteidigung (Art. 23f Abs. 1 B-VG) kann nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 - 2. Dieses Bundesgesetz kann nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 - 3. Zur Wiederholung eines Gesetzesbeschlusses, gegen den der Bundesrat Einspruch erhoben hat, ist die Anwesenheit der Hälfte der Abgeordneten notwendig.
 - 4. Zu einem Beschluß des Nationalrates, mit dem der Bundesregierung oder einzelnen ihrer Mitglieder das Vertrauen versagt wird, ist die Anwesenheit der Hälfte der Abgeordneten erforderlich.
 - 5. Zu einem Beschluß des Nationalrates, mit dem eine Anklage gegen Mitglieder der Bundesregierung oder ihnen hinsichtlich der Verantwortlichkeit gleichgestellte Organe wegen Gesetzesverletzung erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Abgeordneten.
 - 6. Zu einem Beschluß des Nationalrates auf Einberufung der Bundesversammlung durch den Bundeskanzler gemäß Art. 60 Abs. 6 B-VG ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich.
 - 7. Zu einem Gesetzesbeschluß des Nationalrates betreffend eine der im Art. 14 Abs. 10 und im Art. 14a Abs. 8 B-VG aufgezählten Angelegenheiten ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen notwendig. Das gleiche gilt für die Genehmigung des Abschlusses der die im Art. 14 Abs. 10 B-VG aufgezählten Angelegenheiten betreffenden Staatsverträge.
-- 7a. Zu einem Gesetzesbeschluß des Nationalrates, mit dem nähere Bestimmungen über die Stimmabgabe im Ausland bei Wahlen zum Nationalrat oder zum Europäischen Parlament, der Wahl des Bundespräsidenten sowie bei Volksabstimmungen getroffen werden, ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich (Art. 23a Abs. 5 und 26 Abs. 6 B-VG).
+- 7a. Zu einem Beschluss des Nationalrates über Grenzänderungen gemäß Artikel 3 Abs. 2 und 3 B-VG ist die Anwesenheit von mindestens der Hälfte der Mitglieder und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich (Art. 3 Abs. 4 B-VG).
 - 8. Ferner bedarf es in den Fällen der §§ 44 Abs. 2, 49 Abs. 5 und 6, 53 Abs. 7 und 57 Abs. 5 dieses Bundesgesetzes einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 (3) Bei Wahlen sind die Bestimmungen des Abs. 1 sowie des § 87 anzuwenden.
 (4) Verfassungsgesetze und in einfachen Gesetzen enthaltene Verfassungsbestimmungen sowie Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind ausdrücklich als solche zu bezeichnen.
-(5) Ebenso sind Staatsverträge oder in Staatsverträgen enthaltene Bestimmungen, durch die Verfassungsrecht geändert oder ergänzt wird, bei der Genehmigung des Abschlusses ausdrücklich als „verfassungsändernd“ zu bezeichnen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 11/2010)
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12008361","since":"1975-10-01"} -->
@@ -1013,13 +1027,13 @@ Eine Teiländerung der Bundesverfassung ist nach Beendigung des Verfahrens gemä
 (2) Die Abgeordneten, die ein Begehren im Sinne des Abs. 1 gestellt haben, haben außerdem einen oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12015939","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 87","id":"NOR40115898","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
 
-§ 87
+**§ 87**
 (1) Wahlen im Nationalrat bilden einen eigenen Gegenstand der Tagesordnung (§ 50 Abs. 2). Abweichend hievon kann die Wahl eines besonderen Ausschusses zur Vorberatung einer Vorlage vor deren Zuweisung durch den Präsidenten oder in der ersten Lesung eines Gesetzesvorschlages beantragt werden.
 (2) Wahlen sind in der Regel mit Stimmzetteln durchzuführen und werden durch unbedingte Mehrheit der gültigen Stimmen entschieden. Wahlen mit Stimmzetteln sind geheim durchzuführen. Für die Wahl der Ausschüsse gelten die Bestimmungen der §§ 30, 32 und 33.
 (3) Wahlvorschläge, die dem Präsidenten vor Beginn des Wahlvorganges schriftlich überreicht wurden, sind von diesem dem Nationalrat zur Kenntnis zu bringen, doch sind auch Stimmzettel gültig, die auf einen anderen wählbaren Kandidaten lauten.
-(4) Der Präsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft sowie die Vorsitzenden der Beschwerdekommission gemäß § 6 Wehrgesetz werden auf Vorschlag des Hauptausschusses gewählt.
+(4) Der Präsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft sowie die Vorsitzenden der Parlamentarischen Bundesheerkommission gemäß § 4 Wehrgesetz werden auf Vorschlag des Hauptausschusses gewählt.
 (5) Wird bei der ersten Wahl keine unbedingte Mehrheit der gültigen Stimmen erzielt, so wird eine zweite Wahl vorgenommen. Ergibt sich auch bei dieser keine unbedingte Stimmenmehrheit, so findet die engere Wahl statt. In diese kommen diejenigen, welche bei der zweiten Wahl die meisten Stimmen erhielten, in der doppelten Anzahl der zu Wählenden. Haben bei der zweiten Wahl mehrere gleich viele Stimmen, so entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so entscheidet ebenfalls das Los.
 (6) Erzielt keiner der eingebrachten Wahlvorschläge bei der ersten oder zweiten Wahl die erforderliche Mehrheit, so können diese zugunsten eines einzigen Wahlvorschlages zurückgezogen werden.
 (7) Liegt nur ein Wahlvorschlag vor, so kann auf Vorschlag des Präsidenten über diesen gemäß § 66 Abs. 1 oder 2 abgestimmt werden. Wird jedoch eine Einwendung erhoben, hat es bei der Wahl mit Stimmzetteln zu bleiben. Die Wahl des Präsidenten, des Zweiten und des Dritten Präsidenten ist stets mit Stimmzetteln durchzuführen. Der Präsident kann, wenn ihm das Ergebnis einer gemäß § 66 Abs. 1 oder 2 durchgeführten Wahl zweifelhaft erscheint, eine Wahl mit Stimmzetteln anordnen.
