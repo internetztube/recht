@@ -361,10 +361,11 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 - 3. ein Mitglied des Hauptausschusses bis längstens 48 Stunden vor einer Sitzung verlangt und das Vorhaben voraussichtlich in der nächsten Sitzung des Rates der Europäischen Union beschlossen werden wird, wobei Abgeordnete desselben Klubs nur ein solches Verlangen stellen können.
 (3) Auf Beschluß des Hauptausschusses kann der Vorsitzende zu Beginn und während der Sitzung eine Umstellung der Gegenstände der Tagesordnung vornehmen.
 (4) Die Beratungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben bzw. von Unterlagen, die sich darauf beziehen, dies erfordern.
-(5) Verhandlungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 4 im Sinne des § 28b Abs. 2 öffentlich. Auf Antrag eines Abgeordneten kann aus wichtigen Gründen – auch für Teile der Beratung – die Öffentlichkeit ausgeschlossen werden. Ton- und Bildaufnahmen sind zulässig, wenn dies der Ausschuß beschließt.
+(5) Verhandlungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 4 im Sinne des § 47 Abs. 1 öffentlich. Ton- und Bildaufnahmen sind zulässig. Auf Antrag eines Abgeordneten kann aus wichtigen Gründen – auch für Teile der Beratung – die Öffentlichkeit ausgeschlossen werden.
 (6) Über die Beratungen des Hauptausschusses in Angelegenheiten der Europäischen Union ist eine auszugsweise Darstellung zu verfassen, soferne der Ausschuß nichts anderes beschließt. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
 (7) Die in Österreich gewählten Mitglieder des Europäischen Parlaments sind berechtigt, bei den Verhandlungen des Hauptausschusses in Angelegenheiten der Europäischen Union mit beratender Stimme anwesend zu sein.
 (8) Ein Mitglied des Hauptausschusses kann sich bei der Verhandlung in Angelegenheiten der Europäischen Union durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann vertreten lassen.
+(9) Die Redezeit der Abgeordneten und der in Österreich gewählten Mitglieder des Europäischen Parlaments wird auf Vorschlag des Obmannes am Beginn der Sitzung mit Beschluss festgelegt. Dabei ist auf die Stärke der in diesem Ausschuss vertretenen Klubs unter Berücksichtigung der Anzahl der in Österreich gewählten Mitglieder des Europäischen Parlaments sowie unter Berücksichtigung jener in Österreich gewählten Mitglieder des Europäischen Parlaments, die keinem bzw. keinem in diesem Ausschuss vertretenen Klub angehören, abzustellen.
 
 ## § 31d
 <!-- {"label":"§ 31d","id":"NOR12015916","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
@@ -908,18 +909,18 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 ## § 74b
 <!-- {"label":"§ 74b","id":"NOR40115895","since":"2010-02-12","amended_by":"BGBl. I Nr. 12/2010"} -->
 
-**Xb. Besondere Bestimmungen für Sitzungen des Nationalrates zur ausschließlichen Erörterung von EU-Themen**
-§ 74b. (1) Der Erörterung von EU-Themen werden eigene Sitzungen des Nationalrates gewidmet:
-- a) Das Arbeitsprogramm der jeweiligen Präsidentschaft wird zu Beginn einer Präsidentschaft behandelt;
-- b) jeweils insgesamt ein Themenbereich pro Klub zu Themen aus den aktuellen Arbeitsprogrammen des Rates der Europäischen Union, der Europäischen Kommission und des Europäischen Parlaments kann in einer eigenen Sitzung zum Aufruf gelangen;
-- c) Berichte und Anträge des Hauptausschusses gemäß § 31d Abs. 5 können auch in Sitzungen nach lit. a und b verhandelt werden; die Verhandlung erfolgt nach Behandlung der EU-Themen nach lit. a und b.
-(2) Für Sitzungen nach Abs. 1 lit. b kann jeder Klub acht Wochen vorher zu Themen aus den aktuellen Arbeitsprogrammen des Rates der Europäischen Union, der Europäischen Kommission und des Europäischen Parlaments einen Themenbereich je Sitzung vorschlagen. Spätestens eine Woche vor der Sitzung kann jeder Klub eine Änderung des von ihm bekannt gegebenen Themenbereiches vorschlagen, worüber in der Präsidialkonferenz im Sinne des § 8 Abs. 3 zu beraten ist. Die vorgeschlagenen Themenbereiche gelangen in folgender Reihenfolge zum Aufruf:
-- a) für die erste Sitzung nach Abs. 1 lit. b entscheidet die Klubstärke;
-- b) in der zweiten Sitzung nach Abs. 1 lit. b findet folgende Reihenfolge Anwendung: Themenbereich des zweitstärksten Klubs, danach Themenbereich des drittstärksten Klubs usw. und schließlich Themenbereich des stärksten Klubs;
-- c) in allfälligen weiteren Sitzungen nach Abs. 1 lit. b gelangt zuerst der Themenbereich des nächststärksten Klubs zum Aufruf, usw.
-(3) Zu jedem Themenbereich gelangt als erster Redner ein Abgeordneter jenes Klubs, dessen Themenbereich aufgerufen wird, mit einer Redezeit von 10 Minuten zu Wort. Das zuständige Mitglied der Bundesregierung oder der im Sinne des § 19 Abs. 1 zum Wort gemeldete Staatssekretär ist verpflichtet, eine einleitende Stellungnahme zum Thema abzugeben, die gleichfalls 10 Minuten nicht überschreiten soll. Jedem Redner kommt in weiterer Folge eine Redezeit von 10 Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
-(4) In der Debatte über EU-Themen nach Abs. 1 lit. a und b dürfen nur Entschließungsanträge gestellt werden. Für die Einbringung und Unterstützung gelten § 55 Abs. 2 und 3 sinngemäß.
-(5) In Sitzungen zur ausschließlichen Erörterung von EU-Themen findet weder eine Aktuelle Stunde noch eine Fragestunde statt. Ferner ist die Einbringung von Dringlichen Anfragen, Dringlichen Anträgen und Verlangen auf kurze Debatte nach § 57a unzulässig.
+**Xb. Besondere Bestimmungen zur Erörterung von EU-Themen**
+§ 74b. (1) Der Erörterung von EU-Themen sind
+  - a) Aktuelle Europastunden sowie
+  - b) EU-Erklärungen von Mitgliedern der Bundesregierung mit anschließender Debatte
+gewidmet. § 31d Abs. 5 bleibt unberührt.
+(2) Für Aktuelle Europastunden gilt § 97a sinngemäß mit der Maßgabe, dass
+  - a) die Aktuelle Europastunde viermal im Jahr stattfindet und bei der Erstellung des Arbeitsplanes gemäß § 13 Abs. 5 berücksichtigt werden soll,
+  - b) in Sitzungen, die mit einer Aktuellen Stunde beginnen, die Aktuelle Europastunde im Anschluss daran stattfindet und
+  - c) die Aktuelle Europastunde einer Aussprache über Themen von allgemeinem aktuellem Interesse aus dem Bereich der Zuständigkeit der Europäischen Union dient.
+(3) EU-Erklärungen von Mitgliedern der Bundesregierung finden zweimal pro Jahr in zeitlicher Nähe zu einer Tagung des Europäischen Rates statt. Sie dienen der Information des Nationalrates über Themen des Europäischen Rates, deren Auswirkungen auf Österreich und die Positionen der Österreichischen Bundesregierung dazu.
+(4) EU-Erklärungen sollen insgesamt nicht länger als 25 Minuten dauern. Jedem Redner kommt in der darauf folgenden Debatte eine Redezeit von zehn Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
+(5) In der Debatte über eine EU-Erklärung dürfen nur Entschließungsanträge gestellt werden.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12008358","since":"1975-10-01"} -->
