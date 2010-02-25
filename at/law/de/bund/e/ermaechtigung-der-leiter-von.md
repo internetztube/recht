@@ -47,10 +47,11 @@ werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes bis 31.D
 §4. Soweit in dieser Verordnung auf andere Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, sofern nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40094393","since":"2007-12-29","amended_by":"BGBl. II Nr. 399/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40115955","since":"2010-02-25","amended_by":"BGBl. II Nr. 8/2011"} -->
 
 §5. (1) Diese Verordnung tritt am 1.Jänner 2007 in Kraft.
 (2) Mit Ablauf des 31.Dezember 2006 treten folgende Verordnungen außer Kraft:
 - 1. Verordnung des Bundesministers für Finanzen über die Ermächtigung der Leiter von Organisationseinheiten gemäß §17a BHG zu überplanmäßigen Ausgaben, BGBl.II Nr.640/2003,
 - 2. Verordnung des Bundesministers für Finanzen über die Ermächtigung des Leiters der „Support Unit Zentrales Melderegister“ zu überplanmäßigen Ausgaben, BGBl.II Nr.21/2003, in der Fassung BGBl.II Nr.217/2005.
 (3) §2 in der Fassung der Verordnung BGBl.II Nr.399/2007 tritt mit 1.Jänner 2008 in Kraft.
+(4) §1 und §3 in der Fassung der Verordnung BGBl.II Nr.62/2010 treten mit Kundmachung dieser Verordnung in Kraft.
