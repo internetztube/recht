@@ -162,12 +162,13 @@ language_status: "official"
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40088224","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40116221","since":"2010-02-27","amended_by":"BGBl. I Nr. 13/2010"} -->
 
 § 21. (1) Mit der Vollziehung des § 2 Abs. 2 ist die Bundesregierung, mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut; die Vollziehung des § 20 fällt bezüglich der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) Die §§ 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
 (4) Die §§ 4, 5a Abs. 2, 6 Abs. 3, 8, 11 Abs. 2, 13 Abs. 1, 19 Abs. 2 und 3, 20 Abs. 2 sowie 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft.
+(5) Die §§ 4, 5, 13 Abs. 1 und 2, 15 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12014525","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
