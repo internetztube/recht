@@ -6535,7 +6535,7 @@ zu beschließen.
 § 441h. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte VertreterInnen sind an den Sitzungen der Trägerkonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt. § 439 ist entsprechend anzuwenden.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR40095004","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 442","id":"NOR40114525","since":"2010-03-01"} -->
 
 **ABSCHNITT IVb**
 **Sozial- und Gesundheitsforum Österreich**
@@ -6544,7 +6544,7 @@ zu beschließen.
 (2) Für je ein Mitglied steht der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Seniorenrat und der Bundes-Jugendvertretung das Vorschlagsrecht zu. Dem Österreichischen Gewerkschaftsbund steht das Vorschlagsrecht für zwei Mitglieder zu, von denen eines auf Vorschlag der Gewerkschaft Öffentlicher Dienst zu bestellen ist. Für je ein Mitglied steht der Industriellenvereinigung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer, der Österreichischen Apothekerkammer, der Bundesgesundheitskommission für den Bereich der öffentlichen Spitäler, der Österreichischen Arbeitsgemeinschaft für Rehabilitation, der Österreichischen Bischofskonferenz, dem Evangelischen Oberkirchenrat A. B. und H. B., der Arbeitsgemeinschaft der Patientenanwälte, der Gesundheit Österreich GmbH aus dem Geschäftsbereich Fonds Gesundes Österreich, dem Österreichischen Zivilinvalidenverband, dem Kriegsopfer- und Behindertenverband Österreich, der ArGe Selbsthilfe Österreich, dem Berufsverband Österreichischer Psychologinnen und Psychologen, der Pharmig Verband der pharmazeutischen Industrie Österreichs, der Austromed – Vereinigung der Medizinprodukte-Unternehmen Österreich, den Medizinischen Universitäten und der Akademie der Wissenschaften das Vorschlagsrecht zu. Weiters haben der Bundesminister für Finanzen, jede Landesregierung, der Österreichische Städtebund, der Österreichische Gemeindebund und jede der im Nationalrat vertretenen politischen Parteien je ein Mitglied vorzuschlagen. Schließlich hat die Bundesministerin für Gesundheit und Frauen einen Gesundheitsökonomen/eine Gesundheitsökonomin und ein weiteres Mitglied und der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zwei weitere Mitglieder unter Berücksichtigung ihrer fachlichen Eignung zu bestellen.
 (3) Das Sozial- und Gesundheitsforum Österreich ist beschlussfähig, wenn zumindest ein Drittel seiner Mitglieder anwesend ist. Ein gültiger Beschluss bedarf der Zustimmung der Mehrheit der gültig abgegebenen Stimmen. Erreicht die überstimmte Minderheit in inhaltlichen Fragen zumindest die Stärke von einem Viertel der Mitglieder des Sozial- und Gesundheitsforums Österreich, so ist die abweichende begründete Meinung dieser Minderheit dem Beschluss des Sozial- und Gesundheitsforums Österreich anzuschließen.
 (4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz bestellt auf Vorschlag des Sozial- und Gesundheitsforums Österreich aus dessen Mitte einen Vorsitzenden/eine Vorsitzende und einen Stellvertreter/eine Stellvertreterin. Dem/der Vorsitzenden obliegt die Vertretung des Sozial- und Gesundheitsforums Österreich gegenüber den Verwaltungskörpern des Hauptverbandes, gegenüber den Versicherungsträgern und nach außen. Insbesondere hat er für die rechtzeitige Einberufung des Sozial- und Gesundheitsforums Österreich Sorge zu tragen, die Sitzungen zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer vom Sozial- und Gesundheitsforum Österreich zu beschließenden „Geschäftsordnung des Sozial- und Gesundheitsforums Österreich“ (§ 456a) zu treffen.
-(5) Der/die Vorsitzende des Sozial- und Gesundheitsforums Österreich und der Stellvertreter/die Stellvertreterin des/der Vorsitzenden sind von der obersten Aufsichtsbehörde, die übrigen Mitglieder vom/von der Vorsitzenden anzugeloben.
+(5) Der/die Vorsitzende des Sozial- und Gesundheitsforums Österreich und der Stellvertreter/die Stellvertreterin des/der Vorsitzenden sind von der Aufsichtsbehörde, die übrigen Mitglieder vom/von der Vorsitzenden anzugeloben.
 
 ## § 442a
 <!-- {"label":"§ 442a","id":"NOR40061128","since":"2005-01-01"} -->
@@ -6811,7 +6811,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 - 5. die Maßnahmen der Gesundheitsförderung, die in Koordination durch den Hauptverband (teil-)finanziert wurden.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR40114527","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 448","id":"NOR40114532","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **ABSCHNITT VI**
 **Aufsicht des Bundes**
@@ -6824,7 +6824,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (5) Wo in sozialversicherungsrechtlichen Vorschriften von der „Aufsichtsbehörde“ die Rede ist, ist hierunter die jeweilige unmittelbare Aufsichtsbehörde zu verstehen. Die oberste Aufsichtsbehörde ist jederzeit berechtigt, eine Aufgabe, die der jeweiligen unmittelbaren Aufsichtsbehörde zukommt, an sich zu ziehen.
 
 ## § 449
-<!-- {"label":"§ 449","id":"NOR40114528","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 449","id":"NOR40114533","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Aufgaben der Aufsicht**
 §449. (1) Die Aufsichtsbehörden haben die Gebarung der Versicherungsträger (des Hauptverbandes) zu überwachen und darauf hinzuwirken, daß im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie können ihre Aufsicht auf Fragen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit erstrecken; sie sollen sich in diesen Fällen auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsträger (des Hauptverbandes) nicht unnötig eingreifen. Die Aufsichtsbehörden können in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -6834,17 +6834,17 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (5) Die Abs.1, 2 erster Satz, 3 und 4 erster und letzter Satz gelten bei dem im §427 Abs.1 Z3 genannten Versicherungsträger auch bezüglich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz, beim Hauptverband auch bezüglich der Bundesministerin für Gesundheit und Frauen bzw. deren Vertretern.
 
 ## § 450
-<!-- {"label":"§ 450","id":"NOR40043256","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 450","id":"NOR40114529","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Entscheidungsbefugnis**
-§450. (1) Die oberste Aufsichtsbehörde hat vorbehaltlich der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister oder ausschließlich in den Wirkungsbereich des jeweils anderen Bundesministers fallen, entscheidet jener Bundesminister, der die oberste Aufsicht ausübt, im Einvernehmen mit dem anderen Bundesminister.
+§ 450. (1) Die Aufsichtsbehörde hat vorbehaltlich der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister oder ausschließlich in den Wirkungsbereich des jeweils anderen Bundesministers fallen, entscheidet jener Bundesminister, der die Aufsicht ausübt, im Einvernehmen mit dem anderen Bundesminister.
 (2) Die Aufsichtsbehörde ist berechtigt, wenn ein Träger der Krankenversicherung seiner Verpflichtung zur Abfuhr der anderen Stellen gebührenden Beiträge oder zur Weiterleitung der für fremde Rechnung eingehobenen Beiträge, Umlagen und dergleichen nicht nachkommt, die zur Sicherstellung der pünktlichen Abfuhr erforderlichen Veranlassungen namens des säumigen Trägers der Krankenversicherung selbst zu treffen.
 
 ## § 451
-<!-- {"label":"§ 451","id":"NOR40022001","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 451","id":"NOR40114530","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Vorläufiger Verwalter**
-§ 451. (1) Die oberste Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der im gleichen Verhältnis wie der aufgelöste Verwaltungskörper aus Vertretern der Dienstgeber und der Dienstnehmer bestehen soll und dessen Aufgaben und Befugnisse von der Aufsichtsbehörde bestimmt werden; die Vorschriften der §§ 420 Abs. 2 bis 6 und 432 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 421 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
+§ 451. (1) Die Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der im gleichen Verhältnis wie der aufgelöste Verwaltungskörper aus Vertretern der Dienstgeber und der Dienstnehmer bestehen soll und dessen Aufgaben und Befugnisse von der Aufsichtsbehörde bestimmt werden; die Vorschriften der §§ 420 Abs. 2 bis 6 und 432 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 421 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
 (2) Die Bestimmungen des Abs. 1 über die Auflösung eines Verwaltungskörpers und die Übertragung der vorläufigen Geschäftsführung und Vertretung auf einen vorläufigen Verwalter sind entsprechend anzuwenden, solange und soweit ein Verwaltungskörper die ihm obliegenden Geschäfte nicht ausführt.
 (3) Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 14 534,57 €, über den Abschluß von Verträgen, die den Versicherungsträger für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch die Aufsichtsbehörde.
 
