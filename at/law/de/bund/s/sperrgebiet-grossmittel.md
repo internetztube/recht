@@ -13,28 +13,27 @@ language_status: "official"
 # Sperrgebiet Großmittel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40005469","since":"2000-05-01","amended_by":"BGBl. II Nr. 91/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40115166","since":"2010-03-01","amended_by":"BGBl. II Nr. 44/2010"} -->
 
-§1. (1) Der im Bereich der Gemeinden Eggendorf, Ebenfurth, Sollenau, Pottendorf und Tattendorf gelegene Übungsplatz Großmittel wird, soweit im folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.
+§ 1. (1) Der im Bereich der Gemeinden Eggendorf, Ebenfurth, Sollenau, Pottendorf und Tattendorf gelegene Übungsplatz Großmittel wird, soweit im folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.
 (2) Die Grenzen dieses Sperrgebietes sind durch eine rote Linie gekennzeichnet
-- 1. in einem Ausschnitt der Österreichischen Karte im Maßstab 1 : 25000 (ÖK 25 V), Blatt Nr.76 Wiener Neustadt und Nr.77 Eisenstadt,
-- 2. in sieben Katasterplänen, Blatt Nr.1 bis 4 jeweils im Maßstab 1 : 5000 und Blatt Nr.5 bis 7 jeweils im Maßstab 1 : 1000 bzw. 1 : 2000, und
-- 3. in einem Zusatzblatt (bestehend aus Ausschnitten der Österreichischen Karte im Maßstab 1 : 25000, der Blätter Nr.1 und 4 sowie des Blattes 5, Detail A).
+- 1. in einem Übersichtsplan im Maßstab 1 : 25 000 und
+- 2. in drei Katasterplänen, Blatt 1 bis Blatt 3, jeweils im Maßstab 1 : 5 000.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12065488","since":"1997-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40115167","since":"2010-03-01","amended_by":"BGBl. II Nr. 44/2010"} -->
 
-§2. (1) Die von der Landeshauptstraße Nr.159 entlang des Wiener Neustädter Kanals nach Sollenau verlaufende Straße, die im Katasterplan Blatt Nr.1 im Maßstab 1 : 5000 durch eine beidseitig durchbrochene rote Linie gekennzeichnet ist, ist von der Erklärung zum Sperrgebiet ausgenommen.
+§ 2. (1) Die von der Landeshauptstraße Nr. 159 entlang des Wiener Neustädter Kanals nach Sollenau verlaufende Straße, die in den Katasterplänen Blatt 1 und Blatt 3 durch eine beidseitig durchbrochene rote Linie gekennzeichnet wird, ist von der Erklärung zum Sperrgebiet ausgenommen.
 (2) Diese Ausnahme gilt nicht während der Zeiträume solcher militärischer Übungen, die eine Gefährdung dieses Gebietes bewirken oder die zur Erreichung eines Übungszieles eine ausschließlich militärische Nutzung dieses Gebietes erfordern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12065489","since":"1997-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40115168","since":"2010-03-01","amended_by":"BGBl. II Nr. 44/2010"} -->
 
-§3. (1) Die Planunterlagen nach §1 sind zur Einsicht aufzulegen
-- 1. beim Bundesministerium für Landesverteidigung (Heeres- Bau- und Vermessungsamt),
+§ 3. (1) Die Planunterlagen nach § 1 sind zur Einsicht aufzulegen
+- 1. beim Bundesministerium für Landesverteidigung und Sport,
 - 2. beim Amt der Niederösterreichischen Landesregierung und
 - 3. bei den Gemeinden Eggendorf, Ebenfurth, Sollenau, Pottendorf und Tattendorf.
-(2) Die Zeiten militärischer Übungen nach §2 Abs.2 sind bekanntzugeben
+(2) Die Zeiten militärischer Übungen nach § 2 Abs. 2 sind bekanntzugeben
 - 1. durch Anschlag beim Kommando des Übungsplatzes Großmittel und
 - 2. durch geeignete Kennzeichnung in der Natur.
 
