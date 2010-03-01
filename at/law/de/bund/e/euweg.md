@@ -13,11 +13,11 @@ language_status: "official"
 # Europa-Wählerevidenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088137","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40116130","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
 **Führung der Europa-Wählerevidenz**
-§1. (1) In jeder Gemeinde ist eine ständige Evidenz zu führen, die als Grundlage für die vor einer Wahl zum Europäischen Parlament anzulegenden Wählerverzeichnisse dient (Europa-Wählerevidenz). Die Führung der Europa-Wählerevidenz obliegt den Gemeinden im übertragenen Wirkungsbereich. Die Europa-Wählerevidenz ist in Karteiform oder mittels elektronischer Datenverarbeitung zu führen. Sofern sie in Karteiform geführt wird, hat dies getrennt von der Wählerevidenz zu erfolgen.
-(2) Die Europa-Wählerevidenz hat für jede darin erfasste Person die erforderlichen Angaben, das sind Familien- und Vornamen, Geschlecht, Geburtsdatum, Staatsangehörigkeit und Hauptwohnsitz, für die Österreicher mit Hauptwohnsitz im Ausland außerdem die sich aus den für die Eintragung maßgebend gewesenen Lebensbeziehungen (§4 Abs.1 und 2) ergebende Adresse, zu enthalten. Bei im Ausland lebenden Wahlberechtigten ist nach Möglichkeit auch die E-Mail-Adresse zu erfassen.
+§ 1. (1) In jeder Gemeinde ist eine ständige Evidenz zu führen, die als Grundlage für die vor einer Wahl zum Europäischen Parlament anzulegenden Wählerverzeichnisse dient (Europa-Wählerevidenz). Die Führung der Europa-Wählerevidenz obliegt den Gemeinden im übertragenen Wirkungsbereich. Die Europa-Wählerevidenz ist in Karteiform oder mittels elektronischer Datenverarbeitung zu führen. Sofern sie in Karteiform geführt wird, hat dies getrennt von der Wählerevidenz zu erfolgen.
+(2) Die Europa-Wählerevidenz hat für jede darin erfasste Person die erforderlichen Angaben, das sind Familiennamen oder Nachnamen, Vornamen, Geschlecht, Geburtsdatum, Staatsangehörigkeit und Hauptwohnsitz, für die Österreicher mit Hauptwohnsitz im Ausland nach Möglichkeit die sich aus den für die Eintragung maßgebend gewesenen Lebensbeziehungen (§ 4 Abs. 1 und 2) ergebende Adresse, zu enthalten. Bei im Ausland lebenden Wahlberechtigten ist nach Möglichkeit auch die E-Mail-Adresse zu erfassen.
 (3) Die Europa-Wählerevidenz ist innerhalb der Gemeinden gegebenenfalls nach Regionalwahlkreisen, Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengeln anzulegen. Die Wahlberechtigten sind nach dem Namensalphabet, in Gemeinden, die in Wahlsprengel eingeteilt sind, auch nach dem Hauptwohnsitz (Wohnung, Wahlsprengel) zu erfassen.
 
 ## § 2
@@ -34,19 +34,18 @@ language_status: "official"
 (6) Erfasste Österreicher, die eine Erklärung gemäß Abs. 4 oder gemäß § 4 Abs. 4 oder 5 schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12015761","since":"1996-03-15"} -->
+<!-- {"label":"§ 3","id":"NOR40116131","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-**Ausschluß vom Wahlrecht wegen gerichtlicher Verurteilung**
-§3. (1) Vom Wahlrecht ist ausgeschlossen, wer durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden ist. Dieser Ausschluß endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist mit Rechtskraft des Urteils.
+**Ausschluss vom Wahlrecht wegen gerichtlicher Verurteilung**
+§ 3. (1) Vom Wahlrecht ist ausgeschlossen, wer durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden ist. Dieser Ausschluß endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist mit Rechtskraft des Urteils.
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen oder der Ausschluß vom Wahlrecht nachgesehen worden, so ist er vom Wahlrecht nicht ausgeschlossen. Der Ausschluß vom Wahlrecht tritt ferner nicht ein, soweit das Gericht die Strafe bedingt nachgesehen hat. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluß vom Wahlrecht ein.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40104428","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40116132","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-**Voraussetzungen für die Eintragung von Österreichern, die ihren**
-**Hauptwohnsitz im Ausland haben**
-§4. (1) Österreicher mit Hauptwohnsitz im Ausland, die das 15. Lebensjahr im Jahr der Eintragung vollenden oder vor dem 1.Jänner des Jahres der Eintragung vollendet haben und vom Wahlrecht nicht gemäß §3 ausgeschlossen sind, werden auf Antrag für die Dauer ihres Auslandsaufenthaltes in die Europa-Wählerevidenz der Gemeinde eingetragen, in der sie in die Wählerevidenz gemäß dem Wählerevidenzgesetz1973, BGBl. Nr.601, eingetragen sind, sofern eine solche Eintragung nicht existiert, in die Europa-Wählerevidenz der Gemeinde, in der sie den letzten Hauptwohnsitz im Inland hatten; sonst in die Europa-Wählerevidenz der Gemeinde, in der zumindest ein Elternteil seinen Hauptwohnsitz im Inland hat oder zuletzt hatte. Dem Antrag sind die zur Begründung notwendigen Belege anzuschließen.
-(2) Kann eine solche Zuordnung nicht vorgenommen werden, so richtet sich der Ort der Eintragung in die Europa-Wählerevidenz nach folgenden, im Antrag (Abs.1) glaubhaft gemachten, zum Inland bestehenden Lebensbeziehungen, die in der nachstehenden Reihenfolge heranzuziehen sind:
+**Voraussetzungen für die Eintragung von Österreichern, die ihren Hauptwohnsitz im Ausland haben**
+§ 4. (1) Österreicher mit Hauptwohnsitz im Ausland, die das 15. Lebensjahr im Jahr der Eintragung vollenden oder vor dem 1. Jänner des Jahres der Eintragung vollendet haben und vom Wahlrecht nicht gemäß § 3 ausgeschlossen sind, werden auf Antrag für die Dauer ihres Auslandsaufenthaltes in die Europa-Wählerevidenz der Gemeinde eingetragen, in der sie in die Wählerevidenz gemäß dem Wählerevidenzgesetz 1973, BGBl. Nr. 601, eingetragen sind, sofern eine solche Eintragung nicht existiert, in die Europa-Wählerevidenz der Gemeinde, in der sie den letzten Hauptwohnsitz im Inland hatten; sonst in die Europa-Wählerevidenz der Gemeinde, in der zumindest ein Elternteil seinen Hauptwohnsitz im Inland hat oder zuletzt hatte. Dem Antrag sind die zur Begründung notwendigen Belege anzuschließen.
+(2) Kann eine solche Zuordnung nicht vorgenommen werden, so richtet sich der Ort der Eintragung in die Europa-Wählerevidenz nach folgenden, im Antrag (Abs. 1) glaubhaft gemachten, zum Inland bestehenden Lebensbeziehungen, die in der nachstehenden Reihenfolge heranzuziehen sind:
 - 1. Ort der Geburt,
 - 2. Hauptwohnsitz des Ehegatten,
 - 3. Hauptwohnsitz nächster Verwandter,
@@ -54,24 +53,22 @@ language_status: "official"
 - 5. Eigentums- oder Bestandsrechte an Grundstücken oder Wohnungen,
 - 6. Vermögenswerte,
 - 7. sonstige Lebensbeziehungen.
-(3) Anträge nach Abs.1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Einsprüche gemäß §7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
-(4) Erfasste Personen, die über einen Antrag gemäß Abs.1 oder in einem nachfolgenden Einspruchs- oder Berufungsverfahren in die Europa-Wählerevidenz einer Gemeinde aufgenommen wurden, haben gerechnet vom Tag der Eintragung oder Wiedereintragung spätestens alle zehn Jahre das Weiterbestehen der Eintragungsvoraussetzung zu erklären, widrigenfalls sie nach Ablauf dieser Frist von Amts wegen aus der Europa-Wählerevidenz zu streichen sind. Die Gemeinden haben die erfassten Personen spätestens drei Monate vor einer bevorstehenden Streichung zu informieren und auf die Möglichkeit, das Weiterbestehen der Eintragungsvoraussetzung zu erklären, aufmerksam zu machen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist.
-(5) Zum Zweck der Verständigung über die Durchführung einer Europawahl (§27 Abs.2 EuWO), zum Zweck der amtswegigen Zusendung einer Wahlkarte (Abs.6) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß Abs.4 letzter Satz haben die erfassten Personen der Gemeinde jede Änderung ihrer Wohnadresse im Ausland mitzuteilen. Allenfalls haben sie auch die Änderung ihrer E-Mail-Adresse bekannt zu geben.
-(6) Im Ausland lebende erfasste Personen erhalten die Wahlkarten bei allen Europawahlen an die von der Gemeinde gespeicherte Adresse im Ausland (§1 Abs.2) amtswegig zugesendet, wenn sie dies bei der Gemeinde anlässlich ihrer Antragstellung, ihrer Erklärung gemäß §2 Abs.3, ihrer Erklärung gemäß Abs.4 oder zu einem späteren Zeitpunkt beantragen und hierbei zur Kenntnis nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes im Ausland ohne gemäß Abs.5 erfolgter Mitteilung auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte verlustig gehen könnten. Die amtswegige Zustellung endet mit der Begründung eines Hauptwohnsitzes in Österreich oder mit Ablauf der Frist gemäß §2 Abs.3 oder gemäß Abs.4 und ist danach neuerlich zu beantragen. Zum Zweck eines Datenabgleichs bei der amtswegigen Versendung von Wahlkarten (Abs.6 in Verbindung mit §27 Abs.2 letzter Satz EuWO) können die Daten der lokalen Wählerevidenz mit den Daten des zentralen Melderegisters verknüpft werden.
-(7) Antragsteller, die ihren Hauptwohnsitz in einem Mitgliedstaat der Europäischen Union außerhalb Österreichs haben, haben in ihrem Antrag gemäß Abs.1 darüber hinaus zu erklären, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art.23a B-VG wählen wollen. Erfasste Personen, die eine solche Erklärung abgegeben haben, sind aus der Europa-Wählerevidenz zu streichen, sobald sich ergibt, dass sie auch in jenem Mitgliedstaat, in dem sie ihren Hauptwohnsitz haben, bei der nächsten Wahl zum Europäischen Parlament wahlberechtigt sind.
-(8) Anbringen nach Abs.1, 4 und 7 sowie nach §2 Abs.6 sind an die zuständige Gemeinde zu stellen. Die Gemeinden haben nach Möglichkeit die Antragstellung über das Internet, allenfalls unter Zuhilfenahme einer zentralen Internetplattform, anzubieten. Sie haben einen Antragsteller in Kenntnis zu setzen, wenn sein Antrag nicht zur Eintragung in die Europa-Wählerevidenz geführt hat.
+(3) Anträge nach Abs. 1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Einsprüche gemäß § 7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
+(4) Erfasste Personen, die über einen Antrag gemäß Abs. 1 oder in einem nachfolgenden Einspruchs- oder Berufungsverfahren in die Europa-Wählerevidenz einer Gemeinde aufgenommen wurden, haben gerechnet vom Tag der Eintragung oder Wiedereintragung spätestens alle zehn Jahre das Weiterbestehen der Eintragungsvoraussetzung zu erklären, widrigenfalls sie nach Ablauf dieser Frist von Amts wegen aus der Europa-Wählerevidenz zu streichen sind. Die Gemeinden haben die erfassten Personen spätestens drei Monate vor einer bevorstehenden Streichung zu informieren und auf die Möglichkeit, das Weiterbestehen der Eintragungsvoraussetzung zu erklären, aufmerksam zu machen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist.
+(5) Zum Zweck der Verständigung über die Durchführung einer Europawahl (§ 27 Abs. 2 EuWO), zum Zweck der amtswegigen Zusendung einer Wahlkarte (Abs. 6) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß Abs. 4 letzter Satz haben die erfassten Personen der Gemeinde jede Änderung ihrer Wohnadresse im Ausland mitzuteilen. Allenfalls haben sie auch die Änderung ihrer E-Mail-Adresse bekannt zu geben.
+(6) Im Ausland lebende erfasste Personen erhalten die Wahlkarten bei allen Europawahlen an die von der Gemeinde gespeicherte Adresse im Ausland (§ 1 Abs. 2) amtswegig zugesendet, wenn sie dies bei der Gemeinde anlässlich ihrer Antragstellung, ihrer Erklärung gemäß § 2 Abs. 3, ihrer Erklärung gemäß Abs. 4 oder zu einem späteren Zeitpunkt beantragen und hierbei zur Kenntnis nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes im Ausland ohne gemäß Abs. 5 erfolgter Mitteilung auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte verlustig gehen könnten. Die amtswegige Zustellung endet mit der Begründung eines Hauptwohnsitzes in Österreich oder mit Ablauf der Frist gemäß § 2 Abs. 3 oder gemäß Abs. 4 und ist danach neuerlich zu beantragen. Zum Zweck eines Datenabgleichs bei der amtswegigen Versendung von Wahlkarten (§ 27 Abs. 2 letzter Satz EuWO) können die Daten der lokalen Wählerevidenz mit den Daten des zentralen Melderegisters verknüpft werden.
+(7) Antragsteller, die ihren Hauptwohnsitz in einem Mitgliedstaat der Europäischen Union außerhalb Österreichs haben, haben in ihrem Antrag gemäß Abs. 1 darüber hinaus zu erklären, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen. Erfasste Personen, die eine solche Erklärung abgegeben haben, sind aus der Europa-Wählerevidenz zu streichen, sobald sich ergibt, dass sie auch in jenem Mitgliedstaat, in dem sie ihren Hauptwohnsitz haben, bei der nächsten Wahl zum Europäischen Parlament wahlberechtigt sind.
+(8) Anbringen nach Abs. 1, 4 und 7 sowie nach § 2 Abs. 6 sind an die zuständige Gemeinde zu stellen. Die Gemeinden haben nach Möglichkeit die Antragstellung über das Internet, allenfalls unter Zuhilfenahme einer zentralen Internetplattform, anzubieten. Sie haben einen Antragsteller in Kenntnis zu setzen, wenn sein Antrag nicht zur Eintragung in die Europa-Wählerevidenz geführt hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40104429","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40116133","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-**Voraussetzungen für die Eintragung von Unionsbürgern mit**
-**Hauptwohnsitz in Österreich, die die österreichische**
-**Staatsbürgerschaft nicht besitzen**
-§5. (1) Unionsbürger, die ihren Hauptwohnsitz in einer österreichischen Gemeinde haben und die österreichische Staatsbürgerschaft nicht besitzen, werden auf Antrag für die Dauer ihres Aufenthalts in Österreich in die Europa-Wählerevidenz eingetragen, wenn sie bei Antragstellung einen gültigen Identitätsausweis vorlegen und eine förmliche Erklärung (Europa-Wähleranlageblatt, Muster Anlage 1) (Anm.: Anlage nicht darstellbar) abgeben, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art.23a B-VG wählen wollen und im Herkunftsmitgliedstaat ihres aktiven Wahlrechts nicht verlustig gegangen sind.
+**Voraussetzungen für die Eintragung von Unionsbürgern mit Hauptwohnsitz in Österreich, die die österreichische Staatsbürgerschaft nicht besitzen**
+§ 5. (1) Unionsbürger, die ihren Hauptwohnsitz in einer österreichischen Gemeinde haben und die österreichische Staatsbürgerschaft nicht besitzen, werden auf Antrag für die Dauer ihres Aufenthalts in Österreich in die Europa-Wählerevidenz eingetragen, wenn sie bei Antragstellung einen gültigen Identitätsausweis vorlegen und eine förmliche Erklärung (Europa-Wähleranlageblatt, Muster Anlage) abgeben, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen und im Herkunftsmitgliedstaat ihres aktiven Wahlrechts nicht verlustig gegangen sind.
 (2) Aus der förmlichen Erklärung hat ihre Staatsangehörigkeit und ihre Anschrift in Österreich hervorzugehen. Weiters hat aufzuscheinen, in welchem Wählerverzeichnis des Herkunftsmitgliedstaates sie gegebenenfalls zuletzt eingetragen gewesen sind.
-(3) Dem Antrag nach Abs.1 sind neben dem ausgefüllten Europa-Wähleranlageblatt die zur Begründung notwendigen Belege anzuschließen.
-(4) Anträge nach Abs.1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Einsprüche gemäß §7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
-(5) Unionsbürger, die die förmliche Erklärung, wonach sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art.23a B-VG wählen wollen, schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
+(3) Dem Antrag nach Abs. 1 sind neben dem ausgefüllten Europa-Wähleranlageblatt die zur Begründung notwendigen Belege anzuschließen.
+(4) Anträge nach Abs. 1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Einsprüche gemäß § 7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
+(5) Unionsbürger, die die förmliche Erklärung, wonach sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen, schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12015764","since":"1996-03-15"} -->
@@ -119,19 +116,19 @@ language_status: "official"
 § 11. Die gemäß den §§ 9 und 10 mit dem Einspruchs- und Berufungsverfahren befaßten, nach der Nationalrats-Wahlordnung 1992 - NRWO, BGBl. Nr. 471, gebildeten Gemeindewahlbehörden, Bezirkswahlbehörden, in Wien die Landeswahlbehörde, sind von ihren Vorsitzenden zur Entscheidung über die eingelangten Einsprüche und Berufungen mindestens einmal in jedem Kalendervierteljahr einzuberufen, sofern Einsprüche oder Berufungen zur Entscheidung vorliegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40088146","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40116134","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
 **Amtswegige Führung der Europa-Wählerevidenz**
-§12. (1) Die Gemeinden haben alle Umstände, die geeignet sind, eine Änderung in der Europa-Wählerevidenz zu bewirken, von Amts wegen wahrzunehmen und die erforderlichen Änderungen in der Europa-Wählerevidenz durchzuführen. Hierbei haben sie die Umstände, die auch in der Europa-Wählerevidenz einer anderen Gemeinde zu berücksichtigen sind, dieser Gemeinde unverzüglich mitzuteilen.
+§ 12. (1) Die Gemeinden haben alle Umstände, die geeignet sind, eine Änderung in der Europa-Wählerevidenz zu bewirken, von Amts wegen wahrzunehmen und die erforderlichen Änderungen in der Europa-Wählerevidenz durchzuführen. Hierbei haben sie die Umstände, die auch in der Europa-Wählerevidenz einer anderen Gemeinde zu berücksichtigen sind, dieser Gemeinde unverzüglich mitzuteilen.
 (2) Wird eine erfasste Person aus der Europa-Wählerevidenz wegen Verlustes ihres aktiven Wahlrechts gestrichen, so ist sie hiervon binnen zwei Wochen ab dem Tag der Streichung zu verständigen.
 (3) Wird einer Gemeinde anlässlich der Ausfolgung einer Wahlkarte die Wohnadresse einer im Ausland lebenden erfassten Person oder die Änderung einer solchen Wohnadresse bekannt, so ist die Europa-Wählerevidenz entsprechend zu ergänzen oder zu berichtigen.
-(4) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
-(5) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
-(6) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
-(7) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
-(8) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
-(9) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
-(10) (Anm.: aufgehoben durch BGBl.I Nr.28/2007)
+(4) Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen nicht möglich ist, erhalten eine Wahlkarte amtswegig zugestellt, wenn sie dies bei der Gemeinde schriftlich beantragen. Hierbei haben sie nachweislich zur Kenntnis zu nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Hauptwohnsitzes oder der Zustelladresse auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte verlustig gehen könnten, wenn sie die Gemeinde in einem solchen Fall nicht entsprechend in Kenntnis setzen. Die amtswegige Zustellung endet mit der Streichung aus der Europa-Wählerevidenz einer Gemeinde oder mit dem Wegfall der Voraussetzungen. Personen, die einen entsprechenden Antrag gestellt haben, haben die Gemeinde gegebenenfalls über den Wegfall der Voraussetzungen in Kenntnis zu setzen.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 28/2007)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 28/2007)
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 28/2007)
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 28/2007)
+(9) (Anm.: aufgehoben durch BGBl. I Nr. 28/2007)
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 28/2007)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40104430","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
@@ -194,51 +191,7 @@ language_status: "official"
 (5) Der § 1 Abs. 2, die Überschrift des § 3, die §§ 4 Abs. 6, 5 Abs. 1, 12 Abs. 4, die Anlage sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40104432","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40116136","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-Anlage
-------------
-(Anm.: Anlage nicht direkt darstellbar.)
-Ortschaft: ..................... Gemeindebezirk: ..................
-Gemeinde: ...................... ..................................
-Bezirk: ........................ Straße
---------
-Gasse
---------
-Platz
-Hausnummer: ......., Stiege: .....
-Geschoß: .........., Tür-Nr.: ....
-Europa-Wähleranlageblatt
----------------------------------------------------------------------
-Familien- und Vorname
----------------------------------------------------------------------
-Geburtsdatum
----------------------------------------------------------------------
-Staatsangehörigkeit
----------------------------------------------------------------------
-Identität nachgewiesen durch
-(Art des Dokumentes, Ausstellungsbehörde
-und Ausstellungsdaten)
----------------------------------------------------------------------
-Hauptwohnsitz
----------------------------------------------------------------------
-Nur von Unionsbürgern, die nicht die österreichische
-Staatsbürgerschaft besitzen, auszufüllen:
----------------------------------------------------------------------
-Ich war in meinem Herkunftsmitgliedstaat O O
-im Wählerverzeichnis eingetragen: Ja Nein
-(Zutreffendes ankreuzen)
----------------------------------------------------------------------
-falls ja: Staat
----------------------------------------------------------------------
-Wahlkreis/Gebietskörperschaft
----------------------------------------------------------
-Gemeinde
----------------------------------------------------------
-Ich erkläre, daß ich bei Wahlen zum Europäischen Parlament die österreichischen Mitglieder wählen will. Mein aktives Wahlrecht habe ich im Herkunftsmitgliedstaat nicht verloren.
-Wer im Europa-Wähleranlageblatt wissentlich unwahre Angaben macht, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und wird mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen bestraft.
-Die Europa-Wähleranlageblätter sind von den zur Ausfüllung verpflichteten Personen persönlich zu unterfertigen. Ist eine solche Person durch Leibesgebrechen an der Ausfüllung oder Unterfertigung des Europa-Wähleranlageblattes verhindert, so kann eine Person ihres Vertrauens die Ausfüllung oder Unterfertigung des Europa-Wähleranlageblattes für sie vornehmen.
-Ausgefertigt am ......................
-(Datum)
-...............................
-(Unterschrift)
+**Anlage**
+/Dokumente/Bundesnormen/NOR40116136/image001.jpg

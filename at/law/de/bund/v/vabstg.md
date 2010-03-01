@@ -34,22 +34,22 @@ language_status: "official"
 § 3. Für denselben Abstimmungstag und Stichtag können auch zwei oder mehrere Volksabstimmungen angeordnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088194","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40116209","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 4. Zur Durchführung der Volksabstimmung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
+§ 4. Zur Durchführung der Volksabstimmung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40045231","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40116210","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
 § 5. (1) Stimmberechtigt sind alle Männer und Frauen, die am Tag der Abstimmung das Wahlrecht zum Nationalrat besitzen.
 (2) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten (§ 6) nur einmal eingetragen sein.
-(3) Für die Teilnahme an der Volksabstimmung und die Ausübung des Stimmrechtes mittels Stimmkarte sind unbeschadet der Bestimmungen über die Stimmenabgabe im Ausland im übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
+(3) Für die Teilnahme an der Volksabstimmung und die Ausübung des Stimmrechts mittels Stimmkarte sind die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40088197","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40116211","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
 § 6. (1) Nach Anordnung der Volksabstimmung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
-(2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 1) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Einsprüche sind nicht mehr zu berücksichtigen.
+(2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 1) anhängige Einsprüche und Berufungen unter Beachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Einsprüche sind nicht mehr zu berücksichtigen.
 (3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
 - a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren
 - b) die spätestens am Tag der Abstimmung das 16. Lebensjahr vollendet haben;
@@ -103,27 +103,27 @@ language_status: "official"
 (4) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Bezeichnung des Wortes „ja“ oder „nein“ angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40088201","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40116212","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 12. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit im § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 bis 6, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 3 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, sowie die §§ 99, 103, 104 und 105 Abs. 2 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+§ 12. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit im § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 bis 6, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 3 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, sowie die §§ 99, 103, 104, 105 Abs. 2 und 122 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
 (2) Werden an einem Abstimmungstag zwei oder mehrere Volksabstimmungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksabstimmung statt. In diesem Fall sind die nach der NRWO vorgeschriebenen Niederschriften für jede Volksabstimmung getrennt anzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12014501","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 13","id":"NOR40116213","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 13. (1) Die Gemeindewahlbehörden (Sprengelwahlbehörden) und die Landeswahlbehörden, letztere auf Grund der Berichte der Gemeindewahlbehörden, haben nach Beendigung der Abstimmungshandlung gegebenenfalls getrennt für jede Volksabstimmung, ungesäumt für ihren Bereich festzustellen:
+§ 13. (1) Die Gemeindewahlbehörden (Sprengelwahlbehörden) und die Landeswahlbehörden, letztere auf Grund der Berichte der Gemeindewahlbehörden, haben nach Beendigung der Abstimmungshandlung gegebenenfalls getrennt für jede Volksabstimmung, unverzüglich für ihren Bereich festzustellen:
 - a) die Summe der Stimmberechtigten laut Stimmlisten;
 - b) die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen;
 - c) die Summe der abgegebenen ungültigen Stimmen;
 - d) die Summe der abgegebenen gültigen Stimmen;
-- e) die Summe der abgegebenen gültigen auf “ja” lautenden Stimmen;
-- f) die Summe der abgegebenen gültigen auf “nein” lautenden Stimmen.
+- e) die Summe der abgegebenen gültigen auf „ja“ lautenden Stimmen;
+- f) die Summe der abgegebenen gültigen auf „nein“ lautenden Stimmen.
 (2) Die Landeswahlbehörden haben ihre Ermittlungen nach Maßgabe des § 12 unverzüglich der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldung).
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12014502","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 14","id":"NOR40116214","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 14. (1) Die Bundeswahlbehörde ermittelt auf Grund der Berichte der Landeswahlbehörden in der im § 13 Abs. 1 angegebenen Weise das Gesamtergebnis der Volksabstimmung im Bundesgebiet und verlautbart das Ergebnis, gegliedert nach Landeswahlkreisen, im ,Amtsblatt zur Wiener Zeitung'.
+§ 14. (1) Die Bundeswahlbehörde hat auf Grund der Berichte der Landeswahlbehörden in der im § 13 Abs. 1 angegebenen Weise das Gesamtergebnis, der Volksabstimmung im Bundesgebiet zu ermitteln und das Ergebnis, gegliedert nach Landeswahlkreisen, auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
 (2) Innerhalb von vier Wochen nach dem Tag dieser Verlautbarung kann die Feststellung der Bundeswahlbehörde wegen Rechtswidrigkeit des Verfahrens beim Verfassungsgerichtshof angefochten werden. Eine solche Anfechtung muß in den Landeswahlkreisen Burgenland und Vorarlberg von je 100, in den Landeswahlkreisen Kärnten, Salzburg und Tirol von je 200, in den Landeswahlkreisen Oberösterreich und Steiermark von je 400 und in den Landeswahlkreisen Niederösterreich und Wien von je 500 Personen, die in einer Gemeinde des Landeswahlkreises in der Stimmliste eingetragen waren, unterstützt sein. Der Anfechtung, in der auch ein bevollmächtigter Vertreter namhaft zu machen ist, sind eigenhändig unterfertigte Unterstützungserklärungen anzuschließen, für die die im § 42 Abs. 2 bis 4 NRWO enthaltenen Bestimmungen sinngemäß anzuwenden sind.
 (3) Auf das Verfahren über solche Anfechtungen sind die Bestimmungen der §§ 68 Abs. 2, 69 Abs. 1 sowie 70 Abs. 1 und 4 des Verfassungsgerichtshofgesetzes 1953 sinngemäß anzuwenden. Der Verfassungsgerichtshof hat in seinem Erkenntnis gegebenenfalls auch die ziffernmäßige Ermittlung der Bundeswahlbehörde richtigzustellen.
 
@@ -173,10 +173,10 @@ language_status: "official"
 (4) Die §§ 4, 5 Abs. 3, 6 Abs. 2, 12 Abs. 1, 13 Abs. 1, 14 Abs. 1 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12014509","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR40116216","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR12014509/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40116216/image001.jpg
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12007732","since":"1973-02-28"} -->

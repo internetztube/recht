@@ -33,14 +33,14 @@ language_status: "official"
 § 3. Für denselben Befragungstag und Stichtag können auch zwei oder mehrere Volksbefragungen angeordnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088213","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40116217","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
+§ 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40045228","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40116218","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 5. Stimmberechtigt ist, wer am Tag der Befragung das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat.
+§ 5. Stimmberechtigt sind alle Männer und Frauen, die am Tag der Befragung das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40088215","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
@@ -107,10 +107,10 @@ language_status: "official"
 (3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40088220","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40116219","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 bis 6, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 1 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103, 104 und 105 Abs. 2 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
-(2) Werden an einem Volksbefragungstag zwei oder mehrere Volksbefragungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksbefragung statt. In diesem Fall sind die nach der NRWO vorgeschriebenen Niederschriften so zu gestalten, daß die Ergebnisse der einzelnen Volksbefragungen getrennt in der Niederschrift beurkundet werden.
+§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3 bis 6, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 3 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103, 104 und 105 Abs. 2 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+(2) Werden an einem Volksbefragungstag zwei oder mehrere Volksbefragungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksbefragung statt. In diesem Fall sind die nach der NRWO vorgeschriebenen Niederschriften für jede Volksbefragung getrennt anzulegen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12014518","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
@@ -124,9 +124,9 @@ language_status: "official"
 (2) Die Landeswahlbehörden haben ihre Ermittlungen nach Maßgabe des § 13 unverzüglich der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldungen).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12014519","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 15","id":"NOR40116220","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-§ 15. Die Bundeswahlbehörde ermittelt auf Grund der Berichte der Landeswahlbehörden in der im § 14 Abs. 1 angegebenen Weise das Gesamtergebnis der Volksbefragung im Bundesgebiet und verlautbart das Ergebnis, gegliedert nach Landeswahlkreisen, im “Amtsblatt zur Wiener Zeitung”.
+§ 15. Die Bundeswahlbehörde hat auf Grund der Berichte der Landeswahlbehörden in der im § 14 Abs. 1 angegebenen Weise das Gesamtergebnis der Volksbefragung im Bundesgebiet zu ermitteln und das Ergebnis, gegliedert nach Landeswahlkreisen, auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12014520","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
@@ -171,14 +171,10 @@ language_status: "official"
 (5) Die §§ 4, 5, 13 Abs. 1 und 2, 15 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12014525","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR40116222","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
 
-Anlage 1
-----------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 1**
+/Dokumente/Bundesnormen/NOR40116222/image001.jpg
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12012813","since":"1989-07-01"} -->
