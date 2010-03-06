@@ -18,10 +18,10 @@ language_status: "official"
 § 1. Gewöhnliche Reisepässe werden nach dem Muster der Anlage A ausgestellt; das Format wird mit 8,8 cm x 12,5 cm festgelegt. Die Farbe des Einbandes ist purpurrot, der Paß umfaßt 36 Seiten. Die Seite 2 wird nach dem Bedrucken mit einer Plastikfolie gesichert. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Seite 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40079169","since":"2006-06-16","amended_by":"BGBl. II Nr. 222/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40116006","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
-§2. (1) Gewöhnliche Reisepässe für bestimmte Anlassfälle (§4a Passgesetz1992) werden – solange vorrätig, längstens jedoch bis zum 31.Dezember 2006 – nach dem Muster der Anlage B (Anm.: Anlage nicht darstellbar), anschließend nach dem Muster der Anlage A, jedoch mit cremefarbenem Einband und einer Plastikfolie über der Seite 2, ausgestellt.
-(2) Eintragungen nach Abs.1 können auch auf einer Vignette aufgebracht in das Dokument eingebracht werden.
+§ 2. (1) Gewöhnliche Reisepässe für bestimmte Anlassfälle (§ 4a Passgesetz 1992) werden nach dem Muster der Anlage A, jedoch mit einem cremefarbenen Einband, ohne symbolische Darstellung des Datenträgers und im Umfang von 24 Seiten, ausgestellt. Die Seite 2 wird nach dem Bedrucken mit einer Plastikfolie gesichert.
+(2) Eintragungen nach Abs. 1 können auch auf einer Vignette aufgebracht in das Dokument eingebracht werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12065439","since":"1996-01-01"} -->
@@ -35,55 +35,78 @@ language_status: "official"
 Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedrucken der Seite 2 (Personaldaten und maschinenlesbare Zone) mit dieser verschweißt wird. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Seite 2.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027987","since":"2002-01-09","amended_by":"BGBl. II Nr. 6/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40116007","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
-§5. Personalausweise werden als Karte auf Kunststoffbasis nach Wahl des Antragstellers mit oder ohne Datenträger (§3 Abs.4 Passgesetz1992) nach den Mustern der Anlage F ausgestellt. Für die Herstellung des Dokumentes sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen sind.
+§ 5. (1) Personalausweise werden als Karte auf Kunststoffbasis nach Wahl des Antragstellers mit oder ohne Datenträger (§ 3 Abs. 4 Passgesetz 1992) nach den Mustern der Anlage F ausgestellt. Für die Herstellung des Dokumentes sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen sind.
+(2) Auf der Rückseite des Personalausweises dürfen über der maschinenlesbaren Zone in einem Feld im Hochformat mit einer Breite von 4 mm und einer Höhe von 3 cm Angaben zum Hersteller und die Chargennummer aufgebracht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40079170","since":"2006-06-16","amended_by":"BGBl. II Nr. 222/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40116008","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
-§6. (1) Reisepässe für Minderjährige bis zur Vollendung des zwölften Lebensjahres können ohne elektronischen Datenträger ausgestellt werden.
-(2) Soweit Reisepässe über keinen elektronischen Datenträger verfügen, entfällt die symbolische Darstellung des Datenträgers auf der Vorderseite des Einbandes.
-(3) Soweit die technischen Voraussetzungen dazu vorliegen, ist auf der Personalisierungsseite ein zusätzliches Schattenbild mittels Laserperforation einzubringen.
+§ 6. Soweit die technischen Voraussetzungen dazu vorliegen, ist auf der Personalisierungsseite ein zusätzliches Schattenbild mittels Laserperforation einzubringen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40079171","since":"2006-06-16","amended_by":"BGBl. II Nr. 222/2006"} -->
+<!-- {"label":"§ 6a","id":"NOR40116009","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
 **Amtliche Vermerke**
-§6a. Auf den Seiten „Amtliche Vermerke“ können auf Antrag des Passinhabers insbesondere eingetragen werden:
+§ 6a. (1) Die Eintragung von personenbezogenen Daten in Reisepässen und Personalausweisen richtet sich nach den technischen Gegebenheiten, wobei der Möglichkeit der gesicherten Identitätsfeststellung der Vorrang einzuräumen ist.
+(2) Auf den Seiten „Amtliche Vermerke“ können in gültigen Reisepässen auf Antrag des Passinhabers insbesondere eingetragen werden:
 - 1. Namen, die wegen ihrer Länge nicht zur Gänze auf der Seite 2 des Reisedokuments eingetragen werden können;
-- 2. nachträglich erlangte akademische Grade;
-- 3. medizinische Implantate;
-- 4. die Erklärung von in Namen verwendeten Ligaturen;
-- 5. andere für die Verwendung des Reisedokuments wesentliche Informationen.
+- 2. akademische Grade, die wegen der Länge des Namens nicht oder nicht zur Gänze auf der Seite 2 des Reisedokuments eingetragen werden können;
+- 3. nachträglich erlangte akademische Grade;
+- 4. medizinische Implantate;
+- 5. die Erklärung von in Namen verwendeten Ligaturen;
+- 6. andere für die Verwendung des Reisedokuments wesentliche Informationen.
 Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument eingebracht werden.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40079172","since":"2006-06-14","amended_by":"BGBl. II Nr. 222/2006"} -->
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40116011","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
-§7. (1) Diese Verordnung tritt mit 1.Jänner 1996 in Kraft.
-(2) Die §§1, 2, 6, 6a und die Anlage A in der Fassung der Verordnung BGBl.II Nr.222/2006 treten gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz geändert wird, BGBl.I Nr.44/2006, in Kraft; die Anlagen D und E in der Fassung der Verordnung BGBl.II Nr.222/2006 treten mit 28.August 2006 in Kraft.
+§ 6b. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40116012","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+
+§ 6c. (1) Bis zum Verbrauch der bestehenden Vorräte, längstens jedoch bis 31. Dezember 2010, dürfen Personalausweise nach dem Muster der Anlage F entsprechend dem Muster der Anlage F in der Fassung der Verordnung BGBl. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, ausgestellt werden.
+(2) Bis zum Verbrauch der bestehenden Vorräte, längstens jedoch bis 31. Dezember 2011, dürfen Reisepässe nach dem Muster der Anlagen A, D und E entsprechend den Mustern der Anlagen A, D und E in der Fassung der Verordnung BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, ausgestellt werden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40116010","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+
+§ 7. (1) Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
+(2) Die §§ 1, 2, 6, 6a und die Anlage A in der Fassung der Verordnung BGBl. II Nr. 222/2006 treten gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz geändert wird, BGBl. I Nr. 44/2006, in Kraft; die Anlagen D und E in der Fassung der Verordnung BGBl. II Nr. 222/2006 treten mit 28. August 2006 in Kraft.
+(3) Die §§ 2 Abs. 1, 5, 6, 6a, 6b, 6c sowie die Anlagen A, D, E und F in der Fassung der Verordnung BGBl. II Nr. 45/2009 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40079173","since":"2006-06-16","amended_by":"BGBl. II Nr. 222/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40116036","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
 **Anlage A**
 (Anm.: Anlage A ist als PDF dokumentiert.)
+Die Novellierungsanweisung Z 8 der Novelle BGBl. II Nr. 45/2010 konnte nicht eingearbeitet werden und lautet:
+8. Die Anlagen A, D und E werden insoweit geändert, dass die Überschrift „Hinweise für den Passinhaber“ durch „Hinweise für den Passinhaber oder die Passinhaberin“ ersetzt wird und dem bestehenden Text folgender Satz angefügt wird:
+„Jeder Unionsbürger und jede Unionsbürgerin genießt im Hoheitsgebiet eines dritten Landes, in dem der Mitgliedstaat, dessen Staatsangehörigkeit er oder sie besitzt, nicht vertreten ist, den diplomatischen oder konsularischen Schutz eines jeden Mitgliedstaates der EU unter denselben Bedingungen wie Staatsangehörige dieses Staates.“
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40079174","since":"2006-08-28","amended_by":"BGBl. II Nr. 222/2006"} -->
+<!-- {"label":"Anl. 4","id":"NOR40116037","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
 **Anlage D**
 (Anm.: Anlage D ist als PDF dokumentiert.)
+Die Novellierungsanweisung Z 8 der Novelle BGBl. II Nr. 45/2010 konnte nicht eingearbeitet werden und lautet:
+8. Die Anlagen A, D und E werden insoweit geändert, dass die Überschrift „Hinweise für den Passinhaber“ durch „Hinweise für den Passinhaber oder die Passinhaberin“ ersetzt wird und dem bestehenden Text folgender Satz angefügt wird:
+„Jeder Unionsbürger und jede Unionsbürgerin genießt im Hoheitsgebiet eines dritten Landes, in dem der Mitgliedstaat, dessen Staatsangehörigkeit er oder sie besitzt, nicht vertreten ist, den diplomatischen oder konsularischen Schutz eines jeden Mitgliedstaates der EU unter denselben Bedingungen wie Staatsangehörige dieses Staates.“
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40079175","since":"2006-08-28","amended_by":"BGBl. II Nr. 222/2006"} -->
+<!-- {"label":"Anl. 5","id":"NOR40116038","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
 **Anlage E**
 (Anm.: Anlage E ist als PDF dokumentiert.)
+Die Novellierungsanweisungen in Z 7 und 8 der Novelle BGBl. II Nr. 45/2010 konnten nicht eingearbeitet werden und lauten:
+7. In der Anlage E wird auf Seite 2 des Einbandes das Wort „auswärtige“ durch die Wortfolge „europäische und internationale“ ersetzt.
+8. Die Anlagen A, D und E werden insoweit geändert, dass die Überschrift „Hinweise für den Passinhaber“ durch „Hinweise für den Passinhaber oder die Passinhaberin“ ersetzt wird und dem bestehenden Text folgender Satz angefügt wird:
+„Jeder Unionsbürger und jede Unionsbürgerin genießt im Hoheitsgebiet eines dritten Landes, in dem der Mitgliedstaat, dessen Staatsangehörigkeit er oder sie besitzt, nicht vertreten ist, den diplomatischen oder konsularischen Schutz eines jeden Mitgliedstaates der EU unter denselben Bedingungen wie Staatsangehörige dieses Staates.“
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40027989","since":"2002-01-09","amended_by":"BGBl. II Nr. 6/2002"} -->
+<!-- {"label":"Anl. 6","id":"NOR40116039","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
 
 **Anlage F**
-(Anm.: Anlage F ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40116039/image001.png
