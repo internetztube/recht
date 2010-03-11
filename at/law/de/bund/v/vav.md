@@ -23,16 +23,16 @@ language_status: "official"
 - 2. genehmigungspflichtige und nach Maßgabe des § 11 für bereits genehmigte gewerbliche Betriebsanlagen, in denen unter Verwendung organischer Lösungsmittel die im Anhang 1 zu dieser Verordnung genannten Tätigkeiten in einer VOC-Anlage (§ 2 Z 28) durchgeführt werden und dabei der jährliche Lösungsmittelverbrauch über 0,5 t sowie unter den im Anhang 2 zu dieser Verordnung genannten Schwellenwerten liegt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033621","since":"2002-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40116593","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung sind bzw. ist
 - 1. Abgase die aus einer Abluftleitung oder einer Abgasreinigungsanlage endgültig in die Luft freigesetzten Gase, die flüchtige organische Verbindungen oder sonstige Schadstoffe enthalten; die Volumenströme sind in m3/h unter Normbedingungen anzugeben;
 - 2. Abgasreinigungsanlage eine Einrichtung zur Entfernung von flüchtigen organischen Verbindungen oder anderen Schadstoffen aus den Abgasen;
 - 3. An- und Abfahren Vorgänge, mit denen der Betriebs- oder Bereitschaftszustand einer VOC-Anlage oder eines VOC Anlagenteils hergestellt oder beendet wird; regelmäßig wiederkehrende Phasen der in der VOC-Anlage durchgeführten Tätigkeiten gelten nicht als An- oder Abfahren;
-- 4. Beschichtungsstoff jede Zubereitung, die dazu verwendet wird, auf einer Oberfläche eine dekorative, schützende oder auf sonstige Art und Weise funktionale Wirkung zu erzielen, einschließlich aller organischen Lösungsmittel oder Zubereitungen, wenn diese Zubereitungen für ihre Gebrauchstauglichkeit organische Lösungsmittel enthalten müssen;
+- 4. Beschichtungsstoff jede Gemisch, die dazu verwendet wird, auf einer Oberfläche eine dekorative, schützende oder auf sonstige Art und Weise funktionale Wirkung zu erzielen, einschließlich aller organischen Lösungsmittel oder Gemische, wenn diese Gemische für ihre Gebrauchstauglichkeit organische Lösungsmittel enthalten müssen;
 - 5. diffuse Emissionen alle nicht in gefassten Abgasen einer VOC-Anlage enthaltenen Emissionen flüchtiger organischer Verbindungen in die Luft, den Boden oder das Wasser einschließlich der nicht erfassten Emissionen, die durch Fenster, Türen, Entlüftungsschächte und ähnliche Öffnungen sowie raumlufttechnische Anlagen in die Umwelt gelangen, und jene flüchtigen organischen Verbindungen, die in einem von der VOC-Anlage hergestellten Produkt enthalten sind, soweit im Anhang 2 zu dieser Verordnung nicht anderes festgelegt ist;
-- 6. Druckfarbe eine Zubereitung, die in einem Druckverfahren für das Bedrucken einer Oberfläche mit Text oder Bildern verwendet wird, einschließlich aller organischen Lösungsmittel oder Zubereitungen, wenn diese Zubereitungen für ihre Gebrauchstauglichkeit organische Lösungsmittel enthalten müssen;
+- 6. Druckfarbe eine Gemisch, die in einem Druckverfahren für das Bedrucken einer Oberfläche mit Text oder Bildern verwendet wird, einschließlich aller organischen Lösungsmittel oder Gemische, wenn diese Gemische für ihre Gebrauchstauglichkeit organische Lösungsmittel enthalten müssen;
 - 7. Emission jede Freisetzung von flüchtigen organischen Verbindungen aus einer VOC-Anlage in die Umwelt;
 - 8. Emissionsgrenzwert ein Wert für die im Verhältnis zu bestimmten spezifischen Parametern ausgedrückte Masse an Emissionen oder für die Konzentration, den Prozentsatz und bzw. oder die Höhe einer Emission, bezogen auf Normbedingungen, der in einem oder mehreren Zeiträumen nicht überschritten werden darf;
 - 9. flüchtige organische Verbindungen (VOC) organische Verbindungen, die bei 293,15 K einen Dampfdruck von 0,01 kPa oder mehr haben oder unter den jeweiligen Verwendungsbedingungen eine entsprechende Flüchtigkeit aufweisen; der Kreosotanteil, der bei 293,15 K diesen Dampfdruck übersteigt, gilt als flüchtige organische Verbindung;
@@ -41,9 +41,9 @@ language_status: "official"
 - 12. Grenzwert für diffuse Emissionen maximal zulässige Menge der diffusen Emissionen in Prozent der eingesetzten organischen Lösungsmittel;
 - 13. halogeniertes organisches Lösungsmittel ein organisches Lösungsmittel, das mindestens ein Brom-, Chlor-, Fluor- oder Jodatom je Molekül enthält;
 - 14. Klarlack ein durchsichtiger Beschichtungsstoff;
-- 15. Klebstoff jede Zubereitung, die dazu verwendet wird, Einzelteile eines Produkts zusammenzukleben einschließlich aller organischen Lösungsmittel oder Zubereitungen, die für ihre Gebrauchstauglichkeit organische Lösungsmittel enthalten müssen;
+- 15. Klebstoff jede Gemisch, die dazu verwendet wird, Einzelteile eines Produkts zusammenzukleben einschließlich aller organischen Lösungsmittel oder Gemische, die für ihre Gebrauchstauglichkeit organische Lösungsmittel enthalten müssen;
 - 16. Kleinanlage eine VOC-Anlage, die in den unteren Schwellenwertbereich der Ziffern 1.1, 1.3, 2, 3, 5, 7, 10, 13 oder 14 des Anhangs 2 zu dieser Verordnung fällt oder die im Fall einer anderen Tätigkeit nach Anhang 2 zu dieser Verordnung einen Lösungsmittelverbrauch von weniger als 10 t/Jahr hat;
-- 17. eingesetzte Lösungsmittel die Menge der organischen Lösungsmittel und ihre Menge in Zubereitungen, die bei der Durchführung einer Tätigkeit verwendet werden, einschließlich der in der Betriebsanlage zurückgewonnenen Lösungsmittel, die jedesmal zu berücksichtigen sind, wenn sie zur Durchführung der Tätigkeit verwendet werden;
+- 17. eingesetzte Lösungsmittel die Menge der organischen Lösungsmittel und ihre Menge in Gemische, die bei der Durchführung einer Tätigkeit verwendet werden, einschließlich der in der Betriebsanlage zurückgewonnenen Lösungsmittel, die jedesmal zu berücksichtigen sind, wenn sie zur Durchführung der Tätigkeit verwendet werden;
 - 18. Lösungsmittelverbrauch die Gesamtmenge an organischen Lösungsmitteln, die in einer VOC-Anlage je Kalenderjahr eingesetzt wird, abzüglich aller flüchtigen organischen Verbindungen, die zur Wiederverwendung zurückgewonnen werden;
 - 19. Massenstrom die auf die Zeiteinheit bezogene Masse der emittierten Stoffe;
 - 20. Nennkapazität die maximale Masse der in einer VOC-Anlage eingesetzten organischen Lösungsmittel, gemittelt über einen Tag, sofern die VOC-Anlage unter Bedingungen des Normalbetriebs entsprechend ihrer Auslegung (genehmigter Umfang) betrieben wird;
@@ -53,7 +53,7 @@ language_status: "official"
 - 24. organische Verbindung eine Verbindung, die mindestens Kohlenstoff und eines der Elemente Wasserstoff, Halogene, Sauerstoff, Schwefel, Phosphor, Silizium oder Stickstoff oder mehrere davon enthält, ausgenommen Kohlenstoffoxide sowie anorganische Karbonate;
 - 25. Reaktivlösungsmittel ein Lösungsmittel, das bei der Filmbildung durch chemische Reaktion (zB Polymerisation) Bestandteil des Bindemittels wird, dadurch seine Eigenschaft als Lösungsmittel verliert (zB Styrol bei ungesättigten Polyesterharzen) und daher nicht emissionswirksam ist;
 - 26. Sachkundige akkreditierte Stellen im Rahmen des fachlichen Umfangs ihrer Akkreditierung (§ 11 Abs. 2 des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, idF BGBl. Nr. 430/1996), Anstalten des Bundes oder eines Bundeslandes, Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse;
-- 27. Stoffe chemische Elemente und ihre Verbindungen, in natürlicher Form oder gewerblich hergestellt, unabhängig davon, ob sie fest, flüssig oder gasförmig vorliegen;
+- 27. Stoff chemisches Element und seine Verbindungen in natürlicher Form oder gewonnen durch ein gewerbliches Herstellungsverfahren, einschließlich der zur Wahrung seiner Stabilität notwendigen Zusatzstoffe und der durch das angewandte Verfahren bedingten Verunreinigungen, aber mit Ausnahme von Lösungsmitteln, die von dem Stoff ohne Beeinträchtigung seiner Stabilität und ohne Änderung seiner Zusammensetzung abgetrennt werden können;
 - 28. VOC-Anlage eine ortsfeste technische Einheit, in der eine oder mehrere im Anhang 1 zu dieser Verordnung genannte Tätigkeiten sowie andere unmittelbar damit verbundene Tätigkeiten durchgeführt werden, die mit der in der VOC-Anlage durchgeführten Tätigkeit in einem technischen Zusammenhang stehen und Auswirkungen auf die Emissionen haben können;
 - 29. wesentliche Änderung
   - a) eine Änderung der Nennkapazität (Z 20), die
@@ -61,28 +61,28 @@ language_status: "official"
     - bb) bei anderen als in aa) genannten VOC-Anlagen zu einer Erhöhung der Emissionen flüchtiger organischer Verbindungen um mehr als 10% führt oder
   - b) eine Änderung, die nach Ansicht der Behörde erhebliche negative Auswirkungen auf die menschliche Gesundheit oder auf die Umwelt haben kann;
 - 30. Wiederverwendung organischer Lösungsmittel die neuerliche Verwendung von organischen Lösungsmitteln, die aus einer VOC-Anlage für technische oder wirtschaftliche Zwecke innerhalb der Betriebsanlage zurückgewonnen worden sind; dazu zählt auch die Nutzung als Brennstoff;
-- 31. Zubereitungen Mischungen oder Lösungen aus zwei oder mehr Stoffen.
+- 31. Gemische Mischungen oder Lösungen aus zwei oder mehr Stoffen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40033622","since":"2002-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40116594","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **2. Abschnitt**
 **Bestimmungen für Betriebsanlagen gemäß § 1 Z 1**
 **Begrenzung der Emissionen**
-§ 3. (1) VOC-Anlagen in Betriebsanlagen gemäß § 1 Z 1 müssen, soweit die nachfolgenden Absätze nicht anderes bestimmen, beispielsweise durch Einsatz lösungsmittelarmer oder -freier Stoffe und Zubereitungen, entsprechende Luftführung oder Verfahrenstechniken die Anforderungen an die Emissionsbegrenzung nach Anhang 2 zu dieser Verordnung wie folgt erfüllen: Bei der Emission von flüchtigen organischen Verbindungen müssen jedenfalls der Emissionsgrenzwert für Abgase und, sofern im Anhang 2 zu dieser Verordnung enthalten, zusätzlich entweder der Grenzwert für diffuse Emissionen oder der Gesamtemissionsgrenzwert eingehalten werden.
+§ 3. (1) VOC-Anlagen in Betriebsanlagen gemäß § 1 Z 1 müssen, soweit die nachfolgenden Absätze nicht anderes bestimmen, beispielsweise durch Einsatz lösungsmittelarmer oder freier Stoffe und Gemische, entsprechende Luftführung oder Verfahrenstechniken die Anforderungen an die Emissionsbegrenzung nach Anhang 2 zu dieser Verordnung wie folgt erfüllen: Bei der Emission von flüchtigen organischen Verbindungen müssen jedenfalls der Emissionsgrenzwert für Abgase und, sofern im Anhang 2 zu dieser Verordnung enthalten, zusätzlich entweder der Grenzwert für diffuse Emissionen oder der Gesamtemissionsgrenzwert eingehalten werden.
 (2) Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, in denen zwei oder mehrere im Anhang 1 zu dieser Verordnung genannte Tätigkeiten durchgeführt werden, wobei jeweils die Schwellenwerte nach Anhang 2 zu dieser Verordnung überschritten werden, so kann die Behörde von Abs. 1 abweichende Grenzwerte festlegen, sofern die Gesamtemission (Massenstrom) aller Tätigkeiten jenen Wert nicht überschreitet, der sich aus der Summe der Massenströme für jede einzelne Tätigkeit bei Einhaltung der Grenzwerte gemäß Abs. 1 ergibt.
 (3) Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, in denen die gleichen im Anhang 1 zu dieser Verordnung genannten Tätigkeiten durchgeführt werden, so sind die Bestimmungen des Abs. 1 einzuhalten, wenn die Summe des jährlichen Lösungsmittelverbrauches dieser VOC-Anlagen den im Anhang 2 zu dieser Verordnung vorgesehenen Schwellenwert überschreitet.
 (4) Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, in denen verschiedene im Anhang 1 zu dieser Verordnung genannte Tätigkeiten durchgeführt und deren Abgase zusammengefasst werden, so sind die Bestimmungen des Abs. 1 mit der Maßgabe einzuhalten, dass unter Berücksichtigung des Abs. 2 die Anforderungen an die Emissionsbegrenzung für die Tätigkeit mit dem größten jährlichen Lösungsmittelverbrauch erfüllt werden.
-(5) An Stelle der Einhaltung der Anforderungen nach Abs. 1 kann die Behörde auf Antrag des Betriebsanlageninhabers einen Reduktionsplan gemäß Anhang 3 zu dieser Verordnung unter Festlegung eines Zeitpunktes für die Erfüllung der Anforderungen des Reduktionsplans mit Bescheid genehmigen, wenn damit eine Emissionsminderung in mindestens demselben Ausmaß wie bei der Einhaltung der Anforderungen nach Abs. 1 erreicht wird. Der Betriebsanlageninhaber hat zusammen mit dem Antrag den Reduktionsplan samt den für die Beurteilung erforderlichen Unterlagen gemäß Anhang 3 zu dieser Verordnung der Behörde vorzulegen. Für Stoffe und Zubereitungen gemäß § 4 Abs. 2 und 3 ist ein Reduktionsplan unzulässig. Ein Antrag zur Änderung eines genehmigten Reduktionsplans ist bei einer Erhöhung des jährlichen Lösungsmittelverbrauches nur dann erforderlich, wenn dadurch der Prozentsatz der Emissionsreduktion verringert wird.
+(5) An Stelle der Einhaltung der Anforderungen nach Abs. 1 kann die Behörde auf Antrag des Betriebsanlageninhabers einen Reduktionsplan gemäß Anhang 3 zu dieser Verordnung unter Festlegung eines Zeitpunktes für die Erfüllung der Anforderungen des Reduktionsplans mit Bescheid genehmigen, wenn damit eine Emissionsminderung in mindestens demselben Ausmaß wie bei der Einhaltung der Anforderungen nach Abs. 1 erreicht wird. Der Betriebsanlageninhaber hat zusammen mit dem Antrag den Reduktionsplan samt den für die Beurteilung erforderlichen Unterlagen gemäß Anhang 3 zu dieser Verordnung der Behörde vorzulegen. Für Stoffe und Gemische gemäß § 4 Abs. 2 und 3 ist ein Reduktionsplan unzulässig. Ein Antrag zur Änderung eines genehmigten Reduktionsplans ist bei einer Erhöhung des jährlichen Lösungsmittelverbrauches nur dann erforderlich, wenn dadurch der Prozentsatz der Emissionsreduktion verringert wird.
 (6) Ist für eine einzelne VOC-Anlage die Einhaltung des Grenzwertes für diffuse Emissionen gemäß Anhang 2 zu dieser Verordnung aus technischen oder wirtschaftlichen Gründen nicht möglich, so kann die Behörde auf Antrag des Betriebsanlageninhabers mit Bescheid eine Ausnahme von der Einhaltung dieses Grenzwertes zulassen, wenn der Schutz der im § 74 Abs. 2 GewO 1994 umschriebenen Interessen gewährleistet ist, keine zusätzlichen Belastungen für die Umwelt zu erwarten sind und die VOC-Anlage dem Stand der Technik entspricht.
 (7) Tätigkeiten, bei denen ein Betrieb unter gefassten Bedingungen nicht möglich ist, können auf Antrag des Betriebsanlageninhabers von der Einhaltung der Anforderungen nach Abs. 1 mit Bescheid ausgenommen werden, wenn diese Möglichkeit im Anhang 2 zu dieser Verordnung vorgesehen ist und der Betriebsanlageninhaber der Behörde nachweist, dass dann diese Tätigkeiten nach dem Stand der Technik mit den geringst möglichen Emissionen durchgeführt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40033623","since":"2002-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40116595","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 § 4. (1) Betriebsanlagen gemäß § 1 Z 1 müssen, soweit § 3 in Verbindung mit Anhang 2 zu dieser Verordnung nicht anderes bestimmt, die Anforderungen der Abs. 2 bis 5 erfüllen.
-(2) Der Betriebsanlageninhaber hat Stoffe und Zubereitungen, die auf Grund ihres Gehalts an flüchtigen organischen Verbindungen nach der Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, als krebserzeugend, erbgutverändernd oder fortpflanzungsgefährdend eingestuft und denen die R-Sätze R 45, R 46, R 49, R 60 oder R 61 zugeordnet oder die mit diesen Sätzen zu kennzeichnen sind, ehestmöglich durch weniger schädliche Stoffe oder Zubereitungen unter Berücksichtigung der Gebrauchstauglichkeit, der Verwendung am Arbeitsplatz und der Verhältnismäßigkeit zwischen Aufwand und Nutzen zu ersetzen. Im Abgas einer VOC-Anlage dürfen die Emissionen an flüchtigen organischen Verbindungen gemäß dem ersten Satz, auch beim Vorhandensein mehrerer dieser Verbindungen, insgesamt einen Massenstrom von 10 g/h oder eine Massenkonzentration von 2 mg/m3 nicht überschreiten. Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, so sind diese Anforderungen für jede Tätigkeit einzeln einzuhalten.
-(3) Die im Abgas einer VOC-Anlage enthaltenen Emissionen an flüchtigen halogenierten organischen Verbindungen, denen nach der Chemikalienverordnung 1999 der R-Satz R 40 zugeordnet ist, dürfen, auch beim Vorhandensein mehrerer dieser Verbindungen, insgesamt einen Massenstrom von 100 g/h oder eine Massenkonzentration von 20 mg/m3 nicht überschreiten. Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, so sind diese Anforderungen für jede Tätigkeit einzeln einzuhalten.
+(2) Der Betriebsanlageninhaber hat Stoffe und Gemische, die auf Grund ihres Gehalts an flüchtigen organischen Verbindungen nach der Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, bzw. der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31. 12. 2008, S. 1, als krebserzeugend, erbgutverändernd oder fortpflanzungsgefährdend eingestuft und denen die R-Sätze R 45, R 46, R 49, R 60 oder R 61 oder die Gefahrenhinweise H340, H350, H350i, H360D oder H360F zugeordnet oder die mit diesen Sätzen zu kennzeichnen sind, ehestmöglich durch weniger schädliche Stoffe oder Zubereitungen unter Berücksichtigung der Gebrauchstauglichkeit, der Verwendung am Arbeitsplatz und der Verhältnismäßigkeit zwischen Aufwand und Nutzen zu ersetzen. Im Abgas einer VOC-Anlage dürfen die Emissionen an flüchtigen organischen Verbindungen gemäß dem ersten Satz, auch beim Vorhandensein mehrerer dieser Verbindungen, insgesamt einen Massenstrom von 10 g/h oder eine Massenkonzentration von 2 mg/m3 nicht überschreiten. Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, so sind diese Anforderungen für jede Tätigkeit einzeln einzuhalten.
+(3) Die im Abgas einer VOC-Anlage enthaltenen Emissionen an flüchtigen halogenierten organischen Verbindungen, denen nach der Chemikalienverordnung 1999 der R-Satz R 40 oder R 68, geltend ab dem 1. Juni 2010, zugeordnet ist, dürfen, auch beim Vorhandensein mehrerer dieser Verbindungen, insgesamt einen Massenstrom von 100 g/h oder eine Massenkonzentration von 20 mg/m3 nicht überschreiten. Befinden sich in einer Betriebsanlage gemäß § 1 Z 1 mehrere VOC-Anlagen, so sind diese Anforderungen für jede Tätigkeit einzeln einzuhalten.
 (4) Der Betriebsanlageninhaber hat alle geeigneten Maßnahmen zu treffen, um die Emissionen während des An- und Abfahrens der VOC-Anlage so gering wie möglich zu halten.
 (5) Beim Umfüllen von organischen Lösungsmitteln müssen besondere technische Maßnahmen zur Emissionsminderung getroffen werden, wie zB Einsatz des Gaspendelverfahrens oder Absaugung und Zuführung der Abgase zu einer Abgasreinigungsanlage, wenn jährlich 100 t oder mehr organische Lösungsmittel umgefüllt oder Behälter mit einem Inhalt von mindestens 5 000 l befüllt werden; für den Fortgang der Arbeit erforderliche Umfüllvorgänge sind davon ausgenommen, wenn die dabei freigesetzten Dämpfe organischer Lösungsmittel erfasst und abgeleitet werden.
 
@@ -113,12 +113,12 @@ auf Grundlage einer Lösungsmittelbilanz gemäß Abs. 5 von einem Sachkundigen f
 § 6. Die Abgase von VOC-Anlagen müssen so ins Freie abgeleitet werden, dass ein Abtransport mit der freien Luftströmung nach dem Stand der Technik (zB Anhang A der ÖNORM M 9486 „Emissionsmessungen von flüchtigen organischen Verbindungen, insbesondere von Lösemitteln Allgemeine Anforderungen“, vom 1. August 1998, erhältlich beim Österreichischen Normungsinstitut, Heinestraße 38, Postfach 130, A-1021 Wien) gewährleistet ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062293","since":"2005-02-19","amended_by":"BGBl. II Nr. 42/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40116596","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **Berichterstattung an die Europäische Kommission**
 § 7. (1) Der Inhaber einer Betriebsanlage gemäß § 1 Z 1 hat der Behörde die für die Berichterstattung an die Europäische Kommission benötigten Informationen (Anhang 6 zu dieser Verordnung) erstmals für den Zeitraum 2002 bis 2004 bis spätestens Ende Februar 2005 und sodann alle drei Jahre zu übermitteln; dies gilt nicht für VOC-Anlagen, in denen Tätigkeiten gemäß Anhang 1 Z 3 lit. a zu dieser Verordnung durchgeführt werden.
-(2) Die Behörde hat die Meldungen der Betriebsanlageninhaber zu sammeln, auf ihre Vollständigkeit und Plausibilität zu prüfen und spätestens jeweils drei Monate nach Ablauf der im Abs. 1 genannten Frist dem Landeshauptmann gemäß Anhang 7 (Anm.: Anhang nicht darstellbar) zu dieser Verordnung zu übermitteln.
-(3) Der Landeshauptmann hat die Meldungen der Behörde zu sammeln und spätestens jeweils fünf Monate nach Ablauf der im Abs. 1 genannten Frist dem Bundesminister für Wirtschaft und Arbeit gemäß Anhang 8 (Anm.: Anhang nicht darstellbar) zu dieser Verordnung zu übermitteln.
+(2) Die Behörde hat die Meldungen der Betriebsanlageninhaber zu sammeln, auf ihre Vollständigkeit und Plausibilität zu prüfen und spätestens jeweils drei Monate nach Ablauf der im Abs. 1 genannten Frist dem Landeshauptmann gemäß Anhang 7 zu dieser Verordnung zu übermitteln.
+(3) Der Landeshauptmann hat die Meldungen der Behörde zu sammeln und spätestens jeweils fünf Monate nach Ablauf der im Abs. 1 genannten Frist dem Bundesminister für Wirtschaft, Familie und Jugend gemäß Anhang 8 zu dieser Verordnung zu übermitteln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40033627","since":"2002-09-01"} -->
@@ -135,18 +135,18 @@ auf Grundlage einer Lösungsmittelbilanz gemäß Abs. 5 von einem Sachkundigen f
 Das Verdünnen des Abgases durch Luft zur Einhaltung des Emissionsgrenzwertes für organische Lösungsmittel ist zulässig. Die Behörde kann im begründeten Einzelfall auf Antrag oder von Amts wegen auch einen Grenzwert von 150 mg C/m3 für die Emission von organischen Verbindungen im Abgas bescheidmäßig festlegen, wenn der Schutz der im § 74 Abs. 2 GewO 1994 umschriebenen Interessen gewährleistet ist, und es durch die Erhöhung des Emissionsgrenzwertes zu keiner Erhöhung des Massenstromes kommt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40033628","since":"2002-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40116597","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **Messungen und Überwachung**
 § 9. (1) Der Inhaber einer Betriebsanlage gemäß § 1 Z 2 hat die Einhaltung der Emissionsgrenzwerte nach § 8
 - 1. erstmals anlässlich der Aufnahme des Betriebes oder bis zum Ablauf der im § 11 genannten jeweiligen Frist durch Messungen gemäß Anhang 5 zu dieser Verordnung und sodann
 - 2. wiederkehrend alle fünf Jahre die Funktionstüchtigkeit der VOC-Anlage
 von einem Sachkundigen nachweislich prüfen zu lassen. Bei Betriebsanlagen gemäß § 1 Z 2, in denen der jährliche Lösungsmittelverbrauch 2 t nicht überschreitet, ist anstelle dieser Messungen auch eine Berechnung der Emissionskonzentration gemäß Anhang 5 zu dieser Verordnung zulässig.
-(2) Der Inhaber einer Betriebsanlage gemäß § 1 Z 2 hat einmal jährlich eine Lösungsmittelbilanz zu erstellen oder erstellen zu lassen. Aus dieser hat mit einer Genauigkeit von mindestens plus/minus 20% hervorzugehen, welche Menge an organischen Lösungsmitteln als solche oder als Bestandteil von Zubereitungen eingekauft wurde, auf Lager liegt, in den Produktionsprozess Eingang gefunden hat, als Abfall behandelt worden ist und welche Menge an organischen Lösungsmitteln emittiert wurde. Ergibt die Lösungsmittelbilanz eine Überschreitung des für die VOC-Anlage im Anhang 2 zu dieser Verordnung genannten Schwellenwertes für den jährlichen Lösungsmittelverbrauch, so ist die Behörde davon unverzüglich in Kenntnis zu setzen.
+(2) Der Inhaber einer Betriebsanlage gemäß § 1 Z 2 hat einmal jährlich eine Lösungsmittelbilanz zu erstellen oder erstellen zu lassen. Aus dieser hat mit einer Genauigkeit von mindestens plus/minus 20% hervorzugehen, welche Menge an organischen Lösungsmitteln als solche oder als Bestandteil von Gemische eingekauft wurde, auf Lager liegt, in den Produktionsprozess Eingang gefunden hat, als Abfall behandelt worden ist und welche Menge an organischen Lösungsmitteln emittiert wurde. Ergibt die Lösungsmittelbilanz eine Überschreitung des für die VOC-Anlage im Anhang 2 zu dieser Verordnung genannten Schwellenwertes für den jährlichen Lösungsmittelverbrauch, so ist die Behörde davon unverzüglich in Kenntnis zu setzen.
 (3) Der Bericht über die Messungen gemäß Abs. 1 Z 1 ist oder die Berechnungen gemäß Abs. 1 letzter Satz sind auf die Dauer des Bestandes der VOC-Anlage, der Bericht über die Prüfung gemäß Abs. 1 Z 2 und die Lösungsmittelbilanz gemäß Abs. 2 sind mindestens fünf Jahre in der Betriebsanlage derart aufzubewahren, dass sie den behördlichen Organen jederzeit zur Einsicht vorgewiesen werden können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40033629","since":"2002-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40116598","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **4. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -156,6 +156,7 @@ von einem Sachkundigen nachweislich prüfen zu lassen. Bei Betriebsanlagen gemä
 (3) Auf Altanlagen gemäß Abs. 1 und 2, an denen eine wesentliche Änderung im Sinne des § 2 Z 29 vorgenommen wird oder die auf Grund einer wesentlichen Änderung im Sinne § 2 Z 29 erstmals unter den Geltungsbereich des zweiten Abschnitts dieser Verordnung fallen, sind die §§ 3 und 4 ab dem Zeitpunkt der wesentlichen Änderung anzuwenden.
 (4) Im Falle der Inanspruchnahme eines Reduktionsplans gemäß § 3 Abs. 5 hat der Betriebsanlageninhaber bei der Behörde einen Antrag gemäß § 3 Abs. 5 so rechtzeitig zu stellen, dass die im Anhang 3 zu dieser Verordnung vorgesehene Fristen eingehalten werden. Bei Altanlagen gemäß Abs. 2 gelten ab Genehmigung des Reduktionsplans anstelle der Emissionsgrenzwerte der Lackieranlagen-Verordnung die Anforderungen des Reduktionsplans.
 (5) Altanlagen gemäß Abs. 1, die mit einer Abgasreinigungsanlage ausgestattet sind sowie einen Emissionsgrenzwert für Abgase von 50 mg C/m3 bei Nachverbrennung oder 150 mg C/m3 bei sonstigen Reinigungsverfahren einhalten, müssen unbeschadet der Verpflichtung nach § 81c Abs. 1 GewO 1994 den Bestimmungen der §§ 3 und 4 bis spätestens 31. Oktober 2008 entsprechen, sofern die Gesamtemissionen der VOC-Anlage die Werte nicht überschreiten, die bei Einhaltung der Grenzwerte gemäß Anhang 2 zu dieser Verordnung erreicht worden wären.
+(6) Im Zeitpunkt des Inkrafttretens der Verordnung BGBl. II Nr. 77/2010 bereits genehmigte vereinfachte Reduktionspläne gemäß Anhang 3 Punkt III Z 4 für Anlagen zur Fahrzeugreparaturlackierung gelten weiter, sofern seit dem 1. Jänner 2007 nur mehr Produkte verwendet werden, die der Lösungsmittelverordnung 2005 – LMV 2005, BGBl. II Nr. 398/2005, entsprechen und keinen höheren als in Anhang B lit. B LMV 2005 genannten VOC-Gehalt aufweisen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40033630","since":"2002-09-01"} -->
@@ -184,11 +185,12 @@ von einem Sachkundigen nachweislich prüfen zu lassen. Bei Betriebsanlagen gemä
 § 14. Die in dieser Verordnung verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40062294","since":"2005-02-19","amended_by":"BGBl. II Nr. 42/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40116599","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **Umsetzung von Rechtsakten der Europäischen Gemeinschaft**
 § 15. (1) Durch diese Verordnung wird die Richtlinie 1999/13/EG des Rates vom 11. März 1999 über die Begrenzung von Emissionen flüchtiger organischer Verbindungen, die bei bestimmten Tätigkeiten und in bestimmten Anlagen bei der Verwendung organischer Lösungsmittel entstehen, ABl. Nr. L85 vom 29. 3. 1999, S 1, umgesetzt.
 (2) Durch diese Verordnung wird Artikel 13 der Richtlinie 2004/42/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über die Begrenzung der Emissionen flüchtiger organischer Verbindungen aufgrund der Verwendung organischer Lösemittel in bestimmten Farben und Lacken und in Produkten der Fahrzeugreparaturlackierung sowie zur Änderung der Richtlinie 1999/13/EG, ABl. Nr. L 143 vom 30.4.2004 S. 87, umgesetzt.
+(3) Durch diese Verordnung wird Artikel 3 Z 1 und Z 2 lit. a und c i und ii der Richtlinie 2008/112/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2008 zur Änderung der Richtlinien 76/768/EWG, 88/378/EWG und 1999/13/EG des Rates sowie der Richtlinien 2000/53/EG, 2002/96/EG und 2004/42/EG des Europäischen Parlaments und des Rates zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 345 vom 23. 12. 2008, S. 68, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40033635","since":"2002-09-01"} -->
@@ -269,247 +271,146 @@ Eine Tätigkeit zum Beschichten von Bussen der Klassen M2 und M3 gemäß der Ric
 Jede Tätigkeit zum Beschichten von Schienenfahrzeugen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40062295","since":"2005-02-19","amended_by":"BGBl. II Nr. 42/2005"} -->
+<!-- {"label":"Anl. 2","id":"NOR40116600","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **Anhang 2**
 **(§ 1, § 2 Z 5 und 16, § 3 Abs. 1 bis 3, 6 und 7, § 4 Abs. 1, § 5 Abs. 1 und 6, § 9 Abs. 2, § 10 Abs. 5)**
 **I. Emissionsbegrenzung für flüchtige organische Verbindungen**
 A. Schwellenwerte und Emissionsgrenzwerte
-(Anm.: Tabelle (Querformat) nicht darstellbar.)
-**B. Serienbeschichtung von Kraftfahrzeugen, Fahrerhäusern,**
-Nutzfahrzeugen, Bussen oder Schienenfahrzeugen
-Die Grenzwerte für Gesamtemissionen sind in Gramm emittierter Lösungsmittel, bezogen auf die Fläche in m2 eines Produkts, und in Kilogramm emittierter Lösungsmittel, bezogen auf die Karosserie, angegeben.
-Sie beziehen sich auf alle Phasen eines Verfahrens, die in derselben VOC-Anlage durchgeführt werden. Dies umfasst die Elektrophorese oder ein anderes Beschichtungsverfahren einschließlich der Transport-, Motorwachs- und Unterbodenkonservierung, die abschließende Wachs und Polierschicht sowie Lösungsmittel für die Reinigung der Geräte, einschließlich Spritzkabinen und sonstige ortsfeste Ausrüstung, sowohl während als auch außerhalb der Fertigungszeiten. Der Grenzwert für Gesamtemissionen ist als Gesamtmasse der organischen Verbindungen je m2 der Gesamtoberfläche des beschichteten Produkts und als Gesamtmasse der organischen Verbindungen je Karosserie angegeben und bezieht sich auf den Jahresdurchschnitt.
-(Anm.: Tabelle (Querformat) nicht darstellbar.)
-II. Begrenzung der Emissionen von Staub
+| Ziffer | Tätigkeit (Schwellenwert für den Lösungsmittelverbrauch in Tonnen/Jahr) | Schwellenwert (Schwellenwert für den Lösungs-mittelverbrauch in Tonnen/Jahr) | Emissions-grenzwerte für Abgase 1) (mg C/m³) bei x/y: Nachverbr./ Sonstiges | Grenzwerte für diffuse Emissionen (in % der eingesetzten Lösungsmittel) | Gesamtemissionsgrenzwert | Anmerkungen |
+| Neuanlagen 2) | Altanlagen gemäß § 10 | Neuanlagen 2) | Altanlagen gemäß § 10 | 1) Bezogen auf den jeweils gemessenen O2-Gehalt. 2) Im Zeitpunkt des In-Kraft-Tretens dieser Verordnung nicht genehmigte Betriebsanlagen. |
+| 1.1 | Heatset-Rollenoffset ( 5) | 5–25 25 | 30/75 20 | 30 1) 30 1) | 1) Der Lösungsmittelrückstand im Endprodukt gilt nicht als Teil der diffusen Emissionen. |
+| 1.2 | Illustrationstiefdruck ( 5) | 5 | 30/75 | 10 5, geltend ab dem 1. Jänner 2012 | 15 7, geltend ab dem 1. Jänner 2012 |
+| 1.3 | Sonstige Rotationstiefdruckver-fahren, Flexodruck, Rotationssiebdruck, Laminierung oder Klarlackauftrag, Rotationssiebdruck auf Textilien/Pappe ( 5) | 5–10 10 | 30/75 (90) 1) (100) 2) 30/75 (90) 1) (100) 2) | 25 20 | 1) Gilt für VOC-Anlagen mit biologischer Abgasreinigung. 2) Gilt für VOC-Anlagen, in denen nur Ethanol und/oder Propanol verwendet wird. |
+| 2 | Oberflächenreinigung (ausgenommen mit halogenierten Lösungsmitteln) ( 2) | 2–5 5 | 30/75 1) 30/75 1) | 20 1) 15 1) | 1) VOC-Anlagen, bei denen gegenüber der Behörde nachgewiesen wurde, dass der durchschnittliche Gehalt aller verwendeten Reinigungsmittel an organischen Lösungsmitteln 20 Gew.-% nicht übersteigt, sind von der Anwendung dieser Werte ausgenommen. |
+| 3 | Fahrzeugserien- ( 15) und Fahrzeugreparatur-lackierung ( 0,5) | 0,5–5 5 | 50 1) 30/50 1) | 25 25 | 1) Die Einhaltung der Grenzwerte ist anhand von 15-minütigen Durchschnittsmessungen nachzuweisen |
+| 4 | Bandblechbeschichtung ( 5) | 5–25 25 | 30/75 30/50 (100) 1) | 5 5 | 10 10 | 1) Gilt für VOC-Anlagen mit Rückgewinnung und Wiederverwendung. |
+| 5 | Sonstige Beschichtung einschließlich Metall-, Kunststoff-, Textil- 1), Gewebe-, Folien- und Papierbeschichtung ( 5) | 5–10 10 | 30/75 2) 30/75 2) | 25 2) 20 2) | 1) Rotations-siebdruck auf Textilien fällt unter Tätigkeit 1.3. 2) Beschichtungstätigkeiten, die nicht unter gefassten Bedingungen vorgenommen werden können (zB bei großen sperrigen Gütern, im Schiffbau, bei der Flugzeuglackierung), dürfen gemäß § 3 Abs. 7 von diesen Werten ausgenommen werden. |
+| 6 | Wickeldrahtbeschichtung ( 5) | 5 | 30/75 | 10 g/kg 1) 5 g/kg 2) | 1) Gilt für VOC-Anlagen mit einem mittleren Drahtdurchmesser bis 0,1 mm. 2) Gilt für VOC-Anlagen mit einem mittleren Drahtdurchmesser über 0,1 mm. |
+| 7 | Holzbeschichtung ( 5) | 5–25 25 | 30/75 1) 30/75 1) | 25 20 | 1) Der Emissionsgrenzwert gilt für die Beschichtungs- und Trocknungsverfahren unter gefassten Bedingungen. |
+| 8 | Chemisch-Reinigung (ausgenommen mit halogenierten Lösungsmitteln) | 20 g/kg 1) | 1) Angegeben als Masse des emittierten Lösungsmittels je kg des gereinigten und getrockneten Produkts. |
+| 9 | Holzimprägnierung ( 5) | 5 | 30/100 1) | 40 | 11 kg/m³ | 1) Gilt nicht für die Imprägnierung mit Kreosot. |
+| 10 | Lederbeschichtung ( 5) | 5–25 25 | 30/75 30/75 | 85 g/m² (150 g/m²) 1) 75 g/m² (150 g/m²) 1) | Die Gesamtemissions-grenzwerte sind in Gramm emittierter Lösungsmittel je m² des Endprodukts angegeben. 1) Gilt für Lederbeschichtung in der Möbelherstellung und bei besonderen Lederwaren, die als kleinere Konsumgüter verwendet werden, wie Taschen, Gürtel, Brieftaschen usw. |
+| 11 | Schuhherstellung ( 5) | 5 | 25 g je Paar | Die Gesamtemissions-grenzwerte sind in Gramm emittierter Lösungsmittel je vollständiges Schuhpaar angegeben. |
+| 12 | Holz- und Kunststoff-laminierung ( 5) | 5 | 30/75 | 5 g/m² |
+| 13 | Klebebeschichtung ( 5) | 5–15 15 | 30/50 (100) 1) 30/50 (100) 1) | 25 20 | 1) Gilt für VOC-Anlagen mit Rückgewinnung und Wiederverwendung. |
+| 14 | Herstellung von Beschichtungsstoffen, Klarlacken, Druckfarben und Klebstoffen ( 10) | 10–1000 1000 | 30/100 30/100 | 3 1 | 3% der eingesetzten Lösungsmittel 1% der eingesetzten Lösungsmittel | Der Grenzwert für diffuse Emissionen bezieht sich nicht auf Lösungsmittel, die als Teil des Beschichtungsstoffs in einem geschlossenen Behälter zum Verkauf bestimmt sind |
+| 15 | Kautschukumwandlung ( 5) | 5 | 20 (100) 1) | 25 2) | 25% der eingesetzten Lösungsmittel | 1) Gilt für VOC-Anlagen mit Rückgewinnung und Wiederverwendung. 2) Der Grenzwert für diffuse Emissionen bezieht sich nicht auf Lösungs-mittel, die als Teil von Erzeugnissen oder Zubereitun-gen in einem geschlossenen Behälter zum Verkauf bestimmt sind. |
+| 16 | Extraktion von Pflanzen-öl und tierischem Fett sowie Raffination von Pflanzenöl ( 10) | 10 | 30/75 | Tierisches Fett: 1,5 kg/t Rizinus: 3,0 kg/t Rapssamen: 1,0 kg/t Sonnenblumensamen: 1,0 kg/t Sojabohnen (normal ge-mahlen): 0,8 kg/t Sojabohnen (weiße Flocken): 1,2 kg/t Sonstige Samen und sonstiges pflanzliches Ma-terial: höchstens 3,0 kg/t 1) 1,5 kg/t 2) 4 kg/t 3) | 1) Die Gesamtemissions-grenzwerte von VOC-Anlagen, die einzelne Chargen von Samen und sonstiges pflanzliches Material verarbeiten, sind einzelfallbezogen von der Behörde nach dem Stand der Technik festzulegen. 2) Gilt für alle Verfahren zur Fraktionierung mit Ausnahme der Entschlei-mung (Reinigung von Ölen). 3) Gilt für Entschleimung |
+| 17 | Herstellung von Arzneimitteln ( 10) | 10 | 20 (100) 1) | 5 2) | 15 2) | 5% der eingesetzten Lösungs-mittel | 15% der einge-setzten Lösungs-mittel | 1) Gilt für VOC-Anlagen mit Rückgewinnung und Wiederverwendung. 2) Der Grenzwert für diffuse Emissionen bezieht sich nicht auf Lösungs-mittel, die als Teil von Erzeugnissen oder Zubereitungen in einem geschlossenem Behälter zum Verkauf bestimmt sind. |
+**B. Serienbeschichtung von Kraftfahrzeugen, Fahrerhäusern, Nutzfahrzeugen, Bussen oder Schienenfahrzeugen**
+Die Grenzwerte für Gesamtemissionen sind in Gramm emittierter Lösungsmittel, bezogen auf die Fläche in m2 eines Produkts, angegeben.
+Sie beziehen sich auf alle Phasen eines Verfahrens, die in derselben VOC-Anlage durchgeführt werden. Dies umfasst die Elektrophorese oder ein anderes Beschichtungsverfahren einschließlich der Transport-, Motorwachs- und Unterbodenkonservierung, die abschließende Wachs- und Polierschicht sowie Lösungsmittel für die Reinigung der Geräte, einschließlich Spritzkabinen und sonstige ortsfeste Ausrüstung, sowohl während als auch außerhalb der Fertigungszeiten. Der Grenzwert für Gesamtemissionen ist als Gesamtmasse der organischen Verbindungen je m2 der Gesamtoberfläche des beschichteten Produkts angegeben und bezieht sich auf den Jahresdurchschnitt.
+| Ziffer | Tätigkeit (Schwellenwert für den Lösungsmittelverbrauch in Tonnen/Jahr) | Schwellenwert (Schwellenwert für den Lösungsmittel-verbrauch in Tonnen/Jahr) | Emissionsgrenzwerte für Abgase (mg C/m³) bei x/y: Nachverbr./ Sonstiges | Grenzwerte für diffuse Emissionen (in % der eingesetzten Lösungsmittel) | Gesamtemissionsgrenzwert |
+| 18.1 | Beschichtung von Neufahrzeugen ( 15) | 15 | 30/75 | 35 g/m² |
+| 18.2 | Beschichtung von neuen Fahrerhäusern ( 15) | 15 | 30/75 | 45 g/m² |
+| 18.3 | Beschichtung von neuen Nutzfahrzeugen ( 15) | 15 | 30/75 | 70 g/m² |
+| 18.4 | Beschichtung von neuen Bussen ( 15) | 15 | 30/75 | 150 g/m² |
+| 18.5 | Beschichtung von Schienenfahrzeugen ( 15) | 15 | 30/75 | 110 g/m² |
+**II. Begrenzung der Emissionen von Staub**
 Die Emission von Staub darf bei VOC-Anlagen der Z 3 bis 7 und 18 gemäß Anhang 2 zu dieser Verordnung in Abgasen 3 mg/m3 sowie bei bereits genehmigten Betriebsanlagen (§§ 10 und 11) 5 mg/m3 nicht übersteigen. Die Messwerte sind in Form von Halbstundenmittelwerten auf den jeweils gemessenen O2-Gehalt zu beziehen.
-III. Begrenzung der Emissionen von sonstigen Schadstoffen
+**III. Begrenzung der Emissionen von sonstigen Schadstoffen**
 Bei der Verwendung von thermischen Abgasreinigungsanlagen darf im gereinigten Abgas die Konzentration von
-- 1. CO ………………………………. 100 mg/m3 und
-- 2. NOx (angegeben als N02) ...……... 100 mg/m3, bei stickstoffhältigen Lösungsmitteln 150 mg/m3
-nicht übersteigen. Die Messwerte sind in Form von Halbstundenmittelwerten auf den jeweils gemessenen O tief 2-Gehalt zu beziehen.
-Tabelle (Querformat) nicht darstellbar, es wird auf die gedruckte Form des BGBl. bzw. auf das PDF-Format im RIS verwiesen:
-BGBl. II Nr. 301/2002
-BGBl. II Nr. 42/2005
+- 1. CO …………………………………….………..…..100 mg/m3 und
+- 2. NOx (angegeben als N02) ………….……100 mg/m3, bei stickstoffhältigen Lösungsmitteln 150 mg/m3 sowie bei stickstoffhältigen Lösungsmitteln bei der Wickeldrahtbeschichtung (Anhang 1 Z 6) 350 mg/m3 nicht übersteigen. Die Messwerte sind in Form von Halbstundenmittelwerten auf den jeweils gemessenen O2-Gehalt zu beziehen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40033637","since":"2002-09-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40116601","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
 **Anhang 3**
-(§ 3 Abs. 5, § 10 Abs. 4)
+**(§ 3 Abs. 5, § 10 Abs. 4)**
 **Reduktionsplan für VOC-Anlagen in Betriebsanlagen gemäß § 1 Z 1**
-I. Grundsätze und allgemeine Anforderungen
+**I. Grundsätze und allgemeine Anforderungen**
 Bei Anwendung eines Reduktionsplans ist eine Emissionsminderung mindestens in gleicher Höhe zu erzielen, wie dies bei Anwendung der Emissionsgrenzwerte nach Anhang 2 zu dieser Verordnung der Fall wäre.
 Der Plan hat den folgenden Punkten Rechnung zu tragen:
 - 1. Der Bezugspunkt für die Emissionsreduzierungen sollte soweit wie möglich den Emissionen entsprechen, die ohne Reduzierungsmaßnahmen freigesetzt würden.
 - 2. Andere als unter Punkt II genannte Reduktionspläne müssen den in Punkt II genannten Zeitvorgaben für die maximal zulässigen Gesamtemissionen entsprechen.
 - 3. Sind lösungsmittelarme oder lösungsmittelfreie Ersatzstoffe noch in Entwicklung und ist ein Ende der Entwicklung absehbar, hat die Behörde dem Betriebsanlageninhaber eine angemessene Fristverlängerung zur Umsetzung seines Reduktionsplans einzuräumen.
-II. Reduktionsplan für spezielle VOC-Anlagen
+**II. Reduktionsplan für spezielle VOC-Anlagen**
 Der folgende Reduktionsplan ist insbesondere auf VOC-Anlagen anzuwenden, bei denen die Verwendung von Beschichtungsstoffen mit einem konstanten Gehalt an Feststoffen angenommen werden kann.
-- 1. Der Betriebsanlageninhaber legt der Behörde einen Reduktionsplan vor, der vorsieht, den durchschnittlichen Gehalt an flüchtigen organischen Verbindungen der Einsatzstoffe, insbesondere der Beschichtungsstoffe und Reinigungsmittel, zu verringern und bzw. oder den Feststoffnutzungsgrad zu erhöhen, um die Gesamtemissionen an flüchtigen organischen Verbindungen aus der VOC-Anlage auf einen bestimmten Prozentsatz der jährlichen Bezugsemission, die sogenannte Zielemission, ab den nachstehenden Zeitpunkten zu reduzieren:
-____________________________________________________________________
-Zeitpunkt für die Einhaltung der maximal
-zulässigen Gesamtemission Maximal zulässige
-____________________________________________ Gesamtemission pro Jahr
-Neuanlagen *1) Altanlagen gemäß
-§ 10
-____________________________________________________________________
-ab dem ab dem 1. 11. 2005 Zielemission × 1,5
-In-Kraft-Treten (1. 11. 2003) *2)
-dieser Verordnung
-____________________________________________________________________
-ab dem 1. 11. 2004 ab dem 1. 11. 2007 Zielemission
-(1. 11. 2005) *2)
-____________________________________________________________________
-- 2. Die jährliche Bezugsemission berechnet sich wie folgt:
-Jährliche Bezugsemission = kg Feststoff/a × Multiplikationsfaktor
+1. Der Betriebsanlageninhaber legt der Behörde einen Reduktionsplan vor, der vorsieht, den durchschnittlichen Gehalt an flüchtigen organischen Verbindungen der Einsatzstoffe, insbesondere der Beschichtungsstoffe und Reinigungsmittel, zu verringern und bzw. oder den Feststoffnutzungsgrad zu erhöhen, um die Gesamtemissionen an flüchtigen organischen Verbindungen aus der VOC-Anlage auf einen bestimmten Prozentsatz der jährlichen Bezugsemission, die sogenannte Zielemission, ab den nachstehenden Zeitpunkten zu reduzieren:
+| Zeitpunkt für die Einhaltung der maximal zulässigen Gesamtemission | Maximal zulässige Gesamtemission pro Jahr |
+| Neuanlagen 1) | Altanlagen gemäß § 10 |
+| ab dem In-Kraft-Treten dieser Verordnung | ab dem 1. 11. 2005 (1. 11. 2003) 2) | Zielemission x 1,5 |
+| ab dem 1. 11. 2004 | ab dem 1. 11. 2007 (1. 11. 2005) 2) | Zielemission |
+1) Im Zeitpunkt des In-Kraft-Tretens dieser Verordnung nicht genehmigte Betriebsanlagen.
+2) Der Klammerausdruck gilt für Altanlagen gemäß § 10 Abs. 2 erster Satz, die mit keiner Abgasreinigungsanlage ausgestattet sind oder in denen keine lösungsmittelarmen Beschichtungsstoffe (im Sinne des § 2 Z 2.1 der Lackieranlagen-Verordnung) verwendet werden.
+2. Die jährliche Bezugsemission berechnet sich wie folgt:
+| Jährliche Bezugsemission = kg Feststoff/a x Multiplikationsfaktor |
 Es ist die Gesamtmasse der Feststoffe in der jährlich eingesetzten Menge an Beschichtungsstoff und bzw. oder Druckfarbe, Klarlack oder Klebstoff zu bestimmen. Als Feststoffe gelten alle Stoffe in Beschichtungsstoffen, Druckfarben, Klarlacken und Klebstoffen, die sich verfestigen, sobald das Wasser oder die flüchtigen organischen Verbindungen verdunstet sind (wie zB Bindemittel, Pigmente, Füllstoffe in Lacken, Farben, Klebstoffen).
 Durch Multiplikation der bestimmten Gesamtmasse an Feststoffen mit dem entsprechenden Multiplikationsfaktor der nachstehenden Tabelle ist die jährliche Bezugsemission zu berechnen:
-____________________________________________________________________
-Ziffer nach Multiplika-
-Anh. 1 Tätigkeit tionsfaktor Prozentsatz
-____________________________________________________________________
-1.1 Heatset - Rollenoffset 1 (30+5) %
-____________________________________________________________________
-1.2 Illustrationstiefdruck 4 (10+5) %
-Altanlagen
-gemäß § 10:
-(15+5) %
-____________________________________________________________________
-1.3.1 Rotationstiefdruck 4
-_____________________________________________________
-1.3.2 Flexodruck 4
-_____________________________________________________
-1.3.3 Rotationssiebdruck 1,5 5-10 t/a:
-_____________________________________________________ (25+5) %
-1.3.4 Laminierung im Zuge 4 10 t/a:
-einer Drucktätigkeit (20+5) %
-_____________________________________________________
-1.3.5 Klarlackauftrag im Zuge 4
-einer Drucktätigkeit
-____________________________________________________________________
-3 Fahrzeugreparatur- 2,5 (25+15) %
-lackierung
-____________________________________________________________________
-4 Bandblechbeschichtung 2,5 (5+5) %
-Altanlagen
-gemäß § 10:
-(10+5) %
-____________________________________________________________________
-5.1 Beschichtungen von 1,5 5-10 t/a:
-sonstigen Metall- oder (25+15) %
-Kunststoffoberflächen 10 t/a:
-(20+5) %
-____________________________________________________________________
-5.2 Beschichtung von 4 5-10 t/a:
-Textilien, Geweben, (25+15) %
-Folien oder Papier 10 t/a:
-(20+5) %
-____________________________________________________________________
-7 Holzbeschichtung 3 *3) 5-25 t/a:
-(25+15) %
-25 t/a:
-(20+5) %
-____________________________________________________________________
-9 Holzimprägnierung 1,5 (40+5) %
-____________________________________________________________________
-13 Klebebeschichtung 3 5-15 t/a:
-(25+5) %
-15 t/a:
-(20+5) %
-____________________________________________________________________
-18.1- Serienbeschichtung von 2,5 (20+5) %
-18.4 Fahrzeugen
-____________________________________________________________________
-18.5 Beschichtung von 1,5 (20+5) %
-Schienenfahrzeugen
-____________________________________________________________________
-5, 13 Beschichtungen, die mit 2,33 wie Z 5.1, 5.2
-Lebensmitteln in oder 13
-Berührung kommen, und
-Beschichtungen für die
-Luft- und Raumfahrt
-____________________________________________________________________
-- 3. Die Zielemission berechnet sich wie folgt:
-Die gemäß Z 2 ermittelte jährliche Bezugsemission wird multipliziert mit einem Prozentsatz in Höhe
-  - a) des Grenzwertes für diffuse Emissionen +15, für VOC-Anlagen, die gemäß Anhang 2 zu dieser Verordnung unter Z 3 und den unteren Schwellenbereich der Z 5 und 7 fallen, und
-  - b) des Grenzwertes für diffuse Emissionen + 5, für alle sonstigen VOC-Anlagen.
-- 4. Die Anforderungen des Reduktionsplans sind erfüllt, wenn die
-nach dem Verfahren zur Erstellung der Lösungsmittelbilanz gemäß Anhang 4 zu dieser Verordnung bestimmte tatsächliche Gesamtemission an flüchtigen organischen Verbindungen die Zielemission nicht überschreitet.
-III. Vereinfachte Reduktionspläne
-- 1. Die unter Punkt II genannte Zielemission des Reduktionsplans
-gilt für VOC-Anlagen mit Tätigkeiten der Z 1.3 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit in diesen VOC-Anlagen ausschließlich Druckfarben, Klarlacke, Klebstoffe und Hilfsstoffe mit einem Lösungsmittelgehalt von weniger als 10% eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
-- 2. Die unter Punkt II genannte Zielemission des Reduktionsplans
-gilt für Kleinanlagen (§ 2 Z 16) mit Tätigkeiten der Z 3 oder 5.1 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit in diesen VOC-Anlagen ausschließlich Beschichtungsstoffe mit einem VOC-Wert (Anhang 5, lit. D) von höchstens 250 g/l sowie Reinigungsmittel mit einem Massegehalt an flüchtigen organischen Verbindungen von weniger als 20% eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
-- 3. Die unter Punkt II genannte Zielemission des Reduktionsplans
-gilt für Kleinanlagen (§ 2 Z 16) mit Tätigkeiten der Z 7 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit
-  - a) zur Beschichtung von ebenen und planen Oberflächen ausschließlich Beschichtungsstoffe mit einem VOC-Wert von höchstens 250 g/l,
-  - b) zur Beschichtung sonstiger Oberflächen ausschließlich Beschichtungsstoffe mit einem VOC-Wert von höchstens 450 g/l und
-  - c) ausschließlich wässrige Beizen mit einem VOC-Wert von höchstens 300 g/l
+| Ziffer nach Anh. 1 | Tätigkeit | Multiplikations-faktor | Prozentsatz |
+| 1.1 | Heatset Rollenoffset | 1 | (30+5) % |
+| 1.2 | Illustrationstiefdruck | 4 | (10+5) % Altanlagen gemäß § 10: (15+5) % |
+| 1.3.1 | Rotationstiefdruck | 4 | 5-10 t/a: (25+5) % 10 t/a: (20+5) % |
+| 1.3.2 | Flexodruck | 4 |
+| 1.3.3 | Rotationssiebdruck | 1,5 |
+| 1.3.4 | Laminierung im Zuge einer Drucktätigkeit | 4 |
+| 1.3.5 | Klarlackauftrag im Zuge einer Drucktätigkeit | 4 |
+| 3 | Fahrzeugreparaturlackierung | 2,5 | (25+15) % |
+| 4 | Bandblechbeschichtung | 2,5 | (5+5) % Altanlagen gemäß § 10: (10+5) % |
+| 5.1 | Beschichtungen von sonstigen Metall- oder Kunststoffoberflächen | 1,5 | 5-10 t/a: (25+15) % 10 t/a: 20+5) % |
+| 5.2 | Beschichtung von Textilien, Geweben, Folien oder Papier | 4 | 5-10 t/a: (25+15) % 10 t/a: (20+5) % |
+| 7 | Holzbeschichtung | 3 1) | 5-25 t/a: (25+15) % 25 t/a: (20+5) % |
+| 9 | Holzimprägnierung | 1,5 | (40+5) % |
+| 13 | Klebebeschichtung | 3 | 5-15 t/a: (25+5) % 15 t/a: (20+5) % |
+| 18.1-18.4 | Serienbeschichtung von Fahrzeugen | 2,5 | (20+5) % |
+| 18.5 | Beschichtung von Schienenfahrzeugen | 1,5 | (20+5) % |
+| 5, 13 | Beschichtungen, die mit Lebensmitteln in Berührung kommen, und Beschichtungen für die Luft- und Raumfahrt | 2,33 | wie Z 5.1, 5.2 oder 13 |
+1) Für Applikationsverfahren mit einem Auftragswirkungsgrad 85% (zB Walzen) oder bei einem jährlichen Lösungsmittelverbrauch bis 15 t kann der Multiplikationsfaktor 4 zugrunde gelegt werden.
+3. Die Zielemission wird durch Multiplikation der gemäß Z 2 ermittelten jährlichen Bezugsemission mit dem in der Tabelle in Z 2 angegebenen Prozentsatz errechnet: Zielemission = jährliche Bezugsemission x Prozentsatz.
+4. Die Anforderungen des Reduktionsplans sind erfüllt, wenn die nach dem Verfahren zur Erstellung der Lösungsmittelbilanz gemäß Anhang 4 zu dieser Verordnung bestimmte tatsächliche Gesamtemission an flüchtigen organischen Verbindungen die Zielemission nicht überschreitet.
+**III. Vereinfachte Reduktionspläne**
+1. Die unter Punkt II genannte Zielemission des Reduktionsplans gilt für VOC-Anlagen mit Tätigkeiten der Z 1.3 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit in diesen VOC-Anlagen ausschließlich Druckfarben, Klarlacke, Klebstoffe und Hilfsstoffe mit einem Lösungsmittelgehalt von weniger als 10% eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
+2. Die unter Punkt II genannte Zielemission des Reduktionsplansgilt für Kleinanlagen (§ 2 Z 16) mit Tätigkeiten der Z 3 oder 5.1 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit in diesen VOC-Anlagen ausschließlich Beschichtungsstoffe mit einem VOC-Wert (Anhang 5, lit. D) von höchstens 250 g/l sowie Reinigungsmittel mit einem Massegehalt an flüchtigen organischen Verbindungen von weniger als 20% eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
+3. Die unter Punkt II genannte Zielemission des Reduktionsplans gilt für Kleinanlagen (§ 2 Z 16) mit Tätigkeiten der Z 7 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit
+- a) zur Beschichtung von ebenen und planen Oberflächen ausschließlich Beschichtungsstoffe mit einem VOC-Wert von höchstens 250 g/l,
+- b) zur Beschichtung sonstiger Oberflächen ausschließlich Beschichtungsstoffe mit einem VOC-Wert von höchstens 450 g/l und
+- c) ausschließlich wässrige Beizen mit einem VOC-Wert von höchstens 300 g/l
 eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
-- 4. Die unter Punkt II genannte Zielemission des Reduktionsplans
-gilt für VOC-Anlagen mit Tätigkeiten der Z 3 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit die im folgenden genannten Einsatzstoffe den zugeordneten VOC-Wert nicht überschreiten und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt:
-___________________________________________
-Einsatzstoff VOC-Wert
-[g/l]
-___________________________________________
-Werkzeugreiniger 850
-Vorreinigungsmittel 200
-Spachtel 250
-Waschprimer 780
-Haftgrundierung 540 *4)
-Grundierfüller 540 *4)
-Schleiffüller 540 *4)
-Nass-in-Nassfüller 540 *5)
-Einschicht-Uni-Decklack 420
-Basislack 420
-Klarlack 420
-Spezialprodukte 840 *6)
-___________________________________________
-Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
-- 5. Die unter Punkt II genannte Zielemission des Reduktionsplans
-gilt für VOC-Anlagen mit Tätigkeiten der Z 5.2.1 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit die Emissionsfaktoren
-  - a) für das Beschichten und das Bedrucken 0,8 g C/kg Textilien und
-  - b) aus Verschleppung und Restgehalt der Präparation 0,4 g C/kg Textilien
+4. Die unter Punkt II genannte Zielemission des Reduktionsplans gilt für VOC-Anlagen mit Tätigkeiten der Z 3 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit nur Produkte verwendet werden, die der LMV 2005 entsprechen und keinen höheren als in Anhang B lit. B LMV 2005 genannten VOC-Gehalt aufweisen, und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den VOC-Gehalt der verwendeten Produkte zu enthalten.
+5. Die unter Punkt II genannte Zielemission des Reduktionsplans gilt für VOC-Anlagen mit Tätigkeiten der Z 5.2.1 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit die Emissionsfaktoren
+- a) für das Beschichten und das Bedrucken 0,8 g C/kg Textilien und
+- b) aus Verschleppung und Restgehalt der Präparation 0,4 g C/kg Textilien
 nicht überschreiten und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
-- 6. Die unter Punkt II genannte Zielemission des Reduktionsplans
-gilt für Kleinanlagen (§ 2 Z 16) mit Tätigkeiten der Z 12 und 13 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit ausschließlich Klebstoffe und Primer mit einem Massegehalt an organischen Lösungsmitteln von weniger als 5% eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
-____________________________________________________________________
-*1) Im Zeitpunkt des In-Kraft-Tretens dieser Verordnung nicht genehmigte Betriebsanlagen.
-*2) Der Klammerausdruck gilt für Altanlagen gemäß § 10 Abs. 2 erster Satz, die mit keiner Abgasreinigungsanlage ausgestattet sind oder in denen keine lösungsmittelarmen Beschichtungsstoffe (im Sinne des § 2 Z 2.1 der Lackieranlagen-Verordnung) verwendet werden. *3) Für Applikationsverfahren mit einem Auftragswirkungsgrad 85% (zB Walzen) oder bei einem jährlichen Lösungsmittelverbrauch bis 15 t kann der Multiplikationsfaktor 4 zugrunde gelegt werden. *4) Ab 1. Jänner 2010 gelten: 250.
-*5) Ab 1. Jänner 2010 gelten : 420.
-*6) Der Anteil der Spezialprodukte an den gesamten Beschichtungsstoffen darf 10% nicht überschreiten.
+6. Die unter Punkt II genannte Zielemission des Reduktionsplans gilt für Kleinanlagen (§ 2 Z 16) mit Tätigkeiten der Z 12 und 13 gemäß Anhang 1 zu dieser Verordnung auch als eingehalten, soweit ausschließlich Klebstoffe und Primer mit einem Massegehalt an organischen Lösungsmitteln von weniger als 5% eingesetzt werden und der Betriebsanlageninhaber dies in seinem Antrag (§ 3 Abs. 5) erklärt. Der Antrag hat jedenfalls Angaben über den Lösungsmittelgehalt der eingesetzten Stoffe und Zubereitungen zu enthalten.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40033638","since":"2002-09-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40116602","since":"2010-03-11","amended_by":"BGBl. II Nr. 77/2010"} -->
 
-Anhang 4
-(§ 5 Abs. 5)
-Lösungsmittelbilanz
-1. Definitionen
-Die folgenden Definitionen dienen der Erstellung einer
-Lösungsmittelbilanz:
-1.1 I (Input): Einsatz organischer Lösungsmittel in einer
-VOC-Anlage
-I/1: Die Menge organischer Lösungsmittel oder ihre Menge in
-gekauften Zubereitungen, die in der Zeitspanne eingesetzt
-wird, die der Berechnung der Lösungsmittelbilanz zugrunde
-liegt.
-I/2: Die Menge organischer Lösungsmittel oder ihre Menge in
-zurückgewonnenen Zubereitungen, die in der VOC-Anlage als
-Lösungsmittel zur Wiederverwendung eingesetzt wird. Das
-zurückgewonnene Lösungsmittel wird jedes Mal dann erfasst,
-wenn es zur Ausführung der Tätigkeit verwendet wird.
-1.2 O (Output): Austrag organischer Lösungsmittel aus einer
-VOC-Anlage
-O /1: Emissionen im Abgas.
-O /2: Menge organischer Lösungsmittel im Abwasser,
-gegebenenfalls unter Berücksichtigung der
-Abwasseraufbereitung bei der Berechnung von O/5.
-O /3: Die Menge organischer Lösungsmittel, die als
-Verunreinigung oder Rückstand im Endprodukt verbleibt.
-O /4: Diffuse Emissionen organischer Lösungsmittel in die
-Luft. Hiezu gehört im Allgemeinen die Belüftung von
-Räumen, bei der die Luft durch Fenster, Türen,
-Lüftungsschächte oder ähnliche Öffnungen nach außen
-entweichen kann oder über raumlufttechnische Anlagen
-ohne Abgasreinigung nach außen befördert wird.
-O /5: Die Menge organischer Lösungsmittel und bzw. oder
-organischer Verbindungen, die auf Grund chemischer oder
-physikalischer Reaktionen, beispielsweise durch
-Verbrennung oder Aufbereitung von Abgasen oder Abwasser,
-vernichtet oder aufgefangen wird, sofern sie nicht unter
-O/6, O/7 oder O/8 fällt.
-O /6: Die Menge organischer Lösungsmittel, die in
-eingesammeltem Abfall enthalten ist und nicht zur
-Wiederverwendung zurückgewonnen wurde.
-O /7: Organische Lösungsmittel oder in Zubereitungen
-enthaltene organische Lösungsmittel, die als Produkt zum
-Verkauf bestimmt sind, beispielsweise Lacke, Farben oder
-Klebstoffe als Verkaufsprodukte der
-Herstellungsprozesse.
-O /8: Die Menge organischer Lösungsmittel, die zur
-Wiederverwendung zurückgewonnen wurde oder in für die
-Wiederverwendung zurückgewonnenen Zubereitungen
-enthalten ist, jedoch nicht als Einsatz gilt, sofern sie
-nicht unter O/7 fällt.
-O /9: Organische Lösungsmittel, die auf sonstigem Wege
-freigesetzt werden.
-- 2. Leitlinien für die Verwendung einer Lösungsmittelbilanz zum Nachweis der Erfüllung von Anforderungen
+**Anhang 4**
+**(§ 5 Abs. 5)**
+**Lösungsmittelbilanz**
+**1. Definitionen**
+Die folgenden Definitionen dienen der Erstellung einer Lösungsmittelbilanz:
+1.1 I (Input): Einsatz organischer Lösungsmittel in einer VOC-Anlage
+  - I/1: Die Menge organischer Lösungsmittel oder ihre Menge in gekauften Gemische, die in der Zeitspanne eingesetzt wird, die der Berechnung der Lösungsmittelbilanz zugrunde liegt.
+  - I/2: Die Menge organischer Lösungsmittel oder ihre Menge in zurückgewonnenen Gemische, die in der VOC-Anlage als Lösungsmittel zur Wiederverwendung eingesetzt wird. Das zurückgewonnene Lösungsmittel wird jedes Mal dann erfasst, wenn es zur Ausführung der Tätigkeit verwendet wird.
+1.2 O (Output): Austrag organischer Lösungsmittel aus einer VOC-Anlage
+    - O /1: Emissionen im Abgas.
+    - O /2: Menge organischer Lösungsmittel im Abwasser, gegebenenfalls unter Berücksichtigung der Abwasseraufbereitung bei der Berechnung von O/5.
+    - O /3: Die Menge organischer Lösungsmittel, die als Verunreinigung oder Rückstand im Endprodukt verbleibt.
+    - O /4: Diffuse Emissionen organischer Lösungsmittel in die Luft. Hiezu gehört im Allgemeinen die Belüftung von Räumen, bei der die Luft durch Fenster, Türen, Lüftungsschächte oder ähnliche Öffnungen nach außen entweichen kann oder über raumlufttechnische Anlagen ohne Abgasreinigung nach außen befördert wird.
+    - O /5: Die Menge organischer Lösungsmittel und bzw. oder organischer Verbindungen, die auf Grund chemischer oder physikalischer Reaktionen, beispielsweise durch Verbrennung oder Aufbereitung von Abgasen oder Abwasser, vernichtet oder aufgefangen wird, sofern sie nicht unter O/6, O/7 oder O/8 fällt.
+    - O /6: Die Menge organischer Lösungsmittel, die in eingesammeltem Abfall enthalten ist und nicht zur Wiederverwendung zurückgewonnen wurde.
+    - O /7: Organische Lösungsmittel oder in Gemische enthaltene organische Lösungsmittel, die als Produkt zum Verkauf bestimmt sind, beispielsweise Lacke, Farben oder Klebstoffe als Verkaufsprodukte der Herstellungsprozesse.
+    - O /8: Die Menge organischer Lösungsmittel, die zur Wiederverwendung zurückgewonnen wurde oder in für die Wiederverwendung zurückgewonnenen Gemische enthalten ist, jedoch nicht als Einsatz gilt, sofern sie nicht unter O/7 fällt.
+    - O /9: Organische Lösungsmittel, die auf sonstigem Wege freigesetzt werden.
+**2. Leitlinien für die Verwendung einer Lösungsmittelbilanz zum Nachweis der Erfüllung von Anforderungen**
 Die Art und Weise, wie die Lösungsmittelbilanz verwendet wird, hängt von der jeweiligen zu überprüfenden Anforderung ab. Neben den nachfolgenden Überprüfungen dient die Lösungsmittelbilanz ebenfalls zur Bestimmung des Lösungsmittelverbrauches, um feststellen zu können, unter welchen Abschnitt dieser Verordnung eine Betriebsanlage fällt und welche Anforderungen in Abhängigkeit vom Schwellenwert erfüllt werden müssen.
-2.1 Überprüfung der Erfüllung des Reduktionsplans gemäß Anhang 3 zu dieser Verordnung oder von Gesamtemissionsgrenzwerten gemäß Anhang 2 zu dieser Verordnung
-- a) Ermittlung des Lösungsmittelverbrauches
+- 2.1 Überprüfung der Erfüllung des Reduktionsplans gemäß Anhang 3 zu dieser Verordnung oder von Gesamtemissionsgrenzwerten gemäß Anhang 2 zu dieser Verordnung
+  - a) Ermittlung des Lösungsmittelverbrauches
 Der Lösungsmittelverbrauch (C) ist nach folgender Beziehung zu berechnen:
-C = I/1 - O/8
+C = I/1 O/8
 Parallel hiezu sind die Feststoffe, die in den im Zeitraum eines Jahres eingesetzten Beschichtungsstoffen verwendet wurden, zu bestimmen, um die jährliche Bezugsemission und die Zielemission berechnen zu können.
-- b) Ermittlung der Emissionen
+  - b) Ermittlung der Emissionen
 Um die Einhaltung eines Reduktionsplans oder eines Gesamtemissionsgrenzwertes für flüchtige organische Verbindungen zu überprüfen, ist die Lösungsmittelbilanz zur Ermittlung der Emissionen (E) zu erstellen. Die Emissionen lassen sich anhand der folgenden Beziehung berechnen:
 E = F + O/1
 F sind die gemäß Z 2.2 bestimmten diffusen Emissionen. Die ermittelte Emission ist dann durch die jeweiligen Produktparameter (zB bei der Schuhherstellung durch die Anzahl der im Jahr erzeugten Schuhpaare) zu dividieren und anschließend mit dem festgelegten Gesamtemissionsgrenzwert zu vergleichen.
-- c) Um die Einhaltung der im § 3 Abs. 2 festgelegten Anforderungen zu beurteilen, ist zur Bestimmung der Gesamtemissionen aller Tätigkeiten die Lösungsmittelbilanz zu erstellen. Das Ergebnis ist dann anschließend mit den Gesamtemissionen zu vergleichen, die entstanden wären, wenn die Anforderungen für jede einzelne Tätigkeit erfüllt worden wären.
-2.2 Bestimmung der diffusen Emissionen
+  - c) Um die Einhaltung der im § 3 Abs. 2 festgelegten Anforderungen zu beurteilen, ist zur Bestimmung der Gesamtemissionen aller Tätigkeiten die Lösungsmittelbilanz zu erstellen. Das Ergebnis ist dann anschließend mit den Gesamtemissionen zu vergleichen, die entstanden wären, wenn die Anforderungen für jede einzelne Tätigkeit erfüllt worden wären.
+- 2.2 Bestimmung der diffusen Emissionen
 Die diffusen Emissionen lassen sich im Hinblick auf einen Vergleich mit den Grenzwerten für diffuse Emissionen gemäß Anhang 2 zu dieser Verordnung nach der folgenden Beziehung berechnen:
-F = I/1 - O/1 - O/5 - O/6 - O/7 - O/8
+F = I/1 O/1 O/5 O/6 O/7 O/8
 oder
 F = O/2 + O/3 + O/4 + O/9
 Die Mengen der einzelnen Ein- oder Austräge dürfen durch Messungen bestimmt werden. Alternative gleichwertige Berechnungen dürfen durchgeführt werden.
