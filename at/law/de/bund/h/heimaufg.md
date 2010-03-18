@@ -187,10 +187,11 @@ language_status: "official"
 § 21. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40050336","since":"2005-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40116539","since":"2010-03-18","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **In-Kraft-Treten**
-§22. Dieses Bundesgesetz tritt mit 1.Juli 2005 in Kraft.
+§ 22. (1) Dieses Bundesgesetz tritt mit 1. Juli 2005 in Kraft.
+(2) Die §§ 4, 5, 7, 8, 9, 12, 13, 14, 15, 16, 17, 17a, 19 und 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 treten mit 1. Juli 2010 in Kraft. § 5 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 ist auf Freiheitsbeschränkungen anzuwenden, die nach dem 30. Juni 2010 vorgenommen werden; die Bestimmung ist nicht auf Freiheitsbeschränkungen anzuwenden, die bereits davor vorgenommen wurden und bereits beendet sind oder weiterhin andauern. Die §§ 17 Abs. 3 und 17a zweiter Fall in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 sind anzuwenden, wenn das Gericht den Beschluss, die Freiheitsbeschränkung für unzulässig zu erklären, nach dem 30. Juni 2010 fasst.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40050337","since":"2005-07-01"} -->
