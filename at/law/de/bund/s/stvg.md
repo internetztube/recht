@@ -1760,7 +1760,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde aber dieser zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40114299","since":"2009-12-31","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 181","id":"NOR40116526","since":"2010-03-18","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1783,6 +1783,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (17) Die Bestimmungen der §§ 152 Abs. 2 und 179a Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten mit 1. Juni 2009 in Kraft.
 (18) Die Bestimmungen der §§ 3 Abs. 3, 10 Abs. 1a, 12 Abs. 2, 13 Abs. 2, 15c, 16, 22 Abs. 3, 24 Abs. 3, 25 Abs. 1, 32a Abs. 1 und 4, 37 Abs. 2, 39, 41 Abs. 1 und 3, 43, 54 Abs. 2, 99 Abs. 5 und 6, 101 Abs. 3, 103 Abs. 2, 107 Abs. 4, 108 Abs. 4, 110, 116 Abs. 4, 116a, 121 Abs. 4 und 5, 132 Abs. 1, 133a, 134 Abs. 3 und 6, 162 Abs. 1 und 3 sowie 166 in der Fassung des Bundesgesetzes, BGBl. I Nr. 52/2009 treten mit 18. Juni 2009 in Kraft.
 (19) Die §§ 3 Abs. 1 und 3, 3a Abs. 1 und 2, 12 Abs. 2, 13a, 15c, 17 Abs. 2, 41 Abs. 1, 90 Abs. 1 und 2, 91, 99 Abs. 5, 102a, 103 Abs. 3, 116 Abs. 3, 126 Abs. 5, 132 Abs. 2, 133a Abs. 5 und 6, 134 Abs. 4, 145 Abs. 2, 149 Abs. 5, 152a Abs. 2, 153, 166, 180 Abs. 2 und 180a Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 142/2009 treten mit 1. Jänner 2010 in Kraft, § 42 Abs. 4 letzter Satz mit 1. Jänner 2017.
+(20) § 167a Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 tritt mit 1. Juli 2010 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
