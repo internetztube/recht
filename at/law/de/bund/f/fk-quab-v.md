@@ -13,12 +13,12 @@ language_status: "official"
 # Finanzkonglomeratsquartalsberichts-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40087298","since":"2007-05-03"} -->
+<!-- {"label":"§ 1","id":"NOR40116892","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
 **1. Abschnitt**
 **Meldepflichten**
 **Meldepflicht, Übermittlung**
-§1. (1) Das zusätzlich beaufsichtigte Unternehmen gemäß §5 FKG hat binnen vier Wochen nach Ablauf eines jeden Kalendervierteljahres der FMA Quartalsberichte zur Einhaltung der Bestimmungen der §§9 und 10 FKG hinsichtlich Kreditrisikokonzentrationen und gruppeninterner Transaktionen entsprechend der Anlage zu übermitteln. Diese Quartalsberichte sind auch der Oesterreichischen Nationalbank zu übermitteln.
+§1. (1) Das zusätzlich beaufsichtigte Unternehmen gemäß §5 FKG hat spätestens bis zum fünfzehnten Kalendertag des zweiten Folgemonats nach Ablauf eines jeden Kalendervierteljahres der FMA Quartalsberichte zur Einhaltung der Bestimmungen der §§9 und 10 FKG hinsichtlich Kreditrisikokonzentrationen und gruppeninterner Transaktionen entsprechend der Anlage zu übermitteln. Diese Quartalsberichte sind auch der Oesterreichischen Nationalbank zu übermitteln.
 (2) Wenn in der Anlage nicht anders angegeben, sind Beträge in TausendEuro und Prozentsätze auf die zweite Kommastelle genau anzugeben.
 (3) Fremdwährungspositionen sind unter Zugrundelegung des Euro-Referenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag inEuro umzurechnen. Ist für eine Währung kein Euro-Referenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 (4) Die Meldungen der Quartalsberichte sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Dies gilt gleichfalls für eine Leermeldung und das Übersichtsblatt.
@@ -109,7 +109,7 @@ Geschäfte, die Eigenmittel betreffend, wenn diese gemäß den jeweiligen Branch
 §10. Meldungen gemäß dieser Verordnung sind erstmalig per Stichtag 30.Juni 2007 zu erstatten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40087308","since":"2007-05-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR40116893","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
 **Anlage**
 (Anm.: Anlage ist als PDF dokumentiert)
