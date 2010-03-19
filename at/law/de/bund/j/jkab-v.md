@@ -37,6 +37,11 @@ language_status: "official"
 
 § 5. Übergeordnete Kreditinstitute, die einen Konzernabschluss gemäß § 59a BWG erstellen, haben die Daten des geprüften Konzernabschlusses gemäß § 44 Abs. 1 BWG und die sonstigen Vermögens- und Erfolgsdaten entsprechend Anlage B2 zu gliedern.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40116898","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+
+§ 5a. Bei Kreditinstitutsgruppen, deren übergeordnetes Institut eine Finanz-Holdinggesellschaft oder eine Mutterfinanz-Holdinggesellschaft oder eine EWR-Mutterfinanz-Holdinggesellschaft mit Sitz in einem anderen Mitgliedstaat gemäß § 30 Abs. 2 BWG ist, hat das übergeordnete Kreditinstitut die Meldung gemäß § 4 oder § 5 sowohl unter Einbeziehung als auch unter Ausklammerung dieser Finanz-Holdinggesellschaft oder Mutterfinanz-Holdinggesellschaft oder EWR-Mutterfinanz-Holdinggesellschaft mit Sitz in einem anderen Mitgliedstaat (mehrfache Konsolidierung) vorzunehmen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40085426","since":"2007-01-01"} -->
 
@@ -51,40 +56,20 @@ language_status: "official"
 (2) Fremdwährungspositionen sind unter Zugrundelegung des EuroReferenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein EuroReferenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40085428","since":"2007-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40116897","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
-§8. Diese Verordnung tritt mit 1.Jänner 2007 in Kraft und ist auf Meldungen zu einem nach dem 31.Dezember 2007 endenden Geschäftsjahr anzuwenden.
+§ 8. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
+(2) Die Anlagen in der Fassung der Verordnung BGBl. II Nr. 88/2010 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zu einem nach dem 31. Dezember 2009 endenden Geschäftsjahr anzuwenden.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40085429","since":"2007-01-01"} -->
+## Anl. 1/1
+<!-- {"label":"Anl. 1/1","id":"NOR40116899","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
 **Anlage A1**
 **Jahresabschluss unkonsolidiert**
-**Kreditinstitute gemäß §1 BWG**
-(ausgenommen Mitarbeitervorsorgekassen)
-(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-BGBl. II Nr. 470/2006
-**Anlage A2**
-**Jahresabschluss unkonsolidiert**
-**Zweigstellen von Kreditinstituten**
-**(§9 Abs.1 BWG)**
-gemäß §2 JKAB-V
-(Anm.: Anlage nicht darstellbar)
-**Anlage A3**
-**Jahresabschluss unkonsolidiert**
-**Mitarbeitervorsorgekassen**
-gemäß §3 JKAB-V
-(Anm.: Anlage nicht darstellbar)
-**Anlage B1**
-**Konzernabschluss**
-**(§59 BWG)**
-gemäß §4 JKAB-V
-(Anm.: Anlage nicht darstellbar)
-**Anlage B2**
-**Konzernabschluss**
-**(§59a BWG)**
-gemäß §5 JKAB-V
-(Anm.: Anlage nicht darstellbar)
+**Kreditinstitute gemäß § 1 BWG**
+**(ausgenommen Betriebliche Vorsorgekassen)**
+**gemäß § 1 JKAB-V**
+(Anm.: Anlage A1 ist als PDF dokumentiert)
 
 ## Anl. 1/2
 <!-- {"label":"Anl. 1/2","id":"NOR40129057","since":"2007-01-01"} -->
@@ -95,3 +80,30 @@ gemäß §5 JKAB-V
 **(ausgenommen Mitarbeitervorsorgekassen)**
 **gemäß § 2 JKABV**
 (Anm.: Anlage A2 ist als PDF dokumentiert.)
+
+## Anl. 1/3
+<!-- {"label":"Anl. 1/3","id":"NOR40117073","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+
+**Anlage A3**
+**Jahresabschluss unkonsolidiert**
+**Betriebliche Vorsorgekassen**
+**gemäß § 3 JKAB-V**
+(Anm.: Anlage A3 ist als PDF dokumentiert)
+
+## Anl. 2/1
+<!-- {"label":"Anl. 2/1","id":"NOR40117074","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+
+**Anlage B1**
+**Konzernabschluss**
+**(§ 59 BWG)**
+**gemäß § 4 JKAB-V**
+(Anm.: Anlage B1 ist als PDF dokumentiert)
+
+## Anl. 2/2
+<!-- {"label":"Anl. 2/2","id":"NOR40116900","since":"2010-03-19"} -->
+
+**Anlage B2**
+**Konzernabschluss**
+**(§ 59a BWG)**
+**gemäß § 5 JKAB-V**
+(Anm.: Anlage B2 ist als PDF dokumentiert)
