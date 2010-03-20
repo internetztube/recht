@@ -68,16 +68,16 @@ language_status: "official"
 (4) Von der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer sind diese Daten über die Statistik Österreich als Dienstleister den zuständigen Anforderungsbehörden im Sinne des § 31 des Militärbefugnisgesetzes, BGBl. I Nr. 86/2000, auf deren Verlangen zu übermitteln, sofern diese Daten eine wesentliche Voraussetzung für eine Anforderung von Leistungen bilden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40087849","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"§ 7a","id":"NOR40116914","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
 
 **Antragstellung**
-§ 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines oder des Auszuges aus dem Gewerberegister als ausreichend anerkannt wird. Leasing- oder Kammerbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, sowie Meldenachweise, die von der Meldebehörde direkt übermittelt werden, gelten ebenfalls als Originaldokumente.
+§ 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines, des Auszuges aus dem Gewerberegister oder des Datenauszuges aus der Genehmigungsdatenbank als ausreichend anerkannt wird. Leasing-, Kammer- oder Versicherungsbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, gelten ebenfalls als Originaldokumente.
 (2) Folgendes ist bei der Antragstellung zu beachten:
 - 1. Nachweis der Identität: Sofern der Antragsteller bzw. eine bevollmächtigte Person der den Zulassungsfall bearbeitenden Person nicht persönlich namentlich bekannt ist, haben der Antragsteller bzw. eine bevollmächtigte Person ihre Identität mittels eines amtlichen Lichtbildausweises nachzuweisen.
 - 2. Vollmacht: Sollte der Antragsteller nicht persönlich erscheinen, hat der Bevollmächtigte eine auf seinen Namen lautende schriftliche Vollmacht vorzulegen. Eine Vollmacht ist nicht erforderlich bei der Abmeldung des Fahrzeuges bei Besitzwechsel, sowie bei der Bestellung von Kennzeichentafeln. Berufsmäßige Parteienvertreter können jedoch unter Berufung auf die ihnen erteilte Vollmacht tätig werden.
 Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Vollmacht zum Akt zu nehmen. Eine Vollmacht muss zumindest den Namen und die Unterschrift des Vollmachtgebers enthalten.
 - 3. Besitznachweis: Als Antragslegitimation gemäß § 37 Abs. 2 KFG 1967 und § 46 KFG 1967 gilt alternativ:
-  - a) Eintrag des Eigentümers im Typenschein bei Neufahrzeug,
+  - a) Eintragung des Eigentümers im Typenschein oder im Datenauszug aus der Genehmigungsdatenbank bei einem Neufahrzeug,
   - b) persönliche Erklärung des Vorbesitzers bei der Zulassungsstelle, worüber ein schriftlicher Vermerk aufzunehmen ist,
   - c) Rechnung, sofern der Name des Käufers daraus hervorgeht,
   - d) Kaufvertrag, sofern der Name des Käufers daraus hervorgeht,
@@ -97,22 +97,22 @@ Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Voll
   - c) Bestätigung durch ÖAMTC oder ARBÖ,
   - d) Vermittlungsstampiglie eines KFZ-Händlers.
 - 5. Nachweis der örtlichen Zuständigkeit bei:
-5.1 Natürlichen Personen
+  - 5.1 Natürlichen Personen
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
-  - a) gültiger Meldezettel mit Hauptwohnsitz
-  - b) sonstige Bestätigung einer Meldebehörde zum Nachweis des Hauptwohnsitzes
-  - c) Abfrage beim Zentralen Melderegister; die Kosten dieser Anfrage können an den Antragsteller weiterverrechnet werden.
-5.2. Personen mit Legitimationskarten des Bundesministeriums für auswärtige Angelegenheiten, die nicht österreichische Staatsbürger sind
+    - a) gültiger Meldezettel mit Hauptwohnsitz
+    - b) sonstige Bestätigung einer Meldebehörde zum Nachweis des Hauptwohnsitzes
+    - c) Abfrage beim Zentralen Melderegister; die Kosten dieser Anfrage können an den Antragsteller weiterverrechnet werden.
+  - 5.2. Personen mit Legitimationskarten des Bundesministeriums für auswärtige Angelegenheiten, die nicht österreichische Staatsbürger sind
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Adresse laut Angabe des Antragstellers.
-5.3. Freiberuflich Tätigen für den Standort
+  - 5.3. Freiberuflich Tätigen für den Standort
 Die Zulassung eines Fahrzeuges auf eine Büro-, Ordinations- oder Geschäftsadresse einer natürlichen Person ist möglich, wenn der Standort durch eine Bestätigung der jeweiligen Kammer bzw. durch ein Konzessionsdekret nachgewiesen wird.
-5.4. Juristischen Personen (zB AG, GmbH) für den Sitz
+  - 5.4. Juristischen Personen (zB AG, GmbH) für den Sitz
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
     - a) Gewerbeschein oder Auszug aus dem Gewerberegister
     - b) Auszug aus dem Firmenbuch.
-5.5. Sonstigen als juristische Person anzumeldenden Antragstellern
-    - a) Personengesellschaften (zB OHG, KG), protokollierte Einzelkaufleute
+  - 5.5. Sonstigen als juristische Person anzumeldenden Antragstellern
+    - a) Personengesellschaften (zB OG, KG), eingetragene Unternehmer
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
       - aa) Gewerbeschein oder Auszug aus dem Gewerberegister
       - bb) Auszug aus dem Firmenbuch.
@@ -126,10 +126,10 @@ Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuge
 - 6. Bei der beabsichtigten Verwendungsbestimmung im Rahmen des Schaustellergewerbes, ist ein Nachweis über die entsprechende Gewerbeberechtigung vorzulegen.
 - 7. Bei der Zulassung vorzulegende Unterlagen gemäß § 37 Abs. 2 KFG 1967:
   - a) Zu § 37 Abs. 2 lit. a KFG 1967:
-Bei der erstmaligen Zulassung ist ein entsprechender Genehmigungsnachweis für das Fahrzeug vorzulegen (Typenschein bei Fahrzeugen mit nationaler Typengenehmigung, Nachweis für die Zulassung, gültige Übereinstimmungsbescheinigung oder Datenauszug aus der Genehmigungsdatenbank bei Fahrzeugen mit EG-Betriebserlaubnis, Bescheid über die Einzelgenehmigung bei einzeln genehmigten Fahrzeugen), bei Fahrzeugen, die bereits in einem anderen Mitgliedstaat zugelassen waren, zusätzlich – sofern vorhanden - die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG, zuletzt geändert durch die Richtlinie 2006/103/EG;
+Bei der erstmaligen Zulassung ist ein entsprechender Genehmigungsnachweis für das Fahrzeug vorzulegen (Typenschein bei Fahrzeugen mit nationaler Typengenehmigung, gültige Übereinstimmungsbescheinigung oder Datenauszug aus der Genehmigungsdatenbank bei Fahrzeugen mit EG-Betriebserlaubnis, Bescheid über die Einzelgenehmigung bei einzeln genehmigten Fahrzeugen), bei Fahrzeugen, die bereits in einem anderen Mitgliedstaat zugelassen waren, zusätzlich – sofern vorhanden - die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG, zuletzt geändert durch die Richtlinie 2006/103/EG;
 bei neuerlicher Zulassung ist das bei der letzten Zulassung hergestellte Fahrzeug-Genehmigungsdokument vorzulegen;
   - b) Zu § 37 Abs. 2 lit. b KFG 1967
-Eine Versicherungsbestätigung kann im Original einzeln vorgelegt werden oder im Zulassungsantrag integriert sein. Bei der Anmeldung eines Fahrzeuges zu einem Wechselkennzeichen ist für alle aufrechten Fahrzeuge eine gültige Versicherungsbestätigung desselben Versicherers (in einem gemeinsamen Dokument oder in Einzeldokumenten) vorzulegen.
+Eine Versicherungsbestätigung kann im Original, per Fax oder mittels Mailübermittlung einzeln vorgelegt werden oder im Zulassungsantrag integriert sein. Bei der Anmeldung eines Fahrzeuges zu einem Wechselkennzeichen ist für alle aufrechten Fahrzeuge eine gültige Versicherungsbestätigung desselben Versicherers (in einem gemeinsamen Dokument oder in Einzeldokumenten) vorzulegen.
   - c) Zu § 37 Abs. 2 lit. c KFG 1967: Wenn ein Antrag auf Zulassung eines Fahrzeuges unter der Verwendungsbestimmung 20, 22, 25 oder 29 gestellt wird, so ist eine Bestätigung der zuständigen gesetzlichen Interessensvertretung vorzulegen. Vorfragen dazu sind nicht von den Zulassungsstellen zu beurteilen.
   - d) Zu § 37 Abs. 2 lit. d und e KFG 1967:
 Bei der Zulassung eines Fahrzeuges für Diplomaten ist eine Bestätigung des Bundesministeriums für europäische und internationale Angelegenheiten über die völkerrechtliche Steuerbefreiung vorzulegen.
@@ -139,10 +139,10 @@ Bei Fahrzeugen die der wiederkehrenden Begutachtung unterliegen, ist ein gültig
 - 9. Als Nachweis des Verlustes oder Diebstahls von Kennzeichentafeln gilt eine Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes und zwar auch dann, wenn der Verlust oder Diebstahl im Ausland erfolgt ist. Bei Verlust des Zulassungsscheines oder von Teil 1 oder Teil 2 der Zulassungsbescheinigung ist eine Erklärung gegenüber der Zulassungsstelle über den Verlust ausreichend.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40087850","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40116915","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
 
 **Aktenführung**
-§ 8. (1) Über die übertragenen Tätigkeiten haben die Zulassungsstellen Akten anzulegen und den Vorgang zu dokumentieren. Für die ersten drei Monate muss der Akt jedenfalls in Papierform in der Zulassungsstelle vorhanden sein. Danach kann die Aktenführung sowohl elektronisch als auch in Papierform erfolgen. Dabei ist es nicht erforderlich, dass die Archivierung in der Zulassungsstelle selbst erfolgt. Es ist jedoch sicherzustellen, dass ein Akt bei Bedarf binnen drei Arbeitstagen in Papierform vor Ort rekonstruiert werden kann. Bei elektronisch gespeicherten Akten dürfen die Papierunterlagen sofort vernichtet werden.
+§ 8. (1) Über die übertragenen Tätigkeiten haben die Zulassungsstellen Akten anzulegen und den Vorgang zu dokumentieren. Die Aktenführung kann sowohl elektronisch als auch in Papierform erfolgen. Dabei ist es nicht erforderlich, dass die Archivierung in der Zulassungsstelle selbst erfolgt. Es ist jedoch sicherzustellen, dass ein Akt bei Bedarf binnen drei Arbeitstagen in Papierform vor Ort rekonstruiert werden kann. Bei elektronisch gespeicherten Akten dürfen die Papierunterlagen sofort vernichtet werden.
 In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 - 1. Antragsformular,
 - 2. Versicherungsbestätigung,
@@ -151,8 +151,8 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 - 5. Meldezettel, Meldebestätigung (grundsätzlich in Kopie),
 - 6. Kopie des Nachweises gemäß § 7a Abs. 2 Z 6.
 (2) Fahrzeuge, die bereits in einem anderen Mitgliedstaat zugelassen waren und erstmals in Österreich zugelassen werden, sind in einer Liste zu vermerken. Die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG ist - sofern vorhanden – einzuziehen und zum Akt zu nehmen.
-(3) Bei der Zuweisung eines Kennzeichens nach Diebstahl oder Verlust der Kennzeichentafel ist die diesbezügliche Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes einzuziehen und zum Akt zu nehmen. Bei Vorlage einer Verlustbestätigung oder einer Diebstahlsanzeigenbestätigung, welche sich auf mehrere Dokumente (wie zB Führerschein, Pass, Zulassungsschein, ...) bezieht, ist auf der Originalbestätigung der Vermerk „Duplikat-Zulassungsbescheinigung ausgestellt am xx. xx. xxxx“, mit dem Zulassungsstellenstempel zu bestätigen und dem Antragsteller wieder auszufolgen. Eine Kopie dieser Verlustbestätigung bzw. Diebstahlsanzeigenbestätigung ist zum Akt zu nehmen. Wird der Zulassungsstelle lediglich eine Erklärung über den Verlust des Zulassungsscheines oder von Teil 1 oder Teil 2 der Zulassungsbescheinigung abgegeben, so ist diese Erklärung zum Akt zu nehmen. Ebenso sind Anträge samt den erforderlichen Erklärungen im Sinne des § 13a Abs. 2 zum Akt zu nehmen.
-(4) Andere als in den Absätzen 1 bis 3 genannte Unterlagen sind nicht zum Akt zu nehmen. Die Rekonstruktion eines Aktes in Papierform muss jedenfalls bis zu sieben Jahre nach der Abmeldung des Fahrzeuges möglich sein.
+(3) Bei der Zuweisung eines Kennzeichens nach Diebstahl oder Verlust der Kennzeichentafel ist die diesbezügliche Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes einzuziehen und zum Akt zu nehmen. Bei der Vorlage einer Verlustbestätigung oder einer Diebstahlsanzeigenbestätigung im Original oder in Kopie, welche sich auf mehrere Dokumente (wie zB Führerschein, Pass, Zulassungsschein,…) bezieht, ist auf der Bestätigung der Vermerk „Duplikat-Zulassungsbescheinigung ausgestellt am xx. xx. xxxx“ mit dem Zulassungsstellenstempel zu bestätigen und dem Antragsteller wieder auszufolgen. Eine Kopie dieser Verlustbestätigung bzw. Diebstahlsanzeigenbestätigung ist zum Akt zu nehmen. Wird der Zulassungsstelle lediglich eine Erklärung über den Verlust des Zulassungsscheines oder von Teil 1 oder Teil 2 der Zulassungsbescheinigung abgegeben, so ist diese Erklärung zum Akt zu nehmen. Ebenso sind Anträge samt den erforderlichen Erklärungen im Sinne des § 13a Abs. 2 zum Akt zu nehmen.
+(4) Andere als in den Absätzen 1 bis 3 genannten Unterlagen sind nicht zum Akt zu nehmen. Die Rekonstruktion eines Aktes in Papierform muss jedenfalls bis zu sieben Jahre nach dem Anlassfall möglich sein.
 (5) Die Ausgabe der Kennzeichentafeln mit Probefahrtkennzeichen ist unter Angabe der Anzahl der ausgefolgten Kennzeichentafeln ebenso auf der Probefahrtbewilligung zu vermerken wie alle weiteren Vorgänge im Rahmen einer Probefahrtbewilligung und mit Zulassungsstellenstempel und Unterschrift zu bestätigen.
 
 ## § 9
@@ -185,7 +185,7 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 (4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40087852","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40116916","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
 
 **Zulassungsbescheinigung**
 § 13. (1) Die von den Zulassungsstellen ausgestellte Zulassungsbescheinigung entspricht funktionell dem bisherigen Zulassungsschein. Die Zulassungsbescheinigung hat nach Form und Inhalt dem Muster der Anlage 6 (Anm.: Anlage 6 nicht darstellbar) zu entsprechen; ihre Farbe ist gelb, wobei auf der Außenseite jeweils der untere Bereich bei Teil I rot und bei Teil II blau gefärbt ist; ihre Gesamtabmessungen haben zu betragen:
@@ -198,7 +198,8 @@ Breite 223 mm.
 In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nach dem letzten Stand der Technik schwer nachgeahmt oder vervielfältigt werden können. Das Material muß ein Wasserzeichen beinhalten. Auf der Innenseite ist ein ca. 4 cm breiter Streifen in der Tagesleuchtfarbe orange angebracht.
 (2) Die Zulassungsbescheinigung besteht aus einem Teil I und einem Teil II. Die Auflagen und behördlichen Eintragungen sind nur im Teil I enthalten. Lediglich Teil I der Zulassungsbescheinigung ist auf Fahrten mitzuführen und den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht auf Verlangen zur Überprüfung auszuhändigen.
 (3) Die Zulassungsbescheinigungen dürfen nur von der Österreichischen Staatsdruckerei AG hergestellt werden. Zulassungsbescheinigungen können von Behörden, von ermächtigten Versicherern oder direkt von Zulassungsstellen bezogen werden.
-(4) Zulassungsbescheinigungen weisen eine fortlaufende Nummer auf. Der Name der Behörde ist durch die Zulassungsstelle auf der Vorderseite der Zulassungsbescheinigung mittels Stampiglie aufzubringen. Im Feld A 1 der Zulassungsbescheinigung kann entweder der Name der Versicherung oder die Zulassungsstellennummer angegeben sein. Wird gemäß § 33 Abs. 3 oder 3a KFG 1967 eine neue Zulassungsbescheinigung durch den Landeshauptmann ausgestellt, so ist auf der Vorderseite anstelle des Namens der zuständigen Behörde der jeweilige Amtsstempel des Landeshauptmannes anzubringen. Im Feld A 1 ist in diesem Fall anstelle der Zulassungsstelle einzutragen, dass die Ausstellung vom Landeshauptmann für die jeweils zuständige Zulassungsbehörde erfolgt ist. Die Zulassungsstelle hat über verdruckte, beschädigte oder sonst unbrauchbar gewordene Zulassungsbescheinigungsformulare genaue Aufzeichnungen (Eintragung in eine Liste) zu führen. Im Falle der Ausstellung eines Duplikates kann auch nur ein Duplikat des jeweils verlorenen Teiles 1 oder 2 der Zulassungsbescheinigung ausgestellt werden.
+(4) Zulassungsbescheinigungen weisen eine fortlaufende Nummer auf. Der Name der Behörde ist durch die Zulassungsstelle auf der Vorderseite der Zulassungsbescheinigung mittels Stampiglie aufzubringen. Im Feld A 1 der Zulassungsbescheinigung kann entweder der Name der Versicherung oder die Zulassungsstellennummer angegeben sein. Wird gemäß § 33 Abs. 3 oder 3a KFG 1967 eine neue Zulassungsbescheinigung durch den Landeshauptmann ausgestellt, so ist auf der Vorderseite anstelle des Namens der zuständigen Behörde der jeweilige Amtsstempel des Landeshauptmannes anzubringen. Im Feld A 1 ist in diesem Fall anstelle der Zulassungsstelle einzutragen, dass die Ausstellung vom Landeshauptmann für die jeweils zuständige Zulassungsbehörde erfolgt ist. Die Zulassungsstelle hat über verdruckte, beschädigte oder sonst unbrauchbar gewordene Zulassungsbescheinigungsformulare genaue Aufzeichnungen (Eintragung in eine Liste) zu führen.
+(4a) Auf Antrag des Zulassungsbesitzers bei zugelassenen Fahrzeugen oder auf Antrag des früheren Zulassungsbesitzers bei nicht zugelassenen Fahrzeugen kann ein Duplikat des jeweils verlorenen Teiles I oder II der Zulassungsbescheinigung ausgestellt werden. Einen derartigen Antrag auf Ausstellung eines Duplikates kann bei nicht zugelassenen Fahrzeugen auch der rechtmäßige, mit dem früheren Zulassungsbesitzer nicht idente Besitzer stellen, sofern er bei der Antragstellung seinen rechtmäßigen Besitz glaubhaft macht (§ 7a Abs. 2 Z 3).
 (5) Zulassungsbescheinigungen nach dem Muster der Anlage 6 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 (6) Bei Abmeldung, bei Änderungen, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ein- bzw. Ausschluss eines Fahrzeuges zu einem Wechselkennzeichen, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Können diese nicht vorgelegt werden, so ist eine Erklärung des Zulassungsbesitzers über den Grund darüber abzugeben. Die Abmeldung ist auf der Zulassungsbescheinigung Teil 1 zu bestätigen und diese ist dem Antragsteller wieder auszufolgen, sofern nicht im Zuge der gleichen Amtshandlung eine neuerliche Zulassung des Fahrzeuges erfolgt oder einer der in § 43 Abs. 2 KFG genannten Fälle für die Nicht-Wiederausfolgung vorliegt.
 
@@ -210,11 +211,12 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 (2) Wird der Verlust des Fahrzeug-Genehmigungsdokumentes glaubhaft gemacht, so hat die Zulassungsstelle bei Fahrzeugen, deren Daten vollständig in der Genehmigungsdatenbank enthalten sind, auf Antrag des Zulassungsbesitzers oder bei nicht zugelassenen Fahrzeugen auf Antrag des letzten Zulassungsbesitzers des Fahrzeuges einen aktuellen Datenausdruck aus der Genehmigungsdatenbank herzustellen und mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Handelt es sich bei dem Antragsteller um einen Leasingnehmer, so ist dem Antrag eine Zustimmungserklärung des Leasinggebers anzuschließen. In allen anderen Fällen hat der Antragsteller schriftlich zu erklären, ob er der Eigentümer des Fahrzeuges ist oder bei nicht zugelassenen Fahrzeugen der Eigentümer während der Zulassung des Fahrzeuges gewesen ist und, falls er nicht der Eigentümer des Fahrzeuges ist oder war, eine Zustimmungserklärung des Eigentümers anzuschließen. Bei Fahrzeugen, deren Daten nicht vollständig in der Genehmigungsdatenbank enthalten sind, ist vom jeweiligen Aussteller des bisherigen Genehmigungsnachweises ein Duplikat dieses Nachweises herzustellen und von der Zulassungsstelle mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Das Duplikat-Genehmigungsdokument ist als solches zu bezeichnen und es ist jeweils anzugeben, um das wievielte Duplikat es sich handelt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40087854","since":"2007-06-19","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40116917","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
 
 **In-Kraft-Treten**
 § 14. (1) § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
 (2) § 7a Abs. 2 Z 5.1 lit. c, Z 5.5 lit. c, Z 7 lit. a und d und Z 9, § 8 Abs. 2 und 3, § 12, § 13 Abs. 4 bis 6, § 13a, Anlage 3, Anlage 4 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 131/2007 treten mit 1. Juli 2007 in Kraft. § 7a Abs. 2 Z 8 tritt mit Ablauf des 30. Juni 2007 außer Kraft.
+(3) § 7a Abs. 2 Z 5.1, in der Fassung der Verordnung BGBl. II Nr. 92/2010, tritt mit 1. April 2010 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159186","since":"1998-12-31"} -->
@@ -238,96 +240,41 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 (Anm.: Anlage (Formular) wird nicht darstellgestellt, es wird auf die Kundmachung des BGBl. II Nr. 131/2007 im RIS verwiesen:)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40087856","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"Anl. 4","id":"NOR40116918","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
 
-Anlage 4
-(§ 12 Abs. 2)
---------------------------------------------------------------------
-Kennziffer Verwendungsbestimmung
---------------------------------------------------------------------
-01 zu keiner besonderen Verwendung bestimmt
---------------------------------------------------------------------
-10 zur Verwendung im Rahmen eines land- und
-forstwirtschaftlichen Betriebes bestimmt
---------------------------------------------------------------------
-19 zur Verwendung für den Werkverkehr bestimmt
---------------------------------------------------------------------
-20 zur Verwendung für die gewerbsmäßige Beförderung
-bestimmt
---------------------------------------------------------------------
-22 zur Verwendung für die gewerbsmäßige Vermietung ohne
-Beistellung eines Lenkers gemäß § 103 Abs. 1 lit. c
-Z 22 der GewO 1973 bestimmt
---------------------------------------------------------------------
-23 zur Verwendung bei Spediteuren bestimmt
---------------------------------------------------------------------
-24 zur Beförderung von gefährlichen Gütern bestimmt
---------------------------------------------------------------------
-25 zur Verwendung im Rahmen des Taxigewerbes bestimmt
---------------------------------------------------------------------
-26 zur Verwendung von Möbeltransporten bestimmt (§ 106
-Abs. 8)
---------------------------------------------------------------------
-27 zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3
-bestimmt
---------------------------------------------------------------------
-28 zur Verwendung im Rahmen des Schaustellergewerbes
-bestimmt
---------------------------------------------------------------------
-29 zur Verwendung für die entgeltliche
-Personenbeförderung im Rahmen des Ausflugswagen-,
-Stadtrundfahrten-, Mietwagen-, oder Gästewagengewerbes
-bestimmt
---------------------------------------------------------------------
-30 zur Verwendung im Bereich des Straßendienstes gemäß
-§ 27 Abs. 1 StVO 1960 bestimmt
---------------------------------------------------------------------
-31 ausschließlich oder vorwiegend zur Verwendung für
-Arbeiten des Straßendienstes auf beleuchteten Straßen
-bestimmt
---------------------------------------------------------------------
-32 zur Verwendung im Bereich der Kanalwartung und
-–revision gemäß § 27 Abs. 5 StVO 1960 bestimmt
---------------------------------------------------------------------
-40 zur Verwendung für den Pannenhilfsdienst bestimmt
---------------------------------------------------------------------
-50 zur Verwendung für Diplomaten bestimmt
---------------------------------------------------------------------
-51 zur Verwendung für Konsuln bestimmt
---------------------------------------------------------------------
-60 ausschließlich oder vorwiegend zur Verwendung für den
-öffentlichen Hilfsdienst bestimmt
---------------------------------------------------------------------
-61 zur Verwendung im Bereich der Post- und
-Telegraphenverwaltung bestimmt
---------------------------------------------------------------------
-62 zur Verwendung für den Rettungsdienst einer
-Gebietskörperschaft oder der Österreichischen
-Gesellschaft vom Roten Kreuz bestimmt
---------------------------------------------------------------------
-63 ausschließlich oder vorwiegend für die Feuerwehr
-bestimmt
---------------------------------------------------------------------
-64 ausschließlich oder vorwiegend für den privaten
-Rettungsdienst bestimmt
---------------------------------------------------------------------
-65 zur Verwendung im Bereich der Österreichischen
-Bundesbahnen bestimmt
---------------------------------------------------------------------
-70 zur Verwendung im Bereich der Zollwache bestimmt
---------------------------------------------------------------------
-71 zur Verwendung im Bereich der Steuerfahndung bestimmt
---------------------------------------------------------------------
-72 zur Verwendung im Bereich des öffentlichen
-Sicherheitsdienstes bestimmt
---------------------------------------------------------------------
-74 zur Verwendung im Bereich der Bergrettung bestimmt
---------------------------------------------------------------------
-80 zur Verwendung für Fahrten des Bundespräsidenten bei
-feierlichen Anlässen bestimmt
---------------------------------------------------------------------
-81 zur Verwendung für Staatsfunktionäre bestimmt
---------------------------------------------------------------------
+**Anlage 4**
+| (§ 12 Abs. 2) |
+| Kennziffer | Verwendungsbestimmung |
+| 01 | zu keiner besonderen Verwendung bestimmt |
+| 10 | zur Verwendung im Rahmen eines land- und forstwirtschaftlichen Betriebes bestimmt |
+| 19 | zur Verwendung für den Werkverkehr bestimmt |
+| 20 | zur Verwendung für die gewerbsmäßige Beförderung bestimmt |
+| 22 | zur Verwendung für die gewerbsmäßige Vermietung ohne Beistellung eines Lenkers gemäß § 103 Abs. 1 lit. c Z 22 der GewO 1973 bestimmt |
+| 23 | zur Verwendung bei Spediteuren bestimmt |
+| 24 | zur Beförderung von gefährlichen Gütern bestimmt |
+| 25 | zur Verwendung im Rahmen des Taxigewerbes bestimmt |
+| 26 | zur Verwendung von Möbeltransporten bestimmt (§ 106 Abs. 8) |
+| 27 | zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3 bestimmt |
+| 28 | zur Verwendung im Rahmen des Schaustellergewerbes bestimmt |
+| 29 | zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen, Stadtrundfahrten-, Mietwagen-, oder Gästewagengewerbes bestimmt |
+| 30 | zur Verwendung im Bereich des Straßendienstes gemäß § 27 Abs. 1 StVO 1960 bestimmt |
+| 31 | ausschließlich oder vorwiegend zur Verwendung für Arbeiten des Straßendienstes auf beleuchteten Straßen bestimmt |
+| 32 | zur Verwendung im Bereich der Kanalwartung und –revision gemäß § 27 Abs. 5 StVO 1960 bestimmt |
+| 40 | zur Verwendung für den Pannenhilfsdienst bestimmt |
+| 50 | zur Verwendung für Diplomaten bestimmt |
+| 51 | zur Verwendung für Konsuln bestimmt |
+| 60 | ausschließlich oder vorwiegend zur Verwendung für den öffentlichen Hilfsdienst bestimmt |
+| 61 | zur Verwendung im Bereich der Post- und Telegraphenverwaltung bestimmt |
+| 62 | zur Verwendung für den Rettungsdienst einer Gebietskörperschaft oder für einen in § 23 Abs. 1 Z 1 bis 5 Sanitätergesetz, BGBl. I Nr. 30/2002 namentlich genannten Rettungsdienst bestimmt |
+| 63 | ausschließlich oder vorwiegend für die Feuerwehr bestimmt |
+| 64 | ausschließlich oder vorwiegend für den privaten Rettungsdienst bestimmt |
+| 65 | zur Verwendung im Bereich der Österreichischen Bundesbahnen bestimmt |
+| 70 | zur Verwendung im Bereich der Zollwache bestimmt |
+| 71 | zur Verwendung im Bereich der Steuerfahndung bestimmt |
+| 72 | zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes bestimmt |
+| 74 | zur Verwendung im Bereich der Bergrettung bestimmt |
+| 80 | zur Verwendung für Fahrten des Bundespräsidenten bei feierlichen Anlässen bestimmt |
+| 81 | zur Verwendung für Staatsfunktionäre bestimmt |
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR12159190","since":"1998-12-31"} -->
