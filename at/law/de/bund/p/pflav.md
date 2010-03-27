@@ -13,7 +13,7 @@ language_status: "official"
 # Pflichtablieferungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109609","since":"2009-08-27"} -->
+<!-- {"label":"§ 1","id":"NOR40116928","since":"2010-03-27","amended_by":"BGBl. II Nr. 95/2010"} -->
 
 **1. Abschnitt**
 **Anbietungs- und Ablieferungspflicht bei Druckwerken nach §43 des Mediengesetzes**
@@ -21,39 +21,39 @@ language_status: "official"
 §1. Von jedem Druckwerk im Sinne des §43 Abs.1 des Mediengesetzes (MedienG), BGBl. Nr.314/1981, das in einem der nachgenannten Bundesländer verlegt wird oder erscheint, hat der Medieninhaber (Verleger), wenn das Druckwerk aber im Ausland verlegt wird und erscheint, jedoch in einem der nachgenannten Bundesländer hergestellt wird, der Hersteller binnen eines Monats nach Beginn der Verbreitung bzw. nach Herstellung an die jeweils bezeichneten Bibliotheken folgende Anzahl von Bibliotheksstücken auf eigene Kosten abzuliefern:
 | periodische Druckwerke | sonstige Druckwerke |
 | Burgenland |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | BurgenländischeLandesbibliothek | 3 | 2 |
 | UniversitätsbibliothekWien | 2 | 1 |
 | Kärnten |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | Kärntner Landesbibliothek | 2 | 1 |
 | UniversitätsbibliothekderUniversitätKlagenfurt | 3 | 2 |
 | Niederösterreich |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | Niederösterreichische Landesbibliothek | 3 | 2 |
 | UniversitätsbibliothekWien | 2 | 1 |
 | Oberösterreich |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | Oberösterreichische Landesbibliothek | 3 | 2 |
 | UniversitätsbibliothekLinz | 2 | 1 |
 | Salzburg |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | SalzburgerLandesarchiv(Bibliothek) | 2 | 1 |
 | UniversitätsbibliothekSalzburg | 3 | 2 |
 | Steiermark |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | SteiermärkischeLandesbibliothek | 2 | 1 |
 | UniversitätsbibliothekGraz | 3 | 2 |
 | Tirol |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | TirolerLandesarchiv(Bibliothek) | 2 | 1 |
 | Universitäts- und LandesbibliothekTirol | 3 | 2 |
 | Vorarlberg |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | VorarlbergerLandesbibliothek | 3 | 2 |
 | Universitäts- und LandesbibliothekTirol | 2 | 1 |
 | Wien |
-| ÖsterreichischeNationalbibliothek | 4 | 2 |
+| ÖsterreichischeNationalbibliothek | 2 | 2 |
 | Wienbibliothek im Rathaus | 2 | 1 |
 | UniversitätsbibliothekWien | 3 | 2 |
 
