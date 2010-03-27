@@ -45,13 +45,13 @@ angeführten Reinheitskriterien.
 § 4. Die Kennzeichnung und Aufmachung von Nahrungsergänzungsmitteln und die Werbung dafür dürfen keinen Hinweis enthalten, mit dem behauptet oder der Eindruck erweckt wird, dass bei einer ausgewogenen, abwechslungsreichen Ernährung im Allgemeinen die Zufuhr angemessener Nährstoffmengen nicht möglich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40049904","since":"2004-02-19"} -->
+<!-- {"label":"§ 5","id":"NOR40117328","since":"2010-03-27","amended_by":"BGBl. II Nr. 97/2010"} -->
 
-§5. (1) Die Menge der Nährstoffe oder sonstigen Stoffe mit ernährungsspezifischer oder physiologischer Wirkung, die in dem Erzeugnis enthalten ist, ist in numerischer Form auf dem Etikett anzugeben. Für Vitamine und Mineralstoffe sind die in Anlage 1 angegebenen Einheiten zu verwenden.
+§ 5. (1) Die Menge der Nährstoffe oder sonstigen Stoffe mit ernährungsspezifischer oder physiologischer Wirkung, die in dem Erzeugnis enthalten ist, ist in numerischer Form auf dem Etikett anzugeben. Für Vitamine und Mineralstoffe sind die in Anhang I der Verordnung (EG) Nr. 1170/2009 angegebenen Einheiten zu verwenden.
 (2) Die Mengenangabe der Nährstoffe oder sonstigen Stoffe hat pro empfohlener Tagesdosis des Erzeugnisses, die auf dem Etikett angegeben ist, zu erfolgen.
-(3) Vitamine und Mineralstoffe, die in der Anlage der Verordnung über die Nährwertkennzeichnung von Lebensmitteln (NWKV), BGBl. Nr.896/1995, in der jeweils geltenden Fassung, genannt sind, sind auch als Prozentsatz der darin angeführten Referenzwerte anzugeben.
-(4) Die in Abs.1 und 2 genannten angegebenen Werte sind Durchschnittswerte, die auf der Analyse des Erzeugnisses durch den Hersteller beruhen.
-(5) Der in Abs.3 genannte Prozentsatz der Referenzwerte für Vitamine und Mineralstoffe kann auch in grafischer Form angegeben werden.
+(3) Vitamine und Mineralstoffe, die in der Anlage der Verordnung über die Nährwertkennzeichnung von Lebensmitteln (NWKV), BGBl. Nr. 896/1995, in der jeweils geltenden Fassung, genannt sind, sind auch als Prozentsatz der darin angeführten Referenzwerte anzugeben.
+(4) Die in Abs. 1 und 2 genannten angegebenen Werte sind Durchschnittswerte, die auf der Analyse des Erzeugnisses durch den Hersteller beruhen.
+(5) Der in Abs. 3 genannte Prozentsatz der Referenzwerte für Vitamine und Mineralstoffe kann auch in grafischer Form angegeben werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40049905","since":"2004-02-19"} -->
