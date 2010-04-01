@@ -68,7 +68,7 @@ language_status: "official"
 (4) Von der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer sind diese Daten über die Statistik Österreich als Dienstleister den zuständigen Anforderungsbehörden im Sinne des § 31 des Militärbefugnisgesetzes, BGBl. I Nr. 86/2000, auf deren Verlangen zu übermitteln, sofern diese Daten eine wesentliche Voraussetzung für eine Anforderung von Leistungen bilden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40116914","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
+<!-- {"label":"§ 7a","id":"NOR40116919","since":"2010-04-01","amended_by":"BGBl. II Nr. 92/2010"} -->
 
 **Antragstellung**
 § 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines, des Auszuges aus dem Gewerberegister oder des Datenauszuges aus der Genehmigungsdatenbank als ausreichend anerkannt wird. Leasing-, Kammer- oder Versicherungsbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, gelten ebenfalls als Originaldokumente.
@@ -98,10 +98,7 @@ Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Voll
   - d) Vermittlungsstampiglie eines KFZ-Händlers.
 - 5. Nachweis der örtlichen Zuständigkeit bei:
   - 5.1 Natürlichen Personen
-Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
-    - a) gültiger Meldezettel mit Hauptwohnsitz
-    - b) sonstige Bestätigung einer Meldebehörde zum Nachweis des Hauptwohnsitzes
-    - c) Abfrage beim Zentralen Melderegister; die Kosten dieser Anfrage können an den Antragsteller weiterverrechnet werden.
+Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt die Abfrage beim Zentralen Melderegister, wobei die Kosten dieser Anfrage an den Antragsteller weiterverrechnet werden. Im Falle eines technischen Ausfalles des Zentralen Melderegisters, gilt die vom Antragsteller bekanntgegebene Adresse.
   - 5.2. Personen mit Legitimationskarten des Bundesministeriums für auswärtige Angelegenheiten, die nicht österreichische Staatsbürger sind
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Adresse laut Angabe des Antragstellers.
@@ -126,7 +123,7 @@ Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuge
 - 6. Bei der beabsichtigten Verwendungsbestimmung im Rahmen des Schaustellergewerbes, ist ein Nachweis über die entsprechende Gewerbeberechtigung vorzulegen.
 - 7. Bei der Zulassung vorzulegende Unterlagen gemäß § 37 Abs. 2 KFG 1967:
   - a) Zu § 37 Abs. 2 lit. a KFG 1967:
-Bei der erstmaligen Zulassung ist ein entsprechender Genehmigungsnachweis für das Fahrzeug vorzulegen (Typenschein bei Fahrzeugen mit nationaler Typengenehmigung, gültige Übereinstimmungsbescheinigung oder Datenauszug aus der Genehmigungsdatenbank bei Fahrzeugen mit EG-Betriebserlaubnis, Bescheid über die Einzelgenehmigung bei einzeln genehmigten Fahrzeugen), bei Fahrzeugen, die bereits in einem anderen Mitgliedstaat zugelassen waren, zusätzlich – sofern vorhanden - die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG, zuletzt geändert durch die Richtlinie 2006/103/EG;
+Bei der erstmaligen Zulassung ist ein entsprechender Genehmigungsnachweis für das Fahrzeug vorzulegen (Typenschein bei Fahrzeugen mit nationaler Typengenehmigung, gültige Übereinstimmungsbescheinigung oder Datenauszug aus der Genehmigungsdatenbank bei Fahrzeugen mit EG-Betriebserlaubnis, Bescheid über die Einzelgenehmigung bei einzeln genehmigten Fahrzeugen), bei Fahrzeugen, die bereits in einem anderen Mitgliedstaat zugelassen waren, zusätzlich – sofern vorhanden – die Zulassungsbescheinigung im Sinne der Richtlinie 1999/37/EG, zuletzt geändert durch die Richtlinie 2006/103/EG;
 bei neuerlicher Zulassung ist das bei der letzten Zulassung hergestellte Fahrzeug-Genehmigungsdokument vorzulegen;
   - b) Zu § 37 Abs. 2 lit. b KFG 1967
 Eine Versicherungsbestätigung kann im Original, per Fax oder mittels Mailübermittlung einzeln vorgelegt werden oder im Zulassungsantrag integriert sein. Bei der Anmeldung eines Fahrzeuges zu einem Wechselkennzeichen ist für alle aufrechten Fahrzeuge eine gültige Versicherungsbestätigung desselben Versicherers (in einem gemeinsamen Dokument oder in Einzeldokumenten) vorzulegen.
