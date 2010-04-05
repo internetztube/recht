@@ -84,38 +84,38 @@ language_status: "official"
 Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40112510","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40112547","since":"2010-04-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Sachliche Zuständigkeit im Inland**
-§5. (1) Den Fremdenpolizeibehörden erster Instanz obliegt
-- 1. die Besorgung der Fremdenpolizei (§2 Abs.2);
-- 2. die Ausstellung von Dokumenten für Fremde (§2 Abs.3), ausgenommen Rückkehrausweise gemäß §96;
+§ 5. (1) Den Fremdenpolizeibehörden erster Instanz obliegt
+- 1. die Besorgung der Fremdenpolizei (§ 2 Abs. 2);
+- 2. die Ausstellung von Dokumenten für Fremde (§ 2 Abs. 3), ausgenommen Rückkehrausweise gemäß § 96;
 - 3. die Führung von Verwaltungsstrafverfahren nach diesem Bundesgesetz;
-- 4. die Verhängung von Sanktionen nach §112 und
-- 5. die Vorschreibung von Kosten nach §113.
-(2) Der Bundesminister für Inneres kann, wenn dies der Erleichterung des Reiseverkehrs dient oder im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist, durch Verordnung die Fremdenpolizeibehörden erster Instanz ermächtigen, bei bestimmten Grenzübergangsstellen Visa zu erteilen.
-(3) Die Erteilung von Visa mit Ausnahme von Flugtransitvisa obliegt ausschließlich jenen Fremdenpolizeibehörden erster Instanz, auf die sich eine Ermächtigung gemäß Abs.2 bezieht. Die Fremdenpolizeibehörden erster Instanz sind ermächtigt, Visa B und C sowie von Österreich erteilte Visa D und D+C an Grenzübergangsstellen für ungültig zu erklären.
-(4) Die Erteilung oder die Ungültigerklärung von Dienstvisa und Visa gemäß §21 Abs.8 obliegt dem Bundesminister für Inneres, jene von Diplomatenvisa dem Bundesminister für europäische und internationale Angelegenheiten.
-(5) Durch zwischenstaatliche Vereinbarungen, die Erleichterungen des Reiseverkehrs für Fremde in grenznahen Gebieten der Republik Österreich vorsehen (§17 Abs.2), können auch andere als die Fremdenpolizeibehörden erster Instanz zur Ausstellung sowie Gegenzeichnung der im Rahmen einer solchen Vereinbarung für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente bestimmt werden.
-(6) Enthält eine der in Abs.5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Fremdenpolizeibehörden erster Instanz. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
+- 4. die Verhängung von Sanktionen nach § 112 und
+- 5. die Vorschreibung von Kosten nach § 113.
+(2) Der Bundesminister für Inneres hat zur Erleichterung des Reiseverkehrs oder im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit durch Verordnung die Fremdenpolizeibehörden erster Instanz zu ermächtigen, bei bestimmten Grenzübergangsstellen Visa zu erteilen und zu verlängern.
+(3) Die Erteilung von Visa mit Ausnahme von Flugtransitvisa sowie die Verlängerung von Visa obliegt ausschließlich jenen Fremdenpolizeibehörden erster Instanz auf die sich eine Ermächtigung gemäß Abs. 2 bezieht. Zur Ungültigerklärung (§ 26) von Visa, soweit es sich um nationale Visa handelt nur jener, die von Österreich erteilt wurden, ist jede Fremdenpolizeibehörde erster Instanz ermächtigt. Die gemäß Art. 13 der VIS-Verordnung erforderliche Eingabe von Daten ungültig erklärter Visa im VIS ist im Wege der gemäß Abs. 2 ermächtigten Behörden durchzuführen.
+(4) Die Erteilung oder die Ungültigerklärung von Dienstvisa und Visa gemäß § 21 Abs. 8 obliegt dem Bundesminister für Inneres, jene von Diplomatenvisa dem Bundesminister für europäische und internationale Angelegenheiten.
+(5) Durch zwischenstaatliche Vereinbarungen, die Erleichterungen des Reiseverkehrs für Fremde in grenznahen Gebieten der Republik Österreich vorsehen (§ 17 Abs. 2), können auch andere als die Fremdenpolizeibehörden erster Instanz zur Ausstellung sowie Gegenzeichnung der im Rahmen einer solchen Vereinbarung für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente bestimmt werden.
+(6) Enthält eine der in Abs. 5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Fremdenpolizeibehörden erster Instanz. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40112511","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40112548","since":"2010-04-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Örtliche Zuständigkeit im Inland**
-§6. (1) Die örtliche Zuständigkeit im Inland richtet sich nach dem Hauptwohnsitz im Sinn des §1 Abs.7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes1991 - MeldeG), BGBl. Nr.9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
+§ 6. (1) Die örtliche Zuständigkeit im Inland richtet sich nach dem Hauptwohnsitz im Sinn des § 1 Abs. 7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes 1991 - MeldeG), BGBl. Nr. 9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
 (2) Hat der Fremde keinen Wohnsitz im Bundesgebiet, richtet sich die Zuständigkeit nach seinem Aufenthalt zum Zeitpunkt des ersten behördlichen Einschreitens nach diesem Bundesgesetz.
-(3) Die örtliche Zuständigkeit zur Erteilung eines Visums bei einer Grenzübergangsstelle richtet sich nach dem Aufenthalt; ihr steht ein Wohnsitz im Inland nicht entgegen.
+(3) Die örtliche Zuständigkeit zur Erteilung oder Verlängerung eines Visums bei einer Grenzübergangsstelle richtet sich nach dem Aufenthalt; ihr steht ein Wohnsitz im Inland nicht entgegen.
 (4) Die örtliche Zuständigkeit zur Ungültigerklärung eines Visums, zum Widerruf einer Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Aufenthaltsverbotes und zum Widerruf einer besonderen Bewilligung während achtzehn Monaten nach einer Zurückweisung, einer Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung sowie zur Verhängung der Schubhaft und zur Abschiebung richtet sich nach dem Aufenthalt.
-(4a) Die Zuständigkeit zur weiteren Besorgung der Fremdenpolizei (§2 Abs.2) verbleibt bei jener Behörde, welche die Abschiebung veranlasst hat. Diese Zuständigkeit endet
+(4a) Die Zuständigkeit zur weiteren Besorgung der Fremdenpolizei (§ 2 Abs. 2) verbleibt bei jener Behörde, welche die Abschiebung veranlasst hat. Diese Zuständigkeit endet
 - 1. mit der Ausreise des Fremden;
-- 2. zwei Monate nach der ursprünglichen Veranlassung der Abschiebung gemäß §46 oder
-- 3. mit dem Ende der Schubhaft oder des gelinderen Mittels, sofern diese Maßnahme über den Zeitraum gemäß Z2 hinaus andauert.
+- 2. zwei Monate nach der ursprünglichen Veranlassung der Abschiebung gemäß § 46 oder
+- 3. mit dem Ende der Schubhaft oder des gelinderen Mittels, sofern diese Maßnahme über den Zeitraum gemäß Z 2 hinaus andauert.
 (5) Die Aufhebung eines Aufenthaltsverbotes obliegt der Fremdenpolizeibehörde, die das Aufenthaltsverbot in erster Instanz erlassen hat.
 (6) Für keinen Aufschub duldende Maßnahmen und Maßnahmen zur Kontrolle der Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise ist die Fremdenpolizeibehörde zuständig, in deren Sprengel sich der Fremde aufhält oder über deren Sprengel der Fremde nach Österreich ein- oder ausreisen will.
-(7) Wird der Fremde in einem öffentlichen Beförderungsmittel während einer Reisebewegung gemäß §39 festgenommen, richtet sich die örtliche Zuständigkeit für alle Maßnahmen, die aufgrund der Festnahme zu setzen sind, nach der nächstgelegenen Ausstiegsstelle, an der das Verlassen des Beförderungsmittels gemäß dem Fahrplan des Beförderungsunternehmers möglich ist.
-(8) Den Übernahmeauftrag gemäß §74 Abs.3 erteilt die Sicherheitsdirektion des Bundeslandes, in dem die Einreise des Fremden erfolgen soll.
-(9) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsstrafverfahren richtet sich in jenen Fällen des Abs.7, in denen diese nach der Ausstiegsstelle bestimmt wird, nach dieser; in allen anderen Fällen nach dem Verwaltungsstrafgesetz1991 - VStG, BGBl. Nr.52.
+(7) Wird der Fremde in einem öffentlichen Beförderungsmittel während einer Reisebewegung gemäß § 39 festgenommen, richtet sich die örtliche Zuständigkeit für alle Maßnahmen, die aufgrund der Festnahme zu setzen sind, nach der nächstgelegenen Ausstiegsstelle, an der das Verlassen des Beförderungsmittels gemäß dem Fahrplan des Beförderungsunternehmers möglich ist.
+(8) Den Übernahmeauftrag gemäß § 74 Abs. 3 erteilt die Sicherheitsdirektion des Bundeslandes, in dem die Einreise des Fremden erfolgen soll.
+(9) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsstrafverfahren richtet sich in jenen Fällen des Abs. 7, in denen diese nach der Ausstiegsstelle bestimmt wird, nach dieser; in allen anderen Fällen nach dem Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40112512","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -281,32 +281,32 @@ erteilt.
 (7) Die äußere Form der Visa wird durch Verordnung des Bundesministers für Inneres kundgemacht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40112519","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40112550","since":"2010-04-05","amended_by":"BGBl. I Nr. 122/2009"} -->
 
 **Erteilung von Visa**
-§21. (1) Visa dürfen einem Fremden auf Antrag erteilt werden, wenn
+§ 21. (1) Visa dürfen einem Fremden auf Antrag erteilt werden, wenn
 - 1. dieser ein gültiges Reisedokument besitzt;
 - 2. die Wiederausreise des Fremden gesichert erscheint;
 - 3. öffentliche Interessen der Erteilung des Visums nicht entgegenstehen, es sei denn, die Interessen des Fremden an der Erteilung des Visums wiegen schwerer, als die öffentlichen Interessen, das Visum nicht zu erteilen und
-- 4. kein Versagungsgrund (Abs.7) wirksam wird.
-(2) Visa sind befristet zu erteilen und nicht verlängerbar. Ihre Gültigkeitsdauer darf jene des Reisedokumentes nicht übersteigen. Die Gültigkeitsdauer des Reisedokumentes soll jene eines Visums um mindestens drei Monate übersteigen.
-(3) Sammelvisa sind grundsätzlich Fremden zu erteilen, denen ein Sammelreisepass ausgestellt wurde. Seeleuten derselben Staatsangehörigkeit, die in einer Gruppe von 5 bis 50 Personen reisen, kann nach Maßgabe der Verordnung (EG) Nr.415/2003 über die Erteilung von Visa an der Grenze, einschließlich der Erteilung derartiger Visa an Seeleute auf der Durchreise, ABl. Nr.L64 vom 07.03.2003S. 1, an der Grenze ein Sammelvisum für die Durchreise auf einem gesonderten Blatt erteilt werden.
-(4) Die Behörde hat bei der Beurteilung der nach Abs.1 Z3 zu treffenden Interessensabwägung jeweils vom Zweck sowie von der Dauer des geplanten Aufenthalts des Fremden ausgehend
+- 4. kein Versagungsgrund (Abs. 7) wirksam wird.
+(2) Visa sind befristet zu erteilen. Ihre Gültigkeitsdauer darf jene des Reisedokumentes nicht übersteigen. Die Gültigkeitsdauer des Reisedokumentes soll jene eines Visums um mindestens drei Monate übersteigen.
+(3) Sammelvisa sind grundsätzlich Fremden zu erteilen, denen ein Sammelreisepass ausgestellt wurde. Seeleuten derselben Staatsangehörigkeit, die in einer Gruppe von 5 bis 50 Personen reisen, kann nach Maßgabe der Verordnung (EG) Nr. 415/2003 über die Erteilung von Visa an der Grenze, einschließlich der Erteilung derartiger Visa an Seeleute auf der Durchreise, ABl. Nr. L 64 vom 07.03.2003 S. 1, an der Grenze ein Sammelvisum für die Durchreise auf einem gesonderten Blatt erteilt werden.
+(4) Die Behörde hat bei der Beurteilung der nach Abs. 1 Z 3 zu treffenden Interessensabwägung jeweils vom Zweck sowie von der Dauer des geplanten Aufenthalts des Fremden ausgehend
 - 1. auf seine persönlichen Verhältnisse, insbesondere seine familiären Bindungen, seine finanzielle Situation und gegebenenfalls die Dauer seines bisherigen Aufenthalts im Bundesgebiet und
 - 2. auf öffentliche Interessen, insbesondere die sicherheitspolizeilichen und wirtschaftlichen Belange und die Volksgesundheit
 Bedacht zu nehmen.
 (5) Öffentliche Interessen stehen der Erteilung eines Visums insbesondere dann entgegen, wenn
-- 1. der Fremde nicht über einen alle Risiken abdeckenden Krankenversicherungsschutz verfügt oder er im Gesundheitszeugnis gemäß §23 eine schwerwiegende Erkrankung aufweist;
+- 1. der Fremde nicht über einen alle Risiken abdeckenden Krankenversicherungsschutz verfügt oder er im Gesundheitszeugnis gemäß § 23 eine schwerwiegende Erkrankung aufweist;
 - 2. der Fremde nicht über ausreichende eigene Mittel für seinen Unterhalt und für die Wiederausreise verfügt;
 - 3. der Aufenthalt des Fremden zu einer finanziellen Belastung einer Gebietskörperschaft führen könnte, es sei denn, diese Belastung ergäbe sich aus der Erfüllung eines vor der Einreise bestehenden gesetzlichen Anspruchs;
 - 4. der Aufenthalt des Fremden die öffentliche Ordnung oder Sicherheit gefährden würde;
 - 5. der Aufenthalt des Fremden die Beziehungen der Republik Österreich zu einem anderen Staat beeinträchtigen würde;
-- 6. Grund zur Annahme besteht, der Fremde werde außer im Rahmen von Geschäftsreisen oder in den Fällen des §24 eine Erwerbstätigkeit im Bundesgebiet beabsichtigen;
-- 7. bestimmte Tatsachen die Annahme rechtfertigen, dass der Fremde einer kriminellen Vereinigung oder einer kriminellen Organisation (§§278 und 278a StGB) oder terroristischen Vereinigung (§278b StGB) angehört oder angehört hat;
+- 6. Grund zur Annahme besteht, der Fremde werde außer im Rahmen von Geschäftsreisen oder in den Fällen des § 24 eine Erwerbstätigkeit im Bundesgebiet beabsichtigen;
+- 7. bestimmte Tatsachen die Annahme rechtfertigen, dass der Fremde einer kriminellen Vereinigung oder einer kriminellen Organisation (§§ 278 und 278a StGB) oder terroristischen Vereinigung (§ 278b StGB) angehört oder angehört hat;
 - 8. bestimmte Tatsachen die Annahme rechtfertigen, dass der Fremde durch sein Verhalten, insbesondere durch die öffentliche Beteiligung an Gewalttätigkeiten, durch den öffentlichen Aufruf zur Gewalt oder durch hetzerische Aufforderungen oder Aufreizungen, die nationale Sicherheit gefährdet oder
 - 9. der Fremde öffentlich, in einer Versammlung oder durch Verbreiten von Schriften ein Verbrechen gegen den Frieden, ein Kriegsverbrechen, ein Verbrechen gegen die Menschlichkeit oder terroristische Taten von vergleichbarem Gewicht billigt oder dafür wirbt.
-(6) Die Behörde kann einem Fremden trotz Vorliegens von Tatsachen gemäß Abs.5 Z1, 2 oder 3 ein Visum erteilen, wenn auf Grund einer im öffentlichen Interesse eingegangenen Verpflichtung eines Rechtsträgers im Sinn des §1 Abs.1 des Amtshaftungsgesetzes (AHG), BGBl. Nr.20/1949, oder auf Grund der Verpflichtungserklärung einer Person mit Hauptwohnsitz oder Sitz im Bundesgebiet die Tragung aller Kosten gesichert erscheint, die öffentlichen Rechtsträgern durch den Aufenthalt des Fremden entstehen könnten.
-(7) Die Erteilung eines Visums ist zu versagen (Abs.1 Z4),
+(6) Die Behörde kann einem Fremden trotz Vorliegens von Tatsachen gemäß Abs. 5 Z 1, 2 oder 3 ein Visum erteilen, wenn auf Grund einer im öffentlichen Interesse eingegangenen Verpflichtung eines Rechtsträgers im Sinn des § 1 Abs. 1 des Amtshaftungsgesetzes (AHG), BGBl. Nr. 20/1949, oder auf Grund der Verpflichtungserklärung einer Person mit Hauptwohnsitz oder Sitz im Bundesgebiet die Tragung aller Kosten gesichert erscheint, die öffentlichen Rechtsträgern durch den Aufenthalt des Fremden entstehen könnten.
+(7) Die Erteilung eines Visums ist zu versagen (Abs. 1 Z 4),
 - 1. wenn gegen den Fremden ein rechtskräftiges Aufenthaltsverbot besteht;
 - 2. wenn ein Vertragsstaat einen Zurückweisungsgrund mitgeteilt hat;
 - 3. insoweit dies geboten ist, weil für ein Flugtransit-, Reise- oder Durchreisevisum ein Reisedokument vorgelegt wird, das nicht alle Vertragsstaaten anerkennen;
