@@ -13,22 +13,38 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40111150","since":"2009-10-21","amended_by":"BGBl. II Nr. 340/2009"} -->
+<!-- {"label":"Art. 1","id":"NOR40117423","since":"2010-04-23","amended_by":"BGBl. II Nr. 121/2010"} -->
 
 - 1. im Burgenland:
-Ambulantes Betreuungsangebot
-Psychosozialer Dienst Burgenland GmbH
-Zentrum für seelische Gesundheit Eisenstadt
-Franz Liszt Gasse 1/III
-7000 Eisenstadt
-Psychosozialer Dienst Burgenland GmbH
-Zentrum für seelische Gesundheit Neusiedl/See
-Kardinal Franz König Platz 1
-7100 Neusiedl/See
-Psychosozialer Dienst Burgenland GmbH
-Zentrum für seelische Gesundheit Oberwart
-Wienerstraße 40
-7400 Oberwart
+| Ambulantes Betreuungsangebot |
+| Psychosozialer Dienst Burgenland GmbH |
+| Beratungszentrum und Suchtberatung Eisenstadt |
+| Franz Liszt Gasse 1/III |
+| 7000 Eisenstadt |
+| Psychosozialer Dienst Burgenland GmbH |
+| Beratungszentrum und Suchtberatung Güssing |
+| Umfahrungsstraße 8 |
+| 7540 Güssing |
+| Psychosozialer Dienst Burgenland GmbH |
+| Beratungszentrum und Suchtberatung Jennersdorf |
+| Hans Ponstingl Gasse 11/2-3 |
+| 8380 Jennersdorf |
+| Psychosozialer Dienst Burgenland GmbH |
+| Beratungszentrum und Suchtberatung Mattersburg |
+| Angergasse 1 |
+| 7210 Mattersburg |
+| Psychosozialer Dienst Burgenland GmbH |
+| Beratungszentrum und Suchtberatung Neusiedl/See |
+| Kardinal Franz König Platz 1 |
+| 7100 Neusiedl/See |
+| Psychosozialer Dienst Burgenland GmbH |
+| Beratungszentrum und Suchtberatung Oberwart |
+| Wienerstraße 40 |
+| 7400 Oberwart |
+| Psychosozialer Dienst Burgenland GmbH |
+| Sozialpsychiatrisches Ambulatorium und Suchtberatung Oberpullendorf |
+| Hauptstraße 56 |
+| 7350 Oberpullendorf |
 - 2. in Kärnten:
 | Ambulantes Betreuungsangebot |
 | Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
@@ -305,8 +321,7 @@ Herrengasse 41
 | Ambulantes Betreuungsangebot |
 | Allgemeines Krankenhaus der Stadt Wien - |
 | Universitätsklinik für Psychiatrie |
-| Klinische Abteilung für Allgemeine Psychiatrie |
-| Drogenambulanz |
+| Klinische Abteilung für Allgemeine Psychiatrie Drogenambulanz |
 | Währinger Gürtel 18-20 |
 | 1090 Wien |
 | B.A.S.I.S. – Verein zur Vernetzung psychosozialer Berufsgruppen |
@@ -326,50 +341,44 @@ Herrengasse 41
 | P.A.S.S. – Hilfe bei Suchtproblemen |
 | Lerchenfelder Straße 144-146/3 |
 | 1080 Wien |
-| Sucht- und Drogenkoordination Wien |
-| gemeinnützige GmbH |
-| Ambulatorium für Suchtkranke |
+| Sucht – und Drogenkoordination Wien |
+| gemeinnützige GmbH Ambulatorium für Suchtkranke |
 | Modecenterstraße 16/Döblerhofstraße 10A |
 | 1030 Wien |
-| Sucht- und Drogenkoordination Wien |
-| gemeinnützige GmbH |
-| Institut für Suchtdiagnostik |
+| Sucht – und Drogenkoordination Wien |
+| gemeinnützige GmbH Institut für Suchtdiagnostik |
 | Modecenterstraße 16 |
 | 1030 Wien |
-| Sucht- und Drogenkoordination Wien |
-| gemeinnützige GmbH |
-| Spitalsverbindungsdienst Contact |
+| Sucht – und Drogenkoordination Wien |
+| gemeinnützige GmbH Spitalsverbindungsdienst Contact |
 | Modecenterstraße 16/Döblerhofstraße 10A |
 | 1030 Wien |
 | Verein Dialog |
-| Integrative Suchtberatung (BBZ) |
-| Wassermanngasse 7 |
-| 1210 Wien |
-| Verein Dialog |
-| Integrative Suchtberatung (D10) |
+| Integrative Suchtberatung Gudrunstraße |
 | Gudrunstraße 184/3 |
 | 1100 Wien |
 | Verein Dialog |
-| Integrative Suchtberatung (Hega) |
+| Integrative Suchtberatung Hegelgasse |
 | Hegelgasse 8 |
 | 1010 Wien |
 | Verein Dialog |
-| Sucht und Beschäftigung (NoP) |
+| Integrative Suchtberatung Wassermanngasse |
+| Wassermanngasse 7 |
+| 1210 Wien |
+| Verein Dialog |
+| Sucht und Beschäftigung |
 | Gudrunstraße 184/2 |
 | 1100 Wien |
 | Verein Wiener Sozialprojekte |
 | Rotenmühlgasse 26 |
 | 1120 Wien |
 | Stationäres Betreuungsangebot |
-| Allgemeines Krankenhaus der Stadt Wien - |
-| Universitätsklinik für Psychiatrie |
-| Klinische Abteilung für Allgemeine Psychiatrie |
-| Intensivstation 4C |
+| Allgemeines Krankenhaus der Stadt Wien- |
+| Universitätsklinik für Psychiatrie Klinische Abteilung für Allgemeine Psychiatrie Intensivstation 4C |
 | Währinger Gürtel 18-20 |
 | 1090 Wien |
 | Anton-Proksch-Institut Klinikum |
-| Abteilung V - Drogenabteilung |
-| Entzugsstation und Kurzzeittherapie |
+| Abteilung V – Drogenabteilung Entzugsstation und Kurzzeittherapie |
 | Breitenfurter Straße 517 |
 | 1230 Wien |
 | Drogeninstitut des Sozialmedizinischen Zentrums |
@@ -380,4 +389,3 @@ Herrengasse 41
 | Evangelisches Haus Hadersdorf - WOBES |
 | Mauerbachstraße 34 |
 | 1140 Wien |
-Diese Kundmachung ersetzt die Kundmachung BGBl.II Nr.379/1997, zuletzt geändert durch BGBl.II Nr.344/2007.
