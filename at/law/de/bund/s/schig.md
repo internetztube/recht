@@ -19,7 +19,7 @@ language_status: "official"
 § 2. Mit Ablauf des 31. Dezember 2004 wird die auf Grund der gesetzlichen Anordnung des § 1 in der Stammfassung errichtete Schieneninfrastrukturfinanzierungs-Gesellschaft mbH in sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften durch Abspaltung der den Aufgaben gemäß § 3 Abs. 1 Z 1 bis 5 zuzuordnenden Vermögensgegenständen und Schulden gespalten und eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital von zwei Millionen Euro mit dem Sitz in Wien und mit der Firma „Schieneninfrastruktur-Dienstleistungsgesellschaft mbH“ gegründet (Abspaltung zur Neugründung), wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071747","since":"2005-12-31","amended_by":"BGBl. I Nr. 163/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40117137","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
 
 **Aufgaben**
 § 3. (1) Der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH obliegt insbesondere:
@@ -28,7 +28,9 @@ language_status: "official"
 - 3. die Besorgung aller Geschäfte und Tätigkeiten, die der diskriminierungsfreien Entwicklung und Verbesserung des Eisenbahnwesens sowie neuer Eisenbahntechnologien auf dem Schienennetz dienen, sowie alle damit zusammenhängenden Geschäfte und Tätigkeiten, die das Ergebnis der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH verbessern helfen sowie die Mitwirkung bei der Koordinierung aller Forschungs- und Entwicklungsmaßnahmen für den Schienenbereich;
 - 4. Die Besorgung aller Geschäfte und Tätigkeiten einer akkreditierten Prüfstelle (benannten Stelle) auf dem Gebiete des Eisenbahnwesens;
 - 5. nach Übertragung durch ein Eisenbahninfrastrukturunternehmen die Aufgabe einer Zuweisungsstelle gemäß dem 6. Teil des Eisenbahngesetzes 1957;
-- 6. die Geschäftsführung der Sachverständigenkommission gemäß § 48 Abs. 4 Eisenbahngesetz 1957.
+- 6. die Geschäftsführung der Sachverständigenkommission gemäß § 48 Abs. 4 Eisenbahngesetz 1957;
+- 7. die Wahrnehmung der Zuständigkeit gemäß § 130 des Eisenbahngesetzes 1957;
+- 8. die Wahrnehmung der Aufgaben zur Errichtung und Verwaltung von Registern, wie sie der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH gemäß dem Eisenbahngesetz 1957 oder in einer in Durchführung des Eisenbahngesetzes 1957 ergehenden Verordnung übertragen sind.
 (2) Die zur Erfüllung ihrer Aufgaben notwendigen Informationen sind von den betreffenden Gesellschaften zeitgerecht, projektsbezogen und vollständig an die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH zu übermitteln.
 
 ## § 4
