@@ -13,7 +13,7 @@ language_status: "official"
 # Marktordnungs-Überleitungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109946","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40117096","since":"2010-04-23","amended_by":"BGBl. I Nr. 23/2010"} -->
 
 **Weitergeltung von Verordnungen**
 § 1. (1) Soweit nicht im Nachstehenden angeführte, auf Grund des Abschnitts F des MOG (Marktordnungsgesetz 1985 – MOG, BGBl. Nr. 210) erlassene Verordnungen als Bundesgesetz in Geltung bleiben, werden alle auf Grund des Abschnitts F des MOG erlassenen Verordnungen aufgehoben.
@@ -23,7 +23,7 @@ language_status: "official"
 - 3. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Registrierung von Verträgen über die Vermehrung von Saatgut in Drittländern, BGBl. Nr. 99/1995 in der Fassung BGBl. II Nr. 108/1999,
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
 - 5. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 6. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Überwachung der Verwendung und/oder Bestimmung von Getreide aus Interventionsbeständen zur Ausfuhr oder zur Verarbeitung zu bestimmten Erzeugnissen (Getreide-Überwachungsverordnung - GÜV), BGBl. Nr. 575/1995,
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 23/2010)
 - 7. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Anerkennung von Erzeugergemeinschaften und deren Vereinigungen, BGBl. Nr. 726/1995 in der Fassung BGBl. II Nr. 351/1999,
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
 - 9. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
@@ -84,6 +84,7 @@ Diese Bestimmungen sind weiterhin auf jene in Betracht kommenden Maßnahmen anwe
 - 9. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Durchführung der Intervention von Getreide (Getreide-Interventionsverordnung 2004), BGBl. II Nr. 412, in der Fassung BGBl. II Nr. 50/2006.
 Diese Bestimmungen sind weiterhin auf Sachverhalte anwendbar, die sich bis zum 31. August 2008 verwirklicht haben.
 (8) Die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über eine auf ein geographisches Informationssystem gestützte Flächenidentifizierung (INVEKOS-GIS-Verordnung), BGBl. II Nr. 335/2004, bleibt bis 31. Juli 2009 als Bundesgesetz in Geltung.
+(9) Die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Überwachung der Verwendung und/oder Bestimmung von Getreide aus Interventionsbeständen zur Ausfuhr oder zur Verarbeitung zu bestimmten Erzeugnissen (Getreide-Überwachungsverordnung – GÜV), BGBl. Nr. 575/1995, bleibt bis 31. Juli 2010 als Bundesgesetz in Geltung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40089442","since":"2007-07-01"} -->
