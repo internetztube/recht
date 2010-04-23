@@ -67,11 +67,12 @@ language_status: "official"
 - 2. des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12081709","since":"1994-01-01"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40117068","since":"2010-04-23","amended_by":"BGBl. I Nr. 21/2010"} -->
 
 **Gebühren**
 § 6. (1) In Verwaltungsverfahren nach den Zuständigkeiten gemäß § 2 Abs. 1 bis 3 sind die Allgemeinen Verwaltungsverfahrensgesetze mit Ausnahme der §§ 77 und 78 Allgemeines Verwaltungsverfahrensgesetz, BGBl. Nr. 51/1991, anzuwenden.
 (2) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Finanzen für die von der Austro Control GmbH durchzuführenden Verwaltungsverfahren (Abs. 1) eine Gebührenordnung zu erlassen, in der die gebührenpflichtigen Tatbestände und die Höhe der Gebühren festzulegen sind. Der Ermittlung der Höhe der Gebühren ist das Kostendeckungsprinzip zugrunde zu legen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen mit Wirkung zum 1. Jänner 2011 und danach jährlich jeweils mit Wirkung zum 1. Jänner auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder des an seine Stelle tretenden Index die in der gemäß Abs. 2 zu erlassenden Gebührenordnung festgesetzten Gebühren mit Verordnung anzupassen. Dies hat durch Heranziehung des (auf eine Dezimalstelle berechneten) vom Statistischen Amt der Europäischen Gemeinschaften (EUROSTAT) für den Monat Juli des Jahres vor Inkrafttreten der Verordnung veröffentlichten Jahresdurchschnittes der Änderungsrate zu erfolgen. Die errechneten Beträge sind jeweils auf volle Euro zu runden.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12081710","since":"1994-01-01"} -->
@@ -171,13 +172,14 @@ ein Entgelt zu leisten, dem das Kostendeckungsprinzip zugrunde zu legen ist. Die
 § 16. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes beim Bundesamt für Zivilluftfahrt anhängige Verfahren nach § 146 Luftfahrtgesetz sind von der Austro Control GmbH fortzuführen.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR40059869","since":"2004-12-31","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40117069","since":"2010-04-23","amended_by":"BGBl. I Nr. 21/2010"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit Ausnahme seiner §§ 1, 4, 12 und 16 am 1. Jänner 1994 in Kraft.
 (2) Die §§ 2 Abs. 1, 4 Abs. 1 und 3 und 5 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 656/1994 treten am 1. Jänner 1994 in Kraft.
 (3) § 4 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/1997 tritt mit 1. Jänner 1996 in Kraft.
 (4) Die §§ 2 Abs. 1, 8 Abs. 3 und 4, 8a samt Überschrift sowie § 18, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2004, treten mit 1. Jänner 2005 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2004, dürfen bereits vor dem 1. Jänner 2005 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+(5) § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2010 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR40059870","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
