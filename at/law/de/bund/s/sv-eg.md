@@ -13,14 +13,14 @@ language_status: "official"
 # Sozialversicherungs-Ergänzungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111328","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40134494","since":"2010-05-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) In diesem Bundesgesetz bedeuten die Ausdrücke
 - 1. „Verordnung“
-die Verordnung (EWG) Nr. 1408/71 des Rates über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, in der für Österreich jeweils geltenden Fassung;
+die Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit in der für Österreich jeweils geltenden Fassung;
 - 2. „Durchführungsverordnung“
-die Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der sozialen Sicherheit für Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, in der für Österreich jeweils geltenden Fassung;
+die Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit in der für Österreich jeweils geltenden Fassung;
 - 3. „ASVG“
 das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung;
 - 4. „GSVG“
@@ -42,10 +42,22 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 In Fällen von landwirtschaftlichen Teilflächen eines österreichischen Betriebes, die keine organisatorische Einheit bilden, ist der Bildung des Versicherungswertes nach § 23 Abs. 3 BSVG durch den zuständigen österreichischen Träger der unter Heranziehung der Daten gleichgelagerter Betriebe in Österreich (§§ 29 bis 50 des Bewertungsgesetzes 1955) ermittelte Ertragswert zu Grunde zu legen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108117","since":"1994-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40134496","since":"2010-05-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
-**Schutz bestehender Rechte in der Krankenversicherung der Rentner**
-§ 3. Führt die Anwendung des Art. 28 oder 28a der Verordnung dazu, daß ein Bezieher einer Rente nach den österreichischen Rechtsvorschriften, der im Gebiet eines anderen Staates wohnt, für den die Verordnung gilt, den ihm nach einem von Österreich geschlossenen Abkommen über Soziale Sicherheit eingeräumten Anspruch auf Leistungen bei Krankheit oder Mutterschaft verliert, so ist diese Person für die Anwendung der Verordnung weiterhin so zu behandeln, als bestünde für sie ein Anspruch auf Leistungen nach den österreichischen Rechtsvorschriften, solange sie im Gebiet dieses anderen Staates wohnt.
+**Rückwirkende Neufeststellung von Ansprüchen**
+§ 3. Art. 87 Abs. 6 der Verordnung ist so anzuwenden, dass auch Anträge nach Art. 87 Abs. 5 der Verordnung, die erst nach den in dieser Bestimmung erwähnten zwei Jahren gestellt werden, die rückwirkende Neufeststellung mit dem Beginn der Anwendung dieser Verordnung auslösen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40134504","since":"2010-05-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Verbindungsstelle**
+§ 4. (1) Der Hauptverband ist Verbindungsstelle für die Kranken-, Unfall- und Pensionsversicherung, soweit sie von den zum Hauptverband zusammengefassten Sozialversicherungsträgern durchgeführt wird. Er hat in dieser Funktion alle Rechte und Pflichten, die sich aus den Sozialversicherungsgesetzen gegenüber diesen Sozialversicherungsträgern ergeben.
+(2) Der Hauptverband ist auch Verbindungsstelle für die nicht unter Abs. 1 fallenden Systeme der sozialen Sicherheit, sofern sie von Art. 3 Abs. 1 lit. a bis g der Verordnung erfasst werden und durch Bundesgesetz eingerichtet sind. Er besorgt diese Aufgabe im übertragenen Wirkungsbereich und ist dabei an die Weisungen des zuständigen obersten Verwaltungsorgans gebunden.
+(3) Ob und inwieweit der Hauptverband für landesgesetzlich eingerichtete Rechtsträger von Systemen der sozialen Sicherheit, die von Art. 3 Abs. 1 lit. a bis g der Verordnung erfasst werden, als Verbindungsstelle tätig ist, richtet sich nach landesgesetzlichen Bestimmungen.
+(4) Der Hauptverband ist auch Verbindungsstelle für privatrechtlich eingerichtete Rechtsträger von Systemen der sozialen Sicherheit, die von Art. 3 Abs. 1 lit. a bis g der Verordnung erfasst werden. Er besorgt diese Aufgabe im übertragenen Wirkungsbereich und ist dabei an die Weisungen des zuständigen obersten Verwaltungsorgans gebunden.
+(5) Der Hauptverband kann im Rahmen seiner Funktion als Verbindungsstelle ergänzende Vereinbarungen nach Art. 9 der Durchführungsverordnung schließen, verändern oder beenden. Er besorgt diese Aufgabe, soweit Angelegenheiten der Abs. 2 bis 4 betroffen sind, im übertragenen Wirkungsbereich und ist dabei an die Weisungen des zuständigen obersten Verwaltungsorgans gebunden.
+(6) Der Hauptverband hat seine Organisation als Verbindungsstelle nach dem EGovernment-Gesetz, BGBl. I Nr. 10/2004, sowie im Rahmen der Bestimmungen über das Bürgerservice- bzw. Unternehmensserviceportal des Bundes nach dem Unternehmensserviceportalgesetz, BGBl. I Nr. 52/2009, so aufzubauen und zu führen, dass unterschiedliche Anforderungen oder Weisungen nach den Abs. 2 bis 5 seine Tätigkeit für die hievon nicht betroffenen Institutionen nicht beeinträchtigen. Er ist im Rahmen seiner Tätigkeit als Verbindungsstelle Dienstleister nach § 4 Z 5 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, für die jeweils sachlich zuständigen Träger und nicht berechtigt, die ihm im Sinne von § 4 Z 11 DSG 2000 überlassenen Daten inhaltlich zu verändern oder Entscheidungen über Ansprüche zu treffen. Er hat Geldbeträge und andere Mittel, die ihm im Rahmen seiner Tätigkeit nach den Abs. 2 bis 5 zur Verrechnung mit anderen Trägern zukommen, getrennt vom sonstigen Vermögen zu verwalten und den jeweils berechtigten Stellen auf deren Anforderung jährlich Rechnung zu legen.
+(7) Die Abs. 1 bis 6 gelten auch für die Tätigkeiten bzw. Rechte und Pflichten des Hauptverbandes auf der Grundlage von Abkommen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12108120","since":"1994-01-01"} -->
@@ -83,10 +95,11 @@ In Fällen von landwirtschaftlichen Teilflächen eines österreichischen Betrieb
 sind den Trägern der Sozialversicherung von der Bundesgesundheitsagentur gemäß Art. 45 Abs. 2 Z 2 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens in dem Ausmaß zu ersetzen, als diese Kosten einen bestimmten Betrag übersteigen. Die vorläufigen und endgültigen Beträge ergeben sich in analoger Anwendung der Valorisierungsbestimmungen gemäß Art. 21 Abs. 6 Z 2 und 3 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens. Die Träger der Sozialversicherung haben die Aufwendungen in diesen Fällen jeweils unverzüglich an den Hauptverband der österreichischen Sozialversicherungsträger zu melden. Der Hauptverband hat laufend die Entwicklung der Aufwendungen zu überwachen und halbjährlich aktuell über Art und Umfang der gemäß Abs. 2 für Anstaltspflege im Ausland erbrachten Leistungen der Bundesgesundheitskommission zu berichten. Er hat gegebenenfalls die Erstattung aus den Mitteln der Bundesgesundheitsagentur im Namen der betroffenen Träger geltend zu machen. Die Erstattungen aus den Mitteln der Bundesgesundheitsagentur sind am Ende des Jahres der Geltendmachung an die betroffenen Träger im Verhältnis der insgesamt in diesen Fällen aufgewendeten Beträge zu überweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12108122","since":"1994-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40134501","since":"2010-05-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
-**Währungsumrechnung**
-§ 8. In jenen Fällen, in denen die Verordnung nicht anzuwenden ist, gilt für die Umrechnung der Landeswährung eines Staates, für den die Verordnung gilt, Art. 107 der Durchführungsverordnung entsprechend.
+**Berechnung der Pension nach einem bilateralen Abkommen**
+§ 8. (1) Wird nach einem bilateralen Abkommen vorgesehen, dass die österreichische Pension in jenen Fällen, in denen ein Anspruch nur unter Zusammenrechnung der Versicherungszeiten besteht, nach dem dafür vorgesehenen nationalen Recht zu berechnen ist, so hat der zuständige österreichische Träger die Leistung unter Anwendung der Verordnung in der für Österreich am 1. Mai 2010 in Kraft getretenen Fassung zu berechnen, wobei die Versicherungszeiten des jeweiligen anderen Vertragsstaates wie Versicherungszeiten eines anderen Mitgliedstaates der Europäischen Union zu berücksichtigen sind.
+(2) Abweichend von Abs. 1 sind Kindererziehungszeiten nur nach Maßgabe der österreichischen Rechtsvorschriften bei der Leistungsberechnung zu berücksichtigen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12108123","since":"1994-01-01"} -->
