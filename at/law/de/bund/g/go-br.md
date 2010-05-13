@@ -154,6 +154,11 @@ Auch alle von Organen der Europäischen Union den nationalen Parlamenten der Mit
 (8) Der Präsident des Bundesrates hat für die unverzügliche Übermittlung der Stellungnahmen an den Bundeskanzler, den Bundesminister für auswärtige Angelegenheiten und an das zuständige Mitglied der Bundesregierung zu sorgen. Wenn der EU-Ausschuß nichts anderes beschließt, sind Stellungnahmen weiters an alle Mitglieder des Bundesrates, den Präsidenten des Nationalrates, die Landtage, die Landeshauptmänner sowie an die in Österreich gewählten Mitglieder des Europäischen Parlaments zu verteilen.
 (9) Über die Verhandlungen des EU-Ausschusses werden - sofern der Ausschuß nicht anderes beschließt oder ein Verlangen gemäß § 13a Abs. 2 gestellt wurde - auszugsweise Darstellungen verfaßt, welche dem Amtlichen Protokoll angeschlossen werden. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
 
+## § 13c
+<!-- {"label":"§ 13c","id":"NOR40117702","since":"2010-05-13","amended_by":"BGBl. I Nr. 27/2010"} -->
+
+§13c. In Angelegenheiten des Subsidiaritätsprüfungsverfahrens gemäß dem Vertrag von Lissabon ermächtigt der Bundesrat den EU-Ausschuss, in seinem Namen begründete Stellungnahmen zu beschließen, die der Präsident gemäß § 7 Abs. 3 der Europäischen Kommission übermittelt.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12012500","since":"1988-07-01"} -->
 
@@ -744,9 +749,10 @@ Auch alle von Organen der Europäischen Union den nationalen Parlamenten der Mit
 § 71. Wer zur Teilnahme an den Verhandlungen berechtigt ist, kann den Präsidenten ersuchen, den Ruf „zur Sache“ oder „zur Ordnung“ zu erteilen. Dies gilt auch für einen nachträglichen Ordnungsruf gemäß § 70 Abs. 3.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12012587","since":"1988-07-01"} -->
+<!-- {"label":"§ 72","id":"NOR40117701","since":"2010-05-13","amended_by":"BGBl. I Nr. 27/2010"} -->
 
 **VIII. Schlußbestimmungen**
 **Inkrafttreten und Aufhebung bisheriger Vorschriften**
-§72. (1) Diese Geschäftsordnung tritt mit 1.Juli 1988 in Kraft.
-(2) Mit dem Inkrafttreten dieser Geschäftsordnung verliert die Geschäftsordnung des Bundesrates (GO - BR) auf Grund des Beschlusses des Bundesrates vom 19.Dezember 1984, BGBl. Nr.554, ihre Wirksamkeit.
+§ 72. (1) Diese Geschäftsordnung tritt mit 1. Juli 1988 in Kraft.
+(2) Mit dem Inkrafttreten dieser Geschäftsordnung verliert die Geschäftsordnung des Bundesrates (GO - BR) auf Grund des Beschlusses des Bundesrates vom 19. Dezember 1984, BGBl. Nr. 554, ihre Wirksamkeit.
+(3) § 13c tritt zu dem Zeitpunkt außer Kraft, zu dem verfassungsrechtliche Bestimmungen über die Durchführung des Vertrages von Lissabon in Kraft getreten sind.
