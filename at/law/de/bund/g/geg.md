@@ -192,7 +192,7 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40105127","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 19a","id":"NOR40118077","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 §19a. (1) §6 Abs.1 und §14 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 treten mit 1.Mai 1996 in Kraft.
 (2) §1 Z2 bis 4, §2 Abs.2, §6 Abs.1, §6a, §7 Abs.2 und 7, §9 Abs.1 bis 4, §11 Abs.3 und 4, §13 Abs.1a, §14a und §18 Abs.2 Z1 in der Fassung des Bundesgesetzes BGBl.I Nr.131/2001 treten mit 1.Jänner 2002 in Kraft. §9 Abs.1 bis 4 in der Fassung des Bundesgesetzes BGBl.I Nr.131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31.Dezember 2001 eingebracht wird.
@@ -201,6 +201,7 @@ Insbesondere verlieren ihre Wirksamkeit:
 (5) §14 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.104/2006 tritt mit 18.August 2006 in Kraft; in ihrer dadurch geänderten Fassung ist diese Gesetzesbestimmung auf alle Eingaben anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 17.August 2006 begründet wird.
 (6) §§6 und 7 jeweils in der Fassung des Budgetbegleitgesetzes2007, BGBl.I Nr.24, treten mit 1.Juli 2007 in Kraft. In seiner dadurch geänderten Fassung ist §6 auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 30.Juni 2007 begründet wurde. §7 Abs.2 ist in seiner durch dieses Bundesgesetz geänderten Fassung auf Berichtigungsanträge anzuwenden, die nach dem 30.Juni 2007 erhoben werden.
 (7) §1 Z5 in der Fassung des 2. Gewaltschutzgesetzes, BGBl.I Nr.40/2009, tritt mit 1.Juni 2009 in Kraft.
+(8) §14a in der Fassung des Bundesgesetzes BGBl.I Nr.29/2009 tritt mit 1.Juli 2010 in Kraft und ist auf alle Insolvenzverfahren anzuwenden, die nach dem 30.Juni 2010 eröffnet werden. Wird das Insolvenzverfahren wieder aufgenommen (§158 Abs.2 IO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
