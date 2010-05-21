@@ -123,20 +123,19 @@ in den übrigen Fällen
 (5) Insolvenz-Entgelt gebührt im Fall eines Beschlusses nach §1 Abs.1 Z3 bis 6, soweit nicht anderes bestimmt ist, für laufendes Entgelt einschließlich der gebührenden Sonderzahlungen, die bis zum Ende des dritten Monats entstanden sind, der auf den Stichtag (§3 Abs.1) folgt.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40099572","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 3b","id":"NOR40118094","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Für weitere Ansprüche**
-§3b. Insolvenz-Entgelt gebührt - mit Ausnahme der Ansprüche auf laufendes Entgelt einschließlich der gebührenden Sonderzahlungen
-- - für folgende gesicherte Ansprüche:
-  - 1. für Ansprüche, sofern diese spätestens bis zum Ablauf der jeweiligen Frist nach §3a Abs.2 Z1 bis 4, Abs.3 oder 5 entstanden sind;
-  - 2. für Ansprüche, sofern spätestens bis zum Ablauf der jeweiligen Frist nach §3a Abs.2 Z1 bis 4, Abs.3 oder 5
-    - a) die Kündigung des Arbeitsverhältnisses ausgesprochen,
-    - b) die einvernehmliche Lösung des Arbeitsverhältnisses vereinbart,
-    - c) die vorzeitige Auflösung des Arbeitsverhältnisses ausgesprochen oder
-    - d) bei einem, einen besonderen Kündigungs- und Entlassungsschutz genießenden Arbeitnehmer die Klage auf Zustimmung zur Kündigung oder vorzeitigen Auflösung beim zuständigen Gericht erhoben bzw. die Zustimmung zur Kündigung oder vorzeitigen Auflösung des Arbeitsverhältnisses bei der zuständigen Behörde beantragt wurde;
-  - 3. für Ansprüche aus der Beendigung des Arbeitsverhältnisses bei Fortführung des Unternehmens nach der Berichtstagsatzung bis zur Aufhebung des Konkurses oder innerhalb des Erfüllungszeitraumes eines von den Gläubigern angenommenen Zwangsausgleichs oder Ausgleichs, wenn der Arbeitnehmer wegen der ungebührlichen Schmälerung oder Vorenthaltung des ihm zukommenden Entgelts seinen berechtigten vorzeitigen Austritt erklärt, sofern die Voraussetzungen für die Ausfallshaftung nach §3a Abs.4 vorliegen;
-  - 4. für Ansprüche aus der Beendigung des Arbeitsverhältnisses, die bis zur Aufhebung des Konkurses oder innerhalb des Erfüllungszeitraumes eines von den Gläubigern angenommenen Zwangsausgleichs oder Ausgleichs entstehen, sofern das Arbeitsverhältnis aus anderen Gründen als gemäß Z3 gelöst wird und die Voraussetzungen für die Ausfallshaftung nach §3a Abs.4 vorliegen;
-  - 5. für Kosten gemäß §1 Abs.2 Z4.
+§ 3b. Insolvenz-Entgelt gebührt mit Ausnahme der Ansprüche auf laufendes Entgelt einschließlich der gebührenden Sonderzahlungen für folgende gesicherte Ansprüche:
+- 1. für Ansprüche, sofern diese spätestens bis zum Ablauf der jeweiligen Frist nach § 3a Abs. 2 Z 1 bis 4, Abs. 3, 5 oder 6 entstanden sind;
+- 2. für Ansprüche, sofern spätestens bis zum Ablauf der jeweiligen Frist nach § 3a Abs. 2 Z 1 bis 4, Abs. 3, 5 oder 6
+  - a) die Kündigung des Arbeitsverhältnisses ausgesprochen,
+  - b) die einvernehmliche Lösung des Arbeitsverhältnisses vereinbart,
+  - c) die vorzeitige Auflösung des Arbeitsverhältnisses ausgesprochen oder
+  - d) bei einem, einen besonderen Kündigungs- und Entlassungsschutz genießenden Arbeitnehmer die Klage auf Zustimmung zur Kündigung oder vorzeitigen Auflösung beim zuständigen Gericht erhoben bzw. die Zustimmung zur Kündigung oder vorzeitigen Auflösung des Arbeitsverhältnisses bei der zuständigen Behörde beantragt wurde;
+- 3. für Ansprüche aus der Beendigung des Arbeitsverhältnisses bei Fortführung des Unternehmens nach der Berichtstagsatzung bis zur Aufhebung des Insolvenzverfahrens, wenn der Arbeitnehmer wegen der ungebührlichen Schmälerung oder Vorenthaltung des ihm zukommenden Entgelts seinen berechtigten vorzeitigen Austritt erklärt, sofern die Voraussetzungen für die Ausfallshaftung nach § 3a Abs. 4 vorliegen;
+- 4. für Ansprüche aus der Beendigung des Arbeitsverhältnisses, die bis zur Aufhebung des Insolvenzverfahrens entstehen, sofern das Arbeitsverhältnis aus anderen Gründen als gemäß Z 3 gelöst wird und die Voraussetzungen für die Ausfallshaftung nach § 3a Abs. 4 vorliegen;
+- 5. für Kosten gemäß § 1 Abs. 2 Z 4.
 
 ## § 3c
 <!-- {"label":"§ 3c","id":"NOR40099573","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
@@ -184,7 +183,7 @@ unbeachtlich ist, ob eine Verfügung gemäß § 7 Abs. 3 Z 1 bis 3 BPG erfolgt o
 (5) Der Insolvenz-Entgelt-Fonds, die IEF-Service GmbH und die gemäß Abs.1 bis 3 zuständigen Geschäftsstellen sind ermächtigt, im Zuge des Verfahrens nach diesem Bundesgesetz anfallende Daten im Sinne des Datenschutzgesetzes2000, BGBl.I Nr.165/1999, zum Zweck des automationsunterstützten Datenverkehrs zu ermitteln und zu verarbeiten. Daten im vorstehenden Sinn sind Name und Anschrift des Anspruchsberechtigten, im Falle einer Rechtsvertretung die des Rechtsvertreters, Name bzw. Firmenbezeichnung des Arbeitgebers samt Anschrift einschließlich der Angabe der Wirtschaftsklasse, die Bezeichnung des Gerichtes und der Insolvenz nach §1 Abs.1 samt Aktenzeichen, die Ansprüche (Höhe des Bruttoanspruches, der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung und der gesetzlichen Abzüge) einschließlich ihrer zeitlichen Lagerung und arbeitsrechtlichen Qualifikation, für die Insolvenz-Entgelt beantragt wird, der als Insolvenz-Entgelt zugesprochene Betrag einschließlich dessen insolvenzrechtlichen Ranges und allfällige bereits zuerkannte Vorschüsse hierauf sowie bei Berücksichtigung von Pfändungen nach §7 Abs.6 bzw. §8 Abs.1 und von Vorschussrückzahlungen nach §16 Abs.2 und 4 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr.609/1977, die Anschrift bzw. Bezeichnung des betreibenden Gläubigers bzw. die Bezeichnung der regionalen Geschäftsstelle des Arbeitsmarktservice und die errechneten Beträge sowie bei Pfändungen auch Bezeichnung und Aktenzeichen des Gerichtes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40108849","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40118098","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Antrag**
 §6. (1) Der Antrag auf Insolvenz-Entgelt ist bei sonstigem Ausschluss jeweils binnen sechs Monaten ab Eröffnung eines Insolvenzverfahrens nach §1 Abs.1 oder eines Sekundärinsolvenzverfahrens nach Art.3 Abs.3 der EU-Insolvenzverordnung im Inland oder binnen sechs Monaten ab Kenntnis von einem Beschluss nach §1 Abs.1 Z3 bis 6 zu stellen. Diese Frist beginnt neuerlich zu laufen, wenn
@@ -197,7 +196,7 @@ unbeachtlich ist, ob eine Verfügung gemäß § 7 Abs. 3 Z 1 bis 3 BPG erfolgt o
 Ist der Antrag auf Insolvenz-Entgelt nach Ablauf der in Frage kommenden vorstehenden Frist gestellt worden, so sind von Amts wegen die Rechtsfolgen der Fristversäumung bei Vorliegen von berücksichtigungswürdigen Gründen nachzusehen.
 Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehmer billigerweise die Kenntnis von der Eröffnung des Insolvenzverfahrens nach §1 Abs.1 nicht zugemutet werden konnte oder ihm die betragsmäßige Angabe seiner Ansprüche nicht rechtzeitig möglich war. Eine solche Nachsicht ist nicht mehr möglich, wenn seit der Eröffnung des Insolvenzverfahrens bzw. seit dem Beschluß nach §1 Abs.1 Z3 bis 6 mehr als drei Jahre verstrichen sind.
 (2) Der Antrag ist mit einem bundeseinheitlich aufgelegten Formular zu stellen; nach Maßgabe der technischen Möglichkeiten kann dieses oder ein inhaltlich übereinstimmendes Formular auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden. In ihm sind der Betrag der Forderung (Höhe des Bruttoanspruches, der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung und der gesetzlichen Abzüge, die von anderen öffentlich-rechtlichen Körperschaften im Insolvenzverfahren geltend zu machen sind) und die Tatsachen, auf die sie sich gründet, anzugeben, die Beweismittel, die zum Nachweis der behaupteten Forderung beigebracht werden, zu bezeichnen und bei Forderungen, über die ein Rechtsstreit anhängig war oder ist, auch das Prozessgericht und das Aktenzeichen anzugeben und ein allenfalls vorhandener Exekutionstitel anzuschließen. Wenn der Konkurs eröffnet wurde und der gesicherte Anspruch Gegenstand der Anmeldung ist, sind ein Stück der Forderungsanmeldung (§103 KO) und Abschriften der ihr angeschlossenen Urkunden beizufügen.
-(3) Die Geschäftsstelle hat die Forderungen in ein Verzeichnis einzutragen (Forderungsverzeichnis). Die Forderungen sind nur dann gruppenweise entsprechend den Vorschriften der Konkursordnung zu verzeichnen, wenn ein Konkursverfahren anhängig ist. Das Forderungsverzeichnis ist dem Arbeitgeber, bei Anhängigkeit eines Konkursverfahrens dem Masseverwalter, in zweifacher Ausfertigung zuzustellen. Dem Masseverwalter sind überdies die Anträge und ihre Beilagen zu übersenden, soweit sie sich auf Forderungen beziehen, die nicht Gegenstand der Anmeldung (§103 KO) sind.
+(3) Die Übermittlung des Forderungsverzeichnisses an den zuständigen Verwalter kann auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen. Dies gilt in der Folge auch für dessen Stellungnahme an die Geschäftsstelle.
 (4) Ist ein Konkursverfahren nicht anhängig, so hat der Arbeitgeber binnen 14 Tagen ab eigenhändiger Zustellung einer Aufforderung der Geschäftsstelle oder des Gerichts zu jeder Forderung eine bestimmte Erklärung über ihre Richtigkeit und Höhe nach Maßgabe des §3 Abs.1 erster Satz abzugeben; Vorbehalte sind unzulässig. Dem Arbeitgeber ist hiezu auf sein Verlangen Einsicht in die Anträge und ihre Beilagen zu gewähren.
 (5) Ist ein Konkursverfahren anhängig, so hat der Masseverwalter die Erklärung nach Abs.4 abzugeben. Die Erklärungsfrist kann auf Antrag des Masseverwalters verlängert werden, wenn die zur Überprüfung notwendigen Aufzeichnungen des Gemeinschuldners nicht vorhanden oder mangelhaft sind oder sonst die Abgabe der Erklärung binnen 14 Tagen unzumutbar ist. Soweit die Forderung Gegenstand der Anmeldung ist, tritt an die Stelle der befristeten Erklärung nach Abs.4 die unverzügliche Übersendung eines Auszugs (einer Abschrift) aus dem Anmeldeverzeichnis (§108 KO) durch den Masseverwalter.
 (6) Die Abs.2 bis 5 sind bei Anhängigkeit eines Ausgleichsverfahrens sinngemäß anzuwenden; an die Stelle des Masseverwalters tritt der Ausgleichsverwalter.
@@ -283,7 +282,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 - 5. vor Erlassung von Richtlinien des Insolvenz-Entgelt-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach §11 übergegangene Forderungen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40118110","since":"2009-09-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 13a","id":"NOR40118104","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung**
 § 13a. (1) Der Anspruch des Arbeitnehmers auf Insolvenz-Entgelt umfaßt auch die auf den Dienstnehmer entfallenden Beitragsanteile zur gesetzlichen Sozialversicherung.
@@ -493,6 +492,18 @@ Diese Mittel sind auf die gemäß Abs. 1 erster Satz zur Verfügung zu stellende
 
 **Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 148/2009**
 § 24. § 13e Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2009 tritt rückwirkend mit 15. Dezember 2009 in Kraft.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40118111","since":"2010-05-21"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 29/2010**
+§ 25. (1) § 1, § 3 Abs. 1, § 3a samt Überschriften, § 3c, § 4 samt Überschrift, § 5, § 6 Abs. 1, Abs. 2, Abs. 3 erster und zweiter Satz und Abs. 4 bis Abs. 7, § 7, § 9, § 10, § 11, § 13 Abs. 5, § 13a Abs. 2 und Abs. 4, § 13b, § 14 Abs. 2 und § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 treten mit 1. Juli 2010 in Kraft und sind auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden, die nach dem 30. Juni 2010 gefasst werden.
+(2) § 1a Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 mit der Maßgabe in Kraft, dass diese Bestimmungen auf Klagen von Anspruchsberechtigten gegen Erben anzuwenden sind, die nach dem 30. Juni 2010 bei Gericht eingebracht werden.
+(3) § 13a Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt nach Maßgabe des § 635 Abs. 1 ASVG (BGBl. I Nr. 91/2008) in Kraft. (Anm. 1)
+(4) Die Überschriften vor § 1a und § 10, § 6 Abs. 2, Abs. 3 dritter und vierter Satz sowie § 13 Abs. 8 und § 14 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 treten mit 1. Juli 2010 in Kraft.
+(5) § 2a samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2010 tritt mit Ablauf des 30. Juni 2010 mit der Maßgabe außer Kraft, dass diese Bestimmung weiterhin auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden ist, die vor dem 1. Juli 2010 gefasst werden.
+(_______
+Anm. 1: vgl. BGBl. II Nr. 216/2009)
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->

@@ -326,7 +326,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40115095","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40118124","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -353,9 +353,9 @@ begründet ist.
 - 20. § 7b Abs. 4 Z 4, 9 und 10 und Abs. 5 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen.
 - 21. § 11 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und gilt für nach dem 31. Dezember 2007 vereinbarte Bildungskarenzen. Arbeitnehmer und Arbeitgeber, die bereits vor dem Inkrafttreten dieses Bundesgesetzes eine Bildungskarenz vereinbart haben, können eine neuerliche Bildungskarenz frühestens drei Jahre nach der Rückkehr aus dieser Bildungskarenz vereinbaren.
 - 22. § 11 Abs. 1 erster und dritter Satz und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft und gilt für nach dem 31. Juli 2009 bis längstens 31. Dezember 2011 vereinbarte Bildungskarenzen. Für ab dem 1. Jänner 2012 vereinbarte Bildungskarenzen gelten diese Bestimmungen in der Fassung vor diesem Bundesgesetz.
-- 23. (Anm.: wurde nicht vergeben)
-- 24. §§ 14a und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+- 23. §§ 14a und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 - 24. § 7b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 tritt mit 1. Jänner 2010 in Kraft.
+- 25. § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 in Kraft und ist bei Sanierungs- und Konkursverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen werden.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
