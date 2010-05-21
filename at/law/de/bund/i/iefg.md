@@ -244,3 +244,9 @@ language_status: "official"
 **Schlussbestimmungen zur Novelle BGBl. I Nr. 82/2008**
 § 29. (1) Der Kurztitel „IEF-Service-GmbH-Gesetz“ und die Abkürzung „IEFG“ sowie § 1 samt Überschrift, § 3 Abs. 3 und 4, § 4 Abs. 1 und § 20 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
 (2) Die Geschäftsführung hat die Umbenennung der Gesellschaft unverzüglich zur Eintragung im Firmenbuch anzumelden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40118113","since":"2010-05-21"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 29/2010**
+§ 30. § 12 Abs. 5 in der Fassung der Novelle BGBl. I Nr. 29/2010 tritt mit 1. Juni 2010 in Kraft.
