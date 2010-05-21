@@ -170,19 +170,21 @@ language_status: "official"
 (4) §89j Abs.5 GOG ist anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40091647","since":"2007-10-25","amended_by":"BGBl. I Nr. 73/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40118066","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Schlußbestimmung.**
-§16. (1) Diese Kaiserliche Verordnung tritt am 1.Jänner 1915 in Wirksamkeit.
+§ 16. (1) Diese Kaiserliche Verordnung tritt am 1. Jänner 1915 in Wirksamkeit.
 (2) Mit dem Vollzuge ist Mein Justizminister im Einvernehmen mit den übrigen beteiligten Ministern beauftragt.
-(3) Die §§12 und 12a in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 treten mit 1.Jänner 2008 in Kraft.
+(3) Die §§ 12 und 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007 treten mit 1. Jänner 2008 in Kraft.
+(4) Die §§ 9a bis 12a sowie 14 und 15 treten mit Ablauf des 30. Juni 2010 außer Kraft.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40091648","since":"2007-10-25","amended_by":"BGBl. I Nr. 73/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40118067","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Übergangsbestimmungen**
-§17. (1) Vor dem 1.Jänner 2008 bevorrechtete Schuldnerberatungsstellen gelten mit 1.Jänner 2008 als anerkannte Schuldenberatungsstellen und unterliegen den §§12 und 12a in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007.
-(2) §12 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.73/2007 ist ab 1.Jänner 2008 – mit Ausnahme der geänderten Behördenzuständigkeit – auch auf anhängige Verfahren anzuwenden.
+§ 17. (1) Vor dem 1. Jänner 2008 bevorrechtete Schuldnerberatungsstellen gelten mit 1. Jänner 2008 als anerkannte Schuldenberatungsstellen und unterliegen den §§ 12 und 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007.
+(2) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007 ist ab 1. Jänner 2008 – mit Ausnahme der geänderten Behördenzuständigkeit – auch auf anhängige Verfahren anzuwenden.
+(3) § 14 ist auf vor dem 1. Juli 2010 eröffnete Ausgleichsverfahren weiterhin anzuwenden.
 
 ## Art. 6 § 2
 <!-- {"label":"Art. 6 § 2","id":"NOR40041899","since":"2003-06-14"} -->
