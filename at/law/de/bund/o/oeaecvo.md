@@ -92,13 +92,14 @@ wird dem Österreichischen Aero Club übertragen. Für diese Aufgaben besteht Be
 (2) Jede Änderung des in Abs. 1 genannten Organisationsplanes ist spätestens vier Wochen vor ihrem geplanten Inkrafttreten dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40077687","since":"2006-06-01","amended_by":"BGBl. II Nr. 207/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40117907","since":"2010-05-22","amended_by":"BGBl. II Nr. 145/2010"} -->
 
 **Inkrafttreten**
-§9. (1) §1 tritt hinsichtlich der Regelungen für Fallschirme, Segelflieger und Freiballone am 1.Juli 1994 in Kraft.
-(2) §1 in der Fassung BGBl. Nr.241/1996 tritt mit 1.Juni 1996 in Kraft.
-(3) §1 Abs.4 tritt mit Ablauf des 30.Juni 1996 außer Kraft.
-(4) §1 Abs.1 und 3 in der Fassung BGBl.II Nr.213/1998 tritt mit 1.Juli 1998 in Kraft.
-(5) §1 und §2 in der Fassung der Verordnung BGBl.II Nr.426/2003 treten mit 1.Oktober 2003 in Kraft. Zu diesem Zeitpunkt anhängige Verwaltungsverfahren gemäß §1 Abs.1 Z19 sind gemäß der vor Ablauf des 30.September 2003 geltenden Rechtslage fortzuführen.
-(6) §1, §2 Abs.1, §3 Abs.1, §4 Abs.1 und 3, §5, §6 Abs.3, §7 Abs.1 und 2 sowie §8, jeweils in der Fassung der Verordnung BGBl.II Nr.12/2006, treten mit 20.Jänner 2006 in Kraft. Zu diesem Zeitpunkt anhängige Verwaltungsverfahren gemäß §1 Abs.1 Z8 bezüglich Segelflieger sowie gemäß §1 Abs.1 Z10 bis 17 und 21 betreffend motorisierte Hänge- und Paragleiter sind von der gemäß der vor Ablauf des 19.Jänner 2006 geltenden Rechtslage zuständigen Behörde fortzuführen.
-(7) §1 und §2 in der Fassung der Verordnung BGBl.II Nr.207/2006 treten mit 1.Juni 2006 in Kraft.
+§ 9. (1) § 1 tritt hinsichtlich der Regelungen für Fallschirme, Segelflieger und Freiballone am 1. Juli 1994 in Kraft.
+(2) § 1 in der Fassung BGBl. Nr. 241/1996 tritt mit 1. Juni 1996 in Kraft.
+(3) § 1 Abs. 4 tritt mit Ablauf des 30. Juni 1996 außer Kraft.
+(4) § 1 Abs. 1 und 3 in der Fassung BGBl. II Nr. 213/1998 tritt mit 1. Juli 1998 in Kraft.
+(5) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 426/2003 treten mit 1. Oktober 2003 in Kraft. Zu diesem Zeitpunkt anhängige Verwaltungsverfahren gemäß § 1 Abs. 1 Z 19 sind gemäß der vor Ablauf des 30. September 2003 geltenden Rechtslage fortzuführen.
+(6) § 1, § 2 Abs. 1, § 3 Abs. 1, § 4 Abs. 1 und 3, § 5, § 6 Abs. 3, § 7 Abs. 1 und 2 sowie § 8, jeweils in der Fassung der Verordnung BGBl. II Nr. 12/2006, treten mit 20. Jänner 2006 in Kraft. Zu diesem Zeitpunkt anhängige Verwaltungsverfahren gemäß § 1 Abs. 1 Z 8 bezüglich Segelflieger sowie gemäß § 1 Abs. 1 Z 10 bis 17 und 21 betreffend motorisierte Hänge- und Paragleiter sind von der gemäß der vor Ablauf des 19. Jänner 2006 geltenden Rechtslage zuständigen Behörde fortzuführen.
+(7) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 207/2006 treten mit 1. Juni 2006 in Kraft.
+(8) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 145/2010 treten mit 25. Mai 2010 in Kraft.
