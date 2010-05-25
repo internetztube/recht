@@ -13,41 +13,39 @@ language_status: "official"
 # ÖAeC-Zuständigkeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40077685","since":"2006-06-01","amended_by":"BGBl. II Nr. 207/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40117905","since":"2010-05-25","amended_by":"BGBl. II Nr. 145/2010"} -->
 
-§1. (1) Die Zuständigkeit für die Durchführung von Verwaltungsverfahren einschließlich der Entscheidungsbefugnis für die
-- 1. Ausstellung von Flugschülerausweisen (§1 der Zivilluftfahrt-Personalverordnung – ZLPV2006),
-- 2. Ausstellung von Scheinen (Grundberechtigungen sowie Erweiterungen der Grundberechtigungen und besondere Berechtigungen, Beurkundungen gemäß §65 Abs.3 ZLPV2006) für Segelflieger, Fallschirmspringer, Freiballonfahrer und Piloten für Hänge- beziehungsweise Paragleiter (§1 ZLPV2006) sowie Widerruf und Untersagung in Bezug auf diese Scheine (§43 des Luftfahrtgesetzes – LFG),
-- 3. Ausstellung von Tauglichkeitszeugnissen gemäß §35 Abs.2 LFG für die in Z2 genannten Kategorien,
-- 4. Festlegung und Kundmachung von Ausbildungsinhalten und Lehrplänen gemäß §44 Abs.3 LFG für die in Z2 genannten Kategorien,
-- 5. Anerkennung ausländischer Scheine für die in Z2 genannten Kategorien (§40 LFG),
-- 6. Verlängerung von Scheinen und mit solchen verbundenen Berechtigungen für die in Z2 genannten Kategorien (§9 ZLPV2006),
-- 7. Erneuerung ruhender Berechtigungen für die in Z2 genannten Kategorien (§11 ZLPV2006),
-- 8. Ausstellung der Lehrberechtigung für die in Z2 genannten Kategorien,
-- 9. Bildung der Prüfungskommissionen und Ernennung der Prüfer für die in den Z2 und 8 genannten Kategorien (§§37 und 38 LFG),
-- 10. Erteilung der Genehmigung für Zivilluftfahrerschulen gemäß §119 ZLPV2006, Untersagung des Ausbildungsbetriebes (§47 LFG) und Widerruf der Genehmigung (§48 LFG) jeweils für Zivilluftfahrerschulen für Segelflieger, Piloten für Hänge- und Paragleiter, Fallschirmspringer und Freiballonfahrer,
-- 11. Führung des Luftfahrzeugregisters für Segelflugzeuge, Freiballone, Ultraleichtflugzeuge und motorisierte Hänge- und Paragleiter (§16 LFG),
-- 12. Beurkundung der Lufttüchtigkeit für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter (§30 Abs.3 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung2005 – ZLLV2005) und Ausstellung des Lärmzeugnisses für motorisierte Hänge- und Paragleiter (§4 der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung2005 (ZLZV2005),
-- 13. Bewilligung des Instandhaltungsprogramms für motorisierte Hänge- und Paragleiter (§48 Abs.2 ZLLV2005) und Nachprüfung von Fallschirmen, Hänge- und Paragleitern sowie motorisierten Hänge- und Paragleitern (§40 Abs.1 ZLLV2005),
-- 14. Erteilung von Erprobungsbewilligungen und Zwischenbewilligungen für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter (§20 LFG, §42 Abs.1 ZLLV2005
-- 15. Musterprüfung von mehrsitzigen Fallschirmen, Hänge- und Paragleitern sowie motorisierten Hänge- und Paragleitern (§32 ZLLV2005),
-- 16. Anerkennung ausländischer Bestätigungen der zulässigen Verwendung im Fluge, Widerruf dieser Anerkennung (§§18 Abs.2 und 19 Abs.2 LFG) sowie Bewilligung der Fristverlängerung gemäß §15 Abs.4 LFG für motorisierte Hänge- und Paragleiter,
-- 17. Feststellung der mangelnden Voraussetzung für die Verwendung im Fluge (§45 ZLLV2005) für die in Z12 genannten Kategorien,
-- 18. Nachprüfung von Segelflugzeugen (§40 Abs.1 Z1, 2, 3, 4, 5 und 7 ZLLV2005),
-- 19. Nachprüfung von Ultraleichtflugzeugen (§40 Abs.1 Z1, 2, 3, 4, 5 und 7 ZLLV2005),
-- 20. periodische Nachprüfung (§40 Abs.1 Z4 ZLLV2005) von Motorseglern, die nicht im Rahmen von Luftfahrtunternehmen (§102 Abs.2 LFG) verwendet werden, und
-- 21. Bewilligung von Instandhaltungs-, Entwicklungs-, Herstellungs- und Instandhaltungshilfsbetrieben für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter (§§51 bis 53 ZLLV2005),
+§ 1. (1) Die Zuständigkeit für die Durchführung von Verwaltungsverfahren einschließlich der Entscheidungsbefugnis für die
+- 1. Ausstellung von Flugschülerausweisen (§ 1 der Zivilluftfahrt-Personalverordnung – ZLPV 2006),
+- 2. Ausstellung von Scheinen (Grundberechtigungen sowie Erweiterungen der Grundberechtigungen und besondere Berechtigungen, Beurkundungen gemäß § 65 Abs. 3 ZLPV 2006) für Segelflieger, Fallschirmspringer, Freiballonfahrer und Piloten für Hänge- beziehungsweise Paragleiter (§ 1 ZLPV 2006) sowie Widerruf und Untersagung in Bezug auf diese Scheine (§ 43 des Luftfahrtgesetzes – LFG),
+- 3. Ausstellung von Tauglichkeitszeugnissen gemäß § 35 Abs. 2 LFG für die in Z 2 genannten Kategorien,
+- 4. Festlegung und Kundmachung von Ausbildungsinhalten und Lehrplänen gemäß § 44 Abs. 3 LFG für die in Z 2 genannten Kategorien,
+- 5. Anerkennung ausländischer Scheine für die in Z 2 genannten Kategorien (§ 40 LFG),
+- 6. Verlängerung von Scheinen und mit solchen verbundenen Berechtigungen für die in Z 2 genannten Kategorien (§ 9 ZLPV 2006),
+- 7. Erneuerung ruhender Berechtigungen für die in Z 2 genannten Kategorien (§ 11 ZLPV 2006),
+- 8. Ausstellung der Lehrberechtigung für die in Z 2 genannten Kategorien,
+- 9. Bildung der Prüfungskommissionen und Ernennung der Prüfer für die in den Z 2 und 8 genannten Kategorien (§§ 37 und 38 LFG),
+- 10. Erteilung der Genehmigung für Zivilluftfahrerschulen gemäß § 119 ZLPV 2006, Untersagung des Ausbildungsbetriebes (§ 47 LFG) und Widerruf der Genehmigung (§ 48 LFG) jeweils für Zivilluftfahrerschulen für Segelflieger, Piloten für Hänge- und Paragleiter, Fallschirmspringer und Freiballonfahrer,
+- 11. Führung des Luftfahrzeugregisters für Segelflugzeuge, Freiballone, Ultraleichtflugzeuge und motorisierte Hänge- und Paragleiter (§ 16 LFG),
+- 12. Beurkundung der Lufttüchtigkeit für motorisierte Hänge- und Paragleiter (§ 68 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 – ZLLV 2010) und Ausstellung des Lärmzeugnisses für motorisierte Hänge- und Paragleiter (§ 4 der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005 - ZLZV 2005),
+- 13. Nachprüfung von motorisierten Hänge- und Paragleitern und Festlegung von kürzeren Abständen für die periodische Nachprüfung (§ 69 ZLLV 2010),
+- 14. Anerkennung ausländischer Bestätigungen der zulässigen Verwendung im Fluge, Widerruf dieser Anerkennung (§§ 18 Abs. 2 und 19 Abs. 2 LFG) sowie Bewilligung der Fristverlängerung gemäß § 15 Abs. 4 LFG für motorisierte Hänge- und Paragleiter,
+- 15. Feststellung der mangelnden Voraussetzung für die Verwendung im Fluge (§ 70 ZLLV 2010) für motorisierte Hänge- und Paragleiter,
+- 16. Nachprüfung von Segelflugzeugen (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
+- 17. Nachprüfung von Ultraleichtflugzeugen (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
+- 18. periodische Nachprüfung (§ 40 Abs. 1 Z 4 ZLLV 2010) von Motorseglern, die nicht im Rahmen von Luftfahrtunternehmen (§ 102 Abs. 2 LFG) verwendet werden,
+- 19. Bewilligung von Instandhaltungs- und Instandhaltungshilfsbetrieben für motorisierte Hänge- und Paragleiter (§§ 72 ZLLV 2010) und deren Instandhaltungsbetriebshandbücher und
+- 20. Veröffentlichung von Lufttüchtigkeitshinweisen, Vorschreibung und Kundmachung von Lufttüchtigkeitsanweisungen gemäß § 76 ZLLV 2010 sowie Durchführung der Aufgaben als Aufsichtsbehörde gemäß § 79 ZLLV 2010 für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter
 wird dem Österreichischen Aero Club übertragen. Für diese Aufgaben besteht Betriebspflicht.
-(2) Durch die Übertragung gemäß Abs.1 Z13, 18, 19 und 20 werden die gemäß §40 Abs.4 ZLLV2005 übertragenen Zuständigkeiten nicht berührt.
-(3) Eine Durchschrift der Nachprüfungsbescheinigungen und gegebenenfalls der Verwendungsbescheinigungen nach Durchführung der Nachprüfungen gemäß Abs.1 Z18 bis 20, sowie im Falle einer Verkürzung des Nachprüfungstermins eine Durchschrift des diesbezüglichen Bescheides gemäß §40 Abs.1 Z4 ZLLV2005, sind der Austro Control GmbH unverzüglich zu übermitteln.
-(4) Die Übertragung der Zuständigkeiten gemäß Abs.1 Z12, 14 und 15 gilt nicht für Fallschirme und Gurtzeuge, die im Rahmen einer ETSO-Berechtigung im Sinne der Verordnung (EG) Nr.1702/2003, ABl. Nr.L243 vom 24.September 2003S. 6, hergestellt worden sind.
+(2) Durch die Übertragung gemäß Abs. 1 Z 13, 16, 17 und 18 werden die gemäß § 40 Abs. 4 bzw. § 69 Abs. 2 ZLLV 2010 übertragenen Zuständigkeiten nicht berührt.
+(3) Eine Durchschrift der Nachprüfungsbescheinigungen und gegebenenfalls der Verwendungsbescheinigungen nach Durchführung der Nachprüfungen gemäß Abs. 1 Z 16 bis 18 sind der Austro Control GmbH spätestens bis zum Ende des Folgemonates zu übermitteln. Festgestellte Mängel, welche die Lufttüchtigkeit beeinträchtigen und vom Luftfahrzeughalter nicht fristgerecht behoben wurden, sind der Austro Control GmbH unverzüglich zu melden.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 145/2010)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40077686","since":"2006-06-01","amended_by":"BGBl. II Nr. 207/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40117906","since":"2010-05-25","amended_by":"BGBl. II Nr. 145/2010"} -->
 
-§2. (1) Bei Durchführung der Aufgaben gemäß §1 Abs.1 sind die jeweils maßgeblichen Bestimmungen des Luftfahrtgesetzes, der Zivilluftfahrt-Personalverordnung2006, der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung2005 und der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung2005, in der jeweils geltenden Fassung, anzuwenden.
-(2) Insoweit die im §1 Abs.1 genannten Aufgaben vom Anwendungsbereich der Verordnung (EG) Nr.1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, ABl. Nr.L240 vom 7.September 2002S 1, und deren Durchführungsbestimmungen umfasst sind, dürfen diese Aufgaben nur durchgeführt werden, wenn die in diesen Bestimmungen festgelegten Voraussetzungen erfüllt werden. Bei Durchführung dieser Aufgaben sind die jeweils maßgeblichen Durchführungsbestimmungen zur Verordnung (EG) Nr.1592/2002 anzuwenden.
-(3) Alle Eintragungen in das gemäß §1 Abs.1 Z11 geführte Register sind binnen zwei Monaten der Austro Control GmbH bekannt zu geben.
+§ 2. (1) Bei Durchführung der Aufgaben gemäß § 1 Abs. 1 sind die jeweils maßgeblichen Bestimmungen des Luftfahrtgesetzes, der Zivilluftfahrt-Personalverordnung 2006, der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 und der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005, in der jeweils geltenden Fassung, anzuwenden.
+(2) Alle Eintragungen in das gemäß § 1 Abs. 1 Z 11 geführte Register sind binnen zwei Monaten der Austro Control GmbH bekannt zu geben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40073922","since":"2006-01-20","amended_by":"BGBl. II Nr. 12/2006"} -->
