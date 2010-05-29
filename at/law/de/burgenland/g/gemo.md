@@ -268,36 +268,41 @@ Dieses Gelöbnis ist durch die Worte „Ich gelobe” abzulegen.
 (3) Der Gemeinderat ist befugt einzelne in seine Zuständigkeit fallende Angelegenheiten der örtlichen Straßenpolizei mit Verordnung ganz oder nur zum Teil dem Bürgermeister zu übertragen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40004128","since":"2003-08-13"} -->
+<!-- {"label":"§ 24","id":"LBG40010434","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
 **2. Abschnitt**
 **Gemeindevorstand**
+**§ 24**
 **Aufgaben**
-§ 24. (1) Dem Gemeindevorstand sind außer jenen Aufgaben, die ihm durch dieses Verfassungsgesetz oder durch andere gesetzliche Bestimmungen zugewiesen sind, folgende Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde zur selbständigen Erledigung vorbehalten:
+(1) Dem Gemeindevorstand sind außer jenen Aufgaben, die ihm durch dieses Verfassungsgesetz oder durch andere gesetzliche Bestimmungen zugewiesen sind, folgende Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde zur selbständigen Erledigung vorbehalten:
 - 1. die Vorberatung und Antragstellung der zum Wirkungskreis des Gemeinderats gehörenden Angelegenheiten, soweit der Gemeinderat dafür nicht besondere Ausschüsse bestellt oder die Angelegenheiten nicht unmittelbar behandelt;
-- 2. die Aufnahme nicht ständiger Bediensteter für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses;
-- 3. der Erwerb oder die Veräußerung von beweglichen und unbeweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 1 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres;
-- 4. die Vergabe von Arbeiten und Lieferungen im Rahmen des Voranschlags, wenn das Entgelt den Gesamtbetrag oder bei regelmäßig wiederkehrenden Vergaben der Jahresbetrag 1 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres nicht übersteigt;
+  - 2. a) die befristete Aufnahme von Bediensteten
+    - aa) für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, oder
+    - bb) zur Vertretung, wenn der Vertretungsfall ein Beschäftigungsverbot oder eine Karenz nach dem Burgenländischen Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG, LGBl. Nr. 16/2005 in der jeweils geltenden Fassung, oder nach gleichartigen bundesgesetzlichen Vorschriften ist, und
+  - b) die einverständliche Lösung und die vorzeitige Auflösung des Dienstverhältnisses der Bediensteten gemäß lit. a;
+- 3. der Erwerb oder die Veräußerung von beweglichen und unbeweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 2 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres, höchstens jedoch bis zu einem Betrag von 200 000 Euro;
+- 4. die Vergabe von Arbeiten und Lieferungen im Rahmen des Voranschlags, wenn das Entgelt den Gesamtbetrag oder bei regelmäßig wiederkehrenden Vergaben der Jahresbetrag 2 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres, höchstens jedoch den Betrag von 200 000 Euro nicht übersteigt;
 - 5. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgesetzten Richtlinien.
 (2) Werden nach Abs. 1 Z 3 oder 4 Rechtsgeschäfte abgeschlossen, deren Gegenstände in einem wirtschaftlichen oder funktionellen Zusammenhang stehen, so sind die jährlichen Entgelte hinsichtlich der Wertgrenze zusammenzuzählen.
 (3) Der Bürgermeister hat das Recht in den Angelegenheiten des Abs. 1 die Entscheidung des Gemeinderats zu verlangen. Wird ein solches Begehren bis zum Schluss der Sitzung gestellt, so bewirkt es den Übergang der Zuständigkeit auf den Gemeinderat und hemmt die Durchführung eines allenfalls bereits gefassten Beschlusses. Mit gleicher Wirkung kann auch der Gemeindevorstand in einzelnen Angelegenheiten des Abs. 1 die Entscheidung des Gemeinderats verlangen.
 (4) Ist der Gemeindevorstand in zwei aufeinanderfolgenden Sitzungen in einem bestimmten Gegenstand beschlussunfähig, so geht seine Zuständigkeit für diesen Gegenstand auf den Gemeinderat über. Bei Beschlussunfähigkeit wegen Befangenheit gilt jedoch § 49 Abs. 4.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40004129","since":"2003-08-13"} -->
+<!-- {"label":"§ 25","id":"LBG40010435","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
 **3. Abschnitt**
 **Bürgermeister**
+**§ 25**
 **Aufgaben im eigenen Wirkungsbereich**
-§ 25. (1) Der Bürgermeister vertritt die Gemeinde nach außen. Er leitet und beaufsichtigt die gesamte Verwaltung der Gemeinde. Er ist Vorstand des Gemeindeamts und Vorgesetzter der Gemeindebediensteten. Diese sind an seine Weisungen gebunden.
+(1) Der Bürgermeister vertritt die Gemeinde nach außen. Er leitet und beaufsichtigt die gesamte Verwaltung der Gemeinde. Er ist Vorstand des Gemeindeamts und Vorgesetzter der Gemeindebediensteten. Diese sind an seine Weisungen gebunden.
 (2) Dem Bürgermeister sind außer jenen Aufgaben, die ihm durch dieses Verfassungsgesetz oder durch andere gesetzliche Bestimmungen zugewiesen sind, folgende Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde zur selbständigen Erledigung vorbehalten:
 - 1. die Besorgung der behördlichen Aufgaben des eigenen Wirkungsbereichs der Gemeinde in erster Instanz, soweit durch Gesetz nicht ausdrücklich anderes bestimmt wird;
 - 2. die Vollziehung der von den Kollegialorganen gefassten Beschlüsse;
 - 3. die Maßnahmen der laufenden Verwaltung;
 - 4. die Aufnahme nicht ständiger Bediensteter für nicht länger als sechs Monate, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses;
-- 5. der Erwerb oder die Veräußerung von beweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 0,2 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres;
-- 6. die Vergabe von Arbeiten und Lieferungen im Rahmen des Voranschlags bis zu einem Betrag von 0,2 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres;
-- 7. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen bis höchstens 360 Euro im Einzelfall im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgesetzten Richtlinien.
+- 5. der Erwerb oder die Veräußerung von beweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 0,5 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres, höchstens jedoch bis zu einem Betrag von 40 000 Euro;
+- 6. die Vergabe von Arbeiten und Lieferungen im Rahmen des Voranschlags bis zu einem Betrag von 0,5 % der Einnahmen des ordentlichen Gemeindevoranschlags des laufenden Haushaltsjahres, höchstens jedoch bis zu einem Betrag von 40 000 Euro;
+- 7. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen bis höchstens 500 Euro im Einzelfall im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgesetzten Richtlinien.
 (3) Werden nach Abs. 2 Z 5 oder 6 Rechtsgeschäfte abgeschlossen, deren Gegenstände in einem wirtschaftlichen oder funktionellen Zusammenhang stehen, so sind die jährlichen Entgelte hinsichtlich der Wertgrenze zusammenzuzählen.
 (4) Der Bürgermeister kann durch Verordnung einzelne Gruppen von in seine Zuständigkeit fallenden Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde - unbeschadet seiner Verantwortlichkeit - Mitgliedern des Gemeindevorstands zur Besorgung in seinem Namen übertragen.
 (5) Hinsichtlich der auf die Gemeindevorstandsmitglieder gemäß Abs. 4 aufgeteilten Aufgaben handeln die Mitglieder des Gemeindevorstands im Namen des Bürgermeisters und sind an seine Weisungen gebunden sowie nach § 48 Abs. 1 verantwortlich. § 71 Abs. 1 und 2 wird durch die vorstehenden Bestimmungen nicht berührt.
@@ -370,11 +375,13 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (7) Die Unterteilung des Gemeindegebiets in Ortsverwaltungsteile und deren Aufhebung (§ 1 Abs. 3 und 4), die Bestellung oder Abberufung des Ortsvorstehers, die Bestellung der weiteren Mitglieder des Ortsausschusses sowie die gemäß Abs. 5 übertragenen Aufgaben sind durch Anschlag an der Amtstafel kundzumachen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40004137","since":"2003-08-13"} -->
+<!-- {"label":"§ 33","id":"LBG40010436","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 33**
 **Umweltgemeinderat**
-§ 33. (1) Der Gemeinderat hat aus seiner Mitte auf die Dauer seiner Funktionsperiode einen Umweltgemeinderat zu wählen. Bei der Wahl sind die Bestimmungen der Gemeindewahlordnung über die Wahl des Bürgermeisters durch den Gemeinderat sinngemäß anzuwenden.
+(1) Der Gemeinderat hat aus seiner Mitte auf die Dauer seiner Funktionsperiode einen Umweltgemeinderat zu wählen. Bei der Wahl sind die Bestimmungen der Gemeindewahlordnung über die Wahl des Bürgermeisters durch den Gemeinderat sinngemäß anzuwenden.
 (2) Der Umweltgemeinderat hat den Bürgermeister bei seiner Amtsführung in den Angelegenheiten des örtlichen Umweltschutzes zu unterstützen. Er hat dem Bürgermeister über die kommunalen Erfordernisse des örtlichen Umweltschutzes laufend zu berichten und ihm geeignet erscheinende Vorschläge zu erstatten.
+(3) Wurde ein Umweltausschuss gemäß § 34 eingerichtet und gehört der Umweltgemeinderat einer Gemeinderatspartei an, die keinen Anspruch auf Vertretung im Umweltausschuss nach den Grundsätzen des Verhältniswahlrechts hat, so ist der Umweltgemeinderat berechtigt, an den Sitzungen des Umweltausschusses mit beratender Stimme teilzunehmen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40004138","since":"2003-08-13"} -->
@@ -398,12 +405,13 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (2) Die folgenden Bestimmungen über die Geschäftsführung des Gemeinderats gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für den Gemeindevorstand und die Ausschüsse. Beim Gemeindevorstand ist hinsichtlich der sinngemäßen Anwendung der §§ 36 Abs. 2, 38 Abs. 2 und 4 sowie 41 Abs. 1 und 2 von der Anzahl der stimmberechtigten Gemeindevorstandsmitglieder auszugehen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40004140","since":"2003-08-13"} -->
+<!-- {"label":"§ 36","id":"LBG40010437","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 36**
 **Einberufung des Gemeinderats**
-§ 36. (1) Der Gemeinderat wird zu einer Sitzung durch den Bürgermeister oder bei dessen Verhinderung durch seinen Stellvertreter einberufen.
-(2) Der Bürgermeister hat den Gemeinderat innerhalb von acht Tagen einzuberufen, wenn es wenigstens von einem Viertel der Gemeinderatsmitglieder oder von der Aufsichtsbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunkts verlangt wird. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
-(3) Die Einberufung hat gegen Nachweis an die Mitglieder des Gemeinderats unter Bekanntgabe der Tagesordnung schriftlich und derart zu ergehen, dass sie spätestens am dritten Amtstag vor der Sitzung jedem Mitglied zukommt. Die Zustellung der Einberufung kann bei Abwesenheit eines Mitglieds des Gemeinderats auch an volljährige Hausangehörige (Familienmitglieder, Bedienstete) erfolgen.
+(1) Der Gemeinderat wird zu einer Sitzung durch den Bürgermeister oder bei dessen Verhinderung durch seinen Stellvertreter einberufen.
+(2) Der Bürgermeister hat den Gemeinderat innerhalb von acht Tagen einzuberufen, wenn es wenigstens von einem Viertel der Gemeinderatsmitglieder oder von der Aufsichtsbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunkts schriftlich verlangt wird. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
+(3) Die Einberufung hat gegen Nachweis an die Mitglieder des Gemeinderats unter Bekanntgabe der Tagesordnung schriftlich und derart zu ergehen, dass sie spätestens am fünften Amtstag vor der Sitzung jedem Mitglied zukommt. Die Zustellung der Einberufung kann bei Abwesenheit eines Mitglieds des Gemeinderats auch an volljährige Hausangehörige (Familienmitglieder, Bedienstete) erfolgen.
 (4) Ist die Zustellung auf diesem Wege nicht möglich, so ist die Einberufung beim Gemeindeamt zu hinterlegen. Diese Hinterlegung ist durch eine schriftliche Anzeige und nach Tunlichkeit auch durch mündliche Mitteilung an die Nachbarn bekanntzugeben. Die Anzeige ist in den Briefkasten einzuwerfen oder, wenn dies nicht möglich ist, an der Eingangstür zu befestigen.
 (5) Die vorschriftsmäßige Hinterlegung der Einberufung hat die Wirkung der Zustellung. Die Beschädigung oder das Abreißen der Anzeige hat auf die Gültigkeit der Zustellung keinen Einfluss.
 (6) Bei Festsetzung des Tags und der Stunde der Sitzung ist darauf Bedacht zu nehmen, dass möglichst alle Mitglieder des Gemeinderats an der Sitzung teilnehmen können.
@@ -435,12 +443,13 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (2) Ein Mitglied des Gemeinderats, welches voraussichtlich länger als drei Monate an der Teilnahme an Gemeinderatssitzungen aus triftigen Gründen verhindert ist, hat dies dem Bürgermeister mitzuteilen, damit dieser bei Zutreffen der Gründe auf eine bestimmte Zeit die Beurlaubung des verhinderten Mitglieds des Gemeinderats ausspricht und das nach den Bestimmungen der Gemeindewahlordnung vorgesehene Ersatzmitglied beruft.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40004144","since":"2003-08-13"} -->
+<!-- {"label":"§ 40","id":"LBG40010438","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 40**
 **Rechte der Mitglieder des Gemeinderats**
-§ 40. (1) Die Mitglieder des Gemeinderats sind in Ausübung ihres Mandats frei und an keine Weisungen gebunden.
+(1) Die Mitglieder des Gemeinderats sind in Ausübung ihres Mandats frei und an keine Weisungen gebunden.
 (2) Die Mitglieder des Gemeinderats sind berechtigt in den Gemeinderatssitzungen zu den einzelnen Verhandlungsgegenständen das Wort zu ergreifen, Anträge zu stellen und das Stimmrecht auszuüben. Sie haben ferner das Recht nach Bekanntgabe der Tagesordnung während der Amtsstunden bis zur Sitzung und während der Sitzung in die Akten von Verhandlungsgegenständen Einsicht zu nehmen.
-(3) In Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde sind die Mitglieder des Gemeinderats berechtigt in den Gemeinderatssitzungen Anfragen an den Bürgermeister und an die Mitglieder des Gemeindevorstands zu richten. Diese Anfragen sind spätestens in der nächsten Sitzung zu beantworten.
+(3) In Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde sind die Mitglieder des Gemeinderats berechtigt in den Gemeinderatssitzungen Anfragen an den Bürgermeister, an die Mitglieder des Gemeindevorstands sowie an Ausschussvorsitzende zu richten. Diese Anfragen sind spätestens in der nächsten Sitzung zu beantworten.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40004145","since":"2003-08-13"} -->
@@ -460,10 +469,11 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (3) Alle Mitglieder haben ihr Stimmrecht persönlich auszuüben. Die Abgabe der Stimme erfolgt durch Bejahung oder Verneinung des Antrags ohne Begründung. Sofern es der Gemeinderat beschließt, hat die Besetzung von Dienstposten unter sinngemäßer Anwendung der Bestimmungen der Gemeindewahlordnung über die Wahl des Bürgermeisters durch den Gemeinderat zu erfolgen. Hiebei ist § 49 Abs. 5 Z 1 nicht anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40004147","since":"2003-08-13"} -->
+<!-- {"label":"§ 43","id":"LBG40010439","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 43**
 **Nichtigerklärung von Beschlüssen**
-§ 43. Beschlüsse, die unter Nichtbeachtung der §§ 37, 38 Abs. 2 und 41 Abs. 1 und 2 zustandegekommen sind, sind mit Nichtigkeit bedroht und von der Aufsichtsbehörde als nichtig zu erklären.
+Beschlüsse, die unter Nichtbeachtung der §§ 37, 38 Abs. 2 und § 41 Abs. 1 und 2 zustande gekommen sind, sind mit Nichtigkeit bedroht und von der Aufsichtsbehörde innerhalb von drei Jahren nach Beschlussfassung als nichtig zu erklären.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40004148","since":"2003-08-13"} -->
@@ -686,13 +696,14 @@ Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Gemeinde n
 (2) Das Gemeindevermögen ist pfleglich und entsprechend seiner Zweckbestimmung nach wirtschaftlichen Grundsätzen zu verwalten, wobei beim ertragsfähigen Vermögen der größte dauernde Nutzen gezogen werden soll. Für Vermögensgegenstände, die einer Abnützung oder Wertminderung unterliegen oder aus diesen oder anderen Ursachen ersetzt oder wegen wachsenden Bedarfs erweitert werden müssen, sollen die Mittel zur Instandhaltung, zur Ersatzbeschaffung oder zur Erweiterung aus Mitteln des Voranschlags angesammelt werden (Instandhaltungs-, Erneuerungs- und Erweiterungsrücklagen).
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG40004167","since":"2003-08-13"} -->
+<!-- {"label":"§ 63","id":"LBG40010440","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 63**
 **Wirtschaftliche Unternehmungen**
-§ 63. (1) Zum Gemeindevermögen gehören auch wirtschaftliche Unternehmungen der Gemeinde.
-(2) Die Gemeinde kann ein wirtschaftliches Unternehmen betreiben, wenn dieses der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit und kaufmännischen Grundsätzen entspricht.
-(3) Für die Beteiligung der Gemeinde an wirtschaftlichen Unternehmungen gilt Abs. 2 sinngemäß.
-(4) Haben Gemeinden Aufgaben zu erfüllen, die marktbestimmte Tätigkeiten zum Gegenstand haben, können diese über Beschluss des Gemeinderats zu Betrieben mit marktbestimmter Tätigkeit erklärt werden. Sie bedürfen eines Betriebsstatuts und eines Betriebsleiters.
+(1) Zum Gemeindevermögen gehören auch wirtschaftliche Unternehmungen der Gemeinde. Wirtschaftliche Unternehmungen der Gemeinde sind als Eigenunternehmungen ohne eigene Rechtspersönlichkeit, die von der Gemeinde im eigenen Namen in einer besonderen Organisationseinheit betrieben werden, zu führen.
+(2) Die Gemeinde kann weiters wirtschaftliche Unternehmungen errichten oder sich an solchen beteiligen, die in Form einer eigenen Rechtspersönlichkeit betrieben werden (ausgegliederte Unternehmungen).
+(3) Die Gemeinde darf wirtschaftliche Unternehmungen nur errichten, betreiben, erweitern oder sich an wirtschaftlichen Unternehmungen beteiligen, wenn die Unternehmungen der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit und den kaufmännischen Grundsätzen entsprechen. Für wirtschaftliche Unternehmungen gemäß Abs. 1, die marktbestimmte Tätigkeiten zum Gegenstand haben, hat der Gemeinderat durch Beschluss ein Betriebsstatut zu erlassen und einen Betriebsleiter zu bestimmen.
+(4) Bei Unternehmungen gemäß Abs. 2, die unter beherrschendem Einfluss der Gemeinde stehen, ist vorzusehen, dass dem Gemeinderat jährlich ein Bericht der Geschäftsführung über die wirtschaftliche Situation und die voraussichtliche Entwicklung der jeweiligen Unternehmung vorzulegen ist.
 
 ## § 64
 <!-- {"label":"§ 64","id":"LBG40004168","since":"2003-08-13"} -->
@@ -743,12 +754,13 @@ Außerordentliche Einnahmen sind:
 (6) Im Voranschlag jener Gemeinden, die in Ortsverwaltungsteile gemäß § 1 Abs. 3 unterteilt sind, müssen - unbeschadet der gemäß § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 erfolgten Regelung der Voranschläge - Ausgaben den einzelnen Ortsverwaltungsteilen zugeordnet werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40004172","since":"2003-08-13"} -->
+<!-- {"label":"§ 68","id":"LBG40010441","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 68**
 **Beschlussfassung über den Voranschlag**
-§ 68. (1) Der Bürgermeister hat nach Anhörung des Gemeindevorstands den Voranschlagsentwurf zu erstellen und im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist in ortsüblicher Weise mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Voranschlagsentwurf innerhalb der Auflagefrist beim Gemeindeamt schriftliche Einwendungen einzubringen. Eingebrachte Einwendungen sind dem Voranschlagsentwurf beizuschließen und bei den Beratungen des Gemeinderats über den Voranschlag auch in Erwägung zu ziehen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Voranschlagsentwurfs kostenlos zuzusenden.
+(1) Der Bürgermeister hat nach Anhörung des Gemeindevorstands den Voranschlagsentwurf zu erstellen und im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist in ortsüblicher Weise mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Voranschlagsentwurf innerhalb der Auflagefrist beim Gemeindeamt schriftliche Einwendungen einzubringen. Eingebrachte Einwendungen sind dem Voranschlagsentwurf beizuschließen und bei den Beratungen des Gemeinderats über den Voranschlag auch in Erwägung zu ziehen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Voranschlagsentwurfs kostenlos zuzusenden.
 (2) Bei der Beratung und Beschlussfassung über den Voranschlag hat der Gemeinderat gleichzeitig zu beschließen:
-- 1. die Abgaben, insbesondere die jährlich festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und -anlagen;
+- 1. die Abgaben, insbesondere die festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und - anlagen; bei bereits in den Gemeinden bestehenden Abgaben bedarf es lediglich eines Beschlusses des Gemeinderats, wenn Änderungen gegenüber dem vorangegangenen Haushaltsjahr beabsichtigt oder erforderlich sind;
 - 2. die Höhe der zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts erforderlichen Kassenkredite (§ 74);
 - 3. den Gesamtbetrag der Darlehen, die zur Deckung der Erfordernisse des außerordentlichen Voranschlags aufzunehmen sind, und
 - 4. den Dienstpostenplan.
@@ -769,12 +781,13 @@ Außerordentliche Einnahmen sind:
 (3) Ist auch nach Ablauf des ersten Viertels des Haushaltsjahres vom Gemeinderat der Voranschlag noch nicht beschlossen, so ist für ein weiteres Vierteljahr Abs. 2 sinngemäß anzuwenden. Der Bürgermeister hat die Aufsichtsbehörde von der unterbliebenen Beschlussfassung durch den Gemeinderat unverzüglich in Kenntnis zu setzen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40004174","since":"2003-08-13"} -->
+<!-- {"label":"§ 70","id":"LBG40010442","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 70**
 **Abweichungen vom Voranschlag, Nachtragsvoranschlag**
-§ 70. (1) Ausgaben, durch welche der für seine Zweckbestimmung vorgesehene Voranschlagsbetrag überschritten wird (überplanmäßige Ausgaben), sowie die Verwendung von Voranschlagsbeträgen für Zwecke eines anderen Voranschlagsansatzes (Kreditübertragung) bedürfen der vorherigen Zustimmung durch den Gemeinderat.
+(1) Ausgaben, durch welche der für seine Zweckbestimmung vorgesehene Voranschlagsbetrag überschritten wird (überplanmäßige Ausgaben), sowie die Verwendung von Voranschlagsbeträgen für Zwecke eines anderen Voranschlagsansatzes (Kreditübertragung) bedürfen der vorherigen Zustimmung durch den Gemeinderat.
 (2) Anträge, deren Annahme außer- oder überplanmäßige Ausgaben auslösen würden, dürfen nur gestellt werden, wenn gleichzeitig die Bedeckung für diese Ausgaben vorgeschlagen wird. Beschlüsse dieser Art dürfen nur gefasst werden, wenn gleichzeitig für die Bedeckung vorgesorgt wird.
-(3) Ergibt sich während des Haushaltsjahres die Notwendigkeit einer Ausgabe, die im Voranschlag nicht vorgesehen ist (außerplanmäßige Ausgabe) oder zeigt sich, dass der veranschlagte Ausgleich zwischen den Ausgaben und Einnahmen auch bei Ausnützung aller Sparmöglichkeiten nur durch eine Änderung des Voranschlags eingehalten werden kann, so ist der Bürgermeister verpflichtet dem Gemeinderat einen Nachtragsvoranschlag vorzulegen. Für überplanmäßige Ausgaben und Kreditübertragungen ist jedenfalls ein Nachtragsvoranschlag erforderlich, sofern sie jeweils insgesamt fünf % der Einnahmen des ordentlichen Gemeindevoranschlags Übersteigen.
+(3) Ergibt sich während des Haushaltsjahres die Notwendigkeit einer Ausgabe, die im Voranschlag nicht vorgesehen ist (außerplanmäßige Ausgabe) oder zeigt sich, dass der veranschlagte Ausgleich zwischen den Ausgaben und Einnahmen auch bei Ausnützung aller Sparmöglichkeiten nur durch eine Änderung des Voranschlags eingehalten werden kann, so ist der Bürgermeister verpflichtet dem Gemeinderat einen Nachtragsvoranschlag vorzulegen. Für überplanmäßige Ausgaben und Kreditübertragungen ist jedenfalls ein Nachtragsvoranschlag erforderlich, sofern sie jeweils insgesamt 10 % der Einnahmen des ordentlichen Gemeindevoranschlags Übersteigen.
 (4) Auf den Nachtragsvoranschlag sind die §§ 67 und 68 sinngemäß anzuwenden.
 
 ## § 71
@@ -814,16 +827,16 @@ Die Gemeinde darf Darlehen nur gewähren sowie Bürgschaften nur übernehmen, we
 Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Gemeinde Kassenkredite aufnehmen. Diese sind aus ordentlichen Einnahmen innerhalb des Haushaltsjahres zurückzuzahlen und dürfen ein Sechstel der veranschlagten Einnahmen des ordentlichen Haushalts nicht überschreiten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40004179","since":"2003-08-13"} -->
+<!-- {"label":"§ 75","id":"LBG40010443","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 75**
 **Erstellung des Rechnungsabschlusses**
-§ 75. (1) Nach Ablauf des Haushaltsjahres hat der Bürgermeister den Rechnungsabschluss zu erstellen. Der Rechnungsabschluss umfasst den Kassenabschluss, die Haushaltsrechnung und die Vermögensrechnung. Der Kassenabschluss hat die gesamte Kassengebarung nachzuweisen. Die Haushaltsrechnung hat alle Einnahmen und Ausgaben des Haushaltsplans in der Gliederung des Voranschlags zu enthalten; sie muss im Besonderen nachweisen, inwieweit der Voranschlag eingehalten wurde und welcher Überschuss oder Fehlbetrag sich am Ende des Haushaltsjahres ergibt. In der Vermögensrechnung sind der Stand des Vermögens und der Schulden am Beginn und am Ende des Haushaltsjahres sowie Änderungen, die im Laufe des Haushaltsjahres eingetreten sind, anzugeben.
+(1) Nach Ablauf des Haushaltsjahres hat der Bürgermeister den Rechnungsabschluss zu erstellen. Der Rechnungsabschluss umfasst den Kassenabschluss, die Haushaltsrechnung und die Vermögensrechnung. Der Kassenabschluss hat die gesamte Kassengebarung nachzuweisen. Die Haushaltsrechnung hat alle Einnahmen und Ausgaben des Haushaltsplans in der Gliederung des Voranschlags zu enthalten; sie muss im Besonderen nachweisen, inwieweit der Voranschlag eingehalten wurde und welcher Überschuss oder Fehlbetrag sich am Ende des Haushaltsjahres ergibt. In der Vermögensrechnung sind der Stand des Vermögens und der Schulden am Beginn und am Ende des Haushaltsjahres sowie Änderungen, die im Laufe des Haushaltsjahres eingetreten sind, anzugeben.
 (2) Bei Erstellung des Rechnungsabschlusses sind die vom Bundesministerium für Finanzen im Einvernehmen mit dem Rechnungshof auf Grund des § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 erlassenen Vorschriften und Richtlinien zu beachten.
 (3) Der Rechnungsabschluss ist vor der Vorlage an den Gemeinderat, die spätestens drei Monate nach Ablauf des Haushaltsjahres zu erfolgen hat, im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht zum Rechnungsabschluss innerhalb der Auflagefrist (§ 81) beim Gemeindeamt schriftliche Einwendungen einzubringen. Allfällig eingebrachte Einwendungen sind dem Rechnungsabschluss bei Vorlage an den Gemeinderat anzuschließen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Rechnungsabschlusses kostenlos zuzusenden.
 (4) Falls sich bei der Beratung des Rechnungsabschlusses durch den Gemeinderat keine Anstände ergeben oder die Anstände behoben wurden, hat der Gemeinderat über den Rechnungsabschluss zu beschließen.
 (5) Der Gemeinderat hat den Rechnungsabschluss so zeitgerecht zu genehmigen, dass dieser spätestens vier Monate nach Ablauf des Haushaltsjahres der Aufsichtsbehörde vorgelegt werden kann.
-(6) Der Bürgermeister hat nach Ablauf des Haushaltsjahres einen Entwurf des Rechnungsabschlusses samt Beilagen zu erstellen und diesen so zeitgerecht der Aufsichtsbehörde vorzulegen, dass dieser spätestens am 31. Jänner bei der Aufsichtsbehörde einlangt. Diese Verpflichtung entfällt, wenn der vom Gemeinderat genehmigte Rechnungsabschluss bis zu diesem Zeitpunkt bei der Aufsichtsbehörde einlangt.
-(7) Der Bürgermeister hat den Rechnungsabschluss oder den Entwurf des Rechnungsabschlusses (Abs. 5 und 6) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Solange die Gemeinde über diese technische Möglichkeit nicht verfügt, kann die Datenübermittlung mittels maschinell lesbarer Datenträger erfolgen. Über Verlangen der Aufsichtsbehörde sind dieser zwei Ausfertigungen des Rechnungsabschlusses auch in schriftlicher Form vorzulegen.
+(6) Der Bürgermeister hat den Rechnungsabschluss (Abs. 5) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Solange die Gemeinde über diese technische Möglichkeit nicht verfügt, kann die Datenübermittlung mittels maschinell lesbarer Datenträger erfolgen. Über Verlangen der Aufsichtsbehörde sind dieser zwei Ausfertigungen des Rechnungsabschlusses auch in schriftlicher Form vorzulegen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"LBG40004180","since":"2003-08-13"} -->
@@ -844,12 +857,20 @@ Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Geme
 Alle Einnahmen und Ausgaben der Gemeinde sind in zeit- und sachgeordneter Reihenfolge in der dem Voranschlag entsprechenden Ordnung festzuhalten. Die Buchführung ist so einzurichten, dass sie als Grundlage für die Prüfung der Kassenbestände und für die Erstellung des Rechnungsabschlusses herangezogen werden kann.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40004182","since":"2003-08-13"} -->
+<!-- {"label":"§ 78","id":"LBG40010444","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 78**
 **Prüfungsausschuss**
-§ 78. (1) Der Gemeinderat überwacht die gesamte Gebarung der Gemeinde einschließlich der öffentlichen Einrichtungen und wirtschaftlichen Unternehmungen. Zu diesem Zweck hat er aus seiner Mitte nach den Grundsätzen des § 34 Abs. 2 einen Prüfungsausschuss zu wählen, wobei diesem von jeder Gemeinderatspartei mindestens ein Mitglied anzugehören hat. Gehört der Bürgermeister der stärksten Gemeinderatspartei an, so ist der Obmann des Prüfungsausschusses auf Vorschlag der zweitstärksten Gemeinderatspartei, der Obmannstellvertreter auf Vorschlag der stärksten Gemeinderatspartei zu bestellen. Gehört der Bürgermeister nicht der stärksten Gemeinderatspartei an, so ist der Obmann auf Vorschlag dieser Gemeinderatspartei und der Obmannstellvertreter auf Vorschlag der zweitstärksten Gemeinderatspartei zu bestellen. Der Prüfungsausschuss hat die Aufgabe festzustellen, ob die Gebarung den Gesetzen und sonstigen Vorschriften entspricht und ob sie wirtschaftlich, zweckmäßig, sparsam und richtig geführt wird. Mitglieder des Gemeindevorstands, der Kassenführer (Gemeindekassier) und der Ortsvorsteher, dem ein Anordnungsrecht (§ 71 Abs. 1 und 2) zusteht, dürfen dem Prüfungsausschuss nicht angehören.
-(2) Die Überprüfung ist mindestens vierteljährlich und wenigstens einmal im Jahr unvermutet, außerdem bei jedem Wechsel in der Person des Bürgermeisters oder des Kassenführers (Gemeindekassiers) vorzunehmen.
+(1) Der Gemeinderat überwacht die gesamte Gebarung der Gemeinde, einschließlich
+- 1. der öffentlichen Einrichtungen,
+- 2. der in der Verwaltung der Gemeinde stehenden selbständigen Fonds und Stiftungen,
+- 3. der wirtschaftlichen Unternehmungen gemäß § 63 Abs. 1 und
+- 4. der Unternehmungen gemäß § 63 Abs. 2, die unter beherrschendem Einfluss der Gemeinde stehen.
+Zu diesem Zweck hat er aus seiner Mitte nach den Grundsätzen des § 34 Abs. 2 einen Prüfungsausschuss zu wählen, wobei diesem von jeder Gemeinderatspartei mindestens ein Mitglied anzugehören hat. Gehört der Bürgermeister der stärksten Gemeinderatspartei an, so ist der Obmann des Prüfungsausschusses auf Vorschlag der zweitstärksten Gemeinderatspartei, der Obmannstellvertreter auf Vorschlag der stärksten Gemeinderatspartei zu bestellen. Gehört der Bürgermeister nicht der stärksten Gemeinderatspartei an, so ist der Obmann auf Vorschlag dieser Gemeinderatspartei und der Obmannstellvertreter auf Vorschlag der zweitstärksten Gemeinderatspartei zu bestellen. Der Prüfungsausschuss hat die Aufgabe festzustellen, ob die Gebarung den Gesetzen und sonstigen Vorschriften entspricht und ob sie wirtschaftlich, zweckmäßig, sparsam und richtig geführt wird. Mitglieder des Gemeindevorstands, der Kassenführer (Gemeindekassier) und der Ortsvorsteher, dem ein Anordnungsrecht (§ 71 Abs. 1 und 2) zusteht, dürfen dem Prüfungsausschuss nicht angehören.
+(2) Die Überprüfung ist - ausgenommen im Fall von Abs. 2a - mindestens vierteljährlich und wenigstens einmal im Jahr unvermutet, außerdem bei jedem Wechsel in der Person des Bürgermeisters oder des Kassenführers (Gemeindekassiers) vorzunehmen.
+(2a) Die Überprüfung von Unternehmungen gemäß § 63 Abs. 2, die unter beherrschendem Einfluss der Gemeinde stehen, durch den Prüfungsausschuss entfällt, wenn eine zumindest jährliche Überprüfung durch hiezu beruflich Befugte gesetzlich, vertraglich oder satzungsgemäß vorgesehen ist. In diesem Fall ist der Prüfbericht des beruflich Befugten nach dessen Erstellung dem Gemeinderat spätestens bei der Behandlung des Rechnungsabschlusses der Gemeinde vorzulegen.
 (3) Der Obmann des Prüfungsausschusses hat die Tagesordnung für die Prüfungsausschusssitzung festzusetzen, die Sitzung einzuberufen und den Vorsitz zu führen.
+(3a) Jedes Mitglied des Prüfungsausschusses hat das Recht, einmal im Kalenderjahr beim Obmann des Prüfungsausschusses schriftlich die Aufnahme eines Tagesordnungspunkts zu verlangen. Der Obmann des Prüfungsausschusses ist in diesem Fall verpflichtet, diesen Tagesordnungspunkt auf die Tagesordnung der nächstfolgenden Sitzung des Prüfungsausschusses zu setzen.
 (4) Die Mitglieder des Prüfungsausschusses haben das Recht während der Sitzung in die verhandlungsgegenständlichen Akte Einsicht zu nehmen.
 (5) Die mit der Führung der verhandlungsgegenständlichen Angelegenheiten betrauten Organe und Gemeindebediensteten sind verpflichtet den Prüfungsausschussmitgliedern jede gewünschte Auskunft zu geben.
 (6) Die Vertagung eines Tagesordnungspunkts bedarf der Dreiviertelmehrheit.
@@ -857,10 +878,16 @@ Alle Einnahmen und Ausgaben der Gemeinde sind in zeit- und sachgeordneter Reihen
 (8) Der Bürgermeister ist verpflichtet den Bericht des Prüfungsausschusses und allfällige Minderheitsberichte in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40004183","since":"2003-08-13"} -->
+<!-- {"label":"§ 79","id":"LBG40010445","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 79**
 **Gebarungsprüfung der Aufsichtsbehörde**
-§ 79. Die Aufsichtsbehörde hat das Recht die Gebarung der Gemeinde (des Gemeindeverbands) auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen. Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
+(1) Die Aufsichtsbehörde hat das Recht, die Gebarung der Gemeinde (des Gemeindeverbands), einschließlich
+- 1. der wirtschaftlichen Unternehmungen gemäß § 63 Abs. 1,
+- 2. der Unternehmungen gemäß § 63 Abs. 2, die unter beherrschendem Einfluss der Gemeinde stehen, und
+- 3. der in der Verwaltung der Gemeinde stehenden selbständigen Fonds und Stiftungen
+auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen.
+(2) Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"LBG40008807","since":"2008-08-30","amended_by":"LGBl. Nr. 75/2008"} -->
@@ -935,10 +962,11 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 (6) Das Aufsichtsrecht ist unter möglichster Bedachtnahme auf die Eigenverantwortlichkeit der Gemeinde und unter möglichster Schonung erworbener Rechte Dritter auszuüben.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40008808","since":"2008-08-30","amended_by":"LGBl. Nr. 75/2008"} -->
+<!-- {"label":"§ 87","id":"LBG40010446","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 87**
 **Genehmigungsvorbehalte**
-§ 87. (1) Inwieweit außer den in diesem Verfassungsgesetz genannten Fällen Gemeinderatsbeschlüsse der Genehmigung der Aufsichtsbehörde unterliegen, wird in den einschlägigen Gesetzen bestimmt.
+(1) Inwieweit außer den in diesem Verfassungsgesetz genannten Fällen Gemeinderatsbeschlüsse der Genehmigung der Aufsichtsbehörde unterliegen, wird in den einschlägigen Gesetzen bestimmt.
 (2) Der Genehmigung der Landesregierung bedürfen jedoch alle Rechtsgeschäfte der Gemeinde über
 - 1. den entgeltlichen Erwerb unbeweglicher Sachen, wenn der Kaufpreis durch Fremdmittel gedeckt wird;
 - 2. die unentgeltliche Veräußerung von unbeweglichen Sachen, ausgenommen die Abschreibung von Trennstücken gemäß den §§ 13 bis 22 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, zuletzt geändert mit Bundesgesetz BGBl. Nr. 343/1989;
@@ -947,7 +975,7 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 - 5. die Aufnahme von Darlehen mit Ausnahme von Kassenkrediten und Darlehen, die vom Land oder Bund oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt oder für Zwecke aufgenommen werden, für die nach dem Kindergarten- bzw. Schulbauprogramm des Landes eine Förderung gewährt wird;
 - 6. die Übernahme von Haftungen mit Ausnahme von Haftungen für Darlehen, die vom Bund oder Land oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt werden;
 - 7. den Abschluss von Immobilien-Leasingverträgen und von Leasingähnlichen Finanzierungsformen für Immobilien (zB Mietfinanzierungsverträge);
-- 8. die Errichtung von und den Beitritt zu wirtschaftlichen Unternehmungen, der Erwerb von Beteiligungen an wirtschaftlichen Unternehmungen sowie jede Änderung dieser Rechtsgeschäfte, soweit damit eine Erhöhung der finanziellen Verpflichtungen der Gemeinde verbunden ist, mit Ausnahme des Beitritts zu Energieversorgungs-, Wasserversorgungs- und Abwasserentsorgungsunternehmen.
+- 8. die Errichtung von wirtschaftlichen Unternehmungen gemäß § 63 Abs. 2 und die Beteiligung an wirtschaftlichen Unternehmungen gemäß § 63 Abs. 2 sowie jede Änderung dieser Rechtsgeschäfte, soweit damit eine Erhöhung der finanziellen Verpflichtungen der Gemeinde verbunden ist, mit Ausnahme von Energieversorgungs-, Wasserversorgungs- und Abwasserentsorgungsunternehmen.
 (3) Die Genehmigung darf in den Fällen des Abs. 2 nur versagt werden, wenn durch das beabsichtigte Rechtsgeschäft gesetzliche Vorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichts verhindert oder die ordnungsgemäße Erfüllung der der Gemeinde gesetzmäßig obliegenden Aufgaben oder ihrer privatrechtlichen Verpflichtungen gefährdet würden oder wenn das beabsichtigte Rechtsgeschäft für die Gemeinde mit einem finanziellen Nachteil oder Risiko verbunden ist.
 (4) Genehmigungspflichtige Rechtsgeschäfte der Gemeinden, die nach Gesetz oder Vereinbarung in Schriftform abgeschlossen werden, werden dritten Personen gegenüber erst durch die Beurkundung der aufsichtsbehördlichen Genehmigung auf dem Schriftstück rechtswirksam. Alle anderen genehmigungspflichtigen Rechtsgeschäfte der Gemeinden werden Dritten gegenüber mit der schriftlich erteilten Genehmigung dieses Rechtsgeschäfts durch die Landesregierung rechtswirksam.
 
@@ -1039,10 +1067,12 @@ Die Interessenvertretungen der Gemeinden sind vor Erlassung von Gesetzen und Ver
 Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"LBG40004201","since":"2003-08-13"} -->
+<!-- {"label":"§ 97","id":"LBG40010447","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
 
+**§ 97**
 **Übergangsbestimmungen**
-§ 97. Die Gemeinden bleiben in ihrem bisherigen Umfang als solche bestehen, ihre Namen und die ihnen verliehenen Berechtigungen zur Führung von Gemeindewappen, zur Bezeichnung als Städte, Märkte und Großgemeinden bleiben durch die Bestimmungen dieses Verfassungsgesetzes unberührt. Änderungen sind nur nach den Bestimmungen dieses Verfassungsgesetzes zulässig.
+(1) Die Gemeinden bleiben in ihrem bisherigen Umfang als solche bestehen, ihre Namen und die ihnen verliehenen Berechtigungen zur Führung von Gemeindewappen, zur Bezeichnung als Städte, Märkte und Großgemeinden bleiben durch die Bestimmungen dieses Verfassungsgesetzes unberührt. Änderungen sind nur nach den Bestimmungen dieses Verfassungsgesetzes zulässig.
+(2) Bei den im Zeitpunkt des Inkrafttretens der Novelle LGBl. Nr. 33/2010 bestehenden Unternehmungen gemäß § 63 Abs. 2, die unter beherrschendem Einfluss der Gemeinde stehen, ist der Bericht gemäß § 63 Abs. 4 erstmalig im Kalenderjahr 2011 vorzulegen.
 
 ## § 98
 <!-- {"label":"§ 98","id":"LBG40004202","since":"2003-08-13"} -->
