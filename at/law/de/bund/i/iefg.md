@@ -104,14 +104,14 @@ language_status: "official"
 (4) Der Bund ist bis längstens 31. Dezember 2002 verpflichtet, gegen Entgelt die Buchhaltung des Insolvenz-Ausfallgeld-Fonds zu besorgen sowie die Bilanzerstellung für das Geschäftsjahr 2002 vorzunehmen. Abs. 2 letzter Satz ist sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019584","since":"2001-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40118112","since":"2010-06-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Unternehmenskonzept und Berichtswesen**
 § 12. (1) Die Gesellschaft ist nach kaufmännischen Grundsätzen zu führen. Dabei sind insbesondere die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 (2) Die erste Geschäftsführung hat bis 31. Dezember 2001 ein Unternehmenskonzept auszuarbeiten und dem Aufsichtsrat zur Genehmigung vorzulegen. Das Unternehmenskonzept hat insbesondere die von der Gesellschaft angestrebten Unternehmensziele (vor allem Sicherstellung der Auszahlung des Insolvenz-Ausfallgelds), ihre Strategien und Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und die Finanzierung zu enthalten.
 (3) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der gesetzlichen Berichterstattungspflichten gewährleistet.
 (4) Im Unternehmenskonzept (Abs. 2), im Planungssystem (Abs. 3), in den gemäß § 28a GmbHG von der Geschäftsführung an den Aufsichtsrat zu erstattenden Jahres- und Quartalsberichten und im Rechnungswesen der Gesellschaft sind jedenfalls die Leistungen, die zur Erfüllung der gesetzlich übertragenen Aufgaben erbracht werden, in einem eigenen Rechnungskreis darzustellen.
-(5) Die Geschäftsführung hat dem Aufsichtsrat bis Ende Juni eines jeden Jahres das Jahresarbeitsprogramm und das Jahresbudget für das nächste Geschäftsjahr zur Genehmigung vorzulegen. Das Jahresbudget ist unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung möglicher Rationalisierungspotentiale zu erstellen und hat insbesondere die Pläne für den Personal- und Sachmitteleinsatz, für Investitionsvorhaben und für die Finanzierung zu enthalten.
+(5) Die Geschäftsführung hat dem Aufsichtsrat das Jahresarbeitsprogramm und das Jahresbudget für das nächste Geschäftsjahr zur Genehmigung so rechtzeitig vorzulegen, dass der Aufsichtsrat hierüber in der letzten Sitzung des laufenden Geschäftsjahres beschließen kann. Das Jahresbudget ist unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung möglicher Rationalisierungspotentiale zu erstellen und hat insbesondere die Pläne für den Personal- und Sachmitteleinsatz, für Investitionsvorhaben und für die Finanzierung zu enthalten.
 (6) Gewinne aus Leistungen, die nicht im Wettbewerb erbracht werden, dürfen nicht wettbewerbsverzerrend für Leistungen verwendet werden, die im Wettbewerb erbracht werden.
 
 ## § 13
