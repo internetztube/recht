@@ -5100,80 +5100,72 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 982. Wenn der Verleiher nach der Zurücknahme des Lehnstückes dessen Mißbrauch, oder übertriebene Abnutzung innerhalb dreyßig Tagen nicht gerüget; oder, wenn der Entlehner nach der Zurückgabe von den auf die Sache verwendeten außerordentlichen Kosten binnen eben diesem Zeitraume keine Meldung gemacht hat; so ist die Klage erloschen.
 
 ## § 983
-<!-- {"label":"§ 983","id":"NOR12018712","since":"1812-01-01"} -->
+<!-- {"label":"§ 983","id":"NOR40117753","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **Ein u. zwanzigstes Hauptstück.**
-Von dem Darleihensvertrage.
-**Darleihen.**
-§983. Wenn jemanden verbrauchbare Sachen unter der Bedingung übergeben werden, daß er zwar willkürlich darüber verfügen könne, aber nach einer gewissen Zeit eben so viel von derselben Gattung und Güte zurück geben soll; so entsteht ein Darleihensvertrag. Er ist mit dem, obgleich ebenfalls verbindlichen Vertrage (§936), ein Darleihen künftig zu geben, nicht zu verwechseln.
+**Von dem Darleihensvertrage.**
+**Darlehensvertrag**
+§ 983. Im Darlehensvertrag verpflichtet sich der Darlehensgeber, dem Darlehensnehmer vertretbare Sachen mit der Bestimmung zu übergeben, dass der Darlehensnehmer über die Sachen nach seinem Belieben verfügen kann. Der Darlehensnehmer ist verpflichtet, dem Darlehensgeber spätestens nach Vertragsende ebenso viele Sachen derselben Gattung und Güte zurückzugeben.
 
 ## § 984
-<!-- {"label":"§ 984","id":"NOR12018713","since":"1812-01-01"} -->
+<!-- {"label":"§ 984","id":"NOR40117754","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-**Arten desselben.**
-§984. Ein Darleihen wird entweder in Geld oder in anderen verbrauchbaren Sachen, und zwar ohne, oder gegen Zinsen gegeben. Im letzteren Falle nennt man es auch einen Zinsenvertrag.
+**Arten des Darlehensvertrags**
+§ 984. (1) Gegenstand eines Darlehensvertrags können Geld oder andere vertretbare Sachen sein. Ein Darlehen kann entweder unentgeltlich oder gegen Entgelt gewährt werden. Wenn die Parteien nichts über ein Entgelt vereinbaren, gilt der Darlehensvertrag im Zweifel als entgeltlich.
+(2) Ein unentgeltlicher Darlehensvertrag ohne Übergabe der Sachen ist nur wirksam, wenn der Darlehensgeber seine Vertragserklärung schriftlich abgibt.
 
 ## § 985
-<!-- {"label":"§ 985","id":"NOR12018714","since":"1812-01-01"} -->
+<!-- {"label":"§ 985","id":"NOR40117755","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-**Gelddarleihen.**
-§985. Ein Gelddarleihen kann klingende Münze, oder Papiergeld, oder öffentliche Schuldscheine (Obligationen) zum Gegenstande haben.
+**Steigerung und Minderung des Werts**
+§ 985. Der Darlehensnehmer hat, sofern nichts anderes vereinbart ist, bei der Rückgabe der Sachen einen in der Zwischenzeit eingetretenen Wertverlust nicht auszugleichen. Gleichermaßen kann er sich auch nicht auf eine Wertsteigerung zur Minderung seiner Rückgabepflicht berufen.
 
 ## § 986
-<!-- {"label":"§ 986","id":"NOR12018715","since":"1812-01-01"} -->
+<!-- {"label":"§ 986","id":"NOR40117756","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-**a) in klingender Münze, oder Papiergeld;**
-§986. In wie fern ein Darleihen in klingender Münze überhaupt geschlossen werden könne, und in welcher Währung (Valuta) ein solches Darleihen, oder ein Darleihen in Papiergeld zurück zu zahlen sey, bestimmen die darüber bestehenden besonderen Vorschriften.
+**Dauer und Auflösung des Darlehensvertrags**
+§ 986. (1) Der Darlehensvertrag kann auf eine im Voraus bestimmte oder auf unbestimmte Zeit geschlossen werden.
+(2) Ein auf unbestimmte Zeit geschlossener Darlehensvertrag kann von jedem Vertragsteil unter Einhaltung einer einmonatigen Kündigungsfrist gekündigt werden.
+(3) Ein auf bestimmte Zeit geschlossener Darlehensvertrag endet durch Zeitablauf.
 
 ## § 987
-<!-- {"label":"§ 987","id":"NOR12018716","since":"1812-01-01"} -->
+<!-- {"label":"§ 987","id":"NOR40117757","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-§987. Wenn ein Darleiher sich die Zahlung in der besonderen, von ihm gegebenen, Münz-Sorte bedungen hat; so muß die Zahlung in eben dieser Münz-Sorte geleistet werden.
+**Außerordentliche Kündigung des Darlehensvertrags**
+§ 987. Jeder Vertragsteil kann den Darlehensvertrag jederzeit ohne Einhaltung einer Kündigungsfrist kündigen, wenn ihm die Aufrechterhaltung des Vertrags aus wichtigen Gründen unzumutbar ist.
 
 ## § 988
-<!-- {"label":"§ 988","id":"NOR12018717","since":"1812-01-01"} -->
+<!-- {"label":"§ 988","id":"NOR40117758","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-§988. Gesetzliche Münzveränderungen ohne Veränderung des inneren Gehaltes gehen auf Rechnung des Darleihers. Er empfängt die Zahlung in der bestimmten, gegebenen Münz-Sorte, z.B. von 1000 Stücken kaiserlicher Ducaten, oder 3000 Zwanzig-Kreuzer Stücken ohne Rücksicht, ob deren äußerer Werth in der Zwischenzeit erhöht oder vermindert worden ist. Wird aber der innere Werth geändert; so ist die Zahlung im Verhältniß zu dem inneren Werthe, den die gegebene Münz-Sorte zur Zeit des Darleihens hatte, zu leisten.
+**Kreditvertrag**
+§ 988. Der entgeltliche Darlehensvertrag über Geld heißt Kreditvertrag; dazu zählt auch ein Vertrag, mit dem ein Geldbetrag zum Abruf zur Verfügung gestellt wird. Die Parteien dieses Vertrags heißen Kreditgeber und Kreditnehmer. Das Entgelt besteht in der Regel in den vom Kreditnehmer zu zahlenden Zinsen; für diese gilt § 1000 Abs. 1.
 
 ## § 989
-<!-- {"label":"§ 989","id":"NOR12018718","since":"1812-01-01"} -->
+<!-- {"label":"§ 989","id":"NOR40117759","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-§989. Sind zur Zeit der Rückzahlung dergleichen Münz-Sorten im Staate nicht im Umlaufe; so muß der Schuldner den Gläubiger mit zunächst ähnlichen Geldstücken in solcher Zahl und Art befriedigen, daß derselbe den zur Zeit des Darleihens bestandenen inneren Werth dessen, was er gegeben hat, erhalte.
+**Befristung und Ende des Kreditvertrags**
+§ 989. (1) Beim Kreditvertrag kann sich eine bestimmte Vertragsdauer nicht bloß aus der datumsmäßigen Festlegung eines Endtermins ergeben, sondern auch aus den Vereinbarungen über den Kreditbetrag sowie über die Art der Rückzahlung des Kredits und die zu leistenden Zinsen.
+(2) Nach Ende des Kreditvertrags hat der Kreditnehmer den Kreditbetrag samt den noch zu leistenden Zinsen zurückzuzahlen.
 
 ## § 990
-<!-- {"label":"§ 990","id":"NOR12018719","since":"1812-01-01"} -->
+<!-- {"label":"§ 990","id":"NOR40117760","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-**b) in Schuldscheinen;**
-§990. In öffentlichen Schuldscheinen können Darleihen in der Art gültig geschlossen werden, daß die Tilgung der Schuld entweder mit einem durchaus gleichen öffentlichen Schuldscheine, wie der dargeliehene war, geleistet, oder der Betrag nach dem Werthe, welchen der Schuldschein zur Zeit des Darleihens hatte, zurückgezahlt werde.
+**Unwirksame Vereinbarungen über das Kündigungsrecht des Kreditgebers**
+§ 990. Vereinbarungen, durch die dem Kreditgeber ein nicht an sachlich gerechtfertigte Gründe geknüpftes Recht zur vorzeitigen Kündigung eines auf bestimmte Zeit geschlossenen und seinerseits schon erfüllten Kreditvertrags eingeräumt wird, sind nicht wirksam.
 
 ## § 991
-<!-- {"label":"§ 991","id":"NOR12018720","since":"1812-01-01"} -->
+<!-- {"label":"§ 991","id":"NOR40117761","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-§991. Wenn statt Geldes ein Privat-Schuldschein oder Waaren gegeben worden sind; so ist der Schuldner nur verbunden, entweder den Schuldschein oder die empfangenen Waaren unbeschädigt zurück zu stellen, oder dem Gläubiger den von diesem zu erweisenden Schaden zu ersetzen.
-
-## § 992
-<!-- {"label":"§ 992","id":"NOR12018721","since":"1812-01-01"} -->
-
-**c) Darleihen in anderen verbrauchbaren Gegenständen.**
-§992. Bey Darleihen, die nicht über Geld, sondern über andere verbrauchbare Gegenstände geschlossen werden, macht es, dafern nur die Zurückstellung in der nähmlichen Gattung, Güte und Menge bedungen worden, keinen Unterschied, wenn sie in der Zwischenzeit am Werthe gestiegen oder gefallen sind.
-
-## § 999
-<!-- {"label":"§ 999","id":"NOR12018728","since":"1812-01-01"} -->
-
-§999. Zinsen von Gelddarleihen sind in der nähmlichen Währung (Valuta), wie das Capital selbst, zu entrichten.
+**Verweigerung der Kreditauszahlung**
+§ 991. Der Kreditgeber kann die Auszahlung des Kreditbetrags verweigern, wenn sich nach Vertragsabschluss Umstände ergeben, die eine Verschlechterung der Vermögenslage des Kreditnehmers oder eine Entwertung bedungener Sicherheiten in einem solchen Ausmaß erweisen, dass die Rückzahlung des Kredits oder die Entrichtung der Zinsen selbst bei Verwertung der Sicherheiten gefährdet sind.
 
 ## § 1000
-<!-- {"label":"§ 1000","id":"NOR40034176","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 1000","id":"NOR40117762","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-§1000. (1) An Zinsen, die ohne Bestimmung der Höhe vereinbart worden sind oder aus dem Gesetz gebühren, sind, sofern gesetzlich nicht anderes bestimmt ist, vier vom Hundert auf ein Jahr zu entrichten.
+**Zinsen und Zinseszinsen**
+§ 1000. (1) An Zinsen, die ohne Bestimmung der Höhe vereinbart worden sind oder aus dem Gesetz gebühren, sind, sofern gesetzlich nicht anderes bestimmt ist, vier vom Hundert auf ein Jahr zu entrichten.
 (2) Der Gläubiger einer Geldforderung kann Zinsen von Zinsen verlangen, wenn die Parteien dies ausdrücklich vereinbart haben. Sonst kann er, sofern fällige Zinsen eingeklagt werden, Zinseszinsen vom Tag der Streitanhängigkeit an fordern. Wurde über die Höhe der Zinseszinsen keine Vereinbarung getroffen, so sind ebenfalls vier vom Hundert auf ein Jahr zu entrichten.
 (3) Haben die Parteien über die Frist zur Zahlung der Zinsen keine Vereinbarung getroffen, so sind diese bei der Zurückzahlung des Kapitals oder, sofern der Vertrag auf mehrere Jahre abgeschlossen worden ist, jährlich zu zahlen.
-
-## § 1001
-<!-- {"label":"§ 1001","id":"NOR12018730","since":"1812-01-01"} -->
-
-**Form des Schuldscheines.**
-§1001. Damit ein Schuldschein über einen Darleihensvertrag einen vollständigen Beweis mache, müssen darin der eigentliche Darleiher oder Gläubiger sowohl, als der eigentliche Anleiher oder Schuldner; der Gegenstand und Betrag des Darleihens; und, wenn es in Geld gegeben wird, die Gattung desselben, wie auch alle auf die Zahlung der Hauptschuld sowohl, als auf die etwa zu entrichtenden Zinsen sich beziehende Bedingungen redlich und deutlich bestimmt werden. Die äußere, zur Beweiskraft nöthige Form einer Schuldurkunde setzt die Gerichtsordnung fest.
 
 ## § 1002
 <!-- {"label":"§ 1002","id":"NOR12018731","since":"1812-01-01"} -->
