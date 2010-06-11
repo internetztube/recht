@@ -263,7 +263,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
     - cc) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40117769","since":"2010-05-20","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40117779","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -440,7 +440,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (8) Die FMA hat der Europäischen Kommission Anzahl und Art jener Fälle mitzuteilen, in denen sie die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40081080","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40117770","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **Finanzinstitute aus Mitgliedstaaten in Österreich**
 § 11. (1) Die in den Nummern 2 bis 14 des Anhangs I zur Richtlinie 2006/48/EG angeführten Tätigkeiten dürfen in Österreich von einem Finanzinstitut im Sinne von Art. 4 Nummer 5 der Richtlinie 2006/48/EG mit Sitz in einem Mitgliedstaat über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit es auf Grund der Vorschriften des Sitzstaates dazu berechtigt ist und folgende Voraussetzungen erfüllt werden:
@@ -462,7 +462,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 Das Finanzinstitut hat der FMA jede Änderung der Angaben nach Z 4 bis 6 schriftlich anzuzeigen, wobei die Verfahrensbestimmungen gemäß § 9 Abs. 5 gelten.
 (4) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftmitgliedstaates an die FMA, welche der Tätigkeiten nach den Nummern 2 bis 14 des Anhangs I zur Richtlinie 2006/48/EG ausgeübt werden sollen.
 (5) Finanzinstitute gemäß Abs. 1 oder Abs. 2, die in Österreich über eine Zweigstelle
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 33 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 einzuhalten;
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben die §§ 39 Abs. 3, 40 und 41 einzuhalten;
 - 3. Tätigkeiten nach § 1 Abs. 2 Z 1 erbringen, haben unbeschadet der Z 2 auch § 75 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
@@ -472,7 +472,7 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40081081","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40117771","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **Tochterunternehmen von Finanzinstituten aus Mitgliedstaaten in Österreich**
 § 13. (1) Die in den Nummern 2 bis 14 des Anhangs I zur Richtlinie 2006/48/EG angeführten Tätigkeiten dürfen in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs durch ein Finanzinstitut im Sinne von Art. 4 Nummer 5 der Richtlinie 2006/48/EG erbracht werden, das ein Tochterunternehmen von solchen Finanzinstituten ist, die die in § 11 Abs. 1 Z 1 bis 5 oder § 11 Abs. 2 genannten Voraussetzungen erfüllen. Das in Österreich tätig werdende Finanzinstitut (Enkelunternehmen) muss auf Grund der Vorschriften seines Sitzstaates zur Ausübung dieser Tätigkeiten im Sitzstaat berechtigt sein.
@@ -484,12 +484,12 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 - 5. das Enkelunternehmen ist in die dem übergeordneten Kreditinstitut auferlegte Beaufsichtigung auf konsolidierter Basis nach den Regeln der Richtlinie 2006/48/EG einbezogen, und zwar insbesondere hinsichtlich des Solvabilitätskoeffizienten, der Kontrolle der Großkredite und der Begrenzung der Beteiligungen.
 (3) Die zuständige Behörde des Herkunftmitgliedstaates hat der FMA die in § 11 Abs. 3 und 4 genannten Angaben zu übermitteln. Das Finanzinstitut hat der FMA jede Änderung der Angaben nach § 11 Abs. 3 Z 4 bis 6 schriftlich anzuzeigen, wobei die Verfahrensbestimmungen gemäß § 9 Abs. 5 gelten.
 (4) Finanzinstitute gemäß Abs. 1, die in Österreich über eine Zweigstelle
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 33 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 einzuhalten;
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben die §§ 39 Abs. 3, 40 und 41 einzuhalten;
 - 3. Tätigkeiten nach § 1 Abs. 2 Z 1 erbringen, haben unbeschadet der Z 2 auch § 75 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 (5) Finanzinstitute gemäß Abs. 1, die in Österreich im Wege des freien Dienstleistungsverkehrs
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 33 bis 41 und 94 einzuhalten;
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben die §§ 39 Abs. 3, 40 und 41 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
@@ -512,9 +512,9 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen
 (2) Wird einem österreichischen Kreditinstitut die Konzession entzogen, so hat die FMA dies den zuständigen Behörden der Mitgliedstaaten, in denen es seine Tätigkeiten ausübt, unverzüglich schriftlich zur Kenntnis zu bringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40081083","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40117772","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-§ 17. (1) Verletzt ein Finanzinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 33 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 oder der übrigen in § 69 genannten Bundesgesetze oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 und 99 von der FMA unter Androhung einer Zwangsstrafe aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Finanzinstitut der Aufforderung nicht nach, so hat die FMA die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
+§ 17. (1) Verletzt ein Finanzinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der §§ 34 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74, 75 und 94 oder der übrigen in § 69 genannten Bundesgesetze oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, so ist ihm, unbeschadet der Anwendung der §§ 96 und 99 von der FMA unter Androhung einer Zwangsstrafe aufzutragen, binnen drei Monaten den entsprechenden Zustand herzustellen. Kommt das Finanzinstitut der Aufforderung nicht nach, so hat die FMA die zuständigen Behörden des Herkunftmitgliedstaates davon in Kenntnis zu setzen.
 (2) Verletzt das Finanzinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat die FMA unter gleichzeitiger Verhängung der Zwangsstrafe sowie gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates und der Europäischen Kommission
 - 1. den verantwortlichen Leitern der Zweigstelle des Finanzinstitutes die Geschäftsführung ganz oder teilweise zu untersagen und/oder
 - 2. bei weiteren Verstößen die Aufnahme neuer Geschäftstätigkeiten in Österreich zu untersagen.
@@ -1879,79 +1879,31 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 (9) Für die Verjährung von Forderungen aus Spareinlagen gelten die allgemeinen Verjährungsvorschriften. Zinsen für Spareinlagen verjähren wie Einlagen. Die Verjährung wird durch jede Zinsenzuschreibung in der Sparurkunde sowie durch jede Einzahlung oder Auszahlung unterbrochen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40008239","since":"2000-04-21","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 33","id":"NOR40117773","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **VIII. Verbraucherbestimmungen**
-**Verbraucherkreditverträge**
-§ 33. (1) Verbraucherkredite sind Kredite im Sinne des § 1 Abs. 1 Z 3 und 12 an Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG.
-(2) Unbeschadet der Wirksamkeit des Rechtsgeschäftes bedürfen Verbraucherkreditverträge der Schriftform. Das Kreditinstitut hat bei Abschluß eines Verbraucherkreditvertrages dem Verbraucher eine in deutscher Sprache abgefaßte Ausfertigung des Vertrages auszuhändigen. Auf Verlangen des Kreditwerbers hat das Kreditinstitut diesem einen Entwurf des in Aussicht genommenen Vertrages auszuhändigen. Der Verbraucherkreditvertrag hat zumindest folgende Angaben zu enthalten:
-- 1. Jeweils in Form absoluter Beträge
-  - a) die Gesamtbelastung gemäß Abs. 7,
-  - b) die Summen der gemäß Abs. 7 Z 2 lit. c und d auszunehmenden Kostenelemente und
-  - c) die Summe aus den gemäß lit. a und b anzugebenden Beträgen,
-- 2. den effektiven Jahreszinssatz in arabischen Ziffern an auffallender Stelle des Vertrages,
-- 3. einen Hinweis auf den Aushang des geltenden fiktiven Jahreszinssatzes für den Zahlungsverzug gemäß § 35 Abs. 1 Z 1 lit. d,
-- 4. eine allfällige Zinsgleitklausel, die an objektive Maßstäbe zu binden ist (§ 6 Abs. 1 Z 5 KSchG bleibt unberührt) und
-- 5. die Anzahl, die Höhe und die Fälligkeitszeitpunkte der rückzuzahlenden Teilbeträge der Gesamtbelastung;
-- 6. einen Hinweis auf die Sparkomponente, wenn zum Zwecke der Kreditbesicherung mit dem Verbraucherkreditvertrag eine Erlebensversicherung oder Er- und Ablebensversicherung abgeschlossen werden soll, sowie einen Hinweis für den Fall, daß die Versicherungssumme höher als die Gesamtbelastung oder die Laufzeit der Versicherung länger als jene des Kredites ist.
-(3) Für den Verbraucherkreditvertrag von revolvierenden Kontokorrentkrediten gelten Abs. 2 erster bis dritter Satz, die Vertragsinhalte gemäß Abs. 2 Z 1, 3 und 4 unter den Tilgungsannahmen des Abs. 5 sowie die Bedingungen zur Zinssatzänderung gemäß Abs. 6. Das Kreditinstitut hat den fiktiven Jahreszinssatz anzugeben und gemäß Abs. 5 zu berechnen. Revolvierende Kontokorrentkredite im Sinne dieser Bestimmung sind Kredite in laufender Verrechnung, bei denen der Verbraucher im Rahmen der vereinbarten Laufzeit über den Kreditbetrag oder Teile davon frei und wiederholt verfügen kann. Die Bestimmungen dieses Absatzes sind nicht anzuwenden auf
-- 1. den Zahlungsverzug bei Verbraucherkrediten und
-- 2. die Überziehung von Verbrauchergirokonten.
-(4) Der effektive Jahreszinssatz ist jener ganzjährige, dekursive Hundertsatz, der rechnerische Gleichheit zwischen dem ausbezahlten Kreditbetrag und der Gesamtbelastung des Verbrauchers herstellt. Er drückt die Kreditkosten gemäß Abs. 7 Z 2 im Verhältnis zum ausbezahlten Kreditbetrag aus, ist aus folgender finanzmathematischer Formel zu errechnen und unter Anwendung kaufmännischer Rundungsregeln auf zumindest eine Dezimalstelle anzugeben:
-/Dokumente/Bundesnormen/NOR40008239/image001.png
-Hiebei ist:
-- Zx der Teil des Kreditbetrages mit Nummer 1 bis n, der dem Verbraucher ausbezahlt wird, tx der in Jahren oder Jahresbruchteilen ausgedrückte Zeitabstand zwischen dem Zeitpunkt der Auszahlung des ersten Teiles des Kreditbetrages und dem Zeitpunkt der späteren Auszahlungen Z2 bis Zn, wobei t1=0 gilt,
-- i der effektive Jahreszinssatz,
-- Ry der jeweils rückzuzahlende Teilbetrag der Gesamtbelastung mit Nummer 1 bis m,
-- ty der in Jahren oder Jahresbruchteilen ausgedrückte Zeitabstand zwischen dem Zeitpunkt, in dem der Kreditbetrag Z1 dem Verbraucher ausbezahlt wird, und dem jeweiligen Rückzahlungszeitpunkt der Teilbeträge R1 bis Rn. Für tx und ty ist das Jahr mit 365 Tagen, in Schaltjahren 366 Tagen, 52 Wochen oder 12 gleichlangen Monaten zu jeweils 30,41666 Tagen zu rechnen. Anstelle der gesonderten Berücksichtigung von Schaltjahren kann das Jahr auch stetig zu 365,25 Tagen berechnet werden, jedoch muss die einmal gewählte Methode mindestens vier Jahre beibehalten werden.
-(5) Der fiktive Jahreszinssatz ist jener ganzjährige, dekursive Hundertsatz, der rechnerische Gleichheit zwischen dem ausbezahlten Kreditbetrag - unabhängig vom tatsächlichen Zeitpunkt der Auszahlung - und der Gesamtbelastung des Verbrauchers herstellt. Er drückt die Kreditkosten gemäß Abs. 7 Z 2 im Verhältnis zum verfügbaren Kreditbetrag aus. Für diese Berechnung ist anzunehmen, daß der dem Verbraucher zur freien Verfügung stehende Kreditbetrag zur Gänze in Anspruch genommen und in einer Tranche nach einem Jahr ab dem ersten Tag der Verfügbarkeit zurückbezahlt wird. Der fiktive Jahreszinssatz ist aus folgender finanzmathematischer Formel zu errechnen und unter Anwendung kaufmännischer Rundungsregeln auf eine Dezimalstelle anzugeben:
-| R |
-| Z = | ___ |
-| 1 + i |
-Hiebei ist:
-- Z der Kreditbetrag, über den der Verbraucher verfügen kann,
-- R der rückzuzahlende Betrag der Gesamtbelastung,
-- i der fiktive Jahreszinssatz.
-(6) Das Kreditinstitut hat dem Verbraucher jede Änderung des effektiven Jahreszinssatzes gemäß Abs. 4 und des fiktiven Jahreszinssatzes gemäß Abs. 5 vor Wirksamwerden der Änderung schriftlich bekanntzugeben. Diese Mitteilung hat Angaben über die Höhe der Änderung, den Zeitpunkt ihres Wirksamwerdens und den neuen Zinssatz zu enthalten. Für den Zahlungsverzug des Verbrauchers oder die Überziehung von Verbrauchergirokonten kann das Kreditinstitut diese Angaben im Aushang gemäß § 35 Abs. 1 Z 1 vor Wirksamwerden der Änderung bekanntgeben, sofern gleichzeitig der Verbraucher auf diese Vorgangsweise schriftlich hingewiesen wird. Bei Verbraucherkrediten ist im Falle einer Änderung des Zinssatzes die Höhe der Rate jeweils so anzupassen, daß die Rückzahlung innerhalb der ursprünglich vereinbarten Laufzeit möglich ist. Eine abweichende Vereinbarung ist zulässig, wenn sie im einzelnen ausgehandelt wird.
-(7) Die Gesamtbelastung ist die Summe der Leistungen, die das Kreditinstitut im Zusammenhang mit der Kreditgewährung vom Verbraucher verlangt. Zur Gesamtbelastung zählen:
-- 1. Der ausbezahlte Kreditbetrag und
-- 2. die Kreditkosten mit Ausnahme jener Kosten, die dem Verbraucher erwachsen durch:
-  - a) Nichterfüllung seiner Verpflichtungen,
-  - b) Überweisung der rückzuzahlenden Teilbeträge oder Führung eines Kontos, sofern diese Kosten nicht höher sind, als jene für Verbrauchergirokonten,
-  - c) Zahlungen öffentlicher Abgaben und
-  - d) Zahlungen für Versicherungen oder Sicherheiten, soweit sie bei Tod, Invalidität, Krankheit oder Arbeitslosigkeit des Verbrauchers die Rückzahlung eines die Gesamtbelastung übersteigenden Betrages an das Kreditinstitut sichern und die Zahlung vom Kreditinstitut nicht zwingend als Bedingung für die Kreditgewährung vorgeschrieben wird.
-(8) Der Verbraucher ist berechtigt, seine Verbindlichkeiten aus einem Verbraucherkreditvertrag ganz oder teilweise vorzeitig zu erfüllen. In diesem Fall hat das Kreditinstitut die Gesamtbelastung um jenen Betrag an Zinsen und laufzeitabhängigen Kosten zu vermindern, der bei kontokorrentmäßiger Abrechnung des vorzeitig zurückgezahlten Betrages nicht anfällt. Die Vereinbarung oder Verrechnung darüber hinausgehender Entgelte für den Fall vorzeitiger Rückzahlung ist außer in Fällen der Z 1 und Z 2 nicht zulässig. Für die vorzeitige Rückzahlung kann eine Kündigungsfrist vereinbart werden im Ausmaß
-- 1. von höchstens sechs Monaten bei Krediten, die nachweislich zur Schaffung oder Sanierung von Gebäuden bestimmt sind und eine Laufzeit von zumindest zehn Jahren aufweisen, sowie bei hypothekarisch besicherten Krediten (§ 18 Hypothekenbankgesetz bleibt unberührt), oder
-- 2. der allfällig vereinbarten Festzinsperiode bei Krediten nach Z 1.
-(9) Das Kreditinstitut hat dem Verbraucher im ersten Quartal jedes Jahres eine Kontomitteilung mit dem Stichtag 31. Dezember des Vorjahres auszuhändigen, in der zumindest die Summe der geleisteten Zahlungen, die Summe der Belastungen sowie die aushaftenden Salden enthalten sind.
-(10) Bei im Rahmen der Ausgabe und Verwaltung von Zahlungsmitteln im Sinne § 1 Abs. 1 Z 6 gewährten Krediten an Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG hat das kreditgewährende Kreditinstitut dem Verbraucher bei Vertragsabschluß den fiktiven Jahreszinssatz gemäß § 33 Abs. 5 mitzuteilen. Für die Änderung dieses Zinssatzes gilt Abs. 6.
+§ 33. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40107517","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40117774","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **Verbrauchergirokontoverträge**
 § 34. (1) Verbrauchergirokonten sind Konten von Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG.
-(2) Der Verbrauchergirokontovertrag hat zusätzlich zu den Informationen gemäß ZaDiG zumindest folgende Angaben zu enthalten.
-- 1. den Jahreszinssatz für Guthaben, sofern diese Information nicht bereits im Rahmen der gemäß § 28 ZaDiG erteilen Informationen gegeben wird, und
-- 2. einen Hinweis auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d.
-(3) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben und bei länger als drei Monate andauernder Kontoüberziehung auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d hinzuweisen.
+(2) Der Verbrauchergirokontovertrag hat zusätzlich zu den Informationen gemäß ZaDiG zumindest den Jahreszinssatz für Guthaben, sofern diese Information nicht bereits im Rahmen der gemäß § 28 ZaDiG erteilten Informationen gegeben wird, zu enthalten.
+(3) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40041819","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40117775","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
-**Preisaushang und Werbung**
+**Preisaushang**
 § 35. (1) Kreditinstitute haben im Kassensaal auszuhängen:
 - 1. Angaben über
   - a) die Verzinsung von Spareinlagen,
   - b) die Entgelte, die allenfalls für Dienstleistungen im Zusammenhang mit Spareinlagen und für sonstige Dienstleistungen im Privatkundenbereich verlangt werden,
-  - c) den effektiven Jahreszinssatz von Verbraucherkrediten, allenfalls an Hand repräsentativer Beispiele, und
-  - d) den fiktiven Jahreszinssatz gemäß § 33 Abs. 5 unter der Annahme der Inanspruchnahme eines verfügbaren Kreditbetrages in Höhe von 5 000 Euro im Ausmaß von 50 vH und von 100 vH, allenfalls an Hand repräsentativer Beispiele, im Fall
-    - aa) des Zahlungsverzuges gemäß § 33 Abs. 2 Z 3 und
-    - bb) der Überziehung von Verbrauchergirokonten
-sowie
+(Anm.: lit. c und d aufgehoben durch BGBl. I Nr. 28/2010)
 - 2. die Allgemeinen Geschäftsbedingungen;
 - 3. die Angaben über das Sicherungssystem gemäß § 93 Abs. 8 und 8a.
-(2) Jede Werbung über die Bereitschaft zur Kreditgewährung hat - sofern sie Zahlenangaben über den Zinssatz oder die Kreditkosten enthält - den effektiven bzw. den fiktiven Jahreszinssatz, allenfalls an Hand repräsentativer Beispiele, anzugeben.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 28/2010)
 (3) Kreditinstitute, die das Wechselstubengeschäft betreiben, haben die Preise für die diesbezüglichen typischen Leistungen so auszuzeichnen, dass sie sowohl innerhalb als auch von außerhalb der Betriebsstätte deutlich lesbar sind.
 
 ## § 36
@@ -3284,7 +3236,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40107618","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 98","id":"NOR40117777","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 § 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
@@ -3304,15 +3256,15 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. den für eine Spareinlage geltenden Jahreszinssatz nicht gemäß § 32 Abs. 6 in der Sparurkunde an auffälliger Stelle ersichtlich macht;
 - 2. Änderungen des Jahreszinssatzes nicht unter Angabe des Tages, von dem an sie gelten, gemäß § 32 Abs. 6 bei der nächsten Vorlage der Sparurkunde in dieser vermerkt;
-- 3. beim Abschluß von Verbraucherkreditverträgen (§ 33 Abs. 2) und Verbrauchergirokontoverträgen (§ 34 Abs. 2) die Schriftform unterläßt;
-- 4. Verbraucherkreditverträge abschließt, die nicht die gemäß § 33 Abs. 2 Z 1 bis 5 erforderlichen Angaben enthalten;
-- 5. Verbraucherkreditverträge von revolvierenden Kontokorrentkrediten abschließt, die nicht die gemäß § 33 Abs. 3 erforderlichen Angaben enthalten;
-- 6. die schriftliche Bekanntgabe der Änderung des effektiven bzw. fiktiven Jahreszinssatzes vor deren Wirksamwerden unterläßt;
-- 7. die jährliche Kontomitteilung gemäß § 33 Abs. 9 unterläßt;
+- 3. beim Abschluss von Verbrauchergirokontoverträgen (§ 34) die Schriftform unterlässt;
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
+- 7. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
 - 8. Verbrauchergirokontoverträge abschließt, die nicht die gemäß § 34 Abs. 2 erforderlichen Angaben enthalten;
-- 9. die vierteljährliche Bekanntgabe des Kontostandes gemäß § 34 Abs. 4 unterläßt;
+- 9. die vierteljährliche Bekanntgabe des Kontostandes gemäß § 34 Abs. 3 unterläßt;
 - 10. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben im Kassensaal nicht aushängt oder die Information der Einleger unterläßt;
-- 11. die Bereitschaft zur Kreditgewährung im Sinne des § 35 Abs. 2 ohne Angabe des effektiven bzw. des fiktiven Jahreszinssatzes bewirbt;
+- 11. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
 - 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
@@ -3672,6 +3624,11 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 <!-- {"label":"§ 103l","id":"NOR40115474","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 § 103l. § 23 Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 ist auf jenes Ergänzungskapital anzuwenden, das ab dem 1. Jänner 2010 begeben oder an diese Bestimmung vertraglich angepasst wird. Ergänzungskapital, das entsprechend den Anforderungen von § 23 Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 begeben und nicht angepasst wurde, ist längstens bis zum 31. Dezember 2024 anrechenbar. Die Übermittlungspflichten gemäß § 73a in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 können bis zum 30. Juni 2010 auch gemäß BWG in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 rechtsgültig erfüllt werden.
+
+## § 103m
+<!-- {"label":"§ 103m","id":"NOR40117780","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+
+§ 103m. Auf Kreditverträge und Kreditierungen, die vor dem 11. Juni 2010 geschlossen beziehungsweise gewährt wurden, ist § 33 in der Fassung vor BGBl. I Nr. 28/2010 weiter anzuwenden, soweit nicht in § 29 Abs. 3 erster Satz Verbraucherkreditgesetz –VKrG, BGBl. I Nr. 28/2010, für diese Kreditverträge und Kreditierungen die Anwendung entsprechender Bestimmungen des Verbraucherkreditgesetzes vorgesehen ist.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
