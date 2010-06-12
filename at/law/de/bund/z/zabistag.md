@@ -22,22 +22,33 @@ language_status: "official"
 wird der Bundesminister für Finanzen ermächtigt, Darlehen an diese Staaten zu marktüblichen Konditionen zu vergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40106277","since":"2009-06-18"} -->
+<!-- {"label":"§ 2","id":"NOR40118377","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
 
-§ 2. (1) Der Bundesminister für Finanzen darf von einer Ermächtigung gemäß § 1 nur Gebrauch machen, wenn die Darlehen gemäß § 1 den Gesamtbetrag von fünf Milliarden Euro für Kapital und fünf Milliarden Euro für Zinsen und Kosten und die Darlehen für ein Land den Betrag von zwei Milliarden Euro für Kapital nicht übersteigen.
+§ 2. (1) Der Bundesminister für Finanzen darf von einer Ermächtigung gemäß § 1 nur Gebrauch machen, wenn die Darlehen gemäß § 1 den Gesamtbetrag von fünf Milliarden Euro für Kapital und fünf Milliarden Euro für Zinsen und Kosten und die Darlehen für ein Land den Betrag von zwei Milliarden 300 Millionen Euro für Kapital nicht übersteigen.
 (2) Die Vergabe von Darlehen gemäß § 1 darf nur bei
 - 1. Vorliegen eines Programms oder einer anderen Unterstützungsaktion des Internationalen Währungsfonds (IWF) oder
 - 2. einer entsprechenden Beteiligung der EU oder
 - 3. der Beteiligung anderer Staaten als Haftungs- oder Darlehensgeber
 erfolgen.
 (3) Bei Abschluss von Verträgen gemäß § 1 ist zu vereinbaren, dass sämtliche Kosten dieser Maßnahmen vom begünstigten Staat oder dessen Bevollmächtigten zu tragen sind.
+(4) Der Bundesminister für Finanzen wird ermächtigt, bei Vergabe von Darlehen nach diesem Bundesgesetz Vorbelastungen gemäß § 45 des Bundeshaushaltsgesetzes einzugehen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40118379","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
+
+§ 2a. Der Bundesminister für Finanzen wird ermächtigt, namens des Bundes Haftungen für Maßnahmen gemäß der Entscheidung der Vertreter der Regierungen der Euro-Mitgliedstaaten und gemäß den Schlussfolgerungen des ECOFIN-Rates vom 9. Mai 2010 bis zum jeweils ausstehenden Gesamtbetrag von 15 Milliarden Euro zu übernehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40106278","since":"2009-06-18"} -->
+<!-- {"label":"§ 3","id":"NOR40118378","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
 
-§ 3. Bei der Vergabe der Darlehen gemäß § 1 ist das Einvernehmen zwischen dem Bundesminister für Finanzen und dem Bundeskanzler herzustellen.
+§ 3. Bei der Vergabe der Darlehen gemäß § 1 und bei der Übernahme der Haftungen gemäß § 2a ist jeweils das Einvernehmen zwischen dem Bundesminister für Finanzen und dem Bundeskanzler herzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40106279","since":"2009-06-18"} -->
 
 § 4. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40118380","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
+
+§ 4a. Der Bundesminister für Finanzen hat dem Hauptausschuss jeweils binnen einem Monat nach Ablauf des Kalendervierteljahres einen Bericht, in dem sämtliche Maßnahmen, die nach diesem Bundesgesetz ergriffen wurden, beschrieben und erläutert werden, vorzulegen.
