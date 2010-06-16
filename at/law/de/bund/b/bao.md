@@ -589,14 +589,14 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 §75. Der Übergang der örtlichen Zuständigkeit auf eine andere Abgabenbehörde erster Instanz berührt nicht die Zuständigkeit der bisher zuständig gewesenen Abgabenbehörde erster Instanz im Berufungsverfahren betreffend von ihr erlassene Bescheide.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40115710","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 76","id":"NOR40118961","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **4. Befangenheit von Organen der Abgabenbehörden.**
-§76. (1) Organe der Abgabenbehörden haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
-- a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§25), ihrer mit der Obsorge betrauter Person, ihres Sachwalters oder einer ihrer Pflegebefohlenen handelt;
-- b) wenn sie als Vertreter einer Partei (§78) noch bestellt sind oder bestellt waren;
+§ 76. (1) Organe der Abgabenbehörden haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
+- a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§ 25), oder um jene eines ihrer Pflegebefohlenen handelt;
+- b) wenn sie als Vertreter einer Partei (§ 78) noch bestellt sind oder bestellt waren;
 - c) wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen;
-- d) im Rechtsmittelverfahren vor der Abgabenbehörde zweiter Instanz überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§276 Abs.1 und 5) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn eine der in lit.a genannten Personen dem Rechtsmittelverfahren beigetreten ist.
+- d) im Rechtsmittelverfahren vor der Abgabenbehörde zweiter Instanz überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§ 276 Abs. 1 und 5) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn eine der in lit. a genannten Personen dem Rechtsmittelverfahren beigetreten ist.
 (2) Bei Gefahr im Verzug hat, wenn die Vertretung durch ein anderes Organ nicht sogleich bewirkt werden kann, auch das befangene Organ die unaufschiebbaren Amtshandlungen selbst vorzunehmen.
 
 ## § 77
@@ -1506,14 +1506,14 @@ Feststellungsbescheide (§ 188) wirken gegen alle, denen Einkünfte zugerechnet 
 (2) Ein Fortschreibungsbescheid wird auf Antrag, erforderlichenfalls auch von Amts wegen erlassen. Der Antrag kann nur bis zum Ablauf des Kalenderjahres, auf dessen Beginn die neue Feststellung beantragt wird, oder bis zum Ablauf eines Monates, seitdem der bisherige Feststellungsbescheid rechtskräftig geworden ist, gestellt werden. Eine Erklärung zur Feststellung des Einheitswertes (§ 80 Bewertungsgesetz 1955, BGBl. Nr. 148) gilt als Antrag auf Erlassung eines Fortschreibungsbescheides. § 134 Abs. 2 gilt sinngemäß.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12043968","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 194","id":"NOR40118962","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-C. Steuermeßbeträge.
+**C. Steuermeßbeträge.**
 **1. Festsetzung der Steuermeßbeträge.**
-§194. (1) Wenn die Abgabenvorschriften die Festsetzung einer Abgabe auf Grund von Steuermeßbeträgen anordnen, hat das Finanzamt durch Meßbescheid den Steuermeßbetrag festzusetzen. Die Festsetzung des Steuermeßbetrages ist, auch wenn sie mit der Abgabenfestsetzung in einem Bescheid vereinigt ist, selbständig anfechtbar.
+§ 194. (1) Wenn die Abgabenvorschriften die Festsetzung einer Abgabe auf Grund von Steuermeßbeträgen anordnen, hat das Finanzamt durch Meßbescheid den Steuermeßbetrag festzusetzen. Die Festsetzung des Steuermeßbetrages ist, auch wenn sie mit der Abgabenfestsetzung in einem Bescheid vereinigt ist, selbständig anfechtbar.
 (2) Auf die Festsetzung der Steuermeßbeträge finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung.
 (3) In der Festsetzung des Steuermeßbetrages liegt auch die Feststellung der sachlichen und persönlichen Abgabepflicht.
-(4) Der Inhalt der Meßbescheide ist von Amts wegen denjenigen abgabe- oder beitragsberechtigten Körperschaften mitzuteilen, denen die Festsetzung der Abgaben oder Beiträge obliegt. Die mitzuteilenden Daten können im Einvernehmen mit den genannten Körperschaften auf maschinell lesbaren Datenträgern übermittelt werden.
+(4) Der Inhalt der Meßbescheide ist von Amts wegen denjenigen abgabe- oder beitragsberechtigten Körperschaften mitzuteilen, denen die Festsetzung der Abgaben oder Beiträge obliegt. Die mitzuteilenden Daten können im Einvernehmen mit den genannten Körperschaften in geeigneter elektronischer Form übermittelt werden.
 (5) Ein Grundsteuermeßbescheid wirkt, soweit er die sachliche Abgabepflicht und die Höhe des Steuermeßbetrages betrifft, auch gegen den Rechtsnachfolger auf den der Steuergegenstand nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
 
 ## § 195
@@ -2467,10 +2467,10 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR40032051","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 305","id":"NOR40118963","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-§305. (1) Die Entscheidung über die Wiederaufnahme des Verfahrens steht der Abgabenbehörde zu, die den Bescheid in erster Instanz erlassen hat. Ist im abgeschlossenen Verfahren die Zuständigkeit gemäß §311 Abs.4 auf die Abgabenbehörde zweiter Instanz übergegangen, so steht die Entscheidung über die Wiederaufnahme des Verfahrens der Abgabenbehörde erster Instanz zu.
-(2) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über die Wiederaufnahme der zuletzt örtlich zuständig gewordenen Abgabenbehörde zu.
+§ 305. (1) Die Entscheidung über die Wiederaufnahme des Verfahrens steht der Abgabenbehörde zu, die den Bescheid in erster Instanz erlassen hat. Ist im abgeschlossenen Verfahren die Zuständigkeit gemäß § 311 Abs. 4 auf die Abgabenbehörde zweiter Instanz übergegangen, so steht die Entscheidung über die Wiederaufnahme des Verfahrens der Abgabenbehörde erster Instanz zu.
+(2) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über die Wiederaufnahme der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 306
 <!-- {"label":"§ 306","id":"NOR12044081","since":"1962-01-01"} -->
@@ -2509,10 +2509,10 @@ eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 - d) die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrags notwendig sind.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR40032054","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 310","id":"NOR40118964","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-§310. (1) Zur Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand ist die Abgabenbehörde, bei der die versäumte Handlung vorzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Vorlageantrages (§276 Abs.2) die Abgabenbehörde erster Instanz berufen.
-(2) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über den Antrag auf Wiedereinsetzung der zuletzt örtlich zuständig gewordenen Abgabenbehörde zu.
+§ 310. (1) Zur Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand ist die Abgabenbehörde, bei der die versäumte Handlung vorzunehmen war, bei Versäumung einer Berufungsfrist oder einer Frist zur Stellung eines Vorlageantrages (§ 276 Abs. 2) die Abgabenbehörde erster Instanz berufen.
+(2) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über den Antrag auf Wiedereinsetzung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
 
 ## § 311
@@ -2634,7 +2634,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40115723","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 323","id":"NOR40118965","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2664,32 +2664,33 @@ Die §§212 Abs.2 und 212a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.180
 (20) Die Verordnung auf Grund §131 in der Fassung des Bundesgesetzes BGBl.I Nr.99/2006 kann bereits ab dem auf die Kundmachung des Betrugsbekämpfungsgesetzes2006, BGBl.I Nr.99/2006 folgenden Tag erlassen werden; sie darf jedoch frühestens mit 1.Jänner 2007 in Kraft treten.
 (21) §124 und §125 Abs.1 und 5 jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.100/2006 sind erstmalig für Wirtschaftsjahre anzuwenden, die nach dem 31.Dezember 2006 beginnen.
 (22) §121a und §160 Abs.1, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.85/2008, sind für Erwerbe nach dem 31.Juli 2008 anzuwenden. Bei der Zusammenrechnung nach §121a Abs.2 sind Erwerbe vor dem 1.August 2008 nicht zu berücksichtigen.
-(23) §188 Abs.4 lit.c in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 ist erstmals auf Feststellungen anzuwenden, die das Jahr 2008 betreffen. §214 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2009 entstanden ist. Die §§201 und 302, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 treten mit 1.November 2009 in Kraft. §239a in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben (§3 in der Fassung vor dem Bundesgesetz, BGBl.I
-Nr.20/2009) anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entstanden ist.
+(23) §188 Abs.4 lit.c in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 ist erstmals auf Feststellungen anzuwenden, die das Jahr 2008 betreffen. §214 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2009 entstanden ist. Die §§201 und 302, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 treten mit 1.November 2009 in Kraft. §239a in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben (§3 in der Fassung vor dem Bundesgesetz, BGBl.I Nr.20/2009) anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entstanden ist.
 (24) Die §§51, 52a bis 68 sowie die §§71 bis 75 treten mit 1.Juli2010 außer Kraft. §63 ist weiterhin für die Erhebung der Erbschafts- und Schenkungssteuer anzuwenden.
+(25) §118 in der Fassung des Bundesgesetzes BGBl.I Nr.34/2010 tritt mit 1.Jänner2011 in Kraft.
 
 ## § 323a
-<!-- {"label":"§ 323a","id":"NOR40115724","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-§323a. (1) Für Landes- und Gemeindeabgaben gilt Folgendes:
-- 1. Die Bundesabgabenordnung in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 tritt, soweit sich aus den Z2 bis 7 und Abs.3 nicht anderes ergibt, mit 1.Jänner 2010 in Kraft. Verordnungen auf Grund des Bundesgesetzes BGBl.I Nr.20/2009 dürfen bereits von der Kundmachung des Bundesgesetzes BGBl.I Nr.20/2009 an erlassen werden. Sie dürfen jedoch nicht vor dem 1.Jänner 2010 in Kraft treten.
-- 2. Abgabenrechtliche Begünstigungen, Berechtigungen oder Befreiungen von Pflichten, welche am 1.Jänner 2010 nach bisherigem Recht zuerkannt waren, bleiben aufrecht, sofern sie nicht mangels Vorliegens der nach diesem Bundesgesetz erforderlichen Voraussetzungen durch Bescheid widerrufen werden.
-- 3. Abgesehen von Verjährungsfristen gelten die Fristen dieses Bundesgesetzes auch für jene Fälle, in denen die für Landes- und Gemeindeabgaben maßgeblichen Fristen des bisherigen Rechtes am 1.Jänner 2010 noch nicht abgelaufen waren.
-- 4. Vor dem 1.Jänner 2010 erlassene Zurückweisungsbescheide werden nicht dadurch rechtswidrig, dass sie nach den ab diesem Zeitpunkt geltenden Abgabenvorschriften nicht mehr erlassen werden dürften.
-- 5. Die §§207 und 209 sind ab 1.Jänner 2010 anzuwenden. Für Nachforderungen bzw. Gutschriften als Folge einer nach landesrechtlichen Vorschriften vorgenommenen Nachschau gelten die jeweiligen landesrechtlichen Verjährungsvorschriften noch im Jahr2010, wenn der Beginn der Amtshandlung vor dem 1.Jänner2010 gelegen ist; diesfalls gilt §209 erst ab 1.Jänner2011. §209 Abs.1 zweiter Satz gilt sinngemäß für im Jahr 2009 unternommene Amtshandlungen, die nach landesrechtlichen Vorschriften die Verjährungsfrist unterbrochen haben. §209a Abs.1 und 2 gilt für den Fall der Verkürzung von Verjährungsfristen durch das Inkrafttreten der §§209 Abs.1 und 3 sowie 304 für Landes- und Gemeindeabgaben sinngemäß. Wegen des Inkrafttretens des §209 Abs.3 dürfen Bescheide nicht gemäß §299 Abs.1 aufgehoben werden.
-- 6. Die §§111, 112, 112a, 212b Z1 erster Satz und Z3, 217a Z1 sowie 239a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2009 entsteht.
-- 7. Für Landes- und Gemeindeabgaben der Länder Burgenland, Tirol und Vorarlberg gilt §212a erstmals für nach dem 31.Dezember 2009 eingebrachte Anträge auf Aussetzung der Einhebung.
-(2) Zum Zweck der eindeutigen Identifikation von Verfahrensbeteiligten im elektronischen Verkehr mit der Behörde darf diese die ZMR-Zahl (§16 Abs.4 des Meldegesetzes1991) als Ausgangsbasis für eine verwaltungsspezifisch unterschiedliche, abgeleitete, verschlüsselte Personenbezeichnung verwenden.
-(3) Folgende landesgesetzliche Bestimmungen sind für vor dem 1.Jänner 2010 entstandene Abgabenansprüche auch nach dem 1.Jänner 2010 anzuwenden:
-- 1. §187 Burgenländische Landesabgabenordnung,
-- 2. §188a Kärntner Landesabgabenordnung,
-- 3. §186a NÖ Abgabenordnung1977,
-- 4. §186a Oberösterreichische Landesabgabenordnung1996,
-- 5. §182a Salzburger Landesabgabenordnung,
-- 6. §186 Steiermärkische Landesabgabenordnung,
-- 7. §187a Tiroler Landesabgabenordnung
-- 8. §106a Vorarlberger Abgabenverfahrensgesetz,
-- 9. §185 Abs.3 Wiener Abgabenordnung.
+§ 323a. (1) Für Landes- und Gemeindeabgaben gilt Folgendes:
+- 1. Die Bundesabgabenordnung in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt, soweit sich aus den Z 2 bis 7 und Abs. 3 nicht anderes ergibt, mit 1. Jänner 2010 in Kraft. Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 20/2009 dürfen bereits von der Kundmachung des Bundesgesetzes BGBl. I Nr. 20/2009 an erlassen werden. Sie dürfen jedoch nicht vor dem 1. Jänner 2010 in Kraft treten.
+- 2. Abgabenrechtliche Begünstigungen, Berechtigungen oder Befreiungen von Pflichten, welche am 1. Jänner 2010 nach bisherigem Recht zuerkannt waren, bleiben aufrecht, sofern sie nicht mangels Vorliegens der nach diesem Bundesgesetz erforderlichen Voraussetzungen durch Bescheid widerrufen werden.
+- 3. Abgesehen von Verjährungsfristen gelten die Fristen dieses Bundesgesetzes auch für jene Fälle, in denen die für Landes- und Gemeindeabgaben maßgeblichen Fristen des bisherigen Rechtes am 1. Jänner 2010 noch nicht abgelaufen waren.
+- 4. Vor dem 1. Jänner 2010 erlassene Zurückweisungsbescheide werden nicht dadurch rechtswidrig, dass sie nach den ab diesem Zeitpunkt geltenden Abgabenvorschriften nicht mehr erlassen werden dürften.
+- 5. Die §§ 207 und 209 sind ab 1. Jänner 2010 anzuwenden. Für Nachforderungen bzw. Gutschriften als Folge einer nach landesrechtlichen Vorschriften vorgenommenen Nachschau gelten die jeweiligen landesrechtlichen Verjährungsvorschriften noch im Jahr 2010, wenn der Beginn der Amtshandlung vor dem 1. Jänner 2010 gelegen ist; diesfalls gilt § 209 erst ab 1. Jänner 2011. § 209 Abs. 1 zweiter Satz gilt sinngemäß für im Jahr 2009 unternommene Amtshandlungen, die nach landesrechtlichen Vorschriften die Verjährungsfrist unterbrochen haben. § 209a Abs. 1 und 2 gilt für den Fall der Verkürzung von Verjährungsfristen durch das Inkrafttreten der §§ 209 Abs. 1 und 3 sowie 304 für Landes- und Gemeindeabgaben sinngemäß. Wegen des Inkrafttretens des § 209 Abs. 3 dürfen Bescheide nicht gemäß § 299 Abs. 1 aufgehoben werden.
+- 6. Die §§ 111, 112, 112a, 212b Z 1 erster Satz und Z 3, 217a Z 1 sowie 239a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009, sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31. Dezember 2009 entsteht.
+- 7. Für Landes- und Gemeindeabgaben der Länder Burgenland, Tirol und Vorarlberg gilt § 212a erstmals für nach dem 31. Dezember 2009 eingebrachte Anträge auf Aussetzung der Einhebung.
+(2) Zum Zweck der eindeutigen Identifikation von Verfahrensbeteiligten im elektronischen Verkehr mit der Behörde darf diese die ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991) als Ausgangsbasis für eine verwaltungsspezifisch unterschiedliche, abgeleitete, verschlüsselte Personenbezeichnung verwenden.
+(3) Folgende landesgesetzliche Bestimmungen sind für vor dem 1. Jänner 2010 entstandene Abgabenansprüche auch nach dem 1. Jänner 2010 anzuwenden:
+- 1. § 187a Burgenländische Landesabgabenordnung,
+- 2. § 188a Kärntner Landesabgabenordnung,
+- 3. § 186a NÖ Abgabenordnung 1977,
+- 4. § 186a Oberösterreichische Landesabgabenordnung 1996,
+- 5. § 182a Salzburger Landesabgabenordnung,
+- 6. § 186 Steiermärkische Landesabgabenordnung,
+- 7. § 187a Tiroler Landesabgabenordnung
+- 8. § 106a Vorarlberger Abgabenverfahrensgesetz,
+- 9. § 185 Abs. 3 Wiener Abgabenordnung.
+(4) Abweichend von Abs. 3 Z 1 bis 5, 7 und 8 ist § 239a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 erstmals auf Landes- und Gemeindeabgaben anzuwenden, für die der Abgabenanspruch nach dem 31. Dezember 1994 entstanden ist.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
