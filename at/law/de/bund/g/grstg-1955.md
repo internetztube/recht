@@ -73,31 +73,30 @@ Bei Vorliegen sämtlicher Befreiungsvoraussetzungen (einschließlich der Anerken
 - 2. bei Vorliegen von Wohnungseigentum nach dem Wohnungseigentumsgesetz BGBl. Nr. 417/1975 i.g.F., hinsichtlich jenes Teiles des Steuergegenstandes, für den das Recht auf ausschließliche Nutzung und alleinige Verfügung eingeräumt wurde und sämtliche Befreiungsvoraussetzungen erfüllt sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40060601","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40118950","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-**§3. Steuerpflicht bei Benutzung zu Wohnzwecken.**
-(1) Grundbesitz, der Wohnzwecken dient, ist nicht als für einen der nach §2 begünstigten Zwecke benutzt anzusehen; dies gilt auch für die zugehörigen Hofräume und Hausgärten. Den begünstigten Zwecken dient jedoch der unter Z1 bis 6 nachstehend bezeichnete Grundbesitz. Demnach ist unter den weiteren Voraussetzungen des §2 keine Grundsteuer zu entrichten für:
-- 1. Die Kasernen und Lagerunterkünfte des Bundesheeres, der Bundespolizei, der Zollwache und der Justizwache einschließlich der Wohnungen, die den kasernenbenutzungspflichtigen Personen zugewiesen sind (Kasernenwohnungen);
+**§ 3. Steuerpflicht bei Benutzung zu Wohnzwecken.**
+(1) Grundbesitz, der Wohnzwecken dient, ist nicht als für einen der nach § 2 begünstigten Zwecke benutzt anzusehen; dies gilt auch für die zugehörigen Hofräume und Hausgärten. Den begünstigten Zwecken dient jedoch der unter Z 1 bis 6 nachstehend bezeichnete Grundbesitz. Demnach ist unter den weiteren Voraussetzungen des § 2 keine Grundsteuer zu entrichten für:
+- 1. Die Kasernen und Lagerunterkünfte des Bundesheeres, der Bundespolizei und der Justizwache einschließlich der Wohnungen, die den kasernenbenutzungspflichtigen Personen zugewiesen sind (Kasernenwohnungen);
 - 2. die Wohnräume in den Heimen der Österreichischen Gesellschaft vom Roten Kreuz und der ihr angeschlossenen Verbände, die für die Aufnahme erholungsbedürftiger oder hilfsbedürftiger Personen bestimmt sind;
   - 3. a) die Wohnräume der hilfsbedürftigen Personen in den Gebäuden, für die wegen Benutzung für mildtätige Zwecke keine Grundsteuer zu entrichten ist,
-  - b) die Wohnräume jenes Grundbesitzes, der gemäß §2 Z5 lit.d benutzt wird;
-  - 4. a) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.a benutzt wird,
-  - b) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß §2 Z7 lit.b für die in §2 Z7 lit.a genannten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß die Unterbringung der Schüler, Zöglinge, Lehrlinge oder Kinder in den Wohnräumen zur Erfüllung der im §2 Z7 bezeichneten Zwecke notwendig ist. Der besonderen Anerkennung bedarf es ohne Rücksicht darauf, ob hinsichtlich des Grundbesitzes, zu dem die Wohnräume gehören, eine Anerkennung im Sinne des §2 Z7 lit.b ausgesprochen wurde oder nicht.
-§2 Z7 lit.b letzter Satz gilt sinngemäß;
-- 5. Räume, in denen sich Personen für die Erfüllung der begünstigten
-Zwecke ständig bereithalten müssen (Bereitschaftsräume), wenn sie nicht zugleich die Wohnung des Inhabers darstellen;
+  - b) die Wohnräume jenes Grundbesitzes, der gemäß § 2 Z 5 lit. d benutzt wird;
+  - 4. a) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß § 2 Z 7 lit. a benutzt wird,
+  - b) die Wohnräume für Schüler, Zöglinge, Lehrlinge oder Kinder bei Grundbesitz, der gemäß § 2 Z 7 lit. b für die in § 2 Z 7 lit. a genannten Zwecke benutzt wird, wenn der Bundesminister für Finanzen im Einvernehmen mit dem für das Fachgebiet zuständigen Bundesminister anerkannt hat, daß die Unterbringung der Schüler, Zöglinge, Lehrlinge oder Kinder in den Wohnräumen zur Erfüllung der im § 2 Z 7 bezeichneten Zwecke notwendig ist. Der besonderen Anerkennung bedarf es ohne Rücksicht darauf, ob hinsichtlich des Grundbesitzes, zu dem die Wohnräume gehören, eine Anerkennung im Sinne des § 2 Z 7 lit. b ausgesprochen wurde oder nicht.
+§ 2 Z 7 lit. b letzter Satz gilt sinngemäß;
+- 5. Räume, in denen sich Personen für die Erfüllung der begünstigten Zwecke ständig bereithalten müssen (Bereitschaftsräume), wenn sie nicht zugleich die Wohnung des Inhabers darstellen;
 - 6. Grundbesitz eines fremden Staates, der den Wohnzwecken der Beamten und Angestellten der fremden Vertretung dient.
-(2) Gemeinschaftliche Speiseräume und sonstige gemeinschaftliche Aufenthaltsräume sowie Empfangsräume sind den im Abs.1 bezeichneten Räumen gleichzustellen.
+(2) Gemeinschaftliche Speiseräume und sonstige gemeinschaftliche Aufenthaltsräume sowie Empfangsräume sind den im Abs. 1 bezeichneten Räumen gleichzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12048893","since":"1987-12-30","amended_by":"BGBl. Nr. 649/1987"} -->
+<!-- {"label":"§ 4","id":"NOR40118951","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-**§4. Unmittelbare Benutzung des Steuergegenstandes als Voraussetzung für die Steuerbefreiung.**
-(1) Die Befreiung tritt nur ein, wenn der Steuergegenstand für die in den §§2 und 3 bezeichneten Zwecke unmittelbar benutzt wird.
+**§ 4. Unmittelbare Benutzung des Steuergegenstandes als Voraussetzung für die Steuerbefreiung.**
+(1) Die Befreiung tritt nur ein, wenn der Steuergegenstand für die in den §§ 2 und 3 bezeichneten Zwecke unmittelbar benutzt wird.
 (2) Dient der Steuergegenstand auch anderen Zwecken und wird für die steuerbegünstigten Zwecke ein räumlich abgegrenzter Teil des Steuergegenstandes benutzt, so ist nur dieser Teil befreit.
 (3) Dient der Steuergegenstand oder ein Teil des Steuergegenstandes sowohl steuerbegünstigten als auch anderen Zwecken, ohne daß eine räumliche Abgrenzung für die verschiedenen Zwecke möglich ist, so ist der Steuergegenstand oder der Teil nur befreit, wenn die steuerbegünstigten Zwecke überwiegen.
-(4) Bei Werkstätten und ähnlichen Einrichtungen in Strafvollzugsanstalten, Arbeitshäusern, Erziehungsanstalten, Blinden- und Behindertenheimen und anderen derartigen Anstalten, die unter §2 fallen, ist eine unmittelbare Benutzung für steuerbegünstigte Zwecke anzunehmen, wenn die Beschäftigung der Anstaltsinsassen in den Werkstätten usw. zur Erfüllung des Anstaltszweckes (zum Beispiel aus Gründen der Besserung, der Erziehung oder der Gesundung) unerläßlich ist.
-(5) Ein Steuergegenstand wird für steuerbegünstigte Zwecke erst von dem Zeitpunkt ab unmittelbar benutzt, in dem er dem Benutzungszweck tatsächlich zugeführt worden ist. Ist die Benutzung des Steuergegenstandes für steuerbegünstigte Zwecke in Aussicht genommen oder wird er für diese Zwecke hergerichtet, so ist die Voraussetzung für die Steuerbefreiung noch nicht erfüllt.
+(4) Bei Werkstätten und ähnlichen Einrichtungen in Strafvollzugsanstalten, Arbeitshäusern, Erziehungsanstalten, Blinden- und Behindertenheimen und anderen derartigen Anstalten, die unter § 2 fallen, ist eine unmittelbare Benutzung für steuerbegünstigte Zwecke anzunehmen, wenn die Beschäftigung der Anstaltsinsassen in den Werkstätten usw. zur Erfüllung des Anstaltszweckes (zum Beispiel aus Gründen der Besserung, der Erziehung oder der Gesundung) unerläßlich ist.
+(5) Ein Steuergegenstand wird für steuerbegünstigte Zwecke erst von dem Zeitpunkt ab unmittelbar benutzt, in dem er dem Benutzungszweck tatsächlich zugeführt worden ist. Unmittelbare Benutzung liegt vor, sobald der Steuergegenstand für den steuerbegünstigten Zweck hergerichtet wird.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12042538","since":"1956-01-01"} -->
@@ -175,12 +174,12 @@ Für die Grundsteuer samt Nebengebühren haftet auf dem Steuergegenstand ein ges
 (2) Für die Zerlegung sind die Verhältnisse in dem Feststellungszeitpunkt maßgebend, auf den der Einheitswert festgestellt ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40019005","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40118952","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-**§14. Zerlegungsmaßstab für land- und forstwirtschaftliche Betriebe.**
+**§ 14. Zerlegungsmaßstab für land- und forstwirtschaftliche Betriebe.**
 (1) Bei einem land- und forstwirtschaftlichen Betrieb ist der fünfte Teil des Einheitswertes der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden (Sitzgemeinde). Liegen die Gebäude in mehreren Gemeinden, so ist der fünfte Teil der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Gebäudebestandes befindet. Ist die Zuweisung des fünften Teiles offenbar unbillig, so ist nach billigem Ermessen ein geringerer oder höherer Betrag für die Gebäude zuzuweisen.
-(2) Der Teil des Einheitswertes, der nach Abzug des für die Wohn- und Wirtschaftsgebäude zugewiesenen Betrages verbleibt, ist auf die Gemeinden nach der Ertragsfähigkeit der in den einzelnen Gemeinden gelegenen Flächen zu zerlegen. Dabei sind die bereits nach Abs.1 berücksichtigten Gebäude einschließlich ihrer Grundfläche und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen. Weicht die Ertragsfähigkeit der in den einzelnen Gemeinden gelegenen Flächen nicht wesentlich voneinander ab, so ist die Zerlegung nach dem Verhältnis der in den einzelnen Gemeinden gelegenen Flächen vorzunehmen. Dabei sind die Flächen, auf denen die Gebäude stehen und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen.
-(3) Übersteigt der Einheitswert nicht den Betrag von 2 900 Euro, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Betriebes befindet. Übersteigt der Einheitswert zwar den Betrag von 2 900 Euro, würde aber nach den Abs.1 und 2 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 1 450Euro beträgt, so ist dieser Teilbetrag der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden oder, wenn diese in mehreren Gemeinden gelegen sind, jener Gemeinde, in der sich der wertvollste Teil des Gebäudebestandes befindet.
+(2) Der Teil des Einheitswertes, der nach Abzug des für die Wohn- und Wirtschaftsgebäude zugewiesenen Betrages verbleibt, ist auf die Gemeinden nach dem Verhältnis der in den einzelnen Gemeinden gelegenen Flächen zu zerlegen. Dabei sind die bereits nach Abs. 1 berücksichtigten Gebäude einschließlich ihrer Grundfläche und die zugehörigen Hofräume und Hausgärten nicht zu berücksichtigen.
+(3) Übersteigt der Einheitswert nicht den Betrag von 2 900 Euro, so ist er ganz der Gemeinde zuzuweisen, in der sich der wertvollste Teil des Betriebes befindet. Übersteigt der Einheitswert zwar den Betrag von 2 900 Euro, würde aber nach den Abs. 1 und 2 einer Gemeinde ein Teilbetrag zuzuweisen sein, der nicht mehr als 1 450 Euro beträgt, so ist dieser Teilbetrag der Gemeinde zuzuweisen, in der sich die Wohn- und Wirtschaftsgebäude befinden oder, wenn diese in mehreren Gemeinden gelegen sind, jener Gemeinde, in der sich der wertvollste Teil des Gebäudebestandes befindet.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40019007","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
@@ -276,12 +275,13 @@ Die bisherige Veranlagung gilt bis zu diesem Zeitpunkt.
 Erstreckt sich der Steuergegenstand über mehrere Gemeinden, so ist der Steuermeßbetrag zu zerlegen und auf die einzelnen Gemeinden zu verteilen. Die Zerlegungsanteile sind auf volle Cent abzurunden oder aufzurunden. Hierbei sind Beträge bis einschließlich 0,5 Cent abzurunden, Beträge über 0,5 Cent aufzurunden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40019023","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40118953","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-**§25. Zerlegungsstichtag.**
+**§ 25. Zerlegungsstichtag.**
 (1) Der Zerlegung des Steuermeßbetrages sind die Verhältnisse im Feststellungszeitpunkt zugrunde zu legen, auf den der für die Veranlagung des Steuermeßbetrages maßgebende Einheitswert festgestellt ist.
-(2) Ändern sich die Grundlagen für die Zerlegung, ohne daß der Einheitswert fortgeschrieben oder nachträglich festgestellt wird, so sind die Zerlegungsanteile nach dem Stand vom 1.Jänner des folgenden Jahres neu zu ermitteln.
-(3) Die Zerlegungsanteile eines Grundsteuermeßbetrages sind in den Fällen des Abs.2 nur dann neu zu ermitteln, wenn wenigstens bei einer Gemeinde der neue Anteil um mehr als ein Zehntel, mindestens aber um 10Euro von ihrem bisherigen Anteil abweicht.
+(2) Ändern sich die Grundlagen für die Zerlegung, ohne daß der Einheitswert fortgeschrieben oder nachträglich festgestellt wird, so sind die Zerlegungsanteile nach dem Stand vom 1. Jänner des folgenden Jahres neu zu ermitteln.
+(3) Die Zerlegungsanteile eines Grundsteuermeßbetrages sind in den Fällen des Abs. 2 nur dann neu zu ermitteln, wenn wenigstens bei einer Gemeinde der neue Anteil um mehr als ein Zehntel, mindestens aber um 10 Euro von ihrem bisherigen Anteil abweicht.
+(4) Fällt der Anteil einer Gemeinde am Grundbesitz in Fällen des Abs. 2 gänzlich weg, so ist dieser Gemeinde unbeachtlich des Abs. 3 kein Anteil am Steuermessbetrag mehr zuzuteilen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12042559","since":"1956-01-01"} -->
@@ -349,19 +349,20 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40104710","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40118954","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **ABSCHNITT IV.**
 **Übergangs- und Schlußbestimmungen.**
-**§31. Inkrafttreten, Aufhebung und Weitergeltung bisheriger Rechtsvorschriften.**
-(1) Dieses Bundesgesetz tritt am 1.Jänner 1956 in Kraft. Abweichend vom §20 Abs.3 gelten die zum 1.Jänner 1956 festgesetzten Grundsteuermeßbeträge erst vom Beginn des Kalenderjahres 1958. Soweit der Grundsteuermeßbetrag durch Fortschreibungsveranlagung geändert wird, ist der Jahresbetrag der Grundsteuer für das Kalenderjahr 1958 auf Grund des zum 1.Jänner 1958 maßgebenden Grundsteuermeßbetrages festzusetzen. Bei der Berechnung der Grundsteuer für die Kalenderjahre 1956 und 1957 ist weiterhin von der für das Kalenderjahr 1955 geltenden Bemessungsgrundlage (Grundsteuermeßbetrag oder Erstarrungsbetrag) auszugehen; Änderungen in der Zurechnung des Steuergegenstandes oder von Teilen eines bisherigen Steuergegenstandes sind lediglich durch eine entsprechende Aufteilung der Bemessungsgrundlage auf die Steuerschuldner zu berücksichtigen. Andere Veränderungen des Steuergegenstandes sind nicht zu beachten. Die Verpflichtung zur Entrichtung von Vorauszahlungen gemäß §29 Abs.3 gilt erstmals für das Kalenderjahr 1958.
+**§ 31. Inkrafttreten, Aufhebung und Weitergeltung bisheriger Rechtsvorschriften.**
+(1) Dieses Bundesgesetz tritt am 1. Jänner 1956 in Kraft. Abweichend vom § 20 Abs. 3 gelten die zum 1. Jänner 1956 festgesetzten Grundsteuermeßbeträge erst vom Beginn des Kalenderjahres 1958. Soweit der Grundsteuermeßbetrag durch Fortschreibungsveranlagung geändert wird, ist der Jahresbetrag der Grundsteuer für das Kalenderjahr 1958 auf Grund des zum 1. Jänner 1958 maßgebenden Grundsteuermeßbetrages festzusetzen. Bei der Berechnung der Grundsteuer für die Kalenderjahre 1956 und 1957 ist weiterhin von der für das Kalenderjahr 1955 geltenden Bemessungsgrundlage (Grundsteuermeßbetrag oder Erstarrungsbetrag) auszugehen; Änderungen in der Zurechnung des Steuergegenstandes oder von Teilen eines bisherigen Steuergegenstandes sind lediglich durch eine entsprechende Aufteilung der Bemessungsgrundlage auf die Steuerschuldner zu berücksichtigen. Andere Veränderungen des Steuergegenstandes sind nicht zu beachten. Die Verpflichtung zur Entrichtung von Vorauszahlungen gemäß § 29 Abs. 3 gilt erstmals für das Kalenderjahr 1958.
 (2) Soweit die Grundsteuer im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zur Gänze von den Finanzämtern verwaltet wird, obliegt für die Kalenderjahre 1956 und 1957 die Verwaltung der Grundsteuer im bisherigen Umfang weiterhin den Finanzämtern.
-(3) Die in diesem Bundesgesetz nicht enthaltenen Vorschriften auf dem Gebiete der Grundsteuer sind unbeschadet der Bestimmungen des Abs.4 letztmalig für das Kalenderjahr 1955 anzuwenden.
-(4) Die im Wohnhaus-Wiederaufbaugesetz vom 16.Juni 1948, BGBl. Nr.130, und im Bundesgesetz vom 11.Juli 1951, BGBl. Nr.157, enthaltenen Vorschriften betreffend Grundsteuer sowie die auf dem Gebiete der Grundsteuer bestehenden Vorschriften über die Förderung von Arbeiterwohnstätten sind weiterhin anzuwenden.
-(5) §29 Abs.1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 ist auf Zeiträume nach dem 31.Dezember 1996 anzuwenden.
-(6) §14 Abs.3, §15 Abs.2, §18 Abs.1 zweiter bis vierter Satz, §19, §24 zweiter und dritter Satz und §25 Abs.3, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, sind erstmals bei Fortschreibungsveranlagungen und Nachveranlagungen der Steuermessbeträge anzuwenden, die Stichtage ab dem 1.Jänner 2002 betreffen.
-(7) §29 Abs.1 und 2 in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 sind erstmals auf Zeiträume nach dem 31.Dezember 2001 anzuwenden.
-(8) §28c in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 tritt mit 1.Jänner 2010 in Kraft.
+(3) Die in diesem Bundesgesetz nicht enthaltenen Vorschriften auf dem Gebiete der Grundsteuer sind unbeschadet der Bestimmungen des Abs. 4 letztmalig für das Kalenderjahr 1955 anzuwenden.
+(4) Die im Wohnhaus-Wiederaufbaugesetz vom 16. Juni 1948, BGBl. Nr. 130, und im Bundesgesetz vom 11. Juli 1951, BGBl. Nr. 157, enthaltenen Vorschriften betreffend Grundsteuer sowie die auf dem Gebiete der Grundsteuer bestehenden Vorschriften über die Förderung von Arbeiterwohnstätten sind weiterhin anzuwenden.
+(5) § 29 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist auf Zeiträume nach dem 31. Dezember 1996 anzuwenden.
+(6) § 14 Abs. 3, § 15 Abs. 2, § 18 Abs. 1 zweiter bis vierter Satz, § 19, § 24 zweiter und dritter Satz und § 25 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, sind erstmals bei Fortschreibungsveranlagungen und Nachveranlagungen der Steuermessbeträge anzuwenden, die Stichtage ab dem 1. Jänner 2002 betreffen.
+(7) § 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 sind erstmals auf Zeiträume nach dem 31. Dezember 2001 anzuwenden.
+(8) § 28c in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
+(9) § 4 Abs. 5, § 14 Abs. 2 und § 25 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 sind für Stichtage ab dem 1. Jänner 2011 anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042567","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
