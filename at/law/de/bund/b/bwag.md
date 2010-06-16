@@ -79,12 +79,6 @@ Hinsichtlich der Entrichtung der Bodenwertabgabe gelten sinngemäß die Bestimmu
 **§ 9. Wegfall der Abgabepflicht bei Errichtung eines Einfamilienhauses**
 Wird auf einem der Bodenwertabgabe unterliegenden unbebauten Grundstück ein Einfamilienhaus errichtet und erfolgt aus diesem Grunde eine Artfortschreibung, so ist, wenn das Einfamilienhaus vom Abgabeschuldner (§ 5) selbst errichtet wurde, die für die letzten fünf Jahre vor dem Fortschreibungszeitpunkt erfolgte Festsetzung der Bodenwertabgabe von Amts wegen aufzuheben.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12043605","since":"1961-01-01"} -->
-
-**§ 10. Berechtigte Gebietskörperschaft.**
-Die Bodenwertabgabe ist eine ausschließliche Bundesabgabe im Sinne des § 6 Z 1 des Finanz-Verfassungsgesetzes 1948, BGBl. Nr. 45.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160521","since":"1973-08-03"} -->
 
