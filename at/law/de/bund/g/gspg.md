@@ -629,7 +629,7 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs.1, kann dem Bet
 (2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40101262","since":"2008-08-27","amended_by":"BGBl. I Nr. 126/2008"} -->
+<!-- {"label":"§ 59","id":"NOR40118588","since":"2010-06-16","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 §59. (1) Dieses Bundesgesetz tritt mit 1.Jänner 1990 in Kraft.
 (2) Die §§16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.344/1991 sowie der Entfall des §5 treten mit 1.April 1991 in Kraft.
@@ -651,6 +651,7 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs.1, kann dem Bet
 (18) §28 Abs.3 Z2 und 3 in der Fassung des Bundesgesetzes BGBl.I Nr.105/2005 tritt mit 1.Jänner 1999 in Kraft. §17 Abs.3 Z1 und §17 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.105/2005 treten mit 1.Jänner 2006 in Kraft.
 (19) §20 in der Fassung des Bundesgesetzes BGBl.I Nr.143/2005 tritt mit 1.Jänner 2006 in Kraft.
 (20) Die Änderungen in §25 Abs.3, §52 Abs.1 Z9 und 10 und §56 jeweils in der Fassung des Bundesgesetzes, BGBl.I Nr.126/2008, treten mit 1.Jänner 2009 in Kraft.
+(21) Die Änderungen in §12a und in §25 Abs.6 in der Fassung des Bundesgesetzes, BGBl. I Nr. 37/2010, treten mit 1.Juli 2010 in Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12051274","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
