@@ -469,7 +469,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40115339","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 38","id":"NOR40118552","since":"2010-06-16","amended_by":"BGBl. I Nr. 35/2010"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -490,7 +490,7 @@ des Nettopreises.
 des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als jene Spanne, die sich bei der niedrigsten Preisklasse mit einem Marktanteil von mehr als 10% ergibt. Hinsichtlich der Kriterien zur Ermittlung dieser Preisklasse finden die Bestimmungen der Preisklassenfeststellungsverordnung, BGBl. II Nr. 225/2003, sinngemäß Anwendung.
 (6) Der Bundesminister für Finanzen hat jährlich nach Vorliegen der Meldungen für ein Kalenderjahr gemäß § 11 Abs. 1 im Amtsblatt zur Wiener Zeitung jene Preisklasse kundzumachen, die der Berechnung der Mindesthandelsspanne gemäß Abs. 5 zugrunde zu legen ist. Die neue Mindesthandelsspanne gilt jeweils ab dem der Kundmachung zweitfolgenden Monatsersten.
-(7) Abweichend von Abs. 5 darf die Handelsspanne bei Zigaretten ab dem 1. September 2005 nicht niedriger sein als jene Spanne, die sich bei einem Preis von 0,1650 Euro je Stück ergibt.
+(7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. Juli 2010 nicht niedriger sein als 0,0224 € für Inhaber von Tabakfachgeschäften und 0,0122 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. Juli 2010 nicht niedriger sein als 0,01665 € für Inhaber von Tabakfachgeschäften und 0,01 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40115340","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
