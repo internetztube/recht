@@ -13,13 +13,13 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40087539","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40119028","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
 - 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1994) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung.
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 24/2007)
-- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
+- 2. Der innergemeinschaftliche Erwerb (Art. 1 UStG 1994) von Kraftfahrzeugen, ausgenommen der Erwerb durch befugte Fahrzeughändler zur Weiterlieferung.
+- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, sofern die Steuerpflicht nicht bereits nach Z 1 oder Z 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 oder § 12a erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
 - 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 3 Abs. 2 UStG 1994) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen, weiters der Wegfall der Voraussetzungen für die Steuerbefreiung nach § 3 Z 4.
 Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
@@ -54,19 +54,20 @@ Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung i
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 24/2007)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40105894","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40119029","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Abgabenschuldner**
 § 4. Abgabenschuldner ist
 - 1. in den Fällen der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauchs und der Nutzungsänderung (§ 1 Z 4) der Unternehmer, der die Lieferung ausführt oder einen der sonstigen Tatbestände des § 1 Z 4 setzt,
-- 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO).
+- 1a. im Falle des innergemeinschaftlichen Erwerbes der Erwerber,
+- 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO),
 - 3. im Falle der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre (§ 1 Z 3), der Zulassungsbesitzer und derjenige, der das Fahrzeug verwendet, als Gesamtschuldner (§ 6 Abs. 1 BAO).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40105895","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40119030","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Bemessungsgrundlage**
-§ 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) nach dem Entgelt im Sinne des § 4 UStG 1972 zu bemessen.
+§ 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) und in den Fällen des innergemeinschaftlichen Erwerbes (§ 1 Z 2) nach dem Entgelt im Sinne des § 4 UStG 1994 zu bemessen.
 (2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Gemeinschaftsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
@@ -86,7 +87,7 @@ wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 198
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40105897","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 6a","id":"NOR40119031","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 § 6a. (1) Die § 6 Abs. 2 bis 5 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
 - 1. Für Fahrzeuge, deren Ausstoß an CO tief 2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
@@ -105,16 +106,18 @@ ein Zehntel der Leistung in kW plus 2 bei Dieselmotoren.
 Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbrauchswert nachgewiesen, ist dieser heranzuziehen.
 (4) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden und bei denen die partikelförmigen Luftverunreinigungen mehr als 0,005 g/km betragen, erhöht sich die nach § 6 berechnete Steuer um 300 Euro.
 (5) Für die Befreiungen gemäß § 3 Z 3 sind Abs. 1 bis 4 nicht anzuwenden.
+(6) Bei Gebrauchtfahrzeugen, die bereits im übrigen Gemeinschaftsgebiet zugelassen waren, wird der Malus im Verhältnis zur Wertentwicklung vermindert.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40105898","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40119032","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Entstehen der Steuerschuld**
 § 7. (1) Die Steuerschuld entsteht
 - 1. im Falle der Lieferung (§ 1 Z 1 und 4), des Eigenverbrauches und der Nutzungsänderung (§ 1 Z 4) mit Ablauf des Kalendermonats, in dem die Lieferung ausgeführt worden ist oder der Eigenverbrauch oder die Nutzungsänderung stattgefunden hat,
-- 2. im Falle der Zulassung nach § 1 Z 3 mit dem Tag der Zulassung oder bei der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, mit dem Tag, an dem die Zulassung zu erfolgen hat.
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 52/2009)
-(2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1972 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden. § 17 UStG 1972 ist anzuwenden.
+- 1a. im Falle des innergemeinschaftlichen Erwerbes mit dem Tag des Erwerbes,
+- 2. im Falle der Zulassung nach § 1 Z 3 mit dem Tag der Zulassung oder bei der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, mit dem Zeitpunkt der Einbringung in das Inland.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 52/2009)
+(2) Abweichend von Abs. 1 Z 1 haben Unternehmer, die ihre Umsatzsteuer auf Grund der Bestimmungen des Umsatzsteuergesetzes 1994 nach den vereinnahmten Entgelten berechnen (Istbesteuerung), diese Besteuerungsart für Lieferungen auch auf die Normverbrauchsabgabe anzuwenden. § 17 UStG 1994 ist anzuwenden.
 (3) Im Fall der Änderung der Bemessungsgrundlage einer Lieferung oder des Durchschnittsverbrauchs entsteht die Steuerschuld mit Ablauf des Kalendermonats, in dem die Änderung eingetreten ist.
 
 ## § 8
@@ -142,11 +145,11 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 § 10. Der Unternehmer hat bei der Lieferung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40105900","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40119033","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Abgabenerhebung**
-§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1 und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
-(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 2 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1, in den Fällen des innergemeinschaftlichen Erwerbs (§ 7 Abs. 1 Z 1a) durch Unternehmer und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
+(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1a und Z 2 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
@@ -187,7 +190,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40105903","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40119034","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -201,6 +204,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (9) Die §§ 1, 3, 4, 7 und 13 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, sind auf Vorgänge nach dem 30. Juni 2007 anzuwenden.
 (10) § 6a in der Fassung des BGBl. I Nr. 46/2008 ist auf Vorgänge nach dem 30. Juni 2008 anzuwenden.
 (11) § 14a ist auf Vorgänge nach dem 30. Juni 2008 nicht mehr anzuwenden.
+(12) § 1 Z 2 und 3, § 4 Z 1a, § 5 Abs. 1, § 7 Abs. 1 Z 1a, § 11 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 sind auf Vorgänge nach dem 30. Juni 2010 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
