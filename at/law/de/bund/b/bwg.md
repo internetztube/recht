@@ -3476,10 +3476,11 @@ Bei zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/1999 bere
 § 103a. Verbleiben nach der Gutschrift einer Überweisung im Sinne des Art. 8 Abs. 3 der Verordnung (EG) Nr. 974/98 des Rates vom 3. Mai 1998 über die Einführung des Euro, ABl. Nr. L 139/1 vom 11. Mai 1998, Rundungsdifferenzen, so gilt die der Überweisung zugrunde liegende Verbindlichkeit dennoch als erfüllt. Der Empfänger der Überweisung ist in diesem Fall verpflichtet, die Zahlung anzunehmen. Der Auftraggeber der Überweisung hat keinen Anspruch auf Rückersatz des die zugrundeliegende Verbindlichkeit allenfalls übersteigenden Betrages.
 
 ## § 103b
-<!-- {"label":"§ 103b","id":"NOR40008269","since":"2000-11-01","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 103b","id":"NOR40118571","since":"2010-06-16","amended_by":"BGBl. I Nr. 37/2010"} -->
 
-§ 103b. (zu § 31 Abs. 1 und 3 und § 32 Abs. 4):
+§ 103b. (1) (zu § 31 Abs. 1 und 3 und § 32 Abs. 4):
 Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 gelten für neu abgeschlossene Spareinlagenverträge ab dem 1. November 2000. Bei zu diesem Zeitpunkt bestehenden Sparbüchern, die nicht auf Namen des Kunden lauten, insbesondere Überbringersparbücher, dürfen unbeschadet § 40 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 Ein- und Auszahlungen nach dem 30. Juni 2002 nur erfolgen, wenn zuvor die in § 31 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 genannten Voraussetzungen erfüllt wurden.
+(2) Nach In-Kraft-Treten des § 32 Abs. 4 Z 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 haben die Kreditinstitute unverzüglich alle organisatorischen und technischen Vorkehrungen einzuleiten, um den Anforderungen der Z 1 und 3 jener Bestimmung bis spätestens 1. November 2010 entsprechen zu können.
 
 ## § 103c
 <!-- {"label":"§ 103c","id":"NOR40065505","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -3680,7 +3681,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40117778","since":"2010-05-21","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 107","id":"NOR40118572","since":"2010-06-16","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3753,6 +3754,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (64) § 1 Abs. 1 Z 6, § 1 Abs. 2 Z 7, § 1 Abs. 3, § 3 Abs. 1 Z 9, § 9 Abs. 7 und 8, § 23 Abs. 13 Z 3 und 4, § 34, § 37 Abs. 3, § 40 Abs. 8 (Einleitungsteil), § 40 Abs. 8 Z 1 und 2, § 69a Abs. 8, § 94 Abs. 1, § 98 Abs. 3, § 103e, § 103j, § 105 Abs. 5 Z 1 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. November 2009 in Kraft; § 1 Abs. 1 Z 23 tritt mit Ablauf des 31. Oktober 2009 außer Kraft. § 2 Z 3, § 4 Abs. 7 und 8, § 70 Abs. 7 und § 73 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (65) § 21h samt Überschrift, § 23 Abs. 7 Z 2, § 25 Abs. 11 Z 6, § 73a, § 79 Abs. 2, § 102a Abs. 1, § 102a Abs. 2, § 102a Abs. 7, § 103e Z 6 und § 103l in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 treten mit 1. Jänner 2010 in Kraft. Anlage 2 zu Artikel I § 43, Teil 2, Position III. in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 tritt mit 31. Dezember 2009 in Kraft.
 (66) § 3 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt hinsichtlich der Änderung des Datums mit dem der Kundmachung folgenden Tag in Kraft. § 3 Abs. 1 Z 9 hinsichtlich der Änderung des Verweises, § 3 Abs. 3 Z 1, § 11 Abs. 5 Z 1, § 13 Abs. 4 Z 1 und Abs. 5 Z 1, § 17 Abs. 1, § 34 Abs. 2 und 3, die Überschrift vor § 35, § 98 Abs. 3 Z 3 und 9 und § 103m in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 treten mit 11. Juni 2010 in Kraft. § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt mit 1. Jänner 2011 in Kraft. § 33, § 35 Abs. 1 Z 1 lit. c und d und Abs. 2, § 98 Abs. 3 Z 4 bis 7 und 11 treten mit Ablauf des 10. Juni 2010 außer Kraft.
+(67) § 2 Z 72, § 3 Abs. 1 Z 3, § 32 Abs. 4 Z 1 und 3, § 39 Abs. 2b, § 40 Abs. 2, § 40 Abs. 2d und Abs. 3, Abs. 4 Z 1 und Abs. 8, die Überschrift vor § 40a und § 40a, § 40b Abs. 1, § 41 Abs. 1, Abs. 2, Abs. 3b, Abs. 4 und Abs. 8, § 42 Abs. 1 und Abs. 4 Z 3, § 77 Abs. 5, § 78 Abs. 9, § 93 Abs. 3 Z 4, § 98 Abs. 5, § 99 Abs. 1 und 2 und § 108 Z3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft. § 98 Abs. 2 Z 6 und § 99 Z 8 treten mit Ablauf des 30. Juni 2010 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
