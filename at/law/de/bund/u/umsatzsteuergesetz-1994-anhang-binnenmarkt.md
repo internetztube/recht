@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40087651","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 1","id":"NOR40118939","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -35,7 +35,7 @@ Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand v
   - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Mitgliedstaat, von dem aus der Gegenstand verbracht wurde, einen Wohnsitz oder Sitz hat;
   - g) während höchstens 24 Monaten, wenn für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde;
-  - h) zur Ausführung einer Lieferung von Gas über das Erdgasverteilungsnetz oder von Elektrizität, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
+  - h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
 Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
 (Anm.: Z 2 aufgehoben durch BGBl. Nr. 756/1996)
 (4) Ein innergemeinschaftlicher Erwerb im Sinne der Abs. 2 und 3 liegt nicht vor, wenn die folgenden Voraussetzungen erfüllt sind:
@@ -45,7 +45,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
   - c) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt, und
 - 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 11 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
 (5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären und bindet den Erwerber mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
-(6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Alkohol und alkoholische Getränke, Tabakwaren sowie Energieerzeugnisse, jeweils im Sinne der geltenden Gemeinschaftsvorschriften, nicht jedoch über das Erdgasverteilungsnetz geliefertes Gas sowie Elektrizität.
+(6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Alkohol und alkoholische Getränke, Tabakwaren sowie Energieerzeugnisse, jeweils im Sinne der geltenden Gemeinschaftsvorschriften, nicht jedoch Gas, das über ein Erdgasnetz im Gebiet der Gemeinschaft oder jedes an ein solches Netz angeschlossenes Netz geliefert wird.
 Erwerb neuer Fahrzeuge
 (7) Der Erwerb eines neuen Fahrzeugs durch einen Erwerber, der nicht zu den in Abs. 2 Z 2 genannten Personen gehört, ist unter den Voraussetzungen des Abs. 2 Z 1 innergemeinschaftlicher Erwerb.
 (8) Fahrzeuge im Sinne des Abs. 7 sind
@@ -70,7 +70,7 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40062054","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 3","id":"NOR40118940","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -82,7 +82,7 @@ Art. 3. (1) Als Lieferung gegen Entgelt gilt:
   - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Inland einen Wohnsitz oder Sitz hat;
   - g) während höchstens 24 Monaten in dem Gebiet eines anderen Mitgliedstaats, in dem für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
-  - h) zur Ausführung einer Lieferung von Gas über das Erdgasverteilungsnetz oder von Elektrizität, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
+  - h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
 Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 756/1996)
 Versandhandel
@@ -95,7 +95,7 @@ Versandhandel
   - d) eine juristische Person ist, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt,
 und als einer der in den lit. a bis d genannten Abnehmer weder die maßgebende Erwerbsschwelle (Art. 1 Abs. 4 Z 2) überschreitet noch auf ihre Anwendung verzichtet. Im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates ist die von diesem Mitgliedstaat festgesetzte Erwerbsschwelle maßgebend.
 (5) Abs. 3 ist anzuwenden, wenn der Gesamtbetrag der Entgelte, der den Lieferungen in den jeweiligen Mitgliedstaat zuzurechnen ist, bei dem Lieferer im vorangegangenen Kalenderjahr die maßgebliche Lieferschwelle überstiegen hat. Weiters ist Abs. 3 ab dem Entgelt für die Lieferung, mit dem im laufenden Kalenderjahr die Lieferschwelle überstiegen wird, anzuwenden. Maßgebende Lieferschwelle ist
-- 1. im Fall der Beendigung der Beförderung oder Versendung im Inland der Betrag von 100 000 Euro,
+- 1. im Fall der Beendigung der Beförderung oder Versendung im Inland der Betrag von 35 000 Euro,
 - 2. im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates der von diesem Mitgliedstaat festgesetzte Betrag.
 (6) Wird die maßgebliche Lieferschwelle nicht überschritten, gilt die Lieferung auch dann am Ort der Beendigung der Beförderung oder Versendung als ausgeführt, wenn der Lieferer auf die Anwendung des Abs. 5 verzichtet. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, schriftlich zu erklären. Er bindet den Lieferer mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (7) Die Abs. 3 bis 6 gelten nicht für die Lieferung neuer Fahrzeuge. Abs. 4 Z 2 und Abs. 5 gelten nicht für die Lieferung verbrauchsteuerpflichtiger Waren.
@@ -119,7 +119,7 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40044040","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 6","id":"NOR40118941","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
@@ -129,6 +129,10 @@ Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
 (3) Steuerfrei ist die Einfuhr der Gegenstände, die vom Anmelder im Anschluß an die Einfuhr unmittelbar zur Ausführung von innergemeinschaftlichen Lieferungen (Art. 7) verwendet werden; der Anmelder hat das Vorliegen der Voraussetzungen des Art. 7 buchmäßig nachzuweisen. Die Befreiung ist nur anzuwenden, wenn derjenige, für dessen Unternehmen der Gegenstand eingeführt worden ist, die anschließende innergemeinschaftliche Lieferung tätigt.
+Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schuldner der Einfuhrumsatzsteuer zum Zeitpunkt der Einfuhr den Zollbehörden die unter lit. a und b genannten Angaben zukommen lässt und den unter lit. c genannten Nachweis erbringt:
+  - a) seine im Inland erteilte Umsatzsteuer-Identifikationsnummer oder die Umsatzsteuer-Identifikationsnummer seines Steuervertreters;
+  - b) die in einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer des Abnehmers im Falle der innergemeinschaftlichen Lieferung nach Art. 7 Abs. 1 oder seine eigene Umsatzsteuer-Identifikationsnummer im Falle des der Lieferung gleichgestellten Verbringens nach Art. 7 Abs. 2;
+  - c) den Nachweis, aus dem hervorgeht, dass die eingeführten Gegenstände dazu bestimmt sind, vom Inland in einen anderen Mitgliedstaat befördert oder versendet zu werden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 756/1996)
 (5) § 6 Abs. 1 Z 27 gilt nicht für die innergemeinschaftliche Lieferung neuer Fahrzeuge.
 
@@ -264,9 +268,9 @@ Art. 24a. Die Bestimmungen des § 24a Abs. 1 lit. b und § 24a Abs. 2 lit. a gel
 Art. 24b. Die Verordnungsermächtigung des § 24b gilt sinngemäß für Erwerbe von Gegenständen, die in eine im § 24b Abs. 1 Z 2 genannte Regelung überführt werden sollen.
 
 ## Art. 25
-<!-- {"label":"Art. 25","id":"NOR12057912","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 25","id":"NOR40118942","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
-Dreiecksgeschäft
+**Dreiecksgeschäft**
 Begriff
 Art. 25. (1) Ein Dreiecksgeschäft liegt vor, wenn drei Unternehmer in drei verschiedenen Mitgliedstaaten über denselben Gegenstand Umsatzgeschäfte abschließen, dieser Gegenstand unmittelbar vom ersten Lieferer an den letzten Abnehmer gelangt und die in Abs. 3 genannten Voraussetzungen erfüllt werden. Das gilt auch, wenn der letzte Abnehmer eine juristische Person ist, die nicht Unternehmer ist oder den Gegenstand nicht für ihr Unternehmen erwirbt.
 Ort des innergemeinschaftlichen Erwerbs beim Dreiecksgeschäft
@@ -280,7 +284,7 @@ Steuerbefreiung beim innergemeinschaftlichen Erwerb von Gegenständen
 - e) die Steuer wird gemäß Abs. 5 vom Empfänger geschuldet.
 Rechnungsausstellung durch den Erwerber
 (4) Die Rechnung muß bei Anwendung der Befreiung des Abs. 3 zusätzlich folgende Angaben enthalten:
-- – einen ausdrücklichen Hinweis auf die Bestimmung des Artikels 28c Teil E Abs. 3 der 6. EG-Richtlinie,
+- – einen ausdrücklichen Hinweis auf das Vorliegen eines innergemeinschaftlichen Dreiecksgeschäftes und die Steuerschuldnerschaft des letzten Abnehmers,
 - – die Umsatzsteuer-Identifikationsnummer, unter der der Unternehmer (Erwerber) den innergemeinschaftlichen Erwerb und die nachfolgende Lieferung der Gegenstände bewirkt hat, und
 - – die Umsatzsteuer-Identifikationsnummer des Empfängers der Lieferung
 Steuerschuldner
@@ -294,7 +298,7 @@ Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR12056928","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"Art. 27","id":"NOR40118943","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 Besondere Aufsichtsmaßnahmen zur Sicherung des Steueranspruches
 Bescheinigung zum Zwecke der Vorlage bei der Zulassungsbehörde
@@ -308,6 +312,7 @@ Art. 27. (1) Zur Sicherung des Steueranspruchs in Fällen des innergemeinschaftl
   - e) der Kilometerstand am Tag der Lieferung,
   - f) die Fahrzeugart, der Fahrzeughersteller und der Fahrzeugtyp,
   - g) der Verwendungszweck.
+Liegen die Voraussetzungen für die Erteilung einer solchen Bescheinigung vor, ist eine bestehende Zulassungssperre in der Genehmigungsdatenbank (§ 30a Abs. 9a Kraftfahrgesetz 1967, BGBl. Nr. 267/1967) aufzuheben. In diesem Fall entfällt die Ausstellung der Bescheinigung.
 - 3. Für Zwecke der Bescheinigung betreffend Wasserfahrzeuge im Sinne des Art. 1 Abs. 8 Z 2 sind folgende Angaben zu machen:
   - a) der Name und die Anschrift des Lieferers,
   - b) der Tag der Lieferung,
@@ -335,16 +340,21 @@ Meldepflicht bei der Lieferung neuer Fahrzeuge
 - 4. der Abgabezeitpunkt der Meldung;
 - 5. die Ahndung der Zuwiderhandlung gegen die Meldepflicht.
 Vorlage von Urkunden
-(3) Für Erhebungen zur Erfüllung der Auskunftsverpflichtung nach der Verordnung (EWG) Nr. 218/92 des Rates vom 27. Januar 1992 über die Zusammenarbeit der Verwaltungsbehörden auf dem Gebiet der indirekten Besteuerung (MWSt.) (ABl. EG 1992 Nr. L 24 5. 1) gilt die Bundesabgabenordnung sinngemäß.
+(3) Für Erhebungen zur Erfüllung der Auskunftsverpflichtung nach der Verordnung (EG) Nr. 1798/2003 über die Zusammenarbeit der Verwaltungsbehörden auf dem Gebiet der Mehrwertsteuer und zur Aufhebung der Verordnung (EWG) Nr. 218/92 (ABl. Nr. L 264 vom 15.10.2003 S. 1) gilt die Bundesabgabenordnung sinngemäß.
 Fiskalvertreter
 (4) § 27 Abs. 7 gilt auch für Unternehmer, die innergemeinschaftliche Lieferungen und innergemeinschaftliche Erwerbe ausführen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR40106445","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 28","id":"NOR40118944","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
 
 **Umsatzsteuer-Identifikationsnummer**
-Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, eine Umsatzsteuer-Identifikationsnummer zu erteilen. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese für innergemeinschaftliche Lieferungen, innergemeinschaftliche Erwerbe oder für im Inland ausgeführte steuerpflichtige sonstige Leistungen, für die sie als Leistungsempfänger die Steuer entsprechend Art. 196 der Richtline 2006/112/EG in der Fassung der Richtlinie 2008/8/EG schulden, benötigen. Der zweite Satz gilt – soweit er sich auf innergemeinschaftliche Lieferungen und innergemeinschaftliche Erwerbe bezieht, für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist. Der Unternehmer ist verpflichtet, jede Änderung der tatsächlichen oder rechtlichen Verhältnisse, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind, insbesondere die Aufgabe seiner unternehmerischen Tätigkeit, dem Finanzamt binnen eines Kalendermonats anzuzeigen.
+Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, eine Umsatzsteuer-Identifikationsnummer zu erteilen. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese benötigen für
+  - – innergemeinschaftliche Lieferungen,
+  - – innergemeinschaftliche Erwerbe,
+  - – im Inland ausgeführte steuerpflichtige sonstige Leistungen, für die sie als Leistungsempfänger die Steuer entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG schulden, oder für
+  - – im übrigen Gemeinschaftsgebiet ausgeführte steuerpflichtige sonstige Leistungen, für die gemäß Artikel 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG der Leistungsempfänger die Steuer schuldet.
+Der zweite Satz gilt – soweit er sich auf innergemeinschaftliche Erwerbe bezieht – für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist. Der Unternehmer ist verpflichtet, jede Änderung der tatsächlichen oder rechtlichen Verhältnisse, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind, insbesondere die Aufgabe seiner unternehmerischen Tätigkeit, dem Finanzamt binnen eines Kalendermonats anzuzeigen.
 Bestätigungsverfahren
 (2) Das Bundesministerium für Finanzen bestätigt dem Unternehmer im Sinne des § 2 auf Anfrage die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sowie den Namen und die Anschrift der Person, der die Umsatzsteuer-Identifikationsnummer von einem anderen Mitgliedstaat erteilt wurde. Der Bundesminister für Finanzen kann mit Verordnung das Bestätigungsverfahren regeln.
 (3) Anfragen und Bestätigungen über die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sind von den Stempelgebühren befreit.
