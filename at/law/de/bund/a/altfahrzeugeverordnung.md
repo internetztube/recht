@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Ziel dieser Verordnung ist es, Maßnahmen festzulegen, um die Vermeidung von insbesondere gefährlichen Abfällen von Fahrzeugen, die Wiederverwendung und die Verwertung von Altfahrzeugen und ihren Bauteilen zu intensivieren. Die zu beseitigende Abfallmenge soll im Sinne einer nachhaltigen Stoffbewirtschaftung und einer Verbesserung der Umweltsituation verringert werden. Dies soll durch alle in den Lebenskreislauf von Fahrzeugen einbezogenen Wirtschaftsbeteiligten, insbesondere durch die Verpflichtung der unmittelbar mit der Behandlung von Altfahrzeugen Beteiligten, erreicht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40037114","since":"2002-11-06"} -->
+<!-- {"label":"§ 2","id":"NOR40119073","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bezeichnet der Begriff
@@ -27,12 +27,7 @@ language_status: "official"
 - 2. “Altfahrzeug” Fahrzeuge, die im Sinne von § 2 Abs. 1 AWG 2002, BGBl. I Nr. 102/2002, als Abfall gelten; Oldtimer gelten nicht als Altfahrzeuge im Sinne dieser Verordnung;
 - 3. “Hersteller” jeden, der als Fahrzeughersteller auftritt, indem er seinen Namen, seine Marke oder ein anderes Erkennungszeichen auf dem Fahrzeug anbringt;
 - 4. “Importeur” jeden, der gewerblich Fahrzeuge nach Österreich einführt; die Einfuhr von mehr als fünf Fahrzeugen pro Kalenderjahr durch eine Person gilt jedenfalls als gewerblich;
-- 5. “Erstübernehmer”
-  - a) jeden Fahrzeughändler,
-  - b) jeden Inhaber einer Reparaturwerkstätte,
-  - c) jeden Sekundärrohstoffhändler und
-  - d) jede sonstige Person,
-sofern Altfahrzeuge zur Entnahme oder Wiederverwendung von Bauteilen von einem Halter oder Eigentümer, welcher nicht Hersteller oder Importeur ist oder welcher bereits Teile zur Behandlung oder Verwertung gewerbsmäßig entnommen hat, übernommen werden;
+- 5. „Erstübernehmer“ jede Person, die Altfahrzeuge von einem Halter oder Eigentümer, welcher nicht Hersteller oder Importeur ist oder welcher bereits Teile zur Behandlung oder Verwertung gewerbsmäßig entnommen hat, übernimmt, sofern diese Tätigkeit einer Erlaubnis nach § 25 Abs. 1 AWG 2002 bedarf;“
 - 6. “Behandlung von Altfahrzeugen” Tätigkeiten, die nach der Übergabe des Altfahrzeuges an eine Anlage zur Beseitigung von Schadstoffen, zur Demontage, zur Grobzerkleinerung, zum Shreddern, zur Verwertung oder zur Vorbereitung der Beseitigung der Shredderabfälle durchgeführt werden, und sonstige Tätigkeiten im Zusammenhang mit der Verwertung oder Beseitigung von Altfahrzeugen und Altfahrzeugbauteilen;
 - 7. “Wiederverwendung” Maßnahmen, bei denen Altfahrzeugbauteile zu dem gleichen Zweck verwendet werden, für den sie entworfen wurden;
 - 8. “thermische Verwertung” den Einsatz der Abfälle in einer Verbrennungs- oder Mitverbrennungsanlage, mit dem Hauptzweck der Verwendung als Brennstoff zur Energiegewinnung.
@@ -61,40 +56,40 @@ von Fahrzeugen, die nach dem 1. Juli 2003 in Verkehr gesetzt werden, dürfen kei
 (3) Diejenigen Werkstoffe und Bauteile, die gemäß Anlage 2 zu kennzeichnen oder auf andere geeignete Weise kenntlich zu machen sind, sind vor einer weiteren Behandlung des Altfahrzeuges zu entfernen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40065168","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40119074","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Rücknahme durch Hersteller oder Importeure**
 § 5. (1) Hersteller oder Importeure haben Altfahrzeuge derjenigen Marke zurückzunehmen, die sie in Verkehr gesetzt haben. Für den Fall, dass ein Altfahrzeug einer Marke, von der keine Fahrzeuge in Österreich in Verkehr gesetzt wurden, anfällt, ist jener Hersteller oder Importeur zur Rücknahme verpflichtet, dessen Rücknahmestelle zum Anfallsort am nächsten gelegen ist. Hersteller oder Importeure haben folgende Anforderungen zu erfüllen:
 - 1. Es ist eine ausreichende Anzahl von Rücknahmestellen einzurichten. Die Entfernung zu diesen Rücknahmestellen darf nicht größer sein als die jeweils regionale mittlere Entfernung zu Verkaufsstellen der jeweiligen Fahrzeuge. Die Rücknahmestellen sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft binnen vier Wochen nach In-Kraft-Treten dieser Verordnung unter Angabe des jeweiligen Namens, der Adresse, der Telefonnummer und, sofern zugeteilt, einer Identifizierung nachzuweisen und in geeigneter Form zu veröffentlichen.
-- 2. Die Rücknahme eines Altfahrzeuges bei einer registrierten Rücknahmestelle oder einer genehmigten Verwertungsanlage von einem Halter oder Eigentümer hat für diese zumindest unentgeltlich zu erfolgen. Wenn wesentliche Bauteile eines Fahrzeuges, insbesondere Motor, Katalysator oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Rücknahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
+- 2. Die Rücknahme eines Altfahrzeuges bei einer registrierten Rücknahmestelle oder einer genehmigten Verwertungsanlage von einem Halter oder Eigentümer hat für diese zumindest unentgeltlich zu erfolgen. Wenn wesentliche, den Wert eines Altfahrzeuges bestimmende Bauteile, insbesondere Motor, Getriebe, Katalysator, Fahrwerk oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Rücknahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
 - 3. Dem Halter oder Eigentümer ist bei Ablieferung eines Altfahrzeuges bei einer Rücknahmestelle oder einer genehmigten Verwertungsanlage ein Verwertungsnachweis gemäß Anlage 3 zur Vorlage bei der Abmeldung des Fahrzeuges auszustellen. Eine Kopie des Verwertungsnachweises ist bei der ausstellenden Stelle zumindest sieben Jahre aufzubewahren.
 - 4. Dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug zusammengefasst pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 gemeldet wird.
 - 5. Altfahrzeuge sind gemäß den allgemeinen Anforderungen der §§ 15 ff AWG 2002, BGBl. I Nr. 102/2002, und entsprechend der Anlage 1 zu lagern und zu behandeln.
 - 6. Für den Fall der Liquidation des Herstellers oder Importeurs sind entsprechende Vorkehrungen zu treffen, die eine ausreichende Sammlung und Verwertung der anfallenden Altfahrzeuge sicherstellen, und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nachzuweisen.
-(2) Hersteller oder Importeure können die Verpflichtungen gemäß Abs. 1 Z 1 bis 5 und der §§ 7 und 9 Abs. 1 Z 5 und Abs. 3 Z 1 und 2 je Marke gesamthaft an ein Sammel- und Verwertungssystem für Altfahrzeuge vertraglich überbinden, wodurch diese Verpflichtungen auf den Betreiber dieses Systems übergehen.
+(2) Hersteller oder Importeure können die Verpflichtungen gemäß Abs. 1 Z 1 bis 5 und der §§ 7 und 9 Abs. 1 Z 5, Abs. 3 Z 1 und 2 und Abs. 4 je Marke gesamthaft an ein Sammel- und Verwertungssystem für Altfahrzeuge vertraglich überbinden, wodurch diese Verpflichtungen auf den Betreiber dieses Systems übergehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40065169","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40119075","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Sammel- und Verwertungssysteme**
-§ 6. (1) Ein Sammel- und Verwertungssystem für Altfahrzeuge hat die Sammlung und Verwertung derjenigen Altfahrzeuge sicherzustellen, für die Verträge mit den gemäß § 5 Abs. 1 Verpflichteten abgeschlossen wurden.
-(2) Die Tarife eines Sammel- und Verwertungssystems sind auf Grund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die Kosten der Sammlung und Verwertung derjenigen Altfahrzeuge, die innerhalb eines Kalenderjahres zurückgenommen und verwertet werden, auf diejenigen neuen Fahrzeuge, die im jeweiligen Vergleichszeitraum in Verkehr gesetzt werden, umgelegt werden (Umlageverfahren).
+§ 6. (1) Ein Sammel- und Verwertungssystem für Altfahrzeuge hat die Sammlung und Verwertung derjenigen Altfahrzeuge sicherzustellen, für die Verträge mit den gemäß § 5 Abs. 1 und § 11 Abs. 1 Verpflichteten abgeschlossen wurden. Ein solches Sammel- und Verwertungssystem hat die Erfüllung der Meldepflichten derjenigen Behandler von Altfahrzeugen sicherzustellen, die die Meldepflichten gemäß § 10 Abs. 5 vertraglich überbunden haben.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 179/2010)
 (3) Der Betreiber eines Sammel- und Verwertungssystems hat unbeschadet der vertraglich übernommenen Nachweispflichten zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 21. April des darauf folgenden Jahres zu übermitteln:
-- 1. eine Aufstellung der Vertragsnehmer, einschließlich Name, Anschrift, Anzahl der jeweils in Verkehr gesetzten Fahrzeuge,
-sowie der Marken, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, und
+- 1. eine Aufstellung der Vertragsnehmer, einschließlich Name, Anschrift, sowie der Marken, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, und
 - 2. einen Tätigkeitsbericht.
 (4) Weiters hat der Betreiber eines Sammel- und Verwertungssystems jährlich bis spätestens 10. September jeden Jahres einen Geschäftsbericht (jedenfalls den um die Anlage erweiterten Jahresabschluss) über das vorangegangene Kalenderjahr zu übermitteln.
 (5) Der Betreiber eines Sammel- und Verwertungssystems hat die Allgemeinen Geschäftsbedingungen in geeigneter Weise zu veröffentlichen. Vor einer Änderung der Allgemeinen Geschäftsbedingungen sind diese an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
+(6) Ein Sammel- und Verwertungssystem hat im Rahmen des Systemteilnahmevertrages die von Systemteilnehmern im eigenen Namen und auf eigene Rechnung erbrachten Rücknahmen von Altfahrzeugen und Wiederverwendungs- sowie Behandlungsleistungen für Altfahrzeuge zu berücksichtigen, soweit sie der Erfüllung der übernommenen Pflichten dieses Sammel- und Verwertungssystems nicht entgegenstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40037120","since":"2002-11-06"} -->
+<!-- {"label":"§ 7","id":"NOR40119076","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Wiederverwendung und Verwertung durch Hersteller oder Importeure**
 § 7. (1) Hersteller oder Importeure haben wiederverwendbare Bauteile von Altfahrzeugen weitestgehend wiederzuverwenden. Hersteller oder Importeure haben nicht wieder verwendbare und nicht wieder verwendete Bauteile einer stofflichen Verwertung zuzuführen, soweit dies ökologisch vorteilhaft und technisch möglich ist und die Mehrkosten im Vergleich zu anderen Verfahren der Behandlung nicht unverhältnismäßig sind.
-(2) Hersteller oder Importeure haben folgende Wiederverwendungs- und Verwertungsziele bezogen auf die Gesamtanzahl der im Kalenderjahr zurückgenommenen Altfahrzeuge zu erreichen und dies nachzuweisen:
+(2) Hersteller oder Importeure haben folgende Wiederverwendungs- und Verwertungsziele bezogen auf die Gesamtanzahl der im Kalenderjahr in einer Shredderanlage behandelten Altfahrzeuge zu erreichen und dies nachzuweisen:
 - 1. Bis spätestens 1. Jänner 2006 sind mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten. Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 80% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.
 - 2. Bis spätestens 1. Jänner 2015 sind mindestens 95% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten. Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.
-(3) Hersteller oder Importeure haben sämtliche zurückgenommene Altfahrzeuge spätestens bis zum Ende des auf die Rücknahme folgenden Kalenderjahres gänzlich zu verwerten oder zu beseitigen.
+(3) Hersteller oder Importeure haben unbeschadet des Abs. 1 sicherzustellen, dass sämtliche zurückgenommene Altfahrzeuge spätestens bis zum Ende des auf die Rücknahme folgenden Kalenderjahres einer Behandlung in einer Shredderanlage zugeführt werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40077247","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
@@ -108,9 +103,9 @@ anzugeben.
 (3) Hersteller oder Importeure von Fahrzeugen und Fahrzeugbauteilen haben, unbeschadet der Wahrung bestehender Geschäfts- und Betriebsgeheimnisse, den genehmigten Verwertungsanlagen auf Anforderung angemessene Informationen zur Demontage, Lagerung und Prüfung von wieder verwendbaren Teilen in Form von Handbüchern oder elektronischen Medien, wie beispielsweise CD-Rom oder über das Internet, zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40065170","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40119077","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
-Berichts- und Informationspflichten der Hersteller oder Importeure
+**Berichts- und Informationspflichten der Hersteller oder Importeure**
 § 9. (1) Hersteller oder Importeure haben zumindest folgende Informationen den potentiellen Fahrzeugkäufern in geeigneter Weise, wie beispielsweise in Printmedien oder über das Internet, zugänglich zu machen:
 - 1. die verwertungsgerechte Konstruktion, insbesondere betreffend die stoffliche Verwertung, von Fahrzeugen und ihren Bauteilen;
 - 2. die umweltverträgliche Behandlung von Altfahrzeugen, insbesondere die Entfernung aller Flüssigkeiten und die Demontage;
@@ -120,60 +115,76 @@ Berichts- und Informationspflichten der Hersteller oder Importeure
 (2) Die Informationen gemäß Abs. 1 Z 1 bis 4 sind in allgemeiner Form in die Werbeschriften für die Fahrzeuge aufzunehmen.
 (3) Hersteller oder Importeure haben dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Dieser Bericht hat insbesondere zu enthalten:
 - 1. eine Meldung gemäß Anlage 4, in der die Masse der wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten gemäß Anlage 5 (Teil 1) und Übernehmern, anzugeben ist;
-- 2. den Nachweis über die Einhaltung der Verwertungsquote gemäß § 7 Abs. 2 der wieder verwendeten und verwerteten Masse bezogen auf die zurückgenommenen Altfahrzeuge und
+- 2. den Nachweis über die Einhaltung der Verwertungsquote gemäß § 7 Abs. 2 der wiederverwendeten und verwerteten Masse bezogen auf die zurückgenommenen und innerhalb eines Kalenderjahrs in Shredderanlagen behandelten Altfahrzeuge und
 - 3. sachdienliche Informationen über etwaige Veränderungen der Betriebsstrukturen im Bereich des Vertriebs von Fahrzeugen und in der Rücknahme-, Demontage-, Shredder- oder Verwertungswirtschaft, die zu Wettbewerbsverzerrungen zwischen oder in den Mitgliedstaaten führen können.
+(4) Zum Nachweis der Verwertungsquote gemäß § 7 Abs. 2 haben Hersteller oder Importeure in Ergänzung zum Nachweis gemäß Abs. 3 Z 2 einen Bericht über die Verwertungsbeiträge aus den jeweiligen Shredderbilanzen gemäß § 10 Abs. 3 Z 2 sowie für den Fall, dass auch Massenströme aus der Aufbereitung von Postshredderfraktionen für die Erreichung der Verwertungsquoten erforderlich sind, einen Bericht über die Verwertungsbeiträge aus den Postshredderfraktionen zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40065171","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40119078","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
-**Pflichten der Altfahrzeugverwerter**
-§ 10. (1) Jeder Fahrzeughändler, jeder Inhaber einer Reparaturwerkstätte, jeder Sekundärrohstoffhändler und jede sonstige Person, die Altfahrzeuge gewerbsmäßig zur Entnahme oder Wiederverwendung von Bauteilen übernimmt, und die Genannten weder Hersteller noch Importeur sind, hat
+**Pflichten der Behandler von Altfahrzeugen**
+§ 10. (1) Jeder, der Altfahrzeuge behandelt, hat
 - 1. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug, gesammelt pro Kalenderjahr, binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,
 - 2. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten gemäß Anlage 5 (Teil 1) und Übernehmern, pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4, zu melden,
 - 3. sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird,
 - 4. sämtliche Altfahrzeuge entsprechend der Anlage 1 zu lagern und zu behandeln.
 (2) Die in Abs. 1 genannten Verpflichteten haben wieder verwendbare Bauteile von Altfahrzeugen weitestgehend wieder zu verwenden und nicht wieder verwendbare und nicht wieder verwendete Bauteile einer stofflichen Verwertung zuzuführen, soweit dies ökologisch vorteilhaft und technisch möglich ist und die Mehrkosten im Vergleich zu anderen Verfahren der Behandlung nicht unverhältnismäßig sind.
+(2a) Die in Abs. 1 genannten Verpflichteten haben den Herstellern, den Importeuren, den Sammel- und Verwertungssystemen gemäß § 6 und den Erstübernehmern die sie betreffenden Informationen zu den in § 9 Abs. 1 Z 2 bis 4 genannten Punkten zur Verfügung zu stellen.
 (3) Inhaber von Shredderanlagen haben zusätzlich zu den Verpflichtungen gemäß Abs. 1 und 2
 - 1. die Gesamtmasse der übernommenen Altfahrzeuge und
-- 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug, gegliedert nach den einzelnen Abfallarten, aus dem Shredderprozess gemäß Anlage 5 (Teil 1 und Teil 2), die auf Grund einer zumindest jährlich durchgeführten statistisch repräsentativen Bilanzierung, die durch eine externe befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
-zu ermitteln. Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden.
+- 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug, gegliedert nach den einzelnen Abfallarten, aus dem Shredderprozess gemäß Anlage 5 (Teil 1 und Teil 2), die auf Grund einer zumindest alle drei Jahre, erstmals für das Kalenderjahr 2011, durchgeführten statistisch repräsentativen Bilanzierung, die durch eine externe befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
+zu ermitteln. Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden. Der Meldepflicht für diese Daten ist auch entsprochen, wenn diese Daten im Zuge der Meldung eines Sammel- und Verwertungssystems an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft übermittelt wurden.
 (4) Weiters haben Inhaber von Shredderanlagen über jede Abfallart die jeweiligen Mengen und Übernehmer der Abfälle dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr bis zum 21. April des jeweiligen Folgejahres zu melden.
+(5) Behandler von Altfahrzeugen können die Verpflichtung gemäß Abs. 1 Z 2 an ein Sammel- und Verwertungssystem für Altfahrzeuge vertraglich überbinden, wodurch diese Verpflichtung auf den Betreiber dieses Sammel- und Verwertungssystems übergeht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40065172","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40119079","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Pflichten der Erstübernehmer und sonstiger Fahrzeughändler**
-§ 11. (1) Jeder Erstübernehmer, soweit er nicht Hersteller oder Importeur ist, und jeder sonstige Fahrzeughändler hat für jene Altfahrzeuge, die er nicht im Auftrag eines Herstellers, Importeurs oder Systems gemäß § 6 übernimmt, zusätzlich zu den Pflichten des § 10 folgende Wiederverwendungs- und Verwertungsziele bezogen auf die Gesamtanzahl der im Kalenderjahr zurückgenommenen Altfahrzeuge zu erreichen und dies bis spätestens 21. April des darauf folgenden Kalenderjahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß Anlage 4 zu melden:
+§ 11. (1) Jeder Erstübernehmer, soweit er nicht Hersteller oder Importeur ist, und jeder sonstige Fahrzeughändler hat für jene Altfahrzeuge, die er nicht im Auftrag eines Herstellers, Importeurs oder Systems gemäß § 6 übernimmt, zusätzlich zu den Pflichten des § 10 folgende Wiederverwendungs- und Verwertungsziele bezogen auf die Gesamtanzahl der im Kalenderjahr in einer Shredderanlage behandelten Altfahrzeuge zu erreichen und dies bis spätestens 21. April des darauf folgenden Kalenderjahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß Anlage 4 zu melden:
 - 1. Bis spätestens 1. Jänner 2006 sind mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten. Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 80% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.
 - 2. Bis spätestens 1. Jänner 2015 sind mindestens 95% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten. Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.
-(2) Die Übernahme eines Altfahrzeuges gemäß Abs. 1 von einem Halter oder Eigentümer hat zumindest unentgeltlich zu erfolgen. Wenn wesentliche Bauteile eines Fahrzeuges, insbesondere Motor, Katalysator oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Übernahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
+(1a) Zum Nachweis der Verwertungsquote gemäß Abs. 1 haben Erstübernehmer einen Bericht über die Verwertungsbeiträge aus den jeweiligen Shredderbilanzen gemäß § 10 Abs. 3 Z 2 sowie für den Fall, dass auch Massenströme aus der Aufbereitung von Postshredderfraktionen für die Erreichung der Verwertungsquoten erforderlich sind, einen Bericht über die Verwertungsbeiträge aus den Postshredderfraktionen zu übermitteln.
+(2) Die Übernahme eines Altfahrzeuges gemäß Abs. 1 von einem Halter oder Eigentümer hat zumindest unentgeltlich zu erfolgen. Wenn wesentliche, den Wert eines Altfahrzeuges bestimmende Bauteile, insbesondere Motor, Getriebe, Katalysator, Fahrwerk oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Rücknahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
 (3) Bei der Übernahme eines Altfahrzeuges gemäß Abs. 1 ist dem Halter oder Eigentümer bei Ablieferung des Altfahrzeuges zur Vorlage bei der Abmeldung ein Verwertungsnachweis gemäß Anlage 3 auszustellen. Eine Kopie des Verwertungsnachweises verbleibt bei der ausstellenden Stelle und ist von dieser zumindest sieben Jahre aufzubewahren.
-(4) Sämtliche Altfahrzeuge sind spätestens bis zum Ende des auf die Übernahme oder den Zeitpunkt des Anfalls folgenden Kalenderjahres vollständig zu verwerten oder zu beseitigen.
+(4) Verpflichtete gemäß Abs. 1 haben sicherzustellen, dass sämtliche zurückgenommenen Altfahrzeuge spätestens bis zum Ende des auf die Rücknahme folgenden Kalenderjahres einer Behandlung in einer Shredderanlage zugeführt werden.
+(5) Erstübernehmer können die Verpflichtungen gemäß Abs. 1 Z 1 und Z 2, Abs. 1a und Abs. 4 an ein Sammel- und Verwertungssystem für Altfahrzeuge vertraglich überbinden, wodurch diese Verpflichtungen auf den Betreiber dieses Systems übergehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40065173","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"§ 12","id":"NOR40119080","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
-Pflichten anderer Anfallstellen von Altfahrzeugen und Altbauteilen
+**Pflichten anderer Anfallstellen von Altfahrzeugen und Altbauteilen**
 § 12. (1) Wer Fahrzeuge gewerblich übernimmt und bei dem entweder Altfahrzeuge oder Altbauteile aus Reparaturen anfallen, hat
 - 1. dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der Altfahrzeuge, gesammelt pro Kalenderjahr, binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,
 - 2. sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird, und
-- 3. sämtliche Altfahrzeuge und Altbauteile aus Reparaturen entsprechend der Anlage 1 zu lagern und zu behandeln.
-(2) Sämtliche angefallene Altfahrzeuge oder Altbauteile sind spätestens bis zum Ende des auf den Zeitpunkt des Anfalls folgenden Kalenderjahres zu verwerten oder zu beseitigen.
+- 3. sämtliche Altfahrzeuge und Altbauteile aus Reparaturen entsprechend der Anlage 1 zu lagern.
+(2) Verpflichtete gemäß Abs. 1 haben bis zum Ende des auf den Zeitpunkt des Anfalls folgenden Kalenderjahres
+- 1. sämtliche Altfahrzeuge einem Hersteller oder Importeur oder einem gemäß § 11 Abs. 1 Verpflichteten zu übergeben und
+- 2. sämtliche anfallende Altbauteile aus Reparaturen einer Verwertung oder Beseitigung zuzuführen.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40119086","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
+
+**Pflichten der Fahrzeughändler**
+§ 12a. (1) Fahrzeughändler haben jene Altfahrzeuge, die sie nicht im Auftrag eines Herstellers oder Importeurs übernehmen, spätestens bis zum Ende des auf den Zeitpunkt der Übernahme folgenden Kalenderjahres einer Behandlung in einer Shredderanlage zuzuführen.
+(2) Die Übernahme eines Altfahrzeuges gemäß Abs. 1 von einem Halter oder Eigentümer hat zumindest unentgeltlich zu erfolgen. Wenn wesentliche, den Wert eines Altfahrzeuges bestimmende Bauteile, insbesondere Motor, Getriebe, Katalysator, Fahrwerk oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Rücknahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
+(3) Bei der Übernahme eines Altfahrzeuges gemäß Abs. 1 ist dem Halter oder Eigentümer zur Vorlage bei der Abmeldung ein Verwertungsnachweis gemäß Anlage 3 auszustellen. Eine Kopie des Verwertungsnachweises verbleibt bei der ausstellenden Stelle und ist von dieser zumindest sieben Jahre aufzubewahren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40077248","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40119081","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Umsetzung**
 § 13. Durch diese Verordnung werden
 - 1. die Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 269 vom 21.10.2000 S. 34,
 - 2. die Entscheidung 2002/151/EG über Mindestanforderungen für den gemäß Artikel 5 Absatz 3 der Richtlinie 2000/53/EG über Altfahrzeuge ausgestellten Verwertungsnachweis, ABl. Nr. L 50 vom 21.02.2002 S. 94,
 - 3. die Entscheidung 2005/438/EG zur Änderung des Anhangs II der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 152 vom 15.06.2005 S. 19,
-- 4. die Entscheidung 2005/673/EG zur Änderung des Anhangs II der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 254 vom 30.09.2005 S. 69, und
-- 5. die Entscheidung 2003/138/EG zur Festlegung von Kennzeichnungsnormen für Bauteile und Werkstoffe gemäß der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 53 vom 28.02.2003 S. 58,
+- 4. die Entscheidung 2005/673/EG zur Änderung des Anhangs II der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 254 vom 30.09.2005 S. 69,
+- 5. die Entscheidung 2003/138/EG zur Festlegung von Kennzeichnungsnormen für Bauteile und Werkstoffe gemäß der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 53 vom 28.02.2003 S. 58, und
+- 6. die Entscheidung 2010/115/EU zur Änderung des Anhangs II der Richtlinie 2000/53/EG über Altfahrzeuge, ABl. Nr. L 48/12 vom 25. 02. 2010 S. 12.
 umgesetzt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40077249","since":"2006-05-05","amended_by":"BGBl. II Nr. 184/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40119082","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **In-Kraft-Treten**
 § 14. (1) Diese Verordnung tritt mit 6. November 2002 in Kraft, soweit Abs. 2 bis 4 nicht anderes bestimmen.
@@ -182,6 +193,7 @@ umgesetzt.
 (4) Die Meldepflichten gemäß § 5 Abs. 1 Z 4, § 9 Abs. 3 Z 1, § 10 Abs. 1 Z 1, Abs. 3 und 4, § 11 Abs. 1 und § 12 Abs. 1 Z 1 treten mit 1. Jänner 2003 in Kraft.
 (5) § 5 Abs. 1, § 6 Abs. 3, § 9 Abs. 3, § 10 Abs. 1, 3 und 4, § 11 Abs. 1, § 12 Abs. 1 und Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 168/2005 treten mit 1. Juli 2005 in Kraft.
 (6) § 8 Abs. 1, § 13, Anlage 2 und Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 184/2006 treten mit 1. Mai 2006 in Kraft.
+(7) § 2 Z 5, § 5 Abs. 1 Z 2 und Abs. 2, § 6 Abs. 1 und Abs. 3 Z 1, § 7 Abs. 2 und 3, § 9 Abs. 3 Z 2 und Abs. 4, die Überschrift des § 10, § 10 Abs. 1, Abs. 2a, Abs. 3 Z 2 und Abs. 5, § 11 Abs. 1, Abs. 1a, Abs. 2, Abs. 4 und Abs. 5, § 12 Abs. 1 Z 3 und Abs. 2, die Überschrift des § 12a, § 12a, § 13 und die Anlagen 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 179/2010 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 6 Abs. 2 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40037132","since":"2002-11-06"} -->
@@ -218,142 +230,55 @@ umgesetzt.
 | 5.5. | Die metallreiche Shredderleichtfraktion ist einer weiteren Behandlung zur Rückgewinnung von Metallfraktionen zuzuführen. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40077250","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
+<!-- {"label":"Anl. 2","id":"NOR40119083","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
-Anlage 2
-Von § 4 ausgenommene Werkstoffe und Bauteile
-____________________________________________________________________
-Werkstoffe und Bauteile Anwendungs- Zu kennzeichnen
-bereich und oder auf andere
-Befristung der Weise kenntlich
-Ausnahme zu machen (§ 4
-Abs. 3)
-____________________________________________________________________
-Blei als Bestandteil einer
-Legierung
-____________________________________________________________________
-1. Stahl für Bearbeitungszwecke
-und feuerverzinkter Stahl
-mit einem Bleianteil von bis
-zu 0,35 Gewichtsprozent
-____________________________________________________________________
-2. a) Aluminium für 1. Juli 2008
-Bearbeitungszwecke mit einem
-Bleianteil von bis zu
-1,5 Gewichtsprozent
-____________________________________________________________________
-2. b) Aluminium für
-Bearbeitungszwecke mit einem
-Bleianteil von bis zu
-0,4 Gewichtsprozent
-____________________________________________________________________
-3. Kupferlegierung mit einem
-Bleianteil von bis zu
-4 Gewichtsprozent
-____________________________________________________________________
-4. Lagerschalen und –buchsen 1. Juli 2008
-____________________________________________________________________
-Blei und Bleiverbindungen in
-Bauteilen
-____________________________________________________________________
-5. Batterien X
-____________________________________________________________________
-6. Schwingungsdämpfer X
-____________________________________________________________________
-7. a) Vulkanisierungsmittel und 1. Juli 2006
-Stabilisatoren für
-Elastomere in Anwendungen
-der Flüssigkeitshandhabung
-und der Kraftübertragung mit
-einem Bleianteil von bis zu
-0,5 Gewichtsprozent
-____________________________________________________________________
-7. b) Haftvermittler für
-Elastomere in Anwendungen
-der Kraftübertragung mit
-einem Bleianteil von bis zu
-0,5 Gewichtsprozent
-____________________________________________________________________
-8. Lötmittel in elektronischen X *1)
-Leiterplatten und sonstigen
-elektrischen Anwendungen
-____________________________________________________________________
-9. Kupfer in Reibmaterialien 1. Juli 2007 X
-der Bremsbeläge mit einem
-Bleianteil von über
-0,4 Gewichtsprozent
-____________________________________________________________________
-10. Ventilsitze Für
-Motortypen,
-die vor dem
-1. Juli 2003
-entwickelt
-wurden:
-1. Juli 2007
-____________________________________________________________________
-11. Elektrische Bauteile, die X *1) (für
-Blei gebunden in einer andere als
-Glas- oder Keramikmatrix piezoelek-
-enthalten, ausgenommen Glas trische
-in Glühlampen und die Glasur Bauteile in
-von Zündkerzen Motoren)
-____________________________________________________________________
-12. Pyrotechnische Auslösegeräte Vor dem 1. Juli
-2006 typgenehmigte
-Fahrzeuge und
-Ersatzauslöse-
-geräte für
-diese
-Fahrzeuge
-____________________________________________________________________
-Sechswertiges Chrom
-____________________________________________________________________
-13. a) Korrosionsschutzschichten 1. Juli 2007
-____________________________________________________________________
-13. b) Korrosionsschutzschichten 1. Juli 2008
-für Schrauben und Muttern zur
-Befestigung von Teilen des
-Fahrzeuggestells
-____________________________________________________________________
-14. Absorptionskühlschränke in X
-Wohnmobilen
-____________________________________________________________________
-Quecksilber
-____________________________________________________________________
-15. Entladungslampen und X
-Instrumententafelanzeigen
-____________________________________________________________________
-Kadmium
-____________________________________________________________________
-16. Dickschichtpasten 1. Juli 2006
-____________________________________________________________________
-17. Batterien und Akkumulatoren Nach dem X
-für Elektrofahrzeuge 31. Dezember
-2008 dürfen
-NiCd-Batterien
-nur noch als
-Ersatzteile
-für Fahrzeuge
-in Verkehr
-gebracht
-werden, die
-vor diesem
-Datum in
-Verkehr
-gebracht
-wurden.
-____________________________________________________________________
-18. Optische Komponenten in 1. Juli 2007 X
-Glasmatrizes für
-Fahrerunterstützungssysteme
-____________________________________________________________________
+**Anlage 2**
+**Von § 4 ausgenommene Werkstoffe und Bauteile**
+| Werkstoffe und Bauteile | Anwendungsbereich und Ablauffrist der Ausnahme | Zu kennzeichnen oder kenntlich zu machen gemäß § 4 Abs. 3 |
+| Blei als Bestandteil einer Legierung |
+| 1. Stahl für Bearbeitungszwecke und feuerverzinkter Stahl mit einem Bleianteil von bis zu 0,35 Gewichtsprozent |
+| 2a. Aluminium für Bearbeitungszwecke mit einem Bleianteil von bis zu 2 Gewichtsprozent | Als Ersatzteile für vor dem 1. Juli 2005 in den Verkehr gebrachte Fahrzeuge |
+| 2b. Aluminium mit einem Bleianteil von bis zu 1,5 Gewichtsprozent | Als Ersatzteile für vor dem 1. Juli 2008 in den Verkehr gebrachte Fahrzeuge |
+| 2c. Aluminium mit einem Bleianteil von bis zu 0,4 Gewichtsprozent |
+| 3. Kupferlegierung mit einem Bleianteil von bis zu 4 Gewichtsprozent |
+| 4a. Lagerschalen und Buchsen | Als Ersatzteile für vor dem 1. Juli 2008 in den Verkehr gebrachte Fahrzeuge |
+| 4b. Lagerschalen und Buchsen in Motoren, Getrieben und Kompressoren für Klimaanlagen | 1. Juli 2011 und danach als Ersatzteile für vor dem 1. Juli 2011 in den Verkehr gebrachte Fahrzeuge |
+| Blei und Bleiverbindungen in Bauteilen |
+| 5. Batterien | X |
+| 6. Schwingungsdämpfer | X |
+| 7a. Vulkanisierungsmittel und Stabilisatoren für Elastomere in Brems- und Kraftstoffschläuchen, Belüftungsschläuchen, in elastomer-/metallhaltigen Teilen der Fahrzeuggestelle und Motorblöcken. | Als Ersatzteile für vor dem 1. Juli 2005 in den Verkehr gebrachte Fahrzeuge |
+| 7b. Vulkanisierungsmittel und Stabilisatoren für Elastomere in Brems- und Kraftstoffschläuchen, Belüftungsschläuchen, in elastomer-/metallhaltigen Teilen der Fahrzeuggestelle und Motorblöcken mit einem Bleianteil von bis zu 0,5 Gewichtsprozent. | Als Ersatzteile für vor dem 1. Juli 2006 in den Verkehr gebrachte Fahrzeuge |
+| 7c. Bindemittel für Elastomere in Anwendungen der Kraftübertragung mit einem Bleianteil von bis zu 0,5 Gewichtsprozent | Als Ersatzteile für vor dem 1. Juli 2009 in den Verkehr gebrachte Fahrzeuge |
+| 8a. Blei in Lötmitteln zur Befestigung elektrischer und elektronischer Bauteile auf elektronischen Leiterplatten und Blei in Beschichtungen von Anschlüssen von anderen Bauteilen als Aluminium-Elektrolytkondensatoren, auf Bauteilenanschlussstiften und auf elektronischen Leiterplatten. | Vor dem 1. Jänner 2016 typengenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge | X 1) |
+| 8b. Blei in Lötmittel in anderen elektrischen Anwendungen als auf elektronischen Leiterplatten oder auf Glas | Vor dem 1. Jänner 2011 typgenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge | X 1) |
+| 8c. Blei in der Beschichtung von Anschlüssen von Aluminium-Elektrolytkondensatoren | Vor dem 1. Jänner 2013 typengenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge | X 1) |
+| 8d. Blei in Lötmitteln zum Löten auf Glas in Luftmassenmessern | Vor dem 1. Jänner 2015 typengenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge | X 1) |
+| 8e. Blei in hochschmelzenden Loten (d.h. Legierungen auf Bleibasis mit einem Bleianteil von mindestens 85 Gewichtsprozent | 2) | X 1) |
+| 8f. Blei in Einpresssteckverbindern (z.B. Compliant-Pin-Technik) | 2) | X 1) |
+| 8g. Blei in Lötmitteln zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Träger in integrierten Flip-Chip-Baugruppen | 2) | X 1) |
+| 8h. Blei in Lötmitteln zur Befestigung von Wärmeverteilern an Kühlkörpern in Halbleitermodulen mit einer Chipgröße von mindestens 1 cm2 Projektionsfläche und einer Nennstromdichte von mindestens 1 A/mm2 Siliziumchipfläche | 2) | X 1) |
+| 8i. Blei in Lötmitteln in elektrischen Anwendungen auf Glas, ausgenommen zum Löten von Verbundglas | Vor dem 1. Jänner 2013 typengenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge3) | X 1) |
+| 8j. Blei in Lötmitteln zum Löten in Verbundglas | 2) | X 1) |
+| 9. Ventilsitze | Als Ersatzteile für vor dem 1. Juli 2003 entwickelte Motortypen |
+| 10. Elektrische Bauteile, die Blei gebunden in einer Glas- oder Keramikmatrix enthalten, ausgenommen Glas in Glühlampen und die Glasur von Zündkerzen | X 4) (für andere als piezoelektrische Bauteile in Motoren) |
+| 11. Pyrotechnische Auslösegeräte | Vor dem 1. Juli 2006 typgenehmigte Fahrzeuge und Ersatzauslösegeräte für diese Fahrzeuge |
+| Sechswertiges Chrom |
+| 12a. Korrosionsschutzschichten | Als Ersatzteile für vor dem 1. Juli 2007 in den Verkehr gebrachte Fahrzeuge |
+| 12b. Korrosionsschutzschichten für mit Schrauben und Muttern zur Befestigung von Teilen des Fahrzeuggestells | Als Ersatzteile für vor dem 1. Juli 2008 in den Verkehr gebrachte Fahrzeuge |
+| 13. Absorptionskühlschränke in Wohnmobilen |
+| Quecksilber |
+| 14a. Entladungslampen für Scheinwerfer | Vor dem 1. Juli 2012 typgenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge |
+| 14b. Leuchtstoffröhren in Instrumententafelanzeigen | Vor dem 1. Juli 2012 typgenehmigte Fahrzeuge und Ersatzteile für diese Fahrzeuge |
+| Cadmium |
+| 15. Batterien für Elektrofahrzeuge | Als Ersatzteile für vor dem 31. Dezember 2008 in den Verkehr gebrachte Fahrzeuge |
+1) Demontage, wenn im Zusammenhang mit Eintrag 10. ein durchschnittlicher Schwellenwert von 60 Gramm pro Fahrzeug überschritten wird. Elektronische Geräte, die nicht vom Hersteller in der Produktionsanlage installiert werden, sind von der Anwendung dieser Klausel ausgenommen.
+2) Diese Ausnahme wird 2014 überprüft
+3) Diese Ausnahme wird vor dem 1. Jänner 2012 überprüft.
+4)Demontage, wenn im Zusammenhang mit den Einträgen 8a. bis 8j. ein durchschnittlicher Schwellenwert von 60 Gramm pro Fahrzeug überschritten wird. Elektronische Geräte, die nicht vom Hersteller in der Produktionsanlage installiert werden, sind von der Anwendung dieser Klausel ausgenommen.
 Anmerkungen:
-– Ein Höchstkonzentrationswert von bis zu 0,1 Gewichtsprozent Blei,
-sechswertigem Chrom und Quecksilber je homogenem Werkstoff und bis zu 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff ist zulässig.
-– Die Wiederverwendung von Werkstoffen und Bauteilen, die zum Zeitpunkt des Auslaufens einer sie betreffenden Ausnahme bereits in Verkehr waren, ist uneingeschränkt zulässig.
-– Nach dem 1. Juli 2003 in Verkehr gebrachte Ersatzteile, die für
-vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge verwendet werden, sind von den Bestimmungen des § 4 Abs. 1 ausgenommen. Dies gilt nicht für Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge.
-____________________________________________________________________ *1) Die Demontage, die grundsätzlich für zu kennzeichnende Werkstoffe und Bauteile verpflichtend ist, kann entfallen, wenn im Zusammenhang mit den Einträgen 8 und 11 ein durchschnittlicher Schwellenwert von jeweils 60 Gramm pro Fahrzeug nicht überschritten wird. Elektronische Geräte, die nicht vom Hersteller in der Produktionsanlage installiert werden, sind von der Anwendung dieser Klausel ausgenommen.
+- – Ein Höchstkonzentrationswert von bis zu 0,1 Gewichtsprozent Blei, sechswertigem Chrom und Quecksilber je homogenem Werkstoff und bis zu 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff wird toleriert.
+- – Die Wiederverwendung von Fahrzeugteilen, die bereits vor Ablauf der Geltungsdauer einer Ausnahme in Verkehr waren, ist uneingeschränkt zulässig, da sie nicht unter § 4 Abs. 1 fällt.
+- – Nach dem 1. Juli 2003 in Verkehr gebrachte Ersatzteile, die für vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge verwendet werden, sind von den Bestimmungen des § 4 Abs. 1 ausgenommen. Dies gilt nicht für Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40037134","since":"2002-11-06"} -->
@@ -372,465 +297,225 @@ Ein Verwertungsnachweis gemäß § 5 Abs. 1 Z 3 hat mindestens folgende Angaben 
 - 9. Unterschriften des Übernehmers und des Halters oder Eigentümers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40065175","since":"2005-07-01","amended_by":"BGBl. II Nr. 168/2005"} -->
+<!-- {"label":"Anl. 4","id":"NOR40119084","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Anlage 4**
-**Meldungen von Herstellern, Importeuren, Altfahrzeugeverwertern,**
-sonstigen Altfahrzeugeübernehmern und anderen Anfallstellen
-Allgemeines
+**Meldungen von Herstellern, Importeuren, Altfahrzeugeverwertern, sonstigen Altfahrzeugeübernehmern und anderen Anfallstellen**
+**Allgemeines**
 Die jeweils Verpflichteten haben die Meldungen in dem vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festgelegten (digitalen) Format elektronisch zu übermitteln. Die Übermittlung der Daten hat nach Maßgabe der Verfügbarkeit elektronischer Register und der technischen Möglichkeiten direkt an das Register zu erfolgen.
-Die digitalen Vorgaben gemäß dieser Anlage und die Schnittstellendefinitionen werden jedenfalls auf den Homepages der Umweltbundesamt GmbH und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellt. Sofern der jeweils Meldepflichtige über eine GLN (global location number) verfügt, ist diese anstelle der Stammdaten jeder Meldung voranzustellen. Verfügen auch die Übernehmer über eine GLN so ist auch diese anstelle der Stammdaten der Übernehmer anzugeben.
+Die digitalen Vorgaben gemäß dieser Anlage und die Schnittstellendefinitionen werden jedenfalls auf den Homepages der Umweltbundesamt GmbH und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellt.
+Sofern der jeweils Meldepflichtige über eine GLN (global location number) verfügt, ist diese anstelle der Stammdaten jeder Meldung voranzustellen. Verfügen auch die Übernehmer über eine GLN so ist auch diese anstelle der Stammdaten der Übernehmer anzugeben.
 Für alle Tabellen gilt: Die unterlegten Stellen sind je nach Bedarf zu wiederholen.
-- 1. Meldung gemäß § 5 Abs. 1 Z 1
+**1. Meldung gemäß § 5 Abs. 1 Z 1**
 Hersteller oder Importeure haben gemäß § 5 Abs. 1 Z 1 eine ausreichende Anzahl von Rücknahmestellen einzurichten und diese dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft binnen vier Wochen nach In-Kraft-Treten dieser Verordnung unter Angabe des jeweiligen Namens, der Adresse, der Telefonnummer und, sofern zugeteilt, einer Identifizierung nachzuweisen und in geeigneter Form zu veröffentlichen.
-____________________________________________________________________
-Aufstellung der Rücknahmestellen gemäß § 5 Abs. 1 Z 1
-____________________________________________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-- 2. Meldung gemäß § 5 Abs. 1 Z 4
+| Aufstellung der Rücknahmestellen gemäß § 5 Abs. 1 Z 1 |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+**2. Meldung gemäß § 5 Abs. 1 Z 4**
 Hersteller oder Importeure haben gemäß § 5 Abs. 1 Z 4 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Z 4 dieser Anlage gemeldet wird.
 Eine Meldung hat für jedes einzelne übernommene Altfahrzeug zu erfolgen.
-____________________________________________________________________
-Herstellerübernahmemeldung gemäß § 5 Abs. 1 Z 4
-____________________________________________________________________
-Hersteller/Importeur/System
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übergeber (Halter/Eigentümer)
-______________________________________
-Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Übernahmedatum Tag Monat Jahr
-____________________________________________________________________
-Übergeber (Halter/Eigentümer)
-______________________________________
-Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Übernahmedatum Tag Monat Jahr
-____________________________________________________________________
-Übergeber (Halter/Eigentümer)
-______________________________________
-Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Übernahmedatum Tag Monat Jahr
-____________________________________________________________________
-- 3. Meldung gemäß § 9 Abs. 3 Z 1
+| Herstellerübernahmemeldung gemäß § 5 Abs. 1 Z 4 |
+| Hersteller/Importeur/System |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übergeber (Halter/Eigentümer) |
+| Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Übernahmedatum | Tag | Monat | Jahr |
+| Übergeber (Halter/Eigentümer) |
+| Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Übernahmedatum | Tag | Monat | Jahr |
+| Übergeber (Halter/Eigentümer) |
+| Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Übernahmedatum | Tag | Monat | Jahr |
+**3. Meldung gemäß § 9 Abs. 3 Z 1**
 Hersteller oder Importeure haben gemäß § 9 Abs. 3 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Diese Pflicht kann an ein Sammel- und Verwertungssystem übertragen werden.
 Dieser Bericht hat ua. Angaben über die Anzahl der im Berichtszeitraum zurückgenommenen Altfahrzeuge unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern und die Masse der (entweder selbst oder auf nachgelagerten Verwertungsstufen) wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten und nach Übernehmer zu enthalten.
-____________________________________________________________________
-Meldung gemäß § 9 Abs. 3 Z 1
-____________________________________________________________________
-Hersteller/Importeur/System
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Anzahl zurückgenommener Fahrzeuge Stück
-____________________________________________________________________
-Fahrzeugidentifizierungsnummern Nr.
-_____________________________
-Nr.
-_____________________________
-Nr.
-____________________________________________________________________
-Gesamtmasse zurückgenommener Altfahrzeuge kg
-____________________________________________________________________
-Gesamtmasse wieder verwendeter oder verwerteter
-Abfallfraktionen
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-- 4. Meldung gemäß § 10 Abs. 1 Z 1
-Jeder Altfahrzeugverwerter hat gemäß § 10 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
+| Meldung gemäß § 9 Abs. 3 Z 1 |
+| Hersteller/Importeur/System |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Anzahl zurückgenommener Fahrzeuge | Stück |
+| Fahrzeugidentifizierungsnummern | Nr. |
+| Nr. |
+| Nr. |
+| Gesamtmasse zurückgenommener Altfahrzeuge | kg |
+| Gesamtmasse wieder verwendeter oder verwerteter Abfallfraktionen |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+**4. Meldung gemäß § 10 Abs. 1 Z 1**
+Jeder Behandler von Altfahrzeugen hat gemäß § 10 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 Diese Meldung hat jedes einzelne übernommene Altfahrzeug zu umfassen und hat gegliedert nach Übergeber zu erfolgen.
-____________________________________________________________________
-Meldung gemäß § 10 Abs. 1 Z 1
-(Verwerter, Shredder, Erstübernehmer)
-____________________________________________________________________
-Übergeber
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Übernahmedatum Tag Monat Jahr
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Übernahmedatum Tag Monat Jahr
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Übernahmedatum Tag Monat Jahr
-____________________________________________________________________
-- 5. Meldung gemäß § 10 Abs. 1 Z 2
-Jeder Altfahrzeugverwerter hat gemäß § 10 Abs. 1 Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten und den Übernehmern, zu melden.
-____________________________________________________________________
-Meldung gemäß § 10 Abs. 1 Z 2
-(Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile)
-____________________________________________________________________
-Übergeber Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
+| Meldung gemäß § 10 Abs. 1 Z 1 (Verwerter, Shredder, Erstübernehmer) |
+| Übergeber |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Übernahmedatum | Tag | Monat | Jahr |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Übernahmedatum | Tag | Monat | Jahr |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Übernahmedatum | Tag | Monat | Jahr |
+**5. Meldung gemäß § 10 Abs. 1 Z 2**
+Jeder Behandler von Altfahrzeugen hat gemäß § 10 Abs. 1 Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten und den Übernehmern, zu melden.
+| Meldung gemäß § 10 Abs. 1 Z 2 (Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile) |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
 Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
-- 6. Meldung gemäß § 10 Abs. 3
+**6. Meldung gemäß § 10 Abs. 3**
 Inhaber von Shredderanlagen haben gemäß § 10 Abs. 3 zusätzlich zu den Verpflichtungen gemäß § 10 Abs. 1
-  - 1. die Gesamtmasse der übernommenen Altfahrzeuge und
-  - 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug gegliedert nach den einzelnen Abfallarten aus dem Shredderprozess auf Basis einer einmal jährlich durchzuführenden statistisch repräsentativen Bilanzierung, die durch eine befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
+- 1. die Gesamtmasse der übernommenen Altfahrzeuge und
+- 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug gegliedert nach den einzelnen Abfallarten aus dem Shredderprozess auf Basis einer einmal jährlich durchzuführenden statistisch repräsentativen Bilanzierung, die durch eine befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
 zu ermitteln.
 Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
-____________________________________________________________________
-Shreddermeldung gemäß § 10 Abs. 3
-____________________________________________________________________
-Shredder
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Gesamtmasse übernommene Altfahrzeuge kg
-____________________________________________________________________
-Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile auf
-Basis der hochgerechneten Materialbilanz
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-- 7. Meldung gemäß § 11 Abs. 1
+| Shreddermeldung gemäß § 10 Abs. 3 |
+| Shredder |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Gesamtmasse übernommene Altfahrzeuge | kg |
+| Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile auf Basis der hochgerechneten Materialbilanz |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+**7. Meldung gemäß § 11 Abs. 1**
 Erstübernehmer haben gemäß § 11 Abs. 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2003 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln.
 Diese Meldung hat ua. Angaben über die Anzahl der im Berichtszeitraum zurückgenommenen Altfahrzeuge unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern und die Masse der (entweder selbst oder auf nachgelagerten Verwertungsstufen) wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten und nach Übernehmer, zu enthalten.
-____________________________________________________________________
-Meldung gemäß § 11 Abs. 1
-____________________________________________________________________
-Erstübernehmer
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Anzahl zurückgenommener Fahrzeuge Stück
-____________________________________________________________________
-Fahrzeugidentifizierungsnummern Nr.
-_____________________________
-Nr.
-_____________________________
-Nr.
-____________________________________________________________________
-Gesamtmasse zurückgenommener Altfahrzeuge kg
-____________________________________________________________________
-Gesamtmasse wieder verwendeter oder verwerteter Abfallfraktionen
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Übernehmer Schlüssel-/Fraktions-
-nummer gem. Anlage 5 kg
-______________________________________
-GLN oder Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-- 8. Meldung gemäß § 12 Abs. 1 Z 1
-Inhaber von Anfallstellen haben gemäß § 12 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der angefallenen Altfahrzeuge gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
-____________________________________________________________________
-Anfallstellenmeldung gemäß § 12 Abs. 1 Z 1
-____________________________________________________________________
-Anfallstelle
-______________________________________
-Name
-______________________________________
-Straße Nr.
-______________________________________
-PLZ Ort Staat
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
-Art des Fahrzeuges Marke Type
-____________________________________________________________________
-Fahrzeugidentifizierungs-
-nummer
-____________________________________________________________________
+| Meldung gemäß § 11 Abs. 1 |
+| Erstübernehmer |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Anzahl zurückgenommener Fahrzeuge | Stück |
+| Fahrzeugidentifizierungsnummern | Nr. |
+| Nr. |
+| Nr. |
+| Gesamtmasse zurückgenommener Altfahrzeuge | kg |
+| Gesamtmasse wieder verwendeter oder verwerteter Abfallfraktionen |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
+| GLN | oder | Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+**8. Meldung gemäß § 12 Abs. 1 Z 1**
+Inhaber von Anfallstellen haben gemäß § 12 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der angefallenen Altfahrzeuge gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
+Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
+| Anfallstellenmeldung gemäß § 12 Abs. 1 Z 1 |
+| Anfallstelle |
+| Name |
+| Straße | Nr. |
+| PLZ | Ort | Staat |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
+| Art des Fahrzeuges | Marke | Type |
+| Fahrzeugidentifizierungsnummer |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40037136","since":"2002-11-06"} -->
+<!-- {"label":"Anl. 5","id":"NOR40119085","since":"2010-06-17","amended_by":"BGBl. II Nr. 179/2010"} -->
 
 **Anlage 5**
-Abfallfraktionen
+**Abfallfraktionen**
 **Teil 1**
-Gefährliche Abfälle
+**Gefährliche Abfälle**
 Die folgende Tabelle fasst die wichtigsten, bei der Altautoverwertung anfallenden gefährlichen Abfälle zusammen. Abgesehen von den nicht trockengelegten Altfahrzeugen (35203) lassen sich folgende relevante Fraktionen unterscheiden:
-____________________________________________________________________
-Schlüssel-
-nummer Bezeichnung Erläuterung
-____________________________________________________________________
-35205 Kühl- und Klimageräte mit FCKW-, Ausgebaute
-FKW- und KW-haltigen Klimaanlage mit
-Kältemitteln (zB Propan, Butan) Kältemittel
-____________________________________________________________________
-35207 Leiterplatten bestückt
-____________________________________________________________________
-35211 Flüssigkristallanzeigen (LCD)
-____________________________________________________________________
-35322 Bleiakkumulatoren Starterbatterie
-____________________________________________________________________
-54102 Altöl Motor- und
-Getriebeöl
-____________________________________________________________________
-54104 Kraftstoffe (zB Benzine) mit
-einem Flammpunkt unter 55 °C
-____________________________________________________________________
-54108 Heizöle, Kraftstoffe (Dieselöle)
-mit einem Flammpunkt über 55 °C
-____________________________________________________________________
-54118 Hydrauliköle, halogenfrei
-____________________________________________________________________
-54119 Hydrauliköle, halogenhaltig
-____________________________________________________________________
-54120 Bremsflüssigkeit
-____________________________________________________________________
-54928 gebrauchte Öl- und Luftfilter
-____________________________________________________________________
-55205 FCKW-hältige Kälte-, Treib- u. Kältemittel aus der
-Lösemittel Klimaanlage
-abgesaugt
-____________________________________________________________________
-55374 Lösemittel-Wasser-Gemische oder Kühlflüssigkeit,
-halogenierte Lösemittel Scheibenreiniger
-____________________________________________________________________
-59102 Sprengstoff- und Munitionsabfälle Airbag-Auslöser
-____________________________________________________________________
-59802 Gase in Stahldruckflaschen Flüssiggastanks
-____________________________________________________________________
+| Schlüsselnummer | Bezeichnung | Erläuterung |
+| 35205 | Kühl- und Klimageräte mit FCKW-, FKW- und KW-haltigen Kältemitteln (zB Propan, Butan) | Ausgebaute Klimaanlage mit Kältemittel |
+| 35207 | Leiterplatten bestückt |
+| 35211 | Flüssigkristallanzeigen (LCD) |
+| 35322 | Bleiakkumulatoren | Starterbatterie |
+| 54102 | Altöl | Motor- und Getriebeöl |
+| 54104 | Kraftstoffe (zB Benzine) mit einem Flammpunkt unter 55 °C |
+| 54108 | Heizöle, Kraftstoffe (Dieselöle) mit einem Flammpunkt über 55 °C |
+| 54118 | Hydrauliköle, halogenfrei |
+| 54119 | Hydrauliköle, halogenhaltig |
+| 54120 | Bremsflüssigkeit |
+| 54928 | gebrauchte Öl- und Luftfilter |
+| 55205 | FCKW-hältige Kälte-, Treib- u. Lösemittel | Kältemittel aus der Klimaanlage abgesaugt |
+| 55374 | Lösemittel-Wasser-Gemische ohne halogenierte Lösemittel | Kühlflüssigkeit, Scheibenreiniger |
+| 59101 | pyrotechnische Abfälle | Airbag-Auslöser |
+| 59802 | Gase in Stahldruckflaschen | Flüssiggastanks |
 Sofern andere gefährliche Abfälle anfallen, sind diese zusätzlich anzuführen.
-Nicht gefährliche Abfälle
-____________________________________________________________________
-Fraktions-
-nummer Bezeichnung Erläuterung
-____________________________________________________________________
-1 Altmetalle und zur Altmetalle,
-Wiederverwendung ausgebaute insbesondere
-Fahrzeugteile Eisenschrott,
-Aluminium, Blei
-(Wuchtgewichte)
-Alle Teile, die zum
-Zweck der
-Wiederverwendung
-demontiert werden,
-unbeschadet ihrer
-Zusammensetzung
-____________________________________________________________________
-2 Demontierte Kunststoffteile Teile, wie
-(inkl. Werkstoffverbunde mit insbesondere
-dieser Hauptkomponente) Stoßfänger,
-Armaturenbretter,
-Behälter
-____________________________________________________________________
-3 Demontierte Gummi-, Leder-, Holz- Teile, wie
-und Textilteile (inkl. insbesondere
-Werkstoffverbunde mit diesen Sitze, Fußmatten,
-Hauptkomponenten) Verkleidungen
-____________________________________________________________________
-4 Demontierte Altreifen ohne Felge
-____________________________________________________________________
-5 Demontierte Altreifen mit Felge
-____________________________________________________________________
-6 Glas insbesondere
-Scheiben,
-Blinkergläser
-____________________________________________________________________
-7 Sonstige nicht gefährliche
-Abfälle aus der
-Altfahrzeugbehandlung
-____________________________________________________________________
-8 Übergebene Restkarossen
-____________________________________________________________________
-Teil 2
-Abfälle aus dem Shredderprozess
-____________________________________________________________________
-Fraktions-
-nummer Bezeichnung Erläuterung
-____________________________________________________________________
-9 Eisenmetallschrott
-____________________________________________________________________
-10 Nichteisen-Metallschrott
-____________________________________________________________________
-11 Shredderschwerfraktion
-____________________________________________________________________
-12 Shredderleichtfraktion
-metallreich zur weiteren
-Behandlung zur Rückgewinnung von
-Metallfraktionen
-____________________________________________________________________
-13 Shredderleichtfraktion
-____________________________________________________________________
+**Nicht gefährliche Abfälle**
+| Fraktionsnummer | Bezeichnung | Erläuterungen |
+| 1 | Altmetalle und zur Wiederverwendung ausgebaute Fahrzeugteile | Altmetalle, insbesondere Eisenschrott, Aluminium, Blei (Wuchtgewichte) Alle Teile, die zum Zweck der Wiederverwendung demontiert werden, unbeschadet ihrer Zusammensetzung |
+| 2 | Demontierte Kunststoffteile (inkl. Werkstoffverbunde mit dieser Hauptkomponente) | Teile, wie insbesondere Stoßfänger, Armaturenbretter, Behälter |
+| 3 | Demontierte Gummi-, Leder-, Holz- und Textilteile (inkl. Werkstoffverbunde mit diesen Hauptkomponenten) | Teile, wie insbesondere Sitze, Fußmatten, Verkleidungen |
+| 4 | Demontierte Altreifen ohne Felge |
+| 5 | Demontierte Altreifen mit Felge |
+| 6 | Glas | insbesondere Scheiben, Blinkergläser |
+| 7 | Sonstige nicht gefährliche Abfälle aus der Altfahrzeugbehandlung |
+| 8 | Übergebene Restkarossen |
+**Teil 2**
+**Abfälle aus dem Shredderprozess**
+| Fraktionsnummer | Bezeichnung | Erläuterungen |
+| 9 | Eisenmetallschrott |
+| 10 | Nichteisen-Metallschrott |
+| 11 | Shredderschwerfraktion |
+| 12 | Shredderleichtfraktion metallreich zur weiteren Behandlung zur Rückgewinnung von Metallfraktionen |
+| 13 | Shredderleichtfraktion |
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40077251","since":"2006-05-01","amended_by":"BGBl. II Nr. 184/2006"} -->
