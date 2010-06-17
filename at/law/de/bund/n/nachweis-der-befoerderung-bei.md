@@ -83,3 +83,9 @@ language_status: "official"
 - 5. die in Art.1 Abs.8 und 9 UStG1994 bezeichneten Merkmale,
 - 6. die Beförderung oder Versendung in das übrige Gemeinschaftsgebiet und
 - 7. den Bestimmungsort im übrigen Gemeinschaftsgebiet.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40118649","since":"2010-06-17","amended_by":"BGBl. II Nr. 172/2010"} -->
+
+**Sperre in der Genehmigungsdatenbank**
+§9. Als weiterer Nachweis, dass der Gegenstand der Lieferung in das übrige Gemeinschaftsgebiet befördert oder versendet wird, ist bei der Lieferung von Fahrzeugen im Sinne des §2 des Normverbrauchsabgabegesetzes, BGBl. Nr.695/1991, die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach §30a KFG1967 erforderlich.
