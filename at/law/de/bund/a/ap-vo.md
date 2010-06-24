@@ -34,7 +34,7 @@ als “erläuterungsbedürftig” anzuführen, wenn sie vor Abschluss der Prüfu
 § 4. Die Anlage zum Prüfungsbericht über den Jahresabschluss gem. § 63 Abs. 5 BWG bzw. die Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 6 BWG ist der FMA und der Oesterreichischen Nationalbank innerhalb der Fristen des § 44 Abs. 1 und 4 BWG vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40111079","since":"2009-10-16","amended_by":"BGBl. II Nr. 336/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40118992","since":"2010-06-24","amended_by":"BGBl. II Nr. 183/2010"} -->
 
 **In-Kraft-Treten**
 §5. (1) Diese Verordnung tritt mit 29.September 2005 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 29.September 2005 enden.
@@ -53,6 +53,7 @@ zu beantworten.
 (5) Die Anlage mit Ausnahme von Teil I Punkt 9 der Anlage und §1 in der Fassung der Verordnung BGBl.II Nr.269/2007 treten mit 30.Dezember 2007 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30.Dezember 2007 enden. Teil I Punkt 9 der Anlage und §5 in der Fassung der Verordnung BGBl.II Nr.269/2007 treten mit 1.November 2007 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31.Oktober 2007 enden.
 (6) Die Anlage in der Fassung der Verordnung BGBl.II Nr.310/2008 tritt mit 30.Dezember 2008 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30.Dezember 2008 enden.
 (7) Die Anlage in der Fassung der Verordnung BGBl.II Nr. 336/2009 tritt mit 30. Dezember 2009 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2009 enden.
+(8) §1 letzter Satz tritt mit 1. Juli 2010 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Juni 2010 enden. Das Deckblatt der Anlage ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 enden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40069361","since":"2005-09-29"} -->
@@ -61,7 +62,17 @@ zu beantworten.
 § 6. Die Verordnung des Bundesministers für Finanzen über den bankaufsichtlichen Prüfungsbericht, BGBl. Nr. 119/1994, zuletzt geändert durch BGBl. II Nr. 410/2004, tritt mit 30. September 2005 außer Kraft; sie ist aber auf Geschäftsjahre, die vor dem 30. September 2005 enden, weiterhin anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40111081","since":"2009-12-30","amended_by":"BGBl. II Nr. 336/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40118993","since":"2010-06-24","amended_by":"BGBl. II Nr. 183/2010"} -->
 
 **Anlage**
 (Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Deckblatt der Anlage)
+**Anlage gemäß §63 Abs.5 und 7 BWG zum Prüfungsbericht**
+Als Bankprüfer der (des) …………………………………………………………………. (Firma des Kreditinstituts) ……………………………………………………………………….. übermittle(n) ich (wir) über das Geschäftsjahr des Kreditinstituts/der Zweigstelle eines Kreditinstituts gemäß §9 BWG/der Zweigstelle eines Finanzinstituts gemäß §11 BWG/gemäß §13 BWG vom xx. xx. xxxx bis zum xx. xx. xxxx sowie über dessen Jahresabschluss/deren Angaben gemäß §44 Abs.4 BWG zum xx. xx. xxxx die nachstehende Anlage zum Prüfungsbericht.
+Name, Telefonnummer und e-mail Adresse des Sachbearbeiters:
+Zur Prüfung nach §63 Abs.4 und 6 des Bankwesengesetzes habe(n) ich (wir) folgende besondere Prüfungshandlungen gesetzt:
+Prüfungsdauer (in Personentagen): …………………………………………………………..............
+Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbesondere zu Geschäftsentwicklung, Risikolage, Ertrags- und Vermögenslage):
+Ich (wir) habe(n) diese Anlage auf Grund meiner (unserer) pflichtgemäßen Prüfung unter Beachtung sämtlicher gesetzlicher Anforderungen über den Prüfungsumfang erstellt, die Angaben in Teil I bis VI der Anlage geben das Prüfungsergebnis wieder.
+| (Datum) |
+| (Bankprüfer) |
