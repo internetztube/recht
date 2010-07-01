@@ -119,6 +119,118 @@ language_status: "official"
 
 § 4. Dem Lehrling ist vom Lehrberechtigten im Laufe des 1. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung in Erster Hilfe zu besuchen, sofern diese Unterweisung nicht von der Berufsschule vermittelt wird oder dort angeboten wird bzw. der Lehrling nicht eine bereits absolvierte Ausbildung in Erster Hilfe nachweisen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40107121","since":"2010-07-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung der Prüfung und Zusammensetzung der Prüfungskommission**
+§ 5. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und in eine praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Kaufmännisches Rechnen, Fachliche Grundlagen und Fachkunde.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Praxisorganisation, Abrechnungswesen und Behandlungsassistenz.
+(5) Der Vorsitzende der Prüfungskommission ist ein Angehöriger des zahnärztlichen Berufes.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40107122","since":"2010-07-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 6. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann unter Einschluß des schriftlichen Teils des Gegenstandes Geschäftsfall für eine größere Anzahl von Prüflingen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
+(4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40107123","since":"2010-07-01"} -->
+
+**Kaufmännisches Rechnen**
+§ 7. (1) Die Prüfung hat Aufgaben aus den nachstehenden Bereichen zu umfassen, wobei auch der Rechengang anzuführen ist:
+- 1. Prozentrechnungen,
+- 2. Zahlungsverkehr,
+- 3. Einfache Kalkulation.
+(2) Das Verwenden von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 75 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40107124","since":"2010-07-01"} -->
+
+**Fachliche Grundlagen**
+§ 8. (1) Die Prüfung hat die stichwortartige Beantwortung von Fragen aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Hygiene, Mikrobiologie und Umweltschutz,
+- 2. zahnspezifische Anatomie,
+- 3. Pathologie des stomatognathen Systems,
+- 4. Datenschutz.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je sechs Fragen zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 75 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40107125","since":"2010-07-01"} -->
+
+**Fachkunde**
+§ 9. (1) Die Prüfung hat die stichwortartige Beantwortung von Fragen aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Instrumente der zahnärztlichen Ordination,
+- 2. Geräte und Apparate der zahnärztlichen Ordination,
+- 3. Röntgen und Strahlenschutz,
+- 4. Konservierende Zahnheilkunde, Prothetische Zahnheilkunde, zahnärztliche Chirurgie und Kieferorthopädie,
+- 5. Prophylaxe und Parodontologie.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je sechs Fragen zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 75 Minuten zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40107126","since":"2010-07-01"} -->
+
+**Praktische Prüfung**
+**Praxisorganisation**
+§ 10. (1) Die Prüfung hat schriftlich und mündlich zu erfolgen.
+(2) Der schriftliche Teil hat nach Angabe der Prüfungskommission eine Aufgabe aus der zahnärztlichen Ordination zu umfassen, welche sich auf folgende Bereiche erstreckt:
+- 1. Terminplanung,
+- 2. Praxisverwaltung,
+- 3. gesetzliche Regelungen,
+- 4. Datenschutz und Datensicherheit,
+- 5. Warenbeschaffung.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfling eine Aufgabe zu stellen, die in der Regel in 90 Minuten ausgearbeitet werden kann. Die schriftliche Arbeit kann auch in rechnergestützter Form durchgeführt werden, wobei jedoch alle wesentlichen Arbeitsschritte für die Prüfungskommission nachvollziehbar sein müssen.
+(4) Der schriftliche Teil ist nach 120 Minuten zu beenden.
+(5) Der mündliche Teil ist vor der gesamten Prüfungskommission abzulegen und hat sich ausgehend von der schriftlichen Arbeit auf die praktische Auswertung von verschiedenen mit dieser Arbeit zusammenhängenden Fragen zu erstrecken. Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
+(6) Der mündliche Teil soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40107127","since":"2010-07-01"} -->
+
+**Abrechnungswesen**
+§ 11. (1) Die Prüfung hat schriftlich und mündlich zu erfolgen.
+(2) Der schriftliche Teil hat nach Angabe der Prüfungskommission eine Aufgabe aus der zahnärztlichen Ordination zu umfassen, welche sich auf folgende Bereiche erstreckt:
+- 1. autonome Honorarrichtlinien,
+- 2. Vorschriften des Sozialversicherungsrechtes,
+- 3. Behandlungsdokumentation.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfling eine Aufgabe zu stellen, die in der Regel in 90 Minuten ausgearbeitet werden kann. Die schriftliche Arbeit kann auch in rechnergestützter Form durchgeführt werden, wobei jedoch alle wesentlichen Arbeitsschritte für die Prüfungskommission nachvollziehbar sein müssen.
+(4) Der schriftliche Teil ist nach 120 Minuten zu beenden.
+(5) Der mündliche Teil ist vor der gesamten Prüfungskommission abzulegen und hat sich ausgehend von der schriftlichen Arbeit auf die praktische Auswertung von verschiedenen mit dieser Arbeit zusammenhängenden Fragen zu erstrecken. Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
+(6) Der mündliche Teil soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40107128","since":"2010-07-01"} -->
+
+**Behandlungsassistenz**
+§ 12. (1) Die Prüfung hat mündlich vor der gesamten Prüfungskommission zu erfolgen und sich auf folgende Gebiete zu erstrecken:
+- 1. Instrumente, Geräte und Materialien,
+- 2. zahnärztliche Behandlungen (konservierend, zahnärztlich chirurgisch, kieferorthopädisch),
+- 3. Prophylaxe und Parodontologie,
+- 4. Röntgen und Strahlenschutz,
+- 5. Arzneimittel, Diagnose- und Therapiegeräte.
+(2) Die Themenstellung hat unter Bedachtnahme auf das Leistungsangebot des Lehrbetriebs dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
+(3) Die Prüfung soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40107129","since":"2010-07-01"} -->
+
+**Wiederholungsprüfung**
+§ 13. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
+(3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40107130","since":"2009-07-01"} -->
 
