@@ -257,16 +257,6 @@ zulässig.
 - 2. der gemäß Abs. 1 Z 8 ermittelte Befund eine Immunaktivierung anzeigt.
 (4) Ergibt die gemäß Abs. 1 Z 2 durchgeführte Untersuchung auf irreguläre erythrozytäre Antikörper ein positives Untersuchungsergebnis, so darf das Plasma zur Herstellung von Plasmaderivaten verwendet werden, die korpuskulären Bestandteile sind entsprechend zu kennzeichnen.
 
-## § 12a
-<!-- {"label":"§ 12a","id":"NOR40114882","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
-
-§12a. (1) Der Bundesminister für Gesundheit hat im Internet auf der Home-Page des Bundesministeriums für Gesundheit kundzumachen, wenn auf Grund der Pandemie mit Influenza A(H1N1) die ernsthafte Gefahr eines Versorgungsengpasses mit Blut oder Blutbestandteilen besteht oder ein solcher bereits eingetreten ist.
-(2) Wenn auf Grund der Pandemie mit Influenza A(H1N1) die ernsthafte Gefahr eines Versorgungsengpasses mit Blut oder Blutbestandteilen besteht oder ein solcher bereits eingetreten ist und dies gemäß Abs.1 kundgemacht wurde, können bis zu einer Kundmachung nach Abs.3
-- 1. abweichend von §4 Abs.2 Z2 Personen zur Spende herangezogen werden, wenn der Hämoglobinwert für Männer mindestens 13 g/100 ml und für Frauen mindestens 12 g/100 ml beträgt, und
-- 2. abweichend von §6 Abs.2 Z23 Personen zur Spende herangezogen werden, deren Symptome einer grippeähnlichen Erkrankung seit sieben Tagen abgeklungen sind.
-(3) Der Bundesminister für Gesundheit hat im Internet auf der Home-Page des Bundesministeriums für Gesundheit kundzumachen, wenn ein Versorgungsengpass nach Abs.1 nicht mehr besteht.
-(4) Der Bundesminister für Gesundheit informiert die Europäische Kommission über Kundmachungen nach Abs.1 unter Angabe einer Begründung, warum das Ausmaß eines bereits eingetretenen oder drohenden Versorgungsengpasses die Abweichungen nach Abs.2 erforderlich macht und nach welchen Kriterien diese bewertet wurden. Der Bundesminister für Gesundheit informiert die Europäische Kommission auch über den Wegfall eines Versorgungsengpasses.
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40114880","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
 
