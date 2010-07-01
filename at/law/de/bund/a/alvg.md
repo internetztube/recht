@@ -138,7 +138,7 @@ Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und 
 **Arbeitsfähigkeit**
 § 8. (1) Arbeitsfähig ist, wer nicht invalid beziehungsweise nicht berufsunfähig im Sinne der für ihn in Betracht kommenden Vorschriften der §§ 255, 273 beziehungsweise 280 des Allgemeinen Sozialversicherungsgesetzes ist.
 (2) Der Arbeitslose ist, wenn sich Zweifel über die Arbeitsfähigkeit ergeben, verpflichtet, sich auf Anordnung der regionalen Geschäftsstelle ärztlich untersuchen zu lassen. Weigert er sich, dieser Anordnung Folge zu leisten, so erhält er für die Dauer der Weigerung kein Arbeitslosengeld.
-(3) Die ärztlichen Gutachten der regionalen Geschäftsstellen einerseits und der Sozialversicherungsträger anderseits sind, soweit es sich um die Beurteilung der Arbeitsfähigkeit handelt, gegenseitig anzuerkennen. Die erforderlichen Maßnahmen trifft der Bundesminister für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger.
+(3) Ärztliche Gutachten von Personen zur Beurteilung ihrer Arbeitsfähigkeit, die im Wege der Pensionsversicherungsanstalt nach § 351b ASVG erstellt werden, sind vom Arbeitsmarktservice anzuerkennen und dessen weiterer Tätigkeit zu Grunde zu legen.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR40095431","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
