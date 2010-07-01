@@ -69,7 +69,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40107511","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40118557","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -263,7 +263,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
     - cc) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40117779","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40118558","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -1861,7 +1861,7 @@ Die Errichtung des Früherkennungssystems und die Unterstützung bei wirtschaftl
 (5) Nach dem 30. Juni 2002 dürfen Sparurkunden, für die noch keine Identitätsfeststellung gemäß § 40 Abs. 1 erfolgt ist, nicht rechtsgeschäftlich übertragen oder erworben werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40014741","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40118559","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Einzahlungen, Auszahlungen und Verzinsung**
 § 32. (1) Jede Einzahlung auf eine Spareinlage und jede aus einer Spareinlage geleistete Auszahlung sind auf der Sparurkunde zu vermerken.
@@ -1948,7 +1948,7 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40094663","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 39","id":"NOR40118560","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **X. Sorgfaltspflichten und Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 **Allgemeine Sorgfaltspflichten**
@@ -1984,7 +1984,7 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 (5) Abweichend von Abs. 3 und 4 haben nachgeordnete Kreditinstitute Abs. 1 und 2 ausschließlich auf teilkonsolidierter Ebene nachzukommen, wenn diese als Tochterunternehmen Kredit- oder Finanzinstitute oder Vermögensverwaltungsgesellschaften im Sinne von Art. 2 Nummer 5 der Richtlinie 2002/87/EG mit Sitz in einem Drittland haben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40107519","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40118561","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 § 40. (1) Die Kredit- und Finanzinstitute haben die Identität eines Kunden festzustellen und zu überprüfen:
@@ -2025,7 +2025,7 @@ je unter der Voraussetzung, dass sie einer gesetzlich anerkannten obligatorische
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 108/2007)
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40094665","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 40a","id":"NOR40118562","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Vereinfachte Sorgfaltspflichten gegenüber Kunden**
 § 40a. (1) Abweichend von § 40 Abs. 1 Z 1, 2 und 5 und Abs. 2 und 2a gelten die darin genannten Pflichten nicht, wenn es sich bei dem Kunden um ein Kredit- oder Finanzinstitut gemäß § 1 Abs. 1 und 2 bzw. gemäß Art. 3 der Richtlinie 2005/60/EG oder ein in einem Drittland ansässiges Kredit- oder Finanzinstitut handelt, das dort gleichwertigen Pflichten wie den in der Richtlinie 2005/60/EG vorgesehenen Pflichten unterworfen ist und einer Aufsicht in Bezug auf deren Einhaltung unterliegt.
@@ -2055,7 +2055,7 @@ handelt.
 (8) Die FMA unterrichtet die zuständigen Behörden in den anderen Mitgliedstaaten und die Europäische Kommission über Fälle, in denen ein Drittland ihres Erachtens die in den Abs. 1, 2 oder 5 festgelegten Bedingungen erfüllt.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40094666","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 40b","id":"NOR40118563","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Verstärkte Sorgfaltspflichten gegenüber Kunden**
 § 40b. (1) Die Kredit- und Finanzinstitute haben in den Fällen, in denen ihrem Wesen nach ein erhöhtes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht, auf risikoorientierter Grundlage zusätzlich zu den Pflichten der § 40 Abs. 1, 2, 2a und 2e weitere angemessene Sorgfaltspflichten anzuwenden. Sie haben jedenfalls zusätzlich:
@@ -2098,7 +2098,7 @@ oder
 (2) Jedenfalls ist den Kredit- und Finanzinstituten das Führen anonymer Konten und die Entgegennahme anonymer Spareinlagen untersagt; § 40 Abs. 5 bis 7 sind anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40094669","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 41","id":"NOR40118564","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Meldepflichten**
 § 41. (1) Ergibt sich der Verdacht oder der berechtigte Grund zu der Annahme,
@@ -2138,7 +2138,7 @@ Ergibt sich bei der Behörde (Abs. 1) lediglich ein Verdacht einer strafbaren Ha
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 108/2007)
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40094670","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40118565","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **XI. Interne Revision**
 § 42. (1) Kreditinstitute haben eine interne Revision einzurichten, die unmittelbar den Geschäftsleitern untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des gesamten Unternehmens dient. Die interne Revision muß unter Bedachtnahme auf den Geschäftsumfang so ausgestattet sein, daß sie ihre Aufgaben zweckentsprechend erfüllen kann. Mit Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
@@ -2513,10 +2513,10 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
 (2) Das Bargeld ist abgesondert zu verwahren.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12052435","since":"1994-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR40118787","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 § 67. (1) Der Deckungsstock im Sinne des § 230a ABGB ist, ausgenommen zugunsten der Ansprüche aus Mündelgeldspareinlagen, der Exekution entzogen.
-(2) Im Konkurs bildet der Deckungsstock eine Sondermasse zugunsten der Ansprüche aus Mündelgeldspareinlagen (§§ 11 und 48 KO). Reicht der Deckungsstock zur Berichtigung der Ansprüche aus Mündelgeldspareinlagen nicht aus, so sind diese Ansprüche verhältnismäßig zu befriedigen.
+(2) Im Konkurs bildet der Deckungsstock eine Sondermasse zugunsten der Ansprüche aus Mündelgeldspareinlagen (§§ 11 und 48 IO). Reicht der Deckungsstock zur Berichtigung der Ansprüche aus Mündelgeldspareinlagen nicht aus, so sind diese Ansprüche verhältnismäßig zu befriedigen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40064494","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
@@ -2779,7 +2779,7 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 (9) Dem Staatskommissär und dessen Stellvertreter ist vom Bundesministerium für Finanzen eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein vom Bundesministerium für Finanzen zu bestimmender und an das Bundesministerium für Finanzen zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40094677","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 77","id":"NOR40118566","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Internationale Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch die FMA an zuständige Behörden im Ausland ist zulässig, wenn
@@ -2845,7 +2845,7 @@ in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidie
 (4) Sofern der Rat der Europäischen Union in Anwendung des Art. 39 der Richtlinie 2006/48/EG mit Drittländern ein Rahmenabkommen geschlossen hat, sind die darin enthaltenen Grundsätze beim Abschluss von Abkommen gemäß Abs. 3 zu berücksichtigen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40118792","since":"2009-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 78","id":"NOR40118567","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **XV. Moratorium und internationale Sanktionen**
 § 78. (1) Geraten mehrere Kreditinstitute durch Ereignisse in Schwierigkeiten, die auf eine allgemeine politische oder eine allgemeine wirtschaftliche Entwicklung zurückzuführen sind, und entstehen dadurch Gefahren für die gesamte Volkswirtschaft, insbesondere im Hinblick auf § 69 Abs. 1 letzter Halbsatz oder die Aufrechterhaltung des Zahlungsverkehrs, so kann die Bundesregierung durch Verordnung bestimmen, daß alle Kreditinstitute
@@ -2992,11 +2992,11 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Mitglie
 § 81m. Unbeschadet § 81k ist für Pensionsgeschäfte („repurchase agreements“) ausschließlich das Recht maßgebend, das auf derartige Vereinbarungen anwendbar ist [Pensionsgeschäfte („repurchase agreements“)].
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40041845","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 82","id":"NOR40118788","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 § 82. (1) Über das Vermögen eines Kreditinstitutes kann ein Ausgleichsverfahren nicht eröffnet werden. Im Konkurs eines Kreditinstitutes findet ein Zwangsausgleich nicht statt.
 (2) In Geschäftsaufsichts- und Konkursverfahren von Kreditinstituten steht der FMA Parteistellung zu.
-(3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA, während aufrechter Geschäftsaufsicht nur von der Aufsichtsperson gestellt werden. Ansonsten ist § 70 KO anzuwenden.
+(3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA, während aufrechter Geschäftsaufsicht nur von der Aufsichtsperson gestellt werden. Ansonsten ist § 70 IO anzuwenden.
 (4) Als Aufsichtsperson kann auch eine juristische Person bestellt werden.
 (5) Das Gericht hat vor Bestellung und Abberufung einer Aufsichtsperson oder eines Masseverwalters die FMA anzuhören.
 (6) Das Gericht hat die FMA und die Oesterreichische Nationalbank von der Anordnung der Geschäftsaufsicht durch Übersendung eines Edikts unverzüglich zu verständigen.
@@ -3029,9 +3029,9 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Mitglie
 § 85. Die Wirkungen der Aufsicht treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Edikts über die Anordnung der Geschäftsaufsicht folgt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12055484","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 86","id":"NOR40118789","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 86. (1) Mit dem Wirksamkeitsbeginn der Geschäftsaufsicht sind alle vorher entstandenen Forderungen gegen das Kreditinstitut einschließlich der Forderungen aus Wechseln und Schecks, die im Konkurs aus der gemeinschaftlichen Konkursmasse (§ 50 KO) zu befriedigen wären, sowie deren Zinsen und sonstige Nebengebühren, selbst wenn sie erst während der Dauer der Geschäftsaufsicht fällig geworden oder aufgelaufen sind, gestundet.
+§ 86. (1) Mit dem Wirksamkeitsbeginn der Geschäftsaufsicht sind alle vorher entstandenen Forderungen gegen das Kreditinstitut einschließlich der Forderungen aus Wechseln und Schecks, die im Konkurs aus der gemeinschaftlichen Konkursmasse (§ 50 IO) zu befriedigen wären, sowie deren Zinsen und sonstige Nebengebühren, selbst wenn sie erst während der Dauer der Geschäftsaufsicht fällig geworden oder aufgelaufen sind, gestundet.
 (2) Nach Anordnung der Geschäftsaufsicht hat das Gericht den finanziellen Stand des Kreditinstitutes auf dessen Kosten durch Sachverständige feststellen zu lassen. Über das Ergebnis der Feststellung hat die Aufsichtsperson dem Gericht schriftlich zu berichten. Der Bericht hat auch anzugeben, ob das Kreditinstitut in der Lage ist, einen bestimmten Bruchteil seiner vor dem Eintritt der Rechtswirkungen der Geschäftsaufsicht entstandenen Verbindlichkeiten zu bezahlen. Nach Maßgabe des Berichtes kann das Gericht anordnen, daß die alten Forderungen nur mit einem bestimmten Bruchteil der Kündigung unterliegen; es kann auch gestatten, daß die Aufsichtsperson nach Gattung oder Höhe zu bestimmende alte Forderungen zur Gänze befriedigt.
 (3) Während der Geschäftsaufsicht dürfen die alten Forderungen weder sichergestellt noch, soweit nicht etwa eine teilweise Auszahlung zugelassen ist (Abs. 2), ausbezahlt oder in irgendeiner Weise befriedigt werden.
 (4) Während der Geschäftsaufsicht kann wegen der alten Forderungen, soweit sie der Stundung unterliegen, über das Vermögen des Kreditinstitutes weder der Konkurs eröffnet noch an dem ihm angehörigen Sachen ein richterliches Pfand- oder Befriedigungsrecht erworben werden.
@@ -3056,20 +3056,20 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Mitglie
 § 89. In Streitfällen, die sich aus den Anordnungen der Aufsichtsperson ergeben, entscheidet das Gericht mit Beschluß. Das Gericht kann die erforderlichen Aufklärungen auch ohne Vermittlung der Beteiligten einholen und zum Zwecke der erforderlichen Feststellungen von Amts wegen alle hiezu geeigneten Erhebungen pflegen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40041847","since":"2003-06-14","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 90","id":"NOR40118790","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 § 90. (1) Die Geschäftsaufsicht erlischt durch Aufhebungsbeschluß des Gerichtes sowie durch Eröffnung des Konkursverfahrens.
 (2) Das Gericht hat die Geschäftsaufsicht aufzuheben, wenn
 - 1. die Voraussetzungen, die für die Anordnung maßgebend waren, weggefallen sind oder
 - 2. seit der Anordnung der Geschäftsaufsicht ein Jahr verstrichen ist.
 (3) Die Aufhebung der Geschäftsaufsicht ist nach Rechtskraft des Aufhebungsbeschlusses öffentlich bekanntzumachen. Weiters hat das Gericht zu veranlassen, daß im Firmenbuch die Aufbebung der Geschäftsaufsicht eingetragen und die Eintragung der Aufsichtsperson gelöscht wird.
-(4) Ist die Geschäftsaufsicht infolge Eröffnung des Konkursverfahrens erloschen oder wird ein Konkursverfahren auf Grund eines binnen 14 Tagen nach Erlöschen der Geschäftsaufsicht eingebrachten Antrages eröffnet, so sind die nach der Konkursordnung vom Tage des Antrages auf Eröffnung eines solchen Verfahrens oder vom Tage der Eröffnung eines solchen Verfahrens zurückzurechnenden Fristen von dem Tage an zu berechnen, an dem die Geschäftsaufsicht in Wirksamkeit getreten ist.
+(4) Ist die Geschäftsaufsicht infolge Eröffnung des Konkursverfahrens erloschen oder wird ein Konkursverfahren auf Grund eines binnen 14 Tagen nach Erlöschen der Geschäftsaufsicht eingebrachten Antrages eröffnet, so sind die nach der Insolvenzordnung vom Tage des Antrages auf Eröffnung eines solchen Verfahrens oder vom Tage der Eröffnung eines solchen Verfahrens zurückzurechnenden Fristen von dem Tage an zu berechnen, an dem die Geschäftsaufsicht in Wirksamkeit getreten ist.
 (5) Gegen die Abweisung des Antrages auf Anordnung der Geschäftsaufsicht und gegen die Aufhebung der Geschäftsaufsicht steht sowohl dem Kreditinstitut als auch der FMA der Rekurs offen, gegen Beschlüsse, womit die Höhe der Vergütung der Aufsichtsperson und der ihr zu ersetzenden Barauslagen bestimmt wird, jedoch nur dem Kreditinstitut. Andere Entscheidungen können nicht angefochten werden. Gegen die Entscheidungen des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40020685","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 91","id":"NOR40118791","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 91. (1) Für die öffentlichen Bekanntmachungen gelten die Vorschriften der Konkursordnung.
+§ 91. (1) Für die öffentlichen Bekanntmachungen gelten die Vorschriften der Insolvenzordnung.
 (2) Die Einsicht in die Ediktsdatei ist nicht mehr zu gewähren, wenn seit der Aufhebung der Geschäftsaufsicht drei Jahre vergangen sind. Ist die Geschäftsaufsicht infolge der Eröffnung des Konkursverfahrens erloschen, so ist die Einsicht erst dann nicht mehr zu gewähren, wenn auch die Frist für die Einsicht im Konkurs abgelaufen ist (§ 14 IEG).
 
 ## § 92
@@ -3097,7 +3097,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40107615","since":"2009-07-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 93","id":"NOR40118794","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -3236,7 +3236,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40117777","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 98","id":"NOR40118569","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 § 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
@@ -3271,7 +3271,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40104872","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 99","id":"NOR40118570","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, der FMA die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -3760,7 +3760,7 @@ ______________
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40104876","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 108","id":"NOR40118573","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 § 108. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 78 Abs. 1 bis 3 die Bundesregierung;
