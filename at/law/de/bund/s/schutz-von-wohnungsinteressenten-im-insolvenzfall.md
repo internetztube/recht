@@ -13,9 +13,9 @@ language_status: "official"
 # Schutz von Wohnungsinteressenten im Insolvenzfall
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12032674","since":"1983-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40120192","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 1. Ist jemandem von einem Bauträger, der zugleich Eigentümer der Liegenschaft ist, die Einräumung von Mietrechten (Nutzungsrechten) an einer zu errichtenden Wohnung oder sonstigen selbständigen Räumlichkeit (Mietgegenstand) schriftlich zugesichert worden (Wohnungsinteressent), hat er dem Bauträger hiefür Beträge für die Grund-, Bau- oder sonstigen Kosten geleistet und ist vor der Übergabe des Mietgegenstandes über das Vermögen des Bauträgers der Konkurs oder das Ausgleichsverfahren eröffnet worden, so hat der Wohnungsinteressent zur Sicherstellung seiner Rückzahlungsforderung ein Pfandrecht an der Liegenschaft. Bücherliche Pfandrechte, die vor Eröffnung des Konkurses oder des Ausgleichsverfahrens begründet worden sind, werden hiedurch nicht berührt; § 12 KO und § 12 AO sind jedoch anzuwenden.
+§ 1. Ist jemandem von einem Bauträger, der zugleich Eigentümer der Liegenschaft ist, die Einräumung von Mietrechten (Nutzungsrechten) an einer zu errichtenden Wohnung oder sonstigen selbständigen Räumlichkeit (Mietgegenstand) schriftlich zugesichert worden (Wohnungsinteressent), hat er dem Bauträger hiefür Beträge für die Grund-, Bau- oder sonstigen Kosten geleistet und ist vor der Übergabe des Mietgegenstandes über das Vermögen des Bauträgers der Konkurs oder das Ausgleichsverfahren eröffnet worden, so hat der Wohnungsinteressent zur Sicherstellung seiner Rückzahlungsforderung ein Pfandrecht an der Liegenschaft. Bücherliche Pfandrechte, die vor Eröffnung des Konkurses oder des Ausgleichsverfahrens begründet worden sind, werden hiedurch nicht berührt; § 12 IO und § 12 AO (Anm.: aufgehoben durch BGBl. I Nr. 29/2010) sind jedoch anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12032675","since":"1983-01-01"} -->
