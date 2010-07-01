@@ -20,41 +20,41 @@ language_status: "official"
 (2) Beschränkungen von Persönlichkeitsrechten sind nur zulässig, soweit sie im Verfassungsrecht, in diesem Bundesgesetz oder in anderen gesetzlichen Vorschriften ausdrücklich vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12035180","since":"1991-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40116625","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Geltungsbereich**
-§ 2. Die Bestimmungen dieses Bundesgesetzes gelten für Krankenanstalten und Abteilungen für Psychiatrie (im folgenden Anstalt), in denen Personen in einem geschlossenen Bereich angehalten oder sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden (im folgenden Unterbringung).
+§ 2. Die Bestimmungen dieses Bundesgesetzes gelten für Krankenanstalten und Abteilungen für Psychiatrie (im Folgenden psychiatrische Abteilung), in denen Personen in einem geschlossenen Bereich angehalten oder sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden (im folgenden Unterbringung).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12035181","since":"1991-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40116626","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Voraussetzungen der Unterbringung**
-§ 3. In einer Anstalt darf nur untergebracht werden, wer
+§ 3. In einer psychiatrischen Abteilung darf nur untergebracht werden, wer
 - 1. an einer psychischen Krankheit leidet und im Zusammenhang damit sein Leben oder seine Gesundheit oder das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet und
-- 2. nicht in anderer Weise, insbesondere außerhalb einer Anstalt, ausreichend ärztlich behandelt oder betreut werden kann.
+- 2. nicht in anderer Weise, insbesondere außerhalb einer psychiatrischen Abteilung, ausreichend ärztlich behandelt oder betreut werden kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12035182","since":"1991-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40116627","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Unterbringung auf Verlangen**
 § 4. (1) Eine Person, bei der die Voraussetzungen der Unterbringung vorliegen, darf auf eigenes Verlangen untergebracht werden, wenn sie den Grund und die Bedeutung der Unterbringung einzusehen und ihren Willen nach dieser Einsicht zu bestimmen vermag.
-(2) Das Verlangen muß vor der Aufnahme eigenhändig schriftlich gestellt werden. Dies hat in Gegenwart des mit der Führung der Abteilung betrauten Arztes oder seines Vertreters (im folgenden Abteilungsleiter) sowie eines weiteren Facharztes für Psychiatrie und Neurologie oder für Neurologie und Psychiatrie (im folgenden Facharzt) zu geschehen.
+(2) Das Verlangen muß vor der Aufnahme eigenhändig schriftlich gestellt werden. Dies hat in Gegenwart des mit der Führung der Abteilung betrauten Arztes oder seines Vertreters (im Folgenden Abteilungsleiter) zu geschehen.
 (3) Das Verlangen kann jederzeit, auch schlüssig, widerrufen werden. Auf dieses Recht hat der Abteilungsleiter den Aufnahmewerber vor der Aufnahme hinzuweisen. Ein Verzicht auf das Recht des Widerrufs ist unwirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12035183","since":"1991-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40116628","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 5. (1) Eine Person, der ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Unterbringung in einer Anstalt umfaßt, darf auf eigenes Verlangen nur untergebracht werden, wenn auch der Sachwalter zustimmt.
+§ 5. (1) Eine Person, der ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Unterbringung in einer psychiatrischen Abteilung umfaßt, darf auf eigenes Verlangen nur untergebracht werden, wenn auch der Sachwalter zustimmt.
 (2) Ein Minderjähriger darf nur untergebracht werden, wenn die Erziehungsberechtigten und, wenn er mündig ist, auch er selbst die Unterbringung verlangen. Weiters ist die Zustimmung des gesetzlichen Vertreters erforderlich.
 (3) Die Zustimmung des gesetzlichen Vertreters gemäß Abs. 1 und 2 ist eigenhändig schriftlich zu erklären.
 (4) Für den Widerruf genügt die Erklärung auch nur einer Person, die nach den Abs. 1 und 2 die Unterbringung verlangen kann oder ihr zuzustimmen hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12035184","since":"1991-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40116629","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 6. (1) Der Abteilungsleiter und ein weiterer Facharzt haben den Aufnahmewerber zu untersuchen. Dieser darf nur aufgenommen werden, wenn nach übereinstimmenden, unabhängig voneinander erstellten ärztlichen Zeugnissen die Voraussetzungen der Unterbringung sowie die Einsichts- und Urteilsfähigkeit (§ 4 Abs. 1) vorliegen.
-(2) Das Ergebnis der Untersuchung ist in der Krankengeschichte zu beurkunden; die ärztlichen Zeugnisse sind dieser als Bestandteil anzuschließen.
-(3) Der Abteilungsleiter hat den Aufnahmewerber auf die Einrichtung des Patientenanwalts und auf die Möglichkeit der Vertretung durch diesen (§ 14 Abs. 3) hinzuweisen.
+§ 6. (1) Der Abteilungsleiter hat den Aufnahmewerber zu untersuchen. Dieser darf nur aufgenommen werden, wenn nach dem ärztlichen Zeugnis des Abteilungsleiters die Voraussetzungen der Unterbringung sowie die Einsichts- und Urteilsfähigkeit (§ 4 Abs. 1) vorliegen.
+(2) Das Ergebnis der Untersuchung ist in der Krankengeschichte zu dokumentieren; das ärztliche Zeugnis ist dieser als Bestandteil anzuschließen.
+(3) Der Abteilungsleiter hat den aufgenommenen Kranken auf die Einrichtung des Patientenanwalts sowie auf die Möglichkeiten einer Vertretung (§ 14 Abs. 3) und Auskunftserteilung (§ 15 Abs. 2) durch diesen hinzuweisen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12035185","since":"1991-01-01"} -->
@@ -62,71 +62,75 @@ language_status: "official"
 § 7. Die Unterbringung auf Verlangen darf nur sechs Wochen, auf erneutes Verlangen aber insgesamt längstens zehn Wochen dauern; für das erneute Verlangen gelten die §§ 3 bis 6 sinngemäß. Eine Verlängerung der Unterbringung über diese Fristen hinaus ist nicht zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12035186","since":"1991-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40116630","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Unterbringung ohne Verlangen**
-§ 8. Eine Person darf gegen oder ohne ihren Willen nur dann in eine Anstalt gebracht werden, wenn ein im öffentlichen Sanitätsdienst stehender Arzt oder ein Polizeiarzt sie untersucht und bescheinigt, daß die Voraussetzungen der Unterbringung vorliegen. In der Bescheinigung sind im einzelnen die Gründe anzuführen, aus denen der Arzt die Voraussetzungen der Unterbringung für gegeben erachtet.
+§ 8. Eine Person darf gegen oder ohne ihren Willen nur dann in eine psychiatrische Abteilung gebracht werden, wenn ein im öffentlichen Sanitätsdienst stehender Arzt oder ein Polizeiarzt sie untersucht und bescheinigt, daß die Voraussetzungen der Unterbringung vorliegen. In der Bescheinigung sind im einzelnen die Gründe anzuführen, aus denen der Arzt die Voraussetzungen der Unterbringung für gegeben erachtet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12035187","since":"1991-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40116631","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 9. (1) Die Organe des öffentlichen Sicherheitsdienstes sind berechtigt und verpflichtet, eine Person, bei der sie aus besonderen Gründen die Voraussetzungen der Unterbringung für gegeben erachten, zur Untersuchung zum Arzt (§ 8) zu bringen oder diesen beizuziehen. Bescheinigt der Arzt das Vorliegen der Voraussetzungen der Unterbringung, so haben die Organe des öffentlichen Sicherheitsdienstes die betroffene Person in eine Anstalt zu bringen oder dies zu veranlassen. Wird eine solche Bescheinigung nicht ausgestellt, so darf die betroffene Person nicht länger angehalten werden.
-(2) Bei Gefahr im Verzug können die Organe des öffentlichen Sicherheitsdienstes die betroffene Person auch ohne Untersuchung und Bescheinigung in eine Anstalt bringen.
-(3) Der Arzt und die Organe des öffentlichen Sicherheitsdienstes haben unter möglichster Schonung der betroffenen Person vorzugehen und die notwendigen Vorkehrungen zur Abwehr von Gefahren zu treffen. Sie haben, soweit das möglich ist, mit psychiatrischen Einrichtungen außerhalb einer Anstalt zusammenzuarbeiten und erforderlichenfalls den örtlichen Rettungsdienst beizuziehen.
+§ 9. (1) Die Organe des öffentlichen Sicherheitsdienstes sind berechtigt und verpflichtet, eine Person, bei der sie aus besonderen Gründen die Voraussetzungen der Unterbringung für gegeben erachten, zur Untersuchung zum Arzt (§ 8) zu bringen oder diesen beizuziehen. Bescheinigt der Arzt das Vorliegen der Voraussetzungen der Unterbringung, so haben die Organe des öffentlichen Sicherheitsdienstes die betroffene Person in eine psychiatrische Abteilung zu bringen oder dies zu veranlassen. Wird eine solche Bescheinigung nicht ausgestellt, so darf die betroffene Person nicht länger angehalten werden.
+(2) Bei Gefahr im Verzug können die Organe des öffentlichen Sicherheitsdienstes die betroffene Person auch ohne Untersuchung und Bescheinigung in eine psychiatrische Abteilung bringen.
+(3) Der Arzt und die Organe des öffentlichen Sicherheitsdienstes haben unter möglichster Schonung der betroffenen Person vorzugehen und die notwendigen Vorkehrungen zur Abwehr von Gefahren zu treffen. Sie haben, soweit das möglich ist, mit psychiatrischen Einrichtungen außerhalb einer psychiatrischen Abteilung zusammenzuarbeiten und erforderlichenfalls den örtlichen Rettungsdienst beizuziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12035188","since":"1991-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40116632","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 10. (1) Der Abteilungsleiter und ein weiterer Facharzt haben die betroffene Person unverzüglich zu untersuchen. Sie darf nur aufgenommen werden, wenn nach übereinstimmenden, unabhängig voneinander erstellten ärztlichen Zeugnissen die Voraussetzungen der Unterbringung vorliegen.
-(2) Das Ergebnis der Untersuchung ist in der Krankengeschichte zu beurkunden; die ärztlichen Zeugnisse sind dieser als Bestandteil anzuschließen.
-(3) Der Abteilungsleiter hat den aufgenommenen Kranken ehestens über die Gründe der Unterbringung zu unterrichten. Er hat ferner unverzüglich den Patientenanwalt (§ 13) und, wenn der Kranke nicht widerspricht, einen Angehörigen sowie auf Verlangen des Kranken auch dessen Rechtsbeistand von der Unterbringung zu verständigen.
+§ 10. (1) Der Abteilungsleiter hat die betroffene Person unverzüglich zu untersuchen. Sie darf nur aufgenommen werden, wenn nach seinem ärztlichen Zeugnis die Voraussetzungen der Unterbringung vorliegen.
+(2) Der Abteilungsleiter hat den aufgenommenen Kranken ehestens über die Gründe der Unterbringung zu unterrichten. Er hat ferner unverzüglich einen Patientenanwalt und, wenn der Kranke nicht widerspricht, einen Angehörigen sowie auf Verlangen des Kranken auch dessen Rechtsbeistand von der Unterbringung zu verständigen. Der Verständigung des Patientenanwalts ist eine maschinschriftliche Ausfertigung des ärztlichen Zeugnisses nach Abs. 1 anzuschließen.
+(3) Verlangt dies die aufgenommene Person, ihr Vertreter oder der Abteilungsleiter, so hat ein weiterer Facharzt die aufgenommene Person spätestens am Vormittag des auf das Verlangen folgenden Werktags zu untersuchen und ein zweites ärztliches Zeugnis über das Vorliegen der Voraussetzungen der Unterbringung zu erstellen, es sei denn, dass die Anhörung (§ 19) bereits stattgefunden hat oder die Unterbringung bereits aufgehoben worden ist (§ 32); auf dieses Recht hat der Abteilungsleiter die aufgenommene Person hinzuweisen. Liegen die Voraussetzungen der Unterbringung nach dem zweiten ärztlichen Zeugnis nicht (mehr) vor, so ist die Unterbringung sogleich aufzuheben. Eine maschinschriftliche Ausfertigung des zweiten ärztlichen Zeugnisses ist dem Patientenanwalt unverzüglich zu übermitteln.
+(4) Als Facharzt im Sinn des Abs. 3 gilt ein Facharzt für Psychiatrie, für Psychiatrie und Neurologie, für Neurologie und Psychiatrie, für Psychiatrie und Psychotherapeutische Medizin, oder, wenn der Patient minderjährig ist, alternativ auch ein Facharzt für Kinder- und Jugendpsychiatrie oder ein Facharzt für Kinder- und Jugendheilkunde mit einer ergänzenden speziellen Ausbildung in Kinder- und Jugendpsychiatrie oder ein Facharzt für Neurologie mit einer ergänzenden speziellen Ausbildung in Kinder- und Jugendpsychiatrie (im Folgenden Facharzt). Der Samstag gilt nicht als Werktag im Sinn des Abs. 3.
+(5) Das Ergebnis der Untersuchungen ist in der Krankengeschichte zu dokumentieren; die ärztlichen Zeugnisse sind dieser als Bestandteil anzuschließen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12035189","since":"1991-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40116633","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 § 11. Der § 10 ist sinngemäß anzuwenden, wenn
-- 1. bei einem sonst in die Anstalt aufgenommenen, in seiner Bewegungsfreiheit nicht beschränkten Kranken Grund für die Annahme besteht, daß die Voraussetzungen der Unterbringung vorliegen, oder
+- 1. bei einem sonst in die psychiatrische Abteilung aufgenommenen, in seiner Bewegungsfreiheit nicht beschränkten Kranken Grund für die Annahme besteht, daß die Voraussetzungen der Unterbringung vorliegen, oder
 - 2. ein auf Verlangen Untergebrachter das Verlangen widerruft oder nach Ablauf von sechs Wochen nicht erneut erklärt oder die zulässige Gesamtdauer der Unterbringung auf Verlangen abgelaufen ist und jeweils Grund für die Annahme besteht, daß die Voraussetzungen der Unterbringung weiterhin vorliegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12035190","since":"1991-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40116634","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Zuständigkeit des Gerichtes und Verfahren**
-§ 12. (1) Zur Besorgung der nach diesem Bundesgesetz dem Gericht übertragenen Aufgaben ist das Bezirksgericht zuständig, in dessen Sprengel die Anstalt liegt. Dies gilt auch bei Kranken, hinsichtlich deren ein Pflegschaftsverfahren bei einem anderen Gericht anhängig ist.
+§ 12. (1) Zur Besorgung der nach diesem Bundesgesetz dem Gericht übertragenen Aufgaben ist das Bezirksgericht zuständig, in dessen Sprengel die psychiatrische Abteilung liegt. Dies gilt auch bei Kranken, hinsichtlich deren ein Pflegschaftsverfahren bei einem anderen Gericht anhängig ist.
 (2) Das Gericht entscheidet im Verfahren außer Streitsachen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12035191","since":"1991-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40116635","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Vertretung des Kranken**
-§ 13. (1) Der Vorsteher des Bezirksgerichts hat für die Kranken einer Anstalt aus dem Kreis der von einem geeigneten Verein namhaft gemachten Personen im voraus einen, erforderlichenfalls auch mehrere Patientenanwälte zu bestellen. Werden mehrere Patientenanwälte bestellt, so ist auch deren Zuordnung zu den Kranken allgemein zu regeln.
-(2) Der Vorsteher hat die Bestellung dem Patientenanwalt, dem Verein, der diesen namhaft gemacht hat, dem ärztlichen Leiter der Anstalt und dem Amt der Landesregierung zur Kenntnis zu bringen sowie durch Anschlag an der Gerichtstafel kundzumachen.
+§ 13. (1) Der Kranke wird nach Maßgabe der folgenden Bestimmungen von dem für die Namhaftmachung von Patientenanwälten nach der Lage der psychiatrischen Abteilung örtlich zuständigen Verein im Sinn des § 1 VSPBG (im Folgenden Verein) vertreten. Dieser hat dem ärztlichen Leiter der Krankenanstalt und dem Vorsteher des zuständigen Bezirksgerichts schriftlich in ausreichender Zahl Patientenanwälte namhaft zu machen, die zuvor von ihm ausgebildet und für die besonderen Verhältnisse in Unterbringungssachen geschult wurden. Ihnen kommt die Ausübung der Vertretungsbefugnisse des Vereins zu.
+(2) Der Vorsteher des Bezirksgerichts hat den Namen und die Büroadresse jedes Patientenanwalts in der Ediktsdatei kundzumachen. Wenn der Verein die Namhaftmachung eines Patientenanwalts widerruft, hat der Vorsteher des Bezirksgerichts die Kundmachung zu berichtigen.
+(3) Patientenanwalt im Sinn dieses Bundesgesetzes ist jede von einem Verein dem ärztlichen Leiter der Krankenanstalt und dem Vorsteher des Bezirksgerichts als Patientenanwalt schriftlich namhaft gemachte sowie jede nach § 43 bestellte Person.
+(4) Zustellungen, Mitteilungen und Verständigungen an den Verein sind an die jeweils als Büroadresse bekanntgegebene Abgabestelle zu bewirken.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12035192","since":"1991-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40116636","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 14. (1) Der Patientenanwalt wird mit der Aufnahme eines ohne Verlangen untergebrachten Kranken kraft Gesetzes dessen Vertreter für das in diesem Bundesgesetz vorgesehene gerichtliche Verfahren und zur Wahrnehmung der insbesondere in den §§ 33 bis 39 verankerten Rechte. Dadurch werden die Geschäftsfähigkeit des Kranken und die Vertretungsbefugnis eines sonstigen Vertreters nicht beschränkt.
+§ 14. (1) Der Verein wird mit der Aufnahme eines ohne Verlangen untergebrachten Kranken kraft Gesetzes dessen Vertreter für das in diesem Bundesgesetz vorgesehene gerichtliche Verfahren und zur Wahrnehmung der insbesondere in den §§ 33 bis 39 verankerten Rechte. Dadurch werden die Geschäftsfähigkeit des Kranken und die Vertretungsbefugnis eines sonstigen Vertreters nicht beschränkt.
 (2) Der Abteilungsleiter hat dafür zu sorgen, daß der Kranke Auskunft darüber erhält, wer sein Patientenanwalt ist, und daß er sich mit diesem besprechen kann. Die Auskunft ist auf Verlangen des Kranken auch dessen Angehörigen zu erteilen.
-(3) Auch einem auf Verlangen untergebrachten Kranken ist auf sein Ersuchen die Möglichkeit zu geben, sich mit dem Patientenanwalt zu besprechen. Hegt der Patientenanwalt Zweifel an der Wirksamkeit des Verlangens nach Unterbringung, so hat er dies dem Abteilungsleiter mitzuteilen. Mit Zustimmung des Kranken vertritt er diesen bei der Wahrnehmung der in den §§ 33 bis 39 verankerten Rechte; Abs. 1 zweiter Satz gilt sinngemäß.
+(3) Auch einem auf Verlangen untergebrachten Kranken ist auf sein Ersuchen die Möglichkeit zu geben, sich mit dem Patientenanwalt zu besprechen. Hegt der Patientenanwalt Zweifel an der Wirksamkeit des Verlangens nach Unterbringung, so hat er dies dem Abteilungsleiter mitzuteilen. Mit Zustimmung des Kranken vertritt er diesen namens seines Vereins bei der Wahrnehmung der in den §§ 33 bis 39 verankerten Rechte; Abs. 1 zweiter Satz gilt sinngemäß.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12035193","since":"1991-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40116637","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 § 15. (1) Der Patientenanwalt hat den Kranken über beabsichtigte Vertretungshandlungen und sonstige wichtige Angelegenheiten oder Maßnahmen zu unterrichten und den Wünschen des Kranken zu entsprechen, soweit dies dessen Wohl nicht offenbar abträglich und dem Patientenanwalt zumutbar ist.
-(2) Der Patientenanwalt ist - außer dem Gericht - jedermann gegenüber zur Verschwiegenheit über die in Ausübung seiner Tätigkeit gemachten Wahrnehmungen verpflichtet, soweit die Geheimhaltung im Interesse des Kranken erforderlich ist und nicht diesen selbst eine Auskunftspflicht trifft. Die Verletzung der Verschwiegenheitspflicht ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 StGB).
+(2) Ein Patientenanwalt hat in die psychiatrische Abteilung aufgenommenen Patienten sowie deren Vertretern und Angehörigen auf ihr jeweiliges Ersuchen die nötigen allgemeinen Auskünfte über die Unterbringung oder den Aufenthalt in einer psychiatrischen Abteilung zu erteilen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035194","since":"1991-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40116638","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 § 16. (1) Der Kranke kann auch selbst einen Vertreter wählen; dieser hat das Gericht von der Bevollmächtigung zu verständigen.
-(2) Ist der vom Kranken selbst gewählte Vertreter ein Rechtsanwalt oder Notar, so erlischt die Vertretungsbefugnis des Patientenanwalts dem Gericht gegenüber mit dessen Verständigung von der Bevollmächtigung; im übrigen bleibt die Vertretungsbefugnis des Patientenanwalts aufrecht, soweit der Kranke nichts anderes bestimmt. Die Vertretungsbefugnis des Patientenanwalts lebt im vollen Umfang wieder auf, wenn der Rechtsanwalt oder Notar dem Gericht die Beendigung des Vollmachtsverhältnisses mitteilt.
-(3) Von der Begründung oder der Beendigung des Vollmachtsverhältnisses eines Kranken hat das Gericht den Patientenanwalt und den Abteilungsleiter zu verständigen.
+(2) Ist der vom Kranken selbst gewählte Vertreter ein Rechtsanwalt oder Notar, so erlischt die Vertretungsbefugnis des Vereins dem Gericht gegenüber mit dessen Verständigung von der Bevollmächtigung; im Übrigen bleibt die Vertretungsbefugnis des Vereins aufrecht, soweit der Kranke nichts Anderes bestimmt. Die Vertretungsbefugnis des Vereins lebt im vollen Umfang wieder auf, wenn der Rechtsanwalt oder Notar dem Gericht die Beendigung des Vollmachtsverhältnisses mitteilt.
+(3) Von der Begründung oder der Beendigung des Vollmachtsverhältnisses eines Kranken hat das Gericht den Verein und den Abteilungsleiter zu verständigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12035195","since":"1991-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40116639","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Verständigung des Gerichtes**
-§ 17. Wird eine Person ohne Verlangen in eine Anstalt aufgenommen (§§ 10 und 11), so hat der Abteilungsleiter hievon unverzüglich das Gericht zu verständigen. Der Verständigung sind Ausfertigungen der ärztlichen Zeugnisse (§ 10 Abs. 1) anzuschließen.
+§ 17. Wird eine Person ohne Verlangen in eine psychiatrische Abteilung aufgenommen (§§ 10 und 11), so hat der Abteilungsleiter hievon unverzüglich das Gericht zu verständigen. Der Verständigung ist eine maschinschriftliche Ausfertigung des ärztlichen Zeugnisses (§ 10 Abs. 1) anzuschließen. Ein gemäß § 10 Abs. 3 erstelltes zweites ärztliches Zeugnis ist dem Gericht unverzüglich in maschinschriftlicher Ausfertigung zu übermitteln.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12035196","since":"1991-01-01"} -->
@@ -135,24 +139,24 @@ language_status: "official"
 § 18. Über die Zulässigkeit der Unterbringung des Kranken in den Fällen der §§ 10 und 11 hat das Gericht nach Prüfung der Voraussetzungen der Unterbringung zu entscheiden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12035197","since":"1991-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40116640","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Anhörung des Kranken**
-§ 19. (1) Das Gericht hat sich binnen vier Tagen ab Kenntnis von der Unterbringung einen persönlichen Eindruck vom Kranken in der Anstalt zu verschaffen. Es hat ihn über Grund und Zweck des Verfahrens zu unterrichten und hiezu zu hören. Sofern dies im Rahmen der Behandlung vertretbar ist, hat der Abteilungsleiter dafür zu sorgen, daß der Kranke nicht unter einer die Anhörung beeinträchtigenden ärztlichen Behandlung steht.
+§ 19. (1) Das Gericht hat sich binnen vier Tagen ab Kenntnis von der Unterbringung einen persönlichen Eindruck vom Kranken in der psychiatrischen Abteilung zu verschaffen. Es hat ihn über Grund und Zweck des Verfahrens zu unterrichten und hiezu zu hören. Sofern dies im Rahmen der Behandlung vertretbar ist, hat der Abteilungsleiter dafür zu sorgen, daß der Kranke nicht unter einer die Anhörung beeinträchtigenden ärztlichen Behandlung steht.
 (2) Das Gericht hat Einsicht in die Krankengeschichte zu nehmen sowie den Abteilungsleiter, den Patientenanwalt und einen sonstigen in der Anstalt anwesenden Vertreter des Kranken zu hören.
-(3) Das Gericht kann der Anhörung des Kranken einen nicht der Anstalt angehörenden Facharzt als Sachverständigen beiziehen.
+(3) Das Gericht kann der Anhörung des Kranken einen nicht der Krankenanstalt angehörenden Facharzt als Sachverständigen beiziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12035198","since":"1991-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40116641","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 § 20. (1) Gelangt das Gericht bei der Anhörung zum Ergebnis, daß die Voraussetzungen der Unterbringung vorliegen, so hat es diese vorläufig bis zur Entscheidung nach § 26 Abs. 1 für zulässig zu erklären und eine mündliche Verhandlung anzuberaumen, die spätestens innerhalb von 14 Tagen nach der Anhörung stattzufinden hat.
-(2) Gelangt das Gericht hingegen zum Ergebnis, daß die Voraussetzungen der Unterbringung nicht vorliegen, so hat es diese für unzulässig zu erklären. In diesem Fall ist die Unterbringung sogleich aufzuheben, es sei denn, der Abteilungsleiter erklärt, daß er gegen den Beschluß Rekurs erhebt, und das Gericht diesem Rekurs sogleich aufschiebende Wirkung zuerkennt. Der Rekurs ist innerhalb von drei Tagen auszuführen.
+(2) Gelangt das Gericht hingegen zum Ergebnis, dass die Voraussetzungen der Unterbringung nicht vorliegen, so hat es diese für unzulässig zu erklären. In diesem Fall ist die Unterbringung sogleich aufzuheben, es sei denn, der Abteilungsleiter erklärt, dass er gegen den Beschluss Rekurs erhebt, und das Gericht erkennt diesem Rekurs sogleich aufschiebende Wirkung zu. Die Verweigerung der aufschiebenden Wirkung lässt das Rekursrecht unberührt. Der Rekurs ist jedenfalls innerhalb von drei Tagen auszuführen.
 (3) Abgesehen von dem in Abs. 2 vorgesehenen Rekurs ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12035199","since":"1991-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40116642","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 21. Erfordert es das Wohl des Kranken, ihm zur Besorgung sonstiger dringender Angelegenheiten einen einstweiligen Sachwalter (§ 238 Abs. 2 AußStrG) zu bestellen, so hat ihn das Gericht auch über Grund und Zweck dieses Verfahrens zu unterrichten und hiezu zu hören (§ 237 Abs. 1 AußStrG). Die hierüber aufgenommene Niederschrift ist dem zur Bestellung eines Sachwalters zuständigen Gericht zu übersenden; dieses kann in seinem Verfahren von der Anhörung nach § 237 Abs. 1 AußStrG Abstand nehmen.
+§ 21. Erfordert es das Wohl des Kranken, ihm zur Besorgung sonstiger dringender Angelegenheiten einen einstweiligen Sachwalter (§ 120 AußStrG) zu bestellen, so hat ihn das Gericht auch über Grund und Zweck dieses Verfahrens zu unterrichten sowie hiezu zu hören (§ 118 AußStrG). Die hierüber aufgenommene Niederschrift ist dem zur Bestellung eines Sachwalters zuständigen Gericht zu übersenden; dieses kann in seinem Verfahren von der Anhörung nach § 118 AußStrG Abstand nehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12035200","since":"1991-01-01"} -->
@@ -174,47 +178,53 @@ language_status: "official"
 § 24. Der Abteilungsleiter hat vor Beginn der mündlichen Verhandlung dem Gericht die Krankengeschichte vorzulegen und dafür zu sorgen, daß der Kranke an der mündlichen Verhandlung teilnehmen kann. Dabei ist auch darauf zu achten, daß ein Kranker andere Verhandlungen tunlichst nicht wahrnehmen kann.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12035203","since":"1991-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40116643","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 25. (1) Für die mündliche Verhandlung gelten die §§ 239 und 242 AußStrG.
+§ 25. (1) Für die mündliche Verhandlung gilt § 19 AußStrG. Das Gericht kann die Öffentlichkeit auch ausschließen, wenn es das Interesse des Kranken erfordert. Auf Verlangen des Kranken oder seines Vertreters ist die Öffentlichkeit jedenfalls auszuschließen.
 (2) Das Gericht hat auch erschienene Auskunftspersonen zu vernehmen. Dem Kranken, seinem Vertreter sowie dem Abteilungsleiter ist Gelegenheit zu geben, zu den für die Entscheidung wesentlichen Umständen Stellung zu nehmen sowie Fragen an die Auskunftspersonen und an den Sachverständigen zu stellen.
 (3) Der § 21 gilt entsprechend.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12035204","since":"1991-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40116644","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Beschluß**
 § 26. (1) Am Schluß der mündlichen Verhandlung hat das Gericht über die Zulässigkeit der Unterbringung zu entscheiden. Der Beschluß ist in der mündlichen Verhandlung in Gegenwart des Kranken zu verkünden, zu begründen und diesem zu erläutern.
 (2) Erklärt das Gericht die Unterbringung für zulässig, so hat es hiefür zugleich eine Frist festzusetzen; diese darf drei Monate ab Beginn der Unterbringung nicht übersteigen.
-(3) Erklärt das Gericht die Unterbringung für unzulässig, so ist diese sogleich aufzuheben, es sei denn, der Abteilungsleiter erklärt in der mündlichen Verhandlung, daß er gegen den Beschluß Rekurs erhebt, und das Gericht diesem Rekurs sogleich aufschiebende Wirkung zuerkennt.
+(3) Erklärt das Gericht die Unterbringung für unzulässig, so ist diese sogleich aufzuheben, es sei denn, der Abteilungsleiter erklärt, dass er gegen den Beschluss Rekurs erhebt und das Gericht erkennt diesem Rekurs sogleich aufschiebende Wirkung zu. Die Verweigerung der aufschiebenden Wirkung lässt das Rekursrecht unberührt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12035205","since":"1991-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40116645","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Zustellung**
-§ 27. Das Gericht hat innerhalb von acht Tagen den Beschluß auszufertigen. Der Beschluß ist dem Kranken, dessen Vertreter sowie dem Abteilungsleiter mit Zustellnachweis zuzustellen.
+§ 27. Das Gericht hat, wenn die Unterbringung noch andauert, den Beschluss innerhalb von sieben Tagen schriftlich auszufertigen. Der Beschluß ist dem Kranken, dessen Vertreter sowie dem Abteilungsleiter mit Zustellnachweis zuzustellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12035206","since":"1991-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40116646","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Rechtsmittel**
 § 28. (1) Gegen den Beschluß, mit dem die Unterbringung für zulässig erklärt wird, können der Kranke und sein Vertreter innerhalb von 14 Tagen ab Zustellung Rekurs erheben. Weiters sind die Verwandten in auf- und absteigender Linie, der Ehegatte und der Lebensgefährte des Kranken rekursberechtigt; ihnen steht die Rekursfrist so lange offen, als sie noch für den Kranken oder seinen Vertreter läuft.
-(2) Gegen den Beschluß, mit dem die Unterbringung für unzulässig erklärt wird, kann der Abteilungsleiter unter der Voraussetzung des § 26 Abs. 3 innerhalb von acht Tagen Rekurs erheben. Das Gericht erster Instanz hat unmittelbar nach Einlangen des Rekurses des Abteilungsleiters zu entscheiden, ob dem Rekurs weiter aufschiebende Wirkung zukommt. Gegen diese Entscheidung ist ein abgesondertes Rechtsmittel nicht zulässig.
-(3) Gegen den Beschluß ist das Rechtsmittel der Vorstellung unzulässig.
+(2) Gegen den Beschluss, mit dem die Unterbringung für unzulässig erklärt wird, kann der Abteilungsleiter innerhalb von sieben Tagen Rekurs erheben. Im Falle einer nach § 26 Abs. 3 zuerkannten aufschiebenden Wirkung hat das Gericht erster Instanz unmittelbar nach Einlangen des Rekurses des Abteilungsleiters zu prüfen, ob dem Rekurs weiter aufschiebende Wirkung zukommt. Gegen diese Entscheidung ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Das Recht zur Rekursbeantwortung kommt nur dem Kranken und seinem Vertreter gegen Rechtsmittel des Leiters der Einrichtung zu. Die Rekursbeantwortung ist innerhalb von sieben Tagen ab Zustellung des Rechtsmittels einzubringen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12035207","since":"1991-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40116647","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 § 29. (1) Das Gericht zweiter Instanz hat, sofern der Kranke noch untergebracht ist, innerhalb von vierzehn Tagen ab Einlangen der Akten zu entscheiden.
 (2) Das Gericht hat das Verfahren selbst zu ergänzen oder neu durchzuführen, soweit es dies für erforderlich hält. Einen persönlichen Eindruck vom Kranken darf es sich auch durch ein Mitglied des Senates verschaffen.
-(3) Erklärt das Gericht die Unterbringung für unzulässig, so ist diese sogleich aufzuheben.
+(3) Beschließt das Gericht zweiter Instanz, die Unterbringung für unzulässig zu erklären, so hat es, sofern die Unterbringung noch aufrecht ist, unverzüglich den Abteilungsleiter und den Patientenanwalt zu verständigen. Die Unterbringung ist in diesem Fall sogleich aufzuheben.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40116661","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+
+§ 29a. Im Revisionsrekursverfahren gelten die §§ 28 Abs. 3 und 29 Abs. 3 sinngemäß.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12035208","since":"1991-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40116648","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Weitere Unterbringung**
 § 30. (1) Wird die Unterbringung nicht spätestens mit Ablauf der festgesetzten Frist aufgehoben, so hat das Gericht erneut, erforderlichenfalls auch mehrmals, über die Zulässigkeit der Unterbringung zu entscheiden. Die Frist, für die eine weitere Unterbringung für zulässig erklärt wird, darf jeweils sechs Monate nicht übersteigen.
 (2) Über ein Jahr hinaus darf eine weitere Unterbringung nur für zulässig erklärt werden, wenn dies auf Grund der übereinstimmenden Gutachten zweier Sachverständiger (§ 19 Abs. 3), die tunlichst im bisherigen Verfahren noch nicht herangezogen worden sind, aus besonderen medizinischen Gründen erforderlich ist. In diesem Fall darf die Unterbringung jeweils für längstens ein Jahr für zulässig erklärt werden.
+(2a) Wurde die weitere Unterbringung bereits einmal gemäß Abs. 2 über ein Jahr hinaus für zulässig erklärt, so reicht für eine weitere Verlängerung der Unterbringung ein Gutachten eines Sachverständigen im Sinn des Abs. 2 aus. Das Recht des Kranken und seines Vertreters, nach § 22 Abs. 1 die Bestellung eines zweiten Sachverständigen zu verlangen, bleibt unberührt.
 (3) Der Abteilungsleiter hat spätestens vier Tage vor dem Ablauf der vom Gericht festgesetzten Frist dem Gericht mitzuteilen, aus welchen Gründen er die weitere Unterbringung für erforderlich hält.
 (4) Die §§ 19 bis 29 sind sinngemäß anzuwenden.
 
@@ -226,55 +236,75 @@ language_status: "official"
 (2) Die §§ 22 bis 29 sind sinngemäß anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12035210","since":"1991-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40116649","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 32. Unbeschadet der Fälle, in denen das Gericht die Unterbringung des Kranken für nicht oder für nicht mehr zulässig erklärt, hat der Abteilungsleiter die Unterbringung jederzeit aufzuheben, wenn deren Voraussetzungen nicht mehr vorliegen. Er hat hievon unverzüglich das Gericht und den Vertreter des Kranken zu verständigen.
+§ 32. Unbeschadet der Fälle, in denen das Gericht die Unterbringung des Kranken für nicht oder für nicht mehr zulässig erklärt, hat der Abteilungsleiter die Unterbringung jederzeit aufzuheben, wenn deren Voraussetzungen nicht mehr vorliegen. Er hat hievon unverzüglich das Gericht und den Vertreter des Kranken zu verständigen. Der behandelnde Arzt hat das weitere Vorliegen der Unterbringungsvoraussetzungen in der Krankengeschichte zumindest wöchentlich, sollte aber die Unterbringung bereits über sechs Monate andauern, zumindest monatlich zu dokumentieren.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40116662","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+
+§ 32a. Bei der Prüfung, ob die Unterbringung fortzusetzen oder aufzuheben ist, ist abzuwägen, ob die Dauer und Intensität der Freiheitsbeschränkung im Verhältnis zur erforderlichen Gefahrenabwehr angemessen sind. Dabei ist zu berücksichtigen, ob durch eine zeitlich begrenzte Fortführung der Unterbringung, insbesondere durch einen zu erwartenden und nur im Rahmen der Unterbringung erreichbaren Behandlungsfortschritt, die Wahrscheinlichkeit wesentlich verringert werden kann, dass der Kranke in absehbarer Zeit nach der Aufhebung der Unterbringung neuerlich in seiner Freiheit beschränkt werden muss.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12035211","since":"1991-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40116650","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Beschränkungen der Bewegungsfreiheit**
 § 33. (1) Beschränkungen des Kranken in seiner Bewegungsfreiheit sind nach Art, Umfang und Dauer nur insoweit zulässig, als sie im Einzelfall zur Abwehr einer Gefahr im Sinn des § 3 Z 1 sowie zur ärztlichen Behandlung oder Betreuung unerläßlich sind und zu ihrem Zweck nicht außer Verhältnis stehen.
 (2) Im allgemeinen darf die Bewegungsfreiheit des Kranken nur auf mehrere Räume oder auf bestimmte räumliche Bereiche beschränkt werden.
-(3) Beschränkungen der Bewegungsfreiheit auf einen Raum oder innerhalb eines Raumes sind vom behandelnden Arzt jeweils besonders anzuordnen, in der Krankengeschichte unter Angabe des Grundes zu beurkunden und unverzüglich dem Vertreter des Kranken mitzuteilen. Auf Verlangen des Kranken oder seines Vertreters hat das Gericht über die Zulässigkeit einer solchen Beschränkung unverzüglich zu entscheiden.
+(3) Beschränkungen der Bewegungsfreiheit auf einen Raum oder innerhalb eines Raumes sind vom behandelnden Arzt jeweils besonders anzuordnen, in der Krankengeschichte unter Angabe des Grundes zu dokumentieren und unverzüglich dem Vertreter des Kranken mitzuteilen. Auf Verlangen des Kranken oder seines Vertreters hat das Gericht über die Zulässigkeit einer solchen Beschränkung unverzüglich zu entscheiden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12035212","since":"1991-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40116651","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Verkehr mit der Außenwelt**
 § 34. (1) Der Schriftverkehr des Kranken und dessen Verkehr mit seinem Vertreter dürfen nicht eingeschränkt werden.
-(2) Das Recht des Kranken, mit anderen Personen fernmündlich zu verkehren oder von ihnen Besuche zu empfangen, darf nur eingeschränkt werden, soweit dies zum Wohl des Kranken unerläßlich ist. Der behandelnde Arzt hat die Einschränkung besonders anzuordnen, in der Krankengeschichte unter Angabe des Grundes zu beurkunden sowie unverzüglich dem Kranken und dessen Vertreter mitzuteilen. Auf Verlangen des Kranken oder seines Vertreters hat das Gericht über die Zulässigkeit einer solchen Einschränkung unverzüglich zu entscheiden.
+(2) Das Recht des Kranken, mit anderen Personen fernmündlich zu verkehren und von ihnen Besuche zu empfangen, darf nur eingeschränkt werden, soweit dies zur Abwehr einer Gefahr im Sinn des § 3 Z 1 oder zum Schutz der Rechte anderer Personen in der psychiatrischen Abteilung unerlässlich ist und die Einschränkung zu ihrem Zweck nicht außer Verhältnis steht. Der behandelnde Arzt hat die Einschränkung besonders anzuordnen, in der Krankengeschichte unter Angabe des Grundes zu dokumentieren sowie unverzüglich dem Kranken und dessen Vertreter mitzuteilen. Auf Verlangen des Kranken oder seines Vertreters hat das Gericht über die Zulässigkeit einer solchen Einschränkung unverzüglich zu entscheiden.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40116663","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+
+**Beschränkung sonstiger Rechte**
+§ 34a. Beschränkungen sonstiger Rechte des Kranken während der Unterbringung, insbesondere Beschränkungen der Rechte auf Tragen von Privatkleidung, Gebrauch persönlicher Gegenstände und Ausgang ins Freie, sind, soweit nicht besondere Vorschriften bestehen, nur insoweit zulässig, als sie zur Abwehr einer Gefahr im Sinn des § 3 Z 1 oder zum Schutz der Rechte anderer Personen in der psychiatrischen Abteilung unerlässlich sind und zu ihrem Zweck nicht außer Verhältnis stehen. Auf Verlangen des Kranken oder seines Vertreters hat das Gericht unverzüglich über die Zulässigkeit einer solchen Beschränkung zu entscheiden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12035213","since":"1991-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40116652","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Ärztliche Behandlung**
 § 35. (1) Der Kranke darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden. Die Behandlung ist nur insoweit zulässig, als sie zu ihrem Zweck nicht außer Verhältnis steht.
-(2) Der Grund und die Bedeutung der Behandlung sind dem Kranken, soweit dies seinem Wohl nicht abträglich ist, sowie, wenn er minderjährig oder ihm ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfaßt, auch dem gesetzlichen Vertreter und Erziehungsberechtigten zu erläutern. Die Erläuterung ist auch dem Patientenanwalt auf dessen Verlangen zu geben.
+(2) Der Grund und die Bedeutung der Behandlung sind dem Kranken, soweit dies seinem Wohl nicht abträglich ist, sowie, wenn er minderjährig oder ihm ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfaßt, auch dem Sachwalter und Erziehungsberechtigten zu erläutern. Gleiches gilt für einen Vorsorgebevollmächtigten, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfasst (im Folgenden: Vorsorgebevollmächtigter). Die Erläuterung ist auch dem Patientenanwalt auf dessen Verlangen zu geben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12035214","since":"1991-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40116653","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 36. (1) Kann der Kranke den Grund und die Bedeutung einer Behandlung einsehen und seinen Willen nach dieser Einsicht bestimmen, so darf er nicht gegen seinen Willen behandelt werden; besondere Heilbehandlungen einschließlich operativer Eingriffe dürfen nur mit seiner schriftlichen Zustimmung durchgeführt werden.
-(2) Kann der Kranke den Grund und die Bedeutung einer Behandlung nicht einsehen oder seinen Willen nicht nach dieser Einsicht bestimmen, so darf er, wenn er minderjährig oder ihm ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfaßt, nicht gegen den Willen seines gesetzlichen Vertreters oder Erziehungsberechtigten behandelt werden; besondere Heilbehandlungen einschließlich operativer Eingriffe dürfen nur mit schriftlicher Zustimmung des gesetzlichen Vertreters oder Erziehungsberechtigten durchgeführt werden. Hat der Kranke keinen gesetzlichen Vertreter oder Erziehungsberechtigten, so hat auf Verlangen des Kranken oder seines Vertreters das Gericht über die Zulässigkeit der Behandlung unverzüglich zu entscheiden; besondere Heilbehandlungen einschließlich operativer Eingriffe bedürfen der Genehmigung des Gerichtes.
+§ 36. (1) Soweit der Kranke einsichts- und urteilsfähig ist, darf er nicht gegen seinen Willen behandelt werden; eine medizinische Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist (besondere Heilbehandlung), darf nur mit seiner schriftlichen Zustimmung durchgeführt werden.
+(2) Ist der Kranke nicht einsichts- und urteilsfähig, so darf er, wenn er minderjährig ist, wenn ihm ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfasst, oder wenn ein Vorsorgebevollmächtigter vorhanden ist, nicht gegen den Willen seines Erziehungsberechtigten, Sachwalters oder Vorsorgebevollmächtigten behandelt werden; eine besondere Heilbehandlung darf nur mit schriftlicher Zustimmung des Erziehungsberechtigten, Sachwalters oder Vorsorgebevollmächtigten durchgeführt werden.
+(3) Ist der Kranke nicht einsichts- und urteilsfähig und hat er keinen Erziehungsberechtigten, Sachwalter oder Vorsorgebevollmächtigten, so hat auf Verlangen des Kranken oder seines Vertreters das Gericht über die Zulässigkeit der Behandlung unverzüglich zu entscheiden. Eine besondere Heilbehandlung bedarf der Genehmigung des Gerichts.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12035215","since":"1991-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40116654","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 37. Die Zustimmung und die gerichtliche Genehmigung sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung oder der Genehmigung verbundene Aufschub das Leben des Kranken gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit des Kranken verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der Abteilungsleiter. Dieser hat den gesetzlichen Vertreter oder Erziehungsberechtigten oder, wenn der Kranke keinen solchen hat, den Patientenanwalt nachträglich von der Behandlung zu verständigen.
+§ 37. Die Zustimmung und die gerichtliche Genehmigung sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung oder der Genehmigung verbundene Aufschub das Leben des Kranken gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit des Kranken verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der Abteilungsleiter. Dieser hat den Erziehungsberechtigten, Sachwalter oder Vorsorgebevollmächtigten oder, wenn der Kranke keinen solchen hat, den Patientenanwalt nachträglich von der Behandlung zu verständigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12035216","since":"1991-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40116655","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Verfahren bei Beschränkungen und Behandlungen**
-§ 38. (1) Vor der Entscheidung über die Zulässigkeit einer Beschränkung der Bewegungsfreiheit, einer Einschränkung des Verkehrs mit der Außenwelt oder einer ärztlichen Behandlung sowie über die Genehmigung einer besonderen Heilbehandlung einschließlich operativer Eingriffe hat sich das Gericht in einer Tagsatzung an Ort und Stelle einen persönlichen Eindruck vom Kranken und dessen Lage zu verschaffen. Zur Tagsatzung hat das Gericht den Vertreter des Kranken und den Abteilungsleiter zu laden; es kann auch einen Sachverständigen (§ 19 Abs. 3) beiziehen.
-(2) Die Entscheidung des Gerichtes ist in der Niederschrift über die Tagsatzung zu beurkunden; sie ist nur auf Verlangen des Kranken, seines Vertreters oder des Abteilungsleiters innerhalb von acht Tagen auszufertigen und diesen Personen zuzustellen. § 26 Abs. 1 und 3 sowie die §§ 28 und 29 sind sinngemäß anzuwenden. Einem in der Tagsatzung angemeldeten Rekurs gegen den Beschluß, mit dem eine besondere Heilbehandlung einschließlich operativer Eingriffe genehmigt wird, kommt aufschiebende Wirkung zu, sofern das Gericht nichts anderes bestimmt.
+§ 38. (1) Vor der Entscheidung über die Zulässigkeit einer Beschränkung der Bewegungsfreiheit, einer Einschränkung des Verkehrs mit der Außenwelt, einer Beschränkung eines sonstigen Rechts oder über die Zulässigkeit einer ärztlichen Behandlung sowie über die Genehmigung einer besonderen Heilbehandlung hat sich das Gericht in einer Tagsatzung an Ort und Stelle einen persönlichen Eindruck vom Kranken und dessen Lage zu verschaffen. Zur Tagsatzung hat das Gericht den Vertreter des Kranken und den Abteilungsleiter zu laden; es kann auch einen Sachverständigen (§ 19 Abs. 3) beiziehen.
+(2) Die Entscheidung des Gerichtes ist in der Niederschrift über die Tagsatzung zu beurkunden; sie ist nur auf Verlangen des Kranken, seines Vertreters oder des Abteilungsleiters innerhalb von sieben Tagen auszufertigen und diesen Personen zuzustellen. § 26 Abs. 1 und 3 sowie die §§ 28 und 29 sind sinngemäß anzuwenden. Einem in der Tagsatzung angemeldeten Rekurs gegen den Beschluss, mit dem eine besondere Heilbehandlung genehmigt wird, kommt aufschiebende Wirkung zu, sofern das Gericht nichts anderes bestimmt.
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR40116664","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+
+**Nachträgliche Überprüfung**
+§ 38a. (1) Auf Antrag des Kranken oder seines Vertreters hat das Gericht nachträglich über die Zulässigkeit der Unterbringung, der Beschränkung der Bewegungsfreiheit, der Einschränkung des Verkehrs mit der Außenwelt, der Beschränkung eines sonstigen Rechts oder der ärztlichen Behandlung zu entscheiden, wenn die Unterbringung bereits vor der Entscheidung des Gerichts nach § 20 aufgehoben oder die Beschränkung, Einschränkung oder Behandlung bereits beendet wurde.
+(2) Über Anträge nach Abs. 1 ist mündlich zu verhandeln. Zur Tagsatzung hat das Gericht den Kranken, seinen Vertreter und den Abteilungsleiter zu laden. Es kann auch einen Sachverständigen beiziehen (§ 19 Abs. 3). Der Abteilungsleiter hat dem Gericht die Krankengeschichte vorzulegen. § 25 gilt entsprechend.
+(3) § 28 Abs. 1 gilt sinngemäß. Gegen den Beschluss, mit dem eine Unterbringung, eine Beschränkung der Bewegungsfreiheit, eine Einschränkung des Verkehrs mit der Außenwelt, eine Beschränkung eines sonstigen Rechts oder eine ärztliche Behandlung für unzulässig erklärt wird, kann der Abteilungsleiter innerhalb von 14 Tagen ab Zustellung Rekurs erheben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12035217","since":"1991-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40116656","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Einsicht in die Krankengeschichte**
-§ 39. Der Vertreter des Kranken hat ein Recht auf Einsicht in die Krankengeschichte; dem Kranken steht dieses Recht insoweit zu, als die Einsicht seinem Wohl nicht abträglich ist. Die Verweigerung der Einsicht ist vom behandelnden Arzt in der Krankengeschichte unter Angabe des Grundes zu beurkunden.
+§ 39. Der Vertreter des Kranken hat ein Recht auf Einsicht in die Krankengeschichte; dem Kranken steht dieses Recht insoweit zu, als die Einsicht seinem Wohl nicht abträglich ist. Die Verweigerung der Einsicht ist vom behandelnden Arzt in der Krankengeschichte unter Angabe des Grundes zu dokumentieren.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR12039335","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
@@ -304,10 +334,10 @@ language_status: "official"
 § 40. Die Kosten des gerichtlichen Verfahrens trägt der Bund.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12035219","since":"1991-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40116657","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Bekanntgabe der Anstalt**
-§ 41. Der ärztliche Leiter einer Krankenanstalt, für die die Bestimmungen dieses Bundesgesetzes gelten (§ 2), hat dies dem Vorsteher des Bezirksgerichts, in dessen Sprengel die Anstalt liegt, unverzüglich bekanntzugeben.
+§ 41. Der ärztliche Leiter einer Krankenanstalt, für die die Bestimmungen dieses Bundesgesetzes gelten (§ 2), hat dies dem Vorsteher des Bezirksgerichts, in dessen Sprengel die psychiatrische Abteilung liegt, unverzüglich bekanntzugeben.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40116658","since":"2010-03-18","amended_by":"BGBl. I Nr. 18/2010"} -->
@@ -318,10 +348,10 @@ language_status: "official"
 (3) Die §§ 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 25, 26, 27, 28, 29, 29a, 30, 32, 32a, 33, 34, 34a, 35, 36, 37, 38, 38a, 39 und 41 sowie 43 und 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 treten mit 1. Juli 2010 in Kraft. Mit diesem Zeitpunkt tritt der jeweils örtlich zuständige Verein im Sinn des § 13 Abs. 1 als Vertreter eines Kranken an die Stelle des diesen bis dahin vertretenden Patientenanwalts. Die §§ 10 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 sind anzuwenden, wenn das Aufnahmeverfahren in der psychiatrischen Abteilung nach dem 30. Juni 2010 begonnen hat. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 ist anzuwenden, wenn der Beschluss nach dem 30. Juni 2010 verkündet wurde. § 28 und § 29a erster Fall in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 sind anzuwenden, wenn der angefochtene Beschluss nach dem 30. Juni 2010 ergangen ist. § 29 Abs. 3 und § 29a zweiter Fall in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 sind anzuwenden, wenn das Gericht den Beschluss, die Unterbringung für unzulässig zu erklären, nach dem 30. Juni 2010 fasst. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 ist auch auf Unterbringungen anzuwenden, die vor dem 1. Juli 2010 begonnen haben, doch beginnen die in dieser Bestimmung festgelegten Fristen frühestens am 1. Juli 2010 zu laufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12035221","since":"1991-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40116659","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
-§ 43. (1) Solange einem Gericht nicht in ausreichender Anzahl von einem geeigneten Verein namhaft gemachte Patientenanwälte zur Verfügung stehen, hat der Vorsteher dieses Gerichtes eine oder mehrere andere geeignete und bereite Personen zu Patientenanwälten allgemein zu bestellen.
-(2) Ist dies nicht möglich, so hat das Gericht für einen ohne Verlangen untergebrachten Kranken, der keinen gewillkürten Vertreter hat, einen Patientenanwalt zu bestellen; dieser kann ein Angehöriger des Kranken, ein Gerichtsbediensteter oder eine sonstige geeignete Person sein. Gleiches gilt, wenn ein auf Verlangen untergebrachter Kranker der Bestellung eines Patientenanwalts zur Wahrnehmung der in den §§ 33 bis 39 verankerten Rechte zustimmt.
+§ 43. (1) Solange einem Gericht nicht in ausreichender Anzahl von einem geeigneten Verein namhaft gemachte Patientenanwälte zur Verfügung stehen, hat der Vorsteher dieses Gerichtes eine oder mehrere andere geeignete und bereite Personen zu Patientenanwälten allgemein zu bestellen. § 6 VSPBG gilt sinngemäß.
+(2) Ist dies nicht möglich, so hat das Gericht für einen ohne Verlangen untergebrachten Kranken, der keinen gewillkürten Vertreter hat, einen Patientenanwalt zu bestellen; dieser kann ein Angehöriger des Kranken, ein Gerichtsbediensteter oder eine sonstige geeignete Person sein. Gleiches gilt, wenn ein auf Verlangen untergebrachter Kranker der Bestellung eines Patientenanwalts zur Wahrnehmung der in den §§ 33 bis 39 verankerten Rechte zustimmt. § 6 VSPBG gilt sinngemäß.
 (3) Der nach Abs. 1 bestellte Patientenanwalt hat Anspruch auf Ersatz der Reise- und Aufenthaltskosten, der notwendigen Barauslagen und auf Abgeltung des Zeitaufwandes in der in § 18 Abs. 1 GebAG 1975, BGBl. Nr. 136, angeführten Höhe. Über den Gebührenanspruch entscheidet jeweils der Vorsteher des Bezirksgerichts. Die Beträge sind am Ende jedes Kalendervierteljahres auszuzahlen.
 (4) Der nach Abs. 2 bestellte Patientenanwalt hat Anspruch auf Ersatz der Reise- und Aufenthaltskosten entsprechend den für Zeugen geltenden Bestimmungen des GebAG 1975 sowie der notwendigen Barauslagen. Über seinen Gebührenanspruch hat das Gericht zu entscheiden. Die §§ 39 bis 42 GebAG 1975 sind sinngemäß anzuwenden.
 
@@ -340,7 +370,7 @@ language_status: "official"
 - 3. die Vorschriften über den Vollzug der Freiheitsstrafe und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12039339","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
+<!-- {"label":"§ 47","id":"NOR40116660","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 § 47. Mit der Vollziehung sind betraut:
 - 1. hinsichtlich der §§ 1 bis 3 und 33 bis 37, soweit sie von den Gerichten anzuwenden sind, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz, soweit sie von den Krankenanstalten anzuwenden sind, der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz;
@@ -349,3 +379,4 @@ language_status: "official"
 - 4. hinsichtlich der §§ 12 bis 16 und 18 bis 31 sowie der §§ 38, 39b Abs. 2 erster Satz, 40, 43 der Bundesminister für Justiz, hinsichtlich der §§ 23 Abs. 2, 39b Abs. 2 erster Satz im Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich der §§ 40 und 43 im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich des § 39b Abs. 1 erster Satz der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz;
 - 6. hinsichtlich des § 39b Abs. 1 zweiter Satz, Abs. 2 zweiter und dritter Satz sowie Abs. 3 der Bundesminister für Inneres.
+- 7. hinsichtlich § 38a die Bundesministerin für Justiz.
