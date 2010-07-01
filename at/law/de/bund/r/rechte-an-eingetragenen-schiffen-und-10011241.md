@@ -505,22 +505,22 @@ Hinsichtlich der zur Konkursmasse gehörigen eingetragenen Schiffe und Schiffsba
 Ist zur Sicherung eines Anspruchs auf Einräumung oder Aufhebung eines Rechts an einem eingetragenen Schiff oder Schiffsbauwerk des Gemeinschuldners oder an einem für den Gemeinschuldner eingetragenen Recht oder zur Sicherung eines Anspruchs auf Änderung des Inhalts oder des Ranges eines solchen Rechts eine Vormerkung nach § 10 des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken im Schiffsregister oder Schiffsbauregister eingetragen, so kann der Gläubiger von dem Masseverwalter die Befriedigung seines Anspruchs verlangen.
 
 ## Art. 23 § 3
-<!-- {"label":"Art. 23 § 3","id":"NOR12144929","since":"1941-01-01"} -->
+<!-- {"label":"Art. 23 § 3","id":"NOR40118884","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§3
-Ansprüche, die durch eine nach §10 des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken im Schiffs- oder Schiffsbauregister eingetragene Vormerkung gesichert sind, werden durch einen auf Grund der Bestimmungen der Konkursordnung abgeschlossenen Zwangsausgleich oder einen auf Grund der Vorschriften der Ausgleichsordnung abgeschlossenen Ausgleich nicht berührt.
+**§ 3**
+Ansprüche, die durch eine nach § 10 des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken im Schiffs- oder Schiffsbauregister eingetragene Vormerkung gesichert sind, werden durch einen auf Grund der Bestimmungen der Insolvenzordnung abgeschlossenen Zwangsausgleich oder einen auf Grund der Vorschriften der Ausgleichsordnung abgeschlossenen Ausgleich nicht berührt.
 
 ## Art. 23 § 4
-<!-- {"label":"Art. 23 § 4","id":"NOR12144930","since":"1941-01-01"} -->
+<!-- {"label":"Art. 23 § 4","id":"NOR40118885","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§4
-§157 Abs.5 der in den Reichsgauen der Ostmark geltenden Konkursordnung und §55 c Abs.3 der dort geltenden Ausgleichsordnung sind auf Schiffshypotheken sinngemäß anzuwenden.
+**§ 4**
+§ 157 Abs. 5 der in den Reichsgauen der Ostmark geltenden Insolvenzordnung und § 55 c Abs. 3 der dort geltenden Ausgleichsordnung sind auf Schiffshypotheken sinngemäß anzuwenden.
 
 ## Art. 23 § 5
-<!-- {"label":"Art. 23 § 5","id":"NOR12144931","since":"1941-01-01"} -->
+<!-- {"label":"Art. 23 § 5","id":"NOR40118886","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§5
-Die Vorschriften der Konkursordnung und der Ausgleichsordnung, wonach in einem Konkurs oder Ausgleichsverfahren Eintragungen im öffentlichen Buch vorzunehmen sind, gelten für das Schiffs- und Schiffsbauregister entsprechend.
+**§ 5**
+Die Vorschriften der Insolvenzordnung und der Ausgleichsordnung, wonach in einem Konkurs oder Ausgleichsverfahren Eintragungen im öffentlichen Buch vorzunehmen sind, gelten für das Schiffs- und Schiffsbauregister entsprechend.
 
 ## Art. 24 § 1
 <!-- {"label":"Art. 24 § 1","id":"NOR12144932","since":"1941-01-01"} -->
