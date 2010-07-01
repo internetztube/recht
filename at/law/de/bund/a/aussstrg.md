@@ -215,7 +215,7 @@ language_status: "official"
 (3) Durch öffentliche Bekanntmachung (§ 25 Zustellgesetz) ist zuzustellen, wenn das Gericht das Vorliegen der dafür erforderlichen Voraussetzungen für wahrscheinlich erachtet. Edikte sind in der in § 117 Abs. 2 ZPO angeordneten Weise bekannt zu machen. Darüber hinaus kann von Amts wegen oder auf Antrag eine ortsübliche Bekanntmachung angeordnet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40046653","since":"2005-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40118869","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Unterbrechung des Verfahrens**
 §25. (1) Das Verfahren wird unterbrochen, wenn
@@ -977,6 +977,17 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Die Befugnis des gesetzlichen Vertreters des Minderjährigen, auch in dessen Namen Verfahrenshandlungen zu setzen, bleibt unberührt. Stimmen Anträge, die der Minderjährige und der gesetzliche Vertreter gestellt haben, nicht überein, so sind bei der Entscheidung alle Anträge inhaltlich zu berücksichtigen.
 (3) Entbehrt ein Minderjähriger, der das vierzehnte Lebensjahr vollendet hat, im Revisionsrekursverfahren vor dem Obersten Gerichtshof einer Vertretung nach § 6, so ist ihm auf Antrag die Verfahrenshilfe durch Beigebung eines Rechtsanwalts ohne vorherige Prüfung der vermögensrechtlichen Voraussetzungen zu bewilligen. Nach Abschluss des Revisionsrekursverfahrens sind die Voraussetzungen für die Verfahrenshilfe zu prüfen und über eine allfällige Nachzahlung endgültig zu entscheiden.
 
+## § 104a
+<!-- {"label":"§ 104a","id":"NOR40114070","since":"2010-07-01","amended_by":"BGBl. I Nr. 137/2009"} -->
+
+**Kinderbeistand**
+§ 104a. (1) In Verfahren über die Obsorge oder über das Recht auf persönlichen Verkehr ist Minderjährigen unter 14 Jahren, bei besonderem Bedarf mit deren Zustimmung auch Minderjährigen unter 16 Jahren, ein Kinderbeistand zu bestellen, wenn es im Hinblick auf die Intensität der Auseinandersetzung zwischen den übrigen Parteien zur Unterstützung des Minderjährigen geboten ist und dem Gericht geeignete Personen zur Verfügung stehen. Das Gericht kann zum Kinderbeistand nur vom Bundesministerium für Justiz oder in dessen Auftrag von der Justizbetreuungsagentur namhaft gemachte Personen bestellen. Namhaft gemacht werden können nur Personen, die insbesondere nach ihrem Beruf, ihrer beruflichen Erfahrung im Umgang mit Kindern und Jugendlichen und ihrer Ausbildung für diese Tätigkeit geeignet sind.
+(2) Der Kinderbeistand hat mit dem Minderjährigen den erforderlichen Kontakt zu pflegen und ihn über den Gang des Verfahrens zu informieren. Er ist zur Verschwiegenheit über die ihm in Ausübung seiner Funktion anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Im Einvernehmen mit dem Minderjährigen hat er dessen Meinung dem Gericht gegenüber zu äußern.
+(3) Der Kinderbeistand hat das Recht auf Akteneinsicht. Er ist von allen Terminen zu verständigen. Er darf an allen mündlichen Verhandlungen teilnehmen und den Minderjährigen zu Beweisaufnahmen außerhalb der mündlichen Verhandlung auf dessen Wunsch begleiten. Alle Anträge der Parteien sind ihm zu übersenden; von weiteren Personensorgeverfahren ist er durch Übersendung des verfahrenseinleitenden Antrags zu informieren.
+(4) Für die Ablehnung des Kinderbeistands gelten die Bestimmungen über die Ablehnung eines Sachverständigen sinngemäß.
+(5) Die Bestellung endet mit der rechtskräftigen Erledigung der Sache. Das Gericht kann den Kinderbeistand vorher entheben, wenn dies das Wohl des Minderjährigen erfordert. Im zeitlichen Zusammenhang mit der rechtskräftigen Erledigung der Sache hat der Kinderbeistand mit dem Minderjährigen das Verfahren und dessen Ergebnisse abschließend zu besprechen. Wird während der Bestellung eines Kinderbeistands ein weiteres in Abs. 1 erster Satz genanntes Verfahren dieselben Minderjährigen betreffend anhängig, so verlängert sich die Bestellung des Kinderbeistands längstens bis zum Abschluss dieses weiteren Verfahrens.
+(6) Das Bundesministerium für Justiz und die Stelle, die den Kinderbeistand namhaft gemacht hat, können die Namhaftmachung eines Kinderbeistands aus wichtigen Gründen widerrufen. Liegt ein solcher Grund vor, hat ihn das Gericht zu entheben und unter den Voraussetzungen des Abs. 1 einen anderen zu bestellen.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40046733","since":"2005-01-01"} -->
 
@@ -1371,7 +1382,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Auf Antrag hat das Gericht denjenigen, deren Anspruch nach der Aktenlage bescheinigt ist, die Ermächtigung zu erteilen, das Verlassenschaftsvermögen ganz oder zu bestimmten Teilen zu übernehmen, dazu gehörende Rechte geltend zu machen oder aufzugeben, über erhaltene Leistungen rechtswirksam zu quittieren und Löschungserklärungen auszustellen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40046782","since":"2005-01-01"} -->
+<!-- {"label":"§ 154","id":"NOR40118870","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Überlassung an Zahlungs statt**
 §154. (1) Das Gericht hat die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftskonkurs eröffnet wurde.
