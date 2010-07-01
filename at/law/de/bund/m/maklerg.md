@@ -259,9 +259,9 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 § 31. Die Abrechnung der Provisionsansprüche durch den Versicherer hat längstens einen Monat nach der Entstehung des Provisionsanspruchs zu erfolgen. Die Fälligkeit tritt an dem Tag ein, an dem die Abrechnung erfolgt oder spätestens zu erfolgen hat.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40058542","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 31a","id":"NOR40118797","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 31a. Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte, bei einem Kreditinstitut geführte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 KO und § 21 AO. Vom Makler entgegengenommene Barbeträge sind unverzüglich auf diese Kundenkonten einzuzahlen.
+§ 31a. Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte, bei einem Kreditinstitut geführte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 IO und § 21 AO. Vom Makler entgegengenommene Barbeträge sind unverzüglich auf diese Kundenkonten einzuzahlen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12038544","since":"1996-07-01"} -->
