@@ -34,14 +34,15 @@ language_status: "official"
 § 3. Der Direktor des Bundeskriminalamtes hat festzulegen, wem die Genehmigung von Entscheidungen für den Bundesminister für Inneres im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall der Verhinderung obliegt (Geschäftsordnung). Hiebei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, dass der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete des Bundeskriminalamtes mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40027529","since":"2002-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40118609","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Zentralstellenaufgaben des Bundeskriminalamtes**
 § 4. (1) Das Bundeskriminalamt führt zur Erfüllung der dem Bundesminister für Inneres übertragenen Aufgaben der internationalen polizeilichen Kooperation das Nationale Zentralbüro der Internationalen Kriminalpolizeilichen Organisation - INTERPOL, die Nationale Europol-Stelle und das Sirene Büro.
 (2) Das Bundeskriminalamt erfüllt für den Bundesminister für Inneres folgende zentrale Aufgaben:
-- 1. die Bekämpfung von Geldwäscherei nach dem Bankwesengesetz, dem Börsegesetz 1989 und dem Wertpapieraufsichtsgesetz,
-- 2. die Sicherung und allfällige Vernichtung von aufgefundenem Kriegsmaterial gemäß § 42 Abs. 5 Waffengesetz 1996 und
-- 3. die Entgegennahme von Wahrnehmungen gemäß § 18 Abs. 3 Suchtmittelgesetz und Erstattung von Mitteilungen und Meldungen gemäß § 24 Abs. 1 Z 4 und Abs. 2 Suchtmittelgesetz.
+- 1. durch die Geldwäschemeldestelle die Bekämpfung von Geldwäscherei nach dem Bankwesengesetz, dem Börsegesetz 1989, dem Wertpapieraufsichtsgesetz, dem Versicherungsaufsichtsgesetz, der Gewerbeordnung, dem Körperschaftssteuergesetz, dem Glücksspielgesetz, der Rechtsanwaltsordnung, der Notariatsordnung, dem Wirtschaftstreuhandberufsgesetz, dem Bilanzbuchhaltungsgesetz, dem Zahlungsdienstegesetz sowie dem Zollrechtsdurchführungsgesetz, insbesondere durch Entgegennahme, Analyse und Weiterleitung der einlangenden Meldungen einschließlich des damit verbundenen internationalen Schriftverkehrs,
+- 2. durch die Geldwäschemeldestelle die Entgegennahme, Analyse und Weiterleitung von Meldungen zur Bekämpfung von Terrorismusfinanzierung nach den in Z 1 genannten Bundesgesetzen einschließlich des damit verbundenen internationalen Schriftverkehrs,
+- 3. die Sicherung und allfällige Vernichtung von aufgefundenem Kriegsmaterial gemäß § 42 Abs. 5 Waffengesetz 1996 und
+- 4. die Durchführung zentraler, sicherheitsbehördlicher Maßnahmen nach dem Suchtmittelgesetz im Bereich der Überwachung des Verkehrs und der Gebarung mit Suchtmitteln und Drogenausgangsstoffen. Dies betrifft insbesondere die Entgegennahme von Meldungen nach § 23 Abs. 3 Z 4 und § 23 Abs. 4 Z 4 SMG sowie die Erstattung von Meldungen gemäß § 24a Abs. 1 Z 1 und § 24c Abs. 1 Z 1 Suchtmittelgesetz.
 (3) Sofern sich der Bundesminister für Inneres Angelegenheiten der Sicherheits- oder Kriminalpolizei vorbehält, obliegt deren Besorgung dem Bundeskriminalamt, es sei denn, der Bundesminister für Inneres betraut in der Geschäftseinteilung des Bundesministeriums für Inneres eine andere Organisationseinheit mit deren Wahrnehmung.
 
 ## § 5
