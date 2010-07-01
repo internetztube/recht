@@ -69,12 +69,12 @@ language_status: "official"
 (4) Die Anträge haben die Vermögenswerte zu bezeichnen, für die die Einleitung des Feststellungsverfahrens begehrt wird und eine Begründung zu enthalten, warum die Voraussetzungen zu ihrer Erfassung und Abwicklung vorliegen. In einem nicht vom Bund gestellten Antrag sind auch die Gründe anzuführen, auf die der Antragsteller seine Rechte an den Vermögenswerten stützt; ein solcher Antrag ist in zweifacher Ausfertigung einzubringen, wovon eine Ausfertigung dem Bund zuzustellen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12008600","since":"1976-12-31"} -->
+<!-- {"label":"§ 8","id":"NOR40118702","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§8. (1) Das Gericht hat nach Eröffnung des Feststellungsverfahrens einen Verwalter zu bestellen. Auf den Verwalter sind die §§80 bis 86, 125 und 126 der Konkursordnung sinngemäß anzuwenden.
-(2) In Verfahren, die nach §6 Abs.2 Z5 verbunden werden, ist dieselbe Person zum Verwalter zu bestellen, sofern dem nicht triftige Gründe entgegenstehen. Dies gilt auch für alle Vermögenswerte, deren Wert je 5000S nicht übersteigt.
-(3) Wer in einer im §3 Abs.1 genannten Beziehung zu den Vermögenswerten steht, hat diese vorbehaltlich eines Rechtes zur Innehabung der Vermögenswerte dem nach Abs.1 bestellten Verwalter zusammen mit einer ordnungsgemäßen Abrechnung unverzüglich zu übergeben, auch dann, wenn das Recht zur Innehabung auf Eigentumsrechte gegründet wird. Ein Recht zur Innehabung erlischt, wenn es nicht wie ein Gläubigeranspruch geltend gemacht wird (§§14 und 15).
-(4) Die öffentliche Verwaltung ist von Amts wegen aufzuheben, sobald der öffentliche Verwalter die verwalteten Vermögenswerte dem nach Abs.1 bestellten Verwalter übergeben hat.
+§ 8. (1) Das Gericht hat nach Eröffnung des Feststellungsverfahrens einen Verwalter zu bestellen. Auf den Verwalter sind die §§ 80 bis 86, 125 und 126 der Insolvenzordnung sinngemäß anzuwenden.
+(2) In Verfahren, die nach § 6 Abs. 2 Z 5 verbunden werden, ist dieselbe Person zum Verwalter zu bestellen, sofern dem nicht triftige Gründe entgegenstehen. Dies gilt auch für alle Vermögenswerte, deren Wert je 5 000 S nicht übersteigt.
+(3) Wer in einer im § 3 Abs. 1 genannten Beziehung zu den Vermögenswerten steht, hat diese vorbehaltlich eines Rechtes zur Innehabung der Vermögenswerte dem nach Abs. 1 bestellten Verwalter zusammen mit einer ordnungsgemäßen Abrechnung unverzüglich zu übergeben, auch dann, wenn das Recht zur Innehabung auf Eigentumsrechte gegründet wird. Ein Recht zur Innehabung erlischt, wenn es nicht wie ein Gläubigeranspruch geltend gemacht wird (§§ 14 und 15).
+(4) Die öffentliche Verwaltung ist von Amts wegen aufzuheben, sobald der öffentliche Verwalter die verwalteten Vermögenswerte dem nach Abs. 1 bestellten Verwalter übergeben hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12008601","since":"1976-12-31"} -->
@@ -134,10 +134,10 @@ beim Handelsgericht Wien oder bei ihm spätestens an einem von ihm festgesetzten
 § 16. Ohne Rücksicht auf ruhende Verfahren hat das Gericht nach der rechtskräftigen gerichtlichen Feststellung oder der Anerkennung aller sonstigen Gläubigeransprüche (§ 15) das Verteilungsverfahren zu eröffnen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12008609","since":"1976-12-31"} -->
+<!-- {"label":"§ 17","id":"NOR40118703","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§17. (1) Aus den Vermögenswerten sind vorerst die Kosten der Anmeldung, Feststellung und Abwicklung zu berichtigen.
-(2) Als Anmeldungs-, Feststellungs- und Abwicklungskosten gelten alle Kosten, die unter sinngemäßer Anwendung des §46 der Konkursordnung als Masseforderungen anzusehen sind.
+§ 17. (1) Aus den Vermögenswerten sind vorerst die Kosten der Anmeldung, Feststellung und Abwicklung zu berichtigen.
+(2) Als Anmeldungs-, Feststellungs- und Abwicklungskosten gelten alle Kosten, die unter sinngemäßer Anwendung des § 46 der Insolvenzordnung als Masseforderungen anzusehen sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12008610","since":"1976-12-31"} -->
@@ -145,9 +145,9 @@ beim Handelsgericht Wien oder bei ihm spätestens an einem von ihm festgesetzten
 § 18. Der Verwalter hat nach Berichtigung der im § 17 genannten Kosten und nach Befriedigung der von ihm anerkannten und der vom Gericht festgestellten Forderungen eine Zwischenrechnung über die verbliebene Masse zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12008611","since":"1976-12-31"} -->
+<!-- {"label":"§ 19","id":"NOR40118704","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§19. Reichen die Vermögenswerte zur Berichtigung der Kosten und zur Befriedigung der Forderungen nicht aus, so sind die Vermögenswerte zu veräußern und auf Grund eines vom Verwalter zu erstellenden Verteilungsentwurfs kridamäßig zu verteilen; für die Veräußerung gilt der §119 Abs.1 und 2 der Konkursordnung sinngemäß.
+§ 19. Reichen die Vermögenswerte zur Berichtigung der Kosten und zur Befriedigung der Forderungen nicht aus, so sind die Vermögenswerte zu veräußern und auf Grund eines vom Verwalter zu erstellenden Verteilungsentwurfs kridamäßig zu verteilen; für die Veräußerung gilt der § 119 Abs. 1 und 2 der Insolvenzordnung sinngemäß.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12008612","since":"1976-12-31"} -->
