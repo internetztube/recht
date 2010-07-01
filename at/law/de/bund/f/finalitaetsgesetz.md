@@ -104,12 +104,12 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 14. Sicherheit ist ein verwertbarer Vermögensgegenstand (einschließlich Guthaben) der zur Besicherung von Verbindlichkeiten, die sich in Verbindung mit einem System ergeben können, als Pfand, im Rahmen einer Rückkaufsvereinbarung (Pensionsgeschäft), einer vergleichbaren Vereinbarung oder in anderer Form beigestellt oder der Zentralbank eines Vertragsstaates des EWR-Abkommens oder der Europäischen Zentralbank zur Verfügung gestellt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12057959","since":"1999-12-10"} -->
+<!-- {"label":"§ 15","id":"NOR40118806","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Wirkung von Zahlungs- und Übertragungsaufträgen**
 § 15. (1) Zahlungs- und Übertragungsaufträge, die vor Beschlußfassung über die Eröffnung eines Insolvenzverfahrens über das Vermögen eines Teilnehmers in ein System gemäß § 2 eingebracht werden, erlöschen nicht mit Eröffnung des Insolvenzverfahrens. Auf Grund solcher Aufträge erfolgte Abrechnungen werden durch die Eröffnung des Insolvenzverfahrens nicht berührt. Ein Zahlungs- oder Übertragungsauftrag kann von dem in den Regeln des Systems bestimmten Zeitpunkt an weder von einem Teilnehmer an einem System noch von einem Dritten mit Wirkung für das System widerrufen werden.
 (2) Nach dem Zeitpunkt der Beschlußfassung über die Eröffnung des Insolvenzverfahrens in ein System gemäß § 2 eingebrachte Zahlungs- und Übertragungsaufträge, die noch am Tag der Beschlußfassung ausgeführt werden, sind Insolvenzgläubigern und Dritten gegenüber nur dann wirksam, wenn die Verrechnungsstelle, die zentrale Vertragspartei oder die Clearingstelle nachweisen kann, daß sie keine Kenntnis von der Eröffnung des Insolvenzverfahrens hatte oder haben mußte.
-(3) Die zivilrechtlichen Ansprüche einschließlich der Anfechtung nach der Konkursordnung hinsichtlich Rechtshandlungen, die außerhalb der Systemabwicklung gesetzt werden, bleiben unberührt.
+(3) Die zivilrechtlichen Ansprüche einschließlich der Anfechtung nach der Insolvenzordnung hinsichtlich Rechtshandlungen, die außerhalb der Systemabwicklung gesetzt werden, bleiben unberührt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12057960","since":"1999-12-10"} -->
@@ -118,10 +118,10 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 16. Im Fall der Eröffnung eines Insolvenzverfahrens über das Vermögen eines Teilnehmers eines Systems werden die Rechte und Pflichten, die sich aus der Teilnahme des betreffenden Teilnehmers an diesem System oder in Verbindung damit ergeben, durch das für das System maßgebliche Recht bestimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12057961","since":"1999-12-10"} -->
+<!-- {"label":"§ 17","id":"NOR40118807","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Sicherheiten**
-§ 17. Die Rechte von Teilnehmern an Sicherheiten, die ihnen im Rahmen eines Systems geleistet wurden, sowie die Rechte der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank an solchen Sicherheiten, die ihnen geleistet wurden, werden durch ein Insolvenzverfahren über den die Sicherheit leistenden Teilnehmer oder die die Sicherheit leistende Vertragspartei der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank nicht berührt. Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen verwertet werden. Die zivilrechtlichen Ansprüche einschließlich der Anfechtung nach der Konkursordnung hinsichtlich Rechtshandlungen, die außerhalb der Systemabwicklung gesetzt werden, bleiben unberührt.
+§ 17. Die Rechte von Teilnehmern an Sicherheiten, die ihnen im Rahmen eines Systems geleistet wurden, sowie die Rechte der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank an solchen Sicherheiten, die ihnen geleistet wurden, werden durch ein Insolvenzverfahren über den die Sicherheit leistenden Teilnehmer oder die die Sicherheit leistende Vertragspartei der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank nicht berührt. Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen verwertet werden. Die zivilrechtlichen Ansprüche einschließlich der Anfechtung nach der Insolvenzordnung hinsichtlich Rechtshandlungen, die außerhalb der Systemabwicklung gesetzt werden, bleiben unberührt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12057962","since":"1999-12-10"} -->
@@ -139,9 +139,9 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 19. Der Bundesminister für Finanzen informiert die Europäische Kommission darüber, daß die Oesterreichische Nationalbank als inländische Behörde gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG von Insolvenzverfahren in den anderen EWR-Mitgliedstaaten über Vermögen von Teilnehmern an einem System zu verständigen ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40030314","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40118808","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 3 KO und § 5 Abs. 1 Z 3 AO erstatteten Mitteilungen unverzüglich an die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG weiterzuleiten.
+§ 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 3 IO und § 5 Abs. 1 Z 3 AO erstatteten Mitteilungen unverzüglich an die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG weiterzuleiten.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40021101","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
