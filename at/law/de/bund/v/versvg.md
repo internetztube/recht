@@ -366,7 +366,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 42. Auf eine Vereinbarung, die von den Vorschriften der §§ 37 bis 41a zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40058545","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 43","id":"NOR40118690","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Viertes Kapitel.**
 **Versicherungsagenten.**
@@ -378,7 +378,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 - 4. Prämien nebst Zinsen und Kosten anzunehmen, sofern er sich im Besitz einer vom Versicherer unterzeichneten Prämienrechnung befindet; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift.
 (3) Hat ein Versicherungskunde dem Versicherungsagenten einen für den Versicherer bestimmten Geldbetrag gezahlt, so gilt die Zahlung als direkt an den Versicherer erfolgt. Geldbeträge, die der Versicherer dem Versicherungsagenten zur Weiterleitung an den Versicherungsnehmer zahlt, gelten erst dann als an den Versicherungsnehmer gezahlt, wenn dieser sie tatsächlich erhält.
 (4) Der Versicherungsagent hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen.
-(5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 KO und § 21 AO.
+(5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 IO und § 21 AO.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR12037680","since":"1995-01-01"} -->
