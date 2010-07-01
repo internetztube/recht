@@ -756,8 +756,8 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 ## § 77b
 <!-- {"label":"§ 77b","id":"NOR40113530","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§77b. (1) (Anm.: Tritt mit 1.7.2010 in Kraft.)
-(2) Auf bis zum 1. Jänner 2010 bei der Beschwerdeabteilung anhängige Beschwerden ist §36 in der bis zum 31. Dezember 2009 geltenden Fassung weiterhin anzuwenden.
+§ 77b. (1) Widerspruch kann nur gegen Marken erhoben werden, deren Veröffentlichung (§ 29a Abs. 1 oder Abs. 2) nicht vor dem 1. Juli 2010 erfolgt ist.
+(2) Auf bis zum 1. Jänner 2010 bei der Beschwerdeabteilung anhängige Beschwerden ist § 36 in der bis zum 31. Dezember 2009 geltenden Fassung weiterhin anzuwenden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12041131","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
