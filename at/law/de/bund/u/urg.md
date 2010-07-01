@@ -65,11 +65,11 @@ language_status: "official"
 § 7. Der Unternehmer hat den Reorganisationsplan fristgerecht dem Gericht und dem Reorganisationsprüfer vorzulegen. Dabei hat er die Zustimmung der in den Reorganisationsplan einbezogenen Personen zu den sie jeweils betreffenden Maßnahmen nachzuweisen. Im Zweifel ist anzunehmen, daß diese Zustimmung unter der Bedingung der Aufhebung des Verfahrens (§ 12) erteilt worden ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12039435","since":"1997-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40118799","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Auswahl des Reorganisationsprüfers**
 § 8. (1) Zum Reorganisationsprüfer ist eine unbescholtene, verläßliche und geschäftskundige Person zu bestellen. Sie muß ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein.
-(2) Der Reorganisationsprüfer darf kein naher Angehöriger (§ 32 KO) des Unternehmers sein. Er muß von diesem und von den Gläubigern unabhängig und darf kein Konkurrent des Unternehmers sein.
+(2) Der Reorganisationsprüfer darf kein naher Angehöriger (§ 32 IO) des Unternehmers sein. Er muß von diesem und von den Gläubigern unabhängig und darf kein Konkurrent des Unternehmers sein.
 (3) Zum Reorganisationsprüfer kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei der Besorgung der Aufgaben des Reorganisationsprüfers vertritt.
 
 ## § 9
@@ -100,7 +100,7 @@ language_status: "official"
 (2) Der Beschluß ist dem Unternehmer zuzustellen. Je eine Ausfertigung ist den in den Reorganisationsplan einbezogenen Personen zu übersenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12039440","since":"1997-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR40118800","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Einstellung des Verfahrens**
 § 13. (1) Das Gericht hat das Reorganisationsverfahren einzustellen, wenn
@@ -110,7 +110,7 @@ language_status: "official"
 - 4. der Unternehmer seine Mitwirkungspflichten verletzt oder
 - 5. der Reorganisationsprüfer in seinem Gutachten nicht zu dem Ergebnis gelangt, daß der Reorganisationsplan zweckmäßig ist und gute Aussichten auf dessen Verwirklichung bestehen.
 (2) Der Beschluß ist dem Unternehmer zuzustellen. Je eine Ausfertigung ist den in den Reorganisationsplan einbezogenen Personen zu übersenden.
-(3) Vor Fassung des Beschlusses nach Abs. 1 Z 1 ist der Unternehmer anzuhören. Der Beschluß hat eine Belehrung über die Pflicht des Unternehmers nach § 69 Abs. 2 KO sowie über die Abwendung des Konkurses durch einen Ausgleichsantrag und über dessen Wesen zu enthalten. Je eine Ausfertigung ist samt dem Bericht des Reorganisationsprüfers auch den bevorrechteten Gläubigerschutzverbänden zu übersenden.
+(3) Vor Fassung des Beschlusses nach Abs. 1 Z 1 ist der Unternehmer anzuhören. Der Beschluß hat eine Belehrung über die Pflicht des Unternehmers nach § 69 Abs. 2 IO sowie über die Abwendung des Konkurses durch einen Ausgleichsantrag und über dessen Wesen zu enthalten. Je eine Ausfertigung ist samt dem Bericht des Reorganisationsprüfers auch den bevorrechteten Gläubigerschutzverbänden zu übersenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12039441","since":"1997-10-01"} -->
@@ -135,18 +135,18 @@ language_status: "official"
 § 16. Die bevorrechteten Gläubigerschutzverbände haben an den Unternehmer Anspruch auf Ersatz ihrer Auslagen, die sie für die Vorbereitung des Reorganisationsplans zum Vorteil aller Gläubiger aufgewendet haben, wenn sie vom Unternehmer zu diesem Zweck beigezogen worden sind. Sie haben diesen Anspruch innerhalb von vier Monaten nach Einleitung des Reorganisationsverfahrens beim Gericht anzumelden. Dieses hat über den Anspruch der bevorrechteten Gläubigerschutzverbände nach Anhörung des Unternehmers zu entscheiden. Es hat durch einen vollstreckbaren Beschluß dem Unternehmer die Zahlung an die bevorrechteten Gläubigerschutzverbände aufzutragen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12039444","since":"1997-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40118801","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Anwendung der Konkursordnung und der Zivilprozeßordnung**
-§ 17. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die allgemeinen Verfahrensbestimmungen der Konkursordnung, ausgenommen § 172 Abs. 3 Satz 4, sowie die Zivilprozeßordnung sinngemäß anzuwenden.
+**Anwendung der Insolvenzordnung und der Zivilprozeßordnung**
+§ 17. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die allgemeinen Verfahrensbestimmungen der Insolvenzordnung, ausgenommen § 172 Abs. 3 Satz 4, sowie die Zivilprozeßordnung sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12039445","since":"1997-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40118802","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **3. Abschnitt**
 **Wirkungen des Verfahrens**
 **Anfechtungsfristen**
-§ 18. Die für die Anfechtung nach der Konkursordnung vom Tag der Konkurseröffnung zu berechnenden Fristen werden um die Dauer des Reorganisationsverfahrens verlängert, wenn es während der Anfechtungsfrist eingestellt worden ist.
+§ 18. Die für die Anfechtung nach der Insolvenzordnung vom Tag der Konkurseröffnung zu berechnenden Fristen werden um die Dauer des Reorganisationsverfahrens verlängert, wenn es während der Anfechtungsfrist eingestellt worden ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12039446","since":"1997-10-01"} -->
@@ -155,12 +155,12 @@ language_status: "official"
 § 19. Die Vereinbarung eines Rücktrittsrechts, der Vertragsauflösung oder der Fälligkeit eines zugezählten Kredits für den Fall der Einleitung eines Reorganisationsverfahrens ist unzulässig.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12039447","since":"1997-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40118803","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtbarkeit von Überbrückungs- und Reorganisationsmaßnahmen**
 § 20. (1) Überbrückungsmaßnahmen sind Rechtshandlungen während des Verfahrens zur Aufrechterhaltung des gewöhnlichen Geschäftsbetriebs, Reorganisationsmaßnahmen Rechtshandlungen, die im Reorganisationsplan, auf Grund dessen das Verfahren aufgehoben worden ist, beschrieben sind und während des Verfahrens, binnen 30 Tagen nach dessen Aufhebung oder danach, solange ein Reorganisationsprüfer bestellt ist, vorgenommen werden.
-(2) Überbrückungsmaßnahmen, denen der Reorganisationsprüfer zugestimmt hat, und Reorganisationsmaßnahmen können nach §§ 28, 30 und 31 KO nur auf Grund von Umständen angefochten werden, die dem Reorganisationsprüfer nicht bekannt gewesen sind. Die Anfechtung setzt überdies voraus, daß der Anfechtungsgegner die Benachteiligung eines anderen Gläubigers bzw. seine Begünstigung und die entsprechende Absicht des Gemeinschuldners bzw. die Zahlungsunfähigkeit gekannt hat. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus den genannten Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
-(3) Überbrückungsmaßnahmen, die für die ersten 30 Tage nach Einleitung des Verfahrens ohne Zustimmung des Reorganisationsprüfers vorgenommen werden, können nicht deshalb nach der Konkursordnung angefochten werden, weil der Anfechtungsgegner die Zahlungsunfähigkeit kennen mußte. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus diesen Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
+(2) Überbrückungsmaßnahmen, denen der Reorganisationsprüfer zugestimmt hat, und Reorganisationsmaßnahmen können nach §§ 28, 30 und 31 IO nur auf Grund von Umständen angefochten werden, die dem Reorganisationsprüfer nicht bekannt gewesen sind. Die Anfechtung setzt überdies voraus, daß der Anfechtungsgegner die Benachteiligung eines anderen Gläubigers bzw. seine Begünstigung und die entsprechende Absicht des Gemeinschuldners bzw. die Zahlungsunfähigkeit gekannt hat. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus den genannten Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
+(3) Überbrückungsmaßnahmen, die für die ersten 30 Tage nach Einleitung des Verfahrens ohne Zustimmung des Reorganisationsprüfers vorgenommen werden, können nicht deshalb nach der Insolvenzordnung angefochten werden, weil der Anfechtungsgegner die Zahlungsunfähigkeit kennen mußte. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus diesen Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40045394","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
