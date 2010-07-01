@@ -314,10 +314,10 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3) Durch die Vorschrift des Absatzes 2 werden andere Rechte, den Vertrag aufzuheben, nicht berührt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12024433","since":"1936-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40118665","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Konkurs und Ausgleich.**
-§32. (1) Hat der Urheber einem anderen das ausschließliche Recht eingeräumt, ein Werk zu vervielfältigen und zu verbreiten, und wird gegen den Werknutzungsberechtigten das Ausgleichsverfahren oder über sein Vermögen der Konkurs eröffnet, so wird die Anwendung der Vorschriften der Ausgleichsordnung und der Konkursordnung über noch nicht erfüllte zweiseitige Verträge dadurch nicht ausgeschlossen, daß der Urheber dem Werknutzungsberechtigten das zu vervielfältigende Werkstück schon vor der Eröffnung des Ausgleichverfahrens oder des Konkurses übergeben hat.
+§32. (1) Hat der Urheber einem anderen das ausschließliche Recht eingeräumt, ein Werk zu vervielfältigen und zu verbreiten, und wird gegen den Werknutzungsberechtigten das Ausgleichsverfahren oder über sein Vermögen der Konkurs eröffnet, so wird die Anwendung der Vorschriften der Ausgleichsordnung und der Insolvenzordnung über noch nicht erfüllte zweiseitige Verträge dadurch nicht ausgeschlossen, daß der Urheber dem Werknutzungsberechtigten das zu vervielfältigende Werkstück schon vor der Eröffnung des Ausgleichverfahrens oder des Konkurses übergeben hat.
 (2) Ist zur Zeit der Eröffnung des Ausgleichsverfahrens oder des Konkurses mit der Vervielfältigung des Werkes noch nicht begonnen worden, so kann der Urheber vom Vertrag zurücktreten. Auf Antrag des Schuldners oder Masseverwalters hat der Ausgleichs- oder Konkurskommissär eine Frist zu bestimmen, nach deren Ablauf der Urheber den Rücktritt nicht mehr erklären kann.
 
 ## § 33

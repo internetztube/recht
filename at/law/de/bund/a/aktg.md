@@ -1864,11 +1864,11 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 (4) Stellt sich nachträglich heraus, daß weitere Abwicklungsmaßnahmen nötig sind, so hat auf Antrag eines Beteiligten das Gericht die bisherigen Abwickler neu zu bestellen oder andere Abwickler zu berufen.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40109357","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 215","id":"NOR40118693","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Fortsetzung einer aufgelösten Gesellschaft**
+**ortsetzung einer aufgelösten Gesellschaft**
 §215. (1) Ist eine Aktiengesellschaft durch Zeitablauf oder durch Beschluß der Hauptversammlung aufgelöst worden, so kann die Hauptversammlung, solange noch nicht mit der Verteilung des Vermögens unter die Aktionäre begonnen ist, die Fortsetzung der Gesellschaft beschließen. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
-(2) Gleiches gilt, wenn die Gesellschaft durch die Eröffnung des Konkurses aufgelöst, der Konkurs aber nach Abschluß eines Zwangsausgleichs (§157 Konkursordnung) oder mangels Teilnahme oder Vermögens (§166 Konkursordnung) oder mit Einverständnis der Gläubiger (§167 Konkursordnung) aufgehoben worden ist.
+(2) Gleiches gilt, wenn die Gesellschaft durch die Eröffnung des Konkurses aufgelöst, der Konkurs aber nach Abschluß eines Zwangsausgleichs (§157 Insolvenzordnung) oder mangels Teilnahme oder Vermögens (§166 Insolvenzordnung) oder mit Einverständnis der Gläubiger (§167 Insolvenzordnung) aufgehoben worden ist.
 (3) Die Abwickler haben die Fortsetzung der Gesellschaft zur Eintragung in das Firmenbuch anzumelden; sie haben bei der Anmeldung nachzuweisen, daß noch nicht mit der Verteilung des Vermögens der Gesellschaft unter die Aktionäre begonnen worden ist.
 (4) Der Fortsetzungsbeschluß hat keine Wirkung, bevor er in das Firmenbuch des Sitzes der Gesellschaft eingetragen worden ist.
 

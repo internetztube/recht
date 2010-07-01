@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40096243","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40118650","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 Erster Theil.
 Execution.
@@ -30,7 +30,7 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 4. gerichtliche Aufkündigungen eines Bestandvertrages über Grundstücke, Gebäude und andere unbewegliche oder gesetzlich für unbeweglich erklärte Sachen, über Schiffmühlen und auf Schiffen errichtete Bauwerke, wenn gegen die Aufkündigung nicht rechtzeitig Einwendungen erhoben worden sind, sowie unter der gleichen Voraussetzung die gerichtlichen Aufträge zur Übergabe oder Übernahme des Bestandgegenstandes;
 - 5. Vergleiche, welche über privatrechtliche Ansprüche vor Civil- oder Strafgerichten abgeschlossen wurden;
 - 6. in Verfahren außer Streitsachen ergangene Beschlüsse, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind;
-- 7. die im Konkurs- oder Ausgleichsverfahren ergangenen rechtskräftigen gerichtlichen Beschlüsse und die amtlichen Eintragungen in das im Konkurs- oder Ausgleichsverfahren angelegte Anmeldungsverzeichnis, soweit sie nach §61 der Konkursordnung oder §54 der Ausgleichsordnung vollstreckbar sind;
+- 7. die im Konkurs- oder Ausgleichsverfahren ergangenen rechtskräftigen gerichtlichen Beschlüsse und die amtlichen Eintragungen in das im Konkurs- oder Ausgleichsverfahren angelegte Anmeldungsverzeichnis, soweit sie nach §61 der Insolvenzordnung oder §54 der Ausgleichsordnung vollstreckbar sind;
 - 8. rechtskräftige Erkenntnisse der Strafgerichte, welche über die Kosten des Strafverfahrens oder über die privatrechtlichen Ansprüche ergehen oder eine bestellte Sicherheit für verfallen erklären;
 - 9. rechtskräftige Beschlüsse und Entscheidungen der Civil- und Strafgerichte, wodurch gegen Parteien oder deren Vertreter Geldstrafen oder Geldbußen verhängt werden;
 - 10. Entscheidungen über privatrechtliche Ansprüche, welche von Verwaltungsbehörden oder anderen hiezu berufenen öffentlichen Organen gefällt wurden und einem die Execution hemmenden Rechtszuge nicht mehr unterworfen sind, sofern die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
@@ -452,15 +452,15 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (3) Wenn nur in Ansehung einzelner der in Execution gezogenen Gegenstände oder eines Theiles des Anspruches Gründe für die Aufschiebung der Execution eintreten, ist die Execution in dem einen Falle einstweilen nur hinsichtlich der übrigen Gegenstände, in dem anderen Falle aber nur wegen des durch den Aufschiebungsgrund nicht betroffenen Theiles des Anspruches fortzuführen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12020966","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 44","id":"NOR40118651","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§. 44.
+**§. 44.**
 (1) Die Bewilligung der Executionsaufschiebung hat zu unterbleiben, wenn die Execution begonnen oder fortgeführt werden kann, ohne dass dies für denjenigen, der die Aufschiebung verlangt, mit der Gefahr eines unersetzlichen oder schwer zu ersetzenden Vermögensnachtheiles verbunden wäre.
 (2) Die Aufschiebung der Exekution ist von einer entsprechenden Sicherheitsleistung des Antragstellers abhängig zu machen:
-- 1. wenn die Tatsachen, auf die sich die Einwendungen gegen den Anspruch oder gegen die Exekutionsbewilligung (§§35 und 36) stützen, nicht durch unbedenkliche Urkunden dargetan sind;
-- 2. wenn ein naher Angehöriger des Verpflichteten (§32 Konkursordnung) oder eine mit ihm in Hausgemeinschaft lebende Person später als 14 Tage nach dem Exekutionsvollzuge die Widerspruchsklage (§37) erhebt und der Kläger nicht bescheinigt, daß er von dem Vollzuge erst kurz vor oder nach Ablauf dieses Zeitraumes Kenntnis erlangen konnte und daß er die Klage ohne unnötigen Aufschub eingebracht hat;
+- 1. wenn die Tatsachen, auf die sich die Einwendungen gegen den Anspruch oder gegen die Exekutionsbewilligung (§§ 35 und 36) stützen, nicht durch unbedenkliche Urkunden dargetan sind;
+- 2. wenn ein naher Angehöriger des Verpflichteten (§ 32 Insolvenzordnung) oder eine mit ihm in Hausgemeinschaft lebende Person später als 14 Tage nach dem Exekutionsvollzuge die Widerspruchsklage (§ 37) erhebt und der Kläger nicht bescheinigt, daß er von dem Vollzuge erst kurz vor oder nach Ablauf dieses Zeitraumes Kenntnis erlangen konnte und daß er die Klage ohne unnötigen Aufschub eingebracht hat;
 - 3. wenn die Aufschiebung der Exekution die Befriedigung des betreibenden Gläubigers zu gefährden geeignet ist. Treten erst nach Bewilligung der Aufschiebung Umstände ein, die eine solche Gefährdung wahrscheinlich machen, so kann demjenigen, auf dessen Ansuchen die Aufschiebung bewilligt wurde, auf Antrag aufgetragen werden, innerhalb einer bestimmten Frist Sicherheit zu leisten, widrigens die Exekution wieder aufgenommen werden würde.
-(3) Bei der Entscheidung über einen Aufschiebungsantrag nach §42 Abs.1 Z2a sind die Erfolgsaussichten der außerordentlichen Revision nicht zu prüfen.
+(3) Bei der Entscheidung über einen Aufschiebungsantrag nach § 42 Abs. 1 Z 2a sind die Erfolgsaussichten der außerordentlichen Revision nicht zu prüfen.
 (4) Bei Bewilligung der Aufschiebung hat das Gericht anzugeben, für wie lange die Execution aufgeschoben sein soll.
 (5) Ein aufgeschobenes Executionsverfahren wird, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, nur auf Antrag wieder aufgenommen.
 
@@ -1149,15 +1149,15 @@ Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle 
 (4) § 89e GOG ist anzuwenden.
 
 ## § 107b
-<!-- {"label":"§ 107b","id":"NOR40096269","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 107b","id":"NOR40118652","since":"2010-07-01"} -->
 
 **Unabhängigkeit des Zwangsverwalters**
-§107b. (1) Der Zwangsverwalter muss vom Verpflichteten und von den betreibenden Gläubigern unabhängig sein. Er darf kein naher Angehöriger (§32 KO) und kein Konkurrent des Verpflichteten sein.
+§ 107b. (1) Der Zwangsverwalter muss vom Verpflichteten und von den betreibenden Gläubigern unabhängig sein. Er darf kein naher Angehöriger (§ 32 IO) und kein Konkurrent des Verpflichteten sein.
 (2) Der Zwangsverwalter hat Umstände, die geeignet sind, seine Unabhängigkeit in Zweifel zu ziehen, unverzüglich dem Gericht anzuzeigen. Er hat dem Exekutionsgericht jedenfalls bekannt zu geben, dass er
-- 1. den Verpflichteten, dessen nahe Angehörige (§32 KO) oder organschaftliche Vertreter vertritt oder berät oder dies innerhalb von fünf Jahren vor der Zwangsverwaltung getan hat,
+- 1. den Verpflichteten, dessen nahe Angehörige (§ 32 IO) oder organschaftliche Vertreter vertritt oder berät oder dies innerhalb von fünf Jahren vor der Zwangsverwaltung getan hat,
 - 2. einen Gläubiger des Verpflichteten vertritt oder berät oder einen betreibenden Gläubiger gegen den Verpflichteten innerhalb von drei Jahren vor der Zwangsverwaltung vertreten oder beraten hat oder
 - 3. einen unmittelbaren Konkurrenten oder vom Verfahren wesentlich Betroffenen vertritt oder berät.
-(3) Ist der Zwangsverwalter eine juristische Person, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs.2 Z1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person beteiligten Personen dem Exekutionsgericht bekannt zu geben.
+(3) Ist der Zwangsverwalter eine juristische Person, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs. 2 Z 1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person beteiligten Personen dem Exekutionsgericht bekannt zu geben.
 (4) Die vom Zwangsverwalter bekannt gegebenen Umstände sind, wenn sie das Gericht nicht zum Anlass nimmt, um den Zwangsverwalter zu entheben, den Parteien weiterzuleiten.
 
 ## § 108

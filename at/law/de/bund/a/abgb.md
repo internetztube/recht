@@ -5957,10 +5957,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 1161
-<!-- {"label":"§ 1161","id":"NOR12018897","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1161","id":"NOR40118645","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Konkurs.**
-§1161. Welche Wirkungen die Eröffnung des Konkurses über das Vermögen des Dienstgebers auf das Dienstverhältnis hat, bestimmt die Konkursordnung.
+§1161. Welche Wirkungen die Eröffnung des Konkurses über das Vermögen des Dienstgebers auf das Dienstverhältnis hat, bestimmt die Insolvenzordnung.
 
 ## § 1162
 <!-- {"label":"§ 1162","id":"NOR12018898","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -7289,10 +7289,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1408. Übernimmt bei Veräußerung einer Liegenschaft der Erwerber ein auf ihr haftendes Pfandrecht, so ist dies im Zweifel als Schuldübernahme zu verstehen. Der Veräußerer kann, nach vollzogener Übertragung des Eigentums, den Gläubiger zur Annahme des neuen Schuldners an seiner Stelle schriftlich mit der Wirkung auffordern, daß die Einwilligung als erteilt gilt, wenn sie nicht binnen sechs Monaten versagt wird. Auf diese Wirkung muß in der Aufforderung ausdrücklich hingewiesen sein.
 
 ## § 1409
-<!-- {"label":"§ 1409","id":"NOR12019154","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 1409","id":"NOR40118646","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§1409. (1) Übernimmt jemand ein Vermögen oder ein Unternehmen, so ist er unbeschadet der fortdauernden Haftung des Veräußerers den Gläubigern aus den zum Vermögen oder Unternehmen gehörigen Schulden, die er bei der Übergabe kannte oder kennen mußte, unmittelbar verpflichtet. Er wird aber von der Haftung insoweit frei, als er an solchen Schulden schon so viel berichtigt hat, wie der Wert des übernommenen Vermögens oder Unternehmens beträgt.
-(2) Ist jedoch ein naher Angehöriger des Veräußerers (§32 KO) der Übernehmer, so trifft ihn diese Verpflichtung, soweit er nicht beweist, daß ihm die Schulden bei der Übergabe weder bekannt waren noch bekannt sein mußten.
+§ 1409. (1) Übernimmt jemand ein Vermögen oder ein Unternehmen, so ist er unbeschadet der fortdauernden Haftung des Veräußerers den Gläubigern aus den zum Vermögen oder Unternehmen gehörigen Schulden, die er bei der Übergabe kannte oder kennen mußte, unmittelbar verpflichtet. Er wird aber von der Haftung insoweit frei, als er an solchen Schulden schon so viel berichtigt hat, wie der Wert des übernommenen Vermögens oder Unternehmens beträgt.
+(2) Ist jedoch ein naher Angehöriger des Veräußerers (§ 32 IO) der Übernehmer, so trifft ihn diese Verpflichtung, soweit er nicht beweist, daß ihm die Schulden bei der Übergabe weder bekannt waren noch bekannt sein mußten.
 (3) Entgegenstehende Vereinbarungen zwischen Veräußerer und Übernehmer zum Nachteile der Gläubiger sind diesen gegenüber unwirksam.
 
 ## § 1409a

@@ -1008,12 +1008,12 @@ Liquidation der Gesellschaft.
 (2) Ist die Einlage noch nicht zur Gänze geleistet worden, so hat sie der stille Gesellschafter bis zu dem Betrag, welcher zur Deckung seines Anteils am Verlust erforderlich ist, zur Konkursmasse einzuzahlen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40069925","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 188","id":"NOR40118653","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtung im Konkurs**
 §188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Konkurses zwischen dem Inhaber des Unternehmens und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masseverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
 (2) Die Anfechtung ist ausgeschlossen, wenn der Konkurs in Umständen seinen Grund hat, die erst nach der Vereinbarung der Rückgewähr oder des Erlasses eingetreten sind.
-(3) Die Vorschriften der Konkursordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
+(3) Die Vorschriften der Insolvenzordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
 
 ## § 189
 <!-- {"label":"§ 189","id":"NOR40114059","since":"2010-01-01","amended_by":"BGBl. I Nr. 140/2009"} -->
