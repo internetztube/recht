@@ -126,11 +126,11 @@ angegebene Zeitpunkt.
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40119915","since":"2010-07-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§14. (1) Wird ein Unternehmen oder ein im Rahmen eines Unternehmens gesondert geführter Betrieb im Ganzen übereignet, so haftet der Erwerber
+§ 14. (1) Wird ein Unternehmen oder ein im Rahmen eines Unternehmens gesondert geführter Betrieb im Ganzen übereignet, so haftet der Erwerber
 - a) für Abgaben, bei denen die Abgabepflicht sich auf den Betrieb des Unternehmens gründet, soweit die Abgaben auf die Zeit seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres entfallen;
 - b) für Steuerabzugsbeträge, die seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres abzuführen waren.
 Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Betracht kommenden Schulden kannte oder kennen mußte und insoweit, als er an solchen Abgabenschuldigkeiten nicht schon so viel entrichtet hat, wie der Wert der übertragenen Gegenstände und Rechte (Besitzposten) ohne Abzug übernommener Schulden beträgt.
-(2) Die Bestimmungen des Abs.1 gelten nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Konkursmasse, im Weg des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger.
+(2) Die Bestimmungen des Abs. 1 gelten nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Insolvenzmasse im Sinne des § 2 Abs 2 der Insolvenzordnung (IO) oder bei einem Erwerb während der Überwachung durch eine im Sanierungsplan bezeichnete Person als Treuhänder der Gläubiger (§§ 157 bis 157f IO).
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40104627","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
