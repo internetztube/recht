@@ -124,7 +124,7 @@ angegebene Zeitpunkt.
 § 13. Juristische Personen, die dem Willen eines anderen Unternehmens (Unternehmers) derart untergeordnet sind, daß sie keinen eigenen Willen haben (Organgesellschaft), haften für diejenigen Abgaben des beherrschenden Unternehmens (Unternehmers), bei denen die Abgabepflicht sich auf den Betrieb des beherrschten Unternehmens gründet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12051689","since":"1992-07-31","amended_by":"BGBl. Nr. 448/1992"} -->
+<!-- {"label":"§ 14","id":"NOR40119915","since":"2010-07-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 §14. (1) Wird ein Unternehmen oder ein im Rahmen eines Unternehmens gesondert geführter Betrieb im Ganzen übereignet, so haftet der Erwerber
 - a) für Abgaben, bei denen die Abgabepflicht sich auf den Betrieb des Unternehmens gründet, soweit die Abgaben auf die Zeit seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres entfallen;
@@ -427,126 +427,11 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 
 § 50. Die Abgabenbehörden haben ihre sachliche und örtliche Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, zu deren Behandlung sie nicht zuständig sind, so haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu weisen.
 
-## § 51
-<!-- {"label":"§ 51","id":"NOR12043824","since":"1962-01-01"} -->
-
-§51. (1) Über Zuständigkeitsstreite zwischen Abgabenbehörden entscheidet die gemeinsame Oberbehörde.
-(2) Bei Gefahr im Verzug hat jede Abgabenbehörde in ihrem Amtsbereich die notwendigen Amtshandlungen unter gleichzeitiger Verständigung der anderen Behörde vorzunehmen.
-
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40115708","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **2. Zuständigkeit der Abgabenbehörden des Bundes**
 § 52. Soweit nicht anderes bestimmt wird, sind für die Zuständigkeit der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010 und des Bundesgesetzes über den unabhängigen Finanzsenat – UFSG maßgeblich.
-
-## § 52a
-<!-- {"label":"§ 52a","id":"NOR40047390","since":"2003-12-20"} -->
-
-§52a. (1) Die sachliche Zuständigkeit einer Abgabenbehörde für die Erhebung von Abgaben endet mit dem Zeitpunkt, in dem eine andere Abgabenbehörde von den ihre Zuständigkeit begründenden Voraussetzungen Kenntnis erlangt. Vom Übergang der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen. Solange eine solche Verständigung nicht ergangen ist, können Anbringen auch noch bei der bisher zuständig gewesenen Abgabenbehörde eingebracht werden.
-(2) Für einen Übergang der sachlichen Zuständigkeit auf ein anderes Finanzamt gilt §75 sinngemäß.
-(3) Für einen Übergang der sachlichen Zuständigkeit auf eine andere Abgabenbehörde erster Instanz gilt §71 sinngemäß.
-
-## § 52b
-<!-- {"label":"§ 52b","id":"NOR40104635","since":"2009-03-26"} -->
-
-§52b. Für Landes- und Gemeindeabgaben gilt §52a nicht.
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR40031996","since":"2003-01-01"} -->
-
-**3. Örtliche Zuständigkeit von Abgabenbehörden erster Instanz**
-§53. (1) Für die Feststellung der Einheitswerte (§186) ist örtlich zuständig:
-- a) bei zum land- und forstwirtschaftlichen Vermögen gehörenden Betrieben, bei Grundstücken und Betriebsgrundstücken sowie bei Gewerbeberechtigungen, die nicht zu einem gewerblichen Betrieb gehören, das Finanzamt, in dessen Bereich die wirtschaftliche Einheit (Untereinheit) gelegen ist (Lagefinanzamt). Erstreckt sich diese auf den Amtsbereich mehrerer Finanzämter, so ist das Finanzamt zuständig, in dessen Bereich der wertvollste Teil der wirtschaftlichen Einheit (Untereinheit) gelegen ist;
-- b) bei gewerblichen Betrieben und bei Gewerbeberechtigungen, die zu einem gewerblichen Betrieb gehören, das Finanzamt, in dessen Bereich sich die Geschäftsleitung des Betriebes befindet (Betriebsfinanzamt). Ist diese im Ausland, so gilt als Betriebsfinanzamt jenes Finanzamt, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Betriebes befindet;
-- c) bei freien Berufen das Finanzamt, von dessen Bereich aus die Berufstätigkeit vorwiegend ausgeübt wird.
-(2) Für die im §189 vorgesehene Feststellung des gemeinen Wertes ist das für die Erhebung der Körperschaftsteuer der betreffenden juristischen Person berufene Finanzamt (§58) örtlich zuständig.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR40104636","since":"2009-03-26"} -->
-
-§54. (1) Für die gesonderten Feststellungen gemäß §187 und für die Feststellungen der Einkünfte gemäß §188 Abs.1 lit.a bis c ist örtlich zuständig:
-- a) bei Einkünften aus Land- und Forstwirtschaft das Lagefinanzamt (§53 Abs.1 lit.a), bei einer Mehrheit von Lagefinanzämtern jedoch jenes Finanzamt, in dessen Bereich sich die Leitung des Betriebes befindet;
-- b) bei Einkünften aus Gewerbebetrieb das Betriebsfinanzamt (§53 Abs.1 lit.b);
-- c) bei Einkünften aus selbständiger Arbeit das Finanzamt, von dessen Bereich aus die Berufstätigkeit vorwiegend ausgeübt wird.
-(2) Für die Feststellungen der Einkünfte aus Vermietung und Verpachtung unbeweglichen Vermögens (§188 Abs.1 lit.d) ist das Lagefinanzamt (§53 Abs.1 lit.a) örtlich zuständig.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR40047392","since":"2003-12-20"} -->
-
-§55. (1) Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben (unbeschränkt Steuerpflichtige), ist das Wohnsitzfinanzamt (Abs.2) örtlich zuständig, soweit nicht nach Abs.3, 4, 5 oder 6 ein anderes Finanzamt zuständig ist.
-(2) Wohnsitzfinanzamt ist jenes Finanzamt, in dessen Bereich der Abgabepflichtige einen Wohnsitz oder in Ermangelung eines Wohnsitzes seinen gewöhnlichen Aufenthalt (§26) hat. Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter gilt als Wohnsitzfinanzamt jenes, in dessen Bereich sich der Abgabepflichtige vorwiegend aufhält.
-(3) Unterhält eine natürliche Person als Einzelunternehmer nur einen Betrieb (Land- und Forstwirtschaft, Gewerbebetrieb oder selbständige Arbeit), bei Einkünften aus selbständiger Arbeit jedoch nur bei von einer Betriebsstätte des Unternehmers aus vorwiegend ausgeübter Berufstätigkeit, so richtet sich die örtliche Zuständigkeit für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person, entsprechend der Art des Betriebes, nach §54 Abs.1. Dies gilt sinngemäß, wenn eine natürliche Person als Einzelunternehmer mehrere derartige Betriebe unterhält und es sich bei allen auf Grund des §54 Abs.1 in Betracht kommenden Finanzämtern um dasselbe Finanzamt handelt.
-(4) Ist eine natürliche Person als Mitunternehmer nur an einer Personenvereinigung ohne eigene Rechtspersönlichkeit mit Geschäftsleitung in einer sich über die Amtsbereiche mehrerer Finanzämter, darunter den des Wohnsitzfinanzamtes der natürlichen Person, erstreckenden Gemeinde beteiligt, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig. Dies gilt nicht, wenn sich die örtliche Zuständigkeit nach Abs.3 richtet.
-(5) Die Zuständigkeitsbestimmungen der Abs.3 und 4 gelten für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen auch dann, wenn nur eine dieser Personen einen Betrieb unterhält oder wenn nur eine der zusammen zu veranlagenden Personen als Mitunternehmer an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt ist, ohne daß eine andere der zusammen zu veranlagenden Personen einen Betrieb unterhält.
-(6) Wäre auf Grund der vorstehenden Bestimmungen für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen nicht bloß ein Finanzamt örtlich zuständig, so ist von diesen mehreren Finanzämtern jenes zuständig, das erstmals vom Vorhandensein steuerpflichtigen Vermögens Kenntnis erlangt hat.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR40047393","since":"2003-12-20"} -->
-
-§56. Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt (§26) haben (beschränkt Steuerpflichtige), ist das Finanzamt örtlich zuständig, in dessen Bereich sich Vermögen des Abgabepflichtigen befindet; trifft dies für mehrere Finanzämter zu, so ist das Finanzamt zuständig, in dessen Bereich sich der wertvollste Teil des Vermögens befindet. Hat der Abgabepflichtige im Inland kein Vermögen, so ist das Finanzamt örtlich zuständig, in dessen Bereich die gewerbliche oder berufliche Tätigkeit im Inland vorwiegend ausgeübt oder verwertet wird oder worden ist.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR40104637","since":"2009-03-26"} -->
-
-§57. (1) In Angelegenheiten des Steuerabzuges vom Arbeitslohn ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des zur Abfuhr der Lohnsteuer Verpflichteten oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die Feststellung der Einkünfte (§188) obliegt.
-(2) Die Zuständigkeit für die Erlassung von Freibetragsbescheiden (§63 EStG1988) und damit zusammenhängenden Mitteilungen zur Vorlage beim Arbeitgeber richtet sich nach §55 Abs.1 bis 4.
-(3) Für die Erhebung der Dienstgeberbeiträge gemäß den §§41 ff Familienlastenausgleichsgesetz1967 ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die Feststellung der Einkünfte (§188) obliegt.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR40047395","since":"2003-12-20"} -->
-
-§58. Für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen sowie der nach den Abgabenvorschriften selbständig abgabepflichtigen Personenvereinigungen ohne eigene Rechtspersönlichkeit und Vermögensmassen, die ihre Geschäftsleitung oder ihren Sitz im Inland haben (unbeschränkt Steuerpflichtige), ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung befindet; ist dieser nicht im Inland gelegen, so richtet sich die örtliche Zuständigkeit nach dem Sitz. Befinden sich weder Geschäftsleitung noch Sitz im Inland (beschränkt Steuerpflichtige), so ist das Finanzamt örtlich zuständig, in dessen Bereich sich die wertvollste Steuerquelle befindet.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40104638","since":"2009-03-26"} -->
-
-§59. Für die Erhebung der nicht durch §57 geregelten Fälle der Abzugsteuern ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Abfuhrpflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die Feststellung der Einkünfte (§188) obliegt.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR12043833","since":"1962-01-01"} -->
-
-§60. (1) Für die Erhebung der Gewerbesteuer ist bis einschließlich der Festsetzung und Zerlegung der Steuermeßbeträge das Betriebsfinanzamt (§53 Abs.1 lit.b) örtlich zuständig.
-(2) Bei der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital sind für die weiteren Schritte der Erhebung die Finanzämter örtlich zuständig, in deren Amtsbereich sich die hebeberechtigten Gemeinden befinden. Erstreckt sich eine hebeberechtigte Gemeinde über die Amtsbereiche mehrerer Finanzämter, so ist, wenn eines derselben das Betriebsfinanzamt ist, dieses Finanzamt, sonst das Finanzamt örtlich zuständig, in dessen Amtsbereich die wirtschaftlich bedeutendste Betriebsstätte gelegen ist.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR40104639","since":"2009-03-26"} -->
-
-§61. Für die Erhebung der Umsatzsteuer ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die Feststellung der Einkünfte (§188) obliegt.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR12043835","since":"1980-04-19"} -->
-
-§62. Für die Zerlegung der Einheitswerte für Zwecke der Grundsteuer und für die Erhebung der Grundsteuer bis einschließlich der Festsetzung und Zerlegung der Steuermeßbeträge ist das Lagefinanzamt (§53 Abs.1 lit.a) örtlich zuständig.
-
-## § 63
-<!-- {"label":"§ 63","id":"NOR12043836","since":"1980-04-19"} -->
-
-§63. (1) Für die Erhebung der Erbschaftssteuer vom Erwerb von Todes wegen und von Zweckzuwendungen von Todes wegen ist das Finanzamt örtlich zuständig, in dessen Bereich sich das Gericht befindet, das die Verlassenschaftsabhandlung durchführt.
-(2) Für die Erhebung der Schenkungssteuer von Schenkungen unter Lebenden und von Zweckzuwendungen unter Lebenden ist das Finanzamt örtlich zuständig, in dessen Bereich der Geschenkgeber, bei Zweckzuwendungen der mit ihrer Ausführung Beschwerte, seinen Wohnsitz hat. Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sinngemäß anzuwenden. Ist der Geschenkgeber (Beschwerte) eine juristische Person, eine Personenvereinigung ohne eigene Rechtspersönlichkeit oder eine Vermögensmasse, so richtet sich die Zuständigkeit nach §58.
-(3) Ist für die Erhebung der Erbschafts- und Schenkungssteuer eine örtliche Zuständigkeit gemäß Abs.1 oder 2 nicht gegeben, so ist das Finanzamt örtlich zuständig, das zuerst von dem abgabepflichtigen Tatbestand Kenntnis erlangt.
-
-## § 64
-<!-- {"label":"§ 64","id":"NOR40104640","since":"2009-03-26"} -->
-
-§64. (1) Für die Erhebung der Grunderwerbsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich das Grundstück (der wertvollste Teil des Grundstückes) gelegen ist.
-(2) Unterliegt ein einheitlicher Erwerbsvorgang teils der Grunderwerbsteuer, teils der Erbschafts- und Schenkungssteuer so richtet sich die örtliche Zuständigkeit nach den Bestimmungen des Abs.1.
-(3) Bei Erwerbsvorgängen gemäß §1 Abs.3 Grunderwerbsteuergesetz1987 ist jenes Finanzamt zur Erhebung der Grunderwerbsteuer zuständig, in dessen Bereich das zum Vermögen der Gesellschaft gehörende Grundstück gelegen ist. Gehören zum Vermögen der Gesellschaft mehrere Grundstücke, die im Zuständigkeitsbereich verschiedener Finanzämter gelegen sind, so ist das Finanzamt zuständig, in dessen Bereich sich der wertvollste Teil des Grundbesitzes befindet.
-
-## § 66
-<!-- {"label":"§ 66","id":"NOR12043839","since":"1962-01-01"} -->
-
-§66. (1) Für die Erhebung der Stempel- und Rechtsgebühren sowie der Kapitalverkehrsteuern mit Ausnahme der Gesellschaftsteuer ist das Finanzamt örtlich zuständig, das zuerst von dem abgabepflichtigen Tatbestand Kenntnis erlangt.
-(2) Für die Erhebung der Gesellschaftsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich die Gesellschaft ihre Geschäftsleitung oder, wenn die Geschäftsleitung nicht im Inland ist, ihren Sitz hat.
-
-## § 67
-<!-- {"label":"§ 67","id":"NOR12052164","since":"1993-01-13"} -->
-
-§67. Für die Erhebung der Versicherungssteuer und der Feuerschutzsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung, des Sitzes (Wohnsitzes) oder der wirtschaftlich bedeutendsten inländischen Betriebsstätte des Versicherers oder seines zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten befindet.
-
-## § 68
-<!-- {"label":"§ 68","id":"NOR40062313","since":"2004-12-31"} -->
-
-§68. Für die Erhebung der Verbrauchsteuern, soweit diese nicht anläßlich der Einfuhr zu erheben sind, ist, wenn nicht anderes bestimmt wird, das Zollamt örtlich zuständig, in dessen Bereich der Tatbestand verwirklicht wird, an den die Abgabepflicht geknüpft ist. Kann nicht festgestellt werden, wo dieser verwirklicht wurde, so ist jenes Zollamt örtlich zuständig, das zuerst vom abgabepflichtigen Tatbestand Kenntnis erlangt.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40115709","since":"2010-01-14"} -->
@@ -556,37 +441,6 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - 1. in Sachen, die sich auf ein unbewegliches Gut beziehen: nach der Lage des Gutes;
 - 2. in Sachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen: nach dem Ort, von dem aus das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, worden ist oder werden soll;
 - 3. in sonstigen Sachen: zunächst nach dem Wohnsitz (Sitz) des Abgabepflichtigen, dann nach seinem Aufenthalt, schließlich nach seinem letzten Wohnsitz (Sitz) im Inland, wenn aber keiner dieser Zuständigkeitsgründe in Betracht kommen kann oder Gefahr im Verzug ist, nach dem Anlaß zum Einschreiten.
-
-## § 71
-<!-- {"label":"§ 71","id":"NOR40043928","since":"2003-08-21"} -->
-
-§71. Die örtlich zuständige Abgabenbehörde erster Instanz kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung oder Beschleunigung des Verfahrens, für die Erhebung einer Abgabe eine andere sachlich zuständige Abgabenbehörde erster Instanz mit Bescheid bestimmen, sofern nicht überwiegende Interessen der Partei entgegenstehen.
-
-## § 71a
-<!-- {"label":"§ 71a","id":"NOR40104641","since":"2009-03-26"} -->
-
-§71a. Für Landes- und Gemeindeabgaben gilt §71 nicht.
-
-## § 72
-<!-- {"label":"§ 72","id":"NOR12043845","since":"1980-04-19"} -->
-
-§72. Die Geltendmachung abgabenrechtlicher Haftungen obliegt den Abgabenbehörden, die für die Einhebung der den Gegenstand der Haftung bildenden Abgabe örtlich zuständig sind.
-
-## § 73
-<!-- {"label":"§ 73","id":"NOR12050423","since":"1989-12-30"} -->
-
-§73. Die Zuständigkeit eines Finanzamtes für die Erhebung von Abgaben endet, abgesehen von den Fällen des §71, mit dem Zeitpunkt, in dem ein anderes Finanzamt von den seine Zuständigkeit begründenden Voraussetzungen Kenntnis erlangt. Vom Übergang der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen; eine solche Verständigung ist in Lohnsteuerangelegenheiten gegenüber dem Arbeitnehmer nur erforderlich, wenn ein über sein Anbringen durchzuführendes oder gegen ihn gerichtetes Lohnsteuerverfahren beim Übergang der Zuständigkeit noch nicht rechtskräftig abgeschlossen ist. Solange eine vorgesehene Verständigung nicht ergangen ist, können Anbringen auch noch bei der bisher zuständig gewesenen Abgabenbehörde eingebracht werden.
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR40116606","since":"2003-01-01"} -->
-
-**b) Behörden zweiter Instanz.**
-§74. (Anm.: aufgehoben durch BGBl. I Nr. 97/2002)
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR40031997","since":"2003-01-01"} -->
-
-§75. Der Übergang der örtlichen Zuständigkeit auf eine andere Abgabenbehörde erster Instanz berührt nicht die Zuständigkeit der bisher zuständig gewesenen Abgabenbehörde erster Instanz im Berufungsverfahren betreffend von ihr erlassene Bescheide.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40118961","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
