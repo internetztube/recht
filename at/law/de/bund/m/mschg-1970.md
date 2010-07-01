@@ -235,15 +235,43 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (5) Die Umschreibung der Marke ist zu veröffentlichen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12028549","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 29","id":"NOR40113521","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 **3. Löschung**
-§29. (1) Die Marke ist zu löschen:
+§ 29. (1) Die Marke ist zu löschen
 - 1. auf Antrag des Inhabers;
-- 2. wenn die Registrierung nicht rechtzeitig erneuert worden ist (§19);
-- 3. wenn das Markenrecht aus anderen als den unter Z1 und 2 angeführten Gründen erloschen ist;
-- 4. auf Grund einer rechtskräftigen Entscheidung, mit der einem bei der Nichtigkeitsabteilung gestellten Löschungsantrag stattgegeben wurde.
-(2) Die Löschung ist im Markenregister (§17) einzutragen und zu veröffentlichen.
+- 2. wenn die Registrierung nicht rechtzeitig erneuert worden ist (§ 19);
+- 3. wenn das Markenrecht aus anderen als den unter Z 1 und 2 angeführten Gründen erloschen ist;
+- 4. auf Grund einer rechtskräftigen Entscheidung, mit der eine Registrierung wegen eines Widerspruchs aufgehoben wurde;
+- 5. auf Grund einer rechtskräftigen Entscheidung, mit der einem bei der Nichtigkeitsabteilung gestellten Löschungsantrag stattgegeben wurde.
+(2) Die Löschung ist im Markenregister (§ 17) einzutragen und zu veröffentlichen.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40113526","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+
+§ 29a. (1) Innerhalb von drei Monaten ab dem Tag der Veröffentlichung der Registrierung der Marke (§ 17 Abs. 5) kann gegen die Registrierung Widerspruch erhoben werden. Dieser kann nur auf eine Marke unter den Voraussetzungen des § 30 Abs. 1 gestützt werden. Dies gilt auch für angemeldete Marken vorbehaltlich ihrer Registrierung.
+(2) Bei Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, tritt die Veröffentlichung in dem vom Internationalen Büro der Weltorganisation für geistiges Eigentum herausgegebenen Veröffentlichungsblatt an die Stelle der nach Abs. 1 genannten Veröffentlichung. Die Widerspruchsfrist beginnt mit dem ersten Tag des Monats, der dem Monat folgt, der als Ausgabemonat jenes Veröffentlichungsblattes angegeben ist, in dem die Veröffentlichung der international registrierten Marke enthalten ist.
+(3) Der begründete Widerspruch muss spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Er ist schriftlich zusammen mit allen Beilagen in zweifacher Ausfertigung einzubringen.
+(4) Wird die für den Widerspruch zu zahlende Gebühr nicht innerhalb der Widerspruchsfrist entrichtet, so gilt der Widerspruch als nicht eingebracht.
+(5) Eine Wiedereinsetzung in die Frist zur Einbringung eines Widerspruchs und zur Entrichtung der Widerspruchsgebühr findet nicht statt.
+(6) Die Möglichkeiten einer Antragstellung an die Nichtigkeitsabteilung bleiben unberührt.
+
+## § 29b
+<!-- {"label":"§ 29b","id":"NOR40113527","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+
+§ 29b. (1) Der Markeninhaber ist nach Ablauf der Widerspruchsfrist über alle fristgerecht eingelangten Widersprüche in Kenntnis zu setzen und es ist ihm zur Erstattung einer schriftlichen Äußerung eine angemessene, aus rücksichtswürdigen Gründen verlängerbare Frist einzuräumen. § 42 Abs. 3 erster Satz ist sinngemäß anzuwenden, selbst wenn der Widerspruch auf einer Anmeldung beruht, die zum Entscheidungszeitpunkt noch nicht zur Registrierung geführt hat. Die im § 42 Abs. 1 angeführten Bestimmungen über die Anfechtung sind im Widerspruchsverfahren anzuwenden, soweit im Folgenden nichts Gegenteiliges bestimmt ist.
+(2) Nach fristgerechter Äußerung des Markeninhabers trifft das nach § 35 Abs. 1 zuständige Mitglied wegen eines etwa notwendigen Schriftwechsels, Herbeischaffung der von den Parteien angebotenen Beweismittel sowie der Aufnahme von Beweisen die entsprechenden Verfügungen. Es hat auf Antrag einer Partei, oder wenn es dies im Einzelfall zur Entscheidung über den Widerspruch für erforderlich hält, von Amts wegen eine mündliche Verhandlung anzuberaumen. Das Mitglied hat unter freier Würdigung des vorliegenden Tatsachen- und Beweismaterials Beschluss zu fassen.
+(3) Sofern ein Widerspruch auf eine im Veröffentlichungszeitpunkt der Marke, gegen die er sich richtet, seit mehr als fünf Jahren registrierte Marke gestützt ist, kann ihm nur stattgegeben werden, wenn auf Verlangen des Markeninhabers innerhalb einer angemessenen Frist glaubhaft gemacht wird, dass ein § 33a entsprechender Löschungsgrund nicht vorliegt. Bringt der Markeninhaber innerhalb einer Frist von zwei Monaten ab Zustellung der zur Glaubhaftmachung der Benutzung vorgelegten Unterlagen bei der zuständigen Stelle einen § 33a entsprechenden Löschungsantrag gegen die Marke des Widersprechenden ein, und weist dies innerhalb einer angemessenen Frist nach, so ist das Widerspruchsverfahren zu unterbrechen und nach rechtskräftiger Entscheidung dieses Verfahrens von Amts wegen oder über Antrag aufzunehmen.
+(4) Ergänzend kann ein Widerspruchsverfahren gemäß § 190 ZPO unterbrochen werden, wenn der Widerspruch auf eine Anmeldung gestützt ist, bei einer streitverfangenen internationalen Registrierung die Gesetzmäßigkeitsprüfung (§ 20) noch nicht rechtskräftig abgeschlossen ist, eine der streitverfangenen Marken in ihrem Bestand angefochten oder die widerspruchsbegründende Marke selbst widerspruchsverfangen ist, oder mehrere Widersprüche gegen dieselbe Markenregistrierung eingereicht wurden. Im letztgenannten Fall ist im Wege einer Vorprüfung unter Einbeziehung der schriftlichen Äußerungen darauf abzustellen, ob die Markenregistrierung aufgrund eines anderen oder mehrerer anderer Widersprüche voraussichtlich aufgehoben wird.
+(5) Die aus einem Widerspruch resultierende gänzliche oder teilweise Aufhebung einer Marke wirkt auf den Beginn der Schutzdauer zurück.
+(6) Soweit eine Marke rechtskräftig aufgehoben wurde oder einer internationalen Registrierung im Rahmen der Gesetzmäßigkeitsprüfung (§ 20) rechtskräftig der Schutz verweigert wurde oder soweit eine Marke aufgrund einer rechtskräftigen Entscheidung, mit der einem bei der Nichtigkeitsabteilung gestellten Löschungsantrag mit Wirkung auf den Beginn der Schutzdauer zurück stattgegeben wurde, gelöscht wurde, gilt ein anhängiges Widerspruchsverfahren gegen diese Marke im entsprechenden Umfang als erledigt und sind die Parteien darüber in Kenntnis zu setzen. In gleicher Weise wird ein Widerspruchsverfahren beendet, wenn während des Verfahrens das Eintragungsverfahren bezüglich der widerspruchsbegründenden Anmeldung ohne Registrierung beendet wird oder die widerspruchsbegründende Marke rechtskräftig ihren Schutz für Österreich verliert.
+(7) Die Parteien haben die Kosten des Widerspruchsverfahrens selbst zu tragen.
+
+## § 29c
+<!-- {"label":"§ 29c","id":"NOR40113528","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+
+§ 29c. (1) Das zuständige Mitglied hat die mündliche Verhandlung zu eröffnen und zu leiten. Es hat sich von der Identität der Erschienenen zu überzeugen sowie ihre Parteistellung und die etwaige Vertretungsbefugnis zu prüfen. Es hat die Verhandlung ohne Zulassung von Abschweifungen oder Weitläufigkeiten so zu führen, dass den Parteien das Recht auf Gehör gewahrt wird. Als Verhandlungsleiter bestimmt das Mitglied die Reihenfolge, in der die Parteien zu hören, die Beweise aufzunehmen und die Ergebnisse früher aufgenommener Beweise oder Erhebungen vorzutragen und zu erörtern sind. Es entscheidet über Beweisanträge und hat offensichtlich unerhebliche Anträge zurückzuweisen. Ihm steht auch die Befugnis zu, die Verhandlung nach Bedarf zu unterbrechen und zu vertagen und den Zeitpunkt für die Fortsetzung der Verhandlung mündlich zu bestimmen. Über die Verhandlung ist ein Protokoll aufzunehmen.
+(2) Das Gebührenanspruchsgesetz – GebAG ist anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12041079","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -347,20 +375,20 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (3) Die Bestimmung des § 75 Abs. 2 des Patentgesetzes 1970 findet Anwendung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40059562","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40113523","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§41. (1) Mitglieder des Patentamtes und des Obersten Patent- und Markensenates sind unter den Voraussetzungen des §76 Abs.1 des Patentgesetzes1970 von der Mitwirkung ausgeschlossen.
-(2) Mitglieder des Patentamtes sind von der Mitwirkung in der Beschwerdeabteilung ausgeschlossen, wenn die Beschwerde eine Marke betrifft, an deren Prüfung auf Gesetzmäßigkeit (§20) oder Ähnlichkeit (§§21 und 22) sie mitgewirkt haben.
+§ 41. (1) Mitglieder des Patentamtes und des Obersten Patent- und Markensenates sind unter den Voraussetzungen des § 76 Abs. 1 des Patentgesetzes 1970 von der Mitwirkung ausgeschlossen.
+(2) Mitglieder des Patentamtes sind von der Mitwirkung in der Beschwerdeabteilung ausgeschlossen, wenn die Beschwerde eine Marke betrifft, an deren Prüfung auf Gesetzmäßigkeit (§ 20) oder Ähnlichkeit (§§ 21 und 22) oder an deren Prüfung in einem Widerspruchsverfahren (§§ 29a bis 29c) sie mitgewirkt haben.
 (3) Mitglieder des Patentamtes sind von der Mitwirkung in der Nichtigkeitsabteilung und Mitglieder des Obersten Patent- und Markensenates von der Mitwirkung bei diesem ausgeschlossen
-- 1. im Verfahren über Anträge auf Löschung einer Marke gemäß §30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß §69a in Verbindung mit §30, an deren Prüfung auf Ähnlichkeit (§§21 und 22) sie mitgewirkt haben;
-- 2. im Verfahren über Anträge auf Löschung einer Marke gemäß §33 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß §69a in Verbindung mit §33, bei der sie an der Beschlußfassung über die Zulässigkeit der Registrierung mitgewirkt haben.
-(4) Die Bestimmungen des §76 Abs.3 und 4 des Patentgesetzes1970 gelten sinngemäß.
+- 1. im Verfahren über Anträge auf Löschung einer Marke gemäß § 30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 30, an deren Prüfung auf Ähnlichkeit (§§ 21 und 22) oder an deren Prüfung in einem Widerspruchsverfahren, sofern es sich um dieselben betroffenen Marken handelt (§§ 29a bis 29c), sie mitgewirkt haben;
+- 2. im Verfahren über Anträge auf Löschung einer Marke gemäß § 33 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 33, bei der sie an der Beschlussfassung über die Zulässigkeit der Registrierung mitgewirkt haben.
+(4) Die Bestimmungen des § 76 Abs. 3 und 4 des Patentgesetzes 1970 gelten sinngemäß.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40059563","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40113524","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
-§42. (1) Im Übrigen sind, soweit im folgenden nichts anderes bestimmt ist, auf das Verfahren die §§52 bis 56, 57b, 64, 66 bis 69, 70 Abs.4, §§71 bis 73, 79, 82 bis 86, 112 bis 126, 127 Abs.1, 2, 4 und 5, §128 erster Satz, §§128a bis 133 Abs.2, §§134, 135, 137 bis 145 und 165 des Patentgesetzes1970 sinngemäß anzuwenden.
-(2) Die im §17 Abs.5, im §28 Abs.5 und im §29 Abs.2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
+§ 42. (1) Im Übrigen sind, soweit im Folgenden nichts anderes bestimmt ist, auf das Verfahren die §§ 52 bis 56, 57b, 64, 66 bis 69, 70 Abs. 4, §§ 71 bis 73, 79, 82 bis 86, 112 bis 115, 116 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 128a bis 133 Abs. 2, §§ 134, 135, 137 bis 145 und 165 des Patentgesetzes 1970 sinngemäß anzuwenden.
+(2) Die im § 17 Abs. 5, im § 28 Abs. 5 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
 (3) Bringt der belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Löschung oder Übertragung der Marke zu verfügen oder die gänzliche oder teilweise Ungültigkeit der Marke nachträglich festzustellen. Wenn in einem Verfahren sowohl die Löschung als auch die Übertragung einer Marke beantragt wird, so hat die Nichtigkeitsabteilung, sofern sich aus dem Antrag nichts Gegenteiliges ergibt, die Übertragung zu verfügen.
 
 ## § 50
@@ -726,7 +754,7 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (4) Für Marken, deren Schutzdauer vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 endet, sind § 19 Abs. 2 und 3 und § 63 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Marken, deren Schutzdauer nach dem In-Kraft-Treten des genannten Bundesgesetzes endet, für die aber bereits vor dem In-Kraft-Treten des genannten Bundesgesetzes die Erneuerungsgebühr ordnungsgemäß gezahlt wird.
 
 ## § 77b
-<!-- {"label":"§ 77b","id":"NOR40113529","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 77b","id":"NOR40113530","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 §77b. (1) (Anm.: Tritt mit 1.7.2010 in Kraft.)
 (2) Auf bis zum 1. Jänner 2010 bei der Beschwerdeabteilung anhängige Beschwerden ist §36 in der bis zum 31. Dezember 2009 geltenden Fassung weiterhin anzuwenden.
