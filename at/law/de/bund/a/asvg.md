@@ -5649,9 +5649,11 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 ## § 351b
 <!-- {"label":"§ 351b","id":"NOR40121052","since":"2010-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
-**Verträge zwischen den Trägern der Pensionsversicherung und den Gebietskörperschaften über die Durchführung medizinischer Begutachtung**
+**Verträge zwischen den Trägern der Pensionsversicherung und den Gebietskörperschaften oder anderen öffentlich-rechtlichen Einrichtungen über die Durchführung medizinischer Begutachtung**
 § 351b. (1) Zwischen den Trägern der Pensionsversicherung und den in Betracht kommenden Gebietskörperschaften können Verträge abgeschlossen werden, die die Durchführung der medizinischen Begutachtung zur Beurteilung der Voraussetzungen einer Ruhestandsversetzung sowie des Anspruches auf Pflegegeld nach dem Bundespflegegeldgesetz und die hiefür zu entrichtenden Vergütungen regeln.
 (2) Die Pensionsversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) hat in den bundesgesetzlich vorgesehenen Fällen gegen Kostenersatz durch Erstattung von Befund und Gutachten in Ruhestandsversetzungsverfahren von Personen, die von der Pensionsversicherung nach diesem Bundesgesetz ausgenommen sind, mitzuwirken.
+(3) Die Pensionsversicherungsanstalt kann mit den Gebietskörperschaften, dem Arbeitsmarktservice und anderen öffentlichrechtlichen Einrichtungen Verträge über die medizinische Begutachtung von Personen zur Beurteilung ihrer Arbeitsfähigkeit abschließen. In diesen Verträgen ist der Kostenersatz für die medizinischen Begutachtungen unter Bedachtnahme auf die tatsächlich anfallenden Kosten zu vereinbaren.
+(4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
 <!-- {"label":"§ 351c","id":"NOR40105284","since":"2009-01-01","amended_by":"BGBl. I Nr. 33/2009"} -->
