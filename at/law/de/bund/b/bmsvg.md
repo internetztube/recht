@@ -457,19 +457,19 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (3) Forderungen gegen die BV-Kasse und Forderungen, die zu der Veranlagungsgemeinschaft gehören, können rechtswirksam nicht gegeneinander aufgerechnet werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40033052","since":"2002-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40118812","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Insolvenz**
-§ 36. (1) Die einer Veranlagungsgemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 KO).
+§ 36. (1) Die einer Veranlagungsgemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 IO).
 (2) Durch die Konkurseröffnung enden die Vertragsverhältnisse aus den Beitrittsverträgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40094119","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40118813","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Kurator**
 § 37. (1) Das Konkursgericht hat bei Konkurseröffnung einen Kurator zur Geltendmachung der Ansprüche aus den Beitrittsverträgen gegen die BV-Kasse zu bestellen. Ansprüche aus den Beitrittsverträgen gegen die BV-Kasse können nur vom Kurator geltend gemacht werden. Der Kurator ist verpflichtet, die Begünstigten auf ihr Verlangen vor Anmeldung des Anspruches zu hören. Die aus den Büchern der BV-Kasse feststellbaren Ansprüche gelten als angemeldet.
 (2) Der Masseverwalter hat dem Kurator auf Verlangen der Anwartschaftsberechtigten Einsicht in die Bücher und Aufzeichnungen des Unternehmens zu gewähren.
-(3) Der Kurator hat gegen die Konkursmasse Anspruch auf Ersatz seiner Barauslagen und auf eine angemessene Vergütung seiner Mühewaltung. § 125 KO gilt sinngemäß.
+(3) Der Kurator hat gegen die Konkursmasse Anspruch auf Ersatz seiner Barauslagen und auf eine angemessene Vergütung seiner Mühewaltung. § 125 IO gilt sinngemäß.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40033054","since":"2002-07-01"} -->
