@@ -584,7 +584,7 @@ Verwaltungsbehördliches Finanzstrafverfahren.
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40099539","since":"2008-08-01","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40115726","since":"2010-07-01","amended_by":"BGBl. I Nr. 9/2010"} -->
 
 **II. Hauptstück.**
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
@@ -594,7 +594,7 @@ Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
 - b) für Abgabenhehlerei und Monopolhehlerei jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
 - c) für Finanzvergehen nach §49a jenes Finanzamt, in dessen Bereich dieses Finanzvergehen entdeckt worden ist.
 - d) in den Fällen des §52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
-- e) in den Fällen der §§39 und 40 die Finanzämter Freistadt Rohrbach Urfahr, Salzburg-Land, Graz-Umgebung, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in den Ländern, in denen sie ihren Sitz haben, begangen oder entdeckt worden sind, und das Finanzamt für Gebühren und Verkehrsteuern in Wien, wenn diese Finanzvergehen in den Ländern Wien, Niederösterreich und Burgenland begangen oder entdeckt worden sind;
+- e) in den Fällen der §§39 und 40 die Finanzämter Freistadt Rohrbach Urfahr, Salzburg-Land, Graz-Umgebung, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in den Ländern, in denen sie ihren Sitz haben, begangen oder entdeckt worden sind, und das Finanzamt für Gebühren und Verkehrsteuern, wenn diese Finanzvergehen in den Ländern Wien, Niederösterreich und Burgenland begangen oder entdeckt worden sind;
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) (Anm.: aufgehoben durch BGBl.I Nr.99/2006).
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß §53 gegeben ist, einem Spruchsenat (§65) als Organ der Finanzstrafbehörde erster Instanz,
