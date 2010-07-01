@@ -19,12 +19,12 @@ language_status: "official"
 § 1. Ein Kredit, den eine Gesellschafterin oder ein Gesellschafter der Gesellschaft in der Krise gewährt, ist Eigenkapital ersetzend.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40045358","since":"2004-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40118815","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Krise**
 § 2. (1) Die Gesellschaft befindet sich in der Krise, wenn sie
-- 1. zahlungsunfähig (§ 66 KO) oder
-- 2. überschuldet (§ 67 KO) ist oder wenn
+- 1. zahlungsunfähig (§ 66 IO) oder
+- 2. überschuldet (§ 67 IO) ist oder wenn
 - 3. die Eigenmittelquote (§ 23 URG) der Gesellschaft weniger als 8% und die fiktive Schuldentilgungsdauer (§ 24 URG) mehr als 15 Jahre betragen, es sei denn, die Gesellschaft bedarf nicht der Reorganisation.
 (2) Im Fall des Abs. 1 Z 3 ist ein Kredit nur dann Eigenkapital ersetzend, wenn im Zeitpunkt der Gewährung
 - 1. aus dem zuletzt aufgestellten Jahresabschluss ersichtlich ist, dass die Eigenmittelquote weniger als 8% und die fiktive Schuldentilgungsdauer mehr als 15 Jahre betragen, oder
@@ -68,10 +68,10 @@ language_status: "official"
 - 5. sie dem Gesellschafter ermöglicht, einen beherrschenden Einfluss auszuüben; dies wird vermutet, wenn ein Gesellschafter zumindest 25% der Stimmrechte innehat und kein anderer eine zumindest gleichwertige Stimmrechtsmacht hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40045362","since":"2004-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40118816","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Abgestimmtes Verhalten**
-§ 6. Werden Kredite auf Grund abgestimmten Verhaltens durch mehrere Gesellschafter oder durch einen Gesellschafter auf Grund Absprache mit anderen gewährt, so werden die Kredit gebenden Gesellschafter erfasst, wenn sie und die an der Absprache beteiligten Gesellschafter zusammen im Ausmaß des § 5 beteiligt sind. Eine Absprache oder ein abgestimmtes Verhalten wird vermutet, wenn die Gesellschafter zueinander nahe Angehörige im Sinne des § 32 KO sind oder im Konzernverhältnis im Sinne des § 9 Abs. 1 stehen.
+§ 6. Werden Kredite auf Grund abgestimmten Verhaltens durch mehrere Gesellschafter oder durch einen Gesellschafter auf Grund Absprache mit anderen gewährt, so werden die Kredit gebenden Gesellschafter erfasst, wenn sie und die an der Absprache beteiligten Gesellschafter zusammen im Ausmaß des § 5 beteiligt sind. Eine Absprache oder ein abgestimmtes Verhalten wird vermutet, wenn die Gesellschafter zueinander nahe Angehörige im Sinne des § 32 IO sind oder im Konzernverhältnis im Sinne des § 9 Abs. 1 stehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40045363","since":"2004-01-01"} -->
