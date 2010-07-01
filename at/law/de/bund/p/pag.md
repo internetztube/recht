@@ -265,6 +265,12 @@ Erneuerungsgebühren
 (4) Wird die Klassengebühr nur unvollständig bezahlt, so hat der Anmelder über amtliche Aufforderung nach seiner Wahl entweder die fehlenden Gebühren zu entrichten oder die Anmeldung auf jene Klassen zu beschränken, für die die Klassengebühr entrichtet worden ist. Andernfalls ist die Anmeldung zur Gänze zurückzuweisen.
 (5) Die Gebühren des Eintragungsverfahrens für einen Antrag auf Erweiterung des Waren- und Dienstleistungsverzeichnisses einer im Zeitpunkt der Antragstellung noch nicht eingetragenen Marke ergeben sich aus dem Gebührenansatz gemäß Abs. 1 Z 1 und Z 2 reduziert um den Betrag gemäß Abs. 2. Wird der Antrag auf Erweiterung vor Zustellung einer nicht die Einzahlung der Gebühren betreffenden schriftlichen Aufforderung zur Mängelbehebung des Antrags auf Erweiterung und vor Erstellung der Ähnlichkeitsrecherche zum Antrag auf Erweiterung zurückgezogen, so sind die in Abs. 2 genannten Beträge zurückzuzahlen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR40113650","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+
+**Widerspruchsgebühr**
+§ 23. Für den Widerspruch gegen die Markenregistrierung ist eine Gebühr von 150 Euro zu zahlen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40059731","since":"2005-07-01"} -->
 
