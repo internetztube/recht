@@ -1532,7 +1532,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 § 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40114483","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40118686","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Haftung für Beitragsschuldigkeiten.**
 § 67. (1) Wenn mehrere Dienstgeber im Einvernehmen dieselbe Person, wenn auch gegen gesondertes Entgelt, in einer die Pflichtversicherung begründenden Weise beschäftigen, haften sie zur ungeteilten Hand für die Beiträge, denen das Gesamtentgelt zugrunde zu legen ist.
@@ -1556,7 +1556,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40099732","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2008"} -->
+<!-- {"label":"§ 67a","id":"NOR40118687","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 §67a. (1) Wird die Erbringung von Bauleistungen nach §19 Abs.1a des Umsatzsteuergesetzes1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§58 Abs.6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20% des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs.3 vorliegt.
@@ -1623,7 +1623,7 @@ Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflic
 § 67d. Der Bundesminister für Soziales und Konsumentenschutz hat bis zum 31. Oktober jedes Jahres erstmals im Jahr 2010, wenn die AuftraggeberInnenhaftung nach § 635 Abs. 1 bis spätestens 1. April 2009 in Kraft tritt, sonst erstmals im Jahr 2011 zu prüfen, ob die im vorangegangenen Kalenderjahr eingegangenen Haftungsbeträge in ihrer Gesamtheit unter Berücksichtigung der Auszahlungen nach § 67a Abs. 6 annähernd den in diesem Kalenderjahr uneinbringlichen Beiträgen nach § 67a Abs. 1 entsprechen, wobei Beitragsrückstände von Unternehmen, die mehr als die Hälfte des vorangegangenen Kalenderjahres in der HFU-Liste geführt wurden, außer Betracht bleiben. Liegt keine annähernde Entsprechung vor, so hat der Bundesminister für Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit den in § 67a Abs. 1 und 3 genannten Prozentsatz durch Verordnung bis zum Ablauf des 31. Dezember des jeweiligen Kalenderjahres so zu ändern, dass die Haftungsbeträge den uneinbringlichen Beiträgen nach § 67a Abs. 1 entsprechen. Zu diesem Zweck hat das Dienstleistungszentrum (§ 67c) dem Bundesminister für Soziales und Konsumentenschutz bis zum 31. Juli jedes Jahres eine Aufstellung der im vorangegangenen Kalenderjahr eingegangenen Haftungsbeträge, erfolgten Auszahlungen nach § 67a Abs. 6 und uneinbringlichen Beiträge nach § 67a Abs. 2 sowie der Beitragsrückstände von Unternehmen, die mehr als die Hälfte des vorangegangenen Kalenderjahres in der HFU-Liste geführt wurden, zu übermitteln. Vor der Herstellung des Einvernehmens zu dieser Verordnung ist der Bundesministerin für Gesundheit, Familie und Jugend Gelegenheit zur Stellungnahme zu geben. Eine Änderung des Prozentsatzes wird erst mit dem ersten Beitragszeitraum des folgenden Kalenderjahres wirksam.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12093522","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 68","id":"NOR40118688","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Verjährung der Beiträge.**
 § 68. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt bei Beitragsschuldnern und Beitragsmithaftenden binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Hat der Dienstgeber Angaben über Versicherte bzw. über deren Entgelt nicht innerhalb der in Betracht kommenden Meldefristen gemacht, so beginnt die Verjährungsfrist erst mit dem Tage der Meldung zu laufen. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Dienstgeber oder eine sonstige meldepflichtige Person (§ 36) keine oder unrichtige Angaben bzw. Änderungsmeldungen über die bei ihm beschäftigten Personen bzw. über deren jeweiliges Entgelt (auch Sonderzahlungen im Sinne des § 49 Abs. 2) gemacht hat, die er bei gehöriger Sorgfalt als notwendig oder unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
@@ -5329,14 +5329,14 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40088183","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 338","id":"NOR40110975","since":"2010-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Angehörigen des ärztlichen und zahnärztlichen Berufs, des Dentisten-, Hebammen-, und Apothekerberufs sowie zu den Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen**
 **ABSCHNITT I.**
 **Gemeinsame Bestimmungen.**
 **Regelung durch Verträge.**
-§ 338. (1) Die Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den freiberuflich tätigen Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen nach den §§ 52a und 52b des Ärztegesetzes 1998 und § 26 des Zahnärztegesetzes, BGBl. I Nr. 126/2005, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen, freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Pflegepersonen, die medizinische Hauskrankenpflege nach § 151 erbringen, und anderen Vertragspartnern/Vertragspartnerinnen werden durch privatrechtliche Verträge nach Maßgabe der folgenden Bestimmungen geregelt. Diese Verträge bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form.
+§ 338. (1) Die Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den freiberuflich tätigen Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen nach den §§ 52a und 52b des Ärztegesetzes 1998 und § 26 des Zahnärztegesetzes, BGBl. I Nr. 126/2005, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen, freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Pflegepersonen, die medizinische Hauskrankenpflege nach § 151 erbringen, und anderen Vertragspartnern/Vertragspartnerinnen werden durch privatrechtliche Verträge nach Maßgabe der folgenden Bestimmungen geregelt. Diese Verträge bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form. Die Verträge sowie allfällige Änderungen und Zusatzvereinbarungen sind vom Hauptverband im Internet zu veröffentlichen.
 (2) Durch die Verträge nach Abs. 1 ist die ausreichende Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen mit den gesetzlich und satzungsmäßig vorgesehenen Leistungen sicherzustellen. Eigene Einrichtungen der Versicherungsträger dürfen für die Versorgung mit diesen Leistungen nur nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften herangezogen werden.
 (2a) Die Versicherungsträger haben sich beim Abschluss von Verträgen nach Abs. 1 an den von der Bundesgesundheitskommission im Rahmen des Österreichischen Strukturplans Gesundheit (ÖSG) beschlossenen Großgeräteplan zu halten. Dieser Großgeräteplan ist nach Abstimmung mit der Sozialversicherung, bezüglich der nicht landesfondsfinanzierten Krankenanstalten sowie des extramuralen Bereiches auch nach Abstimmung mit der für diese Krankenanstalten in Betracht kommenden gesetzlichen Interessensvertretung im Einvernehmen mit den Ländern festzulegen. Verträge die dem widersprechen, sind ungültig.
 (3) Die Abs. 1, 2 und 2a gelten entsprechend für die Regelung der Beziehungen der Träger der Sozialversicherung zu den Krankenanstalten.
@@ -5518,10 +5518,10 @@ Wird ein Mitglied enthoben, ist sein Stellvertreter für die Dauer eines laufend
 (7) Die Kosten der Verfahren vor den in den §§ 344, 345, 345a und 346 vorgesehenen Kommissionen tragen je zur Hälfte die in Betracht kommende gesetzliche Interessenvertretung und der beteiligte Versicherungsträger (Hauptverband).
 
 ## § 348
-<!-- {"label":"§ 348","id":"NOR12093889","since":"1956-01-01"} -->
+<!-- {"label":"§ 348","id":"NOR40110976","since":"2010-07-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
 **Bestimmung des Inhaltes eines Gesamtvertrages durch die Bundesschiedskommission.**
-§ 348. (1) Auf Antrag der Österreichischen Ärztekammer oder des Hauptverbandes setzt die Bundesschiedskommission den Inhalt eines aufgekündigten Gesamtvertrages für höchstens drei Monate – gerechnet vom Tage der Entscheidung – fest. Dieser Antrag kann gestellt werden, wenn sechs Wochen vor Ablauf der Geltungsdauer des Gesamtvertrages ein neuer Gesamtvertrag nicht geschlossen wurde und wenn die Geltungsdauer des aufgekündigten Gesamtvertrages noch nicht abgelaufen ist.
+§ 348. (1) Auf Antrag der Österreichischen Ärztekammer oder des Hauptverbandes setzt die Bundesschiedskommission den Inhalt eines aufgekündigten Gesamtvertrages für höchstens drei Monate – gerechnet vom Tage der Entscheidung – fest. Dieser Antrag kann gestellt werden, wenn sechs Wochen vor Ablauf der Geltungsdauer des Gesamtvertrages ein neuer Gesamtvertrag nicht geschlossen wurde und wenn die Geltungsdauer des aufgekündigten Gesamtvertrages noch nicht abgelaufen ist. Der Inhalt des festgesetzten Gesamtvertrages ist vom Hauptverband im Internet zu veröffentlichen.
 (2) Wenn ein Antrag gemäß Abs. 1 fristgerecht gestellt wird, dann bleibt der aufgekündigte Gesamtvertrag bis zur Entscheidung der Bundesschiedskommission vorläufig in Kraft.
 (3) Mit Ablauf der Geltungsdauer des gemäß Abs. 1 festgesetzten Gesamtvertrages erlöschen die von seinem Geltungsbereich erfaßten Einzelverträge.
 
@@ -5647,7 +5647,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 351a. Zwischen dem Hauptverband und den in Betracht kommenden Bundesländern und Gemeinden sowie sonstigen Rechtsträgern von Krankenanstalten sind Verträge abzuschließen, die die Durchführung der Untersuchungen nach § 132b in den Vorsorge(Gesunden)-Untersuchungsstellen sowie Spitalsambulanzen und die hiefür zu entrichtenden Vergütungen regeln; diese Verträge bedürfen auch der Zustimmung des beteiligten Trägers der Krankenversicherung.
 
 ## § 351b
-<!-- {"label":"§ 351b","id":"NOR40034278","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 351b","id":"NOR40121052","since":"2010-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Verträge zwischen den Trägern der Pensionsversicherung und den Gebietskörperschaften über die Durchführung medizinischer Begutachtung**
 § 351b. (1) Zwischen den Trägern der Pensionsversicherung und den in Betracht kommenden Gebietskörperschaften können Verträge abgeschlossen werden, die die Durchführung der medizinischen Begutachtung zur Beurteilung der Voraussetzungen einer Ruhestandsversetzung sowie des Anspruches auf Pflegegeld nach dem Bundespflegegeldgesetz und die hiefür zu entrichtenden Vergütungen regeln.
