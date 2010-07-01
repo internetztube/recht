@@ -1654,16 +1654,16 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 (2) Vor der Entscheidung über eine bedingte Entlassung ist auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 167a
-<!-- {"label":"§ 167a","id":"NOR40033875","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 167a","id":"NOR40116525","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
 
 **Vollzug durch Aufnahme in öffentliche Krankenanstalten für Psychiatrie**
-§167a. (1) Die öffentlichen Krankenanstalten für Psychiatrie sind verpflichtet, die nach den §§158 Abs.4 und 161 eingewiesenen Personen aufzunehmen und anzuhalten.
-(2) Unterbrechungen, Ausgänge und Entlassungen sind nur nach Maßgabe der §§162 und 166 Z2 dieses Bundesgesetzes sowie des §47 des Strafgesetzbuches zulässig. Im übrigen gelten für die Vollziehung der Anhaltung die §§33 bis 38 des Unterbringungsgesetzes, BGBl. Nr.155/1990, in der jeweils geltenden Fassung mit folgenden Maßgaben sinngemäß:
+§ 167a. (1) Die öffentlichen Krankenanstalten für Psychiatrie sind verpflichtet, die nach den §§ 158 Abs. 4 und 161 eingewiesenen Personen aufzunehmen und anzuhalten.
+(2) Unterbrechungen, Ausgänge und Entlassungen sind nur nach Maßgabe der §§ 162 und 166 Z 2 dieses Bundesgesetzes sowie des § 47 des Strafgesetzbuches zulässig. Im übrigen gelten für die Vollziehung der Anhaltung die §§ 33 bis 38 des Unterbringungsgesetzes, BGBl. Nr. 155/1990, in der jeweils geltenden Fassung mit folgenden Maßgaben sinngemäß:
 - 1. Anstelle des Unterbringungsgerichtes entscheidet das Vollzugsgericht.
-- 2. Beschränkungen der Bewegungsfreiheit und des Verkehrs mit der Außenwelt sind auch zulässig, soweit sie zur Abwehr einer Gefahr im Sinne des §21 Abs.1 des Strafgesetzbuches notwendig sind.
-- 3. Auf §164 ist nach Möglichkeit Bedacht zu nehmen.
-(3) §71 Abs.2 letzter Satz gilt sinngemäß. Soweit ein Bedarf danach besteht, daß hinsichtlich der zur Anhaltung von psychisch Kranken bestehenden Einrichtungen (§158 Abs.4 Z1) zur Unterbringung geistig abnormer Rechtsbrecher zusätzliche Aufwendungen vorgenommen werden, kann der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen.
-(4) §48 Abs.3 gilt dem Sinne nach, ebenso §54 Abs.3 mit der Maßgabe, daß der Bund die entsprechenden Beträge für die Untergebrachten zu überweisen hat. Die Krankenanstalten haben die zur Beurteilung der Anspruchsvoraussetzungen erforderlichen Auskünfte zu erteilen.
+- 2. Beschränkungen der Bewegungsfreiheit, des Verkehrs mit der Außenwelt oder eines sonstigen Rechts sind auch zulässig, soweit sie zur Abwehr einer Gefahr im Sinne des § 21 Abs. 1 des Strafgesetzbuches notwendig sind.
+- 3. Auf § 164 ist nach Möglichkeit Bedacht zu nehmen.
+(3) § 71 Abs. 2 letzter Satz gilt sinngemäß. Soweit ein Bedarf danach besteht, daß hinsichtlich der zur Anhaltung von psychisch Kranken bestehenden Einrichtungen (§ 158 Abs. 4 Z 1) zur Unterbringung geistig abnormer Rechtsbrecher zusätzliche Aufwendungen vorgenommen werden, kann der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen.
+(4) § 48 Abs. 3 gilt dem Sinne nach, ebenso § 54 Abs. 3 mit der Maßgabe, daß der Bund die entsprechenden Beträge für die Untergebrachten zu überweisen hat. Die Krankenanstalten haben die zur Beurteilung der Anspruchsvoraussetzungen erforderlichen Auskünfte zu erteilen.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12028332","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
