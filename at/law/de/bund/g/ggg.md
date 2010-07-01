@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40108879","since":"2009-07-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40118068","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Entstehung der Gebührenpflicht**
 §2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -248,7 +248,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beantragte Exekutionsverfahren entstehen, erhöhen sich um den im § 6 Abs. 1 GEG 1962 angeführten Betrag; sie gehören zu den Kosten des Exekutionsverfahrens.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR40073578","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40118069","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **C. BESONDERE BESTIMMUNGEN FÜR SONSTIGE VERFAHRENSARTEN**
 **I. Zahlungspflicht im Konkurs-, Ausgleichs- und Reorganisationsverfahren**
@@ -308,19 +308,20 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR40097940","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40114078","since":"2010-07-01","amended_by":"BGBl. I Nr. 137/2009"} -->
 
 **VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen Verfahrens**
-§28. Zahlungspflichtig sind:
-- 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
-- 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§81 bis 98 Ehegesetz) beide Ehegatten;
+§ 28. Zahlungspflichtig sind:
+- 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
+- 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz) beide Ehegatten;
 - 3. bei Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken der Gläubiger und die Eigentümer der Liegenschaften;
 - 4. bei Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen derjenige, zu dessen Gunsten die Enteignung oder der enteignungsähnliche Vorgang stattfindet;
-- 5. bei den in §117 Abs.4 bis 6 WRG1959 geregelten Verfahren über den Kostenersatz nach §31 Abs.3 und 4 oder §138 Abs.3 und 4 WRG1959 der Bund;
-- 6. (Anm.: aufgehoben durch BGBl.I Nr.68/2008)
+- 5. bei den in § 117 Abs. 4 bis 6 WRG 1959 geregelten Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 der Bund;
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 68/2008)
 - 7. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlasst hat oder in dessen Interesse sie stattfindet;
-- 8. bei Verfahren über die Abstammung oder Nichtabstammung der Antragsteller; ist der Antragsteller jedoch minderjährig, entfällt eine Zahlungspflicht nach Tarifpost 12 lit.b Z2;
-- 9. in allen übrigen Fällen die Antragsteller.
+- 8. bei Verfahren über die Abstammung oder Nichtabstammung der Antragsteller; ist der Antragsteller jedoch minderjährig, entfällt eine Zahlungspflicht nach Tarifpost 12 lit. b Z 2;
+- 9. bei Bestellung eines Kinderbeistands nach § 104a AußStrG jede Partei; den Minderjährigen trifft jedoch keine Gebührenpflicht;
+- 10. in allen übrigen Fällen die Antragsteller.
 
 ## Art. 1 § 29
 <!-- {"label":"Art. 1 § 29","id":"NOR40097941","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
@@ -368,7 +369,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs.1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40108886","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40118070","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
