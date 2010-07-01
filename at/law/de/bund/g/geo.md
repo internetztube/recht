@@ -230,12 +230,12 @@ Z 25 oder Z 36 fallen;
 - 9. Die besonderen Vorschriften über die Verteilung der Jugend-, Jugendschutz- und der damit im Zusammenhang stehenden Vormundschaftssachen sowie der Geschäfte der Arbeitsgerichte bleiben unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40103351","since":"2009-01-01","amended_by":"BGBl. II Nr. 452/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40118675","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 19. Geschäftsverteilung bei den Gerichtshöfen I. Instanz.
+**§ 19. Geschäftsverteilung bei den Gerichtshöfen I. Instanz.**
 - 1. Für die Verteilung der Streitsachen, auch der Wechselsachen und der Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte gelten die Grundsätze des § 18 Z 1. Streitsachen nach dem Amtshaftungsgesetz sind stets einem Senat zuzuteilen. Doch können bei sehr großen Gerichtshöfen die Sachen der allgemeinen und der besonderen Gerichtsbarkeit (Handels- und Berggerichtsbarkeit) getrennt werden. Bei kleinen Gerichtshöfen sind Senats- und Einzelrichtersachen in einer Abteilung zu vereinigen.
 - 2. Anträge auf Exekutionsbewilligung gehören in die Gerichtsabteilung, in der der Exekutionstitel entstanden ist. Die Anträge auf Bewilligung der Exekution auf Grund ausländischer Exekutionstitel sind einer Streitabteilung zuzuweisen.
-- 3. Konkurse, Ausgleiche sowie Anträge auf Konkurseröffnung nach § 71 KO., dann Geschäftsaufsichten sind einem Senate zuzuweisen, dem im Falle der Zuständigkeit des Handelssenates (§ 64 KO., § 63 AusglO.) der Vorsitzende oder ein Mitglied des mit der Ausübung der Handelsgerichtsbarkeit betrauten Senates angehören soll.
+- 3. Konkurse, Ausgleiche sowie Anträge auf Konkurseröffnung nach § 71 IO., dann Geschäftsaufsichten sind einem Senate zuzuweisen, dem im Falle der Zuständigkeit des Handelssenates (§ 64 IO., § 63 AusglO.) der Vorsitzende oder ein Mitglied des mit der Ausübung der Handelsgerichtsbarkeit betrauten Senates angehören soll.
 - 4. Die Geschäfte des Handels- und Genossenschaftsregisters sind in der Regel nicht zu teilen; wenn eine Teilung unvermeidlich ist, hat sie der Teilung des Handels(Genossenschafts)registers zu folgen.
 - 5. Für die Verteilung der Angelegenheiten der Gerichtsbarkeit außer Streitsachen und der Rechtshilfesachen gelten die Grundsätze des § 18 Z 5 und 7. Die Erledigung der außerstreitigen Rechtsachen ist einem Senate zuzuweisen, der aus den Berichterstattern (§ 38 GOG.), allenfalls unter Heranziehung anderer Mitglieder des Gerichtshofes gebildet wird. Bei großen Gerichten können auch Fachabteilungen (Fachrichter) für außerstreitige Sachen gewisser Art, zum Beispiel für Aufgebotsachen (§ 425) bestellt werden.
 - 6. Die Geschäfte des Gerichtshofes in Sachen der Arbeitsgerichte sollen womöglich nicht geteilt werden.
@@ -312,11 +312,11 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (3) Der Urlaubsplan ist dem Präsidenten des vorgesetzen Gerichtshofes jährlich bis 10. Mai vorzulegen. Hiebei ist zu berichten, ob und welche Zuteilungen von Richtern und sonstigen Bediensteten zur Aushilfe während der Urlaubszeit erforderlich sind. Auf Grund des vorgelegten Planes hat der Präsident, soweit sein Wirkungskreis reicht, über die Gewährung der angesprochenen Urlaube zu entscheiden sowie die sonst etwa erforderlichen Verfügungen, insbesondere wegen Zuteilung von Ersatzkräften, zu treffen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40026188","since":"2002-01-01","amended_by":"BGBl. II Nr. 496/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40118676","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **5. Kapitel.**
 **Die Geschäftsstelle.**
-§ 29. Einteilung der in der Geschäftsstelle verwendeten Personen.
+**§ 29. Einteilung der in der Geschäftsstelle verwendeten Personen.**
 (1) Die in der Geschäftsstelle verwendeten Personen gliedern sich in folgende Gruppen:
 - a) Beamte des gehobenen Fachdienstes in der Gerichtskanzlei,
 - b) Beamte des Fachdienstes bei Gericht,
@@ -350,7 +350,7 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (5) Zum Kanzleidienst gehören:
 Leitung einer Geschäftsabteilung, Sichten und Verteilen des Einlaufes, Führung der Geschäftsbehelfe, Herstellung der Ausfertigungen, Abfertigung der Geschäftsstücke, Kurzschrift, Maschinschrift und gleichartige Dienste.
 (6) Zum Vollstreckungsdienst und Gefangenenaufsichtsdienst bei Bezirksgerichten gehören:
-Die dem Vollstreckungsbeamten durch die Exekutionsordnung zugewiesenen Geschäfte einschließlich der damit im Zusammenhang stehenden kanzleimäßigen Verrichtungen sowie Inventuren nach §§ 96, 171 KO., die Verwahrung der Gefangenen, die Vorsorge für ihre Verpflegung und Beschäftigung, die Obsorge für das Gefangenhaus und die für den Gefangenaufsichtsdienst vorgeschriebenen kanzleimäßigen Verrichtungen. Im Bedarfsfalle sind auch Haus und Reinigungsarbeiten zu verrichten.
+Die dem Vollstreckungsbeamten durch die Exekutionsordnung zugewiesenen Geschäfte einschließlich der damit im Zusammenhang stehenden kanzleimäßigen Verrichtungen sowie Inventuren nach §§ 96, 171 IO., die Verwahrung der Gefangenen, die Vorsorge für ihre Verpflegung und Beschäftigung, die Obsorge für das Gefangenhaus und die für den Gefangenaufsichtsdienst vorgeschriebenen kanzleimäßigen Verrichtungen. Im Bedarfsfalle sind auch Haus und Reinigungsarbeiten zu verrichten.
 (7) Zum allgemeinen Hilfsdienst gehören:
 Saalwärter-, Turhüter- und Zustelldienste, einfache Abschreibarbeiten, Verpackungsarbeiten, Haus- und Reinigungsarbeiten.
 (8) Zur Besorgung des Fachdienstes (Abs. 4) können auch Kanzleibeamte mit Fachprüfung verwendet werden.
@@ -1177,15 +1177,15 @@ beizufügen; erforderlichenfalls ist eine Zustellverfügung beizusetzen. Wenn da
 (10) Soll eine Zustellung im Ausland bewirkt werden, so ist der Weg der Zustellung in der ZV. zu bezeichnen; zum Beispiel: “Durch Kantonsgericht X” oder “Durch Bundesministerium für Justiz”.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40026200","since":"2002-01-01","amended_by":"BGBl. II Nr. 496/2001"} -->
+<!-- {"label":"§ 126","id":"NOR40118677","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 126. Zustellung mit und ohne Zustellausweis.
+**§ 126. Zustellung mit und ohne Zustellausweis.**
 (1) Man unterscheidet Zustellung mit und Zustellung ohne Zustellausweis. Den Zustellausweis bildet bei der Postzustellung der Rückschein, bei der Zustellung durch Gerichtsbedienstete, durch die Ortsgemeinde oder im Auslande der Zustellschein.
 (2) Für Zustellung durch die Post sind Briefumschläge mit Rückschein nur dann zu verwenden, wenn ein Nachweis der Zustellung benötigt wird oder zu eigenen Handen zuzustellen ist. Die unnötige Verwendung von Rückscheinbriefen belastet die Empfänger mit überflüssigen Postgebühren, das Gericht und die Post mit zweckloser Arbeit.
 - a) Im Zivilprozeß genügt Zustellung ohne Ausweis, wenn eine Partei zur Beseitigung eines Formgebrechens (§ 59), zur Erteilung einer Auskunft (§ 55), zum persönlichen Erscheinen bei der Verhandlung (§ 183 Abs. 1 Z 1 ZPO.) oder zum Vergleichsversuche (§ 433 ZPO.) geladen oder von der Erteilung des Armenrechtes oder von der Vorlage eines Rechtsmittels verständigt wird; ein Zustellausweis ist ferner entbehrlich, wenn der Rechtsmittelwerber von der Verfügung über die Rechtsmittelschrift verständigt oder wenn die Berufungsmitteilung oder Revisionsbeantwortung zugestellt wird, bei Zustellung der vollstreckbaren Ausfertigung von Versäumungsurteilen, Zahlungsbefehlen, Zahlungsaufträgen und Aufkündigungen (§§ 143, 150, 542).
 - b) Im Exekutionsverfahren genügt Zustellung ohne Ausweis, wenn ein Gläubiger vom Vollzug oder Nichtvollzug einer Exekutionshandlung(EForm. Nr. 249, 250, 252 bis 255), von der Ablegung oder Nichtablegung eines Offenbarungseides (EForm. Nr. 168 und 169, GeoForm. Nr. 13), vom Beitritt eines anderen Gläubigers oder von der Einstellung eines Beitrittsverfahrens, von dem auf Betreiben eines anderen Gläubigers durchgeführten Verkauf (Versteigerung oder freihändiger Verkauf - EForm. Nr. 262) zu verständigen ist, in allen diesen Fällen aber nur, wenn nicht mit der Verständigung eine Kostenbestimmung oder ein anderer Beschluß, gegen den ein Rechtsmittel zulässig wäre, verbunden ist. Bei der Protokollierung von Einstellungsanträgen sollen die Parteien aufgefordert werden, auf die Zustellung des Einstellungsbeschlusses (und auf Rechtsmittel) zu verzichten (vgl. EForm. Nr. 154).
 - c) Im Verfahren außer Streitsachen ist nur dann mit Zustellausweis zuzustellen, wenn es das Gesetz anordnet (zum Beispiel § 124 GBG.) oder wenn es das Gericht für notwendig erachtet. Dies wird zum Beispiel der Fall sein bei der Zustellung von Aufforderungen, deren Nichtbefolgung Rechtsnachteile nach sich zieht, bei der Zustellung von Einantwortungsurkunden und anderen ein Verfahren abschließenden Verfügungen, von Unterhaltsfestsetzungen, Strafandrohungen u. dgl. Im allgemeinen hat in außerstreitigen Angelegenheiten, von Grundbuchssachen abgesehen, die Zustellung mit Ausweis als Ausnahme zu gelten.
-- d) Im Konkurs- und Ausgleichsverfahren genügt zufolge § 174 KO., § 63 AusglO. Zustellung ohne Ausweis in allen Fällen, wo die öffentliche Bekanntmachung durch Edikt vorgeschrieben ist. Andere wichtige Beschlüsse, zum Beispiel die Versagung der Bestätigung des Ausgleiches (§ 50 AusglO.) sind mit Rückschein abzufertigen.
+- d) Im Konkurs- und Ausgleichsverfahren genügt zufolge § 174 IO., § 63 AusglO. Zustellung ohne Ausweis in allen Fällen, wo die öffentliche Bekanntmachung durch Edikt vorgeschrieben ist. Andere wichtige Beschlüsse, zum Beispiel die Versagung der Bestätigung des Ausgleiches (§ 50 AusglO.) sind mit Rückschein abzufertigen.
 - e) Im Strafverfahren bedürfen insbesondere die Ladungen von Zeugen und Sachverständigen im Vorverfahren in der Regel keines Zustellausweises.
 - f) Zahlungsaufträge nach GeoForm. Nr. 50, Aufträge zur Zahlung einer Geldstrafe nach GeoForm. Nr. 58 und Aufforderungen zum Erlag eines Kostenvorschusses, falls an dessen Nichterlag Rechtsfolgen geknüpft sind, sind mit Zustellausweis, Zahlungsaufforderungen nach GeoForm. Nr. 13 (§ 76), Zahlungsaufforderungen nach GeoForm. Nr. 51 und Erlagscheine des Gerichtes und der Verwahrungsabteilung, die den Parteien zur Verfügung gestellt werden (§ 288), sind ohne Zustellausweis zuzustellen.
 - g) Wenn Akten oder Aktenstücke, Anzeigen, Auskünfte usw. an vorgesetzte Behörden, andere Gerichte, sonstige Amtsstellen und öffentliche Organe mit der Post übersendet werden (amtliche Sendungen), bedarf es, soweit diese Stellen nicht als Parteien am gerichtlichen Verfahren beteiligt sind, keines Rückscheines.
@@ -2502,10 +2502,10 @@ Findet sich in einem bei Gericht eingelangten Brief oder Paket ohne Wertangabe e
 (4) Ist kein Schätzmeister zur Hand, so haben sich die übernehmenden Beamten im Erlagsbericht über den Wert zu äußern; das Verwahrschaftsgericht kann nachträglich die Schätzung veranlassen.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR40103383","since":"2009-01-01","amended_by":"BGBl. II Nr. 452/2008"} -->
+<!-- {"label":"§ 305","id":"NOR40118678","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 305. Besondere Vorschriften über die Schätzung beim Erlag durch Gerichtabgeordnete- und Vollstrecker.
-(1) Werden Gegenstände nach den §§ 45 und 192a AusstreitG. von einem Gerichtsabgeordneten oder nach den §§ 259 und 298 EO. vom Vollstrecker gerichtlich erlegt oder auf Anordnung des Konkursgerichtes nach § 77 KO. verwahrt, so gilt folgendes:
+**§ 305. Besondere Vorschriften über die Schätzung beim Erlag durch Gerichtabgeordnete- und Vollstrecker.**
+(1) Werden Gegenstände nach den §§ 45 und 192a AusstreitG. von einem Gerichtsabgeordneten oder nach den §§ 259 und 298 EO. vom Vollstrecker gerichtlich erlegt oder auf Anordnung des Konkursgerichtes nach § 77 IO. verwahrt, so gilt folgendes:
 - 1. Wenn der Wert nach Ansicht des Gerichtsabgeordneten oder Vollstreckers 300 Euro nicht übersteigt und auch die Verwahrungsabteilung keinen höheren Wert vermutet, hat der Gerichtsabgeordnete oder Vollstrecker den Wertgegenstand selbst nach Art, Form und wesentlichen Kennzeichen zu beschreiben, ihn zu schätzen und die Schätzung durch seine Unterschrift zu bestätigen.
 - 2. Wenn aber der Gerichtsabgeordnete oder Vollstrecker oder die Verwahrungsabteilung einen Wert über 300 Euro vermutet, ist zu unterscheiden:
   - a) ist die sofortige Beiziehung eines Schätzmannes möglich, so hat der Gerichtsabgeordnete oder Vollstrecker die Beschreibung und Bewertung durch einen allgemein beeideten und gerichtlich zertifizierten Sachverständigen sogleich beim Erlage zu veranlassen;
@@ -3211,18 +3211,17 @@ Solange mehrere Sachen zur gemeinsamen Verhandlung und Entscheidung verbunden si
 Zu jedem Streitregister ist ein Namenverzeichnis nach GeoForm. Nr. 85 zu führen, in das auch die Mahnsachen, die noch in kein Register eingetragen sind, aufzunehmen sind. In das Namenverzeichnis sind Vor- und Zuname der Beklagten und die Namen der Kläger einzutragen. Zu reihen ist nach den Zunamen der Beklagten, bei Gerichten mit zahlreichen Streitabteilungen aber zweckmäßigerweise nach dem Zunamen der Kläger.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12004238","since":"1953-01-01"} -->
+<!-- {"label":"§ 393","id":"NOR40118679","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **3. Kapitel.**
-Exekutionssachen.
-§ 393. Das Exekutionsregister.
+**Exekutionssachen.**
+**§ 393. Das Exekutionsregister.**
 (1) Ein E-Register (Anm.: jetzt: ADV-E-Register) nach GeoForm Nr. 86 ist nur bei den Gerichten zu führen, die Exekutionen vollziehen haben.
 (2) In das E-Register (Anm.: jetzt: ADV-E-Register) sind einzutragen:
 - 1. Anträge auf Exekutionsbewilligung,
 - 2. Ersuchen der Exekutionsbewilligungsgerichte um Exekutionsvollzug,
-- 3. die Fälle in denen ein Landtafel-, Bergbuch- oder
-Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht überträgt;
-- 4. Ersuchen und Aufträge, betreffend gerichtliche Veräußerung im Konkurse (kridamäßige Veräußerungen, § 119 KO.).
+- 3. die Fälle in denen ein Landtafel-, Bergbuch- oder Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht überträgt;
+- 4. Ersuchen und Aufträge, betreffend gerichtliche Veräußerung im Konkurse (kridamäßige Veräußerungen, § 119 IO.).
 (3) Mehrere von demselben Gläubiger wider denselben Verpflichteten, wenn auch auf Grund desselben Exekutionstitels eingeleitete Exekutionen sind unter besonderen Zahlen einzutragen, wenn ihnen gesonderte Anträge zugrunde liegen. Die Ausdehnung einer Fahrnisexekution auf neu namhaft gemachte Fahrnisse ist nicht neu einzutragen. Im übrigen ist jeder selbständige Exekutionsantrag und jedes Ersuchen um Exekutionsvollzug neu einzutragen, aber nur ein einziges Mal, auch wenn gleichzeitig mehrere Exekutionsmittel beantragt werden.
 (4) Wird aber ein Antrag auf Zwangsversteigerung oder Zwangsverwaltung mit anderen Exekutionsmitteln als der zwangsweisen Pfandrechtsbegründung verbunden oder ist ein Exekutionsantrag in Rechte der in den §§ 334 ff. EO. bezeichneten Art mit einem Antrag auf andere Exekutionsmittel verbunden, so können nach der Exekutionsbewilligung die Geschäftsstücke, die andere Exekutionsmittel betreffen, zu einem besonderen Akt ausgeschieden werden. Dieser Akt ist mit einem Amtsvermerk und einer Ausfertigung der Exekutionsbewilligung zu eröffnen und ins E-Register (Anm.: jetzt: ADV-E-Register) unter besonderer Zahl einzutragen.
 
@@ -3252,10 +3251,10 @@ Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht
 (4) Anträge auf Leistung des Offenbarungseides (Anm.: jetzt: Vorlage eines Vermögensverzeichnisses) die im Anschluß an ein Exekutionsverfahren gestellt werden, sind zum E-Akt zu nehmen; selbständige Anträge dieser Art, die von anderen Behörden gestellt werden, gehören ins Hc-Register (Anm.: jetzt: ADV-N-Register).
 
 ## § 399
-<!-- {"label":"§ 399","id":"NOR12004244","since":"1953-01-01"} -->
+<!-- {"label":"§ 399","id":"NOR40118680","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 399. Eidesvormerk.
-(1) Die Bezirksgerichte haben einen Vormerk über abgelegte Offenbarungseide einschließlich der nach § 100 KO. und § 38 AusglO. sowie der auf Antrag anderer Behörden abgelegten Eide zu führen. Der Vormerk hat Namen, Beschäftigung und Anschrift des Eidesleisters, das Aktenzeichen und den Tag der Eidesleistung zu enthalten; er ist alphabetisch oder fortlaufend mit einem Namenverzeichnis zu führen. Bei größeren Gerichten ist er als Kartei anzulegen.
+**§ 399. Eidesvormerk.**
+(1) Die Bezirksgerichte haben einen Vormerk über abgelegte Offenbarungseide einschließlich der nach § 100 IO. und § 38 AusglO. sowie der auf Antrag anderer Behörden abgelegten Eide zu führen. Der Vormerk hat Namen, Beschäftigung und Anschrift des Eidesleisters, das Aktenzeichen und den Tag der Eidesleistung zu enthalten; er ist alphabetisch oder fortlaufend mit einem Namenverzeichnis zu führen. Bei größeren Gerichten ist er als Kartei anzulegen.
 (2) Bei Anträgen nach § 47 EO. hat die Geschäftsstelle aus dem Vormerk (Anm.: jetzt: der Liste der abgegebenen Vermögensverzeichnisse) für das laufende und die drei vorangehenden Jahre (Anm.: jetzt: das vorangehende Jahr) vor der Vorlage der Akten an den Richter festzustellen, ob und wann ein Eid (Anm.: jetzt: Vermögensverzeichnis) schon abgelegt wurde, und dies auf dem Akte zu vermerken. Ebenso haben die Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) vor dem Vollzug der Haft festzustellen, ob nicht der Eid (Anm.: jetzt: Vermögensverzeichnis) inzwischen zu einer anderen Sache abgelegt wurde.
 
 ## § 400
@@ -3346,13 +3345,13 @@ In das nach GeoForm. Nr. 90 zu führende A-Register sind einzutragen:
 Zum A-Register ist ein Namenverzeichnis nach GeoForm. Nr. 91 zu führen.
 
 ## § 412
-<!-- {"label":"§ 412","id":"NOR12004257","since":"1953-01-01"} -->
+<!-- {"label":"§ 412","id":"NOR40118681","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 412. Eintragungen im A-Register.
+**§ 412. Eintragungen im A-Register.**
 (1) Im A-Register ist in den Spalten 5 bis 11 der Tag des Beschlusses, in den Spalten 5 und 7 auch das Gericht anzugeben, an das eine Sache abgetreten wurde.
 (2) Fälle, in denen sich ergibt, daß eine Todfallsaufnahme nach § 51 AusstreitG. unterbleibt, sind in Spalte 6 auszutragen.
-(3) Spalte 10 ist zu verwenden, wenn die Abhandlung einem ausländischen Gericht überlassen wird (§§ 23, 137 ff. AusstreitG.), wenn der Konkurs über den Nachlaß nach § 139 KO. aufgehoben wird, wenn die erblose Verlassenschaft an den Bundesschatz übergeben wird (§ 130 AusstreitG.), endlich wenn ein Beschluß nach § 72 Abs. 2 oder 3 AusstreitG. ergeht, daß eine Abhandlung von Amts wegen nicht eingeleitet wird. In diesen Fällen sind der Tagesangabe beizufügen:
-bei Überlassung an ein ausländisches Gericht die Bezeichnung dieses Gerichtes, bei Aufhebung des Konkurses nach § 139 KO. die Buchstaben “Konk”, bei Überlassung der erblosen Verlassenschaft an den Bundesschatz das Wort “Bund”, wenn eine Verlassenschaftsabhandlung von Amts wegen nicht eingeleitet wird, die Buchstaben “kA.”; findet im letzten Falle dann doch auf Antrag eine Abhandlung statt, so ist das “kA.” abzustreichen.
+(3) Spalte 10 ist zu verwenden, wenn die Abhandlung einem ausländischen Gericht überlassen wird (§§ 23, 137 ff. AusstreitG.), wenn der Konkurs über den Nachlaß nach § 139 IO. aufgehoben wird, wenn die erblose Verlassenschaft an den Bundesschatz übergeben wird (§ 130 AusstreitG.), endlich wenn ein Beschluß nach § 72 Abs. 2 oder 3 AusstreitG. ergeht, daß eine Abhandlung von Amts wegen nicht eingeleitet wird. In diesen Fällen sind der Tagesangabe beizufügen:
+bei Überlassung an ein ausländisches Gericht die Bezeichnung dieses Gerichtes, bei Aufhebung des Konkurses nach § 139 IO. die Buchstaben “Konk”, bei Überlassung der erblosen Verlassenschaft an den Bundesschatz das Wort “Bund”, wenn eine Verlassenschaftsabhandlung von Amts wegen nicht eingeleitet wird, die Buchstaben “kA.”; findet im letzten Falle dann doch auf Antrag eine Abhandlung statt, so ist das “kA.” abzustreichen.
 (4) Wenn der Akt nach der Amtshandlung des Notars an das Gericht zurücklangt, ist die in der Spalte 11 eingetragene Tagesangabe abzustreichen.
 (5) Nach Ausfüllung der Spalten 5 bis 10 ist die Sache abzustreichen. Werden nachträglich Vermögensstücke oder eine letztwillige Erklärung aufgefunden, so gibt dies keinen Anlaß, die Sache unter neuer Zahl einzutragen, doch sind die Eintragungen in Spalte 6 oder 10 erforderlichenfalls abzustreichen (§ 363 Abs. 2).
 (6) Abhandlungen, die auf Grund des Tiroler Landesgesetzes LGBl. Nr. 47/1900 oder des Kärntner Landesgesetzes LGBl. Nr. 33/1903 durchgeführt werden, sind in der Bemerkungsspalte durch das Wort “Anerbe” kenntlich zu machen.
@@ -3587,12 +3586,12 @@ Ersuchen um die Vornahme bücherlicher Eintragungen gehören beim Grundbuchsgeri
 (5) In Spalte 10 sind Bemerkungen über die Überwachung der Ausgleichserfüllung durch Sachwalter der Gläubiger, über den Verbleib des Aktes, dann die Aktenzeichen zusammenhängender Akten, insbesondere des dem Konkurse vorangehenden Ausgleichsverfahrens (des dem Ausgleichsverfahren nachfolgenden Konkursverfahrens), einzutragen.
 
 ## § 439
-<!-- {"label":"§ 439","id":"NOR40020329","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"§ 439","id":"NOR40118682","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 439. Aktenbildung, Eidesvormerk (Anm.: jetzt: Vermögensverzeichnis).
+**§ 439. Aktenbildung, Eidesvormerk (Anm.: jetzt: Vermögensverzeichnis).**
 (1) Alle das Konkurs(Ausgleichs)verfahren betreffenden Schriftstücke sind zu demselben Akte zu nehmen ohne Rücksicht darauf, ob sie an den Konkurs(Ausgleichs)kommissär oder das Konkurs(Ausgleichs)gericht gerichtet sind.
 (2) Wenn zum Konkurs(Ausgleichs)kommissär der Richter eines Bezirksgerichtes bestellt wird, ist der Akt dem Bezirksgerichte zu übersenden; dieses hat den Akt unter demselben Aktenzeichen fortzuführen und die Aktenübersicht fortzusetzen.
-(3) Nach § 100 KO. und § 38 AusglO. abgelegte Eide sind zur Vormerkung dem Bezirks(Exekutions)gerichte mitzuteilen, in dessen Sprengel der Gemein(Ausgleichs)schuldner seinen Hauptwohnsitz hat.
+(3) Nach § 100 IO. und § 38 AusglO. abgelegte Eide sind zur Vormerkung dem Bezirks(Exekutions)gerichte mitzuteilen, in dessen Sprengel der Gemein(Ausgleichs)schuldner seinen Hauptwohnsitz hat.
 
 ## § 440
 <!-- {"label":"§ 440","id":"NOR12004285","since":"1953-01-01"} -->
@@ -4648,10 +4647,10 @@ Die beklagte Partei wird zu den von der klagenden Partei begehrten Leistungen un
 (2) Im Bericht des Gerichtsvollziehers über die Amtshandlung ist anzugeben, wohin die zu entfernenden Gegenstände geschafft und wem sie übergeben wurden; ferner sind die Personen anzuführen, die an den zwangsweise entfernten Gegenständen Pfandrechte oder andere Rechte behaupten oder für die gerichtliche Pfandrechte bestehen; hiebei ist anzugeben, ob sie von der Räumung bereits verständigt wurden oder noch schriftlich zu verständigen sind.
 
 ## § 570
-<!-- {"label":"§ 570","id":"NOR40103413","since":"2009-01-01","amended_by":"BGBl. II Nr. 452/2008"} -->
+<!-- {"label":"§ 570","id":"NOR40118683","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 570. Haftvollzug.
-(1) Bei Verhängung der Haft (§ 360 EO., § 101 KO.) ist eine Ausfertigung des Beschlusses zunächst nur dem betreibenden Gläubiger oder der gefährdeten Partei zuzustellen. Dem Gegner ist der Haftbefehl bei Vornahme der Verhaftung durch den Gerichtsvollzieher zuzustellen.
+**§ 570. Haftvollzug.**
+(1) Bei Verhängung der Haft (§ 360 EO., § 101 IO.) ist eine Ausfertigung des Beschlusses zunächst nur dem betreibenden Gläubiger oder der gefährdeten Partei zuzustellen. Dem Gegner ist der Haftbefehl bei Vornahme der Verhaftung durch den Gerichtsvollzieher zuzustellen.
 (2) (Anm.: aufgehoben durch BGBl. II Nr. 452/2008)
 
 ## § 571
