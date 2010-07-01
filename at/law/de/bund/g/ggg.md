@@ -33,13 +33,14 @@ language_status: "official"
   - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für das Verfahren zur Erlassung einstweiliger Verfügungen zweiter und dritter Instanz in einem und außerhalb eines Zivilprozesses mit der Überreichung der Rechtsmittelschrift;
   - d) für das Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses mit der Überreichung des Antrages, bei Protokollaranträgen mit dem Beginn der Niederschrift;
   - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrags, für das Verfahren nach §7a EO mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-  - f) für das Konkurs-, Ausgleichs- und Reorganisationsverfahren:
-    - aa) für den Konkurs mit der Zustellung des in §14a Abs.1 GEG angeführten Beschlusses an den Masseverwalter, im Fall des Zwangsausgleichs mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter;
-    - bb) für das Ausgleichsverfahren mit der Zustellung des im §14a Abs.1 GEG angeführten Beschlusses an den (Ausgleichs)Schuldner;
-    - cc) für das Reorganisationsverfahren mit seiner Aufhebung oder Einstellung (§§12 und 13 URG);
+  - f) für das Insolvenz- und Reorganisationsverfahren:
+    - aa) für das Konkursverfahren vor dem Gerichtshof mit der Zustellung des in §14a Abs.1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
+    - bb) für das Sanierungsverfahren vor dem Gerichtshof im Falle der Eigenverwaltung des Schuldners mit der Zustellung des in §14a Abs.2 GEG angeführten Beschlusses an den Schuldner, kommt dem Schuldner die Eigenverwaltung nicht zu, mit der Zustellung dieses Beschlusses an den Masseverwalter;
+    - cc) für das Schuldenregulierungsverfahren vor dem Bezirksgericht mit der Zustellung des im §14a Abs.1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
+    - dd) für das Reorganisationsverfahren mit der Zustellung des Aufhebungs- oder Einstellungsbeschlusses an den Schuldner (§§12 und 13 URG);
   - g) für die Verlassenschaftsabhandlung mit dem Zeitpunkt der Abgabe des Einantwortungsbeschlusses an die Geschäftsstelle zur Ausfertigung;
-  - h) für die in der Tarifpost 12 lit. a bis c und f bis h angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach §55a Abs.2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
-  - i) für die in der Tarifpost 12 lit.d angeführten außerstreitigen Verfahren mit deren Beendigung;
+  - h) für die in der Tarifpost 12 lit. a bis c, f, g und i angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach §55a Abs.2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
+  - i) für die in der Tarifpost 12 lit.d angeführten außerstreitigen Verfahren mit deren Beendigung, für das in der Tarifpost 12 lit. h Z 1 angeführte Verfahren mit Zustellung des Bestellungsbeschlusses an die Partei, für das in Tarifpost 12 lit. h Z 2 angeführte weitere Verfahren nach Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate;
   - j) für die in der Tarifpost 12a sowie die in der Anmerkung 3 zur Tarifpost 13 angeführten Rechtsmittelgebühren mit der Überreichung der Rechtsmittelschrift;
 - 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche sowie für Entscheidungen nach Tarifpost 7 lit.c im außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner beziehungsweise an den gesetzlichen Vertreter, im Falle eines Unterhaltsvergleichs mit der Beurkundung durch das Gericht;
@@ -251,12 +252,12 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 <!-- {"label":"Art. 1 § 22","id":"NOR40118069","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **C. BESONDERE BESTIMMUNGEN FÜR SONSTIGE VERFAHRENSARTEN**
-**I. Zahlungspflicht im Konkurs-, Ausgleichs- und Reorganisationsverfahren**
-§22. (1) In den Fällen der Tarifpost 6 lit.a Z1 ist der Masseverwalter verpflichtet, die Pauschalgebühr aus der Konkursmasse zu zahlen. Wenn jedoch die Aufhebung des Konkurses nicht von der vorherigen Bezahlung der Pauschalgebühr abhängig ist (Anmerkung 4 letzter Halbsatz zur Tarifpost 6), obliegt die Zahlung der Pauschalgebühr dem Gemeinschuldner. Wird im Fall des Zwangsausgleichs nach dessen Bestätigung die Pauschalgebühr erhöht, so obliegt die Zahlung des Erhöhungsbetrags dem Gemeinschuldner; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Gemeinschuldners übernommen haben.
-(2) In den Fällen der Tarifpost 6 lit.a Z2 ist der Gemeinschuldner zur Zahlung der Pauschalgebühr verpflichtet.
-(3) Für die Entrichtung der Pauschalgebühr für das Konkursverfahren ist nach rechtskräftiger Aufhebung des Konkurses weiters auch der Masseverwalter zahlungspflichtig, wenn ihm hinsichtlich dieser Gebühr ein Verschulden an einer Gebührenverkürzung zur Last fällt.
-(4) In den Fällen der Tarifpost 6 lit.b ist der Schuldner zur Zahlung der Pauschalgebühr verpflichtet. Weiters sind auch die Personen zahlungspflichtig, die im Ausgleich eine Haftung für die Verbindlichkeiten des Schuldners übernommen haben.
-(5) In den Fällen der Tarifpost 6 lit.c ist der Unternehmer, der die Einleitung des Reorganisationsverfahrens beantragt (§1 Abs.1 URG), zur Zahlung der Pauschalgebühr verpflichtet.
+**I. Zahlungspflicht im Insolvenz- und Reorganisationsverfahren**
+§ 22. (1) Im Falle der Beendigung des Konkursverfahrens vor dem Gerichtshof durch Schlussverteilung oder Bestätigung des Sanierungsplans ist der Masseverwalter verpflichtet, die Pauschalgebühr aus der Insolvenzmasse zu zahlen. Im Falle der Beendigung dieses Verfahrens mit Einverständnis der Gläubiger, Bestätigung des Zahlungsplans oder durch Einleitung des Abschöpfungsverfahrens obliegt die Zahlung der Pauschalgebühr dem Schuldner. Wird die Pauschalgebühr nach der Aufhebung des Konkursverfahrens erhöht, so obliegt die Zahlung des Erhöhungsbetrags dem Schuldner; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Schuldners übernommen haben.
+(2) Im Falle der Beendigung des Sanierungsverfahrens vor dem Gerichtshof mit Einverständnis der Gläubiger oder durch gerichtliche Bestätigung des Sanierungsplans ist der Schuldner zur Zahlung der Pauschalgebühr verpflichtet, wenn ihm die Eigenverwaltung zusteht; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Schuldners übernommen haben. Ist dem Schuldner hingegen die Eigenverwaltung entzogen, so obliegt die Zahlungspflicht dem Masseverwalter.
+(3) Ist dem Schuldner im Schuldenregulierungsverfahren vor dem Bezirksgericht die Eigenverwaltung entzogen, so ist im Falle der Beendigung des Verfahrens durch Schlussverteilung oder Bestätigung des Sanierungsplans der Masseverwalter verpflichtet, die Pauschalgebühr aus der Insolvenzmasse zu zahlen; im Falle der Beendigung mit Einverständnis der Gläubiger oder durch Bestätigung des Zahlungsplans oder durch Einleitung des Abschöpfungsverfahrens obliegt die Zahlung der Pauschalgebühr dem Schuldner. Wird die Pauschalgebühr nach der Aufhebung des Insolvenzverfahrens erhöht, so obliegt die Zahlung des Erhöhungsbetrags dem Schuldner; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Schuldners übernommen haben. Steht dem Schuldner hingegen im gesamten Verfahren die Eigenverwaltung zu, so ist für das Schuldenregulierungsverfahren keine Pauschalgebühr zu entrichten.
+(4) Für die Entrichtung der Pauschalgebühr für das Insolvenzverfahren ist nach rechtskräftiger Aufhebung des Konkurses weiters auch der Masseverwalter zahlungspflichtig, wenn ihm hinsichtlich dieser Gebühr ein Verschulden an einer Gebührenverkürzung zur Last fällt.
+(5) Im Falle der Aufhebung oder Einstellung des Reorganisationsverfahrens (§§ 12 und 13 URG) ist der Unternehmer, der die Einleitung des Reorganisationsverfahrens beantragt hat (§ 1 Abs. 1 URG), zur Zahlung der Pauschalgebühr verpflichtet.
 
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR40106532","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -478,7 +479,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 5. Die Pauschalgebühren nach Tarifpost 4 lit. b umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 208 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
 6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der – allenfalls nach Anmerkung 1a erhöhten – Pauschalgebühr nach Tarifpost 4 lit. b; daneben ist keine weitere Gerichtsgebühr zu entrichten.
 7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 1 450 Euro.
-**III. Konkurs-, Ausgleichs- und Reorganisationsverfahren**
+**III. Insolvenz- und Reorganisationsverfahren**
 | Tarif- post | Gegenstand | Höhe der Gebühren |
 | 5 | Eingabengebühren: |
 | a) Anträge eines Gläubigers auf Eröffnung des Konkurses; | 38 Euro |
@@ -489,18 +490,15 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in den Tarifposten 6 und 12a angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 6 | Pauschalgebühr: |
-| a) für das Konkursverfahren |
-| 1. im Falle der Beendigung des Konkurses durch Verteilung (§ 139 KO) oder durch Zwangsausgleich (§ 152b KO), | 15 vH der Entlohnung des Masseverwalters nach §§ 82 bis 82c KO, mindestens jedoch 384 Euro |
-| 2. im Falle der Beendigung des Konkurses mit Einverständnis der Gläubiger (§ 167 KO); | 15 vH der Entlohnung des Masseverwalters nach §§ 82 bis 82c KO, mindestens jedoch 384 Euro |
-| b) für das Ausgleichsverfahren im Falle der gerichtlichen Bestätigung des Ausgleiches (§ 49 AO) | 15 vH der Entlohnung des Ausgleichsverwalters, mindestens jedoch 384 Euro |
-| c) für ein Reorganisationsverfahren im Falle seiner Aufhebung oder Einstellung (§§ 12 und 13 URG); | 7,5 vH der Entlohnung des Reorganisationsprüfers, mindestens jedoch 384 Euro |
+| a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 384 Euro |
+| b) für ein Reorganisationsverfahren im Falle seiner Aufhebung oder Einstellung (§§ 12 und 13 URG); | 7,5 vH der Entlohnung des Reorganisationsprüfers, mindestens jedoch 384 Euro |
 **Anmerkungen**
-1. Die Aufhebung des Konkurses ist davon abhängig, dass die Pauschalgebühr bezahlt wird; im Fall des Zwangsausgleichs ist dessen Bestätigung davon abhängig, dass die Pauschalgebühr bezahlt oder beim Masseverwalter sichergestellt wird.
-2. Die Pauschalgebühr für das Konkursverfahren ist wie eine Masseforderung (§ 46 KO) zu behandeln. Die Pauschalgebühr für das Ausgleichsverfahren gehört zu den bevorrechteten Forderungen (§ 23 AO).
-3. Bei Eigenverwaltung des Schuldners ist keine Pauschalgebühr zu entrichten.
-4. Wird das Konkursverfahren durch Zahlungsplan (§ 196 KO) oder durch Einleitung des Abschöpfungsverfahrens (§ 200 Abs. 4 KO) beendet, so ist die Pauschalgebühr nach Tarifpost 6 lit. a Z 1 zu bemessen; die Regelung der Anmerkung 1 ist aber in diesen Fällen nicht anzuwenden.
+1. Die Aufhebung des Konkurses ist davon abhängig, dass die Pauschalgebühr bezahlt wird; im Fall des Sanierungsplans ist dessen Bestätigung davon abhängig, dass die Pauschalgebühr bezahlt oder sichergestellt wird.
+2. Die Pauschalgebühr für das Insolvenzverfahren ist wie eine Masseforderung zu behandeln.
+3. Bei Eigenverwaltung des Schuldners im Schuldenregulierungsverfahren ist keine Pauschalgebühr zu entrichten.
+4. (Anm.: aufgehoben durch BGBl. I Nr. 29/2010)
 5. Für die Bemessung der Pauschalgebühr nach Tarifpost 6 hat die von der jeweiligen Entlohnung zu entrichtende Umsatzsteuer außer Betracht zu bleiben.
-6. Wenn ohne Berücksichtigung der Gebührenpflicht nach Tarifpost 6 ein Geldbetrag zur Verteilung an die Konkursgläubiger verbliebe, nicht aber nach Abzug der in lit. a dieser Tarifpost vorgesehenen Pauschalgebühr, ist der Konkurs nach § 166 KO aufzuheben und der verbleibende Geldbetrag als Pauschalgebühr zu bezahlen. Die Regelungen über die Entrichtung der Pauschalgebühr für den Fall der Beendigung des Konkurses durch Verteilung (§ 139 KO) gelten entsprechend.
+6. Wenn ohne Berücksichtigung der Gebührenpflicht nach Tarifpost 6 ein Geldbetrag zur Verteilung an die Konkursgläubiger verbliebe, nicht aber nach Abzug der in lit. a dieser Tarifpost vorgesehenen Pauschalgebühr, so ist der verbleibende Geldbetrag als Pauschalgebühr zu bezahlen. Die Regelungen über die Entrichtung der Pauschalgebühr für den Fall der Beendigung des Konkursverfahrens durch Schlussverteilung gelten entsprechend.
 7. Die Rechtsmittelgebühren nach Tarifpost 12a sind nur für Rechtsmittel gegen Entscheidungen über die Eröffnung oder Beendigung eines Insolvenzverfahrens zu entrichten.
 **IV. Verfahren außer Streitsachen**
 | Tarif-post | Gegenstand | Höhe der Gebühren |
@@ -718,7 +716,10 @@ Zu Z III:
 | e) Verfahren nach dem Privatstiftungsgesetz; | 383 Euro |
 | f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO); | 383 Euro |
 | g) Besuchsverfahren und Verfahren über Anträge nach § 178 ABGB; | 116 Euro |
-| h) sonstige Anträge in außerstreitigen Verfahren (ausgenommen Verfahren nach dem UbG, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft für behinderte Personen und Verfahren über die Obsorge minderjähriger Personen). | 232 Euro |
+| h) Verfahren nach dem § 104a AußStrG: |
+| 1. für die ersten sechs Monate ab Bestellung eines oder mehrerer Kinderbeistände | 400 Euro je Partei |
+| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | weitere 250 Euro je Partei |
+| i) sonstige Anträge in außerstreitigen Verfahren (ausgenommen Verfahren nach dem UbG, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft für behinderte Personen und Verfahren über die Obsorge minderjähriger Personen). | 232 Euro |
 **Anmerkungen**
 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird. Neben den Pauschalgebühren nach den Tarifposten 12 und 12a sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie der in der Anmerkung 3a festgelegten Vergleichsgebühr und der in Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten.
 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
@@ -729,6 +730,7 @@ Zu Z III:
 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
 6. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Regelung des Besuchsrechts zu entrichten. Sie ist auch für einen Antrag auf Änderung einer bestehenden Regelung und für einen Antrag auf Durchsetzung zu entrichten.
 7. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung des Besuchsrechts dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 178 Abs. 1 und 2 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
+- 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten wird. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtmittels aufgehoben, so ist die entrichtete Gebühr rückzuerstatten.
 **IVa. Rechtsmittelgebühren in den unter II. bis IV. angeführten außerstreitigen Verfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 12a | Pauschalgebühren a) für das Rechtsmittelverfahren zweiter Instanz (Rekursverfahren) | das Doppelte der für das Verfahren erster Instanz vorgesehenen Pauschalgebühren |
@@ -790,7 +792,7 @@ Zu Z III:
   - c) die erste Ausfertigung des Grundbuchsbeschlusses für den Bevollmächtigten (Vertreter) des Antragstellers;
   - d) die Bestätigung der Vollstreckbarkeit auf der Ausfertigung des Exekutionstitels;
   - e) bis zu zwei Abschriften eines Protokolls für jede der Parteien;
-  - f) Amtsbestätigungen, die dem Masseverwalter oder dem Ausgleichsverwalter erteilt werden;
+  - f) Amtsbestätigungen, die dem Insolvenzverwalter erteilt werden;
   - g) Amtsbestätigungen, die in Pflegschafts- und Sachwalterschaftssachen sowie in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
 4. Für gerichtlich beglaubigte oder nicht beglaubigte Abschriften, die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
 - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die Gebühr beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
