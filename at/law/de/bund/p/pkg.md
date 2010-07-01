@@ -873,22 +873,22 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 (4) Die FMA hat die Gliederung der Quartalsausweise durch Verordnung festzusetzen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen Bedacht zu nehmen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40020999","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 37","id":"NOR40118730","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Insolvenz**
 § 37. (1) Über das Vermögen einer Pensionskasse kann ein Ausgleichsverfahren oder ein Vorverfahren nicht eröffnet werden.
 (2) Im Konkurs einer Pensionskasse findet ein Zwangsausgleich nicht statt.
-(3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA gestellt werden. § 70 der Konkursordnung ist anzuwenden.
-(4) Die einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 der Konkursordnung).
+(3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA gestellt werden. § 70 der Insolvenzordnung ist anzuwenden.
+(4) Die einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 der Insolvenzordnung).
 (5) Durch die Konkurseröffnung enden die Vertragsverhältnisse aus den Pensionskassenverträgen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12076941","since":"1990-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40118731","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Kurator**
 § 38. (1) Das Konkursgericht hat bei Konkurseröffnung einen Kurator zur Geltendmachung der Ansprüche aus Pensionskassenverträgen zu bestellen. Ansprüche aus Pensionskassenverträgen gegen die Pensionskasse können nur vom Kurator geltend gemacht werden. Der Kurator ist verpflichtet, die Anwartschafts- und Leistungsberechtigten auf ihr Verlangen vor Anmeldung des Anspruches zu hören. Die aus den Büchern der Pensionskasse feststellbaren Ansprüche gelten als angemeldet.
 (2) Der Masseverwalter hat dem Kurator und auf Verlangen den Anwartschafts- und Leistungsberechtigten Einsicht in die Bücher und Aufzeichnungen des Unternehmens zu gewähren.
-(3) Der Kurator hat gegen die Konkursmasse Anspruch auf Ersatz seiner Barauslagen und auf eine angemessene Vergütung seiner Mühewaltung. § 125 der Konkursordnung gilt sinngemäß.
+(3) Der Kurator hat gegen die Konkursmasse Anspruch auf Ersatz seiner Barauslagen und auf eine angemessene Vergütung seiner Mühewaltung. § 125 der Insolvenzordnung gilt sinngemäß.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12076942","since":"1990-07-01"} -->
@@ -986,7 +986,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 47a. Bei Verwaltungsübertretungen gemäß den §§ 46, 46a und 47 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12089068","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 48","id":"NOR40118732","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Übertragung**
 § 48. (1) Die Übertragung von Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen oder von Ansprüchen aus dem Bezügegesetz, BGBl. Nr. 273/1972, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 oder auf Grund gleichartiger landesgesetzlicher Regelungen, auf eine Pensionskasse im Sinne dieses Bundesgesetzes ist unter folgenden Voraussetzungen zulässig:
@@ -999,7 +999,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 unberührt. Im Falle einer Abfindung (§ 1 Abs. 2 PKG, § 5 Abs. 4 BPG oder § 5 Abs. 2 AVRAG) oder einer Übertragung (§ 5 Abs. 2 Z 1 bis 4 BPG) eines Unverfallbarkeitsbetrages hat der Arbeitgeber spätestens zum Abfindungs- oder Übertragungszeitpunkt den aushaftenden Teil des Deckungserfordernisses vorzeitig an die Pensionskasse zu überweisen.
 (2) Kommt der Arbeitgeber seiner Verpflichtung zur Überweisung des Deckungserfordernisses gemäß Abs. 1 nicht nach, weil die Voraussetzungen
 - 1. des § 6 Abs. 1 Z 2 BPG oder
-- 2. für die Eröffnung des Konkurses (§§ 66 und 67 KO) vorliegen,
+- 2. für die Eröffnung des Konkurses (§§ 66 und 67 IO) vorliegen,
 so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtungen entsprechend anzupassen. Die Anpassung hat nach den im Geschäftsplan anzugebenden Formeln zu erfolgen. Der Arbeitgeber hat das Vorliegen der Voraussetzungen des § 6 Abs. 1 Z 2 BPG der Pensionskasse gegenüber glaubhaft zu machen. Das Einstellen der Überweisung des Deckungserfordernisses durch den Arbeitgeber setzt ferner voraus, daß der Arbeitgeber seine laufenden Beitragsleistungen an die Pensionskasse widerrufen hat.
 (3) Kommt der Arbeitgeber auf Grund des Eintrittes einer der in Abs. 2 Z 1 oder 2 genannten Voraussetzungen seiner Verpflichtungen zur Überweisung des Deckungserfordernisses nicht nach, so entsteht aus dem noch ausstehenden Teil des Deckungserfordernisses ein Anspruch aus einer direkten Leistungszusage des Arbeitgebers. Die Errechnung des Anspruches hat nach den Rechnungsgrundlagen, die in der Pensionskasse für diesen Pensionskassenvertrag verwendet werden, zu erfolgen. Auf diesen Anspruch gegenüber dem Arbeitgeber ist Abschnitt 3 des BPG anzuwenden. Die sonstigen Leistungsbedingungen dieser direkten Leistungszusage ergeben sich aus den dem Pensionskassenvertrag zugrunde liegenden Vereinbarungen zwischen dem Arbeitgeber und den Anwartschafts- und Leistungsberechtigten.
 (4) Aus dem Anspruch nach Abs. 3 ist der Unverfallbarkeitsbetrag, auf den der Anwartschaftsberechtigte gegenüber dem Arbeitgeber Anspruch hat, nach Maßgabe der folgenden Bestimmungen zu errechnen:
