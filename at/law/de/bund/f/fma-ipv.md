@@ -1,0 +1,36 @@
+---
+title: "FMA-Incoming-Plattformverordnung"
+short: "FMA-IPV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 184/2010"
+source_id: "20006808"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# FMA-Incoming-Plattformverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40118908","since":"2010-07-01"} -->
+
+**Ausschließliche elektronische Einbringung**
+§ 1. Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
+- 1. § 10 Abs. 2, 5 und 6, § 20 Abs. 3, § 28a Abs. 4, § 44 Abs. 1 erster Satz und Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 14, § 73 Abs. 2 bis 5 und 7 BWG sowie § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003;
+- 2. § 2 Abs. 1, § 5 Abs. 1 und 7, § 12 Abs. 5, § 13 Abs. 4, § 16 Abs. 10, § 18 Abs. 1, § 22 Abs. 4, § 26 Abs. 2, § 27a Abs. 3 und 6, § 39 Abs. 2 SpG sowie § 11 SpG-Prüfungsordnung;
+- 3. § 22 Abs. 5 erster und dritter Satz InvFG;
+- 4. § 34 Abs. 5 erster und dritter Satz ImmoInvFG;
+- 5. § 10 Abs. 3, § 11 Abs. 1, § 13 Abs. 1 und 6, § 21 Abs. 3, § 22 Abs. 1 und § 25 Abs. 7 ZaDiG.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40118909","since":"2010-07-01"} -->
+
+**Incoming-Plattform**
+§ 2. Die Incoming-Plattform ist eine webbasierende Applikation der FMA und OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40118910","since":"2010-07-01"} -->
+
+**In-Kraft-Treten**
+§ 3. Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
