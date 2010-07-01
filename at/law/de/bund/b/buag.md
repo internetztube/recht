@@ -477,7 +477,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (8) Der Urlaubs- und Abfertigungskasse ist zur Eintreibung nicht rechtzeitig entrichteter Zuschläge die Einbringung im Verwaltungswege gewährt (§3 Abs.3 Verwaltungsvollstreckungsgesetz1950).
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40112832","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 25a","id":"NOR40118701","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 § 25a. (1) Wird ein Betrieb übereignet, so haftet der Erwerber für Zuschläge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage bei der Urlaubs- und Abfertigungskasse haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist. Leistet der Betriebsnachfolger der Aufforderung der Urlaubs- und Abfertigungskasse, den Rückstand seines Vorgängers binnen 14 Tagen zu bezahlen, nicht Folge, so hat die Urlaubs- und Abfertigungskasse einen Rückstandsausweis auszufertigen. § 25 Abs. 3 bis 8 gilt sinngemäß.
 (2) Abs. 1 gilt nicht bei einem Erwerb aus einer Konkursmasse oder im Zuge eines Vollstreckungsverfahrens.
@@ -491,7 +491,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 - 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
 - 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
 - 5. der Lebensgefährte;
-- 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Konkursordnung genannten Personen.
+- 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Insolvenzordnung genannten Personen.
 (5) Eine Person ist an einem Betrieb wesentlich beteiligt, wenn sie zu mehr als einem Viertel Anteil am Betriebskapital hat. Bei der Beurteilung des Anteiles am Betriebskapital ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Die §§ 22 bis 24 der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (6) Stehen Wirtschaftsgüter, die einem Betrieb dienen, nicht im Eigentum des Betriebsinhabers, sondern im Eigentum einer der im Abs. 4 genannten Personen, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Zuschläge, solange er nicht nachweist, daß er die Zuschlagsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb nicht kennen konnte.
 (7) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Zuschlagsschuldnern für die von diesen zu entrichtenden Zuschläge insoweit, als die Zuschläge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend. § 25 Abs. 3 bis 8 gilt sinngemäß.
