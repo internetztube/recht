@@ -92,10 +92,11 @@ wenn
 § 12. Nummernlotterien sind Ausspielungen, bei denen die Spielanteile durch fortlaufende Nummern gekennzeichnet sind. Die Treffer werden in einer öffentlichen Ziehung ermittelt.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12055880","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 12a","id":"NOR40118586","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Elektronische Lotterien, Bingo und Keno**
-§12a. Elektronische Lotterien, sind Ausspielungen, bei denen der Spielvertrag über elektronische Medien abgeschlossen, die Entscheidung über Gewinn oder Verlust zentralseitig herbeigeführt oder zur Verfügung gestellt wird und der Spielteilnehmer unmittelbar nach Spielteilnahme vom Ergebnis dieser Entscheidung Kenntnis erlangen kann.
+§12a. (1) Elektronische Lotterien, sind Ausspielungen, bei denen der Spielvertrag über elektronische Medien abgeschlossen, die Entscheidung über Gewinn oder Verlust zentralseitig herbeigeführt oder zur Verfügung gestellt wird und der Spielteilnehmer unmittelbar nach Spielteilnahme vom Ergebnis dieser Entscheidung Kenntnis erlangen kann.
+(2) Auf den Konzessionär gemäß §14 Abs.1 sind bei der Durchführung von elektronischen Lotterien die Bestimmungen des §25 Abs.6 bis 8 und des §25a über die Geldwäschevorbeugung sinngemäß anzuwenden.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR12055881","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
@@ -290,7 +291,7 @@ diese ist mit mindestens 10vH des Grundkapitals des Konzessionärs festzusetzen;
 § 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40101228","since":"2009-01-01","amended_by":"BGBl. I Nr. 126/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40118587","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **Spielbankbesucher**
 §25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen des §40 Abs.1 BWG entspricht. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
@@ -312,7 +313,7 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (6) Der Konzessionär hat jeder Tätigkeit und jeder Transaktion besondere Aufmerksamkeit zu widmen und schriftlich festzuhalten, deren Art seines Erachtens besonders nahe legt, dass sie mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen könnte. Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
 - 1. dass eine Transaktion des Besuchers in der Spielbank der Geldwäscherei dient, oder
 - 2. dass der Besucher der Spielbank einer terroristischen Vereinigung gemäß §278b StGB angehört oder eine Transaktion des Besuchers in der Spielbank der Terrorismusfinanzierung gemäß §278d StGB dient,
-so hat der Konzessionär unverzüglich die Behörde (§6 SPG) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. §41 Abs.1 vorletzter Satz und Abs.3 bis 4 und 7 BWG sind auf den Konzessionär nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden.
+so hat der Konzessionär unverzüglich die Behörde (§6 SPG) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. §41 Abs.1 bis 4, 7 und 8 BWG sind sinngemäß auf den Konzessionär nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden.
 (7) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme, dass der Besucher der Spielbank nicht auf eigene Rechnung handelt, so hat der Konzessionär den Besucher aufzufordern, die Identität des Treugebers mit den gemäß §40 Abs.2 BWG erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch der Spielbank zu versagen und die Behörde (§6 SPG) in Kenntnis zu setzen.
 (8) Ergibt sich bei einer zur Überwachung oder Beaufsichtigung der Spielbanken zuständigen Behörde der Verdacht oder der berechtigte Grund zur Annahme, dass eine Transaktion der Geldwäscherei oder Terrorismusfinanzierung dient, so hat sie die Behörde (§6 SPG) hievon unverzüglich in Kenntnis zu setzen.
 
