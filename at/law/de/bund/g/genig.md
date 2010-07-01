@@ -112,11 +112,11 @@ Der Pflicht zur Zahlung von Beträgen, die zur Deckung des Abganges eingefordert
 Auf Grund der Zahlung von Beiträgen, die gemäß der Beitragsberechnung geleistet wurden, können Rückgriffsrechte gegen andere Genossenschafter nicht geltend gemacht werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12023455","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+<!-- {"label":"§ 15","id":"NOR40118661","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 § 15.
 (1) Die Bestimmungen dieser Verordnung finden sinngemäß Anwendung, wenn die Konkurseröffnung mangels einer Mehrheit von Gläubigern oder eines hinreichenden Vermögens unterbleibt oder der Konkurs aus einem dieser Gründe aufgehoben wird. In diesem Falle haben die Liquidatoren oder der Vorstand die sonst dem Masseverwalter obliegenden Aufgaben zu erfüllen. Das Registergericht kann an ihrer Stelle von Amts wegen oder auf Antrag andere Personen mit diesen Obliegenheiten betrauen.
-(2) Wegen nicht ausreichender Deckung der Kosten des Konkursverfahrens (§ 72 Abs. 2 und § 166 Abs. 2 KO) darf der Konkurs nur dann unterbleiben oder aufgehoben werden, wenn die Kosten voraussichtlich auch in den Nachschüssen der Genossenschafter (§ 2) keine Deckung finden.
+(2) Wegen nicht ausreichender Deckung der Kosten des Konkursverfahrens (§ 72 Abs. 2 und § 166 Abs. 2 IO) darf der Konkurs nur dann unterbleiben oder aufgehoben werden, wenn die Kosten voraussichtlich auch in den Nachschüssen der Genossenschafter (§ 2) keine Deckung finden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12023456","since":"1918-04-01"} -->
